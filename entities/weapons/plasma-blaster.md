@@ -3,12 +3,11 @@ title: "Plasma Blaster"
 slug: plasma-blaster
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-21
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
   - "dh1/dh1-the-inquisitor-s-handbook p178"
-  - "dh1/dh1-the-inquisitor-s-handbook p252"
 class: ["Basic"]
 ---
 
@@ -19,7 +18,6 @@ class: ["Basic"]
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DH1 The Inquisitor's Handbook | 178 | Basic | 60m | S/–/– | 2d10+6 E | 6 | 6 | 2 Full | Overheats, Recharge, Unreliable | 20 kg | 7,500 | Very Rare |
-| DH1 The Inquisitor's Handbook | 252 | Basic | 60m | S/–/– | 2d10+6 E | 6 | 12 | 2 Full | Overheats, Recharge, 20kg Unreliable | — | 7,500 | Very Rare |
 
 ## Description
 

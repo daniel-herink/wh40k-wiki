@@ -3,7 +3,7 @@ title: "Other Gear"
 slug: gear/other-gear
 type: gear-category
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-21
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [gear, other-gear] 
 sources:
@@ -40,6 +40,7 @@ sources:
 
 | Item | Lines |
 |---|---|
+| [9-70 Entrenching Tool](#9-70-entrenching-tool) | DH1, OW |
 | [Adaptive Logis-Engine](#adaptive-logis-engine) | DH2 |
 | [Advanced Helmet Systems](#advanced-helmet-systems) | RT |
 | [Alatus-Pattern Jump Pack](#alatus-pattern-jump-pack) | DH1, OW |
@@ -51,8 +52,8 @@ sources:
 | [Ashen Skull](#ashen-skull) | RT |
 | [Augur](#augur) | DH1 |
 | [Auto-Ledger](#auto-ledger) | RT |
-| [Backpack Ammo / Power Pack](#backpack-ammo-power-pack) | DH1 |
 | [Backpack or Field Sack](#backpack-or-field-sack) | DH1 |
+| [Backpack Power Pack](#backpack-power-pack) | DH1, RT, OW |
 | [Badge of Office](#badge-of-office) | DH1 |
 | [Banishing Rod](#banishing-rod) | DH2 |
 | [Bedroll](#bedroll) | DH1 |
@@ -240,9 +241,8 @@ sources:
 | [Talisman of Tzeentch](#talisman-of-tzeentch) | BC |
 | [Target Lock](#target-lock) | RT |
 | [Tarnor Mimic-Mask](#tarnor-mimic-mask) | BC |
-| [Tempest Bolt Shells](#tempest-bolt-shells) | DH1, RT |
+| [Tempest Bolt Shell](#tempest-bolt-shell) | DH1, RT, OW |
 | [Tent](#tent) | DH1 |
-| [The 9-70 Entrenching Tool](#the-9-70-entrenching-tool) | DH1 |
 | [The Banner of Wrath](#the-banner-of-wrath) | RT |
 | [The Contriver's Signet](#the-contrivers-signet) | RT |
 | [The Emperor's Tarot](#the-emperors-tarot) | RT |
@@ -258,7 +258,6 @@ sources:
 | [Tox-Jack](#tox-jack) | DH1 |
 | [Tracking Device](#tracking-device) | DH1 |
 | [Tyche's Kiss](#tyches-kiss) | DH1 |
-| [Uluméathi Plasma Syphon](#ulum-athi-plasma-syphon) | RT |
 | [Undead Heart](#undead-heart) | BC |
 | [Uniform](#uniform) | DH1 |
 | [Unique Antiquity](#unique-antiquity) | DH1 |
@@ -287,6 +286,25 @@ sources:
 | [Whistle](#whistle) | DH1 |
 | [with Impellor](#with-impellor) | DH1 |
 | [Zamarkand Rose](#zamarkand-rose) | DH1 |
+
+## 9-70 Entrenching Tool
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook (as “The 9-70 Entrenching Tool”) | 183 | 2 kg | 15 | Average |
+| OW Hammer of The Emperor | 126 | 2 kg | — | Plentiful |
+
+### Description
+
+Used mostly to fill sandbags, this small folding shovel is durable and handy for a variety of other duties such as ditch and grave digging. It also serves as a nasty improvised weapon.
+
+_Source: DH1 The Inquisitor's Handbook, p. 183_
+
+#### Only War
+
+A key component of the standard kit of the Imperial Guard, the 9-70 entrenching tool is intended primarily for filling sandbags. This small, folding spade is invaluable for digging trenches, shoring up earthen mounds, and preparing other basic defensive structures. The heavy blade of the 9-70 also makes for an excellent improvised weapon, and many Guardsmen believe that a well-sharpened entrenching tool makes for a better melee weapon than their standard-issue knife. A properly sharpened 9-70 entrenching tool can be used in melee combat with the profile of a warknife (see page 119), with the Primitive (8) and Unwieldy Qualities.
+
+_Source: OW Hammer of The Emperor, p. 126_
 
 ## Adaptive Logis-Engine
 
@@ -425,18 +443,6 @@ A clacking, wheezing contraption of brass, steel, and wood, the auto-ledger can 
 
 _Source: RT faithandcoin, p. 98_
 
-## Backpack Ammo / Power Pack
-
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| DH1 Ascension | 146 | 15 kg | Common |
-
-### Description
-
-The backpack ammo/power pack is designed to supply the user with additional ammunition for his personal weapon when on extended missions (or in situations when he doesn’t want to spend time reloading). The backpack power pack
-
-_Source: DH1 Ascension, p. 146_
-
 ## Backpack or Field Sack
 
 | Source | Page | Wt | Cost | Availability |
@@ -448,6 +454,20 @@ _Source: DH1 Ascension, p. 146_
 Heavy and durable, each can hold almost everything listed here. For many a Guardsman a field sack also serves as his body bag when his service to the Emperor comes to an end.
 
 _Source: DH1 The Inquisitor's Handbook, p. 183_
+
+## Backpack Power Pack
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| DH1 Ascension (as “Backpack Ammo / Power Pack”) | 146 | 15 kg | Common |
+| RT Core Rulebook | 136 | — | Rare |
+| OW Core Rulebook | 193 | — | Rare |
+
+### Description
+
+The backpack ammo/power pack is designed to supply the user with additional ammunition for his personal weapon when on extended missions (or in situations when he doesn’t want to spend time reloading). The backpack power pack
+
+_Source: DH1 Ascension, p. 146_
 
 ## Badge of Office
 
@@ -2793,18 +2813,21 @@ The sorcerers of Tarnor dare not speak and shield their faces, as well as their 
 
 _Source: BC Tome of Fate, p. 43_
 
-## Tempest Bolt Shells
+## Tempest Bolt Shell
 
 | Source | Page | Wt | Cost | Availability |
 |---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 149 | Only — | 250ea | Very Rare |
-| RT Core Rulebook | 136 | — | — | Near Unique |
+| DH1 The Inquisitor's Handbook (as “Tempest Bolt Shells”) | 149 | Only — | 250ea | Very Rare |
+| RT Core Rulebook (as “Tempest Bolt Shells”) | 136 | — | — | Near Unique |
+| OW Core Rulebook | 194 | — | — | Near Unique |
 
 ### Description
 
 The mass-reactive explosive bolt shell is among the deadliest kind of round in the Imperial arsenal. Tempest bolt shells are perhaps the rarest variety, manufactured only in the temples of Mars. They contain a powerful miniaturised plasma-shock generator that releases a pulse of electromagnetic and thermal energy as the shell detonates. They are particularly effective against machine targets, but obtaining them from the Machine Cult is a nigh-impossible task. Effect: Change the weapon’s damage class to Energy and the weapon gains the Shock quality. The weapon adds 3 Damage when used against a target with the Machine Trait. Used With: Bolt pistols, bolters, and heavy bolters.
 
 _Source: RT Core Rulebook, p. 138_
+
+Same text in: OW Core Rulebook p. 195.
 
 ## Tent
 
@@ -2817,18 +2840,6 @@ _Source: RT Core Rulebook, p. 138_
 Simple and durable, this tent can fit two people and their gear. Standard issue tents are waterproof with a reflective side for sun-baked climates.
 
 _Source: DH1 The Inquisitor's Handbook, p. 184_
-
-## The 9-70 Entrenching Tool
-
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 183 | 2 kg | 15 | Average |
-
-### Description
-
-Used mostly to fill sandbags, this small folding shovel is durable and handy for a variety of other duties such as ditch and grave digging. It also serves as a nasty improvised weapon.
-
-_Source: DH1 The Inquisitor's Handbook, p. 183_
 
 ## The Banner of Wrath
 
@@ -3005,18 +3016,6 @@ _Source: DH1 The Radical's Handbook, p. 159_
 (Slow/-30/Paralytic) This poison’s effects last for days rather than hours and victim will appear dead unless examined medically. Ground from the seed pods of a strange blood-red orchid reputedly to have first been hybridised from the Ghostfire flowers of Iocanthos, its ability to “fake” death has been used to cheat justice and as a particularly sinister tool of murder; with victims coming round to find themselves buried alive.
 
 _Source: DH1 Game Master's Kit, p. 32_
-
-## Uluméathi Plasma Syphon
-
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| RT faithandcoin | 98 | 2.5 kg | Extremely Rare |
-
-### Description
-
-A strange device created by a xenos race on the Eastern Fringe of the galaxy, the crystals of the plasma syphon resonate on frequencies that disrupt plasma weaponry, causing plasma guns to fire wildly off target and making it difficult to achieve any sort of accuracy with them. Few of these devices have made their way into the Koronus Expanse from the distant Uluméathic League, but those that have are in high demand. Characters who attempt to fire Plasma weapons within 30 metres of this device suffer a –30 penalty to their Ballistic Skill Tests. If a character fails a Ballistic Skill Test this way with a number of Degrees of Failure greater than his Ballistic Skill Bonus, the shot veers off at a catastrophic angle and the weapon Jams (or Overheats, if it has this Quality).
-
-_Source: RT faithandcoin, p. 102_
 
 ## Undead Heart
 

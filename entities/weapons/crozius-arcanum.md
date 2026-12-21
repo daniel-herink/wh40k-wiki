@@ -3,12 +3,11 @@ title: "Crozius Arcanum"
 slug: crozius-arcanum
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-21
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
   - "dw/dw-ritesofbattle p148"
-  - "dw/dw-living-errata-v1-1 p14"
 class: ["Melee"]
 ---
 
@@ -19,7 +18,6 @@ class: ["Melee"]
 | Source | Page | Class | Dam | Pen | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|
 | DW ritesofbattle | 148 | Melee | 1d10+7 E | 7 | Balanced, Power Field | 10 kg | — | — |
-| DW Living Errata v1-1 | 14 | Melee | 1d10+7 E | 7 | Balanced, Power Field | 10 kg | — | — |
 
 ## Description
 

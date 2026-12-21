@@ -3,12 +3,11 @@ title: "Armoured Gauntlet"
 slug: armoured-gauntlet
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-21
 lines: [dh1, bc]
 tags: [weapon, line-dh1, line-bc]
 sources:
   - "dh1/dh1-the-inquisitor-s-handbook p164"
-  - "dh1/dh1-the-inquisitor-s-handbook p255"
   - "bc/bc-core-rulebook p166"
 class: ["Melee"]
 ---
@@ -20,7 +19,6 @@ class: ["Melee"]
 | Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|
 | DH1 The Inquisitor's Handbook | 164 | Melee | — | 1d5 I | 0 | Primitive | 0.5 kg | 35 | Common |
-| DH1 The Inquisitor's Handbook | 255 | Melee | — | 1d5 I | 0 | Primitive | 0.5 kg | 35 | Common |
 | BC Core Rulebook | 166 | Melee | — | 1d5+1 I | 0 | Primitive (6) | 1 kg | — | Average |
 
 ## Description

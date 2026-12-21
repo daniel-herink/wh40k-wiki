@@ -3,12 +3,11 @@ title: "Breaching Augur"
 slug: breaching-augur
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-21
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
   - "dw/dw-ritesofbattle p148"
-  - "dw/dw-living-errata-v1-1 p14"
 class: ["Melee"]
 ---
 
@@ -19,7 +18,6 @@ class: ["Melee"]
 | Source | Page | Class | Dam | Pen | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|
 | DW ritesofbattle | 148 | Melee | 4d10+3 R | 7 | Tearing, Unwieldy, Power Field | 28 kg | 18 | – |
-| DW Living Errata v1-1 | 14 | Melee | 2d10+11 R | 7 | Tearing, Unwieldy, Power Field | 28 kg | 18 | – |
 
 ## Description
 

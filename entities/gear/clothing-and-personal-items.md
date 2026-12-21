@@ -3,7 +3,7 @@ title: "Clothing and Personal Items"
 slug: gear/clothing-and-personal-items
 type: gear-category
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-21
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [gear, clothing-and-personal-items] 
 sources:
@@ -28,8 +28,7 @@ sources:
 | [Charm](#charm) | DH1, RT |
 | [Clip/Drop Harness](#clip-drop-harness) | DH1, DH2, BC, OW |
 | [Clothing](#clothing) | DH1 |
-| [Deadpsace Earpiece](#deadpsace-earpiece) | BC |
-| [Deadspace Earpiece](#deadspace-earpiece) | OW |
+| [Deadspace Earpiece](#deadspace-earpiece) | BC, OW |
 | [Djesset Talisman](#djesset-talisman) | RT |
 | [Eos Star Amulet](#eos-star-amulet) | RT |
 | [Explosive collar](#explosive-collar) | DH1, OW |
@@ -184,20 +183,11 @@ The citizens of the Imperium wear a staggering range of clothing of all styles i
 
 _Source: DH1 Core Rulebook, p. 148_
 
-## Deadpsace Earpiece
-
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| BC Core Rulebook | 182 | — | Very Rare |
-
-### Description
-
-_No description in source._
-
 ## Deadspace Earpiece
 
 | Source | Page | Wt | Availability |
 |---|---|---|---|
+| BC Core Rulebook (as “Deadpsace Earpiece”) | 182 | — | Very Rare |
 | OW Core Rulebook | 198 | – | Very Rare |
 
 ### Description

@@ -3,12 +3,11 @@ title: "Sword"
 slug: sword
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-21
 lines: [dh1, rt, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-bc, line-ow, line-dh2]
 sources:
   - "dh1/dh1-core-rulebook p140"
-  - "dh1/dh1-the-inquisitor-s-handbook p256"
   - "rt/rt-corerulebook p132"
   - "bc/bc-core-rulebook p166"
   - "ow/ow-core-rulebook p186"
@@ -24,7 +23,6 @@ class: ["Melee"]
 | Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|
 | DH1 Core Rulebook | 140 | Melee | — | 1d10 R | 0 | Balanced, Primitive | 3 kg | 15 | Common |
-| DH1 The Inquisitor's Handbook | 256 | Melee | — | 1d10 R | 0 | Balanced, Primitive | 3 kg | 15 | Common |
 | RT Core Rulebook | 132 | Melee | — | 1d10 R | 0 | Balanced, Primitive | 3 kg | — | Common |
 | BC Core Rulebook | 166 | Melee | — | 1d10 R | 0 | Balanced | 3 kg | — | Common |
 | OW Core Rulebook | 186 | Melee | — | 1d10 R | 0 | Balanced | 3 kg | — | Common |
@@ -50,7 +48,3 @@ _Source: BC Core Rulebook, p. 169_
 Swords use sharp, bladed edges to cut and stab, and can be found everywhere from underhive gangs to spire nobility. They come in endless styles—from stiffblades to flexible foils, with edges on one side or both—each of which has millennia of fighting techniques and schools devoted to proper form.
 
 _Source: DH2 Core Rulebook, p. 161_
-
-## Table notes
-
-- † This weapon requires two hands to use. (DH1 The Inquisitor's Handbook, p. 256)

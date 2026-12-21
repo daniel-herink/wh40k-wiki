@@ -3,12 +3,11 @@ title: "Multi-Laser"
 slug: multi-laser
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-21
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
   - "dh1/dh1-the-inquisitor-s-handbook p178"
-  - "dh1/dh1-the-inquisitor-s-handbook p252"
 class: ["Heavy"]
 ---
 
@@ -19,7 +18,6 @@ class: ["Heavy"]
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DH1 The Inquisitor's Handbook | 178 | Heavy | 250m | –/–/10 | 3d10+3 E | 4 | 60 | 3 Full | — | 50kg† | 2,000 | Scarce |
-| DH1 The Inquisitor's Handbook | 252 | Heavy | 250m | –/–/10 | 3d10+3 E | 4 | 60 | 3 Full | — 50kg 2,000 | † | — | Scarce |
 
 ## Description
 

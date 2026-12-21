@@ -3,12 +3,11 @@ title: "Devil's Kiss"
 slug: devils-kiss
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-21
 lines: [dh1]
 tags: [weapon, line-dh1, no-description]
 sources:
   - "dh1/dh1-the-inquisitor-s-handbook p125"
-  - "dh1/dh1-the-inquisitor-s-handbook p255"
 class: ["Melee"]
 ---
 
@@ -19,7 +18,6 @@ class: ["Melee"]
 | Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|
 | DH1 The Inquisitor's Handbook | 125 | Melee | — | 1d5 R | 3 | Fast, Primitive | 0.3 kg | 55 | Rare |
-| DH1 The Inquisitor's Handbook | 255 | Melee | — | 1d5 R | 3 | Fast, Primitive | 0.3 kg | 55 | Rare |
 
 ## Description
 

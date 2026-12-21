@@ -3,13 +3,12 @@ title: "Emperor's Whisper"
 slug: emperors-whisper
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-21
 lines: [dh1]
 tags: [weapon, line-dh1, no-description]
 sources:
   - "dh1/dh1-the-inquisitor-s-handbook p125"
-  - "dh1/dh1-the-inquisitor-s-handbook p255"
-class: ["Melee", "Melee or Thrown"]
+class: ["Melee or Thrown"]
 ---
 
 # Emperor's Whisper
@@ -19,7 +18,6 @@ class: ["Melee", "Melee or Thrown"]
 | Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|
 | DH1 The Inquisitor's Handbook | 125 | Melee or Thrown | 5m | 1d5+1 R | 2 | Balanced | 0.5 kg | 150 | Very Rare |
-| DH1 The Inquisitor's Handbook | 255 | Melee | 5m | 1d5+1 R | 2 | Balanced | 0.5 kg | 150 | Very Rare |
 
 ## Description
 

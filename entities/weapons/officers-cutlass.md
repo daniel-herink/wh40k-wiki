@@ -3,12 +3,11 @@ title: "Officer's Cutlass"
 slug: officers-cutlass
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-21
 lines: [dh1, rt]
 tags: [weapon, line-dh1, line-rt]
 sources:
   - "dh1/dh1-the-inquisitor-s-handbook p164"
-  - "dh1/dh1-the-inquisitor-s-handbook p256"
   - "rt/rt-corerulebook p132"
 class: ["Melee"]
 ---
@@ -20,7 +19,6 @@ class: ["Melee"]
 | Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|
 | DH1 The Inquisitor's Handbook | 164 | Melee | — | 1d10 R | 0 | Shocking | 3 kg | 200 | Scarce |
-| DH1 The Inquisitor's Handbook | 256 | Melee | — | 1d10 R | 0 | Shocking | 3 kg | 200 | Scarce |
 | RT Core Rulebook | 132 | Melee | — | 1d10 R | 0 | Shocking | 3 kg | — | Scarce |
 
 ## Description

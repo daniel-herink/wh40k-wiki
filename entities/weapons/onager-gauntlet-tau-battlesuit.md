@@ -3,7 +3,7 @@ title: "Onager Gauntlet (Tau Battlesuit)"
 slug: onager-gauntlet-tau-battlesuit
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-21
 lines: [rt]
 tags: [weapon, line-rt]
 sources:

@@ -3,12 +3,11 @@ title: "Graviton Gun"
 slug: graviton-gun
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-21
 lines: [dh1, rt, dh2]
 tags: [weapon, line-dh1, line-rt, line-dh2]
 sources:
   - "dh1/dh1-the-inquisitor-s-handbook p135"
-  - "dh1/dh1-the-inquisitor-s-handbook p251"
   - "rt/rt-corerulebook p129"
   - "dh2/dh2-core-rulebook p154"
 class: ["Basic", "Exotic"]
@@ -21,7 +20,6 @@ class: ["Basic", "Exotic"]
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DH1 The Inquisitor's Handbook | 135 | Exotic | 30m | S/–/– | special | — | 3 | 2 Full | Blast (5) | 5 kg | 3,500 | Very Rare |
-| DH1 The Inquisitor's Handbook | 251 | Basic | 30m | S/–/– | special | — | 3 | 2 Full | Blast (5) | 5 kg | 3500 | Very Rare |
 | RT Core Rulebook | 129 | Basic | 30m | S/–/– | Special | — | 3 | 2 Full | Blast (5) | 5 kg | — | Near Unique |
 | DH2 Core Rulebook | 154 | Basic | 30m | S/3/– | 1d10+6 I | 8 | 9 | 2 Full | Concussive (2), Graviton | 6 kg | — | Extremely Rare |
 

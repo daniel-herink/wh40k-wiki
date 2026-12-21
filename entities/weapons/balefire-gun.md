@@ -3,12 +3,11 @@ title: "Balefire Gun"
 slug: balefire-gun
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-21
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
   - "dw/dw-ritesofbattle p142"
-  - "dw/dw-living-errata-v1-1 p13"
 class: ["Basic"]
 ---
 
@@ -19,7 +18,6 @@ class: ["Basic"]
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DW ritesofbattle | 142 | Basic | 20m | S/–/– | 2d10+2 E | 3 | 6 | 2 Full | Flame, Toxic | 7 kg | 16 | Respected |
-| DW Living Errata v1-1 | 13 | Basic | 20m | S/–/– | 1d10+9 E | 4 | 6 | 2 Full | Flame, Toxic | 7 kg | 16 | Respected |
 
 ## Description
 

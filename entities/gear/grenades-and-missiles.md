@@ -3,7 +3,7 @@ title: "Grenades, Missiles and Explosives"
 slug: gear/grenades-and-missiles
 type: gear-category
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-21
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [gear, grenades-and-missiles] 
 sources:
@@ -57,8 +57,7 @@ sources:
 | [Astartes Plasma Missile](#astartes-plasma-missile) | DW |
 | [Astartes Stasis Grenade](#astartes-stasis-grenade) | DW |
 | [Astartes Stun Grenade](#astartes-stun-grenade) | DW |
-| [Blight Grenade](#blight-grenade) | BC |
-| [Blight Grenades](#blight-grenades) | DW |
+| [Blight Grenade](#blight-grenade) | DW, BC |
 | [Blind Grenade](#blind-grenade) | DH1, DH2, RT, OW |
 | [Blind Round](#blind-round) | OW |
 | [Bloodfire](#bloodfire) | RT |
@@ -71,7 +70,7 @@ sources:
 | [Concussion Missile](#concussion-missile) | DW |
 | [Cryo Grenade](#cryo-grenade) | DW |
 | [Cyclonic Missile](#cyclonic-missile) | RT |
-| [Det-Cord and Tape](#det-cord-and-tape) | DH1 |
+| [Det-cord, Det-tape](#det-cord-det-tape) | DH1, RT |
 | [Eldar Plasma Grenade](#eldar-plasma-grenade) | DH2, RT |
 | [EMP Grenade](#emp-grenade) | DW |
 | [EMP Torpedo](#emp-torpedo) | DH1 |
@@ -109,17 +108,15 @@ sources:
 | [Minefield Round](#minefield-round) | RT, OW |
 | [Monoball Grenade](#monoball-grenade) | DW |
 | [Nail Bomb](#nail-bomb) | DH1 |
-| [Photon Flash Grenade](#photon-flash-grenade) | DH1, DH2, RT, DW, BC, OW |
+| [Photon Flash Grenade](#photon-flash-grenade) | DH1, DH2, RT, BC, OW |
 | [Photon Flash Round](#photon-flash-round) | OW |
 | [Photon Grenade](#photon-grenade) | DH2, RT |
 | [Plasma Grenade](#plasma-grenade) | RT |
-| [Psychotroke Grenade](#psychotroke-grenade) | DH2 |
+| [Psychotroke Grenade](#psychotroke-grenade) | DH1, DH2 |
 | [Psyk-Out Grenade](#psyk-out-grenade) | DH1, DH2, RT |
-| [Psykotroke Grenades](#psykotroke-grenades) | DH1 |
 | [Purity Round](#purity-round) | DH1 |
 | [Rad](#rad) | RT |
-| [Rad Grenade](#rad-grenade) | DH2, RT, BC |
-| [Rad Grenades](#rad-grenades) | DH1 |
+| [Rad Grenade](#rad-grenade) | DH1, DH2, RT, BC |
 | [Rad Missile](#rad-missile) | BC |
 | [Scare](#scare) | RT |
 | [Scatter Missile](#scatter-missile) | OW |
@@ -141,7 +138,7 @@ sources:
 | [Toxin](#toxin) | RT |
 | [Tube Charge](#tube-charge) | OW |
 | [Virus](#virus) | RT |
-| [Vortex Grenade](#vortex-grenade) | RT, DW |
+| [Vortex Grenade](#vortex-grenade) | RT |
 | [Web](#web) | RT |
 | [Web Grenade](#web-grenade) | DH2, BC |
 | [Web Missile](#web-missile) | RT |
@@ -228,7 +225,6 @@ _Source: OW Core Rulebook, p. 183 (described under “Anti-plant”)_
 | Source | Page | Class | Range | Dam | Pen | Special | Wt |
 |---|---|---|---|---|---|---|---|
 | DW ritesofbattle | 148 | Thrown | SBx3 | 3d10 E* | 0 | Blast (3) | 0.5 kg |
-| DW Living Errata v1-1 | 14 | Thrown | SBx3 | 3d10 E† | 0 | Blast (3) | 0.5 kg |
 
 ### Description
 
@@ -245,7 +241,6 @@ _Source: DW ritesofbattle, p. 137 (described under “Astartes Anti-plant Grenad
 | Source | Page | Class | Range | Dam | Pen | Special | Wt |
 |---|---|---|---|---|---|---|---|
 | DW ritesofbattle | 148 | — | — | 5d10 E* | 0 | Blast (5) | 1 kg |
-| DW Living Errata v1-1 | 14 | — | — | 5d10 E† | 0 | Blast (5) | 1 kg |
 
 ### Description
 
@@ -397,19 +392,8 @@ _No description in source._
 
 | Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|
+| DW markofthexenos (as “Blight Grenades”) | 127 | Thrown | SBx3 | 3d10+5 I | 0 | Blast (), Devastating (3), Toxic† | — | — |
 | BC Core Rulebook | 160 | Thrown | SBx3 | 2d10 E | 0 | Toxic (2), Blast (6) | .5 kg | Scarce |
-
-### Description
-
-Most commonly created using radioactive or biological waste, a Blight Grenade is a crude but deadly grenade which can poison an area and everything within it. These weapons are particularly popular amongst the followers of Nurgle, who delight in the use of poisons and contamination. These weapons ignore armour unless it is environmentally sealed. When used the cloud of noxious fumes and poisons remains in effect for 1d10 Rounds. Anyone entering the blast area takes 1d10 Energy damage with the Toxic Quality. Again, this damage ignores armour unless environmentally sealed.
-
-_Source: BC Core Rulebook, p. 160_
-
-## Blight Grenades
-
-| Source | Page | Class | Range | Dam | Pen | Special |
-|---|---|---|---|---|---|---|
-| DW markofthexenos | 127 | Thrown | SBx3 | 3d10+5 I | 0 | Blast (), Devastating (3), Toxic† |
 
 ### Description
 
@@ -417,12 +401,17 @@ Bloated and swollen with disease, the Plague Marines long to share their pathoge
 
 _Source: DW markofthexenos, p. 127_
 
+#### Black Crusade
+
+Most commonly created using radioactive or biological waste, a Blight Grenade is a crude but deadly grenade which can poison an area and everything within it. These weapons are particularly popular amongst the followers of Nurgle, who delight in the use of poisons and contamination. These weapons ignore armour unless it is environmentally sealed. When used the cloud of noxious fumes and poisons remains in effect for 1d10 Rounds. Anyone entering the blast area takes 1d10 Energy damage with the Toxic Quality. Again, this damage ignores armour unless environmentally sealed.
+
+_Source: BC Core Rulebook, p. 160_
+
 ## Blind Grenade
 
 | Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|
 | DH1 Core Rulebook (as “Blind”) | 132 | Thrown | SB×3 | — | 0 | Smoke | 0.5 kg | 25 | Scarce |
-| DH1 The Inquisitor's Handbook (as “Blind”) | 254 | Thrown | SB×3m | — | 0 | Smoke | 0.5 kg | 25 | Scarce |
 | RT Core Rulebook (as “Blind”) | 128 | Thrown | SBx3 | — | 0 | Smoke | 0.5 kg | — | Rare |
 | OW Core Rulebook | 184 | Thrown | SBx3 | 2d10 E | 0 | Smoke (3) | 0.5 kg | — | Scarce |
 | DH2 Core Rulebook | 158 | Thrown | SBx3 | — | 0 | Smoke (2) | 0.5 kg | — | Scarce |
@@ -546,7 +535,6 @@ _Source: DH2 Core Rulebook, p. 158 (described under “Choke”)_
 | Source | Page | Class | Range | Dam | Pen | Special | Wt |
 |---|---|---|---|---|---|---|---|
 | DW ritesofbattle | 148 | Thrown | SBx3 | 4d10 I | 3 | Concussive, Blast (3) | 0.5 kg |
-| DW Living Errata v1-1 | 14 | Thrown | SBx3 | 4d10 I | 3 | Concussive, Blast (3) | 0.5 kg |
 
 ### Description
 
@@ -559,7 +547,6 @@ _Source: DW ritesofbattle, p. 137 (described under “Concussion Grenades & Miss
 | Source | Page | Class | Range | Dam | Pen | Special | Wt |
 |---|---|---|---|---|---|---|---|
 | DW ritesofbattle | 148 | — | — | 6d10 I | 5 | Concussive, Blast (5) | 1 kg |
-| DW Living Errata v1-1 | 14 | — | — | 6d10 I | 5 | Concussive, Blast (5) | 1 kg |
 
 ### Description
 
@@ -572,7 +559,6 @@ _Source: DW ritesofbattle, p. 137 (described under “Concussion Grenades & Miss
 | Source | Page | Class | Range | Dam | Pen | Special | Wt |
 |---|---|---|---|---|---|---|---|
 | DW ritesofbattle | 148 | Thrown | SBx3 | Special | 3 | Blast (3) | 0.5 kg |
-| DW Living Errata v1-1 | 14 | Thrown | SBx3 | Special | 3 | Blast (3) | 0.5 kg |
 
 ### Description
 
@@ -592,15 +578,18 @@ Cyclonic missiles operate on a principle similar to their much larger cousins, t
 
 _Source: RT faithandcoin, p. 87_
 
-## Det-Cord and Tape
+## Det-cord, Det-tape
 
 | Source | Page | Wt | Cost | Availability |
 |---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 179 | 1 kg | 20 | Common |
+| DH1 The Inquisitor's Handbook (as “Det-Cord and Tape”) | 179 | 1 kg | 20 | Common |
+| RT intothestorm | 139 | 1 kg | — | Common |
 
 ### Description
 
-_No description in source._
+The two most common types of explosives timer used in the Imperial Guard due to their reliability and simplicity, often used in conjunction with tube-charges. The delay is set by either pealing back the tape or cutting the cord to the desired length. Both can be used as a low-grade explosive material in an emergency as well, inflicting 1d5 X Damage per kilogram used, and a blast radius of five metres per their weight in kilograms. Best Craftsmanship Detcord does 1d5+1 X damage, instead.
+
+_Source: RT intothestorm, p. 136_
 
 ## Eldar Plasma Grenade
 
@@ -658,7 +647,6 @@ _No description in source._
 | Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|
 | DH1 Core Rulebook | 132 | Thrown | SB×3 | 1d10+3 E | 6 | Blast (3) | 0.5 kg | 5 | Plentiful |
-| DH1 The Inquisitor's Handbook | 254 | Thrown | SB×3m | 1d10+3 E | 6 | Blast (3) | 0.5 kg | 5 | Plentiful |
 | OW Core Rulebook (as “Fire Bomb Grenade”) | 184 | Thrown | SBx3 | 1d10+3 E | 6 | Blast (3), Flame | 0.5 kg | — | Plentiful |
 | DH2 Core Rulebook | 158 | Thrown | SBx3 | 1d10+2 E | 0 | Blast (2), Flame | 0.5 kg | — | Plentiful |
 
@@ -701,7 +689,6 @@ _Source: BC Tome of Decay, p. 45_
 | Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|
 | DH1 Core Rulebook (as “Frag”) | 132 | Thrown | SB×3 | 2d10 X | 0 | Blast (4) | 0.5 kg | 10 | Common |
-| DH1 The Inquisitor's Handbook (as “Frag”) | 254 | Thrown | SB×3m | 2d10 X | 0 | Blast (4) | 0.5 kg | 10 | Common |
 | RT Core Rulebook (as “Frag”) | 128 | Thrown | SBx3 | 2d10 X | 0 | Blast (4) | 0.5 kg | — | Common |
 | DW finalsanction | 20 | — | SB x 3 | 2d10 | 0 | Blast (5) | — | — | — |
 | BC Core Rulebook | 160 | Thrown | SBx3 | 2d10 X | 0 | Blast (3) | .5 kg | — | Common |
@@ -745,7 +732,6 @@ _Source: DH2 Core Rulebook, p. 158_
 | Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|
 | DH1 The Inquisitor's Handbook | 178 | — | — | 2d10 X | 4 | Blast (6) | 0.5 kg | 75 | Average |
-| DH1 The Inquisitor's Handbook | 254 | — | — | 2d10 X | 4 | Blast (6) | 0.5 kg | 75 | Average |
 | RT Core Rulebook | 128 | — | — | 2d10 X | 4 | Blast (6) | 1 kg | — | Average |
 | BC Core Rulebook | 160 | — | — | 2d10+2 X | 2 | Blast (5), Devastating (1) | .5 kg | — | Average |
 | OW Core Rulebook | 184 | — | — | 2D10+2 X | 2 | Blast (5), | 0.5 kg | — | Average |
@@ -832,7 +818,6 @@ _Source: DH2 Enemies Without, p. 45_
 | Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|
 | DH1 Core Rulebook (as “Hallucinogen”) | 132 | Thrown | SB×3 | Special | 0 | — | 0.5 kg | 40 | Rare |
-| DH1 The Inquisitor's Handbook (as “Hallucinogen”) | 254 | Thrown | SB×3m | Special | 0 | — | 0.5 kg | 40 | Rare |
 | RT Core Rulebook (as “Hallucinogen”) | 128 | Thrown | SBx3 | — | 0 | — | 0.5 kg | — | Rare |
 | BC Core Rulebook | 160 | Thrown | SBx3 | — | 0 | Hallucinogenic (2), Blast (6) | .5 kg | — | Scarce |
 | OW Core Rulebook | 184 | Thrown | SBx3 | — | 0 | Hallucinogenic (2), Blast (6) | 0.5 kg | — | Scarce |
@@ -911,7 +896,6 @@ _Source: DH2 Core Rulebook, p. 158_
 | Source | Page | Class | Range | Dam | Pen | Special | Wt |
 |---|---|---|---|---|---|---|---|
 | DW ritesofbattle | 148 | Placed Explosive | 2m | 4d10+5 I | 3 | Blast | 2 kg |
-| DW Living Errata v1-1 | 14 | Placed Explosive | 2m | 3d10+9 I | 3 | Blast | 2 kg |
 
 ### Description
 
@@ -966,7 +950,6 @@ _No description in source._
 | Source | Page | Class | Range | Dam | Pen | Special | Wt |
 |---|---|---|---|---|---|---|---|
 | DW ritesofbattle | 148 | Thrown | SBx3 | ** | 0 | Blast (5) | 2 kg |
-| DW Living Errata v1-1 | 14 | Thrown | SBx3 | †† | 0 | Blast (5) | 2 kg |
 
 ### Description
 
@@ -1009,7 +992,6 @@ _No description in source._
 | Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|
 | DH1 Core Rulebook (as “Krak”) | 132 | Thrown | SB×3 | 2d10+4 X | 6 | — | 0.5 kg | 50 | Rare |
-| DH1 The Inquisitor's Handbook (as “Krak”) | 254 | Thrown | SB×3m | 2d10+4 X | 6 | — | 0.5 kg | 50 | Rare |
 | RT Core Rulebook (as “Krak”) | 128 | Thrown | SBx3 | 2d10+4 X | 6 | — | 0.5 kg | — | Rare |
 | DW finalsanction | 20 | — | SB x 3 | 3d10+4 | 6 | — | — | — | — |
 | BC Core Rulebook | 160 | Thrown | SBx3 | 2d10+4 X | 6 | Concussive (0) | .5 kg | — | Rare |
@@ -1057,7 +1039,6 @@ _Source: DH2 Core Rulebook, p. 158_
 | Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|
 | DH1 The Inquisitor's Handbook | 178 | — | — | 3d10+10 X | 10 | Blast (1) | 1.5 kg | 150 | Average |
-| DH1 The Inquisitor's Handbook | 254 | — | — | 3d10+10 X | 10 | Blast (1) | 1.5 kg | 150 | Average |
 | RT Core Rulebook | 128 | — | — | 3d10+10 X | 10 | Blast (1) | 1 kg | — | Scarce |
 | BC Core Rulebook | 160 | — | — | 3d10+8 X | 8 | Concussive (3), Proven (2) | .5 kg | — | Scarce |
 | OW Core Rulebook | 184 | — | — | 3d10+8 X | 8 | Concussive (3), Proven (2) | 0.5 kg | — | Scarce |
@@ -1176,7 +1157,6 @@ _Source: OW Hammer of The Emperor, p. 116_
 | DW ritesofbattle | 148 | 6d10+7 E | 15 | Blast (5) | 4 kg | — | — | 12 | — |
 | OW Core Rulebook | 202 | — | — | — | 12 kg | — | Very Rare | — | — |
 | DH2 Core Rulebook | 158 | 6d10 E | 12 | Blast (2), Flame, Melta | 12 kg | — | Very Rare | — | — |
-| DW Living Errata v1-1 | 14 | 5d10+7 E | 12 | Blast (5) | 4 kg | — | — | 12 | — |
 
 ### Description
 
@@ -1264,7 +1244,6 @@ Same text in: OW Core Rulebook p. 184.
 | Source | Page | Class | Range | Dam | Pen | Special | Wt |
 |---|---|---|---|---|---|---|---|
 | DW ritesofbattle | 148 | Thrown | SBx3 | 5d10+5 R | 6 | Blast (3), Tearing | 0.5 kg |
-| DW Living Errata v1-1 | 14 | Thrown | SBx3 | 4d10+8 R | 8 | Blast (3), Tearing | 0.5 kg |
 
 ### Description
 
@@ -1287,12 +1266,10 @@ _No description in source._
 | Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|
 | DH1 Core Rulebook (as “Photon Flash”) | 132 | Thrown | SB×3 | Special | 0 | — | 0.5 kg | 60 | Scarce |
-| DH1 The Inquisitor's Handbook (as “Photon Flash”) | 254 | Thrown | SB×3m | Special | 0 | — | 0.5 kg | 60 | Scarce |
 | RT Core Rulebook (as “Photon Flash”) | 128 | Thrown | SBx3 | Special | 0 | — | 0.5 kg | — | Rare |
 | BC Core Rulebook (as “Photon Flash”) | 160 | Thrown | SBx3 | — | 0 | Blast (10) | .5 kg | — | Rare |
 | OW Core Rulebook | 184 | Thrown | SBx3 | — | 0 | Blast (10) | 0.5 kg | — | Rare |
 | DH2 Core Rulebook | 158 | Thrown | SBx3 | — | 0 | Blast (6) | 0.5 kg | — | Rare |
-| DW Living Errata v1-1 | 12 | Thrown | SBx3 | Special | 0 | – | 0.5 kg | — | — |
 
 ### Description
 
@@ -1372,11 +1349,18 @@ _Source: RT Core Rulebook, p. 127_
 
 ## Psychotroke Grenade
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| DH2 Dark Heresy Second Edtiion - Enemies Within | 45 | Thrown | SBx3 | — | — | Blast (3), Hallucinogenic (4) | 1 kg | Rare |
+| Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| DH1 Daemon Hunter (as “Psykotroke Grenades”) | 68 | Thrown | SBx3m | † | † | Blast (3) | 1 kg | 500 | Rare |
+| DH2 Dark Heresy Second Edtiion - Enemies Within | 45 | Thrown | SBx3 | — | — | Blast (3), Hallucinogenic (4) | 1 kg | — | Rare |
 
 ### Description
+
+The nerve agent within these grenades is incredibly psychoreactive. The smallest amount can cause hallucinations or even a psychotic breakdown through its mere presence—there is no need to breathe it in. Thus, sealed suits are useless against it. Anyone in the blast radius of the grenade must pass a Hard (–20) Willpower Test or roll on the Hallucinogen Effect Table (see page 137 in the DARK HERESY rulebook). For every degree by which the victim fails the Willpower Test, add a +5 to the Hallucinogen Effect roll.
+
+_Source: DH1 Daemon Hunter, p. 69_
+
+#### Dark Heresy (2nd ed.)
 
 Psychotroke grenades release a pungent, sweet-smelling psychoreactive nerve agent considerably more potent than typical hallucinogen grenades. The special nature of the gas means that even environmentally-sealed armour offers no protection. Respirators and sealed armour grant no bonuses against these grenades. For every degree of failure on a Toughness test to resist the grenade’s effects, add +1 to the roll (to a maximum of 10) on Table 5–3: Hallucinogen Effects from page 146 of the DARK HERESY Core Rulebook.
 
@@ -1415,18 +1399,6 @@ These grenades disperse a cloud of psi-refractive particles thought to have been
 
 _Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 45_
 
-## Psykotroke Grenades
-
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|
-| DH1 Daemon Hunter | 68 | Thrown | SBx3m | † | † | Blast (3) | 1 kg | 500 | Rare |
-
-### Description
-
-The nerve agent within these grenades is incredibly psychoreactive. The smallest amount can cause hallucinations or even a psychotic breakdown through its mere presence—there is no need to breathe it in. Thus, sealed suits are useless against it. Anyone in the blast radius of the grenade must pass a Hard (–20) Willpower Test or roll on the Hallucinogen Effect Table (see page 137 in the DARK HERESY rulebook). For every degree by which the victim fails the Willpower Test, add a +5 to the Hallucinogen Effect roll.
-
-_Source: DH1 Daemon Hunter, p. 69_
-
 ## Purity Round
 
 | Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
@@ -1453,13 +1425,20 @@ _Source: RT hostileacquisitions, p. 52_
 
 ## Rad Grenade
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| RT faithandcoin | 87 | Thrown | SBx3 | 2d10 X | 0 | Blast (3), Toxic | 1 kg | Rare |
-| BC Tome of Decay | 45 | Thrown | SBx3 | 1d10 E | 0 | Blast (2), Irradiated (2) | 1 kg | Very Rare |
-| DH2 Dark Heresy Second Edtiion - Enemies Within | 45 | Thrown | SBx3 | 1d10 E | 0 | Blast (2) | 1 kg | Very Rare |
+| Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| DH1 Daemon Hunter (as “Rad Grenades”) | 68 | Thrown | SBx3m | 1d10 E | 0 | Blast (2) | 1 kg | 500 | Rare |
+| RT faithandcoin | 87 | Thrown | SBx3 | 2d10 X | 0 | Blast (3), Toxic | 1 kg | — | Rare |
+| BC Tome of Decay | 45 | Thrown | SBx3 | 1d10 E | 0 | Blast (2), Irradiated (2) | 1 kg | — | Very Rare |
+| DH2 Dark Heresy Second Edtiion - Enemies Within | 45 | Thrown | SBx3 | 1d10 E | 0 | Blast (2) | 1 kg | — | Very Rare |
 
 ### Description
+
+The tiny radioactive particles housed within this grenade create a cloud of dense radiation with such a miniscule duration that only those in the initial blast radius are affected. In addition to the damage dealt by the blast of radiation, a victim hit by the blast must pass a Hard (–20) Toughness Test or suffer 2d10 Toughness damage.
+
+_Source: DH1 Daemon Hunter, p. 69_
+
+#### Rogue Trader
 
 Rad grenades expose those caught in their blast to a shower of crippling radiation. Though the radioactive particles have a half-life of mere milliseconds, allowing the thrower to charge into close combat without exposing himself to the contamination, those struck by the initial blast quickly feel the debilitating effects of the radiation. In addition to the Damage dealt by the explosion, each living target within the rad grenade’s blast radius must make a Challenging (+0) Toughness Test with a –5 penalty for every point of Damage it suffers. If it fails, it suffers 1d10 Toughness Damage, plus 2 additional Toughness Damage per Degree of Failure he suffers on the Test.
 
@@ -1476,18 +1455,6 @@ _Source: BC Tome of Decay, p. 45_
 Difficult to ind or manufacture, rad grenades contain radioactive particles that blink out of existence within a second of release. Despite their short-term effects, the damage caused is often enough to leave the toughest of foes gasping as radiation saps their vitality. When a character is struck by an attack from this weapon (whether or not he suffers damage), he must immediately make a Hard (–20) Toughness test or suffer 2d10 Toughness damage.
 
 _Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 45_
-
-## Rad Grenades
-
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|
-| DH1 Daemon Hunter | 68 | Thrown | SBx3m | 1d10 E | 0 | Blast (2) | 1 kg | 500 | Rare |
-
-### Description
-
-The tiny radioactive particles housed within this grenade create a cloud of dense radiation with such a miniscule duration that only those in the initial blast radius are affected. In addition to the damage dealt by the blast of radiation, a victim hit by the blast must pass a Hard (–20) Toughness Test or suffer 2d10 Toughness damage.
-
-_Source: DH1 Daemon Hunter, p. 69_
 
 ## Rad Missile
 
@@ -1700,7 +1667,6 @@ _No description in source._
 | Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|
 | DH1 The Inquisitor's Handbook (as “Stun”) | 178 | Thrown | SB×3m | special | 0 | Blast (3) | 0.2 kg | 40 | Scarce |
-| DH1 The Inquisitor's Handbook (as “Stun”) | 254 | Thrown | SB×3m | Special | 0 | Blast (3) | 0.2 kg | 40 | Scarce |
 | RT Core Rulebook (as “Stun”) | 128 | Thrown | SBx3 | — | 0 | Blast (3) | 0.2 kg | — | Scarce |
 | BC Core Rulebook | 160 | Thrown | SBx3 | — | 0 | Blast (3), Concussive (2) | .5 kg | — | Common |
 | OW Core Rulebook | 184 | Thrown | SBx3 | — | 0 | Blast (3), Concussive (2) | 0.5 kg | — | Common |
@@ -1815,7 +1781,6 @@ _Source: RT Core Rulebook, p. 127_
 | Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|
 | RT faithandcoin | 87 | Thrown | SBx3 | — | 0 | Blast (3) | 1.5 kg | Near Unique |
-| DW Living Errata v1-1 | 12 | Thrown | SBx3 | Special | 0 | – | 1 kg | — |
 
 ### Description
 

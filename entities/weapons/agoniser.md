@@ -3,11 +3,13 @@ title: "Agoniser"
 slug: agoniser
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
-lines: [dh2]
-tags: [weapon, line-dh2]
+updated: 2026-12-21
+lines: [rt, dh2]
+tags: [weapon, line-rt, line-dh2]
 sources:
+  - "rt/rt-intothestorm p124"
   - "dh2/dh2-enemies-without p48"
+aliases: ["Agonizer"]
 class: ["Melee"]
 ---
 
@@ -17,9 +19,16 @@ class: ["Melee"]
 
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| RT intothestorm (as “Agonizer”) | 124 | Melee | — | — | 1d10+3 E | 6 | — | — | Tearing, Shocking | 8 kg | Very Rare |
 | DH2 Enemies Without | 48 | Melee | 3m | – | 1d10+3 E | 6 | – | – | Flexible, Power Field, Tearing, Shocking | 2 kg | Extremely Rare |
 
 ## Description
+
+One of the favoured melee weapons of the vicious Eldar pirates is the Agonizer, a deliberately cruel device often worn as a gauntlet or used as a whip. It acts similarly to a shock weapon, but the energy inflicted on the enemy can bleed through armour easily, causing even more intense pain and physical trauma. Even the mightiest of warriors can be brought low when in the grip of such a weapon.
+
+_Source: RT intothestorm, p. 125_
+
+### Dark Heresy (2nd ed.)
 
 A weapon capable of inflicting unrelenting torment, the agoniser usually takes the form of a barbed whip made from an unknown xenos material. Rare even in the hands of the most Radical Inquisitors or their most vicious of Acolytes, it overloads a target’s nervous systems with each cruel lash, inflicting gruesome neural damage regardless of the target’s size or protection. When a character suffers Critical damage from an attack with a Best craftsmanship agoniser, his Perception characteristic is also permanently reduced by 1d5.
 

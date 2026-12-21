@@ -34,6 +34,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 from build_item_pages import (BATTLESUIT_SUFFIX, LINE_NAMES, LINE_SHORT, book_short, clean_name,  # noqa: E402
                               desc_lines, slugify, word_sim)
+from page_io import write_page  # noqa: E402
 
 PAGE_RE = re.compile(r"^<!-- page (\d+) -->$")
 MODEL_RE = re.compile(r"\bXV\d+(?:[–-]\d+)?\b")
@@ -471,7 +472,7 @@ def main() -> int:
         rec, chapter, p0, p1 = systems_page
         text, sys_anchors = render_systems_page(rec, chapter, p0, p1, today)
         (args.out / "armour").mkdir(parents=True, exist_ok=True)
-        (args.out / "armour" / sys_path).write_text(text)
+        write_page(args.out / "armour" / sys_path, text)
     linker = Linker(weapons, sys_anchors)
 
     mounted: dict[str, list[tuple[str, str]]] = {}     # weapon page path -> [(suit name, suit path)]
@@ -566,7 +567,7 @@ def main() -> int:
                         mounted.setdefault(hit[1], []).append((f"{name} ({label(erec)})", f"../armour/{slug}.md"))
                 out += ["**Weapons:** " + ", ".join(links), ""]
             out += render_rules(merged, "###")
-        (args.out / "armour" / f"{slug}.md").write_text("\n".join(out).rstrip() + "\n")
+        write_page(args.out / "armour" / f"{slug}.md", "\n".join(out).rstrip() + "\n")
 
     # weapon pages: "Mounted on" back-links, systems link
     for title, path in weapons.items():

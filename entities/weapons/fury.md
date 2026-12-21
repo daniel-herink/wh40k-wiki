@@ -3,12 +3,11 @@ title: "Fury"
 slug: fury
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-21
 lines: [dh1]
 tags: [weapon, line-dh1, no-description]
 sources:
   - "dh1/dh1-the-inquisitor-s-handbook p178"
-  - "dh1/dh1-the-inquisitor-s-handbook p252"
 class: ["Pistol"]
 ---
 
@@ -19,7 +18,6 @@ class: ["Pistol"]
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DH1 The Inquisitor's Handbook | 178 | Pistol | 20m | S/2/5 | 1d10+2 E | 0 | 30 | Full | Reliable | 1.5 kg | 100 | Scarce |
-| DH1 The Inquisitor's Handbook | 252 | Pistol | 20m | S/2/5 | 1d10+2 E | 0 | 30 | Full | Reliable | 1.5 kg | 100 | Scarce |
 
 ## Description
 

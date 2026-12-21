@@ -3,14 +3,13 @@ title: "Kraken Tooth Dagger"
 slug: kraken-tooth-dagger
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-21
 lines: [dh1, rt]
 tags: [weapon, line-dh1, line-rt]
 sources:
   - "dh1/dh1-the-inquisitor-s-handbook p164"
-  - "dh1/dh1-the-inquisitor-s-handbook p256"
   - "rt/rt-corerulebook p132"
-class: ["Melee", "Melee or Thrown", "Melee/Thrown"]
+class: ["Melee or Thrown", "Melee/Thrown"]
 ---
 
 # Kraken Tooth Dagger
@@ -20,7 +19,6 @@ class: ["Melee", "Melee or Thrown", "Melee/Thrown"]
 | Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|
 | DH1 The Inquisitor's Handbook | 164 | Melee or Thrown | 5m | 1d5+1 R | 1 | Primitive | 0.4 kg | 200 | Rare |
-| DH1 The Inquisitor's Handbook | 256 | Melee | 5m | 1d5+1 R | 1 | – | 0.4 kg | 200 | Rare |
 | RT Core Rulebook | 132 | Melee/Thrown | 5m | 1d5+1 R | 1 | Primitive | 0.4 kg | — | Extremely Rare |
 
 ## Description

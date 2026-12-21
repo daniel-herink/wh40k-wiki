@@ -3,12 +3,11 @@ title: "Great Weapon"
 slug: great-weapon
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-21
 lines: [dh1, rt, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-bc, line-ow, line-dh2]
 sources:
   - "dh1/dh1-core-rulebook p140"
-  - "dh1/dh1-the-inquisitor-s-handbook p255"
   - "rt/rt-corerulebook p132"
   - "bc/bc-core-rulebook p166"
   - "ow/ow-core-rulebook p186"
@@ -24,7 +23,6 @@ class: ["Melee"]
 | Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|
 | DH1 Core Rulebook | 140 | Melee | — | 2d10 R | 2 | Primitive, Unwieldy | 7 kg | 70 | Scarce |
-| DH1 The Inquisitor's Handbook | 255 | Melee | — | 2d10 R | 2 | Primitive, Unwieldy | 7 kg | 70 | Scarce |
 | RT Core Rulebook | 132 | Melee | — | 2d10 R | 0 | Primitive, Unbalanced | 7 kg | — | Scarce |
 | BC Core Rulebook | 166 | Melee | — | 2d10 | 0 | Unbalanced | 7 kg | — | Scarce |
 | OW Core Rulebook | 186 | Melee | — | 2d10 R | 0 | Ogryn-Proof, Unbalanced | 7 kg | — | Scarce |

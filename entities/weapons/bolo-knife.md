@@ -3,12 +3,11 @@ title: "Bolo Knife"
 slug: bolo-knife
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-21
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
   - "dh1/dh1-the-inquisitor-s-handbook p125"
-  - "dh1/dh1-the-inquisitor-s-handbook p255"
 class: ["Melee"]
 ---
 
@@ -19,7 +18,6 @@ class: ["Melee"]
 | Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|
 | DH1 The Inquisitor's Handbook | 125 | Melee | — | 2d5 R | 2 | — | 2 kg | 50 | Rare |
-| DH1 The Inquisitor's Handbook | 255 | Melee | — | 2d5 R | 2 | — | 2 kg | 50 | Rare |
 
 ## Description
 

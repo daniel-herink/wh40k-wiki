@@ -3,13 +3,12 @@ title: "Burst Cannon (Tau Battlesuit)"
 slug: burst-cannon-tau-battlesuit
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
-lines: [rt, dw]
-tags: [weapon, line-rt, line-dw]
+updated: 2026-12-21
+lines: [rt]
+tags: [weapon, line-rt]
 sources:
   - "rt/rt-taucharacterguide p36"
   - "rt/rt-twilight-crusade p77"
-  - "dw/dw-living-errata-v1-1 p12"
 aliases: ["Burst Cannon"]
 class: ["Basic"]
 ---
@@ -18,11 +17,10 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT taucharacterguide (as “Burst Cannon”) | 36 | Basic | 60m | –/3/6 | 2d10+3 E | 4 | 40 | 2 Full | — | 15 kg | Very Rare |
-| RT Twilight Crusade (as “Burst Cannon”) | 77 | Basic | 60m | –/3/6 | 2d10+3 E | 4 | 40 | 2 Full | — | — | — |
-| DW Living Errata v1-1 (as “Burst Cannon”) | 12 | Basic | 60m | –/–/10 | 1d10+12 E | 4 | — | — | Arm Weapon Mounting | — | — |
+| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| RT taucharacterguide (as “Burst Cannon”) | 36 | Basic | 60m | –/3/6 | 2d10+3 E | 4 | 40 | 2 Full | 15 kg | Very Rare |
+| RT Twilight Crusade (as “Burst Cannon”) | 77 | Basic | 60m | –/3/6 | 2d10+3 E | 4 | 40 | 2 Full | — | — |
 
 ## Mounted on
 

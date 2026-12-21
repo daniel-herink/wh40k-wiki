@@ -3,12 +3,11 @@ title: "Vivisector"
 slug: vivisector
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-21
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
   - "dh1/dh1-the-inquisitor-s-handbook p136"
-  - "dh1/dh1-the-inquisitor-s-handbook p255"
 class: ["Exotic"]
 ---
 
@@ -19,7 +18,6 @@ class: ["Exotic"]
 | Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|
 | DH1 The Inquisitor's Handbook | 136 | Exotic | — | 1d5+5 R | 0 | Tearing, Unwieldy | 1.5 kg | 650 | Rare |
-| DH1 The Inquisitor's Handbook | 255 | Exotic | — | 1d5+5 R | 0 | Tearing, Unwieldy | 1.5 kg | 650 | Rare |
 
 ## Description
 

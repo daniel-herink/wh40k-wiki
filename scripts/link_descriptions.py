@@ -355,7 +355,10 @@ def collect(paras, i):
             break
         pieces.append(p["body"])
         k += 1
-    text = " ".join(x for x in pieces if x).strip()
+    return trim_trailer(" ".join(x for x in pieces if x).strip())
+
+
+def trim_trailer(text: str) -> str:
     # a table caption or footer that flowed into the same column ends the description:
     # "...gangs and criminals. Table 5–7: Ranged Weapons (cont)" / "...Chapter V: armoury"
     # A caption can land mid-sentence ("the name given Table 5-8: Melee Weapons"), so it is cut wherever it appears,
@@ -419,7 +422,7 @@ def link_book(rec, raw_dir: Path, window: int, manual_links: dict | None = None)
                     print(f"  WARNING manual description not found: {rec['slug']} {name!r}: "
                           f"p{manual['page']} {manual['starts_with']!r}", file=sys.stderr)
                 else:
-                    text = collect(paras, j) if manual.get("follow") else paras[j]["body"].strip()
+                    text = collect(paras, j) if manual.get("follow") else trim_trailer(paras[j]["body"].strip())
                     e.update(match="manual", page=paras[j]["page"], heading=None, text=text, chars=len(text))
             out.append(e)
     (d / "tables" / f"{rec['slug']}-descriptions.json").write_text(

@@ -1,0 +1,7 @@
+{
+  "_comment": "Pages whose tables only reprint items printed elsewhere (user decision). Their rows are not used as sources; an item found ONLY on such a page is kept and listed in logs/reprint_only_items.txt for review. Pages are the tables' page numbers (PDF page).",
+  "dh1-the-inquisitor-s-handbook": {
+    "pages": [251, 252, 253, 254, 255, 256],
+    "reason": "Appendix 'Collected Weapon Tables' (book p250 on): reprints weapon tables from the DH1 core rulebook and this book"
+  }
+}

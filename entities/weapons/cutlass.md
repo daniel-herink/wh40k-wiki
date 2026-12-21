@@ -3,12 +3,11 @@ title: "Cutlass"
 slug: cutlass
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-21
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
   - "dh1/dh1-the-inquisitor-s-handbook p100"
-  - "dh1/dh1-the-inquisitor-s-handbook p255"
 class: ["Melee"]
 ---
 
@@ -19,7 +18,6 @@ class: ["Melee"]
 | Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|
 | DH1 The Inquisitor's Handbook | 100 | Melee | — | 1d10 R | 0 | Primitive, Unbalanced | 3 kg | 10 | Common |
-| DH1 The Inquisitor's Handbook | 255 | Melee | — | 1d10 R | 0 | Primitive, Unbalanced | 3 kg | 10 | Common |
 
 ## Description
 

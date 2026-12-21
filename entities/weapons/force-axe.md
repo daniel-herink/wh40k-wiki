@@ -3,12 +3,11 @@ title: "Force Axe"
 slug: force-axe
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-21
 lines: [dh1, rt, ow]
 tags: [weapon, line-dh1, line-rt, line-ow]
 sources:
   - "dh1/dh1-the-inquisitor-s-handbook p189"
-  - "dh1/dh1-the-inquisitor-s-handbook p255"
   - "rt/rt-intothestorm p127"
   - "ow/ow-hammer-of-the-emperor p118"
 class: ["Melee"]
@@ -21,7 +20,6 @@ class: ["Melee"]
 | Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|
 | DH1 The Inquisitor's Handbook | 189 | Melee | — | 1d10+3 R | 2 | Special, Unbalanced | 4.5 kg | 4,000 | Very Rare |
-| DH1 The Inquisitor's Handbook | 255 | Melee | — | 1d10+3 R | 2 | Special, Unbalanced | 4.5 kg | 4,000 | Very Rare |
 | RT intothestorm | 127 | Melee | — | 1d10+3 R | 3 | Force, Unbalanced | 8 kg | — | Near Unique |
 | OW Hammer of The Emperor | 118 | Melee | — | 1d10+3 R | 2 | Force, Unbalanced | 6.5 kg | — | Near Unique |
 

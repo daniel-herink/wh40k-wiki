@@ -3,12 +3,11 @@ title: "Chimera Pistol Sword"
 slug: chimera-pistol-sword
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-21
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
   - "dh1/dh1-the-inquisitor-s-handbook p164"
-  - "dh1/dh1-the-inquisitor-s-handbook p255"
 class: ["Melee"]
 ---
 
@@ -19,7 +18,6 @@ class: ["Melee"]
 | Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|
 | DH1 The Inquisitor's Handbook | 164 | Melee | — | 1d10+1 R | 2 | Primitive | 3.5 kg | 130 | Scarce |
-| DH1 The Inquisitor's Handbook | 255 | Melee | — | 1d10+1 R | 2 | — | 3.5 kg | 130 | Scarce |
 
 ## Description
 

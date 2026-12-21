@@ -3,12 +3,11 @@ title: "Bulkhead Cutters"
 slug: bulkhead-cutters
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-21
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
   - "dh1/dh1-the-inquisitor-s-handbook p164"
-  - "dh1/dh1-the-inquisitor-s-handbook p255"
 class: ["Melee"]
 ---
 
@@ -19,7 +18,6 @@ class: ["Melee"]
 | Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|
 | DH1 The Inquisitor's Handbook | 164 | Melee | — | 1d10+3 R | 6 | Tearing, Unwieldy | 6 kg | 75 | Average |
-| DH1 The Inquisitor's Handbook | 255 | Melee | — | 1d10+3 R | 6 | Tearing, Unwieldy | 6 kg | 75 | Average |
 
 ## Description
 
@@ -30,4 +28,3 @@ _Source: DH1 The Inquisitor's Handbook, p. 163_
 ## Table notes
 
 - † Two hands required. (DH1 The Inquisitor's Handbook, p. 164)
-- † This weapon requires two hands to use. (DH1 The Inquisitor's Handbook, p. 255)

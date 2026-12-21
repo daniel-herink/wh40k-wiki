@@ -19,5 +19,12 @@
   "page": 12,
   "starts_with": "Incubi traditionally wield great two-handed swords called klaives",
   "note": "same paragraph: demiklaives that can be joined together into a massive greatsword"
+ },
+ {
+  "slug": "rt-edgeoftheabyss",
+  "name": "Æther Lance",
+  "page": 80,
+  "starts_with": "Often confused with the elegance of Eldar technology",
+  "note": "the 'Æther Blades' section describes both Stryxis weapons in the p80 table (user review: the lance's description is in RT Edge of the Abyss)"
  }
 ]

@@ -3,26 +3,24 @@ title: "Plasma Rifle (Tau Battlesuit)"
 slug: plasma-rifle-tau-battlesuit
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
-lines: [rt, dw]
-tags: [weapon, line-rt, line-dw]
+updated: 2026-12-21
+lines: [rt]
+tags: [weapon, line-rt]
 sources:
   - "rt/rt-taucharacterguide p36"
   - "rt/rt-twilight-crusade p77"
-  - "dw/dw-living-errata-v1-1 p12"
 aliases: ["Plasma Rifle"]
-class: ["Basic", "Heavy"]
+class: ["Heavy"]
 ---
 
 # Plasma Rifle (Tau Battlesuit)
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT taucharacterguide (as “Plasma Rifle”) | 36 | Heavy | 90m | S/2/4 | 2d10+4 E | 10 | 16 | Full | — | 15 kg | Extremely Rare |
-| RT Twilight Crusade (as “Plasma Rifle”) | 77 | Heavy | 90m | S/2/4 | 2d10+4 E | 10 | 16 | Full | — | — | — |
-| DW Living Errata v1-1 (as “Plasma Rifle”) | 12 | Basic | 90m | S/2/– | 2d10+9 E | 10 | — | — | Arm Weapon Mounting, Tearing | — | — |
+| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| RT taucharacterguide (as “Plasma Rifle”) | 36 | Heavy | 90m | S/2/4 | 2d10+4 E | 10 | 16 | Full | 15 kg | Extremely Rare |
+| RT Twilight Crusade (as “Plasma Rifle”) | 77 | Heavy | 90m | S/2/4 | 2d10+4 E | 10 | 16 | Full | — | — |
 
 ## Mounted on
 

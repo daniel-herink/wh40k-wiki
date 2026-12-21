@@ -3,12 +3,11 @@ title: "Trophy Knife"
 slug: trophy-knife
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-21
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
   - "dh1/dh1-the-inquisitor-s-handbook p181"
-  - "dh1/dh1-the-inquisitor-s-handbook p256"
 class: ["Melee"]
 ---
 
@@ -19,7 +18,6 @@ class: ["Melee"]
 | Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|
 | DH1 The Inquisitor's Handbook | 181 | Melee | — | 1d5+1 R | 1 | Balanced, Primitive | 0.3 kg | 700 | Very Rare |
-| DH1 The Inquisitor's Handbook | 256 | Melee | — | 1d5+1 R | 1 | Balanced, Primitive | 0.5 kg | 775 | Very Rare |
 
 ## Description
 

@@ -3,13 +3,12 @@ title: "Shock Staff"
 slug: shock-staff
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-21
 lines: [dh1, rt]
 tags: [weapon, line-dh1, line-rt]
 sources:
   - "dh1/dh1-daemon-hunter p71"
   - "dh1/dh1-the-inquisitor-s-handbook p164"
-  - "dh1/dh1-the-inquisitor-s-handbook p256"
   - "rt/rt-corerulebook p132"
 class: ["Melee"]
 ---
@@ -22,7 +21,6 @@ class: ["Melee"]
 |---|---|---|---|---|---|---|---|---|---|
 | DH1 Daemon Hunter | 71 | Melee | — | 1d10 I | 0 | Shocking | 4 kg | 250 | Scarce |
 | DH1 The Inquisitor's Handbook | 164 | Melee | — | 1d5+1 I | 2 | Shocking | 2 kg | 100 | Average |
-| DH1 The Inquisitor's Handbook | 256 | Melee | — | 1d5+1 I | 2 | Shocking | 2 kg | 100 | Average |
 | RT Core Rulebook | 132 | Melee | — | 1d5+3 I | 0 | Shocking | 2 kg | — | Rare |
 
 ## Description
@@ -46,4 +44,3 @@ _Source: RT Core Rulebook, p. 133_
 ## Table notes
 
 - † Two hands required. (DH1 The Inquisitor's Handbook, p. 164)
-- † This weapon requires two hands to use. (DH1 The Inquisitor's Handbook, p. 256)

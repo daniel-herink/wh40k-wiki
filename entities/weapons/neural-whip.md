@@ -3,12 +3,11 @@ title: "Neural Whip"
 slug: neural-whip
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-21
 lines: [dh1, rt, bc]
 tags: [weapon, line-dh1, line-rt, line-bc]
 sources:
   - "dh1/dh1-the-inquisitor-s-handbook p164"
-  - "dh1/dh1-the-inquisitor-s-handbook p256"
   - "rt/rt-intothestorm p124"
   - "bc/bc-core-rulebook p165"
 class: ["Melee"]
@@ -21,7 +20,6 @@ class: ["Melee"]
 | Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|
 | DH1 The Inquisitor's Handbook | 164 | Melee | 3m | 1d10+1 E | 0 | Flexible, Shocking | 4 kg | 500 | Rare |
-| DH1 The Inquisitor's Handbook | 256 | Melee | 3m | 1d10+1 E | 0 | Flexible, Shocking | 4 kg | 500 | Rare |
 | RT intothestorm | 124 | Melee | 3m | 1d10+1 R | 0 | Flexible, Shocking | 4 kg | — | Rare |
 | BC Core Rulebook | 165 | Melee | 3m | 1d10+1 R | 0 | Flexible, Shocking | 4 kg | — | Rare |
 

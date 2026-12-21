@@ -3,13 +3,12 @@ title: "Heavy Flamer"
 slug: heavy-flamer
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-21
 lines: [dh1, bc, ow, dh2]
 tags: [weapon, line-dh1, line-bc, line-ow, line-dh2]
 sources:
   - "dh1/dh1-blood-of-martyrs p115"
   - "dh1/dh1-the-inquisitor-s-handbook p178"
-  - "dh1/dh1-the-inquisitor-s-handbook p251"
   - "bc/bc-core-rulebook p156"
   - "ow/ow-core-rulebook p176"
   - "dh2/dh2-core-rulebook p153"
@@ -24,7 +23,6 @@ class: ["Heavy"]
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DH1 Blood of Martyrs | 115 | Heavy | 30m | S/—/— | 2d10+4 E | 4 | 10 | 2 Full | Flame | 45 kg | 1,000 | Rare |
 | DH1 The Inquisitor's Handbook | 178 | Heavy | 30m | S/–/– | 2d10+4 E | 4 | 10 | 2 Full | Flame | 45 kg | 1,000 | Rare |
-| DH1 The Inquisitor's Handbook | 251 | Heavy | 30m | S/–/– | 2d10+4 E | 4 | 10 | 2 Full | Flame | 45 kg | 1,000 | Rare |
 | BC Core Rulebook | 156 | Heavy | 30m | S/–/– | 1d10+8E | 5 | 10 | 2 Full | Flame, Spray | 20 kg | — | Rare |
 | OW Core Rulebook | 176 | Heavy | 30m | S/–/– | 1d10+5 E | 4 | 10 | 2 Full | Flame, Spray | 45 kg | — | Rare |
 | DH2 Core Rulebook | 153 | Heavy | 30m | S/–/– | 1d10+5 E | 4 | 10 | 2 Full | Flame, Spray | 45 kg | — | Rare |

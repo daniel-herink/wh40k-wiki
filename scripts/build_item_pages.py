@@ -40,6 +40,9 @@ import sys
 from collections import defaultdict
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from page_io import snapshot, write_page  # noqa: E402
+
 LINE_ORDER = ["dh1", "rt", "dw", "bc", "ow", "dh2"]          # publication order of the core lines
 LINE_NAMES = {"dh1": "Dark Heresy (1st ed.)", "dh2": "Dark Heresy (2nd ed.)", "rt": "Rogue Trader",
               "dw": "Deathwatch", "bc": "Black Crusade", "ow": "Only War"}
@@ -75,6 +78,9 @@ GRENADE_NAME_RE = re.compile(r"\b(grenade|missile|bomb|charge|round|shell)s?\b",
 def clean_name(name: str) -> str:
     name = re.sub(r"[†‡*]+", "", name)
     name = name.replace("’", "'")
+    # Æ/æ ligature -> Ae/ae (user decision: "Æther Lance" is "Aether Lance"); the printed form stays in the
+    # stats table's "(as …)" label and the page's aliases
+    name = name.replace("Æ", "Ae").replace("æ", "ae")
     return " ".join(name.split()).strip(" ,;")
 
 
@@ -232,12 +238,19 @@ def gear_category(title: str, name: str, kind: str) -> tuple[str, str]:
 
 # ─── collect ────────────────────────────────────────────────────────────────────────────────────────────────
 
-def collect(manifest, raw_dir: Path, only, aliases):
+def collect(manifest, raw_dir: Path, only, aliases, skip_pages=None):
+    skip_pages = skip_pages or {}
     items: dict[tuple[str, str], dict] = {}
     book_meta = {}
     for rec in manifest:
         if not rec["include"] or (only and rec["slug"] not in only):
             continue
+        # errata documents are not entity sources (user decision): they reprint or revise stat lines printed in
+        # the real books (DW Living Errata p10 on: optional "fewer dice" weapon tables). Their rows are treated
+        # like reprint pages below: dropped where the item is printed in a real book, kept (and logged) where
+        # the errata is the only place it appears (DW Living Errata p12 Tyranid weapons). Attaching errata to the
+        # original entities as corrections / alternative rules is held until after the fan books.
+        errata = rec["book_type"] == "errata"
         d = raw_dir / rec["line"] / rec["slug"]
         tj, dj, md = (d / "tables" / f"{rec['slug']}-tables.json", d / "tables" / f"{rec['slug']}-descriptions.json",
                       d / f"{rec['slug']}-full.md")
@@ -268,6 +281,7 @@ def collect(manifest, raw_dir: Path, only, aliases):
                 name = clean_name(raw_name)
                 if not name or len(name) > 70:
                     continue
+                printed = " ".join(re.sub(r"[†‡*]+", "", raw_name).replace("’", "'").split()).strip(" ,;")
                 canon = aliases.get(name, aliases.get(norm_key(name), name))
                 # a section label that is itself a table title ("Table 13–2: Tau Weapons", printed inside the
                 # table box on DW Living Errata p12) names this row's table better than the page-level guess
@@ -280,21 +294,32 @@ def collect(manifest, raw_dir: Path, only, aliases):
                 cat = gear_category(row_title, name, kind) if key[0] == "gear" else None
                 it = items.setdefault(key, {"name": canon, "kind": kind, "category": cat, "appearances": [],
                                             "names_seen": set()})
-                it["names_seen"].add(name)
+                it["names_seen"].add(printed)
                 if cat and not it["category"]:
                     it["category"] = cat
                 e = descs.get((ti, ri), {})
                 it["appearances"].append({
+                    "reprint": errata or t["page"] in skip_pages.get(rec["slug"], ()),
                     "line": rec["line"], "slug": rec["slug"], "authority": rec["authority"],
                     "priority": rec["priority"], "book_type": rec["book_type"], "page": t["page"],
                     "table_title": row_title, "section": r.get("section"), "cells": norm_cells(r["cells"], t["header"]),
-                    "name_in_book": name, "footnotes": t.get("footnotes", []), "corrected": r.get("corrected", {}),
+                    "name_in_book": printed, "footnotes": t.get("footnotes", []), "corrected": r.get("corrected", {}),
                     "desc": e.get("text") if e.get("match") else None, "desc_page": e.get("page"),
                     "desc_match": e.get("match"), "desc_heading": e.get("heading"),
                     "cat_text": e.get("category_text"), "cat_heading": e.get("category_heading"),
                     "cat_page": e.get("category_page"),
                 })
-    return items, book_meta
+    # reprint pages (data/reprint_pages.json): drop those appearances when the item is printed anywhere else; an
+    # item seen ONLY on a reprint page is kept (user decision) and reported for review
+    reprint_only = []
+    for key, it in list(items.items()):
+        real = [a for a in it["appearances"] if not a["reprint"]]
+        if real:
+            it["appearances"] = real
+        elif it["appearances"]:
+            a = it["appearances"][0]
+            reprint_only.append(f"{it['name']}  ({a['slug']} p{a['page']})")
+    return items, book_meta, reprint_only
 
 
 def source_label(a, book_meta) -> str:
@@ -328,7 +353,7 @@ def stats_table(item, book_meta, cols_all) -> list[str]:
     corr_notes = []
     for a in sorted(item["appearances"], key=order_key):
         src = source_label(a, book_meta)
-        if norm_key(a["name_in_book"]) != norm_key(item["name"]):
+        if norm_key(a["name_in_book"]) != norm_key(item["name"]) or "Æ" in a["name_in_book"] or "æ" in a["name_in_book"]:
             src += f" (as “{a['name_in_book']}”)"
         vals = []
         for c in used:
@@ -439,9 +464,9 @@ def frontmatter(item, slug, page_type, book_meta, today, extra=None) -> list[str
           f"lines: [{', '.join(lines)}]",
           f"tags: [{', '.join([page_type] + [f'line-{l}' for l in lines] + (['no-description'] if not has_desc else []))}]",
           "sources:"] + [f"  - \"{s}\"" for s in srcs]
-    aka = sorted(n for n in item["names_seen"] if norm_key(n) != norm_key(item["name"]))
+    aka = sorted(n for n in item["names_seen"] if norm_key(n) != norm_key(item["name"]) or n != clean_name(n))
     if aka:
-        fm.append(f"aliases: [{', '.join(json.dumps(n) for n in aka)}]")
+        fm.append(f"aliases: [{', '.join(json.dumps(n, ensure_ascii=False) for n in aka)}]")
     if extra:
         fm += extra
     fm.append("---")
@@ -485,6 +510,8 @@ def main() -> int:
     ap.add_argument("--raw-dir", type=Path, required=True)
     ap.add_argument("--out", type=Path, required=True)
     ap.add_argument("--aliases", type=Path, default=Path("data/aliases.json"))
+    ap.add_argument("--reprint-pages", type=Path, default=Path("data/reprint_pages.json"))
+    ap.add_argument("--not-duplicates", type=Path, default=Path("data/not_duplicates.json"))
     ap.add_argument("--only", nargs="*")
     ap.add_argument("--clean", action="store_true", help="delete generated dirs first")
     ap.add_argument("--review", type=Path, default=Path("logs/item_merge_review.txt"))
@@ -495,10 +522,19 @@ def main() -> int:
     aliases.pop("_comment", None)
     aliases = {**aliases, **{norm_key(k): v for k, v in aliases.items()}}
     manifest = json.loads(args.manifest.read_text())
-    items, book_meta = collect(manifest, args.raw_dir, args.only, aliases)
+    rp = json.loads(args.reprint_pages.read_text()) if args.reprint_pages.exists() else {}
+    skip_pages = {k: set(v["pages"]) for k, v in rp.items() if not k.startswith("_")}
+    items, book_meta, reprint_only = collect(manifest, args.raw_dir, args.only, aliases, skip_pages)
+    args.review.parent.mkdir(parents=True, exist_ok=True)
+    (args.review.parent / "reprint_only_items.txt").write_text(
+        "Items found only on reprint pages (data/reprint_pages.json) or only in errata documents. Kept as\n"
+        "entities; check they are real.\n\n"
+        + "\n".join(sorted(reprint_only)) + "\n")
     today = dt.date.today().isoformat()
 
     dirs = {"weapon": "weapons", "armour": "armour", "force-field": "force-fields"}
+    # keep each page's created/updated dates across rebuilds (scripts/page_io.py); read before --clean wipes them
+    previous = snapshot([args.out / d for d in list(dirs.values()) + ["gear"]])
     if args.clean:
         for d in list(dirs.values()) + ["gear"]:
             shutil.rmtree(args.out / d, ignore_errors=True)
@@ -522,17 +558,18 @@ def main() -> int:
         slugs_used[slug] = (group, key)
         page_type = {"weapon": "weapon", "armour": "armour", "force-field": "force-field"}[group]
         path = args.out / dirs[group] / f"{slug}.md"
-        path.parent.mkdir(parents=True, exist_ok=True)
-        path.write_text(render_item_page(it, slug, page_type, book_meta, today))
+        write_page(path, render_item_page(it, slug, page_type, book_meta, today), previous.get(path))
         counts[group] += 1
     for (cat_slug, label), members in sorted(by_cat.items()):
         members.sort(key=lambda it: it["name"].lower())
         path = args.out / "gear" / f"{cat_slug}.md"
-        path.parent.mkdir(parents=True, exist_ok=True)
-        path.write_text(render_category_page(cat_slug, label, members, book_meta, today))
+        write_page(path, render_category_page(cat_slug, label, members, book_meta, today), previous.get(path))
         counts[f"gear/{cat_slug}"] = len(members)
 
-    # near-duplicate names for human review (never auto-merged)
+    # near-duplicate names for human review (never auto-merged); pairs the user has ruled distinct
+    # (data/not_duplicates.json) are left out
+    nd = json.loads(args.not_duplicates.read_text()) if args.not_duplicates.exists() else {}
+    distinct = {frozenset((norm_key(x), norm_key(y))) for x, y in nd.get("pairs", [])}
     review = []
     by_group = defaultdict(list)
     for (group, key), it in items.items():
@@ -542,7 +579,8 @@ def main() -> int:
         for i, a in enumerate(keys):
             for b in keys[i + 1:]:
                 r = difflib.SequenceMatcher(None, a, b).ratio()
-                if r >= 0.86 and a.split("(")[0].strip() != b.split("(")[0].strip():
+                if r >= 0.86 and a.split("(")[0].strip() != b.split("(")[0].strip() \
+                        and frozenset((a, b)) not in distinct:
                     review.append(f"{group:12} {r:.2f}  {items[(group, a)]['name']!r}  vs  {items[(group, b)]['name']!r}")
     args.review.parent.mkdir(parents=True, exist_ok=True)
     args.review.write_text("Near-duplicate names (NOT merged). Add to data/aliases.json to merge.\n\n"

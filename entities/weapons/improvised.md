@@ -3,7 +3,7 @@ title: "Improvised"
 slug: improvised
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-21
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -14,7 +14,6 @@ sources:
   - "ow/ow-core-rulebook p186"
   - "ow/ow-game-master-s-kit p39"
   - "dh2/dh2-core-rulebook p160"
-  - "dw/dw-living-errata-v1-1 p11"
 class: ["Melee"]
 ---
 
@@ -22,16 +21,15 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability | Req | Renown |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 140 | Melee | — | 1d10–2 I | 0 | Primitive, Unbalanced | — | — | — | — | — |
-| RT Core Rulebook | 132 | Melee | — | 1d10–2 I | 0 | Primitive, Unbalanced | — | — | — | — | — |
-| DW Game Master's Kit | 34 | Melee | — | 1d10–2 I | 0 | Primitive, Unbalanced | — | — | — | — | — |
-| BC Core Rulebook | 166 | Melee | — | 1d10 I | 0 | Primitive (7), Unbalanced | Varies Plentiful | — | — | — | — |
-| OW Core Rulebook | 186 | Melee | — | 1d10–2 I | 0 | Ogryn-Proof, Primitive (7), Unbalanced | — | — | — | — | — |
-| OW Game Master's Kit | 39 | Melee | — | 1d10–2 I | 0 | Ogryn-Proof, Primitive (7), Unbalanced | — | — | — | — | — |
-| DH2 Core Rulebook | 160 | Melee | — | 1d10–2 I | 0 | Primitive (7), Unbalanced | — | — | — | — | — |
-| DW Living Errata v1-1 | 11 | Melee | — | 1d10–2 I | 0 | Primitive, Unbalanced | – | — | — | N/A | – |
+| Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 140 | Melee | — | 1d10–2 I | 0 | Primitive, Unbalanced | — | — | — |
+| RT Core Rulebook | 132 | Melee | — | 1d10–2 I | 0 | Primitive, Unbalanced | — | — | — |
+| DW Game Master's Kit | 34 | Melee | — | 1d10–2 I | 0 | Primitive, Unbalanced | — | — | — |
+| BC Core Rulebook | 166 | Melee | — | 1d10 I | 0 | Primitive (7), Unbalanced | Varies Plentiful | — | — |
+| OW Core Rulebook | 186 | Melee | — | 1d10–2 I | 0 | Ogryn-Proof, Primitive (7), Unbalanced | — | — | — |
+| OW Game Master's Kit | 39 | Melee | — | 1d10–2 I | 0 | Ogryn-Proof, Primitive (7), Unbalanced | — | — | — |
+| DH2 Core Rulebook | 160 | Melee | — | 1d10–2 I | 0 | Primitive (7), Unbalanced | — | — | — |
 
 ## Description
 

@@ -2,8 +2,8 @@
 title: "XV104 Riptide"
 slug: xv104-riptide
 type: armour
-created: 2026-12-18
-updated: 2026-12-18
+created: 2026-12-21
+updated: 2026-12-21
 lines: [rt]
 tags: [armour, battlesuit, tau, line-rt]
 sources:

@@ -3,11 +3,14 @@ title: "Digital Laser"
 slug: digital-laser
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
-lines: [dh1]
-tags: [weapon, line-dh1]
+updated: 2026-12-21
+lines: [dh1, rt]
+tags: [weapon, line-dh1, line-rt]
 sources:
   - "dh1/dh1-daemon-hunter p68"
+  - "dh1/dh1-ascension p138"
+  - "rt/rt-corerulebook p129"
+aliases: ["Digi-las", "Digi-laser"]
 class: ["Pistol"]
 ---
 
@@ -18,6 +21,8 @@ class: ["Pistol"]
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DH1 Daemon Hunter | 68 | Pistol | 4m | S/–/– | 1d10+3 E | 7 | 1 | Special | Reliable | 0.1 kg | 9000 | Unique |
+| DH1 Ascension (as “Digi-las”) | 138 | Pistol | 3m | S/–/– | 2d5+5 E | 5 | 1 | Special | — | 0.1 kg | — | Extremely Rare |
+| RT Core Rulebook (as “Digi-laser”) | 129 | Pistol | 3m | S/–/– | 1d10+3 E | 7 | 1 | Full | Reliable | 0.5 kg | — | Extremely Rare |
 
 ## Description
 

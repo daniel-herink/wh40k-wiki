@@ -3,12 +3,11 @@ title: "Chain Knife"
 slug: chain-knife
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-21
 lines: [dh1, ow]
 tags: [weapon, line-dh1, line-ow]
 sources:
   - "dh1/dh1-the-inquisitor-s-handbook p125"
-  - "dh1/dh1-the-inquisitor-s-handbook p255"
   - "ow/ow-hammer-of-the-emperor p117"
 class: ["Melee"]
 ---
@@ -20,7 +19,6 @@ class: ["Melee"]
 | Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|
 | DH1 The Inquisitor's Handbook | 125 | Melee | — | 1d5+3 R | 2 | Tearing | 2.5 kg | 80 | Scarce |
-| DH1 The Inquisitor's Handbook | 255 | Melee | — | 1d5+3 R | 2 | Tearing | 2.5 kg | 80 | Scarce |
 | OW Hammer of The Emperor | 117 | Melee | — | 1d10+1 R | 2 | Tearing | 4 kg | — | Rare |
 
 ## Description

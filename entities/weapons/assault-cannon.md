@@ -3,12 +3,11 @@ title: "Assault Cannon"
 slug: assault-cannon
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-21
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
   - "dh1/dh1-the-inquisitor-s-handbook p178"
-  - "dh1/dh1-the-inquisitor-s-handbook p254"
 class: ["Heavy"]
 ---
 
@@ -19,7 +18,6 @@ class: ["Heavy"]
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DH1 The Inquisitor's Handbook | 178 | Heavy | 120m | –/–/10 | 3d10+5 I | 5 | 200 | 2 Full | Tearing, Unreliable | 60 kg | 7,000 | Very Rare |
-| DH1 The Inquisitor's Handbook | 254 | Heavy | 120m | –/–/10 | 3d10+5 I | 5 | 200 | 2 Full | Tearing, Unreliable | 60kg 7,000 Very Rare | — | — |
 
 ## Description
 

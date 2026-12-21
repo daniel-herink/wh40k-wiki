@@ -3,15 +3,14 @@ title: "Pulse Rifle"
 slug: pulse-rifle
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
-lines: [rt, dw, dh2]
-tags: [weapon, line-rt, line-dw, line-dh2]
+updated: 2026-12-21
+lines: [rt, dh2]
+tags: [weapon, line-rt, line-dh2]
 sources:
   - "rt/rt-taucharacterguide p29"
   - "rt/rt-intothestorm p121"
   - "rt/rt-twilight-crusade p114"
   - "dh2/dh2-enemies-without p51"
-  - "dw/dw-living-errata-v1-1 p12"
 class: ["Basic"]
 ---
 
@@ -25,7 +24,6 @@ class: ["Basic"]
 | RT intothestorm | 121 | Basic | 150m | S/2/4 | 2d10+3 E | 4 | 36 | Half | Gyro-Stabilised | 8 kg | Very Rare |
 | RT Twilight Crusade | 114 | Basic | 150m | S/2/4 | 2d10+3 E | 4 | 36 | Half | Gyro-Stabilised | 8 kg | Very Rare |
 | DH2 Enemies Without | 51 | Basic | 150m | S/2/4 | 2d10+3 E | 4 | 36 | Half | — | 8 kg | Extremely Rare |
-| DW Living Errata v1-1 | 12 | Basic | 150m | S/3/– | 1d10+12 E | 4 | 36 | Half | Gyro-stabilised | — | — |
 
 ## Description
 

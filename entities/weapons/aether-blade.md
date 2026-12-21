@@ -1,23 +1,24 @@
 ---
-title: "Æther Blade"
-slug: ther-blade
+title: "Aether Blade"
+slug: aether-blade
 type: weapon
-created: 2026-12-18
-updated: 2026-12-18
+created: 2026-12-21
+updated: 2026-12-21
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
   - "rt/rt-edgeoftheabyss p80"
+aliases: ["Æther Blade"]
 class: ["Melee"]
 ---
 
-# Æther Blade
+# Aether Blade
 
 ## Stats by game line
 
 | Source | Page | Class | Dam | Pen | Wt | Availability |
 |---|---|---|---|---|---|---|
-| RT edgeoftheabyss | 80 | Melee | 1d5+2 E | 0 | 3 kg | Near Unique† |
+| RT edgeoftheabyss (as “Æther Blade”) | 80 | Melee | 1d5+2 E | 0 | 3 kg | Near Unique† |
 
 ## Description
 

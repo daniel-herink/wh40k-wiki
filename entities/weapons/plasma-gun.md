@@ -3,12 +3,11 @@ title: "Plasma Gun"
 slug: plasma-gun
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-21
 lines: [dh1, bc, ow, dh2]
 tags: [weapon, line-dh1, line-bc, line-ow, line-dh2]
 sources:
   - "dh1/dh1-core-rulebook p131"
-  - "dh1/dh1-the-inquisitor-s-handbook p252"
   - "bc/bc-core-rulebook p156"
   - "ow/ow-core-rulebook p175"
   - "dh2/dh2-core-rulebook p154"
@@ -22,7 +21,6 @@ class: ["Basic"]
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DH1 Core Rulebook | 131 | Basic | 90m | S/2/– | 1d10+6 E | 6 | 20 | 8 Full | Recharge, Overheats | 11 kg | 3,000 | Very Rare |
-| DH1 The Inquisitor's Handbook | 252 | Basic | 90m | S/2/– | 1d10+6 E | 6 | 20 | 8 Full | Overheats, Recharge | 11 kg | 3,000 | Very Rare |
 | BC Core Rulebook | 156 | Basic | 90m | S/2/– | 1d10+8E | 10 | 20 | 5 Full | Maximal, Overheats | 18 kg | — | Very Rare |
 | OW Core Rulebook | 175 | Basic | 90m | S/2/– | 1d10+7 E | 6 | 40 | 5 Full | Maximal, Overheat | 18 kg | — | Very Rare |
 | DH2 Core Rulebook | 154 | Basic | 90m | S/2/– | 1d10+7 E | 6 | 40 | 5 Full | Maximal, Overheats | 18 kg | — | Very Rare |

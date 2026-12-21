@@ -3,12 +3,11 @@ title: "Laslock"
 slug: laslock
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-21
 lines: [dh1, ow, dh2]
 tags: [weapon, line-dh1, line-ow, line-dh2]
 sources:
   - "dh1/dh1-the-inquisitor-s-handbook p178"
-  - "dh1/dh1-the-inquisitor-s-handbook p252"
   - "ow/ow-core-rulebook p175"
   - "dh2/dh2-core-rulebook p153"
 class: ["Basic"]
@@ -21,7 +20,6 @@ class: ["Basic"]
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DH1 The Inquisitor's Handbook | 178 | Basic | 70m | S/–/– | 1d10+4 E | 0 | 1 | Full | Unreliable | 4 kg | 40 | Plentiful |
-| DH1 The Inquisitor's Handbook | 252 | Basic | 70m | S/–/– | 1d10+4 E | 0 | 1 | Full | Unreliable | 4 kg | 40 | Plentiful |
 | OW Core Rulebook | 175 | Basic | 70m | S/–/ | 1d10+4 E | 0 | 1 | Half | Unreliable | 4 kg | — | Plentiful |
 | DH2 Core Rulebook | 153 | Basic | 70m | S/–/ | 1d10+4 E | 0 | 1 | Half | Unreliable | 4 kg | — | Plentiful |
 

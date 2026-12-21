@@ -3,12 +3,11 @@ title: "Impaler"
 slug: impaler
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-21
 lines: [dh1, rt]
 tags: [weapon, line-dh1, line-rt]
 sources:
   - "dh1/dh1-the-inquisitor-s-handbook p121"
-  - "dh1/dh1-the-inquisitor-s-handbook p253"
   - "rt/rt-the-soul-reaver p113"
 class: ["Heavy", "Melee"]
 ---
@@ -20,7 +19,6 @@ class: ["Heavy", "Melee"]
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DH1 The Inquisitor's Handbook | 121 | Heavy | 30m | S/–/– | 1d10+5 I | 2 | 1 | 2 Full | Primitive, Unreliable | 22 kg | 100 | Scarce |
-| DH1 The Inquisitor's Handbook | 253 | Heavy | 30m | S/–/– | 1d10+5 I | 2 | 1 | 2 Full | Primitive, Unreliable | 22 kg | 100 | Scarce |
 | RT The Soul Reaver | 113 | Melee | – | — | 1d10+3 R | 3 | — | — | Razor-Sharp | 2 kg | — | Rare |
 
 ## Description

@@ -3,12 +3,11 @@ title: "Immolation Rifle"
 slug: immolation-rifle
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-21
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
   - "dw/dw-ritesofbattle p142"
-  - "dw/dw-living-errata-v1-1 p13"
 class: ["Basic"]
 ---
 
@@ -19,7 +18,6 @@ class: ["Basic"]
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DW ritesofbattle | 142 | Basic | 25m | S/–/– | 2d10+5 E * | 1 | 5 | Full | Flame | 5 kg | 15 | — |
-| DW Living Errata v1-1 | 13 | Basic | 25m | S/–/– | 1d10+12 E† | 2 | 5 | Full | Flame | 5 kg | 15 | — |
 
 ## Description
 

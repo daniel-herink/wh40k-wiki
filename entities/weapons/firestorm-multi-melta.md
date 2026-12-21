@@ -3,12 +3,11 @@ title: "Firestorm Multi-melta"
 slug: firestorm-multi-melta
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-21
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
   - "dw/dw-ritesofbattle p142"
-  - "dw/dw-living-errata-v1-1 p13"
 class: ["Heavy"]
 ---
 
@@ -19,7 +18,6 @@ class: ["Heavy"]
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DW ritesofbattle | 142 | Heavy | 100m | S/2/– | 5d10+5 E | 15 | 6 | 2 Full | Blast (2), Recharge, Volatile | 70 kg | 65 | Distinguished |
-| DW Living Errata v1-1 | 13 | Heavy | 100m | S/2/– | 2d10+20 E | 14 | 6 | 2 Full | Blast (2), Recharge, Volatile | 70 kg | 65 | Distinguished |
 
 ## Description
 

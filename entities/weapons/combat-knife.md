@@ -3,12 +3,11 @@ title: "Combat Knife"
 slug: combat-knife
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-21
 lines: [dh1, dw]
 tags: [weapon, line-dh1, line-dw]
 sources:
   - "dh1/dh1-the-inquisitor-s-handbook p181"
-  - "dh1/dh1-the-inquisitor-s-handbook p255"
   - "dw/dw-finalsanction p20"
 class: ["Melee"]
 ---
@@ -20,7 +19,6 @@ class: ["Melee"]
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DH1 The Inquisitor's Handbook | 181 | Melee | — | — | 1d5+3 R | 0 | — | — | Primitive | 0.8 kg | 40 | Average |
-| DH1 The Inquisitor's Handbook | 255 | Melee | — | — | 1d5+3 R | 0 | — | — | Primitive | 3 kg | 40 | Average |
 | DW finalsanction | 20 | — | — | — | 1d10+2 | 2 | — | — | — | — | — | — |
 
 ## Description

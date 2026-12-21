@@ -3,12 +3,11 @@ title: "Hammer"
 slug: hammer
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-21
 lines: [dh1, bc]
 tags: [weapon, line-dh1, line-bc]
 sources:
   - "dh1/dh1-core-rulebook p140"
-  - "dh1/dh1-the-inquisitor-s-handbook p255"
   - "bc/bc-core-rulebook p166"
 class: ["Melee"]
 ---
@@ -20,7 +19,6 @@ class: ["Melee"]
 | Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|
 | DH1 Core Rulebook | 140 | Melee | — | 1d10+1 I | 0 | Primitive, Unbalanced | 4 kg | 10 | Common |
-| DH1 The Inquisitor's Handbook | 255 | Melee | — | 1d10+1 I | 0 | Primitive, Unbalanced | 4 kg | 10 | Common |
 | BC Core Rulebook | 166 | Melee | — | 1d10+1 I | 0 | Primitive (9), Unbalanced | 4 kg | — | Common |
 
 ## Description

@@ -3,12 +3,11 @@ title: "Angelus"
 slug: angelus
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-21
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
   - "dh1/dh1-the-inquisitor-s-handbook p121"
-  - "dh1/dh1-the-inquisitor-s-handbook p251"
 class: ["Basic"]
 ---
 
@@ -19,7 +18,6 @@ class: ["Basic"]
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DH1 The Inquisitor's Handbook | 121 | Basic | 100m | S/–/– | 2d10 X | 5 | 3 | 3 Full | Accurate | 11 kg | 2,000 | Very Rare |
-| DH1 The Inquisitor's Handbook | 251 | Basic | 100m | S/–/– | 2d10 X | 5 | 3 | 3 Full | Accurate | 11 kg | 2,000 | Very Rare |
 
 ## Description
 

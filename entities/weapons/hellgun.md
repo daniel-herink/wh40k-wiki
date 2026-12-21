@@ -3,13 +3,12 @@ title: "Hellgun"
 slug: hellgun
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-21
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
   - "dh1/dh1-ascension p138"
   - "dh1/dh1-the-inquisitor-s-handbook p178"
-  - "dh1/dh1-the-inquisitor-s-handbook p252"
 class: ["Basic"]
 ---
 
@@ -21,7 +20,6 @@ class: ["Basic"]
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DH1 Ascension | 138 | Basic | 50m | S/3/– | 1d10+4 E | 7 | 30 | 2 Full | — | 6 kg | — | Rare |
 | DH1 The Inquisitor's Handbook | 178 | Basic | 110m | S/3/– | 1d10+4 E | 3 | 40 | 3 Full | — | 6kg† | 180 | Rare |
-| DH1 The Inquisitor's Handbook | 252 | Basic | 110m | S/3/– | 1d10+4 E | 3 | 40 | 3 Full | — | 6kg† | 180 | Rare |
 
 ## Description
 

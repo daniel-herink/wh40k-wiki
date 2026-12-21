@@ -3,7 +3,7 @@ title: "Tools"
 slug: gear/tools
 type: gear-category
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-21
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [gear, tools] 
 sources:
@@ -31,7 +31,6 @@ sources:
 | [4 line](#4-line) | DH1 |
 | [6 line](#6-line) | DH1 |
 | [6 Person](#6-person) | DH1 |
-| [9-70 Entrenching Tool](#9-70-entrenching-tool) | OW |
 | [Accordion Wire](#accordion-wire) | OW |
 | [Almanac Astrae Divinitus](#almanac-astrae-divinitus) | RT |
 | [Amulet](#amulet) | DH1 |
@@ -58,8 +57,7 @@ sources:
 | [Cilice](#cilice) | DH1 |
 | [Clavis](#clavis) | DW |
 | [Combi-Tool](#combi-tool) | DH1, DH2, RT, BC, OW |
-| [Comm Leach](#comm-leach) | BC |
-| [Comm Leech](#comm-leech) | DH2 |
+| [Comm Leech](#comm-leech) | DH2, BC |
 | [Concealed Holster](#concealed-holster) | RT |
 | [Consecrated Scrolls](#consecrated-scrolls) | DH1, DH2 |
 | [Cryptus Shotgun Shells](#cryptus-shotgun-shells) | DH1 |
@@ -67,9 +65,7 @@ sources:
 | [Data-loom (Hadd-pattern)](#data-loom-hadd-pattern) | RT |
 | [Data-slate](#data-slate) | DH1, DH2, RT, BC, OW |
 | [Demolition Charge](#demolition-charge) | DH1, RT, BC, OW |
-| [Demolition Kit](#demolition-kit) | DH2 |
-| [Demolitions Kit](#demolitions-kit) | BC |
-| [Det-cord, Det-tape](#det-cord-det-tape) | RT |
+| [Demolition Kit](#demolition-kit) | DH2, BC |
 | [Diagnosticator](#diagnosticator) | DW |
 | [Diagnostor](#diagnostor) | DH2, RT, OW |
 | [Dialogous Staff](#dialogous-staff) | DH1 |
@@ -191,7 +187,7 @@ sources:
 | [Transgenic Grafting](#transgenic-grafting) | DH1 |
 | [Travel Survival Kit](#travel-survival-kit) | RT |
 | [Tripod](#tripod) | DW |
-| [Ulumeathi Plasma Siphon](#ulumeathi-plasma-siphon) | DH1 |
+| [Ulumeathi Plasma Siphon](#ulumeathi-plasma-siphon) | DH1, RT |
 | [Unguents of Warding](#unguents-of-warding) | DH1, DH2 |
 | [Unholy Icon](#unholy-icon) | BC |
 | [Uplifting Primer](#uplifting-primer) | OW |
@@ -256,18 +252,6 @@ _No description in source._
 ### Category notes
 
 **Beetle Tent** (DH1 The Inquisitor's Handbook, p. 153): The Cestelle Alliance was instrumental in the original creation of a series of collapsible bio-dome structures now known as “beetle tents” due to their distinctly insectoid profile, an easy to assemble portable bio-dome formed from polycarbonate sidings reinforced with plasteel rods. While not as easily transportable as a shelter made from cloth, beetle tents are far more durable in the face of hostile creatures and uncertain weather. Beetle tents have since passed into common use and are greatly favoured by officers of the Imperial Guard. The Cestelle Alliance’s manufactora remain the largest producers of beetle tents in the sector, creating them in a variety of shapes and sizes. All of the Cestelle’s bio-dome structures are modular, allowing them to be linked into larger structures as necessary. The exterior of a beetle tent invariably includes some sort of camouflage scheme, usually a jungle-based one, though desert camouflage is also common. Beetle tents have AP 8 (Primitive), though they can be reinforced with armoured panels for travellers expecting to encounter particularly hostile native fauna. There are two sizes of tent listed, holding up to a maximum of three or six adult humans respectively. The Extra Armour upgrade for a beetle tent increases its AP value to 12.
-
-## 9-70 Entrenching Tool
-
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| OW Hammer of The Emperor | 126 | 2 kg | Plentiful |
-
-### Description
-
-A key component of the standard kit of the Imperial Guard, the 9-70 entrenching tool is intended primarily for filling sandbags. This small, folding spade is invaluable for digging trenches, shoring up earthen mounds, and preparing other basic defensive structures. The heavy blade of the 9-70 also makes for an excellent improvised weapon, and many Guardsmen believe that a well-sharpened entrenching tool makes for a better melee weapon than their standard-issue knife. A properly sharpened 9-70 entrenching tool can be used in melee combat with the profile of a warknife (see page 119), with the Primitive (8) and Unwieldy Qualities.
-
-_Source: OW Hammer of The Emperor, p. 126_
 
 ## Accordion Wire
 
@@ -674,11 +658,12 @@ Most combi-tools are small, compact devices filled with foldout and extending pr
 
 _Source: DH2 Core Rulebook, p. 176_
 
-## Comm Leach
+## Comm Leech
 
 | Source | Page | Wt | Availability |
 |---|---|---|---|
-| BC Core Rulebook | 187 | 1 kg | Very Rare |
+| BC Core Rulebook (as “Comm Leach”) | 187 | 1 kg | Very Rare |
+| DH2 Core Rulebook | 179 | 1 kg | Very Rare |
 
 ### Description
 
@@ -686,13 +671,7 @@ A heretical item unless properly consecrated by Mechanicus lackeys, a comm leach
 
 _Source: BC Core Rulebook, p. 185_
 
-## Comm Leech
-
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| DH2 Core Rulebook | 179 | 1 kg | Very Rare |
-
-### Description
+#### Dark Heresy (2nd ed.)
 
 A somewhat heretical item in the eyes of the Mechanicum, these tap into vox signals or data transmissions. After making a successful Tech-Use test (with the GM setting the difficulty based on the situation and signal), the user can use it to receive a signal or transmission within 1km for a number of minutes equal to his degrees of success. If the character fails by a number of degrees of failure greater than his Intelligence bonus, the sender and receiver of the signal become aware that someone is attempting to tap in.
 
@@ -830,6 +809,7 @@ _Source: OW Core Rulebook, p. 202_
 
 | Source | Page | Wt | Availability |
 |---|---|---|---|
+| BC Core Rulebook (as “Demolitions Kit”) | 187 | 8 kg | Very Rare |
 | DH2 Core Rulebook | 179 | 4 kg | Very Rare |
 
 ### Description
@@ -837,28 +817,6 @@ _Source: OW Core Rulebook, p. 202_
 Some investigations end with explosive results, and these kits are essential for such a conclusion. They contain the tools for a character to more easily set up sophisticated detonation devices and explosives. Each kit includes the following: • Five demolition charges: These detonate with the same profile as krak grenades (see page 157). • 100 metres of det-cord: This thin rope can be lit with any fire source or detonator, and burns at a rate of 10 seconds per metre, useful for setting a delay on an explosive or activating it at a distance. • Five pressure-release detonators: These can be used to light a det-cord line or trigger explosives directly. All of the materials in this kit can be refilled to these quantities without the use of a Requisition test as long as the character is in a location they would be available.
 
 _Source: DH2 Core Rulebook, p. 176_
-
-## Demolitions Kit
-
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| BC Core Rulebook | 187 | 8 kg | Very Rare |
-
-### Description
-
-_No description in source._
-
-## Det-cord, Det-tape
-
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| RT intothestorm | 139 | 1 kg | Common |
-
-### Description
-
-The two most common types of explosives timer used in the Imperial Guard due to their reliability and simplicity, often used in conjunction with tube-charges. The delay is set by either pealing back the tape or cutting the cord to the desired length. Both can be used as a low-grade explosive material in an emergency as well, inflicting 1d5 X Damage per kilogram used, and a blast radius of five metres per their weight in kilograms. Best Craftsmanship Detcord does 1d5+1 X damage, instead.
-
-_Source: RT intothestorm, p. 136_
 
 ## Diagnosticator
 
@@ -2739,12 +2697,19 @@ _Source: DW ritesofbattle, p. 145_
 | Source | Page | Wt | Cost | Availability |
 |---|---|---|---|---|
 | DH1 Daemon Hunter | 75 | 10 kg | 8000 | Near Unique |
+| RT faithandcoin (as “Uluméathi Plasma Syphon”) | 98 | 2.5 kg | — | Extremely Rare |
 
 ### Description
 
 It is unknown where these strange arrangement of crystals comes from or why the name Ulumeathi is so connected to them. Rumours of a lost xenos race, or an Inquisitor who discovered them are given equal weight. The crystals disrupt plasma in a small area around themselves, causing it to veer wildly through the air and rapidly lose energy. A character with an Ulumeathi Plasma Siphon reduces the Ballistic Skill of anyone attempting to fire a Plasma weapon at a target within 10 meters (or who is firing a Plasma weapon from within 10 meters) by –30. In addition, any Plasma weapon affected by the Ulumeathi Plasma Siphon also loses the Volatile trait.
 
 _Source: DH1 Daemon Hunter, p. 77_
+
+#### Rogue Trader
+
+A strange device created by a xenos race on the Eastern Fringe of the galaxy, the crystals of the plasma syphon resonate on frequencies that disrupt plasma weaponry, causing plasma guns to fire wildly off target and making it difficult to achieve any sort of accuracy with them. Few of these devices have made their way into the Koronus Expanse from the distant Uluméathic League, but those that have are in high demand. Characters who attempt to fire Plasma weapons within 30 metres of this device suffer a –30 penalty to their Ballistic Skill Tests. If a character fails a Ballistic Skill Test this way with a number of Degrees of Failure greater than his Ballistic Skill Bonus, the shot veers off at a catastrophic angle and the weapon Jams (or Overheats, if it has this Quality).
+
+_Source: RT faithandcoin, p. 102_
 
 ## Unguents of Warding
 

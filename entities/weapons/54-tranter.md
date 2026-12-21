@@ -3,12 +3,11 @@ title: "54 Tranter"
 slug: 54-tranter
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-21
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
   - "dh1/dh1-the-inquisitor-s-handbook p122"
-  - "dh1/dh1-the-inquisitor-s-handbook p254"
 class: ["Pistol"]
 ---
 
@@ -19,7 +18,6 @@ class: ["Pistol"]
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DH1 The Inquisitor's Handbook | 122 | Pistol | 30m | S/2/– | 1d10+5 I | 2 | 7 | Full | Unreliable | 3.5 kg | 95 | Common |
-| DH1 The Inquisitor's Handbook | 254 | Pistol | 30m | S/2/– | 1d10+5 I | 2 | 7 | Full | Unreliable | 3.5 kg | 95 | Common |
 
 ## Description
 

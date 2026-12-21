@@ -3,7 +3,7 @@ title: "Ammunition"
 slug: gear/ammunition
 type: gear-category
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-21
 lines: [dh1, rt, dw, ow, dh2]
 tags: [gear, ammunition] 
 sources:
@@ -27,13 +27,10 @@ sources:
 | [Abyssal Bolts](#abyssal-bolts) | DH2 |
 | [Acid Shells](#acid-shells) | RT |
 | [Airtorch Canister](#airtorch-canister) | RT |
-| [Amputator Shell](#amputator-shell) | OW |
-| [Amputator Shells](#amputator-shells) | RT |
+| [Amputator Shell](#amputator-shell) | RT, OW |
 | [Arrows/Quarrels](#arrows-quarrels) | RT, OW |
 | [Artillery](#artillery) | OW |
-| [Backpack Power Pack](#backpack-power-pack) | RT, OW |
-| [Bleeder Round](#bleeder-round) | OW |
-| [Bleeder Rounds](#bleeder-rounds) | RT |
+| [Bleeder Round](#bleeder-round) | RT, OW |
 | [Bolt Shells](#bolt-shells) | RT, OW |
 | [Breaching Rounds](#breaching-rounds) | DW |
 | [Bullets](#bullets) | RT, OW |
@@ -70,8 +67,7 @@ sources:
 | [Hot-Shot Charge Pack](#hot-shot-charge-pack) | RT, OW |
 | [Ignis Rounds](#ignis-rounds) | DW |
 | [Incendiary Rounds](#incendiary-rounds) | RT |
-| [Inferno Shell](#inferno-shell) | OW |
-| [Inferno Shells](#inferno-shells) | RT |
+| [Inferno Shell](#inferno-shell) | RT, OW |
 | [Infernus Mortar Shell](#infernus-mortar-shell) | OW |
 | [Kraken Rounds](#kraken-rounds) | RT |
 | [Man-Stopper Bullets](#man-stopper-bullets) | RT, OW |
@@ -109,7 +105,6 @@ sources:
 | [Solid Slugs](#solid-slugs) | RT, OW |
 | [Storm Eagle Rocket](#storm-eagle-rocket) | OW |
 | [Stun Shells](#stun-shells) | RT |
-| [Tempest Bolt Shell](#tempest-bolt-shell) | OW |
 | [Theta-Pattern Concussion Bolts](#theta-pattern-concussion-bolts) | DH2 |
 | [Theta-Pattern Shock Bolts](#theta-pattern-shock-bolts) | DH2 |
 | [Toxic Shot](#toxic-shot) | RT |
@@ -162,25 +157,16 @@ _Source: RT intothestorm, p. 129_
 
 | Source | Page | Availability |
 |---|---|---|
+| RT Core Rulebook (as “Amputator Shells”) | 136 | Extremely Rare |
 | OW Core Rulebook | 194 | Extremely Rare |
-
-### Description
-
-Filled with explosive micro-shrapnel, these bullets are designed to shear flesh and shatter bone, causing limbs to be blown away. Effects: Amputator Shells add 2 to the weapon’s Damage. Used With: Stub revolvers, stub automatics, shotguns (all types), sniper rifles, hand cannons, autopistols, and autoguns.
-
-_Source: OW Core Rulebook, p. 194_
-
-## Amputator Shells
-
-| Source | Page | Availability |
-|---|---|---|
-| RT Core Rulebook | 136 | Extremely Rare |
 
 ### Description
 
 Filled with explosive micro-shrapnel, these bullets are designed to shear flesh and shatter bone, causing limbs to be blown away. Effects: Amputator Shells add 2 to the weapon’s Damage. Used With: Stub revolvers, stub automatics, shotguns (all types), hand cannons, autopistols, and autoguns.
 
 _Source: RT Core Rulebook, p. 137_
+
+Same text in: OW Core Rulebook p. 194.
 
 ## Arrows/Quarrels
 
@@ -209,40 +195,24 @@ These massive shells are proprietary to the weapons with which they are associat
 
 _Source: OW Core Rulebook, p. 194_
 
-## Backpack Power Pack
-
-| Source | Page | Availability |
-|---|---|---|
-| RT Core Rulebook | 136 | Rare |
-| OW Core Rulebook | 193 | Rare |
-
-### Description
-
-_No description in source._
-
 ## Bleeder Round
 
 | Source | Page | Availability |
 |---|---|---|
+| RT Core Rulebook (as “Bleeder Rounds”) | 136 | Rare |
 | OW Core Rulebook | 194 | Rare |
-
-### Description
-
-This ammunition is treated with toxins to prevent coagulation and keep wounds bleeding freely. These shells are designed to burst on penetration and spread the anti-coagulants quickly. Effect: If a target takes Damage from Bleeder Rounds, it begins to gush blood. All subsequent attacks against the target deal +2 Damage until the end of combat. This effect does not stack with other Bleeder Rounds, and does not affect targets with the Daemonic or Machine Traits. Used With: Stub revolvers, stub automatics, hand cannons, autopistols, and autoguns.
-
-_Source: OW Core Rulebook, p. 194_
-
-## Bleeder Rounds
-
-| Source | Page | Availability |
-|---|---|---|
-| RT Core Rulebook | 136 | Rare |
 
 ### Description
 
 This ammunition is treated with toxins to prevent coagulation and keep wounds bleeding freely. These shells are designed to burst on penetration and spread the anti-coagulants quickly. Effect: Bleeder rounds add 3 to the weapon’s Damage against living ‘biological’ targets (targets with the Daemonic or Machine Traits do not suffer the additional Damage). Used With: Stub revolvers, stub automatics, hand cannons, autopistols, and autoguns.
 
 _Source: RT Core Rulebook, p. 137_
+
+#### Only War
+
+This ammunition is treated with toxins to prevent coagulation and keep wounds bleeding freely. These shells are designed to burst on penetration and spread the anti-coagulants quickly. Effect: If a target takes Damage from Bleeder Rounds, it begins to gush blood. All subsequent attacks against the target deal +2 Damage until the end of combat. This effect does not stack with other Bleeder Rounds, and does not affect targets with the Daemonic or Machine Traits. Used With: Stub revolvers, stub automatics, hand cannons, autopistols, and autoguns.
+
+_Source: OW Core Rulebook, p. 194_
 
 ## Bolt Shells
 
@@ -732,25 +702,20 @@ _Source: RT hostileacquisitions, p. 61_
 
 | Source | Page | Availability |
 |---|---|---|
+| RT Core Rulebook (as “Inferno Shells”) | 136 | Rare |
 | OW Core Rulebook | 194 | Rare |
-
-### Description
-
-These shells contain a volatile, clinging gel that ignites on contact with the target. Effects: A weapon using inferno shells gains the Flame Quality. Used With: Shotguns, pump-action shotguns, combat shotguns, and all bolt weapons.
-
-_Source: OW Core Rulebook, p. 195_
-
-## Inferno Shells
-
-| Source | Page | Availability |
-|---|---|---|
-| RT Core Rulebook | 136 | Rare |
 
 ### Description
 
 These shells contain a volatile, clinging gel that ignites on contact with the target. Effects: A target hit by an inferno shell must make an Agility Test or catch on fire, in addition to suffering damage as normal. Used With: Shotguns, pump-action shotguns, combat shotguns, and all bolt weapons.
 
 _Source: RT Core Rulebook, p. 138_
+
+#### Only War
+
+These shells contain a volatile, clinging gel that ignites on contact with the target. Effects: A weapon using inferno shells gains the Flame Quality. Used With: Shotguns, pump-action shotguns, combat shotguns, and all bolt weapons.
+
+_Source: OW Core Rulebook, p. 195_
 
 ## Infernus Mortar Shell
 
@@ -1226,18 +1191,6 @@ _Source: OW Shield of Humanity, p. 130_
 Used by some enforcers, Arbitrators, bounty hunters and game hunters to subdue targets rather than kill them, these shells contain a small, single-use shock generator connected to a collection of sharp metal prongs. The shell discharges into an enemy struck, expending its entire charge in one go. Effect: Shotguns loaded with stun shells lose the Scatter quality, but gain the Shocking quality. Used With: Shotguns (all kinds).
 
 _Source: RT hostileacquisitions, p. 62_
-
-## Tempest Bolt Shell
-
-| Source | Page | Availability |
-|---|---|---|
-| OW Core Rulebook | 194 | Near Unique |
-
-### Description
-
-Tempest bolt shells are perhaps the rarest variety, manufactured only in the temples of Mars. They contain a powerful miniaturised plasma-shock generator that releases a pulse of electromagnetic and thermal energy as the shell detonates. They are particularly effective against machine targets, but obtaining them from the Machine Cult is a nigh-impossible task. Effect: Change the weapon’s Damage class to Energy and the weapon gains the Shock Quality. The weapon adds 3 Damage when used against a target with the Machine Trait. Used With: Bolt pistols, boltguns, and heavy bolters.
-
-_Source: OW Core Rulebook, p. 195_
 
 ## Theta-Pattern Concussion Bolts
 

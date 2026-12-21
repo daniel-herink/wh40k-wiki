@@ -3,12 +3,11 @@ title: "Missile Launcher"
 slug: missile-launcher
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-21
 lines: [dh1, bc, ow, dh2]
 tags: [weapon, line-dh1, line-bc, line-ow, line-dh2]
 sources:
   - "dh1/dh1-the-inquisitor-s-handbook p178"
-  - "dh1/dh1-the-inquisitor-s-handbook p252"
   - "bc/bc-core-rulebook p156"
   - "ow/ow-core-rulebook p176"
   - "dh2/dh2-core-rulebook p153"
@@ -22,7 +21,6 @@ class: ["Heavy"]
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DH1 The Inquisitor's Handbook | 178 | Heavy | 250m | S/–/– | † | † | 1 | Full | † | 35 kg | 3,000 | Scarce |
-| DH1 The Inquisitor's Handbook | 252 | Heavy | 250m | S/–/– | † | † | 1 | Full | † | 35 kg | 3,000 | Scarce |
 | BC Core Rulebook | 156 | Heavy | 300m | S/–/– | † | † | 1 | Full | † | 35 kg | — | Rare |
 | OW Core Rulebook | 176 | Heavy | 300m | S/–/– | † | † | 1 | Full | † | 35 kg | — | Rare |
 | DH2 Core Rulebook | 153 | Heavy | 300m | S/–/– | † | † | 1 | Full | † | 35 kg | — | Rare |
@@ -54,6 +52,5 @@ _Source: DH2 Core Rulebook, p. 155_
 ## Table notes
 
 - † Damage, Penetration, and Special Qualities are determined by the ammunition (e.g. the grenade or missile) fired. (DH1 The Inquisitor's Handbook, p. 178)
-- † Damage, Penetration, and any other special qualities are determined by the ammunition (e.g. grenade) fired. (DH1 The Inquisitor's Handbook, p. 252)
 - †The Dam, Pen and Special of Launcher weapons is dependant on the grenade or missile used. (BC Core Rulebook, p. 156)
 - †The damage, penetration, and special qualities of these weapons are dependent upon the grenade or missile used. (DH2 Core Rulebook, p. 153)

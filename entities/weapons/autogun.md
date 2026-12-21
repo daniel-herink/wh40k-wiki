@@ -3,17 +3,15 @@ title: "Autogun"
 slug: autogun
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
-lines: [dh1, rt, dw, bc, ow, dh2]
-tags: [weapon, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
+updated: 2026-12-21
+lines: [dh1, rt, bc, ow, dh2]
+tags: [weapon, line-dh1, line-rt, line-bc, line-ow, line-dh2]
 sources:
   - "dh1/dh1-core-rulebook p131"
-  - "dh1/dh1-the-inquisitor-s-handbook p253"
   - "rt/rt-corerulebook p119"
   - "bc/bc-core-rulebook p155"
   - "ow/ow-core-rulebook p175"
   - "dh2/dh2-core-rulebook p154"
-  - "dw/dw-living-errata-v1-1 p11"
 class: ["Basic"]
 ---
 
@@ -21,15 +19,13 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability | Req |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 131 | Basic | 90m | S/3/10 | 1d10+3 I | 0 | 30 | Full | — | 3.5 kg | 100 | Average | — |
-| DH1 The Inquisitor's Handbook | 253 | Basic | 90m | S/3/10 | 1d10+3 I | 0 | 30 | Full | — | 3.5 kg | 100 | Average | — |
-| RT Core Rulebook | 119 | Basic | 90m | S/3/10 | 1d10+3 I | 0 | 30 | 2 Full | – | 3.5 kg | — | Average | — |
-| BC Core Rulebook | 155 | Basic | 100m | S/3/10 | 1d10+3 I | 0 | 30 | Full | — | 5 kg | — | Average | — |
-| OW Core Rulebook | 175 | Basic | 100m | S/3/10 | 1d10+3 I | 0 | 30 | Full | — | 5 kg | — | Average | — |
-| DH2 Core Rulebook | 154 | Basic | 100m | S/3/10 | 1d10+3 I | 0 | 30 | Full | — | 5 kg | — | Average | — |
-| DW Living Errata v1-1 | 11 | Basic | 100m | S/3/– | 1d10+3 I | 0 | 30 | 2 Full | – | 3.5 kg | — | — | N/A – |
+| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 131 | Basic | 90m | S/3/10 | 1d10+3 I | 0 | 30 | Full | — | 3.5 kg | 100 | Average |
+| RT Core Rulebook | 119 | Basic | 90m | S/3/10 | 1d10+3 I | 0 | 30 | 2 Full | – | 3.5 kg | — | Average |
+| BC Core Rulebook | 155 | Basic | 100m | S/3/10 | 1d10+3 I | 0 | 30 | Full | — | 5 kg | — | Average |
+| OW Core Rulebook | 175 | Basic | 100m | S/3/10 | 1d10+3 I | 0 | 30 | Full | — | 5 kg | — | Average |
+| DH2 Core Rulebook | 154 | Basic | 100m | S/3/10 | 1d10+3 I | 0 | 30 | Full | — | 5 kg | — | Average |
 
 ## Description
 

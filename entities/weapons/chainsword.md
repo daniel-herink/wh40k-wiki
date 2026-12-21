@@ -3,7 +3,7 @@ title: "Chainsword"
 slug: chainsword
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-21
 lines: [dh1, dw, ow, dh2]
 tags: [weapon, line-dh1, line-dw, line-ow, line-dh2]
 sources:
@@ -12,6 +12,7 @@ sources:
   - "ow/ow-core-rulebook p186"
   - "ow/ow-game-master-s-kit p39"
   - "dh2/dh2-core-rulebook p160"
+aliases: ["Chain Sword"]
 class: ["Melee"]
 ---
 

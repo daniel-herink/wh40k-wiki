@@ -3,11 +3,13 @@ title: "Plague Sword"
 slug: plague-sword
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
-lines: [bc]
-tags: [weapon, line-bc, no-description]
+updated: 2026-12-21
+lines: [dh1, bc]
+tags: [weapon, line-dh1, line-bc]
 sources:
+  - "dh1/dh1-daemon-hunter p103"
   - "bc/bc-core-rulebook p165"
+aliases: ["Plaguesword"]
 class: ["Melee"]
 ---
 
@@ -15,13 +17,16 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| BC Core Rulebook | 165 | Melee | — | 1d10+3 R | 4 | Balanced, Toxic (2) †††† | 2 kg | Extremely Rare |
+| Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| DH1 Daemon Hunter (as “Plaguesword”) | 103 | Melee | — | 1d10+1 R | 2 | Balanced, Toxic | 4 kg | — | Very Rare |
+| BC Core Rulebook | 165 | Melee | — | 1d10+3 R | 4 | Balanced, Toxic (2) †††† | 2 kg | — | Extremely Rare |
 
 ## Description
 
-_No description in source._
+Dripping with poisons and disease distilled from contagions from across the galaxy (and some places unimaginable), the Plaguesword is capable of felling even the most powerful of the Emperor's servants. Favored by the Plaguebearers of Nurgle, these weapons are most commonly rusting glaives, although maces or short spears have also been reported by the unlucky survivors of an attack. The GM may wish to have the weapon cause a disease (see page 99) rather than having the Toxic Quality.
+
+_Source: DH1 Daemon Hunter, p. 103_
 
 ## Category notes
 

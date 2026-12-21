@@ -3,12 +3,11 @@ title: "Multi-melta"
 slug: multi-melta
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-21
 lines: [dh1, bc, ow]
 tags: [weapon, line-dh1, line-bc, line-ow]
 sources:
   - "dh1/dh1-the-inquisitor-s-handbook p178"
-  - "dh1/dh1-the-inquisitor-s-handbook p252"
   - "bc/bc-core-rulebook p155"
   - "ow/ow-core-rulebook p175"
 class: ["Heavy"]
@@ -21,7 +20,6 @@ class: ["Heavy"]
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DH1 The Inquisitor's Handbook | 178 | Heavy | 60m | S/–/– | 4d10+12 E | 12 | 10 | 2 Full | Blast (1) | 55 kg | 8,500 | Very Rare |
-| DH1 The Inquisitor's Handbook | 252 | Heavy | 60m | S/–/– | 4d10+12 E | 12 | 4 | 2 Full | Blast (1) | 55 kg | 8,500 | Very Rare |
 | BC Core Rulebook | 155 | Heavy | 60m | S/–/– | 2d10+16E | 12 | 12 | 2 Full | Melta, Blast (1) | 40 kg | — | Very Rare |
 | OW Core Rulebook | 175 | Heavy | 60m | S/–/– | 2d10+16 E | 12 | 12 | Full | Melta, Blast (1) | 40 kg | — | Extremely Rare |
 

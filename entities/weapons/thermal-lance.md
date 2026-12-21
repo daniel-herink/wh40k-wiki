@@ -3,12 +3,11 @@ title: "Thermal Lance"
 slug: thermal-lance
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-21
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
   - "dh1/dh1-the-inquisitor-s-handbook p178"
-  - "dh1/dh1-the-inquisitor-s-handbook p252"
 class: ["Heavy"]
 ---
 
@@ -19,7 +18,6 @@ class: ["Heavy"]
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DH1 The Inquisitor's Handbook | 178 | Heavy | 10m | S/–/– | 2d10+4 E | 12 | 2 | 2 Full | — | 14 kg | 3,000 | Rare |
-| DH1 The Inquisitor's Handbook | 252 | Heavy | 10m | S/–/– | 2d10+4 E | 10 | 2 | 2 Full | — | 14 kg | 3,000 | Rare |
 
 ## Description
 

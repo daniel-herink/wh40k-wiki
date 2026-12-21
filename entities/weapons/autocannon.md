@@ -3,12 +3,11 @@ title: "Autocannon"
 slug: autocannon
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-21
 lines: [dh1, rt, dh2]
 tags: [weapon, line-dh1, line-rt, line-dh2]
 sources:
   - "dh1/dh1-the-inquisitor-s-handbook p178"
-  - "dh1/dh1-the-inquisitor-s-handbook p254"
   - "rt/rt-faithandcoin p82"
   - "dh2/dh2-core-rulebook p154"
 class: ["Heavy"]
@@ -21,7 +20,6 @@ class: ["Heavy"]
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DH1 The Inquisitor's Handbook | 178 | Heavy | 300m | S/2/5 | 4d10+5 I | 4 | 20 | 2 Full | — | 55 kg | 1,000 | Scarce |
-| DH1 The Inquisitor's Handbook | 254 | Heavy | 300m | S/2/5 | 4d10+5 I | 4 | 20 | 2 Full | — | 55 kg | 1,000 | Scarce |
 | RT faithandcoin | 82 | Heavy | 300m | S/3/– | 3d10+8 I | 6 | 20 | 2 Full | Reliable | 40 kg | — | Very Rare |
 | DH2 Core Rulebook | 154 | Heavy | 300m | S/3/– | 3d10+8 I | 6 | 24 | 2 Full | Reliable | 40 kg | — | Very Rare |
 

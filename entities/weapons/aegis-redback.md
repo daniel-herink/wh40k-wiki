@@ -3,12 +3,11 @@ title: "Aegis-Redback"
 slug: aegis-redback
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-21
 lines: [dh1]
 tags: [weapon, line-dh1, no-description]
 sources:
   - "dh1/dh1-the-inquisitor-s-handbook p121"
-  - "dh1/dh1-the-inquisitor-s-handbook p251"
 class: ["Heavy"]
 ---
 
@@ -19,7 +18,6 @@ class: ["Heavy"]
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DH1 The Inquisitor's Handbook | 121 | Heavy | 80m | S/–/– | — | 0 | 4 | 3 Full | Blast (6), Snare | 17 kg | 2,000 | Rare |
-| DH1 The Inquisitor's Handbook | 251 | Heavy | 80m | S/–/– | — | 0 | 4 | 3 Full | Blast (6), Snare | 17 kg | 2,000 | Rare |
 
 ## Description
 

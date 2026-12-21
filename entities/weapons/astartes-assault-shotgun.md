@@ -3,12 +3,11 @@ title: "Astartes Assault Shotgun"
 slug: astartes-assault-shotgun
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-21
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
   - "dw/dw-ritesofbattle p142"
-  - "dw/dw-living-errata-v1-1 p13"
 class: ["Basic"]
 ---
 
@@ -19,7 +18,6 @@ class: ["Basic"]
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DW ritesofbattle | 142 | Basic | 30m | S/3/5 | 2d10+4 I | 0 | 20 | Full | Reliable, Scatter | 10 kg | 7 | — |
-| DW Living Errata v1-1 | 13 | Basic | 30m | S/3/5 | 1d10+10 I | 4 | 20 | Full | Reliable, Scatter | 10 kg | 7 | — |
 
 ## Description
 

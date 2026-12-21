@@ -3,7 +3,7 @@ title: "Cybernetics"
 slug: gear/cybernetics
 type: gear-category
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-21
 lines: [dh1, rt, ow, dh2]
 tags: [gear, cybernetics] 
 sources:
@@ -21,9 +21,9 @@ sources:
 
 | Item | Lines |
 |---|---|
-| [Auger Arrays](#auger-arrays) | DH1 |
+| [Aetheric Wave-spars](#aetheric-wave-spars) | RT |
 | [Augmented Senses](#augmented-senses) | RT |
-| [Augur Array](#augur-array) | DH2, RT, OW |
+| [Augur Array](#augur-array) | DH1, DH2, RT, OW |
 | [Autosanguine](#autosanguine) | DH2, OW |
 | [Baleful Eye](#baleful-eye) | DH2, RT, OW |
 | [Ballistic Mechadendrite](#ballistic-mechadendrite) | DH1, RT, OW |
@@ -80,19 +80,18 @@ sources:
 | [Volitor Implant](#volitor-implant) | DH2, RT, OW |
 | [Vox Implant](#vox-implant) | RT |
 | [Weapon Bracing](#weapon-bracing) | RT |
-| [Ætheric Wave-spars](#theric-wave-spars) | RT |
 
-## Auger Arrays
+## Aetheric Wave-spars
 
-| Source | Page | Cost | Availability |
-|---|---|---|---|
-| DH1 Core Rulebook | 154 | 1,000 | Rare |
+| Source | Page | Availability |
+|---|---|---|
+| RT hostileacquisitions (as “Ætheric Wave-spars”) | 69 | Very Rare |
 
 ### Description
 
-These are implanted devices duplicating the effects of special sensors. In all cases their use requires concentration and a Half Action. Common systems function identically to a standard auspex (see page 150). Poor systems possess only a single detection ability (either heat, radiation or electromagnetics) and only function within 20 metres. Good systems function as a full auspex but also allow rerolls on all Perception based Tests when using its functions.
+Grafted to the spine and affixed by thick cables to heavy metal vambraces, these metre-long poles are designed to conduct psychic energy, allowing a psyker to channel more greedily and aggressively, bleeding away some of the excess power. Implants of this sort have been extensively tested by the Calixian Adeptus Astra Telepathica, but it has been found that the power and utility they provide is dangerously unstable, and they are now banned by the decree of none other than Lord Inquisitor Caiden. When a character with this implant Pushes a psychic power, he may add a +1 bonus to his total Psy Rating. Poor ætheric wave-spars also add a further +10 to all rolls on the Psychic Phenomena table. Good-craftsmanship ætheric wavespars instead reduce all rolls on the Psychic Phenomena table by –10, calculated after all other modifiers.
 
-_Source: DH1 Core Rulebook, p. 155_
+_Source: RT hostileacquisitions, p. 69_
 
 ## Augmented Senses
 
@@ -108,13 +107,20 @@ _Source: RT Core Rulebook, p. 149_
 
 ## Augur Array
 
-| Source | Page | Availability |
-|---|---|---|
-| RT Core Rulebook | 153 | Rare |
-| OW Core Rulebook | 205 | Rare |
-| DH2 Core Rulebook | 183 | Rare |
+| Source | Page | Cost | Availability |
+|---|---|---|---|
+| DH1 Core Rulebook (as “Auger Arrays”) | 154 | 1,000 | Rare |
+| RT Core Rulebook | 153 | — | Rare |
+| OW Core Rulebook | 205 | — | Rare |
+| DH2 Core Rulebook | 183 | — | Rare |
 
 ### Description
+
+These are implanted devices duplicating the effects of special sensors. In all cases their use requires concentration and a Half Action. Common systems function identically to a standard auspex (see page 150). Poor systems possess only a single detection ability (either heat, radiation or electromagnetics) and only function within 20 metres. Good systems function as a full auspex but also allow rerolls on all Perception based Tests when using its functions.
+
+_Source: DH1 Core Rulebook, p. 155_
+
+#### Only War
 
 These implanted devices duplicate the effects of sensor systems that go beyond normal human senses. In all cases, their use requires concentration and a Half Action. Common systems function identically to a standard handheld auspex device (see page 200). Poor systems possess only a single detection ability (either heat, radiation, electromagnetics, or very rarely Daemonic taint) and have the limited range of 20 metres. If the augur is set to detect Daemonic taint, it has the possibility to be overwhelmed and malfunction should a Daemon get too close. Good systems function as a full auspex but also allow rerolls on all Perception-based Tests when using its functions. In regards to the Daemonic taint detection, as opposed to the Poor system augur, a Good system cannot be overwhelmed and seems to almost filter out any taint it detects instead of getting backed up by it.
 
@@ -1117,17 +1123,5 @@ _Source: RT Core Rulebook, p. 153_
 ### Description
 
 An articulated, powered network of cables, hydraulic support struts and locking mechanisms are built up the recipient’s arm, beneath the skin and connecting between both muscle and bone all the way up to the shoulder and upper back. All the way along, but concentrated mostly on the forearms and hands, are magnetic clamps that push up beneath or even through the skin, and can affix to specially-altered weapons. The reinforcement spreads the weight of the gun along the arm and absorbs the shock of firing. The system requires no external power source—it runs off of the heat generated by the recipient’s own body—and can accommodate almost any rifle-sized weapon, though ones rebuilt to better fit the bracing (clamping the weapon to the forearm, and relocating the gun’s grip and trigger farther forward) can take better advantage of the structure. A character fitted with weapon bracing can spend a full action connecting a pistol or basic weapon to the external mounts. An affixed weapon can be used in one hand without any penalty that might normally apply, and gains a +20 bonus on all Weapon Skill Tests to resist being disarmed.
-
-_Source: RT hostileacquisitions, p. 69_
-
-## Ætheric Wave-spars
-
-| Source | Page | Availability |
-|---|---|---|
-| RT hostileacquisitions | 69 | Very Rare |
-
-### Description
-
-Grafted to the spine and affixed by thick cables to heavy metal vambraces, these metre-long poles are designed to conduct psychic energy, allowing a psyker to channel more greedily and aggressively, bleeding away some of the excess power. Implants of this sort have been extensively tested by the Calixian Adeptus Astra Telepathica, but it has been found that the power and utility they provide is dangerously unstable, and they are now banned by the decree of none other than Lord Inquisitor Caiden. When a character with this implant Pushes a psychic power, he may add a +1 bonus to his total Psy Rating. Poor ætheric wave-spars also add a further +10 to all rolls on the Psychic Phenomena table. Good-craftsmanship ætheric wavespars instead reduce all rolls on the Psychic Phenomena table by –10, calculated after all other modifiers.
 
 _Source: RT hostileacquisitions, p. 69_

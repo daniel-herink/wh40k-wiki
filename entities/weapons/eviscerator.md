@@ -3,13 +3,12 @@ title: "Eviscerator"
 slug: eviscerator
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-21
 lines: [dh1, rt, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-ow, line-dh2]
 sources:
   - "dh1/dh1-blood-of-martyrs p117"
   - "dh1/dh1-the-inquisitor-s-handbook p189"
-  - "dh1/dh1-the-inquisitor-s-handbook p255"
   - "rt/rt-faithandcoin p90"
   - "ow/ow-core-rulebook p186"
   - "ow/ow-game-master-s-kit p39"
@@ -25,7 +24,6 @@ class: ["Melee"]
 |---|---|---|---|---|---|---|---|---|---|
 | DH1 Blood of Martyrs | 117 | Melee | — | 1d10+10 R | 5 | Tearing, Special, Unwieldy | 12 kg | 750 | Scarce |
 | DH1 The Inquisitor's Handbook | 189 | Melee | — | 1d10+10 R | 5 | Tearing, Special, Unwieldy | 12 kg | 750 | Scarce |
-| DH1 The Inquisitor's Handbook | 255 | Melee | — | 1d10+10 R | 5 | Special, Tearing, Unwieldy | 12 kg | 750 | Scarce |
 | RT faithandcoin | 90 | Melee | — | 2d10+3 R | 5 | Tearing, Unwieldy | 12 kg | — | Very Rare |
 | OW Core Rulebook | 186 | Melee | — | 2d10 R | 9 | Razor Sharp, Tearing, Unwieldy | 15 kg | — | Very Rare |
 | OW Game Master's Kit | 39 | Melee | — | 2d10 R | 9 | Razor-Sharp, Tearing, Unwieldy | — | — | — |
@@ -64,5 +62,4 @@ _Source: DH2 Core Rulebook, p. 160_
 ## Table notes
 
 - † These weapons require two hands to use (DH1 Blood of Martyrs, p. 117)
-- † This weapon requires two hands to use. (DH1 The Inquisitor's Handbook, p. 255)
 - † Weapon is Two-Handed (DH2 Core Rulebook, p. 160)

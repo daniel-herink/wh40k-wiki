@@ -3,7 +3,7 @@ title: "Weapon Upgrades"
 slug: gear/weapon-upgrades
 type: gear-category
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-21
 lines: [dh1, rt, dw, ow, dh2]
 tags: [gear, weapon-upgrades] 
 sources:
@@ -44,8 +44,7 @@ sources:
 | [Devotional Iconography](#devotional-iconography) | DH2 |
 | [Discharge Pack](#discharge-pack) | RT |
 | [Duplus Ammo Clips](#duplus-ammo-clips) | DH1 |
-| [Expanded Magazine](#expanded-magazine) | DH2 |
-| [Extended Magazine](#extended-magazine) | OW |
+| [Extended Magazine](#extended-magazine) | DH2, OW |
 | [Exterminator](#exterminator) | DH1, DH2, OW |
 | [Exterminator Cartridge](#exterminator-cartridge) | RT |
 | [Extra Grip](#extra-grip) | DH1, OW |
@@ -90,8 +89,7 @@ sources:
 | [Targeter](#targeter) | DH1, DH2, OW |
 | [Telescopic Sight](#telescopic-sight) | DH1, DH2, RT, OW |
 | [Tox Dispenser](#tox-dispenser) | DH2, RT, OW |
-| [Tripod and Bipod](#tripod-and-bipod) | OW |
-| [Tripod and Bipods](#tripod-and-bipods) | DH1 |
+| [Tripod and Bipod](#tripod-and-bipod) | DH1, OW |
 | [Tripod/Bipod](#tripod-bipod) | DH2 |
 | [Truesilver Filigree](#truesilver-filigree) | DH2 |
 | [Truesilver Gilding](#truesilver-gilding) | DH2 |
@@ -354,29 +352,24 @@ _Source: RT faithandcoin, p. 93_
 
 _No description in source._
 
-## Expanded Magazine
-
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| DH2 Core Rulebook | 165 | +1kg | Scarce |
-
-### Description
-
-The ammunition storage device, such as drum cartridge or plasma flask, is increased, thus lessening the need to reload during a battle. The clip size of the weapon increases by half its current clip size (rounded up), and thus must be reloaded using ammunition/energy from multiple standard clips to fully stock the larger magazine. Upgrades: Ranged weapons.
-
-_Source: DH2 Core Rulebook, p. 164_
-
 ## Extended Magazine
 
 | Source | Page | Wt | Availability |
 |---|---|---|---|
 | OW Hammer of The Emperor | 122 | +3 kg | Scarce |
+| DH2 Core Rulebook (as “Expanded Magazine”) | 165 | +1kg | Scarce |
 
 ### Description
 
 Preferred by some for their visceral recoil, intimidating sound, and ammunition options, solid projectile weapons are ever at a disadvantage to las weapons in the issue of ammunition capacity. This can be partially remedied by the use of an extended magazine, which, while increasing the weight and possibly throwing off the balance of a gun, requires the user to reload less frequently. Solid projectile weapons are already seldom issued to the Imperial Guard. As such, few regiments have cause to use extended magazines, and so, these deceptively basic upgrades are in fact quite amongst the forces of the Imperial Guard. A weapon with an extended magazine increases its Clip Size by half and increases its weight by one quarter. Upgrades: Autopistol, stub automatic, autogun, or shotgun.
 
 _Source: OW Hammer of The Emperor, p. 122_
+
+#### Dark Heresy (2nd ed.)
+
+The ammunition storage device, such as drum cartridge or plasma flask, is increased, thus lessening the need to reload during a battle. The clip size of the weapon increases by half its current clip size (rounded up), and thus must be reloaded using ammunition/energy from multiple standard clips to fully stock the larger magazine. Upgrades: Ranged weapons.
+
+_Source: DH2 Core Rulebook, p. 164_
 
 ## Exterminator
 
@@ -1102,27 +1095,22 @@ _Source: DH2 Core Rulebook, p. 166_
 
 ## Tripod and Bipod
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| OW Core Rulebook | 189 | +2kg | Average |
-
-### Description
-
-These attachments are for heavier weapons or those using integral ammunition canisters rather than a backpackmounted source (such as plasma guns or meltaguns). Resting the weapon on the ground increases accuracy but sacrifices mobility, thus making them more common in static defence lines. Bipods and tripods allow a weapon to be braced anywhere there is a reasonably flat surface. A weapon braced on a bipod has a 90-degree fire arc, while one on a tripod has a 180-degree arc. Upgrades: Any Basic or Heavy weapon.
-
-_Source: OW Core Rulebook, p. 191_
-
-## Tripod and Bipods
-
 | Source | Page | Wt | Cost | Availability |
 |---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 180 | +2kg | 25 | Average |
+| DH1 The Inquisitor's Handbook (as “Tripod and Bipods”) | 180 | +2kg | 25 | Average |
+| OW Core Rulebook | 189 | +2kg | — | Average |
 
 ### Description
 
 These attachments are for heavier weapons or those using integral ammunition canisters rather than a backpackmounted source (such as plasma guns or meltaguns). Resting the weapon on the ground increases accuracy but sacrifices mobility, thus making them more common in static defence lines. Bipods and tripods allow a weapon to be braced anywhere there is a reasonably flat surface. A weapon braced on a bipod has a 90-degree fire arc while one on a tripod has a 180-degree arc. Bracing with a tripod requires a Full Action. Bracing with a bipod requires a Half Action.
 
 _Source: DH1 The Inquisitor's Handbook, p. 180_
+
+#### Only War
+
+These attachments are for heavier weapons or those using integral ammunition canisters rather than a backpackmounted source (such as plasma guns or meltaguns). Resting the weapon on the ground increases accuracy but sacrifices mobility, thus making them more common in static defence lines. Bipods and tripods allow a weapon to be braced anywhere there is a reasonably flat surface. A weapon braced on a bipod has a 90-degree fire arc, while one on a tripod has a 180-degree arc. Upgrades: Any Basic or Heavy weapon.
+
+_Source: OW Core Rulebook, p. 191_
 
 ## Tripod/Bipod
 
