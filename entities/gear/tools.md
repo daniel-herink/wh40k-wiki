@@ -71,8 +71,7 @@ sources:
 | [Data-conduit cable (5m)](#data-conduit-cable-5m) | DH1 |
 | [Data-loom (Hadd-pattern)](#data-loom-hadd-pattern) | RT |
 | [Data-slate](#data-slate) | DH1, DH2, RT, DW, BC, OW |
-| [Demolition Charge](#demolition-charge) | DH1, RT, BC, OW |
-| [Demolition Charges](#demolition-charges) | DW |
+| [Demolition Charge](#demolition-charge) | DH1, RT, DW, BC, OW |
 | [Demolition Kit](#demolition-kit) | DH2, BC |
 | [Diagnosticator](#diagnosticator) | DW |
 | [Diagnostor](#diagnostor) | DH2, RT, OW |
@@ -888,12 +887,13 @@ _Source: DH2 Core Rulebook, p. 176_
 
 ## Demolition Charge
 
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 151 | 1 kg | 250 | Scarce |
-| RT Core Rulebook | 144 | 1 kg | — | Scarce |
-| BC Core Rulebook | 187 | 1 kg | — | Rare |
-| OW Core Rulebook | 202 | 1 kg | — | Scarce |
+| Source | Page | Wt | Cost | Availability | Req | Renown |
+|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 151 | 1 kg | 250 | Scarce | — | — |
+| RT Core Rulebook | 144 | 1 kg | — | Scarce | — | — |
+| DW Core Rulebook (as “Demolition Charges”) | 175 | 1 kg | — | — | 10 | – |
+| BC Core Rulebook | 187 | 1 kg | — | Rare | — | — |
+| OW Core Rulebook | 202 | 1 kg | — | Scarce | — | — |
 
 ### Description
 
@@ -918,16 +918,6 @@ _Source: BC Core Rulebook, p. 185_
 A demolition charge is a simple explosive device, commonly used for blowing open doors, breaching bulkheads, and destroying infrastructure. The listed weight for a demolition charge represents 1kg of explosives, though it is possible to rig charges together, thus increasing their destructive potential. When a demolition charge explodes, anything caught within its blast suffers 3d10 Explosive Damage plus 2 Damage for every kilogram used. The blast radius is 5 meters for each kilogram used. For setting and defusing explosives, see the Tech-Use Skill on (see page 133).
 
 _Source: OW Core Rulebook, p. 202_
-
-## Demolition Charges
-
-| Source | Page | Wt | Req | Renown |
-|---|---|---|---|---|
-| DW Core Rulebook | 175 | 1 kg | 10 | – |
-
-### Description
-
-_No description in source._
 
 ## Demolition Kit
 

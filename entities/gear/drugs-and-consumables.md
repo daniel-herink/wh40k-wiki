@@ -90,8 +90,7 @@ sources:
 | [Rhodopis Juice](#rhodopis-juice) | RT |
 | [Rotgut Booze](#rotgut-booze) | DH1 |
 | [Sacred Machine Oil](#sacred-machine-oil) | DH1 |
-| [Sacred Ungents](#sacred-ungents) | DW |
-| [Sacred Unguents](#sacred-unguents) | DH2, RT, OW |
+| [Sacred Unguents](#sacred-unguents) | DH2, RT, DW, OW |
 | [Sandstone](#sandstone) | DH1 |
 | [Sanguine Exodus](#sanguine-exodus) | RT |
 | [Satrophine](#satrophine) | BC |
@@ -1056,23 +1055,14 @@ Machine oil blessed by the Omnissiah is much sought after for its mystical prope
 
 _Source: DH1 Core Rulebook, p. 150_
 
-## Sacred Ungents
-
-| Source | Page | Wt | Req | Renown |
-|---|---|---|---|---|
-| DW Core Rulebook | 173 | – | 20 | – |
-
-### Description
-
-_No description in source._
-
 ## Sacred Unguents
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| RT Core Rulebook | 143 | — | Very Rare |
-| OW Core Rulebook | 199 | – | Very Rare |
-| DH2 Core Rulebook | 174 | — | Very Rare |
+| Source | Page | Wt | Availability | Req | Renown |
+|---|---|---|---|---|---|
+| RT Core Rulebook | 143 | — | Very Rare | — | — |
+| DW Core Rulebook (as “Sacred Ungents”) | 173 | – | — | 20 | – |
+| OW Core Rulebook | 199 | – | Very Rare | — | — |
+| DH2 Core Rulebook | 174 | — | Very Rare | — | — |
 
 ### Description
 

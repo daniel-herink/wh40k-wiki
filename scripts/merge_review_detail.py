@@ -5,8 +5,13 @@ For every near-duplicate pair, print each name's wiki location, its stat rows (s
 the first part of its description, so the pair can be judged without opening the pages.
 
     merge_review_detail.py --entities entities --review logs/item_merge_review.txt --out logs/merge_review_detail.md
+
+Or, for hand-picked pairs with a suggestion and a "Decision:" line each:
+    merge_review_detail.py --entities entities --pairs data/bc_astartes_review_pairs.json --out docs/NAME.md
+--pairs refuses to overwrite an existing file, since it may hold the user's decisions.
 """
 import argparse
+import json
 import re
 from pathlib import Path
 
@@ -34,7 +39,7 @@ def index_entities(root: Path) -> dict[str, list[dict]]:
 
 def entry(where: str, body: str, desc_head: str) -> dict:
     stats, _, desc = body.partition(desc_head)
-    rows = [ln for ln in stats.splitlines() if ln.startswith("|") and not re.match(r"^\|[-| ]+\|$", ln)]
+    rows = [ln for ln in stats.splitlines() if ln.startswith("|")]
     desc_lines = [ln for ln in desc.splitlines()
                   if ln.strip() and not ln.startswith(("#", "_Source", "Same text in"))]
     srcs = re.findall(r"^_Source: (.+?)_$", desc, re.M)
@@ -58,14 +63,38 @@ def render(name: str, idx) -> list[str]:
     return out
 
 
+def render_pairs(doc: dict, idx) -> tuple[str, int, list[str]]:
+    out, n, missing = [f"# {doc['title']}", "", doc["intro"], ""], 0, []
+    for sec in doc["sections"]:
+        out += [f"## {sec['title']} ({len(sec['pairs'])})", ""]
+        if sec.get("intro"):
+            out += [sec["intro"], ""]
+        for x, y, note in sec["pairs"]:
+            n += 1
+            missing += [m for m in (x, y) if m not in idx]
+            out += [f"### {n}. {x}  vs  {y}", "", f"{note}.", "", "Decision: ", ""]
+            out += render(x, idx) + render(y, idx) + ["---", ""]
+    return "\n".join(out) + "\n", n, missing
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--entities", type=Path, required=True)
-    ap.add_argument("--review", type=Path, required=True)
+    ap.add_argument("--review", type=Path)
+    ap.add_argument("--pairs", type=Path, help="JSON of hand-picked pairs (see module docstring)")
     ap.add_argument("--out", type=Path, required=True)
     ap.add_argument("--groups", type=Path, help="optional: 'group<TAB>a<TAB>b' lines to section the output")
     a = ap.parse_args()
+    if not (a.review or a.pairs):
+        ap.error("one of --review / --pairs is required")
     idx = index_entities(a.entities)
+    if a.pairs:
+        if a.out.exists():
+            ap.error(f"{a.out} exists and may hold decisions; choose another name")
+        text, n, missing = render_pairs(json.loads(a.pairs.read_text()), idx)
+        a.out.write_text(text)
+        print(f"{n} pairs -> {a.out}; names not found: {missing or 'none'}")
+        return 0
     pairs = [m.groups() for ln in a.review.read_text().splitlines() if (m := PAIR_RE.match(ln))]
     groups: dict[tuple[str, str], str] = {}
     order: list[str] = []

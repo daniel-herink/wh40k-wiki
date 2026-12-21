@@ -1,0 +1,272 @@
+{
+ "title": "BC / Astartes look-alike review",
+ "intro": "Write your answer after each \"Decision:\". A blank one means I leave that pair as it is.\n\nA merge means one page with a stat row per book and each game's description kept, as with Lightning Claw. Damage differs between the lines throughout: BC's Legion bolt weapons use 1d10+9, while the DW core book uses 2d10+5.",
+ "sections": [
+  {
+   "title": "BC Legion ranged weapons vs DW Astartes",
+   "pairs": [
+    [
+     "Legion Bolter",
+     "Astartes Bolter (Godwyn)",
+     "Suggest merge"
+    ],
+    [
+     "Legion Bolt Pistol",
+     "Astartes Bolt Pistol",
+     "Suggest merge"
+    ],
+    [
+     "Legion Heavy Bolter",
+     "Astartes Heavy Bolter",
+     "Suggest merge"
+    ],
+    [
+     "Legion Combi-Weapon",
+     "Astartes Combi-Weapon",
+     "Suggest merge"
+    ],
+    [
+     "Legion Combibolter",
+     "Astartes Storm Bolter",
+     "Suggest separate: same role, but a twin-linked combi-bolter is not a storm bolter"
+    ],
+    [
+     "Legion Meltagun",
+     "Astartes Meltagun (Vulkan)",
+     "Suggest merge"
+    ],
+    [
+     "Multi-melta",
+     "Astartes Multi-melta (Maxima)",
+     "Unsure: BC has no Legion version, but its text says only a Chaos Space Marine can carry it. The page may also hold human versions from other lines"
+    ],
+    [
+     "Inferno Pistol",
+     "Astartes Infernus Pistol",
+     "Unsure: BC does not mark it as a Legion weapon"
+    ],
+    [
+     "Legion Plasma Gun",
+     "Astartes Plasma Gun (Ragefire)",
+     "Suggest merge"
+    ],
+    [
+     "Legion Plasma Pistol",
+     "Astartes Plasma Pistol",
+     "Suggest merge"
+    ],
+    [
+     "Plasma Cannon",
+     "Astartes Plasma Cannon",
+     "Unsure: BC does not mark it as a Legion weapon, and you already merged M31 Plasma Cannon into this page"
+    ],
+    [
+     "Legion Flamer",
+     "Astartes Flamer",
+     "Suggest merge"
+    ],
+    [
+     "Legion Heavy Flamer",
+     "Astartes Heavy Flamer",
+     "Suggest merge"
+    ],
+    [
+     "Legion Shotgun",
+     "Astartes Shotgun",
+     "Suggest merge"
+    ],
+    [
+     "Hell Hammer Lascannon",
+     "Astartes Lascannon",
+     "Suggest separate: a named pattern, not marked as a Legion weapon"
+    ],
+    [
+     "Missile Launcher",
+     "Astartes Missile Launcher (Soundstrike)",
+     "Suggest separate: BC does not mark it as a Legion weapon"
+    ]
+   ]
+  },
+  {
+   "title": "BC Legion melee weapons vs DW Astartes",
+   "pairs": [
+    [
+     "Chainsword (Legion)",
+     "Astartes Chainsword",
+     "Suggest merge"
+    ],
+    [
+     "Legion Chainfist",
+     "Astartes Chainfist",
+     "Suggest merge"
+    ],
+    [
+     "Power Axe (Legion)",
+     "Astartes Power Axe",
+     "Suggest merge"
+    ],
+    [
+     "Power Fist (Legion)",
+     "Astartes Power Fist",
+     "Suggest merge"
+    ],
+    [
+     "Power Sword (Legion)",
+     "Astartes Power Sword",
+     "Suggest merge"
+    ],
+    [
+     "Thunder Hammer (Legion)",
+     "Astartes Thunder Hammer",
+     "Suggest merge"
+    ],
+    [
+     "Legion Combat Knife",
+     "Astartes Combat Knife",
+     "Suggest merge"
+    ],
+    [
+     "Force Staff",
+     "Astartes Force Staff",
+     "Suggest separate: BC does not mark it as a Legion weapon"
+    ],
+    [
+     "Force Sword",
+     "Astartes Force Sword",
+     "Suggest separate: BC does not mark it as a Legion weapon"
+    ]
+   ]
+  },
+  {
+   "title": "BC Legion armour and grenades vs DW Astartes",
+   "pairs": [
+    [
+     "Legion Power Armour",
+     "Astartes Power Armour",
+     "Suggest merge"
+    ],
+    [
+     "Legion Terminator Armour",
+     "Astartes Terminator Armour",
+     "Suggest merge"
+    ],
+    [
+     "Legion Frag Grenade",
+     "Astartes Frag Grenade",
+     "Suggest merge"
+    ],
+    [
+     "Legion Krak Grenade",
+     "Astartes Krak Grenade",
+     "Suggest merge"
+    ]
+   ]
+  },
+  {
+   "title": "Chaos Space Marine weapons printed in both BC and DW (Mark of the Xenos)",
+   "pairs": [
+    [
+     "Noise Marine Blastmaster (Explosive Crescendo)",
+     "Blastmaster (Explosive Crescendo)",
+     "Suggest merge"
+    ],
+    [
+     "Noise Marine Blastmaster (Hail of Noise)",
+     "Blastmaster (Hail of Noise)",
+     "Suggest merge"
+    ],
+    [
+     "Noise Marine Doom Siren",
+     "Doom Siren",
+     "Suggest merge"
+    ],
+    [
+     "Noise Marines Sonic Blaster",
+     "Sonic Blaster",
+     "Suggest merge"
+    ],
+    [
+     "Chainaxe (Legion)",
+     "Berzerker Axe",
+     "Unsure: both are Chaos Space Marine chain axes, with different stats"
+    ]
+   ]
+  },
+  {
+   "title": "DW Final Sanction: Space Marine weapons on the wrong pages",
+   "intro": "Final Sanction (p20) prints its Space Marine weapons without \"Astartes\", so they were put on the human weapon pages. In each pair only the DW finalsanction row would move; the rest of the first page stays.",
+   "pairs": [
+    [
+     "Bolter",
+     "Astartes Bolter (Godwyn)",
+     "Suggest moving the row"
+    ],
+    [
+     "Bolt Pistol",
+     "Astartes Bolt Pistol",
+     "Suggest moving the row"
+    ],
+    [
+     "Heavy Bolter",
+     "Astartes Heavy Bolter",
+     "Suggest moving the row"
+    ],
+    [
+     "Chainsword",
+     "Astartes Chainsword",
+     "Suggest moving the row"
+    ],
+    [
+     "Power Fist",
+     "Astartes Power Fist",
+     "Suggest moving the row"
+    ],
+    [
+     "Combat Knife",
+     "Astartes Combat Knife",
+     "Suggest moving the row"
+    ],
+    [
+     "Frag Grenade",
+     "Astartes Frag Grenade",
+     "Suggest moving the row"
+    ],
+    [
+     "Krak Grenade",
+     "Astartes Krak Grenade",
+     "Suggest moving the row"
+    ]
+   ]
+  },
+  {
+   "title": "Recorded as separate (your answer), for a second look",
+   "pairs": [
+    [
+     "Charge Pack",
+     "Discharge Pack",
+     "Recorded as separate"
+    ],
+    [
+     "Arm Weapon Mounting",
+     "Forearm Weapon Mounting",
+     "Recorded as separate"
+    ],
+    [
+     "Aethéme Blade",
+     "Aether Blade",
+     "Recorded as separate"
+    ],
+    [
+     "Astartes Digital Flamer",
+     "Astartes Digital Laser",
+     "Recorded as separate"
+    ],
+    [
+     "Astartes Digital Laser",
+     "Astartes Digital Melta",
+     "Recorded as separate"
+    ]
+   ]
+  }
+ ]
+}
