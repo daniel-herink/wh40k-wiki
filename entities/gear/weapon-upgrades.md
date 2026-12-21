@@ -12,6 +12,7 @@ sources:
   - "dh2/dh2-core-rulebook"
   - "dh2/dh2-enemies-beyond"
   - "dh2/dh2-enemies-within"
+  - "dw/dw-corerulebook"
   - "dw/dw-ritesofbattle"
   - "ow/ow-core-rulebook"
   - "ow/ow-hammer-of-the-emperor"
@@ -27,6 +28,9 @@ sources:
 |---|---|
 | [Adamantine Chainguard](#adamantine-chainguard) | DH2 |
 | [Adamantine Hilt Guard](#adamantine-hilt-guard) | RT |
+| [Arm Weapon Mounting](#arm-weapon-mounting) | DW |
+| [Astartes Melee Attachment (Chain)](#astartes-melee-attachment-chain) | DW |
+| [Astartes Melee Attachment (Mono)](#astartes-melee-attachment-mono) | DW |
 | [Auto-Senses](#auto-senses) | DH2 |
 | [Auxiliary Grenade Launcher](#auxiliary-grenade-launcher) | DH2, OW |
 | [Auxiliary Shotgun](#auxiliary-shotgun) | OW |
@@ -41,14 +45,16 @@ sources:
 | [Counterfeit Xenos Weapon](#counterfeit-xenos-weapon) | RT |
 | [Custom Grip](#custom-grip) | DH2 |
 | [Deactivated Safety Features](#deactivated-safety-features) | DH2 |
+| [Deathwatch Suspensor](#deathwatch-suspensor) | DW |
 | [Devotional Iconography](#devotional-iconography) | DH2 |
+| [Dipole Mag-lock](#dipole-mag-lock) | DW |
 | [Discharge Pack](#discharge-pack) | RT |
 | [Duplus Ammo Clips](#duplus-ammo-clips) | DH1 |
 | [Extended Magazine](#extended-magazine) | DH2, OW |
 | [Exterminator](#exterminator) | DH1, DH2, OW |
 | [Exterminator Cartridge](#exterminator-cartridge) | RT |
 | [Extra Grip](#extra-grip) | DH1, OW |
-| [Fire Selector](#fire-selector) | DH1, DH2, RT |
+| [Fire Selector](#fire-selector) | DH1, DH2, RT, DW |
 | [Fluid Action](#fluid-action) | DH2 |
 | [Forearm Weapon Mounting](#forearm-weapon-mounting) | DH1, DH2, RT, OW |
 | [Grapnel Mounting](#grapnel-mounting) | OW |
@@ -66,28 +72,28 @@ sources:
 | [Modified Stock](#modified-stock) | DH2 |
 | [Mono](#mono) | DH1, DH2, RT, OW |
 | [Mono-sight](#mono-sight) | RT |
-| [Motion Predictor](#motion-predictor) | DH2, RT, OW |
+| [Motion Predictor](#motion-predictor) | DH2, RT, DW, OW |
 | [Omni-Scope](#omni-scope) | DH2, RT, OW |
 | [Overcharge Pack](#overcharge-pack) | DH1, RT, OW |
 | [Pentagramatic Wards](#pentagramatic-wards) | DH2 |
 | [Photo Sight](#photo-sight) | DH2, OW |
 | [Photo-scope](#photo-scope) | RT |
 | [Pistol Grip](#pistol-grip) | DH2, RT |
-| [Preysense Sight](#preysense-sight) | DH2, OW |
+| [Preysense Sight](#preysense-sight) | DH2, DW, OW |
 | [Preysense-scope](#preysense-scope) | RT |
 | [Pyre-lance Nozzle](#pyre-lance-nozzle) | RT |
 | [Quick-Release](#quick-release) | DH2 |
 | [Rangefinder](#rangefinder) | RT |
-| [Red-Dot Laser Sight](#red-dot-laser-sight) | DH1, DH2, RT, OW |
+| [Red-Dot Laser Sight](#red-dot-laser-sight) | DH1, DH2, RT, DW, OW |
 | [Reinforced](#reinforced) | DH2 |
 | [Sacred Inscriptions](#sacred-inscriptions) | DH2 |
-| [Silencer](#silencer) | DH1, DH2, RT, OW |
+| [Silencer](#silencer) | DH1, DH2, RT, DW, OW |
 | [Stabiliser Harness](#stabiliser-harness) | RT |
 | [Starflare Vents](#starflare-vents) | RT |
 | [Suspensors](#suspensors) | DH2, RT, OW |
 | [Symbol of Sanctity](#symbol-of-sanctity) | OW |
 | [Targeter](#targeter) | DH1, DH2, OW |
-| [Telescopic Sight](#telescopic-sight) | DH1, DH2, RT, OW |
+| [Telescopic Sight](#telescopic-sight) | DH1, DH2, RT, DW, OW |
 | [Tox Dispenser](#tox-dispenser) | DH2, RT, OW |
 | [Tripod and Bipod](#tripod-and-bipod) | DH1, OW |
 | [Tripod/Bipod](#tripod-bipod) | DH2 |
@@ -121,6 +127,42 @@ _Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 50_
 More than a simple crossguards or quillons, some sword hilts provide significant protection to the hand that wields them. The best of these are basket-hilt guards crafted from adamantium alloys that effectively shield the whole hand. Some hilts are elaborately fashioned with intricate designs, effigies of Imperial saints, or even the noble visage of the Emperor Himself. Melee weapons with adamantine hilt guards grant an additional two Degrees of Success on successful Weapon Skill Tests when using the Disarm Talent and grant 2 additional Armour Points to the arm wielding the sword.
 
 _Source: RT faithandcoin, p. 92_
+
+## Arm Weapon Mounting
+
+| Source | Page | Wt | Req | Renown |
+|---|---|---|---|---|
+| DW Core Rulebook | 158 | +1.5 | 10 | Distinguished |
+
+### Description
+
+This heavy bracing allows a single ranged weapon to be mounted along the arm, with specific hand movements or MIU input triggering the weapon. This allows the user to keep both hands free, and can have a strong visual impression as the Battle-Brother brings forth a storm of destruction with the sweep of his hand. This upgrade reduces the weapon’s Range by 30%. It is also possible to mount a weapon at the shoulder instead of on the forearm, with the same effects. Upgrades: Las, Solid Projectile, Bolt, or Melta Pistol, or Auxiliary Grenade Launcher
+
+_Source: DW Core Rulebook, p. 157_
+
+## Astartes Melee Attachment (Chain)
+
+| Source | Page | Wt | Req | Renown |
+|---|---|---|---|---|
+| DW Core Rulebook | 158 | +8 | 9 | – |
+
+### Description
+
+The value of a bayonet or similar combat attachment on a ranged weapon is unquestioned, giving the wielder versatility to deal with enemies close-up without having to change weapons. However, the common spear-like attachments made for normal human weapons would be an insult to both a Space Marine and his weapon. The Adeptus Astartes utilize fine, mono-edged blades and whirring chain attachments that are almost as effective in melee combat as a dedicated sword. Melee attachments are available that allow the weapon to count as either a Combat Knife or a Chainsword in close combat, although in the latter case it lacks the Balanced Quality. Upgrades: Any Basic ranged weapon
+
+_Source: DW Core Rulebook, p. 157 (described under “Astartes Melee Attachment”)_
+
+## Astartes Melee Attachment (Mono)
+
+| Source | Page | Wt | Req | Renown |
+|---|---|---|---|---|
+| DW Core Rulebook | 158 | +2 | 7 | – |
+
+### Description
+
+The value of a bayonet or similar combat attachment on a ranged weapon is unquestioned, giving the wielder versatility to deal with enemies close-up without having to change weapons. However, the common spear-like attachments made for normal human weapons would be an insult to both a Space Marine and his weapon. The Adeptus Astartes utilize fine, mono-edged blades and whirring chain attachments that are almost as effective in melee combat as a dedicated sword. Melee attachments are available that allow the weapon to count as either a Combat Knife or a Chainsword in close combat, although in the latter case it lacks the Balanced Quality. Upgrades: Any Basic ranged weapon
+
+_Source: DW Core Rulebook, p. 157 (described under “Astartes Melee Attachment”)_
 
 ## Auto-Senses
 
@@ -318,6 +360,18 @@ The weapon has been modified so that its volatile nature is always at the forefr
 
 _Source: DH2 Core Rulebook, p. 163_
 
+## Deathwatch Suspensor
+
+| Source | Page | Wt | Req | Renown |
+|---|---|---|---|---|
+| DW Core Rulebook | 158 | x1/2 | 25 | Respected |
+
+### Description
+
+Because a Deathwatch Kill-team is often deployed without support, the ultimate in battlefield flexibility is required. The anti-grav plates and studs of suspensors attach to a weapon or equipment, making it easier to use by offsetting some of the weight. Suspensors reduce the weight of a weapon by half, allowing Heavy weapons to be deployed in a wider range of situations. When firing a weapon with suspensors, the operator counts as having the Auto-stabilised Trait—meaning he always counts as braced and may fire the weapon on semi- or full-automatic as a Half Action and never suffers penalties for moving and firing. Upgrades: Any Heavy ranged weapon
+
+_Source: DW Core Rulebook, p. 157_
+
 ## Devotional Iconography
 
 | Source | Page | Wt | Availability |
@@ -329,6 +383,18 @@ _Source: DH2 Core Rulebook, p. 163_
 Devotional iconography takes many forms, including sanctified scrolls, purity seals, large metal halos, and even entire suits of armour covered in barely visible micro-etching. Effect: The wearer gains a +10 bonus to Command tests when dealing with those faithful to the Imperium, but suffers a –10 penalty to Fellowship tests when dealing with those not loyal to the Emperor. Used With: Any armour.
 
 _Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 50_
+
+## Dipole Mag-lock
+
+| Source | Page | Wt | Req | Renown |
+|---|---|---|---|---|
+| DW Core Rulebook | 158 | – | 5 | – |
+
+### Description
+
+For warriors in power armour, mag-locks are as common as holsters for securing weapons. The typical mag-lock consists of strong electromagnets near a suit of power armour’s surface, and mirrored magnets on the weapon to be attached. A dipole mag-lock can reverse its magnetic field to literally propel the weapon into the wielder’s hand. This is typically accomplished by embedding small proximity triggers in the glove of the weapon hand that cause the magnet to reverse polarity when brought near it. However, versions using verbal and more sophisticated somatic cues also exist. A dipole mag-lock grants the Quick Draw Talent for the upgraded weapon. If the character already has Quick Draw, he may draw his weapon as part of a Parry, allowing him to go from unarmed to deflecting an enemy blade with his own in the blink of an eye. Upgrades: Any Pistol or Basic ranged weapon, or any melee weapon that may be wielded in one hand
+
+_Source: DW Core Rulebook, p. 158_
 
 ## Discharge Pack
 
@@ -422,11 +488,12 @@ Same text in: OW Core Rulebook p. 189.
 
 ## Fire Selector
 
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 142 | +0.5 kg | 25 | Scarce |
-| RT Core Rulebook | 134 | +1 kg | — | Scarce |
-| DH2 Core Rulebook | 165 | +1kg | — | Rare |
+| Source | Page | Wt | Cost | Availability | Req | Renown |
+|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 142 | +0.5 kg | 25 | Scarce | — | — |
+| RT Core Rulebook | 134 | +1 kg | — | Scarce | — | — |
+| DW Core Rulebook | 158 | +1 | — | — | 2 | – |
+| DH2 Core Rulebook | 165 | +1kg | — | Rare | — | — |
 
 ### Description
 
@@ -435,6 +502,12 @@ For weapons that can use differing ammunition rounds, a shot selector can be fit
 _Source: DH1 Core Rulebook, p. 143_
 
 Same text in: RT Core Rulebook p. 134.
+
+#### Deathwatch
+
+A staple tool of the Deathwatch, a shot selector allows for speed and ease of switching between magazines of different ammunition, maximising tactical flexibility when deployed under uncertain parameters. A weapon with a fire selector can have up to three different clips added. At the start of the shooter’s Turn, he can use his fire selector to choose which clip he wishes to draw ammo from. Upgrades: Bolt or Solid Projectile Pistols, and Bolt or Solid Projectile Basic weapons
+
+_Source: DW Core Rulebook, p. 158_
 
 #### Dark Heresy (2nd ed.)
 
@@ -699,17 +772,24 @@ _Source: RT hostileacquisitions, p. 59_
 
 ## Motion Predictor
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| RT Core Rulebook | 134 | +0.5 kg | Very Rare |
-| OW Core Rulebook | 189 | +0.5kg | Very Rare |
-| DH2 Core Rulebook | 165 | +0.5kg | Very Rare |
+| Source | Page | Wt | Availability | Req | Renown |
+|---|---|---|---|---|---|
+| RT Core Rulebook | 134 | +0.5 kg | Very Rare | — | — |
+| DW Core Rulebook | 158 | +0.5 | — | 20 | Respected |
+| OW Core Rulebook | 189 | +0.5kg | Very Rare | — | — |
+| DH2 Core Rulebook | 165 | +0.5kg | Very Rare | — | — |
 
 ### Description
 
 A complex target-tracking cogitator in this device is activated once the user has sighted the desired target. The Predictor then tracks the target, and when the trigger is pulled will chase the target with all the rounds in a clip in one long burst. A Motion Predictor adds a +10% bonus to Ballistic Skill Tests, but only functions when the weapon is fired on semi-automatic or fully automatic modes. Upgrades: Any non-primitive ranged weapon capable of Semi-Auto or Full Auto fire.
 
 _Source: RT Core Rulebook, p. 135_
+
+#### Deathwatch
+
+A complex target-tracking cogitator in this device activates once the user has sighted the desired target. The Predictor then tracks the target, and when the trigger is pulled chases the target with all the rounds in a clip in one long burst. A Motion Predictor adds a +10 bonus to Ballistic Skill Tests but only functions when the weapon is fired on semi-automatic or fully automatic mode. Upgrades: Any non-Primitive ranged weapon capable of semi-auto or full auto fire. The target acquisition component of a Motion Predictor must be installed as a sight, and a gun may only have one sight.
+
+_Source: DW Core Rulebook, p. 158_
 
 #### Only War
 
@@ -817,18 +897,29 @@ _Source: DH2 Core Rulebook, p. 165_
 
 ## Preysense Sight
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| OW Core Rulebook | 189 | +0.5kg | Very Rare |
-| DH2 Core Rulebook | 165 | +0.5kg | Very Rare |
+| Source | Page | Wt | Availability | Req | Renown |
+|---|---|---|---|---|---|
+| DW Core Rulebook | 158 | +0.5 | — | 10 | – |
+| OW Core Rulebook | 189 | +0.5kg | Very Rare | — | — |
+| DH2 Core Rulebook | 165 | +0.5kg | Very Rare | — | — |
 
 ### Description
+
+This is a weapon sight that shows thermal images and reveals the hiding places of enemies who lurk in the darkness. A character using a preysense sight suffers no penalties due to darkness and gains a +20 bonus to vision based Perception Tests at night. Upgrades: Any Basic Las, Solid Projectile, Bolt, or Plasma weapon. A preysense sight counts as a sight, and a gun may only have one sight.
+
+_Source: DW Core Rulebook, p. 158_
+
+#### Only War
 
 This is a weapon sight that shows thermal images and reveals the hiding places of enemies who lurk in the darkness. A character using a preysense sight suffers no penalties due to darkness and gains a +20 bonus to vision-based Perception Tests in the dark. Upgrades: Any Basic ranged Las, Solid Projectile, Bolt, Low- Tech, or Plasma weapon. A gun can only have one sight.
 
 _Source: OW Core Rulebook, p. 190_
 
-Same text in: DH2 Core Rulebook p. 165.
+#### Dark Heresy (2nd ed.)
+
+This device shows thermal images and reveals the hiding places of enemies who lurk in the darkness. A character using a preysense sight suffers no penalties due to darkness and gains a +20 bonus to vision-based Perception tests in the dark. Upgrades: Any ranged Las, Solid Projectile, Bolt, Low-Tech, or Plasma weapon of the Basic class. A gun can only have one sight.
+
+_Source: DH2 Core Rulebook, p. 165_
 
 ## Preysense-scope
 
@@ -878,12 +969,13 @@ _Source: RT hostileacquisitions, p. 59_
 
 ## Red-Dot Laser Sight
 
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 142 | +0.5 kg | 50 | Scarce |
-| RT Core Rulebook | 134 | +0.5 kg | — | Scarce |
-| OW Core Rulebook | 189 | +0.5kg | — | Scarce |
-| DH2 Core Rulebook | 165 | +0.5kg | — | Scarce |
+| Source | Page | Wt | Cost | Availability | Req | Renown |
+|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 142 | +0.5 kg | 50 | Scarce | — | — |
+| RT Core Rulebook | 134 | +0.5 kg | — | Scarce | — | — |
+| DW Core Rulebook | 158 | +0.5 | — | — | 10 | – |
+| OW Core Rulebook | 189 | +0.5kg | — | Scarce | — | — |
+| DH2 Core Rulebook | 165 | +0.5kg | — | Scarce | — | — |
 
 ### Description
 
@@ -891,7 +983,7 @@ This is a laser sight that grants a +10 bonus to Ballistic Skill Tests when the 
 
 _Source: DH1 Core Rulebook, p. 143_
 
-Same text in: RT Core Rulebook p. 135.
+Same text in: RT Core Rulebook p. 135; DW Core Rulebook p. 158.
 
 #### Only War
 
@@ -931,12 +1023,13 @@ _Source: DH2 Core Rulebook, p. 165_
 
 ## Silencer
 
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 142 | +0.5 kg | 10 | Plentiful |
-| RT Core Rulebook | 134 | +0.5 kg | — | Plentiful |
-| OW Core Rulebook | 189 | +0.5kg | — | Plentiful |
-| DH2 Core Rulebook | 165 | +0.5kg | — | Plentiful |
+| Source | Page | Wt | Cost | Availability | Req | Renown |
+|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 142 | +0.5 kg | 10 | Plentiful | — | — |
+| RT Core Rulebook | 134 | +0.5 kg | — | Plentiful | — | — |
+| DW Core Rulebook | 158 | +0.5 | — | — | 3 | – |
+| OW Core Rulebook | 189 | +0.5kg | — | Plentiful | — | — |
+| DH2 Core Rulebook | 165 | +0.5kg | — | Plentiful | — | — |
 
 ### Description
 
@@ -945,6 +1038,12 @@ Silencers lower the noise (and flash to a degree) from a weapon’s discharge, p
 _Source: DH1 Core Rulebook, p. 143_
 
 Same text in: RT Core Rulebook p. 135.
+
+#### Deathwatch
+
+Silencers lower the noise from a weapon’s discharge, preventing detection of the shot. Awareness Tests to hear shots made with a silenced weapon suffer an additional –20 penalty and can only be attempted at half the normal distance. Upgrades: Autogun, autopistol, needle sniper rifle.
+
+_Source: DW Core Rulebook, p. 158_
 
 #### Only War
 
@@ -1044,12 +1143,13 @@ _Source: DH2 Core Rulebook, p. 166_
 
 ## Telescopic Sight
 
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 142 | +1 kg | 35 | Average |
-| RT Core Rulebook | 134 | +1 kg | — | Average |
-| OW Core Rulebook | 189 | +1kg | — | Average |
-| DH2 Core Rulebook | 165 | +1kg | — | Average |
+| Source | Page | Wt | Cost | Availability | Req | Renown |
+|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 142 | +1 kg | 35 | Average | — | — |
+| RT Core Rulebook | 134 | +1 kg | — | Average | — | — |
+| DW Core Rulebook | 158 | +1 | — | — | 6 | – |
+| OW Core Rulebook | 189 | +1kg | — | Average | — | — |
+| DH2 Core Rulebook | 165 | +1kg | — | Average | — | — |
 
 ### Description
 
@@ -1057,7 +1157,7 @@ Telescopic sights magnify the target’s image, especially useful for long-range
 
 _Source: DH1 Core Rulebook, p. 143_
 
-Same text in: RT Core Rulebook p. 135.
+Same text in: RT Core Rulebook p. 135; DW Core Rulebook p. 158.
 
 #### Only War
 

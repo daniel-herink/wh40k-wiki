@@ -10,6 +10,7 @@ sources:
   - "bc/bc-core-rulebook"
   - "dh1/dh1-core-rulebook"
   - "dh2/dh2-core-rulebook"
+  - "dw/dw-corerulebook"
   - "dw/dw-ritesofbattle"
   - "ow/ow-core-rulebook"
   - "ow/ow-hammer-of-the-emperor"
@@ -25,7 +26,7 @@ sources:
 | [Backpack](#backpack) | DH1, RT, BC |
 | [Barbed Ring/Venom Nail](#barbed-ring-venom-nail) | BC |
 | [Cameleoline Cloak](#cameleoline-cloak) | DH1, RT, DW, BC, OW |
-| [Charm](#charm) | DH1, RT |
+| [Charm](#charm) | DH1, RT, DW |
 | [Clip/Drop Harness](#clip-drop-harness) | DH1, DH2, BC, OW |
 | [Clothing](#clothing) | DH1 |
 | [Deadspace Earpiece](#deadspace-earpiece) | BC, OW |
@@ -131,10 +132,11 @@ _Source: OW Core Rulebook, p. 198_
 
 ## Charm
 
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 147 | — | Var | Average |
-| RT Core Rulebook | 141 | — | — | Average |
+| Source | Page | Wt | Cost | Availability | Req | Renown |
+|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 147 | — | Var | Average | — | — |
+| RT Core Rulebook | 141 | — | — | Average | — | — |
+| DW Core Rulebook | 172 | – | — | — | 6 | – |
 
 ### Description
 
@@ -143,6 +145,12 @@ A charm is a keepsake, holy relic or good luck token that is intended to draw th
 _Source: DH1 Core Rulebook, p. 147_
 
 Same text in: RT Core Rulebook p. 140.
+
+#### Deathwatch
+
+A charm is a keepsake, holy relic, or good luck token that is intended to draw the benevolent eye of the Emperor, a Primarch, or other patron to the bearer. They take myriad forms including such things as fragments of blessed bolter casings, water from holy seas, and pelts of sacred animals. Charm choices vary with Chapter and with the individual. Charms have no tangible benefits. However, when the unfolding plot calls for something bad to happen to a random squad member, at the GM’s discretion a character with a charm may be exempt. If all characters carry charms, then it is up to the GM to choose which charms are the most potent.
+
+_Source: DW Core Rulebook, p. 172_
 
 ## Clip/Drop Harness
 

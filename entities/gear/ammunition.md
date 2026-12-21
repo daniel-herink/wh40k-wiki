@@ -10,6 +10,7 @@ sources:
   - "dh1/dh1-ascension"
   - "dh2/dh2-enemies-beyond"
   - "dh2/dh2-enemies-within"
+  - "dw/dw-corerulebook"
   - "dw/dw-ritesofbattle"
   - "ow/ow-core-rulebook"
   - "ow/ow-hammer-of-the-emperor"
@@ -30,17 +31,20 @@ sources:
 | [Amputator Shell](#amputator-shell) | RT, OW |
 | [Arrows/Quarrels](#arrows-quarrels) | RT, OW |
 | [Artillery](#artillery) | OW |
+| [Astartes Backpack Ammo Supply](#astartes-backpack-ammo-supply) | DW |
 | [Bleeder Round](#bleeder-round) | RT, OW |
-| [Bolt Shells](#bolt-shells) | RT, OW |
+| [Bolt Shells](#bolt-shells) | RT, DW, OW |
 | [Breaching Rounds](#breaching-rounds) | DW |
-| [Bullets](#bullets) | RT, OW |
+| [Bullets](#bullets) | RT, DW, OW |
 | [Capacitor Rounds](#capacitor-rounds) | RT |
 | [Cartridge](#cartridge) | OW |
 | [Charge Cell](#charge-cell) | OW |
+| [Charge Pack](#charge-pack) | DW |
 | [Charge Pack (basic)](#charge-pack-basic) | RT, OW |
 | [Charge Pack (heavy)](#charge-pack-heavy) | RT, OW |
 | [Charge Pack (pistol)](#charge-pack-pistol) | RT, OW |
 | [Dragonfire Bolts](#dragonfire-bolts) | RT |
+| [Dragonfire Shells](#dragonfire-shells) | DW |
 | [Dumdum Bullets](#dumdum-bullets) | RT, OW |
 | [Envenomed Ammunition](#envenomed-ammunition) | OW |
 | [Executioner Shotgun Shells](#executioner-shotgun-shells) | DH1 |
@@ -48,13 +52,14 @@ sources:
 | [Exitus Rounds](#exitus-rounds) | DH1 |
 | [Exitus Shield-Breaker Rounds](#exitus-shield-breaker-rounds) | DH1 |
 | [Exitus Turbo-Penetrator Rounds](#exitus-turbo-penetrator-rounds) | DH1 |
-| [Exotic](#exotic) | RT, OW |
+| [Exotic](#exotic) | RT, DW, OW |
 | [Expander Rounds](#expander-rounds) | RT, OW |
 | [Explosive Arrows/Quarrels](#explosive-arrows-quarrels) | RT, OW |
 | [Explosive Slug](#explosive-slug) | OW |
 | [Flash Slug](#flash-slug) | OW |
 | [Flechette Shells](#flechette-shells) | RT |
 | [Flechette Shells (Toxic)](#flechette-shells-toxic) | RT |
+| [Fuel](#fuel) | DW |
 | [Fuel (basic)](#fuel-basic) | RT, OW |
 | [Fuel (heavy)](#fuel-heavy) | RT, OW |
 | [Fuel (pistol)](#fuel-pistol) | RT, OW |
@@ -63,25 +68,31 @@ sources:
 | [Heavy Frag Shell](#heavy-frag-shell) | OW |
 | [Heavy Minefield Shell](#heavy-minefield-shell) | OW |
 | [Hellfire Bolts](#hellfire-bolts) | RT |
+| [Hellfire Rounds](#hellfire-rounds) | DW |
 | [High Explosive Rounds](#high-explosive-rounds) | RT |
 | [Hot-Shot Charge Pack](#hot-shot-charge-pack) | RT, OW |
 | [Ignis Rounds](#ignis-rounds) | DW |
+| [Implosion Shells](#implosion-shells) | DW |
 | [Incendiary Rounds](#incendiary-rounds) | RT |
 | [Inferno Shell](#inferno-shell) | RT, OW |
 | [Infernus Mortar Shell](#infernus-mortar-shell) | OW |
-| [Kraken Rounds](#kraken-rounds) | RT |
+| [Kraken Rounds](#kraken-rounds) | RT, DW |
 | [Man-Stopper Bullets](#man-stopper-bullets) | RT, OW |
 | [Manticore Missile](#manticore-missile) | OW |
+| [Melta Canister](#melta-canister) | DW |
 | [Melta Canister (basic)](#melta-canister-basic) | RT, OW |
 | [Melta Canister (heavy)](#melta-canister-heavy) | RT, OW |
 | [Melta Canister (pistol)](#melta-canister-pistol) | RT, OW |
+| [Metal Storm Rounds](#metal-storm-rounds) | DW |
 | [Micro-blast Needles](#micro-blast-needles) | RT |
 | [Microburst Flask](#microburst-flask) | RT |
+| [Needle Precipitator](#needle-precipitator) | DW |
 | [Nephium Fuel Tank](#nephium-fuel-tank) | RT |
 | [Nitidus Rounds](#nitidus-rounds) | DH2 |
 | [Organgrinder Rounds](#organgrinder-rounds) | RT |
 | [Penetrator Rounds](#penetrator-rounds) | DW |
 | [Penetrator Slug](#penetrator-slug) | OW |
+| [Plasma Flask](#plasma-flask) | DW |
 | [Plasma Flask (basic)](#plasma-flask-basic) | RT, OW |
 | [Plasma Flask (heavy)](#plasma-flask-heavy) | RT, OW |
 | [Plasma Flask (pistol)](#plasma-flask-pistol) | RT, OW |
@@ -93,7 +104,7 @@ sources:
 | [Pyre Rounds](#pyre-rounds) | RT |
 | [Razorweb Ammo](#razorweb-ammo) | DW |
 | [Sanctified Ammunition](#sanctified-ammunition) | DH2 |
-| [Shells](#shells) | RT |
+| [Shells](#shells) | RT, DW |
 | [Shot](#shot) | RT, OW |
 | [Shredder Rounds](#shredder-rounds) | DW |
 | [Shrieker Ammunition](#shrieker-ammunition) | RT |
@@ -103,6 +114,7 @@ sources:
 | [Slug Rounds](#slug-rounds) | DW |
 | [Snare Shells](#snare-shells) | RT |
 | [Solid Slugs](#solid-slugs) | RT, OW |
+| [Stalker Rounds](#stalker-rounds) | DW |
 | [Storm Eagle Rocket](#storm-eagle-rocket) | OW |
 | [Stun Shells](#stun-shells) | RT |
 | [Theta-Pattern Concussion Bolts](#theta-pattern-concussion-bolts) | DH2 |
@@ -112,7 +124,8 @@ sources:
 | [Toxin-saturated Promethium](#toxin-saturated-promethium) | RT |
 | [Tracer Rounds](#tracer-rounds) | OW |
 | [Tracer Shells](#tracer-shells) | RT |
-| [Vengeance Rounds](#vengeance-rounds) | RT |
+| [Vengeance Rounds](#vengeance-rounds) | RT, DW |
+| [Witch Bolts](#witch-bolts) | DW |
 | [“Emperor's Light” Thermal Bolts](#emperors-light-thermal-bolts) | DH2 |
 | [“Emperor's Wrath” Shard Bolts](#emperors-wrath-shard-bolts) | DH2 |
 | [“Heretic's Match” Incendiary Rounds](#heretics-match-incendiary-rounds) | DH2 |
@@ -195,6 +208,18 @@ These massive shells are proprietary to the weapons with which they are associat
 
 _Source: OW Core Rulebook, p. 194_
 
+## Astartes Backpack Ammo Supply
+
+| Source | Page | Req | Renown |
+|---|---|---|---|
+| DW Core Rulebook | 160 | N/A | – |
+
+### Description
+
+Many weapons require larger ammunition sources to function during extended battles. A backpack supply fits over the standard backpack power unit on Astartes power armour. For energy weapons, the supply is a massive battery or charge-unit. For flame and plasma weapons, it consists of volatile fuel tanks or canisters. Other ammunition packs are simply stacks of regular rounds with a feeder line that links into the weapon. Backpack supplies hold 100 rounds of ammunition for Plasma, Melta, and Las weapons, 250 rounds of ammunition for SP or Bolt weapons, and 75 shots for Flame weapons. A weapon connected to a backpack supply uses that supply for its ammunition and ignores its normal clip size. Backpack Ammo/Power supplies weigh 40 kg and are automatically issued with any heavy weapon.
+
+_Source: DW Core Rulebook, p. 160_
+
 ## Bleeder Round
 
 | Source | Page | Availability |
@@ -216,11 +241,12 @@ _Source: OW Core Rulebook, p. 194_
 
 ## Bolt Shells
 
-| Source | Page | Availability |
-|---|---|---|
-| RT Core Rulebook | 136 | Rare |
-| RT hostileacquisitions | 61 | Rare |
-| OW Core Rulebook | 193 | Rare |
+| Source | Page | Availability | Req | Renown |
+|---|---|---|---|---|
+| RT Core Rulebook | 136 | Rare | — | — |
+| RT hostileacquisitions | 61 | Rare | — | — |
+| DW Core Rulebook | 159 | — | N/A | – |
+| OW Core Rulebook | 193 | Rare | — | — |
 
 ### Description
 
@@ -236,6 +262,12 @@ Bolt weapons have long had a legendary reputation amongst the peoples of the Imp
 
 _Source: RT hostileacquisitions, p. 51_
 
+#### Deathwatch
+
+The mass-reactive explosive bolt shell is among the deadliest kind of round in the Imperial arsenal. The Deathwatch takes great advantage of variations that have been made on this design over the years, yielding a wide variety of alternate rounds that still fire from a standard bolt weapon. The majority of bolt shell manufacturing capacity is reserved for the Adeptus Astartes, making them costly for others to obtain but a matter of course among Battle-Brothers. Used with: Any Bolt-class Pistol, Basic, or Heavy weapon.
+
+_Source: DW Core Rulebook, p. 159_
+
 ## Breaching Rounds
 
 | Source | Page | Req | Renown |
@@ -250,10 +282,11 @@ _Source: DW ritesofbattle, p. 141_
 
 ## Bullets
 
-| Source | Page | Availability |
-|---|---|---|
-| RT Core Rulebook | 136 | Plentiful |
-| OW Core Rulebook | 193 | Plentiful |
+| Source | Page | Availability | Req | Renown |
+|---|---|---|---|---|
+| RT Core Rulebook | 136 | Plentiful | — | — |
+| DW Core Rulebook | 159 | — | N/A | – |
+| OW Core Rulebook | 193 | Plentiful | — | — |
 
 ### Description
 
@@ -262,6 +295,12 @@ Hard rounds are common for many weapons within the Imperium and vary greatly in 
 _Source: RT Core Rulebook, p. 136_
 
 Same text in: OW Core Rulebook p. 193.
+
+#### Deathwatch
+
+Hard rounds are common for many weapons within the Imperium and vary greatly in calibre and design. Bullets from one kind of firearm cannot be used in another unless they are very similar in make. Autoguns and autopistols can usually interchange rounds, but the calibrated bullets fired in terrible volleys from Astartes assault cannons are unique to that weapon. Used with: Autopistols, autoguns, and assault cannons.
+
+_Source: DW Core Rulebook, p. 159_
 
 ## Capacitor Rounds
 
@@ -298,6 +337,18 @@ _Source: OW Core Rulebook, p. 193_
 Not every world within the Imperium maintains the capacity to generate a charge pack capable of releasing a limited charge at a time. Some must make do with individual cells that expend their entire capacity in a single rapid burst. These have sufficient energy for a single las shot and must be changed after every firing. Used With: Laslocks
 
 _Source: OW Core Rulebook, p. 193_
+
+## Charge Pack
+
+| Source | Page | Req | Renown |
+|---|---|---|---|
+| DW Core Rulebook | 159 | N/A | – |
+
+### Description
+
+Charge packs are powerful batteries used almost exclusively by las weapons. The size of a charge pack depends on the class of the weapon. In all cases it provides shots equal to the weapon’s full clip value. Used with: Laspistols, lasguns, lascannons.
+
+_Source: DW Core Rulebook, p. 159_
 
 ## Charge Pack (basic)
 
@@ -355,6 +406,18 @@ Same text in: OW Core Rulebook p. 193.
 Filled with superheated gas that explodes in a gout of flame, cover offers little protection from bolters spewing dragonfire rounds. While they are manufactured on several forge worlds in the segmentum, these bolts are still a rare commodity, sought after by Rogue Traders, militias, renegades, and pirates alike throughout the Koronus Expanse. Effects: Dragonfire bolts grant the weapon the Blast (2) Quality and reduce its Damage by 1. Any creature struck by a dragonfire bolt must make a Routine (+20) Agility Test or catch on fire (see pages 260–261 of the ROGUE TRADER Core Rulebook). Used With: Bolt pistols, bolters, and heavy bolters.
 
 _Source: RT faithandcoin, p. 93_
+
+## Dragonfire Shells
+
+| Source | Page | Req | Renown |
+|---|---|---|---|
+| DW Core Rulebook | 160 | 28 | Respected |
+
+### Description
+
+Dragonfire shells replace their main explosive charge with an air-reactive concentrate. When the round detonates, the payload combusts in a burst of fire, offering area saturation comparable to a flamer. Effects: Decrease the weapon’s Damage by 2. Anyone within 2 metres of, and including, the target must succeed on an Agility Test or catch on fire. The firer may choose to target an object or specific area instead of an opponent. In this case the shot is Routine (+20), and everyone in the 2 metre radius must Test to avoid catching fire. Used With: All bolt weapons.
+
+_Source: DW Core Rulebook, p. 160_
 
 ## Dumdum Bullets
 
@@ -451,10 +514,11 @@ _No description in source._
 
 ## Exotic
 
-| Source | Page | Availability |
-|---|---|---|
-| RT Core Rulebook | 136 | Very Rare |
-| OW Core Rulebook | 193 | Very Rare |
+| Source | Page | Availability | Req | Renown |
+|---|---|---|---|---|
+| RT Core Rulebook | 136 | Very Rare | — | — |
+| DW Core Rulebook | 159 | — | N/A | Varies |
+| OW Core Rulebook | 193 | Very Rare | — | — |
 
 ### Description
 
@@ -463,6 +527,12 @@ There are many kinds of weapons in the Imperium that use unusual types of ammuni
 _Source: RT Core Rulebook, p. 137_
 
 Same text in: OW Core Rulebook p. 194.
+
+#### Deathwatch
+
+There are many kinds of weapons wielded by the Deathwatch that use unusual types of ammunition, from the special ammunition reloads for digi-weapons, to the finely crafted darts of a needle rifle. Used with: Needle rifles and any other exotic ranged weapons.
+
+_Source: DW Core Rulebook, p. 159_
 
 ## Expander Rounds
 
@@ -541,6 +611,18 @@ _Source: RT hostileacquisitions, p. 61_
 Rather than the conventional payload of dense metal shot, these shotgun shells instead contain bundles of fin-stabilised
 
 _Source: RT hostileacquisitions, p. 61 (described under “Flechette Shells”)_
+
+## Fuel
+
+| Source | Page | Req | Renown |
+|---|---|---|---|
+| DW Core Rulebook | 159 | N/A | – |
+
+### Description
+
+Flame weapons use liquid fuel, which can vary greatly in composition and quality. Underhivers on poor Imperial worlds may construct shoddy weapons using nothing but flammable alcohols, while the Adeptus Astartes weapons use only the purest promethium. A fuel tank always provides shots equal to the weapon’s full clip value. Used with: Flamers, hand flamers, heavy flamers.
+
+_Source: DW Core Rulebook, p. 159_
 
 ## Fuel (basic)
 
@@ -647,6 +729,18 @@ Created to combat threats far from the Koronus Expanse, hellfire rounds have pro
 
 _Source: RT faithandcoin, p. 93_
 
+## Hellfire Rounds
+
+| Source | Page | Req | Renown |
+|---|---|---|---|
+| DW Core Rulebook | 160 | 25 | – |
+
+### Description
+
+Originally designed to combat the Tyranid threat, hellfire rounds have a devastating effect on organic matter. Their cores are replaced with vials of mutagenic acid that eats through any living material with horrific speed. Effects: The weapon ignores Natural Armour and may inflict Righteous Fury on any damage die results of a 9 or 10. In addition, the weapon gains the Tearing Quality (if it did not already possess it). When used in a Heavy Bolter, it changes the weapon’s ROF to S/–/– and adds the Blast (3) Quality. When used against a Horde, Hellfire Rounds add one additional point of damage to the Horde’s Magnitude per hit. Used With: All bolt weapons.
+
+_Source: DW Core Rulebook, p. 160_
+
 ## High Explosive Rounds
 
 | Source | Page | Availability |
@@ -685,6 +779,18 @@ Same text in: OW Core Rulebook p. 195.
 Filled with a sticky, viscous chemical that bursts into flame upon contact with a target, these rounds turn a weapon into an ersatz flamer. Effects: Changes the weapon’s damage type to Energy (E). A target hit with Ignis Rounds must make an Agility Test or be set ablaze in addition to suffering damage as normal. Used With: Autoguns, Autopistols, Astartes Shotguns, Astartes Assault Shotguns.
 
 _Source: DW ritesofbattle, p. 141_
+
+## Implosion Shells
+
+| Source | Page | Req | Renown |
+|---|---|---|---|
+| DW Core Rulebook | 160 | 27 | Respected |
+
+### Description
+
+The result of early experiments with alternative krak technology, an implosion shell replaces its explosive core with an infinitesimal amount of antimatter; this creates a violently decompressing vacuum when exposed to matter. Like the standard bolt shell, these rounds activate via their mass-reactive core, meaning they embed partially in their target before the implosion takes effect. The round’s force is therefore not directed at cracking open armour, but to collapsing the unfortunate victim’s body from the inside out—enough to debilitate even a Space Marine. Effects: In addition to taking normal damage, a target who takes one or more points of Damage (after Armour and Toughness) from an implosion shell suffers 1d5 points of Agility Damage. Used With: All bolt weapons.
+
+_Source: DW Core Rulebook, p. 160_
 
 ## Incendiary Rounds
 
@@ -731,15 +837,22 @@ _Source: OW Shield of Humanity, p. 130_
 
 ## Kraken Rounds
 
-| Source | Page | Availability |
-|---|---|---|
-| RT faithandcoin | 93 | Extremely Rare |
+| Source | Page | Availability | Req | Renown |
+|---|---|---|---|---|
+| RT faithandcoin | 93 | Extremely Rare | — | — |
+| DW Core Rulebook | 160 | — | 5 | – |
 
 ### Description
 
 With improved propellants and solid adamantine cores, kraken rounds are the first choice to crack even the thickest armour or toughest hide. Kraken bolts and penetrator rounds are produced by several foundries in the Calixis Sector, and though their use is outlawed on most “civilised” worlds, they are in demand beyond the Maw. Effects: Kraken bolts and penetrator rounds increase the weapon’s Penetration by 4 but reduce its Damage by 1. Used With: Any Solid Projectile or Bolt weapon.
 
 _Source: RT faithandcoin, p. 94 (described under “Kraken Bolts and Penetrator Rounds”)_
+
+#### Deathwatch
+
+The superior propellants in kraken rounds provide increased range without sacrificing armour penetration, while their ultra-dense adamantine composition and improved explosive charge provide a final burst of force for puncturing the heaviest armours. Effects: The weapon’s Penetration increases to 8, and its Range increases by 50%. Used With: All bolt weapons.
+
+_Source: DW Core Rulebook, p. 160_
 
 ## Man-Stopper Bullets
 
@@ -765,6 +878,18 @@ _Source: RT Core Rulebook, p. 138_
 Easily the most common type of warhead used by the Manticore, the standard manticore missile has an enormous blast radius and can tear infantry and heavy vehicles apart with ease.
 
 _Source: OW Shield of Humanity, p. 130_
+
+## Melta Canister
+
+| Source | Page | Req | Renown |
+|---|---|---|---|
+| DW Core Rulebook | 159 | N/A | Varies |
+
+### Description
+
+Meltaguns use specially refined chemicals injected into highly pressurised canisters. The size and mounted position varies depending on the model and class of the weapon. In all cases, it provides shots equal to the weapon’s full clip value. Used with: Infernus pistols, meltaguns, and multi-meltas.
+
+_Source: DW Core Rulebook, p. 159_
 
 ## Melta Canister (basic)
 
@@ -811,6 +936,18 @@ _Source: RT Core Rulebook, p. 137 (described under “Melta Canister”)_
 
 Same text in: OW Core Rulebook p. 194.
 
+## Metal Storm Rounds
+
+| Source | Page | Req | Renown |
+|---|---|---|---|
+| DW Core Rulebook | 160 | 15 | – |
+
+### Description
+
+Metal storm rounds are tipped with proximity triggers, causing them to detonate sooner than standard bolt shells and release their payload of explosive frag before fully penetrating the target. When employed in a bolter with a high rate of fire, they can decimate groups of lightly armoured enemies. Effects: The weapon’s Damage and Penetration are each reduced by 2, but it gains the Blast (2) Quality. Used With: All bolt weapons.
+
+_Source: DW Core Rulebook, p. 160_
+
 ## Micro-blast Needles
 
 | Source | Page | Availability |
@@ -834,6 +971,18 @@ _Source: RT hostileacquisitions, p. 61_
 Filled with much higher concentrations of heavy ions, Microburst flasks allow a plasma weapon to fire smaller but denser bursts at farther ranges and with greater armour penetration. Microburst plasmas are cooler, however, but many users prefer it this way, given the normal thermal temperament of the weapon. Effects: Plasma weapons using Microburst ammo add -2 Damage, +2 Penetration and +10 metres to the weapon’s Range but cannot be fired in Maximal Mode. Using microburst ammo keeps the weapon from Overheating as well. Flasks add 1kg to the weapon weight. Used With: Plasma pistols and plasma guns.
 
 _Source: RT intothestorm, p. 129_
+
+## Needle Precipitator
+
+| Source | Page | Req | Renown |
+|---|---|---|---|
+| DW Core Rulebook | 159 | N/A | – |
+
+### Description
+
+These devices can be issued with weapons that use needle rounds, and are often built directly into the holster or carrying case for the weapon. A precipitator crystallises liquid or powdered chemicals into the rounds fired by needle weapons. One dose of a drug or toxin yields one shot of ammunition. See Drugs and Consumables on page 172 for toxin options. Unless otherwise stated, any toxin may be precipitated into needle rounds. Used with: Needle rifles
+
+_Source: DW Core Rulebook, p. 159_
 
 ## Nephium Fuel Tank
 
@@ -894,6 +1043,18 @@ _Source: DW ritesofbattle, p. 141_
 Designed to punch through personal armour with ease, penetrator slugs are perfect for taking out single targets of high value such as officers, artillery crew and specialist troops.
 
 _Source: OW Shield of Humanity, p. 129_
+
+## Plasma Flask
+
+| Source | Page | Req | Renown |
+|---|---|---|---|
+| DW Core Rulebook | 159 | N/A | Varies |
+
+### Description
+
+Raw plasma weapon fuel consists of highly dangerous and volatile photonic hydrogen, compressed and precariously contained within reinforced flasks. It was almost surely a plasma flask whose handling rites were rushed that gave birth to the plasma grenade. Used with: Plasma pistols, plasma guns, and plasma cannons.
+
+_Source: DW Core Rulebook, p. 159_
 
 ## Plasma Flask (basic)
 
@@ -1036,15 +1197,18 @@ _Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 48_
 
 ## Shells
 
-| Source | Page | Availability |
-|---|---|---|
-| RT Core Rulebook | 136 | Common |
+| Source | Page | Availability | Req | Renown |
+|---|---|---|---|---|
+| RT Core Rulebook | 136 | Common | — | — |
+| DW Core Rulebook | 159 | — | N/A | – |
 
 ### Description
 
 Shells contain dozens of tiny balls and are designed to scatter over a wide area when fired, making them ideal for close-in work where accuracy is less important. Used With: Any shotgun.
 
 _Source: RT Core Rulebook, p. 136_
+
+Same text in: DW Core Rulebook p. 159.
 
 ## Shot
 
@@ -1168,6 +1332,18 @@ Solid slug rounds replace the scattershot of standard shotgun cartridges with a 
 
 _Source: OW Hammer of The Emperor, p. 124_
 
+## Stalker Rounds
+
+| Source | Page | Req | Renown |
+|---|---|---|---|
+| DW Core Rulebook | 160 | 5 | – |
+
+### Description
+
+Stalker rounds were designed for sniping use in Stalker-pattern boltguns, and that is still where they achieve maximum efficacy. However, they may be used in other bolt weapons to reduce their report. A stalker round’s core is replaced with gas propellant and the mass-reactive explosive replaced with solid mercury. Effects: Awareness Tests to hear shots made with stalker rounds suffer an additional –30 penalty and can only be attempted at half the normal distance. Reduce the weapon’s Damage by 2. When used in a Stalker-pattern Boltgun, this damage penalty does not apply. Additionally in such a weapon, no Tests to detect the shot are possible (however, depending on the situation, the appropriate Opposed Skill Test may be required for the firer himself to remain hidden). Used With: All bolt weapons.
+
+_Source: DW Core Rulebook, p. 161_
+
 ## Storm Eagle Rocket
 
 | Source | Page | Dam | Pen | Special | Wt | Availability |
@@ -1278,15 +1454,34 @@ _Source: RT intothestorm, p. 130_
 
 ## Vengeance Rounds
 
-| Source | Page | Availability |
-|---|---|---|
-| RT faithandcoin | 93 | Very Rare |
+| Source | Page | Availability | Req | Renown |
+|---|---|---|---|---|
+| RT faithandcoin | 93 | Very Rare | — | — |
+| DW Core Rulebook | 160 | — | 25 | Famed |
 
 ### Description
 
 Originally designed during the Great Scouring for use against Traitor Marines, Vengeance rounds are incredibly rare bolter shells that utilise unstable flux core technology. Inherently dangerous to discharge, they are nonetheless devastatingly effective at punching through armour and delivering gruesome injury to their target. Effects: A weapon using Vengeance Rounds gains the Unstable Quality and adds +3 to its Damage and Penetration. However, the weapon also gains the Overheats Quality. Used With: Bolt pistols, bolters, and heavy bolters.
 
 _Source: RT faithandcoin, p. 94_
+
+#### Deathwatch
+
+Vengeance rounds were originally created to combat the Adeptus Astartes’ most bitter foe: Chaos Space Marines. Designed to breach power armour of Space Marine calibre, the core of each round contains a spark of unstable matter that creates a micro-fission explosion upon detonation. Each delicately engineered bolt is supremely effective at thwarting armour and eradicating even the most resilient target, but the technology needed to imbue a bolt shell with such power carries great risks. Effects: The weapon gains the Felling (1) Quality, and its Penetration increases to 9. Vengeance rounds detonate prematurely on an attack roll of 91–100. When this happens, the firer suffers explosive damage equal to the weapon’s damage with a Penetration of 5 to an arm location (the arm holding the weapon if it was fired one-handed, or a random arm if fired with two hands). This automatically causes the weapon to Jam, and happens too quickly to avoid the damage by dropping the weapon. Used With: All bolt weapons.
+
+_Source: DW Core Rulebook, p. 161_
+
+## Witch Bolts
+
+| Source | Page | Req | Renown |
+|---|---|---|---|
+| DW Core Rulebook | 160 | 12 | Distinguished |
+
+### Description
+
+Based on a Black Templars design, these bolts release a small core of neuro-inhibitors laced with warp-reductive compounds that disrupt a creature’s connection to the warp. Effects: In addition to taking normal Damage from the weapon, any creature with a Psy Rating who takes Damage from a witch bolt reduces its Psy Rating by 1 for 1d10 Rounds each time. During this time, the creature may not Push its Psychic Strength. Additionally, creatures with Warp Instability must immediately make a Willpower Test to check for disruption as described in the Trait. Used With: All bolt weapons.
+
+_Source: DW Core Rulebook, p. 161_
 
 ## “Emperor's Light” Thermal Bolts
 

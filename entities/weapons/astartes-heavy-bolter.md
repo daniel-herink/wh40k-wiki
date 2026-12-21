@@ -3,11 +3,11 @@ title: "Astartes Heavy Bolter"
 slug: astartes-heavy-bolter
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-21
 lines: [dw]
-tags: [weapon, line-dw, no-description]
+tags: [weapon, line-dw]
 sources:
-  - "dw/dw-living-errata-v1-1 p10"
+  - "dw/dw-corerulebook p146"
 class: ["Heavy"]
 ---
 
@@ -17,8 +17,10 @@ class: ["Heavy"]
 
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW Living Errata v1-1 | 10 | Heavy | 150m | –/–/6 | 1d10+12 X | 5 | 60 | Full | Tearing | 68 kg | 20 | – |
+| DW Core Rulebook | 146 | Heavy | 150m | –/–/10 | 2d10+10 X | 6 | 60 | Full | Tearing | 68 kg | 20 | – |
 
 ## Description
 
-_No description in source._
+Heavy bolter variants have been widely adopted for Imperial forces beyond the Space Marines, although none can compare to the punishment doled out by the original design. These weapons are potent in a wide variety of roles, capable of turning entire infantry platoons into a carpet of gore as well as assailing vehicles in a hail of large, armour-penetrating explosions. Heavy bolters fire rounds of a much larger calibre than the standard bolt, contain more propellant and are capable of achieving longer ranges.
+
+_Source: DW Core Rulebook, p. 148_

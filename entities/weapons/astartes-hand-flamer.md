@@ -3,11 +3,11 @@ title: "Astartes Hand Flamer"
 slug: astartes-hand-flamer
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-21
 lines: [dw]
-tags: [weapon, line-dw, no-description]
+tags: [weapon, line-dw]
 sources:
-  - "dw/dw-living-errata-v1-1 p11"
+  - "dw/dw-corerulebook p146"
 class: ["Pistol"]
 ---
 
@@ -17,8 +17,10 @@ class: ["Pistol"]
 
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW Living Errata v1-1 | 11 | Pistol | 10m | S/–/– | 1d10+7 E | 4 | 4 | 2 Full | Flame | 6 kg | 10 | – |
+| DW Core Rulebook | 146 | Pistol | 10m | S/–/– | 2d10+2 E | 3 | 4 | 2 Full | Flame | 6 kg | 10 | – |
 
 ## Description
 
-_No description in source._
+This hand-held flamer is still capable of unleashing large blasts of flame, but is good for only a few shots before the fuel canister must be switched out.
+
+_Source: DW Core Rulebook, p. 150_

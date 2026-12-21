@@ -4,12 +4,13 @@ slug: gear/cybernetics
 type: gear-category
 created: 2026-12-18
 updated: 2026-12-21
-lines: [dh1, rt, ow, dh2]
+lines: [dh1, rt, dw, ow, dh2]
 tags: [gear, cybernetics] 
 sources:
   - "dh1/dh1-core-rulebook"
   - "dh1/dh1-the-lost-dataslate-the-lathe-worlds-companion"
   - "dh2/dh2-core-rulebook"
+  - "dw/dw-corerulebook"
   - "ow/ow-core-rulebook"
   - "ow/ow-hammer-of-the-emperor"
   - "rt/rt-corerulebook"
@@ -22,24 +23,27 @@ sources:
 | Item | Lines |
 |---|---|
 | [Aetheric Wave-spars](#aetheric-wave-spars) | RT |
+| [Astartes Servo-Arm](#astartes-servo-arm) | DW |
+| [Astartes Servo-Harness](#astartes-servo-harness) | DW |
 | [Augmented Senses](#augmented-senses) | RT |
-| [Augur Array](#augur-array) | DH1, DH2, RT, OW |
+| [Augur Array](#augur-array) | DH1, DH2, RT, DW, OW |
 | [Autosanguine](#autosanguine) | DH2, OW |
 | [Baleful Eye](#baleful-eye) | DH2, RT, OW |
 | [Ballistic Mechadendrite](#ballistic-mechadendrite) | DH1, RT, OW |
-| [Bionic Arm](#bionic-arm) | DH1, DH2, OW |
-| [Bionic Heart](#bionic-heart) | DH2, RT, OW |
+| [Bionic Arm](#bionic-arm) | DH1, DH2, DW, OW |
+| [Bionic Heart](#bionic-heart) | DH2, RT, DW, OW |
 | [Bionic Legs](#bionic-legs) | DH2, OW |
 | [Bionic Limb](#bionic-limb) | RT |
 | [Bionic Locomotion](#bionic-locomotion) | DH1, RT |
-| [Bionic Respiratory System](#bionic-respiratory-system) | DH1, DH2, RT, OW |
+| [Bionic Locomotion (Legs etc)](#bionic-locomotion-legs-etc) | DW |
+| [Bionic Respiratory System](#bionic-respiratory-system) | DH1, DH2, RT, DW, OW |
 | [Bionic Senses](#bionic-senses) | DH2 |
 | [Blackbone Bracing](#blackbone-bracing) | RT |
 | [Calculus Logi Upgrade](#calculus-logi-upgrade) | DH2, RT, OW |
 | [Cerebral Implants](#cerebral-implants) | DH2, OW |
 | [Cortex Implants](#cortex-implants) | DH1, RT |
 | [Cranial Armour](#cranial-armour) | DH1, DH2, RT, OW |
-| [Cybernetic Senses](#cybernetic-senses) | DH1, RT, OW |
+| [Cybernetic Senses](#cybernetic-senses) | DH1, RT, DW, OW |
 | [Dark Mask](#dark-mask) | DH1 |
 | [Ferric Lure Implants](#ferric-lure-implants) | DH2, OW |
 | [Gastral Bionics](#gastral-bionics) | RT |
@@ -59,6 +63,7 @@ sources:
 | [Medicae Mechadendrite](#medicae-mechadendrite) | DH1, RT, OW |
 | [Memorance Implant](#memorance-implant) | DH2, RT, OW |
 | [Mind Impulse Unit](#mind-impulse-unit) | DH1, DH2, RT, OW |
+| [MIU](#miu) | DW |
 | [MIU Weapon Interface](#miu-weapon-interface) | DH2, RT, OW |
 | [Ocular Sight](#ocular-sight) | OW |
 | [Optical Mechadendrite](#optical-mechadendrite) | DH1, RT, OW |
@@ -93,6 +98,30 @@ Grafted to the spine and affixed by thick cables to heavy metal vambraces, these
 
 _Source: RT hostileacquisitions, p. 69_
 
+## Astartes Servo-Arm
+
+| Source | Page | Req | Renown |
+|---|---|---|---|
+| DW Core Rulebook | 179 | 30 | – |
+
+### Description
+
+Techmarine servo-arms are powerful manipulators tipped with crushing pincers, useful for field repairs and punishing enemies. Ports for these detachable appendages are installed at the shoulder, and the Battle-Brother’s armour must also be upgraded with more powerful gyro-stabilisers to use one effectively. So supported, a servo-arm can lift one side of a Rhino APC to repair a broken tread link. A servo-arm can extend up to 1.5 metres. A Techmarine uses the arm’s Strength value of 75 with Unnatural Strength (X2) rather than his own (this value cannot be increased or decreased through devices or abilities that affect the Techmarine’s strength). The limb’s gripping mandibles allow the Techmarine to lift heavy objects or anchor himself to a suitable point as a Free Action. Astartes servo-arms are more than just repair tools, and make deadly weapons. The Techmarine may strike with the arm as his Reaction for the round, or as a Standard Attack during his turn (so long as the servo-arm only makes one attack per round). This attack uses the Techmarine’s Weapon Skill, and deals 2d10+14 Impact Damage with Pen 10. Exceptional craftsmanship servoarms increase their Strength value to 85 (increasing damage to 2d10+16) and add a +10 to Grapple Tests.
+
+_Source: DW Core Rulebook, p. 178_
+
+## Astartes Servo-Harness
+
+| Source | Page | Req | Renown |
+|---|---|---|---|
+| DW Core Rulebook | 179 | 50 | Famed |
+
+### Description
+
+Like a servo-arm, a full servo-harness integrates with the Techmarine’s power armour and is controlled through the same spine interface that makes him one with his armour. Radiating from a boosted fusion backpack capable of powering them all, this cluster of auxiliary limbs aid in battlefield repairs as well as combat. The composition of each servo-harness is unique, customised with the tools most preferred by its previous owners for tending to machine spirits and laying waste to the God- Emperor’s enemies. Some bear only a few appendages, while others are great spiders of diagnostors, interface tines, drills, weapons, plasma cutters, and even more arcane elements that future inheritors may struggle to fully understand. At a minimum, a servo-harness consists of two servo-arms, a Combi-tool, a fyceline torch, and a plasma cutter. The torch is identical to an Astartes flamer. The plasma cutter can cut through a metre of adamantine plating up to 20 centimetres thick every minute (thinner material can be cut through faster). It may also be used as though it were an Astartes Plasma Pistol (see page 148) with a Range of 10m and no option to fire on Maximal Mode. The ingenious machine spirit of a servo-harness is capable of far more sublime communion with its master than a simple servo-arm. A character with Talents that make him capable of taking the Multiple Attacks Action may use any weapon (or equivalent) on his servo-harness for any of the attacks he would normally be allowed, subject to all normal limitations including weapon Class. Additionally, the Techmarine may use his Reaction to make a single shot or strike with any one weapon on the harness. Exceptional servo-harnesses enhance the servo-arms to Exceptional as discussed above, and add a +5 to all Skill, WS, and BS Tests made using the components of the harness. The Servo-Harness Integration Talent is required in order to use a Servo-Harness.
+
+_Source: DW Core Rulebook, p. 178_
+
 ## Augmented Senses
 
 | Source | Page | Availability |
@@ -107,18 +136,25 @@ _Source: RT Core Rulebook, p. 149_
 
 ## Augur Array
 
-| Source | Page | Cost | Availability |
-|---|---|---|---|
-| DH1 Core Rulebook (as “Auger Arrays”) | 154 | 1,000 | Rare |
-| RT Core Rulebook | 153 | — | Rare |
-| OW Core Rulebook | 205 | — | Rare |
-| DH2 Core Rulebook | 183 | — | Rare |
+| Source | Page | Cost | Availability | Req | Renown |
+|---|---|---|---|---|---|
+| DH1 Core Rulebook (as “Auger Arrays”) | 154 | 1,000 | Rare | — | — |
+| RT Core Rulebook | 153 | — | Rare | — | — |
+| DW Core Rulebook (as “Auger Array”) | 179 | — | — | 15 | – |
+| OW Core Rulebook | 205 | — | Rare | — | — |
+| DH2 Core Rulebook | 183 | — | Rare | — | — |
 
 ### Description
 
 These are implanted devices duplicating the effects of special sensors. In all cases their use requires concentration and a Half Action. Common systems function identically to a standard auspex (see page 150). Poor systems possess only a single detection ability (either heat, radiation or electromagnetics) and only function within 20 metres. Good systems function as a full auspex but also allow rerolls on all Perception based Tests when using its functions.
 
 _Source: DH1 Core Rulebook, p. 155_
+
+#### Deathwatch
+
+These implanted devices duplicate the effects of sensor systems that go beyond the human horizons of perception. In all cases their use requires concentration and a Half Action. Common systems function identically to a standard handheld auspex (see page 174). Exceptional systems function as a full auspex and also allow re-rolls on Perception based Tests when using its functions.
+
+_Source: DW Core Rulebook, p. 178_
 
 #### Only War
 
@@ -217,17 +253,24 @@ _Source: OW Core Rulebook, p. 206_
 
 ## Bionic Arm
 
-| Source | Page | Cost | Availability |
-|---|---|---|---|
-| DH1 Core Rulebook | 154 | 1,000 | Scarce |
-| OW Core Rulebook | 205 | — | Scarce |
-| DH2 Core Rulebook | 183 | — | Scarce |
+| Source | Page | Cost | Availability | Req | Renown |
+|---|---|---|---|---|---|
+| DH1 Core Rulebook | 154 | 1,000 | Scarce | — | — |
+| DW Core Rulebook | 179 | — | — | 15 | – |
+| OW Core Rulebook | 205 | — | Scarce | — | — |
+| DH2 Core Rulebook | 183 | — | Scarce | — | — |
 
 ### Description
 
 Common versions of these systems mirror the function of the human arm and hand exactly, retaining strength, dexterity and sense of touch. Poor versions half the owner’s Agility score where matters of fine dexterity are involved and Weapon Skill and Ballistic Skill Tests take a –10 penalty when using the limb. Good bionic arms provide a +10 bonus on Agility Tests requiring delicate manipulation (such as Sleight of Hand) and add a +10 bonus to Strength Tests using the arm.
 
 _Source: DH1 Core Rulebook, p. 154_
+
+#### Deathwatch
+
+Common versions of these systems replace the function of the Battle-Brother’s arms and hand exactly, retaining his strength, dexterity, and sense of touch. Exceptional bionic arms provide a +10 bonus on Tests requiring delicate manipulation (such as Tech-Use Tests to repair small circuitry) and add a +10 bonus to Strength Tests using the arm.
+
+_Source: DW Core Rulebook, p. 178_
 
 #### Only War
 
@@ -243,11 +286,12 @@ _Source: DH2 Core Rulebook, p. 181_
 
 ## Bionic Heart
 
-| Source | Page | Availability |
-|---|---|---|
-| RT Core Rulebook | 153 | Rare |
-| OW Core Rulebook | 205 | Very Rare |
-| DH2 Core Rulebook | 183 | Very Rare |
+| Source | Page | Availability | Req | Renown |
+|---|---|---|---|---|
+| RT Core Rulebook | 153 | Rare | — | — |
+| DW Core Rulebook | 179 | — | 15 | – |
+| OW Core Rulebook | 205 | Very Rare | — | — |
+| DH2 Core Rulebook | 183 | Very Rare | — | — |
 
 ### Description
 
@@ -256,6 +300,12 @@ The paranoid (or prepared) are ever willing to replace crude flesh with more dur
 _Source: RT Core Rulebook, p. 150_
 
 Same text in: OW Core Rulebook p. 206; DH2 Core Rulebook p. 182.
+
+#### Deathwatch
+
+A Space Marine is quite capable of living through the destruction of one of his two hearts. Naturally if this happens, the organ must be replaced. The necessarily lightweight materials of a bionic heart do not provide quite as much shielding as the thick plating of an external bionic, adding only 1 to the Body location’s Toughness Bonus. Exceptional models can be triggered to pump more rapidly to increase physical capacity, though prolonged operation puts stress on the circulatory system. This provides the Sprint Talent.
+
+_Source: DW Core Rulebook, p. 178_
 
 ## Bionic Legs
 
@@ -303,14 +353,27 @@ _No description in source._
 
 **Attaching Bionics and Implants** (RT Core Rulebook, p. 153): Implants and bionics are only available if the character has access to both the resources and skilled labour to have them installed; commonly this is only available in substantial medicae facilities and worlds with a very high technological base. If a character can find a doctor willing to install a bionic or implant then the process takes no less than 2d10 days, minus one day for each point of his Toughness Bonus—to a minimum of one day. How difficult it is to attach a bionic or implant is up to the GM. He may decide that given enough time, and in an advanced enough facility, it is automatic, or he may call on the doctor to make a series of Medicae or even Tech-Use Tests that could lead to such things as permanent crippling or Blood Loss (see Chapter IX: Playing the Game, page 260). melee combat to distract and choke, imposing a –5 penalty to Weapon Skill Tests made by all living creatures within a two metre radius for one Round. This is a Half Action. Unless the censer is deactivated, all Perception Tests made to detect the Tech-Priest that rely on a sense of smell gain a +10 bonus. Finally, the mechadendrite contains a cutting blade. This counts as a knife with the Defensive quality and Mono upgrade. A character must have the appropriate Mechadendrite Use talent to operate this implant.
 
+## Bionic Locomotion (Legs etc)
+
+| Source | Page | Req | Renown |
+|---|---|---|---|
+| DW Core Rulebook | 179 | 15 | – |
+
+### Description
+
+Common locomotion bionics must be fully integrated into the spine and nervous system to function properly; basic models accomplish this while retaining complete motor function. Exceptional versions of these systems grant the owner the Sprint Talent. In addition, they add a +20 bonus to Tests made to jump or leap.
+
+_Source: DW Core Rulebook, p. 179_
+
 ## Bionic Respiratory System
 
-| Source | Page | Cost | Availability |
-|---|---|---|---|
-| DH1 Core Rulebook | 154 | 800 | Rare |
-| RT Core Rulebook | 153 | — | Rare |
-| OW Core Rulebook | 205 | — | Rare |
-| DH2 Core Rulebook | 183 | — | Rare |
+| Source | Page | Cost | Availability | Req | Renown |
+|---|---|---|---|---|---|
+| DH1 Core Rulebook | 154 | 800 | Rare | — | — |
+| RT Core Rulebook | 153 | — | Rare | — | — |
+| DW Core Rulebook | 179 | — | — | 10 | – |
+| OW Core Rulebook | 205 | — | Rare | — | — |
+| DH2 Core Rulebook | 183 | — | Rare | — | — |
 
 ### Description
 
@@ -319,6 +382,12 @@ Common bionic lungs and implanted respiratory systems mimic the action of human 
 _Source: DH1 Core Rulebook, p. 155_
 
 Same text in: RT Core Rulebook p. 149.
+
+#### Deathwatch
+
+Common bionic lungs and implanted respiratory systems mimic the action of human lungs and keep the body supplied with oxygen. Characters with such a system installed gain a +20 bonus to Toughness Tests made to resist airborne toxins and gas weapons. Exceptional bionic lungs count as a full life support system; if for any reason the user’s power armour loses integrity or his own respiratory system fails, his bionic lungs keep his blood oxygenated. If desired, Exceptional bionic lungs may be designed to go undetected by scans.
+
+_Source: DW Core Rulebook, p. 179_
 
 #### Only War
 
@@ -437,11 +506,12 @@ _Source: DH2 Core Rulebook, p. 183_
 
 ## Cybernetic Senses
 
-| Source | Page | Cost | Availability |
-|---|---|---|---|
-| DH1 Core Rulebook | 154 | 2,250 | Rare |
-| RT Core Rulebook | 153 | — | Rare |
-| OW Core Rulebook | 205 | — | Rare |
+| Source | Page | Cost | Availability | Req | Renown |
+|---|---|---|---|---|---|
+| DH1 Core Rulebook | 154 | 2,250 | Rare | — | — |
+| RT Core Rulebook | 153 | — | Rare | — | — |
+| DW Core Rulebook | 179 | — | — | 15 | – |
+| OW Core Rulebook | 205 | — | Rare | — | — |
 
 ### Description
 
@@ -454,6 +524,12 @@ _Source: DH1 Core Rulebook, p. 156_
 Sight, hearing, touch, and taste can be duplicated artificially, and more esoteric senses may be added. Common systems, while usually very obviously artificial and often oversized, manage to more or less duplicate the approximate human range of senses adequately and have no further game effects. Poor cybernetic senses are problem- ridden imitations of the real thing (hearing may be troubled by static, vision rendered in low-resolution monochrome, and so on). A character with this system suffers a –20 penalty to Tests made involving the cybernetic sense. Good cybernetic senses grant the Heightened Senses talent for that particular sense, and a +20 bonus to Tests made to resist attacks on the sense itself—such as deafening noises or blinding flashes. Basic and advanced cybernetic eyes may also incorporate magnifying lenses (counting as a telescopic sight, see page 134 for more details), a full photo-visor, and/or a system allowing the Dark Sight trait (see page 364). Likewise, basic or advanced cybernetic hearing may also include an internal micro-bead system.
 
 _Source: RT Core Rulebook, p. 150_
+
+#### Deathwatch
+
+Sight, hearing, touch, and taste may all need to be duplicated artificially when nerves or organs are damaged. Followers of the Machine God sometimes add more esoteric senses. Common systems, while usually very obviously artificial, duplicate the approximate range of normal senses adequately and have no further game effects. Exceptional cybernetic senses grant the Heightened Senses Talent for that particular sense, and a +20 bonus to Tests made to resist attacks on the sense itself, such as deafening noises or blinding flashes. Basic and advanced cybernetic eyes may also incorporate magnifying lenses (duplicating the effect of a telescopic sight for any ranged weapon used, a full photo-visor, and/or a system duplicating the Dark Sight Trait. Likewise, basic or advanced cybernetic hearing may also include an internal micro-bead system.
+
+_Source: DW Core Rulebook, p. 179_
 
 #### Only War
 
@@ -778,6 +854,16 @@ _Source: DH1 Core Rulebook, p. 157_
 **Attaching Bionics and Implants** (RT Core Rulebook, p. 153): Implants and bionics are only available if the character has access to both the resources and skilled labour to have them installed; commonly this is only available in substantial medicae facilities and worlds with a very high technological base. If a character can find a doctor willing to install a bionic or implant then the process takes no less than 2d10 days, minus one day for each point of his Toughness Bonus—to a minimum of one day. How difficult it is to attach a bionic or implant is up to the GM. He may decide that given enough time, and in an advanced enough facility, it is automatic, or he may call on the doctor to make a series of Medicae or even Tech-Use Tests that could lead to such things as permanent crippling or Blood Loss (see Chapter IX: Playing the Game, page 260). melee combat to distract and choke, imposing a –5 penalty to Weapon Skill Tests made by all living creatures within a two metre radius for one Round. This is a Half Action. Unless the censer is deactivated, all Perception Tests made to detect the Tech-Priest that rely on a sense of smell gain a +10 bonus. Finally, the mechadendrite contains a cutting blade. This counts as a knife with the Defensive quality and Mono upgrade. A character must have the appropriate Mechadendrite Use talent to operate this implant.
 
 **Cybernetics** (OW Core Rulebook, p. 205): Bionic implants and cybernetic augmentation are a fact of life in the Imperium. They are blessings of the Machine God, enabling damaged or diseased parts of the body to be replaced, improving on the abilities and powers of the human body and, in certain cases, extending life. There is a price to be paid for such improvements, however, and that cost is measured not simply in flesh but, it can be argued, in humanity. While it is expected for all members of the Adeptus Mechanicus to replace their impure flesh with holy technology, for most others a bionic replacement or upgrade is more often a necessity due to injury or occupation. Guardsmen often view this as an opportunity, however, as some mechanical substitutes are far superior to the natural limb or organ they replace. While few bionics are as advanced as those granted to the Priesthood of Mars, more common forms rarely require the extensive body modifications espoused by adepts of the Machine Cult. Due to superstition and the uneven availability of technology across the Imperium, the sophistication and use of bionics varies widely, as does the reaction to those who display augmentations. Each different kind of cybernetic grants the user different benefits (and sometimes penalties) depending on Craftsmanship (see page 166). The exception to this is Best Craftsmanship cybernetics, which rarely provide additional benefits beyond those of Good Craftsmanship, but are far more impressive in the construction and design. The availability listed below represents Common cybernetics. All mechadendrite cybernetics are considered to be of Good Craftsmanship unless otherwise noted.
+
+## MIU
+
+| Source | Page | Req | Renown |
+|---|---|---|---|
+| DW Core Rulebook | 179 | 15 | – |
+
+### Description
+
+_No description in source._
 
 ## MIU Weapon Interface
 

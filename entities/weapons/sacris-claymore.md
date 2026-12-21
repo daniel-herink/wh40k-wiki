@@ -7,8 +7,7 @@ updated: 2026-12-21
 lines: [dw]
 tags: [weapon, line-dw, no-description]
 sources:
-  - "dw/dw-game-master-s-kit p34"
-  - "dw/dw-living-errata-v1-1 p11"
+  - "dw/dw-corerulebook p155"
 class: ["Melee"]
 ---
 
@@ -18,14 +17,17 @@ class: ["Melee"]
 
 | Source | Page | Class | Dam | Pen | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|
-| DW Game Master's Kit | 34 | Melee | 2d10+2 R | 2 | Unbalanced | — | — | — |
-| DW Living Errata v1-1 | 11 | Melee | 2d10+2 R | 2 | Unbalanced | 10 kg | 3††† | – |
+| DW Core Rulebook | 155 | Melee | 2d10+2 R | 2 | Unbalanced | 10 kg | 3††† | – |
 
 ## Description
 
 _No description in source._
 
+## Category notes
+
+**Traditional Weapons** (DW Core Rulebook, p. 157): Basic hand weapons are a common sight throughout the Imperium and beyond; in much of the war-torn galaxy it is unthinkable to venture forth without some form of visible protection. Primitive weapons range from simple metal swords used by poor serfs to the technologically sophisticated blades employed by the Adeptus Astartes.
+
 ## Table notes
 
-- ††† See Page 170 for description (DW Game Master's Kit, p. 34)
-- ††† For additional weapons beyond standard issue (DW Living Errata v1-1, p. 11)
+- ††† For additional weapons beyond standard issue (DW Core Rulebook, p. 155)
+- †††† See Page 170 for description (DW Core Rulebook, p. 155)

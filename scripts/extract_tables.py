@@ -1078,6 +1078,39 @@ def apply_corrections(slug: str, tables: list[dict], corrections: list[dict]) ->
     return problems
 
 
+def load_transcribed(folder: Path, slug: str) -> list[dict]:
+    """Tables transcribed by hand from pages with no text layer (data/transcribed_tables/SLUG.md), in the same
+    shape as extract_page_tables() output plus "title" and "transcribed"."""
+    f = folder / f"{slug}.md"
+    if not f.exists():
+        return []
+    tables = []
+    for block in re.split(r"^## ", f.read_text(), flags=re.M)[1:]:
+        lines = block.split("\n")
+        m = re.fullmatch(r"p(\d+) (\S+) \| (.+)", lines[0].strip())
+        if not m:
+            raise ValueError(f"{f}: bad table heading {lines[0]!r}")
+        t = {"page": int(m.group(1)), "kind": m.group(2), "title": m.group(3), "transcribed": True, "header": [],
+             "rows": [], "footnotes": []}
+        section = None
+        for ln in lines[1:]:
+            if ln.startswith("†"):
+                t["footnotes"].append(ln.strip())
+            if not ln.startswith("|") or ln.startswith("|---"):
+                continue
+            cells = [c.strip() for c in ln.strip().strip("|").split("|")]
+            if not t["header"]:
+                t["header"] = cells
+            elif len(cells) == 1:
+                section = cells[0]
+            elif len(cells) != len(t["header"]):
+                raise ValueError(f"{f}: p{t['page']}: {len(cells)} cells, expected {len(t['header'])}: {ln}")
+            else:
+                t["rows"].append({"cells": dict(zip(t["header"], cells)), "section": section})
+        tables.append(t)
+    return tables
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--manifest", type=Path, required=True)
@@ -1104,6 +1137,8 @@ def main() -> int:
         for i in parse_pages(args.pages, doc.page_count):
             tables += extract_page_tables(doc[i], i + 1)
         if not args.pages:
+            extra = load_transcribed(args.manifest.parent / "transcribed_tables", r["slug"])
+            tables = sorted(tables + extra, key=lambda t: t["page"])   # stable: keeps page order
             for msg in apply_corrections(r["slug"], tables, corrections):
                 print("CORRECTION NOT APPLIED:", msg, file=sys.stderr)
         n_rows = sum(len(t["rows"]) for t in tables)

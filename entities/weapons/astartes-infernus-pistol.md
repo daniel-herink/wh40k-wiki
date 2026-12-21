@@ -3,11 +3,11 @@ title: "Astartes Infernus Pistol"
 slug: astartes-infernus-pistol
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-21
 lines: [dw]
-tags: [weapon, line-dw, no-description]
+tags: [weapon, line-dw]
 sources:
-  - "dw/dw-living-errata-v1-1 p10"
+  - "dw/dw-corerulebook p146"
 class: ["Pistol"]
 ---
 
@@ -17,8 +17,10 @@ class: ["Pistol"]
 
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW Living Errata v1-1 | 10 | Pistol | 10m | S/–/– | 2d10+12 E | 12 | 4 | Full | – | 5 kg | 35 | Famed |
+| DW Core Rulebook | 146 | Pistol | 10m | S/–/– | 2d10+8 E | 13 | 4 | Full | – | 5 kg | 35 | Famed |
 
 ## Description
 
-_No description in source._
+The Infernus pistol represents specialised and ancient technology, almost impossible for even the Adeptus Astartes to recreate. Mere handfuls exist in any sector, and they are found only in the hands of Battle-Brothers who have proven themselves worthy of such a profoundly rare weapon. This is a favoured weapon of the Blood Angels Chapter.
+
+_Source: DW Core Rulebook, p. 149_

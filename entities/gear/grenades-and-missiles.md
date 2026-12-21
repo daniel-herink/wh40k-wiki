@@ -19,8 +19,8 @@ sources:
   - "dh2/dh2-enemies-beyond"
   - "dh2/dh2-enemies-within"
   - "dh2/dh2-enemies-without"
+  - "dw/dw-corerulebook"
   - "dw/dw-finalsanction"
-  - "dw/dw-living-errata-v1-1"
   - "dw/dw-markofthexenos"
   - "dw/dw-ritesofbattle"
   - "ow/ow-core-rulebook"
@@ -108,7 +108,7 @@ sources:
 | [Minefield Round](#minefield-round) | RT, OW |
 | [Monoball Grenade](#monoball-grenade) | DW |
 | [Nail Bomb](#nail-bomb) | DH1 |
-| [Photon Flash Grenade](#photon-flash-grenade) | DH1, DH2, RT, BC, OW |
+| [Photon Flash Grenade](#photon-flash-grenade) | DH1, DH2, RT, DW, BC, OW |
 | [Photon Flash Round](#photon-flash-round) | OW |
 | [Photon Grenade](#photon-grenade) | DH2, RT |
 | [Plasma Grenade](#plasma-grenade) | RT |
@@ -138,7 +138,7 @@ sources:
 | [Toxin](#toxin) | RT |
 | [Tube Charge](#tube-charge) | OW |
 | [Virus](#virus) | RT |
-| [Vortex Grenade](#vortex-grenade) | RT |
+| [Vortex Grenade](#vortex-grenade) | RT, DW |
 | [Web](#web) | RT |
 | [Web Grenade](#web-grenade) | DH2, BC |
 | [Web Missile](#web-missile) | RT |
@@ -222,9 +222,9 @@ _Source: OW Core Rulebook, p. 183 (described under “Anti-plant”)_
 
 ## Astartes Anti-Plant Grenade
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt |
-|---|---|---|---|---|---|---|---|
-| DW ritesofbattle | 148 | Thrown | SBx3 | 3d10 E* | 0 | Blast (3) | 0.5 kg |
+| Source | Page | Class | Range | Dam | Pen | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|
+| DW ritesofbattle | 148 | Thrown | SBx3 | 3d10 E* | 0 | Blast (3) | 0.5 kg | 18 | — |
 
 ### Description
 
@@ -238,9 +238,9 @@ _Source: DW ritesofbattle, p. 137 (described under “Astartes Anti-plant Grenad
 
 ## Astartes Anti-Plant Missile
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt |
-|---|---|---|---|---|---|---|---|
-| DW ritesofbattle | 148 | — | — | 5d10 E* | 0 | Blast (5) | 1 kg |
+| Source | Page | Class | Range | Dam | Pen | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|
+| DW ritesofbattle | 148 | — | — | 5d10 E* | 0 | Blast (5) | 1 kg | 25 | — |
 
 ### Description
 
@@ -254,139 +254,163 @@ _Source: DW ritesofbattle, p. 137 (described under “Astartes Anti-plant Grenad
 
 ## Astartes Blind Grenade
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt |
-|---|---|---|---|---|---|---|---|
-| DW Living Errata v1-1 | 12 | Thrown | SBx3 | – | 0 | Smoke | 0.8 kg |
+| Source | Page | Class | Range | Dam | Pen | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|
+| DW Core Rulebook | 151 | Thrown | SBx3 | – | 0 | Smoke | 0.8 kg | 10 | – |
 
 ### Description
 
-_No description in source._
+Blind grenades explode with a burst of dense dark grey smoke including IR bafflers and broad-band EM spectrum chaff, all designed to block eyesight and even advanced visual detection. The effect is short-lived, but while it lasts provides excellent cover for advancing forces. The effects of this grenade last for 1d10 Rounds (shorter in conditions such as prevailing winds or industrial ventilation).
+
+_Source: DW Core Rulebook, p. 151_
 
 ## Astartes Frag Grenade
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt |
-|---|---|---|---|---|---|---|---|
-| DW Living Errata v1-1 | 12 | Thrown | SBx3 | 2d10+2 X | 0 | Blast (4) | 0.8 kg |
+| Source | Page | Class | Range | Dam | Pen | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|
+| DW Core Rulebook | 151 | Thrown | SBx3 | 2d10 X | 0 | Blast (5) | 0.8 kg | 1† | – |
 
 ### Description
 
-_No description in source._
+The Adeptus Astartes fill their large fragmentation (or frag) grenades and missiles with powerful explosives and aerodynamic metallic shards. The high velocity shrapnel created when they detonate is deadly against common infantry.
+
+_Source: DW Core Rulebook, p. 151 (described under “Astartes Frag Grenades and Missiles”)_
 
 ### Table notes
 
-- † Frag and krak grenades are standard issue; frag and krak missile supplies are included with any missile launcher. Requisition value is only for (DW Living Errata v1-1, p. 12)
+- † Frag and krak grenades are standard issue; frag and krak missile supplies are included with any missile launcher. Requisition value is only for evaluating requests deemed "excessive". (DW Core Rulebook, p. 151)
 
 ## Astartes Frag Missile
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt |
-|---|---|---|---|---|---|---|---|
-| DW Living Errata v1-1 | 12 | – | – | 2d10 X | 4 | Blast (5), Devastating (1) | 2 kg |
+| Source | Page | Class | Range | Dam | Pen | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|
+| DW Core Rulebook | 151 | – | – | 2d10 X | 4 | Blast (8), Devastating (1) | 2 kg | 5† | – |
 
 ### Description
 
-_No description in source._
+The Adeptus Astartes fill their large fragmentation (or frag) grenades and missiles with powerful explosives and aerodynamic metallic shards. The high velocity shrapnel created when they detonate is deadly against common infantry.
+
+_Source: DW Core Rulebook, p. 151 (described under “Astartes Frag Grenades and Missiles”)_
 
 ### Table notes
 
-- † Frag and krak grenades are standard issue; frag and krak missile supplies are included with any missile launcher. Requisition value is only for (DW Living Errata v1-1, p. 12)
+- † Frag and krak grenades are standard issue; frag and krak missile supplies are included with any missile launcher. Requisition value is only for evaluating requests deemed "excessive". (DW Core Rulebook, p. 151)
 
 ## Astartes Incendiary Grenade
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt |
-|---|---|---|---|---|---|---|---|
-| DW Living Errata v1-1 | 12 | Thrown | SBx3 | 1d10+4 E | 0 | Blast (3) | 1 kg |
+| Source | Page | Class | Range | Dam | Pen | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|
+| DW Core Rulebook | 151 | Thrown | SBx3 | 1d10+4 E | 0 | Blast (3) | 1 kg | 15 | – |
 
 ### Description
 
-_No description in source._
+Incendiary explosives are commonly employed to flush out enemies entrenched behind cover. These projectiles contain slow-burning promethium distillate that ignites when the grenade explodes. Any target within the Blast radius must succeed on an Agility Test or catch fire. Furthermore, the area remains on fire for another 1d5 Rounds as the promethium continues to burn. Anyone remaining within that area must continue to take Agility Tests or catch fire until the flames die.
+
+_Source: DW Core Rulebook, p. 151 (described under “Astartes Incendiary Grenades and Missiles”)_
 
 ## Astartes Incendiary Missile
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt |
-|---|---|---|---|---|---|---|---|
-| DW Living Errata v1-1 | 12 | – | – | 1d10+3 E | 0 | Blast (5) | 2 kg |
+| Source | Page | Class | Range | Dam | Pen | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|
+| DW Core Rulebook | 151 | – | – | 1d10+3 E | 0 | Blast (5) | 2 kg | 15 | – |
 
 ### Description
 
-_No description in source._
+Incendiary explosives are commonly employed to flush out enemies entrenched behind cover. These projectiles contain slow-burning promethium distillate that ignites when the grenade explodes. Any target within the Blast radius must succeed on an Agility Test or catch fire. Furthermore, the area remains on fire for another 1d5 Rounds as the promethium continues to burn. Anyone remaining within that area must continue to take Agility Tests or catch fire until the flames die.
+
+_Source: DW Core Rulebook, p. 151 (described under “Astartes Incendiary Grenades and Missiles”)_
 
 ## Astartes Krak Grenade
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt |
-|---|---|---|---|---|---|---|---|
-| DW Living Errata v1-1 | 12 | Thrown | SBx3 | 3d10+4 X | 6 | – | 0.8 kg |
+| Source | Page | Class | Range | Dam | Pen | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|
+| DW Core Rulebook | 151 | Thrown | SBx3 | 3d10+4 X | 6 | – | 0.8 kg | 1† | – |
 
 ### Description
 
-_No description in source._
+Krak grenades and missiles use concentrated explosives to punch holes in armoured targets such as vehicles or bunkers. The powerful detonations do not produce a blast effect however, making them impractical for use against most infantry or moving targets.
+
+_Source: DW Core Rulebook, p. 151 (described under “Astartes Krak Grenades and Missiles”)_
 
 ### Table notes
 
-- † Frag and krak grenades are standard issue; frag and krak missile supplies are included with any missile launcher. Requisition value is only for (DW Living Errata v1-1, p. 12)
+- † Frag and krak grenades are standard issue; frag and krak missile supplies are included with any missile launcher. Requisition value is only for evaluating requests deemed "excessive". (DW Core Rulebook, p. 151)
 
 ## Astartes Krak Missile
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt |
-|---|---|---|---|---|---|---|---|
-| DW Living Errata v1-1 | 12 | – | – | 3d10+10 X | 8 | Blast (1) | 2 kg |
+| Source | Page | Class | Range | Dam | Pen | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|
+| DW Core Rulebook | 151 | – | – | 4d10+6 X | 10 | Blast (1) | 2 kg | 5† | – |
 
 ### Description
 
-_No description in source._
+Krak grenades and missiles use concentrated explosives to punch holes in armoured targets such as vehicles or bunkers. The powerful detonations do not produce a blast effect however, making them impractical for use against most infantry or moving targets.
+
+_Source: DW Core Rulebook, p. 151 (described under “Astartes Krak Grenades and Missiles”)_
 
 ### Table notes
 
-- † Frag and krak grenades are standard issue; frag and krak missile supplies are included with any missile launcher. Requisition value is only for (DW Living Errata v1-1, p. 12)
+- † Frag and krak grenades are standard issue; frag and krak missile supplies are included with any missile launcher. Requisition value is only for evaluating requests deemed "excessive". (DW Core Rulebook, p. 151)
 
 ## Astartes Nova Grenade
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt |
-|---|---|---|---|---|---|---|---|
-| DW Living Errata v1-1 | 12 | Thrown | SBx3 | 1d10 E | 0 | Blast(3) | 0.8 kg |
+| Source | Page | Class | Range | Dam | Pen | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|
+| DW Core Rulebook | 151 | Thrown | SBx3 | 1d10 E | 0 | Blast (3) | 0.8 kg | 15 | – |
 
 ### Description
 
-_No description in source._
+Photo-visors and similar ocular protection are common among the Deathwatch’s foes. This more powerful version of a flash grenade was designed to overpower standard input filtering. Each sphere contains a minute amount of plasma suspended in carbon gas. When ignited, the resulting fusion is similar to the effect of a collapsing star, and the emitted light achieves an extreme absolute magnitude. However, the ability to thwart auto-senses is a double-edged sword for Battle-Brothers, and nova grenades must be strategically utilised lest they blind their own forces. In addition to taking damage from the shock wave, anyone within the Blast radius must make a Very Hard (–30) Toughness Test or be Blinded (see page 260) for 1d10 Rounds. Photo-visors, autosenses, and similar vision protection decreases this Test to Difficult (–10). Anyone within 20 metres of the detonation point must make a normal Toughness Test or be Blinded for 1d5 Rounds (identical to a flash grenade—vision protection works normally).
+
+_Source: DW Core Rulebook, p. 152_
 
 ## Astartes Plasma Grenade
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt |
-|---|---|---|---|---|---|---|---|
-| DW Living Errata v1-1 | 12 | Thrown | SBx3 | 1d10+12 E | 8 | Blast (1), Special, Volatile | 2 kg |
+| Source | Page | Class | Range | Dam | Pen | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|
+| DW Core Rulebook | 151 | Thrown | SBx3 | 1d10+12 E | 8 | Blast (1), Special, Volatile | 2 kg | 20 | Distinguished |
 
 ### Description
 
-_No description in source._
+These highly lethal grenades use a deliberate plasma containment failure, erupting into blasts of white-hot energy. The dense plasma core of an Astartes plasma grenade is not fully consumed in the initial explosion and leaves a glowing, energized orb that continues to sear the area like a miniature sun. This tiny stellar body continues to do the plasma grenade’s full damage to the Blast area for an additional 1d5 Rounds after the Round it detonated.
+
+_Source: DW Core Rulebook, p. 152_
 
 ## Astartes Plasma Missile
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt |
-|---|---|---|---|---|---|---|---|
-| DW Living Errata v1-1 | 12 | – | – | 2d10+12 E | 12 | Blast (3), Special, Volatile | 3 kg |
+| Source | Page | Class | Range | Dam | Pen | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|
+| DW Core Rulebook | 151 | – | – | 2d10+12 E | 12 | Blast (3), Special, Volatile | 3 kg | 25 | Distinguished |
 
 ### Description
 
-_No description in source._
+A larger incarnation of the plasma grenade, a salvo of plasma missiles can easily turn enemy troops into a smoking crater. Indeed, a Battle-Brother must take care when firing one of these dangerous weapons that his own Kill-team is sufficiently out of harm’s way. Plasma missiles have the same continuing effect as a plasma grenade. In addition, they pose an additional threat to vehicles. The plasma core can become fused with the hull, leaving no escape. If a plasma missile attack on a vehicle scores 4 or more degrees of success, the Blast radius becomes centred on the vehicle rather than a stationary point.
+
+_Source: DW Core Rulebook, p. 152_
 
 ## Astartes Stasis Grenade
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt |
-|---|---|---|---|---|---|---|---|
-| DW Living Errata v1-1 | 12 | Thrown | SBx3 | – | 0 | – | 1 kg |
+| Source | Page | Class | Range | Dam | Pen | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|
+| DW Core Rulebook | 151 | Thrown | SBx3 | – | 0 | – | 1 kg | N/A | N/A |
 
 ### Description
 
-_No description in source._
+Stasis fields are used throughout the Imperium to hold time at bay, essentially trapping whatever is inside them in a single moment. Uses run from mundane food storage to the preservation of the Ultramarine’s Primarch. A stasis grenade is simply an impacttriggered version of the same technology, most commonly used to temporarily neutralize a threat. To call a stasis grenade rare and dangerous is a grave understatement. One may occasionally be distributed along with the general Requisition Points for a Mission if the Watch Captain deems necessary, but a stasis grenade may never be Requisitioned through the usual means.
+
+_Source: DW Core Rulebook, p. 152_
 
 ## Astartes Stun Grenade
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt |
-|---|---|---|---|---|---|---|---|
-| DW Living Errata v1-1 | 12 | Thrown | SBx3 | – | 0 | Blast (5) | 0.8 kg |
+| Source | Page | Class | Range | Dam | Pen | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|
+| DW Core Rulebook | 151 | Thrown | SBx3 | – | 0 | Blast (5) | 0.8 kg | 10 | – |
 
 ### Description
 
-_No description in source._
+Stun grenades use a combination of a loud explosive and a flash of light to momentarily incapacitate targets without causing lasting injury before an assault is launched, making them an excellent opener in non-lethal engagements. Anyone caught in a stun grenade’s blast must pass a Challenging (+0) Toughness Test or become Stunned for 1d10 rounds. Photo-visors and sealed armour provide a +20 bonus to this Test, while input filtering renders one completely immune.
+
+_Source: DW Core Rulebook, p. 152_
 
 ## Blight Grenade
 
@@ -532,9 +556,9 @@ _Source: DH2 Core Rulebook, p. 158 (described under “Choke”)_
 
 ## Concussion Grenade
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt |
-|---|---|---|---|---|---|---|---|
-| DW ritesofbattle | 148 | Thrown | SBx3 | 4d10 I | 3 | Concussive, Blast (3) | 0.5 kg |
+| Source | Page | Class | Range | Dam | Pen | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|
+| DW ritesofbattle | 148 | Thrown | SBx3 | 4d10 I | 3 | Concussive, Blast (3) | 0.5 kg | 18 | — |
 
 ### Description
 
@@ -544,9 +568,9 @@ _Source: DW ritesofbattle, p. 137 (described under “Concussion Grenades & Miss
 
 ## Concussion Missile
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt |
-|---|---|---|---|---|---|---|---|
-| DW ritesofbattle | 148 | — | — | 6d10 I | 5 | Concussive, Blast (5) | 1 kg |
+| Source | Page | Class | Range | Dam | Pen | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|
+| DW ritesofbattle | 148 | — | — | 6d10 I | 5 | Concussive, Blast (5) | 1 kg | 20 | — |
 
 ### Description
 
@@ -556,9 +580,9 @@ _Source: DW ritesofbattle, p. 137 (described under “Concussion Grenades & Miss
 
 ## Cryo Grenade
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt |
-|---|---|---|---|---|---|---|---|
-| DW ritesofbattle | 148 | Thrown | SBx3 | Special | 3 | Blast (3) | 0.5 kg |
+| Source | Page | Class | Range | Dam | Pen | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|
+| DW ritesofbattle | 148 | Thrown | SBx3 | Special | 3 | Blast (3) | 0.5 kg | 18 | — |
 
 ### Description
 
@@ -612,13 +636,15 @@ _Source: DH2 Enemies Without, p. 47_
 
 ## EMP Grenade
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt |
-|---|---|---|---|---|---|---|---|
-| DW Living Errata v1-1 | 12 | Thrown | SBx3 | – | 0 | Haywire (3) | 0.5 kg |
+| Source | Page | Class | Range | Dam | Pen | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|
+| DW Core Rulebook | 151 | Thrown | SBx3 | – | 0 | Haywire (3) | 0.5 kg | 30 | Respected |
 
 ### Description
 
-_No description in source._
+A rare example of xenos technology employed in limited capacity by the Deathwatch, the exact form of such a grenade varies with its origin. The function of an EMP grenade is to generate a field of electro-magnetic static that interferes with most technology and generally causes machine spirits to malfunction. There are many appellations for this weapon: EMP, Haywire, Scrambler, and it takes many shapes including those found with the Tau and the Eldar.
+
+_Source: DW Core Rulebook, p. 152_
 
 ## EMP Torpedo
 
@@ -893,9 +919,9 @@ _Source: DH2 Core Rulebook, p. 158_
 
 ## Hopper Mine
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt |
-|---|---|---|---|---|---|---|---|
-| DW ritesofbattle | 148 | Placed Explosive | 2m | 4d10+5 I | 3 | Blast | 2 kg |
+| Source | Page | Class | Range | Dam | Pen | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|
+| DW ritesofbattle | 148 | Placed Explosive | 2m | 4d10+5 I | 3 | Blast | 2 kg | 5 | — |
 
 ### Description
 
@@ -947,9 +973,9 @@ _No description in source._
 
 ## Inhalation Grenade
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt |
-|---|---|---|---|---|---|---|---|
-| DW ritesofbattle | 148 | Thrown | SBx3 | ** | 0 | Blast (5) | 2 kg |
+| Source | Page | Class | Range | Dam | Pen | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|
+| DW ritesofbattle | 148 | Thrown | SBx3 | ** | 0 | Blast (5) | 2 kg | — | — |
 
 ### Description
 
@@ -1154,6 +1180,7 @@ _Source: OW Hammer of The Emperor, p. 116_
 |---|---|---|---|---|---|---|---|---|---|
 | DH1 The Inquisitor's Handbook | 179 | — | — | — | 4 kg | 100 | Rare | — | — |
 | RT Core Rulebook | 144 | — | — | — | 12 kg | — | Very Rare | — | — |
+| DW Core Rulebook | 175 | — | — | — | 12 kg | — | — | 25 | – |
 | DW ritesofbattle | 148 | 6d10+7 E | 15 | Blast (5) | 4 kg | — | — | 12 | — |
 | OW Core Rulebook | 202 | — | — | — | 12 kg | — | Very Rare | — | — |
 | DH2 Core Rulebook | 158 | 6d10 E | 12 | Blast (2), Flame, Melta | 12 kg | — | Very Rare | — | — |
@@ -1169,6 +1196,12 @@ _Source: DH1 The Inquisitor's Handbook, p. 179_
 Melta bombs are affixed to their target with mag-adhesives designed to quickly adhere to metallic surfaces. They detonate with a powerful shaped charge of intense heat akin to a melta-gun beam, and are ideal for destroying bulkheads, vehicle hulls, and other heavily armoured targets. Melta bombs are typically unwieldy and not designed to be thrown, only placed in contact with their target material to ensure the charge explodes to maximum effect. When a melta bomb explodes it deals 6d10 E Damage to anything within two metres with a Penetration of 12. Anything surviving must take an Agility Test or catch on fire.
 
 _Source: RT Core Rulebook, p. 146_
+
+#### Deathwatch
+
+Melta bombs affix to their target with mag-adhesives designed to quickly adhere to metallic surfaces. They detonate with a powerful shaped charge of intense heat akin to a meltagun beam, and are ideal for destroying dangerous alien relics, vehicle hulls, and other heavily armoured targets. Melta bombs are typically unwieldy and not designed to be thrown, only placed in contact with their target material to ensure the charge explodes to maximum effect. When a melta bomb explodes it deals 6d10 E Damage to anything within 2 metres with a Penetration of 12. Anything surviving must pass an Agility Test or catch on fire.
+
+_Source: DW Core Rulebook, p. 176_
 
 #### Deathwatch
 
@@ -1241,9 +1274,9 @@ Same text in: OW Core Rulebook p. 184.
 
 ## Monoball Grenade
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt |
-|---|---|---|---|---|---|---|---|
-| DW ritesofbattle | 148 | Thrown | SBx3 | 5d10+5 R | 6 | Blast (3), Tearing | 0.5 kg |
+| Source | Page | Class | Range | Dam | Pen | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|
+| DW ritesofbattle | 148 | Thrown | SBx3 | 5d10+5 R | 6 | Blast (3), Tearing | 0.5 kg | 50 | Distinguished |
 
 ### Description
 
@@ -1263,13 +1296,14 @@ _No description in source._
 
 ## Photon Flash Grenade
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|
-| DH1 Core Rulebook (as “Photon Flash”) | 132 | Thrown | SB×3 | Special | 0 | — | 0.5 kg | 60 | Scarce |
-| RT Core Rulebook (as “Photon Flash”) | 128 | Thrown | SBx3 | Special | 0 | — | 0.5 kg | — | Rare |
-| BC Core Rulebook (as “Photon Flash”) | 160 | Thrown | SBx3 | — | 0 | Blast (10) | .5 kg | — | Rare |
-| OW Core Rulebook | 184 | Thrown | SBx3 | — | 0 | Blast (10) | 0.5 kg | — | Rare |
-| DH2 Core Rulebook | 158 | Thrown | SBx3 | — | 0 | Blast (6) | 0.5 kg | — | Rare |
+| Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Core Rulebook (as “Photon Flash”) | 132 | Thrown | SB×3 | Special | 0 | — | 0.5 kg | 60 | Scarce | — | — |
+| RT Core Rulebook (as “Photon Flash”) | 128 | Thrown | SBx3 | Special | 0 | — | 0.5 kg | — | Rare | — | — |
+| DW Core Rulebook | 151 | Thrown | SBx3 | Special | 0 | – | 0.5 kg | — | — | 5 | – |
+| BC Core Rulebook (as “Photon Flash”) | 160 | Thrown | SBx3 | — | 0 | Blast (10) | .5 kg | — | Rare | — | — |
+| OW Core Rulebook | 184 | Thrown | SBx3 | — | 0 | Blast (10) | 0.5 kg | — | Rare | — | — |
+| DH2 Core Rulebook | 158 | Thrown | SBx3 | — | 0 | Blast (6) | 0.5 kg | — | Rare | — | — |
 
 ### Description
 
@@ -1282,6 +1316,12 @@ _Source: DH1 Core Rulebook, p. 138_
 Photon flash or simply flash grenades detonate like a small star, blinding anyone nearby and overloading most vision protection systems such as visors. Those caught without eye protection are usually left temporarily blinded and defenceless.
 
 _Source: RT Core Rulebook, p. 127_
+
+#### Deathwatch
+
+Photon flash or simply flash grenades detonate in a sudden and brilliant flare, blinding anyone nearby and overloading many common vision protection systems such as visors. Those caught without high quality eye protection are usually left blinded and defenceless. Anyone within 15 metres of a photon flash grenade when it detonates must succeed on a Toughness Test or be blinded for 1d5 Rounds.
+
+_Source: DW Core Rulebook, p. 152_
 
 #### Black Crusade
 
@@ -1778,15 +1818,22 @@ _Source: RT Core Rulebook, p. 127_
 
 ## Vortex Grenade
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| RT faithandcoin | 87 | Thrown | SBx3 | — | 0 | Blast (3) | 1.5 kg | Near Unique |
+| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|
+| RT faithandcoin | 87 | Thrown | SBx3 | — | 0 | Blast (3) | 1.5 kg | Near Unique | — | — |
+| DW Core Rulebook | 151 | Thrown | SBx3 | Special | 0 | – | 1 kg | — | N/A | N/A |
 
 ### Description
 
 Rare and terrible weapons, vortex grenades contain mechanisms capable of creating small rifts between reality and the Warp. A weighty sphere about the size of a man’s clenched fist, a vortex grenades is too large and too delicate to be loaded into a grenade launcher. Anyone or anything caught in the vortex created by the grenade is utterly destroyed, dragged from the universe into the nightmarish Empyrean. The tear in reality voraciously devours all matter and energy that comes into contact with it. Due to its inherently unpredictable nature the vortex might remain in existence for some time or almost immediately collapse and disappear. Any target enveloped in the vortex must make a Difficult (–10) Agility Test or be sucked into the Warp and almost certain death (or a variety of far worse fates). So horrific are the consequences of being dragged into the Warp that any character who uses a vortex grenade gains 1 Corruption Point per non-Daemonic foe it swallows. At the start of every Turn after the vortex grenade has been activated, roll 1d10 on Table 3–3: Vortex Grenade Effects and apply the results.
 
 _Source: RT faithandcoin, p. 87_
+
+#### Deathwatch
+
+This dreaded example of lost technology tears open the very fabric of reality, creating a rift into the warp. Needless to say, the results of such a desperate action are highly unpredictable and almost as likely to backfire on he who used it. For all the nightmarish stories of daemons crawling through the breach, and vortexes that still re-appear like phantoms on old battlefields, there is no better way to ensure a threat is utterly destroyed than to see it sucked into the immaterium. The secrets of vortex grenades are jealously guarded by the Adeptus Mechanicus, and some question whether Forge Worlds capable of their manufacture still exist. Certainly, their supply in the Adeptus Astartes seems ever-dwindling, and it is a dire threat indeed that warrants their precious and perilous expenditure. Like stasis grenades, a single grenade may only be allotted at the Watch Captain’s option. The vortex grenade has a radius of 3 metres. Anyone within this area can spend his Reaction to attempt to Dodge out of it before the rift fully forms (see Dodging Area Effects on page 238). Those who fail, along with everything else in the area, are dragged into the warp, never to be seen again. Each Round, the capricious vortex winks in and out of existence. It has a 50% chance of closing permanently when this happens. Otherwise, it reappears 2d10 metres in a random direction from its last manifestation—see the Scatter Diagram on page 248.
+
+_Source: DW Core Rulebook, p. 153_
 
 ## Web
 

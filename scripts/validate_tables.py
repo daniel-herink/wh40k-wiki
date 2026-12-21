@@ -32,9 +32,9 @@ CHECKS = {
     "Range": lambda v: re.fullmatch(r"(\d[\d,.]*\s*[–-]\s*\d[\d,.]*\s*k?m|\d[\d,.]*\s*k?m|SB\s*[x×]\s*\d+m?|\d+\s*[x×]\s*SB|—|–|-|\*|†+|Special|\d+\s*m\s*/\s*\d+\s*m"
                                     r"|[—–-]\s*/\s*\d+\s*m|\d*d\d+\s*m|Psy Rating\s*[x×]\s*\d+\s*m|\d+\s*[–-]\s+\d+\s*m)\*?†*", v or ""),
     "RoF": lambda v: re.fullmatch(r"(S|–|-|—)\s*/+\s*(\d+|–|-|—)?\s*/\s*(\d+|–|-|—)?\*?†*|—|–|-|\*|†+|Special†*", v or ""),
-    "Dam": lambda v: re.fullmatch(r"(\d*[dD]\d+†*(\s*[+–-]\s*\d+)?(\s*[xX×]\s*\d+)?|\d+|—|–|\*|†+|[Ss]pecial|Var\.?|SB.*)\s*†*\s*[IREX]?\s*\*?\s*†*"
+    "Dam": lambda v: re.fullmatch(r"(\d*[dD]\d+†*(\s*[+–-]\s*\d+)?(\s*[xX×]\s*\d+)?|\d+|—|–|\*|†+|[Ss]pecial|Var\.?|Varies|SB.*)\s*†*\s*[IREX]?\s*\*?\s*†*"
                                   r"(\s*\(.*\)|\s+per round)?", v or ""),
-    "Pen": lambda v: re.fullmatch(r"\d+(\(\d+\))?\*?†*|—|–|-|\*+|†+|Special|Var\.?|\d+\s*\(\d+\)|\d*d\d+", v or ""),
+    "Pen": lambda v: re.fullmatch(r"\d+(\(\d+\))?\*?†*|—|–|-|\*+|†+|Special|Var\.?|Varies|\d+\s*\(\d+\)|\d*d\d+", v or ""),
     "Clip": lambda v: re.fullmatch(r"\d+\s*(\(×\d+\))?\*?†*|—|–|-|--|∞|\*|†+|Special|N/A", v or ""),
     "Rld": lambda v: re.fullmatch(r"(\d+\s*)?(Full|Half|Free)(\s*\(each\))?†*|—|–|-|\*|†+|Special|N/A|\d/\d", v or "")
     or (v or "").replace("\xad", "") in ("—", "–"),

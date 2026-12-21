@@ -4,11 +4,12 @@ slug: improvised
 type: weapon
 created: 2026-12-18
 updated: 2026-12-21
-lines: [dh1, rt, bc, ow, dh2]
-tags: [weapon, line-dh1, line-rt, line-bc, line-ow, line-dh2]
+lines: [dh1, rt, dw, bc, ow, dh2]
+tags: [weapon, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
   - "dh1/dh1-core-rulebook p140"
   - "rt/rt-corerulebook p132"
+  - "dw/dw-corerulebook p155"
   - "bc/bc-core-rulebook p166"
   - "ow/ow-core-rulebook p186"
   - "ow/ow-game-master-s-kit p39"
@@ -20,14 +21,15 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 140 | Melee | — | 1d10–2 I | 0 | Primitive, Unbalanced | — | — | — |
-| RT Core Rulebook | 132 | Melee | — | 1d10–2 I | 0 | Primitive, Unbalanced | — | — | — |
-| BC Core Rulebook | 166 | Melee | — | 1d10 I | 0 | Primitive (7), Unbalanced | Varies Plentiful | — | — |
-| OW Core Rulebook | 186 | Melee | — | 1d10–2 I | 0 | Ogryn-Proof, Primitive (7), Unbalanced | — | — | — |
-| OW Game Master's Kit | 39 | Melee | — | 1d10–2 I | 0 | Ogryn-Proof, Primitive (7), Unbalanced | — | — | — |
-| DH2 Core Rulebook | 160 | Melee | — | 1d10–2 I | 0 | Primitive (7), Unbalanced | — | — | — |
+| Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 140 | Melee | — | 1d10–2 I | 0 | Primitive, Unbalanced | — | — | — | — | — |
+| RT Core Rulebook | 132 | Melee | — | 1d10–2 I | 0 | Primitive, Unbalanced | — | — | — | — | — |
+| DW Core Rulebook | 155 | Melee | — | 1d10–2 I | 0 | Primitive, Unbalanced | – | — | — | N/A | – |
+| BC Core Rulebook | 166 | Melee | — | 1d10 I | 0 | Primitive (7), Unbalanced | Varies Plentiful | — | — | — | — |
+| OW Core Rulebook | 186 | Melee | — | 1d10–2 I | 0 | Ogryn-Proof, Primitive (7), Unbalanced | — | — | — | — | — |
+| OW Game Master's Kit | 39 | Melee | — | 1d10–2 I | 0 | Ogryn-Proof, Primitive (7), Unbalanced | — | — | — | — | — |
+| DH2 Core Rulebook | 160 | Melee | — | 1d10–2 I | 0 | Primitive (7), Unbalanced | — | — | — | — | — |
 
 ## Description
 
@@ -35,7 +37,7 @@ Improvised weapons can take many forms, but are generally any handy weighted obj
 
 _Source: DH1 Core Rulebook, p. 140_
 
-Same text in: RT Core Rulebook p. 133; OW Core Rulebook p. 188.
+Same text in: RT Core Rulebook p. 133; DW Core Rulebook p. 157; OW Core Rulebook p. 188.
 
 ### Black Crusade
 

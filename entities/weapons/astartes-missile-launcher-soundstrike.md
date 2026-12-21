@@ -3,11 +3,11 @@ title: "Astartes Missile Launcher (Soundstrike)"
 slug: astartes-missile-launcher-soundstrike
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-21
 lines: [dw]
-tags: [weapon, line-dw, no-description]
+tags: [weapon, line-dw]
 sources:
-  - "dw/dw-living-errata-v1-1 p11"
+  - "dw/dw-corerulebook p146"
 class: ["Heavy"]
 ---
 
@@ -17,12 +17,14 @@ class: ["Heavy"]
 
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW Living Errata v1-1 | 11 | Heavy | 250m | S/–/– | ††† | ††† | 8 | Full | ††† | 50 kg | 10 | – |
+| DW Core Rulebook | 146 | Heavy | 250m | S/–/– | ††† | ††† | 8 | Full | ††† | 50 kg | 10 | – |
 
 ## Description
 
-_No description in source._
+A missile is fitted with stabilisation and guidance systems to aid in its accuracy, which is excellent at long ranges. Access to the variety of long distance warfare options these explosive rounds provide requires a missile launcher. The standard Astartes missile launcher is a tube-like weapon that fires a single round at great accuracy. The Soundstrike pattern overcomes the single capacity of the launch tube by attaching a special missile rack and auto-loader to a backpack power unit. The auto-loader’s gripping claw rapidly refills the launcher from the back-mounted ammo source, allowing the Battle-Brother to fire the missiles of his choice without interruption until his missile rack is depleted.
+
+_Source: DW Core Rulebook, p. 153_
 
 ## Table notes
 
-- ††† Varies with ammunition (DW Living Errata v1-1, p. 11)
+- ††† Varies with ammunition (DW Core Rulebook, p. 146)

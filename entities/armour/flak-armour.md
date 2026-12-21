@@ -4,13 +4,14 @@ slug: flak-armour
 type: armour
 created: 2026-12-18
 updated: 2026-12-21
-lines: [dh1, rt, bc, ow, dh2]
-tags: [armour, line-dh1, line-rt, line-bc, line-ow, line-dh2]
+lines: [dh1, rt, dw, bc, ow, dh2]
+tags: [armour, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
   - "dh1/dh1-core-rulebook p146"
   - "dh1/dh1-the-inquisitor-s-handbook p182"
   - "dh1/dh1-game-master-s-kit p41"
   - "rt/rt-corerulebook p139"
+  - "dw/dw-corerulebook p166"
   - "bc/bc-core-rulebook p175"
   - "ow/ow-core-rulebook p196"
   - "ow/ow-game-master-s-kit p40"
@@ -34,15 +35,22 @@ aliases: ["Flak Cloak", "Flak Coat", "Flak Gauntlets", "Flak Greatcoat", "Flak H
 
 ## Imperial Guard Flak Armour
 
-| Source | Page | Locations | AP | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|
-| DH1 Core Rulebook (as “Guard Flak Armour”) | 146 | All | 4 | 11 kg | 300 | Scarce |
-| DH1 Game Master's Kit (as “Guard Flak Armour”) | 41 | All | 4 | — | — | — |
-| RT Core Rulebook (as “Guard Flak Armour”) | 139 | All | 4 | 11 kg | — | Scarce |
-| BC Core Rulebook (as “Guard Flak Armour”) | 175 | All | 4 | 11 kg | — | Scarce |
-| OW Core Rulebook | 196 | All | 4 | 11 kg | — | Scarce |
-| OW Game Master's Kit | 40 | All | 4 | — | — | — |
-| DH2 Core Rulebook | 168 | All | 4 | 11 kg | — | Scarce |
+| Source | Page | Locations | AP | Wt | Cost | Availability | Req | Renown |
+|---|---|---|---|---|---|---|---|---|
+| DH1 Core Rulebook (as “Guard Flak Armour”) | 146 | All | 4 | 11 kg | 300 | Scarce | — | — |
+| DH1 Game Master's Kit (as “Guard Flak Armour”) | 41 | All | 4 | — | — | — | — | — |
+| RT Core Rulebook (as “Guard Flak Armour”) | 139 | All | 4 | 11 kg | — | Scarce | — | — |
+| DW Core Rulebook (as “Flak Armour”) | 166 | All | 4 | 15 kg | — | — | N/A | – |
+| BC Core Rulebook (as “Guard Flak Armour”) | 175 | All | 4 | 11 kg | — | Scarce | — | — |
+| OW Core Rulebook | 196 | All | 4 | 11 kg | — | Scarce | — | — |
+| OW Game Master's Kit | 40 | All | 4 | — | — | — | — | — |
+| DH2 Core Rulebook | 168 | All | 4 | 11 kg | — | Scarce | — | — |
+
+### Description
+
+Relatively lightweight and cheap to produce, flak armour is one of the most common types of armour in the galaxy. It can be found protecting countless human factions and xenos species. It is also standard issue to the millions of Imperial Guard adding their names to the memorial of the fallen on Karlack. Many layers of ablative and impact absorbent material go into making each suit, enough to deflect or negate most low-level attacks such as small arms, shrapnel, and proximity blasts. A great many foes in the Jericho Reach have dreaded weapons powerful enough to completely negate flak armour, but a guardsman who discovers the dark terrors absent from his Primer usually doesn’t live long enough to tell others. As long as the wearer is not on the target spot of the blast, Flak armour counts as AP 5 against weapons with the Blast Quality.
+
+_Source: DW Core Rulebook, p. 167_
 
 ## Flak Cloak
 

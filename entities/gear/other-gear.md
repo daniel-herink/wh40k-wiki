@@ -23,8 +23,9 @@ sources:
   - "dh2/dh2-core-rulebook"
   - "dh2/dh2-enemies-beyond"
   - "dh2/dh2-enemies-without"
+  - "dw/dw-corerulebook"
   - "dw/dw-emperorschosen"
-  - "dw/dw-game-master-s-kit"
+  - "dw/dw-ritesofbattle"
   - "ow/ow-core-rulebook"
   - "ow/ow-hammer-of-the-emperor"
   - "ow/ow-shield-of-humanity"
@@ -41,6 +42,7 @@ sources:
 | Item | Lines |
 |---|---|
 | [9-70 Entrenching Tool](#9-70-entrenching-tool) | DH1, OW |
+| [Adamantine Mantle](#adamantine-mantle) | DW |
 | [Adaptive Logis-Engine](#adaptive-logis-engine) | DH2 |
 | [Advanced Helmet Systems](#advanced-helmet-systems) | RT |
 | [Alatus-Pattern Jump Pack](#alatus-pattern-jump-pack) | DH1, OW |
@@ -50,8 +52,14 @@ sources:
 | [Ars Imperialis Mortua 5,000 Powdered Maidensfoil](#ars-imperialis-mortua-5-000-powdered-maidensfoil) | DH1 |
 | [Ash Slug Secretion](#ash-slug-secretion) | DH1 |
 | [Ashen Skull](#ashen-skull) | RT |
+| [Astartes Harness](#astartes-harness) | DW |
+| [Astartes Jump Pack](#astartes-jump-pack) | DW |
+| [Astartes Magboots](#astartes-magboots) | DW |
+| [Astartes Psychic Hood](#astartes-psychic-hood) | DW |
 | [Augur](#augur) | DH1 |
+| [Augury Malifica](#augury-malifica) | DW |
 | [Auto-Ledger](#auto-ledger) | RT |
+| [Back Banner](#back-banner) | DW |
 | [Backpack or Field Sack](#backpack-or-field-sack) | DH1 |
 | [Backpack Power Pack](#backpack-power-pack) | DH1, RT, OW |
 | [Badge of Office](#badge-of-office) | DH1 |
@@ -63,6 +71,7 @@ sources:
 | [Black Grimoire](#black-grimoire) | DH1 |
 | [Black Janix Venom](#black-janix-venom) | DH1 |
 | [Blacklight Projector](#blacklight-projector) | RT |
+| [Blacksnow Charm](#blacksnow-charm) | DW |
 | [Blacksun Filter](#blacksun-filter) | RT |
 | [Blasphemous Texts](#blasphemous-texts) | BC |
 | [Blazer Shotgun Shells](#blazer-shotgun-shells) | DH1 |
@@ -78,6 +87,8 @@ sources:
 | [Castirian Soul Cage](#castirian-soul-cage) | BC |
 | [Catechism of Saint Drusus](#catechism-of-saint-drusus) | RT |
 | [Cerebral Plug](#cerebral-plug) | DH1 |
+| [Chain of Zeal](#chain-of-zeal) | DW |
+| [Chalice of Vision](#chalice-of-vision) | DW |
 | [Cherubim](#cherubim) | DH1 |
 | [Chirurgeon's Tools](#chirurgeons-tools) | RT |
 | [Chronal Energizer](#chronal-energizer) | RT |
@@ -105,12 +116,14 @@ sources:
 | [Decryption Cogitator](#decryption-cogitator) | RT |
 | [Deluvial Tincture (dose)](#deluvial-tincture-dose) | DH1 |
 | [Digesta Emporia Calixia](#digesta-emporia-calixia) | RT |
+| [Dilation Field](#dilation-field) | DW |
 | [Distilled Petals (dose)](#distilled-petals-dose) | DH1 |
 | [Dog Tags](#dog-tags) | DH1 |
 | [Drone Controller](#drone-controller) | RT |
 | [Drusine Incense](#drusine-incense) | DH1, RT |
 | [Dubious Object](#dubious-object) | DH1 |
 | [Dusk Lotus](#dusk-lotus) | DH1 |
+| [Duty's End](#dutys-end) | DW |
 | [Ecclesiarchy Overlay](#ecclesiarchy-overlay) | DH1 |
 | [Emergency Kit](#emergency-kit) | DH1 |
 | [Emergency Rations](#emergency-rations) | DH1 |
@@ -135,6 +148,7 @@ sources:
 | [Greater](#greater) | DH1 |
 | [Grey Device](#grey-device) | DH1 |
 | [Harrier-Skull](#harrier-skull) | DH1 |
+| [Helm of Varthion](#helm-of-varthion) | DW |
 | [Holo Visor](#holo-visor) | DH1 |
 | [Holo-Clone](#holo-clone) | DH1 |
 | [Holo-Projector](#holo-projector) | DH1 |
@@ -204,6 +218,7 @@ sources:
 | [Q'Sal Crystal Spire](#qsal-crystal-spire) | BC |
 | [Rapturous Standard](#rapturous-standard) | BC |
 | [Red Light](#red-light) | RT |
+| [Remembrance Shield](#remembrance-shield) | DW |
 | [Remidium-Pattern Servitor](#remidium-pattern-servitor) | DH1 |
 | [Ritual Kit](#ritual-kit) | BC |
 | [Runes of Warding](#runes-of-warding) | RT |
@@ -215,8 +230,11 @@ sources:
 | [Selenite Void Suit](#selenite-void-suit) | DH1 |
 | [Self-Flagellants](#self-flagellants) | DH1 |
 | [Sentinel Array](#sentinel-array) | DH1 |
+| [Servitor (Battle)](#servitor-battle) | DW |
+| [Servitor (Monotask)](#servitor-monotask) | DW |
 | [Servo-Claw](#servo-claw) | DH1, OW |
 | [Servo-Hunter](#servo-hunter) | DH1 |
+| [Servo-skull](#servo-skull) | RT, DW |
 | [Shadow Field](#shadow-field) | RT |
 | [Shifting Fabric](#shifting-fabric) | RT |
 | [Shimmershield](#shimmershield) | DH1, DH2 |
@@ -226,6 +244,7 @@ sources:
 | [Shuriken Catapult](#shuriken-catapult) | DH1 |
 | [Shuriken Pistol](#shuriken-pistol) | DH1 |
 | [Sibellus-Pattern Suppressor Servitor](#sibellus-pattern-suppressor-servitor) | DH1 |
+| [Skull of Brantor](#skull-of-brantor) | DW |
 | [Sparky Knobz](#sparky-knobz) | RT |
 | [Spatha-Pattern Servitor](#spatha-pattern-servitor) | DH1 |
 | [Spider Pads](#spider-pads) | DH1 |
@@ -234,6 +253,7 @@ sources:
 | [Spoor Targeter](#spoor-targeter) | DH1, OW |
 | [Stasis Cage](#stasis-cage) | DH2 |
 | [Strait Cape](#strait-cape) | DH1, RT |
+| [Strikers of Allerox](#strikers-of-allerox) | DW |
 | [Subrique-Pattern Grapplehawk](#subrique-pattern-grapplehawk) | DH1 |
 | [Subrique-Pattern “Bloodhound” Cyber-mastiff](#subrique-pattern-bloodhound-cyber-mastiff) | DH1 |
 | [Subrique-Pattern “Bullpup” Cyber-mastiff](#subrique-pattern-bullpup-cyber-mastiff) | DH1 |
@@ -249,6 +269,8 @@ sources:
 | [The Folio Languor](#the-folio-languor) | RT |
 | [The Halo of the Devoted](#the-halo-of-the-devoted) | RT |
 | [The Imperial Infantryman's Uplifting Primer](#the-imperial-infantrymans-uplifting-primer) | DH1 |
+| [The Levin Shield](#the-levin-shield) | DW |
+| [The Pleician Tome](#the-pleician-tome) | DW |
 | [The Tears of the Dragon](#the-tears-of-the-dragon) | DH1 |
 | [Thorian Missal](#thorian-missal) | RT |
 | [Thurible](#thurible) | DH1 |
@@ -284,6 +306,7 @@ sources:
 | [Weapon Maintenance Kit](#weapon-maintenance-kit) | DH1 |
 | [Weapon/Gear Storage](#weapon-gear-storage) | DH1 |
 | [Whistle](#whistle) | DH1 |
+| [Wings of Saronath](#wings-of-saronath) | DW |
 | [with Impellor](#with-impellor) | DH1 |
 | [Zamarkand Rose](#zamarkand-rose) | DH1 |
 
@@ -305,6 +328,18 @@ _Source: DH1 The Inquisitor's Handbook, p. 183_
 A key component of the standard kit of the Imperial Guard, the 9-70 entrenching tool is intended primarily for filling sandbags. This small, folding spade is invaluable for digging trenches, shoring up earthen mounds, and preparing other basic defensive structures. The heavy blade of the 9-70 also makes for an excellent improvised weapon, and many Guardsmen believe that a well-sharpened entrenching tool makes for a better melee weapon than their standard-issue knife. A properly sharpened 9-70 entrenching tool can be used in melee combat with the profile of a warknife (see page 119), with the Primitive (8) and Unwieldy Qualities.
 
 _Source: OW Hammer of The Emperor, p. 126_
+
+## Adamantine Mantle
+
+| Source | Page | Wt | Req | Renown |
+|---|---|---|---|---|
+| DW Core Rulebook | 168 | 15 kg | 50 | Hero |
+
+### Description
+
+These intricately worked cloaks take their name from the most common variation: small adamantine scales worked into a protective yet flexible defensive covering. Similar, personalised designs exist, all using unbreakable materials to form an impressive cloak. Each one is the labour of decades by master artificers, who temper each individual scale and thread for maximum resilience. Their work is then blessed by Chaplains before finally being laid upon the shoulders of its first bearer. The mantle protects him not just through its physical strength, but also by making his movements more difficult to predict as the opaque cloak whirls about him in combat. An adamantine mantle negates 2 points of Armour Penetration from any incoming attack. The wearer gains a +10 to his Opposed Weapon Skill Test to Feint, and if he takes the Defensive Stance Action, foes suffer an additional –10 on Weapon Skill Tests to attack him.
+
+_Source: DW Core Rulebook, p. 169_
 
 ## Adaptive Logis-Engine
 
@@ -421,6 +456,54 @@ The Halo Stars are a dark and mysterious region of the galaxy, and those who dar
 
 _Source: RT faithandcoin, p. 98_
 
+## Astartes Harness
+
+| Source | Page | Wt | Req | Renown |
+|---|---|---|---|---|
+| DW Core Rulebook | 172 | 8 kg | 4 | – |
+
+### Description
+
+Offering more safety than a grapnel but less noise and bulk than a jump pack, this Battle-Brother-sized harness can be used to aid in safely descending from terrain or buildings. The simple harness fits over a character’s power amour. A hook-shaped magnetic clip can then be anchored to a wide variety of surfaces as the coiled safety line slowly unspools. The Battle-Brother gains a +30 bonus to Climb Tests, and will not fall if he fails.
+
+_Source: DW Core Rulebook, p. 172_
+
+## Astartes Jump Pack
+
+| Source | Page | Wt | Req | Renown |
+|---|---|---|---|---|
+| DW Core Rulebook | 172 | 50 kg | 15 | – |
+
+### Description
+
+These large rocket thrusters typically attach to the backpack power unit on Astartes power armour. The user triggers a jump pack to lift high into the air and then swoops down as part of his assault. Jump packs are also useful in leaping over high obstacles and reaching distant enemies. Most Battle-Brothers receive the specialised training necessary to operate these devices as part of an assault squad, where the extra noise and bulk is secondary to the extra mobility that would allow him to charge that much faster into the thick of battle. A Jump Pack requires the Pilot (Personal) skill to operate effectively. An Astartes Jump Pack allows for a safe, guided fall from any height, and any number of short jumps. Such jumps allow the Battle-Brother to double his Base Movement and travel in any direction without regard for obstacles. For all other purposes, he counts as having taken the appropriate Movement action. He must land by the end of his Turn. Alternatively, the pack can use maximal thrust to duplicate the Flyer (12) trait for up to a minute before the turbines require a minute to cool.
+
+_Source: DW Core Rulebook, p. 172_
+
+## Astartes Magboots
+
+| Source | Page | Wt | Req | Renown |
+|---|---|---|---|---|
+| DW Core Rulebook | 172 | 5 kg | 3 | – |
+
+### Description
+
+Astartes power armour can be upgraded to contain strong electromagnets built into the boot soles, allowing the wearer to adhere to metallic surfaces such as exterior hull plating. These magnets may be activated or de-activated at the beginning of the wearer’s Turn. Magboots reduce Agility Bonus (recalculate Movement accordingly) by half when used, but otherwise allow normal movement in low- or zero- gravity areas provided there is a suitable surface to walk upon. Standalone versions of Magboots can be found outside the Adeptus Astartes.
+
+_Source: DW Core Rulebook, p. 172_
+
+## Astartes Psychic Hood
+
+| Source | Page | Wt | Req | Renown |
+|---|---|---|---|---|
+| DW Core Rulebook | 172 | 15 kg | 25 | Distinguished |
+
+### Description
+
+The arcane devices known as psychic hoods are lined with psienhancing crystals that amplify the wearer’s psychic powers. Some would say more importantly, they render the wearer capable of nullifying the effects that other psykers have on the warp nearby. A character equipped with a psychic hood may spend his Reaction to attempt to nullify a psychic technique being used by another psyker within a number of metres equal to the character’s Willpower. This attempt should be declared before the enemy psyker makes his Focus Power roll. The psychic hood’s wearer first makes a Focus Power (Willpower) Test. Every degree of success imposes a –10 penalty on the enemy’s Focus Power Test. Alternatively, the wearer may attempt to nullify the effects of a Psychic Technique on himself only, regardless of Range. To do this, the character takes a Focus Power (Willpower) Test. If he succeeds, he is unaffected by the Psychic Technique, but any other targets or areas are affected normally. A nullification Test may trigger psychic phenomena based on Psychic Strength as normal. Additionally, the psychic hood grants the wearer a +5 bonus to all Focus Power Tests, including nullification attempts.
+
+_Source: DW Core Rulebook, p. 172_
+
 ## Augur
 
 | Source | Page | Cost | Availability |
@@ -430,6 +513,18 @@ _Source: RT faithandcoin, p. 98_
 ### Description
 
 _No description in source._
+
+## Augury Malifica
+
+| Source | Page | Wt | Req | Renown |
+|---|---|---|---|---|
+| DW ritesofbattle | 161 | 1 kg | 20 | Hero |
+
+### Description
+
+The Augury Malifica was crafted by the techno-seers of the Grey Knights Chapter. A heavily modified Auspex scanner, it is barely recognisable as the original device. Strange attachments have been added, subtle alterations have been made, and seven rituals of detection were performed to consecrate the Augury. The result is a piece of equipment that can, with a reasonable degree of accuracy, detect the malignant auras of daemons in the vicinity, and even, on rare occasions, predict an imminent warp breach. However, the Augury’s presence in the Deathwatch Vaults is not with the blessing of the Grey Knights, for they are entirely unaware that the Deathwatch have it in their possession. Rather, they believe it lost to the foul hands of the Word Bearers Chaos Space Marines, and have been actively seeking its recovery for many years. It would be most detrimental to Chapter relations should the item’s real location be revealed. The Augury Malifica follows the same rules as an Auspex, but its user gains +30 to Awareness Tests to detect Daemons and only +5 for other adversaries. At the GM’s discretion, the device may also provide clues and hints of impending Daemonic activity, though this will always be vague and cryptic.
+
+_Source: DW ritesofbattle, p. 160_
 
 ## Auto-Ledger
 
@@ -442,6 +537,18 @@ _No description in source._
 A clacking, wheezing contraption of brass, steel, and wood, the auto-ledger can do the job of a hundred clerks. The calculus logi, variable cogitators, and data recorders built into the auto-ledger can greatly assist Rogue Traders and Seneschals in managing cargos and inventories, as well as the accountancy of the myriad business ventures and trade pacts traders in the Koronus Expanse are likely to undertake. Though not completely fool-proof, the auto-ledger can help prevent mistakes and financial calamities from befalling those who have access to one of these devices. When a Misfortune event occurs for a Rogue Trader with an auto-ledger in his possession (or that of one of his trusted subordinates), subtract 5 from the result of the roll to determine the severity of the Misfortune on Table 9-41: Misfortunes (see page 283 of the ROGUE TRADER Core Rulebook).
 
 _Source: RT faithandcoin, p. 98_
+
+## Back Banner
+
+| Source | Page | Wt | Req | Renown |
+|---|---|---|---|---|
+| DW Core Rulebook | 172 | 5 kg | 15 | – |
+
+### Description
+
+A Battle-Brother is asked to leave his home Chapter allegiances and the majority of its heraldry behind when he joins the Deathwatch. However, that does not mean his squad is without honour, inspiration, or heroes, for devoting oneself to the grisly war against the alien is its own great reward. Back banners fly on ornate poles wrought with the Deathwatch symbol and icons of Imperial faith, mounted on a backpack power unit or rising from between the shoulder blades. These elaborate banners often tower as tall again as the Battle-Brother’s height itself, heralding the valour of the Emperor’s avenging angels to brother and foe alike. When the Kill-team’s leader spends a Fate Point to restore a point of Cohesion (see page 212), he restores one bonus point of lost Cohesion if he is wearing a back banner.
+
+_Source: DW Core Rulebook, p. 172_
 
 ## Backpack or Field Sack
 
@@ -574,6 +681,16 @@ _Source: DH1 Game Master's Kit, p. 32_
 The dead world of Foulstone first produced these small angular machines (sometimes known as Shadowcasters), when Questors of the Adeptus Mechanicus discovered a cache buried in what was thought to be a mausoleum. Testing displayed their most obvious value—when one end was depressed, the other would emit a beam of purest midnight, deep enough to cloak any visible light and submerge anyone within the area in an instant nightfall. That it only blankets the wavelengths humans associate with vision is a troubling matter for of the Ordo Xenos; it is still unknown if they were designed deliberately as a weapon against humans who may have ventured into the Expanse long ago or if this is simply the byproduct of a lessnoticeable effect. Anyone under the area effect of a Blacklight suffers -40 to all Perception based tests involving vision
 
 _Source: RT intothestorm, p. 140_
+
+## Blacksnow Charm
+
+| Source | Page | Wt | Req | Renown |
+|---|---|---|---|---|
+| DW ritesofbattle | 159 | 0.1 kg | 10 | Distinguished |
+
+### Description
+
+_No description in source._
 
 ## Blacksun Filter
 
@@ -750,6 +867,30 @@ _Source: RT faithandcoin, p. 99_
 Cerebral plugs and similar devices are a common sight in the Imperium, where the use of technology to augment (or repair) the human form is commonplace. A cerebral plug is installed in the skull, and links into the brain via several-dozen wires and electrodes. The other end is the actual ‘plug,’ which can be attached to any number of devices. The cerebral plug allows an individual to link with devices that require a direct mind interface, providing no bonuses beyond this. Most electronic devices can be modified to work with cerebral plugs, allowing the user to use them while keeping his hands free (these are usually auspexes and other augury devices, cogitators, or extremely simple servitors).
 
 _Source: DH1 Ascension, p. 147_
+
+## Chain of Zeal
+
+| Source | Page | Wt | Req | Renown |
+|---|---|---|---|---|
+| DW ritesofbattle | 159 | 3 kg | 20 | Distinguished |
+
+### Description
+
+_No description in source._
+
+## Chalice of Vision
+
+| Source | Page | Wt | Req | Renown |
+|---|---|---|---|---|
+| DW Core Rulebook | 168 | 5 kg | 70 | Hero |
+
+### Description
+
+_No description in source._
+
+### Category notes
+
+**Chapter Relics** (DW Core Rulebook, p. 168): On rare occasion a Chapter permanently contributes a relic of Chapter significance to the Deathwatch as a reaffirmation of their oaths. Other such items sometimes find their way into Deathwatch armouries when the Battle-Brother who owned it dies in service with his Mission unfulfilled. Even if many Deathwatch vaults did not protect their own contents through gene-coded locks, no Space Marine would be so crass as to use a relic sacred to another Chapter. These relics are only issued to Battle-Brothers of the same affiliation as the relic’s legacy.
 
 ## Cherubim
 
@@ -1086,6 +1227,18 @@ Within the Koronus Expanse, the laws of the Imperium are rarely applied and trad
 
 _Source: RT faithandcoin, p. 99_
 
+## Dilation Field
+
+| Source | Page | Wt | Req | Renown |
+|---|---|---|---|---|
+| DW Core Rulebook | 172 | 1 kg | 45 | Famed |
+
+### Description
+
+Remnants of largely abandoned experiments with inverting stasis field technology, a few of these devices linger in the armouries of Jericho Reach. These small, unembellished boxes are similar in size to a force field projector, but rather than surrounding the user with a protective field, within their sphere of effect time seems to pass at a different rate. While this enables a Battle-Brother to react with unprecedented swiftness to the events around him, the sudden shift in his perceptions can be disorienting. A dilation field grants the owner the Unnatural Agility and Unnatural Speed Traits. Activating the field is a Ready Action with all effects (including any change to the character’s place in the Initiative Order) beginning at the start of the next Round. Dilation fields consume huge amounts of power, and once activated remain on for only 1d10 Rounds before requiring 1 hour to recharge. Furthermore, the character is at –10 WS and BS on the first Turn the field goes into effect, and the first Turn after the field’s effects end, as he adjusts his timing. The interactions between dilation fields and force fields can have disastrous consequences, and only one type of field should be activated at a time on a character.
+
+_Source: DW Core Rulebook, p. 173_
+
 ## Distilled Petals (dose)
 
 | Source | Page | Cost | Availability |
@@ -1164,6 +1317,16 @@ _No description in source._
 A.k.A. “the wrAck” (Swift/–10/Lethal; plus Toughness Damage is permanent) Another example of the foul and deadly flora and fauna of the feral world of Dusk in the Malfian sub. The toxin is extracted from the beautiful white flower of the Dusk Lotus, a plant also known as the “death’s head bloom” by the natives of that troubled planet. Called “the wrack” because the victim is literally wracked with pain as the toxin courses through the system.
 
 _Source: DH1 Game Master's Kit, p. 32_
+
+## Duty's End
+
+| Source | Page | Wt | Req | Renown |
+|---|---|---|---|---|
+| DW ritesofbattle | 159 | 12 kg | 60 | Hero |
+
+### Description
+
+_No description in source._
 
 ## Ecclesiarchy Overlay
 
@@ -1483,6 +1646,20 @@ _Source: DH1 The Inquisitor's Handbook, p. 147_
 Mockingly known as “grapple-mice” by the underhive gangers of Scintilla, Landunder, and several other Calixian Hives, Harrier-Skulls are slowly spreading across the Calixis Sector. The modified servo-skulls actually have nothing to do with mice, but earned the nickname because of their unique purpose—serving as Grapple-hawk decoys. Certain reclaimators can spend a great deal of Thrones to learn how to re-program a salvaged servo-skull’s primitive cogitatorengine with a very specific series of evasion patterns. Something about the evasion patterns triggers a Grapplehawk’s threat/targeting routines, sending the servitors diving after the nimble Harrier-Skulls instead of their actual targets. As their popularity increases, increasingly frustrated Arbitrators make a point of targeting any Harrier- Skulls first in a suppression raid. i
 
 _Source: DH1 Book of Judgement, p. 77_
+
+## Helm of Varthion
+
+| Source | Page | Wt | Req | Renown |
+|---|---|---|---|---|
+| DW Core Rulebook | 168 | 18 kg | 70 | Hero |
+
+### Description
+
+_No description in source._
+
+### Category notes
+
+**Chapter Relics** (DW Core Rulebook, p. 168): On rare occasion a Chapter permanently contributes a relic of Chapter significance to the Deathwatch as a reaffirmation of their oaths. Other such items sometimes find their way into Deathwatch armouries when the Battle-Brother who owned it dies in service with his Mission unfulfilled. Even if many Deathwatch vaults did not protect their own contents through gene-coded locks, no Space Marine would be so crass as to use a relic sacred to another Chapter. These relics are only issued to Battle-Brothers of the same affiliation as the relic’s legacy.
 
 ## Holo Visor
 
@@ -1941,13 +2118,15 @@ _Source: RT taucharacterguide, p. 28_
 
 ## Masking Screen
 
-| Source | Page |
-|---|---|
-| DW Game Master's Kit | 34 |
+| Source | Page | Wt | Req | Renown |
+|---|---|---|---|---|
+| DW Core Rulebook | 166 | +0.5 kg | 25 | Distinguished |
 
 ### Description
 
-_No description in source._
+In a long history of clashes with the Velk’Han Sept of the alien Tau forces, the Deathwatch has captured a limited number of their prized stealth field generators. While the Crucible Resolviate has been unable to produce a perfect equivalent purged of alien taint, painstaking research has created a functionally similar device, if not quite as potent. It combines light refraction with noise dampeners to hide the subject from most senses, even at close range. The emanator is typically a small, translucent polyhedron that affixes at the shoulder. When it is active, the user appears wrapped in a mirage-like haze as the screen obstructs sound and light wave transmissions through its area. This makes it valuable for covert operations, particularly those performed in otherwise noisy power armour. It also provides an additional measure of defence in combat, but the technology is not perfectly unidirectional, and many warriors do not find it worth the side effects in combat. An active masking screen provides the user a +30 bonus to Concealment, Shadowing, and Silent Move Tests, but imposes a –10 on all Perception-based Tests. Attack rolls on a character using a Masking Screen suffer a –10 Penalty. At distances over 30 yards, this penalty increases to –20, but the distortion affects the protected character as well, who suffers a –10 to Attack opponents at that distance or further. The field may be activated or de-activated as a Ready Action. All the types of armour detailed here are of Common craftsmanship for the groups that regularly employ them. For example, the Astartes power armour entry details power armour craftsmanship that is common to the Adeptus Astartes (although the actual craftsmanship of Space Marine power armour far outstrips any “common” standard elsewhere in the Imperium), while the flak armour entry details flak craftsmanship common to the Imperial Guard and general Imperial citizenry. Armour of better manufacture uses the following modifiers. Exceptional: Well constructed and better fitting, this armour is easier to wear. Against the first attack in any round, the armour increases its AP by 1. Master: Finely wrought and perfectly fitted, Master-Crafted armour is like donning a second skin. Master-Crafted armour weighs half the normal amount and increases AP by 1.
+
+_Source: DW Core Rulebook, p. 166_
 
 ## Maxims of Marquette
 
@@ -2349,6 +2528,18 @@ Though this Kustom Bit is little more than a small red light bulb, Orks swear it
 
 _Source: RT intothestorm, p. 146_
 
+## Remembrance Shield
+
+| Source | Page | Wt | Req | Renown |
+|---|---|---|---|---|
+| DW ritesofbattle | 161 | 3 kg | 30 | Famed |
+
+### Description
+
+Roughly four hundred years ago, the Deathwatch was engaged in operations against the Eldar of Craftworld Ulthwé. The xenos had been launching sudden raids in the Slinnar Drift Star Cluster, then disappearing before a military force could be mobilised. However, when a Kill-team secured information about a forthcoming attack, the Chapter was able to lay a trap. The next Eldar raid met not disorganised Guardsmen, but a large force of black-armoured Space Marines. The majority of the raiders were cut down, and the few survivors vanished back into their webway portals. To commemorate this crushing victory, a combat shield was fashioned, incorporating a number of large, deeply coloured jewels, taken as trophies from the fallen xenos. The shield must offend the Ulthwé Eldar greatly, for there have been numerous attacks over the intervening years apparently designed to seize the shield and kill the one who bears it. So far, all have failed. The Remembrance Shield is a Combat Shield with Protection Rating 30 and Overload Roll 01–10. All members of the Kill-team suffer –30 to Fellowship when dealing with Craftworld Eldar as long as the shield is present (even if it is not visible—they just seem to know!). Eldar of all types receive +10 Weapon Skill when targeting the bearer of the shield, and will do everything they can to take it.
+
+_Source: DW ritesofbattle, p. 161_
+
 ## Remidium-Pattern Servitor
 
 | Source | Page | Cost | Availability |
@@ -2477,6 +2668,26 @@ The Sentinel Array is a highly advanced sensor pack, combining motion trackers, 
 
 _Source: DH1 Ascension, p. 147_
 
+## Servitor (Battle)
+
+| Source | Page | Req | Renown |
+|---|---|---|---|
+| DW Core Rulebook | 179 | 20 | Distinguished |
+
+### Description
+
+_No description in source._
+
+## Servitor (Monotask)
+
+| Source | Page | Req | Renown |
+|---|---|---|---|
+| DW Core Rulebook | 179 | 15 | Distinguished |
+
+### Description
+
+_No description in source._
+
 ## Servo-Claw
 
 | Source | Page | Cost | Availability |
@@ -2507,6 +2718,19 @@ _Source: OW Shield of Humanity, p. 132_
 Not all Enforcer cadres have access to the meticulouslyengineered Cyber-mastiffs or grapplehawks of the Arbites. Less well-funded law enforcement agencies will often utilise more shoddily constructed cyber-familiars to carry out similar duties. Servohunter’s are classic examples: these small, comparatively simplistic familiars are an inferior local variant upon a servo-skull, tasked with the exploration of a f ixed location, and the identif ication of any potential targets within. Popular amongst the Enforcers of the worlds of the Malfi sub-sector, servo-hunters are traditionally encased within the skulls of faithful hunting hounds, as the deceased animal’s spirit is said to ensure that the drone’s rudimentary logicengine remains loyal and f ierce. A servo-hunter, when activated and released, will f loat silently on tiny lift-motor suspensors and begin to search a nominated area for any targets which match preset parameters (usually human-sized heat sources). When these are located, it will usually provide its handler with some audible alarm, and will remain alongside the target, sounding the alarm, until deactivated. The servo-hunter can also be used to patrol an area for intruders, or simply alert the controller if anyone approaches. A servo-hunter is a primitive servo-skull used by enforcers and bounty hunters. It only has a single function, and that is to search a given location until it f inds a target; at this point it will signal its master. It will continue to hover alongside the located target, signalling, until ordered to stop.
 
 _Source: DH1 Book of Judgement, p. 77_
+
+## Servo-skull
+
+| Source | Page | Wt | Availability | Req | Renown |
+|---|---|---|---|---|---|
+| RT Core Rulebook | 144 | — | Scarce | — | — |
+| DW Core Rulebook | 179 | — | — | 15 | Distinguished |
+
+### Description
+
+A human skull—often that of a favoured servant or lowly techadept—that has been fitted with a rudimentary machinespirit, support systems, and a suspensor device to allow it to float through the air. These limited constructs are devoted to a particular task and have the basic equipment to carry out their purpose. Their small size and manoeuvrability allows them to enter otherwise inaccessible spaces and act as eyes and ears for their masters. The servo-skull is synonymous with the Adeptus Mechanicus, whom these creations serve faithfully. Servo-skulls can also be found as cyber-familiars, weapon-bearing guardians, librarium functionaries, medical assistants, lumen-bearers, proclaimers, and scroll-carriers in the greater Imperium. Servo-skull equipment is usually one pair of simple manipulator pincers, a weapon, pict-capture device, surgical implements, stab-light, or loudhailer, but many other functions and servo-skull patterns exist (see page 375 for details).
+
+_Source: RT Core Rulebook, p. 148_
 
 ## Shadow Field
 
@@ -2623,6 +2847,22 @@ When the Hive Sibellus Magistratum needs to disperse crowds of rioters or bellig
 
 _Source: DH1 Book of Judgement, p. 76_
 
+## Skull of Brantor
+
+| Source | Page | Wt | Req | Renown |
+|---|---|---|---|---|
+| DW ritesofbattle | 161 | 3* | 35 | Distinguished |
+
+### Description
+
+This Servo Skull is unusual in that it is built around the cranium of a Space Marine, three service studs clearly embedded into the brow. Brother Brantor was a highly skilled tracker and marksman, and his current position allows him to continue his service to the Deathwatch. The skull is fitted with a lownoise anti-grav unit and various scopes and tactical sensors. As such, it has proved extremely useful for covert reconnaissance, and is regularly requisitioned for field missions. The Skull of Brantor follows the rules for Servo Skulls given on page 376 of the DEATHWATCH Rulebook, with the following exceptions: it has Weapon Skill and Toughness of 30, and its Awareness, Concealment and Silent Move skills all provide a +20 bonus instead of +10. It is equipped with an Auspex and the requisitioning Space Marine counts as being equipped with an Astartes Signum.
+
+_Source: DW ritesofbattle, p. 162_
+
+### Table notes
+
+- *Weight only applies if anti-grav unit is disabled. (DW ritesofbattle, p. 161)
+
 ## Sparky Knobz
 
 | Source | Page | Wt | Availability |
@@ -2730,6 +2970,16 @@ _Source: DH1 Book of Judgement, p. 69_
 Once prisoners (or bounties) are caught, strait-capes are often used to secure them. Made from heavy, durable fabric, each is lined with memory wire so that when thrown over a body and activated they constrict and wrap the foe into a tight bundle. Once locked, they are almost escape-proof and allow for easy transport of the now-mummified target. Strait-capes can be used as a thrown weapon with the Inaccurate and Snare Qualities, and impose a –10 penalty on all tests to escape its coils, no matter what variety.
 
 _Source: RT intothestorm, p. 139_
+
+## Strikers of Allerox
+
+| Source | Page | Wt | Req | Renown |
+|---|---|---|---|---|
+| DW ritesofbattle | 159 | 4 kg | 30 | Famed |
+
+### Description
+
+_No description in source._
 
 ## Subrique-Pattern Grapplehawk
 
@@ -2912,6 +3162,32 @@ _Source: RT faithandcoin, p. 105_
 One of the most widespread books in the galaxy, every Imperial Guardsman must (by regulation) have a copy of it on their person at all times. It is filled with useful information including xenos recognition, weapon maintenance and use, survival and medical tips, and combat formations. More importantly, it carries prayers, hymns, litanies and inspirational passages to ensure that proper spiritual and morale levels are kept at proper levels.
 
 _Source: DH1 The Inquisitor's Handbook, p. 183_
+
+## The Levin Shield
+
+| Source | Page | Wt | Req | Renown |
+|---|---|---|---|---|
+| DW Core Rulebook | 168 | 10 kg | 50 | Hero |
+
+### Description
+
+_No description in source._
+
+### Category notes
+
+**Chapter Relics** (DW Core Rulebook, p. 168): On rare occasion a Chapter permanently contributes a relic of Chapter significance to the Deathwatch as a reaffirmation of their oaths. Other such items sometimes find their way into Deathwatch armouries when the Battle-Brother who owned it dies in service with his Mission unfulfilled. Even if many Deathwatch vaults did not protect their own contents through gene-coded locks, no Space Marine would be so crass as to use a relic sacred to another Chapter. These relics are only issued to Battle-Brothers of the same affiliation as the relic’s legacy.
+
+## The Pleician Tome
+
+| Source | Page | Wt | Req | Renown |
+|---|---|---|---|---|
+| DW ritesofbattle | 161 | 5 kg | 30 | Hero |
+
+### Description
+
+The Pleician Tome was created by a senior Tech-priest of the Adeptus Mechanicus, as a portable font of certain archives, templates and pieces of ancient lore. Even to a trained eye, the information is a seemingly random collection, with no easy means of navigation, and so it takes much study to glean anything relevant to a particular task. Indeed, only those with a wide knowledge of Machine Spirits and engine lore have any hope of understanding the information contained within. However, those with patience and the appropriate skills can find secrets of great use within the datacore. The Pleician Tome may only be requisitioned by Techmarines. The Techmarine gains an additional +10 bonus to Lore: Forbidden (Adeptus Mechanicus), and Tech Use +2d10 (roll each time).
+
+_Source: DW ritesofbattle, p. 161_
 
 ## The Tears of the Dragon
 
@@ -3335,6 +3611,16 @@ _Source: DH1 The Inquisitor's Handbook, p. 184_
 A surprisingly effective tool for alerting other members of your platoon of dangers or calling for help, whistles are standard issue. Some of the Scintillan regiments have adopted hiver ocarinas to also relay battle instructions in coded tones when electronic communications may be compromised.
 
 _Source: DH1 The Inquisitor's Handbook, p. 184_
+
+## Wings of Saronath
+
+| Source | Page | Wt | Req | Renown |
+|---|---|---|---|---|
+| DW ritesofbattle | 159 | 45 kg | 45 | Hero |
+
+### Description
+
+_No description in source._
 
 ## with Impellor
 

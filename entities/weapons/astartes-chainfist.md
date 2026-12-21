@@ -5,10 +5,9 @@ type: weapon
 created: 2026-12-18
 updated: 2026-12-21
 lines: [dw]
-tags: [weapon, line-dw, no-description]
+tags: [weapon, line-dw]
 sources:
-  - "dw/dw-game-master-s-kit p34"
-  - "dw/dw-living-errata-v1-1 p11"
+  - "dw/dw-corerulebook p155"
 class: ["Mounted"]
 ---
 
@@ -18,13 +17,14 @@ class: ["Mounted"]
 
 | Source | Page | Class | Dam | Pen | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|
-| DW Game Master's Kit | 34 | Mounted | 2d10 E | 10 | Power Field, Tearing | — | — | — |
-| DW Living Errata v1-1 | 11 | Mounted | 2d10 E† | 10 | Power Field, Tearing, Unwieldy | 48 kg | 40 | Famed |
+| DW Core Rulebook | 155 | Mounted | 2d10† E | 10 | Power Field, Tearing | 48 kg | 40 | Famed |
 
 ## Description
 
-_No description in source._
+A chainfist combines the matter-cleaving power field of a power fist with the rending adamantite teeth of a chainblade. The field envelopes both the huge gauntlet and the whirring blade, yielding a weapon capable of slicing through armour, vehicles, heavy cruiser bulkheads, or nearly any other substance in the galaxy given enough time. These weapons are too unbalanced for even a Battle-Brother in standard Astartes power armour to wield effectively; chainfists are only capable of being used with Terminator armour. This is just as well, as any foe dreadful enough to warrant use of this weapon certainly calls for equally potent protection. A chainfist replaces the normal glove on Terminator Armour, and imposes the same weapon restrictions and manual dexterity penalties as a lightning claw.
+
+_Source: DW Core Rulebook, p. 155_
 
 ## Table notes
 
-- † Chainfists and Power Fists double the wielder’s Strength Bonus when adding to Melee Damage. (DW Living Errata v1-1, p. 11)
+- † Chainfists and Power Fists double the wielder's Strength Bonus when adding to Melee Damage. (DW Core Rulebook, p. 155)

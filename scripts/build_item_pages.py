@@ -54,9 +54,9 @@ COLUMNS = {
     "weapon": ["Class", "Range", "RoF", "Dam", "Pen", "Clip", "Rld", "Special", "Wt", "Cost", "Availability",
                "Req", "Renown"],
     "armour": ["Locations", "AP", "Wt", "Cost", "Availability", "Req", "Renown"],
-    "force-field": ["Protection", "Wt", "Cost", "Availability"],
+    "force-field": ["Protection", "Overload", "Wt", "Cost", "Availability", "Req", "Renown"],
     "gear": ["Dam", "Pen", "Special", "Wt", "Cost", "Availability", "Req", "Renown"],   # Dam/Pen/Special: special-issue ammunition (OW Shield of Humanity)
-    "grenade": ["Class", "Range", "Dam", "Pen", "Special", "Wt", "Cost", "Availability"],
+    "grenade": ["Class", "Range", "Dam", "Pen", "Special", "Wt", "Cost", "Availability", "Req", "Renown"],
 }
 
 # Gear category from the table title; first match wins
@@ -199,7 +199,8 @@ def has_stats(cells: dict) -> bool:
     """False for a device printed inside a weapon/armour table with a dash in every stat column (DH2 Enemies
     Without Clone Field / Shimmershield, RT Soul Reaver Shadow Field): it is gear, not a weapon or armour."""
     stat = [v for k, v in cells.items() if k not in NO_STAT_COLS]
-    return not stat or any(not re.fullmatch(r"[–—\-\s]*", v or "") for v in stat)
+    # "N/A" is no stat either: DW relics that aren't weapons print Rld N/A (core p168 Adamantine Mantle)
+    return not stat or any(not re.fullmatch(r"[–—\-\s]*|N/A", v or "") for v in stat)
 
 
 def page_kind(table_kind: str, name: str, title: str, cells: dict | None = None) -> str:
@@ -276,6 +277,7 @@ def collect(manifest, raw_dir: Path, only, aliases, skip_pages=None):
             if page_counts[t["page"]] > 1 and aligned and mt[k][0]:
                 title = re.sub(r"\s*\((cont|continued)\)\s*$", "", mt[k][0], flags=re.I)
             section_head = mt[k][1] if aligned else None
+            title = t.get("title") or title   # transcribed tables carry their own
             for ri, r in enumerate(t["rows"]):
                 raw_name = r["cells"].get("Name", "")
                 name = clean_name(raw_name)

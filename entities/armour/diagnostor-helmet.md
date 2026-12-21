@@ -3,21 +3,23 @@ title: "Diagnostor Helmet"
 slug: diagnostor-helmet
 type: armour
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-21
 lines: [dw]
-tags: [armour, line-dw, no-description]
+tags: [armour, line-dw]
 sources:
-  - "dw/dw-game-master-s-kit p34"
+  - "dw/dw-corerulebook p166"
 ---
 
 # Diagnostor Helmet
 
 ## Stats by game line
 
-| Source | Page | Locations | AP |
-|---|---|---|---|
-| DW Game Master's Kit | 34 | Head | 8 |
+| Source | Page | Locations | AP | Wt | Req | Renown |
+|---|---|---|---|---|---|---|
+| DW Core Rulebook | 166 | Head | 8 | 30 kg | 15 | – |
 
 ## Description
 
-_No description in source._
+Apothecaries often replace their usual helmet with a diagnostor helmet, which contains upgraded sensors and readouts to assist with their charge of treating the injured and maintaining their brothers’ physical combat readiness. A paired infralense and x-ray imager help the Apothecary monitor small changes in a patient and diagnose internal injuries, even through power armour. A character equipped with a diagnostor helmet gains a +10 to all Medicae Tests where he is working directly on a patient. The improved sensory capabilities also duplicate the effects of a Preysense sight.
+
+_Source: DW Core Rulebook, p. 166_

@@ -5,10 +5,9 @@ type: weapon
 created: 2026-12-18
 updated: 2026-12-21
 lines: [dw]
-tags: [weapon, line-dw, no-description]
+tags: [weapon, line-dw]
 sources:
-  - "dw/dw-game-master-s-kit p34"
-  - "dw/dw-living-errata-v1-1 p11"
+  - "dw/dw-corerulebook p155"
 class: ["Melee"]
 ---
 
@@ -18,9 +17,10 @@ class: ["Melee"]
 
 | Source | Page | Class | Dam | Pen | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|
-| DW Game Master's Kit | 34 | Melee | 1d10+6 E | 6 | Balanced, Power Field | — | — | — |
-| DW Living Errata v1-1 | 11 | Melee | 1d10+6 E | 6 | Balanced, Power Field | 5 kg | 20 | Respected |
+| DW Core Rulebook | 155 | Melee | 1d10+6 E | 6 | Balanced, Power Field | 5 kg | 20 | Respected |
 
 ## Description
 
-_No description in source._
+Power weapons require great investments of time and rare materials to produce. Therefore, power swords are typically reserved for ranking members of the Adeptus Astartes. Elegant but effective, they allow the user greater attack options and defensive responses than many other varieties of power weapon. This efficient design makes them popular with officers regardless of whether they specialise in close combat or not.
+
+_Source: DW Core Rulebook, p. 156_

@@ -2,5 +2,2219 @@
  "source_path": "Deathwatch/deathwatchcorerulebook.pdf",
  "slug": "dw-corerulebook",
  "line": "dw",
- "tables": []
+ "tables": [
+  {
+   "page": 146,
+   "kind": "weapon-ranged",
+   "title": "Table 5–5: Ranged Weapons",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special",
+    "Wt",
+    "Req",
+    "Renown"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Astartes Bolt Pistol",
+      "Class": "Pistol",
+      "Range": "30m",
+      "RoF": "S/3/–",
+      "Dam": "2d10+5 X",
+      "Pen": "5",
+      "Clip": "14",
+      "Rld": "Full",
+      "Special": "Tearing",
+      "Wt": "5.5",
+      "Req": "5†",
+      "Renown": "–"
+     },
+     "section": "Bolt Weapons"
+    },
+    {
+     "cells": {
+      "Name": "Astartes Bolter (Godwyn)",
+      "Class": "Basic",
+      "Range": "100m",
+      "RoF": "S/2/4",
+      "Dam": "2d10+5 X",
+      "Pen": "5",
+      "Clip": "28",
+      "Rld": "Full",
+      "Special": "Tearing",
+      "Wt": "18",
+      "Req": "5",
+      "Renown": "–"
+     },
+     "section": "Bolt Weapons"
+    },
+    {
+     "cells": {
+      "Name": "Astartes Boltgun (Stalker)",
+      "Class": "Basic",
+      "Range": "200m",
+      "RoF": "S/–/–",
+      "Dam": "2d10+5 X",
+      "Pen": "5",
+      "Clip": "24",
+      "Rld": "Full",
+      "Special": "Accurate, Tearing",
+      "Wt": "17",
+      "Req": "15",
+      "Renown": "Respected"
+     },
+     "section": "Bolt Weapons"
+    },
+    {
+     "cells": {
+      "Name": "Astartes Combi-Weapon††",
+      "Class": "Basic",
+      "Range": "100m",
+      "RoF": "S/2/4",
+      "Dam": "2d10+5 X",
+      "Pen": "5",
+      "Clip": "28",
+      "Rld": "Full",
+      "Special": "Tearing",
+      "Wt": "25",
+      "Req": "15",
+      "Renown": "Respected"
+     },
+     "section": "Bolt Weapons"
+    },
+    {
+     "cells": {
+      "Name": "Astartes Heavy Bolter",
+      "Class": "Heavy",
+      "Range": "150m",
+      "RoF": "–/–/10",
+      "Dam": "2d10+10 X",
+      "Pen": "6",
+      "Clip": "60",
+      "Rld": "Full",
+      "Special": "Tearing",
+      "Wt": "68",
+      "Req": "20",
+      "Renown": "–"
+     },
+     "section": "Bolt Weapons"
+    },
+    {
+     "cells": {
+      "Name": "Astartes Storm Bolter",
+      "Class": "Basic",
+      "Range": "100m",
+      "RoF": "S/2/4",
+      "Dam": "2d10+5 X",
+      "Pen": "5",
+      "Clip": "60",
+      "Rld": "2 Full",
+      "Special": "Storm, Tearing",
+      "Wt": "26",
+      "Req": "20",
+      "Renown": "Respected"
+     },
+     "section": "Bolt Weapons"
+    },
+    {
+     "cells": {
+      "Name": "Astartes Plasma Cannon",
+      "Class": "Heavy",
+      "Range": "150m",
+      "RoF": "S/–/–",
+      "Dam": "2d10+11 E",
+      "Pen": "10",
+      "Clip": "16",
+      "Rld": "5 Full",
+      "Special": "Blast (1), Volatile",
+      "Wt": "70",
+      "Req": "30",
+      "Renown": "Distinguished"
+     },
+     "section": "Plasma Weapons"
+    },
+    {
+     "cells": {
+      "Name": "Astartes Plasma Gun (Ragefire)",
+      "Class": "Basic",
+      "Range": "100m",
+      "RoF": "S/2/–",
+      "Dam": "1d10+9 E",
+      "Pen": "8",
+      "Clip": "40",
+      "Rld": "4 Full",
+      "Special": "Volatile",
+      "Wt": "27",
+      "Req": "20",
+      "Renown": "Respected"
+     },
+     "section": "Plasma Weapons"
+    },
+    {
+     "cells": {
+      "Name": "Astartes Plasma Pistol",
+      "Class": "Pistol",
+      "Range": "30m",
+      "RoF": "S/2/–",
+      "Dam": "1d10+8 E",
+      "Pen": "8",
+      "Clip": "12",
+      "Rld": "3 Full",
+      "Special": "Volatile",
+      "Wt": "6",
+      "Req": "25",
+      "Renown": "Respected"
+     },
+     "section": "Plasma Weapons"
+    },
+    {
+     "cells": {
+      "Name": "Astartes Infernus Pistol",
+      "Class": "Pistol",
+      "Range": "10m",
+      "RoF": "S/–/–",
+      "Dam": "2d10+8 E",
+      "Pen": "13",
+      "Clip": "4",
+      "Rld": "Full",
+      "Special": "–",
+      "Wt": "5",
+      "Req": "35",
+      "Renown": "Famed"
+     },
+     "section": "Melta Weapons"
+    },
+    {
+     "cells": {
+      "Name": "Astartes Meltagun (Vulkan)",
+      "Class": "Basic",
+      "Range": "20m",
+      "RoF": "S/–/–",
+      "Dam": "2d10+8 E",
+      "Pen": "13",
+      "Clip": "6",
+      "Rld": "2 Full",
+      "Special": "–",
+      "Wt": "14",
+      "Req": "20",
+      "Renown": "Respected"
+     },
+     "section": "Melta Weapons"
+    },
+    {
+     "cells": {
+      "Name": "Astartes Multi-melta (Maxima)",
+      "Class": "Heavy",
+      "Range": "60m",
+      "RoF": "S/–/–",
+      "Dam": "4d10+6 E",
+      "Pen": "13",
+      "Clip": "12",
+      "Rld": "2 Full",
+      "Special": "Blast (1)",
+      "Wt": "72",
+      "Req": "35",
+      "Renown": "Respected"
+     },
+     "section": "Melta Weapons"
+    },
+    {
+     "cells": {
+      "Name": "Astartes Flamer",
+      "Class": "Basic",
+      "Range": "20m",
+      "RoF": "S/–/–",
+      "Dam": "2d10+2 E",
+      "Pen": "3",
+      "Clip": "6",
+      "Rld": "2 Full",
+      "Special": "Flame",
+      "Wt": "15",
+      "Req": "10",
+      "Renown": "–"
+     },
+     "section": "Flame Weapons"
+    },
+    {
+     "cells": {
+      "Name": "Astartes Hand Flamer",
+      "Class": "Pistol",
+      "Range": "10m",
+      "RoF": "S/–/–",
+      "Dam": "2d10+2 E",
+      "Pen": "3",
+      "Clip": "4",
+      "Rld": "2 Full",
+      "Special": "Flame",
+      "Wt": "6",
+      "Req": "10",
+      "Renown": "–"
+     },
+     "section": "Flame Weapons"
+    },
+    {
+     "cells": {
+      "Name": "Astartes Heavy Flamer",
+      "Class": "Heavy",
+      "Range": "30m",
+      "RoF": "S/–/–",
+      "Dam": "2d10+6 E",
+      "Pen": "6",
+      "Clip": "10",
+      "Rld": "2 Full",
+      "Special": "Flame",
+      "Wt": "65",
+      "Req": "15",
+      "Renown": "–"
+     },
+     "section": "Flame Weapons"
+    },
+    {
+     "cells": {
+      "Name": "Astartes Assault Cannon",
+      "Class": "Mounted",
+      "Range": "150m",
+      "RoF": "–/–/10",
+      "Dam": "3d10+6 I",
+      "Pen": "6",
+      "Clip": "200",
+      "Rld": "3 Full",
+      "Special": "Tearing",
+      "Wt": "80",
+      "Req": "30",
+      "Renown": "Famed"
+     },
+     "section": "Solid Projectile Weapons"
+    },
+    {
+     "cells": {
+      "Name": "Astartes Shotgun",
+      "Class": "Basic",
+      "Range": "30m",
+      "RoF": "S/2/–",
+      "Dam": "2d10+3 I",
+      "Pen": "0",
+      "Clip": "18",
+      "Rld": "Full",
+      "Special": "Reliable, Scatter",
+      "Wt": "10",
+      "Req": "5",
+      "Renown": "–"
+     },
+     "section": "Solid Projectile Weapons"
+    },
+    {
+     "cells": {
+      "Name": "Autogun",
+      "Class": "Basic",
+      "Range": "90m",
+      "RoF": "S/3/10",
+      "Dam": "1d10+3 I",
+      "Pen": "0",
+      "Clip": "30",
+      "Rld": "2 Full",
+      "Special": "–",
+      "Wt": "3.5",
+      "Req": "N/A",
+      "Renown": "–"
+     },
+     "section": "Solid Projectile Weapons"
+    },
+    {
+     "cells": {
+      "Name": "Autopistol",
+      "Class": "Pistol",
+      "Range": "30m",
+      "RoF": "S/–/6",
+      "Dam": "1d10+2 I",
+      "Pen": "0",
+      "Clip": "18",
+      "Rld": "Full",
+      "Special": "–",
+      "Wt": "2.5",
+      "Req": "N/A",
+      "Renown": "–"
+     },
+     "section": "Solid Projectile Weapons"
+    },
+    {
+     "cells": {
+      "Name": "Astartes Lascannon",
+      "Class": "Heavy",
+      "Range": "300m",
+      "RoF": "S/–/–",
+      "Dam": "6d10+10 E",
+      "Pen": "10",
+      "Clip": "6",
+      "Rld": "2 Full",
+      "Special": "–",
+      "Wt": "75",
+      "Req": "30",
+      "Renown": "Respected"
+     },
+     "section": "Las Weapons"
+    },
+    {
+     "cells": {
+      "Name": "Lasgun",
+      "Class": "Basic",
+      "Range": "100m",
+      "RoF": "S/3/–",
+      "Dam": "1d10+3 E",
+      "Pen": "0",
+      "Clip": "60",
+      "Rld": "Full",
+      "Special": "Reliable",
+      "Wt": "4",
+      "Req": "N/A",
+      "Renown": "–"
+     },
+     "section": "Las Weapons"
+    },
+    {
+     "cells": {
+      "Name": "Laspistol",
+      "Class": "Pistol",
+      "Range": "30m",
+      "RoF": "S/–/–",
+      "Dam": "1d10+2 E",
+      "Pen": "0",
+      "Clip": "30",
+      "Rld": "Full",
+      "Special": "Reliable",
+      "Wt": "1.5",
+      "Req": "N/A",
+      "Renown": "–"
+     },
+     "section": "Las Weapons"
+    },
+    {
+     "cells": {
+      "Name": "Astartes Cyclone Missile Launcher",
+      "Class": "Mounted",
+      "Range": "300m",
+      "RoF": "S/2/–",
+      "Dam": "†††",
+      "Pen": "†††",
+      "Clip": "12",
+      "Rld": "3 Full",
+      "Special": "†††",
+      "Wt": "95",
+      "Req": "25",
+      "Renown": "Famed"
+     },
+     "section": "Launchers"
+    },
+    {
+     "cells": {
+      "Name": "Astartes Missile Launcher (Soundstrike)",
+      "Class": "Heavy",
+      "Range": "250m",
+      "RoF": "S/–/–",
+      "Dam": "†††",
+      "Pen": "†††",
+      "Clip": "8",
+      "Rld": "Full",
+      "Special": "†††",
+      "Wt": "50",
+      "Req": "10",
+      "Renown": "–"
+     },
+     "section": "Launchers"
+    },
+    {
+     "cells": {
+      "Name": "Auxiliary Grenade Launcher",
+      "Class": "n/a",
+      "Range": "45m",
+      "RoF": "S/–/–",
+      "Dam": "†††",
+      "Pen": "†††",
+      "Clip": "4",
+      "Rld": "2 Full",
+      "Special": "†††",
+      "Wt": "+3",
+      "Req": "15",
+      "Renown": "Respected"
+     },
+     "section": "Launchers"
+    }
+   ],
+   "footnotes": [
+    "† For additional weapons beyond standard issue",
+    "†† Profile is for the primary bolter. Secondary weapon has RoF: S/–/– and Clip: 1, with all other statistics as per the weapon's entry.",
+    "††† Varies with ammunition"
+   ]
+  },
+  {
+   "page": 151,
+   "kind": "weapon-ranged",
+   "title": "Table 5–6: Grenades and Missiles",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Special",
+    "Wt",
+    "Req",
+    "Renown"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Astartes Blind Grenade",
+      "Class": "Thrown",
+      "Range": "SBx3",
+      "RoF": "S/–/–",
+      "Dam": "–",
+      "Pen": "0",
+      "Special": "Smoke",
+      "Wt": "0.8",
+      "Req": "10",
+      "Renown": "–"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Astartes Frag Grenade",
+      "Class": "Thrown",
+      "Range": "SBx3",
+      "RoF": "S/–/–",
+      "Dam": "2d10 X",
+      "Pen": "0",
+      "Special": "Blast (5)",
+      "Wt": "0.8",
+      "Req": "1†",
+      "Renown": "–"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Astartes Frag Missile",
+      "Class": "–",
+      "Range": "–",
+      "RoF": "–",
+      "Dam": "2d10 X",
+      "Pen": "4",
+      "Special": "Blast (8), Devastating (1)",
+      "Wt": "2",
+      "Req": "5†",
+      "Renown": "–"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Astartes Incendiary Grenade",
+      "Class": "Thrown",
+      "Range": "SBx3",
+      "RoF": "S/–/–",
+      "Dam": "1d10+4 E",
+      "Pen": "0",
+      "Special": "Blast (3)",
+      "Wt": "1",
+      "Req": "15",
+      "Renown": "–"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Astartes Incendiary Missile",
+      "Class": "–",
+      "Range": "–",
+      "RoF": "–",
+      "Dam": "1d10+3 E",
+      "Pen": "0",
+      "Special": "Blast (5)",
+      "Wt": "2",
+      "Req": "15",
+      "Renown": "–"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Astartes Krak Grenade",
+      "Class": "Thrown",
+      "Range": "SBx3",
+      "RoF": "S/–/–",
+      "Dam": "3d10+4 X",
+      "Pen": "6",
+      "Special": "–",
+      "Wt": "0.8",
+      "Req": "1†",
+      "Renown": "–"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Astartes Krak Missile",
+      "Class": "–",
+      "Range": "–",
+      "RoF": "–",
+      "Dam": "4d10+6 X",
+      "Pen": "10",
+      "Special": "Blast (1)",
+      "Wt": "2",
+      "Req": "5†",
+      "Renown": "–"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Astartes Nova Grenade",
+      "Class": "Thrown",
+      "Range": "SBx3",
+      "RoF": "S/–/–",
+      "Dam": "1d10 E",
+      "Pen": "0",
+      "Special": "Blast (3)",
+      "Wt": "0.8",
+      "Req": "15",
+      "Renown": "–"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Astartes Plasma Grenade",
+      "Class": "Thrown",
+      "Range": "SBx3",
+      "RoF": "S/–/–",
+      "Dam": "1d10+12 E",
+      "Pen": "8",
+      "Special": "Blast (1), Special, Volatile",
+      "Wt": "2",
+      "Req": "20",
+      "Renown": "Distinguished"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Astartes Plasma Missile",
+      "Class": "–",
+      "Range": "–",
+      "RoF": "–",
+      "Dam": "2d10+12 E",
+      "Pen": "12",
+      "Special": "Blast (3), Special, Volatile",
+      "Wt": "3",
+      "Req": "25",
+      "Renown": "Distinguished"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Astartes Stasis Grenade",
+      "Class": "Thrown",
+      "Range": "SBx3",
+      "RoF": "S/–/–",
+      "Dam": "–",
+      "Pen": "0",
+      "Special": "–",
+      "Wt": "1",
+      "Req": "N/A",
+      "Renown": "N/A"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Astartes Stun Grenade",
+      "Class": "Thrown",
+      "Range": "SBx3",
+      "RoF": "S/–/–",
+      "Dam": "–",
+      "Pen": "0",
+      "Special": "Blast (5)",
+      "Wt": "0.8",
+      "Req": "10",
+      "Renown": "–"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "EMP Grenade",
+      "Class": "Thrown",
+      "Range": "SBx3",
+      "RoF": "S/–/–",
+      "Dam": "–",
+      "Pen": "0",
+      "Special": "Haywire (3)",
+      "Wt": "0.5",
+      "Req": "30",
+      "Renown": "Respected"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Photon Flash Grenade",
+      "Class": "Thrown",
+      "Range": "SBx3",
+      "RoF": "S/–/–",
+      "Dam": "Special",
+      "Pen": "0",
+      "Special": "–",
+      "Wt": "0.5",
+      "Req": "5",
+      "Renown": "–"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Vortex Grenade",
+      "Class": "Thrown",
+      "Range": "SBx3",
+      "RoF": "S/–/–",
+      "Dam": "Special",
+      "Pen": "0",
+      "Special": "–",
+      "Wt": "1",
+      "Req": "N/A",
+      "Renown": "N/A"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": [
+    "† Frag and krak grenades are standard issue; frag and krak missile supplies are included with any missile launcher. Requisition value is only for evaluating requests deemed \"excessive\"."
+   ]
+  },
+  {
+   "page": 154,
+   "kind": "weapon-ranged",
+   "title": "Table 5–7: Exotic Weapons",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special",
+    "Wt",
+    "Req",
+    "Renown"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Astartes Conversion Beamer",
+      "Class": "Heavy",
+      "Range": "100m",
+      "RoF": "S/–/–",
+      "Dam": "Varies",
+      "Pen": "Varies",
+      "Clip": "4",
+      "Rld": "2 Full",
+      "Special": "–",
+      "Wt": "85",
+      "Req": "40†",
+      "Renown": "Hero"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Astartes Digital Flamer",
+      "Class": "Pistol",
+      "Range": "4m",
+      "RoF": "S/–/–",
+      "Dam": "2d10+2 E",
+      "Pen": "3",
+      "Clip": "1",
+      "Rld": "Special",
+      "Special": "Flame††",
+      "Wt": "0.1",
+      "Req": "35",
+      "Renown": "Famed"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Astartes Digital Laser",
+      "Class": "Pistol",
+      "Range": "4m",
+      "RoF": "S/–/–",
+      "Dam": "1d10+4 E",
+      "Pen": "7",
+      "Clip": "1",
+      "Rld": "Special",
+      "Special": "Reliable",
+      "Wt": "0.1",
+      "Req": "35",
+      "Renown": "Famed"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Astartes Digital Melta",
+      "Class": "Pistol",
+      "Range": "4m",
+      "RoF": "S/–/–",
+      "Dam": "2d10+5 E",
+      "Pen": "12",
+      "Clip": "1",
+      "Rld": "Special",
+      "Special": "–",
+      "Wt": "0.1",
+      "Req": "35",
+      "Renown": "Famed"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Astartes Sniper Rifle",
+      "Class": "Basic",
+      "Range": "200m",
+      "RoF": "S/–/–",
+      "Dam": "1d10 R",
+      "Pen": "0",
+      "Clip": "6",
+      "Rld": "2 Full",
+      "Special": "Accurate, Felling (1), Toxic",
+      "Wt": "4",
+      "Req": "20",
+      "Renown": "–"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": [
+    "† Only Techmarines are entrusted with this weapon.",
+    "†† Add +4 to Damage from fires started by this weapon"
+   ]
+  },
+  {
+   "page": 155,
+   "kind": "weapon-melee",
+   "title": "Table 5–8: Melee Weapons",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Class",
+    "Dam",
+    "Pen",
+    "Special",
+    "Wt",
+    "Req",
+    "Renown"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Astartes Chainsword",
+      "Class": "Melee",
+      "Dam": "1d10+3 R",
+      "Pen": "4",
+      "Special": "Balanced, Tearing",
+      "Wt": "10",
+      "Req": "5",
+      "Renown": "–"
+     },
+     "section": "Chain Weapons"
+    },
+    {
+     "cells": {
+      "Name": "Astartes Chainfist",
+      "Class": "Mounted",
+      "Dam": "2d10† E",
+      "Pen": "10",
+      "Special": "Power Field, Tearing",
+      "Wt": "48",
+      "Req": "40",
+      "Renown": "Famed"
+     },
+     "section": "Power Weapons"
+    },
+    {
+     "cells": {
+      "Name": "Astartes Lightning Claw",
+      "Class": "Melee",
+      "Dam": "1d10+6 E",
+      "Pen": "8",
+      "Special": "Power Field, Special, Tearing",
+      "Wt": "30",
+      "Req": "30/45",
+      "Renown": "Distinguished"
+     },
+     "section": "Power Weapons"
+    },
+    {
+     "cells": {
+      "Name": "Astartes Power Axe",
+      "Class": "Melee",
+      "Dam": "1d10+8 E",
+      "Pen": "6",
+      "Special": "Power Field, Unbalanced",
+      "Wt": "10",
+      "Req": "20",
+      "Renown": "Respected"
+     },
+     "section": "Power Weapons"
+    },
+    {
+     "cells": {
+      "Name": "Astartes Power Fist",
+      "Class": "Melee",
+      "Dam": "2d10† E",
+      "Pen": "9",
+      "Special": "Power Field, Unwieldy",
+      "Wt": "25",
+      "Req": "30",
+      "Renown": "Distinguished"
+     },
+     "section": "Power Weapons"
+    },
+    {
+     "cells": {
+      "Name": "Astartes Power Sword",
+      "Class": "Melee",
+      "Dam": "1d10+6 E",
+      "Pen": "6",
+      "Special": "Balanced, Power Field",
+      "Wt": "5",
+      "Req": "20",
+      "Renown": "Respected"
+     },
+     "section": "Power Weapons"
+    },
+    {
+     "cells": {
+      "Name": "Astartes Thunder Hammer",
+      "Class": "Melee",
+      "Dam": "2d10+5 E",
+      "Pen": "8",
+      "Special": "Power Field, Concussive, Unwieldy",
+      "Wt": "18",
+      "Req": "30",
+      "Renown": "Distinguished"
+     },
+     "section": "Power Weapons"
+    },
+    {
+     "cells": {
+      "Name": "Omnissian Axe (Astartes-Pattern)",
+      "Class": "Melee",
+      "Dam": "2d10+6 E",
+      "Pen": "6",
+      "Special": "Power Field, Unbalanced",
+      "Wt": "14",
+      "Req": "30††",
+      "Renown": "Distinguished"
+     },
+     "section": "Power Weapons"
+    },
+    {
+     "cells": {
+      "Name": "Astartes Combat Knife",
+      "Class": "Melee",
+      "Dam": "1d10+2 R",
+      "Pen": "2",
+      "Special": "–",
+      "Wt": "2",
+      "Req": "3†††",
+      "Renown": "–"
+     },
+     "section": "Traditional Weapons"
+    },
+    {
+     "cells": {
+      "Name": "Ceremonial Sword††††",
+      "Class": "Melee",
+      "Dam": "1d10+3 R",
+      "Pen": "2",
+      "Special": "Balanced",
+      "Wt": "5",
+      "Req": "3†††",
+      "Renown": "–"
+     },
+     "section": "Traditional Weapons"
+    },
+    {
+     "cells": {
+      "Name": "Sacris Claymore††††",
+      "Class": "Melee",
+      "Dam": "2d10+2 R",
+      "Pen": "2",
+      "Special": "Unbalanced",
+      "Wt": "10",
+      "Req": "3†††",
+      "Renown": "–"
+     },
+     "section": "Traditional Weapons"
+    },
+    {
+     "cells": {
+      "Name": "Astartes Force Staff",
+      "Class": "Melee",
+      "Dam": "1d10+1 I",
+      "Pen": "0",
+      "Special": "Balanced, Special",
+      "Wt": "5",
+      "Req": "25",
+      "Renown": "Respected"
+     },
+     "section": "Force Weapons"
+    },
+    {
+     "cells": {
+      "Name": "Astartes Force Sword",
+      "Class": "Melee",
+      "Dam": "1d10+2 R",
+      "Pen": "2",
+      "Special": "Balanced, Special",
+      "Wt": "5",
+      "Req": "25",
+      "Renown": "Respected"
+     },
+     "section": "Force Weapons"
+    },
+    {
+     "cells": {
+      "Name": "Primitive Weapons",
+      "Class": "Melee",
+      "Dam": "1d10 I",
+      "Pen": "0",
+      "Special": "Primitive",
+      "Wt": "–",
+      "Req": "N/A",
+      "Renown": "–"
+     },
+     "section": "Other Melee Weapons"
+    },
+    {
+     "cells": {
+      "Name": "Improvised",
+      "Class": "Melee",
+      "Dam": "1d10–2 I",
+      "Pen": "0",
+      "Special": "Primitive, Unbalanced",
+      "Wt": "–",
+      "Req": "N/A",
+      "Renown": "–"
+     },
+     "section": "Other Melee Weapons"
+    }
+   ],
+   "footnotes": [
+    "† Chainfists and Power Fists double the wielder's Strength Bonus when adding to Melee Damage.",
+    "†† Only Techmarines are entrusted with this weapon.",
+    "††† For additional weapons beyond standard issue",
+    "†††† See Page 170 for description"
+   ]
+  },
+  {
+   "page": 158,
+   "kind": "gear",
+   "title": "Table 5–9: Weapon Upgrades",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Wt",
+    "Req",
+    "Renown"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Arm Weapon Mounting",
+      "Wt": "+1.5",
+      "Req": "10",
+      "Renown": "Distinguished"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Astartes Melee Attachment (Mono)",
+      "Wt": "+2",
+      "Req": "7",
+      "Renown": "–"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Astartes Melee Attachment (Chain)",
+      "Wt": "+8",
+      "Req": "9",
+      "Renown": "–"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Deathwatch Suspensor",
+      "Wt": "x1/2",
+      "Req": "25",
+      "Renown": "Respected"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Fire Selector",
+      "Wt": "+1",
+      "Req": "2",
+      "Renown": "–"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Dipole Mag-lock",
+      "Wt": "–",
+      "Req": "5",
+      "Renown": "–"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Motion Predictor",
+      "Wt": "+0.5",
+      "Req": "20",
+      "Renown": "Respected"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Preysense Sight",
+      "Wt": "+0.5",
+      "Req": "10",
+      "Renown": "–"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Red-Dot Laser Sight",
+      "Wt": "+0.5",
+      "Req": "10",
+      "Renown": "–"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Silencer",
+      "Wt": "+0.5",
+      "Req": "3",
+      "Renown": "–"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Telescopic Sight",
+      "Wt": "+1",
+      "Req": "6",
+      "Renown": "–"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": []
+  },
+  {
+   "page": 159,
+   "kind": "gear",
+   "title": "Table 5–10: Ammunition",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Req",
+    "Renown"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Bolt Shells",
+      "Req": "N/A",
+      "Renown": "–"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Bullets",
+      "Req": "N/A",
+      "Renown": "–"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Charge Pack",
+      "Req": "N/A",
+      "Renown": "–"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Exotic",
+      "Req": "N/A",
+      "Renown": "Varies"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Fuel",
+      "Req": "N/A",
+      "Renown": "–"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Melta Canister",
+      "Req": "N/A",
+      "Renown": "Varies"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Needle Precipitator",
+      "Req": "N/A",
+      "Renown": "–"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Plasma Flask",
+      "Req": "N/A",
+      "Renown": "Varies"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Shells",
+      "Req": "N/A",
+      "Renown": "–"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": []
+  },
+  {
+   "page": 160,
+   "kind": "gear",
+   "title": "Table 5–11: Special Issue Ammunition",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Req",
+    "Renown"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Astartes Backpack Ammo Supply",
+      "Req": "N/A",
+      "Renown": "–"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Dragonfire Shells",
+      "Req": "28",
+      "Renown": "Respected"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Hellfire Rounds",
+      "Req": "25",
+      "Renown": "–"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Implosion Shells",
+      "Req": "27",
+      "Renown": "Respected"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Kraken Rounds",
+      "Req": "5",
+      "Renown": "–"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Metal Storm Rounds",
+      "Req": "15",
+      "Renown": "–"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Stalker Rounds",
+      "Req": "5",
+      "Renown": "–"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Vengeance Rounds",
+      "Req": "25",
+      "Renown": "Famed"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Witch Bolts",
+      "Req": "12",
+      "Renown": "Distinguished"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": []
+  },
+  {
+   "page": 166,
+   "kind": "armour",
+   "title": "Table 5–13: Armour",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Locations",
+    "AP",
+    "Wt",
+    "Req",
+    "Renown"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Astartes Power Armour",
+      "Locations": "All",
+      "AP": "8/10",
+      "Wt": "180",
+      "Req": "N/A",
+      "Renown": "–"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Astartes Artificer Armour",
+      "Locations": "All",
+      "AP": "12",
+      "Wt": "100",
+      "Req": "60†",
+      "Renown": "Hero††"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Astartes Scout Armour",
+      "Locations": "Body, Arms",
+      "AP": "6",
+      "Wt": "30",
+      "Req": "N/A",
+      "Renown": "–"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Astartes Terminator Armour",
+      "Locations": "All",
+      "AP": "14",
+      "Wt": "400",
+      "Req": "100†††",
+      "Renown": "Famed"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Primitive Armour",
+      "Locations": "Varies",
+      "AP": "Varies",
+      "Wt": "Varies",
+      "Req": "N/A",
+      "Renown": "N/A"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Carapace Armour",
+      "Locations": "All",
+      "AP": "6",
+      "Wt": "15",
+      "Req": "N/A",
+      "Renown": "–"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Diagnostor Helmet",
+      "Locations": "Head",
+      "AP": "8",
+      "Wt": "30",
+      "Req": "15",
+      "Renown": "–"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Masking Screen",
+      "Locations": "–",
+      "AP": "–",
+      "Wt": "+0.5 kg",
+      "Req": "25",
+      "Renown": "Distinguished"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Flak Armour",
+      "Locations": "All",
+      "AP": "4",
+      "Wt": "15",
+      "Req": "N/A",
+      "Renown": "–"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": [
+    "† Artificer armour is not available on a per-mission basis; it must be obtained as Signature Gear.",
+    "†† For Techmarines, the artificer armour Renown requirement is only Distinguished.",
+    "††† This encompasses 60 Requisition for the Terminator Armour itself, and the minimum 40 to arm it."
+   ]
+  },
+  {
+   "page": 167,
+   "kind": "force-field",
+   "title": "Table 5–14: Force Fields",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Protection",
+    "Overload",
+    "Wt",
+    "Req",
+    "Renown"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Astartes Combat Shield",
+      "Protection": "25",
+      "Overload": "01–10",
+      "Wt": "3",
+      "Req": "20",
+      "Renown": "Distinguished"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Astartes Storm Shield",
+      "Protection": "55",
+      "Overload": "01–10",
+      "Wt": "10",
+      "Req": "35",
+      "Renown": "Distinguished"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Iron Halo",
+      "Protection": "50",
+      "Overload": "01",
+      "Wt": "0.5 kg",
+      "Req": "40",
+      "Renown": "Hero"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": []
+  },
+  {
+   "page": 168,
+   "kind": "weapon-ranged",
+   "title": "Table 5–15: Relics",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special",
+    "Wt",
+    "Req",
+    "Renown"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Adamantine Mantle",
+      "Class": "–",
+      "Range": "–",
+      "RoF": "–",
+      "Dam": "–",
+      "Pen": "–",
+      "Clip": "–",
+      "Rld": "N/A",
+      "Special": "–",
+      "Wt": "15",
+      "Req": "50",
+      "Renown": "Hero"
+     },
+     "section": "Deathwatch Relics"
+    },
+    {
+     "cells": {
+      "Name": "Deathwatch Relic Blade",
+      "Class": "Melee",
+      "Range": "–",
+      "RoF": "–",
+      "Dam": "2d10+7 E",
+      "Pen": "9",
+      "Clip": "–",
+      "Rld": "N/A",
+      "Special": "Power Field, Special",
+      "Wt": "25",
+      "Req": "50",
+      "Renown": "Hero"
+     },
+     "section": "Deathwatch Relics"
+    },
+    {
+     "cells": {
+      "Name": "Skapulan Bolter",
+      "Class": "Basic",
+      "Range": "120m",
+      "RoF": "S/2/4",
+      "Dam": "2d10+9 X",
+      "Pen": "7",
+      "Clip": "28",
+      "Rld": "Full",
+      "Special": "Accurate, Tearing, Special",
+      "Wt": "16",
+      "Req": "75",
+      "Renown": "Hero"
+     },
+     "section": "Deathwatch Relics"
+    },
+    {
+     "cells": {
+      "Name": "Armour of the Remorseless Crusader (Sword Profile)",
+      "Class": "Melee",
+      "Range": "–",
+      "RoF": "–",
+      "Dam": "1d10+8 R",
+      "Pen": "6",
+      "Clip": "–",
+      "Rld": "N/A",
+      "Special": "Sanctified",
+      "Wt": "110",
+      "Req": "70",
+      "Renown": "Hero"
+     },
+     "section": "Chapter Relics"
+    },
+    {
+     "cells": {
+      "Name": "Chalice of Vision",
+      "Class": "–",
+      "Range": "–",
+      "RoF": "–",
+      "Dam": "–",
+      "Pen": "–",
+      "Clip": "–",
+      "Rld": "N/A",
+      "Special": "–",
+      "Wt": "5",
+      "Req": "70",
+      "Renown": "Hero"
+     },
+     "section": "Chapter Relics"
+    },
+    {
+     "cells": {
+      "Name": "Deathroar",
+      "Class": "Pistol",
+      "Range": "40m",
+      "RoF": "S/–/–",
+      "Dam": "2d10+13 E",
+      "Pen": "10",
+      "Clip": "10",
+      "Rld": "3 Full",
+      "Special": "Blast (1), Felling (1), Volatile",
+      "Wt": "7",
+      "Req": "70",
+      "Renown": "Hero"
+     },
+     "section": "Chapter Relics"
+    },
+    {
+     "cells": {
+      "Name": "Frost Blade",
+      "Class": "Melee",
+      "Range": "–",
+      "RoF": "–",
+      "Dam": "1d10+11 E",
+      "Pen": "9",
+      "Clip": "–",
+      "Rld": "N/A",
+      "Special": "Balanced, Power Field, Tearing",
+      "Wt": "10",
+      "Req": "60",
+      "Renown": "Hero"
+     },
+     "section": "Chapter Relics"
+    },
+    {
+     "cells": {
+      "Name": "Helm of Varthion",
+      "Class": "–",
+      "Range": "–",
+      "RoF": "–",
+      "Dam": "–",
+      "Pen": "–",
+      "Clip": "–",
+      "Rld": "N/A",
+      "Special": "–",
+      "Wt": "18",
+      "Req": "70",
+      "Renown": "Hero"
+     },
+     "section": "Chapter Relics"
+    },
+    {
+     "cells": {
+      "Name": "The Levin Shield",
+      "Class": "–",
+      "Range": "–",
+      "RoF": "–",
+      "Dam": "–",
+      "Pen": "–",
+      "Clip": "–",
+      "Rld": "N/A",
+      "Special": "–",
+      "Wt": "10",
+      "Req": "50",
+      "Renown": "Hero"
+     },
+     "section": "Chapter Relics"
+    }
+   ],
+   "footnotes": []
+  },
+  {
+   "page": 172,
+   "kind": "gear",
+   "title": "Table 5–17: Equipment",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Wt",
+    "Req",
+    "Renown"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Astartes Harness",
+      "Wt": "8",
+      "Req": "4",
+      "Renown": "–"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Astartes Jump Pack",
+      "Wt": "50",
+      "Req": "15",
+      "Renown": "–"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Astartes Magboots",
+      "Wt": "5",
+      "Req": "3",
+      "Renown": "–"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Astartes Psychic Hood",
+      "Wt": "15",
+      "Req": "25",
+      "Renown": "Distinguished"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Back Banner",
+      "Wt": "5",
+      "Req": "15",
+      "Renown": "–"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Charm",
+      "Wt": "–",
+      "Req": "6",
+      "Renown": "–"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Chrono",
+      "Wt": "–",
+      "Req": "1",
+      "Renown": "–"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Dilation Field",
+      "Wt": "1",
+      "Req": "45",
+      "Renown": "Famed"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": []
+  },
+  {
+   "page": 173,
+   "kind": "gear",
+   "title": "Table 5–18: Drugs and Consumables",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Wt",
+    "Req",
+    "Renown"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "De-Tox",
+      "Wt": "–",
+      "Req": "10",
+      "Renown": "–"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Deadlock (Toxin)",
+      "Wt": "–",
+      "Req": "10",
+      "Renown": "–"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Delay Agent (Toxin)",
+      "Wt": "–",
+      "Req": "6",
+      "Renown": "–"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Genophage (Toxin)",
+      "Wt": "–",
+      "Req": "N/A",
+      "Renown": "–"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Injector",
+      "Wt": "–",
+      "Req": "3",
+      "Renown": "–"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Narthecium",
+      "Wt": "5",
+      "Req": "10",
+      "Renown": "–"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Pain Suppressant",
+      "Wt": "–",
+      "Req": "10",
+      "Renown": "–"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Repair Cement",
+      "Wt": "0.5",
+      "Req": "1†",
+      "Renown": "–"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Resuscitex",
+      "Wt": "–",
+      "Req": "5",
+      "Renown": "–"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Sacred Ungents",
+      "Wt": "–",
+      "Req": "20",
+      "Renown": "–"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": [
+    "† Requisition value is only for evaluating requests deemed \"excessive\"."
+   ]
+  },
+  {
+   "page": 175,
+   "kind": "gear",
+   "title": "Table 5–19: Tools",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Wt",
+    "Req",
+    "Renown"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Astartes Cluster Mines",
+      "Wt": "4",
+      "Req": "5†",
+      "Renown": "–"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Astartes Signum",
+      "Wt": "5",
+      "Req": "35",
+      "Renown": "Distinguished"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Astartes Signum Link",
+      "Wt": "+0.5",
+      "Req": "20",
+      "Renown": "–"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Astartes Targeter",
+      "Wt": "4",
+      "Req": "25",
+      "Renown": "Distinguished"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Auspex",
+      "Wt": "0.5",
+      "Req": "12",
+      "Renown": "–"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Cartograph",
+      "Wt": "0.5",
+      "Req": "5",
+      "Renown": "–"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Codex Astartes",
+      "Wt": "0.5",
+      "Req": "–",
+      "Renown": "–"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Combi Tool",
+      "Wt": "1",
+      "Req": "15",
+      "Renown": "–"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Data Slate",
+      "Wt": "0.5",
+      "Req": "5",
+      "Renown": "–"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Demolition Charges",
+      "Wt": "1",
+      "Req": "10",
+      "Renown": "–"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Elucidator",
+      "Wt": "1",
+      "Req": "25",
+      "Renown": "–"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Lamp/Glow-globe",
+      "Wt": "0.5",
+      "Req": "1",
+      "Renown": "–"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Locus Seeker",
+      "Wt": "–",
+      "Req": "30",
+      "Renown": "–"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Magnoculars",
+      "Wt": "0.5",
+      "Req": "3",
+      "Renown": "–"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Melta bomb",
+      "Wt": "12",
+      "Req": "25",
+      "Renown": "–"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Multikey",
+      "Wt": "–",
+      "Req": "15",
+      "Renown": "–"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Pict recorder",
+      "Wt": "1",
+      "Req": "5",
+      "Renown": "–"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Psy-Focus",
+      "Wt": "–",
+      "Req": "15",
+      "Renown": "–"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Reductor",
+      "Wt": "4",
+      "Req": "8",
+      "Renown": "–"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Restraints",
+      "Wt": "4",
+      "Req": "10",
+      "Renown": "–"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Screamer",
+      "Wt": "1.5",
+      "Req": "5",
+      "Renown": "–"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Stummer",
+      "Wt": "2",
+      "Req": "5",
+      "Renown": "–"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Teleport Homer",
+      "Wt": "0",
+      "Req": "10",
+      "Renown": "–"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Vox-Caster",
+      "Wt": "0.5",
+      "Req": "10",
+      "Renown": "–"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": [
+    "† This is the cost for one mine array. Each cluster of mines must be Requisitioned individually."
+   ]
+  },
+  {
+   "page": 179,
+   "kind": "gear",
+   "title": "Table 5–20: Cybernetics",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Req",
+    "Renown"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Astartes Servo-Arm",
+      "Req": "30",
+      "Renown": "–"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Astartes Servo-Harness",
+      "Req": "50",
+      "Renown": "Famed"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Auger Array",
+      "Req": "15",
+      "Renown": "–"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Bionic Arm",
+      "Req": "15",
+      "Renown": "–"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Bionic Heart",
+      "Req": "15",
+      "Renown": "–"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Bionic Locomotion (Legs etc)",
+      "Req": "15",
+      "Renown": "–"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Bionic Respiratory System",
+      "Req": "10",
+      "Renown": "–"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Cybernetic Senses",
+      "Req": "15",
+      "Renown": "–"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "MIU",
+      "Req": "15",
+      "Renown": "–"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": []
+  },
+  {
+   "page": 179,
+   "kind": "gear",
+   "title": "Table 5–22: Servitors and Familiars",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Req",
+    "Renown"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Servitor (Battle)",
+      "Req": "20",
+      "Renown": "Distinguished"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Servitor (Monotask)",
+      "Req": "15",
+      "Renown": "Distinguished"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Servo-skull",
+      "Req": "15",
+      "Renown": "Distinguished"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": []
+  }
+ ]
 }

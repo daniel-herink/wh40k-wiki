@@ -4,11 +4,12 @@ slug: autopistol
 type: weapon
 created: 2026-12-18
 updated: 2026-12-21
-lines: [dh1, rt, bc, ow, dh2]
-tags: [weapon, line-dh1, line-rt, line-bc, line-ow, line-dh2]
+lines: [dh1, rt, dw, bc, ow, dh2]
+tags: [weapon, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
   - "dh1/dh1-core-rulebook p131"
   - "rt/rt-corerulebook p119"
+  - "dw/dw-corerulebook p146"
   - "bc/bc-core-rulebook p155"
   - "ow/ow-core-rulebook p175"
   - "dh2/dh2-core-rulebook p154"
@@ -19,13 +20,14 @@ class: ["Pistol"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 131 | Pistol | 30m | S/–/6 | 1d10+2 I | 0 | 18 | Full | — | 2.5 kg | 75 | Common |
-| RT Core Rulebook | 119 | Pistol | 30m | S/–/6 | 1d10+2 I | 0 | 18 | Full | – | 2.5 kg | — | Common |
-| BC Core Rulebook | 155 | Pistol | 30m | S/–/6 | 1d10+2 I | 0 | 18 | Full | — | 1.5 kg | — | Average |
-| OW Core Rulebook | 175 | Pistol | 30m | S/–/6 | 1d10+2 I | 0 | 18 | Full | — | 1.5 kg | — | Average |
-| DH2 Core Rulebook | 154 | Pistol | 30m | S/–/6 | 1d10+2 I | 0 | 18 | Full | — | 1.5 kg | — | Average |
+| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 131 | Pistol | 30m | S/–/6 | 1d10+2 I | 0 | 18 | Full | — | 2.5 kg | 75 | Common | — | — |
+| RT Core Rulebook | 119 | Pistol | 30m | S/–/6 | 1d10+2 I | 0 | 18 | Full | – | 2.5 kg | — | Common | — | — |
+| DW Core Rulebook | 146 | Pistol | 30m | S/–/6 | 1d10+2 I | 0 | 18 | Full | – | 2.5 kg | — | — | N/A | – |
+| BC Core Rulebook | 155 | Pistol | 30m | S/–/6 | 1d10+2 I | 0 | 18 | Full | — | 1.5 kg | — | Average | — | — |
+| OW Core Rulebook | 175 | Pistol | 30m | S/–/6 | 1d10+2 I | 0 | 18 | Full | — | 1.5 kg | — | Average | — | — |
+| DH2 Core Rulebook | 154 | Pistol | 30m | S/–/6 | 1d10+2 I | 0 | 18 | Full | — | 1.5 kg | — | Average | — | — |
 
 ## Description
 
@@ -38,6 +40,12 @@ _Source: DH1 Core Rulebook, p. 133_
 Small but effective, autopistols are a favourite amongst many military veterans as a supplement for their standard lasgun. They have a faster rate of fire than most pistols, and can put down most targets in a single burst of shells.
 
 _Source: RT Core Rulebook, p. 121_
+
+### Deathwatch
+
+Small but effective, autopistols are a favourite among many military veterans as a supplement for their standard lasgun. They have a faster rate of fire than most pistols, and can put down un-armoured targets in a single burst of shells.
+
+_Source: DW Core Rulebook, p. 150_
 
 ### Black Crusade
 

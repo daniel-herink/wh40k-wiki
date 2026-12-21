@@ -15,6 +15,7 @@ sources:
   - "dh1/dh1-the-radical-s-handbook"
   - "dh2/dh2-core-rulebook"
   - "dh2/dh2-enemies-beyond"
+  - "dw/dw-corerulebook"
   - "dw/dw-ritesofbattle"
   - "ow/ow-core-rulebook"
   - "ow/ow-hammer-of-the-emperor"
@@ -36,9 +37,14 @@ sources:
 | [Amulet](#amulet) | DH1 |
 | [Aquila Magnificus](#aquila-magnificus) | RT |
 | [Arms Coffer](#arms-coffer) | RT |
+| [Astartes Cluster Mines](#astartes-cluster-mines) | DW |
 | [Astartes Combat Webbing](#astartes-combat-webbing) | DW |
 | [Astartes Grapnel](#astartes-grapnel) | DW |
 | [Astartes Grav Chute](#astartes-grav-chute) | DW |
+| [Astartes Signum](#astartes-signum) | DW |
+| [Astartes Signum Link](#astartes-signum-link) | DW |
+| [Astartes Targeter](#astartes-targeter) | DW |
+| [Auspex](#auspex) | DW |
 | [Auspex/Scanner](#auspex-scanner) | DH1, DH2, RT, BC, OW |
 | [Auto Quill](#auto-quill) | DH1, DH2, RT, OW |
 | [Auto-sense Goggles](#auto-sense-goggles) | DW |
@@ -51,20 +57,22 @@ sources:
 | [Calixis Survival Kit](#calixis-survival-kit) | DH1 |
 | [Cameleoline Tarpaulin](#cameleoline-tarpaulin) | DW |
 | [Camp Warders](#camp-warders) | DH1 |
-| [Cartograph](#cartograph) | BC |
+| [Cartograph](#cartograph) | DW, BC |
 | [Chaplet Ecclesiasticus](#chaplet-ecclesiasticus) | DH1 |
-| [Chrono](#chrono) | DH1, RT, BC |
+| [Chrono](#chrono) | DH1, RT, DW, BC |
 | [Cilice](#cilice) | DH1 |
 | [Clavis](#clavis) | DW |
-| [Combi-Tool](#combi-tool) | DH1, DH2, RT, BC, OW |
+| [Codex Astartes](#codex-astartes) | DW |
+| [Combi-Tool](#combi-tool) | DH1, DH2, RT, DW, BC, OW |
 | [Comm Leech](#comm-leech) | DH2, BC |
 | [Concealed Holster](#concealed-holster) | RT |
 | [Consecrated Scrolls](#consecrated-scrolls) | DH1, DH2 |
 | [Cryptus Shotgun Shells](#cryptus-shotgun-shells) | DH1 |
 | [Data-conduit cable (5m)](#data-conduit-cable-5m) | DH1 |
 | [Data-loom (Hadd-pattern)](#data-loom-hadd-pattern) | RT |
-| [Data-slate](#data-slate) | DH1, DH2, RT, BC, OW |
+| [Data-slate](#data-slate) | DH1, DH2, RT, DW, BC, OW |
 | [Demolition Charge](#demolition-charge) | DH1, RT, BC, OW |
+| [Demolition Charges](#demolition-charges) | DW |
 | [Demolition Kit](#demolition-kit) | DH2, BC |
 | [Diagnosticator](#diagnosticator) | DW |
 | [Diagnostor](#diagnostor) | DH2, RT, OW |
@@ -73,6 +81,7 @@ sources:
 | [Dreamjuice](#dreamjuice) | DH1 |
 | [Drop Canister](#drop-canister) | OW |
 | [Eikon](#eikon) | DH1 |
+| [Elucidator](#elucidator) | DW |
 | [Emergency Hab](#emergency-hab) | RT |
 | [Excruciator Kit](#excruciator-kit) | DH1, DH2 |
 | [Extra Armour](#extra-armour) | DH1 |
@@ -102,17 +111,19 @@ sources:
 | [Implant](#implant) | DH1 |
 | [Infiltriol Enamel](#infiltriol-enamel) | DW |
 | [Inhaler/Injector](#inhaler-injector) | DH2 |
-| [Injector](#injector) | DH1, RT, BC, OW |
+| [Injector](#injector) | DH1, RT, DW, BC, OW |
+| [Lamp/Glow-globe](#lamp-glow-globe) | DW |
 | [Lascutter](#lascutter) | DH1, DH2, BC, OW |
 | [Laud Hailer](#laud-hailer) | DH2, RT, BC, OW |
 | [Liber Heresius](#liber-heresius) | DH1, RT |
 | [Lingua-Vox Servitor](#lingua-vox-servitor) | RT |
 | [Litanies of Faith](#litanies-of-faith) | DH1 |
 | [Litany Micro-Beads](#litany-micro-beads) | DH1 |
+| [Locus Seeker](#locus-seeker) | DW |
 | [Long-Range Auspex](#long-range-auspex) | RT |
 | [Lord-Captain's Baton](#lord-captains-baton) | RT |
 | [Luminator Signal Flare Capsules](#luminator-signal-flare-capsules) | DW |
-| [Magnoculars](#magnoculars) | DH1, DH2, RT, BC, OW |
+| [Magnoculars](#magnoculars) | DH1, DH2, RT, DW, BC, OW |
 | [Malygrisian Bioforging](#malygrisian-bioforging) | DH1 |
 | [Manacles](#manacles) | DH1, DH2, RT, OW |
 | [Mantrap](#mantrap) | OW |
@@ -121,10 +132,9 @@ sources:
 | [Micro-bead](#micro-bead) | DH1, DH2, RT, BC, OW |
 | [Monotask Servo-Skull](#monotask-servo-skull) | DH2 |
 | [Multicompass](#multicompass) | DH2, RT, OW |
-| [Multikey](#multikey) | DH1, DH2, RT, BC, OW |
+| [Multikey](#multikey) | DH1, DH2, RT, DW, BC, OW |
 | [Munitorum Manual](#munitorum-manual) | OW |
 | [Murder-Cogitator](#murder-cogitator) | DH1 |
-| [Narthecium](#narthecium) | OW |
 | [Nephitic Acid Perimeter System](#nephitic-acid-perimeter-system) | RT |
 | [Nephium (1 month supply)](#nephium-1-month-supply) | DH1 |
 | [Neural Scourge](#neural-scourge) | DH1 |
@@ -132,14 +142,14 @@ sources:
 | [Null Rod](#null-rod) | DH2, BC |
 | [Ork Pulsa-Mine](#ork-pulsa-mine) | DH1 |
 | [Physik Kit](#physik-kit) | RT |
-| [Pict Recorder](#pict-recorder) | DH1, DH2, RT, BC, OW |
+| [Pict Recorder](#pict-recorder) | DH1, DH2, RT, DW, BC, OW |
 | [Pilgrim's Travel Staff](#pilgrims-travel-staff) | DH1 |
 | [Plaguewort Venom](#plaguewort-venom) | RT |
 | [Poi-Savant](#poi-savant) | DH1 |
 | [Power Board](#power-board) | RT |
 | [Prognosticaon](#prognosticaon) | DH1 |
 | [Promethium](#promethium) | DH1, RT, BC |
-| [Psy-Focus](#psy-focus) | DH1, DH2, RT, BC, OW |
+| [Psy-Focus](#psy-focus) | DH1, DH2, RT, DW, BC, OW |
 | [Psy-Tracker](#psy-tracker) | DH1 |
 | [Psyber-Raven](#psyber-raven) | DW |
 | [Psybolt Ammunition](#psybolt-ammunition) | DH1 |
@@ -150,10 +160,12 @@ sources:
 | [Q'Orl Mind Grub](#qorl-mind-grub) | DH1 |
 | [Questing Pilgrim Badge](#questing-pilgrim-badge) | DH1 |
 | [Redole Re-breather](#redole-re-breather) | DH1 |
+| [Reductor](#reductor) | DW |
 | [Regicide Set](#regicide-set) | DH2 |
 | [Reliquary](#reliquary) | DH1 |
 | [Rendering Apothecarium](#rendering-apothecarium) | BC |
 | [Renumeration Engine](#renumeration-engine) | RT |
+| [Restraints](#restraints) | DW |
 | [Ring of Suffrage](#ring-of-suffrage) | DH1 |
 | [Rosarius](#rosarius) | RT, DW |
 | [Rule of Sororitas](#rule-of-sororitas) | DH1 |
@@ -161,13 +173,12 @@ sources:
 | [Sanctified Weapon](#sanctified-weapon) | DH1 |
 | [Sarissa](#sarissa) | DH1 |
 | [Scrap Code Generator](#scrap-code-generator) | BC |
-| [Screamer](#screamer) | DH1, DH2, RT, BC, OW |
+| [Screamer](#screamer) | DH1, DH2, RT, DW, BC, OW |
 | [Screaming Tourniquet](#screaming-tourniquet) | RT |
 | [Seraphim Jump Pack](#seraphim-jump-pack) | DH1 |
 | [Servitor (Combat)](#servitor-combat) | RT |
 | [Servitor (Complex Multitask)](#servitor-complex-multitask) | RT |
 | [Servitor (Labor, Simple Monotask)](#servitor-labor-simple-monotask) | RT |
-| [Servo-Skull](#servo-skull) | RT |
 | [Shade-Servitor](#shade-servitor) | DH1 |
 | [Shipboard Emergency Kit](#shipboard-emergency-kit) | RT |
 | [Siege Auspex](#siege-auspex) | DW |
@@ -181,7 +192,8 @@ sources:
 | [Stalker Flares](#stalker-flares) | DW |
 | [Stasis Pod](#stasis-pod) | RT |
 | [Static Generator](#static-generator) | DH2, BC, OW |
-| [Stummer](#stummer) | DH1, DH2, RT, BC, OW |
+| [Stummer](#stummer) | DH1, DH2, RT, DW, BC, OW |
+| [Teleport Homer](#teleport-homer) | DW |
 | [Thermal Gloves](#thermal-gloves) | DH1 |
 | [Torture Tools](#torture-tools) | BC |
 | [Transgenic Grafting](#transgenic-grafting) | DH1 |
@@ -193,7 +205,7 @@ sources:
 | [Uplifting Primer](#uplifting-primer) | OW |
 | [Venom Ring](#venom-ring) | RT |
 | [Vivisection Gage](#vivisection-gage) | DW |
-| [Vox-Caster](#vox-caster) | DH1, DH2, RT, BC, OW |
+| [Vox-Caster](#vox-caster) | DH1, DH2, RT, DW, BC, OW |
 | [Witch Cage](#witch-cage) | DH1 |
 | [Writing Kit](#writing-kit) | DH1, DH2 |
 
@@ -315,6 +327,22 @@ A long protective case of many quick-release compartments and sockets for power 
 
 _Source: RT Core Rulebook, p. 144_
 
+## Astartes Cluster Mines
+
+| Source | Page | Wt | Req | Renown |
+|---|---|---|---|---|
+| DW Core Rulebook | 175 | 4 kg | 5† | – |
+
+### Description
+
+Cluster mines are designed not just for explosive power, but to avoid the enemy’s notice until he is blown into tiny bits. Cluster mines achieve this aim by packing triple-intensity fyceline or similarly potent explosives into dozens of micro-explosive nodules that are linked to a single trigger, typically a tripwire or pressure sensor. The networked explosives have a synergistic effect and produce a massive blast when detonated. A standard mine array covers two square metres; this can be increased by linking multiple mine arrays, but the area’s smallest dimension must not be less than one metre for the mines to have their full effect. Cluster mines are designed for even the relatively green Scout squads to plant without extensive training. When setting cluster mines, the character makes a Concealment Test, receiving a +20 bonus if he is also trained in Demolitions. Note the degrees of success, as any character about to pass through a mined area Opposes those successes with an Awareness Test. If the potential victim wins the contest, he may stop short to avoid the mines. If he fails, he and anyone else in the mined area take 4d10 X Damage with a Penetration of 4. A successful Demolitions Test while planting mines allows for more sophisticated trigger techniques such as time-delays. These booby traps are particularly effective when used to damage the vulnerable underside of most vehicles. Cluster mines double their Penetration to any vehicle in their area of effect.
+
+_Source: DW Core Rulebook, p. 174_
+
+### Table notes
+
+- † This is the cost for one mine array. Each cluster of mines must be Requisitioned individually. (DW Core Rulebook, p. 175)
+
 ## Astartes Combat Webbing
 
 | Source | Page | Req | Renown |
@@ -359,6 +387,52 @@ _Source: DW ritesofbattle, p. 145_
 On occasion, Space Marine Scout Squads must deploy stealthily, unable to utilise more common methods like teleportation or drop pods. Under those unusual circumstances, the Scouts utilise an Astartes grav chute. Grav chutes rely on suspensor fields to counter gravity and slow descent. Unlike a jump pack, which allows the user to leap into the air, a grav chute’s lower power output only allows for a safe, guided fall such as a combat drop from a transport. It allows for a safe fall from any height.
 
 _Source: DW ritesofbattle, p. 145_
+
+## Astartes Signum
+
+| Source | Page | Wt | Req | Renown |
+|---|---|---|---|---|
+| DW Core Rulebook | 175 | 5 kg | 35 | Distinguished |
+
+### Description
+
+A signum is a sensorium and transmitter array that can be mounted on a Battle-Brother’s armour. It broadcasts enhanced tactical readings to all members of a Squad, allowing them to benefit from the targeting data. While a character equipped with a signum is in Squad Mode, all characters in Squad Mode receive a +5 bonus to Ballistic Skill Tests. If the equipped character spends a Full Action and succeeds on a Tech-Use Test, this bonus increases to +10 until the end of the next Round. The effects of multiple signums are not cumulative, but see the signum link below.
+
+_Source: DW Core Rulebook, p. 174_
+
+## Astartes Signum Link
+
+| Source | Page | Wt | Req | Renown |
+|---|---|---|---|---|
+| DW Core Rulebook | 175 | +0.5 | 20 | – |
+
+### Description
+
+A signum is a useful tool alone, but by equipping the targeting systems of one or more squad members with a signum link, they can make optimal use of the signum’s readings to achieve unparalleled acts of teamwork by forming a web of their interconnected autosenses. This allows all participating members to make a concerted attack on the same foe, striking with a coordinated precision that makes their assault all but inescapable. To form a signum web, at least one member of a Squad must be equipped with a signum. One or more other characters in the squad then equip their armour with signum links. All characters in Squad Mode on the web (via the signum or a link) may benefit from the rules for ganging up on an opponent, regardless of whether they are engaged in melee or using ranged attacks, and with the benefits applying both to Weapon Skill and Ballistic Skill. Characters in Solo mode gain no benefits from being part of the signum’s web.
+
+_Source: DW Core Rulebook, p. 174_
+
+## Astartes Targeter
+
+| Source | Page | Wt | Req | Renown |
+|---|---|---|---|---|
+| DW Core Rulebook | 175 | 4 kg | 25 | Distinguished |
+
+### Description
+
+The Space Marine version of a Targeter encompasses several sights connected to a guidance cogitator array that improves overall accuracy. Rather than being hard-wired to a specific weapon, the array fixes at the shoulder or backpack unit and links into the power armour’s general targeting systems, providing its benefits to all ranged weapons the user wields regardless of their Class. A Targeter combines the effects of a Red-Dot Laser Sight and Telescopic Sight. In addition, its sophisticated target-lock system makes evading a shot from a weapon guided by it extremely difficult. Attempts to Dodge ranged attacks from a character equipped with a Targeter suffer a –10 penalty.
+
+_Source: DW Core Rulebook, p. 175_
+
+## Auspex
+
+| Source | Page | Wt | Req | Renown |
+|---|---|---|---|---|
+| DW Core Rulebook | 175 | 0.5 kg | 12 | – |
+
+### Description
+
+_No description in source._
 
 ## Auspex/Scanner
 
@@ -556,11 +630,18 @@ _Source: DH1 The Inquisitor's Handbook, p. 153_
 
 ## Cartograph
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| BC Core Rulebook | 187 | 1 kg | Rare |
+| Source | Page | Wt | Availability | Req | Renown |
+|---|---|---|---|---|---|
+| DW Core Rulebook | 175 | 0.5 kg | — | 5 | – |
+| BC Core Rulebook | 187 | 1 kg | Rare | — | — |
 
 ### Description
+
+This specialised data-slate accepts geographical and navigational information on a planet, either from existing data-banks or gathered by a ship’s Augur Arrays in orbit. Its geo-locator tracks the user’s planetary coordinates, enabling it to provide distance and bearing to any known location. This provides a +10 to all Navigation (Surface) Tests. It is also capable of storing detailed maps and schematics, which can be useful for objective approach planning. Many cartographs are also equipped with a small holo-projector that displays three-dimensional maps of its contents.
+
+_Source: DW Core Rulebook, p. 175_
+
+#### Black Crusade
 
 Heretics often operate far from their normal locals, and cartographs are essential in allowing them to know exactly where they are so that their operations can unfold smoothly. Poor Craftsmanship models are no more than maps loaded onto a graphical data-slate, while advanced models can store entire worlds in multi-level modes and even link with orbital satellites to provide exact current location and heading. A standard Cartograph grants +5 to Navigation (Surface) Tests, while Good Craftsmanship versions grant +10.
 
@@ -580,11 +661,12 @@ _Source: DH1 Blood of Martyrs, p. 120_
 
 ## Chrono
 
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 147 | — | 40 | Abundant |
-| RT Core Rulebook | 141 | — | — | Abundant |
-| BC Core Rulebook | 187 | — | — | Average |
+| Source | Page | Wt | Cost | Availability | Req | Renown |
+|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 147 | — | 40 | Abundant | — | — |
+| RT Core Rulebook | 141 | — | — | Abundant | — | — |
+| DW Core Rulebook | 172 | – | — | — | 1 | – |
+| BC Core Rulebook | 187 | — | — | Average | — | — |
 
 ### Description
 
@@ -593,6 +675,12 @@ Chronos are hand-held or wrist-worn timepieces, generally dependable and simple 
 _Source: DH1 Core Rulebook, p. 148_
 
 Same text in: RT Core Rulebook p. 140.
+
+#### Deathwatch
+
+Chronos are timepieces, which are dependable and simple to use. General models are usually hand-held or worn on the wrist, while Space Marines typically rely on the ones built into their armour.
+
+_Source: DW Core Rulebook, p. 173_
 
 #### Black Crusade
 
@@ -628,15 +716,28 @@ _Source: DW ritesofbattle, p. 146_
 
 - *Only issued to Deathwatch Keepers (DW ritesofbattle, p. 146)
 
+## Codex Astartes
+
+| Source | Page | Wt | Req | Renown |
+|---|---|---|---|---|
+| DW Core Rulebook | 175 | 0.5 kg | – | – |
+
+### Description
+
+The entirety of the Codex Astartes fills immense librariums, but many Space Marines carry the heart of this sacred text into battle. Of course, interpretations of what passages form the core of the codex vary even more than the forms it has been transcribed into over the millennia since the Second Founding. From hand-copied tomes bound in etched leather to crystal-circuited datacrypts, the collected wisdom of Roboute Guilliman, the Primarch of the Ultramarines—and arguably the most celebrated war tactician the Imperium has ever seen—endures in forms uncounted. It is also the guiding doctrine for how most Chapters operate today. Many Battle- Brothers, particularly the descendants of Guilliman, never pass a day without studying from this text.
+
+_Source: DW Core Rulebook, p. 175_
+
 ## Combi-Tool
 
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 151 | 1 kg | 200 | Rare |
-| RT Core Rulebook | 144 | 1 kg | — | Rare |
-| BC Core Rulebook | 187 | 1 kg | — | Rare |
-| OW Core Rulebook | 202 | 1 kg | — | Rare |
-| DH2 Core Rulebook | 179 | 1 kg | — | Rare |
+| Source | Page | Wt | Cost | Availability | Req | Renown |
+|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 151 | 1 kg | 200 | Rare | — | — |
+| RT Core Rulebook | 144 | 1 kg | — | Rare | — | — |
+| DW Core Rulebook | 175 | 1 kg | — | — | 15 | – |
+| BC Core Rulebook | 187 | 1 kg | — | Rare | — | — |
+| OW Core Rulebook | 202 | 1 kg | — | Rare | — | — |
+| DH2 Core Rulebook | 179 | 1 kg | — | Rare | — | — |
 
 ### Description
 
@@ -645,6 +746,12 @@ Commonly found in the hands of member of the Adeptus Mechanicus, combi-tools are
 _Source: DH1 Core Rulebook, p. 151_
 
 Same text in: RT Core Rulebook p. 145; OW Core Rulebook p. 201.
+
+#### Deathwatch
+
+Commonly found in the hands of Techmarines, combi-tools are versatile, if somewhat bizarre, mechanical devices. They are spindled with small implements that interface, cut, solder, and anoint, granting a +10 bonus to Tech-Use Tests.
+
+_Source: DW Core Rulebook, p. 175_
 
 #### Black Crusade
 
@@ -744,13 +851,14 @@ _Source: RT Core Rulebook, p. 145 (described under “Hadd-pattern Data-loom”)
 
 ## Data-slate
 
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 151 | 0.5 kg | 25 | Common |
-| RT Core Rulebook | 144 | 0.5 kg | — | Common |
-| BC Core Rulebook | 187 | 0.5 kg | — | Common |
-| OW Core Rulebook | 202 | 0.5 kg | — | Common |
-| DH2 Core Rulebook (as “Dataslate”) | 179 | 0.5 kg | — | Common |
+| Source | Page | Wt | Cost | Availability | Req | Renown |
+|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 151 | 0.5 kg | 25 | Common | — | — |
+| RT Core Rulebook | 144 | 0.5 kg | — | Common | — | — |
+| DW Core Rulebook | 175 | 0.5 kg | — | — | 5 | – |
+| BC Core Rulebook | 187 | 0.5 kg | — | Common | — | — |
+| OW Core Rulebook | 202 | 0.5 kg | — | Common | — | — |
+| DH2 Core Rulebook (as “Dataslate”) | 179 | 0.5 kg | — | Common | — | — |
 
 ### Description
 
@@ -759,6 +867,12 @@ Data-slates are commonplace in the Imperium, as the primary means of storing and
 _Source: DH1 Core Rulebook, p. 151_
 
 Same text in: RT Core Rulebook p. 145; OW Core Rulebook p. 201.
+
+#### Deathwatch
+
+Data-slates are commonplace in the Imperium—the primary means of storing and reading printed text, schematics, and other media such as video (pict) or audio (vox) recordings. Models range from cheap, single purpose devices built to play only a certain recording, to sophisticated models that can rerecord new information and transmit and receive data from other devices.
+
+_Source: DW Core Rulebook, p. 175_
 
 #### Black Crusade
 
@@ -804,6 +918,16 @@ _Source: BC Core Rulebook, p. 185_
 A demolition charge is a simple explosive device, commonly used for blowing open doors, breaching bulkheads, and destroying infrastructure. The listed weight for a demolition charge represents 1kg of explosives, though it is possible to rig charges together, thus increasing their destructive potential. When a demolition charge explodes, anything caught within its blast suffers 3d10 Explosive Damage plus 2 Damage for every kilogram used. The blast radius is 5 meters for each kilogram used. For setting and defusing explosives, see the Tech-Use Skill on (see page 133).
 
 _Source: OW Core Rulebook, p. 202_
+
+## Demolition Charges
+
+| Source | Page | Wt | Req | Renown |
+|---|---|---|---|---|
+| DW Core Rulebook | 175 | 1 kg | 10 | – |
+
+### Description
+
+_No description in source._
 
 ## Demolition Kit
 
@@ -933,6 +1057,18 @@ _Source: OW Hammer of The Emperor, p. 126_
 An eikon is a portrait, usually of the Emperor, but also of Saints and other notables of the Imperium. They come in a variety of sizes and styles, ranging from small cameos with locking covers to large triptychs meant to be openly displayed on tabletops and altars. Sold in great numbers throughout the Sector, eikons are most common among native militia, who often attach them to their weapons and vehicles.
 
 _Source: DH1 Blood of Martyrs, p. 120_
+
+## Elucidator
+
+| Source | Page | Wt | Req | Renown |
+|---|---|---|---|---|
+| DW Core Rulebook | 175 | 1 kg | 25 | – |
+
+### Description
+
+The Jericho Reach is rife with planets out of contact with the Imperium for thousands of years, pockets of humanity lost during the Age of Shadow or even before. During that time, their language may have diverged radically from Low Gothic. An elucidator is a hand-held device that can analyse speech or text, and translate it into a standard language and dialect (and vice versa). It is most useful in dealing with cultures whose languages have a basis in Low Gothic, requiring no Test to perform this function. However, a character with the Logic Skill may make a Difficult (–20) Test to use an elucidator to decipher basic meanings from truly alien languages. (The GM may adjust this modifier depending on the language’s similarity to ones the character does know.) An elucidator’s output can display on its screen, project from its vox, or transmit through a vox channel.
+
+_Source: DW Core Rulebook, p. 176_
 
 ## Emergency Hab
 
@@ -1322,12 +1458,13 @@ _Source: DH2 Core Rulebook, p. 177_
 
 ## Injector
 
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 149 | — | 5 | Abundant |
-| RT Core Rulebook | 143 | — | — | Plentiful |
-| BC Core Rulebook | 187 | 0.5 kg | — | Average |
-| OW Core Rulebook | 202 | 0.5 kg | — | Common |
+| Source | Page | Wt | Cost | Availability | Req | Renown |
+|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 149 | — | 5 | Abundant | — | — |
+| RT Core Rulebook | 143 | — | — | Plentiful | — | — |
+| DW Core Rulebook | 173 | – | — | — | 3 | – |
+| BC Core Rulebook | 187 | 0.5 kg | — | Average | — | — |
+| OW Core Rulebook | 202 | 0.5 kg | — | Common | — | — |
 
 ### Description
 
@@ -1336,6 +1473,12 @@ Injectors can take many forms from cheap low-tech disposable syringes up to soph
 _Source: DH1 Core Rulebook, p. 149_
 
 Same text in: RT Core Rulebook p. 142.
+
+#### Deathwatch
+
+Injectors carried by the Adeptus Astartes are usually hyposprays that require helmets to be removed so that skin contact can be made. An injector can hold a single dose of any drug (or toxin), which a character may administer as a Full Action. An injector may be used on an unwilling target through standard melee combat rules as though it were a weapon, but the injector itself deals no Damage and cannot penetrate armour.
+
+_Source: DW Core Rulebook, p. 174_
 
 #### Black Crusade
 
@@ -1348,6 +1491,18 @@ _Source: BC Core Rulebook, p. 186_
 Most specialised drugs require injectors. These can take many forms, from low-tech, disposable syringes up to sophisticated hypo-sprays. An injector can hold one dose of any drug, which a character may administer as a Half Action.
 
 _Source: OW Core Rulebook, p. 202_
+
+## Lamp/Glow-globe
+
+| Source | Page | Wt | Req | Renown |
+|---|---|---|---|---|
+| DW Core Rulebook | 175 | 0.5 kg | 1 | – |
+
+### Description
+
+These common devices can illuminate an area a dozen or more metres in diameter. A typical lamp lasts 1d5 hours before it needs to be recharged.
+
+_Source: DW Core Rulebook, p. 176_
 
 ## Lascutter
 
@@ -1470,6 +1625,18 @@ The corrupting songs of cults and the whispers of daemons are a constant threat 
 
 _Source: DH1 Daemon Hunter, p. 76 (described under “Litany Micro-beads & Vox Caster”)_
 
+## Locus Seeker
+
+| Source | Page | Wt | Req | Renown |
+|---|---|---|---|---|
+| DW Core Rulebook | 175 | – | 30 | – |
+
+### Description
+
+A locus seeker is actually a pair of devices. The smaller component, the locus caller, is a dull metal sphere only millimetres in diameter. The larger component is a small, translucent globe with a needle of identical metal suspended mysteriously inside. The needle, called the locus seeker, is usually carved in the shape of a grasping talon and reaches unerringly towards the caller, with no observed limits on its distance. Occasionally these globes have been unearthed with missing callers, and unlucky men have been sent to search for decades or even lifetimes to locate the other piece, so valuable is a completed locus seeker. Although difficult to come by, these devices can be invaluable for tracking suspicious ships, cargo, or individuals over not just planets, but sectors. Plotting a course towards the caller using the globe requires the appropriate Navigation Test with a Difficulty based on how much distance lies between the two. Hiding a locus caller on a person or object requires a Concealment Test, with the degrees of success noted for later Opposed Search Tests by any potential detectors. One may also embed a caller in an object through a Routine (+10) Test on the appropriate Skill (Tech-Use for a data-slate, Trade (Armourer) for a weapon, and so on).
+
+_Source: DW Core Rulebook, p. 176_
+
 ## Long-Range Auspex
 
 | Source | Page | Wt | Availability |
@@ -1506,13 +1673,14 @@ _Source: DW ritesofbattle, p. 147_
 
 ## Magnoculars
 
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 151 | 0.5 kg | 55 | Average |
-| RT Core Rulebook | 144 | 0.5 kg | — | Average |
-| BC Core Rulebook | 187 | 0.5 kg | — | Average |
-| OW Core Rulebook | 202 | 0.5 kg | — | Average |
-| DH2 Core Rulebook | 179 | 0.5 kg | — | Average |
+| Source | Page | Wt | Cost | Availability | Req | Renown |
+|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 151 | 0.5 kg | 55 | Average | — | — |
+| RT Core Rulebook | 144 | 0.5 kg | — | Average | — | — |
+| DW Core Rulebook | 175 | 0.5 kg | — | — | 3 | – |
+| BC Core Rulebook | 187 | 0.5 kg | — | Average | — | — |
+| OW Core Rulebook | 202 | 0.5 kg | — | Average | — | — |
+| DH2 Core Rulebook | 179 | 0.5 kg | — | Average | — | — |
 
 ### Description
 
@@ -1525,6 +1693,12 @@ _Source: DH1 Core Rulebook, p. 151_
 These are powerful vision aids that magnify distant objects. More advanced, high-quality magnoculars can also do such things as give range read-outs, detect heat sources, calculate target location positioning, and take pict-captures of a view for later analysis.
 
 _Source: RT Core Rulebook, p. 146_
+
+#### Deathwatch
+
+These are powerful vision aids that magnify distant objects. More advanced, high-quality magnoculars can also give range read-outs, detect heat sources, calculate target location positioning, and take pict-captures of a view for later analysis.
+
+_Source: DW Core Rulebook, p. 176_
 
 #### Black Crusade
 
@@ -1725,13 +1899,14 @@ _Source: DH2 Core Rulebook, p. 178_
 
 ## Multikey
 
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 151 | — | 150 | Scarce |
-| RT Core Rulebook | 144 | — | — | Scarce |
-| BC Core Rulebook | 187 | — | — | Scarce |
-| OW Core Rulebook | 202 | – | — | Scarce |
-| DH2 Core Rulebook | 179 | — | — | Scarce |
+| Source | Page | Wt | Cost | Availability | Req | Renown |
+|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 151 | — | 150 | Scarce | — | — |
+| RT Core Rulebook | 144 | — | — | Scarce | — | — |
+| DW Core Rulebook | 175 | – | — | — | 15 | – |
+| BC Core Rulebook | 187 | — | — | Scarce | — | — |
+| OW Core Rulebook | 202 | – | — | Scarce | — | — |
+| DH2 Core Rulebook | 179 | — | — | Scarce | — | — |
 
 ### Description
 
@@ -1740,6 +1915,12 @@ As it can open most standard Imperial locks, the multikey is not a standard item
 _Source: DH1 Core Rulebook, p. 152_
 
 Same text in: RT Core Rulebook p. 146; OW Core Rulebook p. 203.
+
+#### Deathwatch
+
+As it can open most standard Imperial locks, a multikey is reason for suspicion in the hands of a common citizen. For organisations like the Deathwatch they are indispensable, as it is considerably faster and quieter to infiltrate the enemy’s fortifications than to blast through them. A character with a multikey gains a +30 bonus to any Security Test when trying to open locks.
+
+_Source: DW Core Rulebook, p. 176_
 
 #### Black Crusade
 
@@ -1776,18 +1957,6 @@ _Source: OW Core Rulebook, p. 203_
 A dark lore of data-violation and ravishment of cogitator machine spirits has long existed in the Calixis Sector. It is suppressed by the Mechanicus at every turn, but cogitation heresy remains widespread; there are always more hereteks to carry on their damnable toil in the shadows. Many influential figures in the Imperium so greatly desire unfettered access to secret data that they turn to forbidden cogitation lore, and the careful heretek prospers by preying upon these illicit desires. Tech-devices capable of despoiling data-vaults have spread across the Calixis Sector through the black paths of smugglers, alongside vox-heresy, unsanctioned psykers, and a thousand prohibited substances. Crime barons of the Golgenna hives call these devices “murder-cogitators.” They allow the uninitiated to pillage a cogitation array of encrypted secrets, slay the machine spirit within, and leave a steaming ruin behind. This is anathema to the Mechanicus, and Cult of Sollex hunter-cohorts show no mercy to anyone suspected of involvement with these vile devices. The dominant pattern of murder-cogitator is produced by adorants of the arch-heretek Nomen Ryne, cultists who spread forbidden cogitation lore in the Malfian hive worlds. Many of their tainted works employ the Thirteenth Pattern of Cogitation, a heretek design abhorred by the Omnissiah no matter what purpose it is put to. A Ryneite murder-cogitator appears to be a heavy, bronze-cased data-slate ornately embossed with raised scrollwork and cherubim. Paeans declaring Nomen Ryne a saint and verses of Ryne’s Precepts Mechanicus are engraved upon the device.
 
 _Source: DH1 The Radical's Handbook, p. 194_
-
-## Narthecium
-
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| OW Hammer of The Emperor | 126 | 3 kg | Rare |
-
-### Description
-
-A sophisticated wrist-mounted medi-pack, a narthecium includes three auto-injectors and a powerful, diamantinetipped saw for cutting through armour to provide emergency treatment to a wounded Guardsman. Consequently, narthecium are typically reserved for very well-supplied regiments, or medics attendant to an officer and his command squad. As well as providing all the benefits of a Good-Craftsmanship medi-pack, the user of a narthecium may administer a dose of a drug from one of the auto-injectors as a Free Action, when done in conjunction with a Medicae Test. Each auto-injector can be used to store a different type of drug. Though not authorised for such use, a narthecium may be used in melee with the profile of a chain knife (see page 116 with the Unwieldy Quality.
-
-_Source: OW Hammer of The Emperor, p. 126_
 
 ## Nephitic Acid Perimeter System
 
@@ -1882,13 +2051,14 @@ _Source: RT intothestorm, p. 138_
 
 ## Pict Recorder
 
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 151 | 1 kg | 100 | Average |
-| RT Core Rulebook | 144 | 1 kg | — | Common |
-| BC Core Rulebook | 187 | 1 kg | — | Average |
-| OW Core Rulebook | 202 | 1 kg | — | Average |
-| DH2 Core Rulebook | 179 | 1 kg | — | Average |
+| Source | Page | Wt | Cost | Availability | Req | Renown |
+|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 151 | 1 kg | 100 | Average | — | — |
+| RT Core Rulebook | 144 | 1 kg | — | Common | — | — |
+| DW Core Rulebook | 175 | 1 kg | — | — | 5 | – |
+| BC Core Rulebook | 187 | 1 kg | — | Average | — | — |
+| OW Core Rulebook | 202 | 1 kg | — | Average | — | — |
+| DH2 Core Rulebook | 179 | 1 kg | — | Average | — | — |
 
 ### Description
 
@@ -1901,6 +2071,12 @@ _Source: DH1 Core Rulebook, p. 152_
 Pict recorders (or simply picters) are relatively simple livemedia recording devices, and some have holographic capabilities. Most also allow for playback as well as recording, and some are even built into dedicated pict-servitors so they can capture important archaeological quests, weapons tests, alien interrogations, and other dangerous events.
 
 _Source: RT Core Rulebook, p. 147_
+
+#### Deathwatch
+
+Pict recorders (or simply picters) are relatively simple live-media recording devices, and some have holographic capabilities. Most also allow for playback as well as recording, and some are even built into dedicated pict-servitors so they can capture important battles, weapon tests, alien interrogations, and other dangerous events.
+
+_Source: DW Core Rulebook, p. 176_
 
 #### Black Crusade
 
@@ -2008,13 +2184,14 @@ _Source: BC Core Rulebook, p. 187_
 
 ## Psy-Focus
 
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 151 | — | 100 | Rare |
-| RT Core Rulebook | 144 | — | — | Rare |
-| BC Core Rulebook | 187 | — | — | Average |
-| OW Core Rulebook | 202 | – | — | Average |
-| DH2 Core Rulebook | 179 | — | — | Average |
+| Source | Page | Wt | Cost | Availability | Req | Renown |
+|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 151 | — | 100 | Rare | — | — |
+| RT Core Rulebook | 144 | — | — | Rare | — | — |
+| DW Core Rulebook | 175 | – | — | — | 15 | – |
+| BC Core Rulebook | 187 | — | — | Average | — | — |
+| OW Core Rulebook | 202 | – | — | Average | — | — |
+| DH2 Core Rulebook | 179 | — | — | Average | — | — |
 
 ### Description
 
@@ -2027,6 +2204,12 @@ _Source: DH1 Core Rulebook, p. 152_
 Pyskers often use devices to help them focus their powers. A psy-focus could be a sacred bone, carved wytch stave, blessed icon, or a chain of crystals. When a Psyker with a Psy-focus makes an Invocation Skill Test (see Chapter III: Skills, page 83) he gains a +10 bonus.
 
 _Source: RT Core Rulebook, p. 147_
+
+#### Deathwatch
+
+Psykers and Librarians often use these items to help them focus their powers. A psy-focus could be a book of meditations, a blessed icon, or a carved witch stave from the Battle-Brother’s homeworld. When a psyker with a Psy-focus makes an Invocation Skill Test (see Chapter III: Skills, page 99) he gains a +10 bonus.
+
+_Source: DW Core Rulebook, p. 176_
 
 #### Black Crusade
 
@@ -2187,6 +2370,18 @@ Widely considered amidst the greater triumphs of a muchcelebrated career, one of
 
 _Source: DH1 The Inquisitor's Handbook, p. 154_
 
+## Reductor
+
+| Source | Page | Wt | Req | Renown |
+|---|---|---|---|---|
+| DW Core Rulebook | 175 | 4 kg | 8 | – |
+
+### Description
+
+Retrieval and storage of a fallen Battle-Brother’s gene-seed is so critical that Apothecaries carry a special tool for this operation. While a reductor is not required for Progenoid removal, it significantly reduces the time. This surgical implement fastens under the wrist. It includes a monomolecular saw for penetrating power armour and Ossmodula-enhanced rib cages, and a diamantine-tipped extractor drill. A reductor reduces the time to remove the Progenoid glands to 1 Round per gland (2 for a full recovery). Although generally regarded as disrespectful to the machine’s sombre purpose, it can also be used as a melee weapon that does 1d10+2 R with a Penetration of 10. If used as a weapon, a reductor does not add the Battle-Brother’s SB to Damage; its design emphasises control and precision, but does not provide adequate leverage to take advantage of the wielder’s strength.
+
+_Source: DW Core Rulebook, p. 176_
+
 ## Regicide Set
 
 | Source | Page | Wt | Availability |
@@ -2232,6 +2427,18 @@ _Source: BC Core Rulebook, p. 187_
 ### Description
 
 _No description in source._
+
+## Restraints
+
+| Source | Page | Wt | Req | Renown |
+|---|---|---|---|---|
+| DW Core Rulebook | 175 | 4 kg | 10 | – |
+
+### Description
+
+Despite their designation, Kill-teams’ Mission objectives are far more varied than simple target elimination. Live capture may be the means to an end or the goal itself. Simple but effective, Deathwatch restraints size to most roughly human-shaped bodies and are strong enough to hold even a thrashing Ork.
+
+_Source: DW Core Rulebook, p. 177_
 
 ## Ring of Suffrage
 
@@ -2328,13 +2535,14 @@ _Source: BC Core Rulebook, p. 187_
 
 ## Screamer
 
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 Core Rulebook (as “Screamers”) | 151 | 2 kg | 140 | Scarce |
-| RT Core Rulebook | 144 | 1.5 kg | — | Average |
-| BC Core Rulebook | 187 | 2 kg | — | Scarce |
-| OW Core Rulebook | 202 | 2 kg | — | Scarce |
-| DH2 Core Rulebook | 179 | 2 kg | — | Scarce |
+| Source | Page | Wt | Cost | Availability | Req | Renown |
+|---|---|---|---|---|---|---|
+| DH1 Core Rulebook (as “Screamers”) | 151 | 2 kg | 140 | Scarce | — | — |
+| RT Core Rulebook | 144 | 1.5 kg | — | Average | — | — |
+| DW Core Rulebook | 175 | 1.5 kg | — | — | 5 | – |
+| BC Core Rulebook | 187 | 2 kg | — | Scarce | — | — |
+| OW Core Rulebook | 202 | 2 kg | — | Scarce | — | — |
+| DH2 Core Rulebook | 179 | 2 kg | — | Scarce | — | — |
 
 ### Description
 
@@ -2343,6 +2551,12 @@ Screamers are proximity alarms that detect motion or sound (depending on the mod
 _Source: DH1 Core Rulebook, p. 152_
 
 Same text in: RT Core Rulebook p. 147.
+
+#### Deathwatch
+
+Screamers are proximity alarms that detect motion or sound— depending on the model—and alert their users to incoming dangers by making a horrendous noise. To use a screamer, you must succeed on a Tech-Use Test. The GM rolls this test in secret so you are not sure of whether or not the device will work properly. Once set, a screamer has a Perception of 75 for the purposes of detecting sound or motion. If it detects an intruder, it sounds its alarm, which can be heard anywhere out to 1 kilometre and may also be set to broadcast over a pre-programmed vox channel. Doors, walls, and other barriers may reduce the alarm’s auditory range.
+
+_Source: DW Core Rulebook, p. 177_
 
 #### Black Crusade
 
@@ -2421,18 +2635,6 @@ _Source: RT Core Rulebook, p. 147 (described under “Servitor”)_
 A servitor is an automaton whose controlling components are organic and mostly human in origin. Some are grown in vats, while others are formed from the aged bodies of honoured tech-priests or despised criminals whose punishment is to serve the Imperium in this fashion. The process of creating a servitor purges higher brain functions and psychic pattern of the subject, rendering him a blank slate for reprogramming. The most common forms of servitor are mindless labour drones, dedicated to a small selection of simple tasks, and fitted with devices necessary to this toil. Some are not even mobile, being built into the machinery they control. Examples familiar to voidfarers include bridge servitors, pilot servitors, and the hulking monotask servitors that transport cargo pallets in Imperial docking transepts. More complex or specialised servitors are less common, and have correspondingly more rare Availabilities—where the Mechanicus Calixis agree to provide them at all (see Page 374 for details).
 
 _Source: RT Core Rulebook, p. 147 (described under “Servitor”)_
-
-## Servo-Skull
-
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| RT Core Rulebook | 144 | — | Scarce |
-
-### Description
-
-A human skull—often that of a favoured servant or lowly techadept—that has been fitted with a rudimentary machinespirit, support systems, and a suspensor device to allow it to float through the air. These limited constructs are devoted to a particular task and have the basic equipment to carry out their purpose. Their small size and manoeuvrability allows them to enter otherwise inaccessible spaces and act as eyes and ears for their masters. The servo-skull is synonymous with the Adeptus Mechanicus, whom these creations serve faithfully. Servo-skulls can also be found as cyber-familiars, weapon-bearing guardians, librarium functionaries, medical assistants, lumen-bearers, proclaimers, and scroll-carriers in the greater Imperium. Servo-skull equipment is usually one pair of simple manipulator pincers, a weapon, pict-capture device, surgical implements, stab-light, or loudhailer, but many other functions and servo-skull patterns exist (see page 375 for details).
-
-_Source: RT Core Rulebook, p. 148_
 
 ## Shade-Servitor
 
@@ -2606,13 +2808,14 @@ Same text in: OW Core Rulebook p. 204; DH2 Core Rulebook p. 179.
 
 ## Stummer
 
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 Core Rulebook (as “Stummers”) | 151 | 2 kg | 25 | Average |
-| RT Core Rulebook | 144 | 2 kg | — | Average |
-| BC Core Rulebook | 187 | 2 kg | — | Average |
-| OW Core Rulebook | 202 | 2 kg | — | Average |
-| DH2 Core Rulebook | 179 | 2 kg | — | Average |
+| Source | Page | Wt | Cost | Availability | Req | Renown |
+|---|---|---|---|---|---|---|
+| DH1 Core Rulebook (as “Stummers”) | 151 | 2 kg | 25 | Average | — | — |
+| RT Core Rulebook | 144 | 2 kg | — | Average | — | — |
+| DW Core Rulebook | 175 | 2 kg | — | — | 5 | – |
+| BC Core Rulebook | 187 | 2 kg | — | Average | — | — |
+| OW Core Rulebook | 202 | 2 kg | — | Average | — | — |
+| DH2 Core Rulebook | 179 | 2 kg | — | Average | — | — |
 
 ### Description
 
@@ -2621,6 +2824,12 @@ The reverse of a screamer, stummers generate sound waves to cancel out ambient s
 _Source: DH1 Core Rulebook, p. 152_
 
 Same text in: RT Core Rulebook p. 148; OW Core Rulebook p. 204.
+
+#### Deathwatch
+
+The reverse of a screamer, stummers generate sound waves to cancel out ambient sounds and noises made by moving personnel in a small area. A character carrying an active stummer gains a +30 to Silent Move Tests. The device may also be used as a countermeasure against vox-bugs and other surveillance attempts. A stummer typically has enough power for 20 minutes of continuous use before needing to be recharged, a process that takes about 1 hour.
+
+_Source: DW Core Rulebook, p. 177_
 
 #### Black Crusade
 
@@ -2633,6 +2842,18 @@ _Source: BC Core Rulebook, p. 188_
 The reverse of a screamer, a stummer blankets sound within 5m through sonic detection and dampening projectors. A character carrying an active stummer gains a +30 bonus to Stealth tests. A stummer typically has enough power for 20 minutes of continuous use before needing to be recharged, a process that takes about one hour.
 
 _Source: DH2 Core Rulebook, p. 179_
+
+## Teleport Homer
+
+| Source | Page | Wt | Req | Renown |
+|---|---|---|---|---|
+| DW Core Rulebook | 175 | 0 kg | 10 | – |
+
+### Description
+
+These powerful signal transmitters allow ships equipped with a Teleportarium or similar technology to zero in on a person, object, or area. Teleport homers may be used to target points for squad deployment or to locate a moving individual who needs to be retrieved.
+
+_Source: DW Core Rulebook, p. 177_
 
 ## Thermal Gloves
 
@@ -2784,13 +3005,14 @@ _Source: DW ritesofbattle, p. 147_
 
 ## Vox-Caster
 
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 151 | 4 kg | 300 | Scarce |
-| RT Core Rulebook | 144 | — | — | Scarce |
-| BC Core Rulebook | 187 | 4 kg | — | Scarce |
-| OW Core Rulebook | 202 | 4 kg | — | Scarce |
-| DH2 Core Rulebook | 179 | 4 kg | — | Scarce |
+| Source | Page | Wt | Cost | Availability | Req | Renown |
+|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 151 | 4 kg | 300 | Scarce | — | — |
+| RT Core Rulebook | 144 | — | — | Scarce | — | — |
+| DW Core Rulebook | 175 | 0.5 kg | — | — | 10 | – |
+| BC Core Rulebook | 187 | 4 kg | — | Scarce | — | — |
+| OW Core Rulebook | 202 | 4 kg | — | Scarce | — | — |
+| DH2 Core Rulebook | 179 | 4 kg | — | Scarce | — | — |
 
 ### Description
 
@@ -2799,6 +3021,12 @@ A vox is a simple communication device that can be used to send signals over gre
 _Source: DH1 Core Rulebook, p. 152_
 
 Same text in: RT Core Rulebook p. 148.
+
+#### Deathwatch
+
+Short-range voxes (like those in power armour) lack the range to coordinate across an entire planet or reach spacecraft in orbit. A vox-caster can be used to send signals over great distances, up to and including ships in orbit from a planet’s surface. Using a vox-caster to receive or transmit signals through interference or other unusual conditions requires a successful Tech-Use Test with a Difficulty commensurate to the adversity of the conditions.
+
+_Source: DW Core Rulebook, p. 177_
 
 #### Black Crusade
 

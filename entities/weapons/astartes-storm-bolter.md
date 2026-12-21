@@ -3,11 +3,11 @@ title: "Astartes Storm Bolter"
 slug: astartes-storm-bolter
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-21
 lines: [dw]
-tags: [weapon, line-dw, no-description]
+tags: [weapon, line-dw]
 sources:
-  - "dw/dw-living-errata-v1-1 p10"
+  - "dw/dw-corerulebook p146"
 class: ["Basic"]
 ---
 
@@ -17,8 +17,10 @@ class: ["Basic"]
 
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW Living Errata v1-1 | 10 | Basic | 100m | S/4/– | 1d10+9 X | 4 | 60 | 2 Full | Storm, Tearing | 26 kg | 20 | Respected |
+| DW Core Rulebook | 146 | Basic | 100m | S/2/4 | 2d10+5 X | 5 | 60 | 2 Full | Storm, Tearing | 26 kg | 20 | Respected |
 
 ## Description
 
-_No description in source._
+Storm bolters originated and still reside almost exclusively in the Adeptus Astartes. These weapons resemble two bolters with a single casing and a single trigger. They can lay down a barrage of fire rivalling heavy weapons, but with better portability. A storm bolter uses twin clips to feed its dual firing mechanisms.
+
+_Source: DW Core Rulebook, p. 148_

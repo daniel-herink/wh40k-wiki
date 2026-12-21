@@ -5,10 +5,9 @@ type: weapon
 created: 2026-12-18
 updated: 2026-12-21
 lines: [dw]
-tags: [weapon, line-dw, no-description]
+tags: [weapon, line-dw]
 sources:
-  - "dw/dw-game-master-s-kit p34"
-  - "dw/dw-living-errata-v1-1 p11"
+  - "dw/dw-corerulebook p155"
 class: ["Melee"]
 ---
 
@@ -18,9 +17,10 @@ class: ["Melee"]
 
 | Source | Page | Class | Dam | Pen | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|
-| DW Game Master's Kit | 34 | Melee | 1d10+8 E | 6 | Power Field, Unbalanced | — | — | — |
-| DW Living Errata v1-1 | 11 | Melee | 1d10+8 E | 7 | Power Field, Unbalanced | 10 kg | 20 | Respected |
+| DW Core Rulebook | 155 | Melee | 1d10+8 E | 6 | Power Field, Unbalanced | 10 kg | 20 | Respected |
 
 ## Description
 
-_No description in source._
+Power axes allow for greater impact when striking than a power sword, but are less nimble in the hand. Their inferior defensive capabilities are often mitigated by pairing them with combat shields or even more sophisticated means of protection. Still, they have a reputation as a brutal and unsubtle weapon; the choice to employ one is often more personal than strategic.
+
+_Source: DW Core Rulebook, p. 156_

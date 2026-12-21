@@ -3,8 +3,8 @@ title: "Drugs and Consumables"
 slug: gear/drugs-and-consumables
 type: gear-category
 created: 2026-12-18
-updated: 2026-12-18
-lines: [dh1, rt, bc, ow, dh2]
+updated: 2026-12-21
+lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [gear, drugs-and-consumables] 
 sources:
   - "bc/bc-tome-of-excess"
@@ -13,7 +13,9 @@ sources:
   - "dh1/dh1-the-inquisitor-s-handbook"
   - "dh1/dh1-the-radical-s-handbook"
   - "dh2/dh2-core-rulebook"
+  - "dw/dw-corerulebook"
   - "ow/ow-core-rulebook"
+  - "ow/ow-hammer-of-the-emperor"
   - "rt/rt-corerulebook"
   - "rt/rt-faithandcoin"
   - "rt/rt-hostileacquisitions"
@@ -41,8 +43,10 @@ sources:
 | [Corpse Obmulen](#corpse-obmulen) | RT |
 | [Counterseptic Drugs](#counterseptic-drugs) | DH1 |
 | [Cursewine](#cursewine) | BC |
-| [De-Tox](#de-tox) | DH1, DH2, RT, OW |
+| [De-Tox](#de-tox) | DH1, DH2, RT, DW, OW |
 | [Deadfall](#deadfall) | RT |
+| [Deadlock (Toxin)](#deadlock-toxin) | DW |
+| [Delay Agent (Toxin)](#delay-agent-toxin) | DW |
 | [Desoleum Fungus](#desoleum-fungus) | DH2 |
 | [Eazille](#eazille) | DH1 |
 | [Essence of Perfect Vitriol](#essence-of-perfect-vitriol) | RT |
@@ -52,6 +56,7 @@ sources:
 | [Final Kiss](#final-kiss) | BC |
 | [Frenzon](#frenzon) | DH1, DH2, RT, OW |
 | [Geist](#geist) | RT |
+| [Genophage (Toxin)](#genophage-toxin) | DW |
 | [Ghostfire Extract](#ghostfire-extract) | DH1 |
 | [Glimmer](#glimmer) | RT |
 | [Glimmerdust](#glimmerdust) | BC |
@@ -71,16 +76,21 @@ sources:
 | [Medicus Ministorum](#medicus-ministorum) | RT |
 | [Medikit (Advanced)](#medikit-advanced) | RT |
 | [Murder's Boon](#murders-boon) | RT |
+| [Narthecium](#narthecium) | DW, OW |
 | [Nightmare Philtre](#nightmare-philtre) | RT |
 | [Obscura](#obscura) | DH1, DH2, RT, OW |
+| [Pain Suppressant](#pain-suppressant) | DW |
 | [Phetamote](#phetamote) | DH1 |
 | [Raenka](#raenka) | RT |
 | [Rainbow](#rainbow) | DH1 |
 | [Ration Pack](#ration-pack) | DH1, DH2, RT |
 | [Recaf](#recaf) | DH1, DH2, RT, OW |
+| [Repair Cement](#repair-cement) | DW |
+| [Resuscitex](#resuscitex) | DW |
 | [Rhodopis Juice](#rhodopis-juice) | RT |
 | [Rotgut Booze](#rotgut-booze) | DH1 |
 | [Sacred Machine Oil](#sacred-machine-oil) | DH1 |
+| [Sacred Ungents](#sacred-ungents) | DW |
 | [Sacred Unguents](#sacred-unguents) | DH2, RT, OW |
 | [Sandstone](#sandstone) | DH1 |
 | [Sanguine Exodus](#sanguine-exodus) | RT |
@@ -335,12 +345,13 @@ _Source: BC Tome of Excess, p. 42_
 
 ## De-Tox
 
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 149 | — | 65 | Rare |
-| RT Core Rulebook | 143 | — | — | Rare |
-| OW Core Rulebook | 199 | – | — | Rare |
-| DH2 Core Rulebook | 174 | — | — | Rare |
+| Source | Page | Wt | Cost | Availability | Req | Renown |
+|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 149 | — | 65 | Rare | — | — |
+| RT Core Rulebook | 143 | — | — | Rare | — | — |
+| DW Core Rulebook | 173 | – | — | — | 10 | – |
+| OW Core Rulebook | 199 | – | — | Rare | — | — |
+| DH2 Core Rulebook | 174 | — | — | Rare | — | — |
 
 ### Description
 
@@ -349,6 +360,12 @@ This drug can negate the effects of most dangerous gases and toxins if administe
 _Source: DH1 Core Rulebook, p. 149_
 
 Same text in: RT Core Rulebook p. 142.
+
+#### Deathwatch
+
+A more powerful form of the anti-toxins found in Astartes power armour, this drug can negate the effects of most dangerous gases and toxins if administered quickly enough. A dose of de-tox immediately ends the ongoing effects, both positive and negative, of any drugs, toxins, or gases affecting the character (unless the effect states that de-tox is not effective against them) and renders him immune for another 1d10 Rounds. Given that natural Space Marine resilience protects him against many of the common chemicals that pose a threat to other beings, de-tox is manually administered to avoid unintended interruption of injector system effects.
+
+_Source: DW Core Rulebook, p. 173_
 
 #### Only War
 
@@ -377,6 +394,30 @@ _Source: DH2 Core Rulebook, p. 173_
 Extracted from the bark of the apate tree of Biryonox Prime, deadfall had a peculiar toxic effect. If ingested in the proper dosage, deadfall can place a person in a comatose state, slowing their heart rate, breathing, and other vital signs so as to be virtually indistinguishable from death. An Explorer who ingests deadfall must make a Hard (–20) Toughness Test; if he fails, he immediately falls into a temporary, death-like state for 3d10 hours. Tests made to find any signs of life in the imbiber (Awareness, Medicae, or Scrutiny) suffer a –30 penalty. If an Explorer wishes to awaken a character under the effects of deadfall, he can do so by making a Hard (–20) Medicae Test. If he succeeds, the target awakens immediately; if he fails, the target continues to slumber. This Test can be repeated once per hour on a given character.
 
 _Source: RT faithandcoin, p. 97_
+
+## Deadlock (Toxin)
+
+| Source | Page | Wt | Req | Renown |
+|---|---|---|---|---|
+| DW Core Rulebook | 173 | – | 10 | – |
+
+### Description
+
+This paralytic chemical causes the target’s muscles to seize, immobilising him for easy elimination or capture without rendering him unconscious. This toxin is most commonly found in the form of needler rounds. If the victim fails a Difficult (–10) Toughness Test, he suffers 1d10 temporary Strength Damage, plus a further 1d10 per degree of Failure. If he reaches “0” Strength, he is completely paralysed and unable to act. This paralysis and Strength Damage wears off in 2d5 minutes, minus the victim’s Toughness Bonus (minimum 1 minute).
+
+_Source: DW Core Rulebook, p. 173_
+
+## Delay Agent (Toxin)
+
+| Source | Page | Wt | Req | Renown |
+|---|---|---|---|---|
+| DW Core Rulebook | 173 | – | 6 | – |
+
+### Description
+
+Not a toxin in and of itself, a delay agent encapsulates the molecules of drugs and poisons with a slowly decaying non-reactive microshell that allows the payload to take effect substantially after delivery. Any drug or toxin may be cut with a delay agent, causing it to take effect 1d5 hours after it is administered.
+
+_Source: DW Core Rulebook, p. 173_
 
 ## Desoleum Fungus
 
@@ -505,6 +546,18 @@ _Source: DH2 Core Rulebook, p. 174_
 A psycho-reactive compound derived from ghostfire pollen harvested on Iocanthos and combined with a pre-existing psycho-active drug known as Spook, Geist is known for its ability to boost the powers of psykers. Geist is extraordinarily dangerous when used on non-psykers, who lack the necessary
 
 _Source: RT hostileacquisitions, p. 67_
+
+## Genophage (Toxin)
+
+| Source | Page | Wt | Req | Renown |
+|---|---|---|---|---|
+| DW Core Rulebook | 173 | – | N/A | – |
+
+### Description
+
+Lethally effective, every dose of genophage is tailored to attack the weaknesses in the molecular structure of a particular individual. As such, it may never be simply Requisitioned, and must always be custom made. Victims of genophage stand little chance of resisting the quick-acting enzymes that immediately shut down circulatory and respiratory functions. Genophage is so deadly that it only needs to make contact with its intended target to be effective. If used in weapon form, this means the attack must deal at least 1 point of Damage after AP, but does not need to overcome TB. If contact is made, the target must pass a Hard (–20) Toughness Test. Failure indicates he takes 1d10+5 impact Damage with no reduction for armour or Toughness. This continues every Round until the victim either passes the Test or dies. If genophage is used upon a creature other than the individual it was made for, it simply has the standard Toxic effect.
+
+_Source: DW Core Rulebook, p. 173_
 
 ## Ghostfire Extract
 
@@ -759,6 +812,25 @@ Distilled from the cranial fluid of slaves who have been poisoned with a combina
 
 _Source: RT The Soul Reaver, p. 117_
 
+## Narthecium
+
+| Source | Page | Wt | Availability | Req | Renown |
+|---|---|---|---|---|---|
+| DW Core Rulebook | 173 | 5 kg | — | 10 | – |
+| OW Hammer of The Emperor | 126 | 3 kg | Rare | — | — |
+
+### Description
+
+The tool of an Apothecary’s trade, a narthecium contains implements specially designed for Space Marine physiology and for performing first aid without having to remove the patient’s power armour. It also comprises various counterseptics, skin patches, transfusions and other compounds engineered for the Space Marines’ physiology, and several stasis tubes for storing recovered gene-seed. A narthecium grants a +20 Bonus to Medicae Tests made on a Space Marine patient. It also raises the Threshold at which the patient is considered Lightly Damaged to 3 times his Toughness Bonus, and doubles the amount of damage healed by first aid. A narthecium also holds ten doses of any one drug. The drug must be acquired separately.
+
+_Source: DW Core Rulebook, p. 174_
+
+#### Only War
+
+A sophisticated wrist-mounted medi-pack, a narthecium includes three auto-injectors and a powerful, diamantinetipped saw for cutting through armour to provide emergency treatment to a wounded Guardsman. Consequently, narthecium are typically reserved for very well-supplied regiments, or medics attendant to an officer and his command squad. As well as providing all the benefits of a Good-Craftsmanship medi-pack, the user of a narthecium may administer a dose of a drug from one of the auto-injectors as a Free Action, when done in conjunction with a Medicae Test. Each auto-injector can be used to store a different type of drug. Though not authorised for such use, a narthecium may be used in melee with the profile of a chain knife (see page 116 with the Unwieldy Quality.
+
+_Source: OW Hammer of The Emperor, p. 126_
+
 ## Nightmare Philtre
 
 | Source | Page | Wt | Availability |
@@ -808,6 +880,18 @@ _Source: DH2 Core Rulebook, p. 174_
 
 - † Cost indicates 1 dose for drugs or 1 pack/bottle for rations/ (DH1 Core Rulebook, p. 149)
 - † Drug is Addictive (DH2 Core Rulebook, p. 174)
+
+## Pain Suppressant
+
+| Source | Page | Wt | Req | Renown |
+|---|---|---|---|---|
+| DW Core Rulebook | 173 | – | 10 | – |
+
+### Description
+
+The same chemical is found in most Astartes power armour injectors and allows a character to ignore Critical Effects for 1d10 Rounds. Additional doses are often carried in nartheciums, and may also be used in the Sacraments of Renewal to refill power armour injectors with a Routine (+10) Tech-Use Test.
+
+_Source: DW Core Rulebook, p. 174_
 
 ## Phetamote
 
@@ -908,6 +992,34 @@ These common beverages offer a mild stimulant effect as well as pleasing taste. 
 
 _Source: DH2 Core Rulebook, p. 174_
 
+## Repair Cement
+
+| Source | Page | Wt | Req | Renown |
+|---|---|---|---|---|
+| DW Core Rulebook | 173 | 0.5 kg | 1† | – |
+
+### Description
+
+Repair Cement is a spray-gel composed of dual tubes of polyplas allomers that bond instantly with each other to seal power armour damage. It is typically used for quick field repair of breaches until the armour can be attended properly by a follower of the Omnissiah. A Space Marine learns how to use repair cement as soon as he is issued power armour; its application takes one Round but requires no Test.
+
+_Source: DW Core Rulebook, p. 174_
+
+### Table notes
+
+- † Requisition value is only for evaluating requests deemed "excessive". (DW Core Rulebook, p. 173)
+
+## Resuscitex
+
+| Source | Page | Wt | Req | Renown |
+|---|---|---|---|---|
+| DW Core Rulebook | 173 | – | 5 | – |
+
+### Description
+
+This stimm is intended to revive an unconscious comrade. It immediately wakes an unconscious character. If the character has taken Fatigue levels in excess of his Toughness Bonus, it reverts the level of Fatigue to a number equal to his TB. It has no effect on conscious characters suffering Fatigue levels equal to or less than their TB.
+
+_Source: DW Core Rulebook, p. 174_
+
 ## Rhodopis Juice
 
 | Source | Page | Wt | Availability |
@@ -943,6 +1055,16 @@ _Source: DH1 Core Rulebook, p. 150_
 Machine oil blessed by the Omnissiah is much sought after for its mystical properties when applied to machines. If applied to a weapon (a Full Action) it becomes immune to Jamming (see Chapter VII: Playing the Game, page 196) for a number of shots equal to its clip size. If the weapon is Jammed and the oil is then applied, it immediately unjams, but there is no further effect.
 
 _Source: DH1 Core Rulebook, p. 150_
+
+## Sacred Ungents
+
+| Source | Page | Wt | Req | Renown |
+|---|---|---|---|---|
+| DW Core Rulebook | 173 | – | 20 | – |
+
+### Description
+
+_No description in source._
 
 ## Sacred Unguents
 

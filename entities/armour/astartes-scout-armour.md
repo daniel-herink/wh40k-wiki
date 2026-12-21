@@ -3,21 +3,23 @@ title: "Astartes Scout Armour"
 slug: astartes-scout-armour
 type: armour
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-21
 lines: [dw]
-tags: [armour, line-dw, no-description]
+tags: [armour, line-dw]
 sources:
-  - "dw/dw-game-master-s-kit p34"
+  - "dw/dw-corerulebook p166"
 ---
 
 # Astartes Scout Armour
 
 ## Stats by game line
 
-| Source | Page | Locations | AP |
-|---|---|---|---|
-| DW Game Master's Kit | 34 | Body, Arms | 6 |
+| Source | Page | Locations | AP | Wt | Req | Renown |
+|---|---|---|---|---|---|---|
+| DW Core Rulebook | 166 | Body, Arms | 6 | 30 kg | N/A | – |
 
 ## Description
 
-_No description in source._
+In most Codex Chapters, Neophyte Space Marines serve in the 10th Company as Scouts as their first assignment. Scouts are placed under the instruction of an experienced sergeant, who both takes command of the squad and teaches the Scouts what it means to be a Space Marine. During this time, Scouts wear lighter, less-encumbering armour than the power armour worn by the Initiate Battle-Brothers of the Chapter. This armour is a version of carapace armour that offers protection while at the same time is extremely well-suited for stealth and skirmishing. Astartes Scout Armour provides a +10 bonus to Concealment Skill Tests and does not inflict a penalty to Silent Move and Concealment Skill Tests based on AP (see page 160).
+
+_Source: DW Core Rulebook, p. 164_

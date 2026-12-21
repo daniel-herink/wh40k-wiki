@@ -7,8 +7,7 @@ updated: 2026-12-21
 lines: [dw]
 tags: [weapon, line-dw, no-description]
 sources:
-  - "dw/dw-game-master-s-kit p34"
-  - "dw/dw-living-errata-v1-1 p11"
+  - "dw/dw-corerulebook p155"
 class: ["Melee"]
 ---
 
@@ -18,9 +17,12 @@ class: ["Melee"]
 
 | Source | Page | Class | Dam | Pen | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|
-| DW Game Master's Kit | 34 | Melee | 1d10 I | 0 | Primitive | — | — | — |
-| DW Living Errata v1-1 | 11 | Melee | 1d10 I | 0 | Primitive | – | N/A | – |
+| DW Core Rulebook | 155 | Melee | 1d10 I | 0 | Primitive | – | N/A | – |
 
 ## Description
 
 _No description in source._
+
+## Category notes
+
+**Primitive Weapon** (DW Core Rulebook, p. 157): Catalogues of low-tech weapon variants across the galaxy fill floors of Administratum archives in the Prol system. However, such distinctions are largely frivolous when a Primitive weapon is pitted against the armour and constitution of an Adeptus Astartes. Sticks, iron knives, finely crafted feudal swords, or giant two-handed warhammers; if made of common materials, none of these have but a prayer of cracking a Battle-Brother’s advanced armour, much less doing him harm. Therefore, melee weapons with the Primitive Quality are represented by one general profile. GMs should feel free to add appropriate modifiers and Qualities for different variations if it becomes relevant.
