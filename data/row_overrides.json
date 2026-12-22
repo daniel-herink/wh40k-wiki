@@ -249,5 +249,37 @@
         }
       ]
     }
+  },
+  "dh2-enemies-beyond": {
+    "46": {
+      "Pentagramatic Wards": [
+        {
+          "name": "Pentagramatic Wards",
+          "category": "armour-upgrades"
+        }
+      ],
+      "Truesilver Filigree": [
+        {
+          "name": "Truesilver Filigree",
+          "category": "armour-upgrades"
+        }
+      ]
+    }
+  },
+  "bc-tome-of-excess": {
+    "40": {
+      "Robes of Torment": [
+        {
+          "name": "Robes of Torment",
+          "category": "armour-upgrades"
+        }
+      ],
+      "Sonic Shrieker": [
+        {
+          "name": "Sonic Shrieker",
+          "category": "armour-upgrades"
+        }
+      ]
+    }
   }
 }

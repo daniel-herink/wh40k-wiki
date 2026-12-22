@@ -64,6 +64,9 @@ COLUMNS = {
 GEAR_CATEGORIES = [
     (r"grenade|missile|explosive", "grenades-and-missiles", "Grenades, Missiles and Explosives"),
     (r"ammunition|ammo|rounds", "ammunition", "Ammunition"),
+    # "Armour and Weapon Upgrades" tables hold both: they count as weapon upgrades, and data/row_overrides.json
+    # moves the rows whose text says they go on armour
+    (r"^(?!.*weapon).*armou?r.*(upgrade|modification)", "armour-upgrades", "Armour Upgrades"),
     (r"upgrade|downgrade|attachment|modification", "weapon-upgrades", "Weapon Upgrades"),
     (r"drug|consumable", "drugs-and-consumables", "Drugs and Consumables"),
     (r"tool", "tools", "Tools"),

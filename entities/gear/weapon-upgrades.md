@@ -13,7 +13,6 @@ sources:
   - "dh1/dh1-the-inquisitor-s-handbook"
   - "dh2/dh2-core-rulebook"
   - "dh2/dh2-enemies-beyond"
-  - "dh2/dh2-enemies-within"
   - "dw/dw-corerulebook"
   - "dw/dw-firstfounding"
   - "dw/dw-ritesofbattle"
@@ -29,35 +28,25 @@ sources:
 
 | Item | Lines |
 |---|---|
-| [Ablative](#ablative) | BC |
-| [Adamantine Chainguard](#adamantine-chainguard) | DH2 |
 | [Adamantine Hilt Guard](#adamantine-hilt-guard) | RT |
-| [Advanced Materials](#advanced-materials) | RT |
 | [Ammo Glutton](#ammo-glutton) | BC |
 | [Astartes Melee Attachment (Chain)](#astartes-melee-attachment-chain) | DW |
 | [Astartes Melee Attachment (Mono)](#astartes-melee-attachment-mono) | DW |
-| [Auto-Senses](#auto-senses) | DH2 |
 | [Auxiliary Grenade Launcher](#auxiliary-grenade-launcher) | DH2, OW |
 | [Auxiliary Shotgun](#auxiliary-shotgun) | OW |
 | [Backpack Ammo Supply](#backpack-ammo-supply) | DH2 |
 | [Belt Feed](#belt-feed) | BC |
 | [Blessed Edge](#blessed-edge) | RT |
-| [Brazier of Saint Roberto](#brazier-of-saint-roberto) | DH2 |
 | [Calamity Vent](#calamity-vent) | RT |
 | [Censer Attachment](#censer-attachment) | BC |
-| [Ceramite](#ceramite) | BC |
-| [Ceramite Plating](#ceramite-plating) | DH2 |
 | [Chain Attachment](#chain-attachment) | OW |
 | [Compact](#compact) | DH1, DH2, RT, OW |
-| [Concealed Weapon](#concealed-weapon) | RT |
 | [Consecrated Filter Canister](#consecrated-filter-canister) | RT |
 | [Counterfeit Xenos Weapon](#counterfeit-xenos-weapon) | RT |
 | [Cursed Metal](#cursed-metal) | BC |
 | [Custom Grip](#custom-grip) | DH2 |
 | [Deactivated Safety Features](#deactivated-safety-features) | DH2 |
 | [Deathwatch Suspensor](#deathwatch-suspensor) | DW |
-| [Deflective Construction](#deflective-construction) | RT |
-| [Devotional Iconography](#devotional-iconography) | DH2 |
 | [Dipole Mag-lock](#dipole-mag-lock) | DW |
 | [Discharge Pack](#discharge-pack) | RT |
 | [Duellist's Grip](#duellists-grip) | BC |
@@ -75,16 +64,11 @@ sources:
 | [Gun Carriage](#gun-carriage) | OW |
 | [Gun Shield](#gun-shield) | OW |
 | [Hellgun Capacitor 50/full clip](#hellgun-capacitor-50-full-clip) | DH1 |
-| [Hexagrammatic Wards](#hexagrammatic-wards) | DH2 |
 | [Homemade Rounds](#homemade-rounds) | BC |
-| [Impact Gel Cells](#impact-gel-cells) | RT |
-| [Insulated](#insulated) | BC |
-| [Lathe-wrought](#lathe-wrought) | RT |
 | [Loyalty Spirit (Arcane)](#loyalty-spirit-arcane) | RT |
 | [Loyalty Spirit (Dermprint)](#loyalty-spirit-dermprint) | RT |
 | [Loyalty Spirit (Genelock)](#loyalty-spirit-genelock) | RT |
 | [Loyalty Spirit (Vox)](#loyalty-spirit-vox) | RT |
-| [Lumen-heraldry](#lumen-heraldry) | RT |
 | [Mag-lock Holster/Scabbard](#mag-lock-holster-scabbard) | BC |
 | [Maglev Impeller](#maglev-impeller) | RT |
 | [Melee Attachment](#melee-attachment) | DH1, DH2, RT, BC, OW |
@@ -93,17 +77,14 @@ sources:
 | [Mono](#mono) | DH1, DH2, RT, BC, OW |
 | [Mono-sight](#mono-sight) | RT |
 | [Motion Predictor](#motion-predictor) | DH2, RT, DW, OW |
-| [Nightshroud Layer](#nightshroud-layer) | RT |
 | [Noxious Discharge](#noxious-discharge) | BC |
 | [Omni-Scope](#omni-scope) | DH2, RT, OW |
 | [Overcharge Pack](#overcharge-pack) | DH1, RT, OW |
 | [Overloaded Frame](#overloaded-frame) | BC |
 | [Pain Vents](#pain-vents) | BC |
-| [Pentagramatic Wards](#pentagramatic-wards) | DH2 |
 | [Photo Sight](#photo-sight) | DH2, BC, OW |
 | [Photo-scope](#photo-scope) | RT |
 | [Pistol Grip](#pistol-grip) | DH2, RT, BC |
-| [Power Assisted](#power-assisted) | RT |
 | [Preysense Sight](#preysense-sight) | DH2, DW, OW |
 | [Preysense-scope](#preysense-scope) | RT |
 | [Pyre-lance Nozzle](#pyre-lance-nozzle) | RT |
@@ -111,19 +92,13 @@ sources:
 | [Rangefinder](#rangefinder) | RT |
 | [Recoil Baffling](#recoil-baffling) | DW, BC |
 | [Red Dot Laser Sight](#red-dot-laser-sight) | DH1, DH2, RT, DW, BC, OW |
-| [Reflec Coating](#reflec-coating) | RT |
-| [Refractory](#refractory) | BC |
 | [Reinforced](#reinforced) | DH2 |
-| [Robes of Torment](#robes-of-torment) | BC |
 | [Sacred Inscriptions](#sacred-inscriptions) | DH2 |
 | [Scavenged](#scavenged) | BC |
-| [Servo-manipulators](#servo-manipulators) | RT |
 | [Silencer](#silencer) | DH1, DH2, RT, DW, BC, OW |
 | [Single Shot](#single-shot) | BC |
 | [Slow Recharge](#slow-recharge) | BC |
-| [Sonic Shrieker](#sonic-shrieker) | BC |
 | [Soul Sight](#soul-sight) | BC |
-| [Spikes](#spikes) | BC |
 | [Spread Limiter](#spread-limiter) | BC |
 | [Stabiliser Harness](#stabiliser-harness) | RT |
 | [Starflare Vents](#starflare-vents) | RT |
@@ -132,43 +107,15 @@ sources:
 | [Symbol of Sanctity](#symbol-of-sanctity) | OW |
 | [Targeter](#targeter) | DH1, DH2, OW |
 | [Telescopic Sight](#telescopic-sight) | DH1, DH2, RT, DW, BC, OW |
-| [Thermal](#thermal) | BC |
-| [Tool Mount](#tool-mount) | RT |
 | [Tox Dispenser](#tox-dispenser) | DH2, RT, OW |
 | [Tripod and Bipod](#tripod-and-bipod) | DH1, OW |
 | [Tripod/Bipod](#tripod-bipod) | DH2 |
-| [Truesilver Filigree](#truesilver-filigree) | DH2 |
 | [Truesilver Gilding](#truesilver-gilding) | DH2 |
 | [Truesilver Weaving](#truesilver-weaving) | DH2 |
-| [Vac-Sealed](#vac-sealed) | BC |
 | [Venom Drip](#venom-drip) | BC |
 | [Vox-Operated](#vox-operated) | DH2, RT, DW, OW |
 | [Warpleech Canister](#warpleech-canister) | DH2 |
 | [Whisper-bolt Discharger](#whisper-bolt-discharger) | RT |
-
-## Ablative
-
-| Source | Page | Can Upgrade | Wt |
-|---|---|---|---|
-| BC Core Rulebook | 179 | Flak, Mesh, Carapace, and Power armour | +2 kg |
-
-### Description
-
-Ablative is constructed from thin layers of material designed to burn or break off when struck as it absorbs the impact or energy of the attack. This is especially popular in chest and shoulder plating. Ablative materials provide +5 AP to the armour upgraded. However, every hit against the armour reduces the AP by one, until the armour is reduced to its standard AP.
-
-_Source: BC Core Rulebook, p. 178_
-
-## Adamantine Chainguard
-
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| DH2 Dark Heresy Second Edtiion - Enemies Within | 50 | +4 kg | Very Rare |
-
-### Description
-
-Some devoted Imperial servants wrap their armour in heavy links, the added weight acting as a reminder of the burdens Mankind must shoulder on the path to righteousness. The chains also act as a secondary defensive measure, breaking weapons that strike them. Effect: When an enemy uses a melee weapon to strike a character wearing this armour, if the 1s digit of his attack roll is a 1, the weapon is destroyed unless it has the Power Field or Warp Weapon quality, or is otherwise immune to being destroyed (such as being granted by the Natural Weapons trait). This upgrade imposes a –5 penalty on the upgraded armour’s Maximum Agility rating due to its bulk. Used With: Any armour.
-
-_Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 50_
 
 ## Adamantine Hilt Guard
 
@@ -181,18 +128,6 @@ _Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 50_
 More than a simple crossguards or quillons, some sword hilts provide significant protection to the hand that wields them. The best of these are basket-hilt guards crafted from adamantium alloys that effectively shield the whole hand. Some hilts are elaborately fashioned with intricate designs, effigies of Imperial saints, or even the noble visage of the Emperor Himself. Melee weapons with adamantine hilt guards grant an additional two Degrees of Success on successful Weapon Skill Tests when using the Disarm Talent and grant 2 additional Armour Points to the arm wielding the sword.
 
 _Source: RT faithandcoin, p. 92_
-
-## Advanced Materials
-
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| RT hostileacquisitions | 65 | +0 | Very Rare |
-
-### Description
-
-Plasteel, adamantium, armourplas, synth-leather and other sophisticated materials are used for all sorts of purposes within the Imperium, and are typically far more resilient than their archaic equivalents. Archaic styles of armour are seldom effective against advanced weapons, and rarely used in any case, but many of those who hail from primitive cultures favour the styles of wargear they are accustomed to. Wrought from plasteel and armourplas instead of bronze, iron and steel, a suit of chain or plate can be a quite effective defence, often the equal of more modern armours. However, archaic armour created using modern materials is rare and expensive, often more so than most modern armour, making it an extravagant luxury rather than something practical. Effect: Armour with this upgrade is no longer Primitive Upgrades: Any Primitive armour.
-
-_Source: RT hostileacquisitions, p. 64_
 
 ## Ammo Glutton
 
@@ -229,18 +164,6 @@ _Source: DW Core Rulebook, p. 157 (described under “Astartes Melee Attachment�
 The value of a bayonet or similar combat attachment on a ranged weapon is unquestioned, giving the wielder versatility to deal with enemies close-up without having to change weapons. However, the common spear-like attachments made for normal human weapons would be an insult to both a Space Marine and his weapon. The Adeptus Astartes utilize fine, mono-edged blades and whirring chain attachments that are almost as effective in melee combat as a dedicated sword. Melee attachments are available that allow the weapon to count as either a Combat Knife or a Chainsword in close combat, although in the latter case it lacks the Balanced Quality. Upgrades: Any Basic ranged weapon
 
 _Source: DW Core Rulebook, p. 157 (described under “Astartes Melee Attachment”)_
-
-## Auto-Senses
-
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| DH2 Dark Heresy Second Edtiion - Enemies Within | 50 | +2 kg | Very Rare |
-
-### Description
-
-Consisting of a complicated array of sensors and scanners networked into the user’s helmet, Auto-Senses both aid in tracking targets and detecting ambushing foes. Effect: As long as the user wears the upgraded helmet, the wearer gains a +5 bonus to his Ballistic Skill and a +10 bonus to all Awareness tests based on Sight and Hearing. Used With: Power armour.
-
-_Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 50_
 
 ## Auxiliary Grenade Launcher
 
@@ -309,18 +232,6 @@ A melee weapon can be consecrated, dipped in sacred oils and unguents or inscrib
 
 _Source: RT faithandcoin, p. 92_
 
-## Brazier of Saint Roberto
-
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| DH2 Dark Heresy Second Edtiion - Enemies Within | 50 | +10 kg | Common |
-
-### Description
-
-A common item among Ecclesiarchy priests, Sisters of Battle, and devoted Inquisitors of the Ordo Hereticus, braziers serve little practical purpose, but act as beacons of inspiration for the faithful. Most Askellian braziers include the iconography of Saint Roberto—a martyred priest said to have faced down an army of mutants with nothing but a knife and his faith—and feature either his holy seal or a representation of his blade. Effect: A brazier must be affixed to a backpack, helmet, or similarly worn item. Setting it aflame requires a Half Action and it can burn for 2 hours. Whilst alight, it acts as a glow-globe and grants a +30 bonus to all Charm and Command tests, a +10 bonus to Intimidate tests, and a –40 penalty to all Stealth tests. If the wearer is ever knocked Prone while it is lit, he must pass an Ordinary (+10) Agility test to avoid setting himself on ire. Used With: Any armour, helmet, or backpack.
-
-_Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 50_
-
 ## Calamity Vent
 
 | Source | Page | Wt | Availability |
@@ -344,30 +255,6 @@ _Source: RT intothestorm, p. 128_
 When added to any pole weapon such as a staff or flail, these censers can be lit to emit perfumed smoke, diseased vapours, euphoric substances, or other gases as desired. The effects of this depend on the gas or vapour used.
 
 _Source: BC Core Rulebook, p. 170_
-
-## Ceramite
-
-| Source | Page | Can Upgrade | Wt |
-|---|---|---|---|
-| BC Core Rulebook | 179 | Any | +2 kg |
-
-### Description
-
-This popular heat-resistant coating offers excellent resistance to heat-based weapons such as flamers or melta-weapons. Ceramite coatings add 3 points of Armour Protection against any such thermal weapons or heat-based attacks to that location.
-
-_Source: BC Core Rulebook, p. 178_
-
-## Ceramite Plating
-
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| DH2 Dark Heresy Second Edtiion - Enemies Within | 50 | +2 kg | Rare |
-
-### Description
-
-Ceramite protects against heat-based attacks, granting the wearer greater levels of protection against those who would turn ire against him. Effect: Armour upgraded with ceramite plating provides an additional 3 Armour points of protection against attacks with the Flame or Melta qualities and other heat-based attacks. Used With: Carapace and power armour.
-
-_Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 50_
 
 ## Chain Attachment
 
@@ -413,18 +300,6 @@ _Source: OW Core Rulebook, p. 189_
 This upgrade is ideal in stealth missions, when concealing a weapon is more important than its lethality. This halves the weight of the weapon, but also halves its clip size and range as well as reducing the inflicted damage by 1. Anyone attempting to find a concealed weapon with the Compact upgrade suffers a –20 penalty to any related Skill test (e.g., Awareness, Scrutiny). If this upgrade is forcibly removed the weapon remains smaller, but its range and clip size are reduced by half again, and its damage is reduced by 2. Upgrades: Any Pistol or any Las, Solid Projectile, Flame, Bolt, or Plasma weapon of the Basic class.
 
 _Source: DH2 Core Rulebook, p. 163_
-
-## Concealed Weapon
-
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| RT hostileacquisitions | 65 | + Weight of Weapon | Special |
-
-### Description
-
-Hidden within vambraces, pauldrons or other easily-accessible locations, a small back-up weapon is valuable for all manner of criminals, giving them a last-ditch tool to use against their enemies when all else has failed. Pirates, assassins, and bounty hunters in particular are renowned for their tendency to be festooned with weapons, overt and concealed alike, to serve them in almost any situation. Some examples of this upgrade are simply well concealed compartments hiding an otherwise normal weapon. Others are more ingenious still, working the mechanism into the structure of the armour, as retractable blades or cunningly hidden pistols linked to inconspicuous triggers. Effect: Select a single compact pistol, any micro-weapon, or a melee weapon the size of a knife. The weapon is hidden within the construction of the armour, either secreted away within a compartment or built completely into the armour. Enemies attempting to locate the weapon suffer a –30 penalty on all tests to do so. The availability of this upgrade is onestep more difficult than the availability of the weapon being concealed, or Rare, whichever is worse. Upgrades: Any suit of armour that covers all locations, any Carapace Armour, any Power Armour.
-
-_Source: RT hostileacquisitions, p. 64_
 
 ## Consecrated Filter Canister
 
@@ -497,30 +372,6 @@ _Source: DH2 Core Rulebook, p. 163_
 Because a Deathwatch Kill-team is often deployed without support, the ultimate in battlefield flexibility is required. The anti-grav plates and studs of suspensors attach to a weapon or equipment, making it easier to use by offsetting some of the weight. Suspensors reduce the weight of a weapon by half, allowing Heavy weapons to be deployed in a wider range of situations. When firing a weapon with suspensors, the operator counts as having the Auto-stabilised Trait—meaning he always counts as braced and may fire the weapon on semi- or full-automatic as a Half Action and never suffers penalties for moving and firing. Upgrades: Any Heavy ranged weapon
 
 _Source: DW Core Rulebook, p. 157_
-
-## Deflective Construction
-
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| RT hostileacquisitions | 65 | +1 | Scarce |
-
-### Description
-
-The shape of this armour is oddly angular, not conforming to the natural shapes of the wearer. Whether made of hard plates wrought into unusual shapes, or semi-flexible material stretched over a customised framework, this armour deflects blades and blasts through the odd angles and curves of its design. Effect: This upgrade grants a suit of armour 2 additional armour points against any attack with the Explosive or Rending damage types. Upgrades: Any non-primitive armour.
-
-_Source: RT hostileacquisitions, p. 64_
-
-## Devotional Iconography
-
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| DH2 Dark Heresy Second Edtiion - Enemies Within | 50 | +1 kg | Common |
-
-### Description
-
-Devotional iconography takes many forms, including sanctified scrolls, purity seals, large metal halos, and even entire suits of armour covered in barely visible micro-etching. Effect: The wearer gains a +10 bonus to Command tests when dealing with those faithful to the Imperium, but suffers a –10 penalty to Fellowship tests when dealing with those not loyal to the Emperor. Used With: Any armour.
-
-_Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 50_
 
 ## Dipole Mag-lock
 
@@ -801,18 +652,6 @@ _Source: OW Hammer of The Emperor, p. 122_
 
 _No description in source._
 
-## Hexagrammatic Wards
-
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| DH2 Dark Heresy Second Edtiion - Enemies Within | 50 | — | Extremely Rare |
-
-### Description
-
-This upgrade uses powerful wards and a latticework of nullcircuitry to protect not just the wearer’s body, but also his soul. Effect: The wearer gains a +20 bonus to tests made to resist any psychic attack or manipulation directed at him. The upgraded armour’s Armour points are doubled against hits inflicted by psychic attacks. The Warp Weapon quality does not ignore the AP provided by this armour. Used With: Carapace and power armour.
-
-_Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 50_
-
 ## Homemade Rounds
 
 | Source | Page | Can Upgrade |
@@ -824,42 +663,6 @@ _Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 50_
 Re-chambered by some forgotten armourer, the weapon has been designed to be used with an outdated or hard-to-find ammo. This means the majority of the rounds its uses will be crafted from crude modifications or poor replacements. The weapon reduces the Damage it deals by –1 and gains the Unreliable Quality, or loses the Reliable Quality instead if it possesses that Quality. Characters can, of course, try to find the specific ammo for their unusual weapon using the rules below for Special Ammunition, counting a clip for the weapon as Average Availability, which will negate the effects of the downgrade when used.
 
 _Source: BC Core Rulebook, p. 172_
-
-## Impact Gel Cells
-
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| RT hostileacquisitions | 65 | +0.5 | Rare |
-
-### Description
-
-Durable cells of impact-dispersing gel are concealed within the structure of the armour, spreading the shock of impact more evenly, reducing its influence upon the armour’s wearer. The cells are tough enough to remain intact amidst the pressures they are subjected to, preventing the gel from leaking out or being exposed to the atmosphere. Effect: This upgrade grants a suit of armour 2 additional armour points against any attack with the Impact damage type. Upgrades: Any non-primitive armour.
-
-_Source: RT hostileacquisitions, p. 64_
-
-## Insulated
-
-| Source | Page | Can Upgrade | Wt |
-|---|---|---|---|
-| BC Core Rulebook | 179 | Any | +1 kg |
-
-### Description
-
-This armour has been modified with cooling regulators and fluid dispersal tubes under the plates, to allow for greater survivability in adverse environments. Heretics with Insulated upgrades to their armour do not need to take Toughness Tests due to hot temperatures or environments (within reason, as this will not protect against the extreme heat of being burned, for example).
-
-_Source: BC Core Rulebook, p. 179_
-
-## Lathe-wrought
-
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| RT hostileacquisitions | 65 | X 1/2 | Near-Unique |
-
-### Description
-
-The astronomical and gravitational alignment of the Lathe worlds creates the conditions for the production of metal alloys of rare and singular properties. Lathe armour is strong and light, flexible enough to withstand the most powerful blows, and even resistant to intense heat or the crackling edge of a power weapon. The cost and rarity of such armour is beyond the means of most individuals, with maybe only half a dozen suits of Lathe-wrought armour constructed in a decade, each created under commission for a specific wearer. Effect: A suit of Lathe-wrought armour weighs half the normal amount and increases the AP by 1, as each suit of Lathewrought armour is inherently of Best Craftsmanship. In addition, the Pen value of any attack made against a character wearing a suit of Lathe-wrought armour is halved, rounding up. The improved AP from this upgrade does not count for purposes of armour penalties to Silent Move and Concealment Tests. Upgrades: Any Carapace or Power Armour.
-
-_Source: RT hostileacquisitions, p. 64_
 
 ## Loyalty Spirit (Arcane)
 
@@ -908,18 +711,6 @@ _Source: RT hostileacquisitions, p. 58 (described under “Loyalty Spirit”)_
 The gun’s spirit rebels against those who attempt to wield it, save for its one true owner. Arcane nomen-augurs use a variety of means to discern the wielder’s identity, allowing the spirit to choose whether or not it will operate for the current wielder. While many legitimate examples of weapons with loyalty spirits exist, numerous crude versions adorn the weapons of pirate-lords and similarly paranoid men, and alien species such as the Eldar are known to employ similar technologies on some of their weapons. The simplest of these devices are controlled by a vox receiver or dermiprint, using the wielder’s voice commands or the shapes on the skin of their hand to identify them. More advanced versions sample the wielder’s genes to determine his identity, or even commune with the spirits of the wielder’s powered armour to glean this information. The rarest and most advanced use methods that defy easy explanation, the result of technologies long lost to the Imperium. They simply know when their master wields them. Whatever the method, the end result is the same—the weapon will not function in the hands of any but the weapon’s owner. Bypassing them requires a Difficult (–10) Tech Use Test or Hard (–20) Security Test, with the tests gaining an additional –10 penalty for each additional Availability Level beyond Scarce (vox), so dermiprint Loyalty Spirits would impose an additional –10, while genelock Loyalty Spirits would impose an additional –20. Arcane loyalty spirits cannot be bypassed. Upgrades: Any non-Primitive ranged weapon. This upgrade can only be applied to a Xenos weapon by characters from the species that made the weapon.
 
 _Source: RT hostileacquisitions, p. 58 (described under “Loyalty Spirit”)_
-
-## Lumen-heraldry
-
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| RT hostileacquisitions | 65 | +0 | Scarce |
-
-### Description
-
-The surface of the armour is covered in shifting, dynamic patterns of luminescent colour, creating shapes and images that flow as the wearer moves and fights. Beloved by the ostentatious and those who seek to leave a strong impression, lumen-heraldry depicts animated murals of grand or terrifying imagery. Effect: The imagery on the armour grants the wearer a +10 bonus to Intimidate and Command Tests, but also imposes a –30 penalty on Concealment Tests, as the luminous shapes make it difficult to hide. The heraldry contains a power source, which must be recharged after 5 days of use (if the armour already has a power source, it can be connected to that instead with no noticeable drawback). Upgrades: Any armour.
-
-_Source: RT hostileacquisitions, p. 64_
 
 ## Mag-lock Holster/Scabbard
 
@@ -1084,18 +875,6 @@ The powerful cogitator within this device processes movement, and when the weapo
 
 _Source: DH2 Core Rulebook, p. 164_
 
-## Nightshroud Layer
-
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| RT hostileacquisitions | 65 | +2 | Scarce |
-
-### Description
-
-Crafted in a similar way to Night Cloaks (see page 140 in the Rogue TRadeR rulebook), this armour’s surface absorbs almost all ambient light, while the undersuit contains almost all the wearer’s body heat. When the armour is completely sealed, the user can disappear into the dark, hidden even from
-
-_Source: RT hostileacquisitions, p. 64_
-
 ## Noxious Discharge
 
 | Source | Page | Can Upgrade |
@@ -1164,18 +943,6 @@ Only the most skilled Warp Smiths know the secrets of Pain Vent construction. Th
 
 _Source: BC Tome of Excess, p. 40_
 
-## Pentagramatic Wards
-
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| DH2 Enemies Beyond | 46 | – | Extremely Rare |
-
-### Description
-
-One of the Ordo Malleus’s most closely guarded secrets, these wards come about through a complex and arcane process of occult rituals, holy symbology, and the application of lost aerythmetical formulae. When complete, pentagramatic wards block Warp entities, and are often so potent that even approaching one is enough to damage or banish a Daemon. Effect: Whenever a character with the Daemonic or Warp Instability trait becomes engaged in melee with the warded armour’s wearer or begins his turn engaged with the wearer, that character must make a Hard (–20) Willpower test. If the character fails, he suffers 1d5 Energy damage per degree of failure (ignoring armour and Toughness bonus). If the character scores 4 or more degrees of success on the test, however, the pentagramatic ward shatters and the armour permanently loses this upgrade. Used With: Any armour.
-
-_Source: DH2 Enemies Beyond, p. 45_
-
 ## Photo Sight
 
 | Source | Page | Can Upgrade | Wt | Availability |
@@ -1237,18 +1004,6 @@ _Source: BC Core Rulebook, p. 171_
 This modified handle is designed for smoother usage, and allows the weapon to be wielded in one hand without the usual –20 penalty. However, it becomes more difficult to aim accurately and thus its range is halved. Upgrades: Any Basic ranged weapon.
 
 _Source: DH2 Core Rulebook, p. 165_
-
-## Power Assisted
-
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| RT hostileacquisitions | 65 | +15 | Very Rare |
-
-### Description
-
-The armour’s weight is carried by a complex array of supports and servos, which boost the wearer’s strength and allow him to carry weightier loads. Similar to power armour to an extent, this upgrade is significantly less advanced, and normally added to a suit of armour for some utilitarian purpose, such as heightening the strength of labourers wearing engine-plate. Effect: Armour with this upgrade adds +10 to the wearer’s Strength characteristic, and the weight of the armour does not count for calculating the wearer’s normal carrying limit. However, the armour requires a power supply, normally carried in a backpack. A standard civilian power supply lasts for 1d5 hours before it needs to be replaced or recharged. Upgrades: Any non-primitive suit of armour that covers all locations, with the exception of Power Armour.
-
-_Source: RT hostileacquisitions, p. 65_
 
 ## Preysense Sight
 
@@ -1378,30 +1133,6 @@ This small, crimson laser sight is common on many guns, where it aids in both ta
 
 _Source: DH2 Core Rulebook, p. 165_
 
-## Reflec Coating
-
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| RT hostileacquisitions | 65 | +0 | Rare |
-
-### Description
-
-Made immediately obvious by the silvery sheen of the coating, reflec is used to disrupt and disperse attacks from las-weaponry. Effect: Armour with this upgrade increases its AP by 2 against all Las-weapons. Upgrades: Any armour.
-
-_Source: RT hostileacquisitions, p. 65_
-
-## Refractory
-
-| Source | Page | Can Upgrade | Wt |
-|---|---|---|---|
-| BC Core Rulebook | 179 | Mesh | +1 kg |
-
-### Description
-
-Reflective or Refractory armour coatings can redirect and dissipate laser bolts through layers of microscopic crystals embedded in its surface. Highly expensive and hard to maintain (as simple mud can render it useless), it is also decorative and easily disguised as an ornamental affectation. Those armour locations upgraded in this manner count as having 3 extra Armour Points against attacks from Las Weapons.
-
-_Source: BC Core Rulebook, p. 179_
-
 ## Reinforced
 
 | Source | Page | Wt | Availability |
@@ -1413,18 +1144,6 @@ _Source: BC Core Rulebook, p. 179_
 Most combat veterans know that no matter their ranged skill, there are always occasions where the enemy closes and there is no time to reload. A suitably modified gun can be a surprisingly effective weapon in these situations, and turn a charging heretic into the makings for new CS Rations. A weapon’s weight is increased by 20% when it becomes reinforced. If it is a ranged weapon, it receives an additional +1 bonus to damage when used as an improvised weapon. A melee weapon with this upgrade is only destroyed on a result of 41 or higher when Parried by a weapon with the Power Field quality. Upgrades: Any weapon.
 
 _Source: DH2 Core Rulebook, p. 165_
-
-## Robes of Torment
-
-| Source | Page | Can Upgrade | Wt | Availability |
-|---|---|---|---|---|
-| BC Tome of Excess | 40 | Any type of armour | +6 kg | Rare |
-
-### Description
-
-Robes of Torment consist of long lengths of leather or chain mail studded with serrated hooks and barbs. Woven through armour, both inside and out, the strands inflict delightful jolts of pain with each hit. What would be torturous agony to others only acts to focus a true follower of the Dark Prince towards greater deeds. The first time a Slaanesh-dedicated Heretic receives Damage each Round, he suffers +1 additional Damage but gains +10 to the next Test he makes. The user can intentionally cause themselves 1 Damage as a Free Action (ignoring all forms of protection) to gain the benefit. This bonus is lost if not used by the end of the Heretic’s next Turn.
-
-_Source: BC Tome of Excess, p. 40_
 
 ## Sacred Inscriptions
 
@@ -1449,18 +1168,6 @@ _Source: DH2 Core Rulebook, p. 165_
 In the Vortex, bone-pickers constantly scavenge the endless fields of war for weapons, hammering them back into shape so they may be sold back to warlords to spread further carnage. A scavenged weapon is made of mismatched parts or has been poorly repaired. Scavenged ranged weapons gain the Unreliable Special Quality and lose the Reliable Quality if they have it. Scavenged melee weapons become Unbalanced and lose the Balanced Quality if they have it. In addition, if a Scavenged weapon ever rolls an unmodified 00 on an attack roll it is destroyed, as it simply falls apart.
 
 _Source: BC Core Rulebook, p. 172_
-
-## Servo-manipulators
-
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| RT hostileacquisitions | 65 | +1 | Rare |
-
-### Description
-
-Many of the most cumbersome suits of armour are a hindrance to fine dexterity, the bulky gauntlets hindering the ability to perform precise tasks. While this is seldom a concern for most warriors, those who wear armour for reasons other than combat must often make a compromise between protection and dexterity, or make use of additional tools to compensate for the difficulties. Such tools are commonly known as servo-manipulators, consisting of an array of probes, micro-claws, magno-clamps and tool connectors on omnidirectional articulated arms, operated by a control unit that tracks the user’s eye movements and facial muscles, and responds to vox commands. Effect: A set of servo-manipulators remove any penalty to fine manipulation caused by armour. Upgrades: Any armour which imposes a penalty to agility tests or tests to fine manipulation.
-
-_Source: RT hostileacquisitions, p. 65_
 
 ## Silencer
 
@@ -1529,18 +1236,6 @@ Poor power supply or damaged conduits means the weapon fires slower than it norm
 
 _Source: BC Core Rulebook, p. 172_
 
-## Sonic Shrieker
-
-| Source | Page | Can Upgrade | Wt | Availability |
-|---|---|---|---|---|
-| BC Tome of Excess | 40 | Power Armour | +1kg | Near Unique |
-
-### Description
-
-An ancient armour modification to standard power armour that stretches back to the early days of the Imperium, it is rumoured that the sonic shrieker draws its origins from xenos technology. A Heretic can activate a Sonic Shrieker just after Initiative is rolled but before the first Round. Everyone, friend or foe (excluding the wearer) must pass a Hard (–20) Willpower Test or treat the first Round of Combat as if they had been Surprised. Equipment that protects against sound-based attacks function as normal. Sonic Shriekers must be fitted to an existing power armour helmet; they draw power from the suit’s power cells and require an hour to recharge after each use.
-
-_Source: BC Tome of Excess, p. 40_
-
 ## Soul Sight
 
 | Source | Page | Can Upgrade | Wt | Availability |
@@ -1552,18 +1247,6 @@ _Source: BC Tome of Excess, p. 40_
 The strange and unnatural materials that make up the various islands of the Ragged Helix mean that most traditional scanning methods are useless. Warp Smiths, though, have created ætheric sights that detect souls as bright burning objects in even the blackest nights, making a mockery of concealment. A Heretic taking a Full Action to Aim when using a soul sight can fire at ensouled targets he cannot see without incurring the usual penalty.
 
 _Source: BC Tome of Excess, p. 40_
-
-## Spikes
-
-| Source | Page | Can Upgrade | Wt |
-|---|---|---|---|
-| BC Core Rulebook | 179 | Flak, Carapace, Power | +1.5 kg |
-
-### Description
-
-These wicked talons of metal or bone are often affixed to armour, both for ornamentation and to inflict vicious strikes against any foe that would dare get too near the wearer. Any melee hits against the wearer to a spike-covered part of their body result in the attacker suffering 1d5+1 R Damage to the attacker (Dodge or Parry can negate, as the attacker attempts to twist out of the way). In addition, so long as the upgraded armour covers the wearer’s arms, the wearer always counts as being armed with a Knife (page 168) in melee.
-
-_Source: BC Core Rulebook, p. 179_
 
 ## Spread Limiter
 
@@ -1717,30 +1400,6 @@ This sight magnifies images, allowing the user to better target enemies at great
 
 _Source: DH2 Core Rulebook, p. 166_
 
-## Thermal
-
-| Source | Page | Can Upgrade | Wt |
-|---|---|---|---|
-| BC Core Rulebook | 179 | Any | +1 kg |
-
-### Description
-
-These extra layers of cloth or electrically-powered heaters fitted under regular armour allow the user to better survive in arctic locations. Heretics with thermal upgrades to their armour do not need to take Toughness Tests due to cold temperatures or environments (within reason, as this will not protect against the extreme cold of a liquid nitrogen sea, for example).
-
-_Source: BC Core Rulebook, p. 179_
-
-## Tool Mount
-
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| RT hostileacquisitions | 65 | +0.1 | Common |
-
-### Description
-
-Many voidmen and pirates make use of an array of tools, and to save space and give easier access, many of those tools end up mounted on voidsuits, engine-plate and other suits of armour. For convenience, the tools are normally mounted on retractable frames, allowing them to be locked forward when in use and pulled back when not needed. Effect: A tool mount allows any small tool, or any compact or micro ranged weapon, to be fitted onto the outside of the armour. The tool or weapon must be acquired separately. Upgrades: Any armour.
-
-_Source: RT hostileacquisitions, p. 65_
-
 ## Tox Dispenser
 
 | Source | Page | Wt | Availability |
@@ -1794,18 +1453,6 @@ These attachments are for heavier weapons, or those using integral ammunition ca
 
 _Source: DH2 Core Rulebook, p. 166_
 
-## Truesilver Filigree
-
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| DH2 Enemies Beyond | 46 | – | Very Rare |
-
-### Description
-
-Woven through armour, Truesilver filigree is much more than decoration. Light that reflects off of the artful carvings can cause Daemons to flinch, opening them up to crippling counterattacks. Effect: While engaged in melee with the wearer of Truesilverfilagreed armor, any character with the Daemonic trait suffers a penalty to Weapon Skill tests equal to 5 times the wearer’s Willpower bonus. Used With: Any armour.
-
-_Source: DH2 Enemies Beyond, p. 45_
-
 ## Truesilver Gilding
 
 | Source | Page | Wt | Availability |
@@ -1829,18 +1476,6 @@ _Source: DH2 Enemies Beyond, p. 46_
 More costly and time-consuming than the more traditional uses for Truesilver, some artisans thread tiny strands of Truesilver across the surface of bullets, quarrels, and even some explosives. The amount used is insignificant, but the effects on the daemonic can be quite dramatic. Effect: Truesilver weaving does not upgrade the weapon, but the ammunition the weapon uses. The modification requires a skilled artisan and upgrades one clip at a time. Whenever a target with the Daemonic trait attempts to Dodge an attack made with a weapon using ammunition upgraded with Truesilver weaving, the target suffers a penalty to the Dodge test equal to 5 times the attacker’s Willpower bonus. Used With: Any Launcher, Low-Tech, or Solid Projectile ranged weapon.
 
 _Source: DH2 Enemies Beyond, p. 46_
-
-## Vac-Sealed
-
-| Source | Page | Can Upgrade | Wt |
-|---|---|---|---|
-| BC Core Rulebook | 179 | Mesh, Carapace, or Power Armour that covers all locations | +2 kg |
-
-### Description
-
-This armour has been modified with seals around joints, and has a helmet rebreather and self-contained air supply. Heretics with Vac-Sealed upgrades to their armour can survive in vacuum (or other environments with a hostile atmosphere) for 6 hours without suffering adverse affects. After that time, they run out of oxygen and suffocate.
-
-_Source: BC Core Rulebook, p. 179_
 
 ## Venom Drip
 
