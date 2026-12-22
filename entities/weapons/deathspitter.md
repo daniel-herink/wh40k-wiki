@@ -3,11 +3,11 @@ title: "Deathspitter"
 slug: deathspitter
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-22
 lines: [dw]
-tags: [weapon, line-dw, no-description]
+tags: [weapon, line-dw]
 sources:
-  - "dw/dw-living-errata-v1-1 p12"
+  - "dw/dw-corerulebook p374"
 class: ["Basic"]
 ---
 
@@ -17,8 +17,10 @@ class: ["Basic"]
 
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special |
 |---|---|---|---|---|---|---|---|---|---|
-| DW Living Errata v1-1 | 12 | Basic | 40m | S/3/– | 1d10+12 E | 4 | — | — | Living Ammunition, Tearing |
+| DW Core Rulebook | 374 | Basic | 40m | S/3/– | 1d10+6 E | 4 | — | — | Living Ammunition, Tearing |
 
 ## Description
 
-_No description in source._
+A Deathspitter is a complex weapon symbiote that shoots maggot-like organisms at targets with a spasm of agonised muscle. Upon striking the target, the squirming projectile disintegrates in a spray of corrosive slime.
+
+_Source: DW Core Rulebook, p. 373_

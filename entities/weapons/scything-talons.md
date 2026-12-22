@@ -3,11 +3,11 @@ title: "Scything Talons"
 slug: scything-talons
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-22
 lines: [dw]
-tags: [weapon, line-dw, no-description]
+tags: [weapon, line-dw]
 sources:
-  - "dw/dw-living-errata-v1-1 p12"
+  - "dw/dw-corerulebook p374"
 class: ["Melee"]
 ---
 
@@ -17,8 +17,10 @@ class: ["Melee"]
 
 | Source | Page | Class | Dam | Pen | Special |
 |---|---|---|---|---|---|
-| DW Living Errata v1-1 | 12 | Melee | 1d10+2 R | 3 | — |
+| DW Core Rulebook | 374 | Melee | 1d10+2 R | 3 | — |
 
 ## Description
 
-_No description in source._
+Scything Talons are razor-edged claws of fused chitin and serrated bone used to stab and slash.
+
+_Source: DW Core Rulebook, p. 374_

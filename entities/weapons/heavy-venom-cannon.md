@@ -3,11 +3,11 @@ title: "Heavy Venom Cannon"
 slug: heavy-venom-cannon
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-22
 lines: [dw]
-tags: [weapon, line-dw, no-description]
+tags: [weapon, line-dw]
 sources:
-  - "dw/dw-living-errata-v1-1 p12"
+  - "dw/dw-corerulebook p374"
 class: ["Heavy"]
 ---
 
@@ -17,8 +17,10 @@ class: ["Heavy"]
 
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special |
 |---|---|---|---|---|---|---|---|---|---|
-| DW Living Errata v1-1 | 12 | Heavy | 100m | S/–/– | 4d10+10 I | 6 | — | — | Blast (5), Living Ammunition, Proven (3) Toxic (1d10) |
+| DW Core Rulebook | 374 | Heavy | 100m | S/–/– | 4d10+10 I | 6 | — | — | Blast (6), Living Ammunition, Toxic (1d10) |
 
 ## Description
 
-_No description in source._
+The Venom Cannon uses an electrostatic charge to shoot highly corrosive crystals coated with a metallic, venomous residue. On impact, the crystals shatter, creating a deadly cloud of fragments. Some larger species of Tyranid also use an even larger and more potent species of the Venom Cannon, referred to by Imperial Forces as a Heavy Venom Cannon.
+
+_Source: DW Core Rulebook, p. 373 (described under “Venom Cannon and Heavy Venom Cannon”)_

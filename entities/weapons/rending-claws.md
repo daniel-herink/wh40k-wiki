@@ -3,11 +3,11 @@ title: "Rending Claws"
 slug: rending-claws
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-22
 lines: [dw]
-tags: [weapon, line-dw, no-description]
+tags: [weapon, line-dw]
 sources:
-  - "dw/dw-living-errata-v1-1 p12"
+  - "dw/dw-corerulebook p374"
 class: ["Melee"]
 ---
 
@@ -17,8 +17,10 @@ class: ["Melee"]
 
 | Source | Page | Class | Dam | Pen | Special |
 |---|---|---|---|---|---|
-| DW Living Errata v1-1 | 12 | Melee | 1d10 R | 5 | Razor Sharp |
+| DW Core Rulebook | 374 | Melee | 1d10 R | 5 | Razor Sharp |
 
 ## Description
 
-_No description in source._
+Rending Claws are diamond hard growths of bone capable of crushing reinforced ceramite and ripping through the thickest of armour with frightening ease. The enemies presented in this chapter can, and should, be modified by a Game Master to create the types of enemies they require for their game. Some options and variations are presented as part of the enemy profiles but the possible variety of enemies far exceeds these, and a Games Master should feel free to make adjustments to them as they see fit. If, for example, a game requires a group of Renegade Militia armed with missile launchers they can be created by removing their autoguns, giving them missile launchers and the Heavy Weapon Training (Launcher) Talent.
+
+_Source: DW Core Rulebook, p. 374_

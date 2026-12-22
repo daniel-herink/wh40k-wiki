@@ -2319,6 +2319,180 @@
     }
    ],
    "footnotes": []
+  },
+  {
+   "page": 374,
+   "kind": "weapon-ranged",
+   "title": "Table 13–3: Tyranid Weapons",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Barbed Strangler",
+      "Class": "Heavy",
+      "Range": "80m",
+      "RoF": "S/–/–",
+      "Dam": "1d10+5 I",
+      "Pen": "3",
+      "Clip": "—",
+      "Rld": "—",
+      "Special": "Blast (10), Deadly Snare, Tearing, Living Ammunition"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Stranglethorn Cannon",
+      "Class": "Heavy",
+      "Range": "80m",
+      "RoF": "S/–/–",
+      "Dam": "1d10+5 I",
+      "Pen": "3",
+      "Clip": "—",
+      "Rld": "—",
+      "Special": "Blast (10), Deadly Snare, Tearing, Living Ammunition"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Deathspitter",
+      "Class": "Basic",
+      "Range": "40m",
+      "RoF": "S/3/–",
+      "Dam": "1d10+6 E",
+      "Pen": "4",
+      "Clip": "—",
+      "Rld": "—",
+      "Special": "Living Ammunition, Tearing"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Devourer",
+      "Class": "Basic",
+      "Range": "30m",
+      "RoF": "–/–/6",
+      "Dam": "1d10+6 R",
+      "Pen": "0",
+      "Clip": "—",
+      "Rld": "—",
+      "Special": "Living Ammunition, Storm, Tearing"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Fleshborer",
+      "Class": "Basic",
+      "Range": "20m",
+      "RoF": "S/–/–",
+      "Dam": "1d10+5 R",
+      "Pen": "3",
+      "Clip": "—",
+      "Rld": "—",
+      "Special": "Living Ammunition, Tearing"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Venom Cannon",
+      "Class": "Heavy",
+      "Range": "100m",
+      "RoF": "S/–/–",
+      "Dam": "3d10+5 I",
+      "Pen": "6",
+      "Clip": "—",
+      "Rld": "—",
+      "Special": "Blast (6), Living Ammunition, Toxic (1d10)"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Heavy Venom Cannon",
+      "Class": "Heavy",
+      "Range": "100m",
+      "RoF": "S/–/–",
+      "Dam": "4d10+10 I",
+      "Pen": "6",
+      "Clip": "—",
+      "Rld": "—",
+      "Special": "Blast (6), Living Ammunition, Toxic (1d10)"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": []
+  },
+  {
+   "page": 374,
+   "kind": "weapon-melee",
+   "title": "Table 13–3: Tyranid Weapons",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Class",
+    "Dam",
+    "Pen",
+    "Special"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Bonesword",
+      "Class": "Melee",
+      "Dam": "1d10 R",
+      "Pen": "6",
+      "Special": "Drain Life"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Lash Whip",
+      "Class": "Melee",
+      "Dam": "1d10+3 R",
+      "Pen": "3",
+      "Special": "Flexible, Snare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Scything Talons",
+      "Class": "Melee",
+      "Dam": "1d10+2 R",
+      "Pen": "3",
+      "Special": "—"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Rending Claws",
+      "Class": "Melee",
+      "Dam": "1d10 R",
+      "Pen": "5",
+      "Special": "Razor Sharp"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": []
   }
  ]
 }

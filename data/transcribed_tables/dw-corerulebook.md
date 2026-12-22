@@ -289,3 +289,24 @@ Tables on pages of the Deathwatch core rulebook that have no usable text layer (
 | Pulse Rifle | Basic | 150m | S/2/4 | 2d10+2 E | 4 | 36 | Half | Gyro-stabilised |
 | Pulse Carbine | Basic | 60m | S/–/3 | 2d10+2 E | 4 | 24 | Full | Gyro-stabilised |
 | Pulse Pistol | Pistol | 30m | S/2/– | 2d10+2 E | 4 | 16 | Half | — |
+
+## p374 weapon-ranged | Table 13–3: Tyranid Weapons
+
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special |
+|---|---|---|---|---|---|---|---|---|
+| Barbed Strangler | Heavy | 80m | S/–/– | 1d10+5 I | 3 | — | — | Blast (10), Deadly Snare, Tearing, Living Ammunition |
+| Stranglethorn Cannon | Heavy | 80m | S/–/– | 1d10+5 I | 3 | — | — | Blast (10), Deadly Snare, Tearing, Living Ammunition |
+| Deathspitter | Basic | 40m | S/3/– | 1d10+6 E | 4 | — | — | Living Ammunition, Tearing |
+| Devourer | Basic | 30m | –/–/6 | 1d10+6 R | 0 | — | — | Living Ammunition, Storm, Tearing |
+| Fleshborer | Basic | 20m | S/–/– | 1d10+5 R | 3 | — | — | Living Ammunition, Tearing |
+| Venom Cannon | Heavy | 100m | S/–/– | 3d10+5 I | 6 | — | — | Blast (6), Living Ammunition, Toxic (1d10) |
+| Heavy Venom Cannon | Heavy | 100m | S/–/– | 4d10+10 I | 6 | — | — | Blast (6), Living Ammunition, Toxic (1d10) |
+
+## p374 weapon-melee | Table 13–3: Tyranid Weapons
+
+| Name | Class | Dam | Pen | Special |
+|---|---|---|---|---|
+| Bonesword | Melee | 1d10 R | 6 | Drain Life |
+| Lash Whip | Melee | 1d10+3 R | 3 | Flexible, Snare |
+| Scything Talons | Melee | 1d10+2 R | 3 | — |
+| Rending Claws | Melee | 1d10 R | 5 | Razor Sharp |
