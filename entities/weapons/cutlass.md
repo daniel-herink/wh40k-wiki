@@ -3,7 +3,7 @@ title: "Cutlass"
 slug: cutlass
 type: weapon
 created: 2026-12-18
-updated: 2026-12-21
+updated: 2026-12-22
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -21,6 +21,8 @@ class: ["Melee"]
 
 ## Description
 
-Class: Melee (Primitive) This short and heavy bladed weapon is most popular with naval officers and crews, and can be found on feudal worlds throughout the Imperium. Designed for close-quarter fighting, it is a simple weapon, relying on the wielder’s brute strength rather than finesse or skill. When found among officers in the Imperial Navy, cutlasses are enhanced with power fields and other technological improvements.
+**Class:** Melee (Primitive)
+
+This short and heavy bladed weapon is most popular with naval officers and crews, and can be found on feudal worlds throughout the Imperium. Designed for close-quarter fighting, it is a simple weapon, relying on the wielder’s brute strength rather than finesse or skill. When found among officers in the Imperial Navy, cutlasses are enhanced with power fields and other technological improvements.
 
 _Source: DH1 The Inquisitor's Handbook, p. 97_

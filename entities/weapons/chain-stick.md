@@ -21,6 +21,8 @@ class: ["Exotic"]
 
 ## Description
 
-Class: Exotic (Chain-Sticks) Chain-sticks are made from two batons, linked together by a length of tough sinew. Variations on this design, especially on other more advanced worlds, feature a tough chain and steel construction. On Fervious, the ends of the batons are coated with venom harvested from the deadly Fervious serpent. Consequently, a wielder must be skilled to avoid poisoning himself while trying to strike his enemy.
+**Class:** Exotic (Chain-Sticks)
+
+Chain-sticks are made from two batons, linked together by a length of tough sinew. Variations on this design, especially on other more advanced worlds, feature a tough chain and steel construction. On Fervious, the ends of the batons are coated with venom harvested from the deadly Fervious serpent. Consequently, a wielder must be skilled to avoid poisoning himself while trying to strike his enemy.
 
 _Source: DH1 The Inquisitor's Handbook, p. 97 (described under “Chain-Sticks, Fervious”)_

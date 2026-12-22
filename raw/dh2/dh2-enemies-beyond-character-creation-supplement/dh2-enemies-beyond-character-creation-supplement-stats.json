@@ -1,8 +1,8 @@
 {
  "slug": "dh2-enemies-beyond-character-creation-supplement",
  "pages": 8,
- "chars": 21733,
- "avg_chars": 2716,
+ "chars": 21745,
+ "avg_chars": 2718,
  "empty_pages": [
   1
  ],
@@ -12,9 +12,10 @@
  "rotated_dropped": 0,
  "table_dropped": 0,
  "running_dropped": 6,
+ "drop_caps": 0,
  "tables_rendered": 0,
  "lig_joins": 0,
  "dup_ratio": 0.0,
- "seconds": 1.5,
+ "seconds": 0.7,
  "error": null
 }

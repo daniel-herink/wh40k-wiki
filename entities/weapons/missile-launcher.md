@@ -41,7 +41,9 @@ aliases: ["Astartes Missile Launcher (Soundstrike)", "Missile Launcher (Locke)",
 
 ### Description
 
-Class: Heavy (Launcher) The most powerful launcher weapon, they fire a variety of specialised rounds at long distances. Each missile is fitted with stabilization and guidance systems to aid their accuracy.
+**Class:** Heavy (Launcher)
+
+The most powerful launcher weapon, they fire a variety of specialised rounds at long distances. Each missile is fitted with stabilization and guidance systems to aid their accuracy.
 
 _Source: DH1 The Inquisitor's Handbook, p. 175_
 

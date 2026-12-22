@@ -21,6 +21,8 @@ class: ["Basic"]
 
 ## Description
 
-Class: Basic (Las) Popular with the more notable mercenary companies and private guild armsmen, the Minerva-Aegis is a sophisticated las carbine that unusually features a high cycle-charge chamber allowing it a rapid pulse mode comparable to fully automatic fire. Fruit of the Aegis Fragment and currently produced under title to the Takara Fane of Gunmetal, the high-grade materials needed for its construction mean its cost is significantly more than more commonplace lasguns. It is an undoubted sign of discerning professionalism in a hired scummer (or aptitude in stealing from their betters), for them to be wielding a Minerva-Aegis.
+**Class:** Basic (Las)
+
+Popular with the more notable mercenary companies and private guild armsmen, the Minerva-Aegis is a sophisticated las carbine that unusually features a high cycle-charge chamber allowing it a rapid pulse mode comparable to fully automatic fire. Fruit of the Aegis Fragment and currently produced under title to the Takara Fane of Gunmetal, the high-grade materials needed for its construction mean its cost is significantly more than more commonplace lasguns. It is an undoubted sign of discerning professionalism in a hired scummer (or aptitude in stealing from their betters), for them to be wielding a Minerva-Aegis.
 
 _Source: DH1 The Inquisitor's Handbook, p. 113 (described under “Minerva-Aegis Las Carbine”)_

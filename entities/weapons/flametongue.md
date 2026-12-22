@@ -21,6 +21,8 @@ class: ["Pistol"]
 
 ## Description
 
-Class: Pistol (SP) The Fykos Forge of Gunmetal is a prestigious clan of master gunsmiths who specialise in elaborate and finely made hunting weapons, and the Flametongue is no different. This simple and reliable weapon is a compact twin-barrelled hand cannon, chambered to fire huge, custom-made soft alloy rounds that break apart on impact to cause horrific wounds. Intended as a powerful last line of defence should a hunter be ambushed or have the tables turned on him, anything that can’t be put down with the Flametongue’s twin shots you probably shouldn’t have been hunting anyway. Flametongue rounds count as Exotic ammunition with the Primitive quality.
+**Class:** Pistol (SP)
+
+The Fykos Forge of Gunmetal is a prestigious clan of master gunsmiths who specialise in elaborate and finely made hunting weapons, and the Flametongue is no different. This simple and reliable weapon is a compact twin-barrelled hand cannon, chambered to fire huge, custom-made soft alloy rounds that break apart on impact to cause horrific wounds. Intended as a powerful last line of defence should a hunter be ambushed or have the tables turned on him, anything that can’t be put down with the Flametongue’s twin shots you probably shouldn’t have been hunting anyway. Flametongue rounds count as Exotic ammunition with the Primitive quality.
 
 _Source: DH1 The Inquisitor's Handbook, p. 116 (described under “Fykos Forge “Flametongue” Howdah Pistol”)_

@@ -21,6 +21,8 @@ class: ["Heavy"]
 
 ## Description
 
-Class: Heavy (SP) Shotcannons can lay waste to hordes of attackers in the confined spaces of a shipboard action and a close-range hit from one can literally explode a man into a spray of shredded clothing and flesh. These huge weapons generate a fearsome recoil when fired and must be securely mounted or fired from a braced position to be effectively used (-30 to hit otherwise).
+**Class:** Heavy (SP)
+
+Shotcannons can lay waste to hordes of attackers in the confined spaces of a shipboard action and a close-range hit from one can literally explode a man into a spray of shredded clothing and flesh. These huge weapons generate a fearsome recoil when fired and must be securely mounted or fired from a braced position to be effectively used (-30 to hit otherwise).
 
 _Source: DH1 The Inquisitor's Handbook, p. 162 (described under “Naval Shotcannon”)_

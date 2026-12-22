@@ -140,12 +140,81 @@ def _restore_ligature_order(glyphs: list[dict]) -> list[dict]:
     return out
 
 
-def extract_page(page, zones: list[dict] | None = None) -> tuple[list[dict], dict]:
+def rejoin_split_lines(blocks: list[dict], overlap: bool) -> int:
+    """Some PDFs cut one printed line into two text blocks, even inside a word ("dates b" | "ack to the", RT Into the
+    Storm p112), and the second part then landed after the rest of the paragraph. A line that starts exactly where
+    a line of another block ends, on the same baseline and in the same size, goes back into that block. With
+    `overlap`, the parts may also share letters printed in both ("human" | "ns). The head"); GlyphDeduper drops the copy.
+    Returns the number of lines moved; extract_book() keeps the result only on pages where it reads better. Pages with
+    ghost layers (hundreds of overlapping fragments, DH1 Heed the Higher Call) are left alone: joining makes them worse."""
+    def ends(ln):
+        chars = [(c, s["size"]) for s in ln["spans"] for c in s["chars"]]
+        return (chars[0], chars[-1], chars) if chars and abs(ln["dir"][1]) <= 0.05 and ln["dir"][0] > 0 else None
+    lines = [(b, ln, e) for b in blocks if b.get("type") == 0 for ln in b["lines"] if (e := ends(ln))]
+    if len(lines) > 300:
+        return 0
+    moved = 0
+    home = {id(ln): b for b, ln, _ in lines}
+    def follows(c, n, prev) -> bool:
+        """glyph c (first of a line of n glyphs) continues the line `prev`"""
+        end = prev[-1][0]
+        if abs(c["bbox"][0] - end["bbox"][2]) <= 0.7 and prev[0][0]["bbox"][0] < c["bbox"][0]:
+            return True
+        return overlap and any(q["c"] == c["c"] and q["c"].strip() and abs(q["bbox"][0] - c["bbox"][0]) <= 0.3
+                   for q, _ in prev[-3:]) and (len(prev) < n or prev[0][0]["bbox"][0] < c["bbox"][0] - 1)
+
+    def mixed(ln, c, size, chars) -> bool:
+        """a line beside a drop cap, or part of small caps (two sizes on one baseline): overlap joins scramble these"""
+        if any(abs(s - size) > 0.3 for _, s in chars):
+            return True
+        x0, x1, y = ln["bbox"][0], ln["bbox"][2], c["origin"][1]
+        for _, o, ((c2, s2), _, _) in lines:
+            if abs(s2 - size) > 0.3 and (abs(o["bbox"][2] - x0) <= 1 or abs(o["bbox"][0] - x1) <= 1) \
+                    and (abs(c2["origin"][1] - y) <= 0.6 or s2 > 2 * size and o["bbox"][1] < y < o["bbox"][3]):
+                return True
+        return False
+
+    for b, ln, ((c, size), _, chars) in sorted(lines, key=lambda t: t[1]["bbox"][0]):
+        if overlap and mixed(ln, c, size, chars):
+            continue
+        for b2, ln2, (_, (p, size2), prev) in lines:
+            if home[id(ln2)] is not home[id(ln)] and abs(p["origin"][1] - c["origin"][1]) <= 0.6 \
+                    and abs(size - size2) <= 0.3 and follows(c, len(chars), prev):
+                src, dst = home[id(ln)], home[id(ln2)]
+                src["lines"] = [x for x in src["lines"] if x is not ln]
+                dst["lines"].append(ln)
+                for x in (src, dst):
+                    if x["lines"]:
+                        bb = [y["bbox"] for y in x["lines"]]
+                        x["bbox"] = (min(v[0] for v in bb), min(v[1] for v in bb), max(v[2] for v in bb), max(v[3] for v in bb))
+                home[id(ln)] = dst
+                moved += 1
+                break
+    return moved
+
+
+def broken_text(blocks: list[dict], vocab: set[str]) -> int:
+    """How broken a page's text is: words the book doesn't use elsewhere, stray single letters, and blocks that start
+    or stop in mid-sentence."""
+    n = 0
+    for b in blocks:
+        text = " ".join(b.get("lines", [])).strip()
+        if not text:
+            continue
+        n += sum(1 for w in re.findall(r"[A-Za-z’']+", text)
+                 if (w not in ("a", "A", "I") if len(w) == 1 else w.lower() not in vocab))
+        n += text[0].islower()
+        n += text[-1] not in ".!?:”\")"
+    return n
+
+
+def extract_page(page, zones: list[dict] | None = None, join: str = "") -> tuple[list[dict], dict]:
     """Return (blocks, stats). Each block: {bbox, text_lines:[str], size, bold}.
 
     zones: structured tables on this page (from extract_tables.py). Glyphs on a table's baselines inside its
     x-range are dropped, and a placeholder block {"table": index} is put at the table's top-left, so the
     renderer writes a markdown table there instead of the flattened row text.
+    join: "", "abut" or "overlap" (rejoin_split_lines).
     """
     dedup = GlyphDeduper(DUP_TOL)
     stats = {"glyphs": 0, "dup_dropped": 0, "rotated_dropped": 0, "table_dropped": 0}
@@ -161,6 +230,7 @@ def extract_page(page, zones: list[dict] | None = None) -> tuple[list[dict], dic
     # TEXTFLAGS_TEXT = defaults incl. MEDIABOX_CLIP (drops off-page slug text), CID_FOR_UNKNOWN_UNICODE and
     # PRESERVE_LIGATURES (ﬁ/ﬂ kept as one glyph; clean() expands), without image blocks.
     raw = page_rawdict(page, fitz.TEXTFLAGS_TEXT)
+    stats["joined"] = rejoin_split_lines(raw["blocks"], join == "overlap") if join else 0
     for b in raw["blocks"]:
         if b.get("type") != 0:
             continue
@@ -575,6 +645,19 @@ def extract_book(job: dict) -> dict:
             for k in totals:
                 totals[k] += st[k]
             all_blocks.append((p, blocks, page_tables))
+        seen: dict[str, int] = {}
+        for _, blocks, _ in all_blocks:
+            for b in blocks:
+                for w in re.findall(r"[A-Za-z’']+", " ".join(b.get("lines", []))):
+                    seen[w.lower()] = seen.get(w.lower(), 0) + 1
+        known = {w for w, c in seen.items() if c >= 3}
+        for i, (p, blocks, page_tables) in enumerate(all_blocks):
+            best = broken_text(blocks, known)
+            for join in ("abut", "overlap"):
+                alt, st = extract_page(p, [t["zone"] for t in page_tables], join)
+                if st["joined"] and (score := broken_text(alt, known)) < best:
+                    best = score
+                    all_blocks[i] = (p, alt, page_tables)
         # body font size = most common block size, weighted by text length
         weight: dict[float, int] = {}
         for _, blocks, _ in all_blocks:

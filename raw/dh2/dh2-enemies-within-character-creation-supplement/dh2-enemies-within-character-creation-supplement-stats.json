@@ -1,8 +1,8 @@
 {
  "slug": "dh2-enemies-within-character-creation-supplement",
  "pages": 8,
- "chars": 16697,
- "avg_chars": 2087,
+ "chars": 16709,
+ "avg_chars": 2088,
  "empty_pages": [
   1
  ],
@@ -12,9 +12,10 @@
  "rotated_dropped": 0,
  "table_dropped": 0,
  "running_dropped": 6,
+ "drop_caps": 0,
  "tables_rendered": 0,
  "lig_joins": 0,
  "dup_ratio": 0.0,
- "seconds": 1.2,
+ "seconds": 0.5,
  "error": null
 }

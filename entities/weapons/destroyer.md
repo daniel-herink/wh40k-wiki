@@ -21,6 +21,8 @@ class: ["Pistol"]
 
 ## Description
 
-Class: Pistol (Flame) A weapon produced only to order by special commission by the artisan-masters of Cadence, the Destroyer is a highly advanced pattern of hand flamer that uses force-compression technology similar to that of a plasma weapon to create a superheated thermal-incandescent blast that burns far hotter and with greater fuel efficiency than that of a usual flamer. If the stories are to be believed, the first commissioner of this weapon was none other than the legendary Ordo Xenos Inquisitor Ark- Ashten, although this is likely to be apocryphal.
+**Class:** Pistol (Flame)
+
+A weapon produced only to order by special commission by the artisan-masters of Cadence, the Destroyer is a highly advanced pattern of hand flamer that uses force-compression technology similar to that of a plasma weapon to create a superheated thermal-incandescent blast that burns far hotter and with greater fuel efficiency than that of a usual flamer. If the stories are to be believed, the first commissioner of this weapon was none other than the legendary Ordo Xenos Inquisitor Ark- Ashten, although this is likely to be apocryphal.
 
 _Source: DH1 The Inquisitor's Handbook, p. 112 (described under “Cadence Promethium “Destroyer” Incineration Device”)_

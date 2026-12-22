@@ -414,11 +414,21 @@ def stats_table(item, book_meta, cols_all) -> list[str]:
 RUNIN_LABEL_RE = re.compile(r"(?<=[.!?:])\s+((?:[A-Z][\w'’-]*\s){0,3}[A-Z][\w'’-]*):\s+(?=[A-Z])")
 
 
+# "Class: Basic (SP) The Creed-9 is a compact autogun…": DH1 Inquisitor's Handbook prints the class on its own line
+_CLS = r"(?:Pistol|Basic|Heavy|Melee|Thrown|Exotic|Mounted)(?: \([^)]*\))?"
+CLASS_LINE_RE = re.compile(rf"Class: ({_CLS}(?:(?:,| or| and|, or) {_CLS})*)\s+(?=\S)")
+
+CLASS_INLINE = r"**Class:** \1. "   # the same inside a one-paragraph category note
+
+
 def desc_lines(text: str) -> list[str]:
     """Description paragraph -> markdown lines. A run-in list ("Common pouches include: Clip Pouch: Holds two…
     Medicae Pouch: Contains…", DW Rites of Battle Astartes Combat Webbing) becomes a bullet list with bold labels,
     so it reads as the book's list and isn't mistaken for another item's text. Needs an intro sentence ending in
     ':' and at least three labels; anything else stays one paragraph, verbatim."""
+    cls = CLASS_LINE_RE.match(text)
+    if cls:       # kept, not dropped: the weapon group in brackets isn't in the stats table
+        return [f"**Class:** {cls.group(1)}", ""] + desc_lines(text[cls.end():])
     ms = list(RUNIN_LABEL_RE.finditer(text))
     if len(ms) < 3 or not text[:ms[0].start()].rstrip().endswith(":"):
         return [text]
@@ -446,7 +456,7 @@ def category_notes(apps, book_meta) -> list[str]:
                 notes.append({"head": display_heading(c["heading"]), "ref": ref, "text": c["text"], "also": []})
     out = []
     for n in notes:
-        out += [f"**{n['head']}** ({n['ref']}): {n['text']}"
+        out += [f"**{n['head']}** ({n['ref']}): {CLASS_LINE_RE.sub(CLASS_INLINE, n['text'], count=1)}"
                 + (f" _Same text in: {'; '.join(n['also'])}._" if n["also"] else ""), ""]
     return out
 

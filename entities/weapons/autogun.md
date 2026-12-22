@@ -88,6 +88,8 @@ _Source: DH2 Core Rulebook, p. 156_
 
 ### Description
 
-Class: Basic (SP) This weapon is popular with PDF forces across the sector, where the simple setting (one shot or full automatic) fits better with the generally less well-trained soldiers. The larger magazine size helps keep up with the higher rate of shooting.
+**Class:** Basic (SP)
+
+This weapon is popular with PDF forces across the sector, where the simple setting (one shot or full automatic) fits better with the generally less well-trained soldiers. The larger magazine size helps keep up with the higher rate of shooting.
 
 _Source: DH1 The Inquisitor's Handbook, p. 176 (described under “Alcher Mark IV Combat Autogun”)_

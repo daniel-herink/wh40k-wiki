@@ -43,7 +43,9 @@ _Source: DH1 Ascension, p. 139 (described under “Cadian-pattern Hellgun and He
 
 #### Dark Heresy (1st ed.)
 
-Class: Basic (Las) or Pistol (Las) Utilising advanced techniques of manufacture and internal gyro-stabilisation, high power “hellguns” are the chosen weapons of the elite Inquisitorial Stormtroopers and Imperial Guard grenadier forces. Costly and difficult to manufacture, the primary source for these weapons in the Calixis Sector is the Takara Fane of Gunmetal City. Hellguns are far more energy-hungry than standard las weapons and fed from power capacitor backpack units. They may use standard las weapon charge packs, but consume four charges per shot.
+**Class:** Basic (Las) or Pistol (Las)
+
+Utilising advanced techniques of manufacture and internal gyro-stabilisation, high power “hellguns” are the chosen weapons of the elite Inquisitorial Stormtroopers and Imperial Guard grenadier forces. Costly and difficult to manufacture, the primary source for these weapons in the Calixis Sector is the Takara Fane of Gunmetal City. Hellguns are far more energy-hungry than standard las weapons and fed from power capacitor backpack units. They may use standard las weapon charge packs, but consume four charges per shot.
 
 _Source: DH1 The Inquisitor's Handbook, p. 173_
 
@@ -83,6 +85,8 @@ _Source: RT Core Rulebook, p. 120 (described under “Hellpistol & Hellgun (Luci
 
 ### Description
 
-Class: Basic (Las) Dating back to the Skitarii cohorts that joined in the Angevin Crusade to conquer the Calixis Sector, this pattern of high-power, rapid discharge lasweapon remains unchanged as the standard armament of the elite Skitarii Secutor squads. As well as delivering a larger charge, hellgun blasts are more focused than those of a lasgun and capable of easily punching through light armour, inflicting distinctive “through-and-through” burn wounds on their victims. These matte-black weapons receive energy from a power capacitor usually attached to the backpack of the Secutor’s carapace armour, but can use standard lasgun power packs if needed, although they will only get twelve shots from a pack before exhausting it. The D’laku hellgun as an availability of Scarce in the Lathe system and Very Rare on other Forge Worlds.
+**Class:** Basic (Las)
+
+Dating back to the Skitarii cohorts that joined in the Angevin Crusade to conquer the Calixis Sector, this pattern of high-power, rapid discharge lasweapon remains unchanged as the standard armament of the elite Skitarii Secutor squads. As well as delivering a larger charge, hellgun blasts are more focused than those of a lasgun and capable of easily punching through light armour, inflicting distinctive “through-and-through” burn wounds on their victims. These matte-black weapons receive energy from a power capacitor usually attached to the backpack of the Secutor’s carapace armour, but can use standard lasgun power packs if needed, although they will only get twelve shots from a pack before exhausting it. The D’laku hellgun as an availability of Scarce in the Lathe system and Very Rare on other Forge Worlds.
 
 _Source: DH1 The Inquisitor's Handbook, p. 134 (described under “D’laku Crusade-Pattern Hellgun”)_

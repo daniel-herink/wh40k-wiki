@@ -27,4 +27,4 @@ _Source: RT intothestorm, p. 112_
 
 ## Category notes
 
-**Solid Projectile Weapons** (RT intothestorm, p. 112): The technology for solid projectile weapons dates b earliest history of ancient Terra and beyond. ack to the
+**Solid Projectile Weapons** (RT intothestorm, p. 112): The technology for solid projectile weapons dates back to the earliest history of ancient Terra and beyond.

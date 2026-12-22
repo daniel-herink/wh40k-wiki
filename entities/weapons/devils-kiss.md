@@ -21,6 +21,8 @@ class: ["Melee"]
 
 ## Description
 
-Class: Melee (Primitive) The Devil’s Kiss is a long narrow blade that is quenched in blood during forging and sharpened only along the last five centimetres, leading to the needle-like tip. In the cities of Landunder, the Devil’s Kiss is also the name of a blade clan notorious for quiet and subtle killing, their victims bleeding out from a single, almost invisible, puncture wound. It is said that unless you are learning the fatal tricks of the clan, you will never see this deadly blade except with your own blood wetting it.
+**Class:** Melee (Primitive)
+
+The Devil’s Kiss is a long narrow blade that is quenched in blood during forging and sharpened only along the last five centimetres, leading to the needle-like tip. In the cities of Landunder, the Devil’s Kiss is also the name of a blade clan notorious for quiet and subtle killing, their victims bleeding out from a single, almost invisible, puncture wound. It is said that unless you are learning the fatal tricks of the clan, you will never see this deadly blade except with your own blood wetting it.
 
 _Source: DH1 The Inquisitor's Handbook, p. 124 (described under ““Devil’s Kiss” Landrian Stiletto”)_

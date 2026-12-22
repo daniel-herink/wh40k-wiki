@@ -78,6 +78,8 @@ _Source: DH2 Core Rulebook, p. 157_
 
 ### Description
 
-Class: Pistol (SP) Awarded by many Calixian regiments as a commendation for the lower ranks, pistols of this type were first taken as battlefield trophies during the Second Insurrection of Cantus centuries ago. Relics from that fabled war are highly valued, but most Guard veterans are content with a more modern copy, awarded as they are for valour in the face of the foe.
+**Class:** Pistol (SP)
+
+Awarded by many Calixian regiments as a commendation for the lower ranks, pistols of this type were first taken as battlefield trophies during the Second Insurrection of Cantus centuries ago. Relics from that fabled war are highly valued, but most Guard veterans are content with a more modern copy, awarded as they are for valour in the face of the foe.
 
 _Source: DH1 The Inquisitor's Handbook, p. 176 (described under “Dorcas Pattern Trophy Stub Automatic”)_

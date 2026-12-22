@@ -3,7 +3,7 @@ title: "Phobos Stubber"
 slug: phobos-stubber
 type: weapon
 created: 2026-12-18
-updated: 2026-12-21
+updated: 2026-12-22
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -21,6 +21,8 @@ class: ["Pistol"]
 
 ## Description
 
-Class: Pistol (SP) Found across the length and breadth of the Imperium and no doubt predating its founding in design, these cheap stub automatics are turned out locally in the tens of thousands by both the Fane of Doru in Gunmetal City and by the Belasco Deathworks on Malfi (where it is known as a “rake” in local parlance) and exported across the sector. This commonplace pistol can be found everywhere from the stalls of underhive scav-traders, to frontier mining camps and Administratum supply depots (where it goes by the nickname of the “Sigma-9”, after the opening code-line of the relevant requisitioning forms needed for an adept to get hold of one).
+**Class:** Pistol (SP)
+
+Found across the length and breadth of the Imperium and no doubt predating its founding in design, these cheap stub automatics are turned out locally in the tens of thousands by both the Fane of Doru in Gunmetal City and by the Belasco Deathworks on Malfi (where it is known as a “rake” in local parlance) and exported across the sector. This commonplace pistol can be found everywhere from the stalls of underhive scav-traders, to frontier mining camps and Administratum supply depots (where it goes by the nickname of the “Sigma-9”, after the opening code-line of the relevant requisitioning forms needed for an adept to get hold of one).
 
 _Source: DH1 The Inquisitor's Handbook, p. 117_

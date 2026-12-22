@@ -23,7 +23,9 @@ class: ["Melee"]
 
 ## Description
 
-Class: Melee (Shock) The officer’s cutlass is a standard variation on the basic cutlass sword and it sees use in almost every vessel in the sector. In close-quarters fighting, the heavy metal guard is often used as an offensive weapon in its own right as the armoured shell can provide a powerful punch. Many ship’s officers and ratings heighten this effect by incorporating a shock generator in the guard, so that, when hit, an opponent is felled by both the electrical shock as well as the solid impact. Chartist captains and other higher rankings use even more lethal versions, strengthening their blades with power fields. The statistics shown on Table 5-7: Void Melee Weapons is for the Shock version.
+**Class:** Melee (Shock)
+
+The officer’s cutlass is a standard variation on the basic cutlass sword and it sees use in almost every vessel in the sector. In close-quarters fighting, the heavy metal guard is often used as an offensive weapon in its own right as the armoured shell can provide a powerful punch. Many ship’s officers and ratings heighten this effect by incorporating a shock generator in the guard, so that, when hit, an opponent is felled by both the electrical shock as well as the solid impact. Chartist captains and other higher rankings use even more lethal versions, strengthening their blades with power fields. The statistics shown on Table 5-7: Void Melee Weapons is for the Shock version.
 
 _Source: DH1 The Inquisitor's Handbook, p. 163_
 

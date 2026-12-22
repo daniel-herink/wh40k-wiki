@@ -37,7 +37,9 @@ aliases: ["M34 Autocannon"]
 
 ### Description
 
-Class: Heavy (SP) An autocannon is a very brutal weapon, noisy and hard to control in action, and requires a team of two operators (firer and loader) for effective use. Autocannons use cased, explosive shells fired at a high rate to destroy their target. On the battlefield they provide excellent infantry support.
+**Class:** Heavy (SP)
+
+An autocannon is a very brutal weapon, noisy and hard to control in action, and requires a team of two operators (firer and loader) for effective use. Autocannons use cased, explosive shells fired at a high rate to destroy their target. On the battlefield they provide excellent infantry support.
 
 _Source: DH1 The Inquisitor's Handbook, p. 176_
 

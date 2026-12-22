@@ -88,6 +88,8 @@ _Source: DH2 Core Rulebook, p. 156_
 
 ### Description
 
-Class: Pistol (SP) Produced by the Fane of Orthlack in Gunmetal City, the “Thollos” or “Tholl” has long been a popular backup weapon for line officers in Calixian Guard units, who favour its stopping power over most regulation sidearms. Indeed, so common has the practice of carrying one become that many old military families often present their sons and daughters with a commemoratively inscribed Thollos to mark their first commission.
+**Class:** Pistol (SP)
+
+Produced by the Fane of Orthlack in Gunmetal City, the “Thollos” or “Tholl” has long been a popular backup weapon for line officers in Calixian Guard units, who favour its stopping power over most regulation sidearms. Indeed, so common has the practice of carrying one become that many old military families often present their sons and daughters with a commemoratively inscribed Thollos to mark their first commission.
 
 _Source: DH1 The Inquisitor's Handbook, p. 176 (described under “Orthlack Mark IV Thollos Autopistol”)_

@@ -537,7 +537,7 @@ Before a captain orders his ship to enter the Warp, his Navigator must perform a
 
 If any of the dice the Navigator rolls for his Psyniscience Test result in a 9, the Navigator senses a Warp storm brewing nearby. The captain can decide to purify the vessel with sigils and alchemical incense to prepare it against the wrath of the Sea of Souls, which this takes 1d5 days. If the captain insists on translation without these precautions, the vessel translates in the fury of a Warp storm (see page 29). After any purification rites, the Navigator must again read the auspices.
 
-ERS]V#¶$+?RgZXRe`c»d6deZ^ReV`W 5fcRe Z`_
+ERS]V#¶$+?RgZXRe`c»d6deZ^ReV`W 5fcReZ`_
 
 #### NAVIGATOR CLAN RITUALS
 
@@ -3658,7 +3658,7 @@ feeble state prior to their complete defeat. Nurgle’s Embrace is a wasting dis
 
 Prerequisites: Daemonic Trait Focus Power Time: Half Action Focus Power Test: Willpower Range: 20m x Psy Rating Sustained: No Some Daemons are capable of inflicting the twisting nature of the Warp directly upon their material targets. Those subjected to such attacks may become dramatically transformed by the Warp energy that wreathes them. Often, such an attack may appear as a searing blast of Warp-flame, symbolic of the many-coloured fires of Tzeentch. The Daemon activates this Technique by selecting a target within range and making a Focus Power Test. The attack deals 1d10 Energy Damage with a Pen of 5, plus an additional 1d10 Energy Damage per two Degrees of Success on the Focus Power Test. Any living creature affected by the Technique must immediately make a Challenging (+0)
 
-ERS]V&¶""+7ZcVd`WCVgV] Re Z`_EcR_dW`c^ReZ`
+ERS]V&¶""+7ZcVd`WCVgV] Re Z`_EcR_dW`c^ReZ`_d
 
 Psy Rating Extent of Mental Change 1–2 Mi nor preference, e.g. eat in g habit, common stylistic choice. 3–4 St rong preference, e.g. attitude s towards others , philosophical outlook. 5–6 Priority, e.g. goals, plans, vis ceral reactions. 7–8 Deep seated value, e.g. allegiance, ingrained cultural nature. 9+ Core Belief, e.g. faith, dreams, desires.
 
@@ -3669,8 +3669,6 @@ Toughness Test. Failure indicates that the target gains 1d5 Corruption Points, p
 #### FIRES OF REVELATION
 
 Prerequisites: Daemonic Trait Focus Power Time: Full Action Focus Power Test: Opposed Willpower Range: 2m x Psy Rating Sustained: No Those who put their trust in the Warp are constantly compelled to draw others under its influence. This strategy is as fundamental to the nature of mortal cultists as it is to the most powerful Daemonic entities. Some of these beings are capable of using their Warp-spawned powers to twist mortal minds into completely new systems of belief. By exploiting their inherently psychic nature, they can delicately manipulate an individual’s core personality so that it assumes an entirely new outlook, sometimes without their subject’s knowledge. The Daemon selects a target and makes a Focus Power Test. On success, the Daemon is able to dominate the target’s thoughts and alter some aspect of their belief system. The severity of this change is directly proportionate to the Psy Rating of the Daemon (see Table 5–11: Fire of Revelation Transformations). On 3+ Degrees of Success, the subject does not realise that the change in beliefs has occurred. If a character with Fate Points falls under the sway of this power, he may “burn” a Fate Point to permanently remove the Daemon’s mystical influence over him. If he does so, he also becomes immune to any future uses of this power by the same Daemon.
-
-_d
 
 <!-- page 144 -->
 

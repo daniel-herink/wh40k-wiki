@@ -98,6 +98,8 @@ _Source: OW Hammer of The Emperor, p. 114 (described under “Hades-pattern Mkii
 
 ### Description
 
-Class: Basic (Flamer) Purely a terror weapon, the Nightfire uses refined promethium blended with toxic chemicals. Used only by specialist assault troops in full protective gear, it not only burns but also poisons the surrounding air with noxious smoke. Foes who manage to survive the initial flames find themselves gasping for air once the toxins reach their lungs.
+**Class:** Basic (Flamer)
+
+Purely a terror weapon, the Nightfire uses refined promethium blended with toxic chemicals. Used only by specialist assault troops in full protective gear, it not only burns but also poisons the surrounding air with noxious smoke. Foes who manage to survive the initial flames find themselves gasping for air once the toxins reach their lungs.
 
 _Source: DH1 The Inquisitor's Handbook, p. 173 (described under “Voss Pattern Nightfire Flamer”)_

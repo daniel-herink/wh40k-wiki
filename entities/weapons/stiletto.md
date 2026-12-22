@@ -3,7 +3,7 @@ title: "Stiletto"
 slug: stiletto
 type: weapon
 created: 2026-12-18
-updated: 2026-12-21
+updated: 2026-12-22
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -21,6 +21,8 @@ class: ["Melee"]
 
 ## Description
 
-Class: Melee (Primitive) A long dagger equipped with a narrow blade, stilettos are designed for easy concealment and also for driving deep into the flesh to pierce vital organs. A stiletto is not designed for prolonged combats, but rather to give the wielder a chance to eliminate his foe quickly and quietly. Stilettos are found throughout feudal worlds, especially in places where heavy armour sees widespread use, since these weapons are capable of slipping between heavy plates to reach the tender flesh within.
+**Class:** Melee (Primitive)
+
+A long dagger equipped with a narrow blade, stilettos are designed for easy concealment and also for driving deep into the flesh to pierce vital organs. A stiletto is not designed for prolonged combats, but rather to give the wielder a chance to eliminate his foe quickly and quietly. Stilettos are found throughout feudal worlds, especially in places where heavy armour sees widespread use, since these weapons are capable of slipping between heavy plates to reach the tender flesh within.
 
 _Source: DH1 The Inquisitor's Handbook, p. 100_

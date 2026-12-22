@@ -1099,9 +1099,9 @@ Theomancer Advances
 
 Once per Game Session, the Psyker may read the portents of the Emperor's Tarot. This requires a psychic power roll with a Threshold of 12. Should he succeed, the character has divined the truth of a situation, reading the strands of time to see a fragment of the future and past at once. The character may make a single Common Lore, Scholastic Lore, or Forbidden Lore Test treating the Skill as trained. If the Acolyte has the Skill trained he may instead reroll the Test if failed. The character is also prone to visions of the future during his use of the Emperor's Tarot and the GM may wish to seed prophetic glimpses into the use of this psychic power.
 
-Name Cost Type Prerequisites Deceive 100 Skill — Psyniscience +10 100 Skill Psyniscience Psyniscience +20 200 Skill Psyniscience +10 Forbidden Lore (Psyker) +10 100 Skill Forbidden Lore (Psyker) Logic 100 Skill — Medicae 100 Skill — Search 100 Skill — Search +10 100 Skill Search Psy Rating 3 200 Talent Psy Rating 2 Discipline Focus (Divination) 200 Talent Psy Rating 3 Emperor's Tarot 200 Talent — F i h 200 T l I 30
+Name Cost Type Prerequisites Deceive 100 Skill — Psyniscience +10 100 Skill Psyniscience Psyniscience +20 200 Skill Psyniscience +10 Forbidden Lore (Psyker) +10 100 Skill Forbidden Lore (Psyker) Logic 100 Skill — Medicae 100 Skill — Search 100 Skill — Search +10 100 Skill Search Psy Rating 3 200 Talent Psy Rating 2 Discipline Focus (Divination) 200 Talent Psy Rating 3 Emperor's Tarot 200 Talent — Foresi ght 200 T alent Int 30
 
-oresgt aent nt Psychic Power (Personal Augury) 200 Talent — Power Well 200 Talent Psy Rating 2
+Psychic Power (Personal Augury) 200 Talent — Power Well 200 Talent Psy Rating 2
 
 <!-- page 63 -->
 

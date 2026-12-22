@@ -83,9 +83,13 @@ elcome, Acolytes, to the Dark Heresy Enemies Within Character Creation Supplemen
 
 W
 
-These tables on the following pages can provide additional inspiration to players to flesh out minor personal details for their Acolytes, such as appearance and minor physical peculiarities, special homeworld beliefs, and mementos from their lives before joining a warband in service to an Inquisitor. Players are encouraged to explore using these as launching points to create additional narrative for their characters’ upbringing and prior service, such as lost loved ones, cherished childhood memories, pivotal encounters, and other events that helped shape them into the persons they are now. Appearance
+These tables on the following pages can provide additional inspiration to players to flesh out minor personal details for their Acolytes, such as appearance and minor physical peculiarities, special homeworld beliefs, and mementos from their lives before joining a warband in service to an Inquisitor. Players are encouraged to explore using these as launching points to create additional narrative for their characters’ upbringing and prior service, such as lost loved ones, cherished childhood memories, pivotal encounters, and other events that helped shape them into the persons they are now.
 
-Appearance encompasses all of a Player Character’s outer traits, such as build, age, colouration, and physical quirks. While it is fun to randomly generate an appearance, players should feel free to alter any rolls on these tables as desired, or even make up new own entries based on the locales or situations that are part of the Acolyte’s origins. Build
+#### Appearance
+
+Appearance encompasses all of a Player Character’s outer traits, such as build, age, colouration, and physical quirks. While it is fun to randomly generate an appearance, players should feel free to alter any rolls on these tables as desired, or even make up new own entries based on the locales or situations that are part of the Acolyte’s origins.
+
+#### Build
 
 d100 Roll Description Male Female
 

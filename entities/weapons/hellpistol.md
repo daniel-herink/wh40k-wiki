@@ -42,7 +42,9 @@ _Source: DH1 Ascension, p. 139 (described under “Cadian-pattern Hellgun and He
 
 #### Dark Heresy (1st ed.)
 
-Class: Basic (Las) or Pistol (Las) Utilising advanced techniques of manufacture and internal gyro-stabilisation, high power “hellguns” are the chosen weapons of the elite Inquisitorial Stormtroopers and Imperial Guard grenadier forces. Costly and difficult to manufacture, the primary source for these weapons in the Calixis Sector is the Takara Fane of Gunmetal City. Hellguns are far more energy-hungry than standard las weapons and fed from power capacitor backpack units. They may use standard las weapon charge packs, but consume four charges per shot.
+**Class:** Basic (Las) or Pistol (Las)
+
+Utilising advanced techniques of manufacture and internal gyro-stabilisation, high power “hellguns” are the chosen weapons of the elite Inquisitorial Stormtroopers and Imperial Guard grenadier forces. Costly and difficult to manufacture, the primary source for these weapons in the Calixis Sector is the Takara Fane of Gunmetal City. Hellguns are far more energy-hungry than standard las weapons and fed from power capacitor backpack units. They may use standard las weapon charge packs, but consume four charges per shot.
 
 _Source: DH1 The Inquisitor's Handbook, p. 173_
 

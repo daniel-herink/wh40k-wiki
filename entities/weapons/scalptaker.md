@@ -21,6 +21,8 @@ class: ["Pistol"]
 
 ## Description
 
-Class: Pistol (SP) An enviable example of robust and utilitarian design, the Scalptaker is a fantastically reliable pistol, firing true after almost any amount of abuse and mistreatment. This fact is not lost on professional fighters, frightened hivers and frontier colonists alike, who often choose the Scalptaker as a backup sidearm over more powerful pistols for this very reason. However, in the depths of the Infernis on Gunmetal, where the Scalptaker is made, the average ganger seeks to carry almost anything else, as its ubiquity brands it a “hab-proles” gun in their eyes and an object of some quite unfounded derision.
+**Class:** Pistol (SP)
+
+An enviable example of robust and utilitarian design, the Scalptaker is a fantastically reliable pistol, firing true after almost any amount of abuse and mistreatment. This fact is not lost on professional fighters, frightened hivers and frontier colonists alike, who often choose the Scalptaker as a backup sidearm over more powerful pistols for this very reason. However, in the depths of the Infernis on Gunmetal, where the Scalptaker is made, the average ganger seeks to carry almost anything else, as its ubiquity brands it a “hab-proles” gun in their eyes and an object of some quite unfounded derision.
 
 _Source: DH1 The Inquisitor's Handbook, p. 119 (described under “Westingkrup Model 20 “Scalptaker” Stub Revolver”)_

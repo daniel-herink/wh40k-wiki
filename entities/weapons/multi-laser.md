@@ -29,7 +29,9 @@ aliases: ["M41 Multi-laser", "M41 Multilaser"]
 
 ### Description
 
-Class: Heavy (Las) A vehicle-mounted weapon, commonly found on the Chimera APC and the Sentinel Wealker, a multilaser’s rapid-pulse configuration allows a multitude of shots to be fired in bursts. While much less powerful than lascannon, they offer a high sustained rate of fire that makes them excellent as suppression and antipersonnel weapons.
+**Class:** Heavy (Las)
+
+A vehicle-mounted weapon, commonly found on the Chimera APC and the Sentinel Wealker, a multilaser’s rapid-pulse configuration allows a multitude of shots to be fired in bursts. While much less powerful than lascannon, they offer a high sustained rate of fire that makes them excellent as suppression and antipersonnel weapons.
 
 _Source: DH1 The Inquisitor's Handbook, p. 174_
 

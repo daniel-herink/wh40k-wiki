@@ -23,7 +23,9 @@ class: ["Melee"]
 
 ## Description
 
-Class: Melee (Primitive) Although principally an agri-tool, scythes have a history of “double duty” as weapons. Generally, they are far from practical in this respect, being unwieldy and ineffective against all but the most inexperienced opponents. Instead, scythes find their most common use as props in rituals or to convey a specific image. For instance, Inquisitor Gard Justarcker of the Callixian Conclave is known to wield a scythe wreathed in red, crackling energy bands.
+**Class:** Melee (Primitive)
+
+Although principally an agri-tool, scythes have a history of “double duty” as weapons. Generally, they are far from practical in this respect, being unwieldy and ineffective against all but the most inexperienced opponents. Instead, scythes find their most common use as props in rituals or to convey a specific image. For instance, Inquisitor Gard Justarcker of the Callixian Conclave is known to wield a scythe wreathed in red, crackling energy bands.
 
 _Source: DH1 The Inquisitor's Handbook, p. 99_
 

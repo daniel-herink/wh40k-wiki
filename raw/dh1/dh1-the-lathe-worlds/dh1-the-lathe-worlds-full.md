@@ -3126,9 +3126,7 @@ All but one of the cells are empty, though even these contain stains and scraps 
 
 Ballis Aleene provides the Game Master with a useful means of making the players aware of any information they may have missed or misinterpreted. Too much exposition can make the players feel as if their efforts are secondary to the plot, so GMs are encouraged to roleplay any conversations and to resolve them with an Interaction Test (see page 230 of the DARK HERESY Core rulebook) to ascertain how much information is gleaned. Appropriate tests include Charm, Deceive, Command, and Interrogation. The Navigator begins the conversion at Disdainful/Resentful/Suspicious/Brave, meaning the test is Difficult (–10). Each time a Test is failed, he gets one level harder to interact with. Each time one is passed, reference Table 4–2 Navigator Interaction and the Degrees of Success to determine the information gleaned.
 
-ERS] V%¶#+ ?RgZXRe`c:_
-
-eVcRTeZ `_
+ERS] V%¶#+ ?RgZXRe`c:_eVcRTeZ `_
 
 Degree Conseque nce of Suc cess
 
@@ -3138,33 +3136,27 @@ Hundreds of guardians and sentries of all types are tasked with protecting Ø-77
 
 "$%
 
-The Naviga tor gets 1 Interact wit h. Test
+The Naviga tor gets one level easier to 1 Interact wit h. Test again.
 
-one level easier to again. es about the Hereteks Mankind should leave more speci fic than that. s the Acolytes with a
-
-Aleene ran ts and rav de lving into things well alone, but is no
+Aleene ran ts and raves about the Hereteks de lving into things Mankind should leave well alone, but is no more speci fic than that.
 
 2
 
-The Navi gator fixe wi ld stare , and war is soon to be torn w
+The Navi gator fixes the Acolytes with a wi ld stare , and warns them that the Warp is soon to be torn wide open.
 
 3
 
-ns them that the Warp ide open. ane clarity, th e in great de pths tha t empting to create their
+Ov erco me with insane clarity, th e Navi gator explains the Hereteks are attempting to create their own version of the
 
-Ov erco me with ins Navi gator explains the Hereteks are att own version of the
+in great de pths tha t
 
 4
 
-Light of the Em peror. er certainty that the
+Light of the Em peror.
 
-Aleene sees with utt Brotherhoo d of Stee by the Ruinous Pow stopped lest their ac millions of souls acr
-
-l is being manipulated ers, and must be tions endanger countless
+Aleene sees with utter certainty that the Brotherhoo d of Steel is being manipulated by the Ruinous Powers, and must be stopped lest their actions endanger countless millions of souls across the Lathes System.
 
 5 or more
-
-oss the Lathes System.
 
 <!-- page 136 -->
 

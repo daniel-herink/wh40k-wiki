@@ -110,7 +110,9 @@ _Source: OW Hammer of The Emperor, p. 112 (described under “Lucius-pattern No.
 
 ### Description
 
-Class: Basic (Las) Standard issue for many Imperial Guard regiments across the Imperium since M.36, the blocky MK III lasgun is a remarkably robust and easy to use weapon. Legendarily able to stand up to any amount of abuse and keep firing, the “Guardsman’s Friend” as the Uplifting Primer calls it, is respected over more powerful shoulder arms for its practicality and extreme reliability in almost any condition. The Mars pattern is produced in great numbers on Scintilla and Malfiand is the standard armament of most Calixian Guard regiments.
+**Class:** Basic (Las)
+
+Standard issue for many Imperial Guard regiments across the Imperium since M.36, the blocky MK III lasgun is a remarkably robust and easy to use weapon. Legendarily able to stand up to any amount of abuse and keep firing, the “Guardsman’s Friend” as the Uplifting Primer calls it, is respected over more powerful shoulder arms for its practicality and extreme reliability in almost any condition. The Mars pattern is produced in great numbers on Scintilla and Malfiand is the standard armament of most Calixian Guard regiments.
 
 _Source: DH1 The Inquisitor's Handbook, p. 174 (described under “Mars Pattern Mark III Short Lasgun”)_
 
@@ -122,7 +124,9 @@ _Source: DH1 The Inquisitor's Handbook, p. 174 (described under “Mars Pattern 
 
 ### Description
 
-Class: Basic (Las) An unusual pattern, the Roth “Lightning” has its ammunition plug set behind the trigger grip, allowing for a extended collimation barrel which provides greater ranges without increasing the overall size. Owing to their relative rarity, these weapons are often restricted to “sharpshooter” light infantry regiments and many are further modified into long las sniper rifles.
+**Class:** Basic (Las)
+
+An unusual pattern, the Roth “Lightning” has its ammunition plug set behind the trigger grip, allowing for a extended collimation barrel which provides greater ranges without increasing the overall size. Owing to their relative rarity, these weapons are often restricted to “sharpshooter” light infantry regiments and many are further modified into long las sniper rifles.
 
 _Source: DH1 The Inquisitor's Handbook, p. 174 (described under “Roth Pattern Lightning Lasgun”)_
 

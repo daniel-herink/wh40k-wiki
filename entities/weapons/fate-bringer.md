@@ -21,6 +21,8 @@ class: ["Pistol"]
 
 ## Description
 
-Class: Pistol (SP) This elegant and perfectly balanced stub revolver is a prime example of the kind of pistol commonly used to “settle affairs of honour” among the nobles of Sibellus and their off-world imitators. Deceptively simple in design and exquisitely well-made from the finest materials, the Fate Bringer is perfectly suited to its role as a duelling piece and also makes for a good target and assassination pistol, although its lack of clip capacity and slightly ungainly size make it a poor choice for real combat in the eyes of some.
+**Class:** Pistol (SP)
+
+This elegant and perfectly balanced stub revolver is a prime example of the kind of pistol commonly used to “settle affairs of honour” among the nobles of Sibellus and their off-world imitators. Deceptively simple in design and exquisitely well-made from the finest materials, the Fate Bringer is perfectly suited to its role as a duelling piece and also makes for a good target and assassination pistol, although its lack of clip capacity and slightly ungainly size make it a poor choice for real combat in the eyes of some.
 
 _Source: DH1 The Inquisitor's Handbook, p. 116 (described under “Khayer-Addin Forge “Fate Bringer” Long Pistol”)_

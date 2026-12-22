@@ -275,7 +275,9 @@ Using Inquisitorial Powers Sidebar (page 5): Replace the first sentence with the
 
 NPC Ferrue Fayne (page 23): Replace the Talents entry with “Bastion of Iron Will, Deceptive, Resistance (Disease, Psychic Powers), Strong Minded”
 
-Fatigue (GM Screen): Replace this entry with the following “While a Characteristic bonus is less than Fatigue level, it counts as half value and tasks using it take twice as long. When his Fatigue level is higher than TB+WPB, he falls unconscious for 10–TB minutes and revives with Fatigue lessened by his TB. He dies if Fatigue reaches twice his TB+WPB. Each hour of complete rest removes 1 level of Fatigue; after 6 hours all Fatigue is removed.” Forgotten Gods
+Fatigue (GM Screen): Replace this entry with the following “While a Characteristic bonus is less than Fatigue level, it counts as half value and tasks using it take twice as long. When his Fatigue level is higher than TB+WPB, he falls unconscious for 10–TB minutes and revives with Fatigue lessened by his TB. He dies if Fatigue reaches twice his TB+WPB. Each hour of complete rest removes 1 level of Fatigue; after 6 hours all Fatigue is removed.”
+
+#### Forgotten Gods
 
 Casualties of the Shadow War sidebar (page 18): Replace the last sentence of the sidebar with the following “See page 44 for the Red Walk Lieutenant profile.”
 
@@ -441,7 +443,9 @@ Pen 2 Clip — Rld — Wt 1 Kg Avl RA
 
 Special: Toxic (2), Thrown
 
-Supernatural Clues (Page 140): Replace the term “Supernatural Clues” with “Unnatural Clues” in the title and other instances on the page. Enemies Without
+Supernatural Clues (Page 140): Replace the term “Supernatural Clues” with “Unnatural Clues” in the title and other instances on the page.
+
+#### Enemies Without
 
 ### Enemies Beyond
 
@@ -471,7 +475,9 @@ Pen 2 Clip 6 Rld 1 Full Wt 3.5 Kg Avl SC
 
 ## Frequently Asked Questions
 
-The following are questions and answers to aid in clarifying areas of the rules in Dark Heresy, sorted by the book name and then by chapter if applicable. Dark Heresy Core Rulebook
+The following are questions and answers to aid in clarifying areas of the rules in Dark Heresy, sorted by the book name and then by chapter if applicable.
+
+#### Dark Heresy Core Rulebook
 
 #### Chapter I: Playing the Game
 
@@ -671,7 +677,9 @@ Question: When a characteristic is fatigued (page 233), does this also halve the
 
 Question: What kind of movement (page 245) penalties or benefits should be applied to a character who wishes to stay on the ground but also carefully move forward, such as when advancing slowly under heavy fire? Answer: Apply the Crawler trait and Prone condition to the character while he is moving in this manner.
 
-Question: Can the damage roll as a result of Fire (page 243) result in Righteous Fury? Answer: Yes. This also applies to Toxic, Force, and other damage unless stated otherwise. Chapter VIII: Narrative Tools
+Question: Can the damage roll as a result of Fire (page 243) result in Righteous Fury? Answer: Yes. This also applies to Toxic, Force, and other damage unless stated otherwise.
+
+#### Chapter VIII: Narrative Tools
 
 Chapter IX: The Imperium and the Inquisition
 
@@ -689,6 +697,10 @@ Chapter XIII: Dark Pursuits
 
 Question: If a character with the Witch Finder talent (page 58) purchased the Inquisitor talent Master of All Trades, could he then advance his ranks in Psyniscience even though the Witch Finder talent says he cannot spend experience to gain additional ranks in the skill? Answer: Yes, as he is not spending experience to gain ranks—the additional rank comes from another talent.
 
-Question: Does the entry for the Comdemnor Combi-Bolter in Table 2–1: Ranged Weapons (page 43) represent the crossbow or the bolter? Answer: The profile there represents the crossbow side of things (it’s a very good crossbow, hence the lack of Primitive (X)). The bolter uses the regular characteristics for a bolter weapon from the Dark Heresy Core Rulebook page 152. Enemies Without
+Question: Does the entry for the Comdemnor Combi-Bolter in Table 2–1: Ranged Weapons (page 43) represent the crossbow or the bolter? Answer: The profile there represents the crossbow side of things (it’s a very good crossbow, hence the lack of Primitive (X)). The bolter uses the regular characteristics for a bolter weapon from the Dark Heresy Core Rulebook page 152.
 
-Question: Could Field Vivisection (page 62) be used on humans? Answer: Technically no; it is more aimed at characters who study aliens. If the GM allowed a player to create a justification for the Forbidden Lore (Humans) skill, then it could be purchased. It would also make for an interesting skill for an alien NPC to take against humans! Enemies Beyond
+#### Enemies Without
+
+Question: Could Field Vivisection (page 62) be used on humans? Answer: Technically no; it is more aimed at characters who study aliens. If the GM allowed a player to create a justification for the Forbidden Lore (Humans) skill, then it could be purchased. It would also make for an interesting skill for an alien NPC to take against humans!
+
+#### Enemies Beyond

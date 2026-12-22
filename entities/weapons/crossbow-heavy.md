@@ -21,6 +21,8 @@ class: ["Basic"]
 
 ## Description
 
-Class: Basic (Primitive) The heavy crossbow or arbalest is a ranged weapon of considerable size and is capable of delivering bolts with astonishing force, easily able to punch through primitive armour. Heavy crossbows find use in the endless wars of feudal kings, whilst others are gaudy, hunting toys of the nobility. In either case, the hefty damage that these weapons inflict is not to be ignored.
+**Class:** Basic (Primitive)
+
+The heavy crossbow or arbalest is a ranged weapon of considerable size and is capable of delivering bolts with astonishing force, easily able to punch through primitive armour. Heavy crossbows find use in the endless wars of feudal kings, whilst others are gaudy, hunting toys of the nobility. In either case, the hefty damage that these weapons inflict is not to be ignored.
 
 _Source: DH1 The Inquisitor's Handbook, p. 94 (described under “Heavy Crossbow”)_

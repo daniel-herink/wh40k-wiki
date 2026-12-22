@@ -119,7 +119,9 @@ _Source: DH1 Blood of Martyrs, p. 115_
 
 ### Description
 
-Class: Basic (Bolt) Favoured by the warrior-sisters of the Order of the Ebon Chalice at the Abbey of Dawn on Iocanthos, the Scourge comes equipped with a sarissa as the bayonet fixture. The sharp spiked attachment can easily rip open any heretic in the hands of a power-armoured Adepta Sororitas fighter. When used in close combat, a Mars Pattern boltgun counts as a monoaxe.
+**Class:** Basic (Bolt)
+
+Favoured by the warrior-sisters of the Order of the Ebon Chalice at the Abbey of Dawn on Iocanthos, the Scourge comes equipped with a sarissa as the bayonet fixture. The sharp spiked attachment can easily rip open any heretic in the hands of a power-armoured Adepta Sororitas fighter. When used in close combat, a Mars Pattern boltgun counts as a monoaxe.
 
 _Source: DH1 The Inquisitor's Handbook, p. 172 (described under “Mars Pattern Markii Scourge Boltgun”)_
 

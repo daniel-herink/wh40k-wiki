@@ -3,7 +3,7 @@ title: "Chimera Pistol Sword"
 slug: chimera-pistol-sword
 type: weapon
 created: 2026-12-18
-updated: 2026-12-21
+updated: 2026-12-22
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -21,7 +21,9 @@ class: ["Melee"]
 
 ## Description
 
-Class: Melee (Primitive) and Pistol (SP) As many shipboard combats move from shooting to personal combat very quickly, it is common for many ranged weapons to also serve in close combat. Others take this approach in the opposite direction, and add a single-shot firearm to their sword. While the firearm can vary from person to person, most have the same range and effect as a standard Irontalon. This augmentation is often disguised as an ornate part of the sword or axe hilt, allowing the user to catch the enemy by surprise. Chimera Pistol Sword
+**Class:** Melee (Primitive) and Pistol (SP)
+
+As many shipboard combats move from shooting to personal combat very quickly, it is common for many ranged weapons to also serve in close combat. Others take this approach in the opposite direction, and add a single-shot firearm to their sword. While the firearm can vary from person to person, most have the same range and effect as a standard Irontalon. This augmentation is often disguised as an ornate part of the sword or axe hilt, allowing the user to catch the enemy by surprise. Chimera Pistol Sword
 
 _Source: DH1 The Inquisitor's Handbook, p. 163_
 

@@ -23,7 +23,9 @@ class: ["Heavy"]
 
 ## Description
 
-Class: Basic (Launcher) This weapon is popular with PDF forces as it is simple to use and requires no loading or reloading. These weapons normally come pre-loaded with a single frag or krak missile. Some disposable launchers come loaded with rocket-propelled frag or krak grenades instead—these versions are half the normal cost.
+**Class:** Basic (Launcher)
+
+This weapon is popular with PDF forces as it is simple to use and requires no loading or reloading. These weapons normally come pre-loaded with a single frag or krak missile. Some disposable launchers come loaded with rocket-propelled frag or krak grenades instead—these versions are half the normal cost.
 
 _Source: DH1 The Inquisitor's Handbook, p. 175_
 

@@ -21,6 +21,8 @@ class: ["Melee"]
 
 ## Description
 
-Class: Melee (Primitive) Named after a half-forgotten holy figure from a time long past, the Sigilite is a curious weapon wielded by the gelt-brokers of Landunder, (it is they who barter the price with crystal miners for the load yielded from the deepsea mineral chimneys). Traditionally a defensive weapon intended to protect the broker from robbery, the weapon is formed outlandishly from a set of intersecting steel crescents, sharpened along their edges, tapering-off to wicked points. The blade’s curious shape, combined with the twirls and circling passes of the gelt brokers knife-work, allows it to deflect incoming blows before delivering savage raking counter-attacks.
+**Class:** Melee (Primitive)
+
+Named after a half-forgotten holy figure from a time long past, the Sigilite is a curious weapon wielded by the gelt-brokers of Landunder, (it is they who barter the price with crystal miners for the load yielded from the deepsea mineral chimneys). Traditionally a defensive weapon intended to protect the broker from robbery, the weapon is formed outlandishly from a set of intersecting steel crescents, sharpened along their edges, tapering-off to wicked points. The blade’s curious shape, combined with the twirls and circling passes of the gelt brokers knife-work, allows it to deflect incoming blows before delivering savage raking counter-attacks.
 
 _Source: DH1 The Inquisitor's Handbook, p. 125 (described under “Landrian “Sigilite” Knife”)_

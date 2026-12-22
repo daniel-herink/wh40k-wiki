@@ -3,7 +3,7 @@ title: "Deuce Pistol"
 slug: deuce-pistol
 type: weapon
 created: 2026-12-18
-updated: 2026-12-21
+updated: 2026-12-22
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -21,6 +21,8 @@ class: ["Pistol"]
 
 ## Description
 
-Class: Pistol (Primitive) This twin-barrelled flintlock pistol is popular on many worlds where duelling is common, and it also serves as a useful hunting sidearm. Most models of the deuce pistol feature separate triggers, one for each barrel, thus allowing the wielder to fire twice before having to reload. Typically, they can both be pulled at once—whether the powder takes or not is another matter.
+**Class:** Pistol (Primitive)
+
+This twin-barrelled flintlock pistol is popular on many worlds where duelling is common, and it also serves as a useful hunting sidearm. Most models of the deuce pistol feature separate triggers, one for each barrel, thus allowing the wielder to fire twice before having to reload. Typically, they can both be pulled at once—whether the powder takes or not is another matter.
 
 _Source: DH1 The Inquisitor's Handbook, p. 94_

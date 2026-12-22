@@ -43,9 +43,7 @@ Tau Vessels……………………104 Eldar Vessels………………….109 Ne
 
 -Family motto of the House of Korst’la
 
-I
-
-f you’re reading this book, that means one of two things – you are interested in the concept of playable xenos and their strange and exotic gear…or you’ve come to laugh. While I can’t do much for the latter other than to say the joke’s on you since you downloaded the damn thing, it is most likely the former that prompted your attention.
+If you’re reading this book, that means one of two things – you are interested in the concept of playable xenos and their strange and exotic gear…or you’ve come to laugh. While I can’t do much for the latter other than to say the joke’s on you since you downloaded the damn thing, it is most likely the former that prompted your attention.
 
 Fear and Loathing in the Fringe is a guide to the Xenos that are found in the Segmentum Ultima, which as many know is home to races such as the opportunistic Tau, the capricious Eldar, and the inscrutable Necrons. Functioning primarily as a rules expansion to Rogue Trader, this book provides rules for playing as these unique races, as well as gear to outfit them.
 
@@ -69,9 +67,7 @@ Finally, the book concludes with an index of voidships for your Explorers. Surel
 
 -Zaill Krallic, Dark Eldar Kabalite
 
-W
-
-hile the Rogue Trader Core book, Into the Storm, and Navis Primer contain the rules for Orks and Kroot, a player might desire something a bit more exotic. Xenos races are not for beginners, however. It is advised that you have a handle on how the game works, and an understanding of what makes each xenos race tick, usually by reading the appropriate codex or Imperial Armour book, before generating a Xenos Explorer. Furthermore, some of the Xenos in this book, as opposed to the ones that came before, will be hardpressed to fit in, even as a Sanctioned Xenos. It is highly advised you take a moment to sit with your GM and discuss things before playing a Xenos – after all, nobody likes a passive aggressive fuck mucking everything up.
+While the Rogue Trader Core book, Into the Storm, and Navis Primer contain the rules for Orks and Kroot, a player might desire something a bit more exotic. Xenos races are not for beginners, however. It is advised that you have a handle on how the game works, and an understanding of what makes each xenos race tick, usually by reading the appropriate codex or Imperial Armour book, before generating a Xenos Explorer. Furthermore, some of the Xenos in this book, as opposed to the ones that came before, will be hardpressed to fit in, even as a Sanctioned Xenos. It is highly advised you take a moment to sit with your GM and discuss things before playing a Xenos – after all, nobody likes a passive aggressive fuck mucking everything up.
 
 For more information on the general state of being a Xenos in Imperial Space, refer to Into the Storm’s Xenos Section. If a Xenos in this book has a specific talent, either created or ripped from another publication, it will be included at the end of this chapter. Most Xenos, however, will start with the Non-Imperial and Speak Not Unto The Alien trait. These will be reprinted here for convenience.
 
@@ -83,9 +79,7 @@ For more information on the general state of being a Xenos in Imperial Space, re
 
 -Shas’nel Vash’ya Sha’is, “Spacewind,” House Fireblade
 
-T
-
-he Tau are a blue-skinned ungulate race from the Eastern Fringe, who would eventually carve out a tiny portion of the galaxy for themselves, calling it the Tau Empire, naming themselves “First among Equals.” Further details about the Tau as a race can be found in their Codex, Farsight Enclaves Supplement, and Imperial Armour III – The Taros Campaign. Suffice it to say, an individual Tau is pretty wimpy, but they make up for it with advanced ranged weaponry that can make a techpriest blush, and battlesuits that can stand toe to toe with a spess mehreen.
+The Tau are a blue-skinned ungulate race from the Eastern Fringe, who would eventually carve out a tiny portion of the galaxy for themselves, calling it the Tau Empire, naming themselves “First among Equals.” Further details about the Tau as a race can be found in their Codex, Farsight Enclaves Supplement, and Imperial Armour III – The Taros Campaign. Suffice it to say, an individual Tau is pretty wimpy, but they make up for it with advanced ranged weaponry that can make a techpriest blush, and battlesuits that can stand toe to toe with a spess mehreen.
 
 The Tau concept of the Greater Good makes it a challenge to play one – how would a lone Tau or small group of Tau leave the Empire and join a Rogue Trader team? Unless the Rogue Trader and his team were extra heretical, the ideology of the Greater Good and Imperial Creed are incompatible with each other. It becomes up to the GM to determine the best way for a Tau player to join a game. The rules here, adapted from my own notes, reference an entity called the “House of Korst’la,” a mercenary outfit in
 
@@ -191,9 +185,7 @@ When using the Overwatch Action, this character may use his Perception Character
 
 -Shas’nel Vash’ya Sha’is, “Spacewind,” House Fireblade
 
-T
-
-he Cadre Fireblade is a lower-ranked commander of ground troops, a Tau who has delayed Battlesuit training to serve on the front lines. As a result, their ability to command their fellows is unprecedented, their orders resounding above the din of battle to propel their squad to incredible acts. A team with a Cadre Fireblade can aim their shots to critical points, provide an unending stream of ranged fire, keep a steady advance while shooting, and even return fire at a charging enemy.
+The Cadre Fireblade is a lower-ranked commander of ground troops, a Tau who has delayed Battlesuit training to serve on the front lines. As a result, their ability to command their fellows is unprecedented, their orders resounding above the din of battle to propel their squad to incredible acts. A team with a Cadre Fireblade can aim their shots to critical points, provide an unending stream of ranged fire, keep a steady advance while shooting, and even return fire at a charging enemy.
 
 Cadre Fireblades are specifically trained in small-team skirmishes, hit and run attacks, and force multiplication. A team with a Fireblade can perform better than a much larger squad in half the time, and with half the resources expended. While the rank of Shas’nel falls below that of Shas’el and Shas’o, the air of authority they exude is no less, as with a word a Cadre Fireblade can turn a tranquil opening into a deadly fire zone.
 
@@ -261,9 +253,7 @@ Advance Cost Type Prerequisites Contortionist +20 200 Skill Contortionist +10 Se
 
 -Archon Khodexus, on how every mission should be ideally performed.
 
-T
-
-he Pathfinder is a scout and ranger without peer, adept at reaching advance positions and providing support to his team, usually via heavy weaponry or Markerlight pinpointing. A team with a Pathfinder can operate further and faster than a team without, as the Pathfinder picks out high priority targets to be destroyed.
+The Pathfinder is a scout and ranger without peer, adept at reaching advance positions and providing support to his team, usually via heavy weaponry or Markerlight pinpointing. A team with a Pathfinder can operate further and faster than a team without, as the Pathfinder picks out high priority targets to be destroyed.
 
 A Pathfinder is often a solitary individual, who must understand the fact that they will be isolated from their team in a sniper position or advance target prioritization position. They risk being the first to be found and killed, alerting the enemy to an impending attack. Only the best survive or even prosper in this role, eventually joining the ranks of the Stealth Teams.
 
@@ -331,9 +321,7 @@ Advance Cost Type Prerequisites Carouse +10 200 Skill Carouse Ciphers (Mercenary
 
 -Fio'El Fal'Shia Kais, Combat Engineer, comforting an enemy in the sights of her Drones.
 
-T
-
-he Combat Engineer is an Earth Caste Tau who takes to the field in a hybrid combat and support role. While of little offensive use themselves, the Combat Engineer is able to bring a wide variety of artificialintelligence Drones to the field. Gun Drones provide anti-infantry strength, while Missile Drones can harass the monstrous creatures of the galaxy. The Combat Engineer an also bring to bear a Shield Drone to protect her allies, or a Technical Drone to augment their prodigious skills at manipulating technology.
+The Combat Engineer is an Earth Caste Tau who takes to the field in a hybrid combat and support role. While of little offensive use themselves, the Combat Engineer is able to bring a wide variety of artificialintelligence Drones to the field. Gun Drones provide anti-infantry strength, while Missile Drones can harass the monstrous creatures of the galaxy. The Combat Engineer an also bring to bear a Shield Drone to protect her allies, or a Technical Drone to augment their prodigious skills at manipulating technology.
 
 Combat Engineers tend to be different from their Earth Caste brethren, as the rush of combat requires a completely different mindset to the laboratories and libraries most Earth Caste are accustomed to. It also requires a heavy focus on maintaining one’s drones to ensure a successful mission – a Combat Engineer isolated from their drones is nothing more than a fun-sized snack.
 
@@ -403,9 +391,7 @@ Advance Cost Type Prerequisites Command +10 200 Skill Command Drive (Skimmer) +2
 
 -Zaill Krallic, Dark Eldar Kabalite
 
-T
-
-he Eldar are tall and lithe xenos with slim frames, pointed ears, and incredible agility. After retreating from the core of their galaxy-spanning empire due to a night of hard partying, free-flowing space cocaine, and the birth of a little thing called Slaanesh, the Craftworld Eldar have devoted themselves to being generally moody and insufferable pricks.
+The Eldar are tall and lithe xenos with slim frames, pointed ears, and incredible agility. After retreating from the core of their galaxy-spanning empire due to a night of hard partying, free-flowing space cocaine, and the birth of a little thing called Slaanesh, the Craftworld Eldar have devoted themselves to being generally moody and insufferable pricks.
 
 The Eldar call themselves masters of light and energy, and to a point this is quite true. Eldar Laser weaponry tends to be much more advanced and streamlined than the Imperium, while their most powerful guns call upon the warp itself. It is this connection to the warp that further augments the Eldar, whose psykers can see the future and all the paths that lead from it. Sometimes, their predictions might even be right.
 
@@ -525,9 +511,7 @@ When armed with a pistol in one hand and melee weapon in the other (both of whic
 
 - Librarian-Dreadnought Wurrza Zzappar, Veteran of a legendary Deathwatch Kill Team.
 
-T
-
-he Eldar Corsair is, at heart, a raider and rogue. Specializing in swift attacks on the frontline, Bahzhakhain (Tempest of Blades) in the Eldar Language, the Corsair can jump into a conflagration, surgically neutralize the problem, and be gone before the enemy realizes there is a problem. The better a Corsair is, the faster he finds himself promoted, first to the Voidstorm Shock Troops, then to the Bladesworn Bodyguards of the Corsair Prince himself. Eventually, a Corsair can gain so much power he may become a Prince himself.
+The Eldar Corsair is, at heart, a raider and rogue. Specializing in swift attacks on the frontline, Bahzhakhain (Tempest of Blades) in the Eldar Language, the Corsair can jump into a conflagration, surgically neutralize the problem, and be gone before the enemy realizes there is a problem. The better a Corsair is, the faster he finds himself promoted, first to the Voidstorm Shock Troops, then to the Bladesworn Bodyguards of the Corsair Prince himself. Eventually, a Corsair can gain so much power he may become a Prince himself.
 
 A Corsair may pursue ranged mastery, melee mastery, or even a mix of both. Sometimes, however, the Corsair tires of an uninhibited life, and returns to the Craftworlds to briefly embrace the discipline of the Paths. When he eventually returns to a life in the void, he brings with him new skills and abilities to better make a name for himself.
 
@@ -593,9 +577,7 @@ Advance Cost Type Prerequisites Scholastic Lore (Beasts) +20 200 Skill Scholasti
 
 -Phaeron Ramsestron, Necron Phaeron and Tonal Architect, prepares to recite his long and “illustrious” history.
 
-N
-
-ecrons. Mentioning the very name to those who understand their threat prompts terror and dread. Some have been active only recently, awakening from the space-time battles of the War in Heaven as if they were only hours before. Others have been very active over the 65 million years of their fellows’ Great Sleep. Organized into dynasties, each has its own preferred way of doing things, and procedures for dealing with their mechanical state.
+Necrons. Mentioning the very name to those who understand their threat prompts terror and dread. Some have been active only recently, awakening from the space-time battles of the War in Heaven as if they were only hours before. Others have been very active over the 65 million years of their fellows’ Great Sleep. Organized into dynasties, each has its own preferred way of doing things, and procedures for dealing with their mechanical state.
 
 Of course, thanks to Lord Ward, our Spiritual Liege, peace be upon him, Necrons have actual personality now, or at least the higher-ranked ones do. While warriors are nothing more than mindless walking guns, the soldiery and leaders kept their minds more or less intact, only degrading with time and physical damage. Of course, this does cause issue with those who prefer “Newcrons” over “Oldcrons”…
 
@@ -855,9 +837,7 @@ Advance Cost Type Prerequisites Climb +10 300 Skill Inquiry +10 300 Skill Naviga
 
 -Cryptek Thutmosis2000 prepares to clean up another of Phaeron Ramsestron’s messes
 
-C
-
-rypteks are the masters of the Necrons’ vast array of weaponry and vehicles. While some are content to rest on the laurels of victory and past successes, others continue to progress their own understanding and war efforts by inventing new forms of canoptek guardians, vehicles, and weaponry. Their most dangerous ability, however, is the ability to harness physical forces of the universe for their own use.
+Crypteks are the masters of the Necrons’ vast array of weaponry and vehicles. While some are content to rest on the laurels of victory and past successes, others continue to progress their own understanding and war efforts by inventing new forms of canoptek guardians, vehicles, and weaponry. Their most dangerous ability, however, is the ability to harness physical forces of the universe for their own use.
 
 Crypteks are organized into conclaves, and specialized into different disciplines based on their studies or preferences. A psychomancer, known as a Harbinger of Despair, will use the darkness to destroy his foes’ morale, while a plasmancer, or a Harbinger of Destruction, will disregard subtlety for a burning bolt of energy screaming through the air. Ever ones to brag and gloat, battles between Crypteks result in miracles of science that seem almost magic, though the loser’s fate is not to be envied. They are never fully trusted by their Phaerons or clients as a result.
 
@@ -991,9 +971,7 @@ Advance Cost Type Prerequisites Tech Use +10 300 Skill Climb +20 300 Skill Decei
 
 -Settra the Imperishable, musing on the weakness of the flesh.
 
-T
-
-he Vargard is a Royal Court’s immovable object, his purpose in undeath to defend his charges in the swirl of melee. Drawn from the greatest of the Dynasty’s Lychguard, noble-born warriors each an incorruptible legend of their time, the Vargard is a master of melee combat. These skills have not diminished since the great sleep, and to face a dynasty’s Vargard is to face a veteran of wars that would dwarf even the Imperium’s efforts, techniques perfected in the longpassed War in Heaven.
+The Vargard is a Royal Court’s immovable object, his purpose in undeath to defend his charges in the swirl of melee. Drawn from the greatest of the Dynasty’s Lychguard, noble-born warriors each an incorruptible legend of their time, the Vargard is a master of melee combat. These skills have not diminished since the great sleep, and to face a dynasty’s Vargard is to face a veteran of wars that would dwarf even the Imperium’s efforts, techniques perfected in the longpassed War in Heaven.
 
 When on the field of battle, a Vargard is found either at the side of his Royal Court defending them from attack, or leading squads of Lychguard as a vanguard operation. A Vargard is no less dangerous off the fields of battle, however. It is their duty to protect their Court from threats without, and within. A Vargard must know when to take action when a plot manifests, and whether or not a trial under the Praetorians or simply a quiet disappearance best serves their purpose.
 
@@ -1061,9 +1039,7 @@ Advance Cost Type Prerequisites Charm 300 Skill Tactics (Any Doctrine) 300 Skill
 
 -The Triarch Praetorians prepare to test the Squat Brotherhood’s skill in battle and mind
 
-T
-
-riarch Praetorians are the judges and emissaries of the Triarch, the council of Necrontyr that ruled over all of the dynasties. They took to the fore in the War in Heaven, ensuring Necron law and precedent would never be forgotten. They failed. To fix this grave error, the Triarch Praetorians never undertook the Great Sleep, instead watching over the slumbering tomb worlds and spreading Necron culture throughout the galaxy. During their missions, the Praetorians would always be watchful for awakening Tomb Worlds, where they would ensure a smooth recovery and the obeisance to the Ancient Codes.
+Triarch Praetorians are the judges and emissaries of the Triarch, the council of Necrontyr that ruled over all of the dynasties. They took to the fore in the War in Heaven, ensuring Necron law and precedent would never be forgotten. They failed. To fix this grave error, the Triarch Praetorians never undertook the Great Sleep, instead watching over the slumbering tomb worlds and spreading Necron culture throughout the galaxy. During their missions, the Praetorians would always be watchful for awakening Tomb Worlds, where they would ensure a smooth recovery and the obeisance to the Ancient Codes.
 
 Even after 65 million years of insomnia, a Praetorian’s skill in battle has not diminished. They fight using their Rods of Covenant, strange power weapons that can fire beams that melt Necron and enfleshed alike. Some, however, take to the field with a mix of ranged and melee weapons. All, however, are known for their Gravity Displacement packs, which make the primitive jump packs and jet packs of the enfleshed look like mere toys. A Praetorian will charge in to battle, in the exact place his presence will make the most difference.
 
@@ -1205,9 +1181,7 @@ Fire of the Heavens – At the beginning of an encounter, the Triarch Praetorian
 
 -Zaill Krallic, Dark Eldar Kabalite Warrior, and Spacewind, House Fireblade, discuss the plight of Craftworld Eldar caught in an Ork attack.
 
-T
-
-he following Alternate Career Ranks were designed specifically for the Eldar Corsair. Their ability to mantle Aspect Paths makes them somewhat unique, as they will put on their war face, devote their entire effort to removing enemies in specific and nuanced ways, and then return to normal.
+The following Alternate Career Ranks were designed specifically for the Eldar Corsair. Their ability to mantle Aspect Paths makes them somewhat unique, as they will put on their war face, devote their entire effort to removing enemies in specific and nuanced ways, and then return to normal.
 
 It is only when one becomes “Lost” on the path that it becomes a problem. An Eldar may mantle many Aspects throughout their long lives, but to become lost on a Path means locking out all other options for a single narrow-minded focus. The Eldar will become better than most at this single focus, but he will never be able to conceptualize beyond that focus.
 
@@ -1223,9 +1197,7 @@ NOTE: All careers, once taken, grant all appropriate exotic weapon training tale
 
 ## Dark Reaper
 
-D
-
-ark Reapers are skull-helmed, heavily-armored long ranged support specialists. Their Reaper Launchers fire small missiles that can nonetheless pierce even the power armor of Spess Mehreens. They pride themselves on the ability to make the killing blow from afar, and their accuracy is legendary. Dark Reaper Exarchs refine this philosophy to its devastating end, able to push his weapon to its absolute limit with additional shots, and the ability to pick out his target without error.
+Dark Reapers are skull-helmed, heavily-armored long ranged support specialists. Their Reaper Launchers fire small missiles that can nonetheless pierce even the power armor of Spess Mehreens. They pride themselves on the ability to make the killing blow from afar, and their accuracy is legendary. Dark Reaper Exarchs refine this philosophy to its devastating end, able to push his weapon to its absolute limit with additional shots, and the ability to pick out his target without error.
 
 Required Career: Eldar Corsair Alternate Rank: 3 (10,000 xp or higher)
 
@@ -1245,9 +1217,7 @@ The Dark Reaper Exarch can release a fusillade of shots that seem impossible for
 
 ## Fire Dragon
 
-F
-
-ire Dragons, simply put, are built around the meltagun. They are given heavy aspect armor and a meltagun, and are told to run at the enemy tanks. Their tactics include such masterful arts such as “Everyone around you gets a meltagun.” Their training is meltagun. Of course, one can’t really fault them. It WORKS. Even the heaviest fortifications and Lords of War an enemy fields will fall to a squad of Fire Dragons vomited from a Wave Serpent.
+Fire Dragons, simply put, are built around the meltagun. They are given heavy aspect armor and a meltagun, and are told to run at the enemy tanks. Their tactics include such masterful arts such as “Everyone around you gets a meltagun.” Their training is meltagun. Of course, one can’t really fault them. It WORKS. Even the heaviest fortifications and Lords of War an enemy fields will fall to a squad of Fire Dragons vomited from a Wave Serpent.
 
 Required Career: Eldar Corsair Alternate Rank: 3 (10,000 xp or higher)
 
@@ -1271,9 +1241,7 @@ Prerequisite: Fire Dragon Alternate Career Whenever this character makes an atta
 
 ## Howling Banshee
 
-H
-
-owling Banshees charge into battle, their power swords raised, and cleave through their heavilyarmored opponents. Their presence is usually heralded by a high pitch scream, which disorients their opponents enough for them to acrobatically leap over cover and into the fray. Howling Banshees are almost always women, as the aspect of the Banshee is female, though there are exceptions – the Howling Manshees of Craftworld Kionash were notorious before the craftworld’s death at the hands of a legendary Deathwatch Kill Team.
+Howling Banshees charge into battle, their power swords raised, and cleave through their heavilyarmored opponents. Their presence is usually heralded by a high pitch scream, which disorients their opponents enough for them to acrobatically leap over cover and into the fray. Howling Banshees are almost always women, as the aspect of the Banshee is female, though there are exceptions – the Howling Manshees of Craftworld Kionash were notorious before the craftworld’s death at the hands of a legendary Deathwatch Kill Team.
 
 Required Career: Eldar Corsair Alternate Rank: 2 (7,000 xp or higher)
 
@@ -1293,9 +1261,7 @@ Prerequisite: Howling Banshee Alternate Career The Howling Banshee’s acrobatic
 
 ## Striking Scorpion
 
-S
-
-triking Scorpions are the scalpel to the Howling Banshees’ anvil – instead of screaming shock troops, they are stealth melee specialists who attack from ambush and hidden positions. With their Scorpion chainswords and mandi-blasters, miniature laser weapons embedded in the helmet, Striking Scorpions are capable of a one-two punch that can take down all sorts of enemies, even those larger than themselves.
+Striking Scorpions are the scalpel to the Howling Banshees’ anvil – instead of screaming shock troops, they are stealth melee specialists who attack from ambush and hidden positions. With their Scorpion chainswords and mandi-blasters, miniature laser weapons embedded in the helmet, Striking Scorpions are capable of a one-two punch that can take down all sorts of enemies, even those larger than themselves.
 
 Required Career: Eldar Corsair Alternate Rank: 2 (7,000 xp or higher)
 
@@ -1315,9 +1281,7 @@ Prerequisite: Striking Scorpion Alternate Career The Striking Scorpion masters t
 
 ## Shadow Spectre
 
-S
-
-hadow Spectres are the most recent aspect to be rediscovered. Theirs is an odd Aspect, a living terror weapon that floats ominously across the battlefield, to destroy heavy armor from a distance, and float silently away. They embody the patience only the dead can hold, as they materialize from nothing to destroy all before them. Before an enemy can respond, they float away with their jetpacks. They were never there.
+Shadow Spectres are the most recent aspect to be rediscovered. Theirs is an odd Aspect, a living terror weapon that floats ominously across the battlefield, to destroy heavy armor from a distance, and float silently away. They embody the patience only the dead can hold, as they materialize from nothing to destroy all before them. Before an enemy can respond, they float away with their jetpacks. They were never there.
 
 Required Career: Eldar Corsair Alternate Rank: 4 (13,000 xp or higher)
 
@@ -1337,9 +1301,7 @@ Prerequisite: Shadow Spectre Alternate Career The Shadow Spectre hones his disce
 
 ## Swooping Hawk
 
-S
-
-wooping Hawks soar high in the sky, as angry visages of vengeance. They are named after the hawks that haunt murderers and criminals, and the Swooping Hawks mirror this behavior on the battlefield. Even their aspect armor is enhanced with wings, allowing them to surge into the sky, and return to the ground exactly where they are needed. Armed with a Lasblaster and grenades, the Swooping Hawks always have the right weapon for the job.
+Swooping Hawks soar high in the sky, as angry visages of vengeance. They are named after the hawks that haunt murderers and criminals, and the Swooping Hawks mirror this behavior on the battlefield. Even their aspect armor is enhanced with wings, allowing them to surge into the sky, and return to the ground exactly where they are needed. Armed with a Lasblaster and grenades, the Swooping Hawks always have the right weapon for the job.
 
 Required Career: Eldar Corsair Alternate Rank: 4 (13,000 xp or higher)
 
@@ -1361,9 +1323,7 @@ Prerequisite: Swooping Hawk Alternate Career Whenever this character makes an at
 
 ## Void Dreamer
 
-S
-
-tand up. There you go. You were dreaming. Void Dreamers focus their psychic powers to the art of foresight, though not to the extent of their Craftworld cousins. Their powers are more “short ranged” – unlike the Farseers who can predict the paths of battle, sometimes even correctly, the Void Dreamers see only far enough to guide ships through the Webway, and affect individual skirmishes. However, this gives them flexibility for some offensive powers as well.
+Stand up. There you go. You were dreaming. Void Dreamers focus their psychic powers to the art of foresight, though not to the extent of their Craftworld cousins. Their powers are more “short ranged” – unlike the Farseers who can predict the paths of battle, sometimes even correctly, the Void Dreamers see only far enough to guide ships through the Webway, and affect individual skirmishes. However, this gives them flexibility for some offensive powers as well.
 
 Required Career: Eldar Corsair Alternate Rank: 6 (17,000 xp or higher)
 
@@ -1383,9 +1343,7 @@ Prerequisite: Void Dreamer or Warlock Alternate Career The Eldar modifies the wa
 
 ## Warlock
 
-U
-
-nlike their calmer cousins, the Farseers, Spiritseers, and Void Dreamers, Warlocks are angry little buggers who focus their skills on the destructive aspect of psychic powers. Often Aspect Warriors embrace this path, and they continue to lead the battle, except with arcane lightning and fire instead of physical weaponry. While they do not match the psychic strength of the Farseers and Void Dreamers, their powers are more than sufficient to be an offensive battlefield power.
+Unlike their calmer cousins, the Farseers, Spiritseers, and Void Dreamers, Warlocks are angry little buggers who focus their skills on the destructive aspect of psychic powers. Often Aspect Warriors embrace this path, and they continue to lead the battle, except with arcane lightning and fire instead of physical weaponry. While they do not match the psychic strength of the Farseers and Void Dreamers, their powers are more than sufficient to be an offensive battlefield power.
 
 Required Career: Eldar Corsair Alternate Rank: 6 (17,000 xp or higher)
 
@@ -1427,9 +1385,7 @@ Each section is dedicated to a specific race – The Tau, naturally, are almost 
 
 -Shas’o Sio’t Korst’la VI prepares the field testing of the STC pattern High Frequency Blade.
 
-T
-
-he Tau have always focused on ranged weaponry. Even the lowly pulse rifle has power that can put a bolter to shame. Refinements to Tau technology are steady and constant, as bugs are ironed out and designs improved to further the destructive power of the individual soldier.
+The Tau have always focused on ranged weaponry. Even the lowly pulse rifle has power that can put a bolter to shame. Refinements to Tau technology are steady and constant, as bugs are ironed out and designs improved to further the destructive power of the individual soldier.
 
 The House of Korst’la is no different – despite their tie to their Dark Eldar, House Fire Warriors are still primarily drilled in ranged warfare. What makes them different is the training regimens that leave them somewhat more aggressive as they move to support their faster and more agile allies. House Fire Warriors and Pathfinders use their long ranged firepower to weaken a defensive strongpoint enough for Kabalite Warriors and Cult Wyches to close in for the slaughter. As a result, while the Tau Empire proper refines the 99 Meditations of Puretide to changing battlefield conditions, and the Farsight Enclaves work to fortify their small sector of space, the stressed engineers of the House of Korst’la find their research directed not only towards the integration of Kabalite raiding techniques into House combat doctrine, but the random and dangerous whims of the High Commander.
 
@@ -2057,9 +2013,7 @@ Velocity Tracker Very Rare
 
 - Explorator Boris the Genetor, crimelord of Iniega, recounts the wonders of the Black Library.
 
-T
-
-he tools of the Eldar are as varied as the stars in the sky. Being an innately psychic race, the psychic powers of the warp form a basis for their technology. Much of their gear and armor is made of Wraithbone, a psychically condusive substance that can be molded into any shape required. Guns, swords, and armor can all be traced to wraithbone.
+The tools of the Eldar are as varied as the stars in the sky. Being an innately psychic race, the psychic powers of the warp form a basis for their technology. Much of their gear and armor is made of Wraithbone, a psychically condusive substance that can be molded into any shape required. Guns, swords, and armor can all be traced to wraithbone.
 
 The Eldar aspects all have their own unique weaponry, with Exarchs often using enhanced or upgraded variants of the standard Aspect gear. Ranged weapons, melee weapons, armor, and gear all turn an already dangerous Eldar into a sanic-fast killing machine. By the end of a long and illustrious career, an Eldar will have mantled many Paths, and have become an unstoppable avatar of his people. Armed with the right weapon for the right job, none will stand in his way.
 
@@ -2397,9 +2351,7 @@ faith and armor are superior! Ave Imperator!
 
 -Cryptek Thutmosis2000, Harbinger of Harmonization, discusses his instrument focus, an exceedingly ancient violin.
 
-N
-
-ecrons finished science long ago; their weapons and vehicles are simply refinements of the same tools used during the Wars of Seccession and ultimately the War in Heaven. Even the basic infantry weapon, the Gauss Flayer, borne into battle by the near mindless Warriors, is capable of stripping vehicle armor away with enough concentrated barrages. The weapons used by the Royal Courts, however, are superweapons in themselves. Legends speak of Phaerons’ blades that could cut planets in two, or guns that could vaporize stars. There is always a grain of truth in the exaggerations.
+Necrons finished science long ago; their weapons and vehicles are simply refinements of the same tools used during the Wars of Seccession and ultimately the War in Heaven. Even the basic infantry weapon, the Gauss Flayer, borne into battle by the near mindless Warriors, is capable of stripping vehicle armor away with enough concentrated barrages. The weapons used by the Royal Courts, however, are superweapons in themselves. Legends speak of Phaerons’ blades that could cut planets in two, or guns that could vaporize stars. There is always a grain of truth in the exaggerations.
 
 Necron weapons and gear in this section are given availabilities for Necron use. A Necron may seek out a weapon for the given availability, at any quality desired. Simply follow the Acquisition rules as normal. However, to a Non-Necron, every weapon is a miracle of science, and a Non-Necron attempting to buy these items must use Unique Availability and Best Quality. Remember that you do NOT get the bonus for buying one, if an item is Unique or Near Unique.
 
@@ -2787,9 +2739,7 @@ These are not the only Sigma Harmonics powers that exist, but they are the ones 
 
 -Inquisitor Marshall Shady of the Ordo Chronos, bitching as usual.
 
-A
-
-lmost nothing is known of the Ordo Chronos, the mysterious Ordo of the Inquisition dedicated to studying warp time dilation and time travel. Many theories exist to their disappearance. Even with the return of the last Inquisitor of the Ordo Chronos (who many wish had stayed lost), his words only confuse and infuriate further.
+Almost nothing is known of the Ordo Chronos, the mysterious Ordo of the Inquisition dedicated to studying warp time dilation and time travel. Many theories exist to their disappearance. Even with the return of the last Inquisitor of the Ordo Chronos (who many wish had stayed lost), his words only confuse and infuriate further.
 
 It is accepted by all that the Inquisitors of the Ordo Chronos simply disappeared. Common belief is that they retconned themselves into nonexistence while searching for the secret to time travel. Others believe they are hiding, waiting for some future threat to the Imperium. Some crackpots even yell something about “zero-summing,” whatever that means. The last Inquisitor tells a slightly different story, though whether or not he is embellishing, only he knows.
 
@@ -2823,9 +2773,7 @@ Near Unique
 
 -Shas’o Sio’t Korst’la VI, probing into the STC design discovered by a crack Detachment.
 
-V
-
-ehicles of the Imperium are built for ruggedness and reliability. Their weaponry, based on simplicity and proven over the course of thousands of years, has allowed Mankind to survive against all manner of threats. New developments are rare, taking thousands of years of sanctification and ritual observation to make sure it wasn’t really powered by a bloodletter on a miniature bicycle or something.
+Vehicles of the Imperium are built for ruggedness and reliability. Their weaponry, based on simplicity and proven over the course of thousands of years, has allowed Mankind to survive against all manner of threats. New developments are rare, taking thousands of years of sanctification and ritual observation to make sure it wasn’t really powered by a bloodletter on a miniature bicycle or something.
 
 Still, the discovery of an STC pattern can reintroduce technology once thought lost. Some time ago, an STC was discovered by the Ordo Xenos in the Tiji Sector, containing many types of vehiclemounted missiles and weapons from Mankind’s past. Before it could be studied, however, it was lost. Luckily, it was somehow recovered by a legendary Deathwatch Kill Team, and the systems spread throughout the sector. They can now be found amongst the standard armament of the Inquisition, mercenary companies, criminal gangs, and PMCs in the sector.
 
@@ -2953,9 +2901,7 @@ FOX 1: Air-to-air semi-active radar-guided missile FOX 2: Air-to-air infraredgui
 
 -A member of the legendary Deathwatch Kill Team
 
-T
-
-he races of the galaxy have unique and fascinating ways of getting across the interstellar void. Some, like the Tau, have reached only slightly faster than light, their trips slow but safe. The Eldar, when not using the networks of Webway portals across the galaxy, sail across the void in their wraithbone vessels. The Necrons make a mockery of physics with their inertialess drives, though they too utilize the Webway through Dolmen Gates to breach great distances between tombworlds.
+The races of the galaxy have unique and fascinating ways of getting across the interstellar void. Some, like the Tau, have reached only slightly faster than light, their trips slow but safe. The Eldar, when not using the networks of Webway portals across the galaxy, sail across the void in their wraithbone vessels. The Necrons make a mockery of physics with their inertialess drives, though they too utilize the Webway through Dolmen Gates to breach great distances between tombworlds.
 
 The galaxy is a violent one, and while not all ships are warships, every ship makes sure it can defend itself. Even lowly transports are armed to force off raiders, if they cannot get a raider of their own as an escort. Fleets of frigates often act as escort to the cruisers that hold the line in the mass battles, while larger battlecruisers and aging grand cruisers deliver the killing blow.
 
@@ -2969,9 +2915,7 @@ This chapter will be split into three sections – one for Tau, one for Eldar, a
 
 -Common mantra amongst the House of Korst’la special operations Detachments
 
-T
-
-au voidships have undergone considerable changes over the millennia. Originally refitted cargo ships, this first fleet, the Kor’vattra, were dispatched to spread the Tau Greater Good to the galaxy. However, without dedicated combat ships, the fleet had its work cut out for it. Large numbers of ships were lost to the Imperium, Orks, and Tyranids, finding themselves outgunned and outmaneuvered. It was after the Kor’vattra fleets took heavy losses that new ships were needed, the Kor’or’vesh. These ships, dedicated combat platforms, would go on to replace the aging Kor’vattra fleet and stand against the races of the galaxy.
+Tau voidships have undergone considerable changes over the millennia. Originally refitted cargo ships, this first fleet, the Kor’vattra, were dispatched to spread the Tau Greater Good to the galaxy. However, without dedicated combat ships, the fleet had its work cut out for it. Large numbers of ships were lost to the Imperium, Orks, and Tyranids, finding themselves outgunned and outmaneuvered. It was after the Kor’vattra fleets took heavy losses that new ships were needed, the Kor’or’vesh. These ships, dedicated combat platforms, would go on to replace the aging Kor’vattra fleet and stand against the races of the galaxy.
 
 Tau ships are smaller than the Imperium, and not as heavily armored. This has the humorous effect on ship labels – what the Tau would classify as a Cruiser, the Imperium would classify as a Light Cruiser, and so on. They make up for this shortcoming in versatility; their gun mounts capable of targeting a variety of headings. Tau ships are also not normally capable of mounting Warp Drives, having no psykers amongst themselves, and not risking their psychic auxiliaries. What they do have is
 
@@ -3143,9 +3087,7 @@ PHANTOMFISH STEALTH TRANSPORT Craft Rating: +10 Speed: 10 Squad Size: 8 Class: A
 
 -Wazgor Shakbag, Assault Marine of the legendary Deathwatch Kill Team, laments lost loot after their cruiser rams an Eldar Dragonship.
 
-E
-
-ldar Voidships are akin to ships of the age of sail, drifting across the void elegantly and quickly. Made of psychic wraithbone, their ships are fragile yet fast, lightly armed by highly maneuverable. A skilled Eldar captain can fly rings around an Imperial ship, to reach the lighter rear armor and go for the perfect kill.
+Eldar Voidships are akin to ships of the age of sail, drifting across the void elegantly and quickly. Made of psychic wraithbone, their ships are fragile yet fast, lightly armed by highly maneuverable. A skilled Eldar captain can fly rings around an Imperial ship, to reach the lighter rear armor and go for the perfect kill.
 
 Eldar ships are characterized by their sails that extend from their backs. These sails are not only power generators, but they boost the ship’s speed depending on the location of solar bodies. Imperial commanders have learned to their chagrin that the Eldar always time their attacks based on the positions of celestial bodies, and before the heavier ships can respond, the Eldar are already where they wish to be.
 
@@ -3465,9 +3407,7 @@ Roll Result 1 A lucky blast strikes deep into the ship, before the Living Metal 
 
 -Lord Mortimer the Mortar-man, Leader of the Squat Holds
 
-H
-
-ere it is. The end of the book. “Finally,” I’m sure some of you are thinking. Either way, it’s done. You have playable Tau, Eldar, and Necrons with the means to equip them. Once again, I reiterate – some of this was not created by me, merely given availabilities or adjusted for player use. Do not give credit where none is due. In addition, there are things scattered amongst the books that you can use in conjunction with this one. Only you and your GM are the limit.
+Here it is. The end of the book. “Finally,” I’m sure some of you are thinking. Either way, it’s done. You have playable Tau, Eldar, and Necrons with the means to equip them. Once again, I reiterate – some of this was not created by me, merely given availabilities or adjusted for player use. Do not give credit where none is due. In addition, there are things scattered amongst the books that you can use in conjunction with this one. Only you and your GM are the limit.
 
 I’d like to thank the players of Exelion: Anarchy Reigns for testing out a number of the Tau and Dark Eldar equipment. I also want to thank the players of Pimps in Space, Deffwotch, Squat Crusade: The Musical, and Exelion: Anarchy Reigns, for providing the quotes that go across the book. You guys helped immensely. Finally, thanks to /tg/ in general for providing such excellent players and pointing out the fuckups and typos so I can fix them quickly. This book was as much you as it was me.
 

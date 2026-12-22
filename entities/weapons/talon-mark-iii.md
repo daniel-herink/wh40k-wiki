@@ -21,6 +21,8 @@ class: ["Pistol"]
 
 ## Description
 
-Class: Pistol (SP) Another common Imperial pattern, manufactured to a high standard by the Fane of Sulymann in Gunmetal (along with several other makers), the Talon is a medium calibre, fullyautomatic caseless cartridge pistol of a sturdy and practical design. Easily maintained, capable of laying down a hail of fire and handy enough to be easily used in confined spaces, autopistols such as the Talon are very popular for hive warfare and used extensively by enforcers and scum alike.
+**Class:** Pistol (SP)
+
+Another common Imperial pattern, manufactured to a high standard by the Fane of Sulymann in Gunmetal (along with several other makers), the Talon is a medium calibre, fullyautomatic caseless cartridge pistol of a sturdy and practical design. Easily maintained, capable of laying down a hail of fire and handy enough to be easily used in confined spaces, autopistols such as the Talon are very popular for hive warfare and used extensively by enforcers and scum alike.
 
 _Source: DH1 The Inquisitor's Handbook, p. 121 (described under “Talon Mark III Short Autopistol”)_

@@ -3,7 +3,7 @@ title: "Trophy Knife"
 slug: trophy-knife
 type: weapon
 created: 2026-12-18
-updated: 2026-12-21
+updated: 2026-12-22
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -21,6 +21,8 @@ class: ["Melee"]
 
 ## Description
 
-Class: Melee (Primitive) Many fighters use the remains of their kill to fashion a memento of the action, and xenos fighters are no exception. A thriving secondary business goes on in many regiments where claws and teeth from alien creatures are removed and honed into valuable weapons. Each is a unique creation representing some of the monstrous races
+**Class:** Melee (Primitive)
+
+Many fighters use the remains of their kill to fashion a memento of the action, and xenos fighters are no exception. A thriving secondary business goes on in many regiments where claws and teeth from alien creatures are removed and honed into valuable weapons. Each is a unique creation representing some of the monstrous races
 
 _Source: DH1 The Inquisitor's Handbook, p. 181_

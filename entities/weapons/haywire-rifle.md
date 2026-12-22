@@ -23,6 +23,8 @@ _※ DH1 The Radical's Handbook p. 153: RoF printed as “1/–/–”, correcte
 
 ## Description
 
-Class: Basic (SP) Proscribed by the Adeptus Mechanicus for its effects on their holy engines, this short, brutish weapon fires large-calibre rounds specifically designed to defeat servitors and other mechanical constructs. The ammunition contains a directed energy discharge that effectively passes through augmetic armour or machine plating. A woefully slow rate of fire and short range counter this useful trait. Whilst useful for missions where the nature of the defences is known in advance, it has limited use against more varied targets. The Haywire Rifle doubles its Pen value against targets with the Machine tTait, or those judged by the GM to be similar in nature (such as the lock system for a blast door).
+**Class:** Basic (SP)
+
+Proscribed by the Adeptus Mechanicus for its effects on their holy engines, this short, brutish weapon fires large-calibre rounds specifically designed to defeat servitors and other mechanical constructs. The ammunition contains a directed energy discharge that effectively passes through augmetic armour or machine plating. A woefully slow rate of fire and short range counter this useful trait. Whilst useful for missions where the nature of the defences is known in advance, it has limited use against more varied targets. The Haywire Rifle doubles its Pen value against targets with the Machine tTait, or those judged by the GM to be similar in nature (such as the lock system for a blast door).
 
 _Source: DH1 The Radical's Handbook, p. 152_

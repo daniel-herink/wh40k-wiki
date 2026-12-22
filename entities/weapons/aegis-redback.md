@@ -21,6 +21,8 @@ class: ["Heavy"]
 
 ## Description
 
-Class: Exotic (Heavy Webber) The advanced design for this heavy webber is held by the Adeptus Mechanicus of the Lathe System and the weapons themselves are produced only under granted licence by the Hax-Orthlack manufactorums on the sector capital world of Scintilla. Standard issue for Adeptus Arbites capture-units across the Calixis Sector and also carried in the armouries of the better equipped local law enforcement units, such as the Magistratum of Scintilla, the weapon takes the form of a heavy, wide-barrelled projector fed from a large canister worn on the user’s back. The weapon’s use is often reserved for when large numbers of targets are to be taken alive for interrogation or where important bystanders are caught in the line of fire.
+**Class:** Exotic (Heavy Webber)
+
+The advanced design for this heavy webber is held by the Adeptus Mechanicus of the Lathe System and the weapons themselves are produced only under granted licence by the Hax-Orthlack manufactorums on the sector capital world of Scintilla. Standard issue for Adeptus Arbites capture-units across the Calixis Sector and also carried in the armouries of the better equipped local law enforcement units, such as the Magistratum of Scintilla, the weapon takes the form of a heavy, wide-barrelled projector fed from a large canister worn on the user’s back. The weapon’s use is often reserved for when large numbers of targets are to be taken alive for interrogation or where important bystanders are caught in the line of fire.
 
 _Source: DH1 The Inquisitor's Handbook, p. 111 (described under “Aegis-Redback Pattern Heavy Webber”)_

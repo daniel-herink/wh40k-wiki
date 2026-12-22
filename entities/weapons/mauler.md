@@ -21,6 +21,8 @@ class: ["Pistol"]
 
 ## Description
 
-Class: Pistol (Bolt) A singular weapon to say the least, the Mauler is a finely made bolt pistol designed for normal human hands (unlike the far larger, heavier calibre models intended for use by the legendary Space Marines). Extremely sophisticated in design and made by necessity from the finest alloys and components, each Mauler is handmade and forged by the servitor-savants of the Cinder Crag. Each weapon is uniquely tailored to the commissioner’s exact biometric data. The result is a weapon as implacably lethal as it is as perfect an artefact. Mauler pistols made by commission cost twice the listed price and count as Best quality weapons when used by the hand they were crafted for (see Chapter V: Armoury of Dark Heresy). Cinder Crag Forge “Mauler” Bolt Pistol
+**Class:** Pistol (Bolt)
+
+A singular weapon to say the least, the Mauler is a finely made bolt pistol designed for normal human hands (unlike the far larger, heavier calibre models intended for use by the legendary Space Marines). Extremely sophisticated in design and made by necessity from the finest alloys and components, each Mauler is handmade and forged by the servitor-savants of the Cinder Crag. Each weapon is uniquely tailored to the commissioner’s exact biometric data. The result is a weapon as implacably lethal as it is as perfect an artefact. Mauler pistols made by commission cost twice the listed price and count as Best quality weapons when used by the hand they were crafted for (see Chapter V: Armoury of Dark Heresy). Cinder Crag Forge “Mauler” Bolt Pistol
 
 _Source: DH1 The Inquisitor's Handbook, p. 110 (described under “Cinder Crag Forge “Mauler” Bolt Pistol”)_

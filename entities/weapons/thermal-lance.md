@@ -26,7 +26,9 @@ aliases: ["Thermal Lance (Mars)"]
 
 ### Description
 
-Class: Heavy (Melta) A more refined melta weapon, a thermal lance uses additional magnetic containment beams to guide the superheated flow through an extended barrel, resulting in less dispersion and tighter control. It is often used for precise cutting, but doubles nicely as a weapon for slicing through armour and bulkheads in focused cuts.
+**Class:** Heavy (Melta)
+
+A more refined melta weapon, a thermal lance uses additional magnetic containment beams to guide the superheated flow through an extended barrel, resulting in less dispersion and tighter control. It is often used for precise cutting, but doubles nicely as a weapon for slicing through armour and bulkheads in focused cuts.
 
 _Source: DH1 The Inquisitor's Handbook, p. 175_
 

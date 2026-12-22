@@ -21,6 +21,8 @@ class: ["Pistol"]
 
 ## Description
 
-Class: Pistol (SP) A favoured naval officer’s sidearm in the Segmentum Obscurus, it uses special fragmenting ammunition designed to violently stop a target dead in its tracks without undue risk to a ship’s hull. The pistol itself is also very sturdy and designed to be used as a cudgel in emergences (treat as a club). Most are engraved with their issuing vessel’s mark, making those from famous warships extremely valuable to wealthy collectors. The Irontalon’s specialised fragmenting ammunition is itself classed as Rare and valued at 30 thrones per clip on the black market (and may only be used with this pistol). Normal auto-rounds may be used if desired but if this is the case the Tearing and Primitive qualities do not apply to the damage.
+**Class:** Pistol (SP)
+
+A favoured naval officer’s sidearm in the Segmentum Obscurus, it uses special fragmenting ammunition designed to violently stop a target dead in its tracks without undue risk to a ship’s hull. The pistol itself is also very sturdy and designed to be used as a cudgel in emergences (treat as a club). Most are engraved with their issuing vessel’s mark, making those from famous warships extremely valuable to wealthy collectors. The Irontalon’s specialised fragmenting ammunition is itself classed as Rare and valued at 30 thrones per clip on the black market (and may only be used with this pistol). Normal auto-rounds may be used if desired but if this is the case the Tearing and Primitive qualities do not apply to the damage.
 
 _Source: DH1 The Inquisitor's Handbook, p. 162 (described under “Cypra Mundi “Irontalon” Pistol”)_

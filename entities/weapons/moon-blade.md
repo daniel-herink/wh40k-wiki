@@ -21,6 +21,8 @@ class: ["Melee or Thrown"]
 
 ## Description
 
-Class: Melee (Primitive) Moon blades are primarily used by the elite Crescent Brotherhood of the Balecarne tribe, who originate from the feral world of Munsk, located in the Josian Reach. Over time, the tribe has spawned sister-tribes on the neighbouring worlds in the system. Moon blades are two crescent-shaped blades, each about 30 centimetres in length. The wielder holds a blade in each hand, gripping it in the centre—usually a piece of leather is wrapped around the middle of the blade to protect the wielder’s hands. The points of the crescent point outwards, away from the wielder’s body. Moon Blades are difficult to use, taking many years to fully master. Experts, especially members of the Crescent Brotherhood, can wield the blades with deadly force and may also use them as short-range throwing weapons. Moon Blades, Balecarne
+**Class:** Melee (Primitive)
+
+Moon blades are primarily used by the elite Crescent Brotherhood of the Balecarne tribe, who originate from the feral world of Munsk, located in the Josian Reach. Over time, the tribe has spawned sister-tribes on the neighbouring worlds in the system. Moon blades are two crescent-shaped blades, each about 30 centimetres in length. The wielder holds a blade in each hand, gripping it in the centre—usually a piece of leather is wrapped around the middle of the blade to protect the wielder’s hands. The points of the crescent point outwards, away from the wielder’s body. Moon Blades are difficult to use, taking many years to fully master. Experts, especially members of the Crescent Brotherhood, can wield the blades with deadly force and may also use them as short-range throwing weapons. Moon Blades, Balecarne
 
 _Source: DH1 The Inquisitor's Handbook, p. 98 (described under “Moon Blades, Balecarne”)_

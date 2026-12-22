@@ -11759,9 +11759,7 @@ aventine (civiliseD WorlD)
 
 ## Dep
 
-ld
-
-or
+### orld
 
 snope’s WorlD (civiliseD WorlD)
 

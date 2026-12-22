@@ -21,6 +21,8 @@ class: ["Basic"]
 
 ## Description
 
-Class: Basic (Las) Made to the requirements of the Magnagorsk guilds by the Mechanicus sect of Sollex, the Death Light is an extremely powerful compact lasgun with a folding stock designed to fire high-energy blasts. These blasts, considerably stronger than a normal lasgun discharge, can easily burn through the thick insulation suits worn throughout Magnagorsk hive. Their power hungry nature, however, means Sollex guns are far less efficient than most las weapons and dangerous if overcharged. Sollex weapons use standard power packs. However, owing to their more powerful charge they get commensurately fewer shots from them. It is possible to hotshot or overcharge Sollex weapons but it is dangerous. If this is done, they become subject to the Overheats rule. Sollex weapons have Scarce Availability in Magnogorsk and are Very Rare elsewhere.
+**Class:** Basic (Las)
+
+Made to the requirements of the Magnagorsk guilds by the Mechanicus sect of Sollex, the Death Light is an extremely powerful compact lasgun with a folding stock designed to fire high-energy blasts. These blasts, considerably stronger than a normal lasgun discharge, can easily burn through the thick insulation suits worn throughout Magnagorsk hive. Their power hungry nature, however, means Sollex guns are far less efficient than most las weapons and dangerous if overcharged. Sollex weapons use standard power packs. However, owing to their more powerful charge they get commensurately fewer shots from them. It is possible to hotshot or overcharge Sollex weapons but it is dangerous. If this is done, they become subject to the Overheats rule. Sollex weapons have Scarce Availability in Magnogorsk and are Very Rare elsewhere.
 
 _Source: DH1 The Inquisitor's Handbook, p. 113 (described under “Sollex Pattern-IX “Death Light” Lasgun”)_

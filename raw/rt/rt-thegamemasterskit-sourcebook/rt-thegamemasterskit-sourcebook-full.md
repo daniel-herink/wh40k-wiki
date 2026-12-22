@@ -95,13 +95,9 @@ A Rogue Trader’s dynasty is built on the ambition of his ancestors, be they dr
 
 –Wielding the Warrant: A Tale of the Void C
 
-gue Trader dynasties often span the centuries, waxing
+ogue Trader dynasties often span the centuries, waxing
 
-o
-
-nd waning in the light of the Imperiums’ expansion
-
-a across the void. Even the least of Rogue Traders can
+and waning in the light of the Imperiums’ expansion across the void. Even the least of Rogue Traders can
 
 often trace his lineage back generations, citing great deeds
 

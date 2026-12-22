@@ -23,7 +23,9 @@ class: ["Basic"]
 
 ## Description
 
-Class: Basic (Melta) Used to cut and weld sheet metal in macro construction facilities, the melta cutter is extremely large and cumbersome and not designed as a weapon, but it takes little imagination to turn this piece of industrial equipment into an unwieldy but highly effective killer. The melta beam produced by the cutter is of a very short range but can quickly breach most sealed bulkheads and reduce a fully armoured Arbitrator to hot gas and ash with ease. The melta cutter has a maximum range of 10 metres. It also receives no bonus to hit for firing at closer ranges than this. Melta cutters require a Strength Bonus of 4 or more to be used effectively as a weapon. Weaker characters suffer a –10 WS penalty for each point of Strength Bonus below 4.
+**Class:** Basic (Melta)
+
+Used to cut and weld sheet metal in macro construction facilities, the melta cutter is extremely large and cumbersome and not designed as a weapon, but it takes little imagination to turn this piece of industrial equipment into an unwieldy but highly effective killer. The melta beam produced by the cutter is of a very short range but can quickly breach most sealed bulkheads and reduce a fully armoured Arbitrator to hot gas and ash with ease. The melta cutter has a maximum range of 10 metres. It also receives no bonus to hit for firing at closer ranges than this. Melta cutters require a Strength Bonus of 4 or more to be used effectively as a weapon. Weaker characters suffer a –10 WS penalty for each point of Strength Bonus below 4.
 
 _Source: DH1 The Inquisitor's Handbook, p. 114_
 

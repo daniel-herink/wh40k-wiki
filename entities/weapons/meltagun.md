@@ -91,6 +91,8 @@ Same text as [Meltagun (Mars)](#meltagun-mars).
 
 ### Description
 
-Class: Basic (Melta) Somewhat larger than the standard melta gun, it fires a more accurate and directed heat beam. The longer barrel provides for added directional containment to reduce dispersal, but at the cost of reduced firepower.
+**Class:** Basic (Melta)
+
+Somewhat larger than the standard melta gun, it fires a more accurate and directed heat beam. The longer barrel provides for added directional containment to reduce dispersal, but at the cost of reduced firepower.
 
 _Source: DH1 The Inquisitor's Handbook, p. 175 (described under “Voss Pattern Mark III Ultimo Meltagun”)_

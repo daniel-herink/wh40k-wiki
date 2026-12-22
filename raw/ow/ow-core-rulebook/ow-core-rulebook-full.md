@@ -1703,13 +1703,11 @@ Type: Sweeping Order (Free Action) Cost: 200 xp Effect: As part of this order, t
 
 Type: Sweeping Order (Free Action) Cost: 200 xp Effect: As part of this order, the Sergeant must make a Challenging (+0) Intimidate or Command Test. If he succeeds, all Comrades in communication range end any ongoing Fear or Pinning effects. They may act normally in subsequent Turns.
 
-T
+Table 3-4: Sergeant Recommended Advances
 
-able 3-4: Sergeant Recommended Advances
+Type Page Prerequisites Characteristic 102 Characteristic 102 Fellowship – Simple Characteristic 102 Characteristic 102 Weapon Skill – Simple Skill 119 Command † avigate (Surface) Skill 127 Skill 127 Navigate (Surface) Skill 129 Skill 129 Parry +10 † holastic Lore (Tactica Imperialis) Skill 130 Skill 130 Scholastic Lore (Tactica Imperialis) +10 † r of Authority Talent 140 Fel 30 Talent 140 Ag 30 Talent 141 Int 40 Talent 146 Iron Discipline, Fel 50 † n Discipline Talent 146 Fel 30 Talent 151 WS 40, BS 40, Two -Weapon Wielder Talent 152
 
-dvance Type Page Prerequisites llowship – Simple Characteristic 102 llowship – Intermediate Characteristic 102 Fellowship – Simple eapon Skill – Simple Characteristic 102 eapon Skill – Intermediate Characteristic 102 Weapon Skill – Simple ommand +10 Skill 119 Command † avigate (Surface) Skill 127 avigate (Surface) +10 Skill 127 Navigate (Surface) rry Skill 129 rry +10 Skill 129 Parry +10 † holastic Lore (Tactica Imperialis) Skill 130 holastic Lore (Tactica Imperialis) +10 Skill 130 Scholastic Lore (Tactica Imperialis) +10 † r of Authority Talent 140 Fel 30 mbidextrous Talent 140 Ag 30 mbat Formation Talent 141 Int 40 o the Jaws of Hell Talent 146 Iron Discipline, Fel 50 † n Discipline Talent 146 Fel 30 earm Talent 151 WS 40, BS 40, Two -Weapon Wielder o-Weapon Wielder Talent 152 hese Advances may have already been granted by this Speciality during character creation.
-
-A Fe Fe W W C N N Pa Pa Sc Sc Ai A Co Int Iro Sid Tw †T
+Advance Fellowship – Simple Fellowship – Intermediate Weapon Skill – Simple Weapon Skill – Intermediate Command +10 N Navigate (Surface) +10 Parry Parry +10 Sc Scholastic Lore (Tactica Imperialis) +10 Ai Ambidextrous Combat Formation Into the Jaws of Hell Iro Sidearm Two-Weapon Wielder †These Advances may have already been granted by this Speciality during character creation.
 
 <!-- page 85 -->
 
@@ -1961,13 +1959,11 @@ Type: Full Action Cost: 300 xp Effect: The Storm Trooper has undergone extensive
 
 Type: Passive Cost: 300 xp Effect: The Storm Trooper keeps a watchful eye on the less trained members of his Squad, keeping them safe with his superior training. Whenever any Comrade within 10 metres of the Storm Trooper would take a hit that would kill him, the Storm Trooper may take the hit instead, rolling Damage as normal.
 
-Ta
+Table 3-11: Storm Trooper Recommended Advances
 
-ble 3-11: Storm Trooper Recommended Advances
+Type Page Prerequisites Characteristic 102 Characteristic 102 Ballistic Skill – Simple Characteristic 102 Characteristic 102 Toughness – Simple Characteristic 102 Characteristic 102 Weapon Skill – Simple Skill 118 Awareness † odge Skill 121 Skill 121 Dodge † imidate Skill 123 Skill 123 Intimidate † rry Skill 129 Skill 129 Parry 130 Scholastic Lore (Tactica Imperialis) † curity Skill 131 Skill 131 Security Skill 132 Stealth Talent 141 Ag 30 Talent 144 BS 50 Talent 146 Weapon Training (Las), BS 40 Talent 147 Talent 148 BS 40 † Quick Draw Talent 150 † pid Reload Talent 150 Talent 151 Talent 151 Ag 40, Dodge Parry Talent 151 BS 45, Weapon Training (any one ranged)
 
-dvance Type Page Prerequisites llistic Skill – Simple Characteristic 102 llistic Skill – Intermediate Characteristic 102 Ballistic Skill – Simple ughness – Simple Characteristic 102 ughness – Intermediate Characteristic 102 Toughness – Simple eapon Skill – Simple Characteristic 102 eapon Skill – Intermediate Characteristic 102 Weapon Skill – Simple wareness +10 Skill 118 Awareness † odge Skill 121 odge +10 Skill 121 Dodge † imidate Skill 123 imidate +10 Skill 123 Intimidate † rry Skill 129 rry +10 Skill 129 Parry holastic Lore (Tactica Imperialis) +10 Skill 130 Scholastic Lore (Tactica Imperialis) † curity Skill 131 curity +10 Skill 131 Security ealth +10 Skill 132 Stealth tfall Talent 141 Ag 30 e of Vengeance Talent 144 BS 50 sgun Barrage Talent 146 Weapon Training (Las), BS 40 ghtning Reflexes Talent 147 ghty Shot Talent 148 BS 40 † Quick Draw Talent 150 † pid Reload Talent 150 rint Talent 151 ep Aside Talent 151 Ag 40, Dodge Parry orm of Iron Talent 151 BS 45, Weapon Training (any one ranged) These Advances may have already been granted by this Speciality during character creation.
-
-A Ba Ba To To W W A D D Int Int Pa Pa Sc Se Se St Ca Ey La Li Mi Ra Sp St St †
+Advance Ballistic Skill – Simple Ballistic Skill – Intermediate Toughness – Simple Toughness – Intermediate Weapon Skill – Simple Weapon Skill – Intermediate Awareness +10 D Dodge +10 Int Intimidate +10 Pa Parry +10 Scholastic Lore (Tactica Imperialis) +10 Skill Se Security +10 Stealth +10 Catfall Eye of Vengeance Lasgun Barrage Lightning Reflexes Mighty Shot Ra Sprint Step Aside Storm of Iron †These Advances may have already been granted by this Speciality during character creation.
 
 <!-- page 99 -->
 
@@ -6610,45 +6606,45 @@ Hoarfrost:The temperature plummets for an instant, and a thin coating of frost f
 
 Aura of Taint:All animals within 1d100 metres become spooked and agitated; characters with Psyniscience can 15-17 pinpoint the psyker as the cause. 18-20 Memory Worm: All people within line of sight of the psyker forget something trivial. 21-23 Spoilage: Food and drink go bad in a 5d10 metre radius.
 
-Haunting Breeze:Winds whip up around the psyker for a few moments, blowing light objects around and -26 guttering fires within 3d10 metres.
+Haunting Breeze:Winds whip up around the psyker for a few moments, blowing light objects around and guttering fires within 3d10 metres.
 
-24
+24-26
 
-Veil of Darkness:For a brief moment (effectively the remainder of the Round), the area within 3d10 metres is -29 plunged into immediate darkness. -32 Distorted Reflections:Mirrors and other reflective surfaces within a radius of 5d10 metres distort or shatter.
+Veil of Darkness:For a brief moment (effectively the remainder of the Round), the area within 3d10 metres is plunged into immediate darkness. Distorted Reflections:Mirrors and other reflective surfaces within a radius of 5d10 metres distort or shatter.
 
-27
+27-29
 
-30
+30-32
 
-Breath Leech:Everyone (including the psyker) within a 3d10 metre radius becomes short of breath for one round -35 and cannot make any Run or Charge Actions.
+Breath Leech:Everyone (including the psyker) within a 3d10 metre radius becomes short of breath for one round and cannot make any Run or Charge Actions.
 
-33
+33-35
 
-Daemonic Mask: For a fleeting moment, the psyker takes on a daemonic appearance and gains a Fear rating of 1 -38 until the start of the next turn. However, he also gains one Corruption Point. -41 Unnatural Decay: All plant life within 3d10 metres of the psyker withers and dies.
+Daemonic Mask: For a fleeting moment, the psyker takes on a daemonic appearance and gains a Fear rating of 1 until the start of the next turn. However, he also gains one Corruption Point. Unnatural Decay: All plant life within 3d10 metres of the psyker withers and dies.
 
-36
+36-38
 
-39
+39-41
 
-Spectral Gale: Howling winds erupt around the psyker, requiring him and everyone within 4d10 metres to make -44 an Easy (+30) Agility or Strength Test to avoid being knocked to the ground.
+Spectral Gale: Howling winds erupt around the psyker, requiring him and everyone within 4d10 metres to make an Easy (+30) Agility or Strength Test to avoid being knocked to the ground.
 
-42
+42-44
 
-Bloody Tears: Blood weeps from stone and wood within 3d10 metres of the psyker. If there are any pictures or -47 statues of people inside this area, they appear to be crying blood.
+Bloody Tears: Blood weeps from stone and wood within 3d10 metres of the psyker. If there are any pictures or statues of people inside this area, they appear to be crying blood.
 
-45
+45-47
 
-The Earth Protests: The ground suddenly shakes, and everyone (including the psyker) within a 5d10 metre -50 radius must make a Routine (+10) Agility Test or be knocked down.
+The Earth Protests: The ground suddenly shakes, and everyone (including the psyker) within a 5d10 metre radius must make a Routine (+10) Agility Test or be knocked down.
 
-48
+48-50
 
-Actinic Discharge:Static electricity fills the air within 5d10 metres causing hair to stand on end and unprotected -53 electronics to short out, while the psyker is wreathed in eldritch lightning.
+Actinic Discharge:Static electricity fills the air within 5d10 metres causing hair to stand on end and unprotected electronics to short out, while the psyker is wreathed in eldritch lightning.
 
-51
+51-53
 
-Warp Ghosts:Ghostly apparitions fill the air within 3d10 metres around the psyker, flying about and howling in -56
+Warp Ghosts:Ghostly apparitions fill the air within 3d10 metres around the psyker, flying about and howling in
 
-54
+54-56
 
 pain for a few brief moments. Everyone in the radius (except the psyker himself ) must test against a Fear rating of 1.
 
@@ -6656,45 +6652,35 @@ Falling Upwards: Everything within 2d10 metres of the psyker (including the psyk
 
 metres into the air as gravity briefly ceases. Almost immediately, everything crashes back to earth, suffering falling Damage as appropriate for the distances fallen.
 
-57
-
--59
+57-59
 
 Banshee Howl:A shrill keening rings out across the immediate area, shattering glass and forcing every mortal creature able to hear it (including the psyker) to pass a Challenging (+0) Toughness Test or be deafened for 1d10 rounds.
 
-60
+60-62
 
--62
+The Furies: The Psyker is assailed by unseen horrors. He is slammed to the ground and suffers 1d5 Damage (ignoring Armour, but not Toughness Bonus) and he must test against Fear (2).
 
-The Furies: The Psyker is assailed by unseen horrors. He is slammed to the ground and suffers 1d5 Damage -65 (ignoring Armour, but not Toughness Bonus) and he must test against Fear (2).
-
-63
+63-65
 
 Shadow of the Warp: For a split second, the world changes in appearance, and everyone within 1d100 metres
 
 has brief but horrific glimpse of the shadow of the Warp. Everyone in the area (including the psyker) must make a Difficult (–10) Willpower Test or gain 1d5 Corruption Points.
 
-66
-
--68
+66-68
 
 Tech Scorn: The machine spirits reject your unnatural ways. All un-warded technology within 5d10 metres
 
 malfunctions momentarily, and all ranged weapons Jam (see page 255), whilst characters with cybernetic implants must pass a Routine (+10) Toughness Test or suffer 1d5 Damage, ignoring Toughness Bonus and Armour.
 
-69
-
--71
+69-71
 
 Warp Madness:A violent ripple of tainted discord causes all creatures within 2d10 metres (with the exception of the psyker) to become Frenzied for a Round and suffer 1d5 Corruption Points unless they can pass a Difficult (–10) Willpower Test.
 
-72
+72-74
 
--74
+Perils of the Warp: The Warp opens in a maelstrom of energy. Roll on Table 7–3: Perils of the Warp , (see page 228) instead.
 
-Perils of the Warp: The Warp opens in a maelstrom of energy. Roll on Table 7–3: Perils of the Warp , (see + page 228) instead.
-
-75
+75+
 
 <!-- page 229 -->
 

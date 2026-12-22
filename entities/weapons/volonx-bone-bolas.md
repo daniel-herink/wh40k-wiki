@@ -3,7 +3,7 @@ title: "Volonx Bone Bolas"
 slug: volonx-bone-bolas
 type: weapon
 created: 2026-12-18
-updated: 2026-12-21
+updated: 2026-12-22
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -21,6 +21,8 @@ class: ["Thrown"]
 
 ## Description
 
-Class: Thrown (Primitive) A bolas consists of two or three stone or metal weights joined
+**Class:** Thrown (Primitive)
+
+A bolas consists of two or three stone or metal weights joined
 
 _Source: DH1 The Inquisitor's Handbook, p. 95_

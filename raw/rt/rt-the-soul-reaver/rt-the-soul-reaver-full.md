@@ -933,13 +933,9 @@ Some secrets take time to come to fruition and can be used to uncover even more 
 
 The Explorers can use Favour to gain weapons, secrets, or manipulate events, eventually allowing the Explorers to escape. It can be imagined that the Explorers gain Favour in a variety of forms, and Favour does not necessarily equate to someone owing the Explorers a good turn or the PCs gaining extra privileges from their masters. Favour is always a form of “soft” power, and can stand for a plethora of different means to their end. Favour represents standing amongst the slaves of the pit, however it also represents the ability to slip a word into the right ear, the opportunity to overhear a piece of information, or sometimes simply the blind luck of being in the right place at the right time. The Explorers never gain the ability to control or directly demand things of their Dark Eldar captors, but the Explorers might use Favour for clever and highly subtle manipulation to get the results that they desire. For a specific list of items, services, and information that can be acquired through Favour, see Table 2–1: Favour.
 
-Table 2—1: Favo
+Table 2—1: Favour
 
-ur
-
-Favour Cost Effe
-
-ct
+Favour Cost Effect
 
 #### THE ROAD TO FREEDOM
 
@@ -1791,9 +1787,7 @@ The Dark Eldar care not who suffers or where pain comes from, only that agony ab
 
 As with human characters, characteristics are generated one at a time for Dark Eldar. However, where human characteristics are all generated in the same way, by rolling 2d10 and adding 25 to the total, Dark Eldar have different basic values for each characteristic. These are detailed on Table 4-1: Dark Eldar Characteristics. Starting Wounds: Dark Eldar characters roll 1d5+1 and add twice their starting Toughness Bonus to the result to determine their starting number of wounds. Starting Fate Points: All Dark Eldar characters begin play with 1 Fate Point.
 
-Table 4—1: Dark
-
-Eldar Characteristics
+Table 4—1: Dark Eldar Characteristics
 
 Characteristic Weapon Skill Ballistic Skill Strength Toughness Agility Intelligence Perception Willpower Fellowship
 

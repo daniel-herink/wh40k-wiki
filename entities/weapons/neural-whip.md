@@ -25,7 +25,9 @@ class: ["Melee"]
 
 ## Description
 
-Class: Melee (Shock) An advanced version of a regular whip, a neural whip can stun or kill outright through the massive electrical surges they impart as their long metallic lashes hit flesh. At low settings they are often used to “encourage” workers or ratings to increase their enthusiasm, whilst higher settings can drop an enemy dead in a single strike. Even unpowered, each blow from the whip lacerates bare flesh. Though it is not a thrown weapon, a neural whip has a longer range than most melee weapons and is able to strike foes up to three metres away.
+**Class:** Melee (Shock)
+
+An advanced version of a regular whip, a neural whip can stun or kill outright through the massive electrical surges they impart as their long metallic lashes hit flesh. At low settings they are often used to “encourage” workers or ratings to increase their enthusiasm, whilst higher settings can drop an enemy dead in a single strike. Even unpowered, each blow from the whip lacerates bare flesh. Though it is not a thrown weapon, a neural whip has a longer range than most melee weapons and is able to strike foes up to three metres away.
 
 _Source: DH1 The Inquisitor's Handbook, p. 163_
 

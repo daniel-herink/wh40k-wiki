@@ -3,7 +3,7 @@ title: "Plasma Blaster"
 slug: plasma-blaster
 type: weapon
 created: 2026-12-18
-updated: 2026-12-21
+updated: 2026-12-22
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -21,6 +21,8 @@ class: ["Basic"]
 
 ## Description
 
-Class: Basic (Plasma) A unique variant crafted as a combi-weapon, it incorporates two plasma guns which, when fired together, give twice the effective damage, but also at a higher risk to the user. The guns share the same fuel canisters, lowering the weight of the weapon but keeping the number of shots it can fire to roughly the same as a regular plasma gun. Plasma Blaster
+**Class:** Basic (Plasma)
+
+A unique variant crafted as a combi-weapon, it incorporates two plasma guns which, when fired together, give twice the effective damage, but also at a higher risk to the user. The guns share the same fuel canisters, lowering the weight of the weapon but keeping the number of shots it can fire to roughly the same as a regular plasma gun. Plasma Blaster
 
 _Source: DH1 The Inquisitor's Handbook, p. 175_

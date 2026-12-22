@@ -21,6 +21,8 @@ class: ["Melee or Thrown"]
 
 ## Description
 
-Class: Melee (Primitive) The Emperor’s Whisper is the blade carried by members of the powerful Tithe Guild—the powerbrokers of the eightfold cities. Crafted from ceramics and unique alloys, the result they say is “as sharp as sin”. Each is a deadly work of art, capable of slicing a hand off with a single blow and punching easily through light armour. On Landunder, the Whisper blade is more than simply a weapon; it is a badge of office and a sign of great status. To be gifted with a Whisper blade, if you are not of the Landrian Tithe Guild, is viewed as an incredible honour.
+**Class:** Melee (Primitive)
+
+The Emperor’s Whisper is the blade carried by members of the powerful Tithe Guild—the powerbrokers of the eightfold cities. Crafted from ceramics and unique alloys, the result they say is “as sharp as sin”. Each is a deadly work of art, capable of slicing a hand off with a single blow and punching easily through light armour. On Landunder, the Whisper blade is more than simply a weapon; it is a badge of office and a sign of great status. To be gifted with a Whisper blade, if you are not of the Landrian Tithe Guild, is viewed as an incredible honour.
 
 _Source: DH1 The Inquisitor's Handbook, p. 124 (described under ““Emperor’s Whisper” Landrian Blade”)_

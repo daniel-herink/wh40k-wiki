@@ -21,6 +21,8 @@ class: ["Pistol"]
 
 ## Description
 
-Class: Pistol (Las) A simple utility weapon, the Civitas is another model whose origins date back far into Imperial history. The Civitas is both somewhat bulky and inefficient (owing to lower quality components than a military-grade laspistol), but remains popular due to its ease of manufacture, longevity and simplicity of maintenance. These pistols are made on almost every major hive world for planetary defence armouries and civilian hands. Millions of these pistols are in circulation, from a simple polysteel and resin model an underhive declamator might own in hopes of defending his wares in the Tranch warrens, to a family heirloom furnished in hand-carved night corral and worn with pride by one of the sailwrights on the edgeworld of St Astrid’s Fall.
+**Class:** Pistol (Las)
+
+A simple utility weapon, the Civitas is another model whose origins date back far into Imperial history. The Civitas is both somewhat bulky and inefficient (owing to lower quality components than a military-grade laspistol), but remains popular due to its ease of manufacture, longevity and simplicity of maintenance. These pistols are made on almost every major hive world for planetary defence armouries and civilian hands. Millions of these pistols are in circulation, from a simple polysteel and resin model an underhive declamator might own in hopes of defending his wares in the Tranch warrens, to a family heirloom furnished in hand-carved night corral and worn with pride by one of the sailwrights on the edgeworld of St Astrid’s Fall.
 
 _Source: DH1 The Inquisitor's Handbook, p. 113 (described under “Civitas Pattern Laspistol”)_

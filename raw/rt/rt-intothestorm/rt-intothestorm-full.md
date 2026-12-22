@@ -189,21 +189,9 @@ In the ROGUE TRADER Core Rulebook, players are able to create and customise thei
 
 In this chapter, there are six new Home Worlds from which Explorers can hail, and a new set of options called Lineages. In addition to the new Home Worlds and Lineages, the other lines on the Origin Path include new selections to choose from. These selections work just like the ones presented in ROGUE TRADER. Combined with those choices, these new possibilities can help flesh out the player’s Explorer and create distinct characters that are unique in the 41st Millennium and potentially possess specific ties to the Koronus Expanse.
 
-Within some of these new selections the players have several options to choose from—similar to the choices they have with the Lure of the Void selections in the core rulebook. Some of these new options have Ex (xp) costs associated with them due to the a confer. However, it should be noted that inclu choices in a game is optional, and players s GM’s permission before selecting one.
+Within some of these new selections the players have several options to choose from—similar to the choices they have with the Lure of the Void selections in the core rulebook. Some of these new options have Experience Point (xp) costs associated with them due to the advantages they confer. However, it should be noted that including these new choices in a game is optional, and players should gain the GM’s permission before selecting one.
 
-perience Point dvantages they ding these new
-
-hould gain the
-
-In addition to the character customis players and Game Masters can also make u Ship and Warrant Path generation system pre this chapter. This new system works in a sim the Origin Path. Instead of rolling randomly a Warrant of Trade and starting Ship Points the Explorers to determine significant detai their Dynasty’s Warrant of Trade and th points to go along with it.
-
-ation options, se of the new
-
-sented later in ilar fashion to to generate
-
-, it allows
-
-ls about e ship
+In addition to the character customisation options, players and Game Masters can also make use of the new Ship and Warrant Path generation system presented later in this chapter. This new system works in a similar fashion to the Origin Path. Instead of rolling randomly to generate a Warrant of Trade and starting Ship Points, it allows the Explorers to determine significant details about their Dynasty’s Warrant of Trade and the ship points to go along with it.
 
 ## New Home
 
@@ -381,39 +369,19 @@ The great battlefleets of the Imperial Navy are among the most ordered and disci
 
 #### LIFE IN THE BATTLEFLEET
 
-The men and women of the Imperial Battlefleets are a proud, martially-minded people with a strong sense of honour. Crews live together on ship, eat together, and face the enemies of the Imperium together. Since they are trained from birth, they have knowledge of shipboard life that surpasses many of the most knowledgeable void-born. From the moment they are ab Battlefleet are taught how to m deal with ship-board emergenci travel. As they mature, they more complicated pursuits such ship-based weaponry, spatial na basic naval tactics. They learn t their ship and their Battlefleet, a the pride that comes from being Emperor’s finest. Members of the Battlefleets are and varied lot, but they have a few in common with each other almost universally respect duty, l and integrity, and show great str of character. Conversely, they d those who show weakness, d and those who are generally laz inconsistent. Compared to the Born of Chartist and trade vesse have a larger physical build, th living in more normal gravity
+The men and women of the Imperial Battlefleets are a proud, martially-minded people with a strong sense of honour. Crews live together on ship, eat together, and face the enemies of the Imperium together. Since they are trained from birth, they have knowledge of shipboard life that surpasses many of the most knowledgeable void-born. From the moment they are able, the people serving the Battlefleet are taught how to move about in zero gravity, deal with ship-board emergencies, and handle warp travel. As they mature, they more complicated pursuits such as learning ship-based weaponry, spatial navigation, and basic naval tactics. They learn the history of their ship and their Battlefleet, and they learn the pride that comes from being among the Emperor’s finest. Members of the Battlefleets are a diverse and varied lot, but they have a few things in common with each other. They almost universally respect duty, loyalty, and integrity, and show great strength of character. Conversely, they despise those who show weakness, deceit, and those who are generally lazy and inconsistent. Compared to the Void Born of Chartist and trade vessels, they have a larger physical build, the result of living in more normal gravity
 
-le, the people serving the ove about in zero gravity,
+progress on to
 
-es, and handle warp
+conditions
 
-progress on to as learning vigation, and
+than that of their counterparts..
 
-he history of nd they learn
+Members of the battlefleets are also
 
-among the
+more respected for their role as
 
-a diverse things
-
-. They
-
-oyalty, ength
-
-espise eceit, y and Void ls, they
-
-e result of
-
-conditions nterparts.. ts are also eir role as
-
-than that of their cou
-
-Members of the battleflee
-
-more respected for th
-
-humanity’s protect
-
-ors among
+humanity’s protectors among
 
 the stars.
 
@@ -423,19 +391,15 @@ You were born to a life aboard ship. Nothing stirs your blood more than sailing 
 
 Because of the close-in nature of ships, Battlefleet
 
-characters are unaccustomed to fightin
+characters are unaccustomed to fighting in open spaces
 
-g in open spaces
+or on the “dirtside” of planets. While they are on a
 
-or on the “dirtside” of planets. Whil
+planet they suffer a –2 penalty to Initiative
 
-e they are on a alty to Initiative stic Skill penalty Long Range or
+Tests and double the Ballistic Skill penalty
 
-planet they suffer a –2 pen
-
-Tests and double the Balli
-
-for firing weapons at
+for firing weapons at Long Range or
 
 greater. These penalties the character if they are
 
@@ -443,37 +407,31 @@ don’t apply to inside a tunnel
 
 or other confined space.
 
-Starting Wounds: Batt
+Starting Wounds: Battlefleet characters
 
-lefleet characters ing Toughness 5 to the result to arting number of
+double their starting Toughness
 
-double their start
+Bonus and add 1d5 to the result to
 
-Bonus and add 1d
-
-determine their st
+determine their starting number of
 
 Wounds.
 
 Starting Fate
 
-Points: Roll mine a battlefleet
+Points: Roll
 
-1d10 to deter
+1d10 to determine a battlefleet
 
-character’s star
+character’s starting Fate Points.
 
-ting Fate Points. e begins with 3
-
-On a 1–6, h
+On a 1–6, he begins with 3
 
 Fate Points;
 
 on a 7–10, he
 
-begins with
-
-4 Fate Points.
+begins with 4 Fate Points.
 
 <!-- page 14 -->
 
@@ -563,67 +521,43 @@ Oftentimes, a rival family member covets the throne at the expense of all else. 
 
 #### Child of Dynasty Characters
 
-You are the child of a Your dynasty may be tho parents were awarded th considered to be an ups have been given the tra dynasty alive for at least
+You are the child of a Your dynasty may be thousands of years old, or perhaps your parents were awarded their own Warrant and your dynasty is considered to be an upstart.. Whatever the case may be, you have been given the training needed to keep your family’s dynasty alive for at least another generation.
 
-family gifted with a Warrant of Trade. usands of years old, or perhaps your eir own Warrant and your dynasty is
+family gifted with a Warrant of Trade.
 
-tart.. Whatever the case may be, you
+You are the chosen son or daughter of a powerful Rogue Trader. You may have been granted responsibility of inheriting your dynasty’s Warrant of Trade, in which case you have assumed the coveted title of Rogue Trader. However, it is just as likely that you saw the Warrant passed on to one of your siblings, and you are either expected to support them in their Endeavours, or plunge into the
 
-ining needed to keep your family’s another generation. son or daughter of
-
-You are the chosen a powerful Rogue T have been granted responsibility of inhe dynasty’s Warrant of Tr in which case you hav assumed the coveted title of Rogue Trader. However, it is just as likely that you saw the Warrant passed on to one of your siblings, and you are either expected to support them in their Endeavours, or plunge into the
-
-rader. You may
-
-the immense riting your
-
-ade, e
+the immense
 
 unknown to make your fortune and earn glory for your family with your own resourcefulness. How you do this is up to you and whatever abilities you may possess, and you may even go so far as to sign on with a different Rogue Trader to grasp the opportunities you seek.
 
 You have been gifted with immense rank and privilege, and the immense responsibilities to go with them. Trained in command and the intricacies of commerce, you are ambitious and perhaps even a bit devious. However, duplicity is the trademark of a child of your dynasty, and you know your trade well. You will use every shred of ingenuity to ensure your family’s name survives in the cruel and uncaring world of the 41st Millennium. On the Origin Path chart, Child of Dynasty may be taken instead of Noble Born. Characteristic Modifiers: –3 Toughness; +3 Intelligence; –5 Willpower; +5 Fellowship Starting Skills: The Child of Dynasty character begins with Literacy (Int), and Speak (High Gothic) as trained Skills. Dynastic Warrant: Due to the prestigious heritage of a Child of Dynasty, they can bring considerable resources to bear when outfitting a starship. All Child of Dynasty characters add an extra +3 Ship Points to those already generated when building the group’s ship. However, a group with a Child of Dynasty Character may not exchange their Ship Points for Profit Factor—any unspent Ship Points at the end of creating their starship are lost. Honour Amongst One’s Peers: Even the most unimportant offspring of a Rogue Trader dynasty are likely to have grown up amongst the rarefied heights of Imperial aristocracy, and can handle themselves amongst them without embarrassment.
 
-A Child of Dynasty gains a to interact with high-rankin members of the Imperial no when this bonus applies is u Unseen Enemy: This char their position, their wealth
-
-+5 bonus to all Fellowship Tests
-
-g officials of the Imperium and bility in a formal setting (exactly p to the GM). acter has an enemy who covets
-
-, or their ship. The Child of
+A Child of Dynasty gains a +5 bonus to all Fellowship Tests to interact with high-ranking officials of the Imperium and members of the Imperial nobility in a formal setting (exactly when this bonus applies is up to the GM). Unseen Enemy: This character has an enemy who covets their position, their wealth, or their ship. The Child of
 
 Dynasty has no idea who
 
-this person is, or the fact that hem. The GM determines this
+this person is, or the fact that
 
-they’re coming for t
+they’re coming for them. The GM determines this
 
 foe and is free to
 
-reveal this enemy at any given cter gains the Enemy Talent; the s unseen foe. g Wounds: The Child of Dynasty
+reveal this enemy at any given
 
-time. The chara
+time. The character gains the Enemy Talent; the
 
-group is thi
+group is this unseen foe.
 
-Startin
+Starting Wounds: The Child of Dynasty
 
-doubl
+doubles his starting Toughness Bonus
 
-es his starting Toughness Bonus d adds 1d5 to the result to
+and adds 1d5 to the result to determine their starting number of Wounds.
 
-an det W
+Starting Fate Points: Roll 1d10 to determine this character’s starting Fate Points. On a 1–3, begins with 2 Fate Points; on a 4–7, he begins with 3 Fate Points; on an 8 – 10, he
 
-ermine their starting number of ounds.
-
-St to Fat 2 F wit
-
-arting Fate Points: Roll 1d10 determine this character’s starting
-
-e Points. On a 1–3, begins with ate Points; on a 4–7, he begins h 3 Fate Points; on an 8 – 10, he
-
-be
-
-gins with 4 Fate Points.
+begins with 4 Fate Points.
 
 <!-- page 17 -->
 
@@ -1709,11 +1643,7 @@ Bionics are completely unknown amongst the Kroot, and their unusual musculature 
 
 #### KROOT AND TECHNOLOGY
 
-Generally speaking, the Kroot are still a mostly primitive culture. The Kroot have learned how to operate some examples of advanced technology, including their Tauadapt Kroot
-
-ed Kroot rifles and warsphere spacecraft, but a typical
-
-still lives as his ancestors did centuries
+Generally speaking, the Kroot are still a mostly primitive culture. The Kroot have learned how to operate some examples of advanced technology, including their Tauadapted Kroot rifles and warsphere spacecraft, but a typical Kroot still lives as his ancestors did centuries
 
 ago. Kroot generally disdain any kind of heavy armour, preferring the range of motion their unique musculature and skeletal structures allow. Their unique shape and distinctive movements also render human armor thoroughly incompatible. Customising equipment for a Kroot is an expensive process. Any human weapons, armour, or gear modified for a Kroot’s body increases its Rarity by one step, due to the effort involved.
 
@@ -2761,87 +2691,73 @@ Marius Hax have simply moved outward into the Expanse. The fact that Governor Ha
 
 Because Calixian Privateers openly engage in activity that is considered morally unsound at best and outright illegal at worst, they must frequently deal with the dregs of society, from smugglers, criminal syndicates, fallen nobles, and slavers, to entire populations rendered destitute by the actions of other Privateers. By maintaining close ties to these unsavoury types, Privateers are able to build sprawling power bases and support networks beyond the influence of their patrons. When times become hard and conflicts arise between a Privateer and his patron, these shadowy allies and reluctant accomplices are turned to for aid. Privateers who cultivate such alliances often find themselves rulers of piratical kingdoms and criminal empires. A wise patron keeps a close watch on their Privateer, lest he become too successful and begins to question the need for his relationship.
 
-There are as many different types of Calixian Privateer as there are Warrants of Trade. For every ruthless brigand there is a gentleman thief, for every raiding marauder, a champion and defender of the people. For every destitute Rogue Trader forced into servitude while seeking an ally, there is a browbeating pirate king with a patron living in virtual imprisonmen the gilded gage of a palatial estate. The two traits all Privateers have in common are close ties to their patr well-earned reputations, both good and ill.
+There are as many different types of Calixian Privateer as there are Warrants of Trade. For every ruthless brigand there is a gentleman thief, for every raiding marauder, a champion and defender of the people. For every destitute Rogue Trader forced into servitude while seeking an ally, there is a browbeating pirate king with a patron living in virtual imprisonment within the gilded gage of a palatial estate. The two traits all Privateers have in common are close ties to their patrons and well-earned reputations, both good and ill.
 
-t within
-
-Calixian ons and
+Calixian
 
 #### BECOMING A CALIXIAN PRIVATEER
 
-All one needs to become a Calixian Privateer is a pat
+All one needs to become a Calixian Privateer is a patron and
 
-ron and . Viable erchant b-sector
+a Warrant of Trade amended with a Letter of Marque. Viable
 
-a Warrant of Trade amended with a Letter of Marque
+patrons include corporations, Imperial nobility, merchant
 
-patrons include corporations, Imperial nobility, m
+houses, Navigator Houses, Planetary and Sub-sector
 
-houses, Navigator Houses, Planetary and Su
+Governors, Rogue Trader Dynasties, and wealthy guilds. The
 
-Governors, Rogue Trader Dynasties, and wealthy gui
+roster of potential patrons is long, giving enterprising Rogue
 
-lds. The Rogue arque is
+Traders their pick of allies. Attaining a Letter of Marque is
 
-roster of potential patrons is long, giving enterprising
-
-Traders their pick of allies. Attaining a Letter of M
-
-more problematic. While some would-be patrons
-
-loudly
+more problematic. While some would-be patrons loudly
 
 proclaim their ability and desire to issue Letters of
 
-Marque e, most er, and
+Marque
 
-to any Rogue Trader willing to pledge their servic
+to any Rogue Trader willing to pledge their service, most
 
-often patrons and Dynasties must petition each oth
+often patrons and Dynasties must petition each other, and
 
 the Adeptus Terra, for the privilege. It is for these
 
-reasons minutia cating a
+reasons minutia
 
 that many keen Rogue Traders pore over the legal
 
-of their Warrants, hoping to find a notation indi
+of their Warrants, hoping to find a notation indicating a
 
-Letter of Marque that was never rescinded and t
+Letter of Marque that was never rescinded and that they
 
-hat they tizen of to find
+can claim by birthright. Many a well-to-do citizen of
 
-can claim by birthright. Many a well-to-do ci
+the Imperium has been rudely awakened only to find
 
-the Imperium has been rudely awakened only
+a Rogue Trader’s ship darkening the skies over their
 
-a Rogue Trader’s ship darkening the skies ov
-
-er their spitality
-
-estate, her captain demanding the same ho
+estate, her captain demanding the same hospitality
 
 once afforded a long-dead ancestor.
 
-Required Career:Rogue Trader Alternate Rank: 2 or Higher (7,0 Other Requirement Rogue Trader must pos
+Required Career:Rogue Trader Alternate Rank: 2 or Higher (7,000 xp). Other Requirements: Rogue Trader must possess the
 
-00 xp). s: A sess the t before
+A
 
-Renowned Warrant Talen
+Renowned Warrant Talent before
 
-becoming a Calixian Pri
-
-vateer.
+becoming a Calixian Privateer.
 
 <!-- page 78 -->
 
 Calixian Privateer Advances
 
-Advance Cost Type Prerequisite Scholastic Lore (Imperial Warrants) 100 Skill Carouse 200 Skill Ciphers (Underworld) 200 Skill Deceive 200 Skill Deceive +10 200 Skil Forbidden Lore (Pirates) 200 Skill Forbidden Lore (Pirates) +10 200 Skill Forbidden Lore (Pirates) Gamble 200 Skill Intimidate 200 Skill Pilot (Space Craft) +10 200 Skill Pilot (Space Craft) Scholastic Lore (Judgement) 200 Skill Charm +10 300 Skill Charm Command +10 400 Skill Command Secret Tongue (Underdecks) 300 Skill Peer (Nobility) 100 Talent Fel 30 Peer (Underworld) 100 Talent Fel 30 Hatred (Rogue Trader) 200 Talent Two Weapon Wielder (Melee) 200 Talent WS 35, Ag 35 Two Weapon Wie lder (Ba llis tic ) 200 Ta lent BS 35, Ag 35 d 300 T l T 30
+Advance Cost Type Prerequisite Scholastic Lore (Imperial Warrants) 100 Skill Carouse 200 Skill Ciphers (Underworld) 200 Skill Deceive 200 Skill Deceive +10 200 Skil Forbidden Lore (Pirates) 200 Skill Forbidden Lore (Pirates) +10 200 Skill Forbidden Lore (Pirates) Gamble 200 Skill Intimidate 200 Skill Pilot (Space Craft) +10 200 Skill Pilot (Space Craft) Scholastic Lore (Judgement) 200 Skill Charm +10 300 Skill Charm Command +10 400 Skill Command Secret Tongue (Underdecks) 300 Skill Peer (Nobility) 100 Talent Fel 30 Peer (Underworld) 100 Talent Fel 30 Hatred (Rogue Trader) 200 Talent Two Weapon Wielder (Melee) 200 Talent WS 35, Ag 35 Two Weapon Wie lder (Ba llis tic ) 200 Ta lent BS 35, Ag 35 d 300 T alent T 30
 
-Deca ence a ent Nerves of Steel 300 Talent Bloodtracker 500 Talent H d B i 500 T l
+Deca ence Nerves of Steel 300 Talent Bloodtracker 500 Talent H d B 500 T alent
 
-ar arga n a ent Whispers 500 Talent Int 40, Fel 30
+ar argain Whispers 500 Talent Int 40, Fel 30
 
 Entrusted aboard the Late of Capricorn, en-route to Port Wander from Lucin’s Breath, 018.814.M41.
 
@@ -4311,21 +4227,11 @@ A lascutter can also be used to cut through plates of hullmetal or adamantium up
 
 ## SOLID PROJECTILE WEAPONS
 
-The technology for solid projectile weapons dates b earliest history of ancient Terra and beyond.
-
-ack to the
+The technology for solid projectile weapons dates back to the earliest history of ancient Terra and beyond.
 
 #### “A BSOLUTION” SNIPER RI FLE
 
-Less advanced than the standard military needle sn this solid projectile weapon is more easily obtain very effective against lightly armoured targets. Co with a tripod brace, silencer, and telescopic sigh the hands of a skilled marksman it can quickly cr insurrections, put down rebellious natives, or qu labour revolts.
-
-iper rifle, able and mplete
-
-t, in
-
-ush
-
-ash
+Less advanced than the standard military needle sniper rifle, this solid projectile weapon is more easily obtainable and very effective against lightly armoured targets. Complete with a tripod brace, silencer, and telescopic sight, in the hands of a skilled marksman it can quickly crush insurrections, put down rebellious natives, or quash labour revolts.
 
 The integral noise baffles built into the rifle make it very quiet.
 
@@ -5093,31 +4999,15 @@ For those who must face psykers without any psychic ability of their own, a null
 
 #### INERTIAL HAMMER
 
-Found mostly in the ruins o several ancient dead world surrounding the Cauldron, t so-called Inertial Hammers hav long haft, nearly shoulder high to believe the xenos race tha were taller than normal human a dead black colour, flaring in striking surface at one end. Th surrounded by what are though cables and the esoteric engin the device. When swung, the h gather inertial energy expone weapon seems lighter and swin the further it moves. On impa transformed into kinetic energ strike in a single arc with en force to rupture a tank hull.
+Found mostly in the ruins of several ancient dead worlds surrounding the Cauldron, the so-called Inertial Hammers have very long haft, nearly shoulder high (leaving some to believe the xenos race that created them were taller than normal humans). The head is a dead black colour, flaring into a huge flat striking surface at one end. The other end is surrounded by what are thought to be power cables and the esoteric engines that drive the device. When swung, the head seems to gather inertial energy exponentially, so the weapon seems lighter and swings more easily the further it moves. On impact the inertia is transformed into kinetic energy, allowing it to strike in a single arc with enough concussive force to rupture a tank hull.
 
-f s
+If the user performs an Action with this weapon, the weapon deals an additional 1d10+3 I damage (for 2d10+10 total). This weapon requires two hands to use.
 
-he e very
-
-(leaving some
-
-t created them s). The head is to a huge flat
-
-e other end is t to be power es that drive
-
-ead seems to ntially, so the
-
-gs more easily ct the inertia is y, allowing it to
-
-ough concussive
-
-If the user performs an Action with this weapon, the w additional 1d10+3 I damage total). This weapon requires tw
-
-All Out Attack eapon deals an (for 2d10+10 o hands to use.
+All Out Attack
 
 #### MACRO-HAMMER
 
-These puissant archeotech thought to date back to the Technology. However, thus only been discovered on a cache hidden amongst the ru world of Zayth. The Disciples
+These puissant archeotech thought to date back to the Technology. However, thus only been discovered on a cache hidden amongst the ruins of the world of Zayth. The Disciples of Thule seized the majority
 
 weapons are
 
@@ -5127,9 +5017,7 @@ far they have
 
 long-lost city-
 
-ins of the war-
-
-of Thule seized the majority
+war-
 
 of the weapons, though a few have found their hands into
 
@@ -5703,15 +5591,11 @@ A Common Craftsmanship Modular Hab Base includes: one barracks for up to 40 peop
 
 #### LINGUA-VOX SERVITO R
 
-Useful to diplomats and explorers, a Lingua-Vox Servitor is a specially designed servo-skull equipped with an advanced linguistic cogitation engine. The Lingua-Vox hovers just over the shoulder of its master, aiding him in translating and understanding unfamiliar tongues. An Explorer with an active Lingui-Vox Servitor treats all Speak Language Skills as Basic Skills. Best Craftsmanship Li capable of deciphering Secret Tong
-
-nqua-Vox drones are ues.
+Useful to diplomats and explorers, a Lingua-Vox Servitor is a specially designed servo-skull equipped with an advanced linguistic cogitation engine. The Lingua-Vox hovers just over the shoulder of its master, aiding him in translating and understanding unfamiliar tongues. An Explorer with an active Lingui-Vox Servitor treats all Speak Language Skills as Basic Skills. Best Craftsmanship Linqua-Vox drones are capable of deciphering Secret Tongues.
 
 #### LOCKE-PATTE RN LONG- RANGE AUSPEX
 
-This is a larger and more powerf version of the hand-held ausp devices used by Imperial agents, usually mounted on a large, transportable chassis for added stability. Though bulky, it can scan huge areas of terrain as well as the sky above and the ground below to detect movement patterns, vox signals, seismic disturbances, and other programmed criteria. Its onboard cogitators analyse and
-
-ul ex
+This is a larger and more powerful version of the hand-held auspex devices used by Imperial agents, usually mounted on a large, transportable chassis for added stability. Though bulky, it can scan huge areas of terrain as well as the sky above and the ground below to detect movement patterns, vox signals, seismic disturbances, and other programmed criteria. Its onboard cogitators analyse and
 
 <!-- page 138 -->
 
@@ -5883,15 +5767,11 @@ Table 3—13: Tools
 
 –Vox-log fragment found at the site of a lost Egarian
 
-Dominion Expedition R
+Dominion Expedition
 
-gue Traders are some of the few members of the
+Rogue Traders are some of the few members of the
 
-o
-
-mperium who can handle the strange items of the xenos
-
-I without being immediately condemned to death for
+Imperium who can handle the strange items of the xenos without being immediately condemned to death for
 
 doing so. Even with their wide remit, however, a Rogue Trader should be careful lest some overzealous Inquisitor or Imperial official decide to punish his “transgression.” However, some items crafted by human hands can be just as strange as those created by xenos, and these are often very valuable to a Rogue Trader. All of these items are automatically Good Craftsmanship—Common and Poor versions are likely frauds passed as the real thing.
 
@@ -6119,9 +5999,7 @@ Larger and fiercer looking than the common Choppa, Big Choppas are brutal two-ha
 
 #### GRA BBA STIKK
 
-Ork slavers known as Runtherdz commonly use grabba stikks. Consistin metal pole, a deceptively simple pulley an articulated barbed claw, grabba stik capture and restrain potential slaves.
-
-g of a sturdy system, and ks are used to
+Ork slavers known as Runtherdz commonly use grabba stikks. Consisting of a sturdy metal pole, a deceptively simple pulley system, and an articulated barbed claw, grabba stikks are used to capture and restrain potential slaves.
 
 #### GROTWHIP
 
@@ -6135,25 +6013,17 @@ Table 3—18: Ork Melee Weapons
 
 ## KUSTOM BITZ
 
-Like human weapons, Ork weapons can be upgraded to enhance their performance. Orks forever tinker with their weapons, strapping on extra bitz that occasionally improve the weapon’s performance. An Ork with the Trade (Armourer) Skill may upgrade weapons by making a successful Test. It is important to note that Ork weapons cannot be given human upgrades (see ROGUE TRADER, Table 5-9: Weapon Upgrades, page 133) and human weapons cannot be given Ork upgrades. The following upgrades cannot be used to modify human weapons.
+Like human weapons, Ork weapons can be upgraded to enhance their performance. Orks forever tinker with their weapons, strapping on extra bitz that occasionally improve the weapon’s performance. An Ork with the Trade (Armourer) Skill may upgrade weapons by making a successful Test. It is important to note that Ork weapons cannot be given human upgrades (see ROGUE TRADER, Table 5-9: Weapon Upgrades, page 133) and
+
+human weapons cannot be given Ork upgrades. The following upgrades cannot be used to modify human weapons.
 
 #### BIGGA BARREL
 
-A longer barrel and crude rifling give this weapon additional
-
-r
-
-ange. Increase the weapon’s range by 10 metres. Upgrades: Any ranged weapon.
+A longer barrel and crude rifling give this weapon additional range. Increase the weapon’s range by 10 metres. Upgrades: Any ranged weapon.
 
 #### BIGGA KLIP
 
-Somehow, room for additional ammunition has been added to
-
-t a
-
-he weapon, often in the form of additional clips or dangling
-
-mmo belts, doubling the weapon’s Clip size. Upgrades: Any Ranged weapon.
+Somehow, room for additional ammunition has been added to the weapon, often in the form of additional clips or dangling ammo belts, doubling the weapon’s Clip size. Upgrades: Any Ranged weapon.
 
 #### KOMBI-SHOOTA
 
@@ -6330,9 +6200,7 @@ This chapter provides information about life aboard a starship, then details new
 
 –First standing order of Captain Krassus, Battlefleet Gothic A
 
-Rogue Trader is master of his vessel, and his trusted retainers direct its workings with only slightly less authority. However, no matter how absolute their word, the Rogue Trader and his fellow Explorers are only the tip of the iceberg. They stand at the top of a vast pyramid of men and women ranging from the educated and highly trained command staff aboard a starship’s bridge, to the specialist crew-members who know something of the vessel’s arcane inner workings, to the armsmen who enforce discipline with the truncheon and protect the vessel with shotcannon and sabre. At the very bottom of the pyramid are the ratings, the dregs of society drafted aboard the ship. Only rarely do ratings prove their worth and are subsequently elevated to serve amongst the upper ranks of a starship’s crew. Usually, their lives are comprised of brute labour, and all too often are cut tragically short. There are no shortages of accidents waiting to happen aboard a starship, and that’s dis the myriad dangers lurking outside the hull.
-
-counting
+Rogue Trader is master of his vessel, and his trusted retainers direct its workings with only slightly less authority. However, no matter how absolute their word, the Rogue Trader and his fellow Explorers are only the tip of the iceberg. They stand at the top of a vast pyramid of men and women ranging from the educated and highly trained command staff aboard a starship’s bridge, to the specialist crew-members who know something of the vessel’s arcane inner workings, to the armsmen who enforce discipline with the truncheon and protect the vessel with shotcannon and sabre. At the very bottom of the pyramid are the ratings, the dregs of society drafted aboard the ship. Only rarely do ratings prove their worth and are subsequently elevated to serve amongst the upper ranks of a starship’s crew. Usually, their lives are comprised of brute labour, and all too often are cut tragically short. There are no shortages of accidents waiting to happen aboard a starship, and that’s discounting the myriad dangers lurking outside the hull.
 
 <!-- page 150 -->
 
@@ -7298,39 +7166,21 @@ Skimmer or hover vehicles use vertical jet engines or antigrav technology to ‘
 
 Flyers are aircraft that use aerodynamic principles of lift and powerful engines to remain aloft. They must be moving at least half of their cruising speed at all times other than takeoffs or landings to remain airborne—lest they crash into the ground in a ball of fire. This means flyers are not as versatile as skimmers. However they can fly faster, higher, and farther than any other vehicle besides spacecraft.
 
-Spacecraft come in many different shapes and sizes, but the ones dealt with here are on the small end of the spectrum: shuttles and fighter craft. These are used to transport goods and people from a planet into orbit to rendezvous with larger spaceships, or fight other fighter craft in the cold vacuum of the void. Spacecraft are the only vehicles able to leave the atmosphere of a planet rovides rules for using, purchasing, the Rogue Trader game, from ian speeders, to the fearsome gun walkers.
+Spacecraft come in many different shapes and sizes, but the ones dealt with here are on the small end of the spectrum: shuttles and fighter craft. These are used to transport goods and people from a planet into orbit to rendezvous with larger spaceships, or fight other fighter craft in the cold vacuum of the void. Spacecraft are the only vehicles able to leave the atmosphere of a planet
 
-The following chapter p and repairing vehicles in Sentinel walkers and civil cutters and massive mining
+The following chapter provides rules for using, purchasing, and repairing vehicles in the Rogue Trader game, from Sentinel walkers and civilian speeders, to the fearsome gun cutters and massive mining walkers.
 
-## VEHICLE CL
+## VEHICLE CLASSIFICATIONS
 
-## ASSIFICATIONS
+There are five basic vehicle types: Ground vehicle, walker, skimmer/hover, flyer, and spacecraft.
 
-There are five basic vehic skimmer/hover, flyer, and
+Ground vehicles commonly use treads or tyres as their means of locomotion. They’re as fast or manoeuvrable as skimmers, and can’t handle rough terrain like a walker, but they’re usually reliable, easy to manufacture, and Imperium, where skimmer tech is a dying and arcane art more than a science, ground vehicles are easily the most common.
 
-le types: Ground vehicle, walker,
+cheap. In the
 
-spacecraft. mmonly use treads or tyres otion. They’re as fast or
+Walkers are a subtype of ground vehicles that rely or more mechanical legs to move. These range from the ubiquitous Imperial Guard Sentinel to the fearsome Dreadnoughts of the Adeptus Astartes. Though they are slower than most ground vehicles, walkers are able to move through
 
-Ground vehicles co as their means of locom manoeuvrable as skimmer terrain like a walker, but th easy to manufacture, and Imperium, where skimme dying and arcane art mo science, ground vehicles a the most common.
-
-s, and can’t handle rough ey’re usually reliable,
-
-cheap. In the r tech is a re than a
-
-re easily
-
-Walkers are a subt ground vehicles that rely or more mechanical legs to These range from the ubiqu Imperial Guard Sentinel to fearsome Dreadnoughts of Adeptus Astartes. Thou they are slower than mos ground vehicles, walker are able to move throug
-
-ype of
-
-on two move. itous
-
-the the gh
-
-t s
-
-h
+on two
 
 terrain that would
 
@@ -7554,9 +7404,7 @@ The pilot can modify how fast or slowly his flyer moves by making a Challenging 
 
 If the pilot wants to quickly change direction he can make an extreme loop-turn, completely reversing direction in a very tight loop. The pilot must make a Hard (–20) Piloting Test. If he succeeds, the flyer moves forward, turns in a very tight turn, and ends up back where it started, facing the opposite direction. This counts as the aircraft’s move for the turn. This may not be combined with any other manoeuvres.
 
-#### Ti htTurn
-
-g
+#### Tight Turn
 
 If a pilot wants to turn more quickly, he can make a Challenging (+0) Piloting Test. On a success, and for each additional degree of success, he may move one less AU (to a
 
@@ -7772,35 +7620,25 @@ Each vehicle has a listed Availability, and may be Acquired just like any other 
 
 #### AQUILA LANDER
 
-The Aquila Lander is a multi-use lander and atmospheric flyer. Its distinctive eagle-pattern wings make it easily recognisable, and its customisability make it popular throughout the Imperium. An Aquil Lander can be converted into a luxury shuttle, cargo conveyor, or e military transport. Type: Spacecraft Tactical Speed: 24 m / 12 AUs Cruising Speed: 2,200 kph/7 VUs per Strategic Turn in Space Manoeuvrability: +10 Structural Integrity: 25 Size: Enormous Armour: Front 21, Side 21, Rear 20 Crew: Pilot Carrying Capacity: 10 people or equivalent in cargo.
+The Aquila Lander is a multi-use lander and atmospheric flyer. Its distinctive eagle-pattern wings make it easily recognisable, and its customisability make it popular throughout the Imperium. An Aquila Lander can be converted into a luxury shuttle, cargo conveyor, or even military transport. Type: Spacecraft Tactical Speed: 24 m / 12 AUs Cruising Speed: 2,200 kph/7 VUs per Strategic Turn in Space Manoeuvrability: +10 Structural Integrity: 25 Size: Enormous Armour: Front 21, Side 21, Rear 20 Crew: Pilot Carrying Capacity: 10 people or equivalent in cargo.
 
 #### Weapons
 
-1 Pilot-operated Autocannon (Facing Front, Range 300m (3 AUs 60, Reload 2 Full)
+1 Pilot-operated Autocannon (Facing Front, Range 300m (3 AUs), Heavy, S/2/5, 4d10+5 I, Pen 4, Clip 60, Reload 2 Full)
 
 #### Special Rules
 
-a ven
-
-), Heavy, S/2/5, 4d10+5 I, Pen 4, Clip
-
-Spacecraft: This vehicle may exit the atmosphere. While in the at the pilot’s choice. It gains all benefits and drawbacks of skimmers a at least half its cruising speed at all times lest it begin a terminal dive to the earth below. In either case, if it becomes completely immobilised due to damage, count the vehicle as destroyed instead as it crashes to the ground (or begins to fall out of the sky in a terminal dive). Availability: Scarce
+Spacecraft: This vehicle may exit the atmosphere. While in the atmosphere it may operate as a skimmer or flyer at the pilot’s choice. It gains all benefits and drawbacks of skimmers and flyers. If operating as a flyer, it must be moving at least half its cruising speed at all times lest it begin a terminal dive to the earth below. In either case, if it becomes completely immobilised due to damage, count the vehicle as destroyed instead as it crashes to the ground (or begins to fall out of the sky in a terminal dive). Availability: Scarce
 
 #### ARV USLIGHTER
 
-The Arvus Lighter is a utility shuttle designed to transp and goods from a planet to a ship in orbit. It is slow, unw unarmed, but very useful for transporting cargo. Most v carry several Argus or their equivalents. Type: Spacecraft Tactical Speed: 20 m / 22 AUs Cruising Speed: 1,600 kph/5 VUs per Strategic Turn in Space Manoeuvrability: –15 Structural Integrity: 30 Size: Enormous Armour: Front 24, Side 22, Rear 22 Carrying Capacity: 12 people or equivalent in cargo. Crew: Pilot, Co-Pilot
+The Arvus Lighter is a utility shuttle designed to transport personnel and goods from a planet to a ship in orbit. It is slow, unwieldy, and unarmed, but very useful for transporting cargo. Most void craft carry several Argus or their equivalents. Type: Spacecraft Tactical Speed: 20 m / 22 AUs Cruising Speed: 1,600 kph/5 VUs per Strategic Turn in Space Manoeuvrability: –15 Structural Integrity: 30 Size: Enormous Armour: Front 24, Side 22, Rear 22 Carrying Capacity: 12 people or equivalent in cargo. Crew: Pilot, Co-Pilot
 
 #### Weapons
 
 None
 
 #### Special Rules
-
-mosphere it may operate as a skimmer or flyer at nd flyers. If operating as a flyer, it must be moving
-
-ort personnel ieldy, and
-
-oid craft
 
 Spacecraft: This vehicle may exit the atmosphere. While in the atmosphere it may operate as a skimmer or flyer at the pilot’s
 
@@ -7832,9 +7670,7 @@ Pilot Operated Linked Weaponry: All weapons classified as “Pilot-operated” m
 
 #### CHIROPTERAN SCOUT
 
-Although a Rogue Trader’s ship can orbit above a planet and take in its entirety with a single augur-scan, often this is insufficient to discover a world’s secrets. To take a closer look, Rogue Traders in the Koronus Expanse employ vehicles like the Chiropteran Scout, produced on Scintilla. Small, poorly a auger arrays. When expecting trouble, Type: Flyer Tactical Speed: 30 m/ 16 AUs Cruising Speed: 1,200 kph Manoeuvrability: +10 Structural Integrity: 20 Size: Enormous Armour: Front 20, Side 20, Rear 20 Crew: Pilot, Co-Pilot (who also serv Carrying Capacity: None
-
-es as Auger Operator)
+Although a Rogue Trader’s ship can orbit above a planet and take in its entirety with a single augur-scan, often this is insufficient to discover a world’s secrets. To take a closer look, Rogue Traders in the Koronus Expanse employ vehicles like the Chiropteran Scout, produced on Scintilla. Small, poorly armoured, and unarmed, the Chiropteran is fast, manoeuvrable, and bristling with long-range auger arrays. When expecting trouble, which is most of the time, a Chiropteran is typically escorted by a Gun-cutter or fighter craft. Type: Flyer Tactical Speed: 30 m/ 16 AUs Cruising Speed: 1,200 kph Manoeuvrability: +10 Structural Integrity: 20 Size: Enormous Armour: Front 20, Side 20, Rear 20 Crew: Pilot, Co-Pilot (who also serves as Auger Operator) Carrying Capacity: None
 
 #### Weapons
 
@@ -7842,15 +7678,9 @@ None
 
 #### Special Rules
 
-rmoured, and unarmed, the Chiropteran is fast, manoeuvrable, and bristling with long-range
-
-which is most of the time, a Chiropteran is typically escorted by a Gun-cutter or fighter craft.
-
-Flyer: This aircraft uses aerody principals to stay aloft. When airbor ever becomes completely immobilise Vector Thrust Engines: The Chiro minutes before it must return to counting as a Flyer. It may do this once every hour. Long Range Auger Array: These sophisticated augers provide a detailed view of the land below, granting the operators a +20 bonus to all Awareness and Scrutiny Tests, and allowing scans in the same manner as an Auspex up to 50 kilometres away. Availability: Very Rare
+Flyer: This aircraft uses aerodynamic principals to stay aloft. When airborne, it must move at least half its cruising speed at all times lest it crash to the ground. If it ever becomes completely immobilised due to damage, count the vehicle as destroyed instead as it crashes to the ground. Vector Thrust Engines: The Chiropteran Scout may count as a Skimmer (and follow all the rules for a Skimmer) for up to 2 minutes before it must return to counting as a Flyer. It may do this once every hour. Long Range Auger Array: These sophisticated augers provide a detailed view of the land below, granting the operators a +20 bonus to all Awareness and Scrutiny Tests, and allowing scans in the same manner as an Auspex up to 50 kilometres away. Availability: Very Rare
 
 #### DROP POD
-
-namic ne, it must move at least half its cruising speed at all times lest it crash to the ground. If it d due to damage, count the vehicle as destroyed instead as it crashes to the ground. pteran Scout may count as a Skimmer (and follow all the rules for a Skimmer) for up to 2
 
 Used by the Imperium’s elite Space Marines, drop pods are one-way planetary assault vehicles. Launched from orbiting starships, they scream through the planet’s atmosphere with oversized rocket thrusters boosting them far past terminal velocity. They use an on-board cogitator to guide themselves on a collision course to their targets. Even the most advanced air defence systems have difficulty locking on to a drop pod travelling at up to 15,000 kilometres per hour straight down. At the last moment, powerful retro-rockets around the base fire, “slowing” the pod to a crushing, but survivable, landing. Drop Pods are rarely used by anyone other than the Space Marines, however some Rogue Traders in the Koronus Expanse have acquired modified Drop Pods for use with non Space Marines. Type: Spacecraft Tactical Speed: 100 AUs Cruising Speed: 2500 kph Manoeuvrability: +0 Structural Integrity: 30 Size: Enormous Armour: All 24 Crew: None Carrying Capacity: 10 individuals in power armour (which works to cushion the impact), or 10 individuals with specialist drop cocoons (which also help absorb the impact, in the absence of power armour).
 
@@ -7878,11 +7708,7 @@ Availability: Extremely Rare
 
 #### GUN-CUTTER
 
-The term “Gun-cutter” refers to a variety of armed and armoured spacecraft that can be used for orbit-to-ground transport, hostile landings, or even dogfighting. They can also be modified to add crew quarters for as many as six and are prized by organisations such as the Inquisition and Rogue Traders (for whom a multi-purpose spacecraft is a great asset). Type: Spacecraft Tactical Speed: 25 m/ 14 AUs Cruising Speed: 2,000 kph/ 5 VUs per Strategic Manoeuvrability: +0 Structural Integrity: 45 Size: Massive Armour: Front 40, Side 35, Rear 30 Crew: Pilot, Co-Pilot (optional), Tech-Priest Enginse 2 Gunners Carrying Capacity: Quarters for 6 people, max room for 30 or equivalent cargo.
-
-Turn in space
-
-er,
+The term “Gun-cutter” refers to a variety of armed and armoured spacecraft that can be used for orbit-to-ground transport, hostile landings, or even dogfighting. They can also be modified to add crew quarters for as many as six and are prized by organisations such as the Inquisition and Rogue Traders (for whom a multi-purpose spacecraft is a great asset). Type: Spacecraft Tactical Speed: 25 m/ 14 AUs Cruising Speed: 2,000 kph/ 5 VUs per Strategic Turn in space Manoeuvrability: +0 Structural Integrity: 45 Size: Massive Armour: Front 40, Side 35, Rear 30 Crew: Pilot, Co-Pilot (optional), Tech-Priest Enginseer, 2 Gunners Carrying Capacity: Quarters for 6 people, max room for 30 or equivalent cargo.
 
 #### Weapons
 
@@ -7908,27 +7734,17 @@ Spacecraft: This vehicle may exit the atmosphere. While in the atmosphere it may
 
 #### HEPHAESTUS ORE SEEKER
 
-Lumbering across barren alien moons, trampling the wilderness regions of fledgling colonies, and flattening the mighty crags of countless worlds beneath its heavy mechanical tracks, the Hephaestus is an ambulatory mineralogical survey vehicle and ore extraction platform. Having fallen out of favour in more established sectors of the Imperium, decommissioned and abandoned Ore Seekers have been repaired and put back into service across the Expanse. Under the direction of Rogue Traders, Explorators, and prospecting guilds, functioning Hephaestus earn quick fortunes for their masters. A Hephaestus Ore Seeker is a gigantic boxy crawler, more than 35 metres tall and propelled by numerous treads. Enormous drills, rippers, and rotary grinders tear away at rock and soil, leaving deep trenches, sunken pits, and mounds of scree in the Seeker’s wake. Thick smoke bellows from countless chimneys bristling from the vehicle’s back, a sure sign that the smelters within are working at full capacity. Type: Ground Vehicle Tactical Speed: 5 Cruising Speed: 40 kph Manoeuvrability: –30 Structural Integrity: 65 Size: Massive Armour: Front 40, Side 50, Rear 45 Crew: 3 Drivers, Foreman, 6 Enginseers, and 20 Miners Carrying Capacity: 20 additional crew, 750 tonnes of processed ore, 1 hange capable of holding 1 Massive vehicle or 2 Hulking vehicles
+Lumbering across barren alien moons, trampling the wilderness regions of fledgling colonies, and flattening the mighty crags of countless worlds beneath its heavy mechanical tracks, the Hephaestus is an ambulatory mineralogical survey vehicle and ore extraction platform. Having fallen out of favour in more established sectors of the Imperium, decommissioned and abandoned Ore Seekers have been repaired and put back into service across the Expanse. Under the direction of Rogue Traders, Explorators, and prospecting guilds, functioning Hephaestus earn quick fortunes for their masters. A Hephaestus Ore Seeker is a gigantic boxy crawler, more than 35 metres tall and propelled by numerous treads. Enormous drills, rippers, and rotary grinders tear away at rock and soil, leaving deep trenches, sunken pits, and mounds of scree in the Seeker’s wake. Thick smoke bellows from countless chimneys bristling from the vehicle’s back, a sure sign that the smelters within are working at full capacity. Type: Ground Vehicle Tactical Speed: 5 Cruising Speed: 40 kph Manoeuvrability: –30 Structural Integrity: 65 Size: Massive Armour: Front 40, Side 50, Rear 45 Crew: 3 Drivers, Foreman, 6 Enginseers, and 20 Miners Carrying Capacity: 20 additional crew, 750 tonnes of processed ore, 1 hanger capable of holding 1 Massive vehicle or 2 Hulking vehicles
 
 #### Weapons
 
-Heavy Mining Drill (Facing Front, Melee, 5d10 R, Pen 15, Tearing, Unwieldy). Mining Laser (Fading, Front, 100m, Heavy, S/– /–, 4d10+5 E, Pen 10 Inaccurate, Overheats, Recharge). Digging Arms (Facing Front, Melee, 2d10+10, Pen 4, Unwieldy).
+Heavy Mining Drill (Facing Front, Melee, 5d10 R, Pen 15, Tearing, Unwieldy). Mining Laser (Fading, Front, 100m, Heavy, S/– /–, 4d10+5 E, Pen 10, Inaccurate, Overheats, Recharge). Digging Arms (Facing Front, Melee, 2d10+10, Pen 4, Unwieldy).
 
 #### Special Rules
 
-Ground Vehicle: This vehicle follows all rules for ground vehicles. Life Support: A fully outfitted Hephaestus Ore Seeker contains enough air fuel, water, and provisions for a full complement of crew and passengers to survive in relative comfort for a month in hostile environments. Improvised Weapons: When used against a Average sized targets or smaller, all of the Hephaestus weapons suffer a –30 penalty to hit. Al weapons may be used by any crew. Availability: Near Unique Reinforced Hull: When a vehicle with a Reinforced Hull receives a Crit does not affect rolls on the Critical Hit chart generated by Righteous Fury.
+Ground Vehicle: This vehicle follows all rules for ground vehicles. Life Support: A fully outfitted Hephaestus Ore Seeker contains enough air, fuel, water, and provisions for a full complement of crew and passengers to survive in relative comfort for a month in hostile environments. Improvised Weapons: When used against a Average sized targets or smaller, all of the Hephaestus weapons suffer a –30 penalty to hit. All weapons may be used by any crew. Availability: Near Unique Reinforced Hull: When a vehicle with a Reinforced Hull receives a Critical Hit, halve the result, rounding up. This quality does not affect rolls on the Critical Hit chart generated by Righteous Fury.
 
 #### LAND SPEEDER
-
-r
-
-,
-
-,
-
-l
-
-ical Hit, halve the result, rounding up. This quality
 
 Counter-grav technology is rare and valuable, making Land Speeders a plaything of the rich. The advantages of these vehicles, however, are obvious, as they cover great distances at speed and ignore even the roughest terrain. Due to their rarity, the vast majority of Land Speeders are used by the elite Space Marines, and the few speeders available to Imperial nobility and Rogue Traders are from the same STC. Type: Skimmer Tactical Speed: 30 m Cruising Speed: 275 kph Manoeuvrability: +10 Structural Integrity: 18 Size: Hulking Armour: Front 15, Side 15, Rear 15 Crew: Pilot, Co-Pilot Carrying Capacity: certain varieties of Land Speeders can carry up to 5 passengers or equivalent cargo
 
@@ -7966,13 +7782,7 @@ Select one—all driver-operated. Twin-linked Boltguns (Facing Front, Range 90m,
 
 #### Special Rules
 
-Ground Vehicle: This vehicle follows all rules for ground vehicles. Targeter Array: The driver of this vehicle gains the Auto-stabilized Trait for fi Open-topped: Enemies may target the crew and passengers of the vehicle a Called Shot Attack Action. Availability: Very Rare SENTINEL WALKER The Sentinel walker is a bipedal walker used as a scout vehicle by the Im Guard. It can be equipped with a wide variety of weapons or loading claws, is easy to pilot, and can even be dropped into combat zones via over-sized grav-chutes, making it a valuable support vehicle to guardsmen in the field. Type: Walker Tactical Speed: 8 m Cruising Speed: 45 kph Manoeuvrability: +10 Structural Integrity: 16 Size: Hulking Armour: Front 20, Side 20, Rear 20 Crew: Driver Carrying Capacity: None/ roughly 1 metric tonne with powerlifter
-
-ring this vehicle’s weapons.
-
-by using
-
-perial
+Ground Vehicle: This vehicle follows all rules for ground vehicles. Targeter Array: The driver of this vehicle gains the Auto-stabilized Trait for firing this vehicle’s weapons. Open-topped: Enemies may target the crew and passengers of the vehicle by using a Called Shot Attack Action. Availability: Very Rare SENTINEL WALKER The Sentinel walker is a bipedal walker used as a scout vehicle by the Imperial Guard. It can be equipped with a wide variety of weapons or loading claws, is easy to pilot, and can even be dropped into combat zones via over-sized grav-chutes, making it a valuable support vehicle to guardsmen in the field. Type: Walker Tactical Speed: 8 m Cruising Speed: 45 kph Manoeuvrability: +10 Structural Integrity: 16 Size: Hulking Armour: Front 20, Side 20, Rear 20 Crew: Driver Carrying Capacity: None/ roughly 1 metric tonne with powerlifter
 
 <!-- page 187 -->
 

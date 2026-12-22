@@ -31,7 +31,9 @@ _Source: DH1 Daemon Hunter, p. 71_
 
 ### Dark Heresy (1st ed.)
 
-Class: Melee (Shock) A variant of the standard shock maul, it is made of a simple length of metal or plasteel with a single-setting shock emitter built into the far end. The shock-staff is mostly used in herding indentured workers pressed into service on the ship.
+**Class:** Melee (Shock)
+
+A variant of the standard shock maul, it is made of a simple length of metal or plasteel with a single-setting shock emitter built into the far end. The shock-staff is mostly used in herding indentured workers pressed into service on the ship.
 
 _Source: DH1 The Inquisitor's Handbook, p. 164_
 

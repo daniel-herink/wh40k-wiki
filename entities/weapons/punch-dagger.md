@@ -3,7 +3,7 @@ title: "Punch Dagger"
 slug: punch-dagger
 type: weapon
 created: 2026-12-18
-updated: 2026-12-21
+updated: 2026-12-22
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -21,6 +21,8 @@ class: ["Melee"]
 
 ## Description
 
-Class: Melee (Primitive) A punch dagger is a simple weapon consisting of a blade mounted onto the hand in a way similar to how brass knuckles are worn. While not as efficient as swords or larger weapons, a punch dagger is an invaluable aid when fighting in confined quarters and tight spaces, where more traditional weapons would prove to be a liability.
+**Class:** Melee (Primitive)
+
+A punch dagger is a simple weapon consisting of a blade mounted onto the hand in a way similar to how brass knuckles are worn. While not as efficient as swords or larger weapons, a punch dagger is an invaluable aid when fighting in confined quarters and tight spaces, where more traditional weapons would prove to be a liability.
 
 _Source: DH1 The Inquisitor's Handbook, p. 99_

@@ -35,7 +35,9 @@ _Source: DH1 Blood of Martyrs, p. 117_
 
 ### Dark Heresy (1st ed.)
 
-Class: Melee (Chain) Favoured by Ecclesiarchy zealots and witch-hunters, the eviscerator is an obscenely large double-handed chain weapon fitted with a crude version of the disruption field generator more commonly found on power-blades. Although very unwieldy and tiring to use, the eviscerator is fully capable of ripping an armoured man in half or tearing open the most blasphemously corrupted mutant in a single stroke. Outside of the agents of the Holy Ordos, the Redemptionist sects that plague the lower levels of Hive Tarsus on Scintilla employ the eviscerator as a weapon of terror and corporal mortification. Any character that rolls 96–00 on their attack roll while wielding an eviscerator risks losing control of the roaring chain blade and must succeed on an Agility Test or take Damage as if struck by the weapon (including the wielder’s SB).
+**Class:** Melee (Chain)
+
+Favoured by Ecclesiarchy zealots and witch-hunters, the eviscerator is an obscenely large double-handed chain weapon fitted with a crude version of the disruption field generator more commonly found on power-blades. Although very unwieldy and tiring to use, the eviscerator is fully capable of ripping an armoured man in half or tearing open the most blasphemously corrupted mutant in a single stroke. Outside of the agents of the Holy Ordos, the Redemptionist sects that plague the lower levels of Hive Tarsus on Scintilla employ the eviscerator as a weapon of terror and corporal mortification. Any character that rolls 96–00 on their attack roll while wielding an eviscerator risks losing control of the roaring chain blade and must succeed on an Agility Test or take Damage as if struck by the weapon (including the wielder’s SB).
 
 _Source: DH1 The Inquisitor's Handbook, p. 188_
 

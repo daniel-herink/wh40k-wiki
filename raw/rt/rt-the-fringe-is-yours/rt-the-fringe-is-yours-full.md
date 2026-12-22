@@ -51,9 +51,7 @@ Custom Drone Creation 108 Alien Menagerie 112 Battle Automata 115 Esoteric Armam
 
 -Shas’o Korst’la VI to his son, before passing on
 
-H
-
-ere I am, composing another book. And here you are, reading it. Again. Whether or not that says something worse about you or me cannot really be said. But the fact of the matter remains – something in here must have caught your eye.
+Here I am, composing another book. And here you are, reading it. Again. Whether or not that says something worse about you or me cannot really be said. But the fact of the matter remains – something in here must have caught your eye.
 
 The Fringe is Yours! Relax. Have Fun With It. is an expanded guide to the Xenos that are found in the Segmentum Ultima, building off the options found in Fear and Loathing in the Eastern Fringe. Functioning primarily as a rules expansion to Rogue Trader, this book provides rules for augmenting the playable xenos available across the Rogue Trader line, as well as gear to outfit them.
 
@@ -79,9 +77,7 @@ Finally, the book contains general features commonly requested, such as custom d
 
 -Saal’ata Korst’la, daughter of Korst’la V and branch family head
 
-W
-
-hile the Rogue Trader Core book, Into the Storm, and Navis Primer contain the rules for Orks and Kroot, a player might desire something a bit more exotic. Xenos races are not for beginners, however. It is advised that you have a handle on how the game works, and an understanding of what makes each xenos race tick, usually by reading the appropriate codex or Imperial Armour book, before generating a Xenos Explorer. Furthermore, some of the Xenos in this book, as opposed to the ones that came before, will be hardpressed to fit in, even as a Sanctioned Xenos. It is highly advised you take a moment to sit with your GM and discuss things before playing a Xenos – after all, nobody likes a passive aggressive fuck mucking everything up.
+While the Rogue Trader Core book, Into the Storm, and Navis Primer contain the rules for Orks and Kroot, a player might desire something a bit more exotic. Xenos races are not for beginners, however. It is advised that you have a handle on how the game works, and an understanding of what makes each xenos race tick, usually by reading the appropriate codex or Imperial Armour book, before generating a Xenos Explorer. Furthermore, some of the Xenos in this book, as opposed to the ones that came before, will be hardpressed to fit in, even as a Sanctioned Xenos. It is highly advised you take a moment to sit with your GM and discuss things before playing a Xenos – after all, nobody likes a passive aggressive fuck mucking everything up.
 
 For more information on the general state of being a Xenos in Imperial Space, refer to Into the Storm’s Xenos Section. If a Xenos in this book has a specific talent, either created or ripped from another publication, it will be included at the end of this chapter. Most Xenos, however, will start with the Non-Imperial and Speak Not Unto The Alien trait. These will be reprinted here for convenience.
 
@@ -261,9 +257,7 @@ The Harlequin may use the Swift Attack and Lightning Attack actions as a Half Ac
 
 -Excerpt from the Infantryman’s Primer issued to all regiments operating in the Tiji Sector
 
-T
-
-he Aeldari Harlequin dances from battle to battle, their acrobatic skill allowing them to dodge everything from bolter fire to explosive blasts. Able to wield the exotic weapons of the harlequins, such as the Harlequin’s Kiss, Riveblade, or Fusion Pistol, Harlequins make best use of the short range of their weapons alongside the variety of masks they wear, acting as crowd control specialists and battlefield manipulation. They apply their ancient mythic cycles, called Saedaths, to battlefield strategy with cunning effect. Off the battlefield, a Harlequin shines best in the arena of social combat – after all, a trade negotiation or war accord is simply another form of theater, a theater in which the Harlequin was born to play their part.
+The Aeldari Harlequin dances from battle to battle, their acrobatic skill allowing them to dodge everything from bolter fire to explosive blasts. Able to wield the exotic weapons of the harlequins, such as the Harlequin’s Kiss, Riveblade, or Fusion Pistol, Harlequins make best use of the short range of their weapons alongside the variety of masks they wear, acting as crowd control specialists and battlefield manipulation. They apply their ancient mythic cycles, called Saedaths, to battlefield strategy with cunning effect. Off the battlefield, a Harlequin shines best in the arena of social combat – after all, a trade negotiation or war accord is simply another form of theater, a theater in which the Harlequin was born to play their part.
 
 For a Rogue Trader to ally with a Harlequin can mean great portents, but not necessarily in the Rogue Trader’s favor. However, many are more than willing to risk their lives and dynasties to have one of these silver-tongued xenos on their side, even if only for the short term.
 
@@ -347,9 +341,7 @@ Vaul cannot fulfill the promises he made to Khaine to secure Isha's and Kurnous'
 
 -Inscription carved onto a Stele, outside a ruined stone city on the world of Cu’ba
 
-I
-
-n the beginning, there was nothing. The galaxy was calm. Quiet. Undisturbed. And then, as various chemicals combined into the building blocks of life, the natural forces of evolution elevated these primitive forms. Eventually, there was the Old Ones.
+In the beginning, there was nothing. The galaxy was calm. Quiet. Undisturbed. And then, as various chemicals combined into the building blocks of life, the natural forces of evolution elevated these primitive forms. Eventually, there was the Old Ones.
 
 The Old Ones were the first sapient life in the galaxy, the first to build starships and sail the seas of the void. With a cold-blooded wisdom, they explored and studied, their diligent meditations unlocking the secrets of the Warp, from which they built many wondrous things. It was the Old Ones who created the Webway, who eventually formed the Aeldari, Orks, Jokaero and others, who observed and guided the patterns of evolution on a world called Terra, and who made first contact with a little-known and struggling race known as the Necrontyr.
 
@@ -481,9 +473,7 @@ Very little can halt the Scar Veteran’s devotion to his allies and his duty, n
 
 - Mortimer the Mortarman, Lord of the Squats in the Tiji Sector.
 
-S
-
-aurus Scar Veterans are the warriors of the Old Slann, the most experienced of their spawnings, and those who attempt to enact the 65 million year old will of their progenitors. While their weapons and mindset may be primitive, their skill at arms and natural affinity make them valiant fighters. Never straying far from those they are sworn to protect, a Scar Veteran would gladly give his life to save his charges.
+Saurus Scar Veterans are the warriors of the Old Slann, the most experienced of their spawnings, and those who attempt to enact the 65 million year old will of their progenitors. While their weapons and mindset may be primitive, their skill at arms and natural affinity make them valiant fighters. Never straying far from those they are sworn to protect, a Scar Veteran would gladly give his life to save his charges.
 
 Scar Veterans have an instinctive knowledge of tactics and warfare. A Scar Veteran will not know WHY he charges, but will know the exact moment to do so. A Scar Veteran will not understand the concept of a flanking maneuver or pincer strike, but will be able to enact one regardless.
 
@@ -627,9 +617,7 @@ Higher State of Consciousness: The character may spend a fate point to gain the 
 
 - Shas’nel Vash’ya Sha’is, “Spacewind”, guides his HKSD Detachment towards a bounty.
 
-S
-
-kink Oracles are smaller and less physically adept than their Saurus counterparts, but make up for this in psychic skill. An Oracle can restore his allies’ will to fight, summon raging storms of fire and wind, or even turn the enemy’s strengths against them.
+Skink Oracles are smaller and less physically adept than their Saurus counterparts, but make up for this in psychic skill. An Oracle can restore his allies’ will to fight, summon raging storms of fire and wind, or even turn the enemy’s strengths against them.
 
 Skink Oracles are often found far from their tribes, seeking out artifacts and ruins of the Old Ones to better oppose the awakened Necron Dynasties, or investigating dormant, awakening, or active Necron Tomb complexes for potential action. Even after 65 million years, biological imperatives still burn strong, pushing the Skink Oracles to action against the enemy they failed to defeat so long ago.
 
@@ -699,9 +687,7 @@ Advance Cost Type Prerequisites Blather +20 200 Skill Scholastic Lore (Legends) 
 
 - Fio'El Fal'Shia Kais, suffering under Arcane Unforging as her cybernetics burn her.
 
-T
-
-he discipline of High Psykana is an ancient discipline, practiced by the Old Ones in the peaceful days before the War in Heaven. The Discipline would be adapted to war against the undying machines that plagued the Old Ones, as they fought to the very end. Today, all that remains is that corrupted war form that the old Slann remember more as “magic” than as psychic manipulation.
+The discipline of High Psykana is an ancient discipline, practiced by the Old Ones in the peaceful days before the War in Heaven. The Discipline would be adapted to war against the undying machines that plagued the Old Ones, as they fought to the very end. Today, all that remains is that corrupted war form that the old Slann remember more as “magic” than as psychic manipulation.
 
 The High Psykana discipline is limited to the Skink Oracles that practice it. Of course, it is perfectly possible for a human or other Psyker to learn it as well, but for that, you need to find an Oracle willing to teach it. Unless you have one in your party, and they’re cool with it, you might need to have a bit of a talk with your GM regarding learning the Discipline.
 
@@ -789,9 +775,7 @@ If the Psyker chooses to sustain this power, he may move the blast a number of m
 
 -Shas’vre Sta’tus’guy, Detachment Adjutant sealing a minor arms deal for his superiors.
 
-O
-
-h look. More T’au. Whoever would have thought it. Anyway, there’s a lot already said about them in both the last book, and the official supplement T’au Character Guide. For those too lazy to open your pdfs, some basic information is reposted here.
+Oh look. More T’au. Whoever would have thought it. Anyway, there’s a lot already said about them in both the last book, and the official supplement T’au Character Guide. For those too lazy to open your pdfs, some basic information is reposted here.
 
 The T’au are a blue-skinned ungulate race from the Eastern Fringe, who would eventually carve out a tiny portion of the galaxy for themselves, calling it the T’au Empire, naming themselves “First among Equals.” Further details about the T’au as a race can be found in their Codex, Farsight Enclaves Supplement, and Imperial Armour III – The Taros Campaign. Suffice it to say, an individual T’au is pretty wimpy, but they make up for it with advanced ranged weaponry that can make a techpriest blush, and battlesuits that can stand toe to toe with a spess mehreen.
 
@@ -979,9 +963,7 @@ Wars cost money to make money – nobody can dispute that. Even the best Ambassa
 
 -Shas’o Korst’la VI, addressing House Air Detachments - the Fly Lords and the Strike Wyches
 
-T
-
-he T’au Air Caste are one of five subspecies of T’au. They are the rarest, living their lives almost completely in space, their bodies grown tall and gaunt from lack of gravity. In ancient times, they bore membranous wings between their arms and legs, to better glide along the thermal currents of T’au. In current times, the Air Caste have traded physical wings for technological ones, and are genetically predisposed for piloting and vehicle operations.
+The T’au Air Caste are one of five subspecies of T’au. They are the rarest, living their lives almost completely in space, their bodies grown tall and gaunt from lack of gravity. In ancient times, they bore membranous wings between their arms and legs, to better glide along the thermal currents of T’au. In current times, the Air Caste have traded physical wings for technological ones, and are genetically predisposed for piloting and vehicle operations.
 
 Every aspect of Air Caste physiology is advantageous for piloting. Their bones are long and hollow, leaving them weighing very little. Their eyes are focused to provide better depth perception, and their bodies can survive greater g-forces than their human contemporaries. However, they lack the battlefield experience in general that separates the often academy-fresh T’au from the human veterans of a hundred sorties. In this regard, T’au and Human pilots are evenly matched, the technology of the T’au against the tempered wisdom of Humanity.
 
@@ -1145,9 +1127,7 @@ Persuasion and Diplomacy – The Water Caste can break down the willpower and re
 
 -Clarence, Digga-nob, lectures to a mob of Digga-IIs about the Legendary Kill Team.
 
-T
-
-he following Alternate Career Ranks are designed to augment and improve the various Xenos careers in this book and in others. This time, almost all of the Xenos are covered.
+The following Alternate Career Ranks are designed to augment and improve the various Xenos careers in this book and in others. This time, almost all of the Xenos are covered.
 
 The T’au feature a number of careers for both the careers in Fear and Loathing and in the T’au Character guide that subtly change their focus and how they play. For example, the Shas’o High Commander gains new orders for use in Large-Scale Warfare, while the Kor’o Admiral can augment squadrons of fighters and voidships in his command. The Harlequin gains new advanced specialties, turning him from a line trouper into a deadly specialist at range or with his mind. The Drukhari alternate ranks propel them further within their shadowy kabals, the Dracon preparing for the eventual challenge to their Archon for ownership of their Kabal, while the Hekatrix refines the killing
 
@@ -1163,9 +1143,7 @@ Players should discuss with their GMs any plans they have of taking Alternate Ra
 
 ## Commander
 
-S
-
-has’o High Commanders have reached the pinnacle of Fire Caste teachings, and lead entire cadres and coalitions into battle. They can read the battlefield and with a skill born of years of experience, guide their forces to flawless and total victory. The Shas’o High Commander improves upon the orders he learned in his youth, and can apply the T’au schools of warfare in their broadest terms to an entire battlefield, with tactics that Imperial Commanders in their hidebound ways cannot match.
+Shas’o High Commanders have reached the pinnacle of Fire Caste teachings, and lead entire cadres and coalitions into battle. They can read the battlefield and with a skill born of years of experience, guide their forces to flawless and total victory. The Shas’o High Commander improves upon the orders he learned in his youth, and can apply the T’au schools of warfare in their broadest terms to an entire battlefield, with tactics that Imperial Commanders in their hidebound ways cannot match.
 
 Required Career: Cadre Fireblade (FnL) or Fire Warrior (TCG) Alternate Rank: 8 (30,000 xp or higher)
 
@@ -1207,9 +1185,7 @@ A character can have a maximum number of illusory units equal to his Intelligenc
 
 ## Admiral
 
-F
-
-or every High Commander on the ground, there is a dedicated Supreme Admiral of the Air Caste to support him from the sky. The Admiral is a veteran of dozens of interstellar battles, and can direct the fleet under his command as if they were a mighty shoal of predatory fish. The Admiral commands sternly but clearly, the vessels and strike craft pushed beyond their limit to seize victory on the Winds of Spess. A fleet shepherded by a Kor’o Admiral is almost guaranteed victory.
+For every High Commander on the ground, there is a dedicated Supreme Admiral of the Air Caste to support him from the sky. The Admiral is a veteran of dozens of interstellar battles, and can direct the fleet under his command as if they were a mighty shoal of predatory fish. The Admiral commands sternly but clearly, the vessels and strike craft pushed beyond their limit to seize victory on the Winds of Spess. A fleet shepherded by a Kor’o Admiral is almost guaranteed victory.
 
 Required Career: Air Caste Sky Captain Alternate Rank: 8 (30,000 xp or higher)
 
@@ -1241,9 +1217,7 @@ The Scouring Sometimes a stubborn enemy will not yield. It is not enough to stri
 
 ## Firesight Marksman
 
-F
-
-iresight Marksmen are Shas’la, or line troopers, who forgo battlefield scouting for the life of a solitary sniper. Accompanied only by his Sniper Drones, the Firesight Marksman sets up in a hidden area, and goes to his silent work taking out high priority targets in enemy formations, utterly wrecking their morale. Using a lesser version of the drone controller used by the Earth Caste, the Firesight Marksman can support his drones with targeting information, as they perform their important work.
+Firesight Marksmen are Shas’la, or line troopers, who forgo battlefield scouting for the life of a solitary sniper. Accompanied only by his Sniper Drones, the Firesight Marksman sets up in a hidden area, and goes to his silent work taking out high priority targets in enemy formations, utterly wrecking their morale. Using a lesser version of the drone controller used by the Earth Caste, the Firesight Marksman can support his drones with targeting information, as they perform their important work.
 
 Required Career: Pathfinder or T’au Fire Warrior Alternate Rank: 4 (13,000 xp or higher)
 
@@ -1263,9 +1237,7 @@ The bearer of a Firesight Controller may control a number of drones up to his un
 
 ## Combat Sapper
 
-C
-
-ombat sappers provide a valuable and respected service on the battlefield – they blow stuff up good. While it seems that the Fire Caste would take to the role with vigor, this is not the case. The Fire Caste usually lacks the self-control and technical expertise for setting explosives, taking down fortifications, and the terrascaping that slows down the enemy, though there are exceptions. This job, instead, falls to the Earth Caste. The brave combat sappers of the Earth Caste and their drones open the gates, so the Fire and Air Caste may destroy the enemies within.
+Combat sappers provide a valuable and respected service on the battlefield – they blow stuff up good. While it seems that the Fire Caste would take to the role with vigor, this is not the case. The Fire Caste usually lacks the self-control and technical expertise for setting explosives, taking down fortifications, and the terrascaping that slows down the enemy, though there are exceptions. This job, instead, falls to the Earth Caste. The brave combat sappers of the Earth Caste and their drones open the gates, so the Fire and Air Caste may destroy the enemies within.
 
 Required Career: Earth Caste Combat Engineer or T’au Fire Warrior Alternate Rank: 4 (13,000xp or higher)
 
@@ -1317,9 +1289,7 @@ After successfully resolving a ranged attack action against any kind against a t
 
 ## Shadowseer
 
-S
-
-hadowseers can see the doom of their companions – those they see in the audience are already dead to them. In the dramas of the stage, they are the storytellers who produce flourishing psychic displays to amuse and excite their audience. On the battlefield, their psychic powers can terrify their opponents to the point where their enemies’ minds no longer process the Shadowseer’s presence. Within their reflective masks lay a different vision for everyone, and one can only hope it is friend and not foe they see.
+Shadowseers can see the doom of their companions – those they see in the audience are already dead to them. In the dramas of the stage, they are the storytellers who produce flourishing psychic displays to amuse and excite their audience. On the battlefield, their psychic powers can terrify their opponents to the point where their enemies’ minds no longer process the Shadowseer’s presence. Within their reflective masks lay a different vision for everyone, and one can only hope it is friend and not foe they see.
 
 Required Career: Aeldari Harlequin Alternate Rank: 6 (21,000 xp or higher) Issued Gear: Miststave, Hallucinogen Grenade Launcher, Best-quality Shuriken Pistol OR Commonquality Neuro-Disruptor
 
@@ -1337,9 +1307,7 @@ Advance Cost Type Prerequisites Navigate (Webway) 200 Skill Navigate (Webway) +1
 
 - Common Astra Militarum regimental reaction to the Aeldari Harlequins.
 
-T
-
-he discipline of Phantasmancy is exclusive to the Harlequin Shadowseers. With its powers, the Shadowseers can attack their foes directly, augment their allies, or even destroy their opponent’s sanity from within their own mind.
+The discipline of Phantasmancy is exclusive to the Harlequin Shadowseers. With its powers, the Shadowseers can attack their foes directly, augment their allies, or even destroy their opponent’s sanity from within their own mind.
 
 The Phantasmancy discipline is limited to the Harlequin Shadowseers that practice it. Of course, it is perfectly possible for a human or other Psyker to learn it as well, but for that, you need to find a Harlequin willing to teach it. Unless you have one in your party, and they’re cool with it, you might need to have a bit of a talk with your GM regarding learning the Discipline.
 
@@ -1397,9 +1365,7 @@ The Psyker makes a Focus Power test. If she succeeds, the Psyker targets an enem
 
 ## Solitaire
 
-E
-
-ven the rest of the Harlequin’s troupe do not trust the Solitaire, and for good reason – he has lost his soul during the process that creates a Harlequin, and is fast-tracked to Slaanesh upon death. They are the ones who recruit candidates into the Troupes, and only they may play the role of Slaanesh in the stage dramas of the Harlequins. They say nothing and feel nothing, but on the field of battle their soullessness can rout even the strongest daemon.
+Even the rest of the Harlequin’s troupe do not trust the Solitaire, and for good reason – he has lost his soul during the process that creates a Harlequin, and is fast-tracked to Slaanesh upon death. They are the ones who recruit candidates into the Troupes, and only they may play the role of Slaanesh in the stage dramas of the Harlequins. They say nothing and feel nothing, but on the field of battle their soullessness can rout even the strongest daemon.
 
 Required Career: Aeldari Harlequin Alternate Rank: 6 (21,000 xp or higher) Special: The character must pay 500 xp to enter this Alternate Rank. The character gains the Untouchable trait at Level 1.
 
@@ -1459,9 +1425,7 @@ By exploiting the weaknesses her enemies show, the Succubus proves she was the c
 
 ## Lhamaean
 
-T
-
-he Lhamaeans are highly desired advisors and courtesans in an Archon’s retinue. Also known as Sisters of Lhilitu, after the dark muse known as Consort of the Void, they are skilled poisoners who know no equal. They willingly share their poisons, though not their secrets, with their patrons, and the death spasms of their victims can bring great joy into their Archon’s hearts. There are few finer artisan of toxins than the Lhamaeans in the galaxy.
+The Lhamaeans are highly desired advisors and courtesans in an Archon’s retinue. Also known as Sisters of Lhilitu, after the dark muse known as Consort of the Void, they are skilled poisoners who know no equal. They willingly share their poisons, though not their secrets, with their patrons, and the death spasms of their victims can bring great joy into their Archon’s hearts. There are few finer artisan of toxins than the Lhamaeans in the galaxy.
 
 Required Career: Drukhari Kabalite Warrior or Drukhari Wych Alternate Rank: 5 (17,000xp or higher)
 
@@ -1479,9 +1443,7 @@ A Lhamaean can kill with a single poisoned caress, resulting in a painful yet ar
 
 ## Scourge Solarite
 
-U
-
-p in the sky! It’s a bird! It’s a plane. Oh wait, it’s just a Scourge, and he killed you for looking at him. Scourges are crazy, even by Drukhari standards, as they have made arrangements with the Haemonculi to modify themselves into an avian form, bloody wings to fly across the spires and aeries of Commorragh. In the political arena of the Drukhari, they are the messengers, delivering toxin-laden missives from Archon to Archon, while engaging their enemies from the safety of the sky. Solarites, the leaders of the Scourge packs, are often masters of heavy weaponry as well as flight.
+Up in the sky! It’s a bird! It’s a plane. Oh wait, it’s just a Scourge, and he killed you for looking at him. Scourges are crazy, even by Drukhari standards, as they have made arrangements with the Haemonculi to modify themselves into an avian form, bloody wings to fly across the spires and aeries of Commorragh. In the political arena of the Drukhari, they are the messengers, delivering toxin-laden missives from Archon to Archon, while engaging their enemies from the safety of the sky. Solarites, the leaders of the Scourge packs, are often masters of heavy weaponry as well as flight.
 
 Required Career: Drukhari Kabalite Warrior Alternate Rank: 5 (17,000xp or higher)
 
@@ -1545,9 +1507,7 @@ The Flash Git may spend a Fate Point after performing a ranged attack action of 
 
 ## Painboy
 
-T
-
-he Dok is in, ready to administer your daily dose. Painboyz are Orks who are responsible for fixing injuries that even the robust Ork physiology has trouble deal with, such as severed limbs, brain damage, and decapitation. Painboyz also have a mastery of creation and installation of Bioniks, allowing a fallen ork to get stukk in faster. Just be wary of the Bad Doks, who will happily perform surgery on anyone, whether they want it or not.
+The Dok is in, ready to administer your daily dose. Painboyz are Orks who are responsible for fixing injuries that even the robust Ork physiology has trouble deal with, such as severed limbs, brain damage, and decapitation. Painboyz also have a mastery of creation and installation of Bioniks, allowing a fallen ork to get stukk in faster. Just be wary of the Bad Doks, who will happily perform surgery on anyone, whether they want it or not.
 
 Required Career: Ork Freeboota Alternate Rank: 4 (13,000xp or higher)
 
@@ -1573,9 +1533,7 @@ Whenever an ally dies from Blood Loss or due to a failed Characteristic Test, th
 
 ## Stormboy
 
-A
-
-n oddity amongst Orks, Stormboyz are Orks who tire of the anarchic lifestyle and seek order and discipline. Trained to march in lockstep and assault with smokebelching rocket packs, Ork Stormboyz are shock troops of the highest Ork caliber, and seek to boost themselves into the whirl of close combat as soon as possible. Their unheard-of abilities of planning and foresight allow for great mobs of Stormboyz to assault as one, overwhelming the enemy.
+An oddity amongst Orks, Stormboyz are Orks who tire of the anarchic lifestyle and seek order and discipline. Trained to march in lockstep and assault with smokebelching rocket packs, Ork Stormboyz are shock troops of the highest Ork caliber, and seek to boost themselves into the whirl of close combat as soon as possible. Their unheard-of abilities of planning and foresight allow for great mobs of Stormboyz to assault as one, overwhelming the enemy.
 
 Required Career: Ork Freeboota Alternate Rank: 4 (13,000xp or higher)
 
@@ -1617,9 +1575,7 @@ When the Tankbusta destroys a vehicle, he gains the Fear (1) trait, or increases
 
 ## Warboss
 
-O
-
-nly the toughest, ‘ardest orks reach the vaunted ranks of Warboss. Now leading great mobs into battle, the Warboss seeks out the ‘ardest enemies, the most difficult fights, all to make a name for himself and draw others under his banner. A Warboss’s skills and legend will expand the more he fights – humans, xenos, even other orks, all will fall to the Warboss’s WAAAGH!
+Only the toughest, ‘ardest orks reach the vaunted ranks of Warboss. Now leading great mobs into battle, the Warboss seeks out the ‘ardest enemies, the most difficult fights, all to make a name for himself and draw others under his banner. A Warboss’s skills and legend will expand the more he fights – humans, xenos, even other orks, all will fall to the Warboss’s WAAAGH!
 
 Required Career: Ork Freeboota Alternate Rank: 8 (30,000xp or higher)
 
@@ -1645,9 +1601,7 @@ The Warboss has led his boyz to the moment they ascend to legend, and nothing ca
 
 ## Cybork “Upgrade”
 
-S
-
-ometimes an ork gets so critically injured that only bionik reconstruction can save him. Other times he’s drunk off fungus beer and thinks becoming a mechanical monstrosity might be good fer a larf. Regardless of how he becomes one, the new Cybork must come to terms with his new powers and abilities. Since the Ork has new weapons and strengths at his disposal for krumpin’ his enemies in combat, this suits him just fine. While he may be limited in some areas he used to excel, the Ork can take solace in one thing – at least he ain’t stuck in a Deff Dred!
+Sometimes an ork gets so critically injured that only bionik reconstruction can save him. Other times he’s drunk off fungus beer and thinks becoming a mechanical monstrosity might be good fer a larf. Regardless of how he becomes one, the new Cybork must come to terms with his new powers and abilities. Since the Ork has new weapons and strengths at his disposal for krumpin’ his enemies in combat, this suits him just fine. While he may be limited in some areas he used to excel, the Ork can take solace in one thing – at least he ain’t stuck in a Deff Dred!
 
 Required Career: Ork Freeboota Other Requirements: Three or more Cybernetics installed. Advance Cost: 500 xp Effect: Gain the Tinboy Brute Trait, and access to the Cybork Advances.
 
@@ -1711,9 +1665,7 @@ something, I don’t care.
 
 ## C’tand Master
 
-P
-
-erhaps the oddest and rarest of the Necrons, those who fight with the power of their bonded C’tan Shards, or C’tands, command incredible power and ability, though they are limited by the innate skill of their C’tan Shards. A bonded C’Tan shard is weaker than the Shards used on the battlefield by the Dynasties, and pale in comparison to the Transcendent C’tan Shards. However, this allows them to be controlled by a singular Necron, though the Necron must devote his willpower fully to controlling his C’tand.
+Perhaps the oddest and rarest of the Necrons, those who fight with the power of their bonded C’tan Shards, or C’tands, command incredible power and ability, though they are limited by the innate skill of their C’tan Shards. A bonded C’Tan shard is weaker than the Shards used on the battlefield by the Dynasties, and pale in comparison to the Transcendent C’tan Shards. However, this allows them to be controlled by a singular Necron, though the Necron must devote his willpower fully to controlling his C’tand.
 
 Not gonna lie, this is a bit of a joke advance, in case you couldn’t tell.
 
@@ -1833,9 +1785,7 @@ The Battle Automata may reroll failed Weapon Skill tests, and adds +10 to its Ag
 
 ## Archmagos
 
-T
-
-he pinnacle of the Mechanicum, an Archmagos has reached the point where he is a master of his field, a peer of the Imperium, and a war leader of great renown. The accords between an Archmagos and a Rogue Trader mean the Rogue Trader is never in need of technology and manpower, while the Archmagos has an equal stake in new discoveries and archeotech found. The greatest of Archmagi eventually pursue the rites of High Techno-Arcana, applying their research to the battlefield.
+The pinnacle of the Mechanicum, an Archmagos has reached the point where he is a master of his field, a peer of the Imperium, and a war leader of great renown. The accords between an Archmagos and a Rogue Trader mean the Rogue Trader is never in need of technology and manpower, while the Archmagos has an equal stake in new discoveries and archeotech found. The greatest of Archmagi eventually pursue the rites of High Techno-Arcana, applying their research to the battlefield.
 
 Required Career: Explorator Other Requirements: Ordained an Archmagos by a council of peers or higher-ups Advance Cost: 500 xp Effect: Gain access to the Archmagos Advances.
 
@@ -1895,9 +1845,7 @@ STATARAGA Unlike the Malagra and Myrmidax who take a more personal approach to w
 
 -Lucius Mojaro, former Guardsman and Domineus of the Knight Lancer “Diarmiud”
 
-K
-
-nights are the greatest of the Imperium’s war machines, below only the Collegia Titanica. Armed with weaponry that can put even a super-heavy tank to shame, a knight alone can turn the fortunes of a battle. A knight in a detachment of his kin, however, means only guaranteed victory.
+Knights are the greatest of the Imperium’s war machines, below only the Collegia Titanica. Armed with weaponry that can put even a super-heavy tank to shame, a knight alone can turn the fortunes of a battle. A knight in a detachment of his kin, however, means only guaranteed victory.
 
 Imperial Knights are piloted by their world’s Nobles, usually the first and second born sons of those families, and are limited to their Knight Worlds, of which there are only a few hundred left in the galaxy. Each Noble Pilot is mentally bonded to his machine via its Throne Mechanicum, where the Noble proves his worth by mentally subduing the lingering ghosts of the Knight’s previous pilots and imposing his will upon the machine. The bond, however, is a two way street. The Throne Mechanicum rewires the Noble’s mind, increasing his honor, bravery, and dedication to tradition, often trapping the Nobles in mind-numbing autistic bullshit when not fighting.
 
@@ -2813,9 +2761,7 @@ The Hekaton Siege Claw miniaturized for the Moirax Frame, the Gyges Siege Claw l
 
 -Ophilia, former Assassin and Domineus of the Knight Magaera/Styrix “Tasha”
 
-T
-
-he ranks of the Knights Questoris can acquire specialized gear to better terminate the enemies of Mankind.
+The ranks of the Knights Questoris can acquire specialized gear to better terminate the enemies of Mankind.
 
 #### BIO-CORROSIVE ROUNDS
 
@@ -2879,9 +2825,7 @@ Core Drill Special
 
 -Bekowski, former Guardsman and Domineus of the Knight Acheron “Ferrus Bringas”
 
-A
-
-s a Noble gains experience through combat, he will advance in skill and acclaim within his House and the wider Imperium in general. He will advance the ranks, from a fresh Knight Apparent, to a skilled Knight Questoris, ending with the veterancy status of a Knight Seneschal. Only through victory after endless victory will a Noble survive and thrive in the battlefield. One day, they may even ascend even higher, to the position of Knight Baron of their House. These titles are not uniform, and may share many names across different knight houses – A Noble may be called a Pilot, Baron, Domineus,
+As a Noble gains experience through combat, he will advance in skill and acclaim within his House and the wider Imperium in general. He will advance the ranks, from a fresh Knight Apparent, to a skilled Knight Questoris, ending with the veterancy status of a Knight Seneschal. Only through victory after endless victory will a Noble survive and thrive in the battlefield. One day, they may even ascend even higher, to the position of Knight Baron of their House. These titles are not uniform, and may share many names across different knight houses – A Noble may be called a Pilot, Baron, Domineus,
 
 ### Imperial Knight Advances
 
@@ -3187,9 +3131,7 @@ The Lance Drone is born! She decides to name it Lance, and promptly introduces i
 
 - Fio'El Fal'Shia Kais, while undertaking a mission on the world of Cu’ba.
 
-A
-
-ll across the galaxy dwell dangerous monsters. Most of these creatures will simply destroy all that they see, but for the foolhardy and the crazy, they are challenges – somewhere out there, someone saw a gigantic killer monstrosity the size of a hab complex, oozing with toxins and malevolence, a score of dead corpses around it, and said “The only way I can express myself is to ride this thing into battle.”
+All across the galaxy dwell dangerous monsters. Most of these creatures will simply destroy all that they see, but for the foolhardy and the crazy, they are challenges – somewhere out there, someone saw a gigantic killer monstrosity the size of a hab complex, oozing with toxins and malevolence, a score of dead corpses around it, and said “The only way I can express myself is to ride this thing into battle.”
 
 Here’s to you, brave lunatic, here’s to you.
 
@@ -3263,9 +3205,7 @@ Carp WS BS S T Ag Int Per WP Fel 40 - 50 50 40 30 20 30 40 Movement: 5/10/15/30 
 
 -Alistair Vathrek, Crimson Guardsman and Domineus of the Knight Castigator “Fax Machine” gazes upon an inert Castellax Battle Automata.
 
-F
-
-or when mere flesh and blood is not enough, and Spess Mehreens are too far away, the armies of the Imperium turn to one group – the Legio Cybernetica, the oldest of the branches of the Mechanicum. Distrusted heavily due to a little problem called the Men of Iron, the Magi of the Legio Cybernetica must take oaths of loyalty far harsher than others.
+For when mere flesh and blood is not enough, and Spess Mehreens are too far away, the armies of the Imperium turn to one group – the Legio Cybernetica, the oldest of the branches of the Mechanicum. Distrusted heavily due to a little problem called the Men of Iron, the Magi of the Legio Cybernetica must take oaths of loyalty far harsher than others.
 
 Nominally organized into Cohorts of similar robots, Battle Automata would be mere mindless toddlers who march forward, all guns blazing, if not for their minders, the Magi Dominus. Using a device called a Cortex Controller, the Magi imbue the Automata Cortex with limited reason, tactical sense, and self-preservation – neither truly alive and sapient, nor unthinking and unfeeling. Their minds are incapable of revolt, only hatred against their enemies.
 
@@ -4109,9 +4049,7 @@ Rare
 
 - Unknown guardsman, four seconds before being charged by a Harlequin troupe battle line.
 
-S
-
-aedath Treasures are the eternally funny jokes, the greatest of tools for the Harlequins to enact the will of their laughing god. They range from enhanced weaponry to ancient warsuits, and whether or not they are treated with respect or flippant contempt depends on the Troupe and their Saedath. What is known is that such treasures are thankfully rarely seen on the battlefield, for their destructive power is second to few.
+Saedath Treasures are the eternally funny jokes, the greatest of tools for the Harlequins to enact the will of their laughing god. They range from enhanced weaponry to ancient warsuits, and whether or not they are treated with respect or flippant contempt depends on the Troupe and their Saedath. What is known is that such treasures are thankfully rarely seen on the battlefield, for their destructive power is second to few.
 
 Saedath Treasures are special in that they have no Availability, and thus cannot be purchased through Profit Factor – the GM may usually only issue them on a per-mission basis, usually as Mission Assignment Gear, but also on a special case by case basis if the Troupe Masters deem it necessary. Relics are always considered Master-Crafted, and effects to damage are included in their profile. They may also possess special qualities – read their entry carefully!
 
@@ -4247,9 +4185,7 @@ Well, gentlemen? Are you ready to sign?”
 
 - Shas’o Korst’la VII demonstrates the Nomus-pattern Rotor Cannon to a regiment of Tempestus Void Guard.
 
-T
-
-he time has come, and so have I. Included in this section are procedures to generate your own weaponry. Using the tabletop as a base, a rough pattern can be determined and extracted. For example, did you ever notice a lot of weaponry like bolters, plasma guns, and autoguns have a range of about 100m? Did you realize that ALL of the above guns have a range of 24” on the tabletop? Exactly.
+The time has come, and so have I. Included in this section are procedures to generate your own weaponry. Using the tabletop as a base, a rough pattern can be determined and extracted. For example, did you ever notice a lot of weaponry like bolters, plasma guns, and autoguns have a range of about 100m? Did you realize that ALL of the above guns have a range of 24” on the tabletop? Exactly.
 
 These tables allow GMs and players to create their own weapons, armor, and protective field generators based on this tabletop standard, or, more accurately, port over their favorite unstated weapons from the tabletop into the RPG. By following the tables that guide you through each component of a weapon (damage, range, rate of fire, etc), you will be able to create your own forms of gear that’s more than a simple “My Lasgun does +1 damage!”
 
@@ -4939,9 +4875,7 @@ Rockfist and Thexus give the tank one last look, before moving it aboard Catalys
 
 - The ever-excitable Fio'El Fal'Shia Kais, Earth Caste Combat Engineer, sees the Accelerator Cannon for the first time.
 
-W
-
-ith the establishment of the Squat Holds in the Tiji Sector, and the grand return of Imperial Knight House Excelsus to the galactic stage, new ship components long thought lost have begun to circulate amongst Rogue Trader circles in the Eastern Fringe. While the Imperial Navy would almost never dream of using such technology, preferring the tried and true systems that have served them for thousands of years, Rogue Traders are somewhat more open minded, and may mount that bank of Death Rays just to see what happens.
+With the establishment of the Squat Holds in the Tiji Sector, and the grand return of Imperial Knight House Excelsus to the galactic stage, new ship components long thought lost have begun to circulate amongst Rogue Trader circles in the Eastern Fringe. While the Imperial Navy would almost never dream of using such technology, preferring the tried and true systems that have served them for thousands of years, Rogue Traders are somewhat more open minded, and may mount that bank of Death Rays just to see what happens.
 
 #### CORTEX CORE
 
@@ -5099,9 +5033,7 @@ Rockfist regards it as his second finest work, before returning to the paperwork
 
 - Ophilia, former Assassin and Domineus of the Knight Magaera/Styrix “Tasha”
 
-H
-
-ere it is. The end of the book. Again. This one took me longer than expected thanks to a new job and moving about. Either way, it’s done. You have playable Harlequins, Slann, more T’au, and Imperial Knights as well as alternate ranks for a lot of Xenos and even the Mechanicum. Once again, I reiterate – some of this was not created by me, merely given availabilities or adjusted for player use. Do not give credit where none is due. In addition, there are things scattered amongst the books that you can use in conjunction with this one. Only you and your GM are the limit.
+Here it is. The end of the book. Again. This one took me longer than expected thanks to a new job and moving about. Either way, it’s done. You have playable Harlequins, Slann, more T’au, and Imperial Knights as well as alternate ranks for a lot of Xenos and even the Mechanicum. Once again, I reiterate – some of this was not created by me, merely given availabilities or adjusted for player use. Do not give credit where none is due. In addition, there are things scattered amongst the books that you can use in conjunction with this one. Only you and your GM are the limit.
 
 I’d like to thank the players of Excelsus: A Midsummer Knight’s Dream for testing out the Knight Walkers and equipment. I also want to thank the players of Pimps in Space, Deffwotch, Squat Crusade: The Musical, Exelion: Anarchy Reigns, and Excelsus: A Midsummer Knight’s Dream for testing out further gear and providing the quotes that go across the book. You guys helped immensely. Finally, thanks to /tg/ in general for providing such excellent players and pointing out the fuckups and typos so I can fix them quickly. This book was as much you as it was me.
 

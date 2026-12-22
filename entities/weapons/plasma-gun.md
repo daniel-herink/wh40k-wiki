@@ -93,7 +93,9 @@ _Source: RT Core Rulebook, p. 124_
 
 ### Description
 
-Class: Basic (Plasma) A high-power weapon issued to Imperial Guard units facing heavily armoured foes. The Sunfury can spit out plasma bolts capable of destroying even light vehicles with ease, although its rate of fuel consumption is high. Its reputation grew in the Calixis Sector when it was used great effect during the Meritates Uprising along the Ixaniad border several hundred years ago against the augmetic reavers of the savage Meritech clans.
+**Class:** Basic (Plasma)
+
+A high-power weapon issued to Imperial Guard units facing heavily armoured foes. The Sunfury can spit out plasma bolts capable of destroying even light vehicles with ease, although its rate of fuel consumption is high. Its reputation grew in the Calixis Sector when it was used great effect during the Meritates Uprising along the Ixaniad border several hundred years ago against the augmetic reavers of the savage Meritech clans.
 
 _Source: DH1 The Inquisitor's Handbook, p. 175 (described under “Mars Pattern Mark III Sunfury Assault Plasma Gun”)_
 

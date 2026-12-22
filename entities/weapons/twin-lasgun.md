@@ -21,6 +21,8 @@ class: ["Basic"]
 
 ## Description
 
-Class: Basic (Las) Considered old even among the ancient nature of most Imperial weapons, twin lasguns are a rare sight on the battlefield. First produced millennia ago, their design was never perfected as other patterns soon superseded the Lasburst’s unreliable nature. Still some appear on battlefields, either as ancient devices or low-grade versions manufactured in lesser munitions factories. While not as dependable as a regular lasgun, Lasbursts offer a much stronger fire rate by literally doubling the normal firepower.
+**Class:** Basic (Las)
+
+Considered old even among the ancient nature of most Imperial weapons, twin lasguns are a rare sight on the battlefield. First produced millennia ago, their design was never perfected as other patterns soon superseded the Lasburst’s unreliable nature. Still some appear on battlefields, either as ancient devices or low-grade versions manufactured in lesser munitions factories. While not as dependable as a regular lasgun, Lasbursts offer a much stronger fire rate by literally doubling the normal firepower.
 
 _Source: DH1 The Inquisitor's Handbook, p. 174 (described under “Lasburst Twin Lasgun”)_

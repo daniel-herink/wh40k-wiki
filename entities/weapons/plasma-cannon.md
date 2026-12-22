@@ -40,7 +40,9 @@ aliases: ["Astartes Plasma Cannon", "M31 Plasma Cannon", "Plasma Cannon (Ryza)"]
 
 ### Description
 
-Class: Heavy (Plasma) Most often seen on Imperial vehicles, a plasma cannon requires a large separate fuel container. It can also be fired in maximal mode, which consumes six shots worth of fuel but provides a blast of solar heat on impact, creating a fireball of stellar temperatures.
+**Class:** Heavy (Plasma)
+
+Most often seen on Imperial vehicles, a plasma cannon requires a large separate fuel container. It can also be fired in maximal mode, which consumes six shots worth of fuel but provides a blast of solar heat on impact, creating a fireball of stellar temperatures.
 
 _Source: DH1 The Inquisitor's Handbook, p. 175_
 

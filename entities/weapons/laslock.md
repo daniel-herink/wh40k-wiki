@@ -25,7 +25,9 @@ class: ["Basic"]
 
 ## Description
 
-Class: Basic (Las) Sometimes known as “blaze guns” or “las-muskets”, no two of these cobbled together and ill-made weapons are ever quite the same. Often found in the hands of desperate and poorly equipped insurgents or renegades, las-locks are usually scratch built or modifications of antique or damaged las rifles brought back into service by scav-workshops and heretek forges. Laslocks’s jury-rigged capacitors are temperamental things at best, but still potent, firing a more powerful discharge than that of a standard lasgun.
+**Class:** Basic (Las)
+
+Sometimes known as “blaze guns” or “las-muskets”, no two of these cobbled together and ill-made weapons are ever quite the same. Often found in the hands of desperate and poorly equipped insurgents or renegades, las-locks are usually scratch built or modifications of antique or damaged las rifles brought back into service by scav-workshops and heretek forges. Laslocks’s jury-rigged capacitors are temperamental things at best, but still potent, firing a more powerful discharge than that of a standard lasgun.
 
 _Source: DH1 The Inquisitor's Handbook, p. 173_
 

@@ -3,7 +3,7 @@ title: "Longbow"
 slug: longbow
 type: weapon
 created: 2026-12-18
-updated: 2026-12-21
+updated: 2026-12-22
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -21,6 +21,8 @@ class: ["Basic"]
 
 ## Description
 
-Class: Basic (Primitive) A longbow is a larger variant of the more traditional bow, designed to send projectiles through dense steel plates and against much more distant targets. A longbow is typically crafted from the heartwood of a tree and most measure two metres or more in length. The quality of the weapon is wholly dependant on where it originates. Even on more 93 advanced worlds, longbows see use, although this may be more for sport and hunting than for actual combat. Bows manufactured on these worlds use modern materials like laminates and plexi-chromes.
+**Class:** Basic (Primitive)
+
+A longbow is a larger variant of the more traditional bow, designed to send projectiles through dense steel plates and against much more distant targets. A longbow is typically crafted from the heartwood of a tree and most measure two metres or more in length. The quality of the weapon is wholly dependant on where it originates. Even on more 93 advanced worlds, longbows see use, although this may be more for sport and hunting than for actual combat. Bows manufactured on these worlds use modern materials like laminates and plexi-chromes.
 
 _Source: DH1 The Inquisitor's Handbook, p. 94_

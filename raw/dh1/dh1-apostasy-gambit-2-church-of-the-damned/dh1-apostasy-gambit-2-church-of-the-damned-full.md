@@ -1429,9 +1429,13 @@ By the authority of Him On Earth,
 
 <!-- page 69 -->
 
-Bro ther Vrain e, I fe ar th at Ig nato is out of c ontro Hand l. Th 's syn e plan od wa he p s abom ut to inable the . I know tha that w t we e mus must t make do th sacri ings t fices, hat t hose o e f less vil. B er wi ut w lls w hat I ould c gnat onside o pro r poses. .. it coun is mo tenanc nstro e it. us. W e can not He mu st be dealt with . Of cours e, hav the p ing on ositi e of on of our m Arch embers -Card in inal i s too un valua dersta ble to nd tha thro t you w awa r par y. I ticula r cap t abilit o tak ies wi e Ign ll mak ato's e it p place ossib as th le e Arc h-Car done dinal. as so I s on as ugges possi t this ble, a be nd th at you bot beg h to in pr take o eparin n Ig g you nato' rself s phys ical a d spects etails and l of th earn e Arc the ne h-Car cessar dinal' y s mun dane r I espon am of sibili the o ties. pinio n tha t Ign ato m bel ust d ieve t ie. O hat he thers should , how inst ever, ead be impri al soned, lies a for h nd his is stat capac us wi ity to th ou cont r act th em ar futur e essen e pla tial ns. I to som sugg e of o est t ur hat im priso wit nment h the be ou caveat r fir that st ch Ign oice, ato be kille ca d at n esc the fiape or rst su is ab ggest le to ion h purs e ue his agen da in captiv ity. We ar e pla cing m uch t rust in you , Br it do other es not Vrai turn ne. P out ray t to ha hat ve bee n mis placed.
+Bro ther Vrain e, I fe ar th at Ig nato is out of c ontro Hand l. Th 's syn e plan od wa he p s abom ut to inable the . I know tha that w t we e mus must t make do th sacri ings t fices, hat t hose o e f less vil. B er wi ut w lls w hat I ould c gnat onside o pro r poses. .. it coun is mo tenanc nstro e it. us. W e can not He mu st be dealt with . Of cours e, hav the p ing on ositi e of on of our m Arch embers -Card in inal i s too un valua dersta ble to nd tha thro t you w awa r par y. I ticula r cap t abilit o tak ies wi e Ign ll mak ato's e it p place ossib as th le e Arc h-Car done dinal. as so I s on as ugges possi t this ble, a be nd th at you beg in pr eparin g you rself I am of t he opi nion that Ignat o mu belie st die ve that . Ot he sh hers, ould i howev nstead er, be im priso ned, fo r his statu s with our with the c aveat that I gnat o be k illed at th e firs t sug gesti on he We ar e pla cing m uch t rust in you , Br it do other es not Vrai turn ne. P out ray t to ha hat ve bee n mis placed.
 
-## l l l
+both to ta ke on Igna to's physic al a detai spects and ls of learn the A the rch-C necess ardin ary al's
+
+### mun dane r espon sibili ties.
+
+l lallie s and his ca pacity to co ntact them lfut are es ure p sentia lans. l to s I su ome o ggest four that impri sonme nt be our first choic e, can e scape or is able to pu rsue his ag enda i n cap tivity .
 
 <!-- page 70 -->
 

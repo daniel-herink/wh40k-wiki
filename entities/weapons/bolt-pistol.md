@@ -100,7 +100,9 @@ _Source: RT hostileacquisitions, p. 51 (described under “Bolt Weapons (Footfal
 
 ### Description
 
-Class: Pistol (Bolt) Often brandished by Commissars, these large and intimidating weapons are designed to be carried unholstered and in easy sight of their charges. All Guardsmen, regardless of rank, know that their Commissar is watching their actions and is ready to grant summary execution to those found wanting in the Emperor’s eyes. Service pistols are a constant reminder of what awaits them if they fail in their duty.
+**Class:** Pistol (Bolt)
+
+Often brandished by Commissars, these large and intimidating weapons are designed to be carried unholstered and in easy sight of their charges. All Guardsmen, regardless of rank, know that their Commissar is watching their actions and is ready to grant summary execution to those found wanting in the Emperor’s eyes. Service pistols are a constant reminder of what awaits them if they fail in their duty.
 
 _Source: DH1 The Inquisitor's Handbook, p. 172 (described under “Garm Pattern Service Bolt Pistol”)_
 

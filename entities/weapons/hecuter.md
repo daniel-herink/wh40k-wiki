@@ -21,6 +21,8 @@ class: ["Pistol"]
 
 ## Description
 
-Class: Pistol (SP) Often regarded with some justification as a “prince among pistols”, the Hecuter manufactured by the Orthlack of Gunmetal is actually a copy of a famed out-sector design, whose pattern was awarded as part of some long-forgotten trade war. A firm favourite among Metallican gunslingers and Malfian bloodsworn, the weapon is tooled and balanced to exact tolerances, making it quite controllable despite its large calibre for an autopistol. The Hecuter’s clip projects somewhat from the angled grip, giving the weapon a distinctive profile, while despite its size, its excellent design makes it an “easy carry” from shoulder rigs and quick-draw holsters. Hecutor 9/5 Heavy Combat Autopistol
+**Class:** Pistol (SP)
+
+Often regarded with some justification as a “prince among pistols”, the Hecuter manufactured by the Orthlack of Gunmetal is actually a copy of a famed out-sector design, whose pattern was awarded as part of some long-forgotten trade war. A firm favourite among Metallican gunslingers and Malfian bloodsworn, the weapon is tooled and balanced to exact tolerances, making it quite controllable despite its large calibre for an autopistol. The Hecuter’s clip projects somewhat from the angled grip, giving the weapon a distinctive profile, while despite its size, its excellent design makes it an “easy carry” from shoulder rigs and quick-draw holsters. Hecutor 9/5 Heavy Combat Autopistol
 
 _Source: DH1 The Inquisitor's Handbook, p. 116 (described under “Hecuter 9/5 Heavy Combat Autopistol”)_

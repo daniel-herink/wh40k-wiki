@@ -3,7 +3,7 @@ title: "Man-Catcher"
 slug: man-catcher
 type: weapon
 created: 2026-12-18
-updated: 2026-12-21
+updated: 2026-12-22
 lines: [dh1, dh2]
 tags: [weapon, line-dh1, line-dh2]
 sources:
@@ -32,7 +32,9 @@ _Source: DH1 Blood of Martyrs, p. 117_
 
 ### Dark Heresy (1st ed.)
 
-Class: Melee (Primitive) A long two-handed pole with a huge spring-loaded claw at the end, it is primarily used to corral mutineers. When the pole strikes an enemy the claws snap shut, trapping the foe in a harsh metal grip, which depending on the body part caught could ensnare, injure or even kill.
+**Class:** Melee (Primitive)
+
+A long two-handed pole with a huge spring-loaded claw at the end, it is primarily used to corral mutineers. When the pole strikes an enemy the claws snap shut, trapping the foe in a harsh metal grip, which depending on the body part caught could ensnare, injure or even kill.
 
 _Source: DH1 The Inquisitor's Handbook, p. 163_
 

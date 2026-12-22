@@ -3,7 +3,7 @@ title: "Bastard Sword"
 slug: bastard-sword
 type: weapon
 created: 2026-12-18
-updated: 2026-12-21
+updated: 2026-12-22
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -21,6 +21,8 @@ class: ["Melee"]
 
 ## Description
 
-Class: Melee (Primitive) The bastard sword, or hand-and-a-half, finds the most use among the Harrowguard, an elite core of Iocanthos warriors in the employ of Warlord Vervai Skull. So called because the blade falls between the more traditional longsword and the far larger two-handed sword, having a long blade and heavy weight prevents all but the best trained warriors from wielding it one-handed. To accommodate all users, these weapons feature a longer grip to provide flexibility, giving the wielder the option to use it one or two-handed.
+**Class:** Melee (Primitive)
+
+The bastard sword, or hand-and-a-half, finds the most use among the Harrowguard, an elite core of Iocanthos warriors in the employ of Warlord Vervai Skull. So called because the blade falls between the more traditional longsword and the far larger two-handed sword, having a long blade and heavy weight prevents all but the best trained warriors from wielding it one-handed. To accommodate all users, these weapons feature a longer grip to provide flexibility, giving the wielder the option to use it one or two-handed.
 
 _Source: DH1 The Inquisitor's Handbook, p. 97_

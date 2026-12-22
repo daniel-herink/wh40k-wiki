@@ -21,6 +21,8 @@ class: ["Melee"]
 
 ## Description
 
-Class: Melee (Primitive) A byword for brutality on Scintilla, this heavy baton is not intended to incapacitate or capture but rather to smash limbs, crack skulls and wantonly crush any resistance with overwhelming force. The baton is a polymer sheathed, metre-long rod of strengthened plasteel with a hollow core part-filled with a dense liquid metal alloy to augment the force of blows struck with it. These weapons are widely carried by many enforcer cadres as a cheap and effective alternative to shock weapons, and many also find their way into “private” hands where they command equal fear.
+**Class:** Melee (Primitive)
+
+A byword for brutality on Scintilla, this heavy baton is not intended to incapacitate or capture but rather to smash limbs, crack skulls and wantonly crush any resistance with overwhelming force. The baton is a polymer sheathed, metre-long rod of strengthened plasteel with a hollow core part-filled with a dense liquid metal alloy to augment the force of blows struck with it. These weapons are widely carried by many enforcer cadres as a cheap and effective alternative to shock weapons, and many also find their way into “private” hands where they command equal fear.
 
 _Source: DH1 The Inquisitor's Handbook, p. 124 (described under “Magistratum Chastisement “Punisher” Baton”)_

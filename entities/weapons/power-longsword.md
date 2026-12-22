@@ -21,6 +21,8 @@ class: ["Melee"]
 
 ## Description
 
-Class: Melee (Power) As the name suggests these blades are longer than normal power swords, requiring two hands to wield effectively. They are popular among the Brontian Longknives.
+**Class:** Melee (Power)
+
+As the name suggests these blades are longer than normal power swords, requiring two hands to wield effectively. They are popular among the Brontian Longknives.
 
 _Source: DH1 The Inquisitor's Handbook, p. 181 (described under “Waller Pattern Mark VI Power Longsword”)_

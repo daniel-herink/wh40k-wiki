@@ -3,7 +3,7 @@ title: "Spetum"
 slug: spetum
 type: weapon
 created: 2026-12-18
-updated: 2026-12-21
+updated: 2026-12-22
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -21,7 +21,9 @@ class: ["Melee"]
 
 ## Description
 
-Class: Melee (Primitive) A spetum is a pole-arm equipped with three single-edged prongs on the “business” end. Most commonly found on Balecaster, it serves as a ceremonial weapon by the Inner Guard of the Star Sanctum. Although the opportunity to use these weapons in combat is somewhat rare, the warriors who form the Inner Guard are highly trained in its use, having spent countless hours honing their technique to achieve complete mastery.
+**Class:** Melee (Primitive)
+
+A spetum is a pole-arm equipped with three single-edged prongs on the “business” end. Most commonly found on Balecaster, it serves as a ceremonial weapon by the Inner Guard of the Star Sanctum. Although the opportunity to use these weapons in combat is somewhat rare, the warriors who form the Inner Guard are highly trained in its use, having spent countless hours honing their technique to achieve complete mastery.
 
 _Source: DH1 The Inquisitor's Handbook, p. 99_
 

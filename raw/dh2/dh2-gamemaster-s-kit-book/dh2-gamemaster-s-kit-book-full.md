@@ -135,9 +135,9 @@ The pale man shifted his corrupted flesh, shrugging off the disguising cloak nee
 
 Fayne looked deeply into the item from another world, from an age before men walked upright. There was ancient power here, enough to bring the fallen to shambling life, and summon the Grandfather’s children onto this plane. Soon, he would lead dead and daemonic wonders across the hive, and transform it to a temple fit for the Plague Lord.
 
-Within the artefact, something smiled. Soon, indeed... H
+Within the artefact, something smiled. Soon, indeed...
 
-ive Desoleum is riddled with a corruption and decay that reaches into its deepest roots. As the great structures of hive society grind on and its citizens live and die by their ancient oaths, the foundations of their existence is crumbling away. The persuasive nature of the Warp, the vile influence of xenos cultures, and the reckless hatred of fellow men all work to undermine the hive. There are few places where this is felt more keenly than the hive’s lower levels, where the dregs of its society scratch out a living in any way they can. These poor, desperate masses are vital to the great industries of the hive, but go largely forgotten and unnoticed by its masters, making their homes and streets the perfect place for darkness to take root.
+Hive Desoleum is riddled with a corruption and decay that reaches into its deepest roots. As the great structures of hive society grind on and its citizens live and die by their ancient oaths, the foundations of their existence is crumbling away. The persuasive nature of the Warp, the vile influence of xenos cultures, and the reckless hatred of fellow men all work to undermine the hive. There are few places where this is felt more keenly than the hive’s lower levels, where the dregs of its society scratch out a living in any way they can. These poor, desperate masses are vital to the great industries of the hive, but go largely forgotten and unnoticed by its masters, making their homes and streets the perfect place for darkness to take root.
 
 TM
 
@@ -147,9 +147,9 @@ TM
 
 “Do not fear death, for should you fall, I shall raise you up again to continue our grand conquest.”
 
-–Ferrue Fayne, to a congregation of the Blessed Flesh D
+–Ferrue Fayne, to a congregation of the Blessed Flesh
 
-esolation of the Dead is an investigation into the Carrion Guilds of Hive Desoleum, and one guild in particular that has become tainted by the influence of the Ruinous Powers. Following a trail of forbidden xenos artefacts and shadowy criminal rivalries, the Acolytes find an altogether more distressing foe far beyond normal humanity. At its heart, the adventure is the hunt for a single man: Ferrue Fayne. He is thought responsible for great havoc wrought upon his house and the inhabitants of the Gallowsway, a decaying section of lower Desoleum City dedicated to dealing with the dead. Drawn into the plot by the discovery of a Warp-infused xenos artefact, the Acolytes are presented with their first clues as to the nature of Ferrue’s plans: not just stealing corpses from the Carrion Guilds, but also reanimating dead flesh and consorting with the terrible power of the Warp. Eventually, the investigation leads the Acolytes into the depths of the Underhive; here, Ferrue is conducting dark experiments and foul rituals with a mind to summoning a powerful Daemon.
+Desolation of the Dead is an investigation into the Carrion Guilds of Hive Desoleum, and one guild in particular that has become tainted by the influence of the Ruinous Powers. Following a trail of forbidden xenos artefacts and shadowy criminal rivalries, the Acolytes find an altogether more distressing foe far beyond normal humanity. At its heart, the adventure is the hunt for a single man: Ferrue Fayne. He is thought responsible for great havoc wrought upon his house and the inhabitants of the Gallowsway, a decaying section of lower Desoleum City dedicated to dealing with the dead. Drawn into the plot by the discovery of a Warp-infused xenos artefact, the Acolytes are presented with their first clues as to the nature of Ferrue’s plans: not just stealing corpses from the Carrion Guilds, but also reanimating dead flesh and consorting with the terrible power of the Warp. Eventually, the investigation leads the Acolytes into the depths of the Underhive; here, Ferrue is conducting dark experiments and foul rituals with a mind to summoning a powerful Daemon.
 
 3 Let the Emperor’s Light burn the heretic’s flesh.
 
@@ -213,9 +213,9 @@ The Acolytes might desire to take on covers to help lower their Subtlety. This c
 
 “Filth runs downhive in Desoleum, and you don’t get much more downhive than the Gallowsway.”
 
-–Vuris Keth, Usher of Charnel House 9 T
+–Vuris Keth, Usher of Charnel House 9
 
-he adventure beings with the warband investigating the discovery of a xenos artefact amidst the scene of a mass murder in the Gallowsway. It was discovered by the Sanctionaries in the tangle of corpses, and their Inquisitor’s many eyes and ears within Desoleum made sure this information quickly reached the Acolytes. The case could be linked to the events in Dark Pursuits (the adventure in Chapter XIII of the Dark Heresy Core Rulebook) and the Acolytes might be pursuing it on their own initiative. They could even have been summoned at the behest of the local Sanctuaries if they have contacts with hive law enforcement, perhaps as part of that adventure.
+The adventure beings with the warband investigating the discovery of a xenos artefact amidst the scene of a mass murder in the Gallowsway. It was discovered by the Sanctionaries in the tangle of corpses, and their Inquisitor’s many eyes and ears within Desoleum made sure this information quickly reached the Acolytes. The case could be linked to the events in Dark Pursuits (the adventure in Chapter XIII of the Dark Heresy Core Rulebook) and the Acolytes might be pursuing it on their own initiative. They could even have been summoned at the behest of the local Sanctuaries if they have contacts with hive law enforcement, perhaps as part of that adventure.
 
 If the group is not led by an Inquisitor personally, a directive passed down from on high from their master could begin their investigation. If the GM wishes to start the adventure in this manner, read or paraphrase the following aloud:
 
@@ -307,7 +307,9 @@ Apart from the help they get from Oath-Captain Nils, the Acolytes can deal with 
 
 #### Bone-men and Scrap Carrion
 
-Those that do not work for the Carrion Guild families survive by dealing in the junk sent from above or the pitiful possessions taken from the dead. While the scrap market is filled with these wretches, there is one man that the Acolytes might have dealings with: Cog Lostok. A fallen Apex chirurgeon who found his way down into the Gallowsway after a scandalous disgrace, Lostok has prolonged his life through scavenging broken and damaged cybernetics. After years of operating on his failing flesh, he has become a nightmarish mix of meat and machinery, only able to move about with the aid of his worshipful underlings. There are few things that Lostok does not know about the Gallowsway, and fewer things he cannot procure—for a price, of course. The Deadman's Knot
+Those that do not work for the Carrion Guild families survive by dealing in the junk sent from above or the pitiful possessions taken from the dead. While the scrap market is filled with these wretches, there is one man that the Acolytes might have dealings with: Cog Lostok. A fallen Apex chirurgeon who found his way down into the Gallowsway after a scandalous disgrace, Lostok has prolonged his life through scavenging broken and damaged cybernetics. After years of operating on his failing flesh, he has become a nightmarish mix of meat and machinery, only able to move about with the aid of his worshipful underlings. There are few things that Lostok does not know about the Gallowsway, and fewer things he cannot procure—for a price, of course.
+
+#### The Deadman's Knot
 
 It is possible that the Acolytes do not know much about the Gallowsway and its place within the hive, beyond the fact that this is where much of the lower hive’s dead are processed. They can infer that it is probably a poor and decaying place, resting as it does on the lower edge of the hive. Once the GM has set the reason for the arrival of the Acolytes, he should start the action. As they arrive in the Gallowsway, he should make a point of how far down the warband must travel to get there, and the oppressive nature of the hive at this depth. As they disembark, the Sanctionaries meet their lower hive conveyor and lead them to the scene of the crime. For more guidance on how to evoke the mood of the Gallowsway see the Life Among the Dead sidebar.
 
@@ -417,7 +419,9 @@ Dangerous Ground: The cultists choose a spot for the ambush that gives them the 
 
 Prime locations include the Drains, where the chaotic ruins create a tangle of shadows and hiding spots, or the Boneyard, with its seas of scrap. Half the cultists offer covering fire while the others attack the Acolyte with the pendant, trying to take it. As soon as they have it, they try to make their escape. If things go badly for them (half their numbers fall), they retreat and regroup. Ideally, the Acolytes pursue, as an escaping cultist is able to convey either the artefact or useful data about the Acolytes back to Ferrue.
 
-The GM should make the initial fight fairly quick, lasting only a few rounds until one side is obviously gaining the upper hand. If the cultists can achieve surprise, they target the Acolyte with the pendant with smoke or stun grenades. They then try to snatch it before the PCs can react, while their brethren give covering fire. If this fails, the cultists put up a bit of a fight, but once it is clear they cannot get the pendant quickly, they will retreat to regroup. The Mortuarius
+The GM should make the initial fight fairly quick, lasting only a few rounds until one side is obviously gaining the upper hand. If the cultists can achieve surprise, they target the Acolyte with the pendant with smoke or stun grenades. They then try to snatch it before the PCs can react, while their brethren give covering fire. If this fails, the cultists put up a bit of a fight, but once it is clear they cannot get the pendant quickly, they will retreat to regroup.
+
+#### The Mortuarius
 
 The first part of the adventure concludes at the Fayne Mortuarius. Unremarkable among the other processing facilities, it differs in that below its blood-stained floors and rusting machines lurks the cult nest of the Blessed Flesh. The Acolytes have been drawn either by information gained from a captured cultist, or discovered clues that point to strange comings and goings at this location. How the Acolytes choose to tackle the Mortuarius and the resistance they encounter depends on certain factors, such as whether the cult knows they are coming and if their true identity has been revealed. It also depends on whether they have arrived with a plan, or simply came here by accident or as the result of a chase.
 
@@ -521,15 +525,17 @@ The GM should try to impress upon the players the differences between the Gallow
 
 “They call this the bottom of the hive. Hah! I know for a fact there is a whole lot more even farther down, some nasty rubbish below Gantry.”
 
-–Omar Endish, Purveyor of Sacrosanct Salvage T
+–Omar Endish, Purveyor of Sacrosanct Salvage
 
-he second part of the adventure begins with the Acolytes venturing past the Purity Gate and following the body trade by the foul scent of the Blessed Flesh to its roots downhive. After attacks from the cultists and then a raid at the Mortuarius, the Acolytes should have enough clues to point them firmly in the direction of Gantry. These also point beyond, where it seems a healthy trade in corpses is ongoing. It should also be apparent by this stage that the origins of the pendant and its master are also to be found somewhere in the dark below.
+The second part of the adventure begins with the Acolytes venturing past the Purity Gate and following the body trade by the foul scent of the Blessed Flesh to its roots downhive. After attacks from the cultists and then a raid at the Mortuarius, the Acolytes should have enough clues to point them firmly in the direction of Gantry. These also point beyond, where it seems a healthy trade in corpses is ongoing. It should also be apparent by this stage that the origins of the pendant and its master are also to be found somewhere in the dark below.
 
 Leaving the relative safety of the Gallowsway is not a step to be taken lightly, however. Oath-Captain Nils is quick to point out that once they pass though the Purity Gate they are on their own, and beyond even the dubious protection of her Sanctionaries. She also refuses any offers to join the Acolytes, unless they are willing to reveal their true identities and attempt to exert their authority.
 
 Before the Acolytes set off, they can gather information on Gantry and the regions below the Gallowsway. Nils and numerous citizens are able to fill them in on the basics, though this can be slanted or slightly misleading, depending on who they ask and how the Acolytes have represented themselves to the populace. While neither the Oath-Captain nor the residents know much in the way of exact detail, they can give a broad overview of the town. Most know the Gantry is firmly in the hands of a fearsome Fleshcutter gang known as the Red Walk. More information on Fleshcutters can be found on page 335 of the Dark Heresy Core Rulebook.
 
-Before they leave, the GM can also use Nils to remind them that this would be a good point to stock up on ammo and supplies. Thus armed, the Acolytes are now ready to venture downhive and into the unknown. The Town of Gantry
+Before they leave, the GM can also use Nils to remind them that this would be a good point to stock up on ammo and supplies. Thus armed, the Acolytes are now ready to venture downhive and into the unknown.
+
+#### The Town of Gantry
 
 Gantry is the Underhive settlement closest to the Gallowsway, located about 10 hours down through the ruins past the Purity Gate. Years ago, a hive-quake collapsed the area below the Gallowsway and turned it into a twisted steel wilderness in an enormous cavern of plasteel and rock. Gang law rules here now, where miscreants and criminals gather to shelter from the righteous anger of the Sanctionaries. Though there is occasional talk of reclaiming and restoring the area, nothing has ever been done. It is a good place to buy, sell, and trade illicit goods, and Ferrue has taken to using it as a base from which to organise the trade of bodies from the Mortuarius for his own dark ends.
 
@@ -579,7 +585,9 @@ The Red Walk is a splinter gang of the Fleshcutters, a notoriously violent facti
 
 <!-- page 16 -->
 
-Recently, relations between the gang and the cult have weakened as Ferrue approaches the time of his ritual, knowing that soon he will not need the gang anymore. This has resulted in gang members and payments going missing, and payments to the gang coming late. Ferrue has also deliberately left a glut of bodies stored in Gantry as part of his plans to animate them and wipe out the town as part of his trial run for the Gallowsway. Vornas thinks he is dealing with just another rival gang, and fails to appreciate the terrible danger Ferrue represents to both him and his town. Entering Gantry
+Recently, relations between the gang and the cult have weakened as Ferrue approaches the time of his ritual, knowing that soon he will not need the gang anymore. This has resulted in gang members and payments going missing, and payments to the gang coming late. Ferrue has also deliberately left a glut of bodies stored in Gantry as part of his plans to animate them and wipe out the town as part of his trial run for the Gallowsway. Vornas thinks he is dealing with just another rival gang, and fails to appreciate the terrible danger Ferrue represents to both him and his town.
+
+#### Entering Gantry
 
 After many hours of climbing through the chaos and ruin of the Underhive, the Acolytes come out into a vast chamber and a battered sign pointing the way to Gantry. The GM can read or paraphrase the following aloud as they approach the town:
 
@@ -733,11 +741,13 @@ Rough Games: Corpse Cards, Pin-Finger, and Fire- Gut are all common games in Gan
 
 “There is a glorious rot within the heart of Hive Desoleum, one that will see its great foundations crumble and falter until all is decay and ruin!”
 
-–Ferrue Fayne, the Pestifex I
+–Ferrue Fayne, the Pestifex
 
-n the final part of the adventure, the Acolytes are now poised to close in on the hideout of the Blessed Flesh and put an end to Ferrue and his ruinous dreams. Having dealt with the attack on Gantry and gained information about the location of the cult headquarters, they must now travel down the sump river, taking the dangerous journey deeper still into the Underhive. Before setting off, the GM should give the PCs a chance to rest and regroup, especially if some of them have been seriously injured.
+In the final part of the adventure, the Acolytes are now poised to close in on the hideout of the Blessed Flesh and put an end to Ferrue and his ruinous dreams. Having dealt with the attack on Gantry and gained information about the location of the cult headquarters, they must now travel down the sump river, taking the dangerous journey deeper still into the Underhive. Before setting off, the GM should give the PCs a chance to rest and regroup, especially if some of them have been seriously injured.
 
-Ferrue is now set to enact his plan, so the pace of events should speed up as the GM maintains a sense that there is a ticking clock overseeing unfolding events. Either Tormus or Vornas can give hints about the impending attack on the Gallowsway. If the Acolytes uncovered Ferrue’s notes from the Mortuarius, then they too might be aware that the attack at Gantry was the test, and that the great attack is soon to come. Finally, as the Acolytes travel down the sump river, there should be a sense of building Warp energy, horrifying to psykers and an unpleasant skin-crawling heat to others, along with constant sightings of twitching corpses halfsubmerged in the sump. Voyage Across the Sump
+Ferrue is now set to enact his plan, so the pace of events should speed up as the GM maintains a sense that there is a ticking clock overseeing unfolding events. Either Tormus or Vornas can give hints about the impending attack on the Gallowsway. If the Acolytes uncovered Ferrue’s notes from the Mortuarius, then they too might be aware that the attack at Gantry was the test, and that the great attack is soon to come. Finally, as the Acolytes travel down the sump river, there should be a sense of building Warp energy, horrifying to psykers and an unpleasant skin-crawling heat to others, along with constant sightings of twitching corpses halfsubmerged in the sump.
+
+#### Voyage Across the Sump
 
 Having discovered the location of the hideout, the Acolytes are lowered down from Gantry into the Stygian Wash, where they board one of the scrap-barges for their voyage. If they have forged an alliance with Vornas, he sends some of his gangers along to help the Acolytes. If the Acolytes have tipped their true identity to Nils (or called in favours from above her head), they might be able to get some support from the Sanctionaries at this point as well. Having backup from both groups should make for an interesting trip downhive, especially if Nils and Vornas also come along.
 
@@ -753,7 +763,9 @@ Victims of the Red Walk: A small band of other gangers subsisting on the edges o
 
 Damned Settlement: The Acolytes pass a crude township filled with wretched mutants. They are not openly hostile, but Red Walk gangers might fire upon them for sport, or Sanctionaries might demand the settlement be purged; either can cause the mutants to attack. Use the Fleshbent Mutant NPCs from page 408 of the Dark Heresy Core Rulebook if a combat occurs.
 
-Monsters of the Sump: One of the great albino beasts of the sump attacks the barge. This can be almost anything as there are a myriad of nightmares infesting the deep waters. It is so large that the PCs never actually see its full form, only a tangle of tentacles that lurch toward them and the massive bulk of its body just under the murky surface. It is too large to miss with ranged attacks, and can be treated as cover with 10 Armour points; should this drop below 5, it is driven off in search of easier prey. Each round, 1d5–2 random characters must pass a Difficult (–10) Dodge test or suffer 1d10+2 Rending damage from the flailing limbs. Their barge is also tossed about in the attack, and at the start of each round everyone must pass a Challenging (+0) Agility test to stay on their feet, or fall to the slippery deck. Four or more degrees of failure means the character falls into the waters, and if not pulled up within 2 rounds, is never seen again as he is dragged into the depths. If desired, the GM can create a special creature for this encounter to further challenge the Acolytes, or use a suitable monster from any of the Dark Heresy supplements. Storming the Sump-Fortress
+Monsters of the Sump: One of the great albino beasts of the sump attacks the barge. This can be almost anything as there are a myriad of nightmares infesting the deep waters. It is so large that the PCs never actually see its full form, only a tangle of tentacles that lurch toward them and the massive bulk of its body just under the murky surface. It is too large to miss with ranged attacks, and can be treated as cover with 10 Armour points; should this drop below 5, it is driven off in search of easier prey. Each round, 1d5–2 random characters must pass a Difficult (–10) Dodge test or suffer 1d10+2 Rending damage from the flailing limbs. Their barge is also tossed about in the attack, and at the start of each round everyone must pass a Challenging (+0) Agility test to stay on their feet, or fall to the slippery deck. Four or more degrees of failure means the character falls into the waters, and if not pulled up within 2 rounds, is never seen again as he is dragged into the depths. If desired, the GM can create a special creature for this encounter to further challenge the Acolytes, or use a suitable monster from any of the Dark Heresy supplements.
+
+#### Storming the Sump-Fortress
 
 As the PCs’ scrap-barge approaches the Blessed Flesh hideout, the GM can read or paraphrase the following aloud:
 
@@ -799,7 +811,9 @@ The Daemon appears at the beginning of the third round of combat, killing a cult
 
 While the Herald attacks the Acolytes and their allies, Ferrue attempts to enact his xenos artefact–powered ritual to raise the dead from the chambers below. This takes him four rounds, and if he is wounded at any point during the process, it fails. Groups of cultists shield their leader, using themselves as cover. After this time, or if the ritual fails, Ferrue fights alongside the Herald and the cultists, using the full extent of his powers augmented by the xenos artefact.
 
-If Ferrue is successful in raising the dead, they begin to awaken in small groups two rounds after the ritual is completed, adding to the chaos. The GM should feel free to adjust this timing as needed given the current state of the combat, however. As soon as Ferrue is killed or incapacitated, the dread psychic animation is broken, and the dead collapse where they stand. Conclusions
+If Ferrue is successful in raising the dead, they begin to awaken in small groups two rounds after the ritual is completed, adding to the chaos. The GM should feel free to adjust this timing as needed given the current state of the combat, however. As soon as Ferrue is killed or incapacitated, the dread psychic animation is broken, and the dead collapse where they stand.
+
+#### Conclusions
 
 ith the destruction of the Herald and the capture or death of Ferrue, the Blessed Flesh is broken. Any survivors who escape either make their way back to the Callers of Sorrow, or flee deeper into the Underhive’s darkness. The Acolytes are left in control of the xenos artefact, and have ostensibly completed their task. They may also have gained some allies for future adventures in the form of Oath-Captain Nils and Vornas Crimson, though this depends on how they treated their new acquaintances along the way.
 
@@ -815,7 +829,9 @@ Should a player try it, he finds the pendant collected at the beginning of the a
 
 The players may also gain useful allies, especially in the form of Oath-Captain Nils and Vornas Crimson. Players who actively sought to recruit them as contacts should gain an extra 50 xp, and an additional 50 xp for each who is successfully developed in this way. This could lead to Peer (Sanctionaries) or Peer (Fleshcutters) talents for those who made strong impressions on these characters. Conversely, any who actively seek to destroy the Red Walk or abuse the aid of the Sanctionaries might gain the Enemy talent.
 
-The PCs may also have made a strong impression on the townsfolk of Gantry and, if so, can use it as a downhive base of operations in the future. Should they have acted overtly and openly used their Inquisitor’s name, their Subtlety should be lowered appropriately and impact their actions here and perhaps in other gang-infested locales within the hive. Further Adventures
+The PCs may also have made a strong impression on the townsfolk of Gantry and, if so, can use it as a downhive base of operations in the future. Should they have acted overtly and openly used their Inquisitor’s name, their Subtlety should be lowered appropriately and impact their actions here and perhaps in other gang-infested locales within the hive.
+
+#### Further Adventures
 
 The GM can use any of the loose ends left after the confrontation with Ferrue Fayne for future adventures:
 
@@ -1285,15 +1301,17 @@ Skills: Athletics (Ag) +20, Psyniscience +20 Talents: Combat Master, Iron Jaw, K
 
 <!-- page 26 -->
 
-## Nemeses M
+## Nemeses
 
-any of the adventures in Dark Heresy take place in the backdrop of larger plots, of which the Acolytes might have only a fragmentary knowledge. Often, the battle between an Inquisitor and sector-wide heresies can start with a small skirmish for the Acolytes and then grow larger as the Acolytes confront higher levels of this threat. Each step should not only reveal more about the heresy, but also about the nemesis behind it. Developing fleshed-out enemies that can become recurring nemeses puts the Acolytes in a more solid setting, where actions in one adventure lead to reactions in future activities. Crafting a Nemesis
+Many of the adventures in Dark Heresy take place in the backdrop of larger plots, of which the Acolytes might have only a fragmentary knowledge. Often, the battle between an Inquisitor and sector-wide heresies can start with a small skirmish for the Acolytes and then grow larger as the Acolytes confront higher levels of this threat. Each step should not only reveal more about the heresy, but also about the nemesis behind it. Developing fleshed-out enemies that can become recurring nemeses puts the Acolytes in a more solid setting, where actions in one adventure lead to reactions in future activities.
+
+#### Crafting a Nemesis
 
 “Strutting lackeys to a long-dead corpse. I shall show them true power.”
 
-–Quelten s’Zu, before igniting the Pyre of the Failed Flesh W
+–Quelten s’Zu, before igniting the Pyre of the Failed Flesh
 
-hile a campaign can work very well in an episodic format, where the Acolytes confront an unrelated series of threats, the addition of a long-term antagonist can add a unique sense of cohesiveness to their adventures. These enemies, referred to as Nemeses, can drive the plot of a campaign with their machinations, while finally confronting them provides an extremely satisfying showdown. If the GM wishes to create a Nemesis for his players, the material below can help to guide the creation and use of a truly memorable menace.
+While a campaign can work very well in an episodic format, where the Acolytes confront an unrelated series of threats, the addition of a long-term antagonist can add a unique sense of cohesiveness to their adventures. These enemies, referred to as Nemeses, can drive the plot of a campaign with their machinations, while finally confronting them provides an extremely satisfying showdown. If the GM wishes to create a Nemesis for his players, the material below can help to guide the creation and use of a truly memorable menace.
 
 ## Chapter II:
 

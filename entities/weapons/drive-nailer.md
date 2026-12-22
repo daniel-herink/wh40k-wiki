@@ -25,4 +25,4 @@ _No description in source._
 
 ## Category notes
 
-**Primitive** (DH1 The Inquisitor's Handbook, p. 114): Drive Nailer Class: Basic (Primitive) One of the first weapons to appear in the hands of heretics in a hive uprising, the drive nailer is simply a high-power nail or rivetdriving gun of the type common to the millions who toil in hive construction and reclamation crews across the Imperium. With its power setting turned up to maximum and its safety features disabled, the drive nailer can make a messy but effective weapon.
+**Primitive** (DH1 The Inquisitor's Handbook, p. 114): Drive Nailer **Class:** Basic (Primitive). One of the first weapons to appear in the hands of heretics in a hive uprising, the drive nailer is simply a high-power nail or rivetdriving gun of the type common to the millions who toil in hive construction and reclamation crews across the Imperium. With its power setting turned up to maximum and its safety features disabled, the drive nailer can make a messy but effective weapon.

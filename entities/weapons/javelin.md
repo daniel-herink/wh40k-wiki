@@ -25,7 +25,9 @@ class: ["Thrown"]
 
 ## Description
 
-Class: Thrown (Primitive) A form of light spear intended for throwing, used both for hunting and fighting. The javelin is a common sight on very primitive worlds that have devolved into savagery, such as Faldon Kise, and carried in clusters by the chariot-mounted warriors of Monrass.
+**Class:** Thrown (Primitive)
+
+A form of light spear intended for throwing, used both for hunting and fighting. The javelin is a common sight on very primitive worlds that have devolved into savagery, such as Faldon Kise, and carried in clusters by the chariot-mounted warriors of Monrass.
 
 _Source: DH1 The Inquisitor's Handbook, p. 94_
 

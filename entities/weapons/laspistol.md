@@ -118,7 +118,9 @@ _Source: RT intothestorm, p. 111 (described under “Mark Iv “Dervish” Laspi
 
 ### Description
 
-Class: Pistol (Las) Presented to officers when they attain company commands, these are high-powered weapons designed for carefully placed shots at longer ranges. They have an extended barrel and are slightly heavier than standard service pistols.
+**Class:** Pistol (Las)
+
+Presented to officers when they attain company commands, these are high-powered weapons designed for carefully placed shots at longer ranges. They have an extended barrel and are slightly heavier than standard service pistols.
 
 _Source: DH1 The Inquisitor's Handbook, p. 174 (described under “Mars Pattern Mark IV Command Laspistol”)_
 
@@ -130,6 +132,8 @@ _Source: DH1 The Inquisitor's Handbook, p. 174 (described under “Mars Pattern 
 
 ### Description
 
-Class: Pistol (Las) This rare variant is most often utilised by elite assault squads and the Fury is the ideal weapon when facing a horde of foes. They fire in short bursts, designed to clear away enemies without slowing the advance.
+**Class:** Pistol (Las)
+
+This rare variant is most often utilised by elite assault squads and the Fury is the ideal weapon when facing a horde of foes. They fire in short bursts, designed to clear away enemies without slowing the advance.
 
 _Source: DH1 The Inquisitor's Handbook, p. 173 (described under “Triplex Pattern “Fury” Assault Laspistol”)_

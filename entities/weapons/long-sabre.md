@@ -21,7 +21,9 @@ class: ["Melee"]
 
 ## Description
 
-Class: Melee (Primitive) The Fervious long-sabre is a long, curved sword requiring two hands to wield. It is sharper than many other swords since the metal of Fervious is a very stubborn and hard material, folded many times to create a razor-sharp edge. Only weapons with power fields or monofilament blades can hope to surpass a long-sabre’s fine edge. Long-sabres are wielded by nobles of Fervious, but can also be found among the many death cults of that world. Fervious’s society is very bloodthirsty, founded on ritual murder as a means to gain status and wealth. Thus all nobles are usually armed with these weapons to ward off assassins and other would-be usurpers.
+**Class:** Melee (Primitive)
+
+The Fervious long-sabre is a long, curved sword requiring two hands to wield. It is sharper than many other swords since the metal of Fervious is a very stubborn and hard material, folded many times to create a razor-sharp edge. Only weapons with power fields or monofilament blades can hope to surpass a long-sabre’s fine edge. Long-sabres are wielded by nobles of Fervious, but can also be found among the many death cults of that world. Fervious’s society is very bloodthirsty, founded on ritual murder as a means to gain status and wealth. Thus all nobles are usually armed with these weapons to ward off assassins and other would-be usurpers.
 
 _Source: DH1 The Inquisitor's Handbook, p. 98 (described under “Long-Sabre, Fervious”)_
 

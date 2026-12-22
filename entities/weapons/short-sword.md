@@ -3,7 +3,7 @@ title: "Short Sword"
 slug: short-sword
 type: weapon
 created: 2026-12-18
-updated: 2026-12-21
+updated: 2026-12-22
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -21,6 +21,8 @@ class: ["Melee"]
 
 ## Description
 
-Class: Melee (Primitive) As decks can be too cramped to effectively wield a normal sword, these shortened versions are popular with boarding parties and armsmen. Longer than a combat knife, but not by much, they are heavy and brutal weapons designed to stab rather than strike and most have wide flat blades which can be used for incapacitating side strikes.
+**Class:** Melee (Primitive)
+
+As decks can be too cramped to effectively wield a normal sword, these shortened versions are popular with boarding parties and armsmen. Longer than a combat knife, but not by much, they are heavy and brutal weapons designed to stab rather than strike and most have wide flat blades which can be used for incapacitating side strikes.
 
 _Source: DH1 The Inquisitor's Handbook, p. 164_

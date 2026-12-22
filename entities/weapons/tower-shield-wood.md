@@ -3,7 +3,7 @@ title: "Tower Shield (wood)"
 slug: tower-shield-wood
 type: weapon
 created: 2026-12-18
-updated: 2026-12-21
+updated: 2026-12-22
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -21,6 +21,8 @@ class: ["Melee"]
 
 ## Description
 
-Class: Melee (Primitive) A tower shield is an immense shield of wood or metal, used to provide a mobile barrier more than an active defence. Simple plated iron examples are a common sight in the canyons and narrow passageways of Coseflame, while the inlaid bronze and wood shields found on Monrass are considered works of art in their own right. Tower shields can be used as cover rather than as body armour; a re-enforced wooden version provides 6 AP (Primitive) while a sturdier, solid metal one provides 8 AP (Primitive). They are bulky and very unwieldy items and impose a penalty of –2 to the Agility Bonus of their users.
+**Class:** Melee (Primitive)
+
+A tower shield is an immense shield of wood or metal, used to provide a mobile barrier more than an active defence. Simple plated iron examples are a common sight in the canyons and narrow passageways of Coseflame, while the inlaid bronze and wood shields found on Monrass are considered works of art in their own right. Tower shields can be used as cover rather than as body armour; a re-enforced wooden version provides 6 AP (Primitive) while a sturdier, solid metal one provides 8 AP (Primitive). They are bulky and very unwieldy items and impose a penalty of –2 to the Agility Bonus of their users.
 
 _Source: DH1 The Inquisitor's Handbook, p. 100 (described under “Tower Shield”)_

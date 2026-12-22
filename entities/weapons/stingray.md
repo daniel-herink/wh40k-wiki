@@ -21,6 +21,8 @@ class: ["Basic"]
 
 ## Description
 
-Class: Basic (Flame) Stingrays emit a powerful microwave beam in a wide arc. The radiation causes immediate blistering heat on exposed skin (similar to a powerful insect sting, thus giving its name) with no danger of harming most other objects. Stingrays are ideal weapons for when crewmen need to repel unruly crew (or passengers). Even though a Stingray rifle has the Flame special quality it cannot set things on fire.
+**Class:** Basic (Flame)
+
+Stingrays emit a powerful microwave beam in a wide arc. The radiation causes immediate blistering heat on exposed skin (similar to a powerful insect sting, thus giving its name) with no danger of harming most other objects. Stingrays are ideal weapons for when crewmen need to repel unruly crew (or passengers). Even though a Stingray rifle has the Flame special quality it cannot set things on fire.
 
 _Source: DH1 The Inquisitor's Handbook, p. 162 (described under “Anoxis Pattern “Stingray” Rifle”)_

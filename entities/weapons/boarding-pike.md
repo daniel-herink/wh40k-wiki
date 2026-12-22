@@ -21,7 +21,9 @@ class: ["Melee"]
 
 ## Description
 
-Class: Melee (Primitive) One problem with most powerful close combat weapons is that they can easily punch through hull plating. Boarding pikes are a common shipboard solution, using a shell charge mounted at the end of a reinforced short metal staff. A trigger in the grip activates the charge to explode on contact. The explosion blasts into flesh with gruesome effect, but with little or no collateral damage to hull plating. It takes some time to reload, so it is used as a one-shot weapon and then acts as a club for the remainder of a combat.
+**Class:** Melee (Primitive)
+
+One problem with most powerful close combat weapons is that they can easily punch through hull plating. Boarding pikes are a common shipboard solution, using a shell charge mounted at the end of a reinforced short metal staff. A trigger in the grip activates the charge to explode on contact. The explosion blasts into flesh with gruesome effect, but with little or no collateral damage to hull plating. It takes some time to reload, so it is used as a one-shot weapon and then acts as a club for the remainder of a combat.
 
 _Source: DH1 The Inquisitor's Handbook, p. 164 (described under “Anoxis Pattern Boarding Pike”)_
 

@@ -1,8 +1,8 @@
 {
  "slug": "rt-intothestorm",
  "pages": 257,
- "chars": 1056184,
- "avg_chars": 4109,
+ "chars": 1055914,
+ "avg_chars": 4108,
  "empty_pages": [
   1,
   7,
@@ -16,10 +16,10 @@
  "rotated_dropped": 22119,
  "table_dropped": 10544,
  "running_dropped": 253,
- "drop_caps": 54,
+ "drop_caps": 55,
  "tables_rendered": 33,
  "lig_joins": 5,
  "dup_ratio": 0.0145,
- "seconds": 14.8,
+ "seconds": 44.9,
  "error": null
 }

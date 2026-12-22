@@ -15,7 +15,9 @@ body_font_size: 10.0
 
 Dark Heresy Apocrypha is an irregular series of articles and optional game rules for the Dark Heresy Roleplay Game. The Apocrypha contains all manner of exciting things such as rules additions, new types of character and different ways of constructing groups of Acolytes, as well as ideas for running particular types of game. Such knowledge however, comes with a warning—it is anticipated that some Apocrypha will have substantial implications for your games of Dark Heresy if you choose to use them. The Apocrypha are subject change and sit slightly outside of the purity of Dark Heresy’s core rules. For those of you who have steeled your soul and crave forbidden knowledge you read at you own risk! Enjoy.
 
-—The Curators of the Dark Heresy Oubliette of Knowledge. Vehicles & Riding Beasts
+—The Curators of the Dark Heresy Oubliette of Knowledge.
+
+#### Vehicles & Riding Beasts
 
 This Apocrypha presents rules for using vehicles and mounts in games of Dark Heresy.
 
@@ -23,9 +25,9 @@ This Apocrypha presents rules for using vehicles and mounts in games of Dark Her
 
 ## Vehicles I
 
-## ehicles V I
+## ehicles V
 
-n Dark Heresy there are countless types of vehicles, everything from bikes, ships, spacecraft, walkers and more are available to those with the money and influence to acquire them. As with mounts, vehicles are best used as conveyances, enabling characters to move from one location to another at a rate faster than they could otherwise achieve with their feet alone. Most of the time when a character interacts with a vehicle they are a passenger and the vehicle becomes just another environment for the character to explore. When a character is driving or piloting a vehicle in non-stressful conditions there’s no reason to become bogged down in the minutia of what lever does what—simply allow the Acolytes to reach their destination. There may, however, be times when a character is piloting or driving a vehicle in combat, or worse, they face an enemy that has the benefit of a vehicle. Such encounters and circumstances alter the dynamics of the game by injecting a new lethal dimension to combat. The rules presented here expand combat options by including full rules for incorporating vehicles into the game.
+In Dark Heresy there are countless types of vehicles, everything from bikes, ships, spacecraft, walkers and more are available to those with the money and influence to acquire them. As with mounts, vehicles are best used as conveyances, enabling characters to move from one location to another at a rate faster than they could otherwise achieve with their feet alone. Most of the time when a character interacts with a vehicle they are a passenger and the vehicle becomes just another environment for the character to explore. When a character is driving or piloting a vehicle in non-stressful conditions there’s no reason to become bogged down in the minutia of what lever does what—simply allow the Acolytes to reach their destination. There may, however, be times when a character is piloting or driving a vehicle in combat, or worse, they face an enemy that has the benefit of a vehicle. Such encounters and circumstances alter the dynamics of the game by injecting a new lethal dimension to combat. The rules presented here expand combat options by including full rules for incorporating vehicles into the game.
 
 ## Vehicle Types
 
@@ -563,9 +565,9 @@ Type: Military Craft Size: Massive Armour: Front 30, Hull 25 Traits: Anti-Grav, 
 
 ## Mounts P
 
-## ounts M P
+## ounts M
 
-erhaps the most basic form of “vehicle,” the use of riding animals of one sort or another is commonplace on worlds without the technological capacity to produce or maintain their own mechanised transport. Creatures capable of bearing riders are often purpose bred, large and strong enough to travel considerable distances. However, unless the mount is trained to fight in combat, they can be more of a liability than a boon in a fight.
+Perhaps the most basic form of “vehicle,” the use of riding animals of one sort or another is commonplace on worlds without the technological capacity to produce or maintain their own mechanised transport. Creatures capable of bearing riders are often purpose bred, large and strong enough to travel considerable distances. However, unless the mount is trained to fight in combat, they can be more of a liability than a boon in a fight.
 
 ## Riding Beasts
 

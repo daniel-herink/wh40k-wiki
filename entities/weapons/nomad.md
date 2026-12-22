@@ -21,6 +21,8 @@ class: ["Basic"]
 
 ## Description
 
-Class: Basic (SP) Possibly the most famous weapon Gunmetal produces, the Nomad well deserves its superlative reputation. The designs for the instrument are said to be the work of Angevin’s personal gunsmith, who in turn held them from an ancient line that could be traced back to ancient times on Holy Terra itself. Whatever the truth of that somewhat fanciful accolade, the Fane of Fykos makes only perhaps ten Nomads to commission every standard year, and each is in some way different and personalised to the purchaser, be it the grinding pattern of the trigger or the choice of material for the stock. Such perfect workmanship combined with the capability to empty a carnosaur’s brainpan at two miles, they say, makes it worth every Throne.
+**Class:** Basic (SP)
+
+Possibly the most famous weapon Gunmetal produces, the Nomad well deserves its superlative reputation. The designs for the instrument are said to be the work of Angevin’s personal gunsmith, who in turn held them from an ancient line that could be traced back to ancient times on Holy Terra itself. Whatever the truth of that somewhat fanciful accolade, the Fane of Fykos makes only perhaps ten Nomads to commission every standard year, and each is in some way different and personalised to the purchaser, be it the grinding pattern of the trigger or the choice of material for the stock. Such perfect workmanship combined with the capability to empty a carnosaur’s brainpan at two miles, they say, makes it worth every Throne.
 
 _Source: DH1 The Inquisitor's Handbook, p. 117 (described under “Fykos Forge “Nomad” Hunting Instrument”)_

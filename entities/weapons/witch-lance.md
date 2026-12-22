@@ -23,7 +23,9 @@ class: ["Melee or Thrown", "Melee/ Thrown"]
 
 ## Description
 
-Class: Melee (Power) A potent weapon that is a mix of the techno-arcane and the sacred, the Witch Lance, sometimes also known as a “power stake” or “excoriator” is designed to destroy rogue psykers and witches utterly and without mercy. A heavily modified power weapon taking the form of a metre and a half long spear or stake of cold iron and adamantine, it contains at its heart a pressure-release reservoir of concentrated promethium mixed with sacred oils and anti-psy compounds. Should the lance successfully impale the victim’s body this mixture is explosively vented, consuming the victim utterly in a blast of holy fire. Whenever Righteous Fury results while fighting with a witch lance, the weapon deals an additional 2d10 E Holy Damage and sets the victim on fire in lieu of the normal results of Righteous Fury.
+**Class:** Melee (Power)
+
+A potent weapon that is a mix of the techno-arcane and the sacred, the Witch Lance, sometimes also known as a “power stake” or “excoriator” is designed to destroy rogue psykers and witches utterly and without mercy. A heavily modified power weapon taking the form of a metre and a half long spear or stake of cold iron and adamantine, it contains at its heart a pressure-release reservoir of concentrated promethium mixed with sacred oils and anti-psy compounds. Should the lance successfully impale the victim’s body this mixture is explosively vented, consuming the victim utterly in a blast of holy fire. Whenever Righteous Fury results while fighting with a witch lance, the weapon deals an additional 2d10 E Holy Damage and sets the victim on fire in lieu of the normal results of Righteous Fury.
 
 _Source: DH1 The Inquisitor's Handbook, p. 189_
 

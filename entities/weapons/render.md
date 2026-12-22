@@ -21,6 +21,8 @@ class: ["Melee"]
 
 ## Description
 
-Class: Melee (Primitive) Considered a cursed and ill-omened blade on Landunder for its dark history, the Render was created to take its victim apart slowly, piece by painful piece. A butcher-blade as long as man’s forearm, its double cutting edges are covered with dozens of intricate serrations and hooks to maximise the victim’s suffering and blood loss. Perhaps unsurprisingly, the Render clan, nominally meat-mongers and tanners, have been repeatedly linked with murder cults and the worst criminal atrocities, and of all the Landrian clans they have the most sadistic and sinister reputation.
+**Class:** Melee (Primitive)
+
+Considered a cursed and ill-omened blade on Landunder for its dark history, the Render was created to take its victim apart slowly, piece by painful piece. A butcher-blade as long as man’s forearm, its double cutting edges are covered with dozens of intricate serrations and hooks to maximise the victim’s suffering and blood loss. Perhaps unsurprisingly, the Render clan, nominally meat-mongers and tanners, have been repeatedly linked with murder cults and the worst criminal atrocities, and of all the Landrian clans they have the most sadistic and sinister reputation.
 
 _Source: DH1 The Inquisitor's Handbook, p. 125 (described under “Render, Landrian”)_

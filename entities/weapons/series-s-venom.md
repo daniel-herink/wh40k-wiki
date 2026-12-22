@@ -21,6 +21,8 @@ class: ["Pistol"]
 
 ## Description
 
-Class: Pistol (Las) An unusual pattern and one befitting the treacherous reputation of its origin world, Malfi. The Venom is a highly compact laspistol designed for covert use. It takes the shape of a flat disk that is grasped in the hand, with the short barrel-emitter projecting between the middle fingers, fired by applying pressure to a hidden trigger. Eminently concealable, the Venom is an excellent tool for murder and espionage and widely favoured both on Malfiand beyond, although it is neither as expensive nor rare as its other local rival, the infamous Mariette pistol. Owing to its unique design, the Venom does not use standard power packs. Instead its internal power cell must be recharged between uses (via a standard port).
+**Class:** Pistol (Las)
+
+An unusual pattern and one befitting the treacherous reputation of its origin world, Malfi. The Venom is a highly compact laspistol designed for covert use. It takes the shape of a flat disk that is grasped in the hand, with the short barrel-emitter projecting between the middle fingers, fired by applying pressure to a hidden trigger. Eminently concealable, the Venom is an excellent tool for murder and espionage and widely favoured both on Malfiand beyond, although it is neither as expensive nor rare as its other local rival, the infamous Mariette pistol. Owing to its unique design, the Venom does not use standard power packs. Instead its internal power cell must be recharged between uses (via a standard port).
 
 _Source: DH1 The Inquisitor's Handbook, p. 114 (described under “Belasco Series-S “Venom” Compact Laspistol”)_

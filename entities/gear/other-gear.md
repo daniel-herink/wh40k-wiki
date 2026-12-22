@@ -832,7 +832,7 @@ _Source: BC Tome of Excess, p. 40_
 
 ### Description
 
-A longer barrel and crude rifling give this weapon additional r ange. Increase the weapon’s range by 10 metres. Upgrades: Any ranged weapon.
+A longer barrel and crude rifling give this weapon additional range. Increase the weapon’s range by 10 metres. Upgrades: Any ranged weapon.
 
 _Source: RT intothestorm, p. 145_
 
@@ -844,7 +844,7 @@ _Source: RT intothestorm, p. 145_
 
 ### Description
 
-Somehow, room for additional ammunition has been added to t a he weapon, often in the form of additional clips or dangling mmo belts, doubling the weapon’s Clip size. Upgrades: Any Ranged weapon.
+Somehow, room for additional ammunition has been added to the weapon, often in the form of additional clips or dangling ammo belts, doubling the weapon’s Clip size. Upgrades: Any Ranged weapon.
 
 _Source: RT intothestorm, p. 145_
 

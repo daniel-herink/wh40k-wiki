@@ -21,6 +21,8 @@ class: ["Pistol"]
 
 ## Description
 
-Class: Pistol (SP) This bulky and intimidating high-capacity stub pistol is a common sidearm for enforcers, household troops and mercenaries throughout the Calixis Sector. A copy of the traditional Scipio pattern Naval pistol, the Armsman has been mass-produced for centuries under contract to arm the Magistratum cadres of Scintilla and many other worlds. Most are manufactured with the sigil or cipher of the contracted buyer machine-stamped into their grips, and examples without such a mark (or “rogues” as they are known) are often considered unlucky by the superstitious.
+**Class:** Pistol (SP)
+
+This bulky and intimidating high-capacity stub pistol is a common sidearm for enforcers, household troops and mercenaries throughout the Calixis Sector. A copy of the traditional Scipio pattern Naval pistol, the Armsman has been mass-produced for centuries under contract to arm the Magistratum cadres of Scintilla and many other worlds. Most are manufactured with the sigil or cipher of the contracted buyer machine-stamped into their grips, and examples without such a mark (or “rogues” as they are known) are often considered unlucky by the superstitious.
 
 _Source: DH1 The Inquisitor's Handbook, p. 115 (described under “Hax-Orthlack Armsman-10 Pattern Service Pistol”)_

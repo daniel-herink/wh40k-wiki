@@ -34,7 +34,9 @@ aliases: ["Astartes Multi-melta (Maxima)", "Multi-Melta (Mars)"]
 
 ### Description
 
-Class: Heavy (Melta) The largest melta weapon and usually only found within the ranks of the Astartes or on Imperial vehicles. This huge weapon can fire in much longer ranges and creates a larger blast area, cooking several square meters at a time. It also generates much more heat than its smaller cousins, and most users must insulate themselves with protective clothing or armour.
+**Class:** Heavy (Melta)
+
+The largest melta weapon and usually only found within the ranks of the Astartes or on Imperial vehicles. This huge weapon can fire in much longer ranges and creates a larger blast area, cooking several square meters at a time. It also generates much more heat than its smaller cousins, and most users must insulate themselves with protective clothing or armour.
 
 _Source: DH1 The Inquisitor's Handbook, p. 175_
 

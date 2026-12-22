@@ -1317,9 +1317,7 @@ Advance Cost Type Prerequisites Forbidden Lore (Daemonology) 100 S — Speak Lan
 
 † Faith talents may be taken up to two times and then one additional time per rank above 1. For instance a Rank 4 Cleric may have purchased
 
-up to 5 Faith Talents in total during his career. †† Arch Exorcists pay only 200 xp for Emperor’s Wrath Faith Talents
-
-.
+up to 5 Faith Talents in total during his career. †† Arch Exorcists pay only 200 xp for Emperor’s Wrath Faith Talents.
 
 It is w ith high h opes that I thank you for y our contin uing assi stance in this matte r. When Sister Heash a first to ld me of your orde r of—shall I call th em specia lists? Whe n she tol d me of t hem I w as sceptical. My hei r is no a postate an d I could not belie ve that hi s maladies could be related to anything that your ser vants wou ld concern themselve s with.
 

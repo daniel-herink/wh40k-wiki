@@ -3,7 +3,7 @@ title: "Fedrid Razor Disk"
 slug: fedrid-razor-disk
 type: weapon
 created: 2026-12-18
-updated: 2026-12-21
+updated: 2026-12-22
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -21,7 +21,9 @@ class: ["Exotic"]
 
 ## Description
 
-Class: Exotic (Fedrid Razor Disk) The hunters of Fedrid employ an unusual thrown weapon on their expeditions, the razor disk. About the side of a standard dinner plate, the weapon features a sharpened edge all around its outer surface. Numerous holes, made at 45 degree angles, pierce the disk’s surface so that when thrown the air passing through creates a low humming sound, allowing the hunter to follow the disc by sound as it disappears into the dense Fedrid undergrowth.
+**Class:** Exotic (Fedrid Razor Disk)
+
+The hunters of Fedrid employ an unusual thrown weapon on their expeditions, the razor disk. About the side of a standard dinner plate, the weapon features a sharpened edge all around its outer surface. Numerous holes, made at 45 degree angles, pierce the disk’s surface so that when thrown the air passing through creates a low humming sound, allowing the hunter to follow the disc by sound as it disappears into the dense Fedrid undergrowth.
 
 _Source: DH1 The Inquisitor's Handbook, p. 94_
 

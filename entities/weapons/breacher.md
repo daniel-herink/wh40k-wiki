@@ -21,6 +21,8 @@ class: ["Exotic"]
 
 ## Description
 
-Class: Exotic (Breacher) A breacher is a high-power drilling device made from hyper-dense adamantine alloys and fitted with a matter-wave generator, designed to drill through the toughest materials and ore deposits, break up blocks, and puncture bulkheads. Sometimes carried as a heavy slung rig, but more commonly implanted into the flesh of a servitor or bonded labourer, the breacher can also be used as a devastatingly potent weapon, cable of ripping through armour and flesh like paper. Because of its bulk and vibration when activated, unless mounted as a purpose-built implant, a Strength Bonus of at least 5 is required to wield a breacher as a combat weapon. Weaker characters suffer a –10 WS penalty for each point of Strength Bonus below 5. If a breacher successfully causes Righteous Fury (see Dark Heresy page 195) the additional Damage caused is 2d10 rather than 1d10. Breacher
+**Class:** Exotic (Breacher)
+
+A breacher is a high-power drilling device made from hyper-dense adamantine alloys and fitted with a matter-wave generator, designed to drill through the toughest materials and ore deposits, break up blocks, and puncture bulkheads. Sometimes carried as a heavy slung rig, but more commonly implanted into the flesh of a servitor or bonded labourer, the breacher can also be used as a devastatingly potent weapon, cable of ripping through armour and flesh like paper. Because of its bulk and vibration when activated, unless mounted as a purpose-built implant, a Strength Bonus of at least 5 is required to wield a breacher as a combat weapon. Weaker characters suffer a –10 WS penalty for each point of Strength Bonus below 5. If a breacher successfully causes Righteous Fury (see Dark Heresy page 195) the additional Damage caused is 2d10 rather than 1d10. Breacher
 
 _Source: DH1 The Inquisitor's Handbook, p. 136_

@@ -21,6 +21,8 @@ class: ["Exotic"]
 
 ## Description
 
-Class: Exotic (Shock Blaster) This unusual weapon is a rarity, even among the Magos militant and the Skitarii, and is doubtless a product of the legendary Aegis Fragment. Taking the shape of a bulky, tubular pistol, when fired it discharges a blast of electromagnetic force capable of completely overloading a human’s nervous system or just as usefully disrupting the control systems of a rogue servitor. These weapons are configured to use standard laspistol power packs, though because of their high-energy requirements, they get only a relatively few shots from each pack.
+**Class:** Exotic (Shock Blaster)
+
+This unusual weapon is a rarity, even among the Magos militant and the Skitarii, and is doubtless a product of the legendary Aegis Fragment. Taking the shape of a bulky, tubular pistol, when fired it discharges a blast of electromagnetic force capable of completely overloading a human’s nervous system or just as usefully disrupting the control systems of a rogue servitor. These weapons are configured to use standard laspistol power packs, though because of their high-energy requirements, they get only a relatively few shots from each pack.
 
 _Source: DH1 The Inquisitor's Handbook, p. 134 (described under “Aegis Anbaric Shock Blaster Pistol”)_

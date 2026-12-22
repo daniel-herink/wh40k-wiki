@@ -1,7 +1,7 @@
 {
  "slug": "dh1-dark-heresy-apocrypha-vehicles",
  "pages": 20,
- "chars": 62864,
+ "chars": 62868,
  "avg_chars": 3143,
  "empty_pages": [],
  "body_font_size": 10.0,
@@ -10,9 +10,10 @@
  "rotated_dropped": 361,
  "table_dropped": 0,
  "running_dropped": 18,
+ "drop_caps": 2,
  "tables_rendered": 0,
  "lig_joins": 0,
  "dup_ratio": 0.0,
- "seconds": 3.2,
+ "seconds": 1.9,
  "error": null
 }

@@ -3,7 +3,7 @@ title: "Grabba Stikk"
 slug: grabba-stikk
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-22
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -23,6 +23,6 @@ _※ RT intothestorm p. 145: Range printed as “2”, corrected to “2m” (pr
 
 ## Description
 
-Ork slavers known as Runtherdz commonly use grabba stikks. Consistin metal pole, a deceptively simple pulley an articulated barbed claw, grabba stik capture and restrain potential slaves. g of a sturdy system, and ks are used to
+Ork slavers known as Runtherdz commonly use grabba stikks. Consisting of a sturdy metal pole, a deceptively simple pulley system, and an articulated barbed claw, grabba stikks are used to capture and restrain potential slaves.
 
 _Source: RT intothestorm, p. 145_

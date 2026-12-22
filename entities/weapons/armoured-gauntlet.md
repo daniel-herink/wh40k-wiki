@@ -23,7 +23,9 @@ class: ["Melee"]
 
 ## Description
 
-Class: Melee (Primitive) Originally designed as protection when handling overheated conduit pipes or plasma coils, many armsmen have adapted them into melee weapons. The padded exteriors are stripped away and extra metal riveting is added, sometimes with spikes or other adornments to increase the force of each blow.
+**Class:** Melee (Primitive)
+
+Originally designed as protection when handling overheated conduit pipes or plasma coils, many armsmen have adapted them into melee weapons. The padded exteriors are stripped away and extra metal riveting is added, sometimes with spikes or other adornments to increase the force of each blow.
 
 _Source: DH1 The Inquisitor's Handbook, p. 163_
 

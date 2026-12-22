@@ -3,7 +3,7 @@ title: "Naval Shield"
 slug: naval-shield
 type: weapon
 created: 2026-12-18
-updated: 2026-12-21
+updated: 2026-12-22
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -21,6 +21,8 @@ class: ["Melee"]
 
 ## Description
 
-Class: Melee (Primitive) Naval armsmen often carry one of these, to protect them as they protect their vessel. Each shield is a huge solid plate of plasteel, rectangular and heavy. Unlike most Imperial shields they are flat and smooth surfaced, so that they can also be used as emergency hull or bulkhead sealers. A Naval shield can be used as cover, concealing the user completely if desired. As cover a Naval shield provides 8 Armour Points.
+**Class:** Melee (Primitive)
+
+Naval armsmen often carry one of these, to protect them as they protect their vessel. Each shield is a huge solid plate of plasteel, rectangular and heavy. Unlike most Imperial shields they are flat and smooth surfaced, so that they can also be used as emergency hull or bulkhead sealers. A Naval shield can be used as cover, concealing the user completely if desired. As cover a Naval shield provides 8 Armour Points.
 
 _Source: DH1 The Inquisitor's Handbook, p. 163_

@@ -21,6 +21,8 @@ class: ["Heavy"]
 
 ## Description
 
-Class: Heavy (SP) The Volg VI has one simple virtue—its ease of manufacture. The “Crank Cannon” uses cheaply prefabricated parts and standard heavy stubber ammo. Its firing mechanism is purely hand-powered, the firer literally cranking the firing handle to grind the ammo belts through the breach and rotate the weapon’s quad barrels. Originally produced as an inexpensive and
+**Class:** Heavy (SP)
+
+The Volg VI has one simple virtue—its ease of manufacture. The “Crank Cannon” uses cheaply prefabricated parts and standard heavy stubber ammo. Its firing mechanism is purely hand-powered, the firer literally cranking the firing handle to grind the ammo belts through the breach and rotate the weapon’s quad barrels. Originally produced as an inexpensive and
 
 _Source: DH1 The Inquisitor's Handbook, p. 122 (described under “Volg VI “Crank Cannon” Heavy Stubber”)_

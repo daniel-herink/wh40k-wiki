@@ -35,6 +35,6 @@ _Source: OW Hammer of The Emperor, p. 113_
 
 ## Category notes
 
-**Solid Projectile Weapons** (RT intothestorm, p. 112): The technology for solid projectile weapons dates b earliest history of ancient Terra and beyond. ack to the
+**Solid Projectile Weapons** (RT intothestorm, p. 112): The technology for solid projectile weapons dates back to the earliest history of ancient Terra and beyond.
 
 **Solid Projectile Weapons** (OW Hammer of The Emperor, p. 113): While solid projectile weapons lack the efficiency and unceasing functionality of lasguns, they are nonetheless the chosen weapon of some regiments of the Imperial Guard and many others within the Imperium of Mankind thanks to their versatility. This is especially reflected in their ability to use multiple different kinds of ammunition that can give the user selective advantages depending on his target. To use the various solid projectile weapons listed here, a character must have the Weapon Training (Solid Projectile) Talent.

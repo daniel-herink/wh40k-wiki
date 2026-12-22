@@ -23,7 +23,9 @@ class: ["Melee or Thrown", "Melee/Thrown"]
 
 ## Description
 
-Class: Melee (Primitive) Legends abound of gargantuan creatures hiding on the edges of system space, ready to attack vessels just as they emerge from the warp. Whilst no concrete evidence exists, huge pearlescent teeth have been fashioned into gleaming knives by many void born, who will only say that they were recovered from debris found in the void. Some are decorated with intricate scrimshaw carvings depicting horrendous beasts tearing apart ships, oddly enough making such daggers good luck charms. Kraken Tooth Dagger
+**Class:** Melee (Primitive)
+
+Legends abound of gargantuan creatures hiding on the edges of system space, ready to attack vessels just as they emerge from the warp. Whilst no concrete evidence exists, huge pearlescent teeth have been fashioned into gleaming knives by many void born, who will only say that they were recovered from debris found in the void. Some are decorated with intricate scrimshaw carvings depicting horrendous beasts tearing apart ships, oddly enough making such daggers good luck charms. Kraken Tooth Dagger
 
 _Source: DH1 The Inquisitor's Handbook, p. 163_
 

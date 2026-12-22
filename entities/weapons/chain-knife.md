@@ -23,7 +23,9 @@ class: ["Melee"]
 
 ## Description
 
-Class: Melee (Chain) The chain knife works on the same principle as its larger kin: the chain sword. It often appears similar to a short cleaver or wide dirk, with a squat and murderous look to it. Powered by a compact cell in the hilt, the weapon’s buzzing teeth rip through flesh with ease and splatter onlookers with hot gore. Chain knives, also known variously as “buzz blades” and “chain rippers”, are almost entirely a hive-bound weapon and common from the infamous shredder gangs of the Sibellian underhive to the fighting cages of Malfi. On Landunder, the buzz blade is famously the province of the labour gangs that control the docking airlocks of the eight cities, notorious as they are for quelling dissent with a single ragged cut to the belly, the art of which is to leave the victim screaming as long as possible before death.
+**Class:** Melee (Chain)
+
+The chain knife works on the same principle as its larger kin: the chain sword. It often appears similar to a short cleaver or wide dirk, with a squat and murderous look to it. Powered by a compact cell in the hilt, the weapon’s buzzing teeth rip through flesh with ease and splatter onlookers with hot gore. Chain knives, also known variously as “buzz blades” and “chain rippers”, are almost entirely a hive-bound weapon and common from the infamous shredder gangs of the Sibellian underhive to the fighting cages of Malfi. On Landunder, the buzz blade is famously the province of the labour gangs that control the docking airlocks of the eight cities, notorious as they are for quelling dissent with a single ragged cut to the belly, the art of which is to leave the victim screaming as long as possible before death.
 
 _Source: DH1 The Inquisitor's Handbook, p. 124_
 

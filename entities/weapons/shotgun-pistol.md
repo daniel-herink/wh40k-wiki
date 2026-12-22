@@ -23,7 +23,9 @@ class: ["Pistol"]
 
 ## Description
 
-Class: Pistol (SP) Compact single shot hand cannon, designed to fire shotgun cartridges. These weapons are often the preferred sidearm of petty officers and bosuns who carry them to discourage any thoughts of mutiny, earning the weapon the nickname of “persuaders” in Naval slang. Due to their recoil, they impose a –10 penalty to hit if fired one-handed. “You are not free whose liberty is won by the rigour of other, more righteous souls. You are merely protected. Your freedom is parasitic, you suck the honourable man dry and offer nothing in return. You who have enjoyed freedom, who have done nothing to earn it, your time has come. This time you will stand alone and fight for yourselves. Now you will pay for your freedom in the currency of honest toil and human blood.”
+**Class:** Pistol (SP)
+
+Compact single shot hand cannon, designed to fire shotgun cartridges. These weapons are often the preferred sidearm of petty officers and bosuns who carry them to discourage any thoughts of mutiny, earning the weapon the nickname of “persuaders” in Naval slang. Due to their recoil, they impose a –10 penalty to hit if fired one-handed. “You are not free whose liberty is won by the rigour of other, more righteous souls. You are merely protected. Your freedom is parasitic, you suck the honourable man dry and offer nothing in return. You who have enjoyed freedom, who have done nothing to earn it, your time has come. This time you will stand alone and fight for yourselves. Now you will pay for your freedom in the currency of honest toil and human blood.”
 
 _Source: DH1 The Inquisitor's Handbook, p. 162_
 

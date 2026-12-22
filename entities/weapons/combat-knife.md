@@ -21,6 +21,8 @@ class: ["Melee"]
 
 ## Description
 
-Class: Melee (Primitive) These oversized bladed weapons are almost to the size of a short sword. Each has a heavy, straight-edged blade designed to cut flesh as well as puncture light armour, and can be affixed to most basic weapons as a bayonet.
+**Class:** Melee (Primitive)
+
+These oversized bladed weapons are almost to the size of a short sword. Each has a heavy, straight-edged blade designed to cut flesh as well as puncture light armour, and can be affixed to most basic weapons as a bayonet.
 
 _Source: DH1 The Inquisitor's Handbook, p. 181_

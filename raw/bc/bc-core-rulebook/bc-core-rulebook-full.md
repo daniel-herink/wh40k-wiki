@@ -12451,7 +12451,7 @@ Permission granted to photocopy for personal use. © Games Workshop Ltd 2011. Ch
 
 Copyright © Games Workshop Limited 2011. All rights reserved. Games Workshop, Warhammer 40,000, the Warhammer 40,000 logo, Warhammer 40,000 Roleplay, the Warhammer 40,000 Roleplay logo, Dark Heresy, Daemon Hunter, Calixis Sector, and all associated marks, logos, places, names, creatures, races and race insignia/devices/logos/symbols, vehicles, locations, weapons, units and unit insignia, characters, products and illustrations from the Warhammer 40,000 universe are either ®, TM and/or © Games Workshop Ltd 2000–2011, variably registered in the UK and other countries around the world. All rights reserved. Published under license to Fantasy Flight Publishing Inc. Fantasy Flight Games and the FFG logo are trademarks of Fantasy Flight Publishing, Inc. All Rights Reserved to their respective owners.
 
-TM
+TM 400
 
 From beyond reality, Daemons scrabble and claw at the minds of mortal men. The evil bubbling forth in the souls of the heretical constantly strains at the seams of the very fabric of space and time. From one breach, enough foul beasts may pour forth to consume and damn billions of Imperial souls. Are you prepared?
 
