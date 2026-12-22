@@ -60,29 +60,24 @@ Each of these small weapons contains the fury of a burning star. A hit can rip a
 
 _Source: DH2 Core Rulebook, p. 156_
 
-## Plasma Pistol (Ryza)
-
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Core Rulebook | 119 | Pistol | 30m | S/2/– | 1d10+6 E | 6 | 10 | 3 Full | Overheat | 4 kg | Very Rare |
-
-### Description
-
-Few pistols are deadlier than the plasma pistol, and those willing to take the risk of using one possess a weapon capable of taking down almost any foe at close range. Plasma pistols are a favourite weapon of Imperial officers, who view it as a status symbol to be entrusted with such a valuable and venerated weapon. It can only hold smaller hydrogen flasks (or sometimes only a single flask) and thus can only fire a handful of shots. They are dangerous to use on board a vessel, as a single shot can penetrate several bulkheads.
-
-_Source: RT Core Rulebook, p. 124_
-
 ## Ryza-pattern Plasma Pistol
 
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | DH1 Ascension | 138 | Pistol | 30m | S/2/– | 1d10+6 E | 6 | 10 | 3 Full | Overheats | 4 kg | Very Rare |
+| RT Core Rulebook (as “Plasma Pistol (Ryza)”) | 119 | Pistol | 30m | S/2/– | 1d10+6 E | 6 | 10 | 3 Full | Overheat | 4 kg | Very Rare |
 
 ### Description
 
 The plasma weapons produced for the Imperium’s militant forces by the Ryza Forge World are of a much higher quality than those made for noble dilettantes, chartist captains, and other ‘civilians.’ The Ryza-pattern weapons are designed to hold larger hydrogen flasks, and a reinforced containment system allows the weapon to be fired more rapidly. Perhaps more importantly, Ryza incorporates a ‘maximal’ setting into its weapons. The Ryza-pattern plasma pistol is prized amongst the Imperium’s various militant orders. It is often carried by mid and high-ranking officers of the Imperial Guard and Adeptus Astartes, though Ryza plasma pistols are, on occasion, issued to elite units that need heavy firepower in a portable form. Ryza-pattern plasma guns are rare and valued weapons, and Imperial Guard Storm Troopers are among the only forces that can reliably requisition them. Amongst those units they are prized as a man-portable weapon that can destroy armoured opponents and light vehicles equally well.
 
 _Source: DH1 Ascension, p. 141 (described under “Ryza-pattern Military Plasma Weapons”)_
+
+#### Rogue Trader
+
+Few pistols are deadlier than the plasma pistol, and those willing to take the risk of using one possess a weapon capable of taking down almost any foe at close range. Plasma pistols are a favourite weapon of Imperial officers, who view it as a status symbol to be entrusted with such a valuable and venerated weapon. It can only hold smaller hydrogen flasks (or sometimes only a single flask) and thus can only fire a handful of shots. They are dangerous to use on board a vessel, as a single shot can penetrate several bulkheads.
+
+_Source: RT Core Rulebook, p. 124_
 
 ## Wrath Plasma Pistol
 
