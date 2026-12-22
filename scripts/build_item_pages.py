@@ -312,7 +312,8 @@ def collect(manifest, raw_dir: Path, only, aliases, skip_pages=None, overrides=N
                 # a section label that is itself a table title ("Table 13–2: Tau Weapons", printed inside the
                 # table box on DW Living Errata p12) names this row's table better than the page-level guess
                 row_title = r.get("section") if TITLE_RE.fullmatch(r.get("section") or "") else title
-                if t["kind"].startswith("weapon") and is_battlesuit_weapon(row_title, section_head, r["cells"]):
+                if t["kind"].startswith("weapon") and is_battlesuit_weapon(
+                        row_title, f"{section_head or ''} {r.get('section') or ''}", r["cells"]):
                     canon = f"{canon} {BATTLESUIT_SUFFIX}"
                 # classify on the canonical name too: DH1/RT list grenades as "Frag", "Krak" under a weapons table
                 kind = page_kind(t["kind"], canon, row_title, r["cells"])

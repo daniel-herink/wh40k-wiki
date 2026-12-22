@@ -2215,6 +2215,110 @@
     }
    ],
    "footnotes": []
+  },
+  {
+   "page": 367,
+   "kind": "weapon-ranged",
+   "title": "Table 13–2: Tau Weapons",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Plasma Rifle",
+      "Class": "Basic",
+      "Range": "90m",
+      "RoF": "S/2/–",
+      "Dam": "2d10+9 E",
+      "Pen": "8",
+      "Clip": "—",
+      "Rld": "—",
+      "Special": "Tearing, Mounted"
+     },
+     "section": "Tau Battlesuit Weapon Systems"
+    },
+    {
+     "cells": {
+      "Name": "Missile Pod",
+      "Class": "Basic",
+      "Range": "90m",
+      "RoF": "S/2/–",
+      "Dam": "2d10+6 X",
+      "Pen": "5",
+      "Clip": "—",
+      "Rld": "—",
+      "Special": "Mounted"
+     },
+     "section": "Tau Battlesuit Weapon Systems"
+    },
+    {
+     "cells": {
+      "Name": "Burst Cannon",
+      "Class": "Basic",
+      "Range": "60m",
+      "RoF": "–/–/10",
+      "Dam": "2d10+2 E",
+      "Pen": "4",
+      "Clip": "—",
+      "Rld": "—",
+      "Special": "Mounted"
+     },
+     "section": "Tau Battlesuit Weapon Systems"
+    },
+    {
+     "cells": {
+      "Name": "Pulse Rifle",
+      "Class": "Basic",
+      "Range": "150m",
+      "RoF": "S/2/4",
+      "Dam": "2d10+2 E",
+      "Pen": "4",
+      "Clip": "36",
+      "Rld": "Half",
+      "Special": "Gyro-stabilised"
+     },
+     "section": "Pulse Weapons"
+    },
+    {
+     "cells": {
+      "Name": "Pulse Carbine",
+      "Class": "Basic",
+      "Range": "60m",
+      "RoF": "S/–/3",
+      "Dam": "2d10+2 E",
+      "Pen": "4",
+      "Clip": "24",
+      "Rld": "Full",
+      "Special": "Gyro-stabilised"
+     },
+     "section": "Pulse Weapons"
+    },
+    {
+     "cells": {
+      "Name": "Pulse Pistol",
+      "Class": "Pistol",
+      "Range": "30m",
+      "RoF": "S/2/–",
+      "Dam": "2d10+2 E",
+      "Pen": "4",
+      "Clip": "16",
+      "Rld": "Half",
+      "Special": "—"
+     },
+     "section": "Pulse Weapons"
+    }
+   ],
+   "footnotes": []
   }
  ]
 }

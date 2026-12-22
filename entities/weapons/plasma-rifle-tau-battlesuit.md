@@ -4,23 +4,25 @@ slug: plasma-rifle-tau-battlesuit
 type: weapon
 created: 2026-12-18
 updated: 2026-12-22
-lines: [rt]
-tags: [weapon, line-rt]
+lines: [rt, dw]
+tags: [weapon, line-rt, line-dw]
 sources:
   - "rt/rt-taucharacterguide p36"
   - "rt/rt-twilight-crusade p77"
+  - "dw/dw-corerulebook p367"
 aliases: ["Plasma Rifle"]
-class: ["Heavy"]
+class: ["Basic", "Heavy"]
 ---
 
 # Plasma Rifle (Tau Battlesuit)
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|
-| RT taucharacterguide (as “Plasma Rifle”) | 36 | Heavy | 90m | S/2/4 | 2d10+4 E | 10 | 16 | Full | 15 kg | Extremely Rare |
-| RT Twilight Crusade (as “Plasma Rifle”) | 77 | Heavy | 90m | S/2/4 | 2d10+4 E | 10 | 16 | Full | — | — |
+| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT taucharacterguide (as “Plasma Rifle”) | 36 | Heavy | 90m | S/2/4 | 2d10+4 E | 10 | 16 | Full | — | 15 kg | Extremely Rare |
+| RT Twilight Crusade (as “Plasma Rifle”) | 77 | Heavy | 90m | S/2/4 | 2d10+4 E | 10 | 16 | Full | — | — | — |
+| DW Core Rulebook (as “Plasma Rifle”) | 367 | Basic | 90m | S/2/– | 2d10+9 E | 8 | — | — | Tearing, Mounted | — | — |
 
 ## Mounted on
 
@@ -40,3 +42,7 @@ Using similar principles to Imperial plasma weapons, a Tau plasma rifle uses a c
 _Source: RT taucharacterguide, p. 37_
 
 Same text in: RT Twilight Crusade p. 77.
+
+## Category notes
+
+**Tau Battlesuit Weapon Systems** (DW Core Rulebook, p. 367): The Tau manufacture a staggering range of weaponry, from the compact and efficient pulse pistol, to the devastatingly powerful rail cannon. Many utilise technologies entirely unknown by the Tech-Priests of the Adeptus Mechanicus, and to the order’s horror, the Tau are continuously refining their advancements in an effort to make them lighter, smaller, and more deadly. Tau military doctrine emphasises an ‘allarms’ approach, in which the various types of unit support one another, compensating for any capabilities lacking in one unit. Fire Warrior teams, for example, do not carry their own heavy weapons. Instead, they work very closely with other units, such as Crisis Battlesuit teams and vehicles, and call in fire support with flawless efficiency. The larger weapons are mounted on Battlesuits and vehicles, which are able to supply sufficient power and ammunition to last an entire engagement without the need for replenishment, making such units supremely effective on the battlefield. Integrated Systems: Tau Battlesuit weapons systems are fully integrated and supplied by continuous, high yield power relays and ammunition hoppers. These weapons have no Clip or weight characteristic, as the Battlesuit is assumed to have sufficient ammunition and power to last at least a single encounter. The GM need only keep track of such issues if the Battlesuit is unable to return to a base station in between encounters.

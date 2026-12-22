@@ -3,13 +3,14 @@ title: "Pulse Rifle"
 slug: pulse-rifle
 type: weapon
 created: 2026-12-18
-updated: 2026-12-21
-lines: [rt, dh2]
-tags: [weapon, line-rt, line-dh2]
+updated: 2026-12-22
+lines: [rt, dw, dh2]
+tags: [weapon, line-rt, line-dw, line-dh2]
 sources:
   - "rt/rt-taucharacterguide p29"
   - "rt/rt-intothestorm p121"
   - "rt/rt-twilight-crusade p114"
+  - "dw/dw-corerulebook p367"
   - "dh2/dh2-enemies-without p51"
 class: ["Basic"]
 ---
@@ -23,6 +24,7 @@ class: ["Basic"]
 | RT taucharacterguide | 29 | Basic | 150m | S/2/4 | 2d10+3 E | 4 | 36 | Half | Gyro-Stabilised | 8 kg | Very Rare |
 | RT intothestorm | 121 | Basic | 150m | S/2/4 | 2d10+3 E | 4 | 36 | Half | Gyro-Stabilised | 8 kg | Very Rare |
 | RT Twilight Crusade | 114 | Basic | 150m | S/2/4 | 2d10+3 E | 4 | 36 | Half | Gyro-Stabilised | 8 kg | Very Rare |
+| DW Core Rulebook | 367 | Basic | 150m | S/2/4 | 2d10+2 E | 4 | 36 | Half | Gyro-stabilised | — | — |
 | DH2 Enemies Without | 51 | Basic | 150m | S/2/4 | 2d10+3 E | 4 | 36 | Half | — | 8 kg | Extremely Rare |
 
 ## Description
@@ -38,3 +40,5 @@ _Source: DH2 Enemies Without, p. 51_
 **Pulse Weapons** (RT intothestorm, p. 121): Often Kroot Mercenaries are seen using weapons far more advanced than their regular rifles, weapons that rival many of the finest Imperial devices. They refuse to reveal their origin, only saying mysteriously that they were given in payment for services “for the good of all.” These weapons are commonly referred to as Pulse Weapons, as they fire micro-pulses of accelerated plasma at high power and over great distance, comparable in effectiveness to Imperial Bolter weapons. The specialised Pulse Carbine variant sacrifices distance in order to incorporate an under-slung grenade launcher. Treat this as a Mezoa Pattern Grenade Launcher (Rogue Trader page 119). The Pulse carbine may only fire either the grenade launcher or the carbine in a single turn. Most Pulse Carbines in the Expanse have been modified to fire the wide variety of human grenades available, although there are versions only designed to fire photon grenades.
 
 **Pulse Weapons** (RT Twilight Crusade, p. 114): Another marvel of Tau technology and the standard arms of the Tau military. Pulse weapons operate by launching an unstable particle, via an induction field, at the target. As the particle leaves the barrel of the weapon it breaks down, generating a plasma pulse of significant size. The
+
+**Pulse Weapons** (DW Core Rulebook, p. 367): These weapons are commonly referred to as Pulse Weapons, as they fire micro-pulses of accelerated plasma at high power and great distance. The specialized Pulse Carbine variant sacrifices range for portability and contains a built-in underslung photon grenade launcher (treat this as an auxiliary grenade launcher with a clip of 1).

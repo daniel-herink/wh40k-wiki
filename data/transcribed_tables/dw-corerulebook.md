@@ -276,3 +276,16 @@ Tables on pages of the Deathwatch core rulebook that have no usable text layer (
 | Servitor (Battle) | 20 | Distinguished |
 | Servitor (Monotask) | 15 | Distinguished |
 | Servo-skull | 15 | Distinguished |
+
+## p367 weapon-ranged | Table 13–2: Tau Weapons
+
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special |
+|---|---|---|---|---|---|---|---|---|
+| Tau Battlesuit Weapon Systems |
+| Plasma Rifle | Basic | 90m | S/2/– | 2d10+9 E | 8 | — | — | Tearing, Mounted |
+| Missile Pod | Basic | 90m | S/2/– | 2d10+6 X | 5 | — | — | Mounted |
+| Burst Cannon | Basic | 60m | –/–/10 | 2d10+2 E | 4 | — | — | Mounted |
+| Pulse Weapons |
+| Pulse Rifle | Basic | 150m | S/2/4 | 2d10+2 E | 4 | 36 | Half | Gyro-stabilised |
+| Pulse Carbine | Basic | 60m | S/–/3 | 2d10+2 E | 4 | 24 | Full | Gyro-stabilised |
+| Pulse Pistol | Pistol | 30m | S/2/– | 2d10+2 E | 4 | 16 | Half | — |

@@ -543,6 +543,15 @@ def fix_drop_caps(ordered: list[dict], body_size: float, vocab: set[str] | None 
     return n
 
 
+def ocr_tables(slug: str) -> dict[int, list[str]]:
+    """{page: [markdown table, ...]} from data/ocr_tables/SLUG.md (scripts/ocr_tables.py)."""
+    f = Path(__file__).resolve().parent.parent / "data" / "ocr_tables" / f"{slug}.md"
+    out: dict[int, list[str]] = {}
+    for m in re.finditer(r"(?ms)^## p(\d+) \| ([^\n]+)\n+(.*?)(?=^## p|\Z)", f.read_text() if f.exists() else ""):
+        out.setdefault(int(m[1]), []).append(f"{m[2]}\n\n<!-- table: ocr (image in the PDF; see data/ocr_tables) -->\n\n{m[3].strip()}")
+    return out
+
+
 def extract_book(job: dict) -> dict:
     import fitz
     src, out_md, rel = Path(job["src"]), Path(job["out_md"]), job["rel"]
@@ -603,6 +612,8 @@ def extract_book(job: dict) -> dict:
             ordered = [b for b in ordered if "table" in b or b.get("lines")]
             page_texts.append("\n\n".join(x for x in (render_block(b, body, body_font, page_tables) for b in ordered)
                                           if x))
+        for pno, tables in ocr_tables(job["slug"]).items():      # tables drawn as images: at the end of their page
+            page_texts[pno - 1] = "\n\n".join(x for x in [page_texts[pno - 1], *tables] if x)
         totals["tables_rendered"] = sum(len(v) for v in tables_by_page.values())
         page_texts, lig_joins = fix_split_ligatures(page_texts)
         for i, body_txt in enumerate(page_texts, 1):

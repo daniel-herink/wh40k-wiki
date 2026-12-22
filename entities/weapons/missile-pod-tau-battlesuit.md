@@ -4,12 +4,13 @@ slug: missile-pod-tau-battlesuit
 type: weapon
 created: 2026-12-18
 updated: 2026-12-22
-lines: [rt]
-tags: [weapon, line-rt]
+lines: [rt, dw]
+tags: [weapon, line-rt, line-dw]
 sources:
   - "rt/rt-taucharacterguide p36"
+  - "dw/dw-corerulebook p367"
 aliases: ["Missile Pod"]
-class: ["Heavy"]
+class: ["Basic", "Heavy"]
 ---
 
 # Missile Pod (Tau Battlesuit)
@@ -19,6 +20,7 @@ class: ["Heavy"]
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | RT taucharacterguide (as “Missile Pod”) | 36 | Heavy | 200m | S/–/3 | 2d10+4 X | 6 | 36 | 2 Full | Blast (2) | 25 kg | Extremely Rare |
+| DW Core Rulebook (as “Missile Pod”) | 367 | Basic | 90m | S/2/– | 2d10+6 X | 5 | — | — | Mounted | — | — |
 
 ## Mounted on
 
@@ -31,3 +33,7 @@ Battlesuit weapon. Rules for mounting and Hard Points: [Tau Battlesuit Systems](
 Mounted exclusively on Tau battlesuits, the missile pod weapon technology is used by the Tau to engage light vehicles. Although not as powerful as a krak warhead, and lacking the damage radius of frag missile, Tau missiles are nevertheless still very dangerous. Capable of rapid fire, they can shred infantry transports, skimmers, and other light vehicles with ease.
 
 _Source: RT taucharacterguide, p. 37_
+
+## Category notes
+
+**Tau Battlesuit Weapon Systems** (DW Core Rulebook, p. 367): The Tau manufacture a staggering range of weaponry, from the compact and efficient pulse pistol, to the devastatingly powerful rail cannon. Many utilise technologies entirely unknown by the Tech-Priests of the Adeptus Mechanicus, and to the order’s horror, the Tau are continuously refining their advancements in an effort to make them lighter, smaller, and more deadly. Tau military doctrine emphasises an ‘allarms’ approach, in which the various types of unit support one another, compensating for any capabilities lacking in one unit. Fire Warrior teams, for example, do not carry their own heavy weapons. Instead, they work very closely with other units, such as Crisis Battlesuit teams and vehicles, and call in fire support with flawless efficiency. The larger weapons are mounted on Battlesuits and vehicles, which are able to supply sufficient power and ammunition to last an entire engagement without the need for replenishment, making such units supremely effective on the battlefield. Integrated Systems: Tau Battlesuit weapons systems are fully integrated and supplied by continuous, high yield power relays and ammunition hoppers. These weapons have no Clip or weight characteristic, as the Battlesuit is assumed to have sufficient ammunition and power to last at least a single encounter. The GM need only keep track of such issues if the Battlesuit is unable to return to a base station in between encounters.

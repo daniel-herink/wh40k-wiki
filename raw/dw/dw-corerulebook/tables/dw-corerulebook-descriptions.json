@@ -2828,6 +2828,126 @@
    "match": null,
    "chapter": 5,
    "categories": []
+  },
+  {
+   "table": 15,
+   "row": 0,
+   "name": "Plasma Rifle",
+   "kind": "weapon-ranged",
+   "table_page": 367,
+   "section": "Tau Battlesuit Weapon Systems",
+   "match": null,
+   "chapter": 13,
+   "categories": [
+    {
+     "heading": "TAU BATTLESUIT WEAPON SYSTEMS",
+     "page": 367,
+     "text": "The Tau manufacture a staggering range of weaponry, from the compact and efficient pulse pistol, to the devastatingly powerful rail cannon. Many utilise technologies entirely unknown by the Tech-Priests of the Adeptus Mechanicus, and to the order’s horror, the Tau are continuously refining their advancements in an effort to make them lighter, smaller, and more deadly. Tau military doctrine emphasises an ‘allarms’ approach, in which the various types of unit support one another, compensating for any capabilities lacking in one unit. Fire Warrior teams, for example, do not carry their own heavy weapons. Instead, they work very closely with other units, such as Crisis Battlesuit teams and vehicles, and call in fire support with flawless efficiency. The larger weapons are mounted on Battlesuits and vehicles, which are able to supply sufficient power and ammunition to last an entire engagement without the need for replenishment, making such units supremely effective on the battlefield. Integrated Systems: Tau Battlesuit weapons systems are fully integrated and supplied by continuous, high yield power relays and ammunition hoppers. These weapons have no Clip or weight characteristic, as the Battlesuit is assumed to have sufficient ammunition and power to last at least a single encounter. The GM need only keep track of such issues if the Battlesuit is unable to return to a base station in between encounters."
+    }
+   ],
+   "category_heading": "TAU BATTLESUIT WEAPON SYSTEMS",
+   "category_page": 367,
+   "category_text": "The Tau manufacture a staggering range of weaponry, from the compact and efficient pulse pistol, to the devastatingly powerful rail cannon. Many utilise technologies entirely unknown by the Tech-Priests of the Adeptus Mechanicus, and to the order’s horror, the Tau are continuously refining their advancements in an effort to make them lighter, smaller, and more deadly. Tau military doctrine emphasises an ‘allarms’ approach, in which the various types of unit support one another, compensating for any capabilities lacking in one unit. Fire Warrior teams, for example, do not carry their own heavy weapons. Instead, they work very closely with other units, such as Crisis Battlesuit teams and vehicles, and call in fire support with flawless efficiency. The larger weapons are mounted on Battlesuits and vehicles, which are able to supply sufficient power and ammunition to last an entire engagement without the need for replenishment, making such units supremely effective on the battlefield. Integrated Systems: Tau Battlesuit weapons systems are fully integrated and supplied by continuous, high yield power relays and ammunition hoppers. These weapons have no Clip or weight characteristic, as the Battlesuit is assumed to have sufficient ammunition and power to last at least a single encounter. The GM need only keep track of such issues if the Battlesuit is unable to return to a base station in between encounters."
+  },
+  {
+   "table": 15,
+   "row": 1,
+   "name": "Missile Pod",
+   "kind": "weapon-ranged",
+   "table_page": 367,
+   "section": "Tau Battlesuit Weapon Systems",
+   "match": null,
+   "chapter": 13,
+   "categories": [
+    {
+     "heading": "TAU BATTLESUIT WEAPON SYSTEMS",
+     "page": 367,
+     "text": "The Tau manufacture a staggering range of weaponry, from the compact and efficient pulse pistol, to the devastatingly powerful rail cannon. Many utilise technologies entirely unknown by the Tech-Priests of the Adeptus Mechanicus, and to the order’s horror, the Tau are continuously refining their advancements in an effort to make them lighter, smaller, and more deadly. Tau military doctrine emphasises an ‘allarms’ approach, in which the various types of unit support one another, compensating for any capabilities lacking in one unit. Fire Warrior teams, for example, do not carry their own heavy weapons. Instead, they work very closely with other units, such as Crisis Battlesuit teams and vehicles, and call in fire support with flawless efficiency. The larger weapons are mounted on Battlesuits and vehicles, which are able to supply sufficient power and ammunition to last an entire engagement without the need for replenishment, making such units supremely effective on the battlefield. Integrated Systems: Tau Battlesuit weapons systems are fully integrated and supplied by continuous, high yield power relays and ammunition hoppers. These weapons have no Clip or weight characteristic, as the Battlesuit is assumed to have sufficient ammunition and power to last at least a single encounter. The GM need only keep track of such issues if the Battlesuit is unable to return to a base station in between encounters."
+    }
+   ],
+   "category_heading": "TAU BATTLESUIT WEAPON SYSTEMS",
+   "category_page": 367,
+   "category_text": "The Tau manufacture a staggering range of weaponry, from the compact and efficient pulse pistol, to the devastatingly powerful rail cannon. Many utilise technologies entirely unknown by the Tech-Priests of the Adeptus Mechanicus, and to the order’s horror, the Tau are continuously refining their advancements in an effort to make them lighter, smaller, and more deadly. Tau military doctrine emphasises an ‘allarms’ approach, in which the various types of unit support one another, compensating for any capabilities lacking in one unit. Fire Warrior teams, for example, do not carry their own heavy weapons. Instead, they work very closely with other units, such as Crisis Battlesuit teams and vehicles, and call in fire support with flawless efficiency. The larger weapons are mounted on Battlesuits and vehicles, which are able to supply sufficient power and ammunition to last an entire engagement without the need for replenishment, making such units supremely effective on the battlefield. Integrated Systems: Tau Battlesuit weapons systems are fully integrated and supplied by continuous, high yield power relays and ammunition hoppers. These weapons have no Clip or weight characteristic, as the Battlesuit is assumed to have sufficient ammunition and power to last at least a single encounter. The GM need only keep track of such issues if the Battlesuit is unable to return to a base station in between encounters."
+  },
+  {
+   "table": 15,
+   "row": 2,
+   "name": "Burst Cannon",
+   "kind": "weapon-ranged",
+   "table_page": 367,
+   "section": "Tau Battlesuit Weapon Systems",
+   "match": null,
+   "chapter": 13,
+   "categories": [
+    {
+     "heading": "TAU BATTLESUIT WEAPON SYSTEMS",
+     "page": 367,
+     "text": "The Tau manufacture a staggering range of weaponry, from the compact and efficient pulse pistol, to the devastatingly powerful rail cannon. Many utilise technologies entirely unknown by the Tech-Priests of the Adeptus Mechanicus, and to the order’s horror, the Tau are continuously refining their advancements in an effort to make them lighter, smaller, and more deadly. Tau military doctrine emphasises an ‘allarms’ approach, in which the various types of unit support one another, compensating for any capabilities lacking in one unit. Fire Warrior teams, for example, do not carry their own heavy weapons. Instead, they work very closely with other units, such as Crisis Battlesuit teams and vehicles, and call in fire support with flawless efficiency. The larger weapons are mounted on Battlesuits and vehicles, which are able to supply sufficient power and ammunition to last an entire engagement without the need for replenishment, making such units supremely effective on the battlefield. Integrated Systems: Tau Battlesuit weapons systems are fully integrated and supplied by continuous, high yield power relays and ammunition hoppers. These weapons have no Clip or weight characteristic, as the Battlesuit is assumed to have sufficient ammunition and power to last at least a single encounter. The GM need only keep track of such issues if the Battlesuit is unable to return to a base station in between encounters."
+    }
+   ],
+   "category_heading": "TAU BATTLESUIT WEAPON SYSTEMS",
+   "category_page": 367,
+   "category_text": "The Tau manufacture a staggering range of weaponry, from the compact and efficient pulse pistol, to the devastatingly powerful rail cannon. Many utilise technologies entirely unknown by the Tech-Priests of the Adeptus Mechanicus, and to the order’s horror, the Tau are continuously refining their advancements in an effort to make them lighter, smaller, and more deadly. Tau military doctrine emphasises an ‘allarms’ approach, in which the various types of unit support one another, compensating for any capabilities lacking in one unit. Fire Warrior teams, for example, do not carry their own heavy weapons. Instead, they work very closely with other units, such as Crisis Battlesuit teams and vehicles, and call in fire support with flawless efficiency. The larger weapons are mounted on Battlesuits and vehicles, which are able to supply sufficient power and ammunition to last an entire engagement without the need for replenishment, making such units supremely effective on the battlefield. Integrated Systems: Tau Battlesuit weapons systems are fully integrated and supplied by continuous, high yield power relays and ammunition hoppers. These weapons have no Clip or weight characteristic, as the Battlesuit is assumed to have sufficient ammunition and power to last at least a single encounter. The GM need only keep track of such issues if the Battlesuit is unable to return to a base station in between encounters."
+  },
+  {
+   "table": 15,
+   "row": 3,
+   "name": "Pulse Rifle",
+   "kind": "weapon-ranged",
+   "table_page": 367,
+   "section": "Pulse Weapons",
+   "match": null,
+   "chapter": 13,
+   "categories": [
+    {
+     "heading": "PULSE WEAPONS",
+     "page": 367,
+     "text": "These weapons are commonly referred to as Pulse Weapons, as they fire micro-pulses of accelerated plasma at high power and great distance. The specialized Pulse Carbine variant sacrifices range for portability and contains a built-in underslung photon grenade launcher (treat this as an auxiliary grenade launcher with a clip of 1)."
+    }
+   ],
+   "category_heading": "PULSE WEAPONS",
+   "category_page": 367,
+   "category_text": "These weapons are commonly referred to as Pulse Weapons, as they fire micro-pulses of accelerated plasma at high power and great distance. The specialized Pulse Carbine variant sacrifices range for portability and contains a built-in underslung photon grenade launcher (treat this as an auxiliary grenade launcher with a clip of 1)."
+  },
+  {
+   "table": 15,
+   "row": 4,
+   "name": "Pulse Carbine",
+   "kind": "weapon-ranged",
+   "table_page": 367,
+   "section": "Pulse Weapons",
+   "match": null,
+   "chapter": 13,
+   "categories": [
+    {
+     "heading": "PULSE WEAPONS",
+     "page": 367,
+     "text": "These weapons are commonly referred to as Pulse Weapons, as they fire micro-pulses of accelerated plasma at high power and great distance. The specialized Pulse Carbine variant sacrifices range for portability and contains a built-in underslung photon grenade launcher (treat this as an auxiliary grenade launcher with a clip of 1)."
+    }
+   ],
+   "category_heading": "PULSE WEAPONS",
+   "category_page": 367,
+   "category_text": "These weapons are commonly referred to as Pulse Weapons, as they fire micro-pulses of accelerated plasma at high power and great distance. The specialized Pulse Carbine variant sacrifices range for portability and contains a built-in underslung photon grenade launcher (treat this as an auxiliary grenade launcher with a clip of 1)."
+  },
+  {
+   "table": 15,
+   "row": 5,
+   "name": "Pulse Pistol",
+   "kind": "weapon-ranged",
+   "table_page": 367,
+   "section": "Pulse Weapons",
+   "match": null,
+   "chapter": 13,
+   "categories": [
+    {
+     "heading": "PULSE WEAPONS",
+     "page": 367,
+     "text": "These weapons are commonly referred to as Pulse Weapons, as they fire micro-pulses of accelerated plasma at high power and great distance. The specialized Pulse Carbine variant sacrifices range for portability and contains a built-in underslung photon grenade launcher (treat this as an auxiliary grenade launcher with a clip of 1)."
+    }
+   ],
+   "category_heading": "PULSE WEAPONS",
+   "category_page": 367,
+   "category_text": "These weapons are commonly referred to as Pulse Weapons, as they fire micro-pulses of accelerated plasma at high power and great distance. The specialized Pulse Carbine variant sacrifices range for portability and contains a built-in underslung photon grenade launcher (treat this as an auxiliary grenade launcher with a clip of 1)."
   }
  ]
 }
