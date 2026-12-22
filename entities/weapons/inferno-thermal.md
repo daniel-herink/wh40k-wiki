@@ -3,7 +3,7 @@ title: "Inferno/Thermal"
 slug: inferno-thermal
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-22
 lines: [dh1]
 tags: [weapon, line-dh1, no-description]
 sources:
@@ -25,4 +25,4 @@ _No description in source._
 
 ## Category notes
 
-**Grenades and Missiles** (DH1 The Inquisitor's Handbook, p. 177): “Throne, that’s a pretty sight. OK, prep for second det on my mark.” st — Lieutenant Mox Travellian, 1 Company th Demolitions Squad, 87 Aubin Grenadiers.
+**Inferno Thermal Grenade** (DH1 The Inquisitor's Handbook, p. 177): These devices explode with a shower of molten metal as their incendiary fuel ignites. They are not as powerful as a melta-bomb and thus cannot burn though most armour, but are useful for melting down simple barricades and doors or for starting fires. These grenades can be purchased to be used either by hand (thrown) or in grenade or RPG launchers. They can also be found in missile form. w

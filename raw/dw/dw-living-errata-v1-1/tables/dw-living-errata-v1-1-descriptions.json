@@ -9,7 +9,8 @@
    "kind": "weapon-ranged",
    "table_page": 10,
    "section": "Bolt Weapons",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 0,
@@ -18,7 +19,8 @@
    "kind": "weapon-ranged",
    "table_page": 10,
    "section": "Bolt Weapons",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 0,
@@ -27,7 +29,8 @@
    "kind": "weapon-ranged",
    "table_page": 10,
    "section": "Bolt Weapons",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 0,
@@ -36,7 +39,8 @@
    "kind": "weapon-ranged",
    "table_page": 10,
    "section": "Bolt Weapons",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 0,
@@ -45,7 +49,8 @@
    "kind": "weapon-ranged",
    "table_page": 10,
    "section": "Bolt Weapons",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 0,
@@ -54,7 +59,8 @@
    "kind": "weapon-ranged",
    "table_page": 10,
    "section": "Bolt Weapons",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 0,
@@ -63,7 +69,8 @@
    "kind": "weapon-ranged",
    "table_page": 10,
    "section": "Plasma Weapons",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 0,
@@ -72,7 +79,8 @@
    "kind": "weapon-ranged",
    "table_page": 10,
    "section": "Plasma Weapons",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 0,
@@ -81,7 +89,8 @@
    "kind": "weapon-ranged",
    "table_page": 10,
    "section": "Plasma Weapons",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 0,
@@ -90,7 +99,8 @@
    "kind": "weapon-ranged",
    "table_page": 10,
    "section": "Melta Weapons",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 0,
@@ -99,7 +109,8 @@
    "kind": "weapon-ranged",
    "table_page": 10,
    "section": "Melta Weapons",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 0,
@@ -108,7 +119,8 @@
    "kind": "weapon-ranged",
    "table_page": 10,
    "section": "Melta Weapons",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 1,
@@ -117,7 +129,8 @@
    "kind": "weapon-ranged",
    "table_page": 11,
    "section": "Flame Weapons",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 1,
@@ -126,7 +139,8 @@
    "kind": "weapon-ranged",
    "table_page": 11,
    "section": "Flame Weapons",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 1,
@@ -135,7 +149,8 @@
    "kind": "weapon-ranged",
    "table_page": 11,
    "section": "Flame Weapons",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 1,
@@ -144,7 +159,8 @@
    "kind": "weapon-ranged",
    "table_page": 11,
    "section": "Solid Projectile Weapons",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 1,
@@ -153,7 +169,8 @@
    "kind": "weapon-ranged",
    "table_page": 11,
    "section": "Solid Projectile Weapons",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 1,
@@ -162,7 +179,8 @@
    "kind": "weapon-ranged",
    "table_page": 11,
    "section": "Solid Projectile Weapons",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 1,
@@ -171,7 +189,8 @@
    "kind": "weapon-ranged",
    "table_page": 11,
    "section": "Solid Projectile Weapons",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 1,
@@ -180,7 +199,8 @@
    "kind": "weapon-ranged",
    "table_page": 11,
    "section": "Las Weapons",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 1,
@@ -189,7 +209,8 @@
    "kind": "weapon-ranged",
    "table_page": 11,
    "section": "Las Weapons",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 1,
@@ -198,7 +219,8 @@
    "kind": "weapon-ranged",
    "table_page": 11,
    "section": "Las Weapons",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 1,
@@ -207,7 +229,8 @@
    "kind": "weapon-ranged",
    "table_page": 11,
    "section": "Launchers",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 1,
@@ -216,7 +239,8 @@
    "kind": "weapon-ranged",
    "table_page": 11,
    "section": "Launchers",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 1,
@@ -225,7 +249,8 @@
    "kind": "weapon-ranged",
    "table_page": 11,
    "section": "Launchers",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 2,
@@ -234,7 +259,8 @@
    "kind": "weapon-melee",
    "table_page": 11,
    "section": "Chain Weapons",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 2,
@@ -243,7 +269,8 @@
    "kind": "weapon-melee",
    "table_page": 11,
    "section": "Power Weapons",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 2,
@@ -252,7 +279,8 @@
    "kind": "weapon-melee",
    "table_page": 11,
    "section": "Power Weapons",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 2,
@@ -261,7 +289,8 @@
    "kind": "weapon-melee",
    "table_page": 11,
    "section": "Power Weapons",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 2,
@@ -270,7 +299,8 @@
    "kind": "weapon-melee",
    "table_page": 11,
    "section": "Power Weapons",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 2,
@@ -279,7 +309,8 @@
    "kind": "weapon-melee",
    "table_page": 11,
    "section": "Power Weapons",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 2,
@@ -288,7 +319,8 @@
    "kind": "weapon-melee",
    "table_page": 11,
    "section": "Power Weapons",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 2,
@@ -297,7 +329,8 @@
    "kind": "weapon-melee",
    "table_page": 11,
    "section": "Power Weapons",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 2,
@@ -306,7 +339,8 @@
    "kind": "weapon-melee",
    "table_page": 11,
    "section": "Traditional Weapons",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 2,
@@ -315,7 +349,8 @@
    "kind": "weapon-melee",
    "table_page": 11,
    "section": "Traditional Weapons",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 2,
@@ -324,7 +359,8 @@
    "kind": "weapon-melee",
    "table_page": 11,
    "section": "Traditional Weapons",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 2,
@@ -333,7 +369,8 @@
    "kind": "weapon-melee",
    "table_page": 11,
    "section": "Force Weapons",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 2,
@@ -342,7 +379,8 @@
    "kind": "weapon-melee",
    "table_page": 11,
    "section": "Force Weapons",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 2,
@@ -351,7 +389,8 @@
    "kind": "weapon-melee",
    "table_page": 11,
    "section": "Other Melee Weapons",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 2,
@@ -360,7 +399,8 @@
    "kind": "weapon-melee",
    "table_page": 11,
    "section": "Other Melee Weapons",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 3,
@@ -369,7 +409,8 @@
    "kind": "weapon-ranged",
    "table_page": 12,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 3,
@@ -378,7 +419,8 @@
    "kind": "weapon-ranged",
    "table_page": 12,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 3,
@@ -387,7 +429,8 @@
    "kind": "weapon-ranged",
    "table_page": 12,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 3,
@@ -396,7 +439,8 @@
    "kind": "weapon-ranged",
    "table_page": 12,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 3,
@@ -405,7 +449,8 @@
    "kind": "weapon-ranged",
    "table_page": 12,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 3,
@@ -414,7 +459,8 @@
    "kind": "weapon-ranged",
    "table_page": 12,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 3,
@@ -423,7 +469,8 @@
    "kind": "weapon-ranged",
    "table_page": 12,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 3,
@@ -432,7 +479,8 @@
    "kind": "weapon-ranged",
    "table_page": 12,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 3,
@@ -441,7 +489,8 @@
    "kind": "weapon-ranged",
    "table_page": 12,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 3,
@@ -450,7 +499,8 @@
    "kind": "weapon-ranged",
    "table_page": 12,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 3,
@@ -459,7 +509,8 @@
    "kind": "weapon-ranged",
    "table_page": 12,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 3,
@@ -468,7 +519,8 @@
    "kind": "weapon-ranged",
    "table_page": 12,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 3,
@@ -477,7 +529,8 @@
    "kind": "weapon-ranged",
    "table_page": 12,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 3,
@@ -486,7 +539,8 @@
    "kind": "weapon-ranged",
    "table_page": 12,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 3,
@@ -495,7 +549,8 @@
    "kind": "weapon-ranged",
    "table_page": 12,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 4,
@@ -504,7 +559,8 @@
    "kind": "weapon-ranged",
    "table_page": 12,
    "section": "Table 13–2: Tau Weapons",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 4,
@@ -513,7 +569,8 @@
    "kind": "weapon-ranged",
    "table_page": 12,
    "section": "Table 13–2: Tau Weapons",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 4,
@@ -522,7 +579,8 @@
    "kind": "weapon-ranged",
    "table_page": 12,
    "section": "Table 13–2: Tau Weapons",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 4,
@@ -531,7 +589,8 @@
    "kind": "weapon-ranged",
    "table_page": 12,
    "section": "Table 13–2: Tau Weapons",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 4,
@@ -540,7 +599,8 @@
    "kind": "weapon-ranged",
    "table_page": 12,
    "section": "Table 13–2: Tau Weapons",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 4,
@@ -549,7 +609,8 @@
    "kind": "weapon-ranged",
    "table_page": 12,
    "section": "Table 13–2: Tau Weapons",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 5,
@@ -558,7 +619,8 @@
    "kind": "weapon-ranged",
    "table_page": 12,
    "section": "Ranged Weapons",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 5,
@@ -567,7 +629,8 @@
    "kind": "weapon-ranged",
    "table_page": 12,
    "section": "Ranged Weapons",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 5,
@@ -576,7 +639,8 @@
    "kind": "weapon-ranged",
    "table_page": 12,
    "section": "Ranged Weapons",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 5,
@@ -585,7 +649,8 @@
    "kind": "weapon-ranged",
    "table_page": 12,
    "section": "Ranged Weapons",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 5,
@@ -594,7 +659,8 @@
    "kind": "weapon-ranged",
    "table_page": 12,
    "section": "Ranged Weapons",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 5,
@@ -603,7 +669,8 @@
    "kind": "weapon-ranged",
    "table_page": 12,
    "section": "Ranged Weapons",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 5,
@@ -612,7 +679,8 @@
    "kind": "weapon-ranged",
    "table_page": 12,
    "section": "Ranged Weapons",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 5,
@@ -621,7 +689,8 @@
    "kind": "weapon-ranged",
    "table_page": 12,
    "section": "Melee Weapons",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 5,
@@ -630,7 +699,8 @@
    "kind": "weapon-ranged",
    "table_page": 12,
    "section": "Melee Weapons",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 5,
@@ -639,7 +709,8 @@
    "kind": "weapon-ranged",
    "table_page": 12,
    "section": "Melee Weapons",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 5,
@@ -648,7 +719,8 @@
    "kind": "weapon-ranged",
    "table_page": 12,
    "section": "Melee Weapons",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 6,
@@ -661,7 +733,8 @@
    "page": 5,
    "heading": "Bolter",
    "text": "Assault (page 221): This ability only lasts for the duration of the Battle-Brother’s turn instead of the full combat. Furious Charge (page 221): This ability only lasts for the duration of the Battle-Brother’s turn instead of the full combat. Holy Vengeance (page 222): This ability only lasts for the duration of the Battle-Brother’s turn instead of the full combat. Fury of Sanguinius (page 222): This ability only lasts for the duration of the Battle-Brother’s turn instead of the full combat. Lightning Strike (page 222): This ability only lasts for the duration of the Battle-Brother’s turn instead of the full combat. Sustained Supression (page 222): Add the following sentence to the end of the Effects section: “The attacks made while using this ability may include single shot and semi-auto fire, but not full-auto bursts.” Regroup (page 223): This ability only lasts for the duration of the Battle-Brother’s turn instead of the full combat. Feel No Pain (page 224): This ability only lasts for the duration of the Battle-Brother’s turn instead of the full combat.",
-   "chars": 1073
+   "chars": 1073,
+   "categories": []
   },
   {
    "table": 6,
@@ -670,7 +743,8 @@
    "kind": "weapon-ranged",
    "table_page": 13,
    "section": "Bolt Weapons",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 6,
@@ -679,7 +753,8 @@
    "kind": "weapon-ranged",
    "table_page": 13,
    "section": "Plasma Weapons",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 6,
@@ -688,7 +763,8 @@
    "kind": "weapon-ranged",
    "table_page": 13,
    "section": "Plasma Weapons",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 6,
@@ -697,7 +773,8 @@
    "kind": "weapon-ranged",
    "table_page": 13,
    "section": "Melta Weapons",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 6,
@@ -706,7 +783,8 @@
    "kind": "weapon-ranged",
    "table_page": 13,
    "section": "Melta Weapons",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 6,
@@ -715,7 +793,8 @@
    "kind": "weapon-ranged",
    "table_page": 13,
    "section": "Melta Weapons",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 6,
@@ -724,7 +803,8 @@
    "kind": "weapon-ranged",
    "table_page": 13,
    "section": "Flame Weapons",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 6,
@@ -733,7 +813,8 @@
    "kind": "weapon-ranged",
    "table_page": 13,
    "section": "Flame Weapons",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 6,
@@ -742,7 +823,8 @@
    "kind": "weapon-ranged",
    "table_page": 13,
    "section": "Solid Projectile Weapons",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 6,
@@ -751,7 +833,8 @@
    "kind": "weapon-ranged",
    "table_page": 13,
    "section": "Launchers",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 6,
@@ -760,7 +843,8 @@
    "kind": "weapon-ranged",
    "table_page": 13,
    "section": "Exotic Weapons",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 6,
@@ -769,7 +853,8 @@
    "kind": "weapon-ranged",
    "table_page": 13,
    "section": "Exotic Weapons",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 6,
@@ -778,7 +863,8 @@
    "kind": "weapon-ranged",
    "table_page": 13,
    "section": "Exotic Weapons",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 6,
@@ -787,7 +873,8 @@
    "kind": "weapon-ranged",
    "table_page": 13,
    "section": "Exotic Weapons",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 6,
@@ -796,7 +883,8 @@
    "kind": "weapon-ranged",
    "table_page": 13,
    "section": "Exotic Weapons",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 6,
@@ -805,7 +893,8 @@
    "kind": "weapon-ranged",
    "table_page": 13,
    "section": "Exotic Weapons",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 7,
@@ -814,7 +903,8 @@
    "kind": "weapon-melee",
    "table_page": 14,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 7,
@@ -823,7 +913,8 @@
    "kind": "weapon-melee",
    "table_page": 14,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 7,
@@ -832,7 +923,8 @@
    "kind": "weapon-melee",
    "table_page": 14,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 7,
@@ -841,7 +933,8 @@
    "kind": "weapon-melee",
    "table_page": 14,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 7,
@@ -850,7 +943,8 @@
    "kind": "weapon-melee",
    "table_page": 14,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 7,
@@ -859,7 +953,8 @@
    "kind": "weapon-melee",
    "table_page": 14,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 7,
@@ -868,7 +963,8 @@
    "kind": "weapon-melee",
    "table_page": 14,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 8,
@@ -877,7 +973,8 @@
    "kind": "weapon-ranged",
    "table_page": 14,
    "section": "Table 3–5: Mines, Grenades, and Missiles",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 8,
@@ -886,7 +983,8 @@
    "kind": "weapon-ranged",
    "table_page": 14,
    "section": "Table 3–5: Mines, Grenades, and Missiles",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 8,
@@ -895,7 +993,8 @@
    "kind": "weapon-ranged",
    "table_page": 14,
    "section": "Table 3–5: Mines, Grenades, and Missiles",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 8,
@@ -904,7 +1003,8 @@
    "kind": "weapon-ranged",
    "table_page": 14,
    "section": "Table 3–5: Mines, Grenades, and Missiles",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 8,
@@ -913,7 +1013,8 @@
    "kind": "weapon-ranged",
    "table_page": 14,
    "section": "Table 3–5: Mines, Grenades, and Missiles",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 8,
@@ -922,7 +1023,8 @@
    "kind": "weapon-ranged",
    "table_page": 14,
    "section": "Table 3–5: Mines, Grenades, and Missiles",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 8,
@@ -931,7 +1033,8 @@
    "kind": "weapon-ranged",
    "table_page": 14,
    "section": "Table 3–5: Mines, Grenades, and Missiles",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 8,
@@ -940,7 +1043,8 @@
    "kind": "weapon-ranged",
    "table_page": 14,
    "section": "Table 3–5: Mines, Grenades, and Missiles",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 8,
@@ -949,7 +1053,8 @@
    "kind": "weapon-ranged",
    "table_page": 14,
    "section": "Table 3–5: Mines, Grenades, and Missiles",
-   "match": null
+   "match": null,
+   "categories": []
   }
  ]
 }

@@ -3,7 +3,7 @@ title: "Shock Staff"
 slug: shock-staff
 type: weapon
 created: 2026-12-18
-updated: 2026-12-21
+updated: 2026-12-22
 lines: [dh1, rt]
 tags: [weapon, line-dh1, line-rt]
 sources:
@@ -40,6 +40,10 @@ _Source: DH1 The Inquisitor's Handbook, p. 164_
 These are simple plasteel or wooden lengths with a singlesetting shock emitter housed in a fixture at the far end, often ornamented into an Imperial or naval icon. These are a frequent site in the low-decks, used to encourage indentured slaves and ratings to improve their work. Many press gangs also use shock-staffs to recruit new crewmen for their ship.
 
 _Source: RT Core Rulebook, p. 133_
+
+## Category notes
+
+**Shock Weapons** (RT Core Rulebook, p. 133): Shock weapons use electrical or other force charges bound to a weapon to strike the target with generally non-lethal results. As such they are useful for riot control and “encouragement” of unwilling workers such as pressed crew, situations where no permanent damage is desired. To use shock weapons a character must have the Melee Weapon Training (Shock) talent.
 
 ## Table notes
 

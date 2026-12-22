@@ -327,16 +327,49 @@ def find_item(paras, name, page, window):
     return best
 
 
-def find_category(paras, name, kind, section, page, window):
-    best = None
+# a heading that covers a whole class of items, not one item or a weapon quality
+CLASS_HEADING_RE = re.compile(r"\S\s+(weapons|armour)$|^(launchers|grenades|missiles)\b|\b(grenades|missiles)$|^weapons of\b", re.I)
+
+
+def section_key(s: str) -> str:
+    return re.sub(r"s$", "", re.sub(r"weapons?$", "", compact(s))) or compact(s)
+
+
+def section_rank(section: str | None, head: str) -> int | None:
+    """0: the heading of this table section ("Flame" / "Flame Weapons" -> "FLAME WEAPONS", "Launcher Weapons" ->
+    "LAUNCHERS", "Grenades" -> "GRENADES & MISSILES"). 1: the bare word, which can also be a weapon quality
+    ("FLAME"), so it is used only when there is no rank 0."""
+    if not section:
+        return None
+    plain = re.sub(r"\s*\(.*\)$", "", head)
+    for part in [plain] + re.split(r"\s*(?:,|&|\band\b)\s*", plain, flags=re.I):
+        if part and section_key(part) == section_key(section):
+            return 0 if CLASS_HEADING_RE.search(part) or compact(part) == compact(section) and " " in part.strip() else 1
+    return None
+
+
+def is_epigraph(text: str) -> bool:
+    """A quotation printed under a chapter heading ("Target sighted. ..."), not a description."""
+    return bool(re.match(r"[“\"](?:\S+\s+){3}", text)) and not re.match(r"[“\"][^”\"]{1,30}[”\"]", text)
+
+
+def find_categories(paras, name, kind, section, page, window) -> list[int]:
+    """Paragraphs describing the item's category: the heading of its table section ("Melta Weapons"), then a
+    heading that shares the item's own words ("LEGION BOLT WEAPONS"). The nearest of each. A heading that only
+    says "LEGION GRENADES" says nothing about which weapon it covers; those are in manual_descriptions.json."""
+    best = {}
     for i, p in enumerate(paras):
-        if p.get("skip") or abs(p["page"] - page) > window:
+        if p.get("skip") or abs(p["page"] - page) > window or not p["head"]:
             continue
-        if category_level(name, kind, section, p) and usable(paras, i):
-            key = abs(p["page"] - page)
-            if best is None or key < best[0]:
-                best = (key, i)
-    return best
+        rank = section_rank(section, p["head"])
+        by_name = rank is None and category_level(name, kind, section, p) \
+            and not re.fullmatch(r"(astartes|legion)(weapon|grenade|armour)s?", p["hc"])
+        if (rank is not None or by_name) and usable(paras, i) and not is_epigraph(collect(paras, i)):
+            k = "section" if rank is not None else "name"
+            key = (rank or 0, abs(p["page"] - page))
+            if k not in best or key < best[k][0]:
+                best[k] = (key, i)
+    return [best[k][1] for k in ("section", "name") if k in best]
 
 
 def collect(paras, i):
@@ -399,6 +432,12 @@ def text_under(md: Path, page: int, heading: str) -> str:
     return ""
 
 
+def block_starting(md: Path, page: int, start: str) -> str:
+    """The one paragraph on a page that opens with `start`."""
+    return next((" ".join(b.split()) for b in re.split(r"\n\s*\n", page_text(md, page))
+                 if b.strip().startswith(start)), "")
+
+
 def text_between(md: Path, page: int, start: str, end: str) -> str:
     """One entry of a run-in list: from after the label in `start` ("Augur: The skull") up to `end`."""
     t = " ".join(page_text(md, page).split())
@@ -435,25 +474,30 @@ def link_book(rec, raw_dir: Path, window: int, manual_links: dict | None = None)
                     e["issues"] = ["very short description"]
                 elif len(text) > 3500:
                     e["issues"] = ["very long description: may have run into following text"]
-            cat = find_category(paras, name, t["kind"], r.get("section"), t["page"], window)
+            cats = find_categories(paras, name, t["kind"], r.get("section"), t["page"], window)
             # a "category" heading that is itself an item in this book's tables is that item's description, not
             # a category note for its neighbours (DH1 Inquisitor's Handbook p184: the left column's "Weapon/Gear
             # Storage" heading sat above the rations table; DH1 GM Kit p32 "Tox-jack" on the other poisons). Kept
             # when the item's own name contains it: "Power Armour" is the real category of Light Power Armour.
-            if cat:
-                hc = paras[cat[1]]["hc"]
-                own = compact(name.strip("†‡* "))
-                if hc in item_names and hc not in own:
-                    cat = None
-            if cat:
-                i = cat[1]
-                e.update(category_heading=paras[i]["head"], category_page=paras[i]["page"],
-                         category_text=collect(paras, i))
-            manual = manual_links.get((rec["slug"], compact(name.strip("†‡* "))))
+            own = compact(name.strip("†‡* "))
+            cats = [i for i in cats if not (paras[i]["hc"] in item_names and paras[i]["hc"] not in own)]
+            e["categories"] = [{"heading": paras[i]["head"], "page": paras[i]["page"], "text": collect(paras, i)}
+                               for i in cats]
+            manual = manual_links.get((rec["slug"], own))
+            for pg, head in (manual or {}).get("categories", []):
+                text = text_under(md, pg, head)
+                if not text:
+                    print(f"  WARNING manual category not found: {rec['slug']} {head!r} p{pg}", file=sys.stderr)
+                elif compact(head) not in [compact(c["heading"]) for c in e["categories"]]:
+                    e["categories"].append({"heading": head, "page": pg, "text": text})
+            if manual and "page" not in manual:   # categories only
+                manual = None
             if manual and ("heading" in manual or "between" in manual):
                 # hand-checked link by heading or list label; replaces any automatic match
                 text = text_under(md, manual["page"], manual["heading"]) if "heading" in manual \
                     else text_between(md, manual["page"], *manual["between"])
+                if text and manual.get("also"):   # rest of the entry, printed after a box
+                    text += " " + block_starting(md, manual["page"], manual["also"])
                 if text:
                     e.pop("issues", None)
                     e.update(match="linked" if "heading" in manual else "exact", page=manual["page"],
@@ -472,6 +516,20 @@ def link_book(rec, raw_dir: Path, window: int, manual_links: dict | None = None)
                 else:
                     text = collect(paras, j) if manual.get("follow") else trim_trailer(paras[j]["body"].strip())
                     e.update(match="manual", page=paras[j]["page"], heading=None, text=text, chars=len(text))
+            # an item with its own description only gets text for a whole class of items; the looser matches
+            # (a neighbouring heading, a run of items under one heading) are for items that have nothing else
+            if e["match"]:
+                picked = [compact(h) for _, h in (manual_links.get((rec["slug"], own)) or {}).get("categories", [])]
+                e["categories"] = [c for c in e["categories"] if compact(c["heading"]) in picked or (
+                    CLASS_HEADING_RE.search(re.sub(r"\s*\(.*\)$", "", c["heading"]))
+                    and len(c["text"]) >= 80 and "Class:" not in c["text"])]
+            # the item's own description is not also its category's
+            e["categories"] = [c for c in e["categories"]
+                               if not (e["match"] and (c["text"] == e.get("text")
+                                                       or compact(c["heading"]) == compact(e.get("heading") or "")))]
+            if e["categories"]:
+                c = e["categories"][0]
+                e.update(category_heading=c["heading"], category_page=c["page"], category_text=c["text"])
             out.append(e)
     (d / "tables" / f"{rec['slug']}-descriptions.json").write_text(
         json.dumps({"slug": rec["slug"], "line": rec["line"], "descriptions": out}, indent=1, ensure_ascii=False) + "\n")

@@ -3,7 +3,7 @@ title: "Mortar"
 slug: mortar
 type: weapon
 created: 2026-12-18
-updated: 2026-12-21
+updated: 2026-12-22
 lines: [rt, ow]
 tags: [weapon, line-rt, line-ow]
 sources:
@@ -14,6 +14,14 @@ aliases: ["Accatran Automatic Mortar", "Mortar (Locke)", "Mortar (Voss)"]
 ---
 
 # Mortar
+
+## Description
+
+**Launchers** (RT intothestorm, p. 116): Launchers are a very broad category of weapons designed to fire a wide variety of projectiles, from explosives to stun rounds to poison gas.
+
+**Launchers** (OW Core Rulebook, p. 183): In a galaxy raked by war and disorder there is a high demand for extremely destructive ordnance. To that end, the forge worlds of the Imperium send out a steady stream of explosives, grenades, and similar weaponry, some of which may find its way into the hands of the Guardsmen and their foes. To use the various classes of launchers, a character must have the Weapon Training (Launcher) Talent. Setting explosives requires the Demolition special use of the Tech-Use Skill (see Chapter IV: Skills, page 133).
+
+**Launchers** (OW Hammer of The Emperor, p. 115): Launchers allow Imperial Guard troopers lob explosives at targets outside of their throwing range and sometimes even outside of their line of sight, firing grenades, missiles, and rounds much farther and with a vastly greater degree of accuracy than most Guardsmen could hurl such explosives. These weapons are extremely versatile, and can be loaded with a number of different kinds of ammunition for different situations and targets. Of course, a Guardsman must first procure this appropriate ammunition, which can sometimes be as difficult as securing the launcher itself. To use the various launcher weapons listed here, a character must have the Weapon Training (Launchers) Talent.
 
 ## Mortar
 

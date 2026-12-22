@@ -3,7 +3,7 @@ title: "Immolation Rifle"
 slug: immolation-rifle
 type: weapon
 created: 2026-12-18
-updated: 2026-12-21
+updated: 2026-12-22
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -24,6 +24,10 @@ class: ["Basic"]
 Not a flame weapon in the strictest sense, the Immolation rifle is an ancient, exceedingly rare, and barely understood weapon possessed by Watch Fortress Erioch in limited numbers. It is a brutal anti-personnel weapon that fires a seething, shortrange beam of intense heat. When used on lightly armoured or un-armoured targets, the beam sears and blisters exposed flesh. This causes a target intense pain and, with enough damage, these weapons can cook enemies alive. While they are incredibly lethal when used against organic foes, the beams cause no damage to inorganic objects like machinery, bulkheads, and weapons. This makes them extremely useful in boarding actions for use against massed crew, as well as in any situation where collateral damage needs to be minimised. While these weapons have the Flame Special Quality, they are unable to set things afire.
 
 _Source: DW ritesofbattle, p. 136_
+
+## Category notes
+
+**Flame Weapons** (DW ritesofbattle, p. 136): Ancient and often feared by the foe at close quarters, flame weapons spray a gout of promethium that ignites when fired, showering targets in an inferno of liquid fire.
 
 ## Table notes
 

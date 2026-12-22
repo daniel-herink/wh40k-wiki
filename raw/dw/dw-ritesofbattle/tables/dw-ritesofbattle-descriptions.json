@@ -13,7 +13,8 @@
    "page": 141,
    "heading": "BREACHING ROUNDS",
    "text": "These shells are packed with tiny explosive pellets and are used to breach doors and hatches for hasty entry. They also make good (if short-ranged) anti-personnel rounds when fired into massed enemies. Effects: Changes the weapon’s damage type to Explosive (X) and reduces its range by half. Used With: Astartes Shotguns, Astartes Assault Shotguns.",
-   "chars": 348
+   "chars": 348,
+   "categories": []
   },
   {
    "table": 0,
@@ -26,7 +27,8 @@
    "page": 141,
    "heading": "IGNIS ROUNDS",
    "text": "Filled with a sticky, viscous chemical that bursts into flame upon contact with a target, these rounds turn a weapon into an ersatz flamer. Effects: Changes the weapon’s damage type to Energy (E). A target hit with Ignis Rounds must make an Agility Test or be set ablaze in addition to suffering damage as normal. Used With: Autoguns, Autopistols, Astartes Shotguns, Astartes Assault Shotguns.",
-   "chars": 393
+   "chars": 393,
+   "categories": []
   },
   {
    "table": 0,
@@ -39,7 +41,8 @@
    "page": 141,
    "heading": "PENETRATOR ROUNDS",
    "text": "Designed to punch through armour, these rounds feature a hardened-adamantine dart contained in a discarding sabot. Effects: Any weapon loaded with Penetrator Rounds increases its penetration by +5. Shotguns loaded with Penetrator Rounds lose their Scatter Quality. Used With: Autoguns, Autopistols, Astartes Shotguns, Astartes Assault Shotguns.",
-   "chars": 344
+   "chars": 344,
+   "categories": []
   },
   {
    "table": 0,
@@ -48,7 +51,8 @@
    "kind": "gear",
    "table_page": 141,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 0,
@@ -61,7 +65,8 @@
    "page": 141,
    "heading": "SHREDDER ROUNDS",
    "text": "These rounds are packed with shards of razor sharp adamantine and are designed to penetrate light armour and mangle massed hordes. Effects: A shotgun loaded with Shredder Rounds increases its penetration by +1 and gains the Tearing Quality. Used With: Astartes Shotguns, Astartes Assault Shotguns.",
-   "chars": 297
+   "chars": 297,
+   "categories": []
   },
   {
    "table": 0,
@@ -74,7 +79,8 @@
    "page": 141,
    "heading": "SLUG ROUNDS",
    "text": "A heavy, solid block of adamantine designed to deal massive damage and inflict as much trauma on a victim as possible. Slug rounds also make good close-range anti-materiel rounds. Effects: Shotguns loaded with Slug Rounds lose their Scatter Quality but gain both the Tearing and Felling (1) Qualities. Used With: Astartes Shotgun, Astartes Assault Shotguns.",
-   "chars": 357
+   "chars": 357,
+   "categories": []
   },
   {
    "table": 1,
@@ -88,6 +94,13 @@
    "heading": "HESH-PATTERN BOLTER",
    "text": "The Hesh-pattern bolter first appeared in Deathwatch armouries in M36. It was initially designed by Magos Cymbry Jamis, an adherent of the Omnissiah, and gifted to Deathwatch in appreciation for services rendered to the Mechanicus and Holy Mars. These bolters are of exceptional craftsmanship, and more compact than typical weapons of their type. Thanks to their relatively smaller size and ease of use, Hesh-pattern bolters are well suited to close-quarters combat, such as in buildings or aboard voidships, and are favoured by vehicle crews, Tactical Marines specialising in close combat, and, to a lesser degree, Assault Marines. Along with their fine craftsmanship, these bolters also have an integral folding stock, motion predictor, and preysense sight. Hesh-pattern Bolters are automatically of best Craftsmanship (all bonuses have already been added into the weapon’s statistics).",
    "chars": 888,
+   "categories": [
+    {
+     "heading": "BOLT WEAPONS",
+     "page": 135,
+     "text": "Bolt weapons fire a mass-reactive, self-propelled shell that penetrates a target before exploding, destroying the opposition with lethal (and often messy) results."
+    }
+   ],
    "category_heading": "BOLT WEAPONS",
    "category_page": 135,
    "category_text": "Bolt weapons fire a mass-reactive, self-propelled shell that penetrates a target before exploding, destroying the opposition with lethal (and often messy) results."
@@ -104,6 +117,13 @@
    "heading": "GUARDIAN BOLT PISTOL",
    "text": "Awarded to Deathwatch Space Marines of any rank for conspicuous gallantry, courage under fire, or actions above and beyond the call of duty, these finely made bolt pistols are as much a sign of status among Deathwatch Space Marines as they are a weapon. Any Space Marine wearing one of these bolt pistols on his person is immediately recognised as a veteran combatant who has gone above and beyond to protect mankind from ravening xenos. When issued to a deserving Space Marine, his name and deeds are inscribed on the weapon by Deathwatch Techmarine during the awarding ceremony. Each weapon is one of a kind, tailored specifically to the receiving Space Marine, and is his to keep when he returns to his home chapter. Many guardian bolt pistols that have not gone to the grave with their owners have found their way back into the Deathwatch armouries. These “foundling” weapons are never re-issued, instead they are enshrined in the Deathwatch data vaults along with the details of their owner’s glorious deeds.",
    "chars": 1013,
+   "categories": [
+    {
+     "heading": "BOLT WEAPONS",
+     "page": 135,
+     "text": "Bolt weapons fire a mass-reactive, self-propelled shell that penetrates a target before exploding, destroying the opposition with lethal (and often messy) results."
+    }
+   ],
    "category_heading": "BOLT WEAPONS",
    "category_page": 135,
    "category_text": "Bolt weapons fire a mass-reactive, self-propelled shell that penetrates a target before exploding, destroying the opposition with lethal (and often messy) results."
@@ -120,6 +140,13 @@
    "heading": "BARRAGE PLASMA GUN",
    "text": "These rare and venerated weapons are jealously guarded by the Techmarines of the Jericho Reach Deathwatch, and issued only to the most honoured Space Marines. Barrage plasma guns are highly tuned, rapid-fire weapons that can lay down incredible volumes of devastating plasma energy. While their ability to fire in semi-automatic and automatic modes make them both versatile and deadly, they use an immense amount of energy and are more prone to overheating than a typical plasma weapon. Deathwatch Space Marines see this as a small price to pay for the ability to spray volleys of plasma energy into charging bands of xenos.",
    "chars": 624,
+   "categories": [
+    {
+     "heading": "PLASMA WEAPONS",
+     "page": 136,
+     "text": "Superheated bolts of starstuff make for an extremely dangerous weapon, both for the target and (occasionally) the wielder."
+    }
+   ],
    "category_heading": "PLASMA WEAPONS",
    "category_page": 136,
    "category_text": "Superheated bolts of starstuff make for an extremely dangerous weapon, both for the target and (occasionally) the wielder."
@@ -136,6 +163,13 @@
    "heading": "BARRAGE PLASMA PISTOL",
    "text": "These deadly plasma side arms are unique to the Jericho Reach Deathwatch, and few exist even within their hallowed armouries. Like their larger siblings, the Barrage plasma pistols feature a higher rate of fire at the cost of increased overheating and energy consumption.",
    "chars": 271,
+   "categories": [
+    {
+     "heading": "PLASMA WEAPONS",
+     "page": 136,
+     "text": "Superheated bolts of starstuff make for an extremely dangerous weapon, both for the target and (occasionally) the wielder."
+    }
+   ],
    "category_heading": "PLASMA WEAPONS",
    "category_page": 136,
    "category_text": "Superheated bolts of starstuff make for an extremely dangerous weapon, both for the target and (occasionally) the wielder."
@@ -152,6 +186,13 @@
    "heading": "CONFLAGRATION INFERNUS PISTOL",
    "text": "These powerful weapons are the pistol-sized siblings of the conflagration meltaguns. Like their larger siblings, these weapons trade increased power usage for higher penetration and damage yield. These weapons are a favourite of many Space Marines of the Salamanders Chapter seconded to the Deathwatch.",
    "chars": 302,
+   "categories": [
+    {
+     "heading": "MELTA WEAPONS",
+     "page": 136,
+     "text": "Melta weapons fire a beam of ravening heat, formed of gases ignited into a sub-molecular state. This beam can cut through the thickest armour plate, making them useful anti-vehicle weapons."
+    }
+   ],
    "category_heading": "MELTA WEAPONS",
    "category_page": 136,
    "category_text": "Melta weapons fire a beam of ravening heat, formed of gases ignited into a sub-molecular state. This beam can cut through the thickest armour plate, making them useful anti-vehicle weapons."
@@ -168,6 +209,13 @@
    "heading": "CONFLAGRATION MELTAGUN",
    "text": "Crafted in very limited numbers by Enthor Calibos, a Techmarine of the Salamanders Chapter garrisoned aboard Watch Station Erioch, these compact, high-output meltaguns have gained favour among those Battle-Brothers of the Deathwatch lucky enough to have wielded them. Reflecting the fine workmanship and deep love for cleansing flame of their creator, these powerful weapons have higher penetration and damage output at the expense of energy consumption.",
    "chars": 454,
+   "categories": [
+    {
+     "heading": "MELTA WEAPONS",
+     "page": 136,
+     "text": "Melta weapons fire a beam of ravening heat, formed of gases ignited into a sub-molecular state. This beam can cut through the thickest armour plate, making them useful anti-vehicle weapons."
+    }
+   ],
    "category_heading": "MELTA WEAPONS",
    "category_page": 136,
    "category_text": "Melta weapons fire a beam of ravening heat, formed of gases ignited into a sub-molecular state. This beam can cut through the thickest armour plate, making them useful anti-vehicle weapons."
@@ -184,6 +232,13 @@
    "heading": "FIRESTORM MULTI-MELTA",
    "text": "Created millennia ago by a forgotten Deathwatch Techmarine as a field modification of a damaged Maxima-pattern multimelta, firestorm multi-meltas trade higher energy consumption and shorter range for higher damage yield and the ability to fire short bursts. Although modifications of this kind are typically frowned upon by the Mechanicus, the Deathwatch Techmarines of Watch Station Erioch have received special dispensation to perform this operation on limited numbers of existing weapons. If an attack roll using a firestorm multimelta fails by five or more levels, the weapon flares out, dealing damage equal to the number of charges left in the fuel canister to an area equal to the weapon’s blast radius.",
    "chars": 710,
+   "categories": [
+    {
+     "heading": "MELTA WEAPONS",
+     "page": 136,
+     "text": "Melta weapons fire a beam of ravening heat, formed of gases ignited into a sub-molecular state. This beam can cut through the thickest armour plate, making them useful anti-vehicle weapons."
+    }
+   ],
    "category_heading": "MELTA WEAPONS",
    "category_page": 136,
    "category_text": "Melta weapons fire a beam of ravening heat, formed of gases ignited into a sub-molecular state. This beam can cut through the thickest armour plate, making them useful anti-vehicle weapons."
@@ -200,6 +255,13 @@
    "heading": "BALEFIRE GUN",
    "text": "Brutally effective against Orks and other xenos with natural regeneration, this flamer uses highly refined promethium fuel mixed with a number of radioactive compounds to both burn and irradiate foes. Only rarely deployed due to the collateral environmental damage it causes, balefire guns are used solely by the Deathwatch to cleanse particularly resilient xenos. They are particularly effective in controlling and eradicating Ork infestations.",
    "chars": 445,
+   "categories": [
+    {
+     "heading": "FLAME WEAPONS",
+     "page": 136,
+     "text": "Ancient and often feared by the foe at close quarters, flame weapons spray a gout of promethium that ignites when fired, showering targets in an inferno of liquid fire."
+    }
+   ],
    "category_heading": "FLAME WEAPONS",
    "category_page": 136,
    "category_text": "Ancient and often feared by the foe at close quarters, flame weapons spray a gout of promethium that ignites when fired, showering targets in an inferno of liquid fire."
@@ -216,6 +278,13 @@
    "heading": "IMMOLATION RIFLE",
    "text": "Not a flame weapon in the strictest sense, the Immolation rifle is an ancient, exceedingly rare, and barely understood weapon possessed by Watch Fortress Erioch in limited numbers. It is a brutal anti-personnel weapon that fires a seething, shortrange beam of intense heat. When used on lightly armoured or un-armoured targets, the beam sears and blisters exposed flesh. This causes a target intense pain and, with enough damage, these weapons can cook enemies alive. While they are incredibly lethal when used against organic foes, the beams cause no damage to inorganic objects like machinery, bulkheads, and weapons. This makes them extremely useful in boarding actions for use against massed crew, as well as in any situation where collateral damage needs to be minimised. While these weapons have the Flame Special Quality, they are unable to set things afire.",
    "chars": 865,
+   "categories": [
+    {
+     "heading": "FLAME WEAPONS",
+     "page": 136,
+     "text": "Ancient and often feared by the foe at close quarters, flame weapons spray a gout of promethium that ignites when fired, showering targets in an inferno of liquid fire."
+    }
+   ],
    "category_heading": "FLAME WEAPONS",
    "category_page": 136,
    "category_text": "Ancient and often feared by the foe at close quarters, flame weapons spray a gout of promethium that ignites when fired, showering targets in an inferno of liquid fire."
@@ -232,6 +301,13 @@
    "heading": "ASTARTES ASSAULT SHOTGUN",
    "text": "While not as iconic or widespread amongst Space Marines as the Astartes bolter, the Astartes assault shotgun is a powerful and versatile weapon used by their Scouts. These bulky, clipfed shotguns can fire in single shots and in both semi- and fully automatic modes, and can use an array of specialty ammunition ranging from armour-piercing penetrator rounds to the powerful manstopper rounds. Assault shotguns are best used in urban and close-quarters combat, as well as in boarding actions aboard voidships.",
    "chars": 508,
+   "categories": [
+    {
+     "heading": "SOLID PROJECTILE WEAPONS",
+     "page": 137,
+     "text": "The technology for solid projectile weapons dates back to the earliest history of ancient Terra and beyond."
+    }
+   ],
    "category_heading": "SOLID PROJECTILE WEAPONS",
    "category_page": 137,
    "category_text": "The technology for solid projectile weapons dates back to the earliest history of ancient Terra and beyond."
@@ -243,7 +319,8 @@
    "kind": "weapon-ranged",
    "table_page": 142,
    "section": "Launchers",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 1,
@@ -257,6 +334,13 @@
    "heading": "ASTARTES WEBBER",
    "text": "When a battle-brother finds it necessary to take a target alive, or sometimes just incapacitate persistent but innocent civilians, the webber offers a quick and effective means of incapacitating a fleeing assassin or a small crowd of citizens. The weapon fires masses of filaments, which expand to form a sticky, nearunbreakable net. The filaments constrict as the target struggles, only further entrapping him if he attempts to escape. In addition to the normal effects of a Snare weapon, each time the ensnared character fails a Strength or Agility Test to escape, he imposes a cumulative –10 penalty on future tests. Should this exceed –30, the victim is hopelessly trapped with no further escape attempts possible. The webbing breaks down on its own and flakes away after 1d5 hours.",
    "chars": 786,
+   "categories": [
+    {
+     "heading": "EXOTIC WEAPONS",
+     "page": 138,
+     "text": "The Deathwatch’s armoury contains numerous exotic weapons, some of which were constructed by the Imperium and many other manufactured by alien races via bizarre means. Rarely, a Deathwatch Space Marine will choose to bear one of these strange (but highly effective) weapons during a mission to ensure victory."
+    }
+   ],
    "category_heading": "EXOTIC WEAPONS",
    "category_page": 138,
    "category_text": "The Deathwatch’s armoury contains numerous exotic weapons, some of which were constructed by the Imperium and many other manufactured by alien races via bizarre means. Rarely, a Deathwatch Space Marine will choose to bear one of these strange (but highly effective) weapons during a mission to ensure victory."
@@ -273,6 +357,13 @@
    "heading": "ATOMIZER CANNON",
    "text": "The atomizer cannon is a relic from the Dark Age of Technology. One of the more horrific weapons of war fielded by the Deathwatch Space Marines of the Jericho Reach, they resemble bulky multi-meltas with a heavily shielded backmounted power unit. The weapon fires a blast of heavily irradiated particles that effectively melts living creatures, blowing their individual cells apart and boiling them alive from the inside. Atomizer cannons have even been known to set fire to metals and ceramite momentarily before utterly disintegrating them. Only a handful of these frightening weapons exist among the Deathwatch, and their use against humans is heavily proscribed. Many chapters refuse to use them at all, claiming the technology used is deeply heretical and objecting on moral grounds. Along with their more obvious effects, atomizer cannons also irradiate everything in their blast area—this is reflected in the Toxic Special Quality as listed in the weapon’s profile.",
    "chars": 972,
+   "categories": [
+    {
+     "heading": "EXOTIC WEAPONS",
+     "page": 138,
+     "text": "The Deathwatch’s armoury contains numerous exotic weapons, some of which were constructed by the Imperium and many other manufactured by alien races via bizarre means. Rarely, a Deathwatch Space Marine will choose to bear one of these strange (but highly effective) weapons during a mission to ensure victory."
+    }
+   ],
    "category_heading": "EXOTIC WEAPONS",
    "category_page": 138,
    "category_text": "The Deathwatch’s armoury contains numerous exotic weapons, some of which were constructed by the Imperium and many other manufactured by alien races via bizarre means. Rarely, a Deathwatch Space Marine will choose to bear one of these strange (but highly effective) weapons during a mission to ensure victory."
@@ -289,6 +380,13 @@
    "heading": "DEATHWATCH GRAVITON CANNON",
    "text": "Yet another field expedient modification made to an existing weapon by the Techmarines of Watch Station Erioch, the Deathwatch Graviton Cannon is a higher output and decidedly more deadly version of the more common graviton gun. Where the common graviton gun has but one setting that effects the gravity in a sizeable area, the Deathwatch version can also focus its energies into a continuous tight beam of incredibly dense gravity waves. When fired as a continuous focused beam, the graviton gun can pin one target up to Enormous size. On a successful attack, the target takes must make an Arduous (–40) Strength Test or be knocked down and pinned which deals 1d10 points of Impact damage. Once pinned the target takes a further 1d10 points of Impact damage that ignores armour every round until the target escapes the beam or is crushed to death. When used in this mode, the graviton gun can maintain the gravity beam for 2d10 rounds until it runs out of energy and needs reloading. When used on its broad setting, everything caught in its area of effect is subject to extreme gravitational forces for 1d10 rounds and must make a Very Hard (–30) Strength Test or be knocked down and pinned. A being that fails its Strength Test and is thrown into a solid object or surface from a standing position takes 1d10 points of impact damage to their body. This damage may be increased at the GM’s discretion depending on the surface the being is thrown into (electrified, covered in spikes, has a sharp corner) or how far the being is thrown or falls. Moving or attempting any physical action while pinned by one of these weapons requires an Opposed Strength Test versus Strength 50 (Unnatural (x2)) for the broad setting and Strength 70 (Unnatural (x2)) for the focused beam setting. See page 136 of the DEATHWATCH Rulebook for more information regarding Unnatural Characteristics. The Deathwatch graviton blast may also shatter fragile objects, collapse weak floors or structures, jam machinery, damage vehicles, rupture storage tanks, or cause any other sort of mayhem as the GM sees fit.",
    "chars": 2085,
+   "categories": [
+    {
+     "heading": "EXOTIC WEAPONS",
+     "page": 138,
+     "text": "The Deathwatch’s armoury contains numerous exotic weapons, some of which were constructed by the Imperium and many other manufactured by alien races via bizarre means. Rarely, a Deathwatch Space Marine will choose to bear one of these strange (but highly effective) weapons during a mission to ensure victory."
+    }
+   ],
    "category_heading": "EXOTIC WEAPONS",
    "category_page": 138,
    "category_text": "The Deathwatch’s armoury contains numerous exotic weapons, some of which were constructed by the Imperium and many other manufactured by alien races via bizarre means. Rarely, a Deathwatch Space Marine will choose to bear one of these strange (but highly effective) weapons during a mission to ensure victory."
@@ -305,6 +403,13 @@
    "heading": "SEISMIC ESCALATION DETONATOR",
    "text": "Originally designed as a tool for use in mining and exploration, these seismic generators were weaponised by the Deathwatch Techmarines of Watch Station Erioch. Favoured by those Deathwatch Space Marines hailing from the Imperial Fists, the unit consists of a powerful sound emitter roughly the size of a man that is planted in solid ground or the walls of a fortification by way of a large spike. Once in place, it broadcasts ultra-low frequency sounds that set up sympathetic vibrations in ground and structures. These units are powered by rechargeable power packs that are good for about one hour of constant operation. The longer the unit operates, its tremors grow more powerful and it causes more and more damage to surrounding terrain and structures. For every ten rounds of use, increase the generator’s damage by 1d10. Anyone attempting to approach an operating seismic wave generator must make a Very Hard (–30) Agility Test or be immediately knocked down and dealt half the current damage the unit is producing. Used en masse, these tools can crumble the mightiest fortifications and the tallest buildings in a matter of minutes.",
    "chars": 1140,
+   "categories": [
+    {
+     "heading": "EXOTIC WEAPONS",
+     "page": 138,
+     "text": "The Deathwatch’s armoury contains numerous exotic weapons, some of which were constructed by the Imperium and many other manufactured by alien races via bizarre means. Rarely, a Deathwatch Space Marine will choose to bear one of these strange (but highly effective) weapons during a mission to ensure victory."
+    }
+   ],
    "category_heading": "EXOTIC WEAPONS",
    "category_page": 138,
    "category_text": "The Deathwatch’s armoury contains numerous exotic weapons, some of which were constructed by the Imperium and many other manufactured by alien races via bizarre means. Rarely, a Deathwatch Space Marine will choose to bear one of these strange (but highly effective) weapons during a mission to ensure victory."
@@ -321,6 +426,13 @@
    "heading": "TECHXORCISM GUN",
    "text": "Brutally effective against highly technological xenos races like the Tau, these weapons are unique among other Deathwatch weapons in their ability to directly attack machine-spirits. Known colloquially as techxorcism guns, they fire crackling, bright blue bolts of energy that not only damage a machine’s body but can harm or even drive out its machine-spirit. These weapons can even stun living creatures if they hit exposed flesh, and all techxorcism weapons have the Shocking quality. Whenever a player causes critical damage to a target with a techxorcism gun, roll on Table 5–4: Haywire Field Effects on page 143 of the DEATHWATCH Rulebook. It is unknown, even among the learned enginseers of the Deathwatch, whether these weapons are archeotech or of xenos origin. Whatever their provenance, they have proven to be a valuable anti-xenos tool, and are requisitioned by or assigned to kill-teams facing known technological threats. Techxorcism weapons affect the machine-spirits of nearly all known xenos races with one exception. Technology fielded by orks can be physically damaged by these weapons, but their machine-spirits seem to be immune to the special properties of the EP weapons. Research done by Deathwatch Techmarines has so far turned up no explanation for this phenomenon.",
    "chars": 1291,
+   "categories": [
+    {
+     "heading": "EXOTIC WEAPONS",
+     "page": 138,
+     "text": "The Deathwatch’s armoury contains numerous exotic weapons, some of which were constructed by the Imperium and many other manufactured by alien races via bizarre means. Rarely, a Deathwatch Space Marine will choose to bear one of these strange (but highly effective) weapons during a mission to ensure victory."
+    }
+   ],
    "category_heading": "EXOTIC WEAPONS",
    "category_page": 138,
    "category_text": "The Deathwatch’s armoury contains numerous exotic weapons, some of which were constructed by the Imperium and many other manufactured by alien races via bizarre means. Rarely, a Deathwatch Space Marine will choose to bear one of these strange (but highly effective) weapons during a mission to ensure victory."
@@ -333,6 +445,13 @@
    "table_page": 142,
    "section": "Exotic Weapons",
    "match": null,
+   "categories": [
+    {
+     "heading": "EXOTIC WEAPONS",
+     "page": 138,
+     "text": "The Deathwatch’s armoury contains numerous exotic weapons, some of which were constructed by the Imperium and many other manufactured by alien races via bizarre means. Rarely, a Deathwatch Space Marine will choose to bear one of these strange (but highly effective) weapons during a mission to ensure victory."
+    }
+   ],
    "category_heading": "EXOTIC WEAPONS",
    "category_page": 138,
    "category_text": "The Deathwatch’s armoury contains numerous exotic weapons, some of which were constructed by the Imperium and many other manufactured by alien races via bizarre means. Rarely, a Deathwatch Space Marine will choose to bear one of these strange (but highly effective) weapons during a mission to ensure victory."
@@ -348,7 +467,8 @@
    "page": 145,
    "heading": "ASTARTES COMBAT WEBBING",
    "text": "Astartes combat webbing consists of a sturdy web belt and detachable load-bearing suspenders. The belt and load-bearing suspenders are five centimetres wide and adjustable to fit nearly every body size, as well as over standard Astartes Scout armour. The webbing is designed to carry hard and soft-sided pouches for equipment and ammunition that a scout needs readily at hand. These pouches come in a variety of sizes, and range in use from magazine pouches to medikits to holsters and drop pouches. The pouches connect to the belt and suspenders with a series of semi-permanent clips that can be undone with any flat-bladed tool. Common pouches include: Clip Pouch: Holds two weapon clips. These pouches come in different sizes depending on the kind of clip (Bolt, autopistol, charge pack, etc.). Medicae Pouch: Contains cataplasm patches, contraseptics, synthetic skin applicators, single-use injectors containing detox, pain suppressant, morpha, resuscitex, a few bandages and a tourniquet. Grants +20 to any Medicae Tests. Vox Pouch: Holds one standard hand-held Astartes vox unit. Grenade Pouch: Carries four standard Krak or Frag grenades. Knife Sheath: Carries one Astartes Combat Knife. Shotgun Pouch: Carries eight rounds of Astartes shotgun ammunition. Sidearm Holster: Strapped to the thigh and attached to the belt via a quick-release strap, each holster is specifically tailored to fit a specific Deathwatch issue sidearm. Drop Pouch: Attached to the combat webbing belt like the sidearm holster, the drop pouch is useful for spent magazines or samples and has a draw-string opening (soft) or a magnetic lock (hard). Game Masters or players should feel free to come up with any other speciality pouches as they see fit.",
-   "chars": 1732
+   "chars": 1732,
+   "categories": []
   },
   {
    "table": 2,
@@ -361,7 +481,8 @@
    "page": 145,
    "heading": "ASTARTES GRAPNEL",
    "text": "Sometimes used by Space Marine Scout Squads in the field, a grapnel fires a hooked or magnetic grapnel from a bolt pistol, connected to the launcher with a thin but strong 100m wire. Once the grapnel attaches to the desired rock outcropping, gargoyle edifice or other anchor, the user can manually climb the line or activate a powered winch. In a pinch, a grapnel can also be used as a crude—and messy—projectile weapon, doing 1d10+2 R Damage with a Penetration of 2.",
-   "chars": 467
+   "chars": 467,
+   "categories": []
   },
   {
    "table": 2,
@@ -374,7 +495,8 @@
    "page": 145,
    "heading": "ASTARTES GRAV CHUTE",
    "text": "On occasion, Space Marine Scout Squads must deploy stealthily, unable to utilise more common methods like teleportation or drop pods. Under those unusual circumstances, the Scouts utilise an Astartes grav chute. Grav chutes rely on suspensor fields to counter gravity and slow descent. Unlike a jump pack, which allows the user to leap into the air, a grav chute’s lower power output only allows for a safe, guided fall such as a combat drop from a transport. It allows for a safe fall from any height.",
-   "chars": 502
+   "chars": 502,
+   "categories": []
   },
   {
    "table": 2,
@@ -387,7 +509,8 @@
    "page": 145,
    "heading": "AUTO-SENSE GOGGLES",
    "text": "These bulky goggles (most often worn by Space Marine Scout snipers) provide the wearer with a number of vision enhancements. There are many models and variants of these goggles. Many of them combine the effects of photo-visors (no penalties due to darkness) and preysense (+20 to vision based Perception Tests at night or in the dark) sights, can detect and see a broad range of radioactivity frequencies, can record pict-captures, have a 5x optical enhancement, 5x micromagnification, and a number of coloured filters that can be flipped in and out of the view ports. These goggles also have an integral laser range finder that allows the wearer to act as a forward observer or fire controller for artillery and aerospace units by pinpointing targets, calculating firing solutions, and broadcasting the data to waiting units. When using the laser range finder to guide artillery or aerospace fire, the forward observer grants +20 to the allied unit’s Ballistic Skill Test.",
-   "chars": 973
+   "chars": 973,
+   "categories": []
   },
   {
    "table": 2,
@@ -396,7 +519,8 @@
    "kind": "gear",
    "table_page": 146,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 2,
@@ -409,7 +533,8 @@
    "page": 146,
    "heading": "CAMELEOLINE TARPAULIN",
    "text": "These thin, resilient tarpaulins are made of sheets of photosensitive, colour-shifting fabric that can take on the appearance of their surroundings. Issued in five metre by five metre sheets, cameleoline tarps can be hooked together to hide anything from a land speeder to a rhino to an entire encampment. Use of cameleoline tarps to hide vehicles and emplacements grants the user a +30 to all Concealment Tests.",
-   "chars": 412
+   "chars": 412,
+   "categories": []
   },
   {
    "table": 2,
@@ -422,7 +547,8 @@
    "page": 146,
    "heading": "CLAVIS",
    "text": "A clavis is a special silvered vambrace, a piece of armour granted to Space Marines upon becoming a Deathwatch Keeper. Created during the Dark Age of Technology, the workings of the clavis are not fully understood by the Adeptus Mechanicus, but it is known that it interfaces with the Space Marine’s nervous system and monitors his vital signs. The clavis acts as a unique and complex key that contains a myriad of Inquisitional override codes and other, more arcane systems that allow it to bypass nearly any technological seal. The clavis communicates with light, vibration, and other, less-known means to unseal magnetic locks and shield barriers at the Keeper’s command. Servitors and other autodefences register the Keeper as a friend and stand down in his presence. The clavis is what allows a Keeper to walk his vigil undisturbed and reach nearly any secure zone. Effect: The clavis bypasses nearly any Imperial lock, seal, or automated defence system. If a roll is required, the clavis allows its wearer full use of the Security Skill even if he does not possess it, and in addition adds a +30 bonus to any Security Test. In addition, Medicae Tests used on the wearer of a clavis gain a +10 bonus due to the device’s ability to monitor its wearer’s vital information.",
-   "chars": 1275
+   "chars": 1275,
+   "categories": []
   },
   {
    "table": 2,
@@ -435,7 +561,8 @@
    "page": 146,
    "heading": "DIAGNOSTICATOR",
    "text": "This small, hand-held device contains a number of technological diagnostic tools and a small cogitator array that allows a Deathwatch Techmarine to diagnose what ails a machine’s spirit. It has a number of common plugs and adaptors that allow it to be plugged into nearly every machine of human manufacture, as well as sensors and scanners that can see through hulls and casings, detect microscopic cracks and material fatigue, and generally help the Techmarine in his daily obligations to the Omnissiah. A Techmarine using a machine-spirit Diagnostor gains a +20 bonus to all Tech-use Tests when diagnosing or repairing malfunctioning equipment.",
-   "chars": 646
+   "chars": 646,
+   "categories": []
   },
   {
    "table": 2,
@@ -448,7 +575,8 @@
    "page": 147,
    "heading": "GRAV-FLARES",
    "text": "Fired from integral tube launchers, Grav-flares are used to light large swaths of terrain. With a small rocket motor to get it to altitude and a low-power grav-system similar to a grav plate to keep it there, these extremely high-intensity chemical flares can illuminate an area roughly ten kilometres across and lasts for 2d10 minutes. They come in red, white, green, gold, and blue.",
-   "chars": 384
+   "chars": 384,
+   "categories": []
   },
   {
    "table": 2,
@@ -461,7 +589,8 @@
    "page": 146,
    "heading": "INFILTRIOL ENAMEL",
    "text": "On rare occasions, a mission requires a Kill-team to deploy on a planet where the Tyranid threat rages unabated. Although the Adeptus Astartes are mighty indeed, the odds are not in their favour against numberless swarms of Tyranids. A battlebrother would never shirk from such a mission, but his life is too valuable to squander. To solve this problem, Magos Genetus Iyrzek (attached to the Mechanicus forces of the Achilus Crusade in the Jericho Reach) synthesised Infiltriol, which takes advantage of the strong scent receptors common in most Tyranids. Infiltriol uses essential pheromones extracted from members of the gaunt genus to mask the bio-signature of the subject receiving an application of this substance. Infiltriol is formulated for the chem-receptors of Hive Fleet Dagon only. It is currently completely unknown how it could be created for other Hive Fleets. When a battle-brother’s power armour is treated with Infiltriol enamel, most Tyranid organisms do not recognise him as an enemy. This allows him to walk through areas teeming with brood relatively unimpeded. However, drawing too close to more intelligent and perceptive species such as synapse creatures or vanguard organisms risks revealing the deception and bringing down the Tyranid’s wrath upon the intruder. A character must be inside an environmentally sealed unit (such as Astartes power armour) for the enamel to be effective. While bio-masked, a character does not warrant notice by members of the applicable Hive Fleet, remaining effectively “invisible” as long as he does not approach closer than 2 x Perception Bonus meters to a Tyranid creature. Once a character enters that range, any Tyranid creature the GM deems appropriate can make an Awareness Test to recognise the character as food. Such discovery by any Tyranid creature, or any attack on a member of the Hive Fleet, automatically reveals the character to all Tyranids in sight. An application of Infiltriol lasts 1d10+10 hours. Naturally, psyactive Tyranids (such as Hive Tyrants) are rarely fooled by such a deception, and thus gain a +20 bonus to their Awareness Test. Infiltriol reserves are most often dispensed by the mission authority separately from the other equipment Requisitioned for the Mission.",
-   "chars": 2256
+   "chars": 2256,
+   "categories": []
   },
   {
    "table": 2,
@@ -474,7 +603,8 @@
    "page": 147,
    "heading": "LUMINATOR SIGNAL FLARE CAPSULES",
    "text": "Roughly half the size of a standard bolt round, these high intensity beacons have two operating modes, steady and stroboscopic. In steady mode they are used for marking and illuminating, and can light an area five metres in diameter. In stroboscopic mode the Luminator Flare flashes on and off hundreds of times per minute and is typically used as a distress beacon. Unlike lamp packs or glow globes, Luminator Flares are one-use only—simply discarded when they run out of power. Luminators last 1d10 hours in steady mode, and 1d5 hours in stroboscopic mode.",
-   "chars": 558
+   "chars": 558,
+   "categories": []
   },
   {
    "table": 2,
@@ -487,7 +617,8 @@
    "page": 147,
    "heading": "SIEGE AUSPEX",
    "text": "The siege auspex is a powerful scanner that can see through the densest materials to find their weak points. These items are used for finding stress fractures, reinforced or up-armoured areas, hidden passages, power conduits, and the numerous other items of interest to a siege engineer. The machine-spirits of a siege auspex, while canny, can only see so far through solid objects and have a fixed range of about 20 metres. Things like energy fields, thick bulkheads, iron, stone, armaplas, and plasteel can reduce the range of the unit or blind it all together. GM’s should take into consideration the materials being scanned and adjust the siege auspex’s range accordingly.",
-   "chars": 676
+   "chars": 676,
+   "categories": []
   },
   {
    "table": 2,
@@ -500,7 +631,8 @@
    "page": 147,
    "heading": "STALKER FLARES",
    "text": "Invisible to the naked eye, these small chemical markers can only be detected through photo or preysense sights or by those using auto-sense goggles. They allow Space Marines to mark trails and landing zones in ways difficult or impossible to detect by enemy forces.",
-   "chars": 266
+   "chars": 266,
+   "categories": []
   },
   {
    "table": 2,
@@ -513,7 +645,8 @@
    "page": 147,
    "heading": "VIVISECTION GAGE",
    "text": "Primarily a tool used by Deathwatch Techmarines and Apothecaries, especially those affiliated with the Magos Biologis, this wicked looking device is used mainly to maintain the ranks of Deathwatch servitors. Common in the forges and laboratories of the Techmarines in Watch Fortress Erioch, the vivisection gage is an elbow-length gauntlet composed of tightly interlocking plates of adamantine and ceramite. The hand itself contains augmentation similar to that of a cybernetic hand, and the fingers contain a number of laser cutters, bio-solvents, autoinjectors, shears and flensing instruments. While designed as a medical or scientific device, the vivisection gage can also be used as an extremely efficient interrogation device as well. When used by a Techmarine or Apothecary for the purposes of research or maintaining servitors, the vivsection gage grants the user a +10 bonus to all Medicae Tests. When pressed into service as an interrogation device, it grants the wearer +10 to Interrogation and Intimidation Tests, deals 1d5+5 R damage, and possesses the Tearing and Toxic Qualities.",
-   "chars": 1094
+   "chars": 1094,
+   "categories": []
   },
   {
    "table": 2,
@@ -527,9 +660,7 @@
    "heading": "BIONIC HAND",
    "text": "The hand is a frequent choice among Techmarines and other Adeptus Astartes who voluntarily give a part of themselves over to the Omnissiah. Common craftsmanship bionic hands function identically to the replaced appendage. Those of Exceptional craftsmanship provide the same +10 bonus to fine manipulation Tests as a bionic arm, but not the Strength bonus.",
    "chars": 355,
-   "category_heading": "CYBERNETICS",
-   "category_page": 147,
-   "category_text": "All cybernetics and implants follow the rules on pages 176– 177 of the DEATHWATCH Rulebook."
+   "categories": []
   },
   {
    "table": 2,
@@ -543,9 +674,7 @@
    "heading": "PSYBER-RAVEN",
    "text": "A psyber-raven is a common choice of familiar among the Adeptus Astartes, particularly with Librarians. These darkwinged creatures are excellent for scouting objectives, their keen eyes picking out enemy ambushes and relaying troop positions. The bird’s brooding appearance atop a shoulder pauldron and its occasional muttering of ominous phrases can be useful side effects as well.",
    "chars": 382,
-   "category_heading": "PSYBER FAMILIARS",
-   "category_page": 147,
-   "category_text": "A psy-bonded (or psyber) familiar is a living creature bonded to its master by arcane technology. Interface circuitry in both familiar and master allows the creature to be directly and precisely controlled, with the master having access to the sensory experience of the creature and able to give it instantaneous commands at great distance. The range at which a character can influence a psy-bonded creature is equal to his Willpower Bonus in kilometres, although local conditions might limit this drastically."
+   "categories": []
   },
   {
    "table": 2,
@@ -559,9 +688,7 @@
    "heading": "ROSARIUS",
    "text": "More than a simply a field projector, a Rosarius is an icon of the Imperial Creed, and is often only entrusted to the highest officials in the Ecclesiarchy. Space Marine Chaplains are often entrusted with a Rosarius as a symbol of the link between the Ecclesiarchy and the role of a Chaplain. A Rosarius appears to be a square, stylised cross of adamantium or some other dense and durable metal, with a jewel or Ecclesiarchy symbol in the centre. It is worn around the neck or waist on a sash, a cord, or a string of prayer beads. However, within each is a powerful field mechanism. A Rosarius does not give off the same glow as a Refractor Field. However, they do convert some of the energy they observe into visible light, causing them to flash and spark when they are hit. Space Marine Chaplains are granted a Rosarius upon attaining that rank within the Chapter. Effect: The Rosarius is a force field (see page 166 in the DEATHWATCH Rulebook) with a rating of 50.",
    "chars": 967,
-   "category_heading": "FORCE FIELDS",
-   "category_page": 144,
-   "category_text": "The items in this section follow the rules for Force Fields found on page 166 of the DEATHWATCH Rulebook."
+   "categories": []
   },
   {
    "table": 2,
@@ -575,9 +702,7 @@
    "heading": "TRIPOD",
    "text": "When suspensors are not available, the tactically inferior but widely-available mode of bracing a heavy weapon is still quite viable: a tripod. The three-legged stand provides a simple, stable platform for bracing a weapon on any relatively flat surface. However, the tripod requires remaining in a stationary position and fixes the weapon in a 180-degree arc of fire. Therefore, its usefulness is limited outside of objective defence or ambush scenarios. Upgrades: Any Heavy Weapon.",
    "chars": 483,
-   "category_heading": "WEAPON UPGRADES",
-   "category_page": 145,
-   "category_text": "Weapons can be fitted with upgrades to enhance their utility. Each upgrade description lists which weapons it can be applied to. The Requisition cost for an upgrade covers both the components to fit the weapon and any labour required to install it."
+   "categories": []
   },
   {
    "table": 2,
@@ -591,9 +716,7 @@
    "heading": "VOX-OPERATED",
    "text": "This upgrade integrates specifically-coded vox receivers into the weapon’s trigger mechanisms, so that the user can operate it by voice if needed. Users can also operate the shot selector and switch firing modes if applicable merely by speaking the appropriate command. For security reasons each receiver is usually keyed to just one voice pattern. Additionally, if the weapon is equipped with a fire selector, the clip may also be selected simply by speaking aloud. Upgrades: Any Pistol, Basic, Grenade, or Heavy weapon.",
    "chars": 521,
-   "category_heading": "WEAPON UPGRADES",
-   "category_page": 145,
-   "category_text": "Weapons can be fitted with upgrades to enhance their utility. Each upgrade description lists which weapons it can be applied to. The Requisition cost for an upgrade covers both the components to fit the weapon and any labour required to install it."
+   "categories": []
   },
   {
    "table": 3,
@@ -606,7 +729,8 @@
    "page": 140,
    "heading": "ASTARTES EXECUTIONER AXE",
    "text": "The armouries of Watch Fortress Erioch contain a set of twelve of these large, heavy-bladed two-handed power axes. Each weapon is of master-crafted quality, and each has a long history of valour in the Jericho Reach. Only those who have earned the trust of the Watch Commander are granted the use of one of these axes to slay the enemies of the Emperor.",
-   "chars": 353
+   "chars": 353,
+   "categories": []
   },
   {
    "table": 3,
@@ -619,7 +743,8 @@
    "page": 140,
    "heading": "ASTARTES POWER CLAYMORE",
    "text": "These massive, two-handed swords are nearly as long as an average Space Marine is tall, and are extremely devastating in the right hands. These weapons are fit more for open field combat and are woefully ineffective in tight quarters.",
-   "chars": 234
+   "chars": 234,
+   "categories": []
   },
   {
    "table": 3,
@@ -632,7 +757,8 @@
    "page": 140,
    "heading": "ASTARTES POWER FALCHION",
    "text": "The power falchion is a heavy, brutal power weapon found commonly among those Battle-Brothers of the White Scars aboard Watch Station Erioch. Combining the striking power of a power axe with the versatility of a power sword, it has a broad blade with a single cutting edge that tapers to the hilt and the tip of the blade is heavy and curves up in a dramatic sweep. This makes the weapon more suited to chopping strikes as opposed to deft manoeuvres, and in the hands of a skilled user can rend armour and remove limbs with ease.",
-   "chars": 529
+   "chars": 529,
+   "categories": []
   },
   {
    "table": 3,
@@ -645,7 +771,8 @@
    "page": 140,
    "heading": "ASTARTES POWER SPEAR",
    "text": "This power weapon requires two hands to use and is rarely seen amongst the Space Marines of the Deathwatch. Some Battle-Brothers of the Iron Snakes Chapter have donated these proud weapons to the armoury of Watch Fortress Erioch.",
-   "chars": 229
+   "chars": 229,
+   "categories": []
   },
   {
    "table": 3,
@@ -658,7 +785,8 @@
    "page": 140,
    "heading": "BREACHING AUGUR",
    "text": "Another tool turned into an implement of war by the Techmarines of the Deathwatch, the breaching augur is a powerful impact drill initially designed for use in mines and foundries. Made of super-dense adamantine alloys and fitted with a matter-wave generator that causes the augur to vibrate millions of times per second, Deathwatch Techmarines aoften use this tool to great effect for breaching walls, bulkheads and destroying fortifications and vehicles. The augur can also be used against individual enemies with gruesome effect, rending flesh and drilling holes through armour and carapace alike. Heavy and awkward, a breaching augur comes with a harness mount for ease of use, but can also be fitted to a Techmarine’s servo-harness. Breaching augurs can also be grafted onto servitors, and even implanted as a cybernetic limb on a wounded Battle-Brother. Along with its regular damage, any attack with a breaching augur that results in Righteous Fury (see page 245 in the DEATHWATCH Rulebook) doubles the number on the Righteous Fury damage roll.",
-   "chars": 1051
+   "chars": 1051,
+   "categories": []
   },
   {
    "table": 3,
@@ -671,7 +799,8 @@
    "page": 140,
    "heading": "BULKHEAD SHEARS",
    "text": "Used for cutting through the thick deck plates and bulkheads of voidships, bulkhead shears can be used to lethal effect as both a breaching tool and a close combat weapon. Adapted by Deathwatch Techmarines from the Jericho Reach from an industrial tool used commonly in heavy manufactoria, these tools are smaller and more man portable than a chainfist, and can be deployed with Kill-teams without the support of Terminator Armour. Bulkhead shears are made up of two heavy, chisel-tipped adamantine blades that can be driven between hull or deck plates or in gaps between hatches and bulkheads and then forced apart by heavy-duty hydraulic systems. The tool is worn on a special harness with a built-in power system and wielded with both hands, but can also be mounted to a Techmarine’s servo harness. Used in combat, the blades of a set of bulkhead shears have no difficulty in tearing un-armoured targets to shreds, and they have even proven useful at separating reluctant Chaos Space Marines from their heretical power armour.",
-   "chars": 1029
+   "chars": 1029,
+   "categories": []
   },
   {
    "table": 3,
@@ -684,7 +813,8 @@
    "page": 141,
    "heading": "CROZIUS ARCANUM",
    "text": "The Crozius Arcanum is a Space Marine Chaplain’s ornate rod of office. It is often adorned with the Imperial Aquila or symbols that reinforce the Chaplain’s role, such as winged skeletons or skulls. Some Crozius Arcanum’s are shaped by the Chapter’s iconography, such as a smith’s hammer or a dragon’s head for the Salamanders. Within the Crozius Arcanum is a generator that produces a powerful energy field capable of disrupting matter in the same manner as a power weapon. Chaplains are powerful warriors, and the blows struck with a Crozius Arcanum can overwhelm nearly any defense. This wargear is only ever issued to Space Marine Chaplains. Effect: If a Chaplain armed with a Crozius Arcanum has the Hatred Talent against a foe he is engaged with in melee, that foe may not take the Defensive Stance action against him.",
-   "chars": 824
+   "chars": 824,
+   "categories": []
   },
   {
    "table": 4,
@@ -698,9 +828,7 @@
    "heading": "ASTARTES ANTI-PLANT GRENADES & MISSILES",
    "text": "A more lethal version of the common anti-plant munitions used elsewhere in the Imperium, these grenades and missiles are popular amongst the Deathwatch Scouts of the Jericho Reach. Like their more common cousins, Astartes anti-plant grenades and missiles release a vicious cocktail of toxins, viral agents, defoliants, and anti-fungal agents on detonation that reduce even the heartiest flora to a foul-smelling muck in minutes. Typically used to deny cover and to clear landing zones and fortification sites, the Techmarines of Watch Station Erioch have recently discovered a pleasant and heretofore unknown benefit of using these weapons. Among the numerous and terrible xenos that the Deathwatch has battled over the millennia, some have been more plant than animal. When used against xenos who have plant-like features or are, in fact, sentient plants, these munitions deal Toughness Damage to their targets that ignores any armour or other damage reducing bonuses.",
    "chars": 969,
-   "category_heading": "ASTARTES ANTI-PLANT GRENADES & MISSILES",
-   "category_page": 137,
-   "category_text": "A more lethal version of the common anti-plant munitions used elsewhere in the Imperium, these grenades and missiles are popular amongst the Deathwatch Scouts of the Jericho Reach. Like their more common cousins, Astartes anti-plant grenades and missiles release a vicious cocktail of toxins, viral agents, defoliants, and anti-fungal agents on detonation that reduce even the heartiest flora to a foul-smelling muck in minutes. Typically used to deny cover and to clear landing zones and fortification sites, the Techmarines of Watch Station Erioch have recently discovered a pleasant and heretofore unknown benefit of using these weapons. Among the numerous and terrible xenos that the Deathwatch has battled over the millennia, some have been more plant than animal. When used against xenos who have plant-like features or are, in fact, sentient plants, these munitions deal Toughness Damage to their targets that ignores any armour or other damage reducing bonuses."
+   "categories": []
   },
   {
    "table": 4,
@@ -714,9 +842,7 @@
    "heading": "ASTARTES ANTI-PLANT GRENADES & MISSILES",
    "text": "A more lethal version of the common anti-plant munitions used elsewhere in the Imperium, these grenades and missiles are popular amongst the Deathwatch Scouts of the Jericho Reach. Like their more common cousins, Astartes anti-plant grenades and missiles release a vicious cocktail of toxins, viral agents, defoliants, and anti-fungal agents on detonation that reduce even the heartiest flora to a foul-smelling muck in minutes. Typically used to deny cover and to clear landing zones and fortification sites, the Techmarines of Watch Station Erioch have recently discovered a pleasant and heretofore unknown benefit of using these weapons. Among the numerous and terrible xenos that the Deathwatch has battled over the millennia, some have been more plant than animal. When used against xenos who have plant-like features or are, in fact, sentient plants, these munitions deal Toughness Damage to their targets that ignores any armour or other damage reducing bonuses.",
    "chars": 969,
-   "category_heading": "ASTARTES ANTI-PLANT GRENADES & MISSILES",
-   "category_page": 137,
-   "category_text": "A more lethal version of the common anti-plant munitions used elsewhere in the Imperium, these grenades and missiles are popular amongst the Deathwatch Scouts of the Jericho Reach. Like their more common cousins, Astartes anti-plant grenades and missiles release a vicious cocktail of toxins, viral agents, defoliants, and anti-fungal agents on detonation that reduce even the heartiest flora to a foul-smelling muck in minutes. Typically used to deny cover and to clear landing zones and fortification sites, the Techmarines of Watch Station Erioch have recently discovered a pleasant and heretofore unknown benefit of using these weapons. Among the numerous and terrible xenos that the Deathwatch has battled over the millennia, some have been more plant than animal. When used against xenos who have plant-like features or are, in fact, sentient plants, these munitions deal Toughness Damage to their targets that ignores any armour or other damage reducing bonuses."
+   "categories": []
   },
   {
    "table": 4,
@@ -730,9 +856,7 @@
    "heading": "CONCUSSION GRENADES & MISSILES",
    "text": "These are grenades and missiles packed with volatile highexplosives that create a powerful shock wave and an incredible, deafening din upon impact. Concussion grenades have proven especially lethal in close quarters like ships’ compartments and inside buildings. Concussion missiles are very effective at breaking up fortifications, and are much beloved by the Battle-Brothers of the Imperial Fists garrisoned at Watch Station Erioch.",
    "chars": 434,
-   "category_heading": "CONCUSSION GRENADES & MISSILES",
-   "category_page": 137,
-   "category_text": "These are grenades and missiles packed with volatile highexplosives that create a powerful shock wave and an incredible, deafening din upon impact. Concussion grenades have proven especially lethal in close quarters like ships’ compartments and inside buildings. Concussion missiles are very effective at breaking up fortifications, and are much beloved by the Battle-Brothers of the Imperial Fists garrisoned at Watch Station Erioch."
+   "categories": []
   },
   {
    "table": 4,
@@ -746,9 +870,7 @@
    "heading": "CONCUSSION GRENADES & MISSILES",
    "text": "These are grenades and missiles packed with volatile highexplosives that create a powerful shock wave and an incredible, deafening din upon impact. Concussion grenades have proven especially lethal in close quarters like ships’ compartments and inside buildings. Concussion missiles are very effective at breaking up fortifications, and are much beloved by the Battle-Brothers of the Imperial Fists garrisoned at Watch Station Erioch.",
    "chars": 434,
-   "category_heading": "CONCUSSION GRENADES & MISSILES",
-   "category_page": 137,
-   "category_text": "These are grenades and missiles packed with volatile highexplosives that create a powerful shock wave and an incredible, deafening din upon impact. Concussion grenades have proven especially lethal in close quarters like ships’ compartments and inside buildings. Concussion missiles are very effective at breaking up fortifications, and are much beloved by the Battle-Brothers of the Imperial Fists garrisoned at Watch Station Erioch."
+   "categories": []
   },
   {
    "table": 4,
@@ -762,9 +884,7 @@
    "heading": "CRYO GRENADE",
    "text": "Found only in the armoury of Watch Fortress Erioch, these grenades are packed with a chemical gel that freezes solid upon exposure to air. Cryo grenades flash-freeze enemies when they detonate and are deadly against enemies who are susceptible to cold. When a cryo grenade detonates, it immediately deals 4d10+6 points of energy damage to everything in its blast radius. Any enemy that suffers damage from the attack must make an Arduous (–40) Toughness Test to resist the searing pain as they are splashed with the freezing chemical gel. Those who pass their Toughness Test weather the attack, and receive no further damage. Those who fail continue to take 2d10 Toughness Damage for 1d5 rounds as the gel slowly loses its potency and eventually becomes inert. If a being is reduced to 0 Toughness by a cryo grenade, they are killed and their corpse is frozen solid. Any further damage to the corpse causes it to shatter into dozens of bloody shards.",
    "chars": 950,
-   "category_heading": "CRYO GRENADE",
-   "category_page": 137,
-   "category_text": "Found only in the armoury of Watch Fortress Erioch, these grenades are packed with a chemical gel that freezes solid upon exposure to air. Cryo grenades flash-freeze enemies when they detonate and are deadly against enemies who are susceptible to cold. When a cryo grenade detonates, it immediately deals 4d10+6 points of energy damage to everything in its blast radius. Any enemy that suffers damage from the attack must make an Arduous (–40) Toughness Test to resist the searing pain as they are splashed with the freezing chemical gel. Those who pass their Toughness Test weather the attack, and receive no further damage. Those who fail continue to take 2d10 Toughness Damage for 1d5 rounds as the gel slowly loses its potency and eventually becomes inert. If a being is reduced to 0 Toughness by a cryo grenade, they are killed and their corpse is frozen solid. Any further damage to the corpse causes it to shatter into dozens of bloody shards."
+   "categories": []
   },
   {
    "table": 4,
@@ -773,7 +893,8 @@
    "kind": "weapon-ranged",
    "table_page": 148,
    "section": "Table 3–5: Mines, Grenades, and Missiles",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 4,
@@ -787,9 +908,7 @@
    "heading": "INHALATION GRENADE",
    "text": "Unloaded, an inhalation grenade is nothing more than an impact-activated canister of pressurized air. However, each of these innocuous devices contains a venting core that can be filled with a chemical of the user’s choice, allowing it to deliver substances as harmless as signal smoke or as deadly as genophage toxin. An inhalation grenade affects everyone in its Blast radius (not protected by environmentally sealed gear) with its payload. However, the dispersive nature of this delivery method reduces the effectiveness of the contents, granting affected targets a +10 bonus to any resistance Tests they would normally make.",
    "chars": 628,
-   "category_heading": "INHALATION GRENADE",
-   "category_page": 137,
-   "category_text": "Unloaded, an inhalation grenade is nothing more than an impact-activated canister of pressurized air. However, each of these innocuous devices contains a venting core that can be filled with a chemical of the user’s choice, allowing it to deliver substances as harmless as signal smoke or as deadly as genophage toxin. An inhalation grenade affects everyone in its Blast radius (not protected by environmentally sealed gear) with its payload. However, the dispersive nature of this delivery method reduces the effectiveness of the contents, granting affected targets a +10 bonus to any resistance Tests they would normally make."
+   "categories": []
   },
   {
    "table": 4,
@@ -803,6 +922,13 @@
    "heading": "MELTA BOMB",
    "text": "Used to breach ships’ hulls and heavily armoured vehicles and emplacements. Melta bombs are used by attaching them to a wall, hull, or bulkhead where they emit a furious, highintensity melta beam that instantly cuts through even the thickest armour. While they’re not designed as anti-personnel mines, anyone unfortunate enough to be on the other side of a surface that a melta bomb is attached to takes half damage as the melta beam blasts through into the room or compartment. Melta bombs come with an integral timer that can be set for one hour. If the Demolition Test used to set the melta bomb fails by more than four degrees, the bomb immediately discharges, dealing full damage to everyone in its blast radius.",
    "chars": 717,
+   "categories": [
+    {
+     "heading": "MELTA WEAPONS",
+     "page": 136,
+     "text": "Melta weapons fire a beam of ravening heat, formed of gases ignited into a sub-molecular state. This beam can cut through the thickest armour plate, making them useful anti-vehicle weapons."
+    }
+   ],
    "category_heading": "MELTA WEAPONS",
    "category_page": 136,
    "category_text": "Melta weapons fire a beam of ravening heat, formed of gases ignited into a sub-molecular state. This beam can cut through the thickest armour plate, making them useful anti-vehicle weapons."
@@ -819,9 +945,7 @@
    "heading": "MONOBALL GRENADE",
    "text": "An ancient pattern anti-personnel grenade from deep within the Deathwatch vaults, these vicious grenades bear a passing resemblance to heretical Eldar technology. Little more than dozens of metres of monofilament wrapped tightly around a small explosive charge, these weapons are designed much like leaper mines to destroy massed enemy formations. Instead of killing with explosive force, upon detonation the grenade dissolves into an expanding cloud of fast-moving monofilament guaranteed to shred un-armoured and lightly armoured enemies. Lethal in the extreme, these grenades are unfortunately in finite supply and are guarded jealously by Deathwatch Tech-Priests.",
    "chars": 667,
-   "category_heading": "MONOBALL GRENADE",
-   "category_page": 138,
-   "category_text": "An ancient pattern anti-personnel grenade from deep within the Deathwatch vaults, these vicious grenades bear a passing resemblance to heretical Eldar technology. Little more than dozens of metres of monofilament wrapped tightly around a small explosive charge, these weapons are designed much like leaper mines to destroy massed enemy formations. Instead of killing with explosive force, upon detonation the grenade dissolves into an expanding cloud of fast-moving monofilament guaranteed to shred un-armoured and lightly armoured enemies. Lethal in the extreme, these grenades are unfortunately in finite supply and are guarded jealously by Deathwatch Tech-Priests."
+   "categories": []
   },
   {
    "table": 5,
@@ -838,9 +962,7 @@
    "issues": [
     "very long description: may have run into following text"
    ],
-   "category_heading": "DEATHWATCH SCOUT ARMOUR",
-   "category_page": 143,
-   "category_text": "Based on the scout armour fielded by all Space Marine Chapters, Deathwatch Scout armour is a lightweight, nonpowered suit of armour modified by Erioch Deathwatch armourers specifically to suit the needs of their unique mission. Similar to the armour worn by sniper Scouts of chapters like the Raven Guard, Deathwatch Scout armour is composed of a hardened ceramite chestplate that covers the Space Marine’s torso, shoulders and groin area worn over a reinforced body glove. Armoured, elbow-length gauntlets protect the wearer’s hands, while heavily reinforced, ceramite-toed grox-hide boots keep his feet safe and dry. Since Deathwatch Scout armour is essentially a half-suit over a form-fitted body glove, and is made of light materials, it doesn’t hinder the wearer’s movement and allows him to retain his natural agility and stealthiness while still providing excellent protection. This armour is often worn in conjunction with cameleoline cloaks. Although it’s not environmentally sealed like Astartes power armour, the composition of the body glove and numerous built-in systems keep the wearer relatively safe from hazardous conditions. The body glove is impregnated with special fibres coated with powerful unguents that provide limited protection from atomic, chemical, and biological threats. It is also woven with small, gel-filled passages that allow the Space Marine wearing it to better withstand heat and cold as it regulates his temperature. Mounted on the armour’s back is a heavy, hardened unit that contains, among other things, both drinking water and an oxygen supply. Water and air are delivered to the wearer through a dual-purpose rebreather/hydrator that acts as a gas mask and filters air from the surrounding atmosphere. He also wears an auto-injector glove beneath one of his gauntlets that functions much like the auto-injector system found in Astartes power armour. Along with the protective elements, there are a number of built-in systems designed to assist the Space Marine in his mission as the eyes and ears of his Deathwatch Battle- Brothers. In his back unit, the wearer carries an encrypted, long-range vox system that allows him to maintain contact with command, as well as communicate with airborne, armoured, and artillery units to act as a forward observer or fire-controller. The hard plates of the armour are painted with a special coating that makes it difficult to detect with autosense, auspex, and augur arrays. The combination of builtin systems and the inherent qualities of the armoured body glove and carapace make a Space Marine wearing this armour, while not as deadly as his power armoured Battle-Brothers, still an extremely formidable combatant. The different builtin systems and abilities of Infiltrator armour are as follows: Ceramite Plates: The chestplate and gauntlets provide AP 7 to the body and arms. Body Glove: The body glove worn under the Infiltrator’s ceramite plates provides respectable armour protection and does a decent job of protecting the wearer from hostile environs. It provides AP 5 to the legs, and grants +10 to any toughness tests to resist contact poisons, radiation, acids, or chemicals. Anointment of Obfuscation: The sacred unguents and special coatings worked into the armour’s hard plates and body glove make it incredibly hard to detect via technological means. Anyone trying to detect a Space Marine wearing infiltrator armour using auto-senses, auspex, or augur arrays suffers a –10 to any Tech-use or Scrutiny tests. Scout’s Vox: Each suit of Infiltrator armour carries a long-range, encrypted, multi-band vox system that allows the wearer to stay in constant contact with his unit. The transmitter is housed in the armour’s back mounted storage unit, and is heavily insulated from shock and damage. The unit is voice activated, and is operated via a headpiece featuring a headphone/microphone combo. It also allows the wearer to communicate with other units as well as any Deathwatch armour or aerospace units. The Scout’s Vox has a range of 35 kilometres, which can be stretched indefinitely with signal relays like other Scouts or vehicle and power armour mounted vox systems, and can transmit both voice and data. Interlocutor Beacon: An Infiltrator suit’s interlocutor beacon helps identify the wearer as an ally to all friendly forces he fights with. Broadcasting on a narrow-band, highly-encrypted frequency with a range often kilometres, the interlocutor beacon not only identifies the wearer as a Space Marine, but also acts as an emergency distress beacon if he becomes trapped or incapacitated. Each chapter has a unique frequency that all of their beacons broadcast on, and this frequency is constantly changed by the chapter’s Tech- Priests in the interests of security. Auto-injector Cuff: Worn beneath one of the infiltrator armour’s armoured gauntlets, the auto-injector cuff is a scaled-down version of the same item found on standard Astartes power armour. It consists of a number of small vials and an auto-injector system run by a small cogitator array with built-in bio-monitor. Like the power armour unit, when the bio-monitor detects a problem with the wearer’s life signs, the cogitator immediately administers the proper drug to counteract whatever ails the Space Marine wearing it. This unit provides the following benefits: •+5 to all Tests resisting the Toxic Quality and similar poison effects. •Two doses of pain suppressing drugs that allow a Space Marine wearing the armour to ignore the effects of critical damage for 1d10 rounds. These doses can be used in succession or staggered. •If the wearer gets stunned, the cogitator will inject him with a cocktail of stimulants within 1d5 rounds, which will negate the stun effects."
+   "categories": []
   },
   {
    "table": 5,
@@ -853,7 +975,8 @@
    "page": 144,
    "heading": "FENRIS-PATTERN WOLF HELM",
    "text": "Fenris is the frozen home world of the Space Wolves Chapter. There, the Iron Priests of the Space Wolves reverently repair and maintain the extensive armoury of these fierce and valiant Space Marines. Among the small number of innovations created by the Iron Priests is a distinctive power armour helmet that bears the snarling features of a massive Fenrisian Wolf, the totem animal of the Chapter. While there are many versions of these helms, some of them are constructed with an ingenious atmospheric interchange system that allows small portions of the surrounding air to be drawn into the helmet without compromising its protective seal. In addition, the helmet’s auto-senses and augurspirits are finely tuned to match the heightened sensory abilities of the Space Wolf wearing it. Effect: The Fenris-Pattern Wolf Helm acts as a normal power armour helm with one exception. A Space Wolf wearing this pattern of helm may freely use his Wolf Senses Solo Mode ability and also gains the benefit of the power armour’s auto-senses.",
-   "chars": 1031
+   "chars": 1031,
+   "categories": []
   },
   {
    "table": 5,
@@ -866,7 +989,8 @@
    "page": 144,
    "heading": "SKULL HELM",
    "text": "The armour of a Space Marine Chaplain is a daunting sight, adorned with icons of battle and death. Every aspect of a Chaplain’s garb serves as a reminder of mortality’s impermanent nature, and thus, the significance of preserving the immortal soul. One of the most iconic elements of a Chaplain’s wargear is his skull helm, a stern visage that evokes the Emperor’s wrath. These helms may take many different forms and have been crafted by numerous Space Marine artificers across the galaxy. Universally, however, they are all fearsome in aspect. Effect: The skull helm acts as a normal power armour helmet and grants the wearer a +10 to all Intimidate Tests.",
-   "chars": 658
+   "chars": 658,
+   "categories": []
   },
   {
    "table": 6,
@@ -875,7 +999,8 @@
    "kind": "weapon-ranged",
    "table_page": 159,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 6,
@@ -884,7 +1009,8 @@
    "kind": "weapon-ranged",
    "table_page": 159,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 6,
@@ -893,7 +1019,8 @@
    "kind": "weapon-ranged",
    "table_page": 159,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 6,
@@ -902,7 +1029,8 @@
    "kind": "weapon-ranged",
    "table_page": 159,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 6,
@@ -911,7 +1039,8 @@
    "kind": "weapon-ranged",
    "table_page": 159,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 6,
@@ -920,7 +1049,8 @@
    "kind": "weapon-ranged",
    "table_page": 159,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 6,
@@ -929,7 +1059,8 @@
    "kind": "weapon-ranged",
    "table_page": 159,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 6,
@@ -938,7 +1069,8 @@
    "kind": "weapon-ranged",
    "table_page": 159,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 6,
@@ -947,7 +1079,8 @@
    "kind": "weapon-ranged",
    "table_page": 159,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 6,
@@ -956,7 +1089,8 @@
    "kind": "weapon-ranged",
    "table_page": 159,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 6,
@@ -965,7 +1099,8 @@
    "kind": "weapon-ranged",
    "table_page": 159,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 6,
@@ -974,7 +1109,8 @@
    "kind": "weapon-ranged",
    "table_page": 159,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 7,
@@ -987,7 +1123,8 @@
    "page": 160,
    "heading": "AUGURY MALIFICA",
    "text": "The Augury Malifica was crafted by the techno-seers of the Grey Knights Chapter. A heavily modified Auspex scanner, it is barely recognisable as the original device. Strange attachments have been added, subtle alterations have been made, and seven rituals of detection were performed to consecrate the Augury. The result is a piece of equipment that can, with a reasonable degree of accuracy, detect the malignant auras of daemons in the vicinity, and even, on rare occasions, predict an imminent warp breach. However, the Augury’s presence in the Deathwatch Vaults is not with the blessing of the Grey Knights, for they are entirely unaware that the Deathwatch have it in their possession. Rather, they believe it lost to the foul hands of the Word Bearers Chaos Space Marines, and have been actively seeking its recovery for many years. It would be most detrimental to Chapter relations should the item’s real location be revealed. The Augury Malifica follows the same rules as an Auspex, but its user gains +30 to Awareness Tests to detect Daemons and only +5 for other adversaries. At the GM’s discretion, the device may also provide clues and hints of impending Daemonic activity, though this will always be vague and cryptic.",
-   "chars": 1231
+   "chars": 1231,
+   "categories": []
   },
   {
    "table": 7,
@@ -1000,7 +1137,8 @@
    "page": 160,
    "heading": "THE CORRODED FALCHION",
    "text": "This ornate, curving blade is a revered relic that has seen countless centuries of service with the Deathwatch. However, roughly fifty years ago it was used against the encroaching swarms of Hive Fleet Dagon, and plunged into the toxic flesh of a Venomthrope. After the battle, it was discovered that bio-acid blood of the Tyranid organism was eating into the blade, weakening its structure. All attempts to cleanse the Falchion and halt the corrosion failed, for the acid had penetrated at the molecular level. So the Chapter artificers constructed a sheath that keeps the blade in stasis as long as it remains inside, undrawn. On rare occasions since, the Falchion has been used in battle and the ingrained bioacid has caused swift and horrific damage to its victims. However, even a few minutes out of the stasis-sheath brings the inevitable collapse of the blade closer to fruition. This once-elegant blade has the following qualities: Balanced, Devastating (1), Toxic. Every time the weapon makes a successful hit, roll a d10. If the result is a 1, the Falchion collapses into useless shards. This obviously means the Relic has been lost (see page 161) with no possibility of recovery.",
-   "chars": 1190
+   "chars": 1190,
+   "categories": []
   },
   {
    "table": 7,
@@ -1013,7 +1151,8 @@
    "page": 160,
    "heading": "FIST OF DRAGOS",
    "text": "Brother Dragos battled with great success against Orks, Eldar, and even Space Marine Renegades, always seeking out the most heavily-armoured targets to destroy personally with his combi-meltagun and his mighty powerfist. Battlewagons, grav-tanks and even Dreadnoughts were added to his tally. However, Dragos was never satisfied, with the performance of his wargear. After every engagement, he would return to the Chapter forges and beseech the Techmarines to make adjustments and modifications. The Techmarines protested that such tinkering would offend the Machine Spirits, but given Dragos’ victories in the field, his wishes were usually granted. His obsession was finally ended when his overcharged meltagun exploded in his hand as he attacked an Ork Dreadnought. His powerfist was recovered intact along with his mangled body. The Fist of Dragos is an up-charged powerfist (and follows the normal rules for doubling the Strength bonus), but it is prone to violent overloads. It has the Overheats Quality, though there is no possibility of dropping the weapon as there is with a gun.",
-   "chars": 1088
+   "chars": 1088,
+   "categories": []
   },
   {
    "table": 7,
@@ -1026,7 +1165,8 @@
    "page": 160,
    "heading": "THE KRIXIAN CHAINGLAIVE",
    "text": "The Krixian Chainglaive combines the power of a long, curved, two-handed blade with the rending teeth of a chain weapon on its cutting edge. The design was produced secretly during the Keflan IX Techno-schism, by an unsanctioned forge-complex in the Krixis system. The templates were subsequently declared unsound, and removed to Adeptus Mechanicus stasis-vaults. This is thought to be the last actual example surviving. The Krixian Chainglaive’s profile is given in Table 3–14. It requires two hands to wield.",
-   "chars": 510
+   "chars": 510,
+   "categories": []
   },
   {
    "table": 7,
@@ -1039,7 +1179,8 @@
    "page": 160,
    "heading": "PLASMA GUN 438",
    "text": "The weapon denoted 438 in the Deathwatch armoury vaults is a plasma gun of ancient, pre-Heresy design. It has noticeably different muzzle casing than that of later patterns and exposed cooling ducts. While the gun is undeniably a powerful weapon, its provenance is entirely unknown. As such, many of the Deathwatch refuse to contemplate its use, for fear it has been in the hands of traitors, tainted with the blood of brethren. Plasma Gun 438’s bearer suffers a –20 penalty to Fellowship when dealing with other Space Marines, and imposes a –1 penalty on base Squad Cohesion.",
-   "chars": 576
+   "chars": 576,
+   "categories": []
   },
   {
    "table": 7,
@@ -1052,7 +1193,8 @@
    "page": 161,
    "heading": "THE PLEICIAN TOME",
    "text": "The Pleician Tome was created by a senior Tech-priest of the Adeptus Mechanicus, as a portable font of certain archives, templates and pieces of ancient lore. Even to a trained eye, the information is a seemingly random collection, with no easy means of navigation, and so it takes much study to glean anything relevant to a particular task. Indeed, only those with a wide knowledge of Machine Spirits and engine lore have any hope of understanding the information contained within. However, those with patience and the appropriate skills can find secrets of great use within the datacore. The Pleician Tome may only be requisitioned by Techmarines. The Techmarine gains an additional +10 bonus to Lore: Forbidden (Adeptus Mechanicus), and Tech Use +2d10 (roll each time).",
-   "chars": 772
+   "chars": 772,
+   "categories": []
   },
   {
    "table": 7,
@@ -1065,7 +1207,8 @@
    "page": 161,
    "heading": "REDEMPTION OF ST. SULECH",
    "text": "A Deathwatch Kill-team posted to the isolated colony of St Sulech was caught up in the fighting when an Ork raiding force attacked. Delaying their extraction and the completion of their mission, the Space Marines chose to join the defence. Brother Frosius, a Devastator from the Imperial Fists Chapter, deployed in the highest tower of the Imperial shrine with his favoured heavy bolter, while the others remained below. Thanks to the devastating bursts of accurate fire from the tower, the Orks were defeated, but not without the loss of the rest of the Kill-team. Upon his return to Erioch, Frosius was severely censured for the decision to stay and fight. To this day, his heavy bolter remains a symbol of honour, but also a disregard for orders. The bearer of Redemption of St. Sulech may not be the Squad Leader. Whoever is the leader suffers a –10 penalty when testing to prevent Cohesion Damage.",
-   "chars": 902
+   "chars": 902,
+   "categories": []
   },
   {
    "table": 7,
@@ -1078,7 +1221,8 @@
    "page": 161,
    "heading": "REMEMBRANCE SHIELD",
    "text": "Roughly four hundred years ago, the Deathwatch was engaged in operations against the Eldar of Craftworld Ulthwé. The xenos had been launching sudden raids in the Slinnar Drift Star Cluster, then disappearing before a military force could be mobilised. However, when a Kill-team secured information about a forthcoming attack, the Chapter was able to lay a trap. The next Eldar raid met not disorganised Guardsmen, but a large force of black-armoured Space Marines. The majority of the raiders were cut down, and the few survivors vanished back into their webway portals. To commemorate this crushing victory, a combat shield was fashioned, incorporating a number of large, deeply coloured jewels, taken as trophies from the fallen xenos. The shield must offend the Ulthwé Eldar greatly, for there have been numerous attacks over the intervening years apparently designed to seize the shield and kill the one who bears it. So far, all have failed. The Remembrance Shield is a Combat Shield with Protection Rating 30 and Overload Roll 01–10. All members of the Kill-team suffer –30 to Fellowship when dealing with Craftworld Eldar as long as the shield is present (even if it is not visible—they just seem to know!). Eldar of all types receive +10 Weapon Skill when targeting the bearer of the shield, and will do everything they can to take it.",
-   "chars": 1343
+   "chars": 1343,
+   "categories": []
   },
   {
    "table": 7,
@@ -1091,7 +1235,8 @@
    "page": 162,
    "heading": "SALVATION OF CORREUS",
    "text": "Deathwatch Brother Correus was seeking information about a high-ranking Dark Eldar known as “Lady Malys,” when he was captured, his mission compromised by a false lead. After many weeks of horrific torture in the dungeon of a Master Haemonculus, his tormentor bound Correus onboard a grav-craft, and forced him to watch a hideously devastating surprise attack on a Space Marine force. When another Battle-brother was dragged, unconscious, onto the craft, Correus broke his bonds and grabbed the new victim’s combat knife. He plunged the blade deep into the heart of the Haemonculus, before leaping to the ground. He was found hours later by Space Marine Scouts, still clutching the weapon, and eventually returned to Erioch. The combat blade meanwhile was tainted with whatever vile concoction passed for blood in the Dark Eldar’s veins. The slightest scratch from it now causes nightmarish visions and agonising pain. The Salvation of Correus is an Astartes Combat Blade with the Devastating (2) quality.",
-   "chars": 1005
+   "chars": 1005,
+   "categories": []
   },
   {
    "table": 7,
@@ -1104,7 +1249,8 @@
    "page": 162,
    "heading": "SKULL OF BRANTOR",
    "text": "This Servo Skull is unusual in that it is built around the cranium of a Space Marine, three service studs clearly embedded into the brow. Brother Brantor was a highly skilled tracker and marksman, and his current position allows him to continue his service to the Deathwatch. The skull is fitted with a lownoise anti-grav unit and various scopes and tactical sensors. As such, it has proved extremely useful for covert reconnaissance, and is regularly requisitioned for field missions. The Skull of Brantor follows the rules for Servo Skulls given on page 376 of the DEATHWATCH Rulebook, with the following exceptions: it has Weapon Skill and Toughness of 30, and its Awareness, Concealment and Silent Move skills all provide a +20 bonus instead of +10. It is equipped with an Auspex and the requisitioning Space Marine counts as being equipped with an Astartes Signum.",
-   "chars": 869
+   "chars": 869,
+   "categories": []
   },
   {
    "table": 7,
@@ -1117,7 +1263,8 @@
    "page": 162,
    "heading": "TRIFLAME VAMBRACE",
    "text": "This gauntlet was forged and first worn by a Techmarine serving in what is now the Orpheus Salient. The Deathwatch has long utilised shot selectors to deal with the unending diversity of aliens’ deviant designs. This forearm-mounted flamer embodies the same idea: a variable feed of dihydropromethium to a trifurcated ignition chamber allows versatility in how the rare fuel is expended. The Triflame Vambrace has three modes of fire: Concentrated, Wide, and Burst. In Concentrated mode, the incandescent blast ignites nearly anything with an inextinguishable flame. Agility Tests to avoid catching on fire, and to put out flames from the weapon, suffer a –20 penalty. Wide mode doubles the arc of the weapon to 60 degrees, doing an additional 1d5 Magnitude Damage to Hordes. In Burst mode, the weapon loses the Flame Quality, but inflicts massive damage while still forcing any target struck to take a Challenging (+0) Agility Test or catch fire as though caught in the blast of a Dragonfire Round.",
-   "chars": 999
+   "chars": 999,
+   "categories": []
   }
  ]
 }

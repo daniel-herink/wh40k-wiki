@@ -3,11 +3,13 @@ title: "Astartes Plasma Pistol"
 slug: astartes-plasma-pistol
 type: weapon
 created: 2026-12-18
-updated: 2026-12-21
-lines: [dw]
-tags: [weapon, line-dw]
+updated: 2026-12-22
+lines: [dw, bc]
+tags: [weapon, line-dw, line-bc]
 sources:
   - "dw/dw-corerulebook p146"
+  - "bc/bc-core-rulebook p156"
+aliases: ["Legion Plasma Pistol"]
 class: ["Pistol"]
 ---
 
@@ -15,12 +17,51 @@ class: ["Pistol"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW Core Rulebook | 146 | Pistol | 30m | S/2/– | 1d10+8 E | 8 | 12 | 3 Full | Volatile | 6 kg | 25 | Respected |
+| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DW Core Rulebook | 146 | Pistol | 30m | S/2/– | 1d10+8 E | 8 | 12 | 3 Full | Volatile | 6 kg | — | 25 | Respected |
+| BC Core Rulebook (as “Legion Plasma Pistol”) | 156 | Pistol | 30m | S/2/– | 1d10+10E | 8 | 12 | 3 Full | Maximal, Overheats | 4 kg | Very Rare | — | — |
 
 ## Description
 
 Few pistols are deadlier than the plasma pistol, and many ranking Adeptus Astartes find them worth the trouble of acquiring and the risk of using for their sheer efficiency in eliminating foes at close range.
 
 _Source: DW Core Rulebook, p. 149_
+
+### Black Crusade
+
+The plasma pistol packs most of the power of a plasma gun into a smaller package, making it an extremely deadly sidearm. Often a sign of status and carried by powerful warlords or high-ranking commanders, few weapons of its size pack as much firepower.
+
+_Source: BC Core Rulebook, p. 159_
+
+## Category notes
+
+**Plasma Weapons** (DW Core Rulebook, p. 148): The secrets of plasma technology are almost lost outside the Adeptus Astartes, amongst whose ranks these weapons are still uncommon. Plasma technology is frequently found in the hands of the Dark Angels, who have maintained a large number of such weapons and the art of their construction since their Founding. Plasma weapons work using hydrogen fuel suspended in a photonic state in either fuel flasks or backpack containers. As the fuel is fed into the miniature fusion core inside the weapon, the hydrogen energises into plasma, held in the core by powerful magnetic containment fields. When fired, the fields dilate open and the plasma is ejected via a linear magnetic accelerator in a bolt of superheated matter akin to a solar flare in appearance and temperature. For this reason plasma weapons are sometimes called “sun guns” by the common population. Plasma weapons tax their cooling systems considerably, and the Space Marines push the limits of their own resilience by using hydrogen in a higher quantum state than standard Imperial patterns. To use the various classes of plasma weapons a character must have the Pistol Training (Plasma), Basic Weapons Training (Plasma), or Heavy Weapon Training (Plasma) Talents.
+
+**Plasma Weapons** (BC Core Rulebook, p. 159): Plasma weapons work using hydrogen fuel suspended in a photonic state in either fuel flasks or backpack containers. As the fuel is fed into the miniature fusion core inside the weapon, the hydrogen energises into a plasma state, held in the core by powerful magnetic confinement fields. When fired, the fields dilate open and the plasma is ejected via a linear magnetic accelerator in a bolt of superheated matter akin to a solar flare in appearance and temperature.
+
+**Legion Plasma Weapons** (BC Core Rulebook, p. 159): The Traitor Legions have long made use of larger plasma weapons containing hydrogen fuel in a higher quantum state, making them both more powerful and more dangerous to wield. The Legion plasma gun and Legion plasma pistol are simply more potent versions of the plasma gun and plasma pistol, thus both count as Legion weapons, and follow the rules concerning non-Legionnaires wielding Traitor Legion weapons.
+
+## Man's Reach Exceeds His Grasp
+
+Applies to: Astartes weapons (Deathwatch) used by anyone who is not a Space Marine.
+
+Grave religious taboos exist throughout most of the Imperium against daring to touch weapons meant for the hands of the Emperor’s Angels of Death. Astartes weapons react violently to the grip of the unworthy, and men bearing terrible burn scars are living proof of a flamer’s outrage in the hands of an ignoble master. Still, there are invariably those bold and foolish enough to try taming the machine spirits of Astartes weapons. Obtaining an Astartes weapon should require considerable effort on a character’s part and never simply be the result of an Acquisition or Influence roll. Astartes Ranged weapons count as one Class heavier to anyone lacking in Space Marine physiology. For example a Pistol is a Basic weapon; a Basic weapon is Heavy, and so on. Furthermore, Astartes weapons impose a –30 penalty to all Tests made with them by presumptuous mortals due to improper scale, weight, and/or recoil— even in power armour. The GM may also choose to impose other problems from the rebellious machine spirit based on the nature of a weapon (a plasma weapon may require Toughness Tests from routine heat venting; a power weapon may run the risk of feedback, etc). Space Marines may use weapons scaled for normal humans without penalty if they choose, although the GM may wish to require that the Space Marine take an extra action or two to remove parts that get in the way (such as the trigger guard or the stock!).
+
+_Source: DW Core Rulebook, p. 147_
+
+## Using Legion Weapons
+
+Applies to: Legion weapons and armour (Black Crusade) used by anyone who is not a Chaos Space Marine.
+
+The weapons and armour of the Legion were fashioned for gods, not men, and anyone other than a Chaos Space Marine will have trouble using them. Legion Power Armour can only be used by Chaos Space Marines as other characters, even those of suitable stature, lack the implants and training to use it. Legion Weapons can be used by other characters but count as a Class larger than normal (Pistols count as Basic, Basic as Heavy, Heavy weapons remain Heavy). Legion melee weapons requiring one hand to use would require two hands for a non-Legion warrior to use, while two-handed weapons could not be used at all. In addition, non-Legion characters using Legion weapons incur a –20 to all attack rolls in addition to any penalties for being untrained. This penalty is negated only if a character has Unnatural Strength (+4) or higher.
+
+_Source: BC Core Rulebook, p. 167_
+
+## Firing Plasma Weapons
+
+Applies to: Astartes plasma weapons (Deathwatch).
+
+Plasma weapons can be used in two firing modes: standard mode (the normal and safest method), or a higher-powered blast with a longer range and higher temperature. The latter requires a short time to replenish the plasma back to firing levels. When an Astartes plasma weapon fires in Maximal mode, it gains an extra 10 metres to range, 1d10 to Damage, and +2 Pen, but uses 3 rounds of ammunition. The Maximal setting also adds the Recharge and Overheats Qualities to the weapon, but increases any Blast Quality by +2 (so an Astartes Plasma Cannon would fire a Blast (3) on Maximal).
+
+_Source: DW Core Rulebook, p. 148_

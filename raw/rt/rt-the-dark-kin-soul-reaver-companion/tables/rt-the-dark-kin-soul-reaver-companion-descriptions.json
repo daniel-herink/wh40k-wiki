@@ -10,6 +10,7 @@
    "table_page": 13,
    "section": "Incubus Exotic Weapons",
    "match": "manual",
+   "categories": [],
    "page": 12,
    "heading": null,
    "text": "Incubi traditionally wield great two-handed swords called klaives, which they see as the pinnacle of weaponry. Only the greatest among them, warriors who bear the rank of Klaivex, wield the deadly weapons known as demiklaives, paired versions of the klaive that can be joined together into a massive and devastating greatsword.",
@@ -23,6 +24,7 @@
    "table_page": 13,
    "section": "Incubus Exotic Weapons",
    "match": "manual",
+   "categories": [],
    "page": 12,
    "heading": null,
    "text": "Incubi traditionally wield great two-handed swords called klaives, which they see as the pinnacle of weaponry. Only the greatest among them, warriors who bear the rank of Klaivex, wield the deadly weapons known as demiklaives, paired versions of the klaive that can be joined together into a massive and devastating greatsword.",
@@ -36,6 +38,7 @@
    "table_page": 13,
    "section": "Incubus Exotic Weapons",
    "match": "manual",
+   "categories": [],
    "page": 12,
    "heading": null,
    "text": "Incubi traditionally wield great two-handed swords called klaives, which they see as the pinnacle of weaponry. Only the greatest among them, warriors who bear the rank of Klaivex, wield the deadly weapons known as demiklaives, paired versions of the klaive that can be joined together into a massive and devastating greatsword.",
@@ -48,7 +51,8 @@
    "kind": "weapon-ranged",
    "table_page": 13,
    "section": "Incubus Exotic Weapons",
-   "match": null
+   "match": null,
+   "categories": []
   }
  ]
 }

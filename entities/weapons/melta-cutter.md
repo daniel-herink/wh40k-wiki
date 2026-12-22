@@ -3,7 +3,7 @@ title: "Melta-Cutter"
 slug: melta-cutter
 type: weapon
 created: 2026-12-18
-updated: 2026-12-21
+updated: 2026-12-22
 lines: [dh1, rt]
 tags: [weapon, line-dh1, line-rt]
 sources:
@@ -32,6 +32,10 @@ _Source: DH1 The Inquisitor's Handbook, p. 114_
 Shorter-ranged but more potent than most melta weapons, this is more a tool than a weapon, designed to overcome obstacles rather than slay enemies. Using it as a weapon imposes a –20 penalty on Ballistic Skill Tests. A melta cutter may use any meltagun ammunition.
 
 _Source: RT hostileacquisitions, p. 52_
+
+## Category notes
+
+**Melta Weapons** (RT hostileacquisitions, p. 52): Often favoured for the ability to cut through bulkheads and hatches, melta weaponry is commonly used in boarding actions.
 
 ## Table notes
 

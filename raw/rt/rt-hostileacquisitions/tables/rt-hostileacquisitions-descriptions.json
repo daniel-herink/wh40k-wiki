@@ -10,6 +10,13 @@
    "table_page": 50,
    "section": "Las Weapons",
    "match": null,
+   "categories": [
+    {
+     "heading": "lAs WeAPons",
+     "page": 49,
+     "text": "Ubiquitous within the Imperium, las-weaponry is unsurprisingly common amongst criminals due to its ease of repair and resupply. Most las-weapons are blessed with docile or eager spirits, willing to tolerate fairly clumsy or uncaring treatment and still function adequately, making them ideal for even mediocre illegal munitionsmiths to customise."
+    }
+   ],
    "category_heading": "lAs WeAPons",
    "category_page": 49,
    "category_text": "Ubiquitous within the Imperium, las-weaponry is unsurprisingly common amongst criminals due to its ease of repair and resupply. Most las-weapons are blessed with docile or eager spirits, willing to tolerate fairly clumsy or uncaring treatment and still function adequately, making them ideal for even mediocre illegal munitionsmiths to customise."
@@ -26,6 +33,13 @@
    "heading": "shotlAs",
    "text": "An illegal modification of a standard lasgun popular amongst the techwrights and armour-mongers of Footfall, the ‘shotlas’ is rigged to discharge more energy per shot, at the cost of beam coherence, with shots swiftly losing power and becoming ineffective at longer ranges. The weapon deals +3 damage at point-blank range, but its maximum range is only twice the listed range, rather than four times (as is normally the case).",
    "chars": 426,
+   "categories": [
+    {
+     "heading": "lAs WeAPons",
+     "page": 49,
+     "text": "Ubiquitous within the Imperium, las-weaponry is unsurprisingly common amongst criminals due to its ease of repair and resupply. Most las-weapons are blessed with docile or eager spirits, willing to tolerate fairly clumsy or uncaring treatment and still function adequately, making them ideal for even mediocre illegal munitionsmiths to customise."
+    }
+   ],
    "category_heading": "lAs WeAPons",
    "category_page": 49,
    "category_text": "Ubiquitous within the Imperium, las-weaponry is unsurprisingly common amongst criminals due to its ease of repair and resupply. Most las-weapons are blessed with docile or eager spirits, willing to tolerate fairly clumsy or uncaring treatment and still function adequately, making them ideal for even mediocre illegal munitionsmiths to customise."
@@ -42,6 +56,13 @@
    "heading": "stutter-lAs",
    "text": "Another common illegal modification, stutter-las pistols trade accuracy and reliability for rate of fire, charging quickly to unleash a hail of lasblasts. Though seldom as potent as the discharges of most las-weapons, the spray of light and heat is effective at close quarters.",
    "chars": 277,
+   "categories": [
+    {
+     "heading": "lAs WeAPons",
+     "page": 49,
+     "text": "Ubiquitous within the Imperium, las-weaponry is unsurprisingly common amongst criminals due to its ease of repair and resupply. Most las-weapons are blessed with docile or eager spirits, willing to tolerate fairly clumsy or uncaring treatment and still function adequately, making them ideal for even mediocre illegal munitionsmiths to customise."
+    }
+   ],
    "category_heading": "lAs WeAPons",
    "category_page": 49,
    "category_text": "Ubiquitous within the Imperium, las-weaponry is unsurprisingly common amongst criminals due to its ease of repair and resupply. Most las-weapons are blessed with docile or eager spirits, willing to tolerate fairly clumsy or uncaring treatment and still function adequately, making them ideal for even mediocre illegal munitionsmiths to customise."
@@ -54,6 +75,13 @@
    "table_page": 50,
    "section": "Solid Projectile Weapons",
    "match": null,
+   "categories": [
+    {
+     "heading": "solid ProjeCtile WeAPons",
+     "page": 49,
+     "text": "Simple to manufacture with few complex components, solid projectile weapons are abundantly common amongst criminals. Given their ease of production, a wide variety of such weapons exist, covering the full range from cheap and unreliable, to precision devices capable of striking down a target from great distances. One of their largest drawbacks is perhaps weight and bulk, with the most potent projectile weapons requiring heavy ammunition and heavy construction to be effective."
+    }
+   ],
    "category_heading": "solid ProjeCtile WeAPons",
    "category_page": 49,
    "category_text": "Simple to manufacture with few complex components, solid projectile weapons are abundantly common amongst criminals. Given their ease of production, a wide variety of such weapons exist, covering the full range from cheap and unreliable, to precision devices capable of striking down a target from great distances. One of their largest drawbacks is perhaps weight and bulk, with the most potent projectile weapons requiring heavy ammunition and heavy construction to be effective."
@@ -66,6 +94,13 @@
    "table_page": 50,
    "section": "Solid Projectile Weapons",
    "match": null,
+   "categories": [
+    {
+     "heading": "solid ProjeCtile WeAPons",
+     "page": 49,
+     "text": "Simple to manufacture with few complex components, solid projectile weapons are abundantly common amongst criminals. Given their ease of production, a wide variety of such weapons exist, covering the full range from cheap and unreliable, to precision devices capable of striking down a target from great distances. One of their largest drawbacks is perhaps weight and bulk, with the most potent projectile weapons requiring heavy ammunition and heavy construction to be effective."
+    }
+   ],
    "category_heading": "solid ProjeCtile WeAPons",
    "category_page": 49,
    "category_text": "Simple to manufacture with few complex components, solid projectile weapons are abundantly common amongst criminals. Given their ease of production, a wide variety of such weapons exist, covering the full range from cheap and unreliable, to precision devices capable of striking down a target from great distances. One of their largest drawbacks is perhaps weight and bulk, with the most potent projectile weapons requiring heavy ammunition and heavy construction to be effective."
@@ -78,6 +113,13 @@
    "table_page": 50,
    "section": "Solid Projectile Weapons",
    "match": null,
+   "categories": [
+    {
+     "heading": "solid ProjeCtile WeAPons",
+     "page": 49,
+     "text": "Simple to manufacture with few complex components, solid projectile weapons are abundantly common amongst criminals. Given their ease of production, a wide variety of such weapons exist, covering the full range from cheap and unreliable, to precision devices capable of striking down a target from great distances. One of their largest drawbacks is perhaps weight and bulk, with the most potent projectile weapons requiring heavy ammunition and heavy construction to be effective."
+    }
+   ],
    "category_heading": "solid ProjeCtile WeAPons",
    "category_page": 49,
    "category_text": "Simple to manufacture with few complex components, solid projectile weapons are abundantly common amongst criminals. Given their ease of production, a wide variety of such weapons exist, covering the full range from cheap and unreliable, to precision devices capable of striking down a target from great distances. One of their largest drawbacks is perhaps weight and bulk, with the most potent projectile weapons requiring heavy ammunition and heavy construction to be effective."
@@ -94,6 +136,13 @@
    "heading": "hArpoon gun",
    "text": "A significantly larger and heavier version of the void speargun (InTo The SToRm, page 112), these weapons violently propel long, heavy, barbed spears that can easily puncture most voidsuits and leave deep wounds in their wearers. Harpoon guns may not use any special ammunition.",
    "chars": 278,
+   "categories": [
+    {
+     "heading": "solid ProjeCtile WeAPons",
+     "page": 49,
+     "text": "Simple to manufacture with few complex components, solid projectile weapons are abundantly common amongst criminals. Given their ease of production, a wide variety of such weapons exist, covering the full range from cheap and unreliable, to precision devices capable of striking down a target from great distances. One of their largest drawbacks is perhaps weight and bulk, with the most potent projectile weapons requiring heavy ammunition and heavy construction to be effective."
+    }
+   ],
    "category_heading": "solid ProjeCtile WeAPons",
    "category_page": 49,
    "category_text": "Simple to manufacture with few complex components, solid projectile weapons are abundantly common amongst criminals. Given their ease of production, a wide variety of such weapons exist, covering the full range from cheap and unreliable, to precision devices capable of striking down a target from great distances. One of their largest drawbacks is perhaps weight and bulk, with the most potent projectile weapons requiring heavy ammunition and heavy construction to be effective."
@@ -110,6 +159,13 @@
    "heading": "rAZorhAIl gun",
    "text": "Cobbled together from scrap and spare parts, these weapons spew hails of jagged, razor-sharp blades which tear and lacerate anything in their path. While not particularly powerful, the spread of blades are ideal for tearing open voidsuits and leaving ragged gashes that are difficult to quickly repair. Most versions are easy enough to manufacture, but are easily foiled by armour, though some examples exist that utilise mono-edged blades to better tear through protective suits. As this weapon is designed to be used with a specific type of ammunition, it may not use any unusual ammo. Razorhail guns may not use any special ammunition.",
    "chars": 638,
+   "categories": [
+    {
+     "heading": "solid ProjeCtile WeAPons",
+     "page": 49,
+     "text": "Simple to manufacture with few complex components, solid projectile weapons are abundantly common amongst criminals. Given their ease of production, a wide variety of such weapons exist, covering the full range from cheap and unreliable, to precision devices capable of striking down a target from great distances. One of their largest drawbacks is perhaps weight and bulk, with the most potent projectile weapons requiring heavy ammunition and heavy construction to be effective."
+    }
+   ],
    "category_heading": "solid ProjeCtile WeAPons",
    "category_page": 49,
    "category_text": "Simple to manufacture with few complex components, solid projectile weapons are abundantly common amongst criminals. Given their ease of production, a wide variety of such weapons exist, covering the full range from cheap and unreliable, to precision devices capable of striking down a target from great distances. One of their largest drawbacks is perhaps weight and bulk, with the most potent projectile weapons requiring heavy ammunition and heavy construction to be effective."
@@ -122,13 +178,20 @@
    "table_page": 50,
    "section": "Solid Projectile Weapons",
    "match": "linked",
-   "category_heading": "solid ProjeCtile WeAPons",
-   "category_page": 49,
-   "category_text": "Simple to manufacture with few complex components, solid projectile weapons are abundantly common amongst criminals. Given their ease of production, a wide variety of such weapons exist, covering the full range from cheap and unreliable, to precision devices capable of striking down a target from great distances. One of their largest drawbacks is perhaps weight and bulk, with the most potent projectile weapons requiring heavy ammunition and heavy construction to be effective.",
+   "categories": [
+    {
+     "heading": "solid ProjeCtile WeAPons",
+     "page": 49,
+     "text": "Simple to manufacture with few complex components, solid projectile weapons are abundantly common amongst criminals. Given their ease of production, a wide variety of such weapons exist, covering the full range from cheap and unreliable, to precision devices capable of striking down a target from great distances. One of their largest drawbacks is perhaps weight and bulk, with the most potent projectile weapons requiring heavy ammunition and heavy construction to be effective."
+    }
+   ],
    "page": 51,
    "heading": "Persecutor Combat Shotgun",
    "text": "Favoured by Arbitrators sent to space-born postings such as voidstations within the Calixis Sector, particularly those expecting close quarters combat, the Persecutor Combat Shotgun is a solid, reliable weapon, designed to withstand the rigours of battle. To better support the needs of an Arbitrator in combat, there is a retractable shock-prod mounted beneath the muzzle, allowing some of the utility of a shock maul without needing to stow the shotgun. A Persecution-pattern Combat Shotgun may be used as a Shock Staff in close combat. Persecutor-pattern Combat Shotguns may use any special shotgun ammunition.",
-   "chars": 613
+   "chars": 613,
+   "category_heading": "solid ProjeCtile WeAPons",
+   "category_page": 49,
+   "category_text": "Simple to manufacture with few complex components, solid projectile weapons are abundantly common amongst criminals. Given their ease of production, a wide variety of such weapons exist, covering the full range from cheap and unreliable, to precision devices capable of striking down a target from great distances. One of their largest drawbacks is perhaps weight and bulk, with the most potent projectile weapons requiring heavy ammunition and heavy construction to be effective."
   },
   {
    "table": 2,
@@ -142,6 +205,13 @@
    "heading": "bolt CArbIne (Ceres)",
    "text": "Relatively uncommon weapons (the design was said to have been rescued from a space hulk and pressed into production specifically for the long ago Angevin Crusade), Bolt Carbines are typically easier to wield than full-size Boltguns, due to lighter, simpler construction and a lower rate of fire. Without the multiround burst ability common to many patterns of Bolter, a Bolt Carbine is incapable of the wholesale slaughter that characterise volleys of bolter fire. However, their simpler design means that they misfire less frequently and are much easier to maintain. Bolt carbines may use any special bolter ammunition",
    "chars": 619,
+   "categories": [
+    {
+     "heading": "Bolt WeAPons",
+     "page": 51,
+     "text": "Bolt weapons have long had a legendary reputation amongst the peoples of the Imperium, echoing back to the ancient days of the Great Crusade. For this reason, alongside the loud and brutal effects of the weapon, Bolt weapons are highly prized and imitations of this holy design command a hefty price, in spite of their lessthan-glorious reputation."
+    }
+   ],
    "category_heading": "Bolt WeAPons",
    "category_page": 51,
    "category_text": "Bolt weapons have long had a legendary reputation amongst the peoples of the Imperium, echoing back to the ancient days of the Great Crusade. For this reason, alongside the loud and brutal effects of the weapon, Bolt weapons are highly prized and imitations of this holy design command a hefty price, in spite of their lessthan-glorious reputation."
@@ -154,13 +224,20 @@
    "table_page": 50,
    "section": "Bolt Weapons",
    "match": "linked",
-   "category_heading": "Bolt WeAPons",
-   "category_page": 51,
-   "category_text": "Bolt weapons have long had a legendary reputation amongst the peoples of the Imperium, echoing back to the ancient days of the Great Crusade. For this reason, alongside the loud and brutal effects of the weapon, Bolt weapons are highly prized and imitations of this holy design command a hefty price, in spite of their lessthan-glorious reputation.",
+   "categories": [
+    {
+     "heading": "Bolt WeAPons",
+     "page": 51,
+     "text": "Bolt weapons have long had a legendary reputation amongst the peoples of the Imperium, echoing back to the ancient days of the Great Crusade. For this reason, alongside the loud and brutal effects of the weapon, Bolt weapons are highly prized and imitations of this holy design command a hefty price, in spite of their lessthan-glorious reputation."
+    }
+   ],
    "page": 51,
    "heading": "Bolt Weapons (Footfall)",
    "text": "The moniker ‘Footfall-pattern’ is applied mockingly at best, said only with a straight face by arms dealers in the Expanse trying to fleece their customers with a false air of legitimacy. Comparatively crude and inefficient, these counterfeit weapons fail regularly due to insufficiently strict manufacturing tolerances, but the inconveniences of owning such a weapon are outweighed by their lethality, for those who cannot obtain a true bolter. Footfall-pattern bolt weapons may not be used with any special ammunition.",
-   "chars": 520
+   "chars": 520,
+   "category_heading": "Bolt WeAPons",
+   "category_page": 51,
+   "category_text": "Bolt weapons have long had a legendary reputation amongst the peoples of the Imperium, echoing back to the ancient days of the Great Crusade. For this reason, alongside the loud and brutal effects of the weapon, Bolt weapons are highly prized and imitations of this holy design command a hefty price, in spite of their lessthan-glorious reputation."
   },
   {
    "table": 2,
@@ -170,13 +247,20 @@
    "table_page": 50,
    "section": "Bolt Weapons",
    "match": "linked",
-   "category_heading": "Bolt WeAPons",
-   "category_page": 51,
-   "category_text": "Bolt weapons have long had a legendary reputation amongst the peoples of the Imperium, echoing back to the ancient days of the Great Crusade. For this reason, alongside the loud and brutal effects of the weapon, Bolt weapons are highly prized and imitations of this holy design command a hefty price, in spite of their lessthan-glorious reputation.",
+   "categories": [
+    {
+     "heading": "Bolt WeAPons",
+     "page": 51,
+     "text": "Bolt weapons have long had a legendary reputation amongst the peoples of the Imperium, echoing back to the ancient days of the Great Crusade. For this reason, alongside the loud and brutal effects of the weapon, Bolt weapons are highly prized and imitations of this holy design command a hefty price, in spite of their lessthan-glorious reputation."
+    }
+   ],
    "page": 51,
    "heading": "Bolt Weapons (Footfall)",
    "text": "The moniker ‘Footfall-pattern’ is applied mockingly at best, said only with a straight face by arms dealers in the Expanse trying to fleece their customers with a false air of legitimacy. Comparatively crude and inefficient, these counterfeit weapons fail regularly due to insufficiently strict manufacturing tolerances, but the inconveniences of owning such a weapon are outweighed by their lethality, for those who cannot obtain a true bolter. Footfall-pattern bolt weapons may not be used with any special ammunition.",
-   "chars": 520
+   "chars": 520,
+   "category_heading": "Bolt WeAPons",
+   "category_page": 51,
+   "category_text": "Bolt weapons have long had a legendary reputation amongst the peoples of the Imperium, echoing back to the ancient days of the Great Crusade. For this reason, alongside the loud and brutal effects of the weapon, Bolt weapons are highly prized and imitations of this holy design command a hefty price, in spite of their lessthan-glorious reputation."
   },
   {
    "table": 2,
@@ -186,13 +270,20 @@
    "table_page": 50,
    "section": "Bolt Weapons",
    "match": "linked",
-   "category_heading": "Bolt WeAPons",
-   "category_page": 51,
-   "category_text": "Bolt weapons have long had a legendary reputation amongst the peoples of the Imperium, echoing back to the ancient days of the Great Crusade. For this reason, alongside the loud and brutal effects of the weapon, Bolt weapons are highly prized and imitations of this holy design command a hefty price, in spite of their lessthan-glorious reputation.",
+   "categories": [
+    {
+     "heading": "Bolt WeAPons",
+     "page": 51,
+     "text": "Bolt weapons have long had a legendary reputation amongst the peoples of the Imperium, echoing back to the ancient days of the Great Crusade. For this reason, alongside the loud and brutal effects of the weapon, Bolt weapons are highly prized and imitations of this holy design command a hefty price, in spite of their lessthan-glorious reputation."
+    }
+   ],
    "page": 51,
    "heading": "Relic-Boltgun",
    "text": "Within the Calixis Sector, there may only be a handful of these extraordinarily rare and ancient devices. Bulky beyond the means of most men to wield, these weapons may once have been wielded by the Emperor’s warriors during the earliest days of the Imperium, and bear the eagle’s claw and thunderbolt symbols common to that distant age. More than merely fine examples of ancient Bolters, these weapons are holy relics, imbued with a tiny fragment of the Emperor’s wrath. Consequently all damage dealt by an Archeotech Boltgun is Holy and will deal greater damage to daemons and similar warp entities, though any character with any Malignancies suffers a –10 penalty to Ballistic Skill when attempting to use this weapon. The scarcity and historical significance of these weapons make them extremely sought-after, prized as relics of a more glorious age by the Ecclesiarchy and the Adeptus Mechanicus both. Any who bear such a device are likely to attract a great deal of unpleasant attention, their very ownership often deemed a minor heresy by ambitious Cardinals and Magi. Utilising powerful shells akin to those employed by the Adeptus Astartes, these bolters are extremely bulky, requiring a Strength Bonus of 6 to wield or they count as Heavy weapons, and expensive to maintain, requiring frequent Upkeep tests in order to remain supplied with ammunition. An archeotech bolter may be used with any special bolter ammunition, but acquisition tests to obtain special bolter ammunition compatible with this weapon suffers an additional –10 penalty.",
-   "chars": 1551
+   "chars": 1551,
+   "category_heading": "Bolt WeAPons",
+   "category_page": 51,
+   "category_text": "Bolt weapons have long had a legendary reputation amongst the peoples of the Imperium, echoing back to the ancient days of the Great Crusade. For this reason, alongside the loud and brutal effects of the weapon, Bolt weapons are highly prized and imitations of this holy design command a hefty price, in spite of their lessthan-glorious reputation."
   },
   {
    "table": 3,
@@ -206,6 +297,13 @@
    "heading": "MeltA Cutter",
    "text": "Shorter-ranged but more potent than most melta weapons, this is more a tool than a weapon, designed to overcome obstacles rather than slay enemies. Using it as a weapon imposes a –20 penalty on Ballistic Skill Tests. A melta cutter may use any meltagun ammunition.",
    "chars": 264,
+   "categories": [
+    {
+     "heading": "MeltA WeAPons",
+     "page": 52,
+     "text": "Often favoured for the ability to cut through bulkheads and hatches, melta weaponry is commonly used in boarding actions."
+    }
+   ],
    "category_heading": "MeltA WeAPons",
    "category_page": 52,
    "category_text": "Often favoured for the ability to cut through bulkheads and hatches, melta weaponry is commonly used in boarding actions."
@@ -218,6 +316,13 @@
    "table_page": 50,
    "section": "Flame Weapons",
    "match": null,
+   "categories": [
+    {
+     "heading": "FlAMe WeAPons",
+     "page": 52,
+     "text": "For both their usefulness at close quarters and the horrific effects they have on living targets, flamers are favoured by many pirates and renegades. Few weapons are as deadly to the tightly-packed enemies that may fill a starship’s corridors, or as quick to destroy the morale of those left behind."
+    }
+   ],
    "category_heading": "FlAMe WeAPons",
    "category_page": 52,
    "category_text": "For both their usefulness at close quarters and the horrific effects they have on living targets, flamers are favoured by many pirates and renegades. Few weapons are as deadly to the tightly-packed enemies that may fill a starship’s corridors, or as quick to destroy the morale of those left behind."
@@ -229,7 +334,8 @@
    "kind": "weapon-ranged",
    "table_page": 53,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 5,
@@ -238,7 +344,8 @@
    "kind": "weapon-ranged",
    "table_page": 53,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 5,
@@ -247,7 +354,8 @@
    "kind": "weapon-ranged",
    "table_page": 53,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 5,
@@ -260,7 +368,8 @@
    "page": 52,
    "heading": "rAd",
    "text": "Wrought by ancient and arcane technologies, rad grenades produce intense pulses of lingering, deadly radiation. While somewhat erratic, few things can protect fully against these grenades’ emissions, making them a powerful weapon against any foe. The effects of a rad grenade are invisible and insidious, and cannot be detected without an auspex or similar equipment. The tiny radioactive particles housed within this grenade create a cloud of dense radiation with such a miniscule duration that only",
-   "chars": 500
+   "chars": 500,
+   "categories": []
   },
   {
    "table": 5,
@@ -273,7 +382,8 @@
    "page": 53,
    "heading": "sCAre",
    "text": "Containing fast-acting psychotropic toxins that induce intense feelings of dread and paranoia, scare grenades are prized by pirates and raiders seeking to terrify their prey into submission. Anyone within 10 metres of a detonating scare grenade must succeed on a Difficult (–10) Toughness Test or be overcome with feelings of terror, as if they had failed a Fear test, with each Degree of Failure adding +10 to the roll on Table 10–4: The Shock Table on page 294 of the Rogue TRadeR Core Rulebook. As scare toxins are absorbed through the skin, those in sealed or self-contained environments or armour suits (void suits, carapace armour with rebreathers, or sealed power armour) are immune to the effects. As a poisonous weapon that produces a fear effect, Talents, Traits or equipment that provide bonuses against poison or fear provide their normal benefits.",
-   "chars": 860
+   "chars": 860,
+   "categories": []
   },
   {
    "table": 5,
@@ -286,7 +396,8 @@
    "page": 53,
    "heading": "web",
    "text": "Essentially just a highly-compressed canister of Webber adhesive and a detonator, web grenades and missiles swiftly ensnare targets in a sticky, rapidly-thickening mass of constricting filaments.",
-   "chars": 195
+   "chars": 195,
+   "categories": []
   },
   {
    "table": 5,
@@ -299,7 +410,8 @@
    "page": 53,
    "heading": "web",
    "text": "Essentially just a highly-compressed canister of Webber adhesive and a detonator, web grenades and missiles swiftly ensnare targets in a sticky, rapidly-thickening mass of constricting filaments.",
-   "chars": 195
+   "chars": 195,
+   "categories": []
   },
   {
    "table": 6,
@@ -308,7 +420,8 @@
    "kind": "weapon-ranged",
    "table_page": 54,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 6,
@@ -317,7 +430,8 @@
    "kind": "weapon-ranged",
    "table_page": 54,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 6,
@@ -326,7 +440,8 @@
    "kind": "weapon-ranged",
    "table_page": 54,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 6,
@@ -335,7 +450,8 @@
    "kind": "weapon-ranged",
    "table_page": 54,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 6,
@@ -345,9 +461,7 @@
    "table_page": 54,
    "section": null,
    "match": null,
-   "category_heading": "Melee Weapons",
-   "category_page": 55,
-   "category_text": "“The roar of a shotgun, the crack of a laspistol… these things are merely an accompaniment to the true battle. To face a foe blade-toblade, to look him in the eye in the moments where victory and defeat are determined…that is what battle really is.”"
+   "categories": []
   },
   {
    "table": 6,
@@ -356,7 +470,8 @@
    "kind": "weapon-ranged",
    "table_page": 54,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 6,
@@ -365,7 +480,8 @@
    "kind": "weapon-ranged",
    "table_page": 54,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 6,
@@ -374,7 +490,8 @@
    "kind": "weapon-ranged",
    "table_page": 54,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 6,
@@ -383,7 +500,8 @@
    "kind": "weapon-ranged",
    "table_page": 54,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 6,
@@ -392,7 +510,8 @@
    "kind": "weapon-ranged",
    "table_page": 54,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 6,
@@ -405,7 +524,8 @@
    "page": 55,
    "heading": "foul sCeptre",
    "text": "Bizarre constructions of obsidian-like stone and an unknown metal that glistens with an oily sheen, so-called Foul Sceptres seem to languish in perpetual shade, even when held in direct sunlight, as if they exude gloom. While initially thought to be little more than unsettling xenos objects d’art, it was subsequently discovered—though by whom remains unknown—that some were weapons of quite terrible power, directing lances of inky blackness towards foes at a mental command. Certain xenographers and other savants of alien lore note that these weapons bear a resemblance to relictrophies kept by those who fought against the feared Yu’Vath in the long-ago Angevin Crusade. Rumours abound of ones possessing greater powers still, able to crush the will of others, ward off any attack or allow reality to be bent to the wielder’s whim, but if any have been found, nothing definite has been heard of them. All that is certain is that many of those who possess these powerful artefacts swiftly become obsessed with finding more like them, searching out worlds that appear on no chart to find things that man has never laid eyes on before. Any character who gains a mental disorder or malignancy (see pages 296-300 in the Rogue TRadeR rulebook) while in possession of a Foul Sceptre becomes increasingly prone to obsessing about the artefact and others like it, and may, at the GM’s discretion, gain visions of alien worlds covered in monolithic ruins, far beyond the reach of the Imperium. Foul Sceptres draw their power from some unknown source, and don’t appear to require reloading, nor do they run out of ammunition.",
-   "chars": 1619
+   "chars": 1619,
+   "categories": []
   },
   {
    "table": 6,
@@ -414,7 +534,8 @@
    "kind": "weapon-ranged",
    "table_page": 54,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 6,
@@ -423,7 +544,8 @@
    "kind": "weapon-ranged",
    "table_page": 54,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 6,
@@ -432,7 +554,8 @@
    "kind": "weapon-ranged",
    "table_page": 54,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 7,
@@ -446,6 +569,13 @@
    "heading": "hydrAphur-pAttern ChAInsword",
    "text": "Sometimes called a chain-cutlass, these short-bladed, curved chainswords are favoured by armsmen crew chiefs for their brutality. Their shorter length makes them easier to wield in the close confines of a starship corridor, while their more compact design conceals two parallel rows of teeth, allowing it to deal greater damage than its size might otherwise suggest, at the cost of poorly-distributed balance.",
    "chars": 409,
+   "categories": [
+    {
+     "heading": "ChAin WeAPons",
+     "page": 56,
+     "text": "Pirates in particular favour the brutal power of chain weapons, using their tell-tale sound and fearsome reputation to intimidate victims. Those who will not be cowed by a chainsword’s appearance are instead subjected to the weapon’s savage effects."
+    }
+   ],
    "category_heading": "ChAin WeAPons",
    "category_page": 56,
    "category_text": "Pirates in particular favour the brutal power of chain weapons, using their tell-tale sound and fearsome reputation to intimidate victims. Those who will not be cowed by a chainsword’s appearance are instead subjected to the weapon’s savage effects."
@@ -462,6 +592,13 @@
    "heading": "eldAr ChAInsword",
    "text": "A seldom-seen weapon, Eldar chainswords bear only a superficial resemblance to the roaring, heavy blades of humans or Orks. Almost silent, they produce little more than a sibilant whisper as they tear through flesh and bone. Swiftly-cycling rows of mono-edged teeth cause considerable damage to any creature in their path.",
    "chars": 322,
+   "categories": [
+    {
+     "heading": "ChAin WeAPons",
+     "page": 56,
+     "text": "Pirates in particular favour the brutal power of chain weapons, using their tell-tale sound and fearsome reputation to intimidate victims. Those who will not be cowed by a chainsword’s appearance are instead subjected to the weapon’s savage effects."
+    }
+   ],
    "category_heading": "ChAin WeAPons",
    "category_page": 56,
    "category_text": "Pirates in particular favour the brutal power of chain weapons, using their tell-tale sound and fearsome reputation to intimidate victims. Those who will not be cowed by a chainsword’s appearance are instead subjected to the weapon’s savage effects."
@@ -477,7 +614,8 @@
    "page": 56,
    "heading": "eldAr bItIng blAde",
    "text": "Reminiscent of the massive eviscerators used by zealots within the Imperium, Biting Blades are long-bladed, two-handed chainswords. However, where eviscerators are heavy, noisy machines, Biting Blades are slender and quiet, but no less deadly for their relatively light weight. Wielded properly, the razorsharp teeth can tear through flesh and bone with horrific speed, and a skilled warrior can cleave a man in two without difficulty. For every two degrees of success scored when rolling to hit with a Biting Blade, the weapons’ deals 2 additional damage.",
-   "chars": 556
+   "chars": 556,
+   "categories": []
   },
   {
    "table": 8,
@@ -490,7 +628,8 @@
    "page": 56,
    "heading": "eldAr MIrrorswords",
    "text": "Exquisitely balanced for dual-wielding, Mirrorswords are extremely lightweight power swords, capable of gliding through all but the toughest armour with ease. Wielded only by the most nimble amongst a species renowned for their grace and speed, these blades become a deadly wall of glittering steel. When wielded as a pair by a character with an Agility bonus of 5 or more, Mirrorswords reduce any penalties for dual wielding melee weapons by 10, to a maximum of +0. Their balance and design make them ideal for defence as well as attack, adding an additional +10 bonus to parry, for a total of +20, so long as these swords are wielded as a pair. An Acquisition test to obtain Mirrorswords is always for a matched pair.",
-   "chars": 719
+   "chars": 719,
+   "categories": []
   },
   {
    "table": 8,
@@ -503,7 +642,8 @@
    "page": 57,
    "heading": "dArk eldAr sCIssorhAnd",
    "text": "Resembling a pair of surgical shears, Scissorhands are most commonly wielded by the Haemonculi sometimes encountered alongside Dark Eldar raiders during their attacks. Each talon is impregnated with a variety of potent venoms and toxins, all of them capable of inflicting terrible, debilitating pain. The slightest cut from any of these blades is sufficient to deliver an agonising dose of poison, and thus the number of blades allows a deft wielder to incapacitate a victim quickly. The toxins delivered by Scissorhands are carefully engineered to overwhelm a creature of any species with pain and delirium, rather than kill. Anyone taking damage from a Scissorhand, after reductions for Toughness and Armour, must make a Toughness Test with a –5 penalty for every point of damage inflicted. Success indicates that there is no further effect from the weapon. Failure causes the victim to be stunned for one round, and suffer a level of Fatigue for every degree of failure.",
-   "chars": 973
+   "chars": 973,
+   "categories": []
   },
   {
    "table": 8,
@@ -516,7 +656,8 @@
    "page": 57,
    "heading": "nAdueshI twInblAde",
    "text": "Long, slender blades constructed from unknown, lightweight alloys, the outer casing of these non-STC swords conceals a pair of chains mounting serrated blades far finer than the hooked teeth of an Imperial chain weapon. Running in opposite directions, these razor-sharp blades slice and tear anything caught between them. Though less effective against armour, Twinblades cut more swiftly and cleanly through flesh and bone. Although they are found on Naduesh, they are far beyond the local population’s ability to produce, apparently relics of Naduesh’s bygone and far more advanced ages.",
-   "chars": 588
+   "chars": 588,
+   "categories": []
   },
   {
    "table": 8,
@@ -529,7 +670,8 @@
    "page": 57,
    "heading": "stryxIs AetherlAsh",
    "text": "Crafted from the same warp-based technology used in many Stryxis weapons, an Aetherlash appears as nothing more than a short handle of blue-grey metal, grown rather than manufactured. When activated, however, a metres-long stream of flickering, iridescent mist lashes out, striking like a whip yet passing through any matter it touches. Where it strikes the living, they recoil as if wounded, yet no mark is left behind. However, this stream of mist-like energy is quite fragile when pitted against psychic barriers and blanks, shutting down for days when coming into contact with them. Why this happens is a matter of much speculation. This whip will not damage non–living items and machines, or any creature with the Daemonic Trait or the Machine Trait (5+). The blade is unaffected by the armour of the target or its Toughness, though the Strength bonus of the wielder is not added into the damage as it is with other melee weapons. Should the blade come into contact with hexagrammic wards, untouchables, or similar psychic barriers (such as a ship’s Gellar Field), then the blade will flicker and dissipate, remaining inactive for 1d10 days.",
-   "chars": 1146
+   "chars": 1146,
+   "categories": []
   },
   {
    "table": 8,
@@ -542,7 +684,8 @@
    "page": 57,
    "heading": "stryxIs CurseblAde",
    "text": "Seemingly grown from a dark blue-grey metal, these strangelycurved blades are only slightly longer than a man’s forearm, and seem to hum with a distant, atonal noise. Designed to be clutched in the slender talons of a Stryxis, they do not sit easily in human hands, never resting comfortably as if rebelling from the foreign grip. So-called ‘Curseblades’ have a vile reputation, entwined with the unsettling reputation of the Stryxis themselves. Those who are wounded by these blades are believed to suffer a wound to the soul as well as to the body, sapping the will to fight and leaving a scarred and fractured mind. How much of this is truth and how much is fearful speculation remains unknown. Anyone wounded by a Curseblade must pass a Challenging (+0) Willpower Test or suffer a level of Fatigue, and gain 1d5 Insanity Points for every degree of failure.",
-   "chars": 860
+   "chars": 860,
+   "categories": []
   },
   {
    "table": 8,
@@ -555,7 +698,8 @@
    "page": 57,
    "heading": "ZAythAn wArblAde",
    "text": "Large and deadly chainblades, these two-handed swords are wreathed with a flickering power field that significantly increases their effectiveness. Favoured by the greatest clan warriors of the city-engines of Zayth, these weapons are relics of a lost age, and bear a resemblance to a number of advanced chainblades from the very earliest days of the Imperium, fuelling theories amongst Explorators of the ‘synchronism of the holy mechanism’ and ‘convergent design’. This weapon requires two hands to wield.",
-   "chars": 506
+   "chars": 506,
+   "categories": []
   },
   {
    "table": 9,
@@ -569,6 +713,13 @@
    "heading": "stunsphere",
    "text": "Designed to be thrown, these dense metal spheres are the size of a human fist, and contain a shock generator designed to discharge at the moment of impact. These devices are of unknown origin, their appearance in the hands of weapons traders across the Expanse and within the Calixis Sector a mystery to all. No obvious maker’s marks adorn their surface, nor is there any obvious way to access their internal components—only a featureless metal shell that remains unblemished and unmarred by any outside force, and seems to generate a charge from no obvious power source. Stranger still, these spheres seem capable of discerning the difference between contact with a wielder and contact with a target, refusing to discharge until thrown. Stunspheres are reusable, taking only a few moments to recharge after use. Actually reusing them requires collecting the thrown spheres, however. This weapon’s Shocking Quality takes effect even if it does not deal damage. If the target fails his Toughness Test, he is stunned for one Round, plus one Round for every Degree he fails the Toughness Test by.",
    "chars": 1093,
+   "categories": [
+    {
+     "heading": "shoCk WeAPons",
+     "page": 57,
+     "text": "It is not always preferable to slay one’s victims; just as often it is useful to capture them alive or merely to spare them, that their testimony may spread fear and discord. Shock weapons, discharging pulses of disruptive energy that render living beings insensible, are perfect for this purpose."
+    }
+   ],
    "category_heading": "shoCk WeAPons",
    "category_page": 57,
    "category_text": "It is not always preferable to slay one’s victims; just as often it is useful to capture them alive or merely to spare them, that their testimony may spread fear and discord. Shock weapons, discharging pulses of disruptive energy that render living beings insensible, are perfect for this purpose."
@@ -585,6 +736,13 @@
    "heading": "shoCknet",
    "text": "A fairly basic shock weapon, a Shocknet consists of thin, flexible metal wires woven together and fitted with a shock generator. Designed to discharge a few seconds after being triggered, a shocknet can be thrown over a target, ensnaring and subduing it quickly. Shocknets are favoured by hunters of all kinds for their simplicity and ease of use. This weapon’s Shocking Quality takes effect even if it does not deal damage. If the target fails his Toughness Test, he is stunned for one Round, plus one Round for every Degree he fails the Toughness Test by.",
    "chars": 557,
+   "categories": [
+    {
+     "heading": "shoCk WeAPons",
+     "page": 57,
+     "text": "It is not always preferable to slay one’s victims; just as often it is useful to capture them alive or merely to spare them, that their testimony may spread fear and discord. Shock weapons, discharging pulses of disruptive energy that render living beings insensible, are perfect for this purpose."
+    }
+   ],
    "category_heading": "shoCk WeAPons",
    "category_page": 57,
    "category_text": "It is not always preferable to slay one’s victims; just as often it is useful to capture them alive or merely to spare them, that their testimony may spread fear and discord. Shock weapons, discharging pulses of disruptive energy that render living beings insensible, are perfect for this purpose."
@@ -600,7 +758,8 @@
    "page": 58,
    "heading": "CounterfeIt xenos weApon",
    "text": "The work of aliens is looked upon by some with envy, rather than the scorn the Imperium would prefer. Because of the scarcity of alien weapons, those who regard them with greed must often satisfy themselves with copies of human manufacture, inferior to the exotic and blasphemous technologies that make the originals so deadly. The more scarce and sophisticated a weapon, the more lacking the counterfeit version will be. All counterfeit xenos weapons have one or more of the penalties listed below, dependent on their normal availability rating. Very Rare weapons suffer one penalty, Extremely Rare weapons suffer two penalties, Near Unique weapons suffer three penalties,",
-   "chars": 673
+   "chars": 673,
+   "categories": []
   },
   {
    "table": 10,
@@ -613,7 +772,8 @@
    "page": 58,
    "heading": "loyAlty spIrIt",
    "text": "The gun’s spirit rebels against those who attempt to wield it, save for its one true owner. Arcane nomen-augurs use a variety of means to discern the wielder’s identity, allowing the spirit to choose whether or not it will operate for the current wielder. While many legitimate examples of weapons with loyalty spirits exist, numerous crude versions adorn the weapons of pirate-lords and similarly paranoid men, and alien species such as the Eldar are known to employ similar technologies on some of their weapons. The simplest of these devices are controlled by a vox receiver or dermiprint, using the wielder’s voice commands or the shapes on the skin of their hand to identify them. More advanced versions sample the wielder’s genes to determine his identity, or even commune with the spirits of the wielder’s powered armour to glean this information. The rarest and most advanced use methods that defy easy explanation, the result of technologies long lost to the Imperium. They simply know when their master wields them. Whatever the method, the end result is the same—the weapon will not function in the hands of any but the weapon’s owner. Bypassing them requires a Difficult (–10) Tech Use Test or Hard (–20) Security Test, with the tests gaining an additional –10 penalty for each additional Availability Level beyond Scarce (vox), so dermiprint Loyalty Spirits would impose an additional –10, while genelock Loyalty Spirits would impose an additional –20. Arcane loyalty spirits cannot be bypassed. Upgrades: Any non-Primitive ranged weapon. This upgrade can only be applied to a Xenos weapon by characters from the species that made the weapon.",
-   "chars": 1655
+   "chars": 1655,
+   "categories": []
   },
   {
    "table": 10,
@@ -626,7 +786,8 @@
    "page": 58,
    "heading": "loyAlty spIrIt",
    "text": "The gun’s spirit rebels against those who attempt to wield it, save for its one true owner. Arcane nomen-augurs use a variety of means to discern the wielder’s identity, allowing the spirit to choose whether or not it will operate for the current wielder. While many legitimate examples of weapons with loyalty spirits exist, numerous crude versions adorn the weapons of pirate-lords and similarly paranoid men, and alien species such as the Eldar are known to employ similar technologies on some of their weapons. The simplest of these devices are controlled by a vox receiver or dermiprint, using the wielder’s voice commands or the shapes on the skin of their hand to identify them. More advanced versions sample the wielder’s genes to determine his identity, or even commune with the spirits of the wielder’s powered armour to glean this information. The rarest and most advanced use methods that defy easy explanation, the result of technologies long lost to the Imperium. They simply know when their master wields them. Whatever the method, the end result is the same—the weapon will not function in the hands of any but the weapon’s owner. Bypassing them requires a Difficult (–10) Tech Use Test or Hard (–20) Security Test, with the tests gaining an additional –10 penalty for each additional Availability Level beyond Scarce (vox), so dermiprint Loyalty Spirits would impose an additional –10, while genelock Loyalty Spirits would impose an additional –20. Arcane loyalty spirits cannot be bypassed. Upgrades: Any non-Primitive ranged weapon. This upgrade can only be applied to a Xenos weapon by characters from the species that made the weapon.",
-   "chars": 1655
+   "chars": 1655,
+   "categories": []
   },
   {
    "table": 10,
@@ -639,7 +800,8 @@
    "page": 58,
    "heading": "loyAlty spIrIt",
    "text": "The gun’s spirit rebels against those who attempt to wield it, save for its one true owner. Arcane nomen-augurs use a variety of means to discern the wielder’s identity, allowing the spirit to choose whether or not it will operate for the current wielder. While many legitimate examples of weapons with loyalty spirits exist, numerous crude versions adorn the weapons of pirate-lords and similarly paranoid men, and alien species such as the Eldar are known to employ similar technologies on some of their weapons. The simplest of these devices are controlled by a vox receiver or dermiprint, using the wielder’s voice commands or the shapes on the skin of their hand to identify them. More advanced versions sample the wielder’s genes to determine his identity, or even commune with the spirits of the wielder’s powered armour to glean this information. The rarest and most advanced use methods that defy easy explanation, the result of technologies long lost to the Imperium. They simply know when their master wields them. Whatever the method, the end result is the same—the weapon will not function in the hands of any but the weapon’s owner. Bypassing them requires a Difficult (–10) Tech Use Test or Hard (–20) Security Test, with the tests gaining an additional –10 penalty for each additional Availability Level beyond Scarce (vox), so dermiprint Loyalty Spirits would impose an additional –10, while genelock Loyalty Spirits would impose an additional –20. Arcane loyalty spirits cannot be bypassed. Upgrades: Any non-Primitive ranged weapon. This upgrade can only be applied to a Xenos weapon by characters from the species that made the weapon.",
-   "chars": 1655
+   "chars": 1655,
+   "categories": []
   },
   {
    "table": 10,
@@ -652,7 +814,8 @@
    "page": 58,
    "heading": "loyAlty spIrIt",
    "text": "The gun’s spirit rebels against those who attempt to wield it, save for its one true owner. Arcane nomen-augurs use a variety of means to discern the wielder’s identity, allowing the spirit to choose whether or not it will operate for the current wielder. While many legitimate examples of weapons with loyalty spirits exist, numerous crude versions adorn the weapons of pirate-lords and similarly paranoid men, and alien species such as the Eldar are known to employ similar technologies on some of their weapons. The simplest of these devices are controlled by a vox receiver or dermiprint, using the wielder’s voice commands or the shapes on the skin of their hand to identify them. More advanced versions sample the wielder’s genes to determine his identity, or even commune with the spirits of the wielder’s powered armour to glean this information. The rarest and most advanced use methods that defy easy explanation, the result of technologies long lost to the Imperium. They simply know when their master wields them. Whatever the method, the end result is the same—the weapon will not function in the hands of any but the weapon’s owner. Bypassing them requires a Difficult (–10) Tech Use Test or Hard (–20) Security Test, with the tests gaining an additional –10 penalty for each additional Availability Level beyond Scarce (vox), so dermiprint Loyalty Spirits would impose an additional –10, while genelock Loyalty Spirits would impose an additional –20. Arcane loyalty spirits cannot be bypassed. Upgrades: Any non-Primitive ranged weapon. This upgrade can only be applied to a Xenos weapon by characters from the species that made the weapon.",
-   "chars": 1655
+   "chars": 1655,
+   "categories": []
   },
   {
    "table": 10,
@@ -665,7 +828,8 @@
    "page": 58,
    "heading": "MAgleV IMpeller",
    "text": "Thanks to technologies no longer commonplace on such small devices, these projectile weapons are not reliant on the chemical reactions that normally propel bullets and shells, instead using powerful magnetic fields to hurl projectiles at great speed. The Adeptus Mechanicus Magos of the Lathes are scornful of those who attempt to create such weapons without the guidance of STC designs, condemning these artificers as hereteks and confiscating the devices they create. However, certain agents of the Disciples of Thule eagerly seek out these items, uncaring that their actions contradict their nominal superiors. This upgrade increases the range of the weapon by +10 metres, and adds +1 to the weapon’s damage. However, due to the weapon’s power consumption, it requires a charge pack that must be frequently replaced, adding an additional Full Action to the weapon’s reload time. Upgrades: Any Solid Projectile weapon.",
-   "chars": 920
+   "chars": 920,
+   "categories": []
   },
   {
    "table": 10,
@@ -678,7 +842,8 @@
    "page": 59,
    "heading": "MICro",
    "text": "Extremely small examples of conventional weaponry, these devices are beyond the skills of all but the most talented artisan to create, be they sanctioned or heretical. Allowing a pistol-sized weapon to unleash firepower equivalent to a rifle, such technology is desired by warriors in either side of the law. This upgrade reduces the range and weight of the weapon to one-quarter its normal value, but also reduces the damage by 2. In addition, a Basic-class weapon with this upgrade becomes a Pistol-class weapon instead, and weapons with this upgrade instead impose a –30 penalty on all relevant tests to find them if concealed. However, the reduced size of the ammunition used makes it far more difficult to obtain, increasing the Rarity of the ammunition by two steps (Rare would become Extremely Rare, for example). Upgrades: Any Pistol or Basic Las, Solid Projectile, Flame, Bolt or Plasma weapon.",
-   "chars": 903
+   "chars": 903,
+   "categories": []
   },
   {
    "table": 10,
@@ -691,7 +856,8 @@
    "page": 59,
    "heading": "Mono-sIght",
    "text": "A mono-sight consists of an augmetic monocle connected by a thick cable to a pict-thief attached in place of a weapon’s sight. This device allows a warrior to fire his weapon without exposing himself to enemy fire, using the pict-thief to aim from the weapon’s perspective. A character using a mono-sight may aim and fire at a target that he cannot directly see with his own eyes by using the pict-thief. It requires at least a half action Aim in order to benefit from this sight. Upgrades: Any Basic-class Las, Solid Projectile, Bolt, Primitive or Plasma weapon. A monosight counts as a sight and a gun can only have one sight.",
-   "chars": 628
+   "chars": 628,
+   "categories": []
   },
   {
    "table": 10,
@@ -704,7 +870,8 @@
    "page": 59,
    "heading": "pIstol grIp",
    "text": "A fairly ubiquitous upgrade, this simply modifies a weapon to add an extra (or ‘pistol’) grip to a Basic ranged weapon. This allows the weapon to be wielded in one hand without suffering the usual –20 penalty. However, when wielding a Basic weapon with a pistol grip one-handed, the weapon’s range is halved. Note that the weapon can still be wielded two-handed without the penalty. The GM has final say as to what weapons can benefit from a pistol grip. However, certain Basic weapons that are either particularly heavy (such as melta weapons and plasma weapons) or particularly unwieldy (such as a long-las or sniper rifle) are not able to be wielded one-handed even with a pistol grip, though they certainly may have one for aesthetic purposes.",
-   "chars": 747
+   "chars": 747,
+   "categories": []
   },
   {
    "table": 10,
@@ -717,7 +884,8 @@
    "page": 59,
    "heading": "pyre-lAnCe noZZle",
    "text": "An adaptation to the nozzle of the weapon, this upgrade focuses and contains the blast of heat more tightly, allowing it to affect targets much farther away. However, the process is inefficient, requiring much more fuel to generate the same effect. The weapon gains +10 metres range, but halves its clip size. Upgrades: Any Melta weapon.",
-   "chars": 337
+   "chars": 337,
+   "categories": []
   },
   {
    "table": 10,
@@ -730,7 +898,8 @@
    "page": 59,
    "heading": "rAngefInder",
    "text": "The sophisticated targeting cogitator built into this advanced telescopic sight can swiftly determine the distance to a target and assist the wielder’s aim accordingly, allowing him to hit targets much farther away than would normally be possible. A weapon using a rangefinder ignores the normal penalties for long and extreme range, and may fire at targets up to five times the weapon’s listed range away, counting targets at such distances as being at Extreme Range. This requires that the shooter spends a Full Action to Aim. Upgrades: Any Basic-class Las, Solid Projectile, Bolt, Primitive or Plasma weapon. A Rangefinder counts as a sight and a gun can only have one sight.",
-   "chars": 678
+   "chars": 678,
+   "categories": []
   },
   {
    "table": 10,
@@ -743,7 +912,8 @@
    "page": 59,
    "heading": "stAbIlIser hArness",
    "text": "This powered, articulated metal arm extends from a bulky and awkward harness, supporting a weapon’s weight and spreading it across the wielder’s body. The harness is difficult to move around in, and difficult to remove. Often used as a cheap alternative to the extremely rare suspensors, they allow warriors to wield heavy weaponry with some degree of mobility, and prevent them from being easily disarmed. When using a weapon affixed to a stabiliser harness, the operator counts as having the Bulging Biceps talent, regardless of whether they meet the prerequisite, and cannot be disarmed. However, the operator also suffers a –10 penalty on all movement-related tests while the harness is worn. Upgrades: Any Heavy weapon.",
-   "chars": 724
+   "chars": 724,
+   "categories": []
   },
   {
    "table": 10,
@@ -756,7 +926,8 @@
    "page": 59,
    "heading": "stArflAre Vents",
    "text": "These dangerous modifications alter the muzzles of plasma weapons, lessening the magnetic containment that allows coherent bolts of plasma to form. Instead, these weapons project short, intense jets of superheated, ionised gas, operating in a",
-   "chars": 242
+   "chars": 242,
+   "categories": []
   },
   {
    "table": 10,
@@ -769,7 +940,8 @@
    "page": 61,
    "heading": "whIsper-bolt dIsChArger",
    "text": "As many Imperial Guardsmen are quick to attest, one of the greatest difficulties of using las-weapons is their visibility. Where projectile weapons can have their report dampened with relative ease, the distinctive luminescence and familiar crack of a lasgun are not so easily concealed. The mercenary Whisper-bolt weapons require a replacement for the emitters in the barrel, discharging las-blasts that are all but invisible and which create a far less noticeable sound. Perception-based Tests to notice shots made from a las weapon with this upgrade suffer an additional –20 penalty, and can only be attempted at half the normal distance. However, the necessary changes mean that the discharges are less intense and less deadly, reducing the weapon’s damage by 1. Upgrades: Any Pistol- or Basic-class Las weapon.",
-   "chars": 815
+   "chars": 815,
+   "categories": []
   },
   {
    "table": 11,
@@ -782,7 +954,8 @@
    "page": 51,
    "heading": "Bolt WeAPons",
    "text": "Bolt weapons have long had a legendary reputation amongst the peoples of the Imperium, echoing back to the ancient days of the Great Crusade. For this reason, alongside the loud and brutal effects of the weapon, Bolt weapons are highly prized and imitations of this holy design command a hefty price, in spite of their lessthan-glorious reputation.",
-   "chars": 348
+   "chars": 348,
+   "categories": []
   },
   {
    "table": 11,
@@ -795,7 +968,8 @@
    "page": 61,
    "heading": "fleChette shells",
    "text": "Rather than the conventional payload of dense metal shot, these shotgun shells instead contain bundles of fin-stabilised",
-   "chars": 120
+   "chars": 120,
+   "categories": []
   },
   {
    "table": 11,
@@ -808,7 +982,8 @@
    "page": 61,
    "heading": "fleChette shells",
    "text": "Rather than the conventional payload of dense metal shot, these shotgun shells instead contain bundles of fin-stabilised",
-   "chars": 120
+   "chars": 120,
+   "categories": []
   },
   {
    "table": 11,
@@ -821,7 +996,8 @@
    "page": 61,
    "heading": "fyCelIne-tIpped rounds",
    "text": "Difficult to manufacture, these bullets contain a small quantity of Fyceline, an explosive commonly used by the Imperial Guard, and are designed to detonate upon impact with a target. On smaller weapons, the tiny quantities have only a minor effect, but on the largest weapons, the increased lethality is particularly noticeable. Effect: The weapon’s damage type is changed to Explosive, and the weapon gains a damage bonus determined by its Class. Pistol-class weapons gain no bonus, Basicclass weapons increase their damage by 1, and Heavy-class weapons increase their damage by 3. Used With: Autoguns, autopistols, hand cannons, heavy stubbers, naval pistols, stub automatics and stub revolvers.",
-   "chars": 698
+   "chars": 698,
+   "categories": []
   },
   {
    "table": 11,
@@ -834,7 +1010,8 @@
    "page": 61,
    "heading": "gAs rounds",
    "text": "Replacing the conventional payload with a small capsule of compressed gas, these shells are designed to replicate the effects of larger gas grenades, allowing shotgun users to deploy debilitating or obscuring clouds of vapour at a distance without the need for a grenade launcher. The resultant clouds are smaller, as the shells can only contain a small quantity of gas. Effect: Instead of dealing normal damage, the shell’s effects are identical to those of Blind, Hallucinogen, Bloodfire, Choke, Stunner, Toxin or Scare grenades, though they only affect the target hit. Rules for Bloodfire, Choke, Stunner and Toxin grenades can be found in InTo The SToRm. Gas Rounds have the same Availability as the grenades whose effects they replicate. Used With: Shotguns (all kinds).",
-   "chars": 775
+   "chars": 775,
+   "categories": []
   },
   {
    "table": 11,
@@ -847,7 +1024,8 @@
    "page": 61,
    "heading": "MICro-blAst needles",
    "text": "An exceedingly rare creation, these tiny needles contain miniature explosive charges, which detonate a split second after they embed themselves in the target’s flesh. Some assassins prefer the explosive impact of these needles to the toxic payload of conventional needles, particularly against more resilient targets that may not be as easily felled by envenomed darts. Effect: When loaded with micro-blast needles, a Dartcaster, Needle Pistol, or Needle Rifle loses the Toxic quality, but increases its damage by 4, changes the damage type to Explosive, and gains the Tearing quality. Used With: Dartcasters, Needle Pistols and Needle Rifles.",
-   "chars": 643
+   "chars": 643,
+   "categories": []
   },
   {
    "table": 11,
@@ -860,7 +1038,8 @@
    "page": 61,
    "heading": "InCendIAry rounds",
    "text": "These rounds are tipped with tiny quantities of hot-burning material that ignites as they fly towards the target. The heat can cause serious burns on a target, igniting flammable materials. Effect: When loaded with incendiary rounds, the weapon’s damage type changes to Energy. Used With: Stub revolvers, stub automatics, hand cannons, autopistols, and autoguns.",
-   "chars": 362
+   "chars": 362,
+   "categories": []
   },
   {
    "table": 11,
@@ -874,9 +1053,7 @@
    "heading": "shrIeker AMMunItIon",
    "text": "These barbed crystalline discs are hollow and filled with a virulent genetic toxin that turns a victim’s biochemistry against itself explosively. The ammunition gets its name from the harrowing noise the discs produce as air is dragged into the poison reservoir to replace the toxin as it floods into the target’s body. The toxin subverts the victim’s genetics, defiling tissues and causing organs to fail spectacularly. The resultant damage often causes the victim to detonate, spraying tainted blood and viscera everywhere—something quite distressing for his allies. Effect: The shot is considered to have the Toxic quality, with the following change: if the Toughness Test is failed, the weapon deals 3d10 Explosive damage. When using Shrieker Ammunition, all RoFs of the weapon (except single shot) are halved (so RoF –/–/6 would become –/–/3) Used With: Shuriken Cannons.",
    "chars": 876,
-   "category_heading": "shrIeker AMMunItIon",
-   "category_page": 62,
-   "category_text": "These barbed crystalline discs are hollow and filled with a virulent genetic toxin that turns a victim’s biochemistry against itself explosively. The ammunition gets its name from the harrowing noise the discs produce as air is dragged into the poison reservoir to replace the toxin as it floods into the target’s body. The toxin subverts the victim’s genetics, defiling tissues and causing organs to fail spectacularly. The resultant damage often causes the victim to detonate, spraying tainted blood and viscera everywhere—something quite distressing for his allies. Effect: The shot is considered to have the Toxic quality, with the following change: if the Toughness Test is failed, the weapon deals 3d10 Explosive damage. When using Shrieker Ammunition, all RoFs of the weapon (except single shot) are halved (so RoF –/–/6 would become –/–/3) Used With: Shuriken Cannons."
+   "categories": []
   },
   {
    "table": 11,
@@ -889,7 +1066,8 @@
    "page": 62,
    "heading": "solId slugs",
    "text": "Perhaps the most common alternate form of shotgun ammunition, a solid slug is literally just a solid lump of dense metal. While not quite as devastating at extremely close ranges, the slugs pack a considerable punch and are more effective at longer ranges than the normal cloud of shot. Effect: Shotguns loaded with solid slugs lose the Scatter quality, and increase Damage by 1 and Pen by 2. Used With: Shotguns (all kinds).",
-   "chars": 425
+   "chars": 425,
+   "categories": []
   },
   {
    "table": 11,
@@ -902,7 +1080,8 @@
    "page": 62,
    "heading": "stun shells",
    "text": "Used by some enforcers, Arbitrators, bounty hunters and game hunters to subdue targets rather than kill them, these shells contain a small, single-use shock generator connected to a collection of sharp metal prongs. The shell discharges into an enemy struck, expending its entire charge in one go. Effect: Shotguns loaded with stun shells lose the Scatter quality, but gain the Shocking quality. Used With: Shotguns (all kinds).",
-   "chars": 428
+   "chars": 428,
+   "categories": []
   },
   {
    "table": 11,
@@ -915,7 +1094,8 @@
    "page": 62,
    "heading": "toxIn-sAturAted proMethIuM",
    "text": "Dangerous toxic chemicals are mixed with weapons-grade promethium, intended to burn off and produce noxious fumes when a weapon filled with such fuel fires. These fumes are often as deadly as the flames themselves. Flamers loaded with this fuel are frequently used to scour the lower decks of starships of the vermin that often come to infest them, but they are commonly turned against enemies by ruthless armsmen and pirates. Effect: Flame weapons loaded with this fuel gain the Toxic quality. Used With: All Flame weapons.",
-   "chars": 524
+   "chars": 524,
+   "categories": []
   },
   {
    "table": 12,
@@ -928,7 +1108,8 @@
    "page": 62,
    "heading": "AugMetIC engIne-plAte",
    "text": "This armour is primarily used to protect against the hostile environments and physical hazards of a starship’s enginarium, though more martially minded Tech-Priests serving aboard the Navy patrol vessels in the Koronus Expanse have been known to repurpose suits to serve in combat. While hardly designed for agility, engine-plate is extremely resilient, being composed of heavy ceramite-bonded plasteel plating over thick layers of vulcanised rubber and flak-weave. Augmetic engine-plate is environmentally sealed and proof against vacuum, toxic or corrosive environments, underwater and most other atmospheric conditions, keeping the wearer alive through a large, reliable rebreather system that lasts for a little over eight hours before the air tanks require refilling. These suits also contain an internal micro-vox, mag-boots and a photo-visor. The bulk and rigid construction of the suit is a hindrance to movement, imposing a –10 penalty to the wearer’s Agility for all purposes, and a further –10 penalty on all tests reliant on fine manipulation using the gauntlets. However, the thick, heat-resistant layers of the suit means the wearer is immune to Flame weapons, counts as AP 10 against other Energy weapons, and gains a +30 to any tests made to resist adverse environmental conditions such as extreme heat or cold.",
-   "chars": 1327
+   "chars": 1327,
+   "categories": []
   },
   {
    "table": 12,
@@ -941,7 +1122,8 @@
    "page": 63,
    "heading": "Mesh-weAVe ClothIng",
    "text": "Favoured by the wealthy and paranoid, as well as any others who must keep up a particular appearance without leaving themselves completely vulnerable, mesh-woven clothing is extremely expensive and difficult to obtain. There are perhaps only a dozen individuals in the entire Calixis Sector, and maybe only two in the Koronus Expanse, whose skills allow them to craft clothing which is both protective and sophisticated. However, the armour is virtually undetectable by conventional methods, the mesh layers so perfectly concealed that they escape the notice of all but the most vigilant of observers. The finest and most extravagant of mesh-woven clothes are believed to incorporate elements of mesh armour salvaged from the bodies of Eldar warriors, the armour being extraordinarily lightweight and almost as fine as silk, and thus easily added to fine clothing without looking particularly out of place. Such items, as well as being extremely expensive and difficult to acquire, are deemed heretical for their inclusion of xenos craftsmanship.",
-   "chars": 1046
+   "chars": 1046,
+   "categories": []
   },
   {
    "table": 12,
@@ -954,7 +1136,8 @@
    "page": 63,
    "heading": "pressure CArApACe",
    "text": "Designed for the rigours of ship-to-ship combat, a pressure carapace is armour first and a voidsuit second. Constructed from lightweight ceramite plating over a thin, multilayered, sealed undersuit, pressure carapace is not really designed to protect from the hazards of the void long-term, instead serving more as an incidental safeguard against accidental exposure. Adeptus Arbites boarding parties, such as those serving as part of the Calixis Sector’s Precinct Astra, tend to employ suits of pressure carapace during their raids upon illegal shipping, though they are far from the only organisation to use this type of armour. Given their intended use, suits of pressure carapace are somewhat resistant to the normal tears and punctures that are a hazard in vacuum combat. Against any attack that would normally cause a suit puncture, roll 1d10—on a 6+, the suit’s construction holds up and no puncture is caused. Higher-quality versions of the armour contain an exotic fluid layer that swiftly welds shut any breaches in the suit. A Good or Best craftsmanship suit of pressure carapace cannot suffer from breaches or punctures.",
-   "chars": 1132
+   "chars": 1132,
+   "categories": []
   },
   {
    "table": 12,
@@ -967,7 +1150,8 @@
    "page": 62,
    "heading": "footfAll-pAttern VoIdsuIt",
    "text": "As with many other items dubbed ‘Footfall-pattern’, these voidsuits are not truly a singular design, but rather are each unique items created to broadly similar specifications, the product of various unsanctioned artificers and heretic manufactories on worlds, stations and vessels within the Koronus Expanse. Unlike many such illicit creations, Footfall-pattern voidsuits are of remarkably high quality, the explorers and colonists of the Expanse being extremely familiar with the dangers of the void, and thus less-than-willing to risk themselves with creations of uncertain protective value. Less cumbersome than the widely-used Selenite-pattern, it provides somewhat less protection from hazards, but is more comfortable to wear for long periods of time, such that many voidmen wear the main body of the suit as",
-   "chars": 815
+   "chars": 815,
+   "categories": []
   },
   {
    "table": 12,
@@ -981,9 +1165,7 @@
    "heading": "xenos ChItIn ArMour",
    "text": "Extremely rare and utterly blasphemous, this carefully-wrought armour is composed of pieces of the chitinous exoskeleton of Tyranid creatures. Given the scarcity of Tyranids within the Calixis Sector and Koronus Expanse, obtaining the materials is difficult, but the resilience of their carapace, and the chance to own something so rare and distinctive is often incentive enough for well-connected pirates and ne’er-dowells. Recently, however, this jet-black or dark blue armour has shown up more often, reportedly smuggled from distant locations by several Rogue Traders with ties to the Imperial Navy. The Inquisition is quite eager to find these individuals, and learn the source of these sales. Tyranid chitin is roughly as protective as flak or light carapace armour. Owning a suit of xenos chitin armour is considered to be a heresy, and consequently will attract unfavourable attention from the Inquisition, Adeptus Arbites, Ecclesiarchy and others besides. In the Calixis Sector, the Inquisition may take special, and likely fatal, interest in those who wear such armour.",
    "chars": 1079,
-   "category_heading": "xenos ChItIn ArMour",
-   "category_page": 63,
-   "category_text": "Extremely rare and utterly blasphemous, this carefully-wrought armour is composed of pieces of the chitinous exoskeleton of Tyranid creatures. Given the scarcity of Tyranids within the Calixis Sector and Koronus Expanse, obtaining the materials is difficult, but the resilience of their carapace, and the chance to own something so rare and distinctive is often incentive enough for well-connected pirates and ne’er-dowells. Recently, however, this jet-black or dark blue armour has shown up more often, reportedly smuggled from distant locations by several Rogue Traders with ties to the Imperial Navy. The Inquisition is quite eager to find these individuals, and learn the source of these sales. Tyranid chitin is roughly as protective as flak or light carapace armour. Owning a suit of xenos chitin armour is considered to be a heresy, and consequently will attract unfavourable attention from the Inquisition, Adeptus Arbites, Ecclesiarchy and others besides. In the Calixis Sector, the Inquisition may take special, and likely fatal, interest in those who wear such armour."
+   "categories": []
   },
   {
    "table": 13,
@@ -997,9 +1179,7 @@
    "heading": "bArrAge (drug)",
    "text": "A particularly nasty combat drug favoured by the mercenary slavers of the Korath Combine (although not so popular amongst their indentured soldiers), Barrage has extremely nasty side-effects. It bombards the user’s metabolism with chemicals that enhance muscle strength, pain tolerance and sensory acuity, bolstering them considerably. However, the strain these chemicals place upon the body damages the same functions it enhances with each use. A single dose of Barrage grants the user the Unnatural Perception (x2), Unnatural Strength (x2) and Unnatural Toughness (x2) talents for 1d5 rounds. However, each round the user is under the effects of the drug, the user permanently loses 1 point from each of Strength, Toughness and Perception.",
    "chars": 741,
-   "category_heading": "bArrAge (drug)",
-   "category_page": 67,
-   "category_text": "A particularly nasty combat drug favoured by the mercenary slavers of the Korath Combine (although not so popular amongst their indentured soldiers), Barrage has extremely nasty side-effects. It bombards the user’s metabolism with chemicals that enhance muscle strength, pain tolerance and sensory acuity, bolstering them considerably. However, the strain these chemicals place upon the body damages the same functions it enhances with each use. A single dose of Barrage grants the user the Unnatural Perception (x2), Unnatural Strength (x2) and Unnatural Toughness (x2) talents for 1d5 rounds. However, each round the user is under the effects of the drug, the user permanently loses 1 point from each of Strength, Toughness and Perception."
+   "categories": []
   },
   {
    "table": 13,
@@ -1008,7 +1188,8 @@
    "kind": "gear",
    "table_page": 68,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 13,
@@ -1022,9 +1203,7 @@
    "heading": "geIst (drug)",
    "text": "A psycho-reactive compound derived from ghostfire pollen harvested on Iocanthos and combined with a pre-existing psycho-active drug known as Spook, Geist is known for its ability to boost the powers of psykers. Geist is extraordinarily dangerous when used on non-psykers, who lack the necessary",
    "chars": 294,
-   "category_heading": "geIst (drug)",
-   "category_page": 67,
-   "category_text": "A psycho-reactive compound derived from ghostfire pollen harvested on Iocanthos and combined with a pre-existing psycho-active drug known as Spook, Geist is known for its ability to boost the powers of psykers. Geist is extraordinarily dangerous when used on non-psykers, who lack the necessary"
+   "categories": []
   },
   {
    "table": 13,
@@ -1037,7 +1216,8 @@
    "page": 68,
    "heading": "glIMMer",
    "text": "A particularly unusual narcotic, Glimmer is a mildly toxic substance which seems to have no other discernible effects when injected, inhaled or ingested. However, when light is filtered through a small quantity of this orange-red fluid, it induces a state of extreme relaxation and apparent intoxication upon any who are exposed to the light. The chemical dries up after a few moments of exposure to bright light, but the resultant luminescence lingers for far longer. Most users are known to share the drug, setting up mirrored rooms and loading glass filters filled with the fluid into the front of glow-lamps. The diffuse ruddy glow of these rooms leaves its occupants in a dreamlike state for around an hour after initial exposure. Addicts often go a step further, applying the substance as eye-drops and taking in the filtered light directly, experiencing the effects far more swiftly and more strongly. Those who use in this way soon become blind, as the substance damages their eyes beyond repair. Using Glimmer imposes a –1d10 penalty to Perception and Willpower for about an hour, and users must make a Challenging (+0) Toughness Test or become unconscious (fall asleep). Nobody is entirely certain of where Glimmer comes from; it simply appeared on the black markets on several worlds about five years ago, proving to be particularly popular amongst the light-obsessed nobles of Scintilla. Rumours persist that vast lakes of the substance exist on a world deep in the Koronus Expanse, under the faint light of an old and dying star. Of similar concern is the fact that the drug seems to have no discernible effects on any creatures except humans.",
-   "chars": 1656
+   "chars": 1656,
+   "categories": []
   },
   {
    "table": 13,
@@ -1051,9 +1231,7 @@
    "heading": "hAZe (drug)",
    "text": "Though this drug is not as common as Obscura, Haze dealers nonetheless become extremely prosperous within the Calixis Sector’s many hive worlds, and other locations where crime is rife. Normally inhaled or ingested, Haze can produce an addictive delirium that lasts for hours. A single dose of Haze causes 1d5 Intelligence, Perception and Willpower damage, rolled separately for each. After regaining all the lost characteristic points, the character becomes irritable and sensitive to bright lights and loud noises for 1d5 hours.",
    "chars": 530,
-   "category_heading": "hAZe (drug)",
-   "category_page": 68,
-   "category_text": "Though this drug is not as common as Obscura, Haze dealers nonetheless become extremely prosperous within the Calixis Sector’s many hive worlds, and other locations where crime is rife. Normally inhaled or ingested, Haze can produce an addictive delirium that lasts for hours. A single dose of Haze causes 1d5 Intelligence, Perception and Willpower damage, rolled separately for each. After regaining all the lost characteristic points, the character becomes irritable and sensitive to bright lights and loud noises for 1d5 hours."
+   "categories": []
   },
   {
    "table": 13,
@@ -1062,7 +1240,8 @@
    "kind": "gear",
    "table_page": 68,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 13,
@@ -1071,7 +1250,8 @@
    "kind": "gear",
    "table_page": 68,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 13,
@@ -1084,7 +1264,8 @@
    "page": 68,
    "heading": "tox-MIster",
    "text": "A tiny device that vaguely resembles a hypo-spray unit, toxmisters convert liquid poisons into sprays of mist that quickly disperse and evaporate, making them effective tools for delivering a poison swiftly at close range and leaving little evidence behind. The small size and portability of the device makes it a valuable tool for assassins, and a useful last-ditch weapon for pirates and other ruthless criminals. A tox-mister contains a tiny replaceable reservoir that can be filled with any liquid; these reservoirs are sealed and easily interchangeable, allowing a would-be poisoner to switch quickly between payloads. A tox-mister can only deliver a poison up to a metre away, creating a tiny cloud of droplets that hang in the air momentarily. A tox-mister can be used to administer poisons even in close combat, requiring a Weapon Skill Test as normal for any attack performed at such a short range, though the spray from a tox-mister cannot be parried, only dodged. A creature caught within the spray must then test to resist the poison used.",
-   "chars": 1051
+   "chars": 1051,
+   "categories": []
   },
   {
    "table": 14,
@@ -1097,7 +1278,8 @@
    "page": 69,
    "heading": "ÆtherIC wAVe-spArs",
    "text": "Grafted to the spine and affixed by thick cables to heavy metal vambraces, these metre-long poles are designed to conduct psychic energy, allowing a psyker to channel more greedily and aggressively, bleeding away some of the excess power. Implants of this sort have been extensively tested by the Calixian Adeptus Astra Telepathica, but it has been found that the power and utility they provide is dangerously unstable, and they are now banned by the decree of none other than Lord Inquisitor Caiden. When a character with this implant Pushes a psychic power, he may add a +1 bonus to his total Psy Rating. Poor ætheric wave-spars also add a further +10 to all rolls on the Psychic Phenomena table. Good-craftsmanship ætheric wavespars instead reduce all rolls on the Psychic Phenomena table by –10, calculated after all other modifiers.",
-   "chars": 837
+   "chars": 837,
+   "categories": []
   },
   {
    "table": 14,
@@ -1110,7 +1292,8 @@
    "page": 69,
    "heading": "thIef’s lIght",
    "text": "A simple skinplant, a thief ’s light is a simple luminescent panel housed in the palm of the hand, almost invisible until activated. When switched on, usually through squeezing the hand shut for a few moments, the panel glows with a soft light, enough to illuminate objects within a few centimetres clearly enough to perform intricate tasks without producing",
-   "chars": 358
+   "chars": 358,
+   "categories": []
   },
   {
    "table": 14,
@@ -1123,7 +1306,8 @@
    "page": 69,
    "heading": "serVo-lIMbs",
    "text": "Crude bionic limbs fitted with heavy industrial tools are common in the depths of hive cities, forced upon heavy bond-labourers and other unfortunates for whom normal tools are insufficient. These tools are often repurposed into crude weapons and used in brutal pit-fights. A servo-limb is a bionic arm with no hand, and consequently cannot be used for fine manipulation or any task that requires holding an object with that hand (or, for that matter, both hands). The heavy tool—most commonly a buzz-saw, pneumo-hammer, rock-drill, a set of monoshears, a chainsaw or other dangerous object—is in all cases a melee weapon dealing 1d10+4 damage (damage type is Rending or Impact, as appropriate for the tool, chosen at the time of implantation), with a Pen of 2 and the Tearing and Unbalanced Qualities.",
-   "chars": 802
+   "chars": 802,
+   "categories": []
   },
   {
    "table": 14,
@@ -1136,7 +1320,8 @@
    "page": 69,
    "heading": "weApon brACIng",
    "text": "An articulated, powered network of cables, hydraulic support struts and locking mechanisms are built up the recipient’s arm, beneath the skin and connecting between both muscle and bone all the way up to the shoulder and upper back. All the way along, but concentrated mostly on the forearms and hands, are magnetic clamps that push up beneath or even through the skin, and can affix to specially-altered weapons. The reinforcement spreads the weight of the gun along the arm and absorbs the shock of firing. The system requires no external power source—it runs off of the heat generated by the recipient’s own body—and can accommodate almost any rifle-sized weapon, though ones rebuilt to better fit the bracing (clamping the weapon to the forearm, and relocating the gun’s grip and trigger farther forward) can take better advantage of the structure. A character fitted with weapon bracing can spend a full action connecting a pistol or basic weapon to the external mounts. An affixed weapon can be used in one hand without any penalty that might normally apply, and gains a +20 bonus on all Weapon Skill Tests to resist being disarmed.",
-   "chars": 1138
+   "chars": 1138,
+   "categories": []
   },
   {
    "table": 14,
@@ -1150,9 +1335,7 @@
    "heading": "InterkerAtIC IMplAnts",
    "text": "These implants consist of additional layers built into the cornea of the recipient, whether gene-altered organic matter just beneath the surface, or advanced photo-augur technology implanted over the surface of the eye. Regardless of the source, the implant enhances the vision of the recipient, allowing him to see in ways he would otherwise be unable to. Small and simple to implant, interkeratic implants tend not to be as obvious in appearance as true bionic eyes, and thus tend to be favoured by those who would prefer not to have their appearance marred by obvious augmetics. Characters with interkeratic implants gain the Dark Sight Trait and are immune to the effects of photon flash grenades.",
    "chars": 701,
-   "category_heading": "InterkerAtIC IMplAnts",
-   "category_page": 70,
-   "category_text": "These implants consist of additional layers built into the cornea of the recipient, whether gene-altered organic matter just beneath the surface, or advanced photo-augur technology implanted over the surface of the eye. Regardless of the source, the implant enhances the vision of the recipient, allowing him to see in ways he would otherwise be unable to. Small and simple to implant, interkeratic implants tend not to be as obvious in appearance as true bionic eyes, and thus tend to be favoured by those who would prefer not to have their appearance marred by obvious augmetics. Characters with interkeratic implants gain the Dark Sight Trait and are immune to the effects of photon flash grenades."
+   "categories": []
   },
   {
    "table": 14,
@@ -1165,7 +1348,8 @@
    "page": 70,
    "heading": "twItCh-MAsk",
    "text": "A complex network of micro-servos and subskin synth-flesh dispensers, twitch-masks allow the user to adjust his facial features at will, altering shape and texture in a matter of moments. Rare and difficult to implant, they are nonetheless favoured by confidence tricksters and any others for whom being recognised is a liability. A character with a twitch-mask gains a +10 bonus on all Disguise Tests. Poor craftsmanship versions are painful and slow to use, causing a level of fatigue every time the character changes his appearance. Good quality versions incorporate pigment glands and vox-manipulators, allowing for more thorough changes, instead granting a +20 bonus on all Disguise Tests.",
-   "chars": 694
+   "chars": 694,
+   "categories": []
   }
  ]
 }

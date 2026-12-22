@@ -3,7 +3,7 @@ title: "Ork Choppa"
 slug: ork-choppa
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-22
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -24,3 +24,7 @@ class: ["Melee"]
 Orks prefer these huge and heavy bladed, oversized weapons, sometimes edged with jagged teeth to make them even more deadly. Anyone strong enough to lift one will find their crude design effective for cutting tough armour.
 
 _Source: RT Core Rulebook, p. 133_
+
+## Category notes
+
+**Exotic Melee Weapons** (RT Core Rulebook, p. 131): Rogue Traders often encounter the unusual and the strange, including many weapons meant for close combat that are of alien or unknown origin.

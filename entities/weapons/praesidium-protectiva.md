@@ -3,7 +3,7 @@ title: "Praesidium Protectiva"
 slug: praesidium-protectiva
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-22
 lines: [rt, dh2]
 tags: [weapon, line-rt, line-dh2]
 sources:
@@ -32,6 +32,10 @@ _Source: RT faithandcoin, p. 90_
 Said to contain fragments of the Emperor’s armour, this highly ornate shield is unique to the Adepta Sororitas. It can turn aside even the greatest of blows and has saved the lives of many Sisters. The Praesidium Protectiva adds +4 AP to the body and the arm holding the device, and also acts as a force field with a protection rating of 35. It is only available to Acolytes with the Adepta Sororitas background—those without it must provide a rationale to their GM when attempting to acquire this item.
 
 _Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 47_
+
+## Category notes
+
+**Power Weapons** (RT faithandcoin, p. 89): Power weapons are wreathed in a murderous halo of energy that tears apart all but the most resilient of defences.
 
 ## Table notes
 

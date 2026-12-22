@@ -3,7 +3,7 @@ title: "Soulfire Lance (Melee)"
 slug: soulfire-lance-melee
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-22
 lines: [bc]
 tags: [weapon, line-bc, no-description]
 sources:
@@ -22,7 +22,3 @@ class: ["Melee"]
 ## Description
 
 _No description in source._
-
-## Category notes
-
-**Melee Weapons** (BC Tome of Blood, p. 38): “You fool! Do you truly believe that crude axe can best the finest weapons of the Hollows?”

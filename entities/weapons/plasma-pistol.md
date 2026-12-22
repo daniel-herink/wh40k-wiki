@@ -3,7 +3,7 @@ title: "Plasma Pistol"
 slug: plasma-pistol
 type: weapon
 created: 2026-12-18
-updated: 2026-12-21
+updated: 2026-12-22
 lines: [dh1, rt, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -18,6 +18,18 @@ aliases: ["Plasma Pistol (Ryza)", "Ryza-pattern Plasma Pistol", "Wrath Plasma Pi
 ---
 
 # Plasma Pistol
+
+## Description
+
+**Plasma Weapons** (DH1 Core Rulebook, p. 135): Plasma weapons represent an almost lost art for the Imperium. The secrets of their manufacture are now known to but a handful of the inner circle of the Adeptus Mechanicus Magos Munitorum and their tech-adept artisans. They function by using sturdy flasks of hydrogen suspended in a photonic state to provide the fuel needed for the plasma reaction. This photohydrogen fuel core gives off tremendous heat when fired and the firer often must wait for the core to cool and recharge between shots. To use the various classes of plasma weapons you must have the Pistol Training (Plasma), Basic Weapon Training (Plasma) or Heavy Weapon Training (Plasma) talents.
+
+**Plasma Weapons** (RT Core Rulebook, p. 124): Plasma weapons represent an almost-lost art for the Imperium, their secrets known to but a handful of the inner circle of the Adeptus Mechanicus and their tech-adept artisans. Existing weapons must be carefully maintained and passed down generation to generation with each operator carefully ensuring all proper blessings of the Machine God are bestowed before use. Plasma weapons work using hydrogen fuel suspended in a photonic state in either fuel flasks or backpack containers. As the fuel is fed into the miniature fusion core inside the weapon the hydrogen energises into a plasma state, held in the core by powerful magnetic confinement fields. When fired, the fields dilate open and the plasma is ejected via a linear magnetic accelerator in a bolt of superheated matter akin to a solar flare in appearance and temperature. For this reason plasma weapons are also known as “sun guns.” To use the various classes of plasma weapons a character must have the Pistol Training (Plasma), Basic Weapon Training (Plasma) or Heavy Weapon Training (Plasma) talents. _Same text in: OW Core Rulebook, p. 181._
+
+**Plasma Weapons** (RT intothestorm, p. 115): Superheated bolts of starstuff make for an extremely dangerous weapon, for both the target and the wielder.
+
+**Plasma Weapons** (BC Core Rulebook, p. 159): Plasma weapons work using hydrogen fuel suspended in a photonic state in either fuel flasks or backpack containers. As the fuel is fed into the miniature fusion core inside the weapon, the hydrogen energises into a plasma state, held in the core by powerful magnetic confinement fields. When fired, the fields dilate open and the plasma is ejected via a linear magnetic accelerator in a bolt of superheated matter akin to a solar flare in appearance and temperature.
+
+**Plasma Weapons** (DH2 Core Rulebook, p. 156): Like much of advanced Imperial technology, plasma weapons represent an almost-lost art, making their manufacture and repair secrets known only to a few within the Adeptus Mechanicus. They use a hydrogen fuel suspended in a photonic state within durable flasks to create an unstable plasma reaction. This is fired along the barrel of the weapon, barely contained though magnetic constraints, and emerges as a ball of rapidly moving energy. Leaking plasma heats up the weapon with each shot, despite vents along the muzzle, requiring a pause between each firing for highpowered blasts, but often the heat grows so intense that the user is badly burned as well.
 
 ## Firing Military Plasma Weapons
 

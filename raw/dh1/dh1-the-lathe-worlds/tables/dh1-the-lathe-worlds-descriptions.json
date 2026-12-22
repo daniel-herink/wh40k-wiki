@@ -9,7 +9,8 @@
    "kind": "gear",
    "table_page": 59,
    "section": ">VTYR_ZTf^\u0011 ERS]V\u0011# '+ HVRa`_\u0011FaXcRUVd",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 1,
@@ -19,6 +20,13 @@
    "table_page": 61,
    "section": "ERS]V\u0011# (+\u0011:_eVXcReVU\u0011CR_XVU HVRa`_d",
    "match": null,
+   "categories": [
+    {
+     "heading": "WEAPONS OF THE LATHES",
+     "page": 60,
+     "text": "The Lathe Worlds are host to many astonishing weapon designs. As rare as they are deadly, these weapons sit high above the common small arms that permeate the Calixis Sector, and form the backbone of the Mechanicus’ military in the sector."
+    }
+   ],
    "category_heading": "WEAPONS OF THE LATHES",
    "category_page": 60,
    "category_text": "The Lathe Worlds are host to many astonishing weapon designs. As rare as they are deadly, these weapons sit high above the common small arms that permeate the Calixis Sector, and form the backbone of the Mechanicus’ military in the sector."
@@ -31,6 +39,13 @@
    "table_page": 61,
    "section": "ERS]V\u0011# (+\u0011:_eVXcReVU\u0011CR_XVU HVRa`_d",
    "match": null,
+   "categories": [
+    {
+     "heading": "WEAPONS OF THE LATHES",
+     "page": 60,
+     "text": "The Lathe Worlds are host to many astonishing weapon designs. As rare as they are deadly, these weapons sit high above the common small arms that permeate the Calixis Sector, and form the backbone of the Mechanicus’ military in the sector."
+    }
+   ],
    "category_heading": "WEAPONS OF THE LATHES",
    "category_page": 60,
    "category_text": "The Lathe Worlds are host to many astonishing weapon designs. As rare as they are deadly, these weapons sit high above the common small arms that permeate the Calixis Sector, and form the backbone of the Mechanicus’ military in the sector."
@@ -43,6 +58,13 @@
    "table_page": 61,
    "section": "ERS]V\u0011# (+\u0011:_eVXcReVU\u0011CR_XVU HVRa`_d",
    "match": null,
+   "categories": [
+    {
+     "heading": "WEAPONS OF THE LATHES",
+     "page": 60,
+     "text": "The Lathe Worlds are host to many astonishing weapon designs. As rare as they are deadly, these weapons sit high above the common small arms that permeate the Calixis Sector, and form the backbone of the Mechanicus’ military in the sector."
+    }
+   ],
    "category_heading": "WEAPONS OF THE LATHES",
    "category_page": 60,
    "category_text": "The Lathe Worlds are host to many astonishing weapon designs. As rare as they are deadly, these weapons sit high above the common small arms that permeate the Calixis Sector, and form the backbone of the Mechanicus’ military in the sector."
@@ -58,7 +80,8 @@
    "page": 61,
    "heading": "Phased Plasma Rifle",
    "text": "Once a technology that could have supplanted all other forms of offensive firepower, plasma technology is now all but lost to the Imperium. Very few forge worlds possess the knowledge to create plasma weapons, and most of those only manage to do so by following ancient sets of instructions created millennia ago. As one of the more dangerous special issue weapons within the Crimson Guard, the Phased Plasma Rifle does away with many of the drawbacks common to Imperial plasma weaponry, all but eliminating the need for recharging, and significantly reducing the excess heat that conventional plasma weapons tend to generate. This technology is guarded jealously, and since it was rediscovered the Tech-Priests of the Lathes have refused any attempts to adapt the technology for more general use. From their perspective, the Phased Plasma Rifle is a weapon of '! purity, and to change it in any way would defile the machinespirits that drive each weapon. With the Adeptus Mechanicus’ glacial opinion unlikely to change, this weapon will remain only within the hands of the Crimson Guard.",
-   "chars": 1088
+   "chars": 1088,
+   "categories": []
   },
   {
    "table": 1,
@@ -71,7 +94,8 @@
    "page": 61,
    "heading": "Catalytic Mass Driver",
    "text": "Despite a strange and unexplained aversion to melta-weaponry, the Crimson Guard are not bereft of armour-cracking firepower. Catalytic Mass Drivers are one of the strongest weapons in service to the Venatorii, and one of the few known integrated ballistic weapons. The gun uses energy from the Potentia Coil to propel tiny shards of metal at alarmingly high velocities, enough to rip through most known types of personal armour. The basic Catalytic Mass Driver is also one of the few integrated weapons that is known to run out of ammunition, yet the projectiles it fires are so tiny that the drum-sized magazines can last for many hours of constant use. The Heavy Catalytic Mass Driver is a larger version of the standard rifle-sized weapon. It does only slightly more damage than the regular weapon, but its rate of fire is considerably higher.",
-   "chars": 846
+   "chars": 846,
+   "categories": []
   },
   {
    "table": 1,
@@ -80,7 +104,8 @@
    "kind": "weapon-ranged",
    "table_page": 61,
    "section": "ERS]V\u0011# (+\u0011:_eVXcReVU\u0011CR_XVU HVRa`_d",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 1,
@@ -94,9 +119,7 @@
    "heading": "Graviton Pulse Launcher",
    "text": "Thanks to the unusual gravitic phenomena that affect the Lathes, the Calixis Mechanicus are experts in gravity manipulation, and the Graviton Pulse Launcher represents one of the many fruits of their expertise. Based upon the graviton gun, the launcher projects an orb or nucleus of barely contained gravitic energy. The orb descends rapidly, limiting its range, but once a target is struck, the field containing the energy collapses and a vast pulse of energy radiates outwards, violently crushing anything nearby. Everything caught in the blast area is pressed to the ground and must take a Hard (–20) Strength Test or be knocked down. Being thrown to a solid surface from a standing position and forced to the ground in this way is enough to inflict 1d5 Impact Damage with the Primitive Quality to the Body, although what the character or object is thrown against and how far they fall may well make this effect far worse. Additionally, anyone attempting to move or perform physical actions within the blast radius for 1d5 Rounds afterwards must first pass an Arduous (–40) Strength Test. At the GM’s discretion, the blast may shatter brittle objects, collapse loose flooring, rupture containment vessels, damage vehicles and machinery, plus wreak any other havoc deemed appropriate.",
    "chars": 1286,
-   "category_heading": "Graviton Pulse Launcher",
-   "category_page": 63,
-   "category_text": "Thanks to the unusual gravitic phenomena that affect the Lathes, the Calixis Mechanicus are experts in gravity manipulation, and the Graviton Pulse Launcher represents one of the many fruits of their expertise. Based upon the graviton gun, the launcher projects an orb or nucleus of barely contained gravitic energy. The orb descends rapidly, limiting its range, but once a target is struck, the field containing the energy collapses and a vast pulse of energy radiates outwards, violently crushing anything nearby. Everything caught in the blast area is pressed to the ground and must take a Hard (–20) Strength Test or be knocked down. Being thrown to a solid surface from a standing position and forced to the ground in this way is enough to inflict 1d5 Impact Damage with the Primitive Quality to the Body, although what the character or object is thrown against and how far they fall may well make this effect far worse. Additionally, anyone attempting to move or perform physical actions within the blast radius for 1d5 Rounds afterwards must first pass an Arduous (–40) Strength Test. At the GM’s discretion, the blast may shatter brittle objects, collapse loose flooring, rupture containment vessels, damage vehicles and machinery, plus wreak any other havoc deemed appropriate."
+   "categories": []
   },
   {
    "table": 2,
@@ -109,7 +132,8 @@
    "page": 63,
    "heading": "Coil Whip",
    "text": "Often seen in the hands of Venatorii Decani, and sometimes even the fabled Electro-Priests, Coil Whips are long, segmented chains that glow brightly with electrical energy. Swung in a great arc that fills the air with forks of man-made lightning, this integrated melee weapon can knock a man in full power armour off his feet with a single blow.",
-   "chars": 345
+   "chars": 345,
+   "categories": []
   },
   {
    "table": 2,
@@ -123,6 +147,13 @@
    "heading": "Lathes Arc-Welder",
    "text": "Whilst not technically a weapon, this manufactorum tool is mostly used for delicate construction work in the Lathes system, but can easily double as an extremely dangerous melee device. Capable of firing intense blasts of heat at very short ranges, an arc-welder easily cuts through most personal armour, and the resulting electrical damage to the target can fry organs from the inside out. Aside from its profile in melee, an arc-welder is capable of cutting through metres of adamantine plating, up to 40 centimetres thick every minute (thinner material can be cut through faster). Arc-welders are usually mounted on the wrist and can rapidly extend outwards for use, making them easily concealable. All enemy Weapon Skill Tests to Parry arc-welder attacks suffer a –20 Penalty due to its method of operation. '#",
    "chars": 814,
+   "categories": [
+    {
+     "heading": "WEAPONS OF THE LATHES",
+     "page": 60,
+     "text": "The Lathe Worlds are host to many astonishing weapon designs. As rare as they are deadly, these weapons sit high above the common small arms that permeate the Calixis Sector, and form the backbone of the Mechanicus’ military in the sector."
+    }
+   ],
    "category_heading": "WEAPONS OF THE LATHES",
    "category_page": 60,
    "category_text": "The Lathe Worlds are host to many astonishing weapon designs. As rare as they are deadly, these weapons sit high above the common small arms that permeate the Calixis Sector, and form the backbone of the Mechanicus’ military in the sector."
@@ -134,7 +165,8 @@
    "kind": "weapon-ranged",
    "table_page": 64,
    "section": "ERS]V\u0011# \"!+\u0011HVRa`_ 6^a]RTV^V_ed",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 3,
@@ -143,7 +175,8 @@
    "kind": "weapon-ranged",
    "table_page": 64,
    "section": "ERS]V\u0011# \"!+\u0011HVRa`_ 6^a]RTV^V_ed",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 4,
@@ -152,7 +185,8 @@
    "kind": "weapon-thrown-or-grenade",
    "table_page": 65,
    "section": "ERS]V\u0011#¶\"\"+\u0011>V]VV HVRa`_d",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 4,
@@ -165,7 +199,8 @@
    "page": 65,
    "heading": "Omnissian Rod",
    "text": "The Omnissian Rod is an exceptionally rare device, gifted only to the highest-ranking members of the Cult Mechanicus. Longer than a man is tall, the rod is adorned with the doubleheaded eagle of the Imperium as well as the cog and skull symbol of the Mechanicum, in a way that shows the unity of the two organisations and the alliance the God-Emperor struck with the Mechanicum millennia ago. The Omnissian Rod is more than just a symbol, however, but is in fact a dangerous weapon, capable of blasting enemies at range and smashing them to pieces in melee. The Rod comprises flexible, linked sections that come apart into a thick chain at the whim of the user, and each swing crackles with barely contained energy that is very hard to defend against. The rod can return to a rigid length of metal in an instant, making it an excellent defensive weapon. Energy can also be channelled along the length of the rod, and fired in a series of blasts that have a similar effect to a plasma weapon, meaning that no one can escape the Magos’ fury. The bearer of an Omnissian Rod receives a +20 bonus to Interaction Tests involving followers of the Machine God, and due to its prominent display of the Imperial Aquila— something of an oddity among the Adeptus Mechanicus—it will improve the Disposition of those loyal to the Imperium interacting with the bearer of the rod by one step. An Omnissian Rod is gifted only to high-ranking Tech-Priests, and thus not available for normal purchase except through illegal trading dens and the like.",
-   "chars": 1531
+   "chars": 1531,
+   "categories": []
   },
   {
    "table": 4,
@@ -178,7 +213,8 @@
    "page": 65,
    "heading": "Venator Blade",
    "text": "Only ever seen in the hands of the Crimson Guard, the Venator Blade is a long dagger of Lathe construction. Like other Lathe weapons, its exceptional craftsmanship makes it almost impossible to destroy, whilst dealing far more damage than normal. A Venator Blade grants its user a +15 to Weapon Skill Tests and cannot be destroyed by the effects of a Power Field. It counts as having an Armour value of 35 if directly attacked. Venator Blades are always considered Best Craftsmanship, and these bonuses are already included in their rules.",
-   "chars": 539
+   "chars": 539,
+   "categories": []
   },
   {
    "table": 5,
@@ -192,9 +228,7 @@
    "heading": "Crimson Armour",
    "text": "Only issued to the Crimson Guard, this armour is in many ways a standard set of Storm Trooper carapace armour. Where it differs are both its weight, reduced significantly thanks to the extraordinary manufacturing techniques of the Lathes, and the internal systems built into the armour’s intimidating, skull-shaped mask.",
    "chars": 320,
-   "category_heading": "Crimson Armour",
-   "category_page": 65,
-   "category_text": "Only issued to the Crimson Guard, this armour is in many ways a standard set of Storm Trooper carapace armour. Where it differs are both its weight, reduced significantly thanks to the extraordinary manufacturing techniques of the Lathes, and the internal systems built into the armour’s intimidating, skull-shaped mask."
+   "categories": []
   },
   {
    "table": 6,
@@ -208,9 +242,7 @@
    "heading": "Haywire Grenades",
    "text": "Despite their harmful effects upon machines, haywire devices are sanctioned by the Adeptus Mechanicus, and various patterns of Haywire Grenade are manufactured throughout the Calixis Sector.",
    "chars": 190,
-   "category_heading": "Haywire Grenades",
-   "category_page": 65,
-   "category_text": "Despite their harmful effects upon machines, haywire devices are sanctioned by the Adeptus Mechanicus, and various patterns of Haywire Grenade are manufactured throughout the Calixis Sector."
+   "categories": []
   },
   {
    "table": 6,
@@ -223,7 +255,8 @@
    "page": 65,
    "heading": "Purity Rounds",
    "text": "Designed for use within more primitive projectile weapons such as crossbows and hand bows, the “Purity” round has recently come back in to favour, as the Cult of the Pure Form expands its influence. Each round has a small haywire generator that activates the moment the shot strikes its target, leaving little chance to escape. Purity Rounds are purchased like regular crossbow and hand bow quarrels, and can be adapted for stub revolvers and stub automatics but their cost is doubled.",
-   "chars": 485
+   "chars": 485,
+   "categories": []
   },
   {
    "table": 7,
@@ -236,7 +269,8 @@
    "page": 66,
    "heading": "Core-Gel",
    "text": "Although the more stringent members of the Mechanicus Priesthood consider it heretical, this transparent material is fast becoming a necessary part of the day-to-day operations within the Lathe Worlds. Viscous and highly conductive, core-gel acts as a surrogate for Electoo-inducers and MIU links, giving those who lack these forms of implants access to cogitators and datacrypts. It is most often found on Lathe-Het, where the gel has become almost mandatory to access the older and more decrepit data-crypts with no longer supported interface technologies. A character can use an application of Core-Gel to access machinery that would otherwise require an Electro-Graft or MIU interface, even if he does not possess these implants. Core-Gel decays quickly, and must be cleaned away and reapplied every hour. Each canister of core-gel contains enough for two applications.",
-   "chars": 873
+   "chars": 873,
+   "categories": []
   },
   {
    "table": 7,
@@ -249,7 +283,8 @@
    "page": 66,
    "heading": "Scatter-Caster",
    "text": "The Scatter-Caster is an exceptionally heretical device, that the Tech-Priests of the Lathe Worlds despise for the way it disrupts their control over servitors and Servo-Skulls. Also known as binary bombs or cant grenades throughout the low echelons of Enginseers, these heavy generators pump out discordant frequencies, lingua technis gibberish, and invalid scrapcode, blanketing a wide area in disruptive white noise that sounds like static to most people, but is unbearable to those of the Mechanicum. A Scatter-Caster has a range of 25 metres, and anyone with Mechanicus Implants suffers a –10 to all Tests whilst they remain within this area. Giving orders to servitors, Servo-Skulls and other familiars becomes next to impossible, imposing a –50 penalty to all Tests to control them. Good Quality scatter-casters have a range of 50 metres, and Best- Quality scatter-casters have a range of 100 metres.",
-   "chars": 907
+   "chars": 907,
+   "categories": []
   },
   {
    "table": 8,
@@ -262,7 +297,8 @@
    "page": 66,
    "heading": "Alatus-Pattern Jump Pack",
    "text": "Broad and baroque in design, the Alatus-pattern Jump Pack differs from other, similar, devices due to the way it is surgically attached to the user and draws its power internally from their Potentia Coil. Plugs and connections from the unit link directly into the user’s nervous system, allowing them to control the Jump Pack’s movements with the slightest thought. Often taking the form of a sweeping pair of mechanical wings, the Alatus-pattern Jump Pack is a common sight among the elite Celerii formations of the Crimson Guard—the personal bodyguards of the Venatorii commanders. The Alatus-pattern Jump Pack doubles the user’s base movement value, or can be used to gain the Flyer (12) Trait for up to one minute. Extended flights tend to drain Potentia Coils far quicker than short jumps, so the user must pass a Challenging (+0) Toughness Test after using the jump pack to gain the Flyer Trait or gain one level of Fatigue. The mechanical wings grant the user the Fear (1) Trait, and can be used to buffet the enemy in combat, granting the user a +10 to all Parry Tests. The Pilot (Alatus Jump Pack) Skill, and the Mechanicus Implants Trait are required to use an Alatus-pattern Jump Pack. '&",
-   "chars": 1199
+   "chars": 1199,
+   "categories": []
   },
   {
    "table": 8,
@@ -275,7 +311,8 @@
    "page": 67,
    "heading": "Enhanced Potentia Coil",
    "text": "Designed as a more heavy-duty replacement for standard internal power units, the Enhanced Potentia Coil can be taxed at a far greater level in order to enhance the many abilities common to members of the Machine Cult. Installation of an Enhanced Potentia Coil involves difficult and invasive surgery, and thus the time taken to add the Enhanced Potentia Coil is 1d5+1 weeks. Poor- Quality Enhanced Potentia Coils leave the user with a noticeably hunched form, permanently reducing their Agility by 1d10. An Enhanced Potentia Coil can be used for all of the following benefits: •Luminen Blast/Luminen Flare: Gain +1d10 Damage, a Penetration value equal to the user’s Willpower Bonus, and the Shocking Quality. •Luminen Shock/Luminen Surge: Gain a Penetration value equal to the user’s Willpower Bonus as well as the Shocking and Tearing Qualities. •Luminen Shield/Luminen Barrier: Can be activated as a Reaction. •Luminen Charge: Tests are 2 steps easier (i.e. Hard (–20) Test becomes a Challenging (+0) Test). •Maglev Grace/Maglev Transcendence: Maintaining these abilities becomes a Free Action. Maglev Grace can be performed once every 6 hours. Maglev Transcendence can be performed twice every 6 hours. •Electrical Succour: Takes half a minute to conduct and becomes an Easy (+30) Toughness Test. •Ferric Lure/Ferric Summons: Become Free Actions. •Integrated Weapon: The weapon gains the Reliable Weapon Quality.",
-   "chars": 1415
+   "chars": 1415,
+   "categories": []
   },
   {
    "table": 8,
@@ -288,7 +325,8 @@
    "page": 67,
    "heading": "Lathes Mechadendrite Stabilisers",
    "text": "The Lathes are known for mysterious and frequent gravity shifts, which can overcome even experienced Tech-Priests when they are in areas not properly shielded with additional grav plating. Years of study indicated that replating the myriad facilities would be impractical, so many in the far edges of the system began surreptitiously developing a radical '' mechadendrite design to aid in their work. Instead of adding additional manipulation capabilities, pairs of gyroscopically stabilised, heavily clawed talons can anchor a Tech-Priest firmly onto a surface, where he can conduct his furtive research more peacefully. Though somewhat heretical, more and more are appearing across the Lathe Worlds. Lathes Stabilisers require a Half Action to activate or deactivate. Once active, if the Acolyte remains in place, he counts as being Braced and gains the Sturdy Trait. The Acolyte also ignores modifiers to his Movement in areas of High, Low, or Zero Gravity and in areas with Tremors or other uncertain stability, as well as gaining a bonus to Climb Tests. The Mechadendrite Use (Utility) Talent applies to this Mechadendrite.",
-   "chars": 1128
+   "chars": 1128,
+   "categories": []
   },
   {
    "table": 8,
@@ -301,7 +339,8 @@
    "page": 67,
    "heading": "Perinetus-Pattern Servo-Harness",
    "text": "As one of the main voidship construction and repair facilities within the Calixis Sector, forge world Perinetus has developed numerous adaptive technologies to make working in zero-gravity environments easier and more efficient. One such device is the Perinetus- Pattern Servo-Harness, a large, backpack-like cybernetic that gives its user the ability to carry and use more tools simultaneously as they float around damaged and unfinished vessels. Additionally, small manoeuvring thrusters sprout from various points across the harness, allowing for greater control in environments without gravity. At a minimum, each Perinetus-Pattern Servo-Harness consists of one Manipulator Mechadendrite, one Utility Mechadendrite, a Combi-tool, a Fyceline Torch, and a Plasma Cutter. The torch is identical to a Flamer. The plasma cutter can burn through a metre of adamantine plating up to 20 centimetres thick every minute (thinner material can be cut through faster); it may also be used as a Plasma Pistol with a Range of 10m. A Perinetus-pattern Servo-Harness also has several manoeuvring thrusters, that grant the user the Flyer (6) Trait when used in areas with very low or no gravity. A character with Talents that allow him to make Multiple Attacks may use any weapon (or equivalent) on his Perinetus- Pattern Servo-Harness for any of the attacks he would normally be allowed, subject to all normal limitations including weapon Class. Additionally, the user may use his normal Reaction to make a single shot or strike with any one weapon on the harness. The attachments on the Perinetus-pattern Servo-Harness can be swapped out for other items, such as other forms of Mechadendrites, Bulkhead Cutters, and even full-sized Servo- Arms. The Talents Mechadendrite Use (Manipulator) and (Utility) are required in order to use a Perinetus-pattern Servo-Harness, and the user must possess the Mechanicus Implants Trait.",
-   "chars": 1911
+   "chars": 1911,
+   "categories": []
   },
   {
    "table": 8,
@@ -314,7 +353,8 @@
    "page": 68,
    "heading": "Servo-Claw",
    "text": "A large number of Mechanicum technologies, such as Manipulator Mechadendrites and Servo-Arms, are designed for a specific practical purpose; whatever use they have as a weapon is often secondary and incidental. The Servo-Claw is the opposite, a form of Mechadendrite designed purely for its combat applications that can also be used as a makeshift tool. Consisting of tightly wound bundles of synthetic muscle fibres contained within a small metal framework, the Servo-Claw ends in a sharp, serrated claw that can cut through armour and snap bones with remarkable ease, leaving the user’s hands free for other matters. A Servo-Claw is usually mounted at waist height, as not to interfere with the movement of the arms or any other Mechadendrites. It can be used to make any normal Attack Action as if it were a regular Melee weapon, or can be used to make a Standard Attack as a Reaction (but never both in the same Round). This attack is made with the user’s Weapon Skill, and deals 1d10+10 Rending Damage with a Penetration of 4 and the Tearing Quality. The servo-claw never adds the Strength of the user to its Damage. It can be used to grip and lift objects using its Strength of 50 and Unnatural Strength (x2) Trait, and can be used as a makeshift Manipulator Mechadendrite, with a –10 penalty to all associated Tests. The Mechadendrite Use (Manipulator) Talent applies to this Mechadendrite.",
-   "chars": 1397
+   "chars": 1397,
+   "categories": []
   },
   {
    "table": 9,
@@ -323,7 +363,8 @@
    "kind": "gear",
    "table_page": 69,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 9,
@@ -332,7 +373,8 @@
    "kind": "gear",
    "table_page": 69,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 9,
@@ -341,7 +383,8 @@
    "kind": "gear",
    "table_page": 69,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 9,
@@ -350,7 +393,8 @@
    "kind": "gear",
    "table_page": 69,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 10,
@@ -363,7 +407,8 @@
    "page": 70,
    "heading": "Holo-Clone",
    "text": "The Holo-Clone’s origins are a lingering Lathes mystery. Long ago, a work party of Lathesmasters discovered a cache of these ancient devices deep within one of Lathe-Het’s many subterranean vaults. Word of the discovery spread quickly, and the entire cache was sent to Forge Master Castellar as a gift. However, before the venerable Magos could receive them, they were stolen and whisked away from the planet, possibly an act of the radical Disciples of Thule. Holo-Clones still show up from time to time, and fetch a heavy price on the Calixian black market. A Holo-Clone creates a duplicate image of the user, and is used to fool attackers into thinking that the user is in two places at once. Anyone using a Holo-Clone gains a +30 bonus to all Dodge and Parry Tests that he is called to make for as long as the device is active. Attackers who pass a Very Hard (–30) Perception Test as a Half Action before making their attack can identify the holographic image, negating this bonus for that Round. Holo-Clones have enough power to last for 1d10+6 minutes, and take 1d5 hours to recharge. Each is small enough to be clipped on a belt, or worn about the neck.",
-   "chars": 1160
+   "chars": 1160,
+   "categories": []
   },
   {
    "table": 10,
@@ -376,7 +421,8 @@
    "page": 70,
    "heading": "Midath-Pattern Power Glove",
    "text": "The forge world of Midath is a lingering enigma for the Calixian Mechanicus. Some of the Lathe’s earliest records speak of Midath as a grand forge world, capable of building superheavy vehicles, void-ships, and even Titan components. Such a forge world would be a wondrous boon to the Calixis Sector, if only it could be found. The forge world has been “missing” for as long as anyone can remember, to the point where some question whether it was ever real in the first place. There are many arguments for and against the existence of Midath, but one of the strongest proofs is an exceptionally rare melee weapon known as the Midath-pattern Power Glove. Consisting of a single sheath that extends all the way to the shoulder, the flexible golden material that makes up most of the glove is of a substance unknown to the Mechanicus. It bends and flexes without resistance, and never crinkles or ruffles, maintaining its smooth, reflective surface at all times. Once active, the glove acts much like a standard power fist, albeit a low-powered one, but as the power field surrounds the entire length of the user’s arm it can be used to parry quite effectively. Unfortunately, it is this same power field that tends to cause damage to the nervous system the longer the glove is activated, limiting its use in extended combat actions. Those who have studied the Midath glove determined that each glove was made to order, matching the specifications of their user in every way. Who these weapons once belonged to will likely never be known, and most of the remaining gloves sit in the private collections of high Calixian nobles A Midath-pattern Power Glove imposes a –10 penalty on all Weapon Skill Tests made when attacking, but a +10 bonus to Parry Tests. Every Round that a Midath-pattern Power Glove remains active, the user must take an Ordinary (+10) Toughness Test or suffer 1d10 Toxic Damage that ignores Armour and Toughness Bonus. '*",
-   "chars": 1939
+   "chars": 1939,
+   "categories": []
   },
   {
    "table": 10,
@@ -389,7 +435,8 @@
    "page": 71,
    "heading": "Psybernetics",
    "text": "Throughout the ages, many Tech-Priests have studied humanity’s disturbing ability to harness the Warp. Most of these studies have been conducted with a biological slant, as the Tech-Priests search for the root-causes of the mutations that grant these gifts. Some Tech-Priests have taken a different tact, looking for technologies that can harness the power of the Warp and, if implanted like a regular cybernetic, give the user psychic powers. Research into these “psybernetics” was deemed high tech-heresy millennia ago; within the Calixis Sector, any attempt to revive this technology is met with harsh sanctions from the Lords Dragon and the Inquisition. Nevertheless, this hasn’t stopped some radical Tech-Priests on remote and hidden research installations across the Lathe Worlds from attempting to comprehend such mysteries. Psybernetics are implanted within the user’s head, and follow the standard rules for cybernetic implantation (see page 153 of the DARK HERESY Core Rulebook). Once implanted, the user gains 2d10 Insanity and 1d10 Corruption Points as the ability to access the raw power of the Warp floods their psyche. Assuming he is not driven insane, the user automatically gains a Psy-Rating equal to half his Willpower Bonus (rounded up) and one randomly generated Minor Psychic Power for every point of Psy-Rating. He gains a new, randomly generated Minor Psychic Power every time his Psy-Rating increases, but cannot take Discipline Powers. Psybernetics are extremely heretical devices, and unauthorised possession is a highly dangerous affair. (!",
-   "chars": 1568
+   "chars": 1568,
+   "categories": []
   },
   {
    "table": 10,
@@ -402,7 +449,8 @@
    "page": 71,
    "heading": "Reclamator Rifle",
    "text": "The self-styled “Fabricator” of the Cyclopean Network, a man with no patience for the weaker minds of his peers and the impediments they caused to his research, eventually left the Calixis Sector in disgust. Various Lathes factions fell upon the abandoned stations in orbit of Cyclopea, hungry for the knowledge the Fabricator had left behind, and one small sect of Tech-Priests discovered a hidden data-core filled with research into lost forms of radiation weaponry. The first result of the Fabricator’s research appeared to be the proscribed Rad Cleanser, but it hinted at a more dangerous process that could reclaim implanted cybernetics from still-living targets without damaging them. The sect took the data to the Lathe System to create the first of these “Reclamators,” but the peculiar shifts in gravity made the process extremely difficult. To protect its fragile inner workings, they kept the incomplete Reclamator in stasis for long periods of the year, and the first prototype took over a decade to build. The results, however, were both remarkable and deadly, and the sect has since begun secretly manufacturing more of the rifles to fund their research into large scale “Reclamator Chambers,” one of the many other items hinted at in the Fabricator’s notes. The Reclamator Rifle completely ignores Armour and has no effect on technological items. Victims killed in this manner leave any weapons, armour, cybernetics, and any other nonliving items completely intact and undamaged. Reclamator Rifles require six hours and some sort of power source to recharge. They also take a very long time to construct, and tend to fail catastrophically in areas of high and low gravity, gaining the Inaccurate, Overheats, and Unreliable Weapon Qualities.",
-   "chars": 1755
+   "chars": 1755,
+   "categories": []
   },
   {
    "table": 10,
@@ -411,7 +459,8 @@
    "kind": "weapon-ranged",
    "table_page": 71,
    "section": "ERS]V\u0011# \"'+\u00112cTYV`eVTY",
-   "match": null
+   "match": null,
+   "categories": []
   }
  ]
 }

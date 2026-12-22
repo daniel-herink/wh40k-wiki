@@ -13,7 +13,8 @@
    "page": 62,
    "heading": "Cosh",
    "text": "This weapon consists of a short handle attached to a f lexible, weighted head that is usually wrapped in soft f ibre of some kind. This weapon (also known as a blackjack, smacker, sap, or any one of a thousand other colourful local terms) can be dramatically effective in knocking out a suspect if used correctly. Some planetary enforcers use these weapons, but they are more common amongst the kidnappers who feed the slave and vivisectionist trades on the major hive worlds. If this weapon is used in melee against an opponent who is Surprised (see page 187 of the Dark Heresy Core Rulebook), this weapon deals Fatigue instead of Wounds (reduced by Armour and Toughness).",
-   "chars": 673
+   "chars": 673,
+   "categories": []
   },
   {
    "table": 0,
@@ -26,7 +27,8 @@
    "page": 62,
    "heading": "shiV",
    "text": "Shivs are improvised stabbing weapons, crude blades, or spikes. Constructed with a certain vicious ingenuity from a vast range of materials, these are deadly, if fragile, weapons. It is said by some enforcers that the way to spot true scum is by their ability to assemble such a tool from virtually no resources. Most inhabitants of penal worlds rapidly learn that the difference between a dead man and a live one is how quickly he can lay his hands on one of these.",
-   "chars": 466
+   "chars": 466,
+   "categories": []
   },
   {
    "table": 0,
@@ -39,7 +41,8 @@
    "page": 62,
    "heading": "side handle Baton",
    "text": "This is a club with a small handle protruding at right angles to the main body about six inches from one end. This shape enables the baton to be held along the length of the user’s forearm, offering some defence against an attacker in melee. Thousands of different martial arts styles involve use of this type of baton, and many enforcers are incredibly adept in deploying them. This club, due to its unique shape, offers a +5 bonus to Weapon Skill Tests made when attempting to Parry.",
-   "chars": 485
+   "chars": 485,
+   "categories": []
   },
   {
    "table": 0,
@@ -52,7 +55,8 @@
    "page": 62,
    "heading": "agni-pattern power maul",
    "text": "A relatively small and inexpensively manufactured model of power maul, this weapon is weighted towards the hilt, and as such is regarded by some power weapon connoisseurs as somewhat graceless. It is common in “second line” precincts (as they are locally known) where trouble is not particularly expected, or among vehicle crews who value its handy proportions. Like all true power mauls, it has energy settings which can be adjusted to the circumstances. The user may switch settings on their power maul between low and high power once per turn as a Free Action.",
-   "chars": 563
+   "chars": 563,
+   "categories": []
   },
   {
    "table": 0,
@@ -65,7 +69,8 @@
    "page": 62,
    "heading": "agni-pattern power maul",
    "text": "A relatively small and inexpensively manufactured model of power maul, this weapon is weighted towards the hilt, and as such is regarded by some power weapon connoisseurs as somewhat graceless. It is common in “second line” precincts (as they are locally known) where trouble is not particularly expected, or among vehicle crews who value its handy proportions. Like all true power mauls, it has energy settings which can be adjusted to the circumstances. The user may switch settings on their power maul between low and high power once per turn as a Free Action.",
-   "chars": 563
+   "chars": 563,
+   "categories": []
   },
   {
    "table": 0,
@@ -78,7 +83,8 @@
    "page": 62,
    "heading": "Bakka-pattern power ram",
    "text": "This power ram is a heavy tube with a pair of long handles running down each side of its length. Inside the tube is a potent power field connected to a piston, the head of which is often sculpted to resemble an Imperial Aquila. These tools were crafted for use on Karrik, and other Calixian worlds with high gravity, because of the requisite sturdy construction of the doors and walls. Usually held by two Arbitrators, who swing it against a door or even a wall, the Bakka-pattern Power Ram drives the piston forward, surrounded by the f lickering energies of the disruption field. The weapon is powerful enough to blow most doors clean off their hinges, and is more than capable of knocking holes in solid brick walls in seconds. Although this weapon can theoretically be used in combat, it is really not designed for this— its primary use is as an entry device. All Weapon Skill Tests made using the weapon in melee combat are at -20 to represent how bulky it is. However, the ram is assumed to do double damage against inanimate structural objects such as doors and walls. Unless the GM wishes, for dramatic reasons, to prevent a wielder entering a building, this weapon should allow entry into most normal structures instantly.",
-   "chars": 1231
+   "chars": 1231,
+   "categories": []
   },
   {
    "table": 0,
@@ -91,7 +97,8 @@
    "page": 62,
    "heading": "CyClopea-pattern power maul",
    "text": "A huge and intimidating two-handed weapon unique to the Calixis Sector, this power maul contains a monstrously overcharged disruption field which actively shatters the bonds between the molecules contained within items it strikes. Resembling a feudal mace, this maul has only one power setting: maximal. Potent enough to crush groundcars or send shattered opponents f lying dozens of feet with a single stroke, this weapon is reserved for the most intense riots. It is designed to awe and terrorise the enemies of the Arbites, to send entire mobs cowering before the user. An Arbitrator who hits a target with a Cyclopea-pattern Power Maul gains the Fear (1) Trait against that targets allies for the remainder of the encounter.",
-   "chars": 728
+   "chars": 728,
+   "categories": []
   },
   {
    "table": 0,
@@ -104,7 +111,8 @@
    "page": 62,
    "heading": "lathe-pattern power maul",
    "text": "A light, slender, and elegant model of power maul, this unusual weapon (crafted only on demand in the Calixis Sector) has a spiked handguard and a long, straight, un-weighted haft. It must be handled more like a sword than a club, which some users find frustrating, and critics have labelled the weapon fussy and difficult to master. However, the Arbitrators manning the Precinct Fortresses of the Lathe Worlds find that the slender profile is highly effective in the dense manufactorum corridors. Those who take the time to familiarise themselves with the pattern’s idiosyncrasies declare it one of the f inest examples of a power maul. The apparent fragility of the design is misleading, and the versatile power field is more than capable of inf licting the same damage against opponents as models with a more brutal heft. The user may switch settings once per turn as a Free Action. This weapon is so well made and f inely balanced that it adds +5 to the user’s Weapon Skill when attempting to Parry.",
-   "chars": 1003
+   "chars": 1003,
+   "categories": []
   },
   {
    "table": 0,
@@ -117,7 +125,8 @@
    "page": 62,
    "heading": "lathe-pattern power maul",
    "text": "A light, slender, and elegant model of power maul, this unusual weapon (crafted only on demand in the Calixis Sector) has a spiked handguard and a long, straight, un-weighted haft. It must be handled more like a sword than a club, which some users find frustrating, and critics have labelled the weapon fussy and difficult to master. However, the Arbitrators manning the Precinct Fortresses of the Lathe Worlds find that the slender profile is highly effective in the dense manufactorum corridors. Those who take the time to familiarise themselves with the pattern’s idiosyncrasies declare it one of the f inest examples of a power maul. The apparent fragility of the design is misleading, and the versatile power field is more than capable of inf licting the same damage against opponents as models with a more brutal heft. The user may switch settings once per turn as a Free Action. This weapon is so well made and f inely balanced that it adds +5 to the user’s Weapon Skill when attempting to Parry.",
-   "chars": 1003
+   "chars": 1003,
+   "categories": []
   },
   {
    "table": 0,
@@ -130,7 +139,8 @@
    "page": 63,
    "heading": "eleCtropiCk",
    "text": "Criminals who routinely encounter heavily armoured Arbitrators or enforcers often seek ways to penetrate their defences. These efforts range from the pathetic to the surprisingly lethal. A f ine example of the latter comes from the 812.M41 Ghul Mine uprising on Sepheris Secundus, when mutant gangs successfully isolated and hacked to death a small Arbites patrol using tools equipped with heavily modified disruptor f ields from mining rigs. Few samples of these weapons now exist, as the Arbites infamously purged the rebellious Ghul Mine with nerve gas, but the examples that did survive now command a f ine price on the Calixian black market.",
-   "chars": 646
+   "chars": 646,
+   "categories": []
   },
   {
    "table": 0,
@@ -143,7 +153,8 @@
    "page": 63,
    "heading": "hredrian shoCk-staFF",
    "text": "These unusual weapons are used by the noble Hallmarshals of Hredrin. On a hive world rife with knife wielding thugs, these brave enforcers patrol the vast underground chambers of the great tunnel-cities armed with elegant metal poles surmounted at each end with buzzing shock generators. The Hallmarshalls have developed a unique style off ighting which enables them to keep opponents well beyond arm’s length before they lunge in and drop them gasping to the cold floor by use of the stunning energies of their weapons.",
-   "chars": 520
+   "chars": 520,
+   "categories": []
   },
   {
    "table": 0,
@@ -156,7 +167,8 @@
    "page": 63,
    "heading": "orthlaCk ‘grudge’—pattern extendaBle shoCk Baton",
    "text": "This weapon expands with a f lick of the wrist from a small, easily concealable rod no longer than the width of a hand to a slim eighteen-inch long club. The weapon contains a tiny shock generator that can generate five Shock discharges before it requires recharging. It is common amongst undercover investigators who wish their quarry to survive for interrogation, and occasionally f inds its way into the armouries of more secretive organisations like the Inquisition.",
-   "chars": 470
+   "chars": 470,
+   "categories": []
   },
   {
    "table": 0,
@@ -169,7 +181,8 @@
    "page": 63,
    "heading": "shoCker",
    "text": "These are small, box-shaped devices with a pair of tiny spikes at one end. When a button on the back of the box is pressed, blue sparks arc between them and a smell of ozone fills the air. When pressed against the exposed skin of a victim, they will receive a substantial electrical shock, stunning them into immobility. This is an ancient technology, and mankind returns to it time and time again, in a variety of different guises.",
-   "chars": 432
+   "chars": 432,
+   "categories": []
   },
   {
    "table": 1,
@@ -182,7 +195,8 @@
    "page": 64,
    "heading": "ius automatiC",
    "text": "Not even planetary lords can gainsay an Arbites Precinct commander’s choice of the weapons issued to his officers. Load-outs range from innocuous unpowered batons to full blown military weapons like bolters or krak grenades. However, there are certain weapons that are distributed to the Arbites by Lord Marshal Goreman as a matter of course, and the Ius pistol falls within this category. Normally used as a backup weapon alongside the Arbites shotgun, the Ius is ubiquitous amongst both the Calixian Arbites and planetary enforcers of Scintilla. This weapon is a solid and unspectacular yet utterly reliable pistol, crafted by the gunsmiths of Gunmetal city to be as sturdy as possible. Typically issued to junior ranks within both organisations, this weapon is designed to be foolproof and to withstand punishment that would damage other f irearms. Many of these humble weapons are thousands of years old, having served generations of lawmen and women in some of the toughest hives in the galaxy.",
-   "chars": 999
+   "chars": 999,
+   "categories": []
   },
   {
    "table": 1,
@@ -195,7 +209,8 @@
    "page": 64,
    "heading": "“Judgeslayer” handCannon",
    "text": "All miscreants and lawbreakers fear their nefarious activities coming to the attention of either the Arbites or the local Enforcers. The more desperate among these scum take precautions against such discovery, seeking out Hereteks or backstreet killsmiths and demanding weapons capable of stopping a carapace-armoured Arbitrator in his tracks. Thousands of different conf iscated “Judgeslayer” designs",
-   "chars": 401
+   "chars": 401,
+   "categories": []
   },
   {
    "table": 1,
@@ -208,7 +223,8 @@
    "page": 64,
    "heading": "raFFir ringleader pistol",
    "text": "Gifted to the Arbites as part of the planetary tithe by the Raffir clan manufactory smithmasters of Hive Subrique, these beautiful weapons are produced under licence using ancient Adeptus Mechanicus archprints. The pistols produced are huge, intimidating shock-and-terror weapons, designed for the execution of high profile targets at the height of anti- Imperial riots. These weapons are issued to senior Arbites officers, not so much for their accuracy or utility in a f ire fight, but for the damage they inf lict on both the person of rabble rousers and on the morale of their followers.",
-   "chars": 591
+   "chars": 591,
+   "categories": []
   },
   {
    "table": 1,
@@ -221,7 +237,8 @@
    "page": 64,
    "heading": "raFFir ‘pax FaCtorem’ riFle",
    "text": "Both Assassins and the Enforcers in Gunmetal city make use of sharpshooter teams, snipers who ensconce themselves among the gargoyles, heating ducts, and gantries of the great hives, the better to watch over every aspect of the lives of the fearful citizens below, and, when needed, to bring death. A variety of local-pattern sniper rif les are used for this purpose, including long-las and needler weapons. However, many skilled rif lemen rely upon more traditional solid projectile weapons, such as the Raffir ‘Pax Factorem’, a large calibre semi-automatic rifle of sturdy construction common amongst the weapons made in Gunmetal City.",
-   "chars": 637
+   "chars": 637,
+   "categories": []
   },
   {
    "table": 1,
@@ -234,7 +251,8 @@
    "page": 65,
    "heading": "Vox legi-pattern arBites ComBat shotgun",
    "text": "The primary weapon of the Arbites is the combat shotgun. It is valued for its stopping power, simplicity, reliability, and for its ability to intimidate. Even the most dusty, ancient Judge haunting the Halls of Judgement on Terra will have cut his teeth on the brutally effective shotgun drills which form the foundation of all Arbites combat training. A huge variety of different shotgun designs are used in different Precinct Fortresses across the galaxy, depending upon local forge worlds. The Vox Legi-pattern is particularly widespread amongst the Arbitrators of The Periphery, and is broadly typical of the weapons favoured by Calixian Arbitrators. Effectively a large-bore, locally manufactured version of the shotgun designs used by many planetary enforcers, the Vox Legi is a devastating and adaptable weapon that f ires shotgun shells nearly the size of those employed by the Adeptus Astartes. The increased size of the weapon reduces its ammunition capacity compared to that of its fellow shotguns, but it still remains more powerful and adaptable than a standard shotgun. Most patrolling Arbitrators take advantage of this f lexibility by carrying a variety of shotgun shell types so as to offer them different tactical options in the event of encountering a situation that requires their intervention. Over-engineered by a considerable margin, the weapon is also perfectly capable of being used as a large club— indeed, it is expressly designed with this secondary purpose in mind. It is also designed for maximum psychological impact, with a very audible pump action (standard Arbites riot training makes use of this). The sound of a hundred Arbitrators simultaneously chambering their weapons has ended countless riots over the millennia. The Vox Legi counts as a club when used in melee. The user may opt to hand load a single shotgun shell into the specially designed tube magazine as a single Full Action. This shotgun shell may be of a different type to the other shells in the gun, but must be the next shell f ired from the weapon.",
-   "chars": 2052
+   "chars": 2052,
+   "categories": []
   },
   {
    "table": 1,
@@ -247,7 +265,8 @@
    "page": 65,
    "heading": "Bulldog heaVy stuBBer",
    "text": "Although mistakenly regarded by many as a pure police force, it is far from unknown for the Arbites to engage in suppressing what are, in effect, full blown wars between opposing national, or even planetary, forces. As such, they have access to powerful heavy weapons to ensure that they are able to fulfil their divine mandate. The Arbites value reliability, tactical flexibility, and a menacing appearance in their weapons, and these qualities are expressed fully in the Bulldog heavy stubber. The Bulldog is regarded with great affection by its proponents, whom it has served faithfully since the Angevin Crusade. The weapon can be switched between belt or magazine feed easily, can accept a variety of exotic ammunition types without complaint, and can be carried at the hip in a gyro-mount or mounted on an Arbites Rhino.",
-   "chars": 826
+   "chars": 826,
+   "categories": []
   },
   {
    "table": 2,
@@ -261,9 +280,7 @@
    "heading": "adeptus arBites CarapaCe armour",
    "text": "The appearance of the Adeptus Arbites strikes fear into the hearts of criminals and the lawless. The task of crafting the signature carapace armour of the Adeptus Arbites falls to a variety of worlds in the Calixis Sector. The Calixian Adeptus sees to the manufacturing of equipment for its Fortress Precincts on many of the Forge Worlds, so that it would require a sector wide revolt to jeopardise the supply lines. The carapace armour is constructed from dense plasteel plates overlaying a synthetic polyplastic f ibre weave that must be produced in the orbital null-gravity manufactorum above the Lathe worlds. Calixian Arbites carapace armour is designed to be clipped together and worn over a light, breathable bodyglove, the armour carefully constructed and tailor-made to the proportions of the Arbitrator concerned. Given that the armour must be worn for hours at a time, often during periods of extreme physical exertion, it must be light and comfortable, and it succeeds surprisingly well on these fronts. The armour is completely unpowered, though it is often equipped with a number of mag-strips which permit weapons and other equipment to be attached directly to the armour without the need for clumsy straps and external clips. The Carapace helm is equipped with a micro-bead (or “vox-torc”) and is open at the mouth to allow easier verbal communication. The helm is, however, capable of being hermetically sealed in seconds; and has mountings for a rebreather, which is usually magnetised to the belt when not in use. It also contains polarising lenses which react instantly to light over a certain lumen level, and which have the effect of negating photon f lash grenades completely. A benef icial side effect of this approach is that it makes it impossible to see which direction an Arbitrator is looking. The armoured gloves are cunningly wrought devices colloquially known as “lock gloves” in Calixian Arbites terminology, which count as recoil gloves. The armour has a number of magnetised attachment strips that are capable of carrying the Arbitrator’s weapons and equipment. Typically, an Arbitrator in the field will be equipped with a holstered Ius automatic pistol, three clips of ammunition, a rebreather, a vox-torc, a lamp pack that can be handheld or swiftly attached to any Arbites weapon, a power maul, two grenades (of any type), and two pairs of magnacles in addition to a basic weapon and ammunition. The armour has a very large mag-strip on the back which is capable of mounting a single basic weapon of up to 10kg in weight.",
    "chars": 2560,
-   "category_heading": "adeptus arBites CarapaCe armour",
-   "category_page": 65,
-   "category_text": "The appearance of the Adeptus Arbites strikes fear into the hearts of criminals and the lawless. The task of crafting the signature carapace armour of the Adeptus Arbites falls to a variety of worlds in the Calixis Sector. The Calixian Adeptus sees to the manufacturing of equipment for its Fortress Precincts on many of the Forge Worlds, so that it would require a sector wide revolt to jeopardise the supply lines. The carapace armour is constructed from dense plasteel plates overlaying a synthetic polyplastic f ibre weave that must be produced in the orbital null-gravity manufactorum above the Lathe worlds. Calixian Arbites carapace armour is designed to be clipped together and worn over a light, breathable bodyglove, the armour carefully constructed and tailor-made to the proportions of the Arbitrator concerned. Given that the armour must be worn for hours at a time, often during periods of extreme physical exertion, it must be light and comfortable, and it succeeds surprisingly well on these fronts. The armour is completely unpowered, though it is often equipped with a number of mag-strips which permit weapons and other equipment to be attached directly to the armour without the need for clumsy straps and external clips. The Carapace helm is equipped with a micro-bead (or “vox-torc”) and is open at the mouth to allow easier verbal communication. The helm is, however, capable of being hermetically sealed in seconds; and has mountings for a rebreather, which is usually magnetised to the belt when not in use. It also contains polarising lenses which react instantly to light over a certain lumen level, and which have the effect of negating photon f lash grenades completely. A benef icial side effect of this approach is that it makes it impossible to see which direction an Arbitrator is looking. The armoured gloves are cunningly wrought devices colloquially known as “lock gloves” in Calixian Arbites terminology, which count as recoil gloves. The armour has a number of magnetised attachment strips that are capable of carrying the Arbitrator’s weapons and equipment. Typically, an Arbitrator in the field will be equipped with a holstered Ius automatic pistol, three clips of ammunition, a rebreather, a vox-torc, a lamp pack that can be handheld or swiftly attached to any Arbites weapon, a power maul, two grenades (of any type), and two pairs of magnacles in addition to a basic weapon and ammunition. The armour has a very large mag-strip on the back which is capable of mounting a single basic weapon of up to 10kg in weight."
+   "categories": []
   },
   {
    "table": 2,
@@ -277,9 +294,7 @@
    "heading": "arBites riot armour",
    "text": "The Arbites are often called to break up riots. Whatever the nature of the disturbance, whether it be a queue war involving disparate packs of petitioners outside Administratum scriptoria, or desperate food riots aimed at snatching resources from tithe shuttles, the Arbites will not falter before the mob. When facing large, ill disciplined multitudes armed with cobblestones, planks, or staves, the Arbites will attach panels of protective cushioned wadding over parts of their carapace armour to protect against impact damage. These pads are often brightly coloured, and are designed not only to protect the Arbitrator, but to signal to rioters that they are about to be routed. Riot armour is a simple, but encumbering, collection of cushioned pads that are attached to vulnerable parts of standard carapace armour when facing riots. They add 1 point of additional AP to all locations, but this additional 1 point of AP will only protect against Impact Damage. All other types of Damage bypass riot armour completely. The armour is unwieldy and encumbering, and reduces a character’s Agility by 10 points when worn.",
    "chars": 1119,
-   "category_heading": "arBites riot armour",
-   "category_page": 66,
-   "category_text": "The Arbites are often called to break up riots. Whatever the nature of the disturbance, whether it be a queue war involving disparate packs of petitioners outside Administratum scriptoria, or desperate food riots aimed at snatching resources from tithe shuttles, the Arbites will not falter before the mob. When facing large, ill disciplined multitudes armed with cobblestones, planks, or staves, the Arbites will attach panels of protective cushioned wadding over parts of their carapace armour to protect against impact damage. These pads are often brightly coloured, and are designed not only to protect the Arbitrator, but to signal to rioters that they are about to be routed. Riot armour is a simple, but encumbering, collection of cushioned pads that are attached to vulnerable parts of standard carapace armour when facing riots. They add 1 point of additional AP to all locations, but this additional 1 point of AP will only protect against Impact Damage. All other types of Damage bypass riot armour completely. The armour is unwieldy and encumbering, and reduces a character’s Agility by 10 points when worn."
+   "categories": []
   },
   {
    "table": 2,
@@ -292,7 +307,8 @@
    "page": 66,
    "heading": "BallistiC Cloth surCoat",
    "text": "Many senior Arbitrators wear formal surcoats over their carapace armour in the discharge of their duties. The origin of this practice is unknown, but is apocryphally said to have begun on Terra, where the corrosive acid rain of that most holy of hive worlds tends to strip the paint off unprotected armour. The advanced weave of these garments adds somewhat to the protective quality of the carapace armour beneath. This article of clothing adds +1 AP to the arms and body of the wearer, and can be worn over other armour, provided it has been tailor-made for the wearer and their equipment.",
-   "chars": 591
+   "chars": 591,
+   "categories": []
   },
   {
    "table": 2,
@@ -306,9 +322,7 @@
    "heading": "gutterForged armour",
    "text": "On occasion, truly desperate criminals will create for themselves suits of home-forged carapace armour. Usually of poor quality and almost impossibly heavy, these suits are haphazard affairs crudely welded or hammered together from pig iron plates by blacksmiths or forgeworkers. On occasion, these crude suits have proved surprisingly effective, and every year the bloodstains are carefully washed off new examples which are then mounted carefully on display in Cold Vaults across the Calixian Fortress Precincts. Although offering strong protection, these suits of solid metal armour, (usually consisting of a slit bucket helm, shoulder pads, and frontal and rear metal “aprons”) are severely encumbering. Anyone wearing this armour suffers a -15 penalty to Agility.",
    "chars": 768,
-   "category_heading": "gutterForged armour",
-   "category_page": 66,
-   "category_text": "On occasion, truly desperate criminals will create for themselves suits of home-forged carapace armour. Usually of poor quality and almost impossibly heavy, these suits are haphazard affairs crudely welded or hammered together from pig iron plates by blacksmiths or forgeworkers. On occasion, these crude suits have proved surprisingly effective, and every year the bloodstains are carefully washed off new examples which are then mounted carefully on display in Cold Vaults across the Calixian Fortress Precincts. Although offering strong protection, these suits of solid metal armour, (usually consisting of a slit bucket helm, shoulder pads, and frontal and rear metal “aprons”) are severely encumbering. Anyone wearing this armour suffers a -15 penalty to Agility."
+   "categories": []
   },
   {
    "table": 2,
@@ -322,9 +336,7 @@
    "heading": "Judge armour",
    "text": "Judges have the authority to requisition whatever equipment is held within the armouries or Cold Vaults of their planet’s Precincts, and as such will wear whatever they want in the field. Some pride themselves on wearing the same battered carapace armour they wore when patrolling decades ago as a humble arbitrator; however, most accept that their superior station as a lord of the Emperor’s justice demands more spectacular and intimidating garb. Judges will typically wear the f inest examples of carapace armour available, constructed by master artisans, together with antique f lowing robes and elaborate headdresses from different periods of humanity’s judicial history. A Judge’s armour will vary from world to world, as he or she seeks to ref ine their appearance so that it causes the most awe and fear in an individual planetary population. Judge armour is broadly similar to normal Arbites carapace armour in terms of its level of protection, but it incorporates theatrical and gaudy elements which suggest (in local historical terms) the power and majesty of the Arbites. When a Judge is required to take an Interrogation or Intimidate Test, they gain a +5 bonus against individuals from the planet where the Judge is stationed while wearing this armour.",
    "chars": 1266,
-   "category_heading": "Judge armour",
-   "category_page": 66,
-   "category_text": "Judges have the authority to requisition whatever equipment is held within the armouries or Cold Vaults of their planet’s Precincts, and as such will wear whatever they want in the field. Some pride themselves on wearing the same battered carapace armour they wore when patrolling decades ago as a humble arbitrator; however, most accept that their superior station as a lord of the Emperor’s justice demands more spectacular and intimidating garb. Judges will typically wear the f inest examples of carapace armour available, constructed by master artisans, together with antique f lowing robes and elaborate headdresses from different periods of humanity’s judicial history. A Judge’s armour will vary from world to world, as he or she seeks to ref ine their appearance so that it causes the most awe and fear in an individual planetary population. Judge armour is broadly similar to normal Arbites carapace armour in terms of its level of protection, but it incorporates theatrical and gaudy elements which suggest (in local historical terms) the power and majesty of the Arbites. When a Judge is required to take an Interrogation or Intimidate Test, they gain a +5 bonus against individuals from the planet where the Judge is stationed while wearing this armour."
+   "categories": []
   },
   {
    "table": 2,
@@ -338,9 +350,7 @@
    "heading": "Verispex armour",
    "text": "The Verispex Adepts on loan from the Inquisition are individuals with a unique perspective on the galaxy, a skewed outlook gained by years of focused study. These crime-teks do not require the same standard of protective armour as frontline Arbitrators, yet they are still operating alongside Arbites agents, and must be clothed in garments that express their standing. Verispex armour symbolically resembles Arbitrator carapace armour, but is far lighter and more comfortable. It contains a variety of special tools and scanners, including an auspex, chrono, combi-tool and data-slate. In addition, the armour has storage space for specialised tools, granting a +10 bonus Awareness and Medicae tests made to find information in the field (such as looking over a dead body or tracing the trajectory of a bullet).",
    "chars": 812,
-   "category_heading": "Verispex armour",
-   "category_page": 66,
-   "category_text": "The Verispex Adepts on loan from the Inquisition are individuals with a unique perspective on the galaxy, a skewed outlook gained by years of focused study. These crime-teks do not require the same standard of protective armour as frontline Arbitrators, yet they are still operating alongside Arbites agents, and must be clothed in garments that express their standing. Verispex armour symbolically resembles Arbitrator carapace armour, but is far lighter and more comfortable. It contains a variety of special tools and scanners, including an auspex, chrono, combi-tool and data-slate. In addition, the armour has storage space for specialised tools, granting a +10 bonus Awareness and Medicae tests made to find information in the field (such as looking over a dead body or tracing the trajectory of a bullet)."
+   "categories": []
   },
   {
    "table": 2,
@@ -353,7 +363,8 @@
    "page": 67,
    "heading": "Verispex helm",
    "text": "In order to comprehend the often mystifying scenes left behind by the galaxy’s killers and assassins, the Verispex Adepts employ a wide variety of tools, custom crafted by Calixian Manufactorums. Issued with the Adept’s Verispex armour, the Verispex helm is a diagnostic and detective device resembling prey-sight goggles mounted with a variety of eyepieces and lamps. The helm employs a number of polarised eyelenses and lume frequencies to locate bloodstains and other bodily f luids. The rare chemicals found in the oceans of Landunder also allow the Verispex helm to analyze scent and pheromone trails, an invaluable tool for the Verispex Adepts working beside the Calixian Arbites. Many Verispex Adepts will attempt to acquire a Verispex helm for their own use, especially when in the field with an Inquisitorial cell. The Verispex helm includes both infra-red goggles and a photo-visor (see page 147 of the Dark Heresy rulebook). In addition, the Verispex helm adds +10 to Search and Tracking Tests.",
-   "chars": 1005
+   "chars": 1005,
+   "categories": []
   },
   {
    "table": 3,
@@ -366,7 +377,8 @@
    "page": 67,
    "heading": "synFord-pattern “loCkshield”",
    "text": "The Arbites commonly make use of heavy, ceramite shields during operations of all types. These are rectangular plates, worn on one arm, which are typically equipped with a heavily armoured viewport that offers protection to the operator. The Synford “Lockshield” is a relatively standard example of the type, but with one unusual and def ining feature. The lockshield, like most Arbites shields, is designed with an armourglass viewport and a f iring port through which a basic or pistol weapon can be f ired without penalty. It also contains a powered vox-hailer linked to the vox-torc of the most senior Arbitrator present, allowing that officer to rebuke and remonstrate over even the most deafening racket. It contains mag-strips on both sides, which enable prisoners to be secured directly to the shield by magnacles. Its most unusual feature is its ability to lock solidly with adjacent lockshields to create an armoured wall behind which Arbitrators can advance as a unit. A lockshield requires one hand to use and provides +4 AP to that arm and the torso of the user. The shield is taller than most Arbites shields, and as such can additionally provide the +4 AP protection to the head when the user is in motion, or the legs when stationary. The shield can be locked using mag-strips to shields adjacent to it; the Arbites use this to create walled “Lockshield” formations during particularly lethal riots, or to advance large groups of Arbites down wide, f ire swept corridors.",
-   "chars": 1487
+   "chars": 1487,
+   "categories": []
   },
   {
    "table": 3,
@@ -379,7 +391,8 @@
    "page": 67,
    "heading": "enForCer riot shield",
    "text": "These transparent circular shields have a diameter of about 2 feet, and are constructed of lightweight polycarbonate that offers protection against impact attacks and limited protection against many other types of assault. Because the shield is attached at the wrist, an Enforcer may prefer this shield over other protection, as it keeps his hand free to operate other equipment (such as a vox) or a pistol. These shields offer +3 AP against attacks made against the body and one arm from weapons with the Primitive quality, and +1 AP to attacks of all other kinds made against the same areas. An Acolyte using an Enforcer riot shield may still carry and manipulate objects in his shield hand, up to pistol-sized weapons.",
-   "chars": 721
+   "chars": 721,
+   "categories": []
   },
   {
    "table": 4,
@@ -392,7 +405,8 @@
    "page": 68,
    "heading": "gene printer",
    "text": "This compact piece of apparatus can be worn as a backpack, and will provide (with reasonable accuracy) conf irmation as to whether two pieces of biological residue come from the same person. They are used by the Arbites Verispex teams to prove guilt based upon gene-spoor (hair follicles, skin, etc.) left at crime scenes. While many would-be criminals decry this “evidence” as suspicious at best, Lord Marshal Goreman asserts that the devices are serviced regularly by trained Adeptus Mechanicus personnel. Gene printers are relatively simple devices, and lack the nuanced power of the larger, holy Omnissian constructs stored within the great altar-templums of the Mechanicus. These legendary devices are said to be able to unspool a supplicant’s genome all the way back to ancient Terra, providing a wealth of genetic information about him and his entire line. The gene-printer requires an Ordinary (+20) Tech-Use Test to perform the proper rituals of tek-obeisance. A success will conf irm whether or not two gene-spoor samples placed within the device come from the same person. The machine-spirits of gene-printers are relatively simple, however, and at the GM’s discretion, complex genetic factors (genetic manipulation, twins, xenos tampering, etc.) may interfere with the result.",
-   "chars": 1288
+   "chars": 1288,
+   "categories": []
   },
   {
    "table": 4,
@@ -405,7 +419,8 @@
    "page": 68,
    "heading": "lord marshal goreman’s Carta sanguine",
    "text": "These are bounties placed on the head of notorious criminals by Lord Marshal Goreman himself. Although such documents are unpopular with the Arbites, they recognise that even they, from time to time, need assistance in tracking down particularly elusive criminals. The introduction of these cartas has created a vast class of interplanetary bounty hunters, who travel from world to world in search of the Imperium’s foes. These warrants can be a Calixian Judge’s nightmare, so complex are the conf licting jurisdictions involved. However, on rugged frontier worlds, they are the readiest form of justice available. The right to pursue Calixan Cartas Sanguine can be purchased on certain worlds. The bearer of such a carta is permitted under Imperial law to travel from world to world in pursuit of the individual named in the document, and to carry such weapons as are locally permitted on any Imperial world to facilitate his capture. The precise cost, terms, and effect of each carta, together with the details of the issuing authority, should be determined by the GM. Cartas Sanguine have an availability of Rare on most worlds, and should cost at least 100 Thrones, even for a simple bounty. Once the terms of the Calixian Carta are met, however, the hunter is entitled to redeem the carta for ten times its original value. The Lord Marshal’s Carta Sanguine serve as a “Calixian Most Wanted” for many bounty hunters. The list (and attendant crimes) fills nearly four thousand pages of carefully illuminated text. These books are available for reference on many worlds, but the distribution of such is left to the local authorities.",
-   "chars": 1635
+   "chars": 1635,
+   "categories": []
   },
   {
    "table": 4,
@@ -418,7 +433,8 @@
    "page": 68,
    "heading": "loCk-punCh",
    "text": "A simple two-handed cylinder with a salvaged grav-plate generator built in, the lock-punch is designed to quickly disable door locks. The user presses the cylinder against the lock and triggers the plate, which generates a localized maelstrom of gravitic energies that tear the lock (or occasionally the entire door) apart. The user must be wary, however, as the temperamental mechanism may backf ire and throw the user across a room—or into the ceiling. The most common form of the lock-punch is crafted from stolen grav-plating found in long forgotten corridors of Hive Subrique. It is rumoured that the entire Hive was built on the remnants of a Rogue Trader’s vessel, but more level heads point to deep sea pressures as a reason to install grav-plates deep within the Hive’s infrastructure. Using the lock-punch is a Full Round Action. The user must press the device’s barrel against the lock and make a Challenging (+0) Tech-Use Test. Success destroys a lock on a standard door of AP 16 or less (this usually includes thin rockcrete, iron, and steel). Particularly f limsy doors, such as wooden ones, are blown apart in their entirity. Tough doors such as adamantium hatches or ceramite vault doors cannot be affected by the lock-punch. If the user rolls 4 or more Degrees of Failure, the device misf ires and it throws him 2d10 metres away. This deals damage as if he had fallen from the same height, and may have other adverse environmental effects as well (such as if the user is standing on a ledge!). Good and Best Craftsmanship versions throw the user on 5 and 6 Degrees of Failure, respectively. Poor Craftsmanship versions impose a –10 on Tech-Use Tests.",
-   "chars": 1667
+   "chars": 1667,
+   "categories": []
   },
   {
    "table": 4,
@@ -431,7 +447,8 @@
    "page": 68,
    "heading": "magnaCles",
    "text": "These are magnetised handclamps—a snap-open hoop constructed of hardened and tempered steel that seals around a suspect’s wrist and locks together using powerful magnets. These same magnets (controlled by a simple set of buttons operated by the keyholder) allow suspects to be rapidly clamped to lampposts, Rhino APCs, or other metallic objects. The magnets are intensely powerful, and almost impossible to separate from each other or whatever they are attached to. Arbites officers usually carry at least two pairs of these on their person at any time, and most Arbites vehicles contain dozens. Magnacles are about as advanced and well constructed as wrist restraints can get. All Tests (Contortionist, Security, or even pure Strength) to escape the bonds are always taken with at least a Very Hard (-30) penalty, and take three times as long as normal.",
-   "chars": 854
+   "chars": 854,
+   "categories": []
   },
   {
    "table": 4,
@@ -444,7 +461,8 @@
    "page": 69,
    "heading": "magnetiC harness",
    "text": "The Magnetic Harness f inds use on many Calixian worlds where Hive structures and readily abundant metal surfaces are not common occurances, or where an Arbitrator must operate alone. The multiple magnets can either be used as simple surfaces, or as magnetic field generators of their own. The first of their type were simple metal plates, strapped to the arms, legs, and torso of the Arbitrators of Iocanthos, but the system has long since been refined by Calixian Tech-Adepts. Each magnetic plate can be activated and de-activated individually, holding a weapon, piece of equipment, or even a suspect to the plate. Simple taps on the center of the plate set the device to release when pressure is applied, or to hold until the Arbitrator inputs a command sequence. An Arbitrator with a magnetic harness is treated as having the Quick Draw Talent, usable on any object stored on his magnetic harness. In addition, if an Arbitrator has the Quick Draw Talent he may also stow equipment weapons as a Free Action.",
-   "chars": 1010
+   "chars": 1010,
+   "categories": []
   },
   {
    "table": 4,
@@ -457,7 +475,8 @@
    "page": 69,
    "heading": "pinner",
    "text": "Scintilla’s Arbites make extensive use of magnetic latches and holsters to carry their gear and secure prisoners. To help foil their operations, certain factions of the Kasballica have invested in devices called pinners. These coil-generators emit a charged f luctuating mag-field. Though it does not magnetically charge items itself, it greatly amplif ies the power of existing magnets. Once activated, the device affects all magnetic devices within 30 metres for 2d10 Rounds, supercharging them. Any attempt to separate the magnet from the surface they are attached to requires a Hellish (–60) Strength Test. Good and Best Craftsmanship versions increase the radius by 5 metres and 10 metres, respectively. Poor Craftsmanship versions decrease the radius by 10 metres.",
-   "chars": 770
+   "chars": 770,
+   "categories": []
   },
   {
    "table": 4,
@@ -470,7 +489,8 @@
    "page": 69,
    "heading": "strait Cape",
    "text": "The Chasteners of the Calixis Sector know that in order to break the most hardened criminals it is important to carefully manage every aspect of their incarceration. A key early step in this process is to isolate and disorient them. Strait capes are used to achieve this. These are specially made heavy sacks constructed of strong synthetic canvas which are thrown over suspects. Their limbs are then pulled through holes in the sack, immobilised and hogtied using internal chains, and an attached hood containing a blindfold, gag, and earmuffs is then thrown over the suspect’s head. Completely helpless, the subject can then be attached to the exterior hooks and clamps on Arbites vehicles and roared away into the night to await the pleasure of the Chasteners. All Tests (Contortionist, Security, or even pure Strength) to escape the bonds of a strait cape are always taken with at least a Very Hard (-30) penalty, and take five times as long as normal. Throughout the course of their incarceration within a strait cape, the subject cannot use any Skills or Talents which depend upon sight, sound, or use of their voice, limbs, or hands.",
-   "chars": 1140
+   "chars": 1140,
+   "categories": []
   },
   {
    "table": 4,
@@ -483,7 +503,8 @@
    "page": 69,
    "heading": "VertiCal spindle set",
    "text": "The outer walls of hive cities are often nightmarish drops that can see an unfortunate buffeted by howling winds and toxic gas emissions before falling for kilometres and smashing to death on their armoured f lanks. However, the very inhospitable nature of this environment can prove appealing, as it can often provide an unexpected means of access to restricted areas. The need to operate on a hive’s outer shell gave rise to the invention of the spindle-set. Originally said to have been invented by menial tech-wights of the Vertical Hives of far-distant Hilraxis, the design travelled to the Calixis Sector with a succession of Chartist Captains. Currently, tech-wight menials and Reclaimators produce varying versions of spindle sets in several different hives. These devices have proven particularly popular on Ambulon (given that the entire hive exists on a mobile shell hundreds of metres above the ground) and Sibellus. They have not caught on in Hive Tarsus, on the other hand, as the burning desert sun heats the outer shell of the hive to unbearable levels. Spindle sets consist of heavy, reinforced gloves and boots, connected with feed-lines and power leads to a central unit worn on the user’s back. The gloves and boot toes have blunt plates attached to them—powerful electro-magnets, activating when pressed against metal surfaces and deactivating when pulled from the attached surface in a specific fashion. In addition, the plates can detach from the spindle set, allowing the wearer to lower himself on adamantium-weave monoline. Anywhere from one to all four of the plates (both hands and feet) can detach in this manner. This device allows the user to climb any ferromagnetic surfaces (such as most iron alloys) without using the Climb Skill at 25 percent of their standard speed, even upside down. Unfortunately, the clanking of metal on metal, however soft, does impose a –5 penalty to any Silent Move Tests. By detaching from the magnetic plates, the user can also lower himself up to 50 metres. Good Craftsmanship versions of spindle sets have inbuilt compressor launchers that allow the user to f ire the magnetic plates at distant surfaces and pull himself in. This is a Half Action requiring a Challenging (+0) Ballistic Skill Test, although in the case of particularly large targets (such as a wall) the GM can grant a size modif ier or waive the Test entirely. Best Craftsmanship versions use monof ibre hairs on the plates that burrow into surfaces, allowing the user to climb any surface. Poor Craftsmanship versions do not have detachable plates or monoline at all.",
-   "chars": 2599
+   "chars": 2599,
+   "categories": []
   },
   {
    "table": 4,
@@ -496,7 +517,8 @@
    "page": 70,
    "heading": "Vox-piCkup",
    "text": "These tiny devices, taking the form of black boxes no larger than the joint of a child’s thumb, are technological wonders from a forgotten age. They are capable of eavesdropping upon any conversation within a 10-metre radius. They can either record up to 100 hours of such conversation, or directly transmit them contemporaneously in short, secure bursts to waiting receivers. The Arbites make extensive use of this equipment to obtain damning evidence against suspects. Enforcers make use of similar devices, though usually they are less sophisticated and easier to detect. The Inquisition also has a great fondness for these machines. Activating a vox-pickup is a Full Action, though they are so simple to use that no Tech-Use Test is required. Detecting an activated vox-pickup is a far harder proposition: anyone searching for one that has been planted must make an Opposed Search Test, pitting his Search Test against an Intelligence Test taken by the person who concealed the voxpickup. At the GM’s discretion, modif iers may be applied for possessing equipment which can detect burst transmissions, or for having foreknowledge of the actual existence of voxpickups in a given location.",
-   "chars": 1192
+   "chars": 1192,
+   "categories": []
   },
   {
    "table": 4,
@@ -509,7 +531,8 @@
    "page": 70,
    "heading": "Vox-priVaCy Field",
    "text": "Much in demand amongst the secretive Kasballica crime lords, these energy f ields create a shimmering dome of force which sound and light do not penetrate. These f ields are used to obfuscate their users from the prying eyes of Arbites and Enforcers alike, the better to smoothly affect the lucrative transactions these underworld lords and ladies thrive upon. A privacy field generates a dome off lickering blue light with a ten-foot radius that cannot be seen through or eavesdropped upon. The field offers no physical protection whatsoever, other than visual cover. Each is unique, usually mounted in a small handled case or on a Servo-Skull.",
-   "chars": 645
+   "chars": 645,
+   "categories": []
   },
   {
    "table": 4,
@@ -522,7 +545,8 @@
    "page": 70,
    "heading": "wall eater",
    "text": "It is one thing to invent a corrosive substance that only reacts with biological tissues, but inventing an acid that leaves flesh untouched while devouring stone and steel is another matter entirely. Creating the substance is merely the first problem to overcome—storing it is just as difficult. On the Hive world of Landunder, the noted chymist and savant Maris Pascure invented such a compound, distilled and processed from Landunder’s chemical seas. Though the genius in devising the compound was impressive in and of itself, his design for containing it was far more creative. Pascure tampered with the genetic structure of insectoid hive vermin, creating a creature that would generate the acid within its body and dispense it through its mandibles. He sold it to a local criminal syndicate just before being arrested and executed by the local enforcers for devising materials that could critically destabilize a hive’s structural integrity. The wall eater is an insectoid creature the size of a man’s thumb. The user squeezes the creature’s bloated thorax, forcing the acid through its mandibles and onto the desired surface. One creature can generate enough acid to draw a two metre line, and the acid eats through up to 30 centimeters of adamantium before dissipating. It takes a week for a wall eater to replenish its acid reserves. It is completely harmless to humans, but the wall eaters must be kept in wooden, bone, or ivory cages lest they eat through the bars. There are no Poor, Good, or Best Craftsmanship versions of this item.",
-   "chars": 1545
+   "chars": 1545,
+   "categories": []
   },
   {
    "table": 5,
@@ -535,7 +559,8 @@
    "page": 71,
    "heading": "Clear",
    "text": "Seen in use at many underhive gatherings in the Drusus Marches, Clear allows a reveller to imbibe huge amounts of alcohol with little or no effect, and can even protect against most common poisons. It is made from a plant native to Monrass, and the tar-like gum is chewed for its poison protection qualities, despite its harshly bitter taste. When taking Clear, the user gains the Decadence Talent and +30 to any Toughness-based tests against passing out or the effects of poisons. Consumers will always face a powerful migraine roughly 3 hours after it is consumed, and must refrain from strenuous work for 1d5 hours.",
-   "chars": 618
+   "chars": 618,
+   "categories": []
   },
   {
    "table": 5,
@@ -544,7 +569,8 @@
    "kind": "gear",
    "table_page": 71,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 5,
@@ -557,7 +583,8 @@
    "page": 71,
    "heading": "holdFast",
    "text": "This drug is smuggled in from Elros, despite the dangers of operating on the feudal planet. It goes by many names, such as Puremind in the hives of Samson IV, but no matter the name any user will recognise the greasy feel of the bluish liquid. When injected, it f lows into the neural byways and makes the mind rigid, causing users to be stubborn. Any neurological drugs are at -30 to their normal effects for 2d5 hours but the user will also suffer -20 to all Willpower based tests fore that duration.",
-   "chars": 502
+   "chars": 502,
+   "categories": []
   },
   {
    "table": 5,
@@ -570,7 +597,8 @@
    "page": 71,
    "heading": "hyperexia",
    "text": "Also known as Glob in the common Penopass hive-slang, Hyperexia is a refined chemical from the wastelands. When ingested in frequent measured doses, it will thicken the skin into a rubbery texture. Consumers will gain a greater tolerance for extremes of heat and cold, allowing them to function normally where others would require specialised clothing. This is especially useful as the Penopassian days can reach sweltering temperatures, and the nights can freeze blood. Hyperexia consumers gain the Resistance (Cold, Heat) Talent and as it drives a much higher metabolic rate, they will suffer 1 point of Fatigue. Hyperexia must be taken at least a dozen times over the course of as many days before it takes effect. After which the user must take one dose every week to maintain their thickened skin.",
-   "chars": 802
+   "chars": 802,
+   "categories": []
   },
   {
    "table": 5,
@@ -583,7 +611,8 @@
    "page": 71,
    "heading": "karrikian red-eye",
    "text": "Despite the name, this drug doesn’t change eye colour. It gets it’s name from the Ogryn of Karrik, who some say, have the ability to see the heat of tanks from miles away. The drug does allow the user to see slightly more into the infra-red spectrum than normal humans. They are able to detect heat signatures from departed vehicles for example or notice which door a suspect is hiding behind. Users gain +20 to Awareness tests to detect heat-based images for 1d5 hours. Overuse though dims eyesight, and users will require excessive light to see properly. If used more than once per day a Difficult (-10) Toughness Test is required to inf lict -20 to all vision-based tests for that day.",
-   "chars": 688
+   "chars": 688,
+   "categories": []
   },
   {
    "table": 5,
@@ -596,7 +625,8 @@
    "page": 72,
    "heading": "Leatherwort",
    "text": "A fungal derivative found on Loss, where the growth was often simply eaten raw as an emergency foodstuff, Leatherwort is now more frequently used by gangs throughout the Malfian subsector and is often called Tuff. When allowed to decay, then dried and pressed, the thick powdery slabs can be rubbed into skin. Applied areas turn a mottled dark green as the chemicals seep in, then slowly return to normal coloration. The pain receptors in those areas are deadened for hours, and the skin is much tougher than normal with the consistency of hard leather. Such areas count as having two additional Armour Points which can be added to regular armour, and the user gains +10 to Toughness based tests.",
-   "chars": 696
+   "chars": 696,
+   "categories": []
   },
   {
    "table": 5,
@@ -609,7 +639,8 @@
    "page": 72,
    "heading": "Sandstone",
    "text": "This drug is made from a pollen extract from what was thought to be a worthless plant on Cryus Vulpa. The Pleasuremeisters on Quaddis heard tales chewing the flowers granted odd neurochemical effects, but could never produce any useful extracts. Their failures though lead to Sandstone, the result of distilling the pollen into yellowish granules which are then packed into hard bricks. The grains can then be rubbed into the gums raw or ground into powder for injection. Sandstone induces a state of heightened mental determination, allowing the user to shrug off fearsome opponents, bleeding wounds, hunger, or other now lesser concerns. It also lets them withstand brutal interrogations and even chemicals designed to weaken their resistance. Sandstone lasts 1d5+3 hours, and grants +30 to all Willpower based tests plus another +10 to resist Interrogation attempts. Failure to pass a Difficult (-10) Toughness Test will result in taking 1 Fatigue point after it wears off.",
-   "chars": 976
+   "chars": 976,
+   "categories": []
   },
   {
    "table": 5,
@@ -622,7 +653,8 @@
    "page": 72,
    "heading": "Scav-Glysten",
    "text": "This drug is an unexpected by-product of the polluted effluvient dumped by the forges on Synford. Scavengers found pools of the oily liquid, and discovered that drinking it lessened some of their normally foul body odours. The hives of Clove refined the liquid to create Scav-Glysten, which is injected for maximum effectiveness. Once in the bloodstream it moves to the pores, altering sweat glands and other natural processes from emitting any scents, pheromones, or anything else that could be used for tracking. After repeated doses the user’s eyes will take on an unnatural appearance like an oil film, with rainbow patterns across the cornea. Scav-Glysten use imposes a -30 to any tracking attempts to detect the user via scent for 1d10 hours. They also gain the Concealment and Shadowing skills when attempting to hide from or track animals.",
-   "chars": 847
+   "chars": 847,
+   "categories": []
   },
   {
    "table": 5,
@@ -635,7 +667,8 @@
    "page": 72,
    "heading": "Scraper-Ripper",
    "text": "Scintilla is known for many grand things, but also for its seedy underbelly. Scraper-Ripper is crafted from rare blind fish found in the underhive lakes of Hive Sibellus. The pallid flesh is rendered down into a paste, and once dried can be injected or inhaled. Ripper is relatively common there, and has slowly spread across the sector by nobles who have dared visit its underhives in search of thrills. Scraper- Ripper speeds up reaction times but does not speed up corresponding thinking, so while the user can move away from sword strikes or duck away from incoming fire, they are also liable to leap at unknown noises or even attack a friend who surprises them. Ripper grants +30 to all Agility-based tests for 1d5 hours, but users must pass a Hard (-20) Willpower Test to avoid reacting violently when surprised by any stimuli.",
-   "chars": 833
+   "chars": 833,
+   "categories": []
   },
   {
    "table": 5,
@@ -648,7 +681,8 @@
    "page": 72,
    "heading": "Sisk Ash",
    "text": "Imported from Sisk, “Ash” is made from the burnt remains of a common bush-plant. These grey flakes are mixed with lho and smoked, producing a sweet distinctive scent which is so thick and cloying that it can even throw off Cybermastiff ’s attempting to track the original user. It induces a relaxed, calming state, primarily in the smoker but also in those around him if the smoke is allowed to gather. If not mixed with lho it is much more powerful, and can cause unconsciousness. The relaxing effects of Ash generally last 1d5 hours, and may require an Easy (+30) Willpower Test when the consumer is required to do something they chose not to do (such as go marching). Those using the pure drug must take a Hard (-20) Toughness Test or fall unconscious for 1 hour.",
-   "chars": 766
+   "chars": 766,
+   "categories": []
   },
   {
    "table": 5,
@@ -657,7 +691,8 @@
    "kind": "gear",
    "table_page": 71,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 5,
@@ -670,7 +705,8 @@
    "page": 72,
    "heading": "Zumthorian Greyve",
    "text": "While “in the Greyve”, everything simply exists in a thick fog that removes all external stimuli from care. Users may ignore Fatigue for 2d5 hours; they also gain +40 to all Toughness based tests and to resist any Interrogation attempts. Once the effect wears off though, they must pass a Very Hard (-30) Toughness Test or gain 2 points of Fatigue.",
-   "chars": 348
+   "chars": 348,
+   "categories": []
   },
   {
    "table": 6,
@@ -683,7 +719,8 @@
    "page": 74,
    "heading": "suBrique-pattern grapplehawks",
    "text": "Rarely used outside the Arbites, these exotic cyber-familiars take the form of elegant shining steel hawks. Their glittering crania contain the transplanted instincts of avians trained to seize moving targets without damaging them. These instincts, transferred to mechanical constructs f itted with powerful suspensors and talons capable of tearing through cast-iron, enable Arbites handlers to arrest suspects quickly (if brutally) on the streets of the Calixian Hives. Designed to be carried on the hip, or to perch elsewhere on the handler’s armour, the Subrique-pattern Grapplehawk can be deployed quickly in pursuit of a criminal. This well constructed Calixian variant of the arch-design is known to be somewhat lighter than many other types, and the built-in shock talons make use of speed rather than brute carrying strength.",
-   "chars": 833
+   "chars": 833,
+   "categories": []
   },
   {
    "table": 6,
@@ -696,7 +733,8 @@
    "page": 74,
    "heading": "suBrique “Bullpup” CyBer-mastiFF",
    "text": "This heavy duty Cyber-mastiff is most often employed by the Calixian Arbites, custom designed at the commission of Lord Marshal Goreman’s predecessors by the Adeptus Mechanicus within Hive Subrique. The beast is carefully crafted as a true terror weapon, a massively built and heavily-armoured steel construct of considerable bulk. Equipped with sub-sonic voxhailers that continually emit a selection of low frequency vocalisations designed to trigger fear in the local population where they are deployed, this model f inds frequent use during intense riots. Capable of shrugging off most small arms f ire, and of bringing down even large groups of well-armed opponents, the Bullpups tend to be used as a final weapon to launch at their foes preventing a civil uprising from turning into a civil war. Bullpups are equipped with shock jaws which can also double as chainblade weapons. The construct also has magnetic locking feet and jaws which enable the creature to lock on to a target and hold it in place.",
-   "chars": 1008
+   "chars": 1008,
+   "categories": []
   },
   {
    "table": 6,
@@ -709,7 +747,8 @@
    "page": 75,
    "heading": "suBrique “Bloodhound” CyBer-mastiFF",
    "text": "This variant of the Cyber-mastiffs crafted in the bowels of Hive Subrique makes use of the rare chemicals contained in Landunders oceans. Used to translate airborne particles into quantif iable data, the chemical ‘sniffers’ make the Bloodhound optimised for scent-based tracking roles. While many Cybermastiffs have some tracking ability, the programming and routines implanted within the Bloodhounds are trained by some of the f inest handlers available in the sector. Once implanted in a light Cyber-mastiff chassis, the animal instinct and repetitive training is linked to some of the most sophisticated olfactory sensors available in the sector (and some claim the Imperium). This formidable equipment suite is combined with an insidiously effective training regimen, which electrically stimulates the cogitator’s cortical centres upon completion of a successful ‘find.’ This practice causes the Bloodhound to become obsessive and tireless in its duties; the creatures have been rumoured to track targets for hundreds of miles without sleep or rest, although this may be a tall tale used to intimidate criminals into submission.",
-   "chars": 1132
+   "chars": 1132,
+   "categories": []
   },
   {
    "table": 6,
@@ -722,7 +761,8 @@
    "page": 75,
    "heading": "malFi-pattern eliminator-mastiFF",
    "text": "Though Malfian enforcers are known for being generally as corrupt and amoral as the rest of the planet, certain precincts have a particularly dark reputation. These enforcers are known to eliminate anyone in the name of “justice,” so long as they receive suff icient quantities of Thrones in return. Through their actions, the Eliminator–Mastiff has come to represent their twisted perversion of justice. A heavily modified Cyber-Mastiff, the Eliminator–Mastiff has no protocols or programming for bringing down its targets alive. It simply tracks, hunts, and kills any target loaded into its sophisticated spoor-identifying protocols. Most are equipped with a pair of overcharged lasweapons in pods mounted on the shoulders, leaving the head free to mount a mouthful of reciprocating chainblades. However, some models have been modified to carry even more powerful weaponry.",
-   "chars": 875
+   "chars": 875,
+   "categories": []
   },
   {
    "table": 6,
@@ -735,7 +775,8 @@
    "page": 76,
    "heading": "Contego-pattern BomB disposal serVitor",
    "text": "The Contego-Pattern servitor is optimised for the analysis and defusing of suspect explosive devices. The underhive of Gunmetal city is notoriously unstable, and explosive devices can cripple production for months or years. The Adeptus Mechanicus within the manufactorums originally crafted this servitor to dispose of volatile substances (which are common in f irearms manufacturing). These designs are regarded as relatively disposable, and are usually based around the lobotomised bodies of former arsonists and bomb makers. An up-armoured general purpose servitor chassis is f itted with a small limb-mounted shotgun pistol (for destroying explosive devices at close range), a combi-tool, and a pict-recorder. The local Precinct Fortresses have re-purposed the servitor for explosive disposal. When f itted for this purpose the servitor is issued a demolition charge for controlled explosions. While used in the notorious ‘Falls Incident’ which halted laspack production on Synford for nearly a year, the servitor has not fallen out of favour with Calixian Adeptus Arbites. The Contego servitor is slaved to a specialised data-slate with a 200-metre range, which enables the servitor’s controller to use his or her own Tech-Use or Demolition Skills at a distance when attempting to disable explosive devices. There is, however, a -10 penalty to the Skill Test to represent the slightly awkward nature of the controls.",
-   "chars": 1421
+   "chars": 1421,
+   "categories": []
   },
   {
    "table": 6,
@@ -748,7 +789,8 @@
    "page": 76,
    "heading": "siBellus-pattern suppressor serVitor",
    "text": "When the Hive Sibellus Magistratum needs to disperse crowds of rioters or belligerent hive residents, they employ Suppression Servitors to aid their enforcers. Designed for intimidation and maximum semi-lethal force, these hulking brutes stand two and a half metres tall with a hunched, ape-like posture. Their faces have been replaced with the gilded seal of the Lord Sector, and one hand has been replaced with a massive pneumatic piston launcher capable of scattering rioters like leaves or tossing a single malefactor through the air with a crushed chest. The other arm has been removed entirely, replaced with a complicated dual weaponattachment. The Magistratum knows that a squad of these can scatter a rampaging crowd of thousands, and they make a point of turning the instigators of these riots into the next batch of Suppression Servitors.",
-   "chars": 849
+   "chars": 849,
+   "categories": []
   },
   {
    "table": 6,
@@ -761,7 +803,8 @@
    "page": 77,
    "heading": "serVo-hunter",
    "text": "Not all Enforcer cadres have access to the meticulouslyengineered Cyber-mastiffs or grapplehawks of the Arbites. Less well-funded law enforcement agencies will often utilise more shoddily constructed cyber-familiars to carry out similar duties. Servohunter’s are classic examples: these small, comparatively simplistic familiars are an inferior local variant upon a servo-skull, tasked with the exploration of a f ixed location, and the identif ication of any potential targets within. Popular amongst the Enforcers of the worlds of the Malfi sub-sector, servo-hunters are traditionally encased within the skulls of faithful hunting hounds, as the deceased animal’s spirit is said to ensure that the drone’s rudimentary logicengine remains loyal and f ierce. A servo-hunter, when activated and released, will f loat silently on tiny lift-motor suspensors and begin to search a nominated area for any targets which match preset parameters (usually human-sized heat sources). When these are located, it will usually provide its handler with some audible alarm, and will remain alongside the target, sounding the alarm, until deactivated. The servo-hunter can also be used to patrol an area for intruders, or simply alert the controller if anyone approaches. A servo-hunter is a primitive servo-skull used by enforcers and bounty hunters. It only has a single function, and that is to search a given location until it f inds a target; at this point it will signal its master. It will continue to hover alongside the located target, signalling, until ordered to stop.",
-   "chars": 1563
+   "chars": 1563,
+   "categories": []
   },
   {
    "table": 6,
@@ -774,7 +817,8 @@
    "page": 77,
    "heading": "harrier-skull",
    "text": "Mockingly known as “grapple-mice” by the underhive gangers of Scintilla, Landunder, and several other Calixian Hives, Harrier-Skulls are slowly spreading across the Calixis Sector. The modified servo-skulls actually have nothing to do with mice, but earned the nickname because of their unique purpose—serving as Grapple-hawk decoys. Certain reclaimators can spend a great deal of Thrones to learn how to re-program a salvaged servo-skull’s primitive cogitatorengine with a very specific series of evasion patterns. Something about the evasion patterns triggers a Grapplehawk’s threat/targeting routines, sending the servitors diving after the nimble Harrier-Skulls instead of their actual targets. As their popularity increases, increasingly frustrated Arbitrators make a point of targeting any Harrier- Skulls first in a suppression raid. i",
-   "chars": 842
+   "chars": 842,
+   "categories": []
   }
  ]
 }

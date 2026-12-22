@@ -3,7 +3,7 @@ title: "Grenades, Missiles and Explosives"
 slug: gear/grenades-and-missiles
 type: gear-category
 created: 2026-12-18
-updated: 2026-12-21
+updated: 2026-12-22
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [gear, grenades-and-missiles] 
 sources:
@@ -46,11 +46,11 @@ sources:
 | [Astartes Anti-Plant Grenade](#astartes-anti-plant-grenade) | DW |
 | [Astartes Anti-Plant Missile](#astartes-anti-plant-missile) | DW |
 | [Astartes Blind Grenade](#astartes-blind-grenade) | DW |
-| [Astartes Frag Grenade](#astartes-frag-grenade) | DW |
+| [Astartes Frag Grenade](#astartes-frag-grenade) | DW, BC |
 | [Astartes Frag Missile](#astartes-frag-missile) | DW |
 | [Astartes Incendiary Grenade](#astartes-incendiary-grenade) | DW |
 | [Astartes Incendiary Missile](#astartes-incendiary-missile) | DW |
-| [Astartes Krak Grenade](#astartes-krak-grenade) | DW |
+| [Astartes Krak Grenade](#astartes-krak-grenade) | DW, BC |
 | [Astartes Krak Missile](#astartes-krak-missile) | DW |
 | [Astartes Nova Grenade](#astartes-nova-grenade) | DW |
 | [Astartes Plasma Grenade](#astartes-plasma-grenade) | DW |
@@ -77,7 +77,7 @@ sources:
 | [Filament](#filament) | RT |
 | [Fire Bomb](#fire-bomb) | DH1, DH2, OW |
 | [Foulswarm Grenade](#foulswarm-grenade) | BC |
-| [Frag Grenade](#frag-grenade) | DH1, DH2, RT, DW, BC, OW |
+| [Frag Grenade](#frag-grenade) | DH1, DH2, RT, BC, OW |
 | [Frag Missile](#frag-missile) | DH1, DH2, RT, BC, OW |
 | [Frag Round](#frag-round) | OW |
 | [Fyceline](#fyceline) | DH1 |
@@ -94,11 +94,9 @@ sources:
 | [Inhalation Grenade](#inhalation-grenade) | DW |
 | [Iron-Eater Grenade](#iron-eater-grenade) | OW |
 | [Kinetic](#kinetic) | RT |
-| [Krak Grenade](#krak-grenade) | DH1, DH2, RT, DW, BC, OW |
+| [Krak Grenade](#krak-grenade) | DH1, DH2, RT, BC, OW |
 | [Krak Missile](#krak-missile) | DH1, DH2, RT, BC, OW |
 | [Kyaire Riveblade Grenade](#kyaire-riveblade-grenade) | DH2 |
-| [Legion Frag Grenade](#legion-frag-grenade) | BC |
-| [Legion Krak Grenade](#legion-krak-grenade) | BC |
 | [Life-Seeker Missile](#life-seeker-missile) | RT |
 | [Limpet Mine](#limpet-mine) | DH1 |
 | [Maccabian Frag Grenade](#maccabian-frag-grenade) | OW |
@@ -181,6 +179,10 @@ Timed to explode a fraction of a second after vaulting from the earth, airburst 
 
 _Source: DH1 The Lost Dataslate (The Lathe Worlds Companion), p. 10_
 
+### Category notes
+
+**Grenades and Torpedoes** (DH1 The Lost Dataslate (The Lathe Worlds Companion), p. 9): The mysteries of the Machine God are readily apparent in the wondrous devices his servants use for his glory. This is especially true for those rare creations that can shine dazzling light on those who would hide from his gaze, or even stop them in time so they can be dispatched before they are aware of their fate.
+
 ### Table notes
 
 - †See item entry for special rules. (DH1 The Lost Dataslate (The Lathe Worlds Companion), p. 9)
@@ -216,6 +218,10 @@ Same text in: OW Core Rulebook p. 183.
 These explosives release a wide range of toxic and viral agents that quickly reduce almost any type of flora to a foulsmelling muck, depriving the enemy of cover while not seriously harming other materials. Larger versions are also used to create improvised landing zones and clear foliage for quick camp sites or building locations.
 
 _Source: OW Core Rulebook, p. 183 (described under “Anti-plant”)_
+
+### Category notes
+
+**Grenades, Missiles, and Rounds** (OW Core Rulebook, p. 183): The explosives listed here can either be thrown by hand or loaded in a grenade launcher as grenades, used in missile launchers as missiles, or fired from mortars as rounds.
 
 ### Table notes
 
@@ -267,15 +273,31 @@ _Source: DW Core Rulebook, p. 151_
 
 ## Astartes Frag Grenade
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Req | Renown |
-|---|---|---|---|---|---|---|---|---|---|
-| DW Core Rulebook | 151 | Thrown | SBx3 | 2d10 X | 0 | Blast (5) | 0.8 kg | 1† | – |
+| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|
+| DW Core Rulebook | 151 | Thrown | SBx3 | 2d10 X | 0 | Blast (5) | 0.8 kg | — | 1† | – |
+| DW finalsanction (as “Frag Grenade”) | 20 | — | SB x 3 | 2d10 | 0 | Blast (5) | — | — | — | — |
+| BC Core Rulebook (as “Legion Frag Grenade”) | 160 | Thrown | SBx3 | 2d10+2 X | 0 | Blast (4) | .7 kg | Scarce | — | — |
 
 ### Description
 
 The Adeptus Astartes fill their large fragmentation (or frag) grenades and missiles with powerful explosives and aerodynamic metallic shards. The high velocity shrapnel created when they detonate is deadly against common infantry.
 
 _Source: DW Core Rulebook, p. 151 (described under “Astartes Frag Grenades and Missiles”)_
+
+Same text in: DW finalsanction p. 20.
+
+#### Black Crusade
+
+Fragmentation or Frag grenades and missiles are filled with shot, heavy wire, or metallic shards to create high-velocity shrapnel fragments when they explode, making them deadly when used against infantry.
+
+_Source: BC Core Rulebook, p. 160_
+
+### Category notes
+
+**Grenades** (DW finalsanction, p. 20): Throwing grenades requires no special training or Talents and is resolved using a Ballistic Skill Test including any modifiers (such as range). The normal range for a thrown grenade is the thrower’s Strength Bonus multiplied by three in metres.
+
+**Legion Grenades** (BC Core Rulebook, p. 161): A Traitor Legionnaire can carry larger and more potent explosive grenades than a regular human, though many of them utilise regular grenades when supplies are hard to find. Legion Frag and Krak grenades follow all the rules for Legion weapons.
 
 ### Table notes
 
@@ -323,15 +345,31 @@ _Source: DW Core Rulebook, p. 151 (described under “Astartes Incendiary Grenad
 
 ## Astartes Krak Grenade
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Req | Renown |
-|---|---|---|---|---|---|---|---|---|---|
-| DW Core Rulebook | 151 | Thrown | SBx3 | 3d10+4 X | 6 | – | 0.8 kg | 1† | – |
+| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|
+| DW Core Rulebook | 151 | Thrown | SBx3 | 3d10+4 X | 6 | – | 0.8 kg | — | 1† | – |
+| DW finalsanction (as “Krak Grenade”) | 20 | — | SB x 3 | 3d10+4 | 6 | — | — | — | — | — |
+| BC Core Rulebook (as “Legion Krak Grenade”) | 160 | Thrown | SBx3 | 2d10+8 X | 6 | — | .7 kg | Rare | — | — |
 
 ### Description
 
 Krak grenades and missiles use concentrated explosives to punch holes in armoured targets such as vehicles or bunkers. The powerful detonations do not produce a blast effect however, making them impractical for use against most infantry or moving targets.
 
 _Source: DW Core Rulebook, p. 151 (described under “Astartes Krak Grenades and Missiles”)_
+
+Same text in: DW finalsanction p. 20.
+
+#### Black Crusade
+
+Krak grenades and missiles use concentrated explosives to punch holes in armoured targets such as vehicles or bunkers. The shaped warheads makes them impractical for anti-personnel work.
+
+_Source: BC Core Rulebook, p. 161_
+
+### Category notes
+
+**Grenades** (DW finalsanction, p. 20): Throwing grenades requires no special training or Talents and is resolved using a Ballistic Skill Test including any modifiers (such as range). The normal range for a thrown grenade is the thrower’s Strength Bonus multiplied by three in metres.
+
+**Legion Grenades** (BC Core Rulebook, p. 161): A Traitor Legionnaire can carry larger and more potent explosive grenades than a regular human, though many of them utilise regular grenades when supplies are hard to find. Legion Frag and Krak grenades follow all the rules for Legion weapons.
 
 ### Table notes
 
@@ -465,6 +503,10 @@ Blind explosives detonate with a burst of dense smoke, IR bafflers, and broadban
 
 _Source: DH2 Core Rulebook, p. 158_
 
+### Category notes
+
+**Launchers and Grenades** (DH1 Core Rulebook, p. 137): In a galaxy raked by war and disorder there is a high demand for extremely destructive ordnance. To that end the forge worlds of the Imperium send out a steady stream of explosives, grenades and similar weaponry, some of which may find its way into the hands of Acolytes and their foes. To use the various classes of launchers you must have the Pistol Training (Launcher), Basic Weapon Training (Launcher) or Heavy Weapon Training (Launcher) talents. Setting explosives requires the Demolition skill (see Chapter III: Skills, page 101)
+
 ## Blind Round
 
 | Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
@@ -476,6 +518,10 @@ _Source: DH2 Core Rulebook, p. 158_
 Blind explosives detonate with a burst of dense smoke, IR bafflers, and broadband EM-spectrum chaff, all of which is designed to block detection through the cloud. Sensors and vision that would pierce normal smoke cannot see through haze created by a blind explosives.
 
 _Source: OW Core Rulebook, p. 183 (described under “Blind”)_
+
+### Category notes
+
+**Grenades, Missiles, and Rounds** (OW Core Rulebook, p. 183): The explosives listed here can either be thrown by hand or loaded in a grenade launcher as grenades, used in missile launchers as missiles, or fired from mortars as rounds.
 
 ## Bloodfire
 
@@ -603,6 +649,10 @@ Cyclonic missiles operate on a principle similar to their much larger cousins, t
 
 _Source: RT faithandcoin, p. 87_
 
+### Category notes
+
+**Grenades & Missiles** (RT faithandcoin, p. 86): While thrown or fired explosive devices are common enough in the Koronus Expanse, there are a number of truly exotic and devastating varieties of grenades and missiles that stand out for their strange and immensely destructive properties.
+
 ## Det-cord, Det-tape
 
 | Source | Page | Wt | Cost | Availability |
@@ -659,6 +709,10 @@ Activating the moment they reach the surface, EMP torpedoes do not directly dama
 
 _Source: DH1 The Lost Dataslate (The Lathe Worlds Companion), p. 10_
 
+### Category notes
+
+**Grenades and Torpedoes** (DH1 The Lost Dataslate (The Lathe Worlds Companion), p. 9): The mysteries of the Machine God are readily apparent in the wondrous devices his servants use for his glory. This is especially true for those rare creations that can shine dazzling light on those who would hide from his gaze, or even stop them in time so they can be dispatched before they are aware of their fate.
+
 ## Filament
 
 | Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
@@ -695,6 +749,12 @@ A relatively primitive explosive, the fire bomb is normally a breakable canister
 
 _Source: DH2 Core Rulebook, p. 158_
 
+### Category notes
+
+**Launchers and Grenades** (DH1 Core Rulebook, p. 137): In a galaxy raked by war and disorder there is a high demand for extremely destructive ordnance. To that end the forge worlds of the Imperium send out a steady stream of explosives, grenades and similar weaponry, some of which may find its way into the hands of Acolytes and their foes. To use the various classes of launchers you must have the Pistol Training (Launcher), Basic Weapon Training (Launcher) or Heavy Weapon Training (Launcher) talents. Setting explosives requires the Demolition skill (see Chapter III: Skills, page 101)
+
+**Grenades and Explosives** (DH2 Core Rulebook, p. 158): The devices listed in this section are designed to explode violently, releasing shards of deadly metal, obscuring smoke, or other effects designed to smite enemies. Unless stated otherwise, grenades can be thrown or loaded into grenade launchers, while missile rounds can only be loaded into missile launchers.
+
 ## Foulswarm Grenade
 
 | Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
@@ -717,7 +777,6 @@ _Source: BC Tome of Decay, p. 45_
 |---|---|---|---|---|---|---|---|---|---|
 | DH1 Core Rulebook (as “Frag”) | 132 | Thrown | SB×3 | 2d10 X | 0 | Blast (4) | 0.5 kg | 10 | Common |
 | RT Core Rulebook (as “Frag”) | 128 | Thrown | SBx3 | 2d10 X | 0 | Blast (4) | 0.5 kg | — | Common |
-| DW finalsanction | 20 | — | SB x 3 | 2d10 | 0 | Blast (5) | — | — | — |
 | BC Core Rulebook | 160 | Thrown | SBx3 | 2d10 X | 0 | Blast (3) | .5 kg | — | Common |
 | OW Core Rulebook | 184 | Thrown | SBx3 | 2d10 X | 0 | Blast (3), Ogryn-Proof | 0.5 kg | — | Common |
 | DH2 Core Rulebook | 158 | Thrown | SBx3 | 2d10 X | 0 | Blast (3) | 0.5 kg | — | Common |
@@ -736,12 +795,6 @@ Fragmentation or frag grenades and missiles are filled with shot, heavy wire, or
 
 _Source: RT Core Rulebook, p. 126_
 
-#### Deathwatch
-
-The Adeptus Astartes fill their large fragmentation (or frag) grenades with powerful explosives and aerodynamic metallic shards. The high velocity shrapnel created when they detonate is deadly against common infantry.
-
-_Source: DW finalsanction, p. 20_
-
 #### Black Crusade
 
 Fragmentation or Frag grenades and missiles are filled with shot, heavy wire, or metallic shards to create high-velocity shrapnel fragments when they explode, making them deadly when used against infantry.
@@ -753,6 +806,10 @@ _Source: BC Core Rulebook, p. 160_
 Frag grenades explode into a cloud of deadly metal shards, and make excellent anti-personnel weapons. Many close-quarters combat specialists carry bandoliers of them to hurl into enemy positions as part of an assault.
 
 _Source: DH2 Core Rulebook, p. 158_
+
+### Category notes
+
+**Launchers and Grenades** (DH1 Core Rulebook, p. 137): In a galaxy raked by war and disorder there is a high demand for extremely destructive ordnance. To that end the forge worlds of the Imperium send out a steady stream of explosives, grenades and similar weaponry, some of which may find its way into the hands of Acolytes and their foes. To use the various classes of launchers you must have the Pistol Training (Launcher), Basic Weapon Training (Launcher) or Heavy Weapon Training (Launcher) talents. Setting explosives requires the Demolition skill (see Chapter III: Skills, page 101)
 
 ## Frag Missile
 
@@ -805,6 +862,10 @@ _Source: DH2 Core Rulebook, p. 158_
 These explosives use a combustible charge and special fillers of shrapnel fragments. Imperial frag grenades are roughly the size of a clenched fist and covered with a heavily notched shell, both to increase the shrapnel produced and provide a more secure grip for throwing.
 
 _Source: OW Core Rulebook, p. 183 (described under “Frag”)_
+
+### Category notes
+
+**Grenades, Missiles, and Rounds** (OW Core Rulebook, p. 183): The explosives listed here can either be thrown by hand or loaded in a grenade launcher as grenades, used in missile launchers as missiles, or fired from mortars as rounds.
 
 ## Fyceline
 
@@ -892,6 +953,10 @@ These grenades use mind-altering drugs or even exotic energies to induce a varie
 
 _Source: DH2 Core Rulebook, p. 158_
 
+### Category notes
+
+**Launchers and Grenades** (DH1 Core Rulebook, p. 137): In a galaxy raked by war and disorder there is a high demand for extremely destructive ordnance. To that end the forge worlds of the Imperium send out a steady stream of explosives, grenades and similar weaponry, some of which may find its way into the hands of Acolytes and their foes. To use the various classes of launchers you must have the Pistol Training (Launcher), Basic Weapon Training (Launcher) or Heavy Weapon Training (Launcher) talents. Setting explosives requires the Demolition skill (see Chapter III: Skills, page 101)
+
 ## Haywire
 
 | Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
@@ -966,6 +1031,10 @@ Like airburst torpedoes, incendiary torpedoes explode just after leaving the gro
 
 _Source: DH1 The Lost Dataslate (The Lathe Worlds Companion), p. 10_
 
+### Category notes
+
+**Grenades and Torpedoes** (DH1 The Lost Dataslate (The Lathe Worlds Companion), p. 9): The mysteries of the Machine God are readily apparent in the wondrous devices his servants use for his glory. This is especially true for those rare creations that can shine dazzling light on those who would hide from his gaze, or even stop them in time so they can be dispatched before they are aware of their fate.
+
 ### Table notes
 
 - †See item entry for special rules. (DH1 The Lost Dataslate (The Lathe Worlds Companion), p. 9)
@@ -1032,7 +1101,6 @@ _No description in source._
 |---|---|---|---|---|---|---|---|---|---|
 | DH1 Core Rulebook (as “Krak”) | 132 | Thrown | SB×3 | 2d10+4 X | 6 | — | 0.5 kg | 50 | Rare |
 | RT Core Rulebook (as “Krak”) | 128 | Thrown | SBx3 | 2d10+4 X | 6 | — | 0.5 kg | — | Rare |
-| DW finalsanction | 20 | — | SB x 3 | 3d10+4 | 6 | — | — | — | — |
 | BC Core Rulebook | 160 | Thrown | SBx3 | 2d10+4 X | 6 | Concussive (0) | .5 kg | — | Rare |
 | OW Core Rulebook | 184 | Thrown | SBx3 | 2d10+4 X | 6 | Concussive (0) | 0.5 kg | — | Rare |
 | DH2 Core Rulebook | 158 | Thrown | SBx3 | 2d10+4 X | 6 | Concussive (0) | 0.5 kg | — | Rare |
@@ -1048,12 +1116,6 @@ _Source: DH1 Core Rulebook, p. 137_
 Krak grenades and missiles use concentrated explosives to punch holes in armoured targets such as vehicles or bunkers. The powerful detonations do not produce a blast effect however, making them impractical for use against most infantry or other moving targets.
 
 _Source: RT Core Rulebook, p. 126_
-
-#### Deathwatch
-
-Krak grenades use concentrated explosives to punch holes in armoured targets such as vehicles or bunkers. The powerful detonations do not produce a blast effect, however, making them impractical for use against most infantry or moving ta
-
-_Source: DW finalsanction, p. 20_
 
 #### Black Crusade
 
@@ -1072,6 +1134,10 @@ _Source: OW Core Rulebook, p. 184_
 Designed more for armour penetration, these weapons focus their explosion into a concentrated effect that can punch holes in most tanks or bunker walls. Krak weapons gain the Vengeful (9) quality when used against vehicles.
 
 _Source: DH2 Core Rulebook, p. 158_
+
+### Category notes
+
+**Launchers and Grenades** (DH1 Core Rulebook, p. 137): In a galaxy raked by war and disorder there is a high demand for extremely destructive ordnance. To that end the forge worlds of the Imperium send out a steady stream of explosives, grenades and similar weaponry, some of which may find its way into the hands of Acolytes and their foes. To use the various classes of launchers you must have the Pistol Training (Launcher), Basic Weapon Training (Launcher) or Heavy Weapon Training (Launcher) talents. Setting explosives requires the Demolition skill (see Chapter III: Skills, page 101)
 
 ## Krak Missile
 
@@ -1125,34 +1191,6 @@ Records indicate that the Kyaire left Askellian space only a few hundred years a
 
 _Source: DH2 Enemies Without, p. 53_
 
-## Legion Frag Grenade
-
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| BC Core Rulebook | 160 | Thrown | SBx3 | 2d10+2 X | 0 | Blast (4) | .7 kg | Scarce |
-
-### Description
-
-_No description in source._
-
-### Category notes
-
-**Legion Grenades** (BC Core Rulebook, p. 161): A Traitor Legionnaire can carry larger and more potent explosive grenades than a regular human, though many of them utilise regular grenades when supplies are hard to find. Legion Frag and Krak grenades follow all the rules for Legion weapons.
-
-## Legion Krak Grenade
-
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| BC Core Rulebook | 160 | Thrown | SBx3 | 2d10+8 X | 6 | — | .7 kg | Rare |
-
-### Description
-
-_No description in source._
-
-### Category notes
-
-**Legion Grenades** (BC Core Rulebook, p. 161): A Traitor Legionnaire can carry larger and more potent explosive grenades than a regular human, though many of them utilise regular grenades when supplies are hard to find. Legion Frag and Krak grenades follow all the rules for Legion weapons.
-
 ## Life-Seeker Missile
 
 | Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
@@ -1164,6 +1202,10 @@ _No description in source._
 Containing advanced sensoriums and guidance cogitators that lock on their target and help guide the missile to its target, life-seeker missiles are heavily-modified Krak missiles. Condemned by most orthodox Tech-Priests of the Adeptus Mechanicus as heretical and an affront to the Omnissiah, these missiles are only manufactured in a few places in the Calixis Sector and are consequently very difficult to acquire. An Explorer firing a life-seeker missile may make a Hard (–20) Tech-Use Test before firing to awaken the predatory intelligence within as a Half Action. If he succeeds, he gains a +10 bonus to his next Ballistic Skill Test to hit with the missile until the end of the encounter, and his target must reroll the first successful Dodge Test it makes against this attack until the end of the encounter. 1d10 Roll Result 1-4 The vortex collapses in on itself and vanishes without a trace. 5-7 The vortex remains unchanged, consuming anything that comes into contact with it. 8-9 The vortex moves 10 metres in a randomly selected direction, annihilating everything in its path. 10 The vortex expands, and its radius doubles.
 
 _Source: RT faithandcoin, p. 87_
+
+### Category notes
+
+**Grenades & Missiles** (RT faithandcoin, p. 86): While thrown or fired explosive devices are common enough in the Koronus Expanse, there are a number of truly exotic and devastating varieties of grenades and missiles that stand out for their strange and immensely destructive properties.
 
 ## Limpet Mine
 
@@ -1234,6 +1276,14 @@ Melta bombs are unwieldy but extremely powerful explosives that can rip apart ev
 
 _Source: DH2 Core Rulebook, p. 158_
 
+### Category notes
+
+**Melta Weapons** (DW ritesofbattle, p. 136): Melta weapons fire a beam of ravening heat, formed of gases ignited into a sub-molecular state. This beam can cut through the thickest armour plate, making them useful anti-vehicle weapons.
+
+**Grenades and Explosives** (DH2 Core Rulebook, p. 158): The devices listed in this section are designed to explode violently, releasing shards of deadly metal, obscuring smoke, or other effects designed to smite enemies. Unless stated otherwise, grenades can be thrown or loaded into grenade launchers, while missile rounds can only be loaded into missile launchers.
+
+**Melta Weapons** (DH2 Core Rulebook, p. 156): Melta weapons use intense, short ranged blasts of heat to roast enemies of the Imperium. Most combine highly pressurised gases into an unstable sub-molecular thermal state, forming a focused beam that can turn even tank armour into molten slag. The water vapour in the air is seared away along the path of the shot, creating a distinctive hissing sound as the target melts away.
+
 ## Microgrenade (Frag)
 
 | Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
@@ -1280,6 +1330,10 @@ These shells are designed to splinter open at the highest arc of their trajector
 _Source: RT intothestorm, p. 117_
 
 Same text in: OW Core Rulebook p. 184.
+
+### Category notes
+
+**Grenades, Missiles, and Rounds** (OW Core Rulebook, p. 183): The explosives listed here can either be thrown by hand or loaded in a grenade launcher as grenades, used in missile launchers as missiles, or fired from mortars as rounds.
 
 ### Table notes
 
@@ -1354,6 +1408,10 @@ These grenades explode with an intensely brilliant light that overloads unprotec
 
 _Source: DH2 Core Rulebook, p. 159_
 
+### Category notes
+
+**Launchers and Grenades** (DH1 Core Rulebook, p. 137): In a galaxy raked by war and disorder there is a high demand for extremely destructive ordnance. To that end the forge worlds of the Imperium send out a steady stream of explosives, grenades and similar weaponry, some of which may find its way into the hands of Acolytes and their foes. To use the various classes of launchers you must have the Pistol Training (Launcher), Basic Weapon Training (Launcher) or Heavy Weapon Training (Launcher) talents. Setting explosives requires the Demolition skill (see Chapter III: Skills, page 101)
+
 ## Photon Flash Round
 
 | Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
@@ -1365,6 +1423,10 @@ _Source: DH2 Core Rulebook, p. 159_
 Photon flash explosives detonate like a small star, blinding anyone nearby and bright enough to overload primitive vision protection systems. Anyone within 15 metres of a photon flash grenade when it detonates must succeed on a Ordinary (+10) Agility Test or be blinded for a number of Rounds equal to his Degrees of Failure.
 
 _Source: OW Core Rulebook, p. 184 (described under “Photon Flash”)_
+
+### Category notes
+
+**Grenades, Missiles, and Rounds** (OW Core Rulebook, p. 183): The explosives listed here can either be thrown by hand or loaded in a grenade launcher as grenades, used in missile launchers as missiles, or fired from mortars as rounds.
 
 ## Photon Grenade
 
@@ -1388,6 +1450,10 @@ A more efficient type of Imperial photon flash grenade, the Kroot use photon gre
 
 _Source: DH2 Enemies Without, p. 51_
 
+### Category notes
+
+**Tau Weapons** (RT taucharacterguide, p. 29): In the field of weapons research and construction, the Tau are extremely advanced, making good use of stable plasma generation and containment technology, as well as magnetic induction coils to propel solid slug munitions at supersonic speeds.
+
 ## Plasma Grenade
 
 | Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
@@ -1399,6 +1465,10 @@ _Source: DH2 Enemies Without, p. 51_
 These use a deliberate plasma containment failure, causing a blast of heat and light to burst forth like a miniature sun. They are highly lethal against almost all targets.
 
 _Source: RT Core Rulebook, p. 127_
+
+### Category notes
+
+**Plasma Weapons** (RT Core Rulebook, p. 124): Plasma weapons represent an almost-lost art for the Imperium, their secrets known to but a handful of the inner circle of the Adeptus Mechanicus and their tech-adept artisans. Existing weapons must be carefully maintained and passed down generation to generation with each operator carefully ensuring all proper blessings of the Machine God are bestowed before use. Plasma weapons work using hydrogen fuel suspended in a photonic state in either fuel flasks or backpack containers. As the fuel is fed into the miniature fusion core inside the weapon the hydrogen energises into a plasma state, held in the core by powerful magnetic confinement fields. When fired, the fields dilate open and the plasma is ejected via a linear magnetic accelerator in a bolt of superheated matter akin to a solar flare in appearance and temperature. For this reason plasma weapons are also known as “sun guns.” To use the various classes of plasma weapons a character must have the Pistol Training (Plasma), Basic Weapon Training (Plasma) or Heavy Weapon Training (Plasma) talents.
 
 ## Psychotroke Grenade
 
@@ -1451,6 +1521,10 @@ _Source: DH2 Enemies Beyond, p. 42_
 These grenades disperse a cloud of psi-refractive particles thought to have been created as a by-product of the processes that sustain the Astronomican, and disrupt a psyker’s connection to the Warp. Any psyker caught within the grenade’s blast radius, or who enters the cloud created by its Smoke quality before it dissipates (1d5 rounds), must take a Very Hard (–30) Willpower test or have his psy rating temporarily reduced by 1 for every degree of failure. If a psyker fails the test by two or more degrees of failure, he must also immediately roll on Table 6–2: Psychic Phenomena (see page 196 of the DARK HERESY Core Rulebook). Every six hours, a psyker automatically recovers 1 point of psy rating lost this way. Additionally, any attempt to manifest a psychic power from within the cloud automatically fails.
 
 _Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 45_
+
+### Category notes
+
+**Grenades & Missiles** (RT faithandcoin, p. 86): While thrown or fired explosive devices are common enough in the Koronus Expanse, there are a number of truly exotic and devastating varieties of grenades and missiles that stand out for their strange and immensely destructive properties.
 
 ## Purity Round
 
@@ -1509,6 +1583,10 @@ Difficult to ind or manufacture, rad grenades contain radioactive particles that
 
 _Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 45_
 
+### Category notes
+
+**Grenades & Missiles** (RT faithandcoin, p. 86): While thrown or fired explosive devices are common enough in the Koronus Expanse, there are a number of truly exotic and devastating varieties of grenades and missiles that stand out for their strange and immensely destructive properties.
+
 ## Rad Missile
 
 | Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
@@ -1560,6 +1638,10 @@ _Source: RT intothestorm, p. 117_
 
 Same text in: OW Core Rulebook p. 184.
 
+### Category notes
+
+**Grenades, Missiles, and Rounds** (OW Core Rulebook, p. 183): The explosives listed here can either be thrown by hand or loaded in a grenade launcher as grenades, used in missile launchers as missiles, or fired from mortars as rounds.
+
 ### Table notes
 
 - † Varies with Launcher used (RT intothestorm, p. 118)
@@ -1609,6 +1691,10 @@ These explosives release a dense smoke which only obscures basic eyesight and op
 
 _Source: OW Core Rulebook, p. 184 (described under “Smoke”)_
 
+### Category notes
+
+**Grenades, Missiles, and Rounds** (OW Core Rulebook, p. 183): The explosives listed here can either be thrown by hand or loaded in a grenade launcher as grenades, used in missile launchers as missiles, or fired from mortars as rounds.
+
 ### Table notes
 
 - †† Unlike blind, this only interferes with visual sight. (OW Core Rulebook, p. 184)
@@ -1636,6 +1722,10 @@ _Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 46_
 This high explosive charge detonates moments before reaching the surface, sending a concentrated blast directly upwards. Anyone hit by a standard torpedo must take a Difficult (–10) Strength Test or be knocked prone. The blast area is considered difficult ground from that point onwards.
 
 _Source: DH1 The Lost Dataslate (The Lathe Worlds Companion), p. 10_
+
+### Category notes
+
+**Grenades and Torpedoes** (DH1 The Lost Dataslate (The Lathe Worlds Companion), p. 9): The mysteries of the Machine God are readily apparent in the wondrous devices his servants use for his glory. This is especially true for those rare creations that can shine dazzling light on those who would hide from his gaze, or even stop them in time so they can be dispatched before they are aware of their fate.
 
 ### Table notes
 
@@ -1666,6 +1756,10 @@ _No description in source._
 These are fired high into the air via mortar, where they burst into a multitude of small flares. As the flares burn out and drift to the ground, they fully illuminate the underlying area for almost a minute. They can also dazzle the vision of anyone not wearing protective lenses. These rounds can only be used in mortars (not grenade or missile launchers) and cannot be thrown.
 
 _Source: OW Core Rulebook, p. 185 (described under “Starflare”)_
+
+### Category notes
+
+**Grenades, Missiles, and Rounds** (OW Core Rulebook, p. 183): The explosives listed here can either be thrown by hand or loaded in a grenade launcher as grenades, used in missile launchers as missiles, or fired from mortars as rounds.
 
 ## Stasis Grenade
 
@@ -1751,7 +1845,7 @@ _Source: DH2 Core Rulebook, p. 159_
 
 ### Category notes
 
-**Grenades and Missiles** (DH1 The Inquisitor's Handbook, p. 177): “Throne, that’s a pretty sight. OK, prep for second det on my mark.” st — Lieutenant Mox Travellian, 1 Company th Demolitions Squad, 87 Aubin Grenadiers.
+**Stun Grenade** (DH1 The Inquisitor's Handbook, p. 177): Designed to incapacitate and disorient rather than kill, a stun grenade’s concussive effect, thunderous noise and bright flash is highly effective and usually causes no lasting injury. Anyone caught in a stun grenade’s blast must pass a Challenging (+0) Toughness Test or become Stunned for 1d5 Rounds. Photo-visors and sealed armour provide a +20 bonus to this Test.
 
 ## Stunner
 
@@ -1848,6 +1942,10 @@ This dreaded example of lost technology tears open the very fabric of reality, c
 
 _Source: DW Core Rulebook, p. 153_
 
+### Category notes
+
+**Grenades & Missiles** (RT faithandcoin, p. 86): While thrown or fired explosive devices are common enough in the Koronus Expanse, there are a number of truly exotic and devastating varieties of grenades and missiles that stand out for their strange and immensely destructive properties.
+
 ## Web
 
 | Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
@@ -1926,3 +2024,19 @@ _Source: RT intothestorm, p. 144_
 Filled with vials of blessed waters and purified ashes of Askellon’s saints, these grenades burst open with thick clouds of fragrant incense. For the impure and tainted, the sanctified smoke tears at their unholy forms and burns their wretched souls. Whenever a character suffers a hit from this grenade, enters its smoke, or begins his turn within the smoke, he suffers Energy damage equal to his Corruption bonus or his Daemonic (X) trait (whichever is higher), ignoring armour and Toughness bonus.
 
 _Source: DH2 Enemies Beyond, p. 42_
+
+## Man's Reach Exceeds His Grasp
+
+Applies to: Astartes weapons (Deathwatch) used by anyone who is not a Space Marine.
+
+Grave religious taboos exist throughout most of the Imperium against daring to touch weapons meant for the hands of the Emperor’s Angels of Death. Astartes weapons react violently to the grip of the unworthy, and men bearing terrible burn scars are living proof of a flamer’s outrage in the hands of an ignoble master. Still, there are invariably those bold and foolish enough to try taming the machine spirits of Astartes weapons. Obtaining an Astartes weapon should require considerable effort on a character’s part and never simply be the result of an Acquisition or Influence roll. Astartes Ranged weapons count as one Class heavier to anyone lacking in Space Marine physiology. For example a Pistol is a Basic weapon; a Basic weapon is Heavy, and so on. Furthermore, Astartes weapons impose a –30 penalty to all Tests made with them by presumptuous mortals due to improper scale, weight, and/or recoil— even in power armour. The GM may also choose to impose other problems from the rebellious machine spirit based on the nature of a weapon (a plasma weapon may require Toughness Tests from routine heat venting; a power weapon may run the risk of feedback, etc). Space Marines may use weapons scaled for normal humans without penalty if they choose, although the GM may wish to require that the Space Marine take an extra action or two to remove parts that get in the way (such as the trigger guard or the stock!).
+
+_Source: DW Core Rulebook, p. 147_
+
+## Using Legion Weapons
+
+Applies to: Legion weapons and armour (Black Crusade) used by anyone who is not a Chaos Space Marine.
+
+The weapons and armour of the Legion were fashioned for gods, not men, and anyone other than a Chaos Space Marine will have trouble using them. Legion Power Armour can only be used by Chaos Space Marines as other characters, even those of suitable stature, lack the implants and training to use it. Legion Weapons can be used by other characters but count as a Class larger than normal (Pistols count as Basic, Basic as Heavy, Heavy weapons remain Heavy). Legion melee weapons requiring one hand to use would require two hands for a non-Legion warrior to use, while two-handed weapons could not be used at all. In addition, non-Legion characters using Legion weapons incur a –20 to all attack rolls in addition to any penalties for being untrained. This penalty is negated only if a character has Unnatural Strength (+4) or higher.
+
+_Source: BC Core Rulebook, p. 167_

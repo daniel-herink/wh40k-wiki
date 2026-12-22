@@ -3,7 +3,7 @@ title: "Polix Heavy Khopesh"
 slug: polix-heavy-khopesh
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-22
 lines: [bc]
 tags: [weapon, line-bc]
 sources:
@@ -24,6 +24,10 @@ class: ["Melee"]
 Forge Polix’s blades mirror their heavy industry. Bulky and brutal, the long curved blades can cut through the thickest armour and cleave a man in two with a single swipe. When used against a Castir Lightning Khopesh, this blade suffers no penalties when Parrying attacks from the lighter weapon but also does not gain its normal bonus Concussive bonus for two-handed use.
 
 _Source: BC Tome of Fate, p. 40_
+
+## Category notes
+
+**Melee Weapons** (BC Tome of Fate, p. 39): Only the most foolish within the Screaming Vortex would choose to go without some form of close-quarters protection, and melee weapons are the most favoured. Many are Daemon Weapons (see page 194 of the Black Crusade Core Rulebook), and unless stated otherwise, all require one hand to use.
 
 ## Table notes
 

@@ -3,7 +3,7 @@ title: "Bola Launcher"
 slug: bola-launcher
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-22
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -24,3 +24,7 @@ class: ["Basic"]
 Bola Launchers fire a whirling set of weighted balls and cord, usually much father and more accurately than a skilled bola wielder could manage. They also have the advantage of storing the projectiles in small magazines so that several rounds can be quickly fired before reloading is needed. Bola launchers may not fire unusual ammo.
 
 _Source: RT intothestorm, p. 116_
+
+## Category notes
+
+**Launchers** (RT intothestorm, p. 116): Launchers are a very broad category of weapons designed to fire a wide variety of projectiles, from explosives to stun rounds to poison gas.

@@ -3,7 +3,7 @@ title: "Conflagration Meltagun"
 slug: conflagration-meltagun
 type: weapon
 created: 2026-12-18
-updated: 2026-12-21
+updated: 2026-12-22
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -24,3 +24,7 @@ class: ["Basic"]
 Crafted in very limited numbers by Enthor Calibos, a Techmarine of the Salamanders Chapter garrisoned aboard Watch Station Erioch, these compact, high-output meltaguns have gained favour among those Battle-Brothers of the Deathwatch lucky enough to have wielded them. Reflecting the fine workmanship and deep love for cleansing flame of their creator, these powerful weapons have higher penetration and damage output at the expense of energy consumption.
 
 _Source: DW ritesofbattle, p. 136_
+
+## Category notes
+
+**Melta Weapons** (DW ritesofbattle, p. 136): Melta weapons fire a beam of ravening heat, formed of gases ignited into a sub-molecular state. This beam can cut through the thickest armour plate, making them useful anti-vehicle weapons.

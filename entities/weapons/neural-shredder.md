@@ -3,7 +3,7 @@ title: "Neural Shredder"
 slug: neural-shredder
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-22
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -24,3 +24,7 @@ class: ["Basic"]
 A strange and rare weapon, the neural shredder uses agonising and little-understood technology to inflict incredible harm upon its victims. As its name indicates, the neural shredder is able to disrupt the neural synapses of living brains, resulting in violent seizures, memory loss, unconsciousness, and horrific death. Since the weapon fires a wave of energy attuned to human and nearhuman brains, the weapon does no damage to non-living material or creatures whose physiology is too far removed from that of humans, and passes straight through most forms of armour. A neural shredder does not inflict Damage as normal. Instead, when an attack from a neural shredder strikes a target, that target suffers 2d10 Intelligence Damage (this Characteristic Damage ignores Armour and Toughness) and must make a Hard (–20) Toughness Test or be Stunned for 1 Round. Foes with the Daemonic, Machine, Strange Physiology, or The Stuff of Nightmares Traits are unaffected by this weapon.
 
 _Source: RT faithandcoin, p. 86_
+
+## Category notes
+
+**Exotic Ranged Weapons** (RT faithandcoin, p. 86): While some weapons fit into certain broad classifications based on operation, design, or the perspective of the viewer, other armaments defy such terms. Rogue Traders, missionaries, and others travelling outside of the Imperium occasionally encounter horrific weapons that are much stranger and more difficult to comprehend than more familiar killing instruments like the lasgun and the bolter.

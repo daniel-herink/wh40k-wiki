@@ -3,7 +3,7 @@ title: "Combat Shield"
 slug: combat-shield
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-22
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -24,3 +24,7 @@ class: ["Melee"]
 Small and lightweight, a combat shields can be attached directly to the forearm and allow the user to wield a pistol or other small arms. A Combat Shield provides 3 Armour Points to the Body and Arm wielding the Shield. This stacks with other armour. Some Combat Shields are crafted out of ceramite or adamantium. These Combat Shields count as two steps rarer, but lose the Primitive Quality.
 
 _Source: RT intothestorm, p. 122_
+
+## Category notes
+
+**Primitive Weapons** (RT intothestorm, p. 122): Primitive weapons, though generally ineffective against Imperial technology, are still common throughout the galaxy. To use primitive weapons the character must have the Melee Weapon Training (Primitive) Talent, or the Thrown Weapon Training (Primitive) Talent, depending on the weapon.

@@ -9,7 +9,8 @@
    "kind": "weapon-ranged",
    "table_page": 133,
    "section": "Ranged",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 0,
@@ -18,7 +19,8 @@
    "kind": "weapon-ranged",
    "table_page": 133,
    "section": "Melee",
-   "match": null
+   "match": null,
+   "categories": []
   }
  ]
 }

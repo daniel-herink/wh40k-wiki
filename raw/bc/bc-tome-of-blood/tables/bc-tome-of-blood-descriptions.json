@@ -13,7 +13,8 @@
    "page": 37,
    "heading": "Boiler Cannon",
    "text": "A simple design found on many low-tech worlds across the Vortex, the boiler cannon consists of a large tank and power supply plus a crude channelling tube that projects a torrent of white-hot, toxic steam. It scalds skin quickly, but also burns lungs with foul mixtures of pressurised poisons.",
-   "chars": 293
+   "chars": 293,
+   "categories": []
   },
   {
    "table": 0,
@@ -26,7 +27,8 @@
    "page": 37,
    "heading": "Combi-Weapons",
    "text": "Combi-weapons usually consist of a bolter and another basic weapon with limited ammunition. The secondary weapon has a profile identical to a regular version of that weapon, except its Clip is reduced to 1. The wielder may fire the bolter or the secondary weapon during his Turn, but not both at the same time.",
-   "chars": 310
+   "chars": 310,
+   "categories": []
   },
   {
    "table": 0,
@@ -39,7 +41,8 @@
    "page": 37,
    "heading": "Legion Combi-Weapons",
    "text": "Legion Combi-Weapons are of a much higher quality and lethality than those designed for mere humans. These count as Legion weapons (and thus follow all the rules concerning non-Space Marines wielding Legion weapons), and are compatible with Legion Terminator Armour.",
-   "chars": 266
+   "chars": 266,
+   "categories": []
   },
   {
    "table": 0,
@@ -48,7 +51,8 @@
    "kind": "weapon-ranged",
    "table_page": 38,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 1,
@@ -61,7 +65,8 @@
    "page": 38,
    "heading": "Bonecrusher Mace",
    "text": "A titanic weapon of awesome destructive potential, the Bonecrusher Mace is longer than most men are tall. The head of the mace crackles with a low-intensity energy field that builds as the weapon is swung, unleashing its power with a concussive shockwave that can send adversaries flying. A Heretic wielding a Bonecrusher Mace can attempt to attack everyone within two meters with a single All-Out Attack Action. The usual +30 bonus granted from that action is reduced to +10, and the Heretic must make a Weapon Skill Test for each target he is attempting to hit. It requires two hands to use, although Heretics wearing Terminator Armour (human or Legion) can use it with one hand.",
-   "chars": 681
+   "chars": 681,
+   "categories": []
   },
   {
    "table": 1,
@@ -70,7 +75,8 @@
    "kind": "weapon-thrown-or-grenade",
    "table_page": 39,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 1,
@@ -83,7 +89,8 @@
    "page": 38,
    "heading": "Chain Hammer",
    "text": "Few but the massive pit brutes of Kurse can lift this weapon, let along use it in combat. It combines the heavy striking power of a great hammer with the terrible ripping action of a chain weapon, using multiple rows of spinning metal teeth projecting from the club-like head to tear apart flesh pulped in the smashing impact. This is a two-handed melee weapon and requires a Strength Bonus of 4 before it can be used.",
-   "chars": 418
+   "chars": 418,
+   "categories": []
   },
   {
    "table": 1,
@@ -96,7 +103,8 @@
    "page": 38,
    "heading": "Chain Spear",
    "text": "Chain spears combine reach with lethality. The end of each has a length of whirring serrated teeth, sometimes actually made from the sharpened teeth of the user’s past victims, which are enough to cause even the slightest hit to become a spray of blood and torn flesh. This is a two-handed melee weapon.",
-   "chars": 303
+   "chars": 303,
+   "categories": []
   },
   {
    "table": 1,
@@ -109,7 +117,8 @@
    "page": 38,
    "heading": "Ironfang Chainsword",
    "text": "Designed to allow mere humans to approximate the deadly blows of a Legion warrior, the Ironfang features a thick, bladed area with chained teeth nearly twice as wide as other chainswords. The power from the backpack-mounted supply provides greater tearing strength, and the weighted nose of the sword allows the user to strike with heavy slashing blows. The weight of the backpack power supply is included in the weapon’s overall weight.",
-   "chars": 437
+   "chars": 437,
+   "categories": []
   },
   {
    "table": 1,
@@ -122,7 +131,8 @@
    "page": 39,
    "heading": "Bladehands",
    "text": "Those Eldar known for their cruelty and enthusiasm for inflicting pain make infrequent appearances as both spectators and participants within the Kursian Pits. The superiority of their weapons has led to several low-quality mimics of their designs such as the “Bladehand.” Similar to the hydra gauntlet in many ways, bladehands are crude weapons wielded almost exclusively in pairs. Their rudimentary edges can cause considerable damage, but are of little use against armour.",
-   "chars": 475
+   "chars": 475,
+   "categories": []
   },
   {
    "table": 1,
@@ -135,7 +145,8 @@
    "page": 39,
    "heading": "Kursian Heavy Shield",
    "text": "There are many different types of shields manufactured on Kurse, from simple leather bucklers to grand tower shields made of the rarest ceramite. The Kursian Heavy Shield, given only to the most promising pit fighters, allows the user to keep attacking even when their entire torso is hidden behind the shield. It provides unparalleled protection in one-on-one duels, something quite desirable in a place where proper armour is extremely limited. Heavy shields provide +3AP to the body as well as the arm to which it is attached, as well as +3AP to the legs and head when the Heretic is making use of the Defensive Stance Action. The user can maintain an active Defensive Stance each Round by expending a Half Action, and can also make Standard Attack Actions without ending or cancelling their Defensive Stance.",
-   "chars": 812
+   "chars": 812,
+   "categories": []
   },
   {
    "table": 1,
@@ -148,7 +159,8 @@
    "page": 39,
    "heading": "Kursian Trident",
    "text": "Difficult to use but allowing the user to attack enemies farther away, the Kursian Trident is often paired with a slivernet in pit combats. By itself, the Kursian trident is an effective duelling weapon in the hands of an expert, and the best users can often fight multiple opponents at once. Best Quality Kursian tridents have small power generators that add extra punch to each hit and grant the Shocking Quality.",
-   "chars": 415
+   "chars": 415,
+   "categories": []
   },
   {
    "table": 1,
@@ -161,7 +173,8 @@
    "page": 39,
    "heading": "Slivernet",
    "text": "A weapon of malicious design, slivernet makers intentionally choose the lowest quality metal—the rustier the better. Heavy and hard to use, a slivernet’s poor construction method is actually what makes it so dangerous, as spurs of rusted metal break off in the victim’s skin, causing excruciating pain and even potential infections to hinder the fighter in future bouts, should he survive.",
-   "chars": 389
+   "chars": 389,
+   "categories": []
   },
   {
    "table": 1,
@@ -174,7 +187,8 @@
    "page": 39,
    "heading": "Sickle Sword",
    "text": "There are many basic swords and other blades within the fighting pits of Kurse, but none have the same reputation as the sickle sword. Extremely well made (by Kurse standards), sickle swords feature a sharp hook at the end that a properly trained fighter can use to easily turn aside incoming blows and disarm a careless opponent. Sickle swords grant +10 to all Parry Tests, which is cumulative with the Balanced Quality. Additionally, if the Heretic obtains 3 or more Degrees of Success on his Parry Test he can, as a Free Action, attempt to Disarm his opponent of the weapon they have successfully Parried (see the Black Crusade Core Rulebook, page 122, for the Disarm rules). Best Quality sickle swords often bear runes of power across their surface, granting the Tainted Quality.",
-   "chars": 783
+   "chars": 783,
+   "categories": []
   },
   {
    "table": 1,
@@ -187,7 +201,8 @@
    "page": 40,
    "heading": "Lance-Goad",
    "text": "This three metre-long weapon serves to control the massive, reptilian Xurunsh that dominate the surface of Xurant. Every Xur warrior becomes proficient in using it when riding as well as while fighting as cavalry. The tips of these spearlike weapons are made of a rare natural glass that absorbs emotional energy from the anger of their wielder. When they strike, they also emit a blast of rage, enough to stun their victims or further goad the Xurush.",
-   "chars": 452
+   "chars": 452,
+   "categories": []
   },
   {
    "table": 1,
@@ -200,7 +215,8 @@
    "page": 40,
    "heading": "Pit Net",
    "text": "A simple weapon commonly used in gladiator fighting across the Vortex, the pit net uses a large web of heavy plasteel mesh to ensnare foes or entangle their weapons. It can be thrown or used in a whip-like fashion, and is often combined with a bladed weapon that is used to finish off the helpless enemy.",
-   "chars": 304
+   "chars": 304,
+   "categories": []
   },
   {
    "table": 1,
@@ -214,6 +230,13 @@
    "heading": "Rune shield",
    "text": "On rare occasions a Daemon may be ensnared within an object not intended to kill, such as a shield. Daemons trapped in this manner are driven mad as the very vessel they inhabit curtails their need to destroy. Every waking moment the Daemon within seeks to free itself, and if it does, the Daemon usually destroys its former home with a kind of vindictive cruelty reserved only for its most hated enemies. On rare occasions the shield is left behind—scarred black by the very fires of the Warp—and often some level of malice is retained, as if the Daemon’s caged fury is imprinted upon the shield. A rune shield provides +1AP to the body as well as the arm that it is attached to, plus additional points of AP equal to the Heretic’s Corruption Bonus (e.g., if the Heretic has a Corruption Bonus of 4, a runeshield provides +5AP).",
    "chars": 829,
+   "categories": [
+    {
+     "heading": "Rune Weapons",
+     "page": 40,
+     "text": "When a Daemon is freed from a Daemon Weapon there is often little left to salvage. Some cults scrape fragments together to use in rituals or to forge into some new weapon or icon, but in most cases the Daemon’s fury annihilates the weapon as it escapes its former prison. In some very rare instances the weapon remains untouched—its blade as sharp or internal mechanisms as functional as the day it was first constructed. The weapon left behind can be dangerous in the hands of those steeped in the power of Chaos. Rune Weapon Rules Rune Weapons function in the same manner as regular weapons, keeping their Class, Rate of Fire, Damage, Penetration, and so on, as well as any Weapon Qualities a standard weapon of that type would have (for example, a Rune bolter would have the Tearing Quality). However, Rune Weapons all gain the Tainted and Tearing Qualities, are immune to the effects of the Power Field Quality, and lose the Primitive Quality if the weapon has it normally. Creating a Rune Weapon A Daemon Weapon automatically becomes a Rune Weapon once the daemonic entity within it has been released (see Unleash the Beast Within, page 41). This is the only way to create Rune Weapons, although the GM is free to include Rune Weapons in his campaign where appropriate. Rune Weapons lose any and all Daemon Weapon Attributes, as well as any other rules or special abilities they might have had when they were a Daemon Weapon. For example, if the Daemon within a Dreadaxe breaks free and the weapon was not destroyed, the Dreadaxe ceases to be a Daemon Weapon and loses the Howling and Impossibly Sharp attributes as well as the Sanctified Quality. It becomes a Rune Weapon (a Rune Axe in this case), and reverts to a Primary Weapon with the Rune Weapon rules."
+    }
+   ],
    "category_heading": "Rune Weapons",
    "category_page": 40,
    "category_text": "When a Daemon is freed from a Daemon Weapon there is often little left to salvage. Some cults scrape fragments together to use in rituals or to forge into some new weapon or icon, but in most cases the Daemon’s fury annihilates the weapon as it escapes its former prison. In some very rare instances the weapon remains untouched—its blade as sharp or internal mechanisms as functional as the day it was first constructed. The weapon left behind can be dangerous in the hands of those steeped in the power of Chaos. Rune Weapon Rules Rune Weapons function in the same manner as regular weapons, keeping their Class, Rate of Fire, Damage, Penetration, and so on, as well as any Weapon Qualities a standard weapon of that type would have (for example, a Rune bolter would have the Tearing Quality). However, Rune Weapons all gain the Tainted and Tearing Qualities, are immune to the effects of the Power Field Quality, and lose the Primitive Quality if the weapon has it normally. Creating a Rune Weapon A Daemon Weapon automatically becomes a Rune Weapon once the daemonic entity within it has been released (see Unleash the Beast Within, page 41). This is the only way to create Rune Weapons, although the GM is free to include Rune Weapons in his campaign where appropriate. Rune Weapons lose any and all Daemon Weapon Attributes, as well as any other rules or special abilities they might have had when they were a Daemon Weapon. For example, if the Daemon within a Dreadaxe breaks free and the weapon was not destroyed, the Dreadaxe ceases to be a Daemon Weapon and loses the Howling and Impossibly Sharp attributes as well as the Sanctified Quality. It becomes a Rune Weapon (a Rune Axe in this case), and reverts to a Primary Weapon with the Rune Weapon rules."
@@ -230,6 +253,13 @@
    "heading": "Rune Sword",
    "text": "Rune swords are basic blades once said to have been the prison for mighty daemonic entities. How they survived the violent expulsion of their former inhabitant is unknown, but each weapon retains something of the Daemon that once gave it its power. Even these small fragments of daemonic essence though are enough to make each sword a weapon worthy of the mighty warlords of the Screaming Vortex.",
    "chars": 396,
+   "categories": [
+    {
+     "heading": "Rune Weapons",
+     "page": 40,
+     "text": "When a Daemon is freed from a Daemon Weapon there is often little left to salvage. Some cults scrape fragments together to use in rituals or to forge into some new weapon or icon, but in most cases the Daemon’s fury annihilates the weapon as it escapes its former prison. In some very rare instances the weapon remains untouched—its blade as sharp or internal mechanisms as functional as the day it was first constructed. The weapon left behind can be dangerous in the hands of those steeped in the power of Chaos. Rune Weapon Rules Rune Weapons function in the same manner as regular weapons, keeping their Class, Rate of Fire, Damage, Penetration, and so on, as well as any Weapon Qualities a standard weapon of that type would have (for example, a Rune bolter would have the Tearing Quality). However, Rune Weapons all gain the Tainted and Tearing Qualities, are immune to the effects of the Power Field Quality, and lose the Primitive Quality if the weapon has it normally. Creating a Rune Weapon A Daemon Weapon automatically becomes a Rune Weapon once the daemonic entity within it has been released (see Unleash the Beast Within, page 41). This is the only way to create Rune Weapons, although the GM is free to include Rune Weapons in his campaign where appropriate. Rune Weapons lose any and all Daemon Weapon Attributes, as well as any other rules or special abilities they might have had when they were a Daemon Weapon. For example, if the Daemon within a Dreadaxe breaks free and the weapon was not destroyed, the Dreadaxe ceases to be a Daemon Weapon and loses the Howling and Impossibly Sharp attributes as well as the Sanctified Quality. It becomes a Rune Weapon (a Rune Axe in this case), and reverts to a Primary Weapon with the Rune Weapon rules."
+    }
+   ],
    "category_heading": "Rune Weapons",
    "category_page": 40,
    "category_text": "When a Daemon is freed from a Daemon Weapon there is often little left to salvage. Some cults scrape fragments together to use in rituals or to forge into some new weapon or icon, but in most cases the Daemon’s fury annihilates the weapon as it escapes its former prison. In some very rare instances the weapon remains untouched—its blade as sharp or internal mechanisms as functional as the day it was first constructed. The weapon left behind can be dangerous in the hands of those steeped in the power of Chaos. Rune Weapon Rules Rune Weapons function in the same manner as regular weapons, keeping their Class, Rate of Fire, Damage, Penetration, and so on, as well as any Weapon Qualities a standard weapon of that type would have (for example, a Rune bolter would have the Tearing Quality). However, Rune Weapons all gain the Tainted and Tearing Qualities, are immune to the effects of the Power Field Quality, and lose the Primitive Quality if the weapon has it normally. Creating a Rune Weapon A Daemon Weapon automatically becomes a Rune Weapon once the daemonic entity within it has been released (see Unleash the Beast Within, page 41). This is the only way to create Rune Weapons, although the GM is free to include Rune Weapons in his campaign where appropriate. Rune Weapons lose any and all Daemon Weapon Attributes, as well as any other rules or special abilities they might have had when they were a Daemon Weapon. For example, if the Daemon within a Dreadaxe breaks free and the weapon was not destroyed, the Dreadaxe ceases to be a Daemon Weapon and loses the Howling and Impossibly Sharp attributes as well as the Sanctified Quality. It becomes a Rune Weapon (a Rune Axe in this case), and reverts to a Primary Weapon with the Rune Weapon rules."
@@ -245,7 +275,8 @@
    "page": 40,
    "heading": "Wailing Axe",
    "text": "Mounted Xur warriors use this both as a weapon and a way of intimidating opponents. The weapon is strapped to the user’s wrist by a small loop of tough Xurunsh hide, allowing it to be swung in a constant circle to build momentum as the warrior rides into battle. As the axe is swung around, air rushes through irregular hollow channels that run through the weapon’s long haft and into runic grooves cut into the blade itself, creating a distinctive, high-pitched wailing. These unnatural noises sound like the cries of dying men, and are unnerving to the unblooded. A Heretic with a wailing axe can swing the axe as a Half Action to produce the wailing noise. Whilst the Heretic swings the wailing axe he gains the Fear (1) Trait, or increases the level of Fear caused by a character that already has a Fear rating by one. As long as the Heretic is swinging the axe he adds twice his base Strength Bonus to the Damage, and attempts to Parry a wailing axe becomes one level harder.",
-   "chars": 980
+   "chars": 980,
+   "categories": []
   },
   {
    "table": 2,
@@ -258,7 +289,8 @@
    "page": 41,
    "heading": "Berzerker Glaive",
    "text": "Often made from a single strut of gleaming brass upon which symbols of the Blood God are carefully etched, the Berzerker Glaive is one of the mightiest Daemon Weapons created in Khorne’s name. The red curved blade glows with the fury of the Bloodletter caged within, and it screams into the mind of its wielder for greater and more profane acts of vengeance and slaughter. The Glaive protects its wielder, but at the same time leaves him almost incapable of controlling his own actions—the mad entity within soon drowning out the desperate cries of its victims. The Berzerker Glaive is a Daemon Weapon with a Willpower of 40 and a Binding Strength of 1. It has the Bloodlust, Impervious, and Thirsting attributes. The Willpower Test to resist entering Frenzy is always treated as Difficult (–10) or, if the Heretic already has the Frenzy Talent, Very Hard (–30). The Berzerker Glaive requires two hands to use and only those that possess the Mark of Khorne can use it.",
-   "chars": 968
+   "chars": 968,
+   "categories": []
   },
   {
    "table": 2,
@@ -271,7 +303,8 @@
    "page": 41,
    "heading": "Bloodfeeder",
    "text": "Those that attempt to wield and master Daemon Weapons always do so at great risk, as Daemons are capricious and vengeful entities that do not like being imprisoned. However, there are some Daemon Weapons where the risk is even greater than normal, but so too is the reward. The Bloodfeeder is one of these weapons. A twisted and heavily mutated sword adorned with barbs, jagged edges and jutting spikes, the Daemon within is crazed and hungers for release. The blade becomes more potent with each new kill, but at the same time each death emboldens the creature within, breaking down the very bonds that hold it in place. The Bloodfeeder is a Daemon Weapon (Willpower of 75 and beginning Binding Strength of 5), and has the Accursed and Rampage attributes. Each time the wielder slays an adversary with the Bloodfeeder, the Daemon Weapon’s Binding Strength is reduced by 1, and the weapon gains a new Attribute rolled randomly by the GM on either the Unaligned or Khorne Weapon Attribute sections of",
-   "chars": 999
+   "chars": 999,
+   "categories": []
   },
   {
    "table": 2,
@@ -284,7 +317,8 @@
    "page": 41,
    "heading": "Dreadaxe",
    "text": "Dreadaxes are frightening weapons that contain bitter, resentful Daemons. They hunger for the chance to destroy not only mortal souls, but also the essences of other daemonic beings. In combat, they sap the energy from any Daemon they strike, drawing the power into themselves in the hope that they might one day be able to escape and gain their vengeance without the need for mortal hands. The Dreadaxe is a Daemon Weapon with a Willpower of 30 and a Binding Strength of 1. It has the Howling and Impossibly Sharp attributes. In addition, it also has the Sanctified Quality to represent the Daemon Weapon’s unnatural ability to destroy other Daemons. Finally, if the Unleash the Beast Within rules are in use, the Daemon trapped within a Dreadaxe is always hostile to everyone nearby, and never attempts to ally with or aid the Heretics as it wants to kill everything around it. Only unaligned characters can use a Dreadaxe.",
-   "chars": 925
+   "chars": 925,
+   "categories": []
   },
   {
    "table": 2,
@@ -294,9 +328,7 @@
    "table_page": 43,
    "section": null,
    "match": null,
-   "category_heading": "Melee Weapons",
-   "category_page": 38,
-   "category_text": "“You fool! Do you truly believe that crude axe can best the finest weapons of the Hollows?”"
+   "categories": []
   },
   {
    "table": 2,
@@ -310,9 +342,7 @@
    "heading": "Firestorm Blade",
    "text": "A mighty greatsword sometimes seen in the hands of Khorne’s most favoured Bloodthirsters, the Firestorm Blade is a massive straight sword engulfed in an impossibly bright nimbus of white fire. At the whim of its wielder, the blade can discharge great gouts of flame at targets within a considerable distance, burning its victims with overwhelming Warpfire. Only one Firestorm Blade has ever been seen within the Vortex, wielded by a powerful mortal champion by the name of Mithros. The man and his army descended into the Lower Vortex with dreams of conquest, and were never heard from again. Many claim that his blade—and other similar objects—is still out there, just waiting for someone powerful or insane enough to claim them. A Firestorm Blade is a Daemon Weapon with a Willpower of 70 and a Binding Strength of 4. It has the Howling, Piercing, and Rampage attributes, and can make both melee and ranged attacks. Only those that possess the Mark of Khorne can use a Firestorm Blade.",
    "chars": 987,
-   "category_heading": "Ranged Weapons",
-   "category_page": 37,
-   "category_text": "“Target sighted. Three hundred metres. Khorne guide my shot. Blood for the Blood God!”"
+   "categories": []
   },
   {
    "table": 2,
@@ -325,7 +355,8 @@
    "page": 42,
    "heading": "Forgewhip",
    "text": "It is a long-held belief of numerous blood-cults within the Vortex that Khorne himself created the original Forgewhip from the essence of a Flesh Hound he wished to punish for failing to catch its quarry. All those that have witnessed the power of a Forgewhip can attest to the inner fury of the weapon, and the way it seems to seek out targets of its own accord. The weapon takes the form of a long whip with many tendrils, each of which appears to be made out of fire and glows with a whitehot inner heat. The fiery cords twist and writhe, crackling with energy and burning the very air around them. A Forgewhip is a Daemon Weapon with a Willpower of 68 and a Binding Strength of 4. It has the Bloodlust and Blood Tracker attributes, and only those dedicated to Khorne can use one.",
-   "chars": 783
+   "chars": 783,
+   "categories": []
   },
   {
    "table": 2,
@@ -338,7 +369,8 @@
    "page": 42,
    "heading": "Gorewhip",
    "text": "These belts of twisted, blood red sinew are studded with sharpened chunks of broken bone. Each arching swipe of a Gorewhip creates a crack that shakes the sky and a burst of energy that can rip a man in two. They are often characterised as one of the chief weapons of Khorne’s avatars—the Bloodthirsters—and any mortal lucky enough to possess one is said to have Khorne’s direct favour. A Gorewhip is a Daemon Weapon with a Willpower of 44 and a Binding Strength of 2. It has the Spiteful and Wounding attributes, and only those dedicated to Khorne can use one.",
-   "chars": 561
+   "chars": 561,
+   "categories": []
   },
   {
    "table": 2,
@@ -351,7 +383,8 @@
    "page": 42,
    "heading": "Great Axe of Khorne",
    "text": "Easily the most recognisable symbol of the Blood God, the Great Axe of Khorne is one of the most destructive Khornate Daemon Weapons. Enormous and frightening to behold, each is a horrific fusion of bone, brass, and blood. Its grip is wrapped in the skins of champions foolish enough to challenge the wielder, and its blade is forever slicked with the blood of every head it has taken. At the heart of each Great Axe of Khorne, trapped with the strongest Warp-binds imaginable, is the essence of a Greater Daemon of Khorne. The rage from their imprisonment knows no bounds, and their fury lends near-unlimited power to each swing and to each strike. A Great Axe of Khorne is a Daemon Weapon with a Willpower of 88 and a Binding Strength of 5. It has the Fuelled by Slaughter, Impossibly Sharp, and Skulltaker attributes, and also grants the wielder the Frenzy and Lightning Attack Talents. If the Unleash the Beast Within rules are in use, then the Bloodthirster trapped within a Great Axe of Khorne will always free itself the moment its wielder is killed; no Test is required. The Great Axe of Khorne requires two hands to use unless the wielder has a Strength Bonus of 10 or higher, and can only be used by those that possess the Mark of Khorne.",
-   "chars": 1248
+   "chars": 1248,
+   "categories": []
   },
   {
    "table": 2,
@@ -364,7 +397,8 @@
    "page": 43,
    "heading": "Heart-Ripper",
    "text": "A rarity for a Daemon Weapon of Khorne, a Heart-Ripper often takes the form of a rabid, snarling reaper autocannon, the twin barrels emerging from the jagged maw of the Bloodletter or Flesh Hound bound to the gun. Each time the gun fires it howls with rage, imprinting Khorne’s fury onto every Warp-enhanced shell. Unlike other ranged Daemon Weapons, the Heart-Ripper still needs to be reloaded, although whether that is to feed the ammunition hoppers or simply to feed the Daemon within remains a mystery. A Heart-Ripper is a Daemon Weapon with a Willpower of 52 and a Binding Strength of 2. It has the Howling, Skulltaker, and Vicious attributes. Only those dedicated to Khorne can use a Heart-Ripper.",
-   "chars": 703
+   "chars": 703,
+   "categories": []
   },
   {
    "table": 2,
@@ -374,9 +408,7 @@
    "table_page": 43,
    "section": null,
    "match": null,
-   "category_heading": "Melee Weapons",
-   "category_page": 38,
-   "category_text": "“You fool! Do you truly believe that crude axe can best the finest weapons of the Hollows?”"
+   "categories": []
   },
   {
    "table": 2,
@@ -390,9 +422,7 @@
    "heading": "Soulfire Lance",
    "text": "Taking the form of a twisted spinal column or collection of broken bones stretched unnaturally into a long staff, the Soulfire Lance is a gateway to the Immaterium. Each time the bearer squeezes the Lance, the Daemon within howls, unleashing a vortex of Empyrean energy that draws its victims into the Lance itself. A Soulfire Lance is a Daemon Weapon with a Willpower of 60 and a Binding Strength of 3. It has the Howling and Piercing attributes, and can make both melee and ranged attacks.The Soulfire Lance requires two hands to use.",
    "chars": 536,
-   "category_heading": "Ranged Weapons",
-   "category_page": 37,
-   "category_text": "“Target sighted. Three hundred metres. Khorne guide my shot. Blood for the Blood God!”"
+   "categories": []
   },
   {
    "table": 3,
@@ -405,7 +435,8 @@
    "page": 43,
    "heading": "Harness of Rage",
    "text": "Despite Khorne’s penchant for wanton slaughter and unrelenting devastation, the Blood God does protect his champions and grant them ever-increasing amounts of power so long as they please him. The Harness of Rage, an oddly misshapen form of heavy carapace armour, appears to reflect this type of favour, making the wearer more durable as they spill blood and take skulls in Khorne’s name. The Harness of Rage is a full suit of Heavy Carapace that has the Spikes upgrade on each of its arms. The Heretic wearing the Harness of Rage can use the Frenzy Talent as a Free Action, assuming they have that Talent. The Harness grants the Regeneration (X) Trait, where the number in parenthesis is equal to 1 for every full 5 points of Damage the Heretic caused in the previous turn. This value automatically returns to zero at the end of combat, or if the wearer ever leaves an ongoing melee voluntarily. Only Heretics dedicated to Khorne may wear the Harness of Rage.",
-   "chars": 960
+   "chars": 960,
+   "categories": []
   },
   {
    "table": 3,
@@ -418,7 +449,8 @@
    "page": 44,
    "heading": "Khornate Crest (Upgrade)",
    "text": "One of the most recognisable symbols of Khorne, the Khornate Crest is seen on Traitor Space Marines across the galaxy. To fellow Berzerkers it is both a symbol of brotherhood and their mutual desire for slaughter. To the lesser followers of Khorne it is a symbol of inspiration and a sign that the Blood God is with them. Finally, to Khorne’s enemies it is a symbol of dread—the harbinger of their own inevitable and bloody demise. A Khornate Crest is a type of Armour Upgrade (see page 177 of the Black Crusade Core Rulebook) and most often takes the form of stylised “horns” that rise from the wearer’s helmet. They often mimic the upper regions of Khorne’s symbol, but the possible variations and embellishments are endless. The Khornate Crest can be added to Power Armour and Terminator Armour (both human and Legion); it provides +1 AP to the Head and a +10 bonus to all Interaction Tests made with the followers of Khorne. It also counts as the Devotional Iconography customisation (page 176, Black Crusade Core Rulebook). Only Heretics dedicated to Khorne may wear a Khornate Crest.",
-   "chars": 1089
+   "chars": 1089,
+   "categories": []
   },
   {
    "table": 3,
@@ -431,7 +463,8 @@
    "page": 44,
    "heading": "Mantle of Hate",
    "text": "Said to be blessed—or cursed—with Khorne’s eternal rage, the Mantle of Hate is a rare pattern of Legion power armour found only in the most blood-soaked domains of the Screaming Vortex. Those that don this ashen-grey armour are often overwhelmed with feelings of unrelenting bitterness and loathing, and after a time this feeling begins to manifest itself upon the wearer’s victims, as if their hatred alone were draining the very life out of their enemies. The Mantle of Hate is a suit of Legion Power Armour with all standard abilities as well as the following sub-systems and upgrades: Enhanced Ceramite Plating, Osmatic Gill Life Sustainer, and a Sustainable Power Source. It also has Chain Bandoliers, with other customisations at the GM’s discretion. In melee combat, as a Full Action the Heretic may channel his bitterness and hatred through the armour against a single target. The Heretic makes an Opposed Difficult (–10) Willpower Test and, if successful, the armour saps the victim’s energy, reducing his foe’s Weapon Skill by –20 and increasing the difficulty of any Dodge or Parry Tests his foe takes by –20 for the duration of the combat. If the Heretic has the Hatred Talent for the type of opponent he is currently facing, the difficulty of the Opposed Willpower Test changes to Ordinary (+10). Such endless hatred can begin to affect the psyche of the wearer, and if the Heretic ever fails the Opposed Willpower Test by two or more Degrees of Failure he gains a Disorder (see the Black Crusade Core Rulebook, page 278). Only Heretics dedicated to Khorne may wear the Mantle of Hate.",
-   "chars": 1598
+   "chars": 1598,
+   "categories": []
   },
   {
    "table": 3,
@@ -440,7 +473,8 @@
    "kind": "armour",
    "table_page": 44,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 3,
@@ -454,9 +488,7 @@
    "heading": "Talax Hide Armour",
    "text": "The nomadic lifestyle of the Talax requires that nothing be wasted, even when crafting. The by-products of their smithing and weapon trade are put to good use in crafting a lighter form of hide armour that can turn aside most blades effectively. The waste products from this process are used to treat the skins of predatory animals from Ni’iktu, hardening the hide and changing the fatty tissue into a lightweight gellike substance capable of diffusing the energy from a strike. Tests made to resist the effects of the Concussive Quality gain a +10 bonus when wearing Talax Hide Armour. It is only ever sold as a complete suit, and its Availability Rating increases to Extremely Rare when attempting to obtain this armour somewhere other than the War Moons of Talax.",
    "chars": 766,
-   "category_heading": "Talax Hide Armour",
-   "category_page": 44,
-   "category_text": "The nomadic lifestyle of the Talax requires that nothing be wasted, even when crafting. The by-products of their smithing and weapon trade are put to good use in crafting a lighter form of hide armour that can turn aside most blades effectively. The waste products from this process are used to treat the skins of predatory animals from Ni’iktu, hardening the hide and changing the fatty tissue into a lightweight gellike substance capable of diffusing the energy from a strike. Tests made to resist the effects of the Concussive Quality gain a +10 bonus when wearing Talax Hide Armour. It is only ever sold as a complete suit, and its Availability Rating increases to Extremely Rare when attempting to obtain this armour somewhere other than the War Moons of Talax."
+   "categories": []
   },
   {
    "table": 4,
@@ -465,7 +497,8 @@
    "kind": "weapon-ranged",
    "table_page": 80,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 4,
@@ -474,7 +507,8 @@
    "kind": "weapon-ranged",
    "table_page": 80,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 4,
@@ -483,7 +517,8 @@
    "kind": "weapon-ranged",
    "table_page": 80,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 4,
@@ -492,7 +527,8 @@
    "kind": "weapon-ranged",
    "table_page": 80,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 5,
@@ -501,7 +537,8 @@
    "kind": "weapon-ranged",
    "table_page": 84,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 5,
@@ -510,7 +547,8 @@
    "kind": "weapon-ranged",
    "table_page": 84,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 5,
@@ -519,7 +557,8 @@
    "kind": "weapon-ranged",
    "table_page": 84,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 5,
@@ -528,7 +567,8 @@
    "kind": "weapon-ranged",
    "table_page": 84,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 5,
@@ -537,7 +577,8 @@
    "kind": "weapon-ranged",
    "table_page": 84,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   }
  ]
 }

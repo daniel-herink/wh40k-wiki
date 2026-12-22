@@ -3,7 +3,7 @@ title: "Auxiliary Grenade Launcher"
 slug: auxiliary-grenade-launcher
 type: weapon
 created: 2026-12-18
-updated: 2026-12-21
+updated: 2026-12-22
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -24,6 +24,10 @@ class: ["n/a"]
 When a Space Marine’s enhanced strength is not adequate to propel his choice of grenades far enough, an auxiliary grenade launcher can be employed. These compact tubes hold a small row of pre-primed grenades. An auxiliary grenade launcher is most commonly mounted above or below the barrel of a basic weapon in a manner similar to a combi-weapon. However, models with standalone trigger mechanisms are also available. If attached to another weapon, the user must choose which one to fire; the launcher cannot be fired in the same Turn as the weapon it is attached to. This weapon may also be mounted on Terminator Armour. Doing so, however, doubles this weapon’s Requisition cost.
 
 _Source: DW Core Rulebook, p. 153_
+
+## Category notes
+
+**Launchers** (DW Core Rulebook, p. 153): With their super-human strength, Space Marines are capable of throwing projectiles further than some Imperial weapons can shoot. This relegates grenade launchers to a secondary weapon, usually affixed to a bolter or similar convenient location. Missile launchers are the more frequent choice when a Mission calls for long-range firepower. Requisitioning a missile launcher includes the requisition of frag and/or krak missiles sufficient to keep the weapon loaded with whatever configuration of the two missile types is desired. Alternative missile types must be Requisitioned as normal. To use the various classes of launchers, a character must have the Pistol Training (Launcher), Basic Weapon Training (Launcher), or Heavy Weapon Training (Launcher) Talents. Setting explosives requires the Demolition skill (see Chapter III: Skills, pages 97-98).
 
 ## Table notes
 

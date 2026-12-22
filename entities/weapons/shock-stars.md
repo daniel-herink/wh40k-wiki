@@ -3,7 +3,7 @@ title: "Shock Stars"
 slug: shock-stars
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-22
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -24,3 +24,7 @@ class: ["Thrown"]
 These tiny metal throwing discs contain small power cells as well as the usual sharpened blades, imbuing each with a powerful electrical charge. The damage they do from the lacerating strike is compounded by the incapacitating shock administered on contact.
 
 _Source: RT intothestorm, p. 124_
+
+## Category notes
+
+**Shock Weapons** (RT intothestorm, p. 123): Shock weapons are melee and thrown weapons that have a powerful electrical charge running through them to shock and stun their targets. To use shock weapons the character must have the Melee Weapon Training (Shock) Talent, or the Thrown Weapon Training (Shock) Talent, depending on the weapon.

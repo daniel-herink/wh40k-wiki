@@ -3,7 +3,7 @@ title: "Harlequin's Kiss"
 slug: harlequins-kiss
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-22
 lines: [rt, dh2]
 tags: [weapon, line-rt, line-dh2]
 sources:
@@ -32,6 +32,10 @@ _Source: RT Core Rulebook, p. 132_
 Very few within the Askellon Sector have witnessed the horrifyingly destructive power of the Harlequin’s Kiss, but the weapon’s reputation is well-known. The signature weapon of the inscrutable Harlequins, the weapon takes the form of a long tube protruding from the forearm. When struck against a target it expels a strand of monofilament that quickly finds any exposed flesh or armour breach. Once it penetrates the flesh, the alien filament unspools, liquefying organs and shredding internal machinery in seconds. Rare by Eldar standards, let alone the Imperium’s, it is a weapon of high prestige, even among those that frown upon the use of xenos technology.
 
 _Source: DH2 Enemies Without, p. 47_
+
+## Category notes
+
+**Exotic Melee Weapons** (RT Core Rulebook, p. 131): Rogue Traders often encounter the unusual and the strange, including many weapons meant for close combat that are of alien or unknown origin.
 
 ## Table notes
 

@@ -14,9 +14,7 @@
    "heading": "aIrburstIng FragMentatIon launCher",
    "text": "This item of special issue equipment has been entrusted to a number of senior Fire Caste Commanders, and has undergone several improvements throughout its development. The weapon fires a proximity-fused explosive projectile, launched on a trajectory computed by an onboard drone intelligence. The warhead is fired at a high angle and explodes directly above the target, negating the effects of any cover the foe might be using. In Flamewing’s hands the weapon has proved effective against swarms of Tyranids because it can be fired over the centre of the horde where the targets are most densely packed. It has also proved useful against the more stealthy types of Tyranid construct, especially those that make intelligent use of cover and those gifted of chameleonic qualities that are hard to pinpoint. Another major advantage of the weapon is that it can be targeted on an enemy even if the user does not have a direct line of sight to it, because of its indirect fire trajectory.",
    "chars": 983,
-   "category_heading": "aIrburstIng FragMentatIon launCher",
-   "category_page": 16,
-   "category_text": "This item of special issue equipment has been entrusted to a number of senior Fire Caste Commanders, and has undergone several improvements throughout its development. The weapon fires a proximity-fused explosive projectile, launched on a trajectory computed by an onboard drone intelligence. The warhead is fired at a high angle and explodes directly above the target, negating the effects of any cover the foe might be using. In Flamewing’s hands the weapon has proved effective against swarms of Tyranids because it can be fired over the centre of the horde where the targets are most densely packed. It has also proved useful against the more stealthy types of Tyranid construct, especially those that make intelligent use of cover and those gifted of chameleonic qualities that are hard to pinpoint. Another major advantage of the weapon is that it can be targeted on an enemy even if the user does not have a direct line of sight to it, because of its indirect fire trajectory."
+   "categories": []
   },
   {
    "table": 0,
@@ -25,7 +23,8 @@
    "kind": "weapon-ranged",
    "table_page": 11,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 0,
@@ -34,7 +33,8 @@
    "kind": "weapon-ranged",
    "table_page": 11,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 0,
@@ -43,7 +43,8 @@
    "kind": "weapon-ranged",
    "table_page": 11,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 0,
@@ -52,7 +53,8 @@
    "kind": "weapon-ranged",
    "table_page": 11,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 0,
@@ -61,7 +63,8 @@
    "kind": "weapon-ranged",
    "table_page": 11,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 0,
@@ -70,7 +73,8 @@
    "kind": "weapon-ranged",
    "table_page": 11,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 0,
@@ -79,7 +83,8 @@
    "kind": "weapon-ranged",
    "table_page": 11,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 0,
@@ -88,7 +93,8 @@
    "kind": "weapon-ranged",
    "table_page": 11,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 0,
@@ -97,7 +103,8 @@
    "kind": "weapon-ranged",
    "table_page": 11,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 0,
@@ -106,7 +113,8 @@
    "kind": "weapon-ranged",
    "table_page": 11,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 0,
@@ -115,7 +123,8 @@
    "kind": "weapon-ranged",
    "table_page": 11,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 0,
@@ -124,7 +133,8 @@
    "kind": "weapon-ranged",
    "table_page": 11,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 0,
@@ -133,7 +143,8 @@
    "kind": "weapon-ranged",
    "table_page": 11,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 1,
@@ -146,7 +157,8 @@
    "page": 34,
    "heading": "Spike Rifle",
    "text": "Essentially a long tube of muscle, the spike rifle fires a short harpoon-like bone into its targets over a considerable distance. Razor sharp and fired with great force, the spike is able to punch through light armour and even right through unarmoured targets. Once embedded in flesh it becomes very difficult to remove as it has tiny barbs which dig into the victim, holding it in place. Spike Rifles are usually carried by Termagants (see Deathwatch page 371) and these creatures may replace their Fleshborer with a Spike Rifle should the GM choose.",
-   "chars": 551
+   "chars": 551,
+   "categories": []
   },
   {
    "table": 1,
@@ -159,7 +171,8 @@
    "page": 34,
    "heading": "Spine Fists",
    "text": "Carried in pairs, these weapon beasts attach to a Tyranid creature’s arms and can fire a sustained volley of razor sharp darts. The speed at which the Spine Fist can fire, and thus its rate of fire and its deadliness, is related directly to the creature using it. It has tubes attached to the creatures airways allowing a stronger creature to expel more force into the weapon and fire more darts. Thus a Tyranid creature can fire only single shots from its Spine Fists unless it has the Swift Attack or Lightning Attack Talents. Creatures with the Swift Attack Talent can fire them with a semi-auto rate of fire of 2, and a creature with the Lightning Attack Talent can fire them with a full-auto rate of fire of 4. Creatures may of course choose to fire them at a lower rate of fire. Finally, a Spine Fist draws directly from the strength of its user and adds their Strength Bonus to the damage it deals.",
-   "chars": 905
+   "chars": 905,
+   "categories": []
   },
   {
    "table": 1,
@@ -172,7 +185,8 @@
    "page": 35,
    "heading": "Strangle Web",
    "text": "A composite creature, like all Tyranid weapons, the Strangle Web fires a spray of sticky mucus at its target, enveloping them in strands of glistening web. Almost immediately the web begins to harden and those covered become enmeshed in a cocoon of constricting fibers which begins to crush them. Those that survive the crushing are the left to the mercy of the swarm. Strangle Webs are usually carried by Termagants (see page 371 in the Deathwatch Rulebook) and these creatures may replace their Fleshborer with a Strangle Web should the GM choose. This weapon uses the Flame Quality rules (see page 142 in the Deathwatch Rulebook) but does not set anyone on fire.",
-   "chars": 665
+   "chars": 665,
+   "categories": []
   },
   {
    "table": 2,
@@ -185,7 +199,8 @@
    "page": 127,
    "heading": "berzerker aXe",
    "text": "Found mainly within the ranks of the Khorne Berzerkers, these chain axes are often thought to be possessed by a daemon of rage.",
-   "chars": 127
+   "chars": 127,
+   "categories": []
   },
   {
    "table": 2,
@@ -198,7 +213,8 @@
    "page": 126,
    "heading": "blastMaster",
    "text": "Focusing a thrumming bass note that builds to a crescendo of explosive intensity, the Blastmaster is a heavy weapon employed by Noise Marines. This sound is capable of bursting and rupturing organs. Armour offers little protection as it tends to act as a resonator, enhancing the already deadly frequencies, liquefying the bones and organs of those encased within. Armoured vehicles are similarly wrecked, as they crack and shatter under the atonal assault. The Blastmaster has two settings: by altering the frequency being used, the weapon can either fire off a withering hail of discordant noise, or a single, massive infernal blast.",
-   "chars": 635
+   "chars": 635,
+   "categories": []
   },
   {
    "table": 2,
@@ -211,7 +227,8 @@
    "page": 126,
    "heading": "blastMaster",
    "text": "Focusing a thrumming bass note that builds to a crescendo of explosive intensity, the Blastmaster is a heavy weapon employed by Noise Marines. This sound is capable of bursting and rupturing organs. Armour offers little protection as it tends to act as a resonator, enhancing the already deadly frequencies, liquefying the bones and organs of those encased within. Armoured vehicles are similarly wrecked, as they crack and shatter under the atonal assault. The Blastmaster has two settings: by altering the frequency being used, the weapon can either fire off a withering hail of discordant noise, or a single, massive infernal blast.",
-   "chars": 635
+   "chars": 635,
+   "categories": []
   },
   {
    "table": 2,
@@ -225,9 +242,7 @@
    "heading": "blIght grenades",
    "text": "Bloated and swollen with disease, the Plague Marines long to share their pathogens with those who are hale and hearty. Cultivating these contagions into explosive devices designed to wound and infect over a large area, Blight grenades expose those who are injured by the corrupted pieces of plague-ridden shrapnel to the most deadly of toxins. These contagions can penetrate cracks in armour, cause flesh to boil and slough away, and fill the air with blinding spores, all the while keeping the victim alive until the very end—so they can better enjoy the gifts of the Lord of Decay. Some versions of Blight Grenades resemble maggot-filled shrunken heads.",
    "chars": 655,
-   "category_heading": "blIght grenades",
-   "category_page": 127,
-   "category_text": "Bloated and swollen with disease, the Plague Marines long to share their pathogens with those who are hale and hearty. Cultivating these contagions into explosive devices designed to wound and infect over a large area, Blight grenades expose those who are injured by the corrupted pieces of plague-ridden shrapnel to the most deadly of toxins. These contagions can penetrate cracks in armour, cause flesh to boil and slough away, and fill the air with blinding spores, all the while keeping the victim alive until the very end—so they can better enjoy the gifts of the Lord of Decay. Some versions of Blight Grenades resemble maggot-filled shrunken heads."
+   "categories": []
   },
   {
    "table": 2,
@@ -240,7 +255,8 @@
    "page": 126,
    "heading": "dooM sIren",
    "text": "The Doom Siren is a dreaded weapon fitted to some Noise Marines. A complex arrangement of pipes and tubes that fits around the helmet to act as amplifiers, the device projects the Noise Marine’s horrific battle screams and terrifying howls of ecstatic pleasures into a manic wall of destruction across the field. The Doom Siren drives the screeched song over enemies and vehicles in an orgiastic scream of death and destruction.",
-   "chars": 428
+   "chars": 428,
+   "categories": []
   },
   {
    "table": 2,
@@ -249,7 +265,8 @@
    "kind": "weapon-ranged",
    "table_page": 127,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 2,
@@ -262,7 +279,8 @@
    "page": 126,
    "heading": "sonIC blaster",
    "text": "A Sonic Blaster unleashes wave after wave of crippling and distorted harmonics of sound to rip targets apart. Many Noise Marines equipped with such weapons use them with manic intensity. They run up and down through the various chords and sliding scales so that these devices perpetually howl with a mixture of agony and ecstasy.",
-   "chars": 329
+   "chars": 329,
+   "categories": []
   }
  ]
 }

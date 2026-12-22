@@ -9,7 +9,8 @@
    "kind": "weapon-ranged",
    "table_page": 15,
    "section": "The Dei-Phage’s Hand",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 0,
@@ -18,7 +19,8 @@
    "kind": "weapon-ranged",
    "table_page": 15,
    "section": "The Dei-Phage’s Hand",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 1,
@@ -27,7 +29,8 @@
    "kind": "weapon-ranged",
    "table_page": 33,
    "section": "and care for the firearm.",
-   "match": null
+   "match": null,
+   "categories": []
   }
  ]
 }

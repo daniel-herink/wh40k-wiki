@@ -3,7 +3,7 @@ title: "Ghost Sword"
 slug: ghost-sword
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-22
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -24,3 +24,7 @@ class: ["Melee"]
 Most races have some sort of long bladed item in their armoury and many Explorers make good use of those they find that take their fancy, either as trophies or for more practical reasons. Many have been linked to known alien cultures, but some resist clear identification. “Ghost Sword” is the name given
 
 _Source: RT Core Rulebook, p. 131_
+
+## Category notes
+
+**Exotic Melee Weapons** (RT Core Rulebook, p. 131): Rogue Traders often encounter the unusual and the strange, including many weapons meant for close combat that are of alien or unknown origin.

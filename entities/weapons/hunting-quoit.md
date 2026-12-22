@@ -3,7 +3,7 @@ title: "Hunting Quoit"
 slug: hunting-quoit
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-22
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -24,3 +24,7 @@ class: ["Thrown"]
 Though essentially simple discs or rings of metal roughly 15 centemetres in width, these primitive weapons are deadly when hurled by a skilled user. They are silent and difficult to see when in flight, making them a favoured weapon for some assassin cults. Warrior tribes may use especially lethal variants with edges honed to razor sharpness or covered with jagged barbs. These weapons can receive the Mono Upgrade.
 
 _Source: RT intothestorm, p. 116_
+
+## Category notes
+
+**Primitive Weapons** (RT intothestorm, p. 115): “Primitive” is a catch-all term referring to the makeshift weapons of feral tribes or those without access to modern materials.

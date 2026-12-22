@@ -13,7 +13,8 @@
    "page": 10,
    "heading": "Cloak of St. Aspira",
    "text": "These fur-lined velvet cloaks are blessed in the Ecclesiarchal Palace of Holy Terra. Highly prized for their protective benefits by the faithful as blows are simply warded away. A Throne Agent wearing a Cloak of St. Aspira adds 3 to their armour value on each hit location.",
-   "chars": 273
+   "chars": 273,
+   "categories": []
   },
   {
    "table": 0,
@@ -26,7 +27,8 @@
    "page": 10,
    "heading": "Mantle of Ophelia",
    "text": "This badge of office for high ranking Sisters of Battle has sacred powers of protection. Exceptionally rare in the Calixis Sector, these are prized among the Heroines of the Adepta Sororitas and it is an instance of great importance that will see one upon the battlefield. A Throne Agent wearing a Mantle of Ophelia is treated as having the Unnatural Toughness (x2) quality. This effect does not stack with additional Unnatural Toughness.",
-   "chars": 438
+   "chars": 438,
+   "categories": []
   },
   {
    "table": 1,
@@ -39,7 +41,8 @@
    "page": 10,
    "heading": "Axe of Retribution",
    "text": "Rumoured to be crafted in the image of Saint Jason of Huale’s double-headed weapon, this massive axe is studded with jewels that are cut to a deadly edge, making it as deadly as it is beautiful. There are even those who say the weapons are so sharp that they cleave impurities from the air and sin from a man’s soul.",
-   "chars": 316
+   "chars": 316,
+   "categories": []
   },
   {
    "table": 1,
@@ -52,7 +55,8 @@
    "page": 10,
    "heading": "Blade of Admonition",
    "text": "The mirror polish of the Blade of Admonition reflects the true face of those who gaze upon it. The wicked must avert their gaze in abject terror of their own true selves. A Palatine may look at the refletion of themselves or others and make a Forbidden Lore (Psykers) test. If successful they know the Degree of Corruption of the target. In addition, the character is treated as having a Fear Rating of 1 against any character with more than 30 Corruption Points.",
-   "chars": 463
+   "chars": 463,
+   "categories": []
   },
   {
    "table": 1,
@@ -61,7 +65,8 @@
    "kind": "weapon-thrown-or-grenade",
    "table_page": 10,
    "section": "Ascended Reliquary Weapons",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 1,
@@ -70,7 +75,8 @@
    "kind": "weapon-thrown-or-grenade",
    "table_page": 10,
    "section": "Ascended Reliquary Weapons",
-   "match": null
+   "match": null,
+   "categories": []
   }
  ]
 }

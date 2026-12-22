@@ -3,7 +3,7 @@ title: "Tools"
 slug: gear/tools
 type: gear-category
 created: 2026-12-18
-updated: 2026-12-21
+updated: 2026-12-22
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [gear, tools] 
 sources:
@@ -2053,10 +2053,6 @@ _Source: DH1 The Radical's Handbook, p. 194_
 ### Description
 
 _No description in source._
-
-### Category notes
-
-**Implant Systems** (RT intothestorm, p. 142): “If the human body is simply a machine, why not replace the defective parts?”
 
 ## Nephium (1 month supply)
 

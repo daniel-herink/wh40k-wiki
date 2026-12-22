@@ -3,7 +3,7 @@ title: "RPG Launcher"
 slug: rpg-launcher
 type: weapon
 created: 2026-12-18
-updated: 2026-12-21
+updated: 2026-12-22
 lines: [dh1]
 tags: [weapon, line-dh1, no-description]
 sources:
@@ -22,6 +22,10 @@ class: ["Heavy"]
 ## Description
 
 _No description in source._
+
+## Category notes
+
+**Launchers and Grenades** (DH1 Core Rulebook, p. 137): In a galaxy raked by war and disorder there is a high demand for extremely destructive ordnance. To that end the forge worlds of the Imperium send out a steady stream of explosives, grenades and similar weaponry, some of which may find its way into the hands of Acolytes and their foes. To use the various classes of launchers you must have the Pistol Training (Launcher), Basic Weapon Training (Launcher) or Heavy Weapon Training (Launcher) talents. Setting explosives requires the Demolition skill (see Chapter III: Skills, page 101)
 
 ## Table notes
 

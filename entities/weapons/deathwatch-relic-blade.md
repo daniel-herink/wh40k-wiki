@@ -3,7 +3,7 @@ title: "Deathwatch Relic Blade"
 slug: deathwatch-relic-blade
 type: weapon
 created: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-22
 lines: [dw]
 tags: [weapon, line-dw]
 sources:

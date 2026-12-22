@@ -54,7 +54,8 @@
       "group": "weapon",
       "members": [
         "Hellgun",
-        "Hellgun (Lucius)"
+        "Hellgun (Lucius)",
+        "D'laku Hellgun"
       ]
     },
     {
@@ -379,6 +380,35 @@
       "members": [
         "Shotgun",
         "Lucius Shotgun"
+      ]
+    },
+    {
+      "title": "Astartes Lascannon",
+      "group": "weapon",
+      "members": [
+        "Astartes Lascannon",
+        "Hell Hammer Lascannon"
+      ]
+    },
+    {
+      "title": "Astartes Digital Weapons",
+      "group": "weapon",
+      "members": [
+        "Astartes Digital Flamer",
+        "Astartes Digital Laser",
+        "Astartes Digital Melta"
+      ]
+    },
+    {
+      "title": "Digital Weapons",
+      "group": "weapon",
+      "members": [
+        "Digital Laser",
+        "Digi-flamer",
+        "Digi-melta",
+        "Digi-needler",
+        "Digi-Weapon",
+        "Digital Explosive"
       ]
     }
   ]

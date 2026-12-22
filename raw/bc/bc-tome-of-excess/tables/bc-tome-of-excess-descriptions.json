@@ -13,7 +13,8 @@
    "page": 37,
    "heading": "Man-Portable Ectoplasma Cannon",
    "text": "Plasma weaponry holds great appeal for followers of the Dark Prince, as there is a visceral thrill when each blast can also burn the user. The truly devout require more, and Ghibelline answered this call with the creation of a modified ectoplasma cannon. Each blast channels Warp energy into bolts powerful enough to reduce a man to cinders. Some energy also bleeds out of the chassis, washing over the user in a boiling, delectable wave. The man-portable ectoplasma cannon Overheats on a 91+ and also whenever the fireer rolls a double on his Ballistic Skill Test. When it overheats, the Heretic must pass a Difficult (–10) Willpower Test; for every Degree of Failure the Heretic suffers 1d10 temporary Willpower Damage and gains 1 Corruption Point.",
-   "chars": 750
+   "chars": 750,
+   "categories": []
   },
   {
    "table": 0,
@@ -26,7 +27,8 @@
    "page": 37,
    "heading": "Ghibelline Shrieking Pistol",
    "text": "The smallest of the non-Legion sonic weapons, the sonic pistol is often found among the pirates of the Ragged Helix where its thrumming blasts of psychosonic energy are enough to dislodge a man from the Helix’s limited gravity.",
-   "chars": 227
+   "chars": 227,
+   "categories": []
   },
   {
    "table": 0,
@@ -39,7 +41,8 @@
    "page": 37,
    "heading": "Ghibelline Howler Rifle",
    "text": "Howler rifles fire intensely focused and accurate blasts of high-pitched sound across great distances. The acoustical onslaught often causes nearby ears to bleed uncontrollably, something its users find addictively relaxing. When used on Overcharge setting, those within 10 metres of the Heretic (including the firer himself ) must take an Ordinary (+10) Toughness Test or gain 1 Level of Fatigue for every Degree of Failure on the Test. Devices that block sonic attacks grant their wearers a +10 bonus to the Test.",
-   "chars": 515
+   "chars": 515,
+   "categories": []
   },
   {
    "table": 0,
@@ -52,7 +55,8 @@
    "page": 37,
    "heading": "Ghibelline Hyperwave Clarion Cannon",
    "text": "A complex weapon from the forges on Ghibelline, this sonic wave cannon can turn bones to jelly, blast apart ferrocrete walls, and liquefy adamantine with its endlessly alternating barrage of sounds oscillating in frequencies faster than matter can withstand. Due to its solid construction, when the cannon Overheats it inflicts only half of the normal Damage upon its user.",
-   "chars": 373
+   "chars": 373,
+   "categories": []
   },
   {
    "table": 1,
@@ -65,7 +69,8 @@
    "page": 38,
    "heading": "Æthéme Blade",
    "text": "A weapon popular among assassins and cult leaders, an æthéme blade holds various types of poisons or other foul liquids within specially designed channels. A simple press of a small button releases enough to coat the edge of the blade, allowing each slash to bring about more pain than a simple knife ever could.",
-   "chars": 312
+   "chars": 312,
+   "categories": []
   },
   {
    "table": 1,
@@ -78,7 +83,8 @@
    "page": 38,
    "heading": "Accursed Crozius",
    "text": "Twisted and warped from the pure Crozius Arcanum of Loyalist Space Marine Chaplains into something hideously blasphemous, the Accused Crozius mocks the Imperium with its mere existence. Even worse, some are home to vengeful Daemons that seek not only the violence that surrounds a Dark Apostle, but also the endless supplications of the Apostle’s mortal followers. An Accursed Crozius is a power maul degraded with foul enhancements, and the wielder gains the Hatred Talent against any foe with whom he is engaged with in Melee. Additionaly, any opponents with whom the wielder is engaged with in Melee may not take the Defensive Stance Action. It can also be acquired as a Daemon Weapon with a Willpower of 50 and a Binding Strength of 2. It then has the Accursed, Commanding Presence, and Impervious attributes (see page 198 of the Black Crusade Core Rulebook).",
-   "chars": 863
+   "chars": 863,
+   "categories": []
   },
   {
    "table": 1,
@@ -87,7 +93,8 @@
    "kind": "weapon-thrown-or-grenade",
    "table_page": 39,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 1,
@@ -100,7 +107,8 @@
    "page": 39,
    "heading": "Lash of Torment",
    "text": "Made up of lascivious coils and barbed hooks, a Lash of Torment moves with a mind of its own. Any victim that finds himself ensnared amongst the Lash’s disturbingly warm tendrils experiences crashing waves of intense pain and fear, a sensation that translates back to the wielder and all nearby in a glorious sharing of agony and bliss. A Lash of Torment is a Daemon Weapon with a Willpower of 69 and a Binding Strength of 3. It has the Howling, Lashing, and Shrieking attributes. Only those dedicated to Slaanesh may use a Lash of Torment.",
-   "chars": 540
+   "chars": 540,
+   "categories": []
   },
   {
    "table": 1,
@@ -113,7 +121,8 @@
    "page": 39,
    "heading": "Membrane Dagger",
    "text": "Expertly crafted, each of these knives is so thin that in the right light it can virtually disappear from view. Made for thrusting rather than slashing or cutting, any wound that a membrane dagger opens is difficult to close and takes a lengthy time to heal. A membrane dagger requires Exotic Weapon Training (Membrane Dagger). Those that it wounds have a 10% chance of suffering Blood Loss each turn until they receive First Aid. Medicae Tests to heal Damage from a membrane dagger are made with a –20 penalty.",
-   "chars": 511
+   "chars": 511,
+   "categories": []
   },
   {
    "table": 1,
@@ -126,7 +135,8 @@
    "page": 39,
    "heading": "Needle of Desire",
    "text": "A thin, double-ended spike nearly as long as a man’s arm, a Needle of Desire is not held in the hand but instead imbedded within the arm of the wielder. There it channels the user’s own cursed blood to form toxins so virulent that they utterly overwhelm the senses of anyone stung. Many victims cannot handle the torrents of conflicting emotions and anguish that course through the system, their bodies shutting down as they hang limply upon the needle’s point. A Needle of Desire is a Daemon Weapon with a Willpower of 62 and a Binding Strength of 2. It has the Envenomed, Piercing, Void Chill, and Wounding attributes. A Needle of Desire cannot be Parried. As the Needle is implanted within the Heretic’s arm it cannot be dropped or disarmed. Removing the Needle of Desire requires an Opposed Very Hard (–30) Medicae (Int) Test against the Daemon’s Willpower, with the Heretic suffering 1d5 Damage for every Degree of Failure. Only those with the Mark of Slaanesh may use a Needle of Desire.",
-   "chars": 993
+   "chars": 993,
+   "categories": []
   },
   {
    "table": 1,
@@ -139,7 +149,8 @@
    "page": 39,
    "heading": "Thunder Hammer",
    "text": "Thunder hammers gain their name and reputation from the concussive blasts sent forth by each shattering blow. Enemies that survive are often sent sprawling, unable to react as their senses recover. Considerably harder to find than other power weapons within the Vortex, human-sized versions are prized possessions, and Legion-sized thunder hammers are enough to send warring factions into a frenzy.",
-   "chars": 398
+   "chars": 398,
+   "categories": []
   },
   {
    "table": 1,
@@ -152,7 +163,8 @@
    "page": 39,
    "heading": "Thunder Hammer",
    "text": "Thunder hammers gain their name and reputation from the concussive blasts sent forth by each shattering blow. Enemies that survive are often sent sprawling, unable to react as their senses recover. Considerably harder to find than other power weapons within the Vortex, human-sized versions are prized possessions, and Legion-sized thunder hammers are enough to send warring factions into a frenzy.",
-   "chars": 398
+   "chars": 398,
+   "categories": []
   },
   {
    "table": 2,
@@ -165,7 +177,8 @@
    "page": 40,
    "heading": "Beguiling Gem",
    "text": "Any warrior foolish enough to take even a passing glance at the Beguiling Gem is instantly assaulted with visions and sensations from every debased vice imaginable. The mental assault is so excruciating that most find themselves unable to look away. Any opponent in melee with a Heretic who has a Beguiling Gem must pass a Difficult (–10) Willpower Test before he can take any Actions during his turn. If he fails, he cannot make any Actions but can make Reactions as normal. Once passed, the character has overcome the Gem and will not suffer its effects again that melee encounter.",
-   "chars": 583
+   "chars": 583,
+   "categories": []
   },
   {
    "table": 2,
@@ -178,7 +191,8 @@
    "page": 40,
    "heading": "Blasphemous Texts",
    "text": "These items can range from dusty scrolls and bound scrapsheets, to priceless books with vellum or skin pages hinged with elaborate locks. The content, though, determines what worth (or threat) such texts present, from mild cautions about Imperial policy to full-blown heretical screeds, and thus the GM and Heretics should be very clear on the exact contents of these items. Blasphemous Texts grant a +20 bonus to relevant Social Skill Tests such as Intimidation, Charm, and Deception depending on the text and how it is used.",
-   "chars": 526
+   "chars": 526,
+   "categories": []
   },
   {
    "table": 2,
@@ -191,7 +205,8 @@
    "page": 41,
    "heading": "Icon of Silence",
    "text": "Not all of Slaanesh’s followers delight in sound; some seek the perfection of quiet where air is refused vibration. Icons of Silence were forged in the Helix for this purpose, and consist of twisted amplifiers and mutated sound projectors fuelled by a glistening purple liquid and the user’s own mental desires. Each creates a disturbing zone of utter auditory void where even thoughts are muffled, becoming faintest of internal whispers. An Icon of Silence is a large device and must either be carried in one hand or affixed to a sturdy backpack. When activated, all sounds are nullified within a surrounding area equal to the Heretic’s WP Bonus x 10m and Damage from sonic weapons is reduced by half. Those not aligned to Slaanesh must pass an Ordinary (+10) Willpower Test at the start of each turn or suffer a –10 to all Tests from the unnerving void of sound. The Icon only functions when carried by a character dedicated to Slaanesh, and requires a Half Action to activate or deactivate. The Icon’s disturbing nature offers no aid in Stealth Tests, however, as those outside the unnatural zone see vibrant lightripples as the sounds are violently exterminated.",
-   "chars": 1166
+   "chars": 1166,
+   "categories": []
   },
   {
    "table": 2,
@@ -204,7 +219,8 @@
    "page": 41,
    "heading": "Nightmare Choir",
    "text": "A strange melding of Warp-spawned technology and arcane Slaanesh lore, the Nightmare Choir is a grotesque assemblage resembling a large collection of pipe organs. Worn on the back with a harness, the leering masks adorning each pipe wail and moan in an utterly discordant manner. A Heretic may use a Nightmare Choir once per combat as a Full Action. All those not dedicated to Slaanesh within 6d10 metres must immediately take a Hard (–20) Willpower Test or become Stunned for one Round per Degree of Failure. The undulating droning also has an energising effect upon its user, allowing him to re-roll for Initiative at the start of any combat round if desired. Only a Heretic dedicated to Slaanesh can use a Nightmare Choir, and he cannot use a Nightmare Choir and a Doom Siren at the same time as neither seem to function when in close proximity to one another.",
-   "chars": 863
+   "chars": 863,
+   "categories": []
   },
   {
    "table": 2,
@@ -217,7 +233,8 @@
    "page": 41,
    "heading": "Pendant of Slaanesh",
    "text": "The Pendant of Slaanesh is a powerful device that once active buries itself deeply within the wearer’s chest, affixing itself to his heart. Each time its host is wounded, the pendant pulses with unholy energy, infusing its owner with rage, adrenaline, and agonising ecstasy. Each time the Heretic suffers Damage, he immediately gains +1d5 temporary Agility (possibly changing his movement rates and Initiative order). At the end of combat, this bonus Agility is lost and the Heretic suffers 1d5 Levels of Fatigue. Only those dedicated to Slaanesh can use a Pendant of Slaanesh, and once implanted it cannot be removed without requiring a bionic heart replacement.",
-   "chars": 663
+   "chars": 663,
+   "categories": []
   },
   {
    "table": 2,
@@ -230,7 +247,8 @@
    "page": 41,
    "heading": "Rapturous Standard",
    "text": "Infused with the essence of thousands of followers of Slaanesh who died in blissful slaughter, the Rapturous Standard overwhelms nearby allies with feelings of invincibility, steeling their resolve against all opponents. Though forms vary, a Rapturous Standard is often a large banner that must be carried in one hand or affixed to a sturdy backpack. When aloft, all those dedicated to Slaanesh who can draw line of sight to the standard can re-roll all failed Willpower Tests and reduce all Damage received by 1 (to a minimum of 1). A Rapturous Standard only functions when carried by a character dedicated to Slaanesh.",
-   "chars": 620
+   "chars": 620,
+   "categories": []
   },
   {
    "table": 2,
@@ -243,7 +261,8 @@
    "page": 41,
    "heading": "Ritual Kit",
    "text": "Many of those who turn their backs on the False Emperor gather strength from the more attentive powers in the Warp. To call on such fickle beings often requires ceremonies that frequently require materials often difficult to find in many situations. These portable kits contain a plethora of useful exotic and profane items, such as carving knives, dried blood, skin parchment, and other blasphemous supplies. A Ritual Kit grants +20 to Focus Power Tests requiring profane symbols or the like, and a +10 to any Test required as part of a Ritual.",
-   "chars": 545
+   "chars": 545,
+   "categories": []
   },
   {
    "table": 2,
@@ -256,7 +275,8 @@
    "page": 41,
    "heading": "Shrieking Soul",
    "text": "This rare and special trinket emits the piecing wails of its entrapped souls, such that the wearer is completely absorbed with the emotional waves crashing upon his psyche and ignores even his own injuries. As the Heretic slays new victims, it builds to a cacophonic crescendo that he can unleash as a devastating psychosonic blast. A Heretic with a Shrieking Soul ignores the effects of Fatigue, Stunning, and all Critical Damage except for those that cause death, limb loss, or blindness. Though he still takes Damage from being on Fire, he can ignore all other penalties it would impose. Each time the Heretic kills an opponent, the gem consumes the victim’s soul (should he have one) to a maximum containment of six. The consumed soul- energy can be released once per session in a Full Action, creating a psychic attack with a radius equal to 1d10 metres for each soul. All those not dedicated to Slaanesh within the shockwave must pass a Hard (–20) Willpower Test or become Stunned for 1d5 Rounds and suffer 1d10 permanent Willpower Damage. Only a Heretic with the Mark of Slaanesh can use a Shrieking Soul.",
-   "chars": 1112
+   "chars": 1112,
+   "categories": []
   },
   {
    "table": 3,
@@ -270,9 +290,7 @@
    "heading": "Barkweed Juice (Drug)",
    "text": "Vast groves of barkweed cover large areas of the Gates of Moment, and the Helwyr tribes use the distilled juice to help perfect their fighting prowess. Outside the Gates, warlords and princes pay ludicrous sums for even the smallest amount. Effects: The Heretic gains Lightning Reflexes, Rapid Reaction, Unnatural Agility (1) and Unnatural Willpower (1) for a number of rounds equal to his base Toughness Bonus. Side Effects: Barkweed Juice is not addictive, but imparts 1d5 temporary Toughness Damage after its effects pass.",
    "chars": 525,
-   "category_heading": "Barkweed Juice (Drug)",
-   "category_page": 42,
-   "category_text": "Vast groves of barkweed cover large areas of the Gates of Moment, and the Helwyr tribes use the distilled juice to help perfect their fighting prowess. Outside the Gates, warlords and princes pay ludicrous sums for even the smallest amount. Effects: The Heretic gains Lightning Reflexes, Rapid Reaction, Unnatural Agility (1) and Unnatural Willpower (1) for a number of rounds equal to his base Toughness Bonus. Side Effects: Barkweed Juice is not addictive, but imparts 1d5 temporary Toughness Damage after its effects pass."
+   "categories": []
   },
   {
    "table": 3,
@@ -286,9 +304,7 @@
    "heading": "Barrage (Drug)",
    "text": "Barrage enhances the users physical abilities to super-human levels for a short period of time but rapidly causes damage to the strained flesh. Effects: The Heretic gains Unnatural Strength (5) and Unnatural Toughness (5) for a number of rounds equal to his base Toughness Bonus. Side Effects: Once the effect has worn, off the Heretic suffers 1d5 temproary Strength and Toughness Damage and becomes Stunned for 1d5 rounds.",
    "chars": 423,
-   "category_heading": "Barrage (Drug)",
-   "category_page": 42,
-   "category_text": "Barrage enhances the users physical abilities to super-human levels for a short period of time but rapidly causes damage to the strained flesh. Effects: The Heretic gains Unnatural Strength (5) and Unnatural Toughness (5) for a number of rounds equal to his base Toughness Bonus. Side Effects: Once the effect has worn, off the Heretic suffers 1d5 temproary Strength and Toughness Damage and becomes Stunned for 1d5 rounds."
+   "categories": []
   },
   {
    "table": 3,
@@ -301,7 +317,8 @@
    "page": 42,
    "heading": "Cursewine",
    "text": "Imbibed as part of dark rituals, Cursewine is an insane combination of dangerous chemicals and fine wine. The power of the mixed chemicals and alcohol reportedly grants the favour of the Warp, but the risk is incredibly high. Effects: Cursewine grants a +30 bonus to performing a Curse. Side Effects: Cursewine is extremely poisonous and, when ingested, the Heretic suffers 1d5 Energy Damage with the Toxic (3) Quality, ignoring Armour but not Toughness Bonus.",
-   "chars": 460
+   "chars": 460,
+   "categories": []
   },
   {
    "table": 3,
@@ -315,9 +332,7 @@
    "heading": "Final Kiss (Drug)",
    "text": "Distilled from the last gasps of chaste Imperial servants as they are slowly suffocated, Final Kiss has an exquisite bouquet of despair and desperation. Effects: Final Kiss counts as Good Craftsmanship alcohol that never causes drunkenness. It allows the Heretic to re-roll all failed Toughness Tests for a number of hours equal to half his Toughness Bonus. Side Effects: Final Kiss is not addictive.",
    "chars": 400,
-   "category_heading": "Final Kiss (Drug)",
-   "category_page": 42,
-   "category_text": "Distilled from the last gasps of chaste Imperial servants as they are slowly suffocated, Final Kiss has an exquisite bouquet of despair and desperation. Effects: Final Kiss counts as Good Craftsmanship alcohol that never causes drunkenness. It allows the Heretic to re-roll all failed Toughness Tests for a number of hours equal to half his Toughness Bonus. Side Effects: Final Kiss is not addictive."
+   "categories": []
   },
   {
    "table": 3,
@@ -331,9 +346,7 @@
    "heading": "Glimmerdust (Drug)",
    "text": "Cultivated from the nests of Glimmerwings on Q’Sal, this highly addictive drug fortifies the user against the machinations of psykers. Effects: The Heretic gains the Resistance (Psychic Powers) Talent for a number of hours equal to his Willpower Bonus. If the Heretic already has this Talent, he gains a further +10 to Resistance Tests. Side Effects: Whilst under the influence of Glimmerdust, everything appears blindingly bright and more colourful than usual. The Heretic suffers a –30 to all Perception Tests until the drug wears off. Psykers that take this Drug cannot Push their powers until the drug’s effects subside.",
    "chars": 624,
-   "category_heading": "Glimmerdust (Drug)",
-   "category_page": 42,
-   "category_text": "Cultivated from the nests of Glimmerwings on Q’Sal, this highly addictive drug fortifies the user against the machinations of psykers. Effects: The Heretic gains the Resistance (Psychic Powers) Talent for a number of hours equal to his Willpower Bonus. If the Heretic already has this Talent, he gains a further +10 to Resistance Tests. Side Effects: Whilst under the influence of Glimmerdust, everything appears blindingly bright and more colourful than usual. The Heretic suffers a –30 to all Perception Tests until the drug wears off. Psykers that take this Drug cannot Push their powers until the drug’s effects subside."
+   "categories": []
   },
   {
    "table": 3,
@@ -347,9 +360,7 @@
    "heading": "Manic (Drug)",
    "text": "A favourite of depraved princelings, Manic induces exactly the emotional state its name suggests. Feelings and sensations become exaggerated and uncontrolled as the user feels a sense of boundless energy. Effects: The Heretic adds +30 to any Willpower Tests, ignores Fatigue, and cannot be Stunned or Pinned. These effects last for 3d10 minutes. Side Effects: Once the drug wears off, the Heretic falls unconscious for 1d5 hours unless he can pass a Hard (–20) Toughness Test.",
    "chars": 476,
-   "category_heading": "Manic (Drug)",
-   "category_page": 42,
-   "category_text": "A favourite of depraved princelings, Manic induces exactly the emotional state its name suggests. Feelings and sensations become exaggerated and uncontrolled as the user feels a sense of boundless energy. Effects: The Heretic adds +30 to any Willpower Tests, ignores Fatigue, and cannot be Stunned or Pinned. These effects last for 3d10 minutes. Side Effects: Once the drug wears off, the Heretic falls unconscious for 1d5 hours unless he can pass a Hard (–20) Toughness Test."
+   "categories": []
   },
   {
    "table": 3,
@@ -363,9 +374,7 @@
    "heading": "Satrophine (Drug)",
    "text": "Satrophine is a tremendously powerful drug that enhances the user’s reflexes, strength, and endurance, but does so at a dire cost. Most users become shells of their former selves, and some believe that the Vortex itself drains the user’s soul as they slip deeper and deeper into Satrophine addiction. Effects: The Heretic gains +30 to Agility, Perception, Strength, and Toughness Tests for 1 hour. Side Effects: Heretics addicted to Satrophine do not gain Fatigue from withdrawal. Instead they gain 1d5 Corruption points every day until they take their next dose.",
    "chars": 563,
-   "category_heading": "Satrophine (Drug)",
-   "category_page": 42,
-   "category_text": "Satrophine is a tremendously powerful drug that enhances the user’s reflexes, strength, and endurance, but does so at a dire cost. Most users become shells of their former selves, and some believe that the Vortex itself drains the user’s soul as they slip deeper and deeper into Satrophine addiction. Effects: The Heretic gains +30 to Agility, Perception, Strength, and Toughness Tests for 1 hour. Side Effects: Heretics addicted to Satrophine do not gain Fatigue from withdrawal. Instead they gain 1d5 Corruption points every day until they take their next dose."
+   "categories": []
   },
   {
    "table": 3,
@@ -379,9 +388,7 @@
    "heading": "Spook (Drug)",
    "text": "Spook is one of the more illegal drugs in the Imperium, for it allows the user to temporarily augment or channel that most dangerous of abilities—psychic powers. Effects: The Heretic gains a random power generated from Table 2-7: Random Psychic Powers. Heretics without the Psyker Trait manifest the power by passing a Hard (–20) Willpower Test. Heretics with the Psyker Trait also gain +2 to their Psy-Rating, but must add +25 to any rolls made on the Psychic Phenomena Table. The effects of Spook last for 1d5 hours. Side Effects: Heretics without the Psyker Trait must pass a Difficult (–10) Willpower Test once the drug takes effect or gain 1d5+5 Corruption Points as their mind is exposed to the horrors of the Warp.",
    "chars": 721,
-   "category_heading": "Spook (Drug)",
-   "category_page": 43,
-   "category_text": "Spook is one of the more illegal drugs in the Imperium, for it allows the user to temporarily augment or channel that most dangerous of abilities—psychic powers. Effects: The Heretic gains a random power generated from Table 2-7: Random Psychic Powers. Heretics without the Psyker Trait manifest the power by passing a Hard (–20) Willpower Test. Heretics with the Psyker Trait also gain +2 to their Psy-Rating, but must add +25 to any rolls made on the Psychic Phenomena Table. The effects of Spook last for 1d5 hours. Side Effects: Heretics without the Psyker Trait must pass a Difficult (–10) Willpower Test once the drug takes effect or gain 1d5+5 Corruption Points as their mind is exposed to the horrors of the Warp."
+   "categories": []
   },
   {
    "table": 3,
@@ -394,7 +401,8 @@
    "page": 43,
    "heading": "Sweetmeats",
    "text": "Sweetmeats are made from the harvested progenoid glands of captured loyalist Space Marines, deliberately removed prior to their death. Carefully soaked in rare oils and slowly roasted as the dying Space Marine watches, such delicacies are sometimes seen as insulting to Chaos Space Marine Legions desperate to use them for creating new members, but for true gourmands this is of little concern. Effects: Each morsel consumed quenches a hearty appetite and grants the Regeneration (4) Trait for 1d10 rounds. Side Effects: None.",
-   "chars": 526
+   "chars": 526,
+   "categories": []
   },
   {
    "table": 3,
@@ -408,9 +416,7 @@
    "heading": "Sweep (Drug)",
    "text": "Sweep is a bizarre chemical commonly used to cure addiction to other drugs. Ironically, Sweep is itself quite addictive, and dulls the senses of those who consume it. Effects: A single dose of Sweep allows the Heretic to remove any addictions he currently has. Note it does not eliminate any other side effects a drug may impart. Side Effects: The Heretic suffers –10 to all Agility and Perception Tests for 1d5 hours. Sweep addictions are twice as hard to remove than other addictions. Sweep cannot be used to cure an addiction to Sweep.",
    "chars": 538,
-   "category_heading": "Sweep (Drug)",
-   "category_page": 43,
-   "category_text": "Sweep is a bizarre chemical commonly used to cure addiction to other drugs. Ironically, Sweep is itself quite addictive, and dulls the senses of those who consume it. Effects: A single dose of Sweep allows the Heretic to remove any addictions he currently has. Note it does not eliminate any other side effects a drug may impart. Side Effects: The Heretic suffers –10 to all Agility and Perception Tests for 1d5 hours. Sweep addictions are twice as hard to remove than other addictions. Sweep cannot be used to cure an addiction to Sweep."
+   "categories": []
   }
  ]
 }

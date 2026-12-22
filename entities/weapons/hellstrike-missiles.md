@@ -3,7 +3,7 @@ title: "Hellstrike Missiles"
 slug: hellstrike-missiles
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-22
 lines: [ow]
 tags: [weapon, line-ow]
 sources:
@@ -24,3 +24,7 @@ class: ["Vehicle"]
 The hellstrike missile is an air to surface missile commonly mounted on Imperial attack and assault craft used in support of ground-based operations. These weapons use a solid propellant core to deliver a high explosive load, designed to effectively penetrate even well-armoured targets. Because they are generally launched from fixed wing aircraft, these missiles often strike their targets with a speed that substantially exceeds that of rockets fired from ground-based platforms. Hellstrike missiles may not be loaded with unusual ammo.
 
 _Source: OW Core Rulebook, p. 183_
+
+## Category notes
+
+**Launchers** (OW Core Rulebook, p. 183): In a galaxy raked by war and disorder there is a high demand for extremely destructive ordnance. To that end, the forge worlds of the Imperium send out a steady stream of explosives, grenades, and similar weaponry, some of which may find its way into the hands of the Guardsmen and their foes. To use the various classes of launchers, a character must have the Weapon Training (Launcher) Talent. Setting explosives requires the Demolition special use of the Tech-Use Skill (see Chapter IV: Skills, page 133).

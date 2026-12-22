@@ -3,7 +3,7 @@ title: "Sniper Rifle"
 slug: sniper-rifle
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-22
 lines: [rt, ow, dh2]
 tags: [weapon, line-rt, line-ow, line-dh2]
 sources:
@@ -38,3 +38,7 @@ _Source: DH2 Core Rulebook, p. 157_
 ## Category notes
 
 **Solid Projectile Weapons** (RT intothestorm, p. 112): The technology for solid projectile weapons dates b earliest history of ancient Terra and beyond. ack to the
+
+**Solid Projectile Weapons** (OW Core Rulebook, p. 178): Commonly known as slug-throwers, these weapons are exceedingly plentiful across the Imperium. Most alien races have their own versions as well, for both technology and manufacture are fairly simple. Citizens of all types commonly carry one kind or another for their basic protection or livelihood. To use the various classes of solid projectile weapons, a character must have the Weapon Training (Solid Projectile) Talent.
+
+**Solid Projectile Weapons** (DH2 Core Rulebook, p. 156): Though there are many esoteric energy-based weapons throughout the Imperium, in many places the more basic solid projectile weapons still dominate. Also known as slug-throwers, they rely on firing heavy masses of metal at high velocities, with deadly results. Easy to manufacture, they especially dominate the farther from advanced civilisations one ventures, such as in feral worlds or dark underhives. In many regions, citizens commonly carry some type of solid projectile weapon for their basic protection or livelihood.

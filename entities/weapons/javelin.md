@@ -3,7 +3,7 @@ title: "Javelin"
 slug: javelin
 type: weapon
 created: 2026-12-18
-updated: 2026-12-21
+updated: 2026-12-22
 lines: [dh1, rt, ow]
 tags: [weapon, line-dh1, line-rt, line-ow]
 sources:
@@ -40,6 +40,12 @@ _Source: RT intothestorm, p. 116_
 Essentially a spear designed to be thrown instead of wielded as a melee weapon, javelins are used by humans on many worlds across the galaxy. Simple in design yet undeniably effective, anyone with appropriate experience can easily craft one of these hunting weapons in the field. Though they can be used as short spears in melee, javelins are not typically designed for use in close quarters, being shorter and lighter than melee spears and thus less suited to this function. If used as a melee weapon, a javelin counts as a spear with the Primitive (7) Quality.
 
 _Source: OW Hammer of The Emperor, p. 114_
+
+## Category notes
+
+**Primitive Weapons** (RT intothestorm, p. 115): “Primitive” is a catch-all term referring to the makeshift weapons of feral tribes or those without access to modern materials.
+
+**Low-tech Weapons** (OW Hammer of The Emperor, p. 114): Many regiments make use of one or more low-tech weapons to supplement their various primary weapons. Though these weapons often appear primitive, this frequently belies their usefulness as killing implements on the chaotic battlefields of the 41st Millennium, where technology cannot always be relied upon and availability sometimes takes precedent over raw killing power. To use the various low-tech weapons listed here, a character must have the Weapon Training (Low-Tech) Talent.
 
 ## Table notes
 

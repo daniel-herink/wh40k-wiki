@@ -3,7 +3,7 @@ title: "Mole Mortar"
 slug: mole-mortar
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-22
 lines: [dh1, rt, ow]
 tags: [weapon, line-dh1, line-rt, line-ow]
 sources:
@@ -30,6 +30,10 @@ Mole Mortars are odd devices that look much like regular Imperial Mortars, but t
 _Source: RT intothestorm, p. 116_
 
 Same text in: OW Core Rulebook p. 185.
+
+## Category notes
+
+**Launchers** (RT intothestorm, p. 116): Launchers are a very broad category of weapons designed to fire a wide variety of projectiles, from explosives to stun rounds to poison gas.
 
 ## Table notes
 

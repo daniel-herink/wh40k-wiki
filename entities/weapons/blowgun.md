@@ -3,7 +3,7 @@ title: "Blowgun"
 slug: blowgun
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-22
 lines: [rt, ow]
 tags: [weapon, line-rt, line-ow]
 sources:
@@ -32,3 +32,9 @@ _Source: RT faithandcoin, p. 85_
 A simple yet incredibly effective device created in lost and forgotten aeons, a blowgun is little more than a hollow tube through which its wielder can channel his breath to fire a small projectile. The needles fired by a blowgun are typically poisoned, as they are too small to cause significant harm in their own right. Easy to fabricate and easy to conceal, the only real difficulty in acquiring and using a blowgun comes with the poison applied to its tiny missiles.
 
 _Source: OW Hammer of The Emperor, p. 114_
+
+## Category notes
+
+**Primitive Ranged Weapons** (RT faithandcoin, p. 85): Projectile weapons take many forms, and while some are powered by explosive chemicals or function based on ancient, arcane secrets, others rely only on the strength of the wielder’s arm and the sharpness of his eye.
+
+**Low-tech Weapons** (OW Hammer of The Emperor, p. 114): Many regiments make use of one or more low-tech weapons to supplement their various primary weapons. Though these weapons often appear primitive, this frequently belies their usefulness as killing implements on the chaotic battlefields of the 41st Millennium, where technology cannot always be relied upon and availability sometimes takes precedent over raw killing power. To use the various low-tech weapons listed here, a character must have the Weapon Training (Low-Tech) Talent.

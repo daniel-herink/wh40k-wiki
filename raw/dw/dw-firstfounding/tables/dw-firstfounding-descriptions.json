@@ -13,7 +13,8 @@
    "page": 42,
    "heading": "Bloodfist",
    "text": "A unique variation on the traditional dreadnought close combat weapon, the Bloodfist is unique to Blood Angels and their successors, mounting longer “fingers” and designed to rip and tear more swiftly through flesh, bone and armour.",
-   "chars": 232
+   "chars": 232,
+   "categories": []
   },
   {
    "table": 0,
@@ -26,7 +27,8 @@
    "page": 42,
    "heading": "Blood talon",
    "text": "Replacing the normal armoured Bloodfist with long, crackling talons reminiscent of a lightning claw, Blood Talons are only ever mounted in pairs upon Furioso Dreadnoughts. When a Dreadnought is equipped with Blood Talons, it does an additional 2 points of damage per Degree of Success on the Attack Roll.",
-   "chars": 304
+   "chars": 304,
+   "categories": []
   },
   {
    "table": 0,
@@ -36,6 +38,13 @@
    "table_page": 43,
    "section": null,
    "match": null,
+   "categories": [
+    {
+     "heading": "dreadnought force weapon",
+     "page": 43,
+     "text": "These long-hafted, long-bladed weapons are only ever employed by Furioso Dreadnoughts carrying Librarians, and in such “hands” (though technically, the weapon is mounted upon a multi-directional hard point), they are deadly and powerful tools. A Dreadnought Force Weapon follows all the normal rules for Force Weapons, as described on page 155 of the Deathwatch rulebook."
+    }
+   ],
    "category_heading": "dreadnought force weapon",
    "category_page": 43,
    "category_text": "These long-hafted, long-bladed weapons are only ever employed by Furioso Dreadnoughts carrying Librarians, and in such “hands” (though technically, the weapon is mounted upon a multi-directional hard point), they are deadly and powerful tools. A Dreadnought Force Weapon follows all the normal rules for Force Weapons, as described on page 155 of the Deathwatch rulebook."
@@ -51,7 +60,8 @@
    "page": 43,
    "heading": "frag Cannon",
    "text": "Used as a close assault weapon on Furioso Dreadnoughts, Frag Cannons are loaded with specially-manufactured hollow adamantium shells, which fracture at the moment of firing. The resultant hail of razor-sharp shrapnel is deadly to unarmoured and armoured targets alike.",
-   "chars": 268
+   "chars": 268,
+   "categories": []
   },
   {
    "table": 1,
@@ -60,7 +70,8 @@
    "kind": "weapon-ranged",
    "table_page": 98,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 1,
@@ -69,7 +80,8 @@
    "kind": "weapon-ranged",
    "table_page": 98,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 1,
@@ -78,7 +90,8 @@
    "kind": "weapon-ranged",
    "table_page": 98,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 1,
@@ -87,7 +100,8 @@
    "kind": "weapon-ranged",
    "table_page": 98,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 1,
@@ -96,7 +110,8 @@
    "kind": "weapon-ranged",
    "table_page": 98,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 2,
@@ -105,7 +120,8 @@
    "kind": "weapon-melee",
    "table_page": 100,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 2,
@@ -114,7 +130,8 @@
    "kind": "weapon-melee",
    "table_page": 100,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 2,
@@ -123,7 +140,8 @@
    "kind": "weapon-melee",
    "table_page": 100,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 2,
@@ -132,7 +150,8 @@
    "kind": "weapon-melee",
    "table_page": 100,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 2,
@@ -141,7 +160,8 @@
    "kind": "weapon-melee",
    "table_page": 100,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 2,
@@ -150,7 +170,8 @@
    "kind": "weapon-melee",
    "table_page": 100,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 2,
@@ -159,7 +180,8 @@
    "kind": "weapon-melee",
    "table_page": 100,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 2,
@@ -168,7 +190,8 @@
    "kind": "weapon-melee",
    "table_page": 100,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 2,
@@ -177,7 +200,8 @@
    "kind": "weapon-melee",
    "table_page": 100,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 2,
@@ -186,7 +210,8 @@
    "kind": "weapon-melee",
    "table_page": 100,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 2,
@@ -195,7 +220,8 @@
    "kind": "weapon-melee",
    "table_page": 100,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 2,
@@ -204,7 +230,8 @@
    "kind": "weapon-melee",
    "table_page": 100,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 3,
@@ -213,7 +240,8 @@
    "kind": "armour",
    "table_page": 101,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 3,
@@ -222,7 +250,8 @@
    "kind": "armour",
    "table_page": 101,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 3,
@@ -231,7 +260,8 @@
    "kind": "armour",
    "table_page": 101,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   }
  ]
 }

@@ -3,7 +3,7 @@ title: "Reaper Autocannon"
 slug: reaper-autocannon
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-22
 lines: [bc]
 tags: [weapon, line-bc]
 sources:
@@ -24,3 +24,7 @@ class: ["Heavy"]
 The Reaper Autocannon is a particular type of doublebarrelled autocannon, no longer employed by the forces of the Emperor. It is often seen amongst the ranks of Chaos Terminators, who use the heavy volume of fire it lays down to great effect, giving warbands an ability to take out heavy troops and light armour at range.
 
 _Source: BC Core Rulebook, p. 157_
+
+## Category notes
+
+**Solid Projectile Weapons** (BC Core Rulebook, p. 154): Commonly known as slug-throwers, these weapons are exceedingly common throughout the Vortex. Most alien races have their own versions as well, as it’s a fairly simple technology that is easy to manufacture. People of all types commonly carry one kind or another for their basic protection or livelihood.

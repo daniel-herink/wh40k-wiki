@@ -9,7 +9,8 @@
    "kind": "weapon-thrown-or-grenade",
    "table_page": 44,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 0,
@@ -18,7 +19,8 @@
    "kind": "weapon-thrown-or-grenade",
    "table_page": 44,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 0,
@@ -28,6 +30,13 @@
    "table_page": 44,
    "section": null,
    "match": null,
+   "categories": [
+    {
+     "heading": "MELEE WEAPONS",
+     "page": 44,
+     "text": "Weapons blessed by Nurgle often appear as though ready to crumble or break. Their decrepit forms belie their true lethality, however. Even the slightest cut can bring death to thousands. Infused with plagues created within the depths of Nurgle’s Garden, the Fly Lord’s weapons dispense infections and maladies to all those who refuse the Plague Father’s gifts. Some of these weapons are Daemon Weapons, which are described on page 194 of the Black Crusade Core Rulebook."
+    }
+   ],
    "category_heading": "MELEE WEAPONS",
    "category_page": 44,
    "category_text": "Weapons blessed by Nurgle often appear as though ready to crumble or break. Their decrepit forms belie their true lethality, however. Even the slightest cut can bring death to thousands. Infused with plagues created within the depths of Nurgle’s Garden, the Fly Lord’s weapons dispense infections and maladies to all those who refuse the Plague Father’s gifts. Some of these weapons are Daemon Weapons, which are described on page 194 of the Black Crusade Core Rulebook."
@@ -39,7 +48,8 @@
    "kind": "weapon-thrown-or-grenade",
    "table_page": 44,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 0,
@@ -52,7 +62,8 @@
    "page": 44,
    "heading": "Plague Knife",
    "text": "Seen in the hands of dreaded Plague Marines, the Plague Knife is a long, thin blade caked with grime and dripping with disease. Small cuts can transform into raging infections within seconds, and the blade can fell even the largest of creatures with a single swipe. A Plague Knife is a one-handed Legion Weapon.",
-   "chars": 311
+   "chars": 311,
+   "categories": []
   },
   {
    "table": 0,
@@ -65,7 +76,8 @@
    "page": 44,
    "heading": "Pestilent Flail",
    "text": "Part censer, part weapon, the Pestilent Flail spreads contagion as it sails through the air, a thick green cloud following each strike. Anyone trained in the weapon’s use are true monsters in close quarters, able to quickly kill whilst masking their movements with the haze that emanates from the weapon. Whenever a Heretic makes a Melee Attack with a Pestilent Flail, he gains a +10 bonus to Dodge Tests until the end of his next Turn. Any Heretic not dedicated to Nurgle suffers 1 Damage (ignoring armour and Toughness Bonus) whenever he makes an attack with a Pestilent Flail.",
-   "chars": 579
+   "chars": 579,
+   "categories": []
   },
   {
    "table": 1,
@@ -79,9 +91,7 @@
    "heading": "Foulswarm Grenade",
    "text": "As lethal to create as they are to use, Foulswarm Grenades contain a foul concoction whose true nature is known only to the most pox-blessed Plaguemeisters of the Screaming Vortex. Sealed with wicked alchemy and fell curses of rot, these weapons produce an acrid, seething haze upon detonation that drifts outward like a ravenous cloud of flies, inexorably enveloping and putrefying everything it touches. Whenever a creature begins its Turn in the cloud of smoke created by the Smoke Quality of a Foulswarm Grenade, it suffers a single automatic hit that inflicts 2d10 Impact Damage with the Corrosive and Toxic (3) Qualities.",
    "chars": 627,
-   "category_heading": "Foulswarm Grenade",
-   "category_page": 45,
-   "category_text": "As lethal to create as they are to use, Foulswarm Grenades contain a foul concoction whose true nature is known only to the most pox-blessed Plaguemeisters of the Screaming Vortex. Sealed with wicked alchemy and fell curses of rot, these weapons produce an acrid, seething haze upon detonation that drifts outward like a ravenous cloud of flies, inexorably enveloping and putrefying everything it touches. Whenever a creature begins its Turn in the cloud of smoke created by the Smoke Quality of a Foulswarm Grenade, it suffers a single automatic hit that inflicts 2d10 Impact Damage with the Corrosive and Toxic (3) Qualities."
+   "categories": []
   },
   {
    "table": 1,
@@ -95,9 +105,7 @@
    "heading": "Rad Grenade",
    "text": "Difficult to find and manufacture, Rad Grenades contain tiny radioactive particles that blink out of existence within a second of exposure to air. Despite the short duration effects, the cellular ruination they cause is often enough to leave the toughest of foes gasping as radiation saps their vitality.",
    "chars": 304,
-   "category_heading": "Rad Grenade",
-   "category_page": 45,
-   "category_text": "Difficult to find and manufacture, Rad Grenades contain tiny radioactive particles that blink out of existence within a second of exposure to air. Despite the short duration effects, the cellular ruination they cause is often enough to leave the toughest of foes gasping as radiation saps their vitality."
+   "categories": []
   },
   {
    "table": 1,
@@ -110,7 +118,8 @@
    "page": 45,
    "heading": "Rad Missile",
    "text": "Similar to Rad Grenades, Rad Missiles spread their lethal cargo over a wider area.",
-   "chars": 82
+   "chars": 82,
+   "categories": []
   },
   {
    "table": 2,
@@ -123,7 +132,8 @@
    "page": 47,
    "heading": "Icon of Seeping Decay",
    "text": "Once-proud banners, badges, or other mighty totems of faith, the Icons of Seeping Decay have long since lost any regal visage and instead drip with the corruption of Nurgle, slowing those that would stand against him and strengthening those that walk the path of filth. An Icon of Seeping Decay is a large Icon and must either be carried in one hand or affixed to a sturdy backpack. All characters aligned to Nurgle within a number of metres equal to the Heretic’s Willpower Bonus count their Agility Bonus as 1 higher and may make a Difficult (–10) Toughness Test at the start of each of their Turns to remove 1 level of Fatigue. All other characters within that area count their Agility Bonus as 1 lower (to a minimum of 1) and must pass a Challenging (+0) Willpower Test at the start of each of their Turns or gain 1 level of Fatigue. The Icon only functions when carried by a character dedicated to Nurgle.",
-   "chars": 910
+   "chars": 910,
+   "categories": []
   },
   {
    "table": 2,
@@ -136,7 +146,8 @@
    "page": 47,
    "heading": "Undead Heart",
    "text": "Rotten to the core, those implanted with an Undead Heart become living masses of corruption. As they suffer injury, new afflictions sprout to form layers of scar-flesh, protecting the wearer from harm and healing almost any injury. A Heretic implanted with such terrible sorcery gains the Regeneration (1d5) and The Stuff of Nightmares Traits. Implanting such a device requires a Hard (–30) Medicae Test and takes hours; if the character attempting the operation fails, reduce the would-be recipient’s Toughness Characteristic by 1d5 as a result of the failed surgery. These arcane contraptions cannot be removed without destroying their hosts irrevocably.",
-   "chars": 656
+   "chars": 656,
+   "categories": []
   },
   {
    "table": 3,
@@ -149,7 +160,8 @@
    "page": 47,
    "heading": "Death’s Grasp",
    "text": "Victim’s unfortunate to contract Death’s Grasp live a pathetic life at the very edge of death. Sapped of all energy, any task they perform might be their last. Effects: A character infected with this Disease cannot remove Levels of Fatigue. Whenever he gains a level of Fatigue, each other character within 1d10 metres is also exposed to the Disease (and must make the Test to resist it). If a character slips into Unconsciousness due to excessive levels of Fatigue while infected with this Disease, he perishes. Characters dedicated to Nurgle can carry this Disease, but can still remove levels of Fatigue as normal while infected. Treatment: Curing Death’s Grasp requires constant rest for at least a week, at the end of which the character may make a Routine (+20) Toughness Test; if he succeeds, he recovers, but if he fails, he remains infected and gains 1 level of Fatigue.",
-   "chars": 879
+   "chars": 879,
+   "categories": []
   },
   {
    "table": 3,
@@ -162,7 +174,8 @@
    "page": 47,
    "heading": "Enfeeble",
    "text": "Enfeeble is a brutal malady that slowly corrodes the victim’s bones into dust. Many of Nurgle’s most dedicated devotees inject themselves with the virulent plague, seeing death as the ultimate expression of devotion. Effects: A character infected by Enfeeble suffers 1d5 Agility Damage each time he takes a Full Action or two Half Actions during one of his Turns during Structured Time, or whenever he takes strenuous action during Narrative Time. Characters dedicated to Nurgle suffer the effects of this Disease as normal, though they rarely view it as “suffering,” instead revelling in the wracking affliction. Treatment: To be cured of Enfeeble, a character must remove all of the Agility Damage (see page 256 of the Black Crusade Core Rulebook) the disease has caused through rest or other means.",
-   "chars": 801
+   "chars": 801,
+   "categories": []
   },
   {
    "table": 3,
@@ -175,7 +188,8 @@
    "page": 48,
    "heading": "Festering Shroud",
    "text": "Festering Shroud is an insidious blight first encountered by voidship crews entering the Lower Vortex. Exceptionally contagious, those that contract the disease find their bodies converted into chimneys of pestilence, spreading a vile miasma wherever they go. Effects: A character infected by Festering Shroud constantly emits an unnatural green fog that spreads around him in a 7-metre diameter cloud. At the end of each 24-hour period for which he has the disease, a character must make a Challenging (+0) Toughness Test; if he fails, his flesh putrefies, collapsing in on itself in a vile torrent. Roll 1d5 on a randomly determined Impact Critical Effect Table (see pages 252–253 of the Black Crusade Core Rulebook), adding +1 to the roll for every Degree of Failure he scored on the Test beyond the first and apply the result. Whenever another character enters the cloud, he must make a Routine (+20) Toughness Test or contract the Disease. Characters dedicated to Nurgle can carry this Disease but do not suffer the portions of any Critical Effect the Disease causes them that would cause them to suffer Blood Loss or die. Treatment: Curing Festering Shroud requires constant rest for at least a week and a successful Challenging (+0) Medicae Check on the part of the character or a healer.",
-   "chars": 1295
+   "chars": 1295,
+   "categories": []
   },
   {
    "table": 3,
@@ -188,7 +202,8 @@
    "page": 48,
    "heading": "Nurgle’s Breath",
    "text": "Sometimes seen as a boon, Nurgle’s Breath is popular among many Plague Cults for its ability to propagate quickly. However, those who understand the infection know that death lurks around the corner each time the afflicted use this most contagious “gift.” Effects: A character infected by Nurgle’s Breath gains a new attack with the following profile: (Pistol; 10m; S/–/–; Dam 2d10 E; Pen 2; Corrosive, Spray, Toxic [2]). This attack cannot Jam, but if the character ever rolls two results of 7 on the Damage dice, he immediately explodes in a disgusting shower of pus and slimy gore. Obviously, he dies, and each character within 3d10 metres suffers an immediate hit from the weapon. Any character who fails a Toughness Test to resist the Toxic Quality from Nurgle’s Breath contracts the Disease. Characters dedicated to Nurgle suffer the effects of this Disease as normal, though they rarely view it as “suffering.” Treatment: Curing Nurgle’s Rot requires constant rest for at least two weeks and a successful Hard (–20) Medicae Check on the part of the character or a healer.",
-   "chars": 1078
+   "chars": 1078,
+   "categories": []
   },
   {
    "table": 4,
@@ -201,7 +216,8 @@
    "page": 53,
    "heading": "Butcher Scythes",
    "text": "The Daemon Engine is adorned with dozens of wickedly sharp hooks and blades that lash out at anyone nearby. The Daemon Engine gains a weapon with the listed profile (see Table 2–10: Daemon Engine Weapons on page 55). Whenever the Daemon Engine makes a Charge Action using this weapon, it inflicts a single hit with this weapon upon each enemy it passes within 3 metres of on the way to its target.",
-   "chars": 397
+   "chars": 397,
+   "categories": []
   },
   {
    "table": 4,
@@ -214,7 +230,8 @@
    "page": 55,
    "heading": "Devourer Lash",
    "text": "A long fleshy tail or tongue sprouts from the Daemon Engine. Infused with sense-shattering chemicals and ever-changing vibrations, the lash leaves its victims reeling with sensation. The Daemon Engine gains a weapon with the listed profile (see Table 2–10: Daemon Engine Weapons on page 55).",
-   "chars": 291
+   "chars": 291,
+   "categories": []
   },
   {
    "table": 4,
@@ -227,7 +244,8 @@
    "page": 53,
    "heading": "Dire Harpoon",
    "text": "A twisted amalgamation of flesh and metal, the Dire Harpoon whips around as it seeks new prey. The Daemon Engine gains a weapon with the listed profile (see Table 2–10: Daemon Engine Weapons on page 55). When a Daemon Engine hits a target with a Dire Harpoon, the weapon’s spike becomes embedded in the target, and remains there until the target or the Daemon Engine shakes the harpoon loose as a Full Action. So long as the spike is embedded, the Daemon Engine may make an Opposed Strength Test against the target as a Half Action; if it wins the Opposed Test, it drags the target 2d10 metres toward itself, plus five additional metres per Degree of Success on the Test.",
-   "chars": 671
+   "chars": 671,
+   "categories": []
   },
   {
    "table": 4,
@@ -240,7 +258,8 @@
    "page": 54,
    "heading": "Flesh Cage",
    "text": "The Flesh Cage launches sticky knots of decaying bodies fused together with noxious sludge. However, its true terror comes from the victims it leaves alive, stuck in the mass of atrophied limbs. The Daemon Engine gains a weapon with the listed profile (see Table 2–10: Daemon Engine Weapons on page 55). Any character hit by the Flesh Cage must immediately make a Fear Test against a Fear Rating of 3.",
-   "chars": 401
+   "chars": 401,
+   "categories": []
   },
   {
    "table": 4,
@@ -253,7 +272,8 @@
    "page": 53,
    "heading": "Harvester",
    "text": "An enormous rotating blade capable of reducing adversaries to mulch in seconds pushes its way out from the Daemon Engine. The Daemon Engine gains a weapon with the listed profile (see Table 2–10: Daemon Engine Weapons on page 55). Whenever the it kills a living creature with the Harvester, it gains the Regeneration (8) Trait until the end of its next Turn.",
-   "chars": 358
+   "chars": 358,
+   "categories": []
   },
   {
    "table": 4,
@@ -266,7 +286,8 @@
    "page": 53,
    "heading": "Helmaw",
    "text": "The Daemon Engine’s mouth or entire head transmutes into a Warp-fuelled weapon capable of unleashing torrents of molten skulls or bolts of sparkling energy. The Daemon Engine gains a weapon with the listed profile (see Table 2–10: Daemon Engine Weapons on page 55).",
-   "chars": 265
+   "chars": 265,
+   "categories": []
   },
   {
    "table": 4,
@@ -279,7 +300,8 @@
    "page": 53,
    "heading": "Helram",
    "text": "Spiked struts of bone and metal form at the front of the Daemon Engine to create an enormous ram. The Daemon Engine gains a weapon with the listed profile (see Table 2–10: Daemon Engine Weapons on page 55). It can only use this weapon as a part of a Charge Action.",
-   "chars": 264
+   "chars": 264,
+   "categories": []
   },
   {
    "table": 4,
@@ -292,7 +314,8 @@
    "page": 54,
    "heading": "Pit of Despair",
    "text": "The Daemon Engine’s mouth opens to reveal a gaping pit of nothingness. A moment later, anything unfastened races towards the Daemon Engine, vanishing into the darkened maw. The Daemon Engine gains a weapon with the listed profile (see Table 2–10: Daemon Engine Weapons on page 55). Any creature with a Size Trait with a value lower than that of the Daemon Engine that is struck by this weapon must make an Ordinary (+10) Strength Test or be pulled a number of metres equal to its Degrees of Failure on the Test toward the entropic abyss yawning open before it. If a creature is pulled into the void, it is slain instantly (Heretics can cheat death using Infamy in the usual way). Any unsecured objects in range with a Size Trait with a value lower than that of the Daemon Engine are sucked into its maw as well, vanishing forever.",
-   "chars": 830
+   "chars": 830,
+   "categories": []
   },
   {
    "table": 4,
@@ -305,7 +328,8 @@
    "page": 54,
    "heading": "Ray of Decomposition",
    "text": "The engine is capable of harnessing the power of the Warp into a short but potent blast that astronomically accelerates the rate of entropy in anything it touches. The Daemon Engine gains a weapon with the listed profile (see Table 2–10: Daemon Engine Weapons on page 55).",
-   "chars": 272
+   "chars": 272,
+   "categories": []
   },
   {
    "table": 4,
@@ -318,7 +342,8 @@
    "page": 53,
    "heading": "Slaughterer Limb",
    "text": "At the moment of binding, a long, flexible limb tipped with a deadly blade bursts outwards from the Daemon Engine’s shell. The Daemon Engine gains a weapon with the listed profile (see Table 2–10: Daemon Engine Weapons on page 55). Once per Round, it may spend a Reaction to make a Standard Melee Attack Action with this weapon.",
-   "chars": 328
+   "chars": 328,
+   "categories": []
   },
   {
    "table": 4,
@@ -328,6 +353,13 @@
    "table_page": 56,
    "section": null,
    "match": null,
+   "categories": [
+    {
+     "heading": "MELEE WEAPONS",
+     "page": 44,
+     "text": "Weapons blessed by Nurgle often appear as though ready to crumble or break. Their decrepit forms belie their true lethality, however. Even the slightest cut can bring death to thousands. Infused with plagues created within the depths of Nurgle’s Garden, the Fly Lord’s weapons dispense infections and maladies to all those who refuse the Plague Father’s gifts. Some of these weapons are Daemon Weapons, which are described on page 194 of the Black Crusade Core Rulebook."
+    }
+   ],
    "category_heading": "MELEE WEAPONS",
    "category_page": 44,
    "category_text": "Weapons blessed by Nurgle often appear as though ready to crumble or break. Their decrepit forms belie their true lethality, however. Even the slightest cut can bring death to thousands. Infused with plagues created within the depths of Nurgle’s Garden, the Fly Lord’s weapons dispense infections and maladies to all those who refuse the Plague Father’s gifts. Some of these weapons are Daemon Weapons, which are described on page 194 of the Black Crusade Core Rulebook."
@@ -343,7 +375,8 @@
    "page": 53,
    "heading": "Star of Chaos",
    "text": "The Star of Chaos drenches the area with unnatural power, granting unholy vigour to followers of the Ruinous Powers whilst smashing foes apart like an enormous wrecking ball. The Daemon Engine gains a weapon with the listed profile (see Table 2–10: Daemon Engine Weapons on page 55). All Chaos followers within a number of metres equal to the Daemon Engine’s Characteristic count as having the Fearless Talent (see page 124 of the Black Crusade Core Rulebook).",
-   "chars": 460
+   "chars": 460,
+   "categories": []
   },
   {
    "table": 4,
@@ -356,7 +389,8 @@
    "page": 56,
    "heading": "Warp Accelerator",
    "text": "Floating ominously above the Daemon Engine, this indigo crystal rotates slowly as it sparks with scarcely contained energy. At the Daemon’s whim, vast bolts of energy arc away from the crystal, reducing anything they strike to primordial sludge. The Daemon Engine gains a weapon with the listed profile (see Table 2–10: Daemon Engine Weapons below). When used for an Attack Action, the Warp Accelerator also automatically inflicts 1 hit with the listed profile upon 1d5 other randomly chosen targets within range and line of sight.",
-   "chars": 531
+   "chars": 531,
+   "categories": []
   },
   {
    "table": 4,
@@ -369,7 +403,8 @@
    "page": 56,
    "heading": "Warpflame Vents",
    "text": "Brightly coloured gargoyles appear and disappear at random all over the Daemon Engine’s shell, venting gouts of multihued fire at anyone that gets too close. The Daemon Engine gains a weapon with the listed profile (see Table 2–10: Daemon Engine Weapons below). Whenever a character uses the Charge Action against the Daemon Engine, that character suffers a single automatic hit from a weapon with the listed profile.",
-   "chars": 417
+   "chars": 417,
+   "categories": []
   },
   {
    "table": 5,
@@ -382,7 +417,8 @@
    "page": 72,
    "heading": "Hellfire Gaze",
    "text": "The Daemon Prince channels his rage and hatred into a searing lance of crimson Warpfire. The Daemon Prince gains a weapon with the listed profile (see page 73). Hellfire Gaze never Jams, cannot be Disarmed or destroyed, and requires no hands to use.",
-   "chars": 249
+   "chars": 249,
+   "categories": []
   },
   {
    "table": 5,
@@ -395,7 +431,8 @@
    "page": 72,
    "heading": "Soul Shrive",
    "text": "To a Daemon, nothing tastes as sweet as the soul of a mortal, and the power to simply pluck the living essence from an unwitting victim is one of Slaanesh’s greatest gifts. The Daemon Prince gains a weapon with the listed profile (see page 73). Soul Shrive never Jams, cannot be Disarmed or destroyed, and requires no hands to use.",
-   "chars": 331
+   "chars": 331,
+   "categories": []
   },
   {
    "table": 5,
@@ -408,7 +445,8 @@
    "page": 73,
    "heading": "Death’s Hand",
    "text": "One of the Daemon Prince’s hands swells and drips with all manner of fetid liquids, gases, and slimes. The Daemon Prince gains a weapon with the listed profile (see page 73). Death’s Hand cannot be Disarmed or destroyed, and does not prevent the hand from performing other tasks. The Daemon Prince chooses which hand gains this Gift.",
-   "chars": 333
+   "chars": 333,
+   "categories": []
   },
   {
    "table": 5,
@@ -421,7 +459,8 @@
    "page": 74,
    "heading": "Spectral Blade",
    "text": "Tzeentch gifts the Daemon Prince with the ability to conjure a blade of pure psychic energy. The Daemon Prince gains a weapon with the listed profile (see below). Once per Round, he may conjure the Spectral Blade as a Free Action (choosing in which of his hands it appears). He cannot have more than one Spectral Blade conjured at a time.",
-   "chars": 338
+   "chars": 338,
+   "categories": []
   }
  ]
 }

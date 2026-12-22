@@ -3,7 +3,7 @@ title: "Skapulan Bolter"
 slug: skapulan-bolter
 type: weapon
 created: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-22
 lines: [dw]
 tags: [weapon, line-dw]
 sources:

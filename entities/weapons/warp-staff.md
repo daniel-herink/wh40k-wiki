@@ -3,7 +3,7 @@ title: "Warp Staff"
 slug: warp-staff
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-22
 lines: [dh1, bc]
 tags: [weapon, line-dh1, line-bc]
 sources:
@@ -32,3 +32,7 @@ _Source: DH1 Daemon Hunter, p. 103_
 This rod of glimmering metal is studded with shining icons of might and engraved with runes that appear differently to every person that looks upon its length. Any psyker wielding a Staff will only suffer from Psychic Phenomena when they Push. When using psychic powers at the Unfettered level, every time the wielder would cause a Psychic Phenomenon, he adds his Psy Rating to the Damage of the next Psychic Power he uses. If the next Psychic Power would not deal Damage, this bonus is lost until the next Psychic Phenomenon would be caused.
 
 _Source: BC Tome of Fate, p. 40_
+
+## Category notes
+
+**Melee Weapons** (BC Tome of Fate, p. 39): Only the most foolish within the Screaming Vortex would choose to go without some form of close-quarters protection, and melee weapons are the most favoured. Many are Daemon Weapons (see page 194 of the Black Crusade Core Rulebook), and unless stated otherwise, all require one hand to use.

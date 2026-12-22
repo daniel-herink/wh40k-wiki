@@ -3,7 +3,7 @@ title: "Suppression Shield"
 slug: suppression-shield
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-22
 lines: [rt, ow]
 tags: [weapon, line-rt, line-ow]
 sources:
@@ -30,3 +30,5 @@ _Source: OW Hammer of The Emperor, p. 119_
 ## Category notes
 
 **Shock Weapons** (RT intothestorm, p. 123): Shock weapons are melee and thrown weapons that have a powerful electrical charge running through them to shock and stun their targets. To use shock weapons the character must have the Melee Weapon Training (Shock) Talent, or the Thrown Weapon Training (Shock) Talent, depending on the weapon.
+
+**Power Weapons** (OW Hammer of The Emperor, p. 118): Sheathed in crackling power fields, power weapons combine the characteristics of Mankind’s most revered and ancient weapons with a destructive capacity matched only by the most powerful of ranged weapons. The product of rare technologies, many power weapons are ancient relics, and to wield one is a sure sign of status and influence amongst the Imperial Guard. To use the various power weapons listed here, a character must have the Weapon Training (Power) Talent.

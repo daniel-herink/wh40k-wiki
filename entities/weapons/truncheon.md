@@ -3,7 +3,7 @@ title: "Truncheon"
 slug: truncheon
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-22
 lines: [rt, ow, dh2]
 tags: [weapon, line-rt, line-ow, line-dh2]
 sources:
@@ -38,3 +38,7 @@ Same text in: DH2 Core Rulebook p. 161.
 Small and easily concealable, these short and heavy sticks of dense wood or metal are often used by press gangs to “sign up” new Guardsmen with a swift blow to the back of the head. This a one-handed melee weapon.
 
 _Source: OW Core Rulebook, p. 188_
+
+## Category notes
+
+**Primitive Weapons** (RT Core Rulebook, p. 133): Basic hand weapons are a common sight throughout the Imperium and beyond, and in many places it would be unthinkable to venture forth without at least one such weapon visible on your person. Depending on the planet’s level of technology—and the wealth of the user—these can range from simple metal swords to high-tech blades made of exotic materials. _Same text in: OW Core Rulebook, p. 188._

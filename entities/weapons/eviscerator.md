@@ -3,7 +3,7 @@ title: "Eviscerator"
 slug: eviscerator
 type: weapon
 created: 2026-12-18
-updated: 2026-12-21
+updated: 2026-12-22
 lines: [dh1, rt, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-ow, line-dh2]
 sources:
@@ -58,6 +58,14 @@ _Source: OW Core Rulebook, p. 186_
 One of the largest chain weapons, the eviscerator is a huge chainsword, often double-edged, that requires both hands to use. The priests of the Adeptus Ministorum often wield them with unrestrained fury against heretics, caring little if they themselves are injured in each wild swing. If an attack made with an eviscerator triggers Righteous Fury (see page 227), the wielder adds +1 to the resulting roll on the appropriate Rending Critical Effects Table. This is a two-handed melee weapon.
 
 _Source: DH2 Core Rulebook, p. 160_
+
+## Category notes
+
+**Chain Weapons** (RT faithandcoin, p. 89): From the cramped halls of Footfall to worlds long-forgotten in the depths of the Koronus Expanse, the whine of whirling blades is often a precursor to the bloody and painful demise of the listener. Some missionaries wield chain weapons, including the aptly named eviscerator, and use these deadly weapons to demonstrate the overwhelming power of the Emperor in a direct and horrifying fashion.
+
+**Chain Weapons** (OW Core Rulebook, p. 186): Chain weapons are popular as most races and planets have the basic technology to produce these brutal war-devices. They come in a variety of styles, but all feature fast moving chains with serrated metallic teeth running down what would normally be a weapon’s bladed edge. Once engaged, the chain drive roars loudly to life, acting as a clear warning to all. Even the slightest impact can tear open flesh and solid blows can cut through most armour. To use chain weapons, a character must have the Weapon Training (Chain) Talent.
+
+**Chain Weapons** (DH2 Core Rulebook, p. 159): The roar of a chainsword is one of the signature sounds of the Imperium at war. Chain weapons have been found in human armies dating to the Great Crusades, when they helped unite Terra and then the galaxy under the rightful rule of the Emperor. They are brutal and horrific, using loops of rapidly moving metal teeth set along an edge to tear apart flesh and armour. Even with their engines stilled, the serrated chain can still be used to deadly effect.
 
 ## Table notes
 

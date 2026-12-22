@@ -3,7 +3,7 @@ title: "Balefire Gun"
 slug: balefire-gun
 type: weapon
 created: 2026-12-18
-updated: 2026-12-21
+updated: 2026-12-22
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -24,3 +24,7 @@ class: ["Basic"]
 Brutally effective against Orks and other xenos with natural regeneration, this flamer uses highly refined promethium fuel mixed with a number of radioactive compounds to both burn and irradiate foes. Only rarely deployed due to the collateral environmental damage it causes, balefire guns are used solely by the Deathwatch to cleanse particularly resilient xenos. They are particularly effective in controlling and eradicating Ork infestations.
 
 _Source: DW ritesofbattle, p. 136_
+
+## Category notes
+
+**Flame Weapons** (DW ritesofbattle, p. 136): Ancient and often feared by the foe at close quarters, flame weapons spray a gout of promethium that ignites when fired, showering targets in an inferno of liquid fire.

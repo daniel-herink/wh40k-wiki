@@ -3,42 +3,42 @@ title: "Power Fist"
 slug: power-fist
 type: weapon
 created: 2026-12-18
-updated: 2026-12-21
-lines: [dh1, rt, dw, ow, dh2]
-tags: [weapon, line-dh1, line-rt, line-dw, line-ow, line-dh2]
+updated: 2026-12-22
+lines: [dh1, rt, ow, dh2]
+tags: [weapon, line-dh1, line-rt, line-ow, line-dh2]
 sources:
   - "dh1/dh1-the-inquisitor-s-handbook p181"
   - "rt/rt-corerulebook p132"
-  - "dw/dw-finalsanction p20"
   - "ow/ow-core-rulebook p186"
   - "ow/ow-game-master-s-kit p39"
   - "dh2/dh2-core-rulebook p160"
-aliases: ["Power Fist (Mezoa)", "Powerfist"]
+aliases: ["Power Fist (Mezoa)"]
 ---
 
 # Power Fist
 
+## Description
+
+**Power Weapons** (RT Core Rulebook, p. 131): Power weapons project a disruptive energy field along the blade or head of a weapon, allowing it to slice armour or strike with explosive impact. In theory any weapon can be upgraded to a power weapon given the necessary technology. Many of these weapons use subtle mechanisms and can appear normal until activated, whereupon crackles of revealing lightning run across the blade. A power weapon can still be used as an ordinary weapon should its power source run dry or become damaged.
+
+**Power Weapons** (OW Core Rulebook, p. 187): Power weapons project a disruptive energy field along the blade or head of a weapon, allowing it to slice armour or strike with explosive impact. Many of these weapons use subtle mechanisms and can appear normal until activated, whereupon crackling lightning runs across the blade. A power weapon can still be used as an ordinary weapon should its power source run dry or become damaged. To use the various classes of Power weapons, a character must have the Weapon Training (Power) Talent.
+
+**Power Weapons** (DH2 Core Rulebook, p. 162): These weapons generate a disruptive energy field along their edge or head, which can puncture even the thickest of armour with each explosive strike. Some appear as ornamented variants of base metal, only revealing their true nature when activated and crackles of lightning dance across the surface. They still function as dangerous weapons even when disabled or their power source is exhausted, or if the wielder prefers a more inconspicuous approach in combat.
+
 ## Power Fist
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 181 | Melee | — | — | 2d10† E | 8 | — | — | Power Field, Unwieldy | 12 kg | 3,100 | Very Rare |
-| DW finalsanction (as “Powerfist”) | 20 | — | — | — | 2d10 | 9 | — | — | Power Field, Unwieldy | — | — | — |
-| OW Core Rulebook | 186 | Melee | — | — | 2d10† E | 9 | — | — | Power Field, Unwieldy | 13 kg | — | Very Rare |
-| OW Game Master's Kit | 39 | Melee | — | — | 2d10† E | 9 | — | — | Power Field, Unwieldy | — | — | — |
-| DH2 Core Rulebook | 160 | Melee | — | — | 2d10 E††† | 9 | — | — | Power Field, Unwieldy | 13 kg | — | Very Rare |
+| Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 181 | Melee | — | 2d10† E | 8 | Power Field, Unwieldy | 12 kg | 3,100 | Very Rare |
+| OW Core Rulebook | 186 | Melee | — | 2d10† E | 9 | Power Field, Unwieldy | 13 kg | — | Very Rare |
+| OW Game Master's Kit | 39 | Melee | — | 2d10† E | 9 | Power Field, Unwieldy | — | — | — |
+| DH2 Core Rulebook | 160 | Melee | — | 2d10 E††† | 9 | Power Field, Unwieldy | 13 kg | — | Very Rare |
 
 ### Description
 
 Class: Melee (Power) Rather than encasing an edged weapon with a power field, the energy field here is instead used to disrupt material in a more violent fashion. Worn as a hugely oversized glove, when the mechanically augmented fist strikes or clenches its target it can tear open the heaviest armour. Unprotected enemies simply erupt in a shower of ruined flesh, as if a grenade had exploded inside them. Power fists are more common as part of power armour suits where the massive power requirements can be met by integral energy packs, but some elite Imperial forces and high-ranking officers also use them with the aid of backpack power sources.
 
 _Source: DH1 The Inquisitor's Handbook, p. 181_
-
-#### Deathwatch
-
-A power fist generates an energy field so violently disruptive that the weapon inside it is of little consequence. Therefore, instead of surrounding a traditional weapon, the field envelopes an oversized and augmented glove. Backed by a Battle-Brother’s strength, a power fist can sunder even the heaviest armour or rupture flesh as though bursting a bloody, overripe fruit. Keeping these superior energy fields charged requires heavy cables linked to the armour’s power system. The generators are also rare and difficult to maintain, making such a weapon a sign of status, even within the Adeptus Astartes. A power fist adds a multiplier to the wielder’s Strength Bonus. (Note: A Space Marine already doubles his Strength Bonus from his Unnatural Strength Trait. Therefore, the Power Fist increases the multiplier by one, tripling the Space Marine’s Strength Bonus)
-
-_Source: DW finalsanction, p. 19_
 
 #### Only War
 

@@ -3,7 +3,7 @@ title: "Eldar Power Sword"
 slug: eldar-power-sword
 type: weapon
 created: 2026-12-18
-updated: 2026-12-21
+updated: 2026-12-22
 lines: [rt, dh2]
 tags: [weapon, line-rt, line-dh2]
 sources:
@@ -33,3 +33,9 @@ _Source: RT intothestorm, p. 125_
 A sleek, elegant weapon that puts the designs
 
 _Source: DH2 Enemies Without, p. 47_
+
+## Category notes
+
+**Exotic Melee Weapons** (RT intothestorm, p. 125): All manner of strange an exotic weapons can be found in the far reaches of the Koronus Expanse. Some are developed by lost human cultures, while others are designed by strange and terrible xenos empires. Their rarity and exotic nature often makes them a prized possession for a Rogue Trader and his crew.
+
+**Power Weapons** (RT intothestorm, p. 125): Power weapons surround their blades in a disruptive field of crackling energy, amplifying their destructive force far beyond what a simple melee weapon can do. To use power weapons the character must have the Melee Weapon Training (Power) Talent, or the Thrown Weapon Training (Power) Talent, depending on the weapon.

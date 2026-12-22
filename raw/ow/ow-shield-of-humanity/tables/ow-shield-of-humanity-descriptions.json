@@ -9,7 +9,8 @@
    "kind": "gear",
    "table_page": 126,
    "section": "coil starts to wear them down.",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 1,
@@ -18,7 +19,8 @@
    "kind": "weapon-ranged",
    "table_page": 127,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 1,
@@ -31,7 +33,8 @@
    "page": 127,
    "heading": "Chem Cannon",
    "text": "A frightening and hazardous weapon to use, the Bane Wolf ’s chem cannon is often more of a burden than a boon. Firing a dense cloud of exceedingly dangerous chemicals, some so powerful that they dissolve organic material on contact, the chem cannon is a true terror weapon. Exposed infantry die within seconds, reduced to puddles of stinking infected ooze, any survivors lurching away screaming, their bodies covered with steaming chemical burns. After completing a chem cannon attack find the general centre of the area affected by the attack. A toxic cloud with a radius of 1d5 metres remains in place for 1d5 rounds. Any character who ends his Turn within the cloud suffers 2d10+5 Energy Damage with the Crippling (2), Felling (2), Toxic (4) Qualities. Any character who ends his Turn within the cloud also suffers the Suffocation Special Damage Condition (see page 267 of the Only War Core Rulebook) until he leaves the cloud or the cloud dissipates.",
-   "chars": 954
+   "chars": 954,
+   "categories": []
   },
   {
    "table": 1,
@@ -40,7 +43,8 @@
    "kind": "weapon-ranged",
    "table_page": 127,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 1,
@@ -53,7 +57,8 @@
    "page": 128,
    "heading": "Heavy Mortar",
    "text": "Despite its name, the heavy mortar is one of the smallest artillery weapons in service to the Imperial Guard. As the main armament of the Griffon artillery vehicle, the heavy mortar makes up for its lack of punch with a higher rate of fire and a broad suite of ammunition types, including the specially designed Siege Shell. In addition the specialist ammunition listed in this book, heavy mortars may also fire anti-plant rounds, smoke rounds, and starflare rounds, adding +2 to any Blast or Smoke Radiuses (or an extra minute of illumination for starflare rounds).",
-   "chars": 566
+   "chars": 566,
+   "categories": []
   },
   {
    "table": 1,
@@ -62,7 +67,8 @@
    "kind": "weapon-ranged",
    "table_page": 127,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 1,
@@ -71,7 +77,8 @@
    "kind": "weapon-ranged",
    "table_page": 127,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 1,
@@ -84,7 +91,8 @@
    "page": 129,
    "heading": "Longshot",
    "text": "Hand built and hard to obtain, the specialist ammunition used in the MkXVI “Longshot” sniper rifle features a heavy gas cartridge that reduces noise and all but eliminates muzzle flare. Longshot ammunition comes in packs of 5 individual rounds.",
-   "chars": 244
+   "chars": 244,
+   "categories": []
   },
   {
    "table": 1,
@@ -93,7 +101,8 @@
    "kind": "weapon-ranged",
    "table_page": 127,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 1,
@@ -102,7 +111,8 @@
    "kind": "weapon-ranged",
    "table_page": 127,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 1,
@@ -115,7 +125,8 @@
    "page": 128,
    "heading": "Pyrophoric Vambrace",
    "text": "Sometimes seen in the hands of those described as Incinerant Priests, the pyrophoric vambrace is an unusual and easily concealed flame weapon worn on the wrist. A long tube snakes away from the projector to a vacuum sealed case worn on the back. The case holds not promethium, as is common with most Imperial flame weapons, but various corrosive powdered metals that react explosively when exposed to oxygen. A pyrophoric vambrace has a limited range, but its unique design leaves the user’s hands free for other tasks. The weight of the pyrophoric vambrace includes the ammunition backpack. A pyrophoric vambrace is easily concealed beneath robes and other loose clothing. Targets set on fire by a pyrophoric vambrace suffer an additional 1d10 Damage from being on fire (see page 266 of the Only War Core Rulebook), but the Test to extinguish the fire is Challenging (+0) rather than Hard (–20).",
-   "chars": 896
+   "chars": 896,
+   "categories": []
   },
   {
    "table": 1,
@@ -128,7 +139,8 @@
    "page": 128,
    "heading": "Volcano Cannon",
    "text": "In the realm of ground-based warfare there are few weapons larger and more powerful than the volcano cannon. Measuring over 13 metres in length, the volcano cannon’s range and firepower make it one of the most feared and destructive weapons available to the Imperial Guard. More commonly seen on the massive God-machines of the Titan Legions, volcano cannons are also found on the Shadowsword super-heavy tank, a variant of the Baneblade chassis. The Shadowsword must remain stationary when the volcano cannon fires and recharges, but the effects are unmistakable; virtually nothing short of an Ork Gargant or Reaver Titan can stand up to the firepower of such an immense weapon. The destructive force of the volcano cannon against regular infantry is nearly incalculable, and as such anything anything with a Size Trait with a value of 5 or below that suffers even a single point of Damage is instantly obliterated in a torrent of ravening flame. Against larger targets, or any vehicle with the Super-Heavy Vehicle Trait, roll Damage as normal. If it is not a Titan, the platform for the volcano cannon cannot move in the same Turn it fires, or whilst it is recharging.",
-   "chars": 1170
+   "chars": 1170,
+   "categories": []
   },
   {
    "table": 2,
@@ -137,7 +149,8 @@
    "kind": "weapon-thrown-or-grenade",
    "table_page": 129,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 2,
@@ -150,7 +163,8 @@
    "page": 129,
    "heading": "Mace-Fist",
    "text": "A crude and brutal weapon, the mace-fist is actually a series of improvised weapons crafted on numerous worlds across the Spinward Front. Simple to build and use, and designed to fit around the hand of an Ogryn, these spiked metal gloves are strong enough to survive anything the Ogryn might try. Not sophisticated by any means, mace-fists emphasise uncontrolled brute strength over finesse and technology.",
-   "chars": 406
+   "chars": 406,
+   "categories": []
   },
   {
    "table": 2,
@@ -163,7 +177,8 @@
    "page": 129,
    "heading": "Venator Blade",
    "text": "Only ever seen in the hands of the Crimson Guard, the venator blade is a long dagger of exceptional craftsmanship. Almost impossible to destroy, the blade’s sharp edge seems to cause more damage than would normally be possible from a more mundane edged weapon. A Venator Blade cannot be destroyed by the effects of a weapon with the Power Field Quality.",
-   "chars": 353
+   "chars": 353,
+   "categories": []
   },
   {
    "table": 3,
@@ -176,7 +191,8 @@
    "page": 129,
    "heading": "Penetrator Slug",
    "text": "Designed to punch through personal armour with ease, penetrator slugs are perfect for taking out single targets of high value such as officers, artillery crew and specialist troops.",
-   "chars": 181
+   "chars": 181,
+   "categories": []
   },
   {
    "table": 3,
@@ -189,7 +205,8 @@
    "page": 129,
    "heading": "Explosive Slug",
    "text": "Designed to explode on impact, explosive slugs mimic the effects of frag grenades, but over a much longer distance.",
-   "chars": 115
+   "chars": 115,
+   "categories": []
   },
   {
    "table": 3,
@@ -202,7 +219,8 @@
    "page": 129,
    "heading": "Flash Slug",
    "text": "Based on a similar concept to the explosive slug, the flash slug sends out a short pulse of blinding light and sparks, disorientating foes from afar. Hits from a flash slug do no damage, but cause everyone within 5 metres of the impact to Test for Blindness in the same way as a photon flash grenade. (see page 183 of the Only War Core Rulebook).",
-   "chars": 346
+   "chars": 346,
+   "categories": []
   },
   {
    "table": 3,
@@ -215,7 +233,8 @@
    "page": 129,
    "heading": "Toxin Slug",
    "text": "Hard to manufacture and even harder to aim, toxin slugs sacrifice range due to their heavy construction. However the brutal effects of even a single slug make the sacrifice worthwhile. Toxin slugs halve the range of the Longshot, and gain no benefit from the Accurate Quality.",
-   "chars": 276
+   "chars": 276,
+   "categories": []
   },
   {
    "table": 3,
@@ -228,7 +247,8 @@
    "page": 130,
    "heading": "Manticore Missiles",
    "text": "Easily the most common type of warhead used by the Manticore, the standard manticore missile has an enormous blast radius and can tear infantry and heavy vehicles apart with ease.",
-   "chars": 179
+   "chars": 179,
+   "categories": []
   },
   {
    "table": 3,
@@ -241,7 +261,8 @@
    "page": 130,
    "heading": "Storm Eagle Rockets",
    "text": "A slightly longer rocket that is gaining popularity among Spinward Front artillery crews stationed on worlds with heavy Ork populations, the Storm Eagle Rocket deploys multiple smaller warheads that lack the penetrative capabilities of the standard missiles but more than make up for it with their explosive yield. Once the final hit location for a Storm Eagle rocket is determined, the Guardsman that fired it should scatter 1d5 additional hits 2d10 metres away from the initial hit. Once the location of every hit has been determined resolve Damage as normal.",
-   "chars": 561
+   "chars": 561,
+   "categories": []
   },
   {
    "table": 3,
@@ -254,7 +275,8 @@
    "page": 130,
    "heading": "Sky Eagle Rockets",
    "text": "Sky Eagle rockets change the mission capabilities of the Manticore from heavy ground suppression to anti-air support. Sky Eagle Rockets are lethal weapons that track their targets with surprising accuracy, making them far more effective than most “spray and pray” anti-aircraft weapons. Sky Eagle rockets do not have the Indirect (4) Quality and may not be fired Indirectly. They can be fired directly at ground targets, but suffer a Ballistic Skill penalty of –30 when used in this manner.",
-   "chars": 490
+   "chars": 490,
+   "categories": []
   },
   {
    "table": 3,
@@ -267,7 +289,8 @@
    "page": 130,
    "heading": "Heavy Frag Shells",
    "text": "The standard shell of the heavy mortar, the heavy frag shell lacks the punch of the bigger Earthshaker shell, but covers a much wider area than the standard frag shells used by regular mortars.",
-   "chars": 193
+   "chars": 193,
+   "categories": []
   },
   {
    "table": 3,
@@ -280,7 +303,8 @@
    "page": 130,
    "heading": "Heavy Minefield Shell",
    "text": "Most often used to block enemy infantry movement, heavy minefield shells scatter multiple sub-munitions across a wide area. The mines are hard to see and easily catch the unwary underfoot with lethal consequences. A heavy minefield shell creates a minefield 1d10 metres in diameter. This minefield remains in place until ten mines have exploded, or if the area is cleared by a minesweeper. Mine detonations cannot be Dodged unless the victim is aware he is in a minefield.",
-   "chars": 472
+   "chars": 472,
+   "categories": []
   },
   {
    "table": 3,
@@ -293,7 +317,8 @@
    "page": 130,
    "heading": "Infernus Mortar Shell",
    "text": "Much like the heavy frag shell, the infernus mortar shell lacks the punch of standard sized infernus shells, but the roaring inferno that follows is no less dangerous to lightly armoured infantry.",
-   "chars": 196
+   "chars": 196,
+   "categories": []
   },
   {
    "table": 3,
@@ -306,7 +331,8 @@
    "page": 130,
    "heading": "Siege Shell",
    "text": "A shell unique to the griffon, the siege shell contains a specialised fuse that detonates only after it has punctured the hard exterior of an enemy fortification or building. This makes the round excellent at destroying bunkers, but limits its use against standard targets. When fired at buildings or other fortifications the siege shell increases its Penetration to 20 and inflicts an extra 2d10 Damage.",
-   "chars": 404
+   "chars": 404,
+   "categories": []
   },
   {
    "table": 4,
@@ -320,9 +346,7 @@
    "heading": "Crimson Armour",
    "text": "Guardsmen across the Spinward Front that witness the Crimson Guard in action always recount the sense of dread that seems to surround them. Much of this horrific feeling stems from the Crimson Guard’s standard issue armour. Expertly engineered within the Lathes of the Calixis Sector the armour is not only intimidating in appearance, but conceals numerous additional systems that give even lone Crimson Guardsmen an edge in combat. Crimson armour comes equipped with a Good Quality photo-visor and grants the wearer the Unnatural Strength (1) Trait (or increases the value of this Trait by 1). Crimson armour ins environmentally sealed as long as the helmet is worn.",
    "chars": 667,
-   "category_heading": "Crimson Armour",
-   "category_page": 131,
-   "category_text": "Guardsmen across the Spinward Front that witness the Crimson Guard in action always recount the sense of dread that seems to surround them. Much of this horrific feeling stems from the Crimson Guard’s standard issue armour. Expertly engineered within the Lathes of the Calixis Sector the armour is not only intimidating in appearance, but conceals numerous additional systems that give even lone Crimson Guardsmen an edge in combat. Crimson armour comes equipped with a Good Quality photo-visor and grants the wearer the Unnatural Strength (1) Trait (or increases the value of this Trait by 1). Crimson armour ins environmentally sealed as long as the helmet is worn."
+   "categories": []
   },
   {
    "table": 4,
@@ -336,9 +360,7 @@
    "heading": "Light Power Armour",
    "text": "Light power armour, whilst still incredibly rare, is more common than full suits of power armour. Each suit of light power armour offers similar protection to more complete suits, and has roughly half the strength enhancing and autosense equipment common to the larger suits. Light power armour follows the same rules as power armour for powering the suit. A character wearing light power armour gains the Unnatural Strength (1) and Unnatural Perception (1) Traits (or increases the value of these Traits by 1). Power armour is environmentally sealed as long as the helmet is worn.",
    "chars": 581,
-   "category_heading": "Light Power Armour",
-   "category_page": 131,
-   "category_text": "Light power armour, whilst still incredibly rare, is more common than full suits of power armour. Each suit of light power armour offers similar protection to more complete suits, and has roughly half the strength enhancing and autosense equipment common to the larger suits. Light power armour follows the same rules as power armour for powering the suit. A character wearing light power armour gains the Unnatural Strength (1) and Unnatural Perception (1) Traits (or increases the value of these Traits by 1). Power armour is environmentally sealed as long as the helmet is worn."
+   "categories": []
   },
   {
    "table": 4,
@@ -352,9 +374,7 @@
    "heading": "Power Armour",
    "text": "Associated more with the Adeptus Astartes than with the Imperial Guard, power armour is issued only to officers of great renown. Power armour augments strength, provides a sophisticated auto-senses suite and has numerous other subsystems that make each suit incomparable to standard issue equipment. Tech-Priest Enginseers sometimes enter combat in deep red suits of power armour, the greater protection allowing them aid the machines of war during the heat of battle whilst remaining safe from toxins, gasses and most small arms fire. The power armour supplied to those with the Mechanicus Implants Trait draws its power from the wearer’s potentia coil, effectively granting it a limitless power source. On those rare occasions that an unaugmented hero is honoured with a suit of power armour, it is fuelled by an external power pack good for 1d5 hours of rigorous combat use. A character wearing power armour gains the Unnatural Strength (2) and Unnatural Perception (2) Traits (or increases the value of these Traits by 2) and increases the value of his Size Trait by 1 (usually to Size [5]). Power armour is environmentally sealed as long as the helmet is worn.",
    "chars": 1165,
-   "category_heading": "Power Armour",
-   "category_page": 131,
-   "category_text": "Associated more with the Adeptus Astartes than with the Imperial Guard, power armour is issued only to officers of great renown. Power armour augments strength, provides a sophisticated auto-senses suite and has numerous other subsystems that make each suit incomparable to standard issue equipment. Tech-Priest Enginseers sometimes enter combat in deep red suits of power armour, the greater protection allowing them aid the machines of war during the heat of battle whilst remaining safe from toxins, gasses and most small arms fire. The power armour supplied to those with the Mechanicus Implants Trait draws its power from the wearer’s potentia coil, effectively granting it a limitless power source. On those rare occasions that an unaugmented hero is honoured with a suit of power armour, it is fuelled by an external power pack good for 1d5 hours of rigorous combat use. A character wearing power armour gains the Unnatural Strength (2) and Unnatural Perception (2) Traits (or increases the value of these Traits by 2) and increases the value of his Size Trait by 1 (usually to Size [5]). Power armour is environmentally sealed as long as the helmet is worn."
+   "categories": []
   },
   {
    "table": 4,
@@ -367,7 +387,8 @@
    "page": 131,
    "heading": "Rosarius",
    "text": "A Rosarius is a badge of faith incorporating a powerful conversion field generator. Gifted to respected priests of the Ecclesiarchy, they are as much a sign of purity and the Emperor’s favour as they are a defensive item. This clear sign of the God-Emperor’s blessing serves to hearten the warriors of the Imperial Guard. A rosarius contains a Force Field with a Protection Rating of 50. Allies within 10 metres of a Ministorum Priest with a rosarius gain a +10 bonus to Fear and Pinning Tests.",
-   "chars": 494
+   "chars": 494,
+   "categories": []
   },
   {
    "table": 4,
@@ -380,7 +401,8 @@
    "page": 131,
    "heading": "Sanctified Vestments",
    "text": "This broad category of reinforced clerical garments encompasses everything from the armour-plated robes of a battle-friar to the artfully woven mantle of an itinerant missionary. There is no uniform pattern or method of creation for these garments and each is particular to its wearer or the Ministorum facility at which it was crafted.",
-   "chars": 336
+   "chars": 336,
+   "categories": []
   },
   {
    "table": 5,
@@ -393,7 +415,8 @@
    "page": 132,
    "heading": "Alatus-Pattern Jump Pack",
    "text": "Drawing power directly from a potentia coil, the Alatuspattern jump pack links directly into the user’s nervous system allowing for far greater control than more mundane jump packs. Often taking the form of a sweeping pair of intimidating mechanical wings, the Alatus is a common sight among the elite of the Crimson Guard and it is a frightening sight indeed to see even a single Crimson Guardsman darting about the battlefield with such lethal precision. The Alatus-pattern jump pack doubles the user’s base movement value and can be used to gain the Flyer (12) Trait for up to one minute. Extended flights tend to drain potentia coils far quicker than short jumps, so the user must pass a Challenging (+0) Toughness Test after using the Flyer Trait or gain one level of Fatigue. The mechanical wings grant the user the Fear (1) Trait, and can be used to buffet the enemy in combat, granting the user a +10 to all Parry Tests. Use of the Alatus-pattern jump pack requires the Operate (Aeronautica) Skill and the Mechanicus Implants Trait.",
-   "chars": 1040
+   "chars": 1040,
+   "categories": []
   },
   {
    "table": 5,
@@ -406,7 +429,8 @@
    "page": 132,
    "heading": "Servo-Claw",
    "text": "The designs of most Mechanicum technologies, such as manipulator mechadendrites and servo-arms, have a specific practical purpose in mind and any use they might have as a weapon is often incidental. The servo-claw is the opposite of that, a form a mechadendrite designed purely for its combat. Consisting of tightly wound bundles of synthetic muscle fibres, the small metal frame ends in a sharp serrated claw that can cut through armour and snap bones with remarkable ease. A servo-claw is usually mounted at waist height as not to interfere with the movement of the arms or any other mechadendrites. A servo-claw has the following profile: Melee; 1d10+10 I; Pen 4; Tearing. The user can use it to make attack actions as normal. He can also spend a Reaction to make a Standard Melee Attack Action with the servo-claw. The servo-claw never adds the user’s strength to its Damage. The servo-claw can lift objects using its Strength of 50 and Unnatural Strength (+5) Trait. The Mechadendrite Use (Manipulator) Talent applies to the servo-claw.",
-   "chars": 1041
+   "chars": 1041,
+   "categories": []
   }
  ]
 }

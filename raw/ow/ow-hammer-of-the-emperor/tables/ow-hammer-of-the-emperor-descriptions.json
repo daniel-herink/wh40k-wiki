@@ -10,13 +10,20 @@
    "table_page": 112,
    "section": "Las Weapons",
    "match": "linked",
-   "category_heading": "LAS WEAPONS",
-   "category_page": 112,
-   "category_text": "Las weaponry varies enormously across the galaxy, from the reliable and efficient lasgun to the mighty lascannons mounted on vehicles. The ammunition efficiency of the lasgun is particularly renowned, allowing the soldiers of the Imperial Guard to fight without the frequent interruption of reloading and thus letting them grind their foes to dust with an unhalting hail of fire. To use the various las weapons listed here, a character must have the Weapon Training (Las) Talent.",
+   "categories": [
+    {
+     "heading": "LAS WEAPONS",
+     "page": 112,
+     "text": "Las weaponry varies enormously across the galaxy, from the reliable and efficient lasgun to the mighty lascannons mounted on vehicles. The ammunition efficiency of the lasgun is particularly renowned, allowing the soldiers of the Imperial Guard to fight without the frequent interruption of reloading and thus letting them grind their foes to dust with an unhalting hail of fire. To use the various las weapons listed here, a character must have the Weapon Training (Las) Talent."
+    }
+   ],
    "page": 112,
    "heading": "Accatran-pattern Mk II Laspistol",
    "text": "Favoured by officers of the Elysian Drop Troop regiments, the Accatran MkII emits a more powerful discharge than other laspistol models. In order to meet the needs of the powerhungry sidearm, the MkII is designed to accept standard Departmento Munitorum lasgun power packs. As such, the weapon is heavier than most las pistols, but its destructive power can make all the difference in a close-quarters encounter. The Accatran MkII benefits from the Lasgun Variable Setting rule (see page 175 of the Only War Core Rulebook).",
-   "chars": 523
+   "chars": 523,
+   "category_heading": "LAS WEAPONS",
+   "category_page": 112,
+   "category_text": "Las weaponry varies enormously across the galaxy, from the reliable and efficient lasgun to the mighty lascannons mounted on vehicles. The ammunition efficiency of the lasgun is particularly renowned, allowing the soldiers of the Imperial Guard to fight without the frequent interruption of reloading and thus letting them grind their foes to dust with an unhalting hail of fire. To use the various las weapons listed here, a character must have the Weapon Training (Las) Talent."
   },
   {
    "table": 0,
@@ -30,6 +37,13 @@
    "heading": "Accatran-pattern Mk IV Lasgun",
    "text": "Often employed by Elysian Drop Troop regiments, the Accatran MkIV is a bullpup-style lasgun with an integrated lamp pack. The lamp pack is powered by the same power cell that provides the lasgun’s ammunition, but the power draw is so small as to be negligible. The compact design of the weapon is due in part to the power cell’s location in the stock. The smaller profile of the Accatran MkIV is perfectly suited to the drop missions Elysian regiments often undertake, easily manoeuvred at short range or fired from the hip. Further, its lighter design allows wielders to carry other equipment in place of the extra bulk, which can be particularly vital for regiments that favour grav-chutes as a means of deployment. When performing an attack with an Accatran MkIV Lasgun at the same time as another character due to the Delay or Overwatch Actions, a character using an Accatranpattern lasgun gains a +10 bonus to the Test to determine which character is able to act first. An Accatran MkIV Lasgun benefits from the Lasgun Variable Setting rule (see page 175 of the Only War Core Rulebook).",
    "chars": 1091,
+   "categories": [
+    {
+     "heading": "LAS WEAPONS",
+     "page": 112,
+     "text": "Las weaponry varies enormously across the galaxy, from the reliable and efficient lasgun to the mighty lascannons mounted on vehicles. The ammunition efficiency of the lasgun is particularly renowned, allowing the soldiers of the Imperial Guard to fight without the frequent interruption of reloading and thus letting them grind their foes to dust with an unhalting hail of fire. To use the various las weapons listed here, a character must have the Weapon Training (Las) Talent."
+    }
+   ],
    "category_heading": "LAS WEAPONS",
    "category_page": 112,
    "category_text": "Las weaponry varies enormously across the galaxy, from the reliable and efficient lasgun to the mighty lascannons mounted on vehicles. The ammunition efficiency of the lasgun is particularly renowned, allowing the soldiers of the Imperial Guard to fight without the frequent interruption of reloading and thus letting them grind their foes to dust with an unhalting hail of fire. To use the various las weapons listed here, a character must have the Weapon Training (Las) Talent."
@@ -42,13 +56,20 @@
    "table_page": 112,
    "section": "Las Weapons",
    "match": "linked",
-   "category_heading": "LAS WEAPONS",
-   "category_page": 112,
-   "category_text": "Las weaponry varies enormously across the galaxy, from the reliable and efficient lasgun to the mighty lascannons mounted on vehicles. The ammunition efficiency of the lasgun is particularly renowned, allowing the soldiers of the Imperial Guard to fight without the frequent interruption of reloading and thus letting them grind their foes to dust with an unhalting hail of fire. To use the various las weapons listed here, a character must have the Weapon Training (Las) Talent.",
+   "categories": [
+    {
+     "heading": "LAS WEAPONS",
+     "page": 112,
+     "text": "Las weaponry varies enormously across the galaxy, from the reliable and efficient lasgun to the mighty lascannons mounted on vehicles. The ammunition efficiency of the lasgun is particularly renowned, allowing the soldiers of the Imperial Guard to fight without the frequent interruption of reloading and thus letting them grind their foes to dust with an unhalting hail of fire. To use the various las weapons listed here, a character must have the Weapon Training (Las) Talent."
+    }
+   ],
    "page": 112,
    "heading": "Lucius-pattern No. 98 Lasgun",
    "text": "The signature weapon of the Death Korps of Krieg, the Lucius-pattern lasgun operates in the 21 megathoule range, but is designed to draw from a standard Munitorum-issue power pack. Consequently, the Lucius lasgun discharges a more powerful shot, but drains the power pack at a correspondingly increased rate. This also puts a great strain on the weapon, limiting the rate of fire and requiring such features as additional heat sink rings lining the exterior of the barrel. Even with such considerations, an over-taxed Lucius lasgun can quickly overheat. The added danger of the weapon overheating does not perturb the famously stoic Krieg. A Lucius lasgun benefits from the Lasgun Variable Setting rule (see page 175 of the Only War Core Rulebook). However, when fired in overcharge mode, a Lucius lasgun gains the Unreliable Quality. Further, it gains the Overheats and Unreliable Qualities when fired in overload mode.",
-   "chars": 920
+   "chars": 920,
+   "category_heading": "LAS WEAPONS",
+   "category_page": 112,
+   "category_text": "Las weaponry varies enormously across the galaxy, from the reliable and efficient lasgun to the mighty lascannons mounted on vehicles. The ammunition efficiency of the lasgun is particularly renowned, allowing the soldiers of the Imperial Guard to fight without the frequent interruption of reloading and thus letting them grind their foes to dust with an unhalting hail of fire. To use the various las weapons listed here, a character must have the Weapon Training (Las) Talent."
   },
   {
    "table": 1,
@@ -62,6 +83,13 @@
    "heading": "Naval Pistol",
    "text": "Many varieties of naval pistol are in existence, the most well-known of which are those named for the Segment Fortresses of the Segmentae Majoris, such as the famous Cypra Mundi “Irontalon” pistol. Naval pistols are heavy, large-calibre autopistols characterised by their robust construction, which allows them to deliver solid blows in melee combat, should it prove necessary. Naval pistols use special fragmenting ammunition designed to inflict minimal damage to ship systems while having a devastating effect on unarmoured flesh. Naval pistols are only issued to crewmen of the Imperial Navy, and are never issued to the Imperial Guard. Nevertheless, Guardsmen often take naval pistols as mementos of a particular journey—when they can get away with it. Naval pistols hailing from famous ships or fleet bases hold great value in trade, particularly for the officers of some regiments. A naval pistol uses specialised ammunition; it can be loaded with other bullets of the appropriate calibre, including Unusual Ammunition, but loses the Tearing Quality.",
    "chars": 1056,
+   "categories": [
+    {
+     "heading": "SOLID PROJECTILE WEAPONS",
+     "page": 113,
+     "text": "While solid projectile weapons lack the efficiency and unceasing functionality of lasguns, they are nonetheless the chosen weapon of some regiments of the Imperial Guard and many others within the Imperium of Mankind thanks to their versatility. This is especially reflected in their ability to use multiple different kinds of ammunition that can give the user selective advantages depending on his target. To use the various solid projectile weapons listed here, a character must have the Weapon Training (Solid Projectile) Talent."
+    }
+   ],
    "category_heading": "SOLID PROJECTILE WEAPONS",
    "category_page": 113,
    "category_text": "While solid projectile weapons lack the efficiency and unceasing functionality of lasguns, they are nonetheless the chosen weapon of some regiments of the Imperial Guard and many others within the Imperium of Mankind thanks to their versatility. This is especially reflected in their ability to use multiple different kinds of ammunition that can give the user selective advantages depending on his target. To use the various solid projectile weapons listed here, a character must have the Weapon Training (Solid Projectile) Talent."
@@ -78,6 +106,13 @@
    "heading": "Ripper Pistol",
    "text": "The ripper pistol is a modified autopistol, firing armourpiercing, poisoned rounds capable of dropping even the largest of foes or predators in a single burst. The diamantinetipped rounds fired by a ripper pistol can puncture carapace or even power armour as easily as the hide of a xenos beast. The rounds fragment after penetrating, inflicting severe damage to soft tissue while simultaneously releasing the toxic payload held within. If the high-calibre bullets do not bring down the target, the vicious cocktail of toxins surely will. A ripper pistol uses a very specific type of ammunition, and so cannot benefit from any Unusual Ammunition.",
    "chars": 646,
+   "categories": [
+    {
+     "heading": "SOLID PROJECTILE WEAPONS",
+     "page": 113,
+     "text": "While solid projectile weapons lack the efficiency and unceasing functionality of lasguns, they are nonetheless the chosen weapon of some regiments of the Imperial Guard and many others within the Imperium of Mankind thanks to their versatility. This is especially reflected in their ability to use multiple different kinds of ammunition that can give the user selective advantages depending on his target. To use the various solid projectile weapons listed here, a character must have the Weapon Training (Solid Projectile) Talent."
+    }
+   ],
    "category_heading": "SOLID PROJECTILE WEAPONS",
    "category_page": 113,
    "category_text": "While solid projectile weapons lack the efficiency and unceasing functionality of lasguns, they are nonetheless the chosen weapon of some regiments of the Imperial Guard and many others within the Imperium of Mankind thanks to their versatility. This is especially reflected in their ability to use multiple different kinds of ammunition that can give the user selective advantages depending on his target. To use the various solid projectile weapons listed here, a character must have the Weapon Training (Solid Projectile) Talent."
@@ -94,6 +129,13 @@
    "heading": "Hesh-pattern M38 MkII Bolt Pistol",
    "text": "Rare outside the ranks of the Adeptus Mechanicus hailing from the shrouded Lathe Worlds of the Calixis Sector, the Hesh-pattern M38 MkII was never widely adopted by the Departmento Munitorum due to its temperamental nature, difficult to maintain even by the standards of bolt weaponry. The M38 MkII almost seems as if it was designed to be used by individuals more knowledgeable of firearms than even those august members of the Imperial Guard who wield such weapons. Nevertheless, the Tech-Priests of the Lathes appreciate the weapon’s effectiveness, and do not have the same trouble with its machine spirit as those less attuned to the mysteries of technology. The MkII’s distinctive drum magazine allows for a higher rate of fire than other bolt pistols, but is also prone to more frequent malfunction. A Hesh-pattern Bolt Pistol gains the Unreliable Quality when fired as part of a Semi-Auto Fire Action.",
    "chars": 908,
+   "categories": [
+    {
+     "heading": "BOLT WEAPONS",
+     "page": 113,
+     "text": "Bolt weapons are the chosen arms of many Commissars and other leadership figures within the Imperial Guard, their renowned lethality an unforgettable symbol of the brutal piety that the God-Emperor demands of all Guardsmen—and of the painful penance meted out to those who fail. To use the various bolt weapons listed here, a character must have the Weapon Training (Bolt) Talent."
+    }
+   ],
    "category_heading": "BOLT WEAPONS",
    "category_page": 113,
    "category_text": "Bolt weapons are the chosen arms of many Commissars and other leadership figures within the Imperial Guard, their renowned lethality an unforgettable symbol of the brutal piety that the God-Emperor demands of all Guardsmen—and of the painful penance meted out to those who fail. To use the various bolt weapons listed here, a character must have the Weapon Training (Bolt) Talent."
@@ -106,13 +148,20 @@
    "table_page": 113,
    "section": "Flame Weapons",
    "match": "linked",
-   "category_heading": "FLAME WEAPONS",
-   "category_page": 114,
-   "category_text": "Nothing quite expresses one’s fanatical piety to the God- Emperor of Mankind quite like bathing his foes in ignited prometheum, their echoing screams the last penance they can pay for their transgressions. As such, many representatives of the Adeptus Ministorum, including the Priests who serve alongside some regiments of the Imperial Guard, make frequent use of these weapons. Flame weapons are also particularly valuable for combat in close quarters, such as in dense jungles and urban environments. To use the flame weapon listed here, a character must have the Weapon Training (Flame) Talent.",
+   "categories": [
+    {
+     "heading": "FLAME WEAPONS",
+     "page": 114,
+     "text": "Nothing quite expresses one’s fanatical piety to the God- Emperor of Mankind quite like bathing his foes in ignited prometheum, their echoing screams the last penance they can pay for their transgressions. As such, many representatives of the Adeptus Ministorum, including the Priests who serve alongside some regiments of the Imperial Guard, make frequent use of these weapons. Flame weapons are also particularly valuable for combat in close quarters, such as in dense jungles and urban environments. To use the flame weapon listed here, a character must have the Weapon Training (Flame) Talent."
+    }
+   ],
    "page": 114,
    "heading": "Hades-pattern MkIII Assault Flamer",
    "text": "The Hades-pattern features a long, narrow barrel and nozzle connected by a sturdy cable to a fuel canister worn on the user’s back. This design grants an increased fuel reserve, while keeping the weapon itself light. This makes the Hades a perfect choice for squads requiring high mobility. The Hades’ simple construction has earned it a reputation for reliability and efficiency, and it is a favourite of many light infantry regiments that prefer the speed it allows to raw killing power.",
-   "chars": 489
+   "chars": 489,
+   "category_heading": "FLAME WEAPONS",
+   "category_page": 114,
+   "category_text": "Nothing quite expresses one’s fanatical piety to the God- Emperor of Mankind quite like bathing his foes in ignited prometheum, their echoing screams the last penance they can pay for their transgressions. As such, many representatives of the Adeptus Ministorum, including the Priests who serve alongside some regiments of the Imperial Guard, make frequent use of these weapons. Flame weapons are also particularly valuable for combat in close quarters, such as in dense jungles and urban environments. To use the flame weapon listed here, a character must have the Weapon Training (Flame) Talent."
   },
   {
    "table": 4,
@@ -126,6 +175,13 @@
    "heading": "Blowgun",
    "text": "A simple yet incredibly effective device created in lost and forgotten aeons, a blowgun is little more than a hollow tube through which its wielder can channel his breath to fire a small projectile. The needles fired by a blowgun are typically poisoned, as they are too small to cause significant harm in their own right. Easy to fabricate and easy to conceal, the only real difficulty in acquiring and using a blowgun comes with the poison applied to its tiny missiles.",
    "chars": 470,
+   "categories": [
+    {
+     "heading": "LOW-TECH WEAPONS",
+     "page": 114,
+     "text": "Many regiments make use of one or more low-tech weapons to supplement their various primary weapons. Though these weapons often appear primitive, this frequently belies their usefulness as killing implements on the chaotic battlefields of the 41st Millennium, where technology cannot always be relied upon and availability sometimes takes precedent over raw killing power. To use the various low-tech weapons listed here, a character must have the Weapon Training (Low-Tech) Talent."
+    }
+   ],
    "category_heading": "LOW-TECH WEAPONS",
    "category_page": 114,
    "category_text": "Many regiments make use of one or more low-tech weapons to supplement their various primary weapons. Though these weapons often appear primitive, this frequently belies their usefulness as killing implements on the chaotic battlefields of the 41st Millennium, where technology cannot always be relied upon and availability sometimes takes precedent over raw killing power. To use the various low-tech weapons listed here, a character must have the Weapon Training (Low-Tech) Talent."
@@ -142,6 +198,13 @@
    "heading": "Javelin",
    "text": "Essentially a spear designed to be thrown instead of wielded as a melee weapon, javelins are used by humans on many worlds across the galaxy. Simple in design yet undeniably effective, anyone with appropriate experience can easily craft one of these hunting weapons in the field. Though they can be used as short spears in melee, javelins are not typically designed for use in close quarters, being shorter and lighter than melee spears and thus less suited to this function. If used as a melee weapon, a javelin counts as a spear with the Primitive (7) Quality.",
    "chars": 562,
+   "categories": [
+    {
+     "heading": "LOW-TECH WEAPONS",
+     "page": 114,
+     "text": "Many regiments make use of one or more low-tech weapons to supplement their various primary weapons. Though these weapons often appear primitive, this frequently belies their usefulness as killing implements on the chaotic battlefields of the 41st Millennium, where technology cannot always be relied upon and availability sometimes takes precedent over raw killing power. To use the various low-tech weapons listed here, a character must have the Weapon Training (Low-Tech) Talent."
+    }
+   ],
    "category_heading": "LOW-TECH WEAPONS",
    "category_page": 114,
    "category_text": "Many regiments make use of one or more low-tech weapons to supplement their various primary weapons. Though these weapons often appear primitive, this frequently belies their usefulness as killing implements on the chaotic battlefields of the 41st Millennium, where technology cannot always be relied upon and availability sometimes takes precedent over raw killing power. To use the various low-tech weapons listed here, a character must have the Weapon Training (Low-Tech) Talent."
@@ -154,6 +217,13 @@
    "table_page": 114,
    "section": "Low-tech Weapons",
    "match": null,
+   "categories": [
+    {
+     "heading": "LOW-TECH WEAPONS",
+     "page": 114,
+     "text": "Many regiments make use of one or more low-tech weapons to supplement their various primary weapons. Though these weapons often appear primitive, this frequently belies their usefulness as killing implements on the chaotic battlefields of the 41st Millennium, where technology cannot always be relied upon and availability sometimes takes precedent over raw killing power. To use the various low-tech weapons listed here, a character must have the Weapon Training (Low-Tech) Talent."
+    }
+   ],
    "category_heading": "LOW-TECH WEAPONS",
    "category_page": 114,
    "category_text": "Many regiments make use of one or more low-tech weapons to supplement their various primary weapons. Though these weapons often appear primitive, this frequently belies their usefulness as killing implements on the chaotic battlefields of the 41st Millennium, where technology cannot always be relied upon and availability sometimes takes precedent over raw killing power. To use the various low-tech weapons listed here, a character must have the Weapon Training (Low-Tech) Talent."
@@ -170,6 +240,13 @@
    "heading": "Throwing Knife",
    "text": "Often used by veterans and elite regiments, the simplicity of the throwing knife leads many to underestimate its effectiveness. In the hands of a practiced user, a throwing knife can end the life of an enemy sentry just as quickly as a firearm, and with more subtlety than any silencer can afford. Its light-weight blade and comparatively heavy handle, while ideally suited for its intended purpose, mean that a throwing knife is less useful as a melee weapon. In a pinch, a throwing knife can be used in melee. It counts as a knife with the Unbalanced Quality.",
    "chars": 561,
+   "categories": [
+    {
+     "heading": "LOW-TECH WEAPONS",
+     "page": 114,
+     "text": "Many regiments make use of one or more low-tech weapons to supplement their various primary weapons. Though these weapons often appear primitive, this frequently belies their usefulness as killing implements on the chaotic battlefields of the 41st Millennium, where technology cannot always be relied upon and availability sometimes takes precedent over raw killing power. To use the various low-tech weapons listed here, a character must have the Weapon Training (Low-Tech) Talent."
+    }
+   ],
    "category_heading": "LOW-TECH WEAPONS",
    "category_page": 114,
    "category_text": "Many regiments make use of one or more low-tech weapons to supplement their various primary weapons. Though these weapons often appear primitive, this frequently belies their usefulness as killing implements on the chaotic battlefields of the 41st Millennium, where technology cannot always be relied upon and availability sometimes takes precedent over raw killing power. To use the various low-tech weapons listed here, a character must have the Weapon Training (Low-Tech) Talent."
@@ -182,10 +259,20 @@
    "table_page": 115,
    "section": "Launcher Weapons",
    "match": "linked",
+   "categories": [
+    {
+     "heading": "LAUNCHERS",
+     "page": 115,
+     "text": "Launchers allow Imperial Guard troopers lob explosives at targets outside of their throwing range and sometimes even outside of their line of sight, firing grenades, missiles, and rounds much farther and with a vastly greater degree of accuracy than most Guardsmen could hurl such explosives. These weapons are extremely versatile, and can be loaded with a number of different kinds of ammunition for different situations and targets. Of course, a Guardsman must first procure this appropriate ammunition, which can sometimes be as difficult as securing the launcher itself. To use the various launcher weapons listed here, a character must have the Weapon Training (Launchers) Talent."
+    }
+   ],
    "page": 115,
    "heading": "Accatran MkIX Automatic Mortar",
    "text": "The Accatran-pattern MkIX Automatic Mortar holds a fiveround integral magazine, which can be emptied in a single salvo. Designed for close-range fire support, after setup the MkIX is fired by a remote activation unit with a range of approximately 100 metres, although this can vary based on local conditions and vox interference. One benefit of this mechanism is that the firer can effectively act as his own spotter. When triggered, the user can choose to fire single rounds, as he would with most mortars, or to fire all five rounds in rapid succession, providing an effective, concentrated barrage from a single source.",
-   "chars": 622
+   "chars": 622,
+   "category_heading": "LAUNCHERS",
+   "category_page": 115,
+   "category_text": "Launchers allow Imperial Guard troopers lob explosives at targets outside of their throwing range and sometimes even outside of their line of sight, firing grenades, missiles, and rounds much farther and with a vastly greater degree of accuracy than most Guardsmen could hurl such explosives. These weapons are extremely versatile, and can be loaded with a number of different kinds of ammunition for different situations and targets. Of course, a Guardsman must first procure this appropriate ammunition, which can sometimes be as difficult as securing the launcher itself. To use the various launcher weapons listed here, a character must have the Weapon Training (Launchers) Talent."
   },
   {
    "table": 5,
@@ -195,10 +282,20 @@
    "table_page": 115,
    "section": "Launcher Weapons",
    "match": "linked",
+   "categories": [
+    {
+     "heading": "LAUNCHERS",
+     "page": 115,
+     "text": "Launchers allow Imperial Guard troopers lob explosives at targets outside of their throwing range and sometimes even outside of their line of sight, firing grenades, missiles, and rounds much farther and with a vastly greater degree of accuracy than most Guardsmen could hurl such explosives. These weapons are extremely versatile, and can be loaded with a number of different kinds of ammunition for different situations and targets. Of course, a Guardsman must first procure this appropriate ammunition, which can sometimes be as difficult as securing the launcher itself. To use the various launcher weapons listed here, a character must have the Weapon Training (Launchers) Talent."
+    }
+   ],
    "page": 115,
    "heading": "Voss MkV Automatic Grenade Launcher",
    "text": "Though disliked by some troopers due to its poor accuracy, there is little denying the raw destruction that can be dealt by a Vosspattern MkV. Though similar in appearance to other patterns of grenade launcher incorporating a drum magazine, the Vosspattern revolves much faster, and is capable of firing almost as quickly as the user can pull the trigger. The high rate of fire of the Voss MkV suits it well to drop infantry and other elite regiments, who often lack the numbers of traditional infantry regiments.",
-   "chars": 513
+   "chars": 513,
+   "category_heading": "LAUNCHERS",
+   "category_page": 115,
+   "category_text": "Launchers allow Imperial Guard troopers lob explosives at targets outside of their throwing range and sometimes even outside of their line of sight, firing grenades, missiles, and rounds much farther and with a vastly greater degree of accuracy than most Guardsmen could hurl such explosives. These weapons are extremely versatile, and can be loaded with a number of different kinds of ammunition for different situations and targets. Of course, a Guardsman must first procure this appropriate ammunition, which can sometimes be as difficult as securing the launcher itself. To use the various launcher weapons listed here, a character must have the Weapon Training (Launchers) Talent."
   },
   {
    "table": 5,
@@ -207,7 +304,17 @@
    "kind": "weapon-ranged",
    "table_page": 115,
    "section": "Launcher Weapons",
-   "match": null
+   "match": null,
+   "categories": [
+    {
+     "heading": "LAUNCHERS",
+     "page": 115,
+     "text": "Launchers allow Imperial Guard troopers lob explosives at targets outside of their throwing range and sometimes even outside of their line of sight, firing grenades, missiles, and rounds much farther and with a vastly greater degree of accuracy than most Guardsmen could hurl such explosives. These weapons are extremely versatile, and can be loaded with a number of different kinds of ammunition for different situations and targets. Of course, a Guardsman must first procure this appropriate ammunition, which can sometimes be as difficult as securing the launcher itself. To use the various launcher weapons listed here, a character must have the Weapon Training (Launchers) Talent."
+    }
+   ],
+   "category_heading": "LAUNCHERS",
+   "category_page": 115,
+   "category_text": "Launchers allow Imperial Guard troopers lob explosives at targets outside of their throwing range and sometimes even outside of their line of sight, firing grenades, missiles, and rounds much farther and with a vastly greater degree of accuracy than most Guardsmen could hurl such explosives. These weapons are extremely versatile, and can be loaded with a number of different kinds of ammunition for different situations and targets. Of course, a Guardsman must first procure this appropriate ammunition, which can sometimes be as difficult as securing the launcher itself. To use the various launcher weapons listed here, a character must have the Weapon Training (Launchers) Talent."
   },
   {
    "table": 6,
@@ -221,9 +328,7 @@
    "heading": "Maccabian Frag Grenade",
    "text": "With blessed soil from the Shrine World of Maccabeus Quintus mixed into its payload, these frag grenades are considered holy, and highly sought after by devout Imperial Guardsmen. Unavailable through normal Departmento Munitorum channels, it is usually left to Priests of the Adeptus Ministorum to provide these weapons. While Maccabian frag grenades are most representative of the type, many Guardsmen take soil or fragments of rock and masonry from any shrine world that they defend, that it might be incorporated into their armaments. As such, distribution of these weapons often has a positive effect has on the morale of troops, since they carry with them a part of a sacred place. So that wielder has time to whisper a prayer honouring the Emperor, Maccabeus Quintus, and the Emperor once again, Maccabian frag grenades are traditionally constructed with a three-second fuse. The presence of one or more sacred Maccabian frag grenades in a Squad grants all Squad members a +5 bonus to Willpower Tests to resist the effects of Fear and Pinning. Once the last of these sanctified frag grenades has been used, this bonus is lost. However, if the last grenade is used as part of an attack kills or inflicts Critical Damage upon at least one enemy, the bonus persists until the end of the game session even if all of the grenades have been expended. Maccabian frag grenades are always of Good or Best Craftsmanship.",
    "chars": 1416,
-   "category_heading": "Maccabian Frag Grenade",
-   "category_page": 116,
-   "category_text": "With blessed soil from the Shrine World of Maccabeus Quintus mixed into its payload, these frag grenades are considered holy, and highly sought after by devout Imperial Guardsmen. Unavailable through normal Departmento Munitorum channels, it is usually left to Priests of the Adeptus Ministorum to provide these weapons. While Maccabian frag grenades are most representative of the type, many Guardsmen take soil or fragments of rock and masonry from any shrine world that they defend, that it might be incorporated into their armaments. As such, distribution of these weapons often has a positive effect has on the morale of troops, since they carry with them a part of a sacred place. So that wielder has time to whisper a prayer honouring the Emperor, Maccabeus Quintus, and the Emperor once again, Maccabian frag grenades are traditionally constructed with a three-second fuse. The presence of one or more sacred Maccabian frag grenades in a Squad grants all Squad members a +5 bonus to Willpower Tests to resist the effects of Fear and Pinning. Once the last of these sanctified frag grenades has been used, this bonus is lost. However, if the last grenade is used as part of an attack kills or inflicts Critical Damage upon at least one enemy, the bonus persists until the end of the game session even if all of the grenades have been expended. Maccabian frag grenades are always of Good or Best Craftsmanship."
+   "categories": []
   },
   {
    "table": 6,
@@ -237,9 +342,7 @@
    "heading": "Iron-Eater Grenade",
    "text": "The rare iron-eater grenade houses an incredibly caustic acid, powerful enough to eat through even hardened plasteel in moments. Due to the potency of the acid, no readily available material is strong enough to feasibly house it in the form of a grenade. As such, the iron-eater grenade incorporates a weak grav-generator, which pushes against the acid from all sides, holding it scant millimetres from the grenade casing. Once primed, the user of the grenade has exactly three seconds before the grav-field shuts down, releasing the deadly contents. While very effective when properly employed, the use of an iron-eater grenade requires exact timing. Combined with the relative rarity of the grenade’s components, this difficulty ensures that iron-eaters are seldom employed outside of a few regiments that particularly favour them, such as the Savlar Chem-Dogs and the Ornite Skinners. When an attack roll with an iron-eater grenade results in a Jam, the grenade detonates in the user’s hand on a result of 7, 8, 9, or 10, rather than only on a 10 on the 1d10 roll.",
    "chars": 1067,
-   "category_heading": "Iron-Eater Grenade",
-   "category_page": 116,
-   "category_text": "The rare iron-eater grenade houses an incredibly caustic acid, powerful enough to eat through even hardened plasteel in moments. Due to the potency of the acid, no readily available material is strong enough to feasibly house it in the form of a grenade. As such, the iron-eater grenade incorporates a weak grav-generator, which pushes against the acid from all sides, holding it scant millimetres from the grenade casing. Once primed, the user of the grenade has exactly three seconds before the grav-field shuts down, releasing the deadly contents. While very effective when properly employed, the use of an iron-eater grenade requires exact timing. Combined with the relative rarity of the grenade’s components, this difficulty ensures that iron-eaters are seldom employed outside of a few regiments that particularly favour them, such as the Savlar Chem-Dogs and the Ornite Skinners. When an attack roll with an iron-eater grenade results in a Jam, the grenade detonates in the user’s hand on a result of 7, 8, 9, or 10, rather than only on a 10 on the 1d10 roll."
+   "categories": []
   },
   {
    "table": 6,
@@ -252,7 +355,8 @@
    "page": 116,
    "heading": "Tube Charge",
    "text": "More powerful than a frag grenade and better suited for combat use than the bulky demolition charge, the versatile tube charge, or frag pipe, is used to great effect by many veteran guardsmen. While lacking the range of a grenade or the sheer destructive power of a demolition charge, the tube charge finds a middle ground that appeals to many regiments favouring mobility, stealth, and sabotage tactics. These relatively simple explosives are much easier to acquire—and use—than melta bombs, but can pose a significant threat to light vehicles, as well as infantry. A standard tube charge is armed by ripping off a small patch, which leaves about 5 seconds to detonation. One or more tube charges can be linked to a timer or detonator, which is often done for purposes of sabotage and trap-setting. Setting tube charge requires a Routine (+10) Tech-Use Test. For each additional tube charge, increase the Damage inflicted by the explosion by +2 and the Blast Quality by 1. The weapon profile listed in Table 3–10: Grenades, Missiles, and Rounds represents a single tube charge, but linked charges held in a pack or satchel can be thrown following the rules for Throwing Objects on page 37 of the Only War Core Rulebook.",
-   "chars": 1220
+   "chars": 1220,
+   "categories": []
   },
   {
    "table": 7,
@@ -266,6 +370,13 @@
    "heading": "Chainaxe",
    "text": "Rarely seen amongst the Imperial Guard, but not uncommonly wielded by renegades and traitors, the chainaxe forgoes the defensive capabilities and balance of the chain sword in favour of raw destructive potential. The broad head of a chainaxe, filled with whirring rows of monomolecular-edged teeth, is easily capable of lopping off limbs and splitting open even the strongest body armour. A chainaxe is a one-handed melee weapon, but if its user wields it in two hands, it gains +2 Penetration, loses the Unbalanced Quality, and gains the Unwieldy Quality.",
    "chars": 556,
+   "categories": [
+    {
+     "heading": "CHAIN WEAPONS",
+     "page": 117,
+     "text": "Many Guardsmen are accustomed to the distinctive whirr of a chain weapon, as these devastating weapons are a favourite of many commanders and Commissars alike. While the righteous soldiers of the Imperium wield chain weapons to slaughter the heretic and xenos, mockeries of Imperial chain weapons are often used by vile xenos such as the Orks and Eldar. Even worse are the once-noble chain weapons profaned by the use of traitors and the disciples of the dark Gods. To use the various chain weapons listed here, a character must have the Weapon Training (Chain) Talent."
+    }
+   ],
    "category_heading": "CHAIN WEAPONS",
    "category_page": 117,
    "category_text": "Many Guardsmen are accustomed to the distinctive whirr of a chain weapon, as these devastating weapons are a favourite of many commanders and Commissars alike. While the righteous soldiers of the Imperium wield chain weapons to slaughter the heretic and xenos, mockeries of Imperial chain weapons are often used by vile xenos such as the Orks and Eldar. Even worse are the once-noble chain weapons profaned by the use of traitors and the disciples of the dark Gods. To use the various chain weapons listed here, a character must have the Weapon Training (Chain) Talent."
@@ -282,6 +393,13 @@
    "heading": "Chainflail",
    "text": "Combining the indiscriminate lethality of the chainsword with the savagery of the flail, a chainflail is truly a weapon for one whose faith in the Emperor is unbreakable and unquestioning. A solid grip with a trigger attached by various adamantine cables to a whirring head lined by four parallel rows of voracious teeth, the chainflail reminds all who see it that its wielder’s faith is untainted by the fear of death. A chainflail inflicts Righteous Fury if any of its Damage dice result in a natural 9 or 10. If the wielder of a chainflail fails a Weapon Skill Test with it by a number of Degrees of Failure greater than his Weapon Skill Bonus, he instead resolves the attack as though he had successfully struck himself. This is a two-handed melee weapon.",
    "chars": 759,
+   "categories": [
+    {
+     "heading": "CHAIN WEAPONS",
+     "page": 117,
+     "text": "Many Guardsmen are accustomed to the distinctive whirr of a chain weapon, as these devastating weapons are a favourite of many commanders and Commissars alike. While the righteous soldiers of the Imperium wield chain weapons to slaughter the heretic and xenos, mockeries of Imperial chain weapons are often used by vile xenos such as the Orks and Eldar. Even worse are the once-noble chain weapons profaned by the use of traitors and the disciples of the dark Gods. To use the various chain weapons listed here, a character must have the Weapon Training (Chain) Talent."
+    }
+   ],
    "category_heading": "CHAIN WEAPONS",
    "category_page": 117,
    "category_text": "Many Guardsmen are accustomed to the distinctive whirr of a chain weapon, as these devastating weapons are a favourite of many commanders and Commissars alike. While the righteous soldiers of the Imperium wield chain weapons to slaughter the heretic and xenos, mockeries of Imperial chain weapons are often used by vile xenos such as the Orks and Eldar. Even worse are the once-noble chain weapons profaned by the use of traitors and the disciples of the dark Gods. To use the various chain weapons listed here, a character must have the Weapon Training (Chain) Talent."
@@ -298,6 +416,13 @@
    "heading": "Chain Glaive",
    "text": "Wielded by some members of certain Rough Rider formations, chain glaives are vicious weapons that combine the reach of a pole weapon with the gnashing fury of a chain weapon. These weapons come in a startling variety based on the sundry forge worlds and eras in which they were manufactured, but all are extremely deadly. This is a two-handed melee weapon.",
    "chars": 356,
+   "categories": [
+    {
+     "heading": "CHAIN WEAPONS",
+     "page": 117,
+     "text": "Many Guardsmen are accustomed to the distinctive whirr of a chain weapon, as these devastating weapons are a favourite of many commanders and Commissars alike. While the righteous soldiers of the Imperium wield chain weapons to slaughter the heretic and xenos, mockeries of Imperial chain weapons are often used by vile xenos such as the Orks and Eldar. Even worse are the once-noble chain weapons profaned by the use of traitors and the disciples of the dark Gods. To use the various chain weapons listed here, a character must have the Weapon Training (Chain) Talent."
+    }
+   ],
    "category_heading": "CHAIN WEAPONS",
    "category_page": 117,
    "category_text": "Many Guardsmen are accustomed to the distinctive whirr of a chain weapon, as these devastating weapons are a favourite of many commanders and Commissars alike. While the righteous soldiers of the Imperium wield chain weapons to slaughter the heretic and xenos, mockeries of Imperial chain weapons are often used by vile xenos such as the Orks and Eldar. Even worse are the once-noble chain weapons profaned by the use of traitors and the disciples of the dark Gods. To use the various chain weapons listed here, a character must have the Weapon Training (Chain) Talent."
@@ -314,6 +439,13 @@
    "heading": "Chain Knife",
    "text": "The smallest chain weapon available, at the size of a heavy combat knife, the chain knife’s slight profile belies its lethality. With chain teeth moving at high speed, a mere glancing blow from a chain knife can easily rip a man’s flesh open. A single stabbing wound from a chain knife inflicts massive tissue damage, accomplishing in one blow what would require scores from a traditional dagger, allowing a wielder to literally disembowel a foe with but a single wellplaced thrust. This is a one-handed melee weapon.",
    "chars": 517,
+   "categories": [
+    {
+     "heading": "CHAIN WEAPONS",
+     "page": 117,
+     "text": "Many Guardsmen are accustomed to the distinctive whirr of a chain weapon, as these devastating weapons are a favourite of many commanders and Commissars alike. While the righteous soldiers of the Imperium wield chain weapons to slaughter the heretic and xenos, mockeries of Imperial chain weapons are often used by vile xenos such as the Orks and Eldar. Even worse are the once-noble chain weapons profaned by the use of traitors and the disciples of the dark Gods. To use the various chain weapons listed here, a character must have the Weapon Training (Chain) Talent."
+    }
+   ],
    "category_heading": "CHAIN WEAPONS",
    "category_page": 117,
    "category_text": "Many Guardsmen are accustomed to the distinctive whirr of a chain weapon, as these devastating weapons are a favourite of many commanders and Commissars alike. While the righteous soldiers of the Imperium wield chain weapons to slaughter the heretic and xenos, mockeries of Imperial chain weapons are often used by vile xenos such as the Orks and Eldar. Even worse are the once-noble chain weapons profaned by the use of traitors and the disciples of the dark Gods. To use the various chain weapons listed here, a character must have the Weapon Training (Chain) Talent."
@@ -330,6 +462,13 @@
    "heading": "Cavalry Sabre",
    "text": "Favoured by many Rough Rider sergeants and officers, the cavalry sabre is heavier than most Departmento Munitorumissue power swords, with a broad blade and, consequently, a somewhat larger power field. Though less nimble than its counterparts, the heavy blade is perfectly suited for cutting down enemies while charging by on a swift mount. Those rough riders who are able to acquire a cavalry sabre often carry it as a secondary weapon, switching from their hunting lance if any enemies are left standing after the initial charge. This is a one-handed melee weapon.",
    "chars": 566,
+   "categories": [
+    {
+     "heading": "POWER WEAPONS",
+     "page": 118,
+     "text": "Sheathed in crackling power fields, power weapons combine the characteristics of Mankind’s most revered and ancient weapons with a destructive capacity matched only by the most powerful of ranged weapons. The product of rare technologies, many power weapons are ancient relics, and to wield one is a sure sign of status and influence amongst the Imperial Guard. To use the various power weapons listed here, a character must have the Weapon Training (Power) Talent."
+    }
+   ],
    "category_heading": "POWER WEAPONS",
    "category_page": 118,
    "category_text": "Sheathed in crackling power fields, power weapons combine the characteristics of Mankind’s most revered and ancient weapons with a destructive capacity matched only by the most powerful of ranged weapons. The product of rare technologies, many power weapons are ancient relics, and to wield one is a sure sign of status and influence amongst the Imperial Guard. To use the various power weapons listed here, a character must have the Weapon Training (Power) Talent."
@@ -346,6 +485,13 @@
    "heading": "Power Flail",
    "text": "Like all flails, the power flail is a blunt, jointed apparatus capable of inflicting significant harm upon anyone unfortunate enough to be within its arc even without its power field. With the seething power field activated, however, it is a true instrument of destruction, shattering armour and defences with a crushing, inexorable swing. This is a two-handed melee weapon.",
    "chars": 374,
+   "categories": [
+    {
+     "heading": "POWER WEAPONS",
+     "page": 118,
+     "text": "Sheathed in crackling power fields, power weapons combine the characteristics of Mankind’s most revered and ancient weapons with a destructive capacity matched only by the most powerful of ranged weapons. The product of rare technologies, many power weapons are ancient relics, and to wield one is a sure sign of status and influence amongst the Imperial Guard. To use the various power weapons listed here, a character must have the Weapon Training (Power) Talent."
+    }
+   ],
    "category_heading": "POWER WEAPONS",
    "category_page": 118,
    "category_text": "Sheathed in crackling power fields, power weapons combine the characteristics of Mankind’s most revered and ancient weapons with a destructive capacity matched only by the most powerful of ranged weapons. The product of rare technologies, many power weapons are ancient relics, and to wield one is a sure sign of status and influence amongst the Imperial Guard. To use the various power weapons listed here, a character must have the Weapon Training (Power) Talent."
@@ -362,6 +508,13 @@
    "heading": "Power Spear",
    "text": "Throughout history, the spear has consistently proven itself a deadly and efficient weapon, and the Imperium of Mankind honours its legacy of bloodshed through various creations such as the explosive-tipped hunting lance and the power spear. Officers in certain Rough Rider regiments prefer to wield power spears over weapons like cavalry sabres, or even wield them as a secondary weapon for use after a hunting lance charge. This is a one-handed melee weapon.",
    "chars": 460,
+   "categories": [
+    {
+     "heading": "POWER WEAPONS",
+     "page": 118,
+     "text": "Sheathed in crackling power fields, power weapons combine the characteristics of Mankind’s most revered and ancient weapons with a destructive capacity matched only by the most powerful of ranged weapons. The product of rare technologies, many power weapons are ancient relics, and to wield one is a sure sign of status and influence amongst the Imperial Guard. To use the various power weapons listed here, a character must have the Weapon Training (Power) Talent."
+    }
+   ],
    "category_heading": "POWER WEAPONS",
    "category_page": 118,
    "category_text": "Sheathed in crackling power fields, power weapons combine the characteristics of Mankind’s most revered and ancient weapons with a destructive capacity matched only by the most powerful of ranged weapons. The product of rare technologies, many power weapons are ancient relics, and to wield one is a sure sign of status and influence amongst the Imperial Guard. To use the various power weapons listed here, a character must have the Weapon Training (Power) Talent."
@@ -378,6 +531,13 @@
    "heading": "Force Axe",
    "text": "Even rarer than the force staves and swords that are sometimes granted to Primaris Psykers, force axes are more commonly seen amongst the Librarians of the Adeptus Astartes, whose power armour and superhuman physiques allow them to wade through the enemy with little concern for their own safety. Nonetheless, some Imperial Guard psykers prefer these specialised variants of the force weapon for its imposing looks and deadly potential. A force axe trades the defensive capabilities of a stave or sword for an increased capacity for damage. These intimidating weapons are able to hack deep into flesh and armour and to sever limbs even before a psyker channels his killing will through the blade. This is a onehanded melee weapon.",
    "chars": 730,
+   "categories": [
+    {
+     "heading": "FORCE WEAPONS",
+     "page": 118,
+     "text": "Force weapons are not so much manufactured as crafted. Each incorporates rare psycho-active materials and is the result of arcane sciences, all but lost to Mankind. Many are relics of a bygone era, and the construction of a new force weapon is a feat not to be entered into lightly. For a sanctioned psyker in service of the Imperial Guard to be granted the use of a force weapon is a great honour, one that places high expectations on the bearer of the weapon. To use the various force weapons listed here, a character must have the Weapon Training (Force) Talent."
+    }
+   ],
    "category_heading": "FORCE WEAPONS",
    "category_page": 118,
    "category_text": "Force weapons are not so much manufactured as crafted. Each incorporates rare psycho-active materials and is the result of arcane sciences, all but lost to Mankind. Many are relics of a bygone era, and the construction of a new force weapon is a feat not to be entered into lightly. For a sanctioned psyker in service of the Imperial Guard to be granted the use of a force weapon is a great honour, one that places high expectations on the bearer of the weapon. To use the various force weapons listed here, a character must have the Weapon Training (Force) Talent."
@@ -394,6 +554,13 @@
    "heading": "Force Dagger",
    "text": "Force daggers operate on much the same principle as all force blades, but on a smaller scale. Though they lack the reach of a sword, axe, or spear, they are preferable for certain kinds of close-quarters encounters in which swinging weapons with wider arcs becomes difficult. Force daggers are also more concealable, thanks to their shorter blades. This is a onehanded melee weapon.",
    "chars": 382,
+   "categories": [
+    {
+     "heading": "FORCE WEAPONS",
+     "page": 118,
+     "text": "Force weapons are not so much manufactured as crafted. Each incorporates rare psycho-active materials and is the result of arcane sciences, all but lost to Mankind. Many are relics of a bygone era, and the construction of a new force weapon is a feat not to be entered into lightly. For a sanctioned psyker in service of the Imperial Guard to be granted the use of a force weapon is a great honour, one that places high expectations on the bearer of the weapon. To use the various force weapons listed here, a character must have the Weapon Training (Force) Talent."
+    }
+   ],
    "category_heading": "FORCE WEAPONS",
    "category_page": 118,
    "category_text": "Force weapons are not so much manufactured as crafted. Each incorporates rare psycho-active materials and is the result of arcane sciences, all but lost to Mankind. Many are relics of a bygone era, and the construction of a new force weapon is a feat not to be entered into lightly. For a sanctioned psyker in service of the Imperial Guard to be granted the use of a force weapon is a great honour, one that places high expectations on the bearer of the weapon. To use the various force weapons listed here, a character must have the Weapon Training (Force) Talent."
@@ -410,6 +577,13 @@
    "heading": "Command Baton",
    "text": "Sometimes wielded by officers as a display of authority, the command baton also serves as both a tool of discipline and a battlefield weapon. The head of a command baton is decorative and often ornate, with skulls, aquilas, or the winged skull of the Imperial Guard’s popular iconography. With the press of a rune, this decorative headpiece is charged with crackling energy, delivering punishing shocks to the enemies of the Emperor, or insubordinate Guardsmen. This is a one-handed melee weapon.",
    "chars": 496,
+   "categories": [
+    {
+     "heading": "POWER WEAPONS",
+     "page": 118,
+     "text": "Sheathed in crackling power fields, power weapons combine the characteristics of Mankind’s most revered and ancient weapons with a destructive capacity matched only by the most powerful of ranged weapons. The product of rare technologies, many power weapons are ancient relics, and to wield one is a sure sign of status and influence amongst the Imperial Guard. To use the various power weapons listed here, a character must have the Weapon Training (Power) Talent."
+    }
+   ],
    "category_heading": "POWER WEAPONS",
    "category_page": 118,
    "category_text": "Sheathed in crackling power fields, power weapons combine the characteristics of Mankind’s most revered and ancient weapons with a destructive capacity matched only by the most powerful of ranged weapons. The product of rare technologies, many power weapons are ancient relics, and to wield one is a sure sign of status and influence amongst the Imperial Guard. To use the various power weapons listed here, a character must have the Weapon Training (Power) Talent."
@@ -426,9 +600,21 @@
    "heading": "Shock Glove",
    "text": "Shock gloves are a range of devices that fit over one’s hands and allow a person to electrify others with a mere touch. They run the gamut from bulky and obvious machines that glow ominously and occasionally spew forth clouds of smoke or steam to subtle micro-weave circuits hidden in seemingly innocuous fabric, depending on the specifics of their manufacture and purpose. Though rarely assigned to Imperial Guardsmen, shock gloves are occasionally used on the battlefields of the Spinward Front. Certain officers from the Scintillan Fusiliers like to wear the more elegant sorts of these contraptions, which allow them dispense a powerful blow that disorients all but the most resilient of foes without even drawing a weapon. A shock glove is a one-handed weapon. A character can use a hand wearing a shock glove as normal to interact and hold items, but cannot hold anything in that hand while attacking with the shock glove.",
    "chars": 928,
-   "category_heading": "SHOCK WEAPONS",
-   "category_page": 119,
-   "category_text": "Shock weapons are equipped with a low-power generator that electrifies the weapon. Though to the untrained eye, the power pack and wiring of a shock weapon may resemble that of a power weapon, it is a very different, and much more common, technology. Unlike the devastating ability of power weapons to sunder armour and flesh, a shock weapon delivers a highvoltage current which, while not deadly in and of itself, as able to subdue a target. The brutality of Imperial justice, however, means that the heavy pummelling often delivered with shock weapons is enough to prove fatal, regardless. It is no different within the ranks of the Imperial Guard. To use the various shock weapons listed here, a character must have the Weapon Training (Shock) Talent."
+   "categories": [
+    {
+     "heading": "POWER WEAPONS",
+     "page": 118,
+     "text": "Sheathed in crackling power fields, power weapons combine the characteristics of Mankind’s most revered and ancient weapons with a destructive capacity matched only by the most powerful of ranged weapons. The product of rare technologies, many power weapons are ancient relics, and to wield one is a sure sign of status and influence amongst the Imperial Guard. To use the various power weapons listed here, a character must have the Weapon Training (Power) Talent."
+    },
+    {
+     "heading": "SHOCK WEAPONS",
+     "page": 119,
+     "text": "Shock weapons are equipped with a low-power generator that electrifies the weapon. Though to the untrained eye, the power pack and wiring of a shock weapon may resemble that of a power weapon, it is a very different, and much more common, technology. Unlike the devastating ability of power weapons to sunder armour and flesh, a shock weapon delivers a highvoltage current which, while not deadly in and of itself, as able to subdue a target. The brutality of Imperial justice, however, means that the heavy pummelling often delivered with shock weapons is enough to prove fatal, regardless. It is no different within the ranks of the Imperial Guard. To use the various shock weapons listed here, a character must have the Weapon Training (Shock) Talent."
+    }
+   ],
+   "category_heading": "POWER WEAPONS",
+   "category_page": 118,
+   "category_text": "Sheathed in crackling power fields, power weapons combine the characteristics of Mankind’s most revered and ancient weapons with a destructive capacity matched only by the most powerful of ranged weapons. The product of rare technologies, many power weapons are ancient relics, and to wield one is a sure sign of status and influence amongst the Imperial Guard. To use the various power weapons listed here, a character must have the Weapon Training (Power) Talent."
   },
   {
    "table": 10,
@@ -442,6 +628,13 @@
    "heading": "Suppression Shield",
    "text": "Though more commonly associated with the grim lawmen of the Adeptus Arbites, suppression shields are sometimes used by Imperial Guard forces engaged long-term in house-tohouse city-fighting operations. A heavy slab of ceramite, the defensive properties of the suppression shield are obvious. The defining characteristic of a suppression shield, however, is the powerful shock plate that allows the wielder to subdue an opponent in melee. Some models also feature a weapon lock in the upper corner, allowing the wielder to stabilise and fire a lasgun or shotgun while wielding the suppression shield. Taken together, these properties make the suppression shield ideal for combating renegades and traitors in the confines of a hab or the ruins of an Imperial city. The disadvantage of a suppression shield is that its shock generator requires a few moments to recharge after expending its energy. This means that an unsupported guardsman can be effectively overwhelmed in melee combat, providing the foe can sacrifice a few combatants in order to get close. When its Recharge Quality causes it to lose power temporarily, or if it becomes unpowered for any other reason, a suppression shield can still be used as a weapon, but uses the profile for a normal shield (see page 185 of the Only War Core Rulebook). A suppression shield is a one-handed weapon, and grants +4 APs to that arm and the wielder’s torso. Good and Best Craftsmanship suppression shields have a weapon lock that lets the wielder brace a rifle against the edge of the shield. A character wielding a suppression shield with a weapon lock can wield a single Basic weapon in his other hand without the normal penalty for using a Basic weapon one-handed.",
    "chars": 1716,
+   "categories": [
+    {
+     "heading": "POWER WEAPONS",
+     "page": 118,
+     "text": "Sheathed in crackling power fields, power weapons combine the characteristics of Mankind’s most revered and ancient weapons with a destructive capacity matched only by the most powerful of ranged weapons. The product of rare technologies, many power weapons are ancient relics, and to wield one is a sure sign of status and influence amongst the Imperial Guard. To use the various power weapons listed here, a character must have the Weapon Training (Power) Talent."
+    }
+   ],
    "category_heading": "POWER WEAPONS",
    "category_page": 118,
    "category_text": "Sheathed in crackling power fields, power weapons combine the characteristics of Mankind’s most revered and ancient weapons with a destructive capacity matched only by the most powerful of ranged weapons. The product of rare technologies, many power weapons are ancient relics, and to wield one is a sure sign of status and influence amongst the Imperial Guard. To use the various power weapons listed here, a character must have the Weapon Training (Power) Talent."
@@ -458,6 +651,13 @@
    "heading": "Axe",
    "text": "Despite the efforts of the Departmento Munitorum, regiments raised from Feral Worlds are often slow to adapt to the use of lasguns and other advanced weapons, preferring those with which they are familiar. In some cases, such regiments may be provided with carbon alloy versions of their preferred weapons; others simply continue to use the primitive weapons of their home world. For such barbarians and feral worlders, axes are oft-used weapons, as they are easier to forge than a sword and highly dangerous in the hands of a strong warrior. This is a one-handed melee weapon.",
    "chars": 577,
+   "categories": [
+    {
+     "heading": "POWER WEAPONS",
+     "page": 118,
+     "text": "Sheathed in crackling power fields, power weapons combine the characteristics of Mankind’s most revered and ancient weapons with a destructive capacity matched only by the most powerful of ranged weapons. The product of rare technologies, many power weapons are ancient relics, and to wield one is a sure sign of status and influence amongst the Imperial Guard. To use the various power weapons listed here, a character must have the Weapon Training (Power) Talent."
+    }
+   ],
    "category_heading": "POWER WEAPONS",
    "category_page": 118,
    "category_text": "Sheathed in crackling power fields, power weapons combine the characteristics of Mankind’s most revered and ancient weapons with a destructive capacity matched only by the most powerful of ranged weapons. The product of rare technologies, many power weapons are ancient relics, and to wield one is a sure sign of status and influence amongst the Imperial Guard. To use the various power weapons listed here, a character must have the Weapon Training (Power) Talent."
@@ -474,6 +674,13 @@
    "heading": "Cavalry Spear",
    "text": "A heavy weapon designed for use as part of a mounted charge, these weapons are used by certain Rough Rider regiments that eschew the traditional hunting lances, preferring something they can use multiple times over the course of an extended encounter. This is a one-handed melee weapon. When it is used for an attack as part of a mounted character’s Crushing Charge Mounted Special Action (see Mounted Combat on page 132), a cavalry spear gains the Proven (4) Quality.",
    "chars": 468,
+   "categories": [
+    {
+     "heading": "POWER WEAPONS",
+     "page": 118,
+     "text": "Sheathed in crackling power fields, power weapons combine the characteristics of Mankind’s most revered and ancient weapons with a destructive capacity matched only by the most powerful of ranged weapons. The product of rare technologies, many power weapons are ancient relics, and to wield one is a sure sign of status and influence amongst the Imperial Guard. To use the various power weapons listed here, a character must have the Weapon Training (Power) Talent."
+    }
+   ],
    "category_heading": "POWER WEAPONS",
    "category_page": 118,
    "category_text": "Sheathed in crackling power fields, power weapons combine the characteristics of Mankind’s most revered and ancient weapons with a destructive capacity matched only by the most powerful of ranged weapons. The product of rare technologies, many power weapons are ancient relics, and to wield one is a sure sign of status and influence amongst the Imperial Guard. To use the various power weapons listed here, a character must have the Weapon Training (Power) Talent."
@@ -490,6 +697,13 @@
    "heading": "Warknife",
    "text": "While the Departmento Munitorum takes every measure to ensure compatibility of weapons, ammunition, and equipment, this proves quite infeasible in many cases. The Munitorum requirements for the knife included in a standard kit are broad enough that these weapons often reflect the culture of a regiment’s home world to a greater extent than more technologically advanced gear. Many regiments from feral worlds, death worlds, and other brutal home worlds favour a heavier, broader, or longer blade than more “civilised” worlds. Generically known as warknives or combat knives, some regiments are particularly known for these weapons, as in the case of the Devil’s Fang wielded by the jungle fighters of Catachan, or the “threshers” of the Mortressan Scythewind. This is a one-handed melee weapon.",
    "chars": 795,
+   "categories": [
+    {
+     "heading": "POWER WEAPONS",
+     "page": 118,
+     "text": "Sheathed in crackling power fields, power weapons combine the characteristics of Mankind’s most revered and ancient weapons with a destructive capacity matched only by the most powerful of ranged weapons. The product of rare technologies, many power weapons are ancient relics, and to wield one is a sure sign of status and influence amongst the Imperial Guard. To use the various power weapons listed here, a character must have the Weapon Training (Power) Talent."
+    }
+   ],
    "category_heading": "POWER WEAPONS",
    "category_page": 118,
    "category_text": "Sheathed in crackling power fields, power weapons combine the characteristics of Mankind’s most revered and ancient weapons with a destructive capacity matched only by the most powerful of ranged weapons. The product of rare technologies, many power weapons are ancient relics, and to wield one is a sure sign of status and influence amongst the Imperial Guard. To use the various power weapons listed here, a character must have the Weapon Training (Power) Talent."
@@ -506,6 +720,13 @@
    "heading": "Flail",
    "text": "Brutal weapons designed to maximise the strength of their wielder’s swing, flails consist of a heavy head linked to a handle by a hinge or, in some particularly unpleasant variants, a section of rope, chain, or woven filament. This is a twohanded melee weapon.",
    "chars": 260,
+   "categories": [
+    {
+     "heading": "POWER WEAPONS",
+     "page": 118,
+     "text": "Sheathed in crackling power fields, power weapons combine the characteristics of Mankind’s most revered and ancient weapons with a destructive capacity matched only by the most powerful of ranged weapons. The product of rare technologies, many power weapons are ancient relics, and to wield one is a sure sign of status and influence amongst the Imperial Guard. To use the various power weapons listed here, a character must have the Weapon Training (Power) Talent."
+    }
+   ],
    "category_heading": "POWER WEAPONS",
    "category_page": 118,
    "category_text": "Sheathed in crackling power fields, power weapons combine the characteristics of Mankind’s most revered and ancient weapons with a destructive capacity matched only by the most powerful of ranged weapons. The product of rare technologies, many power weapons are ancient relics, and to wield one is a sure sign of status and influence amongst the Imperial Guard. To use the various power weapons listed here, a character must have the Weapon Training (Power) Talent."
@@ -522,9 +743,7 @@
    "heading": "Inferno Tip",
    "text": "The psychological effects of a cavalry charge are often as great as the physical damage inflicted. The sight of mounted warriors smashing into their lines and running infantry down can break the morale of an enemy force even when tanks and heavy weapons fail. This is doubly true when the charging cavalry leave a trail of flaming devastation in their wake, the raging inferno causing additional casualties amongst the panicking foe. The hunting lance inferno tip consists of a broad, blunt head, designed to impact as much surface area of the target as possible, rather than to puncture armour. When the lance impacts a target, promethium canisters affixed below the blade expel their contents in a burst of white-hot flame. Usually, inferno tips are designed to break away on impact, leaving the enemy to contend with the burning fuel canister. Though their effects can frighten more skittish mounts, the utter terror they inflict on most enemies makes them more than worth the risks that accompany their use.",
    "chars": 1011,
-   "category_heading": "Hunting Lance Tips",
-   "category_page": 120,
-   "category_text": "While hunting lances are, by far, most commonly fitted with a powerful explosive charge, many variants have been implemented over the millennia. Often, this is due to some quirk of a regiment’s home world, or, more rarely, the rediscovery of a lost weapon pattern by a forge world. A hunting lance may be equipped with any of the alternate tips detailed in this section, replacing the standard weapon profile given on page 185 of the Only War Core Rulebook with that for the new charge, as listed on Table 3–15: Hunting Lance Tips. For purposes of Logistics Tests, a hunting lance’s availability is based on that of its tip (after all, without the tip a hunting lance is little more than a haft of wood or alloy). Unless otherwise noted, alternate hunting lance tips are good for only a single use, just as with the standard hunting lance charge. To use the various hunting lance tips listed here, a character must have the Weapon Training (Low-Tech) Talent."
+   "categories": []
   },
   {
    "table": 12,
@@ -538,9 +757,7 @@
    "heading": "Krak Tip",
    "text": "Consisting of a shaped charge similar to that of a krak grenade, a hunting lance krak tip explodes with even more devastating effect than the standard hunting lance charge, making its use preferable against resilient enemies such as Orks. The additional weight of the dense explosives and the irregular, rounded shape make a hunting lance armed with a krak tip somewhat less well-balanced than one equipped with a standard charge. Consequently, some of the more traditional Rough Rider regiments look down on their use.",
    "chars": 519,
-   "category_heading": "Hunting Lance Tips",
-   "category_page": 120,
-   "category_text": "While hunting lances are, by far, most commonly fitted with a powerful explosive charge, many variants have been implemented over the millennia. Often, this is due to some quirk of a regiment’s home world, or, more rarely, the rediscovery of a lost weapon pattern by a forge world. A hunting lance may be equipped with any of the alternate tips detailed in this section, replacing the standard weapon profile given on page 185 of the Only War Core Rulebook with that for the new charge, as listed on Table 3–15: Hunting Lance Tips. For purposes of Logistics Tests, a hunting lance’s availability is based on that of its tip (after all, without the tip a hunting lance is little more than a haft of wood or alloy). Unless otherwise noted, alternate hunting lance tips are good for only a single use, just as with the standard hunting lance charge. To use the various hunting lance tips listed here, a character must have the Weapon Training (Low-Tech) Talent."
+   "categories": []
   },
   {
    "table": 12,
@@ -554,9 +771,7 @@
    "heading": "Melta Tip",
    "text": "Most enemies would not expect that their heavy vehicles would be targeted by cavalry, giving an edge to Rough Rider squads equipped with melta-tipped hunting lances. Nevertheless, making a frontal charge against enemy armour is dangerous at best, and regiments that employ melta tips have a reputation for reckless behaviour and suicide missions. While incredibly devastating to armoured targets, melta tips are extremely heavy, and while this is not a problem when used against tanks or fortifications, they are ill-suited to use against smaller or more agile targets. Attacks with a melta tip suffer a –10 penalty.",
    "chars": 616,
-   "category_heading": "Hunting Lance Tips",
-   "category_page": 120,
-   "category_text": "While hunting lances are, by far, most commonly fitted with a powerful explosive charge, many variants have been implemented over the millennia. Often, this is due to some quirk of a regiment’s home world, or, more rarely, the rediscovery of a lost weapon pattern by a forge world. A hunting lance may be equipped with any of the alternate tips detailed in this section, replacing the standard weapon profile given on page 185 of the Only War Core Rulebook with that for the new charge, as listed on Table 3–15: Hunting Lance Tips. For purposes of Logistics Tests, a hunting lance’s availability is based on that of its tip (after all, without the tip a hunting lance is little more than a haft of wood or alloy). Unless otherwise noted, alternate hunting lance tips are good for only a single use, just as with the standard hunting lance charge. To use the various hunting lance tips listed here, a character must have the Weapon Training (Low-Tech) Talent."
+   "categories": []
   },
   {
    "table": 12,
@@ -570,9 +785,7 @@
    "heading": "Plasma Tip",
    "text": "Only employed in dire circumstances, and only by regiments hailing from worlds with deep ties to the Adeptus Mechanicus, the plasma tip is as rare as it is dangerous. When a hunting lance plasma tip impacts a target, it triggers a containment breach of the volatile energies stored within. As with all plasma weapons, to be granted the use of a plasma tip is something of a dubious honour. Plasma tips are dangerous to wield at best and considered somewhat suicidal at worst. Wielders must take care to direct their mount away as they strike, lest they be caught by the exploding energies of the plasma charge. The risk is deemed acceptable due to the plasma tip’s effectiveness against targets so tough or heavily armoured that even the krak tip is insufficient.",
    "chars": 763,
-   "category_heading": "Hunting Lance Tips",
-   "category_page": 120,
-   "category_text": "While hunting lances are, by far, most commonly fitted with a powerful explosive charge, many variants have been implemented over the millennia. Often, this is due to some quirk of a regiment’s home world, or, more rarely, the rediscovery of a lost weapon pattern by a forge world. A hunting lance may be equipped with any of the alternate tips detailed in this section, replacing the standard weapon profile given on page 185 of the Only War Core Rulebook with that for the new charge, as listed on Table 3–15: Hunting Lance Tips. For purposes of Logistics Tests, a hunting lance’s availability is based on that of its tip (after all, without the tip a hunting lance is little more than a haft of wood or alloy). Unless otherwise noted, alternate hunting lance tips are good for only a single use, just as with the standard hunting lance charge. To use the various hunting lance tips listed here, a character must have the Weapon Training (Low-Tech) Talent."
+   "categories": []
   },
   {
    "table": 12,
@@ -586,9 +799,7 @@
    "heading": "Poison Tip",
    "text": "Some xenos monstrosities that the Imperial Guard must face are so unnaturally resilient that even the explosive tip of a hunting lance is insufficient to incapacitate them on the charge. Against such foes, the virulent toxins of a poison tip can prove more effective. When necessary, a Magos Biologis can tailor the toxic payload to a particular creature, ensuring that even a minor flesh wound brings swift death to the abomination.",
    "chars": 433,
-   "category_heading": "Hunting Lance Tips",
-   "category_page": 120,
-   "category_text": "While hunting lances are, by far, most commonly fitted with a powerful explosive charge, many variants have been implemented over the millennia. Often, this is due to some quirk of a regiment’s home world, or, more rarely, the rediscovery of a lost weapon pattern by a forge world. A hunting lance may be equipped with any of the alternate tips detailed in this section, replacing the standard weapon profile given on page 185 of the Only War Core Rulebook with that for the new charge, as listed on Table 3–15: Hunting Lance Tips. For purposes of Logistics Tests, a hunting lance’s availability is based on that of its tip (after all, without the tip a hunting lance is little more than a haft of wood or alloy). Unless otherwise noted, alternate hunting lance tips are good for only a single use, just as with the standard hunting lance charge. To use the various hunting lance tips listed here, a character must have the Weapon Training (Low-Tech) Talent."
+   "categories": []
   },
   {
    "table": 12,
@@ -602,9 +813,16 @@
    "heading": "Shock Tip",
    "text": "While unusual, there are situations in which the Imperial Guard seeks to take prisoners, be they xenos specimens for study by the Mechanicus or traitors possessing vital intelligence. Fast-moving cavalry armed with shock-tipped hunting lances provide an excellent means for subduing dangerous, highpriority targets. The hunting lance shock tip utilises the same technology as other shock weapons, discharging a powerful jolt of electricity on impact, in order to incapacitate a target. Unlike other hunting lance tips, a shock tip is not destroyed when used, but temporarily expends its store of energy. While the tip is inactive due to the Recharge Quality, a hunting lance with a shock tip counts as a cavalry spear (see page 119). Use of a hunting lance shock tip requires both the Weapon Training (Low Tech) and Weapon Training (Shock) Talents.",
    "chars": 848,
-   "category_heading": "Hunting Lance Tips",
-   "category_page": 120,
-   "category_text": "While hunting lances are, by far, most commonly fitted with a powerful explosive charge, many variants have been implemented over the millennia. Often, this is due to some quirk of a regiment’s home world, or, more rarely, the rediscovery of a lost weapon pattern by a forge world. A hunting lance may be equipped with any of the alternate tips detailed in this section, replacing the standard weapon profile given on page 185 of the Only War Core Rulebook with that for the new charge, as listed on Table 3–15: Hunting Lance Tips. For purposes of Logistics Tests, a hunting lance’s availability is based on that of its tip (after all, without the tip a hunting lance is little more than a haft of wood or alloy). Unless otherwise noted, alternate hunting lance tips are good for only a single use, just as with the standard hunting lance charge. To use the various hunting lance tips listed here, a character must have the Weapon Training (Low-Tech) Talent."
+   "categories": [
+    {
+     "heading": "SHOCK WEAPONS",
+     "page": 119,
+     "text": "Shock weapons are equipped with a low-power generator that electrifies the weapon. Though to the untrained eye, the power pack and wiring of a shock weapon may resemble that of a power weapon, it is a very different, and much more common, technology. Unlike the devastating ability of power weapons to sunder armour and flesh, a shock weapon delivers a highvoltage current which, while not deadly in and of itself, as able to subdue a target. The brutality of Imperial justice, however, means that the heavy pummelling often delivered with shock weapons is enough to prove fatal, regardless. It is no different within the ranks of the Imperial Guard. To use the various shock weapons listed here, a character must have the Weapon Training (Shock) Talent."
+    }
+   ],
+   "category_heading": "SHOCK WEAPONS",
+   "category_page": 119,
+   "category_text": "Shock weapons are equipped with a low-power generator that electrifies the weapon. Though to the untrained eye, the power pack and wiring of a shock weapon may resemble that of a power weapon, it is a very different, and much more common, technology. Unlike the devastating ability of power weapons to sunder armour and flesh, a shock weapon delivers a highvoltage current which, while not deadly in and of itself, as able to subdue a target. The brutality of Imperial justice, however, means that the heavy pummelling often delivered with shock weapons is enough to prove fatal, regardless. It is no different within the ranks of the Imperial Guard. To use the various shock weapons listed here, a character must have the Weapon Training (Shock) Talent."
   },
   {
    "table": 13,
@@ -617,7 +835,8 @@
    "page": 122,
    "heading": "Auxiliary Shotgun",
    "text": "A cut-down shotgun holding a single cartridge can be affixed to a lasgun or similar weapon, which the user can fire instead of the primary weapon. These upgrades are particularly favoured for city fighting, where the additional closerange stopping power is invaluable when encountering an unexpected enemy at close-quarters. The added weight and cumbersome nature of an auxiliary shotgun are considered well worth it in such conditions, where long-range fire fights are comparatively rare. The auxiliary shotgun can be fired instead of shooting with the weapon as normal (but both cannot be fired in the same turn), with the profile of a shotgun with a Clip of 1 (see page 174 of the Only War Core Rulebook). Upgrades: Any Basic Las, Solid Projectile, or Bolt Weapon.",
-   "chars": 767
+   "chars": 767,
+   "categories": []
   },
   {
    "table": 13,
@@ -630,7 +849,8 @@
    "page": 122,
    "heading": "Chain Attachment",
    "text": "Many Imperial Guard regiments are trained to affix their standard issue combat knives to their lasguns as bayonets. Some veteran formations and particularly well-equipped regiments are able to mount chain-blades on their primary weapon, allowing them to be used in close combat with nearly the effectiveness of a chainsword, without requiring the user to switch weapons. This extra moment can make all the difference in desperate close-quarters combat. A weapon with a chain attachment can be used in close combat with the profile of a chain knife (see page 116). Upgrades: Any Basic weapon.",
-   "chars": 591
+   "chars": 591,
+   "categories": []
   },
   {
    "table": 13,
@@ -643,7 +863,8 @@
    "page": 122,
    "heading": "Extended Magazine",
    "text": "Preferred by some for their visceral recoil, intimidating sound, and ammunition options, solid projectile weapons are ever at a disadvantage to las weapons in the issue of ammunition capacity. This can be partially remedied by the use of an extended magazine, which, while increasing the weight and possibly throwing off the balance of a gun, requires the user to reload less frequently. Solid projectile weapons are already seldom issued to the Imperial Guard. As such, few regiments have cause to use extended magazines, and so, these deceptively basic upgrades are in fact quite amongst the forces of the Imperial Guard. A weapon with an extended magazine increases its Clip Size by half and increases its weight by one quarter. Upgrades: Autopistol, stub automatic, autogun, or shotgun.",
-   "chars": 790
+   "chars": 790,
+   "categories": []
   },
   {
    "table": 13,
@@ -656,7 +877,8 @@
    "page": 122,
    "heading": "Gun Carriage",
    "text": "Usually paired with a gun shield, a gun carriage provides a wheeled platform for moving the weapon and stable bracing for firing. A character who has mounted a heavy weapon on a gun carriage need not heft it, allowing him to reposition it more easily. As a Half Action, a character can “lock” a Heavy weapon into a gun carriage (or remove it from the gun carriage). While it is “locked” in, it has a 45-degree firing arc and counts as being Braced. A Player Character or Comrade can move the gun carriage with him as part of any Full Move Action, but may not make Reactions in any Round in which he does so. Upgrades: Any Heavy Las, Solid Projectile, Bolter, Melta, or Launcher weapon.",
-   "chars": 685
+   "chars": 685,
+   "categories": []
   },
   {
    "table": 13,
@@ -669,7 +891,8 @@
    "page": 122,
    "heading": "Gun Shield",
    "text": "Heavy weapons teams are often integral to a commander’s battle plans, as outside of battle tanks and artillery, only they have the firepower to threaten some of the vehicles and alien monstrosities faced by the Imperial Guard. Lacking the mobility of other infantry, some regiments defend their heavy weapons with heavy plasteel shields mounted atop and around their guns. Due to the added weight, the shield must be paired with a gun carriage in order for the heavy weapon team to have any mobility whatsoever. A gun shield provides 4 APs of Cover to the gunner and up to one other individual entrenched behind it. Upgrades: Any Heavy Las, Solid Projectile, Bolter, Melta, or Launcher weapon.",
-   "chars": 693
+   "chars": 693,
+   "categories": []
   },
   {
    "table": 13,
@@ -682,7 +905,8 @@
    "page": 122,
    "heading": "Grapnel Mounting",
    "text": "Grapnels are an incredibly useful tool, allowing soldiers to climb sheer surfaces or descend long drops safely, alongside countless other uses on the battlefield. Some Guardsmen take this to heart, even mounting them on their weapons so as not to have to carry a separate device. A weapon with a grapnel mounting counts as being a grapnel and line (see page 201 of the Only War Core Rulebook) in addition to being a weapon. Upgrades: Any Basic or Pistol weapon.",
-   "chars": 461
+   "chars": 461,
+   "categories": []
   },
   {
    "table": 13,
@@ -695,7 +919,8 @@
    "page": 123,
    "heading": "Spoor Targeter",
    "text": "Reserved only for elite forces, these archeotech miracles contain sophisticated spoor-sniffers and micro-cogitators linked directly to the attached weapon. These systems inhibit the gun from firing when pointed directly at someone recognised by the micro-cogitators as an ally, making it nigh impossible for the user to shoot his comrades in the swirling confusion of combat, barring an unfortunate ricochet. Spoor targeters are particularly valuable when dealing with close-quarters fire fights, and are rarely assigned to anyone deemed more expendable than the ancient and irreplaceable technology of the targeter itself. Through an esoteric arcane rite, a spoor targeter can be imprinted with the bio-profiles of up to 10 individuals, a process that takes 10 minutes and a Routine (+20) Tech- Use Test. Once an ally’s signature has been implanted into the targeter, it prevents the attached weapon from triggering so long as there is a risk of hitting that ally. Even if pointed directly at the ally, the weapon’s spirit loyally refuses to fire. A character with a spoor targeter can shoot into melee involving anyone whose bio-profile is loaded into the targeter with no penalty and never hits such individuals when doing so. Attaching a spoor targeter to a weapon takes one hour and requires a Difficult (–10) Tech-Use Test. Upgrades: Any Pistol, Basic, or Heavy weapon that does not have the Blast or Spray Quality, or any other Quality that would cause it to affect an area rather than a single target. A spoor targeter counts as a sight, and a gun can have only one sight.",
-   "chars": 1580
+   "chars": 1580,
+   "categories": []
   },
   {
    "table": 13,
@@ -708,7 +933,8 @@
    "page": 123,
    "heading": "Symbol of Sanctity",
    "text": "This upgrade covers various adornments made to show deference to the Omnissiah, in the hopes that the weapon’s machine spirit might repay the respect it has been shown with its loyalty in times of need and darkness. These marks of reverence range from small, blinking devices to inscribed prayers to wax seals bearing the cogwheel of the Machine Cult. Some Enginseers in the Spinward Front give these to Guardsmen who frequently find themselves in conflict with their firearms, assuring them that the Omnissiah watches over the machine spirits of weapons with his mark. The first time that a weapon with a symbol of sanctity Jams during a game session, its wielder can immediately attempt to clear that Jam as a Free Action. Upgrades: Any ranged weapon.",
-   "chars": 753
+   "chars": 753,
+   "categories": []
   },
   {
    "table": 14,
@@ -722,9 +948,7 @@
    "heading": "Envenomed Ammunition",
    "text": "Though the practice is not officially sanctioned by the Departmento Munitorum, some Imperial Guard regiments find it effective to apply toxins or poisons to their weapons. While generally reserved for melee weapons, some regiments from feral worlds or death worlds apply venom from flora or fauna native to their home world to the ranged weapons utilised by their culture. Even some more “civilised” regiments have found this tactic effective for covert operations, where an envenomed arrow can incapacitate an enemy with almost complete silence and invisibility. To prepare such projectiles generally requires some expertise in chymistry, although Guardsmen hailing from death worlds often consider the application of poison to be a basic life skill. When preparing or wielding envenomed ammunition, a Guardsman must take great care, lest he inadvertently poison himself. Effect: The weapon gains the Toxic (2) Quality. Used with: Any Low-Tech ranged weapon.",
    "chars": 959,
-   "category_heading": "Envenomed Ammunition",
-   "category_page": 124,
-   "category_text": "Though the practice is not officially sanctioned by the Departmento Munitorum, some Imperial Guard regiments find it effective to apply toxins or poisons to their weapons. While generally reserved for melee weapons, some regiments from feral worlds or death worlds apply venom from flora or fauna native to their home world to the ranged weapons utilised by their culture. Even some more “civilised” regiments have found this tactic effective for covert operations, where an envenomed arrow can incapacitate an enemy with almost complete silence and invisibility. To prepare such projectiles generally requires some expertise in chymistry, although Guardsmen hailing from death worlds often consider the application of poison to be a basic life skill. When preparing or wielding envenomed ammunition, a Guardsman must take great care, lest he inadvertently poison himself. Effect: The weapon gains the Toxic (2) Quality. Used with: Any Low-Tech ranged weapon."
+   "categories": []
   },
   {
    "table": 14,
@@ -737,7 +961,8 @@
    "page": 124,
    "heading": "Solid Slugs",
    "text": "Solid slug rounds replace the scattershot of standard shotgun cartridges with a solid lead round, giving up spread for improved damage against both armour and flesh. Effect: A shotgun loaded with slug rounds increases its Damage by +1 and Penetration by +2. It loses the Scatter Quality. Used with: Any shotgun.",
-   "chars": 311
+   "chars": 311,
+   "categories": []
   },
   {
    "table": 14,
@@ -750,7 +975,8 @@
    "page": 124,
    "heading": "Tracer Rounds",
    "text": "Tracer rounds are anointed with a pyrotechnic alchemical compound during construction, so that they burn brightly and visibly in flight, to allow for aiming corrections. Tracer rounds are usually interspersed with regular ammo, with every fourth or fifth round being a tracer. As a side effect of its luminescence, a tracer round can ignite highly combustible materials, and so certain precautions should be observed when firing them. Effect: When making a Full-Auto Attack, the character scores an additional number of Degrees of Success equal to one half of the initial Degrees of Success, rounding up. If a Player Character’s Comrade is equipped with tracer rounds, he adds an additional +5 to Ballistic Skill Tests when using the Ranged Volley Order (for a total of +10). At Point Blank Range, tracer rounds gain the Flame Quality. At the GM’s discretion, tracers may have a chance of igniting inflammable materials at longer ranges, as well. Used with: Any Solid Projectile weapon.",
-   "chars": 986
+   "chars": 986,
+   "categories": []
   },
   {
    "table": 15,
@@ -763,7 +989,8 @@
    "page": 125,
    "heading": "Adeptus Astartes Bolt Casing",
    "text": "The near-mythical warriors of the Adeptus Astartes are the Emperor’s Angels of Death, the ultimate champions of humanity and the greatest fear of the enemies of Mankind. Most Imperial Guardsmen go their entire lives without ever witnessing a Space Marine in action, but those who do are likely to be deeply moved by the experience. In the wake of an assault by these legendary figures, Guardsmen sometimes collect the bolt casings left behind as sacred relics that mark the passing of the Emperor’s chosen warriors. Though most meaningful to those Guardsmen who witnessed the event, even a second-hand bolt casing left by the warriors of the Adeptus Astartes is a powerful reminder of the might of the Imperium, and all that the Emperor has done for Mankind. A character carrying one or more Adeptus Astartes bolt casings gains a +5 bonus to Willpower Tests to resist Fear and Pinning.",
-   "chars": 885
+   "chars": 885,
+   "categories": []
   },
   {
    "table": 15,
@@ -776,7 +1003,8 @@
    "page": 125,
    "heading": "Explosive Collar",
    "text": "Sometimes used to ensure cooperation from the most unruly of penal legionnaires, an explosive collar leaves the Guardsman with little choice. Fitted around the penal legionnaire’s neck, an explosive collar detonates when triggered remotely, or should it be tampered with. The small, directed charge is more than enough to remove the insubordinate’s head, but inflicts only minor collateral damage. The range of the remote trigger is typically up to 10 km, though conditions can sometimes limit this. When the collar explodes, it instantly kills the wearer and inflicts 1d10 Explosive Damage to anyone within three metres. The remote trigger can also be used to disarm and remove the collar. Removing the collar without the trigger requires a Hard (–20) Tech- Use Test; if the character attempting to remove it fails by three or more Degrees of Failure, the collar explodes.",
-   "chars": 873
+   "chars": 873,
+   "categories": []
   },
   {
    "table": 15,
@@ -789,7 +1017,8 @@
    "page": 125,
    "heading": "Psychic Hood",
    "text": "Psychic hoods are arcane devices that augment the powers of a psyker. Constructed of rare psy-conductive materials, the psy-lattice frame of a psychic hood must connect to the wearer’s cranium at numerous points, and is often subdermally anchored for greatest effect. A character wearing a psychic hood may spend his Reaction to attempt to nullify another psyker’s use of a power, as long as the opposing psyker is within a number of metres equal to the character’s Willpower Characteristic. Before the other psyker makes his Focus Power Roll, the character may spend his Reaction to make a Focus Power (Willpower) Test. Each Degree of Success he scores imposes a –10 penalty on the opposing psyker’s own Focus Power Test. The psyker may choose the psychic strength at which he makes this Test, which can result in Psychic Phenomena, as usual. Additionally, a psychic hood grants the wearer a +5 bonus to all Focus Power Tests, including nullification attempts. A psychic hood cannot be used by, and provides no benefits to, a character who is not a psyker.",
-   "chars": 1057
+   "chars": 1057,
+   "categories": []
   },
   {
    "table": 15,
@@ -802,7 +1031,8 @@
    "page": 125,
    "heading": "Vid-Relay",
    "text": "On rare occasions, some Imperial Guard squads are issued helmet- or shoulder-mounted vid-casters, allowing a dispersed squad to coordinate their activities much more accurately than verbal communication alone would allow. In many cases, however, the truth is that vid-casters allow a commanding officer to lead a dangerous mission, perhaps a suicide mission, from the safety of his command bunker. The other half of the vid-relay system consists of a receiver, which can take the form of a helmet-mounted visor or “flip-out” eyepiece. Common-Craftsmanship vid-relays have a maximum range of about 10 km, while Good-Craftsmanship units can often reach 50 km or more. Best-craftsmanship units can maintain a connection between a planetary surface and a ship in orbit, with only minor delay. The effective range of a vid-relay, and the quality of the signal, can be greatly impacted by dense, intervening material or environmental conditions (such as operating underground or in the midst of a gravitic storm.) Vid-relays are usually accompanied by a vox-system. If a Player Character and his Comrade are equipped with a vid-relay, the Player Character gains a +10 bonus to Awareness Tests. Additionally, the Player Character might be able to issue certain instructions or Orders to his Comrade while outside of Cohesion, at the GM’s discretion.",
-   "chars": 1342
+   "chars": 1342,
+   "categories": []
   },
   {
    "table": 16,
@@ -816,9 +1046,7 @@
    "heading": "9-70 Entrenching Tool",
    "text": "A key component of the standard kit of the Imperial Guard, the 9-70 entrenching tool is intended primarily for filling sandbags. This small, folding spade is invaluable for digging trenches, shoring up earthen mounds, and preparing other basic defensive structures. The heavy blade of the 9-70 also makes for an excellent improvised weapon, and many Guardsmen believe that a well-sharpened entrenching tool makes for a better melee weapon than their standard-issue knife. A properly sharpened 9-70 entrenching tool can be used in melee combat with the profile of a warknife (see page 119), with the Primitive (8) and Unwieldy Qualities.",
    "chars": 636,
-   "category_heading": "9-70 Entrenching Tool",
-   "category_page": 126,
-   "category_text": "A key component of the standard kit of the Imperial Guard, the 9-70 entrenching tool is intended primarily for filling sandbags. This small, folding spade is invaluable for digging trenches, shoring up earthen mounds, and preparing other basic defensive structures. The heavy blade of the 9-70 also makes for an excellent improvised weapon, and many Guardsmen believe that a well-sharpened entrenching tool makes for a better melee weapon than their standard-issue knife. A properly sharpened 9-70 entrenching tool can be used in melee combat with the profile of a warknife (see page 119), with the Primitive (8) and Unwieldy Qualities."
+   "categories": []
   },
   {
    "table": 16,
@@ -831,7 +1059,8 @@
    "page": 126,
    "heading": "Drop Canister",
    "text": "A drop canister is a device that can hold a single heavy weapon, along with bipod or tripod and ammunition, or a comparable amount of equipment, delivered via grav-chute to a squad in the field. The canister is heavily reinforced, and together with the decreased velocity accorded by the grav-chute array, drop canisters can be relied on to deliver equipment even in the harsh conditions of battle. A drop canister can be used to deliver arms and equipment to a unit already in position, or alongside troops deploying by grav chute. Deploying a drop canister from an aircraft requires an Ordinary (+10) Operate (Aeronautica) or Challenging (+0) Intelligence Test. If the character deploying the canister fails the Test, the drop canister lands a number of metres away from the intended location equal to ten times the Degrees of Failure, in a random direction.",
-   "chars": 860
+   "chars": 860,
+   "categories": []
   },
   {
    "table": 16,
@@ -844,7 +1073,8 @@
    "page": 126,
    "heading": "Narthecium",
    "text": "A sophisticated wrist-mounted medi-pack, a narthecium includes three auto-injectors and a powerful, diamantinetipped saw for cutting through armour to provide emergency treatment to a wounded Guardsman. Consequently, narthecium are typically reserved for very well-supplied regiments, or medics attendant to an officer and his command squad. As well as providing all the benefits of a Good-Craftsmanship medi-pack, the user of a narthecium may administer a dose of a drug from one of the auto-injectors as a Free Action, when done in conjunction with a Medicae Test. Each auto-injector can be used to store a different type of drug. Though not authorised for such use, a narthecium may be used in melee with the profile of a chain knife (see page 116 with the Unwieldy Quality.",
-   "chars": 777
+   "chars": 777,
+   "categories": []
   },
   {
    "table": 16,
@@ -853,7 +1083,8 @@
    "kind": "gear",
    "table_page": 126,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 17,
@@ -866,7 +1097,8 @@
    "page": 127,
    "heading": "Inbuilt Blade",
    "text": "A character with a cybernetic limb such as a bionic arm that does not already have a weapon installed in it can have an inbuilt weapon installed in the limb. If the inbuilt power blade is of Best Craftsmanship, then it is concealed within the bionic limb when not active. Observers must pass a Hard (–20) Scrutiny Test to notice it when searching for concealed weapons. The inbuilt blade counts as a Low-Tech Weapon and has the following profile: Melee; 1d10 R; Balanced. The inbuilt blade is a part of the cybernetic limb, and does not count as a separate cybernetic system. If the cybernetic limb becomes unpowered for any reason, the mechanism controlling the blade also becomes unpowered.",
-   "chars": 692
+   "chars": 692,
+   "categories": []
   },
   {
    "table": 17,
@@ -879,7 +1111,8 @@
    "page": 127,
    "heading": "Inbuilt Pistol",
    "text": "A character with a cybernetic limb such as a bionic arm that does not already have a weapon installed in it can have an inbuilt weapon installed in the limb. An inbuilt weapon can be any Pistolclass weapon with the Compact Upgrade. If the inbuilt pistol is of Best Craftsmanship, then it is concealed within the bionic limb when not active. Observers must pass a Hard (–20) Scrutiny Test to notice it when searching for concealed weapons. The inbuilt pistol is a part of the cybernetic limb, and does not count as a separate cybernetic system. If the cybernetic limb becomes unpowered for any reason, the mechanism controlling the pistol also becomes unpowered. An inbuilt pistol has the same profile as the weapon normally would, but its Clip Size is halved. An inbuilt pistol cannot fire if separated from the cybernetic appendage. The Availability of an inbuilt pistol is the same as that of the normal version of the weapon.",
-   "chars": 928
+   "chars": 928,
+   "categories": []
   },
   {
    "table": 17,
@@ -892,7 +1125,8 @@
    "page": 127,
    "heading": "Ocular Sight",
    "text": "More specialised than regular cybernetic senses, an ocular sight typically replaces one eye with a system carefully calibrated for use with ballistic weapons. Cybernetic sights are particularly valuable for sharpshooters who are expected to operate multiple different weapons in the course of their duties rather than a single rifle or other firearm with which they intimately familiar. An ocular sight is an implant that grants the same benefits as a cybernetic eye (see cybernetic senses on page 206 of the Only War Core Rulebook). Until it is activated, this is the only mechanical benefit it provides. A character with an ocular sight can activate (or deactivate) its combat mode as a Half Action. When he does, he gains the Unnatural Ballistic Skill (1) Trait (or the Unnatural Ballistic Skill (2) Trait if the cybernetic sight is of Best Craftsmanship) but suffers a –20 penalty to Awareness Tests while it is active as his vision tunnels in to focus on his targets. Further, while it is active, he cannot benefit from any sight attached to his gun.",
-   "chars": 1055
+   "chars": 1055,
+   "categories": []
   },
   {
    "table": 17,
@@ -905,7 +1139,8 @@
    "page": 127,
    "heading": "Servo-Arm",
    "text": "Enginseers must often operate under less-than-optimal conditions, in the thick of battle and far from a proper machine temple. While Enginseers are often assisted by servitors, many find it beneficial to be as prepared as possible for any eventuality. A servo-arm allows a lone Tech-Priest to fulfil the functions of an entire repair bay, allowing him to even lift a Chimera armoured transport on its side so as to repair a broken tread link. A properly constructed and implanted servo-arm has stabilization and support systems running throughout the Enginseer’s body, allowing him to achieve such feats without harming himself in the process. A servo-arm can extend up to 1.5 m from its shoulder or back mounting and has a fixed Strength value of 75 with the Unnatural Strength (7) Trait—the servo-arm always uses this value, regardless of the character’s Strength Characteristic or Talents. Though incapable of fine manipulation, the servoarm’s powerful claw can be used to lift heavy objects or tether the user to a suitable anchor as a Free Action. In combat, the character can use the servo-arm to make a Standard Attack Action or strike with it as his Reaction for the Round (so long as he only uses it once per Round). A servo-arm has the following profile: Melee; 2d10+14 I; Pen 10; Unwieldy. Best Craftsmanship servo-arms have a Strength of 85 with the Unnatural Strength (7) Trait (increasing Damage to 2d10+15). To use an installed servo-arm, a character must have the Mechadendrite Use (Utility) Talent. To use it as a weapon, a character must also have the Mechadendrite Use (Weapon) Talent.",
-   "chars": 1604
+   "chars": 1604,
+   "categories": []
   }
  ]
 }

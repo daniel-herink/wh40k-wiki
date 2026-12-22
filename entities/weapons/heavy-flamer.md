@@ -3,7 +3,7 @@ title: "Heavy Flamer"
 slug: heavy-flamer
 type: weapon
 created: 2026-12-18
-updated: 2026-12-21
+updated: 2026-12-22
 lines: [dh1, rt, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -20,7 +20,15 @@ aliases: ["Heavy Flamer (Locke)"]
 
 ## Description
 
+**Flamer** (DH1 The Inquisitor's Handbook, p. 172): Heavy Flamer Class: Heavy (Flamer) Large and heavy, these weapons require a crew of two men, one to aim and carry the barrel, and the other saddled with the delightful job of having a large tank of promethium strapped to their back. Heavy Flamers are ideal for immolating entire swaths of enemy with each shot, and serve as an effective terror weapon.
+
 **Flame Weapons** (RT Core Rulebook, p. 124): As the name suggests these weapons operate by firing gouts of flame at the target, not only an effective means of smiting the enemy but also serving as a very visual reminder of the cleansing flames brought forth in the Emperor’s name. As such they are a favoured weapon amongst the zealots of the Imperial Creed, as well as many fringe cults and gangs to be found in Imperial space. Flame weapons use a fuel generically referred to as promethium, though it can also be homemade concoctions or other chemical brews depending on the local technology level. Most are a mono-propellant fuel which ignites via a smaller pilot flame at the tip of the barrel, though some flamers use binary hypergolic fuels. Once produced, the intense jet that spurts from the barrel creates a torrent of liquid fire, which spreads out in an inferno that burns even underwater, leaving enemies hard pressed to put out the fire. To use the various classes of flame weapons a character must have the Pistol Training (Flame), Basic Weapon Training (Flame) or Heavy Weapon Training (Flame) talents.
+
+**Flame Weapons** (BC Core Rulebook, p. 159): Flame weapons project fire upon their foes and use a fuel generically referred to as promethium, though it can also be a home-made concoction or other chemical brew depending on the local technology level. Most are a mono-propellant fuel which ignites via a smaller pilot flame at the tip of the barrel, though some flamers use binary hypergolic fuels. Once produced, the intense jet that spurts from the barrel creates a torrent of liquid fire, which spreads out in an inferno that burns even underwater, leaving enemies hard pressed to put out the fire.
+
+**Flame Weapons** (OW Core Rulebook, p. 181): Flame weapons project fire upon their foes and generally use a fuel referred to as promethium, though it can also be a home-made concoction or other chemical brew depending on the local technology level. Most are a mono-propellant fuel that ignites via a smaller pilot flame at the tip of the barrel, though some flamers use binary hypergolic fuels. Once produced, the intense jet that spurts from the barrel creates a torrent of liquid fire, which spreads out in an inferno that burns even underwater, leaving enemies hard pressed to put out the fire. To use the various classes of flame weapons, a character must have the Weapon Training (Flame) Talent.
+
+**Flame Weapons** (DH2 Core Rulebook, p. 153): As the name suggests, flame weapons shoot gouts of fire at their targets. They are common in many factions of the Ecclesiarchy, as they not only kill, but also purify with cleansing flame. Each blast spreads into an inferno of liquid fire that burns even without air. Targets find themselves hard-pressed to extinguish the flames, and most perish while still attempting to bat out the blaze.
 
 ## Heavy Flamer
 

@@ -3,7 +3,7 @@ title: "Fusion Blade (Tau Battlesuit)"
 slug: fusion-blade-tau-battlesuit
 type: weapon
 created: 2026-12-18
-updated: 2026-12-21
+updated: 2026-12-22
 lines: [rt]
 tags: [weapon, line-rt]
 sources:

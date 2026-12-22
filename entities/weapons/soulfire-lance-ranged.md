@@ -3,7 +3,7 @@ title: "Soulfire Lance (Ranged)"
 slug: soulfire-lance-ranged
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-22
 lines: [bc]
 tags: [weapon, line-bc]
 sources:

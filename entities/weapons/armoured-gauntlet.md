@@ -3,7 +3,7 @@ title: "Armoured Gauntlet"
 slug: armoured-gauntlet
 type: weapon
 created: 2026-12-18
-updated: 2026-12-21
+updated: 2026-12-22
 lines: [dh1, bc]
 tags: [weapon, line-dh1, line-bc]
 sources:
@@ -32,3 +32,7 @@ _Source: DH1 The Inquisitor's Handbook, p. 163_
 These simple metallic gloves are worn over the hand to allow a degree of protection and to add to combat damage. Sometimes they include small spikes or cutting edges to further increase the blood shed by each blow. This is a onehanded melee weapon.
 
 _Source: BC Core Rulebook, p. 169_
+
+## Category notes
+
+**Primary Weapons** (BC Core Rulebook, p. 168): Weapons such as spears, axes, and knives were perhaps the first tools invented and still remain brutally effective at dispatching denizens of the corpse-god. Even the most technologically adept warrior will still carry a simple but effective weapon like these with them at all times, as will any prudent individual no matter how “civilised” their planet may claim to be. For those acting to discard the corrupt Imperium, weapons like these are essential, for there can be no telling when the next power recharge might come or mechanical repair facility may be found. To use primary weapons effectively the user must have the Weapon Training (Primary) Talent. Certain Primary weapons may also be thrown as a ranged weapon, in which case they are labelled as Thrown weapons.

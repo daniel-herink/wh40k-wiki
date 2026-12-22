@@ -3,7 +3,7 @@ title: "Ripper Pistol"
 slug: ripper-pistol
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-22
 lines: [rt, ow]
 tags: [weapon, line-rt, line-ow]
 sources:
@@ -32,3 +32,9 @@ _Source: RT intothestorm, p. 113_
 The ripper pistol is a modified autopistol, firing armourpiercing, poisoned rounds capable of dropping even the largest of foes or predators in a single burst. The diamantinetipped rounds fired by a ripper pistol can puncture carapace or even power armour as easily as the hide of a xenos beast. The rounds fragment after penetrating, inflicting severe damage to soft tissue while simultaneously releasing the toxic payload held within. If the high-calibre bullets do not bring down the target, the vicious cocktail of toxins surely will. A ripper pistol uses a very specific type of ammunition, and so cannot benefit from any Unusual Ammunition.
 
 _Source: OW Hammer of The Emperor, p. 113_
+
+## Category notes
+
+**Solid Projectile Weapons** (RT intothestorm, p. 112): The technology for solid projectile weapons dates b earliest history of ancient Terra and beyond. ack to the
+
+**Solid Projectile Weapons** (OW Hammer of The Emperor, p. 113): While solid projectile weapons lack the efficiency and unceasing functionality of lasguns, they are nonetheless the chosen weapon of some regiments of the Imperial Guard and many others within the Imperium of Mankind thanks to their versatility. This is especially reflected in their ability to use multiple different kinds of ammunition that can give the user selective advantages depending on his target. To use the various solid projectile weapons listed here, a character must have the Weapon Training (Solid Projectile) Talent.

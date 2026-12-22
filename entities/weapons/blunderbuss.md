@@ -3,7 +3,7 @@ title: "Blunderbuss"
 slug: blunderbuss
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-22
 lines: [dh1, rt]
 tags: [weapon, line-dh1, line-rt]
 sources:
@@ -26,3 +26,7 @@ class: ["Basic"]
 This makeshift weapon is most commonly used by hive scum or even lowly xenos breeds who cannot manufacture or steal anything better. Simple and crude (often a mirror of its user), it fires whatever can be rammed down the flaring muzzle—nails, shrapnel, bits of metal, and even rocks or bone fragments. The blunderbuss may be equipped with any musket ammo.
 
 _Source: RT intothestorm, p. 115_
+
+## Category notes
+
+**Primitive Weapons** (RT intothestorm, p. 115): “Primitive” is a catch-all term referring to the makeshift weapons of feral tribes or those without access to modern materials.

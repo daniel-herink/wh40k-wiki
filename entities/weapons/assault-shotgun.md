@@ -3,7 +3,7 @@ title: "Assault Shotgun"
 slug: assault-shotgun
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-22
 lines: [bc]
 tags: [weapon, line-bc]
 sources:
@@ -24,3 +24,7 @@ class: ["Basic"]
 The assault shotgun is a combat-ready version of the standard pump-action shotgun. The ability to fire on semi-auto makes the assault shotgun a dangerous weapon, able to fill entire rooms with a hail of indiscriminate and deadly buckshot.
 
 _Source: BC Core Rulebook, p. 156_
+
+## Category notes
+
+**Solid Projectile Weapons** (BC Core Rulebook, p. 154): Commonly known as slug-throwers, these weapons are exceedingly common throughout the Vortex. Most alien races have their own versions as well, as it’s a fairly simple technology that is easy to manufacture. People of all types commonly carry one kind or another for their basic protection or livelihood.

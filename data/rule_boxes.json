@@ -1,0 +1,41 @@
+[
+  {
+    "slug": "dw-corerulebook",
+    "line": "dw",
+    "page": 147,
+    "title": "Man's Reach Exceeds His Grasp",
+    "starts_with": "Grave religious taboos exist",
+    "name": "Astartes",
+    "kinds": [
+      "weapon",
+      "grenade"
+    ],
+    "applies_to": "Astartes weapons (Deathwatch) used by anyone who is not a Space Marine"
+  },
+  {
+    "slug": "bc-core-rulebook",
+    "line": "bc",
+    "page": 167,
+    "title": "Using Legion Weapons",
+    "starts_with": "The weapons and armour of the Legion were fashioned",
+    "name": "Legion",
+    "kinds": [
+      "weapon",
+      "grenade",
+      "armour"
+    ],
+    "applies_to": "Legion weapons and armour (Black Crusade) used by anyone who is not a Chaos Space Marine"
+  },
+  {
+    "slug": "dw-corerulebook",
+    "line": "dw",
+    "page": 148,
+    "title": "Firing Plasma Weapons",
+    "starts_with": "Plasma weapons can be used in two firing modes",
+    "name": "Astartes Plasma",
+    "kinds": [
+      "weapon"
+    ],
+    "applies_to": "Astartes plasma weapons (Deathwatch)"
+  }
+]

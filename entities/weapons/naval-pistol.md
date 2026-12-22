@@ -3,7 +3,7 @@ title: "Naval Pistol"
 slug: naval-pistol
 type: weapon
 created: 2026-12-18
-updated: 2026-12-21
+updated: 2026-12-22
 lines: [rt, ow]
 tags: [weapon, line-rt, line-ow]
 sources:
@@ -13,6 +13,12 @@ aliases: ["Naval Pistol (Mars)"]
 ---
 
 # Naval Pistol
+
+## Description
+
+**Solid Projectile Weapons** (RT Core Rulebook, p. 121): Commonly known as slug-throwers, these weapons are exceedingly plentiful across the Imperium. Most alien races have their own versions as well, for both technology and manufacture are fairly simple. Citizens of all types commonly carry one kind or another for their basic protection or livelihood.
+
+**Solid Projectile Weapons** (OW Hammer of The Emperor, p. 113): While solid projectile weapons lack the efficiency and unceasing functionality of lasguns, they are nonetheless the chosen weapon of some regiments of the Imperial Guard and many others within the Imperium of Mankind thanks to their versatility. This is especially reflected in their ability to use multiple different kinds of ammunition that can give the user selective advantages depending on his target. To use the various solid projectile weapons listed here, a character must have the Weapon Training (Solid Projectile) Talent.
 
 ## Naval Pistol
 

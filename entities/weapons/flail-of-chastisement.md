@@ -3,7 +3,7 @@ title: "Flail of Chastisement"
 slug: flail-of-chastisement
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-22
 lines: [rt, dh2]
 tags: [weapon, line-rt, line-dh2]
 sources:
@@ -32,3 +32,7 @@ _Source: RT faithandcoin, p. 88_
 Barbed with small hooks, the Flail of Chastisement slices at its victim’s flesh as he struggles to escape its constricting lash. A target who escapes from this weapon’s Snare quality is no longer affected by its Crippling quality.
 
 _Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 46_
+
+## Category notes
+
+**Primitive Melee Weapons** (RT faithandcoin, p. 88): From roughly crafted daggers to works of art with which the wielder can also inflict death, there are countless forms that melee weapons take within the Koronus Expanse. While many of these weapons might lack such features as mounted, rotating blades or the unyielding edge of a power field, almost all are extremely lethal in the right hands.

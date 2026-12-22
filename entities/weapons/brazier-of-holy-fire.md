@@ -3,7 +3,7 @@ title: "Brazier of Holy Fire"
 slug: brazier-of-holy-fire
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-22
 lines: [rt, dh2]
 tags: [weapon, line-rt, line-dh2]
 sources:
@@ -32,3 +32,7 @@ _Source: RT faithandcoin, p. 91_
 A versatile weapon in the hands of a skilled user, the Brazier of Holy Fire works as a devastating melee weapon, an inspirational icon, and, in times of need, a deadly lamethrower to incinerate heretics and witches. Any character who can draw line of sight to an ally wielding an active Brazier of Holy Fire gains a +10 bonus to his Willpower tests. Additionally, it can be used as a heavy flamer with a clip size of 1. Once ired, it loses the Flame quality in melee until it is reloaded, a process that takes roughly 20 minutes and involves several special hymns.
 
 _Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 46_
+
+## Category notes
+
+**Exotic Melee Weapons** (RT faithandcoin, p. 91): The Koronus Expanse is home to countless strange and unique weapons; some come from shadowy xenos species or dead aliens of old, while others are the legacy of humans who treaded strange paths on their journey to expand the art of murder.

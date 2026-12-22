@@ -156,5 +156,49 @@
         }
       ]
     }
+  },
+  "dw-finalsanction": {
+    "20": {
+      "Bolter": [
+        {
+          "name": "Astartes Bolter (Godwyn)"
+        }
+      ],
+      "Bolt Pistol": [
+        {
+          "name": "Astartes Bolt Pistol"
+        }
+      ],
+      "Heavy Bolter": [
+        {
+          "name": "Astartes Heavy Bolter"
+        }
+      ],
+      "Chainsword": [
+        {
+          "name": "Astartes Chainsword"
+        }
+      ],
+      "Powerfist": [
+        {
+          "name": "Astartes Power Fist"
+        }
+      ],
+      "Combat Knife": [
+        {
+          "name": "Astartes Combat Knife"
+        }
+      ],
+      "Frag Grenade": [
+        {
+          "name": "Astartes Frag Grenade"
+        }
+      ],
+      "Krak Grenade": [
+        {
+          "name": "Astartes Krak Grenade"
+        }
+      ]
+    }
   }
 }

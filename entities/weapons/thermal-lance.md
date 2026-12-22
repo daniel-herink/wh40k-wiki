@@ -3,7 +3,7 @@ title: "Thermal Lance"
 slug: thermal-lance
 type: weapon
 created: 2026-12-18
-updated: 2026-12-21
+updated: 2026-12-22
 lines: [dh1, rt]
 tags: [weapon, line-dh1, line-rt]
 sources:
@@ -13,6 +13,10 @@ aliases: ["Thermal Lance (Mars)"]
 ---
 
 # Thermal Lance
+
+## Description
+
+**Melta Weapons** (RT Core Rulebook, p. 123): Melta weapons emit devastatingly intense but short-ranged blasts of heat which can melt through almost any material. Also known as cookers or melters, most types of melta induce highly pressurised gases from an ammunition canister into an unstable sub-molecular state and direct the resulting energies down the barrel. Melta usage is accompanied by a distinctive hissing sound as the beam boils away the water in the air, then a roaring blast as the beam reduces the target to charred scraps or molten slag. Meltas are the premier anti-armour weapons, and few if any vehicles can withstand their power. To use the various classes of melta weapons a character must have the Pistol Training (Melta), Basic Weapon Training (Melta), or Heavy Weapon Training (Melta) talents.
 
 ## Thermal Lance
 

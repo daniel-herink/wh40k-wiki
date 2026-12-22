@@ -3,7 +3,7 @@ title: "Flak Armour"
 slug: flak-armour
 type: armour
 created: 2026-12-18
-updated: 2026-12-21
+updated: 2026-12-22
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [armour, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -25,11 +25,9 @@ aliases: ["Flak Cloak", "Flak Coat", "Flak Gauntlets", "Flak Greatcoat", "Flak H
 
 **Flak Armour** (DH1 Core Rulebook, p. 145): Comprised of layers of ablative and impact-absorbent material, flak armour is effective against small arms, shrapnel and proximity blasts. Flak armour counts as AP 5 against any hit from a weapon with the Blast quality, provided the wearer was not on the spot where the blast originated.
 
-**Flak Armour** (RT Core Rulebook, p. 139): The most common type of armour in the galaxy is Flak Armour as it is standard issue to the countless millions of Imperial Guardsmen. Many layers of ablative and impact absorbent material go into making each suit, enough to deflect or negate most low-level attacks such as small arms, shrapnel and proximity blasts. Solid hits from high impact weapons can generally negate it, but given that it is relatively lightweight, cheap to produce, and dependable in most combat situations many veterans keep using it even when offered better. As long as the wearer is not on the target spot of the blast, Flak Armour counts as AP 5 against damage from weapons with the Blast quality.
+**Flak Armour** (RT Core Rulebook, p. 139): The most common type of armour in the galaxy is Flak Armour as it is standard issue to the countless millions of Imperial Guardsmen. Many layers of ablative and impact absorbent material go into making each suit, enough to deflect or negate most low-level attacks such as small arms, shrapnel and proximity blasts. Solid hits from high impact weapons can generally negate it, but given that it is relatively lightweight, cheap to produce, and dependable in most combat situations many veterans keep using it even when offered better. As long as the wearer is not on the target spot of the blast, Flak Armour counts as AP 5 against damage from weapons with the Blast quality. _Same text in: OW Core Rulebook, p. 196._
 
 **Flak Armour** (BC Core Rulebook, p. 174): Designed to be easily mass produced for armed forces, flak armour contains layers of ablative and impact-absorbent material and is effective against most small arms and nearby explosions and resultant shrapnel. It counts as 1 AP higher against indirect hits from a weapon with the Blast Quality.
-
-**Flak Armour** (OW Core Rulebook, p. 196): The most common type of armour in the galaxy is Flak Armour, as it is standard issue to the countless millions of Imperial Guardsmen. Many layers of ablative and impact absorbent material go into making each suit, enough to deflect or negate most low-level attacks such as small arms, shrapnel, and proximity blasts. Solid hits from high impact weapons can generally negate it, but given that it is relatively lightweight, cheap to produce, and dependable in most combat situations, many veterans keep using it even when offered better. As long as the wearer is not on the target spot of the blast, Flak Armour counts as 1 AP higher against Damage from weapons with the Blast Quality.
 
 **Flak Armour** (DH2 Core Rulebook, p. 169): Just as the lasgun is the most common type of weapon in the galaxy, so too is flak the most common type of armour, both due to their standard usage in the Imperial Guard. Flak armour is made from multiple layers of ablative and impact–absorbent materials, designed to deal with light weapon attacks and proximity blasts. While not prepared to stop heavy weapons fire, it is relatively lightweight, simple and inexpensive to manufacture, and dependable in combat. As long as the wearer is not on the target spot of the blast, flak armour counts as 1 AP higher against damage from weapons with the Blast quality.
 

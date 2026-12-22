@@ -3,14 +3,13 @@ title: "Chainsword"
 slug: chainsword
 type: weapon
 created: 2026-12-18
-updated: 2026-12-21
-lines: [dh1, rt, dw, ow, dh2]
-tags: [weapon, line-dh1, line-rt, line-dw, line-ow, line-dh2]
+updated: 2026-12-22
+lines: [dh1, rt, ow, dh2]
+tags: [weapon, line-dh1, line-rt, line-ow, line-dh2]
 sources:
   - "dh1/dh1-core-rulebook p140"
   - "rt/rt-corerulebook p132"
   - "rt/rt-hostileacquisitions p56"
-  - "dw/dw-finalsanction p20"
   - "ow/ow-core-rulebook p186"
   - "ow/ow-game-master-s-kit p39"
   - "dh2/dh2-core-rulebook p160"
@@ -19,27 +18,30 @@ aliases: ["Chain Sword", "Chainsword (Hecate)", "Chainsword (Hydraphur)"]
 
 # Chainsword
 
+## Description
+
+**Chain Weapons** (DH1 Core Rulebook, p. 141): Chain weapons are popular amongst most warriors in the 41st Millennium, as most races and planets have the basic technology to produce these brutal weapons. They all have fast-moving chains of serrated metallic teeth running across what would normally be the weapon’s bladed edge. Even the slightest hit can rip open flesh, and solid strikes can cut through armour. Most are loud and all are visibly dangerous, and the sight of one can demoralise even the most fanatical opponent. To use chain weapons you must have the Melee Weapon Training (Chain) talent.
+
+**Chain Weapons** (RT Core Rulebook, p. 130): Chain weapons are popular as most races and planets have the basic technology to produce these brutal war-devices. They come in a variety of styles, but all feature fast moving chains with serrated metallic teeth running across what would normally be a weapon’s bladed edge. Once engaged the chain drive roars loudly to life, acting as a clear warning to all. Even the slightest impact can tear open flesh and solid blows can cut through most armour. To use chain weapons a character must have the Melee Weapon Training (Chain) talent. _Same text in: OW Core Rulebook, p. 186._
+
+**Chain Weapons** (RT hostileacquisitions, p. 56): Pirates in particular favour the brutal power of chain weapons, using their tell-tale sound and fearsome reputation to intimidate victims. Those who will not be cowed by a chainsword’s appearance are instead subjected to the weapon’s savage effects.
+
+**Chain Weapons** (DH2 Core Rulebook, p. 159): The roar of a chainsword is one of the signature sounds of the Imperium at war. Chain weapons have been found in human armies dating to the Great Crusades, when they helped unite Terra and then the galaxy under the rightful rule of the Emperor. They are brutal and horrific, using loops of rapidly moving metal teeth set along an edge to tear apart flesh and armour. Even with their engines stilled, the serrated chain can still be used to deadly effect.
+
 ## Chainsword
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 140 | Melee | — | — | 1d10+2 R | 2 | — | — | Balanced, Tearing | 6 kg | 275 | Rare |
-| DW finalsanction | 20 | — | — | — | 1d10+3 | 4 | — | ­— | Balanced, Tearing | — | — | — |
-| OW Core Rulebook | 186 | Melee | — | — | 1d10+2 R | 2 | — | — | Tearing, Balanced | 6 kg | — | Average |
-| OW Game Master's Kit | 39 | Melee | — | — | 1d10+2 R | 2 | — | — | Tearing, Balanced | — | — | — |
-| DH2 Core Rulebook | 160 | Melee | — | — | 1d10+2 R | 2 | — | — | Balanced, Tearing | 6 kg | — | Average |
+| Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 140 | Melee | — | 1d10+2 R | 2 | Balanced, Tearing | 6 kg | 275 | Rare |
+| OW Core Rulebook | 186 | Melee | — | 1d10+2 R | 2 | Tearing, Balanced | 6 kg | — | Average |
+| OW Game Master's Kit | 39 | Melee | — | 1d10+2 R | 2 | Tearing, Balanced | — | — | — |
+| DH2 Core Rulebook | 160 | Melee | — | 1d10+2 R | 2 | Balanced, Tearing | 6 kg | — | Average |
 
 ### Description
 
 Chainswords are roughly sword-like in shape as the name suggests, with a large flat housing containing the chain. Generally only the forward curved section is open, and is thrust at the enemy where the spinning chain teeth can bite into flesh and bone.
 
 _Source: DH1 Core Rulebook, p. 141_
-
-#### Deathwatch
-
-The Chainsword has served many a Battle-Brother during his time in an Assault Squad. These weapons generally have a flat carapace containing the chain with only the forward curved section open where the spinning chain teeth can bite into flesh and bone.
-
-_Source: DW finalsanction, p. 19_
 
 #### Only War
 

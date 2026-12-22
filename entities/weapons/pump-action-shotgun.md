@@ -3,7 +3,7 @@ title: "Pump-Action Shotgun"
 slug: pump-action-shotgun
 type: weapon
 created: 2026-12-18
-updated: 2026-12-21
+updated: 2026-12-22
 lines: [dh1, rt]
 tags: [weapon, line-dh1, line-rt]
 sources:
@@ -28,5 +28,7 @@ Favoured by enforcers, the pump-action shotgun has all the strengths of its doub
 _Source: DH1 Core Rulebook, p. 134_
 
 ## Category notes
+
+**Solid Projectile Weapons** (DH1 Core Rulebook, p. 133): Solid projectile weapons, or slug-throwers, are almost as plentiful in the Imperium as las weapons. Popular with Imperial servants and renegades alike, they are prized for their ease of manufacture and versatility, not to mention the satisfying sound they make when fired. No other class of weapon boasts as many varieties. Slug-throwers can offer a weapon for all occasions. To use the various classes of SP weapons you must have the Pistol Training (SP), Basic Weapon Training (SP) or Heavy Weapon Training (SP) talents.
 
 **Solid Projectile Weapons** (RT Core Rulebook, p. 121): Commonly known as slug-throwers, these weapons are exceedingly plentiful across the Imperium. Most alien races have their own versions as well, for both technology and manufacture are fairly simple. Citizens of all types commonly carry one kind or another for their basic protection or livelihood.

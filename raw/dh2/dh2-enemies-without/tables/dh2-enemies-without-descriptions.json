@@ -13,7 +13,8 @@
    "page": 44,
    "heading": "Adaptive Logis-Engine",
    "text": "Many heretically advanced alien species use arcane encryptions and mechanical systems far beyond the understanding of the Adeptus Mechanicus. Nevertheless, Explorator Tech-Priests of Core Theta have recovered archaeotech devices from Askellon’s past that can defeat the alien and show the superiority of the Omnissiah. The Adaptive Logis-Engine uses intrusion machine spirits, chem dispensers, electromagnetic pulses, and other forceful means to break into alien networks and make them accessible to the agents of the Imperium. To operate an Adaptive Logis-Engine, an Acolyte must place it onto the alien computer, lock, or other interface device that he wishes to crack, and make a Hard (–20) Security (Int) test. If successful, the engine accesses the alien device, and the character treats it like any other cogitator or electronic lock for the purposes of additional tests. An Adaptive Logis-Engine takes 5 minutes to access a basic alien system, less 30 seconds for each degree of success on the user’s Security test (to a minimum of 30 seconds).",
-   "chars": 1051
+   "chars": 1051,
+   "categories": []
   },
   {
    "table": 0,
@@ -26,7 +27,8 @@
    "page": 44,
    "heading": "Desoleum Power Blade",
    "text": "This blade is a small but lethal power weapon that attaches to an easily concealable, spring-loaded wristband. It is popular among gang leaders and assassins alike. This blade is a power weapon and thus requires the Weapon Training (Power) talent. It has the Compact modification (see page 162 of the Dark Heresy Core Rulebook).",
-   "chars": 328
+   "chars": 328,
+   "categories": []
   },
   {
    "table": 0,
@@ -39,7 +41,8 @@
    "page": 44,
    "heading": "Digi-Weapon",
    "text": "Impossibly advanced, the digi-weapons of the enigmatic Jokaero slip easily onto a user’s fingers like rings and fire either with a simple press of a button or by squeezing the band. The weapons themselves vary immensely and never seem to completely run out of ammunition, a facet of their design that remains a mystery to the Adeptus Mechanicus.",
-   "chars": 345
+   "chars": 345,
+   "categories": []
   },
   {
    "table": 0,
@@ -52,7 +55,8 @@
    "page": 45,
    "heading": "Firesprite Needler",
    "text": "A design common to assassins and those who wish to remain discreet, and thus popular on Snope’s World, the firesprite uses an integral forearm mounting. Possessing a prodigious rate of fire, the weapon often drains its ammunition reserves—kept in a magazine under the forearm—within a few seconds. The firesprite needler has the Compact, Forearm Weapon Mounting, and Silencer modifications (see pages 162–164 of the Dark Heresy Core Rulebook).",
-   "chars": 443
+   "chars": 443,
+   "categories": []
   },
   {
    "table": 0,
@@ -61,7 +65,8 @@
    "kind": "weapon-ranged",
    "table_page": 46,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 0,
@@ -74,7 +79,8 @@
    "page": 45,
    "heading": "Ghostblade",
    "text": "In the aftermath of Imperial Compliance, Core Theta’s Magi took it upon themselves to create a facsimile of the mysterious phase swords of the Callidus Assassin Temple. Never able to truly replicate the design, and lacking an example to study, the final weapon is dangerous to both its user and victim. When a ghostblade Overheats, it is damaged and counts as a regular sword until repaired. Its weight includes the backpack power supply.",
-   "chars": 438
+   "chars": 438,
+   "categories": []
   },
   {
    "table": 0,
@@ -88,9 +94,7 @@
    "heading": "Graviton Grenade",
    "text": "Exceptionally rare, graviton grenades are often only used by elite Adeptus Mechanicus forces or powerful Inquisitors as a last resort to defeat both heavily armoured enemies and their vehicles.",
    "chars": 193,
-   "category_heading": "Graviton Grenade",
-   "category_page": 45,
-   "category_text": "Exceptionally rare, graviton grenades are often only used by elite Adeptus Mechanicus forces or powerful Inquisitors as a last resort to defeat both heavily armoured enemies and their vehicles."
+   "categories": []
   },
   {
    "table": 0,
@@ -103,7 +107,8 @@
    "page": 45,
    "heading": "Graviton Hammer",
    "text": "A somewhat unusual melee device, this weapon is the result of near-heretical experimentation on Core Theta to incorporate graviton technology into personal combat. Many are passed down from Inquisitor to Inquisitor as a rite of ascension for Acolytes within the Askellon Sector. The graviton hammer is a two-handed weapon.",
-   "chars": 322
+   "chars": 322,
+   "categories": []
   },
   {
    "table": 0,
@@ -116,7 +121,8 @@
    "page": 45,
    "heading": "Holo-Spectus",
    "text": "Consisting of a powerful launching tube, a long-range pictrecorder, and a holographic display, the holo-spectus allows its user to survey a large area to plan movements, seek out targets, or even find his bearings. Aimed skyward, the compact launcher blasts the fist-sized recorder several hundred metres vertically into the air, where it floats on tiny grav plating, feeding what it sees to a three-dimensional holographic display on the base-unit. As the user turns on the spot, so does the floating recorder, allowing the user to see kilometres in every direction. With a simple flick of a switch, the recorder zeroes in on the base unit and returns to the launcher in a matter of seconds. Successfully firing a holo-spectus into the air requires a Challenging (+0) Tech-Use test, after which the user gains a visual representation of the area below the hovering pict-recorder out for several kilometres. The control interface allows the Acolyte to zoom and highlight parts of the holographic display, and turning on the spot causes the recorder above to turn, allowing the Acolyte to survey the area around him in great detail, which grants a +20 bonus to Navigate (Surface), Survival (Tracking), and Scrutiny tests. The recorder can stay airborne for 5 hours before its power cell is exhausted.",
-   "chars": 1299
+   "chars": 1299,
+   "categories": []
   },
   {
    "table": 0,
@@ -125,7 +131,8 @@
    "kind": "weapon-ranged",
    "table_page": 46,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 0,
@@ -134,7 +141,8 @@
    "kind": "weapon-ranged",
    "table_page": 46,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 0,
@@ -143,7 +151,8 @@
    "kind": "weapon-ranged",
    "table_page": 46,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 0,
@@ -152,7 +161,8 @@
    "kind": "weapon-ranged",
    "table_page": 46,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 0,
@@ -165,7 +175,8 @@
    "page": 45,
    "heading": "Silver Shield",
    "text": "Coated with a rare variant of the peculiar substance used to make Vouxian mirrorcloth fabric, this elegant shield has a perfect mirror finish that turns away energy attacks in the same way that mirrorcloth reflects light. Its defensive qualities were discovered by accident, and analysis from many within the Askellian Tech-Priesthood has still not revealed how it achieves this without the aid of any actual field technology. Some of Vouxis Prime’s Ivory Guard modify their shields to incorporate small braziers, to better light their way when patrolling the endless tunnels beneath the surface.",
-   "chars": 596
+   "chars": 596,
+   "categories": []
   },
   {
    "table": 0,
@@ -178,7 +189,8 @@
    "page": 46,
    "heading": "Stasis Cage",
    "text": "The Stasis Cage is a fast and portable method of holding xenos creatures for further study. Consecrated for use during one of the many Askellian Purgation Wars against a now-forgotten alien race, many still exist for use by Inquisitors of the Ordo Xenos, elite bounty hunters, and Faceless Trade hunters. A Stasis Cage generates a field large enough to hold anything with a Size trait of 7 or lower that does not possess the Incorporeal trait for five hours (if using the battery pack), or indefinitely if",
-   "chars": 505
+   "chars": 505,
+   "categories": []
   },
   {
    "table": 1,
@@ -191,7 +203,8 @@
    "page": 47,
    "heading": "Agoniser",
    "text": "A weapon capable of inflicting unrelenting torment, the agoniser usually takes the form of a barbed whip made from an unknown xenos material. Rare even in the hands of the most Radical Inquisitors or their most vicious of Acolytes, it overloads a target’s nervous systems with each cruel lash, inflicting gruesome neural damage regardless of the target’s size or protection. When a character suffers Critical damage from an attack with a Best craftsmanship agoniser, his Perception characteristic is also permanently reduced by 1d5.",
-   "chars": 532
+   "chars": 532,
+   "categories": []
   },
   {
    "table": 1,
@@ -204,7 +217,8 @@
    "page": 47,
    "heading": "Clone Field",
    "text": "Clone fields project a series of perfect holographic duplicates in order to confuse and distract opponents. Each duplicate moves in perfect synchrony, shifting and moving as enemy blades and bullets pass harmlessly through. The wearer of an active clone field doubles his degrees of success on successful Dodge tests. Once per round, a character wearing an active clone field may re-roll a failed Dodge test. Finally, a character wearing an active clone field gains one extra reaction each round that he can only use to perform the Evasion reaction.",
-   "chars": 549
+   "chars": 549,
+   "categories": []
   },
   {
    "table": 1,
@@ -218,9 +232,7 @@
    "heading": "Eldar Plasma Grenade",
    "text": "Vastly superior to the crude and unstable designs of the Adeptus Mechanicus, these grenades deliver a focused blast of intense heat and electromagnetic interference that leaves surviving foes disoriented. A cache of these grenades is a rare find, and single grenades often go for extravagant prices in Faceless Trade dens.",
    "chars": 322,
-   "category_heading": "Eldar Plasma Grenade",
-   "category_page": 47,
-   "category_text": "Vastly superior to the crude and unstable designs of the Adeptus Mechanicus, these grenades deliver a focused blast of intense heat and electromagnetic interference that leaves surviving foes disoriented. A cache of these grenades is a rare find, and single grenades often go for extravagant prices in Faceless Trade dens."
+   "categories": []
   },
   {
    "table": 1,
@@ -233,7 +245,8 @@
    "page": 47,
    "heading": "Eldar Power Sword",
    "text": "A sleek, elegant weapon that puts the designs",
-   "chars": 45
+   "chars": 45,
+   "categories": []
   },
   {
    "table": 1,
@@ -246,7 +259,8 @@
    "page": 47,
    "heading": "Harlequin’s Kiss",
    "text": "Very few within the Askellon Sector have witnessed the horrifyingly destructive power of the Harlequin’s Kiss, but the weapon’s reputation is well-known. The signature weapon of the inscrutable Harlequins, the weapon takes the form of a long tube protruding from the forearm. When struck against a target it expels a strand of monofilament that quickly finds any exposed flesh or armour breach. Once it penetrates the flesh, the alien filament unspools, liquefying organs and shredding internal machinery in seconds. Rare by Eldar standards, let alone the Imperium’s, it is a weapon of high prestige, even among those that frown upon the use of xenos technology.",
-   "chars": 662
+   "chars": 662,
+   "categories": []
   },
   {
    "table": 1,
@@ -259,7 +273,8 @@
    "page": 47,
    "heading": "Shardcarbine",
    "text": "A more compact version of the basic splinter rifle, this weapon is often used in boarding actions to capture fresh slaves, and also features prominently in some of the xenos mercenary bands",
-   "chars": 189
+   "chars": 189,
+   "categories": []
   },
   {
    "table": 1,
@@ -272,7 +287,8 @@
    "page": 47,
    "heading": "Shimmershield",
    "text": "The shimmershield’s jewel-encrusted outer shell conceals a potent force field that extends out from the wielder to protect both him and his nearby allies. The shimmershield has a protection rating of 30, and its protective field extends in a 5 metre radius. It protects everyone inside against ranged attacks that originate from outside the field’s area of effect, but not from those ranged attacks that originate from within its radius or from melee attacks.",
-   "chars": 459
+   "chars": 459,
+   "categories": []
   },
   {
    "table": 1,
@@ -285,7 +301,8 @@
    "page": 47,
    "heading": "Shuriken Cannon",
    "text": "The most powerful portable shuriken weapon, these cannons can rip apart light armour. They are very useful in decimating entire groups, as each burst unleashes a horrific volley of firepower.",
-   "chars": 191
+   "chars": 191,
+   "categories": []
   },
   {
    "table": 1,
@@ -294,7 +311,8 @@
    "kind": "weapon-ranged",
    "table_page": 48,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 1,
@@ -307,7 +325,8 @@
    "page": 47,
    "heading": "Shuriken Pistol",
    "text": "Relatively common for Eldar weaponry, many in the Faceless Trade carry one of these pistols to both impress and intimidate. Members of the Cerulean Pact especially admire shuriken pistols as a sign of their prowess in smuggling Eldar devices.",
-   "chars": 242
+   "chars": 242,
+   "categories": []
   },
   {
    "table": 1,
@@ -320,7 +339,8 @@
    "page": 48,
    "heading": "Splinter Cannon",
    "text": "Large yet still relatively lightweight, splinter cannons can puncture personal armour to ensure their payload of venomous ammunition tortures flesh, to the delight of their users.",
-   "chars": 179
+   "chars": 179,
+   "categories": []
   },
   {
    "table": 1,
@@ -333,7 +353,8 @@
    "page": 48,
    "heading": "Splinter Pistol",
    "text": "Often found with both sadistic Eldar slavers and those hunting them, these pistols are the smallest type of splinter weapon, but are still as cruel and deadly as any other. Firing slivers of poisoned crystals, they ensure painful deaths. Many splinter pistols have bladed attachments, and as such each counts as a knife with the Mono weapon modification when used in melee combat.",
-   "chars": 380
+   "chars": 380,
+   "categories": []
   },
   {
    "table": 1,
@@ -346,7 +367,8 @@
    "page": 48,
    "heading": "Splinter Rifle",
    "text": "These rifles are the mainstay weapon for the dark xenos in slave raids and piratical raids. Often the only signs of assaults from such users are the remnants of the bloodsoaked splinter-crystals littering now-empty settlements or colonies. Many splinter rifles have cruel bladed or spiked metal attachments, and as such each counts as a spear with the Mono weapon modification when used in melee combat.",
-   "chars": 403
+   "chars": 403,
+   "categories": []
   },
   {
    "table": 2,
@@ -359,7 +381,8 @@
    "page": 49,
    "heading": "Big Choppa",
    "text": "Big choppas go a step beyond the basic choppa design, often incorporating all manner of whirring saws, unstable energy fields, and sharpened metal “teef” bolted into the blades. They are most often used by Ork Nobz, who proudly swing their big choppas against friend and foe alike with wild abandon. A big choppa is a two-handed weapon. At the GM’s discretion, it can have the Power Field quality; if it does, it should also have the Overheats quality.",
-   "chars": 452
+   "chars": 452,
+   "categories": []
   },
   {
    "table": 2,
@@ -372,7 +395,8 @@
    "page": 49,
    "heading": "Big Shoota",
    "text": "The largest shoota used by most Orks, big shootas spray crude bullets and shell casings in all directions, much to the delight of their owners. So long as they are loud and impressive, few greenskins care if they actually hit their targets.",
-   "chars": 240
+   "chars": 240,
+   "categories": []
   },
   {
    "table": 2,
@@ -381,7 +405,8 @@
    "kind": "weapon-ranged",
    "table_page": 49,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 2,
@@ -394,7 +419,8 @@
    "page": 49,
    "heading": "Burna",
    "text": "A terrifying weapon of surprising sophistication—at least by Ork standards—it combines a highly volatile flamer with a dangerous short-ranged cutting torch. Useful for everything from herding squigs to carving holes in hull plating, burnas fulfil a variety of roles within Ork society. The burna has two profiles (one for melee and one for ranged combat), and requires two hands to use in either mode. Its weight includes the backpack fuel tank.",
-   "chars": 445
+   "chars": 445,
+   "categories": []
   },
   {
    "table": 2,
@@ -407,7 +433,8 @@
    "page": 50,
    "heading": "Choppa",
    "text": "The Choppa is the quintessential Ork weapon and takes on many different forms, from massive hatchets, to heavy machetes, to rudimentary analogues of chainswords. Virtually every Ork owns a choppa of some description, and its above-average lethality makes it more than just a simple melee weapon. For any non-Ork character with a Strength bonus of 3 or less, a choppa requires two hands to wield.",
-   "chars": 395
+   "chars": 395,
+   "categories": []
   },
   {
    "table": 2,
@@ -420,7 +447,8 @@
    "page": 50,
    "heading": "Rokkit Launcha",
    "text": "Little more than an oversized warhead stuck to a basic launching mechanism, these crude ballistic weapons embody an Ork’s innate need to make things blow up. Wildly inaccurate and packed with enough explosives to wreck heavy vehicles, most Orks find the simple act of firing one an exhilarating experience and actually hitting the target an almost secondary consideration.",
-   "chars": 372
+   "chars": 372,
+   "categories": []
   },
   {
    "table": 2,
@@ -433,7 +461,8 @@
    "page": 50,
    "heading": "Shoota",
    "text": "Aside from the more specialised equipment such as burnas and rokkit launchas, the majority of Ork ranged weaponry encompasses a collection of solid projectile weapons referred to as shootas. Superficially similar to autoguns, shootas hurl heavy hand-made slugs capable of punching a fist-sized hole into a target. Luckily, Orks are anything but accurate, and they mostly enjoy the noise these weapons make when fired.",
-   "chars": 417
+   "chars": 417,
+   "categories": []
   },
   {
    "table": 2,
@@ -446,7 +475,8 @@
    "page": 50,
    "heading": "Slugga",
    "text": "Though relatively small, these pistols are as filled with dakka as any other Ork weapon. Gang leaders and Faceless Traders sometimes carry them as signs of their brutal combat skills, for few weapons impress criminals and heretics alike as much as greenskin weapons do.",
-   "chars": 269
+   "chars": 269,
+   "categories": []
   },
   {
    "table": 2,
@@ -459,7 +489,8 @@
    "page": 50,
    "heading": "Stikkbomb",
    "text": "Stikkbombz consist of explosives attached to the end of short rods and act like frag grenades. As crude as any other Orky invention, some boyz end up using their stikkbombz as clubs, since the weapons’ large size makes them surprisingly effective at cracking skulls. A stikkbomb counts as a truncheon when used in melee combat. If a character fails a Weapon Skill test to use it this way with 3 or more degrees of failure on the test, the stikkbomb immediately detonates.",
-   "chars": 471
+   "chars": 471,
+   "categories": []
   },
   {
    "table": 3,
@@ -472,7 +503,8 @@
    "page": 51,
    "heading": "Kroot Rifle",
    "text": "This rifle, perhaps the signature weapon of the entire race, does little more but add to the mystery of just how advanced the Kroot really are as a species. In stark contrast to other weaponry the Kroot use, it seems almost primitive—a simple device festooned with totems and fetishes that also doubles as a bladed staff. The rifle’s ammunition is anything but, however, and fires bolts of plasma (or in some cases, high-density sniper rounds) over long distances. Easily the most common Kroot weapon in the Askellon Sector, a Kroot rifle still fetches a good price for traders. A Kroot rifle counts as a staff with the Mono weapon upgrade when used in melee combat.",
-   "chars": 666
+   "chars": 666,
+   "categories": []
   },
   {
    "table": 3,
@@ -485,7 +517,8 @@
    "page": 51,
    "heading": "Kroot Rifle",
    "text": "This rifle, perhaps the signature weapon of the entire race, does little more but add to the mystery of just how advanced the Kroot really are as a species. In stark contrast to other weaponry the Kroot use, it seems almost primitive—a simple device festooned with totems and fetishes that also doubles as a bladed staff. The rifle’s ammunition is anything but, however, and fires bolts of plasma (or in some cases, high-density sniper rounds) over long distances. Easily the most common Kroot weapon in the Askellon Sector, a Kroot rifle still fetches a good price for traders. A Kroot rifle counts as a staff with the Mono weapon upgrade when used in melee combat.",
-   "chars": 666
+   "chars": 666,
+   "categories": []
   },
   {
    "table": 3,
@@ -498,7 +531,8 @@
    "page": 51,
    "heading": "Kroot Rifle",
    "text": "This rifle, perhaps the signature weapon of the entire race, does little more but add to the mystery of just how advanced the Kroot really are as a species. In stark contrast to other weaponry the Kroot use, it seems almost primitive—a simple device festooned with totems and fetishes that also doubles as a bladed staff. The rifle’s ammunition is anything but, however, and fires bolts of plasma (or in some cases, high-density sniper rounds) over long distances. Easily the most common Kroot weapon in the Askellon Sector, a Kroot rifle still fetches a good price for traders. A Kroot rifle counts as a staff with the Mono weapon upgrade when used in melee combat.",
-   "chars": 666
+   "chars": 666,
+   "categories": []
   },
   {
    "table": 3,
@@ -512,9 +546,7 @@
    "heading": "Photon Grenades",
    "text": "A more efficient type of Imperial photon flash grenade, the Kroot use photon grenades to overwhelm their enemies. Combined with the grenades’ shrill screeching, the blast blinds opponents and leaves them easy victims for assault.",
    "chars": 229,
-   "category_heading": "Photon Grenades",
-   "category_page": 51,
-   "category_text": "A more efficient type of Imperial photon flash grenade, the Kroot use photon grenades to overwhelm their enemies. Combined with the grenades’ shrill screeching, the blast blinds opponents and leaves them easy victims for assault."
+   "categories": []
   },
   {
    "table": 3,
@@ -527,7 +559,8 @@
    "page": 51,
    "heading": "Pulse Carbine",
    "text": "Few examples of a pulse weapon exists outside of Kroot hands in Askellian space, making the weapon’s details yet another aspect",
-   "chars": 127
+   "chars": 127,
+   "categories": []
   },
   {
    "table": 3,
@@ -541,6 +574,13 @@
    "heading": "Pulse Carbine",
    "text": "Few examples of a pulse weapon exists outside of Kroot hands in Askellian space, making the weapon’s details yet another aspect",
    "chars": 127,
+   "categories": [
+    {
+     "heading": "Photon Grenades",
+     "page": 51,
+     "text": "A more efficient type of Imperial photon flash grenade, the Kroot use photon grenades to overwhelm their enemies. Combined with the grenades’ shrill screeching, the blast blinds opponents and leaves them easy victims for assault."
+    }
+   ],
    "category_heading": "Photon Grenades",
    "category_page": 51,
    "category_text": "A more efficient type of Imperial photon flash grenade, the Kroot use photon grenades to overwhelm their enemies. Combined with the grenades’ shrill screeching, the blast blinds opponents and leaves them easy victims for assault."
@@ -556,7 +596,8 @@
    "page": 51,
    "heading": "Pulse Pistol",
    "text": "These pistols, like all pulse weapons, feature gyroscopic stabilisation to aid in marksmanship. Few Kroot use them, however, favouring the brutality of their own knives and bladed rifles instead, to the puzzlement of the Askellian Magi Xenologis.",
-   "chars": 246
+   "chars": 246,
+   "categories": []
   },
   {
    "table": 3,
@@ -569,7 +610,8 @@
    "page": 51,
    "heading": "Pulse Rifle",
    "text": "The Askellian Machine Cult regard pulse weapons with disdain for their heretical designs, yet many seek them out to discover the methods the weapons use to contain and fire their distinctive plasma pulses. The rifle version is seen both in the hands of xenos hunters and in the guarded displays of hive nobles eager to impress fellow collectors of alien artefacts.",
-   "chars": 364
+   "chars": 364,
+   "categories": []
   },
   {
    "table": 4,
@@ -582,7 +624,8 @@
    "page": 52,
    "heading": "Ablative Projector",
    "text": "The most common weapon found within cache D-216- 98, the ablative projector emits a glowing emerald beam that reduces flesh, armour, and anything else it touches to atoms within seconds.",
-   "chars": 186
+   "chars": 186,
+   "categories": []
   },
   {
    "table": 4,
@@ -591,7 +634,8 @@
    "kind": "weapon-ranged",
    "table_page": 52,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 4,
@@ -604,7 +648,8 @@
    "page": 52,
    "heading": "Cascade Lance",
    "text": "Originally thought to be an ornate staff for melee combat, an accidental (and devastating) activation revealed it also fires a tightly focused beam of exotic particles with enough power to melt tank hulls and reduce living creatures to ash. A cascade lance requires two hands to wield when it is used as a melee weapon.",
-   "chars": 319
+   "chars": 319,
+   "categories": []
   },
   {
    "table": 4,
@@ -617,7 +662,8 @@
    "page": 52,
    "heading": "Concussion Beamer",
    "text": "This compact weapon appears to utilise a form of anti-matter that none of the Askellian Tech-Priests can fathom. The near-invisible blast of energy explodes violently on contact, and can tear targets in half with a single burst.",
-   "chars": 228
+   "chars": 228,
+   "categories": []
   },
   {
    "table": 4,
@@ -630,7 +676,8 @@
    "page": 52,
    "heading": "Molecular Blade",
    "text": "Featuring an oddly shaped blade that extends from either side of the grip, a molecular blade appears to flicker in and out of reality, and corrodes anything it hits.",
-   "chars": 165
+   "chars": 165,
+   "categories": []
   },
   {
    "table": 4,
@@ -643,7 +690,8 @@
    "page": 52,
    "heading": "Resonance Arc",
    "text": "Instead of an expected exotic particle beam, when the adepts of Core Theta first managed to activate this device, it instead emitted a single arc of lightning that danced",
-   "chars": 170
+   "chars": 170,
+   "categories": []
   },
   {
    "table": 5,
@@ -656,7 +704,8 @@
    "page": 53,
    "heading": "Akvran Cutter",
    "text": "Scant records remain of the Akvrani, although Askellian scholars have long debated whether their annihilation occurred before or during Compliance. Few Akvrani artefacts remain; the Akvran cutter is one of the more common, a grenade that sends out a planar shockwave leaving little but severed torsos in its wake.",
-   "chars": 313
+   "chars": 313,
+   "categories": []
   },
   {
    "table": 5,
@@ -669,7 +718,8 @@
    "page": 53,
    "heading": "Guldaniri Bile Projector",
    "text": "Although little evidence of their civilisation remains, the weapons of the Guldaniri continue to terrorise Low Worlds across Rubicon. Their bile projectors fire bursts of a concentrated caustic liquid powerful enough to melt flesh and armour alike. Popular with the Faceless Trade, these weapons are dangerously easy to find, something many Ordo Xenos Inquisitors find troubling.",
-   "chars": 379
+   "chars": 379,
+   "categories": []
   },
   {
    "table": 5,
@@ -678,7 +728,8 @@
    "kind": "weapon-ranged",
    "table_page": 53,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 5,
@@ -691,7 +742,8 @@
    "page": 53,
    "heading": "Havatian Ringblade",
    "text": "A subterranean and secretive species that existed on but a few Thule Sub-Sector planets, the Havat only appeared a few times in Askellian history. Most know of the xenos from the ringblade, a strange chakram with a corrosive liquid core. Both a melee weapon and a grenade, some believe the Havat used the liquid within the ring to create and maintain their underground civilisation. A character may use a Havatian ringblade as a melee weapon or as a grenade. If used as a grenade, it explodes on impact and is destroyed.",
-   "chars": 520
+   "chars": 520,
+   "categories": []
   },
   {
    "table": 5,
@@ -705,9 +757,7 @@
    "heading": "Kyaire Riveblade Grenade",
    "text": "Records indicate that the Kyaire left Askellian space only a few hundred years after the Imperium’s arrival during one of the grand Purgation Wars to cleanse the sector of aliens. Xenos tales hold that they relied on launcher-style weaponry that used a variety of highly potent rounds, some of which still survive to this day in concealed vaults along the Cyclopia Sub-Sector.",
    "chars": 376,
-   "category_heading": "Kyaire Riveblade Grenade",
-   "category_page": 53,
-   "category_text": "Records indicate that the Kyaire left Askellian space only a few hundred years after the Imperium’s arrival during one of the grand Purgation Wars to cleanse the sector of aliens. Xenos tales hold that they relied on launcher-style weaponry that used a variety of highly potent rounds, some of which still survive to this day in concealed vaults along the Cyclopia Sub-Sector."
+   "categories": []
   },
   {
    "table": 5,
@@ -720,7 +770,8 @@
    "page": 54,
    "heading": "Neural Catalyser",
    "text": "Seemingly made from pure crystal, the neural catalyser has no moving parts, trigger, power source, or any clear indications of how it functions. Fired by squeezing the grip, the catalyser sends a stream of energy that tears not at the body, but the mind. Samples have been discovered across the sector, leading many to wonder at the extent of whatever (hopefully) dead race created the weapons. Damage inflicted by a neural catalyser ignores armour, and is reduced by the target’s Willpower bonus instead of its Toughness bonus. Whenever a hit from a neural catalyser inflicts damage on a target (after reduction for Willpower bonus), the target also suffers 1d5 Willpower damage.",
-   "chars": 680
+   "chars": 680,
+   "categories": []
   },
   {
    "table": 5,
@@ -733,7 +784,8 @@
    "page": 54,
    "heading": "Talonblade",
    "text": "Crafted from the cruel talons of a still-unknown species, these blades are growing in use across the Asphodel Depths, worrying many Ordo Xenos Inquisitors. They are prized by hunters and pitfighters alike for their perpetual sharpness and the ugly wounds they produce.",
-   "chars": 268
+   "chars": 268,
+   "categories": []
   },
   {
    "table": 5,
@@ -746,7 +798,8 @@
    "page": 54,
    "heading": "Xenarch Death-Arc",
    "text": "The death-arc of the distant and possibly extinct Xenarch species unleashes a crackling bolt of energy that, once it hits, forms a conduit between the gun and its victim. The longer the exposure, the more electrical energy the gun channels into the target. When a character wielding a Xenarch death-arc would inflict multiple hits from a single attack using this weapon, he instead resolves a single hit against the first hit location he struck as part of the attack. This hit inflicts 1d10+3 additional Energy damage for each hit he would have inflicted beyond the first.",
-   "chars": 572
+   "chars": 572,
+   "categories": []
   }
  ]
 }

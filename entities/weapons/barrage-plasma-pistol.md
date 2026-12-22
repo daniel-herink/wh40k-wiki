@@ -3,7 +3,7 @@ title: "Barrage Plasma Pistol"
 slug: barrage-plasma-pistol
 type: weapon
 created: 2026-12-18
-updated: 2026-12-21
+updated: 2026-12-22
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -24,3 +24,7 @@ class: ["Pistol"]
 These deadly plasma side arms are unique to the Jericho Reach Deathwatch, and few exist even within their hallowed armouries. Like their larger siblings, the Barrage plasma pistols feature a higher rate of fire at the cost of increased overheating and energy consumption.
 
 _Source: DW ritesofbattle, p. 136_
+
+## Category notes
+
+**Plasma Weapons** (DW ritesofbattle, p. 136): Superheated bolts of starstuff make for an extremely dangerous weapon, both for the target and (occasionally) the wielder.

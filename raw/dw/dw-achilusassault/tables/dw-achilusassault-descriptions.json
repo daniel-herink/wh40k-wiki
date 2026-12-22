@@ -9,7 +9,8 @@
    "kind": "weapon-melee",
    "table_page": 60,
    "section": "foe. This is a two-handed melee weapon.",
-   "match": null
+   "match": null,
+   "categories": []
   }
  ]
 }

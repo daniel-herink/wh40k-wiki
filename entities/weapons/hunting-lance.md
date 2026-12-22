@@ -3,7 +3,7 @@ title: "Hunting Lance"
 slug: hunting-lance
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-22
 lines: [ow, dh2]
 tags: [weapon, line-ow, line-dh2]
 sources:
@@ -34,3 +34,7 @@ _Source: OW Core Rulebook, p. 188_
 A mainstay weapon amongst the Rough Riders of the Imperial Guard, hunting lances mount a small but powerful explosive charge at the end of a metal spear. On impact, the charge detonates with enough force to rip apart armour and barricades alike, allowing the mounted riders to continue their assault. After a successful attack is made with this weapon, its tip is destroyed and it is treated as a staff.
 
 _Source: DH2 Core Rulebook, p. 161_
+
+## Category notes
+
+**Low-tech Weapons** (OW Core Rulebook, p. 188): Basic hand weapons are a common sight throughout the Imperium, and in many places it would be unthinkable to venture forth without at least one such weapon visible on your person. Depending on the planet’s level of technology—and the wealth of the user—these can range from simple metal swords to high-tech blades made of exotic materials.

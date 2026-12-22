@@ -3,7 +3,7 @@ title: "Electro-Flail"
 slug: electro-flail
 type: weapon
 created: 2026-12-18
-updated: 2026-12-21
+updated: 2026-12-22
 lines: [dh1, rt, bc, dh2]
 tags: [weapon, line-dh1, line-rt, line-bc, line-dh2]
 sources:
@@ -48,6 +48,14 @@ _Source: BC Core Rulebook, p. 168_
 An electro-flail uses groups of long, electrically-charged wire lashes, each attached to a short staff or handle. While lacking the reach of a whip, it can hit with greater impact. A popular weapon when lethal force is not desired, an electrolail has brought down many heretics and witches for further interrogation before their eventual fate is decreed.
 
 _Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 46_
+
+## Category notes
+
+**Shock Weapons** (DH1 Core Rulebook, p. 142): Shock weapons are designed to be generally non-lethal, attacking the subject with incapacitating force through electrical shocks released on impact. As shock weapons have little or no destructive impact on flesh other than burn marks, they are useful for crowd control and “encouraging” workers such as shipboard press gangs or other forced labour. To use shock weapons you must have the Melee Weapon Training (Shock) talent.
+
+**Shock Weapons** (RT faithandcoin, p. 91): While some shock weapons are designed for bringing down targets alive, others are merely meant to inflict as much pain as possible, electrifying the target within an inch of his life and searing every nerve in his body before mercilessly relenting and refusing the victim a quick death.
+
+**Shock Weapons** (BC Core Rulebook, p. 168): Shock weapons are designed to augment their attacks by administering a powerful incapacitating electrical charge to the target. This allows them to be used in a nonlethal capacity, though they are still capable of cutting flesh and breaking bone. To use shock weapons, characters must have the Melee Weapon Training (Shock) Talent.
 
 ## Table notes
 

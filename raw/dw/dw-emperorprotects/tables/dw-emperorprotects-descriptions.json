@@ -9,7 +9,8 @@
    "kind": "weapon-ranged",
    "table_page": 29,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 0,
@@ -18,7 +19,8 @@
    "kind": "weapon-ranged",
    "table_page": 29,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 0,
@@ -27,7 +29,8 @@
    "kind": "weapon-ranged",
    "table_page": 29,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 0,
@@ -36,7 +39,8 @@
    "kind": "weapon-ranged",
    "table_page": 29,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 0,
@@ -45,7 +49,8 @@
    "kind": "weapon-ranged",
    "table_page": 29,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 1,
@@ -54,7 +59,8 @@
    "kind": "weapon-melee",
    "table_page": 115,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 2,
@@ -63,7 +69,8 @@
    "kind": "weapon-ranged",
    "table_page": 121,
    "section": "SaMeCh pattern weaponS",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 2,
@@ -72,7 +79,8 @@
    "kind": "weapon-ranged",
    "table_page": 121,
    "section": "SaMeCh pattern weaponS",
-   "match": null
+   "match": null,
+   "categories": []
   }
  ]
 }

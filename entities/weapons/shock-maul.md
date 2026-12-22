@@ -3,7 +3,7 @@ title: "Shock Maul"
 slug: shock-maul
 type: weapon
 created: 2026-12-18
-updated: 2026-12-21
+updated: 2026-12-22
 lines: [dh1, bc, dh2]
 tags: [weapon, line-dh1, line-bc, line-dh2]
 sources:
@@ -40,3 +40,11 @@ _Source: BC Core Rulebook, p. 168_
 The signature armament of the Adeptus Arbites, shock mauls come in many designs, from elegant truncheons to heavy, brutal clubs that would injure even without the electrical discharge. They are primarily non-lethal, though enough blows can kill a heretic as surely as a battlefield chainsword.
 
 _Source: DH2 Core Rulebook, p. 162_
+
+## Category notes
+
+**Shock Weapons** (DH1 Core Rulebook, p. 142): Shock weapons are designed to be generally non-lethal, attacking the subject with incapacitating force through electrical shocks released on impact. As shock weapons have little or no destructive impact on flesh other than burn marks, they are useful for crowd control and “encouraging” workers such as shipboard press gangs or other forced labour. To use shock weapons you must have the Melee Weapon Training (Shock) talent.
+
+**Shock Weapons** (BC Core Rulebook, p. 168): Shock weapons are designed to augment their attacks by administering a powerful incapacitating electrical charge to the target. This allows them to be used in a nonlethal capacity, though they are still capable of cutting flesh and breaking bone. To use shock weapons, characters must have the Melee Weapon Training (Shock) Talent.
+
+**Shock Weapons** (DH2 Core Rulebook, p. 162): As the name suggests, shock weapons use violent electrical discharges to add additional power to each strike. Most are designed to harm rather than kill, leaving painful burns rather than corpses. They are ideal for encouraging productivity in hive factories, and quelling riots when workers rebel against their rightful lot in the Imperium.

@@ -3,7 +3,7 @@ title: "Storm Shield"
 slug: storm-shield
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-22
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -24,3 +24,7 @@ class: ["Melee"]
 Storm shields are large, heavy shields with power generators built into them. When activated, these shields shimmer and crackle with energy, which is discharged with a clap like thunder when struck, giving the shields their name. The energy field surrounding the shield is capable of absorbing significant damage, and the sheer size of the device also provides considerable protection to anyone with the strength to hold one. In the tight corridors of a starship or the narrow halls of an ancient tomb, a storm shield can allow a single warrior to hold off swarms of enemies, making it ideal equipment for a bodyguard or oathsworn protector. Of course, these powerful artefacts are not easily acquired, even by the likes of a Rogue Trader. As another complicating factor, storm shields are extremely bulky armaments even for Space Marines, let alone unaugmented humans.
 
 _Source: RT faithandcoin, p. 90_
+
+## Category notes
+
+**Power Weapons** (RT faithandcoin, p. 89): Power weapons are wreathed in a murderous halo of energy that tears apart all but the most resilient of defences.

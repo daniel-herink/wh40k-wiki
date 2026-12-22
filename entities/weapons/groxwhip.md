@@ -3,7 +3,7 @@ title: "Groxwhip"
 slug: groxwhip
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-22
 lines: [rt, ow]
 tags: [weapon, line-rt, line-ow]
 sources:
@@ -30,3 +30,7 @@ class: ["Melee"]
 _Source: RT Core Rulebook, p. 133_
 
 Same text in: OW Core Rulebook p. 188.
+
+## Category notes
+
+**Primitive Weapons** (RT Core Rulebook, p. 133): Basic hand weapons are a common sight throughout the Imperium and beyond, and in many places it would be unthinkable to venture forth without at least one such weapon visible on your person. Depending on the planet’s level of technology—and the wealth of the user—these can range from simple metal swords to high-tech blades made of exotic materials. _Same text in: OW Core Rulebook, p. 188._

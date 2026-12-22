@@ -3,7 +3,7 @@ title: "Grenade Launcher"
 slug: grenade-launcher
 type: weapon
 created: 2026-12-18
-updated: 2026-12-21
+updated: 2026-12-22
 lines: [dh1, rt, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -18,6 +18,20 @@ aliases: ["Grenade Launcher (Mezoa)", "Grenade Launcher (Voss)", "Voss Automatic
 ---
 
 # Grenade Launcher
+
+## Description
+
+**Launchers and Grenades** (DH1 Core Rulebook, p. 137): In a galaxy raked by war and disorder there is a high demand for extremely destructive ordnance. To that end the forge worlds of the Imperium send out a steady stream of explosives, grenades and similar weaponry, some of which may find its way into the hands of Acolytes and their foes. To use the various classes of launchers you must have the Pistol Training (Launcher), Basic Weapon Training (Launcher) or Heavy Weapon Training (Launcher) talents. Setting explosives requires the Demolition skill (see Chapter III: Skills, page 101)
+
+**Launchers** (RT Core Rulebook, p. 126): Many Rogue Traders have found the simple grenade to be a wonderful equaliser in combat. Grenades are usually also small and easily concealed—an additional bonus for initial negotiations with heathens or aliens. Most grenades are standard munitions used by countless Imperial Guard forces, but as explorers who deal with a multitude of agencies and xeno races Rogue Traders have access to a wider range, including rare and exotic munitions only rumoured to exist. The main drawback to grenades is that their range is limited to how far they can be thrown, so launcher weapons designed to propel modified grenades and explosives are necessary to attack a more distant enemy. To use the various classes of launchers a character must have the Pistol Training (Launcher), Basic Weapon Training (Launcher), or Heavy Weapon Training (Launcher) talents. Setting explosives requires the Demolition skill (see Chapter III: Skills, page 80).
+
+**Launchers** (BC Core Rulebook, p. 160): True weapons of war, Launchers send missiles spiralling into enemies or hurl grenades much farther than a man could throw. Launchers differ from most weapons in that their effectiveness is wholly determined by the ammunition they use.
+
+**Launchers** (OW Core Rulebook, p. 183): In a galaxy raked by war and disorder there is a high demand for extremely destructive ordnance. To that end, the forge worlds of the Imperium send out a steady stream of explosives, grenades, and similar weaponry, some of which may find its way into the hands of the Guardsmen and their foes. To use the various classes of launchers, a character must have the Weapon Training (Launcher) Talent. Setting explosives requires the Demolition special use of the Tech-Use Skill (see Chapter IV: Skills, page 133).
+
+**Launchers** (OW Hammer of The Emperor, p. 115): Launchers allow Imperial Guard troopers lob explosives at targets outside of their throwing range and sometimes even outside of their line of sight, firing grenades, missiles, and rounds much farther and with a vastly greater degree of accuracy than most Guardsmen could hurl such explosives. These weapons are extremely versatile, and can be loaded with a number of different kinds of ammunition for different situations and targets. Of course, a Guardsman must first procure this appropriate ammunition, which can sometimes be as difficult as securing the launcher itself. To use the various launcher weapons listed here, a character must have the Weapon Training (Launchers) Talent.
+
+**Launcher Weapons** (DH2 Core Rulebook, p. 155): Unlike most ranged weapons, launchers fire large rounds with highly explosive or penetrating payloads, often in tall arcs designed to offer greater range or effectiveness. Most can also fire a variety of rounds, making the weapon more tactically flexible than most. Unless stated otherwise, launcher weapons come with one clip of frag rounds and one clip of krak rounds when acquired.
 
 ## Grenade Launcher
 

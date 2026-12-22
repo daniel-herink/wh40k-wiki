@@ -3,7 +3,7 @@ title: "Prismatic Amulet"
 slug: prismatic-amulet
 type: force-field
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-22
 lines: [bc]
 tags: [force-field, line-bc]
 sources:

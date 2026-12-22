@@ -3,7 +3,7 @@ title: "Combat Shotgun"
 slug: combat-shotgun
 type: weapon
 created: 2026-12-18
-updated: 2026-12-21
+updated: 2026-12-22
 lines: [dh1, rt, ow]
 tags: [weapon, line-dh1, line-rt, line-ow]
 sources:
@@ -15,6 +15,14 @@ aliases: ["Shotgun (Persecutor)", "Vox Legi-pattern Arbites Combat Shotgun"]
 ---
 
 # Combat Shotgun
+
+## Description
+
+**Solid Projectile Weapons** (DH1 Core Rulebook, p. 133): Solid projectile weapons, or slug-throwers, are almost as plentiful in the Imperium as las weapons. Popular with Imperial servants and renegades alike, they are prized for their ease of manufacture and versatility, not to mention the satisfying sound they make when fired. No other class of weapon boasts as many varieties. Slug-throwers can offer a weapon for all occasions. To use the various classes of SP weapons you must have the Pistol Training (SP), Basic Weapon Training (SP) or Heavy Weapon Training (SP) talents.
+
+**Solid Projectile Weapons** (RT hostileacquisitions, p. 49): Simple to manufacture with few complex components, solid projectile weapons are abundantly common amongst criminals. Given their ease of production, a wide variety of such weapons exist, covering the full range from cheap and unreliable, to precision devices capable of striking down a target from great distances. One of their largest drawbacks is perhaps weight and bulk, with the most potent projectile weapons requiring heavy ammunition and heavy construction to be effective.
+
+**Solid Projectile Weapons** (OW Core Rulebook, p. 178): Commonly known as slug-throwers, these weapons are exceedingly plentiful across the Imperium. Most alien races have their own versions as well, for both technology and manufacture are fairly simple. Citizens of all types commonly carry one kind or another for their basic protection or livelihood. To use the various classes of solid projectile weapons, a character must have the Weapon Training (Solid Projectile) Talent.
 
 ## Combat Shotgun
 

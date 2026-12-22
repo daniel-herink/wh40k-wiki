@@ -3,7 +3,7 @@ title: "Conflagration Infernus Pistol"
 slug: conflagration-infernus-pistol
 type: weapon
 created: 2026-12-18
-updated: 2026-12-21
+updated: 2026-12-22
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -24,3 +24,7 @@ class: ["Pistol"]
 These powerful weapons are the pistol-sized siblings of the conflagration meltaguns. Like their larger siblings, these weapons trade increased power usage for higher penetration and damage yield. These weapons are a favourite of many Space Marines of the Salamanders Chapter seconded to the Deathwatch.
 
 _Source: DW ritesofbattle, p. 136_
+
+## Category notes
+
+**Melta Weapons** (DW ritesofbattle, p. 136): Melta weapons fire a beam of ravening heat, formed of gases ignited into a sub-molecular state. This beam can cut through the thickest armour plate, making them useful anti-vehicle weapons.

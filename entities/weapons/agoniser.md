@@ -3,7 +3,7 @@ title: "Agoniser"
 slug: agoniser
 type: weapon
 created: 2026-12-18
-updated: 2026-12-21
+updated: 2026-12-22
 lines: [rt, dh2]
 tags: [weapon, line-rt, line-dh2]
 sources:
@@ -33,3 +33,7 @@ _Source: RT intothestorm, p. 125_
 A weapon capable of inflicting unrelenting torment, the agoniser usually takes the form of a barbed whip made from an unknown xenos material. Rare even in the hands of the most Radical Inquisitors or their most vicious of Acolytes, it overloads a target’s nervous systems with each cruel lash, inflicting gruesome neural damage regardless of the target’s size or protection. When a character suffers Critical damage from an attack with a Best craftsmanship agoniser, his Perception characteristic is also permanently reduced by 1d5.
 
 _Source: DH2 Enemies Without, p. 47_
+
+## Category notes
+
+**Exotic Melee Weapons** (RT intothestorm, p. 125): All manner of strange an exotic weapons can be found in the far reaches of the Koronus Expanse. Some are developed by lost human cultures, while others are designed by strange and terrible xenos empires. Their rarity and exotic nature often makes them a prized possession for a Rogue Trader and his crew.

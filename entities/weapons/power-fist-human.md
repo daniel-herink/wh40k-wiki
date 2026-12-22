@@ -3,9 +3,9 @@ title: "Power Fist (human)"
 slug: power-fist-human
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-22
 lines: [bc]
-tags: [weapon, line-bc, no-description]
+tags: [weapon, line-bc]
 sources:
   - "bc/bc-core-rulebook p165"
 class: ["Melee"]
@@ -21,7 +21,9 @@ class: ["Melee"]
 
 ## Description
 
-_No description in source._
+Power fists are the ultimate in crushing force, amplifying the user’s strength many times such that little can withstand their might. When activated, energy fields surround the oversized gauntlet and when the wearer punches or grips a target it results in showers of flesh and bone, ruptured armour, and holed hull plating. They are a standard weapon for Terminator-suited Chaos Space Marines, but others adopt backpack mounted power supplies to wear them in lesser armours. This weapon doubles the user’s Strength Bonus. This is a one-handed melee weapon.
+
+_Source: BC Core Rulebook, p. 164 (described under “Power Fist”)_
 
 ## Category notes
 

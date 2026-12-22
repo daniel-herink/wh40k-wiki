@@ -10,6 +10,13 @@
    "table_page": 8,
    "section": null,
    "match": null,
+   "categories": [
+    {
+     "heading": "Techxorcism Weapons",
+     "page": 8,
+     "text": "Utilising a unique form of energy specifically designed to destroy technology and drive out machine-spirits, Techxorcism weapons can render units of Servitors inoperable in a single blast, or leave a Tech-Priest on the ground desperately gasping for air as his implants all fail. Given the choice, the Lathes would ban such weapons, but unfortunately for the Mechanicus of Calixis there are other powerful organisations within the Sector that consider these weapons vital tools in the war against the enemies of Mankind. Legends say they are a forbidden result of the Malygrisian Tech-Heresy. No Calixian forge world makes these weapons, or if they do they are unwilling to admit it, but examples of the weapons seem to permeate the criminal underbelly of the entire Sector. There are numerous examples of Techxorcism weaponry, but the most common are a rapid fire rifle often used for suppressing fire and a highly destructive cannon that can render entire squads of enemy troops helpless in a single blast. The Agents of the Lords Dragon are quick to respond to rumoured Techxorcism weapon caches or heretical forges producing them, but even their keen eyes cannot look everywhere at once. To use a Techxorcism weapon, the character must have the Exotic Weapon Training (Techxorcism) Talent."
+    }
+   ],
    "category_heading": "Techxorcism Weapons",
    "category_page": 8,
    "category_text": "Utilising a unique form of energy specifically designed to destroy technology and drive out machine-spirits, Techxorcism weapons can render units of Servitors inoperable in a single blast, or leave a Tech-Priest on the ground desperately gasping for air as his implants all fail. Given the choice, the Lathes would ban such weapons, but unfortunately for the Mechanicus of Calixis there are other powerful organisations within the Sector that consider these weapons vital tools in the war against the enemies of Mankind. Legends say they are a forbidden result of the Malygrisian Tech-Heresy. No Calixian forge world makes these weapons, or if they do they are unwilling to admit it, but examples of the weapons seem to permeate the criminal underbelly of the entire Sector. There are numerous examples of Techxorcism weaponry, but the most common are a rapid fire rifle often used for suppressing fire and a highly destructive cannon that can render entire squads of enemy troops helpless in a single blast. The Agents of the Lords Dragon are quick to respond to rumoured Techxorcism weapon caches or heretical forges producing them, but even their keen eyes cannot look everywhere at once. To use a Techxorcism weapon, the character must have the Exotic Weapon Training (Techxorcism) Talent."
@@ -22,6 +29,13 @@
    "table_page": 8,
    "section": null,
    "match": null,
+   "categories": [
+    {
+     "heading": "Techxorcism Weapons",
+     "page": 8,
+     "text": "Utilising a unique form of energy specifically designed to destroy technology and drive out machine-spirits, Techxorcism weapons can render units of Servitors inoperable in a single blast, or leave a Tech-Priest on the ground desperately gasping for air as his implants all fail. Given the choice, the Lathes would ban such weapons, but unfortunately for the Mechanicus of Calixis there are other powerful organisations within the Sector that consider these weapons vital tools in the war against the enemies of Mankind. Legends say they are a forbidden result of the Malygrisian Tech-Heresy. No Calixian forge world makes these weapons, or if they do they are unwilling to admit it, but examples of the weapons seem to permeate the criminal underbelly of the entire Sector. There are numerous examples of Techxorcism weaponry, but the most common are a rapid fire rifle often used for suppressing fire and a highly destructive cannon that can render entire squads of enemy troops helpless in a single blast. The Agents of the Lords Dragon are quick to respond to rumoured Techxorcism weapon caches or heretical forges producing them, but even their keen eyes cannot look everywhere at once. To use a Techxorcism weapon, the character must have the Exotic Weapon Training (Techxorcism) Talent."
+    }
+   ],
    "category_heading": "Techxorcism Weapons",
    "category_page": 8,
    "category_text": "Utilising a unique form of energy specifically designed to destroy technology and drive out machine-spirits, Techxorcism weapons can render units of Servitors inoperable in a single blast, or leave a Tech-Priest on the ground desperately gasping for air as his implants all fail. Given the choice, the Lathes would ban such weapons, but unfortunately for the Mechanicus of Calixis there are other powerful organisations within the Sector that consider these weapons vital tools in the war against the enemies of Mankind. Legends say they are a forbidden result of the Malygrisian Tech-Heresy. No Calixian forge world makes these weapons, or if they do they are unwilling to admit it, but examples of the weapons seem to permeate the criminal underbelly of the entire Sector. There are numerous examples of Techxorcism weaponry, but the most common are a rapid fire rifle often used for suppressing fire and a highly destructive cannon that can render entire squads of enemy troops helpless in a single blast. The Agents of the Lords Dragon are quick to respond to rumoured Techxorcism weapon caches or heretical forges producing them, but even their keen eyes cannot look everywhere at once. To use a Techxorcism weapon, the character must have the Exotic Weapon Training (Techxorcism) Talent."
@@ -33,7 +47,8 @@
    "kind": "weapon-ranged",
    "table_page": 9,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 1,
@@ -42,7 +57,8 @@
    "kind": "weapon-ranged",
    "table_page": 9,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 2,
@@ -55,7 +71,8 @@
    "page": 10,
    "heading": "Cataclysmus Device",
    "text": "Cast from the surface of Lathe-Hadd for being “insufficiently respectful of the past”, a small sub-cult of the Mechanicus fled from the Lathe Worlds to continue their dangerous experiments elsewhere. Rumours that they ran to the dark world of Lacuna remain unconfirmed, but what is known is that they succeeded in reviving a piece of technology long dismissed by the Adeptus Mechanicus as too wasteful and inefficient, namely the ancient and widely-proscribed method of heavy material micro-fission. However unlike capital-class devices of similar design this sect sought to create a handheld device that could be used in close-ranged fire fights. Anyone caught within the blast radius of a Cataclysmus Device must take a Very Hard (–30) Strength Test or be knocked prone. Any character that survives the blast from a Cataclysmus Device must make a Difficult (–10) Toughness Test, and suffer one point of permanent Toughness Damage for every Degree of Failure. Affected characters must repeat this Test every hour until they receive anti-radiation treatment. Cataclysmus Devices detonate too easily to be fired from grenade launchers, and can only be thrown.",
-   "chars": 1158
+   "chars": 1158,
+   "categories": []
   },
   {
    "table": 2,
@@ -64,7 +81,8 @@
    "kind": "weapon-ranged",
    "table_page": 9,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 2,
@@ -73,7 +91,8 @@
    "kind": "weapon-ranged",
    "table_page": 9,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 2,
@@ -87,6 +106,13 @@
    "heading": "Airburst Torpedo",
    "text": "Timed to explode a fraction of a second after vaulting from the earth, airburst torpedoes send razor-sharp shrapnel in all directions. Airburst torpedoes reduce any Armour Points the target is receiving from cover by half, rounding up.",
    "chars": 235,
+   "categories": [
+    {
+     "heading": "Grenades and Torpedoes",
+     "page": 9,
+     "text": "The mysteries of the Machine God are readily apparent in the wondrous devices his servants use for his glory. This is especially true for those rare creations that can shine dazzling light on those who would hide from his gaze, or even stop them in time so they can be dispatched before they are aware of their fate."
+    }
+   ],
    "category_heading": "Grenades and Torpedoes",
    "category_page": 9,
    "category_text": "The mysteries of the Machine God are readily apparent in the wondrous devices his servants use for his glory. This is especially true for those rare creations that can shine dazzling light on those who would hide from his gaze, or even stop them in time so they can be dispatched before they are aware of their fate."
@@ -103,6 +129,13 @@
    "heading": "EMP Torpedo",
    "text": "Activating the moment they reach the surface, EMP torpedoes do not directly damage their targets but instead send wave upon wave of electromagnetic radiation in all directions until the torpedo’s small generator burns out.",
    "chars": 222,
+   "categories": [
+    {
+     "heading": "Grenades and Torpedoes",
+     "page": 9,
+     "text": "The mysteries of the Machine God are readily apparent in the wondrous devices his servants use for his glory. This is especially true for those rare creations that can shine dazzling light on those who would hide from his gaze, or even stop them in time so they can be dispatched before they are aware of their fate."
+    }
+   ],
    "category_heading": "Grenades and Torpedoes",
    "category_page": 9,
    "category_text": "The mysteries of the Machine God are readily apparent in the wondrous devices his servants use for his glory. This is especially true for those rare creations that can shine dazzling light on those who would hide from his gaze, or even stop them in time so they can be dispatched before they are aware of their fate."
@@ -119,6 +152,13 @@
    "heading": "Incendiary Torpedo",
    "text": "Like airburst torpedoes, incendiary torpedoes explode just after leaving the ground. However, rather than shrapnel, they instead unleash a splash of promethium in all directions. Anyone hit by an incendiary torpedo must make a Difficult (–10) Agility Test or be set on fire.",
    "chars": 274,
+   "categories": [
+    {
+     "heading": "Grenades and Torpedoes",
+     "page": 9,
+     "text": "The mysteries of the Machine God are readily apparent in the wondrous devices his servants use for his glory. This is especially true for those rare creations that can shine dazzling light on those who would hide from his gaze, or even stop them in time so they can be dispatched before they are aware of their fate."
+    }
+   ],
    "category_heading": "Grenades and Torpedoes",
    "category_page": 9,
    "category_text": "The mysteries of the Machine God are readily apparent in the wondrous devices his servants use for his glory. This is especially true for those rare creations that can shine dazzling light on those who would hide from his gaze, or even stop them in time so they can be dispatched before they are aware of their fate."
@@ -135,6 +175,13 @@
    "heading": "Standard Torpedo",
    "text": "This high explosive charge detonates moments before reaching the surface, sending a concentrated blast directly upwards. Anyone hit by a standard torpedo must take a Difficult (–10) Strength Test or be knocked prone. The blast area is considered difficult ground from that point onwards.",
    "chars": 287,
+   "categories": [
+    {
+     "heading": "Grenades and Torpedoes",
+     "page": 9,
+     "text": "The mysteries of the Machine God are readily apparent in the wondrous devices his servants use for his glory. This is especially true for those rare creations that can shine dazzling light on those who would hide from his gaze, or even stop them in time so they can be dispatched before they are aware of their fate."
+    }
+   ],
    "category_heading": "Grenades and Torpedoes",
    "category_page": 9,
    "category_text": "The mysteries of the Machine God are readily apparent in the wondrous devices his servants use for his glory. This is especially true for those rare creations that can shine dazzling light on those who would hide from his gaze, or even stop them in time so they can be dispatched before they are aware of their fate."
@@ -151,9 +198,7 @@
    "heading": "Cranial Armour",
    "text": "Inserted just beneath the skin, Cranial Armour adds an extra level of protection that could be the difference between life and death. Cranial Armour adds +1 to any armour on the head, stacking with other types of armour as well as Talents that provide Armour Points (such as The Flesh is Weak). Poor-Quality Cranial Armour is crude and obvious, permanently reducing the user’s Fellowship by 1d10. Good-Craftsmanship Cranial Armour adds an additional +1 (for a total of +2)Armour to the head.",
    "chars": 491,
-   "category_heading": "Cameleoline Grid",
-   "category_page": 10,
-   "category_text": "The name Cameleoline Grid is actually a way of referring to a series of similar devices that have been located in ancient storage reliquaries and tech-vaults across the Calixis Sector. No two Cameleoline Grids are alike, and they vary in size from several metres to several hundred metres across. Their common features are flexible interlocking screens that are held up by strong tungsten rods. The rods are sometimes up to six metres high, and the screens themselves vary in colour from a deep green to pitch black, but this changes once an electrical current is run across their surface. Almost instantaneously, the screens change colour to match their surroundings, effectively hiding everything underneath them, much like cameleoline material. It is not understood how these screens achieve this effect, and repairing the individual screens has proven to be impossible, but those lucky enough to possess even a small Cameleoline Grid have a decisive advantage when it comes to spying or hiding objects from prying eyes. Cameleoline Grids vary in size, and it is up to the GM to determine how much of an area the grid covers. Cameleoline Grids do not require much expertise to use, and setting one up is similar to setting up a large tent or tarpaulin. Almost any power source can be used to activate a Cameleoline Grid—all the device requires is a steady electrical current. Those under a Cameleoline Grid are effectively invisible, granting a +50 bonus to any Concealment Tests made when hiding under the grid. The grid itself provides no cover, and each panel—usually no more than two metres across—cannot be repaired if damaged."
+   "categories": []
   },
   {
    "table": 3,
@@ -167,9 +212,7 @@
    "heading": "Dark Mask",
    "text": "Throughout the Calixian underworld there is a rare substance commonly referred to as Dark Mask or Lacuna dust, although it is not known if Lacuna is its true world of origin. Said to be a darker than the void itself, the substance can be used to cover a surface, or even a person, rendering him all but invisible in low-light situations. Even active scanners have difficulty locating items coated in Dark Mask. Dark Mask can be applied to anything, including weapons, clothing, and bare skin. When hiding in shadow or during low-light situations, Dark Mask gives a +60 bonus to Concealment Tests. Characters using scanning equipment, such as auspexes, can only locate someone or something covered in Dark Mask if they pass a Very Hard (–30) Tech-Use Test when using the device. A single canister of Dark Mask contains enough dust to cover a single standardsized human (plus clothing and basic equipment).",
    "chars": 904,
-   "category_heading": "Cameleoline Grid",
-   "category_page": 10,
-   "category_text": "The name Cameleoline Grid is actually a way of referring to a series of similar devices that have been located in ancient storage reliquaries and tech-vaults across the Calixis Sector. No two Cameleoline Grids are alike, and they vary in size from several metres to several hundred metres across. Their common features are flexible interlocking screens that are held up by strong tungsten rods. The rods are sometimes up to six metres high, and the screens themselves vary in colour from a deep green to pitch black, but this changes once an electrical current is run across their surface. Almost instantaneously, the screens change colour to match their surroundings, effectively hiding everything underneath them, much like cameleoline material. It is not understood how these screens achieve this effect, and repairing the individual screens has proven to be impossible, but those lucky enough to possess even a small Cameleoline Grid have a decisive advantage when it comes to spying or hiding objects from prying eyes. Cameleoline Grids vary in size, and it is up to the GM to determine how much of an area the grid covers. Cameleoline Grids do not require much expertise to use, and setting one up is similar to setting up a large tent or tarpaulin. Almost any power source can be used to activate a Cameleoline Grid—all the device requires is a steady electrical current. Those under a Cameleoline Grid are effectively invisible, granting a +50 bonus to any Concealment Tests made when hiding under the grid. The grid itself provides no cover, and each panel—usually no more than two metres across—cannot be repaired if damaged."
+   "categories": []
   },
   {
    "table": 3,
@@ -183,9 +226,7 @@
    "heading": "Luma-Crete",
    "text": "While most within the Mechanicus look to replace weak flesh with strong machinery, there are those that have found ways of chemically bolstering skin and muscle to make it as hard and resilient as any cybernetic implant. Known as Luma-Crete, the substance is injected into various points of the body, and for a short time, it bolsters exposed flesh, turning it a glowing dullish grey that resists the extremes of temperature and even hard vacuum. Once injected with Luma-Crete, a character gains The Flesh is Weak Trait equal to half of his Toughness Bonus (rounding up). He also gains the Resistance (Heat) Trait, and a +10 bonus to any Tests made to resist the effects of radiation. This effects last for 1d5 hours, and once it wears off the character gains 1d5 levels of Fatigue.",
    "chars": 782,
-   "category_heading": "Cameleoline Grid",
-   "category_page": 10,
-   "category_text": "The name Cameleoline Grid is actually a way of referring to a series of similar devices that have been located in ancient storage reliquaries and tech-vaults across the Calixis Sector. No two Cameleoline Grids are alike, and they vary in size from several metres to several hundred metres across. Their common features are flexible interlocking screens that are held up by strong tungsten rods. The rods are sometimes up to six metres high, and the screens themselves vary in colour from a deep green to pitch black, but this changes once an electrical current is run across their surface. Almost instantaneously, the screens change colour to match their surroundings, effectively hiding everything underneath them, much like cameleoline material. It is not understood how these screens achieve this effect, and repairing the individual screens has proven to be impossible, but those lucky enough to possess even a small Cameleoline Grid have a decisive advantage when it comes to spying or hiding objects from prying eyes. Cameleoline Grids vary in size, and it is up to the GM to determine how much of an area the grid covers. Cameleoline Grids do not require much expertise to use, and setting one up is similar to setting up a large tent or tarpaulin. Almost any power source can be used to activate a Cameleoline Grid—all the device requires is a steady electrical current. Those under a Cameleoline Grid are effectively invisible, granting a +50 bonus to any Concealment Tests made when hiding under the grid. The grid itself provides no cover, and each panel—usually no more than two metres across—cannot be repaired if damaged."
+   "categories": []
   },
   {
    "table": 3,
@@ -199,9 +240,7 @@
    "heading": "Synthmuscle Graft",
    "text": "This dense vat-grown muscle tissue is augmented with flakweave and once implanted into existing muscle tissue increases the user’s strength substantially. Users gain a +1 to their Strength Bonus for a normal implantation. Good- Craftsmanship grafts grant the Unnatural Strength (x2) Trait, but also impose a –10 penalty to any Agility Tests the user attempts to make due to the misshapen nature of his body.",
    "chars": 407,
-   "category_heading": "Cameleoline Grid",
-   "category_page": 10,
-   "category_text": "The name Cameleoline Grid is actually a way of referring to a series of similar devices that have been located in ancient storage reliquaries and tech-vaults across the Calixis Sector. No two Cameleoline Grids are alike, and they vary in size from several metres to several hundred metres across. Their common features are flexible interlocking screens that are held up by strong tungsten rods. The rods are sometimes up to six metres high, and the screens themselves vary in colour from a deep green to pitch black, but this changes once an electrical current is run across their surface. Almost instantaneously, the screens change colour to match their surroundings, effectively hiding everything underneath them, much like cameleoline material. It is not understood how these screens achieve this effect, and repairing the individual screens has proven to be impossible, but those lucky enough to possess even a small Cameleoline Grid have a decisive advantage when it comes to spying or hiding objects from prying eyes. Cameleoline Grids vary in size, and it is up to the GM to determine how much of an area the grid covers. Cameleoline Grids do not require much expertise to use, and setting one up is similar to setting up a large tent or tarpaulin. Almost any power source can be used to activate a Cameleoline Grid—all the device requires is a steady electrical current. Those under a Cameleoline Grid are effectively invisible, granting a +50 bonus to any Concealment Tests made when hiding under the grid. The grid itself provides no cover, and each panel—usually no more than two metres across—cannot be repaired if damaged."
+   "categories": []
   }
  ]
 }

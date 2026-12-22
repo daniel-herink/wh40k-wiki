@@ -3,7 +3,7 @@ title: "Chainblade"
 slug: chainblade
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-22
 lines: [dh2]
 tags: [weapon, line-dh2]
 sources:
@@ -24,3 +24,7 @@ class: ["Melee"]
 Chainblades are one of the smallest chain weapons, little more than a knife with a tiny chain around its edge. The size is deceptive, for the extra tearing the chain provides makes it much more effective than any ordinary dagger.
 
 _Source: DH2 Core Rulebook, p. 159_
+
+## Category notes
+
+**Chain Weapons** (DH2 Core Rulebook, p. 159): The roar of a chainsword is one of the signature sounds of the Imperium at war. Chain weapons have been found in human armies dating to the Great Crusades, when they helped unite Terra and then the galaxy under the rightful rule of the Emperor. They are brutal and horrific, using loops of rapidly moving metal teeth set along an edge to tear apart flesh and armour. Even with their engines stilled, the serrated chain can still be used to deadly effect.

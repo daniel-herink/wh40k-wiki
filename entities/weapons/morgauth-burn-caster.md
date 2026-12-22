@@ -3,7 +3,7 @@ title: "Morgauth Burn Caster"
 slug: morgauth-burn-caster
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-22
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:

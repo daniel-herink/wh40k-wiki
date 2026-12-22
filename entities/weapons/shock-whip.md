@@ -3,7 +3,7 @@ title: "Shock Whip"
 slug: shock-whip
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-22
 lines: [dh2]
 tags: [weapon, line-dh2]
 sources:
@@ -24,3 +24,7 @@ class: ["Melee"]
 This weapon is common wherever there are workers or slaves requiring additional encouragement to improve their efforts. Though not designed for combat, the extra reach it offers can mean the difference that halts a dark ritual or xenos incursion.
 
 _Source: DH2 Core Rulebook, p. 162_
+
+## Category notes
+
+**Shock Weapons** (DH2 Core Rulebook, p. 162): As the name suggests, shock weapons use violent electrical discharges to add additional power to each strike. Most are designed to harm rather than kill, leaving painful burns rather than corpses. They are ideal for encouraging productivity in hive factories, and quelling riots when workers rebel against their rightful lot in the Imperium.

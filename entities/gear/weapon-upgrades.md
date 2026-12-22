@@ -3,7 +3,7 @@ title: "Weapon Upgrades"
 slug: gear/weapon-upgrades
 type: gear-category
 created: 2026-12-18
-updated: 2026-12-21
+updated: 2026-12-22
 lines: [dh1, rt, dw, ow, dh2]
 tags: [gear, weapon-upgrades] 
 sources:
@@ -28,7 +28,6 @@ sources:
 |---|---|
 | [Adamantine Chainguard](#adamantine-chainguard) | DH2 |
 | [Adamantine Hilt Guard](#adamantine-hilt-guard) | RT |
-| [Arm Weapon Mounting](#arm-weapon-mounting) | DW |
 | [Astartes Melee Attachment (Chain)](#astartes-melee-attachment-chain) | DW |
 | [Astartes Melee Attachment (Mono)](#astartes-melee-attachment-mono) | DW |
 | [Auto-Senses](#auto-senses) | DH2 |
@@ -56,7 +55,7 @@ sources:
 | [Extra Grip](#extra-grip) | DH1, OW |
 | [Fire Selector](#fire-selector) | DH1, DH2, RT, DW |
 | [Fluid Action](#fluid-action) | DH2 |
-| [Forearm Weapon Mounting](#forearm-weapon-mounting) | DH1, DH2, RT, OW |
+| [Forearm Weapon Mounting](#forearm-weapon-mounting) | DH1, DH2, RT, DW, OW |
 | [Grapnel Mounting](#grapnel-mounting) | OW |
 | [Gun Carriage](#gun-carriage) | OW |
 | [Gun Shield](#gun-shield) | OW |
@@ -127,18 +126,6 @@ _Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 50_
 More than a simple crossguards or quillons, some sword hilts provide significant protection to the hand that wields them. The best of these are basket-hilt guards crafted from adamantium alloys that effectively shield the whole hand. Some hilts are elaborately fashioned with intricate designs, effigies of Imperial saints, or even the noble visage of the Emperor Himself. Melee weapons with adamantine hilt guards grant an additional two Degrees of Success on successful Weapon Skill Tests when using the Disarm Talent and grant 2 additional Armour Points to the arm wielding the sword.
 
 _Source: RT faithandcoin, p. 92_
-
-## Arm Weapon Mounting
-
-| Source | Page | Wt | Req | Renown |
-|---|---|---|---|---|
-| DW Core Rulebook | 158 | +1.5 | 10 | Distinguished |
-
-### Description
-
-This heavy bracing allows a single ranged weapon to be mounted along the arm, with specific hand movements or MIU input triggering the weapon. This allows the user to keep both hands free, and can have a strong visual impression as the Battle-Brother brings forth a storm of destruction with the sweep of his hand. This upgrade reduces the weapon’s Range by 30%. It is also possible to mount a weapon at the shoulder instead of on the forearm, with the same effects. Upgrades: Las, Solid Projectile, Bolt, or Melta Pistol, or Auxiliary Grenade Launcher
-
-_Source: DW Core Rulebook, p. 157_
 
 ## Astartes Melee Attachment (Chain)
 
@@ -529,12 +516,13 @@ _Source: DH2 Core Rulebook, p. 164_
 
 ## Forearm Weapon Mounting
 
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 180 | +1kg | 300 | Scarce |
-| RT Core Rulebook | 134 | +1 kg | — | Scarce |
-| OW Core Rulebook | 189 | +1kg | — | Scarce |
-| DH2 Core Rulebook | 165 | +1kg | — | Scarce |
+| Source | Page | Wt | Cost | Availability | Req | Renown |
+|---|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 180 | +1kg | 300 | Scarce | — | — |
+| RT Core Rulebook | 134 | +1 kg | — | Scarce | — | — |
+| DW Core Rulebook (as “Arm Weapon Mounting”) | 158 | +1.5 | — | — | 10 | Distinguished |
+| OW Core Rulebook | 189 | +1kg | — | Scarce | — | — |
+| DH2 Core Rulebook | 165 | +1kg | — | Scarce | — | — |
 
 ### Description
 
@@ -547,6 +535,12 @@ _Source: DH1 The Inquisitor's Handbook, p. 179_
 This heavy bracing allows a single ranged weapon to be mounted along the arm, with specific hand movements triggering the weapon. It allows the user to keep both hands free, and can have a strong visual impression on their foes as fire seems to appear from the user’s outstretched arms. This upgrade reduces the Weapon’s range by 30%. Upgrades: Primitive, Las, Solid Projectile, Bolt, or Melta pistol.
 
 _Source: RT Core Rulebook, p. 134_
+
+#### Deathwatch
+
+This heavy bracing allows a single ranged weapon to be mounted along the arm, with specific hand movements or MIU input triggering the weapon. This allows the user to keep both hands free, and can have a strong visual impression as the Battle-Brother brings forth a storm of destruction with the sweep of his hand. This upgrade reduces the weapon’s Range by 30%. It is also possible to mount a weapon at the shoulder instead of on the forearm, with the same effects. Upgrades: Las, Solid Projectile, Bolt, or Melta Pistol, or Auxiliary Grenade Launcher
+
+_Source: DW Core Rulebook, p. 157_
 
 #### Only War
 

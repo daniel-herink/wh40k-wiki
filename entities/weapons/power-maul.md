@@ -3,7 +3,7 @@ title: "Power Maul"
 slug: power-maul
 type: weapon
 created: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-22
 lines: [dh1, rt, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-ow, line-dh2]
 sources:
@@ -16,6 +16,14 @@ aliases: ["Agni-pattern Power Maul (High power)", "Agni-pattern Power Maul (Low 
 ---
 
 # Power Maul
+
+## Description
+
+**Power Weapons** (RT Core Rulebook, p. 131): Power weapons project a disruptive energy field along the blade or head of a weapon, allowing it to slice armour or strike with explosive impact. In theory any weapon can be upgraded to a power weapon given the necessary technology. Many of these weapons use subtle mechanisms and can appear normal until activated, whereupon crackles of revealing lightning run across the blade. A power weapon can still be used as an ordinary weapon should its power source run dry or become damaged.
+
+**Power Weapons** (OW Core Rulebook, p. 187): Power weapons project a disruptive energy field along the blade or head of a weapon, allowing it to slice armour or strike with explosive impact. Many of these weapons use subtle mechanisms and can appear normal until activated, whereupon crackling lightning runs across the blade. A power weapon can still be used as an ordinary weapon should its power source run dry or become damaged. To use the various classes of Power weapons, a character must have the Weapon Training (Power) Talent.
+
+**Power Weapons** (DH2 Core Rulebook, p. 162): These weapons generate a disruptive energy field along their edge or head, which can puncture even the thickest of armour with each explosive strike. Some appear as ornamented variants of base metal, only revealing their true nature when activated and crackles of lightning dance across the surface. They still function as dangerous weapons even when disabled or their power source is exhausted, or if the wielder prefers a more inconspicuous approach in combat.
 
 ## Power Maul (Low)
 

@@ -3,7 +3,7 @@ title: "Twin Lasgun"
 slug: twin-lasgun
 type: weapon
 created: 2026-12-18
-updated: 2026-12-21
+updated: 2026-12-22
 lines: [dh1]
 tags: [weapon, line-dh1, no-description]
 sources:
@@ -22,7 +22,3 @@ class: ["Basic"]
 ## Description
 
 _No description in source._
-
-## Category notes
-
-**Las Weapons** (DH1 The Inquisitor's Handbook, p. 173): “Funniest thing I ever did see. Big guy comes a roaring over the trench waving this huge chain axe around. I get a quick shot, las in the belly, but he’s sill standin’. He rears back to swing and the axe gets chunked up in the mud and flakboard. Stuck good, ain’t comin’ out. So he turns around to use both hands to try and haul it out. Still nothing. I’m starin’ fit to bust waiting for the blow, till finally I get me’ wits and pops him in the back of the head.” — Trooper Gavin Calmor, 21st Artor Artillery Brigade.

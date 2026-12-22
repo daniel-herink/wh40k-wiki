@@ -3,7 +3,7 @@ title: "Incinerator"
 slug: incinerator
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-22
 lines: [rt, dh2]
 tags: [weapon, line-rt, line-dh2]
 sources:
@@ -32,3 +32,7 @@ _Source: RT faithandcoin, p. 85_
 Usually gifted to Ordo Malleus Inquisitors of rare skill, incinerators use psychically impregnated promethium that burns mortal flesh and unholy skin with equal ferocity. An Incinerator ignores any protective benefits granted by psychic powers, and targets in its area of effect suffer a –10 penalty on Agility tests to avoid the flames for each point of the wielder’s psy rating.
 
 _Source: DH2 Enemies Beyond, p. 41_
+
+## Category notes
+
+**Flame Weapons** (RT faithandcoin, p. 85): Many faithful fanatics of the Imperial Creed wield flame weapons. The more reflective amongst these individuals might see the fires as a symbol of their all-consuming piety; others simply enjoy watching their foes burn alive.

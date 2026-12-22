@@ -3,7 +3,7 @@ title: "Kraken Tooth Dagger"
 slug: kraken-tooth-dagger
 type: weapon
 created: 2026-12-18
-updated: 2026-12-21
+updated: 2026-12-22
 lines: [dh1, rt]
 tags: [weapon, line-dh1, line-rt]
 sources:
@@ -32,3 +32,7 @@ _Source: DH1 The Inquisitor's Handbook, p. 163_
 Though dismissed as legend or myth, those who spend their lives in the void know that krakens do indeed exist, travelling from system to system the slow way, possibly living for millennia. No one claims to have seen a kraken, but the huge teeth found embedding in wrecked ships indicate something indeed exists to prey on ships and their crews. Each tooth is upwards of a metre long, and the pearlescent material can be carved into elegant daggers or short swords. Veteran void-farers often inscribe the blades with intricate drawings depicting mighty krakens, hoping this will appease their beast-spirits and keep them safely away.
 
 _Source: RT Core Rulebook, p. 133_
+
+## Category notes
+
+**Primitive Weapons** (RT Core Rulebook, p. 133): Basic hand weapons are a common sight throughout the Imperium and beyond, and in many places it would be unthinkable to venture forth without at least one such weapon visible on your person. Depending on the planet’s level of technology—and the wealth of the user—these can range from simple metal swords to high-tech blades made of exotic materials.

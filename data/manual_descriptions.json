@@ -252,5 +252,250 @@
   "name": "Scourge Boltgun",
   "page": 172,
   "heading": "Mars Pattern MarkII Scourge Boltgun"
+ },
+ {
+  "slug": "bc-core-rulebook",
+  "name": "Legion Bolter",
+  "page": 157,
+  "heading": "BOLTGUN",
+  "categories": [
+   [
+    158,
+    "LEGION BOLT WEAPONS"
+   ]
+  ]
+ },
+ {
+  "slug": "bc-core-rulebook",
+  "name": "Legion Bolt Pistol",
+  "page": 158,
+  "heading": "BOLT PISTOL",
+  "categories": [
+   [
+    158,
+    "LEGION BOLT WEAPONS"
+   ]
+  ]
+ },
+ {
+  "slug": "bc-core-rulebook",
+  "name": "Legion Combibolter",
+  "page": 158,
+  "heading": "COMBI-BOLTER",
+  "categories": [
+   [
+    158,
+    "LEGION BOLT WEAPONS"
+   ]
+  ]
+ },
+ {
+  "slug": "bc-core-rulebook",
+  "name": "Legion Heavy Bolter",
+  "page": 158,
+  "heading": "HEAVY BOLTER",
+  "categories": [
+   [
+    158,
+    "LEGION BOLT WEAPONS"
+   ]
+  ]
+ },
+ {
+  "slug": "bc-core-rulebook",
+  "name": "Legion Meltagun",
+  "page": 158,
+  "heading": "MELTAGUN",
+  "categories": [
+   [
+    158,
+    "LEGION MELTAGUN"
+   ]
+  ]
+ },
+ {
+  "slug": "bc-core-rulebook",
+  "name": "Legion Plasma Gun",
+  "page": 159,
+  "heading": "PLASMA GUN",
+  "categories": [
+   [
+    159,
+    "LEGION PLASMA WEAPONS"
+   ]
+  ]
+ },
+ {
+  "slug": "bc-core-rulebook",
+  "name": "Legion Plasma Pistol",
+  "page": 159,
+  "heading": "PLASMA PISTOL",
+  "categories": [
+   [
+    159,
+    "LEGION PLASMA WEAPONS"
+   ]
+  ]
+ },
+ {
+  "slug": "bc-core-rulebook",
+  "name": "Legion Flamer",
+  "page": 159,
+  "heading": "FLAMER",
+  "categories": [
+   [
+    159,
+    "LEGION FLAME WEAPONS"
+   ]
+  ]
+ },
+ {
+  "slug": "bc-core-rulebook",
+  "name": "Legion Heavy Flamer",
+  "page": 159,
+  "heading": "HEAVY FLAMER",
+  "categories": [
+   [
+    159,
+    "LEGION FLAME WEAPONS"
+   ]
+  ]
+ },
+ {
+  "slug": "bc-core-rulebook",
+  "name": "Legion Frag Grenade",
+  "page": 160,
+  "heading": "FRAG",
+  "categories": [
+   [
+    161,
+    "LEGION GRENADES"
+   ]
+  ]
+ },
+ {
+  "slug": "bc-core-rulebook",
+  "name": "Legion Krak Grenade",
+  "page": 161,
+  "heading": "KRAK",
+  "categories": [
+   [
+    161,
+    "LEGION GRENADES"
+   ]
+  ]
+ },
+ {
+  "slug": "bc-core-rulebook",
+  "name": "Power Fist (Legion)",
+  "page": 164,
+  "heading": "POWER FIST"
+ },
+ {
+  "slug": "bc-core-rulebook",
+  "name": "Power Fist (human)",
+  "page": 164,
+  "heading": "POWER FIST"
+ },
+ {
+  "slug": "bc-core-rulebook",
+  "name": "Chainaxe (human)",
+  "page": 163,
+  "heading": "CHAINAXE (LEGION AND HUMAN VARIANT)"
+ },
+ {
+  "slug": "bc-core-rulebook",
+  "name": "Noise Marines Sonic Blaster",
+  "page": 161,
+  "heading": "NOISE MARINE SONIC BLASTER",
+  "categories": [
+   [
+    162,
+    "Using Sonic Weaponry"
+   ]
+  ]
+ },
+ {
+  "slug": "bc-core-rulebook",
+  "name": "Noise Marine Doom Siren",
+  "page": 161,
+  "heading": "NOISE MARINE DOOM SIREN",
+  "categories": [
+   [
+    162,
+    "Using Sonic Weaponry"
+   ]
+  ]
+ },
+ {
+  "slug": "bc-core-rulebook",
+  "name": "Noise Marine Blastmaster (Explosive Crescendo)",
+  "page": 161,
+  "heading": "NOISE MARINE BLASTMASTER",
+  "categories": [
+   [
+    162,
+    "Using Sonic Weaponry"
+   ]
+  ]
+ },
+ {
+  "slug": "bc-core-rulebook",
+  "name": "Noise Marine Blastmaster (Hail of Noise)",
+  "page": 161,
+  "heading": "NOISE MARINE BLASTMASTER",
+  "categories": [
+   [
+    162,
+    "Using Sonic Weaponry"
+   ]
+  ]
+ },
+ {
+  "slug": "dw-corerulebook",
+  "name": "Astartes Boltgun (Stalker)",
+  "page": 147,
+  "heading": "ASTARTES BOLTGUN (STALKER PATTERN)",
+  "also": "Awareness Tests to hear shots made with a Stalker-pattern"
+ },
+ {
+  "slug": "rt-corerulebook",
+  "name": "Digi-flamer",
+  "categories": [
+   [
+    128,
+    "dIgItal WeaPoNs"
+   ]
+  ]
+ },
+ {
+  "slug": "rt-corerulebook",
+  "name": "Digi-melta",
+  "categories": [
+   [
+    128,
+    "dIgItal WeaPoNs"
+   ]
+  ]
+ },
+ {
+  "slug": "rt-corerulebook",
+  "name": "Digi-needler",
+  "categories": [
+   [
+    128,
+    "dIgItal WeaPoNs"
+   ]
+  ]
+ },
+ {
+  "slug": "rt-corerulebook",
+  "name": "Digi-laser",
+  "categories": [
+   [
+    128,
+    "dIgItal WeaPoNs"
+   ]
+  ]
  }
 ]

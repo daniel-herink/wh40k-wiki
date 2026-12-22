@@ -13,7 +13,8 @@
    "page": 123,
    "heading": "Abyssal Staff",
    "text": "As dark as onyx and decorated with symbols designed to prey on the subconscious fears of mortals, an Abyssal Staff blasts the sanity of a Psychomancer’s foes. When used, an Abyssal Staff emits a gout of shadow out to the weapon’s range, and is otherwise treated as a weapon with the Flame Quality except that it cannot set targets on fire. Any characters caught in the cloud of darkness suffer 1d10+3 Willpower Damage and 1d5 Insanity Points, both reduced by the target’s WP Bonus to a minimum of 1.",
-   "chars": 499
+   "chars": 499,
+   "categories": []
   },
   {
    "table": 0,
@@ -26,7 +27,8 @@
    "page": 124,
    "heading": "Eldritch Lance",
    "text": "This long stave is laced with arcane circuitry, its flared tip studded with focusing crystals. An Eldritch Lance emits a beam of annihilating energy, compared to which the Staff of Light seems but a toy. For those rare cases when the Cryptek’s enemies survive long enough to engage him in close combat, the Eldritch Lance can be wielded in a manner akin to a spear. An Eldritch Lance functions as both a melee and a ranged weapon with the profiles listed in Table 3-2: Cryptek Weapons on page124.",
-   "chars": 496
+   "chars": 496,
+   "categories": []
   },
   {
    "table": 0,
@@ -39,7 +41,8 @@
    "page": 126,
    "heading": "Harp of Dissonance",
    "text": "Many an enemy has underestimated the power of this strange, alchemical weapon, most often fatally. An irregularly shaped metallic casket, a Harp of Dissonance is laced with numerous strings of different materials, each perfectly calibrated to a precise level of tension. A correctly played note, when amplified and focused through the arcane technology housed within the Harp, can burst the molecular bonds of nearly any material, transmuting it to brittle porcelain. A character or vehicle struck by an attack from a Harp of Dissonance loses 1d10 AP from the Location hit, applied before Damage is resolved, and loses the benefits of environmentally sealed armour.",
-   "chars": 665
+   "chars": 665,
+   "categories": []
   },
   {
    "table": 0,
@@ -52,7 +55,8 @@
    "page": 125,
    "heading": "Voltaic Staff",
    "text": "Energy continuously crackles along the length of this heavy staff, arcing between exposed storage crystals. An ideal weapon for the Cryptek who wishes to demonstrate the superiority of Necron technology, the impossibly high voltages emitted by the staff are enough to fry even the most sophisticated Imperial technology. A Voltaic Staff can be used in melee or at range with the profiles listed in Table 3-2: Cryptek Weapons. Note that Necrons are not affected by the weapon’s Haywire Quality.",
-   "chars": 493
+   "chars": 493,
+   "categories": []
   },
   {
    "table": 0,
@@ -65,7 +69,8 @@
    "page": 124,
    "heading": "Aeonstave",
    "text": "The crystalline head of an Aeonstave generates a kind of lowlevel stasis field with each blow, encapsulating the Cryptek’s enemy in a bubble of slow-time. A character struck by an Aeonstave, whether or not any Damage is suffered, has his Weapon Skill, Ballistic Skill, Agility (and movement), and Perception reduced by half for 1d5 Rounds. In addition, the character loses one Half Action each Round he is affected. Weapon Skill and Ballistic Skill Tests made to attack a target under the effects of an Aeonstave receive a +10 bonus.",
-   "chars": 533
+   "chars": 533,
+   "categories": []
   },
   {
    "table": 0,
@@ -74,7 +79,8 @@
    "kind": "weapon-ranged",
    "table_page": 125,
    "section": "Melee Weapons",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 0,
@@ -83,7 +89,8 @@
    "kind": "weapon-ranged",
    "table_page": 125,
    "section": "Melee Weapons",
-   "match": null
+   "match": null,
+   "categories": []
   }
  ]
 }

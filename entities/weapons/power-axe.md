@@ -3,7 +3,7 @@ title: "Power Axe"
 slug: power-axe
 type: weapon
 created: 2026-12-18
-updated: 2026-12-21
+updated: 2026-12-22
 lines: [rt, ow, dh2]
 tags: [weapon, line-rt, line-ow, line-dh2]
 sources:
@@ -16,6 +16,16 @@ aliases: ["Loi Pattern Power Axe", "Power Axe (Mezoa)"]
 ---
 
 # Power Axe
+
+## Description
+
+**Power Weapons** (RT Core Rulebook, p. 131): Power weapons project a disruptive energy field along the blade or head of a weapon, allowing it to slice armour or strike with explosive impact. In theory any weapon can be upgraded to a power weapon given the necessary technology. Many of these weapons use subtle mechanisms and can appear normal until activated, whereupon crackles of revealing lightning run across the blade. A power weapon can still be used as an ordinary weapon should its power source run dry or become damaged.
+
+**Power Weapons** (RT intothestorm, p. 125): Power weapons surround their blades in a disruptive field of crackling energy, amplifying their destructive force far beyond what a simple melee weapon can do. To use power weapons the character must have the Melee Weapon Training (Power) Talent, or the Thrown Weapon Training (Power) Talent, depending on the weapon.
+
+**Power Weapons** (OW Core Rulebook, p. 187): Power weapons project a disruptive energy field along the blade or head of a weapon, allowing it to slice armour or strike with explosive impact. Many of these weapons use subtle mechanisms and can appear normal until activated, whereupon crackling lightning runs across the blade. A power weapon can still be used as an ordinary weapon should its power source run dry or become damaged. To use the various classes of Power weapons, a character must have the Weapon Training (Power) Talent.
+
+**Power Weapons** (DH2 Core Rulebook, p. 162): These weapons generate a disruptive energy field along their edge or head, which can puncture even the thickest of armour with each explosive strike. Some appear as ornamented variants of base metal, only revealing their true nature when activated and crackles of lightning dance across the surface. They still function as dangerous weapons even when disabled or their power source is exhausted, or if the wielder prefers a more inconspicuous approach in combat.
 
 ## Power Axe
 

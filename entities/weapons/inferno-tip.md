@@ -3,7 +3,7 @@ title: "Inferno Tip"
 slug: inferno-tip
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-22
 lines: [ow]
 tags: [weapon, line-ow]
 sources:

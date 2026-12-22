@@ -3,7 +3,7 @@ title: "Axe of Retribution"
 slug: axe-of-retribution
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-22
 lines: [dh1, rt, dh2]
 tags: [weapon, line-dh1, line-rt, line-dh2]
 sources:
@@ -40,6 +40,10 @@ _Source: RT faithandcoin, p. 91_
 As much a work of art as it is a weapon, each Axe of Retribution takes its design from the relics of Askellian saints, and features glittering polished metal and beautiful, sharpened jewels. Blessed daily with the rarest of sacred unguents, this mighty weapon cleaves sin from soul as it rends flesh from bone. This is a two-handed melee weapon.
 
 _Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 46_
+
+## Category notes
+
+**Shock Weapons** (RT faithandcoin, p. 91): While some shock weapons are designed for bringing down targets alive, others are merely meant to inflict as much pain as possible, electrifying the target within an inch of his life and searing every nerve in his body before mercilessly relenting and refusing the victim a quick death.
 
 ## Table notes
 

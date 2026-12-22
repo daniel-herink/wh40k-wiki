@@ -3,15 +3,14 @@ title: "Bolt Pistol"
 slug: bolt-pistol
 type: weapon
 created: 2026-12-18
-updated: 2026-12-21
-lines: [dh1, rt, dw, bc, ow, dh2]
-tags: [weapon, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
+updated: 2026-12-22
+lines: [dh1, rt, bc, ow, dh2]
+tags: [weapon, line-dh1, line-rt, line-bc, line-ow, line-dh2]
 sources:
   - "dh1/dh1-core-rulebook p131"
   - "dh1/dh1-the-inquisitor-s-handbook p178"
   - "rt/rt-corerulebook p119"
   - "rt/rt-hostileacquisitions p50"
-  - "dw/dw-finalsanction p20"
   - "bc/bc-core-rulebook p155"
   - "ow/ow-core-rulebook p175"
   - "ow/ow-hammer-of-the-emperor p113"
@@ -24,7 +23,19 @@ aliases: ["Bolt Pistol (Ceres)", "Bolt Pistol (Footfall)", "Garm Pattern", "Garm
 
 ## Description
 
-**Ranged Weapons** (DW finalsanction, p. 19): If common Imperial citizens picture power armour when they think of a Space Marine’s profile, then they picture bolt weapons when they think of his fury. Powerful and flexible, bolters are the favoured weapon of the Adeptus Astartes. Most bolter models have their roots with the Space Marines, despite smaller, inferior adaptations treasured by Imperial officers and nobles. Loud and brutal, bolt weapons are terrifying to witness in any hand, but none wield them with such deadly proficiency as the Adeptus Astartes. Bolters fire self-propelled mass-reactive shells called bolts, set to explode just after penetration for maximum lethality. Overall they are superb if temperamental devices, requiring skilled maintenance using only the most proper rituals and blessings. The standard bolter round is .75 calibre with a super-dense metallic core and diamantine tip.
+**Bolt Weapons** (DH1 Core Rulebook, p. 134): If there is one weapon type that defines the Imperium, it is the bolter. No other weapon combines high technology levels with deliberate brutality, and no other race would consider making it but mankind. Bolter weapons fire rounds of self-propelled massreactive shells called bolts, set to explode just after penetration. Overall they are superb, if temperamental, devices requiring skilled maintenance using the correct rituals and blessings. Furthermore, these are all very rare weapons, available only to the lucky or wellconnected few. Many are centuries old, handed down from veteran to successor, and some have long legends attached to them of their great lineage. It would be a mistake to confuse these “civilian” issue weapons with those of the Adeptus Astartes. Bolter ammunition is expensive and difficult to manufacture, and only the elite of the Imperium has ready access to it. The standard bolter round is .75 calibre and has a super-dense metallic core with a diamantine tip. To use the various classes of bolt weapons you must have the Pistol Training (Bolt), Basic Weapon Training (Bolt) or Heavy Weapon Training (Bolt) talents.
+
+**Bolt Weapons** (RT Core Rulebook, p. 122): The bolter is the premier weapon of the Imperium, and in itself a sign of status and respect. Many are ancient heirlooms passed through generations as part of a family’s sacred heritage. While most models are designed for the superhuman Space Marines, some are specially crafted with smaller grips and lighter construction for normal humans. These are rarely as exquisitely fashioned as Astartes weapons but are much easier to operate for the vast majority of the Emperor’s subjects. Cheaper models can also be found on black markets and backwater planets, but generally fail quickly due to the specialised nature of their ammunition. Loud and brutal, they are a terrifying weapon to see in action. Bolter weapons fire self-propelled mass-reactive shells called bolts, set to explode just after penetration for maximum lethality. Overall they are superb if temperamental devices requiring skilled maintenance using only the most proper rituals and blessings. Bolter ammunition is expensive and difficult to manufacture, and only the elite of the Imperium have ready access. The standard bolter round is .75 calibre with a super-dense metallic core and diamantine tip; other variant shells exist for specialised purposes, such as penetrating armour plating or conducting silent assassinations. To use the various classes of bolt weapons a character must have the Pistol Training (Bolt), Basic Weapon Training (Bolt) or Heavy Weapon Training (Bolt) talents.
+
+**Bolt Weapons** (RT hostileacquisitions, p. 51): Bolt weapons have long had a legendary reputation amongst the peoples of the Imperium, echoing back to the ancient days of the Great Crusade. For this reason, alongside the loud and brutal effects of the weapon, Bolt weapons are highly prized and imitations of this holy design command a hefty price, in spite of their lessthan-glorious reputation.
+
+**Bolt Weapons** (BC Core Rulebook, p. 157): Bolters are bulky assault weapons which fire self-propelled massreactive shells called bolts, set to explode just after penetration for maximum lethality. Bolter ammunition is expensive and difficult to manufacture, and there are many warlords who carry bolt weapons but never fire them due to the scarcity of ammo, especially within the Vortex. The standard bolter round is .75 calibre with a super-dense metallic core and diamantine tip; other variant shells exist for specialised purposes, such as penetrating armour plating or conducting silent assassinations.
+
+**Bolt Weapons** (OW Core Rulebook, p. 180): If there is one weapon type that defines the Imperium, it is the bolter. No other weapon combines high technology levels with deliberate brutality, and no other race would consider making it but Mankind. Bolter weapons fire rounds of self-propelled massreactive shells called bolts, set to explode just after penetration. Overall they are superb, if temperamental, devices requiring skilled maintenance using the correct rituals and blessings. Furthermore, these are all very rare weapons, available only to the lucky or well-connected few. Many are centuries old, handed down from veteran to successor, and some have long legends attached to them of their lineage. The Adeptus Astartes also make extensive use of bolt weapons, albeit of different patterns and often of great antiquity. Bolter ammunition is expensive and difficult to manufacture and only the elite of the Imperium have ready access to it. The standard bolter round is .75 calibre and has a super-dense metallic core with a diamantine tip. To use the various classes of bolt weapons, a character must have the Weapon Training (Bolt) Talent.
+
+**Bolt Weapons** (OW Hammer of The Emperor, p. 113): Bolt weapons are the chosen arms of many Commissars and other leadership figures within the Imperial Guard, their renowned lethality an unforgettable symbol of the brutal piety that the God-Emperor demands of all Guardsmen—and of the painful penance meted out to those who fail. To use the various bolt weapons listed here, a character must have the Weapon Training (Bolt) Talent.
+
+**Bolt Weapons** (DH2 Core Rulebook, p. 152): Fear acts to keep the Imperium of Man a rightfully dominant force across the galaxy, and few things are as fearsome as bolt weapons. They fire devastating, self-propelled shells, known as bolts, which explode violently on target penetration. Bolters are a horrific mix of advanced technology and deliberate brutality, and have helped the Imperium survive for over ten thousand years. Bolt weapons are superb, if temperamental, devices requiring skilled maintenance using the correct rituals and blessings. Many are centuries old, passed down along family or warrior lines through the long years, and have accumulated as many legends as their users. Though primarily the signature weapon of the mighty Adeptus Astartes, other, more human servants of the Emperor also have been blessed to use them, though their versions are much smaller and less massive. Bolter ammunition is equally as rare and difficult to manufacture, and few have the means to obtain it. The standard round has a super-dense metallic core with a diamantine tip, but more specialised shells can be used to deal with even greater threats.
 
 **Godwyn-de’az Bolt Weapons** (DH2 Dark Heresy Second Edtiion - Enemies Within, p. 43): The expertly crafted Godwyn-De’az line of bolters are more than just weapons of war. They are handcrafted artefacts—their components sanctified and blessed at every step of construction— and icons of devotion. Untold billions of heretics have fallen before the howl of these holy weapons, and they remain fearful symbols of the Adepta Sororitas across the Imperium. Such weapons are normally only available to Acolytes with the Adepta Sororitas background—those without it must provide a rationale to their GM when attempting to acquire these items.
 
@@ -33,7 +44,6 @@ aliases: ["Bolt Pistol (Ceres)", "Bolt Pistol (Footfall)", "Garm Pattern", "Garm
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DH1 Core Rulebook | 131 | Pistol | 30m | S/2/– | 1d10+5 X | 4 | 8 | Full | — | 3.5 kg | 250 | Rare |
-| DW finalsanction | 20 | — | 30m | S/2/– | 2d10+5 | 5 | 14 | Full | Tearing | — | — | — |
 | BC Core Rulebook | 155 | Pistol | 30m | S/2/– | 1d10+5X | 4 | 8 | Full | Tearing | 3.5 kg | — | Very Rare |
 | OW Core Rulebook | 175 | Pistol | 30m | S/2/– | 1d10+5 X | 4 | 8 | Full | Tearing | 3.5 kg | — | Very Rare |
 | DH2 Core Rulebook | 153 | Pistol | 30m | S/2/– | 1d10+5 X | 4 | 8 | Full | Tearing | 3.5 kg | — | Very Rare |

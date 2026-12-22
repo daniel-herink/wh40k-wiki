@@ -3,7 +3,7 @@ title: "Multi-Laser"
 slug: multi-laser
 type: weapon
 created: 2026-12-18
-updated: 2026-12-21
+updated: 2026-12-22
 lines: [dh1, bc, ow]
 tags: [weapon, line-dh1, line-bc, line-ow]
 sources:
@@ -14,6 +14,12 @@ aliases: ["M41 Multi-laser", "M41 Multilaser"]
 ---
 
 # Multi-Laser
+
+## Description
+
+**Las Weapons** (BC Core Rulebook, p. 154): Produced by the millions on countless forge worlds, laser or “las” weapons are by far the most numerous type of weapon throughout the dominions of mankind. While somewhat complex to manufacture, their STC template is well known and their extreme ruggedness and ease of use makes them common throughout the Vortex, and a favoured tool of Chaos worshippers for the minimal training and strength required to fire one.
+
+**Las Weapons** (OW Core Rulebook, p. 176): Laser or “las” weapons are the most numerous weapons found in the Imperium. Based on reliable technology, they are cheap to manufacture and easy to maintain. Las weapons work by emitting short, sharp pulses of laser energy from high-storage fast-discharge capacitors with a flash of light and a distinctive snap like the cracking of a whip. To use the various classes of las weapons, a character must have the Weapon Training (Las) Talent. In almost all cases, a las weapon is included as part of the Standard Regimental Kit. Virtually all members of the Imperial Guard are well versed in the operation of these armaments. Many soldiers develop a personal relationship with their weapons, as they spend every moment of every day with their trusted rifle in easy reach.
 
 ## Multi-Laser
 

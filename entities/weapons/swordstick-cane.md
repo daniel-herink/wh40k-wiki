@@ -3,7 +3,7 @@ title: "Swordstick Cane"
 slug: swordstick-cane
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-22
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -24,3 +24,7 @@ class: ["Melee"]
 Commonly carried by many of the Imperial gentry, these ornate canes or walking sticks conceal a thin, hidden blade which can be drawn and wielded like a rapier.
 
 _Source: RT intothestorm, p. 123_
+
+## Category notes
+
+**Primitive Weapons** (RT intothestorm, p. 122): Primitive weapons, though generally ineffective against Imperial technology, are still common throughout the galaxy. To use primitive weapons the character must have the Melee Weapon Training (Primitive) Talent, or the Thrown Weapon Training (Primitive) Talent, depending on the weapon.

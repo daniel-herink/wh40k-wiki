@@ -10,6 +10,13 @@
    "table_page": 82,
    "section": "Las Weapons",
    "match": null,
+   "categories": [
+    {
+     "heading": "LAS WEAPONS",
+     "page": 81,
+     "text": "Lasguns of countless different varieties can be found in the Koronus Expanse, from Lathe-wrought masterpieces ornately mounted in the quarters of Rogue Traders to cobbledtogether hunks of metal in the hands of ratings on the lowest decks of a ship."
+    }
+   ],
    "category_heading": "LAS WEAPONS",
    "category_page": 81,
    "category_text": "Lasguns of countless different varieties can be found in the Koronus Expanse, from Lathe-wrought masterpieces ornately mounted in the quarters of Rogue Traders to cobbledtogether hunks of metal in the hands of ratings on the lowest decks of a ship."
@@ -22,6 +29,13 @@
    "table_page": 82,
    "section": "Las Weapons",
    "match": null,
+   "categories": [
+    {
+     "heading": "LAS WEAPONS",
+     "page": 81,
+     "text": "Lasguns of countless different varieties can be found in the Koronus Expanse, from Lathe-wrought masterpieces ornately mounted in the quarters of Rogue Traders to cobbledtogether hunks of metal in the hands of ratings on the lowest decks of a ship."
+    }
+   ],
    "category_heading": "LAS WEAPONS",
    "category_page": 81,
    "category_text": "Lasguns of countless different varieties can be found in the Koronus Expanse, from Lathe-wrought masterpieces ornately mounted in the quarters of Rogue Traders to cobbledtogether hunks of metal in the hands of ratings on the lowest decks of a ship."
@@ -34,6 +48,13 @@
    "table_page": 82,
    "section": "Solid Projectile Weapons",
    "match": null,
+   "categories": [
+    {
+     "heading": "SOLID PROJECTILE WEAPONS",
+     "page": 82,
+     "text": "Beyond the bounds of the Imperium, ammunition can be an extraordinarily precious resource, and to a missionary travelling alone on a lost world, such scarcity can be a pressing factor indeed. While some individuals prefer to carry lasweapons when travelling on the fringes for their much larger ammunition capacities, others prefer the flexibility of solid projectile weapons. What they lack in clip size, these weapons can often more than compensate for in deadliness. Some solid projectile weapons can even fire rare consecrated rounds designed to destroy the witch and horrors even more dreadful."
+    }
+   ],
    "category_heading": "SOLID PROJECTILE WEAPONS",
    "category_page": 82,
    "category_text": "Beyond the bounds of the Imperium, ammunition can be an extraordinarily precious resource, and to a missionary travelling alone on a lost world, such scarcity can be a pressing factor indeed. While some individuals prefer to carry lasweapons when travelling on the fringes for their much larger ammunition capacities, others prefer the flexibility of solid projectile weapons. What they lack in clip size, these weapons can often more than compensate for in deadliness. Some solid projectile weapons can even fire rare consecrated rounds designed to destroy the witch and horrors even more dreadful."
@@ -46,13 +67,20 @@
    "table_page": 82,
    "section": "Solid Projectile Weapons",
    "match": "linked",
-   "category_heading": "SOLID PROJECTILE WEAPONS",
-   "category_page": 82,
-   "category_text": "Beyond the bounds of the Imperium, ammunition can be an extraordinarily precious resource, and to a missionary travelling alone on a lost world, such scarcity can be a pressing factor indeed. While some individuals prefer to carry lasweapons when travelling on the fringes for their much larger ammunition capacities, others prefer the flexibility of solid projectile weapons. What they lack in clip size, these weapons can often more than compensate for in deadliness. Some solid projectile weapons can even fire rare consecrated rounds designed to destroy the witch and horrors even more dreadful.",
+   "categories": [
+    {
+     "heading": "SOLID PROJECTILE WEAPONS",
+     "page": 82,
+     "text": "Beyond the bounds of the Imperium, ammunition can be an extraordinarily precious resource, and to a missionary travelling alone on a lost world, such scarcity can be a pressing factor indeed. While some individuals prefer to carry lasweapons when travelling on the fringes for their much larger ammunition capacities, others prefer the flexibility of solid projectile weapons. What they lack in clip size, these weapons can often more than compensate for in deadliness. Some solid projectile weapons can even fire rare consecrated rounds designed to destroy the witch and horrors even more dreadful."
+    }
+   ],
    "page": 82,
    "heading": "Lucius-pattern Mk22c Shotgun",
    "text": "Produced on the forge world of Lucius for use by the Death Korps of Krieg, the Mk22c shotgun features an unusual 8-shell cylinder magazine and gas-operated, self-loading firing mechanism. Though the action on the revolver mechanism is prone to mechanical failure, the shotgun’s large gauge and high rate of fire make it deadly in close combat and a favourite among the Krieg Engineers Korps, as well as among Explorers in the Expanse who appreciate the weapon’s stopping power.",
-   "chars": 477
+   "chars": 477,
+   "category_heading": "SOLID PROJECTILE WEAPONS",
+   "category_page": 82,
+   "category_text": "Beyond the bounds of the Imperium, ammunition can be an extraordinarily precious resource, and to a missionary travelling alone on a lost world, such scarcity can be a pressing factor indeed. While some individuals prefer to carry lasweapons when travelling on the fringes for their much larger ammunition capacities, others prefer the flexibility of solid projectile weapons. What they lack in clip size, these weapons can often more than compensate for in deadliness. Some solid projectile weapons can even fire rare consecrated rounds designed to destroy the witch and horrors even more dreadful."
   },
   {
    "table": 1,
@@ -66,6 +94,13 @@
    "heading": "Grox Gun",
    "text": "A catchall term for a wide variety of high-calibre rifles produced by thousands of manufactorums and forge worlds across the Calixis Sector, Grox guns are so called for their ability to drop a Grox with a single shot. Grox guns come in many shapes and sizes, though they tend to be longbarrelled rifles suitable for hunting. Though generally not finely-crafted or particularly reliable, Grox guns are cheap, functional weapons that are widely available across many worlds of the Koronus Expanse.",
    "chars": 495,
+   "categories": [
+    {
+     "heading": "SOLID PROJECTILE WEAPONS",
+     "page": 82,
+     "text": "Beyond the bounds of the Imperium, ammunition can be an extraordinarily precious resource, and to a missionary travelling alone on a lost world, such scarcity can be a pressing factor indeed. While some individuals prefer to carry lasweapons when travelling on the fringes for their much larger ammunition capacities, others prefer the flexibility of solid projectile weapons. What they lack in clip size, these weapons can often more than compensate for in deadliness. Some solid projectile weapons can even fire rare consecrated rounds designed to destroy the witch and horrors even more dreadful."
+    }
+   ],
    "category_heading": "SOLID PROJECTILE WEAPONS",
    "category_page": 82,
    "category_text": "Beyond the bounds of the Imperium, ammunition can be an extraordinarily precious resource, and to a missionary travelling alone on a lost world, such scarcity can be a pressing factor indeed. While some individuals prefer to carry lasweapons when travelling on the fringes for their much larger ammunition capacities, others prefer the flexibility of solid projectile weapons. What they lack in clip size, these weapons can often more than compensate for in deadliness. Some solid projectile weapons can even fire rare consecrated rounds designed to destroy the witch and horrors even more dreadful."
@@ -78,6 +113,13 @@
    "table_page": 82,
    "section": "Solid Projectile Weapons",
    "match": null,
+   "categories": [
+    {
+     "heading": "SOLID PROJECTILE WEAPONS",
+     "page": 82,
+     "text": "Beyond the bounds of the Imperium, ammunition can be an extraordinarily precious resource, and to a missionary travelling alone on a lost world, such scarcity can be a pressing factor indeed. While some individuals prefer to carry lasweapons when travelling on the fringes for their much larger ammunition capacities, others prefer the flexibility of solid projectile weapons. What they lack in clip size, these weapons can often more than compensate for in deadliness. Some solid projectile weapons can even fire rare consecrated rounds designed to destroy the witch and horrors even more dreadful."
+    }
+   ],
    "category_heading": "SOLID PROJECTILE WEAPONS",
    "category_page": 82,
    "category_text": "Beyond the bounds of the Imperium, ammunition can be an extraordinarily precious resource, and to a missionary travelling alone on a lost world, such scarcity can be a pressing factor indeed. While some individuals prefer to carry lasweapons when travelling on the fringes for their much larger ammunition capacities, others prefer the flexibility of solid projectile weapons. What they lack in clip size, these weapons can often more than compensate for in deadliness. Some solid projectile weapons can even fire rare consecrated rounds designed to destroy the witch and horrors even more dreadful."
@@ -90,6 +132,13 @@
    "table_page": 82,
    "section": "Bolt Weapons",
    "match": null,
+   "categories": [
+    {
+     "heading": "BOLT WEAPONS",
+     "page": 83,
+     "text": "Like solid projectile weapons, bolt weapons can often be loaded with a number of special kinds of ammunition that enhance the weapon’s lethality against certain kinds of foes. This added versatility does require a bolt weapon’s wielder to carry reserves of ammunition, but many warriors in find this deadly flexibility well worth the added encumbrance from the massive shells."
+    }
+   ],
    "category_heading": "BOLT WEAPONS",
    "category_page": 83,
    "category_text": "Like solid projectile weapons, bolt weapons can often be loaded with a number of special kinds of ammunition that enhance the weapon’s lethality against certain kinds of foes. This added versatility does require a bolt weapon’s wielder to carry reserves of ammunition, but many warriors in find this deadly flexibility well worth the added encumbrance from the massive shells."
@@ -102,6 +151,13 @@
    "table_page": 82,
    "section": "Bolt Weapons",
    "match": null,
+   "categories": [
+    {
+     "heading": "BOLT WEAPONS",
+     "page": 83,
+     "text": "Like solid projectile weapons, bolt weapons can often be loaded with a number of special kinds of ammunition that enhance the weapon’s lethality against certain kinds of foes. This added versatility does require a bolt weapon’s wielder to carry reserves of ammunition, but many warriors in find this deadly flexibility well worth the added encumbrance from the massive shells."
+    }
+   ],
    "category_heading": "BOLT WEAPONS",
    "category_page": 83,
    "category_text": "Like solid projectile weapons, bolt weapons can often be loaded with a number of special kinds of ammunition that enhance the weapon’s lethality against certain kinds of foes. This added versatility does require a bolt weapon’s wielder to carry reserves of ammunition, but many warriors in find this deadly flexibility well worth the added encumbrance from the massive shells."
@@ -114,6 +170,13 @@
    "table_page": 82,
    "section": "Bolt Weapons",
    "match": null,
+   "categories": [
+    {
+     "heading": "BOLT WEAPONS",
+     "page": 83,
+     "text": "Like solid projectile weapons, bolt weapons can often be loaded with a number of special kinds of ammunition that enhance the weapon’s lethality against certain kinds of foes. This added versatility does require a bolt weapon’s wielder to carry reserves of ammunition, but many warriors in find this deadly flexibility well worth the added encumbrance from the massive shells."
+    }
+   ],
    "category_heading": "BOLT WEAPONS",
    "category_page": 83,
    "category_text": "Like solid projectile weapons, bolt weapons can often be loaded with a number of special kinds of ammunition that enhance the weapon’s lethality against certain kinds of foes. This added versatility does require a bolt weapon’s wielder to carry reserves of ammunition, but many warriors in find this deadly flexibility well worth the added encumbrance from the massive shells."
@@ -130,6 +193,13 @@
    "heading": "Sacristan Bolt Pistol",
    "text": "Produced by the Fane of Orthlack on Scintilla, this bolt pistol is based on the venerable Godwyn-De’az pattern used by the Adepta Sororitas. Although these bolt pistols are rare, expensive, and very difficult to maintain, they are the favoured sidearm of many Inquisitors, and they have become a sign of prestige among missionaries and Rogue Traders alike in the Koronus Expanse. Unless the firer has a Strength Bonus of 4 or higher, the Sacristan imposes a –10 penalty on Ballistic Skills Tests due to its massive size and recoil. Nicomedes Keefe was once gifted one of these ponderous bolt pistols by Rogue Trader Zhorne, although he rarely wielded it himself because of the difficulty of firing the weapon. He later entrusted it to the Order of the Hammer, who maintain it to this day. The monks have little use for it, however, and though they maintain it as a relic, they might offer it to the Explorers in exchange for a particularly grand display of piety or other assistance. It has the same profile as a standard Best Quality Sacristan bolt pistol, except that its Clip Size is doubled and it imposes a –20 penalty on Ballistic Skill Tests unless the wielder’s Strength Bonus is 4 or higher.",
    "chars": 1200,
+   "categories": [
+    {
+     "heading": "BOLT WEAPONS",
+     "page": 83,
+     "text": "Like solid projectile weapons, bolt weapons can often be loaded with a number of special kinds of ammunition that enhance the weapon’s lethality against certain kinds of foes. This added versatility does require a bolt weapon’s wielder to carry reserves of ammunition, but many warriors in find this deadly flexibility well worth the added encumbrance from the massive shells."
+    }
+   ],
    "category_heading": "BOLT WEAPONS",
    "category_page": 83,
    "category_text": "Like solid projectile weapons, bolt weapons can often be loaded with a number of special kinds of ammunition that enhance the weapon’s lethality against certain kinds of foes. This added versatility does require a bolt weapon’s wielder to carry reserves of ammunition, but many warriors in find this deadly flexibility well worth the added encumbrance from the massive shells."
@@ -146,6 +216,13 @@
    "heading": "Mining Melta",
    "text": "On countless worlds across the galaxy, mining meltas are used to delve into the earth and cut through solid rock in search of the mineral riches that drive commerce. Capable of melting granite, limestone, and shale in seconds, meltas are invaluable tools. A mining melta commonly found throughout the Calixis Sector and Koronus Expanse is the Ketas MTB-7 “Ambull” Multinozzle Tunnel Borer, which features four adjustable nozzles that allow the user to blast away a larger area of rock or focus the beams to melt through a particularly tough vein of granite. While not originally intended for use as a weapon, miners have from time-to-time been forced to use it as such, either to fend off marauding predators infesting their tunnels or mercenaries and even other miners. In the deep tunnels of Savuka Secundus, miners primarily armed with mining meltas and other makeshift weapons allegedly held out against an Ork warband for several months before rescue came in the form of Calligos Winterscale and his flagship, the Emperor’s Vow. Though their short range makes them less than ideal on the battlefield, some Explorers in the Expanse have taken to carrying mining meltas as reliable tools for clearing debris and foes alike from corridors. The nozzles on a mining melta can be adjusted for either Broad or Focused fire (see page 81 for the two profiles). Broad fire disperses the melta beams, spreading the firing arc out and allowing the beams to possibly hit more than one target, while Focused fire concentrates all of the beams on a single point, increasing the damage potential and penetrating power of the weapon. Adjusting the nozzles to switch between Broad and Focused fire requires a Half Action.",
    "chars": 1708,
+   "categories": [
+    {
+     "heading": "MELTA WEAPONS",
+     "page": 83,
+     "text": "Melta weapons can be used as both deadly weapons and effective tools for clearing obstructions. Most of the division between a melta weapon and a tool that operates upon the same technoarcane secrets depends upon its target at a given moment."
+    }
+   ],
    "category_heading": "MELTA WEAPONS",
    "category_page": 83,
    "category_text": "Melta weapons can be used as both deadly weapons and effective tools for clearing obstructions. Most of the division between a melta weapon and a tool that operates upon the same technoarcane secrets depends upon its target at a given moment."
@@ -162,6 +239,13 @@
    "heading": "Mining Melta",
    "text": "On countless worlds across the galaxy, mining meltas are used to delve into the earth and cut through solid rock in search of the mineral riches that drive commerce. Capable of melting granite, limestone, and shale in seconds, meltas are invaluable tools. A mining melta commonly found throughout the Calixis Sector and Koronus Expanse is the Ketas MTB-7 “Ambull” Multinozzle Tunnel Borer, which features four adjustable nozzles that allow the user to blast away a larger area of rock or focus the beams to melt through a particularly tough vein of granite. While not originally intended for use as a weapon, miners have from time-to-time been forced to use it as such, either to fend off marauding predators infesting their tunnels or mercenaries and even other miners. In the deep tunnels of Savuka Secundus, miners primarily armed with mining meltas and other makeshift weapons allegedly held out against an Ork warband for several months before rescue came in the form of Calligos Winterscale and his flagship, the Emperor’s Vow. Though their short range makes them less than ideal on the battlefield, some Explorers in the Expanse have taken to carrying mining meltas as reliable tools for clearing debris and foes alike from corridors. The nozzles on a mining melta can be adjusted for either Broad or Focused fire (see page 81 for the two profiles). Broad fire disperses the melta beams, spreading the firing arc out and allowing the beams to possibly hit more than one target, while Focused fire concentrates all of the beams on a single point, increasing the damage potential and penetrating power of the weapon. Adjusting the nozzles to switch between Broad and Focused fire requires a Half Action.",
    "chars": 1708,
+   "categories": [
+    {
+     "heading": "MELTA WEAPONS",
+     "page": 83,
+     "text": "Melta weapons can be used as both deadly weapons and effective tools for clearing obstructions. Most of the division between a melta weapon and a tool that operates upon the same technoarcane secrets depends upon its target at a given moment."
+    }
+   ],
    "category_heading": "MELTA WEAPONS",
    "category_page": 83,
    "category_text": "Melta weapons can be used as both deadly weapons and effective tools for clearing obstructions. Most of the division between a melta weapon and a tool that operates upon the same technoarcane secrets depends upon its target at a given moment."
@@ -178,6 +262,13 @@
    "heading": "M31 Pattern Plasma Cannon",
    "text": "Last manufactured in the forges of Mars during the era of the Great Crusade, the plans for the M31 Pattern Plasma Cannon have been lost to the Imperium since the Schism of Mars and the destruction of Magma City. Yet in spite of this, examples of this venerable plasma cannon have been preserved through the ages, lovingly cared for by those who appreciate their exceptional qualities. Of the relatively few working M31 Pattern cannons that remain in existence, most undoubtedly remain in the hands of ancient traitor Space Marines, who have borne them over millennia in the service to the Ruinous Powers, or in the armouries of the older Founding Chapters, who have retained them as sacred relics from the days of the Great Crusade. However, a precious few—mostly those designed for use by lesser warriors than the Space Marines—have found their way into the hands of wealthy collectors, deadly mercenaries, and daring adventurers in the Koronus Expanse.",
    "chars": 954,
+   "categories": [
+    {
+     "heading": "PLASMA WEAPONS",
+     "page": 84,
+     "text": "Exploding with the power of a tiny, baleful sun, plasma weapons are the chosen arms of many warriors within the Koronus Expanse. Their renowned rarity and equally legendary lethality—to both their targets and their users—helps to cement the reputation of many Rogue Traders who carry them."
+    }
+   ],
    "category_heading": "PLASMA WEAPONS",
    "category_page": 84,
    "category_text": "Exploding with the power of a tiny, baleful sun, plasma weapons are the chosen arms of many warriors within the Koronus Expanse. Their renowned rarity and equally legendary lethality—to both their targets and their users—helps to cement the reputation of many Rogue Traders who carry them."
@@ -194,6 +285,13 @@
    "heading": "Asandre-pattern Plasma Gun",
    "text": "Following its acceptance of the Imperial Creed, the world of Asandre underwent a period of radical technological advancement as Jollus Marquette brought the planet into the fold of the Imperium of Man. With the help of adepts of the Mechanicus, Asandre’s already burgeoning industrial capacity was vastly improved and turned to manufacturing arms and military equipment. Among the weapons manufactured on Asandre are plasma guns modelled on the venerable Mezoa-pattern. Unfortunately, some defect in the plans and schematics provided by the Tech-Priests resulted in unforeseen fluctuations in the weapon’s power output, resulting in somewhat irregular blasts. The defect has been noted by the adepts assigned to Asandre, but the manufactorums continue to produce these plasma guns nevertheless.",
    "chars": 794,
+   "categories": [
+    {
+     "heading": "PLASMA WEAPONS",
+     "page": 84,
+     "text": "Exploding with the power of a tiny, baleful sun, plasma weapons are the chosen arms of many warriors within the Koronus Expanse. Their renowned rarity and equally legendary lethality—to both their targets and their users—helps to cement the reputation of many Rogue Traders who carry them."
+    }
+   ],
    "category_heading": "PLASMA WEAPONS",
    "category_page": 84,
    "category_text": "Exploding with the power of a tiny, baleful sun, plasma weapons are the chosen arms of many warriors within the Koronus Expanse. Their renowned rarity and equally legendary lethality—to both their targets and their users—helps to cement the reputation of many Rogue Traders who carry them."
@@ -210,6 +308,13 @@
    "heading": "Incinerator",
    "text": "A heavily modified flamer, the incinerator’s fire projectors and containment vessels have been significantly altered to accommodate its unique fuel, psychically charged promethium. Designed and crafted exclusively on the moon of Deimos by the techno-artisans of the Adeptus Mechanicus these weapons were originally meant only for use by the holy warriors of Titan, the Grey Knights. Inevitably, Daemonhunters of the Holy Ordos, witnessing first-hand the effectiveness of the terrible weapons, sought to obtain their own variants of the incinerators used by the Grey Knights. Fuelled by consecrated promethium and holy oils impregnated with ætheric energies, the azure flames of incinerators burn hotter than any normal fire ever could. Few of these holy flamers can be found outside of the Inquisition, but some have made their way into the hands of the Ecclesiarchy. Most of these are kept in the armouries of the Convent Sanctorum on Ophelia VII, but a few have been given to the Ministorum’s most fervent ambassadors in the Missionarus Galaxia, with which they dispense the Emperor’s mercy to those who refuse to accept the Imperial Creed.",
    "chars": 1142,
+   "categories": [
+    {
+     "heading": "FLAME WEAPONS",
+     "page": 85,
+     "text": "Many faithful fanatics of the Imperial Creed wield flame weapons. The more reflective amongst these individuals might see the fires as a symbol of their all-consuming piety; others simply enjoy watching their foes burn alive."
+    }
+   ],
    "category_heading": "FLAME WEAPONS",
    "category_page": 85,
    "category_text": "Many faithful fanatics of the Imperial Creed wield flame weapons. The more reflective amongst these individuals might see the fires as a symbol of their all-consuming piety; others simply enjoy watching their foes burn alive."
@@ -222,13 +327,20 @@
    "table_page": 84,
    "section": "Flame Weapons",
    "match": "linked",
-   "category_heading": "FLAME WEAPONS",
-   "category_page": 85,
-   "category_text": "Many faithful fanatics of the Imperial Creed wield flame weapons. The more reflective amongst these individuals might see the fires as a symbol of their all-consuming piety; others simply enjoy watching their foes burn alive.",
+   "categories": [
+    {
+     "heading": "FLAME WEAPONS",
+     "page": 85,
+     "text": "Many faithful fanatics of the Imperial Creed wield flame weapons. The more reflective amongst these individuals might see the fires as a symbol of their all-consuming piety; others simply enjoy watching their foes burn alive."
+    }
+   ],
    "page": 85,
    "heading": "Footfall “Repentance” Hand Flamer",
    "text": "Manufactured in Footfall by some of the unsavoury inhabitants of that unruly place these small flamers are weapons of terror, designed for definitively settling disputes and making an example of anyone who stands in the user’s way. Using a blend of refined promethium and toxic chemicals, this flamer not only burns its target but also fills the air with noxious fumes, leaving any survivors of the flames gasping for breath as the poison fills their lungs. Though he himself never wielded one, Jollus Marquette’s guards were known for carrying these vicious weapons to bring down the Emperor’s wrath upon their leader’s foes. Some members of organisations still devoted to Marquette, such as the Choir of the Betrayed on Humility, still maintain these weapons to this day. The versions that Marquette’s associates carried are identical to standard Good Craftsmanship Footfall “Repentance” Hand Flamers, but inflict 1d5 Willpower Damage to any target that suffers Damage (after reductions from Armour and Toughness Bonus) from their Flame Quality.",
-   "chars": 1047
+   "chars": 1047,
+   "category_heading": "FLAME WEAPONS",
+   "category_page": 85,
+   "category_text": "Many faithful fanatics of the Imperial Creed wield flame weapons. The more reflective amongst these individuals might see the fires as a symbol of their all-consuming piety; others simply enjoy watching their foes burn alive."
   },
   {
    "table": 6,
@@ -242,6 +354,13 @@
    "heading": "Blowgun",
    "text": "Blowguns are simple tubes or pipes that fire darts powered by the user’s own breath. Typically made from carved hardwoods or cane shoots but sometimes cut from iron tubes found inside of a ship or even from hollowed bones, blowguns can be found among countless cultures throughout the galaxy, as well as in the hands of assassins who value the weapon’s silent efficiency when firing toxin-coated darts. Many missionaries have met their ends in the dark, unexplored regions of feral worlds, poisoned darts peppering their corpses.",
    "chars": 529,
+   "categories": [
+    {
+     "heading": "PRIMITIVE RANGED WEAPONS",
+     "page": 85,
+     "text": "Projectile weapons take many forms, and while some are powered by explosive chemicals or function based on ancient, arcane secrets, others rely only on the strength of the wielder’s arm and the sharpness of his eye."
+    }
+   ],
    "category_heading": "PRIMITIVE RANGED WEAPONS",
    "category_page": 85,
    "category_text": "Projectile weapons take many forms, and while some are powered by explosive chemicals or function based on ancient, arcane secrets, others rely only on the strength of the wielder’s arm and the sharpness of his eye."
@@ -258,6 +377,13 @@
    "heading": "Falarica",
    "text": "A heavy javelin with a long, thin iron or steel tip and shank attached to a wooden haft, the falarica is commonly used as a shock weapon by the warriors of Setabi V. Thrown with considerable force, the sharp metal head is able to penetrate light armour. The Setabians often bind combustible materials to the metal shaft, in order to use the falarica as an incendiary weapon, making it all the more dangerous in combat. Targets struck by a falarica must make a Routine (+20) Agility Test to avoid catching on fire (see pages 260–261 of the ROGUE TRADER Core Rulebook).",
    "chars": 567,
+   "categories": [
+    {
+     "heading": "PRIMITIVE RANGED WEAPONS",
+     "page": 85,
+     "text": "Projectile weapons take many forms, and while some are powered by explosive chemicals or function based on ancient, arcane secrets, others rely only on the strength of the wielder’s arm and the sharpness of his eye."
+    }
+   ],
    "category_heading": "PRIMITIVE RANGED WEAPONS",
    "category_page": 85,
    "category_text": "Projectile weapons take many forms, and while some are powered by explosive chemicals or function based on ancient, arcane secrets, others rely only on the strength of the wielder’s arm and the sharpness of his eye."
@@ -274,6 +400,13 @@
    "heading": "Spear-thrower",
    "text": "A spear-thrower is a simple tool that uses leverage to allow a warrior to hurl his missiles with greater velocity and range when throwing javelins or spears. Little more than a shaft with a notch or spur at the end to support the javelin, which acts as a lever with the throwing arm. These weapons extend the length of the throw and impart significantly more energy into it. A spear-thrower doubles the Range of a thrown javelin or falarica and increases the Penetration of the weapon by 2.",
    "chars": 490,
+   "categories": [
+    {
+     "heading": "PRIMITIVE RANGED WEAPONS",
+     "page": 85,
+     "text": "Projectile weapons take many forms, and while some are powered by explosive chemicals or function based on ancient, arcane secrets, others rely only on the strength of the wielder’s arm and the sharpness of his eye."
+    }
+   ],
    "category_heading": "PRIMITIVE RANGED WEAPONS",
    "category_page": 85,
    "category_text": "Projectile weapons take many forms, and while some are powered by explosive chemicals or function based on ancient, arcane secrets, others rely only on the strength of the wielder’s arm and the sharpness of his eye."
@@ -286,6 +419,13 @@
    "table_page": 84,
    "section": "Launchers",
    "match": null,
+   "categories": [
+    {
+     "heading": "LAUNCHERS",
+     "page": 86,
+     "text": "Launchers cover a broad category of weapons, some of which can be used to hurl grenades or missiles, and others of which fire munitions stranger still."
+    }
+   ],
    "category_heading": "LAUNCHERS",
    "category_page": 86,
    "category_text": "Launchers cover a broad category of weapons, some of which can be used to hurl grenades or missiles, and others of which fire munitions stranger still."
@@ -302,6 +442,13 @@
    "heading": "Dessicator Fusil",
    "text": "A strange weapon likely of xenos design, the dessicator fusil is an enigma even to the adepts of the Mechanicus. As its name suggests, the dessicator literally sucks the water from its target, evaporating moisture at an alarming rate. The weapon fires a concentrated yellow beam of energy that rapidly vaporises virtually any liquid with which it comes in contact. Those slain by the dessicator are left little more than withered husks, mummified in mere moments. So dreadful is the weapon that it has been banned from Port Wander, following a series of ghastly murders that left dozens of mummified corpses littering the space station. In addition to suffering the Damage it inflicts, a target hit by the dessicator’s beam must make a Challenging (+0) Toughness Test with a –5 penalty for every point of Damage it suffered. If it fails, it suffers 5 Agility Damage, plus 1 additional Agility Damage for every Degree of Failure it scores on the Test. If its Agility Characteristic is reduced to 0 this way, the creature dies, its blood turned to grizzly sand by the voracious beam.",
    "chars": 1081,
+   "categories": [
+    {
+     "heading": "EXOTIC RANGED WEAPONS",
+     "page": 86,
+     "text": "While some weapons fit into certain broad classifications based on operation, design, or the perspective of the viewer, other armaments defy such terms. Rogue Traders, missionaries, and others travelling outside of the Imperium occasionally encounter horrific weapons that are much stranger and more difficult to comprehend than more familiar killing instruments like the lasgun and the bolter."
+    }
+   ],
    "category_heading": "EXOTIC RANGED WEAPONS",
    "category_page": 86,
    "category_text": "While some weapons fit into certain broad classifications based on operation, design, or the perspective of the viewer, other armaments defy such terms. Rogue Traders, missionaries, and others travelling outside of the Imperium occasionally encounter horrific weapons that are much stranger and more difficult to comprehend than more familiar killing instruments like the lasgun and the bolter."
@@ -318,6 +465,18 @@
    "heading": "Conversion Beamer",
    "text": "Incredibly rare artefacts whose true inner workings are illunderstood by all but the most learned acolytes of the Omnissiah, conversion beam projectors fire high energy beams that induce a contained subatomic reaction in their targets, converting matter into energy. The beams intensify as they pass through the air, paradoxically making them far more deadly at longer ranges as the blasts gains energy and penetrating power. The massive capacitors that power these weapons take time to fully charge, resulting in a fairly low rate of fire, but their destructive power is undeniable. However, a conversion beamer’s size and bulk make it difficult to transport over long distances without mechanical support. The conversion beamer’s Damage and Penetration increase with range. The values listed are for short (or closer), medium, and long (or farther) ranges (see page 83).",
    "chars": 872,
+   "categories": [
+    {
+     "heading": "EXOTIC RANGED WEAPONS",
+     "page": 86,
+     "text": "While some weapons fit into certain broad classifications based on operation, design, or the perspective of the viewer, other armaments defy such terms. Rogue Traders, missionaries, and others travelling outside of the Imperium occasionally encounter horrific weapons that are much stranger and more difficult to comprehend than more familiar killing instruments like the lasgun and the bolter."
+    },
+    {
+     "heading": "RANGED WEAPONS",
+     "page": 81,
+     "text": "A wise man knows to keep his friends close and his enemies at a safe distance, preferably perforated by bullets or bolts. To that end, most Explorers in the Expanse carry some form of ranged weapon. Whether firearms wrought in the manufactorums of the Calixis Sector, ancient weapons crafted in the forges of Mars, or flamers consecrated by the cardinals of the Adeptus Ministorum, there are countless instruments to disperse death from a distance."
+    }
+   ],
    "category_heading": "EXOTIC RANGED WEAPONS",
    "category_page": 86,
    "category_text": "While some weapons fit into certain broad classifications based on operation, design, or the perspective of the viewer, other armaments defy such terms. Rogue Traders, missionaries, and others travelling outside of the Imperium occasionally encounter horrific weapons that are much stranger and more difficult to comprehend than more familiar killing instruments like the lasgun and the bolter."
@@ -334,6 +493,18 @@
    "heading": "Conversion Beamer",
    "text": "Incredibly rare artefacts whose true inner workings are illunderstood by all but the most learned acolytes of the Omnissiah, conversion beam projectors fire high energy beams that induce a contained subatomic reaction in their targets, converting matter into energy. The beams intensify as they pass through the air, paradoxically making them far more deadly at longer ranges as the blasts gains energy and penetrating power. The massive capacitors that power these weapons take time to fully charge, resulting in a fairly low rate of fire, but their destructive power is undeniable. However, a conversion beamer’s size and bulk make it difficult to transport over long distances without mechanical support. The conversion beamer’s Damage and Penetration increase with range. The values listed are for short (or closer), medium, and long (or farther) ranges (see page 83).",
    "chars": 872,
+   "categories": [
+    {
+     "heading": "EXOTIC RANGED WEAPONS",
+     "page": 86,
+     "text": "While some weapons fit into certain broad classifications based on operation, design, or the perspective of the viewer, other armaments defy such terms. Rogue Traders, missionaries, and others travelling outside of the Imperium occasionally encounter horrific weapons that are much stranger and more difficult to comprehend than more familiar killing instruments like the lasgun and the bolter."
+    },
+    {
+     "heading": "RANGED WEAPONS",
+     "page": 81,
+     "text": "A wise man knows to keep his friends close and his enemies at a safe distance, preferably perforated by bullets or bolts. To that end, most Explorers in the Expanse carry some form of ranged weapon. Whether firearms wrought in the manufactorums of the Calixis Sector, ancient weapons crafted in the forges of Mars, or flamers consecrated by the cardinals of the Adeptus Ministorum, there are countless instruments to disperse death from a distance."
+    }
+   ],
    "category_heading": "EXOTIC RANGED WEAPONS",
    "category_page": 86,
    "category_text": "While some weapons fit into certain broad classifications based on operation, design, or the perspective of the viewer, other armaments defy such terms. Rogue Traders, missionaries, and others travelling outside of the Imperium occasionally encounter horrific weapons that are much stranger and more difficult to comprehend than more familiar killing instruments like the lasgun and the bolter."
@@ -350,6 +521,18 @@
    "heading": "Conversion Beamer",
    "text": "Incredibly rare artefacts whose true inner workings are illunderstood by all but the most learned acolytes of the Omnissiah, conversion beam projectors fire high energy beams that induce a contained subatomic reaction in their targets, converting matter into energy. The beams intensify as they pass through the air, paradoxically making them far more deadly at longer ranges as the blasts gains energy and penetrating power. The massive capacitors that power these weapons take time to fully charge, resulting in a fairly low rate of fire, but their destructive power is undeniable. However, a conversion beamer’s size and bulk make it difficult to transport over long distances without mechanical support. The conversion beamer’s Damage and Penetration increase with range. The values listed are for short (or closer), medium, and long (or farther) ranges (see page 83).",
    "chars": 872,
+   "categories": [
+    {
+     "heading": "EXOTIC RANGED WEAPONS",
+     "page": 86,
+     "text": "While some weapons fit into certain broad classifications based on operation, design, or the perspective of the viewer, other armaments defy such terms. Rogue Traders, missionaries, and others travelling outside of the Imperium occasionally encounter horrific weapons that are much stranger and more difficult to comprehend than more familiar killing instruments like the lasgun and the bolter."
+    },
+    {
+     "heading": "RANGED WEAPONS",
+     "page": 81,
+     "text": "A wise man knows to keep his friends close and his enemies at a safe distance, preferably perforated by bullets or bolts. To that end, most Explorers in the Expanse carry some form of ranged weapon. Whether firearms wrought in the manufactorums of the Calixis Sector, ancient weapons crafted in the forges of Mars, or flamers consecrated by the cardinals of the Adeptus Ministorum, there are countless instruments to disperse death from a distance."
+    }
+   ],
    "category_heading": "EXOTIC RANGED WEAPONS",
    "category_page": 86,
    "category_text": "While some weapons fit into certain broad classifications based on operation, design, or the perspective of the viewer, other armaments defy such terms. Rogue Traders, missionaries, and others travelling outside of the Imperium occasionally encounter horrific weapons that are much stranger and more difficult to comprehend than more familiar killing instruments like the lasgun and the bolter."
@@ -366,6 +549,13 @@
    "heading": "Neural Shredder",
    "text": "A strange and rare weapon, the neural shredder uses agonising and little-understood technology to inflict incredible harm upon its victims. As its name indicates, the neural shredder is able to disrupt the neural synapses of living brains, resulting in violent seizures, memory loss, unconsciousness, and horrific death. Since the weapon fires a wave of energy attuned to human and nearhuman brains, the weapon does no damage to non-living material or creatures whose physiology is too far removed from that of humans, and passes straight through most forms of armour. A neural shredder does not inflict Damage as normal. Instead, when an attack from a neural shredder strikes a target, that target suffers 2d10 Intelligence Damage (this Characteristic Damage ignores Armour and Toughness) and must make a Hard (–20) Toughness Test or be Stunned for 1 Round. Foes with the Daemonic, Machine, Strange Physiology, or The Stuff of Nightmares Traits are unaffected by this weapon.",
    "chars": 976,
+   "categories": [
+    {
+     "heading": "EXOTIC RANGED WEAPONS",
+     "page": 86,
+     "text": "While some weapons fit into certain broad classifications based on operation, design, or the perspective of the viewer, other armaments defy such terms. Rogue Traders, missionaries, and others travelling outside of the Imperium occasionally encounter horrific weapons that are much stranger and more difficult to comprehend than more familiar killing instruments like the lasgun and the bolter."
+    }
+   ],
    "category_heading": "EXOTIC RANGED WEAPONS",
    "category_page": 86,
    "category_text": "While some weapons fit into certain broad classifications based on operation, design, or the perspective of the viewer, other armaments defy such terms. Rogue Traders, missionaries, and others travelling outside of the Imperium occasionally encounter horrific weapons that are much stranger and more difficult to comprehend than more familiar killing instruments like the lasgun and the bolter."
@@ -382,9 +572,16 @@
    "heading": "Psyk-out Grenades",
    "text": "A peculiar grenade often used by Witch Finders and Imperial agents tasked with hunting psykers and creatures of the Warp, psyk-out grenades are produced using extremely rare and secret components. On detonation, psyk-out grenades spew forth a cloud of psy-reactive particles that disrupt the invisible bonds between reality and the Warp. Psykers caught in the blast radius of the grenade must make a Difficult (–10) Willpower Test or be Stunned for 1d5+3 Rounds. Daemons and other Warp entities caught in the blast must make Challenging (+0) Willpower Test or suffer 3d10 Energy Damage and be Stunned for 1d5 Rounds.",
    "chars": 616,
-   "category_heading": "Psyk-out Grenades",
+   "categories": [
+    {
+     "heading": "GRENADES & MISSILES",
+     "page": 86,
+     "text": "While thrown or fired explosive devices are common enough in the Koronus Expanse, there are a number of truly exotic and devastating varieties of grenades and missiles that stand out for their strange and immensely destructive properties."
+    }
+   ],
+   "category_heading": "GRENADES & MISSILES",
    "category_page": 86,
-   "category_text": "A peculiar grenade often used by Witch Finders and Imperial agents tasked with hunting psykers and creatures of the Warp, psyk-out grenades are produced using extremely rare and secret components. On detonation, psyk-out grenades spew forth a cloud of psy-reactive particles that disrupt the invisible bonds between reality and the Warp. Psykers caught in the blast radius of the grenade must make a Difficult (–10) Willpower Test or be Stunned for 1d5+3 Rounds. Daemons and other Warp entities caught in the blast must make Challenging (+0) Willpower Test or suffer 3d10 Energy Damage and be Stunned for 1d5 Rounds."
+   "category_text": "While thrown or fired explosive devices are common enough in the Koronus Expanse, there are a number of truly exotic and devastating varieties of grenades and missiles that stand out for their strange and immensely destructive properties."
   },
   {
    "table": 9,
@@ -398,9 +595,16 @@
    "heading": "Rad Grenades",
    "text": "Rad grenades expose those caught in their blast to a shower of crippling radiation. Though the radioactive particles have a half-life of mere milliseconds, allowing the thrower to charge into close combat without exposing himself to the contamination, those struck by the initial blast quickly feel the debilitating effects of the radiation. In addition to the Damage dealt by the explosion, each living target within the rad grenade’s blast radius must make a Challenging (+0) Toughness Test with a –5 penalty for every point of Damage it suffers. If it fails, it suffers 1d10 Toughness Damage, plus 2 additional Toughness Damage per Degree of Failure he suffers on the Test.",
    "chars": 676,
-   "category_heading": "Rad Grenades",
-   "category_page": 87,
-   "category_text": "Rad grenades expose those caught in their blast to a shower of crippling radiation. Though the radioactive particles have a half-life of mere milliseconds, allowing the thrower to charge into close combat without exposing himself to the contamination, those struck by the initial blast quickly feel the debilitating effects of the radiation. In addition to the Damage dealt by the explosion, each living target within the rad grenade’s blast radius must make a Challenging (+0) Toughness Test with a –5 penalty for every point of Damage it suffers. If it fails, it suffers 1d10 Toughness Damage, plus 2 additional Toughness Damage per Degree of Failure he suffers on the Test."
+   "categories": [
+    {
+     "heading": "GRENADES & MISSILES",
+     "page": 86,
+     "text": "While thrown or fired explosive devices are common enough in the Koronus Expanse, there are a number of truly exotic and devastating varieties of grenades and missiles that stand out for their strange and immensely destructive properties."
+    }
+   ],
+   "category_heading": "GRENADES & MISSILES",
+   "category_page": 86,
+   "category_text": "While thrown or fired explosive devices are common enough in the Koronus Expanse, there are a number of truly exotic and devastating varieties of grenades and missiles that stand out for their strange and immensely destructive properties."
   },
   {
    "table": 9,
@@ -414,9 +618,16 @@
    "heading": "Vortex Grenades",
    "text": "Rare and terrible weapons, vortex grenades contain mechanisms capable of creating small rifts between reality and the Warp. A weighty sphere about the size of a man’s clenched fist, a vortex grenades is too large and too delicate to be loaded into a grenade launcher. Anyone or anything caught in the vortex created by the grenade is utterly destroyed, dragged from the universe into the nightmarish Empyrean. The tear in reality voraciously devours all matter and energy that comes into contact with it. Due to its inherently unpredictable nature the vortex might remain in existence for some time or almost immediately collapse and disappear. Any target enveloped in the vortex must make a Difficult (–10) Agility Test or be sucked into the Warp and almost certain death (or a variety of far worse fates). So horrific are the consequences of being dragged into the Warp that any character who uses a vortex grenade gains 1 Corruption Point per non-Daemonic foe it swallows. At the start of every Turn after the vortex grenade has been activated, roll 1d10 on Table 3–3: Vortex Grenade Effects and apply the results.",
    "chars": 1117,
-   "category_heading": "Vortex Grenades",
-   "category_page": 87,
-   "category_text": "Rare and terrible weapons, vortex grenades contain mechanisms capable of creating small rifts between reality and the Warp. A weighty sphere about the size of a man’s clenched fist, a vortex grenades is too large and too delicate to be loaded into a grenade launcher. Anyone or anything caught in the vortex created by the grenade is utterly destroyed, dragged from the universe into the nightmarish Empyrean. The tear in reality voraciously devours all matter and energy that comes into contact with it. Due to its inherently unpredictable nature the vortex might remain in existence for some time or almost immediately collapse and disappear. Any target enveloped in the vortex must make a Difficult (–10) Agility Test or be sucked into the Warp and almost certain death (or a variety of far worse fates). So horrific are the consequences of being dragged into the Warp that any character who uses a vortex grenade gains 1 Corruption Point per non-Daemonic foe it swallows. At the start of every Turn after the vortex grenade has been activated, roll 1d10 on Table 3–3: Vortex Grenade Effects and apply the results."
+   "categories": [
+    {
+     "heading": "GRENADES & MISSILES",
+     "page": 86,
+     "text": "While thrown or fired explosive devices are common enough in the Koronus Expanse, there are a number of truly exotic and devastating varieties of grenades and missiles that stand out for their strange and immensely destructive properties."
+    }
+   ],
+   "category_heading": "GRENADES & MISSILES",
+   "category_page": 86,
+   "category_text": "While thrown or fired explosive devices are common enough in the Koronus Expanse, there are a number of truly exotic and devastating varieties of grenades and missiles that stand out for their strange and immensely destructive properties."
   },
   {
    "table": 10,
@@ -430,9 +641,16 @@
    "heading": "Cyclonic Missiles",
    "text": "Cyclonic missiles operate on a principle similar to their much larger cousins, the cyclonic torpedoes used by Inquisitors to deliver the ultimate sanction against a planet: Exterminatus. These munitions are jealously guarded by the Holy Ordos, and it is a capital crime for even a Rogue Trader to possess one. Despite this prohibition, cyclonic missiles occasionally make their way onto the black market, and enterprising Rogue Traders frequently skirt Imperial law to obtain them. Encased in a metallic hydrogen and deuterium shell, the missile’s warhead explodes in a massive fireball that burns hotter than the surface of most stars. Targets caught in the blast radius of a cyclonic missile suffer the Damage as normal and must also make a Difficult (–10) Agility Test or catch on fire (see pages 260–261 of the ROGUE TRADER Core Rulebook); anything within 10 metres of the edge of the blast takes no Damage from the explosion, but must make a Challenging (+0) Agility Test or catch on fire.",
    "chars": 994,
-   "category_heading": "Cyclonic Missiles",
-   "category_page": 87,
-   "category_text": "Cyclonic missiles operate on a principle similar to their much larger cousins, the cyclonic torpedoes used by Inquisitors to deliver the ultimate sanction against a planet: Exterminatus. These munitions are jealously guarded by the Holy Ordos, and it is a capital crime for even a Rogue Trader to possess one. Despite this prohibition, cyclonic missiles occasionally make their way onto the black market, and enterprising Rogue Traders frequently skirt Imperial law to obtain them. Encased in a metallic hydrogen and deuterium shell, the missile’s warhead explodes in a massive fireball that burns hotter than the surface of most stars. Targets caught in the blast radius of a cyclonic missile suffer the Damage as normal and must also make a Difficult (–10) Agility Test or catch on fire (see pages 260–261 of the ROGUE TRADER Core Rulebook); anything within 10 metres of the edge of the blast takes no Damage from the explosion, but must make a Challenging (+0) Agility Test or catch on fire."
+   "categories": [
+    {
+     "heading": "GRENADES & MISSILES",
+     "page": 86,
+     "text": "While thrown or fired explosive devices are common enough in the Koronus Expanse, there are a number of truly exotic and devastating varieties of grenades and missiles that stand out for their strange and immensely destructive properties."
+    }
+   ],
+   "category_heading": "GRENADES & MISSILES",
+   "category_page": 86,
+   "category_text": "While thrown or fired explosive devices are common enough in the Koronus Expanse, there are a number of truly exotic and devastating varieties of grenades and missiles that stand out for their strange and immensely destructive properties."
   },
   {
    "table": 10,
@@ -446,9 +664,16 @@
    "heading": "Life-Seeker Missiles",
    "text": "Containing advanced sensoriums and guidance cogitators that lock on their target and help guide the missile to its target, life-seeker missiles are heavily-modified Krak missiles. Condemned by most orthodox Tech-Priests of the Adeptus Mechanicus as heretical and an affront to the Omnissiah, these missiles are only manufactured in a few places in the Calixis Sector and are consequently very difficult to acquire. An Explorer firing a life-seeker missile may make a Hard (–20) Tech-Use Test before firing to awaken the predatory intelligence within as a Half Action. If he succeeds, he gains a +10 bonus to his next Ballistic Skill Test to hit with the missile until the end of the encounter, and his target must reroll the first successful Dodge Test it makes against this attack until the end of the encounter. 1d10 Roll Result 1-4 The vortex collapses in on itself and vanishes without a trace. 5-7 The vortex remains unchanged, consuming anything that comes into contact with it. 8-9 The vortex moves 10 metres in a randomly selected direction, annihilating everything in its path. 10 The vortex expands, and its radius doubles.",
    "chars": 1133,
-   "category_heading": "Life-Seeker Missiles",
-   "category_page": 87,
-   "category_text": "Containing advanced sensoriums and guidance cogitators that lock on their target and help guide the missile to its target, life-seeker missiles are heavily-modified Krak missiles. Condemned by most orthodox Tech-Priests of the Adeptus Mechanicus as heretical and an affront to the Omnissiah, these missiles are only manufactured in a few places in the Calixis Sector and are consequently very difficult to acquire. An Explorer firing a life-seeker missile may make a Hard (–20) Tech-Use Test before firing to awaken the predatory intelligence within as a Half Action. If he succeeds, he gains a +10 bonus to his next Ballistic Skill Test to hit with the missile until the end of the encounter, and his target must reroll the first successful Dodge Test it makes against this attack until the end of the encounter. 1d10 Roll Result 1-4 The vortex collapses in on itself and vanishes without a trace. 5-7 The vortex remains unchanged, consuming anything that comes into contact with it. 8-9 The vortex moves 10 metres in a randomly selected direction, annihilating everything in its path. 10 The vortex expands, and its radius doubles."
+   "categories": [
+    {
+     "heading": "GRENADES & MISSILES",
+     "page": 86,
+     "text": "While thrown or fired explosive devices are common enough in the Koronus Expanse, there are a number of truly exotic and devastating varieties of grenades and missiles that stand out for their strange and immensely destructive properties."
+    }
+   ],
+   "category_heading": "GRENADES & MISSILES",
+   "category_page": 86,
+   "category_text": "While thrown or fired explosive devices are common enough in the Koronus Expanse, there are a number of truly exotic and devastating varieties of grenades and missiles that stand out for their strange and immensely destructive properties."
   },
   {
    "table": 11,
@@ -462,6 +687,13 @@
    "heading": "Soul Blade",
    "text": "Crafted shortly after the liberation of Nazhdureyah from its psychic masters, these resplendent two-handed swords were given to three hundred of Genevieve Almace’s most ardent followers. Forming her personal bodyguard, this cadre came to be known as Almace’s Companions, and the swords that they bore were known colloquially as soul blades. Forged by the finest artisans of Nazhdureyah in furnaces said to be fuelled by the corpses of slain psykers, each blade was anointed and blessed by the missionary herself. While most of these blades were presumed lost in the missionary’s final battle, a few have turned up over the centuries throughout the Expanse, though not always in the hands of those dedicated to Almace’s holy work. Hunters of psykers across the Koronus Expanse occasionally wield these weapons, as do warriors who have seen the dread power of the Warp and hope to ward themselves against such ineffable horrors with sacred steel. When a soul blade bites a sinner’s flesh, it is said to shear through his soul as well, wracking him with the terrible weight of his apostasy. Whether or not this is true is, of course, debated by numerous scholars and reliquarists across the Koronus Expanse, but the superstition makes the swords valuable nonetheless. A soul blade is a two-handed weapon. Attacks made with a soul blade inflict additional Damage equal to the number of Corruption Points the target possesses divided by 10 (rounded up).",
    "chars": 1448,
+   "categories": [
+    {
+     "heading": "PRIMITIVE MELEE WEAPONS",
+     "page": 88,
+     "text": "From roughly crafted daggers to works of art with which the wielder can also inflict death, there are countless forms that melee weapons take within the Koronus Expanse. While many of these weapons might lack such features as mounted, rotating blades or the unyielding edge of a power field, almost all are extremely lethal in the right hands."
+    }
+   ],
    "category_heading": "PRIMITIVE MELEE WEAPONS",
    "category_page": 88,
    "category_text": "From roughly crafted daggers to works of art with which the wielder can also inflict death, there are countless forms that melee weapons take within the Koronus Expanse. While many of these weapons might lack such features as mounted, rotating blades or the unyielding edge of a power field, almost all are extremely lethal in the right hands."
@@ -478,6 +710,13 @@
    "heading": "Flail of Chastisement",
    "text": "Most often wielded by zealous missionaries and other agents of the Ecclesiarchy, these thrice-blessed weapons consist of several heavy steel balls attached by lengths of chains to an elaborately crafted handle of ivory and silver. The heads of these weapons are spiked, and the chains feature wicked barbs and hooks intended to grasp a target’s flesh and constrict as he struggles. A flail of chastisement is a two-handed weapon. If an Explorer fails a Weapon Skill Test with a number of Degrees of Failure greater than his Weapon Skill Bonus when using a flail of chastisement, he strikes himself once with the weapon with a number of Degrees of Success equal to his Degrees of Failure instead of merely missing.",
    "chars": 713,
+   "categories": [
+    {
+     "heading": "PRIMITIVE MELEE WEAPONS",
+     "page": 88,
+     "text": "From roughly crafted daggers to works of art with which the wielder can also inflict death, there are countless forms that melee weapons take within the Koronus Expanse. While many of these weapons might lack such features as mounted, rotating blades or the unyielding edge of a power field, almost all are extremely lethal in the right hands."
+    }
+   ],
    "category_heading": "PRIMITIVE MELEE WEAPONS",
    "category_page": 88,
    "category_text": "From roughly crafted daggers to works of art with which the wielder can also inflict death, there are countless forms that melee weapons take within the Koronus Expanse. While many of these weapons might lack such features as mounted, rotating blades or the unyielding edge of a power field, almost all are extremely lethal in the right hands."
@@ -494,6 +733,13 @@
    "heading": "Ntharian Falx",
    "text": "The verdant world of Ntharis is known for the bounty of its crop yield. For millennia prior to opening of the Koronus Passage, the inhabitants of this world used primitive scythes to harvest their crops. The falx is essentially that simple tool turned to war. A long, two-handed weapon, the falx is a pole with a large, curved blade, honed to razor sharpness on the inside edge. Though a primitive weapon, when wielded by a strong arm, the deadly blade can cut though light armour. A Ntharian falx is a two-handed weapon. Attacks made with a Ntharian falx gain a bonus to Penetration equal to the wielder’s Degrees of Success on the Weapon Skill Test.",
    "chars": 651,
+   "categories": [
+    {
+     "heading": "PRIMITIVE MELEE WEAPONS",
+     "page": 88,
+     "text": "From roughly crafted daggers to works of art with which the wielder can also inflict death, there are countless forms that melee weapons take within the Koronus Expanse. While many of these weapons might lack such features as mounted, rotating blades or the unyielding edge of a power field, almost all are extremely lethal in the right hands."
+    }
+   ],
    "category_heading": "PRIMITIVE MELEE WEAPONS",
    "category_page": 88,
    "category_text": "From roughly crafted daggers to works of art with which the wielder can also inflict death, there are countless forms that melee weapons take within the Koronus Expanse. While many of these weapons might lack such features as mounted, rotating blades or the unyielding edge of a power field, almost all are extremely lethal in the right hands."
@@ -510,6 +756,13 @@
    "heading": "Apsis Shield",
    "text": "A large shield, usually made of wood sheathed in metal, the apsis is most commonly used by soldiers on well-regimented feudal worlds where armies form into large phalanxes and fight en masse. Protected behind a wall of shields, the phalanx steadily advances, rolling over anything that stands in its way. Aside from the protection they offer, these shields can be used aggressively, to shove a foe and knock him to the ground in order dispatch him with a killing strike. An apsis shield is a one-handed weapon. A character wielding an apsis shield gains a +20 bonus to the Opposed Strength Test for the Knock-Down Action (see page 241 of the ROGUE TRADER Core Rulebook).",
    "chars": 670,
+   "categories": [
+    {
+     "heading": "PRIMITIVE MELEE WEAPONS",
+     "page": 88,
+     "text": "From roughly crafted daggers to works of art with which the wielder can also inflict death, there are countless forms that melee weapons take within the Koronus Expanse. While many of these weapons might lack such features as mounted, rotating blades or the unyielding edge of a power field, almost all are extremely lethal in the right hands."
+    }
+   ],
    "category_heading": "PRIMITIVE MELEE WEAPONS",
    "category_page": 88,
    "category_text": "From roughly crafted daggers to works of art with which the wielder can also inflict death, there are countless forms that melee weapons take within the Koronus Expanse. While many of these weapons might lack such features as mounted, rotating blades or the unyielding edge of a power field, almost all are extremely lethal in the right hands."
@@ -526,6 +779,13 @@
    "heading": "Chainfist",
    "text": "A chainfist is a power fist fitted with a chainblade attachment designed to cut through armour and metal plating. Originally intended for use during boarding actions to carve open hulls and bulkheads, the vicious adamantine blades of these weapons are equally useful in close combat, and with enough strength behind them are capable of slicing through even the thickest personal armour. A chainfist is a one-handed weapon. Though only a fraction of the size of the massive chainfists used by the legendary Terminators of the Space Marines, an Explorer must still possess exceptional strength to use one of these unusual power gloves properly. Unless the user has a Strength Bonus of 5 or higher, a chainfist imposes a –10 penalty on Weapon Skills Tests due to its considerable size and imposing weight.",
    "chars": 802,
+   "categories": [
+    {
+     "heading": "CHAIN WEAPONS",
+     "page": 89,
+     "text": "From the cramped halls of Footfall to worlds long-forgotten in the depths of the Koronus Expanse, the whine of whirling blades is often a precursor to the bloody and painful demise of the listener. Some missionaries wield chain weapons, including the aptly named eviscerator, and use these deadly weapons to demonstrate the overwhelming power of the Emperor in a direct and horrifying fashion."
+    }
+   ],
    "category_heading": "CHAIN WEAPONS",
    "category_page": 89,
    "category_text": "From the cramped halls of Footfall to worlds long-forgotten in the depths of the Koronus Expanse, the whine of whirling blades is often a precursor to the bloody and painful demise of the listener. Some missionaries wield chain weapons, including the aptly named eviscerator, and use these deadly weapons to demonstrate the overwhelming power of the Emperor in a direct and horrifying fashion."
@@ -542,6 +802,13 @@
    "heading": "Eviscerator",
    "text": "Favoured by Ecclesiarchy zealots and witch-hunters, the eviscerator is a grotesquely large double-handed chainsword. Although unwieldy and difficult to use, the eviscerator is capable of cutting an armoured man in half or ripping through the hide of the most hideously corrupted mutant with a single bloody stroke. A fair number of eviscerators can be found in the lawless frontier of the Expanse, brought through the Maw by missionaries and fanatics whose zeal exceeded their martial skill. An eviscerator is a two-handed weapon. When an attack with an eviscerator inflicts Righteous Fury, it inflicts an additional +3 Damage.",
    "chars": 627,
+   "categories": [
+    {
+     "heading": "CHAIN WEAPONS",
+     "page": 89,
+     "text": "From the cramped halls of Footfall to worlds long-forgotten in the depths of the Koronus Expanse, the whine of whirling blades is often a precursor to the bloody and painful demise of the listener. Some missionaries wield chain weapons, including the aptly named eviscerator, and use these deadly weapons to demonstrate the overwhelming power of the Emperor in a direct and horrifying fashion."
+    }
+   ],
    "category_heading": "CHAIN WEAPONS",
    "category_page": 89,
    "category_text": "From the cramped halls of Footfall to worlds long-forgotten in the depths of the Koronus Expanse, the whine of whirling blades is often a precursor to the bloody and painful demise of the listener. Some missionaries wield chain weapons, including the aptly named eviscerator, and use these deadly weapons to demonstrate the overwhelming power of the Emperor in a direct and horrifying fashion."
@@ -558,6 +825,13 @@
    "heading": "Cognatine Hammer",
    "text": "Commissioned by the monastic order known as the Order of the Hammer, these weapons are reproductions of the famous archeotech power hammer of Nicomedes Keefe. Exactly how many of these replicas exist or why they were created in the first place is something of a mystery, given their limited resources on Foulstone. A Cognatine hammer is a one-handed weapon. If an Explorer wields a Cognatine hammer in two hands, it inflicts an additional +2 Damage.",
    "chars": 449,
+   "categories": [
+    {
+     "heading": "POWER WEAPONS",
+     "page": 89,
+     "text": "Power weapons are wreathed in a murderous halo of energy that tears apart all but the most resilient of defences."
+    }
+   ],
    "category_heading": "POWER WEAPONS",
    "category_page": 89,
    "category_text": "Power weapons are wreathed in a murderous halo of energy that tears apart all but the most resilient of defences."
@@ -574,6 +848,13 @@
    "heading": "Lightning Claws",
    "text": "Lighting claws are among the most fearsome close combat weapons available. Often wielded in pairs, these power gloves feature razor-sharp, adamantine blades sheathed in a power field, and are capable of impaling a man or slicing through most armour with contemptuous ease. Though difficult to come by in the Koronus Expanse, the sight of an Arch-militant or Witch Finder armed a pair of lightning claws is enough to make most foes think twice. A lightning claw is a one-handed weapon. Unless worn as part of a pair of these weapons by a user with a Strength Bonus of 4 or more, a lightning claw gains the Unwieldy Quality. An Explorer armed with lightning claws also gains a +10 bonus to Intimidate Tests, due to the weapons’ overtly frightening appearance.",
    "chars": 757,
+   "categories": [
+    {
+     "heading": "POWER WEAPONS",
+     "page": 89,
+     "text": "Power weapons are wreathed in a murderous halo of energy that tears apart all but the most resilient of defences."
+    }
+   ],
    "category_heading": "POWER WEAPONS",
    "category_page": 89,
    "category_text": "Power weapons are wreathed in a murderous halo of energy that tears apart all but the most resilient of defences."
@@ -590,6 +871,13 @@
    "heading": "Witch Lance",
    "text": "A potent weapon in the Witch Finder’s arsenal, the witch lance is a combination of the techno-arcane and the sacred. Also known as the “power stake” and the “excoriator,” the witch lance is designed to destroy psykers and witches utterly and without mercy. A metre-and-a-half long spear or stake of iron and adamantium, the weapon contains a reservoir of promethium mixed with sacred oils and rare anti-psy compounds. When the lance impales the victim’s body, this mixture is explosively vented in a blast of holy fire. A witch lance is a one-handed weapon. A witch lance inflicts Righteous Fury against psykers and Daemons on a Damage die result of 9 or 10.",
    "chars": 658,
+   "categories": [
+    {
+     "heading": "POWER WEAPONS",
+     "page": 89,
+     "text": "Power weapons are wreathed in a murderous halo of energy that tears apart all but the most resilient of defences."
+    }
+   ],
    "category_heading": "POWER WEAPONS",
    "category_page": 89,
    "category_text": "Power weapons are wreathed in a murderous halo of energy that tears apart all but the most resilient of defences."
@@ -606,6 +894,13 @@
    "heading": "Praesidium Protectiva",
    "text": "Believed to contain within them tiny shards of the armour worn by the Emperor Himself, these shields are incredibly rare and deeply revered. Legends claim that Saint Cognatius bore a praesidium protectiva, though as with most tales surrounding the saint, it is difficult to tell truth from fiction. Whether any of these marvellous shields actually contain relics of the Emperor and are imbued with some residual aura of His holy light, those who bear a praesidium protectiva seem somehow protected by the divine hand of providence. A praesidium protectiva is a one-handed weapon. Any Explorer with the Pure Faith Talent wielding a genuine praesidium protectiva gains a +30 bonus to Tests to resist the effects of Psychic Techniques. Further, he gains a Force Field with a Protection Rating of 50 when targeted by the attacks of Daemons.",
    "chars": 836,
+   "categories": [
+    {
+     "heading": "POWER WEAPONS",
+     "page": 89,
+     "text": "Power weapons are wreathed in a murderous halo of energy that tears apart all but the most resilient of defences."
+    }
+   ],
    "category_heading": "POWER WEAPONS",
    "category_page": 89,
    "category_text": "Power weapons are wreathed in a murderous halo of energy that tears apart all but the most resilient of defences."
@@ -622,6 +917,13 @@
    "heading": "Storm Shield",
    "text": "Storm shields are large, heavy shields with power generators built into them. When activated, these shields shimmer and crackle with energy, which is discharged with a clap like thunder when struck, giving the shields their name. The energy field surrounding the shield is capable of absorbing significant damage, and the sheer size of the device also provides considerable protection to anyone with the strength to hold one. In the tight corridors of a starship or the narrow halls of an ancient tomb, a storm shield can allow a single warrior to hold off swarms of enemies, making it ideal equipment for a bodyguard or oathsworn protector. Of course, these powerful artefacts are not easily acquired, even by the likes of a Rogue Trader. As another complicating factor, storm shields are extremely bulky armaments even for Space Marines, let alone unaugmented humans.",
    "chars": 869,
+   "categories": [
+    {
+     "heading": "POWER WEAPONS",
+     "page": 89,
+     "text": "Power weapons are wreathed in a murderous halo of energy that tears apart all but the most resilient of defences."
+    }
+   ],
    "category_heading": "POWER WEAPONS",
    "category_page": 89,
    "category_text": "Power weapons are wreathed in a murderous halo of energy that tears apart all but the most resilient of defences."
@@ -638,6 +940,13 @@
    "heading": "Axe of Retribution",
    "text": "Said to be crafted in the image of Saint Jason of Huale’s double-headed axe, these massive weapons are studded with conductive jewels that have been cut to a deadly edge and crackle with electricity, making them as lethal as they are beautiful. There are even those who say the weapons are so sharp that they cleave impurities from the air and sin from a man’s soul. Genevieve Almace’s followers on Nazhdureyah are said to have used a number of these axes as they purged the psykers there, and these axes can still be found in the savage conflicts that wrack that war-torn world. An axe of retribution is a two-handed weapon.",
    "chars": 625,
+   "categories": [
+    {
+     "heading": "SHOCK WEAPONS",
+     "page": 91,
+     "text": "While some shock weapons are designed for bringing down targets alive, others are merely meant to inflict as much pain as possible, electrifying the target within an inch of his life and searing every nerve in his body before mercilessly relenting and refusing the victim a quick death."
+    }
+   ],
    "category_heading": "SHOCK WEAPONS",
    "category_page": 91,
    "category_text": "While some shock weapons are designed for bringing down targets alive, others are merely meant to inflict as much pain as possible, electrifying the target within an inch of his life and searing every nerve in his body before mercilessly relenting and refusing the victim a quick death."
@@ -654,6 +963,13 @@
    "heading": "Electro-Flail",
    "text": "A military adaptation of the simple farmer’s tool used for threshing grain, a flail is often nothing more than two large sticks or batons connected by a short chain. The electo-flail is a cruel modification of this broad archetype of weapon wielded by archoflagellants, terrifying creatures created from irredeemable sinners through unspeakable processes by the Adeptus Ministorum. An electro-flail is a set of segmented links, through which a power cell projects a deadly current to render it more lethal in melee combat. An electro-flail allows arcoflagellants to scourge their foes in battle, unleashing their savage and insane fury upon anything that comes within their deadly reach. An electro-flail is a one-handed weapon. If an Explorer fails a Weapon Skill Test with a number of Degrees of Failure greater than his Weapon Skill Bonus when using an electro-flail, he strikes himself once with the weapon with a number of Degrees of Success equal to his Degrees of Failure instead of merely missing.",
    "chars": 1005,
+   "categories": [
+    {
+     "heading": "SHOCK WEAPONS",
+     "page": 91,
+     "text": "While some shock weapons are designed for bringing down targets alive, others are merely meant to inflict as much pain as possible, electrifying the target within an inch of his life and searing every nerve in his body before mercilessly relenting and refusing the victim a quick death."
+    }
+   ],
    "category_heading": "SHOCK WEAPONS",
    "category_page": 91,
    "category_text": "While some shock weapons are designed for bringing down targets alive, others are merely meant to inflict as much pain as possible, electrifying the target within an inch of his life and searing every nerve in his body before mercilessly relenting and refusing the victim a quick death."
@@ -670,6 +986,13 @@
    "heading": "Brazier of Holy Fire",
    "text": "Said to light the faces of the faithful and leave the impure in utter darkness, the brazier of holy fire is both a weapon and symbol of divine authority. Large, heavy maces that can unleash jets of burning promethium fuel from their wickedly spiked heads, these weapons are blessed and sanctified by cardinals of the Ministorum and granted to missionaries and confessors-militant to aid them in bringing the light of the Emperor into the darkest corners of the galaxy. A brazier of holy fire is a one-handed weapon.",
    "chars": 515,
+   "categories": [
+    {
+     "heading": "EXOTIC MELEE WEAPONS",
+     "page": 91,
+     "text": "The Koronus Expanse is home to countless strange and unique weapons; some come from shadowy xenos species or dead aliens of old, while others are the legacy of humans who treaded strange paths on their journey to expand the art of murder."
+    }
+   ],
    "category_heading": "EXOTIC MELEE WEAPONS",
    "category_page": 91,
    "category_text": "The Koronus Expanse is home to countless strange and unique weapons; some come from shadowy xenos species or dead aliens of old, while others are the legacy of humans who treaded strange paths on their journey to expand the art of murder."
@@ -686,6 +1009,13 @@
    "heading": "Scythian Venom Talon",
    "text": "A devious race of warrior-monks, the xenos known as the Scythians are all but extinct following a short but brutal war with the Crimson Fists Chapter of Space Marines. Known to use deceitful tactics and poisoned weapons, the deviant xenos managed to assassinate the Crimson Fists’ first Chapter Master Polux before the bloody retribution of the Space Marines nearly wiped them from the galaxy. The Scythian venom talon is one of the more basic weapons used by this vile race. A wicked dagger shaped like some bestial claw, the blade is coated in toxic venom from a reservoir in the hilt of the weapon, and a single scratch can result in a painful death. A Scythian venom talon is a one-handed weapon.",
    "chars": 700,
+   "categories": [
+    {
+     "heading": "EXOTIC MELEE WEAPONS",
+     "page": 91,
+     "text": "The Koronus Expanse is home to countless strange and unique weapons; some come from shadowy xenos species or dead aliens of old, while others are the legacy of humans who treaded strange paths on their journey to expand the art of murder."
+    }
+   ],
    "category_heading": "EXOTIC MELEE WEAPONS",
    "category_page": 91,
    "category_text": "The Koronus Expanse is home to countless strange and unique weapons; some come from shadowy xenos species or dead aliens of old, while others are the legacy of humans who treaded strange paths on their journey to expand the art of murder."
@@ -698,6 +1028,13 @@
    "table_page": 90,
    "section": "Exotic Melee Weapons",
    "match": null,
+   "categories": [
+    {
+     "heading": "EXOTIC MELEE WEAPONS",
+     "page": 91,
+     "text": "The Koronus Expanse is home to countless strange and unique weapons; some come from shadowy xenos species or dead aliens of old, while others are the legacy of humans who treaded strange paths on their journey to expand the art of murder."
+    }
+   ],
    "category_heading": "EXOTIC MELEE WEAPONS",
    "category_page": 91,
    "category_text": "The Koronus Expanse is home to countless strange and unique weapons; some come from shadowy xenos species or dead aliens of old, while others are the legacy of humans who treaded strange paths on their journey to expand the art of murder."
@@ -710,6 +1047,13 @@
    "table_page": 90,
    "section": "Exotic Melee Weapons",
    "match": null,
+   "categories": [
+    {
+     "heading": "EXOTIC MELEE WEAPONS",
+     "page": 91,
+     "text": "The Koronus Expanse is home to countless strange and unique weapons; some come from shadowy xenos species or dead aliens of old, while others are the legacy of humans who treaded strange paths on their journey to expand the art of murder."
+    }
+   ],
    "category_heading": "EXOTIC MELEE WEAPONS",
    "category_page": 91,
    "category_text": "The Koronus Expanse is home to countless strange and unique weapons; some come from shadowy xenos species or dead aliens of old, while others are the legacy of humans who treaded strange paths on their journey to expand the art of murder."
@@ -725,7 +1069,8 @@
    "page": 92,
    "heading": "Adamantine Hilt Guard",
    "text": "More than a simple crossguards or quillons, some sword hilts provide significant protection to the hand that wields them. The best of these are basket-hilt guards crafted from adamantium alloys that effectively shield the whole hand. Some hilts are elaborately fashioned with intricate designs, effigies of Imperial saints, or even the noble visage of the Emperor Himself. Melee weapons with adamantine hilt guards grant an additional two Degrees of Success on successful Weapon Skill Tests when using the Disarm Talent and grant 2 additional Armour Points to the arm wielding the sword.",
-   "chars": 587
+   "chars": 587,
+   "categories": []
   },
   {
    "table": 16,
@@ -738,7 +1083,8 @@
    "page": 92,
    "heading": "Blessed Edge",
    "text": "A melee weapon can be consecrated, dipped in sacred oils and unguents or inscribed with tiny, immaculate marks of purity. It might even have the tooth of a martyred saint worked in an ornate reliquary on its hilt, or be wrapped in pages of scripture when not in use. Regardless of the methods the smiths and priests who labour over this weapon employ, the end result is a melee weapon meant to devastate the foes of humanity wherever they might lurk. A melee weapon with this upgrade gains the Sanctified Quality.",
-   "chars": 513
+   "chars": 513,
+   "categories": []
   },
   {
    "table": 16,
@@ -751,7 +1097,8 @@
    "page": 92,
    "heading": "Consecrated Filter Canister",
    "text": "This small canister can be attached to almost any flamer and contains scared oils and blessed promethium consecrated by the Ecclesiarchy. A single shot from a flamer with this attachment can unleash a torrent of holy fire, searing not only the flesh, but the soul of its target as well. A character wielding a flamer equipped with a consecrated filter canister can use it to have the weapon gain the Cleansing Fire and Sanctified Qualities for 1d5 Rounds. Once used, the canister must be replaced before it can be fired again this way.",
-   "chars": 535
+   "chars": 535,
+   "categories": []
   },
   {
    "table": 16,
@@ -764,7 +1111,8 @@
    "page": 93,
    "heading": "Discharge Pack",
    "text": "A relatively simply device that can be affixed to nearly any melee weapon, a discharge pack is little more than a primary cell and electrode. With a flip of a switch, the user can charge the weapon with a potentially lethal surge of electricity. A character wielding a melee weapon equipped with a discharge pack can use it to have the weapon gain the Shocking Quality for 1d5 Rounds. Once used, the discharge pack is drained and must be replaced or recharged (a process that takes a suitable power source or an ability such as the Luminen Charge Talent) before it can be used again.",
-   "chars": 583
+   "chars": 583,
+   "categories": []
   },
   {
    "table": 16,
@@ -777,7 +1125,8 @@
    "page": 93,
    "heading": "Psyocculum",
    "text": "The psyocculum uses psycho-sensitive crystal lenses to allow the user to track targets with Warp signatures. These eyepieces are often linked to weapons, to enable the operator to track psykers even in pitch darkness. Weapons fitted with a psyocculum grant a +10 bonus to the user’s Ballistic Skills Tests made to hit psykers and Daemons. The wielder ignores all penalties from Darkness, Fog, Mist, Shadow, Smoke, and other effects that would obscure his vision when these foes with his attacks with this weapon.",
-   "chars": 512
+   "chars": 512,
+   "categories": []
   },
   {
    "table": 17,
@@ -791,9 +1140,7 @@
    "heading": "Blessed Ammunition",
    "text": "The prayers and blessings of those with true faith in the Emperor of Mankind, coupled with the ancient lore of Ecclesiastic alchemistry, can turn mere mundane bullets into sacred rounds capable of harming the foul denizens of the Warp. Some rounds are forged from relics of ancient saints, tempered in the spilt blood of martyrs, or wrought with prayers to the Emperor to banish His foes. Effects: Blessed ammunition grants any weapon that fires it the Sanctified Quality. Used With: Any ranged weapon that has ammunition that can be consecrated.",
    "chars": 546,
-   "category_heading": "Blessed Ammunition",
-   "category_page": 93,
-   "category_text": "The prayers and blessings of those with true faith in the Emperor of Mankind, coupled with the ancient lore of Ecclesiastic alchemistry, can turn mere mundane bullets into sacred rounds capable of harming the foul denizens of the Warp. Some rounds are forged from relics of ancient saints, tempered in the spilt blood of martyrs, or wrought with prayers to the Emperor to banish His foes. Effects: Blessed ammunition grants any weapon that fires it the Sanctified Quality. Used With: Any ranged weapon that has ammunition that can be consecrated."
+   "categories": []
   },
   {
    "table": 17,
@@ -806,7 +1153,8 @@
    "page": 93,
    "heading": "Capacitor Rounds",
    "text": "Intended to incapacitate rather than kill, capacitor rounds send a high voltage shock through their target. Frequently used by enforcers to put down riots among workers deemed too valuable for lethal measures, capacitor rounds have also found use among bounty hunters who desire to capture rather than kill their targets. Effects: Capacitor rounds grant a weapon the Shocking Quality and reduce its Damage by 4. Used With: Shotguns, bolt pistols, and bolters.",
-   "chars": 459
+   "chars": 459,
+   "categories": []
   },
   {
    "table": 17,
@@ -819,7 +1167,8 @@
    "page": 93,
    "heading": "Dragonfire Bolts",
    "text": "Filled with superheated gas that explodes in a gout of flame, cover offers little protection from bolters spewing dragonfire rounds. While they are manufactured on several forge worlds in the segmentum, these bolts are still a rare commodity, sought after by Rogue Traders, militias, renegades, and pirates alike throughout the Koronus Expanse. Effects: Dragonfire bolts grant the weapon the Blast (2) Quality and reduce its Damage by 1. Any creature struck by a dragonfire bolt must make a Routine (+20) Agility Test or catch on fire (see pages 260–261 of the ROGUE TRADER Core Rulebook). Used With: Bolt pistols, bolters, and heavy bolters.",
-   "chars": 642
+   "chars": 642,
+   "categories": []
   },
   {
    "table": 17,
@@ -832,7 +1181,8 @@
    "page": 93,
    "heading": "Hellfire Bolts",
    "text": "Created to combat threats far from the Koronus Expanse, hellfire rounds have proven their deadly effect on countless battlefields across the galaxy. Hellfire rounds are specially modified to replace the standard explosive shell with an extremely potent bio-acid capable of eating through flesh and bone with frightening efficiency. Effects: Hellfire bolts grant the weapon the Toxic Quality and reduce its Penetration by 2. However, so virulent are the poisons and bio-acids in the shell that targets suffer an additional –30 penalty to their Toughness Test to resist the weapon’s Toxic Quality. Used With: Bolt pistols, bolters, and heavy bolters.",
-   "chars": 648
+   "chars": 648,
+   "categories": []
   },
   {
    "table": 17,
@@ -845,7 +1195,8 @@
    "page": 93,
    "heading": "High Explosive Rounds",
    "text": "Replacing normal solid shot ammunition in autocannons, these shells are filled with high explosives that detonate on impact with a target. While not quite as effective as bolter rounds, high explosive rounds pack a serious punch. Effects: High explosive rounds change an autocannon’s Damage Type to Explosive, grant it the Blast (1) Quality, and reduce the weapon’s Penetration by 2. Used With: Autocannons.",
-   "chars": 407
+   "chars": 407,
+   "categories": []
   },
   {
    "table": 17,
@@ -858,7 +1209,8 @@
    "page": 94,
    "heading": "Kraken Bolts and Penetrator Rounds",
    "text": "With improved propellants and solid adamantine cores, kraken rounds are the first choice to crack even the thickest armour or toughest hide. Kraken bolts and penetrator rounds are produced by several foundries in the Calixis Sector, and though their use is outlawed on most “civilised” worlds, they are in demand beyond the Maw. Effects: Kraken bolts and penetrator rounds increase the weapon’s Penetration by 4 but reduce its Damage by 1. Used With: Any Solid Projectile or Bolt weapon.",
-   "chars": 487
+   "chars": 487,
+   "categories": []
   },
   {
    "table": 17,
@@ -871,7 +1223,8 @@
    "page": 94,
    "heading": "Purgatus Stake-Bolts",
    "text": "These long stakes are crafted from a silver-adamantium alloy and etched with prayers and invocations that are anathema to the witch and the Daemon alike. The barbed, diamantine tip of the stake breaks open upon impact and releases a well of holy water and sacred oils lethal to creatures bound to the Empyrean. Effects: Purgatus stake-bolts grant the weapon the Sanctified Quality. Further, whenever a Psyker or Warp entity is struck by a Purgatus stake-bolt, it must make a Challenging (+0) Willpower Test. If it fails, it immediately rolls on Table 6–3: Perils of the Warp and applies the result to itself (see page 161 of the ROGUE TRADER Core Rulebook). Used With: Crossbows.",
-   "chars": 679
+   "chars": 679,
+   "categories": []
   },
   {
    "table": 17,
@@ -884,7 +1237,8 @@
    "page": 94,
    "heading": "Pyre Rounds",
    "text": "Bullets with a core created from the powdered bones of a nameless saint and with casings inscribed with words of detestation and abjuration of the witch, pyre rounds are incredibly rare shells created expressly for killing psykers. When a pyre round strikes a Warp-dabbler, it immolates the target, burning it alive in the flames of its own heresy. Effects: Pyre rounds grant the weapon the Cleansing Fire and Sanctified Qualities. Further, whenever a psyker is struck by a shot from the weapon, the psyker automatically counts as failing the Willpower Test from its Cleansing Fire Quality to avoid catching fire with 1d5 Degrees of Failure. Whenever the psyker attempts to use a Psychic Technique while ignited this way, he suffers an additional 1d10 Energy Damage, ignoring Armour and Toughness Bonus. Used With: Any Solid Projectile weapon.",
-   "chars": 843
+   "chars": 843,
+   "categories": []
   },
   {
    "table": 17,
@@ -897,7 +1251,8 @@
    "page": 94,
    "heading": "Vengeance Rounds",
    "text": "Originally designed during the Great Scouring for use against Traitor Marines, Vengeance rounds are incredibly rare bolter shells that utilise unstable flux core technology. Inherently dangerous to discharge, they are nonetheless devastatingly effective at punching through armour and delivering gruesome injury to their target. Effects: A weapon using Vengeance Rounds gains the Unstable Quality and adds +3 to its Damage and Penetration. However, the weapon also gains the Overheats Quality. Used With: Bolt pistols, bolters, and heavy bolters.",
-   "chars": 546
+   "chars": 546,
+   "categories": []
   },
   {
    "table": 18,
@@ -906,7 +1261,8 @@
    "kind": "armour",
    "table_page": 95,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 18,
@@ -915,7 +1271,8 @@
    "kind": "armour",
    "table_page": 95,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 18,
@@ -929,9 +1286,7 @@
    "heading": "Artificer Armour",
    "text": "The finest personal armour available in the galaxy, artificer armour is highly modified power armour. Usually at least several thousand years old, these ancient suits of armour have been altered by craftsmen of incomparable skill with superdense materials and cunningly wrought damage control mechanisms that allow the wearer to shrug off even the most devastating attacks. Moreover, artificer armour is often embellished with the finest ornamentation and gilded heraldry, as well as hexagrammic wards and seals that provide the wearer additional protection from psychic assaults. Such consecrated and venerable suits of armour are unique works, displaying the pinnacle of the armourer’s craft. Incredibly scarce, artificer armour is more valuable than many starships and is a far rarer sight in the Koronus Expanse than an Imperial battleship. Most suits of artificer armour are locked away within the armouries of the Space Marines or worn by their most formidable champions. Suits of this preeminent armour have occasionally been fashioned for use by lesser warriors, notably Inquisitors, crusading Warmasters, or even High Lords of Terra, however. Only a precious few suits of artificer armour have ever been in private hands, but a handful of wealthy and influential Rogue Traders have managed to obtain armour of this quality, though always at tremendous cost and effort. Still, the raw prestige of owning such a miraculous work drives some Rogue Traders to desire artificer armour, its incredible protective qualities aside. Artificer armour adds +20 to the wearer’s Strength Characteristic and increases the category of his Size Trait by 1 (for instance, a normal human, whose Size is Average, would become Hulking). The armour’s power cells allow for up to 24 hours of continuous use before they must be recharged or replaced. With the helmet in place, the armour can function as a fully sealed void suit. It also includes a built-in auspex, a photo-visor, and recoil gloves. Further, the system’s reactive servos grant the wearer the Sturdy Trait. If a suit has also been consecrated for the unending war against rogue psykers and the foul entities of the Warp, it also possesses wards and psy-null circuits integrated into the armour that provide the wearer with some measure of protection from psychic assault. The wearer of a consecrated suit of artificer armour gains a +20 bonus to Opposed Willpower Tests to resist the effects of Psychic Techniques, and his unarmed attacks have the Sanctified Quality.",
    "chars": 2518,
-   "category_heading": "Artificer Armour",
-   "category_page": 95,
-   "category_text": "The finest personal armour available in the galaxy, artificer armour is highly modified power armour. Usually at least several thousand years old, these ancient suits of armour have been altered by craftsmen of incomparable skill with superdense materials and cunningly wrought damage control mechanisms that allow the wearer to shrug off even the most devastating attacks. Moreover, artificer armour is often embellished with the finest ornamentation and gilded heraldry, as well as hexagrammic wards and seals that provide the wearer additional protection from psychic assaults. Such consecrated and venerable suits of armour are unique works, displaying the pinnacle of the armourer’s craft. Incredibly scarce, artificer armour is more valuable than many starships and is a far rarer sight in the Koronus Expanse than an Imperial battleship. Most suits of artificer armour are locked away within the armouries of the Space Marines or worn by their most formidable champions. Suits of this preeminent armour have occasionally been fashioned for use by lesser warriors, notably Inquisitors, crusading Warmasters, or even High Lords of Terra, however. Only a precious few suits of artificer armour have ever been in private hands, but a handful of wealthy and influential Rogue Traders have managed to obtain armour of this quality, though always at tremendous cost and effort. Still, the raw prestige of owning such a miraculous work drives some Rogue Traders to desire artificer armour, its incredible protective qualities aside. Artificer armour adds +20 to the wearer’s Strength Characteristic and increases the category of his Size Trait by 1 (for instance, a normal human, whose Size is Average, would become Hulking). The armour’s power cells allow for up to 24 hours of continuous use before they must be recharged or replaced. With the helmet in place, the armour can function as a fully sealed void suit. It also includes a built-in auspex, a photo-visor, and recoil gloves. Further, the system’s reactive servos grant the wearer the Sturdy Trait. If a suit has also been consecrated for the unending war against rogue psykers and the foul entities of the Warp, it also possesses wards and psy-null circuits integrated into the armour that provide the wearer with some measure of protection from psychic assault. The wearer of a consecrated suit of artificer armour gains a +20 bonus to Opposed Willpower Tests to resist the effects of Psychic Techniques, and his unarmed attacks have the Sanctified Quality."
+   "categories": []
   },
   {
    "table": 18,
@@ -945,9 +1300,7 @@
    "heading": "Artificer Armour",
    "text": "The finest personal armour available in the galaxy, artificer armour is highly modified power armour. Usually at least several thousand years old, these ancient suits of armour have been altered by craftsmen of incomparable skill with superdense materials and cunningly wrought damage control mechanisms that allow the wearer to shrug off even the most devastating attacks. Moreover, artificer armour is often embellished with the finest ornamentation and gilded heraldry, as well as hexagrammic wards and seals that provide the wearer additional protection from psychic assaults. Such consecrated and venerable suits of armour are unique works, displaying the pinnacle of the armourer’s craft. Incredibly scarce, artificer armour is more valuable than many starships and is a far rarer sight in the Koronus Expanse than an Imperial battleship. Most suits of artificer armour are locked away within the armouries of the Space Marines or worn by their most formidable champions. Suits of this preeminent armour have occasionally been fashioned for use by lesser warriors, notably Inquisitors, crusading Warmasters, or even High Lords of Terra, however. Only a precious few suits of artificer armour have ever been in private hands, but a handful of wealthy and influential Rogue Traders have managed to obtain armour of this quality, though always at tremendous cost and effort. Still, the raw prestige of owning such a miraculous work drives some Rogue Traders to desire artificer armour, its incredible protective qualities aside. Artificer armour adds +20 to the wearer’s Strength Characteristic and increases the category of his Size Trait by 1 (for instance, a normal human, whose Size is Average, would become Hulking). The armour’s power cells allow for up to 24 hours of continuous use before they must be recharged or replaced. With the helmet in place, the armour can function as a fully sealed void suit. It also includes a built-in auspex, a photo-visor, and recoil gloves. Further, the system’s reactive servos grant the wearer the Sturdy Trait. If a suit has also been consecrated for the unending war against rogue psykers and the foul entities of the Warp, it also possesses wards and psy-null circuits integrated into the armour that provide the wearer with some measure of protection from psychic assault. The wearer of a consecrated suit of artificer armour gains a +20 bonus to Opposed Willpower Tests to resist the effects of Psychic Techniques, and his unarmed attacks have the Sanctified Quality.",
    "chars": 2518,
-   "category_heading": "Artificer Armour",
-   "category_page": 95,
-   "category_text": "The finest personal armour available in the galaxy, artificer armour is highly modified power armour. Usually at least several thousand years old, these ancient suits of armour have been altered by craftsmen of incomparable skill with superdense materials and cunningly wrought damage control mechanisms that allow the wearer to shrug off even the most devastating attacks. Moreover, artificer armour is often embellished with the finest ornamentation and gilded heraldry, as well as hexagrammic wards and seals that provide the wearer additional protection from psychic assaults. Such consecrated and venerable suits of armour are unique works, displaying the pinnacle of the armourer’s craft. Incredibly scarce, artificer armour is more valuable than many starships and is a far rarer sight in the Koronus Expanse than an Imperial battleship. Most suits of artificer armour are locked away within the armouries of the Space Marines or worn by their most formidable champions. Suits of this preeminent armour have occasionally been fashioned for use by lesser warriors, notably Inquisitors, crusading Warmasters, or even High Lords of Terra, however. Only a precious few suits of artificer armour have ever been in private hands, but a handful of wealthy and influential Rogue Traders have managed to obtain armour of this quality, though always at tremendous cost and effort. Still, the raw prestige of owning such a miraculous work drives some Rogue Traders to desire artificer armour, its incredible protective qualities aside. Artificer armour adds +20 to the wearer’s Strength Characteristic and increases the category of his Size Trait by 1 (for instance, a normal human, whose Size is Average, would become Hulking). The armour’s power cells allow for up to 24 hours of continuous use before they must be recharged or replaced. With the helmet in place, the armour can function as a fully sealed void suit. It also includes a built-in auspex, a photo-visor, and recoil gloves. Further, the system’s reactive servos grant the wearer the Sturdy Trait. If a suit has also been consecrated for the unending war against rogue psykers and the foul entities of the Warp, it also possesses wards and psy-null circuits integrated into the armour that provide the wearer with some measure of protection from psychic assault. The wearer of a consecrated suit of artificer armour gains a +20 bonus to Opposed Willpower Tests to resist the effects of Psychic Techniques, and his unarmed attacks have the Sanctified Quality."
+   "categories": []
   },
   {
    "table": 18,
@@ -960,7 +1313,8 @@
    "page": 95,
    "heading": "Sabbat-pattern Helm",
    "text": "The standard pattern helm used by the Sisters of Battle since the mid-38th Millennium, the helm’s advanced systems contain a built-in rebreather and photo-visor, allowing the wearer to function in even the most adverse battlefield conditions. The helm is also crafted of psy-nullifying materials, providing the wearer some defence against psykers and witches. This helmet includes a rebreather and a Good Craftsmanship photo-visor. Further, the wearer of a Sabbatpattern helm gains a +20 bonus to Opposed Willpower Tests to resist the effects of Psychic Techniques.",
-   "chars": 565
+   "chars": 565,
+   "categories": []
   },
   {
    "table": 19,
@@ -973,7 +1327,8 @@
    "page": 96,
    "heading": "Whisper Boots",
    "text": "Frequently worn by thieves and assassins, whisper boots contain sound dampeners in their soles, which hush the wearer’s footsteps. Though regulated on several planets in the Calixis Sector, whisper boots are popular in the Expanse among those who prefer not to attract too much attention. Whisper boots grant their wearer an additional two Degrees of Success on successful Silent Move Tests.",
-   "chars": 391
+   "chars": 391,
+   "categories": []
   },
   {
    "table": 19,
@@ -986,7 +1341,8 @@
    "page": 96,
    "heading": "Scapular Incorruptus",
    "text": "Worn by the self-titled Adherents of Aleynikov, these symbolic aprons, which hang front and back from the shoulders, outwardly represent the wearer’s commitment to that missionary’s cause. They were adopted by the Adherents of Aleynikov within a century after her untimely demise. Embroidered with sacred symbols of the Imperial Cult and a badge that represents Aleynikov—a burning reed—the Scapular Incorruptus is believed to provide potent proof against disease. Whether this is actually the case or whether faith alone sustains Aleynikov’s followers, her disciples do seem to have an unnatural resistance to the illnesses that plague the rest of humanity. Any Explorer with the Pure Faith Talent who wears a Scapular Incorruptus may spend a Fate Point to automatically pass any single Test to resist the effects of a poison, disease, or radiation with 1d5 Degrees of Success.",
-   "chars": 878
+   "chars": 878,
+   "categories": []
   },
   {
    "table": 19,
@@ -999,7 +1355,8 @@
    "page": 96,
    "heading": "Djesset Talisman",
    "text": "Traditionally given to the aristocratic youth of Nazhdureyah at the age of maturity, the Djesset is a talisman that was worn by that world’s psychic nobility. Taking the form of a single stylised eye, most often inlaid with precious rubies or carnelian, the Djesset was the outward symbol of the supremacy of psykers. The precise origins of the talisman are unclear, but it seems to represent the all-seeing eye of their Crimson God, through whom the ruling class of Nazhdureyah claimed to derive their supernatural powers. Though a hated symbol of tyranny on Nazhdureyah, Djesset talismans are occasionally seen elsewhere as objects of curiosity, and it is rumoured that the few surviving psykers of the ancient Nazhdureyah nobility still wear the Djesset in secret. Djesset talismans act as a psy-focus (see page 146 of the ROGUE TRADER Core Rulebook). Further, its wearer counts as being trained in the Psyniscience Skill.",
-   "chars": 925
+   "chars": 925,
+   "categories": []
   },
   {
    "table": 19,
@@ -1012,7 +1369,8 @@
    "page": 96,
    "heading": "Eos Star Amulet",
    "text": "Made from phosphorescent crystals gathered from the remnants of a small comet that struck Asandre just prior to the arrival of Jollus Marquette, Eos shards are highly valued among the people of Asandre. The Eos star, as the comet was later named, is said to have heralded a new dawn for the whole world. Folk belief holds that wearing one of these golden, glowing shards against the bare skin grants one the golden tongue of the Marquette. Whether or not this is true, of course, is up to debate, but many individuals of wealth and influence on Asandre choose to carry these amulets nonetheless. An Explorer wearing an Eos star amulet may re-roll one failed Interaction Skill Test per game session.",
-   "chars": 698
+   "chars": 698,
+   "categories": []
   },
   {
    "table": 19,
@@ -1025,7 +1383,8 @@
    "page": 96,
    "heading": "Rosarius",
    "text": "An almost universally recognised symbol of the authority of the Adeptus Ministorum, the Rosarius is a potent icon borne by the favoured agents of the Ecclesiarchy. Usually worn prominently at the neck or waist on a chain, a simple cord, or a string of prayer beads, the Rosarius garners the wearer immediate respect and fear from those who live by the Imperial Creed and strike terror into the hearts of those who defy it. A Rosarius has an inbuilt Force Field with a Protection Rating of 45 (see Force Fields on page 90). Displaying a Rosarius provides the wearer with a +10 bonus on all Interaction Skill Tests with followers of the Imperial Creed (whether they are true believers or simply fear its power and authority).",
-   "chars": 723
+   "chars": 723,
+   "categories": []
   },
   {
    "table": 20,
@@ -1038,7 +1397,8 @@
    "page": 97,
    "heading": "Aletheias Root",
    "text": "The root of the aletheias plant is well-known to have certain narcotic effects. While relatively short-acting and not particularly addictive, the aletheias root can be distilled into a virtually tasteless substance used by some in the Expanse as a truth serum. If properly administered, aletheias root can lower a person’s inhibitions to such a degree that he spills his deepest secrets and confesses his wickedest sins. Distilling the root into tasteless, odourless form requires a Routine (+20) Trade (Chymist) Test that requires at least ten minutes, and administering it in the correct dose requires a Challenging (+0) Chem-Use Test. Attempts to detect the drug in food or drink suffer a –30 penalty. Once ingested by or injected into an individual, that character must make a Hard (–20) Toughness Test or suffer a –20 penalty to Opposed Interaction Tests for one minute, plus one additional minute per Degree of Failure by which he failed the Test.",
-   "chars": 953
+   "chars": 953,
+   "categories": []
   },
   {
    "table": 20,
@@ -1051,7 +1411,8 @@
    "page": 97,
    "heading": "Azure Cap",
    "text": "A peculiar fungus native to a few oases on Sideria II, azure cap has bizarre hallucinogenic and physiological effects on humans. Consumed by certain tribes of the indigenous population as part of spiritual or religious rituals, the strange aftereffects of eating the brightly-hued blue mushroom have been noted by certain traders who have visited the world. Any Explorer who ingests a dose of azure cap must make a Difficult (–10) Toughness Test or suffer severe hallucinations. Roll on Table 5–5: Hallucinogen Effects (see page 126 of the ROGUE TRADER Core Rulebook) to see how the character behaves for the next 1d10 Rounds. Any Explorer who ingests azure cap gains a +20 bonus to all Strength Tests and suffers a –10 penalty on all Perception Tests for 1d5 hours, regardless of whether any hallucinogenic effects occur. When the effects of the azure cap wear off, the user gains 1d5 levels of Fatigue.",
-   "chars": 904
+   "chars": 904,
+   "categories": []
   },
   {
    "table": 20,
@@ -1064,7 +1425,8 @@
    "page": 97,
    "heading": "Deadfall",
    "text": "Extracted from the bark of the apate tree of Biryonox Prime, deadfall had a peculiar toxic effect. If ingested in the proper dosage, deadfall can place a person in a comatose state, slowing their heart rate, breathing, and other vital signs so as to be virtually indistinguishable from death. An Explorer who ingests deadfall must make a Hard (–20) Toughness Test; if he fails, he immediately falls into a temporary, death-like state for 3d10 hours. Tests made to find any signs of life in the imbiber (Awareness, Medicae, or Scrutiny) suffer a –30 penalty. If an Explorer wishes to awaken a character under the effects of deadfall, he can do so by making a Hard (–20) Medicae Test. If he succeeds, the target awakens immediately; if he fails, the target continues to slumber. This Test can be repeated once per hour on a given character.",
-   "chars": 838
+   "chars": 838,
+   "categories": []
   },
   {
    "table": 20,
@@ -1077,7 +1439,8 @@
    "page": 97,
    "heading": "Medicus Ministorum",
    "text": "Prized by those who tend to the sick and wounded, the medicus ministorum is a superb medikit containing some of the finest medicae supplies the Imperium can offer. An Explorer using a medicus ministorum scores an additional 2 Degrees of Success on successful Medicae Tests and reduces his Degrees of Failure on failed Medicae Tests by 2 (to a minimum of a failed Test with 0 Degrees of Failure).",
-   "chars": 395
+   "chars": 395,
+   "categories": []
   },
   {
    "table": 20,
@@ -1090,7 +1453,8 @@
    "page": 97,
    "heading": "Rhodopis Juice",
    "text": "Distilled from the rhodopis plant that grows on Everharvest, this strange brew has peculiar effects on human physiology. Quickening the neurotransmission of synaptic impulses and increasing the levels of serotonin in the brain, rhodopis juice can temporarily increase the mental acuity and memory retention of the imbiber, as well as alter his social interactions with others, generally in a positive (albeit slightly more aggressive) manner. However, a peculiar fugue state and general sense of malaise tends to follow, and long-term use of rhodopis juice can lead to addiction. An Explorer under the effects of rhodopis juice scores an additional 2 Degrees of Success on any successful Fellowship and Intelligence Tests for 1d5 hours after ingesting it. However, when the effects of the juice wear off, the user must make a Challenging (+0) Toughness Tests or suffer a –20 penalty to Perception Tests for 1d5 hours. If the user fails this Test by three or more Degrees of Failure, he is struck particularly hard by his cravings for the substance and suffers an additional –20 penalty to Willpower Tests for 1d5 hours (or until he receives another dose of the drug).",
-   "chars": 1167
+   "chars": 1167,
+   "categories": []
   },
   {
    "table": 21,
@@ -1103,7 +1467,8 @@
    "page": 98,
    "heading": "Ashen Skull",
    "text": "The Halo Stars are a dark and mysterious region of the galaxy, and those who dare journey into their ominous depths often seek out means to protect not only their bodies but their souls as well. Among those who explore the dark and ominous reaches of the Koronus Expanse, the rare relics known colloquially as ashen skulls are considered to be a particularly potent safeguard against the spiritual dangers of the vast unknown. The preserved skulls of deceased Black Priests of Maccabeus who underwent a secret ritual known as the Encarta Maleficarum, these relics are reputed to ward against the nefarious dangers of the Warp. An Explorer in possession of an ashen skull gains a +10 bonus to Opposed Willpower Tests made to resist Psychic Techniques or the mental influence of Warp Entities. At the Game Master’s discretion, when an Explorer in possession of an ashen skull wins an Opposed Test this way, he might also gain some form insight into his would-be attacker (such as his location, nature, intention, or even his surface thoughts).",
-   "chars": 1041
+   "chars": 1041,
+   "categories": []
   },
   {
    "table": 21,
@@ -1116,7 +1481,8 @@
    "page": 98,
    "heading": "Auto-Ledger",
    "text": "A clacking, wheezing contraption of brass, steel, and wood, the auto-ledger can do the job of a hundred clerks. The calculus logi, variable cogitators, and data recorders built into the auto-ledger can greatly assist Rogue Traders and Seneschals in managing cargos and inventories, as well as the accountancy of the myriad business ventures and trade pacts traders in the Koronus Expanse are likely to undertake. Though not completely fool-proof, the auto-ledger can help prevent mistakes and financial calamities from befalling those who have access to one of these devices. When a Misfortune event occurs for a Rogue Trader with an auto-ledger in his possession (or that of one of his trusted subordinates), subtract 5 from the result of the roll to determine the severity of the Misfortune on Table 9-41: Misfortunes (see page 283 of the ROGUE TRADER Core Rulebook).",
-   "chars": 869
+   "chars": 869,
+   "categories": []
   },
   {
    "table": 21,
@@ -1129,7 +1495,8 @@
    "page": 98,
    "heading": "Bypass Spike",
    "text": "Bypass spikes are machine interfaces intended to circumvent electronic security systems. The complex matrices and algorithms embedded in the spike assail the machine spirit of any cogitator or electronic device it is connected to, seeking a weakness it can exploit. Once it passes through the electronic defences, the bypass spike provides limited access and control over a machine spirit, allowing the user to disable security systems or access data hidden behind techno-arcane barriers. An Explorer with a bypass spike gains a +20 bonus to Tech- Use Tests for the Security Systems Special Use of this Skill. If an Explorer succeeds on such a Test using a bypass spike, he reduces the time the Test requires by one minute per Degree of Success he scores on the Test (to a minimum of 10 seconds).",
-   "chars": 796
+   "chars": 796,
+   "categories": []
   },
   {
    "table": 21,
@@ -1142,7 +1509,8 @@
    "page": 98,
    "heading": "Book of Saint Lucius",
    "text": "Few orators in the history of the Imperium have equalled the fiery rhetoric of Saint Lucius of Agatha. The sermons of the famed Confessor have been published and republished countless times on thousands of the worlds across the galaxy. The righteousness of the revered saint’s words echo through the long centuries and continue to inspire the faithful to greater acts of devotion. In the wilds of the Koronus Expanse, many missionaries carry this tome as a source of inspiration and guidance as they walk their lonely path in service of the Emperor. Once per combat, an Explorer in possession of this item can read from the book and make an Ordinary (+10) Fellowship Test as 2 Full Actions to inspire his allies. If he succeeds, any ally within earshot gains a +20 bonus to Tests to resist the effects of Fear and Pinning until the end of the encounter. If the reader is killed, Stunned, or the sermon otherwise interrupted during that time, all friendly listeners suffer a –20 penalty to Tests to resist the effects of Fear and Pinning until the end of the encounter, instead.",
-   "chars": 1077
+   "chars": 1077,
+   "categories": []
   },
   {
    "table": 21,
@@ -1155,7 +1523,8 @@
    "page": 99,
    "heading": "Catechism of Saint Drusus",
    "text": "No Imperial saint holds greater sway over the Calixis Sector and the Koronus Expanse than Drusus, the determined warmaster who completed the Angevin Crusade and brought the Sector back into the fold of the Imperium of Man. The great man’s military acumen was only surpassed by his intense piety and devotion to the God-Emperor. Written late in his life, this catechism combines the saint’s views on doctrinal matters with the lessons he learned through a life of campaigning. The words of Drusus counsel piety tempered by patience, and zeal supported by wisdom. A peculiar symbiosis of sacred text and practical guidance, the Catechism of Saint Drusus has become required reading for Imperial commanders and missionaries alike. A character in possession of the Catechism of Saint Drusus gains a +10 bonus to Command Tests. Additionally, once per game session, a character in possession of these writings may make a Difficult (–10) Scholastic Lore (Military Tactics) Test as a Full Action. If he succeeds, each of his allies within 20 metres may make a Delay Action (see page 238 of the ROGUE TRADER Core Rulebook) as a Free Action until the end of his next Turn.",
-   "chars": 1162
+   "chars": 1162,
+   "categories": []
   },
   {
    "table": 21,
@@ -1169,9 +1538,7 @@
    "heading": "Chirurgeon’s Tools",
    "text": "Implements of either salvation or torture, these superb sets of surgical instruments includes all of the scalpels, lancets, forceps, clamps, needles, dilators, retractors, and probes necessary to conduct most general surgery. While of little application to those not trained to use such tools, in the hands of a skilled chirurgeon, these instruments can be the difference between life and death. Likewise, in the equally skilled hands of an interrogator, these tools can inflict the most heinous pain and torture. Once per game session, an Explorer with chirurgeon’s tools may re-roll a failed Medicae Test involving surgery (staunching Blood Loss, saving or amputating limbs, attaching bionics or implants, etc.) or Interrogation Test.",
    "chars": 736,
-   "category_heading": "Chirurgeon’s Tools",
-   "category_page": 99,
-   "category_text": "Implements of either salvation or torture, these superb sets of surgical instruments includes all of the scalpels, lancets, forceps, clamps, needles, dilators, retractors, and probes necessary to conduct most general surgery. While of little application to those not trained to use such tools, in the hands of a skilled chirurgeon, these instruments can be the difference between life and death. Likewise, in the equally skilled hands of an interrogator, these tools can inflict the most heinous pain and torture. Once per game session, an Explorer with chirurgeon’s tools may re-roll a failed Medicae Test involving surgery (staunching Blood Loss, saving or amputating limbs, attaching bionics or implants, etc.) or Interrogation Test."
+   "categories": []
   },
   {
    "table": 21,
@@ -1184,7 +1551,8 @@
    "page": 99,
    "heading": "Confessions of Kobras Aquairre",
    "text": "A legend in the Koronus Expanse renowned for both his piety and brutality, Kobras Aquairre was a Rogue Trader with the almost unprecedented distinction of possessing both a Greater Warrant of Trade and the status of an Inquisitor. Aquairre led a massive exploratory fleet into the Expanse in the century following the opening of the Maw, and spent fully a hundred years plumbing the depths of the unknown and bringing the Imperial Creed to scores of worlds that had for millennia been without the word of the Emperor. Half a century after the last contact from the armada, a frigate carrying the last survivors of Aquairre’s expedition limped into Port Wander, bearing tales of their battles and journeys, as well as Aquairre’s own journal and final testament. These now-proscribed writings have come to be known as the Confessions of Aquairre, and contain a great deal of forbidden knowledge that certain powerful and extraordinarily dangerous individuals would consider deeply heretical. An Explorer who can reference the Confessions gains a +20 bonus to Common Lore (Koronus Expanse), Forbidden Lore (Xenos), and Scholastic Lore (Legend) Tests. If he is discovered in possession of a copy of the Confessions by an agent of an Inquisitor who finds such matters uncouth, however, the Explorer gains the Enemy (Inquisition) Talent.",
-   "chars": 1331
+   "chars": 1331,
+   "categories": []
   },
   {
    "table": 21,
@@ -1197,7 +1565,8 @@
    "page": 99,
    "heading": "Decryption Cogitator",
    "text": "Based on STC design principles, the decryption cogitator is intended to assist in cracking enemy ciphers and battle codes. The chugging, hissing cogitator is about the size of a massive ammo crate and able to run incredibly complex algorithms over which only the red-robed adepts of Mars claim understanding or mastery. While Rogue Traders find these devices useful in reading the secret encoded correspondence of their rivals, Explorers in the Expanse have also found the cogitator invaluable in deciphering the writings and hieroglyphs of long-dead xenos races. An Explorer in possession of a decryption cogitator counts the Ciphers, Literacy, Scholastic Lore (Cryptology), Secret Tongue, Speak Language, and Trade (Cryptographer) Skills as Basic Skills. Further, he can use his Tech-Use Skill in place of the usual Skill for Tests in any of these Skills. However, using a decryption cogitator doubles the usual amount of time required for such translation or code-breaking.",
-   "chars": 976
+   "chars": 976,
+   "categories": []
   },
   {
    "table": 21,
@@ -1210,7 +1579,8 @@
    "page": 99,
    "heading": "Digesta Emporia Calixia",
    "text": "Within the Koronus Expanse, the laws of the Imperium are rarely applied and trade is usually conducted at the barrel of a gun. However, there are times when Rogue Traders find it more practical to resort to legal agreements and contracts to conduct business. While the complex trade laws of the Imperium are a dizzying assortment of edicts, commercial decrees, magisterial precedents, and ancient compacts too voluminous to be contained even within the greatest libraries of the galaxy, the laws and regulations most commonly applied to commerce within the Calixis Sector are compiled in a tome known as the Digesta Emporia Calixia. The Digesta contains several thousand legal rulings and opinions from hundreds of influential jurists, scholars, and magisters pertaining to trade in the Calixis Sector, so ensconced in tradition and precedent that they carry the weight of law. While not all of the information it provides reflects the mercurial conditions of trade in the Koronus Expanse, it can still provide an Explorer with a valuable point of reference in negotiations. A character with access to the Digesta gains a +10 bonus to Commerce Tests. Further, a character in possession of the Digesta may spend a Fate Point to automatically pass any Scrutiny Test he makes during a financial negotiation with 1d5 Degrees of Success.",
-   "chars": 1332
+   "chars": 1332,
+   "categories": []
   },
   {
    "table": 21,
@@ -1223,7 +1593,8 @@
    "page": 100,
    "heading": "Drusine Incense",
    "text": "Said to be derived from a prescript laid down by the warriorsaint Drusus himself during the warn-torn days of the Angevin Crusade, this incense—a mixture of frankincense, myrrh, camphor, galbanum, and the crushed blossoms of the rare Iocanthine rose—is ritually prepared in the vaults of the Cathedral of Illumination in Hive Tarsus on Scintilla and is renowned for its purifying effect. Highly valued by the faithful, Drusine incense is used in high masses and ceremonies of import across the Calixis Sector and beyond, and the wise know that the folk tales of the incense’s ability to ward off evil hold more than a grain of truth. Drusine Incense is a coarse, reddish-gold powder that one burns in a metal censer suspended on chains called a thurible. The incense creates a cloud up to three metres across. Within the cloud, Explorers with the Pure Faith Talent count the rating of the Fear Trait of any Daemon or psyker they encounter as 1 (Disturbing), regardless of the normal rating of that Trait. Additionally, Warp entities with the Incorporeal or Phase Trait lose that Trait within the cloud of sacred incense. A single portion of incense burns for 1d10+20 minutes.",
-   "chars": 1175
+   "chars": 1175,
+   "categories": []
   },
   {
    "table": 21,
@@ -1236,7 +1607,8 @@
    "page": 100,
    "heading": "The Emperor’s Tarot",
    "text": "For ten thousand years the Emperor has sat atop the Golden Throne, still and silent as a corpse. Despite his morbid rest, the wise know that the Emperor communicates His divine will through omens, signs, and oracles, and in particular the Emperor’s Tarot. While many are at least familiar with the paper reproductions of the sacred images on the cards, few have ever held the psychoactive crystal wafers of the genuine item. Fewer still are able to actually read the future using the cards. For those gifted (or cursed) with psychic premonition, the divine auguries of these cards can literally change an Explorer’s destiny. Once per Game Session, a psyker with the Divination Discipline can use the Emperor’s Tarot to foretell the future of a single individual. The psyker must make a Challenging (+0) Trade (Soothsayer) Test, which requires 3d10 minutes to complete, and must have one of the individual’s personal belongings (or the individual himself) nearby during this time. If the psyker succeeds, the character whose future he foretold gains 1 temporary Fate Point for the duration of the game session. This Fate Point can be spent as normal, but cannot be “Burned.” At the Game Master’s discretion, this reading might also provide the psyker with some insight into events to come in the near future—or at least, in one possible future.",
-   "chars": 1343
+   "chars": 1343,
+   "categories": []
   },
   {
    "table": 21,
@@ -1249,7 +1621,8 @@
    "page": 100,
    "heading": "Excruciator",
    "text": "These small devices are used in the questioning and interrogation of heretics, traitors, and other enemies of the Imperium, and are the tool of choice for eliciting confessions from witches and recidivists. A variety of monofilament wires and induction needles protrude from these terrifyingly effective devices, allowing the operator to inflict the most horrific agonies on the subject through neural and chemical manipulation without leaving permanent damage. Though excruciators are normally reserved for Inquisitors and torturers, some Rogue Traders find them useful to extract information from those reluctant to share their secrets. Use of this device grants a +20 bonus to Interrogation Tests, and merely having one present grants a +30 bonus to Intimidate Tests. Further, an excruciator imposes a –20 penalty on Deceive Tests by the subject being interrogated.",
-   "chars": 868
+   "chars": 868,
+   "categories": []
   },
   {
    "table": 21,
@@ -1262,7 +1635,8 @@
    "page": 100,
    "heading": "Krytron-plasma Detonator",
    "text": "Using a high-energy arc discharge to create a small amount of plasma, the krytron-plasma detonator is simple to use and exceptionally reliable. Manufactured in the Lathe Worlds of the Calixis Sector by arcane means, these eerily dependable detonators are much sought after beyond the Maw by those whose work requires handling explosives. Krytron-plasma detonators provide a +20 bonus to Tests made for the Place Explosives Special Use of the Demolition Skill. Further, if an Explorer using one of these devices would accidentally trigger an explosion when planting with or disarming explosives, he may spend a Fate Point. If he does so, he observes the telltale signal of the device a split-second before catastrophe and narrowly averts detonating it at the last second, shutting down the device instead.",
-   "chars": 804
+   "chars": 804,
+   "categories": []
   },
   {
    "table": 21,
@@ -1275,7 +1649,8 @@
    "page": 100,
    "heading": "Laud Hailer",
    "text": "Often incorporated into mono-tasked servo-skulls, servitor drones, or other minor attendants, or mounted onto a vehicle, laud hailers loudly proclaim the greatness and divinity of the Emperor of Mankind. Startlingly loud and strident, the ear-splitting testament booms forth in a thunderous voice meant to cow the hated foes of the Imperium of Mankind. An Explorer wearing a laud hailer can activate it as a Half Action. He gains the Fear (1) Trait for 1d5 Rounds as it blasts hateful hymns and spills righteous vitriol forth upon the hated enemies of humanity. Any character—friend or foe, including the wearer— within 5 metres of the laud hailer when he activates it must make a Routine (+20) Toughness Test or be Deafened for 1d5 Rounds.",
-   "chars": 740
+   "chars": 740,
+   "categories": []
   },
   {
    "table": 21,
@@ -1288,7 +1663,8 @@
    "page": 101,
    "heading": "Liber Heresius",
    "text": "Encompassing the wisdom of countless generations of Witch Hunters and Inquisitors, this tome provides priceless insight into the schemes and machinations of heretics, witches, psykers, and sorcerers. Armed with the knowledge contained in the pages of the Liber Heresius, those who seek to thwart the wicked are better prepared to expose and combat the devious servants of the Great Enemy. Of course, even possessing profane knowledge of such matters can erode all but the strongest of wills, and each glimpse of the terrible words engraved upon these pages grinds upon the soul itself. An Explorer in possession of a copy of the Liber Heresius gains a +30 bonus to Forbidden Lore (Daemonology, Heresy, Psykers, and The Warp) Tests. However, whenever an Explorer using the Liber Heresius fails one of these Tests by a number of Degrees of Failure greater than his Willpower Bonus, he gains 1 Corruption Point.",
-   "chars": 908
+   "chars": 908,
+   "categories": []
   },
   {
    "table": 21,
@@ -1301,7 +1677,8 @@
    "page": 101,
    "heading": "Maxims of Marquette",
    "text": "Penned during his passage through the Maw aboard the destroyer Boundless Valour, Jollus Marquette’s journals were published posthumously and provide deep insight into the missionary’s philosophies and methods. Combined with some of his later writings, these journals have come to be known as the Maxims of Marquette, in reference to the many sagely aphorisms scattered throughout. Though many of Marquette’s ideas were not entirely original, he eschewed the normal devotional platitudes common to most missionaries and provided subtle advice and counsel in methods to influence others and sway them to a cause. An Explorer in possession of this item gains a +10 bonus to Barter and Charm Tests made to the faithful of the Imperial Creed. Additionally Jollus Marquette seeded various hints about the true extent of his operations into this volume— including the arcane code-words that organisations such as the Choir of the Betrayed on Humility still use.",
-   "chars": 954
+   "chars": 954,
+   "categories": []
   },
   {
    "table": 21,
@@ -1314,7 +1691,8 @@
    "page": 101,
    "heading": "Notarikon of the Seven",
    "text": "Allegedly penned by the infamous Seven Witches of Footfall, the Notarikon contains within its pages a vast amount of occult lore, as well as systems of astrological and numerological divination. Covering a variety of forms of isopsephy, gematria, and astrologia relating to the celestial bodies of the Expanse and the Rifts of Hecaton in particular, the esoteric knowledge contained in the Notarikon of the Seven is prized by those who trade in secrets of the unseen universe. An Explorer with a copy of the Notarikon gains a +30 bonus to Scholastic Lore (Legend, Numerology, Occult) and Trade (Soothsayer) Tests. However, whenever an Explorer using the Notarikon fails one of these Tests by a number of Degrees of Failure greater than his Willpower Bonus, he gains 1 Insanity Point.",
-   "chars": 783
+   "chars": 783,
+   "categories": []
   },
   {
    "table": 21,
@@ -1327,7 +1705,8 @@
    "page": 101,
    "heading": "Saboteur’s Supplies",
    "text": "Including several elegantly wrought lock picks, sound amplification and nullification devices, and specialised drills, such kits are designed to aid the user in opening even the most complicated locks. Though they are most often used for skullduggery (both in the underworld in the Koronus Expanse and in the intrigue-ridden circles of politics that surround Rogue Traders), there are more legitimate uses for these items. Any Explorer who undertakes frequent salvage operations (or ventures into lost ruins or forgotten husks of voidships) occasionally needs to remove a door, unfasten a valuable object, or otherwise break ancient security methods that are still in place long after the ones who set them have vanished. An Explorer with saboteur’s supplies gains a +20 bonus to Security Tests made to open physical locks, remove objects that are secured, or otherwise defy similar mechanical obstacles. Additionally, saboteur’s supplies make such attempts significantly quieter, and impose a –20 penalty on the Awareness Test of any character who might overhear the interloper’s attempts to pick the lock.",
-   "chars": 1107
+   "chars": 1107,
+   "categories": []
   },
   {
    "table": 21,
@@ -1340,7 +1719,8 @@
    "page": 101,
    "heading": "Shock Collar",
    "text": "Equipped with a remote trigger, shock collars contain variable electrical nodes capable of delivering non-lethal jolts of electricity to a beast wearing the collar. Though negative reinforcement might only be part of a training regime, shock collars can significantly aid in keeping savage beasts under control. Of course, some creatures respond better to the threat of pain than others, and some can react violently indeed to a sudden shock. Wrangling Tests made to influence a creature fitted with a shock collar gain a +20 bonus. However, if an Explorer fails a Wrangling Test to control a beast wearing a shock collar by four or more Degrees of Failure, the creature angrily turns on him. It enters a Frenzy (as per the Frenzy Talent on pages 98–99 of the ROGUE TRADER Core Rulebook) and attempts to wreak its vengeance upon him until he passes a Very Hard (–30) Wrangling Test as a Full Action to bring the beast back under his control.",
-   "chars": 941
+   "chars": 941,
+   "categories": []
   },
   {
    "table": 21,
@@ -1353,7 +1733,8 @@
    "page": 102,
    "heading": "Thorian Missal",
    "text": "Also known as the “Book of Hours,” the Thorian Missal is an illuminated book containing prayers, liturgies, sermons, and a calendar of Imperial feast days. This collection of writings is attributed by some to Sebastian Thor, an ancient holy man who came into his ascendency during a time of great conflict in ages past. Other scholars believe that the book is a compilation of writings by Thor and some of his various contemporaries, pieced together some time after the reformations that followed the Age of Apostasy. An Explorer with a copy of the Thorian Missal gains a +20 bonus to Common Lore (Ecclesiarchy, Imperial Creed) and Scholastic Lore (Imperial Creed) Tests.",
-   "chars": 671
+   "chars": 671,
+   "categories": []
   },
   {
    "table": 21,
@@ -1366,7 +1747,8 @@
    "page": 102,
    "heading": "Uluméathi Plasma Syphon",
    "text": "A strange device created by a xenos race on the Eastern Fringe of the galaxy, the crystals of the plasma syphon resonate on frequencies that disrupt plasma weaponry, causing plasma guns to fire wildly off target and making it difficult to achieve any sort of accuracy with them. Few of these devices have made their way into the Koronus Expanse from the distant Uluméathic League, but those that have are in high demand. Characters who attempt to fire Plasma weapons within 30 metres of this device suffer a –30 penalty to their Ballistic Skill Tests. If a character fails a Ballistic Skill Test this way with a number of Degrees of Failure greater than his Ballistic Skill Bonus, the shot veers off at a catastrophic angle and the weapon Jams (or Overheats, if it has this Quality).",
-   "chars": 783
+   "chars": 783,
+   "categories": []
   },
   {
    "table": 21,
@@ -1379,7 +1761,8 @@
    "page": 102,
    "heading": "Van Heuring’s Compendium",
    "text": "Having travelled far and wide across much of the Koronus Expanse as Seneschal to the Rogue Trader Zhorne, Grigory van Heuring visited scores of planets and managed countless wares passing through the cavernous holds of the Lux Salvationis. A studious chronicler and prolific writer, van Heuring complied a great deal of his vast knowledge into a compendium cataloguing virtually everything of value that came into his possession during his storied career. Copies of Van Heuring’s Compendium are highly sought after by Rogue Traders and Seneschals, its concise entries providing incredible insight into the nature and value of practically every commodity in the Expanse, from weapons and rare xenos artefacts to refined nephium and the beasts of Burnscour. An Explorer who possesses Van Heuring’s Compendium gains a +10 bonus to Common Lore (Koronus Expanse) and Evaluate Tests. Additionally, some scholars have come to believe that one or more of the missionaries famous for seeking the fabled Tomb of Cognatius might have confided some portion of their knowledge in Grigory van Heuring. If there are any secrets hidden in Van Heuring’s Compendium, they have not been discovered yet—but enterprising Explorers might be able to find what other eyes have overlooked. If he so desires, the Game Master can use van Heuring’s compendium to introduce the adventure found in Chapter IV: The Sacred Heart.",
-   "chars": 1397
+   "chars": 1397,
+   "categories": []
   },
   {
    "table": 21,
@@ -1392,7 +1775,8 @@
    "page": 102,
    "heading": "Void Coffer",
    "text": "Void coffers are chests or safes, often elaborately decorated, that are sealed by an internally powered void shield. Thus protected, void coffers are nearly impenetrable and virtually indestructible—tales tell of void coffers surviving the complete destruction of starships and being recovered intact amidst the floating debris. Few items are precious enough to keep hidden away in these expensive, custom strong boxes, but virtually anything so protected is bound to be of incomparable value. The intricate locks and shields on void coffers are most often keyed to the biometric information of the owner (fingerprints, retinal scans, DNA samples, etc.), through the use of specified, sophisticated keys. Such triggers can take nearly any form, from finely-wrought sigils to a the fragrance of a particular flower that blooms only once every decade on the far-off hive world of Desoleum to the exact pitch of the whirr of an ancient, inherited chainsword. Attempts to open a void coffer without the key require a Hellish (–60) Tech-Use Test (using the Security Systems Special Use of this Skill) to disable the void shield, followed by a Very Hard (–30) Security Test to open the physical lock holding the lid shut. Trying to open the coffer while the void shield is operational is virtually impossible. Trying to open it using brute force (blasting at it several times with a battle cannon, for instance) might overload the shield but would undoubtedly obliterate the coffer and its contents in the process.",
-   "chars": 1508
+   "chars": 1508,
+   "categories": []
   },
   {
    "table": 22,
@@ -1405,7 +1789,8 @@
    "page": 104,
    "heading": "ALMACE’S LAST CONQUEST",
    "text": "At the very end of her daring strike against a world fully tainted by Chaos, her forces all but destroyed and her weapon lost somewhere nearby, Almace found herself alone and injured, facing the most fearsome warrior of the world’s grim host: a Greater Daemon of Khorne. Struggling to stand, her body broken but her heart unshaken, Almace roared her last, desperate plea to the God-Emperor for aid. Casting about in the tide of blood that spilled before her, her hands at last came to rest upon the grip of her sword. Stained black with the blood of countless Daemons, the battered shard of metal seemed to jump forth in her hands to meet her foe. Even as her death descended upon her, she swung the blade up to meet it. At this point, the legends become conflicted, lost to the wear and tear of the ages and a thousand different tellings. The most common version is that the two slew each other in that single, terrible stroke, but regardless of the exact nature of the events that took place, it is said that the blade she used survived the combat even if neither she nor the Daemon did. The fact remains that since Almace’s final assault, a sword matching the legend’s description has arisen from time to time on different planets within the Koronus Expanse. Unsightly compared to the gilded weapons of the Ecclesiarchy, the blade is an almost supernaturally sharp chunk of heavily scarred metal welded to a hefty two-handed grip. Always seeming to emerge in the most brutal crucibles of violence, its few wielders have spoken of it having a potent, almost violent aura about it that reacts with the wielder’s wishes. It now rests in the hands of the Blood Tears on Loretta, who entrust it to their greatest champion. Perhaps because of its dark history, the blade is known by the name, “Almace’s Last Conquest.” Though its original owner is said to have used it in one hand, Almace’s Last Conquest is a two-handed weapon. Almace’s Last Conquest seems to amplify ire and hostility by its mere presence. The wielder of the blade gains the Hatred Talent for each of the Talent Groups that apply to his current foes. Further, the first time its wielder spends a Fate Point during each combat encounter, the memory within the blade stirs. Roll 1d10 on Table 3–13: Almace’s Last Conquest Effects. This effect occurs in addition to the usual effects of the spent Fate Point.",
-   "chars": 2371
+   "chars": 2371,
+   "categories": []
   },
   {
    "table": 22,
@@ -1418,7 +1803,8 @@
    "page": 105,
    "heading": "PIETY’S CHARGE",
    "text": "Keefe recovered this enormous archeotech power hammer during his conversion of Everharvest. The astoundingly detailed gilded imagery adorning the head and handle of the hammer spoke to its rich history as both an ornamental tool and a weapon, and Keefe believed that his finding of the weapon was no mere accident. Sources close to him say that he believed the hammer to be connected to locating St. Cognatius’s tomb, and that perhaps it had even been wielded by the Cognatius himself. While his investigations into the hammer and St. Cognatius were never completed, the weapon has since come to stand as a symbol for everything that Keefe endeavoured to accomplish during his many excursions out of Imperial space. After his death, it was placed in a shrine devoted to his memory maintained on Foulstone by the Order of the Hammer. Though appearing ceremonial in nature, Piety’s Charge is still a fearsome weapon in the hand of a competent wielder. Additionally, the intricate engravings and symbols that adorn it attest to its rich history, and help to ensure its wielder’s friendship among the Ecclesiarchy. If he is wearing Piety’s Charge visibly, the wielder gains a +10 bonus to any Interaction Skill Tests made when dealing with the Ecclesiarchy, Sisters of Battle, and other pious individuals, and a +20 bonus to Interaction Skill Tests to interact with the Order of the Hammer (provided that the Explorer did not overtly steal it from these monks). Given the hammer’s massive weight and the considerable force behind its blows, any foe smote by Piety’s Charge must make a Challenging (+0) Strength Test or be knocked Prone by the mighty stroke.",
-   "chars": 1653
+   "chars": 1653,
+   "categories": []
   },
   {
    "table": 23,
@@ -1431,7 +1817,8 @@
    "page": 103,
    "heading": "THE BANNER OF WRATH",
    "text": "An enormous battle standard bearing the Imperial Crest and a staggering number of militant verses from the Imperial Creed, the Banner of Wrath has a remarkably rich and long-standing history of use by the Emperor’s forces within the Koronus Expanse. As its last wielder, Almace carried it on every battle and campaign she ever took part in excepting her final conquest, and spoke often of the strength it seemed to give both her and her warriors in combat. Famous for their unmatched devotion to both their commander and their Creed, those under her command threw themselves at their foes with little fear of injury or death when inspired by the site of Almace wielding the grand standard. Perhaps knowing that she would not survive her final test, she passed on the standard to one of her most favoured attendants, and commanded him to make sure it was returned safely to its resting place in the hands of the Ecclesiarchy. Other missionaries journeying into the Koronus Expanse have carried it in her memory. It was lost decades ago, claimed as a trophy by treacherous xenos or buried beneath a pile of corpses on some anonymous, bloodstained battlefield. The Banner of Wrath is a standard that takes one hand to wield and carry. Whenever an ally within 30 metres inflicts Righteous Fury, he automatically succeeds on the second attack Test required to deal additional Damage (see Righteous Fury on page 245 of the ROGUE TRADER Core Rulebook). Additionally, once per combat encounter, the wielder of the Banner of Wrath may make a Difficult (–10) Command Test as a Free Action. If he succeeds, each ally within 30 metres may immediately either move a number of metres equal to his Agility Bonus directly towards the banner’s wielder or make a Charge Action against a foe within range as a Free Action.",
-   "chars": 1803
+   "chars": 1803,
+   "categories": []
   },
   {
    "table": 23,
@@ -1444,7 +1831,8 @@
    "page": 104,
    "heading": "ALMACE’S TACTICA",
    "text": "Like many of the missionaries before and after her in the Koronus Expanse, Almace believed that studying the life of St. Cognatius would be vital for the propagation of the Imperial way within the Expanse, particularly if such research would lead to the location of his tomb. Her quest focused upon the information that she could most identify with, namely his military accomplishments and assets, and compiled references to both archeotechnology and any cultures with particularly sophisticated military traditions. She believed that such knowledge might lead to legends that could connect back to the sepulchre. While, unfortunately, she had no luck in uncovering the tomb before her final exploit, the Tactica is held in high regard by military specialists, and the few Explorators who took up her research were duly impressed by the archeotech that her descriptions illuminated (even if they were almost obsessively focused on the maintenance and proper use of weaponry). It is believed that, supplemented with other relics or collections of information regarding St. Cognatius, Almace’s Tactica could help point the way to his tomb, but this is pure conjecture at best. Almace’s Tactica is a tome written in High Gothic. It grants a character who possesses it a +20 bonus to Scholastic Lore (Heraldry, Imperial Creed, Judgement, Legend, Philosophy, and Tactica Imperialis) Tests. Once per game session, a character in possession of Almace’s Tactica may spend a Fate Point to automatically succeed on a Test to Unjam a weapon (or enact some similar minor repair, at the GM’s discretion) with 1d5 Degrees of Success. Finally, Almace’s Tactica contains certain cryptic notes about her suspicions regarding the location of the Tomb of Cognatius. The Game Master can use this item to make the Explorers aware of the legend of Saint Cognatius, and even to lead them to the adventure in Chapter IV: The Sacred Heart (see page 109).",
-   "chars": 1929
+   "chars": 1929,
+   "categories": []
   },
   {
    "table": 23,
@@ -1457,7 +1845,8 @@
    "page": 105,
    "heading": "THE HALO OF THE DEVOTED",
    "text": "Legends of Keefe’s journeys throughout the Koronus Expanse describe how Keefe’s devotion to the spreading the Imperial Creed was such that true followers could actually see a visible halo flicker into being over his head whenever he found himself in danger. Supposedly, this halo provided him the Emperor’s protection during his darkest hours, driving away bullets, blades, and even the baleful fire of tainted psykers. In truth, the phenomena thought to be Keefe’s halo was another piece of archeotechnology that he discovered shortly after beginning his investigations into St. Cognatius. The device appears to respond to its bearer’s distress, and provides its protection only in the most dire of circumstances. Only further fuelling his beliefs in the benefits of studying the Saint and discovering his tomb, Keefe named the device “The Halo of the Devoted” and came to rely upon the protection that it offered, perhaps too much given the mysterious circumstances surrounding his death. It too has come to rest in the monastery on Foulstone, though given the underwhelming appearance of the device and the monk’s considerable resistance to anyone attempting to use Keefe’s artefacts without their permission, it is unknown whether this is the original Halo. A simple silver chain worn around the neck, the Halo of the Devoted is an extraordinarily powerful protective force field. The Halo of the Devoted is a Best Craftsmanship Force Field with a Protection Rating of 65 (see page 90). However, the Halo is not always active, and must be selectively powered on by the wearer to take effect. To engage it, the Explorer wearing the Halo must spend a Fate Point and intone a prayer to the Emperor for protection. Doing so activates the Halo for 1d10+5 Rounds, and causes his head to glow with a soft radiance for as long as the Force Field is active.",
-   "chars": 1852
+   "chars": 1852,
+   "categories": []
   },
   {
    "table": 23,
@@ -1470,7 +1859,8 @@
    "page": 106,
    "heading": "VIAL OF ALEYNIKOV’S BANE",
    "text": "A particularly mutagenic, insidious disease native to Sideria II, the strain known as Aleynikov’s Bane is characterised by a seemingly idiopathic pooling of blood in various parts of the body. It was thought to be completely incurable before Aleynikov began her work, and though she was able to make significant progress in curing it among the greater population, this lead to not only her own death, but the deaths of nearly everyone on board both the Rogue Trader vessel Nox Veniae and an entire supply space station. Though both the planet of Gildas and its orbital station have been under official quarantine since these incidents, a shrine dedicated to Aleynikov’s memory on Sideria II is still maintained by her followers and the descendants of the people she helped. The disease itself is as horrifying as it is lethal. The entire course of the disease from exposure to death generally takes about a week, and beginning with sharp aching sensations in the joints and extremities. It eventually develops into bloating, discolouration, and loss of sensation in the limbs as blood flow slowly ceases. The victim’s miserable life slowly comes to an end as pools of rotted blood invade and congeal within his internal organs, and as his gangrenous limbs begin to slough off from his body under their own weight. Despite the horrifying effects of this disease, sealed vials of this devastating malady are occasionally carried by Adherents of Aleynikov, as a reminder of their patron’s sacrifice. Other, entirely more sinister individuals also sometimes possess samples of the disease. An Explorer with the Pure Faith Talent who possesses a Vial of Aleynikov’s Bane gains the benefits of an additional Fate Point. However, this Fate Point can only be spent, and cannot be “Burned.”",
-   "chars": 1781
+   "chars": 1781,
+   "categories": []
   },
   {
    "table": 23,
@@ -1483,7 +1873,8 @@
    "page": 107,
    "heading": "THE FOLIO LANGUOR",
    "text": "Though she would eventually succumb to the most fearsome of the diseases she researched, Nadine Aleynikov’s exhaustive attention to detail and tireless care in recording the causes, symptoms, and treatments of diseases laid the groundwork for centuries of medical miracles to come. Though the majority of her notes were lost in the tragic circumstances of her death, the few survivors that remained from her last voyage aboard the Nox Veniae spoke of one final project she sought to complete before she perished. Supposedly, she shut herself up within her cabin for days at a time, feverishly compiling and recording all of her research within a single large tome. While no proof has yet arisen to corroborate these claims, if such a book exists, it would doubtless prove very useful in the hands of any medical specialists seeking to study diseases or improve their skills. The Folio Languor is a tome that contains the majority of Aleynikov’s research into both disease treatment and medical procedures as a whole. Possessing the Folio provides a +10 bonus to all Medicae Tests, and an additional +20 to any Medicae Tests to diagnose and treat diseases. Further, with it (or a comparable tome of medicinal lore that covers such diseases, of which few exist), an Explorer can attempt to craft a cure to Aleynikov’s Bane. Crafting a true cure requires a Hellish (–60) Medicae Test and at least a week of preparation for each attempt. If the Explorers succeed at this task, the cure provides any character to whom it is administered with a +40 bonus to his Toughness Tests to resist the effects of the disease, and reduces the number of Degrees of Success he must score on such Tests to overcome from it entirely from 5 to 3.",
-   "chars": 1724
+   "chars": 1724,
+   "categories": []
   },
   {
    "table": 23,
@@ -1496,7 +1887,8 @@
    "page": 107,
    "heading": "ALEYNIKOV’S STAR CHART",
    "text": "Similar to the omnipresence of Almace’s Banner of Wrath and Keefe’s Piety’s Charge in iconography representing their lives, depictions of Aleynikov rarely depict her without the simple map case she was known to carry with her throughout her life. Though the origins of the chart and how it came into her possession remain a mystery, there is little room for doubt that the influence it had in both her mission and journey was significant, particularly near the end of her life. Among the few scattered sources that remain of her final days, a page torn from the private journal the captain of the Nox Veniae kept sheds some light on the chart. It details how Aleynikov believed it to be both ancient and absolutely priceless, and that her studies led her to believe that the chart was not only a detailed map of several of the planets that St. Cognatius visited, but an actual set of directions to what might have been his final resting place. Tragically, as legend would have it, she was overcome with her disease mere days after divulging this last amazing discovery to the few survivors on the station, and it is believed that she died with the star chart tightly wrapped in her arms. Whether or not this is the precise truth, the barest rumour of this priceless object’s resting place has led countless Explorers on forays into the darkest reaches of the Koronus Expanse. Aleynikov’s Star Chart is an ancient set of diagrams, notes, and maps that a ship’s Navigator can use to locate a number of planets that were involved in St. Cognatius’s legend. The GM should choose a number of planets both inhabited and undiscovered within the Expanse and surrounding areas that St. Cognatius visited or affected during his travels throughout the Koronus Expanse. Anyone using Aleynikov’s Star Chart to plot a course and navigate through the Warp to any of these planets receives a +30 bonus to Navigation (Warp) Tests. At the Game Master’s discretion, Aleynikov’s star chart can also provide various leads (such as the names of the worlds to which it contains the various routes) that the Explorers can follow if they are seeking the Tomb of Cognatius, or even help to introduce this search into the campaign at large.",
-   "chars": 2213
+   "chars": 2213,
+   "categories": []
   },
   {
    "table": 23,
@@ -1512,7 +1904,8 @@
    "chars": 5269,
    "issues": [
     "very long description: may have run into following text"
-   ]
+   ],
+   "categories": []
   }
  ]
 }

@@ -9,7 +9,8 @@
    "kind": "weapon-ranged",
    "table_page": 37,
    "section": "Launcher Weapons",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 1,
@@ -18,7 +19,8 @@
    "kind": "weapon-thrown-or-grenade",
    "table_page": 39,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 1,
@@ -27,7 +29,8 @@
    "kind": "weapon-thrown-or-grenade",
    "table_page": 39,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 2,
@@ -36,7 +39,8 @@
    "kind": "weapon-thrown-or-grenade",
    "table_page": 39,
    "section": "Power Weapons",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 2,
@@ -45,7 +49,8 @@
    "kind": "weapon-thrown-or-grenade",
    "table_page": 39,
    "section": "Power Weapons",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 2,
@@ -54,7 +59,8 @@
    "kind": "weapon-thrown-or-grenade",
    "table_page": 39,
    "section": "Power Weapons",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 2,
@@ -63,7 +69,8 @@
    "kind": "weapon-thrown-or-grenade",
    "table_page": 39,
    "section": "Power Weapons",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 2,
@@ -72,7 +79,8 @@
    "kind": "weapon-thrown-or-grenade",
    "table_page": 39,
    "section": "Power Weapons",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 2,
@@ -81,7 +89,8 @@
    "kind": "weapon-thrown-or-grenade",
    "table_page": 39,
    "section": "Power Weapons",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 3,
@@ -90,7 +99,8 @@
    "kind": "weapon-thrown-or-grenade",
    "table_page": 39,
    "section": "Force Weapons",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 3,
@@ -99,7 +109,8 @@
    "kind": "weapon-thrown-or-grenade",
    "table_page": 39,
    "section": "Force Weapons",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 4,
@@ -108,7 +119,8 @@
    "kind": "weapon-thrown-or-grenade",
    "table_page": 39,
    "section": "Low-Tech Weapons",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 4,
@@ -117,7 +129,8 @@
    "kind": "weapon-thrown-or-grenade",
    "table_page": 39,
    "section": "Low-Tech Weapons",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 4,
@@ -126,7 +139,8 @@
    "kind": "weapon-thrown-or-grenade",
    "table_page": 39,
    "section": "Low-Tech Weapons",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 4,
@@ -135,7 +149,8 @@
    "kind": "weapon-thrown-or-grenade",
    "table_page": 39,
    "section": "Low-Tech Weapons",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 4,
@@ -144,7 +159,8 @@
    "kind": "weapon-thrown-or-grenade",
    "table_page": 39,
    "section": "Low-Tech Weapons",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 4,
@@ -153,7 +169,8 @@
    "kind": "weapon-thrown-or-grenade",
    "table_page": 39,
    "section": "Low-Tech Weapons",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 4,
@@ -162,7 +179,8 @@
    "kind": "weapon-thrown-or-grenade",
    "table_page": 39,
    "section": "Low-Tech Weapons",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 4,
@@ -171,7 +189,8 @@
    "kind": "weapon-thrown-or-grenade",
    "table_page": 39,
    "section": "Low-Tech Weapons",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 4,
@@ -180,7 +199,8 @@
    "kind": "weapon-thrown-or-grenade",
    "table_page": 39,
    "section": "Low-Tech Weapons",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 4,
@@ -189,7 +209,8 @@
    "kind": "weapon-thrown-or-grenade",
    "table_page": 39,
    "section": "Low-Tech Weapons",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 4,
@@ -198,7 +219,8 @@
    "kind": "weapon-thrown-or-grenade",
    "table_page": 39,
    "section": "Low-Tech Weapons",
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 5,
@@ -207,7 +229,8 @@
    "kind": "armour",
    "table_page": 40,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 5,
@@ -216,7 +239,8 @@
    "kind": "armour",
    "table_page": 40,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 5,
@@ -225,7 +249,8 @@
    "kind": "armour",
    "table_page": 40,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 5,
@@ -234,7 +259,8 @@
    "kind": "armour",
    "table_page": 40,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 5,
@@ -243,7 +269,8 @@
    "kind": "armour",
    "table_page": 40,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 5,
@@ -252,7 +279,8 @@
    "kind": "armour",
    "table_page": 40,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 5,
@@ -261,7 +289,8 @@
    "kind": "armour",
    "table_page": 40,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 5,
@@ -270,7 +299,8 @@
    "kind": "armour",
    "table_page": 40,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 5,
@@ -279,7 +309,8 @@
    "kind": "armour",
    "table_page": 40,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 5,
@@ -288,7 +319,8 @@
    "kind": "armour",
    "table_page": 40,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 5,
@@ -297,7 +329,8 @@
    "kind": "armour",
    "table_page": 40,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 5,
@@ -306,7 +339,8 @@
    "kind": "armour",
    "table_page": 40,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   },
   {
    "table": 5,
@@ -315,7 +349,8 @@
    "kind": "armour",
    "table_page": 40,
    "section": null,
-   "match": null
+   "match": null,
+   "categories": []
   }
  ]
 }

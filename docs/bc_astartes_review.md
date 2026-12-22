@@ -10,7 +10,7 @@ A merge means one page with a stat row per book and each game's description kept
 
 Suggest merge.
 
-Decision: 
+Decision: Merge. Also, the BC bolt weapons do have separate descriptions. Legion Bolter maps to the sub-heading Boltgun on (book page #) 156. perhaps your script is attempting to find "Legion Bolter" in the description sub-headings? Other Legion weapons that lack direct descriptions also suffer from this, like the Bolt Pistol and Combi-Bolter
 
 **Legion Bolter**  (weapons/legion-bolter.md)
 
@@ -25,6 +25,9 @@ Decision:
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DW Core Rulebook | 146 | Basic | 100m | S/2/4 | 2d10+5 X | 5 | 28 | Full | Tearing | 18 kg | 5 | – |
+| **DW Living Errata v1.1** | 10 | Basic | 100m | S/3/– | 1d10+9 X | 4 | 28 | Full | Tearing | 18 kg | 5 | – |
+
+Errata vs BC: Clip 28 (errata) / 24 (BC).
 
 > The bolter, or boltgun, is the backbone of every Space Marine arsenal. Bolters vary in age and pattern across the Space Marine Chapters, though nearly all Astartes bolt weapons accept the same ammunition. The Deathwatch-pattern bolter incorporates a shot selector, while Battle-Brothers who bring weapons from their home Chapter add attachments for the same functionality.  _(DW Core Rulebook, p. 147)_
 
@@ -34,7 +37,7 @@ Decision:
 
 Suggest merge.
 
-Decision: 
+Decision: Merge
 
 **Legion Bolt Pistol**  (weapons/legion-bolt-pistol.md)
 
@@ -49,6 +52,9 @@ Decision:
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DW Core Rulebook | 146 | Pistol | 30m | S/3/– | 2d10+5 X | 5 | 14 | Full | Tearing | 5.5 kg | 5† | – |
+| **DW Living Errata v1.1** | 10 | Pistol | 30m | S/2/– | 1d10+9 X | 4 | 14 | Full | Tearing | 5.5 kg | 5† | – |
+
+Errata vs BC: Clip 14 (errata) / 8 (BC).
 
 > As destructive as its full-size counterpart, a bolt pistol’s primary drawbacks are its smaller clip and slower rate of fire. However, they are ideal for Devastator units needing to take down an enemy at close quarters and for Assault specialists needing a vehicle for the Deathwatch’s many special bolt types. - † For additional weapons beyond standard issue (DW Core Rulebook, p. 146)  _(DW Core Rulebook, p. 147)_
 
@@ -58,7 +64,7 @@ Decision:
 
 Suggest merge.
 
-Decision: 
+Decision: Merge
 
 **Legion Heavy Bolter**  (weapons/legion-heavy-bolter.md)
 
@@ -73,6 +79,9 @@ Decision:
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DW Core Rulebook | 146 | Heavy | 150m | –/–/10 | 2d10+10 X | 6 | 60 | Full | Tearing | 68 kg | 20 | – |
+| **DW Living Errata v1.1** | 10 | Heavy | 150m | –/–/6 | 1d10+12 X | 5 | 60 | Full | Tearing | 68 kg | 20 | – |
+
+Errata vs BC: identical (Class to Special).
 
 > Heavy bolter variants have been widely adopted for Imperial forces beyond the Space Marines, although none can compare to the punishment doled out by the original design. These weapons are potent in a wide variety of roles, capable of turning entire infantry platoons into a carpet of gore as well as assailing vehicles in a hail of large, armour-penetrating explosions. Heavy bolters fire rounds of …  _(DW Core Rulebook, p. 148)_
 
@@ -82,7 +91,7 @@ Decision:
 
 Suggest merge.
 
-Decision: 
+Decision: Merge
 
 **Legion Combi-Weapon**  (weapons/legion-combi-weapon.md)
 
@@ -97,6 +106,9 @@ Decision:
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DW Core Rulebook | 146 | Basic | 100m | S/2/4 | 2d10+5 X | 5 | 28 | Full | Tearing | 25 kg | 15 | Respected |
+| **DW Living Errata v1.1** | 10 | Basic | 100m | S/4/– | 1d10+9 X | 4 | 28 | Full | Tearing | 25 kg | 15 | Respected |
+
+Errata vs BC: RoF S/4/– (errata) / S/3/– (BC); Clip 28 (errata) / 24 (BC).
 
 > Combi-weapons are actually two different weapons that have been combined into one firearm. The idea is to provide the user with the versatility of two different types of guns, without requiring him to switch between them (not to mention carry them both) on the battlefield. Astartes combi-weapons typically use a boltgun as the primary weapon with a one-shot secondary weapon slung under the barrel. …  _(DW Core Rulebook, p. 147)_
 
@@ -106,7 +118,7 @@ Decision:
 
 Suggest separate: same role, but a twin-linked combi-bolter is not a storm bolter.
 
-Decision: 
+Decision: Initially, I would have said separate, but the errata makes them very similar, so merge
 
 **Legion Combibolter**  (weapons/legion-combibolter.md)
 
@@ -121,6 +133,9 @@ Decision:
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DW Core Rulebook | 146 | Basic | 100m | S/2/4 | 2d10+5 X | 5 | 60 | 2 Full | Storm, Tearing | 26 kg | 20 | Respected |
+| **DW Living Errata v1.1** | 10 | Basic | 100m | S/4/– | 1d10+9 X | 4 | 60 | 2 Full | Storm, Tearing | 26 kg | 20 | Respected |
+
+Errata vs BC: Range 100m (errata) / 80m (BC); Clip 60 (errata) / 32 (BC); Special Storm, Tearing (errata) / Tearing, Twin-Linked (BC).
 
 > Storm bolters originated and still reside almost exclusively in the Adeptus Astartes. These weapons resemble two bolters with a single casing and a single trigger. They can lay down a barrage of fire rivalling heavy weapons, but with better portability. A storm bolter uses twin clips to feed its dual firing mechanisms.  _(DW Core Rulebook, p. 148)_
 
@@ -130,7 +145,7 @@ Decision:
 
 Suggest merge.
 
-Decision: 
+Decision: Merge. Also, something I noticed here is that there are two category descriptions: one at the top of the melta gun section, under the heading "Melta Weapons", and one at the end of the melta weapon section, entitled "Legion Meltagun". That is the paragraph you have for the Legion Meltagun description. Both should be included as category description, as well as the actual weapon's description section. Again, as noted before, the description paragraph heading does not have "Legion" in it. For the DW book, it only has a category description at the start of the Melta Weapons section. Can we include that? I wonder if more entities are missing their category descriptions where they exist.
 
 **Legion Meltagun**  (weapons/legion-meltagun.md)
 
@@ -145,6 +160,9 @@ Decision:
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DW Core Rulebook | 146 | Basic | 20m | S/–/– | 2d10+8 E | 13 | 6 | 2 Full | – | 14 kg | 20 | Respected |
+| **DW Living Errata v1.1** | 10 | Basic | 30m | S/–/– | 2d10+14 E | 12 | 6 | 2 Full | – | 14 kg | 20 | Respected |
+
+Errata vs BC: Range 30m (errata) / 20m (BC); Dam 2d10+14 E (errata) / 2d10+13E (BC); Special – (errata) / Melta (BC).
 
 > Meltaguns are the most common form of melta weapon and are found in many Imperial forces. They are less prone to catastrophic failure than plasma guns and work best at shorter ranges. An ideal weapon for cutting through bulkheads or armour, the Deathwatch has no end of uses for it. The Vulkan-pattern uses a built-in fuel canister, but versions with a backpack attachment are also common.  _(DW Core Rulebook, p. 149)_
 
@@ -154,7 +172,7 @@ Decision:
 
 Unsure: BC has no Legion version, but its text says only a Chaos Space Marine can carry it. The page may also hold human versions from other lines.
 
-Decision: 
+Decision: Yes, merge these. The descriptions in DH1 and OW state that only a space marine or a vehicle can mount these, so they are all the same class. DH1 uses the old stat line that the DW errata amends (although it is slightly different...)
 
 **Multi-melta**  (weapons/multi-melta.md)
 
@@ -171,6 +189,9 @@ Decision:
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DW Core Rulebook | 146 | Heavy | 60m | S/–/– | 4d10+6 E | 13 | 12 | 2 Full | Blast (1) | 72 kg | 35 | Respected |
+| **DW Living Errata v1.1** | 10 | Heavy | 60m | S/–/– | 2d10+16 E | 12 | 12 | 2 Full | Blast (1) | 72 kg | 35 | Respected |
+
+Errata vs BC: Special Blast (1) (errata) / Melta, Blast (1) (BC).
 
 > The largest type of melta weapon is the multi-melta, and models not built for the Adeptus Astartes and their vehicles are rare. This huge weapon carries more fuel, fires at much longer ranges, and creates a larger blast area capable of vaporising several square metres at a time. It also generates much more heat than its smaller cousins, making proximity to the firer highly uncomfortable for those …  _(DW Core Rulebook, p. 149)_
 
@@ -180,7 +201,7 @@ Decision:
 
 Unsure: BC does not mark it as a Legion weapon.
 
-Decision: 
+Decision: Merge. Suprisingly got powered-up as time went on.
 
 **Inferno Pistol**  (weapons/inferno-pistol.md)
 
@@ -198,6 +219,9 @@ Decision:
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DW Core Rulebook | 146 | Pistol | 10m | S/–/– | 2d10+8 E | 13 | 4 | Full | – | 5 kg | 35 | Famed |
+| **DW Living Errata v1.1** | 10 | Pistol | 10m | S/–/– | 2d10+12 E | 12 | 4 | Full | – | 5 kg | 35 | Famed |
+
+Errata vs BC: Dam 2d10+12 E (errata) / 2d10+10E (BC); Clip 4 (errata) / 3 (BC); Special – (errata) / Melta (BC).
 
 > The Infernus pistol represents specialised and ancient technology, almost impossible for even the Adeptus Astartes to recreate. Mere handfuls exist in any sector, and they are found only in the hands of Battle-Brothers who have proven themselves worthy of such a profoundly rare weapon. This is a favoured weapon of the Blood Angels Chapter.  _(DW Core Rulebook, p. 149)_
 
@@ -207,7 +231,7 @@ Decision:
 
 Suggest merge.
 
-Decision: 
+Decision: Merge
 
 **Legion Plasma Gun**  (weapons/legion-plasma-gun.md)
 
@@ -222,6 +246,9 @@ Decision:
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DW Core Rulebook | 146 | Basic | 100m | S/2/– | 1d10+9 E | 8 | 40 | 4 Full | Volatile | 27 kg | 20 | Respected |
+| **DW Living Errata v1.1** | 10 | Basic | 100m | S/2/– | 1d10+12 E | 10 | 24 | 4 Full | Volatile | 27 kg | 20 | Respected |
+
+Errata vs BC: Rld 4 Full (errata) / 5 Full (BC); Special Volatile (errata) / Maximal, Overheats (BC).
 
 > The most common model of this uncommon technology, plasma guns are often deployed in situations where raw takedown power is required against highly resilient or armoured enemies.  _(DW Core Rulebook, p. 149)_
 
@@ -231,7 +258,7 @@ Decision:
 
 Suggest merge.
 
-Decision: 
+Decision: Merge.
 
 **Legion Plasma Pistol**  (weapons/legion-plasma-pistol.md)
 
@@ -246,6 +273,9 @@ Decision:
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DW Core Rulebook | 146 | Pistol | 30m | S/2/– | 1d10+8 E | 8 | 12 | 3 Full | Volatile | 6 kg | 25 | Respected |
+| **DW Living Errata v1.1** | 10 | Pistol | 30m | S/2/– | 1d10+10 E | 8 | 12 | 3 Full | Volatile | 6 kg | 25 | Respected |
+
+Errata vs BC: Special Volatile (errata) / Maximal, Overheats (BC).
 
 > Few pistols are deadlier than the plasma pistol, and many ranking Adeptus Astartes find them worth the trouble of acquiring and the risk of using for their sheer efficiency in eliminating foes at close range.  _(DW Core Rulebook, p. 149)_
 
@@ -255,7 +285,7 @@ Decision:
 
 Unsure: BC does not mark it as a Legion weapon, and you already merged M31 Plasma Cannon into this page.
 
-Decision: 
+Decision: Merge. Don't forget to add the category description for the Astartes version (that description contains rules)
 
 **Plasma Cannon**  (weapons/plasma-cannon.md)
 
@@ -273,6 +303,9 @@ Decision:
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DW Core Rulebook | 146 | Heavy | 150m | S/–/– | 2d10+11 E | 10 | 16 | 5 Full | Blast (1), Volatile | 70 kg | 30 | Distinguished |
+| **DW Living Errata v1.1** | 10 | Heavy | 150m | S/–/– | 2d10+12 E | 10 | 16 | 5 Full | Blast (3), Volatile | 70 kg | 30 | Distinguished |
+
+Errata vs BC: Special Blast (3), Volatile (errata) / Blast (3), Maximal, Overheats (BC).
 
 > The largest portable plasma weapon is the plasma cannon or heavy plasma gun, which is also seen in service on some Adeptus Astartes transports. Rather than using attached flasks, the wielder wears a large fuel canister that attaches to his backpack unit. This weapon has a much greater range and ammunition supply, and its violent discharges hurtle like miniature suns from its barrel, impacting a la…  _(DW Core Rulebook, p. 148)_
 
@@ -282,7 +315,7 @@ Decision:
 
 Suggest merge.
 
-Decision: 
+Decision: Merge
 
 **Legion Flamer**  (weapons/legion-flamer.md)
 
@@ -297,6 +330,9 @@ Decision:
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DW Core Rulebook | 146 | Basic | 20m | S/–/– | 2d10+2 E | 3 | 6 | 2 Full | Flame | 15 kg | 10 | – |
+| **DW Living Errata v1.1** | 11 | Basic | 20m | S/–/– | 1d10+9 E | 4 | 6 | 2 Full | Flame | 15 kg | 10 | – |
+
+Errata vs BC: Special Flame (errata) / Flame, Spray (BC).
 
 > The flamer is an ideal weapon for flushing out enemies in cover and cleansing areas with purifying flame. The typical Adeptus Astartes model accepts fuel through a pressure seal that can attach to a backpack feed for longer uninterrupted usage or a smaller canister for quick refuelling in bursts.  _(DW Core Rulebook, p. 149)_
 
@@ -306,7 +342,7 @@ Decision:
 
 Suggest merge.
 
-Decision: 
+Decision: Merge
 
 **Legion Heavy Flamer**  (weapons/legion-heavy-flamer.md)
 
@@ -321,6 +357,9 @@ Decision:
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DW Core Rulebook | 146 | Heavy | 30m | S/–/– | 2d10+6 E | 6 | 10 | 2 Full | Flame | 65 kg | 15 | – |
+| **DW Living Errata v1.1** | 11 | Heavy | 30m | S/–/– | 1d10+12 E | 6 | 10 | 2 Full | Flame | 65 kg | 15 | – |
+
+Errata vs BC: Clip 10 (errata) / 15 (BC); Special Flame (errata) / Flame, Spray (BC).
 
 > While the size and weight of heavy flamers makes them an unpopular choice among many Imperial forces, these are hardly deterrents to a Space Marine in power armour. Terminator squads and many vehicles make frequent use of the large saturation area of heavy flamers. The twin nozzles produce huge gouts of fire, enough to purge the densest terrain of xenos.  _(DW Core Rulebook, p. 150)_
 
@@ -330,7 +369,7 @@ Decision:
 
 Suggest merge.
 
-Decision: 
+Decision: Merge
 
 **Legion Shotgun**  (weapons/legion-shotgun.md)
 
@@ -345,6 +384,9 @@ Decision:
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DW Core Rulebook | 146 | Basic | 30m | S/2/– | 2d10+3 I | 0 | 18 | Full | Reliable, Scatter | 10 kg | 5 | – |
+| **DW Living Errata v1.1** | 11 | Basic | 30m | S/2/– | 1d10+9 I | 4 | 18 | Full | Reliable, Scatter | 10 kg | 5 | – |
+
+Errata vs BC: Dam 1d10+9 I (errata) / 1d10+6 I (BC); Pen 4 (errata) / 0 (BC); Clip 18 (errata) / 10 (BC); Rld Full (errata) / 2 Full (BC).
 
 > Most commonly encountered in Scout units, the shotgun is a solid and versatile weapon. While its lack of armour penetration does not make it a widely deployed choice with more senior Battle-Brothers, that same aspect is useful in situations where breaching bulkheads or damaging equipment is a concern. The wide shot spray also makes it effective against creatures and enemies in large numbers.  _(DW Core Rulebook, p. 150)_
 
@@ -354,7 +396,7 @@ Decision:
 
 Suggest separate: a named pattern, not marked as a Legion weapon.
 
-Decision: 
+Decision: Merge. "Hell Hammer" should be considered a pattern or variant of the lascannon
 
 **Hell Hammer Lascannon**  (weapons/hell-hammer-lascannon.md)
 
@@ -369,6 +411,9 @@ Decision:
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DW Core Rulebook | 146 | Heavy | 300m | S/–/– | 6d10+10 E | 10 | 6 | 2 Full | – | 75 kg | 30 | Respected |
+| **DW Living Errata v1.1** | 11 | Heavy | 300m | S/–/– | 5d10+10 E | 10 | 6 | 2 Full | Proven (3) | 75 kg | 30 | Respected |
+
+Errata vs BC: Clip 6 (errata) / 5 (BC).
 
 > Las technology is generally of little interest to the Adeptus Astartes, who have access to more powerful weapons and do not answer to the Departmento Munitorum for their ammunition costs. The Lascannon is the exception. These guns use huge power packs that provide enough energy to punch holes in the thickest armour even at extreme ranges. Lascannons require separate power packs, which the Space Ma…  _(DW Core Rulebook, p. 150)_
 
@@ -378,7 +423,7 @@ Decision:
 
 Suggest separate: BC does not mark it as a Legion weapon.
 
-Decision: 
+Decision: Merge.
 
 **Missile Launcher**  (weapons/missile-launcher.md)
 
@@ -396,6 +441,9 @@ Decision:
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DW Core Rulebook | 146 | Heavy | 250m | S/–/– | ††† | ††† | 8 | Full | ††† | 50 kg | 10 | – |
+| **DW Living Errata v1.1** | 11 | Heavy | 250m | S/–/– | ††† | ††† | 8 | Full | ††† | 50 kg | 10 | – |
+
+Errata vs BC: Range 250m (errata) / 300m (BC); Clip 8 (errata) / 1 (BC).
 
 > A missile is fitted with stabilisation and guidance systems to aid in its accuracy, which is excellent at long ranges. Access to the variety of long distance warfare options these explosive rounds provide requires a missile launcher. The standard Astartes missile launcher is a tube-like weapon that fires a single round at great accuracy. The Soundstrike pattern overcomes the single capacity of the…  _(DW Core Rulebook, p. 153)_
 
@@ -407,7 +455,7 @@ Decision:
 
 Suggest merge.
 
-Decision: 
+Decision: merge
 
 **Chainsword (Legion)**  (weapons/chainsword-legion.md)
 
@@ -422,6 +470,9 @@ Decision:
 | Source | Page | Class | Dam | Pen | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|
 | DW Core Rulebook | 155 | Melee | 1d10+3 R | 4 | Balanced, Tearing | 10 kg | 5 | – |
+| **DW Living Errata v1.1** | 11 | Melee | 1d10+3 R | 3 | Balanced, Tearing | 10 kg | 5 | – |
+
+Errata vs BC: identical (Class to Special).
 
 > The Chainsword has served many a Battle-Brother during his time in an Assault Squad. These weapons generally have a flat carapace containing the chain with only the forward curved section open where the spinning chain teeth can bite into flesh and bone.  _(DW Core Rulebook, p. 154)_
 
@@ -431,7 +482,7 @@ Decision:
 
 Suggest merge.
 
-Decision: 
+Decision: Merge
 
 **Legion Chainfist**  (weapons/legion-chainfist.md)
 
@@ -446,6 +497,9 @@ Decision:
 | Source | Page | Class | Dam | Pen | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|
 | DW Core Rulebook | 155 | Mounted | 2d10† E | 10 | Power Field, Tearing | 48 kg | 40 | Famed |
+| **DW Living Errata v1.1** | 11 | Mounted | 2d10 E† | 10 | Power Field, Tearing, Unwieldy | 48 kg | 40 | Famed |
+
+Errata vs BC: Class Mounted (errata) / Melee (BC).
 
 > A chainfist combines the matter-cleaving power field of a power fist with the rending adamantite teeth of a chainblade. The field envelopes both the huge gauntlet and the whirring blade, yielding a weapon capable of slicing through armour, vehicles, heavy cruiser bulkheads, or nearly any other substance in the galaxy given enough time. These weapons are too unbalanced for even a Battle-Brother in …  _(DW Core Rulebook, p. 155)_
 
@@ -455,7 +509,7 @@ Decision:
 
 Suggest merge.
 
-Decision: 
+Decision: Merge
 
 **Power Axe (Legion)**  (weapons/power-axe-legion.md)
 
@@ -470,6 +524,9 @@ Decision:
 | Source | Page | Class | Dam | Pen | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|
 | DW Core Rulebook | 155 | Melee | 1d10+8 E | 6 | Power Field, Unbalanced | 10 kg | 20 | Respected |
+| **DW Living Errata v1.1** | 11 | Melee | 1d10+8 E | 7 | Power Field, Unbalanced | 10 kg | 20 | Respected |
+
+Errata vs BC: identical (Class to Special).
 
 > Power axes allow for greater impact when striking than a power sword, but are less nimble in the hand. Their inferior defensive capabilities are often mitigated by pairing them with combat shields or even more sophisticated means of protection. Still, they have a reputation as a brutal and unsubtle weapon; the choice to employ one is often more personal than strategic.  _(DW Core Rulebook, p. 156)_
 
@@ -479,7 +536,7 @@ Decision:
 
 Suggest merge.
 
-Decision: 
+Decision: Merge
 
 **Power Fist (Legion)**  (weapons/power-fist-legion.md)
 
@@ -494,6 +551,9 @@ Decision:
 | Source | Page | Class | Dam | Pen | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|
 | DW Core Rulebook | 155 | Melee | 2d10† E | 9 | Power Field, Unwieldy | 25 kg | 30 | Distinguished |
+| **DW Living Errata v1.1** | 11 | Melee | 2d10 E† | 9 | Power Field, Unwieldy | 25 kg | 30 | Distinguished |
+
+Errata vs BC: identical (Class to Special).
 
 > A power fist generates an energy field so violently disruptive that the weapon inside it is of little consequence. Therefore, instead of surrounding a traditional weapon, the field envelopes an oversized and augmented glove. Backed by a Battle- Brother’s strength, a power fist can sunder even the heaviest armour or rupture flesh as though bursting a bloody, overripe fruit. Keeping these superior e…  _(DW Core Rulebook, p. 156)_
 
@@ -503,7 +563,7 @@ Decision:
 
 Suggest merge.
 
-Decision: 
+Decision: Merge
 
 **Power Sword (Legion)**  (weapons/power-sword-legion.md)
 
@@ -518,6 +578,9 @@ Decision:
 | Source | Page | Class | Dam | Pen | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|
 | DW Core Rulebook | 155 | Melee | 1d10+6 E | 6 | Balanced, Power Field | 5 kg | 20 | Respected |
+| **DW Living Errata v1.1** | 11 | Melee | 1d10+6 E | 6 | Balanced, Power Field | 5 kg | 20 | Respected |
+
+Errata vs BC: identical (Class to Special).
 
 > Power weapons require great investments of time and rare materials to produce. Therefore, power swords are typically reserved for ranking members of the Adeptus Astartes. Elegant but effective, they allow the user greater attack options and defensive responses than many other varieties of power weapon. This efficient design makes them popular with officers regardless of whether they specialise in …  _(DW Core Rulebook, p. 156)_
 
@@ -527,7 +590,7 @@ Decision:
 
 Suggest merge.
 
-Decision: 
+Decision: Merge
 
 **Thunder Hammer (Legion)**  (weapons/thunder-hammer-legion.md)
 
@@ -542,6 +605,9 @@ Decision:
 | Source | Page | Class | Dam | Pen | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|
 | DW Core Rulebook | 155 | Melee | 2d10+5 E | 8 | Power Field, Concussive, Unwieldy | 18 kg | 30 | Distinguished |
+| **DW Living Errata v1.1** | 11 | Melee | 2d10+5 E | 9 | Power Field, Concussive, Unwieldy | 18 kg | 30 | Distinguished |
+
+Errata vs BC: Dam 2d10+5 E (errata) / 2d10+9 E (BC); Special Power Field, Concussive, Unwieldy (errata) / Concussive (3), Power Field, Unwieldy (BC).
 
 > The furious energy blast released when these weapons strike creates waves of booming concussive force as loud as thunder, from which their name originates. Enemies that survive the pulverising blow are likely to be incapacitated by the shockwave that follows. Many Battle-Brothers balance the clumsy nature of attempting to parry with a thunder hammer by pairing it with a storm shield; the Storm War…  _(DW Core Rulebook, p. 156)_
 
@@ -551,7 +617,7 @@ Decision:
 
 Suggest merge.
 
-Decision: 
+Decision: Merge
 
 **Legion Combat Knife**  (weapons/legion-combat-knife.md)
 
@@ -566,6 +632,9 @@ Decision:
 | Source | Page | Class | Dam | Pen | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|
 | DW Core Rulebook | 155 | Melee | 1d10+2 R | 2 | – | 2 kg | 3††† | – |
+| **DW Living Errata v1.1** | 11 | Melee | 1d10 R | 2 | – | 2 kg | 3††† | – |
+
+Errata vs BC: identical (Class to Special).
 
 > When a Battle-Brother’s last grenade has been thrown, when his bolt rounds are spent and the enemy tide continues to swell, he can always turn to his combat knife. Every Space Marine is issued one of these blades as soon as he recovers from receiving his implants, and he carries it up until his final moment of battle. This large knife—easily the size of a normal human’s sword—holds a mono-molecula…  _(DW Core Rulebook, p. 157)_
 
@@ -575,7 +644,7 @@ Decision:
 
 Suggest separate: BC does not mark it as a Legion weapon.
 
-Decision: 
+Decision: Merge. On other note: there is a text box on book-page # 146 in the DW core, entitled "Man's Reach Exceeds His Grasp" that details what happens when non-Astartes attempt to use Astartes weapons. This box has rules that should be included wherever Astartes weapons are listed. It is a separate, category description applying to all the weapons. Can you check if BC also has a similar box for Legion vs non-Legion weapons and users?
 
 **Force Staff**  (weapons/force-staff.md)
 
@@ -595,6 +664,9 @@ Decision:
 | Source | Page | Class | Dam | Pen | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|
 | DW Core Rulebook | 155 | Melee | 1d10+1 I | 0 | Balanced, Special | 5 kg | 25 | Respected |
+| **DW Living Errata v1.1** | 11 | Melee | 1d10+1 I | 0 | Balanced, Special | 5 kg | 25 | Respected |
+
+Errata vs BC: Dam 1d10+1 I (errata) / 1d10 I (BC); Special Balanced, Special (errata) / Balanced, Force (BC).
 
 > A force staff houses its core psi-lattice inside a sturdy casing made from polished metal, bone, exotic wood, or any number of other materials. Usually topping a force staff is an elaborate, circuitry-laced concentration icon whose imagery coincides with the weapon’s origin. A force staff acts as an exceptional Psy-Focus, granting +15 to Invocation Tests. This bonus applies as long as the staff is…  _(DW Core Rulebook, p. 156)_
 
@@ -604,7 +676,7 @@ Decision:
 
 Suggest separate: BC does not mark it as a Legion weapon.
 
-Decision: 
+Decision: Merge. Same note as #24
 
 **Force Sword**  (weapons/force-sword.md)
 
@@ -624,6 +696,9 @@ Decision:
 | Source | Page | Class | Dam | Pen | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|
 | DW Core Rulebook | 155 | Melee | 1d10+2 R | 2 | Balanced, Special | 5 kg | 25 | Respected |
+| **DW Living Errata v1.1** | 11 | Melee | 1d10+2 R | 2 | Balanced, Special | 5 kg | 25 | Respected |
+
+Errata vs BC: Special Balanced, Special (errata) / Balanced, Force (BC).
 
 > A force sword’s blade glows with the pattern of embedded channelling circuitry, and flares brightly every time the wielder activates the sword. The composite adamantine alloys are honed to a monomolecular edge. Empowered by both the Battle-Brother’s superhuman strength and his powerful mind, a force sword in a Librarian’s hand can shear through flesh and armour with astonishing ease.  _(DW Core Rulebook, p. 157)_
 
@@ -635,7 +710,7 @@ Decision:
 
 Suggest merge.
 
-Decision: 
+Decision: merge
 
 **Legion Power Armour**  (armour/legion-power-armour.md)
 
@@ -659,7 +734,7 @@ Decision:
 
 Suggest merge.
 
-Decision: 
+Decision: merge
 
 **Legion Terminator Armour**  (armour/legion-terminator-armour.md)
 
@@ -683,7 +758,7 @@ Decision:
 
 Suggest merge.
 
-Decision: 
+Decision: merge
 
 **Legion Frag Grenade**  (gear/grenades-and-missiles.md § Legion Frag Grenade)
 
@@ -698,6 +773,9 @@ Decision:
 | Source | Page | Class | Range | Dam | Pen | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|
 | DW Core Rulebook | 151 | Thrown | SBx3 | 2d10 X | 0 | Blast (5) | 0.8 kg | 1† | – |
+| **DW Living Errata v1.1** | 12 | Thrown | SBx3 | 2d10+2 X | 0 | Blast (4) | 0.8 kg | 1† | – |
+
+Errata vs BC: identical (Class to Special).
 
 > The Adeptus Astartes fill their large fragmentation (or frag) grenades and missiles with powerful explosives and aerodynamic metallic shards. The high velocity shrapnel created when they detonate is deadly against common infantry. - † Frag and krak grenades are standard issue; frag and krak missile supplies are included with any missile launcher. Requisition value is only for evaluating requests d…  _(DW Core Rulebook, p. 151 (described under “Astartes Frag Grenades and Missiles”))_
 
@@ -707,7 +785,7 @@ Decision:
 
 Suggest merge.
 
-Decision: 
+Decision: merge
 
 **Legion Krak Grenade**  (gear/grenades-and-missiles.md § Legion Krak Grenade)
 
@@ -722,6 +800,9 @@ Decision:
 | Source | Page | Class | Range | Dam | Pen | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|
 | DW Core Rulebook | 151 | Thrown | SBx3 | 3d10+4 X | 6 | – | 0.8 kg | 1† | – |
+| **DW Living Errata v1.1** | 12 | Thrown | SBx3 | 3d10+4 X | 6 | – | 0.8 kg | 1† | – |
+
+Errata vs BC: Dam 3d10+4 X (errata) / 2d10+8 X (BC).
 
 > Krak grenades and missiles use concentrated explosives to punch holes in armoured targets such as vehicles or bunkers. The powerful detonations do not produce a blast effect however, making them impractical for use against most infantry or moving targets. - † Frag and krak grenades are standard issue; frag and krak missile supplies are included with any missile launcher. Requisition value is only …  _(DW Core Rulebook, p. 151 (described under “Astartes Krak Grenades and Missiles”))_
 
@@ -733,7 +814,7 @@ Decision:
 
 Suggest merge.
 
-Decision: 
+Decision: merge
 
 **Noise Marine Blastmaster (Explosive Crescendo)**  (weapons/noise-marine-blastmaster-explosive-crescendo.md)
 
@@ -757,7 +838,7 @@ Decision:
 
 Suggest merge.
 
-Decision: 
+Decision: merge
 
 **Noise Marine Blastmaster (Hail of Noise)**  (weapons/noise-marine-blastmaster-hail-of-noise.md)
 
@@ -781,7 +862,7 @@ Decision:
 
 Suggest merge.
 
-Decision: 
+Decision: merge
 
 **Noise Marine Doom Siren**  (weapons/noise-marine-doom-siren.md)
 
@@ -805,7 +886,7 @@ Decision:
 
 Suggest merge.
 
-Decision: 
+Decision: merge
 
 **Noise Marines Sonic Blaster**  (weapons/noise-marines-sonic-blaster.md)
 
@@ -829,7 +910,7 @@ Decision:
 
 Unsure: both are Chaos Space Marine chain axes, with different stats.
 
-Decision: 
+Decision: merge
 
 **Chainaxe (Legion)**  (weapons/chainaxe-legion.md)
 
@@ -857,7 +938,7 @@ Final Sanction (p20) prints its Space Marine weapons without "Astartes", so they
 
 Suggest moving the row.
 
-Decision: 
+Decision: agreed. It's the same as the line from the core
 
 **Bolter**  (weapons/bolter.md)
 
@@ -873,6 +954,7 @@ Decision:
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DW Core Rulebook | 146 | Basic | 100m | S/2/4 | 2d10+5 X | 5 | 28 | Full | Tearing | 18 kg | 5 | – |
+| **DW Living Errata v1.1** | 10 | Basic | 100m | S/3/– | 1d10+9 X | 4 | 28 | Full | Tearing | 18 kg | 5 | – |
 
 > The bolter, or boltgun, is the backbone of every Space Marine arsenal. Bolters vary in age and pattern across the Space Marine Chapters, though nearly all Astartes bolt weapons accept the same ammunition. The Deathwatch-pattern bolter incorporates a shot selector, while Battle-Brothers who bring weapons from their home Chapter add attachments for the same functionality.  _(DW Core Rulebook, p. 147)_
 
@@ -882,7 +964,7 @@ Decision:
 
 Suggest moving the row.
 
-Decision: 
+Decision: agreed
 
 **Bolt Pistol**  (weapons/bolt-pistol.md)
 
@@ -901,6 +983,7 @@ Decision:
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DW Core Rulebook | 146 | Pistol | 30m | S/3/– | 2d10+5 X | 5 | 14 | Full | Tearing | 5.5 kg | 5† | – |
+| **DW Living Errata v1.1** | 10 | Pistol | 30m | S/2/– | 1d10+9 X | 4 | 14 | Full | Tearing | 5.5 kg | 5† | – |
 
 > As destructive as its full-size counterpart, a bolt pistol’s primary drawbacks are its smaller clip and slower rate of fire. However, they are ideal for Devastator units needing to take down an enemy at close quarters and for Assault specialists needing a vehicle for the Deathwatch’s many special bolt types. - † For additional weapons beyond standard issue (DW Core Rulebook, p. 146)  _(DW Core Rulebook, p. 147)_
 
@@ -910,7 +993,7 @@ Decision:
 
 Suggest moving the row.
 
-Decision: 
+Decision: agreed
 
 **Heavy Bolter**  (weapons/heavy-bolter.md)
 
@@ -929,6 +1012,7 @@ Decision:
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DW Core Rulebook | 146 | Heavy | 150m | –/–/10 | 2d10+10 X | 6 | 60 | Full | Tearing | 68 kg | 20 | – |
+| **DW Living Errata v1.1** | 10 | Heavy | 150m | –/–/6 | 1d10+12 X | 5 | 60 | Full | Tearing | 68 kg | 20 | – |
 
 > Heavy bolter variants have been widely adopted for Imperial forces beyond the Space Marines, although none can compare to the punishment doled out by the original design. These weapons are potent in a wide variety of roles, capable of turning entire infantry platoons into a carpet of gore as well as assailing vehicles in a hail of large, armour-penetrating explosions. Heavy bolters fire rounds of …  _(DW Core Rulebook, p. 148)_
 
@@ -938,7 +1022,7 @@ Decision:
 
 Suggest moving the row.
 
-Decision: 
+Decision: agreed
 
 **Chainsword**  (weapons/chainsword.md)
 
@@ -957,6 +1041,7 @@ Decision:
 | Source | Page | Class | Dam | Pen | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|
 | DW Core Rulebook | 155 | Melee | 1d10+3 R | 4 | Balanced, Tearing | 10 kg | 5 | – |
+| **DW Living Errata v1.1** | 11 | Melee | 1d10+3 R | 3 | Balanced, Tearing | 10 kg | 5 | – |
 
 > The Chainsword has served many a Battle-Brother during his time in an Assault Squad. These weapons generally have a flat carapace containing the chain with only the forward curved section open where the spinning chain teeth can bite into flesh and bone.  _(DW Core Rulebook, p. 154)_
 
@@ -966,7 +1051,7 @@ Decision:
 
 Suggest moving the row.
 
-Decision: 
+Decision: agreed. They are all the same here, but moving it is still correct
 
 **Power Fist**  (weapons/power-fist.md)
 
@@ -985,6 +1070,7 @@ Decision:
 | Source | Page | Class | Dam | Pen | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|
 | DW Core Rulebook | 155 | Melee | 2d10† E | 9 | Power Field, Unwieldy | 25 kg | 30 | Distinguished |
+| **DW Living Errata v1.1** | 11 | Melee | 2d10 E† | 9 | Power Field, Unwieldy | 25 kg | 30 | Distinguished |
 
 > A power fist generates an energy field so violently disruptive that the weapon inside it is of little consequence. Therefore, instead of surrounding a traditional weapon, the field envelopes an oversized and augmented glove. Backed by a Battle- Brother’s strength, a power fist can sunder even the heaviest armour or rupture flesh as though bursting a bloody, overripe fruit. Keeping these superior e…  _(DW Core Rulebook, p. 156)_
 
@@ -994,7 +1080,7 @@ Decision:
 
 Suggest moving the row.
 
-Decision: 
+Decision: agreed
 
 **Combat Knife**  (weapons/combat-knife.md)
 
@@ -1010,6 +1096,7 @@ Decision:
 | Source | Page | Class | Dam | Pen | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|
 | DW Core Rulebook | 155 | Melee | 1d10+2 R | 2 | – | 2 kg | 3††† | – |
+| **DW Living Errata v1.1** | 11 | Melee | 1d10 R | 2 | – | 2 kg | 3††† | – |
 
 > When a Battle-Brother’s last grenade has been thrown, when his bolt rounds are spent and the enemy tide continues to swell, he can always turn to his combat knife. Every Space Marine is issued one of these blades as soon as he recovers from receiving his implants, and he carries it up until his final moment of battle. This large knife—easily the size of a normal human’s sword—holds a mono-molecula…  _(DW Core Rulebook, p. 157)_
 
@@ -1019,7 +1106,7 @@ Decision:
 
 Suggest moving the row.
 
-Decision: 
+Decision: agreed
 
 **Frag Grenade**  (gear/grenades-and-missiles.md § Frag Grenade)
 
@@ -1039,6 +1126,7 @@ Decision:
 | Source | Page | Class | Range | Dam | Pen | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|
 | DW Core Rulebook | 151 | Thrown | SBx3 | 2d10 X | 0 | Blast (5) | 0.8 kg | 1† | – |
+| **DW Living Errata v1.1** | 12 | Thrown | SBx3 | 2d10+2 X | 0 | Blast (4) | 0.8 kg | 1† | – |
 
 > The Adeptus Astartes fill their large fragmentation (or frag) grenades and missiles with powerful explosives and aerodynamic metallic shards. The high velocity shrapnel created when they detonate is deadly against common infantry. - † Frag and krak grenades are standard issue; frag and krak missile supplies are included with any missile launcher. Requisition value is only for evaluating requests d…  _(DW Core Rulebook, p. 151 (described under “Astartes Frag Grenades and Missiles”))_
 
@@ -1048,7 +1136,7 @@ Decision:
 
 Suggest moving the row.
 
-Decision: 
+Decision: agreed
 
 **Krak Grenade**  (gear/grenades-and-missiles.md § Krak Grenade)
 
@@ -1068,6 +1156,7 @@ Decision:
 | Source | Page | Class | Range | Dam | Pen | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|
 | DW Core Rulebook | 151 | Thrown | SBx3 | 3d10+4 X | 6 | – | 0.8 kg | 1† | – |
+| **DW Living Errata v1.1** | 12 | Thrown | SBx3 | 3d10+4 X | 6 | – | 0.8 kg | 1† | – |
 
 > Krak grenades and missiles use concentrated explosives to punch holes in armoured targets such as vehicles or bunkers. The powerful detonations do not produce a blast effect however, making them impractical for use against most infantry or moving targets. - † Frag and krak grenades are standard issue; frag and krak missile supplies are included with any missile launcher. Requisition value is only …  _(DW Core Rulebook, p. 151 (described under “Astartes Krak Grenades and Missiles”))_
 
@@ -1079,7 +1168,7 @@ Decision:
 
 Recorded as separate.
 
-Decision: 
+Decision: yes, separate
 
 **Charge Pack**  (gear/ammunition.md § Charge Pack)
 
@@ -1103,7 +1192,7 @@ Decision:
 
 Recorded as separate.
 
-Decision: 
+Decision: These are the same, just slightly different.
 
 **Arm Weapon Mounting**  (gear/weapon-upgrades.md § Arm Weapon Mounting)
 
@@ -1130,7 +1219,7 @@ Decision:
 
 Recorded as separate.
 
-Decision: 
+Decision: yes, separate
 
 **Aethéme Blade**  (weapons/aeth-me-blade.md)
 
@@ -1154,7 +1243,7 @@ Decision:
 
 Recorded as separate.
 
-Decision: 
+Decision: All digital weapons or digi-weapons are different weapons, but all under the same category. I'm thinking that we can place all of these under a new "Astartes Digital Weapons" entity, and list all of them, with links back to the actual weapons, like Astartes Digital Flamer linking back to the Astartes Flamer
 
 **Astartes Digital Flamer**  (weapons/astartes-digital-flamer.md)
 
@@ -1178,7 +1267,7 @@ Decision:
 
 Recorded as separate.
 
-Decision: 
+Decision: See above, in #46
 
 **Astartes Digital Laser**  (weapons/astartes-digital-laser.md)
 

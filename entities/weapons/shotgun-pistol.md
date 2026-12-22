@@ -3,7 +3,7 @@ title: "Shotgun Pistol"
 slug: shotgun-pistol
 type: weapon
 created: 2026-12-18
-updated: 2026-12-21
+updated: 2026-12-22
 lines: [dh1, rt]
 tags: [weapon, line-dh1, line-rt]
 sources:
@@ -32,3 +32,7 @@ _Source: DH1 The Inquisitor's Handbook, p. 162_
 Also known as a “Foehammer,” this weapon is s squat, brutal looking weapon with an extremely short barrel in a pistol configuration resembling a single-shot hand cannon. It can fire a standard shotgun shell, and is popular with many naval ship’s officers as well as crew chiefs who need an intimidating weapon close at hand. Due to the recoil, it applies a –10 penalty to Ballistic Skill Tests unless fired with two hands or a Recoil Glove.
 
 _Source: RT Core Rulebook, p. 122_
+
+## Category notes
+
+**Solid Projectile Weapons** (RT Core Rulebook, p. 121): Commonly known as slug-throwers, these weapons are exceedingly plentiful across the Imperium. Most alien races have their own versions as well, for both technology and manufacture are fairly simple. Citizens of all types commonly carry one kind or another for their basic protection or livelihood.

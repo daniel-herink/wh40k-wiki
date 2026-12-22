@@ -3,7 +3,7 @@ title: "Vanquisher Battle Cannon"
 slug: vanquisher-battle-cannon
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-22
 lines: [ow]
 tags: [weapon, line-ow]
 sources:
@@ -24,3 +24,7 @@ class: ["Vehicle"]
 Veteran tank commanders highly respect this rare pattern battle cannon for its unique efficacy in battles against heavily armoured opponents. While few forge worlds remain capable of producing it, the legends of its ability to penetrate any known armour make its extended profile immediately recognisable. The vanquisher battle cannon gains the extra Damage granted by Accurate Quality as if it were a Basic weapon.
 
 _Source: OW Core Rulebook, p. 179_
+
+## Category notes
+
+**Solid Projectile Weapons** (OW Core Rulebook, p. 178): Commonly known as slug-throwers, these weapons are exceedingly plentiful across the Imperium. Most alien races have their own versions as well, for both technology and manufacture are fairly simple. Citizens of all types commonly carry one kind or another for their basic protection or livelihood. To use the various classes of solid projectile weapons, a character must have the Weapon Training (Solid Projectile) Talent.

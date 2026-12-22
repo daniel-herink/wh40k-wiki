@@ -41,7 +41,7 @@ from collections import defaultdict
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from link_descriptions import text_between, text_under  # noqa: E402
+from link_descriptions import block_starting, text_between, text_under  # noqa: E402
 from page_io import snapshot, write_page  # noqa: E402
 
 LINE_ORDER = ["dh1", "rt", "dw", "bc", "ow", "dh2"]          # publication order of the core lines
@@ -328,8 +328,7 @@ def collect(manifest, raw_dir: Path, only, aliases, skip_pages=None, overrides=N
                     "name_in_book": printed, "footnotes": t.get("footnotes", []), "corrected": r.get("corrected", {}),
                     "desc": e.get("text") if e.get("match") else None, "desc_page": e.get("page"),
                     "desc_match": e.get("match"), "desc_heading": e.get("heading"),
-                    "cat_text": e.get("category_text"), "cat_heading": e.get("category_heading"),
-                    "cat_page": e.get("category_page"),
+                    "categories": e.get("categories", []), "kind": kind,
                 })
     # reprint pages (data/reprint_pages.json): drop those appearances when the item is printed anywhere else; an
     # item seen ONLY on a reprint page is kept (user decision) and reported for review
@@ -410,15 +409,44 @@ def desc_lines(text: str) -> list[str]:
 
 
 def category_notes(apps, book_meta) -> list[str]:
-    cats = {}
+    """Every book's text for the category ("Melta Weapons"), shown whether or not the item has its own
+    description; a reprint is listed as "Same text in"."""
+    seen, notes = set(), []
     for a in apps:
-        if a["cat_text"] and not a["desc"]:
-            cats.setdefault((a["slug"], a["cat_page"]), a)
+        for c in a["categories"]:
+            if (a["slug"], c["page"], c["heading"]) in seen:
+                continue
+            seen.add((a["slug"], c["page"], c["heading"]))
+            ref = f"{source_label(a, book_meta)}, p. {c['page']}"
+            twin = next((n for n in notes if word_sim(n["text"], c["text"]) >= REPRINT), None)
+            if twin:
+                twin["also"].append(ref)
+            else:
+                notes.append({"head": display_heading(c["heading"]), "ref": ref, "text": c["text"], "also": []})
     out = []
-    for a in cats.values():
-        out += [f"**{display_heading(a['cat_heading'])}** "
-                f"({source_label(a, book_meta)}, p. {a['cat_page']}): {a['cat_text']}", ""]
+    for n in notes:
+        out += [f"**{n['head']}** ({n['ref']}): {n['text']}"
+                + (f" _Same text in: {'; '.join(n['also'])}._" if n["also"] else ""), ""]
     return out
+
+
+RULE_BOXES: list[dict] = []   # data/rule_boxes.json, with "text" filled in by main()
+
+
+def rule_boxes(items, book_meta) -> list[str]:
+    """Rules boxes that cover a whole class of weapons (DW "Man's Reach Exceeds His Grasp", BC "Using Legion
+    Weapons"), printed on each page that has such a weapon from that game."""
+    out = []
+    for b in RULE_BOXES:
+        if any(a["line"] == b["line"] and a["kind"] in b["kinds"] and b["name"] in a["name_in_book"]
+               for it in items for a in it["appearances"]):
+            out += [f"## {b['title']}", "", f"Applies to: {b['applies_to']}.", "", b["text"], "",
+                    f"_Source: {source_label(b, book_meta)}, p. {b['page']}_", ""]
+    return out
+
+
+def equivalent_line(it) -> list[str]:
+    return [f"Equivalent weapon: [{it['equivalent'][0]}]({it['equivalent'][1]}).", ""] if it.get("equivalent") else []
 
 
 def description_block(item, book_meta, level="##", grouped=False, seen_text=None) -> list[str]:
@@ -513,7 +541,7 @@ def render_item_page(item, slug, page_type, book_meta, today) -> str:
     extra = [f"class: [{', '.join(json.dumps(c) for c in classes)}]"] if classes else None
     out = frontmatter(item, slug, page_type, book_meta, today, extra) + ["", f"# {item['name']}", ""]
     out += ["## Stats by game line", ""] + stats_table(item, book_meta, COLUMNS[item["kind"]]) + [""]
-    out += description_block(item, book_meta)
+    out += equivalent_line(item) + description_block(item, book_meta) + rule_boxes([item], book_meta)
     return "\n".join(out).rstrip() + "\n"
 
 
@@ -532,10 +560,12 @@ def render_group_page(title, members, slug, page_type, book_meta, today, rules=(
     seen_text: dict[str, str] = {}
     for it in members:
         out += [f"## {it['name']}", ""] + stats_table(it, book_meta, COLUMNS[it["kind"]]) + [""]
+        out += equivalent_line(it)
         out += description_block(it, book_meta, level="###", grouped=True, seen_text=seen_text)
         for a in it["appearances"]:
             if a["desc"]:
                 seen_text.setdefault(a["desc"], it["name"])
+    out += rule_boxes(members, book_meta)
     return "\n".join(out).rstrip() + "\n"
 
 
@@ -557,6 +587,7 @@ def render_category_page(cat_slug, label, members, book_meta, today) -> str:
         out += description_block(it, book_meta, level="###")
         if it.get("see_also"):
             out += ["See also: " + ", ".join(f"[{n}]({link})" for n, link in it["see_also"]) + ".", ""]
+    out += rule_boxes(members, book_meta)
     return "\n".join(out).rstrip() + "\n"
 
 
@@ -616,6 +647,24 @@ def main() -> int:
     # on a name clash the item with more source appearances keeps the plain slug (so an established multi-book page
     # isn't renamed when one more book adds a same-named row of another kind); ties fall back to group order
     pg = json.loads(args.page_groups.read_text())["groups"] if args.page_groups.exists() else []
+    rb = args.aliases.parent / "rule_boxes.json"
+    for b in json.loads(rb.read_text()) if rb.exists() else []:
+        if b["slug"] not in book_meta:
+            continue
+        text = block_starting(args.raw_dir / b["line"] / b["slug"] / f"{b['slug']}-full.md", b["page"], b["starts_with"])
+        if not text:
+            sys.exit(f"rule_boxes.json: text not found: {b['title']}")
+        RULE_BOXES.append({**b, "text": text})
+    home = {norm_key(n): g["title"] for g in pg if g["group"] == "weapon" for n in g["members"]}
+    eq = args.aliases.parent / "equivalents.json"
+    for src, to in (json.loads(eq.read_text()) if eq.exists() else {}).items():
+        it = items.get(("weapon", norm_key(src)))
+        if src.startswith("_") or not it:
+            continue
+        if ("weapon", norm_key(to)) not in items:
+            sys.exit(f"equivalents.json: no such weapon: {to}")
+        title = home.get(norm_key(to))
+        it["equivalent"] = (to, f"{slugify(title)}.md#{slugify(to)}" if title else f"{slugify(to)}.md")
     grouped_keys = set()
     for g in pg:
         keys = [(g["group"], norm_key(n)) for n in g["members"]]

@@ -3,7 +3,7 @@ title: "Power Longsword"
 slug: power-longsword
 type: weapon
 created: 2026-12-18
-updated: 2026-12-21
+updated: 2026-12-22
 lines: [dh1]
 tags: [weapon, line-dh1, no-description]
 sources:
@@ -22,3 +22,7 @@ class: ["Melee"]
 ## Description
 
 _No description in source._
+
+## Category notes
+
+**Power** (DH1 The Inquisitor's Handbook, p. 181): Fist
