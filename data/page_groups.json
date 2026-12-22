@@ -322,13 +322,10 @@
       "title": "Power Maul",
       "group": "weapon",
       "members": [
-        "Power Maul (Low)",
-        "Power Maul (High)",
-        "Agni-pattern Power Maul (Low power)",
-        "Agni-pattern Power Maul (High power)",
+        "Power Maul",
+        "Agni-pattern Power Maul",
         "Cyclopea-pattern Power Maul",
-        "Lathe-pattern Power Maul (Low power)",
-        "Lathe-pattern Power Maul (High power)"
+        "Lathe-pattern Power Maul"
       ]
     },
     {

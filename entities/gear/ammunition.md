@@ -4,10 +4,15 @@ slug: gear/ammunition
 type: gear-category
 created: 2026-12-18
 updated: 2026-12-22
-lines: [dh1, rt, dw, ow, dh2]
+lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [gear, ammunition] 
 sources:
+  - "bc/bc-tome-of-decay"
+  - "bc/bc-tome-of-excess"
+  - "bc/bc-tome-of-fate"
   - "dh1/dh1-ascension"
+  - "dh1/dh1-core-rulebook"
+  - "dh2/dh2-core-rulebook"
   - "dh2/dh2-enemies-beyond"
   - "dh2/dh2-enemies-within"
   - "dw/dw-corerulebook"
@@ -28,62 +33,59 @@ sources:
 | [Abyssal Bolts](#abyssal-bolts) | DH2 |
 | [Acid Shells](#acid-shells) | RT |
 | [Airtorch Canister](#airtorch-canister) | RT |
-| [Amputator Shell](#amputator-shell) | RT, OW |
-| [Arrows/Quarrels](#arrows-quarrels) | RT, OW |
+| [Arrows/Quarrels](#arrows-quarrels) | DH1, RT, OW |
 | [Artillery](#artillery) | OW |
 | [Astartes Backpack Ammo Supply](#astartes-backpack-ammo-supply) | DW |
-| [Bleeder Round](#bleeder-round) | RT, OW |
-| [Bolt Shells](#bolt-shells) | RT, DW, OW |
+| [Bleeder Round](#bleeder-round) | DH2, RT, OW |
+| [Bloodrot Rounds](#bloodrot-rounds) | BC |
+| [Bolt Shells](#bolt-shells) | DH1, RT, DW, OW |
 | [Breaching Rounds](#breaching-rounds) | DW |
-| [Bullets](#bullets) | RT, DW, OW |
+| [Bullets](#bullets) | DH1, RT, DW, OW |
 | [Capacitor Rounds](#capacitor-rounds) | RT |
 | [Cartridge](#cartridge) | OW |
 | [Charge Cell](#charge-cell) | OW |
 | [Charge Pack](#charge-pack) | DW |
-| [Charge Pack (basic)](#charge-pack-basic) | RT, OW |
-| [Charge Pack (heavy)](#charge-pack-heavy) | RT, OW |
-| [Charge Pack (pistol)](#charge-pack-pistol) | RT, OW |
+| [Charge Pack (basic)](#charge-pack-basic) | DH1, RT, OW |
+| [Charge Pack (heavy)](#charge-pack-heavy) | DH1, RT, OW |
+| [Charge Pack (pistol)](#charge-pack-pistol) | DH1, RT, OW |
 | [Dragonfire Bolts](#dragonfire-bolts) | RT |
 | [Dragonfire Shells](#dragonfire-shells) | DW |
-| [Dumdum Bullets](#dumdum-bullets) | RT, OW |
 | [Envenomed Ammunition](#envenomed-ammunition) | OW |
 | [Executioner Shotgun Shells](#executioner-shotgun-shells) | DH1 |
 | [Exitus Hellfire Rounds](#exitus-hellfire-rounds) | DH1 |
 | [Exitus Rounds](#exitus-rounds) | DH1 |
 | [Exitus Shield-Breaker Rounds](#exitus-shield-breaker-rounds) | DH1 |
 | [Exitus Turbo-Penetrator Rounds](#exitus-turbo-penetrator-rounds) | DH1 |
-| [Exotic](#exotic) | RT, DW, OW |
-| [Expander Rounds](#expander-rounds) | RT, OW |
-| [Explosive Arrows/Quarrels](#explosive-arrows-quarrels) | RT, OW |
+| [Exotic](#exotic) | DH1, RT, DW, OW |
+| [Expander Rounds](#expander-rounds) | DH2, RT, OW |
+| [Explosive Arrows/Quarrels](#explosive-arrows-quarrels) | DH2, RT, OW |
 | [Explosive Slug](#explosive-slug) | OW |
 | [Flash Slug](#flash-slug) | OW |
 | [Flechette Shells](#flechette-shells) | RT |
 | [Flechette Shells (Toxic)](#flechette-shells-toxic) | RT |
 | [Fuel](#fuel) | DW |
-| [Fuel (basic)](#fuel-basic) | RT, OW |
+| [Fuel (basic)](#fuel-basic) | DH1, RT, OW |
 | [Fuel (heavy)](#fuel-heavy) | RT, OW |
-| [Fuel (pistol)](#fuel-pistol) | RT, OW |
+| [Fuel (pistol)](#fuel-pistol) | DH1, RT, OW |
 | [Fyceline-tipped Rounds](#fyceline-tipped-rounds) | RT |
 | [Gas Rounds](#gas-rounds) | RT |
+| [Glittershells](#glittershells) | BC |
 | [Heavy Frag Shell](#heavy-frag-shell) | OW |
 | [Heavy Minefield Shell](#heavy-minefield-shell) | OW |
 | [Hellfire Bolts](#hellfire-bolts) | RT |
 | [Hellfire Rounds](#hellfire-rounds) | DW |
 | [High Explosive Rounds](#high-explosive-rounds) | RT |
-| [Hot-Shot Charge Pack](#hot-shot-charge-pack) | RT, OW |
+| [Hot-Shot Charge](#hot-shot-charge) | DH1 |
 | [Ignis Rounds](#ignis-rounds) | DW |
 | [Implosion Shells](#implosion-shells) | DW |
 | [Incendiary Rounds](#incendiary-rounds) | RT |
-| [Inferno Shell](#inferno-shell) | RT, OW |
 | [Infernus Mortar Shell](#infernus-mortar-shell) | OW |
 | [Kraken Rounds](#kraken-rounds) | RT, DW |
-| [Man-Stopper Bullets](#man-stopper-bullets) | RT, OW |
 | [Manticore Missile](#manticore-missile) | OW |
 | [Melta Canister](#melta-canister) | DW |
-| [Melta Canister (basic)](#melta-canister-basic) | RT, OW |
+| [Melta Canister (basic)](#melta-canister-basic) | DH1, RT, OW |
 | [Melta Canister (heavy)](#melta-canister-heavy) | RT, OW |
-| [Melta Canister (pistol)](#melta-canister-pistol) | RT, OW |
-| [Metal Storm Rounds](#metal-storm-rounds) | DW |
+| [Melta Canister (pistol)](#melta-canister-pistol) | DH1, RT, OW |
 | [Micro-blast Needles](#micro-blast-needles) | RT |
 | [Microburst Flask](#microburst-flask) | RT |
 | [Needle Precipitator](#needle-precipitator) | DW |
@@ -93,19 +95,23 @@ sources:
 | [Penetrator Rounds](#penetrator-rounds) | DW |
 | [Penetrator Slug](#penetrator-slug) | OW |
 | [Plasma Flask](#plasma-flask) | DW |
-| [Plasma Flask (basic)](#plasma-flask-basic) | RT, OW |
+| [Plasma Flask (basic)](#plasma-flask-basic) | DH1, RT, OW |
 | [Plasma Flask (heavy)](#plasma-flask-heavy) | RT, OW |
-| [Plasma Flask (pistol)](#plasma-flask-pistol) | RT, OW |
+| [Plasma Flask (pistol)](#plasma-flask-pistol) | DH1, RT, OW |
 | [Psybolts](#psybolts) | DH2 |
 | [Psyflame](#psyflame) | DH2 |
 | [Purgatus Stake-Bolts](#purgatus-stake-bolts) | RT |
 | [Purgatus Stakes](#purgatus-stakes) | DH2 |
 | [Purity Bolts](#purity-bolts) | DH2 |
 | [Pyre Rounds](#pyre-rounds) | RT |
+| [Q'Sal Crystal Caster Shells](#qsal-crystal-caster-shells) | BC |
 | [Razorweb Ammo](#razorweb-ammo) | DW |
 | [Sanctified Ammunition](#sanctified-ammunition) | DH2 |
-| [Shells](#shells) | RT, DW |
-| [Shot](#shot) | RT, OW |
+| [Scatterscream Rounds](#scatterscream-rounds) | BC |
+| [Scourge Shells](#scourge-shells) | BC |
+| [Scrambler Rounds](#scrambler-rounds) | DH2 |
+| [Shells](#shells) | DH1, RT, DW |
+| [Shot](#shot) | DH1, RT, OW |
 | [Shredder Rounds](#shredder-rounds) | DW |
 | [Shrieker Ammunition](#shrieker-ammunition) | RT |
 | [Siege Shell](#siege-shell) | OW |
@@ -124,6 +130,7 @@ sources:
 | [Toxin-saturated Promethium](#toxin-saturated-promethium) | RT |
 | [Tracer Rounds](#tracer-rounds) | OW |
 | [Tracer Shells](#tracer-shells) | RT |
+| [Tzeentchian Inferno Bolts](#tzeentchian-inferno-bolts) | BC |
 | [Vengeance Rounds](#vengeance-rounds) | RT, DW |
 | [Witch Bolts](#witch-bolts) | DW |
 | [“Emperor's Light” Thermal Bolts](#emperors-light-thermal-bolts) | DH2 |
@@ -166,35 +173,21 @@ Whilst regular melta weapons are known for the tight focus of the superheated bl
 
 _Source: RT intothestorm, p. 129_
 
-## Amputator Shell
-
-| Source | Page | Availability |
-|---|---|---|
-| RT Core Rulebook (as “Amputator Shells”) | 136 | Extremely Rare |
-| OW Core Rulebook | 194 | Extremely Rare |
-
-### Description
-
-Filled with explosive micro-shrapnel, these bullets are designed to shear flesh and shatter bone, causing limbs to be blown away. Effects: Amputator Shells add 2 to the weapon’s Damage. Used With: Stub revolvers, stub automatics, shotguns (all types), hand cannons, autopistols, and autoguns.
-
-_Source: RT Core Rulebook, p. 137_
-
-Same text in: OW Core Rulebook p. 194.
-
 ## Arrows/Quarrels
 
-| Source | Page | Availability |
-|---|---|---|
-| RT Core Rulebook | 136 | Common |
-| OW Core Rulebook | 193 | Common |
+| Source | Page | Cost | Availability |
+|---|---|---|---|
+| DH1 Core Rulebook | 143 | 1/20 | Common |
+| RT Core Rulebook | 136 | — | Common |
+| OW Core Rulebook | 193 | — | Common |
 
 ### Description
 
 Arrows and quarrels come in a variety of shapes, sizes and materials ranging from crude wooden shafts with flint tips to steel darts with razor-sharp points. Used With: Bows, crossbows and hand bows.
 
-_Source: RT Core Rulebook, p. 136_
+_Source: DH1 Core Rulebook, p. 143_
 
-Same text in: OW Core Rulebook p. 193.
+Same text in: RT Core Rulebook p. 136; OW Core Rulebook p. 193.
 
 ## Artillery
 
@@ -226,6 +219,7 @@ _Source: DW Core Rulebook, p. 160_
 |---|---|---|
 | RT Core Rulebook (as “Bleeder Rounds”) | 136 | Rare |
 | OW Core Rulebook | 194 | Rare |
+| DH2 Core Rulebook (as “Bleeder Rounds”) | 167 | Rare |
 
 ### Description
 
@@ -239,22 +233,41 @@ This ammunition is treated with toxins to prevent coagulation and keep wounds bl
 
 _Source: OW Core Rulebook, p. 194_
 
-## Bolt Shells
+#### Dark Heresy (2nd ed.)
 
-| Source | Page | Availability | Req | Renown |
-|---|---|---|---|---|
-| RT Core Rulebook | 136 | Rare | — | — |
-| RT hostileacquisitions | 61 | Rare | — | — |
-| DW Core Rulebook | 159 | — | N/A | – |
-| OW Core Rulebook | 193 | Rare | — | — |
+Each of these rounds bursts on penetration, spreading chemicals that prevent coagulation and keep wounds bleeding freely. Effect: If a target takes damage from bleeder rounds, he begins to gush blood and suffers from the Blood Loss condition for 1d5 rounds or until it is successfully treated. Bleeder rounds do not affect targets with the Daemonic or Machine traits. Used With: Stub revolvers, stub automatics, hand cannons, autopistols, and autoguns.
+
+_Source: DH2 Core Rulebook, p. 166_
+
+## Bloodrot Rounds
+
+| Source | Page | Can Upgrade | Availability |
+|---|---|---|---|
+| BC Tome of Decay | 45 | Heavy Bolter, Legion Heavy Bolter | Extremely Rare |
 
 ### Description
 
-The mass-reactive explosive bolt shell is among the deadliest kind of round in the Imperial arsenal. However the difficulty and cost of its manufacture restricts its use to all but the most wealthy or well connected. Used With: Bolt pistols, bolters, and heavy bolters.
+Made in small quantities on a handful of Screaming Vortex worlds, the Bloodrot Round contains a few drops of the same noxious brew that fills Foulswarm Grenades. Hand-loaded into Heavy Bolters, these rounds decimate clumps of enemy infantry and render areas too dangerous to pass. Bloodrot Rounds change the Heavy Bolter’s profile to the following: (Heavy; 80m; S/–/–; 3d10 X ; Pen 6; Blast [5], Corrosive, Smoke [1], Toxic [3]). Whenever a creature begins its Turn in the cloud of smoke created by the Smoke Quality of a Bloodrot Round, it suffers a single automatic hit that inflicts 2d10 Impact Damage with the Corrosive and Toxic (3) Qualities.
 
-_Source: RT Core Rulebook, p. 137_
+_Source: BC Tome of Decay, p. 45_
 
-Same text in: OW Core Rulebook p. 194.
+## Bolt Shells
+
+| Source | Page | Cost | Availability | Req | Renown |
+|---|---|---|---|---|---|
+| DH1 Core Rulebook | 143 | 16/1 | Rare | — | — |
+| RT Core Rulebook | 136 | — | Rare | — | — |
+| RT hostileacquisitions | 61 | — | Rare | — | — |
+| DW Core Rulebook | 159 | — | — | N/A | – |
+| OW Core Rulebook | 193 | — | Rare | — | — |
+
+### Description
+
+The mass-reactive explosive bolt shell is among the deadliest kind of round in the Imperial arsenal. However the difficulty and cost of its manufacture restricts its use to all but the most wealthy or well connected. Used With: Bolt pistols, bolters and heavy bolters.
+
+_Source: DH1 Core Rulebook, p. 144_
+
+Same text in: RT Core Rulebook p. 137; OW Core Rulebook p. 194.
 
 #### Rogue Trader
 
@@ -282,25 +295,32 @@ _Source: DW ritesofbattle, p. 141_
 
 ## Bullets
 
-| Source | Page | Availability | Req | Renown |
-|---|---|---|---|---|
-| RT Core Rulebook | 136 | Plentiful | — | — |
-| DW Core Rulebook | 159 | — | N/A | – |
-| OW Core Rulebook | 193 | Plentiful | — | — |
+| Source | Page | Cost | Availability | Req | Renown |
+|---|---|---|---|---|---|
+| DH1 Core Rulebook | 143 | 1/20 | Plentiful | — | — |
+| RT Core Rulebook | 136 | — | Plentiful | — | — |
+| DW Core Rulebook | 159 | — | — | N/A | – |
+| OW Core Rulebook | 193 | — | Plentiful | — | — |
 
 ### Description
 
-Hard rounds are common for many weapons within the Imperium and vary greatly in calibre and design. Bullets from one kind of firearm cannot be used in another unless they are very similar in make. So for example you could use bullets bought for a stub revolver in a stub automatic, but not in an autogun. Used With: Autopistols, stub revolvers, stub automatics, hand cannons, autoguns, hunting rifles and heavy stubbers.
+Hard rounds are common for many weapons within the Imperium and vary greatly in calibre and design. Bullets from one kind of firearm cannot be used in another unless they are very similar in make. So for example you could use bullets bought for a stub revolver in a stub automatic, but not in an autogun. Used With: Autopistol, stub revolver, stub automatic, hand cannon, autogun, hunting rifle and heavy stubber.
 
-_Source: RT Core Rulebook, p. 136_
+_Source: DH1 Core Rulebook, p. 144_
 
-Same text in: OW Core Rulebook p. 193.
+Same text in: RT Core Rulebook p. 136.
 
 #### Deathwatch
 
 Hard rounds are common for many weapons within the Imperium and vary greatly in calibre and design. Bullets from one kind of firearm cannot be used in another unless they are very similar in make. Autoguns and autopistols can usually interchange rounds, but the calibrated bullets fired in terrible volleys from Astartes assault cannons are unique to that weapon. Used with: Autopistols, autoguns, and assault cannons.
 
 _Source: DW Core Rulebook, p. 159_
+
+#### Only War
+
+Hard rounds are common for many weapons within the Imperium and vary greatly in calibre and design. Bullets from one kind of firearm cannot be used in another unless they are very similar in make. So, for example, you could use bullets bought for a stub revolver in a stub automatic, but not in an autogun. Used With: Autopistols, stub revolvers, stub automatics, hand cannons, autoguns, sniper rifles, and heavy stubbers.
+
+_Source: OW Core Rulebook, p. 193_
 
 ## Capacitor Rounds
 
@@ -352,48 +372,81 @@ _Source: DW Core Rulebook, p. 159_
 
 ## Charge Pack (basic)
 
-| Source | Page | Availability |
-|---|---|---|
-| RT Core Rulebook | 136 | Common |
-| OW Core Rulebook | 193 | Common |
+| Source | Page | Cost | Availability |
+|---|---|---|---|
+| DH1 Core Rulebook | 143 | 15/full clip | Common |
+| RT Core Rulebook | 136 | — | Common |
+| OW Core Rulebook | 193 | — | Common |
 
 ### Description
 
+Charge packs are powerful batteries used almost exclusively by las weapons. The cost of a charge pack varies depending on the class of the weapon. In all cases, however, it provides shots equal to the weapon’s full clip value. Used With: Laspistol, las carbine, lasgun, long las, MP lascannon.
+
+_Source: DH1 Core Rulebook, p. 144 (described under “Charge Pack”)_
+
+#### Rogue Trader
+
 Charge packs are powerful batteries used almost exclusively by las weapons. The cost of a charge pack varies depending on the class of the weapon. In all cases, it provides shots equal to the weapon’s full clip value. Used With: Laspistols, lascarbines, lasguns, long-las, MP lascannons.
 
-_Source: RT Core Rulebook, p. 136 (described under “Charge Pack”)_
+_Source: RT Core Rulebook, p. 136_
 
-Same text in: OW Core Rulebook p. 193.
+#### Only War
+
+Charge packs are powerful batteries used almost exclusively by las weapons. The cost of a charge pack varies depending on the class of the weapon. In all cases, it provides shots equal to the weapon’s full clip value. Used With: All las weapons.
+
+_Source: OW Core Rulebook, p. 193_
 
 ## Charge Pack (heavy)
 
-| Source | Page | Availability |
-|---|---|---|
-| RT Core Rulebook | 136 | Rare |
-| OW Core Rulebook | 193 | Rare |
+| Source | Page | Cost | Availability |
+|---|---|---|---|
+| DH1 Core Rulebook | 143 | 30/full clip | Rare |
+| RT Core Rulebook | 136 | — | Rare |
+| OW Core Rulebook | 193 | — | Rare |
 
 ### Description
 
+Charge packs are powerful batteries used almost exclusively by las weapons. The cost of a charge pack varies depending on the class of the weapon. In all cases, however, it provides shots equal to the weapon’s full clip value. Used With: Laspistol, las carbine, lasgun, long las, MP lascannon.
+
+_Source: DH1 Core Rulebook, p. 144 (described under “Charge Pack”)_
+
+#### Rogue Trader
+
 Charge packs are powerful batteries used almost exclusively by las weapons. The cost of a charge pack varies depending on the class of the weapon. In all cases, it provides shots equal to the weapon’s full clip value. Used With: Laspistols, lascarbines, lasguns, long-las, MP lascannons.
 
-_Source: RT Core Rulebook, p. 136 (described under “Charge Pack”)_
+_Source: RT Core Rulebook, p. 136_
 
-Same text in: OW Core Rulebook p. 193.
+#### Only War
+
+Charge packs are powerful batteries used almost exclusively by las weapons. The cost of a charge pack varies depending on the class of the weapon. In all cases, it provides shots equal to the weapon’s full clip value. Used With: All las weapons.
+
+_Source: OW Core Rulebook, p. 193_
 
 ## Charge Pack (pistol)
 
-| Source | Page | Availability |
-|---|---|---|
-| RT Core Rulebook | 136 | Common |
-| OW Core Rulebook | 193 | Common |
+| Source | Page | Cost | Availability |
+|---|---|---|---|
+| DH1 Core Rulebook | 143 | 10/full clip | Common |
+| RT Core Rulebook | 136 | — | Common |
+| OW Core Rulebook | 193 | — | Common |
 
 ### Description
 
+Charge packs are powerful batteries used almost exclusively by las weapons. The cost of a charge pack varies depending on the class of the weapon. In all cases, however, it provides shots equal to the weapon’s full clip value. Used With: Laspistol, las carbine, lasgun, long las, MP lascannon.
+
+_Source: DH1 Core Rulebook, p. 144 (described under “Charge Pack”)_
+
+#### Rogue Trader
+
 Charge packs are powerful batteries used almost exclusively by las weapons. The cost of a charge pack varies depending on the class of the weapon. In all cases, it provides shots equal to the weapon’s full clip value. Used With: Laspistols, lascarbines, lasguns, long-las, MP lascannons.
 
-_Source: RT Core Rulebook, p. 136 (described under “Charge Pack”)_
+_Source: RT Core Rulebook, p. 136_
 
-Same text in: OW Core Rulebook p. 193.
+#### Only War
+
+Charge packs are powerful batteries used almost exclusively by las weapons. The cost of a charge pack varies depending on the class of the weapon. In all cases, it provides shots equal to the weapon’s full clip value. Used With: All las weapons.
+
+_Source: OW Core Rulebook, p. 193_
 
 ## Dragonfire Bolts
 
@@ -418,21 +471,6 @@ _Source: RT faithandcoin, p. 93_
 Dragonfire shells replace their main explosive charge with an air-reactive concentrate. When the round detonates, the payload combusts in a burst of fire, offering area saturation comparable to a flamer. Effects: Decrease the weapon’s Damage by 2. Anyone within 2 metres of, and including, the target must succeed on an Agility Test or catch on fire. The firer may choose to target an object or specific area instead of an opponent. In this case the shot is Routine (+20), and everyone in the 2 metre radius must Test to avoid catching fire. Used With: All bolt weapons.
 
 _Source: DW Core Rulebook, p. 160_
-
-## Dumdum Bullets
-
-| Source | Page | Availability |
-|---|---|---|
-| RT Core Rulebook | 136 | Scarce |
-| OW Core Rulebook | 194 | Scarce |
-
-### Description
-
-These heavy blunt bullets are designed to cause maximum tissue damage and can tear apart soft targets, though they are less effective against armour. Effect: Dumdum bullets add 2 to the weapon’s Damage, however Armour Points count double against them. Used With: Stub revolvers, stub automatics, and hand cannons.
-
-_Source: RT Core Rulebook, p. 137_
-
-Same text in: OW Core Rulebook p. 194.
 
 ## Envenomed Ammunition
 
@@ -516,19 +554,24 @@ _No description in source._
 
 ## Exotic
 
-| Source | Page | Availability | Req | Renown |
-|---|---|---|---|---|
-| RT Core Rulebook | 136 | Very Rare | — | — |
-| DW Core Rulebook | 159 | — | N/A | Varies |
-| OW Core Rulebook | 193 | Very Rare | — | — |
+| Source | Page | Cost | Availability | Req | Renown |
+|---|---|---|---|---|---|
+| DH1 Core Rulebook | 143 | 20/1 | Very Rare | — | — |
+| RT Core Rulebook | 136 | — | Very Rare | — | — |
+| DW Core Rulebook | 159 | — | — | N/A | Varies |
+| OW Core Rulebook | 193 | — | Very Rare | — | — |
 
 ### Description
+
+There are many kinds of weapons in the Imperium that use unusual types of ammunition, from the viscous gel of a webber to the finely crafted darts of a needle pistol. GMs should feel free to increase the cost of exotic ammunition depending on its rarity. Used With: Needle pistol, needle rifle, web pistol and webber.
+
+_Source: DH1 Core Rulebook, p. 144_
+
+#### Rogue Trader
 
 There are many kinds of weapons in the Imperium that use unusual types of ammunition, from the viscous gel of a webber to the finely crafted darts of a needle pistol. Used With: Needle pistols, needle rifles, and any other exotic ranged weapons.
 
 _Source: RT Core Rulebook, p. 137_
-
-Same text in: OW Core Rulebook p. 194.
 
 #### Deathwatch
 
@@ -536,12 +579,19 @@ There are many kinds of weapons wielded by the Deathwatch that use unusual types
 
 _Source: DW Core Rulebook, p. 159_
 
+#### Only War
+
+There are many kinds of weapons in the Imperium that use unusual types of ammunition, from the viscous gel of a webber to the finely crafted darts of a needle pistol. Used With: Needle pistols, needle rifles, and any other exotic ranged weapons.
+
+_Source: OW Core Rulebook, p. 194_
+
 ## Expander Rounds
 
 | Source | Page | Availability |
 |---|---|---|
 | RT Core Rulebook | 136 | Scarce |
 | OW Core Rulebook | 194 | Scarce |
+| DH2 Core Rulebook | 167 | Scarce |
 
 ### Description
 
@@ -551,12 +601,19 @@ _Source: RT Core Rulebook, p. 137_
 
 Same text in: OW Core Rulebook p. 194.
 
+#### Dark Heresy (2nd ed.)
+
+The dense shells shred open after impact to create horrific exit wounds that few survive, and are ideal when there is no care if the target lives or dies. Effect: These rounds add 1 to a weapon’s damage and penetration. Used With: Stub revolvers, stub automatics, sniper rifles, autopistols, and autoguns.
+
+_Source: DH2 Core Rulebook, p. 166_
+
 ## Explosive Arrows/Quarrels
 
 | Source | Page | Availability |
 |---|---|---|
 | RT Core Rulebook | 136 | Scarce |
 | OW Core Rulebook | 194 | Scarce |
+| DH2 Core Rulebook | 167 | Scarce |
 
 ### Description
 
@@ -565,6 +622,12 @@ Explosive arrows and quarrels might be crudely tipped with shells, or treated wi
 _Source: RT Core Rulebook, p. 137 (described under “Explosive Arrows and Quarrels”)_
 
 Same text in: OW Core Rulebook p. 194.
+
+#### Dark Heresy (2nd ed.)
+
+Explosive arrows and quarrels can be crudely tipped with shells or treated with one of a variety of unstable alchemical compounds. Effect: Attacks using these rounds suffer a –10 penalty. These rounds change the weapon’s damage type to Explosive, remove the Primitive quality, and grant the weapon the Blast (1) quality. Used With: Bows and crossbows.
+
+_Source: DH2 Core Rulebook, p. 167_
 
 ## Explosive Slug
 
@@ -632,18 +695,19 @@ _Source: DW Core Rulebook, p. 159_
 
 ## Fuel (basic)
 
-| Source | Page | Availability |
-|---|---|---|
-| RT Core Rulebook | 136 | Scarce |
-| OW Core Rulebook | 193 | Scarce |
+| Source | Page | Cost | Availability |
+|---|---|---|---|
+| DH1 Core Rulebook | 143 | 10/full clip | Scarce |
+| RT Core Rulebook | 136 | — | Scarce |
+| OW Core Rulebook | 193 | — | Scarce |
 
 ### Description
 
-Flame weapons use liquid fuel, which can vary greatly in composition and quality from purest promethium to crude flammable alcohols. The cost of fuel varies depending on the class of the weapon. In all cases, it provides shots equal to the weapon’s full clip value. Used With: Hand flamers, flamers, and heavy flamers.
+Flame weapons use liquid fuel, which can vary greatly in composition and quality from purest promethium to crude flammable alcohols. The cost of fuel varies depending on the class of the weapon. In all cases, however, it provides shots equal to the weapon’s full clip value. Used With: Hand flamer and flamer.
 
-_Source: RT Core Rulebook, p. 137 (described under “Fuel”)_
+_Source: DH1 Core Rulebook, p. 144 (described under “Fuel”)_
 
-Same text in: OW Core Rulebook p. 194.
+Same text in: RT Core Rulebook p. 137; OW Core Rulebook p. 194.
 
 ## Fuel (heavy)
 
@@ -662,18 +726,19 @@ Same text in: OW Core Rulebook p. 194.
 
 ## Fuel (pistol)
 
-| Source | Page | Availability |
-|---|---|---|
-| RT Core Rulebook | 136 | Scarce |
-| OW Core Rulebook | 193 | Scarce |
+| Source | Page | Cost | Availability |
+|---|---|---|---|
+| DH1 Core Rulebook | 143 | 8/full clip | Scarce |
+| RT Core Rulebook | 136 | — | Scarce |
+| OW Core Rulebook | 193 | — | Scarce |
 
 ### Description
 
-Flame weapons use liquid fuel, which can vary greatly in composition and quality from purest promethium to crude flammable alcohols. The cost of fuel varies depending on the class of the weapon. In all cases, it provides shots equal to the weapon’s full clip value. Used With: Hand flamers, flamers, and heavy flamers.
+Flame weapons use liquid fuel, which can vary greatly in composition and quality from purest promethium to crude flammable alcohols. The cost of fuel varies depending on the class of the weapon. In all cases, however, it provides shots equal to the weapon’s full clip value. Used With: Hand flamer and flamer.
 
-_Source: RT Core Rulebook, p. 137 (described under “Fuel”)_
+_Source: DH1 Core Rulebook, p. 144 (described under “Fuel”)_
 
-Same text in: OW Core Rulebook p. 194.
+Same text in: RT Core Rulebook p. 137; OW Core Rulebook p. 194.
 
 ## Fyceline-tipped Rounds
 
@@ -698,6 +763,22 @@ _Source: RT hostileacquisitions, p. 61_
 Replacing the conventional payload with a small capsule of compressed gas, these shells are designed to replicate the effects of larger gas grenades, allowing shotgun users to deploy debilitating or obscuring clouds of vapour at a distance without the need for a grenade launcher. The resultant clouds are smaller, as the shells can only contain a small quantity of gas. Effect: Instead of dealing normal damage, the shell’s effects are identical to those of Blind, Hallucinogen, Bloodfire, Choke, Stunner, Toxin or Scare grenades, though they only affect the target hit. Rules for Bloodfire, Choke, Stunner and Toxin grenades can be found in InTo The SToRm. Gas Rounds have the same Availability as the grenades whose effects they replicate. Used With: Shotguns (all kinds).
 
 _Source: RT hostileacquisitions, p. 61_
+
+## Glittershells
+
+| Source | Page | Can Upgrade | Availability |
+|---|---|---|---|
+| BC Tome of Excess | 39 | Assault Shotguns, Legion Shotguns, Shotguns | Extremely Rare† |
+
+### Description
+
+The highly refined version of a sparkling rock found across the Helix, glittershells are designed to drive victims insane. Each fragile round shatters on impact into a kaleidoscope of colours. The chemical dust quickly coats all exposed flesh, and within seconds the victim feels the simultaneous sensations of freezing, burning, numbing terror, and creeping madness. Glittershells reduce Damage to 1d10, but grant the Hallucinogenic (2) Weapon Quality; against psykers, this is increased to Hallucinogenic (4).
+
+_Source: BC Tome of Excess, p. 39_
+
+### Table notes
+
+- †Rare within the Ragged Helix (BC Tome of Excess, p. 39)
 
 ## Heavy Frag Shell
 
@@ -759,20 +840,17 @@ Replacing normal solid shot ammunition in autocannons, these shells are filled w
 
 _Source: RT faithandcoin, p. 93_
 
-## Hot-Shot Charge Pack
+## Hot-Shot Charge
 
-| Source | Page | Availability |
-|---|---|---|
-| RT Core Rulebook | 136 | Scarce |
-| OW Core Rulebook | 194 | Scarce |
+| Source | Page | Cost | Availability |
+|---|---|---|---|
+| DH1 Core Rulebook | 143 | 15/1 | Scarce |
 
 ### Description
 
-This is a powerful charge pack for a las weapon, favoured by snipers in some Imperial Guard regiments. Each hot-shot charge pack is good for only a single shot. Effects: A weapon using a hot-shot charge adds 1 to its Damage, rolls two dice for its Damage and picks the highest, and gains a Penetration of 4. However the weapon loses its Reliable special quality, and its clip is reduced to 1. Used With: Laspistols, lascarbines, lasguns, and long-las.
+This is a single powerful charge pack for a las weapon. A weapon using a hot-shot charge adds 1 to its Damage, rolls two dice for its Damage and picks the highest, and gains an Penetration of 4. However the weapon loses its Reliable special quality, and its clip is reduced to 1 (basically hot-shots are one-use charge packs). Used With: Laspistols, las carbines, lasguns, and long las.
 
-_Source: RT Core Rulebook, p. 137_
-
-Same text in: OW Core Rulebook p. 195.
+_Source: DH1 Core Rulebook, p. 144_
 
 ## Ignis Rounds
 
@@ -810,25 +888,6 @@ These rounds are tipped with tiny quantities of hot-burning material that ignite
 
 _Source: RT hostileacquisitions, p. 61_
 
-## Inferno Shell
-
-| Source | Page | Availability |
-|---|---|---|
-| RT Core Rulebook (as “Inferno Shells”) | 136 | Rare |
-| OW Core Rulebook | 194 | Rare |
-
-### Description
-
-These shells contain a volatile, clinging gel that ignites on contact with the target. Effects: A target hit by an inferno shell must make an Agility Test or catch on fire, in addition to suffering damage as normal. Used With: Shotguns, pump-action shotguns, combat shotguns, and all bolt weapons.
-
-_Source: RT Core Rulebook, p. 138_
-
-#### Only War
-
-These shells contain a volatile, clinging gel that ignites on contact with the target. Effects: A weapon using inferno shells gains the Flame Quality. Used With: Shotguns, pump-action shotguns, combat shotguns, and all bolt weapons.
-
-_Source: OW Core Rulebook, p. 195_
-
 ## Infernus Mortar Shell
 
 | Source | Page | Dam | Pen | Special | Wt | Availability |
@@ -860,25 +919,6 @@ The superior propellants in kraken rounds provide increased range without sacrif
 
 _Source: DW Core Rulebook, p. 160_
 
-## Man-Stopper Bullets
-
-| Source | Page | Availability |
-|---|---|---|
-| RT Core Rulebook | 136 | Scarce |
-| OW Core Rulebook | 194 | Scarce |
-
-### Description
-
-These densely tipped bullets are designed to punch through armour. Effects: A weapon using man-stopper rounds increases its Penetration to 3. Used With: Stub revolvers, stub automatics, hand cannons, hunting rifles, autopistols, and autoguns.
-
-_Source: RT Core Rulebook, p. 138_
-
-#### Only War
-
-These densely tipped bullets are designed to punch through many forms of personal armour. Effects: A weapon using man-stopper rounds increases its Penetration by 3. Used With: Stub revolvers, stub automatics, sniper rifles, hand cannons, sniper rifles, autopistols, and autoguns.
-
-_Source: OW Core Rulebook, p. 195_
-
 ## Manticore Missile
 
 | Source | Page | Dam | Pen | Special | Wt | Availability |
@@ -905,18 +945,19 @@ _Source: DW Core Rulebook, p. 159_
 
 ## Melta Canister (basic)
 
-| Source | Page | Availability |
-|---|---|---|
-| RT Core Rulebook | 136 | Very Rare |
-| OW Core Rulebook | 193 | Very Rare |
+| Source | Page | Cost | Availability |
+|---|---|---|---|
+| DH1 Core Rulebook | 143 | 15/full clip | Rare |
+| RT Core Rulebook | 136 | — | Very Rare |
+| OW Core Rulebook | 193 | — | Very Rare |
 
 ### Description
 
-Meltaguns use specially refined chemicals injected into highly pressurised canisters. The cost of a melta canister varies depending on the class of the weapon. In all cases, it provides shots equal to the weapon’s full clip value. Used With: Inferno pistols, meltaguns, and multi-meltas.
+Meltaguns use specially refined chemicals injected into highly pressurised canisters. The cost of a melta canister varies depending on the class of the weapon. In all cases, however, it provides shots equal to the weapon’s full clip value. Used With: Inferno pistols and meltaguns.
 
-_Source: RT Core Rulebook, p. 137 (described under “Melta Canister”)_
+_Source: DH1 Core Rulebook, p. 144 (described under “Melta Canister”)_
 
-Same text in: OW Core Rulebook p. 194.
+Same text in: RT Core Rulebook p. 137; OW Core Rulebook p. 194.
 
 ## Melta Canister (heavy)
 
@@ -935,30 +976,19 @@ Same text in: OW Core Rulebook p. 194.
 
 ## Melta Canister (pistol)
 
-| Source | Page | Availability |
-|---|---|---|
-| RT Core Rulebook | 136 | Very Rare |
-| OW Core Rulebook | 193 | Very Rare |
-
-### Description
-
-Meltaguns use specially refined chemicals injected into highly pressurised canisters. The cost of a melta canister varies depending on the class of the weapon. In all cases, it provides shots equal to the weapon’s full clip value. Used With: Inferno pistols, meltaguns, and multi-meltas.
-
-_Source: RT Core Rulebook, p. 137 (described under “Melta Canister”)_
-
-Same text in: OW Core Rulebook p. 194.
-
-## Metal Storm Rounds
-
-| Source | Page | Req | Renown |
+| Source | Page | Cost | Availability |
 |---|---|---|---|
-| DW Core Rulebook | 160 | 15 | – |
+| DH1 Core Rulebook | 143 | 20/full clip | Very Rare |
+| RT Core Rulebook | 136 | — | Very Rare |
+| OW Core Rulebook | 193 | — | Very Rare |
 
 ### Description
 
-Metal storm rounds are tipped with proximity triggers, causing them to detonate sooner than standard bolt shells and release their payload of explosive frag before fully penetrating the target. When employed in a bolter with a high rate of fire, they can decimate groups of lightly armoured enemies. Effects: The weapon’s Damage and Penetration are each reduced by 2, but it gains the Blast (2) Quality. Used With: All bolt weapons.
+Meltaguns use specially refined chemicals injected into highly pressurised canisters. The cost of a melta canister varies depending on the class of the weapon. In all cases, however, it provides shots equal to the weapon’s full clip value. Used With: Inferno pistols and meltaguns.
 
-_Source: DW Core Rulebook, p. 160_
+_Source: DH1 Core Rulebook, p. 144 (described under “Melta Canister”)_
+
+Same text in: RT Core Rulebook p. 137; OW Core Rulebook p. 194.
 
 ## Micro-blast Needles
 
@@ -1070,18 +1100,29 @@ _Source: DW Core Rulebook, p. 159_
 
 ## Plasma Flask (basic)
 
-| Source | Page | Availability |
-|---|---|---|
-| RT Core Rulebook | 136 | Rare |
-| OW Core Rulebook | 193 | Rare |
+| Source | Page | Cost | Availability |
+|---|---|---|---|
+| DH1 Core Rulebook | 143 | 18/full clip | Rare |
+| RT Core Rulebook | 136 | — | Rare |
+| OW Core Rulebook | 193 | — | Rare |
 
 ### Description
 
+Raw plasma weapon fuel consists of highly dangerous and volatile photonic hydrogen, compressed and contained within reinforced flasks. The cost of a plasma flask varies depending on the class of the weapon. In all cases, however, it provides shots equal to the weapon’s full clip value. Used With: Plasma pistols and plasma guns.
+
+_Source: DH1 Core Rulebook, p. 144 (described under “Plasma Flask”)_
+
+#### Rogue Trader
+
 Raw plasma weapon fuel consists of highly dangerous and volatile photonic hydrogen, compressed and contained within reinforced flasks. In all cases, it provides shots equal to the weapon’s full clip value. Used With: Plasma pistols, plasma guns, and plasma cannons.
 
-_Source: RT Core Rulebook, p. 137 (described under “Plasma flask”)_
+_Source: RT Core Rulebook, p. 137_
 
-Same text in: OW Core Rulebook p. 194.
+#### Only War
+
+Raw plasma weapon fuel consists of highly dangerous and volatile photonic hydrogen, compressed and contained within reinforced flasks. In all cases, it provides shots equal to the weapon’s full clip value. Used With: Plasma pistols, plasma guns, and plasma cannons.
+
+_Source: OW Core Rulebook, p. 194_
 
 ## Plasma Flask (heavy)
 
@@ -1100,18 +1141,29 @@ Same text in: OW Core Rulebook p. 194.
 
 ## Plasma Flask (pistol)
 
-| Source | Page | Availability |
-|---|---|---|
-| RT Core Rulebook | 136 | Rare |
-| OW Core Rulebook | 193 | Rare |
+| Source | Page | Cost | Availability |
+|---|---|---|---|
+| DH1 Core Rulebook | 143 | 24/full clip | Rare |
+| RT Core Rulebook | 136 | — | Rare |
+| OW Core Rulebook | 193 | — | Rare |
 
 ### Description
 
+Raw plasma weapon fuel consists of highly dangerous and volatile photonic hydrogen, compressed and contained within reinforced flasks. The cost of a plasma flask varies depending on the class of the weapon. In all cases, however, it provides shots equal to the weapon’s full clip value. Used With: Plasma pistols and plasma guns.
+
+_Source: DH1 Core Rulebook, p. 144 (described under “Plasma Flask”)_
+
+#### Rogue Trader
+
 Raw plasma weapon fuel consists of highly dangerous and volatile photonic hydrogen, compressed and contained within reinforced flasks. In all cases, it provides shots equal to the weapon’s full clip value. Used With: Plasma pistols, plasma guns, and plasma cannons.
 
-_Source: RT Core Rulebook, p. 137 (described under “Plasma flask”)_
+_Source: RT Core Rulebook, p. 137_
 
-Same text in: OW Core Rulebook p. 194.
+#### Only War
+
+Raw plasma weapon fuel consists of highly dangerous and volatile photonic hydrogen, compressed and contained within reinforced flasks. In all cases, it provides shots equal to the weapon’s full clip value. Used With: Plasma pistols, plasma guns, and plasma cannons.
+
+_Source: OW Core Rulebook, p. 194_
 
 ## Psybolts
 
@@ -1185,6 +1237,18 @@ Bullets with a core created from the powdered bones of a nameless saint and with
 
 _Source: RT faithandcoin, p. 94_
 
+## Q'Sal Crystal Caster Shells
+
+| Source | Page | Can Upgrade | Availability |
+|---|---|---|---|
+| BC Tome of Fate | 41 | Q’Sal Crystal Casters | Extremely Rare |
+
+### Description
+
+These small iridescent shells are incapable of reaching high velocities but their razor-sharp points are capable of cutting through most forms of protection, after which the crystal itself splinters inside the victim’s flesh. From there the power of the warp takes over, leeching through the crystal shards to annihilate the target from within.
+
+_Source: BC Tome of Fate, p. 41_
+
 ## Razorweb Ammo
 
 | Source | Page | Req | Renown |
@@ -1207,35 +1271,79 @@ This specialised ammunition covers a broad spectrum of types, often handmade. Ex
 
 _Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 48_
 
-## Shells
+## Scatterscream Rounds
 
-| Source | Page | Availability | Req | Renown |
-|---|---|---|---|---|
-| RT Core Rulebook | 136 | Common | — | — |
-| DW Core Rulebook | 159 | — | N/A | – |
+| Source | Page | Can Upgrade | Availability |
+|---|---|---|---|
+| BC Tome of Excess | 39 | Assault Shotguns, Legion Shotguns, Shotguns | Very Rare |
 
 ### Description
+
+Another attempt by the forges of the Helix to replicate sonic weapons, Scatterscream Rounds are highly modified Screamers. Enhanced through the dark powers of the Helix’s Warp Smiths, each round is now something far greater than a simple alarm system. Weapons that use Scatterscream Rounds lose the Scatter Quality, but gain the Blast (2) and Concussive (2) Qualities.
+
+_Source: BC Tome of Excess, p. 40_
+
+## Scourge Shells
+
+| Source | Page | Can Upgrade | Availability |
+|---|---|---|---|
+| BC Tome of Decay | 45 | Assault Shotguns, Legion Shotguns, Shotguns | Rare |
+
+### Description
+
+Scourge Shells have many names across the Screaming Vortex—Tox Slugs, V-Rounds, and so on—but all variants retain similar methods of construction and use. Scourge Shells are hollow, allowing their users to fill them with various toxic concoctions. Shotguns using Scourge Shells lose the Scatter Quality, but increase their Penetration by 2 and gain the Razor Sharp Quality. Additionally, a Heretic may load a clip of Scourge Shells with any Disease or toxin he has on hand as a Full Action by making a Routine (+20) Medicae Test (using the Chem-Use Special Use of the Skill). If he succeeds, any character who suffers Damage from the Scourge Shell also suffers any effects of the Disease or poison planted in it.
+
+_Source: BC Tome of Decay, p. 45_
+
+## Scrambler Rounds
+
+| Source | Page | Availability |
+|---|---|---|
+| DH2 Core Rulebook | 167 | Rare |
+
+### Description
+
+Specially designed to disorient and subdue, these rounds take extra time to make ready to fire, but can bring down foes otherwise impervious to regular munitions. Effect: Scrambler rounds add the Hallucinogenic (2) and Recharge qualities to the weapon. Used With: Bolt and Solid Projectile weapons.
+
+_Source: DH2 Core Rulebook, p. 167_
+
+## Shells
+
+| Source | Page | Cost | Availability | Req | Renown |
+|---|---|---|---|---|---|
+| DH1 Core Rulebook | 143 | 1/20 | Common | — | — |
+| RT Core Rulebook | 136 | — | Common | — | — |
+| DW Core Rulebook | 159 | — | — | N/A | – |
+
+### Description
+
+Shells contain dozens of tiny balls and are designed to scatter over a wide area when fired, making them ideal for close-in work where accuracy is less important. Used With: Shotguns, pump-action shotguns and combat shotguns.
+
+_Source: DH1 Core Rulebook, p. 144_
+
+Same text in: DW Core Rulebook p. 159.
+
+#### Rogue Trader
 
 Shells contain dozens of tiny balls and are designed to scatter over a wide area when fired, making them ideal for close-in work where accuracy is less important. Used With: Any shotgun.
 
 _Source: RT Core Rulebook, p. 136_
 
-Same text in: DW Core Rulebook p. 159.
-
 ## Shot
 
-| Source | Page | Availability |
-|---|---|---|
-| RT Core Rulebook | 136 | Common |
-| OW Core Rulebook | 193 | Common |
+| Source | Page | Cost | Availability |
+|---|---|---|---|
+| DH1 Core Rulebook | 143 | 1/20 | Common |
+| RT Core Rulebook | 136 | — | Common |
+| OW Core Rulebook | 193 | — | Common |
 
 ### Description
 
 Shot is solid lead or stone balls and a powder charge used in primitive blackpowder weapons. Used With: Flintlock pistol and musket.
 
-_Source: RT Core Rulebook, p. 136_
+_Source: DH1 Core Rulebook, p. 143_
 
-Same text in: OW Core Rulebook p. 193.
+Same text in: RT Core Rulebook p. 136; OW Core Rulebook p. 193.
 
 ## Shredder Rounds
 
@@ -1463,6 +1571,18 @@ _Source: OW Hammer of The Emperor, p. 124_
 Many heavy weapon teams favour special rounds designed to brightly flare once projected from their gun, the better to guide their aim when firing long, sustained bursts. Effects: The user gains a +5 to Ballistic Skill Tests when firing the weapon on Full Auto. On a turn where the user has fired Tracer Shells, all subsequent Ballistic Skill Tests made to hit the user in fog, mist, shadow, smoke, and darkness also gain a +5 as the user gives away his position. Used With: Any Solid Projectile and Bolt weapons.
 
 _Source: RT intothestorm, p. 130_
+
+## Tzeentchian Inferno Bolts
+
+| Source | Page | Can Upgrade | Availability |
+|---|---|---|---|
+| BC Tome of Fate | 41 | Legion bolt pistols, bolters and combi-bolters | Extremely Rare |
+
+### Description
+
+Inferno Bolts are standard Legion bolter shells inscribed with runes of power dedicated to the Changer of Ways. They glow with an inner light as the runes themselves writhe with barely contained might. When fired, the bolts explode in brilliant displays of cobalt and vermilion fire, destroying all nearby with baleful warp energies. The weapon loses its Tearing Quality, but gains the Warp Weapon and Blast (2) Qualities. Inferno Bolts only function when used by someone dedicated to Tzeentch, are too unstable to fire in any mode other than single shot, and lose their Warp Weapon Quality when used against non-living targets.
+
+_Source: BC Tome of Fate, p. 41_
 
 ## Vengeance Rounds
 

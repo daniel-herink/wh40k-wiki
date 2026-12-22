@@ -438,6 +438,9 @@ def find_item(paras, name, page, lo, hi, kind=None):
     return best
 
 
+# rules sections whose heading contains "Weapon" but that describe no class of items
+RULES_HEADINGS = {"weaponjams", "weaponjam", "clearingajam", "weaponcraftsmanship", "weaponspecialqualities",
+                  "weaponqualities", "weapontraining"}
 # a heading that covers a whole class of items, not one item or a weapon quality
 CLASS_HEADING_RE = re.compile(r"\S\s+(weapons|armour)$|^(launchers|grenades|missiles)\b|\b(grenades|missiles)$|^weapons of\b", re.I)
 
@@ -470,7 +473,7 @@ def find_categories(paras, name, kind, section, page, lo, hi) -> list[int]:
     says "LEGION GRENADES" says nothing about which weapon it covers; those are in manual_descriptions.json."""
     best = {}
     for i, p in enumerate(paras):
-        if p.get("skip") or not lo <= p["page"] <= hi or not p["head"]:
+        if p.get("skip") or not lo <= p["page"] <= hi or not p["head"] or p["hc"] in RULES_HEADINGS:
             continue
         rank = section_rank(section, p["head"])
         by_name = rank is None and category_level(name, kind, section, p) \
@@ -550,11 +553,14 @@ def block_starting(md: Path, page: int, start: str) -> str:
 
 
 def text_between(md: Path, page: int, start: str, end: str) -> str:
-    """One entry of a run-in list: from after the label in `start` ("Augur: The skull") up to `end`."""
+    """One entry of a run-in list: from after the label in `start` ("Augur: The skull") up to `end`. A `start`
+    without a label ("Another sign of the Enoulians") is part of the text and is kept."""
     t = " ".join(page_text(md, page).split())
     i = t.find(start)
     j = t.find(end, i + 1) if i >= 0 else -1
-    return t[i:j].split(": ", 1)[1].strip() if j > 0 else ""
+    if j <= 0:
+        return ""
+    return (t[i:j].split(": ", 1)[1] if ": " in start else t[i:j]).strip()
 
 
 def chapter_range(chapters, page, window) -> tuple[int, int, int]:

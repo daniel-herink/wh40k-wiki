@@ -2012,6 +2012,171 @@
   {
    "table": 5,
    "row": 0,
+   "name": "Amputator Shells",
+   "kind": "gear",
+   "table_page": 167,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 166,
+   "heading": "amPutator shells",
+   "text": "These bullets are filled with explosive micro-shrapnel, shearing flesh and shattering bone in each limb-tearing hit. Effect: Amputator shells add 2 to the weapon’s damage. Used With: Stub revolvers, stub automatics, shotguns (all types), sniper rifles, hand cannons, autopistols, and autoguns.",
+   "chars": 293,
+   "categories": []
+  },
+  {
+   "table": 5,
+   "row": 1,
+   "name": "Bleeder Rounds",
+   "kind": "gear",
+   "table_page": 167,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 166,
+   "heading": "bleeder rounds",
+   "text": "Each of these rounds bursts on penetration, spreading chemicals that prevent coagulation and keep wounds bleeding freely. Effect: If a target takes damage from bleeder rounds, he begins to gush blood and suffers from the Blood Loss condition for 1d5 rounds or until it is successfully treated. Bleeder rounds do not affect targets with the Daemonic or Machine traits. Used With: Stub revolvers, stub automatics, hand cannons, autopistols, and autoguns.",
+   "chars": 452,
+   "categories": []
+  },
+  {
+   "table": 5,
+   "row": 2,
+   "name": "Dumdum Bullets",
+   "kind": "gear",
+   "table_page": 167,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 166,
+   "heading": "dumdum bullets",
+   "text": "Heavy and blunted, these bullets tear apart tissue and cause terrible carnage against softly-armoured targets. Effect: Dumdum bullets add 2 to the weapon’s damage, but Armour points count double against them. Used With: Stub revolvers, stub automatics, sniper rifles, and hand cannons.",
+   "chars": 285,
+   "categories": []
+  },
+  {
+   "table": 5,
+   "row": 3,
+   "name": "Expander Rounds",
+   "kind": "gear",
+   "table_page": 167,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 166,
+   "heading": "eXPander rounds",
+   "text": "The dense shells shred open after impact to create horrific exit wounds that few survive, and are ideal when there is no care if the target lives or dies. Effect: These rounds add 1 to a weapon’s damage and penetration. Used With: Stub revolvers, stub automatics, sniper rifles, autopistols, and autoguns.",
+   "chars": 305,
+   "categories": []
+  },
+  {
+   "table": 5,
+   "row": 4,
+   "name": "Explosive Arrows/Quarrels",
+   "kind": "gear",
+   "table_page": 167,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 167,
+   "heading": "eXPlosive arroWs/quarrels",
+   "text": "Explosive arrows and quarrels can be crudely tipped with shells or treated with one of a variety of unstable alchemical compounds. Effect: Attacks using these rounds suffer a –10 penalty. These rounds change the weapon’s damage type to Explosive, remove the Primitive quality, and grant the weapon the Blast (1) quality. Used With: Bows and crossbows.",
+   "chars": 351,
+   "categories": []
+  },
+  {
+   "table": 5,
+   "row": 5,
+   "name": "Hot-Shot Charge Packs",
+   "kind": "gear",
+   "table_page": 167,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 167,
+   "heading": "hot-shot Charge PaCks",
+   "text": "This is a powerful charge pack for a las weapon, favoured by snipers in some Imperial Guard regiments. Each hot-shot charge pack is good for only a single shot. Effect: A weapon using a hot-shot charge adds 1 to its damage, gains the Tearing quality, and gains a penetration of 4. The weapon also loses its Reliable quality, and its clip size is reduced to 1. Used With: Laspistols, lascarbines, lasguns, and long las weapons.",
+   "chars": 426,
+   "categories": []
+  },
+  {
+   "table": 5,
+   "row": 6,
+   "name": "Inferno Shells",
+   "kind": "gear",
+   "table_page": 167,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 167,
+   "heading": "inferno shells",
+   "text": "Filled with promethium and other highly flammable agents, inferno shells ignite on impact to cover their targets with an adhesive gel of fire. Effect: A weapon using inferno shells gains the Flame quality. Used With: Shotguns and all Bolt weapons.",
+   "chars": 247,
+   "categories": []
+  },
+  {
+   "table": 5,
+   "row": 7,
+   "name": "Man-Stopper Bullets",
+   "kind": "gear",
+   "table_page": 167,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 167,
+   "heading": "man-stoPPer bullets",
+   "text": "These densely tipped bullets are designed to punch through many forms of personal armour. Effect: Man-stopper bullets add 3 to the weapon’s penetration. Used With: Stub revolvers, stub automatics, hand cannons, sniper rifles, autopistols, and autoguns.",
+   "chars": 252,
+   "categories": []
+  },
+  {
+   "table": 5,
+   "row": 8,
+   "name": "Scrambler Rounds",
+   "kind": "gear",
+   "table_page": 167,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 167,
+   "heading": "sCrambler rounds",
+   "text": "Specially designed to disorient and subdue, these rounds take extra time to make ready to fire, but can bring down foes otherwise impervious to regular munitions. Effect: Scrambler rounds add the Hallucinogenic (2) and Recharge qualities to the weapon. Used With: Bolt and Solid Projectile weapons.",
+   "chars": 298,
+   "categories": []
+  },
+  {
+   "table": 5,
+   "row": 9,
+   "name": "Tempest Bolt Shells",
+   "kind": "gear",
+   "table_page": 167,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 167,
+   "heading": "temPest bolt shells",
+   "text": "Tempest bolt shells are perhaps the rarest variety of bolt round, manufactured only in the temples of Mars. Each contains a powerful miniaturised plasma-shock generator that releases a pulse of electromagnetic and thermal energy as the shell detonates. They are particularly effective against machine targets, but obtaining them from the Machine Cult is a nigh-impossible task. Effect: Tempest bolt shells change the weapon’s damage type to Energy and grant it the Shocking quality. They also add 3 to the weapon’s damage against targets with the Machine trait. Used With: Bolt pistols, boltguns, and heavy bolters.",
+   "chars": 615,
+   "categories": []
+  },
+  {
+   "table": 5,
+   "row": 10,
+   "name": "Tox Rounds",
+   "kind": "gear",
+   "table_page": 167,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 167,
+   "heading": "toX rounds",
+   "text": "Tipped with deadly poisons or loaded with pungent fungi, tox rounds inflict terrible harm when they pierce flesh. Effect: Tox rounds add the Toxic (1) quality to the weapon but reduce its damage by 2. Used With: Bolt and Solid Projectile weapons.",
+   "chars": 246,
+   "categories": []
+  },
+  {
+   "table": 6,
+   "row": 0,
    "name": "Heavy Leathers",
    "kind": "armour",
    "table_page": 168,
@@ -2030,7 +2195,7 @@
    "category_text": "While not necessarily of lesser defensive capability, this type of armour is generally of a straightforward nature. Thick leather coats, protective body gloves, xenos furs, heavy robes, quilted vests, and chainmail are common across the Imperium. On many remote planets, and also in isolated locations within civilised worlds, such wear is standard. They rarely offer adequate protection from lasgun fire or other advanced weapons, but are often inexpensive and usually enough to deal with most threats."
   },
   {
-   "table": 5,
+   "table": 6,
    "row": 1,
    "name": "Imperial Robes",
    "kind": "armour",
@@ -2050,7 +2215,7 @@
    "category_text": "While not necessarily of lesser defensive capability, this type of armour is generally of a straightforward nature. Thick leather coats, protective body gloves, xenos furs, heavy robes, quilted vests, and chainmail are common across the Imperium. On many remote planets, and also in isolated locations within civilised worlds, such wear is standard. They rarely offer adequate protection from lasgun fire or other advanced weapons, but are often inexpensive and usually enough to deal with most threats."
   },
   {
-   "table": 5,
+   "table": 6,
    "row": 2,
    "name": "Armoured Bodyglove",
    "kind": "armour",
@@ -2070,7 +2235,7 @@
    "category_text": "While not necessarily of lesser defensive capability, this type of armour is generally of a straightforward nature. Thick leather coats, protective body gloves, xenos furs, heavy robes, quilted vests, and chainmail are common across the Imperium. On many remote planets, and also in isolated locations within civilised worlds, such wear is standard. They rarely offer adequate protection from lasgun fire or other advanced weapons, but are often inexpensive and usually enough to deal with most threats."
   },
   {
-   "table": 5,
+   "table": 6,
    "row": 3,
    "name": "Chainmail Suit",
    "kind": "armour",
@@ -2090,7 +2255,7 @@
    "category_text": "While not necessarily of lesser defensive capability, this type of armour is generally of a straightforward nature. Thick leather coats, protective body gloves, xenos furs, heavy robes, quilted vests, and chainmail are common across the Imperium. On many remote planets, and also in isolated locations within civilised worlds, such wear is standard. They rarely offer adequate protection from lasgun fire or other advanced weapons, but are often inexpensive and usually enough to deal with most threats."
   },
   {
-   "table": 5,
+   "table": 6,
    "row": 4,
    "name": "Feudal World Plate",
    "kind": "armour",
@@ -2110,7 +2275,7 @@
    "category_text": "While not necessarily of lesser defensive capability, this type of armour is generally of a straightforward nature. Thick leather coats, protective body gloves, xenos furs, heavy robes, quilted vests, and chainmail are common across the Imperium. On many remote planets, and also in isolated locations within civilised worlds, such wear is standard. They rarely offer adequate protection from lasgun fire or other advanced weapons, but are often inexpensive and usually enough to deal with most threats."
   },
   {
-   "table": 5,
+   "table": 6,
    "row": 5,
    "name": "Xenos Hide Vest",
    "kind": "armour",
@@ -2130,7 +2295,7 @@
    "category_text": "While not necessarily of lesser defensive capability, this type of armour is generally of a straightforward nature. Thick leather coats, protective body gloves, xenos furs, heavy robes, quilted vests, and chainmail are common across the Imperium. On many remote planets, and also in isolated locations within civilised worlds, such wear is standard. They rarely offer adequate protection from lasgun fire or other advanced weapons, but are often inexpensive and usually enough to deal with most threats."
   },
   {
-   "table": 5,
+   "table": 6,
    "row": 6,
    "name": "Flak Helmet",
    "kind": "armour",
@@ -2150,7 +2315,7 @@
    "category_text": "Just as the lasgun is the most common type of weapon in the galaxy, so too is flak the most common type of armour, both due to their standard usage in the Imperial Guard. Flak armour is made from multiple layers of ablative and impact–absorbent materials, designed to deal with light weapon attacks and proximity blasts. While not prepared to stop heavy weapons fire, it is relatively lightweight, simple and inexpensive to manufacture, and dependable in combat. As long as the wearer is not on the target spot of the blast, flak armour counts as 1 AP higher against damage from weapons with the Blast quality."
   },
   {
-   "table": 5,
+   "table": 6,
    "row": 7,
    "name": "Flak Gauntlets",
    "kind": "armour",
@@ -2170,7 +2335,7 @@
    "category_text": "Just as the lasgun is the most common type of weapon in the galaxy, so too is flak the most common type of armour, both due to their standard usage in the Imperial Guard. Flak armour is made from multiple layers of ablative and impact–absorbent materials, designed to deal with light weapon attacks and proximity blasts. While not prepared to stop heavy weapons fire, it is relatively lightweight, simple and inexpensive to manufacture, and dependable in combat. As long as the wearer is not on the target spot of the blast, flak armour counts as 1 AP higher against damage from weapons with the Blast quality."
   },
   {
-   "table": 5,
+   "table": 6,
    "row": 8,
    "name": "Light Flak Cloak",
    "kind": "armour",
@@ -2190,7 +2355,7 @@
    "category_text": "Just as the lasgun is the most common type of weapon in the galaxy, so too is flak the most common type of armour, both due to their standard usage in the Imperial Guard. Flak armour is made from multiple layers of ablative and impact–absorbent materials, designed to deal with light weapon attacks and proximity blasts. While not prepared to stop heavy weapons fire, it is relatively lightweight, simple and inexpensive to manufacture, and dependable in combat. As long as the wearer is not on the target spot of the blast, flak armour counts as 1 AP higher against damage from weapons with the Blast quality."
   },
   {
-   "table": 5,
+   "table": 6,
    "row": 9,
    "name": "Flak Vest",
    "kind": "armour",
@@ -2210,7 +2375,7 @@
    "category_text": "Just as the lasgun is the most common type of weapon in the galaxy, so too is flak the most common type of armour, both due to their standard usage in the Imperial Guard. Flak armour is made from multiple layers of ablative and impact–absorbent materials, designed to deal with light weapon attacks and proximity blasts. While not prepared to stop heavy weapons fire, it is relatively lightweight, simple and inexpensive to manufacture, and dependable in combat. As long as the wearer is not on the target spot of the blast, flak armour counts as 1 AP higher against damage from weapons with the Blast quality."
   },
   {
-   "table": 5,
+   "table": 6,
    "row": 10,
    "name": "Flak Cloak",
    "kind": "armour",
@@ -2230,7 +2395,7 @@
    "category_text": "Just as the lasgun is the most common type of weapon in the galaxy, so too is flak the most common type of armour, both due to their standard usage in the Imperial Guard. Flak armour is made from multiple layers of ablative and impact–absorbent materials, designed to deal with light weapon attacks and proximity blasts. While not prepared to stop heavy weapons fire, it is relatively lightweight, simple and inexpensive to manufacture, and dependable in combat. As long as the wearer is not on the target spot of the blast, flak armour counts as 1 AP higher against damage from weapons with the Blast quality."
   },
   {
-   "table": 5,
+   "table": 6,
    "row": 11,
    "name": "Flak Coat",
    "kind": "armour",
@@ -2250,7 +2415,7 @@
    "category_text": "Just as the lasgun is the most common type of weapon in the galaxy, so too is flak the most common type of armour, both due to their standard usage in the Imperial Guard. Flak armour is made from multiple layers of ablative and impact–absorbent materials, designed to deal with light weapon attacks and proximity blasts. While not prepared to stop heavy weapons fire, it is relatively lightweight, simple and inexpensive to manufacture, and dependable in combat. As long as the wearer is not on the target spot of the blast, flak armour counts as 1 AP higher against damage from weapons with the Blast quality."
   },
   {
-   "table": 5,
+   "table": 6,
    "row": 12,
    "name": "Imperial Guard Flak Armour",
    "kind": "armour",
@@ -2270,7 +2435,7 @@
    "category_text": "Just as the lasgun is the most common type of weapon in the galaxy, so too is flak the most common type of armour, both due to their standard usage in the Imperial Guard. Flak armour is made from multiple layers of ablative and impact–absorbent materials, designed to deal with light weapon attacks and proximity blasts. While not prepared to stop heavy weapons fire, it is relatively lightweight, simple and inexpensive to manufacture, and dependable in combat. As long as the wearer is not on the target spot of the blast, flak armour counts as 1 AP higher against damage from weapons with the Blast quality."
   },
   {
-   "table": 5,
+   "table": 6,
    "row": 13,
    "name": "Mesh Vest",
    "kind": "armour",
@@ -2290,7 +2455,7 @@
    "category_text": "Mesh armour is made from thousands of tiny thermoplas rings linked together to create a fabric-like cloth. The material becomes momentarily rigid on impact, dissipating the attack. The finest types are of clear xenos origin, though even the cruder human versions offer excellent protection."
   },
   {
-   "table": 5,
+   "table": 6,
    "row": 14,
    "name": "Mesh Cloak",
    "kind": "armour",
@@ -2310,7 +2475,7 @@
    "category_text": "Mesh armour is made from thousands of tiny thermoplas rings linked together to create a fabric-like cloth. The material becomes momentarily rigid on impact, dissipating the attack. The finest types are of clear xenos origin, though even the cruder human versions offer excellent protection."
   },
   {
-   "table": 5,
+   "table": 6,
    "row": 15,
    "name": "Carapace Helm",
    "kind": "armour",
@@ -2330,7 +2495,7 @@
    "category_text": "Made from moulded plates of plasteel or ceramite, carapace armour is often a sign of status amongst Imperial officers and Acolytes. Elite warriors from the Militarum Tempsetus and Adeptus Arbites wear full body suits of the material, but it is more commonly used for chest protection, or woven into flak suits as modular plates which can be removed and replaced when damaged. Carapace comes in levels of protection, with the associated trade-offbetween effectiveness and weight."
   },
   {
-   "table": 5,
+   "table": 6,
    "row": 16,
    "name": "Carapace Gauntlets",
    "kind": "armour",
@@ -2350,7 +2515,7 @@
    "category_text": "Made from moulded plates of plasteel or ceramite, carapace armour is often a sign of status amongst Imperial officers and Acolytes. Elite warriors from the Militarum Tempsetus and Adeptus Arbites wear full body suits of the material, but it is more commonly used for chest protection, or woven into flak suits as modular plates which can be removed and replaced when damaged. Carapace comes in levels of protection, with the associated trade-offbetween effectiveness and weight."
   },
   {
-   "table": 5,
+   "table": 6,
    "row": 17,
    "name": "Carapace Greaves",
    "kind": "armour",
@@ -2370,7 +2535,7 @@
    "category_text": "Made from moulded plates of plasteel or ceramite, carapace armour is often a sign of status amongst Imperial officers and Acolytes. Elite warriors from the Militarum Tempsetus and Adeptus Arbites wear full body suits of the material, but it is more commonly used for chest protection, or woven into flak suits as modular plates which can be removed and replaced when damaged. Carapace comes in levels of protection, with the associated trade-offbetween effectiveness and weight."
   },
   {
-   "table": 5,
+   "table": 6,
    "row": 18,
    "name": "Enforcer Light Carapace",
    "kind": "armour",
@@ -2395,7 +2560,7 @@
    "category_text": "Made from moulded plates of plasteel or ceramite, carapace armour is often a sign of status amongst Imperial officers and Acolytes. Elite warriors from the Militarum Tempsetus and Adeptus Arbites wear full body suits of the material, but it is more commonly used for chest protection, or woven into flak suits as modular plates which can be removed and replaced when damaged. Carapace comes in levels of protection, with the associated trade-offbetween effectiveness and weight."
   },
   {
-   "table": 5,
+   "table": 6,
    "row": 19,
    "name": "Carapace Chestplate",
    "kind": "armour",
@@ -2415,7 +2580,7 @@
    "category_text": "Made from moulded plates of plasteel or ceramite, carapace armour is often a sign of status amongst Imperial officers and Acolytes. Elite warriors from the Militarum Tempsetus and Adeptus Arbites wear full body suits of the material, but it is more commonly used for chest protection, or woven into flak suits as modular plates which can be removed and replaced when damaged. Carapace comes in levels of protection, with the associated trade-offbetween effectiveness and weight."
   },
   {
-   "table": 5,
+   "table": 6,
    "row": 20,
    "name": "Militarum Tempestus Carapace",
    "kind": "armour",
@@ -2435,7 +2600,7 @@
    "category_text": "Made from moulded plates of plasteel or ceramite, carapace armour is often a sign of status amongst Imperial officers and Acolytes. Elite warriors from the Militarum Tempsetus and Adeptus Arbites wear full body suits of the material, but it is more commonly used for chest protection, or woven into flak suits as modular plates which can be removed and replaced when damaged. Carapace comes in levels of protection, with the associated trade-offbetween effectiveness and weight."
   },
   {
-   "table": 5,
+   "table": 6,
    "row": 21,
    "name": "Light Power Armour",
    "kind": "armour",
@@ -2455,7 +2620,7 @@
    "category_text": "This advanced armour consists of thick, ceramite plates and uses an integral power source to augment the user’s strength and mobility. Many suits are heirloom items hundreds—or even thousands—of years old. They come in a variety of styles, from lighter suits befitting elite Acolytes to heavy versions designed for intense fighting. The huge and ancient versions of the Adeptus Astartes are a separate class of power armour, using special implants to link the armour to the user in a manner no human could wear or operate. Light power armour requires a constant power supply, normally built into the suit, which offsets its weight so it does not count against the user’s normal carrying limit (see page 248). It grants the user the Unnatural Strength (1) trait and increases the value of his Size trait by 1 level. Unless stated otherwise, the power supply functions for 1d5 hours before needing recharging or refuelling. Most suits feature a detachable helmet; when this in place, the wearer benefits from an internal oxygen supply and standard vox systems."
   },
   {
-   "table": 6,
+   "table": 7,
    "row": 0,
    "name": "Refractor Field",
    "kind": "force-field",
@@ -2470,7 +2635,7 @@
    "categories": []
   },
   {
-   "table": 6,
+   "table": 7,
    "row": 1,
    "name": "Conversion Field",
    "kind": "force-field",
@@ -2485,7 +2650,7 @@
    "categories": []
   },
   {
-   "table": 6,
+   "table": 7,
    "row": 2,
    "name": "Displacer Field",
    "kind": "force-field",
@@ -2500,7 +2665,7 @@
    "categories": []
   },
   {
-   "table": 6,
+   "table": 7,
    "row": 3,
    "name": "Power Field (Personal)",
    "kind": "force-field",
@@ -2515,7 +2680,7 @@
    "categories": []
   },
   {
-   "table": 6,
+   "table": 7,
    "row": 4,
    "name": "Power Field (Vehicle/Emplacement)",
    "kind": "force-field",
@@ -2530,7 +2695,262 @@
    "categories": []
   },
   {
-   "table": 7,
+   "table": 8,
+   "row": 0,
+   "name": "Backpack",
+   "kind": "gear",
+   "table_page": 171,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 171,
+   "heading": "baCkPaCk",
+   "text": "These personal carrying items can range from containers of heavy cloth to elaborate, body-conforming devices with internal bracing for comfort. They all allow the wearer to transport roughly 30 kg of extra weight, but removing an object from the pack requires a Full Action. Only one backpack or combat vest can be worn at a time.",
+   "chars": 330,
+   "categories": []
+  },
+  {
+   "table": 8,
+   "row": 1,
+   "name": "Chameleoline Cloak",
+   "kind": "gear",
+   "table_page": 171,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 171,
+   "heading": "Chameleoline Cloak",
+   "text": "Chameleoline material is made up of mimic fibres that blend the coloration of the wearer into their surroundings, and is the garb of choice for snipers. The wearer gains a +20 bonus to Stealth tests. If he remains stationary during his turn, Ballistic Skill tests targeting him suffer a –30 penalty until the beginning of his next turn.",
+   "chars": 336,
+   "categories": []
+  },
+  {
+   "table": 8,
+   "row": 2,
+   "name": "Chrono",
+   "kind": "gear",
+   "table_page": 171,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 171,
+   "heading": "Chrono",
+   "text": "Chronos are small timepieces, and are essential for Acolytes to properly time their actions. Basic versions simply indicate local time and require manual setting, but finer models can synch to external datastreams for the greatest possible accuracy.",
+   "chars": 249,
+   "categories": []
+  },
+  {
+   "table": 8,
+   "row": 3,
+   "name": "Clothing",
+   "kind": "gear",
+   "table_page": 171,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 171,
+   "heading": "Clothing",
+   "text": "Clothing styles vary greatly across the Imperium, some as basic protection with no thought to aesthetics, some purely ornamental with no concern for environmental or other lesser worries. For some, clothing styles are set at birth or through factory dictates. Others adopt the styles of their gang, sect, house, or other affiliation. While basic clothing common to a setting should be simple to acquire, more elaborate garb of either higher status or specialised function should be more difficult, with the GM acting as final arbiter on Availability or creation.",
+   "chars": 562,
+   "categories": []
+  },
+  {
+   "table": 8,
+   "row": 4,
+   "name": "Combat Vest",
+   "kind": "gear",
+   "table_page": 171,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 171,
+   "heading": "Combat vest",
+   "text": "While this outerwear vest offers no additional protection, it does include numerous pouches and straps to keep extra weapon clips, sidearms, and grenades within easy reach. Common styles include hip packs, holsters, bandoliers, and vests and can hold 15 kg comfortably. Items held in the combat vest can be drawn as a Free Action during the character’s turn. Only one backpack or combat vest can be worn at a time.",
+   "chars": 414,
+   "categories": []
+  },
+  {
+   "table": 8,
+   "row": 5,
+   "name": "Concealed Holster",
+   "kind": "gear",
+   "table_page": 171,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 171,
+   "heading": "ConCealed holster",
+   "text": "These conformal pouches can hold a small pistol such as an autopistol or stub automatic, and are worn under obscuring clothing to disguise the weapon from observers. Attempts to detect such a weapon suffer a –20 penalty, but Ready actions for this weapon become a Full Action rather than a Half Action (or a Half Action instead of a Free Action where applicable).",
+   "chars": 363,
+   "categories": []
+  },
+  {
+   "table": 8,
+   "row": 6,
+   "name": "Deadspace Earpiece",
+   "kind": "gear",
+   "table_page": 171,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 171,
+   "heading": "deadsPaCe earPieCe",
+   "text": "Each of these tiny devices can limit high-volume sonic disturbances (such as explosions) by automatically detecting and dampening the excessive noise down to a tolerable level. Users wearing this earpiece make any Toughness tests against sonic effects or against the auditory effects of a Concussive weapon with a +20 bonus.",
+   "chars": 324,
+   "categories": []
+  },
+  {
+   "table": 8,
+   "row": 7,
+   "name": "Explosive Collar",
+   "kind": "gear",
+   "table_page": 171,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 171,
+   "heading": "eXPlosive Collar",
+   "text": "These give penal legionnaires extra incentive to fight and expunge their sins to the Emperor, as well as to keep captured prisoners in line. Each of these heavy collars comes with a remote, usually with a range of 1 km. The remote can either release or explode the collar, which automatically explodes if out of range of the remote for longer than 5 minutes. When triggered, the explosive on the collar detonates. The resulting decapitation instantly kills the wearer, and counts as having a frag grenade detonated at the location (see page 157). Removing an explosive collar without the remote requires a Hard (–20) Tech-Use test. If the character trying to remove the collar fails by two or more degrees of failure, the collar explodes. Askellon Sector represents a wide range of worlds and settings, from the decaying opulence of Juno to the fungal plains of Orsca. The clothing that the endless billions of humans wear on these worlds is even more wide-ranging, with entire fabric-cults in a single hab level on many hives or gang codes that must be followed to the stitch lest death follow. Below is a mere sampling of the countless types and styles to be found in the sector, to be used as guides for Acolytes seeking to blend in or stand out.",
+   "chars": 1249,
+   "categories": []
+  },
+  {
+   "table": 8,
+   "row": 8,
+   "name": "Filtration Plugs",
+   "kind": "gear",
+   "table_page": 171,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 172,
+   "heading": "filtration Plugs",
+   "text": "Worn in each nostril, filtration plugs screen out most pollutants and hazardous gases. A character wearing filtration plugs gains a +20 bonus to any Toughness test made to resist the effects of damaging gases. Good craftsmanship models add another +10 bonus, while Poor models must be replaced after five hours of usage as the filter becomes clogged and unusable.",
+   "chars": 363,
+   "categories": []
+  },
+  {
+   "table": 8,
+   "row": 9,
+   "name": "Photo-Visors/Contacts",
+   "kind": "gear",
+   "table_page": 171,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 172,
+   "heading": "Photo-visors/ContaCts",
+   "text": "These can be worn as corneal lenses or as outer eyewear, and amplify any low-level light to allow the wearer to see as if normal lighting was present. Characters wearing these gain the Dark-sight trait (see page 135). Good craftsmanship visors also dampen the effects of photon flash grenades, making the wearer immune to their effects.",
+   "chars": 336,
+   "categories": []
+  },
+  {
+   "table": 8,
+   "row": 10,
+   "name": "Preysense Goggles",
+   "kind": "gear",
+   "table_page": 171,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 172,
+   "heading": "Preysense goggles",
+   "text": "This eyewear device reveals thermal images so that the wearer can detect things that would be otherwise hidden in obscuring mists and shadow. Poor craftsmanship models cannot belie their true nature and are bulky goggles with glowing lenses; Good and Best craftsmanship models are disguised as normal (if elaborate) eyeglasses. A character wearing these goggles suffers no penalties due to darkness, and gains a +20 bonus to vision-based Perception tests at night.",
+   "chars": 464,
+   "categories": []
+  },
+  {
+   "table": 8,
+   "row": 11,
+   "name": "Rebreather",
+   "kind": "gear",
+   "table_page": 171,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 172,
+   "heading": "rebreather",
+   "text": "These devices store and recycle breathable air via a mask and external supply tank, making the user to immune to toxic atmospheres, even allowing him to survive underwater. The air canister lasts only for about one hour and then must be replaced, which takes a Full Action. Good craftsmanship models last two hours, while Poor ones take two Full Actions to replace the canister. Replacement canisters are Scarce.",
+   "chars": 412,
+   "categories": []
+  },
+  {
+   "table": 8,
+   "row": 12,
+   "name": "Recoil Glove",
+   "kind": "gear",
+   "table_page": 171,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 172,
+   "heading": "reCoil glove",
+   "text": "This heavy gauntlet uses interlocking plates laced with memory wire to stiffen in a protective grip, absorbing the shock from powerful hand weapons. A character using a recoil glove can fire a Basic weapon with one hand without the normal –20 penalty, and can wield pistol weapons that normally require two hands in one hand without penalty. Note that specialised weapon training is still required to use the weapon properly, without which the Untrained penalty of –20 still applies.",
+   "chars": 483,
+   "categories": []
+  },
+  {
+   "table": 8,
+   "row": 13,
+   "name": "Respirator/Gas Mask",
+   "kind": "gear",
+   "table_page": 171,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 172,
+   "heading": "resPirator/gas mask",
+   "text": "A simple breathing mask that covers the nose and mouth or entire face, these offer much better protection than filtration plugs. A character wearing a respirator gains a +30 bonus to a Toughness test made to resist the effects of gas and can re-roll the test if failed. Good craftsmanship models add another +10 bonus, while Poor models must be replaced after 10 hours of usage as the filter becomes clogged and unusable.",
+   "chars": 421,
+   "categories": []
+  },
+  {
+   "table": 8,
+   "row": 14,
+   "name": "Survival Suit",
+   "kind": "gear",
+   "table_page": 171,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 173,
+   "heading": "survival suit",
+   "text": "When working in harsh and extreme conditions (especially when it is not known in advance what they will be), survival suits are a must. No matter if it is too hot or too cold, the suit can maintain proper body temperature and hydration via excellent insulation capabilities. Using the differential between body temperature and outside temperature to drive thermoelectric power cells, it also has reclamation systems for turning sweat into drinking water. Most suits come complete with a hood, as well as goggles to protect the head and face. While it does not protect forever, for mediumduration emergencies it can help sustain life until a rescue. The suit grants a +20 bonus to any tests to withstand the effects of extreme environments. Good and Best craftsmanship suits grant a +25 and +30 bonus, respectively, while Poor outfits only last three days before their internal mechanisms falter and need removal from the extreme temperatures to recharge.",
+   "chars": 954,
+   "categories": []
+  },
+  {
+   "table": 8,
+   "row": 15,
+   "name": "Synskin",
+   "kind": "gear",
+   "table_page": 171,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 173,
+   "heading": "synskin",
+   "text": "Synskin is a bio-reactive body glove with an inert non-reflective surface that moulds itself to the wearer’s form. It grants 2 Armour points to all locations not already armoured and the wearer gains a +10 bonus to Stealth tests. It also renders the wearer invisible to the use of preysense goggles and those with the Dark-sight trait.",
+   "chars": 335,
+   "categories": []
+  },
+  {
+   "table": 8,
+   "row": 16,
+   "name": "Void Suit",
+   "kind": "gear",
+   "table_page": 171,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 173,
+   "heading": "void suit",
+   "text": "These fully-sealed suits are essential for operating in the vacuum of space, but can also be useful in toxic or hostile environments. A Common craftsmanship void suit has 12 hours of air and imposes a –10 penalty to Agility tests. Poor craftsmanship versions have six hours of air, while Good and Best craftsmanship versions eliminate the Agility penalty.",
+   "chars": 355,
+   "categories": []
+  },
+  {
+   "table": 9,
    "row": 0,
    "name": "Amasec",
    "kind": "gear",
@@ -2545,7 +2965,7 @@
    "categories": []
   },
   {
-   "table": 7,
+   "table": 9,
    "row": 1,
    "name": "Desoleum Fungus",
    "kind": "gear",
@@ -2560,7 +2980,7 @@
    "categories": []
   },
   {
-   "table": 7,
+   "table": 9,
    "row": 2,
    "name": "De-Tox",
    "kind": "gear",
@@ -2575,7 +2995,7 @@
    "categories": []
   },
   {
-   "table": 7,
+   "table": 9,
    "row": 3,
    "name": "Frenzon†",
    "kind": "gear",
@@ -2590,7 +3010,7 @@
    "categories": []
   },
   {
-   "table": 7,
+   "table": 9,
    "row": 4,
    "name": "Lho-Sticks",
    "kind": "gear",
@@ -2605,7 +3025,7 @@
    "categories": []
   },
   {
-   "table": 7,
+   "table": 9,
    "row": 5,
    "name": "Obscura†",
    "kind": "gear",
@@ -2620,7 +3040,7 @@
    "categories": []
   },
   {
-   "table": 7,
+   "table": 9,
    "row": 6,
    "name": "Ration Pack",
    "kind": "gear",
@@ -2635,7 +3055,7 @@
    "categories": []
   },
   {
-   "table": 7,
+   "table": 9,
    "row": 7,
    "name": "Recaf",
    "kind": "gear",
@@ -2650,7 +3070,7 @@
    "categories": []
   },
   {
-   "table": 7,
+   "table": 9,
    "row": 8,
    "name": "Sacred Unguents",
    "kind": "gear",
@@ -2665,7 +3085,7 @@
    "categories": []
   },
   {
-   "table": 7,
+   "table": 9,
    "row": 9,
    "name": "Slaught†",
    "kind": "gear",
@@ -2680,7 +3100,7 @@
    "categories": []
   },
   {
-   "table": 7,
+   "table": 9,
    "row": 10,
    "name": "Spook†",
    "kind": "gear",
@@ -2695,7 +3115,7 @@
    "categories": []
   },
   {
-   "table": 7,
+   "table": 9,
    "row": 11,
    "name": "Stimm†",
    "kind": "gear",
@@ -2710,7 +3130,7 @@
    "categories": []
   },
   {
-   "table": 7,
+   "table": 9,
    "row": 12,
    "name": "Tranq",
    "kind": "gear",
@@ -2725,7 +3145,7 @@
    "categories": []
   },
   {
-   "table": 8,
+   "table": 10,
    "row": 0,
    "name": "Auspex/Scanner",
    "kind": "gear",
@@ -2740,7 +3160,7 @@
    "categories": []
   },
   {
-   "table": 8,
+   "table": 10,
    "row": 1,
    "name": "Auto Quill",
    "kind": "gear",
@@ -2755,7 +3175,7 @@
    "categories": []
   },
   {
-   "table": 8,
+   "table": 10,
    "row": 2,
    "name": "Clip/Drop Harness",
    "kind": "gear",
@@ -2770,7 +3190,7 @@
    "categories": []
   },
   {
-   "table": 8,
+   "table": 10,
    "row": 3,
    "name": "Combi-tool",
    "kind": "gear",
@@ -2785,7 +3205,7 @@
    "categories": []
   },
   {
-   "table": 8,
+   "table": 10,
    "row": 4,
    "name": "Comm Leech",
    "kind": "gear",
@@ -2800,7 +3220,7 @@
    "categories": []
   },
   {
-   "table": 8,
+   "table": 10,
    "row": 5,
    "name": "Dataslate",
    "kind": "gear",
@@ -2815,7 +3235,7 @@
    "categories": []
   },
   {
-   "table": 8,
+   "table": 10,
    "row": 6,
    "name": "Demolition Kit",
    "kind": "gear",
@@ -2830,7 +3250,7 @@
    "categories": []
   },
   {
-   "table": 8,
+   "table": 10,
    "row": 7,
    "name": "Diagnostor",
    "kind": "gear",
@@ -2845,7 +3265,7 @@
    "categories": []
   },
   {
-   "table": 8,
+   "table": 10,
    "row": 8,
    "name": "Disguise Kit",
    "kind": "gear",
@@ -2860,7 +3280,7 @@
    "categories": []
   },
   {
-   "table": 8,
+   "table": 10,
    "row": 9,
    "name": "Excruciator Kit",
    "kind": "gear",
@@ -2875,7 +3295,7 @@
    "categories": []
   },
   {
-   "table": 8,
+   "table": 10,
    "row": 10,
    "name": "Field Suture",
    "kind": "gear",
@@ -2890,7 +3310,7 @@
    "categories": []
   },
   {
-   "table": 8,
+   "table": 10,
    "row": 11,
    "name": "Glow-globe/Stablight",
    "kind": "gear",
@@ -2905,7 +3325,7 @@
    "categories": []
   },
   {
-   "table": 8,
+   "table": 10,
    "row": 12,
    "name": "Grapnel & Line",
    "kind": "gear",
@@ -2920,7 +3340,7 @@
    "categories": []
   },
   {
-   "table": 8,
+   "table": 10,
    "row": 13,
    "name": "Grav Chute",
    "kind": "gear",
@@ -2935,7 +3355,7 @@
    "categories": []
   },
   {
-   "table": 8,
+   "table": 10,
    "row": 14,
    "name": "Hand-Held Targeter",
    "kind": "gear",
@@ -2950,7 +3370,7 @@
    "categories": []
   },
   {
-   "table": 8,
+   "table": 10,
    "row": 15,
    "name": "Inhaler/Injector",
    "kind": "gear",
@@ -2965,7 +3385,7 @@
    "categories": []
   },
   {
-   "table": 8,
+   "table": 10,
    "row": 16,
    "name": "Lascutter",
    "kind": "gear",
@@ -2980,7 +3400,7 @@
    "categories": []
   },
   {
-   "table": 8,
+   "table": 10,
    "row": 17,
    "name": "Laud Hailer",
    "kind": "gear",
@@ -2995,7 +3415,7 @@
    "categories": []
   },
   {
-   "table": 8,
+   "table": 10,
    "row": 18,
    "name": "Magboots",
    "kind": "gear",
@@ -3010,7 +3430,7 @@
    "categories": []
   },
   {
-   "table": 8,
+   "table": 10,
    "row": 19,
    "name": "Magnoculars",
    "kind": "gear",
@@ -3025,7 +3445,7 @@
    "categories": []
   },
   {
-   "table": 8,
+   "table": 10,
    "row": 20,
    "name": "Manacles",
    "kind": "gear",
@@ -3040,7 +3460,7 @@
    "categories": []
   },
   {
-   "table": 8,
+   "table": 10,
    "row": 21,
    "name": "Medi-kit",
    "kind": "gear",
@@ -3055,7 +3475,7 @@
    "categories": []
   },
   {
-   "table": 8,
+   "table": 10,
    "row": 22,
    "name": "Micro-bead",
    "kind": "gear",
@@ -3070,7 +3490,7 @@
    "categories": []
   },
   {
-   "table": 8,
+   "table": 10,
    "row": 23,
    "name": "Monotask Servo-Skull",
    "kind": "gear",
@@ -3085,7 +3505,7 @@
    "categories": []
   },
   {
-   "table": 8,
+   "table": 10,
    "row": 24,
    "name": "Multicompass",
    "kind": "gear",
@@ -3100,7 +3520,7 @@
    "categories": []
   },
   {
-   "table": 8,
+   "table": 10,
    "row": 25,
    "name": "Multikey",
    "kind": "gear",
@@ -3115,7 +3535,7 @@
    "categories": []
   },
   {
-   "table": 8,
+   "table": 10,
    "row": 26,
    "name": "Null Rod",
    "kind": "gear",
@@ -3130,7 +3550,7 @@
    "categories": []
   },
   {
-   "table": 8,
+   "table": 10,
    "row": 27,
    "name": "Pict Recorder",
    "kind": "gear",
@@ -3145,7 +3565,7 @@
    "categories": []
   },
   {
-   "table": 8,
+   "table": 10,
    "row": 28,
    "name": "Psy Focus",
    "kind": "gear",
@@ -3160,7 +3580,7 @@
    "categories": []
   },
   {
-   "table": 8,
+   "table": 10,
    "row": 29,
    "name": "Regicide Set",
    "kind": "gear",
@@ -3175,7 +3595,7 @@
    "categories": []
   },
   {
-   "table": 8,
+   "table": 10,
    "row": 30,
    "name": "Screamer",
    "kind": "gear",
@@ -3190,7 +3610,7 @@
    "categories": []
   },
   {
-   "table": 8,
+   "table": 10,
    "row": 31,
    "name": "Signal Jammer",
    "kind": "gear",
@@ -3205,7 +3625,7 @@
    "categories": []
   },
   {
-   "table": 8,
+   "table": 10,
    "row": 32,
    "name": "Static Generator",
    "kind": "gear",
@@ -3220,7 +3640,7 @@
    "categories": []
   },
   {
-   "table": 8,
+   "table": 10,
    "row": 33,
    "name": "Stummer",
    "kind": "gear",
@@ -3235,7 +3655,7 @@
    "categories": []
   },
   {
-   "table": 8,
+   "table": 10,
    "row": 34,
    "name": "Vox-caster",
    "kind": "gear",
@@ -3250,7 +3670,7 @@
    "categories": []
   },
   {
-   "table": 8,
+   "table": 10,
    "row": 35,
    "name": "Writing Kit",
    "kind": "gear",
@@ -3265,7 +3685,7 @@
    "categories": []
   },
   {
-   "table": 9,
+   "table": 11,
    "row": 0,
    "name": "Augur Array",
    "kind": "gear",
@@ -3280,7 +3700,7 @@
    "categories": []
   },
   {
-   "table": 9,
+   "table": 11,
    "row": 1,
    "name": "Autosanguine†",
    "kind": "gear",
@@ -3295,7 +3715,7 @@
    "categories": []
   },
   {
-   "table": 9,
+   "table": 11,
    "row": 2,
    "name": "Baleful Eye",
    "kind": "gear",
@@ -3310,7 +3730,7 @@
    "categories": []
   },
   {
-   "table": 9,
+   "table": 11,
    "row": 3,
    "name": "Bionic Arm",
    "kind": "gear",
@@ -3325,7 +3745,7 @@
    "categories": []
   },
   {
-   "table": 9,
+   "table": 11,
    "row": 4,
    "name": "Bionic Legs",
    "kind": "gear",
@@ -3340,7 +3760,7 @@
    "categories": []
   },
   {
-   "table": 9,
+   "table": 11,
    "row": 5,
    "name": "Bionic Respiratory System",
    "kind": "gear",
@@ -3355,7 +3775,7 @@
    "categories": []
   },
   {
-   "table": 9,
+   "table": 11,
    "row": 6,
    "name": "Bionic Heart",
    "kind": "gear",
@@ -3370,7 +3790,7 @@
    "categories": []
   },
   {
-   "table": 9,
+   "table": 11,
    "row": 7,
    "name": "Bionic Senses",
    "kind": "gear",
@@ -3385,7 +3805,7 @@
    "categories": []
   },
   {
-   "table": 9,
+   "table": 11,
    "row": 8,
    "name": "Calculus Logi Upgrade",
    "kind": "gear",
@@ -3400,7 +3820,7 @@
    "categories": []
   },
   {
-   "table": 9,
+   "table": 11,
    "row": 9,
    "name": "Cerebral Implants",
    "kind": "gear",
@@ -3415,7 +3835,7 @@
    "categories": []
   },
   {
-   "table": 9,
+   "table": 11,
    "row": 10,
    "name": "Cranial Armour",
    "kind": "gear",
@@ -3430,7 +3850,7 @@
    "categories": []
   },
   {
-   "table": 9,
+   "table": 11,
    "row": 11,
    "name": "Ferric Lure Implants†",
    "kind": "gear",
@@ -3445,7 +3865,7 @@
    "categories": []
   },
   {
-   "table": 9,
+   "table": 11,
    "row": 12,
    "name": "Interface Port",
    "kind": "gear",
@@ -3460,7 +3880,7 @@
    "categories": []
   },
   {
-   "table": 9,
+   "table": 11,
    "row": 13,
    "name": "Internal Reservoir",
    "kind": "gear",
@@ -3475,7 +3895,7 @@
    "categories": []
   },
   {
-   "table": 9,
+   "table": 11,
    "row": 14,
    "name": "Locator Matrix",
    "kind": "gear",
@@ -3490,7 +3910,7 @@
    "categories": []
   },
   {
-   "table": 9,
+   "table": 11,
    "row": 15,
    "name": "Luminen Capacitor†",
    "kind": "gear",
@@ -3505,7 +3925,7 @@
    "categories": []
   },
   {
-   "table": 9,
+   "table": 11,
    "row": 16,
    "name": "Maglev Coils†",
    "kind": "gear",
@@ -3520,7 +3940,7 @@
    "categories": []
   },
   {
-   "table": 9,
+   "table": 11,
    "row": 17,
    "name": "Mechadendrite†",
    "kind": "gear",
@@ -3535,7 +3955,7 @@
    "categories": []
   },
   {
-   "table": 9,
+   "table": 11,
    "row": 18,
    "name": "Memorance Implant",
    "kind": "gear",
@@ -3550,7 +3970,7 @@
    "categories": []
   },
   {
-   "table": 9,
+   "table": 11,
    "row": 19,
    "name": "Mind Impulse Unit",
    "kind": "gear",
@@ -3565,7 +3985,7 @@
    "categories": []
   },
   {
-   "table": 9,
+   "table": 11,
    "row": 20,
    "name": "MIU Weapon Interface",
    "kind": "gear",
@@ -3580,7 +4000,7 @@
    "categories": []
   },
   {
-   "table": 9,
+   "table": 11,
    "row": 21,
    "name": "Respiratory Filter Implant",
    "kind": "gear",
@@ -3595,7 +4015,7 @@
    "categories": []
   },
   {
-   "table": 9,
+   "table": 11,
    "row": 22,
    "name": "Scribe-tines",
    "kind": "gear",
@@ -3610,7 +4030,7 @@
    "categories": []
   },
   {
-   "table": 9,
+   "table": 11,
    "row": 23,
    "name": "Subskin Armour",
    "kind": "gear",
@@ -3625,7 +4045,7 @@
    "categories": []
   },
   {
-   "table": 9,
+   "table": 11,
    "row": 24,
    "name": "Synthmuscle",
    "kind": "gear",
@@ -3640,7 +4060,7 @@
    "categories": []
   },
   {
-   "table": 9,
+   "table": 11,
    "row": 25,
    "name": "Vocal Implant",
    "kind": "gear",
@@ -3655,7 +4075,7 @@
    "categories": []
   },
   {
-   "table": 9,
+   "table": 11,
    "row": 26,
    "name": "Volitor Implant",
    "kind": "gear",

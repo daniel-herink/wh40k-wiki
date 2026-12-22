@@ -3,12 +3,11 @@ title: "Xeno Mesh"
 slug: xeno-mesh
 type: armour
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-22
 lines: [dh1, rt]
 tags: [armour, line-dh1, line-rt, no-description]
 sources:
   - "dh1/dh1-core-rulebook p146"
-  - "dh1/dh1-game-master-s-kit p41"
   - "rt/rt-corerulebook p139"
 ---
 
@@ -19,7 +18,6 @@ sources:
 | Source | Page | Locations | AP | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|
 | DH1 Core Rulebook | 146 | Arms, Body, Legs | 4 | 2 kg | 375 | Rare |
-| DH1 Game Master's Kit | 41 | Arms, Body, Legs | 4 | — | — | — |
 | RT Core Rulebook | 139 | Arms, Body, Legs | 3 | 2 kg | — | Rare |
 
 ## Description

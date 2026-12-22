@@ -5694,29 +5694,21 @@ Filled with promethium and other highly flammable agents, inferno shells ignite 
 
 ### Table 5–10: Ammunition
 
-NAME AVAILABILITY
+<!-- table: gear (structured; see tables/*-tables.json) -->
 
-Amputator Shells Extremely Rare
-
-Bleeder Rounds Rare
-
-Dumdum Bullets Scarce
-
-Expander Rounds Scarce
-
-Explosive Arrows/Quarrels Scarce
-
-Hot-Shot Charge Packs Scarce
-
-Inferno Shells Rare
-
-Man-Stopper Bullets Scarce
-
-Scrambler Rounds Rare
-
-Tempest Bolt Shells Near Unique
-
-Tox Rounds Scarce
+| Name | Availability |
+|---|---|
+| Amputator Shells | Extremely Rare |
+| Bleeder Rounds | Rare |
+| Dumdum Bullets | Scarce |
+| Expander Rounds | Scarce |
+| Explosive Arrows/Quarrels | Scarce |
+| Hot-Shot Charge Packs | Scarce |
+| Inferno Shells | Rare |
+| Man-Stopper Bullets | Scarce |
+| Scrambler Rounds | Rare |
+| Tempest Bolt Shells | Near Unique |
+| Tox Rounds | Scarce |
 
 #### man-stoPPer bullets
 
@@ -5902,41 +5894,29 @@ While this outerwear vest offers no additional protection, it does include numer
 
 ### Table 5–14: Clothing and Personal Gear
 
-NAME WEIGHT AVAILABILITY
+<!-- table: gear (structured; see tables/*-tables.json) -->
+
+| Name | Wt | Availability |
+|---|---|---|
+| Backpack | 2 kg | Abundant |
+| Chameleoline Cloak | 0.5 kg | Rare |
+| Chrono | 0 kg | Plentiful |
+| Clothing | 2 kg | Abundant |
+| Combat Vest | 2 kg | Scarce |
+| Concealed Holster | 1 kg | Average |
+| Deadspace Earpiece | — | Very Rare |
+| Explosive Collar | 3 kg | Scarce |
+| Filtration Plugs | — | Common |
+| Photo-Visors/Contacts | 0.5 kg | Scarce |
+| Preysense Goggles | 0.5 kg | Very Rare |
+| Rebreather | 1 kg | Scarce |
+| Recoil Glove | 0.5 kg | Rare |
+| Respirator/Gas Mask | 0.5 kg | Average |
+| Survival Suit | — | Average |
+| Synskin | 2 kg | Very Rare |
+| Void Suit | 8 kg | Scarce |
 
 Backpack 2 kg Abundant
-
-Chameleoline Cloak 0.5 kg Rare
-
-Chrono 0 kg Plentiful
-
-Clothing 2 kg Abundant
-
-Combat Vest 2 kg Scarce
-
-Concealed Holster 1 kg Average
-
-Deadspace Earpiece — Very Rare
-
-Explosive Collar 3 kg Scarce
-
-Filtration Plugs — Common
-
-Photo-Visors/Contacts 0.5 kg Scarce
-
-Preysense Goggles 0.5 kg Very Rare
-
-Rebreather 1 kg Scarce
-
-Recoil Glove 0.5 kg Rare
-
-Respirator/Gas Mask 0.5 kg Average
-
-Survival Suit — Average
-
-Synskin 2 kg Very Rare
-
-Void Suit 8 kg Scarce
 
 #### ConCealed holster
 

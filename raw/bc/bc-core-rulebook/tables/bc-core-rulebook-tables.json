@@ -2668,6 +2668,463 @@
    }
   },
   {
+   "page": 170,
+   "kind": "gear",
+   "title": "Table 5–7: Weapon Upgrades",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Upgrades"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Belt Feed",
+      "Upgrades": "Any Bolt or Solid Projectile weapon"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Censer Attachment",
+      "Upgrades": "Any Two-handed Melee weapon"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Duellist’s Grip",
+      "Upgrades": "Any Balanced Melee weapon"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Extended Magazine",
+      "Upgrades": "Any Pistol or Basic weapon"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Fire Selector",
+      "Upgrades": "Any Weapon with a clip size of 2+ and the ability to take multiple ammo types"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Mag-lock Holster/Scabbard",
+      "Upgrades": "Any Pistol, Basic, Thrown, or Melee weapon"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Melee Attachment",
+      "Upgrades": "Any Basic weapon"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Mono",
+      "Upgrades": "Any Melee weapon"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Photo Sight",
+      "Upgrades": "Any Ranged weapon"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Pistol Grip",
+      "Upgrades": "Any Basic weapon"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Recoil Baffling",
+      "Upgrades": "Any weapon with a Full Auto rate of fire"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Red Dot Laser Sight",
+      "Upgrades": "Any Pistol or Basic weapon"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Silencer",
+      "Upgrades": "Any Pistol or Basic weapon"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Spread Limiter",
+      "Upgrades": "Any weapon with a Semi- or Full Auto rate of fire, or the Scatter Quality"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Storm Field",
+      "Upgrades": "Any weapon with the Power Field Quality"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Suspensor",
+      "Upgrades": "Any Heavy weapon"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Telescopic Sight",
+      "Upgrades": "Any ranged weapon"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Venom Drip",
+      "Upgrades": "Any bladed Primary or Chain weapon"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": [],
+   "zone": {
+    "x0": 292.4,
+    "x1": 506.3,
+    "baselines": [
+     53.0,
+     67.5,
+     79.5,
+     85.5,
+     90.5,
+     102.5,
+     114.0,
+     126.0,
+     138.0,
+     148.0,
+     169.5,
+     179.5,
+     191.5,
+     203.5,
+     215.0,
+     227.0,
+     239.0,
+     244.0,
+     260.5,
+     272.5,
+     294.5,
+     304.0,
+     316.0,
+     321.0,
+     326.0,
+     338.0,
+     350.0,
+     362.0
+    ]
+   }
+  },
+  {
+   "page": 172,
+   "kind": "gear",
+   "title": "Table 5–8: Weapon Downgrades",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Upgrades"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Ammo Glutton",
+      "Upgrades": "Any weapon"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Cursed Metal",
+      "Upgrades": "Any weapon"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Feral Manufacture",
+      "Upgrades": "Any ranged weapon"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Fiendish Recoil",
+      "Upgrades": "Any weapon with a Full Auto rate of fire"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Homemade Rounds",
+      "Upgrades": "Any Bolt or Solid Projectile weapon"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Noxious Discharge",
+      "Upgrades": "Any ranged weapon"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Overloaded Frame",
+      "Upgrades": "Any Basic weapon"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Scavenged",
+      "Upgrades": "Any weapon"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Single Shot",
+      "Upgrades": "Any weapon with a Full or Semi Auto rate of fire"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Slow Recharge",
+      "Upgrades": "Any Las or Melta weapon"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": [],
+   "zone": {
+    "x0": 292.4,
+    "x1": 504.0,
+    "baselines": [
+     53.0,
+     67.5,
+     79.5,
+     91.5,
+     103.5,
+     115.5,
+     121.0,
+     138.0,
+     143.0,
+     148.0,
+     159.5,
+     171.5,
+     183.5,
+     195.5,
+     200.0,
+     217.0
+    ]
+   }
+  },
+  {
+   "page": 173,
+   "header": [
+    "Name",
+    "Upgrades",
+    "Availability"
+   ],
+   "kind": "gear",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Amputator Shells",
+      "Upgrades": "Hand Cannons, Shotguns (any type), Stub Revolvers, Stub Automatics",
+      "Availability": "Scarce"
+     },
+     "section": "Ammunition",
+     "y": 93.5
+    },
+    {
+     "cells": {
+      "Name": "Barbed Rounds",
+      "Upgrades": "Any Solid Projectile weapon",
+      "Availability": "Scarce"
+     },
+     "section": "Ammunition",
+     "y": 125.0
+    },
+    {
+     "cells": {
+      "Name": "Dumdum Bullets",
+      "Upgrades": "Any Solid Projectile weapon",
+      "Availability": "Average"
+     },
+     "section": "Ammunition",
+     "y": 146.5
+    },
+    {
+     "cells": {
+      "Name": "Explosive Arrows",
+      "Upgrades": "Bow, Crossbow",
+      "Availability": "Scarce"
+     },
+     "section": "Ammunition",
+     "y": 163.0
+    },
+    {
+     "cells": {
+      "Name": "Hellfire Bolt Rounds",
+      "Upgrades": "Any Bolt weapon",
+      "Availability": "Very Rare"
+     },
+     "section": "Ammunition",
+     "y": 179.5
+    },
+    {
+     "cells": {
+      "Name": "High-grade Promethium",
+      "Upgrades": "Any Flame weapon",
+      "Availability": "Scarce"
+     },
+     "section": "Ammunition",
+     "y": 201.5
+    },
+    {
+     "cells": {
+      "Name": "Hot-shot Charge Pack",
+      "Upgrades": "Any Las Pistol or Basic weapon",
+      "Availability": "Average"
+     },
+     "section": "Ammunition",
+     "y": 223.0
+    },
+    {
+     "cells": {
+      "Name": "Inferno Shells",
+      "Upgrades": "Any Solid Projectile Pistol or Basic weapon",
+      "Availability": "Scarce"
+     },
+     "section": "Ammunition",
+     "y": 244.5
+    },
+    {
+     "cells": {
+      "Name": "Man-Stopper Bullets",
+      "Upgrades": "Any Solid Projectile Pistol or Basic weapon",
+      "Availability": "Scarce"
+     },
+     "section": "Ammunition",
+     "y": 266.0
+    },
+    {
+     "cells": {
+      "Name": "Metal Storm Rounds",
+      "Upgrades": "Any Bolt weapon",
+      "Availability": "Very Rare"
+     },
+     "section": "Ammunition",
+     "y": 287.5
+    },
+    {
+     "cells": {
+      "Name": "Purified Plasma",
+      "Upgrades": "Any Plasma weapon",
+      "Availability": "Very Rare"
+     },
+     "section": "Ammunition",
+     "y": 304.0
+    },
+    {
+     "cells": {
+      "Name": "Stalker Bolt Rounds",
+      "Upgrades": "Any Bolt weapon",
+      "Availability": "Very Rare"
+     },
+     "section": "Ammunition",
+     "y": 321.0
+    },
+    {
+     "cells": {
+      "Name": "Tox Rounds",
+      "Upgrades": "Any Solid Projectile Pistol or Basic weapon",
+      "Availability": "Average"
+     },
+     "section": "Ammunition",
+     "y": 342.0
+    }
+   ],
+   "header_x": [
+    347.4,
+    419.0,
+    508.8
+   ],
+   "y": 67.0,
+   "zone": {
+    "x0": 339.4,
+    "x1": 603.8,
+    "baselines": [
+     58.0,
+     67.0,
+     78.5,
+     88.5,
+     93.5,
+     98.5,
+     108.0,
+     120.0,
+     125.0,
+     129.5,
+     141.5,
+     146.5,
+     151.0,
+     163.0,
+     175.0,
+     179.5,
+     184.5,
+     196.5,
+     201.5,
+     206.0,
+     218.0,
+     223.0,
+     227.5,
+     239.5,
+     244.5,
+     249.5,
+     261.5,
+     266.0,
+     271.0,
+     282.5,
+     287.5,
+     292.5,
+     304.0,
+     315.0,
+     321.0,
+     325.5,
+     337.5,
+     342.0,
+     347.0
+    ]
+   }
+  },
+  {
    "page": 175,
    "header": [
     "Name",
@@ -3449,6 +3906,202 @@
    }
   },
   {
+   "page": 184,
+   "header": [
+    "Name",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "gear",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Alcohol†",
+      "Wt": "0.5 kg",
+      "Availability": "Common (Poor), Average (Common) Scarce (Good)"
+     },
+     "section": null,
+     "y": 86.0
+    },
+    {
+     "cells": {
+      "Name": "Blue Fire†",
+      "Wt": "—",
+      "Availability": "Extremely Rare"
+     },
+     "section": null,
+     "y": 103.5
+    },
+    {
+     "cells": {
+      "Name": "D-dust†",
+      "Wt": "—",
+      "Availability": "Unique"
+     },
+     "section": null,
+     "y": 115.0
+    },
+    {
+     "cells": {
+      "Name": "De-Tox",
+      "Wt": "—",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 127.0
+    },
+    {
+     "cells": {
+      "Name": "Frenzon†",
+      "Wt": "—",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 138.5
+    },
+    {
+     "cells": {
+      "Name": "Lho Sticks†",
+      "Wt": "—",
+      "Availability": "Common"
+     },
+     "section": null,
+     "y": 150.5
+    },
+    {
+     "cells": {
+      "Name": "Ligature Oils",
+      "Wt": "—",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 162.5
+    },
+    {
+     "cells": {
+      "Name": "Mortis†",
+      "Wt": "—",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 174.0
+    },
+    {
+     "cells": {
+      "Name": "Obscura†",
+      "Wt": "—",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 186.0
+    },
+    {
+     "cells": {
+      "Name": "Plas",
+      "Wt": "—",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 198.0
+    },
+    {
+     "cells": {
+      "Name": "Recaf",
+      "Wt": "—",
+      "Availability": "Abundant"
+     },
+     "section": null,
+     "y": 209.5
+    },
+    {
+     "cells": {
+      "Name": "Rez†",
+      "Wt": "—",
+      "Availability": "Extremely Rare"
+     },
+     "section": null,
+     "y": 221.5
+    },
+    {
+     "cells": {
+      "Name": "Rose†",
+      "Wt": "—",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 233.5
+    },
+    {
+     "cells": {
+      "Name": "Scab†",
+      "Wt": "—",
+      "Availability": "Extremely Rare"
+     },
+     "section": null,
+     "y": 245.0
+    },
+    {
+     "cells": {
+      "Name": "Slaught†",
+      "Wt": "—",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 257.0
+    },
+    {
+     "cells": {
+      "Name": "Spur†",
+      "Wt": "—",
+      "Availability": "Average"
+     },
+     "section": null,
+     "y": 269.0
+    },
+    {
+     "cells": {
+      "Name": "Stimm†",
+      "Wt": "—",
+      "Availability": "Average"
+     },
+     "section": null,
+     "y": 280.5
+    }
+   ],
+   "header_x": [
+    48.4,
+    105.5,
+    145.2
+   ],
+   "y": 67.5,
+   "zone": {
+    "x0": 40.4,
+    "x1": 270.8,
+    "baselines": [
+     67.5,
+     79.5,
+     86.0,
+     91.5,
+     103.5,
+     115.0,
+     127.0,
+     138.5,
+     150.5,
+     162.5,
+     174.0,
+     186.0,
+     198.0,
+     209.5,
+     221.5,
+     233.5,
+     245.0,
+     257.0,
+     269.0,
+     280.5
+    ]
+   }
+  },
+  {
    "page": 187,
    "header": [
     "Name",
@@ -3799,6 +4452,382 @@
      435.5,
      447.5,
      459.5
+    ]
+   }
+  },
+  {
+   "page": 189,
+   "header": [
+    "Name",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "gear",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Combat Webbing Harness",
+      "Wt": "1 kg",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 79.5
+    },
+    {
+     "cells": {
+      "Name": "Grav Chute",
+      "Wt": "15 kg",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 91.5
+    },
+    {
+     "cells": {
+      "Name": "Helmet Augmentations",
+      "Wt": "1 kg",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 103.5
+    },
+    {
+     "cells": {
+      "Name": "Jump Pack",
+      "Wt": "25 kg",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 115.5
+    },
+    {
+     "cells": {
+      "Name": "Melta-bomb",
+      "Wt": "12 kg",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 127.5
+    },
+    {
+     "cells": {
+      "Name": "Psychic Hood",
+      "Wt": "2 kg",
+      "Availability": "Extremely Rare"
+     },
+     "section": null,
+     "y": 139.5
+    }
+   ],
+   "header_x": [
+    99.4,
+    202.4,
+    240.6
+   ],
+   "y": 67.5,
+   "zone": {
+    "x0": 91.4,
+    "x1": 322.0,
+    "baselines": [
+     67.5,
+     79.5,
+     91.5,
+     103.5,
+     115.5,
+     127.5,
+     139.5
+    ]
+   }
+  },
+  {
+   "page": 193,
+   "header": [
+    "Name",
+    "Availability"
+   ],
+   "kind": "gear",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Ballistic Mechadendrite",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 79.5
+    },
+    {
+     "cells": {
+      "Name": "Bionic Arm",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 91.5
+    },
+    {
+     "cells": {
+      "Name": "Bionic Legs/Locomotion",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 103.5
+    },
+    {
+     "cells": {
+      "Name": "Bionic Respiratory System",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 115.5
+    },
+    {
+     "cells": {
+      "Name": "Black Blood",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 127.5
+    },
+    {
+     "cells": {
+      "Name": "Blade-tines",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 139.5
+    },
+    {
+     "cells": {
+      "Name": "Cerebral Implants",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 151.5
+    },
+    {
+     "cells": {
+      "Name": "Chem Injector",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 163.5
+    },
+    {
+     "cells": {
+      "Name": "Cranial Armour",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 175.0
+    },
+    {
+     "cells": {
+      "Name": "Cybernetic Senses",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 187.0
+    },
+    {
+     "cells": {
+      "Name": "Embedded Auspex",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 199.0
+    },
+    {
+     "cells": {
+      "Name": "Flesh Replenishment",
+      "Availability": "Extremely Rare"
+     },
+     "section": null,
+     "y": 210.5
+    },
+    {
+     "cells": {
+      "Name": "Ferric Lure Implants",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 222.5
+    },
+    {
+     "cells": {
+      "Name": "Luminen Capacitor",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 234.5
+    },
+    {
+     "cells": {
+      "Name": "Interface Port",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 246.0
+    },
+    {
+     "cells": {
+      "Name": "Internal Reservoir",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 258.0
+    },
+    {
+     "cells": {
+      "Name": "Servo-Arm",
+      "Availability": "Extremely Rare"
+     },
+     "section": null,
+     "y": 270.0
+    },
+    {
+     "cells": {
+      "Name": "Maglev Coils",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 282.0
+    },
+    {
+     "cells": {
+      "Name": "Manipulator Mechadendrite",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 293.5
+    },
+    {
+     "cells": {
+      "Name": "Mechanicus Assimilation",
+      "Availability": "Extremely Rare"
+     },
+     "section": null,
+     "y": 305.5
+    },
+    {
+     "cells": {
+      "Name": "Medicae/Torture Mechadendrite",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 317.5
+    },
+    {
+     "cells": {
+      "Name": "Mind Impulse Unit (MIU)",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 329.0
+    },
+    {
+     "cells": {
+      "Name": "Nerve Induction Tines",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 341.0
+    },
+    {
+     "cells": {
+      "Name": "Optical Mechadendrite",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 353.0
+    },
+    {
+     "cells": {
+      "Name": "Pheromone Generator",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 364.5
+    },
+    {
+     "cells": {
+      "Name": "Respiratory Implant",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 376.5
+    },
+    {
+     "cells": {
+      "Name": "Skeletal Petrifaction",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 388.5
+    },
+    {
+     "cells": {
+      "Name": "Synthmuscle",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 400.0
+    },
+    {
+     "cells": {
+      "Name": "Tox Nails",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 412.0
+    },
+    {
+     "cells": {
+      "Name": "Utility Mechadendrite",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 424.0
+    }
+   ],
+   "header_x": [
+    99.4,
+    243.0
+   ],
+   "y": 67.5,
+   "zone": {
+    "x0": 91.4,
+    "x1": 322.0,
+    "baselines": [
+     67.5,
+     79.5,
+     91.5,
+     103.5,
+     115.5,
+     127.5,
+     139.5,
+     151.5,
+     163.5,
+     175.0,
+     187.0,
+     199.0,
+     210.5,
+     222.5,
+     234.5,
+     246.0,
+     258.0,
+     270.0,
+     282.0,
+     293.5,
+     305.5,
+     317.5,
+     329.0,
+     341.0,
+     353.0,
+     364.5,
+     376.5,
+     388.5,
+     400.0,
+     412.0,
+     424.0
     ]
    }
   },

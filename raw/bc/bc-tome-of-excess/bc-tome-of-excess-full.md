@@ -1073,19 +1073,14 @@ A Needle of Desire is a Daemon Weapon with a Willpower of 62 and a Binding Stren
 
 Table 2-3: Special Ammunition
 
-Name Can Upgrade Availability
+<!-- table: gear (structured; see tables/*-tables.json) -->
 
-Assault Shotguns, Legion Shotguns, Shotguns
+| Name | Upgrades | Availability |
+|---|---|---|
+| Glittershells | Assault Shotguns, Legion Shotguns, Shotguns | Extremely Rare† |
+| Scatterscream Rounds | Assault Shotguns, Legion Shotguns, Shotguns | Very Rare |
 
-Glittershells
-
-Extremely Rare†
-
-Assault Shotguns, Legion Shotguns, Shotguns
-
-Scatterscream Rounds
-
-Very Rare
+†Rare within the Ragged Helix
 
 †Rare within the Ragged Helix
 
@@ -1113,17 +1108,14 @@ Glittershells reduce Damage to 1d10, but grant the Hallucinogenic (2) Weapon Qua
 
 Table 2-4: Armour & Weapon Upgrades
 
-Name Upgrade Type Wt Availability
+<!-- table: gear (structured; see tables/*-tables.json) -->
 
-Any non-Exotic Pain Vents +4 kg Extremely Rare ranged weapon
-
-Robes of Torment
-
-Any type +6 kg Rare of armour
-
-Sonic Power Armour +1kg Near Unique Shrieker
-
-Any ranged Soul Sight +1 kg Extremely Rare weapon
+| Name | Upgrades | Wt | Availability |
+|---|---|---|---|
+| Pain Vents | Any non-Exotic ranged weapon | +4 kg | Extremely Rare |
+| Robes of Torment | Any type of armour | +6 kg | Rare |
+| Sonic Shrieker | Power Armour | +1kg | Near Unique |
+| Soul Sight | Any ranged weapon | +1 kg | Extremely Rare |
 
 #### Scatterscream Rounds
 

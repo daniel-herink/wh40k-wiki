@@ -5,6 +5,36 @@
   {
    "table": 0,
    "row": 0,
+   "name": "Divination Focus (Lesser)",
+   "kind": "gear",
+   "table_page": 49,
+   "section": null,
+   "match": "linked",
+   "chapter": 2,
+   "categories": [],
+   "page": 49,
+   "heading": "New Equipment: Divination Foci",
+   "text": "The diviner’s arts are strange and esoteric, even in comparison with many other psychic disciplines, a factor not aided by the tendency of the Psyker’s mind to filter the Warp’s revelations through convoluted dreamlike visions, allegory, symbolic representation and subconscious imagery. As a result frequent misinterpretation and obscurity are continued risks even for the most potent Psykers. In order to counteract this and attempt to reach a clarity of vision, since ancient times diviners have used special foci to try and give form and constancy to their divinations. In the Imperium the most widespread of these is the Emperor’s Tarot, a sacred deck of symbolic pictographic cards with labyrinthine levels of meaning believed by some not only to be blessed but indeed to reveal the God-Emperor’s own mind to his chosen people. Aside from the Tarot, there are many other regional and traditional methods, from the carved human knuckle bones favoured on Iocanthos by the Death Singers, to the interpretations of vapour patterns of secret coolant mixes boiling away in frozen zero gravity favoured by many void mystics on the great Chartist vessels. Whatever their shape a divination foci takes, it can be placed into one of two types, a lesser one which may be hand crafted by the diviner themselves and imbued with resonance or even sold commercially by certain dealers in the esoteric, and those of greater provenance and history, sacred items made either from arcane materials such as the psychoactive Wraithbone of the Eldar or Fra’al night shards, saint’s relics or the tools of diviners of legend. When any divination psychic power is used by the psyker using the special focus (this requires at least a single full action), a bonus is given to Invocation and Perception-based Tests made to interpret the results. For a lesser divination focus, this bonus is +10; for a greater one, the bonus is +20.",
+   "chars": 1911
+  },
+  {
+   "table": 0,
+   "row": 1,
+   "name": "Divination Focus (Greater)",
+   "kind": "gear",
+   "table_page": 49,
+   "section": null,
+   "match": "linked",
+   "chapter": 2,
+   "categories": [],
+   "page": 49,
+   "heading": "New Equipment: Divination Foci",
+   "text": "The diviner’s arts are strange and esoteric, even in comparison with many other psychic disciplines, a factor not aided by the tendency of the Psyker’s mind to filter the Warp’s revelations through convoluted dreamlike visions, allegory, symbolic representation and subconscious imagery. As a result frequent misinterpretation and obscurity are continued risks even for the most potent Psykers. In order to counteract this and attempt to reach a clarity of vision, since ancient times diviners have used special foci to try and give form and constancy to their divinations. In the Imperium the most widespread of these is the Emperor’s Tarot, a sacred deck of symbolic pictographic cards with labyrinthine levels of meaning believed by some not only to be blessed but indeed to reveal the God-Emperor’s own mind to his chosen people. Aside from the Tarot, there are many other regional and traditional methods, from the carved human knuckle bones favoured on Iocanthos by the Death Singers, to the interpretations of vapour patterns of secret coolant mixes boiling away in frozen zero gravity favoured by many void mystics on the great Chartist vessels. Whatever their shape a divination foci takes, it can be placed into one of two types, a lesser one which may be hand crafted by the diviner themselves and imbued with resonance or even sold commercially by certain dealers in the esoteric, and those of greater provenance and history, sacred items made either from arcane materials such as the psychoactive Wraithbone of the Eldar or Fra’al night shards, saint’s relics or the tools of diviners of legend. When any divination psychic power is used by the psyker using the special focus (this requires at least a single full action), a bonus is given to Invocation and Perception-based Tests made to interpret the results. For a lesser divination focus, this bonus is +10; for a greater one, the bonus is +20.",
+   "chars": 1911
+  },
+  {
+   "table": 1,
+   "row": 0,
    "name": "Haywire Rifle",
    "kind": "weapon-ranged",
    "table_page": 153,
@@ -18,7 +48,7 @@
    "categories": []
   },
   {
-   "table": 0,
+   "table": 1,
    "row": 1,
    "name": "Snare Gun",
    "kind": "weapon-ranged",
@@ -33,7 +63,7 @@
    "categories": []
   },
   {
-   "table": 1,
+   "table": 2,
    "row": 0,
    "name": "Garrotte",
    "kind": "weapon-thrown-or-grenade",
@@ -48,7 +78,7 @@
    "categories": []
   },
   {
-   "table": 1,
+   "table": 2,
    "row": 1,
    "name": "Sieve Blade",
    "kind": "weapon-thrown-or-grenade",
@@ -63,7 +93,7 @@
    "categories": []
   },
   {
-   "table": 1,
+   "table": 2,
    "row": 2,
    "name": "Shock Gauntlets",
    "kind": "weapon-thrown-or-grenade",
@@ -78,7 +108,67 @@
    "categories": []
   },
   {
-   "table": 2,
+   "table": 3,
+   "row": 0,
+   "name": "Cameleoline Combat Armour",
+   "kind": "armour",
+   "table_page": 155,
+   "section": "Locations",
+   "match": "exact",
+   "chapter": 4,
+   "page": 155,
+   "heading": "Cameleoline Combat Armour",
+   "text": "Typically only used by the Lathes’ Secutor Skitarii and select Ordo operatives, this armour combines the best traits of Light carapace armour with the masking effects of cameleoline technology. However, it only works against visual detection, making it a poor choice for advanced stealth requirements. The wearer gains the same effect as a cameleoline cloak, +20 to Concealment Tests and counting as if one Range bracket further away against ranged attacks if stationary.",
+   "chars": 471,
+   "categories": []
+  },
+  {
+   "table": 3,
+   "row": 1,
+   "name": "Mask Bodyglove",
+   "kind": "armour",
+   "table_page": 155,
+   "section": "Locations",
+   "match": "exact",
+   "chapter": 4,
+   "page": 155,
+   "heading": "Mask Bodyglove",
+   "text": "While visual masking will confound sentries and simple scans, often one’s own body heat will give you away to an auspex with thermal capability. The Mask Bodyglove uses a canister of liquid cooling agent that circulates through capillaries throughout the exterior of the garment, bringing the wearer’s heat signature level with the environment. As those who need such things often find themselves in harm’s way, it also has flak-cloth panels covering most vital areas. The mask bodyglove provides a +20 bonus to Concealment Tests when opposed by infrared sensors of creatures whose sight is based on heat.",
+   "chars": 605,
+   "categories": []
+  },
+  {
+   "table": 3,
+   "row": 2,
+   "name": "Blur Field",
+   "kind": "armour",
+   "table_page": 155,
+   "section": "Locations",
+   "match": "linked",
+   "chapter": 4,
+   "categories": [],
+   "page": 155,
+   "heading": "Blur Suit",
+   "text": "Some Xenologists call the Blur field “a poor imitation of an Eldar holofield”—usually moments before their apprehension by an Ordo hit squad. In truth, in an effort to mimic other technologies the Mechanicus created a unique effect. The effect does not hide so much as distort the user’s outline, rendering it difficult to focus upon or identify. The field has the added bonus that it causes a similar effect against electronic systems, foiling those that rely upon pattern recognition. The field generators require a standard power cell to",
+   "chars": 540
+  },
+  {
+   "table": 3,
+   "row": 3,
+   "name": "Shock Carapace",
+   "kind": "armour",
+   "table_page": 155,
+   "section": "Locations",
+   "match": "exact",
+   "chapter": 4,
+   "page": 155,
+   "heading": "Shock Carapace",
+   "text": "Used by the elite “White Hand” Arbites Riot Squads of Scintilla, these formidable suits of heavy carapace have a shock field integrated into their armoured plates, delivering an unwelcome surprise to those that strike them in close combat. Underhivers of Hive Sibellus refer to these suits as Spark Plates and sometimes wrap their hands in paper detritus in an attempt to counter its effects. Any successful hit to Shock Carapace with a conductive weapon—any close combat weapon not made of wood, ceramite or glass—results in a Toughness Test as if the attacker had been hit in the arm with a weapon with the Shocking quality.",
+   "chars": 626,
+   "categories": []
+  },
+  {
+   "table": 4,
    "row": 0,
    "name": "Privacy Field",
    "kind": "gear",
@@ -93,7 +183,7 @@
    "categories": []
   },
   {
-   "table": 2,
+   "table": 4,
    "row": 1,
    "name": "Line Ascender",
    "kind": "gear",
@@ -108,7 +198,7 @@
    "categories": []
   },
   {
-   "table": 2,
+   "table": 4,
    "row": 2,
    "name": "Spider Pads",
    "kind": "gear",
@@ -123,7 +213,7 @@
    "categories": []
   },
   {
-   "table": 2,
+   "table": 4,
    "row": 3,
    "name": "Gil Filter",
    "kind": "gear",
@@ -134,7 +224,7 @@
    "categories": []
   },
   {
-   "table": 2,
+   "table": 4,
    "row": 4,
    "name": "Holo Visor",
    "kind": "gear",
@@ -149,7 +239,7 @@
    "categories": []
   },
   {
-   "table": 2,
+   "table": 4,
    "row": 5,
    "name": "Vox Tracker",
    "kind": "gear",
@@ -164,7 +254,7 @@
    "categories": []
   },
   {
-   "table": 2,
+   "table": 4,
    "row": 6,
    "name": "Intrusion Spirit",
    "kind": "gear",
@@ -179,7 +269,7 @@
    "categories": []
   },
   {
-   "table": 2,
+   "table": 4,
    "row": 7,
    "name": "Tracking Device",
    "kind": "gear",
@@ -194,7 +284,7 @@
    "categories": []
   },
   {
-   "table": 2,
+   "table": 4,
    "row": 8,
    "name": "Vox Bug",
    "kind": "gear",
@@ -209,7 +299,7 @@
    "categories": []
   },
   {
-   "table": 2,
+   "table": 4,
    "row": 9,
    "name": "Pict Fly",
    "kind": "gear",
@@ -224,7 +314,7 @@
    "categories": []
   },
   {
-   "table": 3,
+   "table": 5,
    "row": 0,
    "name": "Binary Agents",
    "kind": "gear",
@@ -239,7 +329,7 @@
    "categories": []
   },
   {
-   "table": 3,
+   "table": 5,
    "row": 1,
    "name": "Explication Serum",
    "kind": "gear",
@@ -254,7 +344,7 @@
    "categories": []
   },
   {
-   "table": 3,
+   "table": 5,
    "row": 2,
    "name": "Lho",
    "kind": "gear",
@@ -269,7 +359,7 @@
    "categories": []
   },
   {
-   "table": 3,
+   "table": 5,
    "row": 3,
    "name": "Phetamote",
    "kind": "gear",
@@ -284,7 +374,7 @@
    "categories": []
   },
   {
-   "table": 4,
+   "table": 6,
    "row": 0,
    "name": "Anguish",
    "kind": "weapon-thrown-or-grenade",
@@ -299,7 +389,7 @@
    "categories": []
   },
   {
-   "table": 4,
+   "table": 6,
    "row": 1,
    "name": "Whisper of Delight",
    "kind": "weapon-thrown-or-grenade",
@@ -314,7 +404,7 @@
    "categories": []
   },
   {
-   "table": 4,
+   "table": 6,
    "row": 2,
    "name": "Gore Thirster",
    "kind": "weapon-thrown-or-grenade",
@@ -329,7 +419,7 @@
    "categories": []
   },
   {
-   "table": 4,
+   "table": 6,
    "row": 3,
    "name": "Lash of Bitterness",
    "kind": "weapon-thrown-or-grenade",
@@ -344,7 +434,7 @@
    "categories": []
   },
   {
-   "table": 4,
+   "table": 6,
    "row": 4,
    "name": "Mace of Judgement",
    "kind": "weapon-thrown-or-grenade",
@@ -359,7 +449,7 @@
    "categories": []
   },
   {
-   "table": 4,
+   "table": 6,
    "row": 5,
    "name": "Midnight",
    "kind": "weapon-thrown-or-grenade",
@@ -374,7 +464,7 @@
    "categories": []
   },
   {
-   "table": 4,
+   "table": 6,
    "row": 6,
    "name": "Rot Giver",
    "kind": "weapon-thrown-or-grenade",
@@ -389,7 +479,7 @@
    "categories": []
   },
   {
-   "table": 4,
+   "table": 6,
    "row": 7,
    "name": "Hesht",
    "kind": "weapon-thrown-or-grenade",
@@ -404,7 +494,7 @@
    "categories": []
   },
   {
-   "table": 4,
+   "table": 6,
    "row": 8,
    "name": "Sceptre of a Thousand Moons",
    "kind": "weapon-thrown-or-grenade",
@@ -419,7 +509,7 @@
    "categories": []
   },
   {
-   "table": 4,
+   "table": 6,
    "row": 9,
    "name": "Spear of Countless Eyes",
    "kind": "weapon-thrown-or-grenade",
@@ -434,7 +524,7 @@
    "categories": []
   },
   {
-   "table": 5,
+   "table": 7,
    "row": 0,
    "name": "Callophean Psy-Engine",
    "kind": "weapon-thrown-or-grenade",
@@ -449,7 +539,7 @@
    "categories": []
   },
   {
-   "table": 5,
+   "table": 7,
    "row": 1,
    "name": "Apostatic Matrix",
    "kind": "weapon-thrown-or-grenade",
@@ -464,7 +554,7 @@
    "categories": []
   },
   {
-   "table": 5,
+   "table": 7,
    "row": 2,
    "name": "Empyric Conduit Blade",
    "kind": "weapon-thrown-or-grenade",
@@ -479,7 +569,7 @@
    "categories": []
   },
   {
-   "table": 6,
+   "table": 8,
    "row": 0,
    "name": "Immateria Ward",
    "kind": "gear",
@@ -494,7 +584,7 @@
    "categories": []
   },
   {
-   "table": 6,
+   "table": 8,
    "row": 1,
    "name": "Malygrisian Bioforging",
    "kind": "gear",
@@ -509,7 +599,7 @@
    "categories": []
   },
   {
-   "table": 6,
+   "table": 8,
    "row": 2,
    "name": "Nephium (1 month supply)",
    "kind": "gear",
@@ -520,7 +610,7 @@
    "categories": []
   },
   {
-   "table": 6,
+   "table": 8,
    "row": 3,
    "name": "Murder-Cogitator",
    "kind": "gear",
@@ -535,7 +625,7 @@
    "categories": []
   },
   {
-   "table": 6,
+   "table": 8,
    "row": 4,
    "name": "Data-conduit cable (5m)",
    "kind": "gear",
@@ -546,7 +636,7 @@
    "categories": []
   },
   {
-   "table": 6,
+   "table": 8,
    "row": 5,
    "name": "Prognosticaon",
    "kind": "gear",
@@ -561,7 +651,7 @@
    "categories": []
   },
   {
-   "table": 6,
+   "table": 8,
    "row": 6,
    "name": "Fragment of the Tome of Ammicus Tole",
    "kind": "gear",
@@ -572,7 +662,7 @@
    "categories": []
   },
   {
-   "table": 6,
+   "table": 8,
    "row": 7,
    "name": "Speculum Umbrae",
    "kind": "gear",
@@ -590,7 +680,7 @@
    "categories": []
   },
   {
-   "table": 7,
+   "table": 9,
    "row": 0,
    "name": "Morgauth Burn Caster",
    "kind": "weapon-ranged",
@@ -605,7 +695,7 @@
    "categories": []
   },
   {
-   "table": 7,
+   "table": 9,
    "row": 1,
    "name": "Xenarch Death-Arc",
    "kind": "weapon-ranged",
@@ -620,7 +710,7 @@
    "categories": []
   },
   {
-   "table": 8,
+   "table": 10,
    "row": 0,
    "name": "Aether Lance",
    "kind": "weapon-ranged",
@@ -635,7 +725,7 @@
    "categories": []
   },
   {
-   "table": 8,
+   "table": 10,
    "row": 1,
    "name": "Draethri Pain Gauntlet",
    "kind": "weapon-ranged",
@@ -650,7 +740,7 @@
    "categories": []
   },
   {
-   "table": 8,
+   "table": 10,
    "row": 2,
    "name": "Scythian Fury Talon",
    "kind": "weapon-ranged",
@@ -665,7 +755,7 @@
    "categories": []
   },
   {
-   "table": 9,
+   "table": 11,
    "row": 0,
    "name": "Holo-Armour",
    "kind": "armour",
@@ -680,7 +770,7 @@
    "categories": []
   },
   {
-   "table": 9,
+   "table": 11,
    "row": 1,
    "name": "Mecronid Armour",
    "kind": "armour",
@@ -695,7 +785,7 @@
    "categories": []
   },
   {
-   "table": 10,
+   "table": 12,
    "row": 0,
    "name": "Ork Pulsa-Mine",
    "kind": "gear",
@@ -710,7 +800,7 @@
    "categories": []
   },
   {
-   "table": 10,
+   "table": 12,
    "row": 1,
    "name": "Q’Orl Mind Grub",
    "kind": "gear",
@@ -725,7 +815,7 @@
    "categories": []
   },
   {
-   "table": 10,
+   "table": 12,
    "row": 2,
    "name": "Transgenic Grafting",
    "kind": "gear",

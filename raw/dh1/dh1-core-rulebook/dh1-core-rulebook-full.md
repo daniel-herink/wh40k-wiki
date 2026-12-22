@@ -6988,7 +6988,30 @@ Without ammo a gun is just a glorified club. Presented here is a selection of am
 
 Table 5-11: Ammo
 
-Name Cost/Amount Availability Arrows/Quarrels 1/20 Common Shot 1/20 Common Bullets 1/20 Plentiful Shells 1/20 Common Charge Pack (pistol) 10/full clip Common Charge Pack (basic) 15/full clip Common Charge Pack (heavy) 30/full clip Rare Fuel (pistol) 8/full clip Scarce Fuel (basic) 10/full clip Scarce Bolt Shells 16/1 Rare Melta Canister (pistol) 20/full clip Very Rare Melta Canister (basic) 15/full clip Rare Plasma Flask (pistol) 24/full clip Rare Plasma Flask (basic) 18/full clip Rare Exotic 20/1 Very Rare Dumdum Bullets 5/6 Scarce Hot-Shot Charge 15/1 Scarce Inferno Shells 18/1 Rare Man-Stopper Bullets 5/6 Scarce
+<!-- table: gear (structured; see tables/*-tables.json) -->
+
+| Name | Cost | Availability |
+|---|---|---|
+| **Mono** |  |  |
+| Arrows/Quarrels | 1/20 | Common |
+| Shot | 1/20 | Common |
+| Bullets | 1/20 | Plentiful |
+| Shells | 1/20 | Common |
+| Charge Pack (pistol) | 10/full clip | Common |
+| Charge Pack (basic) | 15/full clip | Common |
+| Charge Pack (heavy) | 30/full clip | Rare |
+| Fuel (pistol) | 8/full clip | Scarce |
+| Fuel (basic) | 10/full clip | Scarce |
+| Bolt Shells | 16/1 | Rare |
+| Melta Canister (pistol) | 20/full clip | Very Rare |
+| Melta Canister (basic) | 15/full clip | Rare |
+| Plasma Flask (pistol) | 24/full clip | Rare |
+| Plasma Flask (basic) | 18/full clip | Rare |
+| Exotic | 20/1 | Very Rare |
+| Dumdum Bullets | 5/6 | Scarce |
+| Hot-Shot Charge | 15/1 | Scarce |
+| Inferno Shells | 18/1 | Rare |
+| Man-Stopper Bullets | 5/6 | Scarce |
 
 #### Arrows/Quarrels
 

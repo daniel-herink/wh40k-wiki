@@ -1449,13 +1449,21 @@ Crafted in a similar way to Night Cloaks (see page 140 in the Rogue TRadeR ruleb
 
 <!-- page 65 -->
 
-Table 2—17: Armour Upgrades
+<!-- table: gear (structured; see tables/*-tables.json) -->
 
-Name Wt. Availability Advanced Materials +0 Very Rare
-
-+ Weight of Concealed Weapon Special Weapon
-
-Deflective Construction +1 Scarce Impact Gel Cells +0.5 Rare Lathe-wrought X 1/2 Near-Unique Lumen-heraldry +0 Scarce Nightshroud Layer +2 Scarce Power Assisted +15 Very Rare Reflec Coating +0 Rare Servo-manipulators +1 Rare Tool Mount +0.1 Common
+| Name | Wt | Availability |
+|---|---|---|
+| Advanced Materials | +0 | Very Rare |
+| Concealed Weapon | + Weight of Weapon | Special |
+| Deflective Construction | +1 | Scarce |
+| Impact Gel Cells | +0.5 | Rare |
+| Lathe-wrought | X 1/2 | Near-Unique |
+| Lumen-heraldry | +0 | Scarce |
+| Nightshroud Layer | +2 | Scarce |
+| Power Assisted | +15 | Very Rare |
+| Reflec Coating | +0 | Rare |
+| Servo-manipulators | +1 | Rare |
+| Tool Mount | +0.1 | Common |
 
 thermal imaging. Attempts have been made to combine this technology with power armour, but the immense amounts of heat the armour generates swiftly renders the suit impossible to wear if it cannot be released. Effect: Armour with this upgrade grants the user a +30 bonus to Concealment Tests when in the dark, even when there is no applicable terrain. The heat contained within the armour means that it swiftly becomes unbearable to wear, forcing the wearer to pass a Challenging (+0) Toughness Test or suffer a level of fatigue for every hour of heavy exertion. Upgrades: Any suit of armour that covers all locations, with the exception of Power Armour.
 
@@ -1493,7 +1501,24 @@ Using the forbidden artifice of Stryxis-tech adapted for human use, the lenses o
 
 Table 2—18: Gear and Tools
 
-Name Wt. Availability Aetherscrye Goggles 1 Near Unique Beast Cage (Average) 50 Common Beast Cage (Hulking) 100 Scarce Beast Cage (Enormous) 200 Rare Beast Cage (Massive) 400 Rare Eldar Grav-platform 20 Unique Elseways Charts 1 Extremely Rare Occlusive Vault 15 Near-Unique Prognosticator 150 Extremely Rare Voidbait (Augur) 40 Rare Voidbait (Warp) 75 Extremely Rare
+<!-- table: gear (structured; see tables/*-tables.json) -->
+
+| Name | Wt | Availability |
+|---|---|---|
+| **this function in any other situation.** |  |  |
+| Aetherscrye Goggles | 1 | Near Unique |
+| Beast Cage (Average) | 50 | Common |
+| Beast Cage (Hulking) | 100 | Scarce |
+| Beast Cage (Enormous) | 200 | Rare |
+| Beast Cage (Massive) | 400 | Rare |
+| Eldar Grav-platform | 20 | Unique |
+| Elseways Charts | 1 | Extremely Rare |
+| Occlusive Vault | 15 | Near-Unique |
+| Prognosticator | 150 | Extremely Rare |
+| Voidbait (Augur) | 40 | Rare |
+| Voidbait (Warp) | 75 | Extremely Rare |
+
+Aetherscrye Goggles 1 Near Unique
 
 Daemonic Trait, however, he sees some measure of their true, terrifying form, and automatically gains 1d10 Insanity and 1d5 Corruption Points (this penalty only applies the first time he sees a particular creature). This item can only be obtained at Good Craftsmanship, as each must be hand-built and is a work of art.
 

@@ -12,7 +12,6 @@ sources:
   - "bc/bc-core-rulebook p156"
   - "ow/ow-core-rulebook p176"
   - "ow/ow-hammer-of-the-emperor p115"
-  - "ow/ow-game-master-s-kit p37"
   - "dh2/dh2-core-rulebook p153"
 aliases: ["Grenade Launcher (Mezoa)", "Grenade Launcher (Voss)", "Voss Automatic Grenade Launcher"]
 ---
@@ -40,7 +39,6 @@ aliases: ["Grenade Launcher (Mezoa)", "Grenade Launcher (Voss)", "Voss Automatic
 | DH1 Core Rulebook | 132 | Basic | 60m | S/–/– | * | * | 6 | Full | * | 9 kg | 500 | Scarce |
 | BC Core Rulebook | 156 | Basic | 60m | S/–/– | † | † | 6 | 2 Full | † | 12 kg | — | Average |
 | OW Core Rulebook | 176 | Basic | 60m | S/–/– | † | † | 6 | 2 Full | † | 12 kg | — | Average |
-| OW Game Master's Kit | 37 | Basic | 60m | S/–/– | † | † | 6 | 2 Full | † | — | — | — |
 | DH2 Core Rulebook | 153 | Basic | 60m | S/–/– | † | † | 6 | 2 Full | † | 12 kg | — | Average |
 
 ### Description

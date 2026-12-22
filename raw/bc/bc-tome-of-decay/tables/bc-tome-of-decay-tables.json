@@ -228,6 +228,100 @@
    }
   },
   {
+   "page": 45,
+   "kind": "gear",
+   "title": "Special Ammunition",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Upgrades",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Bloodrot Rounds",
+      "Upgrades": "Heavy Bolter, Legion Heavy Bolter",
+      "Availability": "Extremely Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Scourge Shells",
+      "Upgrades": "Assault Shotguns, Legion Shotguns, Shotguns",
+      "Availability": "Rare"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": [],
+   "zone": {
+    "x0": 343.4,
+    "x1": 552.3,
+    "baselines": [
+     604.0,
+     617.0,
+     629.0,
+     642.0,
+     648.0,
+     654.0,
+     660.0,
+     666.0
+    ]
+   }
+  },
+  {
+   "page": 46,
+   "kind": "gear",
+   "title": "Cybernetics",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Availability",
+    "Notes"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Dendrite Blade†",
+      "Availability": "Rare",
+      "Notes": "Melee; 1d10+4 R; Pen 3; Flexible, Razor Sharp"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Mechatendril†",
+      "Availability": "Very Rare",
+      "Notes": "Melee; 1d10+5 I; Pen 0; Flexible"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Plague Claw",
+      "Availability": "Extremely Rare",
+      "Notes": "Melee; 1d10+2 I; Pen 2; Decay (3), Tearing"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": [
+    "† A Heretic can only have a number of Dendrite Blades and/or Mechatendrils up to his Toughness Bonus."
+   ],
+   "zone": {
+    "x0": 44.4,
+    "x1": 468.2,
+    "baselines": [
+     69.0,
+     82.0,
+     95.5,
+     108.5
+    ]
+   }
+  },
+  {
    "page": 47,
    "header": [
     "Name",

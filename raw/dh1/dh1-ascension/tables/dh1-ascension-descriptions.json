@@ -216,6 +216,111 @@
   {
    "table": 1,
    "row": 0,
+   "name": "Arbites Ultima-pattern Power Maul (Low Power)",
+   "kind": "weapon-thrown-or-grenade",
+   "table_page": 142,
+   "section": "Power Weapons",
+   "match": "contained",
+   "chapter": 6,
+   "page": 142,
+   "heading": "Ultima-pattern Arbites Power Maul",
+   "text": "The power maul of the Adeptus Arbites is as much a symbol as it is a weapon, and one that is seared into the minds of petty criminals and serious recidivists alike. While rank-and-file arbitrators make do with simple shock-mauls, veteran proctors or the feared Judges prefer to wield something far more impressive. The power maul is a versatile, one-handed weapon with two power settings. At its low setting, the maul’s head delivers an electrical shock powerful enough to stun (and sometimes kill) its targets, just like a regular shock maul. At the high setting however, the energy forms a crackling power field that can sunder steel, armour, and flesh. The user may switch settings on his power maul once per turn as a free action.",
+   "chars": 734,
+   "categories": []
+  },
+  {
+   "table": 1,
+   "row": 1,
+   "name": "Arbites Ultima-pattern Power Maul (High Power)",
+   "kind": "weapon-thrown-or-grenade",
+   "table_page": 142,
+   "section": "Power Weapons",
+   "match": "contained",
+   "chapter": 6,
+   "page": 142,
+   "heading": "Ultima-pattern Arbites Power Maul",
+   "text": "The power maul of the Adeptus Arbites is as much a symbol as it is a weapon, and one that is seared into the minds of petty criminals and serious recidivists alike. While rank-and-file arbitrators make do with simple shock-mauls, veteran proctors or the feared Judges prefer to wield something far more impressive. The power maul is a versatile, one-handed weapon with two power settings. At its low setting, the maul’s head delivers an electrical shock powerful enough to stun (and sometimes kill) its targets, just like a regular shock maul. At the high setting however, the energy forms a crackling power field that can sunder steel, armour, and flesh. The user may switch settings on his power maul once per turn as a free action.",
+   "chars": 734,
+   "categories": []
+  },
+  {
+   "table": 1,
+   "row": 2,
+   "name": "Daemonhammer",
+   "kind": "weapon-thrown-or-grenade",
+   "table_page": 142,
+   "section": "Power Weapons",
+   "match": "linked",
+   "chapter": 6,
+   "categories": [],
+   "page": 142,
+   "heading": "The Twelve Daemonhammers of the Crusade",
+   "text": "Daemonhammers are more than simply a powerful and legendary weapon. When an Inquisitor wields one, he is wielding the very symbol of the Ordo Malleus. Daemonhammers are large, twohanded hammers made from rare ores and composites from humanity’s ancient past. Their hafts are covered in hexagramic wards and seals of warding, while their heads are emblazoned with the burning sigil of the Inquisition, from which emanates a crackling power-field. Daemonhammers are extremely rare, and granted only to the most trusted and respected Inquisitors of the Ordo Malleus. Although no details are known, it is rumoured that the number of Daemonhammers the Calixian Conclave possesses is very small. It is possible the only Daemonhammers in the Sector are those known as the Twelve Daemonhammers of the Crusade; legendary weapons said to be wielded by the Council of Twelve. These heroic daemonhunters are said to have fought at the forefront of the Angevin Crusade, and their weapons are in great demand amongst the Conclave’s most powerful members.",
+   "chars": 1040
+  },
+  {
+   "table": 1,
+   "row": 3,
+   "name": "Power Stake",
+   "kind": "weapon-thrown-or-grenade",
+   "table_page": 142,
+   "section": "Power Weapons",
+   "match": "contained",
+   "chapter": 6,
+   "page": 143,
+   "heading": "The Power Stakes of Witch Hunter Rykehuss",
+   "text": "The Power Stake is another item in the Inquisitor’s arsenal that is designed to be as much a symbol as a weapon. It takes the form of a solid metre-long shaft of cold-forged iron, tapering to a wicked point on one end. The other end is fashioned into a handle, containing a power field generator. All along the shaft are thousands of etched runes, each a prayer against the psyker and an invocation against the warp. The power stakes of Witch Hunter Rykehuss were specially commissioned by that noted Inquisitor to be a bane against the witch and psyuser. He has actually commissioned several dozen, which by now have been scattered throughout the Sector with his blessing, to do the God-Emperor’s holy work. If this weapon strikes a target with a Psy Rating, it deals an additional 1d10 damage for every point of Psy Rating the target possesses (so a target with Psy Rating 3 would take an additional 3d10 damage). A Power Stake of Witch Hunter Rykehuss is always considered a Best craftsmanship weapon, granting the user +10 to Weapon Skill Tests and +1 damage, which has already been included in the profile.",
+   "chars": 1111,
+   "categories": []
+  },
+  {
+   "table": 1,
+   "row": 4,
+   "name": "Kineblades",
+   "kind": "weapon-thrown-or-grenade",
+   "table_page": 142,
+   "section": "Primitive Weapons",
+   "match": "contained",
+   "chapter": 6,
+   "page": 143,
+   "heading": "Damaskin Kineblades",
+   "text": "A true telekine prefers not to stoop to using the mundane weapons of non-psychic ‘blunts.’ Instead, they rely on a weapon that is infinitely more elegant, concealable, and— under the control of the right mind—lethal. In appearance, the kineblade can be best compared to a two-edged knife that lacks a hilt. The thin, strong blades taper to a needle point on either end, making them impossible for a non-psyker to pick up and wield. Underneath the outer layers of razor-sharp alloy, kineblades are inlayed with psychoactive materials, granting their user much greater control and finesse. In the hands of a trained user, a cloud of kineblades can fly, swoop, and slash as if they had minds of their own. To use a kineblade, the wielder must manifest any psychic power that allows him to lift and move objects (Spectral Hands, Fling, Telekinesis, and Lift are all possibilities). The power is manifested as normal. However, instead of its usual effect, the user animates a number of kineblades equal to half his Psy Rating (rounding up). He must sustain the power if he wishes to animate the blades over multiple turns. The blades hover and fly in mid-air. They must remain within the psyker’s Willpower Bonus x5 metres. However, the psyker may move them anywhere within that zone as a free action (within reason, of course. Kineblades cannot move through solid objects). During the psyker’s turn, he may attack with half his kineblades as a half action, or all of them as a full action (he may not make other attacks if he does this). To attack, he must make a Weapon Skill Test for each kineblade. He can attack multiple targets, and only suffers a –10 penalty for called shots. Kineblades are also desirable for their easily-concealed nature. They can be woven into clothing, inlayed on equipment, or disguised in any number of other cunning ways. Any Search Tests made to discover a concealed kineblade are three degrees more difficult than they would be normally.",
+   "chars": 1966,
+   "categories": []
+  },
+  {
+   "table": 1,
+   "row": 5,
+   "name": "Suppression Shield",
+   "kind": "weapon-thrown-or-grenade",
+   "table_page": 142,
+   "section": "Shock Weapons",
+   "match": "contained",
+   "chapter": 6,
+   "page": 143,
+   "heading": "Hydraphur-pattern Suppression Shield",
+   "text": "Suppression shields are common equipment for the Adeptus Arbites, although upon seeing their effectiveness, many other organisations and individuals have moved to obtain them. The suppression shield is both a bulwark and a weapon, a heavy slab of ceramite large enough for the wielder to take cover behind. Each has a builtin arc-lumin at the top, and a powerful shock-plate in the shield’s centre. If the wielder strikes with the shield, he can discharge the shock-plate on impact, delivering a powerful electrical blow. Suppression shields have the Recharge quality, since the shock-plate takes time to build to dangerous levels. It can still be used as a weapon during rounds where it is recharging, however, in those cases it loses the Shocking quality and gains the Primitive quality. A suppression shield requires one hand to use, and provides +4 APs to that arm and the torso of the wielder. These APs do not become Primitive when the shield is Recharging. Arbites suppression shields are also designed with lockgrips on the upper corners. These allow a character to fire one basic class weapon with one hand without penalty. Crusader suppression shields are designed for combating the malefic and warp-spawned powers, and are inscribed with hexagrammic wards. These grant the wielder a +20 bonus on Tests made to resist any psychic power that directly affects him. Additionally, a crusader shield grants double Armour Points against damage-dealing psychic powers, and keeps its AP value against attacks with the Warp Weapon quality.",
+   "chars": 1540,
+   "categories": []
+  },
+  {
+   "table": 1,
+   "row": 6,
+   "name": "Neuro-Gauntlet",
+   "kind": "weapon-thrown-or-grenade",
+   "table_page": 142,
+   "section": "Exotic Weapons",
+   "match": "contained",
+   "chapter": 6,
+   "page": 143,
+   "heading": "Neuro-Gauntlets are subtle weapons, but no less vicious for that",
+   "text": "Prized by assassins and torturers, the neuro-gauntlet is a glove constructed from a flexible adamantine hyperalloy, with neuro-toxin injectors fitted into each finger. Each injector is diamond-hard and incredibly sharp, allowing it to slice through armour and into the vulnerable flesh below. The cuts from a neuro-gauntlet are deceptively small. However, the poisons they produce are some of the most potent and crippling toxins known to the Officio Assassorium. Neuro-Gauntlets have the Toxic Quality; if the target fails its Toughness Test, in addition to suffering damage as normal, all his Characteristics are halved for 1d5 minutes. This specific effect is not cumulative, and does not affect targets with the Daemonic or Machine Traits. The toxins within the neuro-gauntlets may be replaced by different toxins (including one that mimics the effect of a Hallucinogen Grenade).",
+   "chars": 883,
+   "categories": []
+  },
+  {
+   "table": 2,
+   "row": 0,
    "name": "Cadian-pattern “Kasrkin” Storm Trooper Carapace",
    "kind": "armour",
    "table_page": 144,
@@ -229,7 +334,7 @@
    "categories": []
   },
   {
-   "table": 1,
+   "table": 2,
    "row": 1,
    "name": "Hyrdraphur-pattern Judge’s Carapace",
    "kind": "armour",
@@ -244,7 +349,7 @@
    "categories": []
   },
   {
-   "table": 1,
+   "table": 2,
    "row": 2,
    "name": "Ignatus-pattern Power Armour",
    "kind": "armour",
@@ -259,7 +364,67 @@
    "categories": []
   },
   {
-   "table": 2,
+   "table": 3,
+   "row": 0,
+   "name": "Refractor Field (Lathe-pattern)",
+   "kind": "force-field",
+   "table_page": 145,
+   "section": null,
+   "match": "paren-variant",
+   "chapter": 6,
+   "page": 146,
+   "heading": "Lathe-pattern Refractor Field",
+   "text": "Refractor field devices see service with highly ranked and trusted Imperial agents of all kinds. No smaller than a pistol ammunition clip, they disperse the energy of an attack throughout the total area of the field effect. They are noticeable when activated as they surround the user with a hazy glow of light, making them easily detectible in lowlighting or at night.",
+   "chars": 369,
+   "categories": []
+  },
+  {
+   "table": 3,
+   "row": 1,
+   "name": "Rosarius (Maccabien)",
+   "kind": "force-field",
+   "table_page": 145,
+   "section": null,
+   "match": "paren-variant",
+   "chapter": 6,
+   "page": 146,
+   "heading": "Maccabien Rosarius",
+   "text": "More than a simply a field projector, a Rosarius is an icon of the Imperial Creed, and is often only entrusted to the highest officials in the Ecclesiarchy. A Rosarius appears to be a square, stylised cross of adamantium or some other dense and durable metal, with a jewel or Ecclesiarchy symbol in the centre. It is worn around the neck or waist on prayer beads or a sash. However, within each is a powerful field mechanism. A Maccabien Rosarius is named because each includes a small chip of stone cut from the bedrock of that sacred world. A Rosarius does not give off the same glow as a Refractor Field. However, they do convert some of the energy they observe into visible light, causing them to flash and spark when they are hit. They are also a holy icon, meaning they do not suffer the touch of the foul enemies of mankind. An Ecclesiarchical Rosarius always overloads on a roll of 20 or lower when wielded by a servant of the Ruinous Powers, daemon, alien, or heretic.",
+   "chars": 977,
+   "categories": []
+  },
+  {
+   "table": 3,
+   "row": 2,
+   "name": "Icon of the Just (Daemonsbane)",
+   "kind": "force-field",
+   "table_page": 145,
+   "section": null,
+   "match": "paren-variant",
+   "chapter": 6,
+   "page": 146,
+   "heading": "Daemonsbane Icon of the Just",
+   "text": "Like a Rosarius, Icons of the Just are at once both powerful field mechanisms and symbols of the Ordo Malleus. They are granted to the Ordo’s most skilled daemonhunters, to aid them in the work. Often they are worked into the shape of the Inquisitorial seal, though small hammers and iconographs of the God-Emperor are also popular. Each Icon of the Just is blessed with wards and holy shields against the daemon, so much that the malefic powers cannot stand to touch the field it generates. Whenever a creature with the Daemonic Trait attacks someone bearing an Icon of the Just, that attack suffers a –10 penalty.",
+   "chars": 615,
+   "categories": []
+  },
+  {
+   "table": 3,
+   "row": 3,
+   "name": "Null Blocker (Lathe-pattern)",
+   "kind": "force-field",
+   "table_page": 145,
+   "section": null,
+   "match": "paren-variant",
+   "chapter": 6,
+   "page": 146,
+   "heading": "Lathe-pattern Null-blocker",
+   "text": "These small, matte-black boxes do not attract attention. However, they are constructed with psy-inert ceramics, and filled with delicate circuitry that at least partially creates the affect generated by an untouchable. They are issued to members of the Inquisition to provide protection against psyker and warp-spawned opponents. They can be worn around the neck or affixed to armour, but can only shield one person. Null-blockers behave like any other field, except that their field ability only applies to psychic powers. When the wearer is affected directly by a psychic power, he may make his field save. If he is successful, the power has no affect on him. Of course, the field is useless against indirect attacks from psychic powers, such as dropping a large stone on the wearer from a great height using telekinetics.",
+   "chars": 824,
+   "categories": []
+  },
+  {
+   "table": 4,
    "row": 0,
    "name": "Badge of Office",
    "kind": "gear",
@@ -274,7 +439,7 @@
    "categories": []
   },
   {
-   "table": 2,
+   "table": 4,
    "row": 1,
    "name": "Backpack Ammo / Power Pack",
    "kind": "gear",
@@ -289,7 +454,7 @@
    "categories": []
   },
   {
-   "table": 2,
+   "table": 4,
    "row": 2,
    "name": "Cerebral Plug",
    "kind": "gear",
@@ -304,7 +469,7 @@
    "categories": []
   },
   {
-   "table": 2,
+   "table": 4,
    "row": 3,
    "name": "Grav-chute",
    "kind": "gear",
@@ -319,7 +484,7 @@
    "categories": []
   },
   {
-   "table": 2,
+   "table": 4,
    "row": 4,
    "name": "Sentinel Array",
    "kind": "gear",
@@ -334,7 +499,7 @@
    "categories": []
   },
   {
-   "table": 2,
+   "table": 4,
    "row": 5,
    "name": "Spoor Targeter",
    "kind": "gear",
@@ -349,7 +514,7 @@
    "categories": []
   },
   {
-   "table": 2,
+   "table": 4,
    "row": 6,
    "name": "Vindicare Spy Mask",
    "kind": "gear",
@@ -364,7 +529,7 @@
    "categories": []
   },
   {
-   "table": 2,
+   "table": 4,
    "row": 7,
    "name": "Vindicare Stealth Suit",
    "kind": "gear",
@@ -379,7 +544,7 @@
    "categories": []
   },
   {
-   "table": 3,
+   "table": 5,
    "row": 0,
    "name": "Executioner Shotgun Shells",
    "kind": "gear",
@@ -394,7 +559,7 @@
    "categories": []
   },
   {
-   "table": 3,
+   "table": 5,
    "row": 1,
    "name": "Exitus Rounds",
    "kind": "gear",
@@ -414,7 +579,7 @@
    "category_text": "All Exitus ammunition (including all special rounds) contain miniaturised cogitator targeting-spirits that make them nearly impossible to avoid. Any attempt to Dodge an attack from an Exitus rifle or pistol suffers a –20 penalty. Exitus rounds can also be programmed to self-destruct. The rounds are disintegrated, consumed as if destroyed by a virus, and leave no trace behind."
   },
   {
-   "table": 3,
+   "table": 5,
    "row": 2,
    "name": "Exitus Hellfire Rounds",
    "kind": "gear",
@@ -434,7 +599,7 @@
    "category_text": "All Exitus ammunition (including all special rounds) contain miniaturised cogitator targeting-spirits that make them nearly impossible to avoid. Any attempt to Dodge an attack from an Exitus rifle or pistol suffers a –20 penalty. Exitus rounds can also be programmed to self-destruct. The rounds are disintegrated, consumed as if destroyed by a virus, and leave no trace behind."
   },
   {
-   "table": 3,
+   "table": 5,
    "row": 3,
    "name": "Exitus Shield-Breaker Rounds",
    "kind": "gear",
@@ -454,7 +619,7 @@
    "category_text": "All Exitus ammunition (including all special rounds) contain miniaturised cogitator targeting-spirits that make them nearly impossible to avoid. Any attempt to Dodge an attack from an Exitus rifle or pistol suffers a –20 penalty. Exitus rounds can also be programmed to self-destruct. The rounds are disintegrated, consumed as if destroyed by a virus, and leave no trace behind."
   },
   {
-   "table": 3,
+   "table": 5,
    "row": 4,
    "name": "Exitus Turbo-Penetrator Rounds",
    "kind": "gear",
@@ -474,7 +639,7 @@
    "category_text": "All Exitus ammunition (including all special rounds) contain miniaturised cogitator targeting-spirits that make them nearly impossible to avoid. Any attempt to Dodge an attack from an Exitus rifle or pistol suffers a –20 penalty. Exitus rounds can also be programmed to self-destruct. The rounds are disintegrated, consumed as if destroyed by a virus, and leave no trace behind."
   },
   {
-   "table": 4,
+   "table": 6,
    "row": 0,
    "name": "Necrotic Beam",
    "kind": "weapon-ranged",
@@ -485,7 +650,7 @@
    "categories": []
   },
   {
-   "table": 4,
+   "table": 6,
    "row": 1,
    "name": "Necrotic Lance (Ranged)",
    "kind": "weapon-ranged",
@@ -496,7 +661,7 @@
    "categories": []
   },
   {
-   "table": 4,
+   "table": 6,
    "row": 2,
    "name": "Ripper Autopistol",
    "kind": "weapon-ranged",
@@ -507,7 +672,7 @@
    "categories": []
   },
   {
-   "table": 4,
+   "table": 6,
    "row": 3,
    "name": "Diresword",
    "kind": "weapon-ranged",
@@ -518,7 +683,7 @@
    "categories": []
   },
   {
-   "table": 4,
+   "table": 6,
    "row": 4,
    "name": "Necrotic Lance (Melee)",
    "kind": "weapon-ranged",
@@ -529,7 +694,7 @@
    "categories": []
   },
   {
-   "table": 4,
+   "table": 6,
    "row": 5,
    "name": "Shroud Armour",
    "kind": "weapon-ranged",
@@ -549,7 +714,7 @@
    "category_text": "Gem-studded aspect armour (AP 7). Weapons: Avenger Shuriken Catapult (80m; S/3/10, 1d10+4 R; Pen 4, Clip 30, Reload Full; Reliable, Tearing) and one of the Diresword The diresword is both a weapon and a symbol of the rank and authority of a Dire Avenger Exarch. These wraithbone swords have a small spirit-stone embedded near in the blade near the hilt. When the weapon strikes an enemy, the stone sears their mind as the blade cuts their flesh. When the diresword deals damage to an opponent, that opponent must make a Challenging (+0) Willpower Test or take an additional 2d10 wounds, ignoring armour or Toughness. This weapon is always Best Quality, granting a +10 bonus to the weilder’s Weapon Skill and +1 damage (already included in the weapon’s profile). This weapon is immune to the effects of Power Fields. Shimmershield The eldar shimmershield is a small, innocuous wraithbone device worn on the arm. Used by Exarchs of the eldar Dire Avengers, this device is able to project a shimmering shield around both the individual wearing it, and any nearby, protecting them from both projectile weapons and psychic attacks. The shimmershield works in the same manner as a Field (see page 144) with several exceptions. The first is that due to the astonishing craftsmanship of the eldar, it does not overload. The field is projected over a circular area with a five metre radius, and provides its field save to everyone within it. The field only provides protection against shooting attacks and damage dealing psychic attacks originating outside the field. The Shimmershield has a protection rating of 30 and weighs 1.7 kg. †† following: Additional Avenger Shuriken Catapult, Powersword (1d10+8 E; Pen 5, Balanced, Powerfield) and Shimmershield (See above and page 210), or Diresword (see above and page 210). Bladestorm and Defend: During combat, the Dire Avenger Exarch may perform the following tactics as a Free Action. Each tactic benefits the Dire Avenger Exarch plus a number of Dire Avenger allies equal to twice his Intelligence Bonus. Each tactic may only be performed once per combat. • Bladestorm: Sensing weakness, the Dire Avenger Exarch orders his troops to disregard their usual calm reserve, and pour a hail of shuriken on their enemies. Until the beginning of the Dire Avenger Exarch’s next turn, any affected Dire Avengers firing their shuriken catapults or shuriken pistols on semi-automatic or full automatic who roll a successful Ballistic Skill Test add an additional two successes onto the total. • Defend: The Dire Avenger Exarch orders his troops to counter an enemy charge with swift, harassing strikes in close combat. Until the beginning of the Dire Avenger Exarch’s next turn, anyone who wants to attack an affected Dire Avenger in close combat suffers a –25 penalty to their Weapon Skill. † Dire Avenger Exarchs do not suffer penalties to Concealment and Silent Move when wearing their armour. †† Dire Avenger Exarchs may fire a Shuriken Catapult onehanded and only suffer a –10 penalty to their Ballistic Skill Tests."
   },
   {
-   "table": 4,
+   "table": 6,
    "row": 6,
    "name": "Shimmershield",
    "kind": "weapon-ranged",

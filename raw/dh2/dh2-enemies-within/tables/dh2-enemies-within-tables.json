@@ -833,6 +833,100 @@
    }
   },
   {
+   "page": 49,
+   "kind": "armour",
+   "title": "Protective Gear",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Locations",
+    "AP",
+    "MaxAg",
+    "Wt",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Adepta Sororitas Power Armour",
+      "Locations": "All",
+      "AP": "7",
+      "MaxAg": "50",
+      "Wt": "35 kg",
+      "Availability": "Extremely Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Mouldsuit",
+      "Locations": "All",
+      "AP": "—",
+      "MaxAg": "40",
+      "Wt": "10 kg",
+      "Availability": "Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Praetor Armour",
+      "Locations": "All",
+      "AP": "6",
+      "MaxAg": "50",
+      "Wt": "16 kg",
+      "Availability": "Extremely Rare"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": [],
+   "zone": {
+    "x0": 60.8,
+    "x1": 513.6,
+    "baselines": [
+     88.0,
+     102.0,
+     133.5,
+     149.0,
+     164.5
+    ]
+   }
+  },
+  {
+   "page": 49,
+   "kind": "force-field",
+   "title": "Protective Gear",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Protection",
+    "Wt",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Field Wall Generator",
+      "Protection": "65",
+      "Wt": "18 kg",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Rosarius",
+      "Protection": "50",
+      "Wt": "0.6 kg",
+      "Availability": "Extremely Rare"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": []
+  },
+  {
    "page": 50,
    "header": [
     "Name",

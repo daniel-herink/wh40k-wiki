@@ -3,10 +3,11 @@ title: "Slugga"
 slug: slugga
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
-lines: [dh2]
-tags: [weapon, line-dh2]
+updated: 2026-12-22
+lines: [dh1, dh2]
+tags: [weapon, line-dh1, line-dh2]
 sources:
+  - "dh1/dh1-creatures-anathema p103"
   - "dh2/dh2-enemies-without p49"
 class: ["Pistol"]
 ---
@@ -15,11 +16,18 @@ class: ["Pistol"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH2 Enemies Without | 49 | Pistol | 20m | S/3/– | 1d10+4 I | 0 | 18 | Full | Inaccurate, Unreliable† | 2 kg | Rare |
+| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Creatures Anathema | 103 | Pistol | 20m | S/3/– | 1d10+4 I | 0 | 18 | Full | Inaccurate, Unreliable | 2 kg | 100 | Scarce/Common† |
+| DH2 Enemies Without | 49 | Pistol | 20m | S/3/– | 1d10+4 I | 0 | 18 | Full | Inaccurate, Unreliable† | 2 kg | — | Rare |
 
 ## Description
+
+The most basic of Ork firearms, the slugga is a short, stubby solid–shot pistol that would be devastating up–close were it not for the inaccuracy of the Ork wielding it. Most sluggas inflict more wounds as crude clubs than they do as ranged weapons.
+
+_Source: DH1 Creatures Anathema, p. 103_
+
+### Dark Heresy (2nd ed.)
 
 Though relatively small, these pistols are as filled with dakka as any other Ork weapon. Gang leaders and Faceless Traders sometimes carry them as signs of their brutal combat skills, for few weapons impress criminals and heretics alike as much as greenskin weapons do.
 

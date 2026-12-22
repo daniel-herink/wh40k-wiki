@@ -3,10 +3,11 @@ title: "Choppa"
 slug: choppa
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
-lines: [dh2]
-tags: [weapon, line-dh2]
+updated: 2026-12-22
+lines: [dh1, dh2]
+tags: [weapon, line-dh1, line-dh2]
 sources:
+  - "dh1/dh1-creatures-anathema p103"
   - "dh2/dh2-enemies-without p49"
 class: ["Melee"]
 ---
@@ -15,11 +16,18 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH2 Enemies Without | 49 | Melee | – | – | 1d10+1 R | 2 | – | – | Unbalanced | 1 kg | Rare |
+| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Creatures Anathema | 103 | Melee | – | – | 1d10+1 R | 2 | – | – | Tearing, Unbalanced | 5 kg | 600 | Scarce/Common† |
+| DH2 Enemies Without | 49 | Melee | – | – | 1d10+1 R | 2 | – | – | Unbalanced | 1 kg | — | Rare |
 
 ## Description
+
+An unarmed Ork is still a dangerous foe, but it is a rare occasion that an Ork finds himself unarmed. Orks carry a variety of crude weaponry about with them, all referred to as choppas, regardless of whether they actually chop or whether they whir, whiz, crack, slice, smash or crump. Choppas include Exotic
+
+_Source: DH1 Creatures Anathema, p. 103_
+
+### Dark Heresy (2nd ed.)
 
 The Choppa is the quintessential Ork weapon and takes on many different forms, from massive hatchets, to heavy machetes, to rudimentary analogues of chainswords. Virtually every Ork owns a choppa of some description, and its above-average lethality makes it more than just a simple melee weapon. For any non-Ork character with a Strength bonus of 3 or less, a choppa requires two hands to wield.
 

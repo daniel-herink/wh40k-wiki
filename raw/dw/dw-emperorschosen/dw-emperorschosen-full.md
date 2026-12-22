@@ -581,11 +581,12 @@ Tabl e 2–3: Weapons of Sovereign-Sigma
 
 Table 2–4: Relics of Sovereign Sigma
 
-Name Wt Req Re nown
+<!-- table: gear (structured; see tables/*-tables.json) -->
 
-Ix ion’s Potentia Coil N/A 55 Hero
-
-Ligh tning Heart 4kg 45 Hero
+| Name | Wt | Req | Renown |
+|---|---|---|---|
+| Ixion’s Potentia Coil | N/A | 55 | Hero |
+| Lightning Heart | 4kg | 45 | Hero |
 
 attack with the Broken Spear loses the ability to pass through solid objects granted by the Incorporeal or Phase Traits for a number of rounds equal to the wielder’s Willpower Bonus. In addition, should a Battle-Brother wielding the Broken Spear filling an Offensive Role in an active Heroic Legacy deal damage to a creature with the Daemonic, Incorporeal, Phase, Possession, or Warp Instability Traits, that creature must immediately make a Difficult (–10) Willpower Test. The creature takes 2 Damage for failure, plus an additional 2 damage for each Degree of Failure. If this would deal damage equal to or in excess of the creature’s remaining Wounds, it is cast into the Warp.
 
@@ -804,18 +805,18 @@ OF BATTLE). While a Battle-Brother is in possession of the Death Oath of the Fif
 
 Tabl e 2–7: ForceField s of the Fifteen of Midael
 
-Name Protection Rating Overload Roll Wt Re q Renown
+<!-- table: force-field (structured; see tables/*-tables.json) -->
 
-Mournful Clavis 35 1 5kg 40 Hero
-
-Breacher ’s Bane 55 1-5 26kg 65 Hero
-
-Table 2– 8: Weapons of the Fifteen of Midael
+| Name | Protection | Overload | Wt | Req | Renown |
+|---|---|---|---|---|---|
+| Mournful Clavis | 35 | 1 | 5kg | 40 | Hero |
+| Breacher’s Bane | 55 | 1-5 | 26kg | 65 | Hero |
 
 <!-- table: weapon-melee (structured; see tables/*-tables.json) -->
 
 | Name | Class | Dam | Pen | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|
+| **Table 2–8: Weapons of the Fifteen of Midael** |  |  |  |  |  |  |  |
 | Nazartheth’s Talon | Melee | 1d10+7 E | 6 | Power Field, Special | 2kg | 35 | Famed |
 
 #### THE MOURNFUL CLAVIS
@@ -943,21 +944,15 @@ Tabl e 2–10 : Armour of the Martyred Hunters
 |---|---|---|---|---|---|
 | Defiled Mantle of the Crusader | All | 8/10 | 150kg | 45 | Distinguished |
 
-Tabl e 2– 11: Weapons of the Martyred Hunters
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Weapons Class Range RoF Dmg Pen Clip Rld Special Wt Req Renown
-
-Basic 2 St orm of Vass 20m S/–/– 1d10+10 E 6 6 [Plasma] Full
-
-Wrath of Kato Melee – – 1d10+15 E 8 – –
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| **Table 2–11: Weapons of the Martyred Hunters** |  |  |  |  |  |  |  |  |  |  |  |
+| Storm of Vass | Basic [Plasma] | 20m | S/–/– | 1d10+10 E | 6 | 6 | 2 Full | Flame, Special | 22kg | 70 | Hero |
+| Wrath of Kato | Melee | – | – | 1d10+15 E | 8 | – | – | Balanced, Power Field, Special | 22kg | 60 | Hero |
 
 The plasma cannon is one of the few items that survived the death of its wielder, for while it was exposed to the same ravening energies, it was miraculously unaffected by them. Having been recovered from the purged plasma exchange chamber where Brother Vass and his brethren gave their lives to slay the infiltrator, the weapon was painstakingly restored to its former glory and returned to its niche deep in the Catacombs. There it awaits a new bearer, one as proud and skilful as Brother Vass. To date, several dozen Battle-Brothers of the Deathwatch have borne the weapon in combat and each has reported it a fearsome weapon indeed. Under normal circumstances, this potent weapon uses the profile listed on Table 2–11: Weapons of the Martyred Hunters. In normal conditions, the Storm of Vass does not benefit from a Maximal Setting like normal Plasma Weapons. However, when the Battle-Brother wielding the Storm of Vass is filling an Offensive Role in an active Heroic Legacy, the weapon gains access to the Maximal Setting as described on page 147 of the DEATHWATCH Core Rulebook, save that the Storm of Vass only gains an extra 5 metres of range. This device’s connection to its brother-weapon has a notable detriment to those wielding it alone in battle. When the Battle-Brother wielding the Storm of Vass rolls a 91-00 when making an attack with the weapon, if the Wrath of Kato is not within Support Range, the wielder of the Storm of Vass suffers energy damage equal to the weapon’s damage with a Penetration of 0 to an arm location (the arm holding the weapon if it was fired one-handed, or a random arm if it was fired with two hands). The wielder may choose to avoid taking damage by dropping the weapon. Dropping a weapon is a Free Action. The Storm of Vass must spend the round afterwards cooling down and may not be fired again until the second round afterward.
-
-Flame, 22kg 70 Hero Special
-
-Balanced, Power Field, Special
-
-22kg 60 Hero
 
 #### THE WRATH OF KATO
 
@@ -967,11 +962,13 @@ Like his twin, Brother Kato was well known for favouring one particular weapon o
 
 Tabl e 2–12: Relics of the Martyred Hunters
 
-Relics Wt Req Renown
+<!-- table: gear (structured; see tables/*-tables.json) -->
 
-Codex of Peratos 4kg 50 Famed
-
-Wings of Tyrannus 50kg 45 Famed
+| Name | Wt | Req | Renown |
+|---|---|---|---|
+| **The Fall** |  |  |  |
+| Codex of Peratos | 4kg | 50 | Famed |
+| Wings of Tyrannus | 50kg | 45 | Famed |
 
 #### DEFILED MANTLE OF THE CRUSADER
 
@@ -1061,17 +1058,14 @@ In common with many Battle-Brothers of the Blood Angels and their Successors, Br
 
 Table 2–13: Relics of the Lux Veritatis
 
-Name Wt Req Renown
+<!-- table: gear (structured; see tables/*-tables.json) -->
 
-Blood of Decatru – 45 Famed
-
-Crys tal Stack 6k g 40 Distinguished Trea tise ZX-129
-
-Pr ot ean Laurel 1kg 45 Famed
-
-Keys of the Castellan – 40 Di stinguished
-
-Table 2– 14: Fo rc e Fields of the Lux Ve ritatis
+| Name | Wt | Req | Renown |
+|---|---|---|---|
+| Blood of Decatru | – | 45 | Famed |
+| Crystal Stack Treatise ZX-129 | 6kg | 40 | Distinguished |
+| Protean Laurel | 1kg | 45 | Famed |
+| Keys of the Castellan | – | 40 | Distinguished |
 
 Whenever a Battle-Brother bearing the Blood of Decatru gains Corruption, reduce the amount gained by 1. So long as a Battle-Brother wearing one of these ornate medallions is filling a Defensive Role in an active Heroic Legacy, all of his attacks benefit from the Sanctified Quality and attacks he makes against Daemons, Chaos Space Marines, or other servants of the Ruinous Powers gain the Volatile Quality.
 
@@ -1079,9 +1073,12 @@ Whenever a Battle-Brother bearing the Blood of Decatru gains Corruption, reduce 
 
 The Techmarine Brother Nodens was a prodigiously skilled practitioner of the rites of the machine, as well as a highly accomplished warrior. It was this combination of traits that allowed him to defeat his first alien enemy, the overlord of the Cumbro Huth, and earn him the attention of members of the Ordo Xenos. Brother Nodens combated his enemies by a combination of skill at arms and the wielding of technology, attacking them on both fronts at once. Typically, Nodens sought to render the weapons of his enemy useless, opening up a weak spot that he and his Battle-Brothers could exploit. Over the course of many years, Brother Nodens compiled his experiences in countering the technologies of numerous xenos foes into a series of treatises, ensuring that many of the Techmarines now serving at Watch Fortress Erioch have gained the benefit of his teachings. Though in theory the teachings of Brother Nodens could be transcribed onto any suitable data repository, the words of this venerated hero of the Forge are so valued they are instead stored within a series of crystal data stacks, each wrought into the form of the cog symbol of the Cult Mechanicus. Those judged worthy are allowed to study the contents of these data crystals, and if considered especially strong of mind and soul allowed to carry them into battle. These relics have long exceeded their original function as repositories of knowledge and become holy in their own right, devotional objects carried in the fires of war in the memory of one of the greatest Techmarines to ever stand a vigil in the Jericho Reach. Due to the nature of the media on which this information is recorded, Crystal Stack Treatise ZX-129 can only be requisitioned by a Deathwatch Techmarine. So long as a Techmarine bears this relic, all weapons borne by xenos adversaries suffer a Weapon Jam on an unmodified Ballistic Skill result of 91-00. In addition, once per encounter, so long as the Techmarine bearing this curious Treatise is filling a Defensive Role in an active Heroic Legacy, he can spend a Fate Point to make a Challenging (+0) Tech-use Test as a Free Action to safeguard himself and his allies against the attacks of xenos enemies. If successful, all attacks made with xenostech weaponry targeting the Techmarine or one of his allies within Support Range of him have their Damage and Penetration values reduced by a number equal to the Techmarine’s Intelligence Bonus. This ability lasts for the duration of the encounter, as determined by the Game Master
 
-Name Pr otectionRating Overload Roll Wt Req Renown
+<!-- table: force-field (structured; see tables/*-tables.json) -->
 
-Xe na xian Bone-Char m 45 1-5 2kg 50 Famed
+| Name | Protection | Overload | Wt | Req | Renown |
+|---|---|---|---|---|---|
+| **Table 2–14: Force Fields of the Lux Verita** |  |  |  |  |  |
+| Xenaxian Bone-Charm | 45 | 1-5 | 2kg | 50 | Famed |
 
 <!-- page 73 -->
 
@@ -1575,17 +1572,19 @@ Fall Back (500xp)
 
 Table 3–1: Armour of the Emperor ’s Hand
 
-Armour Lo cations Co ve red AP Wt Req Renown
+<!-- table: armour (structured; see tables/*-tables.json) -->
 
-Armo ur of Brot her Titos All 12 170kg 55 Hero
+| Name | Locations | AP | Wt | Req | Renown |
+|---|---|---|---|---|---|
+| Armour of Brother Titos | All | 12 | 170kg | 55 | Hero |
+| Crimson Helm | Head | 12 | 5kg | 45 | Famed |
 
-Crimson He lm Head 12 5kg 45 Fame d
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Tabe 3–2 : Weap on s of the Emperor’s Hand
-
-Weapons Cl ass Range RoF Dmg Pen Clip Rld Special Wt Req Reno wn
-
-Accurate, Lokheira Ba sic 300m S/–/– 2d10+7 X 8 10 Full 17kg 60 Hero Tearing, Reliable
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| **Tabe 3–2: Weapons of the Emperor’s Hand** |  |  |  |  |  |  |  |  |  |  |  |
+| Lokheira | Basic | 300m | S/–/– | 2d10+7 X | 8 | 10 | Full | Accurate, Tearing, Reliable | 17kg | 60 | Hero |
 
 have reached the pinnacle of training and development in the Jericho Reach Deathwatch. Wherever they go, such units are afforded the respect and deference due to their standing.
 
@@ -1599,9 +1598,12 @@ Brother-Sergeant Titos was once a legend among the Battle- Brothers of the Death
 
 Table 3–3: Relics of the Emperor’s Hand
 
-Ot her Wt Req Renown
+<!-- table: gear (structured; see tables/*-tables.json) -->
 
-Council of the – 35 Distinguished Under-spire Aerie
+| Name | Wt | Req | Renown |
+|---|---|---|---|
+| **forded the respect and deference due to their standing.** |  |  |  |
+| Council of the Under-spire Aerie | – | 35 | Distinguished |
 
 honour to be led into the field by Sergeant Titos, an honour that many members of the Deathwatch requested. Both he and his power armour were considered fortuitous, and it was believed that serving alongside the old Minotaur would cause some of that glory to be shared with all members of his Killteam. Unfortunately, Brother Titos’ string of victories ran out in the beginning of M39, during a battle with a previously unknown and incredibly dangerous xenos race discovered near the Slinnar Drift star cluster. While assaulting an enemy stronghold, the Kill-team led by Brother-Sergeant Titos was overwhelmed in savage close-quarters combat, deep beneath the enemy fastness, and slaughtered to a man. With the last of his strength, unwilling to have the remains of his brothers in arms defiled by the debauched xenos, Brother Titos activated the built-in teleport beacon in his armour, and he and the remains of his Kill-team were whisked away to the orbiting ship from which they were operating. Brother Titos survived the teleport, but died on the deck next to his squad mates, and his whispered final words are recorded as, “I have made but one mistake.” Brother Titos’ body and gene-seed were returned to his chapter, but his armour was granted to Watch Fortress Erioch by the Minotaurs’ Chapter Master so that Titos’ sacrifice might be remembered by all who serve in the Jericho Reach. Many storied leaders have worn the Armour of Brother Titos since it entered Watch Fortress Erioch’s reliquary. Still bearing the satin-black finish of the Deathwatch and the glaring, copper coloured bull’s head livery of the Minotaurs, the suit is a marvel of ancient engineering. It is both lighter and stronger than other MkV suits, a result of the use of light-weight materials and more powerful internal systems, technologies long lost to history. While the increased strength and mobility is surely an asset on the battlefield, the armour’s real power comes from the sophisticated command and control systems embedded in its helm and torso plates. Apparently designed as a squad-level command suit, Brother Titos’s armour is equipped with numerous signal boosters,
 

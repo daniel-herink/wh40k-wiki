@@ -11,7 +11,6 @@ sources:
   - "rt/rt-corerulebook p132"
   - "bc/bc-core-rulebook p166"
   - "ow/ow-core-rulebook p186"
-  - "ow/ow-game-master-s-kit p39"
   - "dh2/dh2-core-rulebook p160"
 class: ["Melee"]
 ---
@@ -26,7 +25,6 @@ class: ["Melee"]
 | RT Core Rulebook | 132 | Melee | — | 2d10 R | 0 | Primitive, Unbalanced | 7 kg | — | Scarce |
 | BC Core Rulebook | 166 | Melee | — | 2d10 | 0 | Unbalanced | 7 kg | — | Scarce |
 | OW Core Rulebook | 186 | Melee | — | 2d10 R | 0 | Ogryn-Proof, Unbalanced | 7 kg | — | Scarce |
-| OW Game Master's Kit | 39 | Melee | — | 2d10 R | 0 | Ogryn-Proof, Unbalanced | — | — | — |
 | DH2 Core Rulebook | 160 | Melee | — | 2d10 R | 0 | Unbalanced | 7 kg | — | Scarce |
 
 ## Description

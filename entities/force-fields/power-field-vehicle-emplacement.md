@@ -3,10 +3,11 @@ title: "Power Field (Vehicle/Emplacement)"
 slug: power-field-vehicle-emplacement
 type: force-field
 created: 2026-12-18
-updated: 2026-12-18
-lines: [bc, ow, dh2]
-tags: [force-field, line-bc, line-ow, line-dh2]
+updated: 2026-12-22
+lines: [rt, bc, ow, dh2]
+tags: [force-field, line-rt, line-bc, line-ow, line-dh2]
 sources:
+  - "rt/rt-intothestorm p131"
   - "bc/bc-core-rulebook p180"
   - "ow/ow-core-rulebook p197"
   - "dh2/dh2-core-rulebook p170"
@@ -18,17 +19,28 @@ sources:
 
 | Source | Page | Protection | Wt | Availability |
 |---|---|---|---|---|
+| RT intothestorm | 131 | 80 | 500 kg | Extremely Rare |
 | BC Core Rulebook | 180 | 80 | 500 500 | Very Rare |
 | OW Core Rulebook | 197 | 80 | 500 500 | Very Rare |
 | DH2 Core Rulebook | 170 | 80 | 500 kg | Very Rare |
 
 ## Description
 
+While most personal force fields are small and unobtrusive, power fields are heavy, cumbersome devices ranging from backpacksized generators for personal use to large field emplacements for protecting important installations or vehicles. They all work by projecting a force wall to deflect away incoming kinetic and energy-based attacks. This wall can be varied in strength and size, but drains power at a prodigious rate—a personal unit can only be active for an hour before burning out its generator. So cumbersome are Power Field generators that any personal unit automatically encumbers the wearer.
+
+_Source: RT intothestorm, p. 132 (described under “Power Field (Ryza-pattern)”)_
+
+### Black Crusade
+
 While most field devices are small enough to be easily disguised or concealed, power fields, though highly effective, are also the most obtrusive and overt. The smallest are heavy backpack-sized affairs, while larger models are the size of sentry weapons and can defend entire vehicles or installations. The force wall they project can deflect away the strongest of attacks, but sustained use drains energy very quickly. Personal units can only be active for an hour before depletion, and are so large that users are automatically Encumbered. Larger units can protect entire vehicles or emplacements, and are so large they cannot be carried. A power field causes the air to visibly ripple and crackle with static discharge, imposing a –20 penalty on all Tests requiring stealth to succeed. It also does not defend against ranged attacks made within 1 metre or attacks in melee.
 
-_Source: BC Core Rulebook, p. 180 (described under “Power Field”)_
+_Source: BC Core Rulebook, p. 180_
 
-Same text in: OW Core Rulebook p. 197.
+### Only War
+
+While most field devices are small enough to be easily disguised or concealed, power fields, though highly effective, are also the most obtrusive and overt. The smallest are heavy backpack-sized affairs, while larger models are the size of sentry weapons. The force wall they project can deflect away the strongest of attacks, but sustained use drains energy very quickly. Personal units can only be active for an hour before depletion and are so large that users are automatically Encumbered. Larger units can protect entire vehicles or emplacements and are too big to be carried. A power field causes the air to visibly ripple and crackle with static discharge, imposing a –20 penalty on all Stealth Tests. It also does not defend against ranged attacks made within 1 metre or attacks in melee.
+
+_Source: OW Core Rulebook, p. 197_
 
 ### Dark Heresy (2nd ed.)
 

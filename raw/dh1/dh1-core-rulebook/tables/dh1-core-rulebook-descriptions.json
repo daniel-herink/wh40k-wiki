@@ -1608,6 +1608,291 @@
   {
    "table": 15,
    "row": 0,
+   "name": "Arrows/Quarrels",
+   "kind": "gear",
+   "table_page": 143,
+   "section": "Mono",
+   "match": "exact",
+   "chapter": 5,
+   "page": 143,
+   "heading": "Arrows/Quarrels",
+   "text": "Arrows and quarrels come in a variety of shapes, sizes and materials ranging from crude wooden shafts with flint tips to steel darts with razor-sharp points. Used With: Bows, crossbows and hand bows.",
+   "chars": 199,
+   "categories": []
+  },
+  {
+   "table": 15,
+   "row": 1,
+   "name": "Shot",
+   "kind": "gear",
+   "table_page": 143,
+   "section": "Mono",
+   "match": "exact",
+   "chapter": 5,
+   "page": 143,
+   "heading": "Shot",
+   "text": "Shot is solid lead or stone balls and a powder charge used in primitive blackpowder weapons. Used With: Flintlock pistol and musket.",
+   "chars": 132,
+   "categories": []
+  },
+  {
+   "table": 15,
+   "row": 2,
+   "name": "Bullets",
+   "kind": "gear",
+   "table_page": 143,
+   "section": "Mono",
+   "match": "exact",
+   "chapter": 5,
+   "page": 144,
+   "heading": "Bullets",
+   "text": "Hard rounds are common for many weapons within the Imperium and vary greatly in calibre and design. Bullets from one kind of firearm cannot be used in another unless they are very similar in make. So for example you could use bullets bought for a stub revolver in a stub automatic, but not in an autogun. Used With: Autopistol, stub revolver, stub automatic, hand cannon, autogun, hunting rifle and heavy stubber.",
+   "chars": 413,
+   "categories": []
+  },
+  {
+   "table": 15,
+   "row": 3,
+   "name": "Shells",
+   "kind": "gear",
+   "table_page": 143,
+   "section": "Mono",
+   "match": "exact",
+   "chapter": 5,
+   "page": 144,
+   "heading": "Shells",
+   "text": "Shells contain dozens of tiny balls and are designed to scatter over a wide area when fired, making them ideal for close-in work where accuracy is less important. Used With: Shotguns, pump-action shotguns and combat shotguns.",
+   "chars": 225,
+   "categories": []
+  },
+  {
+   "table": 15,
+   "row": 4,
+   "name": "Charge Pack (pistol)",
+   "kind": "gear",
+   "table_page": 143,
+   "section": "Mono",
+   "match": "pattern-base",
+   "chapter": 5,
+   "page": 144,
+   "heading": "Charge Pack",
+   "text": "Charge packs are powerful batteries used almost exclusively by las weapons. The cost of a charge pack varies depending on the class of the weapon. In all cases, however, it provides shots equal to the weapon’s full clip value. Used With: Laspistol, las carbine, lasgun, long las, MP lascannon.",
+   "chars": 293,
+   "categories": []
+  },
+  {
+   "table": 15,
+   "row": 5,
+   "name": "Charge Pack (basic)",
+   "kind": "gear",
+   "table_page": 143,
+   "section": "Mono",
+   "match": "pattern-base",
+   "chapter": 5,
+   "page": 144,
+   "heading": "Charge Pack",
+   "text": "Charge packs are powerful batteries used almost exclusively by las weapons. The cost of a charge pack varies depending on the class of the weapon. In all cases, however, it provides shots equal to the weapon’s full clip value. Used With: Laspistol, las carbine, lasgun, long las, MP lascannon.",
+   "chars": 293,
+   "categories": []
+  },
+  {
+   "table": 15,
+   "row": 6,
+   "name": "Charge Pack (heavy)",
+   "kind": "gear",
+   "table_page": 143,
+   "section": "Mono",
+   "match": "pattern-base",
+   "chapter": 5,
+   "page": 144,
+   "heading": "Charge Pack",
+   "text": "Charge packs are powerful batteries used almost exclusively by las weapons. The cost of a charge pack varies depending on the class of the weapon. In all cases, however, it provides shots equal to the weapon’s full clip value. Used With: Laspistol, las carbine, lasgun, long las, MP lascannon.",
+   "chars": 293,
+   "categories": []
+  },
+  {
+   "table": 15,
+   "row": 7,
+   "name": "Fuel (pistol)",
+   "kind": "gear",
+   "table_page": 143,
+   "section": "Mono",
+   "match": "pattern-base",
+   "chapter": 5,
+   "page": 144,
+   "heading": "Fuel",
+   "text": "Flame weapons use liquid fuel, which can vary greatly in composition and quality from purest promethium to crude flammable alcohols. The cost of fuel varies depending on the class of the weapon. In all cases, however, it provides shots equal to the weapon’s full clip value. Used With: Hand flamer and flamer.",
+   "chars": 309,
+   "categories": []
+  },
+  {
+   "table": 15,
+   "row": 8,
+   "name": "Fuel (basic)",
+   "kind": "gear",
+   "table_page": 143,
+   "section": "Mono",
+   "match": "pattern-base",
+   "chapter": 5,
+   "page": 144,
+   "heading": "Fuel",
+   "text": "Flame weapons use liquid fuel, which can vary greatly in composition and quality from purest promethium to crude flammable alcohols. The cost of fuel varies depending on the class of the weapon. In all cases, however, it provides shots equal to the weapon’s full clip value. Used With: Hand flamer and flamer.",
+   "chars": 309,
+   "categories": []
+  },
+  {
+   "table": 15,
+   "row": 9,
+   "name": "Bolt Shells",
+   "kind": "gear",
+   "table_page": 143,
+   "section": "Mono",
+   "match": "exact",
+   "chapter": 5,
+   "page": 144,
+   "heading": "Bolt Shells",
+   "text": "The mass-reactive explosive bolt shell is among the deadliest kind of round in the Imperial arsenal. However the difficulty and cost of its manufacture restricts its use to all but the most wealthy or well connected. Used With: Bolt pistols, bolters and heavy bolters.",
+   "chars": 268,
+   "categories": []
+  },
+  {
+   "table": 15,
+   "row": 10,
+   "name": "Melta Canister (pistol)",
+   "kind": "gear",
+   "table_page": 143,
+   "section": "Mono",
+   "match": "pattern-base",
+   "chapter": 5,
+   "page": 144,
+   "heading": "Melta Canister",
+   "text": "Meltaguns use specially refined chemicals injected into highly pressurised canisters. The cost of a melta canister varies depending on the class of the weapon. In all cases, however, it provides shots equal to the weapon’s full clip value. Used With: Inferno pistols and meltaguns.",
+   "chars": 281,
+   "categories": []
+  },
+  {
+   "table": 15,
+   "row": 11,
+   "name": "Melta Canister (basic)",
+   "kind": "gear",
+   "table_page": 143,
+   "section": "Mono",
+   "match": "pattern-base",
+   "chapter": 5,
+   "page": 144,
+   "heading": "Melta Canister",
+   "text": "Meltaguns use specially refined chemicals injected into highly pressurised canisters. The cost of a melta canister varies depending on the class of the weapon. In all cases, however, it provides shots equal to the weapon’s full clip value. Used With: Inferno pistols and meltaguns.",
+   "chars": 281,
+   "categories": []
+  },
+  {
+   "table": 15,
+   "row": 12,
+   "name": "Plasma Flask (pistol)",
+   "kind": "gear",
+   "table_page": 143,
+   "section": "Mono",
+   "match": "pattern-base",
+   "chapter": 5,
+   "page": 144,
+   "heading": "Plasma Flask",
+   "text": "Raw plasma weapon fuel consists of highly dangerous and volatile photonic hydrogen, compressed and contained within reinforced flasks. The cost of a plasma flask varies depending on the class of the weapon. In all cases, however, it provides shots equal to the weapon’s full clip value. Used With: Plasma pistols and plasma guns.",
+   "chars": 329,
+   "categories": []
+  },
+  {
+   "table": 15,
+   "row": 13,
+   "name": "Plasma Flask (basic)",
+   "kind": "gear",
+   "table_page": 143,
+   "section": "Mono",
+   "match": "pattern-base",
+   "chapter": 5,
+   "page": 144,
+   "heading": "Plasma Flask",
+   "text": "Raw plasma weapon fuel consists of highly dangerous and volatile photonic hydrogen, compressed and contained within reinforced flasks. The cost of a plasma flask varies depending on the class of the weapon. In all cases, however, it provides shots equal to the weapon’s full clip value. Used With: Plasma pistols and plasma guns.",
+   "chars": 329,
+   "categories": []
+  },
+  {
+   "table": 15,
+   "row": 14,
+   "name": "Exotic",
+   "kind": "gear",
+   "table_page": 143,
+   "section": "Mono",
+   "match": "exact",
+   "chapter": 5,
+   "page": 144,
+   "heading": "Exotic",
+   "text": "There are many kinds of weapons in the Imperium that use unusual types of ammunition, from the viscous gel of a webber to the finely crafted darts of a needle pistol. GMs should feel free to increase the cost of exotic ammunition depending on its rarity. Used With: Needle pistol, needle rifle, web pistol and webber.",
+   "chars": 317,
+   "categories": []
+  },
+  {
+   "table": 15,
+   "row": 15,
+   "name": "Dumdum Bullets",
+   "kind": "gear",
+   "table_page": 143,
+   "section": "Mono",
+   "match": "exact",
+   "chapter": 5,
+   "page": 144,
+   "heading": "Dumdum Bullets",
+   "text": "These heavy blunt bullets are designed to cause maximum tissue damage and can tear apart soft targets, though they are less effective against armour. Dumdum bullets add 2 to the weapon’s Damage, however Armour Points count double against them. Used With: Stub revolvers, stub automatics and hand cannons.",
+   "chars": 304,
+   "categories": []
+  },
+  {
+   "table": 15,
+   "row": 16,
+   "name": "Hot-Shot Charge",
+   "kind": "gear",
+   "table_page": 143,
+   "section": "Mono",
+   "match": "exact",
+   "chapter": 5,
+   "page": 144,
+   "heading": "Hot-Shot Charge",
+   "text": "This is a single powerful charge pack for a las weapon. A weapon using a hot-shot charge adds 1 to its Damage, rolls two dice for its Damage and picks the highest, and gains an Penetration of 4. However the weapon loses its Reliable special quality, and its clip is reduced to 1 (basically hot-shots are one-use charge packs). Used With: Laspistols, las carbines, lasguns, and long las.",
+   "chars": 386,
+   "categories": []
+  },
+  {
+   "table": 15,
+   "row": 17,
+   "name": "Inferno Shells",
+   "kind": "gear",
+   "table_page": 143,
+   "section": "Mono",
+   "match": "exact",
+   "chapter": 5,
+   "page": 144,
+   "heading": "Inferno Shells",
+   "text": "These shells contain a phosphorous gel that ignites on contact with the target. A target hit by an inferno shell must make an Agility Test or catch on fire, in addition to suffering damage as normal. Inferno shells may also be used to set things on fire besides people at the discretion of the GM. Used With: Shotguns, pump-action shotguns, combat shotguns and all bolt weapons.",
+   "chars": 378,
+   "categories": []
+  },
+  {
+   "table": 15,
+   "row": 18,
+   "name": "Man-Stopper Bullets",
+   "kind": "gear",
+   "table_page": 143,
+   "section": "Mono",
+   "match": "exact",
+   "chapter": 5,
+   "page": 144,
+   "heading": "Man-Stopper Bullets",
+   "text": "These densely tipped bullets are designed to punch through armour. A weapon using man-stopper rounds adds 3 to its Penetration. Used With: Stub revolvers, stub automatics, hand cannons, autopistols and autoguns.",
+   "chars": 211,
+   "categories": []
+  },
+  {
+   "table": 16,
+   "row": 0,
    "name": "Gang Leathers",
    "kind": "armour",
    "table_page": 146,
@@ -1626,7 +1911,7 @@
    "category_text": "Often made from basic materials such as hides and soft metals, this kind of armour is better suited to turning blades than stopping bullets. Armour with the Primitive quality only provides full protection against attacks made with weapons that also have the Primitive quality. Against all others, it provides half the normal AP (round up)."
   },
   {
-   "table": 15,
+   "table": 16,
    "row": 1,
    "name": "Heavy Leathers",
    "kind": "armour",
@@ -1646,7 +1931,7 @@
    "category_text": "Often made from basic materials such as hides and soft metals, this kind of armour is better suited to turning blades than stopping bullets. Armour with the Primitive quality only provides full protection against attacks made with weapons that also have the Primitive quality. Against all others, it provides half the normal AP (round up)."
   },
   {
-   "table": 15,
+   "table": 16,
    "row": 2,
    "name": "Quilted Vest",
    "kind": "armour",
@@ -1666,7 +1951,7 @@
    "category_text": "Often made from basic materials such as hides and soft metals, this kind of armour is better suited to turning blades than stopping bullets. Armour with the Primitive quality only provides full protection against attacks made with weapons that also have the Primitive quality. Against all others, it provides half the normal AP (round up)."
   },
   {
-   "table": 15,
+   "table": 16,
    "row": 3,
    "name": "Beast Furs",
    "kind": "armour",
@@ -1686,7 +1971,7 @@
    "category_text": "Often made from basic materials such as hides and soft metals, this kind of armour is better suited to turning blades than stopping bullets. Armour with the Primitive quality only provides full protection against attacks made with weapons that also have the Primitive quality. Against all others, it provides half the normal AP (round up)."
   },
   {
-   "table": 15,
+   "table": 16,
    "row": 4,
    "name": "Grox Hides",
    "kind": "armour",
@@ -1706,7 +1991,7 @@
    "category_text": "Often made from basic materials such as hides and soft metals, this kind of armour is better suited to turning blades than stopping bullets. Armour with the Primitive quality only provides full protection against attacks made with weapons that also have the Primitive quality. Against all others, it provides half the normal AP (round up)."
   },
   {
-   "table": 15,
+   "table": 16,
    "row": 5,
    "name": "Chain Coat",
    "kind": "armour",
@@ -1726,7 +2011,7 @@
    "category_text": "Often made from basic materials such as hides and soft metals, this kind of armour is better suited to turning blades than stopping bullets. Armour with the Primitive quality only provides full protection against attacks made with weapons that also have the Primitive quality. Against all others, it provides half the normal AP (round up)."
   },
   {
-   "table": 15,
+   "table": 16,
    "row": 6,
    "name": "Feudal Plate",
    "kind": "armour",
@@ -1746,7 +2031,7 @@
    "category_text": "Often made from basic materials such as hides and soft metals, this kind of armour is better suited to turning blades than stopping bullets. Armour with the Primitive quality only provides full protection against attacks made with weapons that also have the Primitive quality. Against all others, it provides half the normal AP (round up)."
   },
   {
-   "table": 15,
+   "table": 16,
    "row": 7,
    "name": "Xeno Hides",
    "kind": "armour",
@@ -1766,7 +2051,7 @@
    "category_text": "Often made from basic materials such as hides and soft metals, this kind of armour is better suited to turning blades than stopping bullets. Armour with the Primitive quality only provides full protection against attacks made with weapons that also have the Primitive quality. Against all others, it provides half the normal AP (round up)."
   },
   {
-   "table": 15,
+   "table": 16,
    "row": 8,
    "name": "Flak Helmet",
    "kind": "armour",
@@ -1786,7 +2071,7 @@
    "category_text": "Comprised of layers of ablative and impact-absorbent material, flak armour is effective against small arms, shrapnel and proximity blasts. Flak armour counts as AP 5 against any hit from a weapon with the Blast quality, provided the wearer was not on the spot where the blast originated."
   },
   {
-   "table": 15,
+   "table": 16,
    "row": 9,
    "name": "Flak Gauntlets",
    "kind": "armour",
@@ -1806,7 +2091,7 @@
    "category_text": "Comprised of layers of ablative and impact-absorbent material, flak armour is effective against small arms, shrapnel and proximity blasts. Flak armour counts as AP 5 against any hit from a weapon with the Blast quality, provided the wearer was not on the spot where the blast originated."
   },
   {
-   "table": 15,
+   "table": 16,
    "row": 10,
    "name": "Light Flak Coat",
    "kind": "armour",
@@ -1826,7 +2111,7 @@
    "category_text": "Comprised of layers of ablative and impact-absorbent material, flak armour is effective against small arms, shrapnel and proximity blasts. Flak armour counts as AP 5 against any hit from a weapon with the Blast quality, provided the wearer was not on the spot where the blast originated."
   },
   {
-   "table": 15,
+   "table": 16,
    "row": 11,
    "name": "Flak Vest",
    "kind": "armour",
@@ -1846,7 +2131,7 @@
    "category_text": "Comprised of layers of ablative and impact-absorbent material, flak armour is effective against small arms, shrapnel and proximity blasts. Flak armour counts as AP 5 against any hit from a weapon with the Blast quality, provided the wearer was not on the spot where the blast originated."
   },
   {
-   "table": 15,
+   "table": 16,
    "row": 12,
    "name": "Flak Jacket",
    "kind": "armour",
@@ -1866,7 +2151,7 @@
    "category_text": "Comprised of layers of ablative and impact-absorbent material, flak armour is effective against small arms, shrapnel and proximity blasts. Flak armour counts as AP 5 against any hit from a weapon with the Blast quality, provided the wearer was not on the spot where the blast originated."
   },
   {
-   "table": 15,
+   "table": 16,
    "row": 13,
    "name": "Flak Cloak",
    "kind": "armour",
@@ -1886,7 +2171,7 @@
    "category_text": "Comprised of layers of ablative and impact-absorbent material, flak armour is effective against small arms, shrapnel and proximity blasts. Flak armour counts as AP 5 against any hit from a weapon with the Blast quality, provided the wearer was not on the spot where the blast originated."
   },
   {
-   "table": 15,
+   "table": 16,
    "row": 14,
    "name": "Guard Flak Armour",
    "kind": "armour",
@@ -1906,7 +2191,7 @@
    "category_text": "Comprised of layers of ablative and impact-absorbent material, flak armour is effective against small arms, shrapnel and proximity blasts. Flak armour counts as AP 5 against any hit from a weapon with the Blast quality, provided the wearer was not on the spot where the blast originated."
   },
   {
-   "table": 15,
+   "table": 16,
    "row": 15,
    "name": "Mesh Cowl",
    "kind": "armour",
@@ -1926,7 +2211,7 @@
    "category_text": "Of alien design, and sometimes manufacture, mesh is formed from thousands of thermoplas cells linked together to create a fabric-like material. It is lightweight and can withstand most impacts or heat energy by becoming momentarily rigid, spreading and dissipating the attack."
   },
   {
-   "table": 15,
+   "table": 16,
    "row": 16,
    "name": "Mesh Gloves",
    "kind": "armour",
@@ -1946,7 +2231,7 @@
    "category_text": "Of alien design, and sometimes manufacture, mesh is formed from thousands of thermoplas cells linked together to create a fabric-like material. It is lightweight and can withstand most impacts or heat energy by becoming momentarily rigid, spreading and dissipating the attack."
   },
   {
-   "table": 15,
+   "table": 16,
    "row": 17,
    "name": "Xeno Mesh",
    "kind": "armour",
@@ -1966,7 +2251,7 @@
    "category_text": "Of alien design, and sometimes manufacture, mesh is formed from thousands of thermoplas cells linked together to create a fabric-like material. It is lightweight and can withstand most impacts or heat energy by becoming momentarily rigid, spreading and dissipating the attack."
   },
   {
-   "table": 15,
+   "table": 16,
    "row": 18,
    "name": "Mesh Vest",
    "kind": "armour",
@@ -1986,7 +2271,7 @@
    "category_text": "Of alien design, and sometimes manufacture, mesh is formed from thousands of thermoplas cells linked together to create a fabric-like material. It is lightweight and can withstand most impacts or heat energy by becoming momentarily rigid, spreading and dissipating the attack."
   },
   {
-   "table": 15,
+   "table": 16,
    "row": 19,
    "name": "Mesh Combat Cloak",
    "kind": "armour",
@@ -2006,7 +2291,7 @@
    "category_text": "Of alien design, and sometimes manufacture, mesh is formed from thousands of thermoplas cells linked together to create a fabric-like material. It is lightweight and can withstand most impacts or heat energy by becoming momentarily rigid, spreading and dissipating the attack."
   },
   {
-   "table": 15,
+   "table": 16,
    "row": 20,
    "name": "Carapace Helm",
    "kind": "armour",
@@ -2026,7 +2311,7 @@
    "category_text": "Carapace armour is made of densely layered plates of armaplas, ceramite or some other kind of highly durable material. It is heavy to wear and cannot easily cover flexible areas such as joints, but it offers significantly better protection than lighter kinds of armour."
   },
   {
-   "table": 15,
+   "table": 16,
    "row": 21,
    "name": "Carapace Vambraces",
    "kind": "armour",
@@ -2046,7 +2331,7 @@
    "category_text": "Carapace armour is made of densely layered plates of armaplas, ceramite or some other kind of highly durable material. It is heavy to wear and cannot easily cover flexible areas such as joints, but it offers significantly better protection than lighter kinds of armour."
   },
   {
-   "table": 15,
+   "table": 16,
    "row": 22,
    "name": "Carapace Greaves",
    "kind": "armour",
@@ -2066,7 +2351,7 @@
    "category_text": "Carapace armour is made of densely layered plates of armaplas, ceramite or some other kind of highly durable material. It is heavy to wear and cannot easily cover flexible areas such as joints, but it offers significantly better protection than lighter kinds of armour."
   },
   {
-   "table": 15,
+   "table": 16,
    "row": 23,
    "name": "Enforcer Light Carapace",
    "kind": "armour",
@@ -2086,7 +2371,7 @@
    "category_text": "Carapace armour is made of densely layered plates of armaplas, ceramite or some other kind of highly durable material. It is heavy to wear and cannot easily cover flexible areas such as joints, but it offers significantly better protection than lighter kinds of armour."
   },
   {
-   "table": 15,
+   "table": 16,
    "row": 24,
    "name": "Carapace Chest Plate",
    "kind": "armour",
@@ -2106,7 +2391,7 @@
    "category_text": "Carapace armour is made of densely layered plates of armaplas, ceramite or some other kind of highly durable material. It is heavy to wear and cannot easily cover flexible areas such as joints, but it offers significantly better protection than lighter kinds of armour."
   },
   {
-   "table": 15,
+   "table": 16,
    "row": 25,
    "name": "Storm Trooper Carapace",
    "kind": "armour",
@@ -2126,7 +2411,7 @@
    "category_text": "Carapace armour is made of densely layered plates of armaplas, ceramite or some other kind of highly durable material. It is heavy to wear and cannot easily cover flexible areas such as joints, but it offers significantly better protection than lighter kinds of armour."
   },
   {
-   "table": 15,
+   "table": 16,
    "row": 26,
    "name": "Light Power Armour",
    "kind": "armour",
@@ -2146,7 +2431,7 @@
    "category_text": "The heaviest and most sophisticated kinds of armour use their own power source increasing the user’s strength. Power armour adds +20 to the wearer’s Strength Characteristic and increases his size by one step (so for example a human who is average size would become hulking). Power armour also requires a constant power supply, which must be carried by the wearer (usually as a backpack). A standard non-military power supply lasts for 1d5 hours before it needs to be replaced or recharged."
   },
   {
-   "table": 15,
+   "table": 16,
    "row": 27,
    "name": "Power Armour",
    "kind": "armour",
@@ -2161,7 +2446,7 @@
    "categories": []
   },
   {
-   "table": 16,
+   "table": 17,
    "row": 0,
    "name": "Backpack",
    "kind": "gear",
@@ -2176,7 +2461,7 @@
    "categories": []
   },
   {
-   "table": 16,
+   "table": 17,
    "row": 1,
    "name": "Cameleoline Cloak",
    "kind": "gear",
@@ -2191,7 +2476,7 @@
    "categories": []
   },
   {
-   "table": 16,
+   "table": 17,
    "row": 2,
    "name": "Charm",
    "kind": "gear",
@@ -2206,7 +2491,7 @@
    "categories": []
   },
   {
-   "table": 16,
+   "table": 17,
    "row": 3,
    "name": "Chrono",
    "kind": "gear",
@@ -2221,7 +2506,7 @@
    "categories": []
   },
   {
-   "table": 16,
+   "table": 17,
    "row": 4,
    "name": "Clip/Drop Harness",
    "kind": "gear",
@@ -2236,7 +2521,7 @@
    "categories": []
   },
   {
-   "table": 16,
+   "table": 17,
    "row": 5,
    "name": "Clothing",
    "kind": "gear",
@@ -2251,7 +2536,7 @@
    "categories": []
   },
   {
-   "table": 16,
+   "table": 17,
    "row": 6,
    "name": "Explosive collar",
    "kind": "gear",
@@ -2266,7 +2551,7 @@
    "categories": []
   },
   {
-   "table": 16,
+   "table": 17,
    "row": 7,
    "name": "Filtration Plugs",
    "kind": "gear",
@@ -2281,7 +2566,7 @@
    "categories": []
   },
   {
-   "table": 16,
+   "table": 17,
    "row": 8,
    "name": "Infra-Red Goggles",
    "kind": "gear",
@@ -2296,7 +2581,7 @@
    "categories": []
   },
   {
-   "table": 16,
+   "table": 17,
    "row": 9,
    "name": "Photo-Visors/Contacts",
    "kind": "gear",
@@ -2311,7 +2596,7 @@
    "categories": []
   },
   {
-   "table": 16,
+   "table": 17,
    "row": 10,
    "name": "Re-Breather",
    "kind": "gear",
@@ -2326,7 +2611,7 @@
    "categories": []
   },
   {
-   "table": 16,
+   "table": 17,
    "row": 11,
    "name": "Recoil Glove",
    "kind": "gear",
@@ -2341,7 +2626,7 @@
    "categories": []
   },
   {
-   "table": 16,
+   "table": 17,
    "row": 12,
    "name": "Respirator/Gas-Mask",
    "kind": "gear",
@@ -2356,7 +2641,7 @@
    "categories": []
   },
   {
-   "table": 16,
+   "table": 17,
    "row": 13,
    "name": "Void Suit",
    "kind": "gear",
@@ -2371,7 +2656,7 @@
    "categories": []
   },
   {
-   "table": 16,
+   "table": 17,
    "row": 14,
    "name": "Synskin",
    "kind": "gear",
@@ -2386,7 +2671,7 @@
    "categories": []
   },
   {
-   "table": 17,
+   "table": 18,
    "row": 0,
    "name": "Amasec†",
    "kind": "gear",
@@ -2401,7 +2686,7 @@
    "categories": []
   },
   {
-   "table": 17,
+   "table": 18,
    "row": 1,
    "name": "De-Tox†",
    "kind": "gear",
@@ -2416,7 +2701,7 @@
    "categories": []
   },
   {
-   "table": 17,
+   "table": 18,
    "row": 2,
    "name": "Frenzon†",
    "kind": "gear",
@@ -2431,7 +2716,7 @@
    "categories": []
   },
   {
-   "table": 17,
+   "table": 18,
    "row": 3,
    "name": "Injector",
    "kind": "gear",
@@ -2446,7 +2731,7 @@
    "categories": []
   },
   {
-   "table": 17,
+   "table": 18,
    "row": 4,
    "name": "Lho-sticks†",
    "kind": "gear",
@@ -2461,7 +2746,7 @@
    "categories": []
   },
   {
-   "table": 17,
+   "table": 18,
    "row": 5,
    "name": "Medikit",
    "kind": "gear",
@@ -2476,7 +2761,7 @@
    "categories": []
   },
   {
-   "table": 17,
+   "table": 18,
    "row": 6,
    "name": "Obscura†",
    "kind": "gear",
@@ -2491,7 +2776,7 @@
    "categories": []
   },
   {
-   "table": 17,
+   "table": 18,
    "row": 7,
    "name": "Ration Packs†",
    "kind": "gear",
@@ -2506,7 +2791,7 @@
    "categories": []
   },
   {
-   "table": 17,
+   "table": 18,
    "row": 8,
    "name": "Recaf",
    "kind": "gear",
@@ -2521,7 +2806,7 @@
    "categories": []
   },
   {
-   "table": 17,
+   "table": 18,
    "row": 9,
    "name": "Rotgut Booze",
    "kind": "gear",
@@ -2536,7 +2821,7 @@
    "categories": []
   },
   {
-   "table": 17,
+   "table": 18,
    "row": 10,
    "name": "Sacred Machine Oil",
    "kind": "gear",
@@ -2551,7 +2836,7 @@
    "categories": []
   },
   {
-   "table": 17,
+   "table": 18,
    "row": 11,
    "name": "Slaught†",
    "kind": "gear",
@@ -2566,7 +2851,7 @@
    "categories": []
   },
   {
-   "table": 17,
+   "table": 18,
    "row": 12,
    "name": "Spook†",
    "kind": "gear",
@@ -2581,7 +2866,7 @@
    "categories": []
   },
   {
-   "table": 17,
+   "table": 18,
    "row": 13,
    "name": "Stimm†",
    "kind": "gear",
@@ -2596,7 +2881,7 @@
    "categories": []
   },
   {
-   "table": 18,
+   "table": 19,
    "row": 0,
    "name": "Auspex/Scanner",
    "kind": "gear",
@@ -2611,7 +2896,7 @@
    "categories": []
   },
   {
-   "table": 18,
+   "table": 19,
    "row": 1,
    "name": "Auto Quill",
    "kind": "gear",
@@ -2626,7 +2911,7 @@
    "categories": []
   },
   {
-   "table": 18,
+   "table": 19,
    "row": 2,
    "name": "Combi-tool",
    "kind": "gear",
@@ -2641,7 +2926,7 @@
    "categories": []
   },
   {
-   "table": 18,
+   "table": 19,
    "row": 3,
    "name": "Data-slate",
    "kind": "gear",
@@ -2656,7 +2941,7 @@
    "categories": []
   },
   {
-   "table": 18,
+   "table": 19,
    "row": 4,
    "name": "Demolition Charge",
    "kind": "gear",
@@ -2671,7 +2956,7 @@
    "categories": []
   },
   {
-   "table": 18,
+   "table": 19,
    "row": 5,
    "name": "Excruciator Kit",
    "kind": "gear",
@@ -2686,7 +2971,7 @@
    "categories": []
   },
   {
-   "table": 18,
+   "table": 19,
    "row": 6,
    "name": "Glow-globe/Lamp pack",
    "kind": "gear",
@@ -2701,7 +2986,7 @@
    "categories": []
   },
   {
-   "table": 18,
+   "table": 19,
    "row": 7,
    "name": "Grapnel",
    "kind": "gear",
@@ -2716,7 +3001,7 @@
    "categories": []
   },
   {
-   "table": 18,
+   "table": 19,
    "row": 8,
    "name": "Lascutter",
    "kind": "gear",
@@ -2731,7 +3016,7 @@
    "categories": []
   },
   {
-   "table": 18,
+   "table": 19,
    "row": 9,
    "name": "Magnoculars",
    "kind": "gear",
@@ -2746,7 +3031,7 @@
    "categories": []
   },
   {
-   "table": 18,
+   "table": 19,
    "row": 10,
    "name": "Manacles",
    "kind": "gear",
@@ -2761,7 +3046,7 @@
    "categories": []
   },
   {
-   "table": 18,
+   "table": 19,
    "row": 11,
    "name": "Micro-bead",
    "kind": "gear",
@@ -2776,7 +3061,7 @@
    "categories": []
   },
   {
-   "table": 18,
+   "table": 19,
    "row": 12,
    "name": "Multikey",
    "kind": "gear",
@@ -2791,7 +3076,7 @@
    "categories": []
   },
   {
-   "table": 18,
+   "table": 19,
    "row": 13,
    "name": "Pict Recorder",
    "kind": "gear",
@@ -2806,7 +3091,7 @@
    "categories": []
   },
   {
-   "table": 18,
+   "table": 19,
    "row": 14,
    "name": "Psy-focus",
    "kind": "gear",
@@ -2821,7 +3106,7 @@
    "categories": []
   },
   {
-   "table": 18,
+   "table": 19,
    "row": 15,
    "name": "Screamers",
    "kind": "gear",
@@ -2836,7 +3121,7 @@
    "categories": []
   },
   {
-   "table": 18,
+   "table": 19,
    "row": 16,
    "name": "Stummers",
    "kind": "gear",
@@ -2851,7 +3136,7 @@
    "categories": []
   },
   {
-   "table": 18,
+   "table": 19,
    "row": 17,
    "name": "Vox-caster",
    "kind": "gear",
@@ -2866,7 +3151,7 @@
    "categories": []
   },
   {
-   "table": 18,
+   "table": 19,
    "row": 18,
    "name": "Writing Kit",
    "kind": "gear",
@@ -2881,7 +3166,7 @@
    "categories": []
   },
   {
-   "table": 19,
+   "table": 20,
    "row": 0,
    "name": "Bionic Arm",
    "kind": "gear",
@@ -2896,7 +3181,7 @@
    "categories": []
   },
   {
-   "table": 19,
+   "table": 20,
    "row": 1,
    "name": "Bionic Locomotion",
    "kind": "gear",
@@ -2911,7 +3196,7 @@
    "categories": []
   },
   {
-   "table": 19,
+   "table": 20,
    "row": 2,
    "name": "Bionic Respiratory System",
    "kind": "gear",
@@ -2926,7 +3211,7 @@
    "categories": []
   },
   {
-   "table": 19,
+   "table": 20,
    "row": 3,
    "name": "Auger Arrays",
    "kind": "gear",
@@ -2941,7 +3226,7 @@
    "categories": []
   },
   {
-   "table": 19,
+   "table": 20,
    "row": 4,
    "name": "Ballistic Mechadendrite",
    "kind": "gear",
@@ -2956,7 +3241,7 @@
    "categories": []
   },
   {
-   "table": 19,
+   "table": 20,
    "row": 5,
    "name": "Cortex Implants",
    "kind": "gear",
@@ -2971,7 +3256,7 @@
    "categories": []
   },
   {
-   "table": 19,
+   "table": 20,
    "row": 6,
    "name": "Cybernetic Senses",
    "kind": "gear",
@@ -2986,7 +3271,7 @@
    "categories": []
   },
   {
-   "table": 19,
+   "table": 20,
    "row": 7,
    "name": "Manipulator Mechadendrite",
    "kind": "gear",
@@ -3001,7 +3286,7 @@
    "categories": []
   },
   {
-   "table": 19,
+   "table": 20,
    "row": 8,
    "name": "Medicae Mechadendrite",
    "kind": "gear",
@@ -3016,7 +3301,7 @@
    "categories": []
   },
   {
-   "table": 19,
+   "table": 20,
    "row": 9,
    "name": "Mind Impulse Unit",
    "kind": "gear",
@@ -3031,7 +3316,7 @@
    "categories": []
   },
   {
-   "table": 19,
+   "table": 20,
    "row": 10,
    "name": "Optical Mechadendrite",
    "kind": "gear",
@@ -3046,7 +3331,7 @@
    "categories": []
   },
   {
-   "table": 19,
+   "table": 20,
    "row": 11,
    "name": "Utility Mechadendrite",
    "kind": "gear",

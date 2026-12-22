@@ -10,7 +10,15 @@
       "weapon",
       "grenade"
     ],
-    "applies_to": "Astartes weapons (Deathwatch) used by anyone who is not a Space Marine"
+    "applies_to": "Astartes weapons (Deathwatch, and the Grey Knight weapons in DH1 Daemon Hunter) used by anyone who is not a Space Marine",
+    "also": [
+      {
+        "slug": "dh1-daemon-hunter",
+        "page": 131,
+        "min_page": 131,
+        "name": ""
+      }
+    ]
   },
   {
     "slug": "bc-core-rulebook",

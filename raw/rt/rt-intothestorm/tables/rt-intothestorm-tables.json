@@ -2502,6 +2502,187 @@
    }
   },
   {
+   "page": 131,
+   "header": [
+    "Name",
+    "Protection",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "force-field",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Archeotech Shield",
+      "Protection": "60",
+      "Wt": "1.5 kg",
+      "Availability": "Near Unique"
+     },
+     "section": "Table 3—9: Fields",
+     "y": 635.5
+    },
+    {
+     "cells": {
+      "Name": "Conversion Field",
+      "Protection": "50",
+      "Wt": "1 kg",
+      "Availability": "Extremely Rare"
+     },
+     "section": "Table 3—9: Fields",
+     "y": 647.5
+    },
+    {
+     "cells": {
+      "Name": "Displacer Field",
+      "Protection": "55",
+      "Wt": "2 kg",
+      "Availability": "Near Unique"
+     },
+     "section": "Table 3—9: Fields",
+     "y": 660.0
+    },
+    {
+     "cells": {
+      "Name": "Eldar Forceshield",
+      "Protection": "75",
+      "Wt": ".2 kg",
+      "Availability": "Unique"
+     },
+     "section": "Table 3—9: Fields",
+     "y": 672.5
+    },
+    {
+     "cells": {
+      "Name": "Power Field (Personal)",
+      "Protection": "80",
+      "Wt": "50 kg",
+      "Availability": "Near Unique"
+     },
+     "section": "Table 3—9: Fields",
+     "y": 684.5
+    },
+    {
+     "cells": {
+      "Name": "Power Field (Vehicle/ Emplacement)",
+      "Protection": "80",
+      "Wt": "500 kg",
+      "Availability": "Extremely Rare"
+     },
+     "section": "Table 3—9: Fields",
+     "y": 702.5
+    },
+    {
+     "cells": {
+      "Name": "Refractor Field",
+      "Protection": "30",
+      "Wt": "2 kg",
+      "Availability": "Very Rare"
+     },
+     "section": "Table 3—9: Fields",
+     "y": 720.0
+    },
+    {
+     "cells": {
+      "Name": "Salvation Shield",
+      "Protection": "70",
+      "Wt": ".05 kg",
+      "Availability": "Near Unique"
+     },
+     "section": "Table 3—9: Fields",
+     "y": 732.5
+    }
+   ],
+   "header_x": [
+    338.9,
+    425.4,
+    458.8,
+    493.4
+   ],
+   "y": 623.0,
+   "zone": {
+    "x0": 330.9,
+    "x1": 603.8,
+    "baselines": [
+     608.0,
+     623.0,
+     635.5,
+     647.5,
+     660.0,
+     672.5,
+     684.5,
+     697.0,
+     702.5,
+     708.0,
+     720.0,
+     732.5
+    ]
+   }
+  },
+  {
+   "page": 134,
+   "header": [
+    "Name",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "gear",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Blast Goggles",
+      "Wt": ".5 kg",
+      "Availability": "Common"
+     },
+     "section": null,
+     "y": 697.0
+    },
+    {
+     "cells": {
+      "Name": "Rockhound Voidware Suit",
+      "Wt": "30 kg",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 709.0
+    },
+    {
+     "cells": {
+      "Name": "Slip Suit",
+      "Wt": "7.5 kg",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 721.0
+    },
+    {
+     "cells": {
+      "Name": "Targeting Monocle",
+      "Wt": ".02 kg",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 733.0
+    }
+   ],
+   "header_x": [
+    56.9,
+    159.6,
+    214.7
+   ],
+   "y": 685.0,
+   "zone": {
+    "x0": 48.9,
+    "x1": 279.4,
+    "baselines": [
+     685.0,
+     697.0,
+     709.0,
+     721.0,
+     733.0
+    ]
+   }
+  },
+  {
    "page": 135,
    "header": [
     "Name",

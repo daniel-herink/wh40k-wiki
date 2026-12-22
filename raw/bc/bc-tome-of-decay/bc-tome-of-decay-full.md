@@ -1170,23 +1170,28 @@ Shotguns using Scourge Shells lose the Scatter Quality, but increase their Penet
 
 Table 2–4: Special Ammunition
 
-Name Can Upgrade Availability Bloodrot Rounds
+<!-- table: gear (structured; see tables/*-tables.json) -->
 
-Heavy Bolter, Legion Heavy Bolter
-
-Extremely Rare
-
-Assault Shotguns, Legion Shotguns, Shotguns
-
-Scourge Shells
-
-Rare
+| Name | Upgrades | Availability |
+|---|---|---|
+| Bloodrot Rounds | Heavy Bolter, Legion Heavy Bolter | Extremely Rare |
+| Scourge Shells | Assault Shotguns, Legion Shotguns, Shotguns | Rare |
 
 <!-- page 46 -->
 
 Table 2–5: Cybernetic Horrors
 
-Name Availability Weapon Profile Dendrite Blade† Rare Melee; 1d10+4 R; Pen 3; Flexible, Razor Sharp Mechatendril† Very Rare Melee; 1d10+5 I; Pen 0; Flexible Plague Claw Extremely Rare Melee; 1d10+2 I; Pen 2; Decay (3), Tearing †A Heretic can only have a number of Dendrite Blades and/or Mechatendrils up to his Toughness Bonus.
+†A Heretic can only have a number of Dendrite Blades and/or Mechatendrils up to his Toughness Bonus.
+
+<!-- table: gear (structured; see tables/*-tables.json) -->
+
+| Name | Availability | Notes |
+|---|---|---|
+| Dendrite Blade† | Rare | Melee; 1d10+4 R; Pen 3; Flexible, Razor Sharp |
+| Mechatendril† | Very Rare | Melee; 1d10+5 I; Pen 0; Flexible |
+| Plague Claw | Extremely Rare | Melee; 1d10+2 I; Pen 2; Decay (3), Tearing |
+
+† A Heretic can only have a number of Dendrite Blades and/or Mechatendrils up to his Toughness Bonus.
 
 ## CYBERNETIC HORRORS
 

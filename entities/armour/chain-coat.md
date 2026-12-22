@@ -3,12 +3,11 @@ title: "Chain Coat"
 slug: chain-coat
 type: armour
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-22
 lines: [dh1]
 tags: [armour, line-dh1, no-description]
 sources:
   - "dh1/dh1-core-rulebook p146"
-  - "dh1/dh1-game-master-s-kit p41"
 ---
 
 # Chain Coat
@@ -18,7 +17,6 @@ sources:
 | Source | Page | Locations | AP | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|
 | DH1 Core Rulebook | 146 | Arms, Body, Legs | 3 | 18 kg | 50 | Average |
-| DH1 Game Master's Kit | 41 | Arms, Body, Legs | 3 | — | — | — |
 
 ## Description
 

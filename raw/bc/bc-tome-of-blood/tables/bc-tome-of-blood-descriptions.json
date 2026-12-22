@@ -548,6 +548,156 @@
   {
    "table": 4,
    "row": 0,
+   "name": "Infernal Star",
+   "kind": "force-field",
+   "table_page": 44,
+   "section": null,
+   "match": "exact",
+   "chapter": 2,
+   "page": 45,
+   "heading": "Infernal Star",
+   "text": "A twisted parody of the Adeptus Astartes Iron Halo, this creation from the Hollow’s blasphemous forges protects its user with the power of Chaos and the scarcely understood knowledge of the Dark Age of Technology. Jagged, asymmetrical, and often incorporating various skull tokens or other devotional fetishes, the Infernal Star provides a solid barrier of energy that can keep a Heretic safe from his enemies. The Infernal Star is a force field (see page 178 of the Black Crusade Core Rulebook) with a rating of 50 and an overload of 01-05.",
+   "chars": 541,
+   "categories": []
+  },
+  {
+   "table": 4,
+   "row": 1,
+   "name": "Messian Sky-Splitter",
+   "kind": "force-field",
+   "table_page": 44,
+   "section": null,
+   "match": "exact",
+   "chapter": 2,
+   "page": 45,
+   "heading": "Messian Sky-Splitter",
+   "text": "Messia’s star, Xoson, is harsh and unforgiving, and Messia’s other cruel natural phenomena are often worse; only the hardiest of rig crews and the hordes of shambling mutants can survive its hellish environment. Against such conditions the people of Messia make do with what they can, but the richest and most fortunate few sometimes possess access to a unique piece of technology—the Sky-Splitter. Similar to a power field generator, the Sky-Splitter lessens the impact of Xoson’s unceasing heat and creates a protective bubble to block acid rain and windstorms. Fitted to the drill rigs and outrider bikes of the wealthiest drill-barons, as well as the holdings of the elite rulers of Mekonta, these exceptionally rare items can be the difference between life and death out in the burning Messian deserts. A Messian Sky-Splitter is a force field (see the Black Crusade Core Rulebook, page 178) with a rating of 65 and an overload of 01-10. The Sky-Splitter projects a field with a radius of 2m, enough to cover both the user and either a specific area of a drill-rig or smaller vehicle such as a bike. It also provides all those under its protection with the Resistance (Heat) Trait, and an immunity to Photon Flash grenades and similar items. A Sky-Splitter requires its own independent power source, such as a backpack power supply or an external source such as a bike’s engine. These power units are always supplied with the Sky-Splitter, last for 10 hours of constant use, and take 5 hours to recharge.",
+   "chars": 1508,
+   "categories": []
+  },
+  {
+   "table": 5,
+   "row": 0,
+   "name": "Bloodskull Pendant",
+   "kind": "gear",
+   "table_page": 46,
+   "section": null,
+   "match": "exact",
+   "chapter": 2,
+   "page": 45,
+   "heading": "Bloodskull Pendant",
+   "text": "Worn around the neck on an ornate brass chain that sizzles with relentless fury, the Bloodskull Pendant is as black as night and hums with power. On command the black swells to a luminous red and a faint glow surrounds the wearer. Slowly he begins to hover as unholy energies wrack his body. The buildup of power reaches its crescendo and the wearer’s arms flail outwards as a shockwave of blood-red lightning lashes at all nearby. The wearer collapses to the ground as the Bloodskull Pendant returns to its flat black colour, giving the wearer time to recover as the bones of his victims litter the ground. A Heretic with a Bloodskull Pendant can activate it as a Full Action, even if the user is Engaged in Melee. Everyone, friend or foe, within a 4 metre radius suffers 2d10 plus the user’s Corruption Bonus in Energy Damage with the Concussive (2) and Felling (4) Qualities. This Damage ignores Toughness Bonus and Armour, but is instead reduced by the victim’s Willpower Bonus. The Heretic must pass a Difficult (–10) Toughness Test each time he uses the Pendant, however, or become Stunned for 1d5 rounds. The Bloodskull Pendant takes 1 Round to recharge between uses, and only functions when the owning character is dedicated to Khorne.",
+   "chars": 1243,
+   "categories": []
+  },
+  {
+   "table": 5,
+   "row": 1,
+   "name": "Collar of Khorne",
+   "kind": "gear",
+   "table_page": 46,
+   "section": null,
+   "match": "exact",
+   "chapter": 2,
+   "page": 45,
+   "heading": "Collar of Khorne",
+   "text": "Said to be forged from Khorne’s own rage and hatred of all psykers, Collars of Khorne are gifted only to those that have given their lives to the Blood God. Each protects the wearer from cowardly sorcery or psychic powers, and once attached they can never be removed as long as the champion lives. Khorne’s terrible Flesh Hounds wear them, though when slain their collars return to their furious master. On rare occasions a collar is stolen from a fallen warrior, and these unattached collars are highly desired by those who have not yet received Khorne’s attention and attained one for themselves. Wearing the Collar of Khorne grants the user the same effects as having a Null Rod (Black Crusade Core Rulebook, page 185), and force weapons never gain their regular abilities against the wearer. If a Collar is placed on a defenseless psyker the metal contracts, consigning him to an agonising, choking death that cannot be avoided except through burning 1d5 Infamy or Fate Points.",
+   "chars": 981,
+   "categories": []
+  },
+  {
+   "table": 5,
+   "row": 2,
+   "name": "Horn of Chaos",
+   "kind": "gear",
+   "table_page": 46,
+   "section": null,
+   "match": "linked",
+   "chapter": 2,
+   "categories": [],
+   "page": 45,
+   "heading": "Horn of Chaos",
+   "text": "Ætheric devices of unknown provenance, Horns of Chaos are usually only seen in the hands of the daemonic legions. How such arcane devices came into the hands of mortals absent their infernal masters is a mystery to most, but each horn remains a potent artefact. A Heretic can use a Horn of Chaos to control Daemons, granting him +20 to any Command Test used to directly control the denizens of the Warp. The Horn can be used during combat as a Full Action where it will force those sanctified against Chaos (such as Ecclesiarchy Priests, Grey",
+   "chars": 542
+  },
+  {
+   "table": 5,
+   "row": 3,
+   "name": "Icon of Endless War",
+   "kind": "gear",
+   "table_page": 46,
+   "section": null,
+   "match": "contained",
+   "chapter": 2,
+   "page": 46,
+   "heading": "Icons of Endless War",
+   "text": "The eight Icons of Endless War were a rare collection of devotional symbols and banners that spread throughout the Vortex several millennia ago. Each one is unique in some way, be it a crimson banner of flayed skin, a symbol of Khorne that constantly drips blood, or a flaming brass skull that can never be extinguished. Despite their physical differences, the Icons all act to drive minions of Khorne to greater and more brutal acts of slaughter. An Icon of Endless War is a large banner or icon and must either be carried in one hand, or affixed to a sturdy backpack. When aloft, all those dedicated to Khorne that can see the icon may enter Frenzy as a Free Action (assuming they have the required Talent) and gain +10 to their Weapon Skill and Ballistic Skill Tests as long as it is in their sight. An Icon of Endless War only functions when a character dedicated to Khorne carries it.",
+   "chars": 889,
+   "categories": []
+  },
+  {
+   "table": 5,
+   "row": 4,
+   "name": "Skull Mask of Ang’grath",
+   "kind": "gear",
+   "table_page": 46,
+   "section": null,
+   "match": "exact",
+   "chapter": 2,
+   "page": 46,
+   "heading": "Skull Mask of Ang’grath",
+   "text": "Rumoured to be modelled after the horrific visage of the Lord of all Bloodthirsters, a Skull Mask of Ang’grath is a rare and arcane device of ancient and terrible power. Hideous to behold, each appears to grant the wearer some of Ang’grath’s skill in combat, turning the wearer into a veritable maelstrom of death. A Heretic with a Skull Mask of Ang’grath gains the Fear (2) Trait, or increases the level of Fear caused by a character that already has a Fear rating by one. It also grants the Battle Rage Talent and the Unnatural Weapon Skill (4) Trait. A Skull Mask of Ang’grath must rest on flesh and so cannot be worn with a helmet, and only functions when a character with the Mark of Khorne wears it.",
+   "chars": 705,
+   "categories": []
+  },
+  {
+   "table": 5,
+   "row": 5,
+   "name": "Skull Totem",
+   "kind": "gear",
+   "table_page": 46,
+   "section": null,
+   "match": "exact",
+   "chapter": 2,
+   "page": 46,
+   "heading": "Skull Totem",
+   "text": "Skull Totems are the works of dedicated blood-cults across the Vortex, usually created under the express instructions of a Khornate warlord or champion. They consist of skulls mounted around a thick brass rod, with each skull once belonging to an important or worthy warrior the champion slew. Runes of power are etched in blood across each skull, and the otherworldly power of the Skull Totem drives the warlord’s followers into the thickest of fighting. Most Skull Totems no longer belong to their original masters—some may have even had their own skull added to the totem—but they remain highly sought after from those looking to command Khorne’s legions. A Skull Totem is an icon and must either be carried in one hand, or affixed to a suitable backpack. When held aloft, the wearer and all those dedicated to Khorne that can see the totem may add their Willpower Bonus to their Charge Move, and gain a further +10 to Weapon Skill Tests when making a Charge Action. A Skull Totem only functions when a character dedicated to Khorne carries it.",
+   "chars": 1047,
+   "categories": []
+  },
+  {
+   "table": 5,
+   "row": 6,
+   "name": "Talisman of Burning Blood",
+   "kind": "gear",
+   "table_page": 46,
+   "section": null,
+   "match": "exact",
+   "chapter": 2,
+   "page": 46,
+   "heading": "Talisman of Burning Blood",
+   "text": "It is often said that Khorne cares not from where the blood flows, be it from those who stand against him or with him, and as such there are few that can be said to have gained the specific favour of the Blood God. Most servants of Khorne attempt to die gloriously in battle, claiming as many skulls in the name of their God as they can before they themselves are slain. However, those rare few who Khorne actually protects from death are sometimes granted a charm that infuses them with the raw essence of the Blood God’s power. Forged from the same brass used in Khorne’s throne, these so-called Talismans of Burning Blood allow the wearer to focus their aggression and the aggression of those nearby to a bloodboil, reaching levels of slaughter unknown to most mortal folk. Once per combat at the start of his Turn, a Heretic with a Talisman of Burning Blood can attempt to channel his rage through the Talisman as a Free Action. The Heretic must pass an Ordinary (+10) Willpower Test, although if he wants the Talisman’s effects to spread to his allies then each ally increases the difficulty of the Willpower Test by one level. The effects are determined by the number of Degrees of Success: 1: The Heretic (and allies) may re-roll Damage in Melee and gain Zealous Hatred on a 9+. 2: The Heretic (and allies) gains the above benefit, and may add +2 to Penetration in Melee. 3: As above, but the bonus Penetration is increased to +4. 4+: As above, but Zealous Hatred now occurs on an 8+. The effects last for a number of Rounds equal to the Heretic’s Willpower Bonus. Only a Heretic with the Mark of Khorne can use a Talisman of Burning Blood, although his allies can either be unaligned or dedicated to Khorne.",
+   "chars": 1715,
+   "categories": []
+  },
+  {
+   "table": 5,
+   "row": 7,
+   "name": "Venic Noose",
+   "kind": "gear",
+   "table_page": 46,
+   "section": null,
+   "match": "exact",
+   "chapter": 2,
+   "page": 46,
+   "heading": "Venic Noose",
+   "text": "The Venic Noose is a simple trap the tribesmen of Talax use to ensnare Daemons and other Warp creatures within the unnatural regions of the Screaming Vortex. In its simplest form, it is a lasso woven of sacrificial human sinew and hair, soaked in a combination of the Shaman-Smith’s own blood, the bone dust of a slain foe, and specially prepared briny water from Cho’unda. The stiffened cord serves as a capturing circle which, when baited with fresh blood, is almost irresistible to weaker Daemons of all types. In stronger rituals such as bindings for a Daemon Engine, the level of intricacy and complexity of the knots requires a much larger trap that require several people to carry. A Venic Noose grants +10 to any Ritual used to Summon or Bind a Daemon, but each use requires fresh blood as bait.",
+   "chars": 803,
+   "categories": []
+  },
+  {
+   "table": 6,
+   "row": 0,
    "name": "Hook Staff",
    "kind": "weapon-ranged",
    "table_page": 80,
@@ -557,7 +707,7 @@
    "categories": []
   },
   {
-   "table": 4,
+   "table": 6,
    "row": 1,
    "name": "Claw Net",
    "kind": "weapon-ranged",
@@ -568,7 +718,7 @@
    "categories": []
   },
   {
-   "table": 4,
+   "table": 6,
    "row": 2,
    "name": "Kroot Shortbow",
    "kind": "weapon-ranged",
@@ -579,7 +729,7 @@
    "categories": []
   },
   {
-   "table": 4,
+   "table": 6,
    "row": 3,
    "name": "Kroot Flintlock",
    "kind": "weapon-ranged",
@@ -590,7 +740,7 @@
    "categories": []
   },
   {
-   "table": 5,
+   "table": 7,
    "row": 0,
    "name": "Berin Choppa",
    "kind": "weapon-ranged",
@@ -601,7 +751,7 @@
    "categories": []
   },
   {
-   "table": 5,
+   "table": 7,
    "row": 1,
    "name": "Snappa Gun",
    "kind": "weapon-ranged",
@@ -612,7 +762,7 @@
    "categories": []
   },
   {
-   "table": 5,
+   "table": 7,
    "row": 2,
    "name": "Buzza Bomb",
    "kind": "weapon-ranged",
@@ -623,7 +773,7 @@
    "categories": []
   },
   {
-   "table": 5,
+   "table": 7,
    "row": 3,
    "name": "Rokkit Launcha",
    "kind": "weapon-ranged",
@@ -634,7 +784,7 @@
    "categories": []
   },
   {
-   "table": 5,
+   "table": 7,
    "row": 4,
    "name": "Buggy Busta",
    "kind": "weapon-ranged",

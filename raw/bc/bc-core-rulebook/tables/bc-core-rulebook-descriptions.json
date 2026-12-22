@@ -2771,6 +2771,621 @@
   {
    "table": 15,
    "row": 0,
+   "name": "Belt Feed",
+   "kind": "gear",
+   "table_page": 170,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 170,
+   "heading": "BELT FEED",
+   "text": "The weapons conventional magazine has been removed and replaced with a belt feed attachment and open bolt mechanism. This allows both increased rate of fire and clip size but makes it more prone to jamming. The weapon adds 2 to its full auto RoF (though only if it has a full auto RoF of at least 1 before being upgraded) and increases its clip size to 100 unless it is already higher. It gains the Unreliable Special Quality and loses the Reliable Special Quality if it has it.",
+   "chars": 478,
+   "categories": []
+  },
+  {
+   "table": 15,
+   "row": 1,
+   "name": "Censer Attachment",
+   "kind": "gear",
+   "table_page": 170,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 170,
+   "heading": "CENSER ATTACHMENT",
+   "text": "When added to any pole weapon such as a staff or flail, these censers can be lit to emit perfumed smoke, diseased vapours, euphoric substances, or other gases as desired. The effects of this depend on the gas or vapour used.",
+   "chars": 224,
+   "categories": []
+  },
+  {
+   "table": 15,
+   "row": 2,
+   "name": "Duellist’s Grip",
+   "kind": "gear",
+   "table_page": 170,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 170,
+   "heading": "DUELLIST’S GRIP",
+   "text": "True artists of the blade favour this stylised hilt grip, allowing them to wield their weapon with greater flexibility in swordplay. Such a grip adds +5 to Parry Tests made with this weapon.",
+   "chars": 190,
+   "categories": []
+  },
+  {
+   "table": 15,
+   "row": 3,
+   "name": "Extended Magazine",
+   "kind": "gear",
+   "table_page": 170,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 170,
+   "heading": "EXTENDED MAGAZINE",
+   "text": "The addition of a drum magazine or extended sickle clips gives the weapon more rounds before it needs to be reloaded. This upgrade increases the weapon’s clip size by 25 percent, rounding up.",
+   "chars": 191,
+   "categories": []
+  },
+  {
+   "table": 15,
+   "row": 4,
+   "name": "Fire Selector",
+   "kind": "gear",
+   "table_page": 170,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 170,
+   "heading": "FIRE SELECTOR",
+   "text": "For weapons that can use differing ammunition rounds, a shot selector can be fitted for ease of switching from one type to another. A weapon with a fire selector can have up to three different clips added to it (this is included as part of the upgrade). At the start of the shooter’s Turn, he can use his fire selector as a Free Action to choose which clip he wishes to draw ammo from that round.",
+   "chars": 396,
+   "categories": []
+  },
+  {
+   "table": 15,
+   "row": 5,
+   "name": "Mag-lock Holster/Scabbard",
+   "kind": "gear",
+   "table_page": 170,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 170,
+   "heading": "MAG-LOCK HOLSTER/SCABBARD",
+   "text": "A magnetic plate attached to the character’s body allows him to holster a melee or ranged weapon simply by sticking it to the outside of his armour. The weapon seems to hover over his body and is much faster to ready than normal. The character may ready a weapon with this upgrade as a Free Action.",
+   "chars": 298,
+   "categories": []
+  },
+  {
+   "table": 15,
+   "row": 6,
+   "name": "Melee Attachment",
+   "kind": "gear",
+   "table_page": 170,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 170,
+   "heading": "MELEE ATTACHMENT",
+   "text": "Bayonets, chain blades, and other long-bladed combat attachments can be fitted to most ranged weapons, making them more useful in assaults. A weapon with a melee attachment counts as a spear in close combat.",
+   "chars": 207,
+   "categories": []
+  },
+  {
+   "table": 15,
+   "row": 7,
+   "name": "Mono",
+   "kind": "gear",
+   "table_page": 170,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 171,
+   "heading": "MONO",
+   "text": "Mono weapons have specially-fashioned blades with superfine edges, which can easily cut through armour and never lose their edge. Mono weapons lose the Primitive Quality and add a +2 bonus to their Penetration. The Mono upgrade can be applied to a power weapon, but it has no effect whilst the power field is active. If the power field is ever lost or deactivated, the Mono upgrade’s bonuses will then apply. The Mono upgrade may be applied to any melee weapon, but when applied to close combat weapons that do not use an edge (e.g., hammers, mauls, etc.), it should be described in a different way. GMs are encouraged to come up with interesting definitions for non-edged weapons with the Mono upgrade. For example, a hammer with the Mono upgrade could be defined as having a pneumoshock enhancement. The in-game effects remain the same.",
+   "chars": 838,
+   "categories": []
+  },
+  {
+   "table": 15,
+   "row": 8,
+   "name": "Photo Sight",
+   "kind": "gear",
+   "table_page": 170,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 171,
+   "heading": "PHOTO SIGHT",
+   "text": "This is a weapon sight that enhances ambient light levels, improving the user’s vision and ability to see in the dark. A character using a Photo Sight suffers no penalties due to darkness.",
+   "chars": 188,
+   "categories": []
+  },
+  {
+   "table": 15,
+   "row": 9,
+   "name": "Pistol Grip",
+   "kind": "gear",
+   "table_page": 170,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 171,
+   "heading": "PISTOL GRIP",
+   "text": "A fairly ubiquitous upgrade, this simply modifies a weapon to add an extra (or “pistol”) grip to a Basic ranged weapon. This allows the weapon to be wielded in one hand without suffering the usual –20 penalty. However, when wielding a Basic weapon with a pistol grip one-handed, the weapon’s range is halved. Note that the weapon can still be wielded twohanded without the penalty. Also, note that this does not turn Basic Weapons into Pistol weapons, meaning they cannot be used in conjunction with the Gunfighter Talent, for example. The GM has final say over what weapons can benefit from a pistol grip. However, certain Basic weapons that are either particularly heavy (such as melta weapons and plasma weapons) or particularly unwieldy (such as a long-las or sniper rifle) cannot be wielded one-handed even with a pistol grip, though they certainly may have one for aesthetic purposes (many weapons do in fact possess “pistol” grips, but cannot be wielded one-handed).",
+   "chars": 973,
+   "categories": []
+  },
+  {
+   "table": 15,
+   "row": 10,
+   "name": "Recoil Baffling",
+   "kind": "gear",
+   "table_page": 170,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 171,
+   "heading": "RECOIL BAFFLING",
+   "text": "Though the use of cunning compensators and countervelocity breaks, the weapon is much easier to handle when fired on full auto. The wielder suffers no penalty to hit when moving and firing the weapon on full auto.",
+   "chars": 213,
+   "categories": []
+  },
+  {
+   "table": 15,
+   "row": 11,
+   "name": "Red Dot Laser Sight",
+   "kind": "gear",
+   "table_page": 170,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 171,
+   "heading": "RED-DOT LASER SIGHT",
+   "text": "This is a laser sight that grants a +10 bonus to Ballistic Skill Tests when the weapon is fired on single shot. The only drawback of the Red-Dot sight is there is a chance for foes to ‘spot the dot’ allowing them sense an attack before it happens. A Hard (–20) Perception Test allows the target to notice the dot and possibly take preventive action.",
+   "chars": 349,
+   "categories": []
+  },
+  {
+   "table": 15,
+   "row": 12,
+   "name": "Silencer",
+   "kind": "gear",
+   "table_page": 170,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 171,
+   "heading": "SILENCER",
+   "text": "Silencers lower the noise (and flash to a degree) from a weapon’s discharge, preventing detection of the shot. Awareness Tests to hear shots made with a silenced weapon suffer an additional –20 penalty and can only be attempted at half the normal distance for detecting gunshots.",
+   "chars": 279,
+   "categories": []
+  },
+  {
+   "table": 15,
+   "row": 13,
+   "name": "Spread Limiter",
+   "kind": "gear",
+   "table_page": 170,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 171,
+   "heading": "SPREAD LIMITER",
+   "text": "An extended barrel and chamber compressors mean that each round in a burst or shatter shot retains a closer grouping. When determining hit locations for Semi and Full Auto bursts using",
+   "chars": 184,
+   "categories": []
+  },
+  {
+   "table": 15,
+   "row": 14,
+   "name": "Storm Field",
+   "kind": "gear",
+   "table_page": 170,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 171,
+   "heading": "STORM FIELD",
+   "text": "A power weapon can be fitted with an overcharged generator to increase the output of its power field, though it is not without risk as the cracking halo of energy can sometime be as dangerous to the user as his foes. The weapon increases its Damage and Penetration by 2 and any weapon without the Power Field, Force, Natural Weapon, or Warp Weapon Quality or Trait which parries or is parried by a weapon with a Storm Field is automatically destroyed. If the wielder rolls an unmodified 91-00 when making attacks with the weapon he has been touched by the field and takes one hit from the weapon that cannot be evaded (do not add the bearer’s Strength Bonus to this damage roll).",
+   "chars": 679,
+   "categories": []
+  },
+  {
+   "table": 15,
+   "row": 15,
+   "name": "Suspensor",
+   "kind": "gear",
+   "table_page": 170,
+   "section": null,
+   "match": "plural",
+   "chapter": 5,
+   "page": 171,
+   "heading": "SUSPENSORS",
+   "text": "These anti-grav plates and studs attach to a weapon or piece of equipment, making the use of heavy or cumbersome devices much easier by offsetting some of their weight. Suspensors reduce the weight of a weapon by one-half. When firing a weapon with suspensors, the operator always counts as braced.",
+   "chars": 298,
+   "categories": []
+  },
+  {
+   "table": 15,
+   "row": 16,
+   "name": "Telescopic Sight",
+   "kind": "gear",
+   "table_page": 170,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 171,
+   "heading": "TELESCOPIC SIGHT",
+   "text": "Telescopic sights magnify the target’s image, and are especially useful for long-range shots that need to hit a very specific target location. A weapon with a telescopic sight ignores penalties for Long and Extreme range as long as the shooter takes a Full Action to Aim.",
+   "chars": 271,
+   "categories": []
+  },
+  {
+   "table": 15,
+   "row": 17,
+   "name": "Venom Drip",
+   "kind": "gear",
+   "table_page": 170,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 171,
+   "heading": "VENOM DRIP",
+   "text": "Many servants of the Dark Gods, especially followers of Father Nurgle, are eager to share their latest toxic creations with their foes. A Venom Drip will continually secrete the stored liquids across the blade, ensuring that it will seep into any cut and bring even more suffering to the wretched lackeys of the corpse-god. This upgrade gives the weapon the Toxic (0) Quality, though this may change depending on the specific venom used.",
+   "chars": 437,
+   "categories": []
+  },
+  {
+   "table": 16,
+   "row": 0,
+   "name": "Ammo Glutton",
+   "kind": "gear",
+   "table_page": 172,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 172,
+   "heading": "AMMO GLUTTON",
+   "text": "Due to poor design or an erratic rate of fire, the weapon uses up more ammunition than it should without any noticeable improvement in performance. For every shot the weapon fires it uses up two rounds of ammo.",
+   "chars": 210,
+   "categories": []
+  },
+  {
+   "table": 16,
+   "row": 1,
+   "name": "Cursed Metal",
+   "kind": "gear",
+   "table_page": 172,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 172,
+   "heading": "CURSED METAL",
+   "text": "Crafted from a strange or alien material which hums and glows, the weapon can be dangerous to the user if held for too long. At the end of every combat in which the weapon is used (even if only once) the wielder must make a Toughness Test or suffer 1 Wound without reduction for armour or Toughness.",
+   "chars": 299,
+   "categories": []
+  },
+  {
+   "table": 16,
+   "row": 2,
+   "name": "Feral Manufacture",
+   "kind": "gear",
+   "table_page": 172,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 172,
+   "heading": "FERAL MANUFACTURE",
+   "text": "The weapon has been created by primitives on a feral world; cobbled together from half-understood plans using crude local components. The weapon gains the Primitive (7) Quality.",
+   "chars": 177,
+   "categories": []
+  },
+  {
+   "table": 16,
+   "row": 3,
+   "name": "Fiendish Recoil",
+   "kind": "gear",
+   "table_page": 172,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 172,
+   "heading": "FIENDISH RECOIL",
+   "text": "Almost completely devoid of any kind of recoil compensation, the weapon bucks and leaps about in the wielder’s hands when he fires it at its full rate of fire. When firing the weapon on Full Auto the wielder suffers a –10 to hit or a –20 if he moves in the same round.",
+   "chars": 268,
+   "categories": []
+  },
+  {
+   "table": 16,
+   "row": 4,
+   "name": "Homemade Rounds",
+   "kind": "gear",
+   "table_page": 172,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 172,
+   "heading": "HOMEMADE ROUNDS",
+   "text": "Re-chambered by some forgotten armourer, the weapon has been designed to be used with an outdated or hard-to-find ammo. This means the majority of the rounds its uses will be crafted from crude modifications or poor replacements. The weapon reduces the Damage it deals by –1 and gains the Unreliable Quality, or loses the Reliable Quality instead if it possesses that Quality. Characters can, of course, try to find the specific ammo for their unusual weapon using the rules below for Special Ammunition, counting a clip for the weapon as Average Availability, which will negate the effects of the downgrade when used.",
+   "chars": 618,
+   "categories": []
+  },
+  {
+   "table": 16,
+   "row": 5,
+   "name": "Noxious Discharge",
+   "kind": "gear",
+   "table_page": 172,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 172,
+   "heading": "NOXIOUS DISCHARGE",
+   "text": "When the weapon is fired, it expels waste from vents along its barrel, creating a noxious cloud around the firer. Each time the wielder fires the weapon he creates a smoke cloud one metre in diameter (see page 243 for rules on Smoke) that surrounds him. The cloud remains until the end of his following turn.",
+   "chars": 308,
+   "categories": []
+  },
+  {
+   "table": 16,
+   "row": 6,
+   "name": "Overloaded Frame",
+   "kind": "gear",
+   "table_page": 172,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 172,
+   "heading": "OVERLOADED FRAME",
+   "text": "Excessively bulky and robust in construction, the weapon is difficult to move and must be set up before it can be fired. The weapon must be braced to fire in the same way as a Heavy Weapon (see page 147), though the firer need not use a bipod, tripod or similar mounting.",
+   "chars": 271,
+   "categories": []
+  },
+  {
+   "table": 16,
+   "row": 7,
+   "name": "Scavenged",
+   "kind": "gear",
+   "table_page": 172,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 172,
+   "heading": "SCAVENGED",
+   "text": "In the Vortex, bone-pickers constantly scavenge the endless fields of war for weapons, hammering them back into shape so they may be sold back to warlords to spread further carnage. A scavenged weapon is made of mismatched parts or has been poorly repaired. Scavenged ranged weapons gain the Unreliable Special Quality and lose the Reliable Quality if they have it. Scavenged melee weapons become Unbalanced and lose the Balanced Quality if they have it. In addition, if a Scavenged weapon ever rolls an unmodified 00 on an attack roll it is destroyed, as it simply falls apart.",
+   "chars": 578,
+   "categories": []
+  },
+  {
+   "table": 16,
+   "row": 8,
+   "name": "Single Shot",
+   "kind": "gear",
+   "table_page": 172,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 172,
+   "heading": "SINGLE SHOT",
+   "text": "Quite often the easiest way to make a weapon easier and cheaper to manufacture is to simplify its design. Like the well known Las-Lock, a single shot weapon is a version capable of only firing a single round at a time, sacrificing rapid fire and reload speed for ease of use. A single shot weapon reduces its RoF to S/-/- and its clip size to 1. As some compensation it gains the Reliable Special Quality if it does not have it.",
+   "chars": 428,
+   "categories": []
+  },
+  {
+   "table": 16,
+   "row": 9,
+   "name": "Slow Recharge",
+   "kind": "gear",
+   "table_page": 172,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 172,
+   "heading": "SLOW RECHARGE",
+   "text": "Poor power supply or damaged conduits means the weapon fires slower than it normally would as it needs time between shots to build back up its power. The weapon gains the Recharge Special Quality.",
+   "chars": 196,
+   "categories": []
+  },
+  {
+   "table": 17,
+   "row": 0,
+   "name": "Amputator Shells",
+   "kind": "gear",
+   "table_page": 173,
+   "section": "Ammunition",
+   "match": "exact",
+   "chapter": 5,
+   "page": 173,
+   "heading": "AMPUTATOR SHELLS",
+   "text": "Explosive and filled with micro-shrapnel, these bullets are designed to shear flesh and shatter bone, shredding bodies and blowing limbs away. Amputator Shells add +2 to Damage rolls. When used in any weapon with the Scatter Quality, the weapon loses the Scatter Quality.",
+   "chars": 271,
+   "categories": []
+  },
+  {
+   "table": 17,
+   "row": 1,
+   "name": "Barbed Rounds",
+   "kind": "gear",
+   "table_page": 173,
+   "section": "Ammunition",
+   "match": "exact",
+   "chapter": 5,
+   "page": 173,
+   "heading": "BARBED ROUNDS",
+   "text": "Barbed rounds are hollow shells or glass-tipped bullets filled with hundreds of tiny razor filaments which scatter within the wound and continue to rip and cut the target until removed. The weapon gains the Crippling (1) Quality.",
+   "chars": 229,
+   "categories": []
+  },
+  {
+   "table": 17,
+   "row": 2,
+   "name": "Dumdum Bullets",
+   "kind": "gear",
+   "table_page": 173,
+   "section": "Ammunition",
+   "match": "exact",
+   "chapter": 5,
+   "page": 173,
+   "heading": "DUMDUM BULLETS",
+   "text": "These heavy blunt bullets cause maximum tissue damage and can tear apart soft targets, though they are less effective against armour. Dumdum bullets add +2 to the weapon’s Damage, but reduce a weapon’s Pen by 2 to a minimum of 0. If the weapon has Pen 0, these bullets add +1 to the weapon’s Damage instead.",
+   "chars": 307,
+   "categories": []
+  },
+  {
+   "table": 17,
+   "row": 3,
+   "name": "Explosive Arrows",
+   "kind": "gear",
+   "table_page": 173,
+   "section": "Ammunition",
+   "match": "exact",
+   "chapter": 5,
+   "page": 173,
+   "heading": "EXPLOSIVE ARROWS",
+   "text": "Explosive arrows and quarrels might be crudely tipped with shells or treated with a variety of unstable alchemical compounds. Attacks with these arrows suffer a –10 to hit, Damage becomes Explosive (X), and the weapon loses the Primitive Quality.",
+   "chars": 246,
+   "categories": []
+  },
+  {
+   "table": 17,
+   "row": 4,
+   "name": "Hellfire Bolt Rounds",
+   "kind": "gear",
+   "table_page": 173,
+   "section": "Ammunition",
+   "match": "exact",
+   "chapter": 5,
+   "page": 173,
+   "heading": "HELLFIRE BOLT ROUNDS",
+   "text": "Originally created by the Imperium to combat the Tyranid threat, these bolt rounds contain a powerful mutagenic acid that eats through living material with horrific speed. Several Chaos Space Marine warbands in the Vortex have taken these rounds from the bodies of Loyalist Space Marines and used them in turn. The weapon gains the Toxic (3) Quality and inflicts Zealous Hatred on a 9 or 10 when used against living targets. When used with a Heavy Bolter, these rounds change the weapon’s RoF to S/–/– and add the Blast (3) Quality. When used against a Horde, each Hit from a Hellfire Round deals 1 additional damage to the Horde’s Magnitude.",
+   "chars": 642,
+   "categories": []
+  },
+  {
+   "table": 17,
+   "row": 5,
+   "name": "High-grade Promethium",
+   "kind": "gear",
+   "table_page": 173,
+   "section": "Ammunition",
+   "match": "exact",
+   "chapter": 5,
+   "page": 174,
+   "heading": "HIGH-GRADE PROMETHIUM",
+   "text": "Most promethium is poorly refined or has already been through the engines of a shuttle or generator before it finds its way into the canisters of a flamer; high-grade promethium, as the name suggests, is of a much better quality and allows a flamer to fire further with a cleaner jet. The weapon adds 20 to its range.",
+   "chars": 317,
+   "categories": []
+  },
+  {
+   "table": 17,
+   "row": 6,
+   "name": "Hot-shot Charge Pack",
+   "kind": "gear",
+   "table_page": 173,
+   "section": "Ammunition",
+   "match": "exact",
+   "chapter": 5,
+   "page": 174,
+   "heading": "HOT-SHOT CHARGE PACK",
+   "text": "This is a powerful charge pack for a las weapon, favoured by snipers. Each hot-shot charge pack is good for only a single shot. A weapon using a hot-shot charge adds 3 to its Damage, gains the Tearing Special Quality, and gains a Penetration of 4. However, the weapon loses its Reliable Quality, and its clip is reduced to one.",
+   "chars": 327,
+   "categories": []
+  },
+  {
+   "table": 17,
+   "row": 7,
+   "name": "Inferno Shells",
+   "kind": "gear",
+   "table_page": 173,
+   "section": "Ammunition",
+   "match": "exact",
+   "chapter": 5,
+   "page": 174,
+   "heading": "INFERNO SHELLS",
+   "text": "These shells contain a volatile, clinging gel that ignites on contact with the target. The weapon gains the Flame Special Quality.",
+   "chars": 130,
+   "categories": []
+  },
+  {
+   "table": 17,
+   "row": 8,
+   "name": "Man-Stopper Bullets",
+   "kind": "gear",
+   "table_page": 173,
+   "section": "Ammunition",
+   "match": "exact",
+   "chapter": 5,
+   "page": 174,
+   "heading": "MAN-STOPPER BULLETS",
+   "text": "These densely tipped bullets are designed to punch through armour. A weapon using man-stopper bullets changes its Penetration to 3.",
+   "chars": 131,
+   "categories": []
+  },
+  {
+   "table": 17,
+   "row": 9,
+   "name": "Metal Storm Rounds",
+   "kind": "gear",
+   "table_page": 173,
+   "section": "Ammunition",
+   "match": "contained",
+   "chapter": 5,
+   "page": 174,
+   "heading": "METAL STORM BOLT ROUNDS",
+   "text": "Tipped with proximity detonators, these rounds explode after leaving the barrel, spraying out cones of shrapnel and making them ideal for dealing with massed foes or those behind cover. The weapon’s Damage and Penetration are both reduced by 2 but it gains the Blast (2) Quality.",
+   "chars": 279,
+   "categories": []
+  },
+  {
+   "table": 17,
+   "row": 10,
+   "name": "Purified Plasma",
+   "kind": "gear",
+   "table_page": 173,
+   "section": "Ammunition",
+   "match": "exact",
+   "chapter": 5,
+   "page": 174,
+   "heading": "PURIFIED PLASMA",
+   "text": "With experience and the right equipment an armourer can create a more pure mix of plasma for plasma weapons mitigating their reputation of constantly overheating. The weapon loses the Overheating Special Quality.",
+   "chars": 212,
+   "categories": []
+  },
+  {
+   "table": 17,
+   "row": 11,
+   "name": "Stalker Bolt Rounds",
+   "kind": "gear",
+   "table_page": 173,
+   "section": "Ammunition",
+   "match": "exact",
+   "chapter": 5,
+   "page": 174,
+   "heading": "STALKER BOLT ROUNDS",
+   "text": "Designed for sniping these rounds make a bolt weapon almost completely silent as the round exits the weapon with only a hushed hiss. Awareness Tests to hear shots made with stalker rounds suffer an additional –30 penalty and can only be attempted within 30 metres of the firer. However, reduce this weapon’s Damage by 2.",
+   "chars": 320,
+   "categories": []
+  },
+  {
+   "table": 17,
+   "row": 12,
+   "name": "Tox Rounds",
+   "kind": "gear",
+   "table_page": 173,
+   "section": "Ammunition",
+   "match": "exact",
+   "chapter": 5,
+   "page": 174,
+   "heading": "TOX ROUNDS",
+   "text": "Tox rounds are either covered in biological contaminates or are radioactive and can cause excessive tissue damage if they find their way to flesh. The weapon gains the Toxic (2) Quality.",
+   "chars": 186,
+   "categories": []
+  },
+  {
+   "table": 18,
+   "row": 0,
    "name": "Underhive Leathers",
    "kind": "armour",
    "table_page": 175,
@@ -2789,7 +3404,7 @@
    "category_text": "While not always of primitive manufacture, these armours are all basic and suited more to the casual violence of a taproom brawl than defending against the high-powered weapons of the 41st millennia. Mostly made from animal hides or wrought metal, these generally provide only minimal protection in real combat situations."
   },
   {
-   "table": 15,
+   "table": 18,
    "row": 1,
    "name": "Quilted Vest",
    "kind": "armour",
@@ -2809,7 +3424,7 @@
    "category_text": "While not always of primitive manufacture, these armours are all basic and suited more to the casual violence of a taproom brawl than defending against the high-powered weapons of the 41st millennia. Mostly made from animal hides or wrought metal, these generally provide only minimal protection in real combat situations."
   },
   {
-   "table": 15,
+   "table": 18,
    "row": 2,
    "name": "Beast Furs",
    "kind": "armour",
@@ -2829,7 +3444,7 @@
    "category_text": "While not always of primitive manufacture, these armours are all basic and suited more to the casual violence of a taproom brawl than defending against the high-powered weapons of the 41st millennia. Mostly made from animal hides or wrought metal, these generally provide only minimal protection in real combat situations."
   },
   {
-   "table": 15,
+   "table": 18,
    "row": 3,
    "name": "Chainmail Coat",
    "kind": "armour",
@@ -2849,7 +3464,7 @@
    "category_text": "While not always of primitive manufacture, these armours are all basic and suited more to the casual violence of a taproom brawl than defending against the high-powered weapons of the 41st millennia. Mostly made from animal hides or wrought metal, these generally provide only minimal protection in real combat situations."
   },
   {
-   "table": 16,
+   "table": 19,
    "row": 0,
    "name": "Flak Helmet",
    "kind": "armour",
@@ -2869,7 +3484,7 @@
    "category_text": "Designed to be easily mass produced for armed forces, flak armour contains layers of ablative and impact-absorbent material and is effective against most small arms and nearby explosions and resultant shrapnel. It counts as 1 AP higher against indirect hits from a weapon with the Blast Quality."
   },
   {
-   "table": 16,
+   "table": 19,
    "row": 1,
    "name": "Flak Gauntlets",
    "kind": "armour",
@@ -2889,7 +3504,7 @@
    "category_text": "Designed to be easily mass produced for armed forces, flak armour contains layers of ablative and impact-absorbent material and is effective against most small arms and nearby explosions and resultant shrapnel. It counts as 1 AP higher against indirect hits from a weapon with the Blast Quality."
   },
   {
-   "table": 16,
+   "table": 19,
    "row": 2,
    "name": "Light Flak Cloak",
    "kind": "armour",
@@ -2909,7 +3524,7 @@
    "category_text": "Designed to be easily mass produced for armed forces, flak armour contains layers of ablative and impact-absorbent material and is effective against most small arms and nearby explosions and resultant shrapnel. It counts as 1 AP higher against indirect hits from a weapon with the Blast Quality."
   },
   {
-   "table": 16,
+   "table": 19,
    "row": 3,
    "name": "Flak Vest",
    "kind": "armour",
@@ -2929,7 +3544,7 @@
    "category_text": "Designed to be easily mass produced for armed forces, flak armour contains layers of ablative and impact-absorbent material and is effective against most small arms and nearby explosions and resultant shrapnel. It counts as 1 AP higher against indirect hits from a weapon with the Blast Quality."
   },
   {
-   "table": 16,
+   "table": 19,
    "row": 4,
    "name": "Flak Jacket",
    "kind": "armour",
@@ -2949,7 +3564,7 @@
    "category_text": "Designed to be easily mass produced for armed forces, flak armour contains layers of ablative and impact-absorbent material and is effective against most small arms and nearby explosions and resultant shrapnel. It counts as 1 AP higher against indirect hits from a weapon with the Blast Quality."
   },
   {
-   "table": 16,
+   "table": 19,
    "row": 5,
    "name": "Flak Cloak",
    "kind": "armour",
@@ -2969,7 +3584,7 @@
    "category_text": "Designed to be easily mass produced for armed forces, flak armour contains layers of ablative and impact-absorbent material and is effective against most small arms and nearby explosions and resultant shrapnel. It counts as 1 AP higher against indirect hits from a weapon with the Blast Quality."
   },
   {
-   "table": 16,
+   "table": 19,
    "row": 6,
    "name": "Guard Flak Armour",
    "kind": "armour",
@@ -2989,7 +3604,7 @@
    "category_text": "Designed to be easily mass produced for armed forces, flak armour contains layers of ablative and impact-absorbent material and is effective against most small arms and nearby explosions and resultant shrapnel. It counts as 1 AP higher against indirect hits from a weapon with the Blast Quality."
   },
   {
-   "table": 17,
+   "table": 20,
    "row": 0,
    "name": "Mesh Cowl",
    "kind": "armour",
@@ -3009,7 +3624,7 @@
    "category_text": "Mesh armour is made of thousands of linked thermoplas cells forming a fabric like material. Most are sophisticated and lightweight, able to withstand most impacts or heat energy by becoming momentarily ridged, spreading and dissipating the attack."
   },
   {
-   "table": 17,
+   "table": 20,
    "row": 1,
    "name": "Mesh Gloves",
    "kind": "armour",
@@ -3029,7 +3644,7 @@
    "category_text": "Mesh armour is made of thousands of linked thermoplas cells forming a fabric like material. Most are sophisticated and lightweight, able to withstand most impacts or heat energy by becoming momentarily ridged, spreading and dissipating the attack."
   },
   {
-   "table": 17,
+   "table": 20,
    "row": 2,
    "name": "Mesh Vest",
    "kind": "armour",
@@ -3049,7 +3664,7 @@
    "category_text": "Mesh armour is made of thousands of linked thermoplas cells forming a fabric like material. Most are sophisticated and lightweight, able to withstand most impacts or heat energy by becoming momentarily ridged, spreading and dissipating the attack."
   },
   {
-   "table": 17,
+   "table": 20,
    "row": 3,
    "name": "Mesh Combat Cloak",
    "kind": "armour",
@@ -3069,7 +3684,7 @@
    "category_text": "Mesh armour is made of thousands of linked thermoplas cells forming a fabric like material. Most are sophisticated and lightweight, able to withstand most impacts or heat energy by becoming momentarily ridged, spreading and dissipating the attack."
   },
   {
-   "table": 18,
+   "table": 21,
    "row": 0,
    "name": "Carapace Helm",
    "kind": "armour",
@@ -3089,7 +3704,7 @@
    "category_text": "Made of layered plates of armaplas, ceramite or other highly durable material, carapace armour is effective but generally heavy to wear. The stiff plates cannot easily cover flexible areas such as joints but offer significantly better protection than lighter kinds of armour."
   },
   {
-   "table": 18,
+   "table": 21,
    "row": 1,
    "name": "Carapace Vembraces",
    "kind": "armour",
@@ -3109,7 +3724,7 @@
    "category_text": "Made of layered plates of armaplas, ceramite or other highly durable material, carapace armour is effective but generally heavy to wear. The stiff plates cannot easily cover flexible areas such as joints but offer significantly better protection than lighter kinds of armour."
   },
   {
-   "table": 18,
+   "table": 21,
    "row": 2,
    "name": "Carapace Greaves",
    "kind": "armour",
@@ -3129,7 +3744,7 @@
    "category_text": "Made of layered plates of armaplas, ceramite or other highly durable material, carapace armour is effective but generally heavy to wear. The stiff plates cannot easily cover flexible areas such as joints but offer significantly better protection than lighter kinds of armour."
   },
   {
-   "table": 18,
+   "table": 21,
    "row": 3,
    "name": "Light Carapace",
    "kind": "armour",
@@ -3149,7 +3764,7 @@
    "category_text": "Made of layered plates of armaplas, ceramite or other highly durable material, carapace armour is effective but generally heavy to wear. The stiff plates cannot easily cover flexible areas such as joints but offer significantly better protection than lighter kinds of armour."
   },
   {
-   "table": 18,
+   "table": 21,
    "row": 4,
    "name": "Chest Carapace Plate",
    "kind": "armour",
@@ -3169,7 +3784,7 @@
    "category_text": "Made of layered plates of armaplas, ceramite or other highly durable material, carapace armour is effective but generally heavy to wear. The stiff plates cannot easily cover flexible areas such as joints but offer significantly better protection than lighter kinds of armour."
   },
   {
-   "table": 18,
+   "table": 21,
    "row": 5,
    "name": "Heavy Carapace",
    "kind": "armour",
@@ -3189,7 +3804,7 @@
    "category_text": "Made of layered plates of armaplas, ceramite or other highly durable material, carapace armour is effective but generally heavy to wear. The stiff plates cannot easily cover flexible areas such as joints but offer significantly better protection than lighter kinds of armour."
   },
   {
-   "table": 19,
+   "table": 22,
    "row": 0,
    "name": "Light Power Armour",
    "kind": "armour",
@@ -3209,7 +3824,7 @@
    "category_text": "Power armour is the standard by which all forms of human protection are measured. The first forms of power armour were constructed in humanity’s distant past. However, during the time of the Great Crusade, the Emperor ensured to equip his Legions with power armour. When the Warmaster Horus rebelled and half the Legions joined him, they took their power armour with them. Power armour protects the wearer with massive ceramite plates, and offers not only superior defence, it also augments the user’s strength from electrically motivated micro-fibre bundles running along the ceramite plates. Some Traitor Legionnaires still have their original power armour suits, preserved through diligent effort or by the vagaries of the Warp. Others have newer marks of power armour—looted from fallen foes or because the Chaos Space Marine in question is a more recent convert to the Ruinous Powers. Some may even have mismatched suits, with pieces replaced piecemeal as they fail. However, the Traitor Legionnaires are not the only ones who possess power armour. During the Great Crusade and in the 10,000 years since, suits of power armour have been constructed for human physiology. These “human” suits of power armour do not possess all of the complex subsystems of the Legion power armour, but they make humans formidable warriors nonetheless. All forms of power armour (Legion and Human) offer the following benefits and penalties: • Light power armour adds +10 to the wearer’s Strength Characteristic. • Power armour adds +20 to the wearer’s Strength characteristic and increases his size by one step (for example a human who is average size would become hulking). Note that Chaos Space Marines possess the Black Carapace, meaning they do not count their size as one step higher. • Power armour also requires a constant power supply, which must be carried by the wearer (usually as a back pack). A standard power supply lasts for 24 hours before it needs to be replaced or recharged. • While protective, armoured gloves are not ideal for fine manipulation. Delicate tasks suffer a –10 penalty unless using equipment designed to be used with power armour (generally, equipment designed to be used by Legions falls into this category). • Legion power armour is even larger t h a n regular power armour, and is designed specifically to be used with Legion weapons. Unless they have undergone certain modifications (at the very least the removal or modification of trigger guards!) non-Legion ranged weapons cannot be used with Legion power armour."
   },
   {
-   "table": 19,
+   "table": 22,
    "row": 1,
    "name": "Power Armour",
    "kind": "armour",
@@ -3224,7 +3839,7 @@
    "categories": []
   },
   {
-   "table": 19,
+   "table": 22,
    "row": 2,
    "name": "Legion Power Armour",
    "kind": "armour",
@@ -3239,7 +3854,7 @@
    "categories": []
   },
   {
-   "table": 19,
+   "table": 22,
    "row": 3,
    "name": "Terminator Armour",
    "kind": "armour",
@@ -3263,7 +3878,7 @@
    "category_text": "Power armour is the standard by which all forms of human protection are measured. The first forms of power armour were constructed in humanity’s distant past. However, during the time of the Great Crusade, the Emperor ensured to equip his Legions with power armour. When the Warmaster Horus rebelled and half the Legions joined him, they took their power armour with them. Power armour protects the wearer with massive ceramite plates, and offers not only superior defence, it also augments the user’s strength from electrically motivated micro-fibre bundles running along the ceramite plates. Some Traitor Legionnaires still have their original power armour suits, preserved through diligent effort or by the vagaries of the Warp. Others have newer marks of power armour—looted from fallen foes or because the Chaos Space Marine in question is a more recent convert to the Ruinous Powers. Some may even have mismatched suits, with pieces replaced piecemeal as they fail. However, the Traitor Legionnaires are not the only ones who possess power armour. During the Great Crusade and in the 10,000 years since, suits of power armour have been constructed for human physiology. These “human” suits of power armour do not possess all of the complex subsystems of the Legion power armour, but they make humans formidable warriors nonetheless. All forms of power armour (Legion and Human) offer the following benefits and penalties: • Light power armour adds +10 to the wearer’s Strength Characteristic. • Power armour adds +20 to the wearer’s Strength characteristic and increases his size by one step (for example a human who is average size would become hulking). Note that Chaos Space Marines possess the Black Carapace, meaning they do not count their size as one step higher. • Power armour also requires a constant power supply, which must be carried by the wearer (usually as a back pack). A standard power supply lasts for 24 hours before it needs to be replaced or recharged. • While protective, armoured gloves are not ideal for fine manipulation. Delicate tasks suffer a –10 penalty unless using equipment designed to be used with power armour (generally, equipment designed to be used by Legions falls into this category). • Legion power armour is even larger t h a n regular power armour, and is designed specifically to be used with Legion weapons. Unless they have undergone certain modifications (at the very least the removal or modification of trigger guards!) non-Legion ranged weapons cannot be used with Legion power armour."
   },
   {
-   "table": 19,
+   "table": 22,
    "row": 4,
    "name": "Legion Terminator Armour",
    "kind": "armour",
@@ -3287,7 +3902,7 @@
    "category_text": "Power armour is the standard by which all forms of human protection are measured. The first forms of power armour were constructed in humanity’s distant past. However, during the time of the Great Crusade, the Emperor ensured to equip his Legions with power armour. When the Warmaster Horus rebelled and half the Legions joined him, they took their power armour with them. Power armour protects the wearer with massive ceramite plates, and offers not only superior defence, it also augments the user’s strength from electrically motivated micro-fibre bundles running along the ceramite plates. Some Traitor Legionnaires still have their original power armour suits, preserved through diligent effort or by the vagaries of the Warp. Others have newer marks of power armour—looted from fallen foes or because the Chaos Space Marine in question is a more recent convert to the Ruinous Powers. Some may even have mismatched suits, with pieces replaced piecemeal as they fail. However, the Traitor Legionnaires are not the only ones who possess power armour. During the Great Crusade and in the 10,000 years since, suits of power armour have been constructed for human physiology. These “human” suits of power armour do not possess all of the complex subsystems of the Legion power armour, but they make humans formidable warriors nonetheless. All forms of power armour (Legion and Human) offer the following benefits and penalties: • Light power armour adds +10 to the wearer’s Strength Characteristic. • Power armour adds +20 to the wearer’s Strength characteristic and increases his size by one step (for example a human who is average size would become hulking). Note that Chaos Space Marines possess the Black Carapace, meaning they do not count their size as one step higher. • Power armour also requires a constant power supply, which must be carried by the wearer (usually as a back pack). A standard power supply lasts for 24 hours before it needs to be replaced or recharged. • While protective, armoured gloves are not ideal for fine manipulation. Delicate tasks suffer a –10 penalty unless using equipment designed to be used with power armour (generally, equipment designed to be used by Legions falls into this category). • Legion power armour is even larger t h a n regular power armour, and is designed specifically to be used with Legion weapons. Unless they have undergone certain modifications (at the very least the removal or modification of trigger guards!) non-Legion ranged weapons cannot be used with Legion power armour."
   },
   {
-   "table": 20,
+   "table": 23,
    "row": 0,
    "name": "Obsidian Armour†",
    "kind": "armour",
@@ -3311,7 +3926,7 @@
    "category_text": "The armours described above are the common forms seen throughout Imperial space on countless worlds and battlefields, but there are others that stand out no matter the setting. These are crafted by alien hands or arcane forges, and though they might seldom be found in the Imperium, in the renegade realms beyond Imperial control such items are easier to obtain."
   },
   {
-   "table": 20,
+   "table": 23,
    "row": 1,
    "name": "Xenos Hides",
    "kind": "armour",
@@ -3335,7 +3950,7 @@
    "category_text": "The armours described above are the common forms seen throughout Imperial space on countless worlds and battlefields, but there are others that stand out no matter the setting. These are crafted by alien hands or arcane forges, and though they might seldom be found in the Imperium, in the renegade realms beyond Imperial control such items are easier to obtain."
   },
   {
-   "table": 21,
+   "table": 24,
    "row": 0,
    "name": "Conversion Field",
    "kind": "force-field",
@@ -3350,7 +3965,7 @@
    "categories": []
   },
   {
-   "table": 21,
+   "table": 24,
    "row": 1,
    "name": "Displacer Field",
    "kind": "force-field",
@@ -3365,7 +3980,7 @@
    "categories": []
   },
   {
-   "table": 21,
+   "table": 24,
    "row": 2,
    "name": "Power Field (Personal)",
    "kind": "force-field",
@@ -3380,7 +3995,7 @@
    "categories": []
   },
   {
-   "table": 21,
+   "table": 24,
    "row": 3,
    "name": "Power Field (Vehicle/Emplacement)",
    "kind": "force-field",
@@ -3395,7 +4010,7 @@
    "categories": []
   },
   {
-   "table": 21,
+   "table": 24,
    "row": 4,
    "name": "Refractor Field",
    "kind": "force-field",
@@ -3410,7 +4025,7 @@
    "categories": []
   },
   {
-   "table": 22,
+   "table": 25,
    "row": 0,
    "name": "Backpack",
    "kind": "gear",
@@ -3425,7 +4040,7 @@
    "categories": []
   },
   {
-   "table": 22,
+   "table": 25,
    "row": 1,
    "name": "Barbed Ring/Venom Nail",
    "kind": "gear",
@@ -3440,7 +4055,7 @@
    "categories": []
   },
   {
-   "table": 22,
+   "table": 25,
    "row": 2,
    "name": "Cameleoline Cloak",
    "kind": "gear",
@@ -3455,7 +4070,7 @@
    "categories": []
   },
   {
-   "table": 22,
+   "table": 25,
    "row": 3,
    "name": "Clip/Drop Harness",
    "kind": "gear",
@@ -3470,7 +4085,7 @@
    "categories": []
   },
   {
-   "table": 22,
+   "table": 25,
    "row": 4,
    "name": "Deadpsace Earpiece",
    "kind": "gear",
@@ -3485,7 +4100,7 @@
    "categories": []
   },
   {
-   "table": 22,
+   "table": 25,
    "row": 5,
    "name": "Explosive Collar & Controller",
    "kind": "gear",
@@ -3500,7 +4115,7 @@
    "categories": []
   },
   {
-   "table": 22,
+   "table": 25,
    "row": 6,
    "name": "Filtration Plugs",
    "kind": "gear",
@@ -3515,7 +4130,7 @@
    "categories": []
   },
   {
-   "table": 22,
+   "table": 25,
    "row": 7,
    "name": "Photo-Visor/Contacts",
    "kind": "gear",
@@ -3530,7 +4145,7 @@
    "categories": []
   },
   {
-   "table": 22,
+   "table": 25,
    "row": 8,
    "name": "Preysense Goggles",
    "kind": "gear",
@@ -3545,7 +4160,7 @@
    "categories": []
   },
   {
-   "table": 22,
+   "table": 25,
    "row": 9,
    "name": "Rebreather",
    "kind": "gear",
@@ -3560,7 +4175,7 @@
    "categories": []
   },
   {
-   "table": 22,
+   "table": 25,
    "row": 10,
    "name": "Recoil Glove",
    "kind": "gear",
@@ -3575,7 +4190,7 @@
    "categories": []
   },
   {
-   "table": 22,
+   "table": 25,
    "row": 11,
    "name": "Respirator/Gas Mask",
    "kind": "gear",
@@ -3590,7 +4205,7 @@
    "categories": []
   },
   {
-   "table": 22,
+   "table": 25,
    "row": 12,
    "name": "Survival Suit",
    "kind": "gear",
@@ -3605,7 +4220,7 @@
    "categories": []
   },
   {
-   "table": 22,
+   "table": 25,
    "row": 13,
    "name": "Synskin",
    "kind": "gear",
@@ -3620,7 +4235,7 @@
    "categories": []
   },
   {
-   "table": 22,
+   "table": 25,
    "row": 14,
    "name": "Trophy Rack",
    "kind": "gear",
@@ -3635,7 +4250,7 @@
    "categories": []
   },
   {
-   "table": 22,
+   "table": 25,
    "row": 15,
    "name": "Void Suit",
    "kind": "gear",
@@ -3650,7 +4265,262 @@
    "categories": []
   },
   {
-   "table": 23,
+   "table": 26,
+   "row": 0,
+   "name": "Alcohol†",
+   "kind": "gear",
+   "table_page": 184,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 182,
+   "heading": "ALCOHOL",
+   "text": "Alcohol is perhaps the oldest drug used by mankind and perhaps the most diverse in form, and as mankind moved across the galaxy discovering new plant life even more methods of fermentation were invented. In its cheapest form, rotgut booze is the catchall term for the foul tasting but powerful brews that are also useful as industrial solvents and impromptu explosives. More refined distillations such as amasec and raenka represent the other end of the spectrum and are usually reserved for the foppish elite rather than the workers who toil to produce them. Alcohol grants the user +10 to any Toughness tests, and may also be used in some first aid situations to deaden pain or cleanse a wound. Users may suffer from drunkenness if they are not wary, and must take an Ordinary (+10) Toughness Test after imbibing with modifiers based on the beverage (Poor Craftsmanship is a Challenging (+0) Toughness Test, while Good and Best are a Routine (+20) and Easy (+30) Test, respectively). Failure means they suffer a –10 penalty to Agility, Perception, Intelligence, and Willpower based tests for the next hour plus one additional hour for every Degree of Failure.",
+   "chars": 1161,
+   "categories": []
+  },
+  {
+   "table": 26,
+   "row": 1,
+   "name": "Blue Fire†",
+   "kind": "gear",
+   "table_page": 184,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 182,
+   "heading": "BLUE FIRE (DRUG)",
+   "text": "Also known as Cerulean Flames to the nobility and other social elites and simply Blue to hive gangers, blue fire comes as small crystals that shine as if they had absorbed the sky on a perfectly clear day. When dropped in a vessel of water they dissolve, releasing a heatless flame of an even stronger hue. Users quickly breathe the cold fire into their lungs, where it rapidly travels in shivering tingles through the nerveways to the brain, lighting their eyes into glowing sapphires and igniting psychic consciousness. Blue fire lasts for 1d10 rounds and allows the user to reroll any Focus Power Test attempts made during that time. His soul burns brighter than normal during this time, however, and even Fettered power levels can trigger Psychic Phenomena as if they were Unfettered. The user must also make a Difficult (–10) Willpower Test or gain +1 Corruption Point when using this. This counts as gaining Corruption through a failing.",
+   "chars": 943,
+   "categories": []
+  },
+  {
+   "table": 26,
+   "row": 2,
+   "name": "D-dust†",
+   "kind": "gear",
+   "table_page": 184,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 183,
+   "heading": "D-DUST (DRUG)",
+   "text": "Though its full name is daemon dust, few use that term openly as loyalist ears may be listening. Others call it bone, for legend has it that this chalky white powder flecked with pink threads is the milled remains of those beings not native to this reality. Still others claim it is the dusty residue they exhaled in deep panting breaths, burning the air with the warp-energies running through their unnatural lungs. Those who sell it only smile softly, knowing that those wise enough to learn the truth are wise enough never to use it. A dose of “dust” or “d” is commonly inhaled through the nostrils or rubbed into the gums and acts quickly, transporting the arcane energies throughout the body and lasting for 2d5 rounds. The user must make a Hard (–20) Willpower Test to keep the drug under control; if successful the user gains the Daemonic Trait. If successful by two Degrees of Success he also gains the Phase Trait; if three or more he also gains the Warp Weapons Trait. If he fails his body is wracked with terrible contortions; he falls to the ground Stunned for the duration and gains a Corruption point for every round it lasts. If he fails by three or more Degrees, he gains one Mutation as well.",
+   "chars": 1209,
+   "categories": []
+  },
+  {
+   "table": 26,
+   "row": 3,
+   "name": "De-Tox",
+   "kind": "gear",
+   "table_page": 184,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 183,
+   "heading": "DE-TOX (DRUG)",
+   "text": "A common component in many combat kits, this powerful drug can negate the effects of most dangerous toxins if administered fast enough. A dose immediately ends the ongoing effects, both positive and negative, of any drugs, toxins or gases affecting the character (unless the effect states that de-tox is not effective against them). Using de-tox is both painful and debilitating, causing such unpleasant side effects as expulsion of fluids from almost every bodily orifice. Upon taking this drug, a character is stunned for a number of rounds equal to 1d10 minus his Toughness Bonus. A result of 0 or less means the character suffers no ill-effects.",
+   "chars": 649,
+   "categories": []
+  },
+  {
+   "table": 26,
+   "row": 4,
+   "name": "Frenzon†",
+   "kind": "gear",
+   "table_page": 184,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 183,
+   "heading": "FRENZON (DRUG)",
+   "text": "The generic name for a variety of combat drugs often used within penal legion units, frenzon is also used by underhive pitfighters and mercenary kill-teams. Once administered, the subject becomes fearless and fanatical in combat, gaining the Frenzy and Fearless Talents but also a –10 penalty to all Intelligence based tests. A single does lasts for 1d10 minutes.",
+   "chars": 363,
+   "categories": []
+  },
+  {
+   "table": 26,
+   "row": 5,
+   "name": "Lho Sticks†",
+   "kind": "gear",
+   "table_page": 184,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 183,
+   "heading": "LHO STICKS",
+   "text": "A commonly-used mild narcotic, lho is made from dried plant leaves, which when set alight produce a smoke that carries the addictive drug into the lungs. The leaves are wrapped with special papers or whole leaves to create a stick, easy to carry and easy to use. Some users make their own (perhaps not trusting others in this matter) while most use the massproduced sticks. Higher-end versions may be made from",
+   "chars": 410,
+   "categories": []
+  },
+  {
+   "table": 26,
+   "row": 6,
+   "name": "Ligature Oils",
+   "kind": "gear",
+   "table_page": 184,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 183,
+   "heading": "LIGATURE OILS",
+   "text": "Extracted from properly-sacrificed captives and brewed to specific standards, these liquids are highly prized by renegade technomats and Tech-Priests who have broken free of the oppressive cults of their brethren. If applied to a weapon (a Full Action) it will become immune to jamming for one game session.",
+   "chars": 307,
+   "categories": []
+  },
+  {
+   "table": 26,
+   "row": 7,
+   "name": "Mortis†",
+   "kind": "gear",
+   "table_page": 184,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 183,
+   "heading": "MORTIS (DRUG)",
+   "text": "Mortis acts to shut down metabolic processes to a near death level, rendering the user a corpse to all but the most dedicated of examiners. Users who have taken Mortis are so near death for the following 4d10 minutes that any Tests to determine the user’s status suffer a –30 penalty, with failure indicating the user is dead. Good Craftsmanship doses can be administered so the user can specify how long they last (up to 1 hour), while Poor doses only offer a –10 penalty to Tests.",
+   "chars": 482,
+   "categories": []
+  },
+  {
+   "table": 26,
+   "row": 8,
+   "name": "Obscura†",
+   "kind": "gear",
+   "table_page": 184,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 183,
+   "heading": "OBSCURA (DRUG)",
+   "text": "One of more common illegal narcotics, obscura is widespread due to the many smugglers and distributors operating across Imperial space any beyond. As an old and established drug, the effects have become standardised and are relatively dependable. Obscura can be ingested in a number of ways from injection, inhalation, skinpatch, and more. Obscura users enter a pleasant dream-like state for 1d5 hours (if required to engage in combat consider them under the effects of a hallucinogen grenade, see page 150). Once they wake, they enter a deep depression for 1d10 hours unless another dose of obscura is taken.",
+   "chars": 609,
+   "categories": []
+  },
+  {
+   "table": 26,
+   "row": 9,
+   "name": "Plas",
+   "kind": "gear",
+   "table_page": 184,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 184,
+   "heading": "PLAS (DRUG)",
+   "text": "Most wastrels of the nobility use this biomorphic chemical to mildly alter their facial features for such frivolities as romantic assignation or humour. Others apply it in stronger doses to let them meld their flesh more painfully, rearranging the flesh into new forms and new identities for clandestine rendezvous’ or other more serious applications. When applied to the skin, plas softens it to the consistency of soft wax for roughly five minutes, allowing the user to reshape it into new forms. Multiple applications allow even the flesh underneath to be moulded but with intense pain. These will gradually ware off in 1d5 days causing pain proportional to the extent of modification. This gives the subject a +30 against any Perception tests to determine his true identity and also to fool anyone into believing the false one. Poor doses will only do +10 to the same, while Good Craftsmanship applications will last 1-10 days as desired.",
+   "chars": 942,
+   "categories": []
+  },
+  {
+   "table": 26,
+   "row": 10,
+   "name": "Recaf",
+   "kind": "gear",
+   "table_page": 184,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 184,
+   "heading": "RECAF",
+   "text": "Technically not a drug, this popular beverage does contain natural chemicals that act as a mild stimulant. As it is primarily made from native ground and boiled plant leaves, the flavour and effects will vary depending on the world of origin (and sometimes even depending on the locale on the planet). Recaf has no in-game effect.",
+   "chars": 330,
+   "categories": []
+  },
+  {
+   "table": 26,
+   "row": 11,
+   "name": "Rez†",
+   "kind": "gear",
+   "table_page": 184,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 184,
+   "heading": "REZ (DRUG)",
+   "text": "This unnatural drug is also known as resonate. Users emit a balm of soothing psychic energies, placating denizens of the aetheric realms and calming unruly Warp disturbances. Only few care to know how it is made, as only the most powerful of slain sorcerers can provide the raw ingredients. For it is their ground bones, especially from those who summoned but were consumed by daemons, that make up each dose. Rez requires an Easy (+30) Willpower Test to activate after taking a dose and lasts for a number of minutes equal to the Degrees of Success multiplied by 10. During that time the user may subtract 2d10 from any rolls on the Psychic Phenomena or Perils of the Warp tables. Failing the Willpower Test, however, immediately triggers Psychic Phenomena.",
+   "chars": 758,
+   "categories": []
+  },
+  {
+   "table": 26,
+   "row": 12,
+   "name": "Rose†",
+   "kind": "gear",
+   "table_page": 184,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 184,
+   "heading": "ROSE (DRUG)",
+   "text": "Many a Chaos worshipper has had to depart from the strict confines of Imperial society as their desires for new sensations become too extreme. For such adventurers, Rose is the drug of choice, as it heightens all sensory input to a thrilling degree. The slightest touch becomes a razor’s caress, the softest whisper a sonic dagger of delight. A dose of rose lasts for roughly three hours. During that time the user gains the Dark Sight Trait and gains a +20 bonus to Perception based Tests. If the user ever passes a Test by five Degrees or more, however, he becomes overloaded by sensations and must take a Challenging (+0) Willpower Test or become Stunned for 1d5 rounds.",
+   "chars": 673,
+   "categories": []
+  },
+  {
+   "table": 26,
+   "row": 13,
+   "name": "Scab†",
+   "kind": "gear",
+   "table_page": 184,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 184,
+   "heading": "SCAB (DRUG)",
+   "text": "Scab is a favourite drug for those who follow the Lord of Plagues. Each dose of the thick purplish liquid worms into the user’s body with the sickening sensation that the gelatinous mess is somehow alive. For one hour the skin turns a sickly greyish-green and crusts over. Though the user looks deathly ill, the drug actually gives him +1 Toughness bonus for the hour. Multiple doses do not stack, and every use past the first in a 24 hour period inflicts 1d10+10 Agility Damage as the user is wracked by crippling pain.",
+   "chars": 520,
+   "categories": []
+  },
+  {
+   "table": 26,
+   "row": 14,
+   "name": "Slaught†",
+   "kind": "gear",
+   "table_page": 184,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 184,
+   "heading": "SLAUGHT (DRUG)",
+   "text": "Also known as “onslaught,” this drug heightens awareness and improves reaction time, speeding up the user but causing fatigue and neural damage with prolonged use. A dose increases the user’s Agility Bonus and Perception Bonus by 3 for 2d10 minutes; after that the user must take a Challenging (+0) Toughness Test or take a –20 penalty to Agility and Perception Tests for 1d5 hours.",
+   "chars": 382,
+   "categories": []
+  },
+  {
+   "table": 26,
+   "row": 15,
+   "name": "Spur†",
+   "kind": "gear",
+   "table_page": 184,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 184,
+   "heading": "SPUR (DRUG)",
+   "text": "Spur is a powerful stimulant that increases overall stamina, ideal for nasty firefights or assaults where a quick burst of energy is literally a lifesaver, but with a serious depressive crash occurring afterwards. Each dose lasts 2d10 minutes, during which the user cannot be Stunned and takes no Fatigue. Afterwards however the character takes –20 Penalty for Toughness and Agility Tests for one hour, as well as one Fatigue level for every two they would have received while the drug was active. Spur is very habit forming, and tests to withstand Addiction must be taken at a –10 penalty.",
+   "chars": 590,
+   "categories": []
+  },
+  {
+   "table": 26,
+   "row": 16,
+   "name": "Stimm†",
+   "kind": "gear",
+   "table_page": 184,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 184,
+   "heading": "STIMM (DRUG)",
+   "text": "Stimm provides short-term energy and stamina to users, allowing them overcome pain and bodily harm in order to keep fighting no matter what. Each dose of lasts 3d10 rounds and during this time a character ignores any negative effects to their characteristics from Damage or Critical Damage and cannot be stunned. When it wears off, the character takes a –20 penalty to Strength, Toughness and Agility Tests for one hour as their body recovers from the cumulative Damage.",
+   "chars": 470,
+   "categories": []
+  },
+  {
+   "table": 27,
    "row": 0,
    "name": "Auspex/Scanner",
    "kind": "gear",
@@ -3665,7 +4535,7 @@
    "categories": []
   },
   {
-   "table": 23,
+   "table": 27,
    "row": 1,
    "name": "Cartograph",
    "kind": "gear",
@@ -3680,7 +4550,7 @@
    "categories": []
   },
   {
-   "table": 23,
+   "table": 27,
    "row": 2,
    "name": "Chrono",
    "kind": "gear",
@@ -3695,7 +4565,7 @@
    "categories": []
   },
   {
-   "table": 23,
+   "table": 27,
    "row": 3,
    "name": "Combi-Tool",
    "kind": "gear",
@@ -3710,7 +4580,7 @@
    "categories": []
   },
   {
-   "table": 23,
+   "table": 27,
    "row": 4,
    "name": "Comm Leach",
    "kind": "gear",
@@ -3725,7 +4595,7 @@
    "categories": []
   },
   {
-   "table": 23,
+   "table": 27,
    "row": 5,
    "name": "Data-slate",
    "kind": "gear",
@@ -3740,7 +4610,7 @@
    "categories": []
   },
   {
-   "table": 23,
+   "table": 27,
    "row": 6,
    "name": "Demolition Charge",
    "kind": "gear",
@@ -3755,7 +4625,7 @@
    "categories": []
   },
   {
-   "table": 23,
+   "table": 27,
    "row": 7,
    "name": "Demolitions Kit",
    "kind": "gear",
@@ -3770,7 +4640,7 @@
    "categories": []
   },
   {
-   "table": 23,
+   "table": 27,
    "row": 8,
    "name": "Disguise Kit",
    "kind": "gear",
@@ -3785,7 +4655,7 @@
    "categories": []
   },
   {
-   "table": 23,
+   "table": 27,
    "row": 9,
    "name": "Forgery Kit",
    "kind": "gear",
@@ -3800,7 +4670,7 @@
    "categories": []
   },
   {
-   "table": 23,
+   "table": 27,
    "row": 10,
    "name": "Glow-Globe/Lamp",
    "kind": "gear",
@@ -3815,7 +4685,7 @@
    "categories": []
   },
   {
-   "table": 23,
+   "table": 27,
    "row": 11,
    "name": "Graffitio Paints",
    "kind": "gear",
@@ -3826,7 +4696,7 @@
    "categories": []
   },
   {
-   "table": 23,
+   "table": 27,
    "row": 12,
    "name": "Grapnel & Line",
    "kind": "gear",
@@ -3841,7 +4711,7 @@
    "categories": []
   },
   {
-   "table": 23,
+   "table": 27,
    "row": 13,
    "name": "Injector",
    "kind": "gear",
@@ -3856,7 +4726,7 @@
    "categories": []
   },
   {
-   "table": 23,
+   "table": 27,
    "row": 14,
    "name": "Lascutter",
    "kind": "gear",
@@ -3871,7 +4741,7 @@
    "categories": []
   },
   {
-   "table": 23,
+   "table": 27,
    "row": 15,
    "name": "Laud Hailer",
    "kind": "gear",
@@ -3886,7 +4756,7 @@
    "categories": []
   },
   {
-   "table": 23,
+   "table": 27,
    "row": 16,
    "name": "Scrap Code Generator",
    "kind": "gear",
@@ -3901,7 +4771,7 @@
    "categories": []
   },
   {
-   "table": 23,
+   "table": 27,
    "row": 17,
    "name": "Magnoculars",
    "kind": "gear",
@@ -3916,7 +4786,7 @@
    "categories": []
   },
   {
-   "table": 23,
+   "table": 27,
    "row": 18,
    "name": "Medi-kit",
    "kind": "gear",
@@ -3931,7 +4801,7 @@
    "categories": []
   },
   {
-   "table": 23,
+   "table": 27,
    "row": 19,
    "name": "Micro-bead",
    "kind": "gear",
@@ -3946,7 +4816,7 @@
    "categories": []
   },
   {
-   "table": 23,
+   "table": 27,
    "row": 20,
    "name": "Multikey",
    "kind": "gear",
@@ -3961,7 +4831,7 @@
    "categories": []
   },
   {
-   "table": 23,
+   "table": 27,
    "row": 21,
    "name": "Null Rod",
    "kind": "gear",
@@ -3976,7 +4846,7 @@
    "categories": []
   },
   {
-   "table": 23,
+   "table": 27,
    "row": 22,
    "name": "Pict Recorder",
    "kind": "gear",
@@ -3991,7 +4861,7 @@
    "categories": []
   },
   {
-   "table": 23,
+   "table": 27,
    "row": 23,
    "name": "Promethium",
    "kind": "gear",
@@ -4006,7 +4876,7 @@
    "categories": []
   },
   {
-   "table": 23,
+   "table": 27,
    "row": 24,
    "name": "Psy-Focus",
    "kind": "gear",
@@ -4021,7 +4891,7 @@
    "categories": []
   },
   {
-   "table": 23,
+   "table": 27,
    "row": 25,
    "name": "Rendering Apothecarium",
    "kind": "gear",
@@ -4036,7 +4906,7 @@
    "categories": []
   },
   {
-   "table": 23,
+   "table": 27,
    "row": 26,
    "name": "Screamer",
    "kind": "gear",
@@ -4051,7 +4921,7 @@
    "categories": []
   },
   {
-   "table": 23,
+   "table": 27,
    "row": 27,
    "name": "Signal Jammer",
    "kind": "gear",
@@ -4066,7 +4936,7 @@
    "categories": []
   },
   {
-   "table": 23,
+   "table": 27,
    "row": 28,
    "name": "Static Generator",
    "kind": "gear",
@@ -4081,7 +4951,7 @@
    "categories": []
   },
   {
-   "table": 23,
+   "table": 27,
    "row": 29,
    "name": "Stummer",
    "kind": "gear",
@@ -4096,7 +4966,7 @@
    "categories": []
   },
   {
-   "table": 23,
+   "table": 27,
    "row": 30,
    "name": "Torture Tools",
    "kind": "gear",
@@ -4111,7 +4981,7 @@
    "categories": []
   },
   {
-   "table": 23,
+   "table": 27,
    "row": 31,
    "name": "Unholy Icon",
    "kind": "gear",
@@ -4126,7 +4996,7 @@
    "categories": []
   },
   {
-   "table": 23,
+   "table": 27,
    "row": 32,
    "name": "Vox-Caster",
    "kind": "gear",
@@ -4141,7 +5011,543 @@
    "categories": []
   },
   {
-   "table": 24,
+   "table": 28,
+   "row": 0,
+   "name": "Combat Webbing Harness",
+   "kind": "gear",
+   "table_page": 189,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 188,
+   "heading": "COMBAT WEBBING HARNESS",
+   "text": "Designed to be worn over outer clothing, these allow a warrior ready access to combat gear such as ammunition packs, sidearm weapons, and grenades. Common styles include hip packs, holsters, bandoliers, and vests and can hold 20 kg comfortably. Good models can hold an extra 10 kg, but Poor versions hold 15 kg.",
+   "chars": 311,
+   "categories": []
+  },
+  {
+   "table": 28,
+   "row": 1,
+   "name": "Grav Chute",
+   "kind": "gear",
+   "table_page": 189,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 188,
+   "heading": "GRAV CHUTE",
+   "text": "Gravitic suspensors slow down a falling wearer for a manageable landing; at high energy settings they can even create a short-duration hovering effect. Rarely seen outside of the reviled Imperial Storm Trooper units, each is often more valuable than the user and firefights may break out to recover them from fallen corpses. Grav chutes are pre-programmed to activate at a specified altitude; a roll of 1 on a d10, though, indicates failure and an Ordinary (+10) Agility Test or Routine (+20) Operate (Aeronautica) Test to reach the emergency manual drogues must be made before things get more exciting. The user will fall another 100 meters each time he attempts this test. The activation process takes another 50 meters of descent, but once activated the user falls relatively slowly and can land with little or no mishap with an Easy (+30) Agility Test. Failure by three or more Degrees inflicts 1d10 I Damage to the user’s legs, however, as he ends up falling badly.",
+   "chars": 970,
+   "categories": []
+  },
+  {
+   "table": 28,
+   "row": 2,
+   "name": "Helmet Augmentations",
+   "kind": "gear",
+   "table_page": 189,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 188,
+   "heading": "HELMET AUGMENTATIONS",
+   "text": "While a basic helmet will offer simple cranial protection, specific upgrades can also add advanced vox links, targeting feeds, visual augmentations, combat data readouts, and more. These can include the benefits of wearing such items as preysense goggles, a rebreather, photo-visor, vox-caster, or micro-bead, with standard upgrades containing all but preysense goggles. Good Craftsmanship models contain the goggles as well, while the user can only choose two of the above for Poor models.",
+   "chars": 490,
+   "categories": []
+  },
+  {
+   "table": 28,
+   "row": 3,
+   "name": "Jump Pack",
+   "kind": "gear",
+   "table_page": 189,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 188,
+   "heading": "JUMP PACK",
+   "text": "These huge backpacks contain powerful turbofans or even rocket engines; users can fire them to lift high into the air and then swoop down to attack. Jump packs are also useful in leaping over high obstacles and reaching rooftops in a single bound, or without sufficient training more frequently impacting messily into a wall. They are more powerful than grav chutes and allow for multiple uses in a combat engagement, but they are also much more expensive, noisy, and cumbersome to use. Most are used by Legion assault forces but smaller versions can be worn safely by mere humans. A user must have the Operate (Aeronautica) Skill to use a jump pack. The standard model allows a safe descent from any height along with an unlimited series of short jumps of up to double his Base Movement, avoiding any ground obstacles and landing at the end of each Round’s movement. Alternatively, the pack can be used to duplicate the Flyer (12) trait for up to a minute at a time. On-board fuel supplies will be exhausted after an hour of continual use.",
+   "chars": 1040,
+   "categories": []
+  },
+  {
+   "table": 28,
+   "row": 4,
+   "name": "Melta-bomb",
+   "kind": "gear",
+   "table_page": 189,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 188,
+   "heading": "MELTA-BOMB",
+   "text": "Perhaps the most powerful portable explosive in existence, melta-bombs use mango-adhesives to adhere to metallic surfaces where they detonate with a lethal shaped charge of intense heat, similar in effect to a melta weapon. They are ideal for destroying bulkheads, vehicle hulls, and other heavily armoured targets. The common Imperial variety is roughly domed in shape but heavy and unwieldy. Handles on the casing instead allow the user to heft the bomb and slap it into place against the target surface but are impractical to throw (especially should the explosive side be facing the",
+   "chars": 586,
+   "categories": []
+  },
+  {
+   "table": 28,
+   "row": 5,
+   "name": "Psychic Hood",
+   "kind": "gear",
+   "table_page": 189,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 189,
+   "heading": "PSYCHIC HOOD",
+   "text": "Psychic Hoods are ancient and arcane devices that allow a psyker protection against psychic attacks through networks of psychically-attuned crystals woven into the material surrounding the wearer’s cranium. They are primarily integrated into Power or Terminator armour, though some are worn simply as a helmet or elaborate headdress. A Heretic wearing one may spend his Reaction to attempt to nullify a power used by another psyker within a range in meters equal to the character’s Willpower, said Reaction to be announced before the other psyker has made his Focus Power roll. The wearer first makes a Focus Power (Willpower) Test, with every Degree of Success imposing a –10 penalty on the enemy’s Focus Power Test. Alternatively the wearer may try to nullify a power that affects him directly, no matter the range. He makes the same test as before, and if successful is unaffected by the power but other targets or areas are affected as normal by the power. Note that a nullification test may trigger psychic phenomena based on the Psychic Strength as normal. The hood also grants the wearer a +5 bonus to all Focus Power Tests, including nullification attempts as described above.",
+   "chars": 1184,
+   "categories": []
+  },
+  {
+   "table": 29,
+   "row": 0,
+   "name": "Ballistic Mechadendrite",
+   "kind": "gear",
+   "table_page": 193,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 191,
+   "heading": "BALLISTIC MECHADENDRITE",
+   "text": "A common upgrade for many combat-oriented Hereteks, this two-metre mechanical limb emerges from the shoulder or back and is covered with writhing power conduits. It may be armed with any Pistol-class weapon with the Compact Upgrade. The Heretic may attack with this weapon as his Reaction. A Heretic must have the appropriate Mechadendrite Use Talent to operate this implant.",
+   "chars": 375,
+   "categories": []
+  },
+  {
+   "table": 29,
+   "row": 1,
+   "name": "Bionic Arm",
+   "kind": "gear",
+   "table_page": 193,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 190,
+   "heading": "BIONIC ARM",
+   "text": "One of the more common replacement limbs to be found, Common Craftsmanship versions ape a normal hand and arm exactly, retaining strength, dexterity and sense of touch. Poor Craftsmanship versions are more cumbersome and visibly artificial; halve the owner’s Agility score where matters of fine dexterity are involved. In addition, Weapon Skill and Ballistic Skill Tests made when using the limb take a –5 penalty. Good bionic arms improve on natural design and provide a +10 bonus on Agility Tests requiring delicate manipulation. Best Craftsmanship arms add a +10 bonus to Strength Tests using the arm and can be used to store small items such as pistol ammo clips inside concealed interior compartments.",
+   "chars": 706,
+   "categories": []
+  },
+  {
+   "table": 29,
+   "row": 2,
+   "name": "Bionic Legs/Locomotion",
+   "kind": "gear",
+   "table_page": 193,
+   "section": null,
+   "match": "linked",
+   "chapter": 5,
+   "categories": [],
+   "page": 190,
+   "heading": "BIONIC LEGS",
+   "text": "In the basic common version, locomotion bionics are fully integrated into the hip with spinal link and allow a Heretic to walk, run, and climb at human norm levels. Poor Craftsmanship models, however, are lumbering affairs that reduce a Heretic’s movement rate by one (rounding up), and when running the user must succeed on an Agility Test or fall at the end of his movement. Good Craftsmanship level artificial legs grant the owner the Sprint Talent and add a +20 bonus to Athletics Tests made to jump or leap.",
+   "chars": 512
+  },
+  {
+   "table": 29,
+   "row": 3,
+   "name": "Bionic Respiratory System",
+   "kind": "gear",
+   "table_page": 193,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 190,
+   "heading": "BIONIC RESPIRATORY SYSTEM",
+   "text": "Bionic respiratory systems are often a must due to damage caused by the often exceedingly toxic atmospheres to be found in many settings. Common Craftsmanship bionic lungs and implanted respiratory systems allow the user to breathe as normal and gain a +20 bonus to Toughness Tests made to resist airborne toxins and gas weapons. Poor bionic lungs offer the same benefits as the Common system, but require louder mechanical filtration systems and users suffer a –20 penalty to all Silent Move checks. They are also overall less effective in blood oxygenatation and all tests involving strenuous physical activity are increased by one level of difficulty. Good bionic lungs count as a full life support system, so if for any reason the user’s own respiratory system fails, his bionic lungs will keep his blood oxygenated. These systems are generally unnoticeable when designed to be so.",
+   "chars": 885,
+   "categories": []
+  },
+  {
+   "table": 29,
+   "row": 4,
+   "name": "Black Blood",
+   "kind": "gear",
+   "table_page": 193,
+   "section": null,
+   "match": "contained",
+   "chapter": 5,
+   "page": 191,
+   "heading": "BLACK BLOOD (AUTOSANGUINE)",
+   "text": "A combination of microtech from the Dark Ages and obscene xenos biotech flows though veins now forever tainted. The minions of the Omnissiah refer to this as Autosanguine, but those who call themselves the Dark Mechanicus know it as Black Blood. Too small to see but powerful in their vast numbers, these machines can repair minor injuries and speed healing. When applying healing the Heretic is always considered Lightly Wounded; he also heals much faster than mere mortals and removes two points of Damage per day.",
+   "chars": 516,
+   "categories": []
+  },
+  {
+   "table": 29,
+   "row": 5,
+   "name": "Blade-tines",
+   "kind": "gear",
+   "table_page": 193,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 191,
+   "heading": "BLADE-TINES",
+   "text": "Long, thin blades sprout from one of the Heretic’s hands, razor sharp and useful as scalpels or cutting weapons. The hand must be completely rebuilt to accommodate this, and most versions feature long, spindly fingers that can extend past the blades to allow for dextrous tasks. The full appearance is decidedly unpleasant and even downright sinister. The blade-tines grant the Heretic +5 to Medicae Tests, +5 to Interrogation Tests, and can be used as a melee weapon in close combat, dealing 1d5+2 (plus Strength Bonus) Damage with a Penetration of 2. Good Craftsmanship versions can vibrate the blades at high frequencies, increasing the cutting power. The weapons gain the Tearing Trait. Best Craftsmanship versions also include drug producing bio-mechanical glands, with thin tubules to carry the venomous liquids to small openings underneath the blades. This grants the weapons the Toxic (0) Quality. Poor Craftsmanship versions only deal 1d5 plus Strength Bonus Damage without any Penetration.",
+   "chars": 999,
+   "categories": []
+  },
+  {
+   "table": 29,
+   "row": 6,
+   "name": "Cerebral Implants",
+   "kind": "gear",
+   "table_page": 193,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 191,
+   "heading": "CEREBRAL IMPLANTS",
+   "text": "Commonly used to repair a severely damaged brain or hopefully augment its abilities, these often risky implant systems represent a major step from simply replacing a limb to altering a Heretic from human to mechanism. Common-level implants can restore paralysed and braindamaged users to a semblance of normality, but with a permanent loss of 1d10 points from the character’s Weapon Skill, Ballistic Skill, Agility, Intelligence and Fellowship. Poor versions restore brain function but destroy the personality and memories of the subject, rendering them no better than a servitor, and as such are unsuitable for player characters (though a Heretic may encounter many an unfortunate fellow Chaos worshipper who has suffered such a fate). Good cerebral implants are very rare even among the elite and powerful, and are exceedingly difficult to arrange, becoming Near Unique in availability. These bestow Unnatural Intelligence (+2) (see page 144) and grants +20 bonuses to Logic and Lore Tests for the superior mental capabilities they now enjoy.",
+   "chars": 1044,
+   "categories": []
+  },
+  {
+   "table": 29,
+   "row": 7,
+   "name": "Chem Injector",
+   "kind": "gear",
+   "table_page": 193,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 191,
+   "heading": "CHEM INJECTOR",
+   "text": "Many Heretics who rely on pharmacological boosts in combat have taken this implant, allowing them to inject themselves as needed with the chemicals they crave. One dose of a single drug may be loaded into the injector via a skin-mounted port (if this implant is taken multiple times, then multiple drugs may be loaded). The user may activate the injector as a Half Action requiring a Routine (+20) Willpower Test. A Failure means that injector has malfunctioned, and will require a Challenging (+0) Tech-Use Test to repair.",
+   "chars": 523,
+   "categories": []
+  },
+  {
+   "table": 29,
+   "row": 8,
+   "name": "Cranial Armour",
+   "kind": "gear",
+   "table_page": 193,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 191,
+   "heading": "CRANIAL ARMOUR",
+   "text": "Microstrips of plasteel are bonded directly to the skull in subdermal layers, allowing for extra protection against head injury. Common Craftsmanship armour grants the user one extra Armour Point in the head location. Poor versions do the same, but permanently reduce the wearer’s Intelligence Characteristic by one due to the screws driven into the skull. Good Craftsmanship armour grants +1 AP and also subtract one from any Critical Effects to the head",
+   "chars": 455,
+   "categories": []
+  },
+  {
+   "table": 29,
+   "row": 9,
+   "name": "Cybernetic Senses",
+   "kind": "gear",
+   "table_page": 193,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 191,
+   "heading": "CYBERNETIC SENSES",
+   "text": "Most human senses can be artificially duplicated, allowing radiation ruined eyes or eardrums ruptured by concussion blasts to be replaced. Some Heretics even attempt to improve on their natural abilities or create new ones via these artificial implants, to further delve into new realms of sensation. Common systems are usually obviously artificial and often oversized (especially optical implants) but duplicate the approximate human range of senses adequately with no further game effects. Poor cybernetic senses are inferior to base humanity’s level, often with static in the hearing, failures in colour vision, or taste buds that make everything taste like cloth. Users must take a –20 penalty to tests made involving the cybernetic sense. Good Craftsmanship implants grant the Heightened Senses Talent for that particular sense, and a +20 bonus to tests made to resist attacks on the sense itself (such as deafening noises or blinding flashes). Basic and advanced cyber-eyes may also incorporate telescopic sights (counting as a telescopic sight, see page 170 for more details), a full photo-visor, and/or a system allowing the Dark Sight trait (see page 140). Likewise basic or advanced cybernetic hearing may also include an internal micro-bead system. Each of these “extra” upgrades counts as a separate implant for the purposes of acquisition.",
+   "chars": 1352,
+   "categories": []
+  },
+  {
+   "table": 29,
+   "row": 10,
+   "name": "Embedded Auspex",
+   "kind": "gear",
+   "table_page": 193,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 192,
+   "heading": "EMBEDDED AUSPEX",
+   "text": "Expanding the realms of the senses is a common desire and this implant allows a Heretic a glimpse at what rewards true devotion might bring. Concentrating (a Half Action) allows the user to duplicate the effects of special sensory system. Common implants function as a standard Auspex (see page 184). Poor models offer only a single detection ability (either heat, harmful radiation, or electromagnetic fields) with only a 20m range. Good systems act as a full Auspex but also allow a re-roll on Perception based tests when it is in use.",
+   "chars": 537,
+   "categories": []
+  },
+  {
+   "table": 29,
+   "row": 11,
+   "name": "Flesh Replenishment",
+   "kind": "gear",
+   "table_page": 193,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 192,
+   "heading": "FLESH REPLENISHMENT",
+   "text": "This implant system allows a Heretic to reinvigorate themselves by drawing on the energies of external machines. When in contact with a functioning machine, fully-charged battery, or other power source, the subdermal induction ports can allow the user to siphon off energy into their own body by making a Toughness Test with a +10 bonus. Success removes one level of Fatigue plus one additional level for each additional Degree of Success as the power energises neural and muscle tissue, or alternatively can recharge their Internal Reservoir if they have that implant as well.",
+   "chars": 577,
+   "categories": []
+  },
+  {
+   "table": 29,
+   "row": 12,
+   "name": "Ferric Lure Implants",
+   "kind": "gear",
+   "table_page": 193,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 192,
+   "heading": "FERRIC LURE IMPLANTS",
+   "text": "Powerful electromagnets are implanted in the Heretic, allowing him to cast forth a net of invisible energy as a Full Action requiring a successful Challenging (+0) Willpower Test and call an unsecured metal object into his hand. The object cannot mass more than 1kg per point of Willpower Bonus and must be within 20 metres, and the user must already have Mechanicus Implants for this system to function. This implant can be improved by certain Talents (page 124).",
+   "chars": 464,
+   "categories": []
+  },
+  {
+   "table": 29,
+   "row": 13,
+   "name": "Luminen Capacitor",
+   "kind": "gear",
+   "table_page": 193,
+   "section": null,
+   "match": "plural",
+   "chapter": 5,
+   "page": 192,
+   "heading": "LUMINEN CAPACITORS",
+   "text": "The Heretic’s internal energies, either through biological or artificial sources, are channelled into capacitors buried into the flesh where they can be tapped to recharge items or even released in devastating attacks. With a successful Toughness Test, the character may recharge or power machinery. This requires one minute of mental focus and meditation. The difficulty of the Toughness",
+   "chars": 388,
+   "categories": []
+  },
+  {
+   "table": 29,
+   "row": 14,
+   "name": "Interface Port",
+   "kind": "gear",
+   "table_page": 193,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 192,
+   "heading": "INTERFACE PORT",
+   "text": "The Heretic now has a mechanical port implanted in his body, commonly in the rear of the neck, which can be connected to machines via his own data ports. This allows the user faster and smoother access to the valuable information within, and grants a +10 bonus to Common Lore, Inquiry, or Tech-Use Tests whilst connected to a relevant mechanism or data spool.",
+   "chars": 359,
+   "categories": []
+  },
+  {
+   "table": 29,
+   "row": 15,
+   "name": "Internal Reservoir",
+   "kind": "gear",
+   "table_page": 193,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 192,
+   "heading": "INTERNAL RESERVOIR",
+   "text": "This implant acts as a powerful battery, storing energy for various implants and especially for functions that require energy to be expelled in rapid or violent fashions. When fully charged, the user will no longer gain fatigue from using Luminen Capacitors either to recharge something or offensively, but each use of those implants drains the reservoir by 50%. The battery will be full recharged after one day of resting.",
+   "chars": 423,
+   "categories": []
+  },
+  {
+   "table": 29,
+   "row": 16,
+   "name": "Servo-Arm",
+   "kind": "gear",
+   "table_page": 193,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 194,
+   "heading": "SERVO-ARM",
+   "text": "Utilised by the renegade Mechanicus Hereteks, these massive manipulators contain powerful crushing pincers designed for field repairs but also useful in combat as well. Each is integrated into the user’s armour to offset the heavy weight and power requirements. A Servo-Arm can extend up to 1.5m from its shoulder or back mounting and has a fixed Strength value of 75 with Unnatural Strength (+7) – the user always uses this, no matter his own Strength or any other factors. The powerful mandibles allow him to lift heavy objects or tether himself to a suitable anchor as a Free Action. Against Imperial foes, a servo-arm is as mighty in battle as it is useful in repairs. The Heretic may strike with it as his Reaction for the round or use it to make a Standard Attack (so long as it is only used once per round). It hits using his Weapon Skill, dealing 2d10+14 Impact Damage with Pen 10. Exceptional Craftsmanship from Heretek artisans (Best Craftsmanship versions) can improve the model, increasing the Strength to 85 (increasing Damage to 2d10+15) and granting +10 to any Grapple Tests. A Heretic must have the appropriate Mechadendrite Use Talent to operate this implant.",
+   "chars": 1176,
+   "categories": []
+  },
+  {
+   "table": 29,
+   "row": 17,
+   "name": "Maglev Coils",
+   "kind": "gear",
+   "table_page": 193,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 193,
+   "heading": "MAGLEV COILS",
+   "text": "Archeotech systems of powerful gravimetric coils are implanted in the body, allowing the user to become unshackled from gravity’s grasp for short periods. Using a Half Action, the user may hover 20-30 centimetres off the ground for a number of minutes equal to 1d10 plus the character’s Toughness Bonus. The character must employ a Half Action each round to concentrate operating this implant and may use the other action to move normally. The character can slow their rate of descent when falling so long as this implant is active when the character reaches the ground, reducing all falling Damage to 1d10+3 Impact. Each time the character activates the coils, it drains the stored power and cannot be used again until recharged (taking one day).",
+   "chars": 747,
+   "categories": []
+  },
+  {
+   "table": 29,
+   "row": 18,
+   "name": "Manipulator Mechadendrite",
+   "kind": "gear",
+   "table_page": 193,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 193,
+   "heading": "MANIPULATOR MECHADENDRITE",
+   "text": "Possibly the most common form of mechadendrite, this artificial limb is a great aid to those working in industrial or technical areas and allows a Heretic to lift greater weights and more easily operate industrial gear. It can extend out to 1.5m and grants the user +20 to Strength Tests; the viscous gripping and crushing pincers can also tether the user to gantries or suitably heavy objects as a Free Action. The heavy metal pincers may be used in combat to make melee attacks. The Heretic may strike with it as his Reaction for the round or use it to make a Standard Attack (so long as it is only used once per round). The Manipulator Mechadendrite deals 1d10+2 I Damage. While powerful, the manipulator is not subtle and attempts to use it for such tasks as data-slate typing, inscribing sacrificial etchings, handling delicate objects, or the like will only end with ruined equipment or failed summoning. A Heretic must have the appropriate Mechadendrite Use Talent to operate this implant.",
+   "chars": 996,
+   "categories": []
+  },
+  {
+   "table": 29,
+   "row": 19,
+   "name": "Mechanicus Assimilation",
+   "kind": "gear",
+   "table_page": 193,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 190,
+   "heading": "MECHANICUS ASSIMILATION",
+   "text": "This process is used either by the truly fanatical or the devastatingly injured, the user’s body is rebuilt with interlaced bionic replacements, augmenting and supporting the biological systems. Now almost as much metal as flesh, the Heretic gains the Machine Trait (see page 141) with Armour points equal to the number of times this replacement upgrade is acquired. When taken multiple times, note the number, as in “Mechanicus Assimilation 3” when taken three times. There are no Poor Craftsmanship versions of cybernetic, and Good and Best Craftsmanship versions simply make the upgrade less noticeable. Hereteks count this upgrade as Rare, as opposed to Extremely Rare.",
+   "chars": 673,
+   "categories": []
+  },
+  {
+   "table": 29,
+   "row": 20,
+   "name": "Medicae/Torture Mechadendrite",
+   "kind": "gear",
+   "table_page": 193,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 193,
+   "heading": "MEDICAE/TORTURE MECHADENDRITE",
+   "text": "Made of thin, dextrous, two-metre tubes of metal and plasteel tipped with a variety of fascinating needles and blades, this mechadendrite can either heal or harm depending on a Heretic’s intent. In most cases it can provide medical and surgical assistance, granting a +10 bonus to Medicae Tests. It houses six injector pistons; each may be filled with one dose of a drug and must be supplied and replaced separately (these can also be used to inject the user). Built-in flesh staplers may be used to staunch blood loss as a Half Action while the chainscalpel attachment reduces the difficulty of limb amputation to Challenging (+0) and deals 1d5 Rending Damage in combat, acting as an Improvised weapon. For those more interested in answers than mending, the blades and needles grant the user +10 bonus to Interrogation Tests. This mechadendrite may be shoulder or sternum mounted and the Heretic must have the appropriate Mechadendrite Use Talent for operation.",
+   "chars": 962,
+   "categories": []
+  },
+  {
+   "table": 29,
+   "row": 21,
+   "name": "Mind Impulse Unit (MIU)",
+   "kind": "gear",
+   "table_page": 193,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 194,
+   "heading": "MIND IMPULSE UNIT (MIU)",
+   "text": "Also known as sense-links, these arcane implants allow direct interface with a machine or technological device. A basic MIU rig involves a single spinal or cortex connector, while the advanced variant will also include wrist connector probes (and possibly mechadendrite connectors) in addition to the flesh plug. Common models add a +10 bonus to Tech-Use, Pilot or Drive Tests used in conjunction with devices capable of MIU linking. Poor systems are not properly tuned to the user’s brainwaves and require a successful Willpower Test to use. They impose a –10 penalty when attempting to interface with the device. Good models, however, are perfectly tuned and the user feels the interfaced devices as if they were parts of their own body, even to specially modified weapons. They grant a +10 bonus to Tech-Use, Pilot, Drive, Logic, Inquiry and Weapon Skill Tests when interfaced with MIU systems.",
+   "chars": 897,
+   "categories": []
+  },
+  {
+   "table": 29,
+   "row": 22,
+   "name": "Nerve Induction Tines",
+   "kind": "gear",
+   "table_page": 193,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 194,
+   "heading": "NERVE INDUCTION TINES",
+   "text": "Thin flexible metal spikes are implanted underneath the fingernails, where they can emerge to a length of 5cm. Their nano-sharp ends enclose electrochemical induction ports, and can slice into skin to reach vulnerable nerves underneath to create excruciating pain or pleasure. This grants the user +20 to Interrogation Tests against prone or restrained subjects or alternatively +20 to Charm Tests against the same.",
+   "chars": 415,
+   "categories": []
+  },
+  {
+   "table": 29,
+   "row": 23,
+   "name": "Optical Mechadendrite",
+   "kind": "gear",
+   "table_page": 193,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 194,
+   "heading": "OPTICAL MECHADENDRITE",
+   "text": "This implant is highly flexible and can extend to 3m in length and the thinness of a bullet, with a tip covered with cameras and optical sensors. Ideal for inspection and detection even at the microscopic level, it grants a +10 bonus to all Perception-based tests and may also be used as a telescopic sight. The infra-red torch and sensors incorporated mean no penalties due to darkness and gains the user a +20 bonus to vision-based Perception Tests at night. If the user chooses, the end may also be mounted with a tiny but powerful glow-globe. This mechadendrite may be shoulder or sternum mounted, and a Heretic must have the appropriate Mechadendrite Use Talent for operation.",
+   "chars": 681,
+   "categories": []
+  },
+  {
+   "table": 29,
+   "row": 24,
+   "name": "Pheromone Generator",
+   "kind": "gear",
+   "table_page": 193,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 194,
+   "heading": "PHEROMONE GENERATOR",
+   "text": "A combination of biological glands and injection systems, this implant allows the user to exude unseen but powerful chemicals into the air through modified sweat glands on a Routine (+20) Willpower Test. Charm Tests will gain a +10 bonus, rising to +20 if the test is taken in an enclosed area with little or no strong air movement.",
+   "chars": 332,
+   "categories": []
+  },
+  {
+   "table": 29,
+   "row": 25,
+   "name": "Respiratory Implant",
+   "kind": "gear",
+   "table_page": 193,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 194,
+   "heading": "RESPIRATORY IMPLANT",
+   "text": "A simple and reliable procedure, this implant introduces microsieves and filtration screens into the airway so that the Heretic can breath even the most foully polluted Imperial air with no side effect, duplicating the action of a Respirator.",
+   "chars": 242,
+   "categories": []
+  },
+  {
+   "table": 29,
+   "row": 26,
+   "name": "Skeletal Petrifaction",
+   "kind": "gear",
+   "table_page": 193,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 194,
+   "heading": "SKELETAL PETRIFACTION",
+   "text": "More a chemical treatment than an implant, metallic fluids are injected into bone marrow in a series of painful operations. The skeletal system incorporates them into the bone structure, making them heavier, stronger, and more damage resistant. A Heretic so altered gains the Bulging Biceps and (often literally) Iron Jaw Talents, and gains a +2 bonus to Damage for all unarmed attacks.",
+   "chars": 386,
+   "categories": []
+  },
+  {
+   "table": 29,
+   "row": 27,
+   "name": "Synthmuscle",
+   "kind": "gear",
+   "table_page": 193,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 194,
+   "heading": "SYNTHMUSCLE",
+   "text": "Ropey strands of vat-grown muscle tissue, thick with slurried nutrients and laced with flakweave, are woven into existing muscle groups granting increased strength of varying levels. Heretics gain Unnatural Strength 1; Best Craftsmanship grafts grant Unnatural Strength 4 but also impose a -10 to any Agility Tests due to the newly misshapen and unnatural body shape.",
+   "chars": 367,
+   "categories": []
+  },
+  {
+   "table": 29,
+   "row": 28,
+   "name": "Tox Nails",
+   "kind": "gear",
+   "table_page": 193,
+   "section": null,
+   "match": null,
+   "chapter": 5,
+   "categories": []
+  },
+  {
+   "table": 29,
+   "row": 29,
+   "name": "Utility Mechadendrite",
+   "kind": "gear",
+   "table_page": 193,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 194,
+   "heading": "UTILITY MECHADENDRITE",
+   "text": "This 2m mechadendrite incorporates a selection of useful tools and attachments, counting as a combi-tool and granting a +10 bonus to all Tech-Use Tests. It also contains six injector pistons each filled with one dose of Ligature Oil; these must be supplied and replaced separately. The limb is fitted with a Censer (see page 169), allowing it to billow fumes every 15 minutes with effects depending on the acquired ingredients. This can alternatively belch smoke clouds that may be employed in melee combat to distract and choke, imposing a –5 penalty to Weapon Skill Tests made by all living creatures within a two-metre radius for one round. This is a Half Action. Unless the censer is deactivated, all Perception Tests relying on a sense of smell made to detect the Heretic gain a +10 bonus. Also useful in combat is the cutting blade found at the end of one tip, counting as a knife with the Defensive Quality and Mono upgrade. A Heretic must have the appropriate Mechadendrite Use Talent to operate this implant.",
+   "chars": 1017,
+   "categories": []
+  },
+  {
+   "table": 30,
    "row": 0,
    "name": "Goreseeker",
    "kind": "weapon-ranged",
@@ -4156,7 +5562,7 @@
    "categories": []
   },
   {
-   "table": 24,
+   "table": 30,
    "row": 1,
    "name": "Vilemaw",
    "kind": "weapon-ranged",
@@ -4171,7 +5577,7 @@
    "categories": []
   },
   {
-   "table": 24,
+   "table": 30,
    "row": 2,
    "name": "An’garrach",
    "kind": "weapon-ranged",
@@ -4186,7 +5592,7 @@
    "categories": []
   },
   {
-   "table": 24,
+   "table": 30,
    "row": 3,
    "name": "Krz’at’tchal the Soulburner",
    "kind": "weapon-ranged",
@@ -4197,7 +5603,7 @@
    "categories": []
   },
   {
-   "table": 24,
+   "table": 30,
    "row": 4,
    "name": "Nach’ra’ael the Hungering",
    "kind": "weapon-ranged",

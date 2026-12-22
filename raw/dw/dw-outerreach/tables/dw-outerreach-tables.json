@@ -4,6 +4,75 @@
  "line": "dw",
  "tables": [
   {
+   "page": 36,
+   "kind": "gear",
+   "title": "Table 1–2: Dead Cabal Relics",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Req",
+    "Renown"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Bladed Skull",
+      "Req": "20",
+      "Renown": "Respected"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Eternity Gate Boltgun",
+      "Req": "10",
+      "Renown": "Respected"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Seal of Achilus",
+      "Req": "15",
+      "Renown": "Distinguished"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Stone God of Rheelas",
+      "Req": "15",
+      "Renown": "Distinguished"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Syrshin Singularity Rounds",
+      "Req": "10",
+      "Renown": "Respected"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": [],
+   "zone": {
+    "x0": 295.0,
+    "x1": 507.0,
+    "baselines": [
+     56.0,
+     84.0,
+     96.5,
+     110.0,
+     123.0,
+     135.0,
+     149.0,
+     155.0,
+     161.0
+    ]
+   }
+  },
+  {
    "page": 125,
    "header": [
     "Name",

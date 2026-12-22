@@ -5,6 +5,81 @@
   {
    "table": 0,
    "row": 0,
+   "name": "Bladed Skull",
+   "kind": "gear",
+   "table_page": 36,
+   "section": null,
+   "match": "contained",
+   "chapter": 1,
+   "page": 36,
+   "heading": "THE BLADED SKULL",
+   "text": "The Necrons have technology exceeding the understanding of man, devices and weapons terrifying and disturbing to behold. Some of them seem to mimic Imperial technology, power blades which cut through plasteel as easily as flesh or suspensor fields to keep their alien craft aloft, while others are completely alien, like their gauss flayer weapons, which can strip flesh and bone from a man in an arc of energy. One such artefact is a weapon known as the Bladed Skull, recovered from deep within the Slinnar Drift on an unrecorded world. The Bladed Skull is a scythe-like weapon about seven feet in length from the base of its haft to the point where its long blade issues forth, carved from metal in the shape of a screaming skull. Despite its size and unwieldy appearance, the weapon is surprisingly easy to wield and can even be effectively used one-handed by a",
+   "chars": 864,
+   "categories": []
+  },
+  {
+   "table": 0,
+   "row": 1,
+   "name": "Eternity Gate Boltgun",
+   "kind": "gear",
+   "table_page": 36,
+   "section": null,
+   "match": "exact",
+   "chapter": 1,
+   "page": 36,
+   "heading": "ETERNITY GATE BOLTGUN",
+   "text": "The Omega Vault holds countless secrets for the Deathwatch, its contents and their purpose as much a mystery to the Watch Captains of Erioch now as they were when the vault first opened its heavy doors. Some of the contents of the vault have no discernible purpose, such as scraps of blank parchment, broken unrecognisable machines, and devices or xenos objects with no apparent function, while others are clearly useful, like an ancient power blade or baroque suit of armour, though why they have been stored away remains unknown. Among these latter items there have been numerous weapons recovered from the Vault, often falling into the hands of the Inquisition or the Deathwatch commanders for further study where they find a home in trophy chambers and personal armouries. The Dead Cabal also has its share of such ancient weapons, counted among them an Adeptus Astartes boltgun of rare and exquisite construction thought to date back to the time of the Horus Heresy and the great battle for Terra ten thousand years in the past. This gilt bolter is thought to have belonged to a loyalist Space Marine during the battle, an intricate engraving on its casing showing the deeds of its original owner as he fought against the Great Traitor’s legion before the Eternity Gate. The sight of this boltgun is enough to stir a Battle-Brother’s loyalties, something deep inside his psyche triggered by its appearance and the weight of age and duty which seems to cling to it even after centuries held in stasis within the Omega Vault. Even though it cannot be said with certainty that the boltgun was present at the Battle of Terra, the aura stubbornly remains and a Battle-Brother wielding it in combat can still inspire those around him, the weapon’s distinct golden casing flashing in the light as the engraving of the loyalists holding back the traitors seems to come alive with faded screams and the muted crack of gunfire. A Battle-Brother carrying the Eternity Gate Boltgun into battle will inspire those around him, reminding them of their ancient duty to the Emperor and the bond all Space Marine’s share. The relic counts as a Master-crafted Adeptus Astartes Boltgun (see the DEATHWATCH Core Rulebook page 145). In addition, if the Battle- Brother is the Squad Leader of his Kill-team, he will increase the Cohesion of his squad by an extra amount equal to his Fellowship Bonus (this is in addition to any other bonuses). The bolter will also make other loyalist Space Marines react more favourably to the Battle-Brother, and he gains a +10 on Fellowship Tests when dealing with these NPCs, whether they are part of the Deathwatch or other Adeptus Astartes Chapters. Finally, the sight of the bolter can have an adverse effect on the enemies of the Imperium, most notably Traitor Legion Space Marines, who will be reminded of the fall of their warmaster and gain the Hatred Talent focused on the Battle-Brother if they do not already have it.",
+   "chars": 2946,
+   "categories": []
+  },
+  {
+   "table": 0,
+   "row": 2,
+   "name": "Seal of Achilus",
+   "kind": "gear",
+   "table_page": 36,
+   "section": null,
+   "match": "exact",
+   "chapter": 1,
+   "page": 37,
+   "heading": "SEAL OF ACHILUS",
+   "text": "Warmaster Tiber Achilus, for whom the Achilus Crusade is named, was the father of the great Imperial invasion of the Jericho Reach and the military mind behind its opening moves. When he disappeared, presumed dead during a Warp transit in 786.M41, the crusade wept for their fallen leader and a great blow was struck against the morale of the Imperial forces. Though since that time the crusade has fought on and countless more Imperial soldiers have fallen in its name, the ghost of the old warmaster still lingers, his memory strong among those who knew him and those that served him loyally. Relics of the old warmaster can be found throughout the Imperial armies, from his personal banners still held aloft by the Imperial Guard regiments of the Calixis Sector to the sacred weapons of his office, which now reside with the new Warmaster Solomon Tetrarchus. The Deathwatch too has its relics of the old man, among them a signet ring, gifted to the Deathwatch and then given to the Dead Cabal to mark the meeting of the first elements of the crusade with the Dead Stations after their long vigil alone among the worlds of the Reach. Known as the Seal of Achilus, it was an honour given to the stewards of the Deathwatch, who were present to meet the first scouts of the crusade as they emerged from the Warp Gate. The ingenious tech-adepts of Watch Fortress Erioch crafted a silver, left-handed gauntlet around the signet, its intricate engravings now embedded in the knuckle of the middle finger. Though even Tiber Achilus was not privy to the secrets of the Dead Cabal or the Dark Pattern, he welcomed the presence of the Deathwatch as a sign of the lasting presence of the Imperium and a good omen of the success of the Crusade. The gauntlet, now known as the Seal of Achilus, allows the Dead Cabal rights within the Crusade and over its subjects, and even though Tiber Achilus is gone and Tetrarchus has no official links with the Dead Cabal, many commanders and planetary governors will recognise and respect the seal, allowing the Battle-Brothers that bear it special consideration for the favour the old warmaster must have shown them. The Seal of Achilus is usually only entrusted to a Battle-Brother if the Dead Cabal believes he will need to use it to gain aid from crusade forces to complete his mission. It can be used by the Battle-Brother to potentially make any member of the crusade act more favourably towards him and even offer aid they would not normally release, not even to the Deathwatch. When the Battle- Brother shows the seal to a member of the Achilus Crusade, the GM should roll a dice: on a score of 1-7 the NPC recognises the gold disc and respect its power, while on an 8-0 they either do not know its significance or have no loyalty to the old man. The GM can dispense with the roll if it is obvious the NPC would respect the power of Achilus (such as offices in his old regiments or from his staff) or if it is obvious the NPC would not (such as those in Tetrarchus’ inner circle or those who had extreme differences with Achilus, like Lord Ebongrave). If the seal works, the Battle- Brother’s Fellowship tests and Fellowship-based Skill Tests are never harder than Challenging (+0) with that NPC, and the PCs will receive at least twice the normal amount of support from the NPC or support they would not normally have received (extra troops, information, supplies) as determined by the GM.",
+   "chars": 3426,
+   "categories": []
+  },
+  {
+   "table": 0,
+   "row": 3,
+   "name": "Stone God of Rheelas",
+   "kind": "gear",
+   "table_page": 36,
+   "section": null,
+   "match": "exact",
+   "chapter": 1,
+   "page": 37,
+   "heading": "STONE GOD OF RHEELAS",
+   "text": "The world of Rheelas is one of those quarantined by Lord Ebongrave for suspicion of Tau seditionists. Once a thriving mining world, it has since fallen into ruin, its great floating cities and orbital platforms filled with starving citizens, punished by the paranoia of the commander of the Canis Salient. Before it fell on dark times, Rheelas was of interest to the Dead Cabal for the alien ruins which were rumoured to exist deep within its wastes. A volatile and volcanic world, the tectonic plates of Rheelas are always in constant and brutal motion, its continents literally reshaping themselves every year as they crash and collide into each other. The Dead Cabal was initially interested in the world because of its place in the Dark Pattern. Later, they came to believe that the world was not always in such a state of constant upheaval, and that this might be the result of some ancient weapon. Various expeditions to Rheelas uncovered little among the broken continents, any evidence of its original inhabitants seemingly long lost to the shifting landmasses. Finally, an Imperial mining operation uncovered an alien stone totem in the depths of one of its oceans, miraculously intact. Upon inspection by the Ordo Xenos, the totem was revealed to have a psychic aura, implanted long ago by some ancient and powerful alien psyker to hold the collected memories of his people. Even after years of study by talented and determined Deathwatch and Inquisitorial psykers, much of the information in the stone remains locked away, a jumble of alien memories and disturbing xenos thoughts. After extensive research on the totem, the Dead Cabal believes that the Suhbekhar Dynasty had a hand in the death of Rheelas. Perhaps its original inhabitants destroyed their own world rather than give in to inevitable slavery under Necron rule. Because of this discovery, members of the Dead Cabal will sometimes meditate in a sealed chamber with the stone totem, tasting of its memories and hoping for a clue or guidance on combating the Suhbekhar, something glimpsed from ancient alien eyes that might influence the success of their mission. A Battle-Brother and his Kill-team can meditate with the Stone God of Rheelas before embarking on a mission (this takes place during the mission preparation period when they would make oaths and spend their requisition). Even if none of the Battle-Brothers are psykers, they can still benefit from the memories in the stone, so vivid and strong are they. Concerning missions in which the Battle-Brothers must face Necrons of the Suhbekhar Dynasty, the effects of the Stone God can aid them in their mission. The Kill-team’s Squad Leader should roll on Table 1–3: Memories of the Stone God to see the nature these memories take and the benefit they have.",
+   "chars": 2790,
+   "categories": []
+  },
+  {
+   "table": 0,
+   "row": 4,
+   "name": "Syrshin Singularity Rounds",
+   "kind": "gear",
+   "table_page": 36,
+   "section": null,
+   "match": "contained",
+   "chapter": 1,
+   "page": 38,
+   "heading": "SYRSHIN SINGULARITY ROUND",
+   "text": "The Black Reef is counted among the most dangerous locations within the Jericho Reach, a deadly tangle of gravity whirlpools and Warp vortexes that can tear a ship apart in a matter of seconds. Only a few Imperial explorers have penetrated its edges and crossed its fluctuating boundary, known as the Stygian Break, to glimpse its secrets. Rumours tell of rogue worlds and macro systems hidden in its depths, the detritus of a thousand solar regions drawn together by the unimaginable gravity well that pulses at its centre. Those few who have returned from the Reef also speak of the ruins of a great alien empire, long turned to rubble and dust scattered across the void, its home-worlds-turned-graveyards tossed and tumbling through the night in the wake of some terrible event. Information gathered by the Dead Cabal, and extracted from the mysteries of the Dark Pattern, point to a great war or battle that tore this part of the Reach apart long, long ago, and a xenos civilisation that died rather than face enslavement at the hands of an ancient foe. Part of the stories of the Black Reef indicate that there is some great device still at its centre, manipulating the forces of gravity and even sending ripples through the Warp. Whether there is truth to this or not, it is clear that gravity behaves differently in the Reef, altered in some fundamental way. This change is the basis for the Dead Cabal’s singularity rounds, or Syrshin Singularity Rounds, named for the xenos race native to the Reef and thought to be the last remains of its lost civilisation. These rounds are bolt shells, cast with scrap metal and debris scavenged from the Reef, metals which have resided in its reaches since time immemorial. Even such small flecks of steel seem to have an effect on the gravity around them, and with the right casting can cause a boltshell to alter its flight or even jink out of the way of enemy defences. At the very least a Singularity Round has an unpredictable flight that cannot be easily countered, finding its target along a zigzag path. Singularity fragments are also extremely destructive when they explode in flesh or metal, their gravity fields pushing and pulling tissue and innards, tearing and breaking matter around them. A Battle-Brother can requisition Singularity Rounds from the Dead Cabal for special missions, especially if he is facing the Necrons and every advantage is needed to overcome their powerful mechanical warriors. A Singularity Round is identical to a normal bolt round and can be used with any bolt weapon, retaining the RoF, Range, and Pen of the weapon it is fired from. Due to the singularity shards, the rounds is more destructive and adds +4 to the Damage of the weapon. Singularity Rounds are also hard to avoid, though equally hard to fire accurately, and when making single shots with such a round the Battle-Brother can choose to suffer either a –10, –20, or –30 to his Ballistic Skill while imposing an identical penalty on any Dodge tests made by his target. If the Battle-Brother fires his weapon on semi- or full-auto then he has less control and will suffer a –20 to hit on all shots, but will also impose a –30 to any Dodge Tests. In addition, a Battle-Brother may attempt to fire the rounds around corners or over cover by making a called shot (–20 to hit), which if successful will ignore his target’s cover bonus (though impose no penalty on the target’s Dodge Tests).",
+   "chars": 3434,
+   "categories": []
+  },
+  {
+   "table": 1,
+   "row": 0,
    "name": "Abyssal Staff",
    "kind": "weapon-ranged",
    "table_page": 125,
@@ -18,7 +93,7 @@
    "categories": []
   },
   {
-   "table": 0,
+   "table": 1,
    "row": 1,
    "name": "Eldritch Lance (Ranged)",
    "kind": "weapon-ranged",
@@ -33,7 +108,7 @@
    "categories": []
   },
   {
-   "table": 0,
+   "table": 1,
    "row": 2,
    "name": "Harp of Dissonance",
    "kind": "weapon-ranged",
@@ -48,7 +123,7 @@
    "categories": []
   },
   {
-   "table": 0,
+   "table": 1,
    "row": 3,
    "name": "Voltaic Staff (Ranged)",
    "kind": "weapon-ranged",
@@ -63,7 +138,7 @@
    "categories": []
   },
   {
-   "table": 0,
+   "table": 1,
    "row": 4,
    "name": "Aeonstave",
    "kind": "weapon-ranged",
@@ -78,7 +153,7 @@
    "categories": []
   },
   {
-   "table": 0,
+   "table": 1,
    "row": 5,
    "name": "Eldritch Lance (Melee)",
    "kind": "weapon-ranged",
@@ -93,7 +168,7 @@
    "categories": []
   },
   {
-   "table": 0,
+   "table": 1,
    "row": 6,
    "name": "Voltaic Staff (Melee)",
    "kind": "weapon-ranged",

@@ -497,5 +497,143 @@
     "dIgItal WeaPoNs"
    ]
   ]
+ },
+ {
+  "slug": "bc-core-rulebook",
+  "name": "Bionic Legs/Locomotion",
+  "page": 190,
+  "heading": "BIONIC LEGS"
+ },
+ {
+  "slug": "bc-tome-of-blood",
+  "name": "Horn of Chaos",
+  "page": 45,
+  "heading": "Horn of Chaos"
+ },
+ {
+  "slug": "dh1-the-inquisitor-s-handbook",
+  "name": "Gorsk White Gyn",
+  "page": 130,
+  "heading": "Gorsk White Gyn"
+ },
+ {
+  "slug": "dh1-the-inquisitor-s-handbook",
+  "name": "Night Dust",
+  "page": 130,
+  "heading": "Night Dust"
+ },
+ {
+  "slug": "dh1-the-inquisitor-s-handbook",
+  "name": "Luminum Tats",
+  "page": 132,
+  "heading": "Luminum Tats"
+ },
+ {
+  "slug": "dh1-the-inquisitor-s-handbook",
+  "name": "Resusatrix (Single Use)",
+  "page": 132,
+  "heading": "The Resusatrix Chamber"
+ },
+ {
+  "slug": "dh1-the-inquisitor-s-handbook",
+  "name": "Vehicle Interface Circuits",
+  "page": 141,
+  "heading": "Vehicle Interface Circuitry"
+ },
+ {
+  "slug": "dh1-the-radical-s-handbook",
+  "name": "Divination Focus (Lesser)",
+  "page": 49,
+  "heading": "New Equipment: Divination Foci"
+ },
+ {
+  "slug": "dh1-the-radical-s-handbook",
+  "name": "Divination Focus (Greater)",
+  "page": 49,
+  "heading": "New Equipment: Divination Foci"
+ },
+ {
+  "slug": "dh1-the-radical-s-handbook",
+  "name": "Blur Field",
+  "page": 155,
+  "heading": "Blur Suit"
+ },
+ {
+  "slug": "dw-emperorschosen",
+  "name": "Armour of Brother Titos",
+  "page": 98,
+  "heading": "The Armour of Brother Titos"
+ },
+ {
+  "slug": "rt-intothestorm",
+  "name": "Rockhound Voidware Suit",
+  "page": 134,
+  "heading": "LA T HE-PATTE RN “ROCKHOUND” VOIDSUIT",
+  "display": "Lathe-pattern “Rockhound” Voidsuit"
+ },
+ {
+  "slug": "rt-stars-of-inequity",
+  "name": "Joint Reconfiguration Augmentations",
+  "page": 97,
+  "heading": "JOINT RECONFIGURATION AUGMENTICS"
+ },
+ {
+  "slug": "dh1-ascension",
+  "name": "Daemonhammer",
+  "page": 142,
+  "heading": "of the Crusade",
+  "display": "The Twelve Daemonhammers of the Crusade"
+ },
+ {
+  "slug": "dh1-creatures-anathema",
+  "name": "Shuriken Pistol",
+  "page": 86,
+  "heading": "Eldar Shuriken Weapons"
+ },
+ {
+  "slug": "dh1-creatures-anathema",
+  "name": "Shard Pistol",
+  "page": 88,
+  "heading": "Shard Weapons"
+ },
+ {
+  "slug": "dh1-creatures-anathema",
+  "name": "Shard Rifle",
+  "page": 88,
+  "heading": "Shard Weapons"
+ },
+ {
+  "slug": "dh1-the-inquisitor-s-handbook",
+  "name": "Kataline Malmsey",
+  "page": 130,
+  "heading": "The Wines of Quaddis"
+ },
+ {
+  "slug": "rt-intothestorm",
+  "name": "Conversion Field",
+  "page": 132,
+  "heading": "CONVE RSION FIELD (LOCKE-PATTE RN )",
+  "display": "Conversion Field (Locke-pattern)"
+ },
+ {
+  "slug": "rt-intothestorm",
+  "name": "Power Field (Personal)",
+  "page": 132,
+  "heading": "POWE R FIELD (RYZA-PATTE RN )",
+  "display": "Power Field (Ryza-pattern)"
+ },
+ {
+  "slug": "rt-intothestorm",
+  "name": "Power Field (Vehicle/ Emplacement)",
+  "page": 132,
+  "heading": "POWE R FIELD (RYZA-PATTE RN )",
+  "display": "Power Field (Ryza-pattern)"
+ },
+ {
+  "slug": "rt-intothestorm",
+  "name": "Refractor Field",
+  "page": 132,
+  "heading": "RE FRACTO R FIELD (MARS-PATTE RN )",
+  "display": "Refractor Field (Mars-pattern)"
  }
 ]

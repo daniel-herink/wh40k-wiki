@@ -3427,21 +3427,17 @@ A certain metallurgy technological base is needed before allencasing plate armou
 
 <Htable>Table 3–3: Feral And Feudal (Primitive) Armour
 
-Armour Location(s) Covered AP Wt Cost Availability
+<!-- table: armour (structured; see tables/*-tables.json) -->
 
-Banded Armour Arms, Body, Legs 3 12kg 50 Rare
-
-Bone Arms, Body, Legs 2 12kg 20 Average
-
-Bracers Arms 1 0.5kg 10 Plentiful
-
-Heavy Plate Head, Arms, Body, Legs 6 28kg 300 Scarce
-
-Scale Armour Arms, Body, Legs 3 15kg 1000 Very Rare
-
-Scrag Furs Body 2 7kg 5 Common
-
-Silkmail Arms, Body, Legs 3 5kg 150 Rare
+| Name | Locations | AP | Wt | Cost | Availability |
+|---|---|---|---|---|---|
+| Banded Armour | Arms, Body, Legs | 3 | 12kg | 50 | Rare |
+| Bone | Arms, Body, Legs | 2 | 12kg | 20 | Average |
+| Bracers | Arms | 1 | 0.5kg | 10 | Plentiful |
+| Heavy Plate | Head, Arms, Body, Legs | 6 | 28kg | 300 | Scarce |
+| Scale Armour | Arms, Body, Legs | 3 | 15kg | 1000 | Very Rare |
+| Scrag Furs | Body | 2 | 7kg | 5 | Common |
+| Silkmail | Arms, Body, Legs | 3 | 5kg | 150 | Rare |
 
 All listed armours have the Primitive quality.
 
@@ -3527,7 +3523,31 @@ Harvested on Zillman’s Domain, the apothecaries found that crushing the seeds 
 
 Table 3–4: Feral And Feudal Gear
 
-Item Cost Wt Availability Braid Cloak 80 2kg Uncommon Caltrop 6 0.1kg Rare Capsican Trap 20 3kg Uncommon Feral Healer’s Kit 50 2kg Average Feudal Healer’s Kit 100 3kg Scarce Glo-slug of Dusk 8 0.1kg Rare † Hunting Musk 20 0.2kg Rare Kill Stick 1 0.3kg Common Powder Bomb 17 1.5kg Uncommon Skeleton Key 24 0.1kg Rare Skem Net 85 3kg Rare † Sleep Dust 100 0.5kg Rare † Smoke Flare 12 0.4kg Scarce Soul Mask 200 1kg Scarce † Sour Mud 45 3kg Uncommon Spark Rocks (2) 2 1kg Common Spine Pick 25 1kg Uncommon Stink Bomb 6 1kg Common † Syckle Oil 12 0.5kg Scarce
+† †
+
+<!-- table: gear (structured; see tables/*-tables.json) -->
+
+| Name | Cost | Wt | Availability |
+|---|---|---|---|
+| Braid Cloak | 80 | 2kg | Uncommon |
+| Caltrop | 6 | 0.1kg | Rare |
+| Capsican Trap | 20 | 3kg | Uncommon |
+| Feral Healer’s Kit | 50 | 2kg | Average |
+| Feudal Healer’s Kit | 100 | 3kg | Scarce |
+| Glo-slug of Dusk | 8 | 0.1kg | Rare |
+| Hunting Musk | 20 | 0.2kg | Rare |
+| Kill Stick | 1 | 0.3kg | Common |
+| Powder Bomb | 17 | 1.5kg | Uncommon |
+| Skeleton Key | 24 | 0.1kg | Rare |
+| Skem Net | 85 | 3kg | Rare |
+| Sleep Dust† | 100 | 0.5kg | Rare |
+| Smoke Flare† | 12 | 0.4kg | Scarce |
+| Soul Mask | 200 | 1kg | Scarce |
+| Sour Mud† | 45 | 3kg | Uncommon |
+| Spark Rocks (2) | 2 | 1kg | Common |
+| Spine Pick | 25 | 1kg | Uncommon |
+| Stink Bomb | 6 | 1kg | Common |
+| Syckle Oil | 12 | 0.5kg | Scarce |
 
 † Cost indicates 1 bottle for alcohol and oils.
 
@@ -3593,13 +3613,33 @@ than just peasants. Now the dairy farmers have grown rich and powerful in their 
 
 Table 3–5: Feral And Feudal Consumables And Services
 
-Substance Cost Wt Availability † Belly-Churn 10 1kg Average † Spirit Tonic 12 0.1kg Common Styger Milk 75 0.3kg Very Rare
+<!-- table: gear (structured; see tables/*-tables.json) -->
+
+| Name | Cost | Wt | Availability |
+|---|---|---|---|
+| Belly-Churn† | 10 | 1kg | Average |
+| Spirit Tonic† | 12 | 0.1kg | Common |
+| Styger Milk | 75 | 0.3kg | Very Rare |
 
 † Cost indicates 1 dose.
 
-Service Cost Availability Notes Guard 75* Average Fights for you Guide 15* Scarce +20 bonus on Navigation and Survival Tests Medicae, Feral 50 Scarce Int 40, Medicae, unpleasant herbs Medicae, Feudal 75 Scarce Int 40, Medicae, leeches Parasite Removal 20 Average Removes parasites Porter 10* Plentiful Carries gear Trophy Maker 50 Scarce Prepares and preserves trophies *Per standard week.
+Cost indicates 1 dose.
+
+*Per standard week.
 
 #### Services
+
+<!-- table: gear (structured; see tables/*-tables.json) -->
+
+| Name | Cost | Availability | Notes |
+|---|---|---|---|
+| Guard | 75* | Average | Fights for you |
+| Guide | 15* | Scarce | +20 bonus on Navigation and Survival Tests |
+| Medicae, Feral | 50 | Scarce | Int 40, Medicae, unpleasant herbs |
+| Medicae, Feudal | 75 | Scarce | Int 40, Medicae, leeches |
+| Parasite Removal | 20 | Average | Removes parasites |
+| Porter | 10* | Plentiful | Carries gear |
+| Trophy Maker | 50 | Scarce | Prepares and preserves trophies |
 
 ## Services
 
@@ -4373,13 +4413,17 @@ The shroud is the common name for an integrated suit of heavy protective gear in
 
 These rather unusual forms of leg wear and boots are common in one form or another to the ill-fortuned (but often well-paid) men and women who are sent to hunt vermin and clear debris in the thousands upon thousands of kilometres of sewer and drainage systems that riddle a hive city. The blind, rancid things encountered in these sumps are usually more than capable of biting (or even burning) though most fabrics, and mirker’s greaves are usually reinforced with polyflex and metal plate, and often razored or studded for good measure. Although used in nearly every hive city to some extent, they are unsurprisingly widespread daily wear on Volg. The wearer can also kick with the same effect as if they were punching using knuckle dusters.
 
-Armour Location(s) Covered AP Wt Cost Availability
+<!-- table: armour (structured; see tables/*-tables.json) -->
 
-Advanced Armour Hardened Body Glove Arms, Body, Legs 3 5kg 300 Rare Volcanis Shroud Head, Arms, Body, Legs 3 (6) 20kg 350 Average
-
-Carapace Armour Magistratum Carapace Head, Arms, Body, Legs 5 16kg 1,100 Rare
-
-Primitive Armour Mirker’s Greaves Legs 4 8kg 50 Average
+| Name | Locations | AP | Wt | Cost | Availability |
+|---|---|---|---|---|---|
+| **Advanced Armour** |  |  |  |  |  |
+| Hardened Body Glove | Arms, Body, Legs | 3 | 5kg | 300 | Rare |
+| Volcanis Shroud | Head, Arms, Body, Legs | 3 (6) | 20kg | 350 | Average |
+| **Carapace Armour** |  |  |  |  |  |
+| Magistratum Carapace | Head, Arms, Body, Legs | 5 | 16kg | 1,100 | Rare |
+| **Primitive Armour** |  |  |  |  |  |
+| Mirker’s Greaves | Legs | 4 | 8kg | 50 | Average |
 
 <!-- page 127 -->
 
@@ -4427,47 +4471,28 @@ Common devotional items in the Calixis Sector, these small portable shrines take
 
 A device favoured by ranking adepts, sages and Administratum officials, these arcane and intricate-looking eyepieces are designed to magnify objects and help identify and analyse visual patterns and data. They are somewhat temperamental instruments, requiring stillness and concentration to use; their machine-spirits are notoriously easily vexed, much to the pain of the operator.
 
-Table 4–4: Personal Equipment
+<!-- table: gear (structured; see tables/*-tables.json) -->
 
-Item Cost Wt Availability
+| Name | Cost | Wt | Availability |
+|---|---|---|---|
+| Axe-Rake | 20 | 4kg | Abundant |
+| Cognomen | Varies | — | Plentiful |
+| Forgery Kit | 400 | Varies | Scarce |
+| Gloom Eyes | 300 | — | Scarce (Volg) or Very Rare (elsewhere) |
+| Heretic’s Wake Deck | 10 | — | Scarce |
+| Holo Wafer | 5 | — | Scarce |
+| Mantle Shrine | 30 | 1kg | Abundant |
+| Ocular Catechizer | 250 | — | Scarce |
+| Penthrift Dreadfuls | 1 | — | Average |
+| Salvation Auger (Basic) | 20 | — | Common |
+| Salvation Auger (Superior) | 80 | — | Average |
+| Vox-Phonograph | 200 | 20kg | Average |
+| Vox-Phonograph (Cylinder) | 20+ | 1kg | Common |
+| Vox-Thief (Short-Range) | 500 | 0.5kg | Rare |
+| Vox-Thief (Long-Range) | 3,000 | 15kg | Rare |
+| Ward Accessor | 25 | — | Average |
 
-Axe-Rake 20 4kg Abundant
-
-Cognomen Varies — Plentiful
-
-Forgery Kit 400 Varies Scarce
-
-Gloom Eyes 300 — Scarce (Volg) or
-
-Very Rare (elsewhere)
-
-Heretic’s Wake Deck 10 — Scarce
-
-Holo Wafer 5 — Scarce
-
-Mantle Shrine 30 1-kg Abundant
-
-Ocular Catechizer 250 — Scarce
-
-Penthrift Dreadfuls 1 — Average
-
-Salvation Auger
-
-Basic 20 — Common
-
-Superior 80 — Average
-
-Vox-Phonograph 200 20kg Average
-
-Cylinder 20+ 1kg Common
-
-Vox-Thief
-
-Short-Range 500 0.5kg Rare
-
-Long-Range 3,000 15kg Rare
-
-Ward Accessor 25 — Average
+e)
 
 Using these devices gains a character a +10 bonus on Literacy, Lore and Search Tests where the close examination of objects, symbols and deciphering written text is involved. Other Actions cannot be attempted while using an ocular, and if a failure by four or more degrees is rolled on a Test involving the device, feedback through the eyepiece inflicts 1 level of Fatigue on the user. The eyepiece can also record its impressions to an attached data-slate for later study.
 
@@ -4611,41 +4636,38 @@ A medicae device intended to speed and aid the healing process. The resusatrix t
 
 Table 4–5: Hive Consumables, Drugs, And Services
 
-Consumable Cost Wt Availability
+<!-- table: gear (structured; see tables/*-tables.json) -->
 
-Gorsk White Gyn 5 — Common
+| Name | Cost | Wt | Availability |
+|---|---|---|---|
+| Gorsk White Gyn | 5 | — | Common |
+| Quaddis Wine (Sorrowful Vintage) | 250 | — | Rare |
+| Quaddis Wine (Golden Tokay) | 1,000 | — | Very Rare |
+| Kataline Malmsey | 10,000+ | — | Very Rare |
 
-Quaddis Wine
+<!-- table: gear (structured; see tables/*-tables.json) -->
 
-Sorrowful Vintage 250 — Rare
+| Name | Cost | Wt | Availability |
+|---|---|---|---|
+| Night Dust | 25 | — | Very Rare |
+| Panimmune | 40 | — | Average |
+| Slam | 100 | — | Common (Volg), Very Rare (elsewhere) |
+| Somna | 500 | — | Scarce |
+| Verita | 500 | — | Very Rare |
 
-Golden Tokay 1,000 — Very Rare
+† Cost is per dose.
 
-Kataline Malmsey 10,000+ — Very Rare
+)
 
-† Drug Cost Wt Availability
+<!-- table: gear (structured; see tables/*-tables.json) -->
 
-Night Dust 25 — Very Rare
+| Name | Cost | Wt | Availability |
+|---|---|---|---|
+| Luminum Tats | 10–100 | — | Average |
+| Resusatrix Chamber | 7,500 | 200kg | Rare |
+| Resusatrix (Single Use) | 200 | — | Rare |
 
-Panimmune 40 — Average
-
-Slam 100 — Common (Volg),
-
-Very Rare (elsewhere)
-
-Somna 500 — Scarce
-
-Verita 500 — Very Rare
-
-Service Cost Wt Availability
-
-Luminum Tats 10–100 — Average
-
-Resusatrix Chamber 7,500 200kg Rare
-
-Single Use 200 — Rare
-
-† Per dose.
+Per dose.
 
 <!-- page 133 -->
 
@@ -4852,13 +4874,16 @@ Covered
 
 Advanced Armour
 
-Dragon Scale Head, Arms, 8 20kg 7,500 Tech-Priest
+<!-- table: armour (structured; see tables/*-tables.json) -->
 
-Body, Legs Only
+| Name | Locations | AP | Wt | Cost | Availability |
+|---|---|---|---|---|---|
+| **Advanced Armour** |  |  |  |  |  |
+| Dragon Scale | Head, Arms, Body, Legs | 8 | 20kg | 7,500 | Tech-Priest Only |
+| **Force Field** |  |  |  |  |  |
+| Amulet of Warding | Head, Arms, Body, Legs | † | 1kg | 30,000 | Very Rare |
 
-Force Field
-
-† Amulet of Warding Head, Arms, 1kg 30,000 Very Rare
+† Reduce Damage by 3d10.
 
 Body, Legs
 
@@ -4938,9 +4963,22 @@ Interface circuitry is one of the greatest treasures preserved from the golden p
 
 The most famous examples of implanted interface circuitry are from Galvia in the Scarus Sector, but certain forge worlds have the designs and capacity to create such wonders, one being the vast Myromentz orbital station in the Lathe System. Common: Interface implants grant a +10 bonus on Pilot Tests when operating any vehicle with interface receptors. In addition, a character equipped with this circuitry may also make a Perception Test (Difficulty set by the GM) to determine a vehicle’s status and condition as a Free Action.
 
-#### Table 5–4: Implants And Blessings
+Chem Implants
 
-Upgrade Cost Availability Chem Implants Chem Gland 5,000* Very Rare Injector Rig 750* Scarce Concealed Weapon Bionic Poor 150** Scarce Common 300** Scarce Good 750** Rare Hermetic Infusion Common 3,000 Tech-Priest Only Good 17,000 Tech-Priest Only Mining Helot Augmetics 2,000 Scarce The Rite of Setesh 100,000 Very Rare Vehicle Interface Circuits 2,000 Rare
+<!-- table: gear (structured; see tables/*-tables.json) -->
+
+| Name | Cost | Availability |
+|---|---|---|
+| Chem Gland | 5,000* | Very Rare |
+| Injector Rig | 750* | Scarce |
+| Concealed Weapon Bionic (Poor) | 150** | Scarce |
+| Concealed Weapon Bionic (Common) | 300** | Scarce |
+| Concealed Weapon Bionic (Good) | 750** | Rare |
+| Hermetic Infusion (Common) | 3,000 | Tech-Priest Only |
+| Hermetic Infusion (Good) | 17,000 | Tech-Priest Only |
+| Mining Helot Augmetics | 2,000 | Scarce |
+| The Rite of Setesh | 100,000 | Very Rare |
+| Vehicle Interface Circuits | 2,000 | Rare |
 
 *Plus the cost of the drugs. **Plus the cost of the weapon and bionic arm.
 
@@ -5398,7 +5436,18 @@ When the Lord Militant Angevin’s world surveyors first discovered the water wo
 
 Table 5–3: Frontier Substances & Consumables
 
-Name Cost Wt Availability Dryas (per dose) 200 — Rare Polygum 75 — Very Rare Ration Grubs 15 — Average † Coral Paste —/225 1kg Abundant (Spectoris), Very Rare (Elsewhere)
+Very Rare (Elsewhere)
+
+<!-- table: gear (structured; see tables/*-tables.json) -->
+
+| Name | Cost | Wt | Availability |
+|---|---|---|---|
+| Dryas (per dose) | 200 | — | Rare |
+| Polygum | 75 | — | Very Rare |
+| Ration Grubs | 15 | — | Average |
+| Coral Paste | —/225† | 1kg | Abundant (Spectoris), Very Rare (Elsewhere) |
+
+† Coral Paste is readily available on Spectoris and free to that world’s agri-workers. Elsewhere it is a Very Rare and highly proscribed substance.
 
 † Coral Paste is readily available on Spectoris and free to that world’s agri-workers. Elsewhere it is a Very Rare and highly proscribed substance.
 

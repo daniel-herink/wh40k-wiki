@@ -8,14 +8,16 @@ lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [gear, other-gear] 
 sources:
   - "bc/bc-binding-contacts"
+  - "bc/bc-core-rulebook"
+  - "bc/bc-tome-of-blood"
   - "bc/bc-tome-of-decay"
   - "bc/bc-tome-of-excess"
   - "bc/bc-tome-of-fate"
   - "dh1/dh1-ascension"
   - "dh1/dh1-blood-of-martyrs"
   - "dh1/dh1-book-of-judgement"
+  - "dh1/dh1-core-rulebook"
   - "dh1/dh1-disciples-of-the-dark-gods"
-  - "dh1/dh1-game-master-s-kit"
   - "dh1/dh1-heresy-begets-retribution-ascension-and-blood-of-martyrs-companion"
   - "dh1/dh1-the-inquisitor-s-handbook"
   - "dh1/dh1-the-lathe-worlds"
@@ -25,6 +27,8 @@ sources:
   - "dh2/dh2-enemies-without"
   - "dw/dw-corerulebook"
   - "dw/dw-emperorschosen"
+  - "dw/dw-honourthechapter"
+  - "dw/dw-outerreach"
   - "dw/dw-ritesofbattle"
   - "ow/ow-core-rulebook"
   - "ow/ow-hammer-of-the-emperor"
@@ -32,6 +36,7 @@ sources:
   - "rt/rt-corerulebook"
   - "rt/rt-faithandcoin"
   - "rt/rt-intothestorm"
+  - "rt/rt-stars-of-inequity"
   - "rt/rt-taucharacterguide"
   - "rt/rt-the-navis-primer"
   - "rt/rt-the-soul-reaver"
@@ -48,9 +53,10 @@ sources:
 | [Alatus-Pattern Jump Pack](#alatus-pattern-jump-pack) | DH1, OW |
 | [Aleynikov's Star Chart](#aleynikovs-star-chart) | RT |
 | [Almace's Tactica](#almaces-tactica) | RT |
+| [Amputator Shell](#amputator-shell) | DH2, RT, BC, OW |
+| [Anti-Tank Shell](#anti-tank-shell) | OW |
 | [Arco-Flagellant](#arco-flagellant) | DH1 |
-| [Ars Imperialis Mortua 5,000 Powdered Maidensfoil](#ars-imperialis-mortua-5-000-powdered-maidensfoil) | DH1 |
-| [Ash Slug Secretion](#ash-slug-secretion) | DH1 |
+| [Argent Guide](#argent-guide) | DW |
 | [Ashen Skull](#ashen-skull) | RT |
 | [Astartes Harness](#astartes-harness) | DW |
 | [Astartes Jump Pack](#astartes-jump-pack) | DW |
@@ -63,25 +69,36 @@ sources:
 | [Backpack Power Pack](#backpack-power-pack) | DH1, RT, OW |
 | [Badge of Office](#badge-of-office) | DH1 |
 | [Banishing Rod](#banishing-rod) | DH2 |
+| [Baptism](#baptism) | DH1 |
+| [Barbed Rounds](#barbed-rounds) | BC |
 | [Bedroll](#bedroll) | DH1 |
 | [Beguiling Gem](#beguiling-gem) | BC |
 | [Bigga Barrel](#bigga-barrel) | RT |
 | [Bigga Klip](#bigga-klip) | RT |
 | [Black Grimoire](#black-grimoire) | DH1 |
-| [Black Janix Venom](#black-janix-venom) | DH1 |
 | [Blacklight Projector](#blacklight-projector) | RT |
 | [Blacksnow Charm](#blacksnow-charm) | DW |
 | [Blacksun Filter](#blacksun-filter) | RT |
+| [Bladed Skull](#bladed-skull) | DW |
 | [Blasphemous Texts](#blasphemous-texts) | BC |
 | [Blazer Shotgun Shells](#blazer-shotgun-shells) | DH1 |
+| [Blessing A Melee Weapon](#blessing-a-melee-weapon) | DH1 |
+| [Blessing A Ranged Weapon](#blessing-a-ranged-weapon) | DH1 |
+| [Blessing An Individual](#blessing-an-individual) | DH1 |
+| [Blessing An Undertaking](#blessing-an-undertaking) | DH1 |
+| [Blood of Decatru](#blood-of-decatru) | DW |
+| [Bloodskull Pendant](#bloodskull-pendant) | BC |
 | [Blurshield](#blurshield) | RT |
 | [Boarding Armour](#boarding-armour) | DH1 |
 | [Book of Saint Lucius](#book-of-saint-lucius) | RT |
 | [Borro's Final Sacrifice](#borros-final-sacrifice) | DW |
+| [Braid Cloak](#braid-cloak) | DH1 |
 | [Bypass Spike](#bypass-spike) | RT |
 | [C.A.T.](#c-a-t) | DH1 |
 | [Caged Songbird](#caged-songbird) | RT |
 | [Calligraphus Servitor Ministorum Choir Drone 1,000](#calligraphus-servitor-ministorum-choir-drone-1-000) | DH1 |
+| [Caltrop](#caltrop) | DH1 |
+| [Capsican Trap](#capsican-trap) | DH1 |
 | [Carnelian Sievestone](#carnelian-sievestone) | RT |
 | [Castirian Soul Cage](#castirian-soul-cage) | BC |
 | [Catechism of Saint Drusus](#catechism-of-saint-drusus) | RT |
@@ -97,15 +114,22 @@ sources:
 | [Clothing and Adornment (Common)](#clothing-and-adornment-common) | RT |
 | [Clothing and Adornment (Merchant Guilder)](#clothing-and-adornment-merchant-guilder) | RT |
 | [Clothing and Adornment (Noble)](#clothing-and-adornment-noble) | RT |
+| [Codex of Peratos](#codex-of-peratos) | DW |
+| [Collar of Khorne](#collar-of-khorne) | BC |
 | [Combat Ration Pack](#combat-ration-pack) | DH1 |
+| [Combat Webbing Harness](#combat-webbing-harness) | BC |
 | [Compass/Orienting Device](#compass-orienting-device) | DH1 |
+| [Confession](#confession) | DH1 |
 | [Confessions of Kobras Aquairre](#confessions-of-kobras-aquairre) | RT |
 | [Contego-pattern Bomb Disposal Servitor](#contego-pattern-bomb-disposal-servitor) | DH1 |
 | [Core-Gel](#core-gel) | DH1 |
+| [Correction of Flesh](#correction-of-flesh) | DW |
 | [Cortex (Skill Implant)](#cortex-skill-implant) | DH1 |
 | [Cortex (Talent Implant)](#cortex-talent-implant) | DH1 |
+| [Council of the Under-spire Aerie](#council-of-the-under-spire-aerie) | DW |
 | [Crimson Bestiary](#crimson-bestiary) | DH1 |
 | [Crown of Prospero](#crown-of-prospero) | BC |
+| [Crystal Stack Treatise ZX-129](#crystal-stack-treatise-zx-129) | DW |
 | [Cyber-Creature Upgrade](#cyber-creature-upgrade) | DH1 |
 | [Daily Prayers](#daily-prayers) | DH1 |
 | [Death Oath of the Fifteen](#death-oath-of-the-fifteen) | DW |
@@ -114,12 +138,15 @@ sources:
 | [Deluvial Tincture (dose)](#deluvial-tincture-dose) | DH1 |
 | [Digesta Emporia Calixia](#digesta-emporia-calixia) | RT |
 | [Dilation Field](#dilation-field) | DW |
+| [Diomedes' Grace](#diomedes-grace) | DW |
 | [Distilled Petals (dose)](#distilled-petals-dose) | DH1 |
+| [Divination Focus (Greater)](#divination-focus-greater) | DH1 |
+| [Divination Focus (Lesser)](#divination-focus-lesser) | DH1 |
 | [Dog Tags](#dog-tags) | DH1 |
 | [Drone Controller](#drone-controller) | RT |
 | [Drusine Incense](#drusine-incense) | DH1, RT |
 | [Dubious Object](#dubious-object) | DH1 |
-| [Dusk Lotus](#dusk-lotus) | DH1 |
+| [Dumdum Bullets](#dumdum-bullets) | DH1, DH2, RT, BC, OW |
 | [Duty's End](#dutys-end) | DW |
 | [Ecclesiarchy Overlay](#ecclesiarchy-overlay) | DH1 |
 | [Emergency Kit](#emergency-kit) | DH1 |
@@ -128,40 +155,65 @@ sources:
 | [Empyrean Brain Mine](#empyrean-brain-mine) | DH2 |
 | [Enfeeble](#enfeeble) | BC |
 | [Enhanced Potentia Coil](#enhanced-potentia-coil) | DH1 |
+| [Eternity Gate Boltgun](#eternity-gate-boltgun) | DW |
 | [Excruciator](#excruciator) | DH1, RT |
+| [Exploration Mechadendrite](#exploration-mechadendrite) | RT |
+| [Explosive Arrows](#explosive-arrows) | BC |
 | [Fearless](#fearless) | DH1 |
+| [Feral Healer's Kit](#feral-healers-kit) | DH1 |
 | [Festering Shroud](#festering-shroud) | BC |
 | [Fetish Pouch](#fetish-pouch) | RT |
+| [Feudal Healer's Kit](#feudal-healers-kit) | DH1 |
 | [Flare Shield](#flare-shield) | DH2 |
 | [Fra'al Glass Knife](#fraal-glass-knife) | DH1 |
 | [Frostheart's Brass Tears](#frosthearts-brass-tears) | DW |
 | [Gene Printer](#gene-printer) | DH1 |
 | [Gil Filter](#gil-filter) | DH1 |
 | [Glimmerstone](#glimmerstone) | BC |
+| [Glo-slug of Dusk](#glo-slug-of-dusk) | DH1 |
 | [Golden Eye of Tzeentch](#golden-eye-of-tzeentch) | BC |
 | [Gown](#gown) | DH1 |
-| [Grav-chute](#grav-chute) | DH1, DH2, RT, OW |
+| [Grapplewhip](#grapplewhip) | RT |
+| [Grav Chute](#grav-chute) | DH1, DH2, RT, BC, OW |
 | [Gravity Wave Projector](#gravity-wave-projector) | RT |
 | [Greater](#greater) | DH1 |
 | [Grey Device](#grey-device) | DH1 |
+| [Guard](#guard) | DH1 |
+| [Guide](#guide) | DH1 |
 | [Harrier-Skull](#harrier-skull) | DH1 |
+| [Hawk Wings](#hawk-wings) | DW |
+| [Hellfire Bolt Rounds](#hellfire-bolt-rounds) | BC |
 | [Helm of Varthion](#helm-of-varthion) | DW |
+| [Helmet Augmentations](#helmet-augmentations) | BC |
+| [High Explosive Shell](#high-explosive-shell) | OW |
+| [High-grade Promethium](#high-grade-promethium) | BC |
 | [Holo Visor](#holo-visor) | DH1 |
 | [Holo-Clone](#holo-clone) | DH1 |
 | [Holo-Projector](#holo-projector) | DH1 |
 | [Holo-Suit Stryxian Compact](#holo-suit-stryxian-compact) | RT |
+| [Horn of Chaos](#horn-of-chaos) | BC |
 | [Hostile Weather Gear](#hostile-weather-gear) | DH1 |
+| [Hot-shot Charge Pack](#hot-shot-charge-pack) | DH2, RT, BC, OW |
 | [Hrud Fusil](#hrud-fusil) | DH1 |
+| [Hunting Musk](#hunting-musk) | DH1 |
 | [Hyper-Density Penetrators](#hyper-density-penetrators) | DH1 |
+| [Icon of Endless War](#icon-of-endless-war) | BC |
 | [Icon of Holy Wrath](#icon-of-holy-wrath) | DH1 |
 | [Icon of Seeping Decay](#icon-of-seeping-decay) | BC |
 | [Icon of Silence](#icon-of-silence) | BC |
+| [Illumination Shell](#illumination-shell) | OW |
 | [Infantry Lamp Pack](#infantry-lamp-pack) | DH1 |
+| [Inferno Shell](#inferno-shell) | DH1, DH2, RT, BC, OW |
+| [Infernus Shell](#infernus-shell) | OW |
 | [Integrated Weapon Components](#integrated-weapon-components) | DH1, OW |
 | [Intrusion Spirit](#intrusion-spirit) | DH1 |
 | [Isotropic Fuel Rods](#isotropic-fuel-rods) | DH1 |
+| [Ixion's Potentia Coil](#ixions-potentia-coil) | DW |
 | [Janus Simulacra](#janus-simulacra) | DH1 |
-| [Jump Pack](#jump-pack) | DH1, RT |
+| [Joint Reconfiguration Augmentations](#joint-reconfiguration-augmentations) | RT |
+| [Jump Pack](#jump-pack) | DH1, RT, BC |
+| [Keys of the Castellan](#keys-of-the-castellan) | DW |
+| [Kill Stick](#kill-stick) | DH1 |
 | [Kombi-Shoota](#kombi-shoota) | RT |
 | [Kroot Sniper Rounds](#kroot-sniper-rounds) | RT |
 | [Krytron-plasma Detonator](#krytron-plasma-detonator) | RT |
@@ -169,31 +221,44 @@ sources:
 | [Lathe Blade](#lathe-blade) | DH1 |
 | [Lathes Mechadendrite Stabilisers](#lathes-mechadendrite-stabilisers) | DH1 |
 | [Lesser](#lesser) | DH1 |
+| [Libris Anomalus](#libris-anomalus) | DW |
+| [Light-bringer Torch](#light-bringer-torch) | RT |
+| [Lightning Heart](#lightning-heart) | DW |
 | [Line Ascender](#line-ascender) | DH1 |
+| [Lion's Mane](#lions-mane) | DW |
 | [Lock-Punch](#lock-punch) | DH1 |
 | [Long Duration Ration Pack](#long-duration-ration-pack) | DH1 |
 | [Lord Marshal Goreman's Carta Sanguine](#lord-marshal-goremans-carta-sanguine) | DH1 |
 | [Loudener](#loudener) | RT |
+| [Luminum Tats](#luminum-tats) | DH1 |
 | [Magboots](#magboots) | DH1, DH2, RT, OW |
 | [Magnacles](#magnacles) | DH1 |
 | [Magnetic Harness](#magnetic-harness) | DH1 |
 | [Malfi-Pattern Eliminator-Mastiff](#malfi-pattern-eliminator-mastiff) | DH1 |
+| [Man-Stopper Bullets](#man-stopper-bullets) | DH1, DH2, RT, BC, OW |
 | [Mantle of Ophelia](#mantle-of-ophelia) | DH1 |
 | [Markerlight](#markerlight) | RT |
 | [Masking Screen](#masking-screen) | DW |
 | [Maxims of Marquette](#maxims-of-marquette) | RT |
+| [Medicae, Feral](#medicae-feral) | DH1 |
+| [Medicae, Feudal](#medicae-feudal) | DH1 |
 | [Melta Gel](#melta-gel) | DH1 |
+| [Melta-bomb](#melta-bomb) | DH1, DH2, RT, DW, BC, OW |
+| [Melta-drill](#melta-drill) | RT |
 | [Merchant's Bolt](#merchants-bolt) | DH1 |
 | [Mess Kit](#mess-kit) | DH1 |
+| [Metal Storm Rounds](#metal-storm-rounds) | DW, BC |
+| [Mezoa-pattern Long-Distance Extendable Retraction Rod](#mezoa-pattern-long-distance-extendable-retraction-rod) | RT |
 | [More Shooty](#more-shooty) | RT |
-| [Morphia-V](#morphia-v) | DH1 |
 | [Navis Prima](#navis-prima) | DH1, RT |
 | [Night Cloak](#night-cloak) | RT |
 | [Nightmare Choir](#nightmare-choir) | BC |
 | [Notarikon of the Seven](#notarikon-of-the-seven) | RT |
 | [Nurgle's Breath](#nurgles-breath) | BC |
 | [Opus Machina](#opus-machina) | DH1 |
+| [Orphean Key](#orphean-key) | DW |
 | [Parasite Doll](#parasite-doll) | DH1 |
+| [Parasite Removal](#parasite-removal) | DH1 |
 | [Pendant of Slaanesh](#pendant-of-slaanesh) | BC |
 | [Penitent Engine](#penitent-engine) | DH1 |
 | [Per Machine (+1)](#per-machine-1) | DH1 |
@@ -201,27 +266,41 @@ sources:
 | [Personal Grooming Kit](#personal-grooming-kit) | DH1 |
 | [Pict Fly](#pict-fly) | DH1 |
 | [Pinner](#pinner) | DH1 |
+| [Planetary Codex](#planetary-codex) | RT |
 | [Ploin Juice](#ploin-juice) | DH1, RT |
+| [Portable Gravity Adjustment Panels](#portable-gravity-adjustment-panels) | RT |
+| [Porter](#porter) | DH1 |
 | [Positional Relay](#positional-relay) | RT |
+| [Powder Bomb](#powder-bomb) | DH1 |
 | [Praetorian](#praetorian) | DH1 |
 | [Privacy Field](#privacy-field) | DH1 |
+| [Protean Laurel](#protean-laurel) | DW |
 | [Provenanced Curio](#provenanced-curio) | DH1 |
 | [Psyber-Creature Upgrade](#psyber-creature-upgrade) | DH1 |
 | [Psyber-Lure (Implant)](#psyber-lure-implant) | DH1 |
 | [Psybernetics](#psybernetics) | DH1 |
+| [Psychic Hood](#psychic-hood) | BC, OW |
 | [Pulse Accelerator](#pulse-accelerator) | RT |
+| [Purified Plasma](#purified-plasma) | BC |
 | [Q'Sal Crystal Spire](#qsal-crystal-spire) | BC |
+| [Ran-Thawll's Gaze](#ran-thawlls-gaze) | DW |
 | [Rapturous Standard](#rapturous-standard) | BC |
+| [Record of Oblivion](#record-of-oblivion) | DW |
 | [Red Light](#red-light) | RT |
+| [Reliquary of Spite](#reliquary-of-spite) | DW |
 | [Remembrance Shield](#remembrance-shield) | DW |
 | [Remidium-Pattern Servitor](#remidium-pattern-servitor) | DH1 |
+| [Resusatrix (Single Use)](#resusatrix-single-use) | DH1 |
+| [Resusatrix Chamber](#resusatrix-chamber) | DH1 |
 | [Ritual Kit](#ritual-kit) | BC |
 | [Runes of Warding](#runes-of-warding) | RT |
 | [Runes of Witnessing](#runes-of-witnessing) | RT |
 | [Saboteur's Supplies](#saboteurs-supplies) | RT |
+| [Sanctifying A Weapon](#sanctifying-a-weapon) | DH1 |
 | [Sandbags](#sandbags) | DH1 |
 | [Scatter-Caster](#scatter-caster) | DH1 |
 | [Scroll of Unutterable Names](#scroll-of-unutterable-names) | BC |
+| [Seal of Achilus](#seal-of-achilus) | DW |
 | [Selenite Void Suit](#selenite-void-suit) | DH1 |
 | [Self-Flagellants](#self-flagellants) | DH1 |
 | [Sentinel Array](#sentinel-array) | DH1 |
@@ -236,28 +315,48 @@ sources:
 | [Shock Collar](#shock-collar) | RT |
 | [Shrieking Soul](#shrieking-soul) | BC |
 | [Shroud Armour](#shroud-armour) | DH1 |
+| [Shroud of Yrnax](#shroud-of-yrnax) | DW |
 | [Shuriken Catapult](#shuriken-catapult) | DH1 |
 | [Shuriken Pistol](#shuriken-pistol) | DH1 |
 | [Sibellus-Pattern Suppressor Servitor](#sibellus-pattern-suppressor-servitor) | DH1 |
+| [Skeleton Key](#skeleton-key) | DH1 |
+| [Skem Net](#skem-net) | DH1 |
+| [Skull Mask of Ang'grath](#skull-mask-of-anggrath) | BC |
 | [Skull of Brantor](#skull-of-brantor) | DW |
+| [Skull Totem](#skull-totem) | BC |
+| [Sleep Dust](#sleep-dust) | DH1 |
+| [Smoke Flare](#smoke-flare) | DH1 |
+| [Smoke Shell](#smoke-shell) | OW |
+| [Soul Mask](#soul-mask) | DH1 |
+| [Sour Mud](#sour-mud) | DH1 |
+| [Spark Rocks (2)](#spark-rocks-2) | DH1 |
 | [Sparky Knobz](#sparky-knobz) | RT |
 | [Spatha-Pattern Servitor](#spatha-pattern-servitor) | DH1 |
 | [Spider Pads](#spider-pads) | DH1 |
 | [Spikey Bitz](#spikey-bitz) | RT |
+| [Spine Pick](#spine-pick) | DH1 |
 | [Spirit Stone](#spirit-stone) | RT |
 | [Spoor Targeter](#spoor-targeter) | DH1, OW |
+| [Stalker Bolt Rounds](#stalker-bolt-rounds) | BC |
 | [Stasis Cage](#stasis-cage) | DH2 |
+| [Stink Bomb](#stink-bomb) | DH1 |
+| [Stone God of Rheelas](#stone-god-of-rheelas) | DW |
 | [Strait Cape](#strait-cape) | DH1, RT |
 | [Strikers of Allerox](#strikers-of-allerox) | DW |
 | [Subrique-Pattern Grapplehawk](#subrique-pattern-grapplehawk) | DH1 |
 | [Subrique-Pattern “Bloodhound” Cyber-mastiff](#subrique-pattern-bloodhound-cyber-mastiff) | DH1 |
 | [Subrique-Pattern “Bullpup” Cyber-mastiff](#subrique-pattern-bullpup-cyber-mastiff) | DH1 |
-| [Sump Vine Sap](#sump-vine-sap) | DH1 |
+| [Sulla's Unkindness](#sullas-unkindness) | DW |
+| [Syckle Oil](#syckle-oil) | DH1 |
+| [Synford-pattern Rapid Deployment Shelter](#synford-pattern-rapid-deployment-shelter) | RT |
+| [Syrshin Singularity Rounds](#syrshin-singularity-rounds) | DW |
+| [Talisman of Burning Blood](#talisman-of-burning-blood) | BC |
 | [Talisman of Tzeentch](#talisman-of-tzeentch) | BC |
 | [Target Lock](#target-lock) | RT |
 | [Tarnor Mimic-Mask](#tarnor-mimic-mask) | BC |
-| [Tempest Bolt Shell](#tempest-bolt-shell) | DH1, RT, OW |
+| [Tempest Bolt Shell](#tempest-bolt-shell) | DH1, DH2, RT, OW |
 | [Tent](#tent) | DH1 |
+| [Tenvis-pattern Hydromotion Boots](#tenvis-pattern-hydromotion-boots) | RT |
 | [The Banner of Wrath](#the-banner-of-wrath) | RT |
 | [The Contriver's Signet](#the-contrivers-signet) | RT |
 | [The Emperor's Tarot](#the-emperors-tarot) | RT |
@@ -265,6 +364,7 @@ sources:
 | [The Halo of the Devoted](#the-halo-of-the-devoted) | RT |
 | [The Imperial Infantryman's Uplifting Primer](#the-imperial-infantrymans-uplifting-primer) | DH1 |
 | [The Levin Shield](#the-levin-shield) | DW |
+| [The Mask of the Watcher](#the-mask-of-the-watcher) | DW |
 | [The Pleician Tome](#the-pleician-tome) | DW |
 | [The Tears of the Dragon](#the-tears-of-the-dragon) | DH1 |
 | [Thorian Missal](#thorian-missal) | RT |
@@ -272,14 +372,16 @@ sources:
 | [Tool Kit](#tool-kit) | DH1 |
 | [Torpor (Drug)](#torpor-drug) | DH1 |
 | [Totem](#totem) | RT |
-| [Tox-Jack](#tox-jack) | DH1 |
+| [Tox Rounds](#tox-rounds) | DH2, BC |
 | [Tracking Device](#tracking-device) | DH1 |
-| [Tyche's Kiss](#tyches-kiss) | DH1 |
+| [Trophy Maker](#trophy-maker) | DH1 |
+| [Tulius' Insight](#tulius-insight) | DW |
 | [Undead Heart](#undead-heart) | BC |
 | [Uniform](#uniform) | DH1 |
 | [Unique Antiquity](#unique-antiquity) | DH1 |
 | [Van Heuring's Compendium](#van-heurings-compendium) | RT |
 | [Velox-Pattern Servitor](#velox-pattern-servitor) | DH1 |
+| [Venic Noose](#venic-noose) | BC |
 | [Vertical Spindle Set](#vertical-spindle-set) | DH1 |
 | [Vial of Aleynikov's Bane](#vial-of-aleynikovs-bane) | RT |
 | [Vindicare Spy Mask](#vindicare-spy-mask) | DH1 |
@@ -301,6 +403,7 @@ sources:
 | [Weapon/Gear Storage](#weapon-gear-storage) | DH1 |
 | [Whistle](#whistle) | DH1 |
 | [Wings of Saronath](#wings-of-saronath) | DW |
+| [Wings of Tyrannus](#wings-of-tyrannus) | DW |
 | [with Impellor](#with-impellor) | DH1 |
 | [Zamarkand Rose](#zamarkand-rose) | DH1 |
 
@@ -406,6 +509,47 @@ Like many of the missionaries before and after her in the Koronus Expanse, Almac
 
 _Source: RT faithandcoin, p. 104_
 
+## Amputator Shell
+
+| Source | Page | Can Upgrade | Availability |
+|---|---|---|---|
+| RT Core Rulebook (as “Amputator Shells”) | 136 | — | Extremely Rare |
+| BC Core Rulebook (as “Amputator Shells”) | 173 | Hand Cannons, Shotguns (any type), Stub Revolvers, Stub Automatics | Scarce |
+| OW Core Rulebook | 194 | — | Extremely Rare |
+| DH2 Core Rulebook (as “Amputator Shells”) | 167 | — | Extremely Rare |
+
+### Description
+
+Filled with explosive micro-shrapnel, these bullets are designed to shear flesh and shatter bone, causing limbs to be blown away. Effects: Amputator Shells add 2 to the weapon’s Damage. Used With: Stub revolvers, stub automatics, shotguns (all types), hand cannons, autopistols, and autoguns.
+
+_Source: RT Core Rulebook, p. 137_
+
+Same text in: OW Core Rulebook p. 194.
+
+#### Black Crusade
+
+Explosive and filled with micro-shrapnel, these bullets are designed to shear flesh and shatter bone, shredding bodies and blowing limbs away. Amputator Shells add +2 to Damage rolls. When used in any weapon with the Scatter Quality, the weapon loses the Scatter Quality.
+
+_Source: BC Core Rulebook, p. 173_
+
+#### Dark Heresy (2nd ed.)
+
+These bullets are filled with explosive micro-shrapnel, shearing flesh and shattering bone in each limb-tearing hit. Effect: Amputator shells add 2 to the weapon’s damage. Used With: Stub revolvers, stub automatics, shotguns (all types), sniper rifles, hand cannons, autopistols, and autoguns.
+
+_Source: DH2 Core Rulebook, p. 166_
+
+## Anti-Tank Shell
+
+| Source | Page | Availability |
+|---|---|---|
+| OW Core Rulebook | 195 | Extremely Rare |
+
+### Description
+
+These shells typically sacrifice explosive capacity for a hardened core and an increase in propellant to accelerate muzzle velocity. The proportionate increase in kinetic energy adds to the chance of these shells blasting through even the strongest of armours. Effects: An Anti-Tank shell has a Penetration of 12. Note that these shells may not be fired Indirectly.
+
+_Source: OW Core Rulebook, p. 195_
+
 ## Arco-Flagellant
 
 | Source | Page | Cost | Availability |
@@ -418,25 +562,17 @@ For those heretics found guilty of heresies of insuff icient severity to warrant
 
 _Source: DH1 Blood of Martyrs, p. 123_
 
-## Ars Imperialis Mortua 5,000 Powdered Maidensfoil
+## Argent Guide
 
-| Source | Page | Cost | Availability |
-|---|---|---|---|
-| DH1 Game Master's Kit | 32 | 200 | Very Rare Average |
-
-### Description
-
-_No description in source._
-
-## Ash Slug Secretion
-
-| Source | Page | Cost | Availability |
-|---|---|---|---|
-| DH1 Game Master's Kit | 32 | 55 | Average |
+| Source | Page | Wt | Req | Renown |
+|---|---|---|---|---|
+| DW honourthechapter | 137 | 1 kg | 25 | Distinguished |
 
 ### Description
 
-_No description in source._
+A rare psycho-crystalline lattice is woven throughout the faces of this set of divinatory cards. These intricate cards were gifted to Watch Fortress Erioch by the Silver Skulls Prognosticator Trophonius, a master of the Chapter’s oracular arts. Silver Skulls who have been seconded to the Deathwatch are grateful to be able to seek its guidance, as its unusual construction allows anyone familiar with their Chapter mysteries to utilise the diviner’s arts. The Argent Guide may be used by a Librarian to enhance his Divination powers, doubling the effect of successful Invocation tests. It is particularly efficacious for the Augury power, granting an additional +1 to the effective Psy Rating the power is used at, no matter how it is manifested. A Space Marine with no Psy Rating may make use of the Argent Guide to imitate the Augury psychic power as if he possessed Psy Rating 1, through a Difficult (–10) Ciphers (Chapter Runes) Test.
+
+_Source: DW honourthechapter, p. 126 (described under “Argent Guide (Silver Skulls)”)_
 
 ## Ashen Skull
 
@@ -596,6 +732,30 @@ Made of darkened iron slabs enscrolled with hallowed parchment and curled purity
 
 _Source: DH2 Enemies Beyond, p. 48_
 
+## Baptism
+
+| Source | Page | Cost |
+|---|---|---|
+| DH1 Blood of Martyrs | 127 | 150 |
+
+### Description
+
+The character is bathed in sacred waters and anointed with holy incense and/or oils. This symbolic purif ication of the body and spirit allows the character to reduce his next gain of Corruption Points by 1.
+
+_Source: DH1 Blood of Martyrs, p. 127_
+
+## Barbed Rounds
+
+| Source | Page | Can Upgrade | Availability |
+|---|---|---|---|
+| BC Core Rulebook | 173 | Any Solid Projectile weapon | Scarce |
+
+### Description
+
+Barbed rounds are hollow shells or glass-tipped bullets filled with hundreds of tiny razor filaments which scatter within the wound and continue to rip and cut the target until removed. The weapon gains the Crippling (1) Quality.
+
+_Source: BC Core Rulebook, p. 173_
+
 ## Bedroll
 
 | Source | Page | Wt | Cost | Availability |
@@ -656,18 +816,6 @@ Thought to have been first penned by the Ordo Xenos Inquisitor Lord Quate’maz 
 
 _Source: DH1 The Inquisitor's Handbook, p. 193 (described under “The Calixian Black Grimoire”)_
 
-## Black Janix Venom
-
-| Source | Page | Cost | Availability |
-|---|---|---|---|
-| DH1 Game Master's Kit | 32 | 800 | Rare |
-
-### Description
-
-(Instant/+10/Lethal) This is derived from the venom of the Black Janix snake found on the death world of Woe in the Josian Reach. Victims, who survive, are traumatised by the horrific hallucinations this deadly venom brings (victims must also roll on the Hallucinogen Effects Table on page 137 of Dark Heresy).
-
-_Source: DH1 Game Master's Kit, p. 32_
-
 ## Blacklight Projector
 
 | Source | Page | Wt | Availability |
@@ -704,6 +852,18 @@ A blacksun filter comprises several unique sensors and lenses, similar in functi
 
 _Source: RT taucharacterguide, p. 27_
 
+## Bladed Skull
+
+| Source | Page | Req | Renown |
+|---|---|---|---|
+| DW outerreach | 36 | 20 | Respected |
+
+### Description
+
+The Necrons have technology exceeding the understanding of man, devices and weapons terrifying and disturbing to behold. Some of them seem to mimic Imperial technology, power blades which cut through plasteel as easily as flesh or suspensor fields to keep their alien craft aloft, while others are completely alien, like their gauss flayer weapons, which can strip flesh and bone from a man in an arc of energy. One such artefact is a weapon known as the Bladed Skull, recovered from deep within the Slinnar Drift on an unrecorded world. The Bladed Skull is a scythe-like weapon about seven feet in length from the base of its haft to the point where its long blade issues forth, carved from metal in the shape of a screaming skull. Despite its size and unwieldy appearance, the weapon is surprisingly easy to wield and can even be effectively used one-handed by a
+
+_Source: DW outerreach, p. 36 (described under “the Bladed Skull”)_
+
 ## Blasphemous Texts
 
 | Source | Page | Wt | Availability |
@@ -731,6 +891,78 @@ _Source: DH1 The Inquisitor's Handbook, p. 165 (described under “Blazer Shells
 ### Table notes
 
 - † Cost is for a single round, bottle or tube. (DH1 The Inquisitor's Handbook, p. 166)
+
+## Blessing A Melee Weapon
+
+| Source | Page | Cost |
+|---|---|---|
+| DH1 Blood of Martyrs | 127 | 100 |
+
+### Description
+
+Weapons can be baptised just like men. In this case, the weapons is cleaned with holy machine oils, sharpened (if appropriate), and then prayed over. Not only does this help extend the operational life of the weapon, it also makes any damage the weapon does considered “Holy” for the next encounter it is used in.
+
+_Source: DH1 Blood of Martyrs, p. 127_
+
+## Blessing A Ranged Weapon
+
+| Source | Page | Cost |
+|---|---|---|
+| DH1 Blood of Martyrs | 127 | 100 |
+
+### Description
+
+Blessing a ranged weapon is a process similar to the blessing of a melee weapon. In the next encounter the weapon is used in this ritual will allow the user to ignore the first jam result that occurs and gives the character +10 to his Ballistic Skill Tests with the weapon against Daemons or Psykers.
+
+_Source: DH1 Blood of Martyrs, p. 127_
+
+## Blessing An Individual
+
+| Source | Page | Cost |
+|---|---|---|
+| DH1 Blood of Martyrs | 127 | 75 |
+
+### Description
+
+A much briefer form of baptism, an individual blessing involves spending a period of time in prayer followed by a simple anointing ritual. Characters so blessed have a purer sense of self and purpose and may add +10 to their next Fear Test. Table 5-7 Ecclesiarchal Services
+
+_Source: DH1 Blood of Martyrs, p. 127_
+
+## Blessing An Undertaking
+
+| Source | Page | Cost |
+|---|---|---|
+| DH1 Blood of Martyrs | 127 | 500 |
+
+### Description
+
+A group blessing, this sees the participants led in a group prayer followed by a short sermon outlining the importance of the character’s mission to the Ecclesiarchy. This aff irmation of duty and faith allows the characters to ignore the first level of Fatigue they may gain while on their journey.
+
+_Source: DH1 Blood of Martyrs, p. 127_
+
+## Blood of Decatru
+
+| Source | Page | Wt | Req | Renown |
+|---|---|---|---|---|
+| DW emperorschosen | 72 | – | 45 | Famed |
+
+### Description
+
+In common with many Battle-Brothers of the Blood Angels and their Successors, Brother Decatru maintained a constant watch upon the purity of his own blood. This he did in order to ensure that the ancient curse of the line of Sanguinius was held at bay, and it was his own, private torment, which he suffered in noble silence. Brother Decatru was in the habit of collecting the blood exsanguinated from his body during the long hours he spent in his sanguinary casket, and storing small samples in glass pendants wrought into the form of styled blood drops. Such items are common amongst the Blood Angels and are often worn as charms or tokens, a constant reminder of the sacrifice the Blood Angels Primarch made at the height of the Siege of Terra. Because he served at Watch Fortress Erioch for so long, Brother Decatru left behind dozens of these pendants. After his death, Watch Commander Mordigael, himself a warrior of the Blood Angels Chapter, ordered the pendants to be gathered up and placed within a sealed casket deep in the Catacombs. Since that time, the Master of the Vigil himself has taken responsibility for these relics, and it is by his hand alone that any are withdrawn and granted to a Battle-Brother who has truly earned the right to wear a pendant of Decatru.
+
+_Source: DW emperorschosen, p. 72 (described under “the Blood of Decatru”)_
+
+## Bloodskull Pendant
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| BC Tome of Blood | 46 | — | Extremely Rare |
+
+### Description
+
+Worn around the neck on an ornate brass chain that sizzles with relentless fury, the Bloodskull Pendant is as black as night and hums with power. On command the black swells to a luminous red and a faint glow surrounds the wearer. Slowly he begins to hover as unholy energies wrack his body. The buildup of power reaches its crescendo and the wearer’s arms flail outwards as a shockwave of blood-red lightning lashes at all nearby. The wearer collapses to the ground as the Bloodskull Pendant returns to its flat black colour, giving the wearer time to recover as the bones of his victims litter the ground. A Heretic with a Bloodskull Pendant can activate it as a Full Action, even if the user is Engaged in Melee. Everyone, friend or foe, within a 4 metre radius suffers 2d10 plus the user’s Corruption Bonus in Energy Damage with the Concussive (2) and Felling (4) Qualities. This Damage ignores Toughness Bonus and Armour, but is instead reduced by the victim’s Willpower Bonus. The Heretic must pass a Difficult (–10) Toughness Test each time he uses the Pendant, however, or become Stunned for 1d5 rounds. The Bloodskull Pendant takes 1 Round to recharge between uses, and only functions when the owning character is dedicated to Khorne.
+
+_Source: BC Tome of Blood, p. 45_
 
 ## Blurshield
 
@@ -780,6 +1012,18 @@ The selfless deeds of the Apothecary Borro are well known, but there exists a ph
 
 _Source: DW emperorschosen, p. 57_
 
+## Braid Cloak
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 105 | 2 kg | 80 | Uncommon |
+
+### Description
+
+The hunters of Fedrid rarely go tracking without wearing a braid cloak. The cloak is made from the tough hide of a large herbivorous creature, called the Ungorth, which has evolved a tough hide to repel the sharp claws of its predators. The braid cloak is worn by hunters to protect against similar attacks, as the predators that fall from the trees on Fedrid are not particularly choosy about what they attack. Hunters often incorporate vines, leaves and other vegetation for camouflage. Outside of the Fedrid jungles, the cloak’s value is somewhat lessened. A braid cloak grants a +10 bonus on Concealment Tests when worn in forest or jungle terrain. In addition, the cloak grants 1 Armour Point to the Body. The protection provided counts as Primitive.
+
+_Source: DH1 The Inquisitor's Handbook, p. 103 (described under “Braid Cloak, Fedrid”)_
+
 ## Bypass Spike
 
 | Source | Page | Wt | Availability |
@@ -823,6 +1067,30 @@ _Source: RT intothestorm, p. 140_
 ### Description
 
 _No description in source._
+
+## Caltrop
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 105 | 0.1 kg | 6 | Rare |
+
+### Description
+
+The caltrop is a small, four-pointed spike, left on the ground for intended targets to step upon. Fervious caltrops are often coated in the venom of the feared Fervious serpent. Should the target step on the caltrops, they face a prolonged and agonising death unless anti-venom is nearby. Caltrops are sold in quantities enough to blanket a two metre by two metre area. Anyone walking on Fervious caltrops without at least 1 Armour Point on their feet counts as being hit by a weapon with the Toxic special quality. In addition, those walking across caltrops must succeed on a Difficult (–10) Agility Test. A success halves movement, while a failed Test quarters movement. The reduced speed lasts until the victim receives medical treatment.
+
+_Source: DH1 The Inquisitor's Handbook, p. 103 (described under “Caltrops, Fervious”)_
+
+## Capsican Trap
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 105 | 3 kg | 20 | Uncommon |
+
+### Description
+
+Used on the feral world of Monrass to break up the masses of soldiers used in the battles between its rival empires, these primitive land mines are surprisingly effective devices. Simply made from fragile clay pots and filled with a mixture of spinethorns, lamp oil and spay-burner grubs (an indigenous insect filled with a pyretic acid), the mines are placed in a shallowdug hole and covered with a thin layer of earth. When stood upon, the pot breaks causing the victim to be gouged by the spine-thorns and rupturing the spay-burner’s bloated bodies, causing severe and painful acid burns, and igniting their clothing with sticky, burning ichor. Feral regiments raised for the Imperial Guard from Monrass have taken this weapon with them, even going so far as to take breeding nests of burner grubs with them on campaign, much to their Munitorum quartermasters’ dismay. Fedrid’s impenetrable jungles are home to many dangerous and exotic beasts that lure off-world hunters to risk life and limb on this death world. Those who dare descend through its humid atmosphere find a hostile planet seething in an eternal battle of predator and prey, where even the herbivores are aggressive, attacking with the slightest provocation. The dangers are legion, ranging from the tiny but insidious flesh boring rot worms, to lurking pit-biles hiding beneath the loam with snapping jaws like mantraps, to thorn-back reptiles the size of Imperial Guard battle tanks. Of the varied predators haunting the emerald jungles, the “tree-jumpers” are the best known. Six-limbed mantids the size of an adult man, they have massive slicing claws on the end of each appendage and clusters of compound eyes that keep them appraised of approaching prey. They dwell in the high canopy, leaping from tree to tree, ceaselessly hunting for their next meal. When they spot a likely victim, they silently drop from above, claws splayed, to land on the back of the unfortunate creature. They bite and slash, shredding flesh and rapidly devouring their meals before the spilt blood attracts the attention of larger beasts. While most tree-jumpers are solitary, packs of these horrors are not unknown and entire expeditions have been slaughtered by these savage beasts, particularly if their breeding nests are disturbed by the unwary explorer. Of all of the monstrous creatures great and small, none are so fabled or so prized as a trophy as the Sa’vak; or the “black death” as it is also known, perhaps the greatest horror of Fedrid. The undisputed masters of the jungle, they are massive creatures, growing up to tens of metres in length. Capable of standing dormant and utterly indistinguishable from dead or petrified tree-boughs until their prey draws close, then their fibrous carapace opens up to reveal dozens of saw-toothed tendrils, poisoned barbs and vast beaked jaws proven to be able to slice a carapace-armoured man in half. Phenomenally fast for its size and all but imposable to kill, the Sa’vak is Fedrid’s most highly sought prize, but one that has lured innumerable would-be hunters to their death. Perhaps the most dangerous of predators on Fedrid, ironically of course, are human. Whether the well-armed expeditions of the jaded Scintillan nobility or the dark-eyed feral natives who serve as their guides, when they pass beyond the high compound walls of their hunting lodges, the only thing that attracts mankind to Fedrid is the scent of the kill. Anyone stepping on a Capsican Trap must make a Difficult (–10) Agility Test. Failure indicates that they have set it off, causing 1D10 E Damage to their legs. A second, Challenging (+0), Agility Test determines if the victim has also caught on fire.
+
+_Source: DH1 The Inquisitor's Handbook, p. 103 (described under “Monrassan Capsican Trap”)_
 
 ## Carnelian Sievestone
 
@@ -1013,6 +1281,30 @@ _Source: RT Core Rulebook, p. 141 (described under “Clothing and Adornment”)
 
 - † Clothing and Adornment may have any appropriate Availability. (RT Core Rulebook, p. 141)
 
+## Codex of Peratos
+
+| Source | Page | Wt | Req | Renown |
+|---|---|---|---|---|
+| DW emperorschosen | 66 | 4 kg | 50 | Famed |
+
+### Description
+
+This ancient volume of the Codex Astartes belonged to Watch Captain Peratos, and the frontispiece declares that it was transcribed by an ancestor of his, two-thousand years earlier. That ancestor was not only a Battle-Brother of the Ultramarines Chapter, but a blood relative, making the object exceptionally dear to the Watch Captain and making it a potent relic of his memory. The pages of this venerable tome are replete with countless hand written marginalia, the most recent penned by Peratos himself but with many more by former owners, some of them faded to a ghostly scrawl by the passage of ages. It is said that the codex was the only object of any significance to be found in the Watch Captain’s cell after his martyrdom, the only other items mere tools of utility. The codex was removed to the Reclusiam, where it was blessed and placed in stasis. When a Battle-Brother of the Adeptus Astartes falls in combat while standing a vigil of the Long Watch, it is standard practise for the warrior’s parent Chapter to be informed and his personal effects returned. Because Peratos was a Watch Captain, it fell to the Master of the Vigil himself to compile a message to the Ultramarines and, when he did so, the message was addressed to the Chapter Master of the Ultramarines himself—Lord Macragge, Marneus Calgar. When it came, the reply to the news of Watch Captain Peratos’s death was a great honour to the memory of the fallen Ultramarine as well as to the Deathwatch. Lord Macragge stated that, when the time was right, he would recover the Codex of Peratos in person, and until he did so it should remain with the Deathwatch, who might study its words and, heeding them, lay low the enemies of the Imperium of Man. A Battle-Brother who bears this weighty tome provides a +2 bonus to the maximum amount of Cohesion in the Kill-team’s Cohesion pool for the duration of the mission for which the relic was requisitioned. In addition, if the Battle-Brother that requisitioned the Codex of Peratos is filling the Squad Leader Role in an active Heroic Legacy, he has access to the Reinforce Tactical Manoeuvre in addition to any other Manoeuvres he has access to through the Heroic Legacy.
+
+_Source: DW emperorschosen, p. 64 (described under “the Codex of Peratos”)_
+
+## Collar of Khorne
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| BC Tome of Blood | 46 | 1 kg | Extremely Rare |
+
+### Description
+
+Said to be forged from Khorne’s own rage and hatred of all psykers, Collars of Khorne are gifted only to those that have given their lives to the Blood God. Each protects the wearer from cowardly sorcery or psychic powers, and once attached they can never be removed as long as the champion lives. Khorne’s terrible Flesh Hounds wear them, though when slain their collars return to their furious master. On rare occasions a collar is stolen from a fallen warrior, and these unattached collars are highly desired by those who have not yet received Khorne’s attention and attained one for themselves. Wearing the Collar of Khorne grants the user the same effects as having a Null Rod (Black Crusade Core Rulebook, page 185), and force weapons never gain their regular abilities against the wearer. If a Collar is placed on a defenseless psyker the metal contracts, consigning him to an agonising, choking death that cannot be avoided except through burning 1d5 Infamy or Fate Points.
+
+_Source: BC Tome of Blood, p. 45_
+
 ## Combat Ration Pack
 
 | Source | Page | Wt | Cost | Availability |
@@ -1025,6 +1317,18 @@ Each metallic pouch contains foodstuffs for one complete meal (including vitamin
 
 _Source: DH1 The Inquisitor's Handbook, p. 184_
 
+## Combat Webbing Harness
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| BC Core Rulebook | 189 | 1 kg | Scarce |
+
+### Description
+
+Designed to be worn over outer clothing, these allow a warrior ready access to combat gear such as ammunition packs, sidearm weapons, and grenades. Common styles include hip packs, holsters, bandoliers, and vests and can hold 20 kg comfortably. Good models can hold an extra 10 kg, but Poor versions hold 15 kg.
+
+_Source: BC Core Rulebook, p. 188_
+
 ## Compass/Orienting Device
 
 | Source | Page | Wt | Cost | Availability |
@@ -1036,6 +1340,18 @@ _Source: DH1 The Inquisitor's Handbook, p. 184_
 Normally a simple magnetic compass, calibrated to current planetary true and magnetic polar locations, these tools are vital additions to any infantryman’s kit.
 
 _Source: DH1 The Inquisitor's Handbook, p. 183_
+
+## Confession
+
+| Source | Page | Cost |
+|---|---|---|
+| DH1 Blood of Martyrs | 127 | 75 |
+
+### Description
+
+The character spends time with a Ministorum clergy, divulging his sins (both real and imagined) in a private conference. The clergy will then assign a proper penance (such as monetary f ines, recitations of prayers, public services, or even corporal mortification). Once this is complete, the character has reaff irmed his faith in the God-Emperor, allowing him to reduce his next gain of Insanity Points by 1.
+
+_Source: DH1 Blood of Martyrs, p. 127_
 
 ## Confessions of Kobras Aquairre
 
@@ -1073,6 +1389,18 @@ Although the more stringent members of the Mechanicus Priesthood consider it her
 
 _Source: DH1 The Lathe Worlds, p. 66_
 
+## Correction of Flesh
+
+| Source | Page | Wt | Req | Renown |
+|---|---|---|---|---|
+| DW honourthechapter | 137 | 6 kg | 35 | Famed |
+
+### Description
+
+The Apothecaries of the Red Scorpions are zealous adherents to the sanctity of the human form and the need to keep it pure, and to this end, the most learned of their number created a set of advanced medical tools to treat the superhuman flesh of Space Marines. These tools, collectively known as the Correction of Flesh, surpass the efficacy of a standard narthecium, and can treat unenhanced humans or warriors of the Adeptus Astartes with but minor alterations to the dosage. The Correction of Flesh replaces a standard narthecium when requisitioned, and grants +30 to Medicae Tests to treat Space Marines and humans alike. The user can re-roll failed Medicae Tests, and heals one additional Wound with each use of First Aid.
+
+_Source: DW honourthechapter, p. 127 (described under “Correction of Flesh (Red Scorpions)”)_
+
 ## Cortex (Skill Implant)
 
 | Source | Page | Cost | Availability |
@@ -1101,6 +1429,18 @@ _No description in source._
 
 - †† Only appropriate Basic Skills and Talents can be installed in cyber (DH1 The Inquisitor's Handbook, p. 146)
 
+## Council of the Under-spire Aerie
+
+| Source | Page | Wt | Req | Renown |
+|---|---|---|---|---|
+| DW emperorschosen | 98 | – | 35 | Distinguished |
+
+### Description
+
+The veneration of those who have come before is a routine practice in the Imperium of Man. As the archeotech of ages past is a superior form of technology to those utilised throughout the galaxy of the 41st millennium, those men and women who lived through the history of mankind are intrinsically superior to their present descendants. Regarded as paragons of human history, many venerated ancestors have become near mythical figures in their own right. Amongst the Battle-Brothers of the Space Marines, such veneration is particularly vigourous. As each Space Marine owes his inherited wargear to a fellow Battle-Brother in service to his Chapter, the history of such objects takes on heightened significance. Even the genetic enhancements that define a Battle-Brother of the Adeptus Astartes can be traced through the generations of Battle-Brothers who served before him, back to the Primarchs themselves. It is no wonder that the Space Marines devote truly super-human levels of reverence and devotion to those who served the Imperium in ages past. For this reason, even after death, it is believed that a citizen of the Imperium can serve still. The grand halls of Imperial governance and power fairly hum with the sound of minute repulsor-lift engines and the creaking flap of mechanical wings, each bearing aloft the countless servo-skulls that facilitate life in the 41st millennium. These servo-skulls act as messengers, scribes, pict-recorders and vox-thieves, auspex augurs, and infinite other sundry roles, taking the weight of minutia off the shoulders of those whose attention is in great demand. To the Battle-Brothers of Watch Fortress Erioch, this notion of honouring the dead by animating them through the arcane science of the Deathwatch Techmarines is a means of utilising their collected wisdom and experience. Located at the bottom of one of the stalactite-like under-spires of the Watch Fortress, their lies a grand ossuaerie of servo-skulls, each built from the remains of a venerated, veteran Battle- Brother. Given that the Deathwatch has existed in the Jericho Reach for many millennia, the number of servo-skulls residing within the Under-spire Aerie is staggering. It is not unheard of for veteran Battle-Brothers of the Jericho Deathwatch to seek the aid of their fallen Brothers in the form of servoskulls from the Under-spire Aerie. As there are quite literally thousands of servo-skulls residing there, a Battle-Brother of any sort can find aid from one revered ancestor or another. When a Kill-team with access to the Emperor’s Hand Heroic Legacy Package undertakes a mission, the Game Master is encouraged to give them access to the Council of the Underspire Aerie. After swearing their Oath of Legacy, each Battle- Brother can choose one servo-skull from the Aerie to aid them in the mission to come. At this time, each Battle-Brother can choose any one Characteristic. Once per session, during the mission, a player can spend a Fate Point to automatically succeed at any one Characteristic or Skill Test associated with the chosen Characteristic. Doing so means that the Test is resolved in the minimum time required and the Battle-Brother gains a number of Degrees of Success on this Test equal to his Characteristic Bonus in the chosen Characteristic. This ability is granted directly by the aid the servo-skull provides—for example, the Devastator Battle-Brother of a player who chose Ballistic Skill might have chosen a servo-skull equipped with exceptional targeting arrays and prey-augurs, while a Librarian Battle-Brother whose player chose Willpower might have chosen a servo-skull laced with psychometric circuitry and a psy-resonant crystal matrix. The GM has final say on whether or not the servo-skull can provide aid to a particular Test. If a Battle-Brother has, for any reason, been separated from his chosen servo-skull, he cannot gain the benefits of the Council of the Under-spire Aerie.
+
+_Source: DW emperorschosen, p. 99 (described under “The Council of the Under-spire Aerie”)_
+
 ## Crimson Bestiary
 
 | Source | Page | Cost | Availability |
@@ -1126,6 +1466,18 @@ _No description in source._
 According to ancient myths, the Crowns were thought to have been created long ago during the Great Crusade. Those fated to possess a Crown find that their abilities further enhanced through the powers of Tzeentch, transforming them into utterly invulnerable maelstroms of psychic destruction. Each Crown acts as a Psychic Hood (see page 188 in the Black Crusade Core Rulebook) that also provides the wearer with a force field with an overload level of 01-05. It has a Protection Rating of 30, which doubles to 60 when used to deflect psychic attacks. It is designed to interface with a suit of power armour (human and Legion), and does not function with any other type of armour or if the wearer is not dedicated to Tzeentch.
 
 _Source: BC Tome of Fate, p. 42_
+
+## Crystal Stack Treatise ZX-129
+
+| Source | Page | Wt | Req | Renown |
+|---|---|---|---|---|
+| DW emperorschosen | 72 | 6 kg | 40 | Distinguished |
+
+### Description
+
+The Techmarine Brother Nodens was a prodigiously skilled practitioner of the rites of the machine, as well as a highly accomplished warrior. It was this combination of traits that allowed him to defeat his first alien enemy, the overlord of the Cumbro Huth, and earn him the attention of members of the Ordo Xenos. Brother Nodens combated his enemies by a combination of skill at arms and the wielding of technology, attacking them on both fronts at once. Typically, Nodens sought to render the weapons of his enemy useless, opening up a weak spot that he and his Battle-Brothers could exploit. Over the course of many years, Brother Nodens compiled his experiences in countering the technologies of numerous xenos foes into a series of treatises, ensuring that many of the Techmarines now serving at Watch Fortress Erioch have gained the benefit of his teachings. Though in theory the teachings of Brother Nodens could be transcribed onto any suitable data repository, the words of this venerated hero of the Forge are so valued they are instead stored within a series of crystal data stacks, each wrought into the form of the cog symbol of the Cult Mechanicus. Those judged worthy are allowed to study the contents of these data crystals, and if considered especially strong of mind and soul allowed to carry them into battle. These relics have long exceeded their original function as repositories of knowledge and become holy in their own right, devotional objects carried in the fires of war in the memory of one of the greatest Techmarines to ever stand a vigil in the Jericho Reach. Due to the nature of the media on which this information is recorded, Crystal Stack Treatise ZX-129 can only be requisitioned by a Deathwatch Techmarine. So long as a Techmarine bears this relic, all weapons borne by xenos adversaries suffer a Weapon Jam on an unmodified Ballistic Skill result of 91-00. In addition, once per encounter, so long as the Techmarine bearing this curious Treatise is filling a Defensive Role in an active Heroic Legacy, he can spend a Fate Point to make a Challenging (+0) Tech-use Test as a Free Action to safeguard himself and his allies against the attacks of xenos enemies. If successful, all attacks made with xenostech weaponry targeting the Techmarine or one of his allies within Support Range of him have their Damage and Penetration values reduced by a number equal to the Techmarine’s Intelligence Bonus. This ability lasts for the duration of the encounter, as determined by the Game Master
+
+_Source: DW emperorschosen, p. 72_
 
 ## Cyber-Creature Upgrade
 
@@ -1225,6 +1577,18 @@ Remnants of largely abandoned experiments with inverting stasis field technology
 
 _Source: DW Core Rulebook, p. 173_
 
+## Diomedes' Grace
+
+| Source | Page | Wt | Req | Renown |
+|---|---|---|---|---|
+| DW honourthechapter | 137 | 45 kg | 35 | Hero |
+
+### Description
+
+Captain Diomedes of the Raptors had the finest artificers of his Chapter adapt the jump pack he favoured with an advanced suspensor rig and dispersion jets to assist his manoeuvrability in the jungle warfare he had mastered. The jump pack eventually made its way to the Deathwatch, where it has served without equal in all manner of areas normally inaccessible by such means. Diomedes’ Grace follows all the normal rules for Astartes jump packs, but the user can never suffer a total penalty of greater than –20 to his Pilot (Personal) Tests from terrain or space constraints in any area large enough to admit him. Its workmanship shows most thoroughly in jungle or forest settings, granting a +10 to Pilot (Personal) Tests in the environments for which it was made.
+
+_Source: DW honourthechapter, p. 128 (described under “Diomedes’ Grace (Raptors)”)_
+
 ## Distilled Petals (dose)
 
 | Source | Page | Cost | Availability |
@@ -1238,6 +1602,30 @@ _No description in source._
 ### Category notes
 
 **Nightweave Silk** (DH1 Disciples of The Dark Gods, p. 75): This silk is an opulent fabric woven from a crystalline material that shimmers with a spectrum of soft inner light when worn in twilight or darkness, producing almost hypnotic fascination in onlookers. Nightweave silk is valued for its effect, great beauty, and rarity by the high lords and ladies of the sector, and is sold only by traders who operate on the Halo Stars’ margins (who remain tight-lipped about its origins). Despite its favour in numerous courts, it is considered ill-omened by many void born, and some psykers claim to detect the faintest echo of suffering and something inhuman in the silk, likewise shunning it.
+
+## Divination Focus (Greater)
+
+| Source | Page | Cost | Availability |
+|---|---|---|---|
+| DH1 The Radical's Handbook | 49 | 1000+ | Very Rare |
+
+### Description
+
+The diviner’s arts are strange and esoteric, even in comparison with many other psychic disciplines, a factor not aided by the tendency of the Psyker’s mind to filter the Warp’s revelations through convoluted dreamlike visions, allegory, symbolic representation and subconscious imagery. As a result frequent misinterpretation and obscurity are continued risks even for the most potent Psykers. In order to counteract this and attempt to reach a clarity of vision, since ancient times diviners have used special foci to try and give form and constancy to their divinations. In the Imperium the most widespread of these is the Emperor’s Tarot, a sacred deck of symbolic pictographic cards with labyrinthine levels of meaning believed by some not only to be blessed but indeed to reveal the God-Emperor’s own mind to his chosen people. Aside from the Tarot, there are many other regional and traditional methods, from the carved human knuckle bones favoured on Iocanthos by the Death Singers, to the interpretations of vapour patterns of secret coolant mixes boiling away in frozen zero gravity favoured by many void mystics on the great Chartist vessels. Whatever their shape a divination foci takes, it can be placed into one of two types, a lesser one which may be hand crafted by the diviner themselves and imbued with resonance or even sold commercially by certain dealers in the esoteric, and those of greater provenance and history, sacred items made either from arcane materials such as the psychoactive Wraithbone of the Eldar or Fra’al night shards, saint’s relics or the tools of diviners of legend. When any divination psychic power is used by the psyker using the special focus (this requires at least a single full action), a bonus is given to Invocation and Perception-based Tests made to interpret the results. For a lesser divination focus, this bonus is +10; for a greater one, the bonus is +20.
+
+_Source: DH1 The Radical's Handbook, p. 49 (described under “New Equipment: Divination Foci”)_
+
+## Divination Focus (Lesser)
+
+| Source | Page | Cost | Availability |
+|---|---|---|---|
+| DH1 The Radical's Handbook | 49 | 200 | Rare |
+
+### Description
+
+The diviner’s arts are strange and esoteric, even in comparison with many other psychic disciplines, a factor not aided by the tendency of the Psyker’s mind to filter the Warp’s revelations through convoluted dreamlike visions, allegory, symbolic representation and subconscious imagery. As a result frequent misinterpretation and obscurity are continued risks even for the most potent Psykers. In order to counteract this and attempt to reach a clarity of vision, since ancient times diviners have used special foci to try and give form and constancy to their divinations. In the Imperium the most widespread of these is the Emperor’s Tarot, a sacred deck of symbolic pictographic cards with labyrinthine levels of meaning believed by some not only to be blessed but indeed to reveal the God-Emperor’s own mind to his chosen people. Aside from the Tarot, there are many other regional and traditional methods, from the carved human knuckle bones favoured on Iocanthos by the Death Singers, to the interpretations of vapour patterns of secret coolant mixes boiling away in frozen zero gravity favoured by many void mystics on the great Chartist vessels. Whatever their shape a divination foci takes, it can be placed into one of two types, a lesser one which may be hand crafted by the diviner themselves and imbued with resonance or even sold commercially by certain dealers in the esoteric, and those of greater provenance and history, sacred items made either from arcane materials such as the psychoactive Wraithbone of the Eldar or Fra’al night shards, saint’s relics or the tools of diviners of legend. When any divination psychic power is used by the psyker using the special focus (this requires at least a single full action), a bonus is given to Invocation and Perception-based Tests made to interpret the results. For a lesser divination focus, this bonus is +10; for a greater one, the bonus is +20.
+
+_Source: DH1 The Radical's Handbook, p. 49 (described under “New Equipment: Divination Foci”)_
 
 ## Dog Tags
 
@@ -1296,17 +1684,35 @@ _No description in source._
 
 **Xeno Art and Other Curiosities** (DH1 Disciples of The Dark Gods, p. 74): Works of art and antiquities--statuary, trinkets, mosaic shards, graven tablets, broken devices, strange jewellery, and the like purporting to be of nonhuman origin--are perhaps the most common (and easily faked) staple of the Cold Trade. Most are simply sold under the banner of “made by unknown hands,” which is vague enough to pique interest but non-specific enough to not require proof. Others come with convoluted stories or dubious provenances to increase their potential value. However, the “real thing”—fragments of Eldar wraithbone, Moliochin Fire Hearts, or the disturbing chthonic idols unearthed from dead worlds in the Hazeroth Abyss—can fetch enormously high prices and carry dangers of their own.
 
-## Dusk Lotus
+## Dumdum Bullets
 
-| Source | Page | Cost | Availability |
-|---|---|---|---|
-| DH1 Game Master's Kit | 32 | 1,000 | Rare |
+| Source | Page | Can Upgrade | Cost | Availability |
+|---|---|---|---|---|
+| DH1 Core Rulebook | 143 | — | 5/6 | Scarce |
+| RT Core Rulebook | 136 | — | — | Scarce |
+| BC Core Rulebook | 173 | Any Solid Projectile weapon | — | Average |
+| OW Core Rulebook | 194 | — | — | Scarce |
+| DH2 Core Rulebook | 167 | — | — | Scarce |
 
 ### Description
 
-A.k.A. “the wrAck” (Swift/–10/Lethal; plus Toughness Damage is permanent) Another example of the foul and deadly flora and fauna of the feral world of Dusk in the Malfian sub. The toxin is extracted from the beautiful white flower of the Dusk Lotus, a plant also known as the “death’s head bloom” by the natives of that troubled planet. Called “the wrack” because the victim is literally wracked with pain as the toxin courses through the system.
+These heavy blunt bullets are designed to cause maximum tissue damage and can tear apart soft targets, though they are less effective against armour. Dumdum bullets add 2 to the weapon’s Damage, however Armour Points count double against them. Used With: Stub revolvers, stub automatics and hand cannons.
 
-_Source: DH1 Game Master's Kit, p. 32_
+_Source: DH1 Core Rulebook, p. 144_
+
+Same text in: RT Core Rulebook p. 137; OW Core Rulebook p. 194.
+
+#### Black Crusade
+
+These heavy blunt bullets cause maximum tissue damage and can tear apart soft targets, though they are less effective against armour. Dumdum bullets add +2 to the weapon’s Damage, but reduce a weapon’s Pen by 2 to a minimum of 0. If the weapon has Pen 0, these bullets add +1 to the weapon’s Damage instead.
+
+_Source: BC Core Rulebook, p. 173_
+
+#### Dark Heresy (2nd ed.)
+
+Heavy and blunted, these bullets tear apart tissue and cause terrible carnage against softly-armoured targets. Effect: Dumdum bullets add 2 to the weapon’s damage, but Armour points count double against them. Used With: Stub revolvers, stub automatics, sniper rifles, and hand cannons.
+
+_Source: DH2 Core Rulebook, p. 166_
 
 ## Duty's End
 
@@ -1408,6 +1814,18 @@ Designed as a more heavy-duty replacement for standard internal power units, the
 
 _Source: DH1 The Lathe Worlds, p. 67_
 
+## Eternity Gate Boltgun
+
+| Source | Page | Req | Renown |
+|---|---|---|---|
+| DW outerreach | 36 | 10 | Respected |
+
+### Description
+
+The Omega Vault holds countless secrets for the Deathwatch, its contents and their purpose as much a mystery to the Watch Captains of Erioch now as they were when the vault first opened its heavy doors. Some of the contents of the vault have no discernible purpose, such as scraps of blank parchment, broken unrecognisable machines, and devices or xenos objects with no apparent function, while others are clearly useful, like an ancient power blade or baroque suit of armour, though why they have been stored away remains unknown. Among these latter items there have been numerous weapons recovered from the Vault, often falling into the hands of the Inquisition or the Deathwatch commanders for further study where they find a home in trophy chambers and personal armouries. The Dead Cabal also has its share of such ancient weapons, counted among them an Adeptus Astartes boltgun of rare and exquisite construction thought to date back to the time of the Horus Heresy and the great battle for Terra ten thousand years in the past. This gilt bolter is thought to have belonged to a loyalist Space Marine during the battle, an intricate engraving on its casing showing the deeds of its original owner as he fought against the Great Traitor’s legion before the Eternity Gate. The sight of this boltgun is enough to stir a Battle-Brother’s loyalties, something deep inside his psyche triggered by its appearance and the weight of age and duty which seems to cling to it even after centuries held in stasis within the Omega Vault. Even though it cannot be said with certainty that the boltgun was present at the Battle of Terra, the aura stubbornly remains and a Battle-Brother wielding it in combat can still inspire those around him, the weapon’s distinct golden casing flashing in the light as the engraving of the loyalists holding back the traitors seems to come alive with faded screams and the muted crack of gunfire. A Battle-Brother carrying the Eternity Gate Boltgun into battle will inspire those around him, reminding them of their ancient duty to the Emperor and the bond all Space Marine’s share. The relic counts as a Master-crafted Adeptus Astartes Boltgun (see the DEATHWATCH Core Rulebook page 145). In addition, if the Battle- Brother is the Squad Leader of his Kill-team, he will increase the Cohesion of his squad by an extra amount equal to his Fellowship Bonus (this is in addition to any other bonuses). The bolter will also make other loyalist Space Marines react more favourably to the Battle-Brother, and he gains a +10 on Fellowship Tests when dealing with these NPCs, whether they are part of the Deathwatch or other Adeptus Astartes Chapters. Finally, the sight of the bolter can have an adverse effect on the enemies of the Imperium, most notably Traitor Legion Space Marines, who will be reminded of the fall of their warmaster and gain the Hatred Talent focused on the Battle-Brother if they do not already have it.
+
+_Source: DW outerreach, p. 36_
+
 ## Excruciator
 
 | Source | Page | Wt | Cost | Availability |
@@ -1427,6 +1845,30 @@ These small devices are used in the questioning and interrogation of heretics, t
 
 _Source: RT faithandcoin, p. 100_
 
+## Exploration Mechadendrite
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT Stars of Inequity | 96 | 6 kg | Rare |
+
+### Description
+
+Built to meet the exacting standards of the Priesthood of Mars, an exploration mechadendrite offers peerless investigation and collection skills to the excavation-minded Explorator. Specialized, extraordinarily delicate servo-arms and collection pods all coordinate together to allow for perfect observation, collection, measurement, and archiving of up to ten separate samples. These samples are then fed through a series of filters and processes all within specially built chambers, allowing for full analysis of their properties and market worth. In addition, as part of a backup system to flush out and sterilize the sample chambers, each can be forcefully ejected from a spout on the end of the arm if needed. This mechadendrite also contains a built-in auspex, chrono, glow-lamp, and compass, and specialized sensors spread throughout the limb. In addition to the samples that it can store, this mechadendrite grants its user a +5 bonus to Awareness and Search Tests, and a +10 bonus to Chem-Use and Trade (Chymist) Tests. Further, the user can, in a pinch, eject any samples it contains for a Ranged Attack with the following profile: (Pistol; 5m; S/–/–; 1d5+2 I; Pen 0 Clip 1; Reload 2 Full). Depending on the sample, this attack might also have the Toxic, Snare, or Unstable Qualities, at the GM’s discretion.
+
+_Source: RT Stars of Inequity, p. 97_
+
+## Explosive Arrows
+
+| Source | Page | Can Upgrade | Availability |
+|---|---|---|---|
+| BC Core Rulebook | 173 | Bow, Crossbow | Scarce |
+
+### Description
+
+Explosive arrows and quarrels might be crudely tipped with shells or treated with a variety of unstable alchemical compounds. Attacks with these arrows suffer a –10 to hit, Damage becomes Explosive (X), and the weapon loses the Primitive Quality.
+
+_Source: BC Core Rulebook, p. 173_
+
 ## Fearless
 
 | Source | Page | Cost | Availability |
@@ -1436,6 +1878,18 @@ _Source: RT faithandcoin, p. 100_
 ### Description
 
 _No description in source._
+
+## Feral Healer's Kit
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 105 | 2 kg | 50 | Average |
+
+### Description
+
+On feral worlds, healers rely upon herbs, poultices and other primitive methods to tend to their patients. A typical kit will contain the following: seep moss to staunch bleeding, stitchticks to close wounds, sleep bark to numb pain, splints and soft leather bandages, bone tweezers and flint knife, and a heavy cosh for untreatable cases.
+
+_Source: DH1 The Inquisitor's Handbook, p. 104_
 
 ## Festering Shroud
 
@@ -1460,6 +1914,18 @@ _Source: BC Tome of Decay, p. 48_
 Kroot Shapers often carry totems, medallions, circlets, or other adornments that possess great sacred significance to his Kindred. Although it may take many forms, most of them are a collections of such items stored in a crudely-stitched leather sack known as a fetish pouch. The materials of the fetish pouch are used in the various shamanic rituals that the Shaper has learned. Amongst most Kindreds, the theft of a fetish pouch is punishable by death.
 
 _Source: RT intothestorm, p. 147_
+
+## Feudal Healer's Kit
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 105 | 3 kg | 100 | Scarce |
+
+### Description
+
+On feudal worlds, there is usually a modicum of medical theory and surgical techniques, often taught by secretive guilds or academic schools. Occasionally there are folk practitioners using ancient wisdom and common sense, however, most of these are usually burnt as witches. A typical healer’s kit would contains the following items: leeches to staunch bleeding, needle and thread to close wounds, alchemical tincture to numb pain, cloth bandages, splints and plaster, metal scalpel, probes, clamps and pliers, saw for amputations and a stout leather apron to stop the stains.
+
+_Source: DH1 The Inquisitor's Handbook, p. 104_
 
 ## Flare Shield
 
@@ -1531,6 +1997,18 @@ Available only in Velklir and rumoured to be mined from Glimmerwing nests deep w
 
 _Source: BC Tome of Fate, p. 42_
 
+## Glo-slug of Dusk
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 105 | 0.1 kg | 8 | Rare |
+
+### Description
+
+In the foetid swamps of Dusk swim the glo-slugs, brown and black gastropods of an unremarkable nature. Like much of Dusk’s native fauna, the slugs are carnivorous and spend their lives searching for dead creatures to slime over and digest. However, when removed from the water, the slug’s skin emanates a phosphorous white glow. Placing two or more slugs together dramatically increases the illumination. The inhabitants of Dusk place three or four slugs together in a jar to give off a very bright light to help them illuminate the marshy hunting grounds. Each slug illuminates a one metre radius area. The light from multiple glo-slugs is cumulative, so two will shed light out to two metre s, three to three metres, and so on. This natural light source can prove useful in numerous situations where there is no power or where null-fields have been installed, preventing torches and other illuminating devices from working.
+
+_Source: DH1 The Inquisitor's Handbook, p. 104 (described under “Glo-slugs of Dusk”)_
+
 ## Golden Eye of Tzeentch
 
 | Source | Page | Wt | Availability |
@@ -1557,12 +2035,25 @@ _No description in source._
 
 **Nightweave Silk** (DH1 Disciples of The Dark Gods, p. 75): This silk is an opulent fabric woven from a crystalline material that shimmers with a spectrum of soft inner light when worn in twilight or darkness, producing almost hypnotic fascination in onlookers. Nightweave silk is valued for its effect, great beauty, and rarity by the high lords and ladies of the sector, and is sold only by traders who operate on the Halo Stars’ margins (who remain tight-lipped about its origins). Despite its favour in numerous courts, it is considered ill-omened by many void born, and some psykers claim to detect the faintest echo of suffering and something inhuman in the silk, likewise shunning it.
 
-## Grav-chute
+## Grapplewhip
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT Stars of Inequity | 96 | 3 kg | Rare |
+
+### Description
+
+A tool popular amongst some of the (usually short-lived) brand of Rogue Traders who fancy themselves “adventurers,” a grapplewhip is a reticulated length of metal that can rapidly extend to latch on to a surface, or snatch an object when swung like a groxwhip. Though these devices can be dangerous to inexperienced users, lashing back and cutting gashes across an unprepared wielder, they are still popular with certain contingents in the Koronus Expanse. To use a grapplewhip, an Explorer must make a Challenging (+0) Weapon Skill Test. If he succeeds, the Explorer latches the grapplewhip onto a protruding object within 5 metres. The grapplewhip can then retract, albeit not as quickly as it can extend, pulling the object to the person (or the person to the object). A grapplewhip can also be used as an Exotic weapon with the following profile: (Melee; 5m; 1d10+2 R; Pen 0; Flexible, Snare). If a user without the appropriate training to wield a grapplewhip attempts to lash out at a target with an attack and misses, it snaps back, striking him (instead of his intended target) in a randomly determined location.
+
+_Source: RT Stars of Inequity, p. 96_
+
+## Grav Chute
 
 | Source | Page | Wt | Availability |
 |---|---|---|---|
 | DH1 Ascension | 146 | 20 kg | Scarce |
 | RT Core Rulebook | 144 | 15 kg | Rare |
+| BC Core Rulebook | 189 | 15 kg | Rare |
 | OW Core Rulebook | 202 | 15 kg | Rare |
 | DH2 Core Rulebook | 179 | 15 kg | Rare |
 
@@ -1577,6 +2068,12 @@ _Source: DH1 Ascension, p. 147_
 A smaller version of a jump pack, these rely on suspensor fields to counter gravity to slow descent. Two small jets on either side above the shoulders offer extra braking as well. Unlike a jump pack it is designed to allow the user to land safely from a long fall—such as combat drop from a transport—rather than leap into the air. The grav chute allows for a safe, guided fall from any height. The user can hover in place for up to a minute at a time if so desired. After an hour of use, the power supply must be replaced.
 
 _Source: RT Core Rulebook, p. 145_
+
+#### Black Crusade
+
+Gravitic suspensors slow down a falling wearer for a manageable landing; at high energy settings they can even create a short-duration hovering effect. Rarely seen outside of the reviled Imperial Storm Trooper units, each is often more valuable than the user and firefights may break out to recover them from fallen corpses. Grav chutes are pre-programmed to activate at a specified altitude; a roll of 1 on a d10, though, indicates failure and an Ordinary (+10) Agility Test or Routine (+20) Operate (Aeronautica) Test to reach the emergency manual drogues must be made before things get more exciting. The user will fall another 100 meters each time he attempts this test. The activation process takes another 50 meters of descent, but once activated the user falls relatively slowly and can land with little or no mishap with an Easy (+30) Agility Test. Failure by three or more Degrees inflicts 1d10 I Damage to the user’s legs, however, as he ends up falling badly.
+
+_Source: BC Core Rulebook, p. 188_
 
 #### Only War
 
@@ -1629,6 +2126,30 @@ Strange brushed-metal boxes that seem to eat power and make chiming noises in re
 
 _Source: DH1 The Inquisitor's Handbook, p. 147_
 
+## Guard
+
+| Source | Page | Cost | Availability | Notes |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 107 | 75* | Average | Fights for you |
+
+### Description
+
+Hired muscle can guard a camp, an object or even your very life if sufficiently motivated. The price of a guard can vary greatly (at the GMs discretion) depending on their ability and disposition.
+
+_Source: DH1 The Inquisitor's Handbook, p. 107_
+
+## Guide
+
+| Source | Page | Cost | Availability | Notes |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 107 | 15* | Scarce | +20 bonus on Navigation and Survival Tests |
+
+### Description
+
+Whether a cunning huntsman, streetwise link-boy or turncoat tribesman, a guide is invaluable in navigating the foetid forests of a feral world or the narrow streets of a feudal city.
+
+_Source: DH1 The Inquisitor's Handbook, p. 107_
+
 ## Harrier-Skull
 
 | Source | Page | Cost | Availability |
@@ -1641,6 +2162,30 @@ Mockingly known as “grapple-mice” by the underhive gangers of Scintilla, Lan
 
 _Source: DH1 Book of Judgement, p. 77_
 
+## Hawk Wings
+
+| Source | Page | Wt | Req | Renown |
+|---|---|---|---|---|
+| DW honourthechapter | 137 | 55 kg | 60 | Distinguished |
+
+### Description
+
+The Hawk Lords Chapter has long emphasised aerial superiority and rapid deployment, and all the skill of their artificers has been bent towards these ends for untold centuries. One of their greatest successes was the creation of a pattern of jump packs that could bear a Devastator into battle without costing him the use of his heavier armament. The artisan responsible died after creating but a few such masterpieces, and his accomplishment has not yet been matched. Watch Fortress Erioch has come into the custody of one Hawk Wing jump pack, and it has served with distinction across the Reach. Hawk Wings function as a normal jump pack, but have a vast ammo supply built into their harness that doubles as an Astartes backpack ammo supply, increasing the clip of any Requisitioned heavy weapon appropriately. In addition, an advanced suspensor rig grants the wearer the Auto-Stabilised Trait.
+
+_Source: DW honourthechapter, p. 129 (described under “Hawk Wings (Hawk Lords)”)_
+
+## Hellfire Bolt Rounds
+
+| Source | Page | Can Upgrade | Availability |
+|---|---|---|---|
+| BC Core Rulebook | 173 | Any Bolt weapon | Very Rare |
+
+### Description
+
+Originally created by the Imperium to combat the Tyranid threat, these bolt rounds contain a powerful mutagenic acid that eats through living material with horrific speed. Several Chaos Space Marine warbands in the Vortex have taken these rounds from the bodies of Loyalist Space Marines and used them in turn. The weapon gains the Toxic (3) Quality and inflicts Zealous Hatred on a 9 or 10 when used against living targets. When used with a Heavy Bolter, these rounds change the weapon’s RoF to S/–/– and add the Blast (3) Quality. When used against a Horde, each Hit from a Hellfire Round deals 1 additional damage to the Horde’s Magnitude.
+
+_Source: BC Core Rulebook, p. 173_
+
 ## Helm of Varthion
 
 | Source | Page | Wt | Req | Renown |
@@ -1652,6 +2197,42 @@ _Source: DH1 Book of Judgement, p. 77_
 Sergeant Varthion is a legend on Watch Fortress Erioch. Long before Warmaster Achilus ever dreamed of conquest through the Warp Gate, the Deathwatch kept vigil over it. In the fourth century of M41, Varthion and his squad destroyed a xenos warhost hundreds of times their number in defence of the Gate. Records conflict as to which side of the Gate originated the enemy assault, but accounts of the aftermath in the control structure are identical. They describe alien corpses of an aspect uncatalogued before or since, “in such volumes that Varthion’s squad stood atop them like Titans astride a demolished hive.” The Ultramarine Sergeant’s ancient helm contains the pinnacle of augury sensors and prophesier readouts. It grants +10 to all Attack rolls, and unerringly divines the enemy’s weakest point, granting a +3 bonus to the Penetration of any weapon wielded by the helm’s wearer. A dedicated cogitator bank also provides tactical recommendations based on thousands of years of compiled Ultramarines combat theory. This increases the wearer’s effective Rank by 1 for purposes of calculating Cohesion or for Ultramarines Chapter abilities in Solo Mode.
 
 _Source: DW Core Rulebook, p. 169 (described under “Helm of Varthion (Ultramarines)”)_
+
+## Helmet Augmentations
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| BC Core Rulebook | 189 | 1 kg | Rare |
+
+### Description
+
+While a basic helmet will offer simple cranial protection, specific upgrades can also add advanced vox links, targeting feeds, visual augmentations, combat data readouts, and more. These can include the benefits of wearing such items as preysense goggles, a rebreather, photo-visor, vox-caster, or micro-bead, with standard upgrades containing all but preysense goggles. Good Craftsmanship models contain the goggles as well, while the user can only choose two of the above for Poor models.
+
+_Source: BC Core Rulebook, p. 188_
+
+## High Explosive Shell
+
+| Source | Page | Availability |
+|---|---|---|
+| OW Core Rulebook | 195 | Rare |
+
+### Description
+
+These shells are more commonly available than the specialized shells used in some artillery weapons and are the standard ammunition for a Leman Russ battle cannon. They use a generalised explosive core that sends a blast of shrapnel and a potent wave of concussive force through the target area. Effects: When fired, the weapon profile changes (Damage 3d10+10 X; Pen 8; Blast (10), Concussive (3)). Any other Qualities intrinsic to the weapon are unmodified.
+
+_Source: OW Core Rulebook, p. 195_
+
+## High-grade Promethium
+
+| Source | Page | Can Upgrade | Availability |
+|---|---|---|---|
+| BC Core Rulebook | 173 | Any Flame weapon | Scarce |
+
+### Description
+
+Most promethium is poorly refined or has already been through the engines of a shuttle or generator before it finds its way into the canisters of a flamer; high-grade promethium, as the name suggests, is of a much better quality and allows a flamer to fire further with a cleaner jet. The weapon adds 20 to its range.
+
+_Source: BC Core Rulebook, p. 174_
 
 ## Holo Visor
 
@@ -1703,6 +2284,18 @@ _Source: DH1 The Inquisitor's Handbook, p. 148_
 
 _No description in source._
 
+## Horn of Chaos
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| BC Tome of Blood | 46 | 4 kg | Extremely Rare |
+
+### Description
+
+Ætheric devices of unknown provenance, Horns of Chaos are usually only seen in the hands of the daemonic legions. How such arcane devices came into the hands of mortals absent their infernal masters is a mystery to most, but each horn remains a potent artefact. A Heretic can use a Horn of Chaos to control Daemons, granting him +20 to any Command Test used to directly control the denizens of the Warp. The Horn can be used during combat as a Full Action where it will force those sanctified against Chaos (such as Ecclesiarchy Priests, Grey
+
+_Source: BC Tome of Blood, p. 45 (described under “Horn of Chaos”)_
+
 ## Hostile Weather Gear
 
 | Source | Page | Wt | Cost | Availability |
@@ -1714,6 +2307,35 @@ _No description in source._
 Depending on the battlefield, additional items such as tent liners, heating bricks, sunscreen, extra blankets, insect repellent, heavy gloves, greatcoats or parkas, filtration plugs, rad pills and more can be issued.
 
 _Source: DH1 The Inquisitor's Handbook, p. 183_
+
+## Hot-shot Charge Pack
+
+| Source | Page | Can Upgrade | Availability |
+|---|---|---|---|
+| RT Core Rulebook | 136 | — | Scarce |
+| BC Core Rulebook | 173 | Any Las Pistol or Basic weapon | Average |
+| OW Core Rulebook | 194 | — | Scarce |
+| DH2 Core Rulebook (as “Hot-Shot Charge Packs”) | 167 | — | Scarce |
+
+### Description
+
+This is a powerful charge pack for a las weapon, favoured by snipers in some Imperial Guard regiments. Each hot-shot charge pack is good for only a single shot. Effects: A weapon using a hot-shot charge adds 1 to its Damage, rolls two dice for its Damage and picks the highest, and gains a Penetration of 4. However the weapon loses its Reliable special quality, and its clip is reduced to 1. Used With: Laspistols, lascarbines, lasguns, and long-las.
+
+_Source: RT Core Rulebook, p. 137_
+
+Same text in: OW Core Rulebook p. 195.
+
+#### Black Crusade
+
+This is a powerful charge pack for a las weapon, favoured by snipers. Each hot-shot charge pack is good for only a single shot. A weapon using a hot-shot charge adds 3 to its Damage, gains the Tearing Special Quality, and gains a Penetration of 4. However, the weapon loses its Reliable Quality, and its clip is reduced to one.
+
+_Source: BC Core Rulebook, p. 174_
+
+#### Dark Heresy (2nd ed.)
+
+This is a powerful charge pack for a las weapon, favoured by snipers in some Imperial Guard regiments. Each hot-shot charge pack is good for only a single shot. Effect: A weapon using a hot-shot charge adds 1 to its damage, gains the Tearing quality, and gains a penetration of 4. The weapon also loses its Reliable quality, and its clip size is reduced to 1. Used With: Laspistols, lascarbines, lasguns, and long las weapons.
+
+_Source: DH2 Core Rulebook, p. 167_
 
 ## Hrud Fusil
 
@@ -1727,6 +2349,18 @@ Little is known of the reclusive and dangerous race known as the Hrud other than
 
 _Source: DH1 Disciples of The Dark Gods, p. 75_
 
+## Hunting Musk
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 105 | 0.2 kg | 20 | Rare |
+
+### Description
+
+Tribal hunters are all too aware of the acute senses of their prey. Accordingly, many smear themselves with stench-laden pastes to disguise their natural body odour. Made from all manner of foulness (on which it is best not to dwell), nevertheless, such pastes are a useful tool. Creatures that rely on smell to detect their prey take a –20 penalty on Perception Tests made to detect characters wearing hunting musk. An application of hunting musk lasts for 1d10 hours.
+
+_Source: DH1 The Inquisitor's Handbook, p. 104_
+
 ## Hyper-Density Penetrators
 
 | Source | Page | Wt | Cost | Availability |
@@ -1738,6 +2372,18 @@ _Source: DH1 Disciples of The Dark Gods, p. 75_
 Famously nicknamed “Lathe Body-Blowers” for their appalling effect of ploughing through vulnerable flesh, these bullets are cast from a unique dense metal alloy only made possible by exploiting the strange gravitational forces within the Lathe System. Because of their great mass, they must be propelled by a far more powerful explosive charge than a normal round, and so are limited only to the sturdiest firearms capable of handling them. Effects: Reduce the base range of the weapon by half. Increase its Penetration by 2. The weapon gains the Tearing Quality. Finally, an average man-sized target hit by one of these rounds must succeed on an Ordinary (+10) Toughness Test or be knocked off its feet from the impact. Weapons: Hand cannon, hunting rifles, shotguns (lose the Scatter effect), bolt pistols and boltguns (weapon Damage type changes from X to I).
 
 _Source: DH1 The Inquisitor's Handbook, p. 148 (described under “Hyper-Density Penetrators (Ammo)”)_
+
+## Icon of Endless War
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| BC Tome of Blood | 46 | 8 kg | Near Unique |
+
+### Description
+
+The eight Icons of Endless War were a rare collection of devotional symbols and banners that spread throughout the Vortex several millennia ago. Each one is unique in some way, be it a crimson banner of flayed skin, a symbol of Khorne that constantly drips blood, or a flaming brass skull that can never be extinguished. Despite their physical differences, the Icons all act to drive minions of Khorne to greater and more brutal acts of slaughter. An Icon of Endless War is a large banner or icon and must either be carried in one hand, or affixed to a sturdy backpack. When aloft, all those dedicated to Khorne that can see the icon may enter Frenzy as a Free Action (assuming they have the required Talent) and gain +10 to their Weapon Skill and Ballistic Skill Tests as long as it is in their sight. An Icon of Endless War only functions when a character dedicated to Khorne carries it.
+
+_Source: BC Tome of Blood, p. 46 (described under “Icons of Endless War”)_
 
 ## Icon of Holy Wrath
 
@@ -1775,6 +2421,18 @@ Not all of Slaanesh’s followers delight in sound; some seek the perfection of 
 
 _Source: BC Tome of Excess, p. 41_
 
+## Illumination Shell
+
+| Source | Page | Availability |
+|---|---|---|
+| OW Core Rulebook | 195 | Very Rare |
+
+### Description
+
+Essentially a massive flare, these shells are fired to light up battlefields under even the darkest of conditions. At the zenith of their fire arc, the shell deploys a massive parachute and ignites an enormous flare. Unless shot down, these shells fully illuminate more than a square kilometre for up to ten minutes. Much rarer than the Starflare round commonly used in mortars, the Illumination Shell is typically only deployed for armoured units operating without access to such support. Effects: Once fired, the region beneath the descending flare is considered fully illuminated.
+
+_Source: OW Core Rulebook, p. 195_
+
 ## Infantry Lamp Pack
 
 | Source | Page | Wt | Cost | Availability |
@@ -1786,6 +2444,58 @@ _Source: BC Tome of Excess, p. 41_
 Rugged and compact, these light sources can be hand-held or fitted to the bayonet lugs on most rifles. A focusing dial on the lens can adjust the beam to either a wide swath for general lighting or a tight longer range illumination. A lamp pack runs for 1d5+5 hours on a standard charge.
 
 _Source: DH1 The Inquisitor's Handbook, p. 183_
+
+## Inferno Shell
+
+| Source | Page | Can Upgrade | Cost | Availability |
+|---|---|---|---|---|
+| DH1 Core Rulebook (as “Inferno Shells”) | 143 | — | 18/1 | Rare |
+| RT Core Rulebook (as “Inferno Shells”) | 136 | — | — | Rare |
+| BC Core Rulebook (as “Inferno Shells”) | 173 | Any Solid Projectile Pistol or Basic weapon | — | Scarce |
+| OW Core Rulebook | 194 | — | — | Rare |
+| DH2 Core Rulebook (as “Inferno Shells”) | 167 | — | — | Rare |
+
+### Description
+
+These shells contain a phosphorous gel that ignites on contact with the target. A target hit by an inferno shell must make an Agility Test or catch on fire, in addition to suffering damage as normal. Inferno shells may also be used to set things on fire besides people at the discretion of the GM. Used With: Shotguns, pump-action shotguns, combat shotguns and all bolt weapons.
+
+_Source: DH1 Core Rulebook, p. 144_
+
+#### Rogue Trader
+
+These shells contain a volatile, clinging gel that ignites on contact with the target. Effects: A target hit by an inferno shell must make an Agility Test or catch on fire, in addition to suffering damage as normal. Used With: Shotguns, pump-action shotguns, combat shotguns, and all bolt weapons.
+
+_Source: RT Core Rulebook, p. 138_
+
+#### Black Crusade
+
+These shells contain a volatile, clinging gel that ignites on contact with the target. The weapon gains the Flame Special Quality.
+
+_Source: BC Core Rulebook, p. 174_
+
+#### Only War
+
+These shells contain a volatile, clinging gel that ignites on contact with the target. Effects: A weapon using inferno shells gains the Flame Quality. Used With: Shotguns, pump-action shotguns, combat shotguns, and all bolt weapons.
+
+_Source: OW Core Rulebook, p. 195_
+
+#### Dark Heresy (2nd ed.)
+
+Filled with promethium and other highly flammable agents, inferno shells ignite on impact to cover their targets with an adhesive gel of fire. Effect: A weapon using inferno shells gains the Flame quality. Used With: Shotguns and all Bolt weapons.
+
+_Source: DH2 Core Rulebook, p. 167_
+
+## Infernus Shell
+
+| Source | Page | Availability |
+|---|---|---|
+| OW Core Rulebook | 195 | Extremely Rare |
+
+### Description
+
+These shells replace the standard high explosive contents of a normal artillery shell with incendiary material, commonly phosphorine or thermite. While the initial blast is substantially less damaging than a normal artillery shell, its victims are almost invariably set aflame. Effects: The weapon’s stat line changes as follows: Damage 2d10+10 E, Pen 6. It loses the Concussive Quality but gains the Flame Quality.
+
+_Source: OW Core Rulebook, p. 195_
 
 ## Integrated Weapon Components
 
@@ -1822,6 +2532,18 @@ A basic building block of Imperium technology, and truly a surviving wonder of t
 
 _Source: DH1 The Inquisitor's Handbook, p. 148_
 
+## Ixion's Potentia Coil
+
+| Source | Page | Wt | Req | Renown |
+|---|---|---|---|---|
+| DW emperorschosen | 42 | N/A | 55 | Hero |
+
+### Description
+
+One of numerous machine devices implanted into the body of the Techmarine Brother Ixion, this potentia coil appears no different from any other example of its type, yet is held in great reverence by many Techmarines serving in the Jericho Reach. The device was removed from the body of Brother Ixion when his remains were returned to Watch Fortress Erioch, and examined at great length by those inducted into the mysteries of the Cult Mechanicus. Despite the efforts of dozens of Techmarines and techno-savants, none have been able to explain the device’s ability to absorb such a staggeringly powerful bolt of energy, though they did discover that much of that energy remains within the capacitor still. After much debate, the senior Techmarines of Watch Fortress Erioch determined that Brother Ixion’s Potentia Coil should be allowed to be borne by future generations, and to date, a dozen Techmarines have done so. In each case, the Techmarine had the device implanted into his body, drawing upon it as he would any other of the numerous implants such warriors commonly bear. It has been found, however, that the device still carries a formidable charge, which may be drawn upon when needed most. This is a perilous course, however, for once the coil is opened, the power within is all but impossible to master, granting the Techmarine a potent, if unpredictable, source of energy to be used when death or mission failure is the only alternative. This relic replaces the potentia coil already possessed by a Techmarine and is integrated into his Mechanicus Implants for the duration of the Mission for which it is requisitioned; as such, Brother Ixion’s Potentia Coil can only be requisitioned by a Techmarine. Brother Ixion’s Potentia Coil provides any Battle-Brother currently bearing it with a unique force field. This field has a Protection Rating of 35 and no Overload Roll. This field can only be used to nullify attacks that deal Energy Damage. Each time this field nullifies an attack, it generates a Power Charge. Power Charges last until the end of the encounter, as determined by the Game Master or until discharged. For each Power charge stored in the Potentia Coil, the amount by which the Battle-Brother’s armour increases his Strength is increased by +5. In addition, attacks made by the Battle-Brother that deal Energy Damage gain the Proven Quality with a value equal to the number of Power Charges stored in the Potentia Coil. Furthermore, while the Battle-Brother bearing Brother Ixion’s Potentia Coil fills an Offensive Role in an active Heroic Legacy, he may, as a Standard Action, discharge all of the Power Charges stored in the potentia coil. Discharging the stored Power Charges creates a shock wave of raw kinetic energy that radiates out from the Battle-Brother in all directions. This shock wave is treated as an attack from a weapon with the Blast Quality, with a Blast rating equal to the number of Power Charges discharged. This attack is centred on the Techmarine and deals 1d10 Energy Damage per Power Charge discharged, with a Penetration value equal to the number of Power Charges discharged.
+
+_Source: DW emperorschosen, p. 43 (described under “Brother Ixion’s Potentia Coil”)_
+
 ## Janus Simulacra
 
 | Source | Page | Cost | Availability |
@@ -1834,12 +2556,25 @@ These human-form servers are advanced indeed, often containing only the barest m
 
 _Source: DH1 The Inquisitor's Handbook, p. 142 (described under “The Janus Simulacra”)_
 
+## Joint Reconfiguration Augmentations
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT Stars of Inequity | 96 | 2 kg | Very Rare |
+
+### Description
+
+A particularly brave Explorer can choose to undergo a painful and costly techno-surgical process to enhance the range of motion his limbs are capable of achieving. This set of microsurguries, performed only by a select set of Malateks in the Koronus Expanse, increases the pliability of all major joints within the subject’s body, allowing the Explorer to manipulate and contort his body through much smaller spaces. It also reworks the target’s major joints to be completely reversible and able to rotate up to 360 degrees. Besides being an amazing and rather disgusting trick for a Rogue Trader to use at stuffy social obligations, this enhancement can be very useful for one who dares to explore the darkened and abandoned corners of the Koronus Expanse. An Explorer who undergoes this set of rather unpleasant enhancements gains a +20 bonus to all Contortionist Tests. Further, the Explorer reduces the time required for the Squeeze Through Special Use of the Contortionist Skill by half. Further, he gains a +5 bonus to Dodge Tests, given his ability to move in unpredictable and disturbing fashions. However, this surgery is extraordinarily taxing on the Explorer. When an Explorer undergoes the surgery to gain this enhancement, he permanently loses 1d5 from his Strength and Toughness Characteristics. The disturbing nature and lack of obvious mechanical influence of this enhancement might also be mistaken for a mutation by the general public, making it inadvisable to show off too much.
+
+_Source: RT Stars of Inequity, p. 97 (described under “Joint Reconfiguration Augmentics”)_
+
 ## Jump Pack
 
 | Source | Page | Wt | Cost | Availability |
 |---|---|---|---|---|
 | DH1 The Inquisitor's Handbook | 166 | 25 kg | 2,000 | Rare |
 | RT Core Rulebook | 144 | 25 kg | — | Rare |
+| BC Core Rulebook | 189 | 25 kg | — | Rare |
 
 ### Description
 
@@ -1852,6 +2587,36 @@ _Source: DH1 The Inquisitor's Handbook, p. 165_
 Jump packs are large backpacks containing powerful turbofan or rocket engines. A user triggers a jump pack to lift high into the air and then swoop down as part of their assault. Jump packs are also useful in leaping over high obstacles and reaching rooftops in a single bound, but without training most users will seriously injure themselves in crashes. Though bulky, loud, and somewhat dangerous to use they are ideal for the maximum in personal mobility on the ground or even in the void. Jump packs require the operator to have the Pilot (Personal) skill. A standard jump pack allows for a safe, guided fall from any height and, with a thruster boost, make an unlimited series of short jumps (landing at the end of each Round’s movement). Alternatively, the pack can duplicate the Flyer (12) trait for up to a minute at a time. A jump pack’s power supply will last for about an hour of strenuous operation before requiring replacement.
 
 _Source: RT Core Rulebook, p. 145_
+
+#### Black Crusade
+
+These huge backpacks contain powerful turbofans or even rocket engines; users can fire them to lift high into the air and then swoop down to attack. Jump packs are also useful in leaping over high obstacles and reaching rooftops in a single bound, or without sufficient training more frequently impacting messily into a wall. They are more powerful than grav chutes and allow for multiple uses in a combat engagement, but they are also much more expensive, noisy, and cumbersome to use. Most are used by Legion assault forces but smaller versions can be worn safely by mere humans. A user must have the Operate (Aeronautica) Skill to use a jump pack. The standard model allows a safe descent from any height along with an unlimited series of short jumps of up to double his Base Movement, avoiding any ground obstacles and landing at the end of each Round’s movement. Alternatively, the pack can be used to duplicate the Flyer (12) trait for up to a minute at a time. On-board fuel supplies will be exhausted after an hour of continual use.
+
+_Source: BC Core Rulebook, p. 188_
+
+## Keys of the Castellan
+
+| Source | Page | Wt | Req | Renown |
+|---|---|---|---|---|
+| DW emperorschosen | 72 | – | 40 | Distinguished |
+
+### Description
+
+Brother Andruk wore these stylised keys upon a chain for much of his final vigil of the Long Watch, though he was not wearing them during the Herisor Intervention. He never volunteered the function or meaning of the keys, and given his notoriously taciturn manner, no one is ever known to have asked him. Following Brother Andruk’s death, the keys were taken from their place of storage in his sleeping cell and examined by the Chaplains of Watch Fortress Erioch, who determined that they were indeed sacred relics and should be afforded all due honours. It is thought that the keys are a symbol of rank or some specialist appointment related to the traditions and doctrines of Andruk’s parent Chapter, the Crimson Castellans. What meaning might reside in the stylised keys remains to be determined, but with one part of the Crimson Castellans apparently having turned renegade, they might very well relate to a truly awful secret Brother Andruk bore throughout his entire service to the Deathwatch. This relic provides its bearer with the Hatred (Chaos Space Marines) Talent, and confers a +20 bonus to all Lore: Forbidden (The Traitor Legions) Tests he is called upon to make. In addition, so long as a Battle-Brother bearing the Keys of the Castellan is filling an Offensive Role in an active Heroic Legacy Package he can, once per session, reduce the number of Corruption Points he gains from a single source by a number equal to his Willpower Bonus, to a minimum of zero.
+
+_Source: DW emperorschosen, p. 73_
+
+## Kill Stick
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 105 | 0.3 kg | 1 | Common |
+
+### Description
+
+Volonx kill sticks are used in booby traps and consist of a sharpened stick made from bamboo or mono-plastics. They work best when employed in groups, often based within a hidden pit or trench. Anyone stepping into an area of kill sticks must succeed on an Agility Test or take 1d10+2 R points of Damage.
+
+_Source: DH1 The Inquisitor's Handbook, p. 104 (described under “Kill Sticks, Volonx”)_
 
 ## Kombi-Shoota
 
@@ -1939,6 +2704,42 @@ _No description in source._
 
 **Malefic Codex** (DH1 Disciples of The Dark Gods, p. 121): It is the wont of certain sorcerers, magisters, and occultists to record their practices and hard won lore in books, hidden papers, and encoded codifier-stores. Such a Malefic Codex (as the Holy Ordos defines the record) can take a wide variety of forms, from locked and bound folios scribbled with incomprehensible signs to encrypted data-slates with selfdestruct mechanisms to prevent tampering. All contain the forbidden lore of the warp, and merely owning one is enough to send the possessor to the pyre should the Inquisition discover it. The contents of a Malefic Codex can vary widely; however, they are usually enough to provide a +10 bonus to research into Forbidden Lore (Daemonology or Warp) when used, although this act will also inflict 1 Corruption Point on the user. Depending on the codex in question, it may also contain the details of particular Chaos rituals, cult histories or even rites of sorcery. Such greater works (featuring 1d5 or more Arcana or Rituals) are often dangerous in other ways as well, and may even require a Daemonic Mastery Test to use.
 
+## Libris Anomalus
+
+| Source | Page | Wt | Req | Renown |
+|---|---|---|---|---|
+| DW honourthechapter | 137 | 2 kg | 20 | Distinguished |
+
+### Description
+
+The warriors of the Novamarines have accumulated a great deal of alien-hunting lore and combat technique in their vigil over the Halo Stars, which has led to strong ties between the Chapter and the like-minded Deathwatch. One of the Codiciers of the Novamarines brought a valuable datalibram to Watch-Fortress Erioch, containing millennia of the Chapter’s collected knowledge. Partial copies have been disseminated to other Watch-Fortresses, but the value of the libram is such that it spends more time in use than available to scribes—notwithstanding the centuries it would take to fully reproduce such a vast archive. The Libris Anomalus is not easy to search, but can greatly reward a knowledgeable reader, adding 1d5 Degrees of Success to any successful Forbidden Lore (Xenos) Test. In addition, no test concerning a species previously encountered by the Imperium can ever suffer more than a –10 penalty due to its obscurity.
+
+_Source: DW honourthechapter, p. 129 (described under “Libris Anomalus (Novamarines)”)_
+
+## Light-bringer Torch
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT Stars of Inequity | 96 | 6 kg | Rare |
+
+### Description
+
+Imposing, ornate devices, Light-bringer Torches are pieces of archeotech first rediscovered on the world of Uth, deep within Winterscale’s Realm. Seen by the missionary who stumbled upon them as a sure sign of the Emperor’s blessing to delve into the unknown depths carrying His light, the torches have since been scattered across the Koronus Expanse. Many have been lost among the deadly worlds of the Expanse, and sit now amidst ancient ruins or in forgotten caves, waiting to be reignited by the flames of piety. A Light-bringer Torch provides a substantial amount of illumination, burning the promethium that powers it with an efficiency that alone clearly roots its creation in the Dark Age of Technology. It can burn for months without being refuelled, and is easily activated or deactivated by their holder. These torches are also an awe-inspiring sign, especially when backed by fiery rhetoric. Holding one of these torches while it is lit grants a +5 bonus to Intimidate and Command Tests. Those who know their secrets can also use these torches to bring down the fiery justice of the Emperor; a Light-bringer Torch counts as an Exotic weapon with the following profile: (Pistol; 6m; S/–/–; 1d10+6 E; Pen 2; Flame; Clip 1; Reload 2 Full).
+
+_Source: RT Stars of Inequity, p. 95_
+
+## Lightning Heart
+
+| Source | Page | Wt | Req | Renown |
+|---|---|---|---|---|
+| DW emperorschosen | 42 | 4 kg | 45 | Hero |
+
+### Description
+
+The potential damage that the Lightning Heart is capable of doing to an individual is almost guaranteed to be catastrophic to nearly any Deathwatch Character. For this reason, the relic should neither be requisitioned nor used lightly. The Player Characters should have a very good reason to resort to such measures. However, threats that would call for such extreme instances of self-sacrifice do exist in the Jericho Reach. Any foe that would require the use of a relic such as this must truly be a villain worth the attention of the Deathwatch. the Lightning Heart, and so the Silver Keepers watch over it, and the other relics of Kill-team Sovereign-Sigma, until such time as a decision is reached, or there is no other option but to unleash the power suspected to reside within. Should the Lightning Heart be shattered, the force unleashed would, indeed, be devastating. A Battle-Brother may use a Standard Action to break the Lightning Heart, causing a massive blast of unfettered coruscating energy and scouring the soul of any being nearby. This blast cascades out from the shattered Heart in all directions to a distance of 50 metres. Each creature caught in the blast suffers 1d10 Energy Damage for each point of Willpower Bonus they possess. Roll Damage for each target individually. This damage is not reduced by armour and cannot be stopped by Force Fields of any sort, but is reduced as normal by Toughness. Should a creature with the Daemonic, Incorporeal, Phasing, Possession, or Warp Instability Traits be damaged by the Lightning Heart, that creature must immediately make a Hard (–20) Willpower Test. The creature takes 2 Damage for failure, plus an additional 2 damage for each Degree of Failure. If this would deal damage equal to or in excess of the creature’s remaining Wounds, it is cast into the Warp.
+
+_Source: DW emperorschosen, p. 44 (described under “the Lightning Heart and Deathwatch Campaigns”)_
+
 ## Line Ascender
 
 | Source | Page | Wt | Cost | Availability |
@@ -1950,6 +2751,18 @@ _No description in source._
 This device can attach to virtually any rope or cable, and enable its user to “climb” the line. Its gears snap around three sides of the cable using a Full Action, and require two hands during use. Each Full Action of movement ascends at a rate equal to the Acolyte’s Agility bonus per Round. Once finished, disengaging the device requires a Half Action.
 
 _Source: DH1 The Radical's Handbook, p. 158_
+
+## Lion's Mane
+
+| Source | Page | Wt | Req | Renown |
+|---|---|---|---|---|
+| DW honourthechapter | 137 | 2 kg | 40 | Hero |
+
+### Description
+
+In late M38, a Disciples of Caliban strike force managed to make its way into the Jericho Reach, where it engaged a force of blackarmoured Chaos Space Marines over a full company in strength. The traitors had knowledge of the local environments that allowed them to reap a heavy toll of the Disciples, until the intervention of a veteran Deathwatch Kill-team was able to disrupt their ambushes and assist the strike force. No explanation was given as to the significance of the battles, but a great gift was given to the Deathwatch in thanks for their aid—a stasis casket containing a few hairs from the head of the Primarch, Lion El’Jonson. The bearer of this Relic is inspired by the closeness of his Primarch and the manifest legacy of his Chapter. While he bears the Mane, he is immune to the effects of Fear, and gains the effects of the Hatred talent against all foes.
+
+_Source: DW honourthechapter, p. 130 (described under “the Lion’s Mane (Disciples of Caliban)”)_
 
 ## Lock-Punch
 
@@ -1998,6 +2811,18 @@ _Source: DH1 Book of Judgement, p. 68_
 The weapon’s muzzle has been exaggerated to ludicrous proportions, amplifying its shots. When used in a Suppressing Fire Action , this weapon inflicts a -10 penalty on all Pinning Tests. Upgrades: All weapons capable of Suppressive Fire.
 
 _Source: RT intothestorm, p. 146_
+
+## Luminum Tats
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 132 | — | 10–100 | Average |
+
+### Description
+
+Common particularly in Infernis and Tranch, but not unknown in Sibellus, lumimum tats (or “shine-jobs” as they are also known), are subdermal circuit and chemical tattoos that are essentially the “poor cousin” of the electoos crafted by the Cult Mechanicus. Displaying luminous and sometimes animate images, markings, slogans and gang-glyphs, they mark membership to one of the many underhive gangs, ward the superstitious from evil and brag about the deeds of the wearer. The more elaborate luminum tats are often the work of hereteks and some of the more radical tech-priests are known to favour their forcible removal from offending flesh, whether the wearer wishes it or not.
+
+_Source: DH1 The Inquisitor's Handbook, p. 132 (described under “Luminum Tats”)_
 
 ## Magboots
 
@@ -2068,6 +2893,46 @@ Though Malfian enforcers are known for being generally as corrupt and amoral as 
 
 _Source: DH1 Book of Judgement, p. 75_
 
+## Man-Stopper Bullets
+
+| Source | Page | Can Upgrade | Cost | Availability |
+|---|---|---|---|---|
+| DH1 Core Rulebook | 143 | — | 5/6 | Scarce |
+| RT Core Rulebook | 136 | — | — | Scarce |
+| BC Core Rulebook | 173 | Any Solid Projectile Pistol or Basic weapon | — | Scarce |
+| OW Core Rulebook | 194 | — | — | Scarce |
+| DH2 Core Rulebook | 167 | — | — | Scarce |
+
+### Description
+
+These densely tipped bullets are designed to punch through armour. A weapon using man-stopper rounds adds 3 to its Penetration. Used With: Stub revolvers, stub automatics, hand cannons, autopistols and autoguns.
+
+_Source: DH1 Core Rulebook, p. 144_
+
+#### Rogue Trader
+
+These densely tipped bullets are designed to punch through armour. Effects: A weapon using man-stopper rounds increases its Penetration to 3. Used With: Stub revolvers, stub automatics, hand cannons, hunting rifles, autopistols, and autoguns.
+
+_Source: RT Core Rulebook, p. 138_
+
+#### Black Crusade
+
+These densely tipped bullets are designed to punch through armour. A weapon using man-stopper bullets changes its Penetration to 3.
+
+_Source: BC Core Rulebook, p. 174_
+
+#### Only War
+
+These densely tipped bullets are designed to punch through many forms of personal armour. Effects: A weapon using man-stopper rounds increases its Penetration by 3. Used With: Stub revolvers, stub automatics, sniper rifles, hand cannons, sniper rifles, autopistols, and autoguns.
+
+_Source: OW Core Rulebook, p. 195_
+
+#### Dark Heresy (2nd ed.)
+
+These densely tipped bullets are designed to punch through many forms of personal armour. Effect: Man-stopper bullets add 3 to the weapon’s penetration. Used With: Stub revolvers, stub automatics, hand cannons, sniper rifles, autopistols, and autoguns.
+
+_Source: DH2 Core Rulebook, p. 167_
+
 ## Mantle of Ophelia
 
 | Source | Page | Wt | Cost | Availability |
@@ -2116,6 +2981,30 @@ Penned during his passage through the Maw aboard the destroyer Boundless Valour,
 
 _Source: RT faithandcoin, p. 101_
 
+## Medicae, Feral
+
+| Source | Page | Cost | Availability | Notes |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 107 | 50 | Scarce | Int 40, Medicae, unpleasant herbs |
+
+### Description
+
+Using a mixture of faith, luck and herbal remedies, a feral world healer is often the shaman of the local tribe, or else an experienced mother who knows all manner of folk cures. Smoke, prayer, insects and strange fungi are common components of feral world medicine.
+
+_Source: DH1 The Inquisitor's Handbook, p. 107 (described under “Medicae (Feral)”)_
+
+## Medicae, Feudal
+
+| Source | Page | Cost | Availability | Notes |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 107 | 75 | Scarce | Int 40, Medicae, leeches |
+
+### Description
+
+Equipped with tools such as scalpels, pliers and leeches, a doctor from a feudal world can heal a character with but an average amount of mummery, unpleasant cures and guess work.
+
+_Source: DH1 The Inquisitor's Handbook, p. 107 (described under “Medicae (Feudal)”)_
+
 ## Melta Gel
 
 | Source | Page | Wt | Cost | Availability |
@@ -2131,6 +3020,80 @@ _Source: DH1 The Inquisitor's Handbook, p. 166_
 ### Table notes
 
 - † Cost is for a single round, bottle or tube. (DH1 The Inquisitor's Handbook, p. 166)
+
+## Melta-bomb
+
+| Source | Page | Dam | Pen | Special | Wt | Cost | Availability | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 179 | — | — | — | 4 kg | 100 | Rare | — | — |
+| RT Core Rulebook | 144 | — | — | — | 12 kg | — | Very Rare | — | — |
+| DW Core Rulebook | 175 | — | — | — | 12 kg | — | — | 25 | – |
+| DW ritesofbattle | 148 | 6d10+7 E | 15 | Blast (5) | 4 kg | — | — | 12 | — |
+| BC Core Rulebook | 189 | — | — | — | 12 kg | — | Very Rare | — | — |
+| OW Core Rulebook | 202 | — | — | — | 12 kg | — | Very Rare | — | — |
+| DH2 Core Rulebook | 158 | 6d10 E | 12 | Blast (2), Flame, Melta | 12 kg | — | Very Rare | — | — |
+
+### Description
+
+Designed to be manually fixed to their target with mag-adhesives, melta bombs detonate with a charge of intense heat similar in effect to a melta weapon, and are ideal for destroying bulkheads, vehicle hulls and other heavily armoured targets. Imperial melta bombs are roughly domed in shape but heavy and unwieldy and not designed to be thrown. When a melta bomb explodes it deals 6d10 E Damage to anything within two metres with a Penetration of 12. Anything surviving must take an Agility Test or catch on fire.
+
+_Source: DH1 The Inquisitor's Handbook, p. 179_
+
+#### Rogue Trader
+
+Melta bombs are affixed to their target with mag-adhesives designed to quickly adhere to metallic surfaces. They detonate with a powerful shaped charge of intense heat akin to a melta-gun beam, and are ideal for destroying bulkheads, vehicle hulls, and other heavily armoured targets. Melta bombs are typically unwieldy and not designed to be thrown, only placed in contact with their target material to ensure the charge explodes to maximum effect. When a melta bomb explodes it deals 6d10 E Damage to anything within two metres with a Penetration of 12. Anything surviving must take an Agility Test or catch on fire.
+
+_Source: RT Core Rulebook, p. 146_
+
+#### Deathwatch
+
+Melta bombs affix to their target with mag-adhesives designed to quickly adhere to metallic surfaces. They detonate with a powerful shaped charge of intense heat akin to a meltagun beam, and are ideal for destroying dangerous alien relics, vehicle hulls, and other heavily armoured targets. Melta bombs are typically unwieldy and not designed to be thrown, only placed in contact with their target material to ensure the charge explodes to maximum effect. When a melta bomb explodes it deals 6d10 E Damage to anything within 2 metres with a Penetration of 12. Anything surviving must pass an Agility Test or catch on fire.
+
+_Source: DW Core Rulebook, p. 176_
+
+#### Deathwatch
+
+Used to breach ships’ hulls and heavily armoured vehicles and emplacements. Melta bombs are used by attaching them to a wall, hull, or bulkhead where they emit a furious, highintensity melta beam that instantly cuts through even the thickest armour. While they’re not designed as anti-personnel mines, anyone unfortunate enough to be on the other side of a surface that a melta bomb is attached to takes half damage as the melta beam blasts through into the room or compartment. Melta bombs come with an integral timer that can be set for one hour. If the Demolition Test used to set the melta bomb fails by more than four degrees, the bomb immediately discharges, dealing full damage to everyone in its blast radius.
+
+_Source: DW ritesofbattle, p. 138_
+
+#### Black Crusade
+
+Perhaps the most powerful portable explosive in existence, melta-bombs use mango-adhesives to adhere to metallic surfaces where they detonate with a lethal shaped charge of intense heat, similar in effect to a melta weapon. They are ideal for destroying bulkheads, vehicle hulls, and other heavily armoured targets. The common Imperial variety is roughly domed in shape but heavy and unwieldy. Handles on the casing instead allow the user to heft the bomb and slap it into place against the target surface but are impractical to throw (especially should the explosive side be facing the
+
+_Source: BC Core Rulebook, p. 188_
+
+#### Only War
+
+Perhaps the most powerful portable explosive in existence, melta bombs use magna-adhesives to adhere to metallic surfaces where they detonate with a lethal shaped charge of intense heat, similar in effect to a melta weapon. They are ideal for destroying bulkheads, vehicle hulls, and other heavily armoured targets. The common Imperial variety is roughly domed in shape but heavy and unwieldy. Handles on the casing allow the user to heft the bomb and slap it into place against the target surface, but it is not practical to throw (especially should the explosive side be facing the user when it detonates). A melta bomb explodes for 6d10 E Damage, Penetration 12, with a range of two metres and the Flame and Melta Qualities.
+
+_Source: OW Core Rulebook, p. 203_
+
+#### Dark Heresy (2nd ed.)
+
+Melta bombs are unwieldy but extremely powerful explosives that can rip apart even the thickest of tank hulls or bunker walls. Unlike other grenades, they adhere to their target then detonate with a shaped charge blast similar in effect to a melta weapon. Melta bombs cannot be used with launcher weapons and cannot be thrown.
+
+_Source: DH2 Core Rulebook, p. 158_
+
+### Category notes
+
+**Melta Weapons** (DW ritesofbattle, p. 136): Melta weapons fire a beam of ravening heat, formed of gases ignited into a sub-molecular state. This beam can cut through the thickest armour plate, making them useful anti-vehicle weapons.
+
+**Grenades and Explosives** (DH2 Core Rulebook, p. 158): The devices listed in this section are designed to explode violently, releasing shards of deadly metal, obscuring smoke, or other effects designed to smite enemies. Unless stated otherwise, grenades can be thrown or loaded into grenade launchers, while missile rounds can only be loaded into missile launchers.
+
+**Melta Weapons** (DH2 Core Rulebook, p. 156): Melta weapons use intense, short ranged blasts of heat to roast enemies of the Imperium. Most combine highly pressurised gases into an unstable sub-molecular thermal state, forming a focused beam that can turn even tank armour into molten slag. The water vapour in the air is seared away along the path of the shot, creating a distinctive hissing sound as the target melts away.
+
+## Melta-drill
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT Stars of Inequity | 96 | 15 kg | Extremely Rare |
+
+### Description
+
+An ancient and forgotten tool, rediscovered alongside the Delphis Mark II “Prensio” Lifter Armour, the melta-drill is a remarkably efficient, if cumbersome, excavation tool. Its original design was pieced together from fragmented archeotech descriptions of a an attempt to create a melta melee weapon The result is a device capable of continuous, short-ranged melta energy emissions, permanently connected to a hefty, backpack-mounted fuel source. This makes the melta-drill excellent for fast, reasonably safe excavation into all but the hardest of materials. Cogitators built into the handle allow for variations in the dimensions of the emissions, from as small as 10cm to as large as 1 metre in diameter. It can bore into all but the hardest of materials, cutting through at a maximum rate of 1 metre per second. It is safe enough (albeit a bit warm) to move into such an opening after a single Round. However, while quite useful for excavation, the sheer size and weight of the melta-drill makes it difficult to use for any great period of time and quite unwieldy in combat situations. A melta-drill always requires both hands to use. If its wielder has a Strength Bonus of 5 or lower (after any modifications, such as for wearing Lifter Armour), he gains 1 level of Fatigue for every minute of use. When wielded in combat, a melta drill counts as a melee weapon with the following profile; (Melee; 2d10+10 E; Pen 13; Unwieldy). The melta-drill is not truly suited for melee combat, however, and so it imposes a –20 penalty on all Weapon Skill Tests to use it and cannot be used as part of a Multiple Attacks Action.
+
+_Source: RT Stars of Inequity, p. 95_
 
 ## Merchant's Bolt
 
@@ -2158,6 +3121,37 @@ A mess kit contains a combination spoon and fork, knife and collapsible mug, all
 
 _Source: DH1 The Inquisitor's Handbook, p. 183_
 
+## Metal Storm Rounds
+
+| Source | Page | Can Upgrade | Availability | Req | Renown |
+|---|---|---|---|---|---|
+| DW Core Rulebook | 160 | — | — | 15 | – |
+| BC Core Rulebook | 173 | Any Bolt weapon | Very Rare | — | — |
+
+### Description
+
+Metal storm rounds are tipped with proximity triggers, causing them to detonate sooner than standard bolt shells and release their payload of explosive frag before fully penetrating the target. When employed in a bolter with a high rate of fire, they can decimate groups of lightly armoured enemies. Effects: The weapon’s Damage and Penetration are each reduced by 2, but it gains the Blast (2) Quality. Used With: All bolt weapons.
+
+_Source: DW Core Rulebook, p. 160_
+
+#### Black Crusade
+
+Tipped with proximity detonators, these rounds explode after leaving the barrel, spraying out cones of shrapnel and making them ideal for dealing with massed foes or those behind cover. The weapon’s Damage and Penetration are both reduced by 2 but it gains the Blast (2) Quality.
+
+_Source: BC Core Rulebook, p. 174_
+
+## Mezoa-pattern Long-Distance Extendable Retraction Rod
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT Stars of Inequity | 96 | 5 kg | Scarce |
+
+### Description
+
+Amongst those who regularly wander into ancient ruins, time-lost cities, and other barrows of terror, the commonly held belief is that an Explorer would be hard pressed to find a single piece of equipment more useful than the long distance extendable retraction rod. An otherwise nondescript, hard,
+
+_Source: RT Stars of Inequity, p. 95_
+
 ## More Shooty
 
 | Source | Page | Wt | Availability |
@@ -2169,18 +3163,6 @@ _Source: DH1 The Inquisitor's Handbook, p. 183_
 A slightly more complicated firing mechanism and a longer barrel make this weapon’s shots “hit ‘arder.” Increase the weapon’s Damage and Penetration by 1. Upgrades: Any Basic or Heavy ranged weapon.
 
 _Source: RT intothestorm, p. 146_
-
-## Morphia-V
-
-| Source | Page | Cost | Availability |
-|---|---|---|---|
-| DH1 Game Master's Kit | 32 | 550 | Scarce |
-
-### Description
-
-(Instant/–20/Sedative) Widely utilised by Maflian nobles wishing to send their enemies a “warning”—the next time the poison is used it won’t incapacitate, it will kill!
-
-_Source: DH1 Game Master's Kit, p. 32_
 
 ## Navis Prima
 
@@ -2255,6 +3237,18 @@ One of the ancient names given to the skull and cog wheel symbol of the Adeptus 
 
 _Source: DH1 The Inquisitor's Handbook, p. 149_
 
+## Orphean Key
+
+| Source | Page | Wt | Req | Renown |
+|---|---|---|---|---|
+| DW honourthechapter | 137 | 2 kg | 45 | Famed |
+
+### Description
+
+The tech-lore of the Praetors of Orpheus is justly renowned, both for secrets shared with the Machine Cult and knowledge unique to the Chapter. The creation of Orphean Keys is one secret the Chapter has kept to itself, granting the advanced tools only to the most senior Techmarines of their Chapter. An Orphean Key includes all the functions of a common combi-tool, but grants +20 to Tech-use Tests instead of the normal bonuses. It can also serve as an auspex and multikey, functioning as a normal example of such tools. Its most impressive function, however, is the advanced cogitator package which allows it to analyse unknown or malfunctioning technology. An Orphean Key can make Common Lore (Tech) and Forbidden Lore (Archaeotech) Tests to discern the function of technology as if it possessed an Intelligence of 50.
+
+_Source: DW honourthechapter, p. 131 (described under “Orphean Key (Praetors of Orpheus)”)_
+
 ## Parasite Doll
 
 | Source | Page | Cost | Availability |
@@ -2266,6 +3260,18 @@ _Source: DH1 The Inquisitor's Handbook, p. 149_
 Designed to channel a sorcerer or witch’s dark power, these horrible dolls may be created from wax, flesh, clockwork, bio-plasm, debris, or other unsavoury materials. However, they must include within them blood, hair, or other tissue from their user and their intended victim, and may only be used to affect this specific victim. Mind-effecting powers, rituals, and malefic curses may be cast at the doll rather than directly at the victim (who may be kilometres distant from the event), although the victim may resist the effects of any such malefic attack normally. If the user of the doll suffers Psychic Phenomena while attempting to use the doll, the doll is destroyed. If the doll is destroyed while being used to channel a power, the user suffers a powerful psychic backlash, inflicting upon him either the effects of the power he was attempting to channel or 1d5 R Damage (ignoring armour and Toughness Bonus) as appropriate.
 
 _Source: DH1 Disciples of The Dark Gods, p. 120_
+
+## Parasite Removal
+
+| Source | Page | Cost | Availability | Notes |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 107 | 20 | Average | Removes parasites |
+
+### Description
+
+Whether it’s a flea-ridden feudal king or a worm-raddled forest warrior, sooner or later, people on primitive worlds need their parasites removed. Treatments can vary a great deal and may include mysterious methods such as smoke baths, sand scrubs, lice combs, purgatives and other less savoury practices.
+
+_Source: DH1 The Inquisitor's Handbook, p. 107_
 
 ## Pendant of Slaanesh
 
@@ -2349,6 +3355,18 @@ Scintilla’s Arbites make extensive use of magnetic latches and holsters to car
 
 _Source: DH1 Book of Judgement, p. 69_
 
+## Planetary Codex
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT Stars of Inequity | 96 | 4 kg | Rare |
+
+### Description
+
+A somewhat dubious counterpart to the eternally soughtafter charts used by Navigators, Planetary Codices are archeotech data remnants, left over from the Dark Age of Technology. While appearing unremarkable to the eyes of the unenlightened, in the hands of one able to identify them, a Planetary Codex is a priceless data storage device, capable of providing a near limitless wealth of information about a single, specific planet. Accessing this data, however, is an art unto itself, and the Codices seem to have an almost malicious tendency to mislead those unfit to delve into their secrets. A successful Arduous (–40) Tech-Use Test can provide access to this data, including (at the GM’s discretion): a full planetary map, a list of common animal and plant species, a list of valuable resources and their quantities, a description of any Xenos activity on the planet and the location of said activity, the planet’s historical use by the Imperium of Man, and anything else the GM deems appropriate. If the Tech-Use Test is failed, the GM should feel free to leave out or even falsify some of the information given by the Codex. Having the Forbidden Lore (Archeotech) Skill reduces the difficulty of this Test to Difficult (–10). Each Codex covers only a single planet, and is about the size of a standard dataslate.
+
+_Source: RT Stars of Inequity, p. 95_
+
 ## Ploin Juice
 
 | Source | Page | Wt | Cost | Availability |
@@ -2372,6 +3390,30 @@ _Source: RT intothestorm, p. 135_
 
 - † Cost is for a single round, bottle or tube. (DH1 The Inquisitor's Handbook, p. 166)
 
+## Portable Gravity Adjustment Panels
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT Stars of Inequity | 96 | 50kg (or heavier) | Average |
+
+### Description
+
+Using technology similar to the potent gravity generators present on voidships throughout the Imperium, portable gravity adjustment panels allow for limited control of the forces of gravity within a chosen area. Their original purpose is unknown, but they have been adapted to an extraordinary variety of uses, including specimen entrapment, criminal imprisonment, transportation of sensitive substances, and even combat. Though their sheer weight limits their usefulness in more delicate or time-sensitive situations, the sheer array of possibilities afforded by devices make them popular for countless different uses across the Koronus Expanse. Each panel affects a 1 metre by 1 metre square of space that extends 10 meters above the panel, and can be remotely activated to manipulate gravity within the zone to anywhere between 0.1 and 10x standard Terra gravity. A single remote can be keyed to affect either a single panel, or up to ten panels at the same time. Once activated, a panel requires one full Round to activate, and creates an audible whining noise as it measures and adjusts itself to the ambient gravity force.
+
+_Source: RT Stars of Inequity, p. 96_
+
+## Porter
+
+| Source | Page | Cost | Availability | Notes |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 107 | 10* | Plentiful | Carries gear |
+
+### Description
+
+Hired from the local populace, often for little more than the price of a meal, porters can carry an unfeasibly large amount of goods and equipment upon their shoulders.
+
+_Source: DH1 The Inquisitor's Handbook, p. 107_
+
 ## Positional Relay
 
 | Source | Page | Wt | Availability |
@@ -2383,6 +3425,18 @@ _Source: RT intothestorm, p. 135_
 The Tau use these bulky devices to transmit sensitive information to and from warzones. Using a heavily encrypted tight burst radio signal, an operator can relay vital intelligence to reserve forces from deep within a fire zone or other hot spot. The encryption protocols and narrow signal combine to make listening in or tapping the radio signals very difficult. The positional relay acts as a long-range vox, allowing Explorers equipped with them to communicate by voice at a distance of up to 10km. Due to the complex nature and security of the relay, any attempt to subvert the signal or use a vox thief to listen in suffers a –30 penalty.
 
 _Source: RT taucharacterguide, p. 28_
+
+## Powder Bomb
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 105 | 1.5 kg | 17 | Uncommon |
+
+### Description
+
+Created by the death cults of Fervious, an ignited powder bomb unleashes a white powder throughout a 30-metre radius. The powder reduces visibility and the pollens used to make the powder are toxic to humans. Inhaling the powder is rarely lethal. However, it will inflame the eyes, nose and throat, and induces serious nausea, all of which takes a good few hours to clear. The cloud of powder disperses at a rate appropriate to the environmental conditions. A strong wind clears the area in 1 Round. Indoors, the powder settles after 2d10 Rounds. Powder bombs are Thrown weapons with a Range of 10m and have the Smoke quality. Those caught within the blast must Test Toughness or gain one level of Fatigue.
+
+_Source: DH1 The Inquisitor's Handbook, p. 104 (described under “Powder Bombs, Fervious”)_
 
 ## Praetorian
 
@@ -2407,6 +3461,18 @@ _Source: DH1 The Inquisitor's Handbook, p. 142 (described under “Praetorian Ba
 In the worlds of shadow operations, commerce negotiations, and Inquisition business, it is often desirable to ensure that one’s conversations cannot be overheard. Establishments that cater to an elite clientele who wish to remain anonymous will sometimes include a field generator of this type around select tables. It is briefcase-sized device that projects a field up to 5 metres in radius. From the opposite side, the field has the same visual effect as looking through heavily frosted glass: shapes might be distinguishable, but very little else. The field is completely impervious to sound, vox-, and pict-casting of any sort.
 
 _Source: DH1 The Radical's Handbook, p. 158_
+
+## Protean Laurel
+
+| Source | Page | Wt | Req | Renown |
+|---|---|---|---|---|
+| DW emperorschosen | 72 | 1 kg | 45 | Famed |
+
+### Description
+
+A simple wreath of laurel leaves, wrought from wafer thin leaves of refined adamantium to render it all but invulnerable to rigours of the field of war, the Protean Laurel is a headpiece designed to be fitted about the crown of most marks of Adeptus Astartes power armour helms. The laurel was presented to Brother Proteus upon the occasion of his second departure to stand the Long Watch, recognising the work he had put into laying the foundations of the reconstituted Ultramarines 1st Company. Though the task was only just begun when the Master of the Ultramarines released Brother Proteus to rejoin the ranks of the Deathwatch, the aid he had provided would prove vital. It was Marneus Calgar himself who bestowed the Protean Laurel upon the warrior’s head, making it a powerful relic for the Ultramarines and the Deathwatch both. Since the loss of the Lux Veritatis, around a dozen Battle-Brothers of the Deathwatch have shared that honour, ensuring the legacy of honour and the link between the two Chapters continues beyond the death of the original owner. At the conclusion of a mission in which a Battle-Brother requisitioned the Protean Laurel, that Battle-Brother reduces his total number of Insanity Points by the amount of Renown he earned during that mission. Unlike spending time and XP to remove Insanity Points as described on page 282 of the DEATHWATCH Core Rulebook, the reduction in Insanity Points provided by the Protean Laurel can remove degrees of madness and thereby reduce the Battle-Brother’s Primarch’s Curse accordingly. In addition, so long as a Battle-Brother bearing the Protean Laurel is filling a Defensive Role in an active Heroic Legacy he can, once per session, reduce the number of Insanity Points he gains from a single source by a number equal to his Willpower Bonus, to a minimum of zero.
+
+_Source: DW emperorschosen, p. 73_
 
 ## Provenanced Curio
 
@@ -2462,6 +3528,25 @@ _Source: DH1 The Lathe Worlds, p. 71_
 
 - †See item entry for additional rules. (DH1 The Lathe Worlds, p. 71)
 
+## Psychic Hood
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| BC Core Rulebook | 189 | 2 kg | Extremely Rare |
+| OW Hammer of The Emperor | 125 | 2 kg | Extremely Rare |
+
+### Description
+
+Psychic Hoods are ancient and arcane devices that allow a psyker protection against psychic attacks through networks of psychically-attuned crystals woven into the material surrounding the wearer’s cranium. They are primarily integrated into Power or Terminator armour, though some are worn simply as a helmet or elaborate headdress. A Heretic wearing one may spend his Reaction to attempt to nullify a power used by another psyker within a range in meters equal to the character’s Willpower, said Reaction to be announced before the other psyker has made his Focus Power roll. The wearer first makes a Focus Power (Willpower) Test, with every Degree of Success imposing a –10 penalty on the enemy’s Focus Power Test. Alternatively the wearer may try to nullify a power that affects him directly, no matter the range. He makes the same test as before, and if successful is unaffected by the power but other targets or areas are affected as normal by the power. Note that a nullification test may trigger psychic phenomena based on the Psychic Strength as normal. The hood also grants the wearer a +5 bonus to all Focus Power Tests, including nullification attempts as described above.
+
+_Source: BC Core Rulebook, p. 189_
+
+#### Only War
+
+Psychic hoods are arcane devices that augment the powers of a psyker. Constructed of rare psy-conductive materials, the psy-lattice frame of a psychic hood must connect to the wearer’s cranium at numerous points, and is often subdermally anchored for greatest effect. A character wearing a psychic hood may spend his Reaction to attempt to nullify another psyker’s use of a power, as long as the opposing psyker is within a number of metres equal to the character’s Willpower Characteristic. Before the other psyker makes his Focus Power Roll, the character may spend his Reaction to make a Focus Power (Willpower) Test. Each Degree of Success he scores imposes a –10 penalty on the opposing psyker’s own Focus Power Test. The psyker may choose the psychic strength at which he makes this Test, which can result in Psychic Phenomena, as usual. Additionally, a psychic hood grants the wearer a +5 bonus to all Focus Power Tests, including nullification attempts. A psychic hood cannot be used by, and provides no benefits to, a character who is not a psyker.
+
+_Source: OW Hammer of The Emperor, p. 125_
+
 ## Pulse Accelerator
 
 | Source | Page | Wt | Availability |
@@ -2473,6 +3558,18 @@ _Source: DH1 The Lathe Worlds, p. 71_
 This device can be attached to any standard Pulse weapon (carbine, pistol, or rifle). It creates a powerful induction field accelerating the pulse charge to extremely high levels. The end result of this is increased range on an already longranged weapon. A pulse weapon equipped with a pulse accelerator increases its Range by half.
 
 _Source: RT taucharacterguide, p. 28_
+
+## Purified Plasma
+
+| Source | Page | Can Upgrade | Availability |
+|---|---|---|---|
+| BC Core Rulebook | 173 | Any Plasma weapon | Very Rare |
+
+### Description
+
+With experience and the right equipment an armourer can create a more pure mix of plasma for plasma weapons mitigating their reputation of constantly overheating. The weapon loses the Overheating Special Quality.
+
+_Source: BC Core Rulebook, p. 174_
 
 ## Q'Sal Crystal Spire
 
@@ -2486,6 +3583,18 @@ No more than a metre high, a Q’Sal Crystal Spire consists of a pointed shard o
 
 _Source: BC Tome of Fate, p. 42_
 
+## Ran-Thawll's Gaze
+
+| Source | Page | Wt | Req | Renown |
+|---|---|---|---|---|
+| DW honourthechapter | 137 | 1 kg | 30 | Famed |
+
+### Description
+
+The Omega Vault yielded up this unique auspex upon the arrival of a Battle-Brother of the Mentors Chapter to Watch- Fortress Erioch several centuries ago. The warrior is said to have simply approached the opening doors and taken the relic as if he had been expecting it, although this may be simply another legend surrounding his secretive Chapter. Regardless of the truth of the matter, Ran-Thawll’s Gaze is a highly advanced auspex with several unique functionalities. It grants the normal bonuses to Awareness Tests, but extends its detection range out to a kilometre without penalty. Furthermore, materials that normally inhibit or block auspex scans do not restrict Ran-Thawll’s Gaze. In addition, no Tech-Use Test is required to set the auspex to scan for unusual readings.
+
+_Source: DW honourthechapter, p. 132 (described under “Ran-thawll’s Gaze (Mentors)”)_
+
 ## Rapturous Standard
 
 | Source | Page | Wt | Availability |
@@ -2498,6 +3607,18 @@ Infused with the essence of thousands of followers of Slaanesh who died in bliss
 
 _Source: BC Tome of Excess, p. 41_
 
+## Record of Oblivion
+
+| Source | Page | Wt | Req | Renown |
+|---|---|---|---|---|
+| DW honourthechapter | 137 | 2 kg | 15 | Distinguished |
+
+### Description
+
+The monastic Guardians of the Covenant have kept many records of secrets long lost to the rest of the Imperium. Among the archives and data-stacks of the Chapter is a massive data-tome containing a record of other civilisations brought down by the Imperium’s might. These writings on now-extinct xenos races and long-defunct renegade sects are now their only remnant, a source of immense satisfaction to the Space Marines who were the key instrument of their demise. Limited selections are occasionally transcribed from the tome and given to Battle-Brothers about to serve with the Deathwatch in the Jericho Reach, as a token of the great service they are summoned to perform. Possession of a Record of Oblivion is a great comfort to a Battle-Brother in the hellish warzones where he must battle, reminding him of what folly it is to assume anything but the inexorable triumph of Mankind. The bearer of this Relic may re-roll any failed Willpower Test.
+
+_Source: DW honourthechapter, p. 132 (described under “Record of Oblivion (Guardians of the Covenant)”)_
+
 ## Red Light
 
 | Source | Page | Wt | Availability |
@@ -2509,6 +3630,18 @@ _Source: BC Tome of Excess, p. 41_
 Though this Kustom Bit is little more than a small red light bulb, Orks swear it improves a weapon’s accuracy. This upgrade functions as a Red-Dot Laser Sight (ROGUE TRADER page 134). Upgrades: Any ranged weapon.
 
 _Source: RT intothestorm, p. 146_
+
+## Reliquary of Spite
+
+| Source | Page | Wt | Req | Renown |
+|---|---|---|---|---|
+| DW honourthechapter | 137 | 7 kg | 30 | Famed |
+
+### Description
+
+The great heroes of the Sons of Medusa are often as much metal as flesh, having taken on the cold purity of the machine. When a renowned Battle-Brother replaces some of his remaining flesh with unflinching steel, the offending body part is encased in adamantium, forever preserved against decay and weakness. These Reliquaries are granted to Battle- Brothers to stoke their hatred of infirmity, and to strengthen their will against the failings of flesh. The bearer of a Reliquary of Spite gains a bonus to Toughness Tests equal to twice his Willpower Bonus, In addition, the bearer can spend a Fate Point to ignore Stunning, Fatigue and Critical Effects (excluding limb loss and death) for 1d5 Rounds.
+
+_Source: DW honourthechapter, p. 133 (described under “Reliquary of Spite (Sons of Medusa)”)_
 
 ## Remembrance Shield
 
@@ -2533,6 +3666,30 @@ _Source: DW ritesofbattle, p. 161_
 One of a number of patterns used throughout the Calixis Sector, the Remidium-pattern servitor is known for its reliability and steady hands (such as they are). Often used when true medical staff are absent, the Remidium can perform numerous common procedures, including basic cybernetic implantation.
 
 _Source: DH1 The Lathe Worlds, p. 68 (described under “Remidium-Pattern Medicae Servitor”)_
+
+## Resusatrix (Single Use)
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 132 | — | 200 | Rare |
+
+### Description
+
+A medicae device intended to speed and aid the healing process. The resusatrix takes the shape of an upright tube-chamber in which the subject is placed and hooked up to sedation, drug-regulation and life-support systems, suspended in a thick curative solution of fluids, antinecrotics and proteins. Thanks to the level of sophisticated technoarcana required in their construction and maintenance, these chambers are often confined to the medicae facilities found on hive worlds and other tech-advanced locales, although some noble houses, ship’s captains and guilds are resourced enough to have their own. The chamber halves the length of time normally taken to heal Wounds naturally. It also prevents infection and adds a +10 bonus to Toughness Tests to overcome the effects of most poisons and diseases. In the case of serious injuries, surgery and other attention may still be needed as appropriate. While in the chamber, the character may do nothing but float in a drugged sleep. The various bio-auguries fitted to the chamber also count as a medical auspex and grant +20 bonus to Medicae Tests to diagnose the patient. The chamber may only be operated successfully by a character possessing both the Medicae and Tech-Use skills.
+
+_Source: DH1 The Inquisitor's Handbook, p. 132 (described under “The Resusatrix Chamber”)_
+
+## Resusatrix Chamber
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 132 | 200 kg | 7,500 | Rare |
+
+### Description
+
+A medicae device intended to speed and aid the healing process. The resusatrix takes the shape of an upright tube-chamber in which the subject is placed and hooked up to sedation, drug-regulation and life-support systems, suspended in a thick curative solution of fluids, antinecrotics and proteins. Thanks to the level of sophisticated technoarcana required in their construction and maintenance, these chambers are often confined to the medicae facilities found on hive worlds and other tech-advanced locales, although some noble houses, ship’s captains and guilds are resourced enough to have their own. The chamber halves the length of time normally taken to heal Wounds naturally. It also prevents infection and adds a +10 bonus to Toughness Tests to overcome the effects of most poisons and diseases. In the case of serious injuries, surgery and other attention may still be needed as appropriate. While in the chamber, the character may do nothing but float in a drugged sleep. The various bio-auguries fitted to the chamber also count as a medical auspex and grant +20 bonus to Medicae Tests to diagnose the patient. The chamber may only be operated successfully by a character possessing both the Medicae and Tech-Use skills.
+
+_Source: DH1 The Inquisitor's Handbook, p. 132 (described under “The Resusatrix Chamber”)_
 
 ## Ritual Kit
 
@@ -2582,6 +3739,18 @@ Including several elegantly wrought lock picks, sound amplification and nullific
 
 _Source: RT faithandcoin, p. 101_
 
+## Sanctifying A Weapon
+
+| Source | Page | Cost |
+|---|---|---|
+| DH1 Blood of Martyrs | 127 | 500 |
+
+### Description
+
+This ritual combines the baptism and blessing of a melee weapon of Good or better quality craftsmanship with an extended series of prayers and similar rites. The result is a weapon or ammunition capable of harming daemons and denizens of the warp. Thus, the damage caused by these weapons is considered “Holy”, and has certain effects on some Daemonic and warp entities (as will be noted in their description). With ranged weapons, one doesn’t sanctify the weapon itself, but the ammunition it uses. This can be done for Bolt Weapons, Flamers, and Solid Projectile Weapons. The result is the same as for a Sanctified Melee Weapon. Each performance of this service sanctif ies a single reload worth of ammunition. This process can only be accomplished by high-ranking members of the Ecclesiarchy (a Rank 6 or higher Cleric). Material Cost Availability Difficulty
+
+_Source: DH1 Blood of Martyrs, p. 127_
+
 ## Sandbags
 
 | Source | Page | Wt | Cost | Availability |
@@ -2617,6 +3786,18 @@ _Source: DH1 The Lathe Worlds, p. 66_
 This scroll is a long roll of human skin carefully inked with the names of Daemons, words of dark power, and other dread secrets that would burn a lesser mind to ash. The Heretic might loot this from the corpse of Nereus or stumble across it in his tower, as if by fate. This is a Psy Focus. Further, when a Heretic with a Scroll of Unutterable Names uses a Psychic Power that causes Damage, he increases the Damage that each hit it causes inflicts by his Corruption Bonus.
 
 _Source: BC Binding Contacts, p. 16_
+
+## Seal of Achilus
+
+| Source | Page | Req | Renown |
+|---|---|---|---|
+| DW outerreach | 36 | 15 | Distinguished |
+
+### Description
+
+Warmaster Tiber Achilus, for whom the Achilus Crusade is named, was the father of the great Imperial invasion of the Jericho Reach and the military mind behind its opening moves. When he disappeared, presumed dead during a Warp transit in 786.M41, the crusade wept for their fallen leader and a great blow was struck against the morale of the Imperial forces. Though since that time the crusade has fought on and countless more Imperial soldiers have fallen in its name, the ghost of the old warmaster still lingers, his memory strong among those who knew him and those that served him loyally. Relics of the old warmaster can be found throughout the Imperial armies, from his personal banners still held aloft by the Imperial Guard regiments of the Calixis Sector to the sacred weapons of his office, which now reside with the new Warmaster Solomon Tetrarchus. The Deathwatch too has its relics of the old man, among them a signet ring, gifted to the Deathwatch and then given to the Dead Cabal to mark the meeting of the first elements of the crusade with the Dead Stations after their long vigil alone among the worlds of the Reach. Known as the Seal of Achilus, it was an honour given to the stewards of the Deathwatch, who were present to meet the first scouts of the crusade as they emerged from the Warp Gate. The ingenious tech-adepts of Watch Fortress Erioch crafted a silver, left-handed gauntlet around the signet, its intricate engravings now embedded in the knuckle of the middle finger. Though even Tiber Achilus was not privy to the secrets of the Dead Cabal or the Dark Pattern, he welcomed the presence of the Deathwatch as a sign of the lasting presence of the Imperium and a good omen of the success of the Crusade. The gauntlet, now known as the Seal of Achilus, allows the Dead Cabal rights within the Crusade and over its subjects, and even though Tiber Achilus is gone and Tetrarchus has no official links with the Dead Cabal, many commanders and planetary governors will recognise and respect the seal, allowing the Battle-Brothers that bear it special consideration for the favour the old warmaster must have shown them. The Seal of Achilus is usually only entrusted to a Battle-Brother if the Dead Cabal believes he will need to use it to gain aid from crusade forces to complete his mission. It can be used by the Battle-Brother to potentially make any member of the crusade act more favourably towards him and even offer aid they would not normally release, not even to the Deathwatch. When the Battle- Brother shows the seal to a member of the Achilus Crusade, the GM should roll a dice: on a score of 1-7 the NPC recognises the gold disc and respect its power, while on an 8-0 they either do not know its significance or have no loyalty to the old man. The GM can dispense with the roll if it is obvious the NPC would respect the power of Achilus (such as offices in his old regiments or from his staff) or if it is obvious the NPC would not (such as those in Tetrarchus’ inner circle or those who had extreme differences with Achilus, like Lord Ebongrave). If the seal works, the Battle- Brother’s Fellowship tests and Fellowship-based Skill Tests are never harder than Challenging (+0) with that NPC, and the PCs will receive at least twice the normal amount of support from the NPC or support they would not normally have received (extra troops, information, supplies) as determined by the GM.
+
+_Source: DW outerreach, p. 37_
 
 ## Selenite Void Suit
 
@@ -2797,6 +3978,18 @@ _No description in source._
 
 **† Armour:** (DH1 Ascension, p. 207): Gem-studded aspect armour (AP 7). Weapons: Avenger Shuriken Catapult (80m; S/3/10, 1d10+4 R; Pen 4, Clip 30, Reload Full; Reliable, Tearing) and one of the Diresword The diresword is both a weapon and a symbol of the rank and authority of a Dire Avenger Exarch. These wraithbone swords have a small spirit-stone embedded near in the blade near the hilt. When the weapon strikes an enemy, the stone sears their mind as the blade cuts their flesh. When the diresword deals damage to an opponent, that opponent must make a Challenging (+0) Willpower Test or take an additional 2d10 wounds, ignoring armour or Toughness. This weapon is always Best Quality, granting a +10 bonus to the weilder’s Weapon Skill and +1 damage (already included in the weapon’s profile). This weapon is immune to the effects of Power Fields. Shimmershield The eldar shimmershield is a small, innocuous wraithbone device worn on the arm. Used by Exarchs of the eldar Dire Avengers, this device is able to project a shimmering shield around both the individual wearing it, and any nearby, protecting them from both projectile weapons and psychic attacks. The shimmershield works in the same manner as a Field (see page 144) with several exceptions. The first is that due to the astonishing craftsmanship of the eldar, it does not overload. The field is projected over a circular area with a five metre radius, and provides its field save to everyone within it. The field only provides protection against shooting attacks and damage dealing psychic attacks originating outside the field. The Shimmershield has a protection rating of 30 and weighs 1.7 kg. †† following: Additional Avenger Shuriken Catapult, Powersword (1d10+8 E; Pen 5, Balanced, Powerfield) and Shimmershield (See above and page 210), or Diresword (see above and page 210). Bladestorm and Defend: During combat, the Dire Avenger Exarch may perform the following tactics as a Free Action. Each tactic benefits the Dire Avenger Exarch plus a number of Dire Avenger allies equal to twice his Intelligence Bonus. Each tactic may only be performed once per combat. • Bladestorm: Sensing weakness, the Dire Avenger Exarch orders his troops to disregard their usual calm reserve, and pour a hail of shuriken on their enemies. Until the beginning of the Dire Avenger Exarch’s next turn, any affected Dire Avengers firing their shuriken catapults or shuriken pistols on semi-automatic or full automatic who roll a successful Ballistic Skill Test add an additional two successes onto the total. • Defend: The Dire Avenger Exarch orders his troops to counter an enemy charge with swift, harassing strikes in close combat. Until the beginning of the Dire Avenger Exarch’s next turn, anyone who wants to attack an affected Dire Avenger in close combat suffers a –25 penalty to their Weapon Skill. † Dire Avenger Exarchs do not suffer penalties to Concealment and Silent Move when wearing their armour. †† Dire Avenger Exarchs may fire a Shuriken Catapult onehanded and only suffer a –10 penalty to their Ballistic Skill Tests.
 
+## Shroud of Yrnax
+
+| Source | Page | Wt | Req | Renown |
+|---|---|---|---|---|
+| DW honourthechapter | 137 | 5 kg | 35 | Hero |
+
+### Description
+
+This back banner is made from the remnants of a campaign standard from a joint effort by the Doom Eagles and the Deathwatch to put down a xenos-worshipping cult that had taken over the world of Yrnax. The cult’s mad fanaticism meant the world was only reclaimed when every last inhabitant had been gunned down. The banner, torn and damaged in a desperate attack in the latter stages of the campaign, stands as a potent symbol of the lengths to which the Adeptus Astartes must sometimes go, and the grim prices that must be paid. The Shroud of Yrnax is an Astartes back banner. The bearer may gain the normal effects of a back banner even if he is not the Kill-team leader. If he is the Kill-team leader, he restores Cohesion equal to his Willpower Bonus each time he spends a Fate Point for Cohesion, instead of the normal effects.
+
+_Source: DW honourthechapter, p. 134 (described under “Shroud of Yrnax (Doom Eagles)”)_
+
 ## Shuriken Catapult
 
 | Source | Page | Cost | Availability |
@@ -2837,6 +4030,42 @@ When the Hive Sibellus Magistratum needs to disperse crowds of rioters or bellig
 
 _Source: DH1 Book of Judgement, p. 76_
 
+## Skeleton Key
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 105 | 0.1 kg | 24 | Rare |
+
+### Description
+
+On feudal worlds, the locks of many castles (and sometimes whole towns) have been designed so that one master key, known as the skeleton key, can open them. Given that most primitive locks operate on the same basic mechanism, those who wish easy ingress often keep a collection of such keys on hand.
+
+_Source: DH1 The Inquisitor's Handbook, p. 104_
+
+## Skem Net
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 105 | 3 kg | 85 | Rare |
+
+### Description
+
+A skem net is made from strips of plant stem harvested from the poisonous skem plant. A typical net is usually six metres square. The stem of the skem plant is notoriously hardy and so the net can actually be packed up quite tight, to about the size of a man’s balled fist. On Volonx, hunters launch the net with the aid of an arrow. The net is coated in skem poison that causes anyone unfortunate enough to be caught in it to be sent into anaphylactic shock unless the antidote is administered within ten minutes. This also means that the owner of the net must always use gloves and avoid skin contact when repacking it. Use the Toxic and Snare rules when the net is deployed.
+
+_Source: DH1 The Inquisitor's Handbook, p. 104 (described under “Skem Net, Volonx”)_
+
+## Skull Mask of Ang'grath
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| BC Tome of Blood | 46 | 2 kg | Near Unique |
+
+### Description
+
+Rumoured to be modelled after the horrific visage of the Lord of all Bloodthirsters, a Skull Mask of Ang’grath is a rare and arcane device of ancient and terrible power. Hideous to behold, each appears to grant the wearer some of Ang’grath’s skill in combat, turning the wearer into a veritable maelstrom of death. A Heretic with a Skull Mask of Ang’grath gains the Fear (2) Trait, or increases the level of Fear caused by a character that already has a Fear rating by one. It also grants the Battle Rage Talent and the Unnatural Weapon Skill (4) Trait. A Skull Mask of Ang’grath must rest on flesh and so cannot be worn with a helmet, and only functions when a character with the Mark of Khorne wears it.
+
+_Source: BC Tome of Blood, p. 46_
+
 ## Skull of Brantor
 
 | Source | Page | Wt | Req | Renown |
@@ -2852,6 +4081,90 @@ _Source: DW ritesofbattle, p. 162_
 ### Table notes
 
 - *Weight only applies if anti-grav unit is disabled. (DW ritesofbattle, p. 161)
+
+## Skull Totem
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| BC Tome of Blood | 46 | 5 kg | Very Rare |
+
+### Description
+
+Skull Totems are the works of dedicated blood-cults across the Vortex, usually created under the express instructions of a Khornate warlord or champion. They consist of skulls mounted around a thick brass rod, with each skull once belonging to an important or worthy warrior the champion slew. Runes of power are etched in blood across each skull, and the otherworldly power of the Skull Totem drives the warlord’s followers into the thickest of fighting. Most Skull Totems no longer belong to their original masters—some may have even had their own skull added to the totem—but they remain highly sought after from those looking to command Khorne’s legions. A Skull Totem is an icon and must either be carried in one hand, or affixed to a suitable backpack. When held aloft, the wearer and all those dedicated to Khorne that can see the totem may add their Willpower Bonus to their Charge Move, and gain a further +10 to Weapon Skill Tests when making a Charge Action. A Skull Totem only functions when a character dedicated to Khorne carries it.
+
+_Source: BC Tome of Blood, p. 46_
+
+## Sleep Dust
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 105 | 0.5 kg | 100 | Rare |
+
+### Description
+
+Harvested on Zillman’s Domain, the apothecaries found that crushing the seeds of an innocuous red and black flowered plant created a potent soporific powder. Inhaling the dust would drop a full-grown human in a matter of minutes and allow them to sleep dreamlessly for hours. Apart from feeling slightly drowsy for another couple hours afterwards, there are no other short- or long-term effects. The powder is tasteless and is often administered by being stirred into food. Inhaling or ingesting sleep dust forces a character to make a Difficult (–10) Toughness Test or 1d10 minutes later fall into a deep sleep for 1d5–TB hours.
+
+_Source: DH1 The Inquisitor's Handbook, p. 104 (described under “Sleep Dust, Zillman’s Domain”)_
+
+## Smoke Flare
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 105 | 0.4 kg | 12 | Scarce |
+
+### Description
+
+Fedrid smoke flares are made from the hollowed-out spines of a native cactus-like plant. The spines are filled with white cotton that, when lit, gives off a high yield of thick black, acrid smoke over an area of up to 40 metres. The smoke disperses at a rate appropriate to the environmental conditions. A strong wind clears the area in 1d5 Rounds; indoors, the smoke clears after 2d10 minutes.
+
+_Source: DH1 The Inquisitor's Handbook, p. 105 (described under “Smoke Flares, Fedrid”)_
+
+## Smoke Shell
+
+| Source | Page | Availability |
+|---|---|---|
+| OW Core Rulebook | 195 | Rare |
+
+### Description
+
+While most Imperial vehicles are equipped with short range smoke launchers, sometimes a tank commander wishes to shut down visibility some distance away from the vehicle. For such circumstances, these shells, loaded with thermal smoke and electromagnetic chaff, are ideal for eliminating visibility within a region for several minutes. Effects: Smoke shells do no Damage. Instead, their dense smoke blocks all natural, thermographic, and electronic visual devices within a 10-metre radius hemisphere for up to 10 Rounds. This duration is subject to the Game Master’s judgement based upon weather conditions.
+
+_Source: OW Core Rulebook, p. 195_
+
+## Soul Mask
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 105 | 1 kg | 200 | Scarce |
+
+### Description
+
+These ornate, bizarre and often frightening masks are employed by the native hunters of Fedrid as a sinister form of defence. Soaked in the blood of beasts (and some say ritually murdered rivals), these outsized masks are worn on the back with the common belief that the trapped soul within will flinch with anticipation if danger stalks up behind the wearer. Unsurprisingly these macabre items of “primitive art” grace the walls of many a private study on Scintilla and elsewhere and fetch high prices. The stories of strange hauntings, bloody histories and native curses clinging to such masks only adds to the frisson of owning one for some.
+
+_Source: DH1 The Inquisitor's Handbook, p. 105 (described under “Fedrid Soul Mask”)_
+
+## Sour Mud
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 105 | 3 kg | 45 | Uncommon |
+
+### Description
+
+The substance known as sour mud is found on the beds of dormant tar pits on the feral world Endrite. It is used by shamans and witch doctors for healing and can be used in poultices, placed directly onto a wound to staunch bleeding or even diluted with hot water and ingested to reduce fevers— although it is said to taste foul! Studies show the putty-like substance is rich in minerals and contains strong anti-bacterial agents. Rumours abound of an interested corporation wishing to build a large industrial complex on the tar pits to harvest and export the substance off-world. A medic using sour mud gains a +10 bonus on Medicae Tests when treating diseases and fevers and may use the substance to stop Blood Loss as a Full Action.
+
+_Source: DH1 The Inquisitor's Handbook, p. 105 (described under “Sour Mud, Endrite”)_
+
+## Spark Rocks (2)
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 105 | 1 kg | 2 | Common |
+
+### Description
+
+Spark rocks are small white crystals that work like flint and steel. Striking the rocks together creates sparks. Creating the sparks over tinder, such as animal hair, wood shavings or dried dung, makes a flame that can be nursed into a campfire or used to light a torch. Spark rocks can even be used when wet. It is best not to store the rocks together as even the slightest contract can produce sparks. Inexperienced users have been known to set their packs alight by keeping two or more spark rocks in the same bag.
+
+_Source: DH1 The Inquisitor's Handbook, p. 105 (described under “Spark Rocks”)_
 
 ## Sparky Knobz
 
@@ -2901,6 +4214,18 @@ The weapon is covered in spikes, sharp protrusions, and additional blades. A ran
 
 _Source: RT intothestorm, p. 146_
 
+## Spine Pick
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 105 | 1 kg | 25 | Uncommon |
+
+### Description
+
+Spine picks are useful tools created from the tough spikes that protrude from the hide of the Gar-keeler, a giant porcupine-like creature that inhabits the jungles of the frontier world Faldon Kise in the Malfian sub-sector. Once the creature is slaughtered and its spines removed, the base of the spines are bevelled into a crude handle, leaving the sharp spike tip in place. The pick can be used as a basic, improvised weapon. However, its primary role is that of a climbing aid. A spine pick grants a +10 bonus on all Climb Tests.
+
+_Source: DH1 The Inquisitor's Handbook, p. 105 (described under “Spine Pick, Faldon Kise”)_
+
 ## Spirit Stone
 
 | Source | Page | Wt | Availability |
@@ -2932,6 +4257,18 @@ Reserved only for elite forces, these archeotech miracles contain sophisticated 
 
 _Source: OW Hammer of The Emperor, p. 123_
 
+## Stalker Bolt Rounds
+
+| Source | Page | Can Upgrade | Availability |
+|---|---|---|---|
+| BC Core Rulebook | 173 | Any Bolt weapon | Very Rare |
+
+### Description
+
+Designed for sniping these rounds make a bolt weapon almost completely silent as the round exits the weapon with only a hushed hiss. Awareness Tests to hear shots made with stalker rounds suffer an additional –30 penalty and can only be attempted within 30 metres of the firer. However, reduce this weapon’s Damage by 2.
+
+_Source: BC Core Rulebook, p. 174_
+
 ## Stasis Cage
 
 | Source | Page | Wt | Availability |
@@ -2943,6 +4280,30 @@ _Source: OW Hammer of The Emperor, p. 123_
 The Stasis Cage is a fast and portable method of holding xenos creatures for further study. Consecrated for use during one of the many Askellian Purgation Wars against a now-forgotten alien race, many still exist for use by Inquisitors of the Ordo Xenos, elite bounty hunters, and Faceless Trade hunters. A Stasis Cage generates a field large enough to hold anything with a Size trait of 7 or lower that does not possess the Incorporeal trait for five hours (if using the battery pack), or indefinitely if
 
 _Source: DH2 Enemies Without, p. 46_
+
+## Stink Bomb
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 105 | 1 kg | 6 | Common |
+
+### Description
+
+These are used on a variety of primitive worlds, although the most renowned are those from the planet of Munsk. Created by collecting the faeces of a large worm-like creature, the excrement is then mixed with virulent pollen from the yellowpetalled plant known locally as the “dung-bloom” for its distinctive odour. The mixture is then balled up and encased in a dried mud shell. Once the fragile mud-shell is cracked an intolerable stench is released (an eight metre diameter per bomb). Most humans will not be able to stand the odour and must vacate the area or experience severe nausea and even loss of consciousness if they suffer prolonged exposure. Anyone exposed to a stink bomb must succeed on a Toughness Test each Round or gain one level of Fatigue.
+
+_Source: DH1 The Inquisitor's Handbook, p. 105_
+
+## Stone God of Rheelas
+
+| Source | Page | Req | Renown |
+|---|---|---|---|
+| DW outerreach | 36 | 15 | Distinguished |
+
+### Description
+
+The world of Rheelas is one of those quarantined by Lord Ebongrave for suspicion of Tau seditionists. Once a thriving mining world, it has since fallen into ruin, its great floating cities and orbital platforms filled with starving citizens, punished by the paranoia of the commander of the Canis Salient. Before it fell on dark times, Rheelas was of interest to the Dead Cabal for the alien ruins which were rumoured to exist deep within its wastes. A volatile and volcanic world, the tectonic plates of Rheelas are always in constant and brutal motion, its continents literally reshaping themselves every year as they crash and collide into each other. The Dead Cabal was initially interested in the world because of its place in the Dark Pattern. Later, they came to believe that the world was not always in such a state of constant upheaval, and that this might be the result of some ancient weapon. Various expeditions to Rheelas uncovered little among the broken continents, any evidence of its original inhabitants seemingly long lost to the shifting landmasses. Finally, an Imperial mining operation uncovered an alien stone totem in the depths of one of its oceans, miraculously intact. Upon inspection by the Ordo Xenos, the totem was revealed to have a psychic aura, implanted long ago by some ancient and powerful alien psyker to hold the collected memories of his people. Even after years of study by talented and determined Deathwatch and Inquisitorial psykers, much of the information in the stone remains locked away, a jumble of alien memories and disturbing xenos thoughts. After extensive research on the totem, the Dead Cabal believes that the Suhbekhar Dynasty had a hand in the death of Rheelas. Perhaps its original inhabitants destroyed their own world rather than give in to inevitable slavery under Necron rule. Because of this discovery, members of the Dead Cabal will sometimes meditate in a sealed chamber with the stone totem, tasting of its memories and hoping for a clue or guidance on combating the Suhbekhar, something glimpsed from ancient alien eyes that might influence the success of their mission. A Battle-Brother and his Kill-team can meditate with the Stone God of Rheelas before embarking on a mission (this takes place during the mission preparation period when they would make oaths and spend their requisition). Even if none of the Battle-Brothers are psykers, they can still benefit from the memories in the stone, so vivid and strong are they. Concerning missions in which the Battle-Brothers must face Necrons of the Suhbekhar Dynasty, the effects of the Stone God can aid them in their mission. The Kill-team’s Squad Leader should roll on Table 1–3: Memories of the Stone God to see the nature these memories take and the benefit they have.
+
+_Source: DW outerreach, p. 37_
 
 ## Strait Cape
 
@@ -3011,15 +4372,65 @@ This heavy duty Cyber-mastiff is most often employed by the Calixian Arbites, cu
 
 _Source: DH1 Book of Judgement, p. 74_
 
-## Sump Vine Sap
+## Sulla's Unkindness
 
-| Source | Page | Cost | Availability |
-|---|---|---|---|
-| DH1 Game Master's Kit | 32 | 50 | Common |
+| Source | Page | Wt | Req | Renown |
+|---|---|---|---|---|
+| DW honourthechapter | 137 | 5 kg | 50 | Hero |
 
 ### Description
 
-_No description in source._
+The origin and pattern of this highly advanced signum array is unknown, but records list it with a long and glorious history since it arrived on Watch-Fortress Erioch with Brother-Sergeant Sulla of the Knights of the Raven. By virtue of the advanced fire-coordination capabilities granted by the signum, Sulla’s Kill-team was able to slay a heretic army on the fringes of the Hadex Anomaly, though the army numbered in the thousands, and the Kill-team was running short of ammunition. Sulla’s Unkindness is an Astartes signum. All members of the Kill-team in Squad Mode and in support range of the bearer count as having signum links thanks to its advanced tac-net. When a Space Marine benefiting from this effect attacks a Horde, he does bonus Magnitude damage equal to the number of members of his Kill-team in support range who fired on the Horde since his last turn. "$$
+
+_Source: DW honourthechapter, p. 134 (described under “Sulla’s Unkindness (Knights of the Raven)”)_
+
+## Syckle Oil
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 105 | 0.5 kg | 12 | Scarce |
+
+### Description
+
+Made from linn seeds found only on the feral world of Tygress V, syckle oil can be used on any metal blade. The oil coats the blade giving it a bright sheen and making the metal all but frictionless. It will also prevent rust and tarnishing. Weaponsmiths use the oil on simple mechanisms, such as flintlock triggers, to prevent them jamming. Applying syckle oil to a bladed melee weapon or primitive firearm allows the user to re-roll any failed Test that would result in it being broken or Jammed. An application of the oil lasts for 1d10+4 attacks with the weapon or 12 hours, whichever comes first.
+
+_Source: DH1 The Inquisitor's Handbook, p. 105 (described under “Syckle Oil, Tygress V”)_
+
+## Synford-pattern Rapid Deployment Shelter
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT Stars of Inequity | 96 | 200kg (or heavier) | Scarce |
+
+### Description
+
+Though there are countless variants on the concept of the portable structure scattered across the yawning width of the Koronus Expanse, the Synford-pattern Rapid Deployment Shelter is particularly renowned for its rugged durability. These devices of rockrete and plasteel, which range in size from a metre across to much larger constructions, allow unaugmented humans to survive some of the worst weather, rad-storms, and even small-scale bombardments that the Koronus Expanse can throw at them. They are popular amongst Rogue Traders as both short-term bases of operations in hostile environments and as cramped housing for colonists on planets with regular rad-storms or other predictable hazards. The Synford-pattern Rapid Deployment Shelter, in its compact form, appears to be a plank roughly a metre thick and several metres long and wide. Once activated, however, it begins to unfold, internal servo-motors cranking it into a rough shape, usually rectangular. While the solid rockrete slabs provide a good deal of the protection this device offers, it also features a number of other, more potent defences. Thrice-blessed rad-scrubbers built into the walls hiss and whir in the secret cant of the Omnissiah, granting his august protection from the most ravaging effects of wide-spread regional radiation and cleansing this taint from those inside the shelter. The slabs of rockrete are also veined by sacred technology that allows the shelter to generate its own defensively charged zone for a few brief moments at a time in response to the rage of storms or artillery. Of course, the machine spirits that govern this protection are often fickle, and respond best to the Priests of Mars themselves. A Synford-pattern Rapid Deployment Shelter can go from flattened to assembled in the span of a half-hour, if activated and left to its own devices. Alternately, an Explorer can make a Challenging (+0) Tech-Use Test to guide it through this process, in which case the assembly time is reduced by five minutes, plus five minutes per Degree of Success on the Test. Once activated and assembled, the shelter provides a haven against extremes of atmosphere, temperature, and radiation and grants 15 APs of Cover against attacks made from outside to anyone within its shielding walls. Once per encounter, an Explorer inside can make a Challenging (+0) Tech-Use Test to increase these APs of cover to 30 for 1d5 Rounds. It can operate for 1d10 months without power replenishment. THE COLONIAL ENDEAVOUR • COLONIAL STRUCTURE • REPRESENTATIVES • COLONY UPGRADES • CALAMITY AND FORTUNE • OUTSOURCING OBJECTIVES
+
+_Source: RT Stars of Inequity, p. 97_
+
+## Syrshin Singularity Rounds
+
+| Source | Page | Req | Renown |
+|---|---|---|---|
+| DW outerreach | 36 | 10 | Respected |
+
+### Description
+
+The Black Reef is counted among the most dangerous locations within the Jericho Reach, a deadly tangle of gravity whirlpools and Warp vortexes that can tear a ship apart in a matter of seconds. Only a few Imperial explorers have penetrated its edges and crossed its fluctuating boundary, known as the Stygian Break, to glimpse its secrets. Rumours tell of rogue worlds and macro systems hidden in its depths, the detritus of a thousand solar regions drawn together by the unimaginable gravity well that pulses at its centre. Those few who have returned from the Reef also speak of the ruins of a great alien empire, long turned to rubble and dust scattered across the void, its home-worlds-turned-graveyards tossed and tumbling through the night in the wake of some terrible event. Information gathered by the Dead Cabal, and extracted from the mysteries of the Dark Pattern, point to a great war or battle that tore this part of the Reach apart long, long ago, and a xenos civilisation that died rather than face enslavement at the hands of an ancient foe. Part of the stories of the Black Reef indicate that there is some great device still at its centre, manipulating the forces of gravity and even sending ripples through the Warp. Whether there is truth to this or not, it is clear that gravity behaves differently in the Reef, altered in some fundamental way. This change is the basis for the Dead Cabal’s singularity rounds, or Syrshin Singularity Rounds, named for the xenos race native to the Reef and thought to be the last remains of its lost civilisation. These rounds are bolt shells, cast with scrap metal and debris scavenged from the Reef, metals which have resided in its reaches since time immemorial. Even such small flecks of steel seem to have an effect on the gravity around them, and with the right casting can cause a boltshell to alter its flight or even jink out of the way of enemy defences. At the very least a Singularity Round has an unpredictable flight that cannot be easily countered, finding its target along a zigzag path. Singularity fragments are also extremely destructive when they explode in flesh or metal, their gravity fields pushing and pulling tissue and innards, tearing and breaking matter around them. A Battle-Brother can requisition Singularity Rounds from the Dead Cabal for special missions, especially if he is facing the Necrons and every advantage is needed to overcome their powerful mechanical warriors. A Singularity Round is identical to a normal bolt round and can be used with any bolt weapon, retaining the RoF, Range, and Pen of the weapon it is fired from. Due to the singularity shards, the rounds is more destructive and adds +4 to the Damage of the weapon. Singularity Rounds are also hard to avoid, though equally hard to fire accurately, and when making single shots with such a round the Battle-Brother can choose to suffer either a –10, –20, or –30 to his Ballistic Skill while imposing an identical penalty on any Dodge tests made by his target. If the Battle-Brother fires his weapon on semi- or full-auto then he has less control and will suffer a –20 to hit on all shots, but will also impose a –30 to any Dodge Tests. In addition, a Battle-Brother may attempt to fire the rounds around corners or over cover by making a called shot (–20 to hit), which if successful will ignore his target’s cover bonus (though impose no penalty on the target’s Dodge Tests).
+
+_Source: DW outerreach, p. 38 (described under “Syrshin Singularity Round”)_
+
+## Talisman of Burning Blood
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| BC Tome of Blood | 46 | — | Near Unique |
+
+### Description
+
+It is often said that Khorne cares not from where the blood flows, be it from those who stand against him or with him, and as such there are few that can be said to have gained the specific favour of the Blood God. Most servants of Khorne attempt to die gloriously in battle, claiming as many skulls in the name of their God as they can before they themselves are slain. However, those rare few who Khorne actually protects from death are sometimes granted a charm that infuses them with the raw essence of the Blood God’s power. Forged from the same brass used in Khorne’s throne, these so-called Talismans of Burning Blood allow the wearer to focus their aggression and the aggression of those nearby to a bloodboil, reaching levels of slaughter unknown to most mortal folk. Once per combat at the start of his Turn, a Heretic with a Talisman of Burning Blood can attempt to channel his rage through the Talisman as a Free Action. The Heretic must pass an Ordinary (+10) Willpower Test, although if he wants the Talisman’s effects to spread to his allies then each ally increases the difficulty of the Willpower Test by one level. The effects are determined by the number of Degrees of Success: 1: The Heretic (and allies) may re-roll Damage in Melee and gain Zealous Hatred on a 9+. 2: The Heretic (and allies) gains the above benefit, and may add +2 to Penetration in Melee. 3: As above, but the bonus Penetration is increased to +4. 4+: As above, but Zealous Hatred now occurs on an 8+. The effects last for a number of Rounds equal to the Heretic’s Willpower Bonus. Only a Heretic with the Mark of Khorne can use a Talisman of Burning Blood, although his allies can either be unaligned or dedicated to Khorne.
+
+_Source: BC Tome of Blood, p. 46_
 
 ## Talisman of Tzeentch
 
@@ -3064,6 +4475,7 @@ _Source: BC Tome of Fate, p. 43_
 | DH1 The Inquisitor's Handbook (as “Tempest Bolt Shells”) | 149 | Only — | 250ea | Very Rare |
 | RT Core Rulebook (as “Tempest Bolt Shells”) | 136 | — | — | Near Unique |
 | OW Core Rulebook | 194 | — | — | Near Unique |
+| DH2 Core Rulebook (as “Tempest Bolt Shells”) | 167 | — | — | Near Unique |
 
 ### Description
 
@@ -3083,6 +4495,12 @@ Tempest bolt shells are perhaps the rarest variety, manufactured only in the tem
 
 _Source: OW Core Rulebook, p. 195_
 
+#### Dark Heresy (2nd ed.)
+
+Tempest bolt shells are perhaps the rarest variety of bolt round, manufactured only in the temples of Mars. Each contains a powerful miniaturised plasma-shock generator that releases a pulse of electromagnetic and thermal energy as the shell detonates. They are particularly effective against machine targets, but obtaining them from the Machine Cult is a nigh-impossible task. Effect: Tempest bolt shells change the weapon’s damage type to Energy and grant it the Shocking quality. They also add 3 to the weapon’s damage against targets with the Machine trait. Used With: Bolt pistols, boltguns, and heavy bolters.
+
+_Source: DH2 Core Rulebook, p. 167_
+
 ## Tent
 
 | Source | Page | Wt | Cost | Availability |
@@ -3094,6 +4512,18 @@ _Source: OW Core Rulebook, p. 195_
 Simple and durable, this tent can fit two people and their gear. Standard issue tents are waterproof with a reflective side for sun-baked climates.
 
 _Source: DH1 The Inquisitor's Handbook, p. 184_
+
+## Tenvis-pattern Hydromotion Boots
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT Stars of Inequity | 96 | 4 kg | Very Rare |
+
+### Description
+
+A marvel of lost techno-rites, hydromotion boots use dedicated cogitator units and low-energy gravity manipulation technology to allow for safe travel over liquid surfaces. When worn, each (rather oversized) pair automatically adjusts to comfortably fit virtually any size foot, and can support up to 250kg over liquid surfaces. However, such motion is still subject to the waves and currents acting on the liquid, and walking over even a stilled surface can be dangerous. While walking on a liquid, any Explorer wishing to move faster than a Full-Move action must make a Challenging (+0) Agility Test, or be forced to reduce the movement to a Full-Move. Failing this Test by more than two Degrees causes the Explorer to fall, likely requiring some rather desperate flailing to get back upright, and failure by more than four Degrees causes the wearer to lose his balance so badly that he may find himself inverted, his entire body submerged, with the bottoms of his boots the only things touching the surface of the liquid he was just recently walking across. In addition, these boots are rather large and heavy while not on a liquid, and impose a –10 penalty to all Silent Move and Shadowing Tests while worn. Heat-, cold-, and chemical-resistant variants exist, but have an Availability of Very Rare. Such pairs should be able to withstand even the most extreme environments, even if the Explorer sporting them cannot.
+
+_Source: RT Stars of Inequity, p. 96_
 
 ## The Banner of Wrath
 
@@ -3179,6 +4609,18 @@ The Storm Wardens Chapter Master, Lorgath Maclir, once wielded the Levin Shield.
 
 _Source: DW Core Rulebook, p. 169 (described under “Levin Shield (Storm Wardens)”)_
 
+## The Mask of the Watcher
+
+| Source | Page | Wt | Req | Renown |
+|---|---|---|---|---|
+| DW honourthechapter | 137 | 2 kg | 40 | Hero |
+
+### Description
+
+Legends of the Primarch Sanguinius sometimes tell of his powers of prophesy and divination. This power is latent in all Blood Angels by virtue of the psychic imprint he left upon their gene-seed, usually manifesting as the visions that lead to the Black Rage. It can sometimes be harnessed for better ends, and the advanced psy-active circuitry embedded in the impassive golden face of the Watcher’s Mask allows the sons of Sanguinius to draw on extraordinary insight. The Mask of the Watcher is a golden death mask that can be integrated into the helm of any Astartes Armour, or worn on its own. The wearer gains 1d5 additional Degrees of Success on any successful Psyniscience, Scrutiny, or Search Tests. At the GM’s discretion, the Battle-Brother may instead receive a symbolic vision of a fact he could not have otherwise learned. "#*
+
+_Source: DW honourthechapter, p. 130 (described under “the Mask of the Watcher (Angels Sanguine)”)_
+
 ## The Pleician Tome
 
 | Source | Page | Wt | Req | Renown |
@@ -3259,17 +4701,24 @@ _Source: DH1 The Inquisitor's Handbook, p. 195 (described under “Torpor”)_
 
 _No description in source._
 
-## Tox-Jack
+## Tox Rounds
 
-| Source | Page | Cost | Availability |
+| Source | Page | Can Upgrade | Availability |
 |---|---|---|---|
-| DH1 Game Master's Kit | 32 | 10 | Abundant |
+| BC Core Rulebook | 173 | Any Solid Projectile Pistol or Basic weapon | Average |
+| DH2 Core Rulebook | 167 | — | Scarce |
 
 ### Description
 
-(Instant/–10/Necrotic (1d10)) This is the standard “load” for many of the needle pistols and rifles to be found in the Calixis Sector. The reason that toxjack is so prevalent is its ease of availability as it is derived from the standard industrial coolant used in factorums and hives across the sector. Sump vine SAp (Slow/–/Lethal) A straightforward naturally occurring poison, usually consumed by drinking water contaminated with the sap of the Sump Vine (found on the agri-world of Dreath). There is a lucrative black market trade in exporting Sump Vine sap off-world.
+Tox rounds are either covered in biological contaminates or are radioactive and can cause excessive tissue damage if they find their way to flesh. The weapon gains the Toxic (2) Quality.
 
-_Source: DH1 Game Master's Kit, p. 32_
+_Source: BC Core Rulebook, p. 174_
+
+#### Dark Heresy (2nd ed.)
+
+Tipped with deadly poisons or loaded with pungent fungi, tox rounds inflict terrible harm when they pierce flesh. Effect: Tox rounds add the Toxic (1) quality to the weapon but reduce its damage by 2. Used With: Bolt and Solid Projectile weapons.
+
+_Source: DH2 Core Rulebook, p. 167_
 
 ## Tracking Device
 
@@ -3283,17 +4732,29 @@ Consisting of both a marker (which is approximately the size of a Throne coin) a
 
 _Source: DH1 The Radical's Handbook, p. 159_
 
-## Tyche's Kiss
+## Trophy Maker
 
-| Source | Page | Cost | Availability |
-|---|---|---|---|
-| DH1 Game Master's Kit | 32 | 450 | Rare |
+| Source | Page | Cost | Availability | Notes |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 107 | 50 | Scarce | Prepares and preserves trophies |
 
 ### Description
 
-(Slow/-30/Paralytic) This poison’s effects last for days rather than hours and victim will appear dead unless examined medically. Ground from the seed pods of a strange blood-red orchid reputedly to have first been hybridised from the Ghostfire flowers of Iocanthos, its ability to “fake” death has been used to cheat justice and as a particularly sinister tool of murder; with victims coming round to find themselves buried alive.
+On many primitive worlds, the inhabitants take trophies from notable kills, dead relatives or defeated enemies. A visit to the trophy maker sees the object properly preserved for display. From shrunken heads to bleached bones and stuffed animals, all sorts of keepsakes can be made.
 
-_Source: DH1 Game Master's Kit, p. 32_
+_Source: DH1 The Inquisitor's Handbook, p. 107_
+
+## Tulius' Insight
+
+| Source | Page | Wt | Req | Renown |
+|---|---|---|---|---|
+| DW honourthechapter | 137 | 6 kg | 35 | Hero |
+
+### Description
+
+Those who adhere most fervently to the Codex Astartes occasionally find service in the Deathwatch to be a trial, with no standard Chapter or squad configurations taking precedence over the urgent needs of the Vigil. Such Battle-Brothers are often pointed to the writings of Tulius of the Genesis Chapter, who applied the core doctrines of the Adeptus Astartes to the duties of the Deathwatch with exacting thoroughness. His original work, a collection of annotations to the Codex Astartes itself, is kept within a stasis-vault in Watch-Fortress Erioch, granted to the most trusted leaders to assist them in their stratagems. A Space Marine who is able to consult Tulius’ Insight before a Mission gains +20 to all Common Lore (War), Scholastic Lore (Codex Astartes), and Tactics (Any) Tests for the duration of the mission. If he has time to consult it in reference to a specific situation, he may increase this bonus to +30 and add a Degree of Success to successful tests.
+
+_Source: DW honourthechapter, p. 136 (described under “Tulius’ Insight (Genesis Chapter)”)_
 
 ## Undead Heart
 
@@ -3356,6 +4817,18 @@ _Source: RT faithandcoin, p. 102_
 Found mostly on research stations across the Lathe Worlds, as well as Explorator vessels leaving the Calixis Sector for regions unknown, the Velox is an exceptionally fast and overly aggressive type of combat servitor, programmed to track down and eliminate would-be intruders. Tightly bundled coils of vat-grown muscle give the servitor its incredible speed and dexterity, and its arms each mount an integrated coil-whip, which the Velox tends to use in a frenzied spinning motion, pulverising whatever happens to be in its way. Kept dormant when not in use, they are rightly feared by friend and foe alike.
 
 _Source: DH1 The Lathe Worlds, p. 69 (described under “Velox-Pattern Security Servitor”)_
+
+## Venic Noose
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| BC Tome of Blood | 46 | 0.5 kg | Rare† |
+
+### Description
+
+The Venic Noose is a simple trap the tribesmen of Talax use to ensnare Daemons and other Warp creatures within the unnatural regions of the Screaming Vortex. In its simplest form, it is a lasso woven of sacrificial human sinew and hair, soaked in a combination of the Shaman-Smith’s own blood, the bone dust of a slain foe, and specially prepared briny water from Cho’unda. The stiffened cord serves as a capturing circle which, when baited with fresh blood, is almost irresistible to weaker Daemons of all types. In stronger rituals such as bindings for a Daemon Engine, the level of intricacy and complexity of the knots requires a much larger trap that require several people to carry. A Venic Noose grants +10 to any Ritual used to Summon or Bind a Daemon, but each use requires fresh blood as bait.
+
+_Source: BC Tome of Blood, p. 46_
 
 ## Vertical Spindle Set
 
@@ -3621,6 +5094,18 @@ _Source: DH1 The Inquisitor's Handbook, p. 184_
 Sanguinary Guard Saronath was a legendary figure within the Blood Angels, but he was laid low by unknown alien attackers on Baraspine, in the Adrantis Nebula. When he was found, his body was a dry husk, his golden armour shattered into thousands of fragments. Only his winged jump pack was salvageable, and was reverently repaired by the Chapter’s Techmarines and Articifers. The wings were gifted to the Deathwatch in exchange for a pledge to hunt down and exact vengeance upon Saronath’s killers. The Wings of Saronath follow the normal rules for Astartes Jump Packs, except that they triple normal movement instead of doubling it. In addition, they grant +20 to Command Tests and a +20 Fellowship bonus in any dealings with other Blood Angels Space Marines. Note that should the character discover a body in similar condition to that of Saronath’s, he will be duty bound to investigate to the best of his ability.
 
 _Source: DW ritesofbattle, p. 158 (described under “Wings of Saronath (Blood Angels)”)_
+
+## Wings of Tyrannus
+
+| Source | Page | Wt | Req | Renown |
+|---|---|---|---|---|
+| DW emperorschosen | 66 | 50 kg | 45 | Famed |
+
+### Description
+
+This set of stylised black pinions was worn by Librarian Tyrannus, one mounted upon each shoulder pauldron. The exact relevance of the wings remains a mystery, for the Knights of the Raven are a notoriously secretive Chapter, but some in the Deathwatch hold them to relate to the culture from which the Chapter recruits. Regardless of the truth, the wings afforded the Librarian a dark and sinister aspect, which was often made all the more intense when his prodigious psychic powers were called into play. There are several accounts of Librarian Tyrannus facing large numbers of primitive warriors upon the benighted worlds of the Jericho Reach and reducing them to gibbering wrecks, his form exaggerated by his powers so that he came to resemble, even to nearby Battle-Brothers, some dark and terrible being from pre-history. At the time of the infiltration of Watch Fortress Erioch, Librarian Tyrannus was engaged upon a training mission within the Hunting Grounds, the vast training decks of the facility, and not wearing his distinctive wings. It was only much later that they were recovered from his sleeping cell along with the remainder of his few personal effects. The Knights of the Raven were informed of the loss of the Librarian, but as yet no reply has been forthcoming. Until such time as the Knights of the Raven request the return of the Wings of Tyrannus, they remain at Watch Fortress Erioch, a powerful relic often borne into battle by those Librarians of a similarly fearsome nature as Brother Tyrannus. When performing a Charge with this Astartes Jump Pack, all attacks made by the Battle-Brother gain the Concussive Quality. In addition, when performing a Charge using the Wings of Tyrannus, a Battle-Brother filling an Offensive Role in an active Heroic Legacy gains the Fear trait with a rating equal to the Degrees of Success attained on the Pilot (Personal) Test.
+
+_Source: DW emperorschosen, p. 64_
 
 ## with Impellor
 

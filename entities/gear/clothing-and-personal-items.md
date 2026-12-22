@@ -9,6 +9,7 @@ tags: [gear, clothing-and-personal-items]
 sources:
   - "bc/bc-core-rulebook"
   - "dh1/dh1-core-rulebook"
+  - "dh1/dh1-the-inquisitor-s-handbook"
   - "dh2/dh2-core-rulebook"
   - "dw/dw-corerulebook"
   - "dw/dw-ritesofbattle"
@@ -16,6 +17,7 @@ sources:
   - "ow/ow-hammer-of-the-emperor"
   - "rt/rt-corerulebook"
   - "rt/rt-faithandcoin"
+  - "rt/rt-intothestorm"
 ---
 
 # Clothing and Personal Items
@@ -23,31 +25,51 @@ sources:
 | Item | Lines |
 |---|---|
 | [Adeptus Astartes Bolt Casing](#adeptus-astartes-bolt-casing) | OW |
-| [Backpack](#backpack) | DH1, RT, BC |
+| [Axe-Rake](#axe-rake) | DH1 |
+| [Backpack](#backpack) | DH1, DH2, RT, BC |
 | [Barbed Ring/Venom Nail](#barbed-ring-venom-nail) | BC |
-| [Cameleoline Cloak](#cameleoline-cloak) | DH1, RT, DW, BC, OW |
+| [Blast Goggles](#blast-goggles) | RT |
+| [Cameleoline Cloak](#cameleoline-cloak) | DH1, DH2, RT, DW, BC, OW |
 | [Charm](#charm) | DH1, RT, DW |
 | [Clip/Drop Harness](#clip-drop-harness) | DH1, DH2, BC, OW |
-| [Clothing](#clothing) | DH1 |
-| [Deadspace Earpiece](#deadspace-earpiece) | BC, OW |
+| [Clothing](#clothing) | DH1, DH2 |
+| [Cognomen](#cognomen) | DH1 |
+| [Combat Vest](#combat-vest) | DH2 |
+| [Concealed Holster](#concealed-holster) | DH2, RT |
+| [Deadspace Earpiece](#deadspace-earpiece) | DH2, BC, OW |
 | [Djesset Talisman](#djesset-talisman) | RT |
 | [Eos Star Amulet](#eos-star-amulet) | RT |
-| [Explosive collar](#explosive-collar) | DH1, OW |
+| [Explosive collar](#explosive-collar) | DH1, DH2, OW |
 | [Explosive Collar & Controller](#explosive-collar-controller) | BC |
-| [Filtration Plugs](#filtration-plugs) | DH1, RT, BC, OW |
+| [Filtration Plugs](#filtration-plugs) | DH1, DH2, RT, BC, OW |
+| [Gloom Eyes](#gloom-eyes) | DH1 |
+| [Heretic's Wake Deck](#heretics-wake-deck) | DH1 |
+| [Holo Wafer](#holo-wafer) | DH1 |
 | [Infra-Red Goggles](#infra-red-goggles) | DH1 |
-| [Photo-Visor/Contacts](#photo-visor-contacts) | DH1, RT, BC, OW |
-| [Preysense Goggles](#preysense-goggles) | RT, BC, OW |
-| [Psychic Hood](#psychic-hood) | OW |
-| [Re-Breather](#re-breather) | DH1, RT, BC, OW |
-| [Recoil Glove](#recoil-glove) | DH1, RT, BC, OW |
-| [Respirator/Gas Mask](#respirator-gas-mask) | DH1, RT, BC, OW |
+| [Mantle Shrine](#mantle-shrine) | DH1 |
+| [Ocular Catechizer](#ocular-catechizer) | DH1 |
+| [Penthrift Dreadfuls](#penthrift-dreadfuls) | DH1 |
+| [Photo-Visor/Contacts](#photo-visor-contacts) | DH1, DH2, RT, BC, OW |
+| [Preysense Goggles](#preysense-goggles) | DH2, RT, BC, OW |
+| [Re-Breather](#re-breather) | DH1, DH2, RT, BC, OW |
+| [Recoil Glove](#recoil-glove) | DH1, DH2, RT, BC, OW |
+| [Respirator/Gas Mask](#respirator-gas-mask) | DH1, DH2, RT, BC, OW |
+| [Rockhound Voidware Suit](#rockhound-voidware-suit) | RT |
+| [Salvation Auger (Basic)](#salvation-auger-basic) | DH1 |
+| [Salvation Auger (Superior)](#salvation-auger-superior) | DH1 |
 | [Scapular Incorruptus](#scapular-incorruptus) | RT |
-| [Survival Suit](#survival-suit) | RT, BC, OW |
-| [Synskin](#synskin) | DH1, RT, BC, OW |
+| [Slip Suit](#slip-suit) | RT |
+| [Survival Suit](#survival-suit) | DH2, RT, BC, OW |
+| [Synskin](#synskin) | DH1, DH2, RT, BC, OW |
+| [Targeting Monocle](#targeting-monocle) | RT |
 | [Trophy Rack](#trophy-rack) | BC |
 | [Vid-Relay](#vid-relay) | OW |
-| [Void Suit](#void-suit) | DH1, RT, BC, OW |
+| [Void Suit](#void-suit) | DH1, DH2, RT, BC, OW |
+| [Vox-Phonograph](#vox-phonograph) | DH1 |
+| [Vox-Phonograph (Cylinder)](#vox-phonograph-cylinder) | DH1 |
+| [Vox-Thief (Long-Range)](#vox-thief-long-range) | DH1 |
+| [Vox-Thief (Short-Range)](#vox-thief-short-range) | DH1 |
+| [Ward Accessor](#ward-accessor) | DH1 |
 | [Whisper Boots](#whisper-boots) | RT |
 
 ## Adeptus Astartes Bolt Casing
@@ -62,6 +84,18 @@ The near-mythical warriors of the Adeptus Astartes are the Emperor’s Angels of
 
 _Source: OW Hammer of The Emperor, p. 125_
 
+## Axe-Rake
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 128 | 4 kg | 20 | Abundant |
+
+### Description
+
+A heavy multi-purpose tool, common to hive smelteries, foundries and work crews. The axe-rake is taken almost universally to symbolise labour and the manual workforce of the hive in the Calixis Sector. The axe-rake is frequently rendered as an icon both in industrial architecture and guild livery on most hive worlds. The genuine article can also make for a handy weapon in skilled hands. The axe-rake grants a +10 bonus to Climb Tests, as well as on Tests made to force doors or locks open. It can also be used as a melee weapon, dealing 1d10+2 I or R Damage with the Primitive and Unbalanced qualities.
+
+_Source: DH1 The Inquisitor's Handbook, p. 127_
+
 ## Backpack
 
 | Source | Page | Wt | Cost | Availability |
@@ -69,6 +103,7 @@ _Source: OW Hammer of The Emperor, p. 125_
 | DH1 Core Rulebook | 147 | 1 kg | 10 | Plentiful |
 | RT Core Rulebook | 141 | 1 kg | — | Plentiful |
 | BC Core Rulebook | 182 | 1 kg | — | Plentiful |
+| DH2 Core Rulebook | 171 | 2 kg | — | Abundant |
 
 ### Description
 
@@ -84,6 +119,12 @@ A regular carrying device worn with shoulder straps, these vary with style and f
 
 _Source: BC Core Rulebook, p. 180_
 
+#### Dark Heresy (2nd ed.)
+
+These personal carrying items can range from containers of heavy cloth to elaborate, body-conforming devices with internal bracing for comfort. They all allow the wearer to transport roughly 30 kg of extra weight, but removing an object from the pack requires a Full Action. Only one backpack or combat vest can be worn at a time.
+
+_Source: DH2 Core Rulebook, p. 171_
+
 ## Barbed Ring/Venom Nail
 
 | Source | Page | Wt | Availability |
@@ -96,6 +137,18 @@ Two common assassin’s tools, these allow for an unobtrusive kill that can esca
 
 _Source: BC Core Rulebook, p. 180_
 
+## Blast Goggles
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT intothestorm | 134 | .5 kg | Common |
+
+### Description
+
+Simple in design but essential in many situations, blast goggles serve two main purposes. The first is eye protection, essential in many close quarters fire-fights when small shrapnel may be flying in all directions. The glassteel lenses can withstand fragments that would puncture many armours and keeps the user from falling prey to threats to his vision. The other main purpose is in diminishing the effects of high intensity bursts of light, such as close range lasgun fire or even photon flash grenade blasts. Overall blast goggles are part of many the gear for both boarding raiders or defending armsmen.
+
+_Source: RT intothestorm, p. 134_
+
 ## Cameleoline Cloak
 
 | Source | Page | Wt | Cost | Availability | Req | Renown |
@@ -105,6 +158,7 @@ _Source: BC Core Rulebook, p. 180_
 | DW ritesofbattle | 146 | — | — | — | 20 | — |
 | BC Core Rulebook | 182 | 1 kg | — | Rare | — | — |
 | OW Core Rulebook (as “Chameleoline Cloak”) | 198 | 0.5 kg | — | Rare | — | — |
+| DH2 Core Rulebook (as “Chameleoline Cloak”) | 171 | 0.5 kg | — | Rare | — | — |
 
 ### Description
 
@@ -129,6 +183,12 @@ _Source: BC Core Rulebook, p. 180_
 Chameleoline material is made up of mimic fibres that blend the coloration of the wearer into their surroundings and are the garb of choice for snipers. A character wearing a chameleoline cloak gains a +20 bonus to Stealth Tests. If the wearer remains stationary, any Ballistic Skill Tests to target him suffer a –30 penalty.
 
 _Source: OW Core Rulebook, p. 198_
+
+#### Dark Heresy (2nd ed.)
+
+Chameleoline material is made up of mimic fibres that blend the coloration of the wearer into their surroundings, and is the garb of choice for snipers. The wearer gains a +20 bonus to Stealth tests. If he remains stationary during his turn, Ballistic Skill tests targeting him suffer a –30 penalty until the beginning of his next turn.
+
+_Source: DH2 Core Rulebook, p. 171_
 
 ## Charm
 
@@ -190,6 +250,7 @@ _Source: DH2 Core Rulebook, p. 176_
 | Source | Page | Wt | Cost | Availability |
 |---|---|---|---|---|
 | DH1 Core Rulebook | 147 | — | Var | Abundant |
+| DH2 Core Rulebook | 171 | 2 kg | — | Abundant |
 
 ### Description
 
@@ -197,12 +258,62 @@ The citizens of the Imperium wear a staggering range of clothing of all styles i
 
 _Source: DH1 Core Rulebook, p. 148_
 
+#### Dark Heresy (2nd ed.)
+
+Clothing styles vary greatly across the Imperium, some as basic protection with no thought to aesthetics, some purely ornamental with no concern for environmental or other lesser worries. For some, clothing styles are set at birth or through factory dictates. Others adopt the styles of their gang, sect, house, or other affiliation. While basic clothing common to a setting should be simple to acquire, more elaborate garb of either higher status or specialised function should be more difficult, with the GM acting as final arbiter on Availability or creation.
+
+_Source: DH2 Core Rulebook, p. 171_
+
+## Cognomen
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 128 | — | Varies | Plentiful |
+
+### Description
+
+“Cognomen” is the official Administratum designation in the Calixis Sector for a hiver’s identity card. In a hive, it is one of the only viable means of tracking, taxing and identifying the citizenry. Cognomen are usually blank iron-grey, punched-metal squares (about the size and shape of a playing card) and designed to be read by data-slates and cogitator systems. The only feature on the face of a Cognomen is the symbol of the issuing hive, guild or Adepta whom the citizen serves. In some ways, ownership of a cognomen is frighteningly important: it represents the only legal proof of identity, a right to work and even to be fed and housed for the average mid-hiver. Its loss might genuinely mean starvation, abandonment, arrest or even being cast down into the underhive in the blind face of Imperial bureaucracy. There is, of course, a thriving trade in the theft and falsification of cognomen, the price for a “face” varies on the identity fabricated or stolen, and can range from a few gelt to thousands.
+
+_Source: DH1 The Inquisitor's Handbook, p. 127_
+
+## Combat Vest
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| DH2 Core Rulebook | 171 | 2 kg | Scarce |
+
+### Description
+
+While this outerwear vest offers no additional protection, it does include numerous pouches and straps to keep extra weapon clips, sidearms, and grenades within easy reach. Common styles include hip packs, holsters, bandoliers, and vests and can hold 15 kg comfortably. Items held in the combat vest can be drawn as a Free Action during the character’s turn. Only one backpack or combat vest can be worn at a time.
+
+_Source: DH2 Core Rulebook, p. 171_
+
+## Concealed Holster
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT intothestorm | 139 | 2 kg | Scarce |
+| DH2 Core Rulebook | 171 | 1 kg | Average |
+
+### Description
+
+It is a fact that very little can move faster than a deal gone bad, so many traders incorporate hidden holsters with fast-action draws to aid in the expeditious and favourable settlement of such negotiations. Basic models attach simply to the small of the back, ankle, or under robes or coat. Fancier models include mechanical rapid-access devices to quickly slam a pistol into the hand from a forearm or bicep mounting, granting a lightning-quick response to the situation. Such holsters can only be used with compact pistol weapons. A Common or Good Craftsmanship concealed holster imposes a –20 to all tests (Awareness, Scrutiny, or Search) to discover the weapon on the person. A Best Craftsmanship version also allows the wielder to draw the weapon in the holster as a Free Action.
+
+_Source: RT intothestorm, p. 136_
+
+#### Dark Heresy (2nd ed.)
+
+These conformal pouches can hold a small pistol such as an autopistol or stub automatic, and are worn under obscuring clothing to disguise the weapon from observers. Attempts to detect such a weapon suffer a –20 penalty, but Ready actions for this weapon become a Full Action rather than a Half Action (or a Half Action instead of a Free Action where applicable).
+
+_Source: DH2 Core Rulebook, p. 171_
+
 ## Deadspace Earpiece
 
 | Source | Page | Wt | Availability |
 |---|---|---|---|
 | BC Core Rulebook (as “Deadpsace Earpiece”) | 182 | — | Very Rare |
 | OW Core Rulebook | 198 | – | Very Rare |
+| DH2 Core Rulebook | 171 | — | Very Rare |
 
 ### Description
 
@@ -210,7 +321,7 @@ Each of these devices can limit high-volume sonic disturbances such as explosion
 
 _Source: BC Core Rulebook, p. 181 (described under “Deadspace Earpiece”)_
 
-Same text in: OW Core Rulebook p. 198.
+Same text in: OW Core Rulebook p. 198; DH2 Core Rulebook p. 171.
 
 ## Djesset Talisman
 
@@ -242,6 +353,7 @@ _Source: RT faithandcoin, p. 96_
 |---|---|---|---|---|
 | DH1 Core Rulebook | 147 | 1 kg | 55 | Rare |
 | OW Hammer of The Emperor | 125 | 0.5 kg | — | Scarce |
+| DH2 Core Rulebook | 171 | 3 kg | — | Scarce |
 
 ### Description
 
@@ -254,6 +366,12 @@ _Source: DH1 Core Rulebook, p. 148_
 Sometimes used to ensure cooperation from the most unruly of penal legionnaires, an explosive collar leaves the Guardsman with little choice. Fitted around the penal legionnaire’s neck, an explosive collar detonates when triggered remotely, or should it be tampered with. The small, directed charge is more than enough to remove the insubordinate’s head, but inflicts only minor collateral damage. The range of the remote trigger is typically up to 10 km, though conditions can sometimes limit this. When the collar explodes, it instantly kills the wearer and inflicts 1d10 Explosive Damage to anyone within three metres. The remote trigger can also be used to disarm and remove the collar. Removing the collar without the trigger requires a Hard (–20) Tech- Use Test; if the character attempting to remove it fails by three or more Degrees of Failure, the collar explodes.
 
 _Source: OW Hammer of The Emperor, p. 125_
+
+#### Dark Heresy (2nd ed.)
+
+These give penal legionnaires extra incentive to fight and expunge their sins to the Emperor, as well as to keep captured prisoners in line. Each of these heavy collars comes with a remote, usually with a range of 1 km. The remote can either release or explode the collar, which automatically explodes if out of range of the remote for longer than 5 minutes. When triggered, the explosive on the collar detonates. The resulting decapitation instantly kills the wearer, and counts as having a frag grenade detonated at the location (see page 157). Removing an explosive collar without the remote requires a Hard (–20) Tech-Use test. If the character trying to remove the collar fails by two or more degrees of failure, the collar explodes. Askellon Sector represents a wide range of worlds and settings, from the decaying opulence of Juno to the fungal plains of Orsca. The clothing that the endless billions of humans wear on these worlds is even more wide-ranging, with entire fabric-cults in a single hab level on many hives or gang codes that must be followed to the stitch lest death follow. Below is a mere sampling of the countless types and styles to be found in the sector, to be used as guides for Acolytes seeking to blend in or stand out.
+
+_Source: DH2 Core Rulebook, p. 171_
 
 ## Explosive Collar & Controller
 
@@ -275,6 +393,7 @@ _Source: BC Core Rulebook, p. 181_
 | RT Core Rulebook | 141 | — | — | Common |
 | BC Core Rulebook | 182 | — | — | Common |
 | OW Core Rulebook | 198 | – | — | Common |
+| DH2 Core Rulebook | 171 | — | — | Common |
 
 ### Description
 
@@ -296,6 +415,48 @@ These simple plugs of porous fibres are worn in each nostril to screen out most 
 
 _Source: OW Core Rulebook, p. 198_
 
+#### Dark Heresy (2nd ed.)
+
+Worn in each nostril, filtration plugs screen out most pollutants and hazardous gases. A character wearing filtration plugs gains a +20 bonus to any Toughness test made to resist the effects of damaging gases. Good craftsmanship models add another +10 bonus, while Poor models must be replaced after five hours of usage as the filter becomes clogged and unusable.
+
+_Source: DH2 Core Rulebook, p. 172_
+
+## Gloom Eyes
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 128 | — | 300 | Scarce (Volg) or Very Rare (elsewhere) |
+
+### Description
+
+In the deepest regions of Volg, where light of any form rarely penetrates, the dripping, polluted waste occasionally forms strange amber-like deposits. Globular and glassy, these forms often glow with a strange luminescence that slowly changes and shifts in shade and colour. Rounded lumps, hacked from these deposits, are known as “gloom eyes” and are often carried bound into thongs around the necks of Volg gangers or mirk-stalkers as a form of charm. Though the light they shed is useful, the bearers of these curious objects believe that the eye’s glow changes to warn them of danger. Whether true or not, you need any edge you can get if you live in Volg and the belief is widely held. These items count as a superior charm (see page 146 in Dark Heresy) and they also shed light equivalent to that of a candle when uncovered. Characters from Volg that wear this charm gain a +10 bonus on Tests made to avoiding Pinning.
+
+_Source: DH1 The Inquisitor's Handbook, p. 129 (described under “Volgite Gloom Eyes”)_
+
+## Heretic's Wake Deck
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 128 | — | 10 | Scarce |
+
+### Description
+
+In the centuries since the sector’s founding, the Ministorum has been unstinting in their efforts to stamp-out the game of “Heretic’s Wake”, but with little success. The game is played with a deck of cards made from a twisted and debased version of the Emperor’s Tarot and to possess a set is a crime punishable by “having one’s fingers dipped in molten gold”—for the blasphemy of holding such lies and creations of wickedness. The images on each card are rumoured to have been designed by the heretic illuminator, Cassilda, and it is said that if the cards are drawn in a certain pattern, the player will find themselves granted a vision of a far greater game, or perhaps simply go mad. The potential consequences have not prevented Heretics’ Wake from spreading throughout the sector to the point where a game can be found in almost every dark recess.
+
+_Source: DH1 The Inquisitor's Handbook, p. 128_
+
+## Holo Wafer
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 128 | — | 5 | Scarce |
+
+### Description
+
+Intended as fealty-badges, bargaining chips or signal-markers, holo wafers are small ceramic discs, each about as thick as a coin and no wider than a palm. Each is keyed to show a particular small holographic image when triggered. The devices have another, more sinister, use as so-called “death markers” or “kill claimers”. Holo wafers displaying images such as a winking skull, a weeping mother or a burning tower are de rigueur items in the Scintillian underworld, serving as “calling cards” for many assassins, gunsells and contracted blades who leave them on the corpses of their victims to enhance their mystique and their reputation.
+
+_Source: DH1 The Inquisitor's Handbook, p. 128_
+
 ## Infra-Red Goggles
 
 | Source | Page | Wt | Cost | Availability |
@@ -308,6 +469,42 @@ Relatively simple devices, IR goggles allow the wearer to see thermal images fro
 
 _Source: DH1 Core Rulebook, p. 148_
 
+## Mantle Shrine
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 128 | 1 kg | 30 | Abundant |
+
+### Description
+
+Common devotional items in the Calixis Sector, these small portable shrines take the form of a triptych wooden or flakboard box that can be closed into a case for carrying. Traditionally, mantle-shrines feature three hand-painted icons, the central being one of the aspects of the God- Emperor and at his right hand Saint Drusus, and at the left, an image or saint determined by the painter. The base unfolds to hold candles, an incense burner or a tack for votive papers. Most of these mantle-shrines are crafted in the pilgrim shantytowns of Hive Tarsus and exported by the Ecclesiarchy across the sector. One can find mantle-shrines even in the homes of the very poor on many worlds—indeed families often club together to buy them as wedding gifts. Many hive scummers, intent on robbery, also know that a locked mantle shrine is a favoured hiding place for many a poor stack-family’s few coins, if they dare desecrate it.
+
+_Source: DH1 The Inquisitor's Handbook, p. 128_
+
+## Ocular Catechizer
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 128 | — | 250 | Scarce |
+
+### Description
+
+A device favoured by ranking adepts, sages and Administratum officials, these arcane and intricate-looking eyepieces are designed to magnify objects and help identify and analyse visual patterns and data. They are somewhat temperamental instruments, requiring stillness and concentration to use; their machine-spirits are notoriously easily vexed, much to the pain of the operator.
+
+_Source: DH1 The Inquisitor's Handbook, p. 128_
+
+## Penthrift Dreadfuls
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 128 | — | 1 | Average |
+
+### Description
+
+The “penthrift dreadful” is a Calixian slang name for a small, cheaply printed pamphlet containing lurid stories of sordid murders, gang violence, fanciful tales of xenos atrocities and other strange occurrences, all couched in the form of morality tales or scaremongering religious tracts in order to evade censorship by the authorities. A popular, slightly licentious pleasure in the mid-hives, these publications are generally allowed to continue by the powers-that-be as they serve to reinforce the justly held fears and hatreds of the population, although, the Holy Ordos often keep a weather eye on their contents, just to ensure that no dangerous “truths” slip through amid the purple prose.
+
+_Source: DH1 The Inquisitor's Handbook, p. 128_
+
 ## Photo-Visor/Contacts
 
 | Source | Page | Wt | Cost | Availability |
@@ -316,6 +513,7 @@ _Source: DH1 Core Rulebook, p. 148_
 | RT Core Rulebook (as “Photo-visors/Photo-contacts”) | 141 | 0.5 kg | — | Scarce |
 | BC Core Rulebook | 182 | 0.5 kg | — | Scarce |
 | OW Core Rulebook (as “Photo-Visors/Contacts”) | 198 | 0.5 kg | — | Scarce |
+| DH2 Core Rulebook (as “Photo-Visors/Contacts”) | 171 | 0.5 kg | — | Scarce |
 
 ### Description
 
@@ -337,6 +535,12 @@ These advanced lenses are designed to enhance low-level light so that even in th
 
 _Source: OW Core Rulebook, p. 198_
 
+#### Dark Heresy (2nd ed.)
+
+These can be worn as corneal lenses or as outer eyewear, and amplify any low-level light to allow the wearer to see as if normal lighting was present. Characters wearing these gain the Dark-sight trait (see page 135). Good craftsmanship visors also dampen the effects of photon flash grenades, making the wearer immune to their effects.
+
+_Source: DH2 Core Rulebook, p. 172_
+
 ## Preysense Goggles
 
 | Source | Page | Wt | Availability |
@@ -344,6 +548,7 @@ _Source: OW Core Rulebook, p. 198_
 | RT Core Rulebook | 141 | 0.5 kg | Rare |
 | BC Core Rulebook | 182 | 0.5 kg | Very Rare |
 | OW Core Rulebook | 198 | 0.5 kg | Very Rare |
+| DH2 Core Rulebook | 171 | 0.5 kg | Very Rare |
 
 ### Description
 
@@ -363,17 +568,11 @@ Preysense goggles allow the wearer to see thermal images in low lighting, reveal
 
 _Source: OW Core Rulebook, p. 198_
 
-## Psychic Hood
+#### Dark Heresy (2nd ed.)
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| OW Hammer of The Emperor | 125 | 2 kg | Extremely Rare |
+This eyewear device reveals thermal images so that the wearer can detect things that would be otherwise hidden in obscuring mists and shadow. Poor craftsmanship models cannot belie their true nature and are bulky goggles with glowing lenses; Good and Best craftsmanship models are disguised as normal (if elaborate) eyeglasses. A character wearing these goggles suffers no penalties due to darkness, and gains a +20 bonus to vision-based Perception tests at night.
 
-### Description
-
-Psychic hoods are arcane devices that augment the powers of a psyker. Constructed of rare psy-conductive materials, the psy-lattice frame of a psychic hood must connect to the wearer’s cranium at numerous points, and is often subdermally anchored for greatest effect. A character wearing a psychic hood may spend his Reaction to attempt to nullify another psyker’s use of a power, as long as the opposing psyker is within a number of metres equal to the character’s Willpower Characteristic. Before the other psyker makes his Focus Power Roll, the character may spend his Reaction to make a Focus Power (Willpower) Test. Each Degree of Success he scores imposes a –10 penalty on the opposing psyker’s own Focus Power Test. The psyker may choose the psychic strength at which he makes this Test, which can result in Psychic Phenomena, as usual. Additionally, a psychic hood grants the wearer a +5 bonus to all Focus Power Tests, including nullification attempts. A psychic hood cannot be used by, and provides no benefits to, a character who is not a psyker.
-
-_Source: OW Hammer of The Emperor, p. 125_
+_Source: DH2 Core Rulebook, p. 172_
 
 ## Re-Breather
 
@@ -383,6 +582,7 @@ _Source: OW Hammer of The Emperor, p. 125_
 | RT Core Rulebook (as “Rebreather”) | 141 | 1 kg | — | Scarce |
 | BC Core Rulebook (as “Rebreather”) | 182 | 1 kg | — | Scarce |
 | OW Core Rulebook (as “Rebreather”) | 198 | 1 kg | — | Scarce |
+| DH2 Core Rulebook (as “Rebreather”) | 171 | 1 kg | — | Scarce |
 
 ### Description
 
@@ -408,6 +608,12 @@ Rebreathers are designed to keep the wearer alive in even the most toxic atmosph
 
 _Source: OW Core Rulebook, p. 198_
 
+#### Dark Heresy (2nd ed.)
+
+These devices store and recycle breathable air via a mask and external supply tank, making the user to immune to toxic atmospheres, even allowing him to survive underwater. The air canister lasts only for about one hour and then must be replaced, which takes a Full Action. Good craftsmanship models last two hours, while Poor ones take two Full Actions to replace the canister. Replacement canisters are Scarce.
+
+_Source: DH2 Core Rulebook, p. 172_
+
 ## Recoil Glove
 
 | Source | Page | Wt | Cost | Availability |
@@ -416,6 +622,7 @@ _Source: OW Core Rulebook, p. 198_
 | RT Core Rulebook (as “Recoil Gloves”) | 141 | 0.5 kg | — | Rare |
 | BC Core Rulebook | 182 | 0.5 kg | — | Common |
 | OW Core Rulebook (as “Recoil Gloves”) | 198 | 0.5 kg | — | Common |
+| DH2 Core Rulebook | 171 | 0.5 kg | — | Rare |
 
 ### Description
 
@@ -437,6 +644,12 @@ These specialised gauntlets use interlocking plates connected with memory wire s
 
 _Source: OW Core Rulebook, p. 199_
 
+#### Dark Heresy (2nd ed.)
+
+This heavy gauntlet uses interlocking plates laced with memory wire to stiffen in a protective grip, absorbing the shock from powerful hand weapons. A character using a recoil glove can fire a Basic weapon with one hand without the normal –20 penalty, and can wield pistol weapons that normally require two hands in one hand without penalty. Note that specialised weapon training is still required to use the weapon properly, without which the Untrained penalty of –20 still applies.
+
+_Source: DH2 Core Rulebook, p. 172_
+
 ## Respirator/Gas Mask
 
 | Source | Page | Wt | Cost | Availability |
@@ -445,6 +658,7 @@ _Source: OW Core Rulebook, p. 199_
 | RT Core Rulebook | 141 | 0.5 kg | — | Average |
 | BC Core Rulebook | 182 | 0.5 kg | — | Average |
 | OW Core Rulebook | 198 | 0.5 kg | — | Average |
+| DH2 Core Rulebook | 171 | 0.5 kg | — | Average |
 
 ### Description
 
@@ -466,6 +680,48 @@ A simple breathing mask that covers the nose and mouth or entire face, these off
 
 _Source: OW Core Rulebook, p. 199_
 
+#### Dark Heresy (2nd ed.)
+
+A simple breathing mask that covers the nose and mouth or entire face, these offer much better protection than filtration plugs. A character wearing a respirator gains a +30 bonus to a Toughness test made to resist the effects of gas and can re-roll the test if failed. Good craftsmanship models add another +10 bonus, while Poor models must be replaced after 10 hours of usage as the filter becomes clogged and unusable.
+
+_Source: DH2 Core Rulebook, p. 172_
+
+## Rockhound Voidware Suit
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT intothestorm | 134 | 30 kg | Scarce |
+
+### Description
+
+Void suits are protective suits worn by the workers who make their livelihoods mining asteroids, carving comets for ice, cold ship repair work, or any of the other dangerous but lucrative professions to be found in the void. Unlike most heavy void suits, the “Rockhound” is lighter and allows more user dexterity, an essential trait given the nature of their work. The models feature a solid torso carapace over layers of thin but tough voidproof fabrics with extra padding on the knees and elbows. The helmet is large, and completely clear. It sports a backpack to provide a re-breather and power supply. The main feature of the suit is the cold-gas micro-jets which surround the torso carapace, to be used for locomotion in limited or absent gravity. Each suit also has a variety of storage pouches, attachment points, and belts for carrying any and all of the tools and supplies a void worker might need. Most users customise their suits in a variety of eye-catching
+
+_Source: RT intothestorm, p. 134 (described under “Lathe-pattern “Rockhound” Voidsuit”)_
+
+## Salvation Auger (Basic)
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 128 | — | 20 | Common |
+
+### Description
+
+About the size of a pocket chrono, the salvation auger is designed to detect the presence of harmful radiation, airborne 127 toxins and pollutants. These devices are common on most hive worlds, particularly for up-hivers venturing into the depths. Augers alert the wearer when danger is encountered, coming in a variety of patterns and makes, varying from ornate hololithic dials to utilitarian lapel-boxes that shriek alarms when triggered. Basic models do nothing more than signal danger, while the better models can be read with a Ordinary (+10) Tech-Use Test to determine the exact nature of the hazard.
+
+_Source: DH1 The Inquisitor's Handbook, p. 128 (described under “Salvation Auger”)_
+
+## Salvation Auger (Superior)
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 128 | — | 80 | Average |
+
+### Description
+
+About the size of a pocket chrono, the salvation auger is designed to detect the presence of harmful radiation, airborne 127 toxins and pollutants. These devices are common on most hive worlds, particularly for up-hivers venturing into the depths. Augers alert the wearer when danger is encountered, coming in a variety of patterns and makes, varying from ornate hololithic dials to utilitarian lapel-boxes that shriek alarms when triggered. Basic models do nothing more than signal danger, while the better models can be read with a Ordinary (+10) Tech-Use Test to determine the exact nature of the hazard.
+
+_Source: DH1 The Inquisitor's Handbook, p. 128 (described under “Salvation Auger”)_
+
 ## Scapular Incorruptus
 
 | Source | Page | Wt | Availability |
@@ -478,6 +734,18 @@ Worn by the self-titled Adherents of Aleynikov, these symbolic aprons, which han
 
 _Source: RT faithandcoin, p. 96_
 
+## Slip Suit
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT intothestorm | 134 | 7.5 kg | Very Rare |
+
+### Description
+
+Made of a leathery, faded yellow material of unknown origin, and sometimes found for trade on Footfall, slip suits have a greasy texture and are nearly frictionless to the touch. They are rare but sought after by many thieves and some bloodsport pit fighters for the benefits they provide in melee combats. The tough fabric is most often stitched into capes or vests. This item gives a +10 bonus to any attempts to break free from a Grapple action, and opponents Grappling the wearer suffer a –10 penalty.
+
+_Source: RT intothestorm, p. 134_
+
 ## Survival Suit
 
 | Source | Page | Wt | Availability |
@@ -485,6 +753,7 @@ _Source: RT faithandcoin, p. 96_
 | RT Core Rulebook | 141 | — | Plentiful |
 | BC Core Rulebook | 182 | 5 kg | Very Rare |
 | OW Core Rulebook | 198 | – | Average |
+| DH2 Core Rulebook | 171 | — | Average |
 
 ### Description
 
@@ -504,6 +773,12 @@ When working in harsh and extreme conditions (especially when it is not known in
 
 _Source: OW Core Rulebook, p. 199_
 
+#### Dark Heresy (2nd ed.)
+
+When working in harsh and extreme conditions (especially when it is not known in advance what they will be), survival suits are a must. No matter if it is too hot or too cold, the suit can maintain proper body temperature and hydration via excellent insulation capabilities. Using the differential between body temperature and outside temperature to drive thermoelectric power cells, it also has reclamation systems for turning sweat into drinking water. Most suits come complete with a hood, as well as goggles to protect the head and face. While it does not protect forever, for mediumduration emergencies it can help sustain life until a rescue. The suit grants a +20 bonus to any tests to withstand the effects of extreme environments. Good and Best craftsmanship suits grant a +25 and +30 bonus, respectively, while Poor outfits only last three days before their internal mechanisms falter and need removal from the extreme temperatures to recharge.
+
+_Source: DH2 Core Rulebook, p. 173_
+
 ## Synskin
 
 | Source | Page | Wt | Cost | Availability |
@@ -512,6 +787,7 @@ _Source: OW Core Rulebook, p. 199_
 | RT Core Rulebook | 141 | 2 kg | — | Extremely Rare |
 | BC Core Rulebook | 182 | 2 kg | — | Very Rare |
 | OW Core Rulebook | 198 | 2 kg | — | Very Rare |
+| DH2 Core Rulebook | 171 | 2 kg | — | Very Rare |
 
 ### Description
 
@@ -536,6 +812,24 @@ _Source: BC Core Rulebook, p. 182_
 Synskin is a bio-reactive body glove with an inert non-reflective surface that moulds itself to the wearers form. It grants 2 Armour Points to all locations not already armoured and the wearer gains a +10 bonus to Stealth Tests. It also renders the wearer invisible to the use of infra-red goggles and Dark Sight.
 
 _Source: OW Core Rulebook, p. 199_
+
+#### Dark Heresy (2nd ed.)
+
+Synskin is a bio-reactive body glove with an inert non-reflective surface that moulds itself to the wearer’s form. It grants 2 Armour points to all locations not already armoured and the wearer gains a +10 bonus to Stealth tests. It also renders the wearer invisible to the use of preysense goggles and those with the Dark-sight trait.
+
+_Source: DH2 Core Rulebook, p. 173_
+
+## Targeting Monocle
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT intothestorm | 134 | .02 kg | Very Rare |
+
+### Description
+
+For a Rogue Trader, image is everything, both in terms of what it projects and what it conceals. A Targeting Monocle does both—it gives the impression of someone more willing to wear a cumbersome affectation than receive normal ocular augmentics, while secretly providing a dazzling display of information to the user via translucent projections directly to the eye. Distances, wind velocity, infra-red detections, target movement, and more are visible overlaying the normal visual image. Advanced models can link into specially upgraded guns to also include precise firing solutions, ammunition count, and weapon status. A targeting monocle can either be a Motion Predictor, Photo Sight, Preysense Sight, or Telescopic Sight (this is determined when the monocle is acquired). However, it requires a Very Hard (–30) Scrutiny Test to determine this is anything but a Monocle. The Monocle must be linked (usually via a low-power vox connection) with a weapon, and counts as a weapon’s sight.
+
+_Source: RT intothestorm, p. 134_
 
 ## Trophy Rack
 
@@ -569,6 +863,7 @@ _Source: OW Hammer of The Emperor, p. 125_
 | RT Core Rulebook | 141 | 8 kg | — | Plentiful |
 | BC Core Rulebook | 182 | 8 kg | — | Plentiful |
 | OW Core Rulebook | 198 | 8 kg | — | Scarce |
+| DH2 Core Rulebook | 171 | 8 kg | — | Scarce |
 
 ### Description
 
@@ -593,6 +888,72 @@ _Source: BC Core Rulebook, p. 182_
 Void suits are clumsy affairs designed to protect a user against vacuum. A Common Craftsmanship void suit has 12 hours of air and imposes a –10 penalty to Agility Tests. Poor Craftsmanship versions have six hours of air, while Good and Best Craftsmanship versions eliminate the Agility penalty.
 
 _Source: OW Core Rulebook, p. 199_
+
+#### Dark Heresy (2nd ed.)
+
+These fully-sealed suits are essential for operating in the vacuum of space, but can also be useful in toxic or hostile environments. A Common craftsmanship void suit has 12 hours of air and imposes a –10 penalty to Agility tests. Poor craftsmanship versions have six hours of air, while Good and Best craftsmanship versions eliminate the Agility penalty.
+
+_Source: DH2 Core Rulebook, p. 173_
+
+## Vox-Phonograph
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 128 | 20 kg | 200 | Average |
+
+### Description
+
+A domestic toy of the wealthy, phonographs are bulky table-piece devices of clockwork-cogs, switches, vox-grills, sounding horns and lens-projectors, built to play music or provide flickering holo-lantern shows. The usual fare for a vox-phonograph is orchestral symphonies, inspirational Ecclesiarchy sermons, issued guild reports and pict-slides,
+
+_Source: DH1 The Inquisitor's Handbook, p. 129_
+
+## Vox-Phonograph (Cylinder)
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 128 | 1 kg | 20+ | Common |
+
+### Description
+
+A domestic toy of the wealthy, phonographs are bulky table-piece devices of clockwork-cogs, switches, vox-grills, sounding horns and lens-projectors, built to play music or provide flickering holo-lantern shows. The usual fare for a vox-phonograph is orchestral symphonies, inspirational Ecclesiarchy sermons, issued guild reports and pict-slides,
+
+_Source: DH1 The Inquisitor's Handbook, p. 129 (described under “Vox-Phonograph”)_
+
+## Vox-Thief (Long-Range)
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 128 | 15 kg | 3,000 | Rare |
+
+### Description
+
+This complex device of the Omnissiah’s arts is designed to pick up, store and analyse both vox and data transmissions in the surrounding area. They can either be used by an operator or can be covertly hidden to record in a particular area. Using a vox-thief ’s basic functions requires a successful Difficult (–10) Tech-Use Test and may be made considerably harder by the nature of the task. Additionally, heavily encrypted signals need further analysis to break their code. Short-range vox-thieves are the size of a data-slate and have a range of about two to three kilometres, while long-range models are larger units, containing a powerful in-built cogitator and are comparable to military vox-casters in size (a large backpack), with a range of up to 50 kilometres. In both cases, this range can be reduced dramatically by local conditions.
+
+_Source: DH1 The Inquisitor's Handbook, p. 129 (described under “Vox-Thief”)_
+
+## Vox-Thief (Short-Range)
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 128 | 0.5 kg | 500 | Rare |
+
+### Description
+
+This complex device of the Omnissiah’s arts is designed to pick up, store and analyse both vox and data transmissions in the surrounding area. They can either be used by an operator or can be covertly hidden to record in a particular area. Using a vox-thief ’s basic functions requires a successful Difficult (–10) Tech-Use Test and may be made considerably harder by the nature of the task. Additionally, heavily encrypted signals need further analysis to break their code. Short-range vox-thieves are the size of a data-slate and have a range of about two to three kilometres, while long-range models are larger units, containing a powerful in-built cogitator and are comparable to military vox-casters in size (a large backpack), with a range of up to 50 kilometres. In both cases, this range can be reduced dramatically by local conditions.
+
+_Source: DH1 The Inquisitor's Handbook, p. 129 (described under “Vox-Thief”)_
+
+## Ward Accessor
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 128 | — | 25 | Average |
+
+### Description
+
+Although often ritualised and little understood by most who use them, ward accessors are electronic passes that allow access to certain areas that are otherwise restricted. Such security measures are commonplace in hive cities where individual citizens and workers usually find certain places off-limits. Individual accessors vary widely in appearance, from simple cards to holo-coins, badges of office or even great seals, depending on just where the security is located and what is being guarded. The cost listed here is for a “blank” accessor (a potentially dubious but not illegal item) ready to be programmed with a code. For most hive citizens who spend their lives trudging from their hab-stacks and mid-hive tenement blocks to dreary and repetitive jobs in the manufactorum, the service-corps and work crews, life represents a somewhat bleak monotony against which they struggle to make something of their sparse conditions, raise families and hope never to suffer the attentions of the nameless horrors that they fear are lurking in the dark universe beyond. On most Imperial hive worlds (and those of Calixis are no different), what little mass media exists is rigidly controlled by the Ecclesiarchy and state for reasons of security and moral instruction. Rampant materialism, outside of the rarefied classes of the highborn and wealthy, is all but unknown. But even the most unimaginative hab-dweller needs some kind of diversion and entertainment to take their minds off their hardships and fears. While the Imperial Creed and the Ecclesiarchy provide great solace for many, the average hive-worlder likes their pleasures simple, direct and visceral—taverns, refectories, music halls and cook-shops offer the most commonplace daily escapes, while visits to holo-lantern shows, the carnivora or circus, or the greenery of a sealed arbour dome, are costly and rare excursions. There are, of course, some for whom these diversions are not enough; they plunge past the bright lights of the entertainment ’bergs into the shadows that stretch all the way down to the dangerous sinks and stews of underhive. There they find darker forms of quasi-legal and outright forbidden escapes, including the blood sport pits, wager-halls and fighting arenas, pound bars and dust dens, and all manner of other vices offered by a seething criminal underclass—watched over by enforcers often either corrupt themselves, or more interested in maintaining order than the law. Worst still for those who seek such escapes, weakness, ill-fortune or fatal curiosity lead to far more forbidden fruit, whose cost is greater than mere life.
+
+_Source: DH1 The Inquisitor's Handbook, p. 129_
 
 ## Whisper Boots
 

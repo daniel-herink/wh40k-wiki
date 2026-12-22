@@ -200,5 +200,54 @@
         }
       ]
     }
+  },
+  "dh1-daemon-hunter": {
+    "132": {
+      "Nemesis Daemon Hammer": [
+        {
+          "name": "Nemesis Daemon Hammer (Grey Knights)"
+        }
+      ]
+    }
+  },
+  "dh1-creatures-anathema": {
+    "88": {
+      "Whisper Line": [
+        {
+          "name": "Whisper Line",
+          "desc": {
+            "page": 88,
+            "between": [
+              "Another sign of the Enoulians",
+              " Exotic <!-- table: weapo"
+            ]
+          }
+        }
+      ],
+      "Shard Pistol": [
+        {
+          "name": "Shard Pistol",
+          "desc": {
+            "page": 88,
+            "between": [
+              "These weapons are often carried by Enoulians",
+              " Whisper Line Another sign"
+            ]
+          }
+        }
+      ],
+      "Shard Rifle": [
+        {
+          "name": "Shard Rifle",
+          "desc": {
+            "page": 88,
+            "between": [
+              "These weapons are often carried by Enoulians",
+              " Whisper Line Another sign"
+            ]
+          }
+        }
+      ]
+    }
   }
 }

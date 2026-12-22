@@ -2,5 +2,184 @@
  "source_path": "Rogue Trader/Rogue Trader - Stars of Inequity.pdf",
  "slug": "rt-stars-of-inequity",
  "line": "rt",
- "tables": []
+ "tables": [
+  {
+   "page": 94,
+   "header": [
+    "Name",
+    "Locations",
+    "AP",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "armour",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Delphis Mark II “Prensio” Lifter Armour",
+      "Locations": "All",
+      "AP": "9",
+      "Wt": "155kg",
+      "Availability": "Extremely Rare"
+     },
+     "section": null,
+     "y": 721.0
+    },
+    {
+     "cells": {
+      "Name": "Resciscum Exploration Suit",
+      "Locations": "All",
+      "AP": "4",
+      "Wt": "22kg",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 733.5
+    }
+   ],
+   "header_x": [
+    56.9,
+    230.0,
+    321.6,
+    367.7,
+    431.0
+   ],
+   "y": 709.0,
+   "zone": {
+    "x0": 48.9,
+    "x1": 603.8,
+    "baselines": [
+     709.0,
+     721.0,
+     733.5
+    ]
+   }
+  },
+  {
+   "page": 96,
+   "header": [
+    "Name",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "gear",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Melta-drill",
+      "Wt": "15kg",
+      "Availability": "Extremely Rare"
+     },
+     "section": null,
+     "y": 81.5
+    },
+    {
+     "cells": {
+      "Name": "Planetary Codex",
+      "Wt": "4kg",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 94.0
+    },
+    {
+     "cells": {
+      "Name": "Light-bringer Torch",
+      "Wt": "6kg",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 106.0
+    },
+    {
+     "cells": {
+      "Name": "Mezoa-pattern Long-Distance Extendable Retraction Rod",
+      "Wt": "5kg",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 124.0
+    },
+    {
+     "cells": {
+      "Name": "Portable Gravity Adjustment Panels",
+      "Wt": "50kg (or heavier)",
+      "Availability": "Average"
+     },
+     "section": null,
+     "y": 141.5
+    },
+    {
+     "cells": {
+      "Name": "Tenvis-pattern Hydromotion Boots",
+      "Wt": "4kg",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 154.0
+    },
+    {
+     "cells": {
+      "Name": "Grapplewhip",
+      "Wt": "3kg",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 166.5
+    },
+    {
+     "cells": {
+      "Name": "Exploration Mechadendrite",
+      "Wt": "6kg",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 178.5
+    },
+    {
+     "cells": {
+      "Name": "Joint Reconfiguration Augmentations",
+      "Wt": "2kg",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 191.0
+    },
+    {
+     "cells": {
+      "Name": "Synford-pattern Rapid Deployment Shelter",
+      "Wt": "200kg (or heavier)",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 203.5
+    }
+   ],
+   "header_x": [
+    56.9,
+    265.1,
+    378.1
+   ],
+   "y": 69.0,
+   "zone": {
+    "x0": 48.9,
+    "x1": 603.8,
+    "baselines": [
+     69.0,
+     81.5,
+     94.0,
+     106.0,
+     118.5,
+     124.0,
+     129.5,
+     141.5,
+     154.0,
+     166.5,
+     178.5,
+     191.0,
+     203.5
+    ]
+   }
+  }
+ ]
 }

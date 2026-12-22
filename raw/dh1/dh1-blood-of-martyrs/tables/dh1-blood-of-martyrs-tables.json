@@ -749,6 +749,91 @@
      728.5
     ]
    }
+  },
+  {
+   "page": 127,
+   "header": [
+    "Name",
+    "Cost"
+   ],
+   "kind": "gear",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Baptism",
+      "Cost": "150"
+     },
+     "section": null,
+     "y": 651.5
+    },
+    {
+     "cells": {
+      "Name": "Blessing A Melee Weapon",
+      "Cost": "100"
+     },
+     "section": null,
+     "y": 664.0
+    },
+    {
+     "cells": {
+      "Name": "Blessing A Ranged Weapon",
+      "Cost": "100"
+     },
+     "section": null,
+     "y": 677.5
+    },
+    {
+     "cells": {
+      "Name": "Blessing An Individual",
+      "Cost": "75"
+     },
+     "section": null,
+     "y": 691.0
+    },
+    {
+     "cells": {
+      "Name": "Blessing An Undertaking",
+      "Cost": "500"
+     },
+     "section": null,
+     "y": 703.5
+    },
+    {
+     "cells": {
+      "Name": "Confession",
+      "Cost": "75"
+     },
+     "section": null,
+     "y": 716.0
+    },
+    {
+     "cells": {
+      "Name": "Sanctifying A Weapon",
+      "Cost": "500"
+     },
+     "section": null,
+     "y": 728.5
+    }
+   ],
+   "header_x": [
+    93.7,
+    273.0
+   ],
+   "y": 636.0,
+   "zone": {
+    "x0": 85.7,
+    "x1": 303.6,
+    "baselines": [
+     636.0,
+     651.5,
+     664.0,
+     677.5,
+     691.0,
+     703.5,
+     716.0,
+     728.5
+    ]
+   }
   }
  ]
 }

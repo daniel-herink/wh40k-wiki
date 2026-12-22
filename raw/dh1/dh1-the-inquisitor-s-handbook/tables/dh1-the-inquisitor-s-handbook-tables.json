@@ -616,6 +616,515 @@
    }
   },
   {
+   "page": 102,
+   "header": [
+    "Name",
+    "Locations",
+    "AP",
+    "Wt",
+    "Cost",
+    "Availability"
+   ],
+   "kind": "armour",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Banded Armour",
+      "Locations": "Arms, Body, Legs",
+      "AP": "3",
+      "Wt": "12kg",
+      "Cost": "50",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 91.5
+    },
+    {
+     "cells": {
+      "Name": "Bone",
+      "Locations": "Arms, Body, Legs",
+      "AP": "2",
+      "Wt": "12kg",
+      "Cost": "20",
+      "Availability": "Average"
+     },
+     "section": null,
+     "y": 108.0
+    },
+    {
+     "cells": {
+      "Name": "Bracers",
+      "Locations": "Arms",
+      "AP": "1",
+      "Wt": "0.5kg",
+      "Cost": "10",
+      "Availability": "Plentiful"
+     },
+     "section": null,
+     "y": 125.0
+    },
+    {
+     "cells": {
+      "Name": "Heavy Plate",
+      "Locations": "Head, Arms, Body, Legs",
+      "AP": "6",
+      "Wt": "28kg",
+      "Cost": "300",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 141.5
+    },
+    {
+     "cells": {
+      "Name": "Scale Armour",
+      "Locations": "Arms, Body, Legs",
+      "AP": "3",
+      "Wt": "15kg",
+      "Cost": "1000",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 158.0
+    },
+    {
+     "cells": {
+      "Name": "Scrag Furs",
+      "Locations": "Body",
+      "AP": "2",
+      "Wt": "7kg",
+      "Cost": "5",
+      "Availability": "Common"
+     },
+     "section": null,
+     "y": 175.0
+    },
+    {
+     "cells": {
+      "Name": "Silkmail",
+      "Locations": "Arms, Body, Legs",
+      "AP": "3",
+      "Wt": "5kg",
+      "Cost": "150",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 191.5
+    }
+   ],
+   "header_x": [
+    54.0,
+    159.7,
+    281.7,
+    342.7,
+    407.4,
+    465.0
+   ],
+   "y": 75.0,
+   "zone": {
+    "x0": 46.0,
+    "x1": 603.8,
+    "baselines": [
+     75.0,
+     91.5,
+     108.0,
+     125.0,
+     141.5,
+     158.0,
+     175.0,
+     191.5
+    ]
+   }
+  },
+  {
+   "page": 105,
+   "header": [
+    "Name",
+    "Cost",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "gear",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Braid Cloak",
+      "Cost": "80",
+      "Wt": "2kg",
+      "Availability": "Uncommon"
+     },
+     "section": null,
+     "y": 85.0
+    },
+    {
+     "cells": {
+      "Name": "Caltrop",
+      "Cost": "6",
+      "Wt": "0.1kg",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 97.0
+    },
+    {
+     "cells": {
+      "Name": "Capsican Trap",
+      "Cost": "20",
+      "Wt": "3kg",
+      "Availability": "Uncommon"
+     },
+     "section": null,
+     "y": 109.5
+    },
+    {
+     "cells": {
+      "Name": "Feral Healer’s Kit",
+      "Cost": "50",
+      "Wt": "2kg",
+      "Availability": "Average"
+     },
+     "section": null,
+     "y": 122.5
+    },
+    {
+     "cells": {
+      "Name": "Feudal Healer’s Kit",
+      "Cost": "100",
+      "Wt": "3kg",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 135.5
+    },
+    {
+     "cells": {
+      "Name": "Glo-slug of Dusk",
+      "Cost": "8",
+      "Wt": "0.1kg",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 148.0
+    },
+    {
+     "cells": {
+      "Name": "Hunting Musk",
+      "Cost": "20",
+      "Wt": "0.2kg",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 161.0
+    },
+    {
+     "cells": {
+      "Name": "Kill Stick",
+      "Cost": "1",
+      "Wt": "0.3kg",
+      "Availability": "Common"
+     },
+     "section": null,
+     "y": 174.0
+    },
+    {
+     "cells": {
+      "Name": "Powder Bomb",
+      "Cost": "17",
+      "Wt": "1.5kg",
+      "Availability": "Uncommon"
+     },
+     "section": null,
+     "y": 187.0
+    },
+    {
+     "cells": {
+      "Name": "Skeleton Key",
+      "Cost": "24",
+      "Wt": "0.1kg",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 199.5
+    },
+    {
+     "cells": {
+      "Name": "Skem Net",
+      "Cost": "85",
+      "Wt": "3kg",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 212.5
+    },
+    {
+     "cells": {
+      "Name": "Sleep Dust†",
+      "Cost": "100",
+      "Wt": "0.5kg",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 225.5
+    },
+    {
+     "cells": {
+      "Name": "Smoke Flare†",
+      "Cost": "12",
+      "Wt": "0.4kg",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 238.5
+    },
+    {
+     "cells": {
+      "Name": "Soul Mask",
+      "Cost": "200",
+      "Wt": "1kg",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 251.0
+    },
+    {
+     "cells": {
+      "Name": "Sour Mud†",
+      "Cost": "45",
+      "Wt": "3kg",
+      "Availability": "Uncommon"
+     },
+     "section": null,
+     "y": 264.0
+    },
+    {
+     "cells": {
+      "Name": "Spark Rocks (2)",
+      "Cost": "2",
+      "Wt": "1kg",
+      "Availability": "Common"
+     },
+     "section": null,
+     "y": 277.0
+    },
+    {
+     "cells": {
+      "Name": "Spine Pick",
+      "Cost": "25",
+      "Wt": "1kg",
+      "Availability": "Uncommon"
+     },
+     "section": null,
+     "y": 289.0
+    },
+    {
+     "cells": {
+      "Name": "Stink Bomb",
+      "Cost": "6",
+      "Wt": "1kg",
+      "Availability": "Common"
+     },
+     "section": null,
+     "y": 302.5
+    },
+    {
+     "cells": {
+      "Name": "Syckle Oil",
+      "Cost": "12",
+      "Wt": "0.5kg",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 315.5
+    }
+   ],
+   "header_x": [
+    88.0,
+    171.5,
+    214.7,
+    251.1
+   ],
+   "y": 71.0,
+   "zone": {
+    "x0": 80.0,
+    "x1": 321.0,
+    "baselines": [
+     71.0,
+     85.0,
+     97.0,
+     109.5,
+     122.5,
+     135.5,
+     148.0,
+     161.0,
+     174.0,
+     187.0,
+     199.5,
+     212.5,
+     222.0,
+     225.5,
+     235.0,
+     238.5,
+     251.0,
+     260.5,
+     264.0,
+     277.0,
+     289.0,
+     302.5,
+     315.5
+    ]
+   }
+  },
+  {
+   "page": 107,
+   "kind": "gear",
+   "title": "Consumables",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Cost",
+    "Wt",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Belly-Churn†",
+      "Cost": "10",
+      "Wt": "1kg",
+      "Availability": "Average"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Spirit Tonic†",
+      "Cost": "12",
+      "Wt": "0.1kg",
+      "Availability": "Common"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Styger Milk",
+      "Cost": "75",
+      "Wt": "0.3kg",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": [
+    "† Cost indicates 1 dose."
+   ],
+   "zone": {
+    "x0": 84.0,
+    "x1": 487.0,
+    "baselines": [
+     70.5,
+     79.5,
+     83.0,
+     92.0,
+     95.5,
+     108.0,
+     117.0,
+     145.0
+    ]
+   }
+  },
+  {
+   "page": 107,
+   "kind": "gear",
+   "title": "Services",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Cost",
+    "Availability",
+    "Notes"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Guard",
+      "Cost": "75*",
+      "Availability": "Average",
+      "Notes": "Fights for you"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Guide",
+      "Cost": "15*",
+      "Availability": "Scarce",
+      "Notes": "+20 bonus on Navigation and Survival Tests"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Medicae, Feral",
+      "Cost": "50",
+      "Availability": "Scarce",
+      "Notes": "Int 40, Medicae, unpleasant herbs"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Medicae, Feudal",
+      "Cost": "75",
+      "Availability": "Scarce",
+      "Notes": "Int 40, Medicae, leeches"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Parasite Removal",
+      "Cost": "20",
+      "Availability": "Average",
+      "Notes": "Removes parasites"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Porter",
+      "Cost": "10*",
+      "Availability": "Plentiful",
+      "Notes": "Carries gear"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Trophy Maker",
+      "Cost": "50",
+      "Availability": "Scarce",
+      "Notes": "Prepares and preserves trophies"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": [],
+   "zone": {
+    "x0": 84.0,
+    "x1": 548.1,
+    "baselines": [
+     145.0,
+     157.5,
+     170.0,
+     182.0,
+     194.5,
+     207.0,
+     219.5,
+     232.0
+    ]
+   }
+  },
+  {
    "page": 121,
    "header": [
     "Name",
@@ -2246,6 +2755,480 @@
    }
   },
   {
+   "page": 126,
+   "header": [
+    "Name",
+    "Locations",
+    "AP",
+    "Wt",
+    "Cost",
+    "Availability"
+   ],
+   "kind": "armour",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Hardened Body Glove",
+      "Locations": "Arms, Body, Legs",
+      "AP": "3",
+      "Wt": "5kg",
+      "Cost": "300",
+      "Availability": "Rare"
+     },
+     "section": "Advanced Armour",
+     "y": 669.5
+    },
+    {
+     "cells": {
+      "Name": "Volcanis Shroud",
+      "Locations": "Head, Arms, Body, Legs",
+      "AP": "3 (6)",
+      "Wt": "20kg",
+      "Cost": "350",
+      "Availability": "Average"
+     },
+     "section": "Advanced Armour",
+     "y": 680.5
+    },
+    {
+     "cells": {
+      "Name": "Magistratum Carapace",
+      "Locations": "Head, Arms, Body, Legs",
+      "AP": "5",
+      "Wt": "16kg",
+      "Cost": "1,100",
+      "Availability": "Rare"
+     },
+     "section": "Carapace Armour",
+     "y": 708.5
+    },
+    {
+     "cells": {
+      "Name": "Mirker’s Greaves",
+      "Locations": "Legs",
+      "AP": "4",
+      "Wt": "8kg",
+      "Cost": "50",
+      "Availability": "Average"
+     },
+     "section": "Primitive Armour",
+     "y": 736.5
+    }
+   ],
+   "header_x": [
+    54.0,
+    178.7,
+    299.7,
+    361.7,
+    413.4,
+    466.0
+   ],
+   "y": 644.5,
+   "zone": {
+    "x0": 46.0,
+    "x1": 603.8,
+    "baselines": [
+     644.5,
+     658.5,
+     669.5,
+     680.5,
+     697.5,
+     708.5,
+     725.0,
+     736.5
+    ]
+   }
+  },
+  {
+   "page": 128,
+   "kind": "gear",
+   "title": "Table 4–4: Personal Equipment",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Cost",
+    "Wt",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Axe-Rake",
+      "Cost": "20",
+      "Wt": "4kg",
+      "Availability": "Abundant"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Cognomen",
+      "Cost": "Varies",
+      "Wt": "—",
+      "Availability": "Plentiful"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Forgery Kit",
+      "Cost": "400",
+      "Wt": "Varies",
+      "Availability": "Scarce"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Gloom Eyes",
+      "Cost": "300",
+      "Wt": "—",
+      "Availability": "Scarce (Volg) or Very Rare (elsewhere)"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Heretic’s Wake Deck",
+      "Cost": "10",
+      "Wt": "—",
+      "Availability": "Scarce"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Holo Wafer",
+      "Cost": "5",
+      "Wt": "—",
+      "Availability": "Scarce"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Mantle Shrine",
+      "Cost": "30",
+      "Wt": "1kg",
+      "Availability": "Abundant"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Ocular Catechizer",
+      "Cost": "250",
+      "Wt": "—",
+      "Availability": "Scarce"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Penthrift Dreadfuls",
+      "Cost": "1",
+      "Wt": "—",
+      "Availability": "Average"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Salvation Auger (Basic)",
+      "Cost": "20",
+      "Wt": "—",
+      "Availability": "Common"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Salvation Auger (Superior)",
+      "Cost": "80",
+      "Wt": "—",
+      "Availability": "Average"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Vox-Phonograph",
+      "Cost": "200",
+      "Wt": "20kg",
+      "Availability": "Average"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Vox-Phonograph (Cylinder)",
+      "Cost": "20+",
+      "Wt": "1kg",
+      "Availability": "Common"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Vox-Thief (Short-Range)",
+      "Cost": "500",
+      "Wt": "0.5kg",
+      "Availability": "Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Vox-Thief (Long-Range)",
+      "Cost": "3,000",
+      "Wt": "15kg",
+      "Availability": "Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Ward Accessor",
+      "Cost": "25",
+      "Wt": "—",
+      "Availability": "Average"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": [],
+   "zone": {
+    "x0": 299.1,
+    "x1": 509.2,
+    "baselines": [
+     53.0,
+     73.0,
+     88.0,
+     103.5,
+     118.5,
+     133.0,
+     149.5,
+     164.5,
+     181.0,
+     195.5,
+     210.5,
+     226.0,
+     241.0,
+     257.0,
+     271.0,
+     287.5,
+     303.0,
+     318.0,
+     333.5,
+     349.0,
+     364.0
+    ]
+   }
+  },
+  {
+   "page": 132,
+   "kind": "gear",
+   "title": "Consumables",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Cost",
+    "Wt",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Gorsk White Gyn",
+      "Cost": "5",
+      "Wt": "—",
+      "Availability": "Common"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Quaddis Wine (Sorrowful Vintage)",
+      "Cost": "250",
+      "Wt": "—",
+      "Availability": "Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Quaddis Wine (Golden Tokay)",
+      "Cost": "1,000",
+      "Wt": "—",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Kataline Malmsey",
+      "Cost": "10,000+",
+      "Wt": "—",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": [],
+   "zone": {
+    "x0": 299.1,
+    "x1": 504.1,
+    "baselines": [
+     485.5,
+     499.5,
+     513.5,
+     527.5,
+     542.0,
+     556.0,
+     572.5,
+     575.5,
+     589.0,
+     661.0,
+     680.0,
+     733.0
+    ]
+   }
+  },
+  {
+   "page": 132,
+   "kind": "gear",
+   "title": "Drugs",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Cost",
+    "Wt",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Night Dust",
+      "Cost": "25",
+      "Wt": "—",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Panimmune",
+      "Cost": "40",
+      "Wt": "—",
+      "Availability": "Average"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Slam",
+      "Cost": "100",
+      "Wt": "—",
+      "Availability": "Common (Volg), Very Rare (elsewhere)"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Somna",
+      "Cost": "500",
+      "Wt": "—",
+      "Availability": "Scarce"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Verita",
+      "Cost": "500",
+      "Wt": "—",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": [
+    "† Cost is per dose."
+   ],
+   "zone": {
+    "x0": 299.1,
+    "x1": 508.6,
+    "baselines": [
+     485.5,
+     542.0,
+     556.0,
+     572.5,
+     575.5,
+     589.0,
+     604.0,
+     618.0,
+     632.0,
+     646.0,
+     661.0,
+     680.0,
+     733.0
+    ]
+   }
+  },
+  {
+   "page": 132,
+   "kind": "gear",
+   "title": "Services",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Cost",
+    "Wt",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Luminum Tats",
+      "Cost": "10–100",
+      "Wt": "—",
+      "Availability": "Average"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Resusatrix Chamber",
+      "Cost": "7,500",
+      "Wt": "200kg",
+      "Availability": "Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Resusatrix (Single Use)",
+      "Cost": "200",
+      "Wt": "—",
+      "Availability": "Rare"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": [],
+   "zone": {
+    "x0": 299.1,
+    "x1": 501.7,
+    "baselines": [
+     680.0,
+     694.0,
+     709.0,
+     721.0,
+     733.0
+    ]
+   }
+  },
+  {
    "page": 135,
    "header": [
     "Name",
@@ -2686,6 +3669,172 @@
      686.5,
      701.5,
      716.0
+    ]
+   }
+  },
+  {
+   "page": 138,
+   "kind": "armour",
+   "title": "Advanced Armour",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Locations",
+    "AP",
+    "Wt",
+    "Cost",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Dragon Scale",
+      "Locations": "Head, Arms, Body, Legs",
+      "AP": "8",
+      "Wt": "20kg",
+      "Cost": "7,500",
+      "Availability": "Tech-Priest Only"
+     },
+     "section": "Advanced Armour"
+    },
+    {
+     "cells": {
+      "Name": "Amulet of Warding",
+      "Locations": "Head, Arms, Body, Legs",
+      "AP": "†",
+      "Wt": "1kg",
+      "Cost": "30,000",
+      "Availability": "Very Rare"
+     },
+     "section": "Force Field"
+    }
+   ],
+   "footnotes": [
+    "† Reduce Damage by 3d10."
+   ],
+   "zone": {
+    "x0": 50.0,
+    "x1": 267.6,
+    "baselines": [
+     637.0,
+     656.0,
+     677.5,
+     693.0,
+     697.0
+    ]
+   }
+  },
+  {
+   "page": 141,
+   "kind": "gear",
+   "title": "Table 5–4: Implants And Blessings",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Cost",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Chem Gland",
+      "Cost": "5,000*",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Injector Rig",
+      "Cost": "750*",
+      "Availability": "Scarce"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Concealed Weapon Bionic (Poor)",
+      "Cost": "150**",
+      "Availability": "Scarce"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Concealed Weapon Bionic (Common)",
+      "Cost": "300**",
+      "Availability": "Scarce"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Concealed Weapon Bionic (Good)",
+      "Cost": "750**",
+      "Availability": "Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Hermetic Infusion (Common)",
+      "Cost": "3,000",
+      "Availability": "Tech-Priest Only"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Hermetic Infusion (Good)",
+      "Cost": "17,000",
+      "Availability": "Tech-Priest Only"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Mining Helot Augmetics",
+      "Cost": "2,000",
+      "Availability": "Scarce"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "The Rite of Setesh",
+      "Cost": "100,000",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Vehicle Interface Circuits",
+      "Cost": "2,000",
+      "Availability": "Rare"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": [],
+   "zone": {
+    "x0": 331.7,
+    "x1": 550.2,
+    "baselines": [
+     185.0,
+     200.0,
+     224.5,
+     236.5,
+     249.0,
+     261.0,
+     273.0,
+     285.5,
+     297.5,
+     309.5,
+     321.5,
+     334.0,
+     346.0,
+     358.0
     ]
    }
   },
@@ -3245,6 +4394,72 @@
      524.5,
      541.0,
      556.0
+    ]
+   }
+  },
+  {
+   "page": 156,
+   "kind": "gear",
+   "title": "Drugs and Substances",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Cost",
+    "Wt",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Dryas (per dose)",
+      "Cost": "200",
+      "Wt": "—",
+      "Availability": "Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Polygum",
+      "Cost": "75",
+      "Wt": "—",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Ration Grubs",
+      "Cost": "15",
+      "Wt": "—",
+      "Availability": "Average"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Coral Paste",
+      "Cost": "—/225†",
+      "Wt": "1kg",
+      "Availability": "Abundant (Spectoris), Very Rare (Elsewhere)"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": [
+    "† Coral Paste is readily available on Spectoris and free to that world’s agri-workers. Elsewhere it is a Very Rare and highly proscribed substance."
+   ],
+   "zone": {
+    "x0": 50.0,
+    "x1": 252.0,
+    "baselines": [
+     625.0,
+     637.0,
+     649.0,
+     662.5,
+     671.5,
+     674.5,
+     687.0
     ]
    }
   },

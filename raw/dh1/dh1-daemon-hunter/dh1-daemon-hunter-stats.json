@@ -1,8 +1,8 @@
 {
  "slug": "dh1-daemon-hunter",
  "pages": 146,
- "chars": 560284,
- "avg_chars": 3837,
+ "chars": 561014,
+ "avg_chars": 3842,
  "empty_pages": [
   1,
   143
@@ -11,12 +11,12 @@
  "glyphs": 582059,
  "dup_dropped": 31187,
  "rotated_dropped": 6702,
- "table_dropped": 2526,
+ "table_dropped": 3856,
  "running_dropped": 139,
  "drop_caps": 45,
- "tables_rendered": 6,
- "lig_joins": 292,
+ "tables_rendered": 10,
+ "lig_joins": 284,
  "dup_ratio": 0.0536,
- "seconds": 11.2,
+ "seconds": 9.3,
  "error": null
 }

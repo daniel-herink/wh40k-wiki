@@ -9,7 +9,6 @@ tags: [weapon, line-rt, line-ow, line-dh2]
 sources:
   - "rt/rt-corerulebook p132"
   - "ow/ow-core-rulebook p186"
-  - "ow/ow-game-master-s-kit p39"
   - "dh2/dh2-core-rulebook p160"
 class: ["Melee"]
 ---
@@ -22,7 +21,6 @@ class: ["Melee"]
 |---|---|---|---|---|---|---|---|---|
 | RT Core Rulebook | 132 | Melee | — | 1d10+2 I | 1 | Primitive | 4.5 kg | Scarce |
 | OW Core Rulebook | 186 | Melee | — | 1d10+2 I | 1 | Ogryn-Proof, Primitive (8) | 4.5 kg | Scarce |
-| OW Game Master's Kit | 39 | Melee | — | 1d10+2 I | 1 | Ogryn-Proof, Primitive (8) | — | — |
 | DH2 Core Rulebook | 160 | Melee | — | 1d10+3 I | 1 | Concussive (1), Primitive (8) | 4.5 kg | Scarce |
 
 ## Description

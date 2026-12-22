@@ -5257,27 +5257,36 @@ When added to any pole weapon such as a staff or flail, these censers can be lit
 
 True artists of the blade favour this stylised hilt grip, allowing them to wield their weapon with greater flexibility in swordplay. Such a grip adds +5 to Parry Tests made with this weapon.
 
-Table 5–7: Weapon Upgrades
+<!-- table: gear (structured; see tables/*-tables.json) -->
 
-Name Can Upgrade
+| Name | Upgrades |
+|---|---|
+| Belt Feed | Any Bolt or Solid Projectile weapon |
+| Censer Attachment | Any Two-handed Melee weapon |
+| Duellist’s Grip | Any Balanced Melee weapon |
+| Extended Magazine | Any Pistol or Basic weapon |
+| Fire Selector | Any Weapon with a clip size of 2+ and the ability to take multiple ammo types |
+| Mag-lock Holster/Scabbard | Any Pistol, Basic, Thrown, or Melee weapon |
+| Melee Attachment | Any Basic weapon |
+| Mono | Any Melee weapon |
+| Photo Sight | Any Ranged weapon |
+| Pistol Grip | Any Basic weapon |
+| Recoil Baffling | Any weapon with a Full Auto rate of fire |
+| Red Dot Laser Sight | Any Pistol or Basic weapon |
+| Silencer | Any Pistol or Basic weapon |
+| Spread Limiter | Any weapon with a Semi- or Full Auto rate of fire, or the Scatter Quality |
+| Storm Field | Any weapon with the Power Field Quality |
+| Suspensor | Any Heavy weapon |
+| Telescopic Sight | Any ranged weapon |
+| Venom Drip | Any bladed Primary or Chain weapon |
 
-Any Bolt or Solid Projectile Belt Feed weapon Censer Attachment Any Two-handed Melee weapon Duellist’s Grip Any Balanced Melee weapon Extended Magazine Any Pistol or Basic weapon
+ammo types.
 
-Any Weapon with a clip size of 2+ and the ability to take multiple ammo types. Mag-lock Holster/ Scabbard
+of fire
 
-Fire Selector
+Any weapon with a Semi-or Full
 
-Any Pistol, Basic, Thrown, or Melee weapon Melee Attachment Any Basic weapon Mono Any Melee weapon Photo Sight Any Ranged weapon Pistol Grip Any Basic weapon
-
-Any weapon with a Full Auto rate Recoil Baffling of fire Red Dot Laser Sight Any Pistol or Basic weapon Silencer Any Pistol or Basic weapon
-
-Any weapon with a Semi-or Full Auto rate of fire, or the Scatter Quality
-
-Spread Limiter
-
-Any weapon with the Power Field Storm Field Quality Suspensor Any Heavy weapon Telescopic Sight Any ranged weapon
-
-Any bladed Primary or Chain Venom Drip weapon
+Venom Drip weapon
 
 #### EXTENDED MAGAZINE
 
@@ -5375,15 +5384,24 @@ Almost completely devoid of any kind of recoil compensation, the weapon bucks an
 
 Re-chambered by some forgotten armourer, the weapon has been designed to be used with an outdated or hard-to-find ammo. This means the majority of the rounds its uses will be crafted from crude modifications or poor replacements. The weapon reduces the Damage it deals by –1 and gains the Unreliable Quality, or loses the Reliable Quality instead if it possesses that Quality. Characters can, of course, try to find the specific ammo for their unusual weapon using the rules below for Special Ammunition, counting a clip for the weapon as Average Availability, which will negate the effects of the downgrade when used.
 
-Table 5–8: Weapon Downgrades
+<!-- table: gear (structured; see tables/*-tables.json) -->
 
-Name Can Upgrade Ammo Glutton Any weapon Cursed Metal Any weapon Feral Manufacture Any ranged weapon
+| Name | Upgrades |
+|---|---|
+| Ammo Glutton | Any weapon |
+| Cursed Metal | Any weapon |
+| Feral Manufacture | Any ranged weapon |
+| Fiendish Recoil | Any weapon with a Full Auto rate of fire |
+| Homemade Rounds | Any Bolt or Solid Projectile weapon |
+| Noxious Discharge | Any ranged weapon |
+| Overloaded Frame | Any Basic weapon |
+| Scavenged | Any weapon |
+| Single Shot | Any weapon with a Full or Semi Auto rate of fire |
+| Slow Recharge | Any Las or Melta weapon |
 
-Any weapon with a Full Auto rate Fiendish Recoil of fire
+of fire
 
-Any Bolt or Solid Projectile Homemade Rounds weapon Noxious Discharge Any ranged weapon Overloaded Frame Any Basic weapon Scavenged Any weapon
-
-Any weapon with a Full or Semi Single Shot Auto rate of fire Slow Recharge Any Las or Melta weapon
+Auto rate of fire
 
 #### NOXIOUS DISCHARGE
 
@@ -5429,37 +5447,24 @@ Explosive and filled with micro-shrapnel, these bullets are designed to shear fl
 
 Table 5–9: Special Ammunition
 
-Name Can Upgrade Availability
+<!-- table: gear (structured; see tables/*-tables.json) -->
 
-Hand Cannons, Shotguns (any type), Stub Revolvers, Stub Automatics
-
-Amputator Shells
-
-Scarce
-
-Any Solid Projectile Barbed Rounds Scarce weapon
-
-Any Solid Projectile Dumdum Bullets Average weapon
-
-Explosive Arrows Bow, Crossbow Scarce Hellfire Bolt Any Bolt weapon Very Rare Rounds
-
-High-grade Any Flame weapon Scarce Promethium
-
-Hot-shot Charge Pack
-
-Any Las Pistol or Basic Average weapon
-
-Any Solid Projectile Inferno Shells Scarce Pistol or Basic weapon
-
-Man-Stopper Bullets
-
-Any Solid Projectile Scarce Pistol or Basic weapon
-
-Metal Storm Any Bolt weapon Very Rare Rounds
-
-Purified Plasma Any Plasma weapon Very Rare Stalker Bolt Any Bolt weapon Very Rare Rounds
-
-Any Solid Projectile Tox Rounds Average Pistol or Basic weapon
+| Name | Upgrades | Availability |
+|---|---|---|
+| **Ammunition** |  |  |
+| Amputator Shells | Hand Cannons, Shotguns (any type), Stub Revolvers, Stub Automatics | Scarce |
+| Barbed Rounds | Any Solid Projectile weapon | Scarce |
+| Dumdum Bullets | Any Solid Projectile weapon | Average |
+| Explosive Arrows | Bow, Crossbow | Scarce |
+| Hellfire Bolt Rounds | Any Bolt weapon | Very Rare |
+| High-grade Promethium | Any Flame weapon | Scarce |
+| Hot-shot Charge Pack | Any Las Pistol or Basic weapon | Average |
+| Inferno Shells | Any Solid Projectile Pistol or Basic weapon | Scarce |
+| Man-Stopper Bullets | Any Solid Projectile Pistol or Basic weapon | Scarce |
+| Metal Storm Rounds | Any Bolt weapon | Very Rare |
+| Purified Plasma | Any Plasma weapon | Very Rare |
+| Stalker Bolt Rounds | Any Bolt weapon | Very Rare |
+| Tox Rounds | Any Solid Projectile Pistol or Basic weapon | Average |
 
 #### BARBED ROUNDS
 
@@ -5954,9 +5959,27 @@ One of more common illegal narcotics, obscura is widespread due to the many smug
 
 Table 5—15: Drugs and Consumables
 
-Name Wt Availability
+<!-- table: gear (structured; see tables/*-tables.json) -->
 
-Common (Poor), Average Alcohol† 0.5 kg (Common) Scarce (Good) Blue Fire† — Extremely Rare D-dust† — Unique De-Tox — Rare Frenzon† — Very Rare Lho Sticks† — Common Ligature Oils — Rare Mortis† — Very Rare Obscura† — Rare Plas — Very Rare Recaf — Abundant Rez† — Extremely Rare Rose† — Rare Scab† — Extremely Rare Slaught† — Scarce Spur† — Average Stimm† — Average
+| Name | Wt | Availability |
+|---|---|---|
+| Alcohol† | 0.5 kg | Common (Poor), Average (Common) Scarce (Good) |
+| Blue Fire† | — | Extremely Rare |
+| D-dust† | — | Unique |
+| De-Tox | — | Rare |
+| Frenzon† | — | Very Rare |
+| Lho Sticks† | — | Common |
+| Ligature Oils | — | Rare |
+| Mortis† | — | Very Rare |
+| Obscura† | — | Rare |
+| Plas | — | Very Rare |
+| Recaf | — | Abundant |
+| Rez† | — | Extremely Rare |
+| Rose† | — | Rare |
+| Scab† | — | Extremely Rare |
+| Slaught† | — | Scarce |
+| Spur† | — | Average |
+| Stimm† | — | Average |
 
 †Indicates a drug that can cause Addiction.
 
@@ -6214,7 +6237,16 @@ Perhaps the most powerful portable explosive in existence, melta-bombs use mango
 
 Table 5–17: Wargear
 
-Name Wt Availability Combat Webbing Harness 1 kg Scarce Grav Chute 15 kg Rare Helmet Augmentations 1 kg Rare Jump Pack 25 kg Rare Melta-bomb 12 kg Very Rare Psychic Hood 2 kg Extremely Rare
+<!-- table: gear (structured; see tables/*-tables.json) -->
+
+| Name | Wt | Availability |
+|---|---|---|
+| Combat Webbing Harness | 1 kg | Scarce |
+| Grav Chute | 15 kg | Rare |
+| Helmet Augmentations | 1 kg | Rare |
+| Jump Pack | 25 kg | Rare |
+| Melta-bomb | 12 kg | Very Rare |
+| Psychic Hood | 2 kg | Extremely Rare |
 
 user when it detonates). A melta-bomb explodes with 6d10 E Damage, Penetration 12 with a range of two meters. Any survivors must take an Agility Test or catch on fire.
 
@@ -6326,7 +6358,40 @@ The Heretic’s internal energies, either through biological or artificial sourc
 
 Table 5-18: Cybernetics
 
-Name Availability Ballistic Mechadendrite Very Rare Bionic Arm Scarce Bionic Legs/Locomotion Scarce Bionic Respiratory System Rare Black Blood Very Rare Blade-tines Rare Cerebral Implants Very Rare Chem Injector Rare Cranial Armour Scarce Cybernetic Senses Rare Embedded Auspex Rare Flesh Replenishment Extremely Rare Ferric Lure Implants Very Rare Luminen Capacitor Very Rare Interface Port Rare Internal Reservoir Rare Servo-Arm Extremely Rare Maglev Coils Very Rare Manipulator Mechadendrite Very Rare Mechanicus Assimilation Extremely Rare Medicae/Torture Mechadendrite Very Rare Mind Impulse Unit (MIU) Rare Nerve Induction Tines Rare Optical Mechadendrite Very Rare Pheromone Generator Very Rare Respiratory Implant Rare Skeletal Petrifaction Rare Synthmuscle Rare Tox Nails Scarce Utility Mechadendrite Very Rare
+<!-- table: gear (structured; see tables/*-tables.json) -->
+
+| Name | Availability |
+|---|---|
+| Ballistic Mechadendrite | Very Rare |
+| Bionic Arm | Scarce |
+| Bionic Legs/Locomotion | Scarce |
+| Bionic Respiratory System | Rare |
+| Black Blood | Very Rare |
+| Blade-tines | Rare |
+| Cerebral Implants | Very Rare |
+| Chem Injector | Rare |
+| Cranial Armour | Scarce |
+| Cybernetic Senses | Rare |
+| Embedded Auspex | Rare |
+| Flesh Replenishment | Extremely Rare |
+| Ferric Lure Implants | Very Rare |
+| Luminen Capacitor | Very Rare |
+| Interface Port | Rare |
+| Internal Reservoir | Rare |
+| Servo-Arm | Extremely Rare |
+| Maglev Coils | Very Rare |
+| Manipulator Mechadendrite | Very Rare |
+| Mechanicus Assimilation | Extremely Rare |
+| Medicae/Torture Mechadendrite | Very Rare |
+| Mind Impulse Unit (MIU) | Rare |
+| Nerve Induction Tines | Rare |
+| Optical Mechadendrite | Very Rare |
+| Pheromone Generator | Very Rare |
+| Respiratory Implant | Rare |
+| Skeletal Petrifaction | Rare |
+| Synthmuscle | Rare |
+| Tox Nails | Scarce |
+| Utility Mechadendrite | Very Rare |
 
 Test varies depending on the nature of the powered system. • Ordinary (+10): Simple Power Cell, Illuminator • Challenging (+0): Weapon Charge Pack, Data-Slate, Bridge Terminal • Difficult (–10): Shuttle electronics, Servo-Skull • Hard (–20): Lascannon Charge Pack, Servitor, Bridge Hololith • Very Hard (–30): Cogitator Core, Reactor Machine Spirit, Xenos Technology The device call also be used offensively, however it requires Talents to use properly (see page 127). Only a Heretic with Mechanicus Implants may use this device. Poor Craftsmanship variants impose a –10 penalty to all Toughness Tests made to use them (in effect, the Toughness Tests become one Degree more difficult). Good Craftsmanship variants grant a +10 bonus to all Toughness Tests made to use them (in effect, making the Tests one Degree easier).
 

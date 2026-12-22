@@ -2959,6 +2959,81 @@
   {
    "table": 17,
    "row": 0,
+   "name": "Anti-Tank Shell",
+   "kind": "gear",
+   "table_page": 195,
+   "section": null,
+   "match": "exact",
+   "chapter": 6,
+   "page": 195,
+   "heading": "ANTI-TANK SHELL",
+   "text": "These shells typically sacrifice explosive capacity for a hardened core and an increase in propellant to accelerate muzzle velocity. The proportionate increase in kinetic energy adds to the chance of these shells blasting through even the strongest of armours. Effects: An Anti-Tank shell has a Penetration of 12. Note that these shells may not be fired Indirectly.",
+   "chars": 365,
+   "categories": []
+  },
+  {
+   "table": 17,
+   "row": 1,
+   "name": "High Explosive Shell",
+   "kind": "gear",
+   "table_page": 195,
+   "section": null,
+   "match": "exact",
+   "chapter": 6,
+   "page": 195,
+   "heading": "HIGH EXPLOSIVE SHELL",
+   "text": "These shells are more commonly available than the specialized shells used in some artillery weapons and are the standard ammunition for a Leman Russ battle cannon. They use a generalised explosive core that sends a blast of shrapnel and a potent wave of concussive force through the target area. Effects: When fired, the weapon profile changes (Damage 3d10+10 X; Pen 8; Blast (10), Concussive (3)). Any other Qualities intrinsic to the weapon are unmodified.",
+   "chars": 458,
+   "categories": []
+  },
+  {
+   "table": 17,
+   "row": 2,
+   "name": "Illumination Shell",
+   "kind": "gear",
+   "table_page": 195,
+   "section": null,
+   "match": "exact",
+   "chapter": 6,
+   "page": 195,
+   "heading": "ILLUMINATION SHELL",
+   "text": "Essentially a massive flare, these shells are fired to light up battlefields under even the darkest of conditions. At the zenith of their fire arc, the shell deploys a massive parachute and ignites an enormous flare. Unless shot down, these shells fully illuminate more than a square kilometre for up to ten minutes. Much rarer than the Starflare round commonly used in mortars, the Illumination Shell is typically only deployed for armoured units operating without access to such support. Effects: Once fired, the region beneath the descending flare is considered fully illuminated.",
+   "chars": 583,
+   "categories": []
+  },
+  {
+   "table": 17,
+   "row": 3,
+   "name": "Infernus Shell",
+   "kind": "gear",
+   "table_page": 195,
+   "section": null,
+   "match": "exact",
+   "chapter": 6,
+   "page": 195,
+   "heading": "INFERNUS SHELL",
+   "text": "These shells replace the standard high explosive contents of a normal artillery shell with incendiary material, commonly phosphorine or thermite. While the initial blast is substantially less damaging than a normal artillery shell, its victims are almost invariably set aflame. Effects: The weapon’s stat line changes as follows: Damage 2d10+10 E, Pen 6. It loses the Concussive Quality but gains the Flame Quality.",
+   "chars": 415,
+   "categories": []
+  },
+  {
+   "table": 17,
+   "row": 4,
+   "name": "Smoke Shell",
+   "kind": "gear",
+   "table_page": 195,
+   "section": null,
+   "match": "exact",
+   "chapter": 6,
+   "page": 195,
+   "heading": "SMOKE SHELL",
+   "text": "While most Imperial vehicles are equipped with short range smoke launchers, sometimes a tank commander wishes to shut down visibility some distance away from the vehicle. For such circumstances, these shells, loaded with thermal smoke and electromagnetic chaff, are ideal for eliminating visibility within a region for several minutes. Effects: Smoke shells do no Damage. Instead, their dense smoke blocks all natural, thermographic, and electronic visual devices within a 10-metre radius hemisphere for up to 10 Rounds. This duration is subject to the Game Master’s judgement based upon weather conditions.",
+   "chars": 607,
+   "categories": []
+  },
+  {
+   "table": 18,
+   "row": 0,
    "name": "Heavy Leathers",
    "kind": "armour",
    "table_page": 196,
@@ -2977,7 +3052,7 @@
    "category_text": "Primitive Armour is the norm on many feudal or feral planets, the lower levels of some hives where technology is unreliable or too expensive, and many alien worlds. Protection at this level often consists of reinforced animal hides, metal plating worn over the chest, chainmail, or combinations of these and other crude methods. Primitive armour will rarely stop a lasgun hit outright, but can turn a blade and is better than no protection at all."
   },
   {
-   "table": 17,
+   "table": 18,
    "row": 1,
    "name": "Chainmail Suit",
    "kind": "armour",
@@ -2997,7 +3072,7 @@
    "category_text": "Primitive Armour is the norm on many feudal or feral planets, the lower levels of some hives where technology is unreliable or too expensive, and many alien worlds. Protection at this level often consists of reinforced animal hides, metal plating worn over the chest, chainmail, or combinations of these and other crude methods. Primitive armour will rarely stop a lasgun hit outright, but can turn a blade and is better than no protection at all."
   },
   {
-   "table": 17,
+   "table": 18,
    "row": 2,
    "name": "Feudal World Plate",
    "kind": "armour",
@@ -3017,7 +3092,7 @@
    "category_text": "Primitive Armour is the norm on many feudal or feral planets, the lower levels of some hives where technology is unreliable or too expensive, and many alien worlds. Protection at this level often consists of reinforced animal hides, metal plating worn over the chest, chainmail, or combinations of these and other crude methods. Primitive armour will rarely stop a lasgun hit outright, but can turn a blade and is better than no protection at all."
   },
   {
-   "table": 17,
+   "table": 18,
    "row": 3,
    "name": "Death World Beast Hide Vest",
    "kind": "armour",
@@ -3037,7 +3112,7 @@
    "category_text": "Primitive Armour is the norm on many feudal or feral planets, the lower levels of some hives where technology is unreliable or too expensive, and many alien worlds. Protection at this level often consists of reinforced animal hides, metal plating worn over the chest, chainmail, or combinations of these and other crude methods. Primitive armour will rarely stop a lasgun hit outright, but can turn a blade and is better than no protection at all."
   },
   {
-   "table": 18,
+   "table": 19,
    "row": 0,
    "name": "Flak Helmet",
    "kind": "armour",
@@ -3057,7 +3132,7 @@
    "category_text": "The most common type of armour in the galaxy is Flak Armour, as it is standard issue to the countless millions of Imperial Guardsmen. Many layers of ablative and impact absorbent material go into making each suit, enough to deflect or negate most low-level attacks such as small arms, shrapnel, and proximity blasts. Solid hits from high impact weapons can generally negate it, but given that it is relatively lightweight, cheap to produce, and dependable in most combat situations, many veterans keep using it even when offered better. As long as the wearer is not on the target spot of the blast, Flak Armour counts as 1 AP higher against Damage from weapons with the Blast Quality."
   },
   {
-   "table": 18,
+   "table": 19,
    "row": 1,
    "name": "Flak Gauntlets",
    "kind": "armour",
@@ -3077,7 +3152,7 @@
    "category_text": "The most common type of armour in the galaxy is Flak Armour, as it is standard issue to the countless millions of Imperial Guardsmen. Many layers of ablative and impact absorbent material go into making each suit, enough to deflect or negate most low-level attacks such as small arms, shrapnel, and proximity blasts. Solid hits from high impact weapons can generally negate it, but given that it is relatively lightweight, cheap to produce, and dependable in most combat situations, many veterans keep using it even when offered better. As long as the wearer is not on the target spot of the blast, Flak Armour counts as 1 AP higher against Damage from weapons with the Blast Quality."
   },
   {
-   "table": 18,
+   "table": 19,
    "row": 2,
    "name": "Light Flak Cloak",
    "kind": "armour",
@@ -3097,7 +3172,7 @@
    "category_text": "The most common type of armour in the galaxy is Flak Armour, as it is standard issue to the countless millions of Imperial Guardsmen. Many layers of ablative and impact absorbent material go into making each suit, enough to deflect or negate most low-level attacks such as small arms, shrapnel, and proximity blasts. Solid hits from high impact weapons can generally negate it, but given that it is relatively lightweight, cheap to produce, and dependable in most combat situations, many veterans keep using it even when offered better. As long as the wearer is not on the target spot of the blast, Flak Armour counts as 1 AP higher against Damage from weapons with the Blast Quality."
   },
   {
-   "table": 18,
+   "table": 19,
    "row": 3,
    "name": "Flak Vest",
    "kind": "armour",
@@ -3117,7 +3192,7 @@
    "category_text": "The most common type of armour in the galaxy is Flak Armour, as it is standard issue to the countless millions of Imperial Guardsmen. Many layers of ablative and impact absorbent material go into making each suit, enough to deflect or negate most low-level attacks such as small arms, shrapnel, and proximity blasts. Solid hits from high impact weapons can generally negate it, but given that it is relatively lightweight, cheap to produce, and dependable in most combat situations, many veterans keep using it even when offered better. As long as the wearer is not on the target spot of the blast, Flak Armour counts as 1 AP higher against Damage from weapons with the Blast Quality."
   },
   {
-   "table": 18,
+   "table": 19,
    "row": 4,
    "name": "Flak Cloak",
    "kind": "armour",
@@ -3137,7 +3212,7 @@
    "category_text": "The most common type of armour in the galaxy is Flak Armour, as it is standard issue to the countless millions of Imperial Guardsmen. Many layers of ablative and impact absorbent material go into making each suit, enough to deflect or negate most low-level attacks such as small arms, shrapnel, and proximity blasts. Solid hits from high impact weapons can generally negate it, but given that it is relatively lightweight, cheap to produce, and dependable in most combat situations, many veterans keep using it even when offered better. As long as the wearer is not on the target spot of the blast, Flak Armour counts as 1 AP higher against Damage from weapons with the Blast Quality."
   },
   {
-   "table": 18,
+   "table": 19,
    "row": 5,
    "name": "Flak Coat",
    "kind": "armour",
@@ -3157,7 +3232,7 @@
    "category_text": "The most common type of armour in the galaxy is Flak Armour, as it is standard issue to the countless millions of Imperial Guardsmen. Many layers of ablative and impact absorbent material go into making each suit, enough to deflect or negate most low-level attacks such as small arms, shrapnel, and proximity blasts. Solid hits from high impact weapons can generally negate it, but given that it is relatively lightweight, cheap to produce, and dependable in most combat situations, many veterans keep using it even when offered better. As long as the wearer is not on the target spot of the blast, Flak Armour counts as 1 AP higher against Damage from weapons with the Blast Quality."
   },
   {
-   "table": 18,
+   "table": 19,
    "row": 6,
    "name": "Imperial Guard Flak Armour",
    "kind": "armour",
@@ -3177,7 +3252,7 @@
    "category_text": "The most common type of armour in the galaxy is Flak Armour, as it is standard issue to the countless millions of Imperial Guardsmen. Many layers of ablative and impact absorbent material go into making each suit, enough to deflect or negate most low-level attacks such as small arms, shrapnel, and proximity blasts. Solid hits from high impact weapons can generally negate it, but given that it is relatively lightweight, cheap to produce, and dependable in most combat situations, many veterans keep using it even when offered better. As long as the wearer is not on the target spot of the blast, Flak Armour counts as 1 AP higher against Damage from weapons with the Blast Quality."
   },
   {
-   "table": 19,
+   "table": 20,
    "row": 0,
    "name": "Carapace Helm",
    "kind": "armour",
@@ -3197,7 +3272,7 @@
    "category_text": "Carapace Armour is generally a sign of status and is mostly worn by Imperial officers and agents. Made from moulded plates of armaplas, ceramite, or other strong materials, it can cover the entire body or just sections depending on the desired level of protection. Storm Troopers, for example, wear full body suits including a helmet, while most soldiers are lucky to gain access to just a simple chestplate to wear over more comfortable mesh or flakweave suits. Some bodysuits have slots designed for simple carapace plates to be inserted in, so that the overall suits can be rapidly configured for as much or little protection as desired. Damaged plates can be more easily replaced without requiring the purchase of an entire new suit."
   },
   {
-   "table": 19,
+   "table": 20,
    "row": 1,
    "name": "Carapace Gauntlets",
    "kind": "armour",
@@ -3217,7 +3292,7 @@
    "category_text": "Carapace Armour is generally a sign of status and is mostly worn by Imperial officers and agents. Made from moulded plates of armaplas, ceramite, or other strong materials, it can cover the entire body or just sections depending on the desired level of protection. Storm Troopers, for example, wear full body suits including a helmet, while most soldiers are lucky to gain access to just a simple chestplate to wear over more comfortable mesh or flakweave suits. Some bodysuits have slots designed for simple carapace plates to be inserted in, so that the overall suits can be rapidly configured for as much or little protection as desired. Damaged plates can be more easily replaced without requiring the purchase of an entire new suit."
   },
   {
-   "table": 19,
+   "table": 20,
    "row": 2,
    "name": "Carapace Greaves",
    "kind": "armour",
@@ -3237,7 +3312,7 @@
    "category_text": "Carapace Armour is generally a sign of status and is mostly worn by Imperial officers and agents. Made from moulded plates of armaplas, ceramite, or other strong materials, it can cover the entire body or just sections depending on the desired level of protection. Storm Troopers, for example, wear full body suits including a helmet, while most soldiers are lucky to gain access to just a simple chestplate to wear over more comfortable mesh or flakweave suits. Some bodysuits have slots designed for simple carapace plates to be inserted in, so that the overall suits can be rapidly configured for as much or little protection as desired. Damaged plates can be more easily replaced without requiring the purchase of an entire new suit."
   },
   {
-   "table": 19,
+   "table": 20,
    "row": 3,
    "name": "Light Carapace",
    "kind": "armour",
@@ -3257,7 +3332,7 @@
    "category_text": "Carapace Armour is generally a sign of status and is mostly worn by Imperial officers and agents. Made from moulded plates of armaplas, ceramite, or other strong materials, it can cover the entire body or just sections depending on the desired level of protection. Storm Troopers, for example, wear full body suits including a helmet, while most soldiers are lucky to gain access to just a simple chestplate to wear over more comfortable mesh or flakweave suits. Some bodysuits have slots designed for simple carapace plates to be inserted in, so that the overall suits can be rapidly configured for as much or little protection as desired. Damaged plates can be more easily replaced without requiring the purchase of an entire new suit."
   },
   {
-   "table": 19,
+   "table": 20,
    "row": 4,
    "name": "Carapace Chestplate",
    "kind": "armour",
@@ -3277,7 +3352,7 @@
    "category_text": "Carapace Armour is generally a sign of status and is mostly worn by Imperial officers and agents. Made from moulded plates of armaplas, ceramite, or other strong materials, it can cover the entire body or just sections depending on the desired level of protection. Storm Troopers, for example, wear full body suits including a helmet, while most soldiers are lucky to gain access to just a simple chestplate to wear over more comfortable mesh or flakweave suits. Some bodysuits have slots designed for simple carapace plates to be inserted in, so that the overall suits can be rapidly configured for as much or little protection as desired. Damaged plates can be more easily replaced without requiring the purchase of an entire new suit."
   },
   {
-   "table": 19,
+   "table": 20,
    "row": 5,
    "name": "Storm Trooper Carapace",
    "kind": "armour",
@@ -3297,7 +3372,7 @@
    "category_text": "Carapace Armour is generally a sign of status and is mostly worn by Imperial officers and agents. Made from moulded plates of armaplas, ceramite, or other strong materials, it can cover the entire body or just sections depending on the desired level of protection. Storm Troopers, for example, wear full body suits including a helmet, while most soldiers are lucky to gain access to just a simple chestplate to wear over more comfortable mesh or flakweave suits. Some bodysuits have slots designed for simple carapace plates to be inserted in, so that the overall suits can be rapidly configured for as much or little protection as desired. Damaged plates can be more easily replaced without requiring the purchase of an entire new suit."
   },
   {
-   "table": 20,
+   "table": 21,
    "row": 0,
    "name": "Refractor Field",
    "kind": "force-field",
@@ -3312,7 +3387,7 @@
    "categories": []
   },
   {
-   "table": 20,
+   "table": 21,
    "row": 1,
    "name": "Conversion Field",
    "kind": "force-field",
@@ -3327,7 +3402,7 @@
    "categories": []
   },
   {
-   "table": 20,
+   "table": 21,
    "row": 2,
    "name": "Displacer Field",
    "kind": "force-field",
@@ -3342,7 +3417,7 @@
    "categories": []
   },
   {
-   "table": 20,
+   "table": 21,
    "row": 3,
    "name": "Power Field (Personal)",
    "kind": "force-field",
@@ -3357,7 +3432,7 @@
    "categories": []
   },
   {
-   "table": 20,
+   "table": 21,
    "row": 4,
    "name": "Power Field (Vehicle/Emplacement)",
    "kind": "force-field",
@@ -3372,7 +3447,7 @@
    "categories": []
   },
   {
-   "table": 21,
+   "table": 22,
    "row": 0,
    "name": "Chameleoline Cloak",
    "kind": "gear",
@@ -3387,7 +3462,7 @@
    "categories": []
   },
   {
-   "table": 21,
+   "table": 22,
    "row": 1,
    "name": "Clip/Drop Harness",
    "kind": "gear",
@@ -3402,7 +3477,7 @@
    "categories": []
   },
   {
-   "table": 21,
+   "table": 22,
    "row": 2,
    "name": "Deadspace Earpiece",
    "kind": "gear",
@@ -3417,7 +3492,7 @@
    "categories": []
   },
   {
-   "table": 21,
+   "table": 22,
    "row": 3,
    "name": "Filtration Plugs",
    "kind": "gear",
@@ -3432,7 +3507,7 @@
    "categories": []
   },
   {
-   "table": 21,
+   "table": 22,
    "row": 4,
    "name": "Photo-Visors/Contacts",
    "kind": "gear",
@@ -3447,7 +3522,7 @@
    "categories": []
   },
   {
-   "table": 21,
+   "table": 22,
    "row": 5,
    "name": "Preysense Goggles",
    "kind": "gear",
@@ -3462,7 +3537,7 @@
    "categories": []
   },
   {
-   "table": 21,
+   "table": 22,
    "row": 6,
    "name": "Rebreather",
    "kind": "gear",
@@ -3477,7 +3552,7 @@
    "categories": []
   },
   {
-   "table": 21,
+   "table": 22,
    "row": 7,
    "name": "Recoil Gloves",
    "kind": "gear",
@@ -3492,7 +3567,7 @@
    "categories": []
   },
   {
-   "table": 21,
+   "table": 22,
    "row": 8,
    "name": "Respirator/Gas Mask",
    "kind": "gear",
@@ -3507,7 +3582,7 @@
    "categories": []
   },
   {
-   "table": 21,
+   "table": 22,
    "row": 9,
    "name": "Survival Suit",
    "kind": "gear",
@@ -3522,7 +3597,7 @@
    "categories": []
   },
   {
-   "table": 21,
+   "table": 22,
    "row": 10,
    "name": "Synskin",
    "kind": "gear",
@@ -3537,7 +3612,7 @@
    "categories": []
   },
   {
-   "table": 21,
+   "table": 22,
    "row": 11,
    "name": "Void Suit",
    "kind": "gear",
@@ -3552,7 +3627,7 @@
    "categories": []
   },
   {
-   "table": 22,
+   "table": 23,
    "row": 0,
    "name": "Amasec",
    "kind": "gear",
@@ -3567,7 +3642,7 @@
    "categories": []
   },
   {
-   "table": 22,
+   "table": 23,
    "row": 1,
    "name": "De-Tox",
    "kind": "gear",
@@ -3582,7 +3657,7 @@
    "categories": []
   },
   {
-   "table": 22,
+   "table": 23,
    "row": 2,
    "name": "Frenzon",
    "kind": "gear",
@@ -3597,7 +3672,7 @@
    "categories": []
   },
   {
-   "table": 22,
+   "table": 23,
    "row": 3,
    "name": "Lho-Sticks",
    "kind": "gear",
@@ -3612,7 +3687,7 @@
    "categories": []
   },
   {
-   "table": 22,
+   "table": 23,
    "row": 4,
    "name": "Obscura",
    "kind": "gear",
@@ -3627,7 +3702,7 @@
    "categories": []
   },
   {
-   "table": 22,
+   "table": 23,
    "row": 5,
    "name": "Recaf",
    "kind": "gear",
@@ -3642,7 +3717,7 @@
    "categories": []
   },
   {
-   "table": 22,
+   "table": 23,
    "row": 6,
    "name": "Sacred Unguents",
    "kind": "gear",
@@ -3657,7 +3732,7 @@
    "categories": []
   },
   {
-   "table": 22,
+   "table": 23,
    "row": 7,
    "name": "Slaught",
    "kind": "gear",
@@ -3672,7 +3747,7 @@
    "categories": []
   },
   {
-   "table": 22,
+   "table": 23,
    "row": 8,
    "name": "Spook",
    "kind": "gear",
@@ -3687,7 +3762,7 @@
    "categories": []
   },
   {
-   "table": 22,
+   "table": 23,
    "row": 9,
    "name": "Stimm",
    "kind": "gear",
@@ -3702,7 +3777,7 @@
    "categories": []
   },
   {
-   "table": 22,
+   "table": 23,
    "row": 10,
    "name": "Tranq",
    "kind": "gear",
@@ -3717,7 +3792,7 @@
    "categories": []
   },
   {
-   "table": 23,
+   "table": 24,
    "row": 0,
    "name": "Accordion Wire",
    "kind": "gear",
@@ -3732,7 +3807,7 @@
    "categories": []
   },
   {
-   "table": 23,
+   "table": 24,
    "row": 1,
    "name": "Auspex/Scanner",
    "kind": "gear",
@@ -3747,7 +3822,7 @@
    "categories": []
   },
   {
-   "table": 23,
+   "table": 24,
    "row": 2,
    "name": "Auto Quill",
    "kind": "gear",
@@ -3762,7 +3837,7 @@
    "categories": []
   },
   {
-   "table": 23,
+   "table": 24,
    "row": 3,
    "name": "Calixian Infantryman’s PCTD",
    "kind": "gear",
@@ -3773,7 +3848,7 @@
    "categories": []
   },
   {
-   "table": 23,
+   "table": 24,
    "row": 4,
    "name": "Combi-tool",
    "kind": "gear",
@@ -3788,7 +3863,7 @@
    "categories": []
   },
   {
-   "table": 23,
+   "table": 24,
    "row": 5,
    "name": "Data-slate",
    "kind": "gear",
@@ -3803,7 +3878,7 @@
    "categories": []
   },
   {
-   "table": 23,
+   "table": 24,
    "row": 6,
    "name": "Demolition Charge",
    "kind": "gear",
@@ -3818,7 +3893,7 @@
    "categories": []
   },
   {
-   "table": 23,
+   "table": 24,
    "row": 7,
    "name": "Diagnostor",
    "kind": "gear",
@@ -3833,7 +3908,7 @@
    "categories": []
   },
   {
-   "table": 23,
+   "table": 24,
    "row": 8,
    "name": "Field Suture",
    "kind": "gear",
@@ -3848,7 +3923,7 @@
    "categories": []
   },
   {
-   "table": 23,
+   "table": 24,
    "row": 9,
    "name": "Glow-globe/Lamp Pack",
    "kind": "gear",
@@ -3863,7 +3938,7 @@
    "categories": []
   },
   {
-   "table": 23,
+   "table": 24,
    "row": 10,
    "name": "Grapnel & Line",
    "kind": "gear",
@@ -3878,7 +3953,7 @@
    "categories": []
   },
   {
-   "table": 23,
+   "table": 24,
    "row": 11,
    "name": "Grav Chute",
    "kind": "gear",
@@ -3893,7 +3968,7 @@
    "categories": []
   },
   {
-   "table": 23,
+   "table": 24,
    "row": 12,
    "name": "Injector",
    "kind": "gear",
@@ -3908,7 +3983,7 @@
    "categories": []
   },
   {
-   "table": 23,
+   "table": 24,
    "row": 13,
    "name": "Lascutter",
    "kind": "gear",
@@ -3923,7 +3998,7 @@
    "categories": []
   },
   {
-   "table": 23,
+   "table": 24,
    "row": 14,
    "name": "Laud Hailer",
    "kind": "gear",
@@ -3938,7 +4013,7 @@
    "categories": []
   },
   {
-   "table": 23,
+   "table": 24,
    "row": 15,
    "name": "Magboots",
    "kind": "gear",
@@ -3953,7 +4028,7 @@
    "categories": []
   },
   {
-   "table": 23,
+   "table": 24,
    "row": 16,
    "name": "Magnoculars",
    "kind": "gear",
@@ -3968,7 +4043,7 @@
    "categories": []
   },
   {
-   "table": 23,
+   "table": 24,
    "row": 17,
    "name": "Manacles",
    "kind": "gear",
@@ -3983,7 +4058,7 @@
    "categories": []
   },
   {
-   "table": 23,
+   "table": 24,
    "row": 18,
    "name": "Mantrap",
    "kind": "gear",
@@ -3998,7 +4073,7 @@
    "categories": []
   },
   {
-   "table": 23,
+   "table": 24,
    "row": 19,
    "name": "Medi-kit",
    "kind": "gear",
@@ -4013,7 +4088,7 @@
    "categories": []
   },
   {
-   "table": 23,
+   "table": 24,
    "row": 20,
    "name": "Melta Bomb",
    "kind": "gear",
@@ -4028,7 +4103,7 @@
    "categories": []
   },
   {
-   "table": 23,
+   "table": 24,
    "row": 21,
    "name": "Micro-bead",
    "kind": "gear",
@@ -4043,7 +4118,7 @@
    "categories": []
   },
   {
-   "table": 23,
+   "table": 24,
    "row": 22,
    "name": "Multicompass",
    "kind": "gear",
@@ -4058,7 +4133,7 @@
    "categories": []
   },
   {
-   "table": 23,
+   "table": 24,
    "row": 23,
    "name": "Multikey",
    "kind": "gear",
@@ -4073,7 +4148,7 @@
    "categories": []
   },
   {
-   "table": 23,
+   "table": 24,
    "row": 24,
    "name": "Munitorum Manual",
    "kind": "gear",
@@ -4088,7 +4163,7 @@
    "categories": []
   },
   {
-   "table": 23,
+   "table": 24,
    "row": 25,
    "name": "Pict Recorder",
    "kind": "gear",
@@ -4103,7 +4178,7 @@
    "categories": []
   },
   {
-   "table": 23,
+   "table": 24,
    "row": 26,
    "name": "Psy Focus",
    "kind": "gear",
@@ -4118,7 +4193,7 @@
    "categories": []
   },
   {
-   "table": 23,
+   "table": 24,
    "row": 27,
    "name": "Screamer",
    "kind": "gear",
@@ -4133,7 +4208,7 @@
    "categories": []
   },
   {
-   "table": 23,
+   "table": 24,
    "row": 28,
    "name": "Signal Jammer",
    "kind": "gear",
@@ -4148,7 +4223,7 @@
    "categories": []
   },
   {
-   "table": 23,
+   "table": 24,
    "row": 29,
    "name": "Static Generator",
    "kind": "gear",
@@ -4163,7 +4238,7 @@
    "categories": []
   },
   {
-   "table": 23,
+   "table": 24,
    "row": 30,
    "name": "Stummer",
    "kind": "gear",
@@ -4178,7 +4253,7 @@
    "categories": []
   },
   {
-   "table": 23,
+   "table": 24,
    "row": 31,
    "name": "Hand-Held Targeter",
    "kind": "gear",
@@ -4193,7 +4268,7 @@
    "categories": []
   },
   {
-   "table": 23,
+   "table": 24,
    "row": 32,
    "name": "Uplifting Primer",
    "kind": "gear",
@@ -4208,7 +4283,7 @@
    "categories": []
   },
   {
-   "table": 23,
+   "table": 24,
    "row": 33,
    "name": "Vox-caster",
    "kind": "gear",
@@ -4223,7 +4298,7 @@
    "categories": []
   },
   {
-   "table": 24,
+   "table": 25,
    "row": 0,
    "name": "Augur Array",
    "kind": "gear",
@@ -4238,7 +4313,7 @@
    "categories": []
   },
   {
-   "table": 24,
+   "table": 25,
    "row": 1,
    "name": "Autosanguine",
    "kind": "gear",
@@ -4253,7 +4328,7 @@
    "categories": []
   },
   {
-   "table": 24,
+   "table": 25,
    "row": 2,
    "name": "Baleful Eye",
    "kind": "gear",
@@ -4268,7 +4343,7 @@
    "categories": []
   },
   {
-   "table": 24,
+   "table": 25,
    "row": 3,
    "name": "Ballistic Mechadendrite",
    "kind": "gear",
@@ -4283,7 +4358,7 @@
    "categories": []
   },
   {
-   "table": 24,
+   "table": 25,
    "row": 4,
    "name": "Bionic Arm",
    "kind": "gear",
@@ -4298,7 +4373,7 @@
    "categories": []
   },
   {
-   "table": 24,
+   "table": 25,
    "row": 5,
    "name": "Bionic Legs",
    "kind": "gear",
@@ -4313,7 +4388,7 @@
    "categories": []
   },
   {
-   "table": 24,
+   "table": 25,
    "row": 6,
    "name": "Bionic Respiratory System",
    "kind": "gear",
@@ -4328,7 +4403,7 @@
    "categories": []
   },
   {
-   "table": 24,
+   "table": 25,
    "row": 7,
    "name": "Bionic Heart",
    "kind": "gear",
@@ -4343,7 +4418,7 @@
    "categories": []
   },
   {
-   "table": 24,
+   "table": 25,
    "row": 8,
    "name": "Calculus Logi Upgrade",
    "kind": "gear",
@@ -4358,7 +4433,7 @@
    "categories": []
   },
   {
-   "table": 24,
+   "table": 25,
    "row": 9,
    "name": "Cerebral Implants",
    "kind": "gear",
@@ -4373,7 +4448,7 @@
    "categories": []
   },
   {
-   "table": 24,
+   "table": 25,
    "row": 10,
    "name": "Cranial Armour",
    "kind": "gear",
@@ -4388,7 +4463,7 @@
    "categories": []
   },
   {
-   "table": 24,
+   "table": 25,
    "row": 11,
    "name": "Cybernetic Senses",
    "kind": "gear",
@@ -4403,7 +4478,7 @@
    "categories": []
   },
   {
-   "table": 24,
+   "table": 25,
    "row": 12,
    "name": "Ferric Lure Implants",
    "kind": "gear",
@@ -4418,7 +4493,7 @@
    "categories": []
   },
   {
-   "table": 24,
+   "table": 25,
    "row": 13,
    "name": "Interface Port",
    "kind": "gear",
@@ -4433,7 +4508,7 @@
    "categories": []
   },
   {
-   "table": 24,
+   "table": 25,
    "row": 14,
    "name": "Internal Reservoir",
    "kind": "gear",
@@ -4448,7 +4523,7 @@
    "categories": []
   },
   {
-   "table": 24,
+   "table": 25,
    "row": 15,
    "name": "Locator Matrix",
    "kind": "gear",
@@ -4463,7 +4538,7 @@
    "categories": []
   },
   {
-   "table": 24,
+   "table": 25,
    "row": 16,
    "name": "Luminen Capacitor",
    "kind": "gear",
@@ -4478,7 +4553,7 @@
    "categories": []
   },
   {
-   "table": 24,
+   "table": 25,
    "row": 17,
    "name": "Maglev Coils",
    "kind": "gear",
@@ -4493,7 +4568,7 @@
    "categories": []
   },
   {
-   "table": 24,
+   "table": 25,
    "row": 18,
    "name": "Manipulator Mechadendrite",
    "kind": "gear",
@@ -4508,7 +4583,7 @@
    "categories": []
   },
   {
-   "table": 24,
+   "table": 25,
    "row": 19,
    "name": "Medicae Mechadendrite",
    "kind": "gear",
@@ -4523,7 +4598,7 @@
    "categories": []
   },
   {
-   "table": 24,
+   "table": 25,
    "row": 20,
    "name": "Memorance Implant",
    "kind": "gear",
@@ -4538,7 +4613,7 @@
    "categories": []
   },
   {
-   "table": 24,
+   "table": 25,
    "row": 21,
    "name": "Mind Impulse Unit",
    "kind": "gear",
@@ -4553,7 +4628,7 @@
    "categories": []
   },
   {
-   "table": 24,
+   "table": 25,
    "row": 22,
    "name": "MIU Weapon Interface",
    "kind": "gear",
@@ -4568,7 +4643,7 @@
    "categories": []
   },
   {
-   "table": 24,
+   "table": 25,
    "row": 23,
    "name": "Optical Mechadendrite",
    "kind": "gear",
@@ -4583,7 +4658,7 @@
    "categories": []
   },
   {
-   "table": 24,
+   "table": 25,
    "row": 24,
    "name": "Respiratory Filter Implant",
    "kind": "gear",
@@ -4598,7 +4673,7 @@
    "categories": []
   },
   {
-   "table": 24,
+   "table": 25,
    "row": 25,
    "name": "Subskin Armour",
    "kind": "gear",
@@ -4613,7 +4688,7 @@
    "categories": []
   },
   {
-   "table": 24,
+   "table": 25,
    "row": 26,
    "name": "Synthmuscle",
    "kind": "gear",
@@ -4628,7 +4703,7 @@
    "categories": []
   },
   {
-   "table": 24,
+   "table": 25,
    "row": 27,
    "name": "Utility Mechadendrite",
    "kind": "gear",
@@ -4643,7 +4718,7 @@
    "categories": []
   },
   {
-   "table": 24,
+   "table": 25,
    "row": 28,
    "name": "Vocal Implant",
    "kind": "gear",
@@ -4658,7 +4733,7 @@
    "categories": []
   },
   {
-   "table": 24,
+   "table": 25,
    "row": 29,
    "name": "Volitor Implant",
    "kind": "gear",

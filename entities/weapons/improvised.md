@@ -12,7 +12,6 @@ sources:
   - "dw/dw-corerulebook p155"
   - "bc/bc-core-rulebook p166"
   - "ow/ow-core-rulebook p186"
-  - "ow/ow-game-master-s-kit p39"
   - "dh2/dh2-core-rulebook p160"
 class: ["Melee"]
 ---
@@ -28,7 +27,6 @@ class: ["Melee"]
 | DW Core Rulebook | 155 | Melee | — | 1d10–2 I | 0 | Primitive, Unbalanced | – | — | — | N/A | – |
 | BC Core Rulebook | 166 | Melee | — | 1d10 I | 0 | Primitive (7), Unbalanced | Varies Plentiful | — | — | — | — |
 | OW Core Rulebook | 186 | Melee | — | 1d10–2 I | 0 | Ogryn-Proof, Primitive (7), Unbalanced | — | — | — | — | — |
-| OW Game Master's Kit | 39 | Melee | — | 1d10–2 I | 0 | Ogryn-Proof, Primitive (7), Unbalanced | — | — | — | — | — |
 | DH2 Core Rulebook | 160 | Melee | — | 1d10–2 I | 0 | Primitive (7), Unbalanced | — | — | — | — | — |
 
 ## Description

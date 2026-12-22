@@ -1735,11 +1735,14 @@ The Slaugth possesses a frighteningly advanced mastery of biomechanical technolo
 
 Table 3-4: Necrotic Sceptre
 
-#### Exotic Weapon Class Range RoF Dam Pen Clip Rld Special Wt
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-† Necrotic Sceptre Basic 100m S/-/- 2d10+8 E 6 — N/A Disintegrate, 5 kg Recharge
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt |
+|---|---|---|---|---|---|---|---|---|---|
+| Necrotic Sceptre (Ranged) | Basic | 100m | S/–/– | 2d10+8 E | 6 | — | N/A | Disintegrate†, Recharge | 5 kg |
+| Necrotic Sceptre (Melee) | Melee | — | — | 1d10+15 E | 4 | — | — | Disintegrate† | 5 kg |
 
-† Melee — — 1d10+15 E 4 — — Disintegrate
+† Disintegrate (New Special Quality): Any victim suffering Critical Damage from this weapon is blasted into a cloud of ash and vapour and is completely destroyed.
 
 † Disintegrate (New Special Quality): Any victim suffering Critical Damage from this weapon is blasted into a cloud of ash and vapour and is completely destroyed.
 

@@ -253,6 +253,48 @@
    }
   },
   {
+   "page": 41,
+   "kind": "gear",
+   "title": "Special Ammunition",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Upgrades",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Tzeentchian Inferno Bolts",
+      "Upgrades": "Legion bolt pistols, bolters and combi-bolters",
+      "Availability": "Extremely Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Q’Sal Crystal Caster Shells",
+      "Upgrades": "Q’Sal Crystal Casters",
+      "Availability": "Extremely Rare"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": [],
+   "zone": {
+    "x0": 95.4,
+    "x1": 561.6,
+    "baselines": [
+     69.0,
+     81.0,
+     91.5,
+     108.5,
+     113.5,
+     136.0
+    ]
+   }
+  },
+  {
    "page": 42,
    "header": [
     "Name",

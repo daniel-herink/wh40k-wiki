@@ -3699,23 +3699,27 @@ Table 6–2: Melee Weapons
 
 Daemonhammers are more than simply a powerful and legendary weapon. When an Inquisitor wields one, he is wielding the very symbol of the Ordo Malleus. Daemonhammers are large, twohanded hammers made from rare ores and composites from humanity’s ancient past. Their hafts are covered in hexagramic wards and seals of warding, while their heads are emblazoned with the burning sigil of the Inquisition, from which emanates a crackling power-field. Daemonhammers are extremely rare, and granted only to the most trusted and respected Inquisitors of the Ordo Malleus. Although no details are known, it is rumoured that the number of Daemonhammers the Calixian Conclave possesses is very small. It is possible the only Daemonhammers in the Sector are those known as the Twelve Daemonhammers of the Crusade; legendary weapons said to be wielded by the Council of Twelve. These heroic daemonhunters are said to have fought at the forefront of the Angevin Crusade, and their weapons are in great demand amongst the Conclave’s most powerful members.
 
-† Name Class Rng Dmg Pen Wt Special Availability Power Weapons Arbites Ultima-pattern Power Maul (Low Power) Melee — 1d10 I 0 3 kg Shocking Rare Arbites Ultima-pattern Power Maul (High Power) Melee — 1d10+5 I 5 3 kg Power Field Rare
+<!-- table: weapon-thrown-or-grenade (structured; see tables/*-tables.json) -->
 
-Power Field, 2d10+1 Daemonhammer Melee — 8 5 kg Sanctified, Extremely Rare †† I Unwieldy
+| Name | Class | Range | Dam | Pen | Wt | Special | Availability |
+|---|---|---|---|---|---|---|---|
+| **Power Weapons** |  |  |  |  |  |  |  |
+| Arbites Ultima-pattern Power Maul (Low Power) | Melee | — | 1d10 I | 0 | 3 kg | Shocking | Rare |
+| Arbites Ultima-pattern Power Maul (High Power) | Melee | — | 1d10+5 I | 5 | 3 kg | Power Field | Rare |
+| Daemonhammer | Melee | — | 2d10+1 I†† | 8 | 5 kg | Power Field, Sanctified, Unwieldy | Extremely Rare |
+| Power Stake | Melee | — | 1d10+7 E | 5 | 1 kg | Power Field, Unbalanced, Sanctified | Very Rare |
+| **Primitive Weapons** |  |  |  |  |  |  |  |
+| Kineblades | Melee | WPB x5m | 1d5 R††† | 2 | 0.5 kg | — | Very Rare |
+| **Shock Weapons** |  |  |  |  |  |  |  |
+| Suppression Shield | Melee | — | 1d10 I | 0 | 5 kg | Defensive, Recharge, Shocking, | Rare |
+| **Exotic Weapons** |  |  |  |  |  |  |  |
+| Neuro-Gauntlet | Melee | — | 1d10 R | 8 | 2.5 kg | Tearing, Toxic | Extremely Rare |
 
-Power Field, Power Stake Melee — 1d10+7 E 5 1 kg Unbalanced, Very Rare Sanctified
+† Characters using melee weapons add their Strength Bonus to the Damage they inflict.
 
-Primitive Weapons
+†† Add double the user’s Strength Bonus to Damage inflicted.
 
-WPB 0.5 ††† Kineblades Melee 1d5 R 2 — Very Rare x5m kg
-
-Shock Weapons
-
-Defensive, Suppression Shield Melee — 1d10 I 0 5 kg Recharge, Rare Shocking,
-
-Exotic Weapons
-
-2.5 Neuro-Gauntlet Melee — 1d10 R 8 Tearing, Toxic Extremely Rare kg
+††† The psyker adds his Willpower Bonus instead of his Strength Bonus to Damage inflicted with kineblades.
 
 † Characters using melee weapons add their Strength Bonus to the Damage they inflict.
 
@@ -3786,13 +3790,18 @@ Despite the undeniable benefits of personal armour, not every situation allows f
 
 Table 6–4: Force Fields
 
-Protection Name Rating Wt Availability Refractor Field 30 0.5 kg Very Rare (Lathe-pattern)
+Protection 30 0.5 kg Very Rare
 
-Rosarius 50 0.5 kg Extremely Rare (Maccabien)
+<!-- table: force-field (structured; see tables/*-tables.json) -->
 
-Icon of the Just 55 0.5 kg Near Unique (Daemonsbane)
+| Name | Protection | Wt | Availability |
+|---|---|---|---|
+| Refractor Field (Lathe-pattern) | 30 | 0.5 kg | Very Rare |
+| Rosarius (Maccabien) | 50 | 0.5 kg | Extremely Rare |
+| Icon of the Just (Daemonsbane) | 55 | 0.5 kg | Near Unique |
+| Null Blocker (Lathe-pattern) | 60† | 0.5 kg | Extremely Rare |
 
-Null Blocker † 60 0.5 kg Extremely Rare (Lathe-pattern)
+† Protects against psychic powers only.
 
 † Protects against psychic powers only.
 

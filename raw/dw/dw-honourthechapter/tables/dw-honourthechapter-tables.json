@@ -807,6 +807,283 @@
      135.0
     ]
    }
+  },
+  {
+   "page": 137,
+   "header": [
+    "Name",
+    "Protection",
+    "Overload",
+    "Wt",
+    "Req",
+    "Renown"
+   ],
+   "kind": "force-field",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Argent Guide",
+      "Protection": "–",
+      "Overload": "–",
+      "Wt": "1",
+      "Req": "25",
+      "Renown": "Distinguished"
+     },
+     "section": null,
+     "y": 500.5
+    },
+    {
+     "cells": {
+      "Name": "The Bastion Unwavering",
+      "Protection": "60",
+      "Overload": "01",
+      "Wt": "15",
+      "Req": "70",
+      "Renown": "Hero"
+     },
+     "section": null,
+     "y": 513.5
+    },
+    {
+     "cells": {
+      "Name": "Correction of Flesh",
+      "Protection": "–",
+      "Overload": "–",
+      "Wt": "6",
+      "Req": "35",
+      "Renown": "Famed"
+     },
+     "section": null,
+     "y": 527.0
+    },
+    {
+     "cells": {
+      "Name": "Diomedes’ Grace",
+      "Protection": "–",
+      "Overload": "–",
+      "Wt": "45",
+      "Req": "35",
+      "Renown": "Hero"
+     },
+     "section": null,
+     "y": 540.0
+    },
+    {
+     "cells": {
+      "Name": "Entropic Field Generator",
+      "Protection": "40",
+      "Overload": "01",
+      "Wt": "5",
+      "Req": "50",
+      "Renown": "Famed"
+     },
+     "section": null,
+     "y": 553.0
+    },
+    {
+     "cells": {
+      "Name": "Hawk Wings",
+      "Protection": "–",
+      "Overload": "–",
+      "Wt": "55",
+      "Req": "60",
+      "Renown": "Distinguished"
+     },
+     "section": null,
+     "y": 566.0
+    },
+    {
+     "cells": {
+      "Name": "Libris Anomalus",
+      "Protection": "–",
+      "Overload": "–",
+      "Wt": "2",
+      "Req": "20",
+      "Renown": "Distinguished"
+     },
+     "section": null,
+     "y": 579.0
+    },
+    {
+     "cells": {
+      "Name": "The Lost Halo",
+      "Protection": "55",
+      "Overload": "01",
+      "Wt": "3",
+      "Req": "60",
+      "Renown": "Hero"
+     },
+     "section": null,
+     "y": 592.0
+    },
+    {
+     "cells": {
+      "Name": "Lion’s Mane",
+      "Protection": "–",
+      "Overload": "–",
+      "Wt": "2",
+      "Req": "40",
+      "Renown": "Hero"
+     },
+     "section": null,
+     "y": 605.5
+    },
+    {
+     "cells": {
+      "Name": "Orphean Key",
+      "Protection": "–",
+      "Overload": "–",
+      "Wt": "2",
+      "Req": "45",
+      "Renown": "Famed"
+     },
+     "section": null,
+     "y": 618.5
+    },
+    {
+     "cells": {
+      "Name": "Ran-Thawll’s Gaze",
+      "Protection": "–",
+      "Overload": "–",
+      "Wt": "1",
+      "Req": "30",
+      "Renown": "Famed"
+     },
+     "section": null,
+     "y": 631.5
+    },
+    {
+     "cells": {
+      "Name": "Record of Oblivion",
+      "Protection": "–",
+      "Overload": "–",
+      "Wt": "2",
+      "Req": "15",
+      "Renown": "Distinguished"
+     },
+     "section": null,
+     "y": 644.5
+    },
+    {
+     "cells": {
+      "Name": "Refuge in Defiance",
+      "Protection": "35",
+      "Overload": "01",
+      "Wt": "3",
+      "Req": "50",
+      "Renown": "Hero"
+     },
+     "section": null,
+     "y": 657.5
+    },
+    {
+     "cells": {
+      "Name": "Reliquary of Spite",
+      "Protection": "–",
+      "Overload": "–",
+      "Wt": "7",
+      "Req": "30",
+      "Renown": "Famed"
+     },
+     "section": null,
+     "y": 670.5
+    },
+    {
+     "cells": {
+      "Name": "Shroud of Yrnax",
+      "Protection": "–",
+      "Overload": "–",
+      "Wt": "5",
+      "Req": "35",
+      "Renown": "Hero"
+     },
+     "section": null,
+     "y": 684.0
+    },
+    {
+     "cells": {
+      "Name": "Sulla’s Unkindness",
+      "Protection": "–",
+      "Overload": "–",
+      "Wt": "5",
+      "Req": "50",
+      "Renown": "Hero"
+     },
+     "section": null,
+     "y": 697.0
+    },
+    {
+     "cells": {
+      "Name": "Tulius’ Insight",
+      "Protection": "–",
+      "Overload": "–",
+      "Wt": "6",
+      "Req": "35",
+      "Renown": "Hero"
+     },
+     "section": null,
+     "y": 710.0
+    },
+    {
+     "cells": {
+      "Name": "Valiant Legacy",
+      "Protection": "55",
+      "Overload": "01",
+      "Wt": "10",
+      "Req": "70",
+      "Renown": "Hero"
+     },
+     "section": null,
+     "y": 723.0
+    },
+    {
+     "cells": {
+      "Name": "The Mask of the Watcher",
+      "Protection": "–",
+      "Overload": "–",
+      "Wt": "2",
+      "Req": "40",
+      "Renown": "Hero"
+     },
+     "section": null,
+     "y": 736.0
+    }
+   ],
+   "header_x": [
+    100.0,
+    205.9,
+    295.2,
+    373.1,
+    419.2,
+    490.7
+   ],
+   "y": 487.5,
+   "zone": {
+    "x0": 92.0,
+    "x1": 605.0,
+    "baselines": [
+     487.5,
+     500.5,
+     513.5,
+     527.0,
+     540.0,
+     553.0,
+     566.0,
+     579.0,
+     592.0,
+     605.5,
+     618.5,
+     631.5,
+     644.5,
+     657.5,
+     670.5,
+     684.0,
+     697.0,
+     710.0,
+     723.0,
+     736.0
+    ]
+   }
   }
  ]
 }

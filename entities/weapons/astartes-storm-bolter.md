@@ -4,9 +4,10 @@ slug: astartes-storm-bolter
 type: weapon
 created: 2026-12-18
 updated: 2026-12-22
-lines: [dw, bc]
-tags: [weapon, line-dw, line-bc]
+lines: [dh1, dw, bc]
+tags: [weapon, line-dh1, line-dw, line-bc]
 sources:
+  - "dh1/dh1-daemon-hunter p133"
   - "dw/dw-corerulebook p146"
   - "bc/bc-core-rulebook p155"
 aliases: ["Legion Combibolter"]
@@ -17,12 +18,19 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability | Req | Renown |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW Core Rulebook | 146 | Basic | 100m | S/2/4 | 2d10+5 X | 5 | 60 | 2 Full | Storm, Tearing | 26 kg | — | 20 | Respected |
-| BC Core Rulebook (as “Legion Combibolter”) | 155 | Basic | 80m | S/4/– | 1d10+9X | 4 | 32 | 2 Full | Tearing, Twin-Linked | 15 kg | Extremely Rare | — | — |
+| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability | Req | Renown | Min. Rank |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Daemon Hunter | 133 | Basic | 100m | S/2/4 | 1d10+9 X | 5 | 60 | 2 Full | Storm, Tearing | 26 kg | — | — | — | 1 |
+| DW Core Rulebook | 146 | Basic | 100m | S/2/4 | 2d10+5 X | 5 | 60 | 2 Full | Storm, Tearing | 26 kg | — | 20 | Respected | — |
+| BC Core Rulebook (as “Legion Combibolter”) | 155 | Basic | 80m | S/4/– | 1d10+9X | 4 | 32 | 2 Full | Tearing, Twin-Linked | 15 kg | Extremely Rare | — | — | — |
 
 ## Description
+
+Grey Knight bolt weapons function in much the same way as regular bolt weapons, albeit of a larger design and more robust manufacture. The advantages they gain from their size and superior ammunition quality is included in their profile. These weapons are common to the Grey Knights and often mounted on the wrist so that they might have a free hand to wield their force halberd two-handed. Essentially incorporating two boltguns side-by-side, these weapons are often issued with Psybolt Ammunition (see page 75). Grey Knights wear their Storm Bolters on a special wrist mount that allows them to fire the bolter while keeping their hands free.
+
+_Source: DH1 Daemon Hunter, p. 133_
+
+### Deathwatch
 
 Storm bolters originated and still reside almost exclusively in the Adeptus Astartes. These weapons resemble two bolters with a single casing and a single trigger. They can lay down a barrage of fire rivalling heavy weapons, but with better portability. A storm bolter uses twin clips to feed its dual firing mechanisms.
 
@@ -44,11 +52,11 @@ _Source: BC Core Rulebook, p. 158_
 
 ## Man's Reach Exceeds His Grasp
 
-Applies to: Astartes weapons (Deathwatch) used by anyone who is not a Space Marine.
+Applies to: Astartes weapons (Deathwatch, and the Grey Knight weapons in DH1 Daemon Hunter) used by anyone who is not a Space Marine.
 
 Grave religious taboos exist throughout most of the Imperium against daring to touch weapons meant for the hands of the Emperor’s Angels of Death. Astartes weapons react violently to the grip of the unworthy, and men bearing terrible burn scars are living proof of a flamer’s outrage in the hands of an ignoble master. Still, there are invariably those bold and foolish enough to try taming the machine spirits of Astartes weapons. Obtaining an Astartes weapon should require considerable effort on a character’s part and never simply be the result of an Acquisition or Influence roll. Astartes Ranged weapons count as one Class heavier to anyone lacking in Space Marine physiology. For example a Pistol is a Basic weapon; a Basic weapon is Heavy, and so on. Furthermore, Astartes weapons impose a –30 penalty to all Tests made with them by presumptuous mortals due to improper scale, weight, and/or recoil— even in power armour. The GM may also choose to impose other problems from the rebellious machine spirit based on the nature of a weapon (a plasma weapon may require Toughness Tests from routine heat venting; a power weapon may run the risk of feedback, etc). Space Marines may use weapons scaled for normal humans without penalty if they choose, although the GM may wish to require that the Space Marine take an extra action or two to remove parts that get in the way (such as the trigger guard or the stock!).
 
-_Source: DW Core Rulebook, p. 147_
+_Source: DW Core Rulebook, p. 147; same text in DH1 Daemon Hunter, p. 131_
 
 ## Using Legion Weapons
 

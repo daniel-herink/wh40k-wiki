@@ -21,6 +21,7 @@ sources:
   - "ow/ow-hammer-of-the-emperor"
   - "rt/rt-corerulebook"
   - "rt/rt-faithandcoin"
+  - "rt/rt-hostileacquisitions"
   - "rt/rt-intothestorm"
 ---
 
@@ -31,6 +32,7 @@ sources:
 | [Accordion Wire](#accordion-wire) | OW |
 | [Aerial Pinions (4 line)](#aerial-pinions-4-line) | DH1 |
 | [Aerial Pinions (6 line)](#aerial-pinions-6-line) | DH1 |
+| [Aetherscrye Goggles](#aetherscrye-goggles) | RT |
 | [Almanac Astrae Divinitus](#almanac-astrae-divinitus) | RT |
 | [Amulet](#amulet) | DH1 |
 | [Aquila Magnificus](#aquila-magnificus) | RT |
@@ -46,6 +48,10 @@ sources:
 | [Auspex/Scanner](#auspex-scanner) | DH1, DH2, RT, BC, OW |
 | [Auto Quill](#auto-quill) | DH1, DH2, RT, OW |
 | [Auto-sense Goggles](#auto-sense-goggles) | DW |
+| [Beast Cage (Average)](#beast-cage-average) | RT |
+| [Beast Cage (Enormous)](#beast-cage-enormous) | RT |
+| [Beast Cage (Hulking)](#beast-cage-hulking) | RT |
+| [Beast Cage (Massive)](#beast-cage-massive) | RT |
 | [Beetle Tent (3 Person)](#beetle-tent-3-person) | DH1 |
 | [Beetle Tent (6 Person)](#beetle-tent-6-person) | DH1 |
 | [Beetle Tent (Extra Armour)](#beetle-tent-extra-armour) | DH1 |
@@ -60,13 +66,12 @@ sources:
 | [Camp Warders](#camp-warders) | DH1 |
 | [Cartograph](#cartograph) | DW, BC |
 | [Chaplet Ecclesiasticus](#chaplet-ecclesiasticus) | DH1 |
-| [Chrono](#chrono) | DH1, RT, DW, BC |
+| [Chrono](#chrono) | DH1, DH2, RT, DW, BC |
 | [Cilice](#cilice) | DH1 |
 | [Clavis](#clavis) | DW |
 | [Codex Astartes](#codex-astartes) | DW |
 | [Combi-Tool](#combi-tool) | DH1, DH2, RT, DW, BC, OW |
 | [Comm Leech](#comm-leech) | DH2, BC |
-| [Concealed Holster](#concealed-holster) | RT |
 | [Consecrated Scrolls](#consecrated-scrolls) | DH1, DH2 |
 | [Cryptus Shotgun Shells](#cryptus-shotgun-shells) | DH1 |
 | [Data-conduit cable (5m)](#data-conduit-cable-5m) | DH1 |
@@ -81,6 +86,8 @@ sources:
 | [Dreamjuice](#dreamjuice) | DH1 |
 | [Drop Canister](#drop-canister) | OW |
 | [Eikon](#eikon) | DH1 |
+| [Eldar Grav-platform](#eldar-grav-platform) | RT |
+| [Elseways Charts](#elseways-charts) | RT |
 | [Elucidator](#elucidator) | DW |
 | [Emergency Hab](#emergency-hab) | RT |
 | [Excruciator Kit](#excruciator-kit) | DH1, DH2 |
@@ -89,7 +96,7 @@ sources:
 | [Flak Spray](#flak-spray) | RT |
 | [Flex Tent](#flex-tent) | RT |
 | [Flip-Belt](#flip-belt) | RT |
-| [Forgery Kit](#forgery-kit) | BC |
+| [Forgery Kit](#forgery-kit) | DH1, BC |
 | [Fragment of the Tome of Ammicus Tole](#fragment-of-the-tome-of-ammicus-tole) | DH1 |
 | [Glidewing](#glidewing) | RT |
 | [Glow-Globe/Lamp](#glow-globe-lamp) | BC |
@@ -147,6 +154,7 @@ sources:
 | [Neural Scourge](#neural-scourge) | DH1 |
 | [Null Box](#null-box) | DH1 |
 | [Null Rod](#null-rod) | DH2, BC |
+| [Occlusive Vault](#occlusive-vault) | RT |
 | [Ork Pulsa-Mine](#ork-pulsa-mine) | DH1 |
 | [Physik Kit](#physik-kit) | RT |
 | [Pict Recorder](#pict-recorder) | DH1, DH2, RT, DW, BC, OW |
@@ -155,6 +163,7 @@ sources:
 | [Poi-Savant](#poi-savant) | DH1 |
 | [Power Board](#power-board) | RT |
 | [Prognosticaon](#prognosticaon) | DH1 |
+| [Prognosticator](#prognosticator) | RT |
 | [Promethium](#promethium) | DH1, RT, BC |
 | [Psy-Focus](#psy-focus) | DH1, DH2, RT, DW, BC, OW |
 | [Psy-Tracker](#psy-tracker) | DH1 |
@@ -212,6 +221,8 @@ sources:
 | [Uplifting Primer](#uplifting-primer) | OW |
 | [Venom Ring](#venom-ring) | RT |
 | [Vivisection Gage](#vivisection-gage) | DW |
+| [Voidbait (Augur)](#voidbait-augur) | RT |
+| [Voidbait (Warp)](#voidbait-warp) | RT |
 | [Vox-Caster](#vox-caster) | DH1, DH2, RT, DW, BC, OW |
 | [Witch Cage](#witch-cage) | DH1 |
 | [Writing Kit](#writing-kit) | DH1, DH2 |
@@ -251,6 +262,18 @@ _Source: DH1 The Inquisitor's Handbook, p. 153 (described under “Aerial Pinion
 A somewhat misnamed apparatus, aerial pinions were not designed to allow a user to soar through the air, but rather to prevent divers from sinking to their deaths in the chemical oceans of Landunder. The “hanging” colonies of Landunder are mounted on the undersides of the planet’s continents floating upon a vast chemical sea. Chemical mining, research and undercity maintenance must all be done “outside”, which is when aerial pinions are employed. A set of pinions resembles a webbed body harness festooned with articulated blades each of which is connected to a coiled, reinforced ceramite line. The lines are in turn attached to small motors that contain integral highly specialised logic-engines. A diver using a set of aerial pinions typically connects two or more lines into the city or ground above, using the blades as either grappling hooks or spiking them deep into the crust of the planet, as the pinion’s logic-engines dictate. Most harnesses support four blade-and-line sets, allowing a user to set two lines, while using the other two for cautious movement. Skilled users eventually upgrade to a six blade-and-line set and are capable of moving at truly remarkable speeds. A fully extended set of aerial pinions resembles a great pair of wings from a distance, hence the name. There are rumours of acrobatic individuals finding uses for aerial pinions far from the chemical oceans of Landunder. There is no shortage of dark places where it would be useful to hide, unobserved and unsuspected, on many worlds. The upper shadows of a hive city are an excellent spot for an agile aerial pinion-equipped assassin to attack from. A character using aerial pinions can move at half his normal rate, but can neither Run nor Charge. A character using the advanced six blade-and-line aerial pinions can make an Agility Test in order to move at normal rates for as long as he wishes, until he comes to a stop. A separate Agility Test is required to use a Run or Charge Action. Failure indicates that one of the lines doesn’t connect or one of the logic-engines fails momentarily, instantly halting the character. Three or more degrees of failure mean that the character has overstretched his aerial pinions’ lines and become unmoored. On Landunder, that means he’s sinking; elsewhere that he is probably falling.
 
 _Source: DH1 The Inquisitor's Handbook, p. 153 (described under “Aerial Pinions”)_
+
+## Aetherscrye Goggles
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT hostileacquisitions | 66 | 1 kg | Near Unique |
+
+### Description
+
+Using the forbidden artifice of Stryxis-tech adapted for human use, the lenses of aetherscrye goggles do not show the light of reality, but rather the hellish illumination of the warp, filtered by arcane devices within the housing of the lens so that this light does little harm to those who look upon it. Aetherscrye goggles can be used to look upon the warp and see the souls within the observer’s vicinity, allowing them to be targeted even when conventional means of location might otherwise fail. A character using aetherscrye goggles suffers no penalties for darkness, smoke or other mundane obstructions, and can perceive living creatures and warp entities through solid objects. In addition, a character can attempt Psyniscience Tests as if it was an untrained basic skill, or gains a +10 bonus to any Psyniscience Tests if they are trained in the skill. However, any character who rolls a double (33, 44, 55, etc) on any test made to spot someone through the lens gains an Insanity Point from the foul radiance of the Immaterium. If the wearer views a creature with the
+
+_Source: RT hostileacquisitions, p. 65_
 
 ## Almanac Astrae Divinitus
 
@@ -492,6 +515,54 @@ These bulky goggles (most often worn by Space Marine Scout snipers) provide the 
 
 _Source: DW ritesofbattle, p. 145_
 
+## Beast Cage (Average)
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT hostileacquisitions | 66 | 50 kg | Common |
+
+### Description
+
+An invaluable tool for anyone who seeks to capture the great beasts and xenos monstrosities that exist on worlds across the Imperium, the most common cages are simple constructions of sturdy metal bars. More advanced versions tend to be fitted with potent shock generators or be reinforced with adamantium plating. The finest examples lack bars altogether, instead using stasis fields to contain dangerous creatures. These cages come in a variety of sizes, sufficient to contain many different creatures. Poor Craftsmanship cages, while suffering no mechanical defects, may break open at inopportune times due to shoddy construction. Good Craftsmanship cages are fitted with shock generators and adamantium bars, while the Best Craftsmanship versions use stasis fields to contain the creatures, freezing them in time and making them invulnerable to harm until the field is deactivated.
+
+_Source: RT hostileacquisitions, p. 66 (described under “Beast Cages”)_
+
+## Beast Cage (Enormous)
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT hostileacquisitions | 66 | 200 kg | Rare |
+
+### Description
+
+An invaluable tool for anyone who seeks to capture the great beasts and xenos monstrosities that exist on worlds across the Imperium, the most common cages are simple constructions of sturdy metal bars. More advanced versions tend to be fitted with potent shock generators or be reinforced with adamantium plating. The finest examples lack bars altogether, instead using stasis fields to contain dangerous creatures. These cages come in a variety of sizes, sufficient to contain many different creatures. Poor Craftsmanship cages, while suffering no mechanical defects, may break open at inopportune times due to shoddy construction. Good Craftsmanship cages are fitted with shock generators and adamantium bars, while the Best Craftsmanship versions use stasis fields to contain the creatures, freezing them in time and making them invulnerable to harm until the field is deactivated.
+
+_Source: RT hostileacquisitions, p. 66 (described under “Beast Cages”)_
+
+## Beast Cage (Hulking)
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT hostileacquisitions | 66 | 100 kg | Scarce |
+
+### Description
+
+An invaluable tool for anyone who seeks to capture the great beasts and xenos monstrosities that exist on worlds across the Imperium, the most common cages are simple constructions of sturdy metal bars. More advanced versions tend to be fitted with potent shock generators or be reinforced with adamantium plating. The finest examples lack bars altogether, instead using stasis fields to contain dangerous creatures. These cages come in a variety of sizes, sufficient to contain many different creatures. Poor Craftsmanship cages, while suffering no mechanical defects, may break open at inopportune times due to shoddy construction. Good Craftsmanship cages are fitted with shock generators and adamantium bars, while the Best Craftsmanship versions use stasis fields to contain the creatures, freezing them in time and making them invulnerable to harm until the field is deactivated.
+
+_Source: RT hostileacquisitions, p. 66 (described under “Beast Cages”)_
+
+## Beast Cage (Massive)
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT hostileacquisitions | 66 | 400 kg | Rare |
+
+### Description
+
+An invaluable tool for anyone who seeks to capture the great beasts and xenos monstrosities that exist on worlds across the Imperium, the most common cages are simple constructions of sturdy metal bars. More advanced versions tend to be fitted with potent shock generators or be reinforced with adamantium plating. The finest examples lack bars altogether, instead using stasis fields to contain dangerous creatures. These cages come in a variety of sizes, sufficient to contain many different creatures. Poor Craftsmanship cages, while suffering no mechanical defects, may break open at inopportune times due to shoddy construction. Good Craftsmanship cages are fitted with shock generators and adamantium bars, while the Best Craftsmanship versions use stasis fields to contain the creatures, freezing them in time and making them invulnerable to harm until the field is deactivated.
+
+_Source: RT hostileacquisitions, p. 66 (described under “Beast Cages”)_
+
 ## Beetle Tent (3 Person)
 
 | Source | Page | Wt | Cost | Availability |
@@ -680,6 +751,7 @@ _Source: DH1 Blood of Martyrs, p. 120_
 | RT Core Rulebook | 141 | — | — | Abundant | — | — |
 | DW Core Rulebook | 172 | – | — | — | 1 | – |
 | BC Core Rulebook | 187 | — | — | Average | — | — |
+| DH2 Core Rulebook | 171 | 0 kg | — | Plentiful | — | — |
 
 ### Description
 
@@ -700,6 +772,12 @@ _Source: DW Core Rulebook, p. 173_
 Chronos are hand-held or wrist-worn timepieces, generally dependable and simple to use. Most citizens of any means carry one, with fancy versions able to link into planetary datastreams for precision.
 
 _Source: BC Core Rulebook, p. 185_
+
+#### Dark Heresy (2nd ed.)
+
+Chronos are small timepieces, and are essential for Acolytes to properly time their actions. Basic versions simply indicate local time and require manual setting, but finer models can synch to external datastreams for the greatest possible accuracy.
+
+_Source: DH2 Core Rulebook, p. 171_
 
 ## Cilice
 
@@ -796,18 +874,6 @@ _Source: BC Core Rulebook, p. 185_
 A somewhat heretical item in the eyes of the Mechanicum, these tap into vox signals or data transmissions. After making a successful Tech-Use test (with the GM setting the difficulty based on the situation and signal), the user can use it to receive a signal or transmission within 1km for a number of minutes equal to his degrees of success. If the character fails by a number of degrees of failure greater than his Intelligence bonus, the sender and receiver of the signal become aware that someone is attempting to tap in.
 
 _Source: DH2 Core Rulebook, p. 176_
-
-## Concealed Holster
-
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| RT intothestorm | 139 | 2 kg | Scarce |
-
-### Description
-
-It is a fact that very little can move faster than a deal gone bad, so many traders incorporate hidden holsters with fast-action draws to aid in the expeditious and favourable settlement of such negotiations. Basic models attach simply to the small of the back, ankle, or under robes or coat. Fancier models include mechanical rapid-access devices to quickly slam a pistol into the hand from a forearm or bicep mounting, granting a lightning-quick response to the situation. Such holsters can only be used with compact pistol weapons. A Common or Good Craftsmanship concealed holster imposes a –20 to all tests (Awareness, Scrutiny, or Search) to discover the weapon on the person. A Best Craftsmanship version also allows the wielder to draw the weapon in the holster as a Free Action.
-
-_Source: RT intothestorm, p. 136_
 
 ## Consecrated Scrolls
 
@@ -1074,6 +1140,30 @@ An eikon is a portrait, usually of the Emperor, but also of Saints and other not
 
 _Source: DH1 Blood of Martyrs, p. 120_
 
+## Eldar Grav-platform
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT hostileacquisitions | 66 | 20 kg | Unique |
+
+### Description
+
+Commonly used by the Guardian forces of the mysterious Craftworld Eldar to carry heavy weaponry, grav-platforms seem to require no obvious power source in order to maintain their perpetual lift, and are quite capable of supporting considerable weights without suffering any particular detriment. While most commonly fitted with Eldar heavy weapons, a few Rogue Traders have “obtained” them during interactions with this xenos race. Two of Calligos Winterscale’s more militant captains have made a point of retrofitting these devices to mount obviously superior human weaponry. In any case, a heavy weapon mounted on a grav-platform always counts as braced, even if the platform moves. Eldar grav-platforms are directed from a simple and intuitive control box, allowing them to be moved around fairly swiftly—a grav-platform can move 6m as a single half action, taking no effort on the part of the operator. If an Eldar heavy weapon is mounted on the platform, it can also be operated from the control box, but the necessary customisation to allow non-Eldar devices to work on the platform prevents this function in any other situation. Eldar grav-platforms are average-sized targets with 15 AP. Any damage suffered by the grav-platform disables it, rendering it immobile. There are no mechanical benefits for different Craftsmanship levels in regard to this item. However, the better the Craftsmanship, the less it has been used and worn in the time since the grav-platform belonged to the Eldar.
+
+_Source: RT hostileacquisitions, p. 66_
+
+## Elseways Charts
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT hostileacquisitions | 66 | 1 kg | Extremely Rare |
+
+### Description
+
+Proscribed in the Koronus Expanse due to ancient compacts and treaties with the first Rogue Traders to open the Maw, elseways charts are folios full of ancient maps and warp-lore that allow a Navigator to plot a course without the aid of the Astronomicon, moving along hidden routes unknown to most. These dark and concealed routes are regarded with dread and foreboding by those who have heard of them, but a few are willing to brave such perilous paths in order to elude the authorities or reach some great prize more swiftly. When navigating the warp, the Navigator may use a set of elseways charts. If he does this, he may skip the normal requirement to locate the Astronomicon, so long as he passes a Difficult (–10) Forbidden Lore (Warp) Test. Success on this test means that a hidden route has been successfully located, adding +15 to any Navigation (Warp) Tests for this voyage for every degree of success. Failure means that the Navigator must search for the Astronomicon as normal. However, if elseways charts are used, the dangers along the route are more difficult to perceive, making it riskier to travel along. Each of the rolls for warp encounters during the voyage suffers a –20 penalty. Poor craftsmanship elseways charts require a Hard (–20) Forbidden Lore (Warp) Test to use. For good craftsmanship charts, this test becomes Challenging (+0), while the test becomes Ordinary (+10) if the charts are best craftsmanship.
+
+_Source: RT hostileacquisitions, p. 66_
+
 ## Elucidator
 
 | Source | Page | Wt | Req | Renown |
@@ -1182,11 +1272,18 @@ _Source: RT intothestorm, p. 137_
 
 ## Forgery Kit
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| BC Core Rulebook | 187 | 1 kg | Very Rare |
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 128 | Varies | 400 | Scarce |
+| BC Core Rulebook | 187 | 1 kg | — | Very Rare |
 
 ### Description
+
+This represents a catch-all category of tools and materials, from special parchment inks to task-dedicated codifiers intended to help the user forge or duplicate official documents, cognomen, passes and permits. Using this kit in conjunction with the relevant Skill (Trade (Copyist) or Tech-Use) grants a bonus to copy, forge or fabricate such items, depending on the quality of the materials involved and the difficulty of the task. The price shown is for a common quality kit that provides a +10 bonus. A Good Quality kit gives a +20 bonus, while a Best Quality kit provides a +30.
+
+_Source: DH1 The Inquisitor's Handbook, p. 127_
+
+#### Black Crusade
 
 The perfect accessory for a disguise kit, this can help get a Heretic through the most oppressive of Imperial security checks or be used to create “newly found” documents discrediting their simpering saints. They can be used to alter ident cards, create fake work orders, or even produce travel slates allowing transport across the Imperium on official business.
 
@@ -2125,6 +2222,18 @@ Few things invoke terror as much as a psyker calling on the unholy powers of the
 
 _Source: DH2 Core Rulebook, p. 178_
 
+## Occlusive Vault
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT hostileacquisitions | 66 | 15 kg | Near-Unique |
+
+### Description
+
+Used by certain Cold Traders to secretly transport small quantities of material, occlusive vaults are created from advanced and arcane technology and are extraordinarily rare. Normally taking the form of a large heavily-armoured chest, an occlusive vault conceals its true contents behind sophisticated holo-blinds and force barriers, projecting the appearance of false contents, controlled by a micro-cogitator. While not entirely flawless, the false imagery projected by an occlusive vault is good enough to deter most searches. Any character searching for items concealed within an occlusive vault suffers a –40 penalty on the Search Test. Best Craftsmanship versions impose a –50 penalty, while Poor Craftsmanship versions only impose a –30 penalty.
+
+_Source: RT hostileacquisitions, p. 67_
+
 ## Ork Pulsa-Mine
 
 | Source | Page | Wt | Cost | Availability |
@@ -2255,6 +2364,18 @@ _Source: RT intothestorm, p. 138_
 Amongst the many tech-perversions bestowed upon the Calixian Sector by the arch-heretek and former Logician Ammicus Tole is the foretelling device known as a prognosticaon. It is an inverted iron pendulum suspended within an enclosure of circular hoops and surrounded by a hedge of seemingly meaningless mechanisms. The construct is usually small enough to carry in one hand and may be etched with profane symbols or heretek texts. The pendulum bobs and oscillates in response to changes in its surroundings—it is very sensitive, particularly to tides in the near Empyrean. Patterns for the prognosticaon are ciphered within rare fragments of Ammicus Tole’s tome of rituals and chants: the cipher-keys reveal attendant scrawling as debased rituals of operation. The secret of the prognosticaon lies in perturbing the near warp in a way that steers the pendulum towards desired revelations about the future. Wizened tech-witches of Cyclopea, devotees of Ammicus Tole, accomplish this through blood sacrifice and wild ritual taught by their master’s Tome. A heretek tech-priest of the suppressed faction of Empyric Engineers might find other ways of achieving the same end, but the prognosticaon is, at its core, a tool enabled by death and suffering. Tole’s ritual requires eight human sacrifices, achieved in a variety of unpleasant and carefully specified ways, and rousing excitement amongst eight more participants. Blood is strewn about and painted upon the prognosticaon device, and prayers offered to false gods. The tech-witch who seeks a foretelling sets Signifiers—disturbing sigils daubed in sacrificial blood at cardinal points about the device. The meaning of each Signifier is determined by the tech-witch and pertains to eight questions permitted by this tech-sorcery. With the ritual at its height, movement of the Diviner’s pendulum to one Signifier or another reveals true answers.
 
 _Source: DH1 The Radical's Handbook, p. 194_
+
+## Prognosticator
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT hostileacquisitions | 66 | 150 kg | Extremely Rare |
+
+### Description
+
+The services of Navigators are not easily or cheaply secured, and many pirate vessels plying the warp beyond the Koronus Passage cannot obtain such rare and valuable individuals to guide their ships through the warp. While most warp-capable vessels are able to make short hops through the Immaterium, covering four or five light-years at a time along stable routes, some pirates and smugglers desire the means to travel farther and along the more dangerous routes to better elude those who hunt them. A prognosticator is a forbidden device using minor examples of blasphemous maletek to more accurately map and predict the tides and flows of the warp than conventional cogitators can, though not as precisely as a Navigator. Nobody knows for certain where they were created, although some suspect hereteks on Iniquity. Others whisper stories about a forgotten civilisation based on sorcery that exists within the heart of the Great Warp Storms of the Halo Margins, but few give this nonsense any credence. A character using a prognosticator can attempt Psyniscience and Navigation (Warp) Tests untrained in regards to navigating the warp, and may attempt to do so as if a Navigator, but they must pass a Challenging (+0) Willpower Test or gain 1d5 Insanity Points from brief glimpses of the Immaterium. Characters who already possess those skills gain no additional benefit.
+
+_Source: RT hostileacquisitions, p. 67_
 
 ## Promethium
 
@@ -3104,6 +3225,30 @@ _Source: DW ritesofbattle, p. 147_
 ### Table notes
 
 - *** Only issued to Apothecaries (DW ritesofbattle, p. 146)
+
+## Voidbait (Augur)
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT hostileacquisitions | 66 | 40 kg | Rare |
+
+### Description
+
+A common tactic of pirates is the use of a lure to entrap prey, conveying the false appearance of something desirable or of interest to the prey. Voidbait is a collective term for these lures, a range of devices that project false signals discernible by unsuspecting vessels. Fraudulent distress hymns, augur readings and even astropathic messages—though the latter requires particularly exotic and blasphemous technology—are all common tricks, easily replicated using the right systems and a suitably cunning heretek. A voidbait device can be set given an hour of work and a Hard (–20) Tech-Use Test, to send out a false signal of the Explorer’s choosing. This can be detected by starship augur systems up to 5 VUs away. It takes a Scrutiny Test, with a –10 penalty for every degree of success on the Tech-Use Test, to determine that the signal is false. More advanced versions (Good and Best Craftsmanship), crafted using blasphemous technology and scraps of the brains and blood of psykers, can send weak psychic signals, discernible by astropaths and Navigators from nearby star systems. The Tech-Use Test to craft the signal with these devices is Arduous (–40), and takes 1d5+1 hours, and it can be detected using a Psyniscience Test up to ten light years away. The test to determine whether or not the signal is a fake remains the same.
+
+_Source: RT hostileacquisitions, p. 67 (described under “Voidbait”)_
+
+## Voidbait (Warp)
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT hostileacquisitions | 66 | 75 kg | Extremely Rare |
+
+### Description
+
+A common tactic of pirates is the use of a lure to entrap prey, conveying the false appearance of something desirable or of interest to the prey. Voidbait is a collective term for these lures, a range of devices that project false signals discernible by unsuspecting vessels. Fraudulent distress hymns, augur readings and even astropathic messages—though the latter requires particularly exotic and blasphemous technology—are all common tricks, easily replicated using the right systems and a suitably cunning heretek. A voidbait device can be set given an hour of work and a Hard (–20) Tech-Use Test, to send out a false signal of the Explorer’s choosing. This can be detected by starship augur systems up to 5 VUs away. It takes a Scrutiny Test, with a –10 penalty for every degree of success on the Tech-Use Test, to determine that the signal is false. More advanced versions (Good and Best Craftsmanship), crafted using blasphemous technology and scraps of the brains and blood of psykers, can send weak psychic signals, discernible by astropaths and Navigators from nearby star systems. The Tech-Use Test to craft the signal with these devices is Arduous (–40), and takes 1d5+1 hours, and it can be detected using a Psyniscience Test up to ten light years away. The test to determine whether or not the signal is a fake remains the same.
+
+_Source: RT hostileacquisitions, p. 67 (described under “Voidbait”)_
 
 ## Vox-Caster
 

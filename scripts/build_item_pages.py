@@ -52,11 +52,11 @@ REPRINT = 0.90
 
 # stat columns shown per page kind, in order; values missing in a line show as "—"
 COLUMNS = {
-    "weapon": ["Class", "Range", "RoF", "Dam", "Pen", "Clip", "Rld", "Special", "Wt", "Cost", "Availability",
-               "Req", "Renown"],
-    "armour": ["Locations", "AP", "Wt", "Cost", "Availability", "Req", "Renown"],
+    "weapon": ["Mode", "Class", "Range", "RoF", "Dam", "Pen", "Clip", "Rld", "Special", "Wt", "Cost", "Availability",
+               "Req", "Renown", "Rank"],
+    "armour": ["Locations", "AP", "Wt", "Cost", "Availability", "Req", "Renown", "Rank"],
     "force-field": ["Protection", "Overload", "Wt", "Cost", "Availability", "Req", "Renown"],
-    "gear": ["Dam", "Pen", "Special", "Wt", "Cost", "Availability", "Req", "Renown"],   # Dam/Pen/Special: special-issue ammunition (OW Shield of Humanity)
+    "gear": ["Upgrades", "Dam", "Pen", "Special", "Wt", "Cost", "Availability", "Req", "Renown", "Notes"],   # Dam/Pen/Special: special-issue ammunition (OW Shield of Humanity)
     "grenade": ["Class", "Range", "Dam", "Pen", "Special", "Wt", "Cost", "Availability", "Req", "Renown"],
 }
 
@@ -64,7 +64,7 @@ COLUMNS = {
 GEAR_CATEGORIES = [
     (r"grenade|missile|explosive", "grenades-and-missiles", "Grenades, Missiles and Explosives"),
     (r"ammunition|ammo|rounds", "ammunition", "Ammunition"),
-    (r"upgrade|attachment|modification", "weapon-upgrades", "Weapon Upgrades"),
+    (r"upgrade|downgrade|attachment|modification", "weapon-upgrades", "Weapon Upgrades"),
     (r"drug|consumable", "drugs-and-consumables", "Drugs and Consumables"),
     (r"tool", "tools", "Tools"),
     (r"cybernetic|bionic|implant", "cybernetics", "Cybernetics"),
@@ -83,6 +83,12 @@ def clean_name(name: str) -> str:
     # stats table's "(as …)" label and the page's aliases
     name = name.replace("Æ", "Ae").replace("æ", "ae")
     return " ".join(name.split()).strip(" ,;")
+
+
+# one weapon printed as several rows, one per way of using it: "Arbites Ultima-pattern Power Maul (Low Power)" /
+# "(High Power)", "Burna (Melee)" / "(Ranged)". One entity with a Mode column (user decision 2026-12-22).
+MODE_RE = re.compile(r"^(.+?)\s*\((Low|High|Melee|Ranged|Thrown|One-handed|Two-handed|Pulse Round|Sniper Round)"
+                     r"(?: power)?\)$", re.I)
 
 
 def norm_key(name: str) -> str:
@@ -180,7 +186,7 @@ def title_for(titles: dict, page: int) -> str:
     return ""
 
 
-NO_STAT_COLS = {"Name", "Wt", "Availability", "Cost", "Req", "Renown", "Special"}
+NO_STAT_COLS = {"Rank", "Upgrades", "Notes", "Name", "Wt", "Availability", "Cost", "Req", "Renown", "Special"}
 
 # Weapons mounted on Tau battlesuits get their own pages (user decision 2026-12-18): "Burst Cannon (Tau
 # Battlesuit)", shared by every suit and book that prints it. A weapon row is a battlesuit weapon when its table
@@ -209,6 +215,9 @@ def page_kind(table_kind: str, name: str, title: str, cells: dict | None = None)
         return "grenade" if table_kind.startswith("weapon") and GRENADE_NAME_RE.search(name) else "gear"
     if table_kind == "armour":
         return "armour"
+    if table_kind == "force-field" and cells is not None and "Protection" in cells \
+            and re.fullmatch(r"[–—\-\s]*", cells["Protection"] or ""):
+        return "gear"   # DW Honour the Chapter p137 lists relics with no field rating in the force field table
     if table_kind == "force-field":
         return "force-field"
     if table_kind.startswith("weapon"):
@@ -254,6 +263,8 @@ def collect(manifest, raw_dir: Path, only, aliases, skip_pages=None, overrides=N
     book_meta = {}
     for rec in manifest:
         if not rec["include"] or (only and rec["slug"] not in only):
+            continue
+        if rec["book_type"] == "gm-kit":   # GM's kits only reprint tables: never a source for items (user decision)
             continue
         # errata documents are not entity sources (user decision): they reprint or revise stat lines printed in
         # the real books (DW Living Errata p10 on: optional "fewer dice" weapon tables). Their rows are treated
@@ -302,6 +313,11 @@ def collect(manifest, raw_dir: Path, only, aliases, skip_pages=None, overrides=N
                     canon = f"{canon} {BATTLESUIT_SUFFIX}"
                 # classify on the canonical name too: DH1/RT list grenades as "Frag", "Krak" under a weapons table
                 kind = page_kind(t["kind"], canon, row_title, r["cells"])
+                mode = MODE_RE.match(canon) if kind == "weapon" else None
+                if mode:
+                    canon = mode.group(1)
+                    pm = MODE_RE.match(printed)
+                    printed_base = pm.group(1) if pm else printed
                 key = (kind if kind in ("weapon", "armour", "force-field") else "gear", norm_key(canon))
                 cat = gear_category(row_title, name, kind) if key[0] == "gear" else None
                 if override.get("category"):
@@ -324,13 +340,14 @@ def collect(manifest, raw_dir: Path, only, aliases, skip_pages=None, overrides=N
                     "reprint": errata or t["page"] in skip_pages.get(rec["slug"], ()),
                     "line": rec["line"], "slug": rec["slug"], "authority": rec["authority"],
                     "priority": rec["priority"], "book_type": rec["book_type"], "page": t["page"],
-                    "table_title": row_title, "section": r.get("section"), "cells": norm_cells(r["cells"], t["header"]),
-                    "name_in_book": printed, "footnotes": t.get("footnotes", []), "corrected": r.get("corrected", {}),
+                    "table_title": row_title, "section": r.get("section"), "cells": {**norm_cells(r["cells"], t["header"]),
+                              **({"Mode": mode.group(2).capitalize()} if mode else {})},
+                    "name_in_book": printed_base if mode else printed, "footnotes": t.get("footnotes", []), "corrected": r.get("corrected", {}),
                     "desc": e.get("text") if e.get("match") else None, "desc_page": e.get("page"),
                     "desc_match": e.get("match"), "desc_heading": e.get("heading"),
                     "categories": e.get("categories", []), "kind": kind,
                 })
-    # reprint pages (data/reprint_pages.json): drop those appearances when the item is printed anywhere else; an
+    # errata and reprint pages (data/reprint_pages.json): drop those appearances when the item is printed anywhere else; an
     # item seen ONLY on a reprint page is kept (user decision) and reported for review
     reprint_only = []
     for key, it in list(items.items()):
@@ -369,7 +386,7 @@ def stats_table(item, book_meta, cols_all) -> list[str]:
     if cols_all is COLUMNS["gear"]:   # gear Dam/Pen/Special only when some row has a real value (not just dashes)
         used = [c for c in used if c not in ("Dam", "Pen", "Special") or any(
             not re.fullmatch(r"[–—\-\s]*", a["cells"].get(c) or "") for a in item["appearances"])]
-    head = ["Source", "Page"] + used
+    head = ["Source", "Page"] + [{"Upgrades": "Can Upgrade", "Rank": "Min. Rank"}.get(c, c) for c in used]
     out = ["| " + " | ".join(head) + " |", "|" + "---|" * len(head)]
     corr_notes = []
     for a in sorted(item["appearances"], key=order_key):
@@ -438,10 +455,13 @@ def rule_boxes(items, book_meta) -> list[str]:
     Weapons"), printed on each page that has such a weapon from that game."""
     out = []
     for b in RULE_BOXES:
-        if any(a["line"] == b["line"] and a["kind"] in b["kinds"] and b["name"] in a["name_in_book"]
+        if any(a["kind"] in b["kinds"] and (a["line"] == b["line"] and b["name"] in a["name_in_book"] or any(
+                   a["slug"] == x["slug"] and a["page"] >= x["min_page"] for x in b.get("also", [])))
                for it in items for a in it["appearances"]):
+            also = "".join(f"; same text in {source_label({**x, 'line': book_meta[x['slug']]['line']}, book_meta)}, "
+                           f"p. {x['page']}" for x in b.get("also", []) if x["slug"] in book_meta)
             out += [f"## {b['title']}", "", f"Applies to: {b['applies_to']}.", "", b["text"], "",
-                    f"_Source: {source_label(b, book_meta)}, p. {b['page']}_", ""]
+                    f"_Source: {source_label(b, book_meta)}, p. {b['page']}{also}_", ""]
     return out
 
 

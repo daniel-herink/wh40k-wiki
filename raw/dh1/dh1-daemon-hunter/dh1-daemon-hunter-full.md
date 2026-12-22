@@ -3613,8 +3613,6 @@ Always used in a pair, the Nemesis Falchions can be carried by a Grey Knight wit
 
 Designed as a defensive tool, the Nemesis Warding Stave can be used in melee combat to protect a bearer from attacks that would breach even the armour of a Terminator. When making
 
-Table 5-2 Nemesis Force Weapons
-
 #### using DeathwatCh
 
 The requisition system in the DeaTHWaTCH can be easily modif ied to allow Grey Knight characters to select equipment from the Armoury chapter. While the weapons and armour of the Grey Knight should be limited to those in this book, Tools or equipment appropriate to the character's Specialization might be extremely useful to a character. Specef ic items are up to the GM's discretion. A general rule for determining what is appropriate would is: • Initiated equipment available at Rank 1 • Respected equipment available at Rank 3 • Distinguished equipment available at Rank 5 • Famed equipment available at Rank 7 • Hero equipment available at GM's discretion (as most Hero items are chapter specef ic). Any equipment that is Standard Issue at Rank 1 to a DeaTHWaTCH Specialization (such as the Apothecary's Narthecium) should be made available to the character at Rank 1. Grey Knights do not need to requisition equipment as normal, as the Chapter has access to a almost anything it could need in abundance.
@@ -3627,9 +3625,19 @@ Found only on the Dreadknight battle suit (see page 132) the Nemesis Greatsword 
 
 #### nemesis DOOmfist
 
-A variants of the Astartes powerf ists found on Dreadnoughts, the Nemesis Doomf ist is a massive weapon easily able to crush a man in its grip. Nemesis Doomf ists are only found as part of the Dreadknight battle suit (see page 132). The Nemesis Doomf ist adds 1 to the user’s Unnatural Strength modifier for the purposes of calculating damage.
+A variants of the Astartes powerf ists found on Dreadnoughts, the Nemesis Doomfist is a massive weapon easily able to crush a man in its grip. Nemesis Doomf ists are only found as part of the Dreadknight battle suit (see page 132). The Nemesis Doomfist adds 1 to the user’s Unnatural Strength modifier for the purposes of calculating damage.
 
-Name Class Dam Pen Special Wt Rank Nemesis Force Sword Melee 1d10+2 E 2 Power Field, Sanctified, Balanced 6 1 Nemesis Force Halberd Melee 1d10+3 E 2 Power Field, Sanctified, Tearing 9 3 Nemesis Daemon Hammer Melee 2d10+5 E 8 Power Field, Sanctified, Unwieldy 20 5 Nemesis Falchions Melee 1d10+1 E 2 Power Field, Sanctified 5 (each) 6 Nemesis Warding Stave Melee 1d10+1 I 0 Power Field, Sanctified, Defensive 5 6 Nemesis Greatsword Melee 2d10+5 E 6 Power Field, Sanctified, Balanced 1500 8 Nemesis Doomf ist Melee 2d10+5 E 6 Power Field, Sanctified, Unwieldly 1500 8
+<!-- table: weapon-melee (structured; see tables/*-tables.json) -->
+
+| Name | Class | Dam | Pen | Special | Wt | Rank |
+|---|---|---|---|---|---|---|
+| Nemesis Force Sword | Melee | 1d10+2 E | 2 | Power Field, Sanctified, Balanced | 6 kg | 1 |
+| Nemesis Force Halberd | Melee | 1d10+3 E | 2 | Power Field, Sanctified, Tearing | 9 kg | 3 |
+| Nemesis Daemon Hammer | Melee | 2d10+5 E | 8 | Power Field, Sanctified, Unwieldy | 20 kg | 5 |
+| Nemesis Falchions | Melee | 1d10+1 E | 2 | Power Field, Sanctified | 5 kg (each) | 6 |
+| Nemesis Warding Stave | Melee | 1d10+1 I | 0 | Power Field, Sanctified, Defensive | 5 kg | 6 |
+| Nemesis Greatsword | Melee | 2d10+5 E | 6 | Power Field, Sanctified, Balanced | 1500 kg | 8 |
+| Nemesis Doomfist | Melee | 2d10+5 E | 6 | Power Field, Sanctified, Unwieldy | 1500 kg | 8 |
 
 <!-- page 133 -->
 
@@ -3644,8 +3652,6 @@ Grey Knight bolt weapons function in much the same way as regular bolt weapons, 
 #### astartes inCineratOr
 
 Incinerators are Heavy Flamers that use a psychically impregnated promethium so that they might burn with hotter and more f ierce flames. An Incinerator ignores any protective benefits granted by Psychic Abilities or Sorcery. Its damage counts as Sanctified and targets in the its area of affect suffer a –5 penalty to the Agility Test to avoid the blast for every point of the wielder’s Psy Rating
-
-Table 5-3 Ranged Weapons
 
 #### new weapOn quality: prOVen
 
@@ -3663,7 +3669,14 @@ The Psilencer does not fire tradition ammunition. Rather, it focuses the psychic
 
 An ancient weapon whose manufacturing process has long been lost, the Psycannon was specially designed for the Grey Knights. Psycannons always use Psybolt ammunition (see page 75) and incorporate special suspensors which reduce their weight and make them easier to fire on the move. A Grey Knight wielding a Psycannon counts as having the Auto-stabilised Quality (see Dark Heresy page 329).
 
-Name Class Range RoF Dam Pen Clip Rld Special Wt Rank Astartes Storm Bolter Basic 100m S/2/4 1d10+9 X 5 60 2 Full Storm, Tearing 26 1 Astartes Incinerator Basic 30m S/–/– 2d10+6 E 6 10 2 Full Flame, Sanctified 65 3 Astartes Psilencer Heavy 100m –/–/4 1d10+10 E 0 – – Sanctified 60 7 Astartes Psycannon Heavy 120m –/2/5 2d10+15 5 200 2 Full Proven (4) 50 5
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
+
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Rank |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Astartes Storm Bolter | Basic | 100m | S/2/4 | 1d10+9 X | 5 | 60 | 2 Full | Storm, Tearing | 26 kg | 1 |
+| Astartes Incinerator | Basic | 30m | S/–/– | 2d10+6 E | 6 | 10 | 2 Full | Flame, Sanctified | 65 kg | 3 |
+| Astartes Psilencer | Heavy | 100m | –/–/4 | 1d10+10 E | 0 | – | – | Sanctified | 60 kg | 7 |
+| Astartes Psycannon | Heavy | 120m | –/2/5 | 2d10+15 | 5 | 200 | 2 Full | Proven (4) | 50 kg | 5 |
 
 <!-- page 134 -->
 
@@ -3709,13 +3722,23 @@ Table 5-5: Grey Knight Armour
 
 #### nemesis DreaDKnight
 
-The Nemesis Dreadknight is a fearsome combination of some of the Imperium’s most powerful technology and the indomitable will of the Grey Knights to face the horrors of the Warp. Designed for use by a single terminator armoured Grey Knight, the Dreadknight is a massive exoskeleton, powered by a plasma reactor and mounting two massive nemesis doomf ists. Such a fearsome battle suit allows a single Grey Knight the raw power and close combat strength to take on Daemon Princes or Greater Daemons in hand to hand with a chance of success. Against lesser foes the Dreadknight has also proven highly effective. A single such behemoth can tear its way through entire daemonic hordes in a rampage of destruction. A Grey Knight piloting a Nemesis Dreadknight need not make any special rolls to control it. Once he is strapped in, it will follow his movements and respond to his mental commands. However, it is massive and cumbersome. The Nemesis Dreadknight pilot has all the benefits of Grey Knight Power Armour. Additionally he gains the following effects: • The Nemesis Dreadknight increases the Grey Knight’s Size to Enormous. • The Grey Knight does not use his own Strength, Toughness, Agility or Wounds while in the Dreadnight. Instead he uses the Dreadnight's Strength and Toughness of 75 and Agility of 40. The Dreadknight has Unnatural Strength (x3) and Unnatural Toughness (x3) and 100 Wounds. If the Dreadknight is reduced to 0 wounds it is destroyed. The Grey Knight pilot is also reduced to 0 wounds and he must burn a Fate point to survive. • The Dreadknight mounts two Doomf ists (see page 129). One Doomf ist may be replaced with a Nemesis Great Sword. • It incorporates a powerful force field similiar to Terminator armour and is treated as having a Best Quality Force Field with a Protection Rating of 35. This field does not become overloaded under normal conditions. • The Dreadknight may mount two additional ranged weapons: a Gatling Psilencer, Heavy Incinerator, or Heavy Psycannon. It may only mount each weapon once. These are identical to the Incinerator, Psycannon, and Psilencer, but with the augmented attributes found in Table 5-6. • The Dreadknight may have a personal teleporter, allowing the Dreadknight to quickly respond to battlefield conditions.
+The Nemesis Dreadknight is a fearsome combination of some of the Imperium’s most powerful technology and the indomitable will of the Grey Knights to face the horrors of the Warp. Designed for use by a single terminator armoured Grey Knight, the Dreadknight is a massive exoskeleton, powered by a plasma reactor and mounting two massive nemesis doomf ists. Such a fearsome battle suit allows a single Grey Knight the raw power and close combat strength to take on Daemon Princes or Greater Daemons in hand to hand with a chance of success. Against lesser foes the Dreadknight has also proven highly effective. A single such behemoth can tear its way through entire daemonic hordes in a rampage of destruction. A Grey Knight piloting a Nemesis Dreadknight need not make any special rolls to control it. Once he is strapped in, it will follow his movements and respond to his mental commands. However, it is massive and cumbersome. The Nemesis Dreadknight pilot has all the benefits of Grey Knight Power Armour. Additionally he gains the following effects: • The Nemesis Dreadknight increases the Grey Knight’s Size to Enormous. • The Grey Knight does not use his own Strength, Toughness, Agility or Wounds while in the Dreadnight. Instead he uses the Dreadnight's Strength and Toughness of 75 and Agility of 40. The Dreadknight has Unnatural Strength (x3) and Unnatural Toughness (x3) and 100 Wounds. If the Dreadknight is reduced to 0 wounds it is destroyed. The Grey Knight pilot is also reduced to 0 wounds and he must burn a Fate point to survive. • The Dreadknight mounts two Doomf ists (see page 129). One Doomfist may be replaced with a Nemesis Great Sword. • It incorporates a powerful force field similiar to Terminator armour and is treated as having a Best Quality Force Field with a Protection Rating of 35. This field does not become overloaded under normal conditions. • The Dreadknight may mount two additional ranged weapons: a Gatling Psilencer, Heavy Incinerator, or Heavy Psycannon. It may only mount each weapon once. These are identical to the Incinerator, Psycannon, and Psilencer, but with the augmented attributes found in Table 5-6. • The Dreadknight may have a personal teleporter, allowing the Dreadknight to quickly respond to battlefield conditions.
 
-Name Location(s) Covered AP Wt Rank Grey Knight Power Armour All 8 (Body 10) 180 1 Grey Knight Terminator Armour All 14 400kg 3 Nemesis Dreadknight All 15 2000kg 8
+<!-- table: armour (structured; see tables/*-tables.json) -->
 
-Table 5-6 Nemesis Dreadknight Ranged Weapons
+| Name | Locations | AP | Wt | Rank |
+|---|---|---|---|---|
+| Grey Knight Power Armour | All | 8 (Body 10) | 180 | 1 |
+| Grey Knight Terminator Armour | All | 14 | 400kg | 3 |
+| Nemesis Dreadknight | All | 15 | 2000kg | 8 |
 
-Name Class Range RoF Dam Pen Clip Rld Special Wt Rank Heavy Incinerator Heavy 60m S/–/– 2d10+6 E 6 20 2 Full Flame, Sanctified 200 8 Gatling Psilencer Heavy 100m –/–/8 1d10+8 E 0 – – Sanctified, Storm 240 8 Heavy Psycannon Heavy 120m S/–/– 2d10+15 5 40 2 Full Proven (4), Blast (6) 190 8
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
+
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Rank |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Heavy Incinerator | Heavy | 60m | S/–/– | 2d10+6 E | 6 | 20 | 2 Full | Flame, Sanctified | 200 kg | 8 |
+| Gatling Psilencer | Heavy | 100m | –/–/8 | 1d10+8 E | 0 | – | – | Sanctified, Storm | 240 kg | 8 |
+| Heavy Psycannon | Heavy | 120m | S/–/– | 2d10+15 | 5 | 40 | 2 Full | Proven (4), Blast (6) | 190 kg | 8 |
 
 <!-- page 136 -->
 

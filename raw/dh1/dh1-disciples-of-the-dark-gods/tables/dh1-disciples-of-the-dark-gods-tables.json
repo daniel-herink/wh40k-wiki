@@ -160,6 +160,71 @@
    }
   },
   {
+   "page": 79,
+   "kind": "weapon-ranged",
+   "title": "Exotic Weapon",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special",
+    "Wt"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Necrotic Sceptre (Ranged)",
+      "Class": "Basic",
+      "Range": "100m",
+      "RoF": "S/–/–",
+      "Dam": "2d10+8 E",
+      "Pen": "6",
+      "Clip": "—",
+      "Rld": "N/A",
+      "Special": "Disintegrate†, Recharge",
+      "Wt": "5 kg"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Necrotic Sceptre (Melee)",
+      "Class": "Melee",
+      "Range": "—",
+      "RoF": "—",
+      "Dam": "1d10+15 E",
+      "Pen": "4",
+      "Clip": "—",
+      "Rld": "—",
+      "Special": "Disintegrate†",
+      "Wt": "5 kg"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": [
+    "† Disintegrate (New Special Quality): Any victim suffering Critical Damage from this weapon is blasted into a cloud of ash and vapour and is completely destroyed."
+   ],
+   "zone": {
+    "x0": 98.7,
+    "x1": 539.7,
+    "baselines": [
+     248.0,
+     260.0,
+     263.5,
+     274.5,
+     286.5,
+     290.0
+    ]
+   }
+  },
+  {
    "page": 120,
    "header": [
     "Name",

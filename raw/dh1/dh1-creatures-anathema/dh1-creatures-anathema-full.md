@@ -1603,13 +1603,14 @@ hail of razor–sharp monomolecular discs—the eponymous shuriken. Whilst lacki
 
 The favoured weapon of the Eldar Ranger is the Ranger long rifle, a long–barrelled sniper weapon not dissimilar to the long las used by Imperial snipers. Whereas the long las is an upgrade to the humble lasgun, the Ranger long rifle is a more advanced las–weapon entirely, seemingly custom grown for the user, tailored perfectly to their eyesight and grip. Whereas the artificial crystals used in Imperial las–technology struggles to maintain a focused beam over long distances, the psychically grown crystals used by the Eldar are able to focus a tight beam over a much greater distance, allowing a skilled user to punch through weak points in armour at great distances. † When used with the Aim action, the penetration of the Ranger long rifle’s next shot is doubled to a maximum of 4. If the wielder Aims as a Full Action, the penetration of the rifle’s next shot is tripled to a maximum of 6.
 
-Exotic Weapons Class Range RoF Dam Pen Clip Rld Special Wt Cost Availability
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Shuriken Pistol 20m S/3/5 1d10+2 R 4 40 2Full Reliable 1.2kg 5,000 Very Rare Pistol
-
-Avenger Reliable, Shuriken Basic 80m S/3/10 1d10+4 R 6 100 2Full 2.5kg 9,500 Very Rare Tearing Catapult
-
-Ranger Accurate, † Basic 200m S/–/– 1d10+3 E 2 40 Full 2kg 8,500 Very Rare Long Rifle Reliable
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| **Exotic** |  |  |  |  |  |  |  |  |  |  |  |
+| Shuriken Pistol | Pistol | 20m | S/3/5 | 1d10+2 R | 4 | 40 | 2 Full | Reliable | 1.2kg | 5,000 | Very Rare |
+| Avenger Shuriken Catapult | Basic | 80m | S/3/10 | 1d10+4 R | 6 | 100 | 2 Full | Reliable, Tearing | 2.5kg | 9,500 | Very Rare |
+| Ranger Long Rifle | Basic | 200m | S/–/– | 1d10+3 E | 2† | 40 | Full | Accurate, Reliable | 2kg | 8,500 | Very Rare |
 
 Let your Faith in the Emperor be the Flame that burns the Heretic.
 
@@ -1641,11 +1642,15 @@ These weapons are often carried by Enoulians and may be relics of their own lost
 
 Another sign of the Enoulians’ advanced civilisation is their use of nearly monomolecular cords as lariats and garrottes. These lines are deadly in combat, but only the Enoulians seem able to use them without heavily reinforced gloves. The Whisper Line has a maximum range of 1 metre.
 
-Exotic Class Weapons Range RoF Dam Pen Clip Rld Special Wt Cost Availability
+Exotic
 
-Shard Pistol 20m S/–/– 1d10+1 R 0 20 Full Tearing 1kg 2,000 Very Rare Pistol
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Shard Rifle Basic 70m S/3/– 1d10+2 R 0 40 2Full Tearing 2kg 5,500 Very Rare Whisper Flexible, Melee 1m 1d10+1 R 4 .5kg 4,500 Very Rare Line Tearing
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Shard Pistol | Pistol | 20m | S/–/– | 1d10+1 R | 0 | 20 | Full | Tearing | 1kg | 2,000 | Very Rare |
+| Shard Rifle | Basic | 70m | S/3/– | 1d10+2 R | 0 | 40 | 2 Full | Tearing | 2kg | 5,500 | Very Rare |
+| Whisper Line | Melee | 1m | – | 1d10+1 R | 4 | – | – | Flexible, Tearing | .5kg | 4,500 | Very Rare |
 
 ### From the journa ls of Inq uisitor F elroth G elt: 770 .M41
 
@@ -1895,21 +1900,16 @@ Table 3-1: Ork Weaponry
 
 An unarmed Ork is still a dangerous foe, but it is a rare occasion that an Ork finds himself unarmed. Orks carry a variety of crude weaponry about with them, all referred to as choppas, regardless of whether they actually chop or whether they whir, whiz, crack, slice, smash or crump. Choppas include
 
-Exotic Weapons Class Range RoF Dam Pen Clip Rld Special Wt Cost Availability
+Exotic
 
-Inaccurate, Slugga Pistol 20m S/3/– 1d10+4 I 0 18 Full 2kg 100 Unreliable
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-† Scarce/ Common
-
-† Scarce/ Common
-
-Inaccurate, Shoota Basic 60m S/3/10 1d10+4 I 0 30 Full 4kg 200 Unreliable
-
-Inaccurate, 2d10 I † Snazzgun Basic 100m S/2/– 1d10 20 2Full Overheats, 7kg 1,500 Rare/Scarce or E Unreliable
-
-† Scarce/ Common
-
-Tearing, Choppa Melee 1d10+1 R 2 5kg 600 Unbalanced
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Slugga | Pistol | 20m | S/3/– | 1d10+4 I | 0 | 18 | Full | Inaccurate, Unreliable | 2kg | 100 | Scarce/Common† |
+| Shoota | Basic | 60m | S/3/10 | 1d10+4 I | 0 | 30 | Full | Inaccurate, Unreliable | 4kg | 200 | Scarce/Common† |
+| Snazzgun | Basic | 100m | S/2/– | 2d10 I or E | 1d10 | 20 | 2 Full | Inaccurate, Overheats, Unreliable | 7kg | 1,500 | Rare/Scarce† |
+| Choppa | Melee | – | – | 1d10+1 R | 2 | – | – | Tearing, Unbalanced | 5kg | 600 | Scarce/Common† |
 
 † Ork equipment is technically difficult to get hold of – after all, no right–minded Imperial arms trader would sell xenos technology, no matter how crude. Unofficially, there are parts of the Calixis Sector where it is much more plentiful, especially areas recently attacked by Orks. For this reason, via legitimate routes it counts as scarce, but via black market channels it is common. For some unkown reason, which even the Orks are not aware of, these weapons is not Unreliable in the hands of an Ork.
 

@@ -185,6 +185,96 @@
   {
    "table": 2,
    "row": 0,
+   "name": "Glittershells",
+   "kind": "gear",
+   "table_page": 39,
+   "section": null,
+   "match": "exact",
+   "chapter": 2,
+   "page": 39,
+   "heading": "Glittershells",
+   "text": "The highly refined version of a sparkling rock found across the Helix, glittershells are designed to drive victims insane. Each fragile round shatters on impact into a kaleidoscope of colours. The chemical dust quickly coats all exposed flesh, and within seconds the victim feels the simultaneous sensations of freezing, burning, numbing terror, and creeping madness. Glittershells reduce Damage to 1d10, but grant the Hallucinogenic (2) Weapon Quality; against psykers, this is increased to Hallucinogenic (4).",
+   "chars": 511,
+   "categories": []
+  },
+  {
+   "table": 2,
+   "row": 1,
+   "name": "Scatterscream Rounds",
+   "kind": "gear",
+   "table_page": 39,
+   "section": null,
+   "match": "exact",
+   "chapter": 2,
+   "page": 40,
+   "heading": "Scatterscream Rounds",
+   "text": "Another attempt by the forges of the Helix to replicate sonic weapons, Scatterscream Rounds are highly modified Screamers. Enhanced through the dark powers of the Helix’s Warp Smiths, each round is now something far greater than a simple alarm system. Weapons that use Scatterscream Rounds lose the Scatter Quality, but gain the Blast (2) and Concussive (2) Qualities.",
+   "chars": 368,
+   "categories": []
+  },
+  {
+   "table": 3,
+   "row": 0,
+   "name": "Pain Vents",
+   "kind": "gear",
+   "table_page": 40,
+   "section": null,
+   "match": "exact",
+   "chapter": 2,
+   "page": 40,
+   "heading": "Pain Vents",
+   "text": "Only the most skilled Warp Smiths know the secrets of Pain Vent construction. They superficially appear as nothing more than endless metallic tubes entwined throughout a weapon like mad serpents. When the weapon fires, the vents wail and scream, their otherworldly sound rippling across the air in a crescendo of agony. When used, until the start of his next turn the Heretic gains the Fear (1) Trait, Fear (2) if firing Semi-Auto, or Fear (3) if using Full-Auto. If the weapon ever Jams, the Heretic must pass a Difficult (–10) Perception Test or become Stunned for 1d5 Rounds.",
+   "chars": 578,
+   "categories": []
+  },
+  {
+   "table": 3,
+   "row": 1,
+   "name": "Robes of Torment",
+   "kind": "gear",
+   "table_page": 40,
+   "section": null,
+   "match": "exact",
+   "chapter": 2,
+   "page": 40,
+   "heading": "Robes of Torment",
+   "text": "Robes of Torment consist of long lengths of leather or chain mail studded with serrated hooks and barbs. Woven through armour, both inside and out, the strands inflict delightful jolts of pain with each hit. What would be torturous agony to others only acts to focus a true follower of the Dark Prince towards greater deeds. The first time a Slaanesh-dedicated Heretic receives Damage each Round, he suffers +1 additional Damage but gains +10 to the next Test he makes. The user can intentionally cause themselves 1 Damage as a Free Action (ignoring all forms of protection) to gain the benefit. This bonus is lost if not used by the end of the Heretic’s next Turn.",
+   "chars": 665,
+   "categories": []
+  },
+  {
+   "table": 3,
+   "row": 2,
+   "name": "Sonic Shrieker",
+   "kind": "gear",
+   "table_page": 40,
+   "section": null,
+   "match": "exact",
+   "chapter": 2,
+   "page": 40,
+   "heading": "Sonic Shrieker",
+   "text": "An ancient armour modification to standard power armour that stretches back to the early days of the Imperium, it is rumoured that the sonic shrieker draws its origins from xenos technology. A Heretic can activate a Sonic Shrieker just after Initiative is rolled but before the first Round. Everyone, friend or foe (excluding the wearer) must pass a Hard (–20) Willpower Test or treat the first Round of Combat as if they had been Surprised. Equipment that protects against sound-based attacks function as normal. Sonic Shriekers must be fitted to an existing power armour helmet; they draw power from the suit’s power cells and require an hour to recharge after each use.",
+   "chars": 672,
+   "categories": []
+  },
+  {
+   "table": 3,
+   "row": 3,
+   "name": "Soul Sight",
+   "kind": "gear",
+   "table_page": 40,
+   "section": null,
+   "match": "exact",
+   "chapter": 2,
+   "page": 40,
+   "heading": "Soul Sight",
+   "text": "The strange and unnatural materials that make up the various islands of the Ragged Helix mean that most traditional scanning methods are useless. Warp Smiths, though, have created ætheric sights that detect souls as bright burning objects in even the blackest nights, making a mockery of concealment. A Heretic taking a Full Action to Aim when using a soul sight can fire at ensouled targets he cannot see without incurring the usual penalty.",
+   "chars": 442,
+   "categories": []
+  },
+  {
+   "table": 4,
+   "row": 0,
    "name": "Beguiling Gem",
    "kind": "gear",
    "table_page": 41,
@@ -198,7 +288,7 @@
    "categories": []
   },
   {
-   "table": 2,
+   "table": 4,
    "row": 1,
    "name": "Blasphemous Texts",
    "kind": "gear",
@@ -213,7 +303,7 @@
    "categories": []
   },
   {
-   "table": 2,
+   "table": 4,
    "row": 2,
    "name": "Icon of Silence",
    "kind": "gear",
@@ -228,7 +318,7 @@
    "categories": []
   },
   {
-   "table": 2,
+   "table": 4,
    "row": 3,
    "name": "Nightmare Choir",
    "kind": "gear",
@@ -243,7 +333,7 @@
    "categories": []
   },
   {
-   "table": 2,
+   "table": 4,
    "row": 4,
    "name": "Pendant of Slaanesh",
    "kind": "gear",
@@ -258,7 +348,7 @@
    "categories": []
   },
   {
-   "table": 2,
+   "table": 4,
    "row": 5,
    "name": "Rapturous Standard",
    "kind": "gear",
@@ -273,7 +363,7 @@
    "categories": []
   },
   {
-   "table": 2,
+   "table": 4,
    "row": 6,
    "name": "Ritual Kit",
    "kind": "gear",
@@ -288,7 +378,7 @@
    "categories": []
   },
   {
-   "table": 2,
+   "table": 4,
    "row": 7,
    "name": "Shrieking Soul",
    "kind": "gear",
@@ -303,7 +393,7 @@
    "categories": []
   },
   {
-   "table": 3,
+   "table": 5,
    "row": 0,
    "name": "Barkweed Juice",
    "kind": "gear",
@@ -318,7 +408,7 @@
    "categories": []
   },
   {
-   "table": 3,
+   "table": 5,
    "row": 1,
    "name": "Barrage",
    "kind": "gear",
@@ -333,7 +423,7 @@
    "categories": []
   },
   {
-   "table": 3,
+   "table": 5,
    "row": 2,
    "name": "Cursewine",
    "kind": "gear",
@@ -348,7 +438,7 @@
    "categories": []
   },
   {
-   "table": 3,
+   "table": 5,
    "row": 3,
    "name": "Final Kiss",
    "kind": "gear",
@@ -363,7 +453,7 @@
    "categories": []
   },
   {
-   "table": 3,
+   "table": 5,
    "row": 4,
    "name": "Glimmerdust",
    "kind": "gear",
@@ -378,7 +468,7 @@
    "categories": []
   },
   {
-   "table": 3,
+   "table": 5,
    "row": 5,
    "name": "Manic",
    "kind": "gear",
@@ -393,7 +483,7 @@
    "categories": []
   },
   {
-   "table": 3,
+   "table": 5,
    "row": 6,
    "name": "Satrophine",
    "kind": "gear",
@@ -408,7 +498,7 @@
    "categories": []
   },
   {
-   "table": 3,
+   "table": 5,
    "row": 7,
    "name": "Spook",
    "kind": "gear",
@@ -423,7 +513,7 @@
    "categories": []
   },
   {
-   "table": 3,
+   "table": 5,
    "row": 8,
    "name": "Sweetmeats",
    "kind": "gear",
@@ -438,7 +528,7 @@
    "categories": []
   },
   {
-   "table": 3,
+   "table": 5,
    "row": 9,
    "name": "Sweep",
    "kind": "gear",

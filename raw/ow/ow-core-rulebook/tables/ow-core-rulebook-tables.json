@@ -2822,6 +2822,73 @@
    }
   },
   {
+   "page": 195,
+   "header": [
+    "Name",
+    "Availability"
+   ],
+   "kind": "gear",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Anti-Tank Shell",
+      "Availability": "Extremely Rare"
+     },
+     "section": null,
+     "y": 667.0
+    },
+    {
+     "cells": {
+      "Name": "High Explosive Shell",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 681.0
+    },
+    {
+     "cells": {
+      "Name": "Illumination Shell",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 694.5
+    },
+    {
+     "cells": {
+      "Name": "Infernus Shell",
+      "Availability": "Extremely Rare"
+     },
+     "section": null,
+     "y": 707.5
+    },
+    {
+     "cells": {
+      "Name": "Smoke Shell",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 720.5
+    }
+   ],
+   "header_x": [
+    103.5,
+    223.2
+   ],
+   "y": 655.0,
+   "zone": {
+    "x0": 95.5,
+    "x1": 326.0,
+    "baselines": [
+     655.0,
+     667.0,
+     681.0,
+     694.5,
+     707.5,
+     720.5
+    ]
+   }
+  },
+  {
    "page": 196,
    "header": [
     "Name",

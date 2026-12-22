@@ -203,6 +203,36 @@
   {
    "table": 3,
    "row": 0,
+   "name": "Tzeentchian Inferno Bolts",
+   "kind": "gear",
+   "table_page": 41,
+   "section": null,
+   "match": "exact",
+   "chapter": 2,
+   "page": 41,
+   "heading": "Tzeentchian Inferno Bolts",
+   "text": "Inferno Bolts are standard Legion bolter shells inscribed with runes of power dedicated to the Changer of Ways. They glow with an inner light as the runes themselves writhe with barely contained might. When fired, the bolts explode in brilliant displays of cobalt and vermilion fire, destroying all nearby with baleful warp energies. The weapon loses its Tearing Quality, but gains the Warp Weapon and Blast (2) Qualities. Inferno Bolts only function when used by someone dedicated to Tzeentch, are too unstable to fire in any mode other than single shot, and lose their Warp Weapon Quality when used against non-living targets.",
+   "chars": 628,
+   "categories": []
+  },
+  {
+   "table": 3,
+   "row": 1,
+   "name": "Q’Sal Crystal Caster Shells",
+   "kind": "gear",
+   "table_page": 41,
+   "section": null,
+   "match": "exact",
+   "chapter": 2,
+   "page": 41,
+   "heading": "Q’Sal Crystal Caster Shells",
+   "text": "These small iridescent shells are incapable of reaching high velocities but their razor-sharp points are capable of cutting through most forms of protection, after which the crystal itself splinters inside the victim’s flesh. From there the power of the warp takes over, leeching through the crystal shards to annihilate the target from within.",
+   "chars": 344,
+   "categories": []
+  },
+  {
+   "table": 4,
+   "row": 0,
    "name": "Castirian Soul Cage",
    "kind": "gear",
    "table_page": 42,
@@ -216,7 +246,7 @@
    "categories": []
   },
   {
-   "table": 3,
+   "table": 4,
    "row": 1,
    "name": "Crown of Prospero",
    "kind": "gear",
@@ -231,7 +261,7 @@
    "categories": []
   },
   {
-   "table": 3,
+   "table": 4,
    "row": 2,
    "name": "Glimmerstone",
    "kind": "gear",
@@ -246,7 +276,7 @@
    "categories": []
   },
   {
-   "table": 3,
+   "table": 4,
    "row": 3,
    "name": "Golden Eye of Tzeentch",
    "kind": "gear",
@@ -261,7 +291,7 @@
    "categories": []
   },
   {
-   "table": 3,
+   "table": 4,
    "row": 4,
    "name": "Q’Sal Crystal Spire",
    "kind": "gear",
@@ -276,7 +306,7 @@
    "categories": []
   },
   {
-   "table": 3,
+   "table": 4,
    "row": 5,
    "name": "Talisman of Tzeentch",
    "kind": "gear",
@@ -291,7 +321,7 @@
    "categories": []
   },
   {
-   "table": 3,
+   "table": 4,
    "row": 6,
    "name": "Tarnor Mimic-Mask",
    "kind": "gear",
@@ -306,7 +336,7 @@
    "categories": []
   },
   {
-   "table": 3,
+   "table": 4,
    "row": 7,
    "name": "Vortex Pendant",
    "kind": "gear",
@@ -321,7 +351,7 @@
    "categories": []
   },
   {
-   "table": 4,
+   "table": 5,
    "row": 0,
    "name": "Gauntlet of Fire (Ranged)",
    "kind": "weapon-ranged",
@@ -336,7 +366,7 @@
    "categories": []
   },
   {
-   "table": 4,
+   "table": 5,
    "row": 1,
    "name": "Gauss Cannon",
    "kind": "weapon-ranged",
@@ -347,7 +377,7 @@
    "categories": []
   },
   {
-   "table": 4,
+   "table": 5,
    "row": 2,
    "name": "Heavy Gauss Cannon",
    "kind": "weapon-ranged",
@@ -358,7 +388,7 @@
    "categories": []
   },
   {
-   "table": 4,
+   "table": 5,
    "row": 3,
    "name": "Particle Beamer",
    "kind": "weapon-ranged",
@@ -378,7 +408,7 @@
    "category_text": "Another sign of the mastery the Necrons have over the material world, these weapons project incredibly small grains of antimatter at their targets which, being made of ordinary matter, explode with impressive results. Particle Beamers and Particle Casters are perhaps the most widely known of these weapons, but undoubtedly there are more awaiting emergence from the tombs."
   },
   {
-   "table": 4,
+   "table": 5,
    "row": 4,
    "name": "Particle Caster",
    "kind": "weapon-ranged",
@@ -398,7 +428,7 @@
    "category_text": "Another sign of the mastery the Necrons have over the material world, these weapons project incredibly small grains of antimatter at their targets which, being made of ordinary matter, explode with impressive results. Particle Beamers and Particle Casters are perhaps the most widely known of these weapons, but undoubtedly there are more awaiting emergence from the tombs."
   },
   {
-   "table": 4,
+   "table": 5,
    "row": 5,
    "name": "Rod of Covenant (Ranged)",
    "kind": "weapon-ranged",
@@ -413,7 +443,7 @@
    "categories": []
   },
   {
-   "table": 4,
+   "table": 5,
    "row": 6,
    "name": "Rod of Night",
    "kind": "weapon-ranged",
@@ -428,7 +458,7 @@
    "categories": []
   },
   {
-   "table": 4,
+   "table": 5,
    "row": 7,
    "name": "Staff of Light (Ranged)",
    "kind": "weapon-ranged",
@@ -443,7 +473,7 @@
    "categories": []
   },
   {
-   "table": 4,
+   "table": 5,
    "row": 8,
    "name": "Tachyon Arrow",
    "kind": "weapon-ranged",
@@ -458,7 +488,7 @@
    "categories": []
   },
   {
-   "table": 4,
+   "table": 5,
    "row": 9,
    "name": "Tesla Carbine",
    "kind": "weapon-ranged",
@@ -473,7 +503,7 @@
    "categories": []
   },
   {
-   "table": 5,
+   "table": 6,
    "row": 0,
    "name": "Dispersion Shield",
    "kind": "weapon-thrown-or-grenade",
@@ -484,7 +514,7 @@
    "categories": []
   },
   {
-   "table": 5,
+   "table": 6,
    "row": 1,
    "name": "Gauntlet of Fire (Melee)",
    "kind": "weapon-thrown-or-grenade",
@@ -499,7 +529,7 @@
    "categories": []
   },
   {
-   "table": 5,
+   "table": 6,
    "row": 2,
    "name": "Hyperphase Sword",
    "kind": "weapon-thrown-or-grenade",
@@ -514,7 +544,7 @@
    "categories": []
   },
   {
-   "table": 5,
+   "table": 6,
    "row": 3,
    "name": "Rod of Covenant (Melee)",
    "kind": "weapon-thrown-or-grenade",
@@ -529,7 +559,7 @@
    "categories": []
   },
   {
-   "table": 5,
+   "table": 6,
    "row": 4,
    "name": "Staff of Light (Melee)",
    "kind": "weapon-thrown-or-grenade",
@@ -544,7 +574,7 @@
    "categories": []
   },
   {
-   "table": 5,
+   "table": 6,
    "row": 5,
    "name": "Void Blade",
    "kind": "weapon-thrown-or-grenade",
@@ -555,7 +585,7 @@
    "categories": []
   },
   {
-   "table": 5,
+   "table": 6,
    "row": 6,
    "name": "Warscythe",
    "kind": "weapon-thrown-or-grenade",

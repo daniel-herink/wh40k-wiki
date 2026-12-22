@@ -3,10 +3,11 @@ title: "Conversion Field"
 slug: conversion-field
 type: force-field
 created: 2026-12-18
-updated: 2026-12-18
-lines: [bc, ow, dh2]
-tags: [force-field, line-bc, line-ow, line-dh2]
+updated: 2026-12-22
+lines: [rt, bc, ow, dh2]
+tags: [force-field, line-rt, line-bc, line-ow, line-dh2]
 sources:
+  - "rt/rt-intothestorm p131"
   - "bc/bc-core-rulebook p180"
   - "ow/ow-core-rulebook p197"
   - "dh2/dh2-core-rulebook p170"
@@ -18,17 +19,28 @@ sources:
 
 | Source | Page | Protection | Wt | Availability |
 |---|---|---|---|---|
+| RT intothestorm | 131 | 50 | 1 kg | Extremely Rare |
 | BC Core Rulebook | 180 | 50 | 1 1 | Extremely Rare |
 | OW Core Rulebook | 197 | 50 | 1 1 | Extremely Rare |
 | DH2 Core Rulebook | 170 | 50 | 1 kg | Extremely Rare |
 
 ## Description
 
+Conversion fields steal the force of an attack, rendering it less harmful, and then release that force in a blinding flash of light that can stun or disorientate nearby foes. Conversion fields
+
+_Source: RT intothestorm, p. 132 (described under “Conversion Field (Locke-pattern)”)_
+
+### Black Crusade
+
 Also known as Flare Fields, these work by converting the energy of an attack into blinding light, allowing them to negate much higher forces and delivering a disorientating visual blast as well. If the field blocks more than 12 points of Damage from a single attack, the release of light is strong enough to act as a photon flash grenade burst centred on the wearer (see page 160). The character wearing the conversion field is unaffected by this burst of light.
 
 _Source: BC Core Rulebook, p. 179_
 
-Same text in: OW Core Rulebook p. 197.
+### Only War
+
+Also known as Flare Fields, these work by converting the energy of an attack into blinding light, allowing them to negate much higher forces and delivering a disorientating visual blast as well. If the field blocks more than 12 points of Damage from a single attack, the release of light is strong enough to act as a photon flash grenade burst centred on the wearer (see page 183). The character wearing the conversion field is unaffected by this burst.
+
+_Source: OW Core Rulebook, p. 197_
 
 ### Dark Heresy (2nd ed.)
 

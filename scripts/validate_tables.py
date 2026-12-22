@@ -18,7 +18,7 @@ from collections import Counter
 from pathlib import Path
 
 CLASSES = {"melee", "thrown", "pistol", "basic", "heavy", "mounted", "vehicle", "launcher", "exotic", "n/a",
-           "placed explosive"}
+           "placed explosive", "basic [plasma]"}   # last: DW Emperor's Chosen p65 Storm of Vass
 # Values the books really print that the shape checks below would otherwise flag (all checked against the PDFs):
 #   Class "Melee (Force)" (DW Emperor's Chosen p42); Range "—/8m", "—/10m" melee/thrown (BC Binding Contacts,
 #   RT Faith and Coin), "3d10m" (RT Into the Storm Bomb Squig), "Psy Rating x 2m" (RT Navis Primer); Dam
@@ -30,15 +30,15 @@ CHECKS = {
         p.strip().strip("†‡*").lower() in CLASSES for p in re.split(r"[,/]| or ", re.sub(r"\s*\(Force\)", "", v))
         if p.strip()),
     "Range": lambda v: re.fullmatch(r"(\d[\d,.]*\s*[–-]\s*\d[\d,.]*\s*k?m|\d[\d,.]*\s*k?m|SB\s*[x×]\s*\d+m?|\d+\s*[x×]\s*SB|—|–|-|\*|†+|Special|\d+\s*m\s*/\s*\d+\s*m"
-                                    r"|[—–-]\s*/\s*\d+\s*m|\d*d\d+\s*m|Psy Rating\s*[x×]\s*\d+\s*m|\d+\s*[–-]\s+\d+\s*m)\*?†*", v or ""),
+                                    r"|[—–-]\s*/\s*\d+\s*m|\d*d\d+\s*m|WPB\s*[x×]\s*\d+\s*m|Psy Rating\s*[x×]\s*\d+\s*m|\d+\s*[–-]\s+\d+\s*m)\*?†*", v or ""),
     "RoF": lambda v: re.fullmatch(r"(S|–|-|—)\s*/+\s*(\d+|–|-|—)?\s*/\s*(\d+|–|-|—)?\*?†*|—|–|-|\*|†+|Special†*", v or ""),
-    "Dam": lambda v: re.fullmatch(r"(\d*[dD]\d+†*(\s*[+–-]\s*\d+)?(\s*[xX×]\s*\d+)?|\d+|—|–|\*|†+|[Ss]pecial|Var\.?|Varies|SB.*)\s*†*\s*[IREX]?\s*\*?\s*†*"
+    "Dam": lambda v: re.fullmatch(r"(\d*[dD]\d+†*(\s*[+–-]\s*\d+)?(\s*[xX×]\s*\d+)?|\d+|—|–|\*|†+|[Ss]pecial|Var\.?|Varies|SB.*)\s*†*\s*([IREX]( or [IREX])?)?\s*\*?\s*†*"
                                   r"(\s*\(.*\)|\s+per round)?", v or ""),
     "Pen": lambda v: re.fullmatch(r"\d+(\(\d+\))?\*?†*|—|–|-|\*+|†+|Special|Var\.?|Varies|\d+\s*\(\d+\)|\d*d\d+", v or ""),
     "Clip": lambda v: re.fullmatch(r"\d+\s*(\(×\d+\))?\*?†*|—|–|-|--|∞|\*|†+|Special|N/A", v or ""),
     "Rld": lambda v: re.fullmatch(r"(\d+\s*)?(Full|Half|Free)(\s*\(each\))?†*|—|–|-|\*|†+|Special|N/A|\d/\d", v or "")
     or (v or "").replace("\xad", "") in ("—", "–"),
-    "AP": lambda v: re.fullmatch(r"\+?\d+(\s*/\s*\d+)*\s*(AP)?\*?†*(\s*\((\d+ on \w+|\w+ \d+)\))?|—|–|†+|Varies|[\d,]+†", v or ""),
+    "AP": lambda v: re.fullmatch(r"\+?\d+(\s*/\s*\d+)*\s*(AP)?\*?†*(\s*\((\d+ on \w+|\w+ \d+|\d+)\))?|—|–|†+|Varies|[\d,]+†", v or ""),
 }
 
 

@@ -1159,7 +1159,32 @@ Accurate: Additional +10 to hit when used with an Aim Action. Balanced: +10 Parr
 
 ### Melee Weapons
 
-Name Class Range Dam Pen Special Axe Melee — 1d10+1 R 0 Primitive, Unbalanced Brass Knuckles Melee — 1d5–1 I 0 Primitive Club Melee — 1d10 I 0 Primitive Flail† Melee — 1d10+2 I 0 Flexible, Primitive Great Weapon† Melee — 2d10 R 2 Primitive, Unwieldy Hammer Melee — 1d10+1 I 0 Primitive, Unbalanced Improvised Melee — 1d10–2 I 0 Primitive, Unbalanced Knife Melee, Thrown 3m 1d5 R 0 Primitive Throwing Star/Knife Thrown 5m 1d5 R 0 Primitive Shield Melee — 1d5 I 0 Defensive, Primitive Spear† Melee, Thrown 10m 1d10 R 0 Primitive Sword Melee — 1d10 R 0 Balanced, Primitive Staff† Melee — 1d10 I 0 Balanced, Primitive Chainsword Melee — 1d10+2 R 2 Balanced, Tearing Chain Axe Melee — 1d10+4 R 2 Tearing Power Blade Melee — 1d10+3 E 6 Power Field Power Sword Melee — 1d10+5 E 6 Balanced, Power Field Shock Maul Melee — 1d10 I 0 Shocking † Electro-Flail Melee — 1d10+2 I 0 Flexible, Shocking
+<!-- table: weapon-thrown-or-grenade (structured; see tables/*-tables.json) -->
+
+| Name | Class | Range | Dam | Pen | Special |
+|---|---|---|---|---|---|
+| **Weapon Jams** |  |  |  |  |  |
+| Axe | Melee | — | 1d10+1 R | 0 | Primitive, Unbalanced |
+| Brass Knuckles | Melee | — | 1d5–1 I | 0 | Primitive |
+| Club | Melee | — | 1d10 I | 0 | Primitive |
+| Flail† | Melee | — | 1d10+2 I | 0 | Flexible, Primitive |
+| Great Weapon† | Melee | — | 2d10 R | 2 | Primitive, Unwieldy |
+| Hammer | Melee | — | 1d10+1 I | 0 | Primitive, Unbalanced |
+| Improvised | Melee | — | 1d10–2 I | 0 | Primitive, Unbalanced |
+| Knife | Melee, Thrown | 3m | 1d5 R | 0 | Primitive |
+| Throwing Star/Knife | Thrown | 5m | 1d5 R | 0 | Primitive |
+| Shield | Melee | — | 1d5 I | 0 | Defensive, Primitive |
+| Spear† | Melee, Thrown | 10m | 1d10 R | 0 | Primitive |
+| Sword | Melee | — | 1d10 R | 0 | Balanced, Primitive |
+| Staff† | Melee | — | 1d10 I | 0 | Balanced, Primitive |
+| Chainsword | Melee | — | 1d10+2 R | 2 | Balanced, Tearing |
+| Chain Axe | Melee | — | 1d10+4 R | 2 | Tearing |
+| Power Blade | Melee | — | 1d10+3 E | 6 | Power Field |
+| Power Sword | Melee | — | 1d10+5 E | 6 | Balanced, Power Field |
+| Shock Maul | Melee | — | 1d10 I | 0 | Shocking |
+| Electro-Flail† | Melee | — | 1d10+2 I | 0 | Flexible, Shocking |
+
+† This weapon requires two hands to use.
 
 † This weapon requires two hands to use. Note: Characters using melee weapons add their SB to the Damage they inflict.
 

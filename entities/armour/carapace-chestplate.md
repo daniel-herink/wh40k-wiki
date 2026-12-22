@@ -8,11 +8,9 @@ lines: [dh1, rt, bc, ow, dh2]
 tags: [armour, line-dh1, line-rt, line-bc, line-ow, line-dh2, no-description]
 sources:
   - "dh1/dh1-core-rulebook p146"
-  - "dh1/dh1-game-master-s-kit p41"
   - "rt/rt-corerulebook p139"
   - "bc/bc-core-rulebook p175"
   - "ow/ow-core-rulebook p196"
-  - "ow/ow-game-master-s-kit p40"
   - "dh2/dh2-core-rulebook p168"
 aliases: ["Carapace Chest Plate", "Chest Carapace Plate"]
 ---
@@ -24,11 +22,9 @@ aliases: ["Carapace Chest Plate", "Chest Carapace Plate"]
 | Source | Page | Locations | AP | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|
 | DH1 Core Rulebook (as “Carapace Chest Plate”) | 146 | Body | 6 | 7 kg | 600 | Rare |
-| DH1 Game Master's Kit (as “Carapace Chest Plate”) | 41 | Body | 6 | — | — | — |
 | RT Core Rulebook | 139 | Body | 6 | 7 kg | — | Rare |
 | BC Core Rulebook (as “Chest Carapace Plate”) | 175 | Body | 6 | 7 kg | — | Rare |
 | OW Core Rulebook | 196 | Body | 6 | 7 kg | — | Rare |
-| OW Game Master's Kit | 40 | Body | 6 | — | — | — |
 | DH2 Core Rulebook | 168 | Body | 6 | 7 kg | — | Rare |
 
 ## Description

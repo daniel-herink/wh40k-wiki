@@ -2,5 +2,320 @@
  "source_path": "Dark Heresy - First Edition/Dark Heresy - Creatures Anathema.pdf",
  "slug": "dh1-creatures-anathema",
  "line": "dh1",
- "tables": []
+ "tables": [
+  {
+   "page": 86,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special",
+    "Wt",
+    "Cost",
+    "Availability"
+   ],
+   "kind": "weapon-ranged",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Shuriken Pistol",
+      "Class": "Pistol",
+      "Range": "20m",
+      "RoF": "S/3/5",
+      "Dam": "1d10+2 R",
+      "Pen": "4",
+      "Clip": "40",
+      "Rld": "2 Full",
+      "Special": "Reliable",
+      "Wt": "1.2kg",
+      "Cost": "5,000",
+      "Availability": "Very Rare"
+     },
+     "section": "Exotic",
+     "y": 653.0
+    },
+    {
+     "cells": {
+      "Name": "Avenger Shuriken Catapult",
+      "Class": "Basic",
+      "Range": "80m",
+      "RoF": "S/3/10",
+      "Dam": "1d10+4 R",
+      "Pen": "6",
+      "Clip": "100",
+      "Rld": "2 Full",
+      "Special": "Reliable, Tearing",
+      "Wt": "2.5kg",
+      "Cost": "9,500",
+      "Availability": "Very Rare"
+     },
+     "section": "Exotic",
+     "y": 682.5
+    },
+    {
+     "cells": {
+      "Name": "Ranger Long Rifle",
+      "Class": "Basic",
+      "Range": "200m",
+      "RoF": "S/–/–",
+      "Dam": "1d10+3 E",
+      "Pen": "2†",
+      "Clip": "40",
+      "Rld": "Full",
+      "Special": "Accurate, Reliable",
+      "Wt": "2kg",
+      "Cost": "8,500",
+      "Availability": "Very Rare"
+     },
+     "section": "Exotic",
+     "y": 712.0
+    }
+   ],
+   "header_x": [
+    59.3,
+    109.9,
+    145.4,
+    188.5,
+    230.3,
+    271.0,
+    299.9,
+    331.7,
+    361.1,
+    406.3,
+    434.1,
+    466.2
+   ],
+   "y": 631.5,
+   "zone": {
+    "x0": 51.3,
+    "x1": 603.8,
+    "baselines": [
+     619.5,
+     631.5,
+     647.5,
+     653.0,
+     658.5,
+     671.5,
+     677.0,
+     682.5,
+     688.0,
+     693.5,
+     706.5,
+     709.0,
+     712.0,
+     717.5
+    ]
+   }
+  },
+  {
+   "page": 88,
+   "kind": "weapon-ranged",
+   "title": "Enoulian Weapons",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special",
+    "Wt",
+    "Cost",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Shard Pistol",
+      "Class": "Pistol",
+      "Range": "20m",
+      "RoF": "S/–/–",
+      "Dam": "1d10+1 R",
+      "Pen": "0",
+      "Clip": "20",
+      "Rld": "Full",
+      "Special": "Tearing",
+      "Wt": "1kg",
+      "Cost": "2,000",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Shard Rifle",
+      "Class": "Basic",
+      "Range": "70m",
+      "RoF": "S/3/–",
+      "Dam": "1d10+2 R",
+      "Pen": "0",
+      "Clip": "40",
+      "Rld": "2 Full",
+      "Special": "Tearing",
+      "Wt": "2kg",
+      "Cost": "5,500",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Whisper Line",
+      "Class": "Melee",
+      "Range": "1m",
+      "RoF": "–",
+      "Dam": "1d10+1 R",
+      "Pen": "4",
+      "Clip": "–",
+      "Rld": "–",
+      "Special": "Flexible, Tearing",
+      "Wt": ".5kg",
+      "Cost": "4,500",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": [],
+   "zone": {
+    "x0": 52.8,
+    "x1": 513.1,
+    "baselines": [
+     393.0,
+     399.0,
+     415.0,
+     420.5,
+     426.0,
+     439.5,
+     453.0,
+     458.5,
+     464.0
+    ]
+   }
+  },
+  {
+   "page": 103,
+   "kind": "weapon-ranged",
+   "title": "Ork Weapons",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special",
+    "Wt",
+    "Cost",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Slugga",
+      "Class": "Pistol",
+      "Range": "20m",
+      "RoF": "S/3/–",
+      "Dam": "1d10+4 I",
+      "Pen": "0",
+      "Clip": "18",
+      "Rld": "Full",
+      "Special": "Inaccurate, Unreliable",
+      "Wt": "2kg",
+      "Cost": "100",
+      "Availability": "Scarce/Common†"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Shoota",
+      "Class": "Basic",
+      "Range": "60m",
+      "RoF": "S/3/10",
+      "Dam": "1d10+4 I",
+      "Pen": "0",
+      "Clip": "30",
+      "Rld": "Full",
+      "Special": "Inaccurate, Unreliable",
+      "Wt": "4kg",
+      "Cost": "200",
+      "Availability": "Scarce/Common†"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Snazzgun",
+      "Class": "Basic",
+      "Range": "100m",
+      "RoF": "S/2/–",
+      "Dam": "2d10 I or E",
+      "Pen": "1d10",
+      "Clip": "20",
+      "Rld": "2 Full",
+      "Special": "Inaccurate, Overheats, Unreliable",
+      "Wt": "7kg",
+      "Cost": "1,500",
+      "Availability": "Rare/Scarce†"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Choppa",
+      "Class": "Melee",
+      "Range": "–",
+      "RoF": "–",
+      "Dam": "1d10+1 R",
+      "Pen": "2",
+      "Clip": "–",
+      "Rld": "–",
+      "Special": "Tearing, Unbalanced",
+      "Wt": "5kg",
+      "Cost": "600",
+      "Availability": "Scarce/Common†"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": [],
+   "zone": {
+    "x0": 87.1,
+    "x1": 552.3,
+    "baselines": [
+     560.0,
+     572.5,
+     576.0,
+     581.5,
+     587.0,
+     597.0,
+     600.0,
+     605.5,
+     611.0,
+     624.0,
+     629.5,
+     632.0,
+     635.0,
+     640.5,
+     646.0,
+     656.0,
+     659.5,
+     665.0,
+     670.5
+    ]
+   }
+  }
+ ]
 }

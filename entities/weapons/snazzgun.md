@@ -1,0 +1,26 @@
+---
+title: "Snazzgun"
+slug: snazzgun
+type: weapon
+created: 2026-12-22
+updated: 2026-12-22
+lines: [dh1]
+tags: [weapon, line-dh1]
+sources:
+  - "dh1/dh1-creatures-anathema p103"
+class: ["Basic"]
+---
+
+# Snazzgun
+
+## Stats by game line
+
+| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Creatures Anathema | 103 | Basic | 100m | S/2/– | 2d10 I or E | 1d10 | 20 | 2 Full | Inaccurate, Overheats, Unreliable | 7 kg | 1,500 | Rare/Scarce† |
+
+## Description
+
+The shootiest of shootas are known as snazzguns, weapons favoured by the most ostentatious and obnoxious of Orks, known as Flash Gitz. Snazzguns vary as much in design as shootas, but all are lethal to the extreme. Many Flash Gitz hard–wire their snazzguns to their primitive bionics, incorporating a variety of barrels, scopes and targeting arrays into their gear—not that this necessarily makes them any better shots, but it does make them feel bigger and cleverer as they’re shooting. An individual snazzgun shoots either bolts of energy or shells, but not both. Snazzguns have a random penetration value, for the velocity of their shots varies with every shot. A Snazzgun, just like a Shoota, is inherently Inaccurate. However, when targeting equipment or bionics are used with the snazzgun, it loses the Inaccurate weapon quality instead of gaining any bonuses to hit.
+
+_Source: DH1 Creatures Anathema, p. 103_

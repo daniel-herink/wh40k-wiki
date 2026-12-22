@@ -320,6 +320,169 @@
    }
   },
   {
+   "page": 142,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "Dam",
+    "Pen",
+    "Wt",
+    "Special",
+    "Availability"
+   ],
+   "kind": "weapon-thrown-or-grenade",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Arbites Ultima-pattern Power Maul (Low Power)",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "1d10 I",
+      "Pen": "0",
+      "Wt": "3 kg",
+      "Special": "Shocking",
+      "Availability": "Rare"
+     },
+     "section": "Power Weapons",
+     "y": 485.5
+    },
+    {
+     "cells": {
+      "Name": "Arbites Ultima-pattern Power Maul (High Power)",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "1d10+5 I",
+      "Pen": "5",
+      "Wt": "3 kg",
+      "Special": "Power Field",
+      "Availability": "Rare"
+     },
+     "section": "Power Weapons",
+     "y": 498.0
+    },
+    {
+     "cells": {
+      "Name": "Daemonhammer",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "2d10+1 I††",
+      "Pen": "8",
+      "Wt": "5 kg",
+      "Special": "Power Field, Sanctified, Unwieldy",
+      "Availability": "Extremely Rare"
+     },
+     "section": "Power Weapons",
+     "y": 521.0
+    },
+    {
+     "cells": {
+      "Name": "Power Stake",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "1d10+7 E",
+      "Pen": "5",
+      "Wt": "1 kg",
+      "Special": "Power Field, Unbalanced, Sanctified",
+      "Availability": "Very Rare"
+     },
+     "section": "Power Weapons",
+     "y": 555.0
+    },
+    {
+     "cells": {
+      "Name": "Kineblades",
+      "Class": "Melee",
+      "Range": "WPB x5m",
+      "Dam": "1d5 R†††",
+      "Pen": "2",
+      "Wt": "0.5 kg",
+      "Special": "—",
+      "Availability": "Very Rare"
+     },
+     "section": "Primitive Weapons",
+     "y": 596.5
+    },
+    {
+     "cells": {
+      "Name": "Suppression Shield",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "1d10 I",
+      "Pen": "0",
+      "Wt": "5 kg",
+      "Special": "Defensive, Recharge, Shocking,",
+      "Availability": "Rare"
+     },
+     "section": "Shock Weapons",
+     "y": 638.0
+    },
+    {
+     "cells": {
+      "Name": "Neuro-Gauntlet",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "1d10 R",
+      "Pen": "8",
+      "Wt": "2.5 kg",
+      "Special": "Tearing, Toxic",
+      "Availability": "Extremely Rare"
+     },
+     "section": "Exotic Weapons",
+     "y": 680.0
+    }
+   ],
+   "header_x": [
+    56.9,
+    238.6,
+    266.0,
+    295.7,
+    341.1,
+    363.7,
+    391.5,
+    451.8
+   ],
+   "y": 460.0,
+   "footnotes": [
+    "† Characters using melee weapons add their Strength Bonus to the Damage they inflict.",
+    "†† Add double the user’s Strength Bonus to Damage inflicted.",
+    "††† The psyker adds his Willpower Bonus instead of his Strength Bonus to Damage inflicted with kineblades."
+   ],
+   "zone": {
+    "x0": 48.9,
+    "x1": 603.8,
+    "baselines": [
+     456.5,
+     460.0,
+     473.0,
+     485.5,
+     498.0,
+     510.0,
+     515.5,
+     521.0,
+     523.5,
+     526.5,
+     531.5,
+     544.0,
+     555.0,
+     565.5,
+     578.5,
+     591.0,
+     593.5,
+     596.5,
+     602.0,
+     615.0,
+     627.5,
+     638.0,
+     649.0,
+     662.0,
+     674.5,
+     680.0,
+     685.5
+    ]
+   }
+  },
+  {
    "page": 144,
    "header": [
     "Name",
@@ -381,6 +544,88 @@
      709.0,
      721.0,
      733.5
+    ]
+   }
+  },
+  {
+   "page": 145,
+   "header": [
+    "Name",
+    "Protection",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "force-field",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Refractor Field (Lathe-pattern)",
+      "Protection": "30",
+      "Wt": "0.5 kg",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 409.0
+    },
+    {
+     "cells": {
+      "Name": "Rosarius (Maccabien)",
+      "Protection": "50",
+      "Wt": "0.5 kg",
+      "Availability": "Extremely Rare"
+     },
+     "section": null,
+     "y": 433.0
+    },
+    {
+     "cells": {
+      "Name": "Icon of the Just (Daemonsbane)",
+      "Protection": "55",
+      "Wt": "0.5 kg",
+      "Availability": "Near Unique"
+     },
+     "section": null,
+     "y": 457.0
+    },
+    {
+     "cells": {
+      "Name": "Null Blocker (Lathe-pattern)",
+      "Protection": "60†",
+      "Wt": "0.5 kg",
+      "Availability": "Extremely Rare"
+     },
+     "section": null,
+     "y": 479.5
+    }
+   ],
+   "header_x": [
+    338.9,
+    406.7,
+    457.1,
+    488.9
+   ],
+   "y": 392.5,
+   "footnotes": [
+    "† Protects against psychic powers only."
+   ],
+   "zone": {
+    "x0": 330.9,
+    "x1": 603.8,
+    "baselines": [
+     392.5,
+     405.0,
+     409.0,
+     415.5,
+     428.0,
+     433.0,
+     439.0,
+     451.0,
+     457.0,
+     462.0,
+     474.0,
+     476.5,
+     479.5,
+     485.0
     ]
    }
   },

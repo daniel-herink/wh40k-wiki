@@ -4,6 +4,45 @@
  "line": "dh1",
  "tables": [
   {
+   "page": 49,
+   "kind": "gear",
+   "title": "Divination Foci",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Cost",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Divination Focus (Lesser)",
+      "Cost": "200",
+      "Availability": "Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Divination Focus (Greater)",
+      "Cost": "1000+",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": [],
+   "zone": {
+    "x0": 340.2,
+    "x1": 514.0,
+    "baselines": [
+     479.5,
+     517.0,
+     534.5
+    ]
+   }
+  },
+  {
    "page": 153,
    "header": [
     "Name",
@@ -180,6 +219,97 @@
      721.5,
      727.5,
      733.5
+    ]
+   }
+  },
+  {
+   "page": 155,
+   "header": [
+    "Name",
+    "Covered",
+    "AP",
+    "Wt",
+    "Cost",
+    "Availability"
+   ],
+   "kind": "armour",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Cameleoline Combat Armour",
+      "Covered": "Head, Body, Arms, Legs",
+      "AP": "5",
+      "Wt": "17 kg",
+      "Cost": "1000",
+      "Availability": "Very Rare"
+     },
+     "section": "Locations",
+     "y": 634.0
+    },
+    {
+     "cells": {
+      "Name": "Mask Bodyglove",
+      "Covered": "Body, Arms, Legs",
+      "AP": "2",
+      "Wt": "6 kg",
+      "Cost": "650",
+      "Availability": "Rare"
+     },
+     "section": "Locations",
+     "y": 664.0
+    },
+    {
+     "cells": {
+      "Name": "Blur Field",
+      "Covered": "Head, Body, Arms, Legs",
+      "AP": "2",
+      "Wt": "7 kg",
+      "Cost": "750",
+      "Availability": "Rare"
+     },
+     "section": "Locations",
+     "y": 694.5
+    },
+    {
+     "cells": {
+      "Name": "Shock Carapace",
+      "Covered": "Body Arms, Legs",
+      "AP": "6",
+      "Wt": "19 kg",
+      "Cost": "5000",
+      "Availability": "Vey Rare"
+     },
+     "section": "Locations",
+     "y": 724.5
+    }
+   ],
+   "header_x": [
+    93.7,
+    170.7,
+    246.8,
+    323.8,
+    400.7,
+    477.7
+   ],
+   "y": 609.5,
+   "zone": {
+    "x0": 85.7,
+    "x1": 603.8,
+    "baselines": [
+     597.5,
+     609.5,
+     628.0,
+     634.0,
+     640.0,
+     658.0,
+     664.0,
+     670.0,
+     688.5,
+     694.5,
+     700.5,
+     718.5,
+     724.5,
+     730.5
     ]
    }
   },

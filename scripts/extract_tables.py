@@ -38,12 +38,17 @@ COLUMN_ALIASES = {
     "wt": "Wt", "wt.": "Wt", "weight": "Wt", "kg": "Wt", "cost": "Cost", "availability": "Availability",
     "avail": "Availability", "avail.": "Availability", "avl.": "Availability", "avl": "Availability",
     "req": "Req", "renown": "Renown", "ap": "AP", "type": "Type", "uses": "Uses", "effect": "Effect",
+    "rng": "Range", "rating": "Protection", "cost/amount": "Cost", "rank": "Rank", "notes": "Notes", "availabiity": "Availability",   # last: misprint, DH1 Radical's Handbook p155
     "armour type": "Type", "locations": "Locations", "location(s)": "Locations", "covered": "Covered",
 }
 # multi-word headers, matched before single words
 MULTI = [("Location(s) Covered", "Locations"), ("Locations Covered", "Locations"), ("Armour Type", "Type"),
-         ("Max Ag", "MaxAg"), ("Protection Rating", "Protection"), ("Craftsmanship", "Craftsmanship"),
+         ("Exotic Weapon", "Name"), ("Upgrade Type", "Upgrades"), ("Can Upgrade", "Upgrades"), ("Overload Roll", "Overload"), ("Max Ag", "MaxAg"), ("Protection Rating", "Protection"), ("Craftsmanship", "Craftsmanship"),
          ("Special + Daemonic Attributes", "Special")]   # BC Tome of Blood Table 2-3: Daemon Weapons
+# first header word of tables that don't call their first column "Name" (DH1 Inquisitor's Handbook "Item Cost Wt
+# Availability", DW Emperor's Chosen p98 "Weapons Class Range ...")
+NAME_WORDS = {"name", "item", "armour", "weapon", "weapons", "upgrade", "substance", "consumable", "drug", "service",
+              "other", "relics", "relic"}
 WEAPON_CORE = {"Class", "Range", "Dam", "Pen"}
 ARMOUR_CORE = {"AP"}
 DUP_TOL = 0.5
@@ -275,6 +280,8 @@ def parse_header(words):
         if matched:
             continue
         col = COLUMN_ALIASES.get(words[i][2].lower().rstrip(":").rstrip("†‡*"))
+        if i == 0 and not col and words[0][2].lower() in NAME_WORDS:
+            col = "Name"
         if not col:
             # a header word broken into fragments by doubled (fake-bold) glyphs with stray spaces (DH1 Lathe Worlds
             # p66 "Av ai lability"): rejoin up to 4 following fragments when the result is a column name
@@ -304,8 +311,8 @@ def parse_header(words):
     if {"Dam", "Pen"} <= names and not names & {"Class", "Range", "RoF", "Clip"} and \
             names & {"Availability", "Wt", "Cost", "Req"}:
         return cols
-    if names - {"Name"} <= {"Wt", "Availability", "Cost", "Req", "Renown", "Uses", "Effect"} and \
-            names & {"Availability", "Wt", "Cost", "Req"}:
+    if names - {"Name"} <= {"Wt", "Availability", "Cost", "Req", "Renown", "Uses", "Effect", "Upgrades",
+                                "Notes", "Rank"} and names & {"Availability", "Wt", "Cost", "Req", "Upgrades"}:
         return cols   # gear / ammunition / upgrade lists
     return None
 
@@ -860,7 +867,7 @@ def close_table(a: ActiveTable):
             if len(re.findall(r"\d*d\d+", r["cells"].get("Dam", ""))) > 1:
                 issues.append("two damage values: probably two rows merged")
             if len(re.findall(r"SB\s*[x×]\s*\d+m?|\d+\s*[x×]\s*SB|\d+\s*m\b", r["cells"].get("Range", ""))) > 1 or \
-                    len(re.sub(r"\s*\((\d+ on \w+|\w+ \d+)\)$", "", r["cells"].get("AP", "")).split()) > 1:
+                    len(re.sub(r"\s*\((\d+ on \w+|\w+ \d+|\d+)\)$", "", r["cells"].get("AP", "")).split()) > 1:
                 issues.append("two ranges/AP values: probably two rows merged")
             if issues:
                 r["issues"] = issues
@@ -905,13 +912,26 @@ def extract_page_tables(page, page_no):
                 continue
         line = " ".join(w[2] for w in words)
         hdr = parse_header(words)
-        left_cut = None
+        left_cut = right_cut = None
+        if not hdr and words[0][2].lower() in NAME_WORDS and words[0][0] < width * 0.45:
+            # the same in the left column: "Name Wt Availability | to the Degrees of Success ..." (BC core p184).
+            # Take the longest header prefix that is followed by a column gap; the table ends where the prose starts.
+            for k in range(len(words) - 1, 1, -1):
+                # one or two leftover words are more columns, not prose ("Name Cost | Type Prerequisites": the
+                # skill and talent advance tables)
+                if len(words) - k >= 3 and words[k][0] > width * 0.45 and words[k][0] - words[k - 1][1] > 12:
+                    hdr = parse_header(words[:k])
+                    if hdr:
+                        right_cut = words[k][0] - 14   # the header may share its line with an indented one
+                        words = words[:k]
+                        line = " ".join(w_[2] for w_ in words)
+                        break
         if not hdr and not active:
             # header row sharing its baseline with the other column's prose (BC Tome of Blood p44 "Table 2-4:
             # Protective Devices": left column prose ... | Name Locations Covered AP Wt Availability). Accept the
             # suffix that starts at a "Name" word in the right half of the page.
             for k, w in enumerate(words):
-                if k and w[2] == "Name" and w[0] > width * 0.45 and words[k - 1][1] < w[0] - 15:
+                if k and w[2].lower() in NAME_WORDS and w[2][:1].isupper() and w[0] > width * 0.45 and words[k - 1][1] < w[0] - 15:
                     hdr = parse_header(words[k:])
                     if hdr:
                         left_cut = w[0] - 10
@@ -957,6 +977,8 @@ def extract_page_tables(page, page_no):
                     other = [g["x0"] for y_, gs in rows if y_ > y for g in gs
                              if g["x0"] > hdr_right + 30 and g["c"].strip() and g["size"] > 1.1 * hsize]
                     right = (min(other) - 4) if other else width
+                if right_cut:
+                    right = right_cut
                 active.append(ActiveTable(cols, t, right, section=pending_section, left_cut=left_cut))
             for k in range(len(active) - 1):   # two-up: each sub-table ends where the next begins
                 active[k].right = active[k + 1].cols[0][0] - 4
@@ -1078,6 +1100,76 @@ def apply_corrections(slug: str, tables: list[dict], corrections: list[dict]) ->
     return problems
 
 
+def printed_zone(page, t: dict) -> dict | None:
+    """Where a hand-transcribed table is printed, so extract_prose.py takes its text out of the prose (DH1 Daemon
+    Hunter p133: the whole table ended up in the Astartes Psycannon description). A table line is a run of words
+    that all occur in the transcription and that has a column gap in it."""
+    key = lambda s: re.sub(r"[^a-z0-9]+", "", s.replace("ﬁ", "fi").replace("ﬂ", "fl").replace("ﬀ", "ff").lower())
+    vocab = {key(w) for r in t["rows"] for v in [*r["cells"].values(), r.get("section") or ""]
+             for w in re.split(r"[\s/]+", v)}
+    vocab |= {key(w) for h in [*t["header"], *COLUMN_ALIASES, "Can Upgrade Location(s) Covered"] for w in h.split()}
+    known = lambda w: all(key(x) in vocab or not key(x) for x in re.split(r"[\s/]+", w[2]))
+    lines = [(y, normalise_smallcaps(words_of(g))) for y, g in glyph_rows(page)]
+    hits = []
+    for y, words in lines:
+        run = []
+        for w in [*words, None]:
+            if w is not None and known(w):
+                run.append(w)
+                continue
+            if len(run) >= 2 and any(b[0] - a[1] > 8 for a, b in zip(run, run[1:])):
+                hits.append((y, run[0][0], run[-1][1]))
+            run = []
+    # keep the largest block of neighbouring lines: a stray match elsewhere on the page isn't the table
+    groups: list[list[tuple]] = []
+    for h in hits:
+        if groups and h[0] - groups[-1][-1][0] <= 45:
+            groups[-1].append(h)
+        else:
+            groups.append([h])
+    hits = max(groups, key=len, default=[])
+    if len(hits) < 2:
+        return None
+    # wrapped cell fragments ("weapon", "Caster Shells") must match in exact case, or the small-caps heading of an
+    # item's own description next to the table would go too (BC core p172 "OVERLOADED FRAME")
+    printed = {x for r in t["rows"] for v in [*r["cells"].values(), r.get("section") or ""]
+               for x in re.split(r"[\s/]+", v)} | {x for h in t["header"] for x in h.split()}
+    hit_ys = {h[0] for h in hits}
+    exact = lambda w: all(x in printed or not key(x) for x in re.split(r"[\s/]+", w[2]))
+    # left and right edge: only from cells that hold (part of) a transcribed value, so words of a prose column next
+    # to the table that happen to be in the vocabulary don't widen the zone (BC core p170 "a weapon can | Mono")
+    values = [key(v) for r in t["rows"] for v in [*r["cells"].values(), r.get("section") or ""]] + \
+             [key(h) for h in t["header"]]
+    edges = []
+    for y, words in lines:
+        if y not in hit_ys:
+            continue
+        cells = []
+        for w in words:
+            if cells and w[0] - cells[-1][-1][1] <= 8:
+                cells[-1].append(w)
+            else:
+                cells.append([w])
+        for c in cells:
+            k = key("".join(w[2] for w in c))
+            if (len(k) >= 3 and any(k in v for v in values)) or all(exact(w) for w in c) and len(k) >= 3:
+                edges.append((c[0][0], c[-1][1]))
+    if not edges:
+        return None
+    x0, x1 = min(e[0] for e in edges) - 4, max(e[1] for e in edges) + 4
+    top, bottom = min(h[0] for h in hits), max(h[0] for h in hits)
+    caption = [key(w) for w in t["title"].split()] if t["title"].startswith("Table ") else None
+    ys = []
+    for y, words in lines:
+        inside = [w for w in words if x0 <= w[0] <= x1]
+        # most words, not all: the book may misprint one ("Unwieldly"), but a prose line only shares a few
+        joined = key("".join(w[2] for w in inside))   # "Recoil Baffl ing": a ligature splits the word
+        if inside and (y in hit_ys and (sum(map(known, inside)) >= 0.5 * len(inside) or joined in values) or top - 14 <= y <= bottom + 14 and all(exact(w) for w in inside)
+                       or caption and [key(w[2]) for w in inside] == caption):
+            ys.append(round(y, 1))
+    return {"x0": round(x0, 1), "x1": round(x1, 1), "baselines": ys}
+
+
 def load_transcribed(folder: Path, slug: str) -> list[dict]:
     """Tables transcribed by hand from pages with no text layer (data/transcribed_tables/SLUG.md), in the same
     shape as extract_page_tables() output plus "title" and "transcribed"."""
@@ -1087,11 +1179,13 @@ def load_transcribed(folder: Path, slug: str) -> list[dict]:
     tables = []
     for block in re.split(r"^## ", f.read_text(), flags=re.M)[1:]:
         lines = block.split("\n")
-        m = re.fullmatch(r"p(\d+) (\S+) \| (.+)", lines[0].strip())
+        m = re.fullmatch(r"p(\d+) (\S+?)( replaces)? \| (.+)", lines[0].strip())
         if not m:
             raise ValueError(f"{f}: bad table heading {lines[0]!r}")
-        t = {"page": int(m.group(1)), "kind": m.group(2), "title": m.group(3), "transcribed": True, "header": [],
+        t = {"page": int(m.group(1)), "kind": m.group(2), "title": m.group(4), "transcribed": True, "header": [],
              "rows": [], "footnotes": []}
+        if m.group(3):
+            t["replaces"] = True
         section = None
         for ln in lines[1:]:
             if ln.startswith("†"):
@@ -1138,6 +1232,17 @@ def main() -> int:
             tables += extract_page_tables(doc[i], i + 1)
         if not args.pages:
             extra = load_transcribed(args.manifest.parent / "transcribed_tables", r["slug"])
+            # "## p141 gear replaces | ...": the page's layout defeats the extractor, so the hand transcription
+            # stands in for every extracted table of that kind on that page
+            gone = {(t["page"], t["kind"]) for t in extra if t.get("replaces")}
+            for t in extra:
+                if t.pop("replaces", False):
+                    z = printed_zone(doc[t["page"] - 1], t)
+                    if z:
+                        t["zone"] = z
+                    else:
+                        print(f"NO PRINTED ZONE: {r['slug']} p{t['page']} {t['title']}", file=sys.stderr)
+            tables = [t for t in tables if (t["page"], t["kind"]) not in gone]
             tables = sorted(tables + extra, key=lambda t: t["page"])   # stable: keeps page order
             for msg in apply_corrections(r["slug"], tables, corrections):
                 print("CORRECTION NOT APPLIED:", msg, file=sys.stderr)

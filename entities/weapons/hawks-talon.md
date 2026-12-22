@@ -8,16 +8,18 @@ lines: [rt]
 tags: [weapon, line-rt]
 sources:
   - "rt/rt-hostileacquisitions p54"
-class: ["Basic"]
+aliases: ["Hawk's Talon (Melee)"]
+class: ["Basic", "Melee"]
 ---
 
 # Hawk's Talon
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT hostileacquisitions | 54 | Basic | 100m | S/3/10 | 2d10+2 E | 4 | 60 | Full | Reliable | 4 kg | Unique |
+| Source | Page | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT hostileacquisitions | 54 | — | Basic | 100m | S/3/10 | 2d10+2 E | 4 | 60 | Full | Reliable | 4 kg | Unique |
+| RT hostileacquisitions | 54 | Melee | Melee | – | – | 1d10+3 E | 7 | – | – | Power Field, Unbalanced | – | – |
 
 ## Description
 

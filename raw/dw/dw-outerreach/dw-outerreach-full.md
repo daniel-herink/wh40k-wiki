@@ -621,11 +621,17 @@ During its time in the Jericho Reach, the Dead Cabal and the Deathwatch of which
 
 The Necrons have technology exceeding the understanding of man, devices and weapons terrifying and disturbing to behold. Some of them seem to mimic Imperial technology, power blades which cut through plasteel as easily as flesh or suspensor fields to keep their alien craft aloft, while others are completely alien, like their gauss flayer weapons, which can strip flesh and bone from a man in an arc of energy. One such artefact is a weapon known as the Bladed Skull, recovered from deep within the Slinnar Drift on an unrecorded world. The Bladed Skull is a scythe-like weapon about seven feet in length from the base of its haft to the point where its long blade issues forth, carved from metal in the shape of a screaming skull. Despite its size and unwieldy appearance, the weapon is surprisingly easy to wield and can even be effectively used one-handed by a
 
-Table 1 –2 : Dead Cabal Relics
+<!-- table: gear (structured; see tables/*-tables.json) -->
 
-Requisition Cost Renown Bladed Skull 20 Respected Eternity Gate Boltgun 10 Respected Seal of Achilus 15 Distinguished Stone God of Rheelas 15 Distinguished Syrshin Singularity 10 Respected Rounds
+| Name | Req | Renown |
+|---|---|---|
+| Bladed Skull | 20 | Respected |
+| Eternity Gate Boltgun | 10 | Respected |
+| Seal of Achilus | 15 | Distinguished |
+| Stone God of Rheelas | 15 | Distinguished |
+| Syrshin Singularity Rounds | 10 | Respected |
 
-Relic
+Requisition
 
 Space Marine. The weapon is shrouded in an apparent power field, seeming on first glance to be not dissimilar to a power axe or glaive. This is misleading, as the Dead Cabal has discovered, and the field surrounding the Bladed Skull is actually more akin to a stasis field than that used by power weapons. Unlike an Imperial stasis field, though, it has a reversed effect on objects it envelopes, accelerating entropy and leading to extreme decay. As a xenos weapon, use of the Bladed Skull is highly restricted, and only a handful of Inquisitors have even dared employ it in battle. A Battle-Brother can requisition the Bladed Skull only if accompanied by an Inquisitor willing to use such xenos artefacts, and therefore willing to convince the Dead Cabal of its worth to complete his mission. Too large for a normal human to effectively use, the Bladed Skull will then be entrusted to a member of the Kill-team. The Bladed Skull counts as a Power Axe (see page 154 of the DEATHWATCH Core Rulebook), though it does not suffer from the Unbalanced Special Quality. In addition, the entropic effect of the weapon’s power field also means that anytime a target is hit, whether the blow penetrates its armour or not, the target loses 1 AP from the location struck (until its armour can be repaired or its hide heals). Enemies with the Machine or Necron Trait are especially affected by the weapon as its field ruins their internal workings, inflicting an additional 1d10 Damage for any hit that penetrates their Armour.
 

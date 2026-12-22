@@ -1596,6 +1596,264 @@
    }
   },
   {
+   "page": 65,
+   "kind": "gear",
+   "title": "Table 2–17: Armour Upgrades",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Wt",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Advanced Materials",
+      "Wt": "+0",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Concealed Weapon",
+      "Wt": "+ Weight of Weapon",
+      "Availability": "Special"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Deflective Construction",
+      "Wt": "+1",
+      "Availability": "Scarce"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Impact Gel Cells",
+      "Wt": "+0.5",
+      "Availability": "Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Lathe-wrought",
+      "Wt": "X 1/2",
+      "Availability": "Near-Unique"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Lumen-heraldry",
+      "Wt": "+0",
+      "Availability": "Scarce"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Nightshroud Layer",
+      "Wt": "+2",
+      "Availability": "Scarce"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Power Assisted",
+      "Wt": "+15",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Reflec Coating",
+      "Wt": "+0",
+      "Availability": "Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Servo-manipulators",
+      "Wt": "+1",
+      "Availability": "Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Tool Mount",
+      "Wt": "+0.1",
+      "Availability": "Common"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": [],
+   "zone": {
+    "x0": 87.6,
+    "x1": 297.2,
+    "baselines": [
+     54.0,
+     69.0,
+     83.0,
+     96.0,
+     102.0,
+     108.0,
+     121.0,
+     134.0,
+     147.5,
+     160.5,
+     173.5,
+     186.5,
+     199.5,
+     212.5,
+     226.0
+    ]
+   }
+  },
+  {
+   "page": 66,
+   "header": [
+    "Name",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "gear",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Aetherscrye Goggles",
+      "Wt": "1",
+      "Availability": "Near Unique"
+     },
+     "section": "this function in any other situation.",
+     "y": 81.0
+    },
+    {
+     "cells": {
+      "Name": "Beast Cage (Average)",
+      "Wt": "50",
+      "Availability": "Common"
+     },
+     "section": "this function in any other situation.",
+     "y": 94.5
+    },
+    {
+     "cells": {
+      "Name": "Beast Cage (Hulking)",
+      "Wt": "100",
+      "Availability": "Scarce"
+     },
+     "section": "this function in any other situation.",
+     "y": 107.0
+    },
+    {
+     "cells": {
+      "Name": "Beast Cage (Enormous)",
+      "Wt": "200",
+      "Availability": "Rare"
+     },
+     "section": "this function in any other situation.",
+     "y": 119.0
+    },
+    {
+     "cells": {
+      "Name": "Beast Cage (Massive)",
+      "Wt": "400",
+      "Availability": "Rare"
+     },
+     "section": "this function in any other situation.",
+     "y": 131.5
+    },
+    {
+     "cells": {
+      "Name": "Eldar Grav-platform",
+      "Wt": "20",
+      "Availability": "Unique"
+     },
+     "section": "this function in any other situation.",
+     "y": 144.0
+    },
+    {
+     "cells": {
+      "Name": "Elseways Charts",
+      "Wt": "1",
+      "Availability": "Extremely Rare"
+     },
+     "section": "this function in any other situation.",
+     "y": 156.5
+    },
+    {
+     "cells": {
+      "Name": "Occlusive Vault",
+      "Wt": "15",
+      "Availability": "Near-Unique"
+     },
+     "section": "this function in any other situation.",
+     "y": 168.5
+    },
+    {
+     "cells": {
+      "Name": "Prognosticator",
+      "Wt": "150",
+      "Availability": "Extremely Rare"
+     },
+     "section": "this function in any other situation.",
+     "y": 181.0
+    },
+    {
+     "cells": {
+      "Name": "Voidbait (Augur)",
+      "Wt": "40",
+      "Availability": "Rare"
+     },
+     "section": "this function in any other situation.",
+     "y": 193.5
+    },
+    {
+     "cells": {
+      "Name": "Voidbait (Warp)",
+      "Wt": "75",
+      "Availability": "Extremely Rare"
+     },
+     "section": "this function in any other situation.",
+     "y": 205.5
+    }
+   ],
+   "header_x": [
+    57.6,
+    155.6,
+    188.3
+   ],
+   "y": 69.0,
+   "zone": {
+    "x0": 49.6,
+    "x1": 291.5,
+    "baselines": [
+     57.0,
+     69.0,
+     81.0,
+     94.5,
+     107.0,
+     119.0,
+     131.5,
+     144.0,
+     156.5,
+     168.5,
+     181.0,
+     193.5,
+     205.5
+    ]
+   }
+  },
+  {
    "page": 68,
    "header": [
     "Name",

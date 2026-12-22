@@ -899,6 +899,366 @@
      691.5
     ]
    }
+  },
+  {
+   "page": 132,
+   "kind": "weapon-melee",
+   "title": "Table 5-2: Nemesis Force Weapons",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Class",
+    "Dam",
+    "Pen",
+    "Special",
+    "Wt",
+    "Rank"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Nemesis Force Sword",
+      "Class": "Melee",
+      "Dam": "1d10+2 E",
+      "Pen": "2",
+      "Special": "Power Field, Sanctified, Balanced",
+      "Wt": "6 kg",
+      "Rank": "1"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Nemesis Force Halberd",
+      "Class": "Melee",
+      "Dam": "1d10+3 E",
+      "Pen": "2",
+      "Special": "Power Field, Sanctified, Tearing",
+      "Wt": "9 kg",
+      "Rank": "3"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Nemesis Daemon Hammer",
+      "Class": "Melee",
+      "Dam": "2d10+5 E",
+      "Pen": "8",
+      "Special": "Power Field, Sanctified, Unwieldy",
+      "Wt": "20 kg",
+      "Rank": "5"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Nemesis Falchions",
+      "Class": "Melee",
+      "Dam": "1d10+1 E",
+      "Pen": "2",
+      "Special": "Power Field, Sanctified",
+      "Wt": "5 kg (each)",
+      "Rank": "6"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Nemesis Warding Stave",
+      "Class": "Melee",
+      "Dam": "1d10+1 I",
+      "Pen": "0",
+      "Special": "Power Field, Sanctified, Defensive",
+      "Wt": "5 kg",
+      "Rank": "6"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Nemesis Greatsword",
+      "Class": "Melee",
+      "Dam": "2d10+5 E",
+      "Pen": "6",
+      "Special": "Power Field, Sanctified, Balanced",
+      "Wt": "1500 kg",
+      "Rank": "8"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Nemesis Doomfist",
+      "Class": "Melee",
+      "Dam": "2d10+5 E",
+      "Pen": "6",
+      "Special": "Power Field, Sanctified, Unwieldy",
+      "Wt": "1500 kg",
+      "Rank": "8"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": [],
+   "zone": {
+    "x0": 52.9,
+    "x1": 518.5,
+    "baselines": [
+     626.0,
+     641.5,
+     654.0,
+     666.5,
+     679.0,
+     691.5,
+     704.0,
+     716.5,
+     729.0
+    ]
+   }
+  },
+  {
+   "page": 133,
+   "kind": "weapon-ranged",
+   "title": "Table 5-3: Ranged Weapons",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special",
+    "Wt",
+    "Rank"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Astartes Storm Bolter",
+      "Class": "Basic",
+      "Range": "100m",
+      "RoF": "S/2/4",
+      "Dam": "1d10+9 X",
+      "Pen": "5",
+      "Clip": "60",
+      "Rld": "2 Full",
+      "Special": "Storm, Tearing",
+      "Wt": "26 kg",
+      "Rank": "1"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Astartes Incinerator",
+      "Class": "Basic",
+      "Range": "30m",
+      "RoF": "S/–/–",
+      "Dam": "2d10+6 E",
+      "Pen": "6",
+      "Clip": "10",
+      "Rld": "2 Full",
+      "Special": "Flame, Sanctified",
+      "Wt": "65 kg",
+      "Rank": "3"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Astartes Psilencer",
+      "Class": "Heavy",
+      "Range": "100m",
+      "RoF": "–/–/4",
+      "Dam": "1d10+10 E",
+      "Pen": "0",
+      "Clip": "–",
+      "Rld": "–",
+      "Special": "Sanctified",
+      "Wt": "60 kg",
+      "Rank": "7"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Astartes Psycannon",
+      "Class": "Heavy",
+      "Range": "120m",
+      "RoF": "–/2/5",
+      "Dam": "2d10+15",
+      "Pen": "5",
+      "Clip": "200",
+      "Rld": "2 Full",
+      "Special": "Proven (4)",
+      "Wt": "50 kg",
+      "Rank": "5"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": [],
+   "zone": {
+    "x0": 86.9,
+    "x1": 551.1,
+    "baselines": [
+     666.0,
+     680.5,
+     693.0,
+     705.5,
+     718.0,
+     730.5
+    ]
+   }
+  },
+  {
+   "page": 135,
+   "header": [
+    "Name",
+    "Locations",
+    "AP",
+    "Wt",
+    "Rank"
+   ],
+   "kind": "armour",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Grey Knight Power Armour",
+      "Locations": "All",
+      "AP": "8 (Body 10)",
+      "Wt": "180",
+      "Rank": "1"
+     },
+     "section": null,
+     "y": 616.5
+    },
+    {
+     "cells": {
+      "Name": "Grey Knight Terminator Armour",
+      "Locations": "All",
+      "AP": "14",
+      "Wt": "400kg",
+      "Rank": "3"
+     },
+     "section": null,
+     "y": 629.5
+    },
+    {
+     "cells": {
+      "Name": "Nemesis Dreadknight",
+      "Locations": "All",
+      "AP": "15",
+      "Wt": "2000kg",
+      "Rank": "8"
+     },
+     "section": null,
+     "y": 642.0
+    }
+   ],
+   "header_x": [
+    93.7,
+    260.2,
+    370.9,
+    447.3,
+    490.6
+   ],
+   "y": 604.0,
+   "zone": {
+    "x0": 85.7,
+    "x1": 603.8,
+    "baselines": [
+     604.0,
+     616.5,
+     629.5,
+     642.0
+    ]
+   }
+  },
+  {
+   "page": 135,
+   "kind": "weapon-ranged",
+   "title": "Table 5-6: Nemesis Dreadknight Ranged Weapons",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special",
+    "Wt",
+    "Rank"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Heavy Incinerator",
+      "Class": "Heavy",
+      "Range": "60m",
+      "RoF": "S/–/–",
+      "Dam": "2d10+6 E",
+      "Pen": "6",
+      "Clip": "20",
+      "Rld": "2 Full",
+      "Special": "Flame, Sanctified",
+      "Wt": "200 kg",
+      "Rank": "8"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Gatling Psilencer",
+      "Class": "Heavy",
+      "Range": "100m",
+      "RoF": "–/–/8",
+      "Dam": "1d10+8 E",
+      "Pen": "0",
+      "Clip": "–",
+      "Rld": "–",
+      "Special": "Sanctified, Storm",
+      "Wt": "240 kg",
+      "Rank": "8"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Heavy Psycannon",
+      "Class": "Heavy",
+      "Range": "120m",
+      "RoF": "S/–/–",
+      "Dam": "2d10+15",
+      "Pen": "5",
+      "Clip": "40",
+      "Rld": "2 Full",
+      "Special": "Proven (4), Blast (6)",
+      "Wt": "190 kg",
+      "Rank": "8"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": [],
+   "zone": {
+    "x0": 86.9,
+    "x1": 552.9,
+    "baselines": [
+     679.0,
+     693.5,
+     706.0,
+     719.0,
+     731.5
+    ]
+   }
   }
  ]
 }

@@ -113,6 +113,288 @@
    }
   },
   {
+   "page": 39,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "Dam",
+    "Pen",
+    "Special"
+   ],
+   "kind": "weapon-thrown-or-grenade",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Axe",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "1d10+1 R",
+      "Pen": "0",
+      "Special": "Primitive, Unbalanced"
+     },
+     "section": "Weapon Jams",
+     "y": 77.5
+    },
+    {
+     "cells": {
+      "Name": "Brass Knuckles",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "1d5–1 I",
+      "Pen": "0",
+      "Special": "Primitive"
+     },
+     "section": "Weapon Jams",
+     "y": 90.5
+    },
+    {
+     "cells": {
+      "Name": "Club",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "1d10 I",
+      "Pen": "0",
+      "Special": "Primitive"
+     },
+     "section": "Weapon Jams",
+     "y": 103.5
+    },
+    {
+     "cells": {
+      "Name": "Flail†",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "1d10+2 I",
+      "Pen": "0",
+      "Special": "Flexible, Primitive"
+     },
+     "section": "Weapon Jams",
+     "y": 116.0
+    },
+    {
+     "cells": {
+      "Name": "Great Weapon†",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "2d10 R",
+      "Pen": "2",
+      "Special": "Primitive, Unwieldy"
+     },
+     "section": "Weapon Jams",
+     "y": 129.0
+    },
+    {
+     "cells": {
+      "Name": "Hammer",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "1d10+1 I",
+      "Pen": "0",
+      "Special": "Primitive, Unbalanced"
+     },
+     "section": "Weapon Jams",
+     "y": 142.0
+    },
+    {
+     "cells": {
+      "Name": "Improvised",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "1d10–2 I",
+      "Pen": "0",
+      "Special": "Primitive, Unbalanced"
+     },
+     "section": "Weapon Jams",
+     "y": 155.0
+    },
+    {
+     "cells": {
+      "Name": "Knife",
+      "Class": "Melee, Thrown",
+      "Range": "3m",
+      "Dam": "1d5 R",
+      "Pen": "0",
+      "Special": "Primitive"
+     },
+     "section": "Weapon Jams",
+     "y": 168.0
+    },
+    {
+     "cells": {
+      "Name": "Throwing Star/Knife",
+      "Class": "Thrown",
+      "Range": "5m",
+      "Dam": "1d5 R",
+      "Pen": "0",
+      "Special": "Primitive"
+     },
+     "section": "Weapon Jams",
+     "y": 181.0
+    },
+    {
+     "cells": {
+      "Name": "Shield",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "1d5 I",
+      "Pen": "0",
+      "Special": "Defensive, Primitive"
+     },
+     "section": "Weapon Jams",
+     "y": 193.5
+    },
+    {
+     "cells": {
+      "Name": "Spear†",
+      "Class": "Melee, Thrown",
+      "Range": "10m",
+      "Dam": "1d10 R",
+      "Pen": "0",
+      "Special": "Primitive"
+     },
+     "section": "Weapon Jams",
+     "y": 206.5
+    },
+    {
+     "cells": {
+      "Name": "Sword",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "1d10 R",
+      "Pen": "0",
+      "Special": "Balanced, Primitive"
+     },
+     "section": "Weapon Jams",
+     "y": 219.5
+    },
+    {
+     "cells": {
+      "Name": "Staff†",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "1d10 I",
+      "Pen": "0",
+      "Special": "Balanced, Primitive"
+     },
+     "section": "Weapon Jams",
+     "y": 232.5
+    },
+    {
+     "cells": {
+      "Name": "Chainsword",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "1d10+2 R",
+      "Pen": "2",
+      "Special": "Balanced, Tearing"
+     },
+     "section": "Weapon Jams",
+     "y": 245.5
+    },
+    {
+     "cells": {
+      "Name": "Chain Axe",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "1d10+4 R",
+      "Pen": "2",
+      "Special": "Tearing"
+     },
+     "section": "Weapon Jams",
+     "y": 258.0
+    },
+    {
+     "cells": {
+      "Name": "Power Blade",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "1d10+3 E",
+      "Pen": "6",
+      "Special": "Power Field"
+     },
+     "section": "Weapon Jams",
+     "y": 271.0
+    },
+    {
+     "cells": {
+      "Name": "Power Sword",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "1d10+5 E",
+      "Pen": "6",
+      "Special": "Balanced, Power Field"
+     },
+     "section": "Weapon Jams",
+     "y": 284.0
+    },
+    {
+     "cells": {
+      "Name": "Shock Maul",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "1d10 I",
+      "Pen": "0",
+      "Special": "Shocking"
+     },
+     "section": "Weapon Jams",
+     "y": 297.0
+    },
+    {
+     "cells": {
+      "Name": "Electro-Flail†",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "1d10+2 I",
+      "Pen": "0",
+      "Special": "Flexible, Shocking"
+     },
+     "section": "Weapon Jams",
+     "y": 310.0
+    }
+   ],
+   "header_x": [
+    38.0,
+    135.2,
+    183.0,
+    225.8,
+    265.8,
+    316.7
+   ],
+   "y": 64.5,
+   "footnotes": [
+    "† This weapon requires two hands to use."
+   ],
+   "zone": {
+    "x0": 30.0,
+    "x1": 383.8,
+    "baselines": [
+     49.0,
+     64.5,
+     77.5,
+     90.5,
+     103.5,
+     116.0,
+     129.0,
+     142.0,
+     155.0,
+     168.0,
+     181.0,
+     193.5,
+     206.5,
+     219.5,
+     232.5,
+     245.5,
+     258.0,
+     271.0,
+     284.0,
+     297.0,
+     307.0,
+     310.0
+    ]
+   }
+  },
+  {
    "page": 41,
    "header": [
     "Name",

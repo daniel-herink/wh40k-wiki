@@ -3,12 +3,11 @@ title: "Mesh Vest"
 slug: mesh-vest
 type: armour
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-22
 lines: [dh1, rt, bc, dh2]
 tags: [armour, line-dh1, line-rt, line-bc, line-dh2, no-description]
 sources:
   - "dh1/dh1-core-rulebook p146"
-  - "dh1/dh1-game-master-s-kit p41"
   - "rt/rt-corerulebook p139"
   - "bc/bc-core-rulebook p175"
   - "dh2/dh2-core-rulebook p168"
@@ -21,7 +20,6 @@ sources:
 | Source | Page | Locations | AP | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|
 | DH1 Core Rulebook | 146 | Body | 4 | 1 kg | 150 | Rare |
-| DH1 Game Master's Kit | 41 | Body | 4 | — | — | — |
 | RT Core Rulebook | 139 | Body | 4 | 2 kg | — | Rare |
 | BC Core Rulebook | 175 | Body | 4 | 1 kg | — | Rare |
 | DH2 Core Rulebook | 168 | Body | 4 | 2 kg | — | Rare |

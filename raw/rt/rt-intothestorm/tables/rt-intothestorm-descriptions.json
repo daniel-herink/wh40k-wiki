@@ -1995,6 +1995,186 @@
   {
    "table": 21,
    "row": 0,
+   "name": "Archeotech Shield",
+   "kind": "force-field",
+   "table_page": 131,
+   "section": "Table 3—9: Fields",
+   "match": "contained",
+   "chapter": 3,
+   "page": 131,
+   "heading": "ARCHEOTECH MIRROR SHIELD",
+   "text": "Resembling a strange kind of ornamentation, archeotech mirror shields consist of a large reflective surface surrounded by elaborate wiring and tech-glyphs. They are normally worn on the forearm, and when struck by energy weapons can absorb and redirect the force, reflecting it back onto the attacker. A Mirror Shield’s Protection Rating only applies to the Arm and Body. However, when it successfully blocks a ranged attack dealing Energy damage, the wearer may spend his Reaction to make a Challenging (+0) Agility Test. On a success, the wearer reflects the shot back at a target of his choice within the range of the weapon. The target takes the hit, suffering all effects. Protection Rating: 60",
+   "chars": 699,
+   "categories": []
+  },
+  {
+   "table": 21,
+   "row": 1,
+   "name": "Conversion Field",
+   "kind": "force-field",
+   "table_page": 131,
+   "section": "Table 3—9: Fields",
+   "match": "linked",
+   "chapter": 3,
+   "categories": [],
+   "page": 132,
+   "heading": "Conversion Field (Locke-pattern)",
+   "text": "Conversion fields steal the force of an attack, rendering it less harmful, and then release that force in a blinding flash of light that can stun or disorientate nearby foes. Conversion fields",
+   "chars": 192
+  },
+  {
+   "table": 21,
+   "row": 2,
+   "name": "Displacer Field",
+   "kind": "force-field",
+   "table_page": 131,
+   "section": "Table 3—9: Fields",
+   "match": "contained",
+   "chapter": 3,
+   "page": 132,
+   "heading": "DISPLACER FIELD (MARS-PATTE RN )",
+   "text": "Unlike most force fields which absorb and defect attacks, archeotech displacer field devices work by moving the wearer out of harm’s way. The wearer can activate the field manually, but the device also somehow detects incoming attacks and automatically activates a miniature warp-jump engine. This flicks the wearer out of the Materium to avoid the attack, restoring him to the Materium some distance away an instant later. These devices are considered hallowed artefacts by the Calixian Machine Cult, and few are known. Almost all of those are enshrined in forge world temples to the Omnissiah’s glory. If the field blocks an attack, roll for a random direction, then then roll 2d10 for the number of metres travelled—the wearer will always emerge on solid footing and in a suitable empty space. If all three dice come up with the same number (e.g. three sevens), then the user does not re-emerge for 1d5 Rounds and gains 1 Corruption point from exposure to strange energies. If the wearer was Surprised, he must forfeit his next Turn due to the shock. Protection Rating: 55",
+   "chars": 1075,
+   "categories": []
+  },
+  {
+   "table": 21,
+   "row": 3,
+   "name": "Eldar Forceshield",
+   "kind": "force-field",
+   "table_page": 131,
+   "section": "Table 3—9: Fields",
+   "match": "exact",
+   "chapter": 3,
+   "page": 132,
+   "heading": "ELDAR FORCESHIELD",
+   "text": "Rather than relying on cumbersome (by their standards) physical armour, many of the higher-ranking Eldar leaders instead turn to field protective devices. Forceshields are one such item, often worn on the arm or belt. These provide protection on par with the more powerful Imperial fields, but without the bulk or weight—indeed many resemble the ovoid jewels or other alien ornamentation favoured by this decadent race. Protection Rating: 75",
+   "chars": 441,
+   "categories": []
+  },
+  {
+   "table": 21,
+   "row": 4,
+   "name": "Power Field (Personal)",
+   "kind": "force-field",
+   "table_page": 131,
+   "section": "Table 3—9: Fields",
+   "match": "linked",
+   "chapter": 3,
+   "categories": [],
+   "page": 132,
+   "heading": "Power Field (Ryza-pattern)",
+   "text": "While most personal force fields are small and unobtrusive, power fields are heavy, cumbersome devices ranging from backpacksized generators for personal use to large field emplacements for protecting important installations or vehicles. They all work by projecting a force wall to deflect away incoming kinetic and energy-based attacks. This wall can be varied in strength and size, but drains power at a prodigious rate—a personal unit can only be active for an hour before burning out its generator. So cumbersome are Power Field generators that any personal unit automatically encumbers the wearer.",
+   "chars": 602
+  },
+  {
+   "table": 21,
+   "row": 5,
+   "name": "Power Field (Vehicle/ Emplacement)",
+   "kind": "force-field",
+   "table_page": 131,
+   "section": "Table 3—9: Fields",
+   "match": "linked",
+   "chapter": 3,
+   "categories": [],
+   "page": 132,
+   "heading": "Power Field (Ryza-pattern)",
+   "text": "While most personal force fields are small and unobtrusive, power fields are heavy, cumbersome devices ranging from backpacksized generators for personal use to large field emplacements for protecting important installations or vehicles. They all work by projecting a force wall to deflect away incoming kinetic and energy-based attacks. This wall can be varied in strength and size, but drains power at a prodigious rate—a personal unit can only be active for an hour before burning out its generator. So cumbersome are Power Field generators that any personal unit automatically encumbers the wearer.",
+   "chars": 602
+  },
+  {
+   "table": 21,
+   "row": 6,
+   "name": "Refractor Field",
+   "kind": "force-field",
+   "table_page": 131,
+   "section": "Table 3—9: Fields",
+   "match": "linked",
+   "chapter": 3,
+   "categories": [],
+   "page": 132,
+   "heading": "Refractor Field (Mars-pattern)",
+   "text": "Refractor field devices see service with highly ranked and trusted Imperial agents of all kinds. No smaller than a pistol ammunition clip, they disperse the energy of an attack throughout the total area of the field effect. They are noticeable when activated as they surround the user with a hazy glow of light, making them easily detectible in low lighting or at night. Many are fashioned in the shape of a gorget and worn around the neck. Protection Rating: 30",
+   "chars": 462
+  },
+  {
+   "table": 21,
+   "row": 7,
+   "name": "Salvation Shield",
+   "kind": "force-field",
+   "table_page": 131,
+   "section": "Table 3—9: Fields",
+   "match": "exact",
+   "chapter": 3,
+   "page": 132,
+   "heading": "SALV A T ION SHIELD",
+   "text": "Reportedly created by the mysterious Jokaero, although other reports claim they are relics of human technology from the Dark Age, these tiny devices resemble a button or small broach. When activated by a coded series of touches, a button shield generates a silent, invisible field of roughly one square metre projecting outward half a metre. The field is strong, on the scale of a power field, but can only last a few minutes before the charge dissipates; once used it requires several hours to recharge itself. These are worn singly on the chest, but for the few individuals with access to several button shields, they can be worn in a pattern to protect more of the body. The more daring wear them as rings, so as to provide the most dramatic usage to unsuspecting foes. Protection Rating: 70",
+   "chars": 794,
+   "categories": []
+  },
+  {
+   "table": 22,
+   "row": 0,
+   "name": "Blast Goggles",
+   "kind": "gear",
+   "table_page": 134,
+   "section": null,
+   "match": "exact",
+   "chapter": 3,
+   "page": 134,
+   "heading": "BLAST GOGGLES",
+   "text": "Simple in design but essential in many situations, blast goggles serve two main purposes. The first is eye protection, essential in many close quarters fire-fights when small shrapnel may be flying in all directions. The glassteel lenses can withstand fragments that would puncture many armours and keeps the user from falling prey to threats to his vision. The other main purpose is in diminishing the effects of high intensity bursts of light, such as close range lasgun fire or even photon flash grenade blasts. Overall blast goggles are part of many the gear for both boarding raiders or defending armsmen.",
+   "chars": 610,
+   "categories": []
+  },
+  {
+   "table": 22,
+   "row": 1,
+   "name": "Rockhound Voidware Suit",
+   "kind": "gear",
+   "table_page": 134,
+   "section": null,
+   "match": "linked",
+   "chapter": 3,
+   "categories": [],
+   "page": 134,
+   "heading": "Lathe-pattern “Rockhound” Voidsuit",
+   "text": "Void suits are protective suits worn by the workers who make their livelihoods mining asteroids, carving comets for ice, cold ship repair work, or any of the other dangerous but lucrative professions to be found in the void. Unlike most heavy void suits, the “Rockhound” is lighter and allows more user dexterity, an essential trait given the nature of their work. The models feature a solid torso carapace over layers of thin but tough voidproof fabrics with extra padding on the knees and elbows. The helmet is large, and completely clear. It sports a backpack to provide a re-breather and power supply. The main feature of the suit is the cold-gas micro-jets which surround the torso carapace, to be used for locomotion in limited or absent gravity. Each suit also has a variety of storage pouches, attachment points, and belts for carrying any and all of the tools and supplies a void worker might need. Most users customise their suits in a variety of eye-catching",
+   "chars": 969
+  },
+  {
+   "table": 22,
+   "row": 2,
+   "name": "Slip Suit",
+   "kind": "gear",
+   "table_page": 134,
+   "section": null,
+   "match": "exact",
+   "chapter": 3,
+   "page": 134,
+   "heading": "SLIP SUIT",
+   "text": "Made of a leathery, faded yellow material of unknown origin, and sometimes found for trade on Footfall, slip suits have a greasy texture and are nearly frictionless to the touch. They are rare but sought after by many thieves and some bloodsport pit fighters for the benefits they provide in melee combats. The tough fabric is most often stitched into capes or vests. This item gives a +10 bonus to any attempts to break free from a Grapple action, and opponents Grappling the wearer suffer a –10 penalty.",
+   "chars": 505,
+   "categories": []
+  },
+  {
+   "table": 22,
+   "row": 3,
+   "name": "Targeting Monocle",
+   "kind": "gear",
+   "table_page": 134,
+   "section": null,
+   "match": "exact",
+   "chapter": 3,
+   "page": 134,
+   "heading": "TA RGETING MONOCLE",
+   "text": "For a Rogue Trader, image is everything, both in terms of what it projects and what it conceals. A Targeting Monocle does both—it gives the impression of someone more willing to wear a cumbersome affectation than receive normal ocular augmentics, while secretly providing a dazzling display of information to the user via translucent projections directly to the eye. Distances, wind velocity, infra-red detections, target movement, and more are visible overlaying the normal visual image. Advanced models can link into specially upgraded guns to also include precise firing solutions, ammunition count, and weapon status. A targeting monocle can either be a Motion Predictor, Photo Sight, Preysense Sight, or Telescopic Sight (this is determined when the monocle is acquired). However, it requires a Very Hard (–30) Scrutiny Test to determine this is anything but a Monocle. The Monocle must be linked (usually via a low-power vox connection) with a weapon, and counts as a weapon’s sight.",
+   "chars": 989,
+   "categories": []
+  },
+  {
+   "table": 23,
+   "row": 0,
    "name": "Attention Spanner",
    "kind": "gear",
    "table_page": 135,
@@ -2008,7 +2188,7 @@
    "categories": []
   },
   {
-   "table": 21,
+   "table": 23,
    "row": 1,
    "name": "Blush",
    "kind": "gear",
@@ -2023,7 +2203,7 @@
    "categories": []
   },
   {
-   "table": 21,
+   "table": 23,
    "row": 2,
    "name": "Cold Fire",
    "kind": "gear",
@@ -2038,7 +2218,7 @@
    "categories": []
   },
   {
-   "table": 21,
+   "table": 23,
    "row": 3,
    "name": "Ploin Juice",
    "kind": "gear",
@@ -2053,7 +2233,7 @@
    "categories": []
   },
   {
-   "table": 21,
+   "table": 23,
    "row": 4,
    "name": "Raenka",
    "kind": "gear",
@@ -2068,7 +2248,7 @@
    "categories": []
   },
   {
-   "table": 21,
+   "table": 23,
    "row": 5,
    "name": "Spur",
    "kind": "gear",
@@ -2083,7 +2263,7 @@
    "categories": []
   },
   {
-   "table": 21,
+   "table": 23,
    "row": 6,
    "name": "Wideawake",
    "kind": "gear",
@@ -2098,7 +2278,7 @@
    "categories": []
   },
   {
-   "table": 21,
+   "table": 23,
    "row": 7,
    "name": "White Void",
    "kind": "gear",
@@ -2113,7 +2293,7 @@
    "categories": []
   },
   {
-   "table": 22,
+   "table": 24,
    "row": 0,
    "name": "Aquila Magnificus",
    "kind": "gear",
@@ -2128,7 +2308,7 @@
    "categories": []
   },
   {
-   "table": 22,
+   "table": 24,
    "row": 1,
    "name": "Bloodlock Bolt",
    "kind": "gear",
@@ -2143,7 +2323,7 @@
    "categories": []
   },
   {
-   "table": 22,
+   "table": 24,
    "row": 2,
    "name": "Bomb Spray",
    "kind": "gear",
@@ -2158,7 +2338,7 @@
    "categories": []
   },
   {
-   "table": 22,
+   "table": 24,
    "row": 3,
    "name": "Concealed Holster",
    "kind": "gear",
@@ -2173,7 +2353,7 @@
    "categories": []
   },
   {
-   "table": 22,
+   "table": 24,
    "row": 4,
    "name": "Det-cord, Det-tape",
    "kind": "gear",
@@ -2188,7 +2368,7 @@
    "categories": []
   },
   {
-   "table": 22,
+   "table": 24,
    "row": 5,
    "name": "Disguise Kit",
    "kind": "gear",
@@ -2203,7 +2383,7 @@
    "categories": []
   },
   {
-   "table": 22,
+   "table": 24,
    "row": 6,
    "name": "Emergency Hab",
    "kind": "gear",
@@ -2218,7 +2398,7 @@
    "categories": []
   },
   {
-   "table": 22,
+   "table": 24,
    "row": 7,
    "name": "Firewater",
    "kind": "gear",
@@ -2233,7 +2413,7 @@
    "categories": []
   },
   {
-   "table": 22,
+   "table": 24,
    "row": 8,
    "name": "Flak Spray",
    "kind": "gear",
@@ -2248,7 +2428,7 @@
    "categories": []
   },
   {
-   "table": 22,
+   "table": 24,
    "row": 9,
    "name": "Flex Tent",
    "kind": "gear",
@@ -2263,7 +2443,7 @@
    "categories": []
   },
   {
-   "table": 22,
+   "table": 24,
    "row": 10,
    "name": "Flip-Belt",
    "kind": "gear",
@@ -2278,7 +2458,7 @@
    "categories": []
   },
   {
-   "table": 22,
+   "table": 24,
    "row": 11,
    "name": "Glidewing",
    "kind": "gear",
@@ -2293,7 +2473,7 @@
    "categories": []
   },
   {
-   "table": 22,
+   "table": 24,
    "row": 12,
    "name": "Gravity Generator",
    "kind": "gear",
@@ -2308,7 +2488,7 @@
    "categories": []
   },
   {
-   "table": 22,
+   "table": 24,
    "row": 13,
    "name": "Hab Base",
    "kind": "gear",
@@ -2323,7 +2503,7 @@
    "categories": []
   },
   {
-   "table": 22,
+   "table": 24,
    "row": 14,
    "name": "Lingua-Vox Servitor",
    "kind": "gear",
@@ -2338,7 +2518,7 @@
    "categories": []
   },
   {
-   "table": 22,
+   "table": 24,
    "row": 15,
    "name": "Long-Range Auspex",
    "kind": "gear",
@@ -2353,7 +2533,7 @@
    "categories": []
   },
   {
-   "table": 22,
+   "table": 24,
    "row": 16,
    "name": "Nephitic Acid Perimeter System",
    "kind": "gear",
@@ -2364,7 +2544,7 @@
    "categories": []
   },
   {
-   "table": 22,
+   "table": 24,
    "row": 17,
    "name": "Physik Kit",
    "kind": "gear",
@@ -2379,7 +2559,7 @@
    "categories": []
   },
   {
-   "table": 22,
+   "table": 24,
    "row": 18,
    "name": "Plaguewort Venom",
    "kind": "gear",
@@ -2394,7 +2574,7 @@
    "categories": []
   },
   {
-   "table": 22,
+   "table": 24,
    "row": 19,
    "name": "Power Board",
    "kind": "gear",
@@ -2409,7 +2589,7 @@
    "categories": []
   },
   {
-   "table": 22,
+   "table": 24,
    "row": 20,
    "name": "Promethium",
    "kind": "gear",
@@ -2424,7 +2604,7 @@
    "categories": []
   },
   {
-   "table": 22,
+   "table": 24,
    "row": 21,
    "name": "Psycrystal",
    "kind": "gear",
@@ -2439,7 +2619,7 @@
    "categories": []
   },
   {
-   "table": 22,
+   "table": 24,
    "row": 22,
    "name": "Skinplant",
    "kind": "gear",
@@ -2454,7 +2634,7 @@
    "categories": []
   },
   {
-   "table": 22,
+   "table": 24,
    "row": 23,
    "name": "Stasis Pod",
    "kind": "gear",
@@ -2465,7 +2645,7 @@
    "categories": []
   },
   {
-   "table": 22,
+   "table": 24,
    "row": 24,
    "name": "Travel Survival Kit",
    "kind": "gear",
@@ -2476,7 +2656,7 @@
    "categories": []
   },
   {
-   "table": 22,
+   "table": 24,
    "row": 25,
    "name": "Screaming Tourniquet",
    "kind": "gear",
@@ -2491,7 +2671,7 @@
    "categories": []
   },
   {
-   "table": 22,
+   "table": 24,
    "row": 26,
    "name": "Strait-Cape",
    "kind": "gear",
@@ -2506,7 +2686,7 @@
    "categories": []
   },
   {
-   "table": 23,
+   "table": 25,
    "row": 0,
    "name": "Blacklight Projector",
    "kind": "gear",
@@ -2521,7 +2701,7 @@
    "categories": []
   },
   {
-   "table": 23,
+   "table": 25,
    "row": 1,
    "name": "Blurshield",
    "kind": "gear",
@@ -2536,7 +2716,7 @@
    "categories": []
   },
   {
-   "table": 23,
+   "table": 25,
    "row": 2,
    "name": "Caged Songbird",
    "kind": "gear",
@@ -2551,7 +2731,7 @@
    "categories": []
   },
   {
-   "table": 23,
+   "table": 25,
    "row": 3,
    "name": "Carnelian Sievestone",
    "kind": "gear",
@@ -2566,7 +2746,7 @@
    "categories": []
   },
   {
-   "table": 23,
+   "table": 25,
    "row": 4,
    "name": "Chronal Energizer",
    "kind": "gear",
@@ -2581,7 +2761,7 @@
    "categories": []
   },
   {
-   "table": 23,
+   "table": 25,
    "row": 5,
    "name": "Holo-Suit Stryxian Compact",
    "kind": "gear",
@@ -2592,7 +2772,7 @@
    "categories": []
   },
   {
-   "table": 23,
+   "table": 25,
    "row": 6,
    "name": "Void Abacus",
    "kind": "gear",
@@ -2607,7 +2787,7 @@
    "categories": []
   },
   {
-   "table": 23,
+   "table": 25,
    "row": 7,
    "name": "Warp Jump Pack",
    "kind": "gear",
@@ -2618,7 +2798,7 @@
    "categories": []
   },
   {
-   "table": 24,
+   "table": 26,
    "row": 0,
    "name": "Blackbone Bracing",
    "kind": "gear",
@@ -2633,7 +2813,7 @@
    "categories": []
   },
   {
-   "table": 24,
+   "table": 26,
    "row": 1,
    "name": "Gastral Bionics",
    "kind": "gear",
@@ -2648,7 +2828,7 @@
    "categories": []
   },
   {
-   "table": 24,
+   "table": 26,
    "row": 2,
    "name": "Internal Blade",
    "kind": "gear",
@@ -2663,7 +2843,7 @@
    "categories": []
   },
   {
-   "table": 24,
+   "table": 26,
    "row": 3,
    "name": "Internal Power Cell",
    "kind": "gear",
@@ -2678,7 +2858,7 @@
    "categories": []
   },
   {
-   "table": 24,
+   "table": 26,
    "row": 4,
    "name": "Pain Ward",
    "kind": "gear",
@@ -2693,7 +2873,7 @@
    "categories": []
   },
   {
-   "table": 24,
+   "table": 26,
    "row": 5,
    "name": "Vitae Supplement",
    "kind": "gear",
@@ -2708,7 +2888,7 @@
    "categories": []
   },
   {
-   "table": 25,
+   "table": 27,
    "row": 0,
    "name": "Big Shoota",
    "kind": "weapon-ranged",
@@ -2723,7 +2903,7 @@
    "categories": []
   },
   {
-   "table": 25,
+   "table": 27,
    "row": 1,
    "name": "Burna",
    "kind": "weapon-ranged",
@@ -2738,7 +2918,7 @@
    "categories": []
   },
   {
-   "table": 25,
+   "table": 27,
    "row": 2,
    "name": "Deffgun",
    "kind": "weapon-ranged",
@@ -2753,7 +2933,7 @@
    "categories": []
   },
   {
-   "table": 25,
+   "table": 27,
    "row": 3,
    "name": "Rokkit Launcha",
    "kind": "weapon-ranged",
@@ -2768,7 +2948,7 @@
    "categories": []
   },
   {
-   "table": 26,
+   "table": 28,
    "row": 0,
    "name": "Bomb Squig",
    "kind": "weapon-ranged",
@@ -2783,7 +2963,7 @@
    "categories": []
   },
   {
-   "table": 26,
+   "table": 28,
    "row": 1,
    "name": "‘Sploding Squig",
    "kind": "weapon-ranged",
@@ -2798,7 +2978,7 @@
    "categories": []
   },
   {
-   "table": 26,
+   "table": 28,
    "row": 2,
    "name": "Stikkbomb",
    "kind": "weapon-ranged",
@@ -2813,7 +2993,7 @@
    "categories": []
   },
   {
-   "table": 26,
+   "table": 28,
    "row": 3,
    "name": "Stinkbomb",
    "kind": "weapon-ranged",
@@ -2828,7 +3008,7 @@
    "categories": []
   },
   {
-   "table": 27,
+   "table": 29,
    "row": 0,
    "name": "Big Choppa",
    "kind": "weapon-thrown-or-grenade",
@@ -2843,7 +3023,7 @@
    "categories": []
   },
   {
-   "table": 27,
+   "table": 29,
    "row": 1,
    "name": "Grabba Stikk",
    "kind": "weapon-thrown-or-grenade",
@@ -2858,7 +3038,7 @@
    "categories": []
   },
   {
-   "table": 27,
+   "table": 29,
    "row": 2,
    "name": "Grotwhip",
    "kind": "weapon-thrown-or-grenade",
@@ -2873,7 +3053,7 @@
    "categories": []
   },
   {
-   "table": 27,
+   "table": 29,
    "row": 3,
    "name": "Power Klaw",
    "kind": "weapon-thrown-or-grenade",
@@ -2897,7 +3077,7 @@
    "category_text": "Power weapons surround their blades in a disruptive field of crackling energy, amplifying their destructive force far beyond what a simple melee weapon can do. To use power weapons the character must have the Melee Weapon Training (Power) Talent, or the Thrown Weapon Training (Power) Talent, depending on the weapon."
   },
   {
-   "table": 28,
+   "table": 30,
    "row": 0,
    "name": "Bigga Barrel",
    "kind": "gear",
@@ -2912,7 +3092,7 @@
    "categories": []
   },
   {
-   "table": 28,
+   "table": 30,
    "row": 1,
    "name": "Bigga Klip",
    "kind": "gear",
@@ -2927,7 +3107,7 @@
    "categories": []
   },
   {
-   "table": 28,
+   "table": 30,
    "row": 2,
    "name": "Kombi-Shoota",
    "kind": "gear",
@@ -2942,7 +3122,7 @@
    "categories": []
   },
   {
-   "table": 28,
+   "table": 30,
    "row": 3,
    "name": "Kustom Job",
    "kind": "gear",
@@ -2957,7 +3137,7 @@
    "categories": []
   },
   {
-   "table": 28,
+   "table": 30,
    "row": 4,
    "name": "Loudener",
    "kind": "gear",
@@ -2972,7 +3152,7 @@
    "categories": []
   },
   {
-   "table": 28,
+   "table": 30,
    "row": 5,
    "name": "More Shooty",
    "kind": "gear",
@@ -2987,7 +3167,7 @@
    "categories": []
   },
   {
-   "table": 28,
+   "table": 30,
    "row": 6,
    "name": "Red Light",
    "kind": "gear",
@@ -3002,7 +3182,7 @@
    "categories": []
   },
   {
-   "table": 28,
+   "table": 30,
    "row": 7,
    "name": "Sparky Knobz",
    "kind": "gear",
@@ -3017,7 +3197,7 @@
    "categories": []
   },
   {
-   "table": 28,
+   "table": 30,
    "row": 8,
    "name": "Spikey Bitz",
    "kind": "gear",
@@ -3032,7 +3212,7 @@
    "categories": []
   },
   {
-   "table": 29,
+   "table": 31,
    "row": 0,
    "name": "‘Ard Hat",
    "kind": "armour",
@@ -3047,7 +3227,7 @@
    "categories": []
   },
   {
-   "table": 29,
+   "table": 31,
    "row": 1,
    "name": "Boss Pole",
    "kind": "armour",
@@ -3062,7 +3242,7 @@
    "categories": []
   },
   {
-   "table": 29,
+   "table": 31,
    "row": 2,
    "name": "‘Eavy Armor",
    "kind": "armour",
@@ -3073,7 +3253,7 @@
    "categories": []
   },
   {
-   "table": 29,
+   "table": 31,
    "row": 3,
    "name": "Iron Gob",
    "kind": "armour",
@@ -3088,7 +3268,7 @@
    "categories": []
   },
   {
-   "table": 29,
+   "table": 31,
    "row": 4,
    "name": "Squighide",
    "kind": "armour",
@@ -3103,7 +3283,7 @@
    "categories": []
   },
   {
-   "table": 30,
+   "table": 32,
    "row": 0,
    "name": "Fetish Pouch",
    "kind": "armour",
@@ -3118,7 +3298,7 @@
    "categories": []
   },
   {
-   "table": 30,
+   "table": 32,
    "row": 1,
    "name": "Kroot Leathers",
    "kind": "armour",
@@ -3133,7 +3313,7 @@
    "categories": []
   },
   {
-   "table": 30,
+   "table": 32,
    "row": 2,
    "name": "Totem",
    "kind": "armour",

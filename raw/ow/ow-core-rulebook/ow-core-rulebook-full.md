@@ -5476,7 +5476,15 @@ Units with access to extraordinary resources within the Adeptus Mechanicus are s
 
 Table 6–16: Artillery Shells
 
-Name Availability Anti-Tank Shell Extremely Rare High Explosive Shell Rare Illumination Shell Very Rare Infernus Shell Extremely Rare Smoke Shell Rare
+<!-- table: gear (structured; see tables/*-tables.json) -->
+
+| Name | Availability |
+|---|---|
+| Anti-Tank Shell | Extremely Rare |
+| High Explosive Shell | Rare |
+| Illumination Shell | Very Rare |
+| Infernus Shell | Extremely Rare |
+| Smoke Shell | Rare |
 
 #### ANTI-TANK SHELL
 

@@ -3,12 +3,11 @@ title: "Grox Hides"
 slug: grox-hides
 type: armour
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-22
 lines: [dh1]
 tags: [armour, line-dh1, no-description]
 sources:
   - "dh1/dh1-core-rulebook p146"
-  - "dh1/dh1-game-master-s-kit p41"
 ---
 
 # Grox Hides
@@ -18,7 +17,6 @@ sources:
 | Source | Page | Locations | AP | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|
 | DH1 Core Rulebook | 146 | Body | 3 | 14 kg | 60 | Common |
-| DH1 Game Master's Kit | 41 | Body | 3 | — | — | — |
 
 ## Description
 

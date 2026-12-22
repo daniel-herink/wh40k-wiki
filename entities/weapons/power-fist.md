@@ -10,7 +10,6 @@ sources:
   - "dh1/dh1-the-inquisitor-s-handbook p181"
   - "rt/rt-corerulebook p132"
   - "ow/ow-core-rulebook p186"
-  - "ow/ow-game-master-s-kit p39"
   - "dh2/dh2-core-rulebook p160"
 aliases: ["Power Fist (Mezoa)"]
 ---
@@ -31,7 +30,6 @@ aliases: ["Power Fist (Mezoa)"]
 |---|---|---|---|---|---|---|---|---|---|
 | DH1 The Inquisitor's Handbook | 181 | Melee | — | 2d10† E | 8 | Power Field, Unwieldy | 12 kg | 3,100 | Very Rare |
 | OW Core Rulebook | 186 | Melee | — | 2d10† E | 9 | Power Field, Unwieldy | 13 kg | — | Very Rare |
-| OW Game Master's Kit | 39 | Melee | — | 2d10† E | 9 | Power Field, Unwieldy | — | — | — |
 | DH2 Core Rulebook | 160 | Melee | — | 2d10 E††† | 9 | Power Field, Unwieldy | 13 kg | — | Very Rare |
 
 ### Description

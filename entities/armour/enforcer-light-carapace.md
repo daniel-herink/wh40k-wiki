@@ -8,7 +8,6 @@ lines: [dh1, rt, dh2]
 tags: [armour, line-dh1, line-rt, line-dh2, no-description]
 sources:
   - "dh1/dh1-core-rulebook p146"
-  - "dh1/dh1-game-master-s-kit p41"
   - "rt/rt-corerulebook p139"
   - "dh2/dh2-core-rulebook p168"
 ---
@@ -20,7 +19,6 @@ sources:
 | Source | Page | Locations | AP | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|
 | DH1 Core Rulebook | 146 | Arms, Body, Legs | 5 | 15 kg | 575 | Rare |
-| DH1 Game Master's Kit | 41 | Arms, Body, Legs | 5 | — | — | — |
 | RT Core Rulebook | 139 | All | 5 | 15 kg | — | Rare |
 | DH2 Core Rulebook | 168 | All | 5 | 15 kg | — | Rare |
 

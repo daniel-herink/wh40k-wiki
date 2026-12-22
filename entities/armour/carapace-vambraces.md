@@ -3,12 +3,11 @@ title: "Carapace Vambraces"
 slug: carapace-vambraces
 type: armour
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-22
 lines: [dh1, bc]
 tags: [armour, line-dh1, line-bc, no-description]
 sources:
   - "dh1/dh1-core-rulebook p146"
-  - "dh1/dh1-game-master-s-kit p41"
   - "bc/bc-core-rulebook p175"
 aliases: ["Carapace Vembraces"]
 ---
@@ -20,7 +19,6 @@ aliases: ["Carapace Vembraces"]
 | Source | Page | Locations | AP | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|
 | DH1 Core Rulebook | 146 | Arms | 5 | 2 kg | 300 | Rare |
-| DH1 Game Master's Kit | 41 | Arms | 5 | — | — | — |
 | BC Core Rulebook (as “Carapace Vembraces”) | 175 | Arms | 5 | 2 kg | — | Rare |
 
 ## Description

@@ -1830,6 +1830,221 @@
    }
   },
   {
+   "page": 143,
+   "header": [
+    "Name",
+    "Cost",
+    "Availability"
+   ],
+   "kind": "gear",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Arrows/Quarrels",
+      "Cost": "1/20",
+      "Availability": "Common"
+     },
+     "section": "Mono",
+     "y": 325.0
+    },
+    {
+     "cells": {
+      "Name": "Shot",
+      "Cost": "1/20",
+      "Availability": "Common"
+     },
+     "section": "Mono",
+     "y": 339.5
+    },
+    {
+     "cells": {
+      "Name": "Bullets",
+      "Cost": "1/20",
+      "Availability": "Plentiful"
+     },
+     "section": "Mono",
+     "y": 354.0
+    },
+    {
+     "cells": {
+      "Name": "Shells",
+      "Cost": "1/20",
+      "Availability": "Common"
+     },
+     "section": "Mono",
+     "y": 369.0
+    },
+    {
+     "cells": {
+      "Name": "Charge Pack (pistol)",
+      "Cost": "10/full clip",
+      "Availability": "Common"
+     },
+     "section": "Mono",
+     "y": 384.0
+    },
+    {
+     "cells": {
+      "Name": "Charge Pack (basic)",
+      "Cost": "15/full clip",
+      "Availability": "Common"
+     },
+     "section": "Mono",
+     "y": 399.0
+    },
+    {
+     "cells": {
+      "Name": "Charge Pack (heavy)",
+      "Cost": "30/full clip",
+      "Availability": "Rare"
+     },
+     "section": "Mono",
+     "y": 413.5
+    },
+    {
+     "cells": {
+      "Name": "Fuel (pistol)",
+      "Cost": "8/full clip",
+      "Availability": "Scarce"
+     },
+     "section": "Mono",
+     "y": 428.5
+    },
+    {
+     "cells": {
+      "Name": "Fuel (basic)",
+      "Cost": "10/full clip",
+      "Availability": "Scarce"
+     },
+     "section": "Mono",
+     "y": 443.5
+    },
+    {
+     "cells": {
+      "Name": "Bolt Shells",
+      "Cost": "16/1",
+      "Availability": "Rare"
+     },
+     "section": "Mono",
+     "y": 458.5
+    },
+    {
+     "cells": {
+      "Name": "Melta Canister (pistol)",
+      "Cost": "20/full clip",
+      "Availability": "Very Rare"
+     },
+     "section": "Mono",
+     "y": 473.0
+    },
+    {
+     "cells": {
+      "Name": "Melta Canister (basic)",
+      "Cost": "15/full clip",
+      "Availability": "Rare"
+     },
+     "section": "Mono",
+     "y": 487.0
+    },
+    {
+     "cells": {
+      "Name": "Plasma Flask (pistol)",
+      "Cost": "24/full clip",
+      "Availability": "Rare"
+     },
+     "section": "Mono",
+     "y": 503.0
+    },
+    {
+     "cells": {
+      "Name": "Plasma Flask (basic)",
+      "Cost": "18/full clip",
+      "Availability": "Rare"
+     },
+     "section": "Mono",
+     "y": 517.0
+    },
+    {
+     "cells": {
+      "Name": "Exotic",
+      "Cost": "20/1",
+      "Availability": "Very Rare"
+     },
+     "section": "Mono",
+     "y": 532.5
+    },
+    {
+     "cells": {
+      "Name": "Dumdum Bullets",
+      "Cost": "5/6",
+      "Availability": "Scarce"
+     },
+     "section": "Mono",
+     "y": 547.5
+    },
+    {
+     "cells": {
+      "Name": "Hot-Shot Charge",
+      "Cost": "15/1",
+      "Availability": "Scarce"
+     },
+     "section": "Mono",
+     "y": 562.5
+    },
+    {
+     "cells": {
+      "Name": "Inferno Shells",
+      "Cost": "18/1",
+      "Availability": "Rare"
+     },
+     "section": "Mono",
+     "y": 577.5
+    },
+    {
+     "cells": {
+      "Name": "Man-Stopper Bullets",
+      "Cost": "5/6",
+      "Availability": "Scarce"
+     },
+     "section": "Mono",
+     "y": 592.0
+    }
+   ],
+   "header_x": [
+    336.1,
+    423.3,
+    496.1
+   ],
+   "y": 309.5,
+   "zone": {
+    "x0": 328.1,
+    "x1": 603.8,
+    "baselines": [
+     295.0,
+     309.5,
+     325.0,
+     339.5,
+     354.0,
+     369.0,
+     384.0,
+     399.0,
+     413.5,
+     428.5,
+     443.5,
+     458.5,
+     473.0,
+     487.0,
+     503.0,
+     517.0,
+     532.5,
+     547.5,
+     562.5,
+     577.5,
+     592.0
+    ]
+   }
+  },
+  {
    "page": 146,
    "header": [
     "Name",

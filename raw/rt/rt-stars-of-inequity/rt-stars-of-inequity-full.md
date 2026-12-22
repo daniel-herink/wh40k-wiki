@@ -2827,7 +2827,12 @@ Table 2–36: Expanded Armour
 
 among the more exploration-minded Rogue Traders, who found its use in the otherwise extraordinarily time-consuming and dangerous business of excavating and retrieving priceless artefacts invaluable. With the proper auxiliary equipment, it can also be used for tearing apart the bulkheads of ancient wrecks floating in the void, speed-clearing vast swaths of forest, or even assisting in rapid installation of key facilities in an Imperial Colony. In addition to the usual +20 to Strength granted by Power Armour, the “Prensio” variant grants the wearer the Unnatural Strength (x2) and Sturdy Traits. An Explorer wearing Lifter Armour increases his size by one (so for example, a human who is Average size would become Hulking). However, these improvements come at a steep price in mobility. The wearer suffers a –40 penalty on all Tests based on Agility and a –20 penalty on all Tests based on Weapon Skill and Ballistic Skill. Further, the wearer cannot take the Run Action while in the armour. The armour comes equipped with a built-in auspex, chrono, vox, microbead, and rebreather, all contained within the helmet. As long as the wearer keeps the helmet on, the suit also counts as a sealed environment and a void suit. It has also been modified for long-term heavy use, and the power cells arrayed along its back can last for up to 24 hours of continuous full operation before the wearer must recharge it, a process that usually takes about a day. Getting in and out of the armour is an involved process, requiring at least 30 minutes (or 15 minutes with the dedicated attention of servitors or other aid).
 
-Armour Locations Covered AP Weight Availability Delphis Mark II “Prensio” Lifter Armour All 9 155kg Extremely Rare Resciscum Exploration Suit All 4 22kg Rare
+<!-- table: armour (structured; see tables/*-tables.json) -->
+
+| Name | Locations | AP | Wt | Availability |
+|---|---|---|---|---|
+| Delphis Mark II “Prensio” Lifter Armour | All | 9 | 155kg | Extremely Rare |
+| Resciscum Exploration Suit | All | 4 | 22kg | Rare |
 
 <!-- page 95 -->
 
@@ -2855,9 +2860,20 @@ Amongst those who regularly wander into ancient ruins, time-lost cities, and oth
 
 Table 2–37: Expanded Gear
 
-Armour Weight Availability Melta-drill 15kg Extremely Rare Planetary Codex 4kg Rare Light-bringer Torch 6kg Rare Mezoa-pattern Long-Distance 5kg Scarce Extendable Retraction Rod
+<!-- table: gear (structured; see tables/*-tables.json) -->
 
-Portable Gravity Adjustment Panels 50kg (or heavier) Average Tenvis-pattern Hydromotion Boots 4kg Very Rare Grapplewhip 3kg Rare Exploration Mechadendrite 6kg Rare Joint Reconfiguration Augmentations 2kg Very Rare Synford-pattern Rapid Deployment Shelter 200kg (or heavier) Scarce
+| Name | Wt | Availability |
+|---|---|---|
+| Melta-drill | 15kg | Extremely Rare |
+| Planetary Codex | 4kg | Rare |
+| Light-bringer Torch | 6kg | Rare |
+| Mezoa-pattern Long-Distance Extendable Retraction Rod | 5kg | Scarce |
+| Portable Gravity Adjustment Panels | 50kg (or heavier) | Average |
+| Tenvis-pattern Hydromotion Boots | 4kg | Very Rare |
+| Grapplewhip | 3kg | Rare |
+| Exploration Mechadendrite | 6kg | Rare |
+| Joint Reconfiguration Augmentations | 2kg | Very Rare |
+| Synford-pattern Rapid Deployment Shelter | 200kg (or heavier) | Scarce |
 
 30cm long metal rod with a handle, the extendable retraction rod is capable of telescopically extending outwards up to a total length of 4 metres at the press of an activation rune. Given reliable anchor points, it has a maximum load capacity of 150kg that it can bear without bending or other signs of stress. To the clever Explorer, its uses are truly infinite. Good and Best Craftsmanship versions increase the range by 1 meter each, and increase the load limit to 175 and 200kg respectively. In its retracted, 30cm form, it can be used as a hefty club with the following profile: (Melee; 1d10 I; Pen 0).
 

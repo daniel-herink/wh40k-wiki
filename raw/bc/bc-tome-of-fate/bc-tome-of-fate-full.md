@@ -676,7 +676,16 @@ This rod of glimmering metal is studded with shining icons of might and engraved
 
 Table 2–2: Special Ammunition
 
-Name Can Upgrade Availability Tzeentchian Legion bolt pistols, Extremely Inferno Bolts bolters and combi-bolters Rare Q’Sal Crystal Extremely Q’Sal Crystal Casters Caster Shells Rare
+Q’Sal Crystal Extremely
+
+Table 2–3: Protective Devices
+
+<!-- table: gear (structured; see tables/*-tables.json) -->
+
+| Name | Upgrades | Availability |
+|---|---|---|
+| Tzeentchian Inferno Bolts | Legion bolt pistols, bolters and combi-bolters | Extremely Rare |
+| Q’Sal Crystal Caster Shells | Q’Sal Crystal Casters | Extremely Rare |
 
 ## Special Ammunition
 
@@ -698,11 +707,7 @@ While most sorcerers avoid heavy, bulky protective suits, some who thought other
 
 Forge Polix of the Hollows prides itself on its power armour construction techniques, a set of secrets it guards jealously from its rival on the other side of the planet. Magma Suits were originally designed to keep valued mining overseers safe from sudden surges of molten rock, but have proven quite adaptable for use in combat and have become highly desired throughout the Vortex. A Magma Suit is a suit of human power armour that has all the standard abilities of power armour, as well as the following sub-systems and upgrades: Osmatic Gill Life Sustainer, Vox Link, Sustainable Power Source, and Recoil Suppression. Additionally, a Magma Suit grants the wearer the Resistance (Heat) Talent.
 
-Table 2–3: Protective Devices
-
-Armour
-
-Locations Name Covered AP Wt Availability Magma Suit All 9 90kg Near Unique
+Magma Suit All 9 90kg Near Unique
 
 <!-- table: force-field (structured; see tables/*-tables.json) -->
 

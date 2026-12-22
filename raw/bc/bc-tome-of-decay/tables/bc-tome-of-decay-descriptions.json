@@ -149,6 +149,81 @@
   {
    "table": 2,
    "row": 0,
+   "name": "Bloodrot Rounds",
+   "kind": "gear",
+   "table_page": 45,
+   "section": null,
+   "match": "exact",
+   "chapter": 2,
+   "page": 45,
+   "heading": "Bloodrot Rounds",
+   "text": "Made in small quantities on a handful of Screaming Vortex worlds, the Bloodrot Round contains a few drops of the same noxious brew that fills Foulswarm Grenades. Hand-loaded into Heavy Bolters, these rounds decimate clumps of enemy infantry and render areas too dangerous to pass. Bloodrot Rounds change the Heavy Bolter’s profile to the following: (Heavy; 80m; S/–/–; 3d10 X ; Pen 6; Blast [5], Corrosive, Smoke [1], Toxic [3]). Whenever a creature begins its Turn in the cloud of smoke created by the Smoke Quality of a Bloodrot Round, it suffers a single automatic hit that inflicts 2d10 Impact Damage with the Corrosive and Toxic (3) Qualities.",
+   "chars": 648,
+   "categories": []
+  },
+  {
+   "table": 2,
+   "row": 1,
+   "name": "Scourge Shells",
+   "kind": "gear",
+   "table_page": 45,
+   "section": null,
+   "match": "exact",
+   "chapter": 2,
+   "page": 45,
+   "heading": "Scourge Shells",
+   "text": "Scourge Shells have many names across the Screaming Vortex—Tox Slugs, V-Rounds, and so on—but all variants retain similar methods of construction and use. Scourge Shells are hollow, allowing their users to fill them with various toxic concoctions. Shotguns using Scourge Shells lose the Scatter Quality, but increase their Penetration by 2 and gain the Razor Sharp Quality. Additionally, a Heretic may load a clip of Scourge Shells with any Disease or toxin he has on hand as a Full Action by making a Routine (+20) Medicae Test (using the Chem-Use Special Use of the Skill). If he succeeds, any character who suffers Damage from the Scourge Shell also suffers any effects of the Disease or poison planted in it.",
+   "chars": 712,
+   "categories": []
+  },
+  {
+   "table": 3,
+   "row": 0,
+   "name": "Dendrite Blade†",
+   "kind": "gear",
+   "table_page": 46,
+   "section": null,
+   "match": "exact",
+   "chapter": 2,
+   "page": 46,
+   "heading": "Dendrite Blade",
+   "text": "A lethal weapon that seems to act on its own volition, Dendrite Blades consist of many linked metallic coils each ending in a serrated blade or wickedly sharp hook. They whip around the bearer, almost as if seeking out prey. Each Dendrite Blade is a Mechadendrite, and a Heretic must have the Mechadendrite Use (Weapon) Talent to gain its benefits. Whenever an enemy makes a Melee Attack against a Heretic equipped with one or more Dendrite Blades, he suffers a –10 penalty on his Weapon Skill Test for each Dendrite Blade the Heretic has equipped (to a maximum of –30). If the attacker fails his Weapon Skill Test by three or more Degrees of Failure, the attacker immediately suffers 1 automatic hit with the listed profile, plus 1 additional hit per Degree of Failure beyond the third (to a maximum equal to the number of Dendrite Blades the character has equipped). Additionally, a Heretic with one or more Dendrite Blades always counts as being armed with a weapon with the listed Weapon Profile. He must have the Mechadendrite Use (Weapon) Talent to wield a Dendrite Blade without penalty.",
+   "chars": 1094,
+   "categories": []
+  },
+  {
+   "table": 3,
+   "row": 1,
+   "name": "Mechatendril†",
+   "kind": "gear",
+   "table_page": 46,
+   "section": null,
+   "match": "exact",
+   "chapter": 2,
+   "page": 46,
+   "heading": "Mechatendril",
+   "text": "Equal parts tool and weapon, Mechatendrils snake restlessly around Hereteks and Warpsmiths as they seek out new tasks to complete. Used for complex repairs as well as combat, the versatility of the Mechatendrils make them invaluable if temperamental assets to those that reject the Omnissiah. Each Mechatendril is a Mechadendrite that grants the Heretic an additional +5 bonus on Crafting Skill Tests (see page 92 of the Black Crusade Core Rulebook). A Heretic must have the Mechadendrite Use (Utility) Talent to gain this benefit. Additionally, a Heretic with one or more Mechatendrils always counts as being armed with a weapon with the listed Weapon Profile. He must have the Mechadendrite Use (Weapon) Talent to wield a Mechatendril without penalty.",
+   "chars": 753,
+   "categories": []
+  },
+  {
+   "table": 3,
+   "row": 2,
+   "name": "Plague Claw",
+   "kind": "gear",
+   "table_page": 46,
+   "section": null,
+   "match": "exact",
+   "chapter": 2,
+   "page": 46,
+   "heading": "Plague Claw",
+   "text": "A twisted fusion of rotting flesh and corroded machinery, a Plague Claw launches a pulsating tube with a barbed claw at the end that punches through armour and flesh and spews all manner of toxins directly into the target’s body. A Plague Claw grants a +10 bonus on Medicae Tests for the Diagnose and Chem-Use Special Uses of the Skill, and can be used to store and hold samples of various plagues, toxins, and other foul concoctions pleasing to the Lord of Disease. A Heretic with a Plague Claw always counts as being armed with a weapon with the listed Weapon Profile. This weapon can be loaded with any Disease or toxin as a Full Action; until the end of the encounter, any character who suffers Damage from it suffers the effects of the loaded malady. Only a character dedicated to Nurgle can wield a Plague Claw. A Heretic does not need to have the Mechanicus Implants Trait to have this cybernetic installed.",
+   "chars": 914,
+   "categories": []
+  },
+  {
+   "table": 4,
+   "row": 0,
    "name": "Icon of Seeping Decay",
    "kind": "gear",
    "table_page": 47,
@@ -162,7 +237,7 @@
    "categories": []
   },
   {
-   "table": 2,
+   "table": 4,
    "row": 1,
    "name": "Undead Heart",
    "kind": "gear",
@@ -177,7 +252,7 @@
    "categories": []
   },
   {
-   "table": 3,
+   "table": 5,
    "row": 0,
    "name": "Death’s Grasp",
    "kind": "gear",
@@ -192,7 +267,7 @@
    "categories": []
   },
   {
-   "table": 3,
+   "table": 5,
    "row": 1,
    "name": "Enfeeble",
    "kind": "gear",
@@ -207,7 +282,7 @@
    "categories": []
   },
   {
-   "table": 3,
+   "table": 5,
    "row": 2,
    "name": "Festering Shroud",
    "kind": "gear",
@@ -222,7 +297,7 @@
    "categories": []
   },
   {
-   "table": 3,
+   "table": 5,
    "row": 3,
    "name": "Nurgle’s Breath",
    "kind": "gear",
@@ -237,7 +312,7 @@
    "categories": []
   },
   {
-   "table": 4,
+   "table": 6,
    "row": 0,
    "name": "Butcher Scythes†",
    "kind": "weapon-ranged",
@@ -252,7 +327,7 @@
    "categories": []
   },
   {
-   "table": 4,
+   "table": 6,
    "row": 1,
    "name": "Devourer Lash",
    "kind": "weapon-ranged",
@@ -267,7 +342,7 @@
    "categories": []
   },
   {
-   "table": 4,
+   "table": 6,
    "row": 2,
    "name": "Dire Harpoon†",
    "kind": "weapon-ranged",
@@ -282,7 +357,7 @@
    "categories": []
   },
   {
-   "table": 4,
+   "table": 6,
    "row": 3,
    "name": "Flesh Cage†",
    "kind": "weapon-ranged",
@@ -297,7 +372,7 @@
    "categories": []
   },
   {
-   "table": 4,
+   "table": 6,
    "row": 4,
    "name": "Harvester†",
    "kind": "weapon-ranged",
@@ -312,7 +387,7 @@
    "categories": []
   },
   {
-   "table": 4,
+   "table": 6,
    "row": 5,
    "name": "Helmaw",
    "kind": "weapon-ranged",
@@ -327,7 +402,7 @@
    "categories": []
   },
   {
-   "table": 4,
+   "table": 6,
    "row": 6,
    "name": "Helram†",
    "kind": "weapon-ranged",
@@ -342,7 +417,7 @@
    "categories": []
   },
   {
-   "table": 4,
+   "table": 6,
    "row": 7,
    "name": "Pit of Despair†",
    "kind": "weapon-ranged",
@@ -357,7 +432,7 @@
    "categories": []
   },
   {
-   "table": 4,
+   "table": 6,
    "row": 8,
    "name": "Ray of Decomposition",
    "kind": "weapon-ranged",
@@ -372,7 +447,7 @@
    "categories": []
   },
   {
-   "table": 4,
+   "table": 6,
    "row": 9,
    "name": "Slaughterer Limb†",
    "kind": "weapon-ranged",
@@ -387,7 +462,7 @@
    "categories": []
   },
   {
-   "table": 4,
+   "table": 6,
    "row": 10,
    "name": "Star of Chaos† (Melee)",
    "kind": "weapon-ranged",
@@ -411,7 +486,7 @@
    "category_text": "Weapons blessed by Nurgle often appear as though ready to crumble or break. Their decrepit forms belie their true lethality, however. Even the slightest cut can bring death to thousands. Infused with plagues created within the depths of Nurgle’s Garden, the Fly Lord’s weapons dispense infections and maladies to all those who refuse the Plague Father’s gifts. Some of these weapons are Daemon Weapons, which are described on page 194 of the Black Crusade Core Rulebook."
   },
   {
-   "table": 4,
+   "table": 6,
    "row": 11,
    "name": "Star of Chaos† (Ranged)",
    "kind": "weapon-ranged",
@@ -426,7 +501,7 @@
    "categories": []
   },
   {
-   "table": 4,
+   "table": 6,
    "row": 12,
    "name": "Warp Accelerator†",
    "kind": "weapon-ranged",
@@ -441,7 +516,7 @@
    "categories": []
   },
   {
-   "table": 4,
+   "table": 6,
    "row": 13,
    "name": "Warpflame Vents†",
    "kind": "weapon-ranged",
@@ -456,7 +531,7 @@
    "categories": []
   },
   {
-   "table": 5,
+   "table": 7,
    "row": 0,
    "name": "Hellfire Gaze†",
    "kind": "weapon-ranged",
@@ -471,7 +546,7 @@
    "categories": []
   },
   {
-   "table": 5,
+   "table": 7,
    "row": 1,
    "name": "Soul Shrive†",
    "kind": "weapon-ranged",
@@ -486,7 +561,7 @@
    "categories": []
   },
   {
-   "table": 5,
+   "table": 7,
    "row": 2,
    "name": "Death’s Hand†",
    "kind": "weapon-ranged",
@@ -501,7 +576,7 @@
    "categories": []
   },
   {
-   "table": 5,
+   "table": 7,
    "row": 3,
    "name": "Spectral Blade†",
    "kind": "weapon-ranged",

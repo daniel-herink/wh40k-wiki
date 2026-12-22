@@ -100,7 +100,6 @@ sources:
 | [Life-Seeker Missile](#life-seeker-missile) | RT |
 | [Limpet Mine](#limpet-mine) | DH1 |
 | [Maccabian Frag Grenade](#maccabian-frag-grenade) | OW |
-| [Melta Bomb](#melta-bomb) | DH1, DH2, RT, DW, OW |
 | [Microgrenade (Frag)](#microgrenade-frag) | RT |
 | [Microgrenade (Krak)](#microgrenade-krak) | RT |
 | [Minefield Missile](#minefield-missile) | OW |
@@ -1237,61 +1236,6 @@ With blessed soil from the Shrine World of Maccabeus Quintus mixed into its payl
 
 _Source: OW Hammer of The Emperor, p. 116_
 
-## Melta Bomb
-
-| Source | Page | Dam | Pen | Special | Wt | Cost | Availability | Req | Renown |
-|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 179 | — | — | — | 4 kg | 100 | Rare | — | — |
-| RT Core Rulebook | 144 | — | — | — | 12 kg | — | Very Rare | — | — |
-| DW Core Rulebook | 175 | — | — | — | 12 kg | — | — | 25 | – |
-| DW ritesofbattle | 148 | 6d10+7 E | 15 | Blast (5) | 4 kg | — | — | 12 | — |
-| OW Core Rulebook | 202 | — | — | — | 12 kg | — | Very Rare | — | — |
-| DH2 Core Rulebook | 158 | 6d10 E | 12 | Blast (2), Flame, Melta | 12 kg | — | Very Rare | — | — |
-
-### Description
-
-Designed to be manually fixed to their target with mag-adhesives, melta bombs detonate with a charge of intense heat similar in effect to a melta weapon, and are ideal for destroying bulkheads, vehicle hulls and other heavily armoured targets. Imperial melta bombs are roughly domed in shape but heavy and unwieldy and not designed to be thrown. When a melta bomb explodes it deals 6d10 E Damage to anything within two metres with a Penetration of 12. Anything surviving must take an Agility Test or catch on fire.
-
-_Source: DH1 The Inquisitor's Handbook, p. 179_
-
-#### Rogue Trader
-
-Melta bombs are affixed to their target with mag-adhesives designed to quickly adhere to metallic surfaces. They detonate with a powerful shaped charge of intense heat akin to a melta-gun beam, and are ideal for destroying bulkheads, vehicle hulls, and other heavily armoured targets. Melta bombs are typically unwieldy and not designed to be thrown, only placed in contact with their target material to ensure the charge explodes to maximum effect. When a melta bomb explodes it deals 6d10 E Damage to anything within two metres with a Penetration of 12. Anything surviving must take an Agility Test or catch on fire.
-
-_Source: RT Core Rulebook, p. 146_
-
-#### Deathwatch
-
-Melta bombs affix to their target with mag-adhesives designed to quickly adhere to metallic surfaces. They detonate with a powerful shaped charge of intense heat akin to a meltagun beam, and are ideal for destroying dangerous alien relics, vehicle hulls, and other heavily armoured targets. Melta bombs are typically unwieldy and not designed to be thrown, only placed in contact with their target material to ensure the charge explodes to maximum effect. When a melta bomb explodes it deals 6d10 E Damage to anything within 2 metres with a Penetration of 12. Anything surviving must pass an Agility Test or catch on fire.
-
-_Source: DW Core Rulebook, p. 176_
-
-#### Deathwatch
-
-Used to breach ships’ hulls and heavily armoured vehicles and emplacements. Melta bombs are used by attaching them to a wall, hull, or bulkhead where they emit a furious, highintensity melta beam that instantly cuts through even the thickest armour. While they’re not designed as anti-personnel mines, anyone unfortunate enough to be on the other side of a surface that a melta bomb is attached to takes half damage as the melta beam blasts through into the room or compartment. Melta bombs come with an integral timer that can be set for one hour. If the Demolition Test used to set the melta bomb fails by more than four degrees, the bomb immediately discharges, dealing full damage to everyone in its blast radius.
-
-_Source: DW ritesofbattle, p. 138_
-
-#### Only War
-
-Perhaps the most powerful portable explosive in existence, melta bombs use magna-adhesives to adhere to metallic surfaces where they detonate with a lethal shaped charge of intense heat, similar in effect to a melta weapon. They are ideal for destroying bulkheads, vehicle hulls, and other heavily armoured targets. The common Imperial variety is roughly domed in shape but heavy and unwieldy. Handles on the casing allow the user to heft the bomb and slap it into place against the target surface, but it is not practical to throw (especially should the explosive side be facing the user when it detonates). A melta bomb explodes for 6d10 E Damage, Penetration 12, with a range of two metres and the Flame and Melta Qualities.
-
-_Source: OW Core Rulebook, p. 203_
-
-#### Dark Heresy (2nd ed.)
-
-Melta bombs are unwieldy but extremely powerful explosives that can rip apart even the thickest of tank hulls or bunker walls. Unlike other grenades, they adhere to their target then detonate with a shaped charge blast similar in effect to a melta weapon. Melta bombs cannot be used with launcher weapons and cannot be thrown.
-
-_Source: DH2 Core Rulebook, p. 158_
-
-### Category notes
-
-**Melta Weapons** (DW ritesofbattle, p. 136): Melta weapons fire a beam of ravening heat, formed of gases ignited into a sub-molecular state. This beam can cut through the thickest armour plate, making them useful anti-vehicle weapons.
-
-**Grenades and Explosives** (DH2 Core Rulebook, p. 158): The devices listed in this section are designed to explode violently, releasing shards of deadly metal, obscuring smoke, or other effects designed to smite enemies. Unless stated otherwise, grenades can be thrown or loaded into grenade launchers, while missile rounds can only be loaded into missile launchers.
-
-**Melta Weapons** (DH2 Core Rulebook, p. 156): Melta weapons use intense, short ranged blasts of heat to roast enemies of the Imperium. Most combine highly pressurised gases into an unstable sub-molecular thermal state, forming a focused beam that can turn even tank armour into molten slag. The water vapour in the air is seared away along the path of the shot, creating a distinctive hissing sound as the target melts away.
-
 ## Microgrenade (Frag)
 
 | Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
@@ -2045,11 +1989,11 @@ _Source: DH2 Enemies Beyond, p. 42_
 
 ## Man's Reach Exceeds His Grasp
 
-Applies to: Astartes weapons (Deathwatch) used by anyone who is not a Space Marine.
+Applies to: Astartes weapons (Deathwatch, and the Grey Knight weapons in DH1 Daemon Hunter) used by anyone who is not a Space Marine.
 
 Grave religious taboos exist throughout most of the Imperium against daring to touch weapons meant for the hands of the Emperor’s Angels of Death. Astartes weapons react violently to the grip of the unworthy, and men bearing terrible burn scars are living proof of a flamer’s outrage in the hands of an ignoble master. Still, there are invariably those bold and foolish enough to try taming the machine spirits of Astartes weapons. Obtaining an Astartes weapon should require considerable effort on a character’s part and never simply be the result of an Acquisition or Influence roll. Astartes Ranged weapons count as one Class heavier to anyone lacking in Space Marine physiology. For example a Pistol is a Basic weapon; a Basic weapon is Heavy, and so on. Furthermore, Astartes weapons impose a –30 penalty to all Tests made with them by presumptuous mortals due to improper scale, weight, and/or recoil— even in power armour. The GM may also choose to impose other problems from the rebellious machine spirit based on the nature of a weapon (a plasma weapon may require Toughness Tests from routine heat venting; a power weapon may run the risk of feedback, etc). Space Marines may use weapons scaled for normal humans without penalty if they choose, although the GM may wish to require that the Space Marine take an extra action or two to remove parts that get in the way (such as the trigger guard or the stock!).
 
-_Source: DW Core Rulebook, p. 147_
+_Source: DW Core Rulebook, p. 147; same text in DH1 Daemon Hunter, p. 131_
 
 ## Using Legion Weapons
 

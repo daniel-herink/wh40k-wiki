@@ -868,7 +868,14 @@ Locations
 
 Force Field
 
-Protection Name Rating Wt Availability Infernal Star 50 1kg Extremely Rare Messian Sky-Splitter 65 20kg Extremely Rare
+Protection
+
+<!-- table: force-field (structured; see tables/*-tables.json) -->
+
+| Name | Protection | Wt | Availability |
+|---|---|---|---|
+| Infernal Star | 50 | 1kg | Extremely Rare |
+| Messian Sky-Splitter | 65 | 20kg | Extremely Rare |
 
 #### Skinhidden Plate (X) (Upgrade)
 
@@ -910,9 +917,20 @@ Said to be forged from Khorne’s own rage and hatred of all psykers, Collars of
 
 <!-- page 46 -->
 
-#### Table 2-5: Wargear and Equipment
+Table 2-5: Wargear and Equipment †Rare on the War Moons of Talax, Very Rare everywhere else
 
-Name Wt Availability Bloodskull Pendant — Extremely Rare Collar of Khorne 1kg Extremely Rare Horn of Chaos 4kg Extremely Rare Icon of Endless War 8kg Near Unique Skull Mask of Ang’grath 2kg Near Unique Skull Totem 5kg Very Rare Talisman of Burning Blood — Near Unique Venic Noose 0.5kg Rare† †Rare on the War Moons of Talax, Very Rare everywhere else
+<!-- table: gear (structured; see tables/*-tables.json) -->
+
+| Name | Wt | Availability |
+|---|---|---|
+| Bloodskull Pendant | — | Extremely Rare |
+| Collar of Khorne | 1kg | Extremely Rare |
+| Horn of Chaos | 4kg | Extremely Rare |
+| Icon of Endless War | 8kg | Near Unique |
+| Skull Mask of Ang’grath | 2kg | Near Unique |
+| Skull Totem | 5kg | Very Rare |
+| Talisman of Burning Blood | — | Near Unique |
+| Venic Noose | 0.5kg | Rare† |
 
 Knights, Sisters of Battle, etc.) to take an Opposed Difficult (–10) Willpower Test or suffer a Level of Fatigue. Horns of Chaos need not be actual horns, and can come in various forms, such as decaying bells for the servants of Nurgle, or great war drums for those that fight for Khorne.
 

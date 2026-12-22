@@ -7,6 +7,7 @@ updated: 2026-12-22
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [gear, drugs-and-consumables] 
 sources:
+  - "bc/bc-core-rulebook"
   - "bc/bc-tome-of-excess"
   - "dh1/dh1-book-of-judgement"
   - "dh1/dh1-core-rulebook"
@@ -28,38 +29,45 @@ sources:
 | Item | Lines |
 |---|---|
 | [Accelerai](#accelerai) | RT |
+| [Alcohol](#alcohol) | BC |
 | [Aletheias Root](#aletheias-root) | RT |
 | [Amasec](#amasec) | DH1, DH2, RT, OW |
 | [Attention Spanner](#attention-spanner) | RT |
 | [Azure Cap](#azure-cap) | RT |
 | [Barkweed Juice](#barkweed-juice) | BC |
 | [Barrage](#barrage) | RT, BC |
+| [Belly-Churn](#belly-churn) | DH1 |
 | [Binary Agents](#binary-agents) | DH1 |
+| [Blue Fire](#blue-fire) | BC |
 | [Blush](#blush) | RT |
 | [Burnscour Rain](#burnscour-rain) | RT |
 | [Cast Spray](#cast-spray) | DH1 |
 | [Clear](#clear) | DH1 |
 | [Cold Fire](#cold-fire) | RT |
+| [Coral Paste](#coral-paste) | DH1 |
 | [Corpse Obmulen](#corpse-obmulen) | RT |
 | [Counterseptic Drugs](#counterseptic-drugs) | DH1 |
 | [Cursewine](#cursewine) | BC |
-| [De-Tox](#de-tox) | DH1, DH2, RT, DW, OW |
+| [D-dust](#d-dust) | BC |
+| [De-Tox](#de-tox) | DH1, DH2, RT, DW, BC, OW |
 | [Deadfall](#deadfall) | RT |
 | [Deadlock (Toxin)](#deadlock-toxin) | DW |
 | [Delay Agent (Toxin)](#delay-agent-toxin) | DW |
 | [Desoleum Fungus](#desoleum-fungus) | DH2 |
+| [Dryas (per dose)](#dryas-per-dose) | DH1 |
 | [Eazille](#eazille) | DH1 |
 | [Essence of Perfect Vitriol](#essence-of-perfect-vitriol) | RT |
 | [Eviscerine](#eviscerine) | RT |
 | [Explication Serum](#explication-serum) | DH1 |
 | [Final Breath](#final-breath) | RT |
 | [Final Kiss](#final-kiss) | BC |
-| [Frenzon](#frenzon) | DH1, DH2, RT, OW |
+| [Frenzon](#frenzon) | DH1, DH2, RT, BC, OW |
 | [Geist](#geist) | RT |
 | [Genophage (Toxin)](#genophage-toxin) | DW |
 | [Ghostfire Extract](#ghostfire-extract) | DH1 |
 | [Glimmer](#glimmer) | RT |
 | [Glimmerdust](#glimmerdust) | BC |
+| [Gorsk White Gyn](#gorsk-white-gyn) | DH1 |
 | [Halo](#halo) | DH1 |
 | [Haze](#haze) | RT |
 | [Heartfire](#heartfire) | RT |
@@ -67,44 +75,61 @@ sources:
 | [Holdfast](#holdfast) | DH1 |
 | [Hyperexia](#hyperexia) | DH1 |
 | [Karrikian Red-Eye](#karrikian-red-eye) | DH1 |
+| [Kataline Malmsey](#kataline-malmsey) | DH1 |
 | [Kick](#kick) | DH1 |
 | [Leatherwort](#leatherwort) | DH1 |
 | [Lho](#lho) | DH1 |
-| [Lho-sticks](#lho-sticks) | DH1, DH2, RT, OW |
+| [Lho Sticks](#lho-sticks) | DH1, DH2, RT, BC, OW |
+| [Ligature Oils](#ligature-oils) | BC |
 | [Liquid Agony](#liquid-agony) | RT |
 | [Manic](#manic) | BC |
 | [Medicus Ministorum](#medicus-ministorum) | RT |
 | [Medikit (Advanced)](#medikit-advanced) | RT |
+| [Mortis](#mortis) | BC |
 | [Murder's Boon](#murders-boon) | RT |
 | [Narthecium](#narthecium) | DW, OW |
+| [Night Dust](#night-dust) | DH1 |
 | [Nightmare Philtre](#nightmare-philtre) | RT |
-| [Obscura](#obscura) | DH1, DH2, RT, OW |
+| [Obscura](#obscura) | DH1, DH2, RT, BC, OW |
 | [Pain Suppressant](#pain-suppressant) | DW |
+| [Panimmune](#panimmune) | DH1 |
 | [Phetamote](#phetamote) | DH1 |
+| [Plas](#plas) | BC |
+| [Polygum](#polygum) | DH1 |
+| [Quaddis Wine (Golden Tokay)](#quaddis-wine-golden-tokay) | DH1 |
+| [Quaddis Wine (Sorrowful Vintage)](#quaddis-wine-sorrowful-vintage) | DH1 |
 | [Raenka](#raenka) | RT |
 | [Rainbow](#rainbow) | DH1 |
+| [Ration Grubs](#ration-grubs) | DH1 |
 | [Ration Pack](#ration-pack) | DH1, DH2, RT |
-| [Recaf](#recaf) | DH1, DH2, RT, OW |
+| [Recaf](#recaf) | DH1, DH2, RT, BC, OW |
 | [Repair Cement](#repair-cement) | DW |
 | [Resuscitex](#resuscitex) | DW |
+| [Rez](#rez) | BC |
 | [Rhodopis Juice](#rhodopis-juice) | RT |
+| [Rose](#rose) | BC |
 | [Rotgut Booze](#rotgut-booze) | DH1 |
 | [Sacred Machine Oil](#sacred-machine-oil) | DH1 |
 | [Sacred Unguents](#sacred-unguents) | DH2, RT, DW, OW |
 | [Sandstone](#sandstone) | DH1 |
 | [Sanguine Exodus](#sanguine-exodus) | RT |
 | [Satrophine](#satrophine) | BC |
+| [Scab](#scab) | BC |
 | [Scav-Glysten](#scav-glysten) | DH1 |
 | [Scraper-Ripper](#scraper-ripper) | DH1 |
 | [Shudderstep](#shudderstep) | RT |
 | [Silver Anathema](#silver-anathema) | RT |
 | [Sisk-Ash](#sisk-ash) | DH1 |
-| [Slaught](#slaught) | DH1, DH2, RT, OW |
+| [Slam](#slam) | DH1 |
+| [Slaught](#slaught) | DH1, DH2, RT, BC, OW |
+| [Somna](#somna) | DH1 |
 | [Soul Echo](#soul-echo) | RT |
 | [Spinebark Sap](#spinebark-sap) | RT |
+| [Spirit Tonic](#spirit-tonic) | DH1 |
 | [Spook](#spook) | DH1, DH2, BC, OW |
-| [Spur](#spur) | RT |
-| [Stimm](#stimm) | DH1, DH2, RT, OW |
+| [Spur](#spur) | RT, BC |
+| [Stimm](#stimm) | DH1, DH2, RT, BC, OW |
+| [Styger Milk](#styger-milk) | DH1 |
 | [Sweep](#sweep) | BC |
 | [Sweetmeats](#sweetmeats) | BC |
 | [Synth-Skin](#synth-skin) | DH1 |
@@ -113,6 +138,7 @@ sources:
 | [Toxin Wands](#toxin-wands) | DH1 |
 | [Tranq](#tranq) | DH2, RT, OW |
 | [Truth Revealed](#truth-revealed) | DH1 |
+| [Verita](#verita) | DH1 |
 | [Vitae Rebellion](#vitae-rebellion) | RT |
 | [White Void](#white-void) | RT |
 | [Wideawake](#wideawake) | RT |
@@ -129,6 +155,18 @@ sources:
 This stimulant alters the warrior’s adrenal glands, producing a substance that is far more potent. Harvested from the brain of a small, multi-legged, and extremely aggressive predator found on the ruined shell of the Light of Terra and certain space hulks that drift through the Koronus Expanse, Accelerai accelerates the user’s attacks to a blistering tempo. For the drug’s duration, the character may make an extra attack when performing the Multiple Attacks Action. After the effect ends, the character gains a level of Fatigue and must make a Challenging (+0) Toughness Test or suffer a –5 penalty to his Initiative for 1d5 days as the stimulant’s harmful byproducts flush out of his system.
 
 _Source: RT The Soul Reaver, p. 117_
+
+## Alcohol
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| BC Core Rulebook | 184 | 0.5 kg | Common (Poor), Average (Common) Scarce (Good) |
+
+### Description
+
+Alcohol is perhaps the oldest drug used by mankind and perhaps the most diverse in form, and as mankind moved across the galaxy discovering new plant life even more methods of fermentation were invented. In its cheapest form, rotgut booze is the catchall term for the foul tasting but powerful brews that are also useful as industrial solvents and impromptu explosives. More refined distillations such as amasec and raenka represent the other end of the spectrum and are usually reserved for the foppish elite rather than the workers who toil to produce them. Alcohol grants the user +10 to any Toughness tests, and may also be used in some first aid situations to deaden pain or cleanse a wound. Users may suffer from drunkenness if they are not wary, and must take an Ordinary (+10) Toughness Test after imbibing with modifiers based on the beverage (Poor Craftsmanship is a Challenging (+0) Toughness Test, while Good and Best are a Routine (+20) and Easy (+30) Test, respectively). Failure means they suffer a –10 penalty to Agility, Perception, Intelligence, and Willpower based tests for the next hour plus one additional hour for every Degree of Failure.
+
+_Source: BC Core Rulebook, p. 182_
 
 ## Aletheias Root
 
@@ -230,6 +268,22 @@ Barrage enhances the users physical abilities to super-human levels for a short 
 
 _Source: BC Tome of Excess, p. 42_
 
+## Belly-Churn
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 107 | 1 kg | 10 | Average |
+
+### Description
+
+Popular with nomadic peoples, the belly-churn is an animal stomach filled with milk, sewn shut and then flung over the side of a riding beast to slowly curdle. The resulting cheese is regarded as a delicacy and also keeps “fresh” a remarkably long time, making it the ideal ration for a lengthy journey.
+
+_Source: DH1 The Inquisitor's Handbook, p. 106_
+
+### Table notes
+
+- † Cost indicates 1 dose. (DH1 The Inquisitor's Handbook, p. 107)
+
 ## Binary Agents
 
 | Source | Page | Cost | Availability |
@@ -241,6 +295,18 @@ _Source: BC Tome of Excess, p. 42_
 Skilled Apothecaries can turn virtually any drug or poison into a binary agent, where the effect will not be felt till both components are mixed. Normally, such mixing occurs in the stomach or bloodstream. Transforming a drug into a transient binary agent multiplies its cost per dose by four. Transient agents will remain in the target’s system for 1d5 days. If the second half of the drug isn’t administered within this timeframe, there will be no effect. Changing drugs into persistent binary agents costs ten times the price per dose, but these remain in the victim’s system for 1d5 years, making them far more effective in blackmail or threats.
 
 _Source: DH1 The Radical's Handbook, p. 161_
+
+## Blue Fire
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| BC Core Rulebook | 184 | — | Extremely Rare |
+
+### Description
+
+Also known as Cerulean Flames to the nobility and other social elites and simply Blue to hive gangers, blue fire comes as small crystals that shine as if they had absorbed the sky on a perfectly clear day. When dropped in a vessel of water they dissolve, releasing a heatless flame of an even stronger hue. Users quickly breathe the cold fire into their lungs, where it rapidly travels in shivering tingles through the nerveways to the brain, lighting their eyes into glowing sapphires and igniting psychic consciousness. Blue fire lasts for 1d10 rounds and allows the user to reroll any Focus Power Test attempts made during that time. His soul burns brighter than normal during this time, however, and even Fettered power levels can trigger Psychic Phenomena as if they were Unfettered. The user must also make a Difficult (–10) Willpower Test or gain +1 Corruption Point when using this. This counts as gaining Corruption through a failing.
+
+_Source: BC Core Rulebook, p. 182_
 
 ## Blush
 
@@ -306,6 +372,22 @@ As long as Ghostfire has been used to produce Frenzon and many of the other comb
 
 _Source: RT intothestorm, p. 135_
 
+## Coral Paste
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 156 | 1 kg | —/225† | Abundant (Spectoris), Very Rare (Elsewhere) |
+
+### Description
+
+“Three years spent orbiting such a rich abundance of sea life as to beggar belief. Three years of constant experimentation, straining the patience of my lords and patrons. Three years of knowing that millions suffer throughout this sector for want of food. Three years of failure. Our latest submersible was destroyed today, a thousand men lost in an instant to the titanic mouth of a Lantern Jaw. This world may not hate us, but it surely hates our works. It matters not. I will find a way. If it takes a millennia, I will find a way.” — From the early personal data-files of Magos Genetus Halix Redole. When the Lord Militant Angevin’s world surveyors first discovered the water world Spectoris, they were delighted by the vast quantities of fish that the planet seemed to promise and readily noted it as a potential agri-world for future use. As the population of the Calixis Sector grew, so to did its need for food. In 312.M41, the Sector Governor declared that the time had come to begin harvesting the piscine crop of Spectoris, a task that was to prove far easier to order than to achieve. The Imperium swiftly found that the denizens of Spectoris routinely destroyed all foreign objects that were placed within the worldocean, effectively halting any large-scale collection efforts. For decades the legendary “complete ocean” held the Imperium at bay, leading many to believe that the world-ocean itself was sentient in some inexplicable manner.
+
+_Source: DH1 The Inquisitor's Handbook, p. 156 (described under “Spectorin Coral Paste”)_
+
+### Table notes
+
+- † Coral Paste is readily available on Spectoris and free to that world’s agri-workers. Elsewhere it is a Very Rare and highly proscribed substance. (DH1 The Inquisitor's Handbook, p. 156)
+
 ## Corpse Obmulen
 
 | Source | Page | Wt | Availability |
@@ -344,6 +426,18 @@ Imbibed as part of dark rituals, Cursewine is an insane combination of dangerous
 
 _Source: BC Tome of Excess, p. 42_
 
+## D-dust
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| BC Core Rulebook | 184 | — | Unique |
+
+### Description
+
+Though its full name is daemon dust, few use that term openly as loyalist ears may be listening. Others call it bone, for legend has it that this chalky white powder flecked with pink threads is the milled remains of those beings not native to this reality. Still others claim it is the dusty residue they exhaled in deep panting breaths, burning the air with the warp-energies running through their unnatural lungs. Those who sell it only smile softly, knowing that those wise enough to learn the truth are wise enough never to use it. A dose of “dust” or “d” is commonly inhaled through the nostrils or rubbed into the gums and acts quickly, transporting the arcane energies throughout the body and lasting for 2d5 rounds. The user must make a Hard (–20) Willpower Test to keep the drug under control; if successful the user gains the Daemonic Trait. If successful by two Degrees of Success he also gains the Phase Trait; if three or more he also gains the Warp Weapons Trait. If he fails his body is wracked with terrible contortions; he falls to the ground Stunned for the duration and gains a Corruption point for every round it lasts. If he fails by three or more Degrees, he gains one Mutation as well.
+
+_Source: BC Core Rulebook, p. 183_
+
 ## De-Tox
 
 | Source | Page | Wt | Cost | Availability | Req | Renown |
@@ -351,6 +445,7 @@ _Source: BC Tome of Excess, p. 42_
 | DH1 Core Rulebook | 149 | — | 65 | Rare | — | — |
 | RT Core Rulebook | 143 | — | — | Rare | — | — |
 | DW Core Rulebook | 173 | – | — | — | 10 | – |
+| BC Core Rulebook | 184 | — | — | Rare | — | — |
 | OW Core Rulebook | 199 | – | — | Rare | — | — |
 | DH2 Core Rulebook | 174 | — | — | Rare | — | — |
 
@@ -367,6 +462,12 @@ Same text in: RT Core Rulebook p. 142.
 A more powerful form of the anti-toxins found in Astartes power armour, this drug can negate the effects of most dangerous gases and toxins if administered quickly enough. A dose of de-tox immediately ends the ongoing effects, both positive and negative, of any drugs, toxins, or gases affecting the character (unless the effect states that de-tox is not effective against them) and renders him immune for another 1d10 Rounds. Given that natural Space Marine resilience protects him against many of the common chemicals that pose a threat to other beings, de-tox is manually administered to avoid unintended interruption of injector system effects.
 
 _Source: DW Core Rulebook, p. 173_
+
+#### Black Crusade
+
+A common component in many combat kits, this powerful drug can negate the effects of most dangerous toxins if administered fast enough. A dose immediately ends the ongoing effects, both positive and negative, of any drugs, toxins or gases affecting the character (unless the effect states that de-tox is not effective against them). Using de-tox is both painful and debilitating, causing such unpleasant side effects as expulsion of fluids from almost every bodily orifice. Upon taking this drug, a character is stunned for a number of rounds equal to 1d10 minus his Toughness Bonus. A result of 0 or less means the character suffers no ill-effects.
+
+_Source: BC Core Rulebook, p. 183_
 
 #### Only War
 
@@ -431,6 +532,18 @@ _Source: DW Core Rulebook, p. 173_
 A hallucinogen made from unusual narcotic mushrooms that grow in ancient aquifers deep in Hive Desoleum’s lower reaches, this drug has a disorienting, intoxicating effect that causes users to stumble about despite retaining the full spectrum of their senses. Depraved gangers particularly enjoy dosing themselves and then instigating extended gunfights, whirling about drunkenly and watching the havoc of their wayward shots. A dose of lasts 1d10 rounds, and the user immediately suffers 1 Fatigue as his body spins wildly. A character under the effects of the drug can take advantage of the skewed perspective this gives him: once during this time, he may invert the result of any 1d100 roll, exchanging the tens digit for the ones digit (turning a 73 into a 37 or a 91 into a 19, etc.).
 
 _Source: DH2 Core Rulebook, p. 173_
+
+## Dryas (per dose)
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 156 | — | 200 | Rare |
+
+### Description
+
+Dryas is a compound originally derived from a series of desert dwelling lizards native to the agri-world of Dreah, synthesized by Mechanicus explorators and available commercially as an emergency survival tool. Dryas causes biochemical changes in the human body enabling extended periods of survival in arid atmospheres or when there is no fresh water. Side effects of taking dryas include atrophied taste and smell, and a very unpleasant sense of weakness and lassitude. Few take dryas without an extreme need to do so. A single dose of dryas lasts for three days. During that time, the character taking it receives a +20 bonus to Survival Tests made in arid environments and he requires only half of his usual water intake. However, he suffers a –10 penalty to all Strength and Perception based Tests while under its influence. In addition, those under its effects also suffer a –5 penalty to all Fellowship based Tests due to their slurred speech and vacant manner. Dryas is not addictive, but extended use can cause permanent systemic damage.
+
+_Source: DH1 The Inquisitor's Handbook, p. 155 (described under “Dryas (Drug)”)_
 
 ## Eazille
 
@@ -510,6 +623,7 @@ _Source: BC Tome of Excess, p. 42_
 |---|---|---|---|---|
 | DH1 Core Rulebook | 149 | — | 95 | Very Rare |
 | RT Core Rulebook | 143 | — | — | Very Rare |
+| BC Core Rulebook | 184 | — | — | Very Rare |
 | OW Core Rulebook | 199 | – | — | Very Rare |
 | DH2 Core Rulebook | 174 | — | — | Very Rare |
 
@@ -520,6 +634,12 @@ A generic name for a variety of combat drugs most often used within penal legion
 _Source: DH1 Core Rulebook, p. 149_
 
 Same text in: RT Core Rulebook p. 142.
+
+#### Black Crusade
+
+The generic name for a variety of combat drugs often used within penal legion units, frenzon is also used by underhive pitfighters and mercenary kill-teams. Once administered, the subject becomes fearless and fanatical in combat, gaining the Frenzy and Fearless Talents but also a –10 penalty to all Intelligence based tests. A single does lasts for 1d10 minutes.
+
+_Source: BC Core Rulebook, p. 183_
 
 #### Only War
 
@@ -601,6 +721,18 @@ _Source: RT hostileacquisitions, p. 68_
 Cultivated from the nests of Glimmerwings on Q’Sal, this highly addictive drug fortifies the user against the machinations of psykers. Effects: The Heretic gains the Resistance (Psychic Powers) Talent for a number of hours equal to his Willpower Bonus. If the Heretic already has this Talent, he gains a further +10 to Resistance Tests. Side Effects: Whilst under the influence of Glimmerdust, everything appears blindingly bright and more colourful than usual. The Heretic suffers a –30 to all Perception Tests until the drug wears off. Psykers that take this Drug cannot Push their powers until the drug’s effects subside.
 
 _Source: BC Tome of Excess, p. 42_
+
+## Gorsk White Gyn
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 132 | — | 5 | Common |
+
+### Description
+
+Originating from the Fenksworld hive of Magnagorsk and distilled from modified engine coolant (hence its name), this caustic, icecloudy spirit is an extremely powerful brew and favoured by those with a taste for something with a bigger kick than even triplestilled amasec can provide. As well as making you feel as if your head has been staved in, Gorsk White, as a dilute measure, can also mitigate the effects of some tainted water and foods. Such “gyn mixes” are popular in the Metallican Infernis, the rookeries of Solomon and in the Soot Warrens of Tranch for this reason, though the Gorsk White remains the most infamous. Drinking unmixed Gyn requires a Hard (–20) Carouse Test.
+
+_Source: DH1 The Inquisitor's Handbook, p. 130 (described under “Gorsk White Gyn”)_
 
 ## Halo
 
@@ -690,6 +822,18 @@ Despite the name, this drug doesn’t change eye colour. It gets it’s name fro
 
 _Source: DH1 Book of Judgement, p. 71_
 
+## Kataline Malmsey
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 132 | — | 10,000+ | Very Rare |
+
+### Description
+
+Although amasec may be the most popular fine spirit across the sector, and many local ales and vintages hold sway where they are made, the most sought-after alcohol is the wine of Quaddis. The garden world of Quaddis is considered by most to be nothing more than a myth, or perhaps a place that once did exist but is now long gone to dust. Regardless, the wines produced by its viniculture are valued above all others and almost preternaturally potent. Many hive nobles and guilders pay huge sums for them and, in some cases, plot, murder and steal to attain them; seeing them both a mark of ultimate opulence and good taste. Three such wines are listed here: the first, the Sorrowful Vintage, is widely regarded as a pale imitation of the real thing (but still highly desirable), the second, the Golden Tokay, is perhaps the most accessible “true” Quaddis wine, while the last, the Kataline Malmsey, is the stuff dreams are made off—hugely valuable and, legend holds, capable of killing an over-indulgent drinker with pure pleasure.
+
+_Source: DH1 The Inquisitor's Handbook, p. 130 (described under “The Wines of Quaddis”)_
+
 ## Kick
 
 | Source | Page | Wt | Cost | Availability |
@@ -730,12 +874,13 @@ _Source: DH1 Book of Judgement, p. 72_
 
 _Source: DH1 The Radical's Handbook, p. 161_
 
-## Lho-sticks
+## Lho Sticks
 
 | Source | Page | Wt | Cost | Availability |
 |---|---|---|---|---|
 | DH1 Core Rulebook | 149 | — | 10 | Common |
 | RT Core Rulebook | 143 | — | — | Common |
+| BC Core Rulebook | 184 | — | — | Common |
 | OW Core Rulebook | 199 | – | — | Common |
 | DH2 Core Rulebook | 174 | — | — | Common |
 
@@ -747,6 +892,12 @@ _Source: DH1 Core Rulebook, p. 149_
 
 Same text in: RT Core Rulebook p. 143; OW Core Rulebook p. 200.
 
+#### Black Crusade
+
+A commonly-used mild narcotic, lho is made from dried plant leaves, which when set alight produce a smoke that carries the addictive drug into the lungs. The leaves are wrapped with special papers or whole leaves to create a stick, easy to carry and easy to use. Some users make their own (perhaps not trusting others in this matter) while most use the massproduced sticks. Higher-end versions may be made from
+
+_Source: BC Core Rulebook, p. 183_
+
 #### Dark Heresy (2nd ed.)
 
 A mild narcotic, each stick contains dried and cured plant leaves that release a scented, stimulating smoke when ignited and inhaled through a cheap tube that burns away with the drug. As the leaves vary with the planet, lho-sticks can vary from world to world as well, often making them useful trade items.
@@ -756,6 +907,18 @@ _Source: DH2 Core Rulebook, p. 174_
 ### Table notes
 
 - † Cost indicates 1 dose for drugs or 1 pack/bottle for rations/ (DH1 Core Rulebook, p. 149)
+
+## Ligature Oils
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| BC Core Rulebook | 184 | — | Rare |
+
+### Description
+
+Extracted from properly-sacrificed captives and brewed to specific standards, these liquids are highly prized by renegade technomats and Tech-Priests who have broken free of the oppressive cults of their brethren. If applied to a weapon (a Full Action) it will become immune to jamming for one game session.
+
+_Source: BC Core Rulebook, p. 183_
 
 ## Liquid Agony
 
@@ -805,6 +968,18 @@ A practical item for vessels with no properly trained medicae support, these kit
 
 _Source: RT Core Rulebook, p. 143_
 
+## Mortis
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| BC Core Rulebook | 184 | — | Very Rare |
+
+### Description
+
+Mortis acts to shut down metabolic processes to a near death level, rendering the user a corpse to all but the most dedicated of examiners. Users who have taken Mortis are so near death for the following 4d10 minutes that any Tests to determine the user’s status suffer a –30 penalty, with failure indicating the user is dead. Good Craftsmanship doses can be administered so the user can specify how long they last (up to 1 hour), while Poor doses only offer a –10 penalty to Tests.
+
+_Source: BC Core Rulebook, p. 183_
+
 ## Murder's Boon
 
 | Source | Page | Wt | Availability |
@@ -836,6 +1011,18 @@ A sophisticated wrist-mounted medi-pack, a narthecium includes three auto-inject
 
 _Source: OW Hammer of The Emperor, p. 126_
 
+## Night Dust
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 132 | — | 25 | Very Rare |
+
+### Description
+
+The predatory Nightwings of Dusk produce a potent narcotic dust that they use to subdue their victims, lulling them into a nightmarish stupor, while the haemovoric Nightwing quickly sucks them dry. This substance, harvested from captured or slain creatures and rendered down into a concentrated form, is a powerful and prohibited drug. Usually burned as incense or, for a more powerful effect, dissolved in amasec, the dream-racked stupor that night dust induces can last for days, and the term “dusk dream” has long since become local parlance on Malfifor an unexpected disappearance or bout of madness. A single dose imposes a –20 penalty on all Tests, while the imbiber experiences mild hallucinations and becomes disassociated from their emotions. After 2d10 minutes, the afflicted character slips into a deep feverish slumber filled with vivid and often violent dreams reflecting the darkest facets of their own mind. This state lasts for 1d10 hours and upon wakening the character must succeed on an Ordinary (+10) Willpower Test or gain 1d5 Insanity Points from the experience. Drinking the dust is far more potent and dangerous: the effects last 41d0 hours and the Willpower Test to avoid Insanity Points is Difficult (–10).
+
+_Source: DH1 The Inquisitor's Handbook, p. 130 (described under “Night Dust”)_
+
 ## Nightmare Philtre
 
 | Source | Page | Wt | Availability |
@@ -854,6 +1041,7 @@ _Source: RT The Soul Reaver, p. 119_
 |---|---|---|---|---|
 | DH1 Core Rulebook | 149 | — | 285 | Rare |
 | RT Core Rulebook | 143 | — | — | Rare |
+| BC Core Rulebook | 184 | — | — | Rare |
 | OW Core Rulebook | 199 | – | — | Rare |
 | DH2 Core Rulebook | 174 | — | — | Rare |
 
@@ -868,6 +1056,12 @@ _Source: DH1 Core Rulebook, p. 149_
 Prohibited and the subject of widespread crackdowns, obscura remains a widely used narcotic among Imperial subjects.
 
 _Source: RT Core Rulebook, p. 143_
+
+#### Black Crusade
+
+One of more common illegal narcotics, obscura is widespread due to the many smugglers and distributors operating across Imperial space any beyond. As an old and established drug, the effects have become standardised and are relatively dependable. Obscura can be ingested in a number of ways from injection, inhalation, skinpatch, and more. Obscura users enter a pleasant dream-like state for 1d5 hours (if required to engage in combat consider them under the effects of a hallucinogen grenade, see page 150). Once they wake, they enter a deep depression for 1d10 hours unless another dose of obscura is taken.
+
+_Source: BC Core Rulebook, p. 183_
 
 #### Only War
 
@@ -898,6 +1092,18 @@ The same chemical is found in most Astartes power armour injectors and allows a 
 
 _Source: DW Core Rulebook, p. 174_
 
+## Panimmune
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 132 | — | 40 | Average |
+
+### Description
+
+This highly potent medicinal compound serves to greatly enhance resistance to most forms of toxins, contaminations, micro-parasites and infection for a period of hours after its application, although repeated use can cause physiological damage. Panimune is found in the med-kits of many enforcer squads, tech-priests and other parties wishing to descend into the underhive or travel through hazard zones. The dose is usually applied by pressure-hypo directly to the neck and provides a +30 bonus on Toughness Tests made to resist toxins and diseases. As well, this bonus also applies to all Carouse Tests. The effects of a single dose lasts 1d5+1 hours. After the dose expires, the subject becomes Fatigued until he rests. The subject may immediately re-dose himself (which also negates the Fatigue), but each time this is done without a period of 8 hours rest, he must pass a Toughness Test or take a –10 penalty on Strength and Toughness Tests for 1 hour and permanently reduce Willpower by 1d5.
+
+_Source: DH1 The Inquisitor's Handbook, p. 131 (described under “Panimune”)_
+
 ## Phetamote
 
 | Source | Page | Cost | Availability |
@@ -909,6 +1115,54 @@ _Source: DW Core Rulebook, p. 174_
 (Swift / — / Psychotropic) Also known as “thrill pills,” this drug enhances the subject’s senses at the expense of physical abilities. Some high-born nobles use this substance prior to intense or immersive experiences, such as a play or symphony. Others, however, have discovered it acts as an effective supplement to interrogation, allowing the victim to more fully “appreciate” the skills of the interrogator. Phetamote increases the user’s Perception by 10, but decreases Strength, Toughness, and Agility by 5 each for 1d5 hours. Phetamote is mildly addictive, and requires an Ordinary (+10) Willpower Test after each use, causing addiction after 4 failures. Addicts suffer –10 to their Perception at any time they are not using the drug. It takes 5 days to reverse its addictive effects.
 
 _Source: DH1 The Radical's Handbook, p. 161_
+
+## Plas
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| BC Core Rulebook | 184 | — | Very Rare |
+
+### Description
+
+Most wastrels of the nobility use this biomorphic chemical to mildly alter their facial features for such frivolities as romantic assignation or humour. Others apply it in stronger doses to let them meld their flesh more painfully, rearranging the flesh into new forms and new identities for clandestine rendezvous’ or other more serious applications. When applied to the skin, plas softens it to the consistency of soft wax for roughly five minutes, allowing the user to reshape it into new forms. Multiple applications allow even the flesh underneath to be moulded but with intense pain. These will gradually ware off in 1d5 days causing pain proportional to the extent of modification. This gives the subject a +30 against any Perception tests to determine his true identity and also to fool anyone into believing the false one. Poor doses will only do +10 to the same, while Good Craftsmanship applications will last 1-10 days as desired.
+
+_Source: BC Core Rulebook, p. 184_
+
+## Polygum
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 156 | — | 75 | Very Rare |
+
+### Description
+
+“Wot can yer do with it? Ha! Easier to figure out wot yer can’t do with it, eh?” — Hrobe Dolson, Polygum Harvester. A remarkable substance discovered by accident within the wide verdant forests of Ganf Magna, polygum was stumbled upon several centuries ago by a group of frontier farmers in the midst of an engagement with a large tribe of the feral Orks that continue to infest their planet in present times. Their weapons’ fire had opened up the boles of a number of ancient trees, which proceeded to exude a thick sap. In between bouts of combat, one of the farmers observed that wherever the sap had blended with the dust of the dark purple lichen that covered the tree, it had ceased to flow. He soon discovered that the resulting matter had somewhat the consistency of rubber, but that it could be stretched and readily retained whatever shapes it was formed into. At first a useful curiosity, polygum drew even more positive attention when analysis indicated that it had substantive antibacterial properties, presumably due to its lichen component. Polygum can, and has, been used to form countess items, though tarps, ponchos and makeshift slings are the most prevalent. It readily serves as a weather sealant and a few techpriests have been known to bless polygum in order to employ it as a suitable makeshift repair substance for holding machine parts together. An individual with the Medicae skill can employ a ball of polygum to automatically staunch a bleeding wound without a Test and it also serves as an excellent dressing. however, such use causes the polygum to crumble soon after. Polygum is now used throughout the sector, though its rarity makes it costly. It is one of Ganf Magna’s sole exports and it is sent forth in small, cylindrical, carved wood containers.
+
+_Source: DH1 The Inquisitor's Handbook, p. 155_
+
+## Quaddis Wine (Golden Tokay)
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 132 | — | 1,000 | Very Rare |
+
+### Description
+
+Although amasec may be the most popular fine spirit across the sector, and many local ales and vintages hold sway where they are made, the most sought-after alcohol is the wine of Quaddis. The garden world of Quaddis is considered by most to be nothing more than a myth, or perhaps a place that once did exist but is now long gone to dust. Regardless, the wines produced by its viniculture are valued above all others and almost preternaturally potent. Many hive nobles and guilders pay huge sums for them and, in some cases, plot, murder and steal to attain them; seeing them both a mark of ultimate opulence and good taste. Three such wines are listed here: the first, the Sorrowful Vintage, is widely regarded as a pale imitation of the real thing (but still highly desirable), the second, the Golden Tokay, is perhaps the most accessible “true” Quaddis wine, while the last, the Kataline Malmsey, is the stuff dreams are made off—hugely valuable and, legend holds, capable of killing an over-indulgent drinker with pure pleasure.
+
+_Source: DH1 The Inquisitor's Handbook, p. 130 (described under “The Wines of Quaddis”)_
+
+## Quaddis Wine (Sorrowful Vintage)
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 132 | — | 250 | Rare |
+
+### Description
+
+Although amasec may be the most popular fine spirit across the sector, and many local ales and vintages hold sway where they are made, the most sought-after alcohol is the wine of Quaddis. The garden world of Quaddis is considered by most to be nothing more than a myth, or perhaps a place that once did exist but is now long gone to dust. Regardless, the wines produced by its viniculture are valued above all others and almost preternaturally potent. Many hive nobles and guilders pay huge sums for them and, in some cases, plot, murder and steal to attain them; seeing them both a mark of ultimate opulence and good taste. Three such wines are listed here: the first, the Sorrowful Vintage, is widely regarded as a pale imitation of the real thing (but still highly desirable), the second, the Golden Tokay, is perhaps the most accessible “true” Quaddis wine, while the last, the Kataline Malmsey, is the stuff dreams are made off—hugely valuable and, legend holds, capable of killing an over-indulgent drinker with pure pleasure.
+
+_Source: DH1 The Inquisitor's Handbook, p. 130 (described under “The Wines of Quaddis”)_
 
 ## Raenka
 
@@ -937,6 +1191,18 @@ _Source: DH1 The Inquisitor's Handbook, p. 185_
 ### Table notes
 
 - † Cost indicates 1 dose for drugs. (DH1 The Inquisitor's Handbook, p. 185)
+
+## Ration Grubs
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 156 | — | 15 | Average |
+
+### Description
+
+The world of Dusk is far more famed for its extreme deadliness than the rare few creatures that can aid one’s life instead of quickly ending it. Still, it is from the swamps of Dusk that the exceedingly useful ration grubs hail. Originally discovered during a survey by an Adeptus Mechanicus Genetor explorator team, ration grubs are a phenomenally rich source of nutrients. A single freeze-dried grub, which is about the size of a man’s thumb, provides a subsistence level of nutrients sufficient for a full day, however, the grub’s indescribably foul taste and trace toxins make it a poor choice for a long term diet. Some seasoned travellers like to joke that, as natives of Dusk, ration grubs continue to be deadly to one’s appetite if nothing else.
+
+_Source: DH1 The Inquisitor's Handbook, p. 156_
 
 ## Ration Pack
 
@@ -970,6 +1236,7 @@ _Source: DH2 Core Rulebook, p. 174_
 |---|---|---|---|---|
 | DH1 Core Rulebook | 149 | — | 5 | Abundant |
 | RT Core Rulebook | 143 | — | — | Abundant |
+| BC Core Rulebook | 184 | — | — | Abundant |
 | OW Core Rulebook | 199 | – | — | Abundant |
 | DH2 Core Rulebook | 174 | — | — | Abundant |
 
@@ -984,6 +1251,12 @@ _Source: DH1 Core Rulebook, p. 150_
 Recaf is a popular hot beverage, made from crushed and brewed leaves. The composition can vary from planet to planet, but most blends incorporate some form of stimulant such as caffeine or detoxified pharamoxine compounds.
 
 _Source: RT Core Rulebook, p. 143_
+
+#### Black Crusade
+
+Technically not a drug, this popular beverage does contain natural chemicals that act as a mild stimulant. As it is primarily made from native ground and boiled plant leaves, the flavour and effects will vary depending on the world of origin (and sometimes even depending on the locale on the planet). Recaf has no in-game effect.
+
+_Source: BC Core Rulebook, p. 184_
 
 #### Only War
 
@@ -1025,6 +1298,18 @@ This stimm is intended to revive an unconscious comrade. It immediately wakes an
 
 _Source: DW Core Rulebook, p. 174_
 
+## Rez
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| BC Core Rulebook | 184 | — | Extremely Rare |
+
+### Description
+
+This unnatural drug is also known as resonate. Users emit a balm of soothing psychic energies, placating denizens of the aetheric realms and calming unruly Warp disturbances. Only few care to know how it is made, as only the most powerful of slain sorcerers can provide the raw ingredients. For it is their ground bones, especially from those who summoned but were consumed by daemons, that make up each dose. Rez requires an Easy (+30) Willpower Test to activate after taking a dose and lasts for a number of minutes equal to the Degrees of Success multiplied by 10. During that time the user may subtract 2d10 from any rolls on the Psychic Phenomena or Perils of the Warp tables. Failing the Willpower Test, however, immediately triggers Psychic Phenomena.
+
+_Source: BC Core Rulebook, p. 184_
+
 ## Rhodopis Juice
 
 | Source | Page | Wt | Availability |
@@ -1036,6 +1321,18 @@ _Source: DW Core Rulebook, p. 174_
 Distilled from the rhodopis plant that grows on Everharvest, this strange brew has peculiar effects on human physiology. Quickening the neurotransmission of synaptic impulses and increasing the levels of serotonin in the brain, rhodopis juice can temporarily increase the mental acuity and memory retention of the imbiber, as well as alter his social interactions with others, generally in a positive (albeit slightly more aggressive) manner. However, a peculiar fugue state and general sense of malaise tends to follow, and long-term use of rhodopis juice can lead to addiction. An Explorer under the effects of rhodopis juice scores an additional 2 Degrees of Success on any successful Fellowship and Intelligence Tests for 1d5 hours after ingesting it. However, when the effects of the juice wear off, the user must make a Challenging (+0) Toughness Tests or suffer a –20 penalty to Perception Tests for 1d5 hours. If the user fails this Test by three or more Degrees of Failure, he is struck particularly hard by his cravings for the substance and suffers an additional –20 penalty to Willpower Tests for 1d5 hours (or until he receives another dose of the drug).
 
 _Source: RT faithandcoin, p. 97_
+
+## Rose
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| BC Core Rulebook | 184 | — | Rare |
+
+### Description
+
+Many a Chaos worshipper has had to depart from the strict confines of Imperial society as their desires for new sensations become too extreme. For such adventurers, Rose is the drug of choice, as it heightens all sensory input to a thrilling degree. The slightest touch becomes a razor’s caress, the softest whisper a sonic dagger of delight. A dose of rose lasts for roughly three hours. During that time the user gains the Dark Sight Trait and gains a +20 bonus to Perception based Tests. If the user ever passes a Test by five Degrees or more, however, he becomes overloaded by sensations and must take a Challenging (+0) Willpower Test or become Stunned for 1d5 rounds.
+
+_Source: BC Core Rulebook, p. 184_
 
 ## Rotgut Booze
 
@@ -1126,6 +1423,18 @@ Satrophine is a tremendously powerful drug that enhances the user’s reflexes, 
 
 _Source: BC Tome of Excess, p. 42_
 
+## Scab
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| BC Core Rulebook | 184 | — | Extremely Rare |
+
+### Description
+
+Scab is a favourite drug for those who follow the Lord of Plagues. Each dose of the thick purplish liquid worms into the user’s body with the sickening sensation that the gelatinous mess is somehow alive. For one hour the skin turns a sickly greyish-green and crusts over. Though the user looks deathly ill, the drug actually gives him +1 Toughness bonus for the hour. Multiple doses do not stack, and every use past the first in a 24 hour period inflicts 1d10+10 Agility Damage as the user is wracked by crippling pain.
+
+_Source: BC Core Rulebook, p. 184_
+
 ## Scav-Glysten
 
 | Source | Page | Cost | Availability |
@@ -1186,12 +1495,25 @@ Imported from Sisk, “Ash” is made from the burnt remains of a common bush-pl
 
 _Source: DH1 Book of Judgement, p. 72_
 
+## Slam
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 132 | — | 100 | Common (Volg), Very Rare (elsewhere) |
+
+### Description
+
+Originating in the infamous Hive Volg on Fenksworld, slam is the worst kind of combat drug imaginable. Harvested from the chemical residue found in the intestinal tracts of the man-sized corpse roaches infesting the meat-sumps, it is first crystallised and then ground into a bile-yellow dust. Slam triggers a biological reaction, causing a massive boost in pain resistance and physical power. The user’s muscles and veins visibly spasm and pulse under its influence. Though the effects are short-lived, it is highly sought after despite the long-term damage to the nervous system that even the smallest dose induces. A character who consumes a dose of slam gains the benefits of the Unnatural Strength (× 2) and Unnatural Toughness (× 2) traits for 1d5 Rounds. Once the drug has run its course, a user permanently reduces their Strength and Agility Characteristics by 1d5.
+
+_Source: DH1 The Inquisitor's Handbook, p. 131_
+
 ## Slaught
 
 | Source | Page | Wt | Cost | Availability |
 |---|---|---|---|---|
 | DH1 Core Rulebook | 149 | — | 75 | Scarce |
 | RT Core Rulebook | 143 | — | — | Scarce |
+| BC Core Rulebook | 184 | — | — | Scarce |
 | OW Core Rulebook | 199 | – | — | Scarce |
 | DH2 Core Rulebook | 174 | — | — | Scarce |
 
@@ -1203,6 +1525,12 @@ _Source: DH1 Core Rulebook, p. 150_
 
 Same text in: RT Core Rulebook p. 143; OW Core Rulebook p. 200.
 
+#### Black Crusade
+
+Also known as “onslaught,” this drug heightens awareness and improves reaction time, speeding up the user but causing fatigue and neural damage with prolonged use. A dose increases the user’s Agility Bonus and Perception Bonus by 3 for 2d10 minutes; after that the user must take a Challenging (+0) Toughness Test or take a –20 penalty to Agility and Perception Tests for 1d5 hours.
+
+_Source: BC Core Rulebook, p. 184_
+
 #### Dark Heresy (2nd ed.)
 
 This combat drug (also known as onslaught) is frequently taken to heighten awareness and improve reaction time. It literally speeds up the user, but causes neural and physiological damage with prolonged application. Taking a dose increases the user’s Agility bonus and Perception bonus by 3 for 2d10 minutes. Note this does not increase the actual characteristic values. When the drug runs its course, the user must pass a Challenging (+0) Toughness test or suffer a –20 penalty to Agility tests and Perception tests for 1d5 hours. Slaught is Addictive.
@@ -1213,6 +1541,18 @@ _Source: DH2 Core Rulebook, p. 175_
 
 - † Cost indicates 1 dose for drugs or 1 pack/bottle for rations/ (DH1 Core Rulebook, p. 149)
 - † Drug is Addictive (DH2 Core Rulebook, p. 174)
+
+## Somna
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 132 | — | 500 | Scarce |
+
+### Description
+
+An unusual and powerful drug to say the least, somna is a synthesised extract taken from the pollen of the Nephyis Orchid of Iocanthos. In its refined form, it is capable of producing a powerful coma-like effect in the subject, shutting down the metabolism and life processes, almost to the verge of death, and plunging the mind into a bottomless oblivion beyond the deepest sleep. The subject of somna appears to all but the most probing medical examination to be dead and can survive in this state for days or weeks without food or water and with almost no air. Aside from its medical uses, somna has been put to numerous nefarious purposes in the past from kidnapping, feigning death to evade capture and even as a particularly cruel murder weapon (with the victim waking up to find themselves buried alive.) In recent years, the more vicious narco-gangs of the Sibillan underhive have also used heavily adulterated somna to create “spiral black”, a highly potent and extremely dangerous variant of obscura. Safely using somna, (the exact dosage must be calculated for each subject), requires a successful Difficult (–10) Medicae Test. A failed Test leads to unpredictable results, such that a failure by four degrees or more results in death. A successful Test places the subject into a deathlike trance for a period of time between one to ten days. The subject can be roused before this predetermined time by applying a stimm directly to the heart, but this is risky, and the subject must succeed on a Toughness Test or die from cardiac arrest.
+
+_Source: DH1 The Inquisitor's Handbook, p. 131_
 
 ## Soul Echo
 
@@ -1237,6 +1577,22 @@ _Source: RT The Soul Reaver, p. 118_
 Another deadly substance from Burnscour, the sap of the Spinebark tree is an extremely potent neurotoxin. The Spinebark tree, from which this sap exudes, proceeds to grow over and consume the paralysed, still-living victim. A contact poison, Spinebark Sap must be handled extremely carefully: it takes a Difficult (–10) Chem-Use Test to successfully apply it to a weapon, load it into a dispenser or otherwise handle a dose of Spinebark Sap. Failure means that the character has been exposed to the poison and must test to resist its effects. A creature exposed to Spinebark Sap must pass a Hard (–20) Toughness Test or suffer 1d10 Strength damage, plus an additional 1d10 Strength damage for every degree of failure.
 
 _Source: RT hostileacquisitions, p. 68 (described under “Spinebark Sap (Poison)”)_
+
+## Spirit Tonic
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 107 | 0.1 kg | 12 | Common |
+
+### Description
+
+Originating from the planet of Munsk in the Josian Reach, spirit tonic is an alcoholic brew produced mainly on the northern continent. Its ingredients are not wildly known, though, there are rumours that the corpses of the small rodents dominating that area of the planet may be the primary ingredient, however, such whispers have yet to be proven. Regardless, steed tonic is infamous for its wretched flavour, inspiring many theories about just what exactly is in it. Known to its detractors as “coward juice”, consuming a measure of this foul fluid inspires a degree of “courage” to the imbiber. The natives of Munsk believe a swig can dull the pangs of fear and thus nearly all warriors drink the fluid before hunting, waging war or confronting their spouse. This vile concoction conceals a powerful narcotic poison, once ingested it grants a +10 bonus on all Fear Tests made for the next 1d5 hours. However, it impairs judgment, inflicting a –10 penalty on all Intelligence based Tests during this period. This substance is also addictive and more than capable of inflicting permanent brain damage in a frequent user.
+
+_Source: DH1 The Inquisitor's Handbook, p. 106 (described under “Spirit Tonic, Munsk”)_
+
+### Table notes
+
+- † Cost indicates 1 dose. (DH1 The Inquisitor's Handbook, p. 107)
 
 ## Spook
 
@@ -1281,6 +1637,7 @@ _Source: DH2 Core Rulebook, p. 175_
 | Source | Page | Wt | Availability |
 |---|---|---|---|
 | RT intothestorm | 135 | — | Scarce |
+| BC Core Rulebook | 184 | — | Average |
 
 ### Description
 
@@ -1288,12 +1645,19 @@ A common drug for those who live by the sword, spur infuses the user with boundl
 
 _Source: RT intothestorm, p. 135_
 
+#### Black Crusade
+
+Spur is a powerful stimulant that increases overall stamina, ideal for nasty firefights or assaults where a quick burst of energy is literally a lifesaver, but with a serious depressive crash occurring afterwards. Each dose lasts 2d10 minutes, during which the user cannot be Stunned and takes no Fatigue. Afterwards however the character takes –20 Penalty for Toughness and Agility Tests for one hour, as well as one Fatigue level for every two they would have received while the drug was active. Spur is very habit forming, and tests to withstand Addiction must be taken at a –10 penalty.
+
+_Source: BC Core Rulebook, p. 184_
+
 ## Stimm
 
 | Source | Page | Wt | Cost | Availability |
 |---|---|---|---|---|
 | DH1 Core Rulebook | 149 | — | 20 | Average |
 | RT Core Rulebook | 143 | — | — | Average |
+| BC Core Rulebook | 184 | — | — | Average |
 | OW Core Rulebook | 199 | – | — | Average |
 | DH2 Core Rulebook | 174 | — | — | Average |
 
@@ -1305,6 +1669,12 @@ _Source: DH1 Core Rulebook, p. 150_
 
 Same text in: RT Core Rulebook p. 144; OW Core Rulebook p. 201.
 
+#### Black Crusade
+
+Stimm provides short-term energy and stamina to users, allowing them overcome pain and bodily harm in order to keep fighting no matter what. Each dose of lasts 3d10 rounds and during this time a character ignores any negative effects to their characteristics from Damage or Critical Damage and cannot be stunned. When it wears off, the character takes a –20 penalty to Strength, Toughness and Agility Tests for one hour as their body recovers from the cumulative Damage.
+
+_Source: BC Core Rulebook, p. 184_
+
 #### Dark Heresy (2nd ed.)
 
 A dose of stimm is enough to energise the weary and mask pain with short-term vitality, often enough to finally bring a protracted combat to a successful conclusion. Each dose lasts for 3d10 rounds. During this time, a character ignores any negative effects to his characteristics from damage, Critical damage, and Fatigue, and cannot be Stunned. When the stimm wears off, the character suffers a –20 penalty to Strength, Toughness, and Agility tests for one hour and gains one level of Fatigue. Stimm is Addictive.
@@ -1315,6 +1685,18 @@ _Source: DH2 Core Rulebook, p. 175_
 
 - † Cost indicates 1 dose for drugs or 1 pack/bottle for rations/ (DH1 Core Rulebook, p. 149)
 - † Drug is Addictive (DH2 Core Rulebook, p. 174)
+
+## Styger Milk
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 107 | 0.3 kg | 75 | Very Rare |
+
+### Description
+
+The Styger is a beast of burden found on Fervious. Shortly after a Styger gives birth to a whelp, it produces a viscous fluid on which its young feeds. So thick is this vile substance that when a human consumes it, the milk coats the throat, windpipe and stomach for up to a day after being ingested. As well as being full of nutrients and proteins, the people of Fervious have found that the milk engenders resilience to poisons and toxins. The Styger milk is so effective at neutralizing toxins that all Fervious’s nobles, as a matter of course, drink it before eating. This has led to substantial trade for Styger dairy farmers who, before the discovery of the milk’s benefits, were nothing more than just peasants. Now the dairy farmers have grown rich and powerful in their own right, fighting amongst themselves in the hopes of gaining a monopoly. Anyone who drinks a dose of Styger milk gains a +20 Resistance to ingested poisons. The effects of Styger milk last for 1d5 hours, however, its long-term effects can be unpleasant, and aside from degrading the user’s sense of taste, every time it is used the drinker must take a Challenging (+0) Toughness Test or suffer 1 point of permanent Toughness Damage.
+
+_Source: DH1 The Inquisitor's Handbook, p. 106 (described under “Styger Milk, Fervious”)_
 
 ## Sweep
 
@@ -1425,6 +1807,18 @@ _Source: DH2 Core Rulebook, p. 175_
 Produced in the depths of Baraspine, this drug is a powerful serum that depresses resistance to questioning. Also known as Verity to Throne agents and more simply as Veal to the underhivers, it is used when normal physical pain is either not effective or not practical and is in high demand across the sub-sector by agents on both sides of the scales. Those under its effects are at -50 to tests against Interrogation or other tests designed to garner information for 3d5 hours minus their Toughness Bonus.
 
 _Source: DH1 Book of Judgement, p. 72 (described under “The Truth Revealed”)_
+
+## Verita
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 132 | — | 500 | Very Rare |
+
+### Description
+
+The existence of verita is largely a secret and the Ordos Calixis are very happy to keep it that way. A powerful and singular hallucinogenic, once taken, the drinker’s perceptions shift slowly to reveal the seeming interplay of distant realms, past, present and future; leading its addicts to claim that they can “see through time” to uncover unknown truths and witness incredible visions. Whether verita’s gifts are mere illusions or a sudden immersive vision unfettered by the mortal perceptions of time, is a matter that remains unresolved, but its effects alone are enough to have the Ordos declare it a Moral Threat. The substance’s composition is unknown with many of its trace constituents completely defying analysis. When encountered, it usually takes the form of a viscous deep blue liquid, with a scent suggestive both of flower blossoms and subtle rot. Verita is a drug restricted by its rarity and cost to the very wealthy. Consuming verita imposes a –10 penalty on Willpower Tests and a –20 penalty on Perception Tests for 3d10 minutes. While affected, the imbiber experiences visions and altered perceptions as determined by the GM. The user is always convinced of the truth of these visions and indeed, the contents of their “waking dream” can be valuable for overcoming some challenge or difficulty. Once the drug has run its course, the imbiber must succeed on a Willpower Test or gain 1d5 Insanity Points. Those victims who gain at least 1 Insanity Point also have a 20% chance of gaining 1d5 Corruption Points as well.
+
+_Source: DH1 The Inquisitor's Handbook, p. 131_
 
 ## Vitae Rebellion
 

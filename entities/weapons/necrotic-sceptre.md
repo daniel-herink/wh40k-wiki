@@ -1,0 +1,32 @@
+---
+title: "Necrotic Sceptre"
+slug: necrotic-sceptre
+type: weapon
+created: 2026-12-22
+updated: 2026-12-22
+lines: [dh1]
+tags: [weapon, line-dh1]
+sources:
+  - "dh1/dh1-disciples-of-the-dark-gods p79"
+aliases: ["Necrotic Sceptre (Melee)", "Necrotic Sceptre (Ranged)"]
+class: ["Basic", "Melee"]
+---
+
+# Necrotic Sceptre
+
+## Stats by game line
+
+| Source | Page | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Disciples of The Dark Gods | 79 | Ranged | Basic | 100m | S/–/– | 2d10+8 E | 6 | — | N/A | Disintegrate†, Recharge | 5 kg |
+| DH1 Disciples of The Dark Gods | 79 | Melee | Melee | — | — | 1d10+15 E | 4 | — | — | Disintegrate† | 5 kg |
+
+## Description
+
+This device, resembling a corroded copper sceptre, pulses with sickly light and unleashes arcs of eerie, moaning energy when fired. It may also be wielded in close combat like a mace with deadly effect.
+
+_Source: DH1 Disciples of The Dark Gods, p. 79 (described under “Necrotic Sceptre”)_
+
+## Table notes
+
+- † Disintegrate (New Special Quality): Any victim suffering Critical Damage from this weapon is blasted into a cloud of ash and vapour and is completely destroyed. (DH1 Disciples of The Dark Gods, p. 79)

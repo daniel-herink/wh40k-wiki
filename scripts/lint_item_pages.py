@@ -24,6 +24,8 @@ import yaml
 JUNK = [(re.compile(r"(?<!\bon)(?<!\bsee)(?<!\bin)(?<!\bfrom)(?<!\bto)\s\bTable \d+\s*[–—-]\s*\d+:"), "table caption"),  # not cross-refs
         # running page footer ("Chapter V: armoury" / "V: Armoury"), not in-text cross references ("see Chapter VII:")
         (re.compile(r"(?<!see )(?<!in )\bChapter [IVXL]+:\s*[Aa]rmou?ry\b"), "chapter footer"),
+        (re.compile(r"\b(Name|Item|Upgrade|Service|Drug|Consumable) (Class|Cost|Wt\.?|Location\(s\)|Locations|Availability|Can Upgrade)"
+                    r" (?=[A-Z])"), "table header in text"),
         (re.compile(r"[\x00-\x08\x0b-\x1f\ufffd]"), "control char"),
         (re.compile(r"\b(frie|fgiht|fniely|confnied|f leet|fi led)\b"), "ligature damage")]
 

@@ -2663,9 +2663,21 @@ The character spends time with a Ministorum clergy, divulging his sins (both rea
 
 This ritual combines the baptism and blessing of a melee weapon of Good or better quality craftsmanship with an extended series of prayers and similar rites. The result is a weapon or ammunition capable of harming daemons and denizens of the warp. Thus, the damage caused by these weapons is considered “Holy”, and has certain effects on some Daemonic and warp entities (as will be noted in their description). With ranged weapons, one doesn’t sanctify the weapon itself, but the ammunition it uses. This can be done for Bolt Weapons, Flamers, and Solid Projectile Weapons. The result is the same as for a Sanctified Melee Weapon. Each performance of this service sanctif ies a single reload worth of ammunition. This process can only be accomplished by high-ranking members of the Ecclesiarchy (a Rank 6 or higher Cleric).
 
-Name Cost Material Cost Availability Difficulty
+Material Cost Availability Difficulty
 
-Baptism 150 10 Rare Easy (+30) Blessing A Melee Weapon 100 20 Rare Challenging (+0) Blessing A Ranged Weapon 100 20 Rare Challenging (+0) Blessing An Individual 75 10 Scare Challenging (+0) Blessing An Undertaking 500 100 Very Rare Hard (-20) Confession 75 10 Scare Easy (+30) Sanctifying A Weapon 500 500 Very Rare Very Hard (-30)
+<!-- table: gear (structured; see tables/*-tables.json) -->
+
+| Name | Cost |
+|---|---|
+| Baptism | 150 |
+| Blessing A Melee Weapon | 100 |
+| Blessing A Ranged Weapon | 100 |
+| Blessing An Individual | 75 |
+| Blessing An Undertaking | 500 |
+| Confession | 75 |
+| Sanctifying A Weapon | 500 |
+
+10 Rare Easy (+30) 20 Rare Challenging (+0) 20 Rare Challenging (+0) 10 Scare Challenging (+0) 100 Very Rare Hard (-20) 10 Scare Easy (+30) 500 Very Rare Very Hard (-30)
 
 <!-- page 128 -->
 

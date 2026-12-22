@@ -714,6 +714,158 @@
    }
   },
   {
+   "page": 44,
+   "header": [
+    "Name",
+    "Protection",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "force-field",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Infernal Star",
+      "Protection": "50",
+      "Wt": "1kg",
+      "Availability": "Extremely Rare"
+     },
+     "section": null,
+     "y": 258.5
+    },
+    {
+     "cells": {
+      "Name": "Messian Sky-Splitter",
+      "Protection": "65",
+      "Wt": "20kg",
+      "Availability": "Extremely Rare"
+     },
+     "section": null,
+     "y": 270.5
+    }
+   ],
+   "header_x": [
+    296.4,
+    370.5,
+    423.1,
+    450.7
+   ],
+   "y": 247.0,
+   "zone": {
+    "x0": 288.4,
+    "x1": 603.8,
+    "baselines": [
+     247.0,
+     258.5,
+     270.5
+    ]
+   }
+  },
+  {
+   "page": 46,
+   "header": [
+    "Name",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "gear",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Bloodskull Pendant",
+      "Wt": "—",
+      "Availability": "Extremely Rare"
+     },
+     "section": null,
+     "y": 80.5
+    },
+    {
+     "cells": {
+      "Name": "Collar of Khorne",
+      "Wt": "1kg",
+      "Availability": "Extremely Rare"
+     },
+     "section": null,
+     "y": 92.5
+    },
+    {
+     "cells": {
+      "Name": "Horn of Chaos",
+      "Wt": "4kg",
+      "Availability": "Extremely Rare"
+     },
+     "section": null,
+     "y": 104.5
+    },
+    {
+     "cells": {
+      "Name": "Icon of Endless War",
+      "Wt": "8kg",
+      "Availability": "Near Unique"
+     },
+     "section": null,
+     "y": 116.5
+    },
+    {
+     "cells": {
+      "Name": "Skull Mask of Ang’grath",
+      "Wt": "2kg",
+      "Availability": "Near Unique"
+     },
+     "section": null,
+     "y": 128.5
+    },
+    {
+     "cells": {
+      "Name": "Skull Totem",
+      "Wt": "5kg",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 140.5
+    },
+    {
+     "cells": {
+      "Name": "Talisman of Burning Blood",
+      "Wt": "—",
+      "Availability": "Near Unique"
+     },
+     "section": null,
+     "y": 152.5
+    },
+    {
+     "cells": {
+      "Name": "Venic Noose",
+      "Wt": "0.5kg",
+      "Availability": "Rare†"
+     },
+     "section": null,
+     "y": 164.5
+    }
+   ],
+   "header_x": [
+    48.4,
+    156.2,
+    197.6
+   ],
+   "y": 68.5,
+   "zone": {
+    "x0": 40.4,
+    "x1": 270.9,
+    "baselines": [
+     68.5,
+     80.5,
+     92.5,
+     104.5,
+     116.5,
+     128.5,
+     140.5,
+     152.5,
+     164.5
+    ]
+   }
+  },
+  {
    "page": 80,
    "header": [
     "Name",

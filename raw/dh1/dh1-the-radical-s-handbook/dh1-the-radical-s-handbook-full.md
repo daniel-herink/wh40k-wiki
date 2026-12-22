@@ -949,13 +949,14 @@ Becoming an Imperial Diviner simply requires a conscious choice on the part of a
 
 The diviner’s arts are strange and esoteric, even in comparison with many other psychic disciplines, a factor not aided by the tendency of the Psyker’s mind to filter the Warp’s revelations through convoluted dreamlike visions, allegory, symbolic representation and subconscious imagery. As a result frequent misinterpretation and obscurity are continued risks even for the most potent Psykers. In order to counteract this and attempt to reach a clarity of vision, since ancient times diviners have used special foci to try and give form and constancy to their divinations. In the Imperium the most widespread of these is the Emperor’s Tarot, a sacred deck of symbolic pictographic cards with labyrinthine levels of meaning believed by some not only to be blessed but indeed to reveal the God-Emperor’s own mind to his chosen people. Aside from the Tarot, there are many other regional and traditional methods, from the carved human knuckle bones favoured on Iocanthos by the Death Singers, to the interpretations of vapour patterns of secret coolant mixes boiling away in frozen zero gravity favoured by many void mystics on the great Chartist vessels. Whatever their shape a divination foci takes, it can be placed into one of two types, a lesser one which may be hand crafted by the diviner themselves and imbued with resonance or even sold commercially by certain dealers in the esoteric, and those of greater provenance and history, sacred items made either from arcane materials such as the psychoactive Wraithbone of the Eldar or Fra’al night shards, saint’s relics or the tools of diviners of legend. When any divination psychic power is used by the psyker using the special focus (this requires at least a single full action), a bonus is given to Invocation and Perception-based Tests made to interpret the results. For a lesser divination focus, this bonus is +10; for a greater one, the bonus is +20.
 
-Item Cost Availability
+<!-- table: gear (structured; see tables/*-tables.json) -->
+
+| Name | Cost | Availability |
+|---|---|---|
+| Divination Focus (Lesser) | 200 | Rare |
+| Divination Focus (Greater) | 1000+ | Very Rare |
 
 Divination Foci
-
-Lesser 200 Rare
-
-Greater 1000+ Very Rare
 
 #### New Talent
 
@@ -3394,15 +3395,15 @@ This coating mimics the colours surrounding its user, just like the cloak of the
 
 Artisans can add the fine mesh of cooling capillaries and the necessary circulatory system to a set of armour. This challenging task requires a craftsman with the Trade (Armourer) skill and adds 500 Thrones to the price. The net result is the same as described in the Mask Bodyglove above.
 
-Locations Armour Type Covered AP Wt Cost Availabiity
+<!-- table: armour (structured; see tables/*-tables.json) -->
 
-Cameleoline Head, Body, 5 17 kg 1000 Very Rare Combat Armour Arms, Legs
-
-Mask Body, Arms, 2 6 kg 650 Rare Bodyglove Legs
-
-Head, Body, Blur Field 2 7 kg 750 Rare Arms, Legs
-
-Body Arms, Shock Carapace 6 19 kg 5000 Vey Rare Legs
+| Name | Covered | AP | Wt | Cost | Availability |
+|---|---|---|---|---|---|
+| **Locations** |  |  |  |  |  |
+| Cameleoline Combat Armour | Head, Body, Arms, Legs | 5 | 17 kg | 1000 | Very Rare |
+| Mask Bodyglove | Body, Arms, Legs | 2 | 6 kg | 650 | Rare |
+| Blur Field | Head, Body, Arms, Legs | 2 | 7 kg | 750 | Rare |
+| Shock Carapace | Body Arms, Legs | 6 | 19 kg | 5000 | Vey Rare |
 
 <!-- page 156 -->
 

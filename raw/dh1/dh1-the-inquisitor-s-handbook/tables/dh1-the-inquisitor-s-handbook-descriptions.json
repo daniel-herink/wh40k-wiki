@@ -458,6 +458,549 @@
   {
    "table": 2,
    "row": 0,
+   "name": "Banded Armour",
+   "kind": "armour",
+   "table_page": 102,
+   "section": null,
+   "match": "contained",
+   "chapter": 3,
+   "page": 101,
+   "heading": "Banded Armour, Fervious",
+   "text": "The banded armour of Fervious is made from layers of tough, laminated strips of hide, bonded or sewn to cushioned leather. The armour has been developed to stop the razorsharp Fervious long-sabres. The banded armour is also highly effective against primitive ranged weapons, but struggles against more advanced technology. Normally, the suits are worn by warriors and nobles who constantly fear for their lives due to Fervious’s callous culture—where murder is an accepted form of dispatching rivals.",
+   "chars": 500,
+   "categories": []
+  },
+  {
+   "table": 2,
+   "row": 1,
+   "name": "Bone",
+   "kind": "armour",
+   "table_page": 102,
+   "section": null,
+   "match": "exact",
+   "chapter": 3,
+   "page": 101,
+   "heading": "Bone",
+   "text": "On many feral worlds the strongest material available is bone, and so it falls to this crude substance to provide some measure of protection. Bone armour is made from the skeletal remains of beasts. The design and shape is wholly dependant on the world it originated on and the type of animal bones used. There are a few common themes, no matter where the armour was made; the skull is usually hollowed out and serves as the helmet, while ribcages and thick bone plates form the breastplate. Sometimes the armour is dressed in furs and hides, but, more often than not, the bone is on full display to give the wearer a fearsome appearance.",
+   "chars": 638,
+   "categories": []
+  },
+  {
+   "table": 2,
+   "row": 2,
+   "name": "Bracers",
+   "kind": "armour",
+   "table_page": 102,
+   "section": null,
+   "match": "exact",
+   "chapter": 3,
+   "page": 101,
+   "heading": "Bracers",
+   "text": "Bracers are worn on the wrists and may be made from hide, leather or metal. They serve a dual purpose in offering a mild element of protection, turning the blade of a dagger or sword, as well as assisting archers to steady their wrist when drawing a bowstring. Like many types of armour, bracers are often decorated, from finely carved and intricate designs, to being inlaid with precious stones and metals to show the owner’s wealth. Like many primitive items, bracers have found their way into Imperial society, primarily as a fashion item but often as a way of disguising useful gadgets like refractor or field generators, or even hidden communications devices.",
+   "chars": 664,
+   "categories": []
+  },
+  {
+   "table": 2,
+   "row": 3,
+   "name": "Heavy Plate",
+   "kind": "armour",
+   "table_page": 102,
+   "section": null,
+   "match": "exact",
+   "chapter": 3,
+   "page": 101,
+   "heading": "Heavy Plate",
+   "text": "A certain metallurgy technological base is needed before allencasing plate armour can be developed. Such heavy armour affords greater protection and is known to be able to stand low-level las weapon blasts. However, plate armour is heavy and very uncomfortable to wear. Full sets of plate armour are considered to be of great value by certain collectors throughout the Imperium. On worlds capable of developing this armour, it tends to be worn only by nobles and the most elite of warriors.",
+   "chars": 490,
+   "categories": []
+  },
+  {
+   "table": 2,
+   "row": 4,
+   "name": "Scale Armour",
+   "kind": "armour",
+   "table_page": 102,
+   "section": null,
+   "match": "contained",
+   "chapter": 3,
+   "page": 102,
+   "heading": "Scale Armour, Monrass",
+   "text": "The Scar Dragons are in danger of vanishing on Monrass since their scales are valued for the construction of a particularly durable form of armour. Despite their fearsome nature, men, eager to reap the rewards that the creatures’ skin can bring, have hunted Scar Dragons to near extinction. Once killed, the hunters skin the dragon and drag off the carcass to be sold as meat (which is very tough but considered a delicacy on and off-world). The scales are turned into suits of armour. It is a highly skilled job that can only be performed by a member of the Scale Jakkers Guild. The manufacture of such armour takes many months, as each scale needs to be properly aligned and then bonded to the tough hide that forms the basis of the suit. Once complete, a suite of scale armour is very valuable and offers the wearer significant protection against both primitive and advanced weapons. The scales seem to be especially resistant to weapons that agitate air molecules to create heat, such as melta weapons. Some, who have witnessed the effectiveness of the armour have spoken of establishing a captive dragon population off-world in order farm the creatures for their desirable skin. In addition to the normal benefits conferred by wearing this armour, wearers gain a +10 bonus on Agility Tests made to avoid catching fire.",
+   "chars": 1323,
+   "categories": []
+  },
+  {
+   "table": 2,
+   "row": 5,
+   "name": "Scrag Furs",
+   "kind": "armour",
+   "table_page": 102,
+   "section": null,
+   "match": "exact",
+   "chapter": 3,
+   "page": 102,
+   "heading": "Scrag Furs",
+   "text": "Formed from the hide of the ill-tempered and ill-smelling Scrag Bear, this armour is cheaper than other types of fur due to its distinctive stench. Somewhere between rancid ham and vomit, the wearer of scrag fur is not a popular fellow. A character wearing scrag furs takes a –10 penalty on all Fellowship Tests.",
+   "chars": 312,
+   "categories": []
+  },
+  {
+   "table": 2,
+   "row": 6,
+   "name": "Silkmail",
+   "kind": "armour",
+   "table_page": 102,
+   "section": null,
+   "match": "contained",
+   "chapter": 3,
+   "page": 102,
+   "heading": "Silkmail, Acreage",
+   "text": "Chainmail is a staple defence on many feudal worlds throughout the Imperium and some of the finest examples of chainmail in the Calixis sector is the work of the artisans of Acreage. Far finer and lighter than common mail and entirely more comfortable, silkmail (as it is known) is favoured by the nobility and highly prized by off-world collectors.",
+   "chars": 349,
+   "categories": []
+  },
+  {
+   "table": 3,
+   "row": 0,
+   "name": "Braid Cloak",
+   "kind": "gear",
+   "table_page": 105,
+   "section": null,
+   "match": "contained",
+   "chapter": 3,
+   "page": 103,
+   "heading": "Braid Cloak, Fedrid",
+   "text": "The hunters of Fedrid rarely go tracking without wearing a braid cloak. The cloak is made from the tough hide of a large herbivorous creature, called the Ungorth, which has evolved a tough hide to repel the sharp claws of its predators. The braid cloak is worn by hunters to protect against similar attacks, as the predators that fall from the trees on Fedrid are not particularly choosy about what they attack. Hunters often incorporate vines, leaves and other vegetation for camouflage. Outside of the Fedrid jungles, the cloak’s value is somewhat lessened. A braid cloak grants a +10 bonus on Concealment Tests when worn in forest or jungle terrain. In addition, the cloak grants 1 Armour Point to the Body. The protection provided counts as Primitive.",
+   "chars": 755,
+   "categories": []
+  },
+  {
+   "table": 3,
+   "row": 1,
+   "name": "Caltrop",
+   "kind": "gear",
+   "table_page": 105,
+   "section": null,
+   "match": "contained",
+   "chapter": 3,
+   "page": 103,
+   "heading": "Caltrops, Fervious",
+   "text": "The caltrop is a small, four-pointed spike, left on the ground for intended targets to step upon. Fervious caltrops are often coated in the venom of the feared Fervious serpent. Should the target step on the caltrops, they face a prolonged and agonising death unless anti-venom is nearby. Caltrops are sold in quantities enough to blanket a two metre by two metre area. Anyone walking on Fervious caltrops without at least 1 Armour Point on their feet counts as being hit by a weapon with the Toxic special quality. In addition, those walking across caltrops must succeed on a Difficult (–10) Agility Test. A success halves movement, while a failed Test quarters movement. The reduced speed lasts until the victim receives medical treatment.",
+   "chars": 741,
+   "categories": []
+  },
+  {
+   "table": 3,
+   "row": 2,
+   "name": "Capsican Trap",
+   "kind": "gear",
+   "table_page": 105,
+   "section": null,
+   "match": "contained",
+   "chapter": 3,
+   "page": 103,
+   "heading": "Monrassan Capsican Trap",
+   "text": "Used on the feral world of Monrass to break up the masses of soldiers used in the battles between its rival empires, these primitive land mines are surprisingly effective devices. Simply made from fragile clay pots and filled with a mixture of spinethorns, lamp oil and spay-burner grubs (an indigenous insect filled with a pyretic acid), the mines are placed in a shallowdug hole and covered with a thin layer of earth. When stood upon, the pot breaks causing the victim to be gouged by the spine-thorns and rupturing the spay-burner’s bloated bodies, causing severe and painful acid burns, and igniting their clothing with sticky, burning ichor. Feral regiments raised for the Imperial Guard from Monrass have taken this weapon with them, even going so far as to take breeding nests of burner grubs with them on campaign, much to their Munitorum quartermasters’ dismay. Fedrid’s impenetrable jungles are home to many dangerous and exotic beasts that lure off-world hunters to risk life and limb on this death world. Those who dare descend through its humid atmosphere find a hostile planet seething in an eternal battle of predator and prey, where even the herbivores are aggressive, attacking with the slightest provocation. The dangers are legion, ranging from the tiny but insidious flesh boring rot worms, to lurking pit-biles hiding beneath the loam with snapping jaws like mantraps, to thorn-back reptiles the size of Imperial Guard battle tanks. Of the varied predators haunting the emerald jungles, the “tree-jumpers” are the best known. Six-limbed mantids the size of an adult man, they have massive slicing claws on the end of each appendage and clusters of compound eyes that keep them appraised of approaching prey. They dwell in the high canopy, leaping from tree to tree, ceaselessly hunting for their next meal. When they spot a likely victim, they silently drop from above, claws splayed, to land on the back of the unfortunate creature. They bite and slash, shredding flesh and rapidly devouring their meals before the spilt blood attracts the attention of larger beasts. While most tree-jumpers are solitary, packs of these horrors are not unknown and entire expeditions have been slaughtered by these savage beasts, particularly if their breeding nests are disturbed by the unwary explorer. Of all of the monstrous creatures great and small, none are so fabled or so prized as a trophy as the Sa’vak; or the “black death” as it is also known, perhaps the greatest horror of Fedrid. The undisputed masters of the jungle, they are massive creatures, growing up to tens of metres in length. Capable of standing dormant and utterly indistinguishable from dead or petrified tree-boughs until their prey draws close, then their fibrous carapace opens up to reveal dozens of saw-toothed tendrils, poisoned barbs and vast beaked jaws proven to be able to slice a carapace-armoured man in half. Phenomenally fast for its size and all but imposable to kill, the Sa’vak is Fedrid’s most highly sought prize, but one that has lured innumerable would-be hunters to their death. Perhaps the most dangerous of predators on Fedrid, ironically of course, are human. Whether the well-armed expeditions of the jaded Scintillan nobility or the dark-eyed feral natives who serve as their guides, when they pass beyond the high compound walls of their hunting lodges, the only thing that attracts mankind to Fedrid is the scent of the kill. Anyone stepping on a Capsican Trap must make a Difficult (–10) Agility Test. Failure indicates that they have set it off, causing 1D10 E Damage to their legs. A second, Challenging (+0), Agility Test determines if the victim has also caught on fire.",
+   "chars": 3689,
+   "issues": [
+    "very long description: may have run into following text"
+   ],
+   "categories": []
+  },
+  {
+   "table": 3,
+   "row": 3,
+   "name": "Feral Healer’s Kit",
+   "kind": "gear",
+   "table_page": 105,
+   "section": null,
+   "match": "exact",
+   "chapter": 3,
+   "page": 104,
+   "heading": "Feral Healer’s Kit",
+   "text": "On feral worlds, healers rely upon herbs, poultices and other primitive methods to tend to their patients. A typical kit will contain the following: seep moss to staunch bleeding, stitchticks to close wounds, sleep bark to numb pain, splints and soft leather bandages, bone tweezers and flint knife, and a heavy cosh for untreatable cases.",
+   "chars": 339,
+   "categories": []
+  },
+  {
+   "table": 3,
+   "row": 4,
+   "name": "Feudal Healer’s Kit",
+   "kind": "gear",
+   "table_page": 105,
+   "section": null,
+   "match": "exact",
+   "chapter": 3,
+   "page": 104,
+   "heading": "Feudal Healer’s Kit",
+   "text": "On feudal worlds, there is usually a modicum of medical theory and surgical techniques, often taught by secretive guilds or academic schools. Occasionally there are folk practitioners using ancient wisdom and common sense, however, most of these are usually burnt as witches. A typical healer’s kit would contains the following items: leeches to staunch bleeding, needle and thread to close wounds, alchemical tincture to numb pain, cloth bandages, splints and plaster, metal scalpel, probes, clamps and pliers, saw for amputations and a stout leather apron to stop the stains.",
+   "chars": 577,
+   "categories": []
+  },
+  {
+   "table": 3,
+   "row": 5,
+   "name": "Glo-slug of Dusk",
+   "kind": "gear",
+   "table_page": 105,
+   "section": null,
+   "match": "contained",
+   "chapter": 3,
+   "page": 104,
+   "heading": "Glo-slugs of Dusk",
+   "text": "In the foetid swamps of Dusk swim the glo-slugs, brown and black gastropods of an unremarkable nature. Like much of Dusk’s native fauna, the slugs are carnivorous and spend their lives searching for dead creatures to slime over and digest. However, when removed from the water, the slug’s skin emanates a phosphorous white glow. Placing two or more slugs together dramatically increases the illumination. The inhabitants of Dusk place three or four slugs together in a jar to give off a very bright light to help them illuminate the marshy hunting grounds. Each slug illuminates a one metre radius area. The light from multiple glo-slugs is cumulative, so two will shed light out to two metre s, three to three metres, and so on. This natural light source can prove useful in numerous situations where there is no power or where null-fields have been installed, preventing torches and other illuminating devices from working.",
+   "chars": 925,
+   "categories": []
+  },
+  {
+   "table": 3,
+   "row": 6,
+   "name": "Hunting Musk",
+   "kind": "gear",
+   "table_page": 105,
+   "section": null,
+   "match": "exact",
+   "chapter": 3,
+   "page": 104,
+   "heading": "Hunting Musk",
+   "text": "Tribal hunters are all too aware of the acute senses of their prey. Accordingly, many smear themselves with stench-laden pastes to disguise their natural body odour. Made from all manner of foulness (on which it is best not to dwell), nevertheless, such pastes are a useful tool. Creatures that rely on smell to detect their prey take a –20 penalty on Perception Tests made to detect characters wearing hunting musk. An application of hunting musk lasts for 1d10 hours.",
+   "chars": 469,
+   "categories": []
+  },
+  {
+   "table": 3,
+   "row": 7,
+   "name": "Kill Stick",
+   "kind": "gear",
+   "table_page": 105,
+   "section": null,
+   "match": "contained",
+   "chapter": 3,
+   "page": 104,
+   "heading": "Kill Sticks, Volonx",
+   "text": "Volonx kill sticks are used in booby traps and consist of a sharpened stick made from bamboo or mono-plastics. They work best when employed in groups, often based within a hidden pit or trench. Anyone stepping into an area of kill sticks must succeed on an Agility Test or take 1d10+2 R points of Damage.",
+   "chars": 304,
+   "categories": []
+  },
+  {
+   "table": 3,
+   "row": 8,
+   "name": "Powder Bomb",
+   "kind": "gear",
+   "table_page": 105,
+   "section": null,
+   "match": "contained",
+   "chapter": 3,
+   "page": 104,
+   "heading": "Powder Bombs, Fervious",
+   "text": "Created by the death cults of Fervious, an ignited powder bomb unleashes a white powder throughout a 30-metre radius. The powder reduces visibility and the pollens used to make the powder are toxic to humans. Inhaling the powder is rarely lethal. However, it will inflame the eyes, nose and throat, and induces serious nausea, all of which takes a good few hours to clear. The cloud of powder disperses at a rate appropriate to the environmental conditions. A strong wind clears the area in 1 Round. Indoors, the powder settles after 2d10 Rounds. Powder bombs are Thrown weapons with a Range of 10m and have the Smoke quality. Those caught within the blast must Test Toughness or gain one level of Fatigue.",
+   "chars": 706,
+   "categories": []
+  },
+  {
+   "table": 3,
+   "row": 9,
+   "name": "Skeleton Key",
+   "kind": "gear",
+   "table_page": 105,
+   "section": null,
+   "match": "plural",
+   "chapter": 3,
+   "page": 104,
+   "heading": "Skeleton Keys",
+   "text": "On feudal worlds, the locks of many castles (and sometimes whole towns) have been designed so that one master key, known as the skeleton key, can open them. Given that most primitive locks operate on the same basic mechanism, those who wish easy ingress often keep a collection of such keys on hand.",
+   "chars": 299,
+   "categories": []
+  },
+  {
+   "table": 3,
+   "row": 10,
+   "name": "Skem Net",
+   "kind": "gear",
+   "table_page": 105,
+   "section": null,
+   "match": "contained",
+   "chapter": 3,
+   "page": 104,
+   "heading": "Skem Net, Volonx",
+   "text": "A skem net is made from strips of plant stem harvested from the poisonous skem plant. A typical net is usually six metres square. The stem of the skem plant is notoriously hardy and so the net can actually be packed up quite tight, to about the size of a man’s balled fist. On Volonx, hunters launch the net with the aid of an arrow. The net is coated in skem poison that causes anyone unfortunate enough to be caught in it to be sent into anaphylactic shock unless the antidote is administered within ten minutes. This also means that the owner of the net must always use gloves and avoid skin contact when repacking it. Use the Toxic and Snare rules when the net is deployed.",
+   "chars": 677,
+   "categories": []
+  },
+  {
+   "table": 3,
+   "row": 11,
+   "name": "Sleep Dust†",
+   "kind": "gear",
+   "table_page": 105,
+   "section": null,
+   "match": "contained",
+   "chapter": 3,
+   "page": 104,
+   "heading": "Sleep Dust, Zillman’s Domain",
+   "text": "Harvested on Zillman’s Domain, the apothecaries found that crushing the seeds of an innocuous red and black flowered plant created a potent soporific powder. Inhaling the dust would drop a full-grown human in a matter of minutes and allow them to sleep dreamlessly for hours. Apart from feeling slightly drowsy for another couple hours afterwards, there are no other short- or long-term effects. The powder is tasteless and is often administered by being stirred into food. Inhaling or ingesting sleep dust forces a character to make a Difficult (–10) Toughness Test or 1d10 minutes later fall into a deep sleep for 1d5–TB hours.",
+   "chars": 629,
+   "categories": []
+  },
+  {
+   "table": 3,
+   "row": 12,
+   "name": "Smoke Flare†",
+   "kind": "gear",
+   "table_page": 105,
+   "section": null,
+   "match": "contained",
+   "chapter": 3,
+   "page": 105,
+   "heading": "Smoke Flares, Fedrid",
+   "text": "Fedrid smoke flares are made from the hollowed-out spines of a native cactus-like plant. The spines are filled with white cotton that, when lit, gives off a high yield of thick black, acrid smoke over an area of up to 40 metres. The smoke disperses at a rate appropriate to the environmental conditions. A strong wind clears the area in 1d5 Rounds; indoors, the smoke clears after 2d10 minutes.",
+   "chars": 394,
+   "categories": []
+  },
+  {
+   "table": 3,
+   "row": 13,
+   "name": "Soul Mask",
+   "kind": "gear",
+   "table_page": 105,
+   "section": null,
+   "match": "contained",
+   "chapter": 3,
+   "page": 105,
+   "heading": "Fedrid Soul Mask",
+   "text": "These ornate, bizarre and often frightening masks are employed by the native hunters of Fedrid as a sinister form of defence. Soaked in the blood of beasts (and some say ritually murdered rivals), these outsized masks are worn on the back with the common belief that the trapped soul within will flinch with anticipation if danger stalks up behind the wearer. Unsurprisingly these macabre items of “primitive art” grace the walls of many a private study on Scintilla and elsewhere and fetch high prices. The stories of strange hauntings, bloody histories and native curses clinging to such masks only adds to the frisson of owning one for some.",
+   "chars": 644,
+   "categories": []
+  },
+  {
+   "table": 3,
+   "row": 14,
+   "name": "Sour Mud†",
+   "kind": "gear",
+   "table_page": 105,
+   "section": null,
+   "match": "contained",
+   "chapter": 3,
+   "page": 105,
+   "heading": "Sour Mud, Endrite",
+   "text": "The substance known as sour mud is found on the beds of dormant tar pits on the feral world Endrite. It is used by shamans and witch doctors for healing and can be used in poultices, placed directly onto a wound to staunch bleeding or even diluted with hot water and ingested to reduce fevers— although it is said to taste foul! Studies show the putty-like substance is rich in minerals and contains strong anti-bacterial agents. Rumours abound of an interested corporation wishing to build a large industrial complex on the tar pits to harvest and export the substance off-world. A medic using sour mud gains a +10 bonus on Medicae Tests when treating diseases and fevers and may use the substance to stop Blood Loss as a Full Action.",
+   "chars": 735,
+   "categories": []
+  },
+  {
+   "table": 3,
+   "row": 15,
+   "name": "Spark Rocks (2)",
+   "kind": "gear",
+   "table_page": 105,
+   "section": null,
+   "match": "contained",
+   "chapter": 3,
+   "page": 105,
+   "heading": "Spark Rocks",
+   "text": "Spark rocks are small white crystals that work like flint and steel. Striking the rocks together creates sparks. Creating the sparks over tinder, such as animal hair, wood shavings or dried dung, makes a flame that can be nursed into a campfire or used to light a torch. Spark rocks can even be used when wet. It is best not to store the rocks together as even the slightest contract can produce sparks. Inexperienced users have been known to set their packs alight by keeping two or more spark rocks in the same bag.",
+   "chars": 517,
+   "categories": []
+  },
+  {
+   "table": 3,
+   "row": 16,
+   "name": "Spine Pick",
+   "kind": "gear",
+   "table_page": 105,
+   "section": null,
+   "match": "contained",
+   "chapter": 3,
+   "page": 105,
+   "heading": "Spine Pick, Faldon Kise",
+   "text": "Spine picks are useful tools created from the tough spikes that protrude from the hide of the Gar-keeler, a giant porcupine-like creature that inhabits the jungles of the frontier world Faldon Kise in the Malfian sub-sector. Once the creature is slaughtered and its spines removed, the base of the spines are bevelled into a crude handle, leaving the sharp spike tip in place. The pick can be used as a basic, improvised weapon. However, its primary role is that of a climbing aid. A spine pick grants a +10 bonus on all Climb Tests.",
+   "chars": 533,
+   "categories": []
+  },
+  {
+   "table": 3,
+   "row": 17,
+   "name": "Stink Bomb",
+   "kind": "gear",
+   "table_page": 105,
+   "section": null,
+   "match": "plural",
+   "chapter": 3,
+   "page": 105,
+   "heading": "Stink Bombs",
+   "text": "These are used on a variety of primitive worlds, although the most renowned are those from the planet of Munsk. Created by collecting the faeces of a large worm-like creature, the excrement is then mixed with virulent pollen from the yellowpetalled plant known locally as the “dung-bloom” for its distinctive odour. The mixture is then balled up and encased in a dried mud shell. Once the fragile mud-shell is cracked an intolerable stench is released (an eight metre diameter per bomb). Most humans will not be able to stand the odour and must vacate the area or experience severe nausea and even loss of consciousness if they suffer prolonged exposure. Anyone exposed to a stink bomb must succeed on a Toughness Test each Round or gain one level of Fatigue.",
+   "chars": 759,
+   "categories": []
+  },
+  {
+   "table": 3,
+   "row": 18,
+   "name": "Syckle Oil",
+   "kind": "gear",
+   "table_page": 105,
+   "section": null,
+   "match": "contained",
+   "chapter": 3,
+   "page": 105,
+   "heading": "Syckle Oil, Tygress V",
+   "text": "Made from linn seeds found only on the feral world of Tygress V, syckle oil can be used on any metal blade. The oil coats the blade giving it a bright sheen and making the metal all but frictionless. It will also prevent rust and tarnishing. Weaponsmiths use the oil on simple mechanisms, such as flintlock triggers, to prevent them jamming. Applying syckle oil to a bladed melee weapon or primitive firearm allows the user to re-roll any failed Test that would result in it being broken or Jammed. An application of the oil lasts for 1d10+4 attacks with the weapon or 12 hours, whichever comes first.",
+   "chars": 601,
+   "categories": []
+  },
+  {
+   "table": 4,
+   "row": 0,
+   "name": "Belly-Churn†",
+   "kind": "gear",
+   "table_page": 107,
+   "section": null,
+   "match": "exact",
+   "chapter": 3,
+   "page": 106,
+   "heading": "Belly-churn",
+   "text": "Popular with nomadic peoples, the belly-churn is an animal stomach filled with milk, sewn shut and then flung over the side of a riding beast to slowly curdle. The resulting cheese is regarded as a delicacy and also keeps “fresh” a remarkably long time, making it the ideal ration for a lengthy journey.",
+   "chars": 303,
+   "categories": []
+  },
+  {
+   "table": 4,
+   "row": 1,
+   "name": "Spirit Tonic†",
+   "kind": "gear",
+   "table_page": 107,
+   "section": null,
+   "match": "contained",
+   "chapter": 3,
+   "page": 106,
+   "heading": "Spirit Tonic, Munsk",
+   "text": "Originating from the planet of Munsk in the Josian Reach, spirit tonic is an alcoholic brew produced mainly on the northern continent. Its ingredients are not wildly known, though, there are rumours that the corpses of the small rodents dominating that area of the planet may be the primary ingredient, however, such whispers have yet to be proven. Regardless, steed tonic is infamous for its wretched flavour, inspiring many theories about just what exactly is in it. Known to its detractors as “coward juice”, consuming a measure of this foul fluid inspires a degree of “courage” to the imbiber. The natives of Munsk believe a swig can dull the pangs of fear and thus nearly all warriors drink the fluid before hunting, waging war or confronting their spouse. This vile concoction conceals a powerful narcotic poison, once ingested it grants a +10 bonus on all Fear Tests made for the next 1d5 hours. However, it impairs judgment, inflicting a –10 penalty on all Intelligence based Tests during this period. This substance is also addictive and more than capable of inflicting permanent brain damage in a frequent user.",
+   "chars": 1121,
+   "categories": []
+  },
+  {
+   "table": 4,
+   "row": 2,
+   "name": "Styger Milk",
+   "kind": "gear",
+   "table_page": 107,
+   "section": null,
+   "match": "contained",
+   "chapter": 3,
+   "page": 106,
+   "heading": "Styger Milk, Fervious",
+   "text": "The Styger is a beast of burden found on Fervious. Shortly after a Styger gives birth to a whelp, it produces a viscous fluid on which its young feeds. So thick is this vile substance that when a human consumes it, the milk coats the throat, windpipe and stomach for up to a day after being ingested. As well as being full of nutrients and proteins, the people of Fervious have found that the milk engenders resilience to poisons and toxins. The Styger milk is so effective at neutralizing toxins that all Fervious’s nobles, as a matter of course, drink it before eating. This has led to substantial trade for Styger dairy farmers who, before the discovery of the milk’s benefits, were nothing more than just peasants. Now the dairy farmers have grown rich and powerful in their own right, fighting amongst themselves in the hopes of gaining a monopoly. Anyone who drinks a dose of Styger milk gains a +20 Resistance to ingested poisons. The effects of Styger milk last for 1d5 hours, however, its long-term effects can be unpleasant, and aside from degrading the user’s sense of taste, every time it is used the drinker must take a Challenging (+0) Toughness Test or suffer 1 point of permanent Toughness Damage.",
+   "chars": 1213,
+   "categories": []
+  },
+  {
+   "table": 5,
+   "row": 0,
+   "name": "Guard",
+   "kind": "gear",
+   "table_page": 107,
+   "section": null,
+   "match": "exact",
+   "chapter": 3,
+   "page": 107,
+   "heading": "Guard",
+   "text": "Hired muscle can guard a camp, an object or even your very life if sufficiently motivated. The price of a guard can vary greatly (at the GMs discretion) depending on their ability and disposition.",
+   "chars": 196,
+   "categories": []
+  },
+  {
+   "table": 5,
+   "row": 1,
+   "name": "Guide",
+   "kind": "gear",
+   "table_page": 107,
+   "section": null,
+   "match": "exact",
+   "chapter": 3,
+   "page": 107,
+   "heading": "Guide",
+   "text": "Whether a cunning huntsman, streetwise link-boy or turncoat tribesman, a guide is invaluable in navigating the foetid forests of a feral world or the narrow streets of a feudal city.",
+   "chars": 182,
+   "categories": []
+  },
+  {
+   "table": 5,
+   "row": 2,
+   "name": "Medicae, Feral",
+   "kind": "gear",
+   "table_page": 107,
+   "section": null,
+   "match": "contained",
+   "chapter": 3,
+   "page": 107,
+   "heading": "Medicae (Feral)",
+   "text": "Using a mixture of faith, luck and herbal remedies, a feral world healer is often the shaman of the local tribe, or else an experienced mother who knows all manner of folk cures. Smoke, prayer, insects and strange fungi are common components of feral world medicine.",
+   "chars": 266,
+   "categories": []
+  },
+  {
+   "table": 5,
+   "row": 3,
+   "name": "Medicae, Feudal",
+   "kind": "gear",
+   "table_page": 107,
+   "section": null,
+   "match": "contained",
+   "chapter": 3,
+   "page": 107,
+   "heading": "Medicae (Feudal)",
+   "text": "Equipped with tools such as scalpels, pliers and leeches, a doctor from a feudal world can heal a character with but an average amount of mummery, unpleasant cures and guess work.",
+   "chars": 179,
+   "categories": []
+  },
+  {
+   "table": 5,
+   "row": 4,
+   "name": "Parasite Removal",
+   "kind": "gear",
+   "table_page": 107,
+   "section": null,
+   "match": "exact",
+   "chapter": 3,
+   "page": 107,
+   "heading": "Parasite Removal",
+   "text": "Whether it’s a flea-ridden feudal king or a worm-raddled forest warrior, sooner or later, people on primitive worlds need their parasites removed. Treatments can vary a great deal and may include mysterious methods such as smoke baths, sand scrubs, lice combs, purgatives and other less savoury practices.",
+   "chars": 305,
+   "categories": []
+  },
+  {
+   "table": 5,
+   "row": 5,
+   "name": "Porter",
+   "kind": "gear",
+   "table_page": 107,
+   "section": null,
+   "match": "plural",
+   "chapter": 3,
+   "page": 107,
+   "heading": "Porters",
+   "text": "Hired from the local populace, often for little more than the price of a meal, porters can carry an unfeasibly large amount of goods and equipment upon their shoulders.",
+   "chars": 168,
+   "categories": []
+  },
+  {
+   "table": 5,
+   "row": 6,
+   "name": "Trophy Maker",
+   "kind": "gear",
+   "table_page": 107,
+   "section": null,
+   "match": "exact",
+   "chapter": 3,
+   "page": 107,
+   "heading": "Trophy Maker",
+   "text": "On many primitive worlds, the inhabitants take trophies from notable kills, dead relatives or defeated enemies. A visit to the trophy maker sees the object properly preserved for display. From shrunken heads to bleached bones and stuffed animals, all sorts of keepsakes can be made.",
+   "chars": 282,
+   "categories": []
+  },
+  {
+   "table": 6,
+   "row": 0,
    "name": "Angelus",
    "kind": "weapon-ranged",
    "table_page": 121,
@@ -471,7 +1014,7 @@
    "categories": []
   },
   {
-   "table": 2,
+   "table": 6,
    "row": 1,
    "name": "Mauler",
    "kind": "weapon-ranged",
@@ -486,7 +1029,7 @@
    "categories": []
   },
   {
-   "table": 2,
+   "table": 6,
    "row": 2,
    "name": "Spitfire",
    "kind": "weapon-ranged",
@@ -501,7 +1044,7 @@
    "categories": []
   },
   {
-   "table": 3,
+   "table": 7,
    "row": 0,
    "name": "Aegis-Redback",
    "kind": "weapon-ranged",
@@ -516,7 +1059,7 @@
    "categories": []
   },
   {
-   "table": 3,
+   "table": 7,
    "row": 1,
    "name": "Galvian Needler",
    "kind": "weapon-ranged",
@@ -531,7 +1074,7 @@
    "categories": []
   },
   {
-   "table": 3,
+   "table": 7,
    "row": 2,
    "name": "Hypo Pistol",
    "kind": "weapon-ranged",
@@ -546,7 +1089,7 @@
    "categories": []
   },
   {
-   "table": 3,
+   "table": 7,
    "row": 3,
    "name": "Widower",
    "kind": "weapon-ranged",
@@ -561,7 +1104,7 @@
    "categories": []
   },
   {
-   "table": 4,
+   "table": 8,
    "row": 0,
    "name": "Destroyer",
    "kind": "weapon-ranged",
@@ -576,7 +1119,7 @@
    "categories": []
   },
   {
-   "table": 4,
+   "table": 8,
    "row": 1,
    "name": "Gas Torch",
    "kind": "weapon-ranged",
@@ -591,7 +1134,7 @@
    "categories": []
   },
   {
-   "table": 4,
+   "table": 8,
    "row": 2,
    "name": "Tox Spray",
    "kind": "weapon-ranged",
@@ -606,7 +1149,7 @@
    "categories": []
   },
   {
-   "table": 5,
+   "table": 9,
    "row": 0,
    "name": "Civitas",
    "kind": "weapon-ranged",
@@ -621,7 +1164,7 @@
    "categories": []
   },
   {
-   "table": 5,
+   "table": 9,
    "row": 1,
    "name": "Death Light",
    "kind": "weapon-ranged",
@@ -636,7 +1179,7 @@
    "categories": []
   },
   {
-   "table": 5,
+   "table": 9,
    "row": 2,
    "name": "Drusus Prime",
    "kind": "weapon-ranged",
@@ -651,7 +1194,7 @@
    "categories": []
   },
   {
-   "table": 5,
+   "table": 9,
    "row": 3,
    "name": "Duelling Las",
    "kind": "weapon-ranged",
@@ -666,7 +1209,7 @@
    "categories": []
   },
   {
-   "table": 5,
+   "table": 9,
    "row": 4,
    "name": "Minerva-Aegis",
    "kind": "weapon-ranged",
@@ -681,7 +1224,7 @@
    "categories": []
   },
   {
-   "table": 5,
+   "table": 9,
    "row": 5,
    "name": "Palantine",
    "kind": "weapon-ranged",
@@ -696,7 +1239,7 @@
    "categories": []
   },
   {
-   "table": 5,
+   "table": 9,
    "row": 6,
    "name": "Series-S Venom",
    "kind": "weapon-ranged",
@@ -711,7 +1254,7 @@
    "categories": []
   },
   {
-   "table": 5,
+   "table": 9,
    "row": 7,
    "name": "Steel Burner",
    "kind": "weapon-ranged",
@@ -726,7 +1269,7 @@
    "categories": []
   },
   {
-   "table": 6,
+   "table": 10,
    "row": 0,
    "name": "Gorge GL",
    "kind": "weapon-ranged",
@@ -746,7 +1289,7 @@
    "category_text": "Gorge Pattern Grenade Launcher Class: Basic (Launcher) The Gorge is a simply made, single shot break-open grenade launcher. Its simplicity does not diminish its effectiveness, though, and it is also relatively compact and very reliable, facts that make it one of the most widely used squad support weapons carried by enforcers, mercenaries and PDF troopers. Thanks to its widespread availability on the black market, the Gorge is also one of the most common ways for recidivists and rebel groups to obtain weapons for insurgencies and attacks."
   },
   {
-   "table": 7,
+   "table": 11,
    "row": 0,
    "name": "Melta-Cutter",
    "kind": "weapon-ranged",
@@ -761,7 +1304,7 @@
    "categories": []
   },
   {
-   "table": 8,
+   "table": 12,
    "row": 0,
    "name": "Drive Nailer",
    "kind": "weapon-ranged",
@@ -781,7 +1324,7 @@
    "category_text": "Drive Nailer Class: Basic (Primitive) One of the first weapons to appear in the hands of heretics in a hive uprising, the drive nailer is simply a high-power nail or rivetdriving gun of the type common to the millions who toil in hive construction and reclamation crews across the Imperium. With its power setting turned up to maximum and its safety features disabled, the drive nailer can make a messy but effective weapon."
   },
   {
-   "table": 8,
+   "table": 12,
    "row": 1,
    "name": "Impaler",
    "kind": "weapon-ranged",
@@ -796,7 +1339,7 @@
    "categories": []
   },
   {
-   "table": 8,
+   "table": 12,
    "row": 2,
    "name": "Scrap Cannon",
    "kind": "weapon-ranged",
@@ -811,7 +1354,7 @@
    "categories": []
   },
   {
-   "table": 9,
+   "table": 13,
    "row": 0,
    "name": "Armageddon",
    "kind": "weapon-ranged",
@@ -826,7 +1369,7 @@
    "categories": []
   },
   {
-   "table": 9,
+   "table": 13,
    "row": 1,
    "name": "Armsman-10",
    "kind": "weapon-ranged",
@@ -841,7 +1384,7 @@
    "categories": []
   },
   {
-   "table": 9,
+   "table": 13,
    "row": 2,
    "name": "Blackhammer",
    "kind": "weapon-ranged",
@@ -856,7 +1399,7 @@
    "categories": []
   },
   {
-   "table": 9,
+   "table": 13,
    "row": 3,
    "name": "Carnodon",
    "kind": "weapon-ranged",
@@ -871,7 +1414,7 @@
    "categories": []
   },
   {
-   "table": 9,
+   "table": 13,
    "row": 4,
    "name": "VI Crank Cannon",
    "kind": "weapon-ranged",
@@ -886,7 +1429,7 @@
    "categories": []
   },
   {
-   "table": 9,
+   "table": 13,
    "row": 5,
    "name": "Creed-9",
    "kind": "weapon-ranged",
@@ -901,7 +1444,7 @@
    "categories": []
   },
   {
-   "table": 9,
+   "table": 13,
    "row": 6,
    "name": "Encarmine",
    "kind": "weapon-ranged",
@@ -916,7 +1459,7 @@
    "categories": []
   },
   {
-   "table": 9,
+   "table": 13,
    "row": 7,
    "name": "Fate Bringer",
    "kind": "weapon-ranged",
@@ -931,7 +1474,7 @@
    "categories": []
   },
   {
-   "table": 9,
+   "table": 13,
    "row": 8,
    "name": "Flametongue",
    "kind": "weapon-ranged",
@@ -946,7 +1489,7 @@
    "categories": []
   },
   {
-   "table": 9,
+   "table": 13,
    "row": 9,
    "name": "Hack Shotgun",
    "kind": "weapon-ranged",
@@ -961,7 +1504,7 @@
    "categories": []
   },
   {
-   "table": 9,
+   "table": 13,
    "row": 10,
    "name": "Hecuter",
    "kind": "weapon-ranged",
@@ -976,7 +1519,7 @@
    "categories": []
   },
   {
-   "table": 9,
+   "table": 13,
    "row": 11,
    "name": "Mariette",
    "kind": "weapon-ranged",
@@ -991,7 +1534,7 @@
    "categories": []
   },
   {
-   "table": 9,
+   "table": 13,
    "row": 12,
    "name": "Mercy Killer",
    "kind": "weapon-ranged",
@@ -1006,7 +1549,7 @@
    "categories": []
   },
   {
-   "table": 9,
+   "table": 13,
    "row": 13,
    "name": "Meat Hammer",
    "kind": "weapon-ranged",
@@ -1021,7 +1564,7 @@
    "categories": []
   },
   {
-   "table": 9,
+   "table": 13,
    "row": 14,
    "name": "Nomad",
    "kind": "weapon-ranged",
@@ -1036,7 +1579,7 @@
    "categories": []
   },
   {
-   "table": 9,
+   "table": 13,
    "row": 15,
    "name": "Phobos Stubber",
    "kind": "weapon-ranged",
@@ -1051,7 +1594,7 @@
    "categories": []
   },
   {
-   "table": 9,
+   "table": 13,
    "row": 16,
    "name": "Puritan-14",
    "kind": "weapon-ranged",
@@ -1066,7 +1609,7 @@
    "categories": []
   },
   {
-   "table": 9,
+   "table": 13,
    "row": 17,
    "name": "Puritan-14 (Shotgun)",
    "kind": "weapon-ranged",
@@ -1081,7 +1624,7 @@
    "categories": []
   },
   {
-   "table": 9,
+   "table": 13,
    "row": 18,
    "name": "Ripper Clip",
    "kind": "weapon-ranged",
@@ -1096,25 +1639,22 @@
    "categories": []
   },
   {
-   "table": 9,
+   "table": 13,
    "row": 19,
    "name": "Salvation",
    "kind": "weapon-ranged",
    "table_page": 122,
    "section": "SP Weapons",
-   "match": "exact",
+   "match": "contained",
    "chapter": 4,
-   "page": 128,
-   "heading": "Salvation",
-   "text": "Auger",
-   "chars": 5,
-   "issues": [
-    "very short description"
-   ],
+   "page": 119,
+   "heading": "Sulymann Holdout “Salvation” Auto",
+   "text": "Class: Pistol (SP) An extremely compact handgun, (small enough to fit comfortably in a waistcoat pocket or lady’s purse), the Salvation is designed as a personal defence item for merchants, adepts and affluent citizens untrained in weapons as the pistol is entirely self-contained and very easy to use. Intended only for use in emergencies, the Salvation’s internal magazine rounds cannot actually be reloaded without partly dismantling the pistol first, giving it a reputation as little more than a “disposable toy”.",
+   "chars": 517,
    "categories": []
   },
   {
-   "table": 9,
+   "table": 13,
    "row": 20,
    "name": "Scalptaker",
    "kind": "weapon-ranged",
@@ -1129,7 +1669,7 @@
    "categories": []
   },
   {
-   "table": 9,
+   "table": 13,
    "row": 21,
    "name": "Slayer",
    "kind": "weapon-ranged",
@@ -1144,7 +1684,7 @@
    "categories": []
   },
   {
-   "table": 9,
+   "table": 13,
    "row": 22,
    "name": "Spectre",
    "kind": "weapon-ranged",
@@ -1159,7 +1699,7 @@
    "categories": []
   },
   {
-   "table": 9,
+   "table": 13,
    "row": 23,
    "name": "Spectre (Shotgun)",
    "kind": "weapon-ranged",
@@ -1174,7 +1714,7 @@
    "categories": []
   },
   {
-   "table": 9,
+   "table": 13,
    "row": 24,
    "name": "Steadholder",
    "kind": "weapon-ranged",
@@ -1189,7 +1729,7 @@
    "categories": []
   },
   {
-   "table": 9,
+   "table": 13,
    "row": 25,
    "name": "Stormchild",
    "kind": "weapon-ranged",
@@ -1204,7 +1744,7 @@
    "categories": []
   },
   {
-   "table": 9,
+   "table": 13,
    "row": 26,
    "name": "Talon Mark III",
    "kind": "weapon-ranged",
@@ -1219,7 +1759,7 @@
    "categories": []
   },
   {
-   "table": 9,
+   "table": 13,
    "row": 27,
    "name": "54 Tranter",
    "kind": "weapon-ranged",
@@ -1234,7 +1774,7 @@
    "categories": []
   },
   {
-   "table": 10,
+   "table": 14,
    "row": 0,
    "name": "Choke Gas",
    "kind": "weapon-ranged",
@@ -1249,7 +1789,7 @@
    "categories": []
   },
   {
-   "table": 11,
+   "table": 15,
    "row": 0,
    "name": "Chain Knife",
    "kind": "weapon-thrown-or-grenade",
@@ -1264,7 +1804,7 @@
    "categories": []
   },
   {
-   "table": 12,
+   "table": 16,
    "row": 0,
    "name": "Serpentine",
    "kind": "weapon-thrown-or-grenade",
@@ -1279,7 +1819,7 @@
    "categories": []
   },
   {
-   "table": 13,
+   "table": 17,
    "row": 0,
    "name": "Bolo Knife",
    "kind": "weapon-thrown-or-grenade",
@@ -1294,7 +1834,7 @@
    "categories": []
   },
   {
-   "table": 13,
+   "table": 17,
    "row": 1,
    "name": "Devil’s Kiss",
    "kind": "weapon-thrown-or-grenade",
@@ -1309,7 +1849,7 @@
    "categories": []
   },
   {
-   "table": 13,
+   "table": 17,
    "row": 2,
    "name": "Emperor’s Whisper",
    "kind": "weapon-thrown-or-grenade",
@@ -1324,7 +1864,7 @@
    "categories": []
   },
   {
-   "table": 13,
+   "table": 17,
    "row": 3,
    "name": "Punisher Baton",
    "kind": "weapon-thrown-or-grenade",
@@ -1339,7 +1879,7 @@
    "categories": []
   },
   {
-   "table": 13,
+   "table": 17,
    "row": 4,
    "name": "Render",
    "kind": "weapon-thrown-or-grenade",
@@ -1354,7 +1894,7 @@
    "categories": []
   },
   {
-   "table": 13,
+   "table": 17,
    "row": 5,
    "name": "Sigilite",
    "kind": "weapon-thrown-or-grenade",
@@ -1369,7 +1909,487 @@
    "categories": []
   },
   {
-   "table": 14,
+   "table": 18,
+   "row": 0,
+   "name": "Hardened Body Glove",
+   "kind": "armour",
+   "table_page": 126,
+   "section": "Advanced Armour",
+   "match": "exact",
+   "chapter": 4,
+   "page": 126,
+   "heading": "Hardened Body Glove",
+   "text": "Intended as a covert form of personal armour, the hardened body glove comprises a form-fitting suit made up of a flexible mesh fibre material that tenses when struck to disperse the impact. Additionally, the suit is also reinforced with a micro-scale insert of hardened ceramic lamellar plating over vital areas. Wearable under other loose or specially tailored clothing, hardened body gloves are a common choice for elite troops engaged in covert operations, bodyguards and anyone who wishes to protect themselves without an overt show of doing so. For three times the listed cost, hardened body gloves can also be purchased with a sealable hood (covering the head) and inherent stealth features, making the wearer harder to detect with auspexes, IR vision and the like (imposing a –20 penalty on Tests to notice the wearer).",
+   "chars": 826,
+   "categories": []
+  },
+  {
+   "table": 18,
+   "row": 1,
+   "name": "Volcanis Shroud",
+   "kind": "armour",
+   "table_page": 126,
+   "section": "Advanced Armour",
+   "match": "exact",
+   "chapter": 4,
+   "page": 126,
+   "heading": "Volcanis Shroud",
+   "text": "The shroud is the common name for an integrated suit of heavy protective gear including a temperature-insulating under-suit and a heavy, hooded blast coat of polymer and ceramite-alloy weave. The shroud takes it name from the vast magma-fed forges of Volcanis deep beneath the surface of Mars, and has long been a staple of heavy industrial hives and forge world gear, not least in Magnagorsk on Fenksworld where it is the universal garb of the foundry guilders, though it finds equal use in the industrial vaults of Gunmetal City and Ambulon. The protection provided by the shroud is doubled against fire, acids and corrosives. Unfortunately, because of its substantial bulk, the shroud also imposes a –10 penalty on Agility Tests while worn. The suit also has a built-in rebreather and photo-visor.",
+   "chars": 800,
+   "categories": []
+  },
+  {
+   "table": 18,
+   "row": 2,
+   "name": "Magistratum Carapace",
+   "kind": "armour",
+   "table_page": 126,
+   "section": "Carapace Armour",
+   "match": "contained",
+   "chapter": 4,
+   "page": 127,
+   "heading": "Hax-Orthlack MKII Magistratum Combat Carapace",
+   "text": "Produced by Hax-Orthlack for the Lord Governor’s Magistratum enforcers, this suit of light articulated carapace is fully enclosed and features both a respirator and flash reactive eyepieces built into the helm. While most commonly encountered in the unforgiving grey-steel of the Scintilla Magistratum, Hax-Orthlack also produces this armour for the authorities of several other worlds in the sector, and a small number also find their way into the hands of the private retinues of powerful houses. The suit of armour also has a built-in respirator, commbead and photo-visor.",
+   "chars": 575,
+   "categories": []
+  },
+  {
+   "table": 18,
+   "row": 3,
+   "name": "Mirker’s Greaves",
+   "kind": "armour",
+   "table_page": 126,
+   "section": "Primitive Armour",
+   "match": "exact",
+   "chapter": 4,
+   "page": 126,
+   "heading": "Mirker’s Greaves",
+   "text": "These rather unusual forms of leg wear and boots are common in one form or another to the ill-fortuned (but often well-paid) men and women who are sent to hunt vermin and clear debris in the thousands upon thousands of kilometres of sewer and drainage systems that riddle a hive city. The blind, rancid things encountered in these sumps are usually more than capable of biting (or even burning) though most fabrics, and mirker’s greaves are usually reinforced with polyflex and metal plate, and often razored or studded for good measure. Although used in nearly every hive city to some extent, they are unsurprisingly widespread daily wear on Volg. The wearer can also kick with the same effect as if they were punching using knuckle dusters.",
+   "chars": 742,
+   "categories": []
+  },
+  {
+   "table": 19,
+   "row": 0,
+   "name": "Axe-Rake",
+   "kind": "gear",
+   "table_page": 128,
+   "section": null,
+   "match": "exact",
+   "chapter": 4,
+   "page": 127,
+   "heading": "Axe-Rake",
+   "text": "A heavy multi-purpose tool, common to hive smelteries, foundries and work crews. The axe-rake is taken almost universally to symbolise labour and the manual workforce of the hive in the Calixis Sector. The axe-rake is frequently rendered as an icon both in industrial architecture and guild livery on most hive worlds. The genuine article can also make for a handy weapon in skilled hands. The axe-rake grants a +10 bonus to Climb Tests, as well as on Tests made to force doors or locks open. It can also be used as a melee weapon, dealing 1d10+2 I or R Damage with the Primitive and Unbalanced qualities.",
+   "chars": 605,
+   "categories": []
+  },
+  {
+   "table": 19,
+   "row": 1,
+   "name": "Cognomen",
+   "kind": "gear",
+   "table_page": 128,
+   "section": null,
+   "match": "exact",
+   "chapter": 4,
+   "page": 127,
+   "heading": "Cognomen",
+   "text": "“Cognomen” is the official Administratum designation in the Calixis Sector for a hiver’s identity card. In a hive, it is one of the only viable means of tracking, taxing and identifying the citizenry. Cognomen are usually blank iron-grey, punched-metal squares (about the size and shape of a playing card) and designed to be read by data-slates and cogitator systems. The only feature on the face of a Cognomen is the symbol of the issuing hive, guild or Adepta whom the citizen serves. In some ways, ownership of a cognomen is frighteningly important: it represents the only legal proof of identity, a right to work and even to be fed and housed for the average mid-hiver. Its loss might genuinely mean starvation, abandonment, arrest or even being cast down into the underhive in the blind face of Imperial bureaucracy. There is, of course, a thriving trade in the theft and falsification of cognomen, the price for a “face” varies on the identity fabricated or stolen, and can range from a few gelt to thousands.",
+   "chars": 1015,
+   "categories": []
+  },
+  {
+   "table": 19,
+   "row": 2,
+   "name": "Forgery Kit",
+   "kind": "gear",
+   "table_page": 128,
+   "section": null,
+   "match": "exact",
+   "chapter": 4,
+   "page": 127,
+   "heading": "Forgery Kit",
+   "text": "This represents a catch-all category of tools and materials, from special parchment inks to task-dedicated codifiers intended to help the user forge or duplicate official documents, cognomen, passes and permits. Using this kit in conjunction with the relevant Skill (Trade (Copyist) or Tech-Use) grants a bonus to copy, forge or fabricate such items, depending on the quality of the materials involved and the difficulty of the task. The price shown is for a common quality kit that provides a +10 bonus. A Good Quality kit gives a +20 bonus, while a Best Quality kit provides a +30.",
+   "chars": 583,
+   "categories": []
+  },
+  {
+   "table": 19,
+   "row": 3,
+   "name": "Gloom Eyes",
+   "kind": "gear",
+   "table_page": 128,
+   "section": null,
+   "match": "contained",
+   "chapter": 4,
+   "page": 129,
+   "heading": "Volgite Gloom Eyes",
+   "text": "In the deepest regions of Volg, where light of any form rarely penetrates, the dripping, polluted waste occasionally forms strange amber-like deposits. Globular and glassy, these forms often glow with a strange luminescence that slowly changes and shifts in shade and colour. Rounded lumps, hacked from these deposits, are known as “gloom eyes” and are often carried bound into thongs around the necks of Volg gangers or mirk-stalkers as a form of charm. Though the light they shed is useful, the bearers of these curious objects believe that the eye’s glow changes to warn them of danger. Whether true or not, you need any edge you can get if you live in Volg and the belief is widely held. These items count as a superior charm (see page 146 in Dark Heresy) and they also shed light equivalent to that of a candle when uncovered. Characters from Volg that wear this charm gain a +10 bonus on Tests made to avoiding Pinning.",
+   "chars": 925,
+   "categories": []
+  },
+  {
+   "table": 19,
+   "row": 4,
+   "name": "Heretic’s Wake Deck",
+   "kind": "gear",
+   "table_page": 128,
+   "section": null,
+   "match": "exact",
+   "chapter": 4,
+   "page": 128,
+   "heading": "Heretic’s Wake Deck",
+   "text": "In the centuries since the sector’s founding, the Ministorum has been unstinting in their efforts to stamp-out the game of “Heretic’s Wake”, but with little success. The game is played with a deck of cards made from a twisted and debased version of the Emperor’s Tarot and to possess a set is a crime punishable by “having one’s fingers dipped in molten gold”—for the blasphemy of holding such lies and creations of wickedness. The images on each card are rumoured to have been designed by the heretic illuminator, Cassilda, and it is said that if the cards are drawn in a certain pattern, the player will find themselves granted a vision of a far greater game, or perhaps simply go mad. The potential consequences have not prevented Heretics’ Wake from spreading throughout the sector to the point where a game can be found in almost every dark recess.",
+   "chars": 853,
+   "categories": []
+  },
+  {
+   "table": 19,
+   "row": 5,
+   "name": "Holo Wafer",
+   "kind": "gear",
+   "table_page": 128,
+   "section": null,
+   "match": "plural",
+   "chapter": 4,
+   "page": 128,
+   "heading": "Holo Wafers",
+   "text": "Intended as fealty-badges, bargaining chips or signal-markers, holo wafers are small ceramic discs, each about as thick as a coin and no wider than a palm. Each is keyed to show a particular small holographic image when triggered. The devices have another, more sinister, use as so-called “death markers” or “kill claimers”. Holo wafers displaying images such as a winking skull, a weeping mother or a burning tower are de rigueur items in the Scintillian underworld, serving as “calling cards” for many assassins, gunsells and contracted blades who leave them on the corpses of their victims to enhance their mystique and their reputation.",
+   "chars": 640,
+   "categories": []
+  },
+  {
+   "table": 19,
+   "row": 6,
+   "name": "Mantle Shrine",
+   "kind": "gear",
+   "table_page": 128,
+   "section": null,
+   "match": "exact",
+   "chapter": 4,
+   "page": 128,
+   "heading": "Mantle-Shrine",
+   "text": "Common devotional items in the Calixis Sector, these small portable shrines take the form of a triptych wooden or flakboard box that can be closed into a case for carrying. Traditionally, mantle-shrines feature three hand-painted icons, the central being one of the aspects of the God- Emperor and at his right hand Saint Drusus, and at the left, an image or saint determined by the painter. The base unfolds to hold candles, an incense burner or a tack for votive papers. Most of these mantle-shrines are crafted in the pilgrim shantytowns of Hive Tarsus and exported by the Ecclesiarchy across the sector. One can find mantle-shrines even in the homes of the very poor on many worlds—indeed families often club together to buy them as wedding gifts. Many hive scummers, intent on robbery, also know that a locked mantle shrine is a favoured hiding place for many a poor stack-family’s few coins, if they dare desecrate it.",
+   "chars": 924,
+   "categories": []
+  },
+  {
+   "table": 19,
+   "row": 7,
+   "name": "Ocular Catechizer",
+   "kind": "gear",
+   "table_page": 128,
+   "section": null,
+   "match": "exact",
+   "chapter": 4,
+   "page": 128,
+   "heading": "Ocular Catechizer",
+   "text": "A device favoured by ranking adepts, sages and Administratum officials, these arcane and intricate-looking eyepieces are designed to magnify objects and help identify and analyse visual patterns and data. They are somewhat temperamental instruments, requiring stillness and concentration to use; their machine-spirits are notoriously easily vexed, much to the pain of the operator.",
+   "chars": 381,
+   "categories": []
+  },
+  {
+   "table": 19,
+   "row": 8,
+   "name": "Penthrift Dreadfuls",
+   "kind": "gear",
+   "table_page": 128,
+   "section": null,
+   "match": "exact",
+   "chapter": 4,
+   "page": 128,
+   "heading": "Penthrift Dreadfuls",
+   "text": "The “penthrift dreadful” is a Calixian slang name for a small, cheaply printed pamphlet containing lurid stories of sordid murders, gang violence, fanciful tales of xenos atrocities and other strange occurrences, all couched in the form of morality tales or scaremongering religious tracts in order to evade censorship by the authorities. A popular, slightly licentious pleasure in the mid-hives, these publications are generally allowed to continue by the powers-that-be as they serve to reinforce the justly held fears and hatreds of the population, although, the Holy Ordos often keep a weather eye on their contents, just to ensure that no dangerous “truths” slip through amid the purple prose.",
+   "chars": 698,
+   "categories": []
+  },
+  {
+   "table": 19,
+   "row": 9,
+   "name": "Salvation Auger (Basic)",
+   "kind": "gear",
+   "table_page": 128,
+   "section": null,
+   "match": "pattern-base",
+   "chapter": 4,
+   "page": 128,
+   "heading": "Salvation Auger",
+   "text": "About the size of a pocket chrono, the salvation auger is designed to detect the presence of harmful radiation, airborne 127 toxins and pollutants. These devices are common on most hive worlds, particularly for up-hivers venturing into the depths. Augers alert the wearer when danger is encountered, coming in a variety of patterns and makes, varying from ornate hololithic dials to utilitarian lapel-boxes that shriek alarms when triggered. Basic models do nothing more than signal danger, while the better models can be read with a Ordinary (+10) Tech-Use Test to determine the exact nature of the hazard.",
+   "chars": 607,
+   "categories": []
+  },
+  {
+   "table": 19,
+   "row": 10,
+   "name": "Salvation Auger (Superior)",
+   "kind": "gear",
+   "table_page": 128,
+   "section": null,
+   "match": "pattern-base",
+   "chapter": 4,
+   "page": 128,
+   "heading": "Salvation Auger",
+   "text": "About the size of a pocket chrono, the salvation auger is designed to detect the presence of harmful radiation, airborne 127 toxins and pollutants. These devices are common on most hive worlds, particularly for up-hivers venturing into the depths. Augers alert the wearer when danger is encountered, coming in a variety of patterns and makes, varying from ornate hololithic dials to utilitarian lapel-boxes that shriek alarms when triggered. Basic models do nothing more than signal danger, while the better models can be read with a Ordinary (+10) Tech-Use Test to determine the exact nature of the hazard.",
+   "chars": 607,
+   "categories": []
+  },
+  {
+   "table": 19,
+   "row": 11,
+   "name": "Vox-Phonograph",
+   "kind": "gear",
+   "table_page": 128,
+   "section": null,
+   "match": "exact",
+   "chapter": 4,
+   "page": 129,
+   "heading": "Vox-Phonograph",
+   "text": "A domestic toy of the wealthy, phonographs are bulky table-piece devices of clockwork-cogs, switches, vox-grills, sounding horns and lens-projectors, built to play music or provide flickering holo-lantern shows. The usual fare for a vox-phonograph is orchestral symphonies, inspirational Ecclesiarchy sermons, issued guild reports and pict-slides,",
+   "chars": 347,
+   "categories": []
+  },
+  {
+   "table": 19,
+   "row": 12,
+   "name": "Vox-Phonograph (Cylinder)",
+   "kind": "gear",
+   "table_page": 128,
+   "section": null,
+   "match": "pattern-base",
+   "chapter": 4,
+   "page": 129,
+   "heading": "Vox-Phonograph",
+   "text": "A domestic toy of the wealthy, phonographs are bulky table-piece devices of clockwork-cogs, switches, vox-grills, sounding horns and lens-projectors, built to play music or provide flickering holo-lantern shows. The usual fare for a vox-phonograph is orchestral symphonies, inspirational Ecclesiarchy sermons, issued guild reports and pict-slides,",
+   "chars": 347,
+   "categories": []
+  },
+  {
+   "table": 19,
+   "row": 13,
+   "name": "Vox-Thief (Short-Range)",
+   "kind": "gear",
+   "table_page": 128,
+   "section": null,
+   "match": "pattern-base",
+   "chapter": 4,
+   "page": 129,
+   "heading": "Vox-Thief",
+   "text": "This complex device of the Omnissiah’s arts is designed to pick up, store and analyse both vox and data transmissions in the surrounding area. They can either be used by an operator or can be covertly hidden to record in a particular area. Using a vox-thief ’s basic functions requires a successful Difficult (–10) Tech-Use Test and may be made considerably harder by the nature of the task. Additionally, heavily encrypted signals need further analysis to break their code. Short-range vox-thieves are the size of a data-slate and have a range of about two to three kilometres, while long-range models are larger units, containing a powerful in-built cogitator and are comparable to military vox-casters in size (a large backpack), with a range of up to 50 kilometres. In both cases, this range can be reduced dramatically by local conditions.",
+   "chars": 844,
+   "categories": []
+  },
+  {
+   "table": 19,
+   "row": 14,
+   "name": "Vox-Thief (Long-Range)",
+   "kind": "gear",
+   "table_page": 128,
+   "section": null,
+   "match": "pattern-base",
+   "chapter": 4,
+   "page": 129,
+   "heading": "Vox-Thief",
+   "text": "This complex device of the Omnissiah’s arts is designed to pick up, store and analyse both vox and data transmissions in the surrounding area. They can either be used by an operator or can be covertly hidden to record in a particular area. Using a vox-thief ’s basic functions requires a successful Difficult (–10) Tech-Use Test and may be made considerably harder by the nature of the task. Additionally, heavily encrypted signals need further analysis to break their code. Short-range vox-thieves are the size of a data-slate and have a range of about two to three kilometres, while long-range models are larger units, containing a powerful in-built cogitator and are comparable to military vox-casters in size (a large backpack), with a range of up to 50 kilometres. In both cases, this range can be reduced dramatically by local conditions.",
+   "chars": 844,
+   "categories": []
+  },
+  {
+   "table": 19,
+   "row": 15,
+   "name": "Ward Accessor",
+   "kind": "gear",
+   "table_page": 128,
+   "section": null,
+   "match": "exact",
+   "chapter": 4,
+   "page": 129,
+   "heading": "Ward Accessor",
+   "text": "Although often ritualised and little understood by most who use them, ward accessors are electronic passes that allow access to certain areas that are otherwise restricted. Such security measures are commonplace in hive cities where individual citizens and workers usually find certain places off-limits. Individual accessors vary widely in appearance, from simple cards to holo-coins, badges of office or even great seals, depending on just where the security is located and what is being guarded. The cost listed here is for a “blank” accessor (a potentially dubious but not illegal item) ready to be programmed with a code. For most hive citizens who spend their lives trudging from their hab-stacks and mid-hive tenement blocks to dreary and repetitive jobs in the manufactorum, the service-corps and work crews, life represents a somewhat bleak monotony against which they struggle to make something of their sparse conditions, raise families and hope never to suffer the attentions of the nameless horrors that they fear are lurking in the dark universe beyond. On most Imperial hive worlds (and those of Calixis are no different), what little mass media exists is rigidly controlled by the Ecclesiarchy and state for reasons of security and moral instruction. Rampant materialism, outside of the rarefied classes of the highborn and wealthy, is all but unknown. But even the most unimaginative hab-dweller needs some kind of diversion and entertainment to take their minds off their hardships and fears. While the Imperial Creed and the Ecclesiarchy provide great solace for many, the average hive-worlder likes their pleasures simple, direct and visceral—taverns, refectories, music halls and cook-shops offer the most commonplace daily escapes, while visits to holo-lantern shows, the carnivora or circus, or the greenery of a sealed arbour dome, are costly and rare excursions. There are, of course, some for whom these diversions are not enough; they plunge past the bright lights of the entertainment ’bergs into the shadows that stretch all the way down to the dangerous sinks and stews of underhive. There they find darker forms of quasi-legal and outright forbidden escapes, including the blood sport pits, wager-halls and fighting arenas, pound bars and dust dens, and all manner of other vices offered by a seething criminal underclass—watched over by enforcers often either corrupt themselves, or more interested in maintaining order than the law. Worst still for those who seek such escapes, weakness, ill-fortune or fatal curiosity lead to far more forbidden fruit, whose cost is greater than mere life.",
+   "chars": 2623,
+   "categories": []
+  },
+  {
+   "table": 20,
+   "row": 0,
+   "name": "Gorsk White Gyn",
+   "kind": "gear",
+   "table_page": 132,
+   "section": null,
+   "match": "linked",
+   "chapter": 4,
+   "categories": [],
+   "page": 130,
+   "heading": "Gorsk White Gyn",
+   "text": "Originating from the Fenksworld hive of Magnagorsk and distilled from modified engine coolant (hence its name), this caustic, icecloudy spirit is an extremely powerful brew and favoured by those with a taste for something with a bigger kick than even triplestilled amasec can provide. As well as making you feel as if your head has been staved in, Gorsk White, as a dilute measure, can also mitigate the effects of some tainted water and foods. Such “gyn mixes” are popular in the Metallican Infernis, the rookeries of Solomon and in the Soot Warrens of Tranch for this reason, though the Gorsk White remains the most infamous. Drinking unmixed Gyn requires a Hard (–20) Carouse Test.",
+   "chars": 684
+  },
+  {
+   "table": 20,
+   "row": 1,
+   "name": "Quaddis Wine (Sorrowful Vintage)",
+   "kind": "gear",
+   "table_page": 132,
+   "section": null,
+   "match": "contained",
+   "chapter": 4,
+   "page": 130,
+   "heading": "The Wines of Quaddis",
+   "text": "Although amasec may be the most popular fine spirit across the sector, and many local ales and vintages hold sway where they are made, the most sought-after alcohol is the wine of Quaddis. The garden world of Quaddis is considered by most to be nothing more than a myth, or perhaps a place that once did exist but is now long gone to dust. Regardless, the wines produced by its viniculture are valued above all others and almost preternaturally potent. Many hive nobles and guilders pay huge sums for them and, in some cases, plot, murder and steal to attain them; seeing them both a mark of ultimate opulence and good taste. Three such wines are listed here: the first, the Sorrowful Vintage, is widely regarded as a pale imitation of the real thing (but still highly desirable), the second, the Golden Tokay, is perhaps the most accessible “true” Quaddis wine, while the last, the Kataline Malmsey, is the stuff dreams are made off—hugely valuable and, legend holds, capable of killing an over-indulgent drinker with pure pleasure.",
+   "chars": 1033,
+   "categories": []
+  },
+  {
+   "table": 20,
+   "row": 2,
+   "name": "Quaddis Wine (Golden Tokay)",
+   "kind": "gear",
+   "table_page": 132,
+   "section": null,
+   "match": "contained",
+   "chapter": 4,
+   "page": 130,
+   "heading": "The Wines of Quaddis",
+   "text": "Although amasec may be the most popular fine spirit across the sector, and many local ales and vintages hold sway where they are made, the most sought-after alcohol is the wine of Quaddis. The garden world of Quaddis is considered by most to be nothing more than a myth, or perhaps a place that once did exist but is now long gone to dust. Regardless, the wines produced by its viniculture are valued above all others and almost preternaturally potent. Many hive nobles and guilders pay huge sums for them and, in some cases, plot, murder and steal to attain them; seeing them both a mark of ultimate opulence and good taste. Three such wines are listed here: the first, the Sorrowful Vintage, is widely regarded as a pale imitation of the real thing (but still highly desirable), the second, the Golden Tokay, is perhaps the most accessible “true” Quaddis wine, while the last, the Kataline Malmsey, is the stuff dreams are made off—hugely valuable and, legend holds, capable of killing an over-indulgent drinker with pure pleasure.",
+   "chars": 1033,
+   "categories": []
+  },
+  {
+   "table": 20,
+   "row": 3,
+   "name": "Kataline Malmsey",
+   "kind": "gear",
+   "table_page": 132,
+   "section": null,
+   "match": "linked",
+   "chapter": 4,
+   "categories": [],
+   "page": 130,
+   "heading": "The Wines of Quaddis",
+   "text": "Although amasec may be the most popular fine spirit across the sector, and many local ales and vintages hold sway where they are made, the most sought-after alcohol is the wine of Quaddis. The garden world of Quaddis is considered by most to be nothing more than a myth, or perhaps a place that once did exist but is now long gone to dust. Regardless, the wines produced by its viniculture are valued above all others and almost preternaturally potent. Many hive nobles and guilders pay huge sums for them and, in some cases, plot, murder and steal to attain them; seeing them both a mark of ultimate opulence and good taste. Three such wines are listed here: the first, the Sorrowful Vintage, is widely regarded as a pale imitation of the real thing (but still highly desirable), the second, the Golden Tokay, is perhaps the most accessible “true” Quaddis wine, while the last, the Kataline Malmsey, is the stuff dreams are made off—hugely valuable and, legend holds, capable of killing an over-indulgent drinker with pure pleasure.",
+   "chars": 1033
+  },
+  {
+   "table": 21,
+   "row": 0,
+   "name": "Night Dust",
+   "kind": "gear",
+   "table_page": 132,
+   "section": null,
+   "match": "linked",
+   "chapter": 4,
+   "categories": [],
+   "page": 130,
+   "heading": "Night Dust",
+   "text": "The predatory Nightwings of Dusk produce a potent narcotic dust that they use to subdue their victims, lulling them into a nightmarish stupor, while the haemovoric Nightwing quickly sucks them dry. This substance, harvested from captured or slain creatures and rendered down into a concentrated form, is a powerful and prohibited drug. Usually burned as incense or, for a more powerful effect, dissolved in amasec, the dream-racked stupor that night dust induces can last for days, and the term “dusk dream” has long since become local parlance on Malfifor an unexpected disappearance or bout of madness. A single dose imposes a –20 penalty on all Tests, while the imbiber experiences mild hallucinations and becomes disassociated from their emotions. After 2d10 minutes, the afflicted character slips into a deep feverish slumber filled with vivid and often violent dreams reflecting the darkest facets of their own mind. This state lasts for 1d10 hours and upon wakening the character must succeed on an Ordinary (+10) Willpower Test or gain 1d5 Insanity Points from the experience. Drinking the dust is far more potent and dangerous: the effects last 41d0 hours and the Willpower Test to avoid Insanity Points is Difficult (–10).",
+   "chars": 1232
+  },
+  {
+   "table": 21,
+   "row": 1,
+   "name": "Panimmune",
+   "kind": "gear",
+   "table_page": 132,
+   "section": null,
+   "match": "contained",
+   "chapter": 4,
+   "page": 131,
+   "heading": "Panimune",
+   "text": "This highly potent medicinal compound serves to greatly enhance resistance to most forms of toxins, contaminations, micro-parasites and infection for a period of hours after its application, although repeated use can cause physiological damage. Panimune is found in the med-kits of many enforcer squads, tech-priests and other parties wishing to descend into the underhive or travel through hazard zones. The dose is usually applied by pressure-hypo directly to the neck and provides a +30 bonus on Toughness Tests made to resist toxins and diseases. As well, this bonus also applies to all Carouse Tests. The effects of a single dose lasts 1d5+1 hours. After the dose expires, the subject becomes Fatigued until he rests. The subject may immediately re-dose himself (which also negates the Fatigue), but each time this is done without a period of 8 hours rest, he must pass a Toughness Test or take a –10 penalty on Strength and Toughness Tests for 1 hour and permanently reduce Willpower by 1d5.",
+   "chars": 997,
+   "categories": []
+  },
+  {
+   "table": 21,
+   "row": 2,
+   "name": "Slam",
+   "kind": "gear",
+   "table_page": 132,
+   "section": null,
+   "match": "exact",
+   "chapter": 4,
+   "page": 131,
+   "heading": "Slam",
+   "text": "Originating in the infamous Hive Volg on Fenksworld, slam is the worst kind of combat drug imaginable. Harvested from the chemical residue found in the intestinal tracts of the man-sized corpse roaches infesting the meat-sumps, it is first crystallised and then ground into a bile-yellow dust. Slam triggers a biological reaction, causing a massive boost in pain resistance and physical power. The user’s muscles and veins visibly spasm and pulse under its influence. Though the effects are short-lived, it is highly sought after despite the long-term damage to the nervous system that even the smallest dose induces. A character who consumes a dose of slam gains the benefits of the Unnatural Strength (× 2) and Unnatural Toughness (× 2) traits for 1d5 Rounds. Once the drug has run its course, a user permanently reduces their Strength and Agility Characteristics by 1d5.",
+   "chars": 873,
+   "categories": []
+  },
+  {
+   "table": 21,
+   "row": 3,
+   "name": "Somna",
+   "kind": "gear",
+   "table_page": 132,
+   "section": null,
+   "match": "exact",
+   "chapter": 4,
+   "page": 131,
+   "heading": "Somna",
+   "text": "An unusual and powerful drug to say the least, somna is a synthesised extract taken from the pollen of the Nephyis Orchid of Iocanthos. In its refined form, it is capable of producing a powerful coma-like effect in the subject, shutting down the metabolism and life processes, almost to the verge of death, and plunging the mind into a bottomless oblivion beyond the deepest sleep. The subject of somna appears to all but the most probing medical examination to be dead and can survive in this state for days or weeks without food or water and with almost no air. Aside from its medical uses, somna has been put to numerous nefarious purposes in the past from kidnapping, feigning death to evade capture and even as a particularly cruel murder weapon (with the victim waking up to find themselves buried alive.) In recent years, the more vicious narco-gangs of the Sibillan underhive have also used heavily adulterated somna to create “spiral black”, a highly potent and extremely dangerous variant of obscura. Safely using somna, (the exact dosage must be calculated for each subject), requires a successful Difficult (–10) Medicae Test. A failed Test leads to unpredictable results, such that a failure by four degrees or more results in death. A successful Test places the subject into a deathlike trance for a period of time between one to ten days. The subject can be roused before this predetermined time by applying a stimm directly to the heart, but this is risky, and the subject must succeed on a Toughness Test or die from cardiac arrest.",
+   "chars": 1549,
+   "categories": []
+  },
+  {
+   "table": 21,
+   "row": 4,
+   "name": "Verita",
+   "kind": "gear",
+   "table_page": 132,
+   "section": null,
+   "match": "exact",
+   "chapter": 4,
+   "page": 131,
+   "heading": "Verita",
+   "text": "The existence of verita is largely a secret and the Ordos Calixis are very happy to keep it that way. A powerful and singular hallucinogenic, once taken, the drinker’s perceptions shift slowly to reveal the seeming interplay of distant realms, past, present and future; leading its addicts to claim that they can “see through time” to uncover unknown truths and witness incredible visions. Whether verita’s gifts are mere illusions or a sudden immersive vision unfettered by the mortal perceptions of time, is a matter that remains unresolved, but its effects alone are enough to have the Ordos declare it a Moral Threat. The substance’s composition is unknown with many of its trace constituents completely defying analysis. When encountered, it usually takes the form of a viscous deep blue liquid, with a scent suggestive both of flower blossoms and subtle rot. Verita is a drug restricted by its rarity and cost to the very wealthy. Consuming verita imposes a –10 penalty on Willpower Tests and a –20 penalty on Perception Tests for 3d10 minutes. While affected, the imbiber experiences visions and altered perceptions as determined by the GM. The user is always convinced of the truth of these visions and indeed, the contents of their “waking dream” can be valuable for overcoming some challenge or difficulty. Once the drug has run its course, the imbiber must succeed on a Willpower Test or gain 1d5 Insanity Points. Those victims who gain at least 1 Insanity Point also have a 20% chance of gaining 1d5 Corruption Points as well.",
+   "chars": 1538,
+   "categories": []
+  },
+  {
+   "table": 22,
+   "row": 0,
+   "name": "Luminum Tats",
+   "kind": "gear",
+   "table_page": 132,
+   "section": null,
+   "match": "linked",
+   "chapter": 4,
+   "categories": [],
+   "page": 132,
+   "heading": "Luminum Tats",
+   "text": "Common particularly in Infernis and Tranch, but not unknown in Sibellus, lumimum tats (or “shine-jobs” as they are also known), are subdermal circuit and chemical tattoos that are essentially the “poor cousin” of the electoos crafted by the Cult Mechanicus. Displaying luminous and sometimes animate images, markings, slogans and gang-glyphs, they mark membership to one of the many underhive gangs, ward the superstitious from evil and brag about the deeds of the wearer. The more elaborate luminum tats are often the work of hereteks and some of the more radical tech-priests are known to favour their forcible removal from offending flesh, whether the wearer wishes it or not.",
+   "chars": 679
+  },
+  {
+   "table": 22,
+   "row": 1,
+   "name": "Resusatrix Chamber",
+   "kind": "gear",
+   "table_page": 132,
+   "section": null,
+   "match": "contained",
+   "chapter": 4,
+   "page": 132,
+   "heading": "The Resusatrix Chamber",
+   "text": "A medicae device intended to speed and aid the healing process. The resusatrix takes the shape of an upright tube-chamber in which the subject is placed and hooked up to sedation, drug-regulation and life-support systems, suspended in a thick curative solution of fluids, antinecrotics and proteins. Thanks to the level of sophisticated technoarcana required in their construction and maintenance, these chambers are often confined to the medicae facilities found on hive worlds and other tech-advanced locales, although some noble houses, ship’s captains and guilds are resourced enough to have their own. The chamber halves the length of time normally taken to heal Wounds naturally. It also prevents infection and adds a +10 bonus to Toughness Tests to overcome the effects of most poisons and diseases. In the case of serious injuries, surgery and other attention may still be needed as appropriate. While in the chamber, the character may do nothing but float in a drugged sleep. The various bio-auguries fitted to the chamber also count as a medical auspex and grant +20 bonus to Medicae Tests to diagnose the patient. The chamber may only be operated successfully by a character possessing both the Medicae and Tech-Use skills.",
+   "chars": 1234,
+   "categories": []
+  },
+  {
+   "table": 22,
+   "row": 2,
+   "name": "Resusatrix (Single Use)",
+   "kind": "gear",
+   "table_page": 132,
+   "section": null,
+   "match": "linked",
+   "chapter": 4,
+   "categories": [],
+   "page": 132,
+   "heading": "The Resusatrix Chamber",
+   "text": "A medicae device intended to speed and aid the healing process. The resusatrix takes the shape of an upright tube-chamber in which the subject is placed and hooked up to sedation, drug-regulation and life-support systems, suspended in a thick curative solution of fluids, antinecrotics and proteins. Thanks to the level of sophisticated technoarcana required in their construction and maintenance, these chambers are often confined to the medicae facilities found on hive worlds and other tech-advanced locales, although some noble houses, ship’s captains and guilds are resourced enough to have their own. The chamber halves the length of time normally taken to heal Wounds naturally. It also prevents infection and adds a +10 bonus to Toughness Tests to overcome the effects of most poisons and diseases. In the case of serious injuries, surgery and other attention may still be needed as appropriate. While in the chamber, the character may do nothing but float in a drugged sleep. The various bio-auguries fitted to the chamber also count as a medical auspex and grant +20 bonus to Medicae Tests to diagnose the patient. The chamber may only be operated successfully by a character possessing both the Medicae and Tech-Use skills.",
+   "chars": 1234
+  },
+  {
+   "table": 23,
    "row": 0,
    "name": "Graviton Gun",
    "kind": "weapon-ranged",
@@ -1389,7 +2409,7 @@
    "category_text": "Graviton Gun Class: Exotic (Graviton Gun) An extremely rare device, the so-called graviton gun is a little understood relic unlikely to have been originally designed as a weapon at all. When fired at a target area, the energy field generated by the gun creates a sudden and powerful gravitational flux. Whilst unlikely to do more than knock living creatures violently to the floor, the effect can be extremely damaging to the internal mechanisms and moving parts of vehicles, and can be particularly lethal to skimmers and other devices with their own grav-engines quickly destabilised and overloaded by the flux-field. Everything caught in the gun’s blast area is violently pressed to the floor and must take a Very Hard (–30) Strength Test or be knocked down. Being thrown to a solid surface from a standing position and forced to the ground in this way is enough to inflict 1d5 I (Primitive) Damage—treat this as effecting the Body location—although what the character or object is thrown against and how far they fall may well make this effect far worse. Additionally, anyone attempting to move or perform physical actions within the blast radius for 2d5 Rounds afterwards must first pass an Opposed Strength Test versus Strength 60 (Unnatural (×2)) each Round—see More Than Human on page 226 for more details on this kind of Test). At the GMs discretion, the flux may shatter brittle objects, collapse loose flooring, rupture containment vessels, damage vehicles and machinery, plus wreak any other chaos deemed appropriate. Graviton Gun"
   },
   {
-   "table": 14,
+   "table": 23,
    "row": 1,
    "name": "Rad-Cleanser",
    "kind": "weapon-ranged",
@@ -1404,7 +2424,7 @@
    "categories": []
   },
   {
-   "table": 14,
+   "table": 23,
    "row": 2,
    "name": "Shock Blaster",
    "kind": "weapon-ranged",
@@ -1419,7 +2439,7 @@
    "categories": []
   },
   {
-   "table": 15,
+   "table": 24,
    "row": 0,
    "name": "D’laku Hellgun",
    "kind": "weapon-ranged",
@@ -1434,7 +2454,7 @@
    "categories": []
   },
   {
-   "table": 16,
+   "table": 25,
    "row": 0,
    "name": "Kronos",
    "kind": "weapon-ranged",
@@ -1449,7 +2469,7 @@
    "categories": []
   },
   {
-   "table": 17,
+   "table": 26,
    "row": 0,
    "name": "Panoptic",
    "kind": "weapon-ranged",
@@ -1469,7 +2489,7 @@
    "category_text": "Panoptic 0-5 Automata Pistol Class: Pistol (SP) The construction of these weapons is, by ancient tradition, one of the tests of craft that each would-be tech- priest armourer must undertake under the tutelage of the Myrmidon Warsmiths of the Panopticon Orbital in the Lathe System. Aspirants are given a complex and randomly incomplete pattern for the weapon, and through skill and divination must produce a working gun to their master’s satisfaction. The successful finished articles are then offered up to the Omnissiah as a sacrifice, and vaporised on the plasma-fire altars of the Machine God. It is quite common for the tech-priests who have studied at the Panopticon to continue to make these pistols in this ritualistic way as a form of mediation and to hone their skills, either using them as personal armaments or giving them as gifts to favoured servants, or more rarely offering them for sale. These intricate automata-guns feature two separate ammunition cylinders and count as being fitted with a Fire Selector (see Dark Heresy page 142)."
   },
   {
-   "table": 17,
+   "table": 26,
    "row": 1,
    "name": "Vanaheim",
    "kind": "weapon-ranged",
@@ -1484,7 +2504,7 @@
    "categories": []
   },
   {
-   "table": 18,
+   "table": 27,
    "row": 0,
    "name": "Breacher",
    "kind": "weapon-thrown-or-grenade",
@@ -1499,7 +2519,7 @@
    "categories": []
   },
   {
-   "table": 18,
+   "table": 27,
    "row": 1,
    "name": "Vivisector",
    "kind": "weapon-thrown-or-grenade",
@@ -1514,7 +2534,7 @@
    "categories": []
   },
   {
-   "table": 19,
+   "table": 28,
    "row": 0,
    "name": "Energy Blade",
    "kind": "weapon-thrown-or-grenade",
@@ -1529,7 +2549,7 @@
    "categories": []
   },
   {
-   "table": 19,
+   "table": 28,
    "row": 1,
    "name": "Omnisian Axe",
    "kind": "weapon-thrown-or-grenade",
@@ -1544,7 +2564,187 @@
    "categories": []
   },
   {
-   "table": 20,
+   "table": 29,
+   "row": 0,
+   "name": "Dragon Scale",
+   "kind": "armour",
+   "table_page": 138,
+   "section": "Advanced Armour",
+   "match": "exact",
+   "chapter": 5,
+   "page": 138,
+   "heading": "Dragon Scale",
+   "text": "Worn by the warrior tech-priests of the Magos Militant and the field enginseers assigned to frontline duty with the Imperial Guard, each set of dragon scale is individually hand-forged from adamantine and ceramite plating and woven with prayers of permanence and micro-etched with fractal incantations of defence. Offering protection equivalent to the finest powered armour, dragon scale’s greatest advantage is that it is designed to interface directly with the tech-priest’s cybernetic body and draws its power from his potentia coil, never needing to be recharged while worn. This armour includes a photo-visor and a respirator. In addition, it increases the wearer’s Strength Characteristic by +10. This armour requires the user to be fitted with a cybermantle and potentia coil.",
+   "chars": 783,
+   "categories": []
+  },
+  {
+   "table": 29,
+   "row": 1,
+   "name": "Amulet of Warding",
+   "kind": "armour",
+   "table_page": 138,
+   "section": "Force Field",
+   "match": "exact",
+   "chapter": 5,
+   "page": 138,
+   "heading": "Amulet of Warding",
+   "text": "Often fashioned into the familiar cog and skull symbol of the Adeptus Mechanicus, these rare, fist-sized amulets contain powerful refractor field generators capable of warding off the fiercest blows and most violent assaults. Rarer yet, the Mechanicus might offer such an item as a gift or to seal some great bargain, fashioning the generator into some other pleasing or appropriate form. This amulet functions as a force field. Any time the wearer is attacked, he may roll 3d10 and reduce the Damage dealt by the sum of the dice. Should the wearer roll double ones, the attack bypasses the field completely (do not reduce the Damage). If the wearer rolls double tens, the field overloads and shuts down for 1d10 Rounds. In the case of an overload, the wearer must roll an extra 1d10. On a result of an 8, the amulet is burned out and cannot be used again. While activated, the air around the user visibly ripples and crackles intermittently with static discharge. This effect imposes a –20 penalty on all Concealment and Stealth Tests. A field may not be activated for more than one hour without burnout occurring: the amulet requires two hours to recharge once it has been used. Activating a field is a Half Action.",
+   "chars": 1217,
+   "categories": []
+  },
+  {
+   "table": 30,
+   "row": 0,
+   "name": "Chem Gland",
+   "kind": "gear",
+   "table_page": 141,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 139,
+   "heading": "Chem Gland",
+   "text": "These rare and expensive implants are wonders of the biosculptor’s craft. Invisibly concealed within the body are miniaturised chemical factories that consume the user’s own natural resources to synthesise powerful chemical agents. Pick up to three substances when the implant is performed (such as Stimm, Panimune, and so on). The character can “gland” any one of these at will as a Half Action by succeeding on a Routine (+10) Toughness Test. A failed Test however inflicts a level of Fatigue. A failure by four or more degrees deals 1d10 points of Toughness Damage.",
+   "chars": 568,
+   "categories": []
+  },
+  {
+   "table": 30,
+   "row": 1,
+   "name": "Injector Rig",
+   "kind": "gear",
+   "table_page": 141,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 139,
+   "heading": "Injector Rig",
+   "text": "These relatively crude cybernetic systems are obviously artificial and might include arrays of intramuscular hypodermics or flesh-wielded drug tubes linked to bulky chem-canisters sutured to the user’s back. These rigs may contain ten doses of up to four separate substances at once (most commonly Frenzon, Slaught, Stimm and De-Tox).,Injecting one of these is a Half Action and the effects are instant. Depending on the nature of the rig, it may be triggered either by manual control or by remote control by some other individual (particularly if the user is a slave fighter). As well as the normal dangers of excessive drug use and the drugs themselves, if the user suffers a Critical Hit, there is a chance that the injector malfunctions and poisons him. The character must succeed on a Toughness Test or the injector deals 2d10 points of Damage, ignoring Armour Points. Injector Rig",
+   "chars": 886,
+   "categories": []
+  },
+  {
+   "table": 30,
+   "row": 2,
+   "name": "Concealed Weapon Bionic (Poor)",
+   "kind": "gear",
+   "table_page": 141,
+   "section": null,
+   "match": "pattern-base",
+   "chapter": 5,
+   "page": 139,
+   "heading": "Concealed Weapon Bionic",
+   "text": "Using a pre-existing bionic arm, a pistol or a short, singlehanded melee weapon can be modified and implanted as a concealed device. Weapons concealed in this fashion can be deployed and readied as a Half Action. Poor: The bionic weapon functions as normal, but gains the Unreliable Quality. In addition, the weapon cannot be removed with a Disarm, and locating the weapon requires a detailed inspection or a successful auspex scan. Common: As Poor, but the weapon loses the Unreliable Quality. Good: As Common, but the weapon functions as being best craftsmanship. Disadvantage: Any catastrophic Jam or Overheat automatically disables the limb in question as well as the weapon.",
+   "chars": 679,
+   "categories": []
+  },
+  {
+   "table": 30,
+   "row": 3,
+   "name": "Concealed Weapon Bionic (Common)",
+   "kind": "gear",
+   "table_page": 141,
+   "section": null,
+   "match": "pattern-base",
+   "chapter": 5,
+   "page": 139,
+   "heading": "Concealed Weapon Bionic",
+   "text": "Using a pre-existing bionic arm, a pistol or a short, singlehanded melee weapon can be modified and implanted as a concealed device. Weapons concealed in this fashion can be deployed and readied as a Half Action. Poor: The bionic weapon functions as normal, but gains the Unreliable Quality. In addition, the weapon cannot be removed with a Disarm, and locating the weapon requires a detailed inspection or a successful auspex scan. Common: As Poor, but the weapon loses the Unreliable Quality. Good: As Common, but the weapon functions as being best craftsmanship. Disadvantage: Any catastrophic Jam or Overheat automatically disables the limb in question as well as the weapon.",
+   "chars": 679,
+   "categories": []
+  },
+  {
+   "table": 30,
+   "row": 4,
+   "name": "Concealed Weapon Bionic (Good)",
+   "kind": "gear",
+   "table_page": 141,
+   "section": null,
+   "match": "pattern-base",
+   "chapter": 5,
+   "page": 139,
+   "heading": "Concealed Weapon Bionic",
+   "text": "Using a pre-existing bionic arm, a pistol or a short, singlehanded melee weapon can be modified and implanted as a concealed device. Weapons concealed in this fashion can be deployed and readied as a Half Action. Poor: The bionic weapon functions as normal, but gains the Unreliable Quality. In addition, the weapon cannot be removed with a Disarm, and locating the weapon requires a detailed inspection or a successful auspex scan. Common: As Poor, but the weapon loses the Unreliable Quality. Good: As Common, but the weapon functions as being best craftsmanship. Disadvantage: Any catastrophic Jam or Overheat automatically disables the limb in question as well as the weapon.",
+   "chars": 679,
+   "categories": []
+  },
+  {
+   "table": 30,
+   "row": 5,
+   "name": "Hermetic Infusion (Common)",
+   "kind": "gear",
+   "table_page": 141,
+   "section": null,
+   "match": "pattern-base",
+   "chapter": 5,
+   "page": 139,
+   "heading": "Hermetic Infusion",
+   "text": "As another departure from the frailties of the flesh, the infuser system replaces human blood and blood processing organs with a far more efficient biomechanical serum, the most advanced forms of which contain legions of microscopic homunculitic machines that can search out and repair damage on a cellular level with frightening speed. Prerequisite: Tech-Priest, Autosanguine talent. Common: The tech-priest gains a +10 bonus on Tests made to resist toxins, diseases and radioactive contamination. As well, the tech-priest gains the Die Hard talent. Good: As Common, but the bonus on Tests increases to +20 and the tech-priest gains the Regeneration trait. Disadvantages: Aside from a greying of the flesh and visible withering of the tissues, Hermetic Infusion has one marked side effect: the tech-priest’s body can no longer use human blood, and so cannot be treated for Blood Loss or severe injuries by transfusion or regular medical treatments. Instead, the tech-priest must look to his own care (if possible) or that of a Magos Biologis to replace his lost serum.",
+   "chars": 1069,
+   "categories": []
+  },
+  {
+   "table": 30,
+   "row": 6,
+   "name": "Hermetic Infusion (Good)",
+   "kind": "gear",
+   "table_page": 141,
+   "section": null,
+   "match": "pattern-base",
+   "chapter": 5,
+   "page": 139,
+   "heading": "Hermetic Infusion",
+   "text": "As another departure from the frailties of the flesh, the infuser system replaces human blood and blood processing organs with a far more efficient biomechanical serum, the most advanced forms of which contain legions of microscopic homunculitic machines that can search out and repair damage on a cellular level with frightening speed. Prerequisite: Tech-Priest, Autosanguine talent. Common: The tech-priest gains a +10 bonus on Tests made to resist toxins, diseases and radioactive contamination. As well, the tech-priest gains the Die Hard talent. Good: As Common, but the bonus on Tests increases to +20 and the tech-priest gains the Regeneration trait. Disadvantages: Aside from a greying of the flesh and visible withering of the tissues, Hermetic Infusion has one marked side effect: the tech-priest’s body can no longer use human blood, and so cannot be treated for Blood Loss or severe injuries by transfusion or regular medical treatments. Instead, the tech-priest must look to his own care (if possible) or that of a Magos Biologis to replace his lost serum.",
+   "chars": 1069,
+   "categories": []
+  },
+  {
+   "table": 30,
+   "row": 7,
+   "name": "Mining Helot Augmetics",
+   "kind": "gear",
+   "table_page": 141,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 140,
+   "heading": "Mining Helot Augmetics",
+   "text": "A forge world is a hungry monster, devouring raw materials without pause or satiation. This hunger is fed by the blood and sweat of countless indentured labours (known as helots) and servitors who toil to feed the macro forges and titanic foundries. The Machine God is not without gifts for those that labour to feed it. In the deep mines, the helots are fitted with massive implant-drills and rams bonded into their nervous system, and their bodies are augmented to better perform their duties. Such improvements are often crudely fitted, and endlessly recycled for use again after the failure of their current fleshy housing.",
+   "chars": 627,
+   "categories": []
+  },
+  {
+   "table": 30,
+   "row": 8,
+   "name": "The Rite of Setesh",
+   "kind": "gear",
+   "table_page": 141,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 141,
+   "heading": "The Rite of Setesh",
+   "text": "Utilised by the rich and powerful whose fear of death is sufficient to overcome their love of humanity, these augmetic rigs (known in Mechanicus lore as the Rite of Setesh) involve the living mummification of a dying body and its emplacement in an all-encompassing exoskeleton designed to keep an advanced aged or disease-ravaged body alive long past natural limits, trapping the body in what amounts to little more than a semi-mobile iron coffin devoid of human contact. The use of these augmetics is largely frowned upon even by the Mechanicus as skirting the edge of technoheresy in form and function. In the Calixis Sector, only the isolated and independent Magos Biologis of the Hippocrasian Agglomeration are willing to fashion these implant systems, and only then for a price that would beggar a king. Common: This rite grants a character the Machine (4) trait (except this Trait does not affect his or her mind) and the Regeneration trait. Wounds and mental characteristics are unchanged. Drawbacks: The character reduces Weapon Skill, Ballistic Skill and Agility to half (round down). Life in one of these devices is nightmarish and painful. The character gains 2d10 Insanity Points. Also, the rotted biology contained within adds +5 to any Critical Effect inflicted against the character.",
+   "chars": 1298,
+   "categories": []
+  },
+  {
+   "table": 30,
+   "row": 9,
+   "name": "Vehicle Interface Circuits",
+   "kind": "gear",
+   "table_page": 141,
+   "section": null,
+   "match": "linked",
+   "chapter": 5,
+   "categories": [],
+   "page": 141,
+   "heading": "Vehicle Interface Circuitry",
+   "text": "Interface circuitry is one of the greatest treasures preserved from the golden past by the Adeptus Mechanicus. Glimmering neuron-interface circuitry implanted into the tissues of the hands allows an intuitive interface between a pilot and his craft. The most famous examples of implanted interface circuitry are from Galvia in the Scarus Sector, but certain forge worlds have the designs and capacity to create such wonders, one being the vast Myromentz orbital station in the Lathe System. Common: Interface implants grant a +10 bonus on Pilot Tests when operating any vehicle with interface receptors. In addition, a character equipped with this circuitry may also make a Perception Test (Difficulty set by the GM) to determine a vehicle’s status and condition as a Free Action.",
+   "chars": 780
+  },
+  {
+   "table": 31,
    "row": 0,
    "name": "Janus Simulacra Praetorian 35,000 (+weapons)",
    "kind": "gear",
@@ -1555,7 +2755,7 @@
    "categories": []
   },
   {
-   "table": 20,
+   "table": 31,
    "row": 1,
    "name": "Cyber-Creature Upgrade†",
    "kind": "gear",
@@ -1566,7 +2766,7 @@
    "categories": []
   },
   {
-   "table": 20,
+   "table": 31,
    "row": 2,
    "name": "Per Machine (+1)",
    "kind": "gear",
@@ -1577,7 +2777,7 @@
    "categories": []
   },
   {
-   "table": 20,
+   "table": 31,
    "row": 3,
    "name": "Fearless",
    "kind": "gear",
@@ -1588,7 +2788,7 @@
    "categories": []
   },
   {
-   "table": 20,
+   "table": 31,
    "row": 4,
    "name": "Cortex (Skill Implant)††",
    "kind": "gear",
@@ -1599,7 +2799,7 @@
    "categories": []
   },
   {
-   "table": 20,
+   "table": 31,
    "row": 5,
    "name": "Cortex (Talent Implant)††",
    "kind": "gear",
@@ -1610,7 +2810,7 @@
    "categories": []
   },
   {
-   "table": 20,
+   "table": 31,
    "row": 6,
    "name": "Psyber-Creature Upgrade†",
    "kind": "gear",
@@ -1621,7 +2821,7 @@
    "categories": []
   },
   {
-   "table": 20,
+   "table": 31,
    "row": 7,
    "name": "Psyber-Lure (Implant)",
    "kind": "gear",
@@ -1632,7 +2832,7 @@
    "categories": []
   },
   {
-   "table": 20,
+   "table": 31,
    "row": 8,
    "name": "Combat Gun 2,000 (+weapons)",
    "kind": "gear",
@@ -1643,7 +2843,7 @@
    "categories": []
   },
   {
-   "table": 20,
+   "table": 31,
    "row": 9,
    "name": "Augur",
    "kind": "gear",
@@ -1658,7 +2858,7 @@
    "chars": 77
   },
   {
-   "table": 20,
+   "table": 31,
    "row": 10,
    "name": "Courier",
    "kind": "gear",
@@ -1673,7 +2873,7 @@
    "categories": []
   },
   {
-   "table": 20,
+   "table": 31,
    "row": 11,
    "name": "Illuminator",
    "kind": "gear",
@@ -1688,7 +2888,7 @@
    "categories": []
   },
   {
-   "table": 20,
+   "table": 31,
    "row": 12,
    "name": "Loud Hailer",
    "kind": "gear",
@@ -1703,7 +2903,7 @@
    "categories": []
   },
   {
-   "table": 20,
+   "table": 31,
    "row": 13,
    "name": "Medicae",
    "kind": "gear",
@@ -1718,7 +2918,7 @@
    "chars": 164
   },
   {
-   "table": 20,
+   "table": 31,
    "row": 14,
    "name": "Utility",
    "kind": "gear",
@@ -1733,7 +2933,7 @@
    "categories": []
   },
   {
-   "table": 21,
+   "table": 32,
    "row": 0,
    "name": "Emplaced 4,000+ 100kg+ Personal",
    "kind": "gear",
@@ -1744,7 +2944,7 @@
    "categories": []
   },
   {
-   "table": 21,
+   "table": 32,
    "row": 1,
    "name": "Grey Device",
    "kind": "gear",
@@ -1759,7 +2959,7 @@
    "categories": []
   },
   {
-   "table": 21,
+   "table": 32,
    "row": 2,
    "name": "Holo-Projector",
    "kind": "gear",
@@ -1774,7 +2974,7 @@
    "categories": []
   },
   {
-   "table": 21,
+   "table": 32,
    "row": 3,
    "name": "Hyper-Density Penetrators",
    "kind": "gear",
@@ -1789,7 +2989,7 @@
    "categories": []
   },
   {
-   "table": 21,
+   "table": 32,
    "row": 4,
    "name": "Isotropic Fuel Rods",
    "kind": "gear",
@@ -1804,7 +3004,7 @@
    "categories": []
   },
   {
-   "table": 21,
+   "table": 32,
    "row": 5,
    "name": "Lathe Blade",
    "kind": "gear",
@@ -1819,7 +3019,7 @@
    "categories": []
   },
   {
-   "table": 21,
+   "table": 32,
    "row": 6,
    "name": "Opus Machina",
    "kind": "gear",
@@ -1834,7 +3034,7 @@
    "categories": []
   },
   {
-   "table": 21,
+   "table": 32,
    "row": 7,
    "name": "Greater",
    "kind": "gear",
@@ -1845,7 +3045,7 @@
    "categories": []
   },
   {
-   "table": 21,
+   "table": 32,
    "row": 8,
    "name": "Tempest Bolt Shells",
    "kind": "gear",
@@ -1860,7 +3060,7 @@
    "categories": []
   },
   {
-   "table": 21,
+   "table": 32,
    "row": 9,
    "name": "The Tears of the Dragon",
    "kind": "gear",
@@ -1875,7 +3075,7 @@
    "categories": []
   },
   {
-   "table": 22,
+   "table": 33,
    "row": 0,
    "name": "Environmental Body Glove",
    "kind": "armour",
@@ -1890,7 +3090,7 @@
    "categories": []
   },
   {
-   "table": 22,
+   "table": 33,
    "row": 1,
    "name": "Slither Boots",
    "kind": "armour",
@@ -1905,7 +3105,7 @@
    "categories": []
   },
   {
-   "table": 22,
+   "table": 33,
    "row": 2,
    "name": "Wind Armour",
    "kind": "armour",
@@ -1920,7 +3120,7 @@
    "categories": []
   },
   {
-   "table": 23,
+   "table": 34,
    "row": 0,
    "name": "4 line",
    "kind": "gear",
@@ -1940,7 +3140,7 @@
    "category_text": "A somewhat misnamed apparatus, aerial pinions were not designed to allow a user to soar through the air, but rather to prevent divers from sinking to their deaths in the chemical oceans of Landunder. The “hanging” colonies of Landunder are mounted on the undersides of the planet’s continents floating upon a vast chemical sea. Chemical mining, research and undercity maintenance must all be done “outside”, which is when aerial pinions are employed. A set of pinions resembles a webbed body harness festooned with articulated blades each of which is connected to a coiled, reinforced ceramite line. The lines are in turn attached to small motors that contain integral highly specialised logic-engines. A diver using a set of aerial pinions typically connects two or more lines into the city or ground above, using the blades as either grappling hooks or spiking them deep into the crust of the planet, as the pinion’s logic-engines dictate. Most harnesses support four blade-and-line sets, allowing a user to set two lines, while using the other two for cautious movement. Skilled users eventually upgrade to a six blade-and-line set and are capable of moving at truly remarkable speeds. A fully extended set of aerial pinions resembles a great pair of wings from a distance, hence the name. There are rumours of acrobatic individuals finding uses for aerial pinions far from the chemical oceans of Landunder. There is no shortage of dark places where it would be useful to hide, unobserved and unsuspected, on many worlds. The upper shadows of a hive city are an excellent spot for an agile aerial pinion-equipped assassin to attack from. A character using aerial pinions can move at half his normal rate, but can neither Run nor Charge. A character using the advanced six blade-and-line aerial pinions can make an Agility Test in order to move at normal rates for as long as he wishes, until he comes to a stop. A separate Agility Test is required to use a Run or Charge Action. Failure indicates that one of the lines doesn’t connect or one of the logic-engines fails momentarily, instantly halting the character. Three or more degrees of failure mean that the character has overstretched his aerial pinions’ lines and become unmoored. On Landunder, that means he’s sinking; elsewhere that he is probably falling."
   },
   {
-   "table": 23,
+   "table": 34,
    "row": 1,
    "name": "6 line",
    "kind": "gear",
@@ -1960,7 +3160,7 @@
    "category_text": "A somewhat misnamed apparatus, aerial pinions were not designed to allow a user to soar through the air, but rather to prevent divers from sinking to their deaths in the chemical oceans of Landunder. The “hanging” colonies of Landunder are mounted on the undersides of the planet’s continents floating upon a vast chemical sea. Chemical mining, research and undercity maintenance must all be done “outside”, which is when aerial pinions are employed. A set of pinions resembles a webbed body harness festooned with articulated blades each of which is connected to a coiled, reinforced ceramite line. The lines are in turn attached to small motors that contain integral highly specialised logic-engines. A diver using a set of aerial pinions typically connects two or more lines into the city or ground above, using the blades as either grappling hooks or spiking them deep into the crust of the planet, as the pinion’s logic-engines dictate. Most harnesses support four blade-and-line sets, allowing a user to set two lines, while using the other two for cautious movement. Skilled users eventually upgrade to a six blade-and-line set and are capable of moving at truly remarkable speeds. A fully extended set of aerial pinions resembles a great pair of wings from a distance, hence the name. There are rumours of acrobatic individuals finding uses for aerial pinions far from the chemical oceans of Landunder. There is no shortage of dark places where it would be useful to hide, unobserved and unsuspected, on many worlds. The upper shadows of a hive city are an excellent spot for an agile aerial pinion-equipped assassin to attack from. A character using aerial pinions can move at half his normal rate, but can neither Run nor Charge. A character using the advanced six blade-and-line aerial pinions can make an Agility Test in order to move at normal rates for as long as he wishes, until he comes to a stop. A separate Agility Test is required to use a Run or Charge Action. Failure indicates that one of the lines doesn’t connect or one of the logic-engines fails momentarily, instantly halting the character. Three or more degrees of failure mean that the character has overstretched his aerial pinions’ lines and become unmoored. On Landunder, that means he’s sinking; elsewhere that he is probably falling."
   },
   {
-   "table": 23,
+   "table": 34,
    "row": 2,
    "name": "3 Person",
    "kind": "gear",
@@ -1980,7 +3180,7 @@
    "category_text": "The Cestelle Alliance was instrumental in the original creation of a series of collapsible bio-dome structures now known as “beetle tents” due to their distinctly insectoid profile, an easy to assemble portable bio-dome formed from polycarbonate sidings reinforced with plasteel rods. While not as easily transportable as a shelter made from cloth, beetle tents are far more durable in the face of hostile creatures and uncertain weather. Beetle tents have since passed into common use and are greatly favoured by officers of the Imperial Guard. The Cestelle Alliance’s manufactora remain the largest producers of beetle tents in the sector, creating them in a variety of shapes and sizes. All of the Cestelle’s bio-dome structures are modular, allowing them to be linked into larger structures as necessary. The exterior of a beetle tent invariably includes some sort of camouflage scheme, usually a jungle-based one, though desert camouflage is also common. Beetle tents have AP 8 (Primitive), though they can be reinforced with armoured panels for travellers expecting to encounter particularly hostile native fauna. There are two sizes of tent listed, holding up to a maximum of three or six adult humans respectively. The Extra Armour upgrade for a beetle tent increases its AP value to 12."
   },
   {
-   "table": 23,
+   "table": 34,
    "row": 3,
    "name": "6 Person",
    "kind": "gear",
@@ -2000,7 +3200,7 @@
    "category_text": "The Cestelle Alliance was instrumental in the original creation of a series of collapsible bio-dome structures now known as “beetle tents” due to their distinctly insectoid profile, an easy to assemble portable bio-dome formed from polycarbonate sidings reinforced with plasteel rods. While not as easily transportable as a shelter made from cloth, beetle tents are far more durable in the face of hostile creatures and uncertain weather. Beetle tents have since passed into common use and are greatly favoured by officers of the Imperial Guard. The Cestelle Alliance’s manufactora remain the largest producers of beetle tents in the sector, creating them in a variety of shapes and sizes. All of the Cestelle’s bio-dome structures are modular, allowing them to be linked into larger structures as necessary. The exterior of a beetle tent invariably includes some sort of camouflage scheme, usually a jungle-based one, though desert camouflage is also common. Beetle tents have AP 8 (Primitive), though they can be reinforced with armoured panels for travellers expecting to encounter particularly hostile native fauna. There are two sizes of tent listed, holding up to a maximum of three or six adult humans respectively. The Extra Armour upgrade for a beetle tent increases its AP value to 12."
   },
   {
-   "table": 23,
+   "table": 34,
    "row": 4,
    "name": "Extra Armour",
    "kind": "gear",
@@ -2020,7 +3220,7 @@
    "category_text": "The Cestelle Alliance was instrumental in the original creation of a series of collapsible bio-dome structures now known as “beetle tents” due to their distinctly insectoid profile, an easy to assemble portable bio-dome formed from polycarbonate sidings reinforced with plasteel rods. While not as easily transportable as a shelter made from cloth, beetle tents are far more durable in the face of hostile creatures and uncertain weather. Beetle tents have since passed into common use and are greatly favoured by officers of the Imperial Guard. The Cestelle Alliance’s manufactora remain the largest producers of beetle tents in the sector, creating them in a variety of shapes and sizes. All of the Cestelle’s bio-dome structures are modular, allowing them to be linked into larger structures as necessary. The exterior of a beetle tent invariably includes some sort of camouflage scheme, usually a jungle-based one, though desert camouflage is also common. Beetle tents have AP 8 (Primitive), though they can be reinforced with armoured panels for travellers expecting to encounter particularly hostile native fauna. There are two sizes of tent listed, holding up to a maximum of three or six adult humans respectively. The Extra Armour upgrade for a beetle tent increases its AP value to 12."
   },
   {
-   "table": 23,
+   "table": 34,
    "row": 5,
    "name": "Calixis Survival Kit",
    "kind": "gear",
@@ -2035,7 +3235,7 @@
    "categories": []
   },
   {
-   "table": 23,
+   "table": 34,
    "row": 6,
    "name": "Camp Warders",
    "kind": "gear",
@@ -2050,7 +3250,7 @@
    "categories": []
   },
   {
-   "table": 23,
+   "table": 34,
    "row": 7,
    "name": "Redole Re-breather",
    "kind": "gear",
@@ -2065,7 +3265,7 @@
    "categories": []
   },
   {
-   "table": 23,
+   "table": 34,
    "row": 8,
    "name": "Poi-Savant",
    "kind": "gear",
@@ -2080,7 +3280,7 @@
    "categories": []
   },
   {
-   "table": 23,
+   "table": 34,
    "row": 9,
    "name": "Shade-Servitor",
    "kind": "gear",
@@ -2095,7 +3295,7 @@
    "categories": []
   },
   {
-   "table": 23,
+   "table": 34,
    "row": 10,
    "name": "Sky Eye",
    "kind": "gear",
@@ -2110,7 +3310,7 @@
    "categories": []
   },
   {
-   "table": 23,
+   "table": 34,
    "row": 11,
    "name": "Thermal Gloves",
    "kind": "gear",
@@ -2125,7 +3325,67 @@
    "categories": []
   },
   {
-   "table": 24,
+   "table": 35,
+   "row": 0,
+   "name": "Dryas (per dose)",
+   "kind": "gear",
+   "table_page": 156,
+   "section": null,
+   "match": "contained",
+   "chapter": 5,
+   "page": 155,
+   "heading": "Dryas (Drug)",
+   "text": "Dryas is a compound originally derived from a series of desert dwelling lizards native to the agri-world of Dreah, synthesized by Mechanicus explorators and available commercially as an emergency survival tool. Dryas causes biochemical changes in the human body enabling extended periods of survival in arid atmospheres or when there is no fresh water. Side effects of taking dryas include atrophied taste and smell, and a very unpleasant sense of weakness and lassitude. Few take dryas without an extreme need to do so. A single dose of dryas lasts for three days. During that time, the character taking it receives a +20 bonus to Survival Tests made in arid environments and he requires only half of his usual water intake. However, he suffers a –10 penalty to all Strength and Perception based Tests while under its influence. In addition, those under its effects also suffer a –5 penalty to all Fellowship based Tests due to their slurred speech and vacant manner. Dryas is not addictive, but extended use can cause permanent systemic damage.",
+   "chars": 1046,
+   "categories": []
+  },
+  {
+   "table": 35,
+   "row": 1,
+   "name": "Polygum",
+   "kind": "gear",
+   "table_page": 156,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 155,
+   "heading": "Polygum",
+   "text": "“Wot can yer do with it? Ha! Easier to figure out wot yer can’t do with it, eh?” — Hrobe Dolson, Polygum Harvester. A remarkable substance discovered by accident within the wide verdant forests of Ganf Magna, polygum was stumbled upon several centuries ago by a group of frontier farmers in the midst of an engagement with a large tribe of the feral Orks that continue to infest their planet in present times. Their weapons’ fire had opened up the boles of a number of ancient trees, which proceeded to exude a thick sap. In between bouts of combat, one of the farmers observed that wherever the sap had blended with the dust of the dark purple lichen that covered the tree, it had ceased to flow. He soon discovered that the resulting matter had somewhat the consistency of rubber, but that it could be stretched and readily retained whatever shapes it was formed into. At first a useful curiosity, polygum drew even more positive attention when analysis indicated that it had substantive antibacterial properties, presumably due to its lichen component. Polygum can, and has, been used to form countess items, though tarps, ponchos and makeshift slings are the most prevalent. It readily serves as a weather sealant and a few techpriests have been known to bless polygum in order to employ it as a suitable makeshift repair substance for holding machine parts together. An individual with the Medicae skill can employ a ball of polygum to automatically staunch a bleeding wound without a Test and it also serves as an excellent dressing. however, such use causes the polygum to crumble soon after. Polygum is now used throughout the sector, though its rarity makes it costly. It is one of Ganf Magna’s sole exports and it is sent forth in small, cylindrical, carved wood containers.",
+   "chars": 1784,
+   "categories": []
+  },
+  {
+   "table": 35,
+   "row": 2,
+   "name": "Ration Grubs",
+   "kind": "gear",
+   "table_page": 156,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 156,
+   "heading": "Ration Grubs",
+   "text": "The world of Dusk is far more famed for its extreme deadliness than the rare few creatures that can aid one’s life instead of quickly ending it. Still, it is from the swamps of Dusk that the exceedingly useful ration grubs hail. Originally discovered during a survey by an Adeptus Mechanicus Genetor explorator team, ration grubs are a phenomenally rich source of nutrients. A single freeze-dried grub, which is about the size of a man’s thumb, provides a subsistence level of nutrients sufficient for a full day, however, the grub’s indescribably foul taste and trace toxins make it a poor choice for a long term diet. Some seasoned travellers like to joke that, as natives of Dusk, ration grubs continue to be deadly to one’s appetite if nothing else.",
+   "chars": 753,
+   "categories": []
+  },
+  {
+   "table": 35,
+   "row": 3,
+   "name": "Coral Paste",
+   "kind": "gear",
+   "table_page": 156,
+   "section": null,
+   "match": "contained",
+   "chapter": 5,
+   "page": 156,
+   "heading": "Spectorin Coral Paste",
+   "text": "“Three years spent orbiting such a rich abundance of sea life as to beggar belief. Three years of constant experimentation, straining the patience of my lords and patrons. Three years of knowing that millions suffer throughout this sector for want of food. Three years of failure. Our latest submersible was destroyed today, a thousand men lost in an instant to the titanic mouth of a Lantern Jaw. This world may not hate us, but it surely hates our works. It matters not. I will find a way. If it takes a millennia, I will find a way.” — From the early personal data-files of Magos Genetus Halix Redole. When the Lord Militant Angevin’s world surveyors first discovered the water world Spectoris, they were delighted by the vast quantities of fish that the planet seemed to promise and readily noted it as a potential agri-world for future use. As the population of the Calixis Sector grew, so to did its need for food. In 312.M41, the Sector Governor declared that the time had come to begin harvesting the piscine crop of Spectoris, a task that was to prove far easier to order than to achieve. The Imperium swiftly found that the denizens of Spectoris routinely destroyed all foreign objects that were placed within the worldocean, effectively halting any large-scale collection efforts. For decades the legendary “complete ocean” held the Imperium at bay, leading many to believe that the world-ocean itself was sentient in some inexplicable manner.",
+   "chars": 1454,
+   "categories": []
+  },
+  {
+   "table": 36,
    "row": 0,
    "name": "Burst",
    "kind": "weapon-ranged",
@@ -2136,7 +3396,7 @@
    "categories": []
   },
   {
-   "table": 24,
+   "table": 36,
    "row": 1,
    "name": "Stingray",
    "kind": "weapon-ranged",
@@ -2151,7 +3411,7 @@
    "categories": []
   },
   {
-   "table": 24,
+   "table": 36,
    "row": 2,
    "name": "Ironclaw",
    "kind": "weapon-ranged",
@@ -2171,7 +3431,7 @@
    "category_text": "Cypra Mundi “Ironclaw” Shotgun Class: Basic (SP) These standard shipboard weapons are designed to resist the rigors of the void and have a reinforced, weighted stock, which can double as a club (1d10–2+SB I) if needed. Storage lockers filled with Ironclaws are commonplace on military vessels and unlock automatically to arm the crew when the signal is given to repel boarders."
   },
   {
-   "table": 24,
+   "table": 36,
    "row": 3,
    "name": "Shotcannon",
    "kind": "weapon-ranged",
@@ -2186,7 +3446,7 @@
    "categories": []
   },
   {
-   "table": 24,
+   "table": 36,
    "row": 4,
    "name": "Irontalon",
    "kind": "weapon-ranged",
@@ -2201,7 +3461,7 @@
    "categories": []
   },
   {
-   "table": 24,
+   "table": 36,
    "row": 5,
    "name": "Shotgun Pistol",
    "kind": "weapon-ranged",
@@ -2216,7 +3476,7 @@
    "categories": []
   },
   {
-   "table": 25,
+   "table": 37,
    "row": 0,
    "name": "Bulkhead Cutters†",
    "kind": "weapon-thrown-or-grenade",
@@ -2231,7 +3491,7 @@
    "categories": []
   },
   {
-   "table": 25,
+   "table": 37,
    "row": 1,
    "name": "Armoured Gauntlet",
    "kind": "weapon-thrown-or-grenade",
@@ -2246,7 +3506,7 @@
    "categories": []
   },
   {
-   "table": 25,
+   "table": 37,
    "row": 2,
    "name": "Boarding Pike†",
    "kind": "weapon-thrown-or-grenade",
@@ -2261,7 +3521,7 @@
    "categories": []
   },
   {
-   "table": 25,
+   "table": 37,
    "row": 3,
    "name": "Chimera Pistol Sword*",
    "kind": "weapon-thrown-or-grenade",
@@ -2276,7 +3536,7 @@
    "categories": []
   },
   {
-   "table": 25,
+   "table": 37,
    "row": 4,
    "name": "Kraken Tooth Dagger",
    "kind": "weapon-thrown-or-grenade",
@@ -2291,7 +3551,7 @@
    "categories": []
   },
   {
-   "table": 25,
+   "table": 37,
    "row": 5,
    "name": "Man-Catcher†",
    "kind": "weapon-thrown-or-grenade",
@@ -2306,7 +3566,7 @@
    "categories": []
   },
   {
-   "table": 25,
+   "table": 37,
    "row": 6,
    "name": "Naval Shield",
    "kind": "weapon-thrown-or-grenade",
@@ -2321,7 +3581,7 @@
    "categories": []
   },
   {
-   "table": 25,
+   "table": 37,
    "row": 7,
    "name": "Short Sword",
    "kind": "weapon-thrown-or-grenade",
@@ -2336,7 +3596,7 @@
    "categories": []
   },
   {
-   "table": 25,
+   "table": 37,
    "row": 8,
    "name": "Neural Whip",
    "kind": "weapon-thrown-or-grenade",
@@ -2351,7 +3611,7 @@
    "categories": []
   },
   {
-   "table": 25,
+   "table": 37,
    "row": 9,
    "name": "Officer’s Cutlass",
    "kind": "weapon-thrown-or-grenade",
@@ -2366,7 +3626,7 @@
    "categories": []
   },
   {
-   "table": 25,
+   "table": 37,
    "row": 10,
    "name": "Shock-Staff†",
    "kind": "weapon-thrown-or-grenade",
@@ -2381,7 +3641,7 @@
    "categories": []
   },
   {
-   "table": 26,
+   "table": 38,
    "row": 0,
    "name": "Blazer Shotgun Shells†",
    "kind": "gear",
@@ -2396,7 +3656,7 @@
    "categories": []
   },
   {
-   "table": 26,
+   "table": 38,
    "row": 1,
    "name": "Boarding Armour",
    "kind": "gear",
@@ -2411,7 +3671,7 @@
    "categories": []
   },
   {
-   "table": 26,
+   "table": 38,
    "row": 2,
    "name": "Emergency Kit",
    "kind": "gear",
@@ -2426,7 +3686,7 @@
    "categories": []
   },
   {
-   "table": 26,
+   "table": 38,
    "row": 3,
    "name": "Jump Pack",
    "kind": "gear",
@@ -2441,7 +3701,7 @@
    "categories": []
   },
   {
-   "table": 26,
+   "table": 38,
    "row": 4,
    "name": "Magboots",
    "kind": "gear",
@@ -2456,7 +3716,7 @@
    "categories": []
   },
   {
-   "table": 26,
+   "table": 38,
    "row": 5,
    "name": "Melta Gel†",
    "kind": "gear",
@@ -2471,7 +3731,7 @@
    "categories": []
   },
   {
-   "table": 26,
+   "table": 38,
    "row": 6,
    "name": "Navis Prima",
    "kind": "gear",
@@ -2482,7 +3742,7 @@
    "categories": []
   },
   {
-   "table": 26,
+   "table": 38,
    "row": 7,
    "name": "Ploin Juice†",
    "kind": "gear",
@@ -2497,7 +3757,7 @@
    "categories": []
   },
   {
-   "table": 26,
+   "table": 38,
    "row": 8,
    "name": "Selenite Void Suit",
    "kind": "gear",
@@ -2512,7 +3772,7 @@
    "categories": []
   },
   {
-   "table": 26,
+   "table": 38,
    "row": 9,
    "name": "with Impellor",
    "kind": "gear",
@@ -2523,7 +3783,7 @@
    "categories": []
   },
   {
-   "table": 26,
+   "table": 38,
    "row": 10,
    "name": "Void Rounds†",
    "kind": "gear",
@@ -2538,7 +3798,7 @@
    "categories": []
   },
   {
-   "table": 27,
+   "table": 39,
    "row": 0,
    "name": "Garm Pattern",
    "kind": "weapon-ranged",
@@ -2553,7 +3813,7 @@
    "categories": []
   },
   {
-   "table": 27,
+   "table": 39,
    "row": 1,
    "name": "Scourge Boltgun",
    "kind": "weapon-ranged",
@@ -2568,7 +3828,7 @@
    "chars": 375
   },
   {
-   "table": 28,
+   "table": 40,
    "row": 0,
    "name": "Heavy Flamer",
    "kind": "weapon-ranged",
@@ -2588,7 +3848,7 @@
    "category_text": "Heavy Flamer Class: Heavy (Flamer) Large and heavy, these weapons require a crew of two men, one to aim and carry the barrel, and the other saddled with the delightful job of having a large tank of promethium strapped to their back. Heavy Flamers are ideal for immolating entire swaths of enemy with each shot, and serve as an effective terror weapon."
   },
   {
-   "table": 28,
+   "table": 40,
    "row": 1,
    "name": "Voss Pattern",
    "kind": "weapon-ranged",
@@ -2603,7 +3863,7 @@
    "categories": []
   },
   {
-   "table": 29,
+   "table": 41,
    "row": 0,
    "name": "Fury",
    "kind": "weapon-ranged",
@@ -2618,7 +3878,7 @@
    "chars": 233
   },
   {
-   "table": 29,
+   "table": 41,
    "row": 1,
    "name": "Hellgun",
    "kind": "weapon-ranged",
@@ -2633,7 +3893,7 @@
    "categories": []
   },
   {
-   "table": 29,
+   "table": 41,
    "row": 2,
    "name": "Hellpistol",
    "kind": "weapon-ranged",
@@ -2648,7 +3908,7 @@
    "categories": []
   },
   {
-   "table": 29,
+   "table": 41,
    "row": 3,
    "name": "Laslock",
    "kind": "weapon-ranged",
@@ -2663,7 +3923,7 @@
    "categories": []
   },
   {
-   "table": 29,
+   "table": 41,
    "row": 4,
    "name": "Mark III",
    "kind": "weapon-ranged",
@@ -2678,7 +3938,7 @@
    "chars": 546
   },
   {
-   "table": 29,
+   "table": 41,
    "row": 5,
    "name": "Mark IV",
    "kind": "weapon-ranged",
@@ -2693,7 +3953,7 @@
    "chars": 246
   },
   {
-   "table": 29,
+   "table": 41,
    "row": 6,
    "name": "Multi-Laser",
    "kind": "weapon-ranged",
@@ -2708,7 +3968,7 @@
    "categories": []
   },
   {
-   "table": 29,
+   "table": 41,
    "row": 7,
    "name": "Roth Pattern",
    "kind": "weapon-ranged",
@@ -2723,7 +3983,7 @@
    "chars": 391
   },
   {
-   "table": 29,
+   "table": 41,
    "row": 8,
    "name": "Stormfront",
    "kind": "weapon-ranged",
@@ -2738,7 +3998,7 @@
    "categories": []
   },
   {
-   "table": 29,
+   "table": 41,
    "row": 9,
    "name": "Twin Lasgun",
    "kind": "weapon-ranged",
@@ -2753,7 +4013,7 @@
    "categories": []
   },
   {
-   "table": 30,
+   "table": 42,
    "row": 0,
    "name": "Aux GL",
    "kind": "weapon-ranged",
@@ -2764,7 +4024,7 @@
    "categories": []
   },
   {
-   "table": 30,
+   "table": 42,
    "row": 1,
    "name": "Disposable Launcher",
    "kind": "weapon-ranged",
@@ -2779,7 +4039,7 @@
    "categories": []
   },
   {
-   "table": 30,
+   "table": 42,
    "row": 2,
    "name": "Missile Launcher",
    "kind": "weapon-ranged",
@@ -2794,7 +4054,7 @@
    "categories": []
   },
   {
-   "table": 31,
+   "table": 43,
    "row": 0,
    "name": "Multi-Melta",
    "kind": "weapon-ranged",
@@ -2809,7 +4069,7 @@
    "categories": []
   },
   {
-   "table": 31,
+   "table": 43,
    "row": 1,
    "name": "Ultimo",
    "kind": "weapon-ranged",
@@ -2824,7 +4084,7 @@
    "chars": 234
   },
   {
-   "table": 31,
+   "table": 43,
    "row": 2,
    "name": "Thermal Lance",
    "kind": "weapon-ranged",
@@ -2839,7 +4099,7 @@
    "categories": []
   },
   {
-   "table": 32,
+   "table": 44,
    "row": 0,
    "name": "Plasma Blaster",
    "kind": "weapon-ranged",
@@ -2854,7 +4114,7 @@
    "categories": []
   },
   {
-   "table": 32,
+   "table": 44,
    "row": 1,
    "name": "Plasma Cannon",
    "kind": "weapon-ranged",
@@ -2869,7 +4129,7 @@
    "categories": []
   },
   {
-   "table": 32,
+   "table": 44,
    "row": 2,
    "name": "Mark III Sunfury",
    "kind": "weapon-ranged",
@@ -2884,7 +4144,7 @@
    "chars": 452
   },
   {
-   "table": 33,
+   "table": 45,
    "row": 0,
    "name": "Alcher Mark IV",
    "kind": "weapon-ranged",
@@ -2899,7 +4159,7 @@
    "categories": []
   },
   {
-   "table": 33,
+   "table": 45,
    "row": 1,
    "name": "Assault Cannon",
    "kind": "weapon-ranged",
@@ -2914,7 +4174,7 @@
    "categories": []
   },
   {
-   "table": 33,
+   "table": 45,
    "row": 2,
    "name": "Autocannon",
    "kind": "weapon-ranged",
@@ -2929,7 +4189,7 @@
    "categories": []
   },
   {
-   "table": 33,
+   "table": 45,
    "row": 3,
    "name": "Dorcas Pattern",
    "kind": "weapon-ranged",
@@ -2944,7 +4204,7 @@
    "chars": 373
   },
   {
-   "table": 33,
+   "table": 45,
    "row": 4,
    "name": "Orthlak Mark IV",
    "kind": "weapon-ranged",
@@ -2959,7 +4219,7 @@
    "chars": 438
   },
   {
-   "table": 34,
+   "table": 46,
    "row": 0,
    "name": "Frag Missile",
    "kind": "weapon-ranged",
@@ -2974,7 +4234,7 @@
    "categories": []
   },
   {
-   "table": 34,
+   "table": 46,
    "row": 1,
    "name": "Inferno/Thermal",
    "kind": "weapon-ranged",
@@ -2989,7 +4249,7 @@
    "categories": []
   },
   {
-   "table": 34,
+   "table": 46,
    "row": 2,
    "name": "Krak Missile",
    "kind": "weapon-ranged",
@@ -3004,7 +4264,7 @@
    "categories": []
   },
   {
-   "table": 34,
+   "table": 46,
    "row": 3,
    "name": "Mark III FG",
    "kind": "weapon-ranged",
@@ -3019,7 +4279,7 @@
    "chars": 204
   },
   {
-   "table": 34,
+   "table": 46,
    "row": 4,
    "name": "Stun",
    "kind": "weapon-ranged",
@@ -3034,7 +4294,7 @@
    "categories": []
   },
   {
-   "table": 35,
+   "table": 47,
    "row": 0,
    "name": "Det-Cord and Tape",
    "kind": "gear",
@@ -3049,7 +4309,7 @@
    "categories": []
   },
   {
-   "table": 35,
+   "table": 47,
    "row": 1,
    "name": "Fyceline",
    "kind": "gear",
@@ -3064,7 +4324,7 @@
    "categories": []
   },
   {
-   "table": 35,
+   "table": 47,
    "row": 2,
    "name": "Limpet Mine",
    "kind": "gear",
@@ -3079,7 +4339,7 @@
    "categories": []
   },
   {
-   "table": 35,
+   "table": 47,
    "row": 3,
    "name": "Melta Bomb",
    "kind": "gear",
@@ -3094,7 +4354,7 @@
    "categories": []
   },
   {
-   "table": 35,
+   "table": 47,
    "row": 4,
    "name": "Promethium",
    "kind": "gear",
@@ -3109,7 +4369,7 @@
    "categories": []
   },
   {
-   "table": 36,
+   "table": 48,
    "row": 0,
    "name": "Duplus Ammo Clips",
    "kind": "gear",
@@ -3120,7 +4380,7 @@
    "categories": []
   },
   {
-   "table": 36,
+   "table": 48,
    "row": 1,
    "name": "Forearm Weapon Mounting",
    "kind": "gear",
@@ -3135,7 +4395,7 @@
    "categories": []
   },
   {
-   "table": 36,
+   "table": 48,
    "row": 2,
    "name": "Hellgun Capacitor 50/full clip",
    "kind": "gear",
@@ -3146,7 +4406,7 @@
    "categories": []
   },
   {
-   "table": 36,
+   "table": 48,
    "row": 3,
    "name": "Targeter",
    "kind": "gear",
@@ -3161,7 +4421,7 @@
    "categories": []
   },
   {
-   "table": 36,
+   "table": 48,
    "row": 4,
    "name": "Tripod and Bipods",
    "kind": "gear",
@@ -3176,7 +4436,7 @@
    "categories": []
   },
   {
-   "table": 37,
+   "table": 49,
    "row": 0,
    "name": "Power Fist†",
    "kind": "weapon-thrown-or-grenade",
@@ -3191,7 +4451,7 @@
    "categories": []
   },
   {
-   "table": 37,
+   "table": 49,
    "row": 1,
    "name": "Power Longsword††",
    "kind": "weapon-thrown-or-grenade",
@@ -3206,7 +4466,7 @@
    "categories": []
   },
   {
-   "table": 38,
+   "table": 50,
    "row": 0,
    "name": "Combat Knife",
    "kind": "weapon-thrown-or-grenade",
@@ -3221,7 +4481,7 @@
    "categories": []
   },
   {
-   "table": 38,
+   "table": 50,
    "row": 1,
    "name": "Guard Shield",
    "kind": "weapon-thrown-or-grenade",
@@ -3236,7 +4496,7 @@
    "categories": []
   },
   {
-   "table": 38,
+   "table": 50,
    "row": 2,
    "name": "Trophy Knife",
    "kind": "weapon-thrown-or-grenade",
@@ -3251,7 +4511,7 @@
    "categories": []
   },
   {
-   "table": 39,
+   "table": 51,
    "row": 0,
    "name": "Windrider Carapace",
    "kind": "armour",
@@ -3266,7 +4526,7 @@
    "categories": []
   },
   {
-   "table": 39,
+   "table": 51,
    "row": 1,
    "name": "Flak Greatcoat",
    "kind": "armour",
@@ -3281,7 +4541,7 @@
    "categories": []
   },
   {
-   "table": 39,
+   "table": 51,
    "row": 2,
    "name": "Lidhl Power Armour",
    "kind": "armour",
@@ -3296,7 +4556,7 @@
    "categories": []
   },
   {
-   "table": 39,
+   "table": 51,
    "row": 3,
    "name": "Refractor Field",
    "kind": "armour",
@@ -3311,7 +4571,7 @@
    "categories": []
   },
   {
-   "table": 40,
+   "table": 52,
    "row": 0,
    "name": "The 9-70 Entrenching Tool",
    "kind": "gear",
@@ -3326,7 +4586,7 @@
    "categories": []
   },
   {
-   "table": 40,
+   "table": 52,
    "row": 1,
    "name": "Backpack or Field Sack",
    "kind": "gear",
@@ -3341,7 +4601,7 @@
    "categories": []
   },
   {
-   "table": 40,
+   "table": 52,
    "row": 2,
    "name": "Bedroll",
    "kind": "gear",
@@ -3356,7 +4616,7 @@
    "categories": []
   },
   {
-   "table": 40,
+   "table": 52,
    "row": 3,
    "name": "Compass/Orienting Device",
    "kind": "gear",
@@ -3371,7 +4631,7 @@
    "categories": []
   },
   {
-   "table": 40,
+   "table": 52,
    "row": 4,
    "name": "Dog Tags",
    "kind": "gear",
@@ -3386,7 +4646,7 @@
    "categories": []
   },
   {
-   "table": 40,
+   "table": 52,
    "row": 5,
    "name": "Hostile Weather Gear",
    "kind": "gear",
@@ -3401,7 +4661,7 @@
    "categories": []
   },
   {
-   "table": 40,
+   "table": 52,
    "row": 6,
    "name": "The Imperial Infantryman’s Uplifting Primer",
    "kind": "gear",
@@ -3416,7 +4676,7 @@
    "categories": []
   },
   {
-   "table": 40,
+   "table": 52,
    "row": 7,
    "name": "Infantry Lamp Pack",
    "kind": "gear",
@@ -3431,7 +4691,7 @@
    "categories": []
   },
   {
-   "table": 40,
+   "table": 52,
    "row": 8,
    "name": "Mess Kit",
    "kind": "gear",
@@ -3446,7 +4706,7 @@
    "categories": []
   },
   {
-   "table": 40,
+   "table": 52,
    "row": 9,
    "name": "Personal Grooming Kit",
    "kind": "gear",
@@ -3461,7 +4721,7 @@
    "categories": []
   },
   {
-   "table": 40,
+   "table": 52,
    "row": 10,
    "name": "Sandbags",
    "kind": "gear",
@@ -3476,7 +4736,7 @@
    "categories": []
   },
   {
-   "table": 40,
+   "table": 52,
    "row": 11,
    "name": "Tent",
    "kind": "gear",
@@ -3491,7 +4751,7 @@
    "categories": []
   },
   {
-   "table": 40,
+   "table": 52,
    "row": 12,
    "name": "Tool Kit",
    "kind": "gear",
@@ -3506,7 +4766,7 @@
    "categories": []
   },
   {
-   "table": 40,
+   "table": 52,
    "row": 13,
    "name": "Uniform",
    "kind": "gear",
@@ -3521,7 +4781,7 @@
    "categories": []
   },
   {
-   "table": 40,
+   "table": 52,
    "row": 14,
    "name": "Weapon/Gear Storage",
    "kind": "gear",
@@ -3536,7 +4796,7 @@
    "categories": []
   },
   {
-   "table": 40,
+   "table": 52,
    "row": 15,
    "name": "Weapon Maintenance Kit",
    "kind": "gear",
@@ -3551,7 +4811,7 @@
    "categories": []
   },
   {
-   "table": 40,
+   "table": 52,
    "row": 16,
    "name": "Whistle",
    "kind": "gear",
@@ -3566,7 +4826,7 @@
    "categories": []
   },
   {
-   "table": 41,
+   "table": 53,
    "row": 0,
    "name": "Civilian Relief Rations",
    "kind": "gear",
@@ -3577,7 +4837,7 @@
    "categories": []
   },
   {
-   "table": 41,
+   "table": 53,
    "row": 1,
    "name": "Combat Ration Pack",
    "kind": "gear",
@@ -3592,7 +4852,7 @@
    "categories": []
   },
   {
-   "table": 41,
+   "table": 53,
    "row": 2,
    "name": "Daily Prayers",
    "kind": "gear",
@@ -3607,7 +4867,7 @@
    "categories": []
   },
   {
-   "table": 41,
+   "table": 53,
    "row": 3,
    "name": "Emergency Rations",
    "kind": "gear",
@@ -3622,7 +4882,7 @@
    "categories": []
   },
   {
-   "table": 41,
+   "table": 53,
    "row": 4,
    "name": "Long Duration Ration Pack",
    "kind": "gear",
@@ -3637,7 +4897,7 @@
    "categories": []
   },
   {
-   "table": 42,
+   "table": 54,
    "row": 0,
    "name": "Cast Spray†",
    "kind": "gear",
@@ -3652,7 +4912,7 @@
    "categories": []
   },
   {
-   "table": 42,
+   "table": 54,
    "row": 1,
    "name": "Counterseptic Drugs†",
    "kind": "gear",
@@ -3663,7 +4923,7 @@
    "categories": []
   },
   {
-   "table": 42,
+   "table": 54,
    "row": 2,
    "name": "Ghostfire Extract†",
    "kind": "gear",
@@ -3678,7 +4938,7 @@
    "categories": []
   },
   {
-   "table": 42,
+   "table": 54,
    "row": 3,
    "name": "Halo†",
    "kind": "gear",
@@ -3693,7 +4953,7 @@
    "categories": []
   },
   {
-   "table": 42,
+   "table": 54,
    "row": 4,
    "name": "Kick†",
    "kind": "gear",
@@ -3708,7 +4968,7 @@
    "categories": []
   },
   {
-   "table": 42,
+   "table": 54,
    "row": 5,
    "name": "Rainbow†",
    "kind": "gear",
@@ -3723,7 +4983,7 @@
    "categories": []
   },
   {
-   "table": 42,
+   "table": 54,
    "row": 6,
    "name": "Synth-Skin†",
    "kind": "gear",
@@ -3738,7 +4998,7 @@
    "categories": []
   },
   {
-   "table": 42,
+   "table": 54,
    "row": 7,
    "name": "Toxin Wands",
    "kind": "gear",
@@ -3753,7 +5013,7 @@
    "categories": []
   },
   {
-   "table": 43,
+   "table": 55,
    "row": 0,
    "name": "Catechist",
    "kind": "weapon-ranged",
@@ -3768,7 +5028,7 @@
    "categories": []
   },
   {
-   "table": 43,
+   "table": 55,
    "row": 1,
    "name": "Sacristan Bolter",
    "kind": "weapon-ranged",
@@ -3779,7 +5039,7 @@
    "categories": []
   },
   {
-   "table": 44,
+   "table": 56,
    "row": 0,
    "name": "Eviscerator†",
    "kind": "weapon-thrown-or-grenade",
@@ -3794,7 +5054,7 @@
    "categories": []
   },
   {
-   "table": 45,
+   "table": 57,
    "row": 0,
    "name": "Witch Lance",
    "kind": "weapon-thrown-or-grenade",
@@ -3809,7 +5069,7 @@
    "categories": []
   },
   {
-   "table": 46,
+   "table": 58,
    "row": 0,
    "name": "Force Axe",
    "kind": "weapon-thrown-or-grenade",
@@ -3829,7 +5089,7 @@
    "category_text": "Class: Melee (Primitive) Made from the rarest materials and interlaced with psychic reactive and channelling circuitry of a design said to have originated with the Emperor himself when he walked among mortal men, force weapons are capable of channelling the mental power and aggression of a psyker into deadly, realityrending force. It is theoretically possible to create force weapons in almost any form, and several unique and potent variants, such as the Nemesis weapons of the Grey Knights and the legendarily destructive Daemonhammers, exist. The three commonest types of force weapons are given here, the force sword, force axe and force staff. Unless wielded by a psyker, force weapons simply count as a Good Craftsmanship Mono variant of their standard Primitive weapon type (see pages 128 and 142 of Dark Heresy). However, in the hands of a wielder with a Psy Rating, they are much more. For every point of Psy Rating the wielder has, the weapon’s Damage and Penetration increases by +1. For example, a force sword wielded by a character with Psy Rating 3 would inflict 1d10+3 R (plus SB) and have a Penetration of 5."
   },
   {
-   "table": 46,
+   "table": 58,
    "row": 1,
    "name": "Force Staff†",
    "kind": "weapon-thrown-or-grenade",
@@ -3849,7 +5109,7 @@
    "category_text": "Class: Melee (Primitive) Made from the rarest materials and interlaced with psychic reactive and channelling circuitry of a design said to have originated with the Emperor himself when he walked among mortal men, force weapons are capable of channelling the mental power and aggression of a psyker into deadly, realityrending force. It is theoretically possible to create force weapons in almost any form, and several unique and potent variants, such as the Nemesis weapons of the Grey Knights and the legendarily destructive Daemonhammers, exist. The three commonest types of force weapons are given here, the force sword, force axe and force staff. Unless wielded by a psyker, force weapons simply count as a Good Craftsmanship Mono variant of their standard Primitive weapon type (see pages 128 and 142 of Dark Heresy). However, in the hands of a wielder with a Psy Rating, they are much more. For every point of Psy Rating the wielder has, the weapon’s Damage and Penetration increases by +1. For example, a force sword wielded by a character with Psy Rating 3 would inflict 1d10+3 R (plus SB) and have a Penetration of 5."
   },
   {
-   "table": 46,
+   "table": 58,
    "row": 2,
    "name": "Force Sword",
    "kind": "weapon-thrown-or-grenade",
@@ -3869,7 +5129,7 @@
    "category_text": "Class: Melee (Primitive) Made from the rarest materials and interlaced with psychic reactive and channelling circuitry of a design said to have originated with the Emperor himself when he walked among mortal men, force weapons are capable of channelling the mental power and aggression of a psyker into deadly, realityrending force. It is theoretically possible to create force weapons in almost any form, and several unique and potent variants, such as the Nemesis weapons of the Grey Knights and the legendarily destructive Daemonhammers, exist. The three commonest types of force weapons are given here, the force sword, force axe and force staff. Unless wielded by a psyker, force weapons simply count as a Good Craftsmanship Mono variant of their standard Primitive weapon type (see pages 128 and 142 of Dark Heresy). However, in the hands of a wielder with a Psy Rating, they are much more. For every point of Psy Rating the wielder has, the weapon’s Damage and Penetration increases by +1. For example, a force sword wielded by a character with Psy Rating 3 would inflict 1d10+3 R (plus SB) and have a Penetration of 5."
   },
   {
-   "table": 47,
+   "table": 59,
    "row": 0,
    "name": "Hexagramatic Wards",
    "kind": "armour",
@@ -3884,7 +5144,7 @@
    "categories": []
   },
   {
-   "table": 47,
+   "table": 59,
    "row": 1,
    "name": "Rosarius",
    "kind": "armour",
@@ -3899,7 +5159,7 @@
    "categories": []
   },
   {
-   "table": 48,
+   "table": 60,
    "row": 0,
    "name": "Blessed Ammunition",
    "kind": "gear",
@@ -3914,7 +5174,7 @@
    "categories": []
   },
   {
-   "table": 48,
+   "table": 60,
    "row": 1,
    "name": "Null Box",
    "kind": "gear",
@@ -3929,7 +5189,7 @@
    "categories": []
   },
   {
-   "table": 48,
+   "table": 60,
    "row": 2,
    "name": "Amulet",
    "kind": "gear",
@@ -3949,7 +5209,7 @@
    "category_text": "Somewhat esoteric examples of techno-arcana, these devices can at least partially disrupt psychic energy and offer some degree of protection against the dark arts of the psyker and the witch. Expensive and rare, their use is largely restricted to the agents of the Holy Ordos, the Mechanicus itself and those among the Imperium’s elites whose paranoia often matches their vast wealth. Much more powerful examples of anti-psy technology do exist but they have a tendency to be exceeding rare and often unique. Psy-jammers can be obtained in two types: a protective amulet and a cranial implant. The amulet has the disadvantage that it can be physically removed; but while the implant cannot be so easily countered, it can have unpleasant long-term side effects to the user. A psy-jammer grants its wearer a +20 bonus on any Test involved to resist the effects of a Psychic Power and +10 bonus Perhaps the greatest foe any Inquisitor fears to face is one of their own number turned renegade. The sealed and proscribed annals of Imperial history accounts the dark paths of some whose very names have become bywords of treachery and destruction, but for the Calixian Conclave, there is no renegade in living memory more reviled than Erya Nephthys. Renowned as a dogmatic Monodominant within Ordo Hereticus, beneath Erya’s façade shadows grew and festered in her heart: she had become utterly and secretly obsessed with her own survival at all costs. Wounded many times over her career, she had lost an arm to a Daemon on Sinophia, been resuscitated twice and had to spend a full year convalescing after terrible events on the ill-famed world of Dusk. It was this last horror that drove her over the edge. Secretly for years she had bent her efforts to pursuing those like her—obsessed with death and immortality. She hunted down necro-cults and heretek vivisectors, destroyed them and keeping their secrets for herself to conduct blasphemous sorceries to conquer the grave. After an armed raid on the Genators of the Hippocrasian Agglomeration, she sparked a schism between the Mechanicus and the Holy Ordos that threatened outright conflict. Recalled to the Tricorn Palace on Scintilla to explain her actions, when she did return it was no more than a ruse, and using terrible and unguessed at sorceries and forbidden sciences, she struck, slaying several Inquisitors and scores of Acolytes before stealing several artefacts from the deep vaults and making her escape. In response, the wrath of the Ordos was terrible to behold and, united in grief for the fallen and outrage at Erya’s crime, it acted with single and terrible purpose. The pursuit lasted for fifteen years and left no stone unturned, regardless of the consequences. Erya and her agents were hounded from the Scarus Drift to the far side of the Hazeroth Abyss, and as she died for a final time, burning in the blaze of Witch Finder Rykehuss’s inferno pistol, she swore she would yet rise again to avenge herself on the living. Her ashes now remain in a sealed vault in the depths of the Tricorn Palace. on Tests to resist possession attacks. The jammer, however, has no effect on psychic attacks that inflict direct physical Damage. Psykers cannot use psy-jammers (they naturally overload them)."
   },
   {
-   "table": 48,
+   "table": 60,
    "row": 3,
    "name": "Implant",
    "kind": "gear",
@@ -3969,7 +5229,7 @@
    "category_text": "Somewhat esoteric examples of techno-arcana, these devices can at least partially disrupt psychic energy and offer some degree of protection against the dark arts of the psyker and the witch. Expensive and rare, their use is largely restricted to the agents of the Holy Ordos, the Mechanicus itself and those among the Imperium’s elites whose paranoia often matches their vast wealth. Much more powerful examples of anti-psy technology do exist but they have a tendency to be exceeding rare and often unique. Psy-jammers can be obtained in two types: a protective amulet and a cranial implant. The amulet has the disadvantage that it can be physically removed; but while the implant cannot be so easily countered, it can have unpleasant long-term side effects to the user. A psy-jammer grants its wearer a +20 bonus on any Test involved to resist the effects of a Psychic Power and +10 bonus Perhaps the greatest foe any Inquisitor fears to face is one of their own number turned renegade. The sealed and proscribed annals of Imperial history accounts the dark paths of some whose very names have become bywords of treachery and destruction, but for the Calixian Conclave, there is no renegade in living memory more reviled than Erya Nephthys. Renowned as a dogmatic Monodominant within Ordo Hereticus, beneath Erya’s façade shadows grew and festered in her heart: she had become utterly and secretly obsessed with her own survival at all costs. Wounded many times over her career, she had lost an arm to a Daemon on Sinophia, been resuscitated twice and had to spend a full year convalescing after terrible events on the ill-famed world of Dusk. It was this last horror that drove her over the edge. Secretly for years she had bent her efforts to pursuing those like her—obsessed with death and immortality. She hunted down necro-cults and heretek vivisectors, destroyed them and keeping their secrets for herself to conduct blasphemous sorceries to conquer the grave. After an armed raid on the Genators of the Hippocrasian Agglomeration, she sparked a schism between the Mechanicus and the Holy Ordos that threatened outright conflict. Recalled to the Tricorn Palace on Scintilla to explain her actions, when she did return it was no more than a ruse, and using terrible and unguessed at sorceries and forbidden sciences, she struck, slaying several Inquisitors and scores of Acolytes before stealing several artefacts from the deep vaults and making her escape. In response, the wrath of the Ordos was terrible to behold and, united in grief for the fallen and outrage at Erya’s crime, it acted with single and terrible purpose. The pursuit lasted for fifteen years and left no stone unturned, regardless of the consequences. Erya and her agents were hounded from the Scarus Drift to the far side of the Hazeroth Abyss, and as she died for a final time, burning in the blaze of Witch Finder Rykehuss’s inferno pistol, she swore she would yet rise again to avenge herself on the living. Her ashes now remain in a sealed vault in the depths of the Tricorn Palace. on Tests to resist possession attacks. The jammer, however, has no effect on psychic attacks that inflict direct physical Damage. Psykers cannot use psy-jammers (they naturally overload them)."
   },
   {
-   "table": 48,
+   "table": 60,
    "row": 4,
    "name": "Psy-Tracker",
    "kind": "gear",
@@ -3984,7 +5244,7 @@
    "categories": []
   },
   {
-   "table": 48,
+   "table": 60,
    "row": 5,
    "name": "Psycannon Bolts",
    "kind": "gear",
@@ -3999,7 +5259,7 @@
    "categories": []
   },
   {
-   "table": 48,
+   "table": 60,
    "row": 6,
    "name": "Sanctified Weapon",
    "kind": "gear",
@@ -4014,7 +5274,7 @@
    "categories": []
   },
   {
-   "table": 49,
+   "table": 61,
    "row": 0,
    "name": "Black Grimoire",
    "kind": "gear",
@@ -4029,7 +5289,7 @@
    "categories": []
   },
   {
-   "table": 49,
+   "table": 61,
    "row": 1,
    "name": "Cherubim",
    "kind": "gear",
@@ -4044,7 +5304,7 @@
    "categories": []
   },
   {
-   "table": 49,
+   "table": 61,
    "row": 2,
    "name": "Drusine Incense",
    "kind": "gear",
@@ -4059,7 +5319,7 @@
    "categories": []
   },
   {
-   "table": 49,
+   "table": 61,
    "row": 3,
    "name": "Thurible",
    "kind": "gear",
@@ -4070,7 +5330,7 @@
    "categories": []
   },
   {
-   "table": 49,
+   "table": 61,
    "row": 4,
    "name": "Excruciator",
    "kind": "gear",
@@ -4085,7 +5345,7 @@
    "categories": []
   },
   {
-   "table": 49,
+   "table": 61,
    "row": 5,
    "name": "Icon of Holy Wrath",
    "kind": "gear",
@@ -4100,7 +5360,7 @@
    "categories": []
   },
   {
-   "table": 49,
+   "table": 61,
    "row": 6,
    "name": "Torpor (Drug)",
    "kind": "gear",
@@ -4115,7 +5375,7 @@
    "categories": []
   },
   {
-   "table": 50,
+   "table": 62,
    "row": 0,
    "name": "Angelus",
    "kind": "weapon-ranged",
@@ -4126,7 +5386,7 @@
    "categories": []
   },
   {
-   "table": 50,
+   "table": 62,
    "row": 1,
    "name": "Boltgun",
    "kind": "weapon-ranged",
@@ -4137,7 +5397,7 @@
    "categories": []
   },
   {
-   "table": 50,
+   "table": 62,
    "row": 2,
    "name": "Bolt Pistol",
    "kind": "weapon-ranged",
@@ -4148,7 +5408,7 @@
    "categories": []
   },
   {
-   "table": 50,
+   "table": 62,
    "row": 3,
    "name": "Garm Pattern",
    "kind": "weapon-ranged",
@@ -4163,7 +5423,7 @@
    "chars": 425
   },
   {
-   "table": 50,
+   "table": 62,
    "row": 4,
    "name": "Heavy Bolter",
    "kind": "weapon-ranged",
@@ -4174,7 +5434,7 @@
    "categories": []
   },
   {
-   "table": 50,
+   "table": 62,
    "row": 5,
    "name": "Mauler",
    "kind": "weapon-ranged",
@@ -4185,7 +5445,7 @@
    "categories": []
   },
   {
-   "table": 50,
+   "table": 62,
    "row": 6,
    "name": "Sacristan Bolter",
    "kind": "weapon-ranged",
@@ -4196,7 +5456,7 @@
    "categories": []
   },
   {
-   "table": 50,
+   "table": 62,
    "row": 7,
    "name": "Scourge Boltgun",
    "kind": "weapon-ranged",
@@ -4211,7 +5471,7 @@
    "chars": 375
   },
   {
-   "table": 50,
+   "table": 62,
    "row": 8,
    "name": "Spitfire",
    "kind": "weapon-ranged",
@@ -4222,7 +5482,7 @@
    "categories": []
   },
   {
-   "table": 51,
+   "table": 63,
    "row": 0,
    "name": "Aegis-Redback",
    "kind": "weapon-ranged",
@@ -4233,7 +5493,7 @@
    "categories": []
   },
   {
-   "table": 51,
+   "table": 63,
    "row": 1,
    "name": "Fedrid Razor Disk",
    "kind": "weapon-ranged",
@@ -4244,7 +5504,7 @@
    "categories": []
   },
   {
-   "table": 51,
+   "table": 63,
    "row": 2,
    "name": "Galvian Needler",
    "kind": "weapon-ranged",
@@ -4255,7 +5515,7 @@
    "categories": []
   },
   {
-   "table": 51,
+   "table": 63,
    "row": 3,
    "name": "Graviton Gun",
    "kind": "weapon-ranged",
@@ -4266,7 +5526,7 @@
    "categories": []
   },
   {
-   "table": 51,
+   "table": 63,
    "row": 4,
    "name": "Hypo Pistol",
    "kind": "weapon-ranged",
@@ -4277,7 +5537,7 @@
    "categories": []
   },
   {
-   "table": 51,
+   "table": 63,
    "row": 5,
    "name": "Needle Pistol",
    "kind": "weapon-ranged",
@@ -4288,7 +5548,7 @@
    "categories": []
   },
   {
-   "table": 51,
+   "table": 63,
    "row": 6,
    "name": "Needle Rifle",
    "kind": "weapon-ranged",
@@ -4299,7 +5559,7 @@
    "categories": []
   },
   {
-   "table": 51,
+   "table": 63,
    "row": 7,
    "name": "Rad-Cleanser",
    "kind": "weapon-ranged",
@@ -4310,7 +5570,7 @@
    "categories": []
   },
   {
-   "table": 51,
+   "table": 63,
    "row": 8,
    "name": "Shock Blaster",
    "kind": "weapon-ranged",
@@ -4321,7 +5581,7 @@
    "categories": []
   },
   {
-   "table": 51,
+   "table": 63,
    "row": 9,
    "name": "Volonx Thunderclap",
    "kind": "weapon-ranged",
@@ -4332,7 +5592,7 @@
    "categories": []
   },
   {
-   "table": 51,
+   "table": 63,
    "row": 10,
    "name": "Web Pistol",
    "kind": "weapon-ranged",
@@ -4343,7 +5603,7 @@
    "categories": []
   },
   {
-   "table": 51,
+   "table": 63,
    "row": 11,
    "name": "Webber",
    "kind": "weapon-ranged",
@@ -4354,7 +5614,7 @@
    "categories": []
   },
   {
-   "table": 51,
+   "table": 63,
    "row": 12,
    "name": "Widower",
    "kind": "weapon-ranged",
@@ -4365,7 +5625,7 @@
    "categories": []
   },
   {
-   "table": 52,
+   "table": 64,
    "row": 0,
    "name": "Burst",
    "kind": "weapon-ranged",
@@ -4376,7 +5636,7 @@
    "categories": []
   },
   {
-   "table": 52,
+   "table": 64,
    "row": 1,
    "name": "Destroyer",
    "kind": "weapon-ranged",
@@ -4387,7 +5647,7 @@
    "categories": []
   },
   {
-   "table": 52,
+   "table": 64,
    "row": 2,
    "name": "Flamer",
    "kind": "weapon-ranged",
@@ -4398,7 +5658,7 @@
    "categories": []
   },
   {
-   "table": 52,
+   "table": 64,
    "row": 3,
    "name": "Gas Torch",
    "kind": "weapon-ranged",
@@ -4409,7 +5669,7 @@
    "categories": []
   },
   {
-   "table": 52,
+   "table": 64,
    "row": 4,
    "name": "Hand Flamer",
    "kind": "weapon-ranged",
@@ -4420,7 +5680,7 @@
    "categories": []
   },
   {
-   "table": 52,
+   "table": 64,
    "row": 5,
    "name": "Heavy Flamer",
    "kind": "weapon-ranged",
@@ -4431,7 +5691,7 @@
    "categories": []
   },
   {
-   "table": 52,
+   "table": 64,
    "row": 6,
    "name": "Stingray",
    "kind": "weapon-ranged",
@@ -4442,7 +5702,7 @@
    "categories": []
   },
   {
-   "table": 52,
+   "table": 64,
    "row": 7,
    "name": "Tox Spray",
    "kind": "weapon-ranged",
@@ -4453,7 +5713,7 @@
    "categories": []
   },
   {
-   "table": 52,
+   "table": 64,
    "row": 8,
    "name": "Voss Pattern",
    "kind": "weapon-ranged",
@@ -4468,7 +5728,7 @@
    "chars": 365
   },
   {
-   "table": 53,
+   "table": 65,
    "row": 0,
    "name": "Civitas",
    "kind": "weapon-ranged",
@@ -4479,7 +5739,7 @@
    "categories": []
   },
   {
-   "table": 53,
+   "table": 65,
    "row": 1,
    "name": "Death Light",
    "kind": "weapon-ranged",
@@ -4490,7 +5750,7 @@
    "categories": []
   },
   {
-   "table": 53,
+   "table": 65,
    "row": 2,
    "name": "D’laku Hellgun",
    "kind": "weapon-ranged",
@@ -4501,7 +5761,7 @@
    "categories": []
   },
   {
-   "table": 53,
+   "table": 65,
    "row": 3,
    "name": "Drusus Prime",
    "kind": "weapon-ranged",
@@ -4512,7 +5772,7 @@
    "categories": []
   },
   {
-   "table": 53,
+   "table": 65,
    "row": 4,
    "name": "Duelling Las",
    "kind": "weapon-ranged",
@@ -4523,7 +5783,7 @@
    "categories": []
   },
   {
-   "table": 53,
+   "table": 65,
    "row": 5,
    "name": "Fury",
    "kind": "weapon-ranged",
@@ -4538,7 +5798,7 @@
    "chars": 233
   },
   {
-   "table": 53,
+   "table": 65,
    "row": 6,
    "name": "Hellgun",
    "kind": "weapon-ranged",
@@ -4549,7 +5809,7 @@
    "categories": []
   },
   {
-   "table": 53,
+   "table": 65,
    "row": 7,
    "name": "Hellpistol",
    "kind": "weapon-ranged",
@@ -4560,7 +5820,7 @@
    "categories": []
   },
   {
-   "table": 53,
+   "table": 65,
    "row": 8,
    "name": "Las Carbine",
    "kind": "weapon-ranged",
@@ -4571,7 +5831,7 @@
    "categories": []
   },
   {
-   "table": 53,
+   "table": 65,
    "row": 9,
    "name": "Lasgun",
    "kind": "weapon-ranged",
@@ -4582,7 +5842,7 @@
    "categories": []
   },
   {
-   "table": 53,
+   "table": 65,
    "row": 10,
    "name": "Laslock",
    "kind": "weapon-ranged",
@@ -4593,7 +5853,7 @@
    "categories": []
   },
   {
-   "table": 53,
+   "table": 65,
    "row": 11,
    "name": "Laspistol",
    "kind": "weapon-ranged",
@@ -4604,7 +5864,7 @@
    "categories": []
   },
   {
-   "table": 53,
+   "table": 65,
    "row": 12,
    "name": "Long Las",
    "kind": "weapon-ranged",
@@ -4615,7 +5875,7 @@
    "categories": []
   },
   {
-   "table": 53,
+   "table": 65,
    "row": 13,
    "name": "Mark III",
    "kind": "weapon-ranged",
@@ -4630,7 +5890,7 @@
    "chars": 546
   },
   {
-   "table": 53,
+   "table": 65,
    "row": 14,
    "name": "Mark IV",
    "kind": "weapon-ranged",
@@ -4645,7 +5905,7 @@
    "chars": 246
   },
   {
-   "table": 53,
+   "table": 65,
    "row": 15,
    "name": "Minerva-Aegis",
    "kind": "weapon-ranged",
@@ -4656,7 +5916,7 @@
    "categories": []
   },
   {
-   "table": 53,
+   "table": 65,
    "row": 16,
    "name": "MP Lascannon",
    "kind": "weapon-ranged",
@@ -4667,7 +5927,7 @@
    "categories": []
   },
   {
-   "table": 53,
+   "table": 65,
    "row": 17,
    "name": "Multi-Laser",
    "kind": "weapon-ranged",
@@ -4678,7 +5938,7 @@
    "categories": []
   },
   {
-   "table": 53,
+   "table": 65,
    "row": 18,
    "name": "Palantine",
    "kind": "weapon-ranged",
@@ -4689,7 +5949,7 @@
    "categories": []
   },
   {
-   "table": 53,
+   "table": 65,
    "row": 19,
    "name": "Roth Pattern",
    "kind": "weapon-ranged",
@@ -4704,7 +5964,7 @@
    "chars": 391
   },
   {
-   "table": 53,
+   "table": 65,
    "row": 20,
    "name": "Series-S Venom",
    "kind": "weapon-ranged",
@@ -4715,7 +5975,7 @@
    "categories": []
   },
   {
-   "table": 53,
+   "table": 65,
    "row": 21,
    "name": "Steel Burner",
    "kind": "weapon-ranged",
@@ -4726,7 +5986,7 @@
    "categories": []
   },
   {
-   "table": 53,
+   "table": 65,
    "row": 22,
    "name": "Stormfront",
    "kind": "weapon-ranged",
@@ -4737,7 +5997,7 @@
    "categories": []
   },
   {
-   "table": 53,
+   "table": 65,
    "row": 23,
    "name": "Twin Lasgun",
    "kind": "weapon-ranged",
@@ -4748,7 +6008,7 @@
    "categories": []
   },
   {
-   "table": 54,
+   "table": 66,
    "row": 0,
    "name": "Aux GL",
    "kind": "weapon-ranged",
@@ -4759,7 +6019,7 @@
    "categories": []
   },
   {
-   "table": 54,
+   "table": 66,
    "row": 1,
    "name": "Gorge GL",
    "kind": "weapon-ranged",
@@ -4770,7 +6030,7 @@
    "categories": []
   },
   {
-   "table": 54,
+   "table": 66,
    "row": 2,
    "name": "Grenade Launcher",
    "kind": "weapon-ranged",
@@ -4781,7 +6041,7 @@
    "categories": []
   },
   {
-   "table": 54,
+   "table": 66,
    "row": 3,
    "name": "Disposable ML",
    "kind": "weapon-ranged",
@@ -4792,7 +6052,7 @@
    "categories": []
   },
   {
-   "table": 54,
+   "table": 66,
    "row": 4,
    "name": "Missile Launcher",
    "kind": "weapon-ranged",
@@ -4803,7 +6063,7 @@
    "categories": []
   },
   {
-   "table": 54,
+   "table": 66,
    "row": 5,
    "name": "RPG Launcher",
    "kind": "weapon-ranged",
@@ -4814,7 +6074,7 @@
    "categories": []
   },
   {
-   "table": 55,
+   "table": 67,
    "row": 0,
    "name": "Inferno Pistol",
    "kind": "weapon-ranged",
@@ -4825,7 +6085,7 @@
    "categories": []
   },
   {
-   "table": 55,
+   "table": 67,
    "row": 1,
    "name": "Melta-Cutter",
    "kind": "weapon-ranged",
@@ -4836,7 +6096,7 @@
    "categories": []
   },
   {
-   "table": 55,
+   "table": 67,
    "row": 2,
    "name": "Meltagun",
    "kind": "weapon-ranged",
@@ -4847,7 +6107,7 @@
    "categories": []
   },
   {
-   "table": 55,
+   "table": 67,
    "row": 3,
    "name": "Ultimo",
    "kind": "weapon-ranged",
@@ -4862,7 +6122,7 @@
    "chars": 234
   },
   {
-   "table": 55,
+   "table": 67,
    "row": 4,
    "name": "Multi-Melta",
    "kind": "weapon-ranged",
@@ -4873,7 +6133,7 @@
    "categories": []
   },
   {
-   "table": 55,
+   "table": 67,
    "row": 5,
    "name": "Thermal Lance",
    "kind": "weapon-ranged",
@@ -4884,7 +6144,7 @@
    "categories": []
   },
   {
-   "table": 56,
+   "table": 68,
    "row": 0,
    "name": "Kronos",
    "kind": "weapon-ranged",
@@ -4895,7 +6155,7 @@
    "categories": []
   },
   {
-   "table": 56,
+   "table": 68,
    "row": 1,
    "name": "Mark III Sunfury",
    "kind": "weapon-ranged",
@@ -4910,7 +6170,7 @@
    "chars": 452
   },
   {
-   "table": 56,
+   "table": 68,
    "row": 2,
    "name": "Plasma Blaster",
    "kind": "weapon-ranged",
@@ -4921,7 +6181,7 @@
    "categories": []
   },
   {
-   "table": 56,
+   "table": 68,
    "row": 3,
    "name": "Plasma Gun",
    "kind": "weapon-ranged",
@@ -4932,7 +6192,7 @@
    "categories": []
   },
   {
-   "table": 56,
+   "table": 68,
    "row": 4,
    "name": "Plasma Cannon",
    "kind": "weapon-ranged",
@@ -4943,7 +6203,7 @@
    "categories": []
   },
   {
-   "table": 56,
+   "table": 68,
    "row": 5,
    "name": "Plasma Pistol",
    "kind": "weapon-ranged",
@@ -4954,7 +6214,7 @@
    "categories": []
   },
   {
-   "table": 57,
+   "table": 69,
    "row": 0,
    "name": "Bow",
    "kind": "weapon-ranged",
@@ -4965,7 +6225,7 @@
    "categories": []
   },
   {
-   "table": 57,
+   "table": 69,
    "row": 1,
    "name": "Catechist",
    "kind": "weapon-ranged",
@@ -4976,7 +6236,7 @@
    "categories": []
   },
   {
-   "table": 57,
+   "table": 69,
    "row": 2,
    "name": "Composite Bow",
    "kind": "weapon-ranged",
@@ -4987,7 +6247,7 @@
    "categories": []
   },
   {
-   "table": 57,
+   "table": 69,
    "row": 3,
    "name": "Crossbow",
    "kind": "weapon-ranged",
@@ -4998,7 +6258,7 @@
    "categories": []
   },
   {
-   "table": 57,
+   "table": 69,
    "row": 4,
    "name": "Drive Nailer",
    "kind": "weapon-ranged",
@@ -5009,7 +6269,7 @@
    "categories": []
   },
   {
-   "table": 57,
+   "table": 69,
    "row": 5,
    "name": "Heavy Crossbow",
    "kind": "weapon-ranged",
@@ -5020,7 +6280,7 @@
    "categories": []
   },
   {
-   "table": 57,
+   "table": 69,
    "row": 6,
    "name": "Iocanthos Blunderbuss",
    "kind": "weapon-ranged",
@@ -5031,7 +6291,7 @@
    "categories": []
   },
   {
-   "table": 57,
+   "table": 69,
    "row": 7,
    "name": "Longbow",
    "kind": "weapon-ranged",
@@ -5042,7 +6302,7 @@
    "categories": []
   },
   {
-   "table": 57,
+   "table": 69,
    "row": 8,
    "name": "Musket",
    "kind": "weapon-ranged",
@@ -5053,7 +6313,7 @@
    "categories": []
   },
   {
-   "table": 57,
+   "table": 69,
    "row": 9,
    "name": "Siskan Musket",
    "kind": "weapon-ranged",
@@ -5064,7 +6324,7 @@
    "categories": []
   },
   {
-   "table": 57,
+   "table": 69,
    "row": 10,
    "name": "Sling",
    "kind": "weapon-ranged",
@@ -5075,7 +6335,7 @@
    "categories": []
   },
   {
-   "table": 57,
+   "table": 69,
    "row": 11,
    "name": "Impaler",
    "kind": "weapon-ranged",
@@ -5086,7 +6346,7 @@
    "categories": []
   },
   {
-   "table": 57,
+   "table": 69,
    "row": 12,
    "name": "Scrap Cannon",
    "kind": "weapon-ranged",
@@ -5097,7 +6357,7 @@
    "categories": []
   },
   {
-   "table": 57,
+   "table": 69,
    "row": 13,
    "name": "Deuce Pistol",
    "kind": "weapon-ranged",
@@ -5108,7 +6368,7 @@
    "categories": []
   },
   {
-   "table": 57,
+   "table": 69,
    "row": 14,
    "name": "Flick Bow",
    "kind": "weapon-ranged",
@@ -5119,7 +6379,7 @@
    "categories": []
   },
   {
-   "table": 57,
+   "table": 69,
    "row": 15,
    "name": "Flintlock Pistol",
    "kind": "weapon-ranged",
@@ -5130,7 +6390,7 @@
    "categories": []
   },
   {
-   "table": 57,
+   "table": 69,
    "row": 16,
    "name": "Hand Bow",
    "kind": "weapon-ranged",
@@ -5141,7 +6401,7 @@
    "categories": []
   },
   {
-   "table": 57,
+   "table": 69,
    "row": 17,
    "name": "Bolas",
    "kind": "weapon-ranged",
@@ -5152,7 +6412,7 @@
    "categories": []
   },
   {
-   "table": 57,
+   "table": 69,
    "row": 18,
    "name": "Javelin",
    "kind": "weapon-ranged",
@@ -5163,7 +6423,7 @@
    "categories": []
   },
   {
-   "table": 57,
+   "table": 69,
    "row": 19,
    "name": "Throwing Star",
    "kind": "weapon-ranged",
@@ -5174,7 +6434,7 @@
    "categories": []
   },
   {
-   "table": 57,
+   "table": 69,
    "row": 20,
    "name": "Vibe Spear",
    "kind": "weapon-ranged",
@@ -5185,7 +6445,7 @@
    "categories": []
   },
   {
-   "table": 57,
+   "table": 69,
    "row": 21,
    "name": "Volonx Bone Bolas",
    "kind": "weapon-ranged",
@@ -5196,7 +6456,7 @@
    "categories": []
   },
   {
-   "table": 58,
+   "table": 70,
    "row": 0,
    "name": "Alcher Mark IV",
    "kind": "weapon-ranged",
@@ -5211,7 +6471,7 @@
    "chars": 261
   },
   {
-   "table": 58,
+   "table": 70,
    "row": 1,
    "name": "Armageddon",
    "kind": "weapon-ranged",
@@ -5222,7 +6482,7 @@
    "categories": []
   },
   {
-   "table": 58,
+   "table": 70,
    "row": 2,
    "name": "Autogun",
    "kind": "weapon-ranged",
@@ -5233,7 +6493,7 @@
    "categories": []
   },
   {
-   "table": 58,
+   "table": 70,
    "row": 3,
    "name": "Blackhammer",
    "kind": "weapon-ranged",
@@ -5244,7 +6504,7 @@
    "categories": []
   },
   {
-   "table": 58,
+   "table": 70,
    "row": 4,
    "name": "Combat Shotgun",
    "kind": "weapon-ranged",
@@ -5255,7 +6515,7 @@
    "categories": []
   },
   {
-   "table": 58,
+   "table": 70,
    "row": 5,
    "name": "Creed-9",
    "kind": "weapon-ranged",
@@ -5266,7 +6526,7 @@
    "categories": []
   },
   {
-   "table": 58,
+   "table": 70,
    "row": 6,
    "name": "Hunting Rifle",
    "kind": "weapon-ranged",
@@ -5277,7 +6537,7 @@
    "categories": []
   },
   {
-   "table": 58,
+   "table": 70,
    "row": 7,
    "name": "Ironclaw",
    "kind": "weapon-ranged",
@@ -5288,7 +6548,7 @@
    "categories": []
   },
   {
-   "table": 58,
+   "table": 70,
    "row": 8,
    "name": "Meat Hammer",
    "kind": "weapon-ranged",
@@ -5299,7 +6559,7 @@
    "categories": []
   },
   {
-   "table": 58,
+   "table": 70,
    "row": 9,
    "name": "Nomad",
    "kind": "weapon-ranged",
@@ -5310,7 +6570,7 @@
    "categories": []
   },
   {
-   "table": 58,
+   "table": 70,
    "row": 10,
    "name": "Pump-action Shotgun",
    "kind": "weapon-ranged",
@@ -5321,7 +6581,7 @@
    "categories": []
   },
   {
-   "table": 58,
+   "table": 70,
    "row": 11,
    "name": "Shotgun",
    "kind": "weapon-ranged",
@@ -5332,7 +6592,7 @@
    "categories": []
   },
   {
-   "table": 58,
+   "table": 70,
    "row": 12,
    "name": "Slayer",
    "kind": "weapon-ranged",
@@ -5343,7 +6603,7 @@
    "categories": []
   },
   {
-   "table": 58,
+   "table": 70,
    "row": 13,
    "name": "Spectre",
    "kind": "weapon-ranged",
@@ -5354,7 +6614,7 @@
    "categories": []
   },
   {
-   "table": 58,
+   "table": 70,
    "row": 14,
    "name": "Spectre (Shotgun)",
    "kind": "weapon-ranged",
@@ -5365,7 +6625,7 @@
    "categories": []
   },
   {
-   "table": 58,
+   "table": 70,
    "row": 15,
    "name": "Steadholder",
    "kind": "weapon-ranged",
@@ -5376,7 +6636,7 @@
    "categories": []
   },
   {
-   "table": 58,
+   "table": 70,
    "row": 16,
    "name": "Vanaheim",
    "kind": "weapon-ranged",
@@ -5387,7 +6647,7 @@
    "categories": []
   },
   {
-   "table": 59,
+   "table": 71,
    "row": 0,
    "name": "Assault Cannon",
    "kind": "weapon-ranged",
@@ -5398,7 +6658,7 @@
    "categories": []
   },
   {
-   "table": 59,
+   "table": 71,
    "row": 1,
    "name": "Autocannon",
    "kind": "weapon-ranged",
@@ -5409,7 +6669,7 @@
    "categories": []
   },
   {
-   "table": 59,
+   "table": 71,
    "row": 2,
    "name": "Heavy Stubber",
    "kind": "weapon-ranged",
@@ -5420,7 +6680,7 @@
    "categories": []
   },
   {
-   "table": 59,
+   "table": 71,
    "row": 3,
    "name": "Shotcannon",
    "kind": "weapon-ranged",
@@ -5431,7 +6691,7 @@
    "categories": []
   },
   {
-   "table": 59,
+   "table": 71,
    "row": 4,
    "name": "VI Crank Cannon",
    "kind": "weapon-ranged",
@@ -5442,7 +6702,7 @@
    "categories": []
   },
   {
-   "table": 59,
+   "table": 71,
    "row": 5,
    "name": ".54 Tranter",
    "kind": "weapon-ranged",
@@ -5453,7 +6713,7 @@
    "categories": []
   },
   {
-   "table": 59,
+   "table": 71,
    "row": 6,
    "name": "Autopistol",
    "kind": "weapon-ranged",
@@ -5464,7 +6724,7 @@
    "categories": []
   },
   {
-   "table": 59,
+   "table": 71,
    "row": 7,
    "name": "Armsman-10",
    "kind": "weapon-ranged",
@@ -5475,7 +6735,7 @@
    "categories": []
   },
   {
-   "table": 59,
+   "table": 71,
    "row": 8,
    "name": "Carnodon",
    "kind": "weapon-ranged",
@@ -5486,7 +6746,7 @@
    "categories": []
   },
   {
-   "table": 59,
+   "table": 71,
    "row": 9,
    "name": "Dorcas Pattern",
    "kind": "weapon-ranged",
@@ -5501,7 +6761,7 @@
    "chars": 373
   },
   {
-   "table": 59,
+   "table": 71,
    "row": 10,
    "name": "Encarmine",
    "kind": "weapon-ranged",
@@ -5512,7 +6772,7 @@
    "categories": []
   },
   {
-   "table": 59,
+   "table": 71,
    "row": 11,
    "name": "Fate Bringer",
    "kind": "weapon-ranged",
@@ -5523,7 +6783,7 @@
    "categories": []
   },
   {
-   "table": 59,
+   "table": 71,
    "row": 12,
    "name": "Flametongue",
    "kind": "weapon-ranged",
@@ -5534,7 +6794,7 @@
    "categories": []
   },
   {
-   "table": 59,
+   "table": 71,
    "row": 13,
    "name": "Hack Shotgun",
    "kind": "weapon-ranged",
@@ -5545,7 +6805,7 @@
    "categories": []
   },
   {
-   "table": 59,
+   "table": 71,
    "row": 14,
    "name": "Hand Cannon",
    "kind": "weapon-ranged",
@@ -5556,7 +6816,7 @@
    "categories": []
   },
   {
-   "table": 59,
+   "table": 71,
    "row": 15,
    "name": "Hecuter",
    "kind": "weapon-ranged",
@@ -5567,7 +6827,7 @@
    "categories": []
   },
   {
-   "table": 59,
+   "table": 71,
    "row": 16,
    "name": "Irontalon",
    "kind": "weapon-ranged",
@@ -5578,7 +6838,7 @@
    "categories": []
   },
   {
-   "table": 59,
+   "table": 71,
    "row": 17,
    "name": "Mariette",
    "kind": "weapon-ranged",
@@ -5589,7 +6849,7 @@
    "categories": []
   },
   {
-   "table": 59,
+   "table": 71,
    "row": 18,
    "name": "Mercy Killer",
    "kind": "weapon-ranged",
@@ -5600,7 +6860,7 @@
    "categories": []
   },
   {
-   "table": 59,
+   "table": 71,
    "row": 19,
    "name": "Orthlak Mark IV",
    "kind": "weapon-ranged",
@@ -5615,7 +6875,7 @@
    "chars": 438
   },
   {
-   "table": 59,
+   "table": 71,
    "row": 20,
    "name": "Panoptic",
    "kind": "weapon-ranged",
@@ -5626,7 +6886,7 @@
    "categories": []
   },
   {
-   "table": 59,
+   "table": 71,
    "row": 21,
    "name": "Phobos Stubber",
    "kind": "weapon-ranged",
@@ -5637,7 +6897,7 @@
    "categories": []
   },
   {
-   "table": 59,
+   "table": 71,
    "row": 22,
    "name": "Puritan-14",
    "kind": "weapon-ranged",
@@ -5648,7 +6908,7 @@
    "categories": []
   },
   {
-   "table": 59,
+   "table": 71,
    "row": 23,
    "name": "Puritan-14 (Shotgun)",
    "kind": "weapon-ranged",
@@ -5659,7 +6919,7 @@
    "categories": []
   },
   {
-   "table": 59,
+   "table": 71,
    "row": 24,
    "name": "Ripper Clip",
    "kind": "weapon-ranged",
@@ -5670,7 +6930,7 @@
    "categories": []
   },
   {
-   "table": 59,
+   "table": 71,
    "row": 25,
    "name": "Salvation",
    "kind": "weapon-ranged",
@@ -5681,7 +6941,7 @@
    "categories": []
   },
   {
-   "table": 59,
+   "table": 71,
    "row": 26,
    "name": "Scalptaker",
    "kind": "weapon-ranged",
@@ -5692,7 +6952,7 @@
    "categories": []
   },
   {
-   "table": 59,
+   "table": 71,
    "row": 27,
    "name": "Shotgun Pistol",
    "kind": "weapon-ranged",
@@ -5703,7 +6963,7 @@
    "categories": []
   },
   {
-   "table": 59,
+   "table": 71,
    "row": 28,
    "name": "Stormchild",
    "kind": "weapon-ranged",
@@ -5714,7 +6974,7 @@
    "categories": []
   },
   {
-   "table": 59,
+   "table": 71,
    "row": 29,
    "name": "Stub Automatic",
    "kind": "weapon-ranged",
@@ -5725,7 +6985,7 @@
    "categories": []
   },
   {
-   "table": 59,
+   "table": 71,
    "row": 30,
    "name": "Stub Revolver",
    "kind": "weapon-ranged",
@@ -5736,7 +6996,7 @@
    "categories": []
   },
   {
-   "table": 59,
+   "table": 71,
    "row": 31,
    "name": "Talon Mark III",
    "kind": "weapon-ranged",
@@ -5747,7 +7007,7 @@
    "categories": []
   },
   {
-   "table": 60,
+   "table": 72,
    "row": 0,
    "name": "Blind",
    "kind": "weapon-ranged",
@@ -5758,7 +7018,7 @@
    "categories": []
   },
   {
-   "table": 60,
+   "table": 72,
    "row": 1,
    "name": "Choke Gas",
    "kind": "weapon-ranged",
@@ -5769,7 +7029,7 @@
    "categories": []
   },
   {
-   "table": 60,
+   "table": 72,
    "row": 2,
    "name": "Fire Bomb",
    "kind": "weapon-ranged",
@@ -5780,7 +7040,7 @@
    "categories": []
   },
   {
-   "table": 60,
+   "table": 72,
    "row": 3,
    "name": "Frag",
    "kind": "weapon-ranged",
@@ -5791,7 +7051,7 @@
    "categories": []
   },
   {
-   "table": 60,
+   "table": 72,
    "row": 4,
    "name": "Frag Missile",
    "kind": "weapon-ranged",
@@ -5802,7 +7062,7 @@
    "categories": []
   },
   {
-   "table": 60,
+   "table": 72,
    "row": 5,
    "name": "Hallucinogen",
    "kind": "weapon-ranged",
@@ -5813,7 +7073,7 @@
    "categories": []
   },
   {
-   "table": 60,
+   "table": 72,
    "row": 6,
    "name": "Krak",
    "kind": "weapon-ranged",
@@ -5824,7 +7084,7 @@
    "categories": []
   },
   {
-   "table": 60,
+   "table": 72,
    "row": 7,
    "name": "Krak Missile",
    "kind": "weapon-ranged",
@@ -5835,7 +7095,7 @@
    "categories": []
   },
   {
-   "table": 60,
+   "table": 72,
    "row": 8,
    "name": "Mark III FG",
    "kind": "weapon-ranged",
@@ -5850,7 +7110,7 @@
    "chars": 204
   },
   {
-   "table": 60,
+   "table": 72,
    "row": 9,
    "name": "Nail Bomb",
    "kind": "weapon-ranged",
@@ -5861,7 +7121,7 @@
    "categories": []
   },
   {
-   "table": 60,
+   "table": 72,
    "row": 10,
    "name": "Photon Flash",
    "kind": "weapon-ranged",
@@ -5872,7 +7132,7 @@
    "categories": []
   },
   {
-   "table": 60,
+   "table": 72,
    "row": 11,
    "name": "Stun",
    "kind": "weapon-ranged",
@@ -5883,7 +7143,7 @@
    "categories": []
   },
   {
-   "table": 61,
+   "table": 73,
    "row": 0,
    "name": "Chain Axe",
    "kind": "weapon-thrown-or-grenade",
@@ -5894,7 +7154,7 @@
    "categories": []
   },
   {
-   "table": 61,
+   "table": 73,
    "row": 1,
    "name": "Chain Knife",
    "kind": "weapon-thrown-or-grenade",
@@ -5905,7 +7165,7 @@
    "categories": []
   },
   {
-   "table": 61,
+   "table": 73,
    "row": 2,
    "name": "Chain Sword",
    "kind": "weapon-thrown-or-grenade",
@@ -5916,7 +7176,7 @@
    "categories": []
   },
   {
-   "table": 61,
+   "table": 73,
    "row": 3,
    "name": "Eviscerator†",
    "kind": "weapon-thrown-or-grenade",
@@ -5927,7 +7187,7 @@
    "categories": []
   },
   {
-   "table": 62,
+   "table": 74,
    "row": 0,
    "name": "Breacher",
    "kind": "weapon-thrown-or-grenade",
@@ -5938,7 +7198,7 @@
    "categories": []
   },
   {
-   "table": 62,
+   "table": 74,
    "row": 1,
    "name": "Bulkhead Cutters†",
    "kind": "weapon-thrown-or-grenade",
@@ -5949,7 +7209,7 @@
    "categories": []
   },
   {
-   "table": 62,
+   "table": 74,
    "row": 2,
    "name": "Chain-Stick",
    "kind": "weapon-thrown-or-grenade",
@@ -5960,7 +7220,7 @@
    "categories": []
   },
   {
-   "table": 62,
+   "table": 74,
    "row": 3,
    "name": "Double Flail†",
    "kind": "weapon-thrown-or-grenade",
@@ -5971,7 +7231,7 @@
    "categories": []
   },
   {
-   "table": 62,
+   "table": 74,
    "row": 4,
    "name": "Lightning Chain†",
    "kind": "weapon-thrown-or-grenade",
@@ -5982,7 +7242,7 @@
    "categories": []
   },
   {
-   "table": 62,
+   "table": 74,
    "row": 5,
    "name": "Lightning Gauntlet",
    "kind": "weapon-thrown-or-grenade",
@@ -5993,7 +7253,7 @@
    "categories": []
   },
   {
-   "table": 62,
+   "table": 74,
    "row": 6,
    "name": "Vivisector",
    "kind": "weapon-thrown-or-grenade",
@@ -6004,7 +7264,7 @@
    "categories": []
   },
   {
-   "table": 63,
+   "table": 75,
    "row": 0,
    "name": "Energy Blade",
    "kind": "weapon-thrown-or-grenade",
@@ -6024,7 +7284,7 @@
    "category_text": "Fists add user’s SB×2 to Damage. † This weapon requires two hands to use."
   },
   {
-   "table": 63,
+   "table": 75,
    "row": 1,
    "name": "Omnisian Axe",
    "kind": "weapon-thrown-or-grenade",
@@ -6044,7 +7304,7 @@
    "category_text": "Fists add user’s SB×2 to Damage. † This weapon requires two hands to use."
   },
   {
-   "table": 63,
+   "table": 75,
    "row": 2,
    "name": "Power Blade",
    "kind": "weapon-thrown-or-grenade",
@@ -6064,7 +7324,7 @@
    "category_text": "Fists add user’s SB×2 to Damage. † This weapon requires two hands to use."
   },
   {
-   "table": 63,
+   "table": 75,
    "row": 3,
    "name": "Power Fist††",
    "kind": "weapon-thrown-or-grenade",
@@ -6084,7 +7344,7 @@
    "category_text": "Fists add user’s SB×2 to Damage. † This weapon requires two hands to use."
   },
   {
-   "table": 63,
+   "table": 75,
    "row": 4,
    "name": "Power Longsword†",
    "kind": "weapon-thrown-or-grenade",
@@ -6104,7 +7364,7 @@
    "category_text": "Fists add user’s SB×2 to Damage. † This weapon requires two hands to use."
   },
   {
-   "table": 63,
+   "table": 75,
    "row": 5,
    "name": "Power Sword",
    "kind": "weapon-thrown-or-grenade",
@@ -6124,7 +7384,7 @@
    "category_text": "Fists add user’s SB×2 to Damage. † This weapon requires two hands to use."
   },
   {
-   "table": 63,
+   "table": 75,
    "row": 6,
    "name": "Serpentine",
    "kind": "weapon-thrown-or-grenade",
@@ -6144,7 +7404,7 @@
    "category_text": "Fists add user’s SB×2 to Damage. † This weapon requires two hands to use."
   },
   {
-   "table": 63,
+   "table": 75,
    "row": 7,
    "name": "Witch Lance",
    "kind": "weapon-thrown-or-grenade",
@@ -6164,7 +7424,7 @@
    "category_text": "Fists add user’s SB×2 to Damage. † This weapon requires two hands to use."
   },
   {
-   "table": 64,
+   "table": 76,
    "row": 0,
    "name": "Armoured Gauntlet",
    "kind": "weapon-thrown-or-grenade",
@@ -6175,7 +7435,7 @@
    "categories": []
   },
   {
-   "table": 64,
+   "table": 76,
    "row": 1,
    "name": "Axe",
    "kind": "weapon-thrown-or-grenade",
@@ -6186,7 +7446,7 @@
    "categories": []
   },
   {
-   "table": 64,
+   "table": 76,
    "row": 2,
    "name": "Bastard Sword",
    "kind": "weapon-thrown-or-grenade",
@@ -6197,7 +7457,7 @@
    "categories": []
   },
   {
-   "table": 64,
+   "table": 76,
    "row": 3,
    "name": "Boarding Pike†",
    "kind": "weapon-thrown-or-grenade",
@@ -6208,7 +7468,7 @@
    "categories": []
   },
   {
-   "table": 64,
+   "table": 76,
    "row": 4,
    "name": "Bolo Knife",
    "kind": "weapon-thrown-or-grenade",
@@ -6219,7 +7479,7 @@
    "categories": []
   },
   {
-   "table": 64,
+   "table": 76,
    "row": 5,
    "name": "Brass Knuckles",
    "kind": "weapon-thrown-or-grenade",
@@ -6230,7 +7490,7 @@
    "categories": []
   },
   {
-   "table": 64,
+   "table": 76,
    "row": 6,
    "name": "Buckler",
    "kind": "weapon-thrown-or-grenade",
@@ -6241,7 +7501,7 @@
    "categories": []
   },
   {
-   "table": 64,
+   "table": 76,
    "row": 7,
    "name": "Chimera Pistol Sword",
    "kind": "weapon-thrown-or-grenade",
@@ -6252,7 +7512,7 @@
    "categories": []
   },
   {
-   "table": 64,
+   "table": 76,
    "row": 8,
    "name": "Club",
    "kind": "weapon-thrown-or-grenade",
@@ -6263,7 +7523,7 @@
    "categories": []
   },
   {
-   "table": 64,
+   "table": 76,
    "row": 9,
    "name": "Combat Knife",
    "kind": "weapon-thrown-or-grenade",
@@ -6274,7 +7534,7 @@
    "categories": []
   },
   {
-   "table": 64,
+   "table": 76,
    "row": 10,
    "name": "Cutlass",
    "kind": "weapon-thrown-or-grenade",
@@ -6285,7 +7545,7 @@
    "categories": []
   },
   {
-   "table": 64,
+   "table": 76,
    "row": 11,
    "name": "Devil’s Kiss",
    "kind": "weapon-thrown-or-grenade",
@@ -6296,7 +7556,7 @@
    "categories": []
   },
   {
-   "table": 64,
+   "table": 76,
    "row": 12,
    "name": "Emperor’s Whisper",
    "kind": "weapon-thrown-or-grenade",
@@ -6307,7 +7567,7 @@
    "categories": []
   },
   {
-   "table": 64,
+   "table": 76,
    "row": 13,
    "name": "Flail†",
    "kind": "weapon-thrown-or-grenade",
@@ -6318,7 +7578,7 @@
    "categories": []
   },
   {
-   "table": 64,
+   "table": 76,
    "row": 14,
    "name": "Force Axe",
    "kind": "weapon-thrown-or-grenade",
@@ -6329,7 +7589,7 @@
    "categories": []
   },
   {
-   "table": 64,
+   "table": 76,
    "row": 15,
    "name": "Force Staff†",
    "kind": "weapon-thrown-or-grenade",
@@ -6340,7 +7600,7 @@
    "categories": []
   },
   {
-   "table": 64,
+   "table": 76,
    "row": 16,
    "name": "Force Sword",
    "kind": "weapon-thrown-or-grenade",
@@ -6351,7 +7611,7 @@
    "categories": []
   },
   {
-   "table": 64,
+   "table": 76,
    "row": 17,
    "name": "Great Weapon†",
    "kind": "weapon-thrown-or-grenade",
@@ -6362,7 +7622,7 @@
    "categories": []
   },
   {
-   "table": 64,
+   "table": 76,
    "row": 18,
    "name": "Guard Shield",
    "kind": "weapon-thrown-or-grenade",
@@ -6373,7 +7633,7 @@
    "categories": []
   },
   {
-   "table": 64,
+   "table": 76,
    "row": 19,
    "name": "Hammer",
    "kind": "weapon-thrown-or-grenade",
@@ -6384,7 +7644,7 @@
    "categories": []
   },
   {
-   "table": 64,
+   "table": 76,
    "row": 20,
    "name": "Improvised Weapon",
    "kind": "weapon-thrown-or-grenade",
@@ -6395,7 +7655,7 @@
    "categories": []
   },
   {
-   "table": 64,
+   "table": 76,
    "row": 21,
    "name": "Knife",
    "kind": "weapon-thrown-or-grenade",
@@ -6406,7 +7666,7 @@
    "categories": []
   },
   {
-   "table": 65,
+   "table": 77,
    "row": 0,
    "name": "Kraken Tooth Dagger",
    "kind": "weapon-thrown-or-grenade",
@@ -6417,7 +7677,7 @@
    "categories": []
   },
   {
-   "table": 65,
+   "table": 77,
    "row": 1,
    "name": "Long-Sabre†",
    "kind": "weapon-thrown-or-grenade",
@@ -6428,7 +7688,7 @@
    "categories": []
   },
   {
-   "table": 65,
+   "table": 77,
    "row": 2,
    "name": "Man-Catcher†",
    "kind": "weapon-thrown-or-grenade",
@@ -6439,7 +7699,7 @@
    "categories": []
   },
   {
-   "table": 65,
+   "table": 77,
    "row": 3,
    "name": "Mirror Shield",
    "kind": "weapon-thrown-or-grenade",
@@ -6450,7 +7710,7 @@
    "categories": []
   },
   {
-   "table": 65,
+   "table": 77,
    "row": 4,
    "name": "Moon Blade",
    "kind": "weapon-thrown-or-grenade",
@@ -6461,7 +7721,7 @@
    "categories": []
   },
   {
-   "table": 65,
+   "table": 77,
    "row": 5,
    "name": "Naval Shield",
    "kind": "weapon-thrown-or-grenade",
@@ -6472,7 +7732,7 @@
    "categories": []
   },
   {
-   "table": 65,
+   "table": 77,
    "row": 6,
    "name": "Punch Dagger",
    "kind": "weapon-thrown-or-grenade",
@@ -6483,7 +7743,7 @@
    "categories": []
   },
   {
-   "table": 65,
+   "table": 77,
    "row": 7,
    "name": "Punisher Baton",
    "kind": "weapon-thrown-or-grenade",
@@ -6494,7 +7754,7 @@
    "categories": []
   },
   {
-   "table": 65,
+   "table": 77,
    "row": 8,
    "name": "Render",
    "kind": "weapon-thrown-or-grenade",
@@ -6505,7 +7765,7 @@
    "categories": []
   },
   {
-   "table": 65,
+   "table": 77,
    "row": 9,
    "name": "Sabre",
    "kind": "weapon-thrown-or-grenade",
@@ -6516,7 +7776,7 @@
    "categories": []
   },
   {
-   "table": 65,
+   "table": 77,
    "row": 10,
    "name": "Scythe†",
    "kind": "weapon-thrown-or-grenade",
@@ -6527,7 +7787,7 @@
    "categories": []
   },
   {
-   "table": 65,
+   "table": 77,
    "row": 11,
    "name": "Shield",
    "kind": "weapon-thrown-or-grenade",
@@ -6538,7 +7798,7 @@
    "categories": []
   },
   {
-   "table": 65,
+   "table": 77,
    "row": 12,
    "name": "Short Sword",
    "kind": "weapon-thrown-or-grenade",
@@ -6549,7 +7809,7 @@
    "categories": []
   },
   {
-   "table": 65,
+   "table": 77,
    "row": 13,
    "name": "Sigilite",
    "kind": "weapon-thrown-or-grenade",
@@ -6560,7 +7820,7 @@
    "categories": []
   },
   {
-   "table": 65,
+   "table": 77,
    "row": 14,
    "name": "Spear†",
    "kind": "weapon-thrown-or-grenade",
@@ -6571,7 +7831,7 @@
    "categories": []
   },
   {
-   "table": 65,
+   "table": 77,
    "row": 15,
    "name": "Spetum†",
    "kind": "weapon-thrown-or-grenade",
@@ -6582,7 +7842,7 @@
    "categories": []
   },
   {
-   "table": 65,
+   "table": 77,
    "row": 16,
    "name": "Steam Drill†",
    "kind": "weapon-thrown-or-grenade",
@@ -6593,7 +7853,7 @@
    "categories": []
   },
   {
-   "table": 65,
+   "table": 77,
    "row": 17,
    "name": "Stiletto",
    "kind": "weapon-thrown-or-grenade",
@@ -6604,7 +7864,7 @@
    "categories": []
   },
   {
-   "table": 65,
+   "table": 77,
    "row": 18,
    "name": "Staff†",
    "kind": "weapon-thrown-or-grenade",
@@ -6615,7 +7875,7 @@
    "categories": []
   },
   {
-   "table": 65,
+   "table": 77,
    "row": 19,
    "name": "Sword†",
    "kind": "weapon-thrown-or-grenade",
@@ -6626,7 +7886,7 @@
    "categories": []
   },
   {
-   "table": 65,
+   "table": 77,
    "row": 20,
    "name": "Tower Shield (metal)",
    "kind": "weapon-thrown-or-grenade",
@@ -6637,7 +7897,7 @@
    "categories": []
   },
   {
-   "table": 65,
+   "table": 77,
    "row": 21,
    "name": "Tower Shield (wood)",
    "kind": "weapon-thrown-or-grenade",
@@ -6648,7 +7908,7 @@
    "categories": []
   },
   {
-   "table": 65,
+   "table": 77,
    "row": 22,
    "name": "Trophy Knife",
    "kind": "weapon-thrown-or-grenade",
@@ -6659,7 +7919,7 @@
    "categories": []
   },
   {
-   "table": 66,
+   "table": 78,
    "row": 0,
    "name": "Electro-Flail†",
    "kind": "weapon-thrown-or-grenade",
@@ -6670,7 +7930,7 @@
    "categories": []
   },
   {
-   "table": 66,
+   "table": 78,
    "row": 1,
    "name": "Neural Whip",
    "kind": "weapon-thrown-or-grenade",
@@ -6681,7 +7941,7 @@
    "categories": []
   },
   {
-   "table": 66,
+   "table": 78,
    "row": 2,
    "name": "Officer’s Cutlass",
    "kind": "weapon-thrown-or-grenade",
@@ -6692,7 +7952,7 @@
    "categories": []
   },
   {
-   "table": 66,
+   "table": 78,
    "row": 3,
    "name": "Shock Maul",
    "kind": "weapon-thrown-or-grenade",
@@ -6703,7 +7963,7 @@
    "categories": []
   },
   {
-   "table": 66,
+   "table": 78,
    "row": 4,
    "name": "Shock-Staff†",
    "kind": "weapon-thrown-or-grenade",

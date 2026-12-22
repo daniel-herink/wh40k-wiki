@@ -11,7 +11,6 @@ sources:
   - "dh1/dh1-the-inquisitor-s-handbook p189"
   - "rt/rt-faithandcoin p90"
   - "ow/ow-core-rulebook p186"
-  - "ow/ow-game-master-s-kit p39"
   - "dh2/dh2-core-rulebook p160"
 class: ["Melee"]
 ---
@@ -26,7 +25,6 @@ class: ["Melee"]
 | DH1 The Inquisitor's Handbook | 189 | Melee | — | 1d10+10 R | 5 | Tearing, Special, Unwieldy | 12 kg | 750 | Scarce |
 | RT faithandcoin | 90 | Melee | — | 2d10+3 R | 5 | Tearing, Unwieldy | 12 kg | — | Very Rare |
 | OW Core Rulebook | 186 | Melee | — | 2d10 R | 9 | Razor Sharp, Tearing, Unwieldy | 15 kg | — | Very Rare |
-| OW Game Master's Kit | 39 | Melee | — | 2d10 R | 9 | Razor-Sharp, Tearing, Unwieldy | — | — | — |
 | DH2 Core Rulebook | 160 | Melee | — | 2d10 R | 9 | Razor Sharp, Tearing, Unwieldy | 15 kg | — | Very Rare |
 
 ## Description

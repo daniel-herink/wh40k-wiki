@@ -1258,15 +1258,17 @@ Another attempt by the Tech-Adepts of Core Theta to marry more advanced technolo
 
 ### Table 2–5: Protective Gear
 
-LOCATIONS PROTECTION NAME COVERED AP MAX AG RATING WEIGHT AVAILABILITY Adepta Sororitas Power Armour All 7 50 — 35 kg Extremely Rare
+LOCATIONS PROTECTION
+
+<!-- table: armour (structured; see tables/*-tables.json) -->
+
+| Name | Locations | AP | MaxAg | Wt | Availability |
+|---|---|---|---|---|---|
+| Adepta Sororitas Power Armour | All | 7 | 50 | 35 kg | Extremely Rare |
+| Mouldsuit | All | — | 40 | 10 kg | Rare |
+| Praetor Armour | All | 6 | 50 | 16 kg | Extremely Rare |
 
 Field Wall Generator — — — 65 18 kg Very Rare
-
-Mouldsuit All — 40 — 10 kg Rare
-
-Praetor Armour All 6 50 — 16 kg Extremely Rare
-
-Rosarius — — — 50 0.6 kg Extremely Rare
 
 ### proteCtive geAr
 

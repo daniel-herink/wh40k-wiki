@@ -4,10 +4,13 @@ slug: gear/cybernetics
 type: gear-category
 created: 2026-12-18
 updated: 2026-12-22
-lines: [dh1, rt, dw, ow, dh2]
+lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [gear, cybernetics] 
 sources:
+  - "bc/bc-core-rulebook"
+  - "bc/bc-tome-of-decay"
   - "dh1/dh1-core-rulebook"
+  - "dh1/dh1-the-inquisitor-s-handbook"
   - "dh1/dh1-the-lost-dataslate-the-lathe-worlds-companion"
   - "dh2/dh2-core-rulebook"
   - "dw/dw-corerulebook"
@@ -29,56 +32,83 @@ sources:
 | [Augur Array](#augur-array) | DH1, DH2, RT, DW, OW |
 | [Autosanguine](#autosanguine) | DH2, OW |
 | [Baleful Eye](#baleful-eye) | DH2, RT, OW |
-| [Ballistic Mechadendrite](#ballistic-mechadendrite) | DH1, RT, OW |
-| [Bionic Arm](#bionic-arm) | DH1, DH2, DW, OW |
+| [Ballistic Mechadendrite](#ballistic-mechadendrite) | DH1, RT, BC, OW |
+| [Bionic Arm](#bionic-arm) | DH1, DH2, DW, BC, OW |
 | [Bionic Heart](#bionic-heart) | DH2, RT, DW, OW |
 | [Bionic Legs](#bionic-legs) | DH2, OW |
+| [Bionic Legs/Locomotion](#bionic-legs-locomotion) | BC |
 | [Bionic Limb](#bionic-limb) | RT |
 | [Bionic Locomotion](#bionic-locomotion) | DH1, RT |
 | [Bionic Locomotion (Legs etc)](#bionic-locomotion-legs-etc) | DW |
-| [Bionic Respiratory System](#bionic-respiratory-system) | DH1, DH2, RT, DW, OW |
+| [Bionic Respiratory System](#bionic-respiratory-system) | DH1, DH2, RT, DW, BC, OW |
 | [Bionic Senses](#bionic-senses) | DH2 |
+| [Black Blood](#black-blood) | BC |
 | [Blackbone Bracing](#blackbone-bracing) | RT |
+| [Blade-tines](#blade-tines) | BC |
 | [Calculus Logi Upgrade](#calculus-logi-upgrade) | DH2, RT, OW |
-| [Cerebral Implants](#cerebral-implants) | DH2, OW |
+| [Cerebral Implants](#cerebral-implants) | DH2, BC, OW |
+| [Chem Gland](#chem-gland) | DH1 |
+| [Chem Injector](#chem-injector) | BC |
+| [Concealed Weapon Bionic (Common)](#concealed-weapon-bionic-common) | DH1 |
+| [Concealed Weapon Bionic (Good)](#concealed-weapon-bionic-good) | DH1 |
+| [Concealed Weapon Bionic (Poor)](#concealed-weapon-bionic-poor) | DH1 |
 | [Cortex Implants](#cortex-implants) | DH1, RT |
-| [Cranial Armour](#cranial-armour) | DH1, DH2, RT, OW |
-| [Cybernetic Senses](#cybernetic-senses) | DH1, RT, DW, OW |
+| [Cranial Armour](#cranial-armour) | DH1, DH2, RT, BC, OW |
+| [Cybernetic Senses](#cybernetic-senses) | DH1, RT, DW, BC, OW |
 | [Dark Mask](#dark-mask) | DH1 |
-| [Ferric Lure Implants](#ferric-lure-implants) | DH2, OW |
+| [Dendrite Blade](#dendrite-blade) | BC |
+| [Embedded Auspex](#embedded-auspex) | BC |
+| [Ferric Lure Implants](#ferric-lure-implants) | DH2, BC, OW |
+| [Flesh Replenishment](#flesh-replenishment) | BC |
 | [Gastral Bionics](#gastral-bionics) | RT |
+| [Hermetic Infusion (Common)](#hermetic-infusion-common) | DH1 |
+| [Hermetic Infusion (Good)](#hermetic-infusion-good) | DH1 |
 | [Inbuilt Blade](#inbuilt-blade) | OW |
 | [Inbuilt Pistol](#inbuilt-pistol) | OW |
-| [Interface Port](#interface-port) | DH2, OW |
+| [Injector Rig](#injector-rig) | DH1 |
+| [Interface Port](#interface-port) | DH2, BC, OW |
 | [Interkeratic Implants](#interkeratic-implants) | RT |
 | [Internal Blade](#internal-blade) | RT |
 | [Internal Power Cell](#internal-power-cell) | RT |
-| [Internal Reservoir](#internal-reservoir) | DH2, OW |
+| [Internal Reservoir](#internal-reservoir) | DH2, BC, OW |
 | [Locator Matrix](#locator-matrix) | DH2, RT, OW |
 | [Luma-Crete](#luma-crete) | DH1 |
-| [Luminen Capacitor](#luminen-capacitor) | DH2, OW |
-| [Maglev Coils](#maglev-coils) | DH2, OW |
-| [Manipulator Mechadendrite](#manipulator-mechadendrite) | DH1, RT, OW |
+| [Luminen Capacitor](#luminen-capacitor) | DH2, BC, OW |
+| [Maglev Coils](#maglev-coils) | DH2, BC, OW |
+| [Manipulator Mechadendrite](#manipulator-mechadendrite) | DH1, RT, BC, OW |
 | [Mechadendrite](#mechadendrite) | DH2 |
+| [Mechanicus Assimilation](#mechanicus-assimilation) | BC |
+| [Mechatendril](#mechatendril) | BC |
 | [Medicae Mechadendrite](#medicae-mechadendrite) | DH1, RT, OW |
+| [Medicae/Torture Mechadendrite](#medicae-torture-mechadendrite) | BC |
 | [Memorance Implant](#memorance-implant) | DH2, RT, OW |
 | [Mind Impulse Unit](#mind-impulse-unit) | DH1, DH2, RT, OW |
+| [Mind Impulse Unit (MIU)](#mind-impulse-unit-miu) | BC |
+| [Mining Helot Augmetics](#mining-helot-augmetics) | DH1 |
 | [MIU](#miu) | DW |
 | [MIU Weapon Interface](#miu-weapon-interface) | DH2, RT, OW |
+| [Nerve Induction Tines](#nerve-induction-tines) | BC |
 | [Ocular Sight](#ocular-sight) | OW |
-| [Optical Mechadendrite](#optical-mechadendrite) | DH1, RT, OW |
+| [Optical Mechadendrite](#optical-mechadendrite) | DH1, RT, BC, OW |
 | [Pain Ward](#pain-ward) | RT |
+| [Pheromone Generator](#pheromone-generator) | BC |
+| [Plague Claw](#plague-claw) | BC |
 | [Respiratory Filter Implant](#respiratory-filter-implant) | DH2, RT, OW |
+| [Respiratory Implant](#respiratory-implant) | BC |
 | [Scribe-tines](#scribe-tines) | DH2, RT |
-| [Servo-Arm](#servo-arm) | OW |
+| [Servo-Arm](#servo-arm) | BC, OW |
 | [Servo-limb](#servo-limb) | RT |
+| [Skeletal Petrifaction](#skeletal-petrifaction) | BC |
 | [Subskin Armour](#subskin-armour) | DH2, RT, OW |
 | [Synthetic Muscle Grafts](#synthetic-muscle-grafts) | RT |
-| [Synthmuscle](#synthmuscle) | DH2, OW |
+| [Synthmuscle](#synthmuscle) | DH2, BC, OW |
 | [Synthmuscle Graft](#synthmuscle-graft) | DH1 |
+| [The Rite of Setesh](#the-rite-of-setesh) | DH1 |
 | [Thief 's Light](#thief-s-light) | RT |
+| [Tox Nails](#tox-nails) | BC |
 | [Twitch-mask](#twitch-mask) | RT |
-| [Utility Mechadendrite](#utility-mechadendrite) | DH1, RT, OW |
+| [Utility Mechadendrite](#utility-mechadendrite) | DH1, RT, BC, OW |
+| [Vehicle Interface Circuits](#vehicle-interface-circuits) | DH1 |
 | [Vitae Supplement](#vitae-supplement) | RT |
 | [Vocal Implant](#vocal-implant) | DH2, OW |
 | [Voidskin](#voidskin) | RT |
@@ -227,6 +257,7 @@ _Source: DH2 Core Rulebook, p. 183_
 |---|---|---|---|
 | DH1 Core Rulebook | 154 | 600 | Adeptus |
 | RT Core Rulebook | 153 | — | Very Rare† |
+| BC Core Rulebook | 193 | — | Very Rare |
 | OW Core Rulebook | 205 | — | Very Rare† |
 
 ### Description
@@ -240,6 +271,12 @@ _Source: DH1 Core Rulebook, p. 155_
 This solid, shoulder-mounted mechadendrite is designed for self-defence. This two metre limb is mounted with a sleek laspistol of Adeptus Mechanicus design. This weapon counts as a laspistol with the Compact upgrade. The owner may use this mechadendrite as his Reaction for the Round or as a Half Action Attack on his own turn, but it can only be fired once per Round. The firer uses his full Ballistic Skill for the attack. Note that this weapon has no optical targeting facilities built in. You must have the appropriate Mechadendrite Use talent to operate this implant.
 
 _Source: RT Core Rulebook, p. 149_
+
+#### Black Crusade
+
+A common upgrade for many combat-oriented Hereteks, this two-metre mechanical limb emerges from the shoulder or back and is covered with writhing power conduits. It may be armed with any Pistol-class weapon with the Compact Upgrade. The Heretic may attack with this weapon as his Reaction. A Heretic must have the appropriate Mechadendrite Use Talent to operate this implant.
+
+_Source: BC Core Rulebook, p. 191_
 
 #### Only War
 
@@ -257,6 +294,7 @@ _Source: OW Core Rulebook, p. 206_
 |---|---|---|---|---|---|
 | DH1 Core Rulebook | 154 | 1,000 | Scarce | — | — |
 | DW Core Rulebook | 179 | — | — | 15 | – |
+| BC Core Rulebook | 193 | — | Scarce | — | — |
 | OW Core Rulebook | 205 | — | Scarce | — | — |
 | DH2 Core Rulebook | 183 | — | Scarce | — | — |
 
@@ -271,6 +309,12 @@ _Source: DH1 Core Rulebook, p. 154_
 Common versions of these systems replace the function of the Battle-Brother’s arms and hand exactly, retaining his strength, dexterity, and sense of touch. Exceptional bionic arms provide a +10 bonus on Tests requiring delicate manipulation (such as Tech-Use Tests to repair small circuitry) and add a +10 bonus to Strength Tests using the arm.
 
 _Source: DW Core Rulebook, p. 178_
+
+#### Black Crusade
+
+One of the more common replacement limbs to be found, Common Craftsmanship versions ape a normal hand and arm exactly, retaining strength, dexterity and sense of touch. Poor Craftsmanship versions are more cumbersome and visibly artificial; halve the owner’s Agility score where matters of fine dexterity are involved. In addition, Weapon Skill and Ballistic Skill Tests made when using the limb take a –5 penalty. Good bionic arms improve on natural design and provide a +10 bonus on Agility Tests requiring delicate manipulation. Best Craftsmanship arms add a +10 bonus to Strength Tests using the arm and can be used to store small items such as pistol ammo clips inside concealed interior compartments.
+
+_Source: BC Core Rulebook, p. 190_
 
 #### Only War
 
@@ -326,6 +370,18 @@ These bionics are fully integrated into the hip with a spinal link, and Common v
 
 _Source: DH2 Core Rulebook, p. 182_
 
+## Bionic Legs/Locomotion
+
+| Source | Page | Availability |
+|---|---|---|
+| BC Core Rulebook | 193 | Scarce |
+
+### Description
+
+In the basic common version, locomotion bionics are fully integrated into the hip with spinal link and allow a Heretic to walk, run, and climb at human norm levels. Poor Craftsmanship models, however, are lumbering affairs that reduce a Heretic’s movement rate by one (rounding up), and when running the user must succeed on an Agility Test or fall at the end of his movement. Good Craftsmanship level artificial legs grant the owner the Sprint Talent and add a +20 bonus to Athletics Tests made to jump or leap.
+
+_Source: BC Core Rulebook, p. 190 (described under “Bionic Legs”)_
+
 ## Bionic Limb
 
 | Source | Page | Availability |
@@ -372,6 +428,7 @@ _Source: DW Core Rulebook, p. 179_
 | DH1 Core Rulebook | 154 | 800 | Rare | — | — |
 | RT Core Rulebook | 153 | — | Rare | — | — |
 | DW Core Rulebook | 179 | — | — | 10 | – |
+| BC Core Rulebook | 193 | — | Rare | — | — |
 | OW Core Rulebook | 205 | — | Rare | — | — |
 | DH2 Core Rulebook | 183 | — | Rare | — | — |
 
@@ -388,6 +445,12 @@ Same text in: RT Core Rulebook p. 149.
 Common bionic lungs and implanted respiratory systems mimic the action of human lungs and keep the body supplied with oxygen. Characters with such a system installed gain a +20 bonus to Toughness Tests made to resist airborne toxins and gas weapons. Exceptional bionic lungs count as a full life support system; if for any reason the user’s power armour loses integrity or his own respiratory system fails, his bionic lungs keep his blood oxygenated. If desired, Exceptional bionic lungs may be designed to go undetected by scans.
 
 _Source: DW Core Rulebook, p. 179_
+
+#### Black Crusade
+
+Bionic respiratory systems are often a must due to damage caused by the often exceedingly toxic atmospheres to be found in many settings. Common Craftsmanship bionic lungs and implanted respiratory systems allow the user to breathe as normal and gain a +20 bonus to Toughness Tests made to resist airborne toxins and gas weapons. Poor bionic lungs offer the same benefits as the Common system, but require louder mechanical filtration systems and users suffer a –20 penalty to all Silent Move checks. They are also overall less effective in blood oxygenatation and all tests involving strenuous physical activity are increased by one level of difficulty. Good bionic lungs count as a full life support system, so if for any reason the user’s own respiratory system fails, his bionic lungs will keep his blood oxygenated. These systems are generally unnoticeable when designed to be so.
+
+_Source: BC Core Rulebook, p. 190_
 
 #### Only War
 
@@ -413,6 +476,18 @@ Eyes, ears, and even noses are often lost through combat or accident, and replac
 
 _Source: DH2 Core Rulebook, p. 182_
 
+## Black Blood
+
+| Source | Page | Availability |
+|---|---|---|
+| BC Core Rulebook | 193 | Very Rare |
+
+### Description
+
+A combination of microtech from the Dark Ages and obscene xenos biotech flows though veins now forever tainted. The minions of the Omnissiah refer to this as Autosanguine, but those who call themselves the Dark Mechanicus know it as Black Blood. Too small to see but powerful in their vast numbers, these machines can repair minor injuries and speed healing. When applying healing the Heretic is always considered Lightly Wounded; he also heals much faster than mere mortals and removes two points of Damage per day.
+
+_Source: BC Core Rulebook, p. 191 (described under “Black Blood (Autosanguine)”)_
+
 ## Blackbone Bracing
 
 | Source | Page | Availability |
@@ -424,6 +499,18 @@ _Source: DH2 Core Rulebook, p. 182_
 Some or all of the user’s bones are wrapped with a lattice of plasteel to strengthen them and prevent damage. This implant is commonly provided for fingers, forearms, shins, and ribs both to offer a stronger punch as well as grant more protection in combat. A character with this Implant gains the Bulging Biceps and Iron Jaw Talents, and gains a +2 bonus to Damage for all unarmed attacks.
 
 _Source: RT intothestorm, p. 142_
+
+## Blade-tines
+
+| Source | Page | Availability |
+|---|---|---|
+| BC Core Rulebook | 193 | Rare |
+
+### Description
+
+Long, thin blades sprout from one of the Heretic’s hands, razor sharp and useful as scalpels or cutting weapons. The hand must be completely rebuilt to accommodate this, and most versions feature long, spindly fingers that can extend past the blades to allow for dextrous tasks. The full appearance is decidedly unpleasant and even downright sinister. The blade-tines grant the Heretic +5 to Medicae Tests, +5 to Interrogation Tests, and can be used as a melee weapon in close combat, dealing 1d5+2 (plus Strength Bonus) Damage with a Penetration of 2. Good Craftsmanship versions can vibrate the blades at high frequencies, increasing the cutting power. The weapons gain the Tearing Trait. Best Craftsmanship versions also include drug producing bio-mechanical glands, with thin tubules to carry the venomous liquids to small openings underneath the blades. This grants the weapons the Toxic (0) Quality. Poor Craftsmanship versions only deal 1d5 plus Strength Bonus Damage without any Penetration.
+
+_Source: BC Core Rulebook, p. 191_
 
 ## Calculus Logi Upgrade
 
@@ -445,16 +532,87 @@ Same text in: OW Core Rulebook p. 206; DH2 Core Rulebook p. 183.
 
 | Source | Page | Availability |
 |---|---|---|
+| BC Core Rulebook | 193 | Very Rare |
 | OW Core Rulebook | 205 | Very Rare |
 | DH2 Core Rulebook | 183 | Very Rare |
 
 ### Description
 
+Commonly used to repair a severely damaged brain or hopefully augment its abilities, these often risky implant systems represent a major step from simply replacing a limb to altering a Heretic from human to mechanism. Common-level implants can restore paralysed and braindamaged users to a semblance of normality, but with a permanent loss of 1d10 points from the character’s Weapon Skill, Ballistic Skill, Agility, Intelligence and Fellowship. Poor versions restore brain function but destroy the personality and memories of the subject, rendering them no better than a servitor, and as such are unsuitable for player characters (though a Heretic may encounter many an unfortunate fellow Chaos worshipper who has suffered such a fate). Good cerebral implants are very rare even among the elite and powerful, and are exceedingly difficult to arrange, becoming Near Unique in availability. These bestow Unnatural Intelligence (+2) (see page 144) and grants +20 bonuses to Logic and Lore Tests for the superior mental capabilities they now enjoy.
+
+_Source: BC Core Rulebook, p. 191_
+
+#### Only War
+
 Commonly used to repair a severely damaged brain or hopefully augment its abilities, these often risky implant systems represent a major step from simply replacing a limb, to altering a character from human to mechanism. Common-level implants can restore paralysed and braindamaged users to a semblance of normality, but with a permanent loss of 1d10 points from the character’s Weapon Skill, Ballistic Skill, Agility, Intelligence and Fellowship Characteristics. Poor versions restore brain function but destroy the personality and memories of the subject, rendering them no better than a servitor, and as such are unsuitable for Player Characters. Good cerebral implants are very rare even among the high ranking officers of the Guard, and are exceedingly difficult to arrange, becoming Near Unique in availability. These grant the user the Unnatural Intelligence (2) Trait (see page 158) and a +20 bonus to Logic and Lore Tests, thanks to the superior mental capabilities he now enjoys.
 
 _Source: OW Core Rulebook, p. 207_
 
-Same text in: DH2 Core Rulebook p. 183.
+#### Dark Heresy (2nd ed.)
+
+Commonly used to repair a severely damaged brain or (hopefully) augment its abilities, these often-risky implant systems represent a major step from simply replacing a limb to altering a character from human to mechanism. Common-level implants can restore paralysed and brain-damaged users to a semblance of normality, but with a permanent loss of 1d10 points from the character’s Weapon Skill, Ballistic Skill, Agility, Intelligence, and Fellowship characteristics. • Poor versions restore brain function, but destroy the subject’s personality and memories, rendering them no better than a servitor, and as such are unsuitable for PCs. • Good cerebral implants are very rare even among high ranking Imperial officials, and are exceedingly difficult to acquire, becoming Near Unique in Availability. These grant the user the Unnatural Intelligence (2) trait (see page 139) and a +20 bonus to Logic and Lore tests, thanks to the superior mental capabilities he now enjoys.
+
+_Source: DH2 Core Rulebook, p. 183_
+
+## Chem Gland
+
+| Source | Page | Cost | Availability |
+|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 141 | 5,000* | Very Rare |
+
+### Description
+
+These rare and expensive implants are wonders of the biosculptor’s craft. Invisibly concealed within the body are miniaturised chemical factories that consume the user’s own natural resources to synthesise powerful chemical agents. Pick up to three substances when the implant is performed (such as Stimm, Panimune, and so on). The character can “gland” any one of these at will as a Half Action by succeeding on a Routine (+10) Toughness Test. A failed Test however inflicts a level of Fatigue. A failure by four or more degrees deals 1d10 points of Toughness Damage.
+
+_Source: DH1 The Inquisitor's Handbook, p. 139_
+
+## Chem Injector
+
+| Source | Page | Availability |
+|---|---|---|
+| BC Core Rulebook | 193 | Rare |
+
+### Description
+
+Many Heretics who rely on pharmacological boosts in combat have taken this implant, allowing them to inject themselves as needed with the chemicals they crave. One dose of a single drug may be loaded into the injector via a skin-mounted port (if this implant is taken multiple times, then multiple drugs may be loaded). The user may activate the injector as a Half Action requiring a Routine (+20) Willpower Test. A Failure means that injector has malfunctioned, and will require a Challenging (+0) Tech-Use Test to repair.
+
+_Source: BC Core Rulebook, p. 191_
+
+## Concealed Weapon Bionic (Common)
+
+| Source | Page | Cost | Availability |
+|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 141 | 300** | Scarce |
+
+### Description
+
+Using a pre-existing bionic arm, a pistol or a short, singlehanded melee weapon can be modified and implanted as a concealed device. Weapons concealed in this fashion can be deployed and readied as a Half Action. Poor: The bionic weapon functions as normal, but gains the Unreliable Quality. In addition, the weapon cannot be removed with a Disarm, and locating the weapon requires a detailed inspection or a successful auspex scan. Common: As Poor, but the weapon loses the Unreliable Quality. Good: As Common, but the weapon functions as being best craftsmanship. Disadvantage: Any catastrophic Jam or Overheat automatically disables the limb in question as well as the weapon.
+
+_Source: DH1 The Inquisitor's Handbook, p. 139 (described under “Concealed Weapon Bionic”)_
+
+## Concealed Weapon Bionic (Good)
+
+| Source | Page | Cost | Availability |
+|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 141 | 750** | Rare |
+
+### Description
+
+Using a pre-existing bionic arm, a pistol or a short, singlehanded melee weapon can be modified and implanted as a concealed device. Weapons concealed in this fashion can be deployed and readied as a Half Action. Poor: The bionic weapon functions as normal, but gains the Unreliable Quality. In addition, the weapon cannot be removed with a Disarm, and locating the weapon requires a detailed inspection or a successful auspex scan. Common: As Poor, but the weapon loses the Unreliable Quality. Good: As Common, but the weapon functions as being best craftsmanship. Disadvantage: Any catastrophic Jam or Overheat automatically disables the limb in question as well as the weapon.
+
+_Source: DH1 The Inquisitor's Handbook, p. 139 (described under “Concealed Weapon Bionic”)_
+
+## Concealed Weapon Bionic (Poor)
+
+| Source | Page | Cost | Availability |
+|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 141 | 150** | Scarce |
+
+### Description
+
+Using a pre-existing bionic arm, a pistol or a short, singlehanded melee weapon can be modified and implanted as a concealed device. Weapons concealed in this fashion can be deployed and readied as a Half Action. Poor: The bionic weapon functions as normal, but gains the Unreliable Quality. In addition, the weapon cannot be removed with a Disarm, and locating the weapon requires a detailed inspection or a successful auspex scan. Common: As Poor, but the weapon loses the Unreliable Quality. Good: As Common, but the weapon functions as being best craftsmanship. Disadvantage: Any catastrophic Jam or Overheat automatically disables the limb in question as well as the weapon.
+
+_Source: DH1 The Inquisitor's Handbook, p. 139 (described under “Concealed Weapon Bionic”)_
 
 ## Cortex Implants
 
@@ -477,6 +635,7 @@ Same text in: RT Core Rulebook p. 150.
 |---|---|---|---|---|
 | DH1 The Lost Dataslate (The Lathe Worlds Companion) | 11 | Varies — | 600† | Rare† |
 | RT Core Rulebook | 153 | — | — | Scarce |
+| BC Core Rulebook | 193 | — | — | Scarce |
 | OW Core Rulebook | 205 | — | — | Scarce |
 | DH2 Core Rulebook | 183 | — | — | Scarce |
 
@@ -491,6 +650,12 @@ _Source: DH1 The Lost Dataslate (The Lathe Worlds Companion), p. 10_
 This augmentation covers or replaces most of the skull with layers of plasteel and gel padding to better prevent concussion and other brain injuries. This implant adds +1 Armour—this bonus stacks with any worn Armour—to the Head location.
 
 _Source: RT Core Rulebook, p. 150_
+
+#### Black Crusade
+
+Microstrips of plasteel are bonded directly to the skull in subdermal layers, allowing for extra protection against head injury. Common Craftsmanship armour grants the user one extra Armour Point in the head location. Poor versions do the same, but permanently reduce the wearer’s Intelligence Characteristic by one due to the screws driven into the skull. Good Craftsmanship armour grants +1 AP and also subtract one from any Critical Effects to the head
+
+_Source: BC Core Rulebook, p. 191_
 
 #### Only War
 
@@ -511,6 +676,7 @@ _Source: DH2 Core Rulebook, p. 183_
 | DH1 Core Rulebook | 154 | 2,250 | Rare | — | — |
 | RT Core Rulebook | 153 | — | Rare | — | — |
 | DW Core Rulebook | 179 | — | — | 15 | – |
+| BC Core Rulebook | 193 | — | Rare | — | — |
 | OW Core Rulebook | 205 | — | Rare | — | — |
 
 ### Description
@@ -531,6 +697,12 @@ Sight, hearing, touch, and taste may all need to be duplicated artificially when
 
 _Source: DW Core Rulebook, p. 179_
 
+#### Black Crusade
+
+Most human senses can be artificially duplicated, allowing radiation ruined eyes or eardrums ruptured by concussion blasts to be replaced. Some Heretics even attempt to improve on their natural abilities or create new ones via these artificial implants, to further delve into new realms of sensation. Common systems are usually obviously artificial and often oversized (especially optical implants) but duplicate the approximate human range of senses adequately with no further game effects. Poor cybernetic senses are inferior to base humanity’s level, often with static in the hearing, failures in colour vision, or taste buds that make everything taste like cloth. Users must take a –20 penalty to tests made involving the cybernetic sense. Good Craftsmanship implants grant the Heightened Senses Talent for that particular sense, and a +20 bonus to tests made to resist attacks on the sense itself (such as deafening noises or blinding flashes). Basic and advanced cyber-eyes may also incorporate telescopic sights (counting as a telescopic sight, see page 170 for more details), a full photo-visor, and/or a system allowing the Dark Sight trait (see page 140). Likewise basic or advanced cybernetic hearing may also include an internal micro-bead system. Each of these “extra” upgrades counts as a separate implant for the purposes of acquisition.
+
+_Source: BC Core Rulebook, p. 191_
+
 #### Only War
 
 Sight, hearing, smell, touch, and taste can be duplicated artificially, and more esoteric senses may be added. Common systems, while usually very obviously artificial and often oversized, manage to more or less duplicate the approximate human range of senses adequately and have no further game effects. Poor cybernetic senses are problem-ridden imitations of the real thing (hearing may be troubled by static, vision rendered in low-resolution monochrome, and so on). A character with this system suffers a –20 penalty to Tests made involving the cybernetic sense. Good cybernetic senses grant the Heightened Senses Talent for that particular sense and a +20 bonus to Tests made to resist attacks on the sense itself, such as deafening noises and blinding flashes. Basic and advanced cybernetic eyes can also incorporate magnifying lenses, a full photo-visor, and/or a system granting the Dark-Sight Trait (see page 155). Basic or advanced cybernetic hearing can also include an internal micro-bead system.
@@ -549,18 +721,49 @@ Throughout the Calixian underworld there is a rare substance commonly referred t
 
 _Source: DH1 The Lost Dataslate (The Lathe Worlds Companion), p. 11_
 
+## Dendrite Blade
+
+| Source | Page | Availability | Notes |
+|---|---|---|---|
+| BC Tome of Decay | 46 | Rare | Melee; 1d10+4 R; Pen 3; Flexible, Razor Sharp |
+
+### Description
+
+A lethal weapon that seems to act on its own volition, Dendrite Blades consist of many linked metallic coils each ending in a serrated blade or wickedly sharp hook. They whip around the bearer, almost as if seeking out prey. Each Dendrite Blade is a Mechadendrite, and a Heretic must have the Mechadendrite Use (Weapon) Talent to gain its benefits. Whenever an enemy makes a Melee Attack against a Heretic equipped with one or more Dendrite Blades, he suffers a –10 penalty on his Weapon Skill Test for each Dendrite Blade the Heretic has equipped (to a maximum of –30). If the attacker fails his Weapon Skill Test by three or more Degrees of Failure, the attacker immediately suffers 1 automatic hit with the listed profile, plus 1 additional hit per Degree of Failure beyond the third (to a maximum equal to the number of Dendrite Blades the character has equipped). Additionally, a Heretic with one or more Dendrite Blades always counts as being armed with a weapon with the listed Weapon Profile. He must have the Mechadendrite Use (Weapon) Talent to wield a Dendrite Blade without penalty.
+
+_Source: BC Tome of Decay, p. 46_
+
+### Table notes
+
+- † A Heretic can only have a number of Dendrite Blades and/or Mechatendrils up to his Toughness Bonus. (BC Tome of Decay, p. 46)
+
+## Embedded Auspex
+
+| Source | Page | Availability |
+|---|---|---|
+| BC Core Rulebook | 193 | Rare |
+
+### Description
+
+Expanding the realms of the senses is a common desire and this implant allows a Heretic a glimpse at what rewards true devotion might bring. Concentrating (a Half Action) allows the user to duplicate the effects of special sensory system. Common implants function as a standard Auspex (see page 184). Poor models offer only a single detection ability (either heat, harmful radiation, or electromagnetic fields) with only a 20m range. Good systems act as a full Auspex but also allow a re-roll on Perception based tests when it is in use.
+
+_Source: BC Core Rulebook, p. 192_
+
 ## Ferric Lure Implants
 
 | Source | Page | Availability |
 |---|---|---|
+| BC Core Rulebook | 193 | Very Rare |
 | OW Core Rulebook | 205 | Very Rare |
 | DH2 Core Rulebook | 183 | Very Rare |
 
 ### Description
 
-Powerful electromagnets are implanted in the Guardsman, allowing him to cast forth a net of invisible energy as a Full Action (requiring a successful Challenging (+0) Willpower Test), to call an unsecured metal object into his hand. The object cannot mass more than 1 kg per point of Willpower Bonus and must be within 20 metres, and the user must already have Mechanicus Implants Trait (see page 156) for this system to function. This implant can be improved by certain Talents (see page 136).
+Powerful electromagnets are implanted in the Heretic, allowing him to cast forth a net of invisible energy as a Full Action requiring a successful Challenging (+0) Willpower Test and call an unsecured metal object into his hand. The object cannot mass more than 1kg per point of Willpower Bonus and must be within 20 metres, and the user must already have Mechanicus Implants for this system to function. This implant can be improved by certain Talents (page 124).
 
-_Source: OW Core Rulebook, p. 208_
+_Source: BC Core Rulebook, p. 192_
+
+Same text in: OW Core Rulebook p. 208.
 
 #### Dark Heresy (2nd ed.)
 
@@ -571,6 +774,18 @@ _Source: DH2 Core Rulebook, p. 183_
 ### Table notes
 
 - † Some cybernetic systems are only provided to tech-adepts of the (DH2 Core Rulebook, p. 183)
+
+## Flesh Replenishment
+
+| Source | Page | Availability |
+|---|---|---|
+| BC Core Rulebook | 193 | Extremely Rare |
+
+### Description
+
+This implant system allows a Heretic to reinvigorate themselves by drawing on the energies of external machines. When in contact with a functioning machine, fully-charged battery, or other power source, the subdermal induction ports can allow the user to siphon off energy into their own body by making a Toughness Test with a +10 bonus. Success removes one level of Fatigue plus one additional level for each additional Degree of Success as the power energises neural and muscle tissue, or alternatively can recharge their Internal Reservoir if they have that implant as well.
+
+_Source: BC Core Rulebook, p. 192_
 
 ## Gastral Bionics
 
@@ -583,6 +798,30 @@ _Source: DH2 Core Rulebook, p. 183_
 This replaces the stomach and intestinal tract with a mechanized digestive system, allowing the user to digest almost any organic material and even many non-organic materials, so long as there are nutrients to be found. It will handle most dangerous poisons and harmful bio-motes as well. This implant allows the user to ignore the effects of any ingested toxic foodstuffs or poisons. Best craftmanship implants allow the user to survive by eating anything organic (although they may not enjoy doing so, as the bionics do not protect against flavours, textures, spines, spikes, or splinters).
 
 _Source: RT intothestorm, p. 142_
+
+## Hermetic Infusion (Common)
+
+| Source | Page | Cost | Availability |
+|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 141 | 3,000 | Tech-Priest Only |
+
+### Description
+
+As another departure from the frailties of the flesh, the infuser system replaces human blood and blood processing organs with a far more efficient biomechanical serum, the most advanced forms of which contain legions of microscopic homunculitic machines that can search out and repair damage on a cellular level with frightening speed. Prerequisite: Tech-Priest, Autosanguine talent. Common: The tech-priest gains a +10 bonus on Tests made to resist toxins, diseases and radioactive contamination. As well, the tech-priest gains the Die Hard talent. Good: As Common, but the bonus on Tests increases to +20 and the tech-priest gains the Regeneration trait. Disadvantages: Aside from a greying of the flesh and visible withering of the tissues, Hermetic Infusion has one marked side effect: the tech-priest’s body can no longer use human blood, and so cannot be treated for Blood Loss or severe injuries by transfusion or regular medical treatments. Instead, the tech-priest must look to his own care (if possible) or that of a Magos Biologis to replace his lost serum.
+
+_Source: DH1 The Inquisitor's Handbook, p. 139 (described under “Hermetic Infusion”)_
+
+## Hermetic Infusion (Good)
+
+| Source | Page | Cost | Availability |
+|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 141 | 17,000 | Tech-Priest Only |
+
+### Description
+
+As another departure from the frailties of the flesh, the infuser system replaces human blood and blood processing organs with a far more efficient biomechanical serum, the most advanced forms of which contain legions of microscopic homunculitic machines that can search out and repair damage on a cellular level with frightening speed. Prerequisite: Tech-Priest, Autosanguine talent. Common: The tech-priest gains a +10 bonus on Tests made to resist toxins, diseases and radioactive contamination. As well, the tech-priest gains the Die Hard talent. Good: As Common, but the bonus on Tests increases to +20 and the tech-priest gains the Regeneration trait. Disadvantages: Aside from a greying of the flesh and visible withering of the tissues, Hermetic Infusion has one marked side effect: the tech-priest’s body can no longer use human blood, and so cannot be treated for Blood Loss or severe injuries by transfusion or regular medical treatments. Instead, the tech-priest must look to his own care (if possible) or that of a Magos Biologis to replace his lost serum.
+
+_Source: DH1 The Inquisitor's Handbook, p. 139 (described under “Hermetic Infusion”)_
 
 ## Inbuilt Blade
 
@@ -608,20 +847,33 @@ A character with a cybernetic limb such as a bionic arm that does not already ha
 
 _Source: OW Hammer of The Emperor, p. 127_
 
+## Injector Rig
+
+| Source | Page | Cost | Availability |
+|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 141 | 750* | Scarce |
+
+### Description
+
+These relatively crude cybernetic systems are obviously artificial and might include arrays of intramuscular hypodermics or flesh-wielded drug tubes linked to bulky chem-canisters sutured to the user’s back. These rigs may contain ten doses of up to four separate substances at once (most commonly Frenzon, Slaught, Stimm and De-Tox).,Injecting one of these is a Half Action and the effects are instant. Depending on the nature of the rig, it may be triggered either by manual control or by remote control by some other individual (particularly if the user is a slave fighter). As well as the normal dangers of excessive drug use and the drugs themselves, if the user suffers a Critical Hit, there is a chance that the injector malfunctions and poisons him. The character must succeed on a Toughness Test or the injector deals 2d10 points of Damage, ignoring Armour Points. Injector Rig
+
+_Source: DH1 The Inquisitor's Handbook, p. 139_
+
 ## Interface Port
 
 | Source | Page | Availability |
 |---|---|---|
+| BC Core Rulebook | 193 | Rare |
 | OW Core Rulebook | 205 | Rare |
 | DH2 Core Rulebook | 183 | Rare |
 
 ### Description
 
-The Guardsman now has a mechanical port implanted in his body, commonly in the rear of the neck, which can be connected to machines via a data cable. This allows the user faster and smoother access to the valuable information within and grants a +10 bonus to Common Lore, Inquiry, or Tech-Use Tests whilst connected to a relevant mechanism or data spool.
+The Heretic now has a mechanical port implanted in his body, commonly in the rear of the neck, which can be connected to machines via his own data ports. This allows the user faster and smoother access to the valuable information within, and grants a +10 bonus to Common Lore, Inquiry, or Tech-Use Tests whilst connected to a relevant mechanism or data spool.
 
-_Source: OW Core Rulebook, p. 208_
+_Source: BC Core Rulebook, p. 192_
 
-Same text in: DH2 Core Rulebook p. 183.
+Same text in: OW Core Rulebook p. 208; DH2 Core Rulebook p. 183.
 
 ## Interkeratic Implants
 
@@ -663,16 +915,23 @@ _Source: RT intothestorm, p. 142_
 
 | Source | Page | Availability |
 |---|---|---|
+| BC Core Rulebook | 193 | Rare |
 | OW Core Rulebook | 205 | Rare |
 | DH2 Core Rulebook | 183 | Rare |
 
 ### Description
 
-This implant acts as a powerful battery, storing energy for various implants and especially for functions that require energy to be expelled in rapid or violent fashions. When fully charged, the user will no longer gain Fatigue from using Luminen Capacitors either to recharge something or offensively, but each use of those implants drains the reservoir by half. The battery fully recharges after one day of resting.
+This implant acts as a powerful battery, storing energy for various implants and especially for functions that require energy to be expelled in rapid or violent fashions. When fully charged, the user will no longer gain fatigue from using Luminen Capacitors either to recharge something or offensively, but each use of those implants drains the reservoir by 50%. The battery will be full recharged after one day of resting.
 
-_Source: OW Core Rulebook, p. 208_
+_Source: BC Core Rulebook, p. 192_
 
-Same text in: DH2 Core Rulebook p. 183.
+Same text in: OW Core Rulebook p. 208.
+
+#### Dark Heresy (2nd ed.)
+
+This implant acts as a powerful battery, storing energy for various implants and (especially) for functions that require energy to be expended in rapid or violent fashions. When it is fully charged, the Acolyte no longer gains Fatigue from using Luminen Capacitors either to recharge or attack something, but each use of those implants drains the reservoir by half. The battery fully recharges after one day of resting.
+
+_Source: DH2 Core Rulebook, p. 183_
 
 ## Locator Matrix
 
@@ -712,10 +971,17 @@ _Source: DH1 The Lost Dataslate (The Lathe Worlds Companion), p. 11_
 
 | Source | Page | Availability |
 |---|---|---|
+| BC Core Rulebook | 193 | Very Rare |
 | OW Core Rulebook | 205 | Very Rare |
 | DH2 Core Rulebook | 183 | Very Rare |
 
 ### Description
+
+The Heretic’s internal energies, either through biological or artificial sources, are channelled into capacitors buried into the flesh where they can be tapped to recharge items or even released in devastating attacks. With a successful Toughness Test, the character may recharge or power machinery. This requires one minute of mental focus and meditation. The difficulty of the Toughness
+
+_Source: BC Core Rulebook, p. 192_
+
+#### Only War
 
 The Guardsman’s internal energies, either through biological or artificial sources, are channeled into capacitors buried in the flesh, where they can be tapped to recharge items or even released in devastating attacks. With a successful Toughness Test, the character may recharge or power machinery. This requires one minute of mental focus and meditation. The difficulty of the Toughness Test varies depending on the nature of the powered system. • Ordinary (+10): Simple Power Cell, Illuminator • Challenging (+0): Weapon Charge Pack, Data-Slate, Bridge Terminal • Difficult (–10): Shuttle electronics, Servo-Skull • Hard (–20): Lascannon Charge Pack, Servitor, Bridge Hololith • Very Hard (–30): Cogitator Core, Reactor Machine Spirit, Xenos Technology The device can also be used offensively, however it requires Talents to use properly (see page 136). Only a Player Character with Mechanicus Implants Trait (see page 156) may use this device. Poor Craftsmanship variants impose a –10 penalty to all Toughness Tests made to use them. Good Craftsmanship variants grant a +10 bonus to all Toughness Tests made to use them.
 
@@ -735,16 +1001,17 @@ _Source: DH2 Core Rulebook, p. 184_
 
 | Source | Page | Availability |
 |---|---|---|
+| BC Core Rulebook | 193 | Very Rare |
 | OW Core Rulebook | 205 | Very Rare |
 | DH2 Core Rulebook | 183 | Very Rare |
 
 ### Description
 
-Archaeotech systems of powerful gravimetric coils are implanted in the body, allowing the user to become unshackled from gravity’s grasp for short periods. Using a Half Action, the user may hover 20-30 centimetres off the ground for a number of minutes equal to 1d10 plus the character’s Toughness Bonus. The character must employ a Half Action each Round to concentrate on operating this implant and may use the other Action to move normally. The character can slow his rate of descent when falling so long as this implant is active when the character reaches the ground, reducing all falling Damage to 1d10+3 Impact Damage. Each time the character activates the coils, it drains the stored power and cannot be used again until recharged (which takes 24 hours).
+Archeotech systems of powerful gravimetric coils are implanted in the body, allowing the user to become unshackled from gravity’s grasp for short periods. Using a Half Action, the user may hover 20-30 centimetres off the ground for a number of minutes equal to 1d10 plus the character’s Toughness Bonus. The character must employ a Half Action each round to concentrate operating this implant and may use the other action to move normally. The character can slow their rate of descent when falling so long as this implant is active when the character reaches the ground, reducing all falling Damage to 1d10+3 Impact. Each time the character activates the coils, it drains the stored power and cannot be used again until recharged (taking one day).
 
-_Source: OW Core Rulebook, p. 208_
+_Source: BC Core Rulebook, p. 193_
 
-Same text in: DH2 Core Rulebook p. 184.
+Same text in: OW Core Rulebook p. 208; DH2 Core Rulebook p. 184.
 
 ### Table notes
 
@@ -756,6 +1023,7 @@ Same text in: DH2 Core Rulebook p. 184.
 |---|---|---|---|
 | DH1 Core Rulebook | 154 | 500 Mechanicus Only | Adeptus |
 | RT Core Rulebook | 153 | — | Very Rare† |
+| BC Core Rulebook | 193 | — | Very Rare |
 | OW Core Rulebook | 205 | — | Very Rare† |
 
 ### Description
@@ -765,6 +1033,12 @@ This powerful shoulder-mounted mechadendrite is designed for heavy lifting and m
 _Source: DH1 Core Rulebook, p. 156_
 
 Same text in: RT Core Rulebook p. 151.
+
+#### Black Crusade
+
+Possibly the most common form of mechadendrite, this artificial limb is a great aid to those working in industrial or technical areas and allows a Heretic to lift greater weights and more easily operate industrial gear. It can extend out to 1.5m and grants the user +20 to Strength Tests; the viscous gripping and crushing pincers can also tether the user to gantries or suitably heavy objects as a Free Action. The heavy metal pincers may be used in combat to make melee attacks. The Heretic may strike with it as his Reaction for the round or use it to make a Standard Attack (so long as it is only used once per round). The Manipulator Mechadendrite deals 1d10+2 I Damage. While powerful, the manipulator is not subtle and attempts to use it for such tasks as data-slate typing, inscribing sacrificial etchings, handling delicate objects, or the like will only end with ruined equipment or failed summoning. A Heretic must have the appropriate Mechadendrite Use Talent to operate this implant.
+
+_Source: BC Core Rulebook, p. 193_
 
 #### Only War
 
@@ -792,6 +1066,34 @@ _Source: DH2 Core Rulebook, p. 184_
 
 - † Some cybernetic systems are only provided to tech-adepts of the (DH2 Core Rulebook, p. 183)
 
+## Mechanicus Assimilation
+
+| Source | Page | Availability |
+|---|---|---|
+| BC Core Rulebook | 193 | Extremely Rare |
+
+### Description
+
+This process is used either by the truly fanatical or the devastatingly injured, the user’s body is rebuilt with interlaced bionic replacements, augmenting and supporting the biological systems. Now almost as much metal as flesh, the Heretic gains the Machine Trait (see page 141) with Armour points equal to the number of times this replacement upgrade is acquired. When taken multiple times, note the number, as in “Mechanicus Assimilation 3” when taken three times. There are no Poor Craftsmanship versions of cybernetic, and Good and Best Craftsmanship versions simply make the upgrade less noticeable. Hereteks count this upgrade as Rare, as opposed to Extremely Rare.
+
+_Source: BC Core Rulebook, p. 190_
+
+## Mechatendril
+
+| Source | Page | Availability | Notes |
+|---|---|---|---|
+| BC Tome of Decay | 46 | Very Rare | Melee; 1d10+5 I; Pen 0; Flexible |
+
+### Description
+
+Equal parts tool and weapon, Mechatendrils snake restlessly around Hereteks and Warpsmiths as they seek out new tasks to complete. Used for complex repairs as well as combat, the versatility of the Mechatendrils make them invaluable if temperamental assets to those that reject the Omnissiah. Each Mechatendril is a Mechadendrite that grants the Heretic an additional +5 bonus on Crafting Skill Tests (see page 92 of the Black Crusade Core Rulebook). A Heretic must have the Mechadendrite Use (Utility) Talent to gain this benefit. Additionally, a Heretic with one or more Mechatendrils always counts as being armed with a weapon with the listed Weapon Profile. He must have the Mechadendrite Use (Weapon) Talent to wield a Mechatendril without penalty.
+
+_Source: BC Tome of Decay, p. 46_
+
+### Table notes
+
+- † A Heretic can only have a number of Dendrite Blades and/or Mechatendrils up to his Toughness Bonus. (BC Tome of Decay, p. 46)
+
 ## Medicae Mechadendrite
 
 | Source | Page | Cost | Availability |
@@ -811,6 +1113,18 @@ Same text in: RT Core Rulebook p. 151; OW Core Rulebook p. 209.
 ### Table notes
 
 - † Some cybernetic systems are only provided to tech-tdepts of the (RT Core Rulebook, p. 153)
+
+## Medicae/Torture Mechadendrite
+
+| Source | Page | Availability |
+|---|---|---|
+| BC Core Rulebook | 193 | Very Rare |
+
+### Description
+
+Made of thin, dextrous, two-metre tubes of metal and plasteel tipped with a variety of fascinating needles and blades, this mechadendrite can either heal or harm depending on a Heretic’s intent. In most cases it can provide medical and surgical assistance, granting a +10 bonus to Medicae Tests. It houses six injector pistons; each may be filled with one dose of a drug and must be supplied and replaced separately (these can also be used to inject the user). Built-in flesh staplers may be used to staunch blood loss as a Half Action while the chainscalpel attachment reduces the difficulty of limb amputation to Challenging (+0) and deals 1d5 Rending Damage in combat, acting as an Improvised weapon. For those more interested in answers than mending, the blades and needles grant the user +10 bonus to Interrogation Tests. This mechadendrite may be shoulder or sternum mounted and the Heretic must have the appropriate Mechadendrite Use Talent for operation.
+
+_Source: BC Core Rulebook, p. 193_
 
 ## Memorance Implant
 
@@ -867,6 +1181,30 @@ These devices, also known as sense-links, allow the owner to interface directly 
 
 _Source: DH2 Core Rulebook, p. 185_
 
+## Mind Impulse Unit (MIU)
+
+| Source | Page | Availability |
+|---|---|---|
+| BC Core Rulebook | 193 | Rare |
+
+### Description
+
+Also known as sense-links, these arcane implants allow direct interface with a machine or technological device. A basic MIU rig involves a single spinal or cortex connector, while the advanced variant will also include wrist connector probes (and possibly mechadendrite connectors) in addition to the flesh plug. Common models add a +10 bonus to Tech-Use, Pilot or Drive Tests used in conjunction with devices capable of MIU linking. Poor systems are not properly tuned to the user’s brainwaves and require a successful Willpower Test to use. They impose a –10 penalty when attempting to interface with the device. Good models, however, are perfectly tuned and the user feels the interfaced devices as if they were parts of their own body, even to specially modified weapons. They grant a +10 bonus to Tech-Use, Pilot, Drive, Logic, Inquiry and Weapon Skill Tests when interfaced with MIU systems.
+
+_Source: BC Core Rulebook, p. 194_
+
+## Mining Helot Augmetics
+
+| Source | Page | Cost | Availability |
+|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 141 | 2,000 | Scarce |
+
+### Description
+
+A forge world is a hungry monster, devouring raw materials without pause or satiation. This hunger is fed by the blood and sweat of countless indentured labours (known as helots) and servitors who toil to feed the macro forges and titanic foundries. The Machine God is not without gifts for those that labour to feed it. In the deep mines, the helots are fitted with massive implant-drills and rams bonded into their nervous system, and their bodies are augmented to better perform their duties. Such improvements are often crudely fitted, and endlessly recycled for use again after the failure of their current fleshy housing.
+
+_Source: DH1 The Inquisitor's Handbook, p. 140_
+
 ## MIU
 
 | Source | Page | Req | Renown |
@@ -905,6 +1243,18 @@ Unlike the more advanced MIU version normally only granted to priests of the Ade
 
 _Source: DH2 Core Rulebook, p. 185_
 
+## Nerve Induction Tines
+
+| Source | Page | Availability |
+|---|---|---|
+| BC Core Rulebook | 193 | Rare |
+
+### Description
+
+Thin flexible metal spikes are implanted underneath the fingernails, where they can emerge to a length of 5cm. Their nano-sharp ends enclose electrochemical induction ports, and can slice into skin to reach vulnerable nerves underneath to create excruciating pain or pleasure. This grants the user +20 to Interrogation Tests against prone or restrained subjects or alternatively +20 to Charm Tests against the same.
+
+_Source: BC Core Rulebook, p. 194_
+
 ## Ocular Sight
 
 | Source | Page | Availability |
@@ -923,6 +1273,7 @@ _Source: OW Hammer of The Emperor, p. 127_
 |---|---|---|---|
 | DH1 Core Rulebook | 154 | 400 Mechanicus Only | Adeptus |
 | RT Core Rulebook | 153 | — | Very Rare† |
+| BC Core Rulebook | 193 | — | Very Rare |
 | OW Core Rulebook | 205 | — | Very Rare† |
 
 ### Description
@@ -932,6 +1283,12 @@ This highly flexible, camera-studded mechadendrite is designed to assist in insp
 _Source: DH1 Core Rulebook, p. 157_
 
 Same text in: RT Core Rulebook p. 152.
+
+#### Black Crusade
+
+This implant is highly flexible and can extend to 3m in length and the thinness of a bullet, with a tip covered with cameras and optical sensors. Ideal for inspection and detection even at the microscopic level, it grants a +10 bonus to all Perception-based tests and may also be used as a telescopic sight. The infra-red torch and sensors incorporated mean no penalties due to darkness and gains the user a +20 bonus to vision-based Perception Tests at night. If the user chooses, the end may also be mounted with a tiny but powerful glow-globe. This mechadendrite may be shoulder or sternum mounted, and a Heretic must have the appropriate Mechadendrite Use Talent for operation.
+
+_Source: BC Core Rulebook, p. 194_
 
 #### Only War
 
@@ -955,6 +1312,30 @@ The pain ward implant redirects incapacitating levels of pain to other regions o
 
 _Source: RT intothestorm, p. 142_
 
+## Pheromone Generator
+
+| Source | Page | Availability |
+|---|---|---|
+| BC Core Rulebook | 193 | Very Rare |
+
+### Description
+
+A combination of biological glands and injection systems, this implant allows the user to exude unseen but powerful chemicals into the air through modified sweat glands on a Routine (+20) Willpower Test. Charm Tests will gain a +10 bonus, rising to +20 if the test is taken in an enclosed area with little or no strong air movement.
+
+_Source: BC Core Rulebook, p. 194_
+
+## Plague Claw
+
+| Source | Page | Availability | Notes |
+|---|---|---|---|
+| BC Tome of Decay | 46 | Extremely Rare | Melee; 1d10+2 I; Pen 2; Decay (3), Tearing |
+
+### Description
+
+A twisted fusion of rotting flesh and corroded machinery, a Plague Claw launches a pulsating tube with a barbed claw at the end that punches through armour and flesh and spews all manner of toxins directly into the target’s body. A Plague Claw grants a +10 bonus on Medicae Tests for the Diagnose and Chem-Use Special Uses of the Skill, and can be used to store and hold samples of various plagues, toxins, and other foul concoctions pleasing to the Lord of Disease. A Heretic with a Plague Claw always counts as being armed with a weapon with the listed Weapon Profile. This weapon can be loaded with any Disease or toxin as a Full Action; until the end of the encounter, any character who suffers Damage from it suffers the effects of the loaded malady. Only a character dedicated to Nurgle can wield a Plague Claw. A Heretic does not need to have the Mechanicus Implants Trait to have this cybernetic installed.
+
+_Source: BC Tome of Decay, p. 46_
+
 ## Respiratory Filter Implant
 
 | Source | Page | Availability |
@@ -976,6 +1357,18 @@ Same text in: OW Core Rulebook p. 210.
 These are implanted inside the lungs or involve masses of tubes, wires, vox-grills, or other augmetic parts replacing the neck and upper chest. The implant sifts out most toxic gases; inhaled particulate matter is also filtered, making breathing easier in heavily polluted atmospheres. This implant grants the user a +20 bonus to resist inhaled poisons, gas weapons, or atmospheric toxins.
 
 _Source: DH2 Core Rulebook, p. 186_
+
+## Respiratory Implant
+
+| Source | Page | Availability |
+|---|---|---|
+| BC Core Rulebook | 193 | Rare |
+
+### Description
+
+A simple and reliable procedure, this implant introduces microsieves and filtration screens into the airway so that the Heretic can breath even the most foully polluted Imperial air with no side effect, duplicating the action of a Respirator.
+
+_Source: BC Core Rulebook, p. 194_
 
 ## Scribe-tines
 
@@ -1000,9 +1393,16 @@ _Source: DH2 Core Rulebook, p. 186_
 
 | Source | Page | Availability |
 |---|---|---|
+| BC Core Rulebook | 193 | Extremely Rare |
 | OW Hammer of The Emperor | 127 | Very Rare |
 
 ### Description
+
+Utilised by the renegade Mechanicus Hereteks, these massive manipulators contain powerful crushing pincers designed for field repairs but also useful in combat as well. Each is integrated into the user’s armour to offset the heavy weight and power requirements. A Servo-Arm can extend up to 1.5m from its shoulder or back mounting and has a fixed Strength value of 75 with Unnatural Strength (+7) – the user always uses this, no matter his own Strength or any other factors. The powerful mandibles allow him to lift heavy objects or tether himself to a suitable anchor as a Free Action. Against Imperial foes, a servo-arm is as mighty in battle as it is useful in repairs. The Heretic may strike with it as his Reaction for the round or use it to make a Standard Attack (so long as it is only used once per round). It hits using his Weapon Skill, dealing 2d10+14 Impact Damage with Pen 10. Exceptional Craftsmanship from Heretek artisans (Best Craftsmanship versions) can improve the model, increasing the Strength to 85 (increasing Damage to 2d10+15) and granting +10 to any Grapple Tests. A Heretic must have the appropriate Mechadendrite Use Talent to operate this implant.
+
+_Source: BC Core Rulebook, p. 194_
+
+#### Only War
 
 Enginseers must often operate under less-than-optimal conditions, in the thick of battle and far from a proper machine temple. While Enginseers are often assisted by servitors, many find it beneficial to be as prepared as possible for any eventuality. A servo-arm allows a lone Tech-Priest to fulfil the functions of an entire repair bay, allowing him to even lift a Chimera armoured transport on its side so as to repair a broken tread link. A properly constructed and implanted servo-arm has stabilization and support systems running throughout the Enginseer’s body, allowing him to achieve such feats without harming himself in the process. A servo-arm can extend up to 1.5 m from its shoulder or back mounting and has a fixed Strength value of 75 with the Unnatural Strength (7) Trait—the servo-arm always uses this value, regardless of the character’s Strength Characteristic or Talents. Though incapable of fine manipulation, the servoarm’s powerful claw can be used to lift heavy objects or tether the user to a suitable anchor as a Free Action. In combat, the character can use the servo-arm to make a Standard Attack Action or strike with it as his Reaction for the Round (so long as he only uses it once per Round). A servo-arm has the following profile: Melee; 2d10+14 I; Pen 10; Unwieldy. Best Craftsmanship servo-arms have a Strength of 85 with the Unnatural Strength (7) Trait (increasing Damage to 2d10+15). To use an installed servo-arm, a character must have the Mechadendrite Use (Utility) Talent. To use it as a weapon, a character must also have the Mechadendrite Use (Weapon) Talent.
 
@@ -1019,6 +1419,18 @@ _Source: OW Hammer of The Emperor, p. 127_
 Crude bionic limbs fitted with heavy industrial tools are common in the depths of hive cities, forced upon heavy bond-labourers and other unfortunates for whom normal tools are insufficient. These tools are often repurposed into crude weapons and used in brutal pit-fights. A servo-limb is a bionic arm with no hand, and consequently cannot be used for fine manipulation or any task that requires holding an object with that hand (or, for that matter, both hands). The heavy tool—most commonly a buzz-saw, pneumo-hammer, rock-drill, a set of monoshears, a chainsaw or other dangerous object—is in all cases a melee weapon dealing 1d10+4 damage (damage type is Rending or Impact, as appropriate for the tool, chosen at the time of implantation), with a Pen of 2 and the Tearing and Unbalanced Qualities.
 
 _Source: RT hostileacquisitions, p. 69_
+
+## Skeletal Petrifaction
+
+| Source | Page | Availability |
+|---|---|---|
+| BC Core Rulebook | 193 | Rare |
+
+### Description
+
+More a chemical treatment than an implant, metallic fluids are injected into bone marrow in a series of painful operations. The skeletal system incorporates them into the bone structure, making them heavier, stronger, and more damage resistant. A Heretic so altered gains the Bulging Biceps and (often literally) Iron Jaw Talents, and gains a +2 bonus to Damage for all unarmed attacks.
+
+_Source: BC Core Rulebook, p. 194_
 
 ## Subskin Armour
 
@@ -1058,14 +1470,17 @@ _Source: RT Core Rulebook, p. 152_
 
 | Source | Page | Availability |
 |---|---|---|
+| BC Core Rulebook | 193 | Rare |
 | OW Core Rulebook | 205 | Rare |
 | DH2 Core Rulebook | 183 | Rare |
 
 ### Description
 
-Ropey strands of vat-grown muscle tissue, thick with slurried nutrients and laced with flakweave, are woven into existing muscle groups, granting increased strength of varying levels. Characters gain Unnatural Strength (1); Best Craftsmanship grafts grant Unnatural Strength (4) but also impose a –10 to any Agility Tests due to the newly misshapen and unnatural body shape.
+Ropey strands of vat-grown muscle tissue, thick with slurried nutrients and laced with flakweave, are woven into existing muscle groups granting increased strength of varying levels. Heretics gain Unnatural Strength 1; Best Craftsmanship grafts grant Unnatural Strength 4 but also impose a -10 to any Agility Tests due to the newly misshapen and unnatural body shape.
 
-_Source: OW Core Rulebook, p. 210_
+_Source: BC Core Rulebook, p. 194_
+
+Same text in: OW Core Rulebook p. 210.
 
 #### Dark Heresy (2nd ed.)
 
@@ -1085,6 +1500,18 @@ This dense vat-grown muscle tissue is augmented with flakweave and once implante
 
 _Source: DH1 The Lost Dataslate (The Lathe Worlds Companion), p. 11_
 
+## The Rite of Setesh
+
+| Source | Page | Cost | Availability |
+|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 141 | 100,000 | Very Rare |
+
+### Description
+
+Utilised by the rich and powerful whose fear of death is sufficient to overcome their love of humanity, these augmetic rigs (known in Mechanicus lore as the Rite of Setesh) involve the living mummification of a dying body and its emplacement in an all-encompassing exoskeleton designed to keep an advanced aged or disease-ravaged body alive long past natural limits, trapping the body in what amounts to little more than a semi-mobile iron coffin devoid of human contact. The use of these augmetics is largely frowned upon even by the Mechanicus as skirting the edge of technoheresy in form and function. In the Calixis Sector, only the isolated and independent Magos Biologis of the Hippocrasian Agglomeration are willing to fashion these implant systems, and only then for a price that would beggar a king. Common: This rite grants a character the Machine (4) trait (except this Trait does not affect his or her mind) and the Regeneration trait. Wounds and mental characteristics are unchanged. Drawbacks: The character reduces Weapon Skill, Ballistic Skill and Agility to half (round down). Life in one of these devices is nightmarish and painful. The character gains 2d10 Insanity Points. Also, the rotted biology contained within adds +5 to any Critical Effect inflicted against the character.
+
+_Source: DH1 The Inquisitor's Handbook, p. 141_
+
 ## Thief 's Light
 
 | Source | Page | Availability |
@@ -1096,6 +1523,16 @@ _Source: DH1 The Lost Dataslate (The Lathe Worlds Companion), p. 11_
 A simple skinplant, a thief ’s light is a simple luminescent panel housed in the palm of the hand, almost invisible until activated. When switched on, usually through squeezing the hand shut for a few moments, the panel glows with a soft light, enough to illuminate objects within a few centimetres clearly enough to perform intricate tasks without producing
 
 _Source: RT hostileacquisitions, p. 69_
+
+## Tox Nails
+
+| Source | Page | Availability |
+|---|---|---|
+| BC Core Rulebook | 193 | Scarce |
+
+### Description
+
+_No description in source._
 
 ## Twitch-mask
 
@@ -1115,6 +1552,7 @@ _Source: RT hostileacquisitions, p. 70_
 |---|---|---|---|
 | DH1 Core Rulebook | 154 | 500 Mechanicus Only | Adeptus |
 | RT Core Rulebook | 153 | — | Very Rare† |
+| BC Core Rulebook | 193 | — | Very Rare |
 | OW Core Rulebook | 205 | — | Very Rare† |
 
 ### Description
@@ -1131,9 +1569,27 @@ This two-meter long limb houses a variety of tools and attachments designed to a
 
 _Source: RT Core Rulebook, p. 152_
 
+#### Black Crusade
+
+This 2m mechadendrite incorporates a selection of useful tools and attachments, counting as a combi-tool and granting a +10 bonus to all Tech-Use Tests. It also contains six injector pistons each filled with one dose of Ligature Oil; these must be supplied and replaced separately. The limb is fitted with a Censer (see page 169), allowing it to billow fumes every 15 minutes with effects depending on the acquired ingredients. This can alternatively belch smoke clouds that may be employed in melee combat to distract and choke, imposing a –5 penalty to Weapon Skill Tests made by all living creatures within a two-metre radius for one round. This is a Half Action. Unless the censer is deactivated, all Perception Tests relying on a sense of smell made to detect the Heretic gain a +10 bonus. Also useful in combat is the cutting blade found at the end of one tip, counting as a knife with the Defensive Quality and Mono upgrade. A Heretic must have the appropriate Mechadendrite Use Talent to operate this implant.
+
+_Source: BC Core Rulebook, p. 194_
+
 ### Table notes
 
 - † Some cybernetic systems are only provided to tech-tdepts of the (RT Core Rulebook, p. 153)
+
+## Vehicle Interface Circuits
+
+| Source | Page | Cost | Availability |
+|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 141 | 2,000 | Rare |
+
+### Description
+
+Interface circuitry is one of the greatest treasures preserved from the golden past by the Adeptus Mechanicus. Glimmering neuron-interface circuitry implanted into the tissues of the hands allows an intuitive interface between a pilot and his craft. The most famous examples of implanted interface circuitry are from Galvia in the Scarus Sector, but certain forge worlds have the designs and capacity to create such wonders, one being the vast Myromentz orbital station in the Lathe System. Common: Interface implants grant a +10 bonus on Pilot Tests when operating any vehicle with interface receptors. In addition, a character equipped with this circuitry may also make a Perception Test (Difficulty set by the GM) to determine a vehicle’s status and condition as a Free Action.
+
+_Source: DH1 The Inquisitor's Handbook, p. 141 (described under “Vehicle Interface Circuitry”)_
 
 ## Vitae Supplement
 

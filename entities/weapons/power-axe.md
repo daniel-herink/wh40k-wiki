@@ -10,7 +10,6 @@ sources:
   - "rt/rt-corerulebook p132"
   - "rt/rt-intothestorm p124"
   - "ow/ow-core-rulebook p186"
-  - "ow/ow-game-master-s-kit p39"
   - "dh2/dh2-core-rulebook p160"
 aliases: ["Loi Pattern Power Axe", "Power Axe (Mezoa)"]
 ---
@@ -32,7 +31,6 @@ aliases: ["Loi Pattern Power Axe", "Power Axe (Mezoa)"]
 | Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|
 | OW Core Rulebook | 186 | Melee | — | 1d10+7 E | 7 | Power Field, Unbalanced | 6 kg | Very Rare |
-| OW Game Master's Kit | 39 | Melee | — | 1d10+7 E | 7 | Power Field, Unbalanced | — | — |
 | DH2 Core Rulebook | 160 | Melee | — | 1d10+7 E | 7 | Power Field, Unbalanced | 6 kg | Very Rare |
 
 ### Description

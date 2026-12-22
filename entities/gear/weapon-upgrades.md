@@ -4,9 +4,11 @@ slug: gear/weapon-upgrades
 type: gear-category
 created: 2026-12-18
 updated: 2026-12-22
-lines: [dh1, rt, dw, ow, dh2]
+lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [gear, weapon-upgrades] 
 sources:
+  - "bc/bc-core-rulebook"
+  - "bc/bc-tome-of-excess"
   - "dh1/dh1-core-rulebook"
   - "dh1/dh1-the-inquisitor-s-handbook"
   - "dh2/dh2-core-rulebook"
@@ -28,32 +30,42 @@ sources:
 |---|---|
 | [Adamantine Chainguard](#adamantine-chainguard) | DH2 |
 | [Adamantine Hilt Guard](#adamantine-hilt-guard) | RT |
+| [Advanced Materials](#advanced-materials) | RT |
+| [Ammo Glutton](#ammo-glutton) | BC |
 | [Astartes Melee Attachment (Chain)](#astartes-melee-attachment-chain) | DW |
 | [Astartes Melee Attachment (Mono)](#astartes-melee-attachment-mono) | DW |
 | [Auto-Senses](#auto-senses) | DH2 |
 | [Auxiliary Grenade Launcher](#auxiliary-grenade-launcher) | DH2, OW |
 | [Auxiliary Shotgun](#auxiliary-shotgun) | OW |
 | [Backpack Ammo Supply](#backpack-ammo-supply) | DH2 |
+| [Belt Feed](#belt-feed) | BC |
 | [Blessed Edge](#blessed-edge) | RT |
 | [Brazier of Saint Roberto](#brazier-of-saint-roberto) | DH2 |
 | [Calamity Vent](#calamity-vent) | RT |
+| [Censer Attachment](#censer-attachment) | BC |
 | [Ceramite Plating](#ceramite-plating) | DH2 |
 | [Chain Attachment](#chain-attachment) | OW |
 | [Compact](#compact) | DH1, DH2, RT, OW |
+| [Concealed Weapon](#concealed-weapon) | RT |
 | [Consecrated Filter Canister](#consecrated-filter-canister) | RT |
 | [Counterfeit Xenos Weapon](#counterfeit-xenos-weapon) | RT |
+| [Cursed Metal](#cursed-metal) | BC |
 | [Custom Grip](#custom-grip) | DH2 |
 | [Deactivated Safety Features](#deactivated-safety-features) | DH2 |
 | [Deathwatch Suspensor](#deathwatch-suspensor) | DW |
+| [Deflective Construction](#deflective-construction) | RT |
 | [Devotional Iconography](#devotional-iconography) | DH2 |
 | [Dipole Mag-lock](#dipole-mag-lock) | DW |
 | [Discharge Pack](#discharge-pack) | RT |
+| [Duellist's Grip](#duellists-grip) | BC |
 | [Duplus Ammo Clips](#duplus-ammo-clips) | DH1 |
-| [Extended Magazine](#extended-magazine) | DH2, OW |
+| [Extended Magazine](#extended-magazine) | DH2, BC, OW |
 | [Exterminator](#exterminator) | DH1, DH2, OW |
 | [Exterminator Cartridge](#exterminator-cartridge) | RT |
 | [Extra Grip](#extra-grip) | DH1, OW |
-| [Fire Selector](#fire-selector) | DH1, DH2, RT, DW |
+| [Feral Manufacture](#feral-manufacture) | BC |
+| [Fiendish Recoil](#fiendish-recoil) | BC |
+| [Fire Selector](#fire-selector) | DH1, DH2, RT, DW, BC |
 | [Fluid Action](#fluid-action) | DH2 |
 | [Forearm Weapon Mounting](#forearm-weapon-mounting) | DH1, DH2, RT, DW, OW |
 | [Grapnel Mounting](#grapnel-mounting) | OW |
@@ -61,44 +73,67 @@ sources:
 | [Gun Shield](#gun-shield) | OW |
 | [Hellgun Capacitor 50/full clip](#hellgun-capacitor-50-full-clip) | DH1 |
 | [Hexagrammatic Wards](#hexagrammatic-wards) | DH2 |
+| [Homemade Rounds](#homemade-rounds) | BC |
+| [Impact Gel Cells](#impact-gel-cells) | RT |
+| [Lathe-wrought](#lathe-wrought) | RT |
 | [Loyalty Spirit (Arcane)](#loyalty-spirit-arcane) | RT |
 | [Loyalty Spirit (Dermprint)](#loyalty-spirit-dermprint) | RT |
 | [Loyalty Spirit (Genelock)](#loyalty-spirit-genelock) | RT |
 | [Loyalty Spirit (Vox)](#loyalty-spirit-vox) | RT |
+| [Lumen-heraldry](#lumen-heraldry) | RT |
+| [Mag-lock Holster/Scabbard](#mag-lock-holster-scabbard) | BC |
 | [Maglev Impeller](#maglev-impeller) | RT |
-| [Melee Attachment](#melee-attachment) | DH1, DH2, RT, OW |
+| [Melee Attachment](#melee-attachment) | DH1, DH2, RT, BC, OW |
 | [Micro](#micro) | RT |
 | [Modified Stock](#modified-stock) | DH2 |
-| [Mono](#mono) | DH1, DH2, RT, OW |
+| [Mono](#mono) | DH1, DH2, RT, BC, OW |
 | [Mono-sight](#mono-sight) | RT |
 | [Motion Predictor](#motion-predictor) | DH2, RT, DW, OW |
+| [Nightshroud Layer](#nightshroud-layer) | RT |
+| [Noxious Discharge](#noxious-discharge) | BC |
 | [Omni-Scope](#omni-scope) | DH2, RT, OW |
 | [Overcharge Pack](#overcharge-pack) | DH1, RT, OW |
+| [Overloaded Frame](#overloaded-frame) | BC |
+| [Pain Vents](#pain-vents) | BC |
 | [Pentagramatic Wards](#pentagramatic-wards) | DH2 |
-| [Photo Sight](#photo-sight) | DH2, OW |
+| [Photo Sight](#photo-sight) | DH2, BC, OW |
 | [Photo-scope](#photo-scope) | RT |
-| [Pistol Grip](#pistol-grip) | DH2, RT |
+| [Pistol Grip](#pistol-grip) | DH2, RT, BC |
+| [Power Assisted](#power-assisted) | RT |
 | [Preysense Sight](#preysense-sight) | DH2, DW, OW |
 | [Preysense-scope](#preysense-scope) | RT |
 | [Pyre-lance Nozzle](#pyre-lance-nozzle) | RT |
 | [Quick-Release](#quick-release) | DH2 |
 | [Rangefinder](#rangefinder) | RT |
-| [Red-Dot Laser Sight](#red-dot-laser-sight) | DH1, DH2, RT, DW, OW |
+| [Recoil Baffling](#recoil-baffling) | BC |
+| [Red Dot Laser Sight](#red-dot-laser-sight) | DH1, DH2, RT, DW, BC, OW |
+| [Reflec Coating](#reflec-coating) | RT |
 | [Reinforced](#reinforced) | DH2 |
+| [Robes of Torment](#robes-of-torment) | BC |
 | [Sacred Inscriptions](#sacred-inscriptions) | DH2 |
-| [Silencer](#silencer) | DH1, DH2, RT, DW, OW |
+| [Scavenged](#scavenged) | BC |
+| [Servo-manipulators](#servo-manipulators) | RT |
+| [Silencer](#silencer) | DH1, DH2, RT, DW, BC, OW |
+| [Single Shot](#single-shot) | BC |
+| [Slow Recharge](#slow-recharge) | BC |
+| [Sonic Shrieker](#sonic-shrieker) | BC |
+| [Soul Sight](#soul-sight) | BC |
+| [Spread Limiter](#spread-limiter) | BC |
 | [Stabiliser Harness](#stabiliser-harness) | RT |
 | [Starflare Vents](#starflare-vents) | RT |
-| [Suspensors](#suspensors) | DH2, RT, OW |
+| [Storm Field](#storm-field) | BC |
+| [Suspensor](#suspensor) | DH2, RT, BC, OW |
 | [Symbol of Sanctity](#symbol-of-sanctity) | OW |
 | [Targeter](#targeter) | DH1, DH2, OW |
-| [Telescopic Sight](#telescopic-sight) | DH1, DH2, RT, DW, OW |
+| [Telescopic Sight](#telescopic-sight) | DH1, DH2, RT, DW, BC, OW |
+| [Tool Mount](#tool-mount) | RT |
 | [Tox Dispenser](#tox-dispenser) | DH2, RT, OW |
 | [Tripod and Bipod](#tripod-and-bipod) | DH1, OW |
 | [Tripod/Bipod](#tripod-bipod) | DH2 |
 | [Truesilver Filigree](#truesilver-filigree) | DH2 |
 | [Truesilver Gilding](#truesilver-gilding) | DH2 |
 | [Truesilver Weaving](#truesilver-weaving) | DH2 |
+| [Venom Drip](#venom-drip) | BC |
 | [Vox-Operated](#vox-operated) | DH2, RT, DW, OW |
 | [Warpleech Canister](#warpleech-canister) | DH2 |
 | [Whisper-bolt Discharger](#whisper-bolt-discharger) | RT |
@@ -126,6 +161,30 @@ _Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 50_
 More than a simple crossguards or quillons, some sword hilts provide significant protection to the hand that wields them. The best of these are basket-hilt guards crafted from adamantium alloys that effectively shield the whole hand. Some hilts are elaborately fashioned with intricate designs, effigies of Imperial saints, or even the noble visage of the Emperor Himself. Melee weapons with adamantine hilt guards grant an additional two Degrees of Success on successful Weapon Skill Tests when using the Disarm Talent and grant 2 additional Armour Points to the arm wielding the sword.
 
 _Source: RT faithandcoin, p. 92_
+
+## Advanced Materials
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT hostileacquisitions | 65 | +0 | Very Rare |
+
+### Description
+
+Plasteel, adamantium, armourplas, synth-leather and other sophisticated materials are used for all sorts of purposes within the Imperium, and are typically far more resilient than their archaic equivalents. Archaic styles of armour are seldom effective against advanced weapons, and rarely used in any case, but many of those who hail from primitive cultures favour the styles of wargear they are accustomed to. Wrought from plasteel and armourplas instead of bronze, iron and steel, a suit of chain or plate can be a quite effective defence, often the equal of more modern armours. However, archaic armour created using modern materials is rare and expensive, often more so than most modern armour, making it an extravagant luxury rather than something practical. Effect: Armour with this upgrade is no longer Primitive Upgrades: Any Primitive armour.
+
+_Source: RT hostileacquisitions, p. 64_
+
+## Ammo Glutton
+
+| Source | Page | Can Upgrade |
+|---|---|---|
+| BC Core Rulebook | 172 | Any weapon |
+
+### Description
+
+Due to poor design or an erratic rate of fire, the weapon uses up more ammunition than it should without any noticeable improvement in performance. For every shot the weapon fires it uses up two rounds of ammo.
+
+_Source: BC Core Rulebook, p. 172_
 
 ## Astartes Melee Attachment (Chain)
 
@@ -206,6 +265,18 @@ The weapon is fed from a backpack supply, which flows ammunition along fuel line
 
 _Source: DH2 Core Rulebook, p. 163_
 
+## Belt Feed
+
+| Source | Page | Can Upgrade |
+|---|---|---|
+| BC Core Rulebook | 170 | Any Bolt or Solid Projectile weapon |
+
+### Description
+
+The weapons conventional magazine has been removed and replaced with a belt feed attachment and open bolt mechanism. This allows both increased rate of fire and clip size but makes it more prone to jamming. The weapon adds 2 to its full auto RoF (though only if it has a full auto RoF of at least 1 before being upgraded) and increases its clip size to 100 unless it is already higher. It gains the Unreliable Special Quality and loses the Reliable Special Quality if it has it.
+
+_Source: BC Core Rulebook, p. 170_
+
 ## Blessed Edge
 
 | Source | Page | Wt | Availability |
@@ -241,6 +312,18 @@ _Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 50_
 One attempt to compensate for the dangers of plasma weaponry (or other weapons that overheat or overload), socalled “calamity vents” are emergency purge vents designed to direct the superheated exhaust away from the firer. They have never become widely popular, as their new and somewhat inferior design interferes with the ancient and superior workings of certain weapons, such as plasma weaponry (sometimes with disastrous results). If a weapon with a Calamity Vent overheats and the bearer chooses not to drop it, roll 1d10. On a 4 or higher, the vent operates as designed. The bearer takes no damage, and the weapon does not need to spend a round cooling. On a 3 or lower, however, the bearer counts as being hit with a shot from the weapon in his body, as the vent misdirects the backblast. Unlike regular overheating, this hit has a Pen equal to the Pen of the weapon, not 0. The weapon still does not need to spend a round cooling. This may be equipped to any weapon with the Overheat Quality.
 
 _Source: RT intothestorm, p. 128_
+
+## Censer Attachment
+
+| Source | Page | Can Upgrade |
+|---|---|---|
+| BC Core Rulebook | 170 | Any Two-handed Melee weapon |
+
+### Description
+
+When added to any pole weapon such as a staff or flail, these censers can be lit to emit perfumed smoke, diseased vapours, euphoric substances, or other gases as desired. The effects of this depend on the gas or vapour used.
+
+_Source: BC Core Rulebook, p. 170_
 
 ## Ceramite Plating
 
@@ -299,6 +382,18 @@ This upgrade is ideal in stealth missions, when concealing a weapon is more impo
 
 _Source: DH2 Core Rulebook, p. 163_
 
+## Concealed Weapon
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT hostileacquisitions | 65 | + Weight of Weapon | Special |
+
+### Description
+
+Hidden within vambraces, pauldrons or other easily-accessible locations, a small back-up weapon is valuable for all manner of criminals, giving them a last-ditch tool to use against their enemies when all else has failed. Pirates, assassins, and bounty hunters in particular are renowned for their tendency to be festooned with weapons, overt and concealed alike, to serve them in almost any situation. Some examples of this upgrade are simply well concealed compartments hiding an otherwise normal weapon. Others are more ingenious still, working the mechanism into the structure of the armour, as retractable blades or cunningly hidden pistols linked to inconspicuous triggers. Effect: Select a single compact pistol, any micro-weapon, or a melee weapon the size of a knife. The weapon is hidden within the construction of the armour, either secreted away within a compartment or built completely into the armour. Enemies attempting to locate the weapon suffer a –30 penalty on all tests to do so. The availability of this upgrade is onestep more difficult than the availability of the weapon being concealed, or Rare, whichever is worse. Upgrades: Any suit of armour that covers all locations, any Carapace Armour, any Power Armour.
+
+_Source: RT hostileacquisitions, p. 64_
+
 ## Consecrated Filter Canister
 
 | Source | Page | Wt | Availability |
@@ -322,6 +417,18 @@ _Source: RT faithandcoin, p. 92_
 The work of aliens is looked upon by some with envy, rather than the scorn the Imperium would prefer. Because of the scarcity of alien weapons, those who regard them with greed must often satisfy themselves with copies of human manufacture, inferior to the exotic and blasphemous technologies that make the originals so deadly. The more scarce and sophisticated a weapon, the more lacking the counterfeit version will be. All counterfeit xenos weapons have one or more of the penalties listed below, dependent on their normal availability rating. Very Rare weapons suffer one penalty, Extremely Rare weapons suffer two penalties, Near Unique weapons suffer three penalties,
 
 _Source: RT hostileacquisitions, p. 58_
+
+## Cursed Metal
+
+| Source | Page | Can Upgrade |
+|---|---|---|
+| BC Core Rulebook | 172 | Any weapon |
+
+### Description
+
+Crafted from a strange or alien material which hums and glows, the weapon can be dangerous to the user if held for too long. At the end of every combat in which the weapon is used (even if only once) the wielder must make a Toughness Test or suffer 1 Wound without reduction for armour or Toughness.
+
+_Source: BC Core Rulebook, p. 172_
 
 ## Custom Grip
 
@@ -359,6 +466,18 @@ Because a Deathwatch Kill-team is often deployed without support, the ultimate i
 
 _Source: DW Core Rulebook, p. 157_
 
+## Deflective Construction
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT hostileacquisitions | 65 | +1 | Scarce |
+
+### Description
+
+The shape of this armour is oddly angular, not conforming to the natural shapes of the wearer. Whether made of hard plates wrought into unusual shapes, or semi-flexible material stretched over a customised framework, this armour deflects blades and blasts through the odd angles and curves of its design. Effect: This upgrade grants a suit of armour 2 additional armour points against any attack with the Explosive or Rending damage types. Upgrades: Any non-primitive armour.
+
+_Source: RT hostileacquisitions, p. 64_
+
 ## Devotional Iconography
 
 | Source | Page | Wt | Availability |
@@ -395,6 +514,18 @@ A relatively simply device that can be affixed to nearly any melee weapon, a dis
 
 _Source: RT faithandcoin, p. 93_
 
+## Duellist's Grip
+
+| Source | Page | Can Upgrade |
+|---|---|---|
+| BC Core Rulebook | 170 | Any Balanced Melee weapon |
+
+### Description
+
+True artists of the blade favour this stylised hilt grip, allowing them to wield their weapon with greater flexibility in swordplay. Such a grip adds +5 to Parry Tests made with this weapon.
+
+_Source: BC Core Rulebook, p. 170_
+
 ## Duplus Ammo Clips
 
 | Source | Page | Wt | Cost | Availability |
@@ -407,12 +538,19 @@ _No description in source._
 
 ## Extended Magazine
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| OW Hammer of The Emperor | 122 | +3 kg | Scarce |
-| DH2 Core Rulebook (as “Expanded Magazine”) | 165 | +1kg | Scarce |
+| Source | Page | Can Upgrade | Wt | Availability |
+|---|---|---|---|---|
+| BC Core Rulebook | 170 | Any Pistol or Basic weapon | — | — |
+| OW Hammer of The Emperor | 122 | — | +3 kg | Scarce |
+| DH2 Core Rulebook (as “Expanded Magazine”) | 165 | — | +1kg | Scarce |
 
 ### Description
+
+The addition of a drum magazine or extended sickle clips gives the weapon more rounds before it needs to be reloaded. This upgrade increases the weapon’s clip size by 25 percent, rounding up.
+
+_Source: BC Core Rulebook, p. 170_
+
+#### Only War
 
 Preferred by some for their visceral recoil, intimidating sound, and ammunition options, solid projectile weapons are ever at a disadvantage to las weapons in the issue of ammunition capacity. This can be partially remedied by the use of an extended magazine, which, while increasing the weight and possibly throwing off the balance of a gun, requires the user to reload less frequently. Solid projectile weapons are already seldom issued to the Imperial Guard. As such, few regiments have cause to use extended magazines, and so, these deceptively basic upgrades are in fact quite amongst the forces of the Imperial Guard. A weapon with an extended magazine increases its Clip Size by half and increases its weight by one quarter. Upgrades: Autopistol, stub automatic, autogun, or shotgun.
 
@@ -473,14 +611,39 @@ _Source: DH1 Core Rulebook, p. 142_
 
 Same text in: OW Core Rulebook p. 189.
 
+## Feral Manufacture
+
+| Source | Page | Can Upgrade |
+|---|---|---|
+| BC Core Rulebook | 172 | Any ranged weapon |
+
+### Description
+
+The weapon has been created by primitives on a feral world; cobbled together from half-understood plans using crude local components. The weapon gains the Primitive (7) Quality.
+
+_Source: BC Core Rulebook, p. 172_
+
+## Fiendish Recoil
+
+| Source | Page | Can Upgrade |
+|---|---|---|
+| BC Core Rulebook | 172 | Any weapon with a Full Auto rate of fire |
+
+### Description
+
+Almost completely devoid of any kind of recoil compensation, the weapon bucks and leaps about in the wielder’s hands when he fires it at its full rate of fire. When firing the weapon on Full Auto the wielder suffers a –10 to hit or a –20 if he moves in the same round.
+
+_Source: BC Core Rulebook, p. 172_
+
 ## Fire Selector
 
-| Source | Page | Wt | Cost | Availability | Req | Renown |
-|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 142 | +0.5 kg | 25 | Scarce | — | — |
-| RT Core Rulebook | 134 | +1 kg | — | Scarce | — | — |
-| DW Core Rulebook | 158 | +1 | — | — | 2 | – |
-| DH2 Core Rulebook | 165 | +1kg | — | Rare | — | — |
+| Source | Page | Can Upgrade | Wt | Cost | Availability | Req | Renown |
+|---|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 142 | — | +0.5 kg | 25 | Scarce | — | — |
+| RT Core Rulebook | 134 | — | +1 kg | — | Scarce | — | — |
+| DW Core Rulebook | 158 | — | +1 | — | — | 2 | – |
+| BC Core Rulebook | 170 | Any Weapon with a clip size of 2+ and the ability to take multiple ammo types | — | — | — | — | — |
+| DH2 Core Rulebook | 165 | — | +1kg | — | Rare | — | — |
 
 ### Description
 
@@ -495,6 +658,12 @@ Same text in: RT Core Rulebook p. 134.
 A staple tool of the Deathwatch, a shot selector allows for speed and ease of switching between magazines of different ammunition, maximising tactical flexibility when deployed under uncertain parameters. A weapon with a fire selector can have up to three different clips added. At the start of the shooter’s Turn, he can use his fire selector to choose which clip he wishes to draw ammo from. Upgrades: Bolt or Solid Projectile Pistols, and Bolt or Solid Projectile Basic weapons
 
 _Source: DW Core Rulebook, p. 158_
+
+#### Black Crusade
+
+For weapons that can use differing ammunition rounds, a shot selector can be fitted for ease of switching from one type to another. A weapon with a fire selector can have up to three different clips added to it (this is included as part of the upgrade). At the start of the shooter’s Turn, he can use his fire selector as a Free Action to choose which clip he wishes to draw ammo from that round.
+
+_Source: BC Core Rulebook, p. 170_
 
 #### Dark Heresy (2nd ed.)
 
@@ -612,6 +781,42 @@ This upgrade uses powerful wards and a latticework of nullcircuitry to protect n
 
 _Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 50_
 
+## Homemade Rounds
+
+| Source | Page | Can Upgrade |
+|---|---|---|
+| BC Core Rulebook | 172 | Any Bolt or Solid Projectile weapon |
+
+### Description
+
+Re-chambered by some forgotten armourer, the weapon has been designed to be used with an outdated or hard-to-find ammo. This means the majority of the rounds its uses will be crafted from crude modifications or poor replacements. The weapon reduces the Damage it deals by –1 and gains the Unreliable Quality, or loses the Reliable Quality instead if it possesses that Quality. Characters can, of course, try to find the specific ammo for their unusual weapon using the rules below for Special Ammunition, counting a clip for the weapon as Average Availability, which will negate the effects of the downgrade when used.
+
+_Source: BC Core Rulebook, p. 172_
+
+## Impact Gel Cells
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT hostileacquisitions | 65 | +0.5 | Rare |
+
+### Description
+
+Durable cells of impact-dispersing gel are concealed within the structure of the armour, spreading the shock of impact more evenly, reducing its influence upon the armour’s wearer. The cells are tough enough to remain intact amidst the pressures they are subjected to, preventing the gel from leaking out or being exposed to the atmosphere. Effect: This upgrade grants a suit of armour 2 additional armour points against any attack with the Impact damage type. Upgrades: Any non-primitive armour.
+
+_Source: RT hostileacquisitions, p. 64_
+
+## Lathe-wrought
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT hostileacquisitions | 65 | X 1/2 | Near-Unique |
+
+### Description
+
+The astronomical and gravitational alignment of the Lathe worlds creates the conditions for the production of metal alloys of rare and singular properties. Lathe armour is strong and light, flexible enough to withstand the most powerful blows, and even resistant to intense heat or the crackling edge of a power weapon. The cost and rarity of such armour is beyond the means of most individuals, with maybe only half a dozen suits of Lathe-wrought armour constructed in a decade, each created under commission for a specific wearer. Effect: A suit of Lathe-wrought armour weighs half the normal amount and increases the AP by 1, as each suit of Lathewrought armour is inherently of Best Craftsmanship. In addition, the Pen value of any attack made against a character wearing a suit of Lathe-wrought armour is halved, rounding up. The improved AP from this upgrade does not count for purposes of armour penalties to Silent Move and Concealment Tests. Upgrades: Any Carapace or Power Armour.
+
+_Source: RT hostileacquisitions, p. 64_
+
 ## Loyalty Spirit (Arcane)
 
 | Source | Page | Wt | Availability |
@@ -660,6 +865,30 @@ The gun’s spirit rebels against those who attempt to wield it, save for its on
 
 _Source: RT hostileacquisitions, p. 58 (described under “Loyalty Spirit”)_
 
+## Lumen-heraldry
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT hostileacquisitions | 65 | +0 | Scarce |
+
+### Description
+
+The surface of the armour is covered in shifting, dynamic patterns of luminescent colour, creating shapes and images that flow as the wearer moves and fights. Beloved by the ostentatious and those who seek to leave a strong impression, lumen-heraldry depicts animated murals of grand or terrifying imagery. Effect: The imagery on the armour grants the wearer a +10 bonus to Intimidate and Command Tests, but also imposes a –30 penalty on Concealment Tests, as the luminous shapes make it difficult to hide. The heraldry contains a power source, which must be recharged after 5 days of use (if the armour already has a power source, it can be connected to that instead with no noticeable drawback). Upgrades: Any armour.
+
+_Source: RT hostileacquisitions, p. 64_
+
+## Mag-lock Holster/Scabbard
+
+| Source | Page | Can Upgrade |
+|---|---|---|
+| BC Core Rulebook | 170 | Any Pistol, Basic, Thrown, or Melee weapon |
+
+### Description
+
+A magnetic plate attached to the character’s body allows him to holster a melee or ranged weapon simply by sticking it to the outside of his armour. The weapon seems to hover over his body and is much faster to ready than normal. The character may ready a weapon with this upgrade as a Free Action.
+
+_Source: BC Core Rulebook, p. 170_
+
 ## Maglev Impeller
 
 | Source | Page | Wt | Availability |
@@ -674,12 +903,13 @@ _Source: RT hostileacquisitions, p. 58_
 
 ## Melee Attachment
 
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 142 | +2 kg | 25 | Plentiful |
-| RT Core Rulebook | 134 | +2 kg | — | Plentiful |
-| OW Core Rulebook | 189 | +2kg | — | Plentiful |
-| DH2 Core Rulebook | 165 | +2kg | — | Plentiful |
+| Source | Page | Can Upgrade | Wt | Cost | Availability |
+|---|---|---|---|---|---|
+| DH1 Core Rulebook | 142 | — | +2 kg | 25 | Plentiful |
+| RT Core Rulebook | 134 | — | +2 kg | — | Plentiful |
+| BC Core Rulebook | 170 | Any Basic weapon | — | — | — |
+| OW Core Rulebook | 189 | — | +2kg | — | Plentiful |
+| DH2 Core Rulebook | 165 | — | +2kg | — | Plentiful |
 
 ### Description
 
@@ -688,6 +918,12 @@ Bayonets and chain blades and other long-bladed combat attachments can be fitted
 _Source: DH1 Core Rulebook, p. 143_
 
 Same text in: RT Core Rulebook p. 134; OW Core Rulebook p. 189.
+
+#### Black Crusade
+
+Bayonets, chain blades, and other long-bladed combat attachments can be fitted to most ranged weapons, making them more useful in assaults. A weapon with a melee attachment counts as a spear in close combat.
+
+_Source: BC Core Rulebook, p. 170_
 
 #### Dark Heresy (2nd ed.)
 
@@ -721,12 +957,13 @@ _Source: DH2 Core Rulebook, p. 164_
 
 ## Mono
 
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 142 | 0 kg | 40 | Scarce |
-| RT Core Rulebook | 134 | +0 kg | — | Scarce |
-| OW Core Rulebook | 189 | +0kg | — | Scarce |
-| DH2 Core Rulebook | 165 | +0kg | — | Scarce |
+| Source | Page | Can Upgrade | Wt | Cost | Availability |
+|---|---|---|---|---|---|
+| DH1 Core Rulebook | 142 | — | 0 kg | 40 | Scarce |
+| RT Core Rulebook | 134 | — | +0 kg | — | Scarce |
+| BC Core Rulebook | 170 | Any Melee weapon | — | — | — |
+| OW Core Rulebook | 189 | — | +0kg | — | Scarce |
+| DH2 Core Rulebook | 165 | — | +0kg | — | Scarce |
 
 ### Description
 
@@ -739,6 +976,12 @@ _Source: DH1 Core Rulebook, p. 143_
 Mono weapons have specially fashioned blades with superfine edges that can easily cut through armour and never lose their edge. Mono weapons no longer count as Primitive and add a +2 bonus to their Penetration. The Mono upgrade can be applied to a power weapon, but it has no effect whilst the power field is active. If the power field is ever lost or deactivated, the Mono upgrade’s bonuses will then apply. Note: The Mono upgrade may be applied to any primitive melee weapon, but when applied to close-combat weapons that do not use an edge (e.g., hammers, mauls, etc.), it is treated differently. Game Masters are encouraged to come up with interesting definitions for non-edged weapons with the Mono upgrade. For example, a hammer with the Mono upgrade could be defined as having a pneumo-shock enhancement. The in-game effects remain the same. Upgrades: Any primitive close combat weapon.
 
 _Source: RT Core Rulebook, p. 135_
+
+#### Black Crusade
+
+Mono weapons have specially-fashioned blades with superfine edges, which can easily cut through armour and never lose their edge. Mono weapons lose the Primitive Quality and add a +2 bonus to their Penetration. The Mono upgrade can be applied to a power weapon, but it has no effect whilst the power field is active. If the power field is ever lost or deactivated, the Mono upgrade’s bonuses will then apply. The Mono upgrade may be applied to any melee weapon, but when applied to close combat weapons that do not use an edge (e.g., hammers, mauls, etc.), it should be described in a different way. GMs are encouraged to come up with interesting definitions for non-edged weapons with the Mono upgrade. For example, a hammer with the Mono upgrade could be defined as having a pneumoshock enhancement. The in-game effects remain the same.
+
+_Source: BC Core Rulebook, p. 171_
 
 #### Only War
 
@@ -797,6 +1040,30 @@ The powerful cogitator within this device processes movement, and when the weapo
 
 _Source: DH2 Core Rulebook, p. 164_
 
+## Nightshroud Layer
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT hostileacquisitions | 65 | +2 | Scarce |
+
+### Description
+
+Crafted in a similar way to Night Cloaks (see page 140 in the Rogue TRadeR rulebook), this armour’s surface absorbs almost all ambient light, while the undersuit contains almost all the wearer’s body heat. When the armour is completely sealed, the user can disappear into the dark, hidden even from
+
+_Source: RT hostileacquisitions, p. 64_
+
+## Noxious Discharge
+
+| Source | Page | Can Upgrade |
+|---|---|---|
+| BC Core Rulebook | 172 | Any ranged weapon |
+
+### Description
+
+When the weapon is fired, it expels waste from vents along its barrel, creating a noxious cloud around the firer. Each time the wielder fires the weapon he creates a smoke cloud one metre in diameter (see page 243 for rules on Smoke) that surrounds him. The cloud remains until the end of his following turn.
+
+_Source: BC Core Rulebook, p. 172_
+
 ## Omni-Scope
 
 | Source | Page | Wt | Availability |
@@ -829,6 +1096,30 @@ _Source: DH1 Core Rulebook, p. 143_
 
 Same text in: RT Core Rulebook p. 135; OW Core Rulebook p. 190.
 
+## Overloaded Frame
+
+| Source | Page | Can Upgrade |
+|---|---|---|
+| BC Core Rulebook | 172 | Any Basic weapon |
+
+### Description
+
+Excessively bulky and robust in construction, the weapon is difficult to move and must be set up before it can be fired. The weapon must be braced to fire in the same way as a Heavy Weapon (see page 147), though the firer need not use a bipod, tripod or similar mounting.
+
+_Source: BC Core Rulebook, p. 172_
+
+## Pain Vents
+
+| Source | Page | Can Upgrade | Wt | Availability |
+|---|---|---|---|---|
+| BC Tome of Excess | 40 | Any non-Exotic ranged weapon | +4 kg | Extremely Rare |
+
+### Description
+
+Only the most skilled Warp Smiths know the secrets of Pain Vent construction. They superficially appear as nothing more than endless metallic tubes entwined throughout a weapon like mad serpents. When the weapon fires, the vents wail and scream, their otherworldly sound rippling across the air in a crescendo of agony. When used, until the start of his next turn the Heretic gains the Fear (1) Trait, Fear (2) if firing Semi-Auto, or Fear (3) if using Full-Auto. If the weapon ever Jams, the Heretic must pass a Difficult (–10) Perception Test or become Stunned for 1d5 Rounds.
+
+_Source: BC Tome of Excess, p. 40_
+
 ## Pentagramatic Wards
 
 | Source | Page | Wt | Availability |
@@ -843,12 +1134,19 @@ _Source: DH2 Enemies Beyond, p. 45_
 
 ## Photo Sight
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| OW Core Rulebook | 189 | +0.5kg | Very Rare |
-| DH2 Core Rulebook | 165 | +0.5kg | Very Rare |
+| Source | Page | Can Upgrade | Wt | Availability |
+|---|---|---|---|---|
+| BC Core Rulebook | 170 | Any Ranged weapon | — | — |
+| OW Core Rulebook | 189 | — | +0.5kg | Very Rare |
+| DH2 Core Rulebook | 165 | — | +0.5kg | Very Rare |
 
 ### Description
+
+This is a weapon sight that enhances ambient light levels, improving the user’s vision and ability to see in the dark. A character using a Photo Sight suffers no penalties due to darkness.
+
+_Source: BC Core Rulebook, p. 171_
+
+#### Only War
 
 This is a weapon sight that enhances ambient light levels, improving the user’s vision and ability to see in the dark. A character using a photo sight suffers no penalties due to darkness. Upgrades: Any Basic ranged Las, Solid Projectile, Bolt, Low- Tech, or Plasma weapon. A gun may only have one sight.
 
@@ -872,10 +1170,11 @@ _No description in source._
 
 ## Pistol Grip
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| RT hostileacquisitions | 58 | +.5 | Scarce |
-| DH2 Core Rulebook | 165 | — | Rare |
+| Source | Page | Can Upgrade | Wt | Availability |
+|---|---|---|---|---|
+| RT hostileacquisitions | 58 | — | +.5 | Scarce |
+| BC Core Rulebook | 170 | Any Basic weapon | — | — |
+| DH2 Core Rulebook | 165 | — | — | Rare |
 
 ### Description
 
@@ -883,11 +1182,29 @@ A fairly ubiquitous upgrade, this simply modifies a weapon to add an extra (or �
 
 _Source: RT hostileacquisitions, p. 59_
 
+#### Black Crusade
+
+A fairly ubiquitous upgrade, this simply modifies a weapon to add an extra (or “pistol”) grip to a Basic ranged weapon. This allows the weapon to be wielded in one hand without suffering the usual –20 penalty. However, when wielding a Basic weapon with a pistol grip one-handed, the weapon’s range is halved. Note that the weapon can still be wielded twohanded without the penalty. Also, note that this does not turn Basic Weapons into Pistol weapons, meaning they cannot be used in conjunction with the Gunfighter Talent, for example. The GM has final say over what weapons can benefit from a pistol grip. However, certain Basic weapons that are either particularly heavy (such as melta weapons and plasma weapons) or particularly unwieldy (such as a long-las or sniper rifle) cannot be wielded one-handed even with a pistol grip, though they certainly may have one for aesthetic purposes (many weapons do in fact possess “pistol” grips, but cannot be wielded one-handed).
+
+_Source: BC Core Rulebook, p. 171_
+
 #### Dark Heresy (2nd ed.)
 
 This modified handle is designed for smoother usage, and allows the weapon to be wielded in one hand without the usual –20 penalty. However, it becomes more difficult to aim accurately and thus its range is halved. Upgrades: Any Basic ranged weapon.
 
 _Source: DH2 Core Rulebook, p. 165_
+
+## Power Assisted
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT hostileacquisitions | 65 | +15 | Very Rare |
+
+### Description
+
+The armour’s weight is carried by a complex array of supports and servos, which boost the wearer’s strength and allow him to carry weightier loads. Similar to power armour to an extent, this upgrade is significantly less advanced, and normally added to a suit of armour for some utilitarian purpose, such as heightening the strength of labourers wearing engine-plate. Effect: Armour with this upgrade adds +10 to the wearer’s Strength characteristic, and the weight of the armour does not count for calculating the wearer’s normal carrying limit. However, the armour requires a power supply, normally carried in a backpack. A standard civilian power supply lasts for 1d5 hours before it needs to be replaced or recharged. Upgrades: Any non-primitive suit of armour that covers all locations, with the exception of Power Armour.
+
+_Source: RT hostileacquisitions, p. 65_
 
 ## Preysense Sight
 
@@ -961,15 +1278,28 @@ The sophisticated targeting cogitator built into this advanced telescopic sight 
 
 _Source: RT hostileacquisitions, p. 59_
 
-## Red-Dot Laser Sight
+## Recoil Baffling
 
-| Source | Page | Wt | Cost | Availability | Req | Renown |
-|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 142 | +0.5 kg | 50 | Scarce | — | — |
-| RT Core Rulebook | 134 | +0.5 kg | — | Scarce | — | — |
-| DW Core Rulebook | 158 | +0.5 | — | — | 10 | – |
-| OW Core Rulebook | 189 | +0.5kg | — | Scarce | — | — |
-| DH2 Core Rulebook | 165 | +0.5kg | — | Scarce | — | — |
+| Source | Page | Can Upgrade |
+|---|---|---|
+| BC Core Rulebook | 170 | Any weapon with a Full Auto rate of fire |
+
+### Description
+
+Though the use of cunning compensators and countervelocity breaks, the weapon is much easier to handle when fired on full auto. The wielder suffers no penalty to hit when moving and firing the weapon on full auto.
+
+_Source: BC Core Rulebook, p. 171_
+
+## Red Dot Laser Sight
+
+| Source | Page | Can Upgrade | Wt | Cost | Availability | Req | Renown |
+|---|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 142 | — | +0.5 kg | 50 | Scarce | — | — |
+| RT Core Rulebook | 134 | — | +0.5 kg | — | Scarce | — | — |
+| DW Core Rulebook | 158 | — | +0.5 | — | — | 10 | – |
+| BC Core Rulebook | 170 | Any Pistol or Basic weapon | — | — | — | — | — |
+| OW Core Rulebook | 189 | — | +0.5kg | — | Scarce | — | — |
+| DH2 Core Rulebook | 165 | — | +0.5kg | — | Scarce | — | — |
 
 ### Description
 
@@ -978,6 +1308,12 @@ This is a laser sight that grants a +10 bonus to Ballistic Skill Tests when the 
 _Source: DH1 Core Rulebook, p. 143_
 
 Same text in: RT Core Rulebook p. 135; DW Core Rulebook p. 158.
+
+#### Black Crusade
+
+This is a laser sight that grants a +10 bonus to Ballistic Skill Tests when the weapon is fired on single shot. The only drawback of the Red-Dot sight is there is a chance for foes to ‘spot the dot’ allowing them sense an attack before it happens. A Hard (–20) Perception Test allows the target to notice the dot and possibly take preventive action.
+
+_Source: BC Core Rulebook, p. 171_
 
 #### Only War
 
@@ -991,6 +1327,18 @@ This small, crimson laser sight is common on many guns, where it aids in both ta
 
 _Source: DH2 Core Rulebook, p. 165_
 
+## Reflec Coating
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT hostileacquisitions | 65 | +0 | Rare |
+
+### Description
+
+Made immediately obvious by the silvery sheen of the coating, reflec is used to disrupt and disperse attacks from las-weaponry. Effect: Armour with this upgrade increases its AP by 2 against all Las-weapons. Upgrades: Any armour.
+
+_Source: RT hostileacquisitions, p. 65_
+
 ## Reinforced
 
 | Source | Page | Wt | Availability |
@@ -1002,6 +1350,18 @@ _Source: DH2 Core Rulebook, p. 165_
 Most combat veterans know that no matter their ranged skill, there are always occasions where the enemy closes and there is no time to reload. A suitably modified gun can be a surprisingly effective weapon in these situations, and turn a charging heretic into the makings for new CS Rations. A weapon’s weight is increased by 20% when it becomes reinforced. If it is a ranged weapon, it receives an additional +1 bonus to damage when used as an improvised weapon. A melee weapon with this upgrade is only destroyed on a result of 41 or higher when Parried by a weapon with the Power Field quality. Upgrades: Any weapon.
 
 _Source: DH2 Core Rulebook, p. 165_
+
+## Robes of Torment
+
+| Source | Page | Can Upgrade | Wt | Availability |
+|---|---|---|---|---|
+| BC Tome of Excess | 40 | Any type of armour | +6 kg | Rare |
+
+### Description
+
+Robes of Torment consist of long lengths of leather or chain mail studded with serrated hooks and barbs. Woven through armour, both inside and out, the strands inflict delightful jolts of pain with each hit. What would be torturous agony to others only acts to focus a true follower of the Dark Prince towards greater deeds. The first time a Slaanesh-dedicated Heretic receives Damage each Round, he suffers +1 additional Damage but gains +10 to the next Test he makes. The user can intentionally cause themselves 1 Damage as a Free Action (ignoring all forms of protection) to gain the benefit. This bonus is lost if not used by the end of the Heretic’s next Turn.
+
+_Source: BC Tome of Excess, p. 40_
 
 ## Sacred Inscriptions
 
@@ -1015,15 +1375,40 @@ The character inscribes a sacred script from the Imperial Creed upon the weapon.
 
 _Source: DH2 Core Rulebook, p. 165_
 
+## Scavenged
+
+| Source | Page | Can Upgrade |
+|---|---|---|
+| BC Core Rulebook | 172 | Any weapon |
+
+### Description
+
+In the Vortex, bone-pickers constantly scavenge the endless fields of war for weapons, hammering them back into shape so they may be sold back to warlords to spread further carnage. A scavenged weapon is made of mismatched parts or has been poorly repaired. Scavenged ranged weapons gain the Unreliable Special Quality and lose the Reliable Quality if they have it. Scavenged melee weapons become Unbalanced and lose the Balanced Quality if they have it. In addition, if a Scavenged weapon ever rolls an unmodified 00 on an attack roll it is destroyed, as it simply falls apart.
+
+_Source: BC Core Rulebook, p. 172_
+
+## Servo-manipulators
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT hostileacquisitions | 65 | +1 | Rare |
+
+### Description
+
+Many of the most cumbersome suits of armour are a hindrance to fine dexterity, the bulky gauntlets hindering the ability to perform precise tasks. While this is seldom a concern for most warriors, those who wear armour for reasons other than combat must often make a compromise between protection and dexterity, or make use of additional tools to compensate for the difficulties. Such tools are commonly known as servo-manipulators, consisting of an array of probes, micro-claws, magno-clamps and tool connectors on omnidirectional articulated arms, operated by a control unit that tracks the user’s eye movements and facial muscles, and responds to vox commands. Effect: A set of servo-manipulators remove any penalty to fine manipulation caused by armour. Upgrades: Any armour which imposes a penalty to agility tests or tests to fine manipulation.
+
+_Source: RT hostileacquisitions, p. 65_
+
 ## Silencer
 
-| Source | Page | Wt | Cost | Availability | Req | Renown |
-|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 142 | +0.5 kg | 10 | Plentiful | — | — |
-| RT Core Rulebook | 134 | +0.5 kg | — | Plentiful | — | — |
-| DW Core Rulebook | 158 | +0.5 | — | — | 3 | – |
-| OW Core Rulebook | 189 | +0.5kg | — | Plentiful | — | — |
-| DH2 Core Rulebook | 165 | +0.5kg | — | Plentiful | — | — |
+| Source | Page | Can Upgrade | Wt | Cost | Availability | Req | Renown |
+|---|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 142 | — | +0.5 kg | 10 | Plentiful | — | — |
+| RT Core Rulebook | 134 | — | +0.5 kg | — | Plentiful | — | — |
+| DW Core Rulebook | 158 | — | +0.5 | — | — | 3 | – |
+| BC Core Rulebook | 170 | Any Pistol or Basic weapon | — | — | — | — | — |
+| OW Core Rulebook | 189 | — | +0.5kg | — | Plentiful | — | — |
+| DH2 Core Rulebook | 165 | — | +0.5kg | — | Plentiful | — | — |
 
 ### Description
 
@@ -1039,6 +1424,12 @@ Silencers lower the noise from a weapon’s discharge, preventing detection of t
 
 _Source: DW Core Rulebook, p. 158_
 
+#### Black Crusade
+
+Silencers lower the noise (and flash to a degree) from a weapon’s discharge, preventing detection of the shot. Awareness Tests to hear shots made with a silenced weapon suffer an additional –20 penalty and can only be attempted at half the normal distance for detecting gunshots.
+
+_Source: BC Core Rulebook, p. 171_
+
 #### Only War
 
 Silencers lower the noise from a weapon’s discharge, preventing detection of the shot. Awareness Tests to hear shots made with a silenced weapon suffer an additional –20 penalty and can only be attempted at half the normal distance. Upgrades: Autopistol, stub automatic, hand cannon, autogun, needle pistol, and needle rifle.
@@ -1050,6 +1441,66 @@ _Source: OW Core Rulebook, p. 190_
 These upgrades use sonic bafflers, blessed coolant oils, and other methods to muffle the weapon’s discharge noise, preventing detection from nearby foes. Awareness tests to hear shots made with a silenced weapon suffer an additional –20 penalty, and can only be attempted at half the normal distance. Upgrades: Any Solid Projectile weapon of the Basic or Pistol class.
 
 _Source: DH2 Core Rulebook, p. 165_
+
+## Single Shot
+
+| Source | Page | Can Upgrade |
+|---|---|---|
+| BC Core Rulebook | 172 | Any weapon with a Full or Semi Auto rate of fire |
+
+### Description
+
+Quite often the easiest way to make a weapon easier and cheaper to manufacture is to simplify its design. Like the well known Las-Lock, a single shot weapon is a version capable of only firing a single round at a time, sacrificing rapid fire and reload speed for ease of use. A single shot weapon reduces its RoF to S/-/- and its clip size to 1. As some compensation it gains the Reliable Special Quality if it does not have it.
+
+_Source: BC Core Rulebook, p. 172_
+
+## Slow Recharge
+
+| Source | Page | Can Upgrade |
+|---|---|---|
+| BC Core Rulebook | 172 | Any Las or Melta weapon |
+
+### Description
+
+Poor power supply or damaged conduits means the weapon fires slower than it normally would as it needs time between shots to build back up its power. The weapon gains the Recharge Special Quality.
+
+_Source: BC Core Rulebook, p. 172_
+
+## Sonic Shrieker
+
+| Source | Page | Can Upgrade | Wt | Availability |
+|---|---|---|---|---|
+| BC Tome of Excess | 40 | Power Armour | +1kg | Near Unique |
+
+### Description
+
+An ancient armour modification to standard power armour that stretches back to the early days of the Imperium, it is rumoured that the sonic shrieker draws its origins from xenos technology. A Heretic can activate a Sonic Shrieker just after Initiative is rolled but before the first Round. Everyone, friend or foe (excluding the wearer) must pass a Hard (–20) Willpower Test or treat the first Round of Combat as if they had been Surprised. Equipment that protects against sound-based attacks function as normal. Sonic Shriekers must be fitted to an existing power armour helmet; they draw power from the suit’s power cells and require an hour to recharge after each use.
+
+_Source: BC Tome of Excess, p. 40_
+
+## Soul Sight
+
+| Source | Page | Can Upgrade | Wt | Availability |
+|---|---|---|---|---|
+| BC Tome of Excess | 40 | Any ranged weapon | +1 kg | Extremely Rare |
+
+### Description
+
+The strange and unnatural materials that make up the various islands of the Ragged Helix mean that most traditional scanning methods are useless. Warp Smiths, though, have created ætheric sights that detect souls as bright burning objects in even the blackest nights, making a mockery of concealment. A Heretic taking a Full Action to Aim when using a soul sight can fire at ensouled targets he cannot see without incurring the usual penalty.
+
+_Source: BC Tome of Excess, p. 40_
+
+## Spread Limiter
+
+| Source | Page | Can Upgrade |
+|---|---|---|
+| BC Core Rulebook | 170 | Any weapon with a Semi- or Full Auto rate of fire, or the Scatter Quality |
+
+### Description
+
+An extended barrel and chamber compressors mean that each round in a burst or shatter shot retains a closer grouping. When determining hit locations for Semi and Full Auto bursts using
+
+_Source: BC Core Rulebook, p. 171_
 
 ## Stabiliser Harness
 
@@ -1075,13 +1526,26 @@ These dangerous modifications alter the muzzles of plasma weapons, lessening the
 
 _Source: RT hostileacquisitions, p. 59_
 
-## Suspensors
+## Storm Field
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| RT Core Rulebook | 134 | x1/2 | Extremely Rare |
-| OW Core Rulebook | 189 | x1/2 | Extremely Rare |
-| DH2 Core Rulebook | 165 | x1/2 | Extremely Rare |
+| Source | Page | Can Upgrade |
+|---|---|---|
+| BC Core Rulebook | 170 | Any weapon with the Power Field Quality |
+
+### Description
+
+A power weapon can be fitted with an overcharged generator to increase the output of its power field, though it is not without risk as the cracking halo of energy can sometime be as dangerous to the user as his foes. The weapon increases its Damage and Penetration by 2 and any weapon without the Power Field, Force, Natural Weapon, or Warp Weapon Quality or Trait which parries or is parried by a weapon with a Storm Field is automatically destroyed. If the wielder rolls an unmodified 91-00 when making attacks with the weapon he has been touched by the field and takes one hit from the weapon that cannot be evaded (do not add the bearer’s Strength Bonus to this damage roll).
+
+_Source: BC Core Rulebook, p. 171_
+
+## Suspensor
+
+| Source | Page | Can Upgrade | Wt | Availability |
+|---|---|---|---|---|
+| RT Core Rulebook (as “Suspensors”) | 134 | — | x1/2 | Extremely Rare |
+| BC Core Rulebook | 170 | Any Heavy weapon | — | — |
+| OW Core Rulebook (as “Suspensors”) | 189 | — | x1/2 | Extremely Rare |
+| DH2 Core Rulebook (as “Suspensors”) | 165 | — | x1/2 | Extremely Rare |
 
 ### Description
 
@@ -1090,6 +1554,12 @@ These anti-grav plates and studs attach to a weapon or equipment, making the use
 _Source: RT Core Rulebook, p. 135_
 
 Same text in: OW Core Rulebook p. 190.
+
+#### Black Crusade
+
+These anti-grav plates and studs attach to a weapon or piece of equipment, making the use of heavy or cumbersome devices much easier by offsetting some of their weight. Suspensors reduce the weight of a weapon by one-half. When firing a weapon with suspensors, the operator always counts as braced.
+
+_Source: BC Core Rulebook, p. 171_
 
 #### Dark Heresy (2nd ed.)
 
@@ -1137,13 +1607,14 @@ _Source: DH2 Core Rulebook, p. 166_
 
 ## Telescopic Sight
 
-| Source | Page | Wt | Cost | Availability | Req | Renown |
-|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 142 | +1 kg | 35 | Average | — | — |
-| RT Core Rulebook | 134 | +1 kg | — | Average | — | — |
-| DW Core Rulebook | 158 | +1 | — | — | 6 | – |
-| OW Core Rulebook | 189 | +1kg | — | Average | — | — |
-| DH2 Core Rulebook | 165 | +1kg | — | Average | — | — |
+| Source | Page | Can Upgrade | Wt | Cost | Availability | Req | Renown |
+|---|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 142 | — | +1 kg | 35 | Average | — | — |
+| RT Core Rulebook | 134 | — | +1 kg | — | Average | — | — |
+| DW Core Rulebook | 158 | — | +1 | — | — | 6 | – |
+| BC Core Rulebook | 170 | Any ranged weapon | — | — | — | — | — |
+| OW Core Rulebook | 189 | — | +1kg | — | Average | — | — |
+| DH2 Core Rulebook | 165 | — | +1kg | — | Average | — | — |
 
 ### Description
 
@@ -1152,6 +1623,12 @@ Telescopic sights magnify the target’s image, especially useful for long-range
 _Source: DH1 Core Rulebook, p. 143_
 
 Same text in: RT Core Rulebook p. 135; DW Core Rulebook p. 158.
+
+#### Black Crusade
+
+Telescopic sights magnify the target’s image, and are especially useful for long-range shots that need to hit a very specific target location. A weapon with a telescopic sight ignores penalties for Long and Extreme range as long as the shooter takes a Full Action to Aim.
+
+_Source: BC Core Rulebook, p. 171_
 
 #### Only War
 
@@ -1164,6 +1641,18 @@ _Source: OW Core Rulebook, p. 190_
 This sight magnifies images, allowing the user to better target enemies at greater distances, and is a common upgrade when precision shots are needed. A weapon with a telescopic sight ignores penalties for Long and Extreme range, as long as the shooter is benefitting from a Full Action to Aim. Upgrades: Any Las, Solid Projectile, Bolt, Low-Tech or Plasma weapon of the Basic class. A gun can only have one sight.
 
 _Source: DH2 Core Rulebook, p. 166_
+
+## Tool Mount
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT hostileacquisitions | 65 | +0.1 | Common |
+
+### Description
+
+Many voidmen and pirates make use of an array of tools, and to save space and give easier access, many of those tools end up mounted on voidsuits, engine-plate and other suits of armour. For convenience, the tools are normally mounted on retractable frames, allowing them to be locked forward when in use and pulled back when not needed. Effect: A tool mount allows any small tool, or any compact or micro ranged weapon, to be fitted onto the outside of the armour. The tool or weapon must be acquired separately. Upgrades: Any armour.
+
+_Source: RT hostileacquisitions, p. 65_
 
 ## Tox Dispenser
 
@@ -1253,6 +1742,18 @@ _Source: DH2 Enemies Beyond, p. 46_
 More costly and time-consuming than the more traditional uses for Truesilver, some artisans thread tiny strands of Truesilver across the surface of bullets, quarrels, and even some explosives. The amount used is insignificant, but the effects on the daemonic can be quite dramatic. Effect: Truesilver weaving does not upgrade the weapon, but the ammunition the weapon uses. The modification requires a skilled artisan and upgrades one clip at a time. Whenever a target with the Daemonic trait attempts to Dodge an attack made with a weapon using ammunition upgraded with Truesilver weaving, the target suffers a penalty to the Dodge test equal to 5 times the attacker’s Willpower bonus. Used With: Any Launcher, Low-Tech, or Solid Projectile ranged weapon.
 
 _Source: DH2 Enemies Beyond, p. 46_
+
+## Venom Drip
+
+| Source | Page | Can Upgrade |
+|---|---|---|
+| BC Core Rulebook | 170 | Any bladed Primary or Chain weapon |
+
+### Description
+
+Many servants of the Dark Gods, especially followers of Father Nurgle, are eager to share their latest toxic creations with their foes. A Venom Drip will continually secrete the stored liquids across the blade, ensuring that it will seep into any cut and bring even more suffering to the wretched lackeys of the corpse-god. This upgrade gives the weapon the Toxic (0) Quality, though this may change depending on the specific venom used.
+
+_Source: BC Core Rulebook, p. 171_
 
 ## Vox-Operated
 

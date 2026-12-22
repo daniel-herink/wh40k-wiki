@@ -248,6 +248,36 @@
   {
    "table": 1,
    "row": 0,
+   "name": "Necrotic Sceptre (Ranged)",
+   "kind": "weapon-ranged",
+   "table_page": 79,
+   "section": null,
+   "match": "pattern-base",
+   "chapter": 3,
+   "page": 79,
+   "heading": "Necrotic Sceptre",
+   "text": "This device, resembling a corroded copper sceptre, pulses with sickly light and unleashes arcs of eerie, moaning energy when fired. It may also be wielded in close combat like a mace with deadly effect.",
+   "chars": 202,
+   "categories": []
+  },
+  {
+   "table": 1,
+   "row": 1,
+   "name": "Necrotic Sceptre (Melee)",
+   "kind": "weapon-ranged",
+   "table_page": 79,
+   "section": null,
+   "match": "contained",
+   "chapter": 3,
+   "page": 79,
+   "heading": "Necrotic Sceptre",
+   "text": "This device, resembling a corroded copper sceptre, pulses with sickly light and unleashes arcs of eerie, moaning energy when fired. It may also be wielded in close combat like a mace with deadly effect.",
+   "chars": 202,
+   "categories": []
+  },
+  {
+   "table": 2,
+   "row": 0,
    "name": "Warp Amulet",
    "kind": "gear",
    "table_page": 120,
@@ -261,7 +291,7 @@
    "categories": []
   },
   {
-   "table": 1,
+   "table": 2,
    "row": 1,
    "name": "Parasite Doll",
    "kind": "gear",
@@ -276,7 +306,7 @@
    "categories": []
   },
   {
-   "table": 1,
+   "table": 2,
    "row": 2,
    "name": "Lesser",
    "kind": "gear",
@@ -296,7 +326,7 @@
    "category_text": "It is the wont of certain sorcerers, magisters, and occultists to record their practices and hard won lore in books, hidden papers, and encoded codifier-stores. Such a Malefic Codex (as the Holy Ordos defines the record) can take a wide variety of forms, from locked and bound folios scribbled with incomprehensible signs to encrypted data-slates with selfdestruct mechanisms to prevent tampering. All contain the forbidden lore of the warp, and merely owning one is enough to send the possessor to the pyre should the Inquisition discover it. The contents of a Malefic Codex can vary widely; however, they are usually enough to provide a +10 bonus to research into Forbidden Lore (Daemonology or Warp) when used, although this act will also inflict 1 Corruption Point on the user. Depending on the codex in question, it may also contain the details of particular Chaos rituals, cult histories or even rites of sorcery. Such greater works (featuring 1d5 or more Arcana or Rituals) are often dangerous in other ways as well, and may even require a Daemonic Mastery Test to use."
   },
   {
-   "table": 1,
+   "table": 2,
    "row": 3,
    "name": "Greater",
    "kind": "gear",

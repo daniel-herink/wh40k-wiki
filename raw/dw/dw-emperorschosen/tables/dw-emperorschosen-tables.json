@@ -229,6 +229,54 @@
    }
   },
   {
+   "page": 42,
+   "header": [
+    "Name",
+    "Wt",
+    "Req",
+    "Renown"
+   ],
+   "kind": "gear",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Ixion’s Potentia Coil",
+      "Wt": "N/A",
+      "Req": "55",
+      "Renown": "Hero"
+     },
+     "section": null,
+     "y": 311.5
+    },
+    {
+     "cells": {
+      "Name": "Lightning Heart",
+      "Wt": "4kg",
+      "Req": "45",
+      "Renown": "Hero"
+     },
+     "section": null,
+     "y": 327.5
+    }
+   ],
+   "header_x": [
+    49.9,
+    139.5,
+    183.0,
+    217.9
+   ],
+   "y": 295.0,
+   "zone": {
+    "x0": 41.9,
+    "x1": 270.9,
+    "baselines": [
+     295.0,
+     311.5,
+     327.5
+    ]
+   }
+  },
+  {
    "page": 49,
    "header": [
     "Name",
@@ -377,6 +425,62 @@
    "page": 57,
    "header": [
     "Name",
+    "Protection",
+    "Overload",
+    "Wt",
+    "Req",
+    "Renown"
+   ],
+   "kind": "force-field",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Mournful Clavis",
+      "Protection": "35",
+      "Overload": "1",
+      "Wt": "5kg",
+      "Req": "40",
+      "Renown": "Hero"
+     },
+     "section": null,
+     "y": 86.5
+    },
+    {
+     "cells": {
+      "Name": "Breacher’s Bane",
+      "Protection": "55",
+      "Overload": "1-5",
+      "Wt": "26kg",
+      "Req": "65",
+      "Renown": "Hero"
+     },
+     "section": null,
+     "y": 102.5
+    }
+   ],
+   "header_x": [
+    100.8,
+    202.6,
+    304.6,
+    394.4,
+    449.2,
+    499.3
+   ],
+   "y": 70.5,
+   "zone": {
+    "x0": 92.8,
+    "x1": 604.1,
+    "baselines": [
+     70.5,
+     86.5,
+     102.5
+    ]
+   }
+  },
+  {
+   "page": 57,
+   "header": [
+    "Name",
     "Class",
     "Dam",
     "Pen",
@@ -398,7 +502,7 @@
       "Req": "35",
       "Renown": "Famed"
      },
-     "section": null,
+     "section": "Table 2–8: Weapons of the Fifteen of Midael",
      "y": 174.0
     }
    ],
@@ -417,6 +521,7 @@
     "x0": 92.8,
     "x1": 604.1,
     "baselines": [
+     139.0,
      158.0,
      174.0
     ]
@@ -510,6 +615,418 @@
     "baselines": [
      69.5,
      84.0
+    ]
+   }
+  },
+  {
+   "page": 65,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special",
+    "Wt",
+    "Req",
+    "Renown"
+   ],
+   "kind": "weapon-ranged",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Storm of Vass",
+      "Class": "Basic [Plasma]",
+      "Range": "20m",
+      "RoF": "S/–/–",
+      "Dam": "1d10+10 E",
+      "Pen": "6",
+      "Clip": "6",
+      "Rld": "2 Full",
+      "Special": "Flame, Special",
+      "Wt": "22kg",
+      "Req": "70",
+      "Renown": "Hero"
+     },
+     "section": "Table 2–11: Weapons of the Martyred Hunters",
+     "y": 157.5
+    },
+    {
+     "cells": {
+      "Name": "Wrath of Kato",
+      "Class": "Melee",
+      "Range": "–",
+      "RoF": "–",
+      "Dam": "1d10+15 E",
+      "Pen": "8",
+      "Clip": "–",
+      "Rld": "–",
+      "Special": "Balanced, Power Field, Special",
+      "Wt": "22kg",
+      "Req": "60",
+      "Renown": "Hero"
+     },
+     "section": "Table 2–11: Weapons of the Martyred Hunters",
+     "y": 197.5
+    }
+   ],
+   "header_x": [
+    101.0,
+    165.9,
+    207.8,
+    242.1,
+    274.9,
+    327.8,
+    352.4,
+    379.7,
+    404.2,
+    451.7,
+    484.9,
+    509.8
+   ],
+   "y": 135.5,
+   "zone": {
+    "x0": 93.0,
+    "x1": 604.1,
+    "baselines": [
+     118.0,
+     135.5,
+     151.5,
+     157.5,
+     163.5,
+     179.5,
+     191.5,
+     197.5,
+     203.5,
+     215.5
+    ]
+   }
+  },
+  {
+   "page": 66,
+   "header": [
+    "Name",
+    "Wt",
+    "Req",
+    "Renown"
+   ],
+   "kind": "gear",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Codex of Peratos",
+      "Wt": "4kg",
+      "Req": "50",
+      "Renown": "Famed"
+     },
+     "section": "The Fall",
+     "y": 86.5
+    },
+    {
+     "cells": {
+      "Name": "Wings of Tyrannus",
+      "Wt": "50kg",
+      "Req": "45",
+      "Renown": "Famed"
+     },
+     "section": "The Fall",
+     "y": 102.5
+    }
+   ],
+   "header_x": [
+    49.9,
+    141.0,
+    178.7,
+    211.8
+   ],
+   "y": 70.5,
+   "zone": {
+    "x0": 41.9,
+    "x1": 268.9,
+    "baselines": [
+     58.0,
+     70.5,
+     86.5,
+     102.5
+    ]
+   }
+  },
+  {
+   "page": 72,
+   "header": [
+    "Name",
+    "Wt",
+    "Req",
+    "Renown"
+   ],
+   "kind": "gear",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Blood of Decatru",
+      "Wt": "–",
+      "Req": "45",
+      "Renown": "Famed"
+     },
+     "section": null,
+     "y": 603.5
+    },
+    {
+     "cells": {
+      "Name": "Crystal Stack Treatise ZX-129",
+      "Wt": "6kg",
+      "Req": "40",
+      "Renown": "Distinguished"
+     },
+     "section": null,
+     "y": 625.5
+    },
+    {
+     "cells": {
+      "Name": "Protean Laurel",
+      "Wt": "1kg",
+      "Req": "45",
+      "Renown": "Famed"
+     },
+     "section": null,
+     "y": 647.5
+    },
+    {
+     "cells": {
+      "Name": "Keys of the Castellan",
+      "Wt": "–",
+      "Req": "40",
+      "Renown": "Distinguished"
+     },
+     "section": null,
+     "y": 663.0
+    }
+   ],
+   "header_x": [
+    49.9,
+    132.9,
+    162.2,
+    194.3
+   ],
+   "y": 587.5,
+   "zone": {
+    "x0": 41.9,
+    "x1": 270.9,
+    "baselines": [
+     587.5,
+     603.5,
+     619.5,
+     625.5,
+     631.5,
+     647.5,
+     663.0
+    ]
+   }
+  },
+  {
+   "page": 72,
+   "header": [
+    "Name",
+    "Protection",
+    "Overload",
+    "Wt",
+    "Req",
+    "Renown"
+   ],
+   "kind": "force-field",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Xenaxian Bone-Charm",
+      "Protection": "45",
+      "Overload": "1-5",
+      "Wt": "2kg",
+      "Req": "50",
+      "Renown": "Famed"
+     },
+     "section": "Table 2–14: Force Fields of the Lux Verita",
+     "y": 731.5
+    }
+   ],
+   "header_x": [
+    49.9,
+    186.7,
+    279.3,
+    354.9,
+    398.4,
+    436.2
+   ],
+   "y": 715.5,
+   "zone": {
+    "x0": 41.9,
+    "x1": 604.1,
+    "baselines": [
+     698.5,
+     715.5,
+     731.5
+    ]
+   }
+  },
+  {
+   "page": 98,
+   "header": [
+    "Name",
+    "Locations",
+    "AP",
+    "Wt",
+    "Req",
+    "Renown"
+   ],
+   "kind": "armour",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Armour of Brother Titos",
+      "Locations": "All",
+      "AP": "12",
+      "Wt": "170kg",
+      "Req": "55",
+      "Renown": "Hero"
+     },
+     "section": null,
+     "y": 88.0
+    },
+    {
+     "cells": {
+      "Name": "Crimson Helm",
+      "Locations": "Head",
+      "AP": "12",
+      "Wt": "5kg",
+      "Req": "45",
+      "Renown": "Famed"
+     },
+     "section": null,
+     "y": 104.0
+    }
+   ],
+   "header_x": [
+    50.0,
+    175.4,
+    289.3,
+    345.0,
+    401.7,
+    455.6
+   ],
+   "y": 72.0,
+   "zone": {
+    "x0": 42.0,
+    "x1": 604.1,
+    "baselines": [
+     72.0,
+     88.0,
+     104.0
+    ]
+   }
+  },
+  {
+   "page": 98,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special",
+    "Wt",
+    "Req",
+    "Renown"
+   ],
+   "kind": "weapon-ranged",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Lokheira",
+      "Class": "Basic",
+      "Range": "300m",
+      "RoF": "S/–/–",
+      "Dam": "2d10+7 X",
+      "Pen": "8",
+      "Clip": "10",
+      "Rld": "Full",
+      "Special": "Accurate, Tearing, Reliable",
+      "Wt": "17kg",
+      "Req": "60",
+      "Renown": "Hero"
+     },
+     "section": "Tabe 3–2: Weapons of the Emperor’s Hand",
+     "y": 184.0
+    }
+   ],
+   "header_x": [
+    50.0,
+    107.7,
+    138.5,
+    173.7,
+    204.9,
+    250.8,
+    275.3,
+    303.3,
+    327.7,
+    395.6,
+    430.3,
+    457.5
+   ],
+   "y": 162.0,
+   "zone": {
+    "x0": 42.0,
+    "x1": 604.1,
+    "baselines": [
+     143.0,
+     162.0,
+     178.0,
+     184.0,
+     190.0
+    ]
+   }
+  },
+  {
+   "page": 98,
+   "header": [
+    "Name",
+    "Wt",
+    "Req",
+    "Renown"
+   ],
+   "kind": "gear",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Council of the Under-spire Aerie",
+      "Wt": "–",
+      "Req": "35",
+      "Renown": "Distinguished"
+     },
+     "section": "forded the respect and deference due to their standing.",
+     "y": 269.0
+    }
+   ],
+   "header_x": [
+    298.3,
+    388.0,
+    422.7,
+    452.3
+   ],
+   "y": 248.0,
+   "zone": {
+    "x0": 290.3,
+    "x1": 604.1,
+    "baselines": [
+     242.5,
+     248.0,
+     263.5,
+     269.0,
+     274.5
     ]
    }
   }
