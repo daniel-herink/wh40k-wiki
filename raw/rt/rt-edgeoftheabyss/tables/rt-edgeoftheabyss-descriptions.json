@@ -5,6 +5,17 @@
   {
    "table": 0,
    "row": 0,
+   "name": "Krootbow",
+   "kind": "weapon-ranged",
+   "table_page": 69,
+   "section": null,
+   "match": null,
+   "chapter": 3,
+   "categories": []
+  },
+  {
+   "table": 1,
+   "row": 0,
    "name": "Æther Blade",
    "kind": "weapon-melee",
    "table_page": 80,
@@ -18,7 +29,7 @@
    "categories": []
   },
   {
-   "table": 0,
+   "table": 1,
    "row": 1,
    "name": "Æther Lance",
    "kind": "weapon-melee",

@@ -39,3 +39,17 @@ Tables whose layout the extractor misreads (centred or wrapped cells, sub-rows n
 | Scavenged | Any weapon |
 | Single Shot | Any weapon with a Full or Semi Auto rate of fire |
 | Slow Recharge | Any Las or Melta weapon |
+
+## p179 gear replaces | Table 5—11: Armour Upgrades
+
+| Name | Wt | Upgrades |
+|---|---|---|
+| Ablative | +2 kg | Flak, Mesh, Carapace, and Power armour |
+| Ceramite | +2 kg | Any |
+| Insulated | +1 kg | Any |
+| Refractory | +1 kg | Mesh |
+| Spikes | +1.5 kg | Flak, Carapace, Power |
+| Thermal | +1 kg | Any |
+| Vac-Sealed | +2 kg | Mesh, Carapace, or Power Armour that covers all locations |
+
+† Weight is per location.

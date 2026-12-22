@@ -54,7 +54,7 @@ REPRINT = 0.90
 COLUMNS = {
     "weapon": ["Mode", "Class", "Range", "RoF", "Dam", "Pen", "Clip", "Rld", "Special", "Wt", "Cost", "Availability",
                "Req", "Renown", "Rank"],
-    "armour": ["Locations", "AP", "Wt", "Cost", "Availability", "Req", "Renown", "Rank"],
+    "armour": ["Locations", "AP", "Wt", "Cost", "Availability", "Req", "Renown", "Rank", "Notes"],
     "force-field": ["Protection", "Overload", "Wt", "Cost", "Availability", "Req", "Renown"],
     "gear": ["Upgrades", "Dam", "Pen", "Special", "Wt", "Cost", "Availability", "Req", "Renown", "Notes"],   # Dam/Pen/Special: special-issue ammunition (OW Shield of Humanity)
     "grenade": ["Class", "Range", "Dam", "Pen", "Special", "Wt", "Cost", "Availability", "Req", "Renown"],

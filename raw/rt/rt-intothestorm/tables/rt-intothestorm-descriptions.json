@@ -3319,8 +3319,42 @@
    "kind": "armour",
    "table_page": 147,
    "section": "Locations",
-   "match": null,
+   "match": "exact",
    "chapter": 3,
+   "categories": [],
+   "page": 147,
+   "heading": "Kroothawk Totem",
+   "text": "The kroothawk is a revered creature for the Kroot of Pech, and its image is often worked into items of great cultural or spiritual significance. Many Kroot Shapers carry unique totems into battle, believing that they carry a special blessing that invokes the kroothawk’s protection. A Shaper who carries a Kroothawk Totem gains the benefits of an additional Fate Point. However, this bonus Fate Point may only be spent, it may not be burnt for any reason.",
+   "chars": 455
+  },
+  {
+   "table": 33,
+   "row": 0,
+   "name": "Krootbow",
+   "kind": "weapon-ranged",
+   "table_page": 147,
+   "section": null,
+   "match": "exact",
+   "chapter": 3,
+   "page": 147,
+   "heading": "KROOTBOW",
+   "text": "The Krootbow is an unusual weapon only rarely seen in Kindreds visiting the Koronus Expanse. At first glance, it appears to be nothing more than an unusual, if primitive, crossbow. Closer inspection reveals that considerable upgrades have been applied to this weapon, utilising unusual advanced magnetic technology of alien origin. It is suspected that some Tau artisan was involved in their construction, but whatever the truth, Krootbows possess a rotary firing system that allows the weapon to fire a flurry of quarrels with a single pull of the trigger. The quarrels possess mono-edged metallic heads and are often poisoned by the Kroot with various toxins.",
+   "chars": 661,
+   "categories": []
+  },
+  {
+   "table": 33,
+   "row": 1,
+   "name": "Kroot Hunting Rifle",
+   "kind": "weapon-ranged",
+   "table_page": 147,
+   "section": null,
+   "match": "exact",
+   "chapter": 3,
+   "page": 147,
+   "heading": "KROOT HUNTING RI FLE",
+   "text": "A variant on the normal Kroot rifle, this weapon lacks the normal close combat attachments and is a single-shot breechloader. The Kroot hunting rifle uses the same charged pulse ammunition as the Kroot rifle, but it is far more accurate and performs admirably when sniping at long range.",
+   "chars": 287,
    "categories": []
   }
  ]

@@ -1,5 +1,17 @@
 {
  "slug": "ow-enemies-of-the-imperium",
  "line": "ow",
- "descriptions": []
+ "descriptions": [
+  {
+   "table": 0,
+   "row": 0,
+   "name": "Krootbow",
+   "kind": "weapon-ranged",
+   "table_page": 106,
+   "section": null,
+   "match": null,
+   "chapter": 3,
+   "categories": []
+  }
+ ]
 }

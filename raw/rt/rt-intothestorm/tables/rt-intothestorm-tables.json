@@ -3862,6 +3862,62 @@
      135.0
     ]
    }
+  },
+  {
+   "page": 147,
+   "kind": "weapon-ranged",
+   "title": "Table 3–21: Kroot Weapons",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special",
+    "Wt",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Krootbow",
+      "Class": "†",
+      "Range": "†",
+      "RoF": "†",
+      "Dam": "†",
+      "Pen": "†",
+      "Clip": "†",
+      "Rld": "†",
+      "Special": "†",
+      "Wt": "†",
+      "Availability": "†"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Kroot Hunting Rifle",
+      "Class": "†",
+      "Range": "†",
+      "RoF": "†",
+      "Dam": "†",
+      "Pen": "†",
+      "Clip": "†",
+      "Rld": "†",
+      "Special": "†",
+      "Wt": "†",
+      "Availability": "†"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": [
+    "† The rows of the Kroot Weapons table on p147 are blank in the source PDF except for one “6 kg / Near Unique”, with nothing to show which weapon it belongs to."
+   ]
   }
  ]
 }

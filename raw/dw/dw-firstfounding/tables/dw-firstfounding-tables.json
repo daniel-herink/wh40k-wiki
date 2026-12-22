@@ -530,6 +530,207 @@
      109.0
     ]
    }
+  },
+  {
+   "page": 102,
+   "kind": "gear",
+   "title": "Table 4-4: Wargear",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Req",
+    "Renown"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Artificer Bionics",
+      "Req": "40",
+      "Renown": "Famed"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Astartes Omni-Tool",
+      "Req": "25",
+      "Renown": "—"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Blood Chalice",
+      "Req": "25",
+      "Renown": "Famed"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Blood of Heroes",
+      "Req": "15",
+      "Renown": "—"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Death Mask",
+      "Req": "20",
+      "Renown": "Respected"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Digital Housing",
+      "Req": "35",
+      "Renown": "Famed"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Exsanguinator",
+      "Req": "15",
+      "Renown": "—"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "First Company Relic",
+      "Req": "25",
+      "Renown": "Distinguished"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "The Glorious Standard",
+      "Req": "40",
+      "Renown": "Hero"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "The Heart of Iron",
+      "Req": "30",
+      "Renown": "Famed"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Pain Glove",
+      "Req": "15",
+      "Renown": "Respected"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Promethean’s Blessing",
+      "Req": "10",
+      "Renown": "—"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Recoil Baffling",
+      "Req": "10",
+      "Renown": "—"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "The Magnir Runes",
+      "Req": "25",
+      "Renown": "Distinguished"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Standard of Fortitude",
+      "Req": "40",
+      "Renown": "Famed"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Suppression Stabiliser",
+      "Req": "10",
+      "Renown": "—"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Totem of Subetai",
+      "Req": "15",
+      "Renown": "—"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Weapon Charm",
+      "Req": "20",
+      "Renown": "Distinguished"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Winged Jump Pack",
+      "Req": "25",
+      "Renown": "Distinguished"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Wings of the Raven",
+      "Req": "35",
+      "Renown": "Famed"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": [],
+   "zone": {
+    "x0": 292.8,
+    "x1": 501.0,
+    "baselines": [
+     53.5,
+     82.5,
+     95.5,
+     109.0,
+     122.0,
+     135.0,
+     148.0,
+     161.0,
+     174.0,
+     187.5,
+     200.5,
+     213.5,
+     226.5,
+     239.5,
+     252.5,
+     265.5,
+     279.0,
+     291.0,
+     305.0,
+     318.0,
+     331.0
+    ]
+   }
   }
  ]
 }

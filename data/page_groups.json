@@ -407,6 +407,21 @@
         "Digi-Weapon",
         "Digital Explosive"
       ]
+    },
+    {
+      "title": "Astartes Power Armour",
+      "group": "armour",
+      "members": [
+        "Astartes Power Armour",
+        "Mk1 “Thunder” Armour",
+        "Mk2 “Crusade” Armour",
+        "Mk3 “Iron” Armour",
+        "Mk4 “Maximus” Armour",
+        "Mk5 “Heresy” Armour",
+        "Mk6 “Corvus” Armour",
+        "Mk7 “Aquila” Armour",
+        "Mk8 “Errant” Armour"
+      ]
     }
   ]
 }

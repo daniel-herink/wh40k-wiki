@@ -3485,29 +3485,32 @@ Mk7 “Aquila” Armour uses the rules presented in the DEATHWATCH Rulebook.
 
 <!-- page 152 -->
 
-Table 3–7: Power Armour Marks
+<!-- table: armour (structured; see tables/*-tables.json) -->
 
-Au to-sense s (Aware ness modifier )
+| Name | Locations | AP | Wt | Notes |
+|---|---|---|---|---|
+| Mk1 “Thunder” Armour | All | 4/6/8 | 200–250 kg | Enhanced Strength: +15 to +25; Auto-senses (Awareness): None; Osmotic Gill Life Sustainer: None; Pain Suppressant doses: None; Vox Link: None; Magnetised Boot Soles: None; Nutrient Recycling (time per test): None; Recoil Suppression: None; Manual Dexterity: –15; Rolls on History Tables: N/A |
+| Mk2 “Crusade” Armour | All | 7/9 | 280 kg | Enhanced Strength: +25; Auto-senses (Awareness): +5; Osmotic Gill Life Sustainer: Yes; Pain Suppressant doses: 6; Vox Link: Yes; Magnetised Boot Soles: Yes; Nutrient Recycling (time per test): 1 week; Recoil Suppression: Yes; Manual Dexterity: –20; Rolls on History Tables: N/A |
+| Mk3 “Iron” Armour | All | 9(6)/10(6) | 300 kg | Enhanced Strength: +25; Auto-senses (Awareness): +5; Osmotic Gill Life Sustainer: Yes; Pain Suppressant doses: 8; Vox Link: Yes; Magnetised Boot Soles: Yes; Nutrient Recycling (time per test): 1 week; Recoil Suppression: Yes; Manual Dexterity: –20; Rolls on History Tables: N/A |
+| Mk4 “Maximus” Armour | All | 7/9 | 220 kg | Enhanced Strength: +20; Auto-senses (Awareness): +10; Osmotic Gill Life Sustainer: Yes; Pain Suppressant doses: 6; Vox Link: Yes; Magnetised Boot Soles: Yes; Nutrient Recycling (time per test): 2 weeks; Recoil Suppression: Yes; Manual Dexterity: –10; Rolls on History Tables: 3 |
+| Mk5 “Heresy” Armour | All | 8/9 | 200 kg | Enhanced Strength: +20; Auto-senses (Awareness): +5; Osmotic Gill Life Sustainer: Yes; Pain Suppressant doses: 6; Vox Link: Yes; Magnetised Boot Soles: Yes; Nutrient Recycling (time per test): 2 weeks; Recoil Suppression: Yes; Manual Dexterity: –10; Rolls on History Tables: 2 |
+| Mk6 “Corvus” Armour | All | 8/9 | 170 kg | Enhanced Strength: +20; Auto-senses (Awareness): +15; Osmotic Gill Life Sustainer: Yes; Pain Suppressant doses: 6; Vox Link: Yes; Magnetised Boot Soles: Yes; Nutrient Recycling (time per test): 2 weeks; Recoil Suppression: Yes; Manual Dexterity: –10; Rolls on History Tables: 2 |
+| Mk7 “Aquila” Armour | All | 8/10 | 180 kg | Enhanced Strength: +20; Auto-senses (Awareness): +10; Osmotic Gill Life Sustainer: Yes; Pain Suppressant doses: 6; Vox Link: Yes; Magnetised Boot Soles: Yes; Nutrient Recycling (time per test): 2 weeks; Recoil Suppression: Yes; Manual Dexterity: –10; Rolls on History Tables: 1 |
+| Mk8 “Errant” Armour | All | 8/11 | 190 kg | Enhanced Strength: +20; Auto-senses (Awareness): +10; Osmotic Gill Life Sustainer: Yes; Pain Suppressant doses: 6; Vox Link: Yes; Magnetised Boot Soles: Yes; Nutrient Recycling (time per test): 2 weeks; Recoil Suppression: Yes; Manual Dexterity: –10; Rolls on History Tables: 1 |
 
-Locations Co ve re d AP kg
+† Mk3: much stronger at the front than the back; attacks from the wearer’s rear use the lower AP value of 6.
 
-En ha nced Stre ng th
+† Mk1: a general type rather than a specific pattern, so actual examples vary. The leg armour is not an integral part of the suit and may be missing, in which case the AP for legs is 0. A full suit provides 4 AP on the legs, 6 AP to the arms and head, and 8 to the body. Weight and Strength bonus vary by suit.
 
-Ma rk
+† Mk1 Armour is not designed to function with a Space Marine’s Black Carapace: enemies receive normal modifiers to attack a Hulking target.
 
-Osmotic Gill Life Sustainer
+† Most suits of Mk2 Armour have magnetised boot soles as a permanent feature; only later models can switch them on and off.
 
-Pain Sup pressant Doses
+250*** 25****
 
-20 0– +15 to 1 “Thunder” Full* 4/6/ 8** None None None 250*** 25****
+/10( 6)*
 
-2 “Crusade ” Fu ll 7/9 280 +2 5 +5 Ye s 6
-
-9(6) 3 “Iron” Full /10( 6)*
-
-300 +25 +5 Yes 8
-
-4 “Maxim us” Full 7/9 220 +20 +1 0 Yes 6 5 “Her es y” Full 8/9 200 +20 +5 Yes 6 6 “Cor vus” Full 8/9 170 +20 +15 Yes 6 7 “Aqu il a” Full 8/ 10 180 +20 +10 Yes 6 8 “Errant” Fu ll 8/11 190 +20 +10 Yes 6 *Mk3 Iro n Armo ur was int ende d for frontal assaults, so has much stronger armour at the front than the back. Attacks from the weare r’s rear use the lower AP value of 6.
+*Mk3 Iro n Armo ur was int ende d for frontal assaults, so has much stronger armour at the front than the back. Attacks from the weare r’s rear use the lower AP value of 6.
 
 *Mk1 armour is a general typ e rather than a specific pattern, so there is considerable variation in actual examples. “Fu ll locations
 

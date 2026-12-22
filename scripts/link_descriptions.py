@@ -647,7 +647,13 @@ def link_book(rec, raw_dir: Path, window: int, manual_links: dict | None = None,
                 text = text_under(md, manual["page"], manual["heading"]) if "heading" in manual \
                     else text_between(md, manual["page"], *manual["between"])
                 if text and manual.get("also"):   # rest of the entry, printed after a box
-                    text += " " + block_starting(md, manual["page"], manual["also"])
+                    # one opening text on the same page, or a list of [page, opening text]
+                    also = manual["also"]
+                    for pg, start in [[manual["page"], also]] if isinstance(also, str) else also:
+                        extra = block_starting(md, pg, start)
+                        if not extra:
+                            print(f"  WARNING manual 'also' text not found: {rec['slug']} {start!r} p{pg}", file=sys.stderr)
+                        text += " " + extra
                 if text:
                     e.pop("issues", None)
                     e.update(match="linked" if "heading" in manual else "exact", page=manual["page"],

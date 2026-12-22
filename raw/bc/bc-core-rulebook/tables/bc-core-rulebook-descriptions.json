@@ -3952,6 +3952,111 @@
   {
    "table": 24,
    "row": 0,
+   "name": "Ablative",
+   "kind": "gear",
+   "table_page": 179,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 178,
+   "heading": "ABLATIVE",
+   "text": "Ablative is constructed from thin layers of material designed to burn or break off when struck as it absorbs the impact or energy of the attack. This is especially popular in chest and shoulder plating. Ablative materials provide +5 AP to the armour upgraded. However, every hit against the armour reduces the AP by one, until the armour is reduced to its standard AP.",
+   "chars": 368,
+   "categories": []
+  },
+  {
+   "table": 24,
+   "row": 1,
+   "name": "Ceramite",
+   "kind": "gear",
+   "table_page": 179,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 178,
+   "heading": "CERAMITE",
+   "text": "This popular heat-resistant coating offers excellent resistance to heat-based weapons such as flamers or melta-weapons. Ceramite coatings add 3 points of Armour Protection against any such thermal weapons or heat-based attacks to that location.",
+   "chars": 244,
+   "categories": []
+  },
+  {
+   "table": 24,
+   "row": 2,
+   "name": "Insulated",
+   "kind": "gear",
+   "table_page": 179,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 179,
+   "heading": "INSULATED",
+   "text": "This armour has been modified with cooling regulators and fluid dispersal tubes under the plates, to allow for greater survivability in adverse environments. Heretics with Insulated upgrades to their armour do not need to take Toughness Tests due to hot temperatures or environments (within reason, as this will not protect against the extreme heat of being burned, for example).",
+   "chars": 379,
+   "categories": []
+  },
+  {
+   "table": 24,
+   "row": 3,
+   "name": "Refractory",
+   "kind": "gear",
+   "table_page": 179,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 179,
+   "heading": "REFRACTORY",
+   "text": "Reflective or Refractory armour coatings can redirect and dissipate laser bolts through layers of microscopic crystals embedded in its surface. Highly expensive and hard to maintain (as simple mud can render it useless), it is also decorative and easily disguised as an ornamental affectation. Those armour locations upgraded in this manner count as having 3 extra Armour Points against attacks from Las Weapons.",
+   "chars": 412,
+   "categories": []
+  },
+  {
+   "table": 24,
+   "row": 4,
+   "name": "Spikes",
+   "kind": "gear",
+   "table_page": 179,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 179,
+   "heading": "SPIKES",
+   "text": "These wicked talons of metal or bone are often affixed to armour, both for ornamentation and to inflict vicious strikes against any foe that would dare get too near the wearer. Any melee hits against the wearer to a spike-covered part of their body result in the attacker suffering 1d5+1 R Damage to the attacker (Dodge or Parry can negate, as the attacker attempts to twist out of the way). In addition, so long as the upgraded armour covers the wearer’s arms, the wearer always counts as being armed with a Knife (page 168) in melee.",
+   "chars": 535,
+   "categories": []
+  },
+  {
+   "table": 24,
+   "row": 5,
+   "name": "Thermal",
+   "kind": "gear",
+   "table_page": 179,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 179,
+   "heading": "THERMAL",
+   "text": "These extra layers of cloth or electrically-powered heaters fitted under regular armour allow the user to better survive in arctic locations. Heretics with thermal upgrades to their armour do not need to take Toughness Tests due to cold temperatures or environments (within reason, as this will not protect against the extreme cold of a liquid nitrogen sea, for example).",
+   "chars": 371,
+   "categories": []
+  },
+  {
+   "table": 24,
+   "row": 6,
+   "name": "Vac-Sealed",
+   "kind": "gear",
+   "table_page": 179,
+   "section": null,
+   "match": "exact",
+   "chapter": 5,
+   "page": 179,
+   "heading": "VAC-SEALED",
+   "text": "This armour has been modified with seals around joints, and has a helmet rebreather and self-contained air supply. Heretics with Vac-Sealed upgrades to their armour can survive in vacuum (or other environments with a hostile atmosphere) for 6 hours without suffering adverse affects. After that time, they run out of oxygen and suffocate.",
+   "chars": 338,
+   "categories": []
+  },
+  {
+   "table": 25,
+   "row": 0,
    "name": "Conversion Field",
    "kind": "force-field",
    "table_page": 180,
@@ -3965,7 +4070,7 @@
    "categories": []
   },
   {
-   "table": 24,
+   "table": 25,
    "row": 1,
    "name": "Displacer Field",
    "kind": "force-field",
@@ -3980,7 +4085,7 @@
    "categories": []
   },
   {
-   "table": 24,
+   "table": 25,
    "row": 2,
    "name": "Power Field (Personal)",
    "kind": "force-field",
@@ -3995,7 +4100,7 @@
    "categories": []
   },
   {
-   "table": 24,
+   "table": 25,
    "row": 3,
    "name": "Power Field (Vehicle/Emplacement)",
    "kind": "force-field",
@@ -4010,7 +4115,7 @@
    "categories": []
   },
   {
-   "table": 24,
+   "table": 25,
    "row": 4,
    "name": "Refractor Field",
    "kind": "force-field",
@@ -4025,7 +4130,7 @@
    "categories": []
   },
   {
-   "table": 25,
+   "table": 26,
    "row": 0,
    "name": "Backpack",
    "kind": "gear",
@@ -4040,7 +4145,7 @@
    "categories": []
   },
   {
-   "table": 25,
+   "table": 26,
    "row": 1,
    "name": "Barbed Ring/Venom Nail",
    "kind": "gear",
@@ -4055,7 +4160,7 @@
    "categories": []
   },
   {
-   "table": 25,
+   "table": 26,
    "row": 2,
    "name": "Cameleoline Cloak",
    "kind": "gear",
@@ -4070,7 +4175,7 @@
    "categories": []
   },
   {
-   "table": 25,
+   "table": 26,
    "row": 3,
    "name": "Clip/Drop Harness",
    "kind": "gear",
@@ -4085,7 +4190,7 @@
    "categories": []
   },
   {
-   "table": 25,
+   "table": 26,
    "row": 4,
    "name": "Deadpsace Earpiece",
    "kind": "gear",
@@ -4100,7 +4205,7 @@
    "categories": []
   },
   {
-   "table": 25,
+   "table": 26,
    "row": 5,
    "name": "Explosive Collar & Controller",
    "kind": "gear",
@@ -4115,7 +4220,7 @@
    "categories": []
   },
   {
-   "table": 25,
+   "table": 26,
    "row": 6,
    "name": "Filtration Plugs",
    "kind": "gear",
@@ -4130,7 +4235,7 @@
    "categories": []
   },
   {
-   "table": 25,
+   "table": 26,
    "row": 7,
    "name": "Photo-Visor/Contacts",
    "kind": "gear",
@@ -4145,7 +4250,7 @@
    "categories": []
   },
   {
-   "table": 25,
+   "table": 26,
    "row": 8,
    "name": "Preysense Goggles",
    "kind": "gear",
@@ -4160,7 +4265,7 @@
    "categories": []
   },
   {
-   "table": 25,
+   "table": 26,
    "row": 9,
    "name": "Rebreather",
    "kind": "gear",
@@ -4175,7 +4280,7 @@
    "categories": []
   },
   {
-   "table": 25,
+   "table": 26,
    "row": 10,
    "name": "Recoil Glove",
    "kind": "gear",
@@ -4190,7 +4295,7 @@
    "categories": []
   },
   {
-   "table": 25,
+   "table": 26,
    "row": 11,
    "name": "Respirator/Gas Mask",
    "kind": "gear",
@@ -4205,7 +4310,7 @@
    "categories": []
   },
   {
-   "table": 25,
+   "table": 26,
    "row": 12,
    "name": "Survival Suit",
    "kind": "gear",
@@ -4220,7 +4325,7 @@
    "categories": []
   },
   {
-   "table": 25,
+   "table": 26,
    "row": 13,
    "name": "Synskin",
    "kind": "gear",
@@ -4235,7 +4340,7 @@
    "categories": []
   },
   {
-   "table": 25,
+   "table": 26,
    "row": 14,
    "name": "Trophy Rack",
    "kind": "gear",
@@ -4250,7 +4355,7 @@
    "categories": []
   },
   {
-   "table": 25,
+   "table": 26,
    "row": 15,
    "name": "Void Suit",
    "kind": "gear",
@@ -4265,7 +4370,7 @@
    "categories": []
   },
   {
-   "table": 26,
+   "table": 27,
    "row": 0,
    "name": "Alcohol†",
    "kind": "gear",
@@ -4280,7 +4385,7 @@
    "categories": []
   },
   {
-   "table": 26,
+   "table": 27,
    "row": 1,
    "name": "Blue Fire†",
    "kind": "gear",
@@ -4295,7 +4400,7 @@
    "categories": []
   },
   {
-   "table": 26,
+   "table": 27,
    "row": 2,
    "name": "D-dust†",
    "kind": "gear",
@@ -4310,7 +4415,7 @@
    "categories": []
   },
   {
-   "table": 26,
+   "table": 27,
    "row": 3,
    "name": "De-Tox",
    "kind": "gear",
@@ -4325,7 +4430,7 @@
    "categories": []
   },
   {
-   "table": 26,
+   "table": 27,
    "row": 4,
    "name": "Frenzon†",
    "kind": "gear",
@@ -4340,7 +4445,7 @@
    "categories": []
   },
   {
-   "table": 26,
+   "table": 27,
    "row": 5,
    "name": "Lho Sticks†",
    "kind": "gear",
@@ -4355,7 +4460,7 @@
    "categories": []
   },
   {
-   "table": 26,
+   "table": 27,
    "row": 6,
    "name": "Ligature Oils",
    "kind": "gear",
@@ -4370,7 +4475,7 @@
    "categories": []
   },
   {
-   "table": 26,
+   "table": 27,
    "row": 7,
    "name": "Mortis†",
    "kind": "gear",
@@ -4385,7 +4490,7 @@
    "categories": []
   },
   {
-   "table": 26,
+   "table": 27,
    "row": 8,
    "name": "Obscura†",
    "kind": "gear",
@@ -4400,7 +4505,7 @@
    "categories": []
   },
   {
-   "table": 26,
+   "table": 27,
    "row": 9,
    "name": "Plas",
    "kind": "gear",
@@ -4415,7 +4520,7 @@
    "categories": []
   },
   {
-   "table": 26,
+   "table": 27,
    "row": 10,
    "name": "Recaf",
    "kind": "gear",
@@ -4430,7 +4535,7 @@
    "categories": []
   },
   {
-   "table": 26,
+   "table": 27,
    "row": 11,
    "name": "Rez†",
    "kind": "gear",
@@ -4445,7 +4550,7 @@
    "categories": []
   },
   {
-   "table": 26,
+   "table": 27,
    "row": 12,
    "name": "Rose†",
    "kind": "gear",
@@ -4460,7 +4565,7 @@
    "categories": []
   },
   {
-   "table": 26,
+   "table": 27,
    "row": 13,
    "name": "Scab†",
    "kind": "gear",
@@ -4475,7 +4580,7 @@
    "categories": []
   },
   {
-   "table": 26,
+   "table": 27,
    "row": 14,
    "name": "Slaught†",
    "kind": "gear",
@@ -4490,7 +4595,7 @@
    "categories": []
   },
   {
-   "table": 26,
+   "table": 27,
    "row": 15,
    "name": "Spur†",
    "kind": "gear",
@@ -4505,7 +4610,7 @@
    "categories": []
   },
   {
-   "table": 26,
+   "table": 27,
    "row": 16,
    "name": "Stimm†",
    "kind": "gear",
@@ -4520,7 +4625,7 @@
    "categories": []
   },
   {
-   "table": 27,
+   "table": 28,
    "row": 0,
    "name": "Auspex/Scanner",
    "kind": "gear",
@@ -4535,7 +4640,7 @@
    "categories": []
   },
   {
-   "table": 27,
+   "table": 28,
    "row": 1,
    "name": "Cartograph",
    "kind": "gear",
@@ -4550,7 +4655,7 @@
    "categories": []
   },
   {
-   "table": 27,
+   "table": 28,
    "row": 2,
    "name": "Chrono",
    "kind": "gear",
@@ -4565,7 +4670,7 @@
    "categories": []
   },
   {
-   "table": 27,
+   "table": 28,
    "row": 3,
    "name": "Combi-Tool",
    "kind": "gear",
@@ -4580,7 +4685,7 @@
    "categories": []
   },
   {
-   "table": 27,
+   "table": 28,
    "row": 4,
    "name": "Comm Leach",
    "kind": "gear",
@@ -4595,7 +4700,7 @@
    "categories": []
   },
   {
-   "table": 27,
+   "table": 28,
    "row": 5,
    "name": "Data-slate",
    "kind": "gear",
@@ -4610,7 +4715,7 @@
    "categories": []
   },
   {
-   "table": 27,
+   "table": 28,
    "row": 6,
    "name": "Demolition Charge",
    "kind": "gear",
@@ -4625,7 +4730,7 @@
    "categories": []
   },
   {
-   "table": 27,
+   "table": 28,
    "row": 7,
    "name": "Demolitions Kit",
    "kind": "gear",
@@ -4640,7 +4745,7 @@
    "categories": []
   },
   {
-   "table": 27,
+   "table": 28,
    "row": 8,
    "name": "Disguise Kit",
    "kind": "gear",
@@ -4655,7 +4760,7 @@
    "categories": []
   },
   {
-   "table": 27,
+   "table": 28,
    "row": 9,
    "name": "Forgery Kit",
    "kind": "gear",
@@ -4670,7 +4775,7 @@
    "categories": []
   },
   {
-   "table": 27,
+   "table": 28,
    "row": 10,
    "name": "Glow-Globe/Lamp",
    "kind": "gear",
@@ -4685,7 +4790,7 @@
    "categories": []
   },
   {
-   "table": 27,
+   "table": 28,
    "row": 11,
    "name": "Graffitio Paints",
    "kind": "gear",
@@ -4696,7 +4801,7 @@
    "categories": []
   },
   {
-   "table": 27,
+   "table": 28,
    "row": 12,
    "name": "Grapnel & Line",
    "kind": "gear",
@@ -4711,7 +4816,7 @@
    "categories": []
   },
   {
-   "table": 27,
+   "table": 28,
    "row": 13,
    "name": "Injector",
    "kind": "gear",
@@ -4726,7 +4831,7 @@
    "categories": []
   },
   {
-   "table": 27,
+   "table": 28,
    "row": 14,
    "name": "Lascutter",
    "kind": "gear",
@@ -4741,7 +4846,7 @@
    "categories": []
   },
   {
-   "table": 27,
+   "table": 28,
    "row": 15,
    "name": "Laud Hailer",
    "kind": "gear",
@@ -4756,7 +4861,7 @@
    "categories": []
   },
   {
-   "table": 27,
+   "table": 28,
    "row": 16,
    "name": "Scrap Code Generator",
    "kind": "gear",
@@ -4771,7 +4876,7 @@
    "categories": []
   },
   {
-   "table": 27,
+   "table": 28,
    "row": 17,
    "name": "Magnoculars",
    "kind": "gear",
@@ -4786,7 +4891,7 @@
    "categories": []
   },
   {
-   "table": 27,
+   "table": 28,
    "row": 18,
    "name": "Medi-kit",
    "kind": "gear",
@@ -4801,7 +4906,7 @@
    "categories": []
   },
   {
-   "table": 27,
+   "table": 28,
    "row": 19,
    "name": "Micro-bead",
    "kind": "gear",
@@ -4816,7 +4921,7 @@
    "categories": []
   },
   {
-   "table": 27,
+   "table": 28,
    "row": 20,
    "name": "Multikey",
    "kind": "gear",
@@ -4831,7 +4936,7 @@
    "categories": []
   },
   {
-   "table": 27,
+   "table": 28,
    "row": 21,
    "name": "Null Rod",
    "kind": "gear",
@@ -4846,7 +4951,7 @@
    "categories": []
   },
   {
-   "table": 27,
+   "table": 28,
    "row": 22,
    "name": "Pict Recorder",
    "kind": "gear",
@@ -4861,7 +4966,7 @@
    "categories": []
   },
   {
-   "table": 27,
+   "table": 28,
    "row": 23,
    "name": "Promethium",
    "kind": "gear",
@@ -4876,7 +4981,7 @@
    "categories": []
   },
   {
-   "table": 27,
+   "table": 28,
    "row": 24,
    "name": "Psy-Focus",
    "kind": "gear",
@@ -4891,7 +4996,7 @@
    "categories": []
   },
   {
-   "table": 27,
+   "table": 28,
    "row": 25,
    "name": "Rendering Apothecarium",
    "kind": "gear",
@@ -4906,7 +5011,7 @@
    "categories": []
   },
   {
-   "table": 27,
+   "table": 28,
    "row": 26,
    "name": "Screamer",
    "kind": "gear",
@@ -4921,7 +5026,7 @@
    "categories": []
   },
   {
-   "table": 27,
+   "table": 28,
    "row": 27,
    "name": "Signal Jammer",
    "kind": "gear",
@@ -4936,7 +5041,7 @@
    "categories": []
   },
   {
-   "table": 27,
+   "table": 28,
    "row": 28,
    "name": "Static Generator",
    "kind": "gear",
@@ -4951,7 +5056,7 @@
    "categories": []
   },
   {
-   "table": 27,
+   "table": 28,
    "row": 29,
    "name": "Stummer",
    "kind": "gear",
@@ -4966,7 +5071,7 @@
    "categories": []
   },
   {
-   "table": 27,
+   "table": 28,
    "row": 30,
    "name": "Torture Tools",
    "kind": "gear",
@@ -4981,7 +5086,7 @@
    "categories": []
   },
   {
-   "table": 27,
+   "table": 28,
    "row": 31,
    "name": "Unholy Icon",
    "kind": "gear",
@@ -4996,7 +5101,7 @@
    "categories": []
   },
   {
-   "table": 27,
+   "table": 28,
    "row": 32,
    "name": "Vox-Caster",
    "kind": "gear",
@@ -5011,7 +5116,7 @@
    "categories": []
   },
   {
-   "table": 28,
+   "table": 29,
    "row": 0,
    "name": "Combat Webbing Harness",
    "kind": "gear",
@@ -5026,7 +5131,7 @@
    "categories": []
   },
   {
-   "table": 28,
+   "table": 29,
    "row": 1,
    "name": "Grav Chute",
    "kind": "gear",
@@ -5041,7 +5146,7 @@
    "categories": []
   },
   {
-   "table": 28,
+   "table": 29,
    "row": 2,
    "name": "Helmet Augmentations",
    "kind": "gear",
@@ -5056,7 +5161,7 @@
    "categories": []
   },
   {
-   "table": 28,
+   "table": 29,
    "row": 3,
    "name": "Jump Pack",
    "kind": "gear",
@@ -5071,7 +5176,7 @@
    "categories": []
   },
   {
-   "table": 28,
+   "table": 29,
    "row": 4,
    "name": "Melta-bomb",
    "kind": "gear",
@@ -5086,7 +5191,7 @@
    "categories": []
   },
   {
-   "table": 28,
+   "table": 29,
    "row": 5,
    "name": "Psychic Hood",
    "kind": "gear",
@@ -5101,7 +5206,7 @@
    "categories": []
   },
   {
-   "table": 29,
+   "table": 30,
    "row": 0,
    "name": "Ballistic Mechadendrite",
    "kind": "gear",
@@ -5116,7 +5221,7 @@
    "categories": []
   },
   {
-   "table": 29,
+   "table": 30,
    "row": 1,
    "name": "Bionic Arm",
    "kind": "gear",
@@ -5131,7 +5236,7 @@
    "categories": []
   },
   {
-   "table": 29,
+   "table": 30,
    "row": 2,
    "name": "Bionic Legs/Locomotion",
    "kind": "gear",
@@ -5146,7 +5251,7 @@
    "chars": 512
   },
   {
-   "table": 29,
+   "table": 30,
    "row": 3,
    "name": "Bionic Respiratory System",
    "kind": "gear",
@@ -5161,7 +5266,7 @@
    "categories": []
   },
   {
-   "table": 29,
+   "table": 30,
    "row": 4,
    "name": "Black Blood",
    "kind": "gear",
@@ -5176,7 +5281,7 @@
    "categories": []
   },
   {
-   "table": 29,
+   "table": 30,
    "row": 5,
    "name": "Blade-tines",
    "kind": "gear",
@@ -5191,7 +5296,7 @@
    "categories": []
   },
   {
-   "table": 29,
+   "table": 30,
    "row": 6,
    "name": "Cerebral Implants",
    "kind": "gear",
@@ -5206,7 +5311,7 @@
    "categories": []
   },
   {
-   "table": 29,
+   "table": 30,
    "row": 7,
    "name": "Chem Injector",
    "kind": "gear",
@@ -5221,7 +5326,7 @@
    "categories": []
   },
   {
-   "table": 29,
+   "table": 30,
    "row": 8,
    "name": "Cranial Armour",
    "kind": "gear",
@@ -5236,7 +5341,7 @@
    "categories": []
   },
   {
-   "table": 29,
+   "table": 30,
    "row": 9,
    "name": "Cybernetic Senses",
    "kind": "gear",
@@ -5251,7 +5356,7 @@
    "categories": []
   },
   {
-   "table": 29,
+   "table": 30,
    "row": 10,
    "name": "Embedded Auspex",
    "kind": "gear",
@@ -5266,7 +5371,7 @@
    "categories": []
   },
   {
-   "table": 29,
+   "table": 30,
    "row": 11,
    "name": "Flesh Replenishment",
    "kind": "gear",
@@ -5281,7 +5386,7 @@
    "categories": []
   },
   {
-   "table": 29,
+   "table": 30,
    "row": 12,
    "name": "Ferric Lure Implants",
    "kind": "gear",
@@ -5296,7 +5401,7 @@
    "categories": []
   },
   {
-   "table": 29,
+   "table": 30,
    "row": 13,
    "name": "Luminen Capacitor",
    "kind": "gear",
@@ -5311,7 +5416,7 @@
    "categories": []
   },
   {
-   "table": 29,
+   "table": 30,
    "row": 14,
    "name": "Interface Port",
    "kind": "gear",
@@ -5326,7 +5431,7 @@
    "categories": []
   },
   {
-   "table": 29,
+   "table": 30,
    "row": 15,
    "name": "Internal Reservoir",
    "kind": "gear",
@@ -5341,7 +5446,7 @@
    "categories": []
   },
   {
-   "table": 29,
+   "table": 30,
    "row": 16,
    "name": "Servo-Arm",
    "kind": "gear",
@@ -5356,7 +5461,7 @@
    "categories": []
   },
   {
-   "table": 29,
+   "table": 30,
    "row": 17,
    "name": "Maglev Coils",
    "kind": "gear",
@@ -5371,7 +5476,7 @@
    "categories": []
   },
   {
-   "table": 29,
+   "table": 30,
    "row": 18,
    "name": "Manipulator Mechadendrite",
    "kind": "gear",
@@ -5386,7 +5491,7 @@
    "categories": []
   },
   {
-   "table": 29,
+   "table": 30,
    "row": 19,
    "name": "Mechanicus Assimilation",
    "kind": "gear",
@@ -5401,7 +5506,7 @@
    "categories": []
   },
   {
-   "table": 29,
+   "table": 30,
    "row": 20,
    "name": "Medicae/Torture Mechadendrite",
    "kind": "gear",
@@ -5416,7 +5521,7 @@
    "categories": []
   },
   {
-   "table": 29,
+   "table": 30,
    "row": 21,
    "name": "Mind Impulse Unit (MIU)",
    "kind": "gear",
@@ -5431,7 +5536,7 @@
    "categories": []
   },
   {
-   "table": 29,
+   "table": 30,
    "row": 22,
    "name": "Nerve Induction Tines",
    "kind": "gear",
@@ -5446,7 +5551,7 @@
    "categories": []
   },
   {
-   "table": 29,
+   "table": 30,
    "row": 23,
    "name": "Optical Mechadendrite",
    "kind": "gear",
@@ -5461,7 +5566,7 @@
    "categories": []
   },
   {
-   "table": 29,
+   "table": 30,
    "row": 24,
    "name": "Pheromone Generator",
    "kind": "gear",
@@ -5476,7 +5581,7 @@
    "categories": []
   },
   {
-   "table": 29,
+   "table": 30,
    "row": 25,
    "name": "Respiratory Implant",
    "kind": "gear",
@@ -5491,7 +5596,7 @@
    "categories": []
   },
   {
-   "table": 29,
+   "table": 30,
    "row": 26,
    "name": "Skeletal Petrifaction",
    "kind": "gear",
@@ -5506,7 +5611,7 @@
    "categories": []
   },
   {
-   "table": 29,
+   "table": 30,
    "row": 27,
    "name": "Synthmuscle",
    "kind": "gear",
@@ -5521,7 +5626,7 @@
    "categories": []
   },
   {
-   "table": 29,
+   "table": 30,
    "row": 28,
    "name": "Tox Nails",
    "kind": "gear",
@@ -5532,7 +5637,7 @@
    "categories": []
   },
   {
-   "table": 29,
+   "table": 30,
    "row": 29,
    "name": "Utility Mechadendrite",
    "kind": "gear",
@@ -5547,7 +5652,7 @@
    "categories": []
   },
   {
-   "table": 30,
+   "table": 31,
    "row": 0,
    "name": "Goreseeker",
    "kind": "weapon-ranged",
@@ -5562,7 +5667,7 @@
    "categories": []
   },
   {
-   "table": 30,
+   "table": 31,
    "row": 1,
    "name": "Vilemaw",
    "kind": "weapon-ranged",
@@ -5577,7 +5682,7 @@
    "categories": []
   },
   {
-   "table": 30,
+   "table": 31,
    "row": 2,
    "name": "An’garrach",
    "kind": "weapon-ranged",
@@ -5592,7 +5697,7 @@
    "categories": []
   },
   {
-   "table": 30,
+   "table": 31,
    "row": 3,
    "name": "Krz’at’tchal the Soulburner",
    "kind": "weapon-ranged",
@@ -5603,7 +5708,7 @@
    "categories": []
   },
   {
-   "table": 30,
+   "table": 31,
    "row": 4,
    "name": "Nach’ra’ael the Hungering",
    "kind": "weapon-ranged",

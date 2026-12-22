@@ -5710,17 +5710,27 @@ This popular heat-resistant coating offers excellent resistance to heat-based we
 
 <!-- page 179 -->
 
-Table 5—11: Armour Upgrades
+<!-- table: gear (structured; see tables/*-tables.json) -->
+
+| Name | Wt | Upgrades |
+|---|---|---|
+| Ablative | +2 kg | Flak, Mesh, Carapace, and Power armour |
+| Ceramite | +2 kg | Any |
+| Insulated | +1 kg | Any |
+| Refractory | +1 kg | Mesh |
+| Spikes | +1.5 kg | Flak, Carapace, Power |
+| Thermal | +1 kg | Any |
+| Vac-Sealed | +2 kg | Mesh, Carapace, or Power Armour that covers all locations |
+
+† Weight is per location.
 
 Weight per location Can Upgrade
 
 Name
 
-Flak, Mesh, Carapace, and Ablative +2 kg Power armour Ceramite +2 kg Any Insulated +1 kg Any Refractory +1 kg Mesh Spikes +1.5 kg Flak, Carapace, Power Thermal +1 kg Any
+nd
 
-Mesh, Carapace, or Power Armour that covers all locations
-
-Vac-Sealed +2 kg
+er
 
 #### INSULATED
 

@@ -2201,9 +2201,32 @@ Through the Millennia the Forge Masters of Watch Fortress Erioch work to master 
 
 Presented to the Chapter long ago by its Primarch, the first Blood Chalices were said to have contained the very essence of Sanguinius himself. Lost through war and catastrophe over the centuries, only a handful of Blood Chalices now remain; they are only entrusted to the most faithful and deserving members of the Chapter. A Battle-Brother may drink from
 
-Table 4-4: Wargear
+<!-- table: gear (structured; see tables/*-tables.json) -->
 
-Name Requisition Renown Artificer Bionics 40 Famed Astartes Omni-Tool 25 — Blood Chalice 25 Famed Blood of Heroes 15 — Death Mask 20 Respected Digital Housing 35 Famed Exsanguinator 15 — First Company Relic 25 Distinguished The Glorious Standard 40 Hero The Heart of Iron 30 Famed Pain Glove 15 Respected Promethean’s Blessing 10 — Recoil Baffling 10 — The Magnir Runes 25 Distinguished Standard of Fortitude 40 Famed Suppression Stabiliser 10 — Totem of Subetai 15 — Weapon Charm 20 Distinguished Winged Jump Pack 25 Distinguished Wings of the Raven 35 Famed
+| Name | Req | Renown |
+|---|---|---|
+| Artificer Bionics | 40 | Famed |
+| Astartes Omni-Tool | 25 | — |
+| Blood Chalice | 25 | Famed |
+| Blood of Heroes | 15 | — |
+| Death Mask | 20 | Respected |
+| Digital Housing | 35 | Famed |
+| Exsanguinator | 15 | — |
+| First Company Relic | 25 | Distinguished |
+| The Glorious Standard | 40 | Hero |
+| The Heart of Iron | 30 | Famed |
+| Pain Glove | 15 | Respected |
+| Promethean’s Blessing | 10 | — |
+| Recoil Baffling | 10 | — |
+| The Magnir Runes | 25 | Distinguished |
+| Standard of Fortitude | 40 | Famed |
+| Suppression Stabiliser | 10 | — |
+| Totem of Subetai | 15 | — |
+| Weapon Charm | 20 | Distinguished |
+| Winged Jump Pack | 25 | Distinguished |
+| Wings of the Raven | 35 | Famed |
+
+Name Requisition Renown
 
 the Blood Chalice (as a Full Action) and restore himself to his full complement of wounds, removing any Fatigue, Damage, or Critical Damage he has taken (though not restoring lost limbs or other permanent injuries). Drinking of the Chalice is not without its cost, however, and every time a Battle-Brother does so he must spend a Fate Point. Only Sanguinary Priests are ever entrusted with a Blood Chalice.
 

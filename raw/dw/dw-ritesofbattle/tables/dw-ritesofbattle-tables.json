@@ -1166,6 +1166,127 @@
    }
   },
   {
+   "page": 152,
+   "kind": "armour",
+   "title": "Table 3–7: Power Armour Marks",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Locations",
+    "AP",
+    "Wt",
+    "Notes"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Mk1 “Thunder” Armour",
+      "Locations": "All",
+      "AP": "4/6/8",
+      "Wt": "200–250 kg",
+      "Notes": "Enhanced Strength: +15 to +25; Auto-senses (Awareness): None; Osmotic Gill Life Sustainer: None; Pain Suppressant doses: None; Vox Link: None; Magnetised Boot Soles: None; Nutrient Recycling (time per test): None; Recoil Suppression: None; Manual Dexterity: –15; Rolls on History Tables: N/A"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Mk2 “Crusade” Armour",
+      "Locations": "All",
+      "AP": "7/9",
+      "Wt": "280 kg",
+      "Notes": "Enhanced Strength: +25; Auto-senses (Awareness): +5; Osmotic Gill Life Sustainer: Yes; Pain Suppressant doses: 6; Vox Link: Yes; Magnetised Boot Soles: Yes; Nutrient Recycling (time per test): 1 week; Recoil Suppression: Yes; Manual Dexterity: –20; Rolls on History Tables: N/A"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Mk3 “Iron” Armour",
+      "Locations": "All",
+      "AP": "9(6)/10(6)",
+      "Wt": "300 kg",
+      "Notes": "Enhanced Strength: +25; Auto-senses (Awareness): +5; Osmotic Gill Life Sustainer: Yes; Pain Suppressant doses: 8; Vox Link: Yes; Magnetised Boot Soles: Yes; Nutrient Recycling (time per test): 1 week; Recoil Suppression: Yes; Manual Dexterity: –20; Rolls on History Tables: N/A"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Mk4 “Maximus” Armour",
+      "Locations": "All",
+      "AP": "7/9",
+      "Wt": "220 kg",
+      "Notes": "Enhanced Strength: +20; Auto-senses (Awareness): +10; Osmotic Gill Life Sustainer: Yes; Pain Suppressant doses: 6; Vox Link: Yes; Magnetised Boot Soles: Yes; Nutrient Recycling (time per test): 2 weeks; Recoil Suppression: Yes; Manual Dexterity: –10; Rolls on History Tables: 3"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Mk5 “Heresy” Armour",
+      "Locations": "All",
+      "AP": "8/9",
+      "Wt": "200 kg",
+      "Notes": "Enhanced Strength: +20; Auto-senses (Awareness): +5; Osmotic Gill Life Sustainer: Yes; Pain Suppressant doses: 6; Vox Link: Yes; Magnetised Boot Soles: Yes; Nutrient Recycling (time per test): 2 weeks; Recoil Suppression: Yes; Manual Dexterity: –10; Rolls on History Tables: 2"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Mk6 “Corvus” Armour",
+      "Locations": "All",
+      "AP": "8/9",
+      "Wt": "170 kg",
+      "Notes": "Enhanced Strength: +20; Auto-senses (Awareness): +15; Osmotic Gill Life Sustainer: Yes; Pain Suppressant doses: 6; Vox Link: Yes; Magnetised Boot Soles: Yes; Nutrient Recycling (time per test): 2 weeks; Recoil Suppression: Yes; Manual Dexterity: –10; Rolls on History Tables: 2"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Mk7 “Aquila” Armour",
+      "Locations": "All",
+      "AP": "8/10",
+      "Wt": "180 kg",
+      "Notes": "Enhanced Strength: +20; Auto-senses (Awareness): +10; Osmotic Gill Life Sustainer: Yes; Pain Suppressant doses: 6; Vox Link: Yes; Magnetised Boot Soles: Yes; Nutrient Recycling (time per test): 2 weeks; Recoil Suppression: Yes; Manual Dexterity: –10; Rolls on History Tables: 1"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Mk8 “Errant” Armour",
+      "Locations": "All",
+      "AP": "8/11",
+      "Wt": "190 kg",
+      "Notes": "Enhanced Strength: +20; Auto-senses (Awareness): +10; Osmotic Gill Life Sustainer: Yes; Pain Suppressant doses: 6; Vox Link: Yes; Magnetised Boot Soles: Yes; Nutrient Recycling (time per test): 2 weeks; Recoil Suppression: Yes; Manual Dexterity: –10; Rolls on History Tables: 1"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": [
+    "† Mk3: much stronger at the front than the back; attacks from the wearer’s rear use the lower AP value of 6.",
+    "† Mk1: a general type rather than a specific pattern, so actual examples vary. The leg armour is not an integral part of the suit and may be missing, in which case the AP for legs is 0. A full suit provides 4 AP on the legs, 6 AP to the arms and head, and 8 to the body. Weight and Strength bonus vary by suit.",
+    "† Mk1 Armour is not designed to function with a Space Marine’s Black Carapace: enemies receive normal modifiers to attack a Hulking target.",
+    "† Most suits of Mk2 Armour have magnetised boot soles as a permanent feature; only later models can switch them on and off."
+   ],
+   "zone": {
+    "x0": 39.8,
+    "x1": 496.8,
+    "baselines": [
+     53.5,
+     69.5,
+     81.5,
+     93.5,
+     105.5,
+     111.0,
+     129.0,
+     141.0,
+     146.5,
+     164.5,
+     176.5,
+     189.0,
+     201.5,
+     213.5
+    ]
+   }
+  },
+  {
    "page": 159,
    "header": [
     "Name",

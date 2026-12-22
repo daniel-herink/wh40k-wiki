@@ -27,6 +27,7 @@ sources:
   - "dh2/dh2-enemies-without"
   - "dw/dw-corerulebook"
   - "dw/dw-emperorschosen"
+  - "dw/dw-firstfounding"
   - "dw/dw-honourthechapter"
   - "dw/dw-outerreach"
   - "dw/dw-ritesofbattle"
@@ -57,10 +58,12 @@ sources:
 | [Anti-Tank Shell](#anti-tank-shell) | OW |
 | [Arco-Flagellant](#arco-flagellant) | DH1 |
 | [Argent Guide](#argent-guide) | DW |
+| [Artificer Bionics](#artificer-bionics) | DW |
 | [Ashen Skull](#ashen-skull) | RT |
 | [Astartes Harness](#astartes-harness) | DW |
 | [Astartes Jump Pack](#astartes-jump-pack) | DW |
 | [Astartes Magboots](#astartes-magboots) | DW |
+| [Astartes Omni-Tool](#astartes-omni-tool) | DW |
 | [Astartes Psychic Hood](#astartes-psychic-hood) | DW |
 | [Augury Malifica](#augury-malifica) | DW |
 | [Auto-Ledger](#auto-ledger) | RT |
@@ -86,7 +89,9 @@ sources:
 | [Blessing A Ranged Weapon](#blessing-a-ranged-weapon) | DH1 |
 | [Blessing An Individual](#blessing-an-individual) | DH1 |
 | [Blessing An Undertaking](#blessing-an-undertaking) | DH1 |
+| [Blood Chalice](#blood-chalice) | DW |
 | [Blood of Decatru](#blood-of-decatru) | DW |
+| [Blood of Heroes](#blood-of-heroes) | DW |
 | [Bloodskull Pendant](#bloodskull-pendant) | BC |
 | [Blurshield](#blurshield) | RT |
 | [Boarding Armour](#boarding-armour) | DH1 |
@@ -132,11 +137,13 @@ sources:
 | [Crystal Stack Treatise ZX-129](#crystal-stack-treatise-zx-129) | DW |
 | [Cyber-Creature Upgrade](#cyber-creature-upgrade) | DH1 |
 | [Daily Prayers](#daily-prayers) | DH1 |
+| [Death Mask](#death-mask) | DW |
 | [Death Oath of the Fifteen](#death-oath-of-the-fifteen) | DW |
 | [Death's Grasp](#deaths-grasp) | BC |
 | [Decryption Cogitator](#decryption-cogitator) | RT |
 | [Deluvial Tincture (dose)](#deluvial-tincture-dose) | DH1 |
 | [Digesta Emporia Calixia](#digesta-emporia-calixia) | RT |
+| [Digital Housing](#digital-housing) | DW |
 | [Dilation Field](#dilation-field) | DW |
 | [Diomedes' Grace](#diomedes-grace) | DW |
 | [Distilled Petals (dose)](#distilled-petals-dose) | DH1 |
@@ -159,11 +166,13 @@ sources:
 | [Excruciator](#excruciator) | DH1, RT |
 | [Exploration Mechadendrite](#exploration-mechadendrite) | RT |
 | [Explosive Arrows](#explosive-arrows) | BC |
+| [Exsanguinator](#exsanguinator) | DW |
 | [Fearless](#fearless) | DH1 |
 | [Feral Healer's Kit](#feral-healers-kit) | DH1 |
 | [Festering Shroud](#festering-shroud) | BC |
 | [Fetish Pouch](#fetish-pouch) | RT |
 | [Feudal Healer's Kit](#feudal-healers-kit) | DH1 |
+| [First Company Relic](#first-company-relic) | DW |
 | [Flare Shield](#flare-shield) | DH2 |
 | [Fra'al Glass Knife](#fraal-glass-knife) | DH1 |
 | [Frostheart's Brass Tears](#frosthearts-brass-tears) | DW |
@@ -257,6 +266,7 @@ sources:
 | [Nurgle's Breath](#nurgles-breath) | BC |
 | [Opus Machina](#opus-machina) | DH1 |
 | [Orphean Key](#orphean-key) | DW |
+| [Pain Glove](#pain-glove) | DW |
 | [Parasite Doll](#parasite-doll) | DH1 |
 | [Parasite Removal](#parasite-removal) | DH1 |
 | [Pendant of Slaanesh](#pendant-of-slaanesh) | BC |
@@ -274,6 +284,7 @@ sources:
 | [Powder Bomb](#powder-bomb) | DH1 |
 | [Praetorian](#praetorian) | DH1 |
 | [Privacy Field](#privacy-field) | DH1 |
+| [Promethean's Blessing](#prometheans-blessing) | DW |
 | [Protean Laurel](#protean-laurel) | DW |
 | [Provenanced Curio](#provenanced-curio) | DH1 |
 | [Psyber-Creature Upgrade](#psyber-creature-upgrade) | DH1 |
@@ -338,6 +349,7 @@ sources:
 | [Spirit Stone](#spirit-stone) | RT |
 | [Spoor Targeter](#spoor-targeter) | DH1, OW |
 | [Stalker Bolt Rounds](#stalker-bolt-rounds) | BC |
+| [Standard of Fortitude](#standard-of-fortitude) | DW |
 | [Stasis Cage](#stasis-cage) | DH2 |
 | [Stink Bomb](#stink-bomb) | DH1 |
 | [Stone God of Rheelas](#stone-god-of-rheelas) | DW |
@@ -347,6 +359,7 @@ sources:
 | [Subrique-Pattern “Bloodhound” Cyber-mastiff](#subrique-pattern-bloodhound-cyber-mastiff) | DH1 |
 | [Subrique-Pattern “Bullpup” Cyber-mastiff](#subrique-pattern-bullpup-cyber-mastiff) | DH1 |
 | [Sulla's Unkindness](#sullas-unkindness) | DW |
+| [Suppression Stabiliser](#suppression-stabiliser) | DW |
 | [Syckle Oil](#syckle-oil) | DH1 |
 | [Synford-pattern Rapid Deployment Shelter](#synford-pattern-rapid-deployment-shelter) | RT |
 | [Syrshin Singularity Rounds](#syrshin-singularity-rounds) | DW |
@@ -361,9 +374,12 @@ sources:
 | [The Contriver's Signet](#the-contrivers-signet) | RT |
 | [The Emperor's Tarot](#the-emperors-tarot) | RT |
 | [The Folio Languor](#the-folio-languor) | RT |
+| [The Glorious Standard](#the-glorious-standard) | DW |
 | [The Halo of the Devoted](#the-halo-of-the-devoted) | RT |
+| [The Heart of Iron](#the-heart-of-iron) | DW |
 | [The Imperial Infantryman's Uplifting Primer](#the-imperial-infantrymans-uplifting-primer) | DH1 |
 | [The Levin Shield](#the-levin-shield) | DW |
+| [The Magnir Runes](#the-magnir-runes) | DW |
 | [The Mask of the Watcher](#the-mask-of-the-watcher) | DW |
 | [The Pleician Tome](#the-pleician-tome) | DW |
 | [The Tears of the Dragon](#the-tears-of-the-dragon) | DH1 |
@@ -372,6 +388,7 @@ sources:
 | [Tool Kit](#tool-kit) | DH1 |
 | [Torpor (Drug)](#torpor-drug) | DH1 |
 | [Totem](#totem) | RT |
+| [Totem of Subetai](#totem-of-subetai) | DW |
 | [Tox Rounds](#tox-rounds) | DH2, BC |
 | [Tracking Device](#tracking-device) | DH1 |
 | [Trophy Maker](#trophy-maker) | DH1 |
@@ -399,10 +416,13 @@ sources:
 | [Wall Eater](#wall-eater) | DH1 |
 | [Warp Amulet](#warp-amulet) | DH1 |
 | [Warp Jump Pack](#warp-jump-pack) | RT |
+| [Weapon Charm](#weapon-charm) | DW |
 | [Weapon Maintenance Kit](#weapon-maintenance-kit) | DH1 |
 | [Weapon/Gear Storage](#weapon-gear-storage) | DH1 |
 | [Whistle](#whistle) | DH1 |
+| [Winged Jump Pack](#winged-jump-pack) | DW |
 | [Wings of Saronath](#wings-of-saronath) | DW |
+| [Wings of the Raven](#wings-of-the-raven) | DW |
 | [Wings of Tyrannus](#wings-of-tyrannus) | DW |
 | [with Impellor](#with-impellor) | DH1 |
 | [Zamarkand Rose](#zamarkand-rose) | DH1 |
@@ -574,6 +594,18 @@ A rare psycho-crystalline lattice is woven throughout the faces of this set of d
 
 _Source: DW honourthechapter, p. 126 (described under “Argent Guide (Silver Skulls)”)_
 
+## Artificer Bionics
+
+| Source | Page | Req | Renown |
+|---|---|---|---|
+| DW firstfounding | 102 | 40 | Famed |
+
+### Description
+
+The Iron Hands are masters of bionics and often replace undamaged limbs with cybernetics to enhance themselves with greater strength, speed, or endurance. Artificer Bionics represents the height of this craft and the greatest examples of cybernetics available to the Imperium. Artificer Bionics is an upgrade for any kind of Exceptional Cybernetics (see Deathwatch page 176), increasing the bonus the bionic component provides by +10. Thus an Exceptional Bionic arm would provide +20 to Tech-Use and Strength Tests while a Cybernetic Sense would add +30 to rolls to resist attacks on that sense. In the case of Cybernetics which don’t provide bonuses, the Battle-Brother gains a +10 to Characteristic Tests when they directly relate to the use of the Cybernetic. (In addition to Iron Hands, any Battle-Brother who has taken the Deathwatch Forge Master Speciality from Rites of Battle may take Artificer Bionics.)
+
+_Source: DW firstfounding, p. 102 (described under “Artificer Bionics (Iron Hands)”)_
+
 ## Ashen Skull
 
 | Source | Page | Wt | Availability |
@@ -621,6 +653,18 @@ _Source: DW Core Rulebook, p. 172_
 Astartes power armour can be upgraded to contain strong electromagnets built into the boot soles, allowing the wearer to adhere to metallic surfaces such as exterior hull plating. These magnets may be activated or de-activated at the beginning of the wearer’s Turn. Magboots reduce Agility Bonus (recalculate Movement accordingly) by half when used, but otherwise allow normal movement in low- or zero- gravity areas provided there is a suitable surface to walk upon. Standalone versions of Magboots can be found outside the Adeptus Astartes.
 
 _Source: DW Core Rulebook, p. 172_
+
+## Astartes Omni-Tool
+
+| Source | Page | Req | Renown |
+|---|---|---|---|
+| DW firstfounding | 102 | 25 | — |
+
+### Description
+
+Through the Millennia the Forge Masters of Watch Fortress Erioch work to master and perfect the technology of the Deathwatch, often creating devices far superior to those used in the Imperium at large. This is the case with the Omni-Tool, an improved version of the ubiquitous Combi-Tool. For all intents and purposes, the Omni-Tool functions as a Combi- Tool, though it adds +20 to Tech-Use Skill Tests rather than +10. The Omni-Tool is also specifically designed to repair bionics and servitors and, as a Full Action, a Battle-Brother may remove 1d5 Damage from a servitor provided it has at least 1 Wound remaining.
+
+_Source: DW firstfounding, p. 102 (described under “Astartes Omni-tool (Deathwatch)”)_
 
 ## Astartes Psychic Hood
 
@@ -940,6 +984,18 @@ A group blessing, this sees the participants led in a group prayer followed by a
 
 _Source: DH1 Blood of Martyrs, p. 127_
 
+## Blood Chalice
+
+| Source | Page | Req | Renown |
+|---|---|---|---|
+| DW firstfounding | 102 | 25 | Famed |
+
+### Description
+
+Presented to the Chapter long ago by its Primarch, the first Blood Chalices were said to have contained the very essence of Sanguinius himself. Lost through war and catastrophe over the centuries, only a handful of Blood Chalices now remain; they are only entrusted to the most faithful and deserving members of the Chapter. A Battle-Brother may drink from
+
+_Source: DW firstfounding, p. 102 (described under “Blood Chalice (Blood Angels)”)_
+
 ## Blood of Decatru
 
 | Source | Page | Wt | Req | Renown |
@@ -951,6 +1007,18 @@ _Source: DH1 Blood of Martyrs, p. 127_
 In common with many Battle-Brothers of the Blood Angels and their Successors, Brother Decatru maintained a constant watch upon the purity of his own blood. This he did in order to ensure that the ancient curse of the line of Sanguinius was held at bay, and it was his own, private torment, which he suffered in noble silence. Brother Decatru was in the habit of collecting the blood exsanguinated from his body during the long hours he spent in his sanguinary casket, and storing small samples in glass pendants wrought into the form of styled blood drops. Such items are common amongst the Blood Angels and are often worn as charms or tokens, a constant reminder of the sacrifice the Blood Angels Primarch made at the height of the Siege of Terra. Because he served at Watch Fortress Erioch for so long, Brother Decatru left behind dozens of these pendants. After his death, Watch Commander Mordigael, himself a warrior of the Blood Angels Chapter, ordered the pendants to be gathered up and placed within a sealed casket deep in the Catacombs. Since that time, the Master of the Vigil himself has taken responsibility for these relics, and it is by his hand alone that any are withdrawn and granted to a Battle-Brother who has truly earned the right to wear a pendant of Decatru.
 
 _Source: DW emperorschosen, p. 72 (described under “the Blood of Decatru”)_
+
+## Blood of Heroes
+
+| Source | Page | Req | Renown |
+|---|---|---|---|
+| DW firstfounding | 102 | 15 | — |
+
+### Description
+
+It was during the first battles of the Greyhell front against the accursed Tau that the Blood of Heroes was created. The Chapter records that a single Blood Angel, outnumbered and alone, stood against an entire cadre of alien warriors, blessed by a single drop of blood from each of his fallen brothers gathered in a vial and held close to his chest. The Battle-Brother claimed his brothers spoke to him through their blood and strengthened his will to survive against his foes. After testing the truth of the Battle-Brother’s tale, the Chapter’s Chaplains declared the gathered blood a relic of the Reach and a reminder of the duty all Blood Angels owe to the Crusade. If a Battle-Brother carries the Blood of Heroes into battle, he will feel the presence of the essence of the fallen warriors it holds. The Battle-Brother adds 1d5 Cohesion to the group, whether he is the leader or not, and once during the Mission may enter Squad Mode as a Free Action without the need to make a test.
+
+_Source: DW firstfounding, p. 102 (described under “Blood of Heroes (Blood Angels)”)_
 
 ## Bloodskull Pendant
 
@@ -1505,6 +1573,18 @@ Another civilian relief item, these parchments can be airdropped into cities or 
 
 _Source: DH1 The Inquisitor's Handbook, p. 184_
 
+## Death Mask
+
+| Source | Page | Req | Renown |
+|---|---|---|---|
+| DW firstfounding | 102 | 20 | Respected |
+
+### Description
+
+Fashioned from the likenesses of the fallen, Blood Angel heroes wear Death Masks both to honour the dead and strike terror into their foes. There can be no denying their power when one sees the coruscating golden energy arching across the mask’s surface and the baleful light shining from its eyes. A Battle- Brother wearing a Death Mask gains a Fear Rating of 1. This Fear Rating is cumulative with the Fear Rating gained for other sources such as psychic powers or wargear (i.e. Winged Jump Pack). A Death Mask is worn over a Battle-Brother power armour helmet and provides no additional protection.
+
+_Source: DW firstfounding, p. 102 (described under “death Mask (blood angels)”)_
+
 ## Death Oath of the Fifteen
 
 | Source | Page | Wt | Req | Renown |
@@ -1564,6 +1644,18 @@ _Source: DH1 Disciples of The Dark Gods, p. 74 (described under “Deluvial Tinc
 Within the Koronus Expanse, the laws of the Imperium are rarely applied and trade is usually conducted at the barrel of a gun. However, there are times when Rogue Traders find it more practical to resort to legal agreements and contracts to conduct business. While the complex trade laws of the Imperium are a dizzying assortment of edicts, commercial decrees, magisterial precedents, and ancient compacts too voluminous to be contained even within the greatest libraries of the galaxy, the laws and regulations most commonly applied to commerce within the Calixis Sector are compiled in a tome known as the Digesta Emporia Calixia. The Digesta contains several thousand legal rulings and opinions from hundreds of influential jurists, scholars, and magisters pertaining to trade in the Calixis Sector, so ensconced in tradition and precedent that they carry the weight of law. While not all of the information it provides reflects the mercurial conditions of trade in the Koronus Expanse, it can still provide an Explorer with a valuable point of reference in negotiations. A character with access to the Digesta gains a +10 bonus to Commerce Tests. Further, a character in possession of the Digesta may spend a Fate Point to automatically pass any Scrutiny Test he makes during a financial negotiation with 1d5 Degrees of Success.
 
 _Source: RT faithandcoin, p. 99_
+
+## Digital Housing
+
+| Source | Page | Req | Renown |
+|---|---|---|---|
+| DW firstfounding | 102 | 35 | Famed |
+
+### Description
+
+Unlike limbs of flesh and blood, bionic attachments can often be modified, changed, or altered prior to battle simply by removing a few bolts. Originally used by Forge Master Greyweaver when he waded into combat, Digital Housing is an upgrade for a bionic arm which allows the user to incorporate an Astartes Digital Weapon into his cybernetic limb. Those Iron Hands that make a name for themselves at Watch Fortress Erioch have a chance to acquire one of the few Digital Housings that have been crafted by the Forge Master in his time in service to the Deathwatch. Before each mission, the Battle-Brother with the Digital Housing can then choose to have his arm fitted with either a Digital Flamer, Digital Laser, or Digital Melta weapon (see Deathwatch page 153). The weapon follows all the normal rules for firing ranged weapons (though as it is part of the bionic arm it cannot be dropped) and the Battle-Brother cannot use his arm for any other task when firing it.
+
+_Source: DW firstfounding, p. 103 (described under “Digital Housing (Iron Hands)”)_
 
 ## Dilation Field
 
@@ -1869,6 +1961,18 @@ Explosive arrows and quarrels might be crudely tipped with shells or treated wit
 
 _Source: BC Core Rulebook, p. 173_
 
+## Exsanguinator
+
+| Source | Page | Req | Renown |
+|---|---|---|---|
+| DW firstfounding | 102 | 15 | — |
+
+### Description
+
+Used by Sanguinary Priests to harvest the gene-seed of fallen comrades, the Exsanguinator is both a sophisticated medical device and close quarters weapon. When a Battle-Brother falls in combat, it is the duty of the Sanguinary Priests to either restore him or safeguard his genetic heritage for future Battle-Brothers, storing it away in the Exsanguinator. An Exsanguinator counts as a Narthecium (see Deathwatch page 173) in all respects. Additionally, in any Mission in which it is used to harvest the gene-seed of a fallen Blood Angel, the Battle-Brother receives bonus +5 Renown. Exsanguinators also count as Astartes combat knives in combat.
+
+_Source: DW firstfounding, p. 103 (described under “Exsanguinator (Blood Angels)”)_
+
 ## Fearless
 
 | Source | Page | Cost | Availability |
@@ -1926,6 +2030,18 @@ _Source: RT intothestorm, p. 147_
 On feudal worlds, there is usually a modicum of medical theory and surgical techniques, often taught by secretive guilds or academic schools. Occasionally there are folk practitioners using ancient wisdom and common sense, however, most of these are usually burnt as witches. A typical healer’s kit would contains the following items: leeches to staunch bleeding, needle and thread to close wounds, alchemical tincture to numb pain, cloth bandages, splints and plaster, metal scalpel, probes, clamps and pliers, saw for amputations and a stout leather apron to stop the stains.
 
 _Source: DH1 The Inquisitor's Handbook, p. 104_
+
+## First Company Relic
+
+| Source | Page | Req | Renown |
+|---|---|---|---|
+| DW firstfounding | 102 | 25 | Distinguished |
+
+### Description
+
+When the Ultramarines lost their First Company during the defence of Macragge against Hive Fleet Behemoth, it was a terrible blow to the Chapter and it took them many years to fully recover. Watch Captain Prascus of the Jericho Reach is known for carrying around a small, rent piece of armour from their last stand. He claims that the memory of his Battle-Brothers’ sacrifice emboldens him in combat. Inspired by Prascus’ devotion, many Ultramarines serving in the Jericho Reach have begun carrying such tokens. A Battle-Brother bearing a First Company Relic gains the Fearless Talent. Such relics
+
+_Source: DW firstfounding, p. 103 (described under “First Company Relic (Ultramarines)”)_
 
 ## Flare Shield
 
@@ -3249,6 +3365,18 @@ The tech-lore of the Praetors of Orpheus is justly renowned, both for secrets sh
 
 _Source: DW honourthechapter, p. 131 (described under “Orphean Key (Praetors of Orpheus)”)_
 
+## Pain Glove
+
+| Source | Page | Req | Renown |
+|---|---|---|---|
+| DW firstfounding | 102 | 15 | Respected |
+
+### Description
+
+A tool of both torture and penitence, the Pain Glove is a cage of ancient technology and cunning design that the Imperial Fists have used for centuries to test their strength, punish the unworthy, and cleanse themselves. Unlike other kinds of wargear, the Pain Glove can only be used after a mission is over (in the downtime between missions), though it must still be acquired using the requisition for the mission. After a mission, the Battle-Brother can enter the Pain Glove to cleanse himself and reaffirm his faith in the Emperor and the Chapter. When the player spends experience points to buy off Insanity or Corruption (see Deathwatch page 282) he will lose an additional 1d5 Insanity Points and 1 Corruption Point with the aid of the Pain Glove.
+
+_Source: DW firstfounding, p. 103 (described under “Pain Glove (Imperial Fists)”)_
+
 ## Parasite Doll
 
 | Source | Page | Cost | Availability |
@@ -3461,6 +3589,18 @@ _Source: DH1 The Inquisitor's Handbook, p. 142 (described under “Praetorian Ba
 In the worlds of shadow operations, commerce negotiations, and Inquisition business, it is often desirable to ensure that one’s conversations cannot be overheard. Establishments that cater to an elite clientele who wish to remain anonymous will sometimes include a field generator of this type around select tables. It is briefcase-sized device that projects a field up to 5 metres in radius. From the opposite side, the field has the same visual effect as looking through heavily frosted glass: shapes might be distinguishable, but very little else. The field is completely impervious to sound, vox-, and pict-casting of any sort.
 
 _Source: DH1 The Radical's Handbook, p. 158_
+
+## Promethean's Blessing
+
+| Source | Page | Req | Renown |
+|---|---|---|---|
+| DW firstfounding | 102 | 10 | — |
+
+### Description
+
+Chain and power weapons are often deadly enough, especially in the hands of the Astartes, but Chapters sometimes modify these weapons to enhance their already impressive effects. One such modified device is known as Promethean’s Blessing. Gifted to the armoury of Watch Fortress Erioch in a forgotten age, this device is an inverse heat sink, which uses the excess power generated by the motor of a chain blade or the charge core of a power weapon to project flame along its edge. This has little extra effect on the weapon’s damage (a few flames are only a distraction when adamantine teeth are tearing open your flesh), but does have a chance of setting the target on fire, just as if the weapon had the Flame Special Quality. Promethean’s Blessing is a weapon upgrade which can be applied to any chain or power melee weapon.
+
+_Source: DW firstfounding, p. 104 (described under “Promethean’s Blessing (Salamanders)”)_
 
 ## Protean Laurel
 
@@ -4269,6 +4409,18 @@ Designed for sniping these rounds make a bolt weapon almost completely silent as
 
 _Source: BC Core Rulebook, p. 174_
 
+## Standard of Fortitude
+
+| Source | Page | Req | Renown |
+|---|---|---|---|
+| DW firstfounding | 102 | 40 | Famed |
+
+### Description
+
+The Dark Angels, like many of the Space Marine Chapters, have sacred standards which they carry into battle in times of need to bolster the fighting strength of their men. The Standard of Fortitude is one such banner—emblazoned with the icons of the Chapter and stained with the blood of heroes, it has a profound effect on all who view it. In combat, any Battle-Brother who can draw line of sight to the Standard of Fortitude becomes completely immune to the effects of Fear. The standard also boosts their endurance and, while in its presence, Battle-Brothers do not suffer the effects of Fatigue and ignore any Fatigue gain they might suffer.
+
+_Source: DW firstfounding, p. 104 (described under “Standard of Fortitude (Dark Angels)”)_
+
 ## Stasis Cage
 
 | Source | Page | Wt | Availability |
@@ -4383,6 +4535,18 @@ _Source: DH1 Book of Judgement, p. 74_
 The origin and pattern of this highly advanced signum array is unknown, but records list it with a long and glorious history since it arrived on Watch-Fortress Erioch with Brother-Sergeant Sulla of the Knights of the Raven. By virtue of the advanced fire-coordination capabilities granted by the signum, Sulla’s Kill-team was able to slay a heretic army on the fringes of the Hadex Anomaly, though the army numbered in the thousands, and the Kill-team was running short of ammunition. Sulla’s Unkindness is an Astartes signum. All members of the Kill-team in Squad Mode and in support range of the bearer count as having signum links thanks to its advanced tac-net. When a Space Marine benefiting from this effect attacks a Horde, he does bonus Magnitude damage equal to the number of members of his Kill-team in support range who fired on the Horde since his last turn. "$$
 
 _Source: DW honourthechapter, p. 134 (described under “Sulla’s Unkindness (Knights of the Raven)”)_
+
+## Suppression Stabiliser
+
+| Source | Page | Req | Renown |
+|---|---|---|---|
+| DW firstfounding | 102 | 10 | — |
+
+### Description
+
+Developed by Forge Master Greyweaver and used by the Deathwatch in the Jericho Reach, the Suppression Stabiliser is used on rapid fire bolt weapons to reduce muzzle climb and make tighter shot groupings. A Suppression Stabiliser is a weapon upgrade that can be used with Boltguns and Heavy Bolters. When determining hit locations for semi and full auto bursts using
+
+_Source: DW firstfounding, p. 104 (described under “Suppression Stabiliser (Deathwatch)”)_
 
 ## Syckle Oil
 
@@ -4573,6 +4737,18 @@ Though she would eventually succumb to the most fearsome of the diseases she res
 
 _Source: RT faithandcoin, p. 107_
 
+## The Glorious Standard
+
+| Source | Page | Req | Renown |
+|---|---|---|---|
+| DW firstfounding | 102 | 40 | Hero |
+
+### Description
+
+The Adeptus Astartes have a history of many proud and glorious victories; they stand for the might of the Emperor and His triumph over His foes. The Glorious Standard recounts this legacy in a complex pattern of images and heraldry, from the carnage and fire of the Horus Heresy through the first clashes with the Tyranids to their current exploits, such as supporting the Achilus Crusade. A Battle-Brother that carries the Glorious Standard becomes a rally point for the Astartes, infusing them with the righteousness of the Emperor. While it is held aloft, any Battle-Brother which can draw line of sight to the Glorious Standard may enter Squad Mode as a Free Action without a test. Furthermore they gain a +10 on all Willpower Tests.
+
+_Source: DW firstfounding, p. 103 (described under “the Glorious Standard (Deathwatch)”)_
+
 ## The Halo of the Devoted
 
 | Source | Page | Wt | Availability |
@@ -4584,6 +4760,18 @@ _Source: RT faithandcoin, p. 107_
 Legends of Keefe’s journeys throughout the Koronus Expanse describe how Keefe’s devotion to the spreading the Imperial Creed was such that true followers could actually see a visible halo flicker into being over his head whenever he found himself in danger. Supposedly, this halo provided him the Emperor’s protection during his darkest hours, driving away bullets, blades, and even the baleful fire of tainted psykers. In truth, the phenomena thought to be Keefe’s halo was another piece of archeotechnology that he discovered shortly after beginning his investigations into St. Cognatius. The device appears to respond to its bearer’s distress, and provides its protection only in the most dire of circumstances. Only further fuelling his beliefs in the benefits of studying the Saint and discovering his tomb, Keefe named the device “The Halo of the Devoted” and came to rely upon the protection that it offered, perhaps too much given the mysterious circumstances surrounding his death. It too has come to rest in the monastery on Foulstone, though given the underwhelming appearance of the device and the monk’s considerable resistance to anyone attempting to use Keefe’s artefacts without their permission, it is unknown whether this is the original Halo. A simple silver chain worn around the neck, the Halo of the Devoted is an extraordinarily powerful protective force field. The Halo of the Devoted is a Best Craftsmanship Force Field with a Protection Rating of 65 (see page 90). However, the Halo is not always active, and must be selectively powered on by the wearer to take effect. To engage it, the Explorer wearing the Halo must spend a Fate Point and intone a prayer to the Emperor for protection. Doing so activates the Halo for 1d10+5 Rounds, and causes his head to glow with a soft radiance for as long as the Force Field is active.
 
 _Source: RT faithandcoin, p. 105_
+
+## The Heart of Iron
+
+| Source | Page | Req | Renown |
+|---|---|---|---|
+| DW firstfounding | 102 | 30 | Famed |
+
+### Description
+
+A relic of the Dark Age of Technology, the Heart of Iron is a bionic of a kind unknown outside the vaults of the Iron Hands. Worn under armour, it looks not unlike a mechanical spider wrapped around a Battle-Brother’s chest, where it links to his organs via monofilament tendrils and maintains his life (keeping his twin hearts beating) despite even the most terrible of injuries. A Battle-Brother that bonds with the Heart of Iron gains the Regeneration (5) Trait and becomes immune to the effects of Fatigue. The heart comes at a cost however; if it is worn for lengthy periods it slowly drains a Battle-Brother’s vitality even as it strives to keep his organs functioning. If the heart is worn for more than a single mission, the Battle-Brother suffers 1d10+5 temporary damage to his Toughness, with each further mission inflicting another 1d10+5 temporary Toughness damage. If it is not removed and the Battle- Brother’s Toughness is reduced to 0 or less he will die.
+
+_Source: DW firstfounding, p. 103 (described under “the Heart of Iron (Iron Hands)”)_
 
 ## The Imperial Infantryman's Uplifting Primer
 
@@ -4608,6 +4796,18 @@ _Source: DH1 The Inquisitor's Handbook, p. 183_
 The Storm Wardens Chapter Master, Lorgath Maclir, once wielded the Levin Shield. It is said he passed it to the Deathwatch in payment of an honour debt to Watch Captain Mordigael. This storm shield adjusts to the bearer’s bio-electric signature and uses his body as part of the circuit to generate its powerful energy field. The crackling nimbus protects the wielder while electrifying his foes. The Shield’s kinetic repercussion plating also unleashes thunderous fury when struck. This Force Field has a Protection Rating of 55 and an Overload number of 1, and causes 1d10+4 Energy Damage each Round to all creatures in melee with the wielder, ignoring armour. If the Storm Warden successfully Parries with the Levin Shield, the attacker must immediately make a Toughness Test at –10 per degree of success by which the Parry succeeded, or be Stunned for 1 Round. As a storm shield, it also provides +4 AP to the Body and the Arm carrying it and reduces the time necessary for a Guarded Attack to a Half Action.
 
 _Source: DW Core Rulebook, p. 169 (described under “Levin Shield (Storm Wardens)”)_
+
+## The Magnir Runes
+
+| Source | Page | Req | Renown |
+|---|---|---|---|
+| DW firstfounding | 102 | 25 | Distinguished |
+
+### Description
+
+Battle-Brother Magnir was a Space Wolf Rune Priest that served in the Jericho Reach Deathwatch in centuries past. To this day stories of his accomplishments are told amongst the Battle-Brothers of the Reach. These legends speak of his ability to peer into the future, using his knowledge to guide his Kill-team to victory. The only thing that remains of Magnir are small stones inscribed with the signature runes of a Space Wolf Rune Priest. To most Battle-Brothers these are no more than a few rocks, but when in the hands of a Rune Priest they are a potent tool. Only a Rune Priest (Space Wolves Librarian) can use The Magnir Runes, and he must use them just before embarking on a mission during the mission preparation period. The Rune Priest can then choose one of three benefits from reading the stones which will apply for the mission: • Choose one of the mission objectives and add 3d10 Kill Markers to its completion. • Choose one of the members of the Kill-team (not including the Rune Priest); once during the course of the mission that Battle-Brother may recover all expended Fate Points (though not Fate Points which have been burnt). • Once during the course of the mission, the Kill-team may restore 1d10+3 Cohesion Points.
+
+_Source: DW firstfounding, p. 104 (described under “The Magnir Runes (Space Wolves)”)_
 
 ## The Mask of the Watcher
 
@@ -4699,7 +4899,21 @@ _Source: DH1 The Inquisitor's Handbook, p. 195 (described under “Torpor”)_
 
 ### Description
 
-_No description in source._
+The kroothawk is a revered creature for the Kroot of Pech, and its image is often worked into items of great cultural or spiritual significance. Many Kroot Shapers carry unique totems into battle, believing that they carry a special blessing that invokes the kroothawk’s protection. A Shaper who carries a Kroothawk Totem gains the benefits of an additional Fate Point. However, this bonus Fate Point may only be spent, it may not be burnt for any reason.
+
+_Source: RT intothestorm, p. 147_
+
+## Totem of Subetai
+
+| Source | Page | Req | Renown |
+|---|---|---|---|
+| DW firstfounding | 102 | 15 | — |
+
+### Description
+
+The Stormseers are the Librarians of the White Scars – powerful figures within the Chapter which advise its commanders and keep its lore. Across the Jericho Reach, many Stormseers are held in veneration for their heroic acts and the vaults of Watch Fortress Erioch are filled with artefacts from countless Stormseers that have served the Deathwatch in aeons past. One such artefact is the Totem of Subetai—a long staff adorned with a beast skull and a knot of course hair. No records still remain of Subetai or his accomplishments, but his staff has served other Stormseers through the millennia. The staff helps Stormseers in focusing their powers, channelling ancient spirits and casting their auguries for the great khans. A Stormseer carrying the Totem of Subetai gains a small measure of foresight and, whenever he suffers Perils of the Warp, he may adjust the roll by up to 10 (either up or down) after the dice have been rolled. A Stormseer Totem can only be used by a White Scars Librarian.
+
+_Source: DW firstfounding, p. 104 (described under “Totem of Subetai (White Scars)”)_
 
 ## Tox Rounds
 
@@ -5047,6 +5261,18 @@ _Source: DH1 Disciples of The Dark Gods, p. 120_
 
 _No description in source._
 
+## Weapon Charm
+
+| Source | Page | Req | Renown |
+|---|---|---|---|
+| DW firstfounding | 102 | 20 | Distinguished |
+
+### Description
+
+Among the Deathwing, Battle-Brothers sometimes adorn their weapons with fetishes, bird feathers and charms, in respect for their ancient ancestors and the roots of their brotherhood. These fetishes seem to appease the machine spirits of their weapons and connect them to the Battle-Brother, making them as reliable and unrelenting as the Deathwing themselves. A Weapon Fetish is a weapon upgrade which can be applied to any weapon. A weapon with this upgrade will only ever jam on an unmodified roll of 00 and gains the Accurate Quality.
+
+_Source: DW firstfounding, p. 104 (described under “Weapon Charm (Dark Angels)”)_
+
 ## Weapon Maintenance Kit
 
 | Source | Page | Wt | Cost | Availability |
@@ -5083,6 +5309,18 @@ A surprisingly effective tool for alerting other members of your platoon of dang
 
 _Source: DH1 The Inquisitor's Handbook, p. 184_
 
+## Winged Jump Pack
+
+| Source | Page | Req | Renown |
+|---|---|---|---|
+| DW firstfounding | 102 | 25 | Distinguished |
+
+### Description
+
+Used almost exclusively by the Sanguinary Guard, the Winged Jump Packs of the Blood Angels are an inspiring sight to behold. Leaping down from above, it is as if the Battle- Brothers have taken flight on broad angelic wings like the avenging angels of legend, striking fear into their foes and bringing hope to their allies. Winged Jump Packs are treated as Astartes Jump Packs in all respects (see Deathwatch page 171). In addition, a Battle-Brother gains a Fear Rating of 1 when wearing a Winged Jump Pack. This Fear Rating is cumulative with the Fear Rating gained for other sources such as psychic powers or wargear (i.e. Death Mask). In addition, the inspiring effect of the sight of a Space Marine wearing a Winged Jump Pack grants the Battle-Brother a +10 to Command Skill Tests.
+
+_Source: DW firstfounding, p. 105 (described under “Winged Jump Pack (Blood Angels)”)_
+
 ## Wings of Saronath
 
 | Source | Page | Wt | Req | Renown |
@@ -5094,6 +5332,18 @@ _Source: DH1 The Inquisitor's Handbook, p. 184_
 Sanguinary Guard Saronath was a legendary figure within the Blood Angels, but he was laid low by unknown alien attackers on Baraspine, in the Adrantis Nebula. When he was found, his body was a dry husk, his golden armour shattered into thousands of fragments. Only his winged jump pack was salvageable, and was reverently repaired by the Chapter’s Techmarines and Articifers. The wings were gifted to the Deathwatch in exchange for a pledge to hunt down and exact vengeance upon Saronath’s killers. The Wings of Saronath follow the normal rules for Astartes Jump Packs, except that they triple normal movement instead of doubling it. In addition, they grant +20 to Command Tests and a +20 Fellowship bonus in any dealings with other Blood Angels Space Marines. Note that should the character discover a body in similar condition to that of Saronath’s, he will be duty bound to investigate to the best of his ability.
 
 _Source: DW ritesofbattle, p. 158 (described under “Wings of Saronath (Blood Angels)”)_
+
+## Wings of the Raven
+
+| Source | Page | Req | Renown |
+|---|---|---|---|
+| DW firstfounding | 102 | 35 | Famed |
+
+### Description
+
+The jump pack is an integral part of the Raven Guard doctrine and image. Over the centuries, the Chapter’s Techmarines have recovered and restored many variant and forgotten examples of the jump pack, among these is the relic known as the Wings of the Raven. With long, curved air intakes and oversized thrusters, this jet-black artefact is significantly more powerful than a standard jump pack. This relic has seen heavy use by several Raven Guard in the Canis Salient, its powerful thrust helping close the distance to the Tau’s deadly Fire Warriors. The relic counts as an Astartes Jump Pack (see Deathwatch page 171) with the exception that it triples base move when making short jumps and grants the Flyer (18) Trait when used on full power. It can also be used on full power for up to 10 minutes at a time before needing an equal amount of time to cool down.
+
+_Source: DW firstfounding, p. 105 (described under “Wings of the Raven (Raven Guard)”)_
 
 ## Wings of Tyrannus
 

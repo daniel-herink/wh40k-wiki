@@ -3,13 +3,14 @@ title: "Kroot Hunting Rifle"
 slug: kroot-hunting-rifle
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-22
 lines: [rt, dw]
 tags: [weapon, line-rt, line-dw]
 sources:
   - "rt/rt-taucharacterguide p29"
+  - "rt/rt-intothestorm p147"
   - "dw/dw-markofthexenos p11"
-class: ["Basic"]
+class: ["Basic", "\u2020"]
 ---
 
 # Kroot Hunting Rifle
@@ -19,6 +20,7 @@ class: ["Basic"]
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | RT taucharacterguide | 29 | Basic | 150m | S/–/– | 1d10+5 E | 3 | 8 | Full | Accurate | 4 kg | Extremely Rare |
+| RT intothestorm | 147 | † | † | † | † | † | † | † | † | † | † |
 | DW markofthexenos | 11 | Basic | 150m | S/–/– | 1d10+5 E | 3 | 8 | Full | Accurate | — | — |
 
 ## Description
@@ -26,3 +28,13 @@ class: ["Basic"]
 Tau innovation is not limited to weapony they, themselves invented. Recently the mercenary Kroot forces, long associated with the Tau Empire, have begun fielding rifles modified by their Tau allies. The Kroot hunting rifle employs modified ammunition and an improved firing mechanism, resulting in increased range and drastic reduction in noise when fired. Kroot forces using these weapons have employed them as sniper rifles, wielding them to eliminate key enemy personnel before launching a devastating assault.
 
 _Source: RT taucharacterguide, p. 29_
+
+### Rogue Trader
+
+A variant on the normal Kroot rifle, this weapon lacks the normal close combat attachments and is a single-shot breechloader. The Kroot hunting rifle uses the same charged pulse ammunition as the Kroot rifle, but it is far more accurate and performs admirably when sniping at long range.
+
+_Source: RT intothestorm, p. 147_
+
+## Table notes
+
+- † The rows of the Kroot Weapons table on p147 are blank in the source PDF except for one “6 kg / Near Unique”, with nothing to show which weapon it belongs to. (RT intothestorm, p. 147)

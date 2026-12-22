@@ -635,5 +635,122 @@
   "page": 132,
   "heading": "RE FRACTO R FIELD (MARS-PATTE RN )",
   "display": "Refractor Field (Mars-pattern)"
+ },
+ {
+  "slug": "dw-ritesofbattle",
+  "name": "Mk1 “Thunder” Armour",
+  "page": 150,
+  "heading": "MK1 “THUNDER” ARMOUR",
+  "also": [
+   [
+    150,
+    "This ancient style"
+   ],
+   [
+    150,
+    "To be in the presence"
+   ]
+  ]
+ },
+ {
+  "slug": "dw-ritesofbattle",
+  "name": "Mk2 “Crusade” Armour",
+  "page": 150,
+  "heading": "MK2 “CRUSADE” ARMOUR",
+  "also": [
+   [
+    150,
+    "Crusade Armour was not"
+   ]
+  ]
+ },
+ {
+  "slug": "dw-ritesofbattle",
+  "name": "Mk3 “Iron” Armour",
+  "page": 150,
+  "heading": "MK3 “IRON” ARMOUR",
+  "also": [
+   [
+    151,
+    "Iron Armour clanks"
+   ]
+  ]
+ },
+ {
+  "slug": "dw-ritesofbattle",
+  "name": "Mk4 “Maximus” Armour",
+  "page": 151,
+  "heading": "MK4 “MAXIMUS” ARMOUR",
+  "also": [
+   [
+    151,
+    "A Space Marine who wears"
+   ]
+  ]
+ },
+ {
+  "slug": "dw-ritesofbattle",
+  "name": "Mk5 “Heresy” Armour",
+  "page": 151,
+  "heading": "MK5 “HERESY” ARMOUR",
+  "also": [
+   [
+    151,
+    "Mk5 “Heresy” armour carries"
+   ]
+  ]
+ },
+ {
+  "slug": "dw-ritesofbattle",
+  "name": "Mk6 “Corvus” Armour",
+  "page": 151,
+  "heading": "MK6 “CORVUS” ARMOUR",
+  "also": [
+   [
+    151,
+    "Mk6 is the lightest"
+   ]
+  ]
+ },
+ {
+  "slug": "dw-ritesofbattle",
+  "name": "Mk7 “Aquila” Armour",
+  "page": 151,
+  "heading": "MK7 “AQUILA” ARMOUR",
+  "also": [
+   [
+    151,
+    "Mk7 “Aquila” Armour uses"
+   ]
+  ]
+ },
+ {
+  "slug": "dw-ritesofbattle",
+  "name": "Mk8 “Errant” Armour",
+  "page": 152,
+  "heading": "MK8 “ERRANT” ARMOUR",
+  "also": [
+   [
+    152,
+    "Mk8 armour features"
+   ]
+  ]
+ },
+ {
+  "slug": "rt-intothestorm",
+  "name": "Totem",
+  "page": 147,
+  "between": [
+   "The kroothawk is a revered",
+   " Kroot Ranged Weapons"
+  ],
+  "display": "Kroothawk Totem"
+ },
+ {
+  "slug": "dw-firstfounding",
+  "name": "The Magnir Runes",
+  "page": 104,
+  "heading": "the MagniR Runes (spaCe Wolves)",
+  "display": "The Magnir Runes (Space Wolves)"
  }
 ]

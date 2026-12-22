@@ -38,7 +38,7 @@ CHECKS = {
     "Clip": lambda v: re.fullmatch(r"\d+\s*(\(×\d+\))?\*?†*|—|–|-|--|∞|\*|†+|Special|N/A", v or ""),
     "Rld": lambda v: re.fullmatch(r"(\d+\s*)?(Full|Half|Free)(\s*\(each\))?†*|—|–|-|\*|†+|Special|N/A|\d/\d", v or "")
     or (v or "").replace("\xad", "") in ("—", "–"),
-    "AP": lambda v: re.fullmatch(r"\+?\d+(\s*/\s*\d+)*\s*(AP)?\*?†*(\s*\((\d+ on \w+|\w+ \d+|\d+)\))?|—|–|†+|Varies|[\d,]+†", v or ""),
+    "AP": lambda v: re.fullmatch(r"\d+\(\d+\)/\d+\(\d+\)|\+?\d+(\s*/\s*\d+)*\s*(AP)?\*?†*(\s*\((\d+ on \w+|\w+ \d+|\d+)\))?|—|–|†+|Varies|[\d,]+†", v or ""),
 }
 
 

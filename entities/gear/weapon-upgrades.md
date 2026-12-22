@@ -15,6 +15,7 @@ sources:
   - "dh2/dh2-enemies-beyond"
   - "dh2/dh2-enemies-within"
   - "dw/dw-corerulebook"
+  - "dw/dw-firstfounding"
   - "dw/dw-ritesofbattle"
   - "ow/ow-core-rulebook"
   - "ow/ow-hammer-of-the-emperor"
@@ -28,6 +29,7 @@ sources:
 
 | Item | Lines |
 |---|---|
+| [Ablative](#ablative) | BC |
 | [Adamantine Chainguard](#adamantine-chainguard) | DH2 |
 | [Adamantine Hilt Guard](#adamantine-hilt-guard) | RT |
 | [Advanced Materials](#advanced-materials) | RT |
@@ -43,6 +45,7 @@ sources:
 | [Brazier of Saint Roberto](#brazier-of-saint-roberto) | DH2 |
 | [Calamity Vent](#calamity-vent) | RT |
 | [Censer Attachment](#censer-attachment) | BC |
+| [Ceramite](#ceramite) | BC |
 | [Ceramite Plating](#ceramite-plating) | DH2 |
 | [Chain Attachment](#chain-attachment) | OW |
 | [Compact](#compact) | DH1, DH2, RT, OW |
@@ -75,6 +78,7 @@ sources:
 | [Hexagrammatic Wards](#hexagrammatic-wards) | DH2 |
 | [Homemade Rounds](#homemade-rounds) | BC |
 | [Impact Gel Cells](#impact-gel-cells) | RT |
+| [Insulated](#insulated) | BC |
 | [Lathe-wrought](#lathe-wrought) | RT |
 | [Loyalty Spirit (Arcane)](#loyalty-spirit-arcane) | RT |
 | [Loyalty Spirit (Dermprint)](#loyalty-spirit-dermprint) | RT |
@@ -105,9 +109,10 @@ sources:
 | [Pyre-lance Nozzle](#pyre-lance-nozzle) | RT |
 | [Quick-Release](#quick-release) | DH2 |
 | [Rangefinder](#rangefinder) | RT |
-| [Recoil Baffling](#recoil-baffling) | BC |
+| [Recoil Baffling](#recoil-baffling) | DW, BC |
 | [Red Dot Laser Sight](#red-dot-laser-sight) | DH1, DH2, RT, DW, BC, OW |
 | [Reflec Coating](#reflec-coating) | RT |
+| [Refractory](#refractory) | BC |
 | [Reinforced](#reinforced) | DH2 |
 | [Robes of Torment](#robes-of-torment) | BC |
 | [Sacred Inscriptions](#sacred-inscriptions) | DH2 |
@@ -118,6 +123,7 @@ sources:
 | [Slow Recharge](#slow-recharge) | BC |
 | [Sonic Shrieker](#sonic-shrieker) | BC |
 | [Soul Sight](#soul-sight) | BC |
+| [Spikes](#spikes) | BC |
 | [Spread Limiter](#spread-limiter) | BC |
 | [Stabiliser Harness](#stabiliser-harness) | RT |
 | [Starflare Vents](#starflare-vents) | RT |
@@ -126,6 +132,7 @@ sources:
 | [Symbol of Sanctity](#symbol-of-sanctity) | OW |
 | [Targeter](#targeter) | DH1, DH2, OW |
 | [Telescopic Sight](#telescopic-sight) | DH1, DH2, RT, DW, BC, OW |
+| [Thermal](#thermal) | BC |
 | [Tool Mount](#tool-mount) | RT |
 | [Tox Dispenser](#tox-dispenser) | DH2, RT, OW |
 | [Tripod and Bipod](#tripod-and-bipod) | DH1, OW |
@@ -133,10 +140,23 @@ sources:
 | [Truesilver Filigree](#truesilver-filigree) | DH2 |
 | [Truesilver Gilding](#truesilver-gilding) | DH2 |
 | [Truesilver Weaving](#truesilver-weaving) | DH2 |
+| [Vac-Sealed](#vac-sealed) | BC |
 | [Venom Drip](#venom-drip) | BC |
 | [Vox-Operated](#vox-operated) | DH2, RT, DW, OW |
 | [Warpleech Canister](#warpleech-canister) | DH2 |
 | [Whisper-bolt Discharger](#whisper-bolt-discharger) | RT |
+
+## Ablative
+
+| Source | Page | Can Upgrade | Wt |
+|---|---|---|---|
+| BC Core Rulebook | 179 | Flak, Mesh, Carapace, and Power armour | +2 kg |
+
+### Description
+
+Ablative is constructed from thin layers of material designed to burn or break off when struck as it absorbs the impact or energy of the attack. This is especially popular in chest and shoulder plating. Ablative materials provide +5 AP to the armour upgraded. However, every hit against the armour reduces the AP by one, until the armour is reduced to its standard AP.
+
+_Source: BC Core Rulebook, p. 178_
 
 ## Adamantine Chainguard
 
@@ -324,6 +344,18 @@ _Source: RT intothestorm, p. 128_
 When added to any pole weapon such as a staff or flail, these censers can be lit to emit perfumed smoke, diseased vapours, euphoric substances, or other gases as desired. The effects of this depend on the gas or vapour used.
 
 _Source: BC Core Rulebook, p. 170_
+
+## Ceramite
+
+| Source | Page | Can Upgrade | Wt |
+|---|---|---|---|
+| BC Core Rulebook | 179 | Any | +2 kg |
+
+### Description
+
+This popular heat-resistant coating offers excellent resistance to heat-based weapons such as flamers or melta-weapons. Ceramite coatings add 3 points of Armour Protection against any such thermal weapons or heat-based attacks to that location.
+
+_Source: BC Core Rulebook, p. 178_
 
 ## Ceramite Plating
 
@@ -805,6 +837,18 @@ Durable cells of impact-dispersing gel are concealed within the structure of the
 
 _Source: RT hostileacquisitions, p. 64_
 
+## Insulated
+
+| Source | Page | Can Upgrade | Wt |
+|---|---|---|---|
+| BC Core Rulebook | 179 | Any | +1 kg |
+
+### Description
+
+This armour has been modified with cooling regulators and fluid dispersal tubes under the plates, to allow for greater survivability in adverse environments. Heretics with Insulated upgrades to their armour do not need to take Toughness Tests due to hot temperatures or environments (within reason, as this will not protect against the extreme heat of being burned, for example).
+
+_Source: BC Core Rulebook, p. 179_
+
 ## Lathe-wrought
 
 | Source | Page | Wt | Availability |
@@ -1280,11 +1324,18 @@ _Source: RT hostileacquisitions, p. 59_
 
 ## Recoil Baffling
 
-| Source | Page | Can Upgrade |
-|---|---|---|
-| BC Core Rulebook | 170 | Any weapon with a Full Auto rate of fire |
+| Source | Page | Can Upgrade | Req | Renown |
+|---|---|---|---|---|
+| DW firstfounding | 102 | — | 10 | — |
+| BC Core Rulebook | 170 | Any weapon with a Full Auto rate of fire | — | — |
 
 ### Description
+
+Iron Father Erastus is among the Iron Hands accompanying the Achilus Crusade in its assault of the Jericho Reach. The Iron Father is well known for the ancient upgrades and modification techniques he has learned throughout his long life. Among these is Recoil Baffling, a combination of compensation servos and suspensor cushions to make rapid fire weapons easier to control and easier to fire on the move. After seeing the looming threat Hive Fleet Dagon poses, Erastus decided to share this technology with the Deathwatch in the Jericho Reach, believing that only they could truly stand in the way of the Great Devourer. Recoil Baffling is a weapon upgrade which can be used on any weapon with a semi-auto or full auto rate of fire. A Battle-Brother can fire a weapon with Recoil Baffling on semi auto or full auto and move up to his Agility Bonus in metres without penalty.
+
+_Source: DW firstfounding, p. 104 (described under “Recoil Baffling (Iron Hands)”)_
+
+#### Black Crusade
 
 Though the use of cunning compensators and countervelocity breaks, the weapon is much easier to handle when fired on full auto. The wielder suffers no penalty to hit when moving and firing the weapon on full auto.
 
@@ -1338,6 +1389,18 @@ _Source: DH2 Core Rulebook, p. 165_
 Made immediately obvious by the silvery sheen of the coating, reflec is used to disrupt and disperse attacks from las-weaponry. Effect: Armour with this upgrade increases its AP by 2 against all Las-weapons. Upgrades: Any armour.
 
 _Source: RT hostileacquisitions, p. 65_
+
+## Refractory
+
+| Source | Page | Can Upgrade | Wt |
+|---|---|---|---|
+| BC Core Rulebook | 179 | Mesh | +1 kg |
+
+### Description
+
+Reflective or Refractory armour coatings can redirect and dissipate laser bolts through layers of microscopic crystals embedded in its surface. Highly expensive and hard to maintain (as simple mud can render it useless), it is also decorative and easily disguised as an ornamental affectation. Those armour locations upgraded in this manner count as having 3 extra Armour Points against attacks from Las Weapons.
+
+_Source: BC Core Rulebook, p. 179_
 
 ## Reinforced
 
@@ -1489,6 +1552,18 @@ _Source: BC Tome of Excess, p. 40_
 The strange and unnatural materials that make up the various islands of the Ragged Helix mean that most traditional scanning methods are useless. Warp Smiths, though, have created ætheric sights that detect souls as bright burning objects in even the blackest nights, making a mockery of concealment. A Heretic taking a Full Action to Aim when using a soul sight can fire at ensouled targets he cannot see without incurring the usual penalty.
 
 _Source: BC Tome of Excess, p. 40_
+
+## Spikes
+
+| Source | Page | Can Upgrade | Wt |
+|---|---|---|---|
+| BC Core Rulebook | 179 | Flak, Carapace, Power | +1.5 kg |
+
+### Description
+
+These wicked talons of metal or bone are often affixed to armour, both for ornamentation and to inflict vicious strikes against any foe that would dare get too near the wearer. Any melee hits against the wearer to a spike-covered part of their body result in the attacker suffering 1d5+1 R Damage to the attacker (Dodge or Parry can negate, as the attacker attempts to twist out of the way). In addition, so long as the upgraded armour covers the wearer’s arms, the wearer always counts as being armed with a Knife (page 168) in melee.
+
+_Source: BC Core Rulebook, p. 179_
 
 ## Spread Limiter
 
@@ -1642,6 +1717,18 @@ This sight magnifies images, allowing the user to better target enemies at great
 
 _Source: DH2 Core Rulebook, p. 166_
 
+## Thermal
+
+| Source | Page | Can Upgrade | Wt |
+|---|---|---|---|
+| BC Core Rulebook | 179 | Any | +1 kg |
+
+### Description
+
+These extra layers of cloth or electrically-powered heaters fitted under regular armour allow the user to better survive in arctic locations. Heretics with thermal upgrades to their armour do not need to take Toughness Tests due to cold temperatures or environments (within reason, as this will not protect against the extreme cold of a liquid nitrogen sea, for example).
+
+_Source: BC Core Rulebook, p. 179_
+
 ## Tool Mount
 
 | Source | Page | Wt | Availability |
@@ -1742,6 +1829,18 @@ _Source: DH2 Enemies Beyond, p. 46_
 More costly and time-consuming than the more traditional uses for Truesilver, some artisans thread tiny strands of Truesilver across the surface of bullets, quarrels, and even some explosives. The amount used is insignificant, but the effects on the daemonic can be quite dramatic. Effect: Truesilver weaving does not upgrade the weapon, but the ammunition the weapon uses. The modification requires a skilled artisan and upgrades one clip at a time. Whenever a target with the Daemonic trait attempts to Dodge an attack made with a weapon using ammunition upgraded with Truesilver weaving, the target suffers a penalty to the Dodge test equal to 5 times the attacker’s Willpower bonus. Used With: Any Launcher, Low-Tech, or Solid Projectile ranged weapon.
 
 _Source: DH2 Enemies Beyond, p. 46_
+
+## Vac-Sealed
+
+| Source | Page | Can Upgrade | Wt |
+|---|---|---|---|
+| BC Core Rulebook | 179 | Mesh, Carapace, or Power Armour that covers all locations | +2 kg |
+
+### Description
+
+This armour has been modified with seals around joints, and has a helmet rebreather and self-contained air supply. Heretics with Vac-Sealed upgrades to their armour can survive in vacuum (or other environments with a hostile atmosphere) for 6 hours without suffering adverse affects. After that time, they run out of oxygen and suffocate.
+
+_Source: BC Core Rulebook, p. 179_
 
 ## Venom Drip
 

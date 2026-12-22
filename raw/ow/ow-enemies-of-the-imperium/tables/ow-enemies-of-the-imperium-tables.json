@@ -2,5 +2,46 @@
  "source_path": "Only War/Only War - Enemies of the Imperium.pdf",
  "slug": "ow-enemies-of-the-imperium",
  "line": "ow",
- "tables": []
+ "tables": [
+  {
+   "page": 106,
+   "kind": "weapon-ranged",
+   "title": "Kroot Weapons",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special",
+    "Wt",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Krootbow",
+      "Class": "—",
+      "Range": "40m",
+      "RoF": "S/4/8",
+      "Dam": "1d10+3 R",
+      "Pen": "3",
+      "Clip": "20",
+      "Rld": "2 Full",
+      "Special": "Tearing, Toxic",
+      "Wt": "—",
+      "Availability": "—"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": [
+    "† OW Enemies of the Imperium p106: from the Kroot adversary rules, not an item table."
+   ]
+  }
+ ]
 }

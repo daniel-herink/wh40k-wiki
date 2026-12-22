@@ -4,6 +4,46 @@
  "line": "rt",
  "tables": [
   {
+   "page": 69,
+   "kind": "weapon-ranged",
+   "title": "Kroot Weapons",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special",
+    "Wt",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Krootbow",
+      "Class": "Basic",
+      "Range": "40m",
+      "RoF": "S/4/8",
+      "Dam": "1d10+3 R",
+      "Pen": "3",
+      "Clip": "20",
+      "Rld": "2 Full",
+      "Special": "Tearing, Toxic",
+      "Wt": "—",
+      "Availability": "—"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": [
+    "† RT Edge of the Abyss p69: from a Kroot character’s profile, not an item table."
+   ]
+  },
+  {
    "page": 80,
    "header": [
     "Name",
