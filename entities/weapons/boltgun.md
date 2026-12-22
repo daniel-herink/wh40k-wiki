@@ -122,3 +122,9 @@ _Source: DH1 Blood of Martyrs, p. 115_
 Class: Basic (Bolt) Favoured by the warrior-sisters of the Order of the Ebon Chalice at the Abbey of Dawn on Iocanthos, the Scourge comes equipped with a sarissa as the bayonet fixture. The sharp spiked attachment can easily rip open any heretic in the hands of a power-armoured Adepta Sororitas fighter. When used in close combat, a Mars Pattern boltgun counts as a monoaxe.
 
 _Source: DH1 The Inquisitor's Handbook, p. 172 (described under “Mars Pattern Markii Scourge Boltgun”)_
+
+#### Rogue Trader
+
+While the Godwyn-De’az pattern is standard issue for the Adepta Sororitas, the Mar Pattern MkII “Scourge” boltgun is favoured by the Battle-Sisters of the Order of the Ebon Chalice at the Abbey of the Dawn on Iocanthos. The Scourge has consequently been a favourite among several missionaries in the Koronus Expanse, particularly Genevieve Almace, whose followers have dispatched countless heretics and mutants with these weapons. Scourges come equipped with a sarissa blade, a sharp, serrated bayonet that can tear open foes in handto-hand combat with ease. When used in close combat, the Mars-pattern boltgun has the following profile: Melee; 1d10+2; Pen 0; Unbalanced.
+
+_Source: RT faithandcoin, p. 83_

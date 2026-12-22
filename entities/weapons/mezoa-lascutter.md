@@ -3,9 +3,9 @@ title: "Mezoa Lascutter"
 slug: mezoa-lascutter
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-22
 lines: [rt]
-tags: [weapon, line-rt, no-description]
+tags: [weapon, line-rt]
 sources:
   - "rt/rt-intothestorm p114"
 class: ["Heavy"]
@@ -21,7 +21,9 @@ class: ["Heavy"]
 
 ## Description
 
-_No description in source._
+Used mostly for cutting through bulkheads and sealed doorways, lascutters emit high powered daggers of energy which can allow Imperial forces to bypass barricades or rip through vehicles and bunkers. While not as powerful as a plasma cutter or meltagun, many prefer them as they require less training and are less dangerous to operate. However, Mezoa-pattern lascutters are one of the few versions small enough to be considered “man-portable.” A lascutter can also be used to cut through plates of hullmetal or adamantium up to 5 cm thick at a rate of 25 cm per round. Each round doing so uses one charge in the weapon’s clip. This weapon may not be equipped with any unusual ammo.
+
+_Source: RT intothestorm, p. 112 (described under “Mezoa-patte Rn Lascutte R”)_
 
 ## Category notes
 

@@ -3,9 +3,9 @@ title: "Manreaper"
 slug: manreaper
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-22
 lines: [bc]
-tags: [weapon, line-bc, no-description]
+tags: [weapon, line-bc]
 sources:
   - "bc/bc-tome-of-decay p44"
 class: ["Melee"]
@@ -21,7 +21,9 @@ class: ["Melee"]
 
 ## Description
 
-_No description in source._
+Iconic weapons of Nurgle’s greatest champions, Manreapers are the Daemon-infused relics of the Death Guard Legion. Many Plague Cults go to great lengths to acquire or even forge their own, and the Daemons that inhabit these cruel weapons draw power from the filth surrounding the Plague God’s throne. A Manreaper is a two-handed Daemon Weapon with Willpower 57 and a Binding Strength of 3. It has the Accursed and Herald of Decay attributes. Whenever the wielder makes a Charge or All-Out Attack Action with a Manreaper, he may inflict a single hit identical to the first on one additional target in range for every two Degrees of Success he scores on the Test after the first. A Best Craftsmanship Manreaper also has the Force Quality. Only those dedicated to Nurgle can wield a Manreaper.
+
+_Source: BC Tome of Decay, p. 44 (described under “Manreaper (Daemon Weapon)”)_
 
 ## Table notes
 

@@ -3,7 +3,7 @@ title: "Plasma Gun 438"
 slug: plasma-gun-438
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-22
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -24,3 +24,7 @@ class: ["Basic"]
 The weapon denoted 438 in the Deathwatch armoury vaults is a plasma gun of ancient, pre-Heresy design. It has noticeably different muzzle casing than that of later patterns and exposed cooling ducts. While the gun is undeniably a powerful weapon, its provenance is entirely unknown. As such, many of the Deathwatch refuse to contemplate its use, for fear it has been in the hands of traitors, tainted with the blood of brethren. Plasma Gun 438’s bearer suffers a –20 penalty to Fellowship when dealing with other Space Marines, and imposes a –1 penalty on base Squad Cohesion.
 
 _Source: DW ritesofbattle, p. 160_
+
+## Category notes
+
+**Plasma Weapons** (DW ritesofbattle, p. 136): Superheated bolts of starstuff make for an extremely dangerous weapon, both for the target and (occasionally) the wielder.

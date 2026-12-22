@@ -560,6 +560,18 @@ The backpack ammo/power pack is designed to supply the user with additional ammu
 
 _Source: DH1 Ascension, p. 146_
 
+#### Rogue Trader
+
+Many weapons require larger ammunition sources to function during large battles or when the wearer is away from an extended supply line. A backpack power pack is worn like a normal backpack. For energy weapons, it is a portable source of power in the form of a massive battery or charge-unit. For flame weapons, it is composed of tanks of volatile promethium. Other ammunition packs are simply stacks of regular stubber or bolt rounds with a feeder line that links into the weapon itself. These items hold 80 rounds of ammunition for Plasma, Melta, and Las weapons, 200 rounds of ammunition for SP or Bolt weapons, and 60 shots for Flame weapons. A weapon connected to a backpack power pack uses the power pack for its ammunition and ignores its normal clip size. Backpack ammo packs or power packs weigh 25 kg.
+
+_Source: RT Core Rulebook, p. 136_
+
+#### Only War
+
+Many weapons require larger ammunition sources to function during large battles or when the wearer is away from an extended supply line. A backpack power pack is worn like a normal backpack. For energy weapons, it is a portable source of power in the form of a massive battery or charge-unit. For flame weapons, it is composed of tanks of volatile promethium. Other ammunition packs are simply stacks of regular stubber or bolt rounds with a feeder line that links into the weapon itself. These items hold 80 rounds of ammunition for Plasma, Melta, and Las weapons, 200 rounds of ammunition for Solid Projectile or Bolt weapons, and 60 shots for Flame weapons. A weapon connected to a backpack power pack uses the power pack for its ammunition and ignores its normal clip size. Backpack ammo packs or power packs weigh 25 kg. Used With: Any ranged weapon.
+
+_Source: OW Core Rulebook, p. 193_
+
 ## Badge of Office
 
 | Source | Page | Wt | Availability |
@@ -640,7 +652,9 @@ _Source: RT intothestorm, p. 145_
 
 ### Description
 
-_No description in source._
+Thought to have been first penned by the Ordo Xenos Inquisitor Lord Quate’maz Knael in the in the aftermath of his expeditions into the Hazeroth Abyss, and substantially added to a century later by the infamous Inquisitor Kol Shek, the Black Grimoire is no less than a field manual detailing many forms of xenos creatures they had encountered in their long years of service—explaining how to identify, combat and destroy them. Kol Shek’s numerous later entries, often considerably briefer and laid down in his distinctive and somewhat sensationalistic prose style, widen the work’s scope to include xenophile cults, warp entities and a host of other unconnected horrors. The very existence of the Grimoire is a point of contention among the Calixian Conclave as most in the Ordo Malleus feel that such information should never leave the heavily guarded libraries of the Ordos, while more Puritan factions of the Hereticus claim that the work is far too dangerous to be allowed to exist at all, and all copies should be hunted down and purged (although this might have something to do with the somewhat disparaging remarks that Kol Shek makes about the witch hunters throughout). The Grimoire takes the shape of a small black data-slate made of high-impact polyflex that opens in the fashion of a clasped book and also has a short-range audio and pict recording and a playback function. Their owners, in addition to numerous other safeties built into them, personally encrypt all copies of the Black Grimoire and the Grimoire self-immolates if opened by an individual not specified by its gene-lock, or if tampered with. The Black Grimoire provides a +10 bonus on Research Tests involving Ciphers (Occult), Scholastic Lore (Legend) and Forbidden Lore (Cults, Daemonology, Warp and/or Xenos).
+
+_Source: DH1 The Inquisitor's Handbook, p. 193 (described under “The Calixian Black Grimoire”)_
 
 ## Black Janix Venom
 
@@ -674,7 +688,9 @@ _Source: RT intothestorm, p. 140_
 
 ### Description
 
-_No description in source._
+When an Ork Waaagh ravaged the heavily colonised ice world of Geot, it was the Space Wolves that turned the tide. It is said that the snow itself was turned black by the ash and filthy smoke of thousands of burning Ork vehicles. The Blacksnow Charm contains a few crystals of the blackened ice, kept at permanently frozen temperatures, as a reminder of that great victory. The Blacksnow Charm gives the wearer +5 Strength when fighting Orks.
+
+_Source: DW ritesofbattle, p. 158 (described under “Blacksnow Charm (Space Wolves)”)_
 
 ## Blacksun Filter
 
@@ -708,7 +724,9 @@ _Source: BC Tome of Excess, p. 40_
 
 ### Description
 
-_No description in source._
+These shells are packed with pyrotechnic materials, so when fired a huge gout of flame is produced for several seconds. While not as lethal as regular rounds, a volley excels at frightening off most enemies. As they can also be used in standard shotguns, they offer excellent tactical flexibility without the need for specialised flamer weapons. The duration of the discharge means it can only be used in single-shot mode. Blazer shotgun shells may be used with any shotgun and, when fired, reduce the weapon’s Range to 15 metres unless that would be greater than its actual Range. In addition, they change the weapon’s Damage type to Energy (E) and give it the Flame and Primitive qualities.
+
+_Source: DH1 The Inquisitor's Handbook, p. 165 (described under “Blazer Shells Ignitius Shotgun Shells”)_
 
 ### Table notes
 
@@ -722,7 +740,9 @@ _No description in source._
 
 ### Description
 
-_No description in source._
+Rather than actually providing physical protection, a blurshield creates a fuzzy blur around the wearer so that it is not clear exactly where the target is. While useful against most ranged weapons and even melee attacks, it offers little help against flame or blast weapons that rely more on the area of effect than precision targeting. Blurshields impose a -20 penalty on all Ballistic Skill Tests made to attack the wearer.
+
+_Source: RT intothestorm, p. 139 (described under “Archeotech Blurshield”)_
 
 ## Boarding Armour
 
@@ -860,7 +880,9 @@ _Source: DH1 Ascension, p. 147_
 
 ### Description
 
-_No description in source._
+Most Black Templars use Devotion Chains to bind their weapons in their fists on the eve of battle, removing them only once victory is achieved. The Chain of Zeal, however, is no such fleeting token. It is secured to weapon and armour with a permanent weld that lasts as long as the Space Marine serves. Furthermore, because taking off a gauntlet with the chain still attached is a shameful act that entails great dishonour, the wearer of the Chain of Zeal must keep his armoured glove donned and weapon in hand every minute for the rest of his days. The bearer receives +10 to Fear Tests and Pinning Tests, and adds 1 to his effective Rank for determining the Black Templars Solo Mode ability effectiveness. The Chain of Zeal must be attached to a weapon of Requisition value 20 or less. Both weapon and chain must be requisitioned for every subsequent mission the character undertakes. Should the chain and weapon be forcibly removed, this counts as losing a Relic (see below) until both can be reaffixed with due ceremony by a Black Templars Chaplain.
+
+_Source: DW ritesofbattle, p. 157 (described under “Chain of Zeal (Black Templars)”)_
 
 ## Chalice of Vision
 
@@ -870,11 +892,9 @@ _No description in source._
 
 ### Description
 
-_No description in source._
+The shrouded motives of the Omega Vault revealed this ornate gold chalice the day Watch Captain Mordigael assumed his role as Master of the Vigil. Unknown hands engraved it with the image of Sanguinius’ final battle and set a reservoir of a ritual compounds in its base that releases when the cup is filled. The resulting draught can be used in the Rite of Vision, said to grant a Blood Angel the same almost prescient clarity their Primarch possessed. Bearers of the Chalice typically carry a flask of scarlet sacramental wine to use with the relic. Those who imbibe from the Chalice gain +10 to all WS, BS, and Skill Tests, and the Unnatural Perception Trait for 1 hour. Dire consequences exist for those who violate the strictures against performing the Rite of the Vision too often. At the GM’s discretion, those who drink from the Chalice may experience strange oracular visions that my reveal hints about the future.
 
-### Category notes
-
-**Chapter Relics** (DW Core Rulebook, p. 168): On rare occasion a Chapter permanently contributes a relic of Chapter significance to the Deathwatch as a reaffirmation of their oaths. Other such items sometimes find their way into Deathwatch armouries when the Battle-Brother who owned it dies in service with his Mission unfulfilled. Even if many Deathwatch vaults did not protect their own contents through gene-coded locks, no Space Marine would be so crass as to use a relic sacred to another Chapter. These relics are only issued to Battle-Brothers of the same affiliation as the relic’s legacy.
+_Source: DW Core Rulebook, p. 168 (described under “Chalice of Vision (Blood Angels)”)_
 
 ## Cherubim
 
@@ -1141,7 +1161,9 @@ _Source: DH1 The Inquisitor's Handbook, p. 184_
 
 ### Description
 
-_No description in source._
+When Brother Cuiris made the vow that made him the Keeper of Watch Station Midael, he and his Battle-Brothers joined in taking a binding Death Oath. The Keeper’s burden would be shared by all, so they swore, up to, including, and if necessary beyond death. Far from being an improvised promise made in adversity, the Death Oath was recorded in the typically formal manner in which the vow of any Deathwatch Keeper is made. During an all too brief respite in the Chaos Space Marines’ assault, the Fifteen gathered, and under Brother Cuiris’s supervision recorded their collective Death Oath on a scroll, which was secreted in the Watch Station’s arsenal. The Death Oath has since become a relic of fearsome potency. Sealed within a marble scroll container, the parchment is protected from the travails of battle by any blessed with the honour of bearing it. The Death Oath is only rarely allowed out of its reliquary within Watch Station Midael, however, and when it is, it is invariably carried by one recently ascended to the rank of Keeper. It is said that the scroll tempers the soul of those alongside he who carries it, ensuring they lives up to the memory of the Fifteen of Midael. This relic can only be Requisitioned by Deathwatch Keeper (see page 120 of the DEATHWATCH Supplement, RITES
+
+_Source: DW emperorschosen, p. 56 (described under “the Death Oath of the Fifteen”)_
 
 ## Death's Grasp
 
@@ -1175,13 +1197,9 @@ _Source: RT faithandcoin, p. 99_
 
 ### Description
 
-_No description in source._
+One of a number of supposedly alien elixirs promising everything from practical immortality to superhuman virility and sold by unscrupulous traders and hereteks, the so-called delulvial tincture is more dangerous than most. It contains proscribed ingredients including xenos retroviral suspensions believed by some Magos Biologis to be distilled from Eldar blood. The source of the drug is thought to lie somewhere in the Hazeroth Abyss, and it is rapidly gaining ground among those that can afford its dubious benefits. Once imbibed, the tincture immediately produces a feeling of euphoria and impairs the user’s judgement, while improving his focus and reaction time. Users gain a bonus of +10 to their Agility and Perception, although they suffer a –5 to their Willpower and Intelligence for the duration of the drug’s effects, which last for 1d5 Hours. Once the drug wears off, the user gains a level of Fatigue until rested. The substance is dangerous in large doses—if taken more than once in a 24 hour period, he must pass a Challenging (+0) Toughness Test or suffer 1d10 permanent Agility and 1d5 permanent Intelligence Damage.
 
-### Category notes
-
-**Xeno Art and Other Curiosities** (DH1 Disciples of The Dark Gods, p. 74): Works of art and antiquities--statuary, trinkets, mosaic shards, graven tablets, broken devices, strange jewellery, and the like purporting to be of nonhuman origin--are perhaps the most common (and easily faked) staple of the Cold Trade. Most are simply sold under the banner of “made by unknown hands,” which is vague enough to pique interest but non-specific enough to not require proof. Others come with convoluted stories or dubious provenances to increase their potential value. However, the “real thing”—fragments of Eldar wraithbone, Moliochin Fire Hearts, or the disturbing chthonic idols unearthed from dead worlds in the Hazeroth Abyss—can fetch enormously high prices and carry dangers of their own.
-
-**Deluvial Tincture (Drug)** (DH1 Disciples of The Dark Gods, p. 74): One of a number of supposedly alien elixirs promising everything from practical immortality to superhuman virility and sold by unscrupulous traders and hereteks, the so-called delulvial tincture is more dangerous than most. It contains proscribed ingredients including xenos retroviral suspensions believed by some Magos Biologis to be distilled from Eldar blood. The source of the drug is thought to lie somewhere in the Hazeroth Abyss, and it is rapidly gaining ground among those that can afford its dubious benefits. Once imbibed, the tincture immediately produces a feeling of euphoria and impairs the user’s judgement, while improving his focus and reaction time. Users gain a bonus of +10 to their Agility and Perception, although they suffer a –5 to their Willpower and Intelligence for the duration of the drug’s effects, which last for 1d5 Hours. Once the drug wears off, the user gains a level of Fatigue until rested. The substance is dangerous in large doses—if taken more than once in a 24 hour period, he must pass a Challenging (+0) Toughness Test or suffer 1d10 permanent Agility and 1d5 permanent Intelligence Damage.
+_Source: DH1 Disciples of The Dark Gods, p. 74 (described under “Deluvial Tincture (Drug)”)_
 
 ## Digesta Emporia Calixia
 
@@ -1298,7 +1316,9 @@ _Source: DH1 Game Master's Kit, p. 32_
 
 ### Description
 
-_No description in source._
+Brother Sergeant Artor and his squad were posted on the world of Deepcut IX, guarding a mine colony, when Ork raiders attacked. Despite assurances of assistance from the hundred or so miners, their chief foreman convinced them to flee and hide deep in the tunnels. The ten Space Marines were left to defend the mine head unaided against a horde of nearly a thousand Orks. The mine entrance was an excellent place to defend, but inevitably the Ork numbers overwhelmed the Imperial Fists. Artor was last to fall, countless slugga shells impacting on his great storm shield as he hacked down greenskin after greenskin. Duty’s End is an Astartes Storm Shield with a Protection Rating of 60, and Overload Roll of 01–05.
+
+_Source: DW ritesofbattle, p. 158 (described under “Duty’s End (Imperial Fists)”)_
 
 ## Ecclesiarchy Overlay
 
@@ -1449,7 +1469,9 @@ _Source: RT intothestorm, p. 147_
 
 ### Description
 
-_No description in source._
+Well known for its force fields, Cerix Magnus retains many templates from before the Compliance. The flare shield, originally designed to protect the forge world’s vehicles, is one such device, and Inquisitors with strong ties to the Tech-Magi of that planet sometimes gain access to this excellent form of protection. A flare shield has a protection rating of 25, which is doubled against weapons with the Blast or Spray qualities. If the shield overloads, it inflicts 1d10 Energy damage to the wearer that ignores Toughness bonus and Armour.
+
+_Source: DH2 Enemies Without, p. 45 (described under “Flare Shield (Magnus-Pattern)”)_
 
 ## Fra'al Glass Knife
 
@@ -1627,11 +1649,9 @@ _Source: DH1 Book of Judgement, p. 77_
 
 ### Description
 
-_No description in source._
+Sergeant Varthion is a legend on Watch Fortress Erioch. Long before Warmaster Achilus ever dreamed of conquest through the Warp Gate, the Deathwatch kept vigil over it. In the fourth century of M41, Varthion and his squad destroyed a xenos warhost hundreds of times their number in defence of the Gate. Records conflict as to which side of the Gate originated the enemy assault, but accounts of the aftermath in the control structure are identical. They describe alien corpses of an aspect uncatalogued before or since, “in such volumes that Varthion’s squad stood atop them like Titans astride a demolished hive.” The Ultramarine Sergeant’s ancient helm contains the pinnacle of augury sensors and prophesier readouts. It grants +10 to all Attack rolls, and unerringly divines the enemy’s weakest point, granting a +3 bonus to the Penetration of any weapon wielded by the helm’s wearer. A dedicated cogitator bank also provides tactical recommendations based on thousands of years of compiled Ultramarines combat theory. This increases the wearer’s effective Rank by 1 for purposes of calculating Cohesion or for Ultramarines Chapter abilities in Solo Mode.
 
-### Category notes
-
-**Chapter Relics** (DW Core Rulebook, p. 168): On rare occasion a Chapter permanently contributes a relic of Chapter significance to the Deathwatch as a reaffirmation of their oaths. Other such items sometimes find their way into Deathwatch armouries when the Battle-Brother who owned it dies in service with his Mission unfulfilled. Even if many Deathwatch vaults did not protect their own contents through gene-coded locks, no Space Marine would be so crass as to use a relic sacred to another Chapter. These relics are only issued to Battle-Brothers of the same affiliation as the relic’s legacy.
+_Source: DW Core Rulebook, p. 169 (described under “Helm of Varthion (Ultramarines)”)_
 
 ## Holo Visor
 
@@ -1715,7 +1735,9 @@ _Source: DH1 Disciples of The Dark Gods, p. 75_
 
 ### Description
 
-_No description in source._
+Famously nicknamed “Lathe Body-Blowers” for their appalling effect of ploughing through vulnerable flesh, these bullets are cast from a unique dense metal alloy only made possible by exploiting the strange gravitational forces within the Lathe System. Because of their great mass, they must be propelled by a far more powerful explosive charge than a normal round, and so are limited only to the sturdiest firearms capable of handling them. Effects: Reduce the base range of the weapon by half. Increase its Penetration by 2. The weapon gains the Tearing Quality. Finally, an average man-sized target hit by one of these rounds must succeed on an Ordinary (+10) Toughness Test or be knocked off its feet from the impact. Weapons: Hand cannon, hunting rifles, shotguns (lose the Scatter effect), bolt pistols and boltguns (weapon Damage type changes from X to I).
+
+_Source: DH1 The Inquisitor's Handbook, p. 148 (described under “Hyper-Density Penetrators (Ammo)”)_
 
 ## Icon of Holy Wrath
 
@@ -1825,6 +1847,12 @@ Personal flight and anti-grav devices are something of a rarity in the Imperium,
 
 _Source: DH1 The Inquisitor's Handbook, p. 165_
 
+#### Rogue Trader
+
+Jump packs are large backpacks containing powerful turbofan or rocket engines. A user triggers a jump pack to lift high into the air and then swoop down as part of their assault. Jump packs are also useful in leaping over high obstacles and reaching rooftops in a single bound, but without training most users will seriously injure themselves in crashes. Though bulky, loud, and somewhat dangerous to use they are ideal for the maximum in personal mobility on the ground or even in the void. Jump packs require the operator to have the Pilot (Personal) skill. A standard jump pack allows for a safe, guided fall from any height and, with a thruster boost, make an unlimited series of short jumps (landing at the end of each Round’s movement). Alternatively, the pack can duplicate the Flyer (12) trait for up to a minute at a time. A jump pack’s power supply will last for about an hour of strenuous operation before requiring replacement.
+
+_Source: RT Core Rulebook, p. 145_
+
 ## Kombi-Shoota
 
 | Source | Page | Wt | Availability |
@@ -1881,11 +1909,9 @@ _Source: RT intothestorm, p. 145_
 
 ### Description
 
-_No description in source._
+The astronomical and gravitic alignment of the Lathe worlds creates the conditions for the production of metal alloys of rare and singular properties. Such a strange metal is used to fashion the legendary Lathe blade. So phenomenal is their strength and structure that they can have paper thin edges yet be flexible enough for the blade to resist breaking under the impact of the most powerful blows, and can even be unaffected by the devastating action of a power field. Some, including Lord Hax himself, favour a Lathe-forged blade over a power weapon such is their quality and repute. Effects: A Lathe-bladed weapon loses the Primitive quality. Increase the weapon’s Damage by 2 and its Penetration by +3. Wielders of these weapons gain a +10 bonus on Weapon Skill Tests. A Lathe blade cannot be destroyed by the effects of a power field and counts as having an Armour value of 25 if directly attacked. A Lathe blade is automatically of the Best Craftsmanship (the effects of this have already been included in these rules). This upgrade cannot be combined with the Mono upgrade. Weapons: Knives, throwing knives, swords, axes and great weapons.
 
-### Category notes
-
-**Lathe Blade (Weapon Upgrade)** (DH1 The Inquisitor's Handbook, p. 148): The astronomical and gravitic alignment of the Lathe worlds creates the conditions for the production of metal alloys of rare and singular properties. Such a strange metal is used to fashion the legendary Lathe blade. So phenomenal is their strength and structure that they can have paper thin edges yet be flexible enough for the blade to resist breaking under the impact of the most powerful blows, and can even be unaffected by the devastating action of a power field. Some, including Lord Hax himself, favour a Lathe-forged blade over a power weapon such is their quality and repute. Effects: A Lathe-bladed weapon loses the Primitive quality. Increase the weapon’s Damage by 2 and its Penetration by +3. Wielders of these weapons gain a +10 bonus on Weapon Skill Tests. A Lathe blade cannot be destroyed by the effects of a power field and counts as having an Armour value of 25 if directly attacked. A Lathe blade is automatically of the Best Craftsmanship (the effects of this have already been included in these rules). This upgrade cannot be combined with the Mono upgrade. Weapons: Knives, throwing knives, swords, axes and great weapons.
+_Source: DH1 The Inquisitor's Handbook, p. 148 (described under “Lathe Blade (Weapon Upgrade)”)_
 
 ## Lathes Mechadendrite Stabilisers
 
@@ -2504,7 +2530,9 @@ _Source: DW ritesofbattle, p. 161_
 
 ### Description
 
-_No description in source._
+One of a number of patterns used throughout the Calixis Sector, the Remidium-pattern servitor is known for its reliability and steady hands (such as they are). Often used when true medical staff are absent, the Remidium can perform numerous common procedures, including basic cybernetic implantation.
+
+_Source: DH1 The Lathe Worlds, p. 68 (described under “Remidium-Pattern Medicae Servitor”)_
 
 ## Ritual Kit
 
@@ -2598,7 +2626,9 @@ _Source: BC Binding Contacts, p. 16_
 
 ### Description
 
-_No description in source._
+A truly ancient design and a relic of the sacred STC, the Selenite pattern is perhaps the most common heavy void suit used in the Imperium. Intended for use by voidwalkers, belt miners and the like, the suit’s insulated ceramic-fibre weave provides much better protection than a simple sealed suit from the hazards of space such as temperature extremes, radiation and micro-fragment impact. Widely fabricated and hugely durable, some Selenite suits are treasured relics of the void born families and star vessels, and may have served many generations in a particular ship’s crew. The Selenite can sustain life in hard vacuum for up to ten hours before the dual re-breather cells of its life support system must be replaced (which may even be done without removing the suit). A fully functioning suit in good order also contains an internal vox-link, a seal patching kit, a compact grapnel/clasp plus ten metres of line, and a photo-visor. The suit’s reinforced structure provides 3 Armour Points to the Body, Arms and Legs and 4 Armour Points from the helmet to the Head. The suit however is quite bulky and imposes a –10 penalty on all Agility Tests whilst worn. Selenite suits appear in several local variants and are subject to the rules for Armour Quality. Some Selenite suits are fitted with impellor units, allowing the wearer to propel themselves through open space in zero or reduced gravity conditions with a Movement of 6 (they are not powerful enough to use in a normal gravity environment, however).
+
+_Source: DH1 The Inquisitor's Handbook, p. 166 (described under “Selenite Pattern Heavy Duty Void Suit”)_
 
 ## Self-Flagellants
 
@@ -2632,7 +2662,9 @@ _Source: DH1 Ascension, p. 147_
 
 ### Description
 
-_No description in source._
+servitor is an automaton whose controlling components are organic and mostly human in origin. Some are grown in vats, while others are formed from failed recruits or civilian criminals whose sentence is an un-life of service to the Imperium’s heroes. The process of creating a servitor purges higher brain functions and psychic patterns of the subject, rendering him a blank slate for reprogramming. Like all machines, Servitors fall into the domain of the Techmarines to oversee. The most common form of servitor are mindless labour drones, dedicated to the most menial tasks needed to maintain a Chapter’s equipment and fitted with the devices necessary to their toil. Other varieties can be found serving the Space Marines and the rest of the Imperium as pilots, heavy lifters, veritable guns on legs, and in countless other roles where little thought is required, or given. The right programming and equipment makes servitors and servoskulls effective as cyber-familiars, medical assistants, scribes, proclaimers, scroll-carriers, or virtually any other task where a light hand and simple, obedient mind is all that is required. PSYKERS IN THE IMPERIUM • SPACE MARINE LIBRARIANS • PSYCHIC POWERS IN DEATHWATCH • PERILS OF THE WARP • CODEX PSYCHIC POWERS • CHAPTER PSYCHIC POWERS
+
+_Source: DW Core Rulebook, p. 179 (described under “Servitors A”)_
 
 ## Servitor (Monotask)
 
@@ -2642,7 +2674,9 @@ _No description in source._
 
 ### Description
 
-_No description in source._
+servitor is an automaton whose controlling components are organic and mostly human in origin. Some are grown in vats, while others are formed from failed recruits or civilian criminals whose sentence is an un-life of service to the Imperium’s heroes. The process of creating a servitor purges higher brain functions and psychic patterns of the subject, rendering him a blank slate for reprogramming. Like all machines, Servitors fall into the domain of the Techmarines to oversee. The most common form of servitor are mindless labour drones, dedicated to the most menial tasks needed to maintain a Chapter’s equipment and fitted with the devices necessary to their toil. Other varieties can be found serving the Space Marines and the rest of the Imperium as pilots, heavy lifters, veritable guns on legs, and in countless other roles where little thought is required, or given. The right programming and equipment makes servitors and servoskulls effective as cyber-familiars, medical assistants, scribes, proclaimers, scroll-carriers, or virtually any other task where a light hand and simple, obedient mind is all that is required. PSYKERS IN THE IMPERIUM • SPACE MARINE LIBRARIANS • PSYCHIC POWERS IN DEATHWATCH • PERILS OF THE WARP • CODEX PSYCHIC POWERS • CHAPTER PSYCHIC POWERS
+
+_Source: DW Core Rulebook, p. 179 (described under “Servitors A”)_
 
 ## Servo-Claw
 
@@ -2839,7 +2873,9 @@ _Source: RT intothestorm, p. 146_
 
 ### Description
 
-_No description in source._
+Originally intended as a heavy-duty utility servitor that could operate in hazardous conditions, the Spatha-pattern servitor first gained notoriety during the ill-fated siege of Cyclopea. Home to a host of research stations manned only with servitors, three raider vessels entered the system in the hopes of boarding and pillaging whatever they could before Imperial forces could respond. The Fabricator that controlled the network of Cyclopean stations had no choice but to do the unthinkable, and modify the Spatha engram patterns so that he could repel the invaders. Astonishingly, the Spatha-pattern servitors proved to be better at this task than their previous duty, their heavy armour and mechanical attachments making them natural combat servitors. It took a further fifty years for the leaders of the Lathe Worlds to sanction the Fabricator’s variant design, a relatively short approval period by Mechanicus standards, but by then the notoriously impatient man had taken the design and left the Sector for greener pastures. In more recent years, Spatha-pattern servitors have been pressed into service as bodyguards in some of the more remote areas of the Lathe Worlds.
+
+_Source: DH1 The Lathe Worlds, p. 68 (described under “Spatha-Pattern Combat Servitor”)_
 
 ## Spider Pads
 
@@ -2935,7 +2971,9 @@ _Source: RT intothestorm, p. 139_
 
 ### Description
 
-_No description in source._
+These heavy gauntlets were worn by Captain Allerox in the purging of Hive Greyreach. The hive was infested by daemons who had slaughtered nearly half of the workforce populace. Allerox himself strangled the Herald of Khorne who had led the bloody rampage. The Strikers of Allerox grant the wearer +5 Strength. When fighting unarmed, or grappling, they grant +15 Strength.
+
+_Source: DW ritesofbattle, p. 158 (described under “Strikers of Allerox (Imperial Fists)”)_
 
 ## Subrique-Pattern Grapplehawk
 
@@ -3029,11 +3067,21 @@ _Source: BC Tome of Fate, p. 43_
 
 ### Description
 
+Tempest bolts shells are manufactured in one place only, Mars, the only world capable of exploiting the rare and potent technology needed to produce such arms. Tempest shells contain a powerful miniaturised plasma-shock generator that releases a pulse of electromagnetic and thermal energy as the shell detonates. Quantities of Tempest shells are held in the armouries of the Magos Militant of the Lathes and used to equip the tech-priest Destructor Covenants sent out to destroy hereteks and other rogue elements, as they are particularly effective at destroying corrupted or abominable machines. Effects: Change the weapon’s Damage class from X to E. The weapon also gains the Shock quality. Weapons: Bolt pistols, boltguns and heavy bolters.
+
+_Source: DH1 The Inquisitor's Handbook, p. 149 (described under “Tempest Bolt Shells (Ammo)”)_
+
+#### Rogue Trader
+
 The mass-reactive explosive bolt shell is among the deadliest kind of round in the Imperial arsenal. Tempest bolt shells are perhaps the rarest variety, manufactured only in the temples of Mars. They contain a powerful miniaturised plasma-shock generator that releases a pulse of electromagnetic and thermal energy as the shell detonates. They are particularly effective against machine targets, but obtaining them from the Machine Cult is a nigh-impossible task. Effect: Change the weapon’s damage class to Energy and the weapon gains the Shock quality. The weapon adds 3 Damage when used against a target with the Machine Trait. Used With: Bolt pistols, bolters, and heavy bolters.
 
 _Source: RT Core Rulebook, p. 138_
 
-Same text in: OW Core Rulebook p. 195.
+#### Only War
+
+Tempest bolt shells are perhaps the rarest variety, manufactured only in the temples of Mars. They contain a powerful miniaturised plasma-shock generator that releases a pulse of electromagnetic and thermal energy as the shell detonates. They are particularly effective against machine targets, but obtaining them from the Machine Cult is a nigh-impossible task. Effect: Change the weapon’s Damage class to Energy and the weapon gains the Shock Quality. The weapon adds 3 Damage when used against a target with the Machine Trait. Used With: Bolt pistols, boltguns, and heavy bolters.
+
+_Source: OW Core Rulebook, p. 195_
 
 ## Tent
 
@@ -3127,11 +3175,9 @@ _Source: DH1 The Inquisitor's Handbook, p. 183_
 
 ### Description
 
-_No description in source._
+The Storm Wardens Chapter Master, Lorgath Maclir, once wielded the Levin Shield. It is said he passed it to the Deathwatch in payment of an honour debt to Watch Captain Mordigael. This storm shield adjusts to the bearer’s bio-electric signature and uses his body as part of the circuit to generate its powerful energy field. The crackling nimbus protects the wielder while electrifying his foes. The Shield’s kinetic repercussion plating also unleashes thunderous fury when struck. This Force Field has a Protection Rating of 55 and an Overload number of 1, and causes 1d10+4 Energy Damage each Round to all creatures in melee with the wielder, ignoring armour. If the Storm Warden successfully Parries with the Levin Shield, the attacker must immediately make a Toughness Test at –10 per degree of success by which the Parry succeeded, or be Stunned for 1 Round. As a storm shield, it also provides +4 AP to the Body and the Arm carrying it and reduces the time necessary for a Guarded Attack to a Half Action.
 
-### Category notes
-
-**Chapter Relics** (DW Core Rulebook, p. 168): On rare occasion a Chapter permanently contributes a relic of Chapter significance to the Deathwatch as a reaffirmation of their oaths. Other such items sometimes find their way into Deathwatch armouries when the Battle-Brother who owned it dies in service with his Mission unfulfilled. Even if many Deathwatch vaults did not protect their own contents through gene-coded locks, no Space Marine would be so crass as to use a relic sacred to another Chapter. These relics are only issued to Battle-Brothers of the same affiliation as the relic’s legacy.
+_Source: DW Core Rulebook, p. 169 (described under “Levin Shield (Storm Wardens)”)_
 
 ## The Pleician Tome
 
@@ -3307,7 +3353,9 @@ _Source: RT faithandcoin, p. 102_
 
 ### Description
 
-_No description in source._
+Found mostly on research stations across the Lathe Worlds, as well as Explorator vessels leaving the Calixis Sector for regions unknown, the Velox is an exceptionally fast and overly aggressive type of combat servitor, programmed to track down and eliminate would-be intruders. Tightly bundled coils of vat-grown muscle give the servitor its incredible speed and dexterity, and its arms each mount an integrated coil-whip, which the Velox tends to use in a frenzied spinning motion, pulverising whatever happens to be in its way. Kept dormant when not in use, they are rightly feared by friend and foe alike.
+
+_Source: DH1 The Lathe Worlds, p. 69 (described under “Velox-Pattern Security Servitor”)_
 
 ## Vertical Spindle Set
 
@@ -3365,7 +3413,9 @@ _Source: DH1 Ascension, p. 148_
 
 ### Description
 
-_No description in source._
+The so-called Vision Cowl appears to be a strange form of hyper-advanced auspex, often worn like a hood. It covers most of the face, and places a small data-display over each of the user’s eyes. From here, a set of augmented reality holograms appear before the user, and a small control interface on the side of the cowl allows the user to cycle through its functions. The Mechanicus no longer possesses the technology required to replicate the device, so examples of this ancient technology are closely guarded. The Calixian Conclave possesses a small number, and they are kept in equipment vaults and given only to the most trusted Inquisitorial agents. Activating a Lucius-Pattern Vision Cowl requires a Half Action. Once active, the user can see any living creature within a 50-metre radius, even through walls and underground. The cowl can also be used to ascertain the vital signs (Wounds, Critical Damage, Fatigue) of a living creature via an Ordinary (+10) Medicae Test, or locate points of weakness in structures and walls with an Ordinary (+10) Evaluate Test. It can be used to find and track nearby chemicals and radiation trails, as well as to isolate and pinpoint vox-transmissions within five kilometres via an Ordinary (+10) Tech-Use Test. Once activated, the cowl tends to blur normal vision slightly, imposing a –10 penalty on all Weapon Skill and Ballistic Skill Tests, and the user’s vision is limited to 50 metres. The cowl provides no armour to the head and cannot be worn over (or under) a helmet.
+
+_Source: DH1 The Lathe Worlds, p. 70 (described under “Lucius-Pattern Vision Cowl”)_
 
 ### Table notes
 
@@ -3568,7 +3618,9 @@ _Source: DH1 The Inquisitor's Handbook, p. 184_
 
 ### Description
 
-_No description in source._
+Sanguinary Guard Saronath was a legendary figure within the Blood Angels, but he was laid low by unknown alien attackers on Baraspine, in the Adrantis Nebula. When he was found, his body was a dry husk, his golden armour shattered into thousands of fragments. Only his winged jump pack was salvageable, and was reverently repaired by the Chapter’s Techmarines and Articifers. The wings were gifted to the Deathwatch in exchange for a pledge to hunt down and exact vengeance upon Saronath’s killers. The Wings of Saronath follow the normal rules for Astartes Jump Packs, except that they triple normal movement instead of doubling it. In addition, they grant +20 to Command Tests and a +20 Fellowship bonus in any dealings with other Blood Angels Space Marines. Note that should the character discover a body in similar condition to that of Saronath’s, he will be duty bound to investigate to the best of his ability.
+
+_Source: DW ritesofbattle, p. 158 (described under “Wings of Saronath (Blood Angels)”)_
 
 ## with Impellor
 
@@ -3588,8 +3640,6 @@ _No description in source._
 
 ### Description
 
-_No description in source._
+Named after the legendary Rogue Trader bloodline of Zamarkand who brought this poisonous gift back to the Calixis Sector centuries ago, the rose is a fast growing tree that forms huge and intricate skeletal shapes as it matures. An exquisitely beautiful yet sinister thing, the Zamarkand rose blooms a deep crimson and midnight hue, and produces a gorgeous melancholic scent. Its biology is as much animal as vegetable, and it grows strongest when its roots are fed with blood and decay. Indeed, the merest scratch of its poisonous thorns is enough to kill an adult human. The rose is a forbidden xeno-species by direct order of the Lord Sector’s decree and has been so for 300 years, and with good reason; the crushed petals of the rose form a powerful hallucinogen capable of wreaking dreadful genetic damage to its imbiber. The Zamarkand rose remains a forbidden thing of dark legend to the Calixis elite, and upon occasion a particularly sadistic weapon of courtly intrigue. Zamarkand rose petals are highly addictive, plunging those that drink them into a soporific fever dream of extraordinary and twisted visions that will last for hours. Each time the substance is taken, the victim gains 1d5 Insanity Points and 1d5 permanent Toughness Damage. Resisting the addiction is a Hard (–20) Willpower Test that must be passed once every 12 hours for 1d5 days in order to break the addiction fully. Should the addict be reduced to “0” Toughness, instead of dying there is a 50% chance he will be horrifically changed. If this occurs, he regains his Toughness score, is rendered irrevocably and homicidally insane, and gains the From Beyond trait. His eyes become bloody orbs, and his blood vessels pulse visibly through his now almost transparent skin, granting him the Fear (1) Disturbing trait.
 
-### Category notes
-
-**Nightweave Silk** (DH1 Disciples of The Dark Gods, p. 75): This silk is an opulent fabric woven from a crystalline material that shimmers with a spectrum of soft inner light when worn in twilight or darkness, producing almost hypnotic fascination in onlookers. Nightweave silk is valued for its effect, great beauty, and rarity by the high lords and ladies of the sector, and is sold only by traders who operate on the Halo Stars’ margins (who remain tight-lipped about its origins). Despite its favour in numerous courts, it is considered ill-omened by many void born, and some psykers claim to detect the faintest echo of suffering and something inhuman in the silk, likewise shunning it.
+_Source: DH1 Disciples of The Dark Gods, p. 75 (described under “The Zamarkand Rose”)_

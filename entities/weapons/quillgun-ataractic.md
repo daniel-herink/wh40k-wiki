@@ -3,9 +3,9 @@ title: "Quillgun (Ataractic)"
 slug: quillgun-ataractic
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-22
 lines: [dh2]
-tags: [weapon, line-dh2, no-description]
+tags: [weapon, line-dh2]
 sources:
   - "dh2/dh2-enemies-without p46"
 class: ["\u2013"]
@@ -21,4 +21,6 @@ class: ["\u2013"]
 
 ## Description
 
-_No description in source._
+Originally created to fire toxins tailored for specific Askellian xenos threats, the quillgun would be a rare and highly soughtafter weapon for Inquisitors and Rogue Traders alike if not for a clerical error that saw Selvanus Binary manufacture this weapon in enormous numbers. The esteemed dart gun now floods the Faceless Trade, where outlaws and smugglers use readily available chemicals to capture valuable specimens for sale, slavery, and other unscrupulous ends. When Acquired, the quillgun comes with one clip each of Ataractic and Venenum rounds, the only types of ammunition it can use. The weapon has the Silencer modification.
+
+_Source: DH2 Enemies Without, p. 45 (described under “Quillgun (Binary-Pattern)”)_

@@ -347,11 +347,11 @@ _Source: RT Core Rulebook, p. 148 (described under “Bionic Replacement Limbs a
 
 ### Description
 
-_No description in source._
+Common locomotion bionics must be fully integrated into the spine and nervous system to function properly; basic models accomplish this without any loss of function over the human norm. Poor versions halve the character’s Movement Rates (round up), and such characters that attempt to run must succeed on an Agility Test or fall at the end of their movement. Good versions of these systems grant the owner the Sprint talent. In addition they add a +20 bonus to Athletics Tests made to jump or leap.
 
-### Category notes
+_Source: DH1 Core Rulebook, p. 155 (described under “Bionic Locomotion (Legs, Hips, Pelvis, etc.)”)_
 
-**Attaching Bionics and Implants** (RT Core Rulebook, p. 153): Implants and bionics are only available if the character has access to both the resources and skilled labour to have them installed; commonly this is only available in substantial medicae facilities and worlds with a very high technological base. If a character can find a doctor willing to install a bionic or implant then the process takes no less than 2d10 days, minus one day for each point of his Toughness Bonus—to a minimum of one day. How difficult it is to attach a bionic or implant is up to the GM. He may decide that given enough time, and in an advanced enough facility, it is automatic, or he may call on the doctor to make a series of Medicae or even Tech-Use Tests that could lead to such things as permanent crippling or Blood Loss (see Chapter IX: Playing the Game, page 260). melee combat to distract and choke, imposing a –5 penalty to Weapon Skill Tests made by all living creatures within a two metre radius for one Round. This is a Half Action. Unless the censer is deactivated, all Perception Tests made to detect the Tech-Priest that rely on a sense of smell gain a +10 bonus. Finally, the mechadendrite contains a cutting blade. This counts as a knife with the Defensive quality and Mono upgrade. A character must have the appropriate Mechadendrite Use talent to operate this implant.
+Same text in: RT Core Rulebook p. 149.
 
 ## Bionic Locomotion (Legs etc)
 
@@ -849,11 +849,23 @@ These devices, also known as sense-links, allow the owner to directly interface 
 
 _Source: DH1 Core Rulebook, p. 157_
 
-### Category notes
+#### Rogue Trader
 
-**Attaching Bionics and Implants** (RT Core Rulebook, p. 153): Implants and bionics are only available if the character has access to both the resources and skilled labour to have them installed; commonly this is only available in substantial medicae facilities and worlds with a very high technological base. If a character can find a doctor willing to install a bionic or implant then the process takes no less than 2d10 days, minus one day for each point of his Toughness Bonus—to a minimum of one day. How difficult it is to attach a bionic or implant is up to the GM. He may decide that given enough time, and in an advanced enough facility, it is automatic, or he may call on the doctor to make a series of Medicae or even Tech-Use Tests that could lead to such things as permanent crippling or Blood Loss (see Chapter IX: Playing the Game, page 260). melee combat to distract and choke, imposing a –5 penalty to Weapon Skill Tests made by all living creatures within a two metre radius for one Round. This is a Half Action. Unless the censer is deactivated, all Perception Tests made to detect the Tech-Priest that rely on a sense of smell gain a +10 bonus. Finally, the mechadendrite contains a cutting blade. This counts as a knife with the Defensive quality and Mono upgrade. A character must have the appropriate Mechadendrite Use talent to operate this implant.
+These devices, also known as sense-links, allow the owner to directly interface with a machine or technological device. MIUs see widespread use among the Adeptus Mechanicus who regard them as objects of divine communion. A basic MIU implant involves a single spinal or cortex connector, while advanced variants include wrist connector probes—and possibly mechadendrite connectors—in addition to the spinal plug. Common models impose no modifiers to machine spirit communication and add a +10 bonus to Tech-Use, Pilot, or Drive Tests used in conjunction with devices capable of MIU linking. Poor MIU systems require a successful Willpower Test to use and impose a –10 penalty to interact with machine spirits. Good models grant a +10 bonus to communicate with machine spirits, and for Tech-Use, Pilot, Drive, Logic, Inquiry, and Ballistic Skill Tests when interfaced with MIU systems. In addition, an MIU gives the user the ability to experience the senses of any familiars he controls (such as a servo-skull or grapplehawk, see page 375) as if he were present.
 
-**Cybernetics** (OW Core Rulebook, p. 205): Bionic implants and cybernetic augmentation are a fact of life in the Imperium. They are blessings of the Machine God, enabling damaged or diseased parts of the body to be replaced, improving on the abilities and powers of the human body and, in certain cases, extending life. There is a price to be paid for such improvements, however, and that cost is measured not simply in flesh but, it can be argued, in humanity. While it is expected for all members of the Adeptus Mechanicus to replace their impure flesh with holy technology, for most others a bionic replacement or upgrade is more often a necessity due to injury or occupation. Guardsmen often view this as an opportunity, however, as some mechanical substitutes are far superior to the natural limb or organ they replace. While few bionics are as advanced as those granted to the Priesthood of Mars, more common forms rarely require the extensive body modifications espoused by adepts of the Machine Cult. Due to superstition and the uneven availability of technology across the Imperium, the sophistication and use of bionics varies widely, as does the reaction to those who display augmentations. Each different kind of cybernetic grants the user different benefits (and sometimes penalties) depending on Craftsmanship (see page 166). The exception to this is Best Craftsmanship cybernetics, which rarely provide additional benefits beyond those of Good Craftsmanship, but are far more impressive in the construction and design. The availability listed below represents Common cybernetics. All mechadendrite cybernetics are considered to be of Good Craftsmanship unless otherwise noted.
+_Source: RT Core Rulebook, p. 151_
+
+#### Only War
+
+These devices, also known as sense-links, allow the owner to interface directly with a machine or technological device. MIUs see widespread use among the Adeptus Mechanicus who regard them as objects of divine communion. A basic MIU implant involves a single spinal or cortex connector, while advanced variants include wrist connector probes—and possibly mechadendrite connectors—in addition to the spinal plug. Common models impose no modifiers to machine spirit communication and add a +10 bonus to Tech-Use or Operate Tests used in conjunction with devices capable of MIU linking. Poor MIU systems require a Willpower Test to use and impose a –10 penalty when attempting to interface with a device. Good models grant a +10 bonus to communicate with machine spirits and for Tech-Use, Operate, Logic, Inquiry, and Ballistic Skill Tests made as part of interfacing with the MIU systems.
+
+_Source: OW Core Rulebook, p. 209_
+
+#### Dark Heresy (2nd ed.)
+
+These devices, also known as sense-links, allow the owner to interface directly with a machine or technological device. MIUs see widespread use among the Adeptus Mechanicus, who regard them as objects of divine communion. A basic model involves a single spinal or cortex connector, while advanced variants include wrist connector probes—and possibly mechadendrite connectors—in addition to the spinal plug. Common models impose no modifiers to machine spirit communication, and add a +10 bonus to Tech-Use or Operate tests used in conjunction with devices capable of MIU linking. • Poor MIU systems require a Challenging (+0) Willpower test to use and impose a –10 penalty when attempting to interface with a device. • Good models grant a +10 bonus to commune with machine spirits and for Tech-Use, Operate, Logic, Inquiry, and Ballistic Skill tests made as part of interfacing with the MIU systems.
+
+_Source: DH2 Core Rulebook, p. 185_
 
 ## MIU
 
@@ -863,7 +875,9 @@ _Source: DH1 Core Rulebook, p. 157_
 
 ### Description
 
-_No description in source._
+These devices, also known as sense-links, allow the owner to directly interface with a machine or technological device. MIUs see widespread use among Techmarines. A basic MIU implant involves a single spinal or cortex connector, while advanced variants include wrist connector probes—and possibly mechadendrite connectors—in addition to the spinal plug. Common models give no modifiers to machine spirit communication and add a +10 bonus to the Tech-Use, Pilot, or Drive Tests used in conjunction with devices capable of MIU link. Exceptional models grant a +10 bonus to communicate with machine spirits, and for Tech-Use, Pilot, Drive, Logic, Inquiry, and Ballistic Skill Tests when interfaced with MIU systems.
+
+_Source: DW Core Rulebook, p. 179 (described under “Mind Impulse Unit (Miu)”)_
 
 ## MIU Weapon Interface
 
@@ -1129,7 +1143,9 @@ _Source: RT Core Rulebook, p. 152_
 
 ### Description
 
-_No description in source._
+This is simply an emergency life support system built into the chest and wired into the spine, intended to sustain fragile flesh when it fails. It can oxygenate blood via electrolytic microfabric implanted in the lungs, keep blood circulating via backup pumps, and send necessary electrical stimulus to the rest of the body when it senses catastrophic injury. While it won’t last for longer than a few hours, the actions of the Vitae Supplacement are usually sufficient to prevent death until the medicae arrive. Vitae Supplacement grants the Autosanguine Talent and, at the GM’s discretion, may give a 50% chance of not dying due to blood loss or other normally fatal consequences of severe wounds. Common Craftsmanship versions can preserve someone for up to four hours, Good and Best versions double and triple this time, respectively.
+
+_Source: RT intothestorm, p. 142 (described under “Vitae Supplacement”)_
 
 ## Vocal Implant
 

@@ -9,7 +9,12 @@
    "kind": "weapon-ranged",
    "table_page": 133,
    "section": null,
-   "match": null,
+   "match": "contained",
+   "chapter": 3,
+   "page": 125,
+   "heading": "ANMAEL’S REACH (ANGELS OF VENGEANCE)",
+   "text": "During the Age of Shadow, many great heroes served the Deathwatch and performed deeds that would have been the basis of legend, had there been any to witness their vigil. One such warrior was Anmael, a Battle-Brother seconded from the Angels of Vengeance. The stubborn drive of his Chapter led him across the Reach in pursuit of countless inhuman foes. Of his last mission, only the Watch-Commander and the Chamber of Vigilance know the details, but he was survived by the ornately worked storm bolter he bore from his Chapter’s vaults. It is said that the weapon will suffer no wielder less determined than its first, but its fierce machine spirit bolsters the worthy. The wielder of Anmael’s Reach is immune to the effects of Fear, but suffers –10 to his Willpower Characteristic during any mission in which he has retreated from battle.",
+   "chars": 839,
    "categories": []
   },
   {
@@ -19,7 +24,12 @@
    "kind": "weapon-ranged",
    "table_page": 133,
    "section": null,
-   "match": null,
+   "match": "contained",
+   "chapter": 3,
+   "page": 126,
+   "heading": "CANDAU’S DOOM (RELICTORS)",
+   "text": "The planet Candau, now a lifeless ruin, was once a productive agriworld not far from the Jericho Reach. When the plough of a farming serf unearthed a stasis casket containing a stash of archaeotech, the planetary Governor set the population to work searching for more such relics. News of the find spread, and heretics assaulted the world to claim its prizes, working much of the population to their deaths. When the Relictors drove out the heretics, they claimed the last relics of Candau in memory of its people—the weapons that had slain a world without firing a single shot. Most remain in the Chapter Armoury, but the first weapon to be drawn from the ancient casket, they granted to the Deathwatch. Candau’s Doom is a unique archaeotech weapon which is operated similarly to the humble autogun, though after seeing the weapon in action, some have compared it instead to the scythe of death itself. It can be used by any wielder trained in Basic Solid Projectile weaponry, and has the Accurate, Felling (1), and Razor Sharp Qualities.",
+   "chars": 1039,
    "categories": []
   },
   {
@@ -29,7 +39,12 @@
    "kind": "weapon-ranged",
    "table_page": 133,
    "section": null,
-   "match": null,
+   "match": "contained",
+   "chapter": 3,
+   "page": 128,
+   "heading": "DEATH OF STEEL (DOOM LEGION)",
+   "text": "The kill-record of this marvellously crafted meltagun is kept in a vault on Watch-Fortress Erioch, and lists on it innumerable armoured vehicles and monstrous beasts, felled in blazes of atomic fire. However, it is also credited with no less than the destruction of the heretek-crafted battleship Impious Judgement—an honour achieved by allowing a Deathwatch Kill-team to pierce the vessel’s tainted heart when their supply of explosive charges proved insufficient. Death of Steel is an Astartes meltagun with the Blast (1) Quality. It does an additional 1d10 damage against vehicles and buildings.",
+   "chars": 598,
    "categories": []
   },
   {
@@ -39,7 +54,12 @@
    "kind": "weapon-ranged",
    "table_page": 133,
    "section": null,
-   "match": null,
+   "match": "contained",
+   "chapter": 3,
+   "page": 129,
+   "heading": "GATE MAKER (INVADERS)",
+   "text": "Though no part of this combi-weapon is less than peerless, from the inner mechanisms of the bolt chamber to its hardened adamantium casing, the true virtue of Gate Maker lies in the melta weapon integrated into the main weapon. It is one of the most efficient tools of death in all the arsenals of the Deathwatch, being capable of breaching entry to a reinforced bunker with the barest trace of fuel expended. Gate Maker is an Astartes combi-melta. Used as a bolter, it functions as a Master-Crafted example of the type with no further effects. It can fire five shots from its integrated meltagun using a normal combi-melta fuel flask, and all such shots gain the Blast (3) quality from the weapon’s advanced dispersion systems.",
+   "chars": 728,
    "categories": []
   },
   {
@@ -49,7 +69,12 @@
    "kind": "weapon-ranged",
    "table_page": 133,
    "section": null,
-   "match": null,
+   "match": "contained",
+   "chapter": 3,
+   "page": 129,
+   "heading": "GATE MAKER (INVADERS)",
+   "text": "Though no part of this combi-weapon is less than peerless, from the inner mechanisms of the bolt chamber to its hardened adamantium casing, the true virtue of Gate Maker lies in the melta weapon integrated into the main weapon. It is one of the most efficient tools of death in all the arsenals of the Deathwatch, being capable of breaching entry to a reinforced bunker with the barest trace of fuel expended. Gate Maker is an Astartes combi-melta. Used as a bolter, it functions as a Master-Crafted example of the type with no further effects. It can fire five shots from its integrated meltagun using a normal combi-melta fuel flask, and all such shots gain the Blast (3) quality from the weapon’s advanced dispersion systems.",
+   "chars": 728,
    "categories": []
   },
   {
@@ -59,7 +84,12 @@
    "kind": "weapon-ranged",
    "table_page": 133,
    "section": null,
-   "match": null,
+   "match": "contained",
+   "chapter": 3,
+   "page": 129,
+   "heading": "LIGHT OF CASTIGATION (FIRE ANGELS)",
+   "text": "The Fire Angels Chapter cult cleaves much closer to the doctrine of the Ecclesiarchy than to the typical practices of their brethren, and their fervour has been added to more than one Ministorum Crusade. At the conclusion of the Hengistus Crusade, a grateful Cardinal provided a flamer he had personally blessed and sanctified according to the highest rites, which later passed to the Deathwatch during joint operations against xenos-worshipping cults in the Gladius Sector. Light of Castigation is an Astartes flamer with the Sanctified Quality. Its flames are said to be especially devastating to those who have forsaken the Emperor’s light. Heretics suffer a –10 penalty to avoid being hit, and take 2 additional Damage from Light of Castigation. It is up to the GM to decide which enemies count as heretics.",
+   "chars": 811,
    "categories": []
   },
   {
@@ -69,7 +99,12 @@
    "kind": "weapon-ranged",
    "table_page": 133,
    "section": null,
-   "match": null,
+   "match": "contained",
+   "chapter": 3,
+   "page": 130,
+   "heading": "LINEBREAKER (MARINES ERRANT)",
+   "text": "The Astartes shotgun is commonly thought of as a weapon for the Scout Companies, but the death toll wrought on enemy forces by the veterans who have wielded Linebreaker speak to its effectiveness in other hands. The weapon’s specially crafted, short barrel is reinforced to withstand a unique shot made of super-dense alloys. Even a grain of this ammunition impacts with it the force of a slug from a lesser weapon, allowing for a devastating spread of fire. Linebreaker is an Astartes shotgun with the Felling (1) Quality. Its unique ammo allows it to count ranges out to 10 metres as if they were point-blank for the purposes of extra hits from Scatter. However, it cannot use standard or special-issue shotgun rounds. The requisition cost for Linebreaker includes 3 spare clips, and any further clips must be acquired at a cost of 10 Requisition each.",
+   "chars": 854,
    "categories": []
   },
   {
@@ -79,7 +114,12 @@
    "kind": "weapon-ranged",
    "table_page": 133,
    "section": null,
-   "match": null,
+   "match": "contained",
+   "chapter": 3,
+   "page": 132,
+   "heading": "RADIANT ARROW (CONSECRATORS)",
+   "text": "Though this venerable plasma gun is plain and unadorned, it is impossible for a trained eye not to notice its superlative craftsmanship and quality. The perfect proportions and design of the weapon speak to a wondrous artifice now lost to the Imperium. The Consecrators proudly hold that the weapon has never once performed less than perfectly, despite the volatile nature of plasma weaponry. Radiant Arrow is an Astartes plasma gun which cannot Jam, Overheat, or otherwise fail (short of running out of ammunition). Psychic Powers such as Machine Curse and technological effects such as weapons with the Haywire Quality simply have no affect.",
+   "chars": 643,
    "categories": []
   },
   {
@@ -89,7 +129,12 @@
    "kind": "weapon-ranged",
    "table_page": 133,
    "section": null,
-   "match": null,
+   "match": "contained",
+   "chapter": 3,
+   "page": 134,
+   "heading": "SILENT CRY (EXORCISTS)",
+   "text": "This stalker bolter reaped a great toll of insurgent leaders and foul xenos beasts during the Angevin Crusade, striking through impregnable defences to slay the enemy before they became aware of the danger. The commanders of the Achilus Crusade have recently learned that this famous weapon now rests in the hands of the Deathwatch, and lobby with all their efforts to see it put to similar use on their behalf. Some in the Deathwatch are sympathetic, arguing that the weapon calls out to be wielded on Crusade once more. Silent Cry is an astartes stalker Boltgun with the Felling (2) and Razor Sharp Qualities. When it fired after a Full Action spent Aiming, it scores Righteous Fury on the result of a 9 or 10.",
+   "chars": 712,
    "categories": []
   },
   {
@@ -99,7 +144,12 @@
    "kind": "weapon-ranged",
    "table_page": 133,
    "section": null,
-   "match": null,
+   "match": "contained",
+   "chapter": 3,
+   "page": 136,
+   "heading": "TORCH OF THE VIGIL (DEATH SPECTRES)",
+   "text": "Late in the 36th millennium, a Deathwatch Kill-team was allied with a squad of Space Marines belonging to the Death Spectres Chapter in an action against a vile xenos species deep in what would one day become the Orpheus Salient. Together, the two squads were able to eradicate the alien threat, but not before the sergeant of the Death Specters, a honoured veteran of the Chapter, was eviscerated by the vicious beasts. It was only by the actions of the members of the Kill-team that the sergeant’s gene-seed was preserved and harvested and his ancient wargear recovered. As a reward for their aid, the Death Spectres presented the stewards of Watch Fortress Erioch with this mighty relic. The Torch of the Vigil is an Astartes heavy flamer. Its profuse promethium spray imposes a –10 to Agility Tests to avoid damage or catching fire. Furthermore, the bright, smokeless flame imposes a –30 to Concealment Tests within 30m of anything that has been set on fire by the Torch.",
+   "chars": 975,
    "categories": []
   },
   {
@@ -109,7 +159,12 @@
    "kind": "weapon-ranged",
    "table_page": 135,
    "section": "ERS]V\u0011$¶#+ >V]VV CV]ZT HVRa`_d",
-   "match": null,
+   "match": "contained",
+   "chapter": 3,
+   "page": 126,
+   "heading": "THE BLACK SWORD (BLACK TEMPLARS)",
+   "text": "Paired with the Armour of Faith, the traditional weapon of the Emperor’s Champion is the Black Sword. A massive two handed power sword, blessed by the Chapter Chaplains, it becomes a deadly weapon in the hands of the chosen of the Black Templars. Such is the skill with which this weapon has been crafted that the Emperor’s Champion can either wield it two-handed or one-handed as a normal Astartes power sword—both profiles are detailed on Table 3–2: Relic Melee Weapons.",
+   "chars": 472,
    "categories": []
   },
   {
@@ -119,7 +174,12 @@
    "kind": "weapon-ranged",
    "table_page": 135,
    "section": "ERS]V\u0011$¶#+ >V]VV CV]ZT HVRa`_d",
-   "match": null,
+   "match": "contained",
+   "chapter": 3,
+   "page": 126,
+   "heading": "THE BLACK SWORD (BLACK TEMPLARS)",
+   "text": "Paired with the Armour of Faith, the traditional weapon of the Emperor’s Champion is the Black Sword. A massive two handed power sword, blessed by the Chapter Chaplains, it becomes a deadly weapon in the hands of the chosen of the Black Templars. Such is the skill with which this weapon has been crafted that the Emperor’s Champion can either wield it two-handed or one-handed as a normal Astartes power sword—both profiles are detailed on Table 3–2: Relic Melee Weapons.",
+   "chars": 472,
    "categories": []
   },
   {
@@ -129,7 +189,12 @@
    "kind": "weapon-ranged",
    "table_page": 135,
    "section": "ERS]V\u0011$¶#+ >V]VV CV]ZT HVRa`_d",
-   "match": null,
+   "match": "contained",
+   "chapter": 3,
+   "page": 127,
+   "heading": "CHIMERIC TALONS (ASTRAL CLAWS)",
+   "text": "This set of lightning claws is as old as the Astral Claws Chapter itself, a work of forgotten forge-craft beyond the reach of more recent artisans. The power fields incorporate a unique phase disruption envelope designed to tear apart protective fields, making a mockery of even the most advanced defences. It is told how neither psychic fields, relics of technology, or even the unnatural flesh of daemons can resist the Chimeric Talons. The Chimeric Talons are a pair of Astartes lightning claws, and are always requisitioned as a single item. The Protection Rating of any Force Field used against them is decreased by 10, and the range of the Overload Roll (if the Field has one) increases by 5. \"#'",
+   "chars": 702,
    "categories": []
   },
   {
@@ -139,7 +204,12 @@
    "kind": "weapon-ranged",
    "table_page": 135,
    "section": "ERS]V\u0011$¶#+ >V]VV CV]ZT HVRa`_d",
-   "match": null,
+   "match": "contained",
+   "chapter": 3,
+   "page": 128,
+   "heading": "ETERNAL VIGILANCE (KNIGHTS OF BLOOD)",
+   "text": "Shortly before the Age of Shadow, one of the Chapter’s most gifted artificers presented the blade to the stewards of Watch Fortress Erioch. By this gift, the Chapter reaffirmed their oaths to support the Vigil. Eternal Vigilance is a two-handed sword masterfully forged of an alloy of rare metals, granting it hardness and sharpness surpassing any blade not enhanced with a power field. Despite its simple appearance and lack of technological enhancement, it has the Proven (3) and Razor Sharp Qualities. Eternal Vigilance cannot be destroyed by weapons with Power Fields.",
+   "chars": 572,
    "categories": []
   },
   {
@@ -149,7 +219,12 @@
    "kind": "weapon-ranged",
    "table_page": 135,
    "section": "ERS]V\u0011$¶#+ >V]VV CV]ZT HVRa`_d",
-   "match": null,
+   "match": "contained",
+   "chapter": 3,
+   "page": 128,
+   "heading": "THE EVERBURNING BRAND (FIRE HAWKS)",
+   "text": "After the destruction of the Fire Hawks’ home world in the Age of Apostasy, it is said that one of the chief armourers of Watch Fortress Erioch, a Fire Hawk himself, went mad with grief and would not leave his forge, until at last, even his superhuman constitution failed him, and the strain of exhaustion and hunger slew him. The blade known as the Everburning Brand, burns with the mad rage of its maker, believed to be the provenance of this tragic event. The Brand’s power field is incredibly potent, but dangerously unstable, and the blade has been shattered within the field in several battles, only to be painstakingly reforged. The Everburning Brand is an Astartes power sword with the Volatile Quality. It scores Righteous Fury on a damage roll of 8-10, but if any dice rolled after Righteous Fury is scored yield a result of 10, the blade is broken in the fury of the blow, after resolving the strike. The artisans of Watch-Fortress Erioch have been initiated in the arts necessary to reforge it, but it will remain unusable for the remainder of the relevant Mission.",
+   "chars": 1077,
    "categories": []
   },
   {
@@ -159,7 +234,12 @@
    "kind": "weapon-ranged",
    "table_page": 135,
    "section": "ERS]V\u0011$¶#+ >V]VV CV]ZT HVRa`_d",
-   "match": null,
+   "match": "contained",
+   "chapter": 3,
+   "page": 129,
+   "heading": "GAUNTLET OF SABATINE (WHITE CONSULS)",
+   "text": "This potent weapon is not currently possessed by either the Deathwatch or by the Chapter that forged it. It was brought to the Jericho Reach in the Achilus Crusade by a veteran of the White Consuls, only to be lost on the world of Polyphemnos when his squad was overrun by tribes of mutated cannibal Ogryn. The White Consuls have promised the Deathwatch custody of the Relic if it could be recovered. Recently, reports have come into Erioch that the Gauntlet may have already made its way off of Polyphemnos—but not in the hands of the Crusade or the Deathwatch… The Gauntlet of Sabatine is an Astartes power fist with the Sanctified Quality. It was forged to be a bane of mutants, and increases its Damage by 2 against such targets.",
+   "chars": 733,
    "categories": []
   },
   {
@@ -169,7 +249,12 @@
    "kind": "weapon-ranged",
    "table_page": 135,
    "section": "ERS]V\u0011$¶#+ >V]VV CV]ZT HVRa`_d",
-   "match": null,
+   "match": "contained",
+   "chapter": 3,
+   "page": 129,
+   "heading": "THE HAND OF RETRIBUTION (CRIMSON FISTS)",
+   "text": "This finely crafted power fist had a storied history within the Crimson Fists before being lost in a desperate boarding action aboard the space hulk Malignant Eternity. It was recovered with the aid of information revealed by the Omega Vault about the nature and location of the hulk. The grateful Chapter left the artefact in the care of those who had aided in recovering it. The Hand of Retribution is finely crafted, containing the full heft and power of the mightiest Astartes power fist in what appears to be merely an oversized gauntlet. It lacks the Unwieldy quality typical of power fists, and suffers only the normal penalty for power armour to tests involving fine manipulation. \"#)",
+   "chars": 692,
    "categories": []
   },
   {
@@ -179,7 +264,12 @@
    "kind": "weapon-ranged",
    "table_page": 135,
    "section": "ERS]V\u0011$¶#+ >V]VV CV]ZT HVRa`_d",
-   "match": null,
+   "match": "contained",
+   "chapter": 3,
+   "page": 130,
+   "heading": "LORGAR’S BANE (BLACK CONSULS)",
+   "text": "Over one hundred Traitor Space Marines from the Word Bearers Legion have met their end at the razor edge of this power axe, now called Lorgar’s Bane for its bloody work. It resides for the moment, in the vaults of Erioch, but as the stories of the Word Bearers assault on the Black Consuls spread, some wonder if it will be brought against its ancient foes once more… Lorgar’s Bane is an Astartes power axe with the Felling (1) and Sanctified Qualities. The wielder has an effective Fear Rating of 2 against Chaos Space Marines, increased to 3 against members of the Word Bearers Legion. However, Word Bearers double the effects of relevant Hatred talents against the wielder.",
+   "chars": 676,
    "categories": []
   },
   {
@@ -189,7 +279,12 @@
    "kind": "weapon-ranged",
    "table_page": 135,
    "section": "ERS]V\u0011$¶#+ >V]VV CV]ZT HVRa`_d",
-   "match": null,
+   "match": "contained",
+   "chapter": 3,
+   "page": 130,
+   "heading": "LUCIAN’S ROD (BLOOD RAVENS)",
+   "text": "Lucian was a legendary hero of the Blood Ravens, who some claim could not channel his prodigious psychic powers through any normal force weapon. He had a special force staff crafted for his use, a weapon which amplified his talents tenfold. He perished in single combat against a mighty Daemon Prince, but his dying blows banished the foul creature. Lucian’s Rod is an Astartes force staff that grants a +20 to the Focus Power Test to channel power through the weapon with its Force Quality. However, it requires great power behind the blow to function, and the Force Quality cannot be used with an effective Psy Rating of less than 5 (after being modified by Power Level).",
+   "chars": 673,
    "categories": []
   },
   {
@@ -199,7 +294,12 @@
    "kind": "weapon-ranged",
    "table_page": 135,
    "section": "ERS]V\u0011$¶#+ >V]VV CV]ZT HVRa`_d",
-   "match": null,
+   "match": "contained",
+   "chapter": 3,
+   "page": 131,
+   "heading": "MEMOR NIHILIS (FLESH TEARERS)",
+   "text": "This massive eviscerator chainsword is intricately worked, with each tooth of the roaring blade inscribed to a level of detail few artisans could manage. This ornate work was done by the hand of a Sanguinary Priest, to commemorate the loss of the Chapter’s warriors claimed by the Black Rage. Barely visible script details the history and heraldry of dozens of warriors along the length of the blade, ever reminding its wielder of the peril of losing control. Memor Nihilis is a two-handed variant of the Astartes chainsword, more commonly known as an eviscerator. Its grim reminders grant a +10 to Willpower Tests made by the wielder, increasing to +20 if failure of the Tests would result in gaining Insanity Points.",
+   "chars": 718,
    "categories": []
   },
   {
@@ -209,7 +309,12 @@
    "kind": "weapon-ranged",
    "table_page": 135,
    "section": "ERS]V\u0011$¶#+ >V]VV CV]ZT HVRa`_d",
-   "match": null,
+   "match": "contained",
+   "chapter": 3,
+   "page": 131,
+   "heading": "PRIMARCH’S EDGE (MORTIFACTORS)",
+   "text": "This venerable combat knife has seen millennia of service, and legend has it that it was first drawn by the Primarch Roboute Guilliman. It is unknown how the Mortifactors first came into the keeping of this relic, but their most cunning armourers have bent all their skill into preserving it unblemished through the long years since they received it. Eventually, the Chapter came into conflict with more traditional Chapters descended from Guilleman over the keeping of their Primarch’s relic in shrines deviating from the Codex. The Ultramarines eventually interceded to quell the strife among their Successors, and the Lord of Macragge demanded an end to the controversy. To avoid either surrendering the relic or denying their Battle- Brothers, the Primarch’s Edge was granted to Watch Fortress Erioch for safekeeping on behalf of the Chapter. Primarch’s Edge is an Astartes combat knife with the Sanctified Quality. In addition, the wielder gains +20 to Fellowship Tests to deal with the Ultramarines and their Successor Chapters.",
+   "chars": 1034,
    "categories": []
   },
   {
@@ -219,7 +324,12 @@
    "kind": "weapon-ranged",
    "table_page": 135,
    "section": "ERS]V\u0011$¶#+ >V]VV CV]ZT HVRa`_d",
-   "match": null,
+   "match": "contained",
+   "chapter": 3,
+   "page": 132,
+   "heading": "RED DAWN (ANGELS ENCARMINE)",
+   "text": "Though said to have been the favoured weapon of a longdeparted Watch-Captain, this power axe has a long history on the front lines of the Deathwatch’s most perilous missions. Its unique power field maintains a barely perceptible haze over the blade when dormant. When the blade bites flesh or armour, it flares with an incandescent scarlet glow like a newborn star, ripping through the foe with little more resistance than mist. Red Dawn is an Astartes power axe with the Tearing and Volatile qualities. In addition, when the wielder scores Righteous Fury on a blow with Red Dawn, an effect identical to a Photon Flash Grenade erupts from the target.",
+   "chars": 650,
    "categories": []
   },
   {
@@ -229,7 +339,12 @@
    "kind": "weapon-ranged",
    "table_page": 135,
    "section": "ERS]V\u0011$¶#+ >V]VV CV]ZT HVRa`_d",
-   "match": null,
+   "match": "contained",
+   "chapter": 3,
+   "page": 132,
+   "heading": "REDEMPTION’S LAMENT (ANGELS OF ABSOLUTION)",
+   "text": "Among the histories of Erioch is a curious tale regarding the blade cryptically named Redemption’s Lament. It was brought to the Watch-Fortress in the wargear of the veteran Battle- Brother Raguel, but it is not told that he ever wielded the blade in battle. The histories tell that when Raguel returned to his Chapter, he refused to bear his blade with him, saying that its fate no longer dwelt with his brethren. A passing footnote in the annals comments that Raguel’s Vigil coincides with the Angels of Absolution ceasing to use the cryptic designation of “Unforgiven” for the members of their Chapter. Redemption’s Lament is an Astartes power sword with the Felling (1) and Sanctified Qualities. However, its presence is a source of unease to the Angels of Absolution, and increases all gains of Insanity Points by 1. \"$\"",
+   "chars": 825,
    "categories": []
   },
   {
@@ -239,7 +354,12 @@
    "kind": "weapon-ranged",
    "table_page": 135,
    "section": "ERS]V\u0011$¶#+ >V]VV CV]ZT HVRa`_d",
-   "match": null,
+   "match": "contained",
+   "chapter": 3,
+   "page": 133,
+   "heading": "REMEMBRANCE (AURORA)",
+   "text": "Though the members of the Deathwatch are sworn to set aside their ties to their Chapter during the Vigil, they remain Space Marines, forever Battle-Brothers of the Adeptus Astartes. When the Aurora Chapter lost a task force in the Jericho Reach to unknown xenos foes during the Age of \"$# Shadow, it was the Deathwatch who rescued the survivors and returned the gene-seed of the fallen. Among the losses was a venerable Land Raider tank, ruined beyond repair. The Forge Master of the time took it upon himself to forge its main axle anew as a mighty thunder hammer, so that the noble machine could avenge its destruction. Those who have wielded the weapon in battle swear it strikes with the force of a tank bearing down on its foe. Remembrance is an Astartes thunder hammer with the Devastating (2) and Tearing Qualities.",
+   "chars": 822,
    "categories": []
   },
   {
@@ -249,7 +369,12 @@
    "kind": "weapon-ranged",
    "table_page": 135,
    "section": "ERS]V\u0011$¶#+ >V]VV CV]ZT HVRa`_d",
-   "match": null,
+   "match": "contained",
+   "chapter": 3,
+   "page": 133,
+   "heading": "SCIPIO’S REGRET (ANGELS VERMILLION)",
+   "text": "As with many other Blood Angels Successors, it is the practice of the Angels Vermillion to master many crafts and trades over the course of a Battle-Brother’s long life. The ornate and intricate ornamentation worked into the chainsword now called Scipio’s Regret could not have been achieved without such a life span to perfect the craft. It might have been better for its wielder had he not made his work so well, for Scipio was mobbed by desperate underhivers after defeating the beasts that plagued them, with the ungrateful wretches seeking to steal his marvellous blade. A Deathwatch Kill-team on the world was diverted to avenge the noble warrior and recover his weapon. Scipio’s Regret is an Astartes chainsword with the Razor Sharp Quality. It grants +20 to Fellowship Tests to impress or awe others when wielded or displayed prominently.",
+   "chars": 846,
    "categories": []
   },
   {
@@ -259,7 +384,12 @@
    "kind": "weapon-ranged",
    "table_page": 135,
    "section": "ERS]V\u0011$¶#+ >V]VV CV]ZT HVRa`_d",
-   "match": null,
+   "match": "contained",
+   "chapter": 3,
+   "page": 134,
+   "heading": "THE SCYPHUS VITAE (BLOOD DRINKERS)",
+   "text": "The unique curse of the Blood Drinkers is a carefully kept secret, and one the Chapter has gone to great lengths to keep. From some perspectives, the true worth of the mighty blade known as the Scyphus Vitae is not in its killing edge or fearsome length, but in the shame it can avert. The Scyphus Vitae has a unique power field permeable to the blood of foes, which it channels down a deep fuller in the centre of the blade, and from there, to an injector linked to the med-ports of Astartes Power Armour. The weapon thus allows the Red Thirst to be slaked in battle, with no outsiders gaining knowledge of this secret stain on the Chapter’s honour. The Scyphus Vitae is a two-handed Astartes power sword. The wielder may drink the blood of any target to which he deals Wounds with the weapon, averting negative effects from the craving of his Chapter.",
+   "chars": 853,
    "categories": []
   },
   {
@@ -269,7 +399,12 @@
    "kind": "weapon-ranged",
    "table_page": 135,
    "section": "ERS]V\u0011$¶#+ >V]VV CV]ZT HVRa`_d",
-   "match": null,
+   "match": "contained",
+   "chapter": 3,
+   "page": 136,
+   "heading": "TEARS OF THE SCORPION (RED SCORPIONS)",
+   "text": "The Red Scorpions have vast armouries, compared to many Chapters, with copious examples of mastercrafted melee and ranged weapons carefully maintained and protected by the Chapter. Among all of these fine weapons none are as revered by the Red Scorpions as the relic blades known as the Tears of the Scorpion. Ancient weapons of immense spiritual value to the Chapter and of long lost eldritch design they are only ever gifted to the greatest of Red Scorpion Battle-Brothers, often reserved for its company commanders and Chapter Masters. In rare instances if a hero of the Chapter proves himself worthy he may be allowed to wield one of the blades in battle, but such is a rare and great honour. The Tears of the Scorpion generate a power field of ancient and powerful design. Other weapons with the power field quality offer no protection from this vicious blade. When the wielder uses Tears of the Scorpion to Parry an attack, he has a 75% chance to destroy the attacker’s weapon, regardless of whether the attacker’s weapon has the Power Field Quality or not.",
+   "chars": 1063,
    "categories": []
   },
   {
@@ -279,7 +414,12 @@
    "kind": "weapon-ranged",
    "table_page": 135,
    "section": "ERS]V\u0011$¶#+ >V]VV CV]ZT HVRa`_d",
-   "match": null,
+   "match": "contained",
+   "chapter": 3,
+   "page": 136,
+   "heading": "UNMAKER’S TOUCH (MINOTAURS)",
+   "text": "In many Chapters, the mighty chainfist is a weapon that sees use only in the direst of conflicts, as the armour of most Battle-Brothers is insufficient to bear the weight and supply the power of such a weapon. The Minotaur’s great stock of Terminator Armour means that they are able to bring forth such weapons more easily than most. Of the terrible weapons so mounted, few are more feared than the chainfist called Unmaker’s Touch. Its potent power field makes a mockery of armour and vehicles, and has also served admirably against the creations of hereteks and other unliving foes. Unmaker’s Touch is an Astartes chainfist that increases its Damage and Penetration by 5 against vehicles, structures, objects, and enemies with the Machine Trait. \"$&",
+   "chars": 751,
    "categories": []
   },
   {
@@ -289,7 +429,12 @@
    "kind": "weapon-ranged",
    "table_page": 135,
    "section": "ERS]V\u0011$¶#+ >V]VV CV]ZT HVRa`_d",
-   "match": null,
+   "match": "contained",
+   "chapter": 3,
+   "page": 137,
+   "heading": "VICTORY’S PRICE (LAMENTERS)",
+   "text": "Bearing this power spear is viewed as both a great honour and a heavy burden by the warriors of the Lamenters Chapter. It has been wielded at the forefront of many great victories and mighty battles. However, more of its wielders have fallen in their moment of triumph than have lived to return to the Chapter’s halls. Though the Adeptus Astartes know no fear, the wielders of this spear tend to become concerned with ensuring that they will sell their life as dearly as possible when the time comes to pay for their success. Victory’s Price is an Astartes power spear with the Devastating (2), Felling (2), and Tearing qualities. However, the wielder increases the value of all Critical Effects suffered by 2 (after applying the True Grit talent).",
+   "chars": 748,
    "categories": []
   },
   {
@@ -299,7 +444,12 @@
    "kind": "weapon-ranged",
    "table_page": 135,
    "section": "ERS]V\u0011$¶#+ >V]VV CV]ZT HVRa`_d",
-   "match": null,
+   "match": "contained",
+   "chapter": 3,
+   "page": 137,
+   "heading": "WEIGHT OF DUTY (HAMMERS OF DORN)",
+   "text": "The flat head of this power-maul is lined with a miniature grav-plate, similar to those that line the decks of great voidships. Upon striking a foe, the grav-plate activates for a brief instant, multiplying the hammer’s impact many times over by increasing its descending weight. Weight of Duty is an Astartes power maul. It has the Tearing and Concussive Qualities. Auditory protection does not assist in resisting the weapon’s Concussive effect. Na me Protection Rating Overload Roll Wt Req Renown Argent Gui de – – 1 25 Di stinguished Th e Ba stion Unwavering 60 01 15 70 Hero Correc tion of Flesh – – 6 35 Famed Di omedes ’ Grace – – 45 35 Hero En tropic Field Generator 40 01 5 50 Famed Ha wk Wings – – 55 60 Distinguished Libris Anoma lu s – – 2 20 Distingu ishe d The Lost Halo 55 01 3 60 Hero Lion’s Mane – – 2 40 Hero Orphea n Key – – 2 45 Famed Ran-Thawll’s Gaze – – 1 30 Famed Record of Oblivion – – 2 15 Dist inguished Refuge in Defiance 35 01 3 50 Hero Reliqu ary of Spite – – 7 30 Famed Shroud of Yrnax – – 5 35 Hero Sull a’ s Un ki nd ness – – 5 50 Hero Tulius’ In sight – – 6 35 Hero Valiant Legacy 55 01 10 70 He ro The Mask of the Wa tcher – – 2 40 He ro \"$'",
+   "chars": 1176,
    "categories": []
   },
   {
@@ -309,7 +459,12 @@
    "kind": "armour",
    "table_page": 136,
    "section": "ERS]V\u0011$¶$+ CV]ZT 2c^`fc",
-   "match": null,
+   "match": "contained",
+   "chapter": 3,
+   "page": 126,
+   "heading": "ARMOUR OF FAITH (BLACK TEMPLARS)",
+   "text": "Armour of Faith is the traditional name given to the armour gifted to the Emperor’s Champion. Chosen from the finest artificer armour available to the Chapter and then inscribed with sacred wards and catechisms of hatred, the armour offers greater protection than any ordinary suit of power armour could, allowing the Emperor’s Champion to complete his holy duty. Armour of Faith counts as a suit of artificer power armour (see the DEATHWATCH Core Rulebook page 163). In addition, such is the protections of its wards that some blows and rounds are simply turned aside or flash to nothing in a blaze of divine power. The Armour of Faith includes a Force Field with a Protection Rating of 30 and an Overload Roll of 1-5.",
+   "chars": 719,
    "categories": []
   },
   {
@@ -319,7 +474,12 @@
    "kind": "armour",
    "table_page": 136,
    "section": "ERS]V\u0011$¶$+ CV]ZT 2c^`fc",
-   "match": null,
+   "match": "contained",
+   "chapter": 3,
+   "page": 128,
+   "heading": "DESCENT INTO FLAMES (FIRE LORDS)",
+   "text": "This artificer armour is patterned along the principles of the Mk. 6 “Corvus” pattern of Astartes power armour, but its masterful craftsmanship sacrifices none of its protection for the mobility characteristic of Corvus amour. A double-bonded ceramite coating provides further defence against heat-based attacks, and the wearers of this armour are typically seen descending on jump packs directly behind the incendiary bombardments the Fire Lords favour. Descent into Flames offers 12 AP to all locations, and grants the wearer +10 Agility. It also increases the bonus granted by the armour’s Auto-senses to +15. The wearer is completely immune to fire-based attacks, and cannot be set on fire. Other heat-based attacks (such as melta and plasma weaponry) have their Penetration against this armour reduced by 6.",
+   "chars": 812,
    "categories": []
   },
   {
@@ -329,7 +489,12 @@
    "kind": "armour",
    "table_page": 136,
    "section": "ERS]V\u0011$¶$+ CV]ZT 2c^`fc",
-   "match": null,
+   "match": "contained",
+   "chapter": 3,
+   "page": 128,
+   "heading": "FURY UNRELENTING (STORM WARDENS)",
+   "text": "These vambraces were salvaged from the ruined armour of a Battle-Brother of the Storm Wardens during an engagement by the Chapter against a Tau battlegroup. He survived the barrage brought to bear against his squad by Broadside battlesuits and charged the position held by the heavy guns alone. In vengeful rage, his Sacris Claymore shattered by the barrage, he assaulted his foes with just his armoured fists, but his furious blows were enough to bring down the two suits in the fire team before he was slain in a hail of plasma. The instruments of his fury were miraculously undamaged after his assault, and they were repaired and gifted to the Deathwatch so that their fury against the alien might serve a wider theatre. Fury Unrelenting can be fitted onto a suit of Astartes power armour or artificer armour. It grants 12 AP to both arms (replacing the normal value) and increases the Penetration of any melee weapon wielded in their gauntlets by 3. The wearer’s unarmed attacks gain a Penetration of 5, instead. \"#(",
+   "chars": 1020,
    "categories": []
   },
   {
@@ -339,7 +504,12 @@
    "kind": "armour",
    "table_page": 136,
    "section": "ERS]V\u0011$¶$+ CV]ZT 2c^`fc",
-   "match": null,
+   "match": "contained",
+   "chapter": 3,
+   "page": 131,
+   "heading": "PINIONS OF ASCANIUS (EAGLE WARRIORS)",
+   "text": "Ascanius of the Eagle Warriors was seconded to the Deathwatch in the Jericho Reach in mid-M37, where he developed a reputation for swordsmanship without peer. His armour, custom-fitted to his enormous frame, was the subject of numerous upgrades to enhance the grace and power of his strokes. Eventually, the Masters of the Forge themselves were at a loss to explain the modifications in full. After his death, they found they could not refit the full armour to accommodate another wearer, and were forced to dismantle it, taking care to preserve the pauldrons and vambraces that had encased his arms. The Pinions of Ascanius can be fitted onto a suit of Astartes power armour or artificer armour. They grant 12 AP to both arms (replacing the normal value), and the shelter of the reinforced pauldrons increases the Armour Points of the Head by 1. In addition, the wielder gains +10 to Weapon Skill Tests while wielding a melee weapon with the Balanced Quality.",
+   "chars": 960,
    "categories": []
   },
   {
@@ -349,7 +519,12 @@
    "kind": "armour",
    "table_page": 136,
    "section": "ERS]V\u0011$¶$+ CV]ZT 2c^`fc",
-   "match": null,
+   "match": "contained",
+   "chapter": 3,
+   "page": 134,
+   "heading": "SHADOW MANTLE (DARK HUNTERS)",
+   "text": "Although the Codex Astartes recommends that Scout Armour be restricted to a Chapter’s Neophytes and their Sergeants in the 10th Company, even the most fervent adherents to Guilleman’s doctrine grudgingly admit there is merit to equipping more experienced warriors with lighter armour after seeing the Shadow Mantle in action. Its cameleoline-bonded plating renders the wielder nearly invisible, and the inbuilt Hunter-Killer Auspex has claimed the lives of hundreds of Chaos Space Marines by pinpointing the weak points in older or illmaintained power armour. The Shadow Mantle is Astartes scout armour with an integrated bodyglove that provides 7 AP to the Body and Arms, and 5 AP to the Legs. Awareness Tests to spot the wearer suffer a –20 penalty, which is doubled if he is standing still. The armour has an inbuilt Auspex, which can be used if it were a weapon’s sight by taking at least a Half Action to Aim. Weapons guided by the hunter-killer auspex halve the AP of enemy armour before applying Penetration.",
+   "chars": 1015,
    "categories": []
   }
  ]

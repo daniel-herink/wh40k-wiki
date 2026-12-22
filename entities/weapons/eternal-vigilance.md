@@ -3,9 +3,9 @@ title: "Eternal Vigilance"
 slug: eternal-vigilance
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-22
 lines: [dw]
-tags: [weapon, line-dw, no-description]
+tags: [weapon, line-dw]
 sources:
   - "dw/dw-honourthechapter p135"
 class: ["Melee"]
@@ -21,4 +21,6 @@ class: ["Melee"]
 
 ## Description
 
-_No description in source._
+Shortly before the Age of Shadow, one of the Chapter’s most gifted artificers presented the blade to the stewards of Watch Fortress Erioch. By this gift, the Chapter reaffirmed their oaths to support the Vigil. Eternal Vigilance is a two-handed sword masterfully forged of an alloy of rare metals, granting it hardness and sharpness surpassing any blade not enhanced with a power field. Despite its simple appearance and lack of technological enhancement, it has the Proven (3) and Razor Sharp Qualities. Eternal Vigilance cannot be destroyed by weapons with Power Fields.
+
+_Source: DW honourthechapter, p. 128 (described under “Eternal Vigilance (Knights of Blood)”)_

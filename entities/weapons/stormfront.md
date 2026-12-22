@@ -5,7 +5,7 @@ type: weapon
 created: 2026-12-18
 updated: 2026-12-22
 lines: [dh1]
-tags: [weapon, line-dh1, no-description]
+tags: [weapon, line-dh1]
 sources:
   - "dh1/dh1-the-inquisitor-s-handbook p178"
 class: ["Basic"]
@@ -21,4 +21,6 @@ class: ["Basic"]
 
 ## Description
 
-_No description in source._
+Class: Basic (Las) The use of this local variant of the standard Kantrael pattern lasgun by the widely renowned Brontian regiments has secured this weapon’s “cold steel” reputation in Calixian military circles. The Stormfront lasgun features an integral bayonet and a wooden stock as part of its solid construction, and the rifle is balanced for the close-quarters fighting at which the Brontians excel. The Stormfront counts as a spear when used in melee.
+
+_Source: DH1 The Inquisitor's Handbook, p. 174 (described under “Stormfront Lasgun”)_

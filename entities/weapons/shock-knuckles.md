@@ -3,9 +3,9 @@ title: "Shock Knuckles"
 slug: shock-knuckles
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-22
 lines: [rt]
-tags: [weapon, line-rt, no-description]
+tags: [weapon, line-rt]
 sources:
   - "rt/rt-intothestorm p124"
 class: ["Melee"]
@@ -21,7 +21,9 @@ class: ["Melee"]
 
 ## Description
 
-_No description in source._
+Worn like regular knuckle-dusters, each resembles a thick band of insulating leather with large metal knobs above each finger. On impact it administers a violent electrical shock to the target.
+
+_Source: RT intothestorm, p. 123 (described under “Shock-knuckles Or Shock-nukks”)_
 
 ## Category notes
 

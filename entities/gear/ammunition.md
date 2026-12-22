@@ -3,7 +3,7 @@ title: "Ammunition"
 slug: gear/ammunition
 type: gear-category
 created: 2026-12-18
-updated: 2026-12-21
+updated: 2026-12-22
 lines: [dh1, rt, dw, ow, dh2]
 tags: [gear, ammunition] 
 sources:
@@ -432,6 +432,8 @@ These heavy blunt bullets are designed to cause maximum tissue damage and can te
 
 _Source: RT Core Rulebook, p. 137_
 
+Same text in: OW Core Rulebook p. 194.
+
 ## Envenomed Ammunition
 
 | Source | Page | Availability |
@@ -547,6 +549,8 @@ Vicious and outlawed on some worlds, these dense shells are designed to shred op
 
 _Source: RT Core Rulebook, p. 137_
 
+Same text in: OW Core Rulebook p. 194.
+
 ## Explosive Arrows/Quarrels
 
 | Source | Page | Availability |
@@ -559,6 +563,8 @@ _Source: RT Core Rulebook, p. 137_
 Explosive arrows and quarrels might be crudely tipped with shells, or treated with one of a variety of unstable alchemical compounds. Effects: Attacks are made with a –10 penalty, the weapon’s Damage type becomes Explosive, and the weapon loses the Primitive quality. Used With: Bows, crossbows, and hand bows.
 
 _Source: RT Core Rulebook, p. 137 (described under “Explosive Arrows and Quarrels”)_
+
+Same text in: OW Core Rulebook p. 194.
 
 ## Explosive Slug
 
@@ -866,6 +872,12 @@ _Source: DW Core Rulebook, p. 160_
 These densely tipped bullets are designed to punch through armour. Effects: A weapon using man-stopper rounds increases its Penetration to 3. Used With: Stub revolvers, stub automatics, hand cannons, hunting rifles, autopistols, and autoguns.
 
 _Source: RT Core Rulebook, p. 138_
+
+#### Only War
+
+These densely tipped bullets are designed to punch through many forms of personal armour. Effects: A weapon using man-stopper rounds increases its Penetration by 3. Used With: Stub revolvers, stub automatics, sniper rifles, hand cannons, sniper rifles, autopistols, and autoguns.
+
+_Source: OW Core Rulebook, p. 195_
 
 ## Manticore Missile
 

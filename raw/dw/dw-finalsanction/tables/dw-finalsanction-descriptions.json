@@ -10,6 +10,7 @@
    "table_page": 20,
    "section": "Melee Weapons",
    "match": "exact",
+   "chapter": 0,
    "page": 19,
    "heading": "Chainsword",
    "text": "The Chainsword has served many a Battle-Brother during his time in an Assault Squad. These weapons generally have a flat carapace containing the chain with only the forward curved section open where the spinning chain teeth can bite into flesh and bone.",
@@ -24,6 +25,7 @@
    "table_page": 20,
    "section": "Melee Weapons",
    "match": "exact",
+   "chapter": 0,
    "page": 19,
    "heading": "Combat Knife",
    "text": "When a Battle-Brother’s last grenade has been thrown, when his bolt rounds are spent and the enemy tide continues to swell, he can always turn to his combat knife. Every Space Marine is issued one of these blades as soon as he recovers from receiving his implants, and he carries it up until his final moment of battle. This large knife—easily the size of a normal human’s sword—holds a mono-molecular edge that never dulls, even through centuries of service. In some Chapters combat knives are passed down through the generations, with the deeds of their owners etched upon them. In others, the forging of metal into blade is simultaneous with the forging of a recruit into Space Marine, and his combat knife is laid to rest when he is.",
@@ -38,6 +40,7 @@
    "table_page": 20,
    "section": "Melee Weapons",
    "match": "exact",
+   "chapter": 0,
    "page": 19,
    "heading": "Power Fist",
    "text": "A power fist generates an energy field so violently disruptive that the weapon inside it is of little consequence. Therefore, instead of surrounding a traditional weapon, the field envelopes an oversized and augmented glove. Backed by a Battle-Brother’s strength, a power fist can sunder even the heaviest armour or rupture flesh as though bursting a bloody, overripe fruit. Keeping these superior energy fields charged requires heavy cables linked to the armour’s power system. The generators are also rare and difficult to maintain, making such a weapon a sign of status, even within the Adeptus Astartes. A power fist adds a multiplier to the wielder’s Strength Bonus. (Note: A Space Marine already doubles his Strength Bonus from his Unnatural Strength Trait. Therefore, the Power Fist increases the multiplier by one, tripling the Space Marine’s Strength Bonus)",
@@ -52,6 +55,7 @@
    "table_page": 20,
    "section": "Ranged Weapons",
    "match": null,
+   "chapter": 0,
    "categories": [
     {
      "heading": "Ranged Weapons",
@@ -71,6 +75,7 @@
    "table_page": 20,
    "section": "Ranged Weapons",
    "match": null,
+   "chapter": 0,
    "categories": [
     {
      "heading": "Ranged Weapons",
@@ -90,6 +95,7 @@
    "table_page": 20,
    "section": "Ranged Weapons",
    "match": null,
+   "chapter": 0,
    "categories": [
     {
      "heading": "Ranged Weapons",
@@ -109,6 +115,7 @@
    "table_page": 20,
    "section": "Grenades",
    "match": "exact",
+   "chapter": 0,
    "page": 20,
    "heading": "Frag Grenade",
    "text": "The Adeptus Astartes fill their large fragmentation (or frag) grenades with powerful explosives and aerodynamic metallic shards. The high velocity shrapnel created when they detonate is deadly against common infantry.",
@@ -132,6 +139,7 @@
    "table_page": 20,
    "section": "Grenades",
    "match": "exact",
+   "chapter": 0,
    "page": 20,
    "heading": "Krak Grenade",
    "text": "Krak grenades use concentrated explosives to punch holes in armoured targets such as vehicles or bunkers. The powerful detonations do not produce a blast effect, however, making them impractical for use against most infantry or moving ta",

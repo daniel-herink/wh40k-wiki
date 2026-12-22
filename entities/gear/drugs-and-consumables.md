@@ -262,7 +262,9 @@ _Source: RT intothestorm, p. 134_
 
 ### Description
 
-_No description in source._
+Almost everything on the death world of Burnscour is inimical to non-native life, and even the water is highly caustic and filled with toxic spores, yet purity augurs and tox-wands struggle to locate these lethal impurities. Carefully stored and contained, it can be used as a debilitating and potent poison. A creature exposed to Burnscour Rain must pass a Difficult (–10) Toughness Test or immediately suffer 1d5 Strength and Toughness damage (roll separately for each), and an additional 1d5 Strength and Toughness damage for every Degree of Failure on the test. However, so dangerous is this poison that it takes a Difficult (–10) Chem-Use Test to successfully apply it to a weapon, load it into a dispenser or otherwise handle a dose. Failure means that the character has been exposed to the poison and must test to resist its effects as noted above.
+
+_Source: RT hostileacquisitions, p. 67 (described under “Burnscour Rain (Poison)”)_
 
 ## Cast Spray
 
@@ -438,7 +440,9 @@ _Source: DH2 Core Rulebook, p. 173_
 
 ### Description
 
-_No description in source._
+A powerful inhibition reducer, Eazille or Eaze is smuggled in through Port Wander from regions still unknown; rumours have it as possibly alien in origin. Users report being much more comfortable with even the most depraved or illicit actions when under its influence, with little or no sense of conscience or even devotion to the Emperor. Hive nobles use it to engage in galas catering to the basest of desires. Agents of the Throne might use it to steel themselves for the deepest of undercover work where the slightest hesitation towards heretical sights might spell their death. Repeated use seems to increase the effects and some have forever fallen to this state. Often they realise their danger and attempt to disguise their new behaviours from their peers. Others may simply abandon their old lives and become the worst of wretches, becoming infamous across the sector for their atrocities. When under the effects of Eazille, users will simply ignore the dictates of morality and must succeed on an Ordinary (+10) Willpower Test to ignore their baser instincts. The effects last 1d5 hours +1 hour for every does taken in the last week.
+
+_Source: DH1 Book of Judgement, p. 71 (described under “Eazielle”)_
 
 ## Essence of Perfect Vitriol
 
@@ -566,7 +570,9 @@ _Source: DW Core Rulebook, p. 173_
 
 ### Description
 
-_No description in source._
+An incredibly dangerous liquid distilled from the condensed pollen of the Ghostfire flowers of Iocanthos, Ghostfire extract is the material from which the bulk of the Segmentum Obscurus’s versions of Frenzon are actually derived. The potency of the extract is such that the Imperium long ago concluded it was a far better idea to create a “lesser version” than lose soldiers to the overwhelming effects of a pure dose. A dose of Ghostfire pollen extract grants the Fearless and Frenzy talents and the Unnatural Agility (×2) trait. The effects last for 2d10 minutes. As a side effect, however, the user takes 1 point of Damage (ignoring Armour and Toughness Bonus) as he bleeds through his pores.
+
+_Source: DH1 The Inquisitor's Handbook, p. 185 (described under “Ghostfire Pollen Extract”)_
 
 ### Table notes
 
@@ -1070,6 +1076,8 @@ Sacred unguents blessed by the Omnissiah are much sought after for their mystica
 
 _Source: RT Core Rulebook, p. 143_
 
+Same text in: DW Core Rulebook p. 174.
+
 #### Only War
 
 Sacred unguents blessed by the Omnissiah are much sought after for their mystical properties when applied to machines. If applied to a weapon—which requires a Full Action—the weapon becomes immune to jamming (see page 255) for a number of shots equal to its Clip Size. If the unguent is applied to an already jammed weapon, it immediately unjams, but there is no further effect.
@@ -1162,7 +1170,9 @@ _Source: RT The Soul Reaver, p. 117_
 
 ### Description
 
-_No description in source._
+A rare example of a machine-poison, Silver Anathema’s discovery quickly resulted in it being banned by the Mechanicus leaders of every Forge world in the Calixis Sector, The method by which it functions is a secret known only to very few within the Cult of the Machine, but what can be determined from rumour and hearsay is that it somehow reacts with the victim’s body, leaving metallic thorns protruding from their body where it has done its deadly work. A creature exposed to silver anathema must pass a Hard (–20) Toughness Test or suffer 3d10 wounds, with no reduction for Toughness Bonus or Armour, as the poison reacts and tears through the creature’s tissues with sharp metallic growths.
+
+_Source: RT hostileacquisitions, p. 68 (described under “Silver Anathema (Poison)”)_
 
 ## Sisk-Ash
 
@@ -1224,7 +1234,9 @@ _Source: RT The Soul Reaver, p. 118_
 
 ### Description
 
-_No description in source._
+Another deadly substance from Burnscour, the sap of the Spinebark tree is an extremely potent neurotoxin. The Spinebark tree, from which this sap exudes, proceeds to grow over and consume the paralysed, still-living victim. A contact poison, Spinebark Sap must be handled extremely carefully: it takes a Difficult (–10) Chem-Use Test to successfully apply it to a weapon, load it into a dispenser or otherwise handle a dose of Spinebark Sap. Failure means that the character has been exposed to the poison and must test to resist its effects. A creature exposed to Spinebark Sap must pass a Hard (–20) Toughness Test or suffer 1d10 Strength damage, plus an additional 1d10 Strength damage for every degree of failure.
+
+_Source: RT hostileacquisitions, p. 68 (described under “Spinebark Sap (Poison)”)_
 
 ## Spook
 
@@ -1352,11 +1364,9 @@ _Source: DH1 The Inquisitor's Handbook, p. 185_
 
 ### Description
 
-_No description in source._
+A heady, thick liquor of Archaos, forbidden by ancient law upon that world. It is said to give a drinker depth and clarity of thought, and though this is likely no more than the mystique that attends any forbidden item, this rare intoxicant is prized as a sign of culture and wealth amongst Calixian sophisticates.
 
-### Category notes
-
-**Excessive Drug Use** (RT Core Rulebook, p. 143): When the same drug is used too often, especially in a short period of time, there is a chance for it to have no effect. This represents an Explorer’s body building an immunity. If you use more than one dose of a drug within a 24 hour period you must make a Toughness Test for each use after the first, with a cumulative –20 penalty. Should you fail, the drug has no effect and further doses do not affect you for a full 24 hours.
+_Source: RT Core Rulebook, p. 144 (described under “Theosophist’s Philtre”)_
 
 ## Tox-Mister
 
@@ -1412,7 +1422,9 @@ _Source: DH2 Core Rulebook, p. 175_
 
 ### Description
 
-_No description in source._
+Produced in the depths of Baraspine, this drug is a powerful serum that depresses resistance to questioning. Also known as Verity to Throne agents and more simply as Veal to the underhivers, it is used when normal physical pain is either not effective or not practical and is in high demand across the sub-sector by agents on both sides of the scales. Those under its effects are at -50 to tests against Interrogation or other tests designed to garner information for 3d5 hours minus their Toughness Bonus.
+
+_Source: DH1 Book of Judgement, p. 72 (described under “The Truth Revealed”)_
 
 ## Vitae Rebellion
 

@@ -3,9 +3,9 @@ title: "Rod of Covenant (Melee)"
 slug: rod-of-covenant-melee
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-22
 lines: [bc]
-tags: [weapon, line-bc, no-description]
+tags: [weapon, line-bc]
 sources:
   - "bc/bc-tome-of-fate p122"
 class: ["Melee"]
@@ -21,4 +21,6 @@ class: ["Melee"]
 
 ## Description
 
-_No description in source._
+These signature weapons of the Praetorians can be used to emit powerful blasts at their ranged foes as well as strike with powerful blows in melee combat.
+
+_Source: BC Tome of Fate, p. 120 (described under “Rod of Covenant”)_

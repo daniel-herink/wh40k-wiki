@@ -165,7 +165,9 @@ _Source: DH2 Enemies Beyond, p. 41_
 
 ### Description
 
-_No description in source._
+The bizarre warp technology of the Stryxis produces many wondrous and terrible things, devices that slay without wounding and burn the soul rather than the flesh. One of the deadliest of these horrific weapons has been dubbed the Aetherflare, which unleashes bursts of luminous energy that coils like mist. Few survive exposure to these weapons, leaving behind corpses that display no signs of what claimed their lives. The blast of an Aetherflare ignores Armour, Toughness, cover and psychic defences, searing the souls of those caught within it. However, the effect does not damage non-living items, machines or any creature with the Daemonic Trait or the Machine Trait (5+). In addition, the Aetherflare’s effects are blocked by contact with hexagrammic wards, untouchables or a similar psychic blank or ward (such as a starship’s Gellar field). Aetherflares may only be thrown by hand—they may not be loaded into launchers.
+
+_Source: RT hostileacquisitions, p. 53 (described under “Stryxis Aetherflare”)_
 
 ## Airburst Torpedo
 
@@ -662,6 +664,12 @@ _Source: RT faithandcoin, p. 87_
 
 ### Description
 
+Det-cord and det-tape are the two most common types of timer material, often used in conjunction with tube-charges. The delay is set by either peeling back the tape or cutting the cord to the desired length. Both can be used as a low-grade explosive material in an emergency, inflicting 1d5 X Damage for every one kilogram used with a blast radius of twice its weight in kilograms.
+
+_Source: DH1 The Inquisitor's Handbook, p. 179 (described under “Det-Cord and Det-Tape”)_
+
+#### Rogue Trader
+
 The two most common types of explosives timer used in the Imperial Guard due to their reliability and simplicity, often used in conjunction with tube-charges. The delay is set by either pealing back the tape or cutting the cord to the desired length. Both can be used as a low-grade explosive material in an emergency as well, inflicting 1d5 X Damage per kilogram used, and a blast radius of five metres per their weight in kilograms. Best Craftsmanship Detcord does 1d5+1 X damage, instead.
 
 _Source: RT intothestorm, p. 136_
@@ -721,7 +729,9 @@ _Source: DH1 The Lost Dataslate (The Lathe Worlds Companion), p. 10_
 
 ### Description
 
-_No description in source._
+The exotic filament grenade carries compressed segments of monomolecular wire that expand into a cloud of deadly razor-sharp filaments on detonation, slicing through flesh and bone. Bugsbugsbugsbugs! The character drops to the floor, flailing and screaming as he tries to claw off imaginary insects. The 01–10 character counts as being Stunned. My hands…! The character believes his hands have turned into slimy tentacles, or perhaps the flesh has begun to strip off the bone in bloody lumps. Regardless of the particulars, the character drops everything he is carrying and spends the duration staring at his hands and screaming. The character counts as being Stunned. 11–20 They’re coming through the walls! The character sees gruesome aliens bursting through the walls/ceiling/floor/ bushes and opens fire. The character must spend each Turn firing at a random piece of terrain within his line of sight. Any creatures caught in the line of fire are subject to attacks as normal. Each round, choose a new target at random. 21–30 Nobody can see me! The character believes he is invisible and wanders aimlessly, pulling faces at those around him. He 31–40 waddles about in random directions each round, using a Full Action to move. The character retains his Reactions. I can fly! The sky looks so big and inviting, the character flaps his arms trying to imitate a ptera-squirrel. He may do nothing but jump up and down on the spot. If he is standing above ground level, he may throw himself off in a random direction, with the usual consequences for falling—appalling damage or death being the most usual outcomes. 41–50 They’ve got it in for me… The character is overcome with paranoia, believing even his own comrades are out to get 51–60 him. On the character’s Turn, he must move to a position of cover, getting out of line of sight from any other characters. They got me, mother… The character believes that the gas is toxic and collapses to the floor as if dead—he counts as 61–70 being helpless. Others who see him “die” must pass an Intelligence Test or they think the character is dead too.
+
+_Source: RT Core Rulebook, p. 127 (described under “Xeno Filament”)_
 
 ## Fire Bomb
 
@@ -887,7 +897,9 @@ _Source: DH1 The Inquisitor's Handbook, p. 179_
 
 ### Description
 
-_No description in source._
+Recovered from xenos crystalline maze-cities, these grenades are filled with compacted shards of diamantine glass. On detonation the area is showered with cutting projectiles, which can slide through most armour.
+
+_Source: RT Core Rulebook, p. 126 (described under “Egerian Geode”)_
 
 ## Graviton Grenade
 
@@ -1013,11 +1025,9 @@ _No description in source._
 
 ### Description
 
-_No description in source._
+These grenades are designed to explode with a sustained burst of sonic energy lasting 1d5 rounds, intended more to deafen and disorientate than wound. They generally cause no actual harm except for loss of hearing and are used more for incapacitating enemies, though the piercing noise can also be extremely painful and debilitating. Anyone within 10 metres of the weapon is deafened, and must pass a Challenging (+0) Toughness Test or be Stunned while the grenade is active. This grenade may be thrown, or fired from a grenade launcher.
 
-### Category notes
-
-**Howler Grenade** (RT intothestorm, p. 117): These grenades are designed to explode with a sustained burst of sonic energy lasting 1d5 rounds, intended more to deafen and disorientate than wound. They generally cause no actual harm except for loss of hearing and are used more for incapacitating enemies, though the piercing noise can also be extremely painful and debilitating. Anyone within 10 metres of the weapon is deafened, and must pass a Challenging (+0) Toughness Test or be Stunned while the grenade is active. This grenade may be thrown, or fired from a grenade launcher.
+_Source: RT intothestorm, p. 117 (described under “Howler Grenade”)_
 
 ## Incendiary Torpedo
 
@@ -1047,11 +1057,9 @@ _Source: DH1 The Lost Dataslate (The Lathe Worlds Companion), p. 10_
 
 ### Description
 
-_No description in source._
+These thermal devices use a powerful incendiary fuel designed to violently melt their outer casing, causing an explosion of liquefied metal shards to fill the blast area. While they are not as powerful as standard melta-bomb technology and can only be used to destroy smaller barricades or doorways, they offer a wider area of destruction and can easily ignite enclosed areas into blazing conflagrations. This grenade may be thrown, or fired from a grenade launcher.
 
-### Category notes
-
-**Inferno Grenade** (RT intothestorm, p. 117): These thermal devices use a powerful incendiary fuel designed to violently melt their outer casing, causing an explosion of liquefied metal shards to fill the blast area. While they are not as powerful as standard melta-bomb technology and can only be used to destroy smaller barricades or doorways, they offer a wider area of destruction and can easily ignite enclosed areas into blazing conflagrations. This grenade may be thrown, or fired from a grenade launcher.
+_Source: RT intothestorm, p. 117 (described under “Inferno Grenade”)_
 
 ## Inhalation Grenade
 
@@ -1089,11 +1097,9 @@ _Source: OW Hammer of The Emperor, p. 116_
 
 ### Description
 
-_No description in source._
+An example of lost miniaturised repulsor technology, a Kinetic Grenade releases a rapidly-expanding sphere of kinetic energy. Anyone caught within the blast takes 1D10 Impact Damage and must pass a Challenging (+0) Strength or Agility Test. On a failed Test, the blast throws the target to the ground and renders him Prone. This grenade may be thrown, or fired from a grenade launcher.
 
-### Category notes
-
-**Kinetic Grenade** (RT intothestorm, p. 117): An example of lost miniaturised repulsor technology, a Kinetic Grenade releases a rapidly-expanding sphere of kinetic energy. Anyone caught within the blast takes 1D10 Impact Damage and must pass a Challenging (+0) Strength or Agility Test. On a failed Test, the blast throws the target to the ground and renders him Prone. This grenade may be thrown, or fired from a grenade launcher.
+_Source: RT intothestorm, p. 117 (described under “Kinetic Grenade”)_
 
 ## Krak Grenade
 
@@ -1215,7 +1221,9 @@ _Source: RT faithandcoin, p. 87_
 
 ### Description
 
-_No description in source._
+A less powerful and less expensive directional explosive similar to the melta bomb, it is applied directly to the target structure and focuses the blast against it. The resulting explosion is more powerful than a regular krak detonation. When a limpet mine explodes, it deals 4d10 X Damage to anything within one metre, with a Penetration of 8.
+
+_Source: DH1 The Inquisitor's Handbook, p. 179 (described under “Cressin Pattern Limpet Mine”)_
 
 ## Maccabian Frag Grenade
 
@@ -1769,7 +1777,9 @@ _Source: OW Core Rulebook, p. 185 (described under “Starflare”)_
 
 ### Description
 
-_No description in source._
+Produced in very small quantities on the Calixian forge world of Belecane, stasis grenades trap (or preserve) those caught in the blast within a bubble of slowed time. For those within the stasis field, everything around them appears to move at a blisteringly fast pace, and for those outside those within the field appear as if they are not moving at all, so slow are their movements. Stasis Grenades use up their power quite quickly, so the field collapses within moments, but they are excellent tools for capturing important prey or disrupting pursuers during a hasty retreat. Stasis Grenades have a radius of 2 metres, and anything within this radius is held in time, unable to take any Actions for 1d5 Rounds. Those outside cannot attack or interact with anyone within the stasis field’s radius. Stasis grenades are considered Exotic Weapons, and a character must have the appropriate Talent before he can use them effectively.
+
+_Source: DH1 The Lost Dataslate (The Lathe Worlds Companion), p. 9 (described under “Belecane-Pattern Stasis Grenade”)_
 
 ### Table notes
 
@@ -1783,7 +1793,9 @@ _No description in source._
 
 ### Description
 
-_No description in source._
+An excellent defensive measure for those able to afford them, the Stasis Mines of forge world Belecane make fantastic alarm systems. Far larger than a Stasis Grenade, the power systems within the Stasis Mine can hold their victims for almost an hour, and can even be recharged and reused. Stasis Mines have a variable detection radius of up to 5 metres and can be set to detect creatures of a specific size (e.g., it can be set to detect Size (Hulking) and above, but ignore smaller-sized creatures). Once they detect the preset target they activate automatically, interrupting the Actions of whatever character triggered the mine. The radius for a Stasis Mine is 6 metres, and anything within this radius is trapped and unable to take any Actions for 3d10 minutes. Those outside cannot attack or interact with anyone within the stasis field’s radius. Good-Craftsmanship Stasis Mines come with a remote detonator that allows the user to activate and deactivate the stasis field at will. Once used, a stasis field can be recharged with a Difficult (–10) Tech-Use Test. Three or more Degrees of Failure means that the field generator has burnt out and the mine is now useless. Stasis Mines are considered Exotic Weapons, and an Acolyte must have the appropriate Talent before he is able to use them effectively.
+
+_Source: DH1 The Lost Dataslate (The Lathe Worlds Companion), p. 9 (described under “Belecane-Pattern Stasis Mines”)_
 
 ### Table notes
 
@@ -1797,7 +1809,9 @@ _No description in source._
 
 ### Description
 
-_No description in source._
+The two words that best describe these brutal grenades of Ork manufacture are big and loud. Consisting of an explosive canister on the end of a long handle sized for an Ork’s meaty throwing hand, stikkbombz take full advantage of raw Ork strength when thrown. In the heat of battle, Orks have been known to use stikkbombz as improvised clubs. When used in such a suicidal manner, stikkbombz are considered truncheons (see the ROGUE TRADER Core Rulebook,
+
+_Source: RT intothestorm, p. 144 (described under “Stikkbombz”)_
 
 ## Stinkbomb
 
@@ -1807,7 +1821,9 @@ _No description in source._
 
 ### Description
 
-_No description in source._
+Made from cultured fungus and other unsavoury substances, stinkbombz release a cloud of noxious green vapour, the stench of which is beyond description. Anyone within 10 metres of a detonating stinkbomb must succeed on a Hard (–20) Toughness Test or be overcome by the foul odor, incapable of any action other than retching for 1D5 Rounds. Respirators and sealed armour provide a +20 bonus to this Test. Even on a successful Toughness Test, those breathing the gas take a –10 Penalty on all Tests due to watering eyes and burning nostrils. Stinkbombz have no effect on Orks or creatures without a sense of smell.
+
+_Source: RT intothestorm, p. 144 (described under “Stinkbombz”)_
 
 ## Stun Grenade
 
@@ -1820,6 +1836,12 @@ _No description in source._
 | DH2 Core Rulebook | 158 | Thrown | SBx3 | — | 0 | Blast (3), Concussive (2) | 0.5 kg | — | Common |
 
 ### Description
+
+Designed to incapacitate and disorient rather than kill, a stun grenade’s concussive effect, thunderous noise and bright flash is highly effective and usually causes no lasting injury. Anyone caught in a stun grenade’s blast must pass a Challenging (+0) Toughness Test or become Stunned for 1d5 Rounds. Photo-visors and sealed armour provide a +20 bonus to this Test.
+
+_Source: DH1 The Inquisitor's Handbook, p. 177 (described under “Stun Grenade”)_
+
+#### Rogue Trader
 
 Stun grenades use a combination of a loud explosive and a flash of light to momentarily incapacitate targets before an assault is launched. They are designed for non-lethal uses and generally cause no lasting injury. Anyone caught in a stun grenade’s blast must pass a Challenging (+0) Toughness Test or become Stunned for 1d5 Rounds. Photo-visors and sealed armour provide a +20 bonus to this Test.
 
@@ -1842,10 +1864,6 @@ _Source: OW Core Rulebook, p. 185_
 Using a combination of loud noise and brilliant light, these grenades can incapacitate targets long enough for assault forces to apply non-lethal restraints, or to finish offthe now-disabled foes with ease.
 
 _Source: DH2 Core Rulebook, p. 159_
-
-### Category notes
-
-**Stun Grenade** (DH1 The Inquisitor's Handbook, p. 177): Designed to incapacitate and disorient rather than kill, a stun grenade’s concussive effect, thunderous noise and bright flash is highly effective and usually causes no lasting injury. Anyone caught in a stun grenade’s blast must pass a Challenging (+0) Toughness Test or become Stunned for 1d5 Rounds. Photo-visors and sealed armour provide a +20 bonus to this Test.
 
 ## Stunner
 

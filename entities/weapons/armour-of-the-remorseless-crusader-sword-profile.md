@@ -3,9 +3,9 @@ title: "Armour of the Remorseless Crusader (Sword Profile)"
 slug: armour-of-the-remorseless-crusader-sword-profile
 type: weapon
 created: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-22
 lines: [dw]
-tags: [weapon, line-dw, no-description]
+tags: [weapon, line-dw]
 sources:
   - "dw/dw-corerulebook p168"
 class: ["Melee"]
@@ -21,8 +21,6 @@ class: ["Melee"]
 
 ## Description
 
-_No description in source._
+This artificer armour is one of a trinity crafted by the Black Templars. Each suit is gilded with detestations of the warp and said to have the blood of saints layered into the thousandfolded adamantite of its construction. The Armour of the Pitiless Crusader and the Fearless Crusader remain with the Chapter, but one unit was tithed to the Deathwatch. In addition to the normal benefits of artificer armour, hexagrammic wards provide +20 to Tests made to resist psychic effects, and double the suit’s armour points against psychic or warp attacks that deal damage. It retains full armour value against attacks with the Warp Weapon effect. The Armour of the Remorseless Crusader also incorporates a Master-Crafted, Sanctified sword that can extend from the forearm.
 
-## Category notes
-
-**Chapter Relics** (DW Core Rulebook, p. 168): On rare occasion a Chapter permanently contributes a relic of Chapter significance to the Deathwatch as a reaffirmation of their oaths. Other such items sometimes find their way into Deathwatch armouries when the Battle-Brother who owned it dies in service with his Mission unfulfilled. Even if many Deathwatch vaults did not protect their own contents through gene-coded locks, no Space Marine would be so crass as to use a relic sacred to another Chapter. These relics are only issued to Battle-Brothers of the same affiliation as the relic’s legacy.
+_Source: DW Core Rulebook, p. 168 (described under “Armour of the Remorseless Crusader (Black Templars)”)_

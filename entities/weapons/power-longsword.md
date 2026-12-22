@@ -5,7 +5,7 @@ type: weapon
 created: 2026-12-18
 updated: 2026-12-22
 lines: [dh1]
-tags: [weapon, line-dh1, no-description]
+tags: [weapon, line-dh1]
 sources:
   - "dh1/dh1-the-inquisitor-s-handbook p181"
 class: ["Melee"]
@@ -21,8 +21,6 @@ class: ["Melee"]
 
 ## Description
 
-_No description in source._
+Class: Melee (Power) As the name suggests these blades are longer than normal power swords, requiring two hands to wield effectively. They are popular among the Brontian Longknives.
 
-## Category notes
-
-**Power** (DH1 The Inquisitor's Handbook, p. 181): Fist
+_Source: DH1 The Inquisitor's Handbook, p. 181 (described under “Waller Pattern Mark VI Power Longsword”)_

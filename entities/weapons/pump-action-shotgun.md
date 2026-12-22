@@ -27,6 +27,12 @@ Favoured by enforcers, the pump-action shotgun has all the strengths of its doub
 
 _Source: DH1 Core Rulebook, p. 134_
 
+### Rogue Trader
+
+Common amongst enforcers, mercenaries, and raiders, these weapons are robust and practical, holding more shells than a regular shotgun. The distinctive sound of a new round being chambered into a pump shotgun has lead to many a scummer fleeing or a colonist’s surrender before the shot can be fired.
+
+_Source: RT Core Rulebook, p. 122_
+
 ## Category notes
 
 **Solid Projectile Weapons** (DH1 Core Rulebook, p. 133): Solid projectile weapons, or slug-throwers, are almost as plentiful in the Imperium as las weapons. Popular with Imperial servants and renegades alike, they are prized for their ease of manufacture and versatility, not to mention the satisfying sound they make when fired. No other class of weapon boasts as many varieties. Slug-throwers can offer a weapon for all occasions. To use the various classes of SP weapons you must have the Pistol Training (SP), Basic Weapon Training (SP) or Heavy Weapon Training (SP) talents.

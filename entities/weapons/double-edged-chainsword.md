@@ -3,9 +3,9 @@ title: "Double-edged Chainsword"
 slug: double-edged-chainsword
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-22
 lines: [rt]
-tags: [weapon, line-rt, no-description]
+tags: [weapon, line-rt]
 sources:
   - "rt/rt-intothestorm p124"
 class: ["Melee"]
@@ -21,7 +21,9 @@ class: ["Melee"]
 
 ## Description
 
-_No description in source._
+Some of the more maniacal wielders of chainswords use customised models with two ripping edges, created by removing the protective carapace surrounding the near side of the weapon. This modification (also available as a finished product due to demand) makes the weapon dangerous to the user as well, but this is not generally a concern, and wielders proudly wear the numerous self-inflicted scars that using one often entails. Mercy chainswords typically come with a longer haft, so that they can be swung using two hands for deeper strikes.
+
+_Source: RT intothestorm, p. 123 (described under “Locke-patte Rn Double-edged “Mercy” Chainswo Rd”)_
 
 ## Category notes
 

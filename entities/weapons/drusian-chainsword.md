@@ -3,9 +3,9 @@ title: "Drusian Chainsword"
 slug: drusian-chainsword
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-22
 lines: [rt]
-tags: [weapon, line-rt, no-description]
+tags: [weapon, line-rt]
 sources:
   - "rt/rt-intothestorm p124"
 class: ["Melee"]
@@ -21,7 +21,9 @@ class: ["Melee"]
 
 ## Description
 
-_No description in source._
+Manufactured by a variety of forge worlds, these popular weapons are a familiar sight throughout the edges of the sector where memories of Saint Drusus burn brightly. On Drusus Day, many shrines are crowded with multitudes of followers, raising their chainswords (or mock replicas for the poor or young) in the air in honour of his works and sacrifice. For those who seek to continue the crusade in the Expanse, the common weapon pattern uses a curved cutlass-like blade. Most are a holy silver in colour, and favour a large spiked basket-guard to better smite the unclean xenos.
+
+_Source: RT intothestorm, p. 123 (described under “Drusian“crusader” Chainswo Rd”)_
 
 ## Category notes
 

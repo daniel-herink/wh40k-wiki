@@ -10,6 +10,7 @@
    "table_page": 13,
    "section": "Incubus Exotic Weapons",
    "match": "manual",
+   "chapter": 0,
    "categories": [],
    "page": 12,
    "heading": null,
@@ -24,6 +25,7 @@
    "table_page": 13,
    "section": "Incubus Exotic Weapons",
    "match": "manual",
+   "chapter": 0,
    "categories": [],
    "page": 12,
    "heading": null,
@@ -38,6 +40,7 @@
    "table_page": 13,
    "section": "Incubus Exotic Weapons",
    "match": "manual",
+   "chapter": 0,
    "categories": [],
    "page": 12,
    "heading": null,
@@ -52,6 +55,7 @@
    "table_page": 13,
    "section": "Incubus Exotic Weapons",
    "match": null,
+   "chapter": 0,
    "categories": []
   }
  ]

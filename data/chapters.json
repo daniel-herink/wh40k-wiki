@@ -1,0 +1,2904 @@
+{
+ "bc-binding-contacts": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 30,
+   "source": "whole book"
+  }
+ ],
+ "bc-hand-of-corruption": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 18,
+   "source": "front matter"
+  },
+  {
+   "chapter": 1,
+   "start": 19,
+   "source": "heading",
+   "end": 46
+  },
+  {
+   "chapter": 2,
+   "start": 47,
+   "source": "heading",
+   "end": 80
+  },
+  {
+   "chapter": 3,
+   "start": 81,
+   "source": "heading",
+   "end": 142
+  }
+ ],
+ "bc-broken-chains-additional-characters-high-res": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 2,
+   "source": "whole book"
+  }
+ ],
+ "bc-broken-chains-high-res": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 32,
+   "source": "whole book"
+  }
+ ],
+ "bc-core-rulebook": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 34,
+   "source": "front matter"
+  },
+  {
+   "chapter": 1,
+   "start": 35,
+   "source": "heading",
+   "end": 46
+  },
+  {
+   "chapter": 2,
+   "start": 47,
+   "source": "heading",
+   "end": 90
+  },
+  {
+   "chapter": 3,
+   "start": 91,
+   "source": "heading",
+   "end": 114
+  },
+  {
+   "chapter": 4,
+   "start": 115,
+   "source": "heading",
+   "end": 146
+  },
+  {
+   "chapter": 5,
+   "start": 147,
+   "source": "heading",
+   "end": 204
+  },
+  {
+   "chapter": 6,
+   "start": 205,
+   "source": "heading",
+   "end": 232
+  },
+  {
+   "chapter": 7,
+   "start": 233,
+   "source": "heading",
+   "end": 260
+  },
+  {
+   "chapter": 8,
+   "start": 261,
+   "source": "heading",
+   "end": 288
+  },
+  {
+   "chapter": 9,
+   "start": 289,
+   "source": "heading",
+   "end": 310
+  },
+  {
+   "chapter": 10,
+   "start": 311,
+   "source": "heading",
+   "end": 348
+  },
+  {
+   "chapter": 11,
+   "start": 349,
+   "source": "heading",
+   "end": 376
+  },
+  {
+   "chapter": 12,
+   "start": 377,
+   "source": "heading",
+   "end": 402
+  }
+ ],
+ "bc-game-master-s-kit": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 32,
+   "source": "whole book"
+  }
+ ],
+ "bc-tome-of-blood": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 6,
+   "source": "front matter"
+  },
+  {
+   "chapter": 1,
+   "start": 7,
+   "source": "override",
+   "end": 24
+  },
+  {
+   "chapter": 2,
+   "start": 25,
+   "source": "override",
+   "end": 66
+  },
+  {
+   "chapter": 3,
+   "start": 67,
+   "source": "override",
+   "end": 120
+  },
+  {
+   "chapter": 4,
+   "start": 121,
+   "source": "override",
+   "end": 145
+  }
+ ],
+ "bc-tome-of-decay": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 6,
+   "source": "front matter"
+  },
+  {
+   "chapter": 1,
+   "start": 7,
+   "source": "toc",
+   "end": 24
+  },
+  {
+   "chapter": 2,
+   "start": 25,
+   "source": "heading",
+   "end": 62
+  },
+  {
+   "chapter": 3,
+   "start": 63,
+   "source": "heading",
+   "end": 126
+  },
+  {
+   "chapter": 4,
+   "start": 127,
+   "source": "heading",
+   "end": 145
+  }
+ ],
+ "bc-tome-of-excess": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 6,
+   "source": "front matter"
+  },
+  {
+   "chapter": 1,
+   "start": 7,
+   "source": "toc",
+   "end": 24
+  },
+  {
+   "chapter": 2,
+   "start": 25,
+   "source": "heading",
+   "end": 60
+  },
+  {
+   "chapter": 3,
+   "start": 61,
+   "source": "heading",
+   "end": 122
+  },
+  {
+   "chapter": 4,
+   "start": 123,
+   "source": "heading",
+   "end": 146
+  }
+ ],
+ "bc-tome-of-fate": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 5,
+   "source": "front matter"
+  },
+  {
+   "chapter": 1,
+   "start": 6,
+   "source": "toc",
+   "end": 26
+  },
+  {
+   "chapter": 2,
+   "start": 27,
+   "source": "heading",
+   "end": 68
+  },
+  {
+   "chapter": 3,
+   "start": 69,
+   "source": "heading",
+   "end": 124
+  },
+  {
+   "chapter": 4,
+   "start": 125,
+   "source": "heading",
+   "end": 146
+  }
+ ],
+ "bc-errata-english-cs3-hq": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 6,
+   "source": "whole book"
+  }
+ ],
+ "dh1-disciples-web-enhancement": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 8,
+   "source": "whole book"
+  }
+ ],
+ "dh1-ascension": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 8,
+   "source": "front matter"
+  },
+  {
+   "chapter": 1,
+   "start": 9,
+   "source": "heading",
+   "end": 20
+  },
+  {
+   "chapter": 2,
+   "start": 21,
+   "source": "heading",
+   "end": 28
+  },
+  {
+   "chapter": 3,
+   "start": 29,
+   "source": "heading",
+   "end": 100
+  },
+  {
+   "chapter": 4,
+   "start": 101,
+   "source": "heading",
+   "end": 124
+  },
+  {
+   "chapter": 5,
+   "start": 125,
+   "source": "heading",
+   "end": 136
+  },
+  {
+   "chapter": 6,
+   "start": 137,
+   "source": "heading",
+   "end": 150
+  },
+  {
+   "chapter": 7,
+   "start": 151,
+   "source": "heading",
+   "end": 182
+  },
+  {
+   "chapter": 8,
+   "start": 183,
+   "source": "heading",
+   "end": 196
+  },
+  {
+   "chapter": 9,
+   "start": 197,
+   "source": "heading",
+   "end": 212
+  },
+  {
+   "chapter": 10,
+   "start": 213,
+   "source": "heading",
+   "end": 257
+  }
+ ],
+ "dh1-blood-of-martyrs": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 46,
+   "source": "front matter"
+  },
+  {
+   "chapter": 2,
+   "start": 47,
+   "source": "heading",
+   "end": 76
+  },
+  {
+   "chapter": 3,
+   "start": 77,
+   "source": "heading",
+   "end": 100
+  },
+  {
+   "chapter": 4,
+   "start": 101,
+   "source": "heading",
+   "end": 114
+  },
+  {
+   "chapter": 5,
+   "start": 115,
+   "source": "heading",
+   "end": 132
+  },
+  {
+   "chapter": 6,
+   "start": 133,
+   "source": "heading",
+   "end": 145
+  }
+ ],
+ "dh1-book-of-judgement": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 5,
+   "source": "front matter"
+  },
+  {
+   "chapter": 1,
+   "start": 6,
+   "source": "toc",
+   "end": 36
+  },
+  {
+   "chapter": 2,
+   "start": 37,
+   "source": "heading",
+   "end": 60
+  },
+  {
+   "chapter": 3,
+   "start": 61,
+   "source": "heading",
+   "end": 80
+  },
+  {
+   "chapter": 4,
+   "start": 81,
+   "source": "heading",
+   "end": 96
+  },
+  {
+   "chapter": 5,
+   "start": 97,
+   "source": "heading",
+   "end": 117
+  },
+  {
+   "chapter": 6,
+   "start": 118,
+   "source": "toc",
+   "end": 146
+  }
+ ],
+ "dh1-core-rulebook": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 12,
+   "source": "front matter"
+  },
+  {
+   "chapter": 1,
+   "start": 13,
+   "source": "override",
+   "end": 40
+  },
+  {
+   "chapter": 2,
+   "start": 41,
+   "source": "override",
+   "end": 96
+  },
+  {
+   "chapter": 3,
+   "start": 97,
+   "source": "override",
+   "end": 110
+  },
+  {
+   "chapter": 4,
+   "start": 111,
+   "source": "override",
+   "end": 124
+  },
+  {
+   "chapter": 5,
+   "start": 125,
+   "source": "override",
+   "end": 158
+  },
+  {
+   "chapter": 6,
+   "start": 159,
+   "source": "override",
+   "end": 182
+  },
+  {
+   "chapter": 7,
+   "start": 183,
+   "source": "override",
+   "end": 218
+  },
+  {
+   "chapter": 8,
+   "start": 219,
+   "source": "override",
+   "end": 246
+  },
+  {
+   "chapter": 9,
+   "start": 247,
+   "source": "override",
+   "end": 286
+  },
+  {
+   "chapter": 10,
+   "start": 287,
+   "source": "override",
+   "end": 328
+  },
+  {
+   "chapter": 12,
+   "start": 329,
+   "source": "override",
+   "end": 360
+  },
+  {
+   "chapter": 13,
+   "start": 361,
+   "source": "override",
+   "end": 399
+  }
+ ],
+ "dh1-creatures-anathema": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 15,
+   "source": "front matter"
+  },
+  {
+   "chapter": 2,
+   "start": 16,
+   "source": "heading",
+   "end": 38
+  },
+  {
+   "chapter": 3,
+   "start": 39,
+   "source": "heading",
+   "end": 50
+  },
+  {
+   "chapter": 4,
+   "start": 51,
+   "source": "heading",
+   "end": 76
+  },
+  {
+   "chapter": 5,
+   "start": 77,
+   "source": "heading",
+   "end": 108
+  },
+  {
+   "chapter": 6,
+   "start": 109,
+   "source": "heading",
+   "end": 132
+  },
+  {
+   "chapter": 7,
+   "start": 133,
+   "source": "heading",
+   "end": 145
+  }
+ ],
+ "dh1-daemon-hunter": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 5,
+   "source": "front matter"
+  },
+  {
+   "chapter": 1,
+   "start": 6,
+   "source": "toc",
+   "end": 42
+  },
+  {
+   "chapter": 2,
+   "start": 43,
+   "source": "heading",
+   "end": 66
+  },
+  {
+   "chapter": 3,
+   "start": 67,
+   "source": "heading",
+   "end": 80
+  },
+  {
+   "chapter": 4,
+   "start": 81,
+   "source": "heading",
+   "end": 104
+  },
+  {
+   "chapter": 5,
+   "start": 105,
+   "source": "heading",
+   "end": 146
+  }
+ ],
+ "dh1-disciples-of-the-dark-gods": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 8,
+   "source": "front matter"
+  },
+  {
+   "chapter": 1,
+   "start": 9,
+   "source": "heading",
+   "end": 21
+  },
+  {
+   "chapter": 2,
+   "start": 22,
+   "source": "heading",
+   "end": 70
+  },
+  {
+   "chapter": 3,
+   "start": 71,
+   "source": "heading",
+   "end": 112
+  },
+  {
+   "chapter": 4,
+   "start": 113,
+   "source": "heading",
+   "end": 164
+  },
+  {
+   "chapter": 5,
+   "start": 165,
+   "source": "heading",
+   "end": 188
+  },
+  {
+   "chapter": 6,
+   "start": 189,
+   "source": "heading",
+   "end": 198
+  },
+  {
+   "chapter": 7,
+   "start": 199,
+   "source": "heading",
+   "end": 241
+  }
+ ],
+ "dh1-game-master-s-kit": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 41,
+   "source": "whole book"
+  }
+ ],
+ "dh1-heed-the-higher-call-ascension-companion": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 18,
+   "source": "whole book"
+  }
+ ],
+ "dh1-heresy-begets-retribution-ascension-and-blood-of-martyrs-companion": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 10,
+   "source": "whole book"
+  }
+ ],
+ "dh1-salvation-demands-sacrifice-radical-s-handbook-supplement": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 8,
+   "source": "whole book"
+  }
+ ],
+ "dh1-the-inquisitor-s-handbook": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 8,
+   "source": "front matter"
+  },
+  {
+   "chapter": 1,
+   "start": 9,
+   "source": "heading",
+   "end": 40
+  },
+  {
+   "chapter": 2,
+   "start": 41,
+   "source": "heading",
+   "end": 92
+  },
+  {
+   "chapter": 3,
+   "start": 93,
+   "source": "heading",
+   "end": 107
+  },
+  {
+   "chapter": 4,
+   "start": 108,
+   "source": "override",
+   "end": 132
+  },
+  {
+   "chapter": 5,
+   "start": 133,
+   "source": "override",
+   "end": 170
+  },
+  {
+   "chapter": 6,
+   "start": 171,
+   "source": "heading",
+   "end": 186
+  },
+  {
+   "chapter": 7,
+   "start": 187,
+   "source": "heading",
+   "end": 196
+  },
+  {
+   "chapter": 8,
+   "start": 197,
+   "source": "heading",
+   "end": 212
+  },
+  {
+   "chapter": 9,
+   "start": 213,
+   "source": "heading",
+   "end": 257
+  }
+ ],
+ "dh1-the-lathe-worlds": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 6,
+   "source": "front matter"
+  },
+  {
+   "chapter": 1,
+   "start": 7,
+   "source": "toc",
+   "end": 28
+  },
+  {
+   "chapter": 2,
+   "start": 29,
+   "source": "toc",
+   "end": 72
+  },
+  {
+   "chapter": 3,
+   "start": 73,
+   "source": "toc",
+   "end": 124
+  },
+  {
+   "chapter": 4,
+   "start": 125,
+   "source": "toc",
+   "end": 146
+  }
+ ],
+ "dh1-the-lost-dataslate-the-lathe-worlds-companion": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 13,
+   "source": "whole book"
+  }
+ ],
+ "dh1-the-radical-s-handbook": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 21,
+   "source": "front matter"
+  },
+  {
+   "chapter": 2,
+   "start": 22,
+   "source": "heading",
+   "end": 77
+  },
+  {
+   "chapter": 3,
+   "start": 78,
+   "source": "heading",
+   "end": 132
+  },
+  {
+   "chapter": 4,
+   "start": 133,
+   "source": "heading",
+   "end": 162
+  },
+  {
+   "chapter": 5,
+   "start": 163,
+   "source": "heading",
+   "end": 198
+  },
+  {
+   "chapter": 6,
+   "start": 199,
+   "source": "heading",
+   "end": 216
+  },
+  {
+   "chapter": 7,
+   "start": 217,
+   "source": "heading",
+   "end": 230
+  },
+  {
+   "chapter": 8,
+   "start": 231,
+   "source": "heading",
+   "end": 240
+  }
+ ],
+ "dh1-40k-wepons-compilation": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 4,
+   "source": "whole book"
+  }
+ ],
+ "dh1-40k-ammunitions-and-upgrades": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 2,
+   "source": "whole book"
+  }
+ ],
+ "dh1-40k-weapons-and-ammo-descriptions": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 7,
+   "source": "whole book"
+  }
+ ],
+ "dh1-bolters-v2-2": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 17,
+   "source": "whole book"
+  }
+ ],
+ "dh1-dark-heresy-apocrypha-vehicles": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 20,
+   "source": "whole book"
+  }
+ ],
+ "dh1-exorcism-discipline": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 6,
+   "source": "whole book"
+  }
+ ],
+ "dh1-humanity-s-shield-5-6-17": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 22,
+   "source": "front matter"
+  },
+  {
+   "chapter": 2,
+   "start": 23,
+   "source": "heading",
+   "end": 27
+  },
+  {
+   "chapter": 3,
+   "start": 28,
+   "source": "heading",
+   "end": 58
+  },
+  {
+   "chapter": 4,
+   "start": 59,
+   "source": "heading",
+   "end": 63
+  },
+  {
+   "chapter": 5,
+   "start": 64,
+   "source": "heading",
+   "end": 88
+  }
+ ],
+ "dh1-las-weapons3": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 11,
+   "source": "whole book"
+  }
+ ],
+ "dh1-power-armour3": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 11,
+   "source": "whole book"
+  }
+ ],
+ "dh1-something-other-than-human": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 7,
+   "source": "whole book"
+  }
+ ],
+ "dh1-the-calixis-sector-encyclopedia": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 40,
+   "source": "whole book"
+  }
+ ],
+ "dh1-apostasy-gambit-1-the-black-sepulchre": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 8,
+   "source": "front matter"
+  },
+  {
+   "chapter": 1,
+   "start": 9,
+   "source": "heading",
+   "end": 20
+  },
+  {
+   "chapter": 2,
+   "start": 21,
+   "source": "heading",
+   "end": 46
+  },
+  {
+   "chapter": 3,
+   "start": 47,
+   "source": "heading",
+   "end": 56
+  },
+  {
+   "chapter": 4,
+   "start": 57,
+   "source": "heading",
+   "end": 73
+  }
+ ],
+ "dh1-apostasy-gambit-2-church-of-the-damned": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 8,
+   "source": "front matter"
+  },
+  {
+   "chapter": 1,
+   "start": 9,
+   "source": "heading",
+   "end": 28
+  },
+  {
+   "chapter": 2,
+   "start": 29,
+   "source": "heading",
+   "end": 52
+  },
+  {
+   "chapter": 3,
+   "start": 53,
+   "source": "heading",
+   "end": 71
+  }
+ ],
+ "dh1-apostasy-gambit-3-the-chaos-commandment": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 10,
+   "source": "front matter"
+  },
+  {
+   "chapter": 1,
+   "start": 11,
+   "source": "heading",
+   "end": 28
+  },
+  {
+   "chapter": 2,
+   "start": 29,
+   "source": "heading",
+   "end": 50
+  },
+  {
+   "chapter": 3,
+   "start": 51,
+   "source": "heading",
+   "end": 58
+  },
+  {
+   "chapter": 4,
+   "start": 59,
+   "source": "heading",
+   "end": 72
+  }
+ ],
+ "dh1-purge-the-unclean": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 52,
+   "source": "front matter"
+  },
+  {
+   "chapter": 2,
+   "start": 53,
+   "source": "heading",
+   "end": 92
+  },
+  {
+   "chapter": 3,
+   "start": 93,
+   "source": "heading",
+   "end": 142
+  }
+ ],
+ "dh1-edge-of-darkness": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 48,
+   "source": "whole book"
+  }
+ ],
+ "dh1-sh-extra-characters": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 2,
+   "source": "whole book"
+  }
+ ],
+ "dh1-shattered-hope-big": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 34,
+   "source": "whole book"
+  }
+ ],
+ "dh1-haarlock-s-legacy-01-tattered-fates": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 14,
+   "source": "front matter"
+  },
+  {
+   "chapter": 2,
+   "start": 15,
+   "source": "heading",
+   "end": 30
+  },
+  {
+   "chapter": 3,
+   "start": 31,
+   "source": "heading",
+   "end": 42
+  },
+  {
+   "chapter": 4,
+   "start": 43,
+   "source": "heading",
+   "end": 71
+  }
+ ],
+ "dh1-haarlock-s-legacy-02-damned-cities": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 10,
+   "source": "front matter"
+  },
+  {
+   "chapter": 1,
+   "start": 11,
+   "source": "heading",
+   "end": 20
+  },
+  {
+   "chapter": 2,
+   "start": 21,
+   "source": "heading",
+   "end": 72
+  }
+ ],
+ "dh1-haarlock-s-legacy-03-dead-stars": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 18,
+   "source": "front matter"
+  },
+  {
+   "chapter": 1,
+   "start": 19,
+   "source": "heading",
+   "end": 26
+  },
+  {
+   "chapter": 2,
+   "start": 27,
+   "source": "heading",
+   "end": 74
+  }
+ ],
+ "dh1-darkheresy-errata-v3-0": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 15,
+   "source": "whole book"
+  }
+ ],
+ "dh2-character-creation-supplement": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 15,
+   "source": "whole book"
+  }
+ ],
+ "dh2-character-creation-tables": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 1,
+   "source": "whole book"
+  }
+ ],
+ "dh2-enemies-beyond-character-creation-supplement": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 8,
+   "source": "whole book"
+  }
+ ],
+ "dh2-enemies-within-character-creation-supplement": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 8,
+   "source": "whole book"
+  }
+ ],
+ "dh2-enemies-without-character-creation-supplement": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 8,
+   "source": "whole book"
+  }
+ ],
+ "dh2-random-character-background-tables": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 1,
+   "source": "whole book"
+  }
+ ],
+ "dh2-forgotten-gods": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 6,
+   "source": "front matter"
+  },
+  {
+   "chapter": 1,
+   "start": 7,
+   "source": "footer",
+   "end": 56
+  },
+  {
+   "chapter": 2,
+   "start": 57,
+   "source": "footer",
+   "end": 108
+  },
+  {
+   "chapter": 3,
+   "start": 109,
+   "source": "footer",
+   "end": 146
+  }
+ ],
+ "dh2-core-rulebook": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 20,
+   "source": "front matter"
+  },
+  {
+   "chapter": 1,
+   "start": 21,
+   "source": "footer",
+   "end": 27
+  },
+  {
+   "chapter": 2,
+   "start": 28,
+   "source": "footer",
+   "end": 94
+  },
+  {
+   "chapter": 3,
+   "start": 95,
+   "source": "footer",
+   "end": 119
+  },
+  {
+   "chapter": 4,
+   "start": 120,
+   "source": "footer",
+   "end": 140
+  },
+  {
+   "chapter": 5,
+   "start": 141,
+   "source": "footer",
+   "end": 192
+  },
+  {
+   "chapter": 6,
+   "start": 193,
+   "source": "footer",
+   "end": 215
+  },
+  {
+   "chapter": 7,
+   "start": 216,
+   "source": "footer",
+   "end": 264
+  },
+  {
+   "chapter": 8,
+   "start": 265,
+   "source": "footer",
+   "end": 300
+  },
+  {
+   "chapter": 9,
+   "start": 301,
+   "source": "footer",
+   "end": 319
+  },
+  {
+   "chapter": 10,
+   "start": 320,
+   "source": "footer",
+   "end": 349
+  },
+  {
+   "chapter": 11,
+   "start": 350,
+   "source": "footer",
+   "end": 379
+  },
+  {
+   "chapter": 12,
+   "start": 380,
+   "source": "footer",
+   "end": 418
+  },
+  {
+   "chapter": 13,
+   "start": 419,
+   "source": "footer",
+   "end": 449
+  }
+ ],
+ "dh2-enemies-beyond": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 6,
+   "source": "front matter"
+  },
+  {
+   "chapter": 1,
+   "start": 7,
+   "source": "footer",
+   "end": 25
+  },
+  {
+   "chapter": 2,
+   "start": 26,
+   "source": "footer",
+   "end": 76
+  },
+  {
+   "chapter": 3,
+   "start": 77,
+   "source": "footer",
+   "end": 146
+  }
+ ],
+ "dh2-enemies-without": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 7,
+   "source": "front matter"
+  },
+  {
+   "chapter": 1,
+   "start": 8,
+   "source": "footer",
+   "end": 26
+  },
+  {
+   "chapter": 2,
+   "start": 27,
+   "source": "footer",
+   "end": 75
+  },
+  {
+   "chapter": 3,
+   "start": 76,
+   "source": "footer",
+   "end": 147
+  }
+ ],
+ "dh2-enemies-within": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 5,
+   "source": "front matter"
+  },
+  {
+   "chapter": 1,
+   "start": 6,
+   "source": "footer",
+   "end": 23
+  },
+  {
+   "chapter": 2,
+   "start": 24,
+   "source": "footer",
+   "end": 78
+  },
+  {
+   "chapter": 3,
+   "start": 79,
+   "source": "footer",
+   "end": 146
+  }
+ ],
+ "dh2-gamemaster-s-kit-book": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 2,
+   "source": "front matter"
+  },
+  {
+   "chapter": 1,
+   "start": 3,
+   "source": "footer",
+   "end": 25
+  },
+  {
+   "chapter": 2,
+   "start": 26,
+   "source": "footer",
+   "end": 32
+  }
+ ],
+ "dh2-dark-heresy-2nd-ed-faq-v12": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 8,
+   "source": "front matter"
+  },
+  {
+   "chapter": 4,
+   "start": 9,
+   "source": "heading",
+   "end": 10
+  },
+  {
+   "chapter": 5,
+   "start": 11,
+   "source": "heading",
+   "end": 11
+  },
+  {
+   "chapter": 6,
+   "start": 12,
+   "source": "heading",
+   "end": 12
+  },
+  {
+   "chapter": 7,
+   "start": 13,
+   "source": "heading",
+   "end": 13
+  }
+ ],
+ "dw-arkoflostsouls": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 14,
+   "source": "front matter"
+  },
+  {
+   "chapter": 1,
+   "start": 15,
+   "source": "heading",
+   "end": 36
+  },
+  {
+   "chapter": 2,
+   "start": 37,
+   "source": "heading",
+   "end": 58
+  },
+  {
+   "chapter": 3,
+   "start": 59,
+   "source": "heading",
+   "end": 92
+  },
+  {
+   "chapter": 4,
+   "start": 93,
+   "source": "heading",
+   "end": 145
+  }
+ ],
+ "dw-emperorprotects": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 145,
+   "source": "whole book"
+  }
+ ],
+ "dw-fallingstar": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 36,
+   "source": "whole book"
+  }
+ ],
+ "dw-final-sanction-additional-characters": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 2,
+   "source": "whole book"
+  }
+ ],
+ "dw-finalsanction": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 40,
+   "source": "whole book"
+  }
+ ],
+ "dw-oblivionsedge": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 23,
+   "source": "whole book"
+  }
+ ],
+ "dw-risingtempest": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 117,
+   "source": "front matter"
+  },
+  {
+   "chapter": 1,
+   "start": 118,
+   "source": "heading",
+   "end": 124
+  },
+  {
+   "chapter": 2,
+   "start": 125,
+   "source": "heading",
+   "end": 129
+  },
+  {
+   "chapter": 3,
+   "start": 130,
+   "source": "heading",
+   "end": 142
+  }
+ ],
+ "dw-game-master-s-kit": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 34,
+   "source": "whole book"
+  }
+ ],
+ "dw-living-errata-v1-1": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 14,
+   "source": "whole book"
+  }
+ ],
+ "dw-ultramarines-extra-characters": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 3,
+   "source": "whole book"
+  }
+ ],
+ "dw-achilusassault": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 5,
+   "source": "front matter"
+  },
+  {
+   "chapter": 1,
+   "start": 6,
+   "source": "toc",
+   "end": 12
+  },
+  {
+   "chapter": 2,
+   "start": 13,
+   "source": "heading",
+   "end": 41
+  },
+  {
+   "chapter": 3,
+   "start": 42,
+   "source": "heading",
+   "end": 69
+  },
+  {
+   "chapter": 4,
+   "start": 70,
+   "source": "heading",
+   "end": 101
+  },
+  {
+   "chapter": 5,
+   "start": 102,
+   "source": "heading",
+   "end": 132
+  },
+  {
+   "chapter": 6,
+   "start": 133,
+   "source": "heading",
+   "end": 144
+  }
+ ],
+ "dw-jerichoreach": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 5,
+   "source": "front matter"
+  },
+  {
+   "chapter": 1,
+   "start": 6,
+   "source": "toc",
+   "end": 56
+  },
+  {
+   "chapter": 2,
+   "start": 57,
+   "source": "heading",
+   "end": 110
+  },
+  {
+   "chapter": 3,
+   "start": 111,
+   "source": "heading",
+   "end": 208
+  },
+  {
+   "chapter": 4,
+   "start": 209,
+   "source": "heading",
+   "end": 239
+  }
+ ],
+ "dw-knownofear": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 12,
+   "source": "whole book"
+  }
+ ],
+ "dw-markofthexenos": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 8,
+   "source": "front matter"
+  },
+  {
+   "chapter": 1,
+   "start": 9,
+   "source": "heading",
+   "end": 76
+  },
+  {
+   "chapter": 2,
+   "start": 77,
+   "source": "heading",
+   "end": 98
+  },
+  {
+   "chapter": 3,
+   "start": 99,
+   "source": "heading",
+   "end": 130
+  },
+  {
+   "chapter": 4,
+   "start": 131,
+   "source": "heading",
+   "end": 144
+  }
+ ],
+ "dw-nemesisincident": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 8,
+   "source": "whole book"
+  }
+ ],
+ "dw-outerreach": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 6,
+   "source": "front matter"
+  },
+  {
+   "chapter": 1,
+   "start": 7,
+   "source": "toc",
+   "end": 48
+  },
+  {
+   "chapter": 2,
+   "start": 49,
+   "source": "heading",
+   "end": 100
+  },
+  {
+   "chapter": 3,
+   "start": 101,
+   "source": "heading",
+   "end": 146
+  }
+ ],
+ "dw-corerulebook": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 22,
+   "source": "front matter"
+  },
+  {
+   "chapter": 1,
+   "start": 23,
+   "source": "heading",
+   "end": 56
+  },
+  {
+   "chapter": 2,
+   "start": 57,
+   "source": "heading",
+   "end": 92
+  },
+  {
+   "chapter": 3,
+   "start": 93,
+   "source": "heading",
+   "end": 108
+  },
+  {
+   "chapter": 4,
+   "start": 109,
+   "source": "heading",
+   "end": 138
+  },
+  {
+   "chapter": 5,
+   "start": 139,
+   "source": "heading",
+   "end": 180
+  },
+  {
+   "chapter": 6,
+   "start": 181,
+   "source": "heading",
+   "end": 202
+  },
+  {
+   "chapter": 7,
+   "start": 203,
+   "source": "heading",
+   "end": 234
+  },
+  {
+   "chapter": 8,
+   "start": 235,
+   "source": "heading",
+   "end": 264
+  },
+  {
+   "chapter": 9,
+   "start": 265,
+   "source": "heading",
+   "end": 284
+  },
+  {
+   "chapter": 10,
+   "start": 285,
+   "source": "heading",
+   "end": 304
+  },
+  {
+   "chapter": 11,
+   "start": 305,
+   "source": "heading",
+   "end": 322
+  },
+  {
+   "chapter": 12,
+   "start": 323,
+   "source": "heading",
+   "end": 358
+  },
+  {
+   "chapter": 13,
+   "start": 359,
+   "source": "heading",
+   "end": 378
+  },
+  {
+   "chapter": 14,
+   "start": 379,
+   "source": "heading",
+   "end": 401
+  }
+ ],
+ "dw-emperorschosen": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 6,
+   "source": "front matter"
+  },
+  {
+   "chapter": 1,
+   "start": 7,
+   "source": "toc",
+   "end": 28
+  },
+  {
+   "chapter": 2,
+   "start": 29,
+   "source": "heading",
+   "end": 78
+  },
+  {
+   "chapter": 3,
+   "start": 79,
+   "source": "heading",
+   "end": 108
+  },
+  {
+   "chapter": 4,
+   "start": 109,
+   "source": "heading",
+   "end": 143
+  }
+ ],
+ "dw-firstfounding": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 6,
+   "source": "front matter"
+  },
+  {
+   "chapter": 1,
+   "start": 7,
+   "source": "toc",
+   "end": 36
+  },
+  {
+   "chapter": 2,
+   "start": 37,
+   "source": "heading",
+   "end": 76
+  },
+  {
+   "chapter": 3,
+   "start": 77,
+   "source": "heading",
+   "end": 96
+  },
+  {
+   "chapter": 4,
+   "start": 97,
+   "source": "heading",
+   "end": 114
+  },
+  {
+   "chapter": 5,
+   "start": 115,
+   "source": "heading",
+   "end": 122
+  },
+  {
+   "chapter": 6,
+   "start": 123,
+   "source": "heading",
+   "end": 146
+  }
+ ],
+ "dw-honourthechapter": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 8,
+   "source": "front matter"
+  },
+  {
+   "chapter": 1,
+   "start": 9,
+   "source": "toc",
+   "end": 98
+  },
+  {
+   "chapter": 2,
+   "start": 99,
+   "source": "toc",
+   "end": 124
+  },
+  {
+   "chapter": 3,
+   "start": 125,
+   "source": "toc",
+   "end": 138
+  },
+  {
+   "chapter": 4,
+   "start": 139,
+   "source": "toc",
+   "end": 146
+  }
+ ],
+ "dw-ritesofbattle": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 8,
+   "source": "front matter"
+  },
+  {
+   "chapter": 1,
+   "start": 9,
+   "source": "heading",
+   "end": 74
+  },
+  {
+   "chapter": 2,
+   "start": 75,
+   "source": "heading",
+   "end": 134
+  },
+  {
+   "chapter": 3,
+   "start": 135,
+   "source": "heading",
+   "end": 164
+  },
+  {
+   "chapter": 4,
+   "start": 165,
+   "source": "heading",
+   "end": 200
+  },
+  {
+   "chapter": 5,
+   "start": 201,
+   "source": "heading",
+   "end": 228
+  },
+  {
+   "chapter": 6,
+   "start": 229,
+   "source": "heading",
+   "end": 254
+  }
+ ],
+ "ow-eleventh-hour-additional-characters": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 3,
+   "source": "whole book"
+  }
+ ],
+ "ow-eleventh-hour": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 32,
+   "source": "whole book"
+  }
+ ],
+ "ow-final-testament": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 20,
+   "source": "front matter"
+  },
+  {
+   "chapter": 1,
+   "start": 21,
+   "source": "heading",
+   "end": 54
+  },
+  {
+   "chapter": 2,
+   "start": 55,
+   "source": "heading",
+   "end": 88
+  },
+  {
+   "chapter": 3,
+   "start": 89,
+   "source": "heading",
+   "end": 146
+  }
+ ],
+ "ow-no-surrender": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 18,
+   "source": "front matter"
+  },
+  {
+   "chapter": 1,
+   "start": 19,
+   "source": "heading",
+   "end": 52
+  },
+  {
+   "chapter": 2,
+   "start": 53,
+   "source": "heading",
+   "end": 86
+  },
+  {
+   "chapter": 3,
+   "start": 87,
+   "source": "heading",
+   "end": 146
+  }
+ ],
+ "ow-salvaging-solace": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 32,
+   "source": "whole book"
+  }
+ ],
+ "ow-only-war-living-errata-v1-0-hqfin": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 6,
+   "source": "whole book"
+  }
+ ],
+ "ow-core-rulebook": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 28,
+   "source": "front matter"
+  },
+  {
+   "chapter": 1,
+   "start": 29,
+   "source": "heading",
+   "end": 40
+  },
+  {
+   "chapter": 2,
+   "start": 41,
+   "source": "heading",
+   "end": 72
+  },
+  {
+   "chapter": 3,
+   "start": 73,
+   "source": "heading",
+   "end": 112
+  },
+  {
+   "chapter": 4,
+   "start": 113,
+   "source": "heading",
+   "end": 136
+  },
+  {
+   "chapter": 5,
+   "start": 137,
+   "source": "heading",
+   "end": 160
+  },
+  {
+   "chapter": 6,
+   "start": 161,
+   "source": "heading",
+   "end": 222
+  },
+  {
+   "chapter": 7,
+   "start": 223,
+   "source": "heading",
+   "end": 240
+  },
+  {
+   "chapter": 8,
+   "start": 241,
+   "source": "heading",
+   "end": 288
+  },
+  {
+   "chapter": 9,
+   "start": 289,
+   "source": "heading",
+   "end": 314
+  },
+  {
+   "chapter": 10,
+   "start": 315,
+   "source": "heading",
+   "end": 350
+  },
+  {
+   "chapter": 11,
+   "start": 351,
+   "source": "heading",
+   "end": 376
+  },
+  {
+   "chapter": 12,
+   "start": 377,
+   "source": "heading",
+   "end": 402
+  }
+ ],
+ "ow-enemies-of-the-imperium": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 8,
+   "source": "front matter"
+  },
+  {
+   "chapter": 1,
+   "start": 9,
+   "source": "heading",
+   "end": 36
+  },
+  {
+   "chapter": 2,
+   "start": 37,
+   "source": "heading",
+   "end": 69
+  },
+  {
+   "chapter": 3,
+   "start": 70,
+   "source": "heading",
+   "end": 124
+  },
+  {
+   "chapter": 4,
+   "start": 125,
+   "source": "heading",
+   "end": 146
+  }
+ ],
+ "ow-game-master-s-kit": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 40,
+   "source": "whole book"
+  }
+ ],
+ "ow-hammer-of-the-emperor": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 4,
+   "source": "front matter"
+  },
+  {
+   "chapter": 1,
+   "start": 5,
+   "source": "toc",
+   "end": 52
+  },
+  {
+   "chapter": 2,
+   "start": 53,
+   "source": "heading",
+   "end": 92
+  },
+  {
+   "chapter": 3,
+   "start": 93,
+   "source": "heading",
+   "end": 146
+  }
+ ],
+ "ow-shield-of-humanity": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 14,
+   "source": "front matter"
+  },
+  {
+   "chapter": 1,
+   "start": 15,
+   "source": "heading",
+   "end": 42
+  },
+  {
+   "chapter": 2,
+   "start": 43,
+   "source": "heading",
+   "end": 100
+  },
+  {
+   "chapter": 3,
+   "start": 101,
+   "source": "heading",
+   "end": 145
+  }
+ ],
+ "rt-dark-frontier": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 12,
+   "source": "whole book"
+  }
+ ],
+ "rt-forsaken-bounty-additional-characters": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 2,
+   "source": "whole book"
+  }
+ ],
+ "rt-forsaken-bounty": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 24,
+   "source": "whole book"
+  }
+ ],
+ "rt-lure-of-the-expanse-traitor-s-nexus": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 9,
+   "source": "whole book"
+  }
+ ],
+ "rt-lure-of-the-expanse": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 145,
+   "source": "whole book"
+  }
+ ],
+ "rt-shedding-light": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 32,
+   "source": "whole book"
+  }
+ ],
+ "rt-the-soul-reaver": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 26,
+   "source": "front matter"
+  },
+  {
+   "chapter": 1,
+   "start": 27,
+   "source": "heading",
+   "end": 48
+  },
+  {
+   "chapter": 2,
+   "start": 49,
+   "source": "heading",
+   "end": 74
+  },
+  {
+   "chapter": 3,
+   "start": 75,
+   "source": "heading",
+   "end": 96
+  },
+  {
+   "chapter": 4,
+   "start": 97,
+   "source": "heading",
+   "end": 144
+  }
+ ],
+ "rt-twilight-crusade": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 31,
+   "source": "front matter"
+  },
+  {
+   "chapter": 2,
+   "start": 32,
+   "source": "heading",
+   "end": 63
+  },
+  {
+   "chapter": 3,
+   "start": 64,
+   "source": "heading",
+   "end": 120
+  }
+ ],
+ "rt-warpstorm-1-the-frozen-reaches": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 5,
+   "source": "front matter"
+  },
+  {
+   "chapter": 1,
+   "start": 6,
+   "source": "toc",
+   "end": 14
+  },
+  {
+   "chapter": 2,
+   "start": 15,
+   "source": "heading",
+   "end": 74
+  }
+ ],
+ "rt-warpstorm-2-citadel-of-skulls": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 14,
+   "source": "front matter"
+  },
+  {
+   "chapter": 2,
+   "start": 15,
+   "source": "heading",
+   "end": 72
+  }
+ ],
+ "rt-warpstorm-3-fallen-suns": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 14,
+   "source": "front matter"
+  },
+  {
+   "chapter": 2,
+   "start": 15,
+   "source": "heading",
+   "end": 74
+  }
+ ],
+ "rt-fear-and-loathing-1-5-2": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 2,
+   "source": "front matter"
+  },
+  {
+   "chapter": 1,
+   "start": 3,
+   "source": "toc",
+   "end": 70
+  },
+  {
+   "chapter": 2,
+   "start": 71,
+   "source": "heading",
+   "end": 104
+  },
+  {
+   "chapter": 3,
+   "start": 105,
+   "source": "heading",
+   "end": 123
+  }
+ ],
+ "rt-converted-dark-heresy-psychic-powers": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 13,
+   "source": "whole book"
+  }
+ ],
+ "rt-eldar-character-guide": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 10,
+   "source": "front matter"
+  },
+  {
+   "chapter": 2,
+   "start": 11,
+   "source": "heading",
+   "end": 23
+  },
+  {
+   "chapter": 3,
+   "start": 24,
+   "source": "heading",
+   "end": 45
+  },
+  {
+   "chapter": 4,
+   "start": 46,
+   "source": "heading",
+   "end": 54
+  },
+  {
+   "chapter": 5,
+   "start": 55,
+   "source": "heading",
+   "end": 62
+  },
+  {
+   "chapter": 6,
+   "start": 63,
+   "source": "heading",
+   "end": 68
+  },
+  {
+   "chapter": 7,
+   "start": 69,
+   "source": "heading",
+   "end": 79
+  },
+  {
+   "chapter": 8,
+   "start": 80,
+   "source": "heading",
+   "end": 88
+  }
+ ],
+ "rt-the-fringe-is-yours": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 3,
+   "source": "front matter"
+  },
+  {
+   "chapter": 1,
+   "start": 4,
+   "source": "toc",
+   "end": 52
+  },
+  {
+   "chapter": 2,
+   "start": 53,
+   "source": "toc",
+   "end": 84
+  },
+  {
+   "chapter": 3,
+   "start": 85,
+   "source": "toc",
+   "end": 108
+  },
+  {
+   "chapter": 4,
+   "start": 109,
+   "source": "toc",
+   "end": 162
+  }
+ ],
+ "rt-drydock": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 7,
+   "source": "whole book"
+  }
+ ],
+ "rt-epoch-koronus": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 13,
+   "source": "whole book"
+  }
+ ],
+ "rt-secrets-of-the-expanse": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 6,
+   "source": "whole book"
+  }
+ ],
+ "rt-stars-of-inequity": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 5,
+   "source": "front matter"
+  },
+  {
+   "chapter": 1,
+   "start": 6,
+   "source": "toc",
+   "end": 52
+  },
+  {
+   "chapter": 2,
+   "start": 53,
+   "source": "heading",
+   "end": 98
+  },
+  {
+   "chapter": 3,
+   "start": 99,
+   "source": "heading",
+   "end": 124
+  },
+  {
+   "chapter": 4,
+   "start": 125,
+   "source": "heading",
+   "end": 146
+  }
+ ],
+ "rt-the-dark-kin-soul-reaver-companion": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 13,
+   "source": "whole book"
+  }
+ ],
+ "rt-the-navis-primer": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 6,
+   "source": "front matter"
+  },
+  {
+   "chapter": 1,
+   "start": 7,
+   "source": "override",
+   "end": 26
+  },
+  {
+   "chapter": 2,
+   "start": 27,
+   "source": "override",
+   "end": 48
+  },
+  {
+   "chapter": 3,
+   "start": 49,
+   "source": "override",
+   "end": 88
+  },
+  {
+   "chapter": 4,
+   "start": 89,
+   "source": "override",
+   "end": 114
+  },
+  {
+   "chapter": 5,
+   "start": 115,
+   "source": "override",
+   "end": 146
+  }
+ ],
+ "rt-errata-v-1-4-hq": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 13,
+   "source": "whole book"
+  }
+ ],
+ "rt-battlefleetkoronus": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 6,
+   "source": "front matter"
+  },
+  {
+   "chapter": 1,
+   "start": 7,
+   "source": "toc",
+   "end": 44
+  },
+  {
+   "chapter": 2,
+   "start": 45,
+   "source": "heading",
+   "end": 74
+  },
+  {
+   "chapter": 3,
+   "start": 75,
+   "source": "heading",
+   "end": 112
+  },
+  {
+   "chapter": 4,
+   "start": 113,
+   "source": "heading",
+   "end": 147
+  }
+ ],
+ "rt-corerulebook": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 12,
+   "source": "front matter"
+  },
+  {
+   "chapter": 1,
+   "start": 13,
+   "source": "heading",
+   "end": 36
+  },
+  {
+   "chapter": 2,
+   "start": 37,
+   "source": "heading",
+   "end": 74
+  },
+  {
+   "chapter": 3,
+   "start": 75,
+   "source": "heading",
+   "end": 90
+  },
+  {
+   "chapter": 4,
+   "start": 91,
+   "source": "heading",
+   "end": 110
+  },
+  {
+   "chapter": 5,
+   "start": 111,
+   "source": "heading",
+   "end": 154
+  },
+  {
+   "chapter": 6,
+   "start": 155,
+   "source": "heading",
+   "end": 174
+  },
+  {
+   "chapter": 7,
+   "start": 175,
+   "source": "heading",
+   "end": 188
+  },
+  {
+   "chapter": 8,
+   "start": 189,
+   "source": "heading",
+   "end": 230
+  },
+  {
+   "chapter": 9,
+   "start": 231,
+   "source": "heading",
+   "end": 286
+  },
+  {
+   "chapter": 10,
+   "start": 287,
+   "source": "heading",
+   "end": 302
+  },
+  {
+   "chapter": 11,
+   "start": 303,
+   "source": "heading",
+   "end": 320
+  },
+  {
+   "chapter": 12,
+   "start": 321,
+   "source": "heading",
+   "end": 336
+  },
+  {
+   "chapter": 13,
+   "start": 337,
+   "source": "heading",
+   "end": 364
+  },
+  {
+   "chapter": 14,
+   "start": 365,
+   "source": "heading",
+   "end": 380
+  },
+  {
+   "chapter": 15,
+   "start": 381,
+   "source": "heading",
+   "end": 402
+  }
+ ],
+ "rt-edgeoftheabyss": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 6,
+   "source": "front matter"
+  },
+  {
+   "chapter": 1,
+   "start": 7,
+   "source": "toc",
+   "end": 16
+  },
+  {
+   "chapter": 2,
+   "start": 17,
+   "source": "heading",
+   "end": 50
+  },
+  {
+   "chapter": 3,
+   "start": 51,
+   "source": "heading",
+   "end": 100
+  },
+  {
+   "chapter": 4,
+   "start": 101,
+   "source": "heading",
+   "end": 118
+  },
+  {
+   "chapter": 5,
+   "start": 119,
+   "source": "heading",
+   "end": 147
+  }
+ ],
+ "rt-faithandcoin": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 6,
+   "source": "front matter"
+  },
+  {
+   "chapter": 1,
+   "start": 7,
+   "source": "toc",
+   "end": 40
+  },
+  {
+   "chapter": 2,
+   "start": 41,
+   "source": "heading",
+   "end": 66
+  },
+  {
+   "chapter": 3,
+   "start": 67,
+   "source": "heading",
+   "end": 110
+  },
+  {
+   "chapter": 4,
+   "start": 111,
+   "source": "heading",
+   "end": 145
+  }
+ ],
+ "rt-hostileacquisitions": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 6,
+   "source": "front matter"
+  },
+  {
+   "chapter": 1,
+   "start": 7,
+   "source": "toc",
+   "end": 30
+  },
+  {
+   "chapter": 2,
+   "start": 31,
+   "source": "heading",
+   "end": 80
+  },
+  {
+   "chapter": 3,
+   "start": 81,
+   "source": "heading",
+   "end": 110
+  },
+  {
+   "chapter": 4,
+   "start": 111,
+   "source": "heading",
+   "end": 130
+  },
+  {
+   "chapter": 5,
+   "start": 131,
+   "source": "heading",
+   "end": 147
+  }
+ ],
+ "rt-intothestorm": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 8,
+   "source": "front matter"
+  },
+  {
+   "chapter": 1,
+   "start": 9,
+   "source": "heading",
+   "end": 46
+  },
+  {
+   "chapter": 2,
+   "start": 47,
+   "source": "heading",
+   "end": 110
+  },
+  {
+   "chapter": 3,
+   "start": 111,
+   "source": "heading",
+   "end": 148
+  },
+  {
+   "chapter": 4,
+   "start": 149,
+   "source": "heading",
+   "end": 170
+  },
+  {
+   "chapter": 5,
+   "start": 171,
+   "source": "heading",
+   "end": 188
+  },
+  {
+   "chapter": 6,
+   "start": 189,
+   "source": "heading",
+   "end": 204
+  },
+  {
+   "chapter": 7,
+   "start": 205,
+   "source": "heading",
+   "end": 234
+  },
+  {
+   "chapter": 8,
+   "start": 235,
+   "source": "heading",
+   "end": 257
+  }
+ ],
+ "rt-taucharacterguide": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 44,
+   "source": "whole book"
+  }
+ ],
+ "rt-thegamemasterskit-sourcebook": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 33,
+   "source": "whole book"
+  }
+ ],
+ "rt-thekoronusbestiary": [
+  {
+   "chapter": 0,
+   "start": 1,
+   "end": 147,
+   "source": "whole book"
+  }
+ ]
+}

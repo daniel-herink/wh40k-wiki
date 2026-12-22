@@ -3,9 +3,9 @@ title: "Flameburst"
 slug: flameburst
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-22
 lines: [rt]
-tags: [weapon, line-rt, no-description]
+tags: [weapon, line-rt]
 sources:
   - "rt/rt-hostileacquisitions p50"
 class: ["Basic"]
@@ -21,7 +21,9 @@ class: ["Basic"]
 
 ## Description
 
-_No description in source._
+Created by heretek munitionsmiths in the Breaking Yards, this pattern of flamer has become widespread amongst those who cannot or will not deal with legitimate sources of technology. The fuel is run through a crude but effective compressor before reaching the nozzle, generating brief gouts of flaming promethium that reach further than those projected from conventional flamers. However, the compressor pump does not work quickly, causing a seconds-long delay between shots. Even so, it’s popular amongst the constant fighting that takes place in the Breaking Yards. A flameburst flamer fires in a metre-wide jet, rather than a 30 degree arc. A flameburst flamer may use any special flamer ammunition.
+
+_Source: RT hostileacquisitions, p. 52 (described under “Flamer (Flameburst)”)_
 
 ## Category notes
 

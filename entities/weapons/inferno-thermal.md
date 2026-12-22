@@ -5,7 +5,7 @@ type: weapon
 created: 2026-12-18
 updated: 2026-12-22
 lines: [dh1]
-tags: [weapon, line-dh1, no-description]
+tags: [weapon, line-dh1]
 sources:
   - "dh1/dh1-the-inquisitor-s-handbook p178"
 class: ["Thrown"]
@@ -21,8 +21,6 @@ class: ["Thrown"]
 
 ## Description
 
-_No description in source._
+These devices explode with a shower of molten metal as their incendiary fuel ignites. They are not as powerful as a melta-bomb and thus cannot burn though most armour, but are useful for melting down simple barricades and doors or for starting fires. These grenades can be purchased to be used either by hand (thrown) or in grenade or RPG launchers. They can also be found in missile form. w
 
-## Category notes
-
-**Inferno Thermal Grenade** (DH1 The Inquisitor's Handbook, p. 177): These devices explode with a shower of molten metal as their incendiary fuel ignites. They are not as powerful as a melta-bomb and thus cannot burn though most armour, but are useful for melting down simple barricades and doors or for starting fires. These grenades can be purchased to be used either by hand (thrown) or in grenade or RPG launchers. They can also be found in missile form. w
+_Source: DH1 The Inquisitor's Handbook, p. 177 (described under “Inferno Thermal Grenade”)_

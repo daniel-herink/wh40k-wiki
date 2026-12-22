@@ -3,9 +3,9 @@ title: "Lorgar's Bane"
 slug: lorgars-bane
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-22
 lines: [dw]
-tags: [weapon, line-dw, no-description]
+tags: [weapon, line-dw]
 sources:
   - "dw/dw-honourthechapter p135"
 class: ["Melee"]
@@ -21,4 +21,6 @@ class: ["Melee"]
 
 ## Description
 
-_No description in source._
+Over one hundred Traitor Space Marines from the Word Bearers Legion have met their end at the razor edge of this power axe, now called Lorgar’s Bane for its bloody work. It resides for the moment, in the vaults of Erioch, but as the stories of the Word Bearers assault on the Black Consuls spread, some wonder if it will be brought against its ancient foes once more… Lorgar’s Bane is an Astartes power axe with the Felling (1) and Sanctified Qualities. The wielder has an effective Fear Rating of 2 against Chaos Space Marines, increased to 3 against members of the Word Bearers Legion. However, Word Bearers double the effects of relevant Hatred talents against the wielder.
+
+_Source: DW honourthechapter, p. 130 (described under “Lorgar’s Bane (Black Consuls)”)_

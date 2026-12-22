@@ -10,6 +10,7 @@
    "table_page": 133,
    "section": "Ranged",
    "match": null,
+   "chapter": 0,
    "categories": []
   },
   {
@@ -20,6 +21,7 @@
    "table_page": 133,
    "section": "Melee",
    "match": null,
+   "chapter": 0,
    "categories": []
   }
  ]

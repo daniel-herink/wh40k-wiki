@@ -3,9 +3,9 @@ title: "Lidhl Power Armour"
 slug: lidhl-power-armour
 type: armour
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-22
 lines: [dh1]
-tags: [armour, line-dh1, no-description]
+tags: [armour, line-dh1]
 sources:
   - "dh1/dh1-the-inquisitor-s-handbook p182"
 ---
@@ -20,4 +20,6 @@ sources:
 
 ## Description
 
-_No description in source._
+Despite its heavily ornamented and impressive visage, this armour it is at the low end of protective value. It sees the most widespread use among the officers of the Scintillan Guard, for it allows a great deal of customisation to better display their heraldry and accomplishments.
+
+_Source: DH1 The Inquisitor's Handbook, p. 182 (described under “Lidhl Light Power Armour”)_

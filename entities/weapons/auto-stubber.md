@@ -3,9 +3,9 @@ title: "Auto-Stubber"
 slug: auto-stubber
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-22
 lines: [rt]
-tags: [weapon, line-rt, no-description]
+tags: [weapon, line-rt]
 sources:
   - "rt/rt-hostileacquisitions p50"
 class: ["Basic"]
@@ -21,7 +21,9 @@ class: ["Basic"]
 
 ## Description
 
-_No description in source._
+Sometimes found in Battlefleet Calixis arms lockers as an alternative to shotguns, the so-called Wrath-pattern stubbers utilise a similar fragmenting round to the more common Naval Pistols. This increases stopping power, while reducing the chance of dangerous ricochets or damage to important components when repelling a boarding action. The weapon may use any kind of special ammunition normally available to an autogun, but if any special ammo is used, the weapon’s attacks lose the Tearing quality.
+
+_Source: RT hostileacquisitions, p. 50 (described under “Auto-stubber (Wrath)”)_
 
 ## Category notes
 

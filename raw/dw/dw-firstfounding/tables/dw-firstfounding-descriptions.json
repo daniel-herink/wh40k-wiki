@@ -10,6 +10,7 @@
    "table_page": 43,
    "section": null,
    "match": "exact",
+   "chapter": 2,
    "page": 42,
    "heading": "Bloodfist",
    "text": "A unique variation on the traditional dreadnought close combat weapon, the Bloodfist is unique to Blood Angels and their successors, mounting longer “fingers” and designed to rip and tear more swiftly through flesh, bone and armour.",
@@ -24,6 +25,7 @@
    "table_page": 43,
    "section": null,
    "match": "exact",
+   "chapter": 2,
    "page": 42,
    "heading": "Blood talon",
    "text": "Replacing the normal armoured Bloodfist with long, crackling talons reminiscent of a lightning claw, Blood Talons are only ever mounted in pairs upon Furioso Dreadnoughts. When a Dreadnought is equipped with Blood Talons, it does an additional 2 points of damage per Degree of Success on the Attack Roll.",
@@ -38,6 +40,7 @@
    "table_page": 43,
    "section": null,
    "match": null,
+   "chapter": 2,
    "categories": [
     {
      "heading": "dreadnought force weapon",
@@ -57,6 +60,7 @@
    "table_page": 43,
    "section": null,
    "match": "exact",
+   "chapter": 2,
    "page": 43,
    "heading": "frag Cannon",
    "text": "Used as a close assault weapon on Furioso Dreadnoughts, Frag Cannons are loaded with specially-manufactured hollow adamantium shells, which fracture at the moment of firing. The resultant hail of razor-sharp shrapnel is deadly to unarmoured and armoured targets alike.",
@@ -70,7 +74,12 @@
    "kind": "weapon-ranged",
    "table_page": 98,
    "section": null,
-   "match": null,
+   "match": "contained",
+   "chapter": 4,
+   "page": 98,
+   "heading": "angelus bolteR (blood angels)",
+   "text": "A bolter variant used exclusively by the Blood Angels and their successor Chapters, the Angelus Bolter is a wrist mounted, drum feed weapon. This allows the Battle-Brother to keep both hands free while laying down a withering hail of close range fire. Angelus Bolters also make use of unique Bloodshard bolt rounds, crafted with monofilament tips, which can cut through armour with ease to deliver the round’s explosive payload. The Angelus Bolter does not require a Battle-Brother to use either of his hands, though in any Turn in which it is fired, he cannot use the hand or arm mounting the weapon to make other attacks.",
+   "chars": 623,
    "categories": []
   },
   {
@@ -80,7 +89,12 @@
    "kind": "weapon-ranged",
    "table_page": 98,
    "section": null,
-   "match": null,
+   "match": "contained",
+   "chapter": 4,
+   "page": 98,
+   "heading": "gilded boltgun (ultRaMaRines)",
+   "text": "Among the oldest and most stable of all the Chapters, the vaults of the Ultramarines are well stocked with some of the finest examples of Imperial weaponry known to exist. One example is the Gilded Boltgun, a master-crafted artificer weapon of unsurpassed beauty and artistry; a weapon fit for a Sector Lord, or a Space Marine Captain. No record remains of how this weapon made its way to the Jericho Reach, but it has been used by some of the most heralded Ultramarines to serve in the Reach. The Gilded Boltgun is a master craftsmanship weapon (see Deathwatch page 140). It is also an impressive status symbol, its dazzling radiance plain for all to see, and adds +10 to all Fellowship Tests and Skills Tests based on Fellowship when carried. Ultramarines especially respect a",
+   "chars": 778,
    "categories": []
   },
   {
@@ -90,7 +104,12 @@
    "kind": "weapon-ranged",
    "table_page": 98,
    "section": null,
-   "match": null,
+   "match": "contained",
+   "chapter": 4,
+   "page": 99,
+   "heading": "hellFiRe FlaMeR (deathWatCh)",
+   "text": "A modification of the tech that created Hellfire Bolt Rounds, the Hellfire Flamer was recovered from the Omega Vault shortly after the first reports of Hive Fleet Dagon reached the Watch Fortress. Mixing potent mutagenic acids into the refined promethium mix, the fire from a Hellfire Flamer eats away at chitin and bone with alarming speed, making it an ideal weapon for facing Tyranids. Hits from a Hellfire Flamer ignore Natural Armour and will inflict Righteous Fury on a die result of 9 or 0.",
+   "chars": 497,
    "categories": []
   },
   {
@@ -100,7 +119,12 @@
    "kind": "weapon-ranged",
    "table_page": 98,
    "section": null,
-   "match": null,
+   "match": "contained",
+   "chapter": 4,
+   "page": 99,
+   "heading": "“Raven patteRn” shotgun (Raven guaRd)",
+   "text": "Raven Guard scouts are among the best recon the Astartes has to offer, forging ahead of the Chapter, identifying targets for quick strikes and disrupting enemy logistics. For this reason, Raven Guard serving in the Jericho Reach Deathwatch are commonly deployed to strike missions in the Canis Salient, using their stealth to operate behind enemy lines and strike high value Tau targets. During a recent strike mission, shotgun fire gave away a scout’s position and compromised the entire mission. In response, Harl Greyweaver used an ancient technique incorporating flash and sound suppressors into the scout’s muzzle (a long black cylinder attached to the weapon’s barrel) making it completely silent when fired, without reducing damage or the ability to make use of variant forms of ammo. This modification was met with such great success that Greyweaver is willing to provide his time and skill to any Raven Guard who has proven himself worthy of the upgrade.",
+   "chars": 963,
    "categories": []
   },
   {
@@ -110,7 +134,12 @@
    "kind": "weapon-ranged",
    "table_page": 98,
    "section": null,
-   "match": null,
+   "match": "contained",
+   "chapter": 4,
+   "page": 99,
+   "heading": "suRtuR’s bReath (salaMandeRs)",
+   "text": "Just as the Salamanders know well how to protect themselves from flame, so too are they adept at its use. Many Salamanders alter their flamer with unique modifications and upgrades they have learned over a long career. One such modified flamer has a reputation with the members of the Deathwatch operating in the Reach. Legend says it once belonged to a particularly vicious Salamander by the name of Surtur who used a unique propellant that made the Flamer shoot at an extended range with terrifying ultraviolet fire. When a target is hit by the Surtur’s Breath, in addition to its normal effects (i.e. dealing damage and potentially setting the target on fire) they must make a Hard (-20) Willpower Test. If they fail they must roll on the Shock Table (see the Deathwatch rulebook page 277) just as if they had failed a Fear Test. The additional equipment required to store and inject the propellant significantly adds to the bulk of the flamer, making it heavier and more unwieldy than normal.",
+   "chars": 996,
    "categories": []
   },
   {
@@ -120,7 +149,12 @@
    "kind": "weapon-melee",
    "table_page": 100,
    "section": null,
-   "match": null,
+   "match": "contained",
+   "chapter": 4,
+   "page": 99,
+   "heading": "aRtiFiCeR oMnissian aXe (deathWatCh)",
+   "text": "Among the cog-toothed power axes of the Tech-Marines there also exist rare and ancient examples of artificer tech. These potent weapons combine all the brutal power of the Astartes Pattern Omnissian Axe with forgotten forgings and flawless craftsmanship. In addition to its improved profile, an Artificer Omnissian Axe is also always a master-crafted melee weapon and adds +10 to Fellowship Tests when dealing with members of the Machine Cult. Like an Astartes Pattern Omnissian Axe it also counts as a Combi-Tool.",
+   "chars": 514,
    "categories": []
   },
   {
@@ -130,7 +164,12 @@
    "kind": "weapon-melee",
    "table_page": 100,
    "section": null,
-   "match": null,
+   "match": "contained",
+   "chapter": 4,
+   "page": 99,
+   "heading": "ChogoRis lightning blade (White sCaRs)",
+   "text": "An ancient White Scars relic, the Chogoris Lightning Blade is a dazzling silver power sword with a jagged blade crafted in the shape of a lightning bolt. Seemingly heavy and unbalanced upon first inspection, the sword appears more a ceremonial piece than the true weapon of war. When its power field is activated it springs to life, blue radiance arcing from its edge and intricate, hidden suspensors in its hilt making it as light as a feather. The Chogoris Lightning Blade was passed to the Deathwatch by the White Scars Battle-Brother Kubilei upon his death fighting near the Hadex Anomaly.",
+   "chars": 593,
    "categories": []
   },
   {
@@ -140,7 +179,12 @@
    "kind": "weapon-melee",
    "table_page": 100,
    "section": null,
-   "match": null,
+   "match": "contained",
+   "chapter": 4,
+   "page": 99,
+   "heading": "CRuCiFoRM oF the CRusade (deathWatCh)",
+   "text": "In the early days of the Achilus Crusade there were many bloody battles to establish the Imperium’s foothold within the Jericho Reach. In one such battle a squad of Battle-Brothers was dispatched to deal with the emergence of a Chaos Cult during the Argoth uprisings. In the course of the battle the Battle- Brothers were forced to make a stand in an Imperial Chapel, where they held their ground for several days. At one point in the fighting a heretic missile knocked the Aquila down from the chapel’s spire. Enraged by the affront to the God-Emperor one of the Battle-Brothers dropped his weapons and hefted the eight foot stone cross and eagle on his shoulder, charging the heretic lines, instantly followed by his brothers and ending the battle in less than an hour of bloody carnage. Since then, the Aquila, known as the Cruciform of the Crusade, has been a relic for the Deathwatch of the Jericho Reach. The cross may be carried into battle by a Battle-Brother or by one of their followers. The cross takes two hands to hold so a character who carries it can carry no other weapons, though it counts as an Astartes Thunder Hammer, with a Pen of 0 and no Power Field (see Deathwatch page 155) when wielded in melee. In addition, when in the presence of the cross, all Squad Mode abilities cost one less Cohesion point to activate (to a minimum of 1).",
+   "chars": 1356,
    "categories": []
   },
   {
@@ -150,7 +194,12 @@
    "kind": "weapon-melee",
    "table_page": 100,
    "section": null,
-   "match": null,
+   "match": "contained",
+   "chapter": 4,
+   "page": 100,
+   "heading": "duelling tulWaR (White sCaRs)",
+   "text": "Reputed to have its origins from the mountain tribes of Chogoris, the Duelling Tulwar is a White Scars ritual weapon. Its short, curved blade makes it ideal for quick, short cuts, allowing the wielder greater speed in combat, switching between defensive and offensive stances with a flick of his wrist. The Duelling Tulwar allows a Battle- Brother to make a single Standard Attack as a Free Action with the weapon when he uses the Defensive Stance Action (see Deathwatch page 238).",
+   "chars": 481,
    "categories": []
   },
   {
@@ -160,7 +209,12 @@
    "kind": "weapon-melee",
    "table_page": 100,
    "section": null,
-   "match": null,
+   "match": "contained",
+   "chapter": 4,
+   "page": 100,
+   "heading": "glaive enCaRMine (blood angels)",
+   "text": "The Glaives Encarmine are broad two-handed blades wielded by the Sanguinary Guard. Crafted long ago by using forgotten methods and techniques, few weapons in the Blood Angels armouries approach the elegance and mastery of manufacture embodied in the Glaive Encarmine. In battle, a skilled Battle-Brother can wield such a weapon as easily as he might a combat knife, sweeping it back and forth in swift, graceful arcs of death and taking life with each effortless blow. A Glaive Encarmine requires two hands to use.",
+   "chars": 514,
    "categories": []
   },
   {
@@ -170,7 +224,12 @@
    "kind": "weapon-melee",
    "table_page": 100,
    "section": null,
-   "match": null,
+   "match": "contained",
+   "chapter": 4,
+   "page": 100,
+   "heading": "honouR blades (ultRaMaRines)",
+   "text": "Presented to champions of the Chapter, Honour Blades are a matching Broadsword and Poniard power blade set. Wielded together, the blades are perfectly matched and provide the champion with an expert defence and attack. When used together, Honour Blades grant the wielder the Wall of Steel Talent unless he already has it, and also grant a further +20 to Parry Tests (in addition to the +10 for the Balanced Special Quality).",
+   "chars": 424,
    "categories": []
   },
   {
@@ -180,7 +239,12 @@
    "kind": "weapon-melee",
    "table_page": 100,
    "section": null,
-   "match": null,
+   "match": "contained",
+   "chapter": 4,
+   "page": 100,
+   "heading": "the needle oF tRuth (daRk angels)",
+   "text": "It is the task of the Dark Angel Interrogator-Chaplains to extract truth from those captured by the Chapter, as well as protect its secrets and maintain its spiritual well being. The Needle of Truth is an ancient blade which was taken by the Chapter to the Jericho Reach to uncover the secrets this new sector harboured, especially rumours of the Fallen. In addition to being a finely crafted power sword, the Needle of Truth has a terrible power over heretics and while its blade is bared any daemon or follower of the Dark Gods suffers a –20 penalty to all Willpower Tests provided they can draw line of sight to it.",
+   "chars": 618,
    "categories": []
   },
   {
@@ -190,7 +254,12 @@
    "kind": "weapon-melee",
    "table_page": 100,
    "section": null,
-   "match": null,
+   "match": "contained",
+   "chapter": 4,
+   "page": 100,
+   "heading": "poWeR lanCe (White sCaRs)",
+   "text": "A signature weapon of the White Scars, the Power Lance mounts a power blade on the end of a long shaft. This makes the weapon ideal for charging from the back of vehicles or striking at foes while beyond the reach of their weapons. When making a Charge Action with a Power Lance from the back of a beast or vehicle, the Battle-Brother adds additional damage equal to his Strength Bonus. The Battle-Brother can strike foes with a Power Lance up to 2m away from himself and does not count as being engaged in melee combat with them unless they also have a similar reach with their weapons.",
+   "chars": 587,
    "categories": []
   },
   {
@@ -200,7 +269,12 @@
    "kind": "weapon-melee",
    "table_page": 100,
    "section": null,
-   "match": null,
+   "match": "contained",
+   "chapter": 4,
+   "page": 100,
+   "heading": "the Righteous Fist (deathWatCh)",
+   "text": "A weapon from the first battles against Hive Fleet Dagon, the Righteous Fist is a massive pitted and scarred powerfist reputed to have crushed the skull of a Carnifex with a single blow. Repaired by the Tech Marines of Watch Fortress Erioch, the Fist excels at taking on large targets, where its oversized grip is perfect for massive necks and limbs. When attacking a target of Hulking size or larger (see Deathwatch page 134) the Battle-Brother adds +8 to any damage he deals with the Righteous Fist.",
+   "chars": 501,
    "categories": []
   },
   {
@@ -210,7 +284,12 @@
    "kind": "weapon-melee",
    "table_page": 100,
    "section": null,
-   "match": null,
+   "match": "contained",
+   "chapter": 4,
+   "page": 101,
+   "heading": "Rune staFF (spaCe Wolves)",
+   "text": "A Rune Staff is as much a symbol of power as it is a weapon. Rune Staffs are used to enhance a Rune Priest’s powers, helping him to channel his gift into powerful blows, much like the method used to turn a force weapon into a lethal instrument of death. A Rune Staff counts as a Force Staff (see Deathwatch page 155). When he strikes a foe he can channel his power as normal (making a Focus Test opposed by his target’s Willpower), but instead of inflicting additional damage, he can trigger one of his psychic powers as a Free Action, with a Psy Rating of 1 for each degree of success he scores over his target. Only powers with a specified target can be used in this way and must be targeted at the creature being struck with the Rune Staff. This trigger ignores the restrictions on using multiple psychic powers in a turn. Only a Rune Priest (Space Wolves Librarian) can use a Rune Staff.",
+   "chars": 891,
    "categories": []
   },
   {
@@ -220,7 +299,12 @@
    "kind": "weapon-melee",
    "table_page": 100,
    "section": null,
-   "match": null,
+   "match": "contained",
+   "chapter": 4,
+   "page": 101,
+   "heading": "the shadoW in the sky (Raven guaRd)",
+   "text": "An ancient weapon of the Chapter, the Shadow in the Sky is a long, curved power sword like the talon of a bird. Perfectly balanced and with a razor’s edge, it seems to move with a mind of its own when in the hands of a Raven Guard Battle- Brother. A Battle-Brother that wields the Shadow in the Sky gains the Precise Blow Talent unless he already has it, and a +10 on all Parry Tests (in addition to the +10 for the weapon’s Balanced special quality).",
+   "chars": 451,
    "categories": []
   },
   {
@@ -230,7 +314,12 @@
    "kind": "weapon-melee",
    "table_page": 100,
    "section": null,
-   "match": null,
+   "match": "contained",
+   "chapter": 4,
+   "page": 101,
+   "heading": "shaRd oF bekRin (deathWatCh)",
+   "text": "Among those defending the Shrine World of Bekrin from the invasion of Hive Fleet Dagon was Tarvos, a Blood Angel Battle-Brother in the service of the Deathwatch. During the evacuation of the world’s clergy, Tarvos gave his life defeating a Hive Tyrant in a glorious display of heroism. Though his body was not recovered, his broken power sword was returned to the armoury of Watch Fortress Erioch. Remarkably, the weapon still hums with power though half its length is gone, and those that look upon its stained blade at once feel the power of the brother who once wielded it. The blade has since become a relic of the Deathwatch in the Jericho Reach and has found use both as an icon of valour and a weapon, especially against the Tyranid Swarms. The Shard of Bekrin grants those carrying it +10 Fellowship when dealing with Adeptus Astartes. In addition, when used against Tyranids it gains the Felling (2) Special Quality.",
+   "chars": 925,
    "categories": []
   },
   {
@@ -240,7 +329,12 @@
    "kind": "armour",
    "table_page": 101,
    "section": null,
-   "match": null,
+   "match": "contained",
+   "chapter": 4,
+   "page": 101,
+   "heading": "gReat WolF pelt (spaCe Wolves)",
+   "text": "Among the wargear of the Space Wolves are wolf pelts from some of the greatest Fenrisian Wolves to serve the Chapter. Some of these pelts are large even for a Space Marine, trailing behind them and hanging over their armour like a tide of fur. A Battle-Brother wearing such a pelt honours the memory of the wolf by carrying it once more into battle. A Great Wolf Pelt counts as a Wolf Pelt (see Deathwatch page 170) and adds +10 to all Fellowship Tests when dealing with Space Marines. A Great Wolf Pelt never truly loses its smell and, while wearing it, the Loyalty of any Fenrisian Wolf Followers the Battle-Brother has is increased by +20.",
+   "chars": 642,
    "categories": []
   },
   {
@@ -250,7 +344,12 @@
    "kind": "armour",
    "table_page": 101,
    "section": null,
-   "match": null,
+   "match": "contained",
+   "chapter": 4,
+   "page": 101,
+   "heading": "salaMandeRs’ Mantle (salaMandeRs)",
+   "text": "Crafted from the skins of the lava salamanders native to Nocturne, the Salamanders’ Mantle is a scaled cloak worn by heroes of the Chapter. As well as the status symbol of wearing such a mantle, the scales of the Nocturne salamanders also provide unrivalled protection against fire. The Salamanders’ Mantle counts as an Adamantine Mantle (see Deathwatch page 168), and while a Battle-Brother is wearing it he cannot be set on fire and need never take an Agility Test to see if he is set on fire when hit by weapons with the Flame Special Quality. i",
+   "chars": 548,
    "categories": []
   },
   {
@@ -260,7 +359,12 @@
    "kind": "armour",
    "table_page": 101,
    "section": null,
-   "match": null,
+   "match": "contained",
+   "chapter": 4,
+   "page": 101,
+   "heading": "Mantle oF the Fallen WolF (spaCe Wolves)",
+   "text": "Wolf Priests are the spiritual leaders and councillors of the Chapter and well–respected by all Battle-Brothers. The mantles of the Wolf Priests are usually crafted from the furs of the great wolves of Fenris and are adorned with tokens and fetishes of the Chapter. The Mantle of the Fallen Wolf is one such item, passed to the Jericho Reach Deathwatch by its previous owner who fell defeating a greater daemon in the Hadex Anomaly. To wear such a cloak is a great honour and marks out a Battle-Brother as a trusted member of his Chapter and a respected member of the Adeptus Astartes. The Mantle of the Fallen Wolf counts as a Wolf Pelt (see Deathwatch page 170). In addition, if the Battle-Brother is Squad Leader, once the mantle is acquired (using Renown and Requisition), it adds an additional 2d10 Requisition points to the Kill-team’s Requisition pool and reduces the Renown restriction of all weapons, armour, and gear (though not relics or Chapter specific items) by 10.",
+   "chars": 979,
    "categories": []
   }
  ]

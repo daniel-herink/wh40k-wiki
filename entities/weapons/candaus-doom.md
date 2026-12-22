@@ -3,9 +3,9 @@ title: "Candau's Doom"
 slug: candaus-doom
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-22
 lines: [dw]
-tags: [weapon, line-dw, no-description]
+tags: [weapon, line-dw]
 sources:
   - "dw/dw-honourthechapter p133"
 class: ["Basic"]
@@ -21,4 +21,6 @@ class: ["Basic"]
 
 ## Description
 
-_No description in source._
+The planet Candau, now a lifeless ruin, was once a productive agriworld not far from the Jericho Reach. When the plough of a farming serf unearthed a stasis casket containing a stash of archaeotech, the planetary Governor set the population to work searching for more such relics. News of the find spread, and heretics assaulted the world to claim its prizes, working much of the population to their deaths. When the Relictors drove out the heretics, they claimed the last relics of Candau in memory of its people—the weapons that had slain a world without firing a single shot. Most remain in the Chapter Armoury, but the first weapon to be drawn from the ancient casket, they granted to the Deathwatch. Candau’s Doom is a unique archaeotech weapon which is operated similarly to the humble autogun, though after seeing the weapon in action, some have compared it instead to the scythe of death itself. It can be used by any wielder trained in Basic Solid Projectile weaponry, and has the Accurate, Felling (1), and Razor Sharp Qualities.
+
+_Source: DW honourthechapter, p. 126 (described under “Candau’s Doom (Relictors)”)_

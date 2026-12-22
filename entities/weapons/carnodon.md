@@ -3,9 +3,9 @@ title: "Carnodon"
 slug: carnodon
 type: weapon
 created: 2026-12-18
-updated: 2026-12-21
+updated: 2026-12-22
 lines: [dh1]
-tags: [weapon, line-dh1, no-description]
+tags: [weapon, line-dh1]
 sources:
   - "dh1/dh1-the-inquisitor-s-handbook p122"
 class: ["Pistol"]
@@ -21,4 +21,6 @@ class: ["Pistol"]
 
 ## Description
 
-_No description in source._
+Class: Pistol (SP) No mere blunt tool, the Carnodon is a finely made and well-balanced weapon, distinctly based on the internal mechanism and layout of an Imperial bolt pistol (which aside from its long barrel, it superficially resembles), it is both powerful and extremely accurate in skilled hands. A high priced and exclusive item, the ownership and ability to use a Carnodon is a mark of high status among the criminal gangs of Scintillan hives, and this superior weapon is also found in the armouries of the Adeptus Arbites and the elite Janissary Lifeguards of the powerful House Krin.
+
+_Source: DH1 The Inquisitor's Handbook, p. 116 (described under “Westingkrup Carnodon Pattern Precision Hand Cannon”)_

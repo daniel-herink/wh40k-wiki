@@ -3,7 +3,7 @@ title: "Thunder Hammer"
 slug: thunder-hammer
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-22
 lines: [dh1, rt, dh2]
 tags: [weapon, line-dh1, line-rt, line-dh2]
 sources:
@@ -28,6 +28,12 @@ class: ["Melee"]
 A cousin to the famous Daemon Hammer, Thunder Hammers are designed to thoroughly incapacitate foes, smashing them to the ground with stunning force. It is a fearsome foe indeed that can absorb a blow from a Thunder Hammer and carry on the fight. This weapon requires two hands to use and doubles the users strength bonus when calculating damage (or increases the users Unnatural Strength multiplier by 1).
 
 _Source: DH1 Daemon Hunter, p. 71_
+
+### Rogue Trader
+
+Huge hammers featuring oversized heads, these weapons store energy and then release it in a violent explosion upon impact. The tremendous concussive force released is equivalent to a concentrated grenade explosion, strong enough to punch holes in vehicles and knock those nearby to the ground. Though extremely cumbersome to wield, they are often used by Ministorum priests to both smite the wicked and invigorate the faithful. Mezoa patterns are lighter than most Imperial versions, designed for use by unaugmented humans. They also have only a single concussive front.
+
+_Source: RT intothestorm, p. 125_
 
 ### Dark Heresy (2nd ed.)
 

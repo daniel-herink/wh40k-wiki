@@ -3,9 +3,9 @@ title: "Lathe-Laspistol"
 slug: lathe-laspistol
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-22
 lines: [dh1, ow]
-tags: [weapon, line-dh1, line-ow, no-description]
+tags: [weapon, line-dh1, line-ow]
 sources:
   - "dh1/dh1-the-lathe-worlds p61"
   - "ow/ow-shield-of-humanity p127"
@@ -23,7 +23,15 @@ class: ["Pistol"]
 
 ## Description
 
-_No description in source._
+Despite being the smallest integrated weapon in standard use among the Crimson Guard, the Integrated Lathe-Laspistol is no less deadly than its larger cousin. It has a good rate of fire and decent penetrative abilities, but lacks the range of the rifle.
+
+_Source: DH1 The Lathe Worlds, p. 60 (described under “Integrated Lathe-Laspistol”)_
+
+### Only War
+
+The smallest Integrated Weapon in service to the Crimson Guard, the integrated Lathe-laspistol possesses an excellent rate of fire and reasonable penetrative abilities.
+
+_Source: OW Shield of Humanity, p. 128_
 
 ## Category notes
 

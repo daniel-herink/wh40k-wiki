@@ -3,9 +3,9 @@ title: "Firepike"
 slug: firepike
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-22
 lines: [rt]
-tags: [weapon, line-rt, no-description]
+tags: [weapon, line-rt]
 sources:
   - "rt/rt-hostileacquisitions p54"
 class: ["Basic"]
@@ -21,4 +21,6 @@ class: ["Basic"]
 
 ## Description
 
-_No description in source._
+These potent weapons pre-date the Imperium, having been created by Eldar artisans. Operating similarly to most melta weapons, firepikes project a lance of intense heat and radiation over a considerable distance, capable of melting flesh and steel, carving through the toughest armour with deadly precision. Rare even amongst the arsenals of the Eldar, they are most often borne by the mightiest champions of their kind, relic weapons beyond contemporary means to reproduce.
+
+_Source: RT hostileacquisitions, p. 53 (described under “Eldar Firepike”)_

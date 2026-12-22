@@ -3,9 +3,9 @@ title: "Pandemic Staff (Ranged)"
 slug: pandemic-staff-ranged
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-22
 lines: [bc]
-tags: [weapon, line-bc, no-description]
+tags: [weapon, line-bc]
 sources:
   - "bc/bc-tome-of-decay p44"
 class: ["Basic"]
@@ -21,4 +21,6 @@ class: ["Basic"]
 
 ## Description
 
-_No description in source._
+A mucus-covered length of rotting wood and rusting metal, the Pandemic Staff constantly seeps bile and other horrific substances. Acting as a vessel for some of Nurgle’s most virulent plagues, the Pandemic Staff unleashes a torrent of filth toward any who would deny the Fly Lord’s perfection. A Pandemic Staff is a two-handed Daemon Weapon with Willpower 34 and a Binding Strength of 2. It has the Stream of Corruption attribute. Only those dedicated to Nurgle can wield a Pandemic Staff.
+
+_Source: BC Tome of Decay, p. 44 (described under “Pandemic Staff (Daemon Weapon)”)_

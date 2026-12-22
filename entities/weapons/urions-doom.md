@@ -3,9 +3,9 @@ title: "Urion's Doom"
 slug: urions-doom
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-22
 lines: [dw]
-tags: [weapon, line-dw, no-description]
+tags: [weapon, line-dw]
 sources:
   - "dw/dw-ritesofbattle p159"
 class: ["Basic"]
@@ -21,4 +21,6 @@ class: ["Basic"]
 
 ## Description
 
-_No description in source._
+Urion was an honoured member of the Ultramarines 1st Company, at the time of the invasion of Ultramar by Hive Fleet Behemoth. He was stationed at the Northern Polar Fortress during the defence of Macragge. He fought on the outer wall until it was overrun, his storm bolter reaping a heavy toll among the Tyranid horde. He defended the silo doors until they were breached, mowing down countless more bio-organisms. He battled in the catacombs as the surviving defenders fell back deeper and deeper. He fired burst after burst, each one finding its mark, until at last his ammunition was spent, when he charged into hand-to-hand combat and was overcome. Urion’s storm bolter was gifted to the Deathwatch, as a secret mark of respect and pledge of assistance. It grants the firer +15 Ballistic Skill when shooting at Tyranids.
+
+_Source: DW ritesofbattle, p. 159 (described under “Urion’s Doom (Ultramarines)”)_

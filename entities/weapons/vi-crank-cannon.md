@@ -3,9 +3,9 @@ title: "VI Crank Cannon"
 slug: vi-crank-cannon
 type: weapon
 created: 2026-12-18
-updated: 2026-12-21
+updated: 2026-12-22
 lines: [dh1]
-tags: [weapon, line-dh1, no-description]
+tags: [weapon, line-dh1]
 sources:
   - "dh1/dh1-the-inquisitor-s-handbook p122"
 class: ["Heavy"]
@@ -21,4 +21,6 @@ class: ["Heavy"]
 
 ## Description
 
-_No description in source._
+Class: Heavy (SP) The Volg VI has one simple virtue—its ease of manufacture. The “Crank Cannon” uses cheaply prefabricated parts and standard heavy stubber ammo. Its firing mechanism is purely hand-powered, the firer literally cranking the firing handle to grind the ammo belts through the breach and rotate the weapon’s quad barrels. Originally produced as an inexpensive and
+
+_Source: DH1 The Inquisitor's Handbook, p. 122 (described under “Volg VI “Crank Cannon” Heavy Stubber”)_

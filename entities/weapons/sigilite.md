@@ -3,9 +3,9 @@ title: "Sigilite"
 slug: sigilite
 type: weapon
 created: 2026-12-18
-updated: 2026-12-21
+updated: 2026-12-22
 lines: [dh1]
-tags: [weapon, line-dh1, no-description]
+tags: [weapon, line-dh1]
 sources:
   - "dh1/dh1-the-inquisitor-s-handbook p125"
 class: ["Melee"]
@@ -21,8 +21,6 @@ class: ["Melee"]
 
 ## Description
 
-_No description in source._
+Class: Melee (Primitive) Named after a half-forgotten holy figure from a time long past, the Sigilite is a curious weapon wielded by the gelt-brokers of Landunder, (it is they who barter the price with crystal miners for the load yielded from the deepsea mineral chimneys). Traditionally a defensive weapon intended to protect the broker from robbery, the weapon is formed outlandishly from a set of intersecting steel crescents, sharpened along their edges, tapering-off to wicked points. The blade’s curious shape, combined with the twirls and circling passes of the gelt brokers knife-work, allows it to deflect incoming blows before delivering savage raking counter-attacks.
 
-## Category notes
-
-**Primitive** (DH1 The Inquisitor's Handbook, p. 114): Drive Nailer Class: Basic (Primitive) One of the first weapons to appear in the hands of heretics in a hive uprising, the drive nailer is simply a high-power nail or rivetdriving gun of the type common to the millions who toil in hive construction and reclamation crews across the Imperium. With its power setting turned up to maximum and its safety features disabled, the drive nailer can make a messy but effective weapon.
+_Source: DH1 The Inquisitor's Handbook, p. 125 (described under “Landrian “Sigilite” Knife”)_

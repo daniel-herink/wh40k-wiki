@@ -5,7 +5,7 @@ type: weapon
 created: 2026-12-18
 updated: 2026-12-22
 lines: [dh1]
-tags: [weapon, line-dh1, no-description]
+tags: [weapon, line-dh1]
 sources:
   - "dh1/dh1-core-rulebook p132"
 class: ["Heavy"]
@@ -21,7 +21,9 @@ class: ["Heavy"]
 
 ## Description
 
-_No description in source._
+More powerful than a standard grenade launcher, an RPG launcher is capable of accurately hitting a target hundreds of metres away.
+
+_Source: DH1 Core Rulebook, p. 137 (described under “Rocket Propelled Grenade (RPG) Launcher”)_
 
 ## Category notes
 

@@ -3,9 +3,9 @@ title: "Warp Cannon"
 slug: warp-cannon
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-22
 lines: [bc]
-tags: [weapon, line-bc, no-description]
+tags: [weapon, line-bc]
 sources:
   - "bc/bc-core-rulebook p162"
 class: ["Heavy"]
@@ -21,8 +21,6 @@ class: ["Heavy"]
 
 ## Description
 
-_No description in source._
+Forge Castir has long experimented with weaponry and items powered through warp-tainted means, and this brutal device is one of their triumphs. This weapon is massive, built around a black and unstable core that can destabilise reality, opening brief portals to the Warp within a target, to spectacular effect.
 
-## Category notes
-
-**Warp Weapon** (BC Core Rulebook, p. 153): Rare weapons are sometimes composed of the raw power of the Warp or crafted with foul sorcery to hold its power and make them anathema to all living things. Warp weapons ignore Armour and the AP generated from cover. Force fields and armour specially warded work normally against them.
+_Source: BC Core Rulebook, p. 162 (described under “Warp-render Cannon”)_

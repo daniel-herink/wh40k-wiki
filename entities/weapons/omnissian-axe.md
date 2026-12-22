@@ -65,6 +65,12 @@ _Source: DH2 Core Rulebook, p. 162_
 |---|---|---|---|---|---|---|---|---|
 | DW Core Rulebook | 155 | Melee | 2d10+6 E | 6 | Power Field, Unbalanced | 14 kg | 30†† | Distinguished |
 
+### Description
+
+Often carried by Techmarines to show their devotion to the Omnissiah, this weapon has a long staff-like body tipped with half of the circular Adeptus Mechanicus skull and cog icon. The symbol forms a blade and is sheathed in a power field. Arcs of energy illuminate the ridged blade and light the skull’s eyes with a hungry glow, leaving little doubt that—even while covered with inscribed circuitry designs indicating its sacred nature—this religious icon is also a deadly weapon in a Space Marine’s powerful hands. The Ommnisian axe also functions as a combi-tool.
+
+_Source: DW Core Rulebook, p. 156 (described under “Omnissian Power Axe (Astartes Pattern)”)_
+
 ### Table notes
 
 - †† Only Techmarines are entrusted with this weapon. (DW Core Rulebook, p. 155)

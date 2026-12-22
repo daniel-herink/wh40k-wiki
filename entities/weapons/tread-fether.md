@@ -5,7 +5,7 @@ type: weapon
 created: 2026-12-18
 updated: 2026-12-22
 lines: [ow]
-tags: [weapon, line-ow, no-description]
+tags: [weapon, line-ow]
 sources:
   - "ow/ow-hammer-of-the-emperor p115"
 class: ["Heavy"]
@@ -21,7 +21,9 @@ class: ["Heavy"]
 
 ## Description
 
-_No description in source._
+The Achillan MkIII is representative of a category of light, highly portable missile launchers that many regiments colloquially refer to as “tread fethers.” So-called for their utility against tanks and other armoured vehicles, tread fethers are more portable and less encumbering than other missile launchers, while sacrificing none of the destructive potential. This added mobility makes tread fethers a favourite amongst light infantry regiments, for whom the reduced range and accuracy of the missile tube are of small concern.
+
+_Source: OW Hammer of The Emperor, p. 115 (described under “Achillan Mkiii “Tread Fether” Missile Tube”)_
 
 ## Category notes
 

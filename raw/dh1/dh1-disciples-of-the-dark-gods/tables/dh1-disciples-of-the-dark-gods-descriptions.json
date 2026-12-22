@@ -10,6 +10,7 @@
    "table_page": 74,
    "section": "Xeno Art",
    "match": null,
+   "chapter": 3,
    "categories": [
     {
      "heading": "Xeno Art and Other Curiosities",
@@ -29,6 +30,7 @@
    "table_page": 74,
    "section": "Xeno Art",
    "match": null,
+   "chapter": 3,
    "categories": [
     {
      "heading": "Xeno Art and Other Curiosities",
@@ -48,6 +50,7 @@
    "table_page": 74,
    "section": "Xeno Art",
    "match": null,
+   "chapter": 3,
    "categories": [
     {
      "heading": "Xeno Art and Other Curiosities",
@@ -67,6 +70,7 @@
    "table_page": 74,
    "section": "Xeno Art",
    "match": null,
+   "chapter": 3,
    "categories": [
     {
      "heading": "Xeno Art and Other Curiosities",
@@ -85,22 +89,13 @@
    "kind": "gear",
    "table_page": 74,
    "section": "Xeno Art",
-   "match": null,
-   "categories": [
-    {
-     "heading": "Xeno Art and Other Curiosities",
-     "page": 74,
-     "text": "Works of art and antiquities--statuary, trinkets, mosaic shards, graven tablets, broken devices, strange jewellery, and the like purporting to be of nonhuman origin--are perhaps the most common (and easily faked) staple of the Cold Trade. Most are simply sold under the banner of “made by unknown hands,” which is vague enough to pique interest but non-specific enough to not require proof. Others come with convoluted stories or dubious provenances to increase their potential value. However, the “real thing”—fragments of Eldar wraithbone, Moliochin Fire Hearts, or the disturbing chthonic idols unearthed from dead worlds in the Hazeroth Abyss—can fetch enormously high prices and carry dangers of their own."
-    },
-    {
-     "heading": "Deluvial Tincture (Drug)",
-     "page": 74,
-     "text": "One of a number of supposedly alien elixirs promising everything from practical immortality to superhuman virility and sold by unscrupulous traders and hereteks, the so-called delulvial tincture is more dangerous than most. It contains proscribed ingredients including xenos retroviral suspensions believed by some Magos Biologis to be distilled from Eldar blood. The source of the drug is thought to lie somewhere in the Hazeroth Abyss, and it is rapidly gaining ground among those that can afford its dubious benefits. Once imbibed, the tincture immediately produces a feeling of euphoria and impairs the user’s judgement, while improving his focus and reaction time. Users gain a bonus of +10 to their Agility and Perception, although they suffer a –5 to their Willpower and Intelligence for the duration of the drug’s effects, which last for 1d5 Hours. Once the drug wears off, the user gains a level of Fatigue until rested. The substance is dangerous in large doses—if taken more than once in a 24 hour period, he must pass a Challenging (+0) Toughness Test or suffer 1d10 permanent Agility and 1d5 permanent Intelligence Damage."
-    }
-   ],
-   "category_heading": "Xeno Art and Other Curiosities",
-   "category_page": 74,
-   "category_text": "Works of art and antiquities--statuary, trinkets, mosaic shards, graven tablets, broken devices, strange jewellery, and the like purporting to be of nonhuman origin--are perhaps the most common (and easily faked) staple of the Cold Trade. Most are simply sold under the banner of “made by unknown hands,” which is vague enough to pique interest but non-specific enough to not require proof. Others come with convoluted stories or dubious provenances to increase their potential value. However, the “real thing”—fragments of Eldar wraithbone, Moliochin Fire Hearts, or the disturbing chthonic idols unearthed from dead worlds in the Hazeroth Abyss—can fetch enormously high prices and carry dangers of their own."
+   "match": "contained",
+   "chapter": 3,
+   "page": 74,
+   "heading": "Deluvial Tincture (Drug)",
+   "text": "One of a number of supposedly alien elixirs promising everything from practical immortality to superhuman virility and sold by unscrupulous traders and hereteks, the so-called delulvial tincture is more dangerous than most. It contains proscribed ingredients including xenos retroviral suspensions believed by some Magos Biologis to be distilled from Eldar blood. The source of the drug is thought to lie somewhere in the Hazeroth Abyss, and it is rapidly gaining ground among those that can afford its dubious benefits. Once imbibed, the tincture immediately produces a feeling of euphoria and impairs the user’s judgement, while improving his focus and reaction time. Users gain a bonus of +10 to their Agility and Perception, although they suffer a –5 to their Willpower and Intelligence for the duration of the drug’s effects, which last for 1d5 Hours. Once the drug wears off, the user gains a level of Fatigue until rested. The substance is dangerous in large doses—if taken more than once in a 24 hour period, he must pass a Challenging (+0) Toughness Test or suffer 1d10 permanent Agility and 1d5 permanent Intelligence Damage.",
+   "chars": 1135,
+   "categories": []
   },
   {
    "table": 0,
@@ -110,6 +105,7 @@
    "table_page": 74,
    "section": "Nightweave Silk",
    "match": null,
+   "chapter": 3,
    "categories": [
     {
      "heading": "Nightweave Silk",
@@ -129,6 +125,7 @@
    "table_page": 74,
    "section": "Nightweave Silk",
    "match": null,
+   "chapter": 3,
    "categories": [
     {
      "heading": "Nightweave Silk",
@@ -147,17 +144,13 @@
    "kind": "gear",
    "table_page": 74,
    "section": "Nightweave Silk",
-   "match": null,
-   "categories": [
-    {
-     "heading": "Nightweave Silk",
-     "page": 75,
-     "text": "This silk is an opulent fabric woven from a crystalline material that shimmers with a spectrum of soft inner light when worn in twilight or darkness, producing almost hypnotic fascination in onlookers. Nightweave silk is valued for its effect, great beauty, and rarity by the high lords and ladies of the sector, and is sold only by traders who operate on the Halo Stars’ margins (who remain tight-lipped about its origins). Despite its favour in numerous courts, it is considered ill-omened by many void born, and some psykers claim to detect the faintest echo of suffering and something inhuman in the silk, likewise shunning it."
-    }
-   ],
-   "category_heading": "Nightweave Silk",
-   "category_page": 75,
-   "category_text": "This silk is an opulent fabric woven from a crystalline material that shimmers with a spectrum of soft inner light when worn in twilight or darkness, producing almost hypnotic fascination in onlookers. Nightweave silk is valued for its effect, great beauty, and rarity by the high lords and ladies of the sector, and is sold only by traders who operate on the Halo Stars’ margins (who remain tight-lipped about its origins). Despite its favour in numerous courts, it is considered ill-omened by many void born, and some psykers claim to detect the faintest echo of suffering and something inhuman in the silk, likewise shunning it."
+   "match": "contained",
+   "chapter": 3,
+   "page": 75,
+   "heading": "The Zamarkand Rose",
+   "text": "Named after the legendary Rogue Trader bloodline of Zamarkand who brought this poisonous gift back to the Calixis Sector centuries ago, the rose is a fast growing tree that forms huge and intricate skeletal shapes as it matures. An exquisitely beautiful yet sinister thing, the Zamarkand rose blooms a deep crimson and midnight hue, and produces a gorgeous melancholic scent. Its biology is as much animal as vegetable, and it grows strongest when its roots are fed with blood and decay. Indeed, the merest scratch of its poisonous thorns is enough to kill an adult human. The rose is a forbidden xeno-species by direct order of the Lord Sector’s decree and has been so for 300 years, and with good reason; the crushed petals of the rose form a powerful hallucinogen capable of wreaking dreadful genetic damage to its imbiber. The Zamarkand rose remains a forbidden thing of dark legend to the Calixis elite, and upon occasion a particularly sadistic weapon of courtly intrigue. Zamarkand rose petals are highly addictive, plunging those that drink them into a soporific fever dream of extraordinary and twisted visions that will last for hours. Each time the substance is taken, the victim gains 1d5 Insanity Points and 1d5 permanent Toughness Damage. Resisting the addiction is a Hard (–20) Willpower Test that must be passed once every 12 hours for 1d5 days in order to break the addiction fully. Should the addict be reduced to “0” Toughness, instead of dying there is a 50% chance he will be horrifically changed. If this occurs, he regains his Toughness score, is rendered irrevocably and homicidally insane, and gains the From Beyond trait. His eyes become bloody orbs, and his blood vessels pulse visibly through his now almost transparent skin, granting him the Fear (1) Disturbing trait.",
+   "chars": 1797,
+   "categories": []
   },
   {
    "table": 0,
@@ -167,6 +160,7 @@
    "table_page": 74,
    "section": "Nightweave Silk",
    "match": null,
+   "chapter": 3,
    "categories": [
     {
      "heading": "Nightweave Silk",
@@ -186,6 +180,7 @@
    "table_page": 74,
    "section": "Nightweave Silk",
    "match": null,
+   "chapter": 3,
    "categories": [
     {
      "heading": "Nightweave Silk",
@@ -205,6 +200,7 @@
    "table_page": 74,
    "section": "Nightweave Silk",
    "match": null,
+   "chapter": 3,
    "categories": [
     {
      "heading": "Nightweave Silk",
@@ -224,6 +220,7 @@
    "table_page": 74,
    "section": "Nightweave Silk",
    "match": "exact",
+   "chapter": 3,
    "page": 75,
    "heading": "Hrud Fusil",
    "text": "Little is known of the reclusive and dangerous race known as the Hrud other than that they dwell only in darkness and possess strange, warp-based technology which, it is said, allows them to walk between worlds and even corrupt the flow of time with their baleful presence. The fusil is one of a scant few Hrud artefacts that occasionally come up for sale and is always in high demand. It is a form of “plasma musket” that uses an unfathomable mechanism to phase a plasma bolt between realspace and the warp, bypassing its target’s defences. Though somewhat unpredictable, the weapon’s unique qualities make it useful for assassins and Inquisitorial agents alike. Fusils traded on the black market have been crudely modified to accept Imperial plasma cells. However, if a fusil’s mechanism becomes badly damaged it cannot be repaired by human hands.",
@@ -238,6 +235,7 @@
    "table_page": 74,
    "section": "Nightweave Silk",
    "match": "exact",
+   "chapter": 3,
    "page": 74,
    "heading": "Fra’al Glass Knife",
    "text": "Rare 450",
@@ -255,6 +253,7 @@
    "table_page": 120,
    "section": "Threshold: 22",
    "match": "exact",
+   "chapter": 4,
    "page": 120,
    "heading": "Warp Amulet",
    "text": "Warp amulets can take many forms, but most often they are a peculiarly engraved stone, fetish pouch, or sigil-covered talisman or circlet. These are ritually prepared to aid in warpcraft and reek of dark energies. Using a warp amulet takes a Half Action and requires passing a Difficult (–10) Invocation Test. If the Test is successful, the amulet provides a +10 bonus to daemonic summoning rituals or allows a single Power Dice to be re-rolled when using a Sorcery Power. Using these amulets is not without its dangers. If the Invocation Test is failed by three or more degrees, the user must roll for Psychic Phenomena.",
@@ -269,6 +268,7 @@
    "table_page": 120,
    "section": "Threshold: 22",
    "match": "exact",
+   "chapter": 4,
    "page": 120,
    "heading": "Parasite Doll",
    "text": "Designed to channel a sorcerer or witch’s dark power, these horrible dolls may be created from wax, flesh, clockwork, bio-plasm, debris, or other unsavoury materials. However, they must include within them blood, hair, or other tissue from their user and their intended victim, and may only be used to affect this specific victim. Mind-effecting powers, rituals, and malefic curses may be cast at the doll rather than directly at the victim (who may be kilometres distant from the event), although the victim may resist the effects of any such malefic attack normally. If the user of the doll suffers Psychic Phenomena while attempting to use the doll, the doll is destroyed. If the doll is destroyed while being used to channel a power, the user suffers a powerful psychic backlash, inflicting upon him either the effects of the power he was attempting to channel or 1d5 R Damage (ignoring armour and Toughness Bonus) as appropriate.",
@@ -283,6 +283,7 @@
    "table_page": 120,
    "section": "Malefic Codex",
    "match": null,
+   "chapter": 4,
    "categories": [
     {
      "heading": "Malefic Codex",
@@ -302,6 +303,7 @@
    "table_page": 120,
    "section": "Malefic Codex",
    "match": null,
+   "chapter": 4,
    "categories": [
     {
      "heading": "Malefic Codex",

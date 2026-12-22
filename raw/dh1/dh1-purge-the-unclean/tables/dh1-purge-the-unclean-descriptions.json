@@ -10,6 +10,7 @@
    "table_page": 90,
    "section": null,
    "match": null,
+   "chapter": 2,
    "categories": [
     {
      "heading": "Splinter Weapons",
@@ -29,6 +30,7 @@
    "table_page": 90,
    "section": null,
    "match": null,
+   "chapter": 2,
    "categories": [
     {
      "heading": "Splinter Weapons",
@@ -48,6 +50,7 @@
    "table_page": 90,
    "section": null,
    "match": "exact",
+   "chapter": 2,
    "page": 90,
    "heading": "Destructor",
    "text": "A baroque-looking alien handgun, the destructor shoots a high-pressure jet of corrosive acid and virulent toxins that has been engineered to eat through armour and consume flesh. The homunculi favour such weapons for the horrific injures they inflict and for the ease with which they dispatch failed experiments.",

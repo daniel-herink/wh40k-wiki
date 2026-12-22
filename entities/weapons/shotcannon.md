@@ -3,9 +3,9 @@ title: "Shotcannon"
 slug: shotcannon
 type: weapon
 created: 2026-12-18
-updated: 2026-12-21
+updated: 2026-12-22
 lines: [dh1]
-tags: [weapon, line-dh1, no-description]
+tags: [weapon, line-dh1]
 sources:
   - "dh1/dh1-the-inquisitor-s-handbook p162"
 class: ["Heavy"]
@@ -21,8 +21,6 @@ class: ["Heavy"]
 
 ## Description
 
-_No description in source._
+Class: Heavy (SP) Shotcannons can lay waste to hordes of attackers in the confined spaces of a shipboard action and a close-range hit from one can literally explode a man into a spray of shredded clothing and flesh. These huge weapons generate a fearsome recoil when fired and must be securely mounted or fired from a braced position to be effectively used (-30 to hit otherwise).
 
-## Category notes
-
-**Solid Projectile Weapons** (DH1 The Inquisitor's Handbook, p. 162): Cypra Mundi “Ironclaw” Shotgun Class: Basic (SP) These standard shipboard weapons are designed to resist the rigors of the void and have a reinforced, weighted stock, which can double as a club (1d10–2+SB I) if needed. Storage lockers filled with Ironclaws are commonplace on military vessels and unlock automatically to arm the crew when the signal is given to repel boarders.
+_Source: DH1 The Inquisitor's Handbook, p. 162 (described under “Naval Shotcannon”)_

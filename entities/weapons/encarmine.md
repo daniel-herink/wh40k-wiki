@@ -3,9 +3,9 @@ title: "Encarmine"
 slug: encarmine
 type: weapon
 created: 2026-12-18
-updated: 2026-12-21
+updated: 2026-12-22
 lines: [dh1]
-tags: [weapon, line-dh1, no-description]
+tags: [weapon, line-dh1]
 sources:
   - "dh1/dh1-the-inquisitor-s-handbook p122"
 class: ["Pistol"]
@@ -21,4 +21,6 @@ class: ["Pistol"]
 
 ## Description
 
-_No description in source._
+Class: Pistol (SP) A sophisticated autopistol no larger than the average compact stubber, the Encarmine sacrifices stopping power for a reduction in size and increase in clip capacity. Widely carried for personal defence and as a sidearm by “second liners” (such as plainclothes enforcers, hauler rig crews and merchants’ factors), the Encarmine packs a lot of firepower into a relatively small frame. Unfortunately if faced with armoured opponents, the firer is likely to wish for something with a good deal more kick.
+
+_Source: DH1 The Inquisitor's Handbook, p. 116 (described under “Sulymann Encarmine Service Autopistol”)_

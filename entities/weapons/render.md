@@ -3,9 +3,9 @@ title: "Render"
 slug: render
 type: weapon
 created: 2026-12-18
-updated: 2026-12-21
+updated: 2026-12-22
 lines: [dh1]
-tags: [weapon, line-dh1, no-description]
+tags: [weapon, line-dh1]
 sources:
   - "dh1/dh1-the-inquisitor-s-handbook p125"
 class: ["Melee"]
@@ -21,8 +21,6 @@ class: ["Melee"]
 
 ## Description
 
-_No description in source._
+Class: Melee (Primitive) Considered a cursed and ill-omened blade on Landunder for its dark history, the Render was created to take its victim apart slowly, piece by painful piece. A butcher-blade as long as man’s forearm, its double cutting edges are covered with dozens of intricate serrations and hooks to maximise the victim’s suffering and blood loss. Perhaps unsurprisingly, the Render clan, nominally meat-mongers and tanners, have been repeatedly linked with murder cults and the worst criminal atrocities, and of all the Landrian clans they have the most sadistic and sinister reputation.
 
-## Category notes
-
-**Primitive** (DH1 The Inquisitor's Handbook, p. 114): Drive Nailer Class: Basic (Primitive) One of the first weapons to appear in the hands of heretics in a hive uprising, the drive nailer is simply a high-power nail or rivetdriving gun of the type common to the millions who toil in hive construction and reclamation crews across the Imperium. With its power setting turned up to maximum and its safety features disabled, the drive nailer can make a messy but effective weapon.
+_Source: DH1 The Inquisitor's Handbook, p. 125 (described under “Render, Landrian”)_

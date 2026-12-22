@@ -3,9 +3,9 @@ title: "Angelus Bolter"
 slug: angelus-bolter
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-22
 lines: [dw]
-tags: [weapon, line-dw, no-description]
+tags: [weapon, line-dw]
 sources:
   - "dw/dw-firstfounding p98"
 class: ["Basic"]
@@ -21,4 +21,6 @@ class: ["Basic"]
 
 ## Description
 
-_No description in source._
+A bolter variant used exclusively by the Blood Angels and their successor Chapters, the Angelus Bolter is a wrist mounted, drum feed weapon. This allows the Battle-Brother to keep both hands free while laying down a withering hail of close range fire. Angelus Bolters also make use of unique Bloodshard bolt rounds, crafted with monofilament tips, which can cut through armour with ease to deliver the round’s explosive payload. The Angelus Bolter does not require a Battle-Brother to use either of his hands, though in any Turn in which it is fired, he cannot use the hand or arm mounting the weapon to make other attacks.
+
+_Source: DW firstfounding, p. 98 (described under “Angelus Bolter (Blood Angels)”)_

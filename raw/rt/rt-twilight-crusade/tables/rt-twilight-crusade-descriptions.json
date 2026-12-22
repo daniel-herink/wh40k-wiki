@@ -10,6 +10,7 @@
    "table_page": 77,
    "section": null,
    "match": "exact",
+   "chapter": 3,
    "page": 77,
    "heading": "Burst Cannon",
    "text": "Based off the same plasma pulse generation technology as the pulse rifle and its associated variants, the burst cannon is a multibarrelled assault weapon capable of very high rates of fire. Usually mounted on the Tau Stealth battlesuit, the relatively short range of this gun is outweighed by its capacity to inflict massive casualties on lighter armoured troops.",
@@ -24,6 +25,7 @@
    "table_page": 77,
    "section": null,
    "match": "exact",
+   "chapter": 3,
    "page": 77,
    "heading": "Flamer",
    "text": "Whether by coincidence or the truth of its design, the flame-weapons used by the Tau Empire function similarly to the flame-weapons of the Imperium of Man. Essentially a simple mechanism for projecting an ignition fuel, this weapon is mostly used for close-order anti-personnel support.",
@@ -38,6 +40,7 @@
    "table_page": 77,
    "section": null,
    "match": "exact",
+   "chapter": 3,
    "page": 77,
    "heading": "Plasma Rifle",
    "text": "Using similar principles to Imperial plasma weapons, a Tau plasma rifle uses a concentrated burst of superheated plasma to destroy its target. Tau plasma weapons are, in general, safer than their Imperial equivalents, sacrificing a modicum of firepower by lowering the overall temperature of the plasma. This has led to an elimination of the critical overheating problems that plague little-understood Imperial archeotech relics such as plasma weapons, but has also resulted in a weapon with slightly less damage output overall. These weapons are only ever mounted on Tau battlesuits, which can wield such bulky armaments with ease.",
@@ -52,11 +55,21 @@
    "table_page": 78,
    "section": null,
    "match": "exact",
+   "chapter": 3,
    "page": 78,
    "heading": "Twin-linked Heavy Rail Rifle",
    "text": "The larger and more brutal cousin of the rail rifle, the heavy rail rifle is an anti-armour cannon, used to demolish enemy vehicles from long range or tear massive creatures limb from limb from well outside their effective range. This devastating weapon is often mounted on XV88 Broadsides, for only these modified variants of the XV8 Crisis Battlesuit can effectively fire such colossal weapons.",
    "chars": 396,
-   "categories": []
+   "categories": [
+    {
+     "heading": "Rail Weapons",
+     "page": 114,
+     "text": "Tau rail weaponry is based on the technology of linear accelerators. The barrel of each weapon is surrounded in super-conductive electrodes. These electrodes create a wave of magnetic acceleration used to hurl a projectile at incredible velocities."
+    }
+   ],
+   "category_heading": "Rail Weapons",
+   "category_page": 114,
+   "category_text": "Tau rail weaponry is based on the technology of linear accelerators. The barrel of each weapon is surrounded in super-conductive electrodes. These electrodes create a wave of magnetic acceleration used to hurl a projectile at incredible velocities."
   },
   {
    "table": 1,
@@ -66,6 +79,7 @@
    "table_page": 78,
    "section": null,
    "match": "exact",
+   "chapter": 3,
    "page": 78,
    "heading": "Twin-linked Smart Missile System",
    "text": "Utilising missiles with simple AIs based on those used in drones, the Earth caste has created a self-guiding weapon. A Smart Missile System lets a warrior engage foes that he cannot even see, provided he knows their rough location. This gives a pilot an incredible amount of tactical flexibility, helping him force entrenched foes out of cover and obliterating ambushes before the would-be attackers can even spring them. So long as an Explorer wielding a Smart Missile System knows his opponent’s location, he does not require line of sight to fire this weapon upon it. To hit a target out of his line of sight, he makes a Challenging (+0) Intelligence Test in lieu of any Ballistic Skill Tests he would make as part of the Attack Action.",
@@ -80,6 +94,7 @@
    "table_page": 93,
    "section": null,
    "match": "exact",
+   "chapter": 3,
    "page": 93,
    "heading": "Phased Ion Gun",
    "text": "This weapon represents an attempt to downscale the vehicle-mounted Ion Cannon and thus create a mass-production version of the cyclic ion blaster for use on battlesuits. These double-barrelled guns are usually underslung from the XV9’s arms, and can be extremely deadly against armoured infantry and vehicles alike.",
@@ -94,6 +109,7 @@
    "table_page": 114,
    "section": null,
    "match": "exact",
+   "chapter": 3,
    "page": 114,
    "heading": "Ion Rifle",
    "text": "Tau ion weapons are typically found on heavy vehicles and voidcraft, this lightweight man-portable variant is still considered highly experimental. The weapon operates by creating a stream of highly ionised particles and using advanced electromagnetic fields to direct them at a target.",
@@ -108,6 +124,7 @@
    "table_page": 114,
    "section": null,
    "match": null,
+   "chapter": 3,
    "categories": [
     {
      "heading": "Pulse Weapons",
@@ -127,6 +144,7 @@
    "table_page": 114,
    "section": null,
    "match": null,
+   "chapter": 3,
    "categories": [
     {
      "heading": "Pulse Weapons",
@@ -146,6 +164,7 @@
    "table_page": 114,
    "section": null,
    "match": null,
+   "chapter": 3,
    "categories": [
     {
      "heading": "Pulse Weapons",
@@ -165,6 +184,7 @@
    "table_page": 114,
    "section": null,
    "match": null,
+   "chapter": 3,
    "categories": [
     {
      "heading": "Rail Weapons",
@@ -184,6 +204,7 @@
    "table_page": 114,
    "section": null,
    "match": "exact",
+   "chapter": 3,
    "page": 114,
    "heading": "Tau Photon Grenade",
    "text": "Photon grenades are defensive weapons, meant to blind attackers as they approach and give the user a chance to strike first or escape. Anyone caught within the blast radius of a Photon Grenade must make a Challenging (+0) Toughness Test or be blinded for one Round, plus one Round per Degree of Failure he scored on the Test.",

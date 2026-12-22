@@ -41,6 +41,12 @@ Class: Heavy (SP) An autocannon is a very brutal weapon, noisy and hard to contr
 
 _Source: DH1 The Inquisitor's Handbook, p. 176_
 
+#### Rogue Trader
+
+Autocannons are large-calibre support guns that fire dense, high-velocity solid shells designed to punch through armour. These heavy weapons see widespread service by the Imperial Guard, as well as by many planetary militias and renegade armies. Though unlikely to penetrate the adamantium and ceramite of power armour, they can devastate light and medium vehicles. Autocannons can also provide effective antiinfantry support, especially the shooter uses high explosive shells to augment their lethality against smaller targets. The M34 autocannon is an older version of a common Imperial Guard pattern used throughout the Calixis Sector and uses a tripod mount. It can be manned by one person, though it ideally employs a crew of two to move, set up, and assist with reloading the weapon. If it has a second crew member, he can spend his Actions to Reload the autocannon.
+
+_Source: RT faithandcoin, p. 83_
+
 #### Dark Heresy (2nd ed.)
 
 Autocannons are heavy, powerful weapons that can devastate light vehicles and armoured foes alike with long ranged firepower. They are commonly mounted on tanks or crewed with infantry teams in Imperial armies, but can also be found in the unclean hands of insurrectionists and heretical forces.

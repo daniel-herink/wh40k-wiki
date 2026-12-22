@@ -3,9 +3,9 @@ title: "Arm-mounted Chainblade"
 slug: arm-mounted-chainblade
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-22
 lines: [bc]
-tags: [weapon, line-bc, no-description]
+tags: [weapon, line-bc]
 sources:
   - "bc/bc-core-rulebook p165"
 class: ["Melee"]
@@ -21,7 +21,9 @@ class: ["Melee"]
 
 ## Description
 
-_No description in source._
+This ancient weapon design uses a chainblade affixed to an integrated forearm covering an armoured gauntlet and power supply. Heavy and solid, it can tear open bunker doors or armoured chestplates while keeping the hand free to use a ranged weapon. This bulkier assembly bears resemblance to a crude chainfist, scrapped together by Heretek denizens within the Vortex. This is a one-handed melee weapon. Note: this weapon can be used while gripping another weapon in the same hand, however the wielder must choose the weapon with which he is attacking on a given turn.
+
+_Source: BC Core Rulebook, p. 163 (described under “Xerxes Arm-mounted Chainblade”)_
 
 ## Category notes
 

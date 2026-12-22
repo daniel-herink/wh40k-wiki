@@ -3,9 +3,9 @@ title: "Lightning Gauntlet"
 slug: lightning-gauntlet
 type: weapon
 created: 2026-12-18
-updated: 2026-12-21
+updated: 2026-12-22
 lines: [dh1]
-tags: [weapon, line-dh1, no-description]
+tags: [weapon, line-dh1]
 sources:
   - "dh1/dh1-the-inquisitor-s-handbook p100"
 class: ["Exotic"]
@@ -21,4 +21,6 @@ class: ["Exotic"]
 
 ## Description
 
-_No description in source._
+Class: Exotic (Lightning Gauntlets) Made from the same metal alloys as the Acreage lightning chain, the gauntlets are much rarer as they require far more skill to create. As the gauntlets cannot be swung as fast as the lightning chain, the kinetic effe ct is lessened. Still, being struck in the face by a lightning gauntlet is likely to do some serious damage or even kill the unfortunate on the end of the punch. A layer of the same hides used by lightning chain wielders can be found inside the gauntlets affording the same kind of protection.
+
+_Source: DH1 The Inquisitor's Handbook, p. 98 (described under “Lightning Gauntlets, Acreage”)_

@@ -3,9 +3,9 @@ title: "Chain Greatsword"
 slug: chain-greatsword
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-22
 lines: [bc]
-tags: [weapon, line-bc, no-description]
+tags: [weapon, line-bc]
 sources:
   - "bc/bc-core-rulebook p165"
 class: ["Melee"]
@@ -21,7 +21,9 @@ class: ["Melee"]
 
 ## Description
 
-_No description in source._
+This huge two-handed weapon can run almost two meters in length, with a long grip and weighted pommel to allow for some semblance of balance in use. The chained teeth are exposed along the entire length, so that the user can swing it in both directions in combat more like a flail than a real sword. Originally used in Forge Polix as a tool for ripping apart large bulkheads and armour during construction, the tool was repurposed by warriors of Khorne who found it brutally effective on the battlefield. This is a two-handed melee weapon.
+
+_Source: BC Core Rulebook, p. 163 (described under “Phobos-pattern Chain Greatsword”)_
 
 ## Category notes
 

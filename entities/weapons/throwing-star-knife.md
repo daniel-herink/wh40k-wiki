@@ -5,7 +5,7 @@ type: weapon
 created: 2026-12-18
 updated: 2026-12-22
 lines: [dh1]
-tags: [weapon, line-dh1, no-description]
+tags: [weapon, line-dh1]
 sources:
   - "dh1/dh1-core-rulebook p140"
 class: ["Thrown"]
@@ -21,7 +21,9 @@ class: ["Thrown"]
 
 ## Description
 
-_No description in source._
+Throwing knives and stars are designed purely to be thrown; carefully crafted, their sharp cutting edges can inflict serious wounds.
+
+_Source: DH1 Core Rulebook, p. 140 (described under “Throwing Knife/Star”)_
 
 ## Category notes
 

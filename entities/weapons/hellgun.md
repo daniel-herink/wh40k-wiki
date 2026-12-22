@@ -80,3 +80,9 @@ _Source: RT Core Rulebook, p. 120 (described under “Hellpistol & Hellgun (Luci
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DH1 The Inquisitor's Handbook | 135 | Basic | 100m | S/3/5 | 1d10+3 E | 4 | 40 | 2 Full | — | 10 kg | 500 | Scarce |
+
+### Description
+
+Class: Basic (Las) Dating back to the Skitarii cohorts that joined in the Angevin Crusade to conquer the Calixis Sector, this pattern of high-power, rapid discharge lasweapon remains unchanged as the standard armament of the elite Skitarii Secutor squads. As well as delivering a larger charge, hellgun blasts are more focused than those of a lasgun and capable of easily punching through light armour, inflicting distinctive “through-and-through” burn wounds on their victims. These matte-black weapons receive energy from a power capacitor usually attached to the backpack of the Secutor’s carapace armour, but can use standard lasgun power packs if needed, although they will only get twelve shots from a pack before exhausting it. The D’laku hellgun as an availability of Scarce in the Lathe system and Very Rare on other Forge Worlds.
+
+_Source: DH1 The Inquisitor's Handbook, p. 134 (described under “D’laku Crusade-Pattern Hellgun”)_

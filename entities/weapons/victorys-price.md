@@ -3,9 +3,9 @@ title: "Victory's Price"
 slug: victorys-price
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-22
 lines: [dw]
-tags: [weapon, line-dw, no-description]
+tags: [weapon, line-dw]
 sources:
   - "dw/dw-honourthechapter p135"
 class: ["Melee"]
@@ -21,4 +21,6 @@ class: ["Melee"]
 
 ## Description
 
-_No description in source._
+Bearing this power spear is viewed as both a great honour and a heavy burden by the warriors of the Lamenters Chapter. It has been wielded at the forefront of many great victories and mighty battles. However, more of its wielders have fallen in their moment of triumph than have lived to return to the Chapter’s halls. Though the Adeptus Astartes know no fear, the wielders of this spear tend to become concerned with ensuring that they will sell their life as dearly as possible when the time comes to pay for their success. Victory’s Price is an Astartes power spear with the Devastating (2), Felling (2), and Tearing qualities. However, the wielder increases the value of all Critical Effects suffered by 2 (after applying the True Grit talent).
+
+_Source: DW honourthechapter, p. 137 (described under “Victory’s Price (Lamenters)”)_

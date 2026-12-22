@@ -3,9 +3,9 @@ title: "Persuader Lasgun"
 slug: persuader-lasgun
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-22
 lines: [rt]
-tags: [weapon, line-rt, no-description]
+tags: [weapon, line-rt]
 sources:
   - "rt/rt-faithandcoin p82"
 class: ["Basic"]
@@ -21,7 +21,9 @@ class: ["Basic"]
 
 ## Description
 
-_No description in source._
+Designed for close combat assaults, trench fighting, and urban warfare, the Model 481 “Persuader” Lasgun is a pulsing laser weapon capable of a tremendous rate of fire. Though intended for use by planetary militias and the Imperial Guard, the Persuader has also carved a niche for itself among underworld figures looking for an edge in sheer firepower. The compact size of the Persuader, combined with its high volume of fire, makes it an excellent all-around choice for most combat situations, though its relatively short range can be a liability on an open battlefield. For most, however, its shortcomings are far outweighed by the Persuader’s utility, especially when paired with an oversized “drum” power pack that nearly doubles the weapon’s capacity.
+
+_Source: RT faithandcoin, p. 81 (described under “Merovech Model 481 “Persuader” Lasgun”)_
 
 ## Category notes
 

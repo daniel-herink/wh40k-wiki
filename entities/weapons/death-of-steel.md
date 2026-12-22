@@ -3,9 +3,9 @@ title: "Death of Steel"
 slug: death-of-steel
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-22
 lines: [dw]
-tags: [weapon, line-dw, no-description]
+tags: [weapon, line-dw]
 sources:
   - "dw/dw-honourthechapter p133"
 class: ["Basic"]
@@ -21,7 +21,9 @@ class: ["Basic"]
 
 ## Description
 
-_No description in source._
+The kill-record of this marvellously crafted meltagun is kept in a vault on Watch-Fortress Erioch, and lists on it innumerable armoured vehicles and monstrous beasts, felled in blazes of atomic fire. However, it is also credited with no less than the destruction of the heretek-crafted battleship Impious Judgement—an honour achieved by allowing a Deathwatch Kill-team to pierce the vessel’s tainted heart when their supply of explosive charges proved insufficient. Death of Steel is an Astartes meltagun with the Blast (1) Quality. It does an additional 1d10 damage against vehicles and buildings.
+
+_Source: DW honourthechapter, p. 128 (described under “Death of Steel (Doom Legion)”)_
 
 ## Table notes
 

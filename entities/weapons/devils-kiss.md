@@ -3,9 +3,9 @@ title: "Devil's Kiss"
 slug: devils-kiss
 type: weapon
 created: 2026-12-18
-updated: 2026-12-21
+updated: 2026-12-22
 lines: [dh1]
-tags: [weapon, line-dh1, no-description]
+tags: [weapon, line-dh1]
 sources:
   - "dh1/dh1-the-inquisitor-s-handbook p125"
 class: ["Melee"]
@@ -21,8 +21,6 @@ class: ["Melee"]
 
 ## Description
 
-_No description in source._
+Class: Melee (Primitive) The Devil’s Kiss is a long narrow blade that is quenched in blood during forging and sharpened only along the last five centimetres, leading to the needle-like tip. In the cities of Landunder, the Devil’s Kiss is also the name of a blade clan notorious for quiet and subtle killing, their victims bleeding out from a single, almost invisible, puncture wound. It is said that unless you are learning the fatal tricks of the clan, you will never see this deadly blade except with your own blood wetting it.
 
-## Category notes
-
-**Primitive** (DH1 The Inquisitor's Handbook, p. 114): Drive Nailer Class: Basic (Primitive) One of the first weapons to appear in the hands of heretics in a hive uprising, the drive nailer is simply a high-power nail or rivetdriving gun of the type common to the millions who toil in hive construction and reclamation crews across the Imperium. With its power setting turned up to maximum and its safety features disabled, the drive nailer can make a messy but effective weapon.
+_Source: DH1 The Inquisitor's Handbook, p. 124 (described under ““Devil’s Kiss” Landrian Stiletto”)_

@@ -163,6 +163,12 @@ _Source: DW Core Rulebook, p. 172_
 
 ### Description
 
+A compact spool-stored safety line, with a magnetic or hooked clasp. These are ideal for safety on rooftops or rappelling down buildings. A character using a clip harness to descend a vertical surface gains a +30 bonus to Climb Tests and cannot fall if he fails.
+
+_Source: DH1 Core Rulebook, p. 148 (described under “Clip Harness/Drop Harness”)_
+
+#### Black Crusade
+
 These are useful when operating on rooftops or rappelling down buildings and consist of a coiled safety line with a
 
 _Source: BC Core Rulebook, p. 180_
@@ -200,9 +206,11 @@ _Source: DH1 Core Rulebook, p. 148_
 
 ### Description
 
-Each of these devices can limit high-volume sonic disturbances such as explosions by automatically detecting and dampening the excessive noise down to a tolerable level. Users make any Toughness Tests against sonic effects or against the auditory effects of a Concussive weapon with a +20 bonus.
+Each of these devices can limit high-volume sonic disturbances such as explosions by automatically detecting and dampening the excessive noise down to a tolerable level. Users may take Toughness Tests against any sonic effects or against the auditory effects of a Concussive weapon with a +20 bonus.
 
-_Source: OW Core Rulebook, p. 198_
+_Source: BC Core Rulebook, p. 181 (described under “Deadspace Earpiece”)_
+
+Same text in: OW Core Rulebook p. 198.
 
 ## Djesset Talisman
 
@@ -311,9 +319,17 @@ _Source: DH1 Core Rulebook, p. 148_
 
 ### Description
 
-Advanced lenses designed to enhance the low-level light available on even the darkest nights. Users can see in the dark almost as well as in daylight with them. Characters wearing these gain the Dark Sight trait. Good Craftsmanship visors also dampen the effects of photon flash grenades, making the wearer immune to their effects.
+Advanced lenses designed to enhance the low-level light available on even the darkest nights. Users can see in the dark almost as well as in daylight with them. Characters wearing these gain the Dark Sight trait (see page 325). Good Quality visors also dampen the effects of photon flash grenades, making the wearer immune to their effects.
 
-_Source: RT Core Rulebook, p. 141_
+_Source: DH1 Core Rulebook, p. 148 (described under “Photo-Visors/Photo-Contacts”)_
+
+Same text in: RT Core Rulebook p. 141.
+
+#### Black Crusade
+
+These advanced lenses are designed to enhance low-level light so that even in the darkest nights users can see almost as well as in daylight. Characters wearing these gain the Dark Sight trait (see page 140). Good Craftsmanship visors also dampen the effects of Photon Flash Grenades, making the wearer immune to their effects.
+
+_Source: BC Core Rulebook, p. 181_
 
 #### Only War
 

@@ -33,6 +33,7 @@ Usage:  python scripts/link_descriptions.py --manifest data/extraction_manifest.
 """
 
 import argparse
+import difflib
 import json
 import re
 import sys
@@ -299,7 +300,115 @@ def category_level(name: str, kind: str, section: str | None, p: dict) -> bool:
     return bool(rest) and covered(rest, nw)
 
 
-RANK = {"exact": 0, "plural": 1, "paren-variant": 2, "pattern-base": 3, "multi": 4, "munition": 5}
+# words that name a type of weapon or are filler in a full title: not enough on their own to identify an item
+GENERIC = set("""pattern mark mk type class series model forge weapon gun pistol rifle lasgun laspistol las carbine long
+ compact heavy light shotgun autogun autopistol stub revolver automatic hand cannon bolt bolter boltgun flamer launcher
+ grenade missile plasma melta meltagun needle web webber sword blade knife axe hammer maul staff spear dagger power chain
+ shock force armour suit helm cloak coat vest shield combat service assault device kit set human best good poor common
+ advanced basic primitive unarmed improvised greater lesser""".split())
+
+
+def title_words(s: str) -> list[str]:
+    return [w for w in re.findall(r"[a-z0-9]+", re.sub(r"['’]", "", s.lower())) if w not in STOP]
+
+
+def same_word(a: str, b: str) -> bool:
+    """Equal, singular/plural, or (long words only) one misprint apart: "Palantine" / "Palatine"."""
+    if a == b or re.sub(r"(es|s)$", "", a) == re.sub(r"(es|s)$", "", b) or a + "s" == b or b + "s" == a:
+        return True
+    return min(len(a), len(b)) >= 7 and difflib.SequenceMatcher(None, a, b).ratio() >= 0.87
+
+
+def base_words(name: str) -> list[str]:
+    return title_words(re.sub(r"\(.*?\)", "", name))
+
+
+def contained(name: str, head: str) -> int:
+    """How well the item's words fit inside a heading: 2 = together and in order ("Creed-9" in "Hax-Orthlack
+    Creed-9 Autogun"), 1 = all there in another order ("Crossbow, Heavy" / "Heavy Crossbow"), 0 = no. At least one
+    word has to be distinctive, so "Lasgun" never claims "Drusus Prime Pattern Lasgun"; a reordered match may be
+    all generic words only when the heading has no others."""
+    n, h = base_words(name), title_words(head)
+    if not n or len(h) < len(n):
+        return 0
+    distinctive = any(w not in GENERIC and len(w) > 2 or w.isdigit() for w in n)
+    if not distinctive and len(h) != len(n):
+        return 0
+    if any(all(same_word(a, b) for a, b in zip(n, h[i:])) for i in range(len(h) - len(n) + 1)):
+        return 2
+    return 1 if len(n) > 1 and all(any(same_word(a, b) for b in h) for a in n) else 0
+
+
+# headings that open a class of items inside a chapter ("Ranged Weapons", "Melee Weapons", "Armour", "Gear")
+SECTION_CLASSES = [
+    ("ranged", r"(new )?ranged weapons?"),
+    ("melee", r"(new )?melee weapons?"),
+    ("grenade", r"grenades?( ?(and|&|,) ?(missiles?|explosives?))?|explosives"),
+    ("armour", r"(new )?armou?r"),
+    ("gear", r"(infantry |general )?gear(, tools( and| &) ammunition)?|wargear|tools|ammunition|ammo|clothing( and personal gear)?"
+             r"|(drugs?|consumables)( ?(and|&|,) ?.*)?|cybernetics|bionics|implants.*|services|miscellany|servitors"
+             r"|familiars|servo[-–]skulls|weapon (upgrades|customisation)|battlefield rations"),
+    (None, r"force fields?|(chapter )?relics|.*\bchapter\b.*"),
+]
+# item classes a table of this kind should not take its text from while there is another choice. A preference, not a
+# ban: some books leave out the later class headings, so everything after "Melee Weapons" would count as melee.
+CONFLICTS = {"weapon-ranged": {"melee", "armour", "gear"}, "weapon-melee": {"ranged", "armour", "gear", "grenade"},
+             "weapon-thrown-or-grenade": {"armour", "gear"}, "armour": {"ranged", "melee", "grenade"},
+             "gear": {"ranged", "melee"}, "ammunition": {"melee", "armour"}}
+
+
+def mark_sections(paras):
+    """Give every paragraph its class and the page its section opened on, from the class heading above it. A
+    chapter can hold several of each: the Inquisitor's Handbook repeats "Ranged Weapons" for every kind of world."""
+    cls, start = None, 0
+    for p in paras:
+        h = " ".join(p["head"].lower().split()) if p["head"] else ""
+        if h:
+            for c, pat in SECTION_CLASSES:
+                if re.fullmatch(pat, h):
+                    if c != cls or p["page"] > start + 1:   # small-caps headings are extracted twice
+                        cls, start = c, p["page"]
+                    break
+        p["cls"], p["sec_page"] = cls, start
+
+
+def own_section(paras, kind, page):
+    """Page where the table's own section opens: the last section of a fitting class at or before the table."""
+    want = {"weapon-ranged": {"ranged"}, "weapon-melee": {"melee"}, "weapon-thrown-or-grenade": {"melee", "grenade"},
+            "armour": {"armour"}, "gear": {"gear"}, "ammunition": {"gear"}}.get(kind, set())
+    return max((p["sec_page"] for p in paras if p["cls"] in want and p["page"] <= page), default=None)
+
+
+def pair_contained(paras, rows, lo, hi, taken=frozenset()) -> dict[int, int]:
+    """Chapter-wide pairing of still-unmatched items with still-unclaimed headings by contained().
+    rows: [(row id, name, table kind, page)]. A heading goes to an item of its own class first,
+    then to the item with the longest matching name; an item with several equally good headings is left unpaired
+    and shows up in the pairing report. Headings in `taken` are another item's exact name ("Heavy Rail Rifle" is not the text for "Rail Rifle")."""
+    heads = [i for i, p in enumerate(paras) if p["head"] and not p.get("skip") and lo <= p["page"] <= hi
+             and p["hc"] not in taken]
+    claims = {}
+    for i in heads:
+        fits = [((paras[i]["cls"] not in CONFLICTS.get(kind, ()), contained(n, paras[i]["head"]),
+                  len(base_words(n))), rid) for rid, n, kind, _ in rows if contained(n, paras[i]["head"])]
+        if fits:
+            top = max(f[0] for f in fits)
+            for f in fits:
+                if f[0] == top and usable(paras, i):
+                    claims.setdefault(f[1], []).append(i)
+    out = {}
+    where = {rid: own_section(paras, kind, page) for rid, _, kind, page in rows}
+    kinds = {rid: kind for rid, _, kind, _ in rows}
+    for rid, hs in claims.items():
+        hs = [i for i in hs if where[rid] and paras[i]["sec_page"] == where[rid]] or \
+            [i for i in hs if paras[i]["cls"] not in CONFLICTS.get(kinds[rid], ())] or hs   # own section first
+        short = min(len(title_words(paras[i]["head"])) for i in hs)
+        best = [i for i in hs if len(title_words(paras[i]["head"])) == short]
+        if len({paras[i]["hc"] for i in best}) == 1:
+            out[rid] = best[0]
+    return out
+
+
+RANK = {"exact": 0, "plural": 1, "paren-variant": 2, "pattern-base": 3, "multi": 4, "munition": 5, "contained": 6}
 
 
 def usable(paras, i) -> bool:
@@ -314,14 +423,16 @@ def usable(paras, i) -> bool:
     return p["_usable"]
 
 
-def find_item(paras, name, page, window):
+def find_item(paras, name, page, lo, hi, kind=None):
     best = None
+    home = own_section(paras, kind, page)
     for i, p in enumerate(paras):
-        if p.get("skip") or abs(p["page"] - page) > window:
+        if p.get("skip") or not lo <= p["page"] <= hi:
             continue
         lvl = item_level(name, p)
         if lvl and usable(paras, i):
-            key = (RANK[lvl], abs(p["page"] - page))
+            key = (RANK[lvl], p["cls"] in CONFLICTS.get(kind, ()), not (home and p["sec_page"] == home),
+                   abs(p["page"] - page))
             if best is None or key < best[0]:
                 best = (key, i, lvl)
     return best
@@ -353,13 +464,13 @@ def is_epigraph(text: str) -> bool:
     return bool(re.match(r"[“\"](?:\S+\s+){3}", text)) and not re.match(r"[“\"][^”\"]{1,30}[”\"]", text)
 
 
-def find_categories(paras, name, kind, section, page, window) -> list[int]:
+def find_categories(paras, name, kind, section, page, lo, hi) -> list[int]:
     """Paragraphs describing the item's category: the heading of its table section ("Melta Weapons"), then a
     heading that shares the item's own words ("LEGION BOLT WEAPONS"). The nearest of each. A heading that only
     says "LEGION GRENADES" says nothing about which weapon it covers; those are in manual_descriptions.json."""
     best = {}
     for i, p in enumerate(paras):
-        if p.get("skip") or abs(p["page"] - page) > window or not p["head"]:
+        if p.get("skip") or not lo <= p["page"] <= hi or not p["head"]:
             continue
         rank = section_rank(section, p["head"])
         by_name = rank is None and category_level(name, kind, section, p) \
@@ -446,7 +557,16 @@ def text_between(md: Path, page: int, start: str, end: str) -> str:
     return t[i:j].split(": ", 1)[1].strip() if j > 0 else ""
 
 
-def link_book(rec, raw_dir: Path, window: int, manual_links: dict | None = None):
+def chapter_range(chapters, page, window) -> tuple[int, int, int]:
+    """(chapter number, first page, last page) of the chapter holding `page`. A book with no chapters is one long
+    chapter, so there the old page window still applies."""
+    c = next((c for c in chapters or [] if c["start"] <= page <= c["end"]), None)
+    if not c or c["source"] == "whole book":
+        return 0, page - window, page + window
+    return c["chapter"], c["start"], c["end"]
+
+
+def link_book(rec, raw_dir: Path, window: int, manual_links: dict | None = None, chapters: list | None = None):
     manual_links = manual_links or {}
     d = raw_dir / rec["line"] / rec["slug"]
     tj, md = d / "tables" / f"{rec['slug']}-tables.json", d / f"{rec['slug']}-full.md"
@@ -459,13 +579,37 @@ def link_book(rec, raw_dir: Path, window: int, manual_links: dict | None = None)
     known |= {compact(re.sub(r"\s*\(.*\)$", "", r["cells"]["Name"])) for t in tables for r in t["rows"] if r["cells"].get("Name")}
     paras = load_paragraphs(md, lowercase_heads_ok=rec["line"] == "dh2", known=known)
     item_names = {compact(r["cells"]["Name"].strip("†‡* ")) for t in tables for r in t["rows"] if r["cells"].get("Name")}
+    mark_sections(paras)
+    names_in = {}
+    for t in tables:
+        names_in.setdefault(chapter_range(chapters, t["page"], window), set()).update(
+            compact(r["cells"].get("Name", "").strip("†‡* ")) for r in t["rows"])
     out = []
+    by_chapter = {}
+    for ti, t in enumerate(tables):
+        for ri, r in enumerate(t["rows"]):
+            name = r["cells"].get("Name", "").strip("†‡* ")
+            ch = chapter_range(chapters, t["page"], window)
+            if name and not find_item(paras, name, t["page"], *ch[1:], t["kind"]) \
+                    and (rec["slug"], compact(name)) not in manual_links:
+                by_chapter.setdefault(ch, []).append(((ti, ri), name, t["kind"], t["page"]))
+    loose = {}
+    for ch, rows in by_chapter.items():
+        loose.update(pair_contained(paras, rows, *ch[1:], taken=names_in[ch] if ch[0] else item_names))
     for ti, t in enumerate(tables):
         for ri, r in enumerate(t["rows"]):
             name = r["cells"].get("Name", "")
             e = {"table": ti, "row": ri, "name": name, "kind": t["kind"], "table_page": t["page"],
                  "section": r.get("section"), "match": None}
-            hit = find_item(paras, name, t["page"], window)
+            ch, lo, hi = chapter_range(chapters, t["page"], window)
+            e["chapter"] = ch
+            hit = find_item(paras, name, t["page"], lo, hi, t["kind"])
+            if not hit and (ti, ri) in loose:
+                hit = (None, loose[(ti, ri)], "contained")
+            if not hit:
+                hit = find_item(paras, name, t["page"], t["page"] - window, t["page"] + window, t["kind"])
+                if hit:
+                    e["other_chapter"] = True
             if hit:
                 _, i, lvl = hit
                 text = collect(paras, i)
@@ -474,7 +618,7 @@ def link_book(rec, raw_dir: Path, window: int, manual_links: dict | None = None)
                     e["issues"] = ["very short description"]
                 elif len(text) > 3500:
                     e["issues"] = ["very long description: may have run into following text"]
-            cats = find_categories(paras, name, t["kind"], r.get("section"), t["page"], window)
+            cats = find_categories(paras, name, t["kind"], r.get("section"), t["page"], lo, hi)
             # a "category" heading that is itself an item in this book's tables is that item's description, not
             # a category note for its neighbours (DH1 Inquisitor's Handbook p184: the left column's "Weapon/Gear
             # Storage" heading sat above the rations table; DH1 GM Kit p32 "Tox-jack" on the other poisons). Kept
@@ -533,7 +677,36 @@ def link_book(rec, raw_dir: Path, window: int, manual_links: dict | None = None)
             out.append(e)
     (d / "tables" / f"{rec['slug']}-descriptions.json").write_text(
         json.dumps({"slug": rec["slug"], "line": rec["line"], "descriptions": out}, indent=1, ensure_ascii=False) + "\n")
-    return out
+    used = {(e["page"], compact(e.get("heading") or "")) for e in out if e["match"]}
+    used |= {(c["page"], compact(c["heading"])) for e in out for c in e["categories"]}
+    spans = {chapter_range(chapters, t["page"], window) for t in tables if t["rows"]}
+    spare = [{"chapter": ch, "page": p["page"], "heading": p["head"]} for ch, lo, hi in sorted(spans)
+             for i, p in enumerate(paras) if p["head"] and p.get("block") and lo <= p["page"] <= hi
+             and (p["page"], p["hc"]) not in used and usable(paras, i)]
+    return out, spare
+
+
+def pairing_report(slug, out, spare) -> list[str]:
+    """Items and headings left without a partner, per chapter, with the closest headings for each item."""
+    lines = []
+    for ch in sorted({e["chapter"] for e in out}):
+        items = [e for e in out if e["chapter"] == ch and not e["match"] and e["name"]]
+        heads = {h["heading"]: h["page"] for h in spare if h["chapter"] == ch}
+        far = [e for e in out if e["chapter"] == ch and e.get("other_chapter")]
+        if not (items or far):
+            continue
+        lines += ["", f"## {slug} chapter {ch}: {len(items)} items without a description, {len(heads)} unused headings"]
+        for e in items:
+            w = set(title_words(e["name"])) - GENERIC
+            near = sorted(heads, key=lambda h: (-len(w & set(title_words(h))),
+                                                -difflib.SequenceMatcher(None, compact(e["name"]), compact(h)).ratio()))[:3]
+            near = [h for h in near if w & set(title_words(h))
+                    or difflib.SequenceMatcher(None, compact(e["name"]), compact(h)).ratio() >= 0.6]
+            lines.append(f"  item p{e['table_page']:<4} {e['name']}"
+                         + (f"   closest: {'; '.join(f'{h} (p{heads[h]})' for h in near)}" if near else ""))
+        lines += [f"  other-chapter match p{e['table_page']} {e['name']} -> p{e['page']} {e['heading']}" for e in far]
+        lines += [f"  heading p{p:<4} {h}" for h, p in heads.items()]
+    return lines
 
 
 def main() -> int:
@@ -552,16 +725,21 @@ def main() -> int:
         for m in json.loads(mp.read_text()):
             manual_links[(m["slug"], compact(m["name"]))] = m
     lines, tot, tot_hit, tot_cov = [], 0, 0, 0
+    cp = args.manifest.parent / "chapters.json"
+    chapters = json.loads(cp.read_text()) if cp.exists() else {}
+    pairing = ["Descriptions and items that could not be paired, by chapter (link_descriptions.py)."]
     recs = [rec for rec in json.loads(args.manifest.read_text())
             if rec["include"] and not (args.only and rec["slug"] not in args.only)]
     # books are independent: link them in parallel (one process per book), report in manifest order
     from concurrent.futures import ProcessPoolExecutor
     with ProcessPoolExecutor(max_workers=args.workers) as ex:
         results = list(ex.map(link_book, recs, [args.raw_dir] * len(recs), [args.window] * len(recs),
-                              [manual_links] * len(recs)))
+                              [manual_links] * len(recs), [chapters.get(r["slug"]) for r in recs]))
     for rec, res in zip(recs, results):
         if res is None:
             continue
+        res, spare = res
+        pairing += pairing_report(rec["slug"], res, spare)
         hit = [e for e in res if e["match"]]
         cov = [e for e in res if e["match"] or e.get("category_text")]
         kinds = {}
@@ -587,6 +765,7 @@ def main() -> int:
     print(text if args.verbose else "\n".join(l for l in lines if not l.startswith("    ")))
     if args.report:
         args.report.write_text(text + "\n")
+        (args.report.parent / "description_pairing.txt").write_text("\n".join(pairing) + "\n")
     return 0
 
 

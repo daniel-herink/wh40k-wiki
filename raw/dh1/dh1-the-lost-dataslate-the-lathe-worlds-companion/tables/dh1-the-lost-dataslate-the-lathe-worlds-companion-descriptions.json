@@ -10,6 +10,7 @@
    "table_page": 8,
    "section": null,
    "match": null,
+   "chapter": 0,
    "categories": [
     {
      "heading": "Techxorcism Weapons",
@@ -29,6 +30,7 @@
    "table_page": 8,
    "section": null,
    "match": null,
+   "chapter": 0,
    "categories": [
     {
      "heading": "Techxorcism Weapons",
@@ -48,6 +50,7 @@
    "table_page": 9,
    "section": null,
    "match": null,
+   "chapter": 0,
    "categories": []
   },
   {
@@ -57,7 +60,12 @@
    "kind": "weapon-ranged",
    "table_page": 9,
    "section": null,
-   "match": null,
+   "match": "contained",
+   "chapter": 0,
+   "page": 8,
+   "heading": "Hadd-Pattern Thudd Gun",
+   "text": "Spurred on by the reintroduction of the Het-Pattern Rapier, a small sect of Lathe-Hadd Tech-Priests calling themselves Aurora Novos began researching and manufacturing other ancient Crusade-era artillery emplacements in the hope that it would inspire the restoration of their falling forge world. The Hadd-Pattern Thudd Gun was the first of these designs, and was quite a strange one at that. Many siege regiments throughout the Imperium utilise the Thudd Gun, or Quad Launcher as it is more commonly called, but most use the Lucius-pattern: a basic breach-loading weapon that must be towed from battlefield to battlefield. More sophisticated and with its own remote-controlled motive system, the Hadd-pattern features four squat gravity-fed magazines, allowing the weapon to fire continuously for up to a minute before reloading. How long the Tech-Priests of Aurora Novos can continue making this weapon until their efforts are curtailed is unknown, but certain Guard Commanders, Rogue Traders, and even a few Inquisitors have taken an interest in the revival of this long-dead design. As this Thudd Gun consists of four linked mortars that fire as a salvo, the weapon is always fired using the Indirect Fire Action. Each individual clip for a Thudd Gun holds 5 shells.",
+   "chars": 1270,
    "categories": []
   },
   {
@@ -68,6 +76,7 @@
    "table_page": 9,
    "section": null,
    "match": "exact",
+   "chapter": 0,
    "page": 10,
    "heading": "Cataclysmus Device",
    "text": "Cast from the surface of Lathe-Hadd for being “insufficiently respectful of the past”, a small sub-cult of the Mechanicus fled from the Lathe Worlds to continue their dangerous experiments elsewhere. Rumours that they ran to the dark world of Lacuna remain unconfirmed, but what is known is that they succeeded in reviving a piece of technology long dismissed by the Adeptus Mechanicus as too wasteful and inefficient, namely the ancient and widely-proscribed method of heavy material micro-fission. However unlike capital-class devices of similar design this sect sought to create a handheld device that could be used in close-ranged fire fights. Anyone caught within the blast radius of a Cataclysmus Device must take a Very Hard (–30) Strength Test or be knocked prone. Any character that survives the blast from a Cataclysmus Device must make a Difficult (–10) Toughness Test, and suffer one point of permanent Toughness Damage for every Degree of Failure. Affected characters must repeat this Test every hour until they receive anti-radiation treatment. Cataclysmus Devices detonate too easily to be fired from grenade launchers, and can only be thrown.",
@@ -81,7 +90,12 @@
    "kind": "weapon-ranged",
    "table_page": 9,
    "section": null,
-   "match": null,
+   "match": "contained",
+   "chapter": 0,
+   "page": 9,
+   "heading": "Belecane-Pattern Stasis Grenade",
+   "text": "Produced in very small quantities on the Calixian forge world of Belecane, stasis grenades trap (or preserve) those caught in the blast within a bubble of slowed time. For those within the stasis field, everything around them appears to move at a blisteringly fast pace, and for those outside those within the field appear as if they are not moving at all, so slow are their movements. Stasis Grenades use up their power quite quickly, so the field collapses within moments, but they are excellent tools for capturing important prey or disrupting pursuers during a hasty retreat. Stasis Grenades have a radius of 2 metres, and anything within this radius is held in time, unable to take any Actions for 1d5 Rounds. Those outside cannot attack or interact with anyone within the stasis field’s radius. Stasis grenades are considered Exotic Weapons, and a character must have the appropriate Talent before he can use them effectively.",
+   "chars": 932,
    "categories": []
   },
   {
@@ -91,7 +105,12 @@
    "kind": "weapon-ranged",
    "table_page": 9,
    "section": null,
-   "match": null,
+   "match": "contained",
+   "chapter": 0,
+   "page": 9,
+   "heading": "Belecane-Pattern Stasis Mines",
+   "text": "An excellent defensive measure for those able to afford them, the Stasis Mines of forge world Belecane make fantastic alarm systems. Far larger than a Stasis Grenade, the power systems within the Stasis Mine can hold their victims for almost an hour, and can even be recharged and reused. Stasis Mines have a variable detection radius of up to 5 metres and can be set to detect creatures of a specific size (e.g., it can be set to detect Size (Hulking) and above, but ignore smaller-sized creatures). Once they detect the preset target they activate automatically, interrupting the Actions of whatever character triggered the mine. The radius for a Stasis Mine is 6 metres, and anything within this radius is trapped and unable to take any Actions for 3d10 minutes. Those outside cannot attack or interact with anyone within the stasis field’s radius. Good-Craftsmanship Stasis Mines come with a remote detonator that allows the user to activate and deactivate the stasis field at will. Once used, a stasis field can be recharged with a Difficult (–10) Tech-Use Test. Three or more Degrees of Failure means that the field generator has burnt out and the mine is now useless. Stasis Mines are considered Exotic Weapons, and an Acolyte must have the appropriate Talent before he is able to use them effectively.",
+   "chars": 1309,
    "categories": []
   },
   {
@@ -102,6 +121,7 @@
    "table_page": 9,
    "section": null,
    "match": "exact",
+   "chapter": 0,
    "page": 10,
    "heading": "Airburst Torpedo",
    "text": "Timed to explode a fraction of a second after vaulting from the earth, airburst torpedoes send razor-sharp shrapnel in all directions. Airburst torpedoes reduce any Armour Points the target is receiving from cover by half, rounding up.",
@@ -125,6 +145,7 @@
    "table_page": 9,
    "section": null,
    "match": "exact",
+   "chapter": 0,
    "page": 10,
    "heading": "EMP Torpedo",
    "text": "Activating the moment they reach the surface, EMP torpedoes do not directly damage their targets but instead send wave upon wave of electromagnetic radiation in all directions until the torpedo’s small generator burns out.",
@@ -148,6 +169,7 @@
    "table_page": 9,
    "section": null,
    "match": "exact",
+   "chapter": 0,
    "page": 10,
    "heading": "Incendiary Torpedo",
    "text": "Like airburst torpedoes, incendiary torpedoes explode just after leaving the ground. However, rather than shrapnel, they instead unleash a splash of promethium in all directions. Anyone hit by an incendiary torpedo must make a Difficult (–10) Agility Test or be set on fire.",
@@ -171,6 +193,7 @@
    "table_page": 9,
    "section": null,
    "match": "exact",
+   "chapter": 0,
    "page": 10,
    "heading": "Standard Torpedo",
    "text": "This high explosive charge detonates moments before reaching the surface, sending a concentrated blast directly upwards. Anyone hit by a standard torpedo must take a Difficult (–10) Strength Test or be knocked prone. The blast area is considered difficult ground from that point onwards.",
@@ -194,6 +217,7 @@
    "table_page": 11,
    "section": "Cameleoline Grid",
    "match": "exact",
+   "chapter": 0,
    "page": 10,
    "heading": "Cranial Armour",
    "text": "Inserted just beneath the skin, Cranial Armour adds an extra level of protection that could be the difference between life and death. Cranial Armour adds +1 to any armour on the head, stacking with other types of armour as well as Talents that provide Armour Points (such as The Flesh is Weak). Poor-Quality Cranial Armour is crude and obvious, permanently reducing the user’s Fellowship by 1d10. Good-Craftsmanship Cranial Armour adds an additional +1 (for a total of +2)Armour to the head.",
@@ -208,6 +232,7 @@
    "table_page": 11,
    "section": "Cameleoline Grid",
    "match": "exact",
+   "chapter": 0,
    "page": 11,
    "heading": "Dark Mask",
    "text": "Throughout the Calixian underworld there is a rare substance commonly referred to as Dark Mask or Lacuna dust, although it is not known if Lacuna is its true world of origin. Said to be a darker than the void itself, the substance can be used to cover a surface, or even a person, rendering him all but invisible in low-light situations. Even active scanners have difficulty locating items coated in Dark Mask. Dark Mask can be applied to anything, including weapons, clothing, and bare skin. When hiding in shadow or during low-light situations, Dark Mask gives a +60 bonus to Concealment Tests. Characters using scanning equipment, such as auspexes, can only locate someone or something covered in Dark Mask if they pass a Very Hard (–30) Tech-Use Test when using the device. A single canister of Dark Mask contains enough dust to cover a single standardsized human (plus clothing and basic equipment).",
@@ -222,6 +247,7 @@
    "table_page": 11,
    "section": "Cameleoline Grid",
    "match": "exact",
+   "chapter": 0,
    "page": 11,
    "heading": "Luma-Crete",
    "text": "While most within the Mechanicus look to replace weak flesh with strong machinery, there are those that have found ways of chemically bolstering skin and muscle to make it as hard and resilient as any cybernetic implant. Known as Luma-Crete, the substance is injected into various points of the body, and for a short time, it bolsters exposed flesh, turning it a glowing dullish grey that resists the extremes of temperature and even hard vacuum. Once injected with Luma-Crete, a character gains The Flesh is Weak Trait equal to half of his Toughness Bonus (rounding up). He also gains the Resistance (Heat) Trait, and a +10 bonus to any Tests made to resist the effects of radiation. This effects last for 1d5 hours, and once it wears off the character gains 1d5 levels of Fatigue.",
@@ -236,6 +262,7 @@
    "table_page": 11,
    "section": "Cameleoline Grid",
    "match": "exact",
+   "chapter": 0,
    "page": 11,
    "heading": "Synthmuscle Graft",
    "text": "This dense vat-grown muscle tissue is augmented with flakweave and once implanted into existing muscle tissue increases the user’s strength substantially. Users gain a +1 to their Strength Bonus for a normal implantation. Good- Craftsmanship grafts grant the Unnatural Strength (x2) Trait, but also impose a –10 penalty to any Agility Tests the user attempts to make due to the misshapen nature of his body.",

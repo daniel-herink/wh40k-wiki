@@ -3,9 +3,9 @@ title: "Irontalon"
 slug: irontalon
 type: weapon
 created: 2026-12-18
-updated: 2026-12-21
+updated: 2026-12-22
 lines: [dh1]
-tags: [weapon, line-dh1, no-description]
+tags: [weapon, line-dh1]
 sources:
   - "dh1/dh1-the-inquisitor-s-handbook p162"
 class: ["Pistol"]
@@ -21,8 +21,6 @@ class: ["Pistol"]
 
 ## Description
 
-_No description in source._
+Class: Pistol (SP) A favoured naval officer’s sidearm in the Segmentum Obscurus, it uses special fragmenting ammunition designed to violently stop a target dead in its tracks without undue risk to a ship’s hull. The pistol itself is also very sturdy and designed to be used as a cudgel in emergences (treat as a club). Most are engraved with their issuing vessel’s mark, making those from famous warships extremely valuable to wealthy collectors. The Irontalon’s specialised fragmenting ammunition is itself classed as Rare and valued at 30 thrones per clip on the black market (and may only be used with this pistol). Normal auto-rounds may be used if desired but if this is the case the Tearing and Primitive qualities do not apply to the damage.
 
-## Category notes
-
-**Solid Projectile Weapons** (DH1 The Inquisitor's Handbook, p. 162): Cypra Mundi “Ironclaw” Shotgun Class: Basic (SP) These standard shipboard weapons are designed to resist the rigors of the void and have a reinforced, weighted stock, which can double as a club (1d10–2+SB I) if needed. Storage lockers filled with Ironclaws are commonplace on military vessels and unlock automatically to arm the crew when the signal is given to repel boarders.
+_Source: DH1 The Inquisitor's Handbook, p. 162 (described under “Cypra Mundi “Irontalon” Pistol”)_

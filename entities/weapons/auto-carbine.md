@@ -3,9 +3,9 @@ title: "Auto-carbine"
 slug: auto-carbine
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-22
 lines: [rt]
-tags: [weapon, line-rt, no-description]
+tags: [weapon, line-rt]
 sources:
   - "rt/rt-hostileacquisitions p50"
 class: ["Basic"]
@@ -21,7 +21,9 @@ class: ["Basic"]
 
 ## Description
 
-_No description in source._
+Auto-carbines are a fairly common version of solid projectile weapons, utilised by those who prefer a more easily concealable weapon than the bulky autoguns. Shorter barrels, removed stocks, and pistol grips make these weapons concealable
+
+_Source: RT hostileacquisitions, p. 49 (described under “Auto-carbine (Zayth)”)_
 
 ## Category notes
 

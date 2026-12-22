@@ -3,9 +3,9 @@ title: "Clovis Twist Pistol"
 slug: clovis-twist-pistol
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-22
 lines: [rt]
-tags: [weapon, line-rt, no-description]
+tags: [weapon, line-rt]
 sources:
   - "rt/rt-faithandcoin p82"
 class: ["Pistol"]
@@ -21,7 +21,9 @@ class: ["Pistol"]
 
 ## Description
 
-_No description in source._
+Poorly manufactured and notoriously unreliable, Clovis Munitorium’s FP-14 “Twist” Pistol has nevertheless found a market among Rogue Traders, mercenaries, and criminals for one simple reason: it is very small and easily concealed. Fitting neatly into the palm of the hand, the Twist Pistol is often derided as a toy, but savvy operators in the Expanse find it useful as a hold-out weapon of last resort, insurance against situations that go horribly wrong. The tiny power pack in the weapon is only sufficient for a single lethal blast, but that one shot can sometimes be the difference between life and death. Usually kept in a quick-draw holster strapped to the wrist, the innocuous pistol can be drawn with a simple flick or
+
+_Source: RT faithandcoin, p. 81 (described under “Clovis FP-14 “Twist” Pistol”)_
 
 ## Category notes
 

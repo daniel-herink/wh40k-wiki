@@ -27,6 +27,12 @@ Class: Basic (Launcher) This weapon is popular with PDF forces as it is simple t
 
 _Source: DH1 The Inquisitor's Handbook, p. 175_
 
+### Rogue Trader
+
+A one-shot version of the standard rocket auncher pre-loaded with a single Super-Krak Missile. It is cheaper, but of course can only be used once. This weapon may not use unusual ammo.
+
+_Source: RT intothestorm, p. 116_
+
 ## Category notes
 
 **Launchers** (RT intothestorm, p. 116): Launchers are a very broad category of weapons designed to fire a wide variety of projectiles, from explosives to stun rounds to poison gas.

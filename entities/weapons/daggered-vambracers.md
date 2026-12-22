@@ -3,9 +3,9 @@ title: "Daggered Vambracers"
 slug: daggered-vambracers
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-22
 lines: [dh1]
-tags: [weapon, line-dh1, no-description]
+tags: [weapon, line-dh1]
 sources:
   - "dh1/dh1-daemon-hunter p71"
 class: ["Melee"]
@@ -21,4 +21,6 @@ class: ["Melee"]
 
 ## Description
 
-_No description in source._
+Amid the madness and slaughter of battle, a few seconds delay can cost even the mightiest warrior his life. Many deathblows have been dealt in the time it takes to drop a gun and draw a sword. Daggered Vambraces are an attempt to remedy this problem. Vicious curved blades affixed to stiff metal bracers, Daggered Vambraces allow their wearer to wield a ranged weapon in each hand and still strike in melee. The bearer may make melee attacks with the vambraces even when his hands are otherwise occupied.
+
+_Source: DH1 Daemon Hunter, p. 70 (described under “Daggered Vambraces”)_

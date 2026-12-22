@@ -3,7 +3,7 @@ title: "Power Klaw"
 slug: power-klaw
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-22
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -24,3 +24,7 @@ class: ["Melee"]
 This brutal mechanical gauntlet is a favoured weapon of Ork Warbosses. Strapped to an Ork’s arm, the power klaw ends in two or more snapping blades that can cut through nearly anything. Within Ork society, a power klaw is a symbol of status as much as a weapon. Orks often amputate their own arms and graft a power klaw to the stump, taking the weapon as an augmentic implant. Power Klaws double the wearer’s Strength Bonus with that weapon, as if they had the Unnatural Strength Trait. If they do have the Unnatural Strength Trait, they add +1 to that Trait (x2 would go to x3, for example).
 
 _Source: RT intothestorm, p. 145_
+
+## Category notes
+
+**Power Weapons** (RT intothestorm, p. 125): Power weapons surround their blades in a disruptive field of crackling energy, amplifying their destructive force far beyond what a simple melee weapon can do. To use power weapons the character must have the Melee Weapon Training (Power) Talent, or the Thrown Weapon Training (Power) Talent, depending on the weapon.

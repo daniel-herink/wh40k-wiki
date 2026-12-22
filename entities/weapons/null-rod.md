@@ -3,7 +3,7 @@ title: "Null Rod"
 slug: null-rod
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-22
 lines: [dh1, rt]
 tags: [weapon, line-dh1, line-rt]
 sources:
@@ -26,6 +26,12 @@ class: ["Melee"]
 These mysterious obsidian rods crackle and pop with Warpdisrupting energy, threatening daemons’ hold on reality and filling psykers’ heads with nausea and vertigo. A Null Rod emits a power field and has additional effects against daemons and psykers. All psychic powers used within or entering the field have a 70% chance of failure. This Test should be made before checking for any Psychic Phenomena; if the Null Rod prevents the psychic power from working then no Psychic Phenomena are invoked. For every 10 continuous Rounds a psyker spends within the area of an activated Null Rod, he must make a Challenging (+0) Willpower Test or gain 1 Insanity Point.
 
 _Source: DH1 Daemon Hunter, p. 70_
+
+### Rogue Trader
+
+For those who must face psykers without any psychic ability of their own, a null rod is extremely useful. These strange devices force any psykers within 10 meters to take all tests to use any psychic powers at a -30 Penalty. They also offer personal protection from psychic attacks by granting a +30 bonus to resist any psychic power that directly affects the bearer. Writhing with energies baneful to those who channel powers from the Warp, a null rod contains such furious force that it acts as a power weapon when used as a club or truncheon.
+
+_Source: RT intothestorm, p. 126_
 
 ## Category notes
 

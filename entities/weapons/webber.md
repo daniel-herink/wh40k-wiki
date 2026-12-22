@@ -27,6 +27,8 @@ The most commonly used web weapon, it is often called into play to subdue those 
 
 _Source: DH1 Core Rulebook, p. 139_
 
-## Category notes
+### Dark Heresy (2nd ed.)
 
-**Webber Weapons** (DH2 Core Rulebook, p. 157): A webber weapon fires masses of jellied filaments, which expand in the air to form a web of sticky, near-unbreakable material. A favoured armament for Adeptus Arbites and bounty hunters alike, it can easily subdue violent mobs who would dare violate the Emperor’s Law. Once entangled, few can escape from the constricting threads. The filaments becomes brittle and dissolve away after 1d5 hours.
+A webber weapon fires masses of jellied filaments, which expand in the air to form a web of sticky, near-unbreakable material. A favoured armament for Adeptus Arbites and bounty hunters alike, it can easily subdue violent mobs who would dare violate the Emperor’s Law. Once entangled, few can escape from the constricting threads. The filaments becomes brittle and dissolve away after 1d5 hours.
+
+_Source: DH2 Core Rulebook, p. 157_

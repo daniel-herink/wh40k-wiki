@@ -3,7 +3,7 @@ title: "Splinter Cannon"
 slug: splinter-cannon
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-22
 lines: [rt, dh2]
 tags: [weapon, line-rt, line-dh2]
 sources:
@@ -24,6 +24,12 @@ class: ["Heavy"]
 | DH2 Enemies Without | 48 | Heavy | 110m | –/–/10 | 1d10+5 R | 4 | 300 | 3 Full | Tearing, Toxic (4) | 5 kg | Extremely Rare |
 
 ## Description
+
+Surprisingly light given their size, Splinter Cannons are potent support weapons capable of unleashing lethal hails of toxic, razor- sharp crystalline barbs that tear through flesh and light armour. While their light weight comes partially from their alien construction, there is other trickery at work, manipulating gravity to make these weapons easier to wield on the move.
+
+_Source: RT hostileacquisitions, p. 54 (described under “Dark Eldar Splinter Cannon”)_
+
+### Dark Heresy (2nd ed.)
 
 Large yet still relatively lightweight, splinter cannons can puncture personal armour to ensure their payload of venomous ammunition tortures flesh, to the delight of their users.
 

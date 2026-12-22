@@ -3,9 +3,9 @@ title: "Condemnor"
 slug: condemnor
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-22
 lines: [dh2]
-tags: [weapon, line-dh2, no-description]
+tags: [weapon, line-dh2]
 sources:
   - "dh2/dh2-enemies-within p44"
 class: ["Basic"]
@@ -21,7 +21,9 @@ class: ["Basic"]
 
 ## Description
 
-_No description in source._
+Extremely hard to acquire within the Askellon Sector, the Condemnor Boltgun is a highly-specialised combi-weapon found almost exclusively in the hands of Ordo Hereticus Inquisitors and their Acolytes. It combines a boltgun with a single-shot crossbow armature that can be loaded with a variety of bolts, and between the two deadly ammunitions, surely no heretic can survive.
+
+_Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 43 (described under “Condemnor Combi-boltgun”)_
 
 ## Table notes
 

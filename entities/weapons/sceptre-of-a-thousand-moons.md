@@ -3,9 +3,9 @@ title: "Sceptre of a Thousand Moons"
 slug: sceptre-of-a-thousand-moons
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-22
 lines: [dh1]
-tags: [weapon, line-dh1, no-description]
+tags: [weapon, line-dh1]
 sources:
   - "dh1/dh1-the-radical-s-handbook p183"
 class: ["Melee"]
@@ -21,4 +21,6 @@ class: ["Melee"]
 
 ## Description
 
-_No description in source._
+The Sceptre of Ten Thousand Moons is long rod of obsidian from which grinning sickle moons leer in constantly shifting patterns. Topped with a spray of silver feathers and a blue gem the size of a human eye the Sceptre of Ten Thousand Moons is possesses a destructive power craved by sorcerers and deceivers of all kinds. It is said to have passed through the hands of dozens of warp dabbling cults in the Malfian subsector, and is whispered to have betrayed each one it has served to their destruction. In whose hands it resides at present remains unknown.
+
+_Source: DH1 The Radical's Handbook, p. 183 (described under “The Sceptre of Ten Thousand Moons”)_

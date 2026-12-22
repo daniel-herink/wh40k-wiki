@@ -32,3 +32,7 @@ Battlesuit weapon. Rules for mounting and Hard Points: [Tau Battlesuit Systems](
 The larger and more brutal cousin of the rail rifle, the heavy rail rifle is an anti-armour cannon, used to demolish enemy vehicles from long range or tear massive creatures limb from limb from well outside their effective range. This devastating weapon is often mounted on XV88 Broadsides, for only these modified variants of the XV8 Crisis Battlesuit can effectively fire such colossal weapons.
 
 _Source: RT Twilight Crusade, p. 78_
+
+## Category notes
+
+**Rail Weapons** (RT Twilight Crusade, p. 114): Tau rail weaponry is based on the technology of linear accelerators. The barrel of each weapon is surrounded in super-conductive electrodes. These electrodes create a wave of magnetic acceleration used to hurl a projectile at incredible velocities.

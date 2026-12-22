@@ -3,9 +3,9 @@ title: "Palantine"
 slug: palantine
 type: weapon
 created: 2026-12-18
-updated: 2026-12-21
+updated: 2026-12-22
 lines: [dh1]
-tags: [weapon, line-dh1, no-description]
+tags: [weapon, line-dh1]
 sources:
   - "dh1/dh1-the-inquisitor-s-handbook p121"
 class: ["Pistol"]
@@ -21,4 +21,6 @@ class: ["Pistol"]
 
 ## Description
 
-_No description in source._
+Class: Pistol (Las) A superior weapon, thanks to its advanced manufacture, the Palatine loses no stopping power despite being half the size of most military model laspistols. The Palatine has been produced exclusively for the last century by the Takara Fane of Gunmetal. As popular with the Scintillan nobility as it is with hardened mercenaries, the pistol is carried mostly for personal protection (by those that can afford it), and many of the noble scions that own one seek to further embellish their weapons with intricate lacquer work and inlays of precious metals to distinguish their weapons from those of “mere tradesmen”, a service the Takara also provide for the right fee.
+
+_Source: DH1 The Inquisitor's Handbook, p. 113 (described under “Takara Palatine Compact Laspistol”)_

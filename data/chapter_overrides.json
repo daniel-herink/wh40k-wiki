@@ -1,0 +1,33 @@
+{
+ "dh1-core-rulebook": {
+  "I": 13,
+  "II": 41,
+  "III": 97,
+  "IV": 111,
+  "V": 125,
+  "VI": 159,
+  "VII": 183,
+  "VIII": 219,
+  "IX": 247,
+  "X": 287,
+  "XII": 329,
+  "XIII": 361
+ },
+ "dh1-the-inquisitor-s-handbook": {
+  "IV": 108,
+  "V": 133
+ },
+ "bc-tome-of-blood": {
+  "I": 7,
+  "II": 25,
+  "III": 67,
+  "IV": 121
+ },
+ "rt-the-navis-primer": {
+  "I": 7,
+  "II": 27,
+  "III": 49,
+  "IV": 89,
+  "V": 115
+ }
+}

@@ -3,9 +3,9 @@ title: "Great Wolf Pelt"
 slug: great-wolf-pelt
 type: armour
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-22
 lines: [dw]
-tags: [armour, line-dw, no-description]
+tags: [armour, line-dw]
 sources:
   - "dw/dw-firstfounding p101"
 ---
@@ -20,4 +20,6 @@ sources:
 
 ## Description
 
-_No description in source._
+Among the wargear of the Space Wolves are wolf pelts from some of the greatest Fenrisian Wolves to serve the Chapter. Some of these pelts are large even for a Space Marine, trailing behind them and hanging over their armour like a tide of fur. A Battle-Brother wearing such a pelt honours the memory of the wolf by carrying it once more into battle. A Great Wolf Pelt counts as a Wolf Pelt (see Deathwatch page 170) and adds +10 to all Fellowship Tests when dealing with Space Marines. A Great Wolf Pelt never truly loses its smell and, while wearing it, the Loyalty of any Fenrisian Wolf Followers the Battle-Brother has is increased by +20.
+
+_Source: DW firstfounding, p. 101 (described under “Great Wolf Pelt (Space Wolves)”)_

@@ -3,9 +3,9 @@ title: "Boarding Gun"
 slug: boarding-gun
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-22
 lines: [rt]
-tags: [weapon, line-rt, no-description]
+tags: [weapon, line-rt]
 sources:
   - "rt/rt-hostileacquisitions p50"
 class: ["Basic"]
@@ -21,7 +21,9 @@ class: ["Basic"]
 
 ## Description
 
-_No description in source._
+Essentially a large-bore, triple-barrelled shotgun, the weight and hitting power of Lathe-pattern boarding guns has made them infamous across the Calixis Sector and Koronus Expanse. Loaded with heavier, more powerful shells than most shotguns, the weapon has punishing recoil that, combined with its weight, makes it impractical for any but the strongest men to wield. Unless the wielder has a Strength Bonus of 4 or higher, the boarding gun imposes a –20 penalty to hit. However, its sheer weight and solid construction mean that it can be used as a two-handed melee weapon in close combat with the following profile (Melee; 1d10 I; Pen 0; Unwieldy) A Lathe-pattern boarding gun may use any special shotgun ammunition.
+
+_Source: RT hostileacquisitions, p. 50 (described under “Boarding Gun (Lathe)”)_
 
 ## Category notes
 

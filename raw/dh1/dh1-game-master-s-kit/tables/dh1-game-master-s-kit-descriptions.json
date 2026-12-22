@@ -10,6 +10,7 @@
    "table_page": 32,
    "section": "toX-JAck",
    "match": "exact",
+   "chapter": 0,
    "page": 32,
    "heading": "BlAck JAniX venom",
    "text": "(Instant/+10/Lethal) This is derived from the venom of the Black Janix snake found on the death world of Woe in the Josian Reach. Victims, who survive, are traumatised by the horrific hallucinations this deadly venom brings (victims must also roll on the Hallucinogen Effects Table on page 137 of Dark Heresy).",
@@ -24,6 +25,7 @@
    "table_page": 32,
    "section": "toX-JAck",
    "match": "exact",
+   "chapter": 0,
    "page": 32,
    "heading": "morphiA-v",
    "text": "(Instant/–20/Sedative) Widely utilised by Maflian nobles wishing to send their enemies a “warning”—the next time the poison is used it won’t incapacitate, it will kill!",
@@ -38,6 +40,7 @@
    "table_page": 32,
    "section": "toX-JAck",
    "match": "exact",
+   "chapter": 0,
    "page": 32,
    "heading": "duSk lotuS",
    "text": "A.k.A. “the wrAck” (Swift/–10/Lethal; plus Toughness Damage is permanent) Another example of the foul and deadly flora and fauna of the feral world of Dusk in the Malfian sub. The toxin is extracted from the beautiful white flower of the Dusk Lotus, a plant also known as the “death’s head bloom” by the natives of that troubled planet. Called “the wrack” because the victim is literally wracked with pain as the toxin courses through the system.",
@@ -52,6 +55,7 @@
    "table_page": 32,
    "section": "toX-JAck",
    "match": "exact",
+   "chapter": 0,
    "page": 32,
    "heading": "toX-JAck",
    "text": "(Instant/–10/Necrotic (1d10)) This is the standard “load” for many of the needle pistols and rifles to be found in the Calixis Sector. The reason that toxjack is so prevalent is its ease of availability as it is derived from the standard industrial coolant used in factorums and hives across the sector. Sump vine SAp (Slow/–/Lethal) A straightforward naturally occurring poison, usually consumed by drinking water contaminated with the sap of the Sump Vine (found on the agri-world of Dreath). There is a lucrative black market trade in exporting Sump Vine sap off-world.",
@@ -66,6 +70,7 @@
    "table_page": 32,
    "section": "toX-JAck",
    "match": null,
+   "chapter": 0,
    "categories": []
   },
   {
@@ -76,6 +81,7 @@
    "table_page": 32,
    "section": "toX-JAck",
    "match": null,
+   "chapter": 0,
    "categories": []
   },
   {
@@ -86,6 +92,7 @@
    "table_page": 32,
    "section": "toX-JAck",
    "match": "exact",
+   "chapter": 0,
    "page": 32,
    "heading": "tyche’S kiSS",
    "text": "(Slow/-30/Paralytic) This poison’s effects last for days rather than hours and victim will appear dead unless examined medically. Ground from the seed pods of a strange blood-red orchid reputedly to have first been hybridised from the Ghostfire flowers of Iocanthos, its ability to “fake” death has been used to cheat justice and as a particularly sinister tool of murder; with victims coming round to find themselves buried alive.",
@@ -100,6 +107,7 @@
    "table_page": 32,
    "section": "toX-JAck",
    "match": null,
+   "chapter": 0,
    "categories": []
   },
   {
@@ -110,6 +118,7 @@
    "table_page": 41,
    "section": "Primitive Armour",
    "match": null,
+   "chapter": 0,
    "categories": []
   },
   {
@@ -120,6 +129,7 @@
    "table_page": 41,
    "section": "Primitive Armour",
    "match": null,
+   "chapter": 0,
    "categories": []
   },
   {
@@ -130,6 +140,7 @@
    "table_page": 41,
    "section": "Primitive Armour",
    "match": null,
+   "chapter": 0,
    "categories": []
   },
   {
@@ -140,6 +151,7 @@
    "table_page": 41,
    "section": "Primitive Armour",
    "match": null,
+   "chapter": 0,
    "categories": []
   },
   {
@@ -150,6 +162,7 @@
    "table_page": 41,
    "section": "Primitive Armour",
    "match": null,
+   "chapter": 0,
    "categories": []
   },
   {
@@ -160,6 +173,7 @@
    "table_page": 41,
    "section": "Primitive Armour",
    "match": null,
+   "chapter": 0,
    "categories": []
   },
   {
@@ -170,6 +184,7 @@
    "table_page": 41,
    "section": "Primitive Armour",
    "match": null,
+   "chapter": 0,
    "categories": []
   },
   {
@@ -180,6 +195,7 @@
    "table_page": 41,
    "section": "Primitive Armour",
    "match": null,
+   "chapter": 0,
    "categories": []
   },
   {
@@ -190,6 +206,7 @@
    "table_page": 41,
    "section": "Flak Armour",
    "match": null,
+   "chapter": 0,
    "categories": []
   },
   {
@@ -200,6 +217,7 @@
    "table_page": 41,
    "section": "Flak Armour",
    "match": null,
+   "chapter": 0,
    "categories": []
   },
   {
@@ -210,6 +228,7 @@
    "table_page": 41,
    "section": "Flak Armour",
    "match": null,
+   "chapter": 0,
    "categories": []
   },
   {
@@ -220,6 +239,7 @@
    "table_page": 41,
    "section": "Flak Armour",
    "match": null,
+   "chapter": 0,
    "categories": []
   },
   {
@@ -230,6 +250,7 @@
    "table_page": 41,
    "section": "Flak Armour",
    "match": null,
+   "chapter": 0,
    "categories": []
   },
   {
@@ -240,6 +261,7 @@
    "table_page": 41,
    "section": "Flak Armour",
    "match": null,
+   "chapter": 0,
    "categories": []
   },
   {
@@ -250,6 +272,7 @@
    "table_page": 41,
    "section": "Flak Armour",
    "match": null,
+   "chapter": 0,
    "categories": []
   },
   {
@@ -260,6 +283,7 @@
    "table_page": 41,
    "section": "Mesh Armour",
    "match": null,
+   "chapter": 0,
    "categories": []
   },
   {
@@ -270,6 +294,7 @@
    "table_page": 41,
    "section": "Mesh Armour",
    "match": null,
+   "chapter": 0,
    "categories": []
   },
   {
@@ -280,6 +305,7 @@
    "table_page": 41,
    "section": "Mesh Armour",
    "match": null,
+   "chapter": 0,
    "categories": []
   },
   {
@@ -290,6 +316,7 @@
    "table_page": 41,
    "section": "Mesh Armour",
    "match": null,
+   "chapter": 0,
    "categories": []
   },
   {
@@ -300,6 +327,7 @@
    "table_page": 41,
    "section": "Mesh Armour",
    "match": null,
+   "chapter": 0,
    "categories": []
   },
   {
@@ -310,6 +338,7 @@
    "table_page": 41,
    "section": "Carapace Armour",
    "match": null,
+   "chapter": 0,
    "categories": []
   },
   {
@@ -320,6 +349,7 @@
    "table_page": 41,
    "section": "Carapace Armour",
    "match": null,
+   "chapter": 0,
    "categories": []
   },
   {
@@ -330,6 +360,7 @@
    "table_page": 41,
    "section": "Carapace Armour",
    "match": null,
+   "chapter": 0,
    "categories": []
   },
   {
@@ -340,6 +371,7 @@
    "table_page": 41,
    "section": "Carapace Armour",
    "match": null,
+   "chapter": 0,
    "categories": []
   },
   {
@@ -350,6 +382,7 @@
    "table_page": 41,
    "section": "Carapace Armour",
    "match": null,
+   "chapter": 0,
    "categories": []
   },
   {
@@ -360,6 +393,7 @@
    "table_page": 41,
    "section": "Carapace Armour",
    "match": null,
+   "chapter": 0,
    "categories": []
   },
   {
@@ -370,6 +404,7 @@
    "table_page": 41,
    "section": "Power Armour",
    "match": null,
+   "chapter": 0,
    "categories": []
   },
   {
@@ -380,6 +415,7 @@
    "table_page": 41,
    "section": "Power Armour",
    "match": null,
+   "chapter": 0,
    "categories": []
   }
  ]

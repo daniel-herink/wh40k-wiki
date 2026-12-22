@@ -3,9 +3,9 @@ title: "Armageddon"
 slug: armageddon
 type: weapon
 created: 2026-12-18
-updated: 2026-12-21
+updated: 2026-12-22
 lines: [dh1]
-tags: [weapon, line-dh1, no-description]
+tags: [weapon, line-dh1]
 sources:
   - "dh1/dh1-the-inquisitor-s-handbook p122"
 class: ["Basic"]
@@ -21,4 +21,6 @@ class: ["Basic"]
 
 ## Description
 
-_No description in source._
+Class: Basic (SP) First imported to the hive factories of Calixis to supply loyalist forces in the Tranch insurrection and the massive wave of mutant uprisings in Tranch’s Soot Warrens that followed, the Armageddon pattern proved itself both in the Tranch conflict and the decade of petty cult-inspired civil wars that plagued the Malfian sub in the following years. Still manufactured primarily on Malfiitself, the Armageddon is loud, lethal and uncomplicated; a heavy-hitter for an autogun, it fires large calibre solid slugs from a fifteen-round short box clip and can stand a phenomenal amount of abuse and keep firing. Since the uprisings, the Armageddon has become a staple of the arms trade in the Malfian sub and has started to make inroads into frontier areas where its stopping power and robust design rapidly gains converts.
+
+_Source: DH1 The Inquisitor's Handbook, p. 115 (described under “Armageddon Pattern Autogun”)_

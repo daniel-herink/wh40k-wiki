@@ -407,7 +407,9 @@ _Source: DW Core Rulebook, p. 175_
 
 ### Description
 
-_No description in source._
+These devices are used to detect energy emissions, motion, and biological life signs. A character using an auspex gains a +20 bonus to Awareness Tests and may make a Tech-Use Test to spot things not normally detectable to human senses alone, such as invisible gases, nearby bio-signs, or ambient radiation. The standard range for an auspex is 50m, though walls more than 50cm thick and certain shielding materials can block the scanner.
+
+_Source: DW Core Rulebook, p. 175 (described under “Auspex/scanner”)_
 
 ## Auspex/Scanner
 
@@ -919,6 +921,12 @@ A demolition charge is a simple explosive device, commonly used for blowing open
 
 _Source: RT Core Rulebook, p. 145_
 
+#### Deathwatch
+
+A demolition charge is a simple explosive device, commonly used for blowing open doors, breaching bulkheads, and destroying infrastructure. The listed weight for a demolition charge represents 1 kg of explosives, though it is possible to rig charges together, thus increasing their destructive potential. When a demolition charge explodes, anyone (or anything) caught within its blast radius takes 3d10 Explosive Damage plus an additional 2 points of Damage for every kilogram used. The blast radius of the charge is 3 metres for each kilogram used. For setting and defusing explosives see the Demolition Skill in Chapter III: Skills, pages 97-98.
+
+_Source: DW Core Rulebook, p. 176_
+
 #### Black Crusade
 
 Such explosives are relatively easy to use, ideal for those whose devotion is greater than their technical expertise. They are frequently used in simple destruction against closed doors, obscuring walls, or valuable bridges or landing zones. The stats given represent a charge weighing 1kg (note that it is possible to rig multiple charges together, thus increasing their destructive capability). When a demolition charge explodes, anyone (or anything) caught within its blast radius takes 3d10 Explosive Damage plus an additional 1d10 Damage for every kilogram used. The blast radius of the charge is equal to the number of kilograms used times five metres. Demolition charges can even be thrown as an improvised (and risky) form of grenade. For setting and defusing explosives see the Demolition Skill in Chapter III: Skills, page 112.
@@ -939,6 +947,12 @@ _Source: OW Core Rulebook, p. 202_
 | DH2 Core Rulebook | 179 | 4 kg | Very Rare |
 
 ### Description
+
+These kits are filled with all manners of supplies and materials for crafting explosives, including timers such as detcord and det-tape along sensory systems to trigger the explosion. In the hands of an expert, there are few Imperial installations that can withstand what such a kit can produce. Each kit includes supplies for five demolition charges, five binary charges, 100 meters of det-cord that burns at a rate of one metre per 10 seconds, and five simple pressure-release detonators. Good Craftsmanship kits include variable burn det-cord and advanced detonators that can trigger from motion or thermal imaging.
+
+_Source: BC Core Rulebook, p. 185 (described under “Demolition Kit”)_
+
+#### Dark Heresy (2nd ed.)
 
 Some investigations end with explosive results, and these kits are essential for such a conclusion. They contain the tools for a character to more easily set up sophisticated detonation devices and explosives. Each kit includes the following: • Five demolition charges: These detonate with the same profile as krak grenades (see page 157). • 100 metres of det-cord: This thin rope can be lit with any fire source or detonator, and burns at a rate of 10 seconds per metre, useful for setting a delay on an explosive or activating it at a distance. • Five pressure-release detonators: These can be used to light a det-cord line or trigger explosives directly. All of the materials in this kit can be refilled to these quantities without the use of a Requisition test as long as the character is in a location they would be available.
 
@@ -1377,7 +1391,9 @@ _Source: DH1 The Inquisitor's Handbook, p. 145_
 
 ### Description
 
-_No description in source._
+Designed for speed of deployment and ease of assembly, these pre-fabricated units can be set into place by landing craft or even drop pods. Once in the desired location, rocket pinions anchor each unit into place, then each is connected into the larger overall base via enclosed corridors. Modular habs such as these (or the Phaeton pattern) can be used in a variety of environments including inhospitable or even toxic atmospheres. A Common Craftsmanship Modular Hab Base includes: one barracks for up to 40 people, commissary, medicae facility, command and communications hub (complete with vox and auspex arrays), two storage sheds, a small genatorium, and a prefab landing pad. Good Craftsmanship bases include a prefabricated bulwark, capable of surrounding the base, and two Sabre defence platforms armed with two twin-linked heavy stubbers. Best Craftsmanship versions also include a laboratory facility.
+
+_Source: RT intothestorm, p. 137 (described under “Jovian-patte Rn Modular Hab Base”)_
 
 ## Hand-Held Targeter
 
@@ -1659,7 +1675,9 @@ _Source: DW Core Rulebook, p. 176_
 
 ### Description
 
-_No description in source._
+This is a larger and more powerf version of the hand-held ausp devices used by Imperial agents, usually mounted on a large, transportable chassis for added stability. Though bulky, it can scan huge areas of terrain as well as the sky above and the ground below to detect movement patterns, vox signals, seismic disturbances, and other programmed criteria. Its onboard cogitators analyse and ul ex display detected information. The Long-range Auspex counts as an Auspex in all respects, save its range is 5 kilometres and it can penetrate walls up to a metre thick. Good Craftsmanship versions increase the range to 10 kilometres, and Best versions grant a +30 to Awareness Tests made with the device, instead of a +20.
+
+_Source: RT intothestorm, p. 137 (described under “Locke-patte Rn Long- Range Auspex”)_
 
 ## Lord-Captain's Baton
 
@@ -2824,7 +2842,9 @@ _Source: DH1 The Inquisitor's Handbook, p. 154_
 
 ### Description
 
-_No description in source._
+Often used by veterans and snipers to defend forward firing positions, and typically deployed in groups, snare mines are simply grenades connected to proximity detonators. Placing a snare mine requires a Routine (+20) Tech- Use Test and requires one grenade (or other explosive). When a creature of Size (3) or larger approaches within a predetermined distance metres of a snare mine, the grenade detonates with its usual effect. The proximity detonator can be adjusted to trigger at a distance of 1, 2, or 3 metres and can be set with a delay from 0 to 5 Rounds. Detecting a planted snare mine (before triggering it) requires a Challenging (+0) Awareness Test with a –10 penalty for every Degree of Success the user scored on his Tech-Use Test to plant it.
+
+_Source: OW Hammer of The Emperor, p. 126 (described under “Snare Mine”)_
 
 ## Soubirous Power Pack
 

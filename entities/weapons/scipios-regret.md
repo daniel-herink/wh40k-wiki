@@ -3,9 +3,9 @@ title: "Scipio's Regret"
 slug: scipios-regret
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-22
 lines: [dw]
-tags: [weapon, line-dw, no-description]
+tags: [weapon, line-dw]
 sources:
   - "dw/dw-honourthechapter p135"
 class: ["Melee"]
@@ -21,4 +21,6 @@ class: ["Melee"]
 
 ## Description
 
-_No description in source._
+As with many other Blood Angels Successors, it is the practice of the Angels Vermillion to master many crafts and trades over the course of a Battle-Brother’s long life. The ornate and intricate ornamentation worked into the chainsword now called Scipio’s Regret could not have been achieved without such a life span to perfect the craft. It might have been better for its wielder had he not made his work so well, for Scipio was mobbed by desperate underhivers after defeating the beasts that plagued them, with the ungrateful wretches seeking to steal his marvellous blade. A Deathwatch Kill-team on the world was diverted to avenge the noble warrior and recover his weapon. Scipio’s Regret is an Astartes chainsword with the Razor Sharp Quality. It grants +20 to Fellowship Tests to impress or awe others when wielded or displayed prominently.
+
+_Source: DW honourthechapter, p. 133 (described under “Scipio’s Regret (Angels Vermillion)”)_
