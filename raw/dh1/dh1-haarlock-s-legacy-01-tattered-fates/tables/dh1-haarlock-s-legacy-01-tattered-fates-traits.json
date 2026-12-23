@@ -1,0 +1,21 @@
+{
+ "slug": "dh1-haarlock-s-legacy-01-tattered-fates",
+ "traits": [
+  {
+   "name": "Goaded",
+   "page": 65,
+   "text": [
+    "The creature has been trained to fight and then goaded to attack regardless of any instinct to flee prey that is strong. The creature receives a +30 bonus to its Willpower when testing to see if it flees when frightened, startled, or injured."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Improved Natural Weapons",
+   "page": 65,
+   "text": [
+    "This creature’s attacks are powerful enough to crush plasteel or punch through armour. The creature’s natural weapons no longer count as Primitive."
+   ],
+   "kind": "creature"
+  }
+ ]
+}

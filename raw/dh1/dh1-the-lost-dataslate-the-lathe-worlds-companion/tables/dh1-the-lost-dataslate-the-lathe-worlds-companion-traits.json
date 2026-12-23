@@ -1,0 +1,21 @@
+{
+ "slug": "dh1-the-lost-dataslate-the-lathe-worlds-companion",
+ "traits": [
+  {
+   "name": "Fit for Purpose",
+   "page": 4,
+   "text": [
+    "Depending on the chosen Career the forge world character increases one Characteristic by +3: Adept—Intelligence; Assassin—Agility; Guardsman— Ballistic Skill; Scum—Perception; Tech-Priest—Willpower."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Stranger to the Aquila",
+   "page": 4,
+   "text": [
+    "Forge world characters suffer a –10 penalty on Tests involving knowledge of the Imperial Creed, and a –5 penalty on Fellowship Tests to interact with members of the Ecclesiarchy in formal settings."
+   ],
+   "kind": "creature"
+  }
+ ]
+}

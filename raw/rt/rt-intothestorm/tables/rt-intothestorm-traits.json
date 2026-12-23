@@ -1,0 +1,110 @@
+{
+ "slug": "rt-intothestorm",
+ "traits": [
+  {
+   "name": "Non-Imperial",
+   "page": 47,
+   "text": [
+    "This Character was not raised amongst humans, and knows little about the culture and history of the Imperium. The laws, traditions, religion and superstitions of Mankind are unfamiliar and alien to Characters with this trait. The character suffers a -10 penalty on all Common Lore, Forbidden Lore and Scholastic Lore tests relating to the Imperium of Man."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Speak Not Unto the Alien",
+   "page": 47,
+   "text": [
+    "This character is a member of an alien species, viewed with a mixture of fear and loathing by those of other species, and so is essentially different in form and thought that any kind of social interaction is a significant challenge.",
+    "This creature counts all Fellowship-based tests as being two steps more difficult when dealing with creatures of a species other than its own. Additionally, those of other species treat their Fellowship-based tests as being two steps more difficult when dealing with him. These penalties do not apply when dealing with individuals who have come to trust the xenos player character, for whatever reason (although the final arbitrator of this is the GM). Finally, the presence of any xenos aboard a human vessel is unsettling for the crew, and as rumours spread, discontent over the alien in their midst becomes noticeable. The continued presence of one or more xenos player characters aboard a ship reduces its Morale by 2."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Eaters of the Dead",
+   "page": 50,
+   "text": [
+    "Kroot are infamous for their practice of devouring the corpses of their foes. If necessary, they will even turn cannibal and eat Kroot corpses. A Kroot who devours a fresh corpse (the GM has discretion to decide what qualifies as “fresh”— typically, the corpse must have been killed no more than 24 hours previously, and the corpse must be that of an organic creature; no daemons or machines!) gains a number of bonus Wounds equal to the unmodified Toughness Bonus that the corpse possessed when it was alive (typically three). These bonus Wounds may not exceed the Kroot’s own Toughness Bonus and remain for a number of hours equal to the Kroot’s Toughness Bonus or until they are lost, whichever comes first. Unlike normal Wounds, these bonus Wounds are removed when affected by the Damage of any successful attack, and are always removed first before applying Damage to the Kroot’s normal Wounds. In addition, a Kroot who consumes a fresh corpse heals at twice the normal rate and adds one additional bonus Wound to any wounds healed through any other means (i.e., psychic healing, etc.) for a number of hours equal to his Toughness Bonus. A Kroot can only receive bonus Wounds from one consumed corpse at a time. If a Kroot consumes a corpse while benefiting from bonus Wounds from a previous corpse, he loses the previous bonus Wounds and gains bonus Wounds from the new corpse instead."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Fieldcraft",
+   "page": 50,
+   "text": [
+    "Kroot gain a +10 bonus to all Concealment, Shadowing, and Silent Move Tests. In addition, Kroot treat forests, jungles, and similar environments as open terrain."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Kroot Beak",
+   "page": 50,
+   "text": [
+    "The Kroot’s beak is a natural weapon (see page 366 in ROGUE TRADER) with the following profile: 1d5+SB R, Primitive."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Kroot Physiology",
+   "page": 50,
+   "text": [
+    "Kroot are far more comfortable wearing light armour or piecemeal protection scavenged from the battlefield. When a Kroot wears armour that provides more than 3 APs, he loses the benefits of the Unnatural Perception and Fieldcraft Traits. (Note that Kroot do not start with Unnatural Perception, but can purchase it.)"
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Lostok Augmentation",
+   "page": 85,
+   "text": [
+    "The Lostok process introduces a series of new organs and glands to a Gland Warrior’s body, allowing it to survive in more toxic environments as well as fight even more fiercely than before. These duplicate the effects of a Respirator and make them immune to most Toxins (including the extra damage dealt by weapons with the Toxic quality). Their new glands also act as Injectors containing Frenzon, Slaught, Stimm, and Spur. The user may activate their implant glands to produce any of these drugs as a Free Action requiring a Routine (+20) Willpower Test for each dosage. A Failure means that gland has malfunctioned, and will need 1d5 days to recover. Other newly added organs are designed to filter away any chemical by-products of the dosages, so the user does not need to take any tests afterwards for ill effects. The augmented physiology will also ward off any effects of excessive drug use (see page 142 of Rogue Trader)."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Instinctual Understanding",
+   "page": 88,
+   "text": [
+    "The Shaper may select one target that he can see. If the Shaper has previously devoured an example of the target’s race, the Shaper may make a Challenging (+0) Scrutiny Test against the target as a Half Action. If successful, the Shaper may determine the number of Wounds that the target possesses, and may further determine a number of the target’s characteristic bonuses equal to the degrees of success on the Scrutiny Test. The Shaper may select which characteristic bonuses he discovers when using this ability. The Shaper may use this ability once per target per encounter."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Shamanic Powers",
+   "page": 88,
+   "text": [
+    "One of the many roles of a Shaper within Kroot society is to act as a focus for the practice of ancestor worship. Kroot Shapers have a great mastery of rituals that call upon the ancestor spirits of their Kindred. These rituals often have unusual effects that lend Shapers a reputation for supernatural powers. The Kroot Shaper may select certain advances that have this trait as a pre-requisite. These advances are known as Shamanic Talents. Each must be activated by the Shaper, usually involving a sonorous chant and access to the powders, rocks and bones kept within the Shaper’s fetish pouch. Activating a Shamanic Talent is a Full Action."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Writ of Authority",
+   "page": 105,
+   "text": [
+    "You are a legitimate and senior agent of one of the many organisations of the Imperium, and bear their authority. This Writ of Authority is often carried in the form of a symbol or icon such as the Rosettes of the Inquisition or the badges of the Adeptus Arbites, and serves as the physical proof of your authority. Gain a +10 bonus on Command and Intimidate Tests when dealing with those who understand and either respect or fear the authority you wield. You must be identified as an agent who bears a Writ of Authority to gain this bonus."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Unholy Insight",
+   "page": 106,
+   "text": [
+    "Your mind has been touched by something vast and damning. Whether through soul-scarring clarity or the vile artifice of an insane mind, you hold secrets that no human being should ever possess. Whenever an Explorer with this trait attempts a Forbidden Lore Test, he can choose to gain a +10 bonus on the test, as the twisted architecture of his mind sees patterns that make little sense and come to conclusions that are disturbingly precise. However, each time the Explorer gains this bonus, he gains 1 Insanity or 1 Corruption Point (whichever is appropriate). Additionally, when attempting any Intelligence or Willpower test, the Explorer may instead substitute his Corruption Point or Insanity Point total for those Characteristics."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Binary Cortex",
+   "page": 107,
+   "text": [
+    "Your brain is joined by another, allowing you to share intellect and knowledge swiftly. The brain is that of another Tech-Priest, with a distinct identity and personality, and distinct abilities and skills. Roll 2d10+40 to determine this character’s Intelligence, and 2d10+30 to determine its Willpower. These characteristic scores are assumed to already include Simple and Trained Intelligence advances and a Simple Willpower advance. The brain starts with a number of Intelligence-based Skills, chosen from those currently available on the Explorer’s Advance Scheme (so, if the Explorer is a Rank 4 Explorator, the other brain in the Binary Cortex can buy any skills from ranks 1-4 of the Explorator advance scheme), equal to his Intelligence Bonus, and all are considered to be Trained Skills, Basic or Advanced depending on the skill’s normal type. This second brain has no influence over the Explorer’s body, nor any access to his senses (though he can share thoughts and memories freely, so it can see what he has seen only fractions of a second later), and is utterly incapable of performing any action with a physical component. The second brain may attempt any non-physical skill or ability check (using the characteristics determined earlier) freely, and may assist the Explorer with any task involving a Skill that both possess, granting the usual bonuses for having someone to assist him. If it tests against a Skill you do not possess, it can pass the information gained to you as a free action, allowing you to use that information as if you had passed the test or been otherwise informed of those details. Experience may be spent on skills, talents and advances for the second brain, all of which are taken from the Explorer’s present advance scheme but which must be purchased with its own experience, which it gains at half the rate the Explorer does. Talents may only be purchased for the second brain if the effects of those talents are completely and utterly mental in nature, and the second brain cannot meet the prerequisites for any talent if they include any characteristic the second brain does not possess. Similarly, bionics and implants may be added to the second brain only if they apply specifically to the brain—there’s no point fitting a binary cortex with a bionic arm, but a Cortex Implant is entirely appropriate. However, having a second mind communicating with the Explorer constantly, unaware of what’s going on outside and occasionally disagreeing with him can be distracting. To represent this incessant distraction, the Explorer suffers –5 to his Perception Characteristic, and a –5 to Initiative."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Sanctioned Xenos",
+   "page": 109,
+   "text": [
+    "You have been vouched for and deemed sufficiently valuable to the works and cause of the Imperium that you may live on within Imperial space for as long as you remain in the service of your employer and the Imperium of Man. You are now permitted to set foot on Imperial worlds, so long as your mark is clearly shown and your employer is present to vouch for your Sanctioning. Because of this, and because you have acquired greater familiarity with the Imperium in your travels than most of your kind, you eliminate any penalty on Interaction or Fellowship tests from being non-human (such as that from Speak Not Unto The Alien), so long as the person to whom you are speaking is aware of and understands the nature of your Sanctioning."
+   ],
+   "kind": "creature"
+  }
+ ]
+}

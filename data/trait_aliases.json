@@ -1,0 +1,15 @@
+{
+ "_comment": "Printed trait name -> page title: spelling variants, and the parts of one group. A value in brackets ((X), (Horde), (Tyranid), (Daemonic Shield)) is dropped by build_trait_pages.py and need not be listed. Similar names that are not merged: logs/trait_merge_review.txt.",
+ "Dark-sight": "Dark Sight",
+ "Warp Weapon": "Warp Weapons",
+ "Stuff of Nightmares": "The Stuff of Nightmares",
+ "Eater of the Dead": "Eaters of the Dead",
+ "Hyper-active Nymune Organ": "Hyperactive Nymune Organ",
+ "The Overseer Trait": "Overseer",
+ "Hulking": "Size",
+ "Scrawny": "Size",
+ "Soul s Nemesis": "Soul's Nemesis",
+ "Soul Bound": "Soul-Bound",
+ "Mutated": "Mutant",
+ "But It Dark In Dere!": "Claustrophobic"
+}

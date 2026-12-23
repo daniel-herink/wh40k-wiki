@@ -1,0 +1,53 @@
+{
+ "slug": "rt-thekoronusbestiary",
+ "traits": [
+  {
+   "name": "Improved Natural Weapons",
+   "page": 5,
+   "text": [
+    "Some creatures have teeth as sharp as the finest hunting dagger, or claws able to crack apart carapace armour like a cheap Amasec bottle. Their Natural Weapons no longer count as Primitive."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Wraithsight",
+   "page": 57,
+   "text": [
+    "Wraithguard and Wraithlords are vessels animated by the soulstones of long-dead Eldar warriors and can sometimes lose their focus in the mortal realm if left unattended. If there is a friendly Eldar psyker such as a Farseer or Warlock within line of sight of the vessel, then it may act normally. If the vessel is alone, however, then it must make a Challenging (+0) Perception Test. If successful it may act normally. Otherwise, it moves off in a random direction (see page 248 of the ROGUE TRADER Core Rulebook) at its normal Move (i.e., not running), and takes no other actions until the next Round when it may attempt another Perception Test."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Make It Work",
+   "page": 71,
+   "text": [
+    "Unreliable Ork weapons are not Unreliable in an Ork’s hands."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Might Makes Right",
+   "page": 71,
+   "text": [
+    "Amongst Orks, a Kaptin can use Intimidate whenever he must make a Command Test."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Mob Rule",
+   "page": 71,
+   "text": [
+    "All Orks are latently psychic, an ability that increases in strength the more of them there are in one place, bolstering their confidence and courage to near fearless levels when they gather en masse. For every additional Ork within 10m, the Ork’s Willpower is increased by +10 to resist the effects of Fear and Pinning."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Stryxis Slave Conditioning",
+   "page": 102,
+   "text": [
+    "A fully conditioned Stryxis slave suffers a –25 modifier to his WP, but gains the Fearless Talent when faced with Fear from non-Stryxis sources, representing the slave’s knowledge that he likely dies if he does not comply with his controllers. A newly-acquired slave is stripped of all their belongings and forced to wear one of the myriad obedience devices used by Stryxis Slave Masters. Dangerous slaves are fitted with more potent devices, such as Excruciators, to control them. This is to prevent a strong slave from escaping by simply breaking free of the more commonly produced obedience devices."
+   ],
+   "kind": "creature"
+  }
+ ]
+}

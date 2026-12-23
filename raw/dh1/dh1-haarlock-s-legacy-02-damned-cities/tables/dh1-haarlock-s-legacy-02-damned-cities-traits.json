@@ -1,0 +1,14 @@
+{
+ "slug": "dh1-haarlock-s-legacy-02-damned-cities",
+ "traits": [
+  {
+   "name": "Improved Natural Weapons",
+   "page": 60,
+   "text": [
+    "This creature’s attacks are powerful enough to crush plasteel or punch through armour. The creature’s natural weapons no longer count as Primitive.",
+    "* Incorporeal: Strong energy fields and consecrated barriers block the daemon and it is vulnerable to psychically charged or holy attacks and powers. Spirit Form: The fragment of the daemon is visible to normal sight only as an insubstantial and balefully luminous shadow, making any attempts to attack it, shoot it, or divine its presence suffer a basic –10 penalty. It can be seen normally via Psyniscience or other Psychic Powers (such as Sense Presence) and detected by devices that can register warp disturbance."
+   ],
+   "kind": "creature"
+  }
+ ]
+}

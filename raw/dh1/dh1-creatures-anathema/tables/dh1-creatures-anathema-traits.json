@@ -1,0 +1,13 @@
+{
+ "slug": "dh1-creatures-anathema",
+ "traits": [
+  {
+   "name": "Improved Natural Weapons",
+   "page": 5,
+   "text": [
+    "This creature’s attacks are powerful enough to crush plasteel or punch through armour. The creature’s natural weapons no longer count as Primitive."
+   ],
+   "kind": "creature"
+  }
+ ]
+}

@@ -1,0 +1,350 @@
+{
+ "slug": "dh1-core-rulebook",
+ "traits": [
+  {
+   "name": "Sanctioned Psyker",
+   "page": 27,
+   "text": [
+    "You have been taken aboard the Black Ships to Holy Terra. There you have been sanctioned by agents of the Golden Throne through a variety of solemn, profound and very painful rituals designed to test the strength of your soul against the psychic predators of the warp. Roll on Table 1-5: Sanctioning Side Effects to discover what mark this has left upon you. Your starting age is increased by 3d10 years see page 30."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Mechanicus Implants",
+   "page": 28,
+   "text": [
+    "Over the course of many complicated rituals, you have been blessed and purified. You have been judged a suitable vessel for the following implants:",
+    "**Electro-Graft**",
+    "This is a small port that is grafted into your nervous system. Once you have been properly trained, this will allow you to interface with machine data ports, and certain types of data nets. Electro-grafts can take many forms, such as electoos, skull shunts, finger probes or spine jacks.",
+    "**Electoo Inductors**",
+    "These are palm-sized metal skin grafts that appear much like tattoos to the uninitiated. The electoos are wired into your nervous system, where they derive power from the bio-electrical emanations of the flesh. They can be used to emit or siphon power in many ways. Electoo inductors can be any colour, and can appear anywhere on the body—though hands or mechadendrites are the usual sites.",
+    "**Respirator Unit**",
+    "This implant covers the lower half of your face with a network of grilles and tubing. It purifies your air supply, granting a +20% bonus to resist airborne toxins and gas weapons. The respirator unit also contains a vox-synthesiser capable of transmitting your voice in a variety of ways. Respirators can appear as simple grille units or intricate mask-like carvings.",
+    "**Cyber-Mantle**",
+    "This is a framework of metal, wires and impulse transmitters that is bolted on to your spine and lower ribcage. As you gain further implants, this mantle will act as a sub-dermal anchorage point. Amongst some servants of the Omnissiah, this cyber-mantle is often referred to as ‘the true flesh’. One would have to look beneath the red robes of a Tech-Priest to discover what a cyber-mantle looks like, and thus no one admits to having seen one.",
+    "**Potentia Coil**",
+    "Cradled within the cyber-mantle is a power unit known as the potentia coil. This mass can store energy and produce various types of fields. Coils come in many types, from small crystal stack affairs, to bulky electrical galvinators salvaged from vehicle engines. Many a hunchback within the Adeptus Mechanicus is blamed upon a primitive coil.",
+    "**Cranial Circuitry**",
+    "This is a series of linked processors, implants and cortical circuits that augments your mental capacities. Most sit within housing bolted onto the skull, whilst others nestle within the brain itself. As you grow in the seriousness of your devotions, more and more of the brain that deals with useless things such as emotion and intuition can be scooped away to provide room for additional augmentations. Cranial circuits are often very crude-looking, and frequently rather aged.",
+    "**Example**",
+    "Steve is now ready to determine his Career Path. He rolls a d100 and compares the result to the Table 1-4: Career Paths. He rolls a 44, indicating he is an Imperial world Cleric. He records his starting Skills, Talents and Gear, but he has some choices to make. He may select Performer (Singer) or Trade (Copyist), Trade (Cook or Valet), Basic Weapon Training (Primitive) or Thrown Weapon Training (Primitive). Steve opts for Trade (Copyist) and Trade (Valet) for his Skills and selects Basic Weapon Training (Primitive) for his Talents—the latter since he has a good Ballistic Skill. Steve has the following Skills and Talents:",
+    "Skills: Speak Language (Low Gothic), Common Lore (Imperial Creed), Literacy, Trade (Copyist, Valet). Talents: Melee Weapon Training (Primitive), Basic Weapon Training (Primitive), Pistol Training (SP) Steve also has a few choices about Gear. He chooses those that reflect his Talents and begins play with the following stuff:",
+    "Gear: Hammer, stub revolver and 6 bullets, crossbow and 10 bolts, flak vest, aquila necklace, Ecclesiarchy robes (Good Quality Clothing), 4 candles, charm (skull), backpack."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Amorphous",
+   "page": 330,
+   "text": [
+    "An amorphous creature has a malleable form, capable of squeezing its body or expanding it. It can change Size by one step in either direction, though doing so does not change its speed. Creatures with this Trait determine their movement rates using half their Agility Bonus. Amorphous creatures are often missing senses and so rely on the Unnatural Senses trait to perceive their surroundings."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Armour Plating",
+   "page": 330,
+   "text": [
+    "The creature is encased in armour plating, increasing its Armour Points by 2 to all locations."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Auto-stabilised",
+   "page": 330,
+   "text": [
+    "The creature always counts as braced when firing heavy weapons and may fire on semi- or full-automatic as a Half Action."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Bestial",
+   "page": 330,
+   "text": [
+    "A creature with this Trait is animalistic, tending to behave instinctively rather than rationally. No matter how high its Intelligence score is, it is still bestial. A creature with this Trait never needs to make a Survival Test whilst in its natural habitat. Unless starving or desperate, a bestial creature must make a Willpower Test when frightened, startled or injured. On a failed Test, the creature flees."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Blind",
+   "page": 330,
+   "text": [
+    "Blind creatures automatically fail all Tests based on vision and automatically fail all Ballistic Skill Tests. Such creatures take a –30 penalty to Weapon Skill Tests and most other Tests that ordinarily involve or are benefited by vision."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Brutal Charge",
+   "page": 330,
+   "text": [
+    "A creature with this Trait deals an extra 3 points of Damage when it charges in the same Round."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Burrower",
+   "page": 330,
+   "text": [
+    "A creature with this Trait can move through solid objects by burrowing through them. This Trait always includes a number to indicate speed. Such creatures can burrow through soil, rock, sand and so on, and some (expressed in the creature entry) can burrow through metal. When a creature burrows, it leaves behind a tunnel. Creatures of one size smaller than the creature that created the tunnel can enter these areas without impediment. There’s a 50% chance each Round that the tunnel collapses behind the creature."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Crawler",
+   "page": 330,
+   "text": [
+    "Worms, serpents and similar creatures crawl and slither rather than walk. The move for a creature with this Trait is half its Agility Bonus, but it does not take penalties for moving over Difficult Terrain."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Daemonic",
+   "page": 330,
+   "text": [
+    "Daemonic creatures are creatures of the warp, but can manifest in realspace either through sheer strength of will, hunger or occult rituals. Creatures with this Trait double their Toughness Bonus against all Damage, except for Damage inflicted by force weapons, Psychic Powers, holy attacks or other creatures with this Trait. Daemonic creatures are also immune to poison and disease."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Dark Sight",
+   "page": 330,
+   "text": [
+    "A creature with this Trait sees normally even in areas of total darkness and never takes a penalty for fighting in areas of dim or no lighting."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Incorporeal",
+   "page": 330,
+   "text": [
+    "Incorporeal creatures are insubstantial and weightless, able to pass through solid objects such as walls and weapons. An incorporeal creature gains a +30 bonus on Concealment Tests when hiding inside something. If it so wishes, it may become completely silent, automatically passing any Silent Move Tests that it is required to make.",
+    "An incorporeal creature is also immune to normal weapons— they simply pass through its body as if it wasn’t there. Daemons, Psychic Powers, warp creatures, other incorporeal creatures and opponents armed with force weapons may all injure an incorporeal creature normally. An incorporeal creature can’t normally affect the mortal world and thus can’t damage nonincorporeal opponents unless it has a suitable special ability or Talent. Creatures with the Incorporeal trait can Damage other creatures with the Incorporeal trait normally.",
+    "Certain devices can keep an incorporeal creature at bay, most notably the Geller field of a spaceship. Creatures with this Trait cannot pass through such a field."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Fear (variable)",
+   "page": 330,
+   "text": [
+    "A creature with this Trait has an unnerving appearance. Its Fear Rating (1–4) reflects just how awful the creature is to behold. The higher the Fear Rating the harder it is for others to resist going insane from the encounter, as shown on the following chart.",
+    "When a character encounters a creature with this Trait, he must make a Willpower Test, modified by the severity of the creature’s Trait. On a success, the character may act as normal. On a failure, the character must roll on Table 8-4: The Shock Table on page 233, adding",
+    "+10 to the roll for every degree of failure by which the Willpower Test failed. The results of this roll have variable effects, but generally leave the character a gibbering mess. For more details on the effects of Fear and Insanity, see Chapter VIII: The Game Master.",
+    "| Fear Rating | Penalty |\n|---|---|\n| 1 (Disturbing) | 0 |\n| 2 (Frightening) | –10 |\n| 3 (Horrifying) | –20 |\n| 4 (Terrifying) | –30 |"
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Flyer",
+   "page": 331,
+   "text": [
+    "A creature with this Trait has the natural ability to fly, whether with broad leathery wings, strange warp energies or inflatable gas sacs. This Trait always includes a number to indicate at what speeds it moves when it flies. For more details on flying, see Chapter VII: Playing the Game."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "From Beyond",
+   "page": 331,
+   "text": [
+    "The mind of a creature with this Trait is beyond the petty frailties and precarious sanity of a mortal mind. It is immune to Fear, Pinning, Insanity Points and Psychic Powers used to cloud, control or delude its mind."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Hoverer",
+   "page": 331,
+   "text": [
+    "Creatures with this Trait have a limited capability for flight, flying no higher than two metres. As with the Flyer trait, this Trait always includes a number to indicate speed. For more details on flying, see Chapter VII: Playing the Game."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Machine",
+   "page": 331,
+   "text": [
+    "A creature with the Machine trait is fashioned from inorganic materials and is generally more rigorous than fleshy folks. Machines do not breathe, are immune to the effects of a vacuum, extremes of cold and any mind-influencing psychic effect. Their Armour Points apply towards fire Damage. Machines are also resilient to injury, having 1 to 5 Armour Points for each location. This number is indicated next to the Trait."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Multiple Arms",
+   "page": 331,
+   "text": [
+    "This creature has more than one pair of arms. It increases its Toughness Characteristic by +10 and gains a +10 bonus on Strength Tests involving movement such as Climb and Swim. Finally, the creature may use the Multiple Attack Action to gain two attacks on its Turn."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Natural Armour",
+   "page": 331,
+   "text": [
+    "This creature has a naturally tough hide or an exoskeleton, affording it some protection against attacks. This Trait always includes a numeric value to indicate how many Armour Points the creature gains to all locations."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Natural Weapons",
+   "page": 331,
+   "text": [
+    "This creature has sharp claws, teeth, spines or some other natural weapon with which it can slice and dice its foes. It counts as being armed even when not wielding weapons. Its attacks deal 1d10 points of Damage plus its Strength Bonus. The creature may make attacks with its Natural Weapons using its Weapon Skill, though it cannot Parry with its natural weapons, nor can it be disarmed—unless, of course, you hack off its limbs! Natural weapons always count as Primitive."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Phase",
+   "page": 332,
+   "text": [
+    "A creature with this Trait can transform its body into an insubstantial state, passing ghost-like through solid objects or barriers of any sort. This Trait functions exactly like the Incorporeal trait, except the creature may become solid or insubstantial by spending a Half Action.",
+    "Phase carries additional limitations. A creature in a phased state cannot cross psychically charged barriers, holy wards, or energy fields designed to flux space or manipulate the warp such as a Geller field or a void shield."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Possession",
+   "page": 332,
+   "text": [
+    "Certain spirit-beings and denizens of the warp have the ability to possess mortal bodies. This is a far more insidious and damaging process than most forms of mental control, or even the power of the strongest psykers to “ware” the bodies of others, as the very fabric of the assaulting warp being is merged with the victim’s living body on a fundamental level so as to allow it to remain in our reality. The mechanisms by which these possessions occur in the game are detailed below, although circumstance and the nature of the entity itself may vary. Note that Daemonhosts, being extraordinary powerful examples of deliberate, ritualistic possessions, designed to bind and control Daemons in living vessels, are a special case and dealt with separately.",
+    "**The Possession Attack**",
+    "The entity must be within a few metres of its intended victim and use a Full Action. The creature and target make Opposed Willpower Tests each Round until either the entity or the victim achieve a total of five degrees of success over the other—this is cumulative over several Rounds. If the entity wins, it successfully possesses its victim. If its victim wins, he has repelled the entity who may not attempt to possess him again for 24 hours. A repelled entity also takes 1d10 points of Damage.",
+    "**The Effects of Possession**",
+    "A possessing entity takes control utterly, binding itself to its victim, and is capable of commanding the body to function regardless of pain and injury (and indeed might delight in damaging or altering it to suit its whims). The victim increases his Strength and Toughness Characteristics by 10 and gains 1d10 Wounds. The victim uses the possessing entity’s Intelligence, Perception, Willpower and Fellowship, and uses the entity’s Psy Rating and Psychic Powers in place of its own (if any). Likewise, the possessed creature uses any mind-related Skills and Talents had by the entity and loses its own.",
+    "The entity may also attempt to recall memories and skills from its victim with a successful Intelligence Test. In the case of possession by a Daemon, the victim has a good chance of becoming immediately mutated and likely to become further mutated the longer the possession continues.",
+    "**Surviving Possession**",
+    "Should the victim survive and the entity is cast out by exorcism or some other means, then the ordeal reduces the character’s Toughness and Willpower Characteristics by 2d10 permanently. In addition, the victim gains 1d10 Insanity Points."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Quadruped",
+   "page": 332,
+   "text": [
+    "Quadrupeds are much quicker over a distance than their bipedal counterparts. To calculate their movement, double their Agility Bonus. This Trait is intended to cover creatures with hind legs and forepaws. Creatures with more than four legs may gain this Trait but they increase the Agility Bonus by 1 multiplier for every extra set of legs (six legs equals AB×3, eight legs AB×4 and so on)."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Regeneration",
+   "page": 333,
+   "text": [
+    "Creatures with this Trait heal very quickly. Each Round, at the start of its Turn, the creature Tests Toughness to remove 1 point of Damage. It loses this Trait when slain."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Size",
+   "page": 333,
+   "text": [
+    "Creatures come in one of seven different size categories, as shown on the following chart. Size affects movement and how easy or hard it is to strike that creature in combat. (When calculating movement, apply the size modifier first, and then other modifiers from other Traits or Talents.) For the purposes of comparison, a human is an average-sized creature.",
+    "| Size | Modifier to hit | Concealment / Stealth | Base movement |\n|---|---|---|---|\n| Minuscule | –30 | +30 | Agility Bonus –3 |\n| Puny | –20 | +20 | Agility Bonus –2 |\n| Scrawny | –10 | +10 | Agility Bonus –1 |\n| Average | 0 | 0 | Agility Bonus |\n| Hulking | +10 | –10 | Agility Bonus +1 |\n| Enormous | +20 | –20 | Agility Bonus +2 |\n| Massive | +30 | –30 | Agility Bonus +3 |"
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Sonar Sense",
+   "page": 333,
+   "text": [
+    "A creature with this Trait perceives its surroundings by emitting a frequency noise, allowing the creature to locate the position of any solid object within 30 metres. Other creatures within range, and that succeed on a Difficult (–10) Awareness Test, may detect the curious keening."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Soul-bound",
+   "page": 333,
+   "text": [
+    "The soul of this creature is bound to a higher purpose or being, in return for a measure of protection. When this Trait is first gained, the entity to which the soul is bound must be decided. Many Imperial psykers, especially astropaths, are soul-bound to the Emperor, for example, whereas Chaos sorcerers may be bound to one of the Ruinous Powers. A soul-bound psyker rolls an additional d10 when forced to roll on Table 6-3: Perils of the Warp on page 163, discarding whichever one he chooses to get a more favourable result.",
+    "Upon becoming soul-bound, a character must choose one of the following effects: 1d10 Insanity Points, the permanent loss of sight, the permanent loss of 1d10 from one Characteristic or a random mutation (only if soul-bound to the Ruinous Powers).",
+    "In addition, a soul-bound character is permanently indebted to the entity, which undoubtedly entails all manner of other duties and consequences."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Stampede",
+   "page": 333,
+   "text": [
+    "Whenever a creature with this Trait fails a Willpower Test, it automatically stampedes, charging in a straight line forwards as far as possible, overrunning anything in its path until the source of danger is escaped or crushed under hoof, taking Damage equal to the creature’s Natural Weapon Damage (or 1d5+SB I if it doesn’t have one). One stampeding creature automatically causes all other creatures within sight to stampede. The stampede lasts until the source of danger is no longer visible or for 1d10 minutes, whichever occurs last."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Strange Physiology",
+   "page": 333,
+   "text": [
+    "A creature with this Trait has an unusual, alien, or altogether bizarre anatomy. All hits count as Body hits and death results when Damage equals or exceeds the creature’s Wounds."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "The Stuff of Nightmares",
+   "page": 333,
+   "text": [
+    "Some warp entities are so terribly powerful that their will perpetuating their bodies in our reality is almost impossible to break or disrupt. Such entities are completely immune to the effects of poisons, diseases, the need to breathe, most environmental hazards, Blood Loss, Stunning and any Critical result other than one that would destroy them outright, unless caused by a Psychic Power, force weapon or holy attack."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Sturdy",
+   "page": 333,
+   "text": [
+    "Sturdy creatures are hard to move and thus gain a +20 bonus to Tests made to resist Grappling and uses of the Takedown talent."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Toxic",
+   "page": 333,
+   "text": [
+    "A creature with this Trait is poisonous. The toxins might be delivered through the creature’s attacks, in which case a target hit by its natural weapons must make a Toughness Test. The toxins might instead be delivered by contact with the creature’s skin or by inhaling its stench, in which case a Toughness Test must be made upon coming into contact or proximity. A failed Toughness Test indicates that the victim has been poisoned. A typical poison deals 1d10 points of Damage, ignoring Armour Points. Variations, if present, are included in the creature’s description."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Unnatural Characteristic",
+   "page": 333,
+   "text": [
+    "One or more of the creature’s Characteristics is unnatural. Each time this Trait is gained, select a Characteristic and double its bonus. For example, a creature with a Strength of 41 normally has a 4 Strength Bonus. With this Trait, its Strength Bonus increases to 8.",
+    "The Trait may be gained multiple times. Each time, you may select a new Characteristic or one chosen previously. Each time",
+    "you apply this Trait to the same Characteristic, the Bonus multiplier increases by 1. For example, one selection multiplies the Characteristic Bonus by ×2, two selections by ×3, and three selections ×4. Note that this Trait does not modify the creature’s movement.",
+    "Applying this Trait to Agility does not increase a creature’s movement. Movement is based on a creature’s unmodified Agility Bonus.",
+    "During Opposed Characteristic Tests, on a success the bonus multiplier is added to the degree of success. For example, Gybalt (S32) is trying to break free of the grip of a Daemon (S35, Unnatural Strength (×2)). This is an Opposed Strength Test with Gybalt rolling 12 (2 degrees of success) versus the Daemon’s roll of 15 (2 degrees of success plus 2 from the Unnatural Strength, a total of 4 degrees of success). Gybalt fails to shake off the Daemon."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Unnatural Senses",
+   "page": 334,
+   "text": [
+    "The creature can perceive its surroundings using senses other than sight or hearing, using special organs, fine hairs or some other disturbing quality to make itself aware of what’s around it. This Trait always includes a range, usually 15 metres."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Unnatural Speed",
+   "page": 334,
+   "text": [
+    "The creature moves with incredible speed. For the purposes of determining movement, the creature doubles its Agility Bonus (after modifying AB from other Traits and factors, specifically size)."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Warp Instability",
+   "page": 334,
+   "text": [
+    "Most warp entities have a tenuous hold on our reality, often maintained only by horror and bloodshed, and may be disrupted if sufficient harm can be done to their manifested forms. If a creature with this Trait takes Damage and does not deal Damage or Insanity Points on other creatures by the end of its next Turn, it must make a Willpower Test. The creature takes 1 Damage for failure, plus 1 Damage for each degree of failure. If this would deal Damage equal to or in excess of the creature’s Wounds, it is cast back into the warp."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Warp Weapon",
+   "page": 334,
+   "text": [
+    "Creatures with this Trait have weapons that are partially",
+    "insubstantial, able to ignore such mundane things as",
+    "armour or cover. Natural weapons and attacks made",
+    "by a creature with this Trait ignore physical armour",
+    "unless it is created from psychoactive materials or carries the holy quality. Force fields still work",
+    "against these attacks normally."
+   ],
+   "kind": "creature"
+  }
+ ]
+}

@@ -1,0 +1,144 @@
+{
+ "slug": "rt-the-fringe-is-yours",
+ "traits": [
+  {
+   "name": "Non-Imperial",
+   "page": 5,
+   "text": [
+    "This character was not raised amongst humans, and knows little about the culture and history of the Imperium. The laws, traditions, religion, and superstitions of mankind are unfamiliar and alien to characters with this Trait.",
+    "The character suffers a –10 penalty on all Common Lore, Forbidden Lore, and Scholastic Lore Tests relating to the Imperium of Man."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Speak Not Unto the Alien",
+   "page": 5,
+   "text": [
+    "This character is a member of an alien species that is viewed with a mixture of fear and loathing by those of other species, and different enough in form and thought as to make any kind of social interaction a greater challenge.",
+    "The character suffers a –20 penalty on all Fellowship-based Tests when dealing with humans, and imposes the same penalty on humans. These penalties do not apply when dealing with individuals who have become familiar with him. Finally, the presence of any xenos aboard a human vessel is unsettling for the crew. The continued presence of one or more xenos player characters aboard a ship reduces its Morale by 2."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Keen Senses",
+   "page": 8,
+   "text": [
+    "All Harlequin characters begin with the Heightened Senses (Sight, Hearing) and the Dark Sight Trait."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Matchless Grace",
+   "page": 8,
+   "text": [
+    "All Harlequin characters begin with the Catfall and Sprint Talents, and the Unnatural Agility (x2) Trait."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Unencumbered Performance",
+   "page": 8,
+   "text": [
+    "Harlequins rely on their agility, holo-suits, and flipbelts over heavy armor to provide defense. Harlequins may not equip any form of Armor. However, they are not restricted from using force fields, weapons, or cybernetics that grant armor (such as subskin or cyber-hearts, provided an Aeldari equivalent can be found or made)."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Cold Blooded",
+   "page": 18,
+   "text": [
+    "All Old Slann characters ignore Penalties to Fear and Pinning tests, always testing on base Willpower."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Scaly Skin",
+   "page": 18,
+   "text": [
+    "All Old Slann begin with the Natural Armor trait. For Saurus Scar Veterans, the value of this trait is 4."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Aquatic",
+   "page": 18,
+   "text": [
+    "The creature can breathe water as well as air, and can stay underwater indefinitely without the need to surface. Water is not treated as difficult terrain. As long as the creature is within water, WS and BS tests to attack him are at -10."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Contemplations",
+   "page": 25,
+   "text": [
+    "If a Psychic Power from the High Psykana discipline is successfully manifested, the psyker may choose to \"forget\" that psychic power. He must then immediately generate a replacement spell from the",
+    "High Psykana psychic power list by rolling a 1d10 on the following table. It is possible that the psyker may generate the same power he just forgot, one he already has, or one he forgot in previous turns. Them's the breaks. At the end of a combat encounter, the psyker's list of powers reset to those he has purchased with XP.",
+    "Roll Result 1 Roll a further 1d10. On a 6+, the psyker remembers the same spell he just forgot. Otherwise, the psyker forgets a spell, and does not remember a new one. Oops. 2 Drain Psykana 3 Soul Quench 4 Apotheosis 5 Hand of Glory 6 Walk Between Worlds 7 Tempest 8 Arcane Unforging 9 Fiery Convocation 10 The Psyker selects a new power of his choice from any discipline outside the High Psykana discipline. Neat!"
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Tinboy Brute",
+   "page": 76,
+   "text": [
+    "The Ork is beginning to come to grips with his new body. The Ork suffers a -30 penalty to Concealment and Silent Move tests as if he was wearing Armor with 7+ AP. “Delicate” tasks are at a -20. However, the Ork may be healed with Tech Use in the same method as Medicae, and the additional Toughness Bonus from relevant cybernetics to a location are improved by 1 (For example, a bionic arm that grants 2 additional Toughness Bonus now grants 3)."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Knight Apparent",
+   "page": 105,
+   "text": [
+    "The character has begun his journey towards becoming a full-fledged Knight. A lack of experience means the Character is not as effective at wielding his knight, but this is merely a learning phase. The character suffers from -10 to his WS and BS while piloting a Knight, and subtracts 15 from the Protection Rating of his Ion Shield, or Gauntlet Field (Directed component only)."
+   ],
+   "kind": "creature",
+   "prerequisites": "None."
+  },
+  {
+   "name": "Knight Questoris",
+   "page": 105,
+   "text": [
+    "The character has become the fabled “Knight in Shining Armor,” and his presence on the battlefield prompts awe and respect. The character no longer suffers a penalty to his WS and BS while piloting a Knight, and his Ion Shield or Gauntlet Field (Directed component only) is resolved at the normal PR50.",
+    "In addition, by paying additional XP when taking this talent, the character selects a Household Rank to enter into – these may grant further bonuses, detailed later. Choose wisely, as once a rank is chosen it may not be switched or replaced!"
+   ],
+   "kind": "creature",
+   "prerequisites": "Knight Apparent trait, one victory while piloting Knight Armor."
+  },
+  {
+   "name": "Knight Seneschal",
+   "page": 105,
+   "text": [
+    "The character is a grizzled veteran of Knightly combat. No enemy can faze him, and no foe can stand up to him. His mastery of combat and manipulation of the Knight Ion Field are unparalleled. The character gains a +10 bonus to his WS and BS while piloting a Knight, and adds 15 to the Protection Rating of his Ion Shield, or Gauntlet Field (Both directed and close-combat components)."
+   ],
+   "kind": "creature",
+   "prerequisites": "Knight-Questoris Trait, GM-determined number of victories while piloting Knight Armor."
+  },
+  {
+   "name": "Cybernetic Resilience",
+   "page": 117,
+   "text": [
+    "The Battle Automata may reroll failed Toughness tests from the Toxic quality, and is immune to the Fleshbane quality. However, when hit by an attack with the Haywire quality, the Battle Automata must make a Challenging (+0) Toughness test, or take 1d10 wounds ignoring armor and toughness, in addition to the normal Haywire effects."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Programmed Behavior",
+   "page": 117,
+   "text": [
+    "Unless within 30m of a Cortex Controller, the Battle Automata must follow a programmed set of restrictions, outlined as below.",
+    "Methodical: The Battle Automata may not perform the Run action, and must move towards the closest enemy unit it is able to harm. Target Priority: The Battle Automata must fire all of its weapons against the closest enemy within 30m any of its weapons are able to harm. If this is not the case, it is free to select targets as normal. Onslaught: The Battle Automata must charge the closest enemy within 30m if able. The Charge attack mandated by Onslaught takes precedence over ranged attacks mandated by Fire Protocols. Fire Protocols: The Battle Automata must fire up to three of its weapons at the same target designated by Target Priority. These weapons may be of the Pistol, Basic, Heavy class, or any combination of the three, and must fire at the highest rate of fire. The Automata receives no bonus to the Ballistic Skill from rate of fire, however. This combined singular “Fire Protocols Attack” is a Half Action.",
+    "For example, a Vorax outside of a cortex controller must first Half-Move towards the nearest enemy. It must fire its Lightning Gun and its two Rotor Cannons at a singular target. It must fire a single shot of its lightning gun, and perform two Full Auto attacks with its rotor cannons, ending its turn. The following round, it must charge if in range. Otherwise, it returns to moving and shooting.",
+    "When in range of a cortex controller, the Fire Protocols Attack is instead a Full Action, may benefit from bonuses to the Ballistic Skill from rate of fire, and the target(s) may be freely selected by the bearer of the Cortex Controller."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Reactor Blast",
+   "page": 117,
+   "text": [
+    "Upon reducing the Battle Automata to zero wounds, the Automata may make a Challenging (+0) Tech Use test. If successful, the Battle Automata’s Atomantic reactor explodes, dealing 1d10+9 Energy damage with Pen 0 to everything (ally or enemy) within 5m."
+   ],
+   "kind": "creature"
+  }
+ ]
+}

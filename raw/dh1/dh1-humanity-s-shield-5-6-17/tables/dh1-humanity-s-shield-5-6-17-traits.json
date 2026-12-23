@@ -1,0 +1,46 @@
+{
+ "slug": "dh1-humanity-s-shield-5-6-17",
+ "traits": [
+  {
+   "name": "Non-Imperial",
+   "page": 23,
+   "text": [
+    "This Character was not raised amongst humans, and knows little about the culture and history of the Imperium. The laws, traditions, religion and superstitions of Mankind are unfamiliar and alien to Characters with this trait. The character suffers a -10 penalty on all Common Lore, Forbidden Lore and Scholastic Lore tests relating to the Imperium of Man."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Not Quite Human",
+   "page": 23,
+   "text": [
+    "While biologically divergent evolutions of humanity, Abhumans are still treated with a degree of distrust by the rest of Humanity.",
+    "Abhuman characters count all Fellowship based tests as being one step more difficult when dealing with creatures of a species other than its own. Additionally, those of other species treat their Fellowship-based tests as being one step more difficult when dealing with him. These penalties do not apply when dealing with individuals who have come to trust the Abhuman player character, for whatever reason (although the final arbitrator of this is the GM). Finally, the presence of any Abhuman aboard a human vessel is unsettling for the crew, and as rumours spread, discontent over the alien presence in their midst becomes noticeable. The continued presence of one or more Abhuman player characters aboard a ship reduces its Morale by 1."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Claustrophobic",
+   "page": 24,
+   "text": [
+    "Despite their fearsome and fearless nature, Ogryns are extremely claustrophobic. They will not enter caves, basements, ruins, infantry fighting vehicles like the Chimera, or even smaller than average buildings, of their own free will. Commanding Officers can order them into such places, but suffer a –10 penalty to any Command Skill Tests to do so, and Ogryns suffer a –10 to all Tests when so confined."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Clumsy",
+   "page": 24,
+   "text": [
+    "Ogryn’s hands are not only much larger than those of a normal human, but also far stronger, and most Ogryn have a hard time using them to perform delicate, or even normal, tasks. Because of this, Ogryn cannot use most weapons made for humans, as they tend to break them when they try. Any weapon which is not the Frag Grenade, Ripper Gun, Autocannon, or Heavy Stubber cannot be used by a character with the Clumsy Trait. If an Ogryn ever has 30 or more in Agility AND Intelligence, they are considered to have become intelligent enough to handle other weapons and lose this trait, effectively becoming a Bone'ead."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "They Were The Most...Human",
+   "page": 27,
+   "text": [
+    "Through trial by fire the Abhuman has proven themselves to be as human as any other member of the Imperium. They have familiarized themselves with it's culture and learned to interact with it's citizens without difficulty. Characters who take this advance lose both the Non-Imperial and Not Quite Human traits."
+   ],
+   "kind": "creature"
+  }
+ ]
+}

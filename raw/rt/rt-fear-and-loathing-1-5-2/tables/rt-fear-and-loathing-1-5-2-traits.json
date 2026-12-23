@@ -1,0 +1,82 @@
+{
+ "slug": "rt-fear-and-loathing-1-5-2",
+ "traits": [
+  {
+   "name": "Keen Senses",
+   "page": 26,
+   "text": [
+    "All Corsair characters begin with the Heightened Senses (Sight, Hearing) and the Dark Sight Trait."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Matchless Grace",
+   "page": 26,
+   "text": [
+    "All Corsair characters begin with the Catfall and Sprint Talents, and the Unnatural Agility (x2) Trait."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Ancient Doom",
+   "page": 26,
+   "text": [
+    "All Corsair characters begin with the Hatred (Forces of Slaanesh) Talent. However, any Fear tests caused by forces of Slaanesh are considered one step harder (Fear 1 becomes Fear 2, for instance)."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Necrodermis Shell",
+   "page": 35,
+   "text": [
+    "All Necrons begin with Unnatural Strength x2 and Unnatural Toughness x2 traits, Regeneration (5), and Size (Hulking). Armor from Machine Trait is listed after the trait in parentheses."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Severed from the Fates",
+   "page": 35,
+   "text": [
+    "Necrons do not possess Fate Points, since they are severed from the strands of fate at Biotransference. However, they may still inflict Righteous Fury as normal."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Necron",
+   "page": 35,
+   "text": [
+    "All Necrons possess the Machine, Undying, and From Beyond trait (but still gain Insanity points).",
+    "Necrons do not take critical damage as normal, but “die” at zero wounds. At the end of every turn in which a Necron is “dead,” it must make a",
+    "Hard (–20) Toughness, henceforth called a Resurrection Protocols Test. If the Test is passed, the Necron immediately rises to its feet with a number of Wounds remaining equal to the value of its Regeneration Trait. A Necron that fails the test simply rolls again the following Turn, unless it fails by three or more degrees, in which case the Necron’s self-repair protocols have been overcome by damage and it teleports away in a blaze of green light.",
+    "If a Necron is forced to teleport away for damage, it is restored after a few days, but with 1d5 (roll once) permanent loss to ALL characteristics OR 2d10 Insanity / Corruption (GM Preference)– a little bit of the Necron is lost in the reforging. A Necron who is reduced to zero in any Characteristic is removed from play."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Undying",
+   "page": 35,
+   "text": [
+    "This creature has a strange and ill-understood physiology. It is immune to diseases, poisons, and toxins. It does not breathe, and can survive in vacuum."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Eldritch Mastery",
+   "page": 68,
+   "text": [
+    "The Eldar modifies the way he casts his spess magic. -Fettered: Psy Rating half, auto succeed on Focus Power, DoS equal to Psy Rating minus 1d5 (Min 0) -Unfettered: Psy Rating Full, Psychic Phenomena on dubs or failure of Focus Power test -Push: Psy Rating Full + 4 max, Perils of the Warp on dubs or failure of Focus Power test, +15 per point pushed."
+   ],
+   "kind": "creature",
+   "prerequisites": "Void Dreamer or Warlock Alternate Career"
+  },
+  {
+   "name": "Secrets of the Seers",
+   "page": 69,
+   "text": [
+    "Allows access to Witch Edge Quality of weapons"
+   ],
+   "kind": "creature",
+   "prerequisites": "Void Dreamer or Warlock Alternate Career"
+  }
+ ]
+}

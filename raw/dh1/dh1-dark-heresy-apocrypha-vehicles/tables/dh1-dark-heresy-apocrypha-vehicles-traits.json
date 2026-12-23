@@ -1,0 +1,70 @@
+{
+ "slug": "dh1-dark-heresy-apocrypha-vehicles",
+ "traits": [
+  {
+   "name": "All Terrain",
+   "page": 9,
+   "text": [
+    "All terrain vehicles are designed and equipped to scramble across difficult ground. All terrain vehicles ignore movement penalties for moving difficult terrain."
+   ],
+   "kind": "vehicle"
+  },
+  {
+   "name": "Amphibious",
+   "page": 9,
+   "text": [
+    "An amphibious vehicle can move over both land and water. When in water, the vehicle’s Narrative Speed and Combat Speed values are halved."
+   ],
+   "kind": "vehicle"
+  },
+  {
+   "name": "Anti-Grav (Aircraft only)",
+   "page": 9,
+   "text": [
+    "Many aircraft are fitted with a passive form of anti-grav combined with engine vectoring, this allows such aircraft to take off and land vertically."
+   ],
+   "kind": "vehicle"
+  },
+  {
+   "name": "Interface Controls",
+   "page": 9,
+   "text": [
+    "The vehicles controls have inbuilt circuitry that allows a suitably augmented pilot or driver to control the vehicle with incredible",
+    "precision. When controlled by a character with suitable augmentation, the vehicles Handling modifier is increased by +20."
+   ],
+   "kind": "vehicle"
+  },
+  {
+   "name": "Open",
+   "page": 9,
+   "text": [
+    "These vehicles have a structure largely open to the air where the majority of those aboard may sit or stand rather than an enclosed compartment inside. These vehicles have the advantage that they are very easy to mount or dismount and can usually carry a lot of passengers/cargo relative to their size, but offer those aboard little protection (and so they may be targeted in combat etc)."
+   ],
+   "kind": "vehicle"
+  },
+  {
+   "name": "Primitive",
+   "page": 9,
+   "text": [
+    "Primitive vehicles are usually crafted from wood or cobbled together from other scrap. Most are not powered by anything more sophisticated than clockwork or the muscle power of animals. The Armour of primitive vehicles is Primitive and such vehicles are reduced to wreckage by effects that would make them explode. Also, common sense should also be used when applying Structural Damage results to such vehicles, i.e. they also cannot “catch fire” from a damage result unless caused by an incendiary weapon etc."
+   ],
+   "kind": "vehicle"
+  },
+  {
+   "name": "Stripped Chassis",
+   "page": 9,
+   "text": [
+    "The vehicle has had its armour stripped and the weight of its frame reduced for greater speed. All of the vehicles Armour values are halved and its Combat Speed values increased by 25%."
+   ],
+   "kind": "vehicle"
+  },
+  {
+   "name": "Void Capable",
+   "page": 9,
+   "text": [
+    "The aircraft is sealed and equipped so that they can function in the cold harshness of space as well with an atmosphere."
+   ],
+   "kind": "vehicle"
+  }
+ ]
+}

@@ -1,0 +1,417 @@
+{
+ "slug": "dw-corerulebook",
+ "traits": [
+  {
+   "name": "AMORPHOUS",
+   "page": 131,
+   "text": [
+    "An amorphous creature has a malleable form, capable of squeezing its body or expanding it. It can change size by one step in either direction, though doing so does not change its speed. Creatures with this trait determine their movement rates using one-half their Agility Bonus (rounding up). Amorphous creatures are often missing senses and so rely on the Unnatural Senses Trait to perceive their surroundings."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "ARMOUR PLATING",
+   "page": 131,
+   "text": [
+    "The creature is encased in armour plating, increasing its Armour Points by 2 to all locations."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "AUTO-STABILISED",
+   "page": 131,
+   "text": [
+    "The creature always counts as braced when firing heavy weapons and may fire on semi- or full-automatic as a Half Action."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "BESTIAL",
+   "page": 131,
+   "text": [
+    "A creature with this trait is animalistic, tending to behave instinctively rather than rationally. No matter how high its Intelligence score is, it is still bestial. A creature with this trait never needs to make a Survival Test whilst in its natural habitat. Unless starving or desperate, a bestial creature must make a Willpower Test when frightened, startled or injured. On a failed test, the creature flees."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "BLIND",
+   "page": 131,
+   "text": [
+    "Blind creatures automatically fail all tests based on vision and automatically fail all Ballistic Skill Tests. Such creatures take a –30 penalty to Weapon Skill Tests and most other tests that ordinarily involve or are benefited by vision."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "BLOOD SOAKED TIDE (HORDE)",
+   "page": 131,
+   "text": [
+    "The horde with this trait is teetering on the brink of madness. These bloodthirsty madmen thrive on the slaughter of battle. When the horde fails a Willpower test to avoid being broken, or would have broken automatically (see Breaking a Horde on page 360 in this chapter), it is not broken, but instead gains the Fearless and Frenzy Talents."
+   ],
+   "kind": "horde"
+  },
+  {
+   "name": "BRUTAL CHARGE",
+   "page": 131,
+   "text": [
+    "A creature with this trait deals an extra 3 points of damage when it charges in the same round. A horde with this trait does an additional 1d10 damage when it charges in the same round."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "BURROWER",
+   "page": 131,
+   "text": [
+    "A creature with this trait can move through solid objects by burrowing through them. This trait always includes a number to indicate speed. Such creatures can burrow through soil, rock, sand, and so on, though some (expressed in the creature‘s entry) can burrow through metal. When a creature burrows, it leaves behind a tunnel. Creatures of one size smaller than the creature that created the tunnel can enter these areas without impediment. There is a 50% chance each round that the tunnel collapses behind the creature."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "CRAWLER",
+   "page": 131,
+   "text": [
+    "Worms, serpents, and similar creatures crawl and slither rather than walk. The base move for a creature with this trait is half its Agility Bonus, but it does not take penalties for moving over difficult terrain."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "DAEMONIC",
+   "page": 131,
+   "text": [
+    "Daemonic creatures are creatures of the Warp, but can manifest in realspace either through sheer strength of will, hunger, or occult rituals. Creatures with this trait multiply their Toughness Bonus against all damage by the number indicated in parentheses after the trait in the same manner as an Unnatural Characteristic (see page 136). The effects of this trait stack with the effects of the Unnatural Characteristic trait. The effects of this trait are ignored for damage inflicted by force weapons, psychic powers, holy attacks, or other creatures with this trait. Daemonic creatures are also immune to poison and disease."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "DARK SIGHT",
+   "page": 131,
+   "text": [
+    "A creature with this trait sees normally even in areas of total darkness, and never takes a penalty for fighting in areas of dim or no lighting."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "DISCIPLINED (HORDE)",
+   "page": 131,
+   "text": [
+    "The horde is made up of hardened and well-disciplined troops who do not break and flee even after having sustained terrible",
+    "casualties. The horde with this trait does not suffer the –10 penalty to Willpower tests to resist breaking if it is below 50% of its staring magnitude. Also, it does not automatically break (see page360) if it is below 25% of its starting Magnitude."
+   ],
+   "kind": "horde"
+  },
+  {
+   "name": "FEAR (VARIABLE)",
+   "page": 132,
+   "text": [
+    "A creature with this trait has an unnerving appearance. The fear of it always has an associated rating (1–4) to reflect just how awful the creature is to behold. See page 277 for the effects of Fear on Space Marines."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "FIGHTING WITHDRAWAL (HORDE)",
+   "page": 133,
+   "text": [
+    "Though broken, the horde does not simply flee, but makes a fighting withdrawal that prevents its enemies from simply overwhelming it. When a Horde with this trait breaks, it does not flee moving at its Sprint rate of movement, but instead withdraws at any movement rate that is appropriate. The Horde will also continue to make ranged attacks as it withdraws."
+   ],
+   "kind": "horde"
+  },
+  {
+   "name": "FIRE DRILL (HORDE)",
+   "page": 133,
+   "text": [
+    "The horde is made up of troops that are trained and drilled to fire in a deadly rhythm that soaks its enemy in fire. The horde with this trait may always make one additional ranged attack in addition to those it could normally make."
+   ],
+   "kind": "horde"
+  },
+  {
+   "name": "FLYER",
+   "page": 133,
+   "text": [
+    "A creature with this trait has the natural ability to fly, whether with broad leathery wings, strange warp energies, or inflatable gas sacs. This trait always includes a number to indicate at what speeds it moves when it flies. For more details on flying, see Chapter VII: Playing the Game."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "FROM BEYOND",
+   "page": 133,
+   "text": [
+    "The mind of a creature with this trait is beyond the petty frailties and precarious sanity of a mortal mind. It is immune to Fear, Pinning, Insanity Points, and psychic powers used to cloud, control, or delude its mind."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "IMPROVED NATURAL WEAPONS",
+   "page": 133,
+   "text": [
+    "This creature’s attacks are powerful enough to crush plasteel or punch through armour. The creature gains all the benefits of the Natural Weapons Trait, except that its attacks do not count as Primitive."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "HOVERER",
+   "page": 133,
+   "text": [
+    "Creatures with this trait have a limited capability for flight, flying no higher than 2 metres. As with the Flyer trait, this trait always includes a number to indicate speed. For more details on flying, see Chapter VII: Playing the Game."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "INCORPOREAL",
+   "page": 133,
+   "text": [
+    "Incorporeal creatures are insubstantial and weightless, able to pass through solid objects such as walls and weapons. An incorporeal creature gains a +30 bonus on Concealment Tests when hiding inside something. If it wishes, it may become completely silent, automatically passing any Silent Move Tests it is required to make. An incorporeal creature is also immune to normal weapons—they simply pass through its body as if it wasn’t there. Daemons, psychic powers, warp creatures, other incorporeal creatures, and opponents armed with force weapons may all injure an incorporeal creature normally. An incorporeal creature can’t normally affect the mortal world,",
+    "and thus can’t damage non-incorporeal opponents unless it has a suitable special ability or talent. Creatures with the Incorporeal trait can damage other creatures with the Incorporeal trait normally. Certain devices can keep an incorporeal creature at bay, most notably the Gellar Field of a spaceship. Creatures with this trait cannot pass through such a field."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "INSTINCTIVE BEHAVIOUR (TYRANID)",
+   "page": 133,
+   "text": [
+    "A Tyranid creature with this trait will be reduced to acting according to their instincts if they are separated from the controlling presence of the Hive Mind. In effect, this means that any encounter in which creatures with this trait are not accompanied by a Tyranid creature with the Synapse Creature trait (see page 135 in this chapter), they will behave in a particular way. The creature’s instinctive behaviour is noted in parenthesises and has the following effects: Feed: The creature’s instinct is to feed on flesh, blood, and bone and its hunger can never be sated. The creature will try to find and attack any living, biological, non-Tyranid creature and eat them. In this state, the creature gains the Fearless and Frenzy talents. The same applies to a Horde with this trait not under the influence of a synapse creature. Lurk: The creature’s instincts are to find shelter from attack, to hide and survive. It will try to flee and find shelter in whatever way the situation allows. In a starship, for example, it may scuttle into the ducting system. When confronted, the creature’s aim is to try to escape and will only attack if left no avenue for escape or in order to survive. If a Horde with this trait is not under the influence of a synapse creature, it will automatically break (see Breaking a Horde on page 360 of this chapter). Stalk: The creature’s instinct is to remain unseen, to find prey, slay it, feed, and then resume its hunt for others. In this state, the creature gains the Stealth (Ag) +10 skill. It will not attack enemies unless it can take them by surprise",
+    "or outnumbers them. Having made a kill, the creature briefly feeds before fleeing. A horde with this trait automatically breaks (see Breaking a Horde on page 360 of this chapter), with individual creatures scattering to find shadows from which to begin their hunt."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "MECHANICUS IMPLANTS",
+   "page": 134,
+   "text": [
+    "The character is a servant of the Machine-God, an initiate into the mysteries of the Priesthood of Mars and as such is vessel for the following implants: ELECTRO-GRAFT",
+    "The Electro-graft is a small port that is grafted into the nervous system. Once a recipient has been properly trained, this allows him to interface with machine data ports and certain types of data nets. Electro-grafts can take many forms, such as skull shunts, finger probes, or spine jacks. ELECTOO INDUCTORS",
+    "Electoo Inductors are palm-sized metal skin grafts that appear much like tattoos to the uninitiated. The electoos are wired into the nervous system, where they derive power from the bio-electrical emanations of the flesh and the sacred mysteries of the Potenia Coil. They can be used to emit or siphon power in many ways. RESPIRATOR UNIT",
+    "A Respirator Unit implant involves tubes, wires, vox-grills, or other augmetic parts replacing the neck and upper chest. The unit purifies the air supply, granting a +20 bonus to resist airborne toxins and gas weapons. The respirator unit also contains a vox-synthesiser capable of transmitting the voice in a variety of ways. CYBER-MANTLE",
+    "The Cyber-mantle is a framework of metal, wires, and impulse transmitters bolted onto the spine and lower ribcage. As the initiate gains further implants, this mantle acts as a sub-dermal anchorage point. Amongst some servants of the Omnissiah, this cyber-mantle is often referred to as “the true flesh.” POTENTIA COIL",
+    "Cradled within the cyber-mantle is a power unit known as the Potentia Coil. This mass can store energy and produce various types of fields. Coils come in many types, from small crystal stack affairs to bulky electrical galvinators. CRANIAL CIRCUITRY",
+    "Cranial circuitry is a series of linked processors, implants, and cortical circuits that enhances mental capacities. Most sit within housing bolted onto the skull, whilst others nestle within the brain itself."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "MACHINE",
+   "page": 134,
+   "text": [
+    "A creature with the Machine trait is fashioned from inorganic materials and is generally more rigourous then fleshy folks. Machines do not breathe, are immune to the effects of a vacuum, extremes of cold, any mind-influencing psychic effect, and their Armour Points apply toward fire damage. Machines are also resilient to injury, having 1 to 5 Armour Points for each location. This number is indicated next to the trait."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "MULTIPLE ARMS",
+   "page": 134,
+   "text": [
+    "This creature has more than one pair of arms. It increases its Toughness Characteristic by +10 and gains a +10 bonus on Strength Tests involving movement such as Climb and Swim. Finally, the creature may use the Multiple Attack action to gain two attacks on its turn. If the creature also has the Swift or Lightening Attack Talent, this trait increases the number of attacks they make with a multiple attack action by +1."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "NATURAL ARMOUR",
+   "page": 134,
+   "text": [
+    "This creature has a naturally tough hide or an exoskeleton, affording it some protection against attacks. This trait always includes a numeric value to indicate how many Armour Points the creature gains to all locations."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "NATURAL WEAPONS",
+   "page": 134,
+   "text": [
+    "This creature has sharp claws, teeth, spines or some other natural weapon with which it can slice and dice its foes. It counts as being armed even when not wielding weapons. Its attacks deal 1d10 points of damage plus its Strength Bonus. The creature may make attacks with its Natural Weapons using its Weapon Skill, though it cannot parry with its natural weapons, nor can it be disarmed—unless, of course, you hack off its limbs! Natural weapons always count as Primitive."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "OVERWHELMING (HORDE)",
+   "page": 134,
+   "text": [
+    "The creatures that make up the horde are capable of swarming over enemies and ripping them apart with a thousand cuts. The horde with this trait always rolls an extra 1d10 for damage caused by the horde in close combat as long as it has a magnitude equal to or greater than 20."
+   ],
+   "kind": "horde"
+  },
+  {
+   "name": "PHASE",
+   "page": 135,
+   "text": [
+    "A creature with this trait can transform its body into an insubstantial state, passing ghost-like through solid objects or barriers of any sort. This trait functions exactly like the Incorporeal trait, except the creature may become solid or insubstantial by spending a Half Action. Phase carries additional limitations. A creature in a phased state cannot cross psychically charged barriers, holy wards, or energy fields designed to flux space or manipulate the warp such as a Gellar Field or a Void Shield."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "POSSESSION",
+   "page": 135,
+   "text": [
+    "Certain spirit-beings and denizens of the warp have the ability to possess mortal bodies. This is a far more insidious and damaging process than most forms of mental control, or even the power of the strongest psykers to ‘ware’ the bodies of others, as the very fabric of the assaulting warp being is merged with the victim’s living body on a fundamental level so as to allow it to remain in our reality. The mechanisms by which these possessions occur in the game are detailed below, although circumstance and the nature of the entity itself may vary. Note that Daemonhosts, being extraordinary powerful examples of deliberate, ritualistic possessions, designed to bind and control daemons in living vessels, are a special case and dealt with separately.",
+    "**The Possession Attack**",
+    "The entity must be within a few metres of its intended victim and use a Full Action. The creature and target make Opposed Willpower Tests each round until either the entity or the victim achieve a total of five degrees of success over the other—this is cumulative over several rounds. If the entity wins, it successfully possesses its victim. If their victim wins, he has repelled the entity who may not attempt to possess him again for 24 hours. A repelled entity also takes 1d10 points of damage.",
+    "**The Effects of Possession**",
+    "A possessing entity takes control utterly, binding itself to its victim, and is capable of commanding the body to function regardless of pain and injury, (and indeed might delight in damaging or altering it to suit its whims). The victim increases its Strength and Toughness Characteristics by 10 and gains 1d10 Wounds. The victim uses the possessing entity’s Intelligence, Perception, Willpower, and Fellowship, and uses the entity’s Psy Rating and powers in place of its own (if any). Likewise, the possessed creature uses any mind-related skills and talents had by the entity and loses its own. The entity may also attempt to recall memories and skills from its victim with a successful Intelligence Test. In the case of possession by daemon the victim has a good chance of becoming immediately mutated, and likely becomes further mutated the longer the possession continues.",
+    "**Surviving Possession**",
+    "Should the victim survive and the entity is cast out by exorcism or some other means, then the ordeal deals 2d10 points of permanent damage to the character’s Toughness and Willpower Characteristics. In addition, the victim gains 1d10 Insanity Points."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "QUADRUPED",
+   "page": 135,
+   "text": [
+    "Quadrupeds are much quicker over a distance than their bipedal counterparts. To calculate their movement, double their Agility Bonus. This trait is intended to cover creatures with hind legs and forepaws. Creatures with more than four legs may gain this trait but they increase the Agility Bonus by 1 multiplier for every extra set of legs (six legs equals AB ×3, eight legs AB × 4, and so on)."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "REGENERATION",
+   "page": 135,
+   "text": [
+    "Creatures with this trait heal very quickly. Each round, at the start of its turn, the creature tests Toughness to removes an amount of damage indicated in the parenthesis after the trait. It loses this trait when slain."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "SHADOW IN THE WARP (TYRANID)",
+   "page": 135,
+   "text": [
+    "The Tyranid creature floods the warp around them with the all enveloping cloud of interference which is the signature of the Hive Mind. Any non-Tyranid psyker that attempts to use a psychic power within a range equal to the creature’s Willpower in metres suffer a –20 penalty to their tests to use psychic powers (see pages 185 in Chapter VI: Psychic Powers)"
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "SIZE",
+   "page": 135,
+   "text": [
+    "Trait Groups: Miniscule, Puny, Weedy, Hulking, Enormous, Massive Creatures come in one of seven different size categories, as shown on the following chart. Size affects movement and how easy or hard it is to strike that creature in combat. (When calculating movement, apply the size modifier first, and then other modifiers from other traits or talents.) For the purposes of comparison, a human is an average-sized creature.",
+    "| Size | Modifier | Concealment | Base Movement |\n|---|---|---|---|\n| Miniscule | –30 | +30 | Agility Bonus –3 |\n| Puny | –20 | +20 | Agility Bonus –2 |\n| Scrawny | –10 | +10 | Agility Bonus –1 |\n| Average | 0 | 0 | Agility Bonus |\n| Hulking | +10 | –10 | Agility Bonus +1 |\n| Enormous | +20 | –20 | Agility Bonus +2 |\n| Massive | +30 | –30 | Agility Bonus +3 |"
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "SONAR SENSE",
+   "page": 136,
+   "text": [
+    "A creature with this trait perceives its surroundings by emitting a frequency noise, allowing the creature to locate the position of any solid object within 30 metres. Other creatures within range, and that succeed on a Difficult (–10) Awareness Test, may detect the curious keening."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "SOUL-BOUND",
+   "page": 136,
+   "text": [
+    "The soul of this creature is bound to a higher purpose or being, in return for a measure of protection. When this trait is first gained, the entity to which the soul is bound must be decided. Many Imperial psykers, especially Astropaths, are soul-bound to the Emperor, for example, whereas Chaos Sorcerers may be bound to one of the ruinous powers. A soulbound psyker rolls an additional die when forced to roll on the Perils of the Warp table, discarding whichever one he chooses to get a more favourable result. Upon becoming soul-bound, a character must choose one of the following effects: 1d10 Insanity Points, the permanent loss of their sight, permanent loss of 1d10 from one Characteristic, or a random mutation. In addition, a soul-bound character is permanently indebted to the entity, which undoubtedly entails all manner of other duties and consequences."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "SYNAPSE CREATURE (TYRANID)",
+   "page": 136,
+   "text": [
+    "A Tyranid creature with this trait is a node from which the controlling and unifying presence of the Hive Mind guides the actions of other Tyranids. The presence of a synapse creature in an encounter grants the Fearless talent to all other Tyranid creatures and also suppresses the effects of the Instinctive Behaviour Trait in those creatures that possess it (see page 132 in this chapter for more details). If an exact range for this effect is needed, it can be considered equal to the creature’s Willpower Bonus x10 metres."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "STAMPEDE",
+   "page": 136,
+   "text": [
+    "Whenever a creature with this trait fails a Willpower Test, it automatically stampedes, charging in a straight line forwards for as far as possible, overrunning anything in its path until the source of danger is escaped or crushed under hoof, taking damage equal to the creature’s Natural Weapon damage (or 1d5+SB I if it doesn’t have one). One stampeding creature automatically causes all other creatures with this Trait within sight to stampede. The stampede lasts until the source of danger is no longer visible or for 1d10 minutes, whichever occurs last."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "STRANGE PHYSIOLOGY",
+   "page": 136,
+   "text": [
+    "A creature with this trait has an unusual, alien, or altogether bizarre anatomy. All hits count as Body hits and death results when damage equals or exceeds the creature’s Wounds."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "STURDY",
+   "page": 136,
+   "text": [
+    "Sturdy creatures are hard to move and thus gain a +20 bonus to tests made to resist grappling and uses of the Takedown Talent."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "THE STUFF OF NIGHTMARES",
+   "page": 136,
+   "text": [
+    "Some warp entities are so terribly powerful the will perpetuating their bodies in our reality is almost impossible to break or disrupt. Such entities are completely immune to the effects of poisons, diseases, the need to breathe, most environmental hazards, bleeding, stunning, and any critical result other than one that would destroy them outright, unless caused by a psychic power, force weapon, or holy attack."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "TOUCHED BY THE FATES",
+   "page": 136,
+   "text": [
+    "The NPC has a number of Fate Points shown in parentheses after the trait. He may use these Fate Points in exactly the same way as Player Characters and may even ‘burn’ a Fate Point to survive death and destruction at the GM’s discretion. The rules for Righteous Fury also apply to this NPC."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "TOXIC",
+   "page": 136,
+   "text": [
+    "A creature with this trait is poisonous. The toxins might be delivered through the creature’s attacks, in which case a target hit by its natural weapons must make a Toughness Test. The toxins might instead be delivered by contact with the creature’s skin or by inhaling its stench, in which case a Toughness Test must be made upon coming into contact or proximity. A failed Toughness Test indicates the victim has been poisoned. A typical poison deals 1d10 points of damage, ignoring Armour Points. Variations, if present, are included in the creature’s description."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "TYRANID",
+   "page": 137,
+   "text": [
+    "The creature is a species of Tyranid; the all consuming alien race ruled by the will of the Hive Mind that links and controls all Tyranids. Tyranids are immune to all of the effects of the following: pinning, mind-affecting Psychic Powers, warpbased powers that affect the mind, cold, heat, diseases, and poisons, including the effects of weapons with the Toxic Quality."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "UNDYING",
+   "page": 137,
+   "text": [
+    "This creature has a strange and ill understood physiology. It cannot be harmed by diseases, poisons, or toxic effects. It has no need to breathe and can survive unaided in a vacuum."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "UNNATURAL CHARACTERISTIC",
+   "page": 137,
+   "text": [
+    "One or more of the creature’s Characteristics is unnatural. Each time this trait is gained, select a Characteristic, and double its bonus. For example, a creature with a Strength of 41 normally has a 4 Strength Bonus. With this trait, its Strength Bonus increases to 8. The trait may be gained multiple times. Each time, you may select a new Characteristic or one chosen previously. Each time you apply this trait to the same Characteristic, the Bonus multiplier increases by 1. For example, one selection multiplies the Characteristic Bonus by ×2, two selections by ×3, and three selections ×4. Note this trait does not modify the creature’s movement.",
+    "**EXAMPLE**",
+    "A Space Marine with a 42 Strength would normally have a 4 Strength Bonus (the tens digit of his Strength Characteristic). However, because he has Unnatural Strength (x2), his actual Strength Bonus is 8 (4 x 2 = 8). It is important to note that the Power Armour strength bonus comes after this multiplication, so a Space Marine with a 42 Strength gains +20 from his Power Armour. While wearing his Power Armour, the Space Marine’s Strength Bonus is 10 (4 x 2 = 8, +2 = 10). There’s also the Feat of Strength Solo Mode Ability (see page 216), which lets the Space Marine perform truly heroic feats using his superhuman physique. This increases the multiplier by 1 (to x3), so a Space Marine with a Strength of 42 would then have a Strength Bonus of 14 (4 x 3 = 12, +2 = 14) when using this ability.",
+    "During Opposed Characteristic Tests, on a success, the bonus multiplier is added to the degree of success. Any additional multipliers for Unnatural Characteristics (i.e., if a Space Marine with Unnatural Strength (x2) uses a Powerfist, which doubles the user’s Strength Bonus), simply improves the existing multiplier by 1. For a Space Marine using a Powerfist, he would triple his Strength Bonus rather than doubling it and then doubling it again. When taking a Skill Test based upon a Characteristic with the Unnatural trait, the base Difficulty of the Test is staged downwards one level for degree of multiplier past",
+    "normal (to a maximum of +30), For example: the Archmagos Voltaic has a Dark Age of Technology cortical implant giving him Unnatural Intelligence (×3). He is called on to repair a damaged plasma core using his Intelligence based Tech Use skill. Normally this would be a Very Hard (–30) Test, but thanks to his Unnatural Intelligence the Difficulty is reduced by two stages to Difficult (–10), (–1 stage for ×2, and –1 for ×3). During Opposed Characteristic Tests, where success is achieved, the Unnatural multiplier is added to the degrees of success. In the case of a tie, the participant without the Unnatural Characteristic trait loses the Opposed Test. For example: Garm Felbood is struggling with a tentacled monstrosity from the swamps of Dusk. Garm has Strength 40 and the thing from the swamp has Strength 33 (Unnatural (×2)). Garm rolls 20 (two degrees of success) and the thing rolls 30 (straight success), unfortunately the thing adds +2 degrees of success because of its (×2) modifier, bringing the Opposed Test to a draw. This translates to a victory to the swamp thing as it has Unnatural Strength and poor old Garm does not!"
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "UNNATURAL SENSES",
+   "page": 137,
+   "text": [
+    "The creature can perceive its surroundings using senses other than sight or hearing, using special organs, fine hairs, or some other disturbing trait to make itself aware of what’s around it. This trait always includes a range, usually 15 metres."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "UNNATURAL SPEED",
+   "page": 137,
+   "text": [
+    "The creature moves with incredible speed. For the purposes of determining movement, the creature doubles its Agility Bonus (after modifying AB from other traits and factors, specifically size)."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "WARP INSTABILITY",
+   "page": 137,
+   "text": [
+    "Most warp-entities have a tenuous hold on our reality, often maintained only by horror and bloodshed, and may be disrupted if sufficient harm can be done to their manifested forms. If a creature with this trait takes damage and does not deal damage or Insanity Points on other creatures by the end of its next turn, it must make a Willpower Test. The creature takes 1 damage for failure, plus 1 damage for each degree of failure. If this would deal damage equal to or in excess of the creature’s Wounds, it is cast back into the warp."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "WARP WEAPON",
+   "page": 137,
+   "text": [
+    "Creatures with this trait have weapons that are partially insubstantial, able to ignore such mundane things as armour or cover. Natural weapons and attacks made by a creature with this trait ignore physical armour unless it is created from psychoactive materials or carries the holy quality. Force fields still work against these attacks normally."
+   ],
+   "kind": "creature"
+  }
+ ]
+}

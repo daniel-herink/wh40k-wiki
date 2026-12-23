@@ -1,0 +1,21 @@
+{
+ "slug": "dw-outerreach",
+ "traits": [
+  {
+   "name": "Necron",
+   "page": 120,
+   "text": [
+    "As a result of the Biotransference, the Necrons possess an entirely unique psychology and physiology, neither of which is dependant on organic processes. This gives Necron beings several distinct advantages and abilities. Due to unfathomable technology from which their bodies are crafted, all Necrons have the Machine and Undying Traits. Similarly, as their thoughts are now dictated as much by subroutines and command protocols as they are by individuality and desire, all Necrons also possess the From Beyond Trait. In addition, many Necrons possess the Regeneration Trait. Those that do benefit from the Reanimation Protocols rule, listed below."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Reanimation Protocols",
+   "page": 120,
+   "text": [
+    "Even the lowliest Necron Warrior is capable of repairing crippling damage in moments, and it is common for seemingly “slain” Necrons to rise to their feet and continue the fight. At the end of every Turn, the GM rolls a Hard (–20) Toughness Test for each incapacitated or “dead” Necron possessing the Regeneration Trait. This test benefits from any rules that grant a bonus to Regeneration Tests, such as a Resurrection Orb or Canoptek Spyder’s Fabricator Array. If the Test is passed, the Necron immediately rises to its feet with a number of Wounds remaining equal to the value of its Regeneration Trait. A Necron that fails the test simply rolls again the following Turn, unless it fails by three or more degrees, in which case the Necron’s self-repair protocols have been overcome by damage and it teleports away in a blaze of green light. Reanimation Protocols works similarly for Hordes of Necrons. Upon succeeding its Hard (–20) Toughness Test, a Necron Horde with the Reanimation Protocols immediately regains an amount of Magnitude equal to its Regeneration value. As it has no Magnitude at the time of the Test, no additional Magnitude is regained at that time. See the Regeneration and Hordes Sidebar on page 118 for more information concerning Hordes and regaining Magnitude."
+   ],
+   "kind": "creature"
+  }
+ ]
+}

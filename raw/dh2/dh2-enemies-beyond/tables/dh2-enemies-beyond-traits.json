@@ -1,0 +1,56 @@
+{
+ "slug": "dh2-enemies-beyond",
+ "traits": [
+  {
+   "name": "Berserk Charge",
+   "page": 106,
+   "text": [
+    "Daemons of Khorne gain a +10 bonus to their Weapon Skill when making a Charge action."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Blood for the Blood God",
+   "page": 106,
+   "text": [
+    "Daemons of Khorne suffer no penalties from gore and blood",
+    "(such as when a Critical Effect covers an area in gore",
+    "and would require an Agility test to avoid falling)."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Blessing of Tzeentch",
+   "page": 112,
+   "text": [
+    "Daemons of Tzeentch are blessed by their patron with",
+    "unnatural protection. This counts as a force field with a",
+    "protection rating of 20, and only overloads if either",
+    "die on the protection roll results in an 8."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Nauseating",
+   "page": 118,
+   "text": [
+    "A character who fails a Fear test against a foe with the Nauseating trait does not roll on Table 8–11: Shock (see page 287 of the Dark Heresy Core Rulebook). Instead, the character is Stunned for one round per degree of failure, as he doubles over and retches uncontrollably. The character still suffers all other effects of failing a Fear test, such as",
+    "possibly gaining Insanity points. If the character succeeds",
+    "on the Fear test, he suffers one level of Fatigue as he",
+    "contends with the bile rising in his throat."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Soporific Musk",
+   "page": 122,
+   "text": [
+    "Daemons of Slaanesh emit hypnotic scents that entrance and",
+    "captivate their foes. Enemies engaged in melee with one",
+    "or more Daemons with this trait suffer a –10 penalty",
+    "to their Dodge and Parry tests."
+   ],
+   "kind": "creature"
+  }
+ ]
+}

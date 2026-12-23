@@ -1,0 +1,21 @@
+{
+ "slug": "dw-jerichoreach",
+ "traits": [
+  {
+   "name": "Relentless",
+   "page": 238,
+   "text": [
+    "The Relentless Trait makes a Horde nigh unstoppable and heedless of wounds, if not especially fast. A Horde with the Relentless Trait counts as having the Fearless Talent if it does not already have it (meaning it cannot be broken in combat by suffering 25% or 50% casualties and need never take a Willpower Test to avoid being broken). Such a Horde is slow however, so may never Run or Charge. Relentless Hordes are so difficult to stop with missile fire that they only ever suffer 1 point of Magnitude damage from ranged attacks, including those from weapons with the Blast quality. Melee attacks and attacks by weapons with the Flame quality damage the horde as normal."
+   ],
+   "kind": "horde"
+  },
+  {
+   "name": "Rampage",
+   "page": 238,
+   "text": [
+    "This Trait grants the Horde a chance to inflict additional hits on its enemies in melee combat. When a Horde with the Rampage Trait successfully hits a foe in melee combat, it may immediately make an additional melee attack against the same foe at –10 to hit. If this hit is also successful then may make another at –20, and so on with each additional attack suffering a cumulative –10 penalty. Note that these attacks do not need to inflict any damage to trigger an additional strike, only successfully hit. In all other respects, these attacks are worked out as normal. A Horde wielding two weapons or with either the Swift Attack or Lightning Attack Talents may use the Rampage Trait for each attack it makes."
+   ],
+   "kind": "horde"
+  }
+ ]
+}

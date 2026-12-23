@@ -1,0 +1,21 @@
+{
+ "slug": "dw-ritesofbattle",
+ "traits": [
+  {
+   "name": "Weight of Years",
+   "page": 113,
+   "text": [
+    "Dreadnoughts are both more and less than the Battle-Brothers they once were. The process of becoming a Dreadnought, combined with extended periods of inactivity (when the Dreadnought is keep in a slumbering state between battles), diminishes the characters mind, wearing away memories and jumbling up facts and time. Whenever the Dreadnought wishes to use a Skill based on either Intelligence or Fellowship he must roll equal to or under his Intelligence Bonus on 1d10. If he fails he cannot recall the information or knowledge required and cannot use the skill until the next time he is “awakened.”"
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Engine of War",
+   "page": 113,
+   "text": [
+    "When a Battle-Brother becomes a Dreadnought he is permanently changed and no longer human. In addition to the traits listed above, Dreadnoughts gain the following benefits and disadvantages: •Dreadnoughts can only take Advances from the Dreadnought Advances Table. •Dreadnoughts are not affected by Blood Loss or Fatigue •Dreadnoughts have no fine manipulators (i.e., fingers) and cannot complete tasks that require fine manual dexterity. Dreadnoughts without a Dreadnought Close Combat weapon have no hands at all. •Dreadnoughts can only be healed (repaired) using the Tech-use Skill (this functions for all intents and purposes as the Medicae Skill for recovering lost wounds and repairing critical damage). •Dreadnoughts suffer a –30 penalty on all tests when attempting the following skills: Climb, Concealment, Shadowing, Silent Move, Wrangling. Dreadnoughts cannot use the following Skills at all and automatically fail them should they try: Acrobatics, Contortionist, Sleight of Hand, and Swim. Naturally, the GM is the final arbiter and may decide that any number of other applicable skills are also not suited for a Dreadnought and automatically fail."
+   ],
+   "kind": "creature"
+  }
+ ]
+}

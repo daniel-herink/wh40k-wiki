@@ -1,0 +1,13 @@
+{
+ "slug": "rt-shedding-light",
+ "traits": [
+  {
+   "name": "Swarm",
+   "page": 20,
+   "text": [
+    "While some creatures are too small to do much on their own, Swarms of them can overwhelm their opponents via sheer weight of numbers. A Swarm is often a mass of Miniscule or Puny creatures. Any attack from a weapon that does not have the Blast, Flame, Spray, or Scatter Quality only inflicts half Damage to a creature with this Trait, and these creatures cannot be Grappled, Knocked Down, or Pinned. A Swarm creature can pour through suitable small openings, such as ducts, vents, and the like, but cannot Jump. A Swarm creature is destroyed once all its Wounds are lost."
+   ],
+   "kind": "creature"
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "slug": "ow-no-surrender",
+ "traits": [
+  {
+   "name": "Daemon Engine",
+   "page": 140,
+   "text": [
+    "Daemon Engines are horrifying and unnatural unions of machine and Daemon, steel and Warp-spawned flesh, with steel cables that throb like veins and pistons housed in grotesque muscle. Daemon Engines are incredibly difficult to damage, and their plasteel and adamantine hulls rapidly heal, sealing wounds with ectoplasmic scabs.",
+    "A vehicle with the Daemon Engine trait is protected by a Force Field with a Protection Rating of 30 that never Overloads, but is bypassed by weapons or attacks with the Sanctified or Force Qualities, and by Psychic Powers that deal Damage directly. Additionally, each Round, the Daemon Engine recovers 1d5 Structural Integrity or removes 1 point of Critical Damage."
+   ],
+   "kind": "vehicle"
+  }
+ ]
+}

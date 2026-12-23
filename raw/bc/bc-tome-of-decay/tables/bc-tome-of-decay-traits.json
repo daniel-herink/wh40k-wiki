@@ -1,0 +1,293 @@
+{
+ "slug": "bc-tome-of-decay",
+ "traits": [
+  {
+   "name": "Daemonforge",
+   "page": 52,
+   "text": [
+    "A fire burns at the heart of the Daemon Engine, roaring for it to lash out with the ageless fury of the Empyrean.",
+    "Once per encounter, the Daemon Engine may re-roll a damage roll in its entirety. If any of the re-rolled dice result in a 9 or 10, the Daemon Engine suffers 1d5 Wounds (ignoring armour and Toughness Bonus) for each of those results."
+   ],
+   "kind": "daemon engine"
+  },
+  {
+   "name": "Daemon Engine (X)",
+   "page": 52,
+   "text": [
+    "The creature is a hybrid of Daemon and machine, fusing technology and sorcery in a way that is seamless and horrifying, providing incredible protection against virtually all weaponry.",
+    "The Daemon Engine gains the From Beyond and The Stuff of Nightmares Traits and is therefore immune to Fear, Pinning, Stunning, Insanity, Poison, Disease, and Psychic Powers that affect the mind. In addition, a Daemon Engine increases its Toughness Bonus by an amount equal to the number in parentheses. Psychic Powers and weapons with the Blessed, Force, or Sanctified Quality ignore this additional Toughness Bonus."
+   ],
+   "kind": "daemon engine"
+  },
+  {
+   "name": "Dire Harpoon",
+   "page": 53,
+   "text": [
+    "A twisted amalgamation of flesh and metal, the Dire Harpoon whips around as it seeks new prey.",
+    "The Daemon Engine gains a weapon with the listed profile (see Table 2–10: Daemon Engine Weapons on page 55). When a Daemon Engine hits a target with a Dire Harpoon, the weapon’s spike becomes embedded in the target, and remains there until the target or the Daemon Engine shakes the harpoon loose as a Full Action. So long as the spike is embedded, the Daemon Engine may make an Opposed Strength Test against the target as a Half Action; if it wins the Opposed Test, it drags the target 2d10 metres toward itself, plus five additional metres per Degree of Success on the Test."
+   ],
+   "kind": "daemon engine"
+  },
+  {
+   "name": "Helcaster (Daemonic Shield)",
+   "page": 53,
+   "text": [
+    "Flooding the mind with garbled promises of power, a Helcaster distracts and befuddles all around it.",
+    "All characters within a number of metres equal to 10 times the Daemon Engine’s Willpower Bonus suffer a –10 penalty on Tests. This is a Daemonic Shield."
+   ],
+   "kind": "daemon engine"
+  },
+  {
+   "name": "Helmaw",
+   "page": 53,
+   "text": [
+    "The Daemon Engine’s mouth or entire head transmutes into a Warp-fuelled weapon capable of unleashing torrents of molten skulls or bolts of sparkling energy.",
+    "The Daemon Engine gains a weapon with the listed profile (see Table 2–10: Daemon Engine Weapons on page 55)."
+   ],
+   "kind": "daemon engine"
+  },
+  {
+   "name": "Helram",
+   "page": 53,
+   "text": [
+    "Spiked struts of bone and metal form at the front of the Daemon Engine to create an enormous ram.",
+    "The Daemon Engine gains a weapon with the listed profile (see Table 2–10: Daemon Engine Weapons on page 55). It can only use this weapon as a part of a Charge Action."
+   ],
+   "kind": "daemon engine"
+  },
+  {
+   "name": "Slaughterer Limb",
+   "page": 53,
+   "text": [
+    "At the moment of binding, a long, flexible limb tipped with a deadly blade bursts outwards from the Daemon Engine’s shell.",
+    "The Daemon Engine gains a weapon with the listed profile (see Table 2–10: Daemon Engine Weapons on page 55). Once per Round, it may spend a Reaction to make a Standard Melee Attack Action with this weapon."
+   ],
+   "kind": "daemon engine"
+  },
+  {
+   "name": "Star of Chaos",
+   "page": 53,
+   "text": [
+    "The Star of Chaos drenches the area with unnatural power, granting unholy vigour to followers of the Ruinous Powers whilst smashing foes apart like an enormous wrecking ball.",
+    "The Daemon Engine gains a weapon with the listed profile (see Table 2–10: Daemon Engine Weapons on page 55). All Chaos followers within a number of metres equal to the Daemon Engine’s Characteristic count as having the Fearless Talent (see page 124 of the Black Crusade Core Rulebook)."
+   ],
+   "kind": "daemon engine"
+  },
+  {
+   "name": "Ash Cloud (Daemonic Shield)",
+   "page": 53,
+   "text": [
+    "The Daemon Engine constantly emits clouds of ash, each speck of dust part of some vanquished foe.",
+    "Any living creature engaged in melee with the Daemon Engine suffers the Suffocation Damage Condition (see page 257 of the Black Crusade Core Rulebook) unless it does not need to breathe or has fully sealed armour. This is a Daemonic Shield."
+   ],
+   "kind": "daemon engine"
+  },
+  {
+   "name": "Bellow of the Battle Lord",
+   "page": 53,
+   "text": [
+    "The Daemon vents its fury with an almighty roar that triggers the fear response in all living things.",
+    "As a Full Action, the Daemon Engine may unleash a roar that causes all characters within 30 metres to make a Fear Test against a Fear Rating equal to its normal Fear Rating plus 1."
+   ],
+   "kind": "daemon engine"
+  },
+  {
+   "name": "Blackfire",
+   "page": 53,
+   "text": [
+    "Searing fire of utter darkness hangs on the Daemon Engine’s weapons, burning away the vitality and armour of its targets.",
+    "All of the Daemon Engine’s weapons gain the Corrosive and Irradiated (4) Qualities."
+   ],
+   "kind": "daemon engine"
+  },
+  {
+   "name": "Blood Soaked Fury",
+   "page": 53,
+   "text": [
+    "The Daemon Engine drips with burning blood, driving it to reckless acts of slaughter.",
+    "Whenever the Daemon Engine fails a Weapon Skill Test by three or more Degrees of Failure, it immediately inflicts a single hit with the same weapon upon one randomly determined target (including itself, potentially) within range."
+   ],
+   "kind": "daemon engine"
+  },
+  {
+   "name": "Butcher Scythes",
+   "page": 53,
+   "text": [
+    "The Daemon Engine is adorned with dozens of wickedly sharp hooks and blades that lash out at anyone nearby.",
+    "The Daemon Engine gains a weapon with the listed profile (see Table 2–10: Daemon Engine Weapons on page 55). Whenever the Daemon Engine makes a Charge Action using this weapon, it inflicts a single hit with this weapon upon each enemy it passes within 3 metres of on the way to its target."
+   ],
+   "kind": "daemon engine"
+  },
+  {
+   "name": "Harvester",
+   "page": 53,
+   "text": [
+    "An enormous rotating blade capable of reducing adversaries to mulch in seconds pushes its way out from the Daemon Engine.",
+    "The Daemon Engine gains a weapon with the listed profile (see Table 2–10: Daemon Engine Weapons on page 55). Whenever the it kills a living creature with the Harvester, it gains the Regeneration (8) Trait until the end of its next Turn."
+   ],
+   "kind": "daemon engine"
+  },
+  {
+   "name": "Mark of Khorne’s Contempt",
+   "page": 53,
+   "text": [
+    "Khorne abhors psykers, and many engines of Khorne feature engraved or painted runes to ward off sorcerous attacks.",
+    "Whenever a Psyker targets the Daemon Engine with a Psychic Power, if the result of the roll for his Focus Power Test contains an 8 (as in a 28 or an 81), the power automatically fails and the Psyker suffers 1d10+8 Rending Damage to the Head Location."
+   ],
+   "kind": "daemon engine"
+  },
+  {
+   "name": "Cloud of Flies (Daemonic Shield)",
+   "page": 54,
+   "text": [
+    "Surrounding the engine is a visible and tangible aura made of maggot-flies, poisonous wasps, and corpse locusts.",
+    "Ranged Attacks against this Daemon Engine suffer a –10 penalty. This is a Daemonic Shield."
+   ],
+   "kind": "daemon engine"
+  },
+  {
+   "name": "Eternal Decay",
+   "page": 54,
+   "text": [
+    "Armoured panels fall away to reveal the constantly regenerating toxic mess within the Daemon Engine’s shell.",
+    "The value of the Daemon Engine’s Size Trait increases by 1 (to a maximum of 10) and it gains the Regeneration (1d10) Trait."
+   ],
+   "kind": "daemon engine"
+  },
+  {
+   "name": "Flesh Cage",
+   "page": 54,
+   "text": [
+    "The Flesh Cage launches sticky knots of decaying bodies fused together with noxious sludge. However, its true terror comes from the victims it leaves alive, stuck in the mass of atrophied limbs.",
+    "The Daemon Engine gains a weapon with the listed profile (see Table 2–10: Daemon Engine Weapons on page 55). Any character hit by the Flesh Cage must immediately make a Fear Test against a Fear Rating of 3."
+   ],
+   "kind": "daemon engine"
+  },
+  {
+   "name": "Hideous Visage",
+   "page": 54,
+   "text": [
+    "This Daemon Engine’s “face” is bloated or skeletal, scabrous or raw, and whatever the specifics, utterly horrifying. To all who behold it, this Daemon Engine is a grim reminder of the fate of all things that draw breath.",
+    "Increase the value of this Daemon Engine’s Fear Trait by +1."
+   ],
+   "kind": "daemon engine"
+  },
+  {
+   "name": "Pestilent Fog",
+   "page": 54,
+   "text": [
+    "Mists of putrescence surround and follow the engine in its wake, causing slow death to those who inhale the fumes.",
+    "Any living creature not protected by an environmental seal that begins its Turn within 15 metres of the Daemon Engine must make a Hard (–20) Toughness Test or suffer 1d5 Toughness Damage."
+   ],
+   "kind": "daemon engine"
+  },
+  {
+   "name": "Pit of Despair",
+   "page": 54,
+   "text": [
+    "The Daemon Engine’s mouth opens to reveal a gaping pit of nothingness. A moment later, anything unfastened races towards the Daemon Engine, vanishing into the darkened maw.",
+    "The Daemon Engine gains a weapon with the listed profile (see Table 2–10: Daemon Engine Weapons on page 55). Any creature with a Size Trait with a value lower than that of the Daemon Engine that is struck by this weapon must make an Ordinary (+10) Strength Test or be pulled a number of metres equal to its Degrees of Failure on the Test toward the entropic abyss yawning open before it. If a creature is pulled into the void, it is slain instantly (Heretics can cheat death using Infamy in the usual way). Any unsecured objects in range with a Size Trait with a value lower than that of the Daemon Engine are sucked into its maw as well, vanishing forever."
+   ],
+   "kind": "daemon engine"
+  },
+  {
+   "name": "Ray of Decomposition",
+   "page": 54,
+   "text": [
+    "The engine is capable of harnessing the power of the Warp into a short but potent blast that astronomically accelerates the rate of entropy in anything it touches.",
+    "The Daemon Engine gains a weapon with the listed profile (see Table 2–10: Daemon Engine Weapons on page 55)."
+   ],
+   "kind": "daemon engine"
+  },
+  {
+   "name": "Allure of Darkness",
+   "page": 55,
+   "text": [
+    "Strange and lights sounds emanate from the Daemon Engine’s shell confusing and tempting any who take but a fleeting glance.",
+    "All adversaries suffer a –10 penalty to Dodge and Parry Tests made to avoid the Daemon Engine’s attacks. Adversaries engaged in melee with the Daemon Engine must make a Challenging (+10) Willpower Test to move away from it."
+   ],
+   "kind": "daemon engine"
+  },
+  {
+   "name": "Devourer Lash",
+   "page": 55,
+   "text": [
+    "A long fleshy tail or tongue sprouts from the Daemon Engine. Infused with sense-shattering chemicals and ever-changing vibrations, the lash leaves its victims reeling with sensation.",
+    "The Daemon Engine gains a weapon with the listed profile (see Table 2–10: Daemon Engine Weapons on page 55)."
+   ],
+   "kind": "daemon engine"
+  },
+  {
+   "name": "Nightmare Mines",
+   "page": 55,
+   "text": [
+    "As the Daemon Engine moves, small metallic creatures dislodge and skitter towards nearby targets. These repulsive organisms seize anyone within reach, flooding their victims with nightmarish visions before exploding in a blast of energy.",
+    "Instead of firing Nightmare Mines like a normal weapon, these malicious walking explosives spread automatically. At the end of each of the Daemon Engine’s Turns, each other character within 1d10+6 metres automatically suffers a single hit from a weapon with the following profile: Melee; 1d10+6; Pen 6; Crippling (6)."
+   ],
+   "kind": "daemon engine"
+  },
+  {
+   "name": "Sensory Overload (Daemonic Shield)",
+   "page": 55,
+   "text": [
+    "Foul devices designed to overwhelm the senses of all nearby cover the Daemon Engine’s shell. Strobe lights, dirge casters, and pheromone spouts all act to confound enemy combatants.",
+    "The first time during an encounter that a living being moves within 3 metres of the Daemon Engine, it must make a Hard (–20) Perception Test or be Stunned for one Round. This applies to each creature that enters this proximity, but can only trigger once per encounter per target. This is a Daemonic Shield."
+   ],
+   "kind": "daemon engine"
+  },
+  {
+   "name": "Serpentine",
+   "page": 55,
+   "text": [
+    "Wracked by uncontrolled energy at the moment of binding, the Daemon Engine’s shell twists and contorts into the form of a massive serpent.",
+    "The Daemon Engine’s structure reforms, drastically altering its movement method. Regardless of whether the original Shell was Tracked, Wheeled, had legs or flew/hovered, the Daemon Engine loses any abilities it had from those types of Shells and instead gains the Crawler and Unnatural Agility (6) Traits as well as the Leap Up, Lightning Reflexes, and Sprint Talents."
+   ],
+   "kind": "daemon engine"
+  },
+  {
+   "name": "Slaanesh’s Beguiling Mists",
+   "page": 55,
+   "text": [
+    "An unearthly pleasant scent surrounds the Daemon Engine, beguiling and confusing any who stray into range.",
+    "At the end of each of the Daemon Engine’s Turns, each living creature within 3 metres of the Daemon Engine must pass a Difficult (–10) Toughness Test or roll once on Table 5–1: Hallucinogenic Effects (see page 150 of the Black Crusade Core Rulebook) and suffer the effects."
+   ],
+   "kind": "daemon engine"
+  },
+  {
+   "name": "Whispers of Promised Ecstasy",
+   "page": 55,
+   "text": [
+    "As the Daemon Engine strides the battlefield, the lies of Slaanesh follow in its wake. Enticing and frightening, the soft voices promise power and endless sensation to all who submit.",
+    "The first time a living creature moves within 30 metres of the Daemon Engine, it must make a Hard (–20) Willpower Test. If a target succeeds, it becomes immune to this Daemon Engine’s falsehoods and need never Test for them again. If a target fails, however, it gains 1 Corruption Point and is Stunned for 1 Round. Additionally, it must make the Hard (–20) Willpower Test again during its next Turn or suffer the effects of this Trait again. This continues until the target passes the Willpower Test during one of its Turns or succumbs to Spawndom."
+   ],
+   "kind": "daemon engine"
+  },
+  {
+   "name": "Empyrean Touch",
+   "page": 55,
+   "text": [
+    "The raw stuff of the Warp seeps from the Daemon Engine’s gun barrels and slides down its blades. Even the thickest armour presents no challenge to a beast so blessed with Tzeentch’s fickle flames.",
+    "The Daemon Engine’s weapons gain the Overheats, Flame, and Warp Weapon Qualities."
+   ],
+   "kind": "daemon engine"
+  },
+  {
+   "name": "Silver Tower",
+   "page": 55,
+   "text": [
+    "The Daemon Engine’s back reshapes to form a short conical tower of shining silver. Within, bonded Thralls chant praises to Tzeentch as arcs of lightning fly in every direction.",
+    "The Daemon Engine gains the Psyker Trait and a Psy Rating of 2. The Heretic creating the engine (or the GM) chooses two Psychic Powers (except any that use Corruption) from any of the following lists: Tzeentch, Telepathy or Divination. If the Daemon Engine later receives the Third Eye Trait, its Psy-Rating rises to 5 and it gains three additional Psychic Powers."
+   ],
+   "kind": "daemon engine"
+  },
+  {
+   "name": "Third Eye",
+   "page": 55,
+   "text": [
+    "The Daemon Engine grows a large Warp-eye somewhere on its head or chest. The eye sees everything as it pulses with power and sends tendrils of psychic energy rippling across the Daemon Engine’s shell.",
+    "The Daemon Engine gains the Psyker and Dark Sight Traits, Psy-Rating 3, and the Psyniscience Skill at Rank 4. The GM chooses three Psychic Powers (except any that use Corruption) from any of the following lists: Tzeentch, Telepathy, or Divination. If the Daemon Engine later receives the Silver Tower Trait, its Psy-Rating rises to 5 and it gains two additional Psychic Powers."
+   ],
+   "kind": "daemon engine"
+  }
+ ]
+}

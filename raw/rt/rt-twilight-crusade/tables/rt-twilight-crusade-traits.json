@@ -1,0 +1,45 @@
+{
+ "slug": "rt-twilight-crusade",
+ "traits": [
+  {
+   "name": "Daemon Engine (X)",
+   "page": 110,
+   "text": [
+    "The creature is a hybrid of Daemon and machine, fusing technology and sorcery in a way that is both seamless and horrifying. The visual impact of these entities strikes fear into friend and foe alike and provides it additional protection against standard armaments. The Daemon Engine has the combined effects of From Beyond and The Stuff of Nightmares. Psychic Powers that affect the mind cannot control the Engine as it is bound to the sorcerous runes holding the construct together. In addition, Daemon Engines gain a Toughness Bonus equal to the number in parentheses, which, like the Daemonic Trait, can be negated by force weapons, holy/sanctified weapons, or Damage caused by psychic powers."
+   ],
+   "kind": "daemon engine"
+  },
+  {
+   "name": "Daemonforge",
+   "page": 110,
+   "text": [
+    "Once per encounter, the Daemon Engine can re-roll a Damage roll in its entirety. Any of the re-rolled dice that come up a 9 or 10 also inflicts 1d5 Damage on the Daemon Engine, ignoring Armour and Toughness Bonus."
+   ],
+   "kind": "daemon engine"
+  },
+  {
+   "name": "Exemplar of Unity",
+   "page": 112,
+   "text": [
+    "Although all Tau are equal in following with the Greater Good, some Fire Warriors fall into positions of command. Unlike some other races, however, Tau commanders hold themselves to the same standards of those they command. As a Half Action, a Tau NPC may make the Follow My Lead Action."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "For The Greater Good!",
+   "page": 112,
+   "text": [
+    "The Tau value the group over the self, and trust their comrades and commanders to always choose the best course of action. This enables every Tau to follow orders without hesitation or doubt. Once per encounter, a Tau NPC may gain a +10 bonus to a Test made while directly following an order from another Tau character. Additionally, if this order places the Tau NPC into substantial danger to benefit the group as a whole, this bonus increases to +30 (GM’s discretion)."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Tau Technology",
+   "page": 112,
+   "text": [
+    "The Tau are an extremely advanced technological species. Many of their weapon and equipment designs far exceed those of the Imperium or a great many other species in the galaxy. A number of the NPCs presented in this adventure make use of equipment unique to the Tau Empire. Full rules for characters and NPCs hailing from this xenos culture can be found in the Tau Character Supplement. For those who do not own that document, please use the following, simplified rules instead:"
+   ],
+   "kind": "creature"
+  }
+ ]
+}

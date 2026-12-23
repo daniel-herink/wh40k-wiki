@@ -1,0 +1,542 @@
+{
+ "slug": "ow-core-rulebook",
+ "traits": [
+  {
+   "name": "But It Dark In Dere!",
+   "page": 92,
+   "text": [
+    "Despite their fearsome and fearless nature, Ogryns are extremely claustrophobic. They will not enter caves, basements, ruins, infantry fighting vehicles like the Chimera, or even smaller than average buildings, of their own free will. Officers and Commissars can order them into such places, but suffer a –10 penalty to any Command Skill Tests to do so, and Ogryns suffer a –10 to all Skill Tests when so confined."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Clumsy",
+   "page": 92,
+   "text": [
+    "Ogryn’s hands are not only much larger than those of a normal human, but also far stronger, and most Ogryn have a hard time using them to perform delicate, or even normal, tasks. Because of this, Ogryn cannot use most weapons made for humans, as they tend to break them when they try. Any weapon which doesn’t have the Ogryn-Proof Trait cannot be used by a character with the Clumsy Trait."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "AMORPHOUS",
+   "page": 155,
+   "text": [
+    "An amorphous creature has a malleable form, capable of squeezing its body or expanding it. It can change size by one-step in either direction, though doing so does not change its speed. Creatures with this Trait determine their movement rates using one half of their Agility Bonus rounded up. Amorphous creatures are often missing senses and so rely on the Unnatural Senses Trait to perceive their surroundings."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "AMPHIBIOUS",
+   "page": 155,
+   "text": [
+    "The creature can breathe water as well as air and can stay underwater indefinitely without the need to surface. If this Trait is taken by a creature with the ability to breathe another predominate substance other than air (i.e. water, ammonia, carbon-dioxide, etc.) then it can breathe air as well as its native atmosphere."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "AUTO-STABILISED",
+   "page": 155,
+   "text": [
+    "The creature always counts as braced when firing heavy weapons and therefore may fire a weapon on full or semiautomatic without taking the Brace Action first, and not suffer any penalties to hit."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "BESTIAL",
+   "page": 155,
+   "text": [
+    "A creature with this Trait is animalistic, tending to behave instinctively rather than rationally. No matter how high its Intelligence score is, it is still bestial. A creature with this Trait never needs to make a Survival Test whilst in its natural habitat. Unless starving or desperate, a Bestial creature must make a Challenging (+0) Willpower Test when frightened, startled, or injured. On a failed Test, the creature flees."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "BLIND",
+   "page": 155,
+   "text": [
+    "Blind creatures automatically fail all Tests based on vision and automatically fail all Ballistic Skill Tests. Such creatures take a –30 penalty to Weapon Skill Tests and most other Tests that ordinarily involve or are benefited by vision. Note that this Trait indicates not only that the creature cannot see but that it also has no other senses which would provide the same benefit as eyes. The Blind Fighting Talent reduces the penalty to Weapon Skill Tests as normal for Blind creatures, from –30 to –15."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "BRUTAL CHARGE (X)",
+   "page": 156,
+   "text": [
+    "A creature with this Trait deals an extra (X) points of Damage per attack, during a Turn in which it has already charged."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "BURROWER (X)",
+   "page": 156,
+   "text": [
+    "A creature with this Trait can move through solid objects by burrowing through them. The number in parentheses (X) indicates its speed when burrowing. Such creatures can burrow through soil, rock, sand, and so on, though some (expressed in the creature entry) can burrow through metal. When a creature burrows, it leaves behind a tunnel. Creatures of one-size smaller than the creature that created the tunnel can enter these areas without impediment. There’s a 50% chance each Round that the tunnel collapses behind the creature."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "CRAWLER",
+   "page": 156,
+   "text": [
+    "Worms, serpents, and similar creatures crawl and slither rather than walk. The base move for a creature with this Trait is half their normal movement rate (round up) as determined by their Agility Bonus, but they do not take penalties for moving over difficult terrain."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "DAEMONIC (X)",
+   "page": 156,
+   "text": [
+    "Daemonic creatures are denizens of the warp, but can manifest in real space either through sheer strength of will, hunger, or occult rituals. Creatures with this Trait increase their Toughness Bonus against all Damage by the number indicated in the parentheses (X) in the same manner as an Unnatural Characteristic (see Unnatural Characteristics Trait on page 158). The effects of this Trait stack with the effects of the Unnatural Characteristic Trait. This increase is negated by Damage inflicted by force weapons, psychic powers, holy attacks, or other creatures with this Trait. Daemonic creatures are also immune to poison and disease. Creatures with the Daemonic Trait also gain benefits when using Psychic Powers as detailed in Chapter VII: Psychic Powers."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "DARK-SIGHT",
+   "page": 156,
+   "text": [
+    "A creature with this Trait sees normally even in areas of total darkness, and never takes a penalty for fighting in areas of dim or no lighting."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "DEADLY NATURAL WEAPONS",
+   "page": 156,
+   "text": [
+    "This creature’s natural attacks are powerful enough to crush plasteel or punch through armour. The creature gains all the benefits of the Natural Weapons Trait (see page 156), except that its attacks no longer have the Primitive Special Quality."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "FEAR (X)",
+   "page": 156,
+   "text": [
+    "A creature with this Trait has an unnerving appearance. The Fear Trait always has an associated rating (1–4) to reflect just how awful the creature is to behold and is indicated by the number in parentheses (X). The higher the Fear Rating, the harder it is for others to resist going insane from the encounter, as shown on Table 5–5: Fear Rating. When a character encounters a creature with this Trait, they must make a Willpower Test, modified by the severity of the creature’s Trait. On a success, the character may act as normal.",
+    "On a failure, the character must roll on Table 9–5: Shock (see page 304), adding +10 to the roll for every Degree of Failure by which the Willpower Test was failed.",
+    "| Fear Rating | Penalty |\n|---|---|\n| 1 (Disturbing) | 0 |\n| 2 (Frightening) | –10 |\n| 3 (Horrifying) | –20 |\n| 4 (Terrifying) | –30 |"
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "FLYER (X)",
+   "page": 156,
+   "text": [
+    "A creature with this Trait has the natural ability to fly, whether with broad leathery wings, strange warp energies, or inflatable gas sacs. The number in parentheses (X) indicates its speed when flying. This number replaces the creature’s Agility Bonus for movement Actions. For more details on flying, see Chapter I: Playing the Game."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "FROM BEYOND",
+   "page": 156,
+   "text": [
+    "The mind of a creature with this Trait is beyond the petty frailties and precarious sanity of a mortal mind. It is immune to Fear, Pinning, Insanity Points, and psychic powers used to cloud, control, or delude its mind."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "HOVERER (X)",
+   "page": 156,
+   "text": [
+    "Creatures with this Trait have a limited capability for flight, flying no higher than two metres. The number in parentheses (X) indicates its speed when hovering. This number replaces its Agility Bonus for purposes of calculating Movement. For more details on flying, see Chapter I: Playing the Game."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "INCORPOREAL",
+   "page": 156,
+   "text": [
+    "Incorporeal creatures are insubstantial and weightless, able to pass through solid objects such as walls and weapons. An incorporeal creature gains a +30 bonus on Stealth Tests due to their ability to merge with objects and the fact they make practically no sound when they move. Incorporeal creatures gain the Hoverer (6) Trait. An incorporeal creature is also immune to normal weapons—they simply pass through its body as if it wasn’t there. Daemons, psychic powers, warp creatures, other incorporeal creatures, and opponents armed with force weapons may all injure an incorporeal creature normally. An incorporeal creature can’t normally affect the mortal world, and thus can’t damage non-incorporeal opponents unless it has a suitable special ability or Talent. Creatures with the Incorporeal Trait can damage other creatures with the Incorporeal Trait normally. Certain devices can keep an incorporeal creature at bay, most notably the Gellar Field of a spaceship. Creatures with this Trait cannot pass through such a field."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "MACHINE (X)",
+   "page": 157,
+   "text": [
+    "A creature with the Machine Trait is fashioned from inorganic materials and is generally more rigorous then fleshy folks. Machines do not breathe, are immune to the effects of a vacuum, extremes of cold, any mind-influencing psychic effect, and their Armour Points apply toward fire Damage. Machines have a certain number of Armour Points (indicated by the number in parentheses). This armour stacks with worn armour, but not with the Natural Armour Trait."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "MECHANICUS IMPLANTS",
+   "page": 157,
+   "text": [
+    "The character is a servant of the Machine-God, and has access to implants beyond other characters. ELECTRO-GRAFT",
+    "The Electro-graft is a small port that is grafted into the nervous system. Once a recipient has been properly trained, this allows him to interface with machine data ports and certain types of data nets. Electro-grafts can take many forms, such as skull shunts, finger probes, or spine jacks. ELECTOO INDUCTORS",
+    "Electoo Inductors are palm-sized metal skin grafts that appear much like tattoos to the uninitiated. The electoos are wired into the nervous system, where they derive power from the bio-electrical emanations of the flesh and the sacred mysteries of the Potenia Coil. They can be used to emit or siphon power in many ways. RESPIRATOR UNIT",
+    "A Respirator Unit implant involves tubes, wires, voxgrills, or other augmetic parts replacing the neck and upper chest. The unit purifies the air supply, granting a +20 bonus to resist airborne toxins and gas weapons. The respirator unit also contains a vox-synthesiser capable of transmitting the voice in a variety of ways. CYBER-MANTLE",
+    "The Cyber-mantle is a framework of metal, wires, and impulse transmitters bolted onto the spine and lower ribcage. As the initiate gains further implants, this mantle acts as a sub-dermal anchorage point. Amongst some servants of the Omnissiah, this cyber-mantle is often referred to as “the true flesh.” POTENTIA COIL",
+    "Cradled within the cyber-mantle is a power unit known as the Potentia Coil. This mass can store energy and produce various types of fields. Coils come in many types, from small crystal stack affairs to bulky electrical galvinators. CRANIAL CIRCUITRY",
+    "Cranial circuitry is a series of linked processors, implants, and cortical circuits that enhances mental capacities. Most sit within housing bolted onto the skull, whilst others nestle within the brain itself."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "MULTIPLE ARMS (X)",
+   "page": 157,
+   "text": [
+    "This creature has more than one pair of arms. The exact number of arms is indicated in parentheses (X), so a Genestealer with Multiple Arms (4) has four arms total. It gains a +10 bonus on Athletics Tests involving climbing and swimming. In addition, for each pair of arms it has— the Multiple Arms value divided by 2—it may make an additional attack as if wielding multiple melee weapons (the creature must either have natural weapons or actual melee weapons to wield for this to take effect). Note, that a creature still requires Two-Weapon Wielder (Melee) to make multiple attacks in the same Turn."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "NATURAL ARMOUR (X)",
+   "page": 157,
+   "text": [
+    "This creature has a naturally tough hide or an exoskeleton, affording it some protection against attacks. The number in parentheses (X) indicates how many Armour Points the creature gains to all locations. Natural armour stacks with worn armour, but not with the Machine Trait."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "NATURAL WEAPONS",
+   "page": 157,
+   "text": [
+    "This creature has sharp claws, teeth, spines or some other natural weapon with which it can slice and dice its foes. It counts as being armed even when not wielding weapons. Its attacks deal 1d10 points of Damage plus its Strength Bonus. The creature may make attacks with its Natural Weapons using its Weapon Skill, though it cannot Parry with its natural weapons, nor can it be disarmed unless, of course, its limbs are hacked off ! (In general, creatures with Natural Weapons are immune to the Power Field quality, as it’s assumed they have enough teeth, claws, or spines to ignore a few being removed.) Natural weapons have the Primitive (7) Special Quality unless stated otherwise in the profile."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "PHASE",
+   "page": 157,
+   "text": [
+    "A creature with this Trait can transform its body into an insubstantial state, passing ghost-like through solid objects or barriers of any sort. By spending a Half Action, the creature may become insubstantial or change back from insubstantial to solidity. While insubstantial, the creature gains a +30 bonus to Stealth Tests to remain visibly concealed and makes no sound whatsoever. While insubstantial, the creature is also immune to normal weapons—they simply pass through its body as if it wasn’t there. Daemons, psychic powers, warp creatures, other insubstantial creatures, and opponents armed with Force Weapons may all injure an insubstantial creature normally. An insubstantial creature can’t normally affect the mortal world, and thus, can’t damage non-insubstantial opponents unless noted otherwise. An insubstantial creature cannot cross psychically charged barriers, holy wards, or energy fields designed to flux space or manipulate the warp, such as a Gellar Field or a Void Shield."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "POSSESSION",
+   "page": 158,
+   "text": [
+    "Certain spirit-beings and denizens of the warp have the ability to possess mortal bodies. This is a far more insidious and damaging process than most forms of mental control, or even the power of the strongest psykers to “wear” the bodies of others, as the very fabric of the assaulting warp being is merged with the victim’s living body on a fundamental level, so as to allow it to remain in our reality. The mechanisms by which these possessions occur in the game are detailed below, although circumstance and the nature of the entity itself may vary. Note that Daemonhosts, being extraordinarily powerful examples of deliberate, ritualistic possessions, designed to bind and control daemons in living vessels, are a special case and dealt with separately.",
+    "**The Possession Attack**",
+    "The entity must be within a few metres of its intended victim and use a Full Action. The creature and target make Opposed Willpower Tests each Round until either the entity or the victim achieve a total of five Degrees of Success over the other—this is cumulative over several Rounds. If the entity wins, it successfully possesses its victim. If the victim wins, he has repelled the entity, who may not attempt to possess him again for 24 hours. A repelled entity also takes 1d10 points of Energy Damage which is not reduced by Armour or Toughness.",
+    "**The Effects of Possession**",
+    "A possessing entity takes control utterly, binding itself to its victim, and is capable of commanding the body to function regardless of pain and injury (and indeed might delight in damaging or altering it to suit its whims). The victim increases its Strength and Toughness Characteristics by 10 and gains 1d10+3 Wounds. The victim uses the possessing entity’s Intelligence, Perception, Willpower, and Fellowship, and uses the entity’s Psy Rating and powers in place of its own (if any). Likewise, the victim uses any mind-related Skills and Talents of the entity and loses its own. The entity may also attempt to recall memories and skills from its victim with a successful Intelligence Test. In the case of possession by a daemon, the victim has a good chance of becoming immediately mutated, and likely becomes further mutated the longer the possession continues (see Chapter IX: The Game Master for more details on mutation).",
+    "**Surviving Possession**",
+    "Should the victim survive and the entity is cast out by exorcism or some other means, then the ordeal deals 2d10 points of permanent Damage to the character’s Toughness and Willpower Characteristics. In addition, the victim gains 1d10 Insanity and Corruption Points."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "PSYKER",
+   "page": 158,
+   "text": [
+    "Whether due to unnatural influences, the study of forbidden lore, or simply sheer force of will, this individual is a Psyker, and can bend the Immaterium to his will. Though this Trait has no benefits on its own, it allows characters to purchase the Psyniscience Skill and the Psy Rating and Psychic Power Talents."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "QUADRUPED",
+   "page": 158,
+   "text": [
+    "Quadrupeds are much quicker over a distance than their bipedal counterparts. Their movement is double that normally indicated by their Agility Bonus (see page 29). This Trait is intended to cover creatures with hind legs and forepaws. Creatures with more than four legs may gain this Trait as well, increasing their movement as indicated above but adding an additional 2 (after doubling) to their final movement rate, for each set of legs beyond the first two pairs (i.e. +2 for 6 legs, +4 for 8 legs, etc)."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "REGENERATION (X)",
+   "page": 158,
+   "text": [
+    "Creatures with this Trait heal very quickly. Each Round, at the start of its Turn, the creature makes a Toughness Test to removes an amount of Damage indicated in the parentheses after the Trait. It loses this Trait when slain."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "SIZE (X)",
+   "page": 158,
+   "text": [
+    "Creatures come in one of ten different size categories, as shown on Table 5–6: Size. Size affects movement, how well the creature can hide and move undetected, and how easy or hard it is to strike in combat. When calculating movement, apply the size modifier first, and then other modifiers from other Traits or Talents (such as Quadruped). For the purposes of comparison, a human is a Size (4) creature. Note that a creature’s movement cannot be reduced to less than 1.",
+    "| Size | Examples | Modifier to hit | Concealment / Stealth | Base movement |\n|---|---|---|---|---|\n| Miniscule (1) | Autoquill, Knife | –30 | +30 | Agility Bonus –3 |\n| Puny (2) | Bolt pistol, Servo-skull | –20 | +20 | Agility Bonus –2 |\n| Weedy (3) | Gretchin, Human Child | –10 | +10 | Agility Bonus –1 |\n| Average (4) | Human, Eldar | 0 | 0 | Agility Bonus |\n| Hulking (5) | Ork Nob, Armoured Space Marines | +10 | –10 | Agility Bonus +1 |\n| Enormous (6) | Sentinel Walker, Krootox | +20 | –20 | Agility Bonus +2 |\n| Massive (7) | Battle Tank, Greater Daemon | +30 | –30 | Agility Bonus +3 |\n| Immense (8) | Land Raider, Great Knarloc | +40 | –40 | Agility Bonus +4 |\n| Monumental (9) | Squiggoth, Baneblade | +50 | –50 | Agility Bonus +5 |\n| Titanic (10) | Reaver Battle Titan, Ordinatus War Machine | +60 | –60 | Agility Bonus +6 |"
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "SONAR SENSE",
+   "page": 159,
+   "text": [
+    "A creature with this Trait perceives its surroundings by emitting a frequency noise, allowing the creature to locate the position of any solid object within 30 metres. Other creatures within this 30 metre range, which succeed on an Awareness Skill Test at –10, may detect the curious keening."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "SOUL-BOUND",
+   "page": 159,
+   "text": [
+    "The soul of this creature is bound to a higher power or being, in return for a measure of protection. When this Trait is first gained, the entity to which the soul is bound must be decided. Many Imperial psykers, especially Astropaths, are soul-bound to the Emperor, for example, whereas Chaos Sorcerers may be bound to one of the Ruinous Powers. A soul-bound psyker rolls an additional die when forced to roll on the Perils of the Warp table, discarding whichever one he chooses to get a more favourable result. (Essentially, he may replace either the ones die or the tens die with the extra die he rolls.) Upon becoming soul-bound, a character must choose one of the following effects: 3d10 Insanity Points, the permanent loss of their sight, permanent loss of 1d10 from one Characteristic, or a random mutation. In addition, a soul-bound character is permanently indebted to the entity, which undoubtedly entails all manner of other duties and consequences."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "STAMPEDE",
+   "page": 159,
+   "text": [
+    "Whenever a creature with this Trait fails a Willpower Test, it automatically stampedes, charging in a straight line forwards for as far as possible, overrunning anything in its path until the source of danger is escaped or crushed under hoof. Anyone in the way takes Damage equal to the creature’s Natural Weapon Damage (or 1d5+SB I if it doesn’t have one). One stampeding creature automatically causes all other creatures with the same Trait within sight to stampede as well. The stampede lasts until the source of danger is no longer visible or for 1d10 minutes, whichever occurs last."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "STUFF OF NIGHTMARES",
+   "page": 159,
+   "text": [
+    "Some warp entities are so terribly powerful that the will perpetuating their bodies in our reality is almost impossible to break or disrupt. Such entities are completely immune to the effects of poisons, diseases, the need to breathe, most environmental hazards, bleeding, and stunning. They also ignore any critical result other than one that would destroy them outright, unless it was caused by a psychic power, force weapon, or holy attack."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "STURDY",
+   "page": 159,
+   "text": [
+    "Sturdy creatures are hard to move and thus gain a +20 bonus to Tests made to resist grappling and uses of the Takedown Talent."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "TOUCHED BY THE FATES (X)",
+   "page": 159,
+   "text": [
+    "The creature or NPC has a number of Fate Points shown in parentheses (X). It may use these Fate Points in exactly the same way as Player Characters and may even burn a Fate Point to survive death and destruction at the GM’s discretion. The rules for Righteous Fury also apply to this creature or NPC."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "TOXIC (X)",
+   "page": 159,
+   "text": [
+    "A creature with this Trait is poisonous. Anyone that successfully deals Damage to a Toxic creature must make a Toughness Test with a penalty equal to 10 times the number in parentheses (X) or suffer 1d10 points of Damage (of the same type as the weapon which inflicted the hit) not reduced by Armour or Toughness. For example, a creature with Toxic (4) would impose a –40 on Toughness Tests. Some creatures may carry additional effects with their toxins or inflict more Damage as indicated in their individual descriptions."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "UNDYING",
+   "page": 159,
+   "text": [
+    "This creature has a strange and barely understood physiology. It cannot be harmed by diseases, poisons, or toxic effects. It has no need to breathe and can survive unaided in a vacuum."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "UNNATURAL CHARACTERISTIC (X)",
+   "page": 159,
+   "text": [
+    "One or more of the creature’s Characteristics is unnaturally enhanced. This is indicated by a number that is then added directly to the relevant Characteristic Bonus. For example, a creature with a Strength of 41 normally has a 4 Strength Bonus. If the creature had Unnatural Characteristic Strength (3) then its Strength Bonus increases to 7 (4+3). A creature may have this Trait more than once. Each time, it is applied to a new Characteristic. In addition, whenever someone with an Unnatural Characteristic succeeds on a Test utilising that Characteristic, they gain a number of bonus Degrees of Success equal to half of their Unnatural Characteristic."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "UNNATURAL SENSES (X)",
+   "page": 159,
+   "text": [
+    "The creature can perceive its surroundings using senses other than sight or hearing, such as special organs, fine hairs, or some other disturbing ability. This Trait always includes a range in metres indicated by the number in parentheses (X)."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "WARP INSTABILITY",
+   "page": 159,
+   "text": [
+    "Most warp-entities have a tenuous hold on our reality, often maintained only by horror and bloodshed, and may be disrupted if sufficient harm can be done to their manifested forms. If a creature with this Trait takes Damage and does not deal any Damage or Insanity Points to another creature by the end of its next Turn, it must make a Willpower Test. The creature takes 1 point of Damage for failing, plus 1 additional point of Damage for each Degree of Failure. If this would deal Damage equal to, or in excess of, the creature’s Wounds, it is cast back into the warp."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "WARP WEAPONS",
+   "page": 159,
+   "text": [
+    "Creatures with this Trait have weapons that are partially insubstantial, able to ignore such mundane things as armour or cover. Natural weapons and attacks made by a creature with this Trait ignore physical armour unless it is created from psychoactive materials or is somehow warded against the warp. Force fields still work against these attacks normally."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "AMPHIBIOUS",
+   "page": 213,
+   "text": [
+    "The vehicle has additional waterproofing, sealed fuel lines, or is just simply resistant to water. Amphibious vehicles treat bodies of water as open ground."
+   ],
+   "kind": "vehicle"
+  },
+  {
+   "name": "BIKE",
+   "page": 213,
+   "text": [
+    "The smallest sub-type of vehicles, bikes take many different forms from the iron steeds ridden by the Adeptus Astartes, to the nimble darts of the Eldar, right through to the smokebelching contraptions favoured by the Orks. Bikes follow all the standard rules for vehicles and are treated as having the Open-Topped Vehicle Trait. However, due to their size and lower profiles, in Melee those attacking a vehicle with the Bike Vehicle Trait can choose between the rider and the vehicle without needing to make a Called Shot. Additionally, Bikes may make the specialist Hit & Run Action, as described on page 273, but may never make Ram! Actions. Bikes are usually Wheeled Vehicles, but can be Skimmers and, in some rare circumstances, Tracked Vehicles."
+   ],
+   "kind": "vehicle"
+  },
+  {
+   "name": "COMMAND AND CONTROL",
+   "page": 213,
+   "text": [
+    "Vehicles are often designated as a command vehicle to ensure there is a central point for all orders and instructions. This is often done via enhanced communication systems, but can be just as easily achieved with large banners, racks of trophies and totems, or burning symbols of devotion. The commander (or driver if there is no designated commander) of a vehicle with the Command and Control Vehicle Trait may use his Command Skill to affect a number of squads or units (such as a Leman Russ or Chimera), in any combination, equal to his Fellowship bonus. This effect combines with Fellowship-based Talents such as Iron Discipline, Master Orator, and the like. Any character using this equipment also gains a +10 bonus to Command Skill Tests."
+   ],
+   "kind": "vehicle"
+  },
+  {
+   "name": "DAEMONIC POSSESSION",
+   "page": 213,
+   "text": [
+    "Thanks to the bound Daemonic essence that drives it, a vehicle with the Daemonic Possession Trait does not require a pilot or gunners to function. Instead, the vehicle uses its own Characteristics profile on all necessary tests. Essentially, a vehicle with this Trait is its own pilot and gunner. This Trait allows a vehicle to fire all of its weapons as a part of a single Attack Action as though each weapon had its own gunner. A vehicle with this Trait may make melee attacks if it is armed with a melee weapon and adjacent to a viable target. In addition, a Possessed vehicle that suffers any Critical Damage that results in Damage to the crew will ignore these effects. The vehicle itself can still suffer critical effects from these results, but any Damage that would be inflicted upon the crew is ignored."
+   ],
+   "kind": "vehicle"
+  },
+  {
+   "name": "DAMAGE CONTROL",
+   "page": 214,
+   "text": [
+    "The vehicle possesses some limited form of self-repair. This could be an ancient machine spirit, slaved servitors, quick-growing Wraithbone, or even a team of Grots scurrying across the hull hammering at loose armour plates and holding wires together. When a vehicle with the Damage Control Vehicle Trait suffers Critical Damage due to Righteous Fury, the vehicle’s commander (or driver if there is no designated commander) may force the 1d5 to be re-rolled. The second result must be accepted even if it is worse than the first. Additionally, if a vehicle with the Damage Control Vehicle Trait ever catches fire, then attempting to put out that fire is a Free Action for whichever member of the crew or passengers makes the attempt."
+   ],
+   "kind": "vehicle"
+  },
+  {
+   "name": "ENCLOSED",
+   "page": 214,
+   "text": [
+    "The greater majority of vehicles are completely enclosed, keeping their crew and passengers safe from the outside elements with thick slabs of armour, bulky hatchways and heavy ramps. Crew and passengers within an Enclosed vehicle may not attack targets with their own personal weapons unless they have some way of getting outside of the vehicle, be it through a hatch, doorway, or firing slit. Within an Enclosed vehicle, crew and passengers cannot be specifically targeted by those outside the vehicle (unless there is a particularly good reason, such as a mind-based Psychic Attack)."
+   ],
+   "kind": "vehicle"
+  },
+  {
+   "name": "ENHANCED MOTIVE SYSTEMS",
+   "page": 214,
+   "text": [
+    "The vehicle has some way of gaining extra speed out of its engines, either via an enhanced form of promethium, ancient xeno-technology, or even a squig fuel injector! Vehicles with the Enhanced Motive Systems Vehicle Trait may move twice their Tactical Speed as a Half-Action rather than a Full Action, and may move three times their Tactical Speed as a Full Action. This applies to the Floor It! Action as well, where vehicles with the Enhanced Motive Systems Vehicle Trait move triple rather than double their Tactical Speed and the Operate Test for this Action is treated as Ordinary (+10) rather than Difficult (–10). If a vehicle has both the Enhanced Motive Systems Vehicle Trait and the Ponderous Vehicle Trait, then these two Traits cancel each other out and it may move as a regular vehicle."
+   ],
+   "kind": "vehicle"
+  },
+  {
+   "name": "ENVIRONMENTALLY SEALED",
+   "page": 214,
+   "text": [
+    "The vehicle is sealed off from the outside world completely, allowing it to function in almost any environment. It will also have its own life support system. Vehicles that become exposed due to Critical Damage results lose this ability until their armour is repaired. Passengers and crew cannot fire their own personal weaponry from a vehicle with the Environmentally Sealed Vehicle Trait without first breaching those seals."
+   ],
+   "kind": "vehicle"
+  },
+  {
+   "name": "EXTREMELY VOLATILE",
+   "page": 214,
+   "text": [
+    "The vehicle possesses an unstable power plant, large ammunition bays, or great quantities of explosive fuel. Extremely Volatile vehicles double their chance of exploding whenever they catch fire. Additionally, when an Extremely Volatile vehicle explodes, all those caught in the blast must make a Difficult (–10) Agility Test or catch fire."
+   ],
+   "kind": "vehicle"
+  },
+  {
+   "name": "IMMOBILE",
+   "page": 214,
+   "text": [
+    "Some vehicles, such as drop pods, are deployed via types of motive systems that do not operate on the ground. An Immobile vehicle cannot move under its own power, has a default Manoeuvrability Value of +0, and cannot make use of the Jink Action. Immobile vehicles often have some other method of movement (such as large engines to bring them in via orbital drop), and Motive Systems Critical Damage applies to these methods."
+   ],
+   "kind": "vehicle"
+  },
+  {
+   "name": "IMPROVED COMMAND AND CONTROL",
+   "page": 214,
+   "text": [
+    "Vehicles that are in command of larger formations often have even greater command and control systems than low-level command vehicles. Further enhanced communication systems and scanning equipment are a good way to achieve this, but more primitive races, such as the Orks, can achieve much the same result with massive “Shoutin’ Tubes” or even groups of Grots enthusiastically waving large banners and glyphs. The commander (or driver if there is no designated commander) of a vehicle with the Improved Command and Control Vehicle Trait may use his Command Skill to affect a number of squads or units (such as a Leman Russ or Chimera), in any combination, equal to his Fellowship bonus. This effect combines with Fellowship-based Talents such as Iron Discipline, Master Orator, and the like. Any character using this equipment also gains a +20 bonus to Command Skill Tests and may re-roll any failed Command Skill Tests. These systems are often used to coordinate the actions of large forces, up to the size of an Imperial Guard Company or Super-Heavy Tank Regiment."
+   ],
+   "kind": "vehicle"
+  },
+  {
+   "name": "OPEN-TOPPED",
+   "page": 214,
+   "text": [
+    "The vehicle’s passenger or crew compartments are not sealed and are instead exposed to the open air around them. This limits their protection, but it does allow transported troops to fire their own weapons as the vehicle moves. Crew and passengers mounted on an Open-topped vehicle can be specifically targeted by those outside the vehicle via the use of the Called Shot Action. Additionally, passengers mounted in Open-Topped vehicles are struck by any Blast or Spray attacks which they would be in range of. Crew and passengers within an Open-topped may attack targets with their own personal weaponry."
+   ],
+   "kind": "vehicle"
+  },
+  {
+   "name": "ORBITAL DEPLOYMENT",
+   "page": 214,
+   "text": [
+    "Some vehicles possess the ability to be deployed from orbit, allowing for rapid movements of troops and other vital materiel. The most famous of this type of vehicle is the Drop Pod used by the Adeptus Astartes, but there are a number of other vehicle types that are capable of orbital insertion, including Ork Roks, which are little more than hollowed out asteroids hurled at a planet in vast numbers in the hope that some will survive the impact! A vehicle with the Orbital Deployment Vehicle Trait can choose a location on the battlefield to land rather than moving to that location like other vehicles. After choosing a location, the vehicle scatters 2d10 metres in a random direction. All shooting at a vehicle undergoing an Orbital Deployment suffers a –30 to hit whilst it is in flight. If the vehicle is capable of moving after that, it may do so during the next Round. Any weapons the vehicle possesses and any passengers that were transported by the vehicle must wait a full Round before they fire or disembark."
+   ],
+   "kind": "vehicle"
+  },
+  {
+   "name": "PONDEROUS",
+   "page": 215,
+   "text": [
+    "Some vehicles are so massive and so bulky that their ability to move at any significant speed is greatly reduced. A Ponderous Vehicle may not use the Floor It! Action and moving its Tactical Speed requires a Full Action (therefore it can never move twice its Tactical Speed). If a vehicle has both the Ponderous Vehicle Trait and the Enhanced Motive Systems Vehicle Trait, then these two Traits cancel each other out and it may move as a regular vehicle."
+   ],
+   "kind": "vehicle"
+  },
+  {
+   "name": "RAMSHACKLE",
+   "page": 215,
+   "text": [
+    "The vehicle’s construction methods are so haphazard that it is both more fragile than regular vehicles, yet at the same time has many more redundant and jury rigged systems, making the vehicle easier to repair. When rolling Righteous Fury against a vehicle with the Ramshackle Vehicle Trait, the player rolls 1d10 rather than 1d5. The vehicle takes twice the rolled Damage against itself when attempting a Ram Action against another vehicle, building, or something equally solid. Repairing a vehicle with the Ramshackle Vehicle Trait takes half the listed time, and Tests to implement these repairs gain a +20 bonus. Damaged vehicles with the Ramshackle Vehicle Trait are always treated as Lightly Damaged unless they have taken Critical Damage."
+   ],
+   "kind": "vehicle"
+  },
+  {
+   "name": "REINFORCED ARMOUR",
+   "page": 215,
+   "text": [
+    "The vehicle’s armour and vital locations have been internally reinforced with additional layers or ceramite and adamantine. Vehicles with the Reinforced Armour Vehicle Trait that receive Critical Damage halve the total (rounding up) and then apply the result. This ability does not affect rolls on the Vehicle Critical Hit Charts caused by Righteous Fury."
+   ],
+   "kind": "vehicle"
+  },
+  {
+   "name": "RUGGED",
+   "page": 215,
+   "text": [
+    "Robust power systems, modular armour plates, and redundant fuel systems can make a vehicle far easier to repair, saving time and resources and allowing the vehicle to be put back into the field far quicker than more specialised designs. All Repair Tests made to repair a vehicle with the Rugged Vehicle Trait gain a +20 bonus."
+   ],
+   "kind": "vehicle"
+  },
+  {
+   "name": "SKIMMER",
+   "page": 215,
+   "text": [
+    "The following rules apply to Skimmer Vehicles: • Skimmers move roughly 2 metres above the ground at all times, in much the same way as people and creatures with the Hoverer Trait, but can adjust that height slightly when moving over ground-based obstacles. Skimmers can also move to Low Altitude, as described in the rules for Flying in Chapter I: Playing the Game (see page 38). • Skimmers ignore all forms of Difficult Terrain (except those deemed appropriate by the GM). • Skimmers gain a +10 bonus on all Tests involving Manoeuvrability. • Skimmers are not true aircraft and therefore cannot fly at any significant altitude. Nevertheless, a sudden loss in motive power can be catastrophic to a skimmer as it ploughs into the ground, often at great speed. All Skimmers are subject to the rules for Crashing (see page 280).",
+    "• Skimmers can make use of the Ram Action (see Vehicle Movement, page 272), but if the Operate Test is failed they are treated as having Crashed into their target. This is usually a bad thing. See page 280 for the full rules for Crashing. • Skimmers are often far more difficult to hit in melee combat than their ground-based counterparts and thus all Weapon Skill Tests made to attack a skimmer in Melee suffer a –10 penalty. • Vehicles with the Skimmer Vehicle Trait may turn as many times as they like when moving, regardless of how far they move."
+   ],
+   "kind": "vehicle"
+  },
+  {
+   "name": "SUPER-HEAVY",
+   "page": 215,
+   "text": [
+    "Enormous leviathans that dominate the battlefield, superheavy vehicles are often used to take on entire troop and tank formations by themselves, or to take on massive targets such as Titans and Ork Gargants. Heavily armed and armoured, superheavy vehicles suffer from few of the trivial problems that plague their smaller cousins. A vehicle with the Super-Heavy Trait is able to ignore penalties for moving through difficult terrain and can negotiate obstacles such as rockslides, tank traps, fallen trees, and shattered buildings without penalty. Walkers with the Super-Heavy Vehicle Trait can walk over obstacles 5 metres high, or simply bulldoze through walls, forests, or medium-sized buildings without suffering negative effects. Vehicles with the Super-Heavy Trait automatically gain the Ponderous Vehicle Trait."
+   ],
+   "kind": "vehicle"
+  },
+  {
+   "name": "TRACKED VEHICLE",
+   "page": 215,
+   "text": [
+    "The following rules apply to Tracked Vehicles: • Vehicles with the Tracked Vehicle Trait suffer a –10 penalty to all Tests involving Manoeuvrability. • Vehicles with the Tracked Vehicle Trait gain a +10 bonus to all Tests involving Difficult Terrain. • To represent their more robust nature, whenever a vehicle with the Tracked Vehicle Trait suffers Critical Damage to its Motive Systems that results in the vehicle being slowed, the result of the roll to determine how much Tactical Speed is lost is halved (rounded down). • The motive systems of vehicles with the Tracked Vehicle Trait are often far more complex than simple wheeled mechanisms, and therefore repairing Critical Damage to the vehicle’s Motive Systems, as well as any lasting Motive System damage (such as Motive Systems Damaged, Motive Systems Crippled, etc.) takes twice as long as normal (see Repairing Vehicles on page 281)."
+   ],
+   "kind": "vehicle"
+  },
+  {
+   "name": "WHEELED VEHICLE",
+   "page": 215,
+   "text": [
+    "The following rules apply to Wheeled Vehicles: • Vehicles with the Wheeled Vehicle suffer a –20 penalty to all Tests involving Difficult Terrain. • Vehicles with the Wheeled Vehicle Trait gain a +10 bonus to all Tests involving Manoeuvrability. • Wheeled Vehicles become extremely difficult to control once they start suffering serious damage to their motive systems, and the loss of even one wheel can make even the most experienced of drivers struggle to keep the",
+    "vehicle moving in a straight line, especially in the heat of combat. Vehicles with the Wheeled Vehicle Trait suffer Motive Systems Critical Damage as normal, but once any such Damage has been taken, all forms of movement require Operate Tests, and all Tests related to the vehicle’s Manoeuvrability are made at a –10 penalty. • Wheeled mechanisms are far less complex than those belonging to tracked vehicles, and therefore repairing Critical Damage to the vehicle’s Motive Systems, as well as any lasting Motive System damage (such as Motive Systems Damaged, Motive Systems Crippled, etc.) takes half as long as normal (see page 282)."
+   ],
+   "kind": "vehicle"
+  },
+  {
+   "name": "Make It Work",
+   "page": 365,
+   "text": [
+    "Unreliable Ork weapons are not Unreliable in an Ork’s hands."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Might Makes Right",
+   "page": 365,
+   "text": [
+    "An Ork may use the Intimidate Skill to perform the actions listed under the Command Skill, when commanding other Orks, Gretchin, Squigs, or Snotlings."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Mob Rule",
+   "page": 365,
+   "text": [
+    "All Orks and Gretchin are latently psychic—an ability which increases in strength the more of them there are in one place. This bolsters their confidence and courage to near-fearless levels when they gather en masse. For every additional Ork within 10m, an Ork gains a +10 bonus to Willpower Tests to resist the effects of Fear and Pinning. This Trait works identically for Gretchin, thought they gain the bonus from other nearby Gretchin, not Orks."
+   ],
+   "kind": "creature"
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "slug": "dw-finalsanction",
+ "traits": [
+  {
+   "name": "Disciplined (Horde)",
+   "page": 16,
+   "text": [
+    "The Horde is made up of hardened and well disciplined troops who do not break and flee even after having sustained terrible casualties. The Horde with this trait does not suffer the –10 penalty to Willpower tests to resist breaking if they are bellow 50% of their staring magnitude. Also they do not automatically fail their Willpower Test to break if they are below 25% of their starting Magnitude"
+   ],
+   "kind": "horde"
+  },
+  {
+   "name": "Overwhelming (Horde)",
+   "page": 16,
+   "text": [
+    "The creatures that make up the Horde are capable of swarming over enemies and ripping them apart in close combat. The Horde with this trait always rolls an extra 1d10 for damage caused by the Horde in close combat as long as it has a magnitude equal to or greater than 20."
+   ],
+   "kind": "horde"
+  }
+ ]
+}

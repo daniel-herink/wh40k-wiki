@@ -1,0 +1,97 @@
+{
+ "slug": "dh1-something-other-than-human",
+ "traits": [
+  {
+   "name": "Claustrophobic",
+   "page": 2,
+   "text": [
+    "The size and undeveloped mind of an Ogryn makes him reluctant to enter small, dark spaces. Benefit: You must pass a Willpower test to enter any darkened, confined space, such as a cave, sewer, or the transport compartment of a Chimera. Failure results in you refusing to enter, and it takes 1 minute before you can summon up the courage to try again. Though this is not a Fear test, effects and abilities that influence Fear tests also affect this ability (so, for example, a character with the Iron Discipline talent could allow an Ogryn character to re-roll his Willpower test to enter a dark tunnel)."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Uneducated",
+   "page": 2,
+   "text": [
+    "Ogryns are slow to learn new skills. Benefit: You must pay twice the normal experience cost to learn Intelligence and Fellowship-based skills, with the exception of the Survival skill (see below), and cannot ever use or learn the Logic, Scholastic Lore or Forbidden Lore skills. This trait is removed should you gain the Bone‟ead augmentation."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Densely Built",
+   "page": 2,
+   "text": [
+    "Ogryns originate from cold, high-gravity worlds, making them resistant to the deleterious effects of such environments. Benefit: You ignore the normal penalties associated with high-gravity environments, and gain a +10 bonus on all tests to resist the effects of exposure to the cold. In addition, you have the Unnatural Strength and Unnatural Toughness traits."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Natural Survivor",
+   "page": 2,
+   "text": [
+    "Ogryns survive with a natural ease quite at odds with their otherwise dull wits. Benefit: You may treat Survival as a Perception-based skill instead of an Intelligence-based skill."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Hulking",
+   "page": 2,
+   "text": [
+    "Ogryns typically stand about three meters tall, and a little more than half that wide, towering over even Space Marines. Benefit: You gain the Hulking trait, meaning that your movement is based on your Agility Bonus +1, you suffer a -10 penalty to Concealment tests, and enemies attacking you gain a +10 bonus. This also means that it can be difficult to use some items and weapons built for human use, at the GMs discretion. As a guideline, treat Ogryn-sized weapons and armour as twice the normal cost for human-sized equivalents."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Larcenous",
+   "page": 3,
+   "text": [
+    "Ratlings are inclined towards less-than-legal activities, including gambling, theft, con games, and more besides – often as much for the thrill of success as for the material rewards (though those are nice too...) There are few Ratlings not familiar with at least the basic games, grifts and tricks of their „trade‟, and most are imaginative enough to come up with a few of their own as well.",
+    "Benefit: Blather (Fel) and Sleight of Hand (Ag) are untrained basic skills for you. In addition, you gain a +10 bonus on Gamble (Per) tests."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Scrawny",
+   "page": 3,
+   "text": [
+    "Ratlings are only about half the size of human beings, making them harder to hit and easier to hide. Benefit: You gain the Scrawny trait, meaning that your movement is based on your Agility Bonus -1, you gain a +10 bonus to Concealment tests, and enemies attacking you suffer a -10 penalty. This also means that it can be difficult to use some items and weapons built for human use, at the GMs discretion."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Grudge-bearers",
+   "page": 5,
+   "text": [
+    "Squats rarely forget even the most minor slight against them, and the gravest wrongs done to them result in hatred and loathing. Few beings have done such terrible things to deserve such enmity, but two have – the Greenskins, and the Tyranids. For these two species, the Squats reserve their purest detestation.",
+    "Benefit: All Squats have the talents Hatred (Orks) and Hatred (Tyranids)."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Sturdy Form",
+   "page": 5,
+   "text": [
+    "The Squat body is a solid, stable form, able to support heavy weights without difficulty. Benefit: A Squat counts his Strength Bonus as twice its normal value for the purposes of lifting and carrying (see page 215 of the Dark Heresy rulebook)"
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Machine-savvy",
+   "page": 5,
+   "text": [
+    "Squat technology is quite advanced, often beyond anything the Adeptus Mechanicus can produce, and the Squats themselves do not treat it with the superstitious reverence common in the Imperium, but rather with a pragmatic and straightforward eye. All Squats are at familiar with a wide range of machines, and their irreverent understanding of them is often shocking to humans.",
+    "Benefit: Squats treat the Tech-Use (Int) Skill as an untrained Basic Skill."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Harrowing Past",
+   "page": 5,
+   "text": [
+    "The myriad Leagues and Strongholds of the Squats are destroyed, and not long ago. For most Squats, the destruction of their civilisation is still a recent and painful memory that haunts their nightmares.",
+    "Benefit: Squats start play with 2d10 Insanity Points and the Mental Disorder Horrific Nightmares (Minor)."
+   ],
+   "kind": "creature"
+  }
+ ]
+}

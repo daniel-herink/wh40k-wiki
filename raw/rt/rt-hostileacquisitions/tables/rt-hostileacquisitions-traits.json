@@ -1,0 +1,21 @@
+{
+ "slug": "rt-hostileacquisitions",
+ "traits": [
+  {
+   "name": "Cold Trader",
+   "page": 36,
+   "text": [
+    "The Cold Trade has many paths and each Broker must choose his own way in the trade. Some Brokers choose to deal with the xenos that populate the Expanse. These Brokers are often accepted amongst their xenos peers as welcome outsiders or even bonded brothers. This, of course, often leads the staunch members of the Inquisition to suspect, rightfully, that the Broker has allied himself to one of the myriad forces arrayed against the Imperium. Other Brokers actually work against the aliens whose artefacts they peddle. These men and women either raid the living civilisations or delve into the deserted ruins of the xenos of their particular interest. These members of the Cold Trade avoid much of the suspicion that comes from dealing directly with the xenos threat, but earn an enemy the equal of the Inquisition. When an Explorer acquires this Trait, he must choose one of two paths, to either deal directly with the xenos or to pillage their culture. If he chooses to deal with the xenos of his trade, he gains the Peer (Xenos) talent applicable to the xenos species he deals with. Unfortunately for the Explorer, if he chooses this path, his actions draw the gaze of the Ordo Xenos and he gains the Enemy (Inquisition) talent. If the Explorer chooses the path of the pillager, they gain the Enemy (Xenos) talent associated with their chosen alien prey. Brokers of this sort often find themselves involved in violence with their prey and as a result tend to live much more martial lives. If the Explorer chooses this path, he receives the Hatred talent applicable to his particular xenos."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Fearful Reputation",
+   "page": 42,
+   "text": [
+    "The Manhunter advances contains a single entry which cannot actually be purchased under normal circumstances—this advance grants the characters the Fear 1 Trait, and requires Skills and Talents which are not available through this advance scheme. This is entirely deliberate. For a character to gain such a terrifying reputation requires he be well-known and feared, and this is something that cannot be obtained solely through the expenditure of experience points. Even then, it should not be easily obtainable. Meeting the prerequisites for this advance should be something obtained through play, an accomplishment for the character, worked towards over time. It takes both a grand reputation and a considerable degree of personal presence to be able to make your enemies flee before you; they must know without doubt that the enemy they face is someone to be feared…and such a feat is not easily accomplished."
+   ],
+   "kind": "creature"
+  }
+ ]
+}

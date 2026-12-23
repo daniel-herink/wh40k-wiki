@@ -1,0 +1,21 @@
+{
+ "slug": "dh1-haarlock-s-legacy-03-dead-stars",
+ "traits": [
+  {
+   "name": "Improved Natural Weapons",
+   "page": 60,
+   "text": [
+    "This creature’s attacks are powerful enough to crush plasteel or punch through armour. The creature’s natural weapons no longer count as Primitive."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Shadow Shrouded",
+   "page": 65,
+   "text": [
+    "The shadows seem to gather around the character, even in broad daylight, and the black blood in his veins carries strange and potent healing properties. The character gains +10 to all Concealment and Silent Move Tests and regenerates 1 lost Wound per combat round while still alive."
+   ],
+   "kind": "creature"
+  }
+ ]
+}

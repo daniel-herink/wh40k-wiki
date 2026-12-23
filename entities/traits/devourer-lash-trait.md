@@ -1,0 +1,29 @@
+---
+title: "Devourer Lash"
+slug: devourer-lash-trait
+type: trait
+created: 2026-12-22
+updated: 2026-12-22
+lines: [bc]
+tags: [trait, daemon-engine-trait, line-bc]
+sources:
+  - "bc/bc-tome-of-decay p55"
+---
+
+# Devourer Lash
+
+Applies to: Daemon Engines.
+
+## Sources
+
+| Source | Page | Authority |
+|---|---|---|
+| BC Tome of Decay | 55 | official |
+
+## Rules text
+
+A long fleshy tail or tongue sprouts from the Daemon Engine. Infused with sense-shattering chemicals and ever-changing vibrations, the lash leaves its victims reeling with sensation.
+
+The Daemon Engine gains a weapon with the listed profile (see Table 2–10: Daemon Engine Weapons on page 55).
+
+_Source: BC Tome of Decay, p. 55_

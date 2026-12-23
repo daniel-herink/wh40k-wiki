@@ -1,0 +1,78 @@
+{
+ "slug": "rt-the-soul-reaver",
+ "traits": [
+  {
+   "name": "Keen Senses",
+   "page": 98,
+   "text": [
+    "The Eldar perceive and experience existence with an intensity and clarity beyond that of other creatures, and they can discern the tiniest details with little difficulty. Dark Eldar are accustomed to the perpetual gloom and hidden perils of the Dark City. All Dark Eldar characters begin with the Heightened Senses (Sight, Hearing) and Paranoia Talents and the Dark Sight Trait."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Matchless Grace",
+   "page": 98,
+   "text": [
+    "All Eldar are inhumanly quick, capable of astounding feats of agility; there are few things that are as swift of body and mind as an Eldar. All Dark Eldar characters begin with the Catfall and Sprint Talents and the Unnatural Agility (x2) Trait."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Non-Imperial",
+   "page": 98,
+   "text": [
+    "This character was not raised amongst humans, and knows little about the culture and history of the Imperium. The laws, traditions, religion, and superstitions of mankind are unfamiliar and alien to characters with this Trait. The character suffers a –10 penalty on all Common Lore, Forbidden Lore, and Scholastic Lore Tests relating to the Imperium of Man."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Soul s Nemesis",
+   "page": 98,
+   "text": [
+    "Slaanesh is the bane and doom of the Eldar. Known to the Eldar as She Who Thirsts, this Chaos God is their greatest enemy and the greatest terror the universe holds for all Eldar. To the Dark Eldar, She Who Thirsts is the constant leech upon their souls. Because of Slaanesh, sensation, most especially the suffering of others, tantalises the Dark Eldar, but never truly fills their hollowed spirits. Compared to the threat of oblivion and the horrors their own souls have created, little holds any dread for the Dark Eldar; the destruction of their souls in the maw of the deity they created is a greater peril than any mortal danger. Dark Eldar begin play with the Jaded and Dark Soul Talents."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "She Who Thirsts",
+   "page": 99,
+   "text": [
+    "While the Eldar understand the threat of all the Chaos Gods as being dire, no single entity poses a greater threat to Eldar existence than Slaanesh. With the Dark Eldar, this manifests itself as a leeching of their spirit, a perpetual drain upon their fundamental essence that cannot be stopped, only delayed. Dark Eldar gain Corruption Points as normal, but do not gain mutations or malignancies; instead, a failed Malignancy Test adds +1 to the number of Pain Tokens the character requires in order to gain an additional Fate Point. This is accompanied by a greater appearance of age and greater frailty when not able to feed—for every failed Malignancy Test, a Dark Eldar Explorer nominates a single Characteristic other than Willpower or a Characteristic that he has nominated in this way before. At the end of any session in which the Dark Eldar character did not gain at least one Pain Token, he suffers 1d5 Willpower Damage, plus 1d5 Damage to any other Characteristics that he has chosen from failed Malignancy Tests. This Damage does not begin to heal until the character has gained at least one Pain Token in a subsequent session."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Depraved Psyche",
+   "page": 99,
+   "text": [
+    "Unlike Corruption, Insanity is of no concern to the Dark Eldar. The concepts of sanity and insanity are no longer a consideration for these twisted xenos. For them, the indulgence of desires and the unnatural hunger within their souls are primary concerns. Dark Eldar characters do not gain Insanity Points—their outlook on existence and their normal behaviour are already completely beyond the realms of what a human would consider sane."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Speak Not Unto the Alien",
+   "page": 99,
+   "text": [
+    "This creature is a member of an alien species that is viewed with a mixture of fear and loathing by those of other species, and different enough in form and thought as to make any kind of social interaction a greater challenge. This creature suffers a –20 penalty on all Fellowship-based Tests when dealing with humans, and imposes the same penalty on humans. These penalties do not apply when dealing with individuals who have become familiar with him. Finally, the presence of any xenos aboard a human vessel is unsettling for the crew. The continued presence of one or more xenos player characters aboard a ship reduces its Morale by 2. Furthermore, because of their dark reputation, if a Dark Eldar character inflicts suffering on the crew of a vessel to gain Pain Tokens (or for any other reason unjustifiable in the eyes of the crew), the ship’s Morale is reduced by 1 for each incident."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Power Through Pain",
+   "page": 99,
+   "text": [
+    "To stave off the slow dwindling of their own withered souls, the Dark Eldar must sup upon the tormented essence of others, devouring their pain and suffering to invigorate the body and renew the spirit. When glutted upon the suffering of others, Dark Eldar are almost unstoppable, gaining supernatural might and becoming heedless of peril. A Dark Eldar character gains a single Pain Token whenever one or more living creatures (in other words, things that are not machines, daemonic, or otherwise “non-living”) within a number of metres equal to his Perception Bonus are killed, Stunned, suffer non-lethal Critical Damage, suffer Blood Loss, fail a Fear or Pinning Test, or are otherwise subjected to excruciating pain (gaining a single Pain Token after a set",
+    "amount of time, depending on the nature and intensity of the pain, at the GM’s discretion). Each time a Dark Eldar character accumulates eight Pain Tokens, he immediately expends them to gain a single temporary Fate Point, which may be spent as normal and vanishes at the end of the session if it goes unused. A Fate Point gained from accumulated Pain Tokens cannot be “burnt.” A character may not gain more than one Pain Token from any Action or non-Action event (such as the effects of the Crippling, Flame, or Toxic Weapon Qualities, or environmental effects) except as noted by certain Vile Pleasures and Talents. For example, non-lethal Critical Damage that also Stuns a creature only grants a single Pain Token, and even a Multiple Attacks Action or thrown grenade that harms several enemies simultaneously (or the same foe repeatedly) only yields a single Pain Token for the Action. At the end of any session in which a Dark Eldar character did not gain at least one Pain Token, he suffers 1d5 Willpower Damage (in addition to any other Characteristic Damage from Malignancies as described above in An Alien Mind), which does not begin to heal in subsequent sessions until he gains at least one Pain Token."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Altered Physique",
+   "page": 127,
+   "text": [
+    "The creature’s anatomy and biochemical composition have been so radically altered that they may only superficially resemble their original species. The creature’s toughened, scarred flesh—known as gnarlskin—grants it Natural Armour 2 (or a +2 to any existing Natural Armour), and the creature cannot be harmed by diseases, poisons, or toxic effects. Furthermore, if the creature also has the Power Through Pain Trait, then it automatically regains 1d5 lost Wounds every time it gains a Pain Token. Finally, no creature with Altered Physique can benefit from Dark Eldar combat drugs."
+   ],
+   "kind": "creature"
+  }
+ ]
+}

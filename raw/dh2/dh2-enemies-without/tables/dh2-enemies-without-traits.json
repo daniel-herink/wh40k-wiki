@@ -1,0 +1,32 @@
+{
+ "slug": "dh2-enemies-without",
+ "traits": [
+  {
+   "name": "Eater of the Dead",
+   "page": 104,
+   "text": [
+    "Kroot metabolism is highly advanced and allows them to recover from even the most serious of injuries—as long as they are able to satisfy their voracious appetites with copious amounts of meat. To represent this, once per encounter as a Full Action, this creature may devour a large quantity of raw flesh (such as that of a corpse) to remove 1d10 damage (removing Critical damage first)."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Hyperactive Nymune Organ",
+   "page": 104,
+   "text": [
+    "The Kroot’s nymune organs are hyperactive, storing vast amounts of energy. The Kroot’s metabolism is thus sped up, improving his raw muscle speed, reflexes, and reactions. Once per round, a creature with this trait can suffer one level of Fatigue to make an additional Reaction."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Kroot Leap",
+   "page": 104,
+   "text": [
+    "Kroot are skilled at making long jumps from tree to tree, an ability that is also useful in combat. When making a Charge action, the Kroot can ignore obstacles between him and his",
+    "target by making a Running Vertical Jump (see page 247",
+    "of the Dark Heresy Core Rulebook), so there is",
+    "enough room to land next to the target."
+   ],
+   "kind": "creature"
+  }
+ ]
+}

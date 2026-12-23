@@ -1,0 +1,133 @@
+{
+ "slug": "bc-tome-of-blood",
+ "traits": [
+  {
+   "name": "Jetbike (X)",
+   "page": 49,
+   "text": [
+    "These bikes speed through the air, ignoring ground terrain and granting the rider the Hoverer (X) Trait. Riders use the Operate (Aeronautica) Skill for Riding Tests. If the jetbike is destroyed, those aboard take 2d10+10 Impact Damage if they fail the Agility Test from the especially violent crash."
+   ],
+   "kind": "mount"
+  },
+  {
+   "name": "Integral Weapon",
+   "page": 49,
+   "text": [
+    "The bike has guns built into the chassis which always count as Braced, such that the rider can fire them whilst driving as a Half Action. These can only be fired directly ahead and riders do not need specific training to fire these weapons as it is assumed that his riding expertise covers weapon use as well."
+   ],
+   "kind": "mount"
+  },
+  {
+   "name": "Legion",
+   "page": 49,
+   "text": [
+    "This mount is not built for human Heretics and only Chaos Space Marines have both the size, strength, and skill for its operation."
+   ],
+   "kind": "mount"
+  },
+  {
+   "name": "Reinforced",
+   "page": 49,
+   "text": [
+    "This mount ignores the first point of Damage it takes in an attack. Chaos Space Marines cannot ride mounts that lack this Trait."
+   ],
+   "kind": "mount"
+  },
+  {
+   "name": "Mutant",
+   "page": 49,
+   "text": [
+    "The beast is a foul mutant, unique in appearance. The GM assigns it one Trait from pages 139-144 of the Black Crusade Core Rulebook, plus one mutation from Table 9–1 Gifts of the Gods on page 291 of the Black Crusade Core Rulebook."
+   ],
+   "kind": "mount"
+  },
+  {
+   "name": "Sidecar (X)",
+   "page": 49,
+   "text": [
+    "The bike may take a sidecar, which if taken adds X to the bike’s Structural Integrity. The rider’s Initiative roll is also used for the passengers (who act immediately after the rider). Passengers can take Full Actions even if the mount moved, including to fire either personal or pintle mounted weapons (the latter have a 360 degree fire arc except where blocked from the mount or rider, and count as Braced). Sidecars decrease manoeuvrability, and all Riding Tests suffer a –10 penalty."
+   ],
+   "kind": "mount"
+  },
+  {
+   "name": "Terrain Master",
+   "page": 49,
+   "text": [
+    "This Trait grants the rider +10 to Tests for movement in poor terrain."
+   ],
+   "kind": "mount"
+  },
+  {
+   "name": "Unruly",
+   "page": 49,
+   "text": [
+    "Whenever this mount suffers Wounds or loss of Structural Integrity in combat, its rider must make a Challenging (+0) Riding Test or be thrown, suffering 1d10 Impact Damage that ignores Armour. Once it has unseated its rider, the mount flees or tries to repay the harm that it suffered in the most violent way possible, depending on its personality."
+   ],
+   "kind": "mount"
+  },
+  {
+   "name": "Blood-Soaked Tide (Horde)",
+   "page": 71,
+   "text": [
+    "Whether due to fanatical devotion to the Dark Gods or massive doses of combat drugs, this Horde teeters on the brink of madness. These bloodthirsty creatures thrive on the slaughter of battle, and are as unpredictable as they are ferocious. When the Horde fails a Willpower Test to avoid being broken, or would have broken automatically (see Breaking a Horde on page 350 of the Black Crusade Core Rulebook), it does not brake, but instead gains the Fearless and Frenzy Talents."
+   ],
+   "kind": "horde"
+  },
+  {
+   "name": "Disciplined (Horde)",
+   "page": 71,
+   "text": [
+    "The Horde is comprised of hardened and well-trained individuals willing to stand their ground even in the face of overwhelming resistance and despite sustaining terrible casualties. A Horde with this Trait does not suffer the usual –10 penalty to Willpower Tests to resist breaking if it is below one half of its starting Magnitude. In addition, the Horde does not automatically break once below one quarter of its initial Magnitude."
+   ],
+   "kind": "horde"
+  },
+  {
+   "name": "Exemplary Execution (Horde)",
+   "page": 71,
+   "text": [
+    "Some Hordes have learned to fear their leaders more than their enemies. If a Horde with this Trait is accompanied by a leader to provide suitable “inspiration,” such as an Imperial Commissar or ruthless Chaos magus, once per Round it may reduce its Magnitude by 1 in order to re-roll a failed Willpower Test."
+   ],
+   "kind": "horde"
+  },
+  {
+   "name": "Fanatical Devotion (Horde)",
+   "page": 71,
+   "text": [
+    "For many of the followers of Chaos, particularly the adherents of Khorne, devotion can only be measured in blood and skulls, their own or those of their enemies. The more casualties a Horde with this Trait suffers, the more enraged and frenzied it becomes, fighting more savagely and recklessly to inflict as much carnage as possible before being defeated. The Horde gains the Fearless Talent, if it does not already have it. In addition, for every 10 Magnitude the Horde loses, it gains an extra Melee Attack and deals an additional +2 to Damage with its Melee Attacks, to a maximum of 3 extra attacks and +6 Damage. These attacks are in addition to any for multiple weapons or limbs, and can benefit from Swift Attack or Lightning Attack."
+   ],
+   "kind": "horde"
+  },
+  {
+   "name": "Fighting Withdrawal (Horde)",
+   "page": 71,
+   "text": [
+    "When broken, the Horde does not simply flee, but makes a well-ordered, fighting withdrawal. When the Horde breaks, it does not flee at its Run movement rate, but at any movement rate the GM determines suits the battle. The horde may continue to make Ranged Attacks as it falls back."
+   ],
+   "kind": "horde"
+  },
+  {
+   "name": "Eaters of the Dead",
+   "page": 79,
+   "text": [
+    "A Kroot who devours a fresh corpse gains a number of bonus Wounds equal to the unmodified Toughness Bonus that the corpse possessed when it was alive. These bonus Wounds cannot exceed the Kroot’s own Toughness Bonus and remain for a number of hours equal to the Kroot’s Toughness Bonus or until they are lost, whichever comes first. Damage from any successful attack is applied to these bonus Wounds first before application to the Kroot’s normal Wounds. A Kroot can only receive bonus Wounds from one consumed corpse at a time."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Asphodel Fieldcraft",
+   "page": 79,
+   "text": [
+    "These Kroot gain a +10 bonus to Stealth Tests, and may make them as a Free Action even when being observed. They also treat forests, jungles, and similar environments as open terrain."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Daemon Engine (X)",
+   "page": 116,
+   "text": [
+    "The creature is a hybrid of Daemon and machine, fusing technology and sorcery in a way that is seamless and horrifying. The visual impact of these entities strikes fear into friend and foe alike and provides it additional protection against standard armaments. The Daemon Engine has the combined effects of From Beyond and The Stuff of Nightmares and is therefore immune to Fear, Pinning, Stunning, Insanity, Poison, and Disease. Psychic powers that affect the mind cannot control the Engine as it is bound to the sorcerous runes holding the construct together. In addition, Daemon Engines gain a Toughness bonus equal to the number in parentheses, which like the Daemonic Trait, can be negated by force weapons, holy/sanctified weapons, or direct damage psychic powers. Runes of the Blood God: Khorne abhors the guile and trickery of psykers and their ilk, deeming it unworthy of the field of battle. As such, any Daemon Engine bound to the service of Khorne can have engraved or painted runes of protection and warding from the psychic predations of such cowards. Any psychic power used directly on the engine causes the wielding psyker to roll on Table 6–3: Perils of the Warp on page 211 of the Black Crusade Core Rulebook with a +30 to the die roll. In addition, they also reduce the damage from any direct damage from psychic abilities by 1d10 points. Runes of the Blood God does not protect against Faith Powers used against the engine. Bellow of Khorne: A guttural roar emanates from the engine like a primordial carnivore. The deep subsonic sound waves trigger the inherent fear response in all living things. For a Full Action, all living creatures within 100m of the front arc of the engine must take an immediate Fear test counting the Engine as one rank higher than its base rating. Any target failing this test is Pinned for d5 turns. Aortic Rage: Khornate Daemon Engines are attracted to the scent and spillage of blood. If blood has already been spilled within 100m of the engine, the engine must pass a Difficult (–10) Willpower Test or it will move to engage the closest bleeding target using full moves and Berserk Charge (if it has the Talent)."
+   ],
+   "kind": "daemon engine"
+  }
+ ]
+}

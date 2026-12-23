@@ -1,0 +1,125 @@
+{
+ "slug": "rt-the-navis-primer",
+ "traits": [
+  {
+   "name": "‘Ard",
+   "page": 53,
+   "text": [
+    "Orks are extremely resilient, their bodies capable of withstanding and surviving injury that would kill humans, and recovering swiftly enough from even the most grievous wounds to get back into the fight within days. Orks gain the Unnatural Toughness (x2)",
+    "and Sturdy Traits, and the Iron Jaw and True Grit Talents. Additionally, all Medicae Tests to treat the injuries of an Ork gain a +20 bonus, due to the Ork’s robust physiology."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Made Fer Fightin’",
+   "page": 53,
+   "text": [
+    "Battle is natural to the Orks and many of the basic abilities needed to wage war are a part of them from birth. Orks gain the Brutal Charge Trait and the Furious Assault and Xenos Weapon Training (Ork) Talents."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Make It Work",
+   "page": 53,
+   "text": [
+    "For reasons still baffling to the Imperium, Orks seem to be able to make their own technology function when by all rights it shouldn’t. Any Ork weapon with the Unreliable Quality is not considered to be Unreliable when wielded by an Ork."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Might Makes Right",
+   "page": 53,
+   "text": [
+    "Amongst Orks, size and authority are synonymous. When dealing with other Greenskins (Gretchin, Snotlings, other Orks), an Ork may use the Intimidate Skill to perform all the normal functions of the Command Skill, affecting a number of subordinate Greenskins equal to his Strength Bonus. When dealing with non-Greenskins, the Ork does not get this bonus."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Mob Rule",
+   "page": 54,
+   "text": [
+    "Orks grow in confidence and brutality in the presence of their own kind, their enthusiasm for violence heightened by every other Ork nearby. For each friendly Ork within 10m, the Ork receives a +10 bonus to Tests to resist the effects of Fear and Pinning."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Mastermind",
+   "page": 74,
+   "text": [
+    "Implanted with a Stryxis psy-motivator at the base of his cerebellum, this character can control specifically fitted servitors as though they were extensions of his own body. When actively controlled, the servitors use the Explorer’s WS and BS and can perform more complicated actions that might otherwise be beyond their normal mental capabilities (a battle servitor could open a door or a drone could pick up a delicate object without breaking it, for instance). The Explorer can control one servitor for each time this Talent is taken, but is limited to controlling one servitor for every 10 points of his Intelligence Characteristic (rounded up), up to a maximum of 5 servitors. For instance, a character with an Intelligence of 36 could only ever control 3 servitors at once, even if he takes this Talent a fourth time. The range of control extends 20m x the character’s Willpower Bonus (so a character with WP 23 could control his servitors up to 40m away); if the servitor goes beyond the maximum control range or the psychic link is broken (such as by the presence of an Untouchable), the servitor reverts to its normal routines. Only servitors that have been fitted with Colchite implants attuned to the character can be thus controlled. While actively controlling one or more servitors, the character must concentrate intently and can only take a Half Action on each of his Turns. If the character stops concentrating or his concentration is broken, the servitors merely resume their normal routine and follow the last instructions given to them."
+   ],
+   "kind": "creature",
+   "prerequisites": "Int 30, WP 30, Implanted Colchite Device"
+  },
+  {
+   "name": "Unfaltering Redemption",
+   "page": 76,
+   "text": [
+    "The Explorer’s faith in the Emperor allows him to stand confident that the witch will never escape judgement nor redemption, even in the face of overwhelming odds. When the Explorer spends a Fate Point to re-roll a Weapon Skill, Ballistic Skill, or Opposed Willpower Test against a psyker, he adds a bonus equal to his Willpower Bonus multiplied by five (to a maximum of +30) to the result of the re-roll."
+   ],
+   "kind": "creature",
+   "prerequisites": "WP 30"
+  },
+  {
+   "name": "Eternal Vigilance",
+   "page": 76,
+   "text": [
+    "The Explorer’s is well aware that his vigil never ends, and remains ready to smite those who stray from the Emperor’s light at all times. Once per game session, an Explorer with this Talent may nominate another single character within line of sight as the target of his vigil. He may only have one such character targeted this way at a time. Once per Encounter, he may make a Standard Attack Action against the target of his vigil as a Reaction. He gains the benefits of a Full Action Aim Action for this attack (see page 238 of the ROGUE TRADER Core Rulebook)."
+   ],
+   "kind": "creature",
+   "prerequisites": "Per 35, Paranoia"
+  },
+  {
+   "name": "Mindlinked",
+   "page": 80,
+   "text": [
+    "When a Warder and his charge undergo the Ritual of Psylakis, each ones’ mind is forever psychically linked to that of the other. While not a direct telepathic link allowing complex verbal communication, the Warder and his charge are constantly aware of the other’s presence, and any strong emotions the other feels. The Warder unerringly knows the location of the psyker in his care if they are within 1km x the Warder’s Perception Bonus of one another, and he can sense his charge’s presence and general, relative position up to 1,000 km away. Additionally, when a Psychic Technique is used against the protected psyker, add the sum of the Warder’s Willpower Bonus and Perception Bonus to the result of the psyker’s Opposed Tests; the Warder may also add the sum of the protected psyker’s Willpower and Perception Bonuses to Opposed Tests to resist psychic attacks directed at him. If the telepathic link between the Warder and his charge is unexpectedly broken (such as by death or the presence of an Untouchable) both must pass a Challenging (+0) Willpower Test or immediately suffer 1d5 Fatigue. If one or the other dies, the survivor suffers 1d10 Insanity Points from the backlash; if one dies violently, the survivor suffers 2d10 Insanity points instead."
+   ],
+   "kind": "creature",
+   "prerequisites": "Ag 40, Per 35"
+  },
+  {
+   "name": "Accursed",
+   "page": 84,
+   "text": [
+    "Beings that are afflicted with this malediction draw much unwelcome interest from the powers of the Warp, but through harsh experience, some learn to turn these attentions elsewhere. Whenever a being with this Trait uses a Psychic Technique at the Push level, he may add an additional 1 to his Psy Rating and an additional +10 to any rolls he must make on Table 6–3: Psychic Phenomena and Table 6–4: Perils of the Warp (see pages 161-162 in the ROGUE TRADER Core Rulebook). However, whenever he suffers the effects of a roll on Table 6–3: Psychic Phenomena) or Table 6–4: Perils of the Warp, he may attempt an Ordinary (+10) Willpower Test with a –5 penalty per point of Psy Rating he used for the Focus Power Test. If he succeeds, he does not suffer the effects of the result, instead inflicting the result upon another target of his choosing within Psy Rating x 5 metres (if the result affects an area, then the area is centred on his target instead of himself). If there are no eligible targets within that range, or if he fails in his attempt to shunt the Warp’s malice aside, the Explorer suffers the effects as normal."
+   ],
+   "kind": "creature",
+   "prerequisites": "Must possess a Psy Rating"
+  },
+  {
+   "name": "Whispers Unheard",
+   "page": 85,
+   "text": [
+    "The Warp flows and echoes in the mind of this Explorer, and sometimes thoughts, feelings, and fears wash up on the shores of his psyche. As a Half Action, the Explorer may make an Intelligence Test to attempt to access these stranded, tattered memories. If he passes the Test and his roll is also lower than or equal to his total Insanity Points, he gains the following benefits and consequences until the end of his next Turn: he may treat any Skill based on Intelligence as a Basic Skill, adds a bonus equal to his half of his Insanity Points (rounded up) to any Intelligence-based Tests he makes, and gains 1d5–2 (to a minimum of 0) Insanity Points for each successful Intelligence-based Test he makes during that time."
+   ],
+   "kind": "creature",
+   "prerequisites": "15+ Insanity Points"
+  },
+  {
+   "name": "Untouchable (X)",
+   "page": 86,
+   "text": [
+    "Untouchables have no presence in the warp and inhibit psychic energy in the immediate area. This Trait has different levels of effect. The number in parentheses indicates the Untouchable’s level of power. Psychic Invulnerability: An Untouchable is completely immune to Psychic Powers and Psychic energy and effects directed against them (as well as special abilities used by creatures with the Daemonic Trait, the Warp Weapon Quality, possession, sorcery, Corruption Points from warp shock, and so forth). Untouchables cannot be detected by means of Psyniscience and similar abilities. Powers of this type directed at an Untouchable, even if successfully manifested, simply fail. If an Untouchable is caught in the effect of a Psychic Power, Psychic Phenomena, or Perils of the Warp over a wide area, it simply fails to affect him, although it may affect other people normally, subject to the Psychic Disruption effect, below. Psychic Disruption: All Psychic Powers manifested within a radius equal to the Untouchable’s Willpower Bonus in metres reduce their effective Psy Rating by the level of the Untouchable Trait (X). Additionally, creatures subject to Warp Instability suffer double Damage from its effects while in this area. Note: It may still be possible to indirectly affect an Untouchable with a Psychic Power—for example, a boulder telekinetically dropped from a great height on an Untouchable can still flatten him. The exact effects of indirect powers and the interpretation of what the Untouchable’s ability is able to affect is left to the discretion of the GM."
+   ],
+   "kind": "creature",
+   "prerequisites": "Character Creation Only, Must Not Possess a Psy Rating"
+  },
+  {
+   "name": "Eldritch Mastery",
+   "page": 122,
+   "text": [
+    "The Eldar are a race with immense psychic potential, and the finesse and subtlety with which they can manipulate the Warp surpasses believability and comprehension. Those who tread the harsh, ascetic Path of the Seer often do so for untold aeons, slowly but surely unlocking the secrets of each technique and mastering it to a degree impossible in short human lives. However, the Eldar do not rely on these slow and steady methods simply for tradition’s sake, or because their life-spans permit it; the maw of Slaanesh, the Doom of the Eldar, ever gapes open before them, and those who devote themselves to psychic Talents must be most careful of all, for She Who Thirsts can never truly be slaked nor definitively avoided. Consequently, Eldar psykers use psychic powers in a somewhat different—and usually much more guarded—way than reckless Renegade Psykers or even than cautious Astropaths. When making a Focus Power Test, an Eldar psyker chooses to use the Fettered, Unfettered, or Push level for the Test: sFettered: The psyker counts his Psy Rating as half of its normal value (rounded up) for the technique, but automatically succeeds on the Focus Power Test (he need not roll), and is considered to have scored a number of Degrees of Success on the Test equal to his Psy Rating minus 1d5 (to a minimum of 0). sUnfettered: The psyker uses his full Psy Rating for the technique. If he rolls doubles or fails his Focus Power Test, he must roll on Table 6–3: Psychic Phenomena (see page 160 of the ROGUE TRADER Core Rulebook). sPush: The psyker uses his full Psy Rating plus a number of his choice up to 4. If he rolls doubles or fails his Focus Power Test, he must roll on Table 6–4: Perils of the Warp (see page 161 of the ROGUE TRADER Core Rulebook), adding +15 per point by which he increased his Psy Rating when he decided to Push."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Resonator Implants",
+   "page": 136,
+   "text": [
+    "Rak’Gol Techno-Shamans seek out the technology left behind by long-extinct species and implant these often horrifying artefacts into their bodies. Imperial scholars have no insight into why they seek out the cursed machines of the Yu’Vath and other dead empires, and most scholars of the Koronus Expanse deny that these monstrosities even exist. The implants grant their bearers certain supernatural abilities akin to psychic powers, even if the bearer’s species does not otherwise display such potential. Creatures with Resonator Implants use the rules for Renegade Psykers (see page 157 of the ROGUE TRADER Core Rulebook)."
+   ],
+   "kind": "creature"
+  }
+ ]
+}

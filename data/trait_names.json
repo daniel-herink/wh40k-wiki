@@ -1,0 +1,221 @@
+{
+ "_comment": "Traits printed outside the trait chapters (RANGES in extract_traits.py): slug -> page -> names, separated by |. extract_traits.py stops if one is not found.",
+ "bc-binding-contacts": {
+  "17": "Instinctive Behaviour|Shadow in the Warp|Synapse Creature|Tyranid"
+ },
+ "bc-tome-of-blood": {
+  "49": "Jetbike (X)|Integral Weapon|Legion|Reinforced|Mutant|Sidecar (X)|Terrain Master|Unruly",
+  "71": "Blood-Soaked Tide (Horde)|Disciplined (Horde)|Exemplary Execution (Horde)|Fanatical Devotion (Horde)|Fighting Withdrawal (Horde)",
+  "79": "Eaters of the Dead|Asphodel Fieldcraft",
+  "116": "Daemon Engine (X)"
+ },
+ "bc-tome-of-decay": {
+  "52": "Daemonforge|Daemon Engine (X)"
+ },
+ "bc-tome-of-excess": {
+  "46": "Bred for War|Daemonic|Disloyal|Indifferent|Loyal|Mutated|Skittish|Sumpter|Terrain Master|Unruly|Wiry",
+  "50": "Fanatic|Monodevotant|Mutant (X)",
+  "87": "Daemon Engine (X)|Daemonforge|Sensory Overload|Soporific Musk|Whispers of Delusion"
+ },
+ "bc-tome-of-fate": {
+  "27": "The Quick and the Dead",
+  "82": "Daemon Engine (X)"
+ },
+ "dh1-core-rulebook": {
+  "27": "Sanctioned Psyker",
+  "28": "Mechanicus Implants"
+ },
+ "dh1-ascension": {
+  "197": "Improved Natural Weapons|Undying"
+ },
+ "dh1-book-of-judgement": {
+  "52": "Blank Slate"
+ },
+ "dh1-creatures-anathema": {
+  "5": "Improved Natural Weapons"
+ },
+ "dh1-disciples-of-the-dark-gods": {
+  "29": "Untouchable",
+  "96": "Cryptos Possession",
+  "102": "Resurrection"
+ },
+ "dh1-the-inquisitor-s-handbook": {
+  "32": "The Bloody Edge",
+  "36": "Unreadable Mind",
+  "62": "Feared and Loathed",
+  "74": "Knave of Pistols",
+  "90": "True Believer",
+  "91": "Nascent Power"
+ },
+ "dh1-the-lathe-worlds": {
+  "36": "Rigor Mentis",
+  "38": "Outside Looking In",
+  "41": "Heart of Steel|Skin of Iron",
+  "45": "Excommunicate Mechanicum",
+  "47": "Fabricated Flesh",
+  "50": "Genetic Pantropy|Labourer Build",
+  "100": "Improved Natural Weapons"
+ },
+ "dh1-the-lost-dataslate-the-lathe-worlds-companion": {
+  "4": "Fit for Purpose|Stranger to the Aquila"
+ },
+ "dh1-the-radical-s-handbook": {
+  "60": "Sin Scarred"
+ },
+ "dh1-humanity-s-shield-5-6-17": {
+  "23": "Non-Imperial|Not Quite Human",
+  "24": "Claustrophobic|Clumsy",
+  "27": "They Were The Most...Human"
+ },
+ "dh1-haarlock-s-legacy-01-tattered-fates": {
+  "65": "Goaded|Improved Natural Weapons"
+ },
+ "dh1-haarlock-s-legacy-02-damned-cities": {
+  "60": "Improved Natural Weapons"
+ },
+ "dh1-haarlock-s-legacy-03-dead-stars": {
+  "60": "Improved Natural Weapons",
+  "65": "Shadow Shrouded"
+ },
+ "dh2-core-rulebook": {
+  "416": "Nauseating"
+ },
+ "dh2-enemies-beyond": {
+  "106": "Berserk Charge|Blood for the Blood God",
+  "112": "Blessing of Tzeentch",
+  "118": "Nauseating",
+  "122": "Soporific Musk"
+ },
+ "dh2-enemies-without": {
+  "104": "Eater of the Dead|Hyperactive Nymune Organ|Kroot Leap"
+ },
+ "dw-arkoflostsouls": {
+  "120": "Might Makes Right|Make It Work|Mob Rule|Waaagh!"
+ },
+ "dw-finalsanction": {
+  "16": "Disciplined (Horde)|Overwhelming (Horde)"
+ },
+ "dw-risingtempest": {
+  "120": "Eaters of the Dead|Fieldcraft|Hyper-active Nymune Organ|Stalker"
+ },
+ "dw-jerichoreach": {
+  "238": "Relentless|Rampage"
+ },
+ "dw-markofthexenos": {
+  "21": "Eaters of the Dead|Fieldcraft|Kroot Physiology|Hyperactive Nymune Organ",
+  "22": "Kroot Leap|Instinctual Understanding|Shamanic Powers|Ancestral Blessing|Blood of the Stalker|Prophetic Dreams",
+  "62": "Might Makes Right|Make It Work|Mob Rule|Waaagh!",
+  "121": "The Protection of Chaos",
+  "135": "Focused Fire|Reform|Rally|Tactical Formation|Volley Fire",
+  "136": "Reckless Charge|Mass Assault|Dirty Fighters|Wild Fire|Rampage",
+  "137": "Psychic Shadow|Group Mind|Fanatical Devotion|Relentless|Spawn"
+ },
+ "dw-outerreach": {
+  "120": "Necron|Reanimation Protocols"
+ },
+ "dw-ritesofbattle": {
+  "113": "Weight of Years|Engine of War"
+ },
+ "ow-final-testament": {
+  "145": "Flya"
+ },
+ "ow-no-surrender": {
+  "140": "Daemon Engine"
+ },
+ "ow-salvaging-solace": {
+  "16": "Instinctive Behaviour|Shadow in the Warp|Synapse Creature|Tyranid"
+ },
+ "ow-core-rulebook": {
+  "365": "Make It Work|Might Makes Right|Mob Rule",
+  "92": "But It Dark In Dere!|Clumsy"
+ },
+ "ow-enemies-of-the-imperium": {
+  "99": "Eater of the Dead|Hyperactive Nymune Organ|Kroot Leap",
+  "126": "The Overseer Trait"
+ },
+ "ow-hammer-of-the-emperor": {
+  "138": "Bred for War|Enduring|Irritable|Loyal|Paralytic Venom|Placid|Skittish|Terrain Master|Wiry"
+ },
+ "ow-shield-of-humanity": {
+  "136": "Anti-Air (Rudimentary)|Anti-Air (Advanced)|Sentry"
+ },
+ "rt-shedding-light": {
+  "20": "Swarm"
+ },
+ "rt-the-soul-reaver": {
+  "98": "Keen Senses|Matchless Grace|Non-Imperial|Soul s Nemesis",
+  "99": "She Who Thirsts|Depraved Psyche|Speak Not Unto the Alien|Power Through Pain",
+  "127": "Altered Physique"
+ },
+ "rt-twilight-crusade": {
+  "110": "Daemon Engine (X)|Daemonforge",
+  "112": "Exemplar of Unity|For The Greater Good!|Tau Technology"
+ },
+ "rt-warpstorm-1-the-frozen-reaches": {
+  "62": "Mob Rule|Might Makes Right"
+ },
+ "rt-the-dark-kin-soul-reaver-companion": {
+  "11": "Tormented Physique"
+ },
+ "rt-the-navis-primer": {
+  "53": "‘Ard|Made Fer Fightin’|Make It Work|Might Makes Right",
+  "54": "Mob Rule",
+  "74": "Mastermind",
+  "76": "Unfaltering Redemption|Eternal Vigilance",
+  "80": "Mindlinked",
+  "84": "Accursed",
+  "85": "Whispers Unheard",
+  "86": "Untouchable (X)",
+  "122": "Eldritch Mastery",
+  "136": "Resonator Implants"
+ },
+ "rt-faithandcoin": {
+  "143": "Swarm"
+ },
+ "rt-hostileacquisitions": {
+  "36": "Cold Trader",
+  "42": "Fearful Reputation"
+ },
+ "rt-intothestorm": {
+  "47": "Non-Imperial|Speak Not Unto the Alien",
+  "50": "Eaters of the Dead|Fieldcraft|Kroot Beak|Kroot Physiology",
+  "85": "Lostok Augmentation",
+  "88": "Instinctual Understanding|Shamanic Powers",
+  "105": "Writ of Authority",
+  "106": "Unholy Insight",
+  "107": "Binary Cortex",
+  "109": "Sanctioned Xenos"
+ },
+ "rt-taucharacterguide": {
+  "11": "For The Greater Good!|Non-Imperial|Speak Not Unto the Alien"
+ },
+ "rt-thekoronusbestiary": {
+  "5": "Improved Natural Weapons",
+  "57": "Wraithsight",
+  "71": "Make It Work|Might Makes Right|Mob Rule",
+  "102": "Stryxis Slave Conditioning"
+ },
+ "rt-fear-and-loathing-1-5-2": {
+  "26": "Keen Senses|Matchless Grace|Ancient Doom",
+  "35": "Necrodermis Shell|Severed from the Fates|Necron|Undying",
+  "68": "Eldritch Mastery",
+  "69": "Secrets of the Seers"
+ },
+ "rt-the-fringe-is-yours": {
+  "5": "Non-Imperial|Speak Not Unto the Alien",
+  "8": "Keen Senses|Matchless Grace|Unencumbered Performance",
+  "18": "Cold Blooded|Scaly Skin|Aquatic",
+  "25": "Contemplations",
+  "76": "Tinboy Brute",
+  "105": "Knight Apparent|Knight Questoris|Knight Seneschal",
+  "117": "Cybernetic Resilience|Programmed Behavior|Reactor Blast"
+ },
+ "bc-core-rulebook": {
+  "142": "From Beyond"
+ },
+ "dh1-something-other-than-human": {
+  "2": "Claustrophobic|Uneducated|Densely Built|Natural Survivor|Hulking",
+  "3": "Larcenous|Scrawny",
+  "5": "Grudge-bearers|Sturdy Form|Machine-savvy|Harrowing Past"
+ }
+}

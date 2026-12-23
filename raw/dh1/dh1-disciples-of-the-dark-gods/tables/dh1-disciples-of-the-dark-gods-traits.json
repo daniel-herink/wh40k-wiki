@@ -1,0 +1,36 @@
+{
+ "slug": "dh1-disciples-of-the-dark-gods",
+ "traits": [
+  {
+   "name": "Untouchable",
+   "page": 29,
+   "text": [
+    "Untouchables are extraordinarily rare individuals who cast no shadow in the warp. Their mere presence acts to inhibit and disrupt psychic energy to such an extent that even humans with no psychic ability whatsoever grow uncomfortable and fractious around them. There are different levels of this force, just like Psychic Powers, and the Trait represented here indicates perhaps the most “common” level of this ability—or, as some would call it, curse. As can be imagined, the Inquisition has many uses for such singular individuals in its wars against the witch and the daemon, but by the same token, so do some cults and nefarious groups! Psychic Invulnerability: An Untouchable is completely immune to Psychic Powers, and psychic energy and effects directed against them (as well as warp powers, possession, sorcery, Corruption from warp shock, etc.). Also, they cannot be detected by means of Psyniscience, Sense Presence, or similar abilities; powers of this type directed at their person, even though successfully manifested, simply fail. If they are caught in the effect of a Psychic Power over a wide area, it simply fails to affect them—although it may affect other people normally, subject to their disruption effect. Psychic Disruption: All Psychic Powers and abilities manifested in the immediate area (a radius equal to the Untouchable’s Willpower Bonus in metres) have their Threshold increased by 10, plus any associated Test by the psyker (such as Willpower Tests, etc.) have their Difficulty increased by 20. Additionally, entities subject to Warp Instability will suffer double damage from its effects while in this area. Note: It may still be possible to indirectly affect an Untouchable with a Psychic Power—for example, a boulder telekinetically dropped from a great height on an Untouchable will still flatten him. This is left entirely left to the discretion of the GM."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Cryptos Possession",
+   "page": 96,
+   "text": [
+    "The Cryptos have the ability to possess physical bodies. While this is very similar to the possessing attack of warp entities (see page 331 in Dark Heresy), the Cryptos ability has a number of important differences resulting from the uniqueness of their physiology and their ability to bond their beings completely with their subjects. The mechanism by which possession occurs in the game is detailed as follows:",
+    "**The Possession Attack**",
+    "The Cryptos must be in contact with its intended victim and use a Full Action. The creature and target make Opposed Willpower Tests each Round until either the entity or the victim achieves a total of five degrees of success over the other—this is cumulative over several Rounds. If the Cryptos wins, it successfully possesses its victim. If the victim wins, he has repelled the Cryptos, who may not attempt to possess him again for 24 hours. The repelled Cryptos is also Stunned for 1d10 Rounds.",
+    "**The Effects of Possession**",
+    "The Cryptos takes complete control, binding itself to its victim’s mind and nervous system. It has full access to its victim’s memories and is capable of commanding the body to function regardless of pain and injury. Make the following modifications to the possessed character’s profile.",
+    "• Add +10 to the victim’s Toughness Characteristic. • Exchange the possessing entity’s Intelligence, Perception, and Willpower scores for those of the victims. • The Crytpos’s Psy Rating and powers also replace any that the victim possesses. • Add the Skills and Talents of the Cryptos to that of the possessed victim. • The Cryptos also has complete access to the victim’s memories and knowledge, able to flawlessly pass as the person. It gains a +20 to any Deceive Test to imitate its victim with prior acquaintances, etc. Behind this pretence lurks a cold and uncaring alien intelligence, and the “real” mind and soul within is crushed into an utterly oblivious state.",
+    "**Casting Off a Body**",
+    "The Cryptos is cast out of a victim as soon as it suffers Critical Damage or if the victim is subject to a powerful electrical shock. A Cryptos cast out in this manner is left with only 1 Wound remaining. The Cryptos can also leave its victim at any time and return to its incorporeal state, although leaving a body inflicts 1d5 Wounds on the Cryptos. A Cryptos cannot be driven out using methods that specifically effect daemons and other unclean spirits, as they are not warp entities."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Resurrection",
+   "page": 102,
+   "text": [
+    "If the Halo Device user is killed during this period and his body is not destroyed (burned to ash, dismembered, etc.) and if the Halo Device is not removed from his corpse, there is a percentage chance equal to one fourth of the user’s Willpower score that within several days his body will repair itself and re-animate. This resurrection drives him irrevocably insane, and he immediately progresses to the tertiary phase."
+   ],
+   "kind": "creature"
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "slug": "rt-warpstorm-1-the-frozen-reaches",
+ "traits": [
+  {
+   "name": "Mob Rule",
+   "page": 62,
+   "text": [
+    "Greenskins grow in confidence and brutality in the presence of their own kind. For every additional Ork within 10m, the Ork’s Willpower increases by +10 to resist the effects of Fear and Pinning. Note that Gretchen benefiting from this Trait gain the bonus for Orks and Gretchen within 10m, while Orks only gain the bonus from other Orks (only a Gretchen would gain confidence from another Gretchen!)"
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Might Makes Right",
+   "page": 62,
+   "text": [
+    "Amongst Orks, size and authority are synonymous, and an Ork is only “da boss” as long as he can crump any Orks who try to take his leadership role away from him. When dealing with other Greenskins, an Ork can use the Intimidate Skill to perform all the normal functions of the Command Skill, affecting a number of subordinate Greenskins equal to his Strength Bonus."
+   ],
+   "kind": "creature"
+  }
+ ]
+}

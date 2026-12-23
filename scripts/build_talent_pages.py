@@ -70,14 +70,15 @@ def cite(a, meta) -> str:
     return f"{source_label(a, meta)}, p. {a['page']}" + ("" if a["authority"] == "official" else f" ({a['authority']})")
 
 
-def render(name, apps, slug, meta, today) -> str:
+def render(name, apps, slug, meta, today, noun="talent", tags=(), intro=()) -> str:
+    """Also used by build_trait_pages.py (noun="trait"; tags and intro: extra tags and lines under the title)."""
     lines = sorted({a["line"] for a in apps}, key=LINE_ORDER.index)
     fan = all(a["authority"] == "fan" for a in apps)
     groups = [a for a in apps if value(a.get("groups"))]
-    tags = ["talent"] + (["talent-group"] if groups else []) + [f"line-{x}" for x in lines] + (["fan-made"] if fan else [])
+    tags = [noun, *tags] + (["talent-group"] if groups else []) + [f"line-{x}" for x in lines] + (["fan-made"] if fan else [])
     srcs = list(dict.fromkeys(f"{a['line']}/{a['slug']} p{a['page']}" for a in apps))
     aka = sorted({a["printed"] for a in apps if key(a["printed"]) != key(name)})
-    out = ["---", f"title: {json.dumps(name, ensure_ascii=False)}", f"slug: {slug}", "type: talent", f"created: {today}",
+    out = ["---", f"title: {json.dumps(name, ensure_ascii=False)}", f"slug: {slug}", f"type: {noun}", f"created: {today}",
            f"updated: {today}", f"lines: [{', '.join(lines)}]", f"tags: [{', '.join(tags)}]"]
     if fan:
         out.append("authority: fan")
@@ -87,13 +88,14 @@ def render(name, apps, slug, meta, today) -> str:
     out += ["---", "", f"# {name}", ""]
     if fan:
         books = list(dict.fromkeys(source_label(a, meta) for a in apps))
-        out += [f"> **Fan-made:** this talent is not from an official rulebook. It appears only in {' and '.join(books)}.", ""]
-    out += ["## Requirements by game line", ""]
-    cols = [(f, h) for f, h in FIELDS if f == "prerequisites" or any(value(a.get(f)) for a in apps)]
-    out += ["| Source | Page | Authority | " + " | ".join(h for _, h in cols) + " |", "|" + "---|" * (len(cols) + 3)]
+        out += [f"> **Fan-made:** this {noun} is not from an official rulebook. It appears only in {' and '.join(books)}.", ""]
+    out += intro
+    cols = [(f, h) for f, h in FIELDS if (f == "prerequisites" and noun == "talent") or any(value(a.get(f)) for a in apps)]
+    out += ["## Requirements by game line" if cols else "## Sources", ""]
+    out += ["| " + " | ".join(["Source", "Page", "Authority"] + [h for _, h in cols]) + " |", "|" + "---|" * (len(cols) + 3)]
     for a in apps:
-        out.append(f"| {md_cell(label(a, meta, aka))} | {a['page']} | {a['authority']} | "
-                   + " | ".join(md_cell(value(a.get(f))) for f, _ in cols) + " |")
+        out.append(f"| {md_cell(label(a, meta, aka))} | {a['page']} | {a['authority']} |"
+                   + "".join(f" {md_cell(value(a.get(f)))} |" for f, _ in cols))
     out.append("")
     if groups:
         out += ["## Specialisations", ""] + [f"- **{label(a, meta, aka)}:** {value(a['groups'])}" for a in groups] + [""]
@@ -164,7 +166,7 @@ def main() -> int:
     unused = set(alias) - used - {key("Unshakable Faith")}
     if unused:
         print("WARNING unused aliases:", sorted(unused))
-    taken = {p.stem for p in args.out.rglob("*.md") if p.parent.name != "talents"}
+    taken = {p.stem for p in args.out.rglob("*.md") if p.parent.name not in ("talents", "traits")}
     folder = args.out / "talents"
     previous = snapshot([folder])
     shutil.rmtree(folder, ignore_errors=True)

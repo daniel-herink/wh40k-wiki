@@ -1,0 +1,165 @@
+{
+ "slug": "bc-tome-of-excess",
+ "traits": [
+  {
+   "name": "Bred for War",
+   "page": 46,
+   "text": [
+    "The mount ignores the downside of the Bestial Trait, and never has to take a Willpower Test when frightened, startled, or injured. A mount with this Trait cannot have the Skittish Trait."
+   ],
+   "kind": "mount"
+  },
+  {
+   "name": "Daemonic",
+   "page": 46,
+   "text": [
+    "The mount is a Daemon and has the creature Daemonic Trait (see page 140 of the Black Crusade Core Rulebook). Riding Tests with Daemonic Mounts are always Opposed Tests vs the mount’s Willpower, and the mount cannot have the Loyal Trait."
+   ],
+   "kind": "mount"
+  },
+  {
+   "name": "Disloyal",
+   "page": 46,
+   "text": [
+    "These mounts always have the Unruly Trait and if the rider is thrown, the beast always attacks him before attacking anyone else. A mount with this Trait cannot have the Loyal or Indifferent Trait."
+   ],
+   "kind": "mount"
+  },
+  {
+   "name": "Indifferent",
+   "page": 46,
+   "text": [
+    "Some riding beasts tend to wander off if not carefully controlled or tied up, and in the heat of battle these creatures are unlikely to stay put if left unattended. If the rider is ever thrown, the mount will act on its own accord (controlled by the GM). A mount with this Trait cannot have the Disloyal or Loyal Trait."
+   ],
+   "kind": "mount"
+  },
+  {
+   "name": "Loyal",
+   "page": 46,
+   "text": [
+    "Some mounts have a consuming loyalty to their masters, sticking with them to the bitter end. Loyal mounts do not leave their riders, and attack anyone who attempts to bring their rider harm. If the rider is thrown, the mount must stay by the rider’s side, acting as a bodyguard. Riders gain a +10 bonus to Riding Tests when attempting to control a mount with this Trait. A mount with this Trait cannot have the Disloyal, Indifferent, or Unruly Trait."
+   ],
+   "kind": "mount"
+  },
+  {
+   "name": "Mutated",
+   "page": 46,
+   "text": [
+    "The beast is a foul mutant, unique in appearance. The GM assigns it 1d5 Traits from pages 139-144 of the Black Crusade Core Rulebook, or 1d5 mutations from Table 9–1 Gifts of the Gods on page 291 of the Black Crusade Core Rulebook."
+   ],
+   "kind": "mount"
+  },
+  {
+   "name": "Skittish",
+   "page": 46,
+   "text": [
+    "The mount is nervous and takes flight easily. If the mount is hit by a weapon with the Concussive or Blast Qualities, or if an explosion occurs within 10 times the mount’s Perception Bonus in metres, the rider must take a Difficult (–10) Riding Test to maintain control. If the Test is failed, the mount moves as fast as it can directly away from the event that caused it to run, taking the rider with it. A mount with this Trait cannot have the Bred for War Trait."
+   ],
+   "kind": "mount"
+  },
+  {
+   "name": "Sumpter",
+   "page": 46,
+   "text": [
+    "Strong, broad-backed and heavily muscled, the mount is capable of carrying an inordinate amount of equipment. The mount doubles its carry limit and ignores the effects of Fatigue (other than passing out). A mount with this Trait cannot have the Wiry Trait."
+   ],
+   "kind": "mount"
+  },
+  {
+   "name": "Terrain Master",
+   "page": 46,
+   "text": [
+    "The mount has large padded feet, widely splayed toes, double-jointed legs, or even a preternatural ability to sense uneven ground, and grants the rider +10 to all Environment Tests."
+   ],
+   "kind": "mount"
+  },
+  {
+   "name": "Unruly",
+   "page": 46,
+   "text": [
+    "Whenever the mount suffers Damage, its rider must make a Challenging (+0) Riding Test or be thrown. Once it has unseated its rider, the mount either flees, or tries to repay the harm that it suffered in the most violent way possible, depending on its personality. Riders suffer an additional –10 penalty to all Riding Tests when riding a mount with this Trait. A mount with this Trait cannot have the Loyal Trait."
+   ],
+   "kind": "mount"
+  },
+  {
+   "name": "Wiry",
+   "page": 46,
+   "text": [
+    "Thin and sinewy, the mount is built for speed and manoeuvre. The mount does not ignore the weight of its rider (and the rider’s equipment) when calculating encumbrance. A mount with this Trait cannot have the Sumpter Trait."
+   ],
+   "kind": "mount"
+  },
+  {
+   "name": "Fanatic",
+   "page": 50,
+   "text": [
+    "The Minion is fanatically devoted to its master, and would gladly sacrifice its own life to preserve him. Once per combat, after an attack successfully hits its master but before Damage is rolled, the Minion may use a Reaction and move up to its Half Move rate to interpose itself, suffering the Damage in the Heretic’s place."
+   ],
+   "kind": "minion"
+  },
+  {
+   "name": "Monodevotant",
+   "page": 50,
+   "text": [
+    "The Minion is hopelessly addicted to something the Heretic can offer. This could be anything, from a certain chem, to the blood of Daemons, to souls. As a result, the Minion is willing to do anything to keep its master’s favour, including risk its life. Likewise, the Minion goes to any lengths to avoid disappointing its master, obsessively pursuing any given task. The Minion may re-roll failed Loyalty Tests. However, should the Heretic be unable to supply the Minion with its desire, after a number",
+    "of days equal to 1d10 + the Minion’s Willpower Bonus, the",
+    "Minion suffers a –10 penalty to all Characteristics due",
+    "to withdrawal. This penalty increases by a further",
+    "–5 each subsequent day, until the addict’s thirst is slaked. If this state of affairs continues too long, the",
+    "GM may rule that the Minion abandons the",
+    "character, succumbs to madness, or",
+    "even dies, depending on the",
+    "nature of the addiction."
+   ],
+   "kind": "minion"
+  },
+  {
+   "name": "Mutant (X)",
+   "page": 50,
+   "text": [
+    "The Minion is touched by Chaos, whether through service to the Dark Gods or unchecked exposure to the twisting influence of the Warp. The Minion gains one random result from the Gift of the Gods table on page 291 of the Black Crusade Core Rulebook. With the GM’s permission, the player may instead select a result that is fitting for his Minion. Some Minions are almost unrecognisable as their original selves, so corrupted are they. The value noted in parentheses indicates the Minion gains a number of Gifts of the Gods equal to the Trait’s value."
+   ],
+   "kind": "minion"
+  },
+  {
+   "name": "Daemon Engine (X)",
+   "page": 87,
+   "text": [
+    "The creature is a hybrid of Daemon and machine, fusing technology and sorcery in a way that is both seamless and horrifying. The visual impact of these entities strikes fear into friend and foe alike and provides it additional protection against standard armaments. The Daemon Engine has the combined effects of From Beyond and The Stuff of Nightmares and is therefore immune to Fear, Pinning, Stunning, Insanity, Poison, and Disease. Psychic Powers that affect the mind cannot control the Engine as it is bound to the sorcerous runes holding the construct together. In addition, Daemon Engines gain a Toughness Bonus equal to the number in parentheses, which, like the Daemonic Trait, can be negated by force weapons, holy/sanctified weapons, or Direct Damage psychic powers."
+   ],
+   "kind": "daemon engine"
+  },
+  {
+   "name": "Daemonforge",
+   "page": 87,
+   "text": [
+    "Once per encounter, the Daemon Engine can re-roll a Damage roll in its entirety. Any of the re-rolled dice that come up a 9 or 10 also inflicts 1d5 Wounds on the Daemon Engine."
+   ],
+   "kind": "daemon engine"
+  },
+  {
+   "name": "Sensory Overload",
+   "page": 87,
+   "text": [
+    "The Daemon Engine is geared with foul devices to overwhelm their enemy’s senses; strobe lights, dirge casters, even waves of pheromones all act to disorient and confound enemy combatants. Unless the enemy has the From Beyond or Machine Traits, enemies attempting to attack the engine must first make a Hard (–20) Perception Test; failure means it is Stunned for the turn from the stimuli barrage."
+   ],
+   "kind": "daemon engine"
+  },
+  {
+   "name": "Soporific Musk",
+   "page": 87,
+   "text": [
+    "An unearthly pleasant scent surrounds the engine, protecting it from melee combat. Any living target wishing to engage the Daemon Engine in melee combat must make a Difficult (–10) Toughness Test or suffer the effects of Table 5–1: Hallucinogenic Effects on page 150 of the Black Crusade Core Rulebook. Any creature immune to mind control is immune to this effect."
+   ],
+   "kind": "daemon engine"
+  },
+  {
+   "name": "Whispers of Delusion",
+   "page": 87,
+   "text": [
+    "Slaanesh seeks conversion to his cause and makes promises of greatness in exchange for slavish devotion. As the Engine moves, audible whispers of such lies can be heard in its wake. Any creature within 30m of the Daemon Engine must make a Hard (–20) Willpower Test or take 1d10 Corruption Points and be unable to act as they are swept away in delusions of their own grandeur."
+   ],
+   "kind": "daemon engine"
+  }
+ ]
+}

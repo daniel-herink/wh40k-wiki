@@ -1,0 +1,247 @@
+{
+ "slug": "dw-markofthexenos",
+ "traits": [
+  {
+   "name": "Eaters of the Dead",
+   "page": 21,
+   "text": [
+    "Kroot are infamous for their practice of devouring the corpses of their foes. If necessary, they will even turn cannibal and eat Kroot corpses. A Kroot who devours a fresh corpse (the GM has discretion to decide what qualifies as “fresh”—typically, the corpse must have been killed no more than 24 hours previously, and the corpse must be that of an organic creature; no daemons or machines!) gains a number of bonus Wounds equal to the unmodified Toughness Bonus that the corpse possessed when it was alive (typically three). These bonus Wounds may not exceed the Kroot’s own Toughness Bonus and remain for a number of hours equal to the Kroot’s Toughness Bonus or until they are lost, whichever comes first. Unlike normal Wounds, these bonus Wounds are removed when affected by the Damage of any successful attack, and are always removed first before applying Damage to the Kroot’s normal Wounds. In addition, a Kroot who consumes a fresh corpse heals at twice the normal rate and adds one additional bonus Wound to any wounds healed through any other means (i.e., psychic healing, etc.) for a number of hours equal to his Toughness Bonus. A Kroot can only receive bonus Wounds from one consumed corpse at a time. If a Kroot consumes a corpse while benefiting from bonus Wounds from a previous corpse, he loses the previous bonus Wounds and gains bonus Wounds from the new corpse instead."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Fieldcraft",
+   "page": 21,
+   "text": [
+    "Kroot gain a +10 bonus to all Concealment, Shadowing, and Silent Move Tests. In addition, Kroot treat forests, jungles, and similar environments as open terrain."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Kroot Physiology",
+   "page": 21,
+   "text": [
+    "Kroot are most comfortable wearing light armour or piecemeal protection scavenged from the battlefield. When a Kroot wears armour that provides more than 3 APs, he loses the benefits of the Unnatural Perception and Fieldcraft Traits."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Hyperactive Nymune Organ",
+   "page": 21,
+   "text": [
+    "The Kroot’s nymune organs are hyperactive, storing great amounts of energy. The Kroot’s metabolism is sped up, improving his raw muscle speed, reflexes, and reaction time. The Kroot gains one additional Reaction per round. When taking the Full Move Action, the Kroot may move an extra number of metres equal to his unmodified Agility Bonus. When taking the Run Action, he may double his movement for one Round. He gains one level of Fatigue if he uses this Talent in two consecutive Turns unless he passes a Challenging (+0) Toughness Test."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Kroot Leap",
+   "page": 22,
+   "text": [
+    "Kroot are adept at using their long legs to jump, hop, and leap long distances. The Kroot has learned to use this advantage whilst rushing an enemy in close combat. When making a Charge action, the Kroot can ignore obstacles between him and his target by making a Running Vertical Jump (see page 207 of the Deathwatch Rulebook). This Talent may only be used if there is room for the Kroot to land next to his target and if there is enough overhead space for the Kroot to leap over the obstacles. For example, a wall that goes from floor to ceiling may not be leapt over, nor would something taller than the Kroot’s vertical jump distance. If the Kroot successfully strikes his target whilst using this Talent, the Kroot may make a Knock-Down Action against the target (see page 241 of the Deathwatch Rulebook) as a Free Action."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Instinctual Understanding",
+   "page": 22,
+   "text": [
+    "The Shaper may select one target that he can see. If the Shaper has previously devoured an example of the target’s race, the Shaper may make a Challenging (+0) Scrutiny Test against the target as a Half Action. If successful, the Shaper may determine the number of Wounds that the target possesses, and may further determine a number of the target’s characteristic bonuses equal to the degrees of success on the Scrutiny Test. The Shaper may select which characteristic bonuses he discovers when using this ability. The Shaper may use this ability once per target per encounter."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Shamanic Powers",
+   "page": 22,
+   "text": [
+    "One of the many roles of a Shaper within Kroot society is to act as a focus for the practice of ancestor worship. Kroot Shapers have a great mastery of rituals that call upon the ancestor spirits of their Kindred. These rituals often have unusual effects that lend Shapers a reputation for supernatural powers. Each must be activated by the Shaper, usually involving a sonorous chant and access to the powders, rocks and bones kept within the Shaper’s fetish pouch. Activating a Shamanic Power is a Full Action."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Ancestral Blessing",
+   "page": 22,
+   "text": [
+    "The Shaper’s rituals are attuned to asking the warrior spirits of his ancestors for aid in battle. The Kroot may affect himself and a number of Kroot equal to his Willpower Bonus with this ability. The Shaper may apply the benefits of this Talent to non-Kroot allies, but he must first pass a Challenging (+0) Willpower Test. Those who benefit from this ritual gain a +2 bonus to melee damage rolls for a number of rounds equal to the Shaper’s Willpower Bonus. This ability may be used only once per day."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Blood of the Stalker",
+   "page": 22,
+   "text": [
+    "The Shaper daubs the blood of a local predator upon his exposed skin and those of his allies, cawing a prayer to gain the favour of his ancestors in the coming hunt. The Shaper may apply this Talent to himself and a number of Kroot equal to his Willpower Bonus. The Shaper may apply the benefits of this Talent to non-Kroot allies, but he must first pass a Challenging (+0) Willpower Test. Those who benefit from this ritual gain an additional degree of success on any passed Concealment, Shadowing, or Silent Move Tests."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Prophetic Dreams",
+   "page": 22,
+   "text": [
+    "Many Shapers seek guidance from their ancestors in visions and dreams. Often, these visions may grant the Shaper insight into the future, although such glimpses are quite difficult to interpret. The Kroot may enter a trance during his normal sleep cycle. During this trance, he may receive a vision that grants him some foreknowledge of the future. The Kroot may re-roll one failed Test during the next 24 hours. The Shaper experiences visions that are clues to significant events that may come to pass in the near future. These visions may relate to something in the next week or even years hence."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Might Makes Right",
+   "page": 62,
+   "text": [
+    "Amongst Orks, Intimidate can be substituted for Command Tests."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Make It Work",
+   "page": 62,
+   "text": [
+    "Unreliable Ork weapons are not Unreliable in an Ork’s hands."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Mob Rule",
+   "page": 62,
+   "text": [
+    "All Orks are latently psychic, an ability that increases in strength the more of them there are in one place. This bolsters their confidence and courage to near-fearless levels when they gather en masse. For every additional Ork within 10m, the Ork’s Willpower gains a +10 bonus to resist the effects of Fear and Pinning. In a Horde, Orks are immune to Fear and Pinning."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Waaagh!",
+   "page": 62,
+   "text": [
+    "When the Ork charges, he may make any additional attacks granted from other Talents (such as Swift Attack or Lightning Attack), rather than one. In addition, whenever this Ork charges into combat, all other Orks (or Ork Hordes) within 20 metres who charge that Turn may make one additional attack."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "The Protection of Chaos",
+   "page": 121,
+   "text": [
+    "If the GM wishes, he may increase an Obliterator’s threat by adding the Protection of Chaos Trait: The Protection of Chaos is a Force Field (see page 166 in the Deathwatch Rulebook) with a rating of 35 that does not overload."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Focused Fire",
+   "page": 135,
+   "text": [
+    "A well trained unit of soldiers can lay down a devastating curtain of fire by overlapping their firing arcs, working in dedicated fire teams and choosing common targets from amongst their foes. This Trait represents the Horde’s ability to maintain fire discipline and selective targeting even in the heat of battle, which greatly increases their chances to score telling hits against their enemies. A Horde with the Focused Fire Trait can add its Magnitude to its Ballistic Skill when making ranged attacks up to a maximum bonus of +30. Note that this bonus is an increase to Ballistic Skill and not a modifier to hit and so can be in addition to any other beneficial modifiers the Horde might gain for close range or automatic fire."
+   ],
+   "kind": "horde"
+  },
+  {
+   "name": "Reform",
+   "page": 135,
+   "text": [
+    "As a trained combat unit takes damage and its warriors fall in battle, others move up to take their place and cover their position. In this way such a formation can maintain its strength even in the face of casualties and keep up a constant level of fire upon its foes. This Trait allows a Horde to regenerate some of its Magnitude each turn under the close tutelage of its commanders. A Horde with the Reform Trait can recover 1d5 Magnitude at the start of each of its turns as a Free Action. If the Horde is led by an able commander, he can make a Challenging (+0) Command Test to increase this number by 1, plus an addition 1 for every degree of success. This test counts as a Half Action for the commander."
+   ],
+   "kind": "horde"
+  },
+  {
+   "name": "Rally",
+   "page": 135,
+   "text": [
+    "Discipline is paramount in a well trained military formation, and soldiers are drilled constantly to stand their ground and do their duty regardless of casualties they might suffer. Some units however have more resolve than others and are better at following their orders to the bitter end regardless of the cost in lives. This Trait allows a Horde to hold its ground even in the face of overwhelming casualties and almost certain defeat. A Horde with the Rally Trait can ignore its first failed break test (such as by being reduced by 25% or by 50%). If the Horde is led by a commander then this Trait makes his troops easier to command given their level of discipline and he gains a +10 bonus on all Command Tests when dealing with the Horde."
+   ],
+   "kind": "horde"
+  },
+  {
+   "name": "Tactical Formation",
+   "page": 135,
+   "text": [
+    "A drilled combat unit knows how best to protect itself from area attacks such as artillery, grenades and flamers by spreading out and maintaining a good battle formation. When used to full effectiveness, these tactics can greatly reduce the damage from such weapons and make them no more deadly than massed lasgun fire or suppression fire from heavy bolters. This Trait protects a Horde against attacks from blast weapons and flame weapons which would normally do much more damage against tightly packed troops. A Horde with the Tactical Formation Trait reduces additional hits from weapons with the Blast quality or the Flame quality by 1 to a minimum of 1. This reduction applies to each individual attack made from such weapons, regardless of how many attacks occurs against the Horde each round. An able commander can also increase the effectiveness of a Tactical Formation by using a Half Action and making a Challenging (+0) Command Test. If successful the reduction is increased to 2 (still with a minimum of 1 damage from each attack)."
+   ],
+   "kind": "horde"
+  },
+  {
+   "name": "Volley Fire",
+   "page": 135,
+   "text": [
+    "In much the same way that a unit can focus its fire by judicious use of selective targeting, it can also increase its rate of fire by creating gun lines and swapping out soldiers to reload while fresh ones take their place, keeping up a constant fusillade of fire. This Trait allows a Horde to increase its rate of fire and make extra ranged attacks. A Horde with the Volley Fire Trait may make one more ranged attack than normal. For example, a Horde with a Magnitude of 30 would normally make 3 ranged attacks each round, while the same Horde with the Volley Fire Trait will make 4. This additional attack may make use of semi-auto and full-auto fire as normal. An able commander can also increase the effectiveness of Volley Fire by using a Half Action and making a Challenging (+0) Command Test. If successful the Horde may make a further 1 ranged attack thus increasing their normal number of ranged attacks by a total of 2."
+   ],
+   "kind": "horde"
+  },
+  {
+   "name": "Reckless Charge",
+   "page": 136,
+   "text": [
+    "Many foes will throw themselves into a hail of enemy fire to get to grips with their foes, caring little for casualties or wounds if only they can sink their blades, talons or teeth into warm flesh. This Trait allows a Horde to move more quickly, though at the expense of is defence and some of its number. A Horde with the Reckless Charge Trait can double its move whenever it is in sight of the enemy and ignore reductions to movement from difficult terrain. Each round the Horde uses this increased movement, however, it does so at the expense of some of its number (which are either trampled by their comrades or become entangled in the terrain) and so the Horde automatically loses 1 from its Magnitude. In addition, when using the Reckless Charge Trait, the Horde is easier to hit as its warriors are making little effort to protect themselves from ranged fire. As such, all ranged attacks against the Horde gain a +10 on their rolls to hit."
+   ],
+   "kind": "horde"
+  },
+  {
+   "name": "Mass Assault",
+   "page": 136,
+   "text": [
+    "It is difficult for most large groups of foes to effectively focus their efforts onto a single enemy; rather they will attack in a swarm, striking out at anyone in range with equal fury. Some enemies the Battle-Brothers will face, however, are skilled at singling out lone warriors and massing their attacks against them in a brutal display of violence, as dozens of enemies pile over one another to get within arms reach of their target. This Trait increases the Horde’s chances of hitting in close combat, reflecting its ability to effectively mass its warriors against individual targets and work together as a single raging foe. A Horde with the Mass Assault Trait may add its Magnitude to its Weapon Skill (to a maximum bonus of +30) when making melee attacks against a single enemy each turn. This bonus only applies to one of the Horde’s enemies each turn, though it may change the target of its assault from round to round."
+   ],
+   "kind": "horde"
+  },
+  {
+   "name": "Dirty Fighters",
+   "page": 136,
+   "text": [
+    "Many of the most vicious warriors of the 41st Millennium are also the most unscrupulous and will claw, bite and scratch for any advantage they can in combat, often resorting to numerous methods of dirty fighting. This Trait allows a Horde to find weak spots in its enemy’s defences and mercilessly exploit them in melee combat. Melee damage inflicted by a Horde with the Dirty Fighters Trait always uses the target’s lowest armour rating, regardless of the location the attack actually strikes. In all other respects, the damage is counted against the actual location hit (i.e., arm, head, and so forth) for the purposes of critical hits and any other damage effects."
+   ],
+   "kind": "horde"
+  },
+  {
+   "name": "Wild Fire",
+   "page": 136,
+   "text": [
+    "Automatic weapons, especially those with a high rate of fire, are a favourite of less skilled or reckless warriors which enjoy the carnage and collateral damage such weapons can inflict. In their exuberance, however, some warriors, such as Orks, have a habit of firing through their own troops or wildly into melee combat, felling friend and foe alike. This Trait allows a Horde to become more effective with auto-fire weapons, though at the expense of its own safety. A Horde with the Wild Fire Trait gains an additional degree of success whenever it",
+    "scores a hit with a semi-auto or full-auto burst ranged attack. However, each time the Horde makes a ranged attack and misses with semi-auto or full-auto burst, it has gunned down some of its own warriors and reduces its Magnitude by 1."
+   ],
+   "kind": "horde"
+  },
+  {
+   "name": "Rampage",
+   "page": 136,
+   "text": [
+    "Those warriors that favour close quarter fighting in the 41st Millennium usually do so because it is where they excel, and even in an age of lascannons and boltguns there are some foes with the power to literally rip a fully armoured man apart with their bare hands, claws, talons or tentacles. This Trait gives the Horde a chance to inflict additional hits on its enemies in melee combat. When a Horde with the Rampage Trait successfully hits a foe in melee combat, it may immediately make an additional melee attack against the same foe at -10 to hit. If this hit is also successful then it may make another attack at -20, and so on with each additional attack suffering a cumulative -10 penalty. Note that these attacks do not need to inflict any damage to trigger an additional strike, only successfully hit. In all other respects, these attacks are worked out as normal. A Horde wielding two weapons or with either the Swift Attack or Lightning Attack talents may use the Rampage Trait for each attack it makes."
+   ],
+   "kind": "horde"
+  },
+  {
+   "name": "Psychic Shadow",
+   "page": 137,
+   "text": [
+    "The mere presence of some creatures is enough make a man’s skin crawl and his mind seethe with revulsion, and when such foes gather in large numbers, the effects become even more pronounced, pressing in upon the thoughts of all those around them. This Trait affects all those that fight the Horde and makes it harder for them to concentrate as the psychic presence of the Horde scratches and screams in their minds. A Horde with the Psychic Shadow Trait will affect all those within a number of metres from it edges equal to 20 times its Willpower Bonus. Those affected suffer a penalty to all their Willpower tests equal to the Magnitude of the Horde, up to a maximum of -30. In addition, these effects are more pronounced in psykers and whenever a psyker tries to manifest a power within range of the Horde’s Psychic Shadow, he reduces his Psy Rating by 1."
+   ],
+   "kind": "horde"
+  },
+  {
+   "name": "Group Mind",
+   "page": 137,
+   "text": [
+    "Skilled groups of psykers are sometimes known for manifesting greater powers by combining their abilities in carefully constructed rituals and rites. Some creatures, though, have a natural ability to combine their psychic might, daemons most notably, and enhance their power by mere close proximity. This Trait allows a psychic Horde to enhance it powers, even more so if they can focus their power through a single powerful psyker. A Horde with the Group Mind Trait adds an additional 1 to its Psy Rating as based on its Magnitude. For example, a psychic Horde with a Magnitude of 30 would normally have a Psy Rating of 3, however if the same Horde had the Group Mind Trait it would have a rating of 4. A psychic commander can also take advantage of a Horde with a Group Mind to either enhance his own power or boost theirs, provided he is no further than double his Willpower Bonus in metres from the edge of the Horde. During his turn, such a commander can use the Horde to increase his Psy Rating by 1, though in its next turn the Horde may not use any psychic powers itself. Alternatively he may forgo using psychic powers himself and instead increase the Horde’s Psy Rating by 1 (in addition to the +1 from the Group Mind Trait)."
+   ],
+   "kind": "horde"
+  },
+  {
+   "name": "Fanatical Devotion",
+   "page": 137,
+   "text": [
+    "For many proscribed cults in the Imperium and foul xenos covens, devotion can only be measured in blood, violence and pain. Such crazed individuals have taken their heretical faith beyond that of mere worship or obedience, and revel as much in the wounds they suffer themselves as those they inflict on their",
+    "foes. Devotees of Khorne are especially well known for this kind of act, though they are far from the only ones to exhibit such behaviour. This Trait makes a Horde more enraged the more wounded it becomes, fighting in a frenzy to the last, just to spill a few more drops of blood. A Horde with the Fanatical Devotion Trait counts has having the Fearless talent (meaning it cannot be broken) if it does not already. In addition, for every 10 Magnitude of damage the Horde suffers it gains an extra melee attack and a +2 to all melee damage rolls, to a maximum of 3 extra attacks and +6 melee damage. Such is the madness of the Horde that they almost throw themselves on the weapons of their foes, and all damage dealt to them in melee combat reduces their Magnitude by an additional 1 point."
+   ],
+   "kind": "horde"
+  },
+  {
+   "name": "Relentless",
+   "page": 137,
+   "text": [
+    "While Battle-Brothers may often face fearless foes, driven forward by alien masters heedless of the casualties inflicted upon them, they may also find themselves facing enemies without the wit or mind to care about death. These kinds of mindless foes, such as plague zombies or mind-controlled thralls, will keep coming regardless of the damage they suffer and the scores of their brethren which fall around them, pressing forward with missing limbs and fatal wounds if it means getting to grips with the Kill-team. This Trait makes a Horde nigh unstoppable and heedless of wounds, though not particularly fast. A Horde with the Relentless Trait counts as having the Fearless talent if it does not already have it (meaning it cannot be broken in combat by suffering 25% or 50% casualties and need never take a Willpower Test to avoid being broken). Such a Horde is slow, either by the nature of the sorceries which animate it (such as the case with plague zombies) or the ungainly gate of those possessed by mind control, and so may never Run or Charge. Relentless Hordes are nevertheless extremely difficulty to stop with missile fire, and so only ever suffers 1 point of Magnitude damage from ranged attacks, including those from weapons with the Blast quality. Melee attacks and attacks by weapons with the Flame quality damage the Horde as normal."
+   ],
+   "kind": "horde"
+  },
+  {
+   "name": "Spawn",
+   "page": 137,
+   "text": [
+    "The galaxy is full of alien horrors and strange, bizarre creatures of all shapes and sizes. Amongst these are things which are not even remotely humanoid, or come from environments so alien to man as to be difficult for his mind of understand. Many daemons too defy the natural laws of the universe and behave in ways that are unexpected and alarming, warping or changing shape on the battlefield as they fight or as damage is dealt against them. This Trait allows a particularly unnatural or alien Horde to increase it Magnitude when it takes damage as its members split or spawn more warriors from their own bodies. A Horde with the Spawn Trait can make a Challenging (+0) Toughness Test whenever it suffers at least 1 point of damage to its Magnitude in a turn. If successful, it increases it Magnitude by 1 as new warriors are spawned. If the Horde suffers more than 5 Magnitude in a single turn and passes it Toughness Test then the Magnitude increase becomes 1d5 rather than 1, and if it suffers 10 or more to its Magnitude, this further increases to 1d10. A Horde may increase its Magnitude above its starting amount though the use of this Trait."
+   ],
+   "kind": "horde"
+  }
+ ]
+}

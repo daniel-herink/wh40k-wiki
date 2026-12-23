@@ -1,0 +1,37 @@
+{
+ "slug": "dw-arkoflostsouls",
+ "traits": [
+  {
+   "name": "Might Makes Right",
+   "page": 120,
+   "text": [
+    "Orks may substitute Command Tests with Intimidate Tests."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Make It Work",
+   "page": 120,
+   "text": [
+    "Ork-made weapons with the Unreliable Trait are only treated as having it in the hands of other species."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Mob Rule",
+   "page": 120,
+   "text": [
+    "All Orks are latently psychic, an ability that increases in strength the more of them are in one place. This bolsters their confidence and courage to near fearless levels when they gather en masse. For every additional Ork within 10m, the Ork’s Willpower gains a +10 bonus to resist the effects of Fear and Pinning. In a horde, Orks are immune to Fear and Pinning."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Waaagh!",
+   "page": 120,
+   "text": [
+    "When the Ork charges, he may make any additional attacks granted from other Talents (such as Swift Attack or Lightning Attack), rather than one. In addition, whenever this Ork charges into combat, all other Orks (or Ork Hordes) within 20 metres who charge that Turn may make one additional attack."
+   ],
+   "kind": "creature"
+  }
+ ]
+}

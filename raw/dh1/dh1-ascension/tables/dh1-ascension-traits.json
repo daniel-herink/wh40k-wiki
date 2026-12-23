@@ -1,0 +1,21 @@
+{
+ "slug": "dh1-ascension",
+ "traits": [
+  {
+   "name": "Improved Natural Weapons",
+   "page": 197,
+   "text": [
+    "This creature’s attacks are powerful enough to crush plasteel or punch through armour. The creature gains all the benefits of the Natural Weapons Trait, except that its attacks do not count as Primitive."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Undying",
+   "page": 197,
+   "text": [
+    "This creature has a strange and ill-understood physiology. It cannot be harmed by diseases, poisons, or toxic effects. It has no need to breathe and can survive unaided in a vacuum."
+   ],
+   "kind": "creature"
+  }
+ ]
+}

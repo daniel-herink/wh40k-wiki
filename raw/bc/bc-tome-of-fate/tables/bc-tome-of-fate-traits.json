@@ -1,0 +1,21 @@
+{
+ "slug": "bc-tome-of-fate",
+ "traits": [
+  {
+   "name": "The Quick and the Dead",
+   "page": 27,
+   "text": [
+    "To survive in the Screaming Vortex, particularly as a human, one must be particularly quick, both in wits and action—sometimes fast reflexes can compensate for a lack of ceramite armour. All Heretics with this Trait add a +2 bonus to Initiative Rolls."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Daemon Engine (X)",
+   "page": 82,
+   "text": [
+    "The creature is a hybrid of daemon and machine, fusing technology and sorcery in a way that is both seamless and horrifying. The visual impact of these entities strikes fear into friend and foe alike and provides it additional protection against standard armaments. The daemon engine has the combined effects of From Beyond and The Stuff of Nightmares and is therefore immune to Fear, Pinning, Stunning, Insanity, Poison, and Disease. It cannot be controlled by Psychic Powers that affect the mind, as it is bound to the sorcerous runes holding the construct together. In addition, daemon engines gain a Toughness bonus equal to the number in parentheses, which like that for the Daemonic trait, can be negated by force weapons, holy/ sanctified weapons, or direct damage psychic powers. Warp Shroud: Much like the Void Shields of the Imperium, the Sorcerers of Q’Sal have found ways to protect their larger creations from damage. The Shroud manifests as a thin nimbus of flame around the construct and protects it from all harm save that from Blessed, Sanctified, or Force weaponry or Psychic Powers. It acts as an additional 2d10 points of armour, but can be possibly brought down when the daemon engine takes Critical Damage."
+   ],
+   "kind": "daemon engine"
+  }
+ ]
+}

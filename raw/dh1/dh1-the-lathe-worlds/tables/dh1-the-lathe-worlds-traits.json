@@ -1,0 +1,78 @@
+{
+ "slug": "dh1-the-lathe-worlds",
+ "traits": [
+  {
+   "name": "Rigor Mentis",
+   "page": 36,
+   "text": [
+    "The Lords Dragon might enjoy the level of dread that they inspire within the Lathe Worlds, but even they would not risk their greatest secrets for something as trivial as a reputation. Those who find themselves selected to join the Lords Dragon’s ranks undergo significant hypnoath conditioning that makes them resistant to interrogation, specifically interrogation related to the Lords Dragon themselves or anything to do with the Panopticon Orbital. It is an unconscious form of mental defence, and even if the Agent were aware of it, he would be unable to crack it intentionally. The Acolyte may re-roll any Interaction Test made to resist the effects of Interrogation, Charm, Deceive, or any other method that an adversary might use to gain information relating to the Lords Dragon, the Panopticon Orbital, or anything related to the Praecursator Grid."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Outside Looking In",
+   "page": 38,
+   "text": [
+    "Despite the fact that Calixian Malateks are not hunted outlaws or hated hereteks to be executed on the spot (at least, not yet), they do stand apart from their Mechanicum brethren in the Sector. They may continue to hold whatever titles they once had, and in rare cases may even be allowed to stay on their forge world, but they will never shake the stigma of being one who stands on the outside of Mechanicum society, looking in at what they once were. Malateks treat the Disposition of any member of the Adeptus Mechanicus as being two steps lower than whatever it would normally be. This effect is cumulative with other Malateks that happen to be part of the same cell of Acolytes, as larger concentrations of these outsiders are likely to make the Mechanicum trust them even less than they already do."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Heart of Steel",
+   "page": 41,
+   "text": [
+    "Not known for being warm or personable, the soldiers of the Crimson Guard are unforgiving, blunt, and at times quite harsh to those unfamiliar with the cold, logical way the Adeptus Mechanicus operates. The same things that make them difficult to relate to for others actually make them more trustworthy in the eyes of the Adeptus Mechanicus, and thus a Crimson Guard soldier may substitute their Intelligence Characteristic for their Fellowship Characteristic whenever interacting with other members of the Cult Mechanicus."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Skin of Iron",
+   "page": 41,
+   "text": [
+    "Mechanical augmentation and cybernetic replacements are not only common, but also expected for the Machine Cult. By the end of their careers, most Tech-Priests have very little of their original body remaining; their flesh, blood, and sometimes even parts of their brain replaced by pure synthetic and mechanical components. The Crimson Guard are no different in this respect, and as a Venatorius advances through the ranks he usually gains more and more enhancements. Upon selecting this Alternate Rank, the character must select one Common Quality cybernetic that their character automatically gains. Every two Ranks after this (so Ranks 3, 5, and 7) the Acolyte must either select an additional cybernetic, or upgrade one of his existing cybernetics to Good Quality."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Excommunicate Mechanicum",
+   "page": 45,
+   "text": [
+    "The Cult of the Pure Form is not a secretive group, in which members meet covertly in dank basements or crumbling hab blocks. They have made their presence felt and do not feel the need to hide their beliefs. The Mechanicum, in turn, view them as dangerous, misguided fools, and treat them with open disdain at best. Should any member of the Machine Cult learn of the Acolyte’s true allegiance, there could be dire consequences. If discovered, treat any member of the Mechanicum as having the lowest possible Disposition towards the character (and vice versa). The GM may even, in extreme situations, determine that acts of violence might be called for. Additionally, all forms of Interaction—even just speaking with members of the Machine Cult—are to be treated as Arduous (–40) before factoring in other modifiers."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Fabricated Flesh",
+   "page": 47,
+   "text": [
+    "A Factor of the Lathes bears few of the usual marks of being a Tech-Priest; his cyber-mantle is fully hidden by false flesh or even vat-grown skin, and any augmetics or bionic limbs that he possesses appear to be a part of his body, or at least as common augmetics that many within the Imperium possess. The Tech-Priest retains all of his standard abilities and Traits as described on page 27 of the DARK HERESY Core Rulebook, but it requires a Hard (–20) Scrutiny or Tech-Use Test to notice any significantly off-putting signs of his mechanical parts that mark him as a Tech-Priest. If he possesses mechadendrites or other large attachments that would obviously set him aside as a member of the Adeptus Mechanicus, he may attach or remove any number of them at will, in a ritual that takes 1d5 hours to complete and causes 1 level of Fatigue but has no other deleterious side-effects. So long as his augmentations are not distractingly noticeable to those he is interacting with, a Factor of the Lathes gains a +5 bonus to all Fellowship-based Tests when dealing with Imperial citizens outside of the Adeptus Mechanicus."
+   ],
+   "kind": "creature",
+   "prerequisites": "Tech-Priest"
+  },
+  {
+   "name": "Genetic Pantropy",
+   "page": 50,
+   "text": [
+    "Lathesmasters are capable of withstanding more extreme environments than most humans, and have their own unique traits and abilities that make them such a hardy workforce. The Grinder Atrocities took this one step further, actively manipulating their genes in order to prepare them for varied environments, especially dangerous ones. In the years since these controversial experiments, most have undergone some level of genetic manipulation and are capable of surviving in very difficult conditions. A Lathesmaster may re-roll any Test that is the result of extreme environments, such as very hot or cold conditions, areas of low oxygen, or even toxic atmospheres. Additionally, he suffers no adverse effects in areas of slightly higher and lower gravity, and can move normally in them."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Labourer Build",
+   "page": 50,
+   "text": [
+    "Whilst they are still very much human, Lathesmasters have certain physical aspects that mark them apart from what might be considered “normal.” They are thick and heavyset, with broad shoulders and large, tightly packed muscle groups. They are not quick on their feet, but make up for that with their endurance levels and aboveaverage strength. Lathesmasters do not use the Fit for Purpose Trait that is usually part of the Forge World Homeworld Origin. Instead, they gain +3 Strength and +3 Toughness upon creation, but start with –5 Agility."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Improved Natural Weapons",
+   "page": 100,
+   "text": [
+    "Some creatures have teeth as sharp as the finest hunting dagger, or claws able to crack apart carapace armour like a cheap Amasec bottle. Their Natural Weapons no longer count as Primitive."
+   ],
+   "kind": "creature"
+  }
+ ]
+}

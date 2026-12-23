@@ -1,0 +1,41 @@
+{
+ "slug": "ow-enemies-of-the-imperium",
+ "traits": [
+  {
+   "name": "Eater of the Dead",
+   "page": 99,
+   "text": [
+    "Kroot have an astounding metabolism, and can quickly recover from even grievous injuries—provided that they can find sufficient meat to sate their voracious appetites.",
+    "Once per encounter, as a Full Action, this creature may devour a large quantity of raw flesh (such as that from a corpse) to remove 1d10 Damage (removing Critical Damage first)."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Hyperactive Nymune Organ",
+   "page": 99,
+   "text": [
+    "The Kroot’s nymune organs are hyperactive, storing great amounts of energy. The Kroot’s metabolism is sped up, improving his raw muscle speed, reflexes, and reactions.",
+    "Once per Round, a creature with this Trait may gain one level of Fatigue to make an additional Reaction."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Kroot Leap",
+   "page": 99,
+   "text": [
+    "Kroot are adept at using their long legs to jump, hop, and leap long distances. The Kroot have learned to use this to their advantage whilst rushing enemies in close combat.",
+    "When making a Charge action, the Kroot can ignore obstacles between him and his target by making a Running Vertical Jump (see page 34 of the Only War Core Rulebook). This Talent can only be used if there is room for the Kroot to land next to his target, and if there is enough overhead space for the Kroot to leap over the intervening obstacles. If the Kroot successfully strikes his target whilst using this Talent, the Kroot may make a Knock-Down Action against the target (see page 246 of the Only War Core Rulebook) as a Free Action."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "The Overseer Trait",
+   "page": 126,
+   "text": [
+    "The Overseer Trait is a Trait for NPCs who lead Formations. Any appropriate NPC can be given this Trait at the GM’s discretion. In addition, the Overseer Trait bestows the following advantages:",
+    "• An NPC with this Trait can form and lead Formations. • An NPC with this Trait gains the ability to issue both Generic Commands (see page 128) and a limited number of Faction-Specific Commands (see page 130) depending on his faction so long as he is leading a Formation. • An NPC granted this Trait is provided certain protections while in Rank with his Formation (see Attacking Formations, page 126). • Any NPC granted this Trait gains the Command Skill at the Trained level if he does not already have it. • Troop-level NPCs and Minion-level NPCs in this NPC’s formation Formation count as Comrades for the purposes of Talents and Traits (such as for receiving the bonuses from the Into the Jaws of Hell Talent). They do not count as Comrades in any other capacity."
+   ],
+   "kind": "creature"
+  }
+ ]
+}

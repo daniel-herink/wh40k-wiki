@@ -1,0 +1,53 @@
+{
+ "slug": "dh1-the-inquisitor-s-handbook",
+ "traits": [
+  {
+   "name": "The Bloody Edge",
+   "page": 32,
+   "text": [
+    "the Moritat disdain many modern weapons as crude and spiritually unfulfilling, preferring instead the sacred edge of the blade. As a result, they must pass a Hard (–20) Willpower Test to use any weapon lacking an “edge” in combat (thrown blades, knives and arrows are fine) unless they obviously have no chance of harming their enemy otherwise. However, such is their deadly artistry at bloodletting, any edged weapon wielded by them counts as having the Tearing quality when used against living targets."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Unreadable Mind",
+   "page": 36,
+   "text": [
+    "The deep recesses of your mind cannot be read by psychic (or other) means and any attempt to do so simply finds a fathomless void of darkness. You are completely immune to the Psychic Power, Mind Scan, as well as any similar effects or abilities."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Feared and Loathed",
+   "page": 62,
+   "text": [
+    "Members of the Chaliced Commissariat act with a brutal autonomy thanks to the indulgence of Lord Sector Hax. Their elimination of seditious elements within PDF units and pitiless reputation means that members of PDF units or Imperial Guard units raised within Calixis respond with fear and deep-seated loathing to a member of the Chaliced Commissariat. As a member of this organisation, you gain a +10 bonus on Inquiry and Intimidate Tests when used against members of the Imperial Guard or PDF. You take a –10 penalty, however, when Testing Charm or Command on the same groups. Note: This Trait depends as much on the uniform, manner and bearing as anything else, and if the character is otherwise dressed, unrecognised or disguised its effects do not apply."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Knave of Pistols",
+   "page": 74,
+   "text": [
+    "Metallican Gunslingers are notoriously proud of their skill with pistols and eschew all other ranged weapons. With this Trait, you may not acquire new Basic or Heavy Weapon Training talents and may only take Exotic Weapon Training for pistols. If you already have training in ranged weapons that are not pistols, you may still use these Talents, but you take a –10 penalty on Ballistic Skill Tests."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "True Believer",
+   "page": 90,
+   "text": [
+    "As a true believer, you must cleave to the Ludmillan Dictates (see sidebar). Violating these dictates or acting against their teachings (even if under direct order or pain of death) causes you profound discomfort and mental stress. In such instances, you must succeed on a Willpower Test. If you fail, roll on the Shock Table in Dark Heresy (see page 233). The GM sets the Difficulty based on the severity of the breach of faith."
+   ],
+   "kind": "creature"
+  },
+  {
+   "name": "Nascent Power",
+   "page": 91,
+   "text": [
+    "Restriction: Characters with Psy Ratings can never have this Trait. You harbour incredible and uncontrollable psychic power. At times, the power within you is so great it threatens to break reality around you. At other times, it submits to your will with ease. You gain a single random Minor Psychic Power (see Minor Powers in Chapter VI: Psychic Powers in Dark Heresy). This power never changes and you can use it automatically without making a Power Roll and without generating Psychic Phenomena. At the start of every gaming session you gain a number of Psychic Powers equal to 1d10 – your Willpower Bonus. If this results in 0 or less, you gain no powers that session. These powers are randomly chosen and can be from several Disciplines. You may use these powers automatically without making a Power Roll, but each use generates Psychic Phenomena."
+   ],
+   "kind": "creature"
+  }
+ ]
+}
