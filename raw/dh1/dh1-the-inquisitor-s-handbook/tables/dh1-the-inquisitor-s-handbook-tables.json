@@ -2156,9 +2156,9 @@
       "Clip": "4",
       "Rld": "Full",
       "Special": "Accurate, Reliable",
-      "Wt": "10kg 2,000 Very Rare",
-      "Cost": "",
-      "Availability": ""
+      "Wt": "10kg",
+      "Cost": "2,000",
+      "Availability": "Very Rare"
      },
      "section": "SP Weapons",
      "y": 476.0
@@ -2488,6 +2488,24 @@
      },
      "section": "Grenades",
      "y": 717.0
+    },
+    {
+     "cells": {
+      "Name": "Nail Bomb",
+      "Class": "Thrown",
+      "Range": "SB×3m",
+      "RoF": "S/–/–",
+      "Dam": "1d10+1 X",
+      "Pen": "0",
+      "Clip": "1",
+      "Rld": "—",
+      "Special": "Blast (2), Unreliable",
+      "Wt": "1kg",
+      "Cost": "20",
+      "Availability": "Average"
+     },
+     "section": "Grenades",
+     "y": 733.0
     }
    ],
    "header_x": [
@@ -2511,7 +2529,8 @@
     "baselines": [
      685.5,
      701.5,
-     717.0
+     717.0,
+     733.0
     ]
    }
   },
@@ -9745,9 +9764,9 @@
       "Clip": "4",
       "Rld": "Full",
       "Special": "Accurate, Reliable",
-      "Wt": "10kg 2,000 Very Rare",
-      "Cost": "",
-      "Availability": ""
+      "Wt": "10kg",
+      "Cost": "2,000",
+      "Availability": "Very Rare"
      },
      "section": "Solid Projectile Weapons",
      "y": 526.0
@@ -9950,9 +9969,9 @@
       "Clip": "200",
       "Rld": "2 Full",
       "Special": "Tearing, Unreliable",
-      "Wt": "60kg 7,000 Very Rare",
-      "Cost": "",
-      "Availability": ""
+      "Wt": "60kg",
+      "Cost": "7,000",
+      "Availability": "Very Rare"
      },
      "section": "Solid Projectile Weapons",
      "y": 67.5

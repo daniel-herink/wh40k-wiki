@@ -341,7 +341,7 @@ def collect(manifest, raw_dir: Path, only, aliases, skip_pages=None, overrides=N
                     e = {"match": "linked" if "heading" in d else "exact", "text": text, "page": d["page"],
                          "heading": d.get("heading")}
                 it["appearances"].append({
-                    "reprint": errata or t["page"] in skip_pages.get(rec["slug"], ()),
+                    "reprint": errata or t["page"] in skip_pages.get(rec["slug"], ()), "errata": errata,
                     "line": rec["line"], "slug": rec["slug"], "authority": rec["authority"],
                     "priority": rec["priority"], "book_type": rec["book_type"], "page": t["page"],
                     "table_title": row_title, "section": r.get("section"), "cells": {**norm_cells(r["cells"], t["header"]),
@@ -351,16 +351,21 @@ def collect(manifest, raw_dir: Path, only, aliases, skip_pages=None, overrides=N
                     "desc_match": e.get("match"), "desc_heading": e.get("heading"),
                     "categories": e.get("categories", []), "kind": kind,
                 })
-    # errata and reprint pages (data/reprint_pages.json): drop those appearances when the item is printed anywhere else; an
-    # item seen ONLY on a reprint page is kept (user decision) and reported for review
+    # errata and reprint pages (data/reprint_pages.json): drop those appearances when the item is printed anywhere else.
+    # Reprint pages are only a completeness check (user decision): an item seen ONLY there gets no entity and is
+    # reported, because its real row was missed or has another name. An item seen only in errata is kept and reported.
     reprint_only = []
     for key, it in list(items.items()):
         real = [a for a in it["appearances"] if not a["reprint"]]
         if real:
             it["appearances"] = real
         elif it["appearances"]:
-            a = it["appearances"][0]
-            reprint_only.append(f"{it['name']}  ({a['slug']} p{a['page']})")
+            kept = [a for a in it["appearances"] if a["errata"]]
+            a = (kept or it["appearances"])[0]
+            reprint_only.append(f"{it['name']}  ({a['slug']} p{a['page']})" + ("" if kept else "  MISSING: no entity"))
+            it["appearances"] = kept
+            if not kept:
+                del items[key]
     return items, book_meta, reprint_only
 
 
@@ -653,8 +658,8 @@ def main() -> int:
     items, book_meta, reprint_only = collect(manifest, args.raw_dir, args.only, aliases, skip_pages, overrides)
     args.review.parent.mkdir(parents=True, exist_ok=True)
     (args.review.parent / "reprint_only_items.txt").write_text(
-        "Items found only on reprint pages (data/reprint_pages.json) or only in errata documents. Kept as\n"
-        "entities; check they are real.\n\n"
+        "Items found only in errata documents (kept as entities), or only on reprint pages (data/reprint_pages.json;\n"
+        "marked MISSING, no entity: find the real row, or add an alias if it is printed under another name).\n\n"
         + "\n".join(sorted(reprint_only)) + "\n")
     today = dt.date.today().isoformat()
     sa = args.aliases.parent / "see_also.json"

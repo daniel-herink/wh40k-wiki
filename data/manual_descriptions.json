@@ -767,27 +767,9 @@
  },
  {
   "slug": "dh1-the-inquisitor-s-handbook",
-  "name": "Disposable ML",
-  "page": 175,
-  "heading": "Disposable Launcher"
- },
- {
-  "slug": "dh1-the-inquisitor-s-handbook",
   "name": "Burst",
   "page": 161,
   "heading": "Anoxis Burst Pattern Flamer"
- },
- {
-  "slug": "dh1-the-inquisitor-s-handbook",
-  "name": "Heavy Crossbow",
-  "page": 94,
-  "heading": "Heavy Crossbow"
- },
- {
-  "slug": "dh1-the-inquisitor-s-handbook",
-  "name": "Iocanthos Blunderbuss",
-  "page": 94,
-  "heading": "Iocanthos Blunderbuss"
  },
  {
   "slug": "dh1-the-inquisitor-s-handbook",
@@ -885,7 +867,8 @@
   "name": "Reliquary Blade",
   "page": 70,
   "heading": "ReliQuaRY sWoRd",
-  "display": "Reliquary Sword"
+  "display": "Reliquary Sword",
+  "note": "same item (user decision): the table says Reliquary Blade, the text Reliquary Sword"
  },
  {
   "slug": "dh1-the-radical-s-handbook",
@@ -1229,6 +1212,6 @@
   "page": 137,
   "heading": "LEAPER MINE",
   "display": "Leaper Mine",
-  "note": "by inference: the p148 table has a Hopper Mine and no Leaper Mine; the text has a Leaper Mine and no Hopper Mine"
+  "note": "same item (user decision): the p148 table says Hopper Mine, the text Leaper Mine"
  }
 ]

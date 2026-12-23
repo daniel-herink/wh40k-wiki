@@ -1789,6 +1789,21 @@
    "categories": []
   },
   {
+   "table": 14,
+   "row": 1,
+   "name": "Nail Bomb",
+   "kind": "weapon-ranged",
+   "table_page": 122,
+   "section": "Grenades",
+   "match": "linked",
+   "chapter": 4,
+   "page": 123,
+   "heading": "Nail Bomb",
+   "text": "The confines and dense crowds of a hive make weapons such as frag grenades perfectly suited to sowing terror and destruction there. For this reason anti-personnel devices are usually heavily proscribed, but that doesn’t stop the more inventive criminal scum from fashioning their own. The nail bomb presented here is an explosive charge packed around with rusted nails, metal spoil, crushed glass and other assorted nastiness, all packed into a convenient length of pipe or an old food canister and fitted with a home-made fuse that hopefully is reliable enough not to kill the user. That any civilisation is “three missed meals away from anarchy” is an adage that has held true since long before the Imperium and applies doubly in the case of a hive world. In any given hive, millions must live together in jostling proximity, utterly dependant on a complex and gargantuan infrastructure for the mere basics of daily life such as food, power, light and even clean air. If widespread rioting, unrest or serious disorder is allowed to ferment it is possible that the threads binding the hive together may be broken—and millions may suffer as a result. It is said by some that this is one reason why the phenomena of the “underhive” is allowed to exist in some form or another on most hive worlds, as",
+   "chars": 1298,
+   "categories": []
+  },
+  {
    "table": 15,
    "row": 0,
    "name": "Chain Knife",
@@ -6103,13 +6118,9 @@
    "kind": "weapon-ranged",
    "table_page": 252,
    "section": "Launchers",
-   "match": "linked",
+   "match": null,
    "chapter": 9,
-   "categories": [],
-   "page": 175,
-   "heading": "Disposable Launcher",
-   "text": "Class: Basic (Launcher) This weapon is popular with PDF forces as it is simple to use and requires no loading or reloading. These weapons normally come pre-loaded with a single frag or krak missile. Some disposable launchers come loaded with rocket-propelled frag or krak grenades instead—these versions are half the normal cost.",
-   "chars": 329
+   "categories": []
   },
   {
    "table": 66,
@@ -6335,13 +6346,9 @@
    "kind": "weapon-ranged",
    "table_page": 253,
    "section": "Primitive Ranged Weapons",
-   "match": "linked",
+   "match": null,
    "chapter": 9,
-   "categories": [],
-   "page": 94,
-   "heading": "Heavy Crossbow",
-   "text": "Class: Basic (Primitive) The heavy crossbow or arbalest is a ranged weapon of considerable size and is capable of delivering bolts with astonishing force, easily able to punch through primitive armour. Heavy crossbows find use in the endless wars of feudal kings, whilst others are gaudy, hunting toys of the nobility. In either case, the hefty damage that these weapons inflict is not to be ignored.",
-   "chars": 400
+   "categories": []
   },
   {
    "table": 69,
@@ -6350,13 +6357,9 @@
    "kind": "weapon-ranged",
    "table_page": 253,
    "section": "Primitive Ranged Weapons",
-   "match": "linked",
+   "match": null,
    "chapter": 9,
-   "categories": [],
-   "page": 94,
-   "heading": "Iocanthos Blunderbuss",
-   "text": "Class: Basic (Primitive) A common primitive form of the black powder weapon is the blunderbuss. Essentially a large metal tube equipped with a primitive firing mechanism, these weapons are favoured for their ease of use and the havoc that they cause more than the damage they deal. Blunderbusses are also worthy of note for their seemingly indestructible ability to fire anything placed into the barrel, and it is unsurprising to know that they are also called “scrappers” or “pelters” on some worlds, referring largely to their foraged ammunition. A particular example, the Iocanthos blunderbuss has a notoriously short range but a very wide spray from its conelike bore. Anything unlucky enough to be standing in front of one when its fired is likely to badly lacerated with metal scrap, lead shot and burning embers.",
-   "chars": 819
+   "categories": []
   },
   {
    "table": 69,

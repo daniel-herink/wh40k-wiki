@@ -381,6 +381,12 @@ def repair(cells):
     # Name | Class | Range: "Haywire Grenade Thrown SBx3" / "Kraken Tooth Dagger Melee/Thrown" (Class empty)
     CLS = r"(?:Melee|Thrown|Pistol|Basic|Heavy|Vehicle|Mounted)(?:\s*(?:[,/]|or)\s*(?:Melee|Thrown))?[†‡*]*"
     RNG = r"(?:SB\s*[x×]\s*\d+m?|\d+\s*[x×]\s*SB|[\d,.]+\s*k?m|—)"
+    # Name | Class | Range | RoF | Dam all in Name: "Nail Bomb Thrown SB×3m S/–/– 1d10+1 X" (DH1 Inquisitor's Handbook
+    # p122): take the Dam off the end; the rule below splits the rest
+    if all(c in cells and not cells[c] for c in ("Class", "Range", "RoF", "Dam")):
+        m = re.match(rf"^(.*\s{CLS}\s+{RNG}\s+\S+/\S*/\S*)\s+(\d*d\d+(?:\s*[+–-]\s*\d+)?\s*[IREX][†‡*]*)$", cells["Name"])
+        if m:
+            cells["Name"], cells["Dam"] = m.group(1), m.group(2)
     if "Class" in cells and not cells["Class"]:
         m = re.match(rf"^(.*?)\s+({CLS})(?:\s+({RNG}))?(?:\s+(\S+/\S*/\S*))?(?:\s+([–—]))?$", cells["Name"])
         if m and m.group(5) and not (m.group(4) and "Dam" in cells and not cells["Dam"]):
@@ -463,6 +469,11 @@ def repair(cells):
         m = re.match(r"^([\d.]*\d\s*kg)\s+([\d,]+|—|–|-)$", cells["Wt"])
         if m:
             cells["Wt"], cells["Cost"] = m.group(1), m.group(2)
+    # Wt | Cost | Availability: "10kg 2,000 Very Rare" with both empty (DH1 Inquisitor's Handbook p122 Nomad)
+    if all(c in cells for c in ("Wt", "Cost", "Availability")) and not cells["Cost"] and not cells["Availability"]:
+        m = re.match(r"^([\d.]*\d\s*kg)\s+([\d,]+)\s+(" + AVAIL_RE.pattern + r")$", cells["Wt"])
+        if m:
+            cells["Wt"], cells["Cost"], cells["Availability"] = m.group(1), m.group(2), m.group(3)
     # Wt | Availability: "14 kg Extremely Rare" with Availability empty
     if "Wt" in cells and "Availability" in cells and not cells["Availability"]:
         m = re.match(r"^([\d.]+\s*(?:kg)?|—)\s+([A-Z].+)$", cells["Wt"])

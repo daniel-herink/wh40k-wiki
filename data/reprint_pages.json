@@ -1,5 +1,5 @@
 {
-  "_comment": "Pages whose tables only reprint items printed elsewhere (user decision). Their rows are not used as sources; an item found ONLY on such a page is kept and listed in logs/reprint_only_items.txt for review. Pages are the tables' page numbers (PDF page).",
+  "_comment": "Pages whose tables only reprint items printed elsewhere (user decision). Never a source for items, only a completeness check: an item found ONLY on such a page gets no entity and is listed as MISSING in logs/reprint_only_items.txt. Pages are the tables' page numbers (PDF page).",
   "dh1-the-inquisitor-s-handbook": {
     "pages": [
       251,

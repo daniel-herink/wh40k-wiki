@@ -13,6 +13,7 @@ sources:
   - "bc/bc-core-rulebook p166"
   - "ow/ow-core-rulebook p186"
   - "dh2/dh2-core-rulebook p160"
+aliases: ["Improvised Weapon"]
 class: ["Melee"]
 ---
 

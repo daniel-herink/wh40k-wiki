@@ -4225,7 +4225,7 @@ mechanically simple weapon to defend against Hive Volg’s many treacherous form
 | Mariette | Pistol | 20m | S/–/– | 2d5+3 I | 0 | 1 | 2 Full | — | 0.5kg | 400 | Rare |
 | Mercy Killer | Pistol | 20m | S/–/– | 1d10+2 I | 0 | 1 | 2 Full | Inaccurate, Unreliable | 1kg | 10 | Plentiful |
 | Meat Hammer | Basic | 30m | S/–/– | 2d5+6 I | 0 | 1 | 3 Full | Scatter, Tearing | 5kg | 80 | Scarce |
-| Nomad | Basic | 250m | S/–/– | 1d10+5 I | 3 | 4 | Full | Accurate, Reliable | 10kg 2,000 Very Rare |  |  |
+| Nomad | Basic | 250m | S/–/– | 1d10+5 I | 3 | 4 | Full | Accurate, Reliable | 10kg | 2,000 | Very Rare |
 | Phobos Stubber | Pistol | 30m | S/3/– | 1d10+3 I | 0 | 9 | Full | — | 1.3kg | 50 | Plentiful |
 | Puritan-14 | Pistol | 20m | S/3/6 | 1d10+2 I | 0 | 14 | Full | — | 1.7kg | 100 | Scarce |
 | Puritan-14 (Shotgun) | Pistol | 15m | S/–/– | 1d10+4 I | 0 | 1 | Full | Scatter |  |  |  |
@@ -4246,8 +4246,7 @@ mechanically simple weapon to defend against Hive Volg’s many treacherous form
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | **Grenades** |  |  |  |  |  |  |  |  |  |  |  |
 | Choke Gas | Thrown | SB×3m | S/–/– | Special | 0 | 1 | — | Blast (1d10+3) | 0.5kg | 40 | Scarce |
-
-Nail Bomb Thrown SB×3m S/–/– 1d10+1 X 0 1 — Blast (2), Unreliable 1kg 20 Average
+| Nail Bomb | Thrown | SB×3m | S/–/– | 1d10+1 X | 0 | 1 | — | Blast (2), Unreliable | 1kg | 20 | Average |
 
 <!-- page 123 -->
 
@@ -8919,7 +8918,7 @@ Maximal 40m 1d10+10 E 6 Overheats, Recharge Unreliable Maximal 4d10+10 E 8 Blast
 | Hunting Rifle | Basic | 150m | S/–/– | 1d10+3 I | 0 | 5 | Full | Accurate | 5kg | 100 | Scarce |
 | Ironclaw | Basic | 30m | S/2/– | 1d10+4 I | 0 | 12 | Full | Reliable, Scatter | 6.5kg | 80 | Scarce |
 | Meat Hammer | Basic | 30m | S/–/– | 2d5+6 I | 0 | 1 | 3 Full | Scatter, Tearing | 5kg | 80 | Scarce |
-| Nomad | Basic | 250m | S/–/– | 1d10+5 I | 3 | 4 | Full | Accurate, Reliable | 10kg 2,000 Very Rare |  |  |
+| Nomad | Basic | 250m | S/–/– | 1d10+5 I | 3 | 4 | Full | Accurate, Reliable | 10kg | 2,000 | Very Rare |
 | Pump-action Shotgun | Basic | 30m | S/–/– | 1d10+4 I | 0 | 8 | 2 Full | Scatter | 5kg | 75 | Average |
 | Shotgun | Basic | 30m | S/–/– | 1d10+4 I | 0 | 2 | 2 Full | Reliable, Scatter | 5kg | 60 | Common |
 | Slayer | Basic | 30m | S/–/– | 1d10+4 I | 0 | 6 | 3 Full | Scatter | 3.5kg | 70 | Average |
@@ -8935,7 +8934,7 @@ Maximal 40m 1d10+10 E 6 Overheats, Recharge Unreliable Maximal 4d10+10 E 8 Blast
 | Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | **Solid Projectile Weapons** |  |  |  |  |  |  |  |  |  |  |  |
-| Assault Cannon | Heavy | 120m | –/–/10 | 3d10+5 I | 5 | 200 | 2 Full | Tearing, Unreliable | 60kg 7,000 Very Rare |  |  |
+| Assault Cannon | Heavy | 120m | –/–/10 | 3d10+5 I | 5 | 200 | 2 Full | Tearing, Unreliable | 60kg | 7,000 | Very Rare |
 | Autocannon | Heavy | 300m | S/2/5 | 4d10+5 I | 4 | 20 | 2 Full | — | 55kg | 1,000 | Scarce |
 | Heavy Stubber | Heavy | 120m | –/–/10 | 1d10+4 I | 3 | 200 | 2 Full | — | 35kg | 750 | Scarce |
 | Shotcannon | Heavy | 40m | S/3/– | 2d10 I | 0 | 24 | 2 Full | Scatter, Unreliable | 12kg | 700 | Scarce |

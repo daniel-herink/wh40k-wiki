@@ -7,7 +7,8 @@ updated: 2026-12-22
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
-  - "dh1/dh1-the-inquisitor-s-handbook p253"
+  - "dh1/dh1-the-inquisitor-s-handbook p96"
+aliases: ["Crossbow, Heavy"]
 class: ["Basic"]
 ---
 
@@ -17,7 +18,7 @@ class: ["Basic"]
 
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 253 | Basic | 80m | S/–/– | 1d10+4 R | 2 | 1 | 4 Full | Primitive | 5 kg | 75 | Rare |
+| DH1 The Inquisitor's Handbook (as “Crossbow, Heavy”) | 96 | Basic | 80m | S/–/– | 1d10+4 R | 2 | 1 | 4 Full | Primitive | 5 kg | 75 | Rare |
 
 ## Description
 

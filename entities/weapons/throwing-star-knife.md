@@ -8,6 +8,7 @@ lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
   - "dh1/dh1-core-rulebook p140"
+aliases: ["Throwing Star"]
 class: ["Thrown"]
 ---
 

@@ -9,6 +9,7 @@ tags: [weapon, line-dh1, line-rt]
 sources:
   - "dh1/dh1-the-inquisitor-s-handbook p178"
   - "rt/rt-intothestorm p114"
+aliases: ["Disposable ML"]
 class: ["Heavy"]
 ---
 

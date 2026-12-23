@@ -1315,7 +1315,7 @@ _Source: DW ritesofbattle, p. 138_
 
 | Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 254 | Thrown | SB×3m | 1d10+1 X | 0 | Blast (2), Unreliable | 1 kg | 20 | Average |
+| DH1 The Inquisitor's Handbook | 122 | Thrown | SB×3m | 1d10+1 X | 0 | Blast (2), Unreliable | 1 kg | 20 | Average |
 
 ### Description
 
