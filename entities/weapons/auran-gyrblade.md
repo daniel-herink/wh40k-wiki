@@ -3,7 +3,7 @@ title: "Auran Gyrblade"
 slug: auran-gyrblade
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [dw]
 tags: [weapon, line-dw, no-description]
 sources:
@@ -15,9 +15,9 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt |
-|---|---|---|---|---|---|---|---|---|---|---|
-| DW emperorprotects | 29 | Melee | – | – | 1d10 R | 0 | – | N/A | Primitive, Special* | 3 kg |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| DW emperorprotects | 29 | official | Melee | – | – | 1d10 R | 0 | – | N/A | Primitive, Special* | 3 kg |
 
 ## Description
 

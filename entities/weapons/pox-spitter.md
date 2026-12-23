@@ -3,7 +3,7 @@ title: "Pox-Spitter"
 slug: pox-spitter
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [bc]
 tags: [weapon, line-bc]
 sources:
@@ -15,9 +15,9 @@ class: ["Pistol"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| BC Binding Contacts | 16 | Pistol | 35m | S/–/3 | 1d10+2 | 0 | 10 | Full | Felling (7), Tainted | 7 kg | Unique |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| BC Binding Contacts | 16 | official | Pistol | 35m | S/–/3 | 1d10+2 | 0 | 10 | Full | Felling (7), Tainted | 7 kg | Unique |
 
 ## Description
 

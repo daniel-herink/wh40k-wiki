@@ -3,7 +3,7 @@ title: "Draethri Pain Gauntlet"
 slug: draethri-pain-gauntlet
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -15,9 +15,9 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Radical's Handbook | 202 | Melee | — | — | 1d10+2 R | 0 | — | — | Shocking | 3 kg | 1,500 | Very Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 The Radical's Handbook | 202 | official | Melee | — | — | 1d10+2 R | 0 | — | — | Shocking | 3 kg | 1,500 | Very Rare |
 
 ## Description
 

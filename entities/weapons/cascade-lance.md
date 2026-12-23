@@ -3,7 +3,7 @@ title: "Cascade Lance"
 slug: cascade-lance
 type: weapon
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh2]
 tags: [weapon, line-dh2]
 sources:
@@ -16,10 +16,10 @@ class: ["Basic", "Melee"]
 
 ## Stats by game line
 
-| Source | Page | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH2 Enemies Without | 52 | Melee | Melee | – | – | 1d10+6 E | 8 | — | — | Concussive (1), Power Field | 6 kg | Near Unique |
-| DH2 Enemies Without | 52 | Ranged | Basic | 15m | S/–/– | 1d10+12 E | 10 | 1 | Half | Proven (5), Reliable | 6 kg | Near Unique |
+| Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH2 Enemies Without | 52 | official | Melee | Melee | – | – | 1d10+6 E | 8 | — | — | Concussive (1), Power Field | 6 kg | Near Unique |
+| DH2 Enemies Without | 52 | official | Ranged | Basic | 15m | S/–/– | 1d10+12 E | 10 | 1 | Half | Proven (5), Reliable | 6 kg | Near Unique |
 
 ## Description
 

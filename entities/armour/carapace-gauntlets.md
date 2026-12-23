@@ -3,7 +3,7 @@ title: "Carapace Gauntlets"
 slug: carapace-gauntlets
 type: armour
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [ow, dh2]
 tags: [armour, line-ow, line-dh2, no-description]
 sources:
@@ -15,10 +15,10 @@ sources:
 
 ## Stats by game line
 
-| Source | Page | Locations | AP | Wt | Availability |
-|---|---|---|---|---|---|
-| OW Core Rulebook | 196 | Arms | 5 | 2 kg | Rare |
-| DH2 Core Rulebook | 168 | Arms | 5 | 2 kg | Rare |
+| Source | Page | Authority | Locations | AP | Wt | Availability |
+|---|---|---|---|---|---|---|
+| OW Core Rulebook | 196 | official | Arms | 5 | 2 kg | Rare |
+| DH2 Core Rulebook | 168 | official | Arms | 5 | 2 kg | Rare |
 
 ## Description
 

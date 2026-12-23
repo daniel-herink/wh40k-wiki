@@ -3,7 +3,7 @@ title: "Warp Cannon"
 slug: warp-cannon
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [bc]
 tags: [weapon, line-bc]
 sources:
@@ -15,9 +15,9 @@ class: ["Heavy"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| BC Core Rulebook | 162 | Heavy | 100m | S/–/– | 3d10 E | 0 | 8 | 4 Full | Blast (3), Recharge, Warp Weapon | 30 kg | Near Unique |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| BC Core Rulebook | 162 | official | Heavy | 100m | S/–/– | 3d10 E | 0 | 8 | 4 Full | Blast (3), Recharge, Warp Weapon | 30 kg | Near Unique |
 
 ## Description
 

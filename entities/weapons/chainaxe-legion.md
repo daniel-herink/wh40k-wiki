@@ -3,7 +3,7 @@ title: "Chainaxe (Legion)"
 slug: chainaxe-legion
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dw, bc]
 tags: [weapon, line-dw, line-bc]
 sources:
@@ -17,10 +17,10 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW markofthexenos (as “Berzerker Axe”) | 127 | Melee | — | — | 1d10+4 R | 4 | — | — | Tearing | — | — |
-| BC Core Rulebook | 165 | Melee | — | — | 1d10+5 R | 3 | — | — | Tearing | 14 kg | Extremely Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DW markofthexenos (as “Berzerker Axe”) | 127 | official | Melee | — | — | 1d10+4 R | 4 | — | — | Tearing | — | — |
+| BC Core Rulebook | 165 | official | Melee | — | — | 1d10+5 R | 3 | — | — | Tearing | 14 kg | Extremely Rare |
 
 ## Description
 

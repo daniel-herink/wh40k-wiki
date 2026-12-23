@@ -3,7 +3,7 @@ title: "Ghibelline Howler Rifle"
 slug: ghibelline-howler-rifle
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [bc]
 tags: [weapon, line-bc]
 sources:
@@ -15,9 +15,9 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| BC Tome of Excess | 38 | Basic | 90m | S/–/– | 2d10 E | 4 | 36 | Full | Accurate, Concussive (0), Overcharge | 16 kg | Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| BC Tome of Excess | 38 | official | Basic | 90m | S/–/– | 2d10 E | 4 | 36 | Full | Accurate, Concussive (0), Overcharge | 16 kg | Rare |
 
 ## Description
 

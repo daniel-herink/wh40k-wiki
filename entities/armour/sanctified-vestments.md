@@ -3,7 +3,7 @@ title: "Sanctified Vestments"
 slug: sanctified-vestments
 type: armour
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [ow]
 tags: [armour, line-ow]
 sources:
@@ -14,9 +14,9 @@ sources:
 
 ## Stats by game line
 
-| Source | Page | Locations | AP | Wt | Availability |
-|---|---|---|---|---|---|
-| OW Shield of Humanity | 131 | Arms, Body, Legs | 5 | 12 kg | Rare |
+| Source | Page | Authority | Locations | AP | Wt | Availability |
+|---|---|---|---|---|---|---|
+| OW Shield of Humanity | 131 | official | Arms, Body, Legs | 5 | 12 kg | Rare |
 
 ## Description
 

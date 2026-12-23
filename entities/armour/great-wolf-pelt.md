@@ -3,7 +3,7 @@ title: "Great Wolf Pelt"
 slug: great-wolf-pelt
 type: armour
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dw]
 tags: [armour, line-dw]
 sources:
@@ -14,9 +14,9 @@ sources:
 
 ## Stats by game line
 
-| Source | Page | Locations | AP | Wt | Req | Renown |
-|---|---|---|---|---|---|---|
-| DW firstfounding | 101 | Body | 0 | 2 kg | 10 | Respected |
+| Source | Page | Authority | Locations | AP | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|
+| DW firstfounding | 101 | official | Body | 0 | 2 kg | 10 | Respected |
 
 ## Description
 

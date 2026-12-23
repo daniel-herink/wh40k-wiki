@@ -3,7 +3,7 @@ title: "Xeno Mesh"
 slug: xeno-mesh
 type: armour
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1, rt]
 tags: [armour, line-dh1, line-rt, no-description]
 sources:
@@ -15,10 +15,10 @@ sources:
 
 ## Stats by game line
 
-| Source | Page | Locations | AP | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 146 | Arms, Body, Legs | 4 | 2 kg | 375 | Rare |
-| RT Core Rulebook | 139 | Arms, Body, Legs | 3 | 2 kg | — | Rare |
+| Source | Page | Authority | Locations | AP | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 146 | official | Arms, Body, Legs | 4 | 2 kg | 375 | Rare |
+| RT Core Rulebook | 139 | official | Arms, Body, Legs | 3 | 2 kg | — | Rare |
 
 ## Description
 

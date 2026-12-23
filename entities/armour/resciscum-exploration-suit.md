@@ -3,7 +3,7 @@ title: "Resciscum Exploration Suit"
 slug: resciscum-exploration-suit
 type: armour
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [rt]
 tags: [armour, line-rt]
 sources:
@@ -14,9 +14,9 @@ sources:
 
 ## Stats by game line
 
-| Source | Page | Locations | AP | Wt | Availability |
-|---|---|---|---|---|---|
-| RT Stars of Inequity | 94 | All | 4 | 22 kg | Rare |
+| Source | Page | Authority | Locations | AP | Wt | Availability |
+|---|---|---|---|---|---|---|
+| RT Stars of Inequity | 94 | official | All | 4 | 22 kg | Rare |
 
 ## Description
 

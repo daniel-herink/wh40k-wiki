@@ -477,5 +477,308 @@
         }
       ]
     }
+  },
+  "rt-eldar-character-guide": {
+    "54": {
+      "Shuriken Pistol": [
+        {
+          "name": "Shuriken Pistol",
+          "desc": {
+            "page": 46,
+            "between": [
+              "Shuriken weapons are graceful",
+              " Splinter Weapons These"
+            ]
+          }
+        }
+      ],
+      "Splinter Pistol": [
+        {
+          "name": "Splinter Pistol",
+          "desc": {
+            "page": 46,
+            "between": [
+              "These cruel weapons used by",
+              ""
+            ]
+          }
+        }
+      ],
+      "Splinter Rifle": [
+        {
+          "name": "Splinter Rifle",
+          "desc": {
+            "page": 46,
+            "between": [
+              "These cruel weapons used by",
+              ""
+            ]
+          }
+        }
+      ],
+      "Eldar Chainsword": [
+        {
+          "name": "Chainsword (Eldar)"
+        }
+      ],
+      "Xenofilament Grenade": [
+        {
+          "name": "Filament",
+          "desc": {
+            "page": 47,
+            "between": [
+              "The exotic filament grenade",
+              " Exotic Ranged Weaponry:"
+            ]
+          }
+        }
+      ],
+      "Dragon’s Breath": [
+        {
+          "name": "Dragon's Breath",
+          "desc": {
+            "page": 47,
+            "between": [
+              "As elegant and deceptively",
+              " Eldar Blaster Some"
+            ]
+          }
+        }
+      ],
+      "Eldar Firepike": [
+        {
+          "name": "Firepike"
+        }
+      ],
+      "Eldar Fusion Gun": [
+        {
+          "name": "Fusion Gun",
+          "desc": {
+            "page": 48,
+            "between": [
+              "Similar to meltaguns in",
+              " Hawk's Talon Capable"
+            ]
+          }
+        }
+      ],
+      "Eldar Hawk’s Talon": [
+        {
+          "name": "Hawk's Talon",
+          "desc": {
+            "page": 48,
+            "between": [
+              "Capable of unleashing a",
+              " Spinneret Rifle A rare"
+            ]
+          }
+        }
+      ],
+      "Eldar Hawk’s Talon (Melee)": [
+        {
+          "name": "Hawk's Talon (Melee)",
+          "desc": {
+            "page": 48,
+            "between": [
+              "Capable of unleashing a",
+              " Spinneret Rifle A rare"
+            ]
+          }
+        }
+      ],
+      "Eldar Spinneret Rifle": [
+        {
+          "name": "Spinneret Rifle",
+          "desc": {
+            "page": 48,
+            "between": [
+              "A rare and strange weapon",
+              " Mandiblasters An Eldar"
+            ]
+          }
+        }
+      ],
+      "Swooping Hawk Grenade Pack": [
+        {
+          "name": "Swooping Hawk Grenade Pack",
+          "desc": {
+            "page": 49,
+            "between": [
+              "A pack utilized by the Swooping",
+              " Exotic Melee Weapons"
+            ]
+          }
+        }
+      ],
+      "Singing Spear (Thrown)": [
+        {
+          "name": "Singing Spear (Thrown)",
+          "desc": {
+            "page": 50,
+            "between": [
+              "Singing spears are weapons",
+              " Void Sabre Supposedly"
+            ]
+          }
+        }
+      ],
+      "Eldar Biting Blade": [
+        {
+          "name": "Eldar Biting Blade",
+          "desc": {
+            "page": 50,
+            "between": [
+              "Reminiscent of the massive",
+              " Mirrorswords Exquisitely"
+            ]
+          }
+        }
+      ],
+      "Eldar Mirrorswords": [
+        {
+          "name": "Eldar Mirrorswords",
+          "desc": {
+            "page": 50,
+            "between": [
+              "Exquisitely balanced for",
+              " Singing Spear Singing"
+            ]
+          }
+        }
+      ],
+      "Witchblade": [
+        {
+          "name": "Witchblade",
+          "desc": {
+            "page": 50,
+            "between": [
+              "Witchblades are psychically",
+              " #### Witch-Edge"
+            ]
+          }
+        }
+      ],
+      "Eldar Aspect Armor": [
+        {
+          "name": "Eldar Aspect Armour"
+        }
+      ],
+      "Eldar Raider Armor": [
+        {
+          "name": "Eldar Raider Armour"
+        }
+      ],
+      "Eldar Rune Armor": [
+        {
+          "name": "Eldar Rune Armour"
+        }
+      ],
+      "Eldar Void Armor": [
+        {
+          "name": "Eldar Void Armour"
+        }
+      ],
+      "Ghosthelm": [
+        {
+          "name": "Ghosthelm",
+          "desc": {
+            "page": 51,
+            "between": [
+              "Covered in spidery, arcane",
+              ""
+            ]
+          }
+        }
+      ],
+      "Force Shield": [
+        {
+          "name": "Eldar Forceshield"
+        }
+      ],
+      "Grav Platform": [
+        {
+          "name": "Eldar Grav-platform",
+          "desc": {
+            "page": 52,
+            "between": [
+              "Commonly used by the Guardian",
+              " Runes of Warding Farseers"
+            ]
+          },
+          "category": "tools"
+        }
+      ],
+      "Rune of Warding": [
+        {
+          "name": "Runes of Warding",
+          "desc": {
+            "page": 52,
+            "between": [
+              "Farseers often embellish",
+              ""
+            ],
+            "more": [
+              53,
+              "Characteristic in metres",
+              " Runes of Witnessing Farseers"
+            ]
+          }
+        }
+      ],
+      "Rune of Witnessing": [
+        {
+          "name": "Runes of Witnessing",
+          "desc": {
+            "page": 53,
+            "between": [
+              "Farseers carry countless",
+              " Spectre Jetpack A Jetpack"
+            ]
+          }
+        }
+      ],
+      "Spectre Jetpack": [
+        {
+          "name": "Spectre Jetpack",
+          "desc": {
+            "page": 53,
+            "between": [
+              "A Jetpack utilized by",
+              " Spirit Stones Craftworld"
+            ]
+          }
+        }
+      ],
+      "Spirit Stone": [
+        {
+          "name": "Spirit Stone",
+          "desc": {
+            "page": 53,
+            "between": [
+              "Craftworld Eldar carry",
+              " Swooping Hawk Wings These"
+            ]
+          }
+        }
+      ],
+      "Warp Jump Generator": [
+        {
+          "name": "Warp Jump Generator",
+          "desc": {
+            "page": 53,
+            "between": [
+              "This wargear allows the Warp",
+              " Gear Rarity, Weight"
+            ]
+          }
+        }
+      ],
+      "Flip-Belt": [
+        {
+          "name": "Flip-Belt",
+          "category": "tools"
+        }
+      ]
+    }
   }
 }

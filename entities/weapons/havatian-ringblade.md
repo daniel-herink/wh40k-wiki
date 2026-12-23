@@ -3,7 +3,7 @@ title: "Havatian Ringblade"
 slug: havatian-ringblade
 type: weapon
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh2]
 tags: [weapon, line-dh2]
 sources:
@@ -16,10 +16,10 @@ class: ["Melee", "Thrown"]
 
 ## Stats by game line
 
-| Source | Page | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH2 Enemies Without | 53 | Melee | Melee | – | – | 1d10+4 R | 3 | – | – | Razor Sharp | 1 kg | Extremely Rare |
-| DH2 Enemies Without | 53 | Ranged | Thrown | 3xSB | S/–/– | 1d10+6 X | 6 | 1 | – | Blast (2), Corrosive | 1 kg | Extremely Rare |
+| Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH2 Enemies Without | 53 | official | Melee | Melee | – | – | 1d10+4 R | 3 | – | – | Razor Sharp | 1 kg | Extremely Rare |
+| DH2 Enemies Without | 53 | official | Ranged | Thrown | 3xSB | S/–/– | 1d10+6 X | 6 | 1 | – | Blast (2), Corrosive | 1 kg | Extremely Rare |
 
 ## Description
 

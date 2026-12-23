@@ -3,7 +3,7 @@ title: "Refractor Field (Lathe-pattern)"
 slug: refractor-field-lathe-pattern
 type: force-field
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1]
 tags: [force-field, line-dh1]
 sources:
@@ -14,9 +14,9 @@ sources:
 
 ## Stats by game line
 
-| Source | Page | Protection | Wt | Availability |
-|---|---|---|---|---|
-| DH1 Ascension | 145 | 30 | 0.5 kg | Very Rare |
+| Source | Page | Authority | Protection | Wt | Availability |
+|---|---|---|---|---|---|
+| DH1 Ascension | 145 | official | 30 | 0.5 kg | Very Rare |
 
 ## Description
 

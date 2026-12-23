@@ -3,7 +3,7 @@ title: "Shotlas"
 slug: shotlas
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -15,9 +15,9 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|
-| RT hostileacquisitions | 50 | Basic | 20m | S/3/– | 1d10+4 E | 1 | 40 | 2 Full | 4 kg | Scarce |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT hostileacquisitions | 50 | official | Basic | 20m | S/3/– | 1d10+4 E | 1 | 40 | 2 Full | 4 kg | Scarce |
 
 ## Description
 

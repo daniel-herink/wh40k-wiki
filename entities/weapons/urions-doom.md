@@ -3,7 +3,7 @@ title: "Urion's Doom"
 slug: urions-doom
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -15,9 +15,9 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW ritesofbattle | 159 | Basic | 120m | S/2/4 | 2d10+5 X | 5 | 60 | 2 Full | Storm, Tearing | 26 kg | 35 | Famed |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DW ritesofbattle | 159 | official | Basic | 120m | S/2/4 | 2d10+5 X | 5 | 60 | 2 Full | Storm, Tearing | 26 kg | 35 | Famed |
 
 ## Description
 

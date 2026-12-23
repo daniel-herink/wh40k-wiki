@@ -3,7 +3,7 @@ title: "Disposable Launcher"
 slug: disposable-launcher
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1, rt]
 tags: [weapon, line-dh1, line-rt]
 sources:
@@ -17,10 +17,10 @@ class: ["Heavy"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 178 | Heavy | 175m | S/–/– | † | † | 1 | — | † | 30 kg | 800 | Rare |
-| RT intothestorm | 114 | Heavy | 200m | S/-/- | 3d10+3 X | 4 | 1 | N/A | — | 10 kg | — | Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 178 | official | Heavy | 175m | S/–/– | † | † | 1 | — | † | 30 kg | 800 | Rare |
+| RT intothestorm | 114 | official | Heavy | 200m | S/-/- | 3d10+3 X | 4 | 1 | N/A | — | 10 kg | — | Rare |
 
 ## Description
 

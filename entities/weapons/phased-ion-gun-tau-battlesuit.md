@@ -3,7 +3,7 @@ title: "Phased Ion Gun (Tau Battlesuit)"
 slug: phased-ion-gun-tau-battlesuit
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -17,10 +17,10 @@ class: ["Heavy"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT taucharacterguide (as “Phased Ion Gun”) | 36 | Heavy | 40m | S/4/8 | 1d10+9 E | 4 | 150 | 2 Full | Overcharge (6) | 35 kg | Near Unique |
-| RT Twilight Crusade (as “Phased Ion Gun”) | 93 | Heavy | 40m | S/4/8 | 1d10+9 E | 4 | 150 | 2 Full | Overcharge (6)† | 35 kg | Near Unique |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT taucharacterguide (as “Phased Ion Gun”) | 36 | official | Heavy | 40m | S/4/8 | 1d10+9 E | 4 | 150 | 2 Full | Overcharge (6) | 35 kg | Near Unique |
+| RT Twilight Crusade (as “Phased Ion Gun”) | 93 | official | Heavy | 40m | S/4/8 | 1d10+9 E | 4 | 150 | 2 Full | Overcharge (6)† | 35 kg | Near Unique |
 
 ## Mounted on
 

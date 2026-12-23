@@ -3,7 +3,7 @@ title: "Assault Lasgun"
 slug: assault-lasgun
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [rt]
 tags: [weapon, line-rt, no-description]
 sources:
@@ -15,9 +15,9 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT intothestorm | 114 | Basic | 50m | S/–/5 ※ | 1d10+3 E | 0 | 120 | 2 Full | Reliable | 4.5 kg | Average |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT intothestorm | 114 | official | Basic | 50m | S/–/5 ※ | 1d10+3 E | 0 | 120 | 2 Full | Reliable | 4.5 kg | Average |
 
 _※ RT intothestorm p. 114: RoF printed as “1/–/5”, corrected to “S/–/5” (printing error)._
 

@@ -3,7 +3,7 @@ title: "Astartes Boltgun (Stalker)"
 slug: astartes-boltgun-stalker
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -15,9 +15,9 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW Core Rulebook | 146 | Basic | 200m | S/–/– | 2d10+5 X | 5 | 24 | Full | Accurate, Tearing | 17 kg | 15 | Respected |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DW Core Rulebook | 146 | official | Basic | 200m | S/–/– | 2d10+5 X | 5 | 24 | Full | Accurate, Tearing | 17 kg | 15 | Respected |
 
 ## Description
 

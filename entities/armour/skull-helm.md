@@ -3,7 +3,7 @@ title: "Skull Helm"
 slug: skull-helm
 type: armour
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [dw]
 tags: [armour, line-dw]
 sources:
@@ -14,9 +14,9 @@ sources:
 
 ## Stats by game line
 
-| Source | Page | Locations | AP | Wt | Req | Renown |
-|---|---|---|---|---|---|---|
-| DW ritesofbattle | 148 | Head | 9 | 4 kg | N/A | — |
+| Source | Page | Authority | Locations | AP | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|
+| DW ritesofbattle | 148 | official | Head | 9 | 4 kg | N/A | — |
 
 ## Description
 

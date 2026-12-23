@@ -3,7 +3,7 @@ title: "Chain Axe"
 slug: chain-axe
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1, rt, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-ow, line-dh2]
 sources:
@@ -19,12 +19,12 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 140 | Melee | — | 1d10+4 R | 2 | Tearing | 13 kg | 450 | Very Rare |
-| RT Core Rulebook | 132 | Melee | — | 1d10+4 R | 2 | Tearing | 13 kg | — | Average |
-| OW Hammer of The Emperor (as “Chainaxe”) | 117 | Melee | — | 1d10+3 R | 2 | Tearing, Unbalanced | 11 kg | — | Rare |
-| DH2 Core Rulebook (as “Chainaxe”) | 160 | Melee | — | 1d10+4 R | 2 | Tearing | 13 kg | — | Scarce |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 140 | official | Melee | — | 1d10+4 R | 2 | Tearing | 13 kg | 450 | Very Rare |
+| RT Core Rulebook | 132 | official | Melee | — | 1d10+4 R | 2 | Tearing | 13 kg | — | Average |
+| OW Hammer of The Emperor (as “Chainaxe”) | 117 | official | Melee | — | 1d10+3 R | 2 | Tearing, Unbalanced | 11 kg | — | Rare |
+| DH2 Core Rulebook (as “Chainaxe”) | 160 | official | Melee | — | 1d10+4 R | 2 | Tearing | 13 kg | — | Scarce |
 
 ## Description
 

@@ -3,7 +3,7 @@ title: "Shotgun"
 slug: shotgun
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1, rt, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -34,13 +34,13 @@ aliases: ["Lucius Shotgun"]
 
 ## Shotgun
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 131 | Basic | 30m | S/–/– | 1d10+4 I | 0 | 2 | 2 Full | Scatter, Reliable | 5 kg | 60 | Common |
-| RT Core Rulebook | 119 | Basic | 30m | S/–/– | 1d10+4 I | 0 | 2 | 2 Full | Scatter | 5 kg | — | Common |
-| BC Core Rulebook | 155 | Basic | 30m | S/–/– | 1d10+4 I | 0 | 8 | 2 Full | Scatter | 5 kg | — | Plentiful |
-| OW Core Rulebook | 175 | Basic | 30m | S/–/– | 1d10+4 I | 0 | 8 | 2 Full | Scatter | 5 kg | — | Average |
-| DH2 Core Rulebook | 154 | Basic | 30m | S/–/– | 1d10+4 I | 0 | 8 | 2 Full | Scatter | 5 kg | — | Average |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 131 | official | Basic | 30m | S/–/– | 1d10+4 I | 0 | 2 | 2 Full | Scatter, Reliable | 5 kg | 60 | Common |
+| RT Core Rulebook | 119 | official | Basic | 30m | S/–/– | 1d10+4 I | 0 | 2 | 2 Full | Scatter | 5 kg | — | Common |
+| BC Core Rulebook | 155 | official | Basic | 30m | S/–/– | 1d10+4 I | 0 | 8 | 2 Full | Scatter | 5 kg | — | Plentiful |
+| OW Core Rulebook | 175 | official | Basic | 30m | S/–/– | 1d10+4 I | 0 | 8 | 2 Full | Scatter | 5 kg | — | Average |
+| DH2 Core Rulebook | 154 | official | Basic | 30m | S/–/– | 1d10+4 I | 0 | 8 | 2 Full | Scatter | 5 kg | — | Average |
 
 ### Description
 
@@ -74,9 +74,9 @@ _Source: DH2 Core Rulebook, p. 157_
 
 ## Lucius Shotgun
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT faithandcoin | 82 | Basic | 30m | S/3/– | 1d10+5 I | 0 | 8 | 2 Full | Scatter, Unreliable | 5.5 kg | Scarce |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT faithandcoin | 82 | official | Basic | 30m | S/3/– | 1d10+5 I | 0 | 8 | 2 Full | Scatter, Unreliable | 5.5 kg | Scarce |
 
 ### Description
 

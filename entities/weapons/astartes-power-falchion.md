@@ -3,7 +3,7 @@ title: "Astartes Power Falchion"
 slug: astartes-power-falchion
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -15,9 +15,9 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Dam | Pen | Special | Wt | Req | Renown |
-|---|---|---|---|---|---|---|---|---|
-| DW ritesofbattle | 148 | Melee | 1d10+4 E | 5 | Power Field, Razor Sharp | 7 kg | 25 | Distinguished |
+| Source | Page | Authority | Class | Dam | Pen | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|
+| DW ritesofbattle | 148 | official | Melee | 1d10+4 E | 5 | Power Field, Razor Sharp | 7 kg | 25 | Distinguished |
 
 ## Description
 

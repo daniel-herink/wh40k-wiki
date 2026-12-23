@@ -3,7 +3,7 @@ title: "The Black Sword"
 slug: the-black-sword
 type: weapon
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -16,10 +16,10 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW honourthechapter | 135 | One-handed | Melee | – | – | 1d10+6 E | 6 | – | – | Balanced, Power Field | 7 kg | 35 | Hero |
-| DW honourthechapter | 135 | Two-handed | Melee | – | – | 2d10+6 E | 6 | – | – | Balanced, Power Field | 7 kg | 35 | Hero |
+| Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DW honourthechapter | 135 | official | One-handed | Melee | – | – | 1d10+6 E | 6 | – | – | Balanced, Power Field | 7 kg | 35 | Hero |
+| DW honourthechapter | 135 | official | Two-handed | Melee | – | – | 2d10+6 E | 6 | – | – | Balanced, Power Field | 7 kg | 35 | Hero |
 
 ## Description
 

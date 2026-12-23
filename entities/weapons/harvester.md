@@ -3,7 +3,7 @@ title: "Harvester"
 slug: harvester
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [bc]
 tags: [weapon, line-bc]
 sources:
@@ -15,9 +15,9 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Special |
-|---|---|---|---|---|---|---|---|
-| BC Tome of Decay | 56 | Melee | – | – | 4d10 R | 0 | Devastating (4), Flexible, Inaccurate, Unwieldy |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Special |
+|---|---|---|---|---|---|---|---|---|
+| BC Tome of Decay | 56 | official | Melee | – | – | 4d10 R | 0 | Devastating (4), Flexible, Inaccurate, Unwieldy |
 
 ## Description
 

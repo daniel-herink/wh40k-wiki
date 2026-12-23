@@ -3,7 +3,7 @@ title: "Spear of Countless Eyes"
 slug: spear-of-countless-eyes
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -15,9 +15,9 @@ class: ["Melee, Thrown"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt |
-|---|---|---|---|---|---|---|---|
-| DH1 The Radical's Handbook | 183 | Melee, Thrown | 10m | 1d10+2 R | 2 | Hungering, Instinct of the Beast† | 2 kg |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt |
+|---|---|---|---|---|---|---|---|---|
+| DH1 The Radical's Handbook | 183 | official | Melee, Thrown | 10m | 1d10+2 R | 2 | Hungering, Instinct of the Beast† | 2 kg |
 
 ## Description
 

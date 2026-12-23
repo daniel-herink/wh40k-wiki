@@ -3,7 +3,7 @@ title: "RPG Launcher"
 slug: rpg-launcher
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -15,9 +15,9 @@ class: ["Heavy"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 132 | Heavy | 120m | S/–/– | * | * | 1 | Full | * | 15 kg | 1,200 | Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 132 | official | Heavy | 120m | S/–/– | * | * | 1 | Full | * | 15 kg | 1,200 | Rare |
 
 ## Description
 

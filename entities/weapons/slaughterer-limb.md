@@ -3,7 +3,7 @@ title: "Slaughterer Limb"
 slug: slaughterer-limb
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [bc]
 tags: [weapon, line-bc]
 sources:
@@ -15,9 +15,9 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Special |
-|---|---|---|---|---|---|---|---|
-| BC Tome of Decay | 56 | Melee | – | – | 1d10 R | 3 | Defensive, Flexible, Razor Sharp |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Special |
+|---|---|---|---|---|---|---|---|---|
+| BC Tome of Decay | 56 | official | Melee | – | – | 1d10 R | 3 | Defensive, Flexible, Razor Sharp |
 
 ## Description
 

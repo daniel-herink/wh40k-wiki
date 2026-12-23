@@ -3,7 +3,7 @@ title: "Redemption's Lament"
 slug: redemptions-lament
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -15,9 +15,9 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW honourthechapter | 135 | Melee | – | – | 1d10+8 E | 6 | – | – | Balanced, Felling (1), Sanctified | 5 kg | 45 | Famed |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DW honourthechapter | 135 | official | Melee | – | – | 1d10+8 E | 6 | – | – | Balanced, Felling (1), Sanctified | 5 kg | 45 | Famed |
 
 ## Description
 

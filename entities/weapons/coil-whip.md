@@ -3,7 +3,7 @@ title: "Coil-Whip"
 slug: coil-whip
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -15,9 +15,9 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Lathe Worlds | 63 | Melee | — | 1d10+5 E | 4 | Flexible, Shocking | 3 kg | 600 | Very Rare |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 The Lathe Worlds | 63 | official | Melee | — | 1d10+5 E | 4 | Flexible, Shocking | 3 kg | 600 | Very Rare |
 
 ## Description
 

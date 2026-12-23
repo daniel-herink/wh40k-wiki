@@ -3,7 +3,7 @@ title: "Snazzgun"
 slug: snazzgun
 type: weapon
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -15,9 +15,9 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Creatures Anathema | 103 | Basic | 100m | S/2/– | 2d10 I or E | 1d10 | 20 | 2 Full | Inaccurate, Overheats, Unreliable | 7 kg | 1,500 | Rare/Scarce† |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Creatures Anathema | 103 | official | Basic | 100m | S/2/– | 2d10 I or E | 1d10 | 20 | 2 Full | Inaccurate, Overheats, Unreliable | 7 kg | 1,500 | Rare/Scarce† |
 
 ## Description
 

@@ -3,7 +3,7 @@ title: "Bulkhead Shears"
 slug: bulkhead-shears
 type: weapon
 created: 2026-12-18
-updated: 2026-12-21
+updated: 2026-12-23
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -15,9 +15,9 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Dam | Pen | Special | Wt | Req | Renown |
-|---|---|---|---|---|---|---|---|---|
-| DW ritesofbattle | 148 | Melee | 4d10+5 R | 6 | Tearing, Unwieldy | 10 kg | 17 | – |
+| Source | Page | Authority | Class | Dam | Pen | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|
+| DW ritesofbattle | 148 | official | Melee | 4d10+5 R | 6 | Tearing, Unwieldy | 10 kg | 17 | – |
 
 ## Description
 

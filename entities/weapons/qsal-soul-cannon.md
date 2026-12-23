@@ -3,7 +3,7 @@ title: "Q'Sal Soul Cannon"
 slug: qsal-soul-cannon
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [bc]
 tags: [weapon, line-bc]
 sources:
@@ -15,9 +15,9 @@ class: ["Heavy"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| BC Tome of Fate | 40 | Heavy | 75m | S/–/– | 2d10+10 E | 0 | 10†† | N/A | Flame, Shocking, Warp Weapon | 45 kg | Extremely Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| BC Tome of Fate | 40 | official | Heavy | 75m | S/–/– | 2d10+10 E | 0 | 10†† | N/A | Flame, Shocking, Warp Weapon | 45 kg | Extremely Rare |
 
 ## Description
 

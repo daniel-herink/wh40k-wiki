@@ -3,7 +3,7 @@ title: "Volcano Autopistol"
 slug: volcano-autopistol
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -15,9 +15,9 @@ class: ["Pistol"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT faithandcoin | 82 | Pistol | 30m | S/2/6 | 1d10+2 I | 0 | 18 | Full | Reliable | 3 kg | Scarce |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT faithandcoin | 82 | official | Pistol | 30m | S/2/6 | 1d10+2 I | 0 | 18 | Full | Reliable | 3 kg | Scarce |
 
 ## Description
 

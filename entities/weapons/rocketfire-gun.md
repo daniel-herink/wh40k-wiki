@@ -3,7 +3,7 @@ title: "Rocketfire Gun"
 slug: rocketfire-gun
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -15,9 +15,9 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT intothestorm | 121 | Basic | 80m | S/–/– | 1d10+5 I | 4 | 6 | Full | Tearing | 4 kg | Very Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT intothestorm | 121 | official | Basic | 80m | S/–/– | 1d10+5 I | 4 | 6 | Full | Tearing | 4 kg | Very Rare |
 
 ## Description
 

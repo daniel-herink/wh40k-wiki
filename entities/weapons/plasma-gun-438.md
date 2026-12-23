@@ -3,7 +3,7 @@ title: "Plasma Gun 438"
 slug: plasma-gun-438
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -15,9 +15,9 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW ritesofbattle | 161 | Basic | 120m | S/2/– | 1d10+12 E | 9 | 40 | 4 Full | Volatile | 30 kg | 25 | Distinguished |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DW ritesofbattle | 161 | official | Basic | 120m | S/2/– | 1d10+12 E | 9 | 40 | 4 Full | Volatile | 30 kg | 25 | Distinguished |
 
 ## Description
 

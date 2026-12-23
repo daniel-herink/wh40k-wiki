@@ -3,7 +3,7 @@ title: "Deathwatch Graviton Cannon"
 slug: deathwatch-graviton-cannon
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -15,9 +15,9 @@ class: ["Heavy"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW ritesofbattle | 142 | Heavy | 45m | S/–/– | Special | – | 5 | 3 Full | Blast (5) | 65 kg | 45 | Distinguished |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DW ritesofbattle | 142 | official | Heavy | 45m | S/–/– | Special | – | 5 | 3 Full | Blast (5) | 65 kg | 45 | Distinguished |
 
 ## Description
 

@@ -3,7 +3,7 @@ title: "Blaster"
 slug: blaster
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [rt]
 tags: [weapon, line-rt, no-description]
 sources:
@@ -15,9 +15,9 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT The Soul Reaver | 111 | Basic | 60m | S/–/– | 2d10+10 X | 16 | 18 | 3 Full | Felling (1), Proven (3) | 4 kg | Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT The Soul Reaver | 111 | official | Basic | 60m | S/–/– | 2d10+10 X | 16 | 18 | 3 Full | Felling (1), Proven (3) | 4 kg | Rare |
 
 ## Description
 

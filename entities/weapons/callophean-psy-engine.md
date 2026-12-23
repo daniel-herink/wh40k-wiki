@@ -3,7 +3,7 @@ title: "Callophean Psy-Engine"
 slug: callophean-psy-engine
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -15,9 +15,9 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | Dam | Pen | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|
-| DH1 The Radical's Handbook | 192 | Basic | 100m | Special | 0 | 15 kg | 41000 | Very Rare |
+| Source | Page | Authority | Class | Range | Dam | Pen | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| DH1 The Radical's Handbook | 192 | official | Basic | 100m | Special | 0 | 15 kg | 41000 | Very Rare |
 
 ## Description
 

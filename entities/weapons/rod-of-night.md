@@ -3,7 +3,7 @@ title: "Rod of Night"
 slug: rod-of-night
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [bc]
 tags: [weapon, line-bc]
 sources:
@@ -15,9 +15,9 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| BC Tome of Fate | 122 | Basic | 50m | S/3/– | — | 0 | — | — | Haywire (1), Special | 7 kg | Unique |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| BC Tome of Fate | 122 | official | Basic | 50m | S/3/– | — | 0 | — | — | Haywire (1), Special | 7 kg | Unique |
 
 ## Description
 

@@ -3,7 +3,7 @@ title: "Soul Blade"
 slug: soul-blade
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -15,9 +15,9 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| RT faithandcoin | 90 | Melee | — | 2d10 R | 2 | Primitive, Unbalanced, Sanctified | 5.5 kg | Near Unique |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| RT faithandcoin | 90 | official | Melee | — | 2d10 R | 2 | Primitive, Unbalanced, Sanctified | 5.5 kg | Near Unique |
 
 ## Description
 

@@ -3,7 +3,7 @@ title: "Deffgun"
 slug: deffgun
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -15,9 +15,9 @@ class: ["Heavy"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT intothestorm | 144 | Heavy | 90m | S/4/8 | 1d10+10 I | 2 | 50 | 2 Full | Inaccurate, Unreliable, Unwieldy, Storm | 45 kg | Extremely Rare/ Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT intothestorm | 144 | official | Heavy | 90m | S/4/8 | 1d10+10 I | 2 | 50 | 2 Full | Inaccurate, Unreliable, Unwieldy, Storm | 45 kg | Extremely Rare/ Rare |
 
 ## Description
 

@@ -3,7 +3,7 @@ title: "Carapace Vambraces"
 slug: carapace-vambraces
 type: armour
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1, bc]
 tags: [armour, line-dh1, line-bc, no-description]
 sources:
@@ -16,10 +16,10 @@ aliases: ["Carapace Vembraces"]
 
 ## Stats by game line
 
-| Source | Page | Locations | AP | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 146 | Arms | 5 | 2 kg | 300 | Rare |
-| BC Core Rulebook (as “Carapace Vembraces”) | 175 | Arms | 5 | 2 kg | — | Rare |
+| Source | Page | Authority | Locations | AP | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 146 | official | Arms | 5 | 2 kg | 300 | Rare |
+| BC Core Rulebook (as “Carapace Vembraces”) | 175 | official | Arms | 5 | 2 kg | — | Rare |
 
 ## Description
 

@@ -3,7 +3,7 @@ title: "Shock Staff"
 slug: shock-staff
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1, rt]
 tags: [weapon, line-dh1, line-rt]
 sources:
@@ -17,11 +17,11 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|
-| DH1 Daemon Hunter | 71 | Melee | — | 1d10 I | 0 | Shocking | 4 kg | 250 | Scarce |
-| DH1 The Inquisitor's Handbook | 164 | Melee | — | 1d5+1 I | 2 | Shocking | 2 kg | 100 | Average |
-| RT Core Rulebook | 132 | Melee | — | 1d5+3 I | 0 | Shocking | 2 kg | — | Rare |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Daemon Hunter | 71 | official | Melee | — | 1d10 I | 0 | Shocking | 4 kg | 250 | Scarce |
+| DH1 The Inquisitor's Handbook | 164 | official | Melee | — | 1d5+1 I | 2 | Shocking | 2 kg | 100 | Average |
+| RT Core Rulebook | 132 | official | Melee | — | 1d5+3 I | 0 | Shocking | 2 kg | — | Rare |
 
 ## Description
 

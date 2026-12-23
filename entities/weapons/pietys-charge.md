@@ -3,7 +3,7 @@ title: "Piety's Charge"
 slug: pietys-charge
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -15,9 +15,9 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|
-| RT faithandcoin | 104 | Melee | 2d10+10 E | 9 | Power Field, Unwieldy | 20 kg | Unique |
+| Source | Page | Authority | Class | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|
+| RT faithandcoin | 104 | official | Melee | 2d10+10 E | 9 | Power Field, Unwieldy | 20 kg | Unique |
 
 ## Description
 

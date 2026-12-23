@@ -3,7 +3,7 @@ title: "Meritech cannon"
 slug: meritech-cannon
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -15,9 +15,9 @@ class: ["Pistol"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT intothestorm | 121 | Pistol | 15m | S/–/– | 2d10+4 X | 4 | 6 | 3 Full | Blast (1) | 0.5 kg | Unique |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT intothestorm | 121 | official | Pistol | 15m | S/–/– | 2d10+4 X | 4 | 6 | 3 Full | Blast (1) | 0.5 kg | Unique |
 
 ## Description
 

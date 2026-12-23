@@ -3,7 +3,7 @@ title: "Flamer"
 slug: flamer
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1, rt, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -35,12 +35,12 @@ aliases: ["Flamer (Mezoa)", "Hades Assault Flamer", "Voss Pattern", "Voss-patter
 
 ## Flamer
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 132 | Basic | 20m | S/–/– | 1d10+4 E | 3 | 3 | 2 Full | Flame | 6 kg | 300 | Scarce |
-| BC Core Rulebook | 156 | Basic | 20m | S/–/– | 1d10+4E | 2 | 6 | 2 Full | Flame, Spray | 6 kg | — | Common |
-| OW Core Rulebook | 176 | Basic | 20m | S/–/– | 1d10+4 E | 2 | 6 | 2 Full | Flame, Spray | 6 kg | — | Scarce |
-| DH2 Core Rulebook | 153 | Basic | 20m | S/–/– | 1d10+4 E | 2 | 6 | 2 Full | Flame, Spray | 6 kg | — | Scarce |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 132 | official | Basic | 20m | S/–/– | 1d10+4 E | 3 | 3 | 2 Full | Flame | 6 kg | 300 | Scarce |
+| BC Core Rulebook | 156 | official | Basic | 20m | S/–/– | 1d10+4E | 2 | 6 | 2 Full | Flame, Spray | 6 kg | — | Common |
+| OW Core Rulebook | 176 | official | Basic | 20m | S/–/– | 1d10+4 E | 2 | 6 | 2 Full | Flame, Spray | 6 kg | — | Scarce |
+| DH2 Core Rulebook | 153 | official | Basic | 20m | S/–/– | 1d10+4 E | 2 | 6 | 2 Full | Flame, Spray | 6 kg | — | Scarce |
 
 ### Description
 
@@ -68,9 +68,9 @@ _Source: DH2 Core Rulebook, p. 153_
 
 ## Flamer (Mezoa)
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Core Rulebook | 119 | Basic | 20m | S/–/– | 1d10+4 E | 2 | 6 | 2 Full | Flame | 6 kg | Scarce |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT Core Rulebook | 119 | official | Basic | 20m | S/–/– | 1d10+4 E | 2 | 6 | 2 Full | Flame | 6 kg | Scarce |
 
 ### Description
 
@@ -80,9 +80,9 @@ _Source: RT Core Rulebook, p. 125_
 
 ## Hades Assault Flamer
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| OW Hammer of The Emperor | 113 | Basic | 20m | S/–/– | 1d10+4 E | 2 | 10 | 2 Full | Flame, Spray, Reliable | 12 kg | Scarce |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| OW Hammer of The Emperor | 113 | official | Basic | 20m | S/–/– | 1d10+4 E | 2 | 10 | 2 Full | Flame, Spray, Reliable | 12 kg | Scarce |
 
 ### Description
 
@@ -92,9 +92,9 @@ _Source: OW Hammer of The Emperor, p. 114 (described under “Hades-pattern Mkii
 
 ## Voss-pattern Nightfire Flamer
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook (as “Voss Pattern”) | 178 | Basic | 20m | S/–/– | 1d10+5 E | 2 | 3 | 2 Full | Flame, Toxic | 6 kg | 400 | Very Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook (as “Voss Pattern”) | 178 | official | Basic | 20m | S/–/– | 1d10+5 E | 2 | 3 | 2 Full | Flame, Toxic | 6 kg | 400 | Very Rare |
 
 ### Description
 

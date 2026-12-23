@@ -3,7 +3,7 @@ title: "Excruciating Whip"
 slug: excruciating-whip
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -15,9 +15,9 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Dam | Pen | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|
-| DH1 Daemon Hunter | 103 | Melee | 1d10 I | 2 | Snaring, Excruciating | 5 kg | — | Very Rare |
+| Source | Page | Authority | Class | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| DH1 Daemon Hunter | 103 | official | Melee | 1d10 I | 2 | Snaring, Excruciating | 5 kg | — | Very Rare |
 
 ## Description
 

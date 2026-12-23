@@ -3,7 +3,7 @@ title: "Thunder Hammer"
 slug: thunder-hammer
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1, rt, dh2]
 tags: [weapon, line-dh1, line-rt, line-dh2]
 sources:
@@ -17,11 +17,11 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|
-| DH1 Daemon Hunter | 71 | Melee | — | 2d10+4 E | 10 | Power Field, Unwieldly | 18 kg | 5000 | Very Rare |
-| RT intothestorm | 124 | Melee | — | 2d10+4 E | 10 | Power Field, Unwieldy | 15 kg | — | Very Rare |
-| DH2 Enemies Beyond | 43 | Melee | – | 2d10+4 E† | 10 | Concussive (2), Power Field, Unwieldy | 16 kg | — | Very Rare |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Daemon Hunter | 71 | official | Melee | — | 2d10+4 E | 10 | Power Field, Unwieldly | 18 kg | 5000 | Very Rare |
+| RT intothestorm | 124 | official | Melee | — | 2d10+4 E | 10 | Power Field, Unwieldy | 15 kg | — | Very Rare |
+| DH2 Enemies Beyond | 43 | official | Melee | – | 2d10+4 E† | 10 | Concussive (2), Power Field, Unwieldy | 16 kg | — | Very Rare |
 
 ## Description
 

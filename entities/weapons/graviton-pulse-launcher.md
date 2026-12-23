@@ -3,7 +3,7 @@ title: "Graviton Pulse Launcher"
 slug: graviton-pulse-launcher
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -15,9 +15,9 @@ class: ["Heavy"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Lathe Worlds | 61 | Heavy | 20m | S/–/– | † | — | N/A | N/A | Blast (6), Inaccurate | 24 kg | 4700 | Extremely Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 The Lathe Worlds | 61 | official | Heavy | 20m | S/–/– | † | — | N/A | N/A | Blast (6), Inaccurate | 24 kg | 4700 | Extremely Rare |
 
 ## Description
 

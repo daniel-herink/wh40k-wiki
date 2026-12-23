@@ -3,7 +3,7 @@ title: "Chem Cannon"
 slug: chem-cannon
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [ow]
 tags: [weapon, line-ow]
 sources:
@@ -15,9 +15,9 @@ class: ["Vehicle"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| OW Shield of Humanity | 127 | Vehicle | 40m | S/–/– | 2d10+5 E | 9 | 50 | N/A | Crippling (2), Felling (2), Spray, Toxic (4) | 600 kg | Very Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| OW Shield of Humanity | 127 | official | Vehicle | 40m | S/–/– | 2d10+5 E | 9 | 50 | N/A | Crippling (2), Felling (2), Spray, Toxic (4) | 600 kg | Very Rare |
 
 ## Description
 

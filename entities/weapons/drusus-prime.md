@@ -3,7 +3,7 @@ title: "Drusus Prime"
 slug: drusus-prime
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -15,9 +15,9 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 121 | Basic | 100m | S/2/– | 1d10+3 E | 0 | 50 | Full | — | 7 kg | 50 | Common |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 121 | official | Basic | 100m | S/2/– | 1d10+3 E | 0 | 50 | Full | — | 7 kg | 50 | Common |
 
 ## Description
 

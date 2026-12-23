@@ -3,7 +3,7 @@ title: "Energy Prod"
 slug: energy-prod
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [dw]
 tags: [weapon, line-dw, no-description]
 sources:
@@ -15,9 +15,9 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Dam | Pen | Special | Wt |
-|---|---|---|---|---|---|---|
-| DW emperorprotects | 115 | Melee | 1d10+1 E | 12 | Shocking, Special† | 4 kg |
+| Source | Page | Authority | Class | Dam | Pen | Special | Wt |
+|---|---|---|---|---|---|---|---|
+| DW emperorprotects | 115 | official | Melee | 1d10+1 E | 12 | Shocking, Special† | 4 kg |
 
 ## Description
 

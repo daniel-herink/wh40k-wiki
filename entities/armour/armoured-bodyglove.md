@@ -3,7 +3,7 @@ title: "Armoured Bodyglove"
 slug: armoured-bodyglove
 type: armour
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [rt, dh2]
 tags: [armour, line-rt, line-dh2]
 sources:
@@ -15,10 +15,10 @@ sources:
 
 ## Stats by game line
 
-| Source | Page | Locations | AP | Wt | Availability |
-|---|---|---|---|---|---|
-| RT Core Rulebook | 139 | Arms, Body, Legs | 3 | 5 kg | Rare |
-| DH2 Core Rulebook | 168 | Arms, Body, Legs | 2 | 5 kg | Rare |
+| Source | Page | Authority | Locations | AP | Wt | Availability |
+|---|---|---|---|---|---|---|
+| RT Core Rulebook | 139 | official | Arms, Body, Legs | 3 | 5 kg | Rare |
+| DH2 Core Rulebook | 168 | official | Arms, Body, Legs | 2 | 5 kg | Rare |
 
 ## Description
 

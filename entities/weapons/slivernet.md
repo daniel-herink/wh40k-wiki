@@ -3,7 +3,7 @@ title: "Slivernet"
 slug: slivernet
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [bc]
 tags: [weapon, line-bc]
 sources:
@@ -14,9 +14,9 @@ sources:
 
 ## Stats by game line
 
-| Source | Page | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|
-| BC Tome of Blood | 39 | 6m | 1d5 R | 0 | Crippling (2), Flexible, Inaccurate, Snare (3)†, Unwieldy | 4 kg | Rare |
+| Source | Page | Authority | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|
+| BC Tome of Blood | 39 | official | 6m | 1d5 R | 0 | Crippling (2), Flexible, Inaccurate, Snare (3)†, Unwieldy | 4 kg | Rare |
 
 ## Description
 

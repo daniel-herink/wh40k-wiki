@@ -3,7 +3,7 @@ title: "Forgewhip"
 slug: forgewhip
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [bc]
 tags: [weapon, line-bc]
 sources:
@@ -15,9 +15,9 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt |
-|---|---|---|---|---|---|---|---|---|---|---|
-| BC Tome of Blood | 43 | Melee | 4m | — | 1d10+8 R | 12 | — | — | Flame, Flexible + Bloodlust, Blood Tracker | 6 kg |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| BC Tome of Blood | 43 | official | Melee | 4m | — | 1d10+8 R | 12 | — | — | Flame, Flexible + Bloodlust, Blood Tracker | 6 kg |
 
 ## Description
 

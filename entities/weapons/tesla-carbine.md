@@ -3,7 +3,7 @@ title: "Tesla Carbine"
 slug: tesla-carbine
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [bc]
 tags: [weapon, line-bc]
 sources:
@@ -15,9 +15,9 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| BC Tome of Fate | 122 | Basic | 75m | S/–/– | 2d10+3 E | 3 | — | — | Shocking, Special†† | 20 kg | Unique |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| BC Tome of Fate | 122 | official | Basic | 75m | S/–/– | 2d10+3 E | 3 | — | — | Shocking, Special†† | 20 kg | Unique |
 
 ## Description
 

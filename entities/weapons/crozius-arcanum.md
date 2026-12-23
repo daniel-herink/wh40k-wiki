@@ -3,7 +3,7 @@ title: "Crozius Arcanum"
 slug: crozius-arcanum
 type: weapon
 created: 2026-12-18
-updated: 2026-12-21
+updated: 2026-12-23
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -15,9 +15,9 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Dam | Pen | Special | Wt | Req | Renown |
-|---|---|---|---|---|---|---|---|---|
-| DW ritesofbattle | 148 | Melee | 1d10+7 E | 7 | Balanced, Power Field | 10 kg | — | — |
+| Source | Page | Authority | Class | Dam | Pen | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|
+| DW ritesofbattle | 148 | official | Melee | 1d10+7 E | 7 | Balanced, Power Field | 10 kg | — | — |
 
 ## Description
 

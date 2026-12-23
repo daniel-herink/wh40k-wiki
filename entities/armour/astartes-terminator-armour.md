@@ -3,7 +3,7 @@ title: "Astartes Terminator Armour"
 slug: astartes-terminator-armour
 type: armour
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dw, bc]
 tags: [armour, line-dw, line-bc]
 sources:
@@ -16,10 +16,10 @@ aliases: ["Legion Terminator Armour"]
 
 ## Stats by game line
 
-| Source | Page | Locations | AP | Wt | Availability | Req | Renown |
-|---|---|---|---|---|---|---|---|
-| DW Core Rulebook | 166 | All | 14 | 400 kg | — | 100††† | Famed |
-| BC Core Rulebook (as “Legion Terminator Armour”) | 175 | All | 14 | 450 kg | Near Unique | — | — |
+| Source | Page | Authority | Locations | AP | Wt | Availability | Req | Renown |
+|---|---|---|---|---|---|---|---|---|
+| DW Core Rulebook | 166 | official | All | 14 | 400 kg | — | 100††† | Famed |
+| BC Core Rulebook (as “Legion Terminator Armour”) | 175 | official | All | 14 | 450 kg | Near Unique | — | — |
 
 ## Description
 

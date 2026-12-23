@@ -3,7 +3,7 @@ title: "Astartes Combi-Weapon"
 slug: astartes-combi-weapon
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dw, bc]
 tags: [weapon, line-dw, line-bc]
 sources:
@@ -17,10 +17,10 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability | Req | Renown |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW Core Rulebook | 146 | Basic | 100m | S/2/4 | 2d10+5 X | 5 | 28 | Full | Tearing | 25 kg | — | 15 | Respected |
-| BC Tome of Blood (as “Legion Combi-Weapon”) | 38 | Basic | 100m | S/3/– | 1d10+9 X | 4 | 24 | Full | Tearing | 25 kg | Extremely Rare | — | — |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DW Core Rulebook | 146 | official | Basic | 100m | S/2/4 | 2d10+5 X | 5 | 28 | Full | Tearing | 25 kg | — | 15 | Respected |
+| BC Tome of Blood (as “Legion Combi-Weapon”) | 38 | official | Basic | 100m | S/3/– | 1d10+9 X | 4 | 24 | Full | Tearing | 25 kg | Extremely Rare | — | — |
 
 ## Description
 

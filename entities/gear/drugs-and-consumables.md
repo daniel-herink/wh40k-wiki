@@ -3,7 +3,7 @@ title: "Drugs and Consumables"
 slug: gear/drugs-and-consumables
 type: gear-category
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [gear, drugs-and-consumables] 
 sources:
@@ -146,9 +146,9 @@ sources:
 
 ## Accelerai
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| RT The Soul Reaver | 117 | 0.1 kg | Scarce |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| RT The Soul Reaver | 117 | official | 0.1 kg | Scarce |
 
 ### Description
 
@@ -158,9 +158,9 @@ _Source: RT The Soul Reaver, p. 117_
 
 ## Alcohol
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| BC Core Rulebook | 184 | 0.5 kg | Common (Poor), Average (Common) Scarce (Good) |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| BC Core Rulebook | 184 | official | 0.5 kg | Common (Poor), Average (Common) Scarce (Good) |
 
 ### Description
 
@@ -170,9 +170,9 @@ _Source: BC Core Rulebook, p. 182_
 
 ## Aletheias Root
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| RT faithandcoin | 97 | 0.5 kg | Scarce |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| RT faithandcoin | 97 | official | 0.5 kg | Scarce |
 
 ### Description
 
@@ -182,12 +182,12 @@ _Source: RT faithandcoin, p. 97_
 
 ## Amasec
 
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 149 | — | 50 | Scarce |
-| RT Core Rulebook | 143 | — | — | Scarce |
-| OW Core Rulebook | 199 | – | — | Scarce |
-| DH2 Core Rulebook | 174 | 1 kg | — | Average |
+| Source | Page | Authority | Wt | Cost | Availability |
+|---|---|---|---|---|---|
+| DH1 Core Rulebook | 149 | official | — | 50 | Scarce |
+| RT Core Rulebook | 143 | official | — | — | Scarce |
+| OW Core Rulebook | 199 | official | – | — | Scarce |
+| DH2 Core Rulebook | 174 | official | 1 kg | — | Average |
 
 ### Description
 
@@ -215,9 +215,9 @@ _Source: DH2 Core Rulebook, p. 173_
 
 ## Attention Spanner
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| RT intothestorm | 135 | — | Very Rare |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| RT intothestorm | 135 | official | — | Very Rare |
 
 ### Description
 
@@ -227,9 +227,9 @@ _Source: RT intothestorm, p. 135_
 
 ## Azure Cap
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| RT faithandcoin | 97 | 1 kg | Rare |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| RT faithandcoin | 97 | official | 1 kg | Rare |
 
 ### Description
 
@@ -239,9 +239,9 @@ _Source: RT faithandcoin, p. 97_
 
 ## Barkweed Juice
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| BC Tome of Excess | 42 | – | Rare† |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| BC Tome of Excess | 42 | official | – | Rare† |
 
 ### Description
 
@@ -251,10 +251,10 @@ _Source: BC Tome of Excess, p. 42_
 
 ## Barrage
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| RT hostileacquisitions | 68 | – | Rare |
-| BC Tome of Excess | 42 | – | Rare |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| RT hostileacquisitions | 68 | official | – | Rare |
+| BC Tome of Excess | 42 | official | – | Rare |
 
 ### Description
 
@@ -270,9 +270,9 @@ _Source: BC Tome of Excess, p. 42_
 
 ## Belly-Churn
 
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 107 | 1 kg | 10 | Average |
+| Source | Page | Authority | Wt | Cost | Availability |
+|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 107 | official | 1 kg | 10 | Average |
 
 ### Description
 
@@ -286,9 +286,9 @@ _Source: DH1 The Inquisitor's Handbook, p. 106_
 
 ## Binary Agents
 
-| Source | Page | Cost | Availability |
-|---|---|---|---|
-| DH1 The Radical's Handbook | 161 | x2 | Very Rare |
+| Source | Page | Authority | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Radical's Handbook | 161 | official | x2 | Very Rare |
 
 ### Description
 
@@ -298,9 +298,9 @@ _Source: DH1 The Radical's Handbook, p. 161_
 
 ## Blue Fire
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| BC Core Rulebook | 184 | — | Extremely Rare |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| BC Core Rulebook | 184 | official | — | Extremely Rare |
 
 ### Description
 
@@ -310,9 +310,9 @@ _Source: BC Core Rulebook, p. 182_
 
 ## Blush
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| RT intothestorm | 135 | — | Rare |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| RT intothestorm | 135 | official | — | Rare |
 
 ### Description
 
@@ -322,9 +322,9 @@ _Source: RT intothestorm, p. 134_
 
 ## Burnscour Rain
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| RT hostileacquisitions | 68 | – | Very Rare |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| RT hostileacquisitions | 68 | official | – | Very Rare |
 
 ### Description
 
@@ -334,9 +334,9 @@ _Source: RT hostileacquisitions, p. 67 (described under “Burnscour Rain (Poiso
 
 ## Cast Spray
 
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 185 | — | 55 | Scarce |
+| Source | Page | Authority | Wt | Cost | Availability |
+|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 185 | official | — | 55 | Scarce |
 
 ### Description
 
@@ -350,9 +350,9 @@ _Source: DH1 The Inquisitor's Handbook, p. 185_
 
 ## Clear
 
-| Source | Page | Cost | Availability |
-|---|---|---|---|
-| DH1 Book of Judgement | 71 | 110 | Rare |
+| Source | Page | Authority | Cost | Availability |
+|---|---|---|---|---|
+| DH1 Book of Judgement | 71 | official | 110 | Rare |
 
 ### Description
 
@@ -362,9 +362,9 @@ _Source: DH1 Book of Judgement, p. 71_
 
 ## Cold Fire
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| RT intothestorm | 135 | — | Rare |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| RT intothestorm | 135 | official | — | Rare |
 
 ### Description
 
@@ -374,9 +374,9 @@ _Source: RT intothestorm, p. 135_
 
 ## Coral Paste
 
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 156 | 1 kg | —/225† | Abundant (Spectoris), Very Rare (Elsewhere) |
+| Source | Page | Authority | Wt | Cost | Availability |
+|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 156 | official | 1 kg | —/225† | Abundant (Spectoris), Very Rare (Elsewhere) |
 
 ### Description
 
@@ -390,9 +390,9 @@ _Source: DH1 The Inquisitor's Handbook, p. 156 (described under “Spectorin Cor
 
 ## Corpse Obmulen
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| RT The Soul Reaver | 117 | 0.1 kg | Rare |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| RT The Soul Reaver | 117 | official | 0.1 kg | Rare |
 
 ### Description
 
@@ -402,9 +402,9 @@ _Source: RT The Soul Reaver, p. 117_
 
 ## Counterseptic Drugs
 
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 185 | — | 25 | Common |
+| Source | Page | Authority | Wt | Cost | Availability |
+|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 185 | official | — | 25 | Common |
 
 ### Description
 
@@ -418,9 +418,9 @@ _Source: DH1 The Inquisitor's Handbook, p. 185 (described under “Counterseptic
 
 ## Cursewine
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| BC Tome of Excess | 42 | 0.5 kg | Rare |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| BC Tome of Excess | 42 | official | 0.5 kg | Rare |
 
 ### Description
 
@@ -430,9 +430,9 @@ _Source: BC Tome of Excess, p. 42_
 
 ## D-dust
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| BC Core Rulebook | 184 | — | Unique |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| BC Core Rulebook | 184 | official | — | Unique |
 
 ### Description
 
@@ -442,14 +442,14 @@ _Source: BC Core Rulebook, p. 183_
 
 ## De-Tox
 
-| Source | Page | Wt | Cost | Availability | Req | Renown |
-|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 149 | — | 65 | Rare | — | — |
-| RT Core Rulebook | 143 | — | — | Rare | — | — |
-| DW Core Rulebook | 173 | – | — | — | 10 | – |
-| BC Core Rulebook | 184 | — | — | Rare | — | — |
-| OW Core Rulebook | 199 | – | — | Rare | — | — |
-| DH2 Core Rulebook | 174 | — | — | Rare | — | — |
+| Source | Page | Authority | Wt | Cost | Availability | Req | Renown |
+|---|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 149 | official | — | 65 | Rare | — | — |
+| RT Core Rulebook | 143 | official | — | — | Rare | — | — |
+| DW Core Rulebook | 173 | official | – | — | — | 10 | – |
+| BC Core Rulebook | 184 | official | — | — | Rare | — | — |
+| OW Core Rulebook | 199 | official | – | — | Rare | — | — |
+| DH2 Core Rulebook | 174 | official | — | — | Rare | — | — |
 
 ### Description
 
@@ -489,9 +489,9 @@ _Source: DH2 Core Rulebook, p. 173_
 
 ## Deadfall
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| RT faithandcoin | 97 | 0.5 kg | Rare |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| RT faithandcoin | 97 | official | 0.5 kg | Rare |
 
 ### Description
 
@@ -501,9 +501,9 @@ _Source: RT faithandcoin, p. 97_
 
 ## Deadlock (Toxin)
 
-| Source | Page | Wt | Req | Renown |
-|---|---|---|---|---|
-| DW Core Rulebook | 173 | – | 10 | – |
+| Source | Page | Authority | Wt | Req | Renown |
+|---|---|---|---|---|---|
+| DW Core Rulebook | 173 | official | – | 10 | – |
 
 ### Description
 
@@ -513,9 +513,9 @@ _Source: DW Core Rulebook, p. 173_
 
 ## Delay Agent (Toxin)
 
-| Source | Page | Wt | Req | Renown |
-|---|---|---|---|---|
-| DW Core Rulebook | 173 | – | 6 | – |
+| Source | Page | Authority | Wt | Req | Renown |
+|---|---|---|---|---|---|
+| DW Core Rulebook | 173 | official | – | 6 | – |
 
 ### Description
 
@@ -525,9 +525,9 @@ _Source: DW Core Rulebook, p. 173_
 
 ## Desoleum Fungus
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| DH2 Core Rulebook | 174 | — | Scarce |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| DH2 Core Rulebook | 174 | official | — | Scarce |
 
 ### Description
 
@@ -537,9 +537,9 @@ _Source: DH2 Core Rulebook, p. 173_
 
 ## Dryas (per dose)
 
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 156 | — | 200 | Rare |
+| Source | Page | Authority | Wt | Cost | Availability |
+|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 156 | official | — | 200 | Rare |
 
 ### Description
 
@@ -549,9 +549,9 @@ _Source: DH1 The Inquisitor's Handbook, p. 155 (described under “Dryas (Drug)�
 
 ## Eazille
 
-| Source | Page | Cost | Availability |
-|---|---|---|---|
-| DH1 Book of Judgement | 71 | 230 | Very Rare |
+| Source | Page | Authority | Cost | Availability |
+|---|---|---|---|---|
+| DH1 Book of Judgement | 71 | official | 230 | Very Rare |
 
 ### Description
 
@@ -561,9 +561,9 @@ _Source: DH1 Book of Judgement, p. 71 (described under “Eazielle”)_
 
 ## Essence of Perfect Vitriol
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| RT The Soul Reaver | 117 | 0.1 kg | Scarce |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| RT The Soul Reaver | 117 | official | 0.1 kg | Scarce |
 
 ### Description
 
@@ -573,9 +573,9 @@ _Source: RT The Soul Reaver, p. 118_
 
 ## Eviscerine
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| RT The Soul Reaver | 117 | 0.1 kg | Scarce |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| RT The Soul Reaver | 117 | official | 0.1 kg | Scarce |
 
 ### Description
 
@@ -585,9 +585,9 @@ _Source: RT The Soul Reaver, p. 118_
 
 ## Explication Serum
 
-| Source | Page | Cost | Availability |
-|---|---|---|---|
-| DH1 The Radical's Handbook | 161 | 100 | Scarce |
+| Source | Page | Authority | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Radical's Handbook | 161 | official | 100 | Scarce |
 
 ### Description
 
@@ -597,9 +597,9 @@ _Source: DH1 The Radical's Handbook, p. 160_
 
 ## Final Breath
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| RT The Soul Reaver | 117 | 0.1 kg | Rare |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| RT The Soul Reaver | 117 | official | 0.1 kg | Rare |
 
 ### Description
 
@@ -609,9 +609,9 @@ _Source: RT The Soul Reaver, p. 118_
 
 ## Final Kiss
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| BC Tome of Excess | 42 | – | Extremely Rare |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| BC Tome of Excess | 42 | official | – | Extremely Rare |
 
 ### Description
 
@@ -621,13 +621,13 @@ _Source: BC Tome of Excess, p. 42_
 
 ## Frenzon
 
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 149 | — | 95 | Very Rare |
-| RT Core Rulebook | 143 | — | — | Very Rare |
-| BC Core Rulebook | 184 | — | — | Very Rare |
-| OW Core Rulebook | 199 | – | — | Very Rare |
-| DH2 Core Rulebook | 174 | — | — | Very Rare |
+| Source | Page | Authority | Wt | Cost | Availability |
+|---|---|---|---|---|---|
+| DH1 Core Rulebook | 149 | official | — | 95 | Very Rare |
+| RT Core Rulebook | 143 | official | — | — | Very Rare |
+| BC Core Rulebook | 184 | official | — | — | Very Rare |
+| OW Core Rulebook | 199 | official | – | — | Very Rare |
+| DH2 Core Rulebook | 174 | official | — | — | Very Rare |
 
 ### Description
 
@@ -662,9 +662,9 @@ _Source: DH2 Core Rulebook, p. 174_
 
 ## Geist
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| RT hostileacquisitions | 68 | – | Very Rare |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| RT hostileacquisitions | 68 | official | – | Very Rare |
 
 ### Description
 
@@ -674,9 +674,9 @@ _Source: RT hostileacquisitions, p. 67_
 
 ## Genophage (Toxin)
 
-| Source | Page | Wt | Req | Renown |
-|---|---|---|---|---|
-| DW Core Rulebook | 173 | – | N/A | – |
+| Source | Page | Authority | Wt | Req | Renown |
+|---|---|---|---|---|---|
+| DW Core Rulebook | 173 | official | – | N/A | – |
 
 ### Description
 
@@ -686,9 +686,9 @@ _Source: DW Core Rulebook, p. 173_
 
 ## Ghostfire Extract
 
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 185 | — | 300 | Very Rare |
+| Source | Page | Authority | Wt | Cost | Availability |
+|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 185 | official | — | 300 | Very Rare |
 
 ### Description
 
@@ -702,9 +702,9 @@ _Source: DH1 The Inquisitor's Handbook, p. 185 (described under “Ghostfire Pol
 
 ## Glimmer
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| RT hostileacquisitions | 68 | – | Rare |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| RT hostileacquisitions | 68 | official | – | Rare |
 
 ### Description
 
@@ -714,9 +714,9 @@ _Source: RT hostileacquisitions, p. 68_
 
 ## Glimmerdust
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| BC Tome of Excess | 42 | – | Very Rare |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| BC Tome of Excess | 42 | official | – | Very Rare |
 
 ### Description
 
@@ -726,9 +726,9 @@ _Source: BC Tome of Excess, p. 42_
 
 ## Gorsk White Gyn
 
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 132 | — | 5 | Common |
+| Source | Page | Authority | Wt | Cost | Availability |
+|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 132 | official | — | 5 | Common |
 
 ### Description
 
@@ -738,9 +738,9 @@ _Source: DH1 The Inquisitor's Handbook, p. 130 (described under “Gorsk White G
 
 ## Halo
 
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 185 | — | 100 | Common |
+| Source | Page | Authority | Wt | Cost | Availability |
+|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 185 | official | — | 100 | Common |
 
 ### Description
 
@@ -754,9 +754,9 @@ _Source: DH1 The Inquisitor's Handbook, p. 185_
 
 ## Haze
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| RT hostileacquisitions | 68 | – | Rare |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| RT hostileacquisitions | 68 | official | – | Rare |
 
 ### Description
 
@@ -766,9 +766,9 @@ _Source: RT hostileacquisitions, p. 68_
 
 ## Heartfire
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| RT The Soul Reaver | 117 | 0.1 kg | Very Rare |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| RT The Soul Reaver | 117 | official | 0.1 kg | Very Rare |
 
 ### Description
 
@@ -778,9 +778,9 @@ _Source: RT The Soul Reaver, p. 119_
 
 ## High Provender
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| RT Core Rulebook | 143 | — | Very Rare |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| RT Core Rulebook | 143 | official | — | Very Rare |
 
 ### Description
 
@@ -790,9 +790,9 @@ _Source: RT Core Rulebook, p. 143_
 
 ## Holdfast
 
-| Source | Page | Cost | Availability |
-|---|---|---|---|
-| DH1 Book of Judgement | 71 | 165 | Very Rare |
+| Source | Page | Authority | Cost | Availability |
+|---|---|---|---|---|
+| DH1 Book of Judgement | 71 | official | 165 | Very Rare |
 
 ### Description
 
@@ -802,9 +802,9 @@ _Source: DH1 Book of Judgement, p. 71_
 
 ## Hyperexia
 
-| Source | Page | Cost | Availability |
-|---|---|---|---|
-| DH1 Book of Judgement | 71 | 80 | Scarce |
+| Source | Page | Authority | Cost | Availability |
+|---|---|---|---|---|
+| DH1 Book of Judgement | 71 | official | 80 | Scarce |
 
 ### Description
 
@@ -814,9 +814,9 @@ _Source: DH1 Book of Judgement, p. 71_
 
 ## Karrikian Red-Eye
 
-| Source | Page | Cost | Availability |
-|---|---|---|---|
-| DH1 Book of Judgement | 71 | 185 | Rare |
+| Source | Page | Authority | Cost | Availability |
+|---|---|---|---|---|
+| DH1 Book of Judgement | 71 | official | 185 | Rare |
 
 ### Description
 
@@ -826,9 +826,9 @@ _Source: DH1 Book of Judgement, p. 71_
 
 ## Kataline Malmsey
 
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 132 | — | 10,000+ | Very Rare |
+| Source | Page | Authority | Wt | Cost | Availability |
+|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 132 | official | — | 10,000+ | Very Rare |
 
 ### Description
 
@@ -838,9 +838,9 @@ _Source: DH1 The Inquisitor's Handbook, p. 130 (described under “The Wines of 
 
 ## Kick
 
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 185 | — | 75 | Average |
+| Source | Page | Authority | Wt | Cost | Availability |
+|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 185 | official | — | 75 | Average |
 
 ### Description
 
@@ -854,9 +854,9 @@ _Source: DH1 The Inquisitor's Handbook, p. 185_
 
 ## Leatherwort
 
-| Source | Page | Cost | Availability |
-|---|---|---|---|
-| DH1 Book of Judgement | 71 | 115 | Scarce |
+| Source | Page | Authority | Cost | Availability |
+|---|---|---|---|---|
+| DH1 Book of Judgement | 71 | official | 115 | Scarce |
 
 ### Description
 
@@ -866,9 +866,9 @@ _Source: DH1 Book of Judgement, p. 72_
 
 ## Lho
 
-| Source | Page | Cost | Availability |
-|---|---|---|---|
-| DH1 The Radical's Handbook | 161 | 5 | Scarce |
+| Source | Page | Authority | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Radical's Handbook | 161 | official | 5 | Scarce |
 
 ### Description
 
@@ -878,13 +878,13 @@ _Source: DH1 The Radical's Handbook, p. 161_
 
 ## Lho Sticks
 
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 149 | — | 10 | Common |
-| RT Core Rulebook | 143 | — | — | Common |
-| BC Core Rulebook | 184 | — | — | Common |
-| OW Core Rulebook | 199 | – | — | Common |
-| DH2 Core Rulebook | 174 | — | — | Common |
+| Source | Page | Authority | Wt | Cost | Availability |
+|---|---|---|---|---|---|
+| DH1 Core Rulebook | 149 | official | — | 10 | Common |
+| RT Core Rulebook | 143 | official | — | — | Common |
+| BC Core Rulebook | 184 | official | — | — | Common |
+| OW Core Rulebook | 199 | official | – | — | Common |
+| DH2 Core Rulebook | 174 | official | — | — | Common |
 
 ### Description
 
@@ -912,9 +912,9 @@ _Source: DH2 Core Rulebook, p. 174_
 
 ## Ligature Oils
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| BC Core Rulebook | 184 | — | Rare |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| BC Core Rulebook | 184 | official | — | Rare |
 
 ### Description
 
@@ -924,9 +924,9 @@ _Source: BC Core Rulebook, p. 183_
 
 ## Liquid Agony
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| RT The Soul Reaver | 117 | 0.1 kg | Scarce |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| RT The Soul Reaver | 117 | official | 0.1 kg | Scarce |
 
 ### Description
 
@@ -936,9 +936,9 @@ _Source: RT The Soul Reaver, p. 119_
 
 ## Manic
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| BC Tome of Excess | 42 | – | Average |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| BC Tome of Excess | 42 | official | – | Average |
 
 ### Description
 
@@ -948,9 +948,9 @@ _Source: BC Tome of Excess, p. 42_
 
 ## Medicus Ministorum
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| RT faithandcoin | 97 | 4 kg | Very Rare |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| RT faithandcoin | 97 | official | 4 kg | Very Rare |
 
 ### Description
 
@@ -960,9 +960,9 @@ _Source: RT faithandcoin, p. 97_
 
 ## Medikit (Advanced)
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| RT Core Rulebook | 143 | 5 kg | Rare |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| RT Core Rulebook | 143 | official | 5 kg | Rare |
 
 ### Description
 
@@ -972,9 +972,9 @@ _Source: RT Core Rulebook, p. 143_
 
 ## Mortis
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| BC Core Rulebook | 184 | — | Very Rare |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| BC Core Rulebook | 184 | official | — | Very Rare |
 
 ### Description
 
@@ -984,9 +984,9 @@ _Source: BC Core Rulebook, p. 183_
 
 ## Murder's Boon
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| RT The Soul Reaver | 117 | 0.1 kg | Scarce |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| RT The Soul Reaver | 117 | official | 0.1 kg | Scarce |
 
 ### Description
 
@@ -996,10 +996,10 @@ _Source: RT The Soul Reaver, p. 117_
 
 ## Narthecium
 
-| Source | Page | Wt | Availability | Req | Renown |
-|---|---|---|---|---|---|
-| DW Core Rulebook | 173 | 5 kg | — | 10 | – |
-| OW Hammer of The Emperor | 126 | 3 kg | Rare | — | — |
+| Source | Page | Authority | Wt | Availability | Req | Renown |
+|---|---|---|---|---|---|---|
+| DW Core Rulebook | 173 | official | 5 kg | — | 10 | – |
+| OW Hammer of The Emperor | 126 | official | 3 kg | Rare | — | — |
 
 ### Description
 
@@ -1015,9 +1015,9 @@ _Source: OW Hammer of The Emperor, p. 126_
 
 ## Night Dust
 
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 132 | — | 25 | Very Rare |
+| Source | Page | Authority | Wt | Cost | Availability |
+|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 132 | official | — | 25 | Very Rare |
 
 ### Description
 
@@ -1027,9 +1027,9 @@ _Source: DH1 The Inquisitor's Handbook, p. 130 (described under “Night Dust”
 
 ## Nightmare Philtre
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| RT The Soul Reaver | 117 | 0.1 kg | Very Rare |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| RT The Soul Reaver | 117 | official | 0.1 kg | Very Rare |
 
 ### Description
 
@@ -1039,13 +1039,13 @@ _Source: RT The Soul Reaver, p. 119_
 
 ## Obscura
 
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 149 | — | 285 | Rare |
-| RT Core Rulebook | 143 | — | — | Rare |
-| BC Core Rulebook | 184 | — | — | Rare |
-| OW Core Rulebook | 199 | – | — | Rare |
-| DH2 Core Rulebook | 174 | — | — | Rare |
+| Source | Page | Authority | Wt | Cost | Availability |
+|---|---|---|---|---|---|
+| DH1 Core Rulebook | 149 | official | — | 285 | Rare |
+| RT Core Rulebook | 143 | official | — | — | Rare |
+| BC Core Rulebook | 184 | official | — | — | Rare |
+| OW Core Rulebook | 199 | official | – | — | Rare |
+| DH2 Core Rulebook | 174 | official | — | — | Rare |
 
 ### Description
 
@@ -1084,9 +1084,9 @@ _Source: DH2 Core Rulebook, p. 174_
 
 ## Pain Suppressant
 
-| Source | Page | Wt | Req | Renown |
-|---|---|---|---|---|
-| DW Core Rulebook | 173 | – | 10 | – |
+| Source | Page | Authority | Wt | Req | Renown |
+|---|---|---|---|---|---|
+| DW Core Rulebook | 173 | official | – | 10 | – |
 
 ### Description
 
@@ -1096,9 +1096,9 @@ _Source: DW Core Rulebook, p. 174_
 
 ## Panimmune
 
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 132 | — | 40 | Average |
+| Source | Page | Authority | Wt | Cost | Availability |
+|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 132 | official | — | 40 | Average |
 
 ### Description
 
@@ -1108,9 +1108,9 @@ _Source: DH1 The Inquisitor's Handbook, p. 131 (described under “Panimune”)_
 
 ## Phetamote
 
-| Source | Page | Cost | Availability |
-|---|---|---|---|
-| DH1 The Radical's Handbook | 161 | 300 | Very Rare |
+| Source | Page | Authority | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Radical's Handbook | 161 | official | 300 | Very Rare |
 
 ### Description
 
@@ -1120,9 +1120,9 @@ _Source: DH1 The Radical's Handbook, p. 161_
 
 ## Plas
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| BC Core Rulebook | 184 | — | Very Rare |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| BC Core Rulebook | 184 | official | — | Very Rare |
 
 ### Description
 
@@ -1132,9 +1132,9 @@ _Source: BC Core Rulebook, p. 184_
 
 ## Polygum
 
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 156 | — | 75 | Very Rare |
+| Source | Page | Authority | Wt | Cost | Availability |
+|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 156 | official | — | 75 | Very Rare |
 
 ### Description
 
@@ -1144,9 +1144,9 @@ _Source: DH1 The Inquisitor's Handbook, p. 155_
 
 ## Quaddis Wine (Golden Tokay)
 
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 132 | — | 1,000 | Very Rare |
+| Source | Page | Authority | Wt | Cost | Availability |
+|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 132 | official | — | 1,000 | Very Rare |
 
 ### Description
 
@@ -1156,9 +1156,9 @@ _Source: DH1 The Inquisitor's Handbook, p. 130 (described under “The Wines of 
 
 ## Quaddis Wine (Sorrowful Vintage)
 
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 132 | — | 250 | Rare |
+| Source | Page | Authority | Wt | Cost | Availability |
+|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 132 | official | — | 250 | Rare |
 
 ### Description
 
@@ -1168,9 +1168,9 @@ _Source: DH1 The Inquisitor's Handbook, p. 130 (described under “The Wines of 
 
 ## Raenka
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| RT intothestorm | 135 | — | Scarce |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| RT intothestorm | 135 | official | — | Scarce |
 
 ### Description
 
@@ -1180,9 +1180,9 @@ _Source: RT intothestorm, p. 135_
 
 ## Rainbow
 
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 185 | — | 75 | Rare |
+| Source | Page | Authority | Wt | Cost | Availability |
+|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 185 | official | — | 75 | Rare |
 
 ### Description
 
@@ -1196,9 +1196,9 @@ _Source: DH1 The Inquisitor's Handbook, p. 185_
 
 ## Ration Grubs
 
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 156 | — | 15 | Average |
+| Source | Page | Authority | Wt | Cost | Availability |
+|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 156 | official | — | 15 | Average |
 
 ### Description
 
@@ -1208,11 +1208,11 @@ _Source: DH1 The Inquisitor's Handbook, p. 156_
 
 ## Ration Pack
 
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 Core Rulebook (as “Ration Packs”) | 149 | — | 10 | Plentiful |
-| RT Core Rulebook (as “Ration Packs”) | 143 | — | — | Ubiquitous |
-| DH2 Core Rulebook | 174 | 2 kg | — | Plentiful |
+| Source | Page | Authority | Wt | Cost | Availability |
+|---|---|---|---|---|---|
+| DH1 Core Rulebook (as “Ration Packs”) | 149 | official | — | 10 | Plentiful |
+| RT Core Rulebook (as “Ration Packs”) | 143 | official | — | — | Ubiquitous |
+| DH2 Core Rulebook | 174 | official | 2 kg | — | Plentiful |
 
 ### Description
 
@@ -1234,13 +1234,13 @@ _Source: DH2 Core Rulebook, p. 174_
 
 ## Recaf
 
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 149 | — | 5 | Abundant |
-| RT Core Rulebook | 143 | — | — | Abundant |
-| BC Core Rulebook | 184 | — | — | Abundant |
-| OW Core Rulebook | 199 | – | — | Abundant |
-| DH2 Core Rulebook | 174 | — | — | Abundant |
+| Source | Page | Authority | Wt | Cost | Availability |
+|---|---|---|---|---|---|
+| DH1 Core Rulebook | 149 | official | — | 5 | Abundant |
+| RT Core Rulebook | 143 | official | — | — | Abundant |
+| BC Core Rulebook | 184 | official | — | — | Abundant |
+| OW Core Rulebook | 199 | official | – | — | Abundant |
+| DH2 Core Rulebook | 174 | official | — | — | Abundant |
 
 ### Description
 
@@ -1274,9 +1274,9 @@ _Source: DH2 Core Rulebook, p. 174_
 
 ## Repair Cement
 
-| Source | Page | Wt | Req | Renown |
-|---|---|---|---|---|
-| DW Core Rulebook | 173 | 0.5 kg | 1† | – |
+| Source | Page | Authority | Wt | Req | Renown |
+|---|---|---|---|---|---|
+| DW Core Rulebook | 173 | official | 0.5 kg | 1† | – |
 
 ### Description
 
@@ -1290,9 +1290,9 @@ _Source: DW Core Rulebook, p. 174_
 
 ## Resuscitex
 
-| Source | Page | Wt | Req | Renown |
-|---|---|---|---|---|
-| DW Core Rulebook | 173 | – | 5 | – |
+| Source | Page | Authority | Wt | Req | Renown |
+|---|---|---|---|---|---|
+| DW Core Rulebook | 173 | official | – | 5 | – |
 
 ### Description
 
@@ -1302,9 +1302,9 @@ _Source: DW Core Rulebook, p. 174_
 
 ## Rez
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| BC Core Rulebook | 184 | — | Extremely Rare |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| BC Core Rulebook | 184 | official | — | Extremely Rare |
 
 ### Description
 
@@ -1314,9 +1314,9 @@ _Source: BC Core Rulebook, p. 184_
 
 ## Rhodopis Juice
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| RT faithandcoin | 97 | 0.5 kg | Scarce |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| RT faithandcoin | 97 | official | 0.5 kg | Scarce |
 
 ### Description
 
@@ -1326,9 +1326,9 @@ _Source: RT faithandcoin, p. 97_
 
 ## Rose
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| BC Core Rulebook | 184 | — | Rare |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| BC Core Rulebook | 184 | official | — | Rare |
 
 ### Description
 
@@ -1338,9 +1338,9 @@ _Source: BC Core Rulebook, p. 184_
 
 ## Rotgut Booze
 
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 149 | — | 10 | Abundant |
+| Source | Page | Authority | Wt | Cost | Availability |
+|---|---|---|---|---|---|
+| DH1 Core Rulebook | 149 | official | — | 10 | Abundant |
 
 ### Description
 
@@ -1350,9 +1350,9 @@ _Source: DH1 Core Rulebook, p. 150_
 
 ## Sacred Machine Oil
 
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 149 | — | 150 | Very Rare |
+| Source | Page | Authority | Wt | Cost | Availability |
+|---|---|---|---|---|---|
+| DH1 Core Rulebook | 149 | official | — | 150 | Very Rare |
 
 ### Description
 
@@ -1362,12 +1362,12 @@ _Source: DH1 Core Rulebook, p. 150_
 
 ## Sacred Unguents
 
-| Source | Page | Wt | Availability | Req | Renown |
-|---|---|---|---|---|---|
-| RT Core Rulebook | 143 | — | Very Rare | — | — |
-| DW Core Rulebook (as “Sacred Ungents”) | 173 | – | — | 20 | – |
-| OW Core Rulebook | 199 | – | Very Rare | — | — |
-| DH2 Core Rulebook | 174 | — | Very Rare | — | — |
+| Source | Page | Authority | Wt | Availability | Req | Renown |
+|---|---|---|---|---|---|---|
+| RT Core Rulebook | 143 | official | — | Very Rare | — | — |
+| DW Core Rulebook (as “Sacred Ungents”) | 173 | official | – | — | 20 | – |
+| OW Core Rulebook | 199 | official | – | Very Rare | — | — |
+| DH2 Core Rulebook | 174 | official | — | Very Rare | — | — |
 
 ### Description
 
@@ -1391,9 +1391,9 @@ _Source: DH2 Core Rulebook, p. 174_
 
 ## Sandstone
 
-| Source | Page | Cost | Availability |
-|---|---|---|---|
-| DH1 Book of Judgement | 71 | 95 | Scarce |
+| Source | Page | Authority | Cost | Availability |
+|---|---|---|---|---|
+| DH1 Book of Judgement | 71 | official | 95 | Scarce |
 
 ### Description
 
@@ -1403,9 +1403,9 @@ _Source: DH1 Book of Judgement, p. 72_
 
 ## Sanguine Exodus
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| RT The Soul Reaver | 117 | 0.1 kg | Rare |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| RT The Soul Reaver | 117 | official | 0.1 kg | Rare |
 
 ### Description
 
@@ -1415,9 +1415,9 @@ _Source: RT The Soul Reaver, p. 119_
 
 ## Satrophine
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| BC Tome of Excess | 42 | – | Very Rare |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| BC Tome of Excess | 42 | official | – | Very Rare |
 
 ### Description
 
@@ -1427,9 +1427,9 @@ _Source: BC Tome of Excess, p. 42_
 
 ## Scab
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| BC Core Rulebook | 184 | — | Extremely Rare |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| BC Core Rulebook | 184 | official | — | Extremely Rare |
 
 ### Description
 
@@ -1439,9 +1439,9 @@ _Source: BC Core Rulebook, p. 184_
 
 ## Scav-Glysten
 
-| Source | Page | Cost | Availability |
-|---|---|---|---|
-| DH1 Book of Judgement | 71 | 155 | Rare |
+| Source | Page | Authority | Cost | Availability |
+|---|---|---|---|---|
+| DH1 Book of Judgement | 71 | official | 155 | Rare |
 
 ### Description
 
@@ -1451,9 +1451,9 @@ _Source: DH1 Book of Judgement, p. 72_
 
 ## Scraper-Ripper
 
-| Source | Page | Cost | Availability |
-|---|---|---|---|
-| DH1 Book of Judgement | 71 | 90 | Scarce |
+| Source | Page | Authority | Cost | Availability |
+|---|---|---|---|---|
+| DH1 Book of Judgement | 71 | official | 90 | Scarce |
 
 ### Description
 
@@ -1463,9 +1463,9 @@ _Source: DH1 Book of Judgement, p. 72_
 
 ## Shudderstep
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| RT The Soul Reaver | 117 | 0.1 kg | Rare |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| RT The Soul Reaver | 117 | official | 0.1 kg | Rare |
 
 ### Description
 
@@ -1475,9 +1475,9 @@ _Source: RT The Soul Reaver, p. 117_
 
 ## Silver Anathema
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| RT hostileacquisitions | 68 | – | Near Unique |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| RT hostileacquisitions | 68 | official | – | Near Unique |
 
 ### Description
 
@@ -1487,9 +1487,9 @@ _Source: RT hostileacquisitions, p. 68 (described under “Silver Anathema (Pois
 
 ## Sisk-Ash
 
-| Source | Page | Cost | Availability |
-|---|---|---|---|
-| DH1 Book of Judgement | 71 | 80 | Scarce |
+| Source | Page | Authority | Cost | Availability |
+|---|---|---|---|---|
+| DH1 Book of Judgement | 71 | official | 80 | Scarce |
 
 ### Description
 
@@ -1499,9 +1499,9 @@ _Source: DH1 Book of Judgement, p. 72_
 
 ## Slam
 
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 132 | — | 100 | Common (Volg), Very Rare (elsewhere) |
+| Source | Page | Authority | Wt | Cost | Availability |
+|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 132 | official | — | 100 | Common (Volg), Very Rare (elsewhere) |
 
 ### Description
 
@@ -1511,13 +1511,13 @@ _Source: DH1 The Inquisitor's Handbook, p. 131_
 
 ## Slaught
 
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 149 | — | 75 | Scarce |
-| RT Core Rulebook | 143 | — | — | Scarce |
-| BC Core Rulebook | 184 | — | — | Scarce |
-| OW Core Rulebook | 199 | – | — | Scarce |
-| DH2 Core Rulebook | 174 | — | — | Scarce |
+| Source | Page | Authority | Wt | Cost | Availability |
+|---|---|---|---|---|---|
+| DH1 Core Rulebook | 149 | official | — | 75 | Scarce |
+| RT Core Rulebook | 143 | official | — | — | Scarce |
+| BC Core Rulebook | 184 | official | — | — | Scarce |
+| OW Core Rulebook | 199 | official | – | — | Scarce |
+| DH2 Core Rulebook | 174 | official | — | — | Scarce |
 
 ### Description
 
@@ -1546,9 +1546,9 @@ _Source: DH2 Core Rulebook, p. 175_
 
 ## Somna
 
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 132 | — | 500 | Scarce |
+| Source | Page | Authority | Wt | Cost | Availability |
+|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 132 | official | — | 500 | Scarce |
 
 ### Description
 
@@ -1558,9 +1558,9 @@ _Source: DH1 The Inquisitor's Handbook, p. 131_
 
 ## Soul Echo
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| RT The Soul Reaver | 117 | 0.1 kg | Extremely Rare |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| RT The Soul Reaver | 117 | official | 0.1 kg | Extremely Rare |
 
 ### Description
 
@@ -1570,9 +1570,9 @@ _Source: RT The Soul Reaver, p. 118_
 
 ## Spinebark Sap
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| RT hostileacquisitions | 68 | – | Extremely Rare |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| RT hostileacquisitions | 68 | official | – | Extremely Rare |
 
 ### Description
 
@@ -1582,9 +1582,9 @@ _Source: RT hostileacquisitions, p. 68 (described under “Spinebark Sap (Poison
 
 ## Spirit Tonic
 
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 107 | 0.1 kg | 12 | Common |
+| Source | Page | Authority | Wt | Cost | Availability |
+|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 107 | official | 0.1 kg | 12 | Common |
 
 ### Description
 
@@ -1598,12 +1598,12 @@ _Source: DH1 The Inquisitor's Handbook, p. 106 (described under “Spirit Tonic,
 
 ## Spook
 
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 149 | — | 395 | Rare |
-| BC Tome of Excess | 42 | – | — | Very Rare |
-| OW Core Rulebook | 199 | – | — | Rare |
-| DH2 Core Rulebook | 174 | — | — | Rare |
+| Source | Page | Authority | Wt | Cost | Availability |
+|---|---|---|---|---|---|
+| DH1 Core Rulebook | 149 | official | — | 395 | Rare |
+| BC Tome of Excess | 42 | official | – | — | Very Rare |
+| OW Core Rulebook | 199 | official | – | — | Rare |
+| DH2 Core Rulebook | 174 | official | — | — | Rare |
 
 ### Description
 
@@ -1636,10 +1636,10 @@ _Source: DH2 Core Rulebook, p. 175_
 
 ## Spur
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| RT intothestorm | 135 | — | Scarce |
-| BC Core Rulebook | 184 | — | Average |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| RT intothestorm | 135 | official | — | Scarce |
+| BC Core Rulebook | 184 | official | — | Average |
 
 ### Description
 
@@ -1655,13 +1655,13 @@ _Source: BC Core Rulebook, p. 184_
 
 ## Stimm
 
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 149 | — | 20 | Average |
-| RT Core Rulebook | 143 | — | — | Average |
-| BC Core Rulebook | 184 | — | — | Average |
-| OW Core Rulebook | 199 | – | — | Average |
-| DH2 Core Rulebook | 174 | — | — | Average |
+| Source | Page | Authority | Wt | Cost | Availability |
+|---|---|---|---|---|---|
+| DH1 Core Rulebook | 149 | official | — | 20 | Average |
+| RT Core Rulebook | 143 | official | — | — | Average |
+| BC Core Rulebook | 184 | official | — | — | Average |
+| OW Core Rulebook | 199 | official | – | — | Average |
+| DH2 Core Rulebook | 174 | official | — | — | Average |
 
 ### Description
 
@@ -1690,9 +1690,9 @@ _Source: DH2 Core Rulebook, p. 175_
 
 ## Styger Milk
 
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 107 | 0.3 kg | 75 | Very Rare |
+| Source | Page | Authority | Wt | Cost | Availability |
+|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 107 | official | 0.3 kg | 75 | Very Rare |
 
 ### Description
 
@@ -1702,9 +1702,9 @@ _Source: DH1 The Inquisitor's Handbook, p. 106 (described under “Styger Milk, 
 
 ## Sweep
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| BC Tome of Excess | 42 | – | Average |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| BC Tome of Excess | 42 | official | – | Average |
 
 ### Description
 
@@ -1714,9 +1714,9 @@ _Source: BC Tome of Excess, p. 43_
 
 ## Sweetmeats
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| BC Tome of Excess | 42 | 0.5 kg | Extremely Rare |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| BC Tome of Excess | 42 | official | 0.5 kg | Extremely Rare |
 
 ### Description
 
@@ -1726,9 +1726,9 @@ _Source: BC Tome of Excess, p. 43_
 
 ## Synth-Skin
 
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 185 | — | 50 | Average |
+| Source | Page | Authority | Wt | Cost | Availability |
+|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 185 | official | — | 50 | Average |
 
 ### Description
 
@@ -1742,9 +1742,9 @@ _Source: DH1 The Inquisitor's Handbook, p. 185_
 
 ## Thosophist's Philtre
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| RT Core Rulebook | 143 | — | Very Rare |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| RT Core Rulebook | 143 | official | — | Very Rare |
 
 ### Description
 
@@ -1754,9 +1754,9 @@ _Source: RT Core Rulebook, p. 144 (described under “Theosophist’s Philtre”
 
 ## Tox-Mister
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| RT hostileacquisitions | 68 | 0.1 kg | Scarce |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| RT hostileacquisitions | 68 | official | 0.1 kg | Scarce |
 
 ### Description
 
@@ -1766,9 +1766,9 @@ _Source: RT hostileacquisitions, p. 68_
 
 ## Toxin Wands
 
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 185 | 0.2 kg | 100 | Scarce |
+| Source | Page | Authority | Wt | Cost | Availability |
+|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 185 | official | 0.2 kg | 100 | Scarce |
 
 ### Description
 
@@ -1778,11 +1778,11 @@ _Source: DH1 The Inquisitor's Handbook, p. 185_
 
 ## Tranq
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| RT Core Rulebook | 143 | — | Abundant |
-| OW Core Rulebook | 199 | – | Abundant |
-| DH2 Core Rulebook | 174 | 1 kg | Abundant |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| RT Core Rulebook | 143 | official | — | Abundant |
+| OW Core Rulebook | 199 | official | – | Abundant |
+| DH2 Core Rulebook | 174 | official | 1 kg | Abundant |
 
 ### Description
 
@@ -1800,9 +1800,9 @@ _Source: DH2 Core Rulebook, p. 175_
 
 ## Truth Revealed
 
-| Source | Page | Cost | Availability |
-|---|---|---|---|
-| DH1 Book of Judgement | 71 | 135 | Rare |
+| Source | Page | Authority | Cost | Availability |
+|---|---|---|---|---|
+| DH1 Book of Judgement | 71 | official | 135 | Rare |
 
 ### Description
 
@@ -1812,9 +1812,9 @@ _Source: DH1 Book of Judgement, p. 72 (described under “The Truth Revealed”)
 
 ## Verita
 
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 132 | — | 500 | Very Rare |
+| Source | Page | Authority | Wt | Cost | Availability |
+|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 132 | official | — | 500 | Very Rare |
 
 ### Description
 
@@ -1824,9 +1824,9 @@ _Source: DH1 The Inquisitor's Handbook, p. 131_
 
 ## Vitae Rebellion
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| RT The Soul Reaver | 117 | 0.1 kg | Extremely Rare |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| RT The Soul Reaver | 117 | official | 0.1 kg | Extremely Rare |
 
 ### Description
 
@@ -1836,9 +1836,9 @@ _Source: RT The Soul Reaver, p. 119_
 
 ## White Void
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| RT intothestorm | 135 | — | Rare |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| RT intothestorm | 135 | official | — | Rare |
 
 ### Description
 
@@ -1848,9 +1848,9 @@ _Source: RT intothestorm, p. 135_
 
 ## Wideawake
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| RT intothestorm | 135 | — | Plentiful |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| RT intothestorm | 135 | official | — | Plentiful |
 
 ### Description
 
@@ -1860,9 +1860,9 @@ _Source: RT intothestorm, p. 135_
 
 ## Zumthorian Greyve
 
-| Source | Page | Cost | Availability |
-|---|---|---|---|
-| DH1 Book of Judgement | 71 | 125 | Rare |
+| Source | Page | Authority | Cost | Availability |
+|---|---|---|---|---|
+| DH1 Book of Judgement | 71 | official | 125 | Rare |
 
 ### Description
 

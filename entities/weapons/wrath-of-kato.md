@@ -3,7 +3,7 @@ title: "Wrath of Kato"
 slug: wrath-of-kato
 type: weapon
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -15,9 +15,9 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW emperorschosen | 65 | Melee | – | – | 1d10+15 E | 8 | – | – | Balanced, Power Field, Special | 22 kg | 60 | Hero |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DW emperorschosen | 65 | official | Melee | – | – | 1d10+15 E | 8 | – | – | Balanced, Power Field, Special | 22 kg | 60 | Hero |
 
 ## Description
 

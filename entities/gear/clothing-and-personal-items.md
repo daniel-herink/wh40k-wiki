@@ -3,7 +3,7 @@ title: "Clothing and Personal Items"
 slug: gear/clothing-and-personal-items
 type: gear-category
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [gear, clothing-and-personal-items] 
 sources:
@@ -74,9 +74,9 @@ sources:
 
 ## Adeptus Astartes Bolt Casing
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| OW Hammer of The Emperor | 125 | 0.1 kg | Very Rare |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| OW Hammer of The Emperor | 125 | official | 0.1 kg | Very Rare |
 
 ### Description
 
@@ -86,9 +86,9 @@ _Source: OW Hammer of The Emperor, p. 125_
 
 ## Axe-Rake
 
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 128 | 4 kg | 20 | Abundant |
+| Source | Page | Authority | Wt | Cost | Availability |
+|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 128 | official | 4 kg | 20 | Abundant |
 
 ### Description
 
@@ -98,12 +98,12 @@ _Source: DH1 The Inquisitor's Handbook, p. 127_
 
 ## Backpack
 
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 147 | 1 kg | 10 | Plentiful |
-| RT Core Rulebook | 141 | 1 kg | — | Plentiful |
-| BC Core Rulebook | 182 | 1 kg | — | Plentiful |
-| DH2 Core Rulebook | 171 | 2 kg | — | Abundant |
+| Source | Page | Authority | Wt | Cost | Availability |
+|---|---|---|---|---|---|
+| DH1 Core Rulebook | 147 | official | 1 kg | 10 | Plentiful |
+| RT Core Rulebook | 141 | official | 1 kg | — | Plentiful |
+| BC Core Rulebook | 182 | official | 1 kg | — | Plentiful |
+| DH2 Core Rulebook | 171 | official | 2 kg | — | Abundant |
 
 ### Description
 
@@ -127,9 +127,9 @@ _Source: DH2 Core Rulebook, p. 171_
 
 ## Barbed Ring/Venom Nail
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| BC Core Rulebook | 182 | — | Extremely Rare |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| BC Core Rulebook | 182 | official | — | Extremely Rare |
 
 ### Description
 
@@ -139,9 +139,9 @@ _Source: BC Core Rulebook, p. 180_
 
 ## Blast Goggles
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| RT intothestorm | 134 | .5 kg | Common |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| RT intothestorm | 134 | official | .5 kg | Common |
 
 ### Description
 
@@ -151,14 +151,14 @@ _Source: RT intothestorm, p. 134_
 
 ## Cameleoline Cloak
 
-| Source | Page | Wt | Cost | Availability | Req | Renown |
-|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 147 | 0.5 kg | 500 | Rare | — | — |
-| RT Core Rulebook | 141 | 0.5 kg | — | Rare | — | — |
-| DW ritesofbattle | 146 | — | — | — | 20 | — |
-| BC Core Rulebook | 182 | 1 kg | — | Rare | — | — |
-| OW Core Rulebook (as “Chameleoline Cloak”) | 198 | 0.5 kg | — | Rare | — | — |
-| DH2 Core Rulebook (as “Chameleoline Cloak”) | 171 | 0.5 kg | — | Rare | — | — |
+| Source | Page | Authority | Wt | Cost | Availability | Req | Renown |
+|---|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 147 | official | 0.5 kg | 500 | Rare | — | — |
+| RT Core Rulebook | 141 | official | 0.5 kg | — | Rare | — | — |
+| DW ritesofbattle | 146 | official | — | — | — | 20 | — |
+| BC Core Rulebook | 182 | official | 1 kg | — | Rare | — | — |
+| OW Core Rulebook (as “Chameleoline Cloak”) | 198 | official | 0.5 kg | — | Rare | — | — |
+| DH2 Core Rulebook (as “Chameleoline Cloak”) | 171 | official | 0.5 kg | — | Rare | — | — |
 
 ### Description
 
@@ -192,11 +192,11 @@ _Source: DH2 Core Rulebook, p. 171_
 
 ## Charm
 
-| Source | Page | Wt | Cost | Availability | Req | Renown |
-|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 147 | — | Var | Average | — | — |
-| RT Core Rulebook | 141 | — | — | Average | — | — |
-| DW Core Rulebook | 172 | – | — | — | 6 | – |
+| Source | Page | Authority | Wt | Cost | Availability | Req | Renown |
+|---|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 147 | official | — | Var | Average | — | — |
+| RT Core Rulebook | 141 | official | — | — | Average | — | — |
+| DW Core Rulebook | 172 | official | – | — | — | 6 | – |
 
 ### Description
 
@@ -214,12 +214,12 @@ _Source: DW Core Rulebook, p. 172_
 
 ## Clip/Drop Harness
 
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 147 | 2 kg | 25 | Common |
-| BC Core Rulebook | 182 | 2 kg | — | Common |
-| OW Core Rulebook | 198 | 2 kg | — | Common |
-| DH2 Core Rulebook | 179 | 2 kg | — | Common |
+| Source | Page | Authority | Wt | Cost | Availability |
+|---|---|---|---|---|---|
+| DH1 Core Rulebook | 147 | official | 2 kg | 25 | Common |
+| BC Core Rulebook | 182 | official | 2 kg | — | Common |
+| OW Core Rulebook | 198 | official | 2 kg | — | Common |
+| DH2 Core Rulebook | 179 | official | 2 kg | — | Common |
 
 ### Description
 
@@ -247,10 +247,10 @@ _Source: DH2 Core Rulebook, p. 176_
 
 ## Clothing
 
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 147 | — | Var | Abundant |
-| DH2 Core Rulebook | 171 | 2 kg | — | Abundant |
+| Source | Page | Authority | Wt | Cost | Availability |
+|---|---|---|---|---|---|
+| DH1 Core Rulebook | 147 | official | — | Var | Abundant |
+| DH2 Core Rulebook | 171 | official | 2 kg | — | Abundant |
 
 ### Description
 
@@ -266,9 +266,9 @@ _Source: DH2 Core Rulebook, p. 171_
 
 ## Cognomen
 
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 128 | — | Varies | Plentiful |
+| Source | Page | Authority | Wt | Cost | Availability |
+|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 128 | official | — | Varies | Plentiful |
 
 ### Description
 
@@ -278,9 +278,9 @@ _Source: DH1 The Inquisitor's Handbook, p. 127_
 
 ## Combat Vest
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| DH2 Core Rulebook | 171 | 2 kg | Scarce |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| DH2 Core Rulebook | 171 | official | 2 kg | Scarce |
 
 ### Description
 
@@ -290,10 +290,10 @@ _Source: DH2 Core Rulebook, p. 171_
 
 ## Concealed Holster
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| RT intothestorm | 139 | 2 kg | Scarce |
-| DH2 Core Rulebook | 171 | 1 kg | Average |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| RT intothestorm | 139 | official | 2 kg | Scarce |
+| DH2 Core Rulebook | 171 | official | 1 kg | Average |
 
 ### Description
 
@@ -309,11 +309,11 @@ _Source: DH2 Core Rulebook, p. 171_
 
 ## Deadspace Earpiece
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| BC Core Rulebook (as “Deadpsace Earpiece”) | 182 | — | Very Rare |
-| OW Core Rulebook | 198 | – | Very Rare |
-| DH2 Core Rulebook | 171 | — | Very Rare |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| BC Core Rulebook (as “Deadpsace Earpiece”) | 182 | official | — | Very Rare |
+| OW Core Rulebook | 198 | official | – | Very Rare |
+| DH2 Core Rulebook | 171 | official | — | Very Rare |
 
 ### Description
 
@@ -325,9 +325,9 @@ Same text in: OW Core Rulebook p. 198; DH2 Core Rulebook p. 171.
 
 ## Djesset Talisman
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| RT faithandcoin | 95 | 0.1 kg | Extremely Rare |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| RT faithandcoin | 95 | official | 0.1 kg | Extremely Rare |
 
 ### Description
 
@@ -337,9 +337,9 @@ _Source: RT faithandcoin, p. 96_
 
 ## Eos Star Amulet
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| RT faithandcoin | 95 | 0.5 kg | Extremely Rare |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| RT faithandcoin | 95 | official | 0.5 kg | Extremely Rare |
 
 ### Description
 
@@ -349,11 +349,11 @@ _Source: RT faithandcoin, p. 96_
 
 ## Explosive collar
 
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 147 | 1 kg | 55 | Rare |
-| OW Hammer of The Emperor | 125 | 0.5 kg | — | Scarce |
-| DH2 Core Rulebook | 171 | 3 kg | — | Scarce |
+| Source | Page | Authority | Wt | Cost | Availability |
+|---|---|---|---|---|---|
+| DH1 Core Rulebook | 147 | official | 1 kg | 55 | Rare |
+| OW Hammer of The Emperor | 125 | official | 0.5 kg | — | Scarce |
+| DH2 Core Rulebook | 171 | official | 3 kg | — | Scarce |
 
 ### Description
 
@@ -375,9 +375,9 @@ _Source: DH2 Core Rulebook, p. 171_
 
 ## Explosive Collar & Controller
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| BC Core Rulebook | 182 | 1 kg | Rare |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| BC Core Rulebook | 182 | official | 1 kg | Rare |
 
 ### Description
 
@@ -387,13 +387,13 @@ _Source: BC Core Rulebook, p. 181_
 
 ## Filtration Plugs
 
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 147 | — | 15 | Common |
-| RT Core Rulebook | 141 | — | — | Common |
-| BC Core Rulebook | 182 | — | — | Common |
-| OW Core Rulebook | 198 | – | — | Common |
-| DH2 Core Rulebook | 171 | — | — | Common |
+| Source | Page | Authority | Wt | Cost | Availability |
+|---|---|---|---|---|---|
+| DH1 Core Rulebook | 147 | official | — | 15 | Common |
+| RT Core Rulebook | 141 | official | — | — | Common |
+| BC Core Rulebook | 182 | official | — | — | Common |
+| OW Core Rulebook | 198 | official | – | — | Common |
+| DH2 Core Rulebook | 171 | official | — | — | Common |
 
 ### Description
 
@@ -423,9 +423,9 @@ _Source: DH2 Core Rulebook, p. 172_
 
 ## Gloom Eyes
 
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 128 | — | 300 | Scarce (Volg) or Very Rare (elsewhere) |
+| Source | Page | Authority | Wt | Cost | Availability |
+|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 128 | official | — | 300 | Scarce (Volg) or Very Rare (elsewhere) |
 
 ### Description
 
@@ -435,9 +435,9 @@ _Source: DH1 The Inquisitor's Handbook, p. 129 (described under “Volgite Gloom
 
 ## Heretic's Wake Deck
 
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 128 | — | 10 | Scarce |
+| Source | Page | Authority | Wt | Cost | Availability |
+|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 128 | official | — | 10 | Scarce |
 
 ### Description
 
@@ -447,9 +447,9 @@ _Source: DH1 The Inquisitor's Handbook, p. 128_
 
 ## Holo Wafer
 
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 128 | — | 5 | Scarce |
+| Source | Page | Authority | Wt | Cost | Availability |
+|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 128 | official | — | 5 | Scarce |
 
 ### Description
 
@@ -459,9 +459,9 @@ _Source: DH1 The Inquisitor's Handbook, p. 128_
 
 ## Infra-Red Goggles
 
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 147 | 0.5 kg | 275 | Rare |
+| Source | Page | Authority | Wt | Cost | Availability |
+|---|---|---|---|---|---|
+| DH1 Core Rulebook | 147 | official | 0.5 kg | 275 | Rare |
 
 ### Description
 
@@ -471,9 +471,9 @@ _Source: DH1 Core Rulebook, p. 148_
 
 ## Mantle Shrine
 
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 128 | 1 kg | 30 | Abundant |
+| Source | Page | Authority | Wt | Cost | Availability |
+|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 128 | official | 1 kg | 30 | Abundant |
 
 ### Description
 
@@ -483,9 +483,9 @@ _Source: DH1 The Inquisitor's Handbook, p. 128_
 
 ## Ocular Catechizer
 
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 128 | — | 250 | Scarce |
+| Source | Page | Authority | Wt | Cost | Availability |
+|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 128 | official | — | 250 | Scarce |
 
 ### Description
 
@@ -495,9 +495,9 @@ _Source: DH1 The Inquisitor's Handbook, p. 128_
 
 ## Penthrift Dreadfuls
 
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 128 | — | 1 | Average |
+| Source | Page | Authority | Wt | Cost | Availability |
+|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 128 | official | — | 1 | Average |
 
 ### Description
 
@@ -507,13 +507,13 @@ _Source: DH1 The Inquisitor's Handbook, p. 128_
 
 ## Photo-Visor/Contacts
 
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 Core Rulebook (as “Photo-Visors/Contacts”) | 147 | 0.5 kg | 100 | Scarce |
-| RT Core Rulebook (as “Photo-visors/Photo-contacts”) | 141 | 0.5 kg | — | Scarce |
-| BC Core Rulebook | 182 | 0.5 kg | — | Scarce |
-| OW Core Rulebook (as “Photo-Visors/Contacts”) | 198 | 0.5 kg | — | Scarce |
-| DH2 Core Rulebook (as “Photo-Visors/Contacts”) | 171 | 0.5 kg | — | Scarce |
+| Source | Page | Authority | Wt | Cost | Availability |
+|---|---|---|---|---|---|
+| DH1 Core Rulebook (as “Photo-Visors/Contacts”) | 147 | official | 0.5 kg | 100 | Scarce |
+| RT Core Rulebook (as “Photo-visors/Photo-contacts”) | 141 | official | 0.5 kg | — | Scarce |
+| BC Core Rulebook | 182 | official | 0.5 kg | — | Scarce |
+| OW Core Rulebook (as “Photo-Visors/Contacts”) | 198 | official | 0.5 kg | — | Scarce |
+| DH2 Core Rulebook (as “Photo-Visors/Contacts”) | 171 | official | 0.5 kg | — | Scarce |
 
 ### Description
 
@@ -543,12 +543,12 @@ _Source: DH2 Core Rulebook, p. 172_
 
 ## Preysense Goggles
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| RT Core Rulebook | 141 | 0.5 kg | Rare |
-| BC Core Rulebook | 182 | 0.5 kg | Very Rare |
-| OW Core Rulebook | 198 | 0.5 kg | Very Rare |
-| DH2 Core Rulebook | 171 | 0.5 kg | Very Rare |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| RT Core Rulebook | 141 | official | 0.5 kg | Rare |
+| BC Core Rulebook | 182 | official | 0.5 kg | Very Rare |
+| OW Core Rulebook | 198 | official | 0.5 kg | Very Rare |
+| DH2 Core Rulebook | 171 | official | 0.5 kg | Very Rare |
 
 ### Description
 
@@ -576,13 +576,13 @@ _Source: DH2 Core Rulebook, p. 172_
 
 ## Re-Breather
 
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 147 | 1 kg | 50 | Scarce |
-| RT Core Rulebook (as “Rebreather”) | 141 | 1 kg | — | Scarce |
-| BC Core Rulebook (as “Rebreather”) | 182 | 1 kg | — | Scarce |
-| OW Core Rulebook (as “Rebreather”) | 198 | 1 kg | — | Scarce |
-| DH2 Core Rulebook (as “Rebreather”) | 171 | 1 kg | — | Scarce |
+| Source | Page | Authority | Wt | Cost | Availability |
+|---|---|---|---|---|---|
+| DH1 Core Rulebook | 147 | official | 1 kg | 50 | Scarce |
+| RT Core Rulebook (as “Rebreather”) | 141 | official | 1 kg | — | Scarce |
+| BC Core Rulebook (as “Rebreather”) | 182 | official | 1 kg | — | Scarce |
+| OW Core Rulebook (as “Rebreather”) | 198 | official | 1 kg | — | Scarce |
+| DH2 Core Rulebook (as “Rebreather”) | 171 | official | 1 kg | — | Scarce |
 
 ### Description
 
@@ -616,13 +616,13 @@ _Source: DH2 Core Rulebook, p. 172_
 
 ## Recoil Glove
 
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 147 | 0.5 kg | 85 | Common |
-| RT Core Rulebook (as “Recoil Gloves”) | 141 | 0.5 kg | — | Rare |
-| BC Core Rulebook | 182 | 0.5 kg | — | Common |
-| OW Core Rulebook (as “Recoil Gloves”) | 198 | 0.5 kg | — | Common |
-| DH2 Core Rulebook | 171 | 0.5 kg | — | Rare |
+| Source | Page | Authority | Wt | Cost | Availability |
+|---|---|---|---|---|---|
+| DH1 Core Rulebook | 147 | official | 0.5 kg | 85 | Common |
+| RT Core Rulebook (as “Recoil Gloves”) | 141 | official | 0.5 kg | — | Rare |
+| BC Core Rulebook | 182 | official | 0.5 kg | — | Common |
+| OW Core Rulebook (as “Recoil Gloves”) | 198 | official | 0.5 kg | — | Common |
+| DH2 Core Rulebook | 171 | official | 0.5 kg | — | Rare |
 
 ### Description
 
@@ -652,13 +652,13 @@ _Source: DH2 Core Rulebook, p. 172_
 
 ## Respirator/Gas Mask
 
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 147 | 0.5 kg | 25 | Average |
-| RT Core Rulebook | 141 | 0.5 kg | — | Average |
-| BC Core Rulebook | 182 | 0.5 kg | — | Average |
-| OW Core Rulebook | 198 | 0.5 kg | — | Average |
-| DH2 Core Rulebook | 171 | 0.5 kg | — | Average |
+| Source | Page | Authority | Wt | Cost | Availability |
+|---|---|---|---|---|---|
+| DH1 Core Rulebook | 147 | official | 0.5 kg | 25 | Average |
+| RT Core Rulebook | 141 | official | 0.5 kg | — | Average |
+| BC Core Rulebook | 182 | official | 0.5 kg | — | Average |
+| OW Core Rulebook | 198 | official | 0.5 kg | — | Average |
+| DH2 Core Rulebook | 171 | official | 0.5 kg | — | Average |
 
 ### Description
 
@@ -688,9 +688,9 @@ _Source: DH2 Core Rulebook, p. 172_
 
 ## Rockhound Voidware Suit
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| RT intothestorm | 134 | 30 kg | Scarce |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| RT intothestorm | 134 | official | 30 kg | Scarce |
 
 ### Description
 
@@ -700,9 +700,9 @@ _Source: RT intothestorm, p. 134 (described under “Lathe-pattern “Rockhound�
 
 ## Salvation Auger (Basic)
 
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 128 | — | 20 | Common |
+| Source | Page | Authority | Wt | Cost | Availability |
+|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 128 | official | — | 20 | Common |
 
 ### Description
 
@@ -712,9 +712,9 @@ _Source: DH1 The Inquisitor's Handbook, p. 128 (described under “Salvation Aug
 
 ## Salvation Auger (Superior)
 
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 128 | — | 80 | Average |
+| Source | Page | Authority | Wt | Cost | Availability |
+|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 128 | official | — | 80 | Average |
 
 ### Description
 
@@ -724,9 +724,9 @@ _Source: DH1 The Inquisitor's Handbook, p. 128 (described under “Salvation Aug
 
 ## Scapular Incorruptus
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| RT faithandcoin | 95 | 1.5 kg | Very Rare |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| RT faithandcoin | 95 | official | 1.5 kg | Very Rare |
 
 ### Description
 
@@ -736,9 +736,9 @@ _Source: RT faithandcoin, p. 96_
 
 ## Slip Suit
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| RT intothestorm | 134 | 7.5 kg | Very Rare |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| RT intothestorm | 134 | official | 7.5 kg | Very Rare |
 
 ### Description
 
@@ -748,12 +748,12 @@ _Source: RT intothestorm, p. 134_
 
 ## Survival Suit
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| RT Core Rulebook | 141 | — | Plentiful |
-| BC Core Rulebook | 182 | 5 kg | Very Rare |
-| OW Core Rulebook | 198 | – | Average |
-| DH2 Core Rulebook | 171 | — | Average |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| RT Core Rulebook | 141 | official | — | Plentiful |
+| BC Core Rulebook | 182 | official | 5 kg | Very Rare |
+| OW Core Rulebook | 198 | official | – | Average |
+| DH2 Core Rulebook | 171 | official | — | Average |
 
 ### Description
 
@@ -781,13 +781,13 @@ _Source: DH2 Core Rulebook, p. 173_
 
 ## Synskin
 
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 147 | 2 kg | 2,500 | Very Rare |
-| RT Core Rulebook | 141 | 2 kg | — | Extremely Rare |
-| BC Core Rulebook | 182 | 2 kg | — | Very Rare |
-| OW Core Rulebook | 198 | 2 kg | — | Very Rare |
-| DH2 Core Rulebook | 171 | 2 kg | — | Very Rare |
+| Source | Page | Authority | Wt | Cost | Availability |
+|---|---|---|---|---|---|
+| DH1 Core Rulebook | 147 | official | 2 kg | 2,500 | Very Rare |
+| RT Core Rulebook | 141 | official | 2 kg | — | Extremely Rare |
+| BC Core Rulebook | 182 | official | 2 kg | — | Very Rare |
+| OW Core Rulebook | 198 | official | 2 kg | — | Very Rare |
+| DH2 Core Rulebook | 171 | official | 2 kg | — | Very Rare |
 
 ### Description
 
@@ -821,9 +821,9 @@ _Source: DH2 Core Rulebook, p. 173_
 
 ## Targeting Monocle
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| RT intothestorm | 134 | .02 kg | Very Rare |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| RT intothestorm | 134 | official | .02 kg | Very Rare |
 
 ### Description
 
@@ -833,9 +833,9 @@ _Source: RT intothestorm, p. 134_
 
 ## Trophy Rack
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| BC Core Rulebook | 182 | 2 kg | Very Rare |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| BC Core Rulebook | 182 | official | 2 kg | Very Rare |
 
 ### Description
 
@@ -845,9 +845,9 @@ _Source: BC Core Rulebook, p. 182_
 
 ## Vid-Relay
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| OW Hammer of The Emperor | 125 | 1 kg | Average |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| OW Hammer of The Emperor | 125 | official | 1 kg | Average |
 
 ### Description
 
@@ -857,13 +857,13 @@ _Source: OW Hammer of The Emperor, p. 125_
 
 ## Void Suit
 
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 147 | 8 kg | 100 | Plentiful |
-| RT Core Rulebook | 141 | 8 kg | — | Plentiful |
-| BC Core Rulebook | 182 | 8 kg | — | Plentiful |
-| OW Core Rulebook | 198 | 8 kg | — | Scarce |
-| DH2 Core Rulebook | 171 | 8 kg | — | Scarce |
+| Source | Page | Authority | Wt | Cost | Availability |
+|---|---|---|---|---|---|
+| DH1 Core Rulebook | 147 | official | 8 kg | 100 | Plentiful |
+| RT Core Rulebook | 141 | official | 8 kg | — | Plentiful |
+| BC Core Rulebook | 182 | official | 8 kg | — | Plentiful |
+| OW Core Rulebook | 198 | official | 8 kg | — | Scarce |
+| DH2 Core Rulebook | 171 | official | 8 kg | — | Scarce |
 
 ### Description
 
@@ -897,9 +897,9 @@ _Source: DH2 Core Rulebook, p. 173_
 
 ## Vox-Phonograph
 
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 128 | 20 kg | 200 | Average |
+| Source | Page | Authority | Wt | Cost | Availability |
+|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 128 | official | 20 kg | 200 | Average |
 
 ### Description
 
@@ -909,9 +909,9 @@ _Source: DH1 The Inquisitor's Handbook, p. 129_
 
 ## Vox-Phonograph (Cylinder)
 
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 128 | 1 kg | 20+ | Common |
+| Source | Page | Authority | Wt | Cost | Availability |
+|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 128 | official | 1 kg | 20+ | Common |
 
 ### Description
 
@@ -921,9 +921,9 @@ _Source: DH1 The Inquisitor's Handbook, p. 129 (described under “Vox-Phonograp
 
 ## Vox-Thief (Long-Range)
 
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 128 | 15 kg | 3,000 | Rare |
+| Source | Page | Authority | Wt | Cost | Availability |
+|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 128 | official | 15 kg | 3,000 | Rare |
 
 ### Description
 
@@ -933,9 +933,9 @@ _Source: DH1 The Inquisitor's Handbook, p. 129 (described under “Vox-Thief”)
 
 ## Vox-Thief (Short-Range)
 
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 128 | 0.5 kg | 500 | Rare |
+| Source | Page | Authority | Wt | Cost | Availability |
+|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 128 | official | 0.5 kg | 500 | Rare |
 
 ### Description
 
@@ -945,9 +945,9 @@ _Source: DH1 The Inquisitor's Handbook, p. 129 (described under “Vox-Thief”)
 
 ## Ward Accessor
 
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 128 | — | 25 | Average |
+| Source | Page | Authority | Wt | Cost | Availability |
+|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 128 | official | — | 25 | Average |
 
 ### Description
 
@@ -957,9 +957,9 @@ _Source: DH1 The Inquisitor's Handbook, p. 129_
 
 ## Whisper Boots
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| RT faithandcoin | 95 | 1.5 kg | Rare |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| RT faithandcoin | 95 | official | 1.5 kg | Rare |
 
 ### Description
 

@@ -3,7 +3,7 @@ title: "Cognatine Hammer"
 slug: cognatine-hammer
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -15,9 +15,9 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| RT faithandcoin | 90 | Melee | — | 1d10+8 E | 5 | Power Field, Unwieldy | 14 kg | Very Rare |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| RT faithandcoin | 90 | official | Melee | — | 1d10+8 E | 5 | Power Field, Unwieldy | 14 kg | Very Rare |
 
 ## Description
 

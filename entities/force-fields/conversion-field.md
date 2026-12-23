@@ -3,7 +3,7 @@ title: "Conversion Field"
 slug: conversion-field
 type: force-field
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [rt, bc, ow, dh2]
 tags: [force-field, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -17,12 +17,12 @@ sources:
 
 ## Stats by game line
 
-| Source | Page | Protection | Wt | Availability |
-|---|---|---|---|---|
-| RT intothestorm | 131 | 50 | 1 kg | Extremely Rare |
-| BC Core Rulebook | 180 | 50 | 1 1 | Extremely Rare |
-| OW Core Rulebook | 197 | 50 | 1 1 | Extremely Rare |
-| DH2 Core Rulebook | 170 | 50 | 1 kg | Extremely Rare |
+| Source | Page | Authority | Protection | Wt | Availability |
+|---|---|---|---|---|---|
+| RT intothestorm | 131 | official | 50 | 1 kg | Extremely Rare |
+| BC Core Rulebook | 180 | official | 50 | 1 1 | Extremely Rare |
+| OW Core Rulebook | 197 | official | 50 | 1 1 | Extremely Rare |
+| DH2 Core Rulebook | 170 | official | 50 | 1 kg | Extremely Rare |
 
 ## Description
 

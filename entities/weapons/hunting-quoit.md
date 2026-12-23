@@ -3,7 +3,7 @@ title: "Hunting Quoit"
 slug: hunting-quoit
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -15,9 +15,9 @@ class: ["Thrown"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT intothestorm | 114 | Thrown | 10m | S/–/– | 1d10 R | 0 | 1 | — | Primitive | .5 kg | Common |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT intothestorm | 114 | official | Thrown | 10m | S/–/– | 1d10 R | 0 | 1 | — | Primitive | .5 kg | Common |
 
 ## Description
 

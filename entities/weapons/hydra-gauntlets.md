@@ -3,7 +3,7 @@ title: "Hydra Gauntlets"
 slug: hydra-gauntlets
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -15,9 +15,9 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| RT The Soul Reaver | 113 | Melee | – | 1d10+2 R | 2 | Tearing | 1.5 kg | Very Rare |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| RT The Soul Reaver | 113 | official | Melee | – | 1d10+2 R | 2 | Tearing | 1.5 kg | Very Rare |
 
 ## Description
 

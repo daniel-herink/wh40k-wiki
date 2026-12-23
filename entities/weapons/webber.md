@@ -3,7 +3,7 @@ title: "Webber"
 slug: webber
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1, dh2]
 tags: [weapon, line-dh1, line-dh2]
 sources:
@@ -16,10 +16,10 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 132 | Basic | 50m | S/–/– | — | 0 | 1 | Full | Blast (5), Snare | 8 kg | 1,800 | Rare |
-| DH2 Core Rulebook | 154 | Basic | 50m | S/–/– | — | 0 | 1 | Full | Blast (5), Snare (1) | 8 kg | — | Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 132 | official | Basic | 50m | S/–/– | — | 0 | 1 | Full | Blast (5), Snare | 8 kg | 1,800 | Rare |
+| DH2 Core Rulebook | 154 | official | Basic | 50m | S/–/– | — | 0 | 1 | Full | Blast (5), Snare (1) | 8 kg | — | Rare |
 
 ## Description
 

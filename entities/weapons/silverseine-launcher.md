@@ -3,7 +3,7 @@ title: "Silverseine Launcher"
 slug: silverseine-launcher
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [dh2]
 tags: [weapon, line-dh2]
 sources:
@@ -15,9 +15,9 @@ class: ["Heavy"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH2 Enemies Beyond | 42 | Heavy | 60m | S/–/– | 1d10 I | 0 | 1 | 2 Full | Blast (4), Reliable, Sanctified, Snare (2) | 25 kg | Very Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH2 Enemies Beyond | 42 | official | Heavy | 60m | S/–/– | 1d10 I | 0 | 1 | 2 Full | Blast (4), Reliable, Sanctified, Snare (2) | 25 kg | Very Rare |
 
 ## Description
 

@@ -3,7 +3,7 @@ title: "Integration Cannon"
 slug: integration-cannon
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh2]
 tags: [weapon, line-dh2]
 sources:
@@ -15,9 +15,9 @@ class: ["Heavy"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH2 Enemies Without | 46 | Heavy | 100m | S/–/– | 4d10+4 I | 8 | 6 | 3 Full | Blast (5), Concussive (0), Inaccurate | 65 kg | Near Unique |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH2 Enemies Without | 46 | official | Heavy | 100m | S/–/– | 4d10+4 I | 8 | 6 | 3 Full | Blast (5), Concussive (0), Inaccurate | 65 kg | Near Unique |
 
 ## Description
 

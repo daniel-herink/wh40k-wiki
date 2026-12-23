@@ -3,7 +3,7 @@ title: "Pyrophoric Vambrace"
 slug: pyrophoric-vambrace
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [ow]
 tags: [weapon, line-ow]
 sources:
@@ -15,9 +15,9 @@ class: ["Pistol"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| OW Shield of Humanity | 127 | Pistol | 15m | S/–/– | 2d10+2 E | 4 | 10 | 2 Full | Corrosive, Flame, Spray | 4 kg | Very Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| OW Shield of Humanity | 127 | official | Pistol | 15m | S/–/– | 2d10+2 E | 4 | 10 | 2 Full | Corrosive, Flame, Spray | 4 kg | Very Rare |
 
 ## Description
 

@@ -3,7 +3,7 @@ title: "Imperial Robes"
 slug: imperial-robes
 type: armour
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [dh2]
 tags: [armour, line-dh2, no-description]
 sources:
@@ -14,9 +14,9 @@ sources:
 
 ## Stats by game line
 
-| Source | Page | Locations | AP | Wt | Availability |
-|---|---|---|---|---|---|
-| DH2 Core Rulebook | 168 | Arms, Body, Legs | 1 | 4 kg | Average |
+| Source | Page | Authority | Locations | AP | Wt | Availability |
+|---|---|---|---|---|---|---|
+| DH2 Core Rulebook | 168 | official | Arms, Body, Legs | 1 | 4 kg | Average |
 
 ## Description
 

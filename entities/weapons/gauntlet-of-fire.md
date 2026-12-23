@@ -3,7 +3,7 @@ title: "Gauntlet of Fire"
 slug: gauntlet-of-fire
 type: weapon
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [bc]
 tags: [weapon, line-bc]
 sources:
@@ -16,10 +16,10 @@ class: ["Melee", "Pistol"]
 
 ## Stats by game line
 
-| Source | Page | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| BC Tome of Fate | 122 | Ranged | Pistol | 15m | S/–/– | 1d10+9 E | 5 | — | — | Flame, Spray | 3 kg | Unique |
-| BC Tome of Fate | 122 | Melee | Melee | — | — | 1d10+6 E | 5 | — | — | Flame, Tearing | 3 kg | Unique |
+| Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| BC Tome of Fate | 122 | official | Ranged | Pistol | 15m | S/–/– | 1d10+9 E | 5 | — | — | Flame, Spray | 3 kg | Unique |
+| BC Tome of Fate | 122 | official | Melee | Melee | — | — | 1d10+6 E | 5 | — | — | Flame, Tearing | 3 kg | Unique |
 
 ## Description
 

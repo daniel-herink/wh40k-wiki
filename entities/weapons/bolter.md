@@ -3,7 +3,7 @@ title: "Bolter"
 slug: bolter
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [bc]
 tags: [weapon, line-bc, no-description]
 sources:
@@ -15,9 +15,9 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| BC Core Rulebook | 155 | Basic | 100m | S/3/– | 1d10+5X | 4 | 24 | Full | Tearing | 7 kg | Very Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| BC Core Rulebook | 155 | official | Basic | 100m | S/3/– | 1d10+5X | 4 | 24 | Full | Tearing | 7 kg | Very Rare |
 
 ## Description
 

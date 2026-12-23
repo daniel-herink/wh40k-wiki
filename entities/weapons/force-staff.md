@@ -3,7 +3,7 @@ title: "Force Staff"
 slug: force-staff
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -21,14 +21,14 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability | Req | Renown |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 189 | Melee | — | 1d10 I | 0 | Balanced, Special | 3 kg | 3,500 | Very Rare | — | — |
-| RT intothestorm | 127 | Melee | — | 1d10 I | 2 | Force | 2 kg | — | Near Unique | — | — |
-| DW Core Rulebook (as “Astartes Force Staff”) | 155 | Melee | — | 1d10+1 I | 0 | Balanced, Special | 5 kg | — | — | 25 | Respected |
-| BC Core Rulebook | 165 | Melee | — | 1d10 I | 0 | Balanced, Force | 4 kg | — | Near Unique | — | — |
-| OW Core Rulebook | 186 | Melee | — | 1d10 I | 2 | Force | 2 kg | — | Extremely Rare | — | — |
-| DH2 Core Rulebook | 160 | Melee | — | 1d10 I | 2 | Force | 2 kg | — | Extremely Rare | — | — |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 189 | official | Melee | — | 1d10 I | 0 | Balanced, Special | 3 kg | 3,500 | Very Rare | — | — |
+| RT intothestorm | 127 | official | Melee | — | 1d10 I | 2 | Force | 2 kg | — | Near Unique | — | — |
+| DW Core Rulebook (as “Astartes Force Staff”) | 155 | official | Melee | — | 1d10+1 I | 0 | Balanced, Special | 5 kg | — | — | 25 | Respected |
+| BC Core Rulebook | 165 | official | Melee | — | 1d10 I | 0 | Balanced, Force | 4 kg | — | Near Unique | — | — |
+| OW Core Rulebook | 186 | official | Melee | — | 1d10 I | 2 | Force | 2 kg | — | Extremely Rare | — | — |
+| DH2 Core Rulebook | 160 | official | Melee | — | 1d10 I | 2 | Force | 2 kg | — | Extremely Rare | — | — |
 
 ## Description
 

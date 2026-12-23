@@ -3,7 +3,7 @@ title: "Ork Shoota"
 slug: ork-shoota
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -15,9 +15,9 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Core Rulebook | 129 | Basic | 60m | S/3/10 | 1d10+4 I | 0 | 30 | Full | Inaccurate, Unreliable† | 4 kg | Scarce |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT Core Rulebook | 129 | official | Basic | 60m | S/3/10 | 1d10+4 I | 0 | 30 | Full | Inaccurate, Unreliable† | 4 kg | Scarce |
 
 ## Description
 

@@ -3,7 +3,7 @@ title: "Disposable Handgun"
 slug: disposable-handgun
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -15,9 +15,9 @@ class: ["Pistol"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT intothestorm | 114 | Pistol | 30m | S/2/– | 1d10+2 I | 0 | 8 | 2 Full | Inaccurate, Unreliable | 2 kg | Ubiquitous |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT intothestorm | 114 | official | Pistol | 30m | S/2/– | 1d10+2 I | 0 | 8 | 2 Full | Inaccurate, Unreliable | 2 kg | Ubiquitous |
 
 ## Description
 

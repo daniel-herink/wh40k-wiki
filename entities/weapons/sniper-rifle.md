@@ -3,7 +3,7 @@ title: "Sniper Rifle"
 slug: sniper-rifle
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [rt, ow, dh2]
 tags: [weapon, line-rt, line-ow, line-dh2]
 sources:
@@ -17,11 +17,11 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT intothestorm | 114 | Basic | 220m | S/–/– | 1d10+4 I | 0 | 6 | Full | Accurate | 4 kg | Rare |
-| OW Core Rulebook | 175 | Basic | 200m | S/–/– | 1d10+4 I | 3 | 20 | Full | Accurate, Reliable | 5 kg | Scarce |
-| DH2 Core Rulebook | 154 | Basic | 200m | S/–/– | 1d10+4 I | 3 | 20 | Full | Accurate, Reliable | 5 kg | Scarce |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT intothestorm | 114 | official | Basic | 220m | S/–/– | 1d10+4 I | 0 | 6 | Full | Accurate | 4 kg | Rare |
+| OW Core Rulebook | 175 | official | Basic | 200m | S/–/– | 1d10+4 I | 3 | 20 | Full | Accurate, Reliable | 5 kg | Scarce |
+| DH2 Core Rulebook | 154 | official | Basic | 200m | S/–/– | 1d10+4 I | 3 | 20 | Full | Accurate, Reliable | 5 kg | Scarce |
 
 ## Description
 

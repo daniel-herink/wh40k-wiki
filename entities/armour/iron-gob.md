@@ -3,7 +3,7 @@ title: "Iron Gob"
 slug: iron-gob
 type: armour
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [rt]
 tags: [armour, line-rt]
 sources:
@@ -14,9 +14,9 @@ sources:
 
 ## Stats by game line
 
-| Source | Page | Locations | AP | Wt | Availability |
-|---|---|---|---|---|---|
-| RT intothestorm | 146 | Head | 2 | 5 kg | Very Rare/Scarce |
+| Source | Page | Authority | Locations | AP | Wt | Availability |
+|---|---|---|---|---|---|---|
+| RT intothestorm | 146 | official | Head | 2 | 5 kg | Very Rare/Scarce |
 
 ## Description
 

@@ -3,7 +3,7 @@ title: "Mesh Vest"
 slug: mesh-vest
 type: armour
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1, rt, bc, dh2]
 tags: [armour, line-dh1, line-rt, line-bc, line-dh2, no-description]
 sources:
@@ -17,12 +17,12 @@ sources:
 
 ## Stats by game line
 
-| Source | Page | Locations | AP | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 146 | Body | 4 | 1 kg | 150 | Rare |
-| RT Core Rulebook | 139 | Body | 4 | 2 kg | — | Rare |
-| BC Core Rulebook | 175 | Body | 4 | 1 kg | — | Rare |
-| DH2 Core Rulebook | 168 | Body | 4 | 2 kg | — | Rare |
+| Source | Page | Authority | Locations | AP | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 146 | official | Body | 4 | 1 kg | 150 | Rare |
+| RT Core Rulebook | 139 | official | Body | 4 | 2 kg | — | Rare |
+| BC Core Rulebook | 175 | official | Body | 4 | 1 kg | — | Rare |
+| DH2 Core Rulebook | 168 | official | Body | 4 | 2 kg | — | Rare |
 
 ## Description
 

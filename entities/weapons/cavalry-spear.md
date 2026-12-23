@@ -3,7 +3,7 @@ title: "Cavalry Spear"
 slug: cavalry-spear
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [ow]
 tags: [weapon, line-ow]
 sources:
@@ -15,9 +15,9 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| OW Hammer of The Emperor | 120 | Melee | — | 1d10 R | 0 | Proven (2), Unbalanced | 7 kg | Scarce |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| OW Hammer of The Emperor | 120 | official | Melee | — | 1d10 R | 0 | Proven (2), Unbalanced | 7 kg | Scarce |
 
 ## Description
 

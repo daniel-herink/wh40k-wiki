@@ -3,7 +3,7 @@ title: "Surtur's Breath"
 slug: surturs-breath
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -15,9 +15,9 @@ class: ["Heavy"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW firstfounding | 98 | Heavy | 40m | S/–/– | 1d10+12E | 5 | 8 | 2 Full | Flame | 15 kg | 25 | Respected |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DW firstfounding | 98 | official | Heavy | 40m | S/–/– | 1d10+12E | 5 | 8 | 2 Full | Flame | 15 kg | 25 | Respected |
 
 ## Description
 

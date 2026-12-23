@@ -3,7 +3,7 @@ title: "Membrane Dagger"
 slug: membrane-dagger
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [bc]
 tags: [weapon, line-bc]
 sources:
@@ -15,9 +15,9 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| BC Tome of Excess | 39 | Melee | – | 1d10 R | 4 | Crippling (3), Razor Sharp | 1 kg | Very Rare |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| BC Tome of Excess | 39 | official | Melee | – | 1d10 R | 4 | Crippling (3), Razor Sharp | 1 kg | Very Rare |
 
 ## Description
 

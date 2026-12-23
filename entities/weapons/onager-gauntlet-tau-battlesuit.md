@@ -3,7 +3,7 @@ title: "Onager Gauntlet (Tau Battlesuit)"
 slug: onager-gauntlet-tau-battlesuit
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -16,9 +16,9 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT taucharacterguide (as “Onager Gauntlet”) | 36 | Melee | – | – | 3d10+10 E | 10 | – | – | Power Field, Unwieldy, Shocking | 20 kg | Unique |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT taucharacterguide (as “Onager Gauntlet”) | 36 | official | Melee | – | – | 3d10+10 E | 10 | – | – | Power Field, Unwieldy, Shocking | 20 kg | Unique |
 
 ## Mounted on
 

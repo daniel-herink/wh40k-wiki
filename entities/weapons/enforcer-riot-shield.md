@@ -3,7 +3,7 @@ title: "Enforcer Riot Shield"
 slug: enforcer-riot-shield
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -15,9 +15,9 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Dam | Pen | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|
-| DH1 Book of Judgement | 67 | Melee | 1D10 I | 0 | Defensive, Primitive | 1.5 kg | 40 | Scarce |
+| Source | Page | Authority | Class | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| DH1 Book of Judgement | 67 | official | Melee | 1D10 I | 0 | Defensive, Primitive | 1.5 kg | 40 | Scarce |
 
 ## Description
 

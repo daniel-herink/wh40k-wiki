@@ -3,7 +3,7 @@ title: "Zaythan Warblade"
 slug: zaythan-warblade
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -15,9 +15,9 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| RT hostileacquisitions | 56 | Melee | – | 2d10+6 E | 6 | Power Field, Tearing, Unbalanced | 9 kg | Very Rare |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| RT hostileacquisitions | 56 | official | Melee | – | 2d10+6 E | 6 | Power Field, Tearing, Unbalanced | 9 kg | Very Rare |
 
 ## Description
 

@@ -3,7 +3,7 @@ title: "Scrap Cannon"
 slug: scrap-cannon
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -15,9 +15,9 @@ class: ["Heavy"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 121 | Heavy | 15m | S/–/– | 1d10+3 R | 0 | 1 | 3 Full | Scatter, Unreliable | 40 kg | 150 | Very Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 121 | official | Heavy | 15m | S/–/– | 1d10+3 R | 0 | 1 | 3 Full | Scatter, Unreliable | 40 kg | 150 | Very Rare |
 
 ## Description
 

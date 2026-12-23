@@ -3,7 +3,7 @@ title: "Fusion Blade (Tau Battlesuit)"
 slug: fusion-blade-tau-battlesuit
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -16,9 +16,9 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT taucharacterguide (as “Fusion Blade”) | 36 | Melee | – | – | 2d10+8 E | 12 | – | – | Unstable | 10 kg | Unique |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT taucharacterguide (as “Fusion Blade”) | 36 | official | Melee | – | – | 2d10+8 E | 12 | – | – | Unstable | 10 kg | Unique |
 
 ## Mounted on
 

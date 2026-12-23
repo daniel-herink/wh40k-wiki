@@ -3,7 +3,7 @@ title: "Strangleweb"
 slug: strangleweb
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -15,9 +15,9 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special |
-|---|---|---|---|---|---|---|---|---|---|
-| DW markofthexenos | 35 | Basic | 30m | S/–/– | 1d10 I | — | — | — | Deadly Snare, Devastating (1) |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special |
+|---|---|---|---|---|---|---|---|---|---|---|
+| DW markofthexenos | 35 | official | Basic | 30m | S/–/– | 1d10 I | — | — | — | Deadly Snare, Devastating (1) |
 
 ## Description
 

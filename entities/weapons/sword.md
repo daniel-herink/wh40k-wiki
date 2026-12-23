@@ -3,7 +3,7 @@ title: "Sword"
 slug: sword
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1, rt, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -19,13 +19,13 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 140 | Melee | — | 1d10 R | 0 | Balanced, Primitive | 3 kg | 15 | Common |
-| RT Core Rulebook | 132 | Melee | — | 1d10 R | 0 | Balanced, Primitive | 3 kg | — | Common |
-| BC Core Rulebook | 166 | Melee | — | 1d10 R | 0 | Balanced | 3 kg | — | Common |
-| OW Core Rulebook | 186 | Melee | — | 1d10 R | 0 | Balanced | 3 kg | — | Common |
-| DH2 Core Rulebook | 160 | Melee | — | 1d10 R | 0 | Balanced | 3 kg | — | Common |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 140 | official | Melee | — | 1d10 R | 0 | Balanced, Primitive | 3 kg | 15 | Common |
+| RT Core Rulebook | 132 | official | Melee | — | 1d10 R | 0 | Balanced, Primitive | 3 kg | — | Common |
+| BC Core Rulebook | 166 | official | Melee | — | 1d10 R | 0 | Balanced | 3 kg | — | Common |
+| OW Core Rulebook | 186 | official | Melee | — | 1d10 R | 0 | Balanced | 3 kg | — | Common |
+| DH2 Core Rulebook | 160 | official | Melee | — | 1d10 R | 0 | Balanced | 3 kg | — | Common |
 
 ## Description
 

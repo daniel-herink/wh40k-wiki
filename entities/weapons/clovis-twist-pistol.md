@@ -3,7 +3,7 @@ title: "Clovis Twist Pistol"
 slug: clovis-twist-pistol
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -15,9 +15,9 @@ class: ["Pistol"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT faithandcoin | 82 | Pistol | 20m | S/–/– | 1d10+4 E | 0 | 1 | Full | Unreliable | 0.5 kg | Average |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT faithandcoin | 82 | official | Pistol | 20m | S/–/– | 1d10+4 E | 0 | 1 | Full | Unreliable | 0.5 kg | Average |
 
 ## Description
 

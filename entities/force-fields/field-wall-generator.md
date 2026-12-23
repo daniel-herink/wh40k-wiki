@@ -3,7 +3,7 @@ title: "Field Wall Generator"
 slug: field-wall-generator
 type: force-field
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh2]
 tags: [force-field, line-dh2]
 sources:
@@ -14,9 +14,9 @@ sources:
 
 ## Stats by game line
 
-| Source | Page | Protection | Wt | Availability |
-|---|---|---|---|---|
-| DH2 Dark Heresy Second Edtiion - Enemies Within | 49 | 65 | 18 kg | Very Rare |
+| Source | Page | Authority | Protection | Wt | Availability |
+|---|---|---|---|---|---|
+| DH2 Dark Heresy Second Edtiion - Enemies Within | 49 | official | 65 | 18 kg | Very Rare |
 
 ## Description
 

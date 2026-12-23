@@ -3,7 +3,7 @@ title: "Steadholder"
 slug: steadholder
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -15,9 +15,9 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 122 | Basic | 100m | S/–/– | 1d10+4 I | 0 | 6 | Full | — | 5 kg | 60 | Plentiful |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 122 | official | Basic | 100m | S/–/– | 1d10+4 I | 0 | 6 | Full | — | 5 kg | 60 | Plentiful |
 
 ## Description
 

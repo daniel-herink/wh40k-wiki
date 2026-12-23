@@ -3,7 +3,7 @@ title: "Broken Spear"
 slug: broken-spear
 type: weapon
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -16,10 +16,10 @@ class: ["Melee", "Thrown"]
 
 ## Stats by game line
 
-| Source | Page | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW emperorschosen | 42 | Melee | Melee | – | – | 1d10+8 E | 7 | – | – | Power Field, Special | 8 kg | 65 | Hero |
-| DW emperorschosen | 42 | Thrown | Thrown | SBx3m | S/–/– | 1d10+8 E | 7 | – | – | Power Field, Special | 8 kg | 65 | Hero |
+| Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DW emperorschosen | 42 | official | Melee | Melee | – | – | 1d10+8 E | 7 | – | – | Power Field, Special | 8 kg | 65 | Hero |
+| DW emperorschosen | 42 | official | Thrown | Thrown | SBx3m | S/–/– | 1d10+8 E | 7 | – | – | Power Field, Special | 8 kg | 65 | Hero |
 
 ## Description
 

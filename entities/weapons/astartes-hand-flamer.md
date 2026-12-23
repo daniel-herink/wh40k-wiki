@@ -3,7 +3,7 @@ title: "Astartes Hand Flamer"
 slug: astartes-hand-flamer
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -15,9 +15,9 @@ class: ["Pistol"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW Core Rulebook | 146 | Pistol | 10m | S/–/– | 2d10+2 E | 3 | 4 | 2 Full | Flame | 6 kg | 10 | – |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DW Core Rulebook | 146 | official | Pistol | 10m | S/–/– | 2d10+2 E | 3 | 4 | 2 Full | Flame | 6 kg | 10 | – |
 
 ## Description
 

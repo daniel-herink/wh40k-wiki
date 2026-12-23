@@ -3,7 +3,7 @@ title: "Archeotech Laspistol"
 slug: archeotech-laspistol
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -15,9 +15,9 @@ class: ["Pistol"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Core Rulebook | 119 | Pistol | 90m | S/3/– | 1d10+3 E | 2 | 70 | Full | Accurate, Reliable | 4 kg | Near Unique |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT Core Rulebook | 119 | official | Pistol | 90m | S/3/– | 1d10+3 E | 2 | 70 | Full | Accurate, Reliable | 4 kg | Near Unique |
 
 ## Description
 

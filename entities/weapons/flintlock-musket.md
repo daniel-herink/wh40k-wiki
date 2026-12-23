@@ -3,7 +3,7 @@ title: "Flintlock Musket"
 slug: flintlock-musket
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [bc, ow]
 tags: [weapon, line-bc, line-ow]
 sources:
@@ -16,10 +16,10 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| BC Core Rulebook | 155 | Basic | 30m | S/–/– | 1d10+3 I | 0 | 1 | 5 Full | Primitive (8), Innacurate, Unreliable | 7 kg | Common |
-| OW Core Rulebook | 176 | Basic | 30m | S/–/– | 1d10+3 I | 0 | 1 | 5 Full | Primitive (8), Inaccurate, Unreliable | 7 kg | Common |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| BC Core Rulebook | 155 | official | Basic | 30m | S/–/– | 1d10+3 I | 0 | 1 | 5 Full | Primitive (8), Innacurate, Unreliable | 7 kg | Common |
+| OW Core Rulebook | 176 | official | Basic | 30m | S/–/– | 1d10+3 I | 0 | 1 | 5 Full | Primitive (8), Inaccurate, Unreliable | 7 kg | Common |
 
 ## Description
 

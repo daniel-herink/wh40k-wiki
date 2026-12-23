@@ -3,7 +3,7 @@ title: "Flamer (Tau Battlesuit)"
 slug: flamer-tau-battlesuit
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -16,9 +16,9 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special |
-|---|---|---|---|---|---|---|---|---|---|
-| RT Twilight Crusade (as “Flamer”) | 77 | Basic | 20m | S/–/– | 1d10+4 E | 2 | 6 | 2 Full | Flame |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special |
+|---|---|---|---|---|---|---|---|---|---|---|
+| RT Twilight Crusade (as “Flamer”) | 77 | official | Basic | 20m | S/–/– | 1d10+4 E | 2 | 6 | 2 Full | Flame |
 
 ## Mounted on
 

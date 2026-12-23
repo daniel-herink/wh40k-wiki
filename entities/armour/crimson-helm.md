@@ -3,7 +3,7 @@ title: "Crimson Helm"
 slug: crimson-helm
 type: armour
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dw]
 tags: [armour, line-dw]
 sources:
@@ -14,9 +14,9 @@ sources:
 
 ## Stats by game line
 
-| Source | Page | Locations | AP | Wt | Req | Renown |
-|---|---|---|---|---|---|---|
-| DW emperorschosen | 98 | Head | 12 | 5 kg | 45 | Famed |
+| Source | Page | Authority | Locations | AP | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|
+| DW emperorschosen | 98 | official | Head | 12 | 5 kg | 45 | Famed |
 
 ## Description
 

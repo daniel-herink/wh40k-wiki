@@ -3,7 +3,7 @@ title: "Astartes Combat Shield"
 slug: astartes-combat-shield
 type: force-field
 created: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-23
 lines: [dw]
 tags: [force-field, line-dw]
 sources:
@@ -14,9 +14,9 @@ sources:
 
 ## Stats by game line
 
-| Source | Page | Protection | Overload | Wt | Req | Renown |
-|---|---|---|---|---|---|---|
-| DW Core Rulebook | 167 | 25 | 01–10 | 3 kg | 20 | Distinguished |
+| Source | Page | Authority | Protection | Overload | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|
+| DW Core Rulebook | 167 | official | 25 | 01–10 | 3 kg | 20 | Distinguished |
 
 ## Description
 

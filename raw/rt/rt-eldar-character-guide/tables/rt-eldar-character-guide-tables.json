@@ -1,0 +1,835 @@
+{
+ "source_path": "Rogue Trader/Fan-Made/Rogue Trader - Eldar Character Guide.pdf",
+ "slug": "rt-eldar-character-guide",
+ "line": "rt",
+ "tables": [
+  {
+   "page": 54,
+   "kind": "weapon-ranged",
+   "title": "Ranged Weapons",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special",
+    "Wt",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Ranger Long Rifle",
+      "Class": "Basic",
+      "Range": "200m",
+      "RoF": "S/–/–",
+      "Dam": "1d10+3 E",
+      "Pen": "2",
+      "Clip": "40",
+      "Rld": "Full",
+      "Special": "Accurate, Reliable",
+      "Wt": "4 kg",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Shuriken Cannon",
+      "Class": "Heavy",
+      "Range": "110m",
+      "RoF": "–/–/6",
+      "Dam": "2d10+6 R",
+      "Pen": "3",
+      "Clip": "200",
+      "Rld": "3 Full",
+      "Special": "Reliable, Auto-Stabilised",
+      "Wt": "25 kg",
+      "Availability": "Extremely Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Shuriken Catapult",
+      "Class": "Basic",
+      "Range": "60m",
+      "RoF": "S/3/10",
+      "Dam": "1d10+4 R",
+      "Pen": "6",
+      "Clip": "100",
+      "Rld": "2 Full",
+      "Special": "Reliable",
+      "Wt": "2.5 kg",
+      "Availability": "Common"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Shuriken Pistol",
+      "Class": "Pistol",
+      "Range": "30m",
+      "RoF": "S/3/5",
+      "Dam": "1d10+2 R",
+      "Pen": "4",
+      "Clip": "40",
+      "Rld": "2 Full",
+      "Special": "Reliable",
+      "Wt": "1.2 kg",
+      "Availability": "Common"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Splinter Pistol",
+      "Class": "Pistol",
+      "Range": "50m",
+      "RoF": "S/3/–",
+      "Dam": "1d10+2 R",
+      "Pen": "3",
+      "Clip": "100",
+      "Rld": "2 Full",
+      "Special": "Toxic",
+      "Wt": "1 kg",
+      "Availability": "Extremely Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Splinter Rifle",
+      "Class": "Basic",
+      "Range": "80m",
+      "RoF": "S/3/5",
+      "Dam": "1d10+2 R",
+      "Pen": "3",
+      "Clip": "200",
+      "Rld": "2 Full",
+      "Special": "Toxic",
+      "Wt": "2.5 kg",
+      "Availability": "Extremely Rare"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": []
+  },
+  {
+   "page": 54,
+   "kind": "weapon-melee",
+   "title": "Melee Weapons",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Class",
+    "Dam",
+    "Pen",
+    "Special",
+    "Wt",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Eldar Chainsword",
+      "Class": "Melee",
+      "Dam": "1d10+4 R",
+      "Pen": "3",
+      "Special": "Balanced, Tearing",
+      "Wt": "3 kg",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": []
+  },
+  {
+   "page": 54,
+   "kind": "weapon-thrown-or-grenade",
+   "title": "Grenades and Explosives",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Special",
+    "Wt",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Eldar Plasma Grenade",
+      "Class": "Thrown",
+      "Range": "SBx3",
+      "RoF": "S/–/–",
+      "Dam": "1d10+6 E",
+      "Pen": "4",
+      "Special": "Blast 4, Shocking",
+      "Wt": "0.5 kg",
+      "Availability": "Common"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Xenofilament Grenade",
+      "Class": "Thrown",
+      "Range": "SBx3",
+      "RoF": "S/–/–",
+      "Dam": "4d10+4 R",
+      "Pen": "6",
+      "Special": "Blast 1, Tearing",
+      "Wt": "0.5 kg",
+      "Availability": "Extremely Rare"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": []
+  },
+  {
+   "page": 54,
+   "kind": "weapon-ranged",
+   "title": "Exotic Ranged Weapons",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special",
+    "Wt",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Avenger Shuriken Catapult",
+      "Class": "Basic",
+      "Range": "80m",
+      "RoF": "S/3/10",
+      "Dam": "1d10+4 R",
+      "Pen": "4",
+      "Clip": "30",
+      "Rld": "Full",
+      "Special": "Reliable, Tearing",
+      "Wt": "2.5 kg",
+      "Availability": "Uncommon"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Dragon’s Breath",
+      "Class": "Basic",
+      "Range": "30m",
+      "RoF": "S/–/–",
+      "Dam": "2d10+2 E",
+      "Pen": "3",
+      "Clip": "20",
+      "Rld": "Full",
+      "Special": "Flame",
+      "Wt": "4 kg",
+      "Availability": "Unique"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Eldar Blaster",
+      "Class": "Basic",
+      "Range": "30m",
+      "RoF": "S/–/–",
+      "Dam": "2d10+5 E",
+      "Pen": "8",
+      "Clip": "24",
+      "Rld": "Full",
+      "Special": "—",
+      "Wt": "1.2 kg",
+      "Availability": "Unique"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Eldar Deathspinner",
+      "Class": "Basic",
+      "Range": "40m",
+      "RoF": "S/–/–",
+      "Dam": "4d10+5 R",
+      "Pen": "2",
+      "Clip": "30",
+      "Rld": "2 Full",
+      "Special": "Reliable, Blast 2, Tearing",
+      "Wt": "4 kg",
+      "Availability": "Unique"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Eldar Lasblaster",
+      "Class": "Basic",
+      "Range": "120m",
+      "RoF": "S/3/6",
+      "Dam": "1d10+4 E",
+      "Pen": "4",
+      "Clip": "90",
+      "Rld": "Full",
+      "Special": "Reliable",
+      "Wt": "3.5 kg",
+      "Availability": "Near Unique"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Eldar Sunrifle",
+      "Class": "Basic",
+      "Range": "90m",
+      "RoF": "S/4/8",
+      "Dam": "1d10+6 E",
+      "Pen": "4",
+      "Clip": "60",
+      "Rld": "Full",
+      "Special": "Reliable, Storm",
+      "Wt": "4 kg",
+      "Availability": "Unique"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Eldar Firepike",
+      "Class": "Basic",
+      "Range": "60m",
+      "RoF": "S/–/–",
+      "Dam": "2d10+10 E",
+      "Pen": "13",
+      "Clip": "20",
+      "Rld": "4 Full",
+      "Special": "Reliable",
+      "Wt": "6 kg",
+      "Availability": "Unique"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Eldar Fusion Gun",
+      "Class": "Basic",
+      "Range": "20m",
+      "RoF": "S/–/–",
+      "Dam": "2d10+6 E",
+      "Pen": "13",
+      "Clip": "10",
+      "Rld": "2 Full",
+      "Special": "Reliable",
+      "Wt": "3 kg",
+      "Availability": "Near Unique"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Eldar Hawk’s Talon",
+      "Class": "Basic",
+      "Range": "100m",
+      "RoF": "S/3/10",
+      "Dam": "2d10+2 E",
+      "Pen": "4",
+      "Clip": "50",
+      "Rld": "Full",
+      "Special": "Reliable",
+      "Wt": "4 kg",
+      "Availability": "Unique"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Eldar Spinneret Rifle",
+      "Class": "Basic",
+      "Range": "60m",
+      "RoF": "S/–/–",
+      "Dam": "1d10+1 R",
+      "Pen": "10",
+      "Clip": "1",
+      "Rld": "Half",
+      "Special": "Accurate, Tearing",
+      "Wt": "4 kg",
+      "Availability": "Unique"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Mandiblasters",
+      "Class": "Pistol",
+      "Range": "3m",
+      "RoF": "S/–/–",
+      "Dam": "1d10+3 R",
+      "Pen": "2",
+      "Clip": "30",
+      "Rld": "Full",
+      "Special": "Reliable, Special",
+      "Wt": "1 kg",
+      "Availability": "Near Unique"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Prism Rifle",
+      "Class": "Heavy",
+      "Range": "30m",
+      "RoF": "S/–/–",
+      "Dam": "2d10+4 E",
+      "Pen": "12",
+      "Clip": "60",
+      "Rld": "2 Full",
+      "Special": "Reliable, Auto-Stabilised, Special",
+      "Wt": "20 kg",
+      "Availability": "Unique"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Reaper Launcher",
+      "Class": "Heavy",
+      "Range": "275m",
+      "RoF": "–/–/6",
+      "Dam": "2d10+2 X",
+      "Pen": "7",
+      "Clip": "60",
+      "Rld": "2 Full",
+      "Special": "Accurate, Reliable, Auto-Stabilised",
+      "Wt": "20 kg",
+      "Availability": "Unique"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Swooping Hawk Grenade Pack",
+      "Class": "Special",
+      "Range": "Special",
+      "RoF": "S/–/–",
+      "Dam": "1d10+5 X",
+      "Pen": "4",
+      "Clip": "10",
+      "Rld": "2 Full",
+      "Special": "Reliable, Blast 4, Special",
+      "Wt": "3 kg",
+      "Availability": "Extremely Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Singing Spear (Thrown)",
+      "Class": "Thrown",
+      "Range": "Psy Rating x2",
+      "RoF": "S/–/–",
+      "Dam": "1d10+5 R",
+      "Pen": "5",
+      "Clip": "—",
+      "Rld": "—",
+      "Special": "Power Field, Witch Edge, Special",
+      "Wt": "3 kg",
+      "Availability": "Near Unique"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": []
+  },
+  {
+   "page": 54,
+   "kind": "weapon-melee",
+   "title": "Exotic Melee Weapons",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Class",
+    "Dam",
+    "Pen",
+    "Special",
+    "Wt",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Harlequin’s Kiss",
+      "Class": "Melee",
+      "Dam": "1d10+8 R",
+      "Pen": "10",
+      "Special": "Tearing, Special",
+      "Wt": "1 kg",
+      "Availability": "Extremely Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Banshee Power Sword",
+      "Class": "Melee",
+      "Dam": "1d10+6 E",
+      "Pen": "6",
+      "Special": "Power Field, Balanced",
+      "Wt": "8 kg",
+      "Availability": "Near Unique"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Scorpion Chainsword",
+      "Class": "Melee",
+      "Dam": "1d10+3 R",
+      "Pen": "3",
+      "Special": "Tearing, Balanced",
+      "Wt": "3 kg",
+      "Availability": "Extremely Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Diresword",
+      "Class": "Melee",
+      "Dam": "1d10 E",
+      "Pen": "6",
+      "Special": "Balanced, Special",
+      "Wt": "5 kg",
+      "Availability": "Unique"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Agonizer",
+      "Class": "Melee",
+      "Dam": "1d10+3 E",
+      "Pen": "6",
+      "Special": "Tearing, Shocking",
+      "Wt": "8 kg",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Eldar Powersword",
+      "Class": "Melee",
+      "Dam": "1d10+4 E",
+      "Pen": "8",
+      "Special": "Power Field, Balanced, Special",
+      "Wt": "2 kg",
+      "Availability": "Near Unique"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Eldar Hawk’s Talon (Melee)",
+      "Class": "Melee",
+      "Dam": "1d10+3 E",
+      "Pen": "7",
+      "Special": "Power Field, Unbalanced",
+      "Wt": "—",
+      "Availability": "n/a"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Eldar Biting Blade",
+      "Class": "Melee",
+      "Dam": "1d10+6 R",
+      "Pen": "2",
+      "Special": "Tearing, Unbalanced, Special",
+      "Wt": "7 kg",
+      "Availability": "Unique"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Eldar Mirrorswords",
+      "Class": "Melee",
+      "Dam": "1d10+5 E",
+      "Pen": "8",
+      "Special": "Balanced, Power Field, Special",
+      "Wt": "2 kg",
+      "Availability": "Unique"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Singing Spear",
+      "Class": "Melee",
+      "Dam": "1d10+5 R",
+      "Pen": "5",
+      "Special": "Power Field, Witch Edge, Special",
+      "Wt": "3 kg",
+      "Availability": "Near Unique"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Void Sabre",
+      "Class": "Melee",
+      "Dam": "1d10+8 R",
+      "Pen": "2",
+      "Special": "Balanced, Tearing",
+      "Wt": "2 kg",
+      "Availability": "Extremely Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Witchblade",
+      "Class": "Melee",
+      "Dam": "1d10+5 R",
+      "Pen": "0",
+      "Special": "Power Field, Balanced, Witch Edge, Special",
+      "Wt": "1.5 kg",
+      "Availability": "Near Unique"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": []
+  },
+  {
+   "page": 54,
+   "kind": "armour",
+   "title": "Eldar Armour",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Locations",
+    "AP",
+    "Wt",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Eldar Aspect Armor",
+      "Locations": "All",
+      "AP": "5",
+      "Wt": "8 kg",
+      "Availability": "Unique"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Eldar Raider Armor",
+      "Locations": "All",
+      "AP": "5",
+      "Wt": "4 kg",
+      "Availability": "Extremely Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Eldar Rune Armor",
+      "Locations": "All",
+      "AP": "6",
+      "Wt": "6 kg",
+      "Availability": "Near Unique"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Eldar Void Armor",
+      "Locations": "All",
+      "AP": "4",
+      "Wt": "12 kg",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Ghosthelm",
+      "Locations": "Head",
+      "AP": "6",
+      "Wt": "1 kg",
+      "Availability": "Unique"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": []
+  },
+  {
+   "page": 54,
+   "kind": "force-field",
+   "title": "Gear",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Protection",
+    "Wt",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Force Shield",
+      "Protection": "75",
+      "Wt": "0.2 kg",
+      "Availability": "Unique"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": []
+  },
+  {
+   "page": 54,
+   "kind": "gear",
+   "title": "Gear",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Wt",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Banshee Mask",
+      "Wt": "2 kg",
+      "Availability": "Near Unique"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Eldar Medkit",
+      "Wt": "2 kg",
+      "Availability": "Common"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Eldar Medkit (Advanced)",
+      "Wt": "5 kg",
+      "Availability": "Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Eldar Scanner",
+      "Wt": "0.5 kg",
+      "Availability": "Scarce"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Flip-Belt",
+      "Wt": "2 kg",
+      "Availability": "Extremely Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Grav Platform",
+      "Wt": "20 kg",
+      "Availability": "Unique"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Rune of Warding",
+      "Wt": "0.5 kg",
+      "Availability": "Extremely Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Rune of Witnessing",
+      "Wt": "0.5 kg",
+      "Availability": "Extremely Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Spectre Jetpack",
+      "Wt": "25 kg",
+      "Availability": "Near Unique"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Spirit Stone",
+      "Wt": "1 kg",
+      "Availability": "Near Unique"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Swooping Hawk Wings",
+      "Wt": "25 kg",
+      "Availability": "Near Unique"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Void Gear",
+      "Wt": "10 kg",
+      "Availability": "Extremely Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Warp Jump Generator",
+      "Wt": "25 kg",
+      "Availability": "Near Unique"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": []
+  }
+ ]
+}

@@ -3,7 +3,7 @@ title: "Fury Unrelenting"
 slug: fury-unrelenting
 type: armour
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dw]
 tags: [armour, line-dw]
 sources:
@@ -14,9 +14,9 @@ sources:
 
 ## Stats by game line
 
-| Source | Page | Locations | AP | Wt | Req | Renown |
-|---|---|---|---|---|---|---|
-| DW honourthechapter | 136 | Arms | 12 | – | 30 | Hero |
+| Source | Page | Authority | Locations | AP | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|
+| DW honourthechapter | 136 | official | Arms | 12 | – | 30 | Hero |
 
 ## Description
 

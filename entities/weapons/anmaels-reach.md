@@ -3,7 +3,7 @@ title: "Anmael's Reach"
 slug: anmaels-reach
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -15,9 +15,9 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW honourthechapter | 133 | Basic | 110m | S/4/– | 1d10+11 X | 5 | 60 | 2 Full | Storm, Tearing, †† | 26 kg | 50 | Hero |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DW honourthechapter | 133 | official | Basic | 110m | S/4/– | 1d10+11 X | 5 | 60 | 2 Full | Storm, Tearing, †† | 26 kg | 50 | Hero |
 
 ## Description
 

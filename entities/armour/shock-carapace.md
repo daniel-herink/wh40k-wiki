@@ -3,7 +3,7 @@ title: "Shock Carapace"
 slug: shock-carapace
 type: armour
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1]
 tags: [armour, line-dh1]
 sources:
@@ -14,9 +14,9 @@ sources:
 
 ## Stats by game line
 
-| Source | Page | Locations | AP | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|
-| DH1 The Radical's Handbook | 155 | Body Arms, Legs | 6 | 19 kg | 5000 | Vey Rare |
+| Source | Page | Authority | Locations | AP | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|
+| DH1 The Radical's Handbook | 155 | official | Body Arms, Legs | 6 | 19 kg | 5000 | Vey Rare |
 
 ## Description
 

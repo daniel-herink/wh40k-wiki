@@ -3,7 +3,7 @@ title: "Kineblades"
 slug: kineblades
 type: weapon
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -15,9 +15,9 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| DH1 Ascension | 142 | Melee | WPB x5m | 1d5 R††† | 2 | — | 0.5 kg | Very Rare |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| DH1 Ascension | 142 | official | Melee | WPB x5m | 1d5 R††† | 2 | — | 0.5 kg | Very Rare |
 
 ## Description
 

@@ -3,7 +3,7 @@ title: "Kabalite Armour"
 slug: kabalite-armour
 type: armour
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [rt]
 tags: [armour, line-rt]
 sources:
@@ -14,9 +14,9 @@ sources:
 
 ## Stats by game line
 
-| Source | Page | Locations | AP | Wt | Availability |
-|---|---|---|---|---|---|
-| RT The Soul Reaver | 116 | All | 4 | 5 kg | Average |
+| Source | Page | Authority | Locations | AP | Wt | Availability |
+|---|---|---|---|---|---|---|
+| RT The Soul Reaver | 116 | official | All | 4 | 5 kg | Average |
 
 ## Description
 

@@ -3,7 +3,7 @@ title: "Firestorm Blade"
 slug: firestorm-blade
 type: weapon
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [bc]
 tags: [weapon, line-bc]
 sources:
@@ -16,10 +16,10 @@ class: ["Basic", "Melee"]
 
 ## Stats by game line
 
-| Source | Page | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| BC Tome of Blood | 43 | Melee | Melee | — | — | 1d10+8 E | 4 | — | — | Balanced, Flame, Proven (3) + Howling, Piercing, Rampage | 7 kg |
-| BC Tome of Blood | 43 | Ranged | Basic | 50m | S/–/– | 2d10+15 E | 8 | — | — | Flame, Proven (3), Spray + Howling, Piercing, Rampage | 7 kg |
+| Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| BC Tome of Blood | 43 | official | Melee | Melee | — | — | 1d10+8 E | 4 | — | — | Balanced, Flame, Proven (3) + Howling, Piercing, Rampage | 7 kg |
+| BC Tome of Blood | 43 | official | Ranged | Basic | 50m | S/–/– | 2d10+15 E | 8 | — | — | Flame, Proven (3), Spray + Howling, Piercing, Rampage | 7 kg |
 
 ## Description
 

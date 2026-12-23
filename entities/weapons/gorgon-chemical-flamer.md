@@ -3,7 +3,7 @@ title: "Gorgon Chemical Flamer"
 slug: gorgon-chemical-flamer
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh2]
 tags: [weapon, line-dh2]
 sources:
@@ -15,9 +15,9 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH2 Dark Heresy Second Edtiion - Enemies Within | 44 | Basic | 20m | S/–/– | 1d10+4 E | 2 | 6 | 2 Full | Corrosive, Felling (1), Flame, Spray, Toxic (2) | 8 kg | Very Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH2 Dark Heresy Second Edtiion - Enemies Within | 44 | official | Basic | 20m | S/–/– | 1d10+4 E | 2 | 6 | 2 Full | Corrosive, Felling (1), Flame, Spray, Toxic (2) | 8 kg | Very Rare |
 
 ## Description
 

@@ -3,7 +3,7 @@ title: "Wailing Trident"
 slug: wailing-trident
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [dh2]
 tags: [weapon, line-dh2]
 sources:
@@ -15,9 +15,9 @@ class: ["Melee/ Thrown"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| DH2 Enemies Beyond | 43 | Melee/ Thrown | 6m | 1d10+8 R | 4 | Balanced, Crippling (3), Felling (3), Sanctified†† | 9 kg | Very Rare |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| DH2 Enemies Beyond | 43 | official | Melee/ Thrown | 6m | 1d10+8 R | 4 | Balanced, Crippling (3), Felling (3), Sanctified†† | 9 kg | Very Rare |
 
 ## Description
 

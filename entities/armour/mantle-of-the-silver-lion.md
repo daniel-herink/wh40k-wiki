@@ -3,7 +3,7 @@ title: "Mantle of the Silver Lion"
 slug: mantle-of-the-silver-lion
 type: armour
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dw]
 tags: [armour, line-dw]
 sources:
@@ -14,9 +14,9 @@ sources:
 
 ## Stats by game line
 
-| Source | Page | Locations | AP | Wt | Req | Renown |
-|---|---|---|---|---|---|---|
-| DW emperorschosen | 35 | All | 8/10 | 125 kg | 75 | Hero |
+| Source | Page | Authority | Locations | AP | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|
+| DW emperorschosen | 35 | official | All | 8/10 | 125 kg | 75 | Hero |
 
 ## Description
 

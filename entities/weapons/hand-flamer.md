@@ -3,7 +3,7 @@ title: "Hand Flamer"
 slug: hand-flamer
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1, rt, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -34,12 +34,12 @@ aliases: ["Footfall Hand Flamer", "Hand Flamer (Mezoa)"]
 
 ## Hand Flamer
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 132 | Pistol | 10m | S/–/– | 1d10+4 E | 2 | 2 | 2 Full | Flame | 3.5 kg | 200 | Rare |
-| BC Core Rulebook | 156 | Pistol | 10m | S/–/– | 1d10+4E | 2 | 2 | Full | Flame, Spray | 3.5 kg | — | Scarce |
-| OW Core Rulebook | 176 | Pistol | 10m | S/–/– | 1d10+4 E | 2 | 2 | 2 Full | Flame, Spray | 3.5 kg | — | Rare |
-| DH2 Core Rulebook | 153 | Pistol | 10m | S/–/– | 1d10+4 E | 2 | 2 | 2 Full | Flame, Spray | 3.5 kg | — | Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 132 | official | Pistol | 10m | S/–/– | 1d10+4 E | 2 | 2 | 2 Full | Flame | 3.5 kg | 200 | Rare |
+| BC Core Rulebook | 156 | official | Pistol | 10m | S/–/– | 1d10+4E | 2 | 2 | Full | Flame, Spray | 3.5 kg | — | Scarce |
+| OW Core Rulebook | 176 | official | Pistol | 10m | S/–/– | 1d10+4 E | 2 | 2 | 2 Full | Flame, Spray | 3.5 kg | — | Rare |
+| DH2 Core Rulebook | 153 | official | Pistol | 10m | S/–/– | 1d10+4 E | 2 | 2 | 2 Full | Flame, Spray | 3.5 kg | — | Rare |
 
 ### Description
 
@@ -67,9 +67,9 @@ _Source: DH2 Core Rulebook, p. 153_
 
 ## Hand Flamer (Mezoa)
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Core Rulebook | 119 | Pistol | 10m | S/–/– | 1d10+4 E | 2 | 2 | 2 Full | Flame | 3.5 kg | Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT Core Rulebook | 119 | official | Pistol | 10m | S/–/– | 1d10+4 E | 2 | 2 | 2 Full | Flame | 3.5 kg | Rare |
 
 ### Description
 
@@ -79,9 +79,9 @@ _Source: RT Core Rulebook, p. 125_
 
 ## Footfall Hand Flamer
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT faithandcoin | 84 | Pistol | 10m | S/–/– | 1d10+4 E | 2 | 2 | 2 Full | Flame, Toxic | 4 kg | Very Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT faithandcoin | 84 | official | Pistol | 10m | S/–/– | 1d10+4 E | 2 | 2 | 2 Full | Flame, Toxic | 4 kg | Very Rare |
 
 ### Description
 

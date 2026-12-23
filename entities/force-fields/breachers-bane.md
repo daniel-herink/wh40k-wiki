@@ -3,7 +3,7 @@ title: "Breacher's Bane"
 slug: breachers-bane
 type: force-field
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dw]
 tags: [force-field, line-dw]
 sources:
@@ -14,9 +14,9 @@ sources:
 
 ## Stats by game line
 
-| Source | Page | Protection | Overload | Wt | Req | Renown |
-|---|---|---|---|---|---|---|
-| DW emperorschosen | 57 | 55 | 1-5 | 26 kg | 65 | Hero |
+| Source | Page | Authority | Protection | Overload | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|
+| DW emperorschosen | 57 | official | 55 | 1-5 | 26 kg | 65 | Hero |
 
 ## Description
 

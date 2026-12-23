@@ -3,7 +3,7 @@ title: "Plasma Cannon"
 slug: plasma-cannon
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1, rt, dw, bc, ow]
 tags: [weapon, line-dh1, line-rt, line-dw, line-bc, line-ow]
 sources:
@@ -30,13 +30,13 @@ aliases: ["Astartes Plasma Cannon", "M31 Plasma Cannon", "Plasma Cannon (Ryza)"]
 
 ## Plasma Cannon
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability | Req | Renown |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 178 | Heavy | 120m | S/–/– | 2d10+10 E | 8 | 16 | 5 Full | Overheats, Recharge, Unreliable | 38 kg | 8,500 | Very Rare | — | — |
-| RT faithandcoin (as “M31 Plasma Cannon”) | 84 | Heavy | 150m | S/–/– | 2d10+10 E | 8 | 20 | 5 Full | Blast (1), Overheat | 45 kg | — | Near Unique | — | — |
-| DW Core Rulebook (as “Astartes Plasma Cannon”) | 146 | Heavy | 150m | S/–/– | 2d10+11 E | 10 | 16 | 5 Full | Blast (1), Volatile | 70 kg | — | — | 30 | Distinguished |
-| BC Core Rulebook | 156 | Heavy | 150m | S/–/– | 2d10+12E | 10 | 16 | 5 Full | Blast (3), Maximal, Overheats | 40 kg | — | Very Rare | — | — |
-| OW Core Rulebook | 175 | Heavy | 120m | S/–/– | 2d10+10 E | 8 | 16 | 5 Full | Blast (1), Maximal, Overheat | 40 kg | — | Extremely Rare | — | — |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 178 | official | Heavy | 120m | S/–/– | 2d10+10 E | 8 | 16 | 5 Full | Overheats, Recharge, Unreliable | 38 kg | 8,500 | Very Rare | — | — |
+| RT faithandcoin (as “M31 Plasma Cannon”) | 84 | official | Heavy | 150m | S/–/– | 2d10+10 E | 8 | 20 | 5 Full | Blast (1), Overheat | 45 kg | — | Near Unique | — | — |
+| DW Core Rulebook (as “Astartes Plasma Cannon”) | 146 | official | Heavy | 150m | S/–/– | 2d10+11 E | 10 | 16 | 5 Full | Blast (1), Volatile | 70 kg | — | — | 30 | Distinguished |
+| BC Core Rulebook | 156 | official | Heavy | 150m | S/–/– | 2d10+12E | 10 | 16 | 5 Full | Blast (3), Maximal, Overheats | 40 kg | — | Very Rare | — | — |
+| OW Core Rulebook | 175 | official | Heavy | 120m | S/–/– | 2d10+10 E | 8 | 16 | 5 Full | Blast (1), Maximal, Overheat | 40 kg | — | Extremely Rare | — | — |
 
 ### Description
 
@@ -72,9 +72,9 @@ _Source: OW Core Rulebook, p. 181_
 
 ## Plasma Cannon (Ryza)
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Core Rulebook | 119 | Heavy | 120m | S/–/– | 2d10+10 E | 8 | 16 | 5 Full | Blast (1), Overheat, Unreliable | 40 kg | Very Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT Core Rulebook | 119 | official | Heavy | 120m | S/–/– | 2d10+10 E | 8 | 16 | 5 Full | Blast (1), Overheat, Unreliable | 40 kg | Very Rare |
 
 ### Description
 

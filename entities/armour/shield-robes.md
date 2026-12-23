@@ -3,7 +3,7 @@ title: "Shield Robes"
 slug: shield-robes
 type: armour
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [dh1]
 tags: [armour, line-dh1]
 sources:
@@ -14,9 +14,9 @@ sources:
 
 ## Stats by game line
 
-| Source | Page | Locations | AP | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|
-| DH1 Blood of Martyrs | 119 | Arms, Legs, Body | 3 | 2 kg | 5,000 | Very Rare |
+| Source | Page | Authority | Locations | AP | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|
+| DH1 Blood of Martyrs | 119 | official | Arms, Legs, Body | 3 | 2 kg | 5,000 | Very Rare |
 
 ## Description
 

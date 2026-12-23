@@ -3,7 +3,7 @@ title: "Dessicator Fusil"
 slug: dessicator-fusil
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -15,9 +15,9 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT faithandcoin | 84 | Basic | 40m | S/–/– | 1d10+6 E | 2 | 8 | Full | Inaccurate | 6.5 kg | Extremely Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT faithandcoin | 84 | official | Basic | 40m | S/–/– | 1d10+6 E | 2 | 8 | Full | Inaccurate | 6.5 kg | Extremely Rare |
 
 ## Description
 

@@ -3,7 +3,7 @@ title: "Beast Furs"
 slug: beast-furs
 type: armour
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1, bc]
 tags: [armour, line-dh1, line-bc, no-description]
 sources:
@@ -15,10 +15,10 @@ sources:
 
 ## Stats by game line
 
-| Source | Page | Locations | AP | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 146 | Body | 2 | 10 kg | 5 | Average |
-| BC Core Rulebook | 175 | Body | 2 | 10.2 kg | — | Average |
+| Source | Page | Authority | Locations | AP | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 146 | official | Body | 2 | 10 kg | 5 | Average |
+| BC Core Rulebook | 175 | official | Body | 2 | 10.2 kg | — | Average |
 
 ## Description
 

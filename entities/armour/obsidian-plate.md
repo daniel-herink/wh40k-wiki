@@ -3,7 +3,7 @@ title: "Obsidian Plate"
 slug: obsidian-plate
 type: armour
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [dh2]
 tags: [armour, line-dh2]
 sources:
@@ -14,9 +14,9 @@ sources:
 
 ## Stats by game line
 
-| Source | Page | Locations | AP | Wt | Availability |
-|---|---|---|---|---|---|
-| DH2 Enemies Beyond | 47 | Body | 6 | 35 kg | Very Rare |
+| Source | Page | Authority | Locations | AP | Wt | Availability |
+|---|---|---|---|---|---|---|
+| DH2 Enemies Beyond | 47 | official | Body | 6 | 35 kg | Very Rare |
 
 ## Description
 

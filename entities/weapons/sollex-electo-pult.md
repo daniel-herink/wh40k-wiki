@@ -3,7 +3,7 @@ title: "Sollex Electo-pult"
 slug: sollex-electo-pult
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [rt]
 tags: [weapon, line-rt, no-description]
 sources:
@@ -15,9 +15,9 @@ class: ["Heavy"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT faithandcoin | 84 | Heavy | 500m | S/–/– | 3d10+10 X | 10 | 1 | 3 Full | Accurate, Blast (1), Overheats | 38 kg | Extremely Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT faithandcoin | 84 | official | Heavy | 500m | S/–/– | 3d10+10 X | 10 | 1 | 3 Full | Accurate, Blast (1), Overheats | 38 kg | Extremely Rare |
 
 ## Description
 

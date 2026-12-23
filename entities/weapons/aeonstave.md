@@ -3,7 +3,7 @@ title: "Aeonstave"
 slug: aeonstave
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -15,9 +15,9 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Dam | Pen | Special |
-|---|---|---|---|---|---|
-| DW outerreach | 125 | Melee | 1d10+4 I | 0 | Special |
+| Source | Page | Authority | Class | Dam | Pen | Special |
+|---|---|---|---|---|---|---|
+| DW outerreach | 125 | official | Melee | 1d10+4 I | 0 | Special |
 
 ## Description
 

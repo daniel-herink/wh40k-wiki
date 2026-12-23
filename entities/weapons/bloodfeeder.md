@@ -3,7 +3,7 @@ title: "Bloodfeeder"
 slug: bloodfeeder
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [bc]
 tags: [weapon, line-bc]
 sources:
@@ -15,9 +15,9 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt |
-|---|---|---|---|---|---|---|---|---|---|---|
-| BC Tome of Blood | 43 | Melee | — | — | 2d10 R | 4 | — | — | Balanced, Felling (4) + Accursed, Rampage | 4 kg |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| BC Tome of Blood | 43 | official | Melee | — | — | 2d10 R | 4 | — | — | Balanced, Felling (4) + Accursed, Rampage | 4 kg |
 
 ## Description
 

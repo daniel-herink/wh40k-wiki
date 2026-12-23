@@ -3,7 +3,7 @@ title: "Tachyon Arrow"
 slug: tachyon-arrow
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [bc]
 tags: [weapon, line-bc]
 sources:
@@ -15,9 +15,9 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| BC Tome of Fate | 122 | Basic | 300m | S/–/– | 10d10 I | 20 | 1 | N/A | Concussive (6), Proven (3) | 5 kg | Unique |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| BC Tome of Fate | 122 | official | Basic | 300m | S/–/– | 10d10 I | 20 | 1 | N/A | Concussive (6), Proven (3) | 5 kg | Unique |
 
 ## Description
 

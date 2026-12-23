@@ -3,7 +3,7 @@ title: "Guardian Bolt Pistol"
 slug: guardian-bolt-pistol
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -15,9 +15,9 @@ class: ["Pistol"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW ritesofbattle | 142 | Pistol | 30m | S/3/– | 2d10+5 X | 5 | 14 | Full | Tearing, Accurate, Reliable | 5.5 kg | Special | Distinguished |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DW ritesofbattle | 142 | official | Pistol | 30m | S/3/– | 2d10+5 X | 5 | 14 | Full | Tearing, Accurate, Reliable | 5.5 kg | Special | Distinguished |
 
 ## Description
 

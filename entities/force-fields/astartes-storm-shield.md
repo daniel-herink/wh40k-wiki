@@ -3,7 +3,7 @@ title: "Astartes Storm Shield"
 slug: astartes-storm-shield
 type: force-field
 created: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-23
 lines: [dw]
 tags: [force-field, line-dw]
 sources:
@@ -14,9 +14,9 @@ sources:
 
 ## Stats by game line
 
-| Source | Page | Protection | Overload | Wt | Req | Renown |
-|---|---|---|---|---|---|---|
-| DW Core Rulebook | 167 | 55 | 01–10 | 10 kg | 35 | Distinguished |
+| Source | Page | Authority | Protection | Overload | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|
+| DW Core Rulebook | 167 | official | 55 | 01–10 | 10 kg | 35 | Distinguished |
 
 ## Description
 

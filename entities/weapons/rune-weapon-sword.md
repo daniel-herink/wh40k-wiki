@@ -3,7 +3,7 @@ title: "Rune Weapon (Sword)"
 slug: rune-weapon-sword
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [dh2]
 tags: [weapon, line-dh2]
 sources:
@@ -15,9 +15,9 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| DH2 Enemies Beyond | 43 | Melee | – | 1d10 R | 0 | Balanced, Tainted, Tearing, Vengeful (8) | 3 kg | Near Unique |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| DH2 Enemies Beyond | 43 | official | Melee | – | 1d10 R | 0 | Balanced, Tainted, Tearing, Vengeful (8) | 3 kg | Near Unique |
 
 ## Description
 

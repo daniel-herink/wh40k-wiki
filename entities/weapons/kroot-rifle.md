@@ -3,7 +3,7 @@ title: "Kroot Rifle"
 slug: kroot-rifle
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [rt, dw, dh2]
 tags: [weapon, line-rt, line-dw, line-dh2]
 sources:
@@ -18,15 +18,15 @@ class: ["Basic", "Melee", "\u2014"]
 
 ## Stats by game line
 
-| Source | Page | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Core Rulebook | 129 | — | Basic | 110m | S/2/– | 1d10+5 E | 1 | 6 | 2 Full | — | 6 kg | Extremely Rare |
-| RT Core Rulebook | 129 | Melee | Melee | — | — | 1d10 R | 0 | — | — | Balanced | — | — |
-| DW markofthexenos | 11 | — | Basic | 110m | S/2/– | 1d10+5 E | 1 | 6 | 2 Full | — | — | — |
-| DW markofthexenos | 11 | Melee | Melee | — | — | 1d10 R | 0 | — | — | Balanced | — | — |
-| DH2 Enemies Without | 51 | — | Basic | 110m | † | † | † | † | † | – | 6 kg | Very Rare |
-| DH2 Enemies Without | 51 | Pulse round | — | — | S/2/– | 1d10+5 E | 1 | 6 | 2 Full | – | – | — |
-| DH2 Enemies Without | 51 | Sniper round | — | — | S/–/– | 1d10+7 R | 5 | 1 | Half | Accurate | – | — |
+| Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT Core Rulebook | 129 | official | — | Basic | 110m | S/2/– | 1d10+5 E | 1 | 6 | 2 Full | — | 6 kg | Extremely Rare |
+| RT Core Rulebook | 129 | official | Melee | Melee | — | — | 1d10 R | 0 | — | — | Balanced | — | — |
+| DW markofthexenos | 11 | official | — | Basic | 110m | S/2/– | 1d10+5 E | 1 | 6 | 2 Full | — | — | — |
+| DW markofthexenos | 11 | official | Melee | Melee | — | — | 1d10 R | 0 | — | — | Balanced | — | — |
+| DH2 Enemies Without | 51 | official | — | Basic | 110m | † | † | † | † | † | – | 6 kg | Very Rare |
+| DH2 Enemies Without | 51 | official | Pulse round | — | — | S/2/– | 1d10+5 E | 1 | 6 | 2 Full | – | – | — |
+| DH2 Enemies Without | 51 | official | Sniper round | — | — | S/–/– | 1d10+7 R | 5 | 1 | Half | Accurate | – | — |
 
 ## Description
 

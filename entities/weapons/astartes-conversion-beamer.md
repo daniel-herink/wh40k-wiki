@@ -3,7 +3,7 @@ title: "Astartes Conversion Beamer"
 slug: astartes-conversion-beamer
 type: weapon
 created: 2026-12-21
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -15,9 +15,9 @@ class: ["Heavy"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW Core Rulebook | 154 | Heavy | 100m | S/–/– | Varies | Varies | 4 | 2 Full | – | 85 kg | 40† | Hero |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DW Core Rulebook | 154 | official | Heavy | 100m | S/–/– | Varies | Varies | 4 | 2 Full | – | 85 kg | 40† | Hero |
 
 ## Description
 

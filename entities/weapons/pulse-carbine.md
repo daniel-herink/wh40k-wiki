@@ -3,7 +3,7 @@ title: "Pulse Carbine"
 slug: pulse-carbine
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [rt, dw, dh2]
 tags: [weapon, line-rt, line-dw, line-dh2]
 sources:
@@ -19,13 +19,13 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT taucharacterguide | 29 | Basic | 60m | S/–/3 | 2d10+2 E | 4 | 24 | Full | Gyro-Stabilised | 6 kg | Very Rare |
-| RT intothestorm | 121 | Basic | 60m | S/–/3 | 2d10+2 E | 4 | 24 | Full | Gyro-Stabilised | 6 kg | Very Rare |
-| RT Twilight Crusade | 114 | Basic | 60m | S/–/3 | 2d10+2 E | 4 | 24 | Full | Gyro-Stabilised | 6 kg | Very Rare |
-| DW Core Rulebook | 367 | Basic | 60m | S/–/3 | 2d10+2 E | 4 | 24 | Full | Gyro-stabilised | — | — |
-| DH2 Enemies Without | 51 | Basic | 60m | S/–/3 | 2d10+2 E | 4 | 24 | Full | — | 6 kg | Extremely Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT taucharacterguide | 29 | official | Basic | 60m | S/–/3 | 2d10+2 E | 4 | 24 | Full | Gyro-Stabilised | 6 kg | Very Rare |
+| RT intothestorm | 121 | official | Basic | 60m | S/–/3 | 2d10+2 E | 4 | 24 | Full | Gyro-Stabilised | 6 kg | Very Rare |
+| RT Twilight Crusade | 114 | official | Basic | 60m | S/–/3 | 2d10+2 E | 4 | 24 | Full | Gyro-Stabilised | 6 kg | Very Rare |
+| DW Core Rulebook | 367 | official | Basic | 60m | S/–/3 | 2d10+2 E | 4 | 24 | Full | Gyro-stabilised | — | — |
+| DH2 Enemies Without | 51 | official | Basic | 60m | S/–/3 | 2d10+2 E | 4 | 24 | Full | — | 6 kg | Extremely Rare |
 
 ## Description
 

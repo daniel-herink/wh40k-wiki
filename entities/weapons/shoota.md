@@ -3,7 +3,7 @@ title: "Shoota"
 slug: shoota
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1, dh2]
 tags: [weapon, line-dh1, line-dh2]
 sources:
@@ -16,10 +16,10 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Creatures Anathema | 103 | Basic | 60m | S/3/10 | 1d10+4 I | 0 | 30 | Full | Inaccurate, Unreliable | 4 kg | 200 | Scarce/Common† |
-| DH2 Enemies Without | 49 | Basic | 60m | S/3/– | 1d10+4 I | 0 | 30 | Full | Inaccurate, Unreliable† | 4 kg | — | Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Creatures Anathema | 103 | official | Basic | 60m | S/3/10 | 1d10+4 I | 0 | 30 | Full | Inaccurate, Unreliable | 4 kg | 200 | Scarce/Common† |
+| DH2 Enemies Without | 49 | official | Basic | 60m | S/3/– | 1d10+4 I | 0 | 30 | Full | Inaccurate, Unreliable† | 4 kg | — | Rare |
 
 ## Description
 

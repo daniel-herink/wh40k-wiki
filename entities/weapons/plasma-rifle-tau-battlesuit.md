@@ -3,7 +3,7 @@ title: "Plasma Rifle (Tau Battlesuit)"
 slug: plasma-rifle-tau-battlesuit
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [rt, dw]
 tags: [weapon, line-rt, line-dw]
 sources:
@@ -18,11 +18,11 @@ class: ["Basic", "Heavy"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT taucharacterguide (as “Plasma Rifle”) | 36 | Heavy | 90m | S/2/4 | 2d10+4 E | 10 | 16 | Full | — | 15 kg | Extremely Rare |
-| RT Twilight Crusade (as “Plasma Rifle”) | 77 | Heavy | 90m | S/2/4 | 2d10+4 E | 10 | 16 | Full | — | — | — |
-| DW Core Rulebook (as “Plasma Rifle”) | 367 | Basic | 90m | S/2/– | 2d10+9 E | 8 | — | — | Tearing, Mounted | — | — |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT taucharacterguide (as “Plasma Rifle”) | 36 | official | Heavy | 90m | S/2/4 | 2d10+4 E | 10 | 16 | Full | — | 15 kg | Extremely Rare |
+| RT Twilight Crusade (as “Plasma Rifle”) | 77 | official | Heavy | 90m | S/2/4 | 2d10+4 E | 10 | 16 | Full | — | — | — |
+| DW Core Rulebook (as “Plasma Rifle”) | 367 | official | Basic | 90m | S/2/– | 2d10+9 E | 8 | — | — | Tearing, Mounted | — | — |
 
 ## Mounted on
 

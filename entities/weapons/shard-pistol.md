@@ -3,7 +3,7 @@ title: "Shard Pistol"
 slug: shard-pistol
 type: weapon
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -15,9 +15,9 @@ class: ["Pistol"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Creatures Anathema | 88 | Pistol | 20m | S/–/– | 1d10+1 R | 0 | 20 | Full | Tearing | 1 kg | 2,000 | Very Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Creatures Anathema | 88 | official | Pistol | 20m | S/–/– | 1d10+1 R | 0 | 20 | Full | Tearing | 1 kg | 2,000 | Very Rare |
 
 ## Description
 

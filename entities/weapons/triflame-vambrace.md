@@ -3,7 +3,7 @@ title: "Triflame Vambrace"
 slug: triflame-vambrace
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -15,9 +15,9 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW ritesofbattle | 161 | Basic | 30m | S/–/– | 2d10+4 E | 5 | 12 | 3 Full | Flame | 13 kg | 45 | Famed |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DW ritesofbattle | 161 | official | Basic | 30m | S/–/– | 2d10+4 E | 5 | 12 | 3 Full | Flame | 13 kg | 45 | Famed |
 
 ## Description
 

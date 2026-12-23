@@ -3,7 +3,7 @@ title: "Mesh Combat Cloak"
 slug: mesh-combat-cloak
 type: armour
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1, rt, bc]
 tags: [armour, line-dh1, line-rt, line-bc, no-description]
 sources:
@@ -16,11 +16,11 @@ sources:
 
 ## Stats by game line
 
-| Source | Page | Locations | AP | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 146 | Arms, Body | 4 | 1.5 kg | 350 | Very Rare |
-| RT Core Rulebook | 139 | Arms, Body, Legs | 4 | 1.5 kg | — | Very Rare |
-| BC Core Rulebook | 175 | Arms, Body, Legs | 4 | 2 kg | — | Very Rare |
+| Source | Page | Authority | Locations | AP | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 146 | official | Arms, Body | 4 | 1.5 kg | 350 | Very Rare |
+| RT Core Rulebook | 139 | official | Arms, Body, Legs | 4 | 1.5 kg | — | Very Rare |
+| BC Core Rulebook | 175 | official | Arms, Body, Legs | 4 | 2 kg | — | Very Rare |
 
 ## Description
 

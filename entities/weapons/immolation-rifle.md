@@ -3,7 +3,7 @@ title: "Immolation Rifle"
 slug: immolation-rifle
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -15,9 +15,9 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW ritesofbattle | 142 | Basic | 25m | S/–/– | 2d10+5 E * | 1 | 5 | Full | Flame | 5 kg | 15 | — |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DW ritesofbattle | 142 | official | Basic | 25m | S/–/– | 2d10+5 E * | 1 | 5 | Full | Flame | 5 kg | 15 | — |
 
 ## Description
 

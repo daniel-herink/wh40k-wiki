@@ -3,7 +3,7 @@ title: "Javelin"
 slug: javelin
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1, rt, ow]
 tags: [weapon, line-dh1, line-rt, line-ow]
 sources:
@@ -17,11 +17,11 @@ class: ["Thrown"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 96 | Thrown | 18m | S/–/– | 1d10† R | 1 | 1 | — | Primitive | 1 kg | 8 | Plentiful |
-| RT intothestorm | 114 | Thrown | 10m | S/–/– | 1d10 R | 0 | 1 | — | Primitive | .5 kg | — | Common |
-| OW Hammer of The Emperor | 114 | Thrown | SBx3m | S/–/– | 1d10 R | 0 | 1 | — | Primitive (8) | 0.5 kg | — | Common |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 96 | official | Thrown | 18m | S/–/– | 1d10† R | 1 | 1 | — | Primitive | 1 kg | 8 | Plentiful |
+| RT intothestorm | 114 | official | Thrown | 10m | S/–/– | 1d10 R | 0 | 1 | — | Primitive | .5 kg | — | Common |
+| OW Hammer of The Emperor | 114 | official | Thrown | SBx3m | S/–/– | 1d10 R | 0 | 1 | — | Primitive (8) | 0.5 kg | — | Common |
 
 ## Description
 

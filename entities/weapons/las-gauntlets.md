@@ -3,7 +3,7 @@ title: "Las Gauntlets"
 slug: las-gauntlets
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -15,9 +15,9 @@ class: ["Pistol"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Core Rulebook | 119 | Pistol | 50m | S/4/– | 1d10+4 E | 1 | 20 | Full | Reliable | 3 kg | Very Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT Core Rulebook | 119 | official | Pistol | 50m | S/4/– | 1d10+4 E | 1 | 20 | Full | Reliable | 3 kg | Very Rare |
 
 ## Description
 

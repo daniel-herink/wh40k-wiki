@@ -3,7 +3,7 @@ title: "Guldaniri Bile Projector"
 slug: guldaniri-bile-projector
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [dh2]
 tags: [weapon, line-dh2]
 sources:
@@ -15,9 +15,9 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH2 Enemies Without | 53 | Basic | 60m ※ | S/–/– | 3d10 E | – | 10 | 3 Full | Blast (2), Corrosive, Toxic (2) | 11 kg | Very Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH2 Enemies Without | 53 | official | Basic | 60m ※ | S/–/– | 3d10 E | – | 10 | 3 Full | Blast (2), Corrosive, Toxic (2) | 11 kg | Very Rare |
 
 _※ DH2 Enemies Without p. 53: Range printed as “60”, corrected to “60m” (printing error)._
 

@@ -3,7 +3,7 @@ title: "Spore Caster"
 slug: spore-caster
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [bc]
 tags: [weapon, line-bc]
 sources:
@@ -15,9 +15,9 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| BC Core Rulebook | 162 | Basic | 10m | S/–/– | — | 0 | 1 | 2 Full | Devastating (5), Hallucinogenic (3), Spray | 5 kg | Extremely Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| BC Core Rulebook | 162 | official | Basic | 10m | S/–/– | — | 0 | 1 | 2 Full | Devastating (5), Hallucinogenic (3), Spray | 5 kg | Extremely Rare |
 
 ## Description
 

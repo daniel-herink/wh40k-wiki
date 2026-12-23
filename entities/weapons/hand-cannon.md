@@ -3,7 +3,7 @@ title: "Hand Cannon"
 slug: hand-cannon
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1, rt, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -19,13 +19,13 @@ class: ["Pistol"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 131 | Pistol | 35m | S/–/– | 1d10+4 I | 2 | 5 | 2 Full | — | 3 kg | 65 | Average |
-| RT Core Rulebook | 119 | Pistol | 35m | S/–/– | 1d10+4 I | 2 | 5 | 2 Full | – | 3 kg | — | Average |
-| BC Core Rulebook | 155 | Pistol | 35m | S/–/– | 1d10+4 I | 2 | 5 | 2 Full | — | 3 kg | — | Scarce |
-| OW Core Rulebook | 175 | Pistol | 35m | S/–/– | 1d10+4 I | 2 | 5 | 2 Full | — | 3 kg | — | Scarce |
-| DH2 Core Rulebook | 154 | Pistol | 35m | S/–/– | 1d10+4 I | 2 | 5 | 2 Full | — | 3 kg | — | Scarce |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 131 | official | Pistol | 35m | S/–/– | 1d10+4 I | 2 | 5 | 2 Full | — | 3 kg | 65 | Average |
+| RT Core Rulebook | 119 | official | Pistol | 35m | S/–/– | 1d10+4 I | 2 | 5 | 2 Full | – | 3 kg | — | Average |
+| BC Core Rulebook | 155 | official | Pistol | 35m | S/–/– | 1d10+4 I | 2 | 5 | 2 Full | — | 3 kg | — | Scarce |
+| OW Core Rulebook | 175 | official | Pistol | 35m | S/–/– | 1d10+4 I | 2 | 5 | 2 Full | — | 3 kg | — | Scarce |
+| DH2 Core Rulebook | 154 | official | Pistol | 35m | S/–/– | 1d10+4 I | 2 | 5 | 2 Full | — | 3 kg | — | Scarce |
 
 ## Description
 

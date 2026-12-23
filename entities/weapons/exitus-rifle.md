@@ -3,7 +3,7 @@ title: "Exitus Rifle"
 slug: exitus-rifle
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -15,9 +15,9 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Ascension | 138 | Basic | 200m | S/–/– | 2d10+2 I | 9 | 10 | Full | Accurate | 9 kg | Near Unique |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Ascension | 138 | official | Basic | 200m | S/–/– | 2d10+2 I | 9 | 10 | Full | Accurate | 9 kg | Near Unique |
 
 ## Description
 

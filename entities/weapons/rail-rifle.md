@@ -3,7 +3,7 @@ title: "Rail Rifle"
 slug: rail-rifle
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [rt, dw]
 tags: [weapon, line-rt, line-dw, no-description]
 sources:
@@ -17,11 +17,11 @@ class: ["Basic", "Heavy"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT taucharacterguide | 29 | Basic | 150m | S/–/– | 3d10+2 I | 12 | 12 | Full | Felling, Proven (2) | 8 kg | Near Unique |
-| RT Twilight Crusade | 114 | Basic | 150m | S/–/– | 3d10+2 I | 12 | 12 | Full | Felling, Proven (2) | 8 kg | Near Unique |
-| DW markofthexenos | 11 | Heavy | 150m | S/–/– | 2d10+10 I | 9 | 16 | Full | Devastating (1), Overheats | — | — |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT taucharacterguide | 29 | official | Basic | 150m | S/–/– | 3d10+2 I | 12 | 12 | Full | Felling, Proven (2) | 8 kg | Near Unique |
+| RT Twilight Crusade | 114 | official | Basic | 150m | S/–/– | 3d10+2 I | 12 | 12 | Full | Felling, Proven (2) | 8 kg | Near Unique |
+| DW markofthexenos | 11 | official | Heavy | 150m | S/–/– | 2d10+10 I | 9 | 16 | Full | Devastating (1), Overheats | — | — |
 
 ## Description
 

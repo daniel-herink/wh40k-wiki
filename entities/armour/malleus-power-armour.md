@@ -3,7 +3,7 @@ title: "Malleus Power Armour"
 slug: malleus-power-armour
 type: armour
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [dh1]
 tags: [armour, line-dh1]
 sources:
@@ -14,9 +14,9 @@ sources:
 
 ## Stats by game line
 
-| Source | Page | Locations | AP | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|
-| DH1 Daemon Hunter | 72 | All | 9 | 180 kg | 25000 | Near Unique |
+| Source | Page | Authority | Locations | AP | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|
+| DH1 Daemon Hunter | 72 | official | All | 9 | 180 kg | 25000 | Near Unique |
 
 ## Description
 

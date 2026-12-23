@@ -3,7 +3,7 @@ title: "Astartes Combat Knife"
 slug: astartes-combat-knife
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dw, bc]
 tags: [weapon, line-dw, line-bc]
 sources:
@@ -18,11 +18,11 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability | Req | Renown |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW Core Rulebook | 155 | Melee | — | — | 1d10+2 R | 2 | — | — | – | 2 kg | — | 3††† | – |
-| DW finalsanction (as “Combat Knife”) | 20 | — | — | — | 1d10+2 | 2 | — | — | — | — | — | — | — |
-| BC Core Rulebook (as “Legion Combat Knife”) | 166 | Melee | — | — | 1d10 R | 2 | — | — | — | 2 kg | Very Rare | — | — |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DW Core Rulebook | 155 | official | Melee | — | — | 1d10+2 R | 2 | — | — | – | 2 kg | — | 3††† | – |
+| DW finalsanction (as “Combat Knife”) | 20 | official | — | — | — | 1d10+2 | 2 | — | — | — | — | — | — | — |
+| BC Core Rulebook (as “Legion Combat Knife”) | 166 | official | Melee | — | — | 1d10 R | 2 | — | — | — | 2 kg | Very Rare | — | — |
 
 ## Description
 

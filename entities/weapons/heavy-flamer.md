@@ -3,7 +3,7 @@ title: "Heavy Flamer"
 slug: heavy-flamer
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1, rt, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -32,13 +32,13 @@ aliases: ["Heavy Flamer (Locke)"]
 
 ## Heavy Flamer
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Blood of Martyrs | 115 | Heavy | 30m | S/—/— | 2d10+4 E | 4 | 10 | 2 Full | Flame | 45 kg | 1,000 | Rare |
-| DH1 The Inquisitor's Handbook | 178 | Heavy | 30m | S/–/– | 2d10+4 E | 4 | 10 | 2 Full | Flame | 45 kg | 1,000 | Rare |
-| BC Core Rulebook | 156 | Heavy | 30m | S/–/– | 1d10+8E | 5 | 10 | 2 Full | Flame, Spray | 20 kg | — | Rare |
-| OW Core Rulebook | 176 | Heavy | 30m | S/–/– | 1d10+5 E | 4 | 10 | 2 Full | Flame, Spray | 45 kg | — | Rare |
-| DH2 Core Rulebook | 153 | Heavy | 30m | S/–/– | 1d10+5 E | 4 | 10 | 2 Full | Flame, Spray | 45 kg | — | Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Blood of Martyrs | 115 | official | Heavy | 30m | S/—/— | 2d10+4 E | 4 | 10 | 2 Full | Flame | 45 kg | 1,000 | Rare |
+| DH1 The Inquisitor's Handbook | 178 | official | Heavy | 30m | S/–/– | 2d10+4 E | 4 | 10 | 2 Full | Flame | 45 kg | 1,000 | Rare |
+| BC Core Rulebook | 156 | official | Heavy | 30m | S/–/– | 1d10+8E | 5 | 10 | 2 Full | Flame, Spray | 20 kg | — | Rare |
+| OW Core Rulebook | 176 | official | Heavy | 30m | S/–/– | 1d10+5 E | 4 | 10 | 2 Full | Flame, Spray | 45 kg | — | Rare |
+| DH2 Core Rulebook | 153 | official | Heavy | 30m | S/–/– | 1d10+5 E | 4 | 10 | 2 Full | Flame, Spray | 45 kg | — | Rare |
 
 ### Description
 
@@ -66,6 +66,6 @@ _Source: DH2 Core Rulebook, p. 153_
 
 ## Heavy Flamer (Locke)
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Core Rulebook | 119 | Heavy | 30m | S/–/– | 2d10+4 E | 4 | 10 | 2 Full | Flame | 20 kg | Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT Core Rulebook | 119 | official | Heavy | 30m | S/–/– | 2d10+4 E | 4 | 10 | 2 Full | Flame | 20 kg | Rare |

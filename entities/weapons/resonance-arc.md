@@ -3,7 +3,7 @@ title: "Resonance Arc"
 slug: resonance-arc
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [dh2]
 tags: [weapon, line-dh2]
 sources:
@@ -15,9 +15,9 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH2 Enemies Without | 52 | Basic | 75m | S/–/– | 2d10+3 E | 3 | – | – | Shocking, Reliable | 20 kg | Extremely Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH2 Enemies Without | 52 | official | Basic | 75m | S/–/– | 2d10+3 E | 3 | – | – | Shocking, Reliable | 20 kg | Extremely Rare |
 
 ## Description
 

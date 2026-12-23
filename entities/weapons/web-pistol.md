@@ -3,7 +3,7 @@ title: "Web Pistol"
 slug: web-pistol
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1, rt, dh2]
 tags: [weapon, line-dh1, line-rt, line-dh2]
 sources:
@@ -17,11 +17,11 @@ class: ["Pistol"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 132 | Pistol | 30m | S/–/– | — | 0 | 1 | Full | Snare | 3.5 kg | 1,200 | Rare |
-| RT intothestorm | 121 | Pistol | 30m | S/–/– | — | 0 | 1 | Full | Snare | 3.5 kg | — | Rare |
-| DH2 Core Rulebook | 154 | Pistol | 30m | S/–/– | — | 0 | 1 | Full | Snare (0) | 3.5 kg | — | Very Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 132 | official | Pistol | 30m | S/–/– | — | 0 | 1 | Full | Snare | 3.5 kg | 1,200 | Rare |
+| RT intothestorm | 121 | official | Pistol | 30m | S/–/– | — | 0 | 1 | Full | Snare | 3.5 kg | — | Rare |
+| DH2 Core Rulebook | 154 | official | Pistol | 30m | S/–/– | — | 0 | 1 | Full | Snare (0) | 3.5 kg | — | Very Rare |
 
 ## Description
 

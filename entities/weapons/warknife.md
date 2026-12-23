@@ -3,7 +3,7 @@ title: "Warknife"
 slug: warknife
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [ow]
 tags: [weapon, line-ow]
 sources:
@@ -15,9 +15,9 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | Dam | Pen | Wt | Availability |
-|---|---|---|---|---|---|---|---|
-| OW Hammer of The Emperor | 120 | Melee | — | 1d5+3 R | 0 | 2 kg | Average |
+| Source | Page | Authority | Class | Range | Dam | Pen | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|
+| OW Hammer of The Emperor | 120 | official | Melee | — | 1d5+3 R | 0 | 2 kg | Average |
 
 ## Description
 

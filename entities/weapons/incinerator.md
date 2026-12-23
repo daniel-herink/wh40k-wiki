@@ -3,7 +3,7 @@ title: "Incinerator"
 slug: incinerator
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [rt, dh2]
 tags: [weapon, line-rt, line-dh2]
 sources:
@@ -16,10 +16,10 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT faithandcoin | 84 | Basic | 20m | S/–/– | 1d10+8 E | 4 | 6 | 2 Full | Cleansing Fire, Flame, Sanctified | 6 kg | Extremely Rare |
-| DH2 Enemies Beyond | 42 | Basic | 30m | S/–/– | 1d10+6 E | 6 | 10 | 2 Full | Daemonbane, Flame, Spray | 3 kg | Extremely Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT faithandcoin | 84 | official | Basic | 20m | S/–/– | 1d10+8 E | 4 | 6 | 2 Full | Cleansing Fire, Flame, Sanctified | 6 kg | Extremely Rare |
+| DH2 Enemies Beyond | 42 | official | Basic | 30m | S/–/– | 1d10+6 E | 6 | 10 | 2 Full | Daemonbane, Flame, Spray | 3 kg | Extremely Rare |
 
 ## Description
 

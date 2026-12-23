@@ -3,7 +3,7 @@ title: "Eviscerator"
 slug: eviscerator
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1, rt, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-ow, line-dh2]
 sources:
@@ -19,13 +19,13 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|
-| DH1 Blood of Martyrs | 117 | Melee | — | 1d10+10 R | 5 | Tearing, Special, Unwieldy | 12 kg | 750 | Scarce |
-| DH1 The Inquisitor's Handbook | 189 | Melee | — | 1d10+10 R | 5 | Tearing, Special, Unwieldy | 12 kg | 750 | Scarce |
-| RT faithandcoin | 90 | Melee | — | 2d10+3 R | 5 | Tearing, Unwieldy | 12 kg | — | Very Rare |
-| OW Core Rulebook | 186 | Melee | — | 2d10 R | 9 | Razor Sharp, Tearing, Unwieldy | 15 kg | — | Very Rare |
-| DH2 Core Rulebook | 160 | Melee | — | 2d10 R | 9 | Razor Sharp, Tearing, Unwieldy | 15 kg | — | Very Rare |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Blood of Martyrs | 117 | official | Melee | — | 1d10+10 R | 5 | Tearing, Special, Unwieldy | 12 kg | 750 | Scarce |
+| DH1 The Inquisitor's Handbook | 189 | official | Melee | — | 1d10+10 R | 5 | Tearing, Special, Unwieldy | 12 kg | 750 | Scarce |
+| RT faithandcoin | 90 | official | Melee | — | 2d10+3 R | 5 | Tearing, Unwieldy | 12 kg | — | Very Rare |
+| OW Core Rulebook | 186 | official | Melee | — | 2d10 R | 9 | Razor Sharp, Tearing, Unwieldy | 15 kg | — | Very Rare |
+| DH2 Core Rulebook | 160 | official | Melee | — | 2d10 R | 9 | Razor Sharp, Tearing, Unwieldy | 15 kg | — | Very Rare |
 
 ## Description
 

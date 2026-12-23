@@ -3,7 +3,7 @@ title: "Redemption of St. Sulech"
 slug: redemption-of-st-sulech
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -15,9 +15,9 @@ class: ["Heavy"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW ritesofbattle | 161 | Heavy | 160m | –/–/12 | 2d10+12 X | 6 | 60 | Full | Tearing | 68 kg | 40 | Famed |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DW ritesofbattle | 161 | official | Heavy | 160m | –/–/12 | 2d10+12 X | 6 | 60 | Full | Tearing | 68 kg | 40 | Famed |
 
 ## Description
 

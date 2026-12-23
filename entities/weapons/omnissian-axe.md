@@ -3,7 +3,7 @@ title: "Omnissian Axe"
 slug: omnissian-axe
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1, rt, dw, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-dw, line-ow, line-dh2]
 sources:
@@ -29,11 +29,11 @@ aliases: ["Omnisian Axe", "Omnissian Axe (Astartes-Pattern)", "Omnissian Axe (So
 
 ## Omnissian Axe
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook (as “Omnisian Axe”) | 136 | Melee | — | 2d10+5 E | 6 | Power Field, Unwieldy | 7 kg | — | — |
-| OW Core Rulebook | 186 | Melee | — | 1d10 +4 E | 6 | Power Field, Unbalanced | 8 kg | — | Extremely Rare |
-| DH2 Core Rulebook | 160 | Melee | — | 2d10+4 E | 6 | Power Field, Unbalanced | 8 kg | — | Extremely Rare |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook (as “Omnisian Axe”) | 136 | official | Melee | — | 2d10+5 E | 6 | Power Field, Unwieldy | 7 kg | — | — |
+| OW Core Rulebook | 186 | official | Melee | — | 1d10 +4 E | 6 | Power Field, Unbalanced | 8 kg | — | Extremely Rare |
+| DH2 Core Rulebook | 160 | official | Melee | — | 2d10+4 E | 6 | Power Field, Unbalanced | 8 kg | — | Extremely Rare |
 
 ### Description
 
@@ -61,9 +61,9 @@ _Source: DH2 Core Rulebook, p. 162_
 
 ## Omnissian Axe (Astartes-Pattern)
 
-| Source | Page | Class | Dam | Pen | Special | Wt | Req | Renown |
-|---|---|---|---|---|---|---|---|---|
-| DW Core Rulebook | 155 | Melee | 2d10+6 E | 6 | Power Field, Unbalanced | 14 kg | 30†† | Distinguished |
+| Source | Page | Authority | Class | Dam | Pen | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|
+| DW Core Rulebook | 155 | official | Melee | 2d10+6 E | 6 | Power Field, Unbalanced | 14 kg | 30†† | Distinguished |
 
 ### Description
 
@@ -77,9 +77,9 @@ _Source: DW Core Rulebook, p. 156 (described under “Omnissian Power Axe (Astar
 
 ## Omnissian Axe (Sollex)
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| RT Core Rulebook | 132 | Melee | — | 2d10+4 E | 6 | Power Field, Unbalanced | 8 kg | Extremely Rare |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| RT Core Rulebook | 132 | official | Melee | — | 2d10+4 E | 6 | Power Field, Unbalanced | 8 kg | Extremely Rare |
 
 ### Description
 

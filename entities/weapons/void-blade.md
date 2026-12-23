@@ -3,7 +3,7 @@ title: "Void Blade"
 slug: void-blade
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [bc]
 tags: [weapon, line-bc, no-description]
 sources:
@@ -15,9 +15,9 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| BC Tome of Fate | 122 | Melee | — | 1d10+11 R | 5 | Crippling (5), Felling (2) | 15 kg | Unique |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| BC Tome of Fate | 122 | official | Melee | — | 1d10+11 R | 5 | Crippling (5), Felling (2) | 15 kg | Unique |
 
 ## Description
 

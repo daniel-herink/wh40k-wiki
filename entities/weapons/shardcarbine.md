@@ -3,7 +3,7 @@ title: "Shardcarbine"
 slug: shardcarbine
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [rt, dh2]
 tags: [weapon, line-rt, line-dh2]
 sources:
@@ -16,10 +16,10 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT The Soul Reaver | 110 | Basic | 60m | S/3/5 | 1d10+2 R | 3 | 200 | 2 Full | Storm, Toxic | 3 kg | Scarce |
-| DH2 Enemies Without | 48 | Basic | 60m | S/3/5 | 1d10+2 R | 3 | 150 | 2 Full | Storm, Toxic (1) | 3 kg | Extremely Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT The Soul Reaver | 110 | official | Basic | 60m | S/3/5 | 1d10+2 R | 3 | 200 | 2 Full | Storm, Toxic | 3 kg | Scarce |
+| DH2 Enemies Without | 48 | official | Basic | 60m | S/3/5 | 1d10+2 R | 3 | 150 | 2 Full | Storm, Toxic (1) | 3 kg | Extremely Rare |
 
 ## Description
 

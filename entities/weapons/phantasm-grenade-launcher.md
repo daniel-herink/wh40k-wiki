@@ -3,7 +3,7 @@ title: "Phantasm Grenade Launcher"
 slug: phantasm-grenade-launcher
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -15,9 +15,9 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT The Soul Reaver | 111 | Basic | 30m | S/2/– | – | – | 6 | 6 Full | – | 4 kg | Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT The Soul Reaver | 111 | official | Basic | 30m | S/2/– | – | – | 6 | 6 Full | – | 4 kg | Rare |
 
 ## Description
 

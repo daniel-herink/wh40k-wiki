@@ -3,7 +3,7 @@ title: "Snapper Repeating Rifle"
 slug: snapper-repeating-rifle
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [dh2]
 tags: [weapon, line-dh2]
 sources:
@@ -15,9 +15,9 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH2 Dark Heresy Second Edtiion - Enemies Within | 44 | Basic | 50m | S/2/– | 1d10+3 I | 0 | 8 | 2 Full | Inaccurate, Overheats, Primitive (8), Unreliable | 45 kg | Very Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH2 Dark Heresy Second Edtiion - Enemies Within | 44 | official | Basic | 50m | S/2/– | 1d10+3 I | 0 | 8 | 2 Full | Inaccurate, Overheats, Primitive (8), Unreliable | 45 kg | Very Rare |
 
 ## Description
 

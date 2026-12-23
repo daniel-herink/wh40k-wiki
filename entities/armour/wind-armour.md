@@ -3,7 +3,7 @@ title: "Wind Armour"
 slug: wind-armour
 type: armour
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [dh1]
 tags: [armour, line-dh1]
 sources:
@@ -14,9 +14,9 @@ sources:
 
 ## Stats by game line
 
-| Source | Page | Locations | AP | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 152 | Head, Arms, Body, Legs | 3 | 18 kg | 2,200 | Rare |
+| Source | Page | Authority | Locations | AP | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 152 | official | Head, Arms, Body, Legs | 3 | 18 kg | 2,200 | Rare |
 
 ## Description
 

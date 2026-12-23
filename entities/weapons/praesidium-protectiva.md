@@ -3,7 +3,7 @@ title: "Praesidium Protectiva"
 slug: praesidium-protectiva
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [rt, dh2]
 tags: [weapon, line-rt, line-dh2]
 sources:
@@ -16,10 +16,10 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| RT faithandcoin | 90 | Melee | — | 1d10 E | 0 | Defensive, Power Field, Sanctified | 7 kg | Unique |
-| DH2 Dark Heresy Second Edtiion - Enemies Within | 47 | Melee | – | 1d10 I | 0 | Defensive | 14 kg | Very Rare |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| RT faithandcoin | 90 | official | Melee | — | 1d10 E | 0 | Defensive, Power Field, Sanctified | 7 kg | Unique |
+| DH2 Dark Heresy Second Edtiion - Enemies Within | 47 | official | Melee | – | 1d10 I | 0 | Defensive | 14 kg | Very Rare |
 
 ## Description
 

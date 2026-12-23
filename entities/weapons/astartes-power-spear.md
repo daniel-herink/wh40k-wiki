@@ -3,7 +3,7 @@ title: "Astartes Power Spear"
 slug: astartes-power-spear
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -15,9 +15,9 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Dam | Pen | Special | Wt | Req | Renown |
-|---|---|---|---|---|---|---|---|---|
-| DW ritesofbattle | 148 | Melee | 1d10+6 E | 7 | Power Field | 8 kg | 15 | Distinguished |
+| Source | Page | Authority | Class | Dam | Pen | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|
+| DW ritesofbattle | 148 | official | Melee | 1d10+6 E | 7 | Power Field | 8 kg | 15 | Distinguished |
 
 ## Description
 

@@ -3,7 +3,7 @@ title: "Kroot Hunting Rifle"
 slug: kroot-hunting-rifle
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [rt, dw]
 tags: [weapon, line-rt, line-dw]
 sources:
@@ -17,11 +17,11 @@ class: ["Basic", "\u2020"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT taucharacterguide | 29 | Basic | 150m | S/–/– | 1d10+5 E | 3 | 8 | Full | Accurate | 4 kg | Extremely Rare |
-| RT intothestorm | 147 | † | † | † | † | † | † | † | † | † | † |
-| DW markofthexenos | 11 | Basic | 150m | S/–/– | 1d10+5 E | 3 | 8 | Full | Accurate | — | — |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT taucharacterguide | 29 | official | Basic | 150m | S/–/– | 1d10+5 E | 3 | 8 | Full | Accurate | 4 kg | Extremely Rare |
+| RT intothestorm | 147 | official | † | † | † | † | † | † | † | † | † | † |
+| DW markofthexenos | 11 | official | Basic | 150m | S/–/– | 1d10+5 E | 3 | 8 | Full | Accurate | — | — |
 
 ## Description
 

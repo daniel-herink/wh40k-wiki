@@ -3,7 +3,7 @@ title: "Wychsuit"
 slug: wychsuit
 type: armour
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [rt]
 tags: [armour, line-rt]
 sources:
@@ -14,9 +14,9 @@ sources:
 
 ## Stats by game line
 
-| Source | Page | Locations | AP | Wt | Availability |
-|---|---|---|---|---|---|
-| RT The Soul Reaver | 116 | All | 2 | 0.5 kg | Common |
+| Source | Page | Authority | Locations | AP | Wt | Availability |
+|---|---|---|---|---|---|---|
+| RT The Soul Reaver | 116 | official | All | 2 | 0.5 kg | Common |
 
 ## Description
 

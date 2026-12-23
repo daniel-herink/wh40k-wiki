@@ -3,7 +3,7 @@ title: "Graviton Hammer"
 slug: graviton-hammer
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [dh2]
 tags: [weapon, line-dh2]
 sources:
@@ -15,9 +15,9 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH2 Enemies Without | 46 | Melee | – | – | 2d10+5 I | 7 | – | – | Concussive (3), Graviton | 8 kg | Near Unique |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH2 Enemies Without | 46 | official | Melee | – | – | 2d10+5 I | 7 | – | – | Concussive (3), Graviton | 8 kg | Near Unique |
 
 ## Description
 

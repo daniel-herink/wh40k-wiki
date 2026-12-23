@@ -3,7 +3,7 @@ title: "Laslock"
 slug: laslock
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1, ow, dh2]
 tags: [weapon, line-dh1, line-ow, line-dh2]
 sources:
@@ -17,11 +17,11 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 178 | Basic | 70m | S/–/– | 1d10+4 E | 0 | 1 | Full | Unreliable | 4 kg | 40 | Plentiful |
-| OW Core Rulebook | 175 | Basic | 70m | S/–/ | 1d10+4 E | 0 | 1 | Half | Unreliable | 4 kg | — | Plentiful |
-| DH2 Core Rulebook | 153 | Basic | 70m | S/–/ | 1d10+4 E | 0 | 1 | Half | Unreliable | 4 kg | — | Plentiful |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 178 | official | Basic | 70m | S/–/– | 1d10+4 E | 0 | 1 | Full | Unreliable | 4 kg | 40 | Plentiful |
+| OW Core Rulebook | 175 | official | Basic | 70m | S/–/ | 1d10+4 E | 0 | 1 | Half | Unreliable | 4 kg | — | Plentiful |
+| DH2 Core Rulebook | 153 | official | Basic | 70m | S/–/ | 1d10+4 E | 0 | 1 | Half | Unreliable | 4 kg | — | Plentiful |
 
 ## Description
 

@@ -3,7 +3,7 @@ title: "Spetum"
 slug: spetum
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -15,9 +15,9 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 100 | Melee | — | 1d10 R | 2 | Primitive, Unbalanced | 6 kg | 45 | Rare |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 100 | official | Melee | — | 1d10 R | 2 | Primitive, Unbalanced | 6 kg | 45 | Rare |
 
 ## Description
 

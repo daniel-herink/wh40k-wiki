@@ -3,7 +3,7 @@ title: "Iron Collar"
 slug: iron-collar
 type: armour
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [dh1]
 tags: [armour, line-dh1]
 sources:
@@ -14,9 +14,9 @@ sources:
 
 ## Stats by game line
 
-| Source | Page | Locations | AP | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|
-| DH1 Daemon Hunter | 72 | Head | 3 | 3 kg | 20 | Common |
+| Source | Page | Authority | Locations | AP | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|
+| DH1 Daemon Hunter | 72 | official | Head | 3 | 3 kg | 20 | Common |
 
 ## Description
 

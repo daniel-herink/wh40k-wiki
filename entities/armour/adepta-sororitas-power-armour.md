@@ -3,7 +3,7 @@ title: "Adepta Sororitas Power Armour"
 slug: adepta-sororitas-power-armour
 type: armour
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh2]
 tags: [armour, line-dh2]
 sources:
@@ -14,9 +14,9 @@ sources:
 
 ## Stats by game line
 
-| Source | Page | Locations | AP | Wt | Availability |
-|---|---|---|---|---|---|
-| DH2 Dark Heresy Second Edtiion - Enemies Within | 49 | All | 7 | 35 kg | Extremely Rare |
+| Source | Page | Authority | Locations | AP | Wt | Availability |
+|---|---|---|---|---|---|---|
+| DH2 Dark Heresy Second Edtiion - Enemies Within | 49 | official | All | 7 | 35 kg | Extremely Rare |
 
 ## Description
 

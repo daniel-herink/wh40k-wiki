@@ -3,7 +3,7 @@ title: "Pulse Pistol"
 slug: pulse-pistol
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [rt, dw, dh2]
 tags: [weapon, line-rt, line-dw, line-dh2]
 sources:
@@ -19,13 +19,13 @@ class: ["Pistol"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT taucharacterguide | 29 | Pistol | 40m | S/2/– | 2d10+2 E | 4 | 16 | Half | Gyro-Stabilised | 3 kg | Very Rare |
-| RT intothestorm | 121 | Pistol | 40m | S/2/– | 2d10+2 E | 4 | 16 | Half | Gyro-Stabilised | 3 kg | Very Rare |
-| RT Twilight Crusade | 114 | Pistol | 40m | S/2/– | 2d10+2 E | 4 | 16 | Half | Gyro-Stabilised | 3 kg | Very Rare |
-| DW Core Rulebook | 367 | Pistol | 30m | S/2/– | 2d10+2 E | 4 | 16 | Half | — | — | — |
-| DH2 Enemies Without | 51 | Pistol | 40m | S/2/– | 2d10+2 E | 4 | 16 | Half | — | 3 kg | Extremely Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT taucharacterguide | 29 | official | Pistol | 40m | S/2/– | 2d10+2 E | 4 | 16 | Half | Gyro-Stabilised | 3 kg | Very Rare |
+| RT intothestorm | 121 | official | Pistol | 40m | S/2/– | 2d10+2 E | 4 | 16 | Half | Gyro-Stabilised | 3 kg | Very Rare |
+| RT Twilight Crusade | 114 | official | Pistol | 40m | S/2/– | 2d10+2 E | 4 | 16 | Half | Gyro-Stabilised | 3 kg | Very Rare |
+| DW Core Rulebook | 367 | official | Pistol | 30m | S/2/– | 2d10+2 E | 4 | 16 | Half | — | — | — |
+| DH2 Enemies Without | 51 | official | Pistol | 40m | S/2/– | 2d10+2 E | 4 | 16 | Half | — | 3 kg | Extremely Rare |
 
 ## Description
 

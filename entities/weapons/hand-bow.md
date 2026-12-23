@@ -3,7 +3,7 @@ title: "Hand Bow"
 slug: hand-bow
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1, rt, ow]
 tags: [weapon, line-dh1, line-rt, line-ow]
 sources:
@@ -17,11 +17,11 @@ class: ["Pistol"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 132 | Pistol | 15m | S/–/– | 1d10 R | 0 | 1 | Full | Primitive | 1 kg | 200 | Rare |
-| RT Core Rulebook | 120 | Pistol | 15m | S/–/– | 1d10 R | 0 | 1 | Full | Primitive | 1 kg | — | Rare |
-| OW Core Rulebook | 176 | Pistol | 15m | S/–/– | 1d10 R | 0 | 1 | Full | Primitive (5) | 1 kg | — | Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 132 | official | Pistol | 15m | S/–/– | 1d10 R | 0 | 1 | Full | Primitive | 1 kg | 200 | Rare |
+| RT Core Rulebook | 120 | official | Pistol | 15m | S/–/– | 1d10 R | 0 | 1 | Full | Primitive | 1 kg | — | Rare |
+| OW Core Rulebook | 176 | official | Pistol | 15m | S/–/– | 1d10 R | 0 | 1 | Full | Primitive (5) | 1 kg | — | Rare |
 
 ## Description
 

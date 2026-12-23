@@ -3,7 +3,7 @@ title: "Splinter Cannon"
 slug: splinter-cannon
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [rt, dh2]
 tags: [weapon, line-rt, line-dh2]
 sources:
@@ -17,11 +17,11 @@ class: ["Heavy"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT hostileacquisitions | 54 | Heavy | 110m | –/–/10 | 1d10+5 R | 4 | 300 | 3 Full | Toxic | 10 kg | Near Unique |
-| RT The Soul Reaver | 110 | Heavy | 110m | –/–/10 | 1d10+5 R | 4 | 300 | 3 Full | Tearing, Toxic | 15 kg | Rare |
-| DH2 Enemies Without | 48 | Heavy | 110m | –/–/10 | 1d10+5 R | 4 | 300 | 3 Full | Tearing, Toxic (4) | 5 kg | Extremely Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT hostileacquisitions | 54 | official | Heavy | 110m | –/–/10 | 1d10+5 R | 4 | 300 | 3 Full | Toxic | 10 kg | Near Unique |
+| RT The Soul Reaver | 110 | official | Heavy | 110m | –/–/10 | 1d10+5 R | 4 | 300 | 3 Full | Tearing, Toxic | 15 kg | Rare |
+| DH2 Enemies Without | 48 | official | Heavy | 110m | –/–/10 | 1d10+5 R | 4 | 300 | 3 Full | Tearing, Toxic (4) | 5 kg | Extremely Rare |
 
 ## Description
 

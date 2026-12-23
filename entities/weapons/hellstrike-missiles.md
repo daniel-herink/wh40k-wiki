@@ -3,7 +3,7 @@ title: "Hellstrike Missiles"
 slug: hellstrike-missiles
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [ow]
 tags: [weapon, line-ow]
 sources:
@@ -15,9 +15,9 @@ class: ["Vehicle"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| OW Core Rulebook | 176 | Vehicle | 300m | S/–/– | 3d10+7 X | 7 | 1 | N/A | Blast (5) | 85 kg | Very Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| OW Core Rulebook | 176 | official | Vehicle | 300m | S/–/– | 3d10+7 X | 7 | 1 | N/A | Blast (5) | 85 kg | Very Rare |
 
 ## Description
 

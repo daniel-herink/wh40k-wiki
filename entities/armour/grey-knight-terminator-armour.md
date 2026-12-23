@@ -3,7 +3,7 @@ title: "Grey Knight Terminator Armour"
 slug: grey-knight-terminator-armour
 type: armour
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1]
 tags: [armour, line-dh1]
 sources:
@@ -14,9 +14,9 @@ sources:
 
 ## Stats by game line
 
-| Source | Page | Locations | AP | Wt | Min. Rank |
-|---|---|---|---|---|---|
-| DH1 Daemon Hunter | 135 | All | 14 | 400 kg | 3 |
+| Source | Page | Authority | Locations | AP | Wt | Min. Rank |
+|---|---|---|---|---|---|---|
+| DH1 Daemon Hunter | 135 | official | All | 14 | 400 kg | 3 |
 
 ## Description
 

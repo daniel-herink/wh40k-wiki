@@ -3,7 +3,7 @@ title: "Armour of the Remorseless Crusader (Sword Profile)"
 slug: armour-of-the-remorseless-crusader-sword-profile
 type: weapon
 created: 2026-12-21
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -15,9 +15,9 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW Core Rulebook | 168 | Melee | – | – | 1d10+8 R | 6 | – | N/A | Sanctified | 110 kg | 70 | Hero |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DW Core Rulebook | 168 | official | Melee | – | – | 1d10+8 R | 6 | – | N/A | Sanctified | 110 kg | 70 | Hero |
 
 ## Description
 

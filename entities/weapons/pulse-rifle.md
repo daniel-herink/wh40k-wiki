@@ -3,7 +3,7 @@ title: "Pulse Rifle"
 slug: pulse-rifle
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [rt, dw, dh2]
 tags: [weapon, line-rt, line-dw, line-dh2]
 sources:
@@ -19,13 +19,13 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT taucharacterguide | 29 | Basic | 150m | S/2/4 | 2d10+3 E | 4 | 36 | Half | Gyro-Stabilised | 8 kg | Very Rare |
-| RT intothestorm | 121 | Basic | 150m | S/2/4 | 2d10+3 E | 4 | 36 | Half | Gyro-Stabilised | 8 kg | Very Rare |
-| RT Twilight Crusade | 114 | Basic | 150m | S/2/4 | 2d10+3 E | 4 | 36 | Half | Gyro-Stabilised | 8 kg | Very Rare |
-| DW Core Rulebook | 367 | Basic | 150m | S/2/4 | 2d10+2 E | 4 | 36 | Half | Gyro-stabilised | — | — |
-| DH2 Enemies Without | 51 | Basic | 150m | S/2/4 | 2d10+3 E | 4 | 36 | Half | — | 8 kg | Extremely Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT taucharacterguide | 29 | official | Basic | 150m | S/2/4 | 2d10+3 E | 4 | 36 | Half | Gyro-Stabilised | 8 kg | Very Rare |
+| RT intothestorm | 121 | official | Basic | 150m | S/2/4 | 2d10+3 E | 4 | 36 | Half | Gyro-Stabilised | 8 kg | Very Rare |
+| RT Twilight Crusade | 114 | official | Basic | 150m | S/2/4 | 2d10+3 E | 4 | 36 | Half | Gyro-Stabilised | 8 kg | Very Rare |
+| DW Core Rulebook | 367 | official | Basic | 150m | S/2/4 | 2d10+2 E | 4 | 36 | Half | Gyro-stabilised | — | — |
+| DH2 Enemies Without | 51 | official | Basic | 150m | S/2/4 | 2d10+3 E | 4 | 36 | Half | — | 8 kg | Extremely Rare |
 
 ## Description
 

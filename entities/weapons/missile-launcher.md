@@ -3,7 +3,7 @@ title: "Missile Launcher"
 slug: missile-launcher
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -31,13 +31,13 @@ aliases: ["Astartes Missile Launcher (Soundstrike)", "Missile Launcher (Locke)",
 
 ## Missile Launcher
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability | Req | Renown |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 178 | Heavy | 250m | S/–/– | † | † | 1 | Full | † | 35 kg | 3,000 | Scarce | — | — |
-| DW Core Rulebook (as “Astartes Missile Launcher (Soundstrike)”) | 146 | Heavy | 250m | S/–/– | ††† | ††† | 8 | Full | ††† | 50 kg | — | — | 10 | – |
-| BC Core Rulebook | 156 | Heavy | 300m | S/–/– | † | † | 1 | Full | † | 35 kg | — | Rare | — | — |
-| OW Core Rulebook | 176 | Heavy | 300m | S/–/– | † | † | 1 | Full | † | 35 kg | — | Rare | — | — |
-| DH2 Core Rulebook | 153 | Heavy | 300m | S/–/– | † | † | 1 | Full | † | 35 kg | — | Rare | — | — |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 178 | official | Heavy | 250m | S/–/– | † | † | 1 | Full | † | 35 kg | 3,000 | Scarce | — | — |
+| DW Core Rulebook (as “Astartes Missile Launcher (Soundstrike)”) | 146 | official | Heavy | 250m | S/–/– | ††† | ††† | 8 | Full | ††† | 50 kg | — | — | 10 | – |
+| BC Core Rulebook | 156 | official | Heavy | 300m | S/–/– | † | † | 1 | Full | † | 35 kg | — | Rare | — | — |
+| OW Core Rulebook | 176 | official | Heavy | 300m | S/–/– | † | † | 1 | Full | † | 35 kg | — | Rare | — | — |
+| DH2 Core Rulebook | 153 | official | Heavy | 300m | S/–/– | † | † | 1 | Full | † | 35 kg | — | Rare | — | — |
 
 ### Description
 
@@ -80,9 +80,9 @@ _Source: DH2 Core Rulebook, p. 155_
 
 ## Missile Launcher (Locke)
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Core Rulebook | 120 | Heavy | 250m | S/–/– | † | † | 1 | Full | † | 12 kg | Scarce |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT Core Rulebook | 120 | official | Heavy | 250m | S/–/– | † | † | 1 | Full | † | 12 kg | Scarce |
 
 ### Description
 
@@ -96,9 +96,9 @@ _Source: RT Core Rulebook, p. 126 (described under “Missile Launcher”)_
 
 ## Missile Launcher (Retobi)
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Core Rulebook | 120 | Heavy | 200m | S/–/– | † | † | 5 | 2 Full | † | 35 kg | Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT Core Rulebook | 120 | official | Heavy | 200m | S/–/– | † | † | 5 | 2 Full | † | 35 kg | Rare |
 
 ### Description
 
@@ -110,9 +110,9 @@ Same text as [Missile Launcher (Locke)](#missile-launcher-locke).
 
 ## Missile Launcher (Samech Pattern)
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Wt |
-|---|---|---|---|---|---|---|---|---|---|
-| DW emperorprotects | 121 | Heavy | 250m | S/–/– | 3d10+10 X | 6 | 1 | Full | 40 kg |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Wt |
+|---|---|---|---|---|---|---|---|---|---|---|
+| DW emperorprotects | 121 | official | Heavy | 250m | S/–/– | 3d10+10 X | 6 | 1 | Full | 40 kg |
 
 ### Table notes
 

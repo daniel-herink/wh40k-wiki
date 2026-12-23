@@ -3,7 +3,7 @@ title: "Heavy Leathers"
 slug: heavy-leathers
 type: armour
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1, ow, dh2]
 tags: [armour, line-dh1, line-ow, line-dh2, no-description]
 sources:
@@ -16,11 +16,11 @@ sources:
 
 ## Stats by game line
 
-| Source | Page | Locations | AP | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 146 | Arms, Body, Legs | 2 | 7 kg | 100 | Common |
-| OW Core Rulebook | 196 | Arms, Body | 1 | 5 kg | — | Common |
-| DH2 Core Rulebook | 168 | Arms, Body | 1 | 5 kg | — | Common |
+| Source | Page | Authority | Locations | AP | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 146 | official | Arms, Body, Legs | 2 | 7 kg | 100 | Common |
+| OW Core Rulebook | 196 | official | Arms, Body | 1 | 5 kg | — | Common |
+| DH2 Core Rulebook | 168 | official | Arms, Body | 1 | 5 kg | — | Common |
 
 ## Description
 

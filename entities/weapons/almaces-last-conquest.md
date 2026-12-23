@@ -3,7 +3,7 @@ title: "Almace's Last Conquest"
 slug: almaces-last-conquest
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -15,9 +15,9 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|
-| RT faithandcoin | 104 | Melee | 2d10+5 R | 7 | Tearing, Unbalanced | 16 kg | Unique |
+| Source | Page | Authority | Class | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|
+| RT faithandcoin | 104 | official | Melee | 2d10+5 R | 7 | Tearing, Unbalanced | 16 kg | Unique |
 
 ## Description
 

@@ -3,7 +3,7 @@ title: "Death of Steel"
 slug: death-of-steel
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -15,9 +15,9 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW honourthechapter | 133 | Basic | 35m | S/–/– | 2d10+16 E | 14 | 6 | 2 Full | Blast (1), †† | 15 kg | 55 | Hero |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DW honourthechapter | 133 | official | Basic | 35m | S/–/– | 2d10+16 E | 14 | 6 | 2 Full | Blast (1), †† | 15 kg | 55 | Hero |
 
 ## Description
 

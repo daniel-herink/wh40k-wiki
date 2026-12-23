@@ -3,7 +3,7 @@ title: "Carapace Helm"
 slug: carapace-helm
 type: armour
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1, rt, bc, ow, dh2]
 tags: [armour, line-dh1, line-rt, line-bc, line-ow, line-dh2, no-description]
 sources:
@@ -18,13 +18,13 @@ sources:
 
 ## Stats by game line
 
-| Source | Page | Locations | AP | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 146 | Head | 4 | 2 kg | 250 | Rare |
-| RT Core Rulebook | 139 | Head | 4 | 2 kg | — | Rare |
-| BC Core Rulebook | 175 | Head | 4 | 2 kg | — | Rare |
-| OW Core Rulebook | 196 | Head | 4 | 2 kg | — | Rare |
-| DH2 Core Rulebook | 168 | Head | 4 | 2 kg | — | Rare |
+| Source | Page | Authority | Locations | AP | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 146 | official | Head | 4 | 2 kg | 250 | Rare |
+| RT Core Rulebook | 139 | official | Head | 4 | 2 kg | — | Rare |
+| BC Core Rulebook | 175 | official | Head | 4 | 2 kg | — | Rare |
+| OW Core Rulebook | 196 | official | Head | 4 | 2 kg | — | Rare |
+| DH2 Core Rulebook | 168 | official | Head | 4 | 2 kg | — | Rare |
 
 ## Description
 

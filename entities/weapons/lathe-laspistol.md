@@ -3,7 +3,7 @@ title: "Lathe-Laspistol"
 slug: lathe-laspistol
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1, ow]
 tags: [weapon, line-dh1, line-ow]
 sources:
@@ -16,10 +16,10 @@ class: ["Pistol"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Lathe Worlds | 61 | Pistol | 40m | S/2/– | 1d10+5 E | 2 | N/A | N/A | Tearing | 2 kg | 150 | Very Rare |
-| OW Shield of Humanity | 127 | Pistol | 40m | S/2/– | 1d10+6 E | 2 | N/A | N/A | Tearing | 2 kg | — | Very Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 The Lathe Worlds | 61 | official | Pistol | 40m | S/2/– | 1d10+5 E | 2 | N/A | N/A | Tearing | 2 kg | 150 | Very Rare |
+| OW Shield of Humanity | 127 | official | Pistol | 40m | S/2/– | 1d10+6 E | 2 | N/A | N/A | Tearing | 2 kg | — | Very Rare |
 
 ## Description
 

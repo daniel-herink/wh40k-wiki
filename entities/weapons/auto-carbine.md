@@ -3,7 +3,7 @@ title: "Auto-carbine"
 slug: auto-carbine
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -15,9 +15,9 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT hostileacquisitions | 50 | Basic | 35m | –/–/5 | 1d10+3 I | 0 | 20 | Full | Inaccurate | 3 kg | Scarce |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT hostileacquisitions | 50 | official | Basic | 35m | –/–/5 | 1d10+3 I | 0 | 20 | Full | Inaccurate | 3 kg | Scarce |
 
 ## Description
 

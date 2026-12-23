@@ -3,7 +3,7 @@ title: "Autogun"
 slug: autogun
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -35,14 +35,14 @@ aliases: ["Alcher Mark IV", "Alcher Mark IV Combat Autogun"]
 
 ## Autogun
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability | Req | Renown |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 131 | Basic | 90m | S/3/10 | 1d10+3 I | 0 | 30 | Full | — | 3.5 kg | 100 | Average | — | — |
-| RT Core Rulebook | 119 | Basic | 90m | S/3/10 | 1d10+3 I | 0 | 30 | 2 Full | – | 3.5 kg | — | Average | — | — |
-| DW Core Rulebook | 146 | Basic | 90m | S/3/10 | 1d10+3 I | 0 | 30 | 2 Full | – | 3.5 kg | — | — | N/A | – |
-| BC Core Rulebook | 155 | Basic | 100m | S/3/10 | 1d10+3 I | 0 | 30 | Full | — | 5 kg | — | Average | — | — |
-| OW Core Rulebook | 175 | Basic | 100m | S/3/10 | 1d10+3 I | 0 | 30 | Full | — | 5 kg | — | Average | — | — |
-| DH2 Core Rulebook | 154 | Basic | 100m | S/3/10 | 1d10+3 I | 0 | 30 | Full | — | 5 kg | — | Average | — | — |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 131 | official | Basic | 90m | S/3/10 | 1d10+3 I | 0 | 30 | Full | — | 3.5 kg | 100 | Average | — | — |
+| RT Core Rulebook | 119 | official | Basic | 90m | S/3/10 | 1d10+3 I | 0 | 30 | 2 Full | – | 3.5 kg | — | Average | — | — |
+| DW Core Rulebook | 146 | official | Basic | 90m | S/3/10 | 1d10+3 I | 0 | 30 | 2 Full | – | 3.5 kg | — | — | N/A | – |
+| BC Core Rulebook | 155 | official | Basic | 100m | S/3/10 | 1d10+3 I | 0 | 30 | Full | — | 5 kg | — | Average | — | — |
+| OW Core Rulebook | 175 | official | Basic | 100m | S/3/10 | 1d10+3 I | 0 | 30 | Full | — | 5 kg | — | Average | — | — |
+| DH2 Core Rulebook | 154 | official | Basic | 100m | S/3/10 | 1d10+3 I | 0 | 30 | Full | — | 5 kg | — | Average | — | — |
 
 ### Description
 
@@ -82,9 +82,9 @@ _Source: DH2 Core Rulebook, p. 156_
 
 ## Alcher Mark IV Combat Autogun
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook (as “Alcher Mark IV”) | 178 | Basic | 60m | S/–/10 | 1d10+3 I | 0 | 40 | Full | — | 3.5 kg | 95 | Average |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook (as “Alcher Mark IV”) | 178 | official | Basic | 60m | S/–/10 | 1d10+3 I | 0 | 40 | Full | — | 3.5 kg | 95 | Average |
 
 ### Description
 

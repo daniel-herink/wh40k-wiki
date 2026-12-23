@@ -3,7 +3,7 @@ title: "Xenaxian Bone-Charm"
 slug: xenaxian-bone-charm
 type: force-field
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dw]
 tags: [force-field, line-dw]
 sources:
@@ -14,9 +14,9 @@ sources:
 
 ## Stats by game line
 
-| Source | Page | Protection | Overload | Wt | Req | Renown |
-|---|---|---|---|---|---|---|
-| DW emperorschosen | 72 | 45 | 1-5 | 2 kg | 50 | Famed |
+| Source | Page | Authority | Protection | Overload | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|
+| DW emperorschosen | 72 | official | 45 | 1-5 | 2 kg | 50 | Famed |
 
 ## Description
 

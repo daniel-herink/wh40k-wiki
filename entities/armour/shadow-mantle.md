@@ -3,7 +3,7 @@ title: "Shadow Mantle"
 slug: shadow-mantle
 type: armour
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dw]
 tags: [armour, line-dw]
 sources:
@@ -14,9 +14,9 @@ sources:
 
 ## Stats by game line
 
-| Source | Page | Locations | AP | Wt | Req | Renown |
-|---|---|---|---|---|---|---|
-| DW honourthechapter | 136 | Body, Arms, Legs | 7 (Legs 5) | 30 kg | 40 | Famed |
+| Source | Page | Authority | Locations | AP | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|
+| DW honourthechapter | 136 | official | Body, Arms, Legs | 7 (Legs 5) | 30 kg | 40 | Famed |
 
 ## Description
 

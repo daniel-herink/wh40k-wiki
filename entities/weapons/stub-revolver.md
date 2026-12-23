@@ -3,7 +3,7 @@ title: "Stub Revolver"
 slug: stub-revolver
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1, rt, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -19,13 +19,13 @@ class: ["Pistol"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 131 | Pistol | 30m | S/–/– | 1d10+3 I | 0 | 6 | 2 Full | Reliable | 1 kg | 40 | Plentiful |
-| RT Core Rulebook | 119 | Pistol | 30m | S/–/– | 1d10+3 I | 0 | 6 | 2 Full | Reliable | 1 kg | — | Plentiful |
-| BC Core Rulebook | 155 | Pistol | 30m | S/–/– | 1d10+3 I | 0 | 6 | 2 Full | Reliable | 1.5 kg | — | Plentiful |
-| OW Core Rulebook | 175 | Pistol | 30m | S/–/– | 1d10+3 I | 0 | 6 | 2 Full | Reliable | 1.5 kg | — | Plentiful |
-| DH2 Core Rulebook | 154 | Pistol | 30m | S/–/– | 1d10+3 I | 0 | 6 | 2 Full | Reliable | 1.5 kg | — | Plentiful |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 131 | official | Pistol | 30m | S/–/– | 1d10+3 I | 0 | 6 | 2 Full | Reliable | 1 kg | 40 | Plentiful |
+| RT Core Rulebook | 119 | official | Pistol | 30m | S/–/– | 1d10+3 I | 0 | 6 | 2 Full | Reliable | 1 kg | — | Plentiful |
+| BC Core Rulebook | 155 | official | Pistol | 30m | S/–/– | 1d10+3 I | 0 | 6 | 2 Full | Reliable | 1.5 kg | — | Plentiful |
+| OW Core Rulebook | 175 | official | Pistol | 30m | S/–/– | 1d10+3 I | 0 | 6 | 2 Full | Reliable | 1.5 kg | — | Plentiful |
+| DH2 Core Rulebook | 154 | official | Pistol | 30m | S/–/– | 1d10+3 I | 0 | 6 | 2 Full | Reliable | 1.5 kg | — | Plentiful |
 
 ## Description
 

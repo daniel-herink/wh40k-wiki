@@ -3,7 +3,7 @@ title: "Ignatus-pattern Power Armour"
 slug: ignatus-pattern-power-armour
 type: armour
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [dh1]
 tags: [armour, line-dh1]
 sources:
@@ -14,9 +14,9 @@ sources:
 
 ## Stats by game line
 
-| Source | Page | Locations | AP | Wt | Availability |
-|---|---|---|---|---|---|
-| DH1 Ascension | 144 | All | 8 | 65 kg | Extremely Rare |
+| Source | Page | Authority | Locations | AP | Wt | Availability |
+|---|---|---|---|---|---|---|
+| DH1 Ascension | 144 | official | All | 8 | 65 kg | Extremely Rare |
 
 ## Description
 

@@ -3,7 +3,7 @@ title: "Reclamator Rifle"
 slug: reclamator-rifle
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -15,9 +15,9 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt |
-|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Lathe Worlds | 71 | Basic | 35m | S/–/– | 3d10 R | † | 18 | † | Special, Shocking, Toxic | 8 kg |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 The Lathe Worlds | 71 | official | Basic | 35m | S/–/– | 3d10 R | † | 18 | † | Special, Shocking, Toxic | 8 kg |
 
 ## Description
 

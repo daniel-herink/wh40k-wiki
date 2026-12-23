@@ -3,7 +3,7 @@ title: "Short Sword"
 slug: short-sword
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -15,9 +15,9 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 164 | Melee | — | 1d10–1 R | 0 | Primitive | 1.5 kg | 12 | Common |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 164 | official | Melee | — | 1d10–1 R | 0 | Primitive | 1.5 kg | 12 | Common |
 
 ## Description
 

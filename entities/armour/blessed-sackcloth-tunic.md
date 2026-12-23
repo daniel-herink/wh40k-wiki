@@ -3,7 +3,7 @@ title: "Blessed Sackcloth Tunic"
 slug: blessed-sackcloth-tunic
 type: armour
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [dh1]
 tags: [armour, line-dh1]
 sources:
@@ -14,9 +14,9 @@ sources:
 
 ## Stats by game line
 
-| Source | Page | Locations | AP | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|
-| DH1 Blood of Martyrs | 119 | Body | 2 | 4 kg | 500 | Rare |
+| Source | Page | Authority | Locations | AP | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|
+| DH1 Blood of Martyrs | 119 | official | Body | 2 | 4 kg | 500 | Rare |
 
 ## Description
 

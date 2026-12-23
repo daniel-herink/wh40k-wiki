@@ -3,7 +3,7 @@ title: "Bolas"
 slug: bolas
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1, rt, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-ow, line-dh2]
 sources:
@@ -18,12 +18,12 @@ class: ["Thrown"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 132 | Thrown | 10m | S/–/– | — | 0 | 1 | — | Primitive, Snare,Inaccurate | 1.5 kg | 10 | Average |
-| RT Core Rulebook | 120 | Thrown | 10m | S/–/– | — | 0 | 1 | — | Primitive, Snare, Inaccurate | 1.5 kg | — | Average |
-| OW Core Rulebook | 176 | Thrown | 10m | S/–/– | — | 0 | 1 | — | Primitive (1), Snare (1), Inaccurate | 1.5 kg | — | Average |
-| DH2 Core Rulebook | 153 | Thrown | 10m | S/–/– | — | 0 | 1 | — | Inaccurate, Snare (1) | 1.5 kg | — | Average |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 132 | official | Thrown | 10m | S/–/– | — | 0 | 1 | — | Primitive, Snare,Inaccurate | 1.5 kg | 10 | Average |
+| RT Core Rulebook | 120 | official | Thrown | 10m | S/–/– | — | 0 | 1 | — | Primitive, Snare, Inaccurate | 1.5 kg | — | Average |
+| OW Core Rulebook | 176 | official | Thrown | 10m | S/–/– | — | 0 | 1 | — | Primitive (1), Snare (1), Inaccurate | 1.5 kg | — | Average |
+| DH2 Core Rulebook | 153 | official | Thrown | 10m | S/–/– | — | 0 | 1 | — | Inaccurate, Snare (1) | 1.5 kg | — | Average |
 
 ## Description
 

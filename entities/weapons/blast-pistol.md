@@ -3,7 +3,7 @@ title: "Blast Pistol"
 slug: blast-pistol
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [rt]
 tags: [weapon, line-rt, no-description]
 sources:
@@ -15,9 +15,9 @@ class: ["Pistol"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT The Soul Reaver | 111 | Pistol | 20m | S/–/– | 2d10+5 X | 16 | 6 | 3 Full | Felling (1), Proven (2) | 2 kg | Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT The Soul Reaver | 111 | official | Pistol | 20m | S/–/– | 2d10+5 X | 16 | 6 | 3 Full | Felling (1), Proven (2) | 2 kg | Rare |
 
 ## Description
 

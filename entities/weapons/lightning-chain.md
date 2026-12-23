@@ -3,7 +3,7 @@ title: "Lightning Chain"
 slug: lightning-chain
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -15,9 +15,9 @@ class: ["Exotic"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 100 | Exotic | — | 1d10+1 I | 0 | Flexible, Primitive, Shocking | 4 kg | 100 | Very Rare |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 100 | official | Exotic | — | 1d10+1 I | 0 | Flexible, Primitive, Shocking | 4 kg | 100 | Very Rare |
 
 ## Description
 

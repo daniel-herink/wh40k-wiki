@@ -3,7 +3,7 @@ title: "Defiled Mantle of the Crusader"
 slug: defiled-mantle-of-the-crusader
 type: armour
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [dw]
 tags: [armour, line-dw]
 sources:
@@ -14,9 +14,9 @@ sources:
 
 ## Stats by game line
 
-| Source | Page | Locations | AP | Wt | Req | Renown |
-|---|---|---|---|---|---|---|
-| DW emperorschosen | 65 | All | 8/10 | 150 kg | 45 | Distinguished |
+| Source | Page | Authority | Locations | AP | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|
+| DW emperorschosen | 65 | official | All | 8/10 | 150 kg | 45 | Distinguished |
 
 ## Description
 

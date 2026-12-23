@@ -3,7 +3,7 @@ title: "Scipio's Regret"
 slug: scipios-regret
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -15,9 +15,9 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW honourthechapter | 135 | Melee | – | – | 1d10+5 R | 5 | – | – | Balanced, Razor Sharp, Tearing | 5 kg | 30 | Hero |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DW honourthechapter | 135 | official | Melee | – | – | 1d10+5 R | 5 | – | – | Balanced, Razor Sharp, Tearing | 5 kg | 30 | Hero |
 
 ## Description
 

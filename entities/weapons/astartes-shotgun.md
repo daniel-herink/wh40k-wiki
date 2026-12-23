@@ -3,7 +3,7 @@ title: "Astartes Shotgun"
 slug: astartes-shotgun
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dw, bc]
 tags: [weapon, line-dw, line-bc]
 sources:
@@ -17,10 +17,10 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability | Req | Renown |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW Core Rulebook | 146 | Basic | 30m | S/2/– | 2d10+3 I | 0 | 18 | Full | Reliable, Scatter | 10 kg | — | 5 | – |
-| BC Core Rulebook (as “Legion Shotgun”) | 155 | Basic | 30m | S/2/– | 1d10+6 I | 0 | 10 | 2 Full | Reliable, Scatter | 10 kg | Very Rare | — | — |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DW Core Rulebook | 146 | official | Basic | 30m | S/2/– | 2d10+3 I | 0 | 18 | Full | Reliable, Scatter | 10 kg | — | 5 | – |
+| BC Core Rulebook (as “Legion Shotgun”) | 155 | official | Basic | 30m | S/2/– | 1d10+6 I | 0 | 10 | 2 Full | Reliable, Scatter | 10 kg | Very Rare | — | — |
 
 ## Description
 

@@ -3,7 +3,7 @@ title: "Throwing Star/Knife"
 slug: throwing-star-knife
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -16,9 +16,9 @@ class: ["Thrown"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 140 | Thrown | 5m | 1d5 R | 0 | Primitive | 0.5 kg | 5 | Plentiful |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 140 | official | Thrown | 5m | 1d5 R | 0 | Primitive | 0.5 kg | 5 | Plentiful |
 
 ## Description
 

@@ -3,7 +3,7 @@ title: "Omnissian Rod"
 slug: omnissian-rod
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -15,9 +15,9 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Lathe Worlds | 65 | Melee | — | 1d10+10 E | 7 | Balanced, Flexible, Power Field | 9 kg | — | Adeptus Mechanicus Only |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 The Lathe Worlds | 65 | official | Melee | — | 1d10+10 E | 7 | Balanced, Flexible, Power Field | 9 kg | — | Adeptus Mechanicus Only |
 
 ## Description
 

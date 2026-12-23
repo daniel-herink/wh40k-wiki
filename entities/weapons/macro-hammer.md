@@ -3,7 +3,7 @@ title: "Macro Hammer"
 slug: macro-hammer
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -15,9 +15,9 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| RT intothestorm | 124 | Melee | — | 1d10+7 E | 10 | Power Field | 8 kg | Extremely Rare |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| RT intothestorm | 124 | official | Melee | — | 1d10+7 E | 10 | Power Field | 8 kg | Extremely Rare |
 
 ## Description
 

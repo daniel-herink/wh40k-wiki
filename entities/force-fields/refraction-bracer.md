@@ -3,7 +3,7 @@ title: "Refraction Bracer"
 slug: refraction-bracer
 type: force-field
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [dh1]
 tags: [force-field, line-dh1]
 sources:
@@ -14,9 +14,9 @@ sources:
 
 ## Stats by game line
 
-| Source | Page | Protection | Wt | Cost | Availability |
-|---|---|---|---|---|---|
-| DH1 Daemon Hunter | 73 | 30 | .3 kg | 5,000 | Rare |
+| Source | Page | Authority | Protection | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|
+| DH1 Daemon Hunter | 73 | official | 30 | .3 kg | 5,000 | Rare |
 
 ## Description
 

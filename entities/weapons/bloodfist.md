@@ -3,7 +3,7 @@ title: "Bloodfist"
 slug: bloodfist
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -15,9 +15,9 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Special |
-|---|---|---|---|---|---|---|---|---|
-| DW firstfounding | 43 | Melee | – | – | 2d10+10 E | 6 | – | Power Field, Tearing |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Special |
+|---|---|---|---|---|---|---|---|---|---|
+| DW firstfounding | 43 | official | Melee | – | – | 2d10+10 E | 6 | – | Power Field, Tearing |
 
 ## Description
 

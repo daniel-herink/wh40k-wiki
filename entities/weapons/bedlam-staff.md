@@ -3,7 +3,7 @@ title: "Bedlam Staff"
 slug: bedlam-staff
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [bc]
 tags: [weapon, line-bc]
 sources:
@@ -15,9 +15,9 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| BC Tome of Fate | 40 | Melee | — | 1d10+4 I | 4 | Balanced, Concussive (2), Flame, Proven (3) | 4 kg | Near Unique |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| BC Tome of Fate | 40 | official | Melee | — | 1d10+4 I | 4 | Balanced, Concussive (2), Flame, Proven (3) | 4 kg | Near Unique |
 
 ## Description
 

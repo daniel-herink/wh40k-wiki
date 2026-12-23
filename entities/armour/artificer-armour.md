@@ -3,7 +3,7 @@ title: "Artificer Armour"
 slug: artificer-armour
 type: armour
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [rt]
 tags: [armour, line-rt]
 sources:
@@ -14,9 +14,9 @@ sources:
 
 ## Stats by game line
 
-| Source | Page | Locations | AP | Wt | Availability |
-|---|---|---|---|---|---|
-| RT faithandcoin | 95 | All | 10 | 70 kg | Extremely Rare |
+| Source | Page | Authority | Locations | AP | Wt | Availability |
+|---|---|---|---|---|---|---|
+| RT faithandcoin | 95 | official | All | 10 | 70 kg | Extremely Rare |
 
 ## Description
 

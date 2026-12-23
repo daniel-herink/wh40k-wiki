@@ -3,7 +3,7 @@ title: "Firesprite Needler"
 slug: firesprite-needler
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [dh2]
 tags: [weapon, line-dh2]
 sources:
@@ -15,9 +15,9 @@ class: ["Pistol"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH2 Enemies Without | 46 | Pistol | 30m | –/4/8 | 1d10+2 R | 2 | 16 | 2 Full | Inaccurate, Toxic (2) | 1.5 kg | Extremely Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH2 Enemies Without | 46 | official | Pistol | 30m | –/4/8 | 1d10+2 R | 2 | 16 | 2 Full | Inaccurate, Toxic (2) | 1.5 kg | Extremely Rare |
 
 ## Description
 

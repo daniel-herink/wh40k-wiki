@@ -3,7 +3,7 @@ title: "Hydra Flamer Array"
 slug: hydra-flamer-array
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh2]
 tags: [weapon, line-dh2]
 sources:
@@ -15,9 +15,9 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH2 Dark Heresy Second Edtiion - Enemies Within | 44 | Basic | 8m | S/–/– | 1d10+4 E | 2 | 10 | 2 Full | Flame, Proven (3), Spray | 10 kg | Very Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH2 Dark Heresy Second Edtiion - Enemies Within | 44 | official | Basic | 8m | S/–/– | 1d10+4 E | 2 | 10 | 2 Full | Flame, Proven (3), Spray | 10 kg | Very Rare |
 
 ## Description
 

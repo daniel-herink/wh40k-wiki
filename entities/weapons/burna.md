@@ -3,7 +3,7 @@ title: "Burna"
 slug: burna
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [rt, dh2]
 tags: [weapon, line-rt, line-dh2]
 sources:
@@ -17,11 +17,11 @@ class: ["Basic", "Melee"]
 
 ## Stats by game line
 
-| Source | Page | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT intothestorm | 144 | — | Basic | 15m | S/–/– | 1d10+5 E | 3 | 8 | 2 Full | Inaccurate, Unreliable, Flame | 8 kg | Very Rare/ Scarce |
-| DH2 Enemies Without | 49 | Melee | Melee | – | – | 1d10+5 E | 5 | – | – | Power Field, Unwieldy | 8 kg | Very Rare |
-| DH2 Enemies Without | 49 | Ranged | Basic | 20m | S/–/– | 1d10+4 E | 2 | 6 | Full | Flame, Spray, Unreliable† | 8 kg | Very Rare |
+| Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT intothestorm | 144 | official | — | Basic | 15m | S/–/– | 1d10+5 E | 3 | 8 | 2 Full | Inaccurate, Unreliable, Flame | 8 kg | Very Rare/ Scarce |
+| DH2 Enemies Without | 49 | official | Melee | Melee | – | – | 1d10+5 E | 5 | – | – | Power Field, Unwieldy | 8 kg | Very Rare |
+| DH2 Enemies Without | 49 | official | Ranged | Basic | 20m | S/–/– | 1d10+4 E | 2 | 6 | Full | Flame, Spray, Unreliable† | 8 kg | Very Rare |
 
 ## Description
 

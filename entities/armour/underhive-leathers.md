@@ -3,7 +3,7 @@ title: "Underhive Leathers"
 slug: underhive-leathers
 type: armour
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [bc]
 tags: [armour, line-bc, no-description]
 sources:
@@ -14,9 +14,9 @@ sources:
 
 ## Stats by game line
 
-| Source | Page | Locations | AP | Wt | Availability |
-|---|---|---|---|---|---|
-| BC Core Rulebook | 175 | Arms, Body | 1 | 5 kg | Common |
+| Source | Page | Authority | Locations | AP | Wt | Availability |
+|---|---|---|---|---|---|---|
+| BC Core Rulebook | 175 | official | Arms, Body | 1 | 5 kg | Common |
 
 ## Description
 

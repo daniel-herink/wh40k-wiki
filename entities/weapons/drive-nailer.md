@@ -3,7 +3,7 @@ title: "Drive Nailer"
 slug: drive-nailer
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1]
 tags: [weapon, line-dh1, no-description]
 sources:
@@ -15,9 +15,9 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 121 | Basic | 5m | –/3/– | 1d10+1 R | 4 | 15 | 3 Full | Primitive | 7 kg | 50 | Common |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 121 | official | Basic | 5m | –/3/– | 1d10+1 R | 4 | 15 | 3 Full | Primitive | 7 kg | 50 | Common |
 
 ## Description
 

@@ -3,7 +3,7 @@ title: "Astartes Plasma Pistol"
 slug: astartes-plasma-pistol
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dw, bc]
 tags: [weapon, line-dw, line-bc]
 sources:
@@ -17,10 +17,10 @@ class: ["Pistol"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability | Req | Renown |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW Core Rulebook | 146 | Pistol | 30m | S/2/– | 1d10+8 E | 8 | 12 | 3 Full | Volatile | 6 kg | — | 25 | Respected |
-| BC Core Rulebook (as “Legion Plasma Pistol”) | 156 | Pistol | 30m | S/2/– | 1d10+10E | 8 | 12 | 3 Full | Maximal, Overheats | 4 kg | Very Rare | — | — |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DW Core Rulebook | 146 | official | Pistol | 30m | S/2/– | 1d10+8 E | 8 | 12 | 3 Full | Volatile | 6 kg | — | 25 | Respected |
+| BC Core Rulebook (as “Legion Plasma Pistol”) | 156 | official | Pistol | 30m | S/2/– | 1d10+10E | 8 | 12 | 3 Full | Maximal, Overheats | 4 kg | Very Rare | — | — |
 
 ## Description
 

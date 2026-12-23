@@ -3,7 +3,7 @@ title: "Ion Rifle"
 slug: ion-rifle
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -16,10 +16,10 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT taucharacterguide | 29 | Basic | 110m | S/2/4 | 2d10+5 E | 5 | 24 | Full | Overcharge (6) | 12 kg | Near Unique |
-| RT Twilight Crusade | 114 | Basic | 110m | S/2/4 | 2d10+5 E | 5 | 24 | Full | Overcharge (6) | 12 kg | Near Unique |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT taucharacterguide | 29 | official | Basic | 110m | S/2/4 | 2d10+5 E | 5 | 24 | Full | Overcharge (6) | 12 kg | Near Unique |
+| RT Twilight Crusade | 114 | official | Basic | 110m | S/2/4 | 2d10+5 E | 5 | 24 | Full | Overcharge (6) | 12 kg | Near Unique |
 
 ## Description
 

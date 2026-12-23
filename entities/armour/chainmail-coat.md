@@ -3,7 +3,7 @@ title: "Chainmail Coat"
 slug: chainmail-coat
 type: armour
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [bc]
 tags: [armour, line-bc, no-description]
 sources:
@@ -14,9 +14,9 @@ sources:
 
 ## Stats by game line
 
-| Source | Page | Locations | AP | Wt | Availability |
-|---|---|---|---|---|---|
-| BC Core Rulebook | 175 | Arms, Body, Legs | 3 | 28 kg | Average |
+| Source | Page | Authority | Locations | AP | Wt | Availability |
+|---|---|---|---|---|---|---|
+| BC Core Rulebook | 175 | official | Arms, Body, Legs | 3 | 28 kg | Average |
 
 ## Description
 

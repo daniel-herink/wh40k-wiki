@@ -3,28 +3,34 @@ title: "Singing Spear"
 slug: singing-spear
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
   - "rt/rt-the-navis-primer p124"
-class: ["Melee\u2020\u2020", "Thrown\u2020\u2020"]
+  - "rt/rt-eldar-character-guide p54"
+aliases: ["Singing Spear (Thrown)"]
+class: ["Melee", "Melee\u2020\u2020", "Thrown", "Thrown\u2020\u2020"]
 ---
 
 # Singing Spear
 
 ## Stats by game line
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| RT The Navis Primer | 124 | Melee†† | — | 1d10+5 R | 5 | Power Field, Witch-Edge | 3 kg | Near Unique |
-| RT The Navis Primer | 124 | Thrown†† | Psy Rating x 2m | 1d10+5 R | 5 | Power Field, Witch-Edge | 3 kg | Near Unique |
+| Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT The Navis Primer | 124 | official | — | Melee†† | — | — | 1d10+5 R | 5 | — | — | Power Field, Witch-Edge | 3 kg | Near Unique |
+| RT The Navis Primer | 124 | official | — | Thrown†† | Psy Rating x 2m | — | 1d10+5 R | 5 | — | — | Power Field, Witch-Edge | 3 kg | Near Unique |
+| RT Eldar Character Guide | 54 | fan | Thrown | Thrown | Psy Rating x2 | S/–/– | 1d10+5 R | 5 | — | — | Power Field, Witch Edge, Special | 3 kg | Near Unique |
+| RT Eldar Character Guide | 54 | fan | — | Melee | — | — | 1d10+5 R | 5 | — | — | Power Field, Witch Edge, Special | 3 kg | Near Unique |
 
 ## Description
 
 Singing spears are weapons that are related to the witchblades wielded by Farseers and Warlocks that take the form of a long spear, thus providing greater striking range and penetrating power. They are also known for their odd property of returning to the user’s hands when called. This quality is particularly useful for Farseers and Warlocks who hurl their spears in battle, and often catches foes flat-footed. Once per Round, as a Free Action, the weapon’s user may recall it to himself from anywhere within a number of metres equal to five times his Psy Rating, at which point it flies back to him and comes to rest gently in his hand (if he does not have a Psy Rating, he simply cannot perform this action). The weapon will automatically dislodge itself from any objects or individuals in which it is embedded. A creature that is actively attempting to hold on to the weapon must make a Very Hard (–30) Strength Test; if it succeeds, then it, too, is dragged back to the psyker along with the Singing Spear.
 
 _Source: RT The Navis Primer, p. 124_
+
+Same text in: RT Eldar Character Guide p. 50 (fan).
 
 ## Table notes
 

@@ -3,7 +3,7 @@ title: "Purgatus Crossbow"
 slug: purgatus-crossbow
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [dh1, dh2]
 tags: [weapon, line-dh1, line-dh2]
 sources:
@@ -16,10 +16,10 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Ascension | 138 | Basic | 50m | S/–/– | 1d10+5 I | 2 | 5 | 2 Full | Reliable, Sanctified | 6.5 kg | Very Rare |
-| DH2 Dark Heresy Second Edtiion - Enemies Within | 44 | Basic | 50m | S/–/– | 1d10+5 I | 0 | 5 | 2 Full | Reliable | 16 kg | Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Ascension | 138 | official | Basic | 50m | S/–/– | 1d10+5 I | 2 | 5 | 2 Full | Reliable, Sanctified | 6.5 kg | Very Rare |
+| DH2 Dark Heresy Second Edtiion - Enemies Within | 44 | official | Basic | 50m | S/–/– | 1d10+5 I | 0 | 5 | 2 Full | Reliable | 16 kg | Rare |
 
 ## Description
 

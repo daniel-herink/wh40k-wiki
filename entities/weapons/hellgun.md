@@ -3,7 +3,7 @@ title: "Hellgun"
 slug: hellgun
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1, rt, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-ow, line-dh2]
 sources:
@@ -28,12 +28,12 @@ aliases: ["D'laku Hellgun", "Hellgun (Lucius)", "Hot-shot Lasgun"]
 
 ## Hellgun
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Ascension | 138 | Basic | 50m | S/3/– | 1d10+4 E | 7 | 30 | 2 Full | — | 6 kg | — | Rare |
-| DH1 The Inquisitor's Handbook | 178 | Basic | 110m | S/3/– | 1d10+4 E | 3 | 40 | 3 Full | — | 6kg† | 180 | Rare |
-| OW Core Rulebook (as “Hot-shot Lasgun”) | 175 | Basic | 60m | S/3/– | 1d10+4 E | 7 | 30 | 2 Full | — | 6 kg | — | Rare |
-| DH2 Core Rulebook (as “Hot-shot Lasgun”) | 153 | Basic | 60m | S/3/– | 1d10+4 E | 7 | 30 | 2 Full | — | 6 kg | — | Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Ascension | 138 | official | Basic | 50m | S/3/– | 1d10+4 E | 7 | 30 | 2 Full | — | 6 kg | — | Rare |
+| DH1 The Inquisitor's Handbook | 178 | official | Basic | 110m | S/3/– | 1d10+4 E | 3 | 40 | 3 Full | — | 6kg† | 180 | Rare |
+| OW Core Rulebook (as “Hot-shot Lasgun”) | 175 | official | Basic | 60m | S/3/– | 1d10+4 E | 7 | 30 | 2 Full | — | 6 kg | — | Rare |
+| DH2 Core Rulebook (as “Hot-shot Lasgun”) | 153 | official | Basic | 60m | S/3/– | 1d10+4 E | 7 | 30 | 2 Full | — | 6 kg | — | Rare |
 
 ### Description
 
@@ -67,9 +67,9 @@ _Source: DH2 Core Rulebook, p. 155_
 
 ## Hellgun (Lucius)
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|
-| RT Core Rulebook | 119 | Basic | 110m | S/3/– | 1d10+4 E | 7 | 30 | 2 Full | 6 kg | Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT Core Rulebook | 119 | official | Basic | 110m | S/3/– | 1d10+4 E | 7 | 30 | 2 Full | 6 kg | Rare |
 
 ### Description
 
@@ -79,9 +79,9 @@ _Source: RT Core Rulebook, p. 120 (described under “Hellpistol & Hellgun (Luci
 
 ## D'laku Hellgun
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 135 | Basic | 100m | S/3/5 | 1d10+3 E | 4 | 40 | 2 Full | — | 10 kg | 500 | Scarce |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 135 | official | Basic | 100m | S/3/5 | 1d10+3 E | 4 | 40 | 2 Full | — | 10 kg | 500 | Scarce |
 
 ### Description
 

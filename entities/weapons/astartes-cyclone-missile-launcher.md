@@ -3,7 +3,7 @@ title: "Astartes Cyclone Missile Launcher"
 slug: astartes-cyclone-missile-launcher
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -15,9 +15,9 @@ class: ["Mounted"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW Core Rulebook | 146 | Mounted | 300m | S/2/– | ††† | ††† | 12 | 3 Full | ††† | 95 kg | 25 | Famed |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DW Core Rulebook | 146 | official | Mounted | 300m | S/2/– | ††† | ††† | 12 | 3 Full | ††† | 95 kg | 25 | Famed |
 
 ## Description
 

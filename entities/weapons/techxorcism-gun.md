@@ -3,7 +3,7 @@ title: "Techxorcism Gun"
 slug: techxorcism-gun
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -15,9 +15,9 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Req | Renown |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW ritesofbattle | 142 | Basic | 80m | S/3/– | 1d10+4 E | 4 | 30 | Full | Shocking, Special | 30 | Respected |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DW ritesofbattle | 142 | official | Basic | 80m | S/3/– | 1d10+4 E | 4 | 30 | Full | Shocking, Special | 30 | Respected |
 
 ## Description
 

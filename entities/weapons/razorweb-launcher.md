@@ -3,7 +3,7 @@ title: "Razorweb Launcher"
 slug: razorweb-launcher
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -15,9 +15,9 @@ class: ["Heavy"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT intothestorm | 121 | Heavy | 10m | S/–/– | 2d10+4 R | 5 | 1 | Full | Blast (1), Tearing | 3 kg | Extremely Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT intothestorm | 121 | official | Heavy | 10m | S/–/– | 2d10+4 R | 5 | 1 | Full | Blast (1), Tearing | 3 kg | Extremely Rare |
 
 ## Description
 

@@ -3,7 +3,7 @@ title: "Death's Hand"
 slug: deaths-hand
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [bc]
 tags: [weapon, line-bc]
 sources:
@@ -15,9 +15,9 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Special |
-|---|---|---|---|---|---|---|---|
-| BC Tome of Decay | 74 | Melee | – | – | 1d10+7 I | 0 | Decay (7) (see page 42) |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Special |
+|---|---|---|---|---|---|---|---|---|
+| BC Tome of Decay | 74 | official | Melee | – | – | 1d10+7 I | 0 | Decay (7) (see page 42) |
 
 ## Description
 

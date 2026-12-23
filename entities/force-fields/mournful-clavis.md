@@ -3,7 +3,7 @@ title: "Mournful Clavis"
 slug: mournful-clavis
 type: force-field
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dw]
 tags: [force-field, line-dw]
 sources:
@@ -14,9 +14,9 @@ sources:
 
 ## Stats by game line
 
-| Source | Page | Protection | Overload | Wt | Req | Renown |
-|---|---|---|---|---|---|---|
-| DW emperorschosen | 57 | 35 | 1 | 5 kg | 40 | Hero |
+| Source | Page | Authority | Protection | Overload | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|
+| DW emperorschosen | 57 | official | 35 | 1 | 5 kg | 40 | Hero |
 
 ## Description
 

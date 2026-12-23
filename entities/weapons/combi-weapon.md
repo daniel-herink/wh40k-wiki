@@ -3,7 +3,7 @@ title: "Combi-Weapon"
 slug: combi-weapon
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [bc]
 tags: [weapon, line-bc]
 sources:
@@ -15,9 +15,9 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| BC Tome of Blood | 38 | Basic | 100m | S/3/– | 1d10+5 X | 4 | 24 | Full | Tearing | 18 kg | Extremely Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| BC Tome of Blood | 38 | official | Basic | 100m | S/3/– | 1d10+5 X | 4 | 24 | Full | Tearing | 18 kg | Extremely Rare |
 
 ## Description
 

@@ -3,7 +3,7 @@ title: "Mask Bodyglove"
 slug: mask-bodyglove
 type: armour
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1]
 tags: [armour, line-dh1]
 sources:
@@ -14,9 +14,9 @@ sources:
 
 ## Stats by game line
 
-| Source | Page | Locations | AP | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|
-| DH1 The Radical's Handbook | 155 | Body, Arms, Legs | 2 | 6 kg | 650 | Rare |
+| Source | Page | Authority | Locations | AP | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|
+| DH1 The Radical's Handbook | 155 | official | Body, Arms, Legs | 2 | 6 kg | 650 | Rare |
 
 ## Description
 

@@ -3,7 +3,7 @@ title: "Arquebus"
 slug: arquebus
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh2]
 tags: [weapon, line-dh2]
 sources:
@@ -15,9 +15,9 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH2 Dark Heresy Second Edtiion - Enemies Within | 44 | Basic | 45m | S/–/– | 2d10 I | 2 | 1 | 2 Full | Concussive (1), Inaccurate, Unreliable | 8 kg | Common |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH2 Dark Heresy Second Edtiion - Enemies Within | 44 | official | Basic | 45m | S/–/– | 2d10 I | 2 | 1 | 2 Full | Concussive (1), Inaccurate, Unreliable | 8 kg | Common |
 
 ## Description
 

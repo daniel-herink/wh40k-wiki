@@ -3,7 +3,7 @@ title: "Hammer of Balthazar"
 slug: hammer-of-balthazar
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -15,9 +15,9 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Dam | Pen | Special | Wt | Req | Renown |
-|---|---|---|---|---|---|---|---|---|
-| DW emperorschosen | 35 | Melee | 2d10+7 E | 9 | Power field, Concussive, Unwieldy, Special | 19 kg | 65 | Hero |
+| Source | Page | Authority | Class | Dam | Pen | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|
+| DW emperorschosen | 35 | official | Melee | 2d10+7 E | 9 | Power field, Concussive, Unwieldy, Special | 19 kg | 65 | Hero |
 
 ## Description
 

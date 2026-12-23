@@ -3,7 +3,7 @@ title: "Blowgun"
 slug: blowgun
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [rt, ow]
 tags: [weapon, line-rt, line-ow]
 sources:
@@ -16,10 +16,10 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT faithandcoin | 84 | Basic | 20m | S/–/– | 1d5 R | 0 | 1 | Half | Accurate, Primitive, Toxic | 0.5 kg | Average |
-| OW Hammer of The Emperor | 114 | Basic | 10m | S/–/– | 1d5+2 I | 0 | 1 | Half | Toxic (0) | 0.5 kg | Common |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT faithandcoin | 84 | official | Basic | 20m | S/–/– | 1d5 R | 0 | 1 | Half | Accurate, Primitive, Toxic | 0.5 kg | Average |
+| OW Hammer of The Emperor | 114 | official | Basic | 10m | S/–/– | 1d5+2 I | 0 | 1 | Half | Toxic (0) | 0.5 kg | Common |
 
 ## Description
 

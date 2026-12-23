@@ -3,7 +3,7 @@ title: "Voltaic Staff"
 slug: voltaic-staff
 type: weapon
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -16,10 +16,10 @@ class: ["Basic", "Melee"]
 
 ## Stats by game line
 
-| Source | Page | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special |
-|---|---|---|---|---|---|---|---|---|---|---|
-| DW outerreach | 125 | Ranged | Basic | 30m | S/3/5 | 1d10+10 E | 0 | – | – | Haywire (1), Shocking |
-| DW outerreach | 125 | Melee | Melee | — | — | 1d10+5 E | 0 | — | — | Haywire (1), Shocking |
+| Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| DW outerreach | 125 | official | Ranged | Basic | 30m | S/3/5 | 1d10+10 E | 0 | – | – | Haywire (1), Shocking |
+| DW outerreach | 125 | official | Melee | Melee | — | — | 1d10+5 E | 0 | — | — | Haywire (1), Shocking |
 
 ## Description
 

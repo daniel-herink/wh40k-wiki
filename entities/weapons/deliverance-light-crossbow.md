@@ -3,7 +3,7 @@ title: "Deliverance Light Crossbow"
 slug: deliverance-light-crossbow
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [dh2]
 tags: [weapon, line-dh2]
 sources:
@@ -15,9 +15,9 @@ class: ["Pistol"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH2 Dark Heresy Second Edtiion - Enemies Within | 44 | Pistol | 15m | S/–/– | 1d10 R | 0 | 1 | Half | Primitive (7) | 1 kg | Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH2 Dark Heresy Second Edtiion - Enemies Within | 44 | official | Pistol | 15m | S/–/– | 1d10 R | 0 | 1 | Half | Primitive (7) | 1 kg | Rare |
 
 ## Description
 

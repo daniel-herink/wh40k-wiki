@@ -3,7 +3,7 @@ title: "Pestilent Flail"
 slug: pestilent-flail
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [bc]
 tags: [weapon, line-bc]
 sources:
@@ -15,9 +15,9 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| BC Tome of Decay | 44 | Melee | 5m | 2d10+6 E | 4 | Concussive (1), Flexible, Unwieldy | 6 kg | Extremely Rare |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| BC Tome of Decay | 44 | official | Melee | 5m | 2d10+6 E | 4 | Concussive (1), Flexible, Unwieldy | 6 kg | Extremely Rare |
 
 ## Description
 

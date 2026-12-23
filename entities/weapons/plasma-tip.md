@@ -3,7 +3,7 @@ title: "Plasma Tip"
 slug: plasma-tip
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [ow]
 tags: [weapon, line-ow]
 sources:
@@ -15,9 +15,9 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| OW Hammer of The Emperor | 121 | Melee | — | 3d10+3 E | 8 | Overheats, Unwieldy | 6 kg | Extremely Rare |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| OW Hammer of The Emperor | 121 | official | Melee | — | 3d10+3 E | 8 | Overheats, Unwieldy | 6 kg | Extremely Rare |
 
 ## Description
 

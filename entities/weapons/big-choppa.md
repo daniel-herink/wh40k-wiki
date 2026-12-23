@@ -3,7 +3,7 @@ title: "Big Choppa"
 slug: big-choppa
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [rt, dh2]
 tags: [weapon, line-rt, line-dh2]
 sources:
@@ -16,10 +16,10 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT intothestorm | 145 | Melee | - | — | 2d10 R | 2 | — | — | Tearing, Unbalanced | 10 kg | Rare/Average |
-| DH2 Enemies Without | 49 | Melee | – | – | 2d10 R | 2 | – | – | Tearing, Unbalanced | 10 kg | Extremely Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT intothestorm | 145 | official | Melee | - | — | 2d10 R | 2 | — | — | Tearing, Unbalanced | 10 kg | Rare/Average |
+| DH2 Enemies Without | 49 | official | Melee | – | – | 2d10 R | 2 | – | – | Tearing, Unbalanced | 10 kg | Extremely Rare |
 
 ## Description
 

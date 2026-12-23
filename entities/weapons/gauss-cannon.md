@@ -3,7 +3,7 @@ title: "Gauss Cannon"
 slug: gauss-cannon
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [bc]
 tags: [weapon, line-bc, no-description]
 sources:
@@ -15,9 +15,9 @@ class: ["Heavy"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| BC Tome of Fate | 122 | Heavy | 100m | S/4/6 | 1d10+12 E | 5 | — | — | Gauss† | 35 kg | Near Unique |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| BC Tome of Fate | 122 | official | Heavy | 100m | S/4/6 | 1d10+12 E | 5 | — | — | Gauss† | 35 kg | Near Unique |
 
 ## Description
 

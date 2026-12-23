@@ -3,7 +3,7 @@ title: "Weapon Upgrades"
 slug: gear/weapon-upgrades
 type: gear-category
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [gear, weapon-upgrades] 
 sources:
@@ -119,9 +119,9 @@ sources:
 
 ## Adamantine Hilt Guard
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| RT faithandcoin | 92 | 1 kg | Rare |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| RT faithandcoin | 92 | official | 1 kg | Rare |
 
 ### Description
 
@@ -131,9 +131,9 @@ _Source: RT faithandcoin, p. 92_
 
 ## Ammo Glutton
 
-| Source | Page | Can Upgrade |
-|---|---|---|
-| BC Core Rulebook | 172 | Any weapon |
+| Source | Page | Authority | Can Upgrade |
+|---|---|---|---|
+| BC Core Rulebook | 172 | official | Any weapon |
 
 ### Description
 
@@ -143,9 +143,9 @@ _Source: BC Core Rulebook, p. 172_
 
 ## Astartes Melee Attachment (Chain)
 
-| Source | Page | Wt | Req | Renown |
-|---|---|---|---|---|
-| DW Core Rulebook | 158 | +8 | 9 | – |
+| Source | Page | Authority | Wt | Req | Renown |
+|---|---|---|---|---|---|
+| DW Core Rulebook | 158 | official | +8 | 9 | – |
 
 ### Description
 
@@ -155,9 +155,9 @@ _Source: DW Core Rulebook, p. 157 (described under “Astartes Melee Attachment�
 
 ## Astartes Melee Attachment (Mono)
 
-| Source | Page | Wt | Req | Renown |
-|---|---|---|---|---|
-| DW Core Rulebook | 158 | +2 | 7 | – |
+| Source | Page | Authority | Wt | Req | Renown |
+|---|---|---|---|---|---|
+| DW Core Rulebook | 158 | official | +2 | 7 | – |
 
 ### Description
 
@@ -167,10 +167,10 @@ _Source: DW Core Rulebook, p. 157 (described under “Astartes Melee Attachment�
 
 ## Auxiliary Grenade Launcher
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| OW Core Rulebook | 189 | +2.5kg | Rare |
-| DH2 Core Rulebook | 165 | +2.5kg | Rare |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| OW Core Rulebook | 189 | official | +2.5kg | Rare |
+| DH2 Core Rulebook | 165 | official | +2.5kg | Rare |
 
 ### Description
 
@@ -186,9 +186,9 @@ _Source: DH2 Core Rulebook, p. 163_
 
 ## Auxiliary Shotgun
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| OW Hammer of The Emperor | 122 | +2.0 kg | Scarce |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| OW Hammer of The Emperor | 122 | official | +2.0 kg | Scarce |
 
 ### Description
 
@@ -198,9 +198,9 @@ _Source: OW Hammer of The Emperor, p. 122_
 
 ## Backpack Ammo Supply
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| DH2 Core Rulebook | 165 | +15kg | Scarce |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| DH2 Core Rulebook | 165 | official | +15kg | Scarce |
 
 ### Description
 
@@ -210,9 +210,9 @@ _Source: DH2 Core Rulebook, p. 163_
 
 ## Belt Feed
 
-| Source | Page | Can Upgrade |
-|---|---|---|
-| BC Core Rulebook | 170 | Any Bolt or Solid Projectile weapon |
+| Source | Page | Authority | Can Upgrade |
+|---|---|---|---|
+| BC Core Rulebook | 170 | official | Any Bolt or Solid Projectile weapon |
 
 ### Description
 
@@ -222,9 +222,9 @@ _Source: BC Core Rulebook, p. 170_
 
 ## Blessed Edge
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| RT faithandcoin | 92 | — | Very Rare |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| RT faithandcoin | 92 | official | — | Very Rare |
 
 ### Description
 
@@ -234,9 +234,9 @@ _Source: RT faithandcoin, p. 92_
 
 ## Calamity Vent
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| RT intothestorm | 128 | .5 kg | Very Rare |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| RT intothestorm | 128 | official | .5 kg | Very Rare |
 
 ### Description
 
@@ -246,9 +246,9 @@ _Source: RT intothestorm, p. 128_
 
 ## Censer Attachment
 
-| Source | Page | Can Upgrade |
-|---|---|---|
-| BC Core Rulebook | 170 | Any Two-handed Melee weapon |
+| Source | Page | Authority | Can Upgrade |
+|---|---|---|---|
+| BC Core Rulebook | 170 | official | Any Two-handed Melee weapon |
 
 ### Description
 
@@ -258,9 +258,9 @@ _Source: BC Core Rulebook, p. 170_
 
 ## Chain Attachment
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| OW Hammer of The Emperor | 122 | +3 kg | Scarce |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| OW Hammer of The Emperor | 122 | official | +3 kg | Scarce |
 
 ### Description
 
@@ -270,12 +270,12 @@ _Source: OW Hammer of The Emperor, p. 122_
 
 ## Compact
 
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 142 | ×1/2 | 50 | Average |
-| RT Core Rulebook | 134 | x1/2 | — | Average |
-| OW Core Rulebook | 189 | x1/2 | — | Average |
-| DH2 Core Rulebook | 165 | x1/2 | — | Average |
+| Source | Page | Authority | Wt | Cost | Availability |
+|---|---|---|---|---|---|
+| DH1 Core Rulebook | 142 | official | ×1/2 | 50 | Average |
+| RT Core Rulebook | 134 | official | x1/2 | — | Average |
+| OW Core Rulebook | 189 | official | x1/2 | — | Average |
+| DH2 Core Rulebook | 165 | official | x1/2 | — | Average |
 
 ### Description
 
@@ -303,9 +303,9 @@ _Source: DH2 Core Rulebook, p. 163_
 
 ## Consecrated Filter Canister
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| RT faithandcoin | 92 | 1 kg | Rare |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| RT faithandcoin | 92 | official | 1 kg | Rare |
 
 ### Description
 
@@ -315,9 +315,9 @@ _Source: RT faithandcoin, p. 92_
 
 ## Counterfeit Xenos Weapon
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| RT hostileacquisitions | 58 | +0 | Special |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| RT hostileacquisitions | 58 | official | +0 | Special |
 
 ### Description
 
@@ -327,9 +327,9 @@ _Source: RT hostileacquisitions, p. 58_
 
 ## Cursed Metal
 
-| Source | Page | Can Upgrade |
-|---|---|---|
-| BC Core Rulebook | 172 | Any weapon |
+| Source | Page | Authority | Can Upgrade |
+|---|---|---|---|
+| BC Core Rulebook | 172 | official | Any weapon |
 
 ### Description
 
@@ -339,9 +339,9 @@ _Source: BC Core Rulebook, p. 172_
 
 ## Custom Grip
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| DH2 Core Rulebook | 165 | — | Rare |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| DH2 Core Rulebook | 165 | official | — | Rare |
 
 ### Description
 
@@ -351,9 +351,9 @@ _Source: DH2 Core Rulebook, p. 163_
 
 ## Deactivated Safety Features
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| DH2 Core Rulebook | 165 | — | Rare |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| DH2 Core Rulebook | 165 | official | — | Rare |
 
 ### Description
 
@@ -363,9 +363,9 @@ _Source: DH2 Core Rulebook, p. 163_
 
 ## Deathwatch Suspensor
 
-| Source | Page | Wt | Req | Renown |
-|---|---|---|---|---|
-| DW Core Rulebook | 158 | x1/2 | 25 | Respected |
+| Source | Page | Authority | Wt | Req | Renown |
+|---|---|---|---|---|---|
+| DW Core Rulebook | 158 | official | x1/2 | 25 | Respected |
 
 ### Description
 
@@ -375,9 +375,9 @@ _Source: DW Core Rulebook, p. 157_
 
 ## Dipole Mag-lock
 
-| Source | Page | Wt | Req | Renown |
-|---|---|---|---|---|
-| DW Core Rulebook | 158 | – | 5 | – |
+| Source | Page | Authority | Wt | Req | Renown |
+|---|---|---|---|---|---|
+| DW Core Rulebook | 158 | official | – | 5 | – |
 
 ### Description
 
@@ -387,9 +387,9 @@ _Source: DW Core Rulebook, p. 158_
 
 ## Discharge Pack
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| RT faithandcoin | 92 | 1 kg | Scarce |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| RT faithandcoin | 92 | official | 1 kg | Scarce |
 
 ### Description
 
@@ -399,9 +399,9 @@ _Source: RT faithandcoin, p. 93_
 
 ## Duellist's Grip
 
-| Source | Page | Can Upgrade |
-|---|---|---|
-| BC Core Rulebook | 170 | Any Balanced Melee weapon |
+| Source | Page | Authority | Can Upgrade |
+|---|---|---|---|
+| BC Core Rulebook | 170 | official | Any Balanced Melee weapon |
 
 ### Description
 
@@ -411,9 +411,9 @@ _Source: BC Core Rulebook, p. 170_
 
 ## Duplus Ammo Clips
 
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 180 | — | 10 | Scarce |
+| Source | Page | Authority | Wt | Cost | Availability |
+|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 180 | official | — | 10 | Scarce |
 
 ### Description
 
@@ -423,11 +423,11 @@ _Source: DH1 The Inquisitor's Handbook, p. 179 (described under “Duplus Ammo C
 
 ## Extended Magazine
 
-| Source | Page | Can Upgrade | Wt | Availability |
-|---|---|---|---|---|
-| BC Core Rulebook | 170 | Any Pistol or Basic weapon | — | — |
-| OW Hammer of The Emperor | 122 | — | +3 kg | Scarce |
-| DH2 Core Rulebook (as “Expanded Magazine”) | 165 | — | +1kg | Scarce |
+| Source | Page | Authority | Can Upgrade | Wt | Availability |
+|---|---|---|---|---|---|
+| BC Core Rulebook | 170 | official | Any Pistol or Basic weapon | — | — |
+| OW Hammer of The Emperor | 122 | official | — | +3 kg | Scarce |
+| DH2 Core Rulebook (as “Expanded Magazine”) | 165 | official | — | +1kg | Scarce |
 
 ### Description
 
@@ -449,11 +449,11 @@ _Source: DH2 Core Rulebook, p. 164_
 
 ## Exterminator
 
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 142 | +1 kg | 35 | Common |
-| OW Core Rulebook | 189 | +1kg | — | Common |
-| DH2 Core Rulebook | 165 | +1kg | — | Common |
+| Source | Page | Authority | Wt | Cost | Availability |
+|---|---|---|---|---|---|
+| DH1 Core Rulebook | 142 | official | +1 kg | 35 | Common |
+| OW Core Rulebook | 189 | official | +1kg | — | Common |
+| DH2 Core Rulebook | 165 | official | +1kg | — | Common |
 
 ### Description
 
@@ -471,9 +471,9 @@ _Source: DH2 Core Rulebook, p. 164_
 
 ## Exterminator Cartridge
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| RT intothestorm | 128 | 1 kg | Common |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| RT intothestorm | 128 | official | 1 kg | Common |
 
 ### Description
 
@@ -483,10 +483,10 @@ _Source: RT intothestorm, p. 128_
 
 ## Extra Grip
 
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 142 | ×1/3 | 25 | Plentiful |
-| OW Core Rulebook | 189 | x1/3 | — | Common |
+| Source | Page | Authority | Wt | Cost | Availability |
+|---|---|---|---|---|---|
+| DH1 Core Rulebook | 142 | official | ×1/3 | 25 | Plentiful |
+| OW Core Rulebook | 189 | official | x1/3 | — | Common |
 
 ### Description
 
@@ -498,9 +498,9 @@ Same text in: OW Core Rulebook p. 189.
 
 ## Feral Manufacture
 
-| Source | Page | Can Upgrade |
-|---|---|---|
-| BC Core Rulebook | 172 | Any ranged weapon |
+| Source | Page | Authority | Can Upgrade |
+|---|---|---|---|
+| BC Core Rulebook | 172 | official | Any ranged weapon |
 
 ### Description
 
@@ -510,9 +510,9 @@ _Source: BC Core Rulebook, p. 172_
 
 ## Fiendish Recoil
 
-| Source | Page | Can Upgrade |
-|---|---|---|
-| BC Core Rulebook | 172 | Any weapon with a Full Auto rate of fire |
+| Source | Page | Authority | Can Upgrade |
+|---|---|---|---|
+| BC Core Rulebook | 172 | official | Any weapon with a Full Auto rate of fire |
 
 ### Description
 
@@ -522,13 +522,13 @@ _Source: BC Core Rulebook, p. 172_
 
 ## Fire Selector
 
-| Source | Page | Can Upgrade | Wt | Cost | Availability | Req | Renown |
-|---|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 142 | — | +0.5 kg | 25 | Scarce | — | — |
-| RT Core Rulebook | 134 | — | +1 kg | — | Scarce | — | — |
-| DW Core Rulebook | 158 | — | +1 | — | — | 2 | – |
-| BC Core Rulebook | 170 | Any Weapon with a clip size of 2+ and the ability to take multiple ammo types | — | — | — | — | — |
-| DH2 Core Rulebook | 165 | — | +1kg | — | Rare | — | — |
+| Source | Page | Authority | Can Upgrade | Wt | Cost | Availability | Req | Renown |
+|---|---|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 142 | official | — | +0.5 kg | 25 | Scarce | — | — |
+| RT Core Rulebook | 134 | official | — | +1 kg | — | Scarce | — | — |
+| DW Core Rulebook | 158 | official | — | +1 | — | — | 2 | – |
+| BC Core Rulebook | 170 | official | Any Weapon with a clip size of 2+ and the ability to take multiple ammo types | — | — | — | — | — |
+| DH2 Core Rulebook | 165 | official | — | +1kg | — | Rare | — | — |
 
 ### Description
 
@@ -558,9 +558,9 @@ _Source: DH2 Core Rulebook, p. 164_
 
 ## Fluid Action
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| DH2 Core Rulebook | 165 | — | Rare |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| DH2 Core Rulebook | 165 | official | — | Rare |
 
 ### Description
 
@@ -570,13 +570,13 @@ _Source: DH2 Core Rulebook, p. 164_
 
 ## Forearm Weapon Mounting
 
-| Source | Page | Wt | Cost | Availability | Req | Renown |
-|---|---|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 180 | +1kg | 300 | Scarce | — | — |
-| RT Core Rulebook | 134 | +1 kg | — | Scarce | — | — |
-| DW Core Rulebook (as “Arm Weapon Mounting”) | 158 | +1.5 | — | — | 10 | Distinguished |
-| OW Core Rulebook | 189 | +1kg | — | Scarce | — | — |
-| DH2 Core Rulebook | 165 | +1kg | — | Scarce | — | — |
+| Source | Page | Authority | Wt | Cost | Availability | Req | Renown |
+|---|---|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 180 | official | +1kg | 300 | Scarce | — | — |
+| RT Core Rulebook | 134 | official | +1 kg | — | Scarce | — | — |
+| DW Core Rulebook (as “Arm Weapon Mounting”) | 158 | official | +1.5 | — | — | 10 | Distinguished |
+| OW Core Rulebook | 189 | official | +1kg | — | Scarce | — | — |
+| DH2 Core Rulebook | 165 | official | +1kg | — | Scarce | — | — |
 
 ### Description
 
@@ -610,9 +610,9 @@ _Source: DH2 Core Rulebook, p. 164_
 
 ## Grapnel Mounting
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| OW Hammer of The Emperor | 122 | +2 kg | Scarce |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| OW Hammer of The Emperor | 122 | official | +2 kg | Scarce |
 
 ### Description
 
@@ -622,9 +622,9 @@ _Source: OW Hammer of The Emperor, p. 122_
 
 ## Gun Carriage
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| OW Hammer of The Emperor | 122 | +25 kg | Common |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| OW Hammer of The Emperor | 122 | official | +25 kg | Common |
 
 ### Description
 
@@ -634,9 +634,9 @@ _Source: OW Hammer of The Emperor, p. 122_
 
 ## Gun Shield
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| OW Hammer of The Emperor | 122 | +15 kg | Common |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| OW Hammer of The Emperor | 122 | official | +15 kg | Common |
 
 ### Description
 
@@ -646,9 +646,9 @@ _Source: OW Hammer of The Emperor, p. 122_
 
 ## Hellgun Capacitor
 
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 180 | — | 50/full clip | Rare |
+| Source | Page | Authority | Wt | Cost | Availability |
+|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 180 | official | — | 50/full clip | Rare |
 
 ### Description
 
@@ -656,9 +656,9 @@ _No description in source._
 
 ## Homemade Rounds
 
-| Source | Page | Can Upgrade |
-|---|---|---|
-| BC Core Rulebook | 172 | Any Bolt or Solid Projectile weapon |
+| Source | Page | Authority | Can Upgrade |
+|---|---|---|---|
+| BC Core Rulebook | 172 | official | Any Bolt or Solid Projectile weapon |
 
 ### Description
 
@@ -668,9 +668,9 @@ _Source: BC Core Rulebook, p. 172_
 
 ## Loyalty Spirit (Arcane)
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| RT hostileacquisitions | 58 | +0 | Unique |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| RT hostileacquisitions | 58 | official | +0 | Unique |
 
 ### Description
 
@@ -680,9 +680,9 @@ _Source: RT hostileacquisitions, p. 58 (described under “Loyalty Spirit”)_
 
 ## Loyalty Spirit (Dermprint)
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| RT hostileacquisitions | 58 | +0 | Rare |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| RT hostileacquisitions | 58 | official | +0 | Rare |
 
 ### Description
 
@@ -692,9 +692,9 @@ _Source: RT hostileacquisitions, p. 58 (described under “Loyalty Spirit”)_
 
 ## Loyalty Spirit (Genelock)
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| RT hostileacquisitions | 58 | +0 | Extremely Rare |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| RT hostileacquisitions | 58 | official | +0 | Extremely Rare |
 
 ### Description
 
@@ -704,9 +704,9 @@ _Source: RT hostileacquisitions, p. 58 (described under “Loyalty Spirit”)_
 
 ## Loyalty Spirit (Vox)
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| RT hostileacquisitions | 58 | +0 | Scarce |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| RT hostileacquisitions | 58 | official | +0 | Scarce |
 
 ### Description
 
@@ -716,9 +716,9 @@ _Source: RT hostileacquisitions, p. 58 (described under “Loyalty Spirit”)_
 
 ## Mag-lock Holster/Scabbard
 
-| Source | Page | Can Upgrade |
-|---|---|---|
-| BC Core Rulebook | 170 | Any Pistol, Basic, Thrown, or Melee weapon |
+| Source | Page | Authority | Can Upgrade |
+|---|---|---|---|
+| BC Core Rulebook | 170 | official | Any Pistol, Basic, Thrown, or Melee weapon |
 
 ### Description
 
@@ -728,9 +728,9 @@ _Source: BC Core Rulebook, p. 170_
 
 ## Maglev Impeller
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| RT hostileacquisitions | 58 | +2 | Very Rare |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| RT hostileacquisitions | 58 | official | +2 | Very Rare |
 
 ### Description
 
@@ -740,13 +740,13 @@ _Source: RT hostileacquisitions, p. 58_
 
 ## Melee Attachment
 
-| Source | Page | Can Upgrade | Wt | Cost | Availability |
-|---|---|---|---|---|---|
-| DH1 Core Rulebook | 142 | — | +2 kg | 25 | Plentiful |
-| RT Core Rulebook | 134 | — | +2 kg | — | Plentiful |
-| BC Core Rulebook | 170 | Any Basic weapon | — | — | — |
-| OW Core Rulebook | 189 | — | +2kg | — | Plentiful |
-| DH2 Core Rulebook | 165 | — | +2kg | — | Plentiful |
+| Source | Page | Authority | Can Upgrade | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 142 | official | — | +2 kg | 25 | Plentiful |
+| RT Core Rulebook | 134 | official | — | +2 kg | — | Plentiful |
+| BC Core Rulebook | 170 | official | Any Basic weapon | — | — | — |
+| OW Core Rulebook | 189 | official | — | +2kg | — | Plentiful |
+| DH2 Core Rulebook | 165 | official | — | +2kg | — | Plentiful |
 
 ### Description
 
@@ -770,9 +770,9 @@ _Source: DH2 Core Rulebook, p. 164_
 
 ## Micro
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| RT hostileacquisitions | 58 | +1/4 | Extremely Rare |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| RT hostileacquisitions | 58 | official | +1/4 | Extremely Rare |
 
 ### Description
 
@@ -782,9 +782,9 @@ _Source: RT hostileacquisitions, p. 59_
 
 ## Modified Stock
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| DH2 Core Rulebook | 165 | — | Scarce |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| DH2 Core Rulebook | 165 | official | — | Scarce |
 
 ### Description
 
@@ -794,13 +794,13 @@ _Source: DH2 Core Rulebook, p. 164_
 
 ## Mono
 
-| Source | Page | Can Upgrade | Wt | Cost | Availability |
-|---|---|---|---|---|---|
-| DH1 Core Rulebook | 142 | — | 0 kg | 40 | Scarce |
-| RT Core Rulebook | 134 | — | +0 kg | — | Scarce |
-| BC Core Rulebook | 170 | Any Melee weapon | — | — | — |
-| OW Core Rulebook | 189 | — | +0kg | — | Scarce |
-| DH2 Core Rulebook | 165 | — | +0kg | — | Scarce |
+| Source | Page | Authority | Can Upgrade | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 142 | official | — | 0 kg | 40 | Scarce |
+| RT Core Rulebook | 134 | official | — | +0 kg | — | Scarce |
+| BC Core Rulebook | 170 | official | Any Melee weapon | — | — | — |
+| OW Core Rulebook | 189 | official | — | +0kg | — | Scarce |
+| DH2 Core Rulebook | 165 | official | — | +0kg | — | Scarce |
 
 ### Description
 
@@ -834,9 +834,9 @@ _Source: DH2 Core Rulebook, p. 164_
 
 ## Mono-sight
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| RT hostileacquisitions | 58 | +1 | Scarce |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| RT hostileacquisitions | 58 | official | +1 | Scarce |
 
 ### Description
 
@@ -846,12 +846,12 @@ _Source: RT hostileacquisitions, p. 59_
 
 ## Motion Predictor
 
-| Source | Page | Wt | Availability | Req | Renown |
-|---|---|---|---|---|---|
-| RT Core Rulebook | 134 | +0.5 kg | Very Rare | — | — |
-| DW Core Rulebook | 158 | +0.5 | — | 20 | Respected |
-| OW Core Rulebook | 189 | +0.5kg | Very Rare | — | — |
-| DH2 Core Rulebook | 165 | +0.5kg | Very Rare | — | — |
+| Source | Page | Authority | Wt | Availability | Req | Renown |
+|---|---|---|---|---|---|---|
+| RT Core Rulebook | 134 | official | +0.5 kg | Very Rare | — | — |
+| DW Core Rulebook | 158 | official | +0.5 | — | 20 | Respected |
+| OW Core Rulebook | 189 | official | +0.5kg | Very Rare | — | — |
+| DH2 Core Rulebook | 165 | official | +0.5kg | Very Rare | — | — |
 
 ### Description
 
@@ -879,9 +879,9 @@ _Source: DH2 Core Rulebook, p. 164_
 
 ## Noxious Discharge
 
-| Source | Page | Can Upgrade |
-|---|---|---|
-| BC Core Rulebook | 172 | Any ranged weapon |
+| Source | Page | Authority | Can Upgrade |
+|---|---|---|---|
+| BC Core Rulebook | 172 | official | Any ranged weapon |
 
 ### Description
 
@@ -891,11 +891,11 @@ _Source: BC Core Rulebook, p. 172_
 
 ## Omni-Scope
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| RT Core Rulebook | 134 | +2 kg | Near Unique |
-| OW Core Rulebook | 189 | +2kg | Near Unique |
-| DH2 Core Rulebook | 165 | +2kg | Near Unique |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| RT Core Rulebook | 134 | official | +2 kg | Near Unique |
+| OW Core Rulebook | 189 | official | +2kg | Near Unique |
+| DH2 Core Rulebook | 165 | official | +2kg | Near Unique |
 
 ### Description
 
@@ -907,11 +907,11 @@ Same text in: OW Core Rulebook p. 190; DH2 Core Rulebook p. 164.
 
 ## Overcharge Pack
 
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 142 | +0.5 kg | 15 | Common |
-| RT Core Rulebook | 134 | +0.5 kg | — | Common |
-| OW Core Rulebook | 189 | +0.5kg | — | Common |
+| Source | Page | Authority | Wt | Cost | Availability |
+|---|---|---|---|---|---|
+| DH1 Core Rulebook | 142 | official | +0.5 kg | 15 | Common |
+| RT Core Rulebook | 134 | official | +0.5 kg | — | Common |
+| OW Core Rulebook | 189 | official | +0.5kg | — | Common |
 
 ### Description
 
@@ -923,9 +923,9 @@ Same text in: RT Core Rulebook p. 135; OW Core Rulebook p. 190.
 
 ## Overloaded Frame
 
-| Source | Page | Can Upgrade |
-|---|---|---|
-| BC Core Rulebook | 172 | Any Basic weapon |
+| Source | Page | Authority | Can Upgrade |
+|---|---|---|---|
+| BC Core Rulebook | 172 | official | Any Basic weapon |
 
 ### Description
 
@@ -935,9 +935,9 @@ _Source: BC Core Rulebook, p. 172_
 
 ## Pain Vents
 
-| Source | Page | Can Upgrade | Wt | Availability |
-|---|---|---|---|---|
-| BC Tome of Excess | 40 | Any non-Exotic ranged weapon | +4 kg | Extremely Rare |
+| Source | Page | Authority | Can Upgrade | Wt | Availability |
+|---|---|---|---|---|---|
+| BC Tome of Excess | 40 | official | Any non-Exotic ranged weapon | +4 kg | Extremely Rare |
 
 ### Description
 
@@ -947,11 +947,11 @@ _Source: BC Tome of Excess, p. 40_
 
 ## Photo Sight
 
-| Source | Page | Can Upgrade | Wt | Availability |
-|---|---|---|---|---|
-| BC Core Rulebook | 170 | Any Ranged weapon | — | — |
-| OW Core Rulebook | 189 | — | +0.5kg | Very Rare |
-| DH2 Core Rulebook | 165 | — | +0.5kg | Very Rare |
+| Source | Page | Authority | Can Upgrade | Wt | Availability |
+|---|---|---|---|---|---|
+| BC Core Rulebook | 170 | official | Any Ranged weapon | — | — |
+| OW Core Rulebook | 189 | official | — | +0.5kg | Very Rare |
+| DH2 Core Rulebook | 165 | official | — | +0.5kg | Very Rare |
 
 ### Description
 
@@ -973,9 +973,9 @@ _Source: DH2 Core Rulebook, p. 164_
 
 ## Photo-scope
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| RT Core Rulebook | 134 | +0.5 kg | Very Rare |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| RT Core Rulebook | 134 | official | +0.5 kg | Very Rare |
 
 ### Description
 
@@ -985,11 +985,11 @@ _Source: RT Core Rulebook, p. 135 (described under “Photo Sight”)_
 
 ## Pistol Grip
 
-| Source | Page | Can Upgrade | Wt | Availability |
-|---|---|---|---|---|
-| RT hostileacquisitions | 58 | — | +.5 | Scarce |
-| BC Core Rulebook | 170 | Any Basic weapon | — | — |
-| DH2 Core Rulebook | 165 | — | — | Rare |
+| Source | Page | Authority | Can Upgrade | Wt | Availability |
+|---|---|---|---|---|---|
+| RT hostileacquisitions | 58 | official | — | +.5 | Scarce |
+| BC Core Rulebook | 170 | official | Any Basic weapon | — | — |
+| DH2 Core Rulebook | 165 | official | — | — | Rare |
 
 ### Description
 
@@ -1011,11 +1011,11 @@ _Source: DH2 Core Rulebook, p. 165_
 
 ## Preysense Sight
 
-| Source | Page | Wt | Availability | Req | Renown |
-|---|---|---|---|---|---|
-| DW Core Rulebook | 158 | +0.5 | — | 10 | – |
-| OW Core Rulebook | 189 | +0.5kg | Very Rare | — | — |
-| DH2 Core Rulebook | 165 | +0.5kg | Very Rare | — | — |
+| Source | Page | Authority | Wt | Availability | Req | Renown |
+|---|---|---|---|---|---|---|
+| DW Core Rulebook | 158 | official | +0.5 | — | 10 | – |
+| OW Core Rulebook | 189 | official | +0.5kg | Very Rare | — | — |
+| DH2 Core Rulebook | 165 | official | +0.5kg | Very Rare | — | — |
 
 ### Description
 
@@ -1037,9 +1037,9 @@ _Source: DH2 Core Rulebook, p. 165_
 
 ## Preysense-scope
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| RT Core Rulebook | 134 | +0.5 kg | Very Rare |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| RT Core Rulebook | 134 | official | +0.5 kg | Very Rare |
 
 ### Description
 
@@ -1049,9 +1049,9 @@ _Source: RT Core Rulebook, p. 135 (described under “Preysense Sight”)_
 
 ## Pyre-lance Nozzle
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| RT hostileacquisitions | 58 | +0.5 | Rare |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| RT hostileacquisitions | 58 | official | +0.5 | Rare |
 
 ### Description
 
@@ -1061,9 +1061,9 @@ _Source: RT hostileacquisitions, p. 59_
 
 ## Quick-Release
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| DH2 Core Rulebook | 165 | — | Rare |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| DH2 Core Rulebook | 165 | official | — | Rare |
 
 ### Description
 
@@ -1073,9 +1073,9 @@ _Source: DH2 Core Rulebook, p. 165_
 
 ## Rangefinder
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| RT hostileacquisitions | 58 | +1.5 | Rare |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| RT hostileacquisitions | 58 | official | +1.5 | Rare |
 
 ### Description
 
@@ -1085,10 +1085,10 @@ _Source: RT hostileacquisitions, p. 59_
 
 ## Recoil Baffling
 
-| Source | Page | Can Upgrade | Req | Renown |
-|---|---|---|---|---|
-| DW firstfounding | 102 | — | 10 | — |
-| BC Core Rulebook | 170 | Any weapon with a Full Auto rate of fire | — | — |
+| Source | Page | Authority | Can Upgrade | Req | Renown |
+|---|---|---|---|---|---|
+| DW firstfounding | 102 | official | — | 10 | — |
+| BC Core Rulebook | 170 | official | Any weapon with a Full Auto rate of fire | — | — |
 
 ### Description
 
@@ -1104,14 +1104,14 @@ _Source: BC Core Rulebook, p. 171_
 
 ## Red Dot Laser Sight
 
-| Source | Page | Can Upgrade | Wt | Cost | Availability | Req | Renown |
-|---|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 142 | — | +0.5 kg | 50 | Scarce | — | — |
-| RT Core Rulebook | 134 | — | +0.5 kg | — | Scarce | — | — |
-| DW Core Rulebook | 158 | — | +0.5 | — | — | 10 | – |
-| BC Core Rulebook | 170 | Any Pistol or Basic weapon | — | — | — | — | — |
-| OW Core Rulebook | 189 | — | +0.5kg | — | Scarce | — | — |
-| DH2 Core Rulebook | 165 | — | +0.5kg | — | Scarce | — | — |
+| Source | Page | Authority | Can Upgrade | Wt | Cost | Availability | Req | Renown |
+|---|---|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 142 | official | — | +0.5 kg | 50 | Scarce | — | — |
+| RT Core Rulebook | 134 | official | — | +0.5 kg | — | Scarce | — | — |
+| DW Core Rulebook | 158 | official | — | +0.5 | — | — | 10 | – |
+| BC Core Rulebook | 170 | official | Any Pistol or Basic weapon | — | — | — | — | — |
+| OW Core Rulebook | 189 | official | — | +0.5kg | — | Scarce | — | — |
+| DH2 Core Rulebook | 165 | official | — | +0.5kg | — | Scarce | — | — |
 
 ### Description
 
@@ -1141,9 +1141,9 @@ _Source: DH2 Core Rulebook, p. 165_
 
 ## Reinforced
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| DH2 Core Rulebook | 165 | +20% | Scarce |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| DH2 Core Rulebook | 165 | official | +20% | Scarce |
 
 ### Description
 
@@ -1153,9 +1153,9 @@ _Source: DH2 Core Rulebook, p. 165_
 
 ## Sacred Inscriptions
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| DH2 Core Rulebook | 165 | — | Scarce |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| DH2 Core Rulebook | 165 | official | — | Scarce |
 
 ### Description
 
@@ -1165,9 +1165,9 @@ _Source: DH2 Core Rulebook, p. 165_
 
 ## Scavenged
 
-| Source | Page | Can Upgrade |
-|---|---|---|
-| BC Core Rulebook | 172 | Any weapon |
+| Source | Page | Authority | Can Upgrade |
+|---|---|---|---|
+| BC Core Rulebook | 172 | official | Any weapon |
 
 ### Description
 
@@ -1177,14 +1177,14 @@ _Source: BC Core Rulebook, p. 172_
 
 ## Silencer
 
-| Source | Page | Can Upgrade | Wt | Cost | Availability | Req | Renown |
-|---|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 142 | — | +0.5 kg | 10 | Plentiful | — | — |
-| RT Core Rulebook | 134 | — | +0.5 kg | — | Plentiful | — | — |
-| DW Core Rulebook | 158 | — | +0.5 | — | — | 3 | – |
-| BC Core Rulebook | 170 | Any Pistol or Basic weapon | — | — | — | — | — |
-| OW Core Rulebook | 189 | — | +0.5kg | — | Plentiful | — | — |
-| DH2 Core Rulebook | 165 | — | +0.5kg | — | Plentiful | — | — |
+| Source | Page | Authority | Can Upgrade | Wt | Cost | Availability | Req | Renown |
+|---|---|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 142 | official | — | +0.5 kg | 10 | Plentiful | — | — |
+| RT Core Rulebook | 134 | official | — | +0.5 kg | — | Plentiful | — | — |
+| DW Core Rulebook | 158 | official | — | +0.5 | — | — | 3 | – |
+| BC Core Rulebook | 170 | official | Any Pistol or Basic weapon | — | — | — | — | — |
+| OW Core Rulebook | 189 | official | — | +0.5kg | — | Plentiful | — | — |
+| DH2 Core Rulebook | 165 | official | — | +0.5kg | — | Plentiful | — | — |
 
 ### Description
 
@@ -1220,9 +1220,9 @@ _Source: DH2 Core Rulebook, p. 165_
 
 ## Single Shot
 
-| Source | Page | Can Upgrade |
-|---|---|---|
-| BC Core Rulebook | 172 | Any weapon with a Full or Semi Auto rate of fire |
+| Source | Page | Authority | Can Upgrade |
+|---|---|---|---|
+| BC Core Rulebook | 172 | official | Any weapon with a Full or Semi Auto rate of fire |
 
 ### Description
 
@@ -1232,9 +1232,9 @@ _Source: BC Core Rulebook, p. 172_
 
 ## Slow Recharge
 
-| Source | Page | Can Upgrade |
-|---|---|---|
-| BC Core Rulebook | 172 | Any Las or Melta weapon |
+| Source | Page | Authority | Can Upgrade |
+|---|---|---|---|
+| BC Core Rulebook | 172 | official | Any Las or Melta weapon |
 
 ### Description
 
@@ -1244,9 +1244,9 @@ _Source: BC Core Rulebook, p. 172_
 
 ## Soul Sight
 
-| Source | Page | Can Upgrade | Wt | Availability |
-|---|---|---|---|---|
-| BC Tome of Excess | 40 | Any ranged weapon | +1 kg | Extremely Rare |
+| Source | Page | Authority | Can Upgrade | Wt | Availability |
+|---|---|---|---|---|---|
+| BC Tome of Excess | 40 | official | Any ranged weapon | +1 kg | Extremely Rare |
 
 ### Description
 
@@ -1256,9 +1256,9 @@ _Source: BC Tome of Excess, p. 40_
 
 ## Spread Limiter
 
-| Source | Page | Can Upgrade |
-|---|---|---|
-| BC Core Rulebook | 170 | Any weapon with a Semi- or Full Auto rate of fire, or the Scatter Quality |
+| Source | Page | Authority | Can Upgrade |
+|---|---|---|---|
+| BC Core Rulebook | 170 | official | Any weapon with a Semi- or Full Auto rate of fire, or the Scatter Quality |
 
 ### Description
 
@@ -1268,9 +1268,9 @@ _Source: BC Core Rulebook, p. 171_
 
 ## Stabiliser Harness
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| RT hostileacquisitions | 58 | +6 | Scarce |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| RT hostileacquisitions | 58 | official | +6 | Scarce |
 
 ### Description
 
@@ -1280,9 +1280,9 @@ _Source: RT hostileacquisitions, p. 59_
 
 ## Starflare Vents
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| RT hostileacquisitions | 58 | +0.5 | Very Rare |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| RT hostileacquisitions | 58 | official | +0.5 | Very Rare |
 
 ### Description
 
@@ -1292,9 +1292,9 @@ _Source: RT hostileacquisitions, p. 59_
 
 ## Storm Field
 
-| Source | Page | Can Upgrade |
-|---|---|---|
-| BC Core Rulebook | 170 | Any weapon with the Power Field Quality |
+| Source | Page | Authority | Can Upgrade |
+|---|---|---|---|
+| BC Core Rulebook | 170 | official | Any weapon with the Power Field Quality |
 
 ### Description
 
@@ -1304,12 +1304,12 @@ _Source: BC Core Rulebook, p. 171_
 
 ## Suspensor
 
-| Source | Page | Can Upgrade | Wt | Availability |
-|---|---|---|---|---|
-| RT Core Rulebook (as “Suspensors”) | 134 | — | x1/2 | Extremely Rare |
-| BC Core Rulebook | 170 | Any Heavy weapon | — | — |
-| OW Core Rulebook (as “Suspensors”) | 189 | — | x1/2 | Extremely Rare |
-| DH2 Core Rulebook (as “Suspensors”) | 165 | — | x1/2 | Extremely Rare |
+| Source | Page | Authority | Can Upgrade | Wt | Availability |
+|---|---|---|---|---|---|
+| RT Core Rulebook (as “Suspensors”) | 134 | official | — | x1/2 | Extremely Rare |
+| BC Core Rulebook | 170 | official | Any Heavy weapon | — | — |
+| OW Core Rulebook (as “Suspensors”) | 189 | official | — | x1/2 | Extremely Rare |
+| DH2 Core Rulebook (as “Suspensors”) | 165 | official | — | x1/2 | Extremely Rare |
 
 ### Description
 
@@ -1333,9 +1333,9 @@ _Source: DH2 Core Rulebook, p. 165_
 
 ## Symbol of Sanctity
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| OW Hammer of The Emperor | 122 | + 0.2 kg | Scarce |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| OW Hammer of The Emperor | 122 | official | + 0.2 kg | Scarce |
 
 ### Description
 
@@ -1345,11 +1345,11 @@ _Source: OW Hammer of The Emperor, p. 123_
 
 ## Targeter
 
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 180 | +1.5kg | 2,250 | Rare |
-| OW Core Rulebook | 189 | +1.5kg | — | Rare |
-| DH2 Core Rulebook | 165 | +1.5kg | — | Rare |
+| Source | Page | Authority | Wt | Cost | Availability |
+|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 180 | official | +1.5kg | 2,250 | Rare |
+| OW Core Rulebook | 189 | official | +1.5kg | — | Rare |
+| DH2 Core Rulebook | 165 | official | +1.5kg | — | Rare |
 
 ### Description
 
@@ -1371,14 +1371,14 @@ _Source: DH2 Core Rulebook, p. 166_
 
 ## Telescopic Sight
 
-| Source | Page | Can Upgrade | Wt | Cost | Availability | Req | Renown |
-|---|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 142 | — | +1 kg | 35 | Average | — | — |
-| RT Core Rulebook | 134 | — | +1 kg | — | Average | — | — |
-| DW Core Rulebook | 158 | — | +1 | — | — | 6 | – |
-| BC Core Rulebook | 170 | Any ranged weapon | — | — | — | — | — |
-| OW Core Rulebook | 189 | — | +1kg | — | Average | — | — |
-| DH2 Core Rulebook | 165 | — | +1kg | — | Average | — | — |
+| Source | Page | Authority | Can Upgrade | Wt | Cost | Availability | Req | Renown |
+|---|---|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 142 | official | — | +1 kg | 35 | Average | — | — |
+| RT Core Rulebook | 134 | official | — | +1 kg | — | Average | — | — |
+| DW Core Rulebook | 158 | official | — | +1 | — | — | 6 | – |
+| BC Core Rulebook | 170 | official | Any ranged weapon | — | — | — | — | — |
+| OW Core Rulebook | 189 | official | — | +1kg | — | Average | — | — |
+| DH2 Core Rulebook | 165 | official | — | +1kg | — | Average | — | — |
 
 ### Description
 
@@ -1408,11 +1408,11 @@ _Source: DH2 Core Rulebook, p. 166_
 
 ## Tox Dispenser
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| RT intothestorm | 128 | .75 kg | Rare |
-| OW Core Rulebook | 189 | +0.75kg | Rare |
-| DH2 Core Rulebook | 165 | +0.75kg | Rare |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| RT intothestorm | 128 | official | .75 kg | Rare |
+| OW Core Rulebook | 189 | official | +0.75kg | Rare |
+| DH2 Core Rulebook | 165 | official | +0.75kg | Rare |
 
 ### Description
 
@@ -1430,10 +1430,10 @@ _Source: DH2 Core Rulebook, p. 166_
 
 ## Tripod and Bipod
 
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook (as “Tripod and Bipods”) | 180 | +2kg | 25 | Average |
-| OW Core Rulebook | 189 | +2kg | — | Average |
+| Source | Page | Authority | Wt | Cost | Availability |
+|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook (as “Tripod and Bipods”) | 180 | official | +2kg | 25 | Average |
+| OW Core Rulebook | 189 | official | +2kg | — | Average |
 
 ### Description
 
@@ -1449,9 +1449,9 @@ _Source: OW Core Rulebook, p. 191_
 
 ## Tripod/Bipod
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| DH2 Core Rulebook | 165 | +2kg | Average |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| DH2 Core Rulebook | 165 | official | +2kg | Average |
 
 ### Description
 
@@ -1461,9 +1461,9 @@ _Source: DH2 Core Rulebook, p. 166_
 
 ## Truesilver Gilding
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| DH2 Enemies Beyond | 46 | – | Very Rare |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| DH2 Enemies Beyond | 46 | official | – | Very Rare |
 
 ### Description
 
@@ -1473,9 +1473,9 @@ _Source: DH2 Enemies Beyond, p. 46_
 
 ## Truesilver Weaving
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| DH2 Enemies Beyond | 46 | – | Extremely Rare |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| DH2 Enemies Beyond | 46 | official | – | Extremely Rare |
 
 ### Description
 
@@ -1485,9 +1485,9 @@ _Source: DH2 Enemies Beyond, p. 46_
 
 ## Venom Drip
 
-| Source | Page | Can Upgrade |
-|---|---|---|
-| BC Core Rulebook | 170 | Any bladed Primary or Chain weapon |
+| Source | Page | Authority | Can Upgrade |
+|---|---|---|---|
+| BC Core Rulebook | 170 | official | Any bladed Primary or Chain weapon |
 
 ### Description
 
@@ -1497,12 +1497,12 @@ _Source: BC Core Rulebook, p. 171_
 
 ## Vox-Operated
 
-| Source | Page | Wt | Availability | Req | Renown |
-|---|---|---|---|---|---|
-| RT Core Rulebook | 134 | +0.5 kg | Rare | — | — |
-| DW ritesofbattle | 146 | — | — | 5 | Distinguished |
-| OW Core Rulebook | 189 | +0.5kg | Rare | — | — |
-| DH2 Core Rulebook | 165 | +0.5kg | Rare | — | — |
+| Source | Page | Authority | Wt | Availability | Req | Renown |
+|---|---|---|---|---|---|---|
+| RT Core Rulebook | 134 | official | +0.5 kg | Rare | — | — |
+| DW ritesofbattle | 146 | official | — | — | 5 | Distinguished |
+| OW Core Rulebook | 189 | official | +0.5kg | Rare | — | — |
+| DH2 Core Rulebook | 165 | official | +0.5kg | Rare | — | — |
 
 ### Description
 
@@ -1526,9 +1526,9 @@ _Source: DH2 Core Rulebook, p. 166_
 
 ## Warpleech Canister
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| DH2 Enemies Beyond | 46 | +1 kg | Very Rare |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| DH2 Enemies Beyond | 46 | official | +1 kg | Very Rare |
 
 ### Description
 
@@ -1538,9 +1538,9 @@ _Source: DH2 Enemies Beyond, p. 46_
 
 ## Whisper-bolt Discharger
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| RT hostileacquisitions | 58 | +0.5 | Rare |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| RT hostileacquisitions | 58 | official | +0.5 | Rare |
 
 ### Description
 

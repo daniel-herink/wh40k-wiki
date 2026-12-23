@@ -3,7 +3,7 @@ title: "Harp of Dissonance"
 slug: harp-of-dissonance
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -15,9 +15,9 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Special |
-|---|---|---|---|---|---|---|---|
-| DW outerreach | 125 | Basic | 700m | S/–/– | 2d10+3I | 0 | Concussive, Special |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Special |
+|---|---|---|---|---|---|---|---|---|
+| DW outerreach | 125 | official | Basic | 700m | S/–/– | 2d10+3I | 0 | Concussive, Special |
 
 ## Description
 

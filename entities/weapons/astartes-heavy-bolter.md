@@ -3,7 +3,7 @@ title: "Astartes Heavy Bolter"
 slug: astartes-heavy-bolter
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dw, bc]
 tags: [weapon, line-dw, line-bc]
 sources:
@@ -18,11 +18,11 @@ class: ["Heavy"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability | Req | Renown |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW Core Rulebook | 146 | Heavy | 150m | –/–/10 | 2d10+10 X | 6 | 60 | Full | Tearing | 68 kg | — | 20 | – |
-| DW finalsanction (as “Heavy Bolter”) | 20 | — | 150m | –/–/10 | 2d10+10 | 5 | 60 | Full | Tearing | — | — | — | — |
-| BC Core Rulebook (as “Legion Heavy Bolter”) | 155 | Heavy | 150m | –/–/6 | 1d10+12X | 5 | 60 | Full | Tearing | 45 kg | Extremely Rare | — | — |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DW Core Rulebook | 146 | official | Heavy | 150m | –/–/10 | 2d10+10 X | 6 | 60 | Full | Tearing | 68 kg | — | 20 | – |
+| DW finalsanction (as “Heavy Bolter”) | 20 | official | — | 150m | –/–/10 | 2d10+10 | 5 | 60 | Full | Tearing | — | — | — | — |
+| BC Core Rulebook (as “Legion Heavy Bolter”) | 155 | official | Heavy | 150m | –/–/6 | 1d10+12X | 5 | 60 | Full | Tearing | 45 kg | Extremely Rare | — | — |
 
 ## Description
 

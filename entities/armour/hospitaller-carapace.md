@@ -3,7 +3,7 @@ title: "Hospitaller Carapace"
 slug: hospitaller-carapace
 type: armour
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [dh1]
 tags: [armour, line-dh1]
 sources:
@@ -14,9 +14,9 @@ sources:
 
 ## Stats by game line
 
-| Source | Page | Locations | AP | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|
-| DH1 Blood of Martyrs | 119 | All | 5 (4 on Head) | 20 kg | 10,000 | Very Rare |
+| Source | Page | Authority | Locations | AP | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|
+| DH1 Blood of Martyrs | 119 | official | All | 5 (4 on Head) | 20 kg | 10,000 | Very Rare |
 
 ## Description
 

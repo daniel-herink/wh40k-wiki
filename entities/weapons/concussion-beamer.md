@@ -3,7 +3,7 @@ title: "Concussion Beamer"
 slug: concussion-beamer
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [dh2]
 tags: [weapon, line-dh2]
 sources:
@@ -15,9 +15,9 @@ class: ["Pistol"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH2 Enemies Without | 52 | Pistol | 30m | S/3/– | 2d10+5 X | 4 | – | – | Concussive (1), Reliable | 4 kg | Near Unique |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH2 Enemies Without | 52 | official | Pistol | 30m | S/3/– | 2d10+5 X | 4 | – | – | Concussive (1), Reliable | 4 kg | Near Unique |
 
 ## Description
 

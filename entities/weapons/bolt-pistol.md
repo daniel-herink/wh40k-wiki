@@ -3,7 +3,7 @@ title: "Bolt Pistol"
 slug: bolt-pistol
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1, rt, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -41,12 +41,12 @@ aliases: ["Bolt Pistol (Ceres)", "Bolt Pistol (Footfall)", "Garm Pattern", "Garm
 
 ## Bolt Pistol
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 131 | Pistol | 30m | S/2/– | 1d10+5 X | 4 | 8 | Full | — | 3.5 kg | 250 | Rare |
-| BC Core Rulebook | 155 | Pistol | 30m | S/2/– | 1d10+5X | 4 | 8 | Full | Tearing | 3.5 kg | — | Very Rare |
-| OW Core Rulebook | 175 | Pistol | 30m | S/2/– | 1d10+5 X | 4 | 8 | Full | Tearing | 3.5 kg | — | Very Rare |
-| DH2 Core Rulebook | 153 | Pistol | 30m | S/2/– | 1d10+5 X | 4 | 8 | Full | Tearing | 3.5 kg | — | Very Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 131 | official | Pistol | 30m | S/2/– | 1d10+5 X | 4 | 8 | Full | — | 3.5 kg | 250 | Rare |
+| BC Core Rulebook | 155 | official | Pistol | 30m | S/2/– | 1d10+5X | 4 | 8 | Full | Tearing | 3.5 kg | — | Very Rare |
+| OW Core Rulebook | 175 | official | Pistol | 30m | S/2/– | 1d10+5 X | 4 | 8 | Full | Tearing | 3.5 kg | — | Very Rare |
+| DH2 Core Rulebook | 153 | official | Pistol | 30m | S/2/– | 1d10+5 X | 4 | 8 | Full | Tearing | 3.5 kg | — | Very Rare |
 
 ### Description
 
@@ -70,9 +70,9 @@ _Source: DH2 Core Rulebook, p. 152_
 
 ## Bolt Pistol (Ceres)
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Core Rulebook | 119 | Pistol | 30m | S/2/– | 1d10+5 X | 4 | 8 | Full | Tearing | 3.5 kg | Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT Core Rulebook | 119 | official | Pistol | 30m | S/2/– | 1d10+5 X | 4 | 8 | Full | Tearing | 3.5 kg | Rare |
 
 ### Description
 
@@ -82,9 +82,9 @@ _Source: RT Core Rulebook, p. 123_
 
 ## Bolt Pistol (Footfall)
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT hostileacquisitions | 50 | Pistol | 25m | S/2/– | 1d10+4 X | 2 | 6 | Full | Tearing, Unreliable | 4.5 kg | Scarce |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT hostileacquisitions | 50 | official | Pistol | 25m | S/2/– | 1d10+4 X | 2 | 6 | Full | Tearing, Unreliable | 4.5 kg | Scarce |
 
 ### Description
 
@@ -94,9 +94,9 @@ _Source: RT hostileacquisitions, p. 51 (described under “Bolt Weapons (Footfal
 
 ## Garm-pattern Service Bolt Pistol
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook (as “Garm Pattern”) | 178 | Pistol | 30m | S/2/– | 1d10+5 X | 4 | 8 | Full | — | 4.5 kg | 350 | Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook (as “Garm Pattern”) | 178 | official | Pistol | 30m | S/2/– | 1d10+5 X | 4 | 8 | Full | — | 4.5 kg | 350 | Rare |
 
 ### Description
 
@@ -108,15 +108,15 @@ _Source: DH1 The Inquisitor's Handbook, p. 172 (described under “Garm Pattern 
 
 ## Godwyn-De'az Bolt Pistol
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH2 Dark Heresy Second Edtiion - Enemies Within | 44 | Pistol | 40m | S/2/– | 1d10+5 X | 4 | 10 | Full | Reliable, Tearing | 3 kg | Extremely Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH2 Dark Heresy Second Edtiion - Enemies Within | 44 | official | Pistol | 40m | S/2/– | 1d10+5 X | 4 | 10 | Full | Reliable, Tearing | 3 kg | Extremely Rare |
 
 ## Hesh-pattern M38 MkII Bolt Pistol
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| OW Hammer of The Emperor | 113 | Pistol | 25m | S/3/– | 1d10+5 X | 4 | 12 | 2 Full | Tearing | 4 kg | Very Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| OW Hammer of The Emperor | 113 | official | Pistol | 25m | S/3/– | 1d10+5 X | 4 | 12 | 2 Full | Tearing | 4 kg | Very Rare |
 
 ### Description
 

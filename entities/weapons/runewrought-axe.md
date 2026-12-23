@@ -3,7 +3,7 @@ title: "Runewrought Axe"
 slug: runewrought-axe
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [bc]
 tags: [weapon, line-bc]
 sources:
@@ -15,9 +15,9 @@ class: ["Melee/ Thrown"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| BC Binding Contacts | 16 | Melee/ Thrown | —/8m | — | 2d10 | 0 | — | — | Devastating (4), Tainted | 16 kg | Unique |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| BC Binding Contacts | 16 | official | Melee/ Thrown | —/8m | — | 2d10 | 0 | — | — | Devastating (4), Tainted | 16 kg | Unique |
 
 ## Description
 

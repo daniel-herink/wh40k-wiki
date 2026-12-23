@@ -3,7 +3,7 @@ title: "Chainsword"
 slug: chainsword
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1, rt, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-ow, line-dh2]
 sources:
@@ -29,11 +29,11 @@ aliases: ["Chain Sword", "Chainsword (Hecate)", "Chainsword (Hydraphur)"]
 
 ## Chainsword
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 140 | Melee | — | 1d10+2 R | 2 | Balanced, Tearing | 6 kg | 275 | Rare |
-| OW Core Rulebook | 186 | Melee | — | 1d10+2 R | 2 | Tearing, Balanced | 6 kg | — | Average |
-| DH2 Core Rulebook | 160 | Melee | — | 1d10+2 R | 2 | Balanced, Tearing | 6 kg | — | Average |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 140 | official | Melee | — | 1d10+2 R | 2 | Balanced, Tearing | 6 kg | 275 | Rare |
+| OW Core Rulebook | 186 | official | Melee | — | 1d10+2 R | 2 | Tearing, Balanced | 6 kg | — | Average |
+| DH2 Core Rulebook | 160 | official | Melee | — | 1d10+2 R | 2 | Balanced, Tearing | 6 kg | — | Average |
 
 ### Description
 
@@ -55,9 +55,9 @@ _Source: DH2 Core Rulebook, p. 159_
 
 ## Chainsword (Hecate)
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| RT Core Rulebook | 132 | Melee | — | 1d10+2 R | 2 | Tearing, Balanced | 6 kg | Average |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| RT Core Rulebook | 132 | official | Melee | — | 1d10+2 R | 2 | Tearing, Balanced | 6 kg | Average |
 
 ### Description
 
@@ -67,9 +67,9 @@ _Source: RT Core Rulebook, p. 130 (described under “Chainsword”)_
 
 ## Chainsword (Hydraphur)
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| RT hostileacquisitions | 56 | Melee | – | 1d10+3 R | 2 | Tearing | 9 kg | Scarce |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| RT hostileacquisitions | 56 | official | Melee | – | 1d10+3 R | 2 | Tearing | 9 kg | Scarce |
 
 ### Description
 

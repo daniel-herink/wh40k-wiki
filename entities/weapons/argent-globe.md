@@ -3,7 +3,7 @@ title: "Argent Globe"
 slug: argent-globe
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [dh2]
 tags: [weapon, line-dh2]
 sources:
@@ -15,9 +15,9 @@ class: ["Thrown"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH2 Enemies Beyond | 42 | Thrown | SBx3 | S/–/– | 2d10 X | 2 | 1 | – | Blast (3), Crippling (3), Sanctified† | 0.5 kg | Extremely Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH2 Enemies Beyond | 42 | official | Thrown | SBx3 | S/–/– | 2d10 X | 2 | 1 | – | Blast (3), Crippling (3), Sanctified† | 0.5 kg | Extremely Rare |
 
 ## Description
 

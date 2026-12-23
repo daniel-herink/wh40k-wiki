@@ -3,7 +3,7 @@ title: "Ripper Gun"
 slug: ripper-gun
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [ow]
 tags: [weapon, line-ow]
 sources:
@@ -15,9 +15,9 @@ class: ["Heavy"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| OW Core Rulebook | 175 | Heavy | 30m | S/–/6 | 1d10+8 I | 0 | 48 | 2 Full | Ogryn-Proof, Scatter | 35 kg | Common |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| OW Core Rulebook | 175 | official | Heavy | 30m | S/–/6 | 1d10+8 I | 0 | 48 | 2 Full | Ogryn-Proof, Scatter | 35 kg | Common |
 
 ## Description
 

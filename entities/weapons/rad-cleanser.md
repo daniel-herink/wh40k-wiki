@@ -3,7 +3,7 @@ title: "Rad-Cleanser"
 slug: rad-cleanser
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -15,9 +15,9 @@ class: ["Exotic"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 135 | Exotic | 30m | S/–/– | 2d10+2 E | 7 | 20 | — | Recharge, ToxicBlast (2), | 26 kg | 7,000 | Very Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 135 | official | Exotic | 30m | S/–/– | 2d10+2 E | 7 | 20 | — | Recharge, ToxicBlast (2), | 26 kg | 7,000 | Very Rare |
 
 ## Description
 

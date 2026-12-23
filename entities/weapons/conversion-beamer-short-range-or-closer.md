@@ -3,7 +3,7 @@ title: "Conversion Beamer (Short Range or closer)"
 slug: conversion-beamer-short-range-or-closer
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -15,9 +15,9 @@ class: ["Heavy"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT faithandcoin | 84 | Heavy | 150m | S/–/– | 1d10+6 E | 4 | 6 | 2 Full | Blast (1), Recharge | 55 kg | Near Unique |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT faithandcoin | 84 | official | Heavy | 150m | S/–/– | 1d10+6 E | 4 | 6 | 2 Full | Blast (1), Recharge | 55 kg | Near Unique |
 
 ## Description
 

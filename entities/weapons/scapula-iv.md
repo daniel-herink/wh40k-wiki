@@ -3,7 +3,7 @@ title: "Scapula IV"
 slug: scapula-iv
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -15,9 +15,9 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt |
-|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Apostasy Gambit 1 - The Black Sepulchre | 33 | Basic | 150m | S/-/- | 1d10+3 I | 4 | 6 | Full | Accurate, Reliable | 7 kg |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Apostasy Gambit 1 - The Black Sepulchre | 33 | official | Basic | 150m | S/-/- | 1d10+3 I | 4 | 6 | Full | Accurate, Reliable | 7 kg |
 
 ## Description
 

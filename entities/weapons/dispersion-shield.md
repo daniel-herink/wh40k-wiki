@@ -3,7 +3,7 @@ title: "Dispersion Shield"
 slug: dispersion-shield
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [bc]
 tags: [weapon, line-bc, no-description]
 sources:
@@ -15,9 +15,9 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| BC Tome of Fate | 122 | Melee | — | 1d10+25 I | 0 | Defensive, Special††† | 20 kg | Unique |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| BC Tome of Fate | 122 | official | Melee | — | 1d10+25 I | 0 | Defensive, Special††† | 20 kg | Unique |
 
 ## Description
 

@@ -3,7 +3,7 @@ title: "Mesh Gloves"
 slug: mesh-gloves
 type: armour
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1, bc]
 tags: [armour, line-dh1, line-bc, no-description]
 sources:
@@ -15,10 +15,10 @@ sources:
 
 ## Stats by game line
 
-| Source | Page | Locations | AP | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 146 | Arms | 3 | 0.5 kg | 120 | Rare |
-| BC Core Rulebook | 175 | Arms | 3 | 1 kg | — | Rare |
+| Source | Page | Authority | Locations | AP | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 146 | official | Arms | 3 | 0.5 kg | 120 | Rare |
+| BC Core Rulebook | 175 | official | Arms | 3 | 1 kg | — | Rare |
 
 ## Description
 

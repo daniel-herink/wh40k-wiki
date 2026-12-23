@@ -3,7 +3,7 @@ title: "Astartes Armoursbane Missile-Launcher"
 slug: astartes-armoursbane-missile-launcher
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -15,9 +15,9 @@ class: ["Heavy"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW ritesofbattle | 142 | Heavy | 200m ※ | S/–/– | ** | ** | 1 | 2 Full | – | 12 kg | 15 | — |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DW ritesofbattle | 142 | official | Heavy | 200m ※ | S/–/– | ** | ** | 1 | 2 Full | – | 12 kg | 15 | — |
 
 _※ DW ritesofbattle p. 142: Range printed as “200”, corrected to “200m” (printing error)._
 

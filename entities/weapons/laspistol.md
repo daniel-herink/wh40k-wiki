@@ -3,7 +3,7 @@ title: "Laspistol"
 slug: laspistol
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -41,14 +41,14 @@ aliases: ["Accatran-pattern MkII Heavy Laspistol", "Fury", "Mark IV", "Mark IV �
 
 ## Laspistol
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability | Req | Renown |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 131 | Pistol | 30m | S/–/– | 1d10+2 E | 0 | 30 | Full | Reliable | 1.5 kg | 50 | Common | — | — |
-| RT Core Rulebook | 119 | Pistol | 30m | S/–/– | 1d10+2 E | 0 | 30 | Full | Reliable | 1.5 kg | — | Common | — | — |
-| DW Core Rulebook | 146 | Pistol | 30m | S/–/– | 1d10+2 E | 0 | 30 | Full | Reliable | 1.5 kg | — | — | N/A | – |
-| BC Core Rulebook | 155 | Pistol | 30m | S/2/– | 1d10+2 E | 0 | 30 | Half | Reliable | 1.5 kg | — | Common | — | — |
-| OW Core Rulebook | 175 | Pistol | 30m | S/2/– | 1d10+2 E | 0 | 30 | Half | Reliable | 1.5 kg | — | Common | — | — |
-| DH2 Core Rulebook | 153 | Pistol | 30m | S/2/– | 1d10+2 E | 0 | 30 | Half | Reliable | 1.5 kg | — | Common | — | — |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 131 | official | Pistol | 30m | S/–/– | 1d10+2 E | 0 | 30 | Full | Reliable | 1.5 kg | 50 | Common | — | — |
+| RT Core Rulebook | 119 | official | Pistol | 30m | S/–/– | 1d10+2 E | 0 | 30 | Full | Reliable | 1.5 kg | — | Common | — | — |
+| DW Core Rulebook | 146 | official | Pistol | 30m | S/–/– | 1d10+2 E | 0 | 30 | Full | Reliable | 1.5 kg | — | — | N/A | – |
+| BC Core Rulebook | 155 | official | Pistol | 30m | S/2/– | 1d10+2 E | 0 | 30 | Half | Reliable | 1.5 kg | — | Common | — | — |
+| OW Core Rulebook | 175 | official | Pistol | 30m | S/2/– | 1d10+2 E | 0 | 30 | Half | Reliable | 1.5 kg | — | Common | — | — |
+| DH2 Core Rulebook | 153 | official | Pistol | 30m | S/2/– | 1d10+2 E | 0 | 30 | Half | Reliable | 1.5 kg | — | Common | — | — |
 
 ### Description
 
@@ -88,9 +88,9 @@ _Source: DH2 Core Rulebook, p. 154_
 
 ## Accatran-pattern MkII Heavy Laspistol
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| OW Hammer of The Emperor | 112 | Pistol | 40m | S/2/– | 1d10+3 E | 0 | 60 | Full | Reliable | 2 kg | Average |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| OW Hammer of The Emperor | 112 | official | Pistol | 40m | S/2/– | 1d10+3 E | 0 | 60 | Full | Reliable | 2 kg | Average |
 
 ### Description
 
@@ -100,9 +100,9 @@ _Source: OW Hammer of The Emperor, p. 112 (described under “Accatran-pattern M
 
 ## Mark IV “Dervish” Laspistol
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT intothestorm (as “Mark IV “Dervish””) | 114 | Pistol | 25m | S/4/– | 1d10+3 E | 0 | 20 | 1 Full | Reliable | 1.5 kg | Scarce |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT intothestorm (as “Mark IV “Dervish””) | 114 | official | Pistol | 25m | S/4/– | 1d10+3 E | 0 | 20 | 1 Full | Reliable | 1.5 kg | Scarce |
 
 ### Description
 
@@ -112,9 +112,9 @@ _Source: RT intothestorm, p. 111 (described under “Mark Iv “Dervish” Laspi
 
 ## Mars-pattern Mark IV Command Laspistol
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook (as “Mark IV”) | 178 | Pistol | 70m | S/2/– | 1d10+3 E | 0 | 15 | Full | Accurate, Reliable1.75kg | 150 | Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook (as “Mark IV”) | 178 | official | Pistol | 70m | S/2/– | 1d10+3 E | 0 | 15 | Full | Accurate, Reliable1.75kg | 150 | Rare |
 
 ### Description
 
@@ -126,9 +126,9 @@ _Source: DH1 The Inquisitor's Handbook, p. 174 (described under “Mars Pattern 
 
 ## Triplex-pattern Fury Assault Laspistol
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook (as “Fury”) | 178 | Pistol | 20m | S/2/5 | 1d10+2 E | 0 | 30 | Full | Reliable | 1.5 kg | 100 | Scarce |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook (as “Fury”) | 178 | official | Pistol | 20m | S/2/5 | 1d10+2 E | 0 | 30 | Full | Reliable | 1.5 kg | 100 | Scarce |
 
 ### Description
 

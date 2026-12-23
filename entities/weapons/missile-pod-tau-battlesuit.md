@@ -3,7 +3,7 @@ title: "Missile Pod (Tau Battlesuit)"
 slug: missile-pod-tau-battlesuit
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [rt, dw]
 tags: [weapon, line-rt, line-dw]
 sources:
@@ -17,10 +17,10 @@ class: ["Basic", "Heavy"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT taucharacterguide (as “Missile Pod”) | 36 | Heavy | 200m | S/–/3 | 2d10+4 X | 6 | 36 | 2 Full | Blast (2) | 25 kg | Extremely Rare |
-| DW Core Rulebook (as “Missile Pod”) | 367 | Basic | 90m | S/2/– | 2d10+6 X | 5 | — | — | Mounted | — | — |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT taucharacterguide (as “Missile Pod”) | 36 | official | Heavy | 200m | S/–/3 | 2d10+4 X | 6 | 36 | 2 Full | Blast (2) | 25 kg | Extremely Rare |
+| DW Core Rulebook (as “Missile Pod”) | 367 | official | Basic | 90m | S/2/– | 2d10+6 X | 5 | — | — | Mounted | — | — |
 
 ## Mounted on
 

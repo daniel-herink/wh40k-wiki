@@ -3,7 +3,7 @@ title: "Armour of Brother Titos"
 slug: armour-of-brother-titos
 type: armour
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dw]
 tags: [armour, line-dw]
 sources:
@@ -14,9 +14,9 @@ sources:
 
 ## Stats by game line
 
-| Source | Page | Locations | AP | Wt | Req | Renown |
-|---|---|---|---|---|---|---|
-| DW emperorschosen | 98 | All | 12 | 170 kg | 55 | Hero |
+| Source | Page | Authority | Locations | AP | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|
+| DW emperorschosen | 98 | official | All | 12 | 170 kg | 55 | Hero |
 
 ## Description
 

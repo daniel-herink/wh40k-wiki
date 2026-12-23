@@ -3,7 +3,7 @@ title: "Spear-thrower"
 slug: spear-thrower
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -15,9 +15,9 @@ class: ["Thrown"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT faithandcoin | 84 | Thrown | 20m | S/–/– | 1d10 R | 2 | 1 | Full | Primitive | 1.5 kg | Average |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT faithandcoin | 84 | official | Thrown | 20m | S/–/– | 1d10 R | 2 | 1 | Full | Primitive | 1.5 kg | Average |
 
 ## Description
 

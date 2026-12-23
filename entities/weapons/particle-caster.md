@@ -3,7 +3,7 @@ title: "Particle Caster"
 slug: particle-caster
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [bc]
 tags: [weapon, line-bc, no-description]
 sources:
@@ -15,9 +15,9 @@ class: ["Pistol"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| BC Tome of Fate | 122 | Pistol | 30m | S/3/– | 2d10+5 X | 4 | — | — | Concussive (1), Reliable | 4 kg | Unique |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| BC Tome of Fate | 122 | official | Pistol | 30m | S/3/– | 2d10+5 X | 4 | — | — | Concussive (1), Reliable | 4 kg | Unique |
 
 ## Description
 

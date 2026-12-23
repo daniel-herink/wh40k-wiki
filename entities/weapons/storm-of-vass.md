@@ -3,7 +3,7 @@ title: "Storm of Vass"
 slug: storm-of-vass
 type: weapon
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -15,9 +15,9 @@ class: ["Basic [Plasma]"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW emperorschosen | 65 | Basic [Plasma] | 20m | S/–/– | 1d10+10 E | 6 | 6 | 2 Full | Flame, Special | 22 kg | 70 | Hero |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DW emperorschosen | 65 | official | Basic [Plasma] | 20m | S/–/– | 1d10+10 E | 6 | 6 | 2 Full | Flame, Special | 22 kg | 70 | Hero |
 
 ## Description
 

@@ -3,7 +3,7 @@ title: "Needle Rifle"
 slug: needle-rifle
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1, rt, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-ow, line-dh2]
 sources:
@@ -18,12 +18,12 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 132 | Basic | 180m | S/–/– | 1d10 R | 0 | 6 | 2 Full | Accurate, Toxic | 2 kg | 1,000 | Very Rare |
-| RT Core Rulebook | 129 | Basic | 180m | S/–/– | 1d10 R | 0 | 6 | 2 Full | Accurate, Toxic | 2 kg | — | Very Rare |
-| OW Core Rulebook | 185 | Basic | 180m | S/–/– | 1d10 R | 0 | 6 | 2 Full | Accurate, Toxic (5), Felling (1) | 2 kg | — | Very Rare |
-| DH2 Core Rulebook | 154 | Basic | 180m | S/–/– | 1d10 R | 0 | 6 | 2 Full | Accurate, Felling (1), Toxic (5) | 2 kg | — | Very Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 132 | official | Basic | 180m | S/–/– | 1d10 R | 0 | 6 | 2 Full | Accurate, Toxic | 2 kg | 1,000 | Very Rare |
+| RT Core Rulebook | 129 | official | Basic | 180m | S/–/– | 1d10 R | 0 | 6 | 2 Full | Accurate, Toxic | 2 kg | — | Very Rare |
+| OW Core Rulebook | 185 | official | Basic | 180m | S/–/– | 1d10 R | 0 | 6 | 2 Full | Accurate, Toxic (5), Felling (1) | 2 kg | — | Very Rare |
+| DH2 Core Rulebook | 154 | official | Basic | 180m | S/–/– | 1d10 R | 0 | 6 | 2 Full | Accurate, Felling (1), Toxic (5) | 2 kg | — | Very Rare |
 
 ## Description
 

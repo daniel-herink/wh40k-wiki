@@ -3,7 +3,7 @@ title: "Astartes Bolt Pistol"
 slug: astartes-bolt-pistol
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dw, bc]
 tags: [weapon, line-dw, line-bc]
 sources:
@@ -18,11 +18,11 @@ class: ["Pistol"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability | Req | Renown |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW Core Rulebook | 146 | Pistol | 30m | S/3/– | 2d10+5 X | 5 | 14 | Full | Tearing | 5.5 kg | — | 5† | – |
-| DW finalsanction (as “Bolt Pistol”) | 20 | — | 30m | S/2/– | 2d10+5 | 5 | 14 | Full | Tearing | — | — | — | — |
-| BC Core Rulebook (as “Legion Bolt Pistol”) | 155 | Pistol | 30m | S/2/– | 1d10+9X | 4 | 8 | Full | Tearing | 5.5 kg | Extremely Rare | — | — |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DW Core Rulebook | 146 | official | Pistol | 30m | S/3/– | 2d10+5 X | 5 | 14 | Full | Tearing | 5.5 kg | — | 5† | – |
+| DW finalsanction (as “Bolt Pistol”) | 20 | official | — | 30m | S/2/– | 2d10+5 | 5 | 14 | Full | Tearing | — | — | — | — |
+| BC Core Rulebook (as “Legion Bolt Pistol”) | 155 | official | Pistol | 30m | S/2/– | 1d10+9X | 4 | 8 | Full | Tearing | 5.5 kg | Extremely Rare | — | — |
 
 ## Description
 

@@ -3,7 +3,7 @@ title: "Sanctified Chain Coat"
 slug: sanctified-chain-coat
 type: armour
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1]
 tags: [armour, line-dh1]
 sources:
@@ -14,9 +14,9 @@ sources:
 
 ## Stats by game line
 
-| Source | Page | Locations | AP | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|
-| DH1 Blood of Martyrs | 119 | Arms, Body | 4 | 15 kg | 750 | Rare |
+| Source | Page | Authority | Locations | AP | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|
+| DH1 Blood of Martyrs | 119 | official | Arms, Body | 4 | 15 kg | 750 | Rare |
 
 ## Description
 

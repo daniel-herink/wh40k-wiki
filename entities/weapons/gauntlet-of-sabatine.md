@@ -3,7 +3,7 @@ title: "Gauntlet of Sabatine"
 slug: gauntlet-of-sabatine
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -15,9 +15,9 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW honourthechapter | 135 | Melee | – | – | 2d10+2 E†† | 9 | – | – | Power Field, Sanctified, Unwieldy, †† | 25 kg | 65 | Hero |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DW honourthechapter | 135 | official | Melee | – | – | 2d10+2 E†† | 9 | – | – | Power Field, Sanctified, Unwieldy, †† | 25 kg | 65 | Hero |
 
 ## Description
 

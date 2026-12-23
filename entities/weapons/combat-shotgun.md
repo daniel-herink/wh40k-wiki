@@ -3,7 +3,7 @@ title: "Combat Shotgun"
 slug: combat-shotgun
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1, rt, ow]
 tags: [weapon, line-dh1, line-rt, line-ow]
 sources:
@@ -26,10 +26,10 @@ aliases: ["Shotgun (Persecutor)", "Vox Legi-pattern Arbites Combat Shotgun"]
 
 ## Combat Shotgun
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 131 | Basic | 30m | S/3/– | 1d10+4 I | 0 | 18 | Full | Scatter | 6.5 kg | 150 | Scarce |
-| OW Core Rulebook | 175 | Basic | 30m | S/3/– | 1d10+4 I | 0 | 18 | Full | Scatter | 6.5 kg | — | Scarce |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 131 | official | Basic | 30m | S/3/– | 1d10+4 I | 0 | 18 | Full | Scatter | 6.5 kg | 150 | Scarce |
+| OW Core Rulebook | 175 | official | Basic | 30m | S/3/– | 1d10+4 I | 0 | 18 | Full | Scatter | 6.5 kg | — | Scarce |
 
 ### Description
 
@@ -41,9 +41,9 @@ Same text in: OW Core Rulebook p. 178.
 
 ## Shotgun (Persecutor)
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT hostileacquisitions | 50 | Basic | 35m | S/3/– | 1d10+4 I | 0 | 20 | Full | Reliable, Scatter | 6 kg | Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT hostileacquisitions | 50 | official | Basic | 35m | S/3/– | 1d10+4 I | 0 | 20 | Full | Reliable, Scatter | 6 kg | Rare |
 
 ### Description
 
@@ -53,9 +53,9 @@ _Source: RT hostileacquisitions, p. 51 (described under “Persecutor Combat Sho
 
 ## Vox Legi-pattern Arbites Combat Shotgun
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Book of Judgement | 64 | Basic | 30m | S/2/- | 1d10+9 I | 0 | 14 | 2 Full | Reliable, Scatter | 7 kg | 400 | Very Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Book of Judgement | 64 | official | Basic | 30m | S/2/- | 1d10+9 I | 0 | 14 | 2 Full | Reliable, Scatter | 7 kg | 400 | Very Rare |
 
 ### Description
 

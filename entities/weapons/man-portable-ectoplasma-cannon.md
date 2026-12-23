@@ -3,7 +3,7 @@ title: "Man-Portable Ectoplasma Cannon"
 slug: man-portable-ectoplasma-cannon
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [bc]
 tags: [weapon, line-bc]
 sources:
@@ -15,9 +15,9 @@ class: ["Heavy"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| BC Tome of Excess | 38 | Heavy | 60m | S/–/– | 3d10+6 E | 8 | 12 | 4 Full | Blast (2), Maximal, Overheats | 50 kg | Extremely Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| BC Tome of Excess | 38 | official | Heavy | 60m | S/–/– | 3d10+6 E | 8 | 12 | 4 Full | Blast (2), Maximal, Overheats | 50 kg | Extremely Rare |
 
 ## Description
 

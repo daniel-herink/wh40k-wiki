@@ -3,7 +3,7 @@ title: "Grox Hide/Chainmail"
 slug: grox-hide-chainmail
 type: armour
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [rt]
 tags: [armour, line-rt, no-description]
 sources:
@@ -14,9 +14,9 @@ sources:
 
 ## Stats by game line
 
-| Source | Page | Locations | AP | Wt | Availability |
-|---|---|---|---|---|---|
-| RT Core Rulebook | 139 | Arms, Body, Legs | 3 | 15 kg | Common |
+| Source | Page | Authority | Locations | AP | Wt | Availability |
+|---|---|---|---|---|---|---|
+| RT Core Rulebook | 139 | official | Arms, Body, Legs | 3 | 15 kg | Common |
 
 ## Description
 

@@ -3,7 +3,7 @@ title: "Dreadnought Force Halberd"
 slug: dreadnought-force-halberd
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [dw]
 tags: [weapon, line-dw, no-description]
 sources:
@@ -15,9 +15,9 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Special |
-|---|---|---|---|---|---|---|---|---|
-| DW firstfounding | 43 | Melee | – | – | 2d10+2 R | 4 | – | Balanced, Special |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Special |
+|---|---|---|---|---|---|---|---|---|---|
+| DW firstfounding | 43 | official | Melee | – | – | 2d10+2 R | 4 | – | Balanced, Special |
 
 ## Description
 

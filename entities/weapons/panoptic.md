@@ -3,7 +3,7 @@ title: "Panoptic"
 slug: panoptic
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1]
 tags: [weapon, line-dh1, no-description]
 sources:
@@ -15,9 +15,9 @@ class: ["Pistol"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 135 | Pistol | 35m | S/2/– | 1d10+3 I | 0 | 5 (×2) | 2 Full | Reliable | 2 kg | 225 | Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 135 | official | Pistol | 35m | S/2/– | 1d10+3 I | 0 | 5 (×2) | 2 Full | Reliable | 2 kg | 225 | Rare |
 
 ## Description
 

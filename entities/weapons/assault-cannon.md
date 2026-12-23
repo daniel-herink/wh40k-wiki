@@ -3,7 +3,7 @@ title: "Assault Cannon"
 slug: assault-cannon
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1, dw]
 tags: [weapon, line-dh1, line-dw]
 sources:
@@ -16,9 +16,9 @@ aliases: ["Assault Cannon (Samech Pattern)"]
 
 ## Assault Cannon
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 178 | Heavy | 120m | –/–/10 | 3d10+5 I | 5 | 200 | 2 Full | Tearing, Unreliable | 60 kg | 7,000 | Very Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 178 | official | Heavy | 120m | –/–/10 | 3d10+5 I | 5 | 200 | 2 Full | Tearing, Unreliable | 60 kg | 7,000 | Very Rare |
 
 ### Description
 
@@ -30,9 +30,9 @@ _Source: DH1 The Inquisitor's Handbook, p. 176_
 
 ## Assault Cannon (Samech Pattern)
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt |
-|---|---|---|---|---|---|---|---|---|---|---|
-| DW emperorprotects | 121 | Mounted | 120m | –/–/10 | 3d10+6 I | 5 | 200† | 2 Full† | Tearing | 70 kg |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| DW emperorprotects | 121 | official | Mounted | 120m | –/–/10 | 3d10+6 I | 5 | 200† | 2 Full† | Tearing | 70 kg |
 
 ### Table notes
 

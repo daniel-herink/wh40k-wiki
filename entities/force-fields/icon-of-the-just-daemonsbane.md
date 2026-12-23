@@ -3,7 +3,7 @@ title: "Icon of the Just (Daemonsbane)"
 slug: icon-of-the-just-daemonsbane
 type: force-field
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1]
 tags: [force-field, line-dh1]
 sources:
@@ -14,9 +14,9 @@ sources:
 
 ## Stats by game line
 
-| Source | Page | Protection | Wt | Availability |
-|---|---|---|---|---|
-| DH1 Ascension | 145 | 55 | 0.5 kg | Near Unique |
+| Source | Page | Authority | Protection | Wt | Availability |
+|---|---|---|---|---|---|
+| DH1 Ascension | 145 | official | 55 | 0.5 kg | Near Unique |
 
 ## Description
 

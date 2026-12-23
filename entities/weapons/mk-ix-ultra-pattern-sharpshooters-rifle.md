@@ -3,7 +3,7 @@ title: "Mk.IX Ultra-Pattern Sharpshooter's Rifle"
 slug: mk-ix-ultra-pattern-sharpshooters-rifle
 type: weapon
 created: 2026-12-18
-updated: 2026-12-21
+updated: 2026-12-23
 lines: [dw]
 tags: [weapon, line-dw, no-description]
 sources:
@@ -15,9 +15,9 @@ class: ["Heavy"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW ritesofbattle | 142 | Heavy | 250m | S/–/– | 1d10+2 R | 0 | 5 | Full | Accurate, Felling (1) Toxic | 4 kg | 25 | — |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DW ritesofbattle | 142 | official | Heavy | 250m | S/–/– | 1d10+2 R | 0 | 5 | Full | Accurate, Felling (1) Toxic | 4 kg | 25 | — |
 
 ## Description
 

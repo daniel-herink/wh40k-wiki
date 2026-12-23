@@ -3,7 +3,7 @@ title: "Longshot Pulse Rifle"
 slug: longshot-pulse-rifle
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [rt]
 tags: [weapon, line-rt, no-description]
 sources:
@@ -15,9 +15,9 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT taucharacterguide | 29 | Basic | 200m | S/2/– | 2d10+3 E | 4 | 12 | 2 Full | Accurate, Tearing | 8 kg | Near Unique |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT taucharacterguide | 29 | official | Basic | 200m | S/2/– | 2d10+3 E | 4 | 12 | 2 Full | Accurate, Tearing | 8 kg | Near Unique |
 
 ## Description
 

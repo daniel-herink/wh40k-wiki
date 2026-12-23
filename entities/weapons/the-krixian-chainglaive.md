@@ -3,7 +3,7 @@ title: "The Krixian Chainglaive"
 slug: the-krixian-chainglaive
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -15,9 +15,9 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW ritesofbattle | 161 | Melee | — | — | 1d10+8 R | 4 | — | N/A | Tearing | 18 kg | 35 | Famed |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DW ritesofbattle | 161 | official | Melee | — | — | 1d10+8 R | 4 | — | N/A | Tearing | 18 kg | 35 | Famed |
 
 ## Description
 

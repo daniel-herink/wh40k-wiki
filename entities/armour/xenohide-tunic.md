@@ -3,7 +3,7 @@ title: "Xenohide Tunic"
 slug: xenohide-tunic
 type: armour
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [rt]
 tags: [armour, line-rt]
 sources:
@@ -14,9 +14,9 @@ sources:
 
 ## Stats by game line
 
-| Source | Page | Locations | AP | Wt | Availability |
-|---|---|---|---|---|---|
-| RT The Soul Reaver | 116 | Body | 3 | 1 kg | Plentiful |
+| Source | Page | Authority | Locations | AP | Wt | Availability |
+|---|---|---|---|---|---|---|
+| RT The Soul Reaver | 116 | official | Body | 3 | 1 kg | Plentiful |
 
 ## Description
 

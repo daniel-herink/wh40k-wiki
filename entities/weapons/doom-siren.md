@@ -3,7 +3,7 @@ title: "Doom Siren"
 slug: doom-siren
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dw, bc]
 tags: [weapon, line-dw, line-bc]
 sources:
@@ -17,10 +17,10 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW markofthexenos | 127 | Basic | 30m | S/–/– | 1d10+12 E | 9 | — | — | Flame†† | — | — |
-| BC Core Rulebook (as “Noise Marine Doom Siren”) | 162 | Basic | 30m | S/–/– | 1d10+12 E | 9 | — | — | Spray | 18 kg | Extremely Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DW markofthexenos | 127 | official | Basic | 30m | S/–/– | 1d10+12 E | 9 | — | — | Flame†† | — | — |
+| BC Core Rulebook (as “Noise Marine Doom Siren”) | 162 | official | Basic | 30m | S/–/– | 1d10+12 E | 9 | — | — | Spray | 18 kg | Extremely Rare |
 
 ## Description
 

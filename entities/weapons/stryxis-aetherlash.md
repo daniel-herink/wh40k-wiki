@@ -3,7 +3,7 @@ title: "Stryxis Aetherlash"
 slug: stryxis-aetherlash
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -15,9 +15,9 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| RT hostileacquisitions | 56 | Melee | 3m | 2d5 R | 0 | Flexible | 1 kg | Near Unique |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| RT hostileacquisitions | 56 | official | Melee | 3m | 2d5 R | 0 | Flexible | 1 kg | Near Unique |
 
 ## Description
 

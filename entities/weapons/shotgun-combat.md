@@ -3,7 +3,7 @@ title: "Shotgun (Combat)"
 slug: shotgun-combat
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh2]
 tags: [weapon, line-dh2]
 sources:
@@ -15,9 +15,9 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH2 Core Rulebook | 154 | Basic | 30m | S/3/– | 1d10+4 I | 0 | 18 | Full | Scatter | 6.5 kg | Scarce |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH2 Core Rulebook | 154 | official | Basic | 30m | S/3/– | 1d10+4 I | 0 | 18 | Full | Scatter | 6.5 kg | Scarce |
 
 ## Description
 

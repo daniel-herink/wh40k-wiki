@@ -3,7 +3,7 @@ title: "Kursian Trident"
 slug: kursian-trident
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [bc]
 tags: [weapon, line-bc]
 sources:
@@ -14,9 +14,9 @@ sources:
 
 ## Stats by game line
 
-| Source | Page | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|
-| BC Tome of Blood | 39 | 3m | 1d10+1 R | 1 | Primitive (8), Balanced | 7 kg | Very Rare |
+| Source | Page | Authority | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|
+| BC Tome of Blood | 39 | official | 3m | 1d10+1 R | 1 | Primitive (8), Balanced | 7 kg | Very Rare |
 
 ## Description
 

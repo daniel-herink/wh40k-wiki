@@ -3,7 +3,7 @@ title: "Spine Fist"
 slug: spine-fist
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -15,9 +15,9 @@ class: ["Pistol"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special |
-|---|---|---|---|---|---|---|---|---|---|
-| DW markofthexenos | 35 | Pistol | 25m | Special† | 1d10 R | 4 | — | — | Twin-linked |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special |
+|---|---|---|---|---|---|---|---|---|---|---|
+| DW markofthexenos | 35 | official | Pistol | 25m | Special† | 1d10 R | 4 | — | — | Twin-linked |
 
 ## Description
 

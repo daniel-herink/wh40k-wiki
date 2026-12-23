@@ -3,7 +3,7 @@ title: "Inferno Cannon"
 slug: inferno-cannon
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [ow]
 tags: [weapon, line-ow]
 sources:
@@ -15,9 +15,9 @@ class: ["Vehicle"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| OW Core Rulebook | 176 | Vehicle | 50m | S/–/– | 2d10+15 E | 8 | 50 | — | Flame, Spray | 600 kg | Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| OW Core Rulebook | 176 | official | Vehicle | 50m | S/–/– | 2d10+15 E | 8 | 50 | — | Flame, Spray | 600 kg | Rare |
 
 ## Description
 

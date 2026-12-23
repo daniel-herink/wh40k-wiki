@@ -3,7 +3,7 @@ title: "Pandemic Staff"
 slug: pandemic-staff
 type: weapon
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [bc]
 tags: [weapon, line-bc]
 sources:
@@ -16,10 +16,10 @@ class: ["Basic", "Melee"]
 
 ## Stats by game line
 
-| Source | Page | Mode | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|
-| BC Tome of Decay | 44 | Melee | Melee | – | 1d10+3 I | 0 | Balanced, Decay (4), Toxic (3) | 4 kg | Near Unique |
-| BC Tome of Decay | 44 | Ranged | Basic | 30m | 2d10+3 I | 0 | Corrosive, Recharge, Spray, Toxic (3) | 4 kg | Near Unique |
+| Source | Page | Authority | Mode | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| BC Tome of Decay | 44 | official | Melee | Melee | – | 1d10+3 I | 0 | Balanced, Decay (4), Toxic (3) | 4 kg | Near Unique |
+| BC Tome of Decay | 44 | official | Ranged | Basic | 30m | 2d10+3 I | 0 | Corrosive, Recharge, Spray, Toxic (3) | 4 kg | Near Unique |
 
 ## Description
 

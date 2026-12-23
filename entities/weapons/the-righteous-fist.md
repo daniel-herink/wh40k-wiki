@@ -3,7 +3,7 @@ title: "The Righteous Fist"
 slug: the-righteous-fist
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -15,9 +15,9 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Dam | Pen | Special | Wt | Req | Renown |
-|---|---|---|---|---|---|---|---|---|
-| DW firstfounding | 100 | Melee | 2d10†E | 9 | Power Field, Unwieldy | 35 kg | 35 | Famed |
+| Source | Page | Authority | Class | Dam | Pen | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|
+| DW firstfounding | 100 | official | Melee | 2d10†E | 9 | Power Field, Unwieldy | 35 kg | 35 | Famed |
 
 ## Description
 

@@ -3,7 +3,7 @@ title: "Suppression Shield"
 slug: suppression-shield
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1, rt, ow]
 tags: [weapon, line-dh1, line-rt, line-ow]
 sources:
@@ -17,11 +17,11 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| DH1 Ascension | 142 | Melee | — | 1d10 I | 0 | Defensive, Recharge, Shocking, | 5 kg | Rare |
-| RT intothestorm | 124 | Melee | — | 1d10 E | 0 | Defensive, Recharge, Shocking | 5 kg | Rare |
-| OW Hammer of The Emperor | 119 | Melee | — | 1d10 I | 0 | Defensive, Recharge, Shocking | 7 kg | Extremely Rare |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| DH1 Ascension | 142 | official | Melee | — | 1d10 I | 0 | Defensive, Recharge, Shocking, | 5 kg | Rare |
+| RT intothestorm | 124 | official | Melee | — | 1d10 E | 0 | Defensive, Recharge, Shocking | 5 kg | Rare |
+| OW Hammer of The Emperor | 119 | official | Melee | — | 1d10 I | 0 | Defensive, Recharge, Shocking | 7 kg | Extremely Rare |
 
 ## Description
 

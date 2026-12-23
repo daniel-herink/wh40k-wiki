@@ -3,7 +3,7 @@ title: "Stikkbomb"
 slug: stikkbomb
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [dh2]
 tags: [weapon, line-dh2]
 sources:
@@ -15,9 +15,9 @@ class: ["Thrown"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH2 Enemies Without | 49 | Thrown | SBx3 | S/–/– | 2d10+5 X | 2 | 1 | – | Blast (2), Unreliable† | 1 kg | Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH2 Enemies Without | 49 | official | Thrown | SBx3 | S/–/– | 2d10+5 X | 2 | 1 | – | Blast (2), Unreliable† | 1 kg | Rare |
 
 ## Description
 

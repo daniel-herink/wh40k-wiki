@@ -3,12 +3,13 @@ title: "Agoniser"
 slug: agoniser
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [rt, dh2]
 tags: [weapon, line-rt, line-dh2]
 sources:
   - "rt/rt-intothestorm p124"
   - "dh2/dh2-enemies-without p48"
+  - "rt/rt-eldar-character-guide p54"
 aliases: ["Agonizer"]
 class: ["Melee"]
 ---
@@ -17,16 +18,19 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT intothestorm (as “Agonizer”) | 124 | Melee | — | — | 1d10+3 E | 6 | — | — | Tearing, Shocking | 8 kg | Very Rare |
-| DH2 Enemies Without | 48 | Melee | 3m | – | 1d10+3 E | 6 | – | – | Flexible, Power Field, Tearing, Shocking | 2 kg | Extremely Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT intothestorm (as “Agonizer”) | 124 | official | Melee | — | — | 1d10+3 E | 6 | — | — | Tearing, Shocking | 8 kg | Very Rare |
+| DH2 Enemies Without | 48 | official | Melee | 3m | – | 1d10+3 E | 6 | – | – | Flexible, Power Field, Tearing, Shocking | 2 kg | Extremely Rare |
+| RT Eldar Character Guide (as “Agonizer”) | 54 | fan | Melee | — | — | 1d10+3 E | 6 | — | — | Tearing, Shocking | 8 kg | Very Rare |
 
 ## Description
 
 One of the favoured melee weapons of the vicious Eldar pirates is the Agonizer, a deliberately cruel device often worn as a gauntlet or used as a whip. It acts similarly to a shock weapon, but the energy inflicted on the enemy can bleed through armour easily, causing even more intense pain and physical trauma. Even the mightiest of warriors can be brought low when in the grip of such a weapon.
 
 _Source: RT intothestorm, p. 125_
+
+Same text in: RT Eldar Character Guide p. 49 (fan).
 
 ### Dark Heresy (2nd ed.)
 

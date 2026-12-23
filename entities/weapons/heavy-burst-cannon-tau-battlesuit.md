@@ -3,7 +3,7 @@ title: "Heavy Burst Cannon (Tau Battlesuit)"
 slug: heavy-burst-cannon-tau-battlesuit
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -16,9 +16,9 @@ class: ["Heavy"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT taucharacterguide (as “Heavy Burst Cannon”) | 36 | Heavy | 80m | –/6/12 | 2d10+7 E | 6 | 120 | 4 Full | Tearing | 35 kg | Very Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT taucharacterguide (as “Heavy Burst Cannon”) | 36 | official | Heavy | 80m | –/6/12 | 2d10+7 E | 6 | 120 | 4 Full | Tearing | 35 kg | Very Rare |
 
 ## Mounted on
 

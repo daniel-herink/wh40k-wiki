@@ -3,7 +3,7 @@ title: "Ghost Sword"
 slug: ghost-sword
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -15,9 +15,9 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| RT Core Rulebook | 132 | Melee | — | 1d10+3 E | 6 | Power Field, Balanced | 1 kg | Extremely Rare |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| RT Core Rulebook | 132 | official | Melee | — | 1d10+3 E | 6 | Power Field, Balanced | 1 kg | Extremely Rare |
 
 ## Description
 

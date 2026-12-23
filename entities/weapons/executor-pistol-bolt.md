@@ -3,7 +3,7 @@ title: "Executor Pistol (Bolt)"
 slug: executor-pistol-bolt
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -15,9 +15,9 @@ class: ["Pistol"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Ascension | 138 | Pistol | 30m | S/2/– | 2d10+4 X | 5 | 16 | Full | Tearing | 5.5 kg | Near Unique |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Ascension | 138 | official | Pistol | 30m | S/2/– | 2d10+4 X | 5 | 16 | Full | Tearing | 5.5 kg | Near Unique |
 
 ## Description
 

@@ -3,7 +3,7 @@ title: "Aether Lance"
 slug: aether-lance
 type: weapon
 created: 2026-12-18
-updated: 2026-12-21
+updated: 2026-12-23
 lines: [dh1, rt]
 tags: [weapon, line-dh1, line-rt]
 sources:
@@ -17,10 +17,10 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Radical's Handbook | 202 | Melee | — | — | 2d5 E | 0 | — | — | Unwieldy | 3.5 kg | 50,000 | Very Rare |
-| RT edgeoftheabyss (as “Æther Lance”) | 80 | Melee | — | — | 2d5 | 0 | — | — | Unwieldy | 5 kg | — | Near Unique† |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 The Radical's Handbook | 202 | official | Melee | — | — | 2d5 E | 0 | — | — | Unwieldy | 3.5 kg | 50,000 | Very Rare |
+| RT edgeoftheabyss (as “Æther Lance”) | 80 | official | Melee | — | — | 2d5 | 0 | — | — | Unwieldy | 5 kg | — | Near Unique† |
 
 ## Description
 

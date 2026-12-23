@@ -3,7 +3,7 @@ title: "Light Carapace"
 slug: light-carapace
 type: armour
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [bc, ow]
 tags: [armour, line-bc, line-ow, no-description]
 sources:
@@ -15,10 +15,10 @@ sources:
 
 ## Stats by game line
 
-| Source | Page | Locations | AP | Wt | Availability |
-|---|---|---|---|---|---|
-| BC Core Rulebook | 175 | Arms, Body, Legs | 5 | 15 kg | Rare |
-| OW Core Rulebook | 196 | All | 5 | 15 kg | Rare |
+| Source | Page | Authority | Locations | AP | Wt | Availability |
+|---|---|---|---|---|---|---|
+| BC Core Rulebook | 175 | official | Arms, Body, Legs | 5 | 15 kg | Rare |
+| OW Core Rulebook | 196 | official | All | 5 | 15 kg | Rare |
 
 ## Description
 

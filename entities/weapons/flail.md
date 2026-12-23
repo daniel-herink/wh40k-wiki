@@ -3,7 +3,7 @@ title: "Flail"
 slug: flail
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1, ow]
 tags: [weapon, line-dh1, line-ow]
 sources:
@@ -16,10 +16,10 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 140 | Melee | — | 1d10+2 I | 0 | Flexible, Primitive | 4 kg | 20 | Scarce |
-| OW Hammer of The Emperor | 120 | Melee | — | 1d10+1 I ※ | 0 | Flexible, Ogryn-Proof, Primitive (7) | 8.5 kg | — | Scarce |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 140 | official | Melee | — | 1d10+2 I | 0 | Flexible, Primitive | 4 kg | 20 | Scarce |
+| OW Hammer of The Emperor | 120 | official | Melee | — | 1d10+1 I ※ | 0 | Flexible, Ogryn-Proof, Primitive (7) | 8.5 kg | — | Scarce |
 
 _※ OW Hammer of The Emperor p. 120: Dam printed as “1d10 I+1”, corrected to “1d10+1 I” (printing error)._
 

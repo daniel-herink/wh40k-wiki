@@ -3,7 +3,7 @@ title: "Astartes Power Armour"
 slug: astartes-power-armour
 type: armour
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dw, bc]
 tags: [armour, line-dw, line-bc]
 sources:
@@ -17,10 +17,10 @@ aliases: ["Legion Power Armour", "Mk1 “Thunder” Armour", "Mk2 “Crusade” 
 
 ## Astartes Power Armour
 
-| Source | Page | Locations | AP | Wt | Availability | Req | Renown |
-|---|---|---|---|---|---|---|---|
-| DW Core Rulebook | 166 | All | 8/10 | 180 kg | — | N/A | – |
-| BC Core Rulebook (as “Legion Power Armour”) | 175 | All | 8 | 100 kg | Extremely Rare | — | — |
+| Source | Page | Authority | Locations | AP | Wt | Availability | Req | Renown |
+|---|---|---|---|---|---|---|---|---|
+| DW Core Rulebook | 166 | official | All | 8/10 | 180 kg | — | N/A | – |
+| BC Core Rulebook (as “Legion Power Armour”) | 175 | official | All | 8 | 100 kg | Extremely Rare | — | — |
 
 ### Description
 
@@ -41,9 +41,9 @@ _Source: BC Core Rulebook, p. 175_
 
 ## Mk1 “Thunder” Armour
 
-| Source | Page | Locations | AP | Wt | Notes |
-|---|---|---|---|---|---|
-| DW ritesofbattle | 152 | All | 4/6/8 | 200–250 kg | Enhanced Strength: +15 to +25; Auto-senses (Awareness): None; Osmotic Gill Life Sustainer: None; Pain Suppressant doses: None; Vox Link: None; Magnetised Boot Soles: None; Nutrient Recycling (time per test): None; Recoil Suppression: None; Manual Dexterity: –15; Rolls on History Tables: N/A |
+| Source | Page | Authority | Locations | AP | Wt | Notes |
+|---|---|---|---|---|---|---|
+| DW ritesofbattle | 152 | official | All | 4/6/8 | 200–250 kg | Enhanced Strength: +15 to +25; Auto-senses (Awareness): None; Osmotic Gill Life Sustainer: None; Pain Suppressant doses: None; Vox Link: None; Magnetised Boot Soles: None; Nutrient Recycling (time per test): None; Recoil Suppression: None; Manual Dexterity: –15; Rolls on History Tables: N/A |
 
 ### Description
 
@@ -53,9 +53,9 @@ _Source: DW ritesofbattle, p. 150 (described under “Mk1 “Thunder” Armour�
 
 ## Mk2 “Crusade” Armour
 
-| Source | Page | Locations | AP | Wt | Notes |
-|---|---|---|---|---|---|
-| DW ritesofbattle | 152 | All | 7/9 | 280 kg | Enhanced Strength: +25; Auto-senses (Awareness): +5; Osmotic Gill Life Sustainer: Yes; Pain Suppressant doses: 6; Vox Link: Yes; Magnetised Boot Soles: Yes; Nutrient Recycling (time per test): 1 week; Recoil Suppression: Yes; Manual Dexterity: –20; Rolls on History Tables: N/A |
+| Source | Page | Authority | Locations | AP | Wt | Notes |
+|---|---|---|---|---|---|---|
+| DW ritesofbattle | 152 | official | All | 7/9 | 280 kg | Enhanced Strength: +25; Auto-senses (Awareness): +5; Osmotic Gill Life Sustainer: Yes; Pain Suppressant doses: 6; Vox Link: Yes; Magnetised Boot Soles: Yes; Nutrient Recycling (time per test): 1 week; Recoil Suppression: Yes; Manual Dexterity: –20; Rolls on History Tables: N/A |
 
 ### Description
 
@@ -65,9 +65,9 @@ _Source: DW ritesofbattle, p. 150 (described under “Mk2 “Crusade” Armour�
 
 ## Mk3 “Iron” Armour
 
-| Source | Page | Locations | AP | Wt | Notes |
-|---|---|---|---|---|---|
-| DW ritesofbattle | 152 | All | 9(6)/10(6) | 300 kg | Enhanced Strength: +25; Auto-senses (Awareness): +5; Osmotic Gill Life Sustainer: Yes; Pain Suppressant doses: 8; Vox Link: Yes; Magnetised Boot Soles: Yes; Nutrient Recycling (time per test): 1 week; Recoil Suppression: Yes; Manual Dexterity: –20; Rolls on History Tables: N/A |
+| Source | Page | Authority | Locations | AP | Wt | Notes |
+|---|---|---|---|---|---|---|
+| DW ritesofbattle | 152 | official | All | 9(6)/10(6) | 300 kg | Enhanced Strength: +25; Auto-senses (Awareness): +5; Osmotic Gill Life Sustainer: Yes; Pain Suppressant doses: 8; Vox Link: Yes; Magnetised Boot Soles: Yes; Nutrient Recycling (time per test): 1 week; Recoil Suppression: Yes; Manual Dexterity: –20; Rolls on History Tables: N/A |
 
 ### Description
 
@@ -77,9 +77,9 @@ _Source: DW ritesofbattle, p. 150 (described under “Mk3 “Iron” Armour”)_
 
 ## Mk4 “Maximus” Armour
 
-| Source | Page | Locations | AP | Wt | Notes |
-|---|---|---|---|---|---|
-| DW ritesofbattle | 152 | All | 7/9 | 220 kg | Enhanced Strength: +20; Auto-senses (Awareness): +10; Osmotic Gill Life Sustainer: Yes; Pain Suppressant doses: 6; Vox Link: Yes; Magnetised Boot Soles: Yes; Nutrient Recycling (time per test): 2 weeks; Recoil Suppression: Yes; Manual Dexterity: –10; Rolls on History Tables: 3 |
+| Source | Page | Authority | Locations | AP | Wt | Notes |
+|---|---|---|---|---|---|---|
+| DW ritesofbattle | 152 | official | All | 7/9 | 220 kg | Enhanced Strength: +20; Auto-senses (Awareness): +10; Osmotic Gill Life Sustainer: Yes; Pain Suppressant doses: 6; Vox Link: Yes; Magnetised Boot Soles: Yes; Nutrient Recycling (time per test): 2 weeks; Recoil Suppression: Yes; Manual Dexterity: –10; Rolls on History Tables: 3 |
 
 ### Description
 
@@ -89,9 +89,9 @@ _Source: DW ritesofbattle, p. 151 (described under “Mk4 “Maximus” Armour�
 
 ## Mk5 “Heresy” Armour
 
-| Source | Page | Locations | AP | Wt | Notes |
-|---|---|---|---|---|---|
-| DW ritesofbattle | 152 | All | 8/9 | 200 kg | Enhanced Strength: +20; Auto-senses (Awareness): +5; Osmotic Gill Life Sustainer: Yes; Pain Suppressant doses: 6; Vox Link: Yes; Magnetised Boot Soles: Yes; Nutrient Recycling (time per test): 2 weeks; Recoil Suppression: Yes; Manual Dexterity: –10; Rolls on History Tables: 2 |
+| Source | Page | Authority | Locations | AP | Wt | Notes |
+|---|---|---|---|---|---|---|
+| DW ritesofbattle | 152 | official | All | 8/9 | 200 kg | Enhanced Strength: +20; Auto-senses (Awareness): +5; Osmotic Gill Life Sustainer: Yes; Pain Suppressant doses: 6; Vox Link: Yes; Magnetised Boot Soles: Yes; Nutrient Recycling (time per test): 2 weeks; Recoil Suppression: Yes; Manual Dexterity: –10; Rolls on History Tables: 2 |
 
 ### Description
 
@@ -101,9 +101,9 @@ _Source: DW ritesofbattle, p. 151 (described under “Mk5 “Heresy” Armour”
 
 ## Mk6 “Corvus” Armour
 
-| Source | Page | Locations | AP | Wt | Notes |
-|---|---|---|---|---|---|
-| DW ritesofbattle | 152 | All | 8/9 | 170 kg | Enhanced Strength: +20; Auto-senses (Awareness): +15; Osmotic Gill Life Sustainer: Yes; Pain Suppressant doses: 6; Vox Link: Yes; Magnetised Boot Soles: Yes; Nutrient Recycling (time per test): 2 weeks; Recoil Suppression: Yes; Manual Dexterity: –10; Rolls on History Tables: 2 |
+| Source | Page | Authority | Locations | AP | Wt | Notes |
+|---|---|---|---|---|---|---|
+| DW ritesofbattle | 152 | official | All | 8/9 | 170 kg | Enhanced Strength: +20; Auto-senses (Awareness): +15; Osmotic Gill Life Sustainer: Yes; Pain Suppressant doses: 6; Vox Link: Yes; Magnetised Boot Soles: Yes; Nutrient Recycling (time per test): 2 weeks; Recoil Suppression: Yes; Manual Dexterity: –10; Rolls on History Tables: 2 |
 
 ### Description
 
@@ -113,9 +113,9 @@ _Source: DW ritesofbattle, p. 151 (described under “Mk6 “Corvus” Armour”
 
 ## Mk7 “Aquila” Armour
 
-| Source | Page | Locations | AP | Wt | Notes |
-|---|---|---|---|---|---|
-| DW ritesofbattle | 152 | All | 8/10 | 180 kg | Enhanced Strength: +20; Auto-senses (Awareness): +10; Osmotic Gill Life Sustainer: Yes; Pain Suppressant doses: 6; Vox Link: Yes; Magnetised Boot Soles: Yes; Nutrient Recycling (time per test): 2 weeks; Recoil Suppression: Yes; Manual Dexterity: –10; Rolls on History Tables: 1 |
+| Source | Page | Authority | Locations | AP | Wt | Notes |
+|---|---|---|---|---|---|---|
+| DW ritesofbattle | 152 | official | All | 8/10 | 180 kg | Enhanced Strength: +20; Auto-senses (Awareness): +10; Osmotic Gill Life Sustainer: Yes; Pain Suppressant doses: 6; Vox Link: Yes; Magnetised Boot Soles: Yes; Nutrient Recycling (time per test): 2 weeks; Recoil Suppression: Yes; Manual Dexterity: –10; Rolls on History Tables: 1 |
 
 ### Description
 
@@ -125,9 +125,9 @@ _Source: DW ritesofbattle, p. 151 (described under “Mk7 “Aquila” Armour”
 
 ## Mk8 “Errant” Armour
 
-| Source | Page | Locations | AP | Wt | Notes |
-|---|---|---|---|---|---|
-| DW ritesofbattle | 152 | All | 8/11 | 190 kg | Enhanced Strength: +20; Auto-senses (Awareness): +10; Osmotic Gill Life Sustainer: Yes; Pain Suppressant doses: 6; Vox Link: Yes; Magnetised Boot Soles: Yes; Nutrient Recycling (time per test): 2 weeks; Recoil Suppression: Yes; Manual Dexterity: –10; Rolls on History Tables: 1 |
+| Source | Page | Authority | Locations | AP | Wt | Notes |
+|---|---|---|---|---|---|---|
+| DW ritesofbattle | 152 | official | All | 8/11 | 190 kg | Enhanced Strength: +20; Auto-senses (Awareness): +10; Osmotic Gill Life Sustainer: Yes; Pain Suppressant doses: 6; Vox Link: Yes; Magnetised Boot Soles: Yes; Nutrient Recycling (time per test): 2 weeks; Recoil Suppression: Yes; Manual Dexterity: –10; Rolls on History Tables: 1 |
 
 ### Description
 

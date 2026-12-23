@@ -3,7 +3,7 @@ title: "Sonic Blaster"
 slug: sonic-blaster
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dw, bc]
 tags: [weapon, line-dw, line-bc]
 sources:
@@ -17,10 +17,10 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW markofthexenos | 127 | Basic | 100m | S/2/4 | 1d10+9 E | 4 | — | — | — | — | — |
-| BC Core Rulebook (as “Noise Marines Sonic Blaster”) | 162 | Basic | 100m | S/2/4 | 1d10+9 E | 4 | — | — | — | 21 kg | Extremely Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DW markofthexenos | 127 | official | Basic | 100m | S/2/4 | 1d10+9 E | 4 | — | — | — | — | — |
+| BC Core Rulebook (as “Noise Marines Sonic Blaster”) | 162 | official | Basic | 100m | S/2/4 | 1d10+9 E | 4 | — | — | — | 21 kg | Extremely Rare |
 
 ## Description
 

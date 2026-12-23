@@ -3,7 +3,7 @@ title: "Refractor Field"
 slug: refractor-field
 type: force-field
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [rt, bc, ow, dh2]
 tags: [force-field, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -17,12 +17,12 @@ sources:
 
 ## Stats by game line
 
-| Source | Page | Protection | Wt | Availability |
-|---|---|---|---|---|
-| RT intothestorm | 131 | 30 | 2 kg | Very Rare |
-| BC Core Rulebook | 180 | 30 | 2 2 | Very Rare |
-| OW Core Rulebook | 197 | 30 | 2 2 | Very Rare |
-| DH2 Core Rulebook | 170 | 30 | 2 kg | Very Rare |
+| Source | Page | Authority | Protection | Wt | Availability |
+|---|---|---|---|---|---|
+| RT intothestorm | 131 | official | 30 | 2 kg | Very Rare |
+| BC Core Rulebook | 180 | official | 30 | 2 2 | Very Rare |
+| OW Core Rulebook | 197 | official | 30 | 2 2 | Very Rare |
+| DH2 Core Rulebook | 170 | official | 30 | 2 kg | Very Rare |
 
 ## Description
 

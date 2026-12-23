@@ -3,7 +3,7 @@ title: "Power Stake"
 slug: power-stake
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1, dh2]
 tags: [weapon, line-dh1, line-dh2]
 sources:
@@ -16,10 +16,10 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| DH1 Ascension | 142 | Melee | — | 1d10+7 E | 5 | Power Field, Unbalanced, Sanctified | 1 kg | Very Rare |
-| DH2 Dark Heresy Second Edtiion - Enemies Within | 47 | Melee | – | 1d10+7 E | 5 | Power Field, Sanctified, Unbalanced | 1 kg | Very Rare |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| DH1 Ascension | 142 | official | Melee | — | 1d10+7 E | 5 | Power Field, Unbalanced, Sanctified | 1 kg | Very Rare |
+| DH2 Dark Heresy Second Edtiion - Enemies Within | 47 | official | Melee | – | 1d10+7 E | 5 | Power Field, Sanctified, Unbalanced | 1 kg | Very Rare |
 
 ## Description
 

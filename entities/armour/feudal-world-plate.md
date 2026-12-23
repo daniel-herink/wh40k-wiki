@@ -3,7 +3,7 @@ title: "Feudal World Plate"
 slug: feudal-world-plate
 type: armour
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [rt, ow, dh2]
 tags: [armour, line-rt, line-ow, line-dh2, no-description]
 sources:
@@ -16,11 +16,11 @@ sources:
 
 ## Stats by game line
 
-| Source | Page | Locations | AP | Wt | Availability |
-|---|---|---|---|---|---|
-| RT Core Rulebook | 139 | All | 5 | 30 kg | Scarce |
-| OW Core Rulebook | 196 | All | 5 | 30 kg | Scarce |
-| DH2 Core Rulebook | 168 | All | 5 | 30 kg | Scarce |
+| Source | Page | Authority | Locations | AP | Wt | Availability |
+|---|---|---|---|---|---|---|
+| RT Core Rulebook | 139 | official | All | 5 | 30 kg | Scarce |
+| OW Core Rulebook | 196 | official | All | 5 | 30 kg | Scarce |
+| DH2 Core Rulebook | 168 | official | All | 5 | 30 kg | Scarce |
 
 ## Description
 

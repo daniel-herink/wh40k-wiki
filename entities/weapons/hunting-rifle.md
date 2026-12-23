@@ -3,7 +3,7 @@ title: "Hunting Rifle"
 slug: hunting-rifle
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -15,9 +15,9 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 131 | Basic | 150m | S/–/– | 1d10+3 I | 0 | 5 | Full | Accurate | 5 kg | 100 | Scarce |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 131 | official | Basic | 150m | S/–/– | 1d10+3 I | 0 | 5 | Full | Accurate | 5 kg | 100 | Scarce |
 
 ## Description
 

@@ -3,7 +3,7 @@ title: "Nazartheth's Talon"
 slug: nazartheths-talon
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -15,9 +15,9 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Dam | Pen | Special | Wt | Req | Renown |
-|---|---|---|---|---|---|---|---|---|
-| DW emperorschosen | 57 | Melee | 1d10+7 E | 6 | Power Field, Special | 2 kg | 35 | Famed |
+| Source | Page | Authority | Class | Dam | Pen | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|
+| DW emperorschosen | 57 | official | Melee | 1d10+7 E | 6 | Power Field, Special | 2 kg | 35 | Famed |
 
 ## Description
 

@@ -3,7 +3,7 @@ title: "Terrorfex"
 slug: terrorfex
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -15,9 +15,9 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT hostileacquisitions | 54 | Basic | 40m | S/–/– | – | – | 1 | Full | – | 2 kg | Near Unique |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT hostileacquisitions | 54 | official | Basic | 40m | S/–/– | – | – | 1 | Full | – | 2 kg | Near Unique |
 
 ## Description
 

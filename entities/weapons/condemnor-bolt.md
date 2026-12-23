@@ -3,7 +3,7 @@ title: "Condemnor (Bolt)"
 slug: condemnor-bolt
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -15,9 +15,9 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT faithandcoin | 82 | Basic | 90m | S/2/4 | 1d10+5 X | 4 | 24 | 2 Full | Tearing, Sanctified | 7.5 kg | Extremely Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT faithandcoin | 82 | official | Basic | 90m | S/2/4 | 1d10+5 X | 4 | 24 | 2 Full | Tearing, Sanctified | 7.5 kg | Extremely Rare |
 
 ## Description
 

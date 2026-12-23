@@ -3,7 +3,7 @@ title: "Frag Cannon"
 slug: frag-cannon
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -15,9 +15,9 @@ class: ["Mounted"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Special |
-|---|---|---|---|---|---|---|---|---|
-| DW firstfounding | 43 | Mounted | 20m | S/2/– | 3d10+5 R | 4 | 40 | Blast (3), Razor-Sharp, Scatter |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Special |
+|---|---|---|---|---|---|---|---|---|---|
+| DW firstfounding | 43 | official | Mounted | 20m | S/2/– | 3d10+5 R | 4 | 40 | Blast (3), Razor-Sharp, Scatter |
 
 ## Description
 

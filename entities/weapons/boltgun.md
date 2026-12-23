@@ -3,7 +3,7 @@ title: "Boltgun"
 slug: boltgun
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1, rt, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-ow, line-dh2]
 sources:
@@ -41,11 +41,11 @@ aliases: ["Boltgun (Archeotech)", "Boltgun (Footfall)", "Boltgun (Locke)", "Godw
 
 ## Boltgun
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 131 | Basic | 90m | S/2/– | 1d10+5 X | 4 | 24 | Full | — | 7 kg | 500 | Very Rare |
-| OW Core Rulebook | 175 | Basic | 100m | S/3/– | 1d10+5 X | 4 | 24 | Full | Tearing | 7 kg | — | Very Rare |
-| DH2 Core Rulebook | 153 | Basic | 100m | S/3/– | 1d10+5 X | 4 | 24 | Full | Tearing | 7 kg | — | Very Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 131 | official | Basic | 90m | S/2/– | 1d10+5 X | 4 | 24 | Full | — | 7 kg | 500 | Very Rare |
+| OW Core Rulebook | 175 | official | Basic | 100m | S/3/– | 1d10+5 X | 4 | 24 | Full | Tearing | 7 kg | — | Very Rare |
+| DH2 Core Rulebook | 153 | official | Basic | 100m | S/3/– | 1d10+5 X | 4 | 24 | Full | Tearing | 7 kg | — | Very Rare |
 
 ### Description
 
@@ -63,9 +63,9 @@ _Source: DH2 Core Rulebook, p. 152_
 
 ## Boltgun (Archeotech)
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT hostileacquisitions | 50 | Basic | 120m | S/3/– | 1d10+9 X | 4 | 30 | Full | Reliable, Tearing | 10 kg | Near Unique |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT hostileacquisitions | 50 | official | Basic | 120m | S/3/– | 1d10+9 X | 4 | 30 | Full | Reliable, Tearing | 10 kg | Near Unique |
 
 ### Description
 
@@ -75,9 +75,9 @@ _Source: RT hostileacquisitions, p. 51 (described under “Relic-Boltgun”)_
 
 ## Boltgun (Footfall)
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT hostileacquisitions | 50 | Basic | 80m | S/3/– | 1d10+4 X | 2 | 18 | Full | Tearing, Unreliable | 8 kg | Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT hostileacquisitions | 50 | official | Basic | 80m | S/3/– | 1d10+4 X | 2 | 18 | Full | Tearing, Unreliable | 8 kg | Rare |
 
 ### Description
 
@@ -87,9 +87,9 @@ _Source: RT hostileacquisitions, p. 51 (described under “Bolt Weapons (Footfal
 
 ## Boltgun (Locke)
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Core Rulebook | 119 | Basic | 90m | S/2/4 | 1d10+5 X | 4 | 24 | Full | Tearing | 7 kg | Very Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT Core Rulebook | 119 | official | Basic | 90m | S/2/4 | 1d10+5 X | 4 | 24 | Full | Tearing | 7 kg | Very Rare |
 
 ### Description
 
@@ -99,10 +99,10 @@ _Source: RT Core Rulebook, p. 123_
 
 ## Godwyn-De'az Pattern Bolter
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Blood of Martyrs | 115 | Basic | 90m | S/2/— | 1d10+5 X | 4 | 30 | Full | Reliable, Tearing | 6 kg | 1,000 | Very Rare |
-| DH2 Dark Heresy Second Edtiion - Enemies Within | 44 | Basic | 90m | S/2/– | 1d10+5 X | 4 | 30 | Full | Reliable, Tearing | 6 kg | — | Very Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Blood of Martyrs | 115 | official | Basic | 90m | S/2/— | 1d10+5 X | 4 | 30 | Full | Reliable, Tearing | 6 kg | 1,000 | Very Rare |
+| DH2 Dark Heresy Second Edtiion - Enemies Within | 44 | official | Basic | 90m | S/2/– | 1d10+5 X | 4 | 30 | Full | Reliable, Tearing | 6 kg | — | Very Rare |
 
 ### Description
 
@@ -112,10 +112,10 @@ _Source: DH1 Blood of Martyrs, p. 115_
 
 ## Scourge Boltgun
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 178 | Basic | 90m | S/2/– | 1d10+5 X | 4 | 24 | Full | Reliable | 10 kg | 650 | Very Rare |
-| RT faithandcoin | 82 | Basic | 90m | S/2/4 | 1d10+5 X | 4 | 24 | Full | Tearing, Reliable | 9 kg | — | Scarce |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 178 | official | Basic | 90m | S/2/– | 1d10+5 X | 4 | 24 | Full | Reliable | 10 kg | 650 | Very Rare |
+| RT faithandcoin | 82 | official | Basic | 90m | S/2/4 | 1d10+5 X | 4 | 24 | Full | Tearing, Reliable | 9 kg | — | Scarce |
 
 ### Description
 

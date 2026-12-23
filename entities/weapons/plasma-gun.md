@@ -3,7 +3,7 @@ title: "Plasma Gun"
 slug: plasma-gun
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1, rt, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -42,12 +42,12 @@ _Source: DH1 Ascension, p. 141_
 
 ## Plasma Gun
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 131 | Basic | 90m | S/2/– | 1d10+6 E | 6 | 20 | 8 Full | Recharge, Overheats | 11 kg | 3,000 | Very Rare |
-| BC Core Rulebook | 156 | Basic | 90m | S/2/– | 1d10+8E | 10 | 20 | 5 Full | Maximal, Overheats | 18 kg | — | Very Rare |
-| OW Core Rulebook | 175 | Basic | 90m | S/2/– | 1d10+7 E | 6 | 40 | 5 Full | Maximal, Overheat | 18 kg | — | Very Rare |
-| DH2 Core Rulebook | 154 | Basic | 90m | S/2/– | 1d10+7 E | 6 | 40 | 5 Full | Maximal, Overheats | 18 kg | — | Very Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 131 | official | Basic | 90m | S/2/– | 1d10+6 E | 6 | 20 | 8 Full | Recharge, Overheats | 11 kg | 3,000 | Very Rare |
+| BC Core Rulebook | 156 | official | Basic | 90m | S/2/– | 1d10+8E | 10 | 20 | 5 Full | Maximal, Overheats | 18 kg | — | Very Rare |
+| OW Core Rulebook | 175 | official | Basic | 90m | S/2/– | 1d10+7 E | 6 | 40 | 5 Full | Maximal, Overheat | 18 kg | — | Very Rare |
+| DH2 Core Rulebook | 154 | official | Basic | 90m | S/2/– | 1d10+7 E | 6 | 40 | 5 Full | Maximal, Overheats | 18 kg | — | Very Rare |
 
 ### Description
 
@@ -75,9 +75,9 @@ _Source: DH2 Core Rulebook, p. 156_
 
 ## Plasma Gun (Mezoa)
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Core Rulebook | 119 | Basic | 90m | S/2/– | 1d10+7 E | 6 | 40 | 5 Full | Overheat | 18 kg | Very Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT Core Rulebook | 119 | official | Basic | 90m | S/2/– | 1d10+7 E | 6 | 40 | 5 Full | Overheat | 18 kg | Very Rare |
 
 ### Description
 
@@ -87,9 +87,9 @@ _Source: RT Core Rulebook, p. 124_
 
 ## Mars-pattern Mark III Sunfury Assault Plasma Gun
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook (as “Mark III Sunfury”) | 178 | Basic | 80m | S/2/– | 1d10+10 E | 6 | 10 | 2 Full | Overheats, Recharge | 12 kg | 3,000 | Very Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook (as “Mark III Sunfury”) | 178 | official | Basic | 80m | S/2/– | 1d10+10 E | 6 | 10 | 2 Full | Overheats, Recharge | 12 kg | 3,000 | Very Rare |
 
 ### Description
 
@@ -101,9 +101,9 @@ _Source: DH1 The Inquisitor's Handbook, p. 175 (described under “Mars Pattern 
 
 ## Ryza-pattern Plasma Gun
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Ascension | 138 | Basic | 90m | S/2/– | 1d10+7 E | 7 | 40 | 5 Full | Overheats | 9 kg | Very Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Ascension | 138 | official | Basic | 90m | S/2/– | 1d10+7 E | 7 | 40 | 5 Full | Overheats | 9 kg | Very Rare |
 
 ### Description
 
@@ -113,9 +113,9 @@ _Source: DH1 Ascension, p. 141 (described under “Ryza-pattern Military Plasma 
 
 ## Asandre Plasma Gun
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT faithandcoin | 84 | Basic | 90m | S/2/– | 1d10+7 E | 6 | 40 | 5 Full | Overheat, Unstable | 18 kg | Very Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT faithandcoin | 84 | official | Basic | 90m | S/2/– | 1d10+7 E | 6 | 40 | 5 Full | Overheat, Unstable | 18 kg | Very Rare |
 
 ### Description
 

@@ -3,7 +3,7 @@ title: "Carapace Armour"
 slug: carapace-armour
 type: armour
 created: 2026-12-18
-updated: 2026-12-21
+updated: 2026-12-23
 lines: [dw]
 tags: [armour, line-dw]
 sources:
@@ -14,9 +14,9 @@ sources:
 
 ## Stats by game line
 
-| Source | Page | Locations | AP | Wt | Req | Renown |
-|---|---|---|---|---|---|---|
-| DW Core Rulebook | 166 | All | 6 | 15 kg | N/A | – |
+| Source | Page | Authority | Locations | AP | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|
+| DW Core Rulebook | 166 | official | All | 6 | 15 kg | N/A | – |
 
 ## Description
 

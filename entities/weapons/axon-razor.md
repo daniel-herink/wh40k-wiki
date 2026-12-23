@@ -3,7 +3,7 @@ title: "Axon Razor"
 slug: axon-razor
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [bc]
 tags: [weapon, line-bc]
 sources:
@@ -15,9 +15,9 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| BC Core Rulebook | 165 | Melee | — | 1d5 R | 4 | Crippling (5), Razor Sharp, | 1 kg | Near Unique |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| BC Core Rulebook | 165 | official | Melee | — | 1d5 R | 4 | Crippling (5), Razor Sharp, | 1 kg | Near Unique |
 
 ## Description
 

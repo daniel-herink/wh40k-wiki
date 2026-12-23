@@ -3,7 +3,7 @@ title: "Fusion Cascade (Tau Battlesuit)"
 slug: fusion-cascade-tau-battlesuit
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -16,9 +16,9 @@ class: ["Heavy"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|
-| RT taucharacterguide (as “Fusion Cascade”) | 36 | Heavy | 16m | –/3/6 | 1d10+12 E | 12 | 16 | 2 Full | 20 kg | Near Unique |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT taucharacterguide (as “Fusion Cascade”) | 36 | official | Heavy | 16m | –/3/6 | 1d10+12 E | 12 | 16 | 2 Full | 20 kg | Near Unique |
 
 ## Mounted on
 

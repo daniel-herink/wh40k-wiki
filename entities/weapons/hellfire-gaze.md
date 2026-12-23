@@ -3,7 +3,7 @@ title: "Hellfire Gaze"
 slug: hellfire-gaze
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [bc]
 tags: [weapon, line-bc]
 sources:
@@ -15,9 +15,9 @@ class: ["Heavy"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Special |
-|---|---|---|---|---|---|---|---|
-| BC Tome of Decay | 74 | Heavy | 20m | S/–/– | 2d10+16 X | 8 | Felling (4), Flame, Melta, Proven (4), Recharge |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Special |
+|---|---|---|---|---|---|---|---|---|
+| BC Tome of Decay | 74 | official | Heavy | 20m | S/–/– | 2d10+16 X | 8 | Felling (4), Flame, Melta, Proven (4), Recharge |
 
 ## Description
 

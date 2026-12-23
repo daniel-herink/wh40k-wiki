@@ -3,7 +3,7 @@ title: "Astartes Lascannon"
 slug: astartes-lascannon
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dw, bc]
 tags: [weapon, line-dw, line-bc]
 sources:
@@ -22,9 +22,9 @@ aliases: ["Hell Hammer Lascannon"]
 
 ## Astartes Lascannon
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW Core Rulebook | 146 | Heavy | 300m | S/–/– | 6d10+10 E | 10 | 6 | 2 Full | – | 75 kg | 30 | Respected |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DW Core Rulebook | 146 | official | Heavy | 300m | S/–/– | 6d10+10 E | 10 | 6 | 2 Full | – | 75 kg | 30 | Respected |
 
 ### Description
 
@@ -34,9 +34,9 @@ _Source: DW Core Rulebook, p. 150_
 
 ## Hell Hammer Lascannon
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| BC Core Rulebook | 155 | Heavy | 300m | S/–/– | 5d10+10 E | 10 | 5 | 2 Full | Proven (3) | 55 kg | Extremely Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| BC Core Rulebook | 155 | official | Heavy | 300m | S/–/– | 5d10+10 E | 10 | 5 | 2 Full | Proven (3) | 55 kg | Extremely Rare |
 
 ### Description
 

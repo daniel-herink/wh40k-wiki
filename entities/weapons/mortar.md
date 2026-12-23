@@ -3,7 +3,7 @@ title: "Mortar"
 slug: mortar
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [rt, ow]
 tags: [weapon, line-rt, line-ow]
 sources:
@@ -25,9 +25,9 @@ aliases: ["Accatran Automatic Mortar", "Mortar (Locke)", "Mortar (Voss)"]
 
 ## Mortar
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| OW Core Rulebook | 176 | Heavy | 50– 300m | S/–/– | † | † | 1 | Full | Inaccurate, Indirect (2)† | 41 kg | Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| OW Core Rulebook | 176 | official | Heavy | 50– 300m | S/–/– | † | † | 1 | Full | Inaccurate, Indirect (2)† | 41 kg | Rare |
 
 ### Description
 
@@ -37,9 +37,9 @@ _Source: OW Core Rulebook, p. 183_
 
 ## Mortar (Locke)
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT intothestorm | 114 | Heavy | 50- 300m | S/-/- | 2d10 X | 3 | 6 | 2 Full | Inaccurate, Blast (5) | 48 kg | Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT intothestorm | 114 | official | Heavy | 50- 300m | S/-/- | 2d10 X | 3 | 6 | 2 Full | Inaccurate, Blast (5) | 48 kg | Rare |
 
 ### Description
 
@@ -49,9 +49,9 @@ _Source: RT intothestorm, p. 116 (described under “Mortar”)_
 
 ## Mortar (Voss)
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT intothestorm | 114 | Heavy | 50- 300m | S/-/- | 2d10 X | 3 | 1 | Full | Inaccurate, Blast (5) | 41 kg | Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT intothestorm | 114 | official | Heavy | 50- 300m | S/-/- | 2d10 X | 3 | 1 | Full | Inaccurate, Blast (5) | 41 kg | Rare |
 
 ### Description
 
@@ -59,9 +59,9 @@ Same text as [Mortar (Locke)](#mortar-locke).
 
 ## Accatran Automatic Mortar
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| OW Hammer of The Emperor | 115 | Heavy | 25– 200m | S/–/ | 5† | † | 5 | 4 Full | Inaccurate, Indirect† | 50 kg | Very Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| OW Hammer of The Emperor | 115 | official | Heavy | 25– 200m | S/–/ | 5† | † | 5 | 4 Full | Inaccurate, Indirect† | 50 kg | Very Rare |
 
 ### Description
 

@@ -3,7 +3,7 @@ title: "Flintlock Pistol"
 slug: flintlock-pistol
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1, rt, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -19,13 +19,13 @@ class: ["Pistol"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 132 | Pistol | 15m | S/–/– | 1d10+2 I | 0 | 1 | 3 Full | Primitive, UnreliableInaccurate | 4 kg | 10 | Common |
-| RT Core Rulebook | 120 | Pistol | 15m | S/–/– | 1d10+2 I | 0 | 1 | 3 Full | Primitive, Unreliable, Inaccurate | 4 kg | — | Common |
-| BC Core Rulebook | 155 | Pistol | 15m | S/–/– | 1d10+2 I | 0 | 1 | 3 Full | Primitive (8), Innacurate, Unreliable | 3 kg | — | Common |
-| OW Core Rulebook | 176 | Pistol | 15m | S/–/– | 1d10+2 I | 0 | 1 | 3 Full | Primitive (8), Inaccurate, Unreliable | 3 kg | — | Common |
-| DH2 Dark Heresy Second Edtiion - Enemies Within | 44 | Pistol | 15m | S/–/– | 1d10+2 I | 0 | 1 | 2 Full | Inaccurate, Primitive (8), Unreliable | 3 kg | — | Common |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 132 | official | Pistol | 15m | S/–/– | 1d10+2 I | 0 | 1 | 3 Full | Primitive, UnreliableInaccurate | 4 kg | 10 | Common |
+| RT Core Rulebook | 120 | official | Pistol | 15m | S/–/– | 1d10+2 I | 0 | 1 | 3 Full | Primitive, Unreliable, Inaccurate | 4 kg | — | Common |
+| BC Core Rulebook | 155 | official | Pistol | 15m | S/–/– | 1d10+2 I | 0 | 1 | 3 Full | Primitive (8), Innacurate, Unreliable | 3 kg | — | Common |
+| OW Core Rulebook | 176 | official | Pistol | 15m | S/–/– | 1d10+2 I | 0 | 1 | 3 Full | Primitive (8), Inaccurate, Unreliable | 3 kg | — | Common |
+| DH2 Dark Heresy Second Edtiion - Enemies Within | 44 | official | Pistol | 15m | S/–/– | 1d10+2 I | 0 | 1 | 2 Full | Inaccurate, Primitive (8), Unreliable | 3 kg | — | Common |
 
 ## Description
 

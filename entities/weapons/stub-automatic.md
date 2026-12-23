@@ -3,7 +3,7 @@ title: "Stub Automatic"
 slug: stub-automatic
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1, rt, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -32,13 +32,13 @@ aliases: ["Dorcas Pattern", "Dorcas-pattern Trophy Stub Automatic"]
 
 ## Stub Automatic
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 131 | Pistol | 30m | S/3/– | 1d10+3 I | 0 | 9 | Full | — | 1.5 kg | 50 | Plentiful |
-| RT Core Rulebook | 119 | Pistol | 30m | S/3/– | 1d10+3 I | 0 | 9 | Full | – | 1.5 kg | — | Plentiful |
-| BC Core Rulebook | 155 | Pistol | 30m | S/3/– | 1d10+3 I | 0 | 9 | Full | — | 1.5 kg | — | Average |
-| OW Core Rulebook | 175 | Pistol | 30m | S/3/– | 1d10+3 I | 0 | 9 | Full | — | 1.5 kg | — | Average |
-| DH2 Core Rulebook | 154 | Pistol | 30m | S/3/– | 1d10+3 I | 0 | 9 | Full | — | 1.5 kg | — | Average |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 131 | official | Pistol | 30m | S/3/– | 1d10+3 I | 0 | 9 | Full | — | 1.5 kg | 50 | Plentiful |
+| RT Core Rulebook | 119 | official | Pistol | 30m | S/3/– | 1d10+3 I | 0 | 9 | Full | – | 1.5 kg | — | Plentiful |
+| BC Core Rulebook | 155 | official | Pistol | 30m | S/3/– | 1d10+3 I | 0 | 9 | Full | — | 1.5 kg | — | Average |
+| OW Core Rulebook | 175 | official | Pistol | 30m | S/3/– | 1d10+3 I | 0 | 9 | Full | — | 1.5 kg | — | Average |
+| DH2 Core Rulebook | 154 | official | Pistol | 30m | S/3/– | 1d10+3 I | 0 | 9 | Full | — | 1.5 kg | — | Average |
 
 ### Description
 
@@ -72,9 +72,9 @@ _Source: DH2 Core Rulebook, p. 157_
 
 ## Dorcas-pattern Trophy Stub Automatic
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook (as “Dorcas Pattern”) | 178 | Pistol | 30m | S/3/– | 1d10+3 I | 0 | 9 | Half | — | 1.5 kg | 150 | Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook (as “Dorcas Pattern”) | 178 | official | Pistol | 30m | S/3/– | 1d10+3 I | 0 | 9 | Half | — | 1.5 kg | 150 | Rare |
 
 ### Description
 

@@ -3,7 +3,7 @@ title: "Reaper Autocannon"
 slug: reaper-autocannon
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [bc]
 tags: [weapon, line-bc]
 sources:
@@ -15,9 +15,9 @@ class: ["Heavy"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| BC Core Rulebook | 155 | Heavy | 300m | S/4/– | 3d10+8 I | 6 | 40 | 2 Full | Reliable, Twin-Linked | 60 kg | Extremely Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| BC Core Rulebook | 155 | official | Heavy | 300m | S/4/– | 3d10+8 I | 6 | 40 | 2 Full | Reliable, Twin-Linked | 60 kg | Extremely Rare |
 
 ## Description
 

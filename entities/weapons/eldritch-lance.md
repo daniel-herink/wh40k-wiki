@@ -3,7 +3,7 @@ title: "Eldritch Lance"
 slug: eldritch-lance
 type: weapon
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -16,10 +16,10 @@ class: ["Basic", "Melee"]
 
 ## Stats by game line
 
-| Source | Page | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special |
-|---|---|---|---|---|---|---|---|---|---|---|
-| DW outerreach | 125 | Ranged | Basic | 200m | S/–/– | 2d10+8 E | 8 | – | – | Accurate, Felling (1), Volatile |
-| DW outerreach | 125 | Melee | Melee | — | — | 1d10+4 E | 6 | — | — | Felling (1), Power Field |
+| Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| DW outerreach | 125 | official | Ranged | Basic | 200m | S/–/– | 2d10+8 E | 8 | – | – | Accurate, Felling (1), Volatile |
+| DW outerreach | 125 | official | Melee | Melee | — | — | 1d10+4 E | 6 | — | — | Felling (1), Power Field |
 
 ## Description
 

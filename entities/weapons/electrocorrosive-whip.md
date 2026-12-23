@@ -3,7 +3,7 @@ title: "Electrocorrosive Whip"
 slug: electrocorrosive-whip
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -15,9 +15,9 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| RT The Soul Reaver | 113 | Melee | 3m | 1d10+4 R | 8 | Flexible, Shocking | 2 kg | Rare |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| RT The Soul Reaver | 113 | official | Melee | 3m | 1d10+4 R | 8 | Flexible, Shocking | 2 kg | Rare |
 
 ## Description
 

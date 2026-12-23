@@ -3,7 +3,7 @@ title: "Cyclic Ion Blaster (Tau Battlesuit)"
 slug: cyclic-ion-blaster-tau-battlesuit
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -16,9 +16,9 @@ class: ["Heavy"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT taucharacterguide (as “Cyclic Ion Blaster”) | 36 | Heavy | 50m | S/3/6 | 2d10+5 E | 6 | 100 | 2 Full | Overcharge (4) | 25 kg | Near Unique |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT taucharacterguide (as “Cyclic Ion Blaster”) | 36 | official | Heavy | 50m | S/3/6 | 2d10+5 E | 6 | 100 | 2 Full | Overcharge (4) | 25 kg | Near Unique |
 
 ## Mounted on
 

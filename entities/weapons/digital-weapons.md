@@ -3,7 +3,7 @@ title: "Digital Weapons"
 slug: digital-weapons
 type: weapon
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1, rt, dh2]
 tags: [weapon, line-dh1, line-rt, line-dh2]
 sources:
@@ -24,11 +24,11 @@ aliases: ["Digi-Weapon", "Digi-flamer", "Digi-las", "Digi-laser", "Digi-melta", 
 
 ## Digital Laser
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Daemon Hunter | 68 | Pistol | 4m | S/–/– | 1d10+3 E | 7 | 1 | Special | Reliable | 0.1 kg | 9000 | Unique |
-| DH1 Ascension (as “Digi-las”) | 138 | Pistol | 3m | S/–/– | 2d5+5 E | 5 | 1 | Special | — | 0.1 kg | — | Extremely Rare |
-| RT Core Rulebook (as “Digi-laser”) | 129 | Pistol | 3m | S/–/– | 1d10+3 E | 7 | 1 | Full | Reliable | 0.5 kg | — | Extremely Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Daemon Hunter | 68 | official | Pistol | 4m | S/–/– | 1d10+3 E | 7 | 1 | Special | Reliable | 0.1 kg | 9000 | Unique |
+| DH1 Ascension (as “Digi-las”) | 138 | official | Pistol | 3m | S/–/– | 2d5+5 E | 5 | 1 | Special | — | 0.1 kg | — | Extremely Rare |
+| RT Core Rulebook (as “Digi-laser”) | 129 | official | Pistol | 3m | S/–/– | 1d10+3 E | 7 | 1 | Full | Reliable | 0.5 kg | — | Extremely Rare |
 
 Equivalent weapon: [Hellpistol (Lucius)](hellpistol.md#hellpistol-lucius).
 
@@ -40,33 +40,33 @@ _Source: DH1 Daemon Hunter, p. 68_
 
 ## Digi-flamer
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Core Rulebook | 129 | Pistol | 3m | S/–/– | 1d10+4 E | 2 | 1 | Full | Flame | 0.5 kg | Extremely Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT Core Rulebook | 129 | official | Pistol | 3m | S/–/– | 1d10+4 E | 2 | 1 | Full | Flame | 0.5 kg | Extremely Rare |
 
 Equivalent weapon: [Hand Flamer (Mezoa)](hand-flamer.md#hand-flamer-mezoa).
 
 ## Digi-melta
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Core Rulebook | 129 | Pistol | 3m | S/–/– | 2d10+4 E | 12 | 1 | Full | — | 0.5 kg | Extremely Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT Core Rulebook | 129 | official | Pistol | 3m | S/–/– | 2d10+4 E | 12 | 1 | Full | — | 0.5 kg | Extremely Rare |
 
 Equivalent weapon: [Inferno Pistol (Mars)](inferno-pistol.md#inferno-pistol-mars).
 
 ## Digi-needler
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Core Rulebook | 129 | Pistol | 3m | S/–/– | 1d10 R | 0 | 1 | Full | Toxic | 0.5 kg | Extremely Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT Core Rulebook | 129 | official | Pistol | 3m | S/–/– | 1d10 R | 0 | 1 | Full | Toxic | 0.5 kg | Extremely Rare |
 
 Equivalent weapon: [Needle Pistol](needle-pistol.md).
 
 ## Digi-Weapon
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH2 Enemies Without | 46 | Pistol | 3m | S/–/– | 1d10+2 E | 0 | 1 | – | Reliable | 0.5 kg | Near Unique |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH2 Enemies Without | 46 | official | Pistol | 3m | S/–/– | 1d10+2 E | 0 | 1 | – | Reliable | 0.5 kg | Near Unique |
 
 ### Description
 
@@ -76,6 +76,6 @@ _Source: DH2 Enemies Without, p. 44_
 
 ## Digital Explosive
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|
-| DH1 Ascension | 138 | Thrown | SBx3 | S/–/– | 3d10 X | 5 | Blast (3) | 0.1 kg | Extremely Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Ascension | 138 | official | Thrown | SBx3 | S/–/– | 3d10 X | 5 | Blast (3) | 0.1 kg | Extremely Rare |

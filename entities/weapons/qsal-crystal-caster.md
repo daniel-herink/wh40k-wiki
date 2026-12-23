@@ -3,7 +3,7 @@ title: "Q'Sal Crystal Caster"
 slug: qsal-crystal-caster
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [bc]
 tags: [weapon, line-bc]
 sources:
@@ -15,9 +15,9 @@ class: ["Pistol"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| BC Tome of Fate | 40 | Pistol | 15m | S/–/– | 1d10+4 E | 5 | N/A | Full | Razor Sharp, Crippling (6)† | 0.5 kg | Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| BC Tome of Fate | 40 | official | Pistol | 15m | S/–/– | 1d10+4 E | 5 | N/A | Full | Razor Sharp, Crippling (6)† | 0.5 kg | Rare |
 
 ## Description
 

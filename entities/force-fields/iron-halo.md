@@ -3,7 +3,7 @@ title: "Iron Halo"
 slug: iron-halo
 type: force-field
 created: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-23
 lines: [dw]
 tags: [force-field, line-dw]
 sources:
@@ -14,9 +14,9 @@ sources:
 
 ## Stats by game line
 
-| Source | Page | Protection | Overload | Wt | Req | Renown |
-|---|---|---|---|---|---|---|
-| DW Core Rulebook | 167 | 50 | 01 | 0.5 kg | 40 | Hero |
+| Source | Page | Authority | Protection | Overload | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|
+| DW Core Rulebook | 167 | official | 50 | 01 | 0.5 kg | 40 | Hero |
 
 ## Description
 

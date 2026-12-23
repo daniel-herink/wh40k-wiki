@@ -3,7 +3,7 @@ title: "Death World Beast Hide Vest"
 slug: death-world-beast-hide-vest
 type: armour
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [ow]
 tags: [armour, line-ow, no-description]
 sources:
@@ -14,9 +14,9 @@ sources:
 
 ## Stats by game line
 
-| Source | Page | Locations | AP | Wt | Availability |
-|---|---|---|---|---|---|
-| OW Core Rulebook | 196 | Body | 6 | 20 kg | Very Rare |
+| Source | Page | Authority | Locations | AP | Wt | Availability |
+|---|---|---|---|---|---|---|
+| OW Core Rulebook | 196 | official | Body | 6 | 20 kg | Very Rare |
 
 ## Description
 

@@ -3,7 +3,7 @@ title: "Grimtoof 's Bane"
 slug: grimtoof-s-bane
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [ow]
 tags: [weapon, line-ow]
 sources:
@@ -15,9 +15,9 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| OW Salvaging Solace | 15 | Melee | — | — | 1d10+4 R | 0 | — | — | Tearing, Felling (4) | 4 kg | Near Unique |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| OW Salvaging Solace | 15 | official | Melee | — | — | 1d10+4 R | 0 | — | — | Tearing, Felling (4) | 4 kg | Near Unique |
 
 ## Description
 

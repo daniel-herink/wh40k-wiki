@@ -3,7 +3,7 @@ title: "Warpflame Vents"
 slug: warpflame-vents
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [bc]
 tags: [weapon, line-bc]
 sources:
@@ -15,9 +15,9 @@ class: ["Heavy"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Special |
-|---|---|---|---|---|---|---|---|
-| BC Tome of Decay | 56 | Heavy | 5m | S/–/– | 1d10+9 E | 4 | Spray, Flame, Hallucinogenic (3) |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Special |
+|---|---|---|---|---|---|---|---|---|
+| BC Tome of Decay | 56 | official | Heavy | 5m | S/–/– | 1d10+9 E | 4 | Spray, Flame, Hallucinogenic (3) |
 
 ## Description
 

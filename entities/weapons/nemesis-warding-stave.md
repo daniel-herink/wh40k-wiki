@@ -3,7 +3,7 @@ title: "Nemesis Warding Stave"
 slug: nemesis-warding-stave
 type: weapon
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -15,9 +15,9 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Dam | Pen | Special | Wt | Min. Rank |
-|---|---|---|---|---|---|---|---|
-| DH1 Daemon Hunter | 132 | Melee | 1d10+1 I | 0 | Power Field, Sanctified, Defensive | 5 kg | 6 |
+| Source | Page | Authority | Class | Dam | Pen | Special | Wt | Min. Rank |
+|---|---|---|---|---|---|---|---|---|
+| DH1 Daemon Hunter | 132 | official | Melee | 1d10+1 I | 0 | Power Field, Sanctified, Defensive | 5 kg | 6 |
 
 ## Description
 

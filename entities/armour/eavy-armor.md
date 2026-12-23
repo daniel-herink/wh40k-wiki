@@ -3,7 +3,7 @@ title: "‘Eavy Armor"
 slug: eavy-armor
 type: armour
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [rt]
 tags: [armour, line-rt]
 sources:
@@ -14,9 +14,9 @@ sources:
 
 ## Stats by game line
 
-| Source | Page | Locations | AP | Wt | Availability |
-|---|---|---|---|---|---|
-| RT intothestorm | 146 | Body, Legs | 4 | 8 kg | Very Rare/Scarce |
+| Source | Page | Authority | Locations | AP | Wt | Availability |
+|---|---|---|---|---|---|---|
+| RT intothestorm | 146 | official | Body, Legs | 4 | 8 kg | Very Rare/Scarce |
 
 ## Description
 

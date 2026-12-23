@@ -3,7 +3,7 @@ title: "Persuader Lasgun"
 slug: persuader-lasgun
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -15,9 +15,9 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT faithandcoin | 82 | Basic | 40m | S/3/10 | 1d10+2 E | 0 | 30† | Full | Inaccurate | 3.5 kg | Scarce |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT faithandcoin | 82 | official | Basic | 40m | S/3/10 | 1d10+2 E | 0 | 30† | Full | Inaccurate | 3.5 kg | Scarce |
 
 ## Description
 

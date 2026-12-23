@@ -3,7 +3,7 @@ title: "Truncheon"
 slug: truncheon
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [rt, ow, dh2]
 tags: [weapon, line-rt, line-ow, line-dh2]
 sources:
@@ -17,11 +17,11 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| RT Core Rulebook | 132 | Melee | — | 1d10 I | 0 | Primitive | 2 kg | Plentiful |
-| OW Core Rulebook | 186 | Melee | — | 1d10 I | 0 | Ogryn-Proof, Primitive (7) | 2 kg | Plentiful |
-| DH2 Core Rulebook | 160 | Melee | — | 1d10 I | 0 | Primitive (7) | 2 kg | Plentiful |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| RT Core Rulebook | 132 | official | Melee | — | 1d10 I | 0 | Primitive | 2 kg | Plentiful |
+| OW Core Rulebook | 186 | official | Melee | — | 1d10 I | 0 | Ogryn-Proof, Primitive (7) | 2 kg | Plentiful |
+| DH2 Core Rulebook | 160 | official | Melee | — | 1d10 I | 0 | Primitive (7) | 2 kg | Plentiful |
 
 ## Description
 

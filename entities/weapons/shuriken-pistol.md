@@ -3,13 +3,14 @@ title: "Shuriken Pistol"
 slug: shuriken-pistol
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1, rt, dh2]
 tags: [weapon, line-dh1, line-rt, line-dh2]
 sources:
   - "dh1/dh1-creatures-anathema p86"
   - "rt/rt-corerulebook p129"
   - "dh2/dh2-enemies-without p48"
+  - "rt/rt-eldar-character-guide p54"
 class: ["Pistol"]
 ---
 
@@ -17,11 +18,12 @@ class: ["Pistol"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Creatures Anathema | 86 | Pistol | 20m | S/3/5 | 1d10+2 R | 4 | 40 | 2 Full | Reliable | 1.2 kg | 5,000 | Very Rare |
-| RT Core Rulebook | 129 | Pistol | 30m | S/3/5 | 1d10+2 R | 4 | 40 | 2 Full | Reliable | 1.2 kg | — | Very Rare |
-| DH2 Enemies Without | 48 | Pistol | 30m | S/3/– | 1d10+4 R | 3 | 60 | Full | Razor Sharp, Reliable | 1.2 kg | — | Very Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Creatures Anathema | 86 | official | Pistol | 20m | S/3/5 | 1d10+2 R | 4 | 40 | 2 Full | Reliable | 1.2 kg | 5,000 | Very Rare |
+| RT Core Rulebook | 129 | official | Pistol | 30m | S/3/5 | 1d10+2 R | 4 | 40 | 2 Full | Reliable | 1.2 kg | — | Very Rare |
+| DH2 Enemies Without | 48 | official | Pistol | 30m | S/3/– | 1d10+4 R | 3 | 60 | Full | Razor Sharp, Reliable | 1.2 kg | — | Very Rare |
+| RT Eldar Character Guide | 54 | fan | Pistol | 30m | S/3/5 | 1d10+2 R | 4 | 40 | 2 Full | Reliable | 1.2 kg | — | Common |
 
 ## Description
 
@@ -40,3 +42,9 @@ _Source: RT Core Rulebook, p. 130_
 Relatively common for Eldar weaponry, many in the Faceless Trade carry one of these pistols to both impress and intimidate. Members of the Cerulean Pact especially admire shuriken pistols as a sign of their prowess in smuggling Eldar devices.
 
 _Source: DH2 Enemies Without, p. 47_
+
+### Rogue Trader – Eldar Character Guide (fan)
+
+Shuriken weapons are graceful dealers of death that use sophisticated gravity accelerators to hurl volleys of miniature razor disks to literally slice their victims apart in seconds. The enigmatic alien Eldar create these weapons, and many of their warriors carry a shuriken pistol as a sidearm.
+
+_Source: RT Eldar Character Guide, p. 46 (fan)_

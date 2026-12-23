@@ -3,7 +3,7 @@ title: "Ion Accelerator (Tau Battlesuit)"
 slug: ion-accelerator-tau-battlesuit
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -16,9 +16,9 @@ class: ["Heavy"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT taucharacterguide (as “Ion Accelerator”) | 36 | Heavy | 200m | S/3/6 | 3d10+5 E | 10 | 90 | 2 Full | Overcharge (8) | 45 kg | Near Unique |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT taucharacterguide (as “Ion Accelerator”) | 36 | official | Heavy | 200m | S/3/6 | 3d10+5 E | 10 | 90 | 2 Full | Overcharge (8) | 45 kg | Near Unique |
 
 ## Mounted on
 

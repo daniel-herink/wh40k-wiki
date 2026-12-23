@@ -3,7 +3,7 @@ title: "Assault Gauntlet"
 slug: assault-gauntlet
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -15,9 +15,9 @@ class: ["Pistol"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|
-| RT intothestorm | 121 | Pistol | 20m | S/–/8 | 1d10+4 I | 2 | 24 | 4 Full | 3 kg | Very Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT intothestorm | 121 | official | Pistol | 20m | S/–/8 | 1d10+4 I | 2 | 24 | 4 Full | 3 kg | Very Rare |
 
 ## Description
 

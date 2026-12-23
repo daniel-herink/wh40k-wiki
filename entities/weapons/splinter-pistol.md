@@ -3,7 +3,7 @@ title: "Splinter Pistol"
 slug: splinter-pistol
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1, rt, dh2]
 tags: [weapon, line-dh1, line-rt, line-dh2]
 sources:
@@ -11,6 +11,7 @@ sources:
   - "rt/rt-intothestorm p121"
   - "rt/rt-the-soul-reaver p110"
   - "dh2/dh2-enemies-without p48"
+  - "rt/rt-eldar-character-guide p54"
 class: ["Exotic", "Pistol"]
 ---
 
@@ -18,18 +19,25 @@ class: ["Exotic", "Pistol"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Purge the Unclean | 90 | Exotic | 50m | S/3/6 | 1d10 R | 3 | 120 | 2 Full | Hail of Splinters | 1 kg | — |
-| RT intothestorm | 121 | Pistol | 50m | S/3/– | 1d10+2 R | 3 | 120 | 2 Full | Toxic | 1 kg | Extremely Rare |
-| RT The Soul Reaver | 110 | Pistol | 50m | S/3/– | 1d10+2 R | 3 | 120 | 2 Full | Toxic | 1 kg | Common |
-| DH2 Enemies Without | 48 | Pistol | 30m | S/3/– | 1d10+2 R | 3 | 120 | 2 Full | Toxic (1) | 1.5 kg | Very Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Purge the Unclean | 90 | official | Exotic | 50m | S/3/6 | 1d10 R | 3 | 120 | 2 Full | Hail of Splinters | 1 kg | — |
+| RT intothestorm | 121 | official | Pistol | 50m | S/3/– | 1d10+2 R | 3 | 120 | 2 Full | Toxic | 1 kg | Extremely Rare |
+| RT The Soul Reaver | 110 | official | Pistol | 50m | S/3/– | 1d10+2 R | 3 | 120 | 2 Full | Toxic | 1 kg | Common |
+| DH2 Enemies Without | 48 | official | Pistol | 30m | S/3/– | 1d10+2 R | 3 | 120 | 2 Full | Toxic (1) | 1.5 kg | Very Rare |
+| RT Eldar Character Guide | 54 | fan | Pistol | 50m | S/3/– | 1d10+2 R | 3 | 100 | 2 Full | Toxic | 1 kg | Extremely Rare |
 
 ## Description
 
 Often found with both sadistic Eldar slavers and those hunting them, these pistols are the smallest type of splinter weapon, but are still as cruel and deadly as any other. Firing slivers of poisoned crystals, they ensure painful deaths. Many splinter pistols have bladed attachments, and as such each counts as a knife with the Mono weapon modification when used in melee combat.
 
 _Source: DH2 Enemies Without, p. 48_
+
+### Rogue Trader – Eldar Character Guide (fan)
+
+These cruel weapons used by Eldar pirates and raiders are a fearsome sight to many a merchant vessel’s crew. The crystalline ammunition is broken into tiny splinters in the firing process, emerging from the weapon as a high-speed cloud of deadly projectiles. The crystals often contain virulent toxins, such that even the tiniest cut can cause festering wounds of intense pain. The weapons themselves carry a wide variety of cutting blades and combat attachments, making them doubly useful in closequarters fighting. Like all Eldar weaponry, they are surprisingly lightweight and deceptively fragile in appearances. In Melee combat, a Splinter Pistol counts as a Mono-Knife; a Splinter Rifle counts as a Mono-Spear.
+
+_Source: RT Eldar Character Guide, p. 46 (fan)_
 
 ## Category notes
 

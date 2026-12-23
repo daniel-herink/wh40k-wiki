@@ -3,7 +3,7 @@ title: "Mesh-Weave Clothing"
 slug: mesh-weave-clothing
 type: armour
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [rt]
 tags: [armour, line-rt]
 sources:
@@ -14,9 +14,9 @@ sources:
 
 ## Stats by game line
 
-| Source | Page | Locations | AP | Wt | Availability |
-|---|---|---|---|---|---|
-| RT hostileacquisitions | 63 | Arms, Body, Legs | 3 | 1 kg | Extremely Rare |
+| Source | Page | Authority | Locations | AP | Wt | Availability |
+|---|---|---|---|---|---|---|
+| RT hostileacquisitions | 63 | official | Arms, Body, Legs | 3 | 1 kg | Extremely Rare |
 
 ## Description
 

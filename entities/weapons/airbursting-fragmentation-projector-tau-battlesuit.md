@@ -3,7 +3,7 @@ title: "Airbursting Fragmentation Projector (Tau Battlesuit)"
 slug: airbursting-fragmentation-projector-tau-battlesuit
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [rt, dw]
 tags: [weapon, line-rt, line-dw]
 sources:
@@ -17,10 +17,10 @@ class: ["Heavy"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT taucharacterguide (as “Airbursting Fragmentation Projector”) | 36 | Heavy | 60m | S/–/– | 2d10 X | 3 | 12 | 2 Full | Blast (4) | 20 kg | Near Unique |
-| DW markofthexenos (as “Airbursting Fragmentation Launcher”) | 11 | Heavy | 60m | S/–/– | 1d10+5 X | 4 | — | — | Arm Weapon Mounting, Blast (5), Devastating (2) | — | — |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT taucharacterguide (as “Airbursting Fragmentation Projector”) | 36 | official | Heavy | 60m | S/–/– | 2d10 X | 3 | 12 | 2 Full | Blast (4) | 20 kg | Near Unique |
+| DW markofthexenos (as “Airbursting Fragmentation Launcher”) | 11 | official | Heavy | 60m | S/–/– | 1d10+5 X | 4 | — | — | Arm Weapon Mounting, Blast (5), Devastating (2) | — | — |
 
 ## Mounted on
 

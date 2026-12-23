@@ -3,7 +3,7 @@ title: "Cybernetics"
 slug: gear/cybernetics
 type: gear-category
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [gear, cybernetics] 
 sources:
@@ -118,9 +118,9 @@ sources:
 
 ## Aetheric Wave-spars
 
-| Source | Page | Availability |
-|---|---|---|
-| RT hostileacquisitions (as “Ætheric Wave-spars”) | 69 | Very Rare |
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT hostileacquisitions (as “Ætheric Wave-spars”) | 69 | official | Very Rare |
 
 ### Description
 
@@ -130,9 +130,9 @@ _Source: RT hostileacquisitions, p. 69_
 
 ## Astartes Servo-Arm
 
-| Source | Page | Req | Renown |
-|---|---|---|---|
-| DW Core Rulebook | 179 | 30 | – |
+| Source | Page | Authority | Req | Renown |
+|---|---|---|---|---|
+| DW Core Rulebook | 179 | official | 30 | – |
 
 ### Description
 
@@ -142,9 +142,9 @@ _Source: DW Core Rulebook, p. 178_
 
 ## Astartes Servo-Harness
 
-| Source | Page | Req | Renown |
-|---|---|---|---|
-| DW Core Rulebook | 179 | 50 | Famed |
+| Source | Page | Authority | Req | Renown |
+|---|---|---|---|---|
+| DW Core Rulebook | 179 | official | 50 | Famed |
 
 ### Description
 
@@ -154,9 +154,9 @@ _Source: DW Core Rulebook, p. 178_
 
 ## Augmented Senses
 
-| Source | Page | Availability |
-|---|---|---|
-| RT Core Rulebook | 153 | Rare |
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT Core Rulebook | 153 | official | Rare |
 
 ### Description
 
@@ -166,13 +166,13 @@ _Source: RT Core Rulebook, p. 149_
 
 ## Augur Array
 
-| Source | Page | Cost | Availability | Req | Renown |
-|---|---|---|---|---|---|
-| DH1 Core Rulebook (as “Auger Arrays”) | 154 | 1,000 | Rare | — | — |
-| RT Core Rulebook | 153 | — | Rare | — | — |
-| DW Core Rulebook (as “Auger Array”) | 179 | — | — | 15 | – |
-| OW Core Rulebook | 205 | — | Rare | — | — |
-| DH2 Core Rulebook | 183 | — | Rare | — | — |
+| Source | Page | Authority | Cost | Availability | Req | Renown |
+|---|---|---|---|---|---|---|
+| DH1 Core Rulebook (as “Auger Arrays”) | 154 | official | 1,000 | Rare | — | — |
+| RT Core Rulebook | 153 | official | — | Rare | — | — |
+| DW Core Rulebook (as “Auger Array”) | 179 | official | — | — | 15 | – |
+| OW Core Rulebook | 205 | official | — | Rare | — | — |
+| DH2 Core Rulebook | 183 | official | — | Rare | — | — |
 
 ### Description
 
@@ -204,10 +204,10 @@ _Source: DH2 Core Rulebook, p. 182_
 
 ## Autosanguine
 
-| Source | Page | Availability |
-|---|---|---|
-| OW Core Rulebook | 205 | Very Rare |
-| DH2 Core Rulebook | 183 | Very Rare |
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| OW Core Rulebook | 205 | official | Very Rare |
+| DH2 Core Rulebook | 183 | official | Very Rare |
 
 ### Description
 
@@ -227,11 +227,11 @@ _Source: DH2 Core Rulebook, p. 182_
 
 ## Baleful Eye
 
-| Source | Page | Availability |
-|---|---|---|
-| RT Core Rulebook | 153 | Near Unique |
-| OW Core Rulebook | 205 | Near Unique |
-| DH2 Core Rulebook | 183 | Near Unique |
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT Core Rulebook | 153 | official | Near Unique |
+| OW Core Rulebook | 205 | official | Near Unique |
+| DH2 Core Rulebook | 183 | official | Near Unique |
 
 ### Description
 
@@ -253,12 +253,12 @@ _Source: DH2 Core Rulebook, p. 183_
 
 ## Ballistic Mechadendrite
 
-| Source | Page | Cost | Availability |
-|---|---|---|---|
-| DH1 Core Rulebook | 154 | 600 | Adeptus |
-| RT Core Rulebook | 153 | — | Very Rare† |
-| BC Core Rulebook | 193 | — | Very Rare |
-| OW Core Rulebook | 205 | — | Very Rare† |
+| Source | Page | Authority | Cost | Availability |
+|---|---|---|---|---|
+| DH1 Core Rulebook | 154 | official | 600 | Adeptus |
+| RT Core Rulebook | 153 | official | — | Very Rare† |
+| BC Core Rulebook | 193 | official | — | Very Rare |
+| OW Core Rulebook | 205 | official | — | Very Rare† |
 
 ### Description
 
@@ -290,13 +290,13 @@ _Source: OW Core Rulebook, p. 206_
 
 ## Bionic Arm
 
-| Source | Page | Cost | Availability | Req | Renown |
-|---|---|---|---|---|---|
-| DH1 Core Rulebook | 154 | 1,000 | Scarce | — | — |
-| DW Core Rulebook | 179 | — | — | 15 | – |
-| BC Core Rulebook | 193 | — | Scarce | — | — |
-| OW Core Rulebook | 205 | — | Scarce | — | — |
-| DH2 Core Rulebook | 183 | — | Scarce | — | — |
+| Source | Page | Authority | Cost | Availability | Req | Renown |
+|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 154 | official | 1,000 | Scarce | — | — |
+| DW Core Rulebook | 179 | official | — | — | 15 | – |
+| BC Core Rulebook | 193 | official | — | Scarce | — | — |
+| OW Core Rulebook | 205 | official | — | Scarce | — | — |
+| DH2 Core Rulebook | 183 | official | — | Scarce | — | — |
 
 ### Description
 
@@ -330,12 +330,12 @@ _Source: DH2 Core Rulebook, p. 181_
 
 ## Bionic Heart
 
-| Source | Page | Availability | Req | Renown |
-|---|---|---|---|---|
-| RT Core Rulebook | 153 | Rare | — | — |
-| DW Core Rulebook | 179 | — | 15 | – |
-| OW Core Rulebook | 205 | Very Rare | — | — |
-| DH2 Core Rulebook | 183 | Very Rare | — | — |
+| Source | Page | Authority | Availability | Req | Renown |
+|---|---|---|---|---|---|
+| RT Core Rulebook | 153 | official | Rare | — | — |
+| DW Core Rulebook | 179 | official | — | 15 | – |
+| OW Core Rulebook | 205 | official | Very Rare | — | — |
+| DH2 Core Rulebook | 183 | official | Very Rare | — | — |
 
 ### Description
 
@@ -353,10 +353,10 @@ _Source: DW Core Rulebook, p. 178_
 
 ## Bionic Legs
 
-| Source | Page | Availability |
-|---|---|---|
-| OW Core Rulebook | 205 | Scarce |
-| DH2 Core Rulebook | 183 | Scarce |
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| OW Core Rulebook | 205 | official | Scarce |
+| DH2 Core Rulebook | 183 | official | Scarce |
 
 ### Description
 
@@ -372,9 +372,9 @@ _Source: DH2 Core Rulebook, p. 182_
 
 ## Bionic Legs/Locomotion
 
-| Source | Page | Availability |
-|---|---|---|
-| BC Core Rulebook | 193 | Scarce |
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| BC Core Rulebook | 193 | official | Scarce |
 
 ### Description
 
@@ -384,9 +384,9 @@ _Source: BC Core Rulebook, p. 190 (described under “Bionic Legs”)_
 
 ## Bionic Limb
 
-| Source | Page | Availability |
-|---|---|---|
-| RT Core Rulebook | 153 | Scarce |
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT Core Rulebook | 153 | official | Scarce |
 
 ### Description
 
@@ -396,10 +396,10 @@ _Source: RT Core Rulebook, p. 148 (described under “Bionic Replacement Limbs a
 
 ## Bionic Locomotion
 
-| Source | Page | Cost | Availability |
-|---|---|---|---|
-| DH1 Core Rulebook | 154 | 1,500 | Scarce |
-| RT Core Rulebook | 153 | — | Scarce |
+| Source | Page | Authority | Cost | Availability |
+|---|---|---|---|---|
+| DH1 Core Rulebook | 154 | official | 1,500 | Scarce |
+| RT Core Rulebook | 153 | official | — | Scarce |
 
 ### Description
 
@@ -411,9 +411,9 @@ Same text in: RT Core Rulebook p. 149.
 
 ## Bionic Locomotion (Legs etc)
 
-| Source | Page | Req | Renown |
-|---|---|---|---|
-| DW Core Rulebook | 179 | 15 | – |
+| Source | Page | Authority | Req | Renown |
+|---|---|---|---|---|
+| DW Core Rulebook | 179 | official | 15 | – |
 
 ### Description
 
@@ -423,14 +423,14 @@ _Source: DW Core Rulebook, p. 179_
 
 ## Bionic Respiratory System
 
-| Source | Page | Cost | Availability | Req | Renown |
-|---|---|---|---|---|---|
-| DH1 Core Rulebook | 154 | 800 | Rare | — | — |
-| RT Core Rulebook | 153 | — | Rare | — | — |
-| DW Core Rulebook | 179 | — | — | 10 | – |
-| BC Core Rulebook | 193 | — | Rare | — | — |
-| OW Core Rulebook | 205 | — | Rare | — | — |
-| DH2 Core Rulebook | 183 | — | Rare | — | — |
+| Source | Page | Authority | Cost | Availability | Req | Renown |
+|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 154 | official | 800 | Rare | — | — |
+| RT Core Rulebook | 153 | official | — | Rare | — | — |
+| DW Core Rulebook | 179 | official | — | — | 10 | – |
+| BC Core Rulebook | 193 | official | — | Rare | — | — |
+| OW Core Rulebook | 205 | official | — | Rare | — | — |
+| DH2 Core Rulebook | 183 | official | — | Rare | — | — |
 
 ### Description
 
@@ -466,9 +466,9 @@ _Source: DH2 Core Rulebook, p. 182_
 
 ## Bionic Senses
 
-| Source | Page | Availability |
-|---|---|---|
-| DH2 Core Rulebook | 183 | Rare |
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| DH2 Core Rulebook | 183 | official | Rare |
 
 ### Description
 
@@ -478,9 +478,9 @@ _Source: DH2 Core Rulebook, p. 182_
 
 ## Black Blood
 
-| Source | Page | Availability |
-|---|---|---|
-| BC Core Rulebook | 193 | Very Rare |
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| BC Core Rulebook | 193 | official | Very Rare |
 
 ### Description
 
@@ -490,9 +490,9 @@ _Source: BC Core Rulebook, p. 191 (described under “Black Blood (Autosanguine)
 
 ## Blackbone Bracing
 
-| Source | Page | Availability |
-|---|---|---|
-| RT intothestorm | 142 | Very Rare |
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT intothestorm | 142 | official | Very Rare |
 
 ### Description
 
@@ -502,9 +502,9 @@ _Source: RT intothestorm, p. 142_
 
 ## Blade-tines
 
-| Source | Page | Availability |
-|---|---|---|
-| BC Core Rulebook | 193 | Rare |
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| BC Core Rulebook | 193 | official | Rare |
 
 ### Description
 
@@ -514,11 +514,11 @@ _Source: BC Core Rulebook, p. 191_
 
 ## Calculus Logi Upgrade
 
-| Source | Page | Availability |
-|---|---|---|
-| RT Core Rulebook | 153 | Very Rare |
-| OW Core Rulebook | 205 | Very Rare |
-| DH2 Core Rulebook | 183 | Very Rare |
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT Core Rulebook | 153 | official | Very Rare |
+| OW Core Rulebook | 205 | official | Very Rare |
+| DH2 Core Rulebook | 183 | official | Very Rare |
 
 ### Description
 
@@ -530,11 +530,11 @@ Same text in: OW Core Rulebook p. 206; DH2 Core Rulebook p. 183.
 
 ## Cerebral Implants
 
-| Source | Page | Availability |
-|---|---|---|
-| BC Core Rulebook | 193 | Very Rare |
-| OW Core Rulebook | 205 | Very Rare |
-| DH2 Core Rulebook | 183 | Very Rare |
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| BC Core Rulebook | 193 | official | Very Rare |
+| OW Core Rulebook | 205 | official | Very Rare |
+| DH2 Core Rulebook | 183 | official | Very Rare |
 
 ### Description
 
@@ -556,9 +556,9 @@ _Source: DH2 Core Rulebook, p. 183_
 
 ## Chem Gland
 
-| Source | Page | Cost | Availability |
-|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 141 | 5,000* | Very Rare |
+| Source | Page | Authority | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 141 | official | 5,000* | Very Rare |
 
 ### Description
 
@@ -568,9 +568,9 @@ _Source: DH1 The Inquisitor's Handbook, p. 139_
 
 ## Chem Injector
 
-| Source | Page | Availability |
-|---|---|---|
-| BC Core Rulebook | 193 | Rare |
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| BC Core Rulebook | 193 | official | Rare |
 
 ### Description
 
@@ -580,9 +580,9 @@ _Source: BC Core Rulebook, p. 191_
 
 ## Concealed Weapon Bionic (Common)
 
-| Source | Page | Cost | Availability |
-|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 141 | 300** | Scarce |
+| Source | Page | Authority | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 141 | official | 300** | Scarce |
 
 ### Description
 
@@ -592,9 +592,9 @@ _Source: DH1 The Inquisitor's Handbook, p. 139 (described under “Concealed Wea
 
 ## Concealed Weapon Bionic (Good)
 
-| Source | Page | Cost | Availability |
-|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 141 | 750** | Rare |
+| Source | Page | Authority | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 141 | official | 750** | Rare |
 
 ### Description
 
@@ -604,9 +604,9 @@ _Source: DH1 The Inquisitor's Handbook, p. 139 (described under “Concealed Wea
 
 ## Concealed Weapon Bionic (Poor)
 
-| Source | Page | Cost | Availability |
-|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 141 | 150** | Scarce |
+| Source | Page | Authority | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 141 | official | 150** | Scarce |
 
 ### Description
 
@@ -616,10 +616,10 @@ _Source: DH1 The Inquisitor's Handbook, p. 139 (described under “Concealed Wea
 
 ## Cortex Implants
 
-| Source | Page | Cost | Availability |
-|---|---|---|---|
-| DH1 Core Rulebook | 154 | Mechanicus Only 5,000 | Very Rare |
-| RT Core Rulebook | 153 | — | Very Rare |
+| Source | Page | Authority | Cost | Availability |
+|---|---|---|---|---|
+| DH1 Core Rulebook | 154 | official | Mechanicus Only 5,000 | Very Rare |
+| RT Core Rulebook | 153 | official | — | Very Rare |
 
 ### Description
 
@@ -631,13 +631,13 @@ Same text in: RT Core Rulebook p. 150.
 
 ## Cranial Armour
 
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 The Lost Dataslate (The Lathe Worlds Companion) | 11 | Varies — | 600† | Rare† |
-| RT Core Rulebook | 153 | — | — | Scarce |
-| BC Core Rulebook | 193 | — | — | Scarce |
-| OW Core Rulebook | 205 | — | — | Scarce |
-| DH2 Core Rulebook | 183 | — | — | Scarce |
+| Source | Page | Authority | Wt | Cost | Availability |
+|---|---|---|---|---|---|
+| DH1 The Lost Dataslate (The Lathe Worlds Companion) | 11 | official | Varies — | 600† | Rare† |
+| RT Core Rulebook | 153 | official | — | — | Scarce |
+| BC Core Rulebook | 193 | official | — | — | Scarce |
+| OW Core Rulebook | 205 | official | — | — | Scarce |
+| DH2 Core Rulebook | 183 | official | — | — | Scarce |
 
 ### Description
 
@@ -671,13 +671,13 @@ _Source: DH2 Core Rulebook, p. 183_
 
 ## Cybernetic Senses
 
-| Source | Page | Cost | Availability | Req | Renown |
-|---|---|---|---|---|---|
-| DH1 Core Rulebook | 154 | 2,250 | Rare | — | — |
-| RT Core Rulebook | 153 | — | Rare | — | — |
-| DW Core Rulebook | 179 | — | — | 15 | – |
-| BC Core Rulebook | 193 | — | Rare | — | — |
-| OW Core Rulebook | 205 | — | Rare | — | — |
+| Source | Page | Authority | Cost | Availability | Req | Renown |
+|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 154 | official | 2,250 | Rare | — | — |
+| RT Core Rulebook | 153 | official | — | Rare | — | — |
+| DW Core Rulebook | 179 | official | — | — | 15 | – |
+| BC Core Rulebook | 193 | official | — | Rare | — | — |
+| OW Core Rulebook | 205 | official | — | Rare | — | — |
 
 ### Description
 
@@ -711,9 +711,9 @@ _Source: OW Core Rulebook, p. 207_
 
 ## Dark Mask
 
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 The Lost Dataslate (The Lathe Worlds Companion) | 11 | — | 450 | Very Rare |
+| Source | Page | Authority | Wt | Cost | Availability |
+|---|---|---|---|---|---|
+| DH1 The Lost Dataslate (The Lathe Worlds Companion) | 11 | official | — | 450 | Very Rare |
 
 ### Description
 
@@ -723,9 +723,9 @@ _Source: DH1 The Lost Dataslate (The Lathe Worlds Companion), p. 11_
 
 ## Dendrite Blade
 
-| Source | Page | Availability | Notes |
-|---|---|---|---|
-| BC Tome of Decay | 46 | Rare | Melee; 1d10+4 R; Pen 3; Flexible, Razor Sharp |
+| Source | Page | Authority | Availability | Notes |
+|---|---|---|---|---|
+| BC Tome of Decay | 46 | official | Rare | Melee; 1d10+4 R; Pen 3; Flexible, Razor Sharp |
 
 ### Description
 
@@ -739,9 +739,9 @@ _Source: BC Tome of Decay, p. 46_
 
 ## Embedded Auspex
 
-| Source | Page | Availability |
-|---|---|---|
-| BC Core Rulebook | 193 | Rare |
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| BC Core Rulebook | 193 | official | Rare |
 
 ### Description
 
@@ -751,11 +751,11 @@ _Source: BC Core Rulebook, p. 192_
 
 ## Ferric Lure Implants
 
-| Source | Page | Availability |
-|---|---|---|
-| BC Core Rulebook | 193 | Very Rare |
-| OW Core Rulebook | 205 | Very Rare |
-| DH2 Core Rulebook | 183 | Very Rare |
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| BC Core Rulebook | 193 | official | Very Rare |
+| OW Core Rulebook | 205 | official | Very Rare |
+| DH2 Core Rulebook | 183 | official | Very Rare |
 
 ### Description
 
@@ -777,9 +777,9 @@ _Source: DH2 Core Rulebook, p. 183_
 
 ## Flesh Replenishment
 
-| Source | Page | Availability |
-|---|---|---|
-| BC Core Rulebook | 193 | Extremely Rare |
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| BC Core Rulebook | 193 | official | Extremely Rare |
 
 ### Description
 
@@ -789,9 +789,9 @@ _Source: BC Core Rulebook, p. 192_
 
 ## Gastral Bionics
 
-| Source | Page | Availability |
-|---|---|---|
-| RT intothestorm | 142 | Scarce |
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT intothestorm | 142 | official | Scarce |
 
 ### Description
 
@@ -801,9 +801,9 @@ _Source: RT intothestorm, p. 142_
 
 ## Hermetic Infusion (Common)
 
-| Source | Page | Cost | Availability |
-|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 141 | 3,000 | Tech-Priest Only |
+| Source | Page | Authority | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 141 | official | 3,000 | Tech-Priest Only |
 
 ### Description
 
@@ -813,9 +813,9 @@ _Source: DH1 The Inquisitor's Handbook, p. 139 (described under “Hermetic Infu
 
 ## Hermetic Infusion (Good)
 
-| Source | Page | Cost | Availability |
-|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 141 | 17,000 | Tech-Priest Only |
+| Source | Page | Authority | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 141 | official | 17,000 | Tech-Priest Only |
 
 ### Description
 
@@ -825,9 +825,9 @@ _Source: DH1 The Inquisitor's Handbook, p. 139 (described under “Hermetic Infu
 
 ## Inbuilt Blade
 
-| Source | Page | Availability |
-|---|---|---|
-| OW Hammer of The Emperor | 127 | Scarce |
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| OW Hammer of The Emperor | 127 | official | Scarce |
 
 ### Description
 
@@ -837,9 +837,9 @@ _Source: OW Hammer of The Emperor, p. 127_
 
 ## Inbuilt Pistol
 
-| Source | Page | Availability |
-|---|---|---|
-| OW Hammer of The Emperor | 127 | Varies (see description)† |
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| OW Hammer of The Emperor | 127 | official | Varies (see description)† |
 
 ### Description
 
@@ -849,9 +849,9 @@ _Source: OW Hammer of The Emperor, p. 127_
 
 ## Injector Rig
 
-| Source | Page | Cost | Availability |
-|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 141 | 750* | Scarce |
+| Source | Page | Authority | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 141 | official | 750* | Scarce |
 
 ### Description
 
@@ -861,11 +861,11 @@ _Source: DH1 The Inquisitor's Handbook, p. 139_
 
 ## Interface Port
 
-| Source | Page | Availability |
-|---|---|---|
-| BC Core Rulebook | 193 | Rare |
-| OW Core Rulebook | 205 | Rare |
-| DH2 Core Rulebook | 183 | Rare |
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| BC Core Rulebook | 193 | official | Rare |
+| OW Core Rulebook | 205 | official | Rare |
+| DH2 Core Rulebook | 183 | official | Rare |
 
 ### Description
 
@@ -877,9 +877,9 @@ Same text in: OW Core Rulebook p. 208; DH2 Core Rulebook p. 183.
 
 ## Interkeratic Implants
 
-| Source | Page | Availability |
-|---|---|---|
-| RT hostileacquisitions | 69 | Scarce |
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT hostileacquisitions | 69 | official | Scarce |
 
 ### Description
 
@@ -889,9 +889,9 @@ _Source: RT hostileacquisitions, p. 70_
 
 ## Internal Blade
 
-| Source | Page | Availability |
-|---|---|---|
-| RT intothestorm | 142 | Very Rare |
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT intothestorm | 142 | official | Very Rare |
 
 ### Description
 
@@ -901,9 +901,9 @@ _Source: RT intothestorm, p. 142_
 
 ## Internal Power Cell
 
-| Source | Page | Availability |
-|---|---|---|
-| RT intothestorm | 142 | Very Rare |
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT intothestorm | 142 | official | Very Rare |
 
 ### Description
 
@@ -913,11 +913,11 @@ _Source: RT intothestorm, p. 142_
 
 ## Internal Reservoir
 
-| Source | Page | Availability |
-|---|---|---|
-| BC Core Rulebook | 193 | Rare |
-| OW Core Rulebook | 205 | Rare |
-| DH2 Core Rulebook | 183 | Rare |
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| BC Core Rulebook | 193 | official | Rare |
+| OW Core Rulebook | 205 | official | Rare |
+| DH2 Core Rulebook | 183 | official | Rare |
 
 ### Description
 
@@ -935,11 +935,11 @@ _Source: DH2 Core Rulebook, p. 183_
 
 ## Locator Matrix
 
-| Source | Page | Availability |
-|---|---|---|
-| RT Core Rulebook | 153 | Rare |
-| OW Core Rulebook | 205 | Rare |
-| DH2 Core Rulebook | 183 | Rare |
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT Core Rulebook | 153 | official | Rare |
+| OW Core Rulebook | 205 | official | Rare |
+| DH2 Core Rulebook | 183 | official | Rare |
 
 ### Description
 
@@ -957,9 +957,9 @@ _Source: DH2 Core Rulebook, p. 184_
 
 ## Luma-Crete
 
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 The Lost Dataslate (The Lathe Worlds Companion) | 11 | — | 600 | Very Rare |
+| Source | Page | Authority | Wt | Cost | Availability |
+|---|---|---|---|---|---|
+| DH1 The Lost Dataslate (The Lathe Worlds Companion) | 11 | official | — | 600 | Very Rare |
 
 ### Description
 
@@ -969,11 +969,11 @@ _Source: DH1 The Lost Dataslate (The Lathe Worlds Companion), p. 11_
 
 ## Luminen Capacitor
 
-| Source | Page | Availability |
-|---|---|---|
-| BC Core Rulebook | 193 | Very Rare |
-| OW Core Rulebook | 205 | Very Rare |
-| DH2 Core Rulebook | 183 | Very Rare |
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| BC Core Rulebook | 193 | official | Very Rare |
+| OW Core Rulebook | 205 | official | Very Rare |
+| DH2 Core Rulebook | 183 | official | Very Rare |
 
 ### Description
 
@@ -999,11 +999,11 @@ _Source: DH2 Core Rulebook, p. 184_
 
 ## Maglev Coils
 
-| Source | Page | Availability |
-|---|---|---|
-| BC Core Rulebook | 193 | Very Rare |
-| OW Core Rulebook | 205 | Very Rare |
-| DH2 Core Rulebook | 183 | Very Rare |
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| BC Core Rulebook | 193 | official | Very Rare |
+| OW Core Rulebook | 205 | official | Very Rare |
+| DH2 Core Rulebook | 183 | official | Very Rare |
 
 ### Description
 
@@ -1019,12 +1019,12 @@ Same text in: OW Core Rulebook p. 208; DH2 Core Rulebook p. 184.
 
 ## Manipulator Mechadendrite
 
-| Source | Page | Cost | Availability |
-|---|---|---|---|
-| DH1 Core Rulebook | 154 | 500 Mechanicus Only | Adeptus |
-| RT Core Rulebook | 153 | — | Very Rare† |
-| BC Core Rulebook | 193 | — | Very Rare |
-| OW Core Rulebook | 205 | — | Very Rare† |
+| Source | Page | Authority | Cost | Availability |
+|---|---|---|---|---|
+| DH1 Core Rulebook | 154 | official | 500 Mechanicus Only | Adeptus |
+| RT Core Rulebook | 153 | official | — | Very Rare† |
+| BC Core Rulebook | 193 | official | — | Very Rare |
+| OW Core Rulebook | 205 | official | — | Very Rare† |
 
 ### Description
 
@@ -1052,9 +1052,9 @@ _Source: OW Core Rulebook, p. 208_
 
 ## Mechadendrite
 
-| Source | Page | Availability |
-|---|---|---|
-| DH2 Core Rulebook | 183 | Very Rare |
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| DH2 Core Rulebook | 183 | official | Very Rare |
 
 ### Description
 
@@ -1068,9 +1068,9 @@ _Source: DH2 Core Rulebook, p. 184_
 
 ## Mechanicus Assimilation
 
-| Source | Page | Availability |
-|---|---|---|
-| BC Core Rulebook | 193 | Extremely Rare |
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| BC Core Rulebook | 193 | official | Extremely Rare |
 
 ### Description
 
@@ -1080,9 +1080,9 @@ _Source: BC Core Rulebook, p. 190_
 
 ## Mechatendril
 
-| Source | Page | Availability | Notes |
-|---|---|---|---|
-| BC Tome of Decay | 46 | Very Rare | Melee; 1d10+5 I; Pen 0; Flexible |
+| Source | Page | Authority | Availability | Notes |
+|---|---|---|---|---|
+| BC Tome of Decay | 46 | official | Very Rare | Melee; 1d10+5 I; Pen 0; Flexible |
 
 ### Description
 
@@ -1096,11 +1096,11 @@ _Source: BC Tome of Decay, p. 46_
 
 ## Medicae Mechadendrite
 
-| Source | Page | Cost | Availability |
-|---|---|---|---|
-| DH1 Core Rulebook | 154 | 500 Mechanicus Only | Adeptus |
-| RT Core Rulebook | 153 | — | Very Rare† |
-| OW Core Rulebook | 205 | — | Very Rare† |
+| Source | Page | Authority | Cost | Availability |
+|---|---|---|---|---|
+| DH1 Core Rulebook | 154 | official | 500 Mechanicus Only | Adeptus |
+| RT Core Rulebook | 153 | official | — | Very Rare† |
+| OW Core Rulebook | 205 | official | — | Very Rare† |
 
 ### Description
 
@@ -1116,9 +1116,9 @@ Same text in: RT Core Rulebook p. 151; OW Core Rulebook p. 209.
 
 ## Medicae/Torture Mechadendrite
 
-| Source | Page | Availability |
-|---|---|---|
-| BC Core Rulebook | 193 | Very Rare |
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| BC Core Rulebook | 193 | official | Very Rare |
 
 ### Description
 
@@ -1128,11 +1128,11 @@ _Source: BC Core Rulebook, p. 193_
 
 ## Memorance Implant
 
-| Source | Page | Availability |
-|---|---|---|
-| RT Core Rulebook | 153 | Rare |
-| OW Core Rulebook | 205 | Rare |
-| DH2 Core Rulebook | 183 | Rare |
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT Core Rulebook | 153 | official | Rare |
+| OW Core Rulebook | 205 | official | Rare |
+| DH2 Core Rulebook | 183 | official | Rare |
 
 ### Description
 
@@ -1150,12 +1150,12 @@ _Source: DH2 Core Rulebook, p. 185_
 
 ## Mind Impulse Unit
 
-| Source | Page | Cost | Availability |
-|---|---|---|---|
-| DH1 Core Rulebook | 154 | 1,750 | Rare |
-| RT Core Rulebook | 153 | — | Rare |
-| OW Core Rulebook | 205 | — | Rare |
-| DH2 Core Rulebook | 183 | — | Rare |
+| Source | Page | Authority | Cost | Availability |
+|---|---|---|---|---|
+| DH1 Core Rulebook | 154 | official | 1,750 | Rare |
+| RT Core Rulebook | 153 | official | — | Rare |
+| OW Core Rulebook | 205 | official | — | Rare |
+| DH2 Core Rulebook | 183 | official | — | Rare |
 
 ### Description
 
@@ -1183,9 +1183,9 @@ _Source: DH2 Core Rulebook, p. 185_
 
 ## Mind Impulse Unit (MIU)
 
-| Source | Page | Availability |
-|---|---|---|
-| BC Core Rulebook | 193 | Rare |
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| BC Core Rulebook | 193 | official | Rare |
 
 ### Description
 
@@ -1195,9 +1195,9 @@ _Source: BC Core Rulebook, p. 194_
 
 ## Mining Helot Augmetics
 
-| Source | Page | Cost | Availability |
-|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 141 | 2,000 | Scarce |
+| Source | Page | Authority | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 141 | official | 2,000 | Scarce |
 
 ### Description
 
@@ -1207,9 +1207,9 @@ _Source: DH1 The Inquisitor's Handbook, p. 140_
 
 ## MIU
 
-| Source | Page | Req | Renown |
-|---|---|---|---|
-| DW Core Rulebook | 179 | 15 | – |
+| Source | Page | Authority | Req | Renown |
+|---|---|---|---|---|
+| DW Core Rulebook | 179 | official | 15 | – |
 
 ### Description
 
@@ -1219,11 +1219,11 @@ _Source: DW Core Rulebook, p. 179 (described under “Mind Impulse Unit (Miu)”
 
 ## MIU Weapon Interface
 
-| Source | Page | Availability |
-|---|---|---|
-| RT Core Rulebook | 153 | Rare |
-| OW Core Rulebook | 205 | Rare |
-| DH2 Core Rulebook | 183 | Rare |
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT Core Rulebook | 153 | official | Rare |
+| OW Core Rulebook | 205 | official | Rare |
+| DH2 Core Rulebook | 183 | official | Rare |
 
 ### Description
 
@@ -1245,9 +1245,9 @@ _Source: DH2 Core Rulebook, p. 185_
 
 ## Nerve Induction Tines
 
-| Source | Page | Availability |
-|---|---|---|
-| BC Core Rulebook | 193 | Rare |
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| BC Core Rulebook | 193 | official | Rare |
 
 ### Description
 
@@ -1257,9 +1257,9 @@ _Source: BC Core Rulebook, p. 194_
 
 ## Ocular Sight
 
-| Source | Page | Availability |
-|---|---|---|
-| OW Hammer of The Emperor | 127 | Extremely Rare |
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| OW Hammer of The Emperor | 127 | official | Extremely Rare |
 
 ### Description
 
@@ -1269,12 +1269,12 @@ _Source: OW Hammer of The Emperor, p. 127_
 
 ## Optical Mechadendrite
 
-| Source | Page | Cost | Availability |
-|---|---|---|---|
-| DH1 Core Rulebook | 154 | 400 Mechanicus Only | Adeptus |
-| RT Core Rulebook | 153 | — | Very Rare† |
-| BC Core Rulebook | 193 | — | Very Rare |
-| OW Core Rulebook | 205 | — | Very Rare† |
+| Source | Page | Authority | Cost | Availability |
+|---|---|---|---|---|
+| DH1 Core Rulebook | 154 | official | 400 Mechanicus Only | Adeptus |
+| RT Core Rulebook | 153 | official | — | Very Rare† |
+| BC Core Rulebook | 193 | official | — | Very Rare |
+| OW Core Rulebook | 205 | official | — | Very Rare† |
 
 ### Description
 
@@ -1302,9 +1302,9 @@ _Source: OW Core Rulebook, p. 209_
 
 ## Pain Ward
 
-| Source | Page | Availability |
-|---|---|---|
-| RT intothestorm | 142 | Rare |
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT intothestorm | 142 | official | Rare |
 
 ### Description
 
@@ -1314,9 +1314,9 @@ _Source: RT intothestorm, p. 142_
 
 ## Pheromone Generator
 
-| Source | Page | Availability |
-|---|---|---|
-| BC Core Rulebook | 193 | Very Rare |
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| BC Core Rulebook | 193 | official | Very Rare |
 
 ### Description
 
@@ -1326,9 +1326,9 @@ _Source: BC Core Rulebook, p. 194_
 
 ## Plague Claw
 
-| Source | Page | Availability | Notes |
-|---|---|---|---|
-| BC Tome of Decay | 46 | Extremely Rare | Melee; 1d10+2 I; Pen 2; Decay (3), Tearing |
+| Source | Page | Authority | Availability | Notes |
+|---|---|---|---|---|
+| BC Tome of Decay | 46 | official | Extremely Rare | Melee; 1d10+2 I; Pen 2; Decay (3), Tearing |
 
 ### Description
 
@@ -1338,11 +1338,11 @@ _Source: BC Tome of Decay, p. 46_
 
 ## Respiratory Filter Implant
 
-| Source | Page | Availability |
-|---|---|---|
-| RT Core Rulebook | 153 | Rare |
-| OW Core Rulebook | 205 | Rare |
-| DH2 Core Rulebook | 183 | Rare |
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT Core Rulebook | 153 | official | Rare |
+| OW Core Rulebook | 205 | official | Rare |
+| DH2 Core Rulebook | 183 | official | Rare |
 
 ### Description
 
@@ -1360,9 +1360,9 @@ _Source: DH2 Core Rulebook, p. 186_
 
 ## Respiratory Implant
 
-| Source | Page | Availability |
-|---|---|---|
-| BC Core Rulebook | 193 | Rare |
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| BC Core Rulebook | 193 | official | Rare |
 
 ### Description
 
@@ -1372,10 +1372,10 @@ _Source: BC Core Rulebook, p. 194_
 
 ## Scribe-tines
 
-| Source | Page | Availability |
-|---|---|---|
-| RT Core Rulebook | 153 | Scarce |
-| DH2 Core Rulebook | 183 | Rare |
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT Core Rulebook | 153 | official | Scarce |
+| DH2 Core Rulebook | 183 | official | Rare |
 
 ### Description
 
@@ -1391,10 +1391,10 @@ _Source: DH2 Core Rulebook, p. 186_
 
 ## Servo-Arm
 
-| Source | Page | Availability |
-|---|---|---|
-| BC Core Rulebook | 193 | Extremely Rare |
-| OW Hammer of The Emperor | 127 | Very Rare |
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| BC Core Rulebook | 193 | official | Extremely Rare |
+| OW Hammer of The Emperor | 127 | official | Very Rare |
 
 ### Description
 
@@ -1410,9 +1410,9 @@ _Source: OW Hammer of The Emperor, p. 127_
 
 ## Servo-limb
 
-| Source | Page | Availability |
-|---|---|---|
-| RT hostileacquisitions | 69 | Scarce |
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT hostileacquisitions | 69 | official | Scarce |
 
 ### Description
 
@@ -1422,9 +1422,9 @@ _Source: RT hostileacquisitions, p. 69_
 
 ## Skeletal Petrifaction
 
-| Source | Page | Availability |
-|---|---|---|
-| BC Core Rulebook | 193 | Rare |
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| BC Core Rulebook | 193 | official | Rare |
 
 ### Description
 
@@ -1434,11 +1434,11 @@ _Source: BC Core Rulebook, p. 194_
 
 ## Subskin Armour
 
-| Source | Page | Availability |
-|---|---|---|
-| RT Core Rulebook | 153 | Very Rare |
-| OW Core Rulebook | 205 | Very Rare |
-| DH2 Core Rulebook | 183 | Very Rare |
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT Core Rulebook | 153 | official | Very Rare |
+| OW Core Rulebook | 205 | official | Very Rare |
+| DH2 Core Rulebook | 183 | official | Very Rare |
 
 ### Description
 
@@ -1456,9 +1456,9 @@ _Source: DH2 Core Rulebook, p. 186_
 
 ## Synthetic Muscle Grafts
 
-| Source | Page | Availability |
-|---|---|---|
-| RT Core Rulebook | 153 | Rare |
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT Core Rulebook | 153 | official | Rare |
 
 ### Description
 
@@ -1468,11 +1468,11 @@ _Source: RT Core Rulebook, p. 152_
 
 ## Synthmuscle
 
-| Source | Page | Availability |
-|---|---|---|
-| BC Core Rulebook | 193 | Rare |
-| OW Core Rulebook | 205 | Rare |
-| DH2 Core Rulebook | 183 | Rare |
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| BC Core Rulebook | 193 | official | Rare |
+| OW Core Rulebook | 205 | official | Rare |
+| DH2 Core Rulebook | 183 | official | Rare |
 
 ### Description
 
@@ -1490,9 +1490,9 @@ _Source: DH2 Core Rulebook, p. 186_
 
 ## Synthmuscle Graft
 
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 The Lost Dataslate (The Lathe Worlds Companion) | 11 | — 20kg | 2000† | Very Rare† |
+| Source | Page | Authority | Wt | Cost | Availability |
+|---|---|---|---|---|---|
+| DH1 The Lost Dataslate (The Lathe Worlds Companion) | 11 | official | — 20kg | 2000† | Very Rare† |
 
 ### Description
 
@@ -1502,9 +1502,9 @@ _Source: DH1 The Lost Dataslate (The Lathe Worlds Companion), p. 11_
 
 ## The Rite of Setesh
 
-| Source | Page | Cost | Availability |
-|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 141 | 100,000 | Very Rare |
+| Source | Page | Authority | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 141 | official | 100,000 | Very Rare |
 
 ### Description
 
@@ -1514,9 +1514,9 @@ _Source: DH1 The Inquisitor's Handbook, p. 141_
 
 ## Thief 's Light
 
-| Source | Page | Availability |
-|---|---|---|
-| RT hostileacquisitions | 69 | Scarce |
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT hostileacquisitions | 69 | official | Scarce |
 
 ### Description
 
@@ -1526,9 +1526,9 @@ _Source: RT hostileacquisitions, p. 69_
 
 ## Tox Nails
 
-| Source | Page | Availability |
-|---|---|---|
-| BC Core Rulebook | 193 | Scarce |
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| BC Core Rulebook | 193 | official | Scarce |
 
 ### Description
 
@@ -1536,9 +1536,9 @@ _No description in source._
 
 ## Twitch-mask
 
-| Source | Page | Availability |
-|---|---|---|
-| RT hostileacquisitions | 69 | Very Rare |
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT hostileacquisitions | 69 | official | Very Rare |
 
 ### Description
 
@@ -1548,12 +1548,12 @@ _Source: RT hostileacquisitions, p. 70_
 
 ## Utility Mechadendrite
 
-| Source | Page | Cost | Availability |
-|---|---|---|---|
-| DH1 Core Rulebook | 154 | 500 Mechanicus Only | Adeptus |
-| RT Core Rulebook | 153 | — | Very Rare† |
-| BC Core Rulebook | 193 | — | Very Rare |
-| OW Core Rulebook | 205 | — | Very Rare† |
+| Source | Page | Authority | Cost | Availability |
+|---|---|---|---|---|
+| DH1 Core Rulebook | 154 | official | 500 Mechanicus Only | Adeptus |
+| RT Core Rulebook | 153 | official | — | Very Rare† |
+| BC Core Rulebook | 193 | official | — | Very Rare |
+| OW Core Rulebook | 205 | official | — | Very Rare† |
 
 ### Description
 
@@ -1581,9 +1581,9 @@ _Source: BC Core Rulebook, p. 194_
 
 ## Vehicle Interface Circuits
 
-| Source | Page | Cost | Availability |
-|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 141 | 2,000 | Rare |
+| Source | Page | Authority | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 141 | official | 2,000 | Rare |
 
 ### Description
 
@@ -1593,9 +1593,9 @@ _Source: DH1 The Inquisitor's Handbook, p. 141 (described under “Vehicle Inter
 
 ## Vitae Supplement
 
-| Source | Page | Availability |
-|---|---|---|
-| RT intothestorm | 142 | Rare |
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT intothestorm | 142 | official | Rare |
 
 ### Description
 
@@ -1605,10 +1605,10 @@ _Source: RT intothestorm, p. 142 (described under “Vitae Supplacement”)_
 
 ## Vocal Implant
 
-| Source | Page | Availability |
-|---|---|---|
-| OW Core Rulebook | 205 | Scarce |
-| DH2 Core Rulebook | 183 | Scarce |
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| OW Core Rulebook | 205 | official | Scarce |
+| DH2 Core Rulebook | 183 | official | Scarce |
 
 ### Description
 
@@ -1624,9 +1624,9 @@ _Source: DH2 Core Rulebook, p. 186_
 
 ## Voidskin
 
-| Source | Page | Availability |
-|---|---|---|
-| RT Core Rulebook | 153 | Scarce |
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT Core Rulebook | 153 | official | Scarce |
 
 ### Description
 
@@ -1636,11 +1636,11 @@ _Source: RT Core Rulebook, p. 153_
 
 ## Volitor Implant
 
-| Source | Page | Availability |
-|---|---|---|
-| RT Core Rulebook | 153 | Rare |
-| OW Core Rulebook | 205 | Rare |
-| DH2 Core Rulebook | 183 | Rare |
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT Core Rulebook | 153 | official | Rare |
+| OW Core Rulebook | 205 | official | Rare |
+| DH2 Core Rulebook | 183 | official | Rare |
 
 ### Description
 
@@ -1662,9 +1662,9 @@ _Source: DH2 Core Rulebook, p. 186_
 
 ## Vox Implant
 
-| Source | Page | Availability |
-|---|---|---|
-| RT Core Rulebook | 153 | Scarce |
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT Core Rulebook | 153 | official | Scarce |
 
 ### Description
 
@@ -1674,9 +1674,9 @@ _Source: RT Core Rulebook, p. 153_
 
 ## Weapon Bracing
 
-| Source | Page | Availability |
-|---|---|---|
-| RT hostileacquisitions | 69 | Rare |
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT hostileacquisitions | 69 | official | Rare |
 
 ### Description
 

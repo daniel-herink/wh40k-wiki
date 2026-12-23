@@ -3,7 +3,7 @@ title: "Axe of Retribution"
 slug: axe-of-retribution
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1, rt, dh2]
 tags: [weapon, line-dh1, line-rt, line-dh2]
 sources:
@@ -17,11 +17,11 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|
-| DH1 Heresy Begets Retribution (Ascension and Blood of Martyrs Companion) | 10 | Melee | — | 2d10 R | 8 | Sanctified | 8 kg | — | Near Unique†† |
-| RT faithandcoin | 90 | Melee | — | 2d10 R | 6 | Shocking, Tearing, Unbalanced | 10 kg | — | Extremely Rare |
-| DH2 Dark Heresy Second Edtiion - Enemies Within | 47 | Melee | – | 2d10 R | 6 | Felling (2), Sanctified | 8 kg | — | Near Unique |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Heresy Begets Retribution (Ascension and Blood of Martyrs Companion) | 10 | official | Melee | — | 2d10 R | 8 | Sanctified | 8 kg | — | Near Unique†† |
+| RT faithandcoin | 90 | official | Melee | — | 2d10 R | 6 | Shocking, Tearing, Unbalanced | 10 kg | — | Extremely Rare |
+| DH2 Dark Heresy Second Edtiion - Enemies Within | 47 | official | Melee | – | 2d10 R | 6 | Felling (2), Sanctified | 8 kg | — | Near Unique |
 
 ## Description
 

@@ -3,7 +3,7 @@ title: "Bonecrusher Mace"
 slug: bonecrusher-mace
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [bc]
 tags: [weapon, line-bc]
 sources:
@@ -14,9 +14,9 @@ sources:
 
 ## Stats by game line
 
-| Source | Page | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|
-| BC Tome of Blood | 39 | 2m | 1d10+12 I | 4 | Concussive (2), Power Field, Unwieldy | 16 kg | Extremely Rare |
+| Source | Page | Authority | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|
+| BC Tome of Blood | 39 | official | 2m | 1d10+12 I | 4 | Concussive (2), Power Field, Unwieldy | 16 kg | Extremely Rare |
 
 ## Description
 

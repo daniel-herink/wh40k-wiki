@@ -3,7 +3,7 @@ title: "Nemesis Daemon Hammer (Grey Knights)"
 slug: nemesis-daemon-hammer-grey-knights
 type: weapon
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -16,9 +16,9 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Dam | Pen | Special | Wt | Min. Rank |
-|---|---|---|---|---|---|---|---|
-| DH1 Daemon Hunter (as “Nemesis Daemon Hammer”) | 132 | Melee | 2d10+5 E | 8 | Power Field, Sanctified, Unwieldy | 20 kg | 5 |
+| Source | Page | Authority | Class | Dam | Pen | Special | Wt | Min. Rank |
+|---|---|---|---|---|---|---|---|---|
+| DH1 Daemon Hunter (as “Nemesis Daemon Hammer”) | 132 | official | Melee | 2d10+5 E | 8 | Power Field, Sanctified, Unwieldy | 20 kg | 5 |
 
 ## Description
 

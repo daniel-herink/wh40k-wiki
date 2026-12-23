@@ -3,7 +3,7 @@ title: "Inferno Pistol"
 slug: inferno-pistol
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -30,13 +30,13 @@ aliases: ["Astartes Infernus Pistol", "Inferno Pistol (Mars)"]
 
 ## Inferno Pistol
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability | Req | Renown |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 131 | Pistol | 10m | S/–/– | 2d10+4 E | 12 | 3 | Full | — | 2.5 kg | 7,500 | Very Rare | — | — |
-| DW Core Rulebook (as “Astartes Infernus Pistol”) | 146 | Pistol | 10m | S/–/– | 2d10+8 E | 13 | 4 | Full | – | 5 kg | — | — | 35 | Famed |
-| BC Core Rulebook | 155 | Pistol | 10m | S/–/– | 2d10+10E | 12 | 3 | Full | Melta | 3 kg | — | Extremely Rare | — | — |
-| OW Core Rulebook | 175 | Pistol | 10m | S/–/– | 2d10+10 E | 12 | 3 | Full | Melta | 3 kg | — | Near Unique | — | — |
-| DH2 Core Rulebook | 153 | Pistol | 10m | S/–/– | 2d10+10 E | 12 | 3 | Full | Melta | 3 kg | — | Near Unique | — | — |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 131 | official | Pistol | 10m | S/–/– | 2d10+4 E | 12 | 3 | Full | — | 2.5 kg | 7,500 | Very Rare | — | — |
+| DW Core Rulebook (as “Astartes Infernus Pistol”) | 146 | official | Pistol | 10m | S/–/– | 2d10+8 E | 13 | 4 | Full | – | 5 kg | — | — | 35 | Famed |
+| BC Core Rulebook | 155 | official | Pistol | 10m | S/–/– | 2d10+10E | 12 | 3 | Full | Melta | 3 kg | — | Extremely Rare | — | — |
+| OW Core Rulebook | 175 | official | Pistol | 10m | S/–/– | 2d10+10 E | 12 | 3 | Full | Melta | 3 kg | — | Near Unique | — | — |
+| DH2 Core Rulebook | 153 | official | Pistol | 10m | S/–/– | 2d10+10 E | 12 | 3 | Full | Melta | 3 kg | — | Near Unique | — | — |
 
 ### Description
 
@@ -70,9 +70,9 @@ _Source: DH2 Core Rulebook, p. 156_
 
 ## Inferno Pistol (Mars)
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|
-| RT Core Rulebook | 119 | Pistol | 10m | S/–/– | 2d10+8 E | 13 | 3 | Full | 2.5 kg | Very Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT Core Rulebook | 119 | official | Pistol | 10m | S/–/– | 2d10+8 E | 13 | 3 | Full | 2.5 kg | Very Rare |
 
 ### Description
 

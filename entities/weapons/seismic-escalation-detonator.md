@@ -3,7 +3,7 @@ title: "Seismic Escalation Detonator"
 slug: seismic-escalation-detonator
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -15,9 +15,9 @@ class: ["Heavy"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW ritesofbattle | 142 | Heavy | 100m | S/–/– | 4d10+10 I per round | – | Special | 3 Full | Blast (10) | 40 kg | 40 | — |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DW ritesofbattle | 142 | official | Heavy | 100m | S/–/– | 4d10+10 I per round | – | Special | 3 Full | Blast (10) | 40 kg | 40 | — |
 
 ## Description
 

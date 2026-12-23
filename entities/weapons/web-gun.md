@@ -3,7 +3,7 @@ title: "Web Gun"
 slug: web-gun
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -15,9 +15,9 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT intothestorm | 121 | Basic | 50m | S/–/– | — | 0 | 1 | Full | Snare, Blast (2) | 6 kg | Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT intothestorm | 121 | official | Basic | 50m | S/–/– | — | 0 | 1 | Full | Snare, Blast (2) | 6 kg | Rare |
 
 ## Description
 

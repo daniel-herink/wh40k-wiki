@@ -3,7 +3,7 @@ title: "Vespid Neutron Blaster"
 slug: vespid-neutron-blaster
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [dw]
 tags: [weapon, line-dw, no-description]
 sources:
@@ -15,9 +15,9 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special |
-|---|---|---|---|---|---|---|---|---|---|
-| DW markofthexenos | 11 | Basic | 30m | S/–/– | 1d10+12 E | 8 | — | — | Toxic |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special |
+|---|---|---|---|---|---|---|---|---|---|---|
+| DW markofthexenos | 11 | official | Basic | 30m | S/–/– | 1d10+12 E | 8 | — | — | Toxic |
 
 ## Description
 

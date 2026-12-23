@@ -3,7 +3,7 @@ title: "Praesidium Protectiva"
 slug: praesidium-protectiva-armour
 type: armour
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [dh1]
 tags: [armour, line-dh1]
 sources:
@@ -14,9 +14,9 @@ sources:
 
 ## Stats by game line
 
-| Source | Page | Locations | AP | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|
-| DH1 Blood of Martyrs | 119 | See Text | 8 | 14 kg | 7,500 | Very Rare |
+| Source | Page | Authority | Locations | AP | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|
+| DH1 Blood of Martyrs | 119 | official | See Text | 8 | 14 kg | 7,500 | Very Rare |
 
 ## Description
 

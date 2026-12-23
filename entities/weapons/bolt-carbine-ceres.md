@@ -3,7 +3,7 @@ title: "Bolt Carbine (Ceres)"
 slug: bolt-carbine-ceres
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -15,9 +15,9 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT hostileacquisitions | 50 | Basic | 90m | S/2/– | 1d10+5 X | 4 | 12 | 2 Full | Reliable, Tearing | 5 kg | Very Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT hostileacquisitions | 50 | official | Basic | 90m | S/2/– | 1d10+5 X | 4 | 12 | 2 Full | Reliable, Tearing | 5 kg | Very Rare |
 
 ## Description
 

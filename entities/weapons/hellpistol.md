@@ -3,7 +3,7 @@ title: "Hellpistol"
 slug: hellpistol
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1, rt, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-ow, line-dh2]
 sources:
@@ -27,12 +27,12 @@ aliases: ["Hellpistol (Lucius)", "Hot-shot Laspistol"]
 
 ## Hellpistol
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Ascension | 138 | Pistol | 20m | S/2/– | 1d10+4 E | 7 | 40 | 2 Full | — | 4 kg | — | Rare |
-| DH1 The Inquisitor's Handbook | 178 | Pistol | 35m | S/2/– | 1d10+3 E | 3 | 20 | 2 Full | — | 4kg† | 140 | Rare |
-| OW Core Rulebook (as “Hot-shot Laspistol”) | 175 | Pistol | 20m | S/2/– | 1d10+4 E | 7 | 40 | 2 Full | — | 4 kg | — | Rare |
-| DH2 Core Rulebook (as “Hot-shot Laspistol”) | 153 | Pistol | 20m | S/2/– | 1d10+4 E | 7 | 40 | 2 Full | — | 4 kg | — | Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Ascension | 138 | official | Pistol | 20m | S/2/– | 1d10+4 E | 7 | 40 | 2 Full | — | 4 kg | — | Rare |
+| DH1 The Inquisitor's Handbook | 178 | official | Pistol | 35m | S/2/– | 1d10+3 E | 3 | 20 | 2 Full | — | 4kg† | 140 | Rare |
+| OW Core Rulebook (as “Hot-shot Laspistol”) | 175 | official | Pistol | 20m | S/2/– | 1d10+4 E | 7 | 40 | 2 Full | — | 4 kg | — | Rare |
+| DH2 Core Rulebook (as “Hot-shot Laspistol”) | 153 | official | Pistol | 20m | S/2/– | 1d10+4 E | 7 | 40 | 2 Full | — | 4 kg | — | Rare |
 
 ### Description
 
@@ -66,9 +66,9 @@ _Source: DH2 Core Rulebook, p. 155_
 
 ## Hellpistol (Lucius)
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|
-| RT Core Rulebook | 119 | Pistol | 35m | S/2/– | 1d10+4 E | 7 | 40 | 2 Full | 4 kg | Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT Core Rulebook | 119 | official | Pistol | 35m | S/2/– | 1d10+4 E | 7 | 40 | 2 Full | 4 kg | Rare |
 
 ### Description
 

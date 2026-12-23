@@ -3,7 +3,7 @@ title: "Infernal Star"
 slug: infernal-star
 type: force-field
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [bc]
 tags: [force-field, line-bc]
 sources:
@@ -14,9 +14,9 @@ sources:
 
 ## Stats by game line
 
-| Source | Page | Protection | Wt | Availability |
-|---|---|---|---|---|
-| BC Tome of Blood | 44 | 50 | 1 kg | Extremely Rare |
+| Source | Page | Authority | Protection | Wt | Availability |
+|---|---|---|---|---|---|
+| BC Tome of Blood | 44 | official | 50 | 1 kg | Extremely Rare |
 
 ## Description
 

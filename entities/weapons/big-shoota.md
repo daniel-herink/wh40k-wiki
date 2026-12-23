@@ -3,7 +3,7 @@ title: "Big Shoota"
 slug: big-shoota
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [rt, dh2]
 tags: [weapon, line-rt, line-dh2]
 sources:
@@ -16,10 +16,10 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT intothestorm | 144 | Basic | 80m | S/3/10 | 1d10+6 I | 1 | 40 | 1 Full | Inaccurate, Unreliable | 6 kg | Rare/Average |
-| DH2 Enemies Without | 49 | Basic | 120m | –/–/10 | 1d10+6 I | 2 | 60 | 2 Full | Inaccurate, Unreliable† | 6 kg | Very Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT intothestorm | 144 | official | Basic | 80m | S/3/10 | 1d10+6 I | 1 | 40 | 1 Full | Inaccurate, Unreliable | 6 kg | Rare/Average |
+| DH2 Enemies Without | 49 | official | Basic | 120m | –/–/10 | 1d10+6 I | 2 | 60 | 2 Full | Inaccurate, Unreliable† | 6 kg | Very Rare |
 
 ## Description
 

@@ -3,7 +3,7 @@ title: "The Dragon's Fang"
 slug: the-dragons-fang
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -15,9 +15,9 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Dam | Pen | Special | Wt | Req | Renown |
-|---|---|---|---|---|---|---|---|---|
-| DW achilusassault | 60 | Melee | 2d10+8 E | 10 | Felling (2), Power Field | 18 kg | 45 | Hero |
+| Source | Page | Authority | Class | Dam | Pen | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|
+| DW achilusassault | 60 | official | Melee | 2d10+8 E | 10 | Felling (2), Power Field | 18 kg | 45 | Hero |
 
 ## Description
 

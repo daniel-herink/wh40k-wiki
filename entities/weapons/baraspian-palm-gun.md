@@ -3,7 +3,7 @@ title: "Baraspian Palm Gun"
 slug: baraspian-palm-gun
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -15,9 +15,9 @@ class: ["Pistol"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Daemon Hunter | 68 | Pistol | 5m | S/–/– | 1d10 R | 0 | 2 | Full | — | .5 kg | 150 | Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Daemon Hunter | 68 | official | Pistol | 5m | S/–/– | 1d10 R | 0 | 2 | Full | — | .5 kg | 150 | Rare |
 
 ## Description
 

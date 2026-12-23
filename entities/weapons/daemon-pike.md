@@ -3,7 +3,7 @@ title: "Daemon Pike"
 slug: daemon-pike
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -15,9 +15,9 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|
-| DH1 Blood of Martyrs | 117 | Melee | — | 1d10 R | 2 | Holy | 4 kg | 1,000 | Rare |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Blood of Martyrs | 117 | official | Melee | — | 1d10 R | 2 | Holy | 4 kg | 1,000 | Rare |
 
 ## Description
 

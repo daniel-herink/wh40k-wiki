@@ -3,7 +3,7 @@ title: "Naval Shotcannon"
 slug: naval-shotcannon
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -15,9 +15,9 @@ class: ["Heavy"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Core Rulebook | 119 | Heavy | 40m | S/3/– | 2d10+4 I | 0 | 24 | 2 Full | Scatter, Unreliable | 7 kg | Scarce |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT Core Rulebook | 119 | official | Heavy | 40m | S/3/– | 2d10+4 I | 0 | 24 | 2 Full | Scatter, Unreliable | 7 kg | Scarce |
 
 ## Description
 

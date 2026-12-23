@@ -3,7 +3,7 @@ title: "Electro-Flail"
 slug: electro-flail
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1, rt, bc, dh2]
 tags: [weapon, line-dh1, line-rt, line-bc, line-dh2]
 sources:
@@ -18,12 +18,12 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 140 | Melee | — | 1d10+2 I | 0 | Flexible, Shocking | 4.5 kg | 375 | Rare |
-| RT faithandcoin | 90 | Melee | 4m | 1d10+3 I | 1 | Flexible, Shocking | 6 kg | — | Rare |
-| BC Core Rulebook | 165 | Melee | — | 1d10+2 I | 0 | Flexible Shocking | 5 kg | — | Rare |
-| DH2 Dark Heresy Second Edtiion - Enemies Within | 47 | Melee | — | 1d10+2 R | 0 | Flexible, Shocking | 4.5 kg | — | Rare |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 140 | official | Melee | — | 1d10+2 I | 0 | Flexible, Shocking | 4.5 kg | 375 | Rare |
+| RT faithandcoin | 90 | official | Melee | 4m | 1d10+3 I | 1 | Flexible, Shocking | 6 kg | — | Rare |
+| BC Core Rulebook | 165 | official | Melee | — | 1d10+2 I | 0 | Flexible Shocking | 5 kg | — | Rare |
+| DH2 Dark Heresy Second Edtiion - Enemies Within | 47 | official | Melee | — | 1d10+2 R | 0 | Flexible, Shocking | 4.5 kg | — | Rare |
 
 ## Description
 

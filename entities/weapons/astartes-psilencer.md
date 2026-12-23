@@ -3,7 +3,7 @@ title: "Astartes Psilencer"
 slug: astartes-psilencer
 type: weapon
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -15,9 +15,9 @@ class: ["Heavy"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Min. Rank |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Daemon Hunter | 133 | Heavy | 100m | –/–/4 | 1d10+10 E | 0 | – | – | Sanctified | 60 kg | 7 |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Min. Rank |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Daemon Hunter | 133 | official | Heavy | 100m | –/–/4 | 1d10+10 E | 0 | – | – | Sanctified | 60 kg | 7 |
 
 ## Description
 

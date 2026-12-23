@@ -3,7 +3,7 @@ title: "Twin-Linked Heavy Rail Rifle (Tau Battlesuit)"
 slug: twin-linked-heavy-rail-rifle-tau-battlesuit
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -16,9 +16,9 @@ class: ["Heavy"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special |
-|---|---|---|---|---|---|---|---|---|---|
-| RT Twilight Crusade (as “Twin-Linked Heavy Rail Rifle”) | 78 | Heavy | 300m | S/–/– | 4d10+8 I | 12 | 12 | 2 Full | Felling, Proven (3), Tearing, Twin-linked |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special |
+|---|---|---|---|---|---|---|---|---|---|---|
+| RT Twilight Crusade (as “Twin-Linked Heavy Rail Rifle”) | 78 | official | Heavy | 300m | S/–/– | 4d10+8 I | 12 | 12 | 2 Full | Felling, Proven (3), Tearing, Twin-linked |
 
 ## Mounted on
 

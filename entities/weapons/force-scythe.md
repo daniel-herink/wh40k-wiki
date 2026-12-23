@@ -3,7 +3,7 @@ title: "Force Scythe"
 slug: force-scythe
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [bc]
 tags: [weapon, line-bc, no-description]
 sources:
@@ -15,9 +15,9 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| BC Core Rulebook | 165 | Melee | — | 1d10+4 R | 3 | Unbalanced, Force | 10 kg | Near Unique |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| BC Core Rulebook | 165 | official | Melee | — | 1d10+4 R | 3 | Unbalanced, Force | 10 kg | Near Unique |
 
 ## Description
 

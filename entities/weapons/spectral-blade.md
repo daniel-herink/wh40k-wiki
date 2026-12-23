@@ -3,7 +3,7 @@ title: "Spectral Blade"
 slug: spectral-blade
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [bc]
 tags: [weapon, line-bc]
 sources:
@@ -15,9 +15,9 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Special |
-|---|---|---|---|---|---|---|---|
-| BC Tome of Decay | 74 | Melee | – | – | 1d10+9 R | 9 | Balanced, Force |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Special |
+|---|---|---|---|---|---|---|---|---|
+| BC Tome of Decay | 74 | official | Melee | – | – | 1d10+9 R | 9 | Balanced, Force |
 
 ## Description
 

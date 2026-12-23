@@ -3,7 +3,7 @@ title: "Man-Catcher"
 slug: man-catcher
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1, dh2]
 tags: [weapon, line-dh1, line-dh2]
 sources:
@@ -18,11 +18,11 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|
-| DH1 Blood of Martyrs (as “Mancatcher”) | 117 | Melee | — | 1d10 | 0 | Unwieldy, Special | 4 kg | 200 | Rare |
-| DH1 The Inquisitor's Handbook | 164 | Melee | — | 1d10 I | 0 | Primitive, Snare, Unwieldy | 8 kg | 60 | Scarce |
-| DH2 Dark Heresy Second Edtiion - Enemies Within | 47 | Melee | 2m | 1d10 I | 0 | Snare (4), Unwieldy | 8 kg | — | Scarce |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Blood of Martyrs (as “Mancatcher”) | 117 | official | Melee | — | 1d10 | 0 | Unwieldy, Special | 4 kg | 200 | Rare |
+| DH1 The Inquisitor's Handbook | 164 | official | Melee | — | 1d10 I | 0 | Primitive, Snare, Unwieldy | 8 kg | 60 | Scarce |
+| DH2 Dark Heresy Second Edtiion - Enemies Within | 47 | official | Melee | 2m | 1d10 I | 0 | Snare (4), Unwieldy | 8 kg | — | Scarce |
 
 ## Description
 

@@ -3,12 +3,13 @@ title: "Harlequin's Kiss"
 slug: harlequins-kiss
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [rt, dh2]
 tags: [weapon, line-rt, line-dh2]
 sources:
   - "rt/rt-corerulebook p132"
   - "dh2/dh2-enemies-without p48"
+  - "rt/rt-eldar-character-guide p54"
 class: ["Melee"]
 ---
 
@@ -16,16 +17,19 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Core Rulebook | 132 | Melee | — | — | 1d10+8R†† | 10 | — | — | Tearing | 1 kg | Extremely Rare |
-| DH2 Enemies Without | 48 | Melee | – | – | 1d10+8 R† | 10 | – | – | Felling (4), Tearing | 1 kg | Extremely Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT Core Rulebook | 132 | official | Melee | — | — | 1d10+8R†† | 10 | — | — | Tearing | 1 kg | Extremely Rare |
+| DH2 Enemies Without | 48 | official | Melee | – | – | 1d10+8 R† | 10 | – | – | Felling (4), Tearing | 1 kg | Extremely Rare |
+| RT Eldar Character Guide | 54 | fan | Melee | — | — | 1d10+8 R | 10 | — | — | Tearing, Special | 1 kg | Extremely Rare |
 
 ## Description
 
 Among the deadliest of all Eldar weapons, the harlequin’s kiss resembles a long tube attached to the back of the forearm. The rear of the tube is filled with highly compressed coiled loops of monomolecular wire, nearly a hundred metres worth. When the weapon’s spiked tip strikes the target, the wire is released and instantly bursts through even the smallest puncture to fill the interior of a body or vehicle. In seconds flesh is turned into liquid as the wire races through the enclosed space and then retracts back into the device for its next use. Most victims are dead before knowing they were even struck.
 
 _Source: RT Core Rulebook, p. 132_
+
+Same text in: RT Eldar Character Guide p. 49 (fan).
 
 ### Dark Heresy (2nd ed.)
 

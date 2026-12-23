@@ -3,7 +3,7 @@ title: "Autocannon"
 slug: autocannon
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1, rt, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -29,11 +29,11 @@ aliases: ["M34 Autocannon"]
 
 ## Autocannon
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 178 | Heavy | 300m | S/2/5 | 4d10+5 I | 4 | 20 | 2 Full | — | 55 kg | 1,000 | Scarce |
-| RT faithandcoin | 82 | Heavy | 300m | S/3/– | 3d10+8 I | 6 | 20 | 2 Full | Reliable | 40 kg | — | Very Rare |
-| DH2 Core Rulebook | 154 | Heavy | 300m | S/3/– | 3d10+8 I | 6 | 24 | 2 Full | Reliable | 40 kg | — | Very Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 178 | official | Heavy | 300m | S/2/5 | 4d10+5 I | 4 | 20 | 2 Full | — | 55 kg | 1,000 | Scarce |
+| RT faithandcoin | 82 | official | Heavy | 300m | S/3/– | 3d10+8 I | 6 | 20 | 2 Full | Reliable | 40 kg | — | Very Rare |
+| DH2 Core Rulebook | 154 | official | Heavy | 300m | S/3/– | 3d10+8 I | 6 | 24 | 2 Full | Reliable | 40 kg | — | Very Rare |
 
 ### Description
 
@@ -57,10 +57,10 @@ _Source: DH2 Core Rulebook, p. 156_
 
 ## M34 Autocannon
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| BC Core Rulebook | 155 | Heavy | 300m | S/3/– | 3d10+8 I | 6 | 20 | 2 Full | Reliable | 40 kg | Very Rare |
-| OW Core Rulebook | 175 | Heavy | 300m | S/3/– | 3d10+8 I | 6 | 20 | 2 Full | Ogryn-Proof, Reliable | 40 kg | Very Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| BC Core Rulebook | 155 | official | Heavy | 300m | S/3/– | 3d10+8 I | 6 | 20 | 2 Full | Reliable | 40 kg | Very Rare |
+| OW Core Rulebook | 175 | official | Heavy | 300m | S/3/– | 3d10+8 I | 6 | 20 | 2 Full | Ogryn-Proof, Reliable | 40 kg | Very Rare |
 
 ### Description
 

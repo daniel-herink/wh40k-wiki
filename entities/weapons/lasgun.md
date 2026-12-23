@@ -3,7 +3,7 @@ title: "Lasgun"
 slug: lasgun
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -38,13 +38,13 @@ aliases: ["Accatran-pattern MkIV Lasgun", "Lucius-pattern Lasgun", "M36 Lasgun",
 
 ## Lasgun
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability | Req | Renown |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 131 | Basic | 100m | S/3/– | 1d10+3 E | 0 | 60 | Full | Reliable | 4 kg | 75 | Common | — | — |
-| RT Core Rulebook | 119 | Basic | 100m | S/3/– | 1d10+3 E | 0 | 60 | Full | Reliable | 4 kg | — | Common | — | — |
-| DW Core Rulebook | 146 | Basic | 100m | S/3/– | 1d10+3 E | 0 | 60 | Full | Reliable | 4 kg | — | — | N/A | – |
-| BC Core Rulebook | 155 | Basic | 100m | S/3/– | 1d10+3 E | 0 | 60 | Full | Reliable | 4 kg | — | Common | — | — |
-| DH2 Core Rulebook | 153 | Basic | 100m | S/3/– | 1d10+3 E | 0 | 60 | Full | Reliable | 4 kg | — | Common | — | — |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 131 | official | Basic | 100m | S/3/– | 1d10+3 E | 0 | 60 | Full | Reliable | 4 kg | 75 | Common | — | — |
+| RT Core Rulebook | 119 | official | Basic | 100m | S/3/– | 1d10+3 E | 0 | 60 | Full | Reliable | 4 kg | — | Common | — | — |
+| DW Core Rulebook | 146 | official | Basic | 100m | S/3/– | 1d10+3 E | 0 | 60 | Full | Reliable | 4 kg | — | — | N/A | – |
+| BC Core Rulebook | 155 | official | Basic | 100m | S/3/– | 1d10+3 E | 0 | 60 | Full | Reliable | 4 kg | — | Common | — | — |
+| DH2 Core Rulebook | 153 | official | Basic | 100m | S/3/– | 1d10+3 E | 0 | 60 | Full | Reliable | 4 kg | — | Common | — | — |
 
 ### Description
 
@@ -68,9 +68,9 @@ _Source: DH2 Core Rulebook, p. 154_
 
 ## M36 Lasgun
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| OW Core Rulebook | 175 | Basic | 100m | S/3/– | 1d10+3 E | 0 | 60 | Full | Reliable | 4 kg | Common |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| OW Core Rulebook | 175 | official | Basic | 100m | S/3/– | 1d10+3 E | 0 | 60 | Full | Reliable | 4 kg | Common |
 
 ### Description
 
@@ -80,9 +80,9 @@ _Source: OW Core Rulebook, p. 176_
 
 ## Accatran-pattern MkIV Lasgun
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| OW Hammer of The Emperor | 112 | Basic | 80m | S/3/– | 1d10+3 E | 0 | 60 | Full | Reliable | 4 kg | Average |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| OW Hammer of The Emperor | 112 | official | Basic | 80m | S/3/– | 1d10+3 E | 0 | 60 | Full | Reliable | 4 kg | Average |
 
 ### Description
 
@@ -92,9 +92,9 @@ _Source: OW Hammer of The Emperor, p. 112_
 
 ## Lucius-pattern Lasgun
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|
-| OW Hammer of The Emperor | 112 | Basic | 100m | S/–/– | 1d10+5 E | 0 | 35 | Full | 5 kg | Average |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| OW Hammer of The Emperor | 112 | official | Basic | 100m | S/–/– | 1d10+5 E | 0 | 35 | Full | 5 kg | Average |
 
 ### Description
 
@@ -104,9 +104,9 @@ _Source: OW Hammer of The Emperor, p. 112 (described under “Lucius-pattern No.
 
 ## Mars-pattern Mark III Short Lasgun
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook (as “Mark III”) | 178 | Basic | 100m | S/3/– | 1d10+3 E | 0 | 60 | Full | Reliable | 4 kg | 75 | Average |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook (as “Mark III”) | 178 | official | Basic | 100m | S/3/– | 1d10+3 E | 0 | 60 | Full | Reliable | 4 kg | 75 | Average |
 
 ### Description
 
@@ -118,9 +118,9 @@ _Source: DH1 The Inquisitor's Handbook, p. 174 (described under “Mars Pattern 
 
 ## Roth-pattern Lightning Lasgun
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook (as “Roth Pattern”) | 178 | Basic | 120m | S/2/– | 1d10+2 E | 0 | 60 | Full | Reliable | 4 kg | 175 | Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook (as “Roth Pattern”) | 178 | official | Basic | 120m | S/2/– | 1d10+2 E | 0 | 60 | Full | Reliable | 4 kg | 175 | Rare |
 
 ### Description
 
@@ -132,9 +132,9 @@ _Source: DH1 The Inquisitor's Handbook, p. 174 (described under “Roth Pattern 
 
 ## Triplex Pattern Lasgun
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| OW Core Rulebook | 175 | Basic | 100m | S/3/– | 1d10+3 E | 0 | 30 | Full | — | 4.5 kg | Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| OW Core Rulebook | 175 | official | Basic | 100m | S/3/– | 1d10+3 E | 0 | 30 | Full | — | 4.5 kg | Rare |
 
 ### Description
 

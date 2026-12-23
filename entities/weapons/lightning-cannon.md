@@ -3,7 +3,7 @@ title: "Lightning Cannon"
 slug: lightning-cannon
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -15,9 +15,9 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT intothestorm | 121 | Basic | 60m | S/–/– | 2d5+4 E | 4 | 2 | Full | Overheats, Shocking | 0.5 kg | Near Unique |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT intothestorm | 121 | official | Basic | 60m | S/–/– | 2d5+4 E | 4 | 2 | Full | Overheats, Shocking | 0.5 kg | Near Unique |
 
 ## Description
 

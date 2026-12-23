@@ -3,7 +3,7 @@ title: "Wraithcannon"
 slug: wraithcannon
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -15,9 +15,9 @@ class: ["Heavy"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt |
-|---|---|---|---|---|---|---|---|---|---|---|
-| RT Lure of the Expanse | 133 | Heavy | 30m | S/-/- | Special | Special | 1 | Special | - | 40 kg |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT Lure of the Expanse | 133 | official | Heavy | 30m | S/-/- | Special | Special | 1 | Special | - | 40 kg |
 
 ## Description
 

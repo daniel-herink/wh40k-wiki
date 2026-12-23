@@ -3,7 +3,7 @@ title: "Sororitas Powered Armour"
 slug: sororitas-powered-armour
 type: armour
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [dh1]
 tags: [armour, line-dh1, no-description]
 sources:
@@ -14,9 +14,9 @@ sources:
 
 ## Stats by game line
 
-| Source | Page | Locations | AP | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|
-| DH1 Blood of Martyrs | 119 | All (w/helmet) | 7 (8 on Body) | 35 kg | 20,000 | Very Rare |
+| Source | Page | Authority | Locations | AP | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|
+| DH1 Blood of Martyrs | 119 | official | All (w/helmet) | 7 (8 on Body) | 35 kg | 20,000 | Very Rare |
 
 ## Description
 

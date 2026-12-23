@@ -3,7 +3,7 @@ title: "Seraphim Hand Flamer"
 slug: seraphim-hand-flamer
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -15,9 +15,9 @@ class: ["Pistol"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Blood of Martyrs | 115 | Pistol | 10m | S/—/— | 1d10+4 E | 2 | 6 | Full | Flame | 2 kg | 1,000 | Extremely Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Blood of Martyrs | 115 | official | Pistol | 10m | S/—/— | 1d10+4 E | 2 | 6 | Full | Flame | 2 kg | 1,000 | Extremely Rare |
 
 ## Description
 

@@ -3,7 +3,7 @@ title: "Hunter-Killer Missile"
 slug: hunter-killer-missile
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [rt, ow]
 tags: [weapon, line-rt, line-ow]
 sources:
@@ -16,10 +16,10 @@ class: ["Heavy", "Vehicle"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|
-| RT intothestorm | 114 | Heavy | 350m | S/-/- | 3d10+6 X | 6 | 1 | N/A | 64 kg | Very Rare |
-| OW Core Rulebook | 176 | Vehicle | 350m | S/–/– | 3d10+6 X | 6 | 1 | N/A | 64 kg | Very Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT intothestorm | 114 | official | Heavy | 350m | S/-/- | 3d10+6 X | 6 | 1 | N/A | 64 kg | Very Rare |
+| OW Core Rulebook | 176 | official | Vehicle | 350m | S/–/– | 3d10+6 X | 6 | 1 | N/A | 64 kg | Very Rare |
 
 ## Description
 

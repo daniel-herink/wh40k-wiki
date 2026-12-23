@@ -3,7 +3,7 @@ title: "Raven Shotgun"
 slug: raven-shotgun
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -15,9 +15,9 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW firstfounding | 98 | Basic | 30m | S/–/– | 1d10+6 I | 0 | 18 | Full | Reliable, Scatter | 10 kg | 10 | — |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DW firstfounding | 98 | official | Basic | 30m | S/–/– | 1d10+6 I | 0 | 18 | Full | Reliable, Scatter | 10 kg | 10 | — |
 
 ## Description
 

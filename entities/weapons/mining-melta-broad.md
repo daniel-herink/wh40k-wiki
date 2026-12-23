@@ -3,7 +3,7 @@ title: "Mining Melta (Broad)"
 slug: mining-melta-broad
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -15,9 +15,9 @@ class: ["Heavy"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT faithandcoin | 82 | Heavy | 10m | S/–/– | 2d10+4 E | 11 | 6 | 3 Full | Scatter | 36 kg | Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT faithandcoin | 82 | official | Heavy | 10m | S/–/– | 2d10+4 E | 11 | 6 | 3 Full | Scatter | 36 kg | Rare |
 
 ## Description
 

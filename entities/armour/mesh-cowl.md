@@ -3,7 +3,7 @@ title: "Mesh Cowl"
 slug: mesh-cowl
 type: armour
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1, rt, bc]
 tags: [armour, line-dh1, line-rt, line-bc, no-description]
 sources:
@@ -16,11 +16,11 @@ sources:
 
 ## Stats by game line
 
-| Source | Page | Locations | AP | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 146 | Head | 3 | 0.5 kg | 100 | Rare |
-| RT Core Rulebook | 139 | Head | 3 | 0.5 kg | — | Rare |
-| BC Core Rulebook | 175 | Head | 3 | 1 kg | — | Rare |
+| Source | Page | Authority | Locations | AP | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 146 | official | Head | 3 | 0.5 kg | 100 | Rare |
+| RT Core Rulebook | 139 | official | Head | 3 | 0.5 kg | — | Rare |
+| BC Core Rulebook | 175 | official | Head | 3 | 1 kg | — | Rare |
 
 ## Description
 

@@ -3,7 +3,7 @@ title: "Atomizer Cannon"
 slug: atomizer-cannon
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -15,9 +15,9 @@ class: ["Heavy"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW ritesofbattle | 142 | Heavy | 50m | S/–/– | 4d10+4 E | 8 | 25 | 3 Full | Blast (5), Devastating (4) Volatile | 80 kg | 50 | Famed |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DW ritesofbattle | 142 | official | Heavy | 50m | S/–/– | 4d10+4 E | 8 | 25 | 3 Full | Blast (5), Devastating (4) Volatile | 80 kg | 50 | Famed |
 
 ## Description
 

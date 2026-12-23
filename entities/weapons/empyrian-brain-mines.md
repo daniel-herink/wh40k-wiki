@@ -3,7 +3,7 @@ title: "Empyrian Brain Mines"
 slug: empyrian-brain-mines
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -15,9 +15,9 @@ class: ["Exotic"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Daemon Hunter | 68 | Exotic | SB x 3m | S/–/– | † | 0 | 1 | N/A | — | 1 kg | 500 | Very Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Daemon Hunter | 68 | official | Exotic | SB x 3m | S/–/– | † | 0 | 1 | N/A | — | 1 kg | 500 | Very Rare |
 
 ## Description
 

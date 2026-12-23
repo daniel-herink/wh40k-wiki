@@ -3,7 +3,7 @@ title: "Nemesis Dreadknight"
 slug: nemesis-dreadknight
 type: armour
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1]
 tags: [armour, line-dh1]
 sources:
@@ -14,9 +14,9 @@ sources:
 
 ## Stats by game line
 
-| Source | Page | Locations | AP | Wt | Min. Rank |
-|---|---|---|---|---|---|
-| DH1 Daemon Hunter | 135 | All | 15 | 2000 kg | 8 |
+| Source | Page | Authority | Locations | AP | Wt | Min. Rank |
+|---|---|---|---|---|---|---|
+| DH1 Daemon Hunter | 135 | official | All | 15 | 2000 kg | 8 |
 
 ## Description
 

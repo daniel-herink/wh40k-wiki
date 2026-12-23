@@ -3,7 +3,7 @@ title: "Skybolt"
 slug: skybolt
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -15,9 +15,9 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW ritesofbattle | 159 | Melee | — | — | 1d10+4 E | 8 | — | N/A | Power Field, Felling (2) | 15 kg | 50 | Hero |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DW ritesofbattle | 159 | official | Melee | — | — | 1d10+4 E | 8 | — | N/A | Power Field, Felling (2) | 15 kg | 50 | Hero |
 
 ## Description
 

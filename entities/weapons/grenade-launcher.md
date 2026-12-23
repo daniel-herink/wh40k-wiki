@@ -3,7 +3,7 @@ title: "Grenade Launcher"
 slug: grenade-launcher
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1, rt, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -34,12 +34,12 @@ aliases: ["Grenade Launcher (Mezoa)", "Grenade Launcher (Voss)", "Voss Automatic
 
 ## Grenade Launcher
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 132 | Basic | 60m | S/–/– | * | * | 6 | Full | * | 9 kg | 500 | Scarce |
-| BC Core Rulebook | 156 | Basic | 60m | S/–/– | † | † | 6 | 2 Full | † | 12 kg | — | Average |
-| OW Core Rulebook | 176 | Basic | 60m | S/–/– | † | † | 6 | 2 Full | † | 12 kg | — | Average |
-| DH2 Core Rulebook | 153 | Basic | 60m | S/–/– | † | † | 6 | 2 Full | † | 12 kg | — | Average |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 132 | official | Basic | 60m | S/–/– | * | * | 6 | Full | * | 9 kg | 500 | Scarce |
+| BC Core Rulebook | 156 | official | Basic | 60m | S/–/– | † | † | 6 | 2 Full | † | 12 kg | — | Average |
+| OW Core Rulebook | 176 | official | Basic | 60m | S/–/– | † | † | 6 | 2 Full | † | 12 kg | — | Average |
+| DH2 Core Rulebook | 153 | official | Basic | 60m | S/–/– | † | † | 6 | 2 Full | † | 12 kg | — | Average |
 
 ### Description
 
@@ -69,9 +69,9 @@ _Source: DH2 Core Rulebook, p. 155_
 
 ## Grenade Launcher (Mezoa)
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Core Rulebook | 120 | Basic | 80m | S/–/– | † | † | 1 | Half | † | 10 kg | Scarce |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT Core Rulebook | 120 | official | Basic | 80m | S/–/– | † | † | 1 | Half | † | 10 kg | Scarce |
 
 ### Description
 
@@ -85,9 +85,9 @@ _Source: RT Core Rulebook, p. 126 (described under “Grenade Launcher”)_
 
 ## Grenade Launcher (Voss)
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Core Rulebook | 120 | Basic | 60m | S/–/– | † | † | 6 | Full | †, Inaccurate | 12.5 kg | Scarce |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT Core Rulebook | 120 | official | Basic | 60m | S/–/– | † | † | 6 | Full | †, Inaccurate | 12.5 kg | Scarce |
 
 ### Description
 
@@ -99,9 +99,9 @@ Same text as [Grenade Launcher (Mezoa)](#grenade-launcher-mezoa).
 
 ## Voss Automatic Grenade Launcher
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| OW Hammer of The Emperor | 115 | Basic | 40m | S/3/– | † | † | 6 | 2 Full | Inaccurate† | 12.5 kg | Scarce |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| OW Hammer of The Emperor | 115 | official | Basic | 40m | S/3/– | † | † | 6 | 2 Full | Inaccurate† | 12.5 kg | Scarce |
 
 ### Description
 

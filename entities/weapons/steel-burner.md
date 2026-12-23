@@ -3,7 +3,7 @@ title: "Steel Burner"
 slug: steel-burner
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -15,9 +15,9 @@ class: ["Pistol"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 121 | Pistol | 30m | S/–/– | 1d10+4 E | 2 | 10 | Full | — | 2.5 kg | 100 | Very Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 121 | official | Pistol | 30m | S/–/– | 1d10+4 E | 2 | 10 | Full | — | 2.5 kg | 100 | Very Rare |
 
 ## Description
 

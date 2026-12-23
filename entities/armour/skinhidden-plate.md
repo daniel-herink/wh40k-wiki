@@ -3,7 +3,7 @@ title: "Skinhidden Plate"
 slug: skinhidden-plate
 type: armour
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [bc]
 tags: [armour, line-bc]
 sources:
@@ -14,9 +14,9 @@ sources:
 
 ## Stats by game line
 
-| Source | Page | Locations | AP | Wt | Availability |
-|---|---|---|---|---|---|
-| BC Tome of Blood | 44 | All | †† | 8 kg | Extremely Rare |
+| Source | Page | Authority | Locations | AP | Wt | Availability |
+|---|---|---|---|---|---|---|
+| BC Tome of Blood | 44 | official | All | †† | 8 kg | Extremely Rare |
 
 ## Description
 

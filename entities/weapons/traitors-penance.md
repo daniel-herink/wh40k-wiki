@@ -3,7 +3,7 @@ title: "Traitor's Penance"
 slug: traitors-penance
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [ow]
 tags: [weapon, line-ow]
 sources:
@@ -15,9 +15,9 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|
-| OW Salvaging Solace | 15 | Basic | 120m | S/–/3 | 1d10+3 E | 0 | 20 | Half | Accurate, Proven (6) | Near Unique |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| OW Salvaging Solace | 15 | official | Basic | 120m | S/–/3 | 1d10+3 E | 0 | 20 | Half | Accurate, Proven (6) | Near Unique |
 
 ## Description
 

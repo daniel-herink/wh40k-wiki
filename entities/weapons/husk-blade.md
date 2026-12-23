@@ -3,7 +3,7 @@ title: "Husk Blade"
 slug: husk-blade
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -15,9 +15,9 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| RT The Soul Reaver | 113 | Melee | – | 1d10+ 3 R | 7 | Balanced, Felling (1), Power Field | 3 kg | Unique |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| RT The Soul Reaver | 113 | official | Melee | – | 1d10+ 3 R | 7 | Balanced, Felling (1), Power Field | 3 kg | Unique |
 
 ## Description
 

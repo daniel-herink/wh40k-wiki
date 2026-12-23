@@ -3,7 +3,7 @@ title: "Grox Gun"
 slug: grox-gun
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -15,9 +15,9 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT faithandcoin | 82 | Basic | 110m | S/–/– | 1d10+4 I | 4 | 5 | 2 Full | Unreliable | 6 kg | Common |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT faithandcoin | 82 | official | Basic | 110m | S/–/– | 1d10+4 I | 4 | 5 | 2 Full | Unreliable | 6 kg | Common |
 
 ## Description
 

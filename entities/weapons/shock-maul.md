@@ -3,7 +3,7 @@ title: "Shock Maul"
 slug: shock-maul
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1, bc, dh2]
 tags: [weapon, line-dh1, line-bc, line-dh2]
 sources:
@@ -17,11 +17,11 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 140 | Melee | — | 1d10 I | 0 | Shocking | 2.5 kg | 150 | Scarce |
-| BC Core Rulebook | 165 | Melee | — | 1d10 I | 0 | Shocking | 3 kg | — | Scarce |
-| DH2 Core Rulebook | 160 | Melee | — | 1d10+3 I | 0 | Shocking | 2.5 kg | — | Scarce |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 140 | official | Melee | — | 1d10 I | 0 | Shocking | 2.5 kg | 150 | Scarce |
+| BC Core Rulebook | 165 | official | Melee | — | 1d10 I | 0 | Shocking | 3 kg | — | Scarce |
+| DH2 Core Rulebook | 160 | official | Melee | — | 1d10+3 I | 0 | Shocking | 2.5 kg | — | Scarce |
 
 ## Description
 

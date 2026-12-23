@@ -3,7 +3,7 @@ title: "Blastmaster (Explosive Crescendo)"
 slug: blastmaster-explosive-crescendo
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dw, bc]
 tags: [weapon, line-dw, line-bc]
 sources:
@@ -17,10 +17,10 @@ class: ["Heavy"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW markofthexenos | 127 | Heavy | 250m | S/–/– | 3d10+10 E | 8 | — | — | Blast (5), Devastating (2) | — | — |
-| BC Core Rulebook (as “Noise Marine Blastmaster (Explosive Crescendo)”) | 162 | Heavy | 250m | S/–/– | 3d10+10 | 8 | — | — | Blast (4), Devastating (2) | 41 kg | Near Unique |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DW markofthexenos | 127 | official | Heavy | 250m | S/–/– | 3d10+10 E | 8 | — | — | Blast (5), Devastating (2) | — | — |
+| BC Core Rulebook (as “Noise Marine Blastmaster (Explosive Crescendo)”) | 162 | official | Heavy | 250m | S/–/– | 3d10+10 | 8 | — | — | Blast (4), Devastating (2) | 41 kg | Near Unique |
 
 ## Description
 

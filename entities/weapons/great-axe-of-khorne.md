@@ -3,7 +3,7 @@ title: "Great Axe of Khorne"
 slug: great-axe-of-khorne
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [bc]
 tags: [weapon, line-bc]
 sources:
@@ -15,9 +15,9 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt |
-|---|---|---|---|---|---|---|---|---|---|---|
-| BC Tome of Blood | 43 | Melee | — | — | 3d10 R | — | — | — | Devastating (2), Proven (4), Unbalanced + Fueled by Slaughter, Impossibly Sharp, Skulltaker | 8 kg |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| BC Tome of Blood | 43 | official | Melee | — | — | 3d10 R | — | — | — | Devastating (2), Proven (4), Unbalanced + Fueled by Slaughter, Impossibly Sharp, Skulltaker | 8 kg |
 
 ## Description
 

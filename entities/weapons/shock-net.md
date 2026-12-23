@@ -3,7 +3,7 @@ title: "Shock Net"
 slug: shock-net
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -15,9 +15,9 @@ class: ["Thrown"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| RT hostileacquisitions | 56 | Thrown | 5m | – | – | Shocking, Snare | 1 kg | Average |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| RT hostileacquisitions | 56 | official | Thrown | 5m | – | – | Shocking, Snare | 1 kg | Average |
 
 ## Description
 

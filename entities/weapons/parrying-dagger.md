@@ -3,7 +3,7 @@ title: "Parrying Dagger"
 slug: parrying-dagger
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -15,9 +15,9 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| RT intothestorm | 124 | Melee | — | 1d5 R | 0 | Defensive, Primitive | 0.5 kg | Average |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| RT intothestorm | 124 | official | Melee | — | 1d5 R | 0 | Defensive, Primitive | 0.5 kg | Average |
 
 ## Description
 

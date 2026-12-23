@@ -3,7 +3,7 @@ title: "Mezoa Lascutter"
 slug: mezoa-lascutter
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -15,9 +15,9 @@ class: ["Heavy"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|
-| RT intothestorm | 114 | Heavy | 5m | S/–/– | 2d10+3 E | 6 | 10 | 2 Full | 8 kg | Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT intothestorm | 114 | official | Heavy | 5m | S/–/– | 2d10+3 E | 6 | 10 | 2 Full | 8 kg | Rare |
 
 ## Description
 

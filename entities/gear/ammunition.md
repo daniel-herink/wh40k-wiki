@@ -3,7 +3,7 @@ title: "Ammunition"
 slug: gear/ammunition
 type: gear-category
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [gear, ammunition] 
 sources:
@@ -140,9 +140,9 @@ sources:
 
 ## Abyssal Bolts
 
-| Source | Page | Availability |
-|---|---|---|
-| DH2 Enemies Beyond | 45 | Very Rare |
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| DH2 Enemies Beyond | 45 | official | Very Rare |
 
 ### Description
 
@@ -152,9 +152,9 @@ _Source: DH2 Enemies Beyond, p. 45_
 
 ## Acid Shells
 
-| Source | Page | Availability |
-|---|---|---|
-| RT intothestorm | 129 | Very Rare |
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT intothestorm | 129 | official | Very Rare |
 
 ### Description
 
@@ -164,9 +164,9 @@ _Source: RT intothestorm, p. 129_
 
 ## Airtorch Canister
 
-| Source | Page | Availability |
-|---|---|---|
-| RT intothestorm | 129 | Extremely Rare |
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT intothestorm | 129 | official | Extremely Rare |
 
 ### Description
 
@@ -176,11 +176,11 @@ _Source: RT intothestorm, p. 129_
 
 ## Arrows/Quarrels
 
-| Source | Page | Cost | Availability |
-|---|---|---|---|
-| DH1 Core Rulebook | 143 | 1/20 | Common |
-| RT Core Rulebook | 136 | — | Common |
-| OW Core Rulebook | 193 | — | Common |
+| Source | Page | Authority | Cost | Availability |
+|---|---|---|---|---|
+| DH1 Core Rulebook | 143 | official | 1/20 | Common |
+| RT Core Rulebook | 136 | official | — | Common |
+| OW Core Rulebook | 193 | official | — | Common |
 
 ### Description
 
@@ -192,9 +192,9 @@ Same text in: RT Core Rulebook p. 136; OW Core Rulebook p. 193.
 
 ## Artillery
 
-| Source | Page | Availability |
-|---|---|---|
-| OW Core Rulebook | 193 | Very Rare |
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| OW Core Rulebook | 193 | official | Very Rare |
 
 ### Description
 
@@ -204,9 +204,9 @@ _Source: OW Core Rulebook, p. 194_
 
 ## Astartes Backpack Ammo Supply
 
-| Source | Page | Req | Renown |
-|---|---|---|---|
-| DW Core Rulebook | 160 | N/A | – |
+| Source | Page | Authority | Req | Renown |
+|---|---|---|---|---|
+| DW Core Rulebook | 160 | official | N/A | – |
 
 ### Description
 
@@ -216,11 +216,11 @@ _Source: DW Core Rulebook, p. 160_
 
 ## Bleeder Round
 
-| Source | Page | Availability |
-|---|---|---|
-| RT Core Rulebook (as “Bleeder Rounds”) | 136 | Rare |
-| OW Core Rulebook | 194 | Rare |
-| DH2 Core Rulebook (as “Bleeder Rounds”) | 167 | Rare |
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT Core Rulebook (as “Bleeder Rounds”) | 136 | official | Rare |
+| OW Core Rulebook | 194 | official | Rare |
+| DH2 Core Rulebook (as “Bleeder Rounds”) | 167 | official | Rare |
 
 ### Description
 
@@ -242,9 +242,9 @@ _Source: DH2 Core Rulebook, p. 166_
 
 ## Bloodrot Rounds
 
-| Source | Page | Can Upgrade | Availability |
-|---|---|---|---|
-| BC Tome of Decay | 45 | Heavy Bolter, Legion Heavy Bolter | Extremely Rare |
+| Source | Page | Authority | Can Upgrade | Availability |
+|---|---|---|---|---|
+| BC Tome of Decay | 45 | official | Heavy Bolter, Legion Heavy Bolter | Extremely Rare |
 
 ### Description
 
@@ -254,13 +254,13 @@ _Source: BC Tome of Decay, p. 45_
 
 ## Bolt Shells
 
-| Source | Page | Cost | Availability | Req | Renown |
-|---|---|---|---|---|---|
-| DH1 Core Rulebook | 143 | 16/1 | Rare | — | — |
-| RT Core Rulebook | 136 | — | Rare | — | — |
-| RT hostileacquisitions | 61 | — | Rare | — | — |
-| DW Core Rulebook | 159 | — | — | N/A | – |
-| OW Core Rulebook | 193 | — | Rare | — | — |
+| Source | Page | Authority | Cost | Availability | Req | Renown |
+|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 143 | official | 16/1 | Rare | — | — |
+| RT Core Rulebook | 136 | official | — | Rare | — | — |
+| RT hostileacquisitions | 61 | official | — | Rare | — | — |
+| DW Core Rulebook | 159 | official | — | — | N/A | – |
+| OW Core Rulebook | 193 | official | — | Rare | — | — |
 
 ### Description
 
@@ -284,9 +284,9 @@ _Source: DW Core Rulebook, p. 159_
 
 ## Breaching Rounds
 
-| Source | Page | Req | Renown |
-|---|---|---|---|
-| DW ritesofbattle | 141 | 8 | Distinguished |
+| Source | Page | Authority | Req | Renown |
+|---|---|---|---|---|
+| DW ritesofbattle | 141 | official | 8 | Distinguished |
 
 ### Description
 
@@ -296,12 +296,12 @@ _Source: DW ritesofbattle, p. 141_
 
 ## Bullets
 
-| Source | Page | Cost | Availability | Req | Renown |
-|---|---|---|---|---|---|
-| DH1 Core Rulebook | 143 | 1/20 | Plentiful | — | — |
-| RT Core Rulebook | 136 | — | Plentiful | — | — |
-| DW Core Rulebook | 159 | — | — | N/A | – |
-| OW Core Rulebook | 193 | — | Plentiful | — | — |
+| Source | Page | Authority | Cost | Availability | Req | Renown |
+|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 143 | official | 1/20 | Plentiful | — | — |
+| RT Core Rulebook | 136 | official | — | Plentiful | — | — |
+| DW Core Rulebook | 159 | official | — | — | N/A | – |
+| OW Core Rulebook | 193 | official | — | Plentiful | — | — |
 
 ### Description
 
@@ -325,9 +325,9 @@ _Source: OW Core Rulebook, p. 193_
 
 ## Capacitor Rounds
 
-| Source | Page | Availability |
-|---|---|---|
-| RT faithandcoin | 93 | Rare |
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT faithandcoin | 93 | official | Rare |
 
 ### Description
 
@@ -337,9 +337,9 @@ _Source: RT faithandcoin, p. 93_
 
 ## Cartridge
 
-| Source | Page | Availability |
-|---|---|---|
-| OW Core Rulebook | 193 | Common |
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| OW Core Rulebook | 193 | official | Common |
 
 ### Description
 
@@ -349,9 +349,9 @@ _Source: OW Core Rulebook, p. 193_
 
 ## Charge Cell
 
-| Source | Page | Availability |
-|---|---|---|
-| OW Core Rulebook | 193 | Common |
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| OW Core Rulebook | 193 | official | Common |
 
 ### Description
 
@@ -361,9 +361,9 @@ _Source: OW Core Rulebook, p. 193_
 
 ## Charge Pack
 
-| Source | Page | Req | Renown |
-|---|---|---|---|
-| DW Core Rulebook | 159 | N/A | – |
+| Source | Page | Authority | Req | Renown |
+|---|---|---|---|---|
+| DW Core Rulebook | 159 | official | N/A | – |
 
 ### Description
 
@@ -373,11 +373,11 @@ _Source: DW Core Rulebook, p. 159_
 
 ## Charge Pack (basic)
 
-| Source | Page | Cost | Availability |
-|---|---|---|---|
-| DH1 Core Rulebook | 143 | 15/full clip | Common |
-| RT Core Rulebook | 136 | — | Common |
-| OW Core Rulebook | 193 | — | Common |
+| Source | Page | Authority | Cost | Availability |
+|---|---|---|---|---|
+| DH1 Core Rulebook | 143 | official | 15/full clip | Common |
+| RT Core Rulebook | 136 | official | — | Common |
+| OW Core Rulebook | 193 | official | — | Common |
 
 ### Description
 
@@ -399,11 +399,11 @@ _Source: OW Core Rulebook, p. 193_
 
 ## Charge Pack (heavy)
 
-| Source | Page | Cost | Availability |
-|---|---|---|---|
-| DH1 Core Rulebook | 143 | 30/full clip | Rare |
-| RT Core Rulebook | 136 | — | Rare |
-| OW Core Rulebook | 193 | — | Rare |
+| Source | Page | Authority | Cost | Availability |
+|---|---|---|---|---|
+| DH1 Core Rulebook | 143 | official | 30/full clip | Rare |
+| RT Core Rulebook | 136 | official | — | Rare |
+| OW Core Rulebook | 193 | official | — | Rare |
 
 ### Description
 
@@ -425,11 +425,11 @@ _Source: OW Core Rulebook, p. 193_
 
 ## Charge Pack (pistol)
 
-| Source | Page | Cost | Availability |
-|---|---|---|---|
-| DH1 Core Rulebook | 143 | 10/full clip | Common |
-| RT Core Rulebook | 136 | — | Common |
-| OW Core Rulebook | 193 | — | Common |
+| Source | Page | Authority | Cost | Availability |
+|---|---|---|---|---|
+| DH1 Core Rulebook | 143 | official | 10/full clip | Common |
+| RT Core Rulebook | 136 | official | — | Common |
+| OW Core Rulebook | 193 | official | — | Common |
 
 ### Description
 
@@ -451,9 +451,9 @@ _Source: OW Core Rulebook, p. 193_
 
 ## Dragonfire Bolts
 
-| Source | Page | Availability |
-|---|---|---|
-| RT faithandcoin | 93 | Very Rare |
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT faithandcoin | 93 | official | Very Rare |
 
 ### Description
 
@@ -463,9 +463,9 @@ _Source: RT faithandcoin, p. 93_
 
 ## Dragonfire Shells
 
-| Source | Page | Req | Renown |
-|---|---|---|---|
-| DW Core Rulebook | 160 | 28 | Respected |
+| Source | Page | Authority | Req | Renown |
+|---|---|---|---|---|
+| DW Core Rulebook | 160 | official | 28 | Respected |
 
 ### Description
 
@@ -475,9 +475,9 @@ _Source: DW Core Rulebook, p. 160_
 
 ## Envenomed Ammunition
 
-| Source | Page | Availability |
-|---|---|---|
-| OW Hammer of The Emperor | 124 | Scarce |
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| OW Hammer of The Emperor | 124 | official | Scarce |
 
 ### Description
 
@@ -487,9 +487,9 @@ _Source: OW Hammer of The Emperor, p. 124_
 
 ## Executioner Shotgun Shells
 
-| Source | Page | Availability |
-|---|---|---|
-| DH1 Ascension | 148 | Very Rare |
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| DH1 Ascension | 148 | official | Very Rare |
 
 ### Description
 
@@ -499,9 +499,9 @@ _Source: DH1 Ascension, p. 148_
 
 ## Exitus Hellfire Rounds
 
-| Source | Page | Availability |
-|---|---|---|
-| DH1 Ascension | 148 | Near Unique |
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| DH1 Ascension | 148 | official | Near Unique |
 
 ### Description
 
@@ -513,9 +513,9 @@ _No description in source._
 
 ## Exitus Rounds
 
-| Source | Page | Availability |
-|---|---|---|
-| DH1 Ascension | 148 | Near Unique |
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| DH1 Ascension | 148 | official | Near Unique |
 
 ### Description
 
@@ -527,9 +527,9 @@ _No description in source._
 
 ## Exitus Shield-Breaker Rounds
 
-| Source | Page | Availability |
-|---|---|---|
-| DH1 Ascension | 148 | Unique |
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| DH1 Ascension | 148 | official | Unique |
 
 ### Description
 
@@ -541,9 +541,9 @@ _No description in source._
 
 ## Exitus Turbo-Penetrator Rounds
 
-| Source | Page | Availability |
-|---|---|---|
-| DH1 Ascension | 148 | Unique |
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| DH1 Ascension | 148 | official | Unique |
 
 ### Description
 
@@ -555,12 +555,12 @@ _No description in source._
 
 ## Exotic
 
-| Source | Page | Cost | Availability | Req | Renown |
-|---|---|---|---|---|---|
-| DH1 Core Rulebook | 143 | 20/1 | Very Rare | — | — |
-| RT Core Rulebook | 136 | — | Very Rare | — | — |
-| DW Core Rulebook | 159 | — | — | N/A | Varies |
-| OW Core Rulebook | 193 | — | Very Rare | — | — |
+| Source | Page | Authority | Cost | Availability | Req | Renown |
+|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 143 | official | 20/1 | Very Rare | — | — |
+| RT Core Rulebook | 136 | official | — | Very Rare | — | — |
+| DW Core Rulebook | 159 | official | — | — | N/A | Varies |
+| OW Core Rulebook | 193 | official | — | Very Rare | — | — |
 
 ### Description
 
@@ -588,11 +588,11 @@ _Source: OW Core Rulebook, p. 194_
 
 ## Expander Rounds
 
-| Source | Page | Availability |
-|---|---|---|
-| RT Core Rulebook | 136 | Scarce |
-| OW Core Rulebook | 194 | Scarce |
-| DH2 Core Rulebook | 167 | Scarce |
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT Core Rulebook | 136 | official | Scarce |
+| OW Core Rulebook | 194 | official | Scarce |
+| DH2 Core Rulebook | 167 | official | Scarce |
 
 ### Description
 
@@ -610,11 +610,11 @@ _Source: DH2 Core Rulebook, p. 166_
 
 ## Explosive Arrows/Quarrels
 
-| Source | Page | Availability |
-|---|---|---|
-| RT Core Rulebook | 136 | Scarce |
-| OW Core Rulebook | 194 | Scarce |
-| DH2 Core Rulebook | 167 | Scarce |
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT Core Rulebook | 136 | official | Scarce |
+| OW Core Rulebook | 194 | official | Scarce |
+| DH2 Core Rulebook | 167 | official | Scarce |
 
 ### Description
 
@@ -632,9 +632,9 @@ _Source: DH2 Core Rulebook, p. 167_
 
 ## Explosive Slug
 
-| Source | Page | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|
-| OW Shield of Humanity | 130 | 2d10 X | 0 | Blast (2) | – | Very Rare |
+| Source | Page | Authority | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|
+| OW Shield of Humanity | 130 | official | 2d10 X | 0 | Blast (2) | – | Very Rare |
 
 ### Description
 
@@ -644,9 +644,9 @@ _Source: OW Shield of Humanity, p. 129_
 
 ## Flash Slug
 
-| Source | Page | Special | Wt | Availability |
-|---|---|---|---|---|
-| OW Shield of Humanity | 130 | Blast (5) | – | Very Rare |
+| Source | Page | Authority | Special | Wt | Availability |
+|---|---|---|---|---|---|
+| OW Shield of Humanity | 130 | official | Blast (5) | – | Very Rare |
 
 ### Description
 
@@ -660,9 +660,9 @@ _Source: OW Shield of Humanity, p. 129_
 
 ## Flechette Shells
 
-| Source | Page | Availability |
-|---|---|---|
-| RT hostileacquisitions | 61 | Rare |
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT hostileacquisitions | 61 | official | Rare |
 
 ### Description
 
@@ -672,9 +672,9 @@ _Source: RT hostileacquisitions, p. 61_
 
 ## Flechette Shells (Toxic)
 
-| Source | Page | Availability |
-|---|---|---|
-| RT hostileacquisitions | 61 | Very Rare |
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT hostileacquisitions | 61 | official | Very Rare |
 
 ### Description
 
@@ -684,9 +684,9 @@ _Source: RT hostileacquisitions, p. 61 (described under “Flechette Shells”)_
 
 ## Fuel
 
-| Source | Page | Req | Renown |
-|---|---|---|---|
-| DW Core Rulebook | 159 | N/A | – |
+| Source | Page | Authority | Req | Renown |
+|---|---|---|---|---|
+| DW Core Rulebook | 159 | official | N/A | – |
 
 ### Description
 
@@ -696,11 +696,11 @@ _Source: DW Core Rulebook, p. 159_
 
 ## Fuel (basic)
 
-| Source | Page | Cost | Availability |
-|---|---|---|---|
-| DH1 Core Rulebook | 143 | 10/full clip | Scarce |
-| RT Core Rulebook | 136 | — | Scarce |
-| OW Core Rulebook | 193 | — | Scarce |
+| Source | Page | Authority | Cost | Availability |
+|---|---|---|---|---|
+| DH1 Core Rulebook | 143 | official | 10/full clip | Scarce |
+| RT Core Rulebook | 136 | official | — | Scarce |
+| OW Core Rulebook | 193 | official | — | Scarce |
 
 ### Description
 
@@ -712,10 +712,10 @@ Same text in: RT Core Rulebook p. 137; OW Core Rulebook p. 194.
 
 ## Fuel (heavy)
 
-| Source | Page | Availability |
-|---|---|---|
-| RT Core Rulebook | 136 | Scarce |
-| OW Core Rulebook | 193 | Scarce |
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT Core Rulebook | 136 | official | Scarce |
+| OW Core Rulebook | 193 | official | Scarce |
 
 ### Description
 
@@ -727,11 +727,11 @@ Same text in: OW Core Rulebook p. 194.
 
 ## Fuel (pistol)
 
-| Source | Page | Cost | Availability |
-|---|---|---|---|
-| DH1 Core Rulebook | 143 | 8/full clip | Scarce |
-| RT Core Rulebook | 136 | — | Scarce |
-| OW Core Rulebook | 193 | — | Scarce |
+| Source | Page | Authority | Cost | Availability |
+|---|---|---|---|---|
+| DH1 Core Rulebook | 143 | official | 8/full clip | Scarce |
+| RT Core Rulebook | 136 | official | — | Scarce |
+| OW Core Rulebook | 193 | official | — | Scarce |
 
 ### Description
 
@@ -743,9 +743,9 @@ Same text in: RT Core Rulebook p. 137; OW Core Rulebook p. 194.
 
 ## Fyceline-tipped Rounds
 
-| Source | Page | Availability |
-|---|---|---|
-| RT hostileacquisitions | 61 | Very Rare |
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT hostileacquisitions | 61 | official | Very Rare |
 
 ### Description
 
@@ -755,9 +755,9 @@ _Source: RT hostileacquisitions, p. 61_
 
 ## Gas Rounds
 
-| Source | Page | Availability |
-|---|---|---|
-| RT hostileacquisitions | 61 | Special |
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT hostileacquisitions | 61 | official | Special |
 
 ### Description
 
@@ -767,9 +767,9 @@ _Source: RT hostileacquisitions, p. 61_
 
 ## Glittershells
 
-| Source | Page | Can Upgrade | Availability |
-|---|---|---|---|
-| BC Tome of Excess | 39 | Assault Shotguns, Legion Shotguns, Shotguns | Extremely Rare† |
+| Source | Page | Authority | Can Upgrade | Availability |
+|---|---|---|---|---|
+| BC Tome of Excess | 39 | official | Assault Shotguns, Legion Shotguns, Shotguns | Extremely Rare† |
 
 ### Description
 
@@ -783,9 +783,9 @@ _Source: BC Tome of Excess, p. 39_
 
 ## Heavy Frag Shell
 
-| Source | Page | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|
-| OW Shield of Humanity | 130 | 3d10 X | 5 | Concussive (3), Blast (8) | 3 kg | Common |
+| Source | Page | Authority | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|
+| OW Shield of Humanity | 130 | official | 3d10 X | 5 | Concussive (3), Blast (8) | 3 kg | Common |
 
 ### Description
 
@@ -795,9 +795,9 @@ _Source: OW Shield of Humanity, p. 130_
 
 ## Heavy Minefield Shell
 
-| Source | Page | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|
-| OW Shield of Humanity | 130 | 2d10 X | 1 | Blast (1) | 3 kg | Rare |
+| Source | Page | Authority | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|
+| OW Shield of Humanity | 130 | official | 2d10 X | 1 | Blast (1) | 3 kg | Rare |
 
 ### Description
 
@@ -807,9 +807,9 @@ _Source: OW Shield of Humanity, p. 130_
 
 ## Hellfire Bolts
 
-| Source | Page | Availability |
-|---|---|---|
-| RT faithandcoin | 93 | Extremely Rare |
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT faithandcoin | 93 | official | Extremely Rare |
 
 ### Description
 
@@ -819,9 +819,9 @@ _Source: RT faithandcoin, p. 93_
 
 ## Hellfire Rounds
 
-| Source | Page | Req | Renown |
-|---|---|---|---|
-| DW Core Rulebook | 160 | 25 | – |
+| Source | Page | Authority | Req | Renown |
+|---|---|---|---|---|
+| DW Core Rulebook | 160 | official | 25 | – |
 
 ### Description
 
@@ -831,9 +831,9 @@ _Source: DW Core Rulebook, p. 160_
 
 ## High Explosive Rounds
 
-| Source | Page | Availability |
-|---|---|---|
-| RT faithandcoin | 93 | Scarce |
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT faithandcoin | 93 | official | Scarce |
 
 ### Description
 
@@ -843,9 +843,9 @@ _Source: RT faithandcoin, p. 93_
 
 ## Hot-Shot Charge
 
-| Source | Page | Cost | Availability |
-|---|---|---|---|
-| DH1 Core Rulebook | 143 | 15/1 | Scarce |
+| Source | Page | Authority | Cost | Availability |
+|---|---|---|---|---|
+| DH1 Core Rulebook | 143 | official | 15/1 | Scarce |
 
 ### Description
 
@@ -855,9 +855,9 @@ _Source: DH1 Core Rulebook, p. 144_
 
 ## Ignis Rounds
 
-| Source | Page | Req | Renown |
-|---|---|---|---|
-| DW ritesofbattle | 141 | 10 | Famed |
+| Source | Page | Authority | Req | Renown |
+|---|---|---|---|---|
+| DW ritesofbattle | 141 | official | 10 | Famed |
 
 ### Description
 
@@ -867,9 +867,9 @@ _Source: DW ritesofbattle, p. 141_
 
 ## Implosion Shells
 
-| Source | Page | Req | Renown |
-|---|---|---|---|
-| DW Core Rulebook | 160 | 27 | Respected |
+| Source | Page | Authority | Req | Renown |
+|---|---|---|---|---|
+| DW Core Rulebook | 160 | official | 27 | Respected |
 
 ### Description
 
@@ -879,9 +879,9 @@ _Source: DW Core Rulebook, p. 160_
 
 ## Incendiary Rounds
 
-| Source | Page | Availability |
-|---|---|---|
-| RT hostileacquisitions | 61 | Rare |
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT hostileacquisitions | 61 | official | Rare |
 
 ### Description
 
@@ -891,9 +891,9 @@ _Source: RT hostileacquisitions, p. 61_
 
 ## Infernus Mortar Shell
 
-| Source | Page | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|
-| OW Shield of Humanity | 130 | 2d10+4 E | 2 | Blast (8), Flame | 3 kg | Rare |
+| Source | Page | Authority | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|
+| OW Shield of Humanity | 130 | official | 2d10+4 E | 2 | Blast (8), Flame | 3 kg | Rare |
 
 ### Description
 
@@ -903,10 +903,10 @@ _Source: OW Shield of Humanity, p. 130_
 
 ## Kraken Rounds
 
-| Source | Page | Availability | Req | Renown |
-|---|---|---|---|---|
-| RT faithandcoin | 93 | Extremely Rare | — | — |
-| DW Core Rulebook | 160 | — | 5 | – |
+| Source | Page | Authority | Availability | Req | Renown |
+|---|---|---|---|---|---|
+| RT faithandcoin | 93 | official | Extremely Rare | — | — |
+| DW Core Rulebook | 160 | official | — | 5 | – |
 
 ### Description
 
@@ -922,9 +922,9 @@ _Source: DW Core Rulebook, p. 160_
 
 ## Manticore Missile
 
-| Source | Page | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|
-| OW Shield of Humanity | 130 | 4d10+12 X | 12 | Blast (15+1d10), Concussive (5) | 4000 kg | Rare |
+| Source | Page | Authority | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|
+| OW Shield of Humanity | 130 | official | 4d10+12 X | 12 | Blast (15+1d10), Concussive (5) | 4000 kg | Rare |
 
 ### Description
 
@@ -934,9 +934,9 @@ _Source: OW Shield of Humanity, p. 130_
 
 ## Melta Canister
 
-| Source | Page | Req | Renown |
-|---|---|---|---|
-| DW Core Rulebook | 159 | N/A | Varies |
+| Source | Page | Authority | Req | Renown |
+|---|---|---|---|---|
+| DW Core Rulebook | 159 | official | N/A | Varies |
 
 ### Description
 
@@ -946,11 +946,11 @@ _Source: DW Core Rulebook, p. 159_
 
 ## Melta Canister (basic)
 
-| Source | Page | Cost | Availability |
-|---|---|---|---|
-| DH1 Core Rulebook | 143 | 15/full clip | Rare |
-| RT Core Rulebook | 136 | — | Very Rare |
-| OW Core Rulebook | 193 | — | Very Rare |
+| Source | Page | Authority | Cost | Availability |
+|---|---|---|---|---|
+| DH1 Core Rulebook | 143 | official | 15/full clip | Rare |
+| RT Core Rulebook | 136 | official | — | Very Rare |
+| OW Core Rulebook | 193 | official | — | Very Rare |
 
 ### Description
 
@@ -962,10 +962,10 @@ Same text in: RT Core Rulebook p. 137; OW Core Rulebook p. 194.
 
 ## Melta Canister (heavy)
 
-| Source | Page | Availability |
-|---|---|---|
-| RT Core Rulebook | 136 | Very Rare |
-| OW Core Rulebook | 193 | Very Rare |
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT Core Rulebook | 136 | official | Very Rare |
+| OW Core Rulebook | 193 | official | Very Rare |
 
 ### Description
 
@@ -977,11 +977,11 @@ Same text in: OW Core Rulebook p. 194.
 
 ## Melta Canister (pistol)
 
-| Source | Page | Cost | Availability |
-|---|---|---|---|
-| DH1 Core Rulebook | 143 | 20/full clip | Very Rare |
-| RT Core Rulebook | 136 | — | Very Rare |
-| OW Core Rulebook | 193 | — | Very Rare |
+| Source | Page | Authority | Cost | Availability |
+|---|---|---|---|---|
+| DH1 Core Rulebook | 143 | official | 20/full clip | Very Rare |
+| RT Core Rulebook | 136 | official | — | Very Rare |
+| OW Core Rulebook | 193 | official | — | Very Rare |
 
 ### Description
 
@@ -993,9 +993,9 @@ Same text in: RT Core Rulebook p. 137; OW Core Rulebook p. 194.
 
 ## Micro-blast Needles
 
-| Source | Page | Availability |
-|---|---|---|
-| RT hostileacquisitions | 61 | Extremely Rare |
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT hostileacquisitions | 61 | official | Extremely Rare |
 
 ### Description
 
@@ -1005,9 +1005,9 @@ _Source: RT hostileacquisitions, p. 61_
 
 ## Microburst Flask
 
-| Source | Page | Availability |
-|---|---|---|
-| RT intothestorm | 129 | Extremely Rare |
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT intothestorm | 129 | official | Extremely Rare |
 
 ### Description
 
@@ -1017,9 +1017,9 @@ _Source: RT intothestorm, p. 129_
 
 ## Needle Precipitator
 
-| Source | Page | Req | Renown |
-|---|---|---|---|
-| DW Core Rulebook | 159 | N/A | – |
+| Source | Page | Authority | Req | Renown |
+|---|---|---|---|---|
+| DW Core Rulebook | 159 | official | N/A | – |
 
 ### Description
 
@@ -1029,9 +1029,9 @@ _Source: DW Core Rulebook, p. 159_
 
 ## Nephium Fuel Tank
 
-| Source | Page | Availability |
-|---|---|---|
-| RT intothestorm | 129 | Very Rare |
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT intothestorm | 129 | official | Very Rare |
 
 ### Description
 
@@ -1041,9 +1041,9 @@ _Source: RT intothestorm, p. 129_
 
 ## Nitidus Rounds
 
-| Source | Page | Availability |
-|---|---|---|
-| DH2 Enemies Beyond | 45 | Very Rare |
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| DH2 Enemies Beyond | 45 | official | Very Rare |
 
 ### Description
 
@@ -1053,9 +1053,9 @@ _Source: DH2 Enemies Beyond, p. 45_
 
 ## Organgrinder Rounds
 
-| Source | Page | Availability |
-|---|---|---|
-| RT intothestorm | 129 | Extremely Rare |
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT intothestorm | 129 | official | Extremely Rare |
 
 ### Description
 
@@ -1065,9 +1065,9 @@ _Source: RT intothestorm, p. 129_
 
 ## Penetrator Rounds
 
-| Source | Page | Req | Renown |
-|---|---|---|---|
-| DW ritesofbattle | 141 | 6 | Distinguished |
+| Source | Page | Authority | Req | Renown |
+|---|---|---|---|---|
+| DW ritesofbattle | 141 | official | 6 | Distinguished |
 
 ### Description
 
@@ -1077,9 +1077,9 @@ _Source: DW ritesofbattle, p. 141_
 
 ## Penetrator Slug
 
-| Source | Page | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|
-| OW Shield of Humanity | 130 | 1d10+3 I | 4 | Proven (4), Razor Sharp | – | Very Rare |
+| Source | Page | Authority | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|
+| OW Shield of Humanity | 130 | official | 1d10+3 I | 4 | Proven (4), Razor Sharp | – | Very Rare |
 
 ### Description
 
@@ -1089,9 +1089,9 @@ _Source: OW Shield of Humanity, p. 129_
 
 ## Plasma Flask
 
-| Source | Page | Req | Renown |
-|---|---|---|---|
-| DW Core Rulebook | 159 | N/A | Varies |
+| Source | Page | Authority | Req | Renown |
+|---|---|---|---|---|
+| DW Core Rulebook | 159 | official | N/A | Varies |
 
 ### Description
 
@@ -1101,11 +1101,11 @@ _Source: DW Core Rulebook, p. 159_
 
 ## Plasma Flask (basic)
 
-| Source | Page | Cost | Availability |
-|---|---|---|---|
-| DH1 Core Rulebook | 143 | 18/full clip | Rare |
-| RT Core Rulebook | 136 | — | Rare |
-| OW Core Rulebook | 193 | — | Rare |
+| Source | Page | Authority | Cost | Availability |
+|---|---|---|---|---|
+| DH1 Core Rulebook | 143 | official | 18/full clip | Rare |
+| RT Core Rulebook | 136 | official | — | Rare |
+| OW Core Rulebook | 193 | official | — | Rare |
 
 ### Description
 
@@ -1127,10 +1127,10 @@ _Source: OW Core Rulebook, p. 194_
 
 ## Plasma Flask (heavy)
 
-| Source | Page | Availability |
-|---|---|---|
-| RT Core Rulebook | 136 | Very Rare |
-| OW Core Rulebook | 193 | Very Rare |
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT Core Rulebook | 136 | official | Very Rare |
+| OW Core Rulebook | 193 | official | Very Rare |
 
 ### Description
 
@@ -1142,11 +1142,11 @@ Same text in: OW Core Rulebook p. 194.
 
 ## Plasma Flask (pistol)
 
-| Source | Page | Cost | Availability |
-|---|---|---|---|
-| DH1 Core Rulebook | 143 | 24/full clip | Rare |
-| RT Core Rulebook | 136 | — | Rare |
-| OW Core Rulebook | 193 | — | Rare |
+| Source | Page | Authority | Cost | Availability |
+|---|---|---|---|---|
+| DH1 Core Rulebook | 143 | official | 24/full clip | Rare |
+| RT Core Rulebook | 136 | official | — | Rare |
+| OW Core Rulebook | 193 | official | — | Rare |
 
 ### Description
 
@@ -1168,9 +1168,9 @@ _Source: OW Core Rulebook, p. 194_
 
 ## Psybolts
 
-| Source | Page | Availability |
-|---|---|---|
-| DH2 Enemies Beyond | 45 | Extremely Rare |
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| DH2 Enemies Beyond | 45 | official | Extremely Rare |
 
 ### Description
 
@@ -1180,9 +1180,9 @@ _Source: DH2 Enemies Beyond, p. 45_
 
 ## Psyflame
 
-| Source | Page | Availability |
-|---|---|---|
-| DH2 Enemies Beyond | 45 | Very Rare |
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| DH2 Enemies Beyond | 45 | official | Very Rare |
 
 ### Description
 
@@ -1192,9 +1192,9 @@ _Source: DH2 Enemies Beyond, p. 45_
 
 ## Purgatus Stake-Bolts
 
-| Source | Page | Availability |
-|---|---|---|
-| RT faithandcoin | 93 | Extremely Rare |
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT faithandcoin | 93 | official | Extremely Rare |
 
 ### Description
 
@@ -1204,9 +1204,9 @@ _Source: RT faithandcoin, p. 94_
 
 ## Purgatus Stakes
 
-| Source | Page | Availability |
-|---|---|---|
-| DH2 Dark Heresy Second Edtiion - Enemies Within | 48 | Extremely Rare |
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| DH2 Dark Heresy Second Edtiion - Enemies Within | 48 | official | Extremely Rare |
 
 ### Description
 
@@ -1216,9 +1216,9 @@ _Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 48_
 
 ## Purity Bolts
 
-| Source | Page | Availability |
-|---|---|---|
-| DH2 Dark Heresy Second Edtiion - Enemies Within | 48 | Very Rare |
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| DH2 Dark Heresy Second Edtiion - Enemies Within | 48 | official | Very Rare |
 
 ### Description
 
@@ -1228,9 +1228,9 @@ _Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 48_
 
 ## Pyre Rounds
 
-| Source | Page | Availability |
-|---|---|---|
-| RT faithandcoin | 93 | Near Unique |
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT faithandcoin | 93 | official | Near Unique |
 
 ### Description
 
@@ -1240,9 +1240,9 @@ _Source: RT faithandcoin, p. 94_
 
 ## Q'Sal Crystal Caster Shells
 
-| Source | Page | Can Upgrade | Availability |
-|---|---|---|---|
-| BC Tome of Fate | 41 | Q’Sal Crystal Casters | Extremely Rare |
+| Source | Page | Authority | Can Upgrade | Availability |
+|---|---|---|---|---|
+| BC Tome of Fate | 41 | official | Q’Sal Crystal Casters | Extremely Rare |
 
 ### Description
 
@@ -1252,9 +1252,9 @@ _Source: BC Tome of Fate, p. 41_
 
 ## Razorweb Ammo
 
-| Source | Page | Req | Renown |
-|---|---|---|---|
-| DW ritesofbattle | 141 | 6 | Famed |
+| Source | Page | Authority | Req | Renown |
+|---|---|---|---|---|
+| DW ritesofbattle | 141 | official | 6 | Famed |
 
 ### Description
 
@@ -1264,9 +1264,9 @@ _Source: DW ritesofbattle, p. 141 (described under “Razor-web”)_
 
 ## Sanctified Ammunition
 
-| Source | Page | Availability |
-|---|---|---|
-| DH2 Dark Heresy Second Edtiion - Enemies Within | 48 | Rare |
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| DH2 Dark Heresy Second Edtiion - Enemies Within | 48 | official | Rare |
 
 ### Description
 
@@ -1276,9 +1276,9 @@ _Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 48_
 
 ## Scatterscream Rounds
 
-| Source | Page | Can Upgrade | Availability |
-|---|---|---|---|
-| BC Tome of Excess | 39 | Assault Shotguns, Legion Shotguns, Shotguns | Very Rare |
+| Source | Page | Authority | Can Upgrade | Availability |
+|---|---|---|---|---|
+| BC Tome of Excess | 39 | official | Assault Shotguns, Legion Shotguns, Shotguns | Very Rare |
 
 ### Description
 
@@ -1288,9 +1288,9 @@ _Source: BC Tome of Excess, p. 40_
 
 ## Scourge Shells
 
-| Source | Page | Can Upgrade | Availability |
-|---|---|---|---|
-| BC Tome of Decay | 45 | Assault Shotguns, Legion Shotguns, Shotguns | Rare |
+| Source | Page | Authority | Can Upgrade | Availability |
+|---|---|---|---|---|
+| BC Tome of Decay | 45 | official | Assault Shotguns, Legion Shotguns, Shotguns | Rare |
 
 ### Description
 
@@ -1300,9 +1300,9 @@ _Source: BC Tome of Decay, p. 45_
 
 ## Scrambler Rounds
 
-| Source | Page | Availability |
-|---|---|---|
-| DH2 Core Rulebook | 167 | Rare |
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| DH2 Core Rulebook | 167 | official | Rare |
 
 ### Description
 
@@ -1312,11 +1312,11 @@ _Source: DH2 Core Rulebook, p. 167_
 
 ## Shells
 
-| Source | Page | Cost | Availability | Req | Renown |
-|---|---|---|---|---|---|
-| DH1 Core Rulebook | 143 | 1/20 | Common | — | — |
-| RT Core Rulebook | 136 | — | Common | — | — |
-| DW Core Rulebook | 159 | — | — | N/A | – |
+| Source | Page | Authority | Cost | Availability | Req | Renown |
+|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 143 | official | 1/20 | Common | — | — |
+| RT Core Rulebook | 136 | official | — | Common | — | — |
+| DW Core Rulebook | 159 | official | — | — | N/A | – |
 
 ### Description
 
@@ -1334,11 +1334,11 @@ _Source: RT Core Rulebook, p. 136_
 
 ## Shot
 
-| Source | Page | Cost | Availability |
-|---|---|---|---|
-| DH1 Core Rulebook | 143 | 1/20 | Common |
-| RT Core Rulebook | 136 | — | Common |
-| OW Core Rulebook | 193 | — | Common |
+| Source | Page | Authority | Cost | Availability |
+|---|---|---|---|---|
+| DH1 Core Rulebook | 143 | official | 1/20 | Common |
+| RT Core Rulebook | 136 | official | — | Common |
+| OW Core Rulebook | 193 | official | — | Common |
 
 ### Description
 
@@ -1350,9 +1350,9 @@ Same text in: RT Core Rulebook p. 136; OW Core Rulebook p. 193.
 
 ## Shredder Rounds
 
-| Source | Page | Req | Renown |
-|---|---|---|---|
-| DW ritesofbattle | 141 | 7 | Distinguished |
+| Source | Page | Authority | Req | Renown |
+|---|---|---|---|---|
+| DW ritesofbattle | 141 | official | 7 | Distinguished |
 
 ### Description
 
@@ -1362,9 +1362,9 @@ _Source: DW ritesofbattle, p. 141_
 
 ## Shrieker Ammunition
 
-| Source | Page | Availability |
-|---|---|---|
-| RT hostileacquisitions | 61 | Unique |
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT hostileacquisitions | 61 | official | Unique |
 
 ### Description
 
@@ -1374,9 +1374,9 @@ _Source: RT hostileacquisitions, p. 62_
 
 ## Siege Shell
 
-| Source | Page | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|
-| OW Shield of Humanity | 130 | 2d10+6 X | 10 | Concussive (2), Blast (3) | 3 kg | Very Rare |
+| Source | Page | Authority | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|
+| OW Shield of Humanity | 130 | official | 2d10+6 X | 10 | Concussive (2), Blast (3) | 3 kg | Very Rare |
 
 ### Description
 
@@ -1390,9 +1390,9 @@ _Source: OW Shield of Humanity, p. 130_
 
 ## Silver Stakes
 
-| Source | Page | Availability |
-|---|---|---|
-| DH2 Dark Heresy Second Edtiion - Enemies Within | 48 | Very Rare |
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| DH2 Dark Heresy Second Edtiion - Enemies Within | 48 | official | Very Rare |
 
 ### Description
 
@@ -1402,9 +1402,9 @@ _Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 48_
 
 ## Sky Eagle Rocket
 
-| Source | Page | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|
-| OW Shield of Humanity | 130 | 4d10+12 X | 12 | Proven (4) | 4000 kg | Very Rare |
+| Source | Page | Authority | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|
+| OW Shield of Humanity | 130 | official | 4d10+12 X | 12 | Proven (4) | 4000 kg | Very Rare |
 
 ### Description
 
@@ -1414,9 +1414,9 @@ _Source: OW Shield of Humanity, p. 130_
 
 ## Slug Rounds
 
-| Source | Page | Req | Renown |
-|---|---|---|---|
-| DW ritesofbattle | 141 | 4 | — |
+| Source | Page | Authority | Req | Renown |
+|---|---|---|---|---|
+| DW ritesofbattle | 141 | official | 4 | — |
 
 ### Description
 
@@ -1426,9 +1426,9 @@ _Source: DW ritesofbattle, p. 141_
 
 ## Snare Shells
 
-| Source | Page | Availability |
-|---|---|---|
-| RT intothestorm | 129 | Rare |
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT intothestorm | 129 | official | Rare |
 
 ### Description
 
@@ -1438,10 +1438,10 @@ _Source: RT intothestorm, p. 129_
 
 ## Solid Slugs
 
-| Source | Page | Availability |
-|---|---|---|
-| RT hostileacquisitions | 61 | Common |
-| OW Hammer of The Emperor | 124 | Common |
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT hostileacquisitions | 61 | official | Common |
+| OW Hammer of The Emperor | 124 | official | Common |
 
 ### Description
 
@@ -1457,9 +1457,9 @@ _Source: OW Hammer of The Emperor, p. 124_
 
 ## Stalker Rounds
 
-| Source | Page | Req | Renown |
-|---|---|---|---|
-| DW Core Rulebook | 160 | 5 | – |
+| Source | Page | Authority | Req | Renown |
+|---|---|---|---|---|
+| DW Core Rulebook | 160 | official | 5 | – |
 
 ### Description
 
@@ -1469,9 +1469,9 @@ _Source: DW Core Rulebook, p. 161_
 
 ## Storm Eagle Rocket
 
-| Source | Page | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|
-| OW Shield of Humanity | 130 | 6d10 X | 4 | Blast (10), Concussive (6) | 4500 kg | Very Rare |
+| Source | Page | Authority | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|
+| OW Shield of Humanity | 130 | official | 6d10 X | 4 | Blast (10), Concussive (6) | 4500 kg | Very Rare |
 
 ### Description
 
@@ -1481,9 +1481,9 @@ _Source: OW Shield of Humanity, p. 130_
 
 ## Stun Shells
 
-| Source | Page | Availability |
-|---|---|---|
-| RT hostileacquisitions | 61 | Scarce |
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT hostileacquisitions | 61 | official | Scarce |
 
 ### Description
 
@@ -1493,11 +1493,11 @@ _Source: RT hostileacquisitions, p. 62_
 
 ## Tempest Bolt Shell
 
-| Source | Page | Availability |
-|---|---|---|
-| RT Core Rulebook (as “Tempest Bolt Shells”) | 136 | Near Unique |
-| OW Core Rulebook | 194 | Near Unique |
-| DH2 Core Rulebook (as “Tempest Bolt Shells”) | 167 | Near Unique |
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT Core Rulebook (as “Tempest Bolt Shells”) | 136 | official | Near Unique |
+| OW Core Rulebook | 194 | official | Near Unique |
+| DH2 Core Rulebook (as “Tempest Bolt Shells”) | 167 | official | Near Unique |
 
 ### Description
 
@@ -1515,9 +1515,9 @@ _Source: DH2 Core Rulebook, p. 167_
 
 ## Theta-Pattern Concussion Bolts
 
-| Source | Page | Availability |
-|---|---|---|
-| DH2 Dark Heresy Second Edtiion - Enemies Within | 48 | Very Rare |
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| DH2 Dark Heresy Second Edtiion - Enemies Within | 48 | official | Very Rare |
 
 ### Description
 
@@ -1527,9 +1527,9 @@ _Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 48_
 
 ## Theta-Pattern Shock Bolts
 
-| Source | Page | Availability |
-|---|---|---|
-| DH2 Dark Heresy Second Edtiion - Enemies Within | 48 | Very Rare |
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| DH2 Dark Heresy Second Edtiion - Enemies Within | 48 | official | Very Rare |
 
 ### Description
 
@@ -1539,9 +1539,9 @@ _Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 48_
 
 ## Toxic Shot
 
-| Source | Page | Availability |
-|---|---|---|
-| RT intothestorm | 129 | Scarce |
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT intothestorm | 129 | official | Scarce |
 
 ### Description
 
@@ -1551,9 +1551,9 @@ _Source: RT intothestorm, p. 129_
 
 ## Toxin Slug
 
-| Source | Page | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|
-| OW Shield of Humanity | 130 | 1d10+1 | 2 | Blast (1), Corrosive, Toxic (2) | – | Extremely Rare |
+| Source | Page | Authority | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|
+| OW Shield of Humanity | 130 | official | 1d10+1 | 2 | Blast (1), Corrosive, Toxic (2) | – | Extremely Rare |
 
 ### Description
 
@@ -1563,9 +1563,9 @@ _Source: OW Shield of Humanity, p. 129_
 
 ## Toxin-saturated Promethium
 
-| Source | Page | Availability |
-|---|---|---|
-| RT hostileacquisitions | 61 | Rare |
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT hostileacquisitions | 61 | official | Rare |
 
 ### Description
 
@@ -1575,9 +1575,9 @@ _Source: RT hostileacquisitions, p. 62_
 
 ## Tracer Rounds
 
-| Source | Page | Availability |
-|---|---|---|
-| OW Hammer of The Emperor | 124 | Common |
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| OW Hammer of The Emperor | 124 | official | Common |
 
 ### Description
 
@@ -1587,9 +1587,9 @@ _Source: OW Hammer of The Emperor, p. 124_
 
 ## Tracer Shells
 
-| Source | Page | Availability |
-|---|---|---|
-| RT intothestorm | 129 | Average |
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT intothestorm | 129 | official | Average |
 
 ### Description
 
@@ -1599,9 +1599,9 @@ _Source: RT intothestorm, p. 130_
 
 ## Tzeentchian Inferno Bolts
 
-| Source | Page | Can Upgrade | Availability |
-|---|---|---|---|
-| BC Tome of Fate | 41 | Legion bolt pistols, bolters and combi-bolters | Extremely Rare |
+| Source | Page | Authority | Can Upgrade | Availability |
+|---|---|---|---|---|
+| BC Tome of Fate | 41 | official | Legion bolt pistols, bolters and combi-bolters | Extremely Rare |
 
 ### Description
 
@@ -1611,10 +1611,10 @@ _Source: BC Tome of Fate, p. 41_
 
 ## Vengeance Rounds
 
-| Source | Page | Availability | Req | Renown |
-|---|---|---|---|---|
-| RT faithandcoin | 93 | Very Rare | — | — |
-| DW Core Rulebook | 160 | — | 25 | Famed |
+| Source | Page | Authority | Availability | Req | Renown |
+|---|---|---|---|---|---|
+| RT faithandcoin | 93 | official | Very Rare | — | — |
+| DW Core Rulebook | 160 | official | — | 25 | Famed |
 
 ### Description
 
@@ -1630,9 +1630,9 @@ _Source: DW Core Rulebook, p. 161_
 
 ## Witch Bolts
 
-| Source | Page | Req | Renown |
-|---|---|---|---|
-| DW Core Rulebook | 160 | 12 | Distinguished |
+| Source | Page | Authority | Req | Renown |
+|---|---|---|---|---|
+| DW Core Rulebook | 160 | official | 12 | Distinguished |
 
 ### Description
 
@@ -1642,9 +1642,9 @@ _Source: DW Core Rulebook, p. 161_
 
 ## “Emperor's Light” Thermal Bolts
 
-| Source | Page | Availability |
-|---|---|---|
-| DH2 Dark Heresy Second Edtiion - Enemies Within | 48 | Rare |
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| DH2 Dark Heresy Second Edtiion - Enemies Within | 48 | official | Rare |
 
 ### Description
 
@@ -1654,9 +1654,9 @@ _Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 47_
 
 ## “Emperor's Wrath” Shard Bolts
 
-| Source | Page | Availability |
-|---|---|---|
-| DH2 Dark Heresy Second Edtiion - Enemies Within | 48 | Scarce |
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| DH2 Dark Heresy Second Edtiion - Enemies Within | 48 | official | Scarce |
 
 ### Description
 
@@ -1666,9 +1666,9 @@ _Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 48_
 
 ## “Heretic's Match” Incendiary Rounds
 
-| Source | Page | Availability |
-|---|---|---|
-| DH2 Dark Heresy Second Edtiion - Enemies Within | 48 | Scarce |
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| DH2 Dark Heresy Second Edtiion - Enemies Within | 48 | official | Scarce |
 
 ### Description
 

@@ -3,7 +3,7 @@ title: "Fallen Magos Power Axe"
 slug: fallen-magos-power-axe
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [bc]
 tags: [weapon, line-bc]
 sources:
@@ -15,9 +15,9 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| BC Core Rulebook | 165 | Melee | — | 2d10+4 E | 6 | Power Field, Unbalanced | 9 kg | Extremely Rare |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| BC Core Rulebook | 165 | official | Melee | — | 2d10+4 E | 6 | Power Field, Unbalanced | 9 kg | Extremely Rare |
 
 ## Description
 

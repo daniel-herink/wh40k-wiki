@@ -3,7 +3,7 @@ title: "Augmetic Engine-Plate"
 slug: augmetic-engine-plate
 type: armour
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [rt]
 tags: [armour, line-rt]
 sources:
@@ -14,9 +14,9 @@ sources:
 
 ## Stats by game line
 
-| Source | Page | Locations | AP | Wt | Availability |
-|---|---|---|---|---|---|
-| RT hostileacquisitions | 63 | All | 7 | 20 kg | Rare |
+| Source | Page | Authority | Locations | AP | Wt | Availability |
+|---|---|---|---|---|---|---|
+| RT hostileacquisitions | 63 | official | All | 7 | 20 kg | Rare |
 
 ## Description
 

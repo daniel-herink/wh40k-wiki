@@ -3,7 +3,7 @@ title: "Force Sword"
 slug: force-sword
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -21,14 +21,14 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability | Req | Renown |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 189 | Melee | — | 1d10+1 R | 2 | Balanced, Special | 3.5 kg | 3,500 | Very Rare | — | — |
-| RT intothestorm | 127 | Melee | — | 1d10+1 R | 2 | Balanced, Force | 5 kg | — | Near Unique | — | — |
-| DW Core Rulebook (as “Astartes Force Sword”) | 155 | Melee | — | 1d10+2 R | 2 | Balanced, Special | 5 kg | — | — | 25 | Respected |
-| BC Core Rulebook | 165 | Melee | — | 1d10+2 R | 2 | Balanced, Force | 8 kg | — | Near Unique | — | — |
-| OW Core Rulebook | 186 | Melee | — | 1d10+1 R | 2 | Balanced, Force | 5 kg | — | Near Unique | — | — |
-| DH2 Core Rulebook | 160 | Melee | — | 1d10+1 R | 2 | Balanced, Force | 5 kg | — | Near Unique | — | — |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 189 | official | Melee | — | 1d10+1 R | 2 | Balanced, Special | 3.5 kg | 3,500 | Very Rare | — | — |
+| RT intothestorm | 127 | official | Melee | — | 1d10+1 R | 2 | Balanced, Force | 5 kg | — | Near Unique | — | — |
+| DW Core Rulebook (as “Astartes Force Sword”) | 155 | official | Melee | — | 1d10+2 R | 2 | Balanced, Special | 5 kg | — | — | 25 | Respected |
+| BC Core Rulebook | 165 | official | Melee | — | 1d10+2 R | 2 | Balanced, Force | 8 kg | — | Near Unique | — | — |
+| OW Core Rulebook | 186 | official | Melee | — | 1d10+1 R | 2 | Balanced, Force | 5 kg | — | Near Unique | — | — |
+| DH2 Core Rulebook | 160 | official | Melee | — | 1d10+1 R | 2 | Balanced, Force | 5 kg | — | Near Unique | — | — |
 
 ## Description
 

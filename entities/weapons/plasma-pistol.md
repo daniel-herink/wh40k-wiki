@@ -3,7 +3,7 @@ title: "Plasma Pistol"
 slug: plasma-pistol
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1, rt, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -41,12 +41,12 @@ _Source: DH1 Ascension, p. 141_
 
 ## Plasma Pistol
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 131 | Pistol | 30m | S/–/– | 1d10+6 E | 6 | 10 | 4 Full | Recharge, Overheats | 4 kg | 4,000 | Very Rare |
-| BC Core Rulebook | 156 | Pistol | 40m | S/2/– | 1d10+7E | 8 | 10 | 3 Full | Maximal, Overheats | 4 kg | — | Very Rare |
-| OW Core Rulebook | 175 | Pistol | 30m | S/2/– | 1d10+6 E | 6 | 10 | 3 Full | Maximal, Overheat | 4 kg | — | Very Rare |
-| DH2 Core Rulebook | 154 | Pistol | 30m | S/2/– | 1d10+6 E | 6 | 10 | 3 Full | Maximal, Overheats | 4 kg | — | Very Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 131 | official | Pistol | 30m | S/–/– | 1d10+6 E | 6 | 10 | 4 Full | Recharge, Overheats | 4 kg | 4,000 | Very Rare |
+| BC Core Rulebook | 156 | official | Pistol | 40m | S/2/– | 1d10+7E | 8 | 10 | 3 Full | Maximal, Overheats | 4 kg | — | Very Rare |
+| OW Core Rulebook | 175 | official | Pistol | 30m | S/2/– | 1d10+6 E | 6 | 10 | 3 Full | Maximal, Overheat | 4 kg | — | Very Rare |
+| DH2 Core Rulebook | 154 | official | Pistol | 30m | S/2/– | 1d10+6 E | 6 | 10 | 3 Full | Maximal, Overheats | 4 kg | — | Very Rare |
 
 ### Description
 
@@ -74,10 +74,10 @@ _Source: DH2 Core Rulebook, p. 156_
 
 ## Ryza-pattern Plasma Pistol
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Ascension | 138 | Pistol | 30m | S/2/– | 1d10+6 E | 6 | 10 | 3 Full | Overheats | 4 kg | Very Rare |
-| RT Core Rulebook (as “Plasma Pistol (Ryza)”) | 119 | Pistol | 30m | S/2/– | 1d10+6 E | 6 | 10 | 3 Full | Overheat | 4 kg | Very Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Ascension | 138 | official | Pistol | 30m | S/2/– | 1d10+6 E | 6 | 10 | 3 Full | Overheats | 4 kg | Very Rare |
+| RT Core Rulebook (as “Plasma Pistol (Ryza)”) | 119 | official | Pistol | 30m | S/2/– | 1d10+6 E | 6 | 10 | 3 Full | Overheat | 4 kg | Very Rare |
 
 ### Description
 
@@ -93,9 +93,9 @@ _Source: RT Core Rulebook, p. 124_
 
 ## Wrath Plasma Pistol
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT intothestorm | 114 | Pistol | 40m | S/–/– ※ | 1d10+8 E | 6 | 8 | 3 Full | Overheat, Accurate | 5 kg | Extremely Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT intothestorm | 114 | official | Pistol | 40m | S/–/– ※ | 1d10+8 E | 6 | 8 | 3 Full | Overheat, Accurate | 5 kg | Extremely Rare |
 
 _※ RT intothestorm p. 114: RoF printed as “1/–/–”, corrected to “S/–/–” (printing error)._
 

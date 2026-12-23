@@ -3,7 +3,7 @@ title: "Haywire Rifle"
 slug: haywire-rifle
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -15,9 +15,9 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Radical's Handbook | 153 | Basic | 10m | S/–/– ※ | 1d10+3 I | 2* | 6 | 1 Full | - | 5 kg | 400 | Very Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 The Radical's Handbook | 153 | official | Basic | 10m | S/–/– ※ | 1d10+3 I | 2* | 6 | 1 Full | - | 5 kg | 400 | Very Rare |
 
 _※ DH1 The Radical's Handbook p. 153: RoF printed as “1/–/–”, corrected to “S/–/–” (printing error)._
 

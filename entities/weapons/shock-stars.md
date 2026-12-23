@@ -3,7 +3,7 @@ title: "Shock Stars"
 slug: shock-stars
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -15,9 +15,9 @@ class: ["Thrown"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| RT intothestorm | 124 | Thrown | SBx3 | 1d10 I | 0 | Shocking | .2 kg | Rare |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| RT intothestorm | 124 | official | Thrown | SBx3 | 1d10 I | 0 | Shocking | .2 kg | Rare |
 
 ## Description
 

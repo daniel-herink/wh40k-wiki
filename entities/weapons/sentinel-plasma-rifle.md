@@ -3,7 +3,7 @@ title: "Sentinel Plasma Rifle"
 slug: sentinel-plasma-rifle
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh2]
 tags: [weapon, line-dh2]
 sources:
@@ -15,9 +15,9 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH2 Dark Heresy Second Edtiion - Enemies Within | 44 | Basic | 120m | S/5/10 | 1d10+5 E | 3 | 40 | Full | Reliable | 20 kg | Extremely Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH2 Dark Heresy Second Edtiion - Enemies Within | 44 | official | Basic | 120m | S/5/10 | 1d10+5 E | 3 | 40 | Full | Reliable | 20 kg | Extremely Rare |
 
 ## Description
 

@@ -3,7 +3,7 @@ title: "Moon Blade"
 slug: moon-blade
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -15,9 +15,9 @@ class: ["Melee or Thrown"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 100 | Melee or Thrown | 5m | 1d10 R | 0 | Fast, Primitive, Unwieldy | 3 kg | 25 | Rare |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 100 | official | Melee or Thrown | 5m | 1d10 R | 0 | Fast, Primitive, Unwieldy | 3 kg | 25 | Rare |
 
 ## Description
 

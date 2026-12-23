@@ -3,7 +3,7 @@ title: "Civilian Firearm"
 slug: civilian-firearm
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -15,9 +15,9 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT intothestorm | 114 | Basic | 60m | S/2/– | 1d10+3 I | 0 | 6 | Full | – | 3 kg | Common |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT intothestorm | 114 | official | Basic | 60m | S/2/– | 1d10+3 I | 0 | 6 | Full | – | 3 kg | Common |
 
 ## Description
 

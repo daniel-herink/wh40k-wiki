@@ -3,7 +3,7 @@ title: "Prismatic Amulet"
 slug: prismatic-amulet
 type: force-field
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [bc]
 tags: [force-field, line-bc]
 sources:
@@ -14,9 +14,9 @@ sources:
 
 ## Stats by game line
 
-| Source | Page | Protection | Wt | Availability |
-|---|---|---|---|---|
-| BC Tome of Fate | 41 | 60 | 3 kg | Near Unique |
+| Source | Page | Authority | Protection | Wt | Availability |
+|---|---|---|---|---|---|
+| BC Tome of Fate | 41 | official | 60 | 3 kg | Near Unique |
 
 ## Description
 

@@ -3,7 +3,7 @@ title: "Balefire Gun"
 slug: balefire-gun
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -15,9 +15,9 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW ritesofbattle | 142 | Basic | 20m | S/–/– | 2d10+2 E | 3 | 6 | 2 Full | Flame, Toxic | 7 kg | 16 | Respected |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DW ritesofbattle | 142 | official | Basic | 20m | S/–/– | 2d10+2 E | 3 | 6 | 2 Full | Flame, Toxic | 7 kg | 16 | Respected |
 
 ## Description
 

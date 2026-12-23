@@ -3,7 +3,7 @@ title: "Astartes Executioner Axe"
 slug: astartes-executioner-axe
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -15,9 +15,9 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Dam | Pen | Special | Wt | Req | Renown |
-|---|---|---|---|---|---|---|---|---|
-| DW ritesofbattle | 148 | Melee ※ | 2d10+8 E | 6 | Power Field, Unwieldy, Felling (1) | 22 kg | 25 | Famed |
+| Source | Page | Authority | Class | Dam | Pen | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|
+| DW ritesofbattle | 148 | official | Melee ※ | 2d10+8 E | 6 | Power Field, Unwieldy, Felling (1) | 22 kg | 25 | Famed |
 
 _※ DW ritesofbattle p. 148: Class printed as “Malee”, corrected to “Melee” (printing error)._
 

@@ -3,7 +3,7 @@ title: "Kronos"
 slug: kronos
 type: weapon
 created: 2026-12-18
-updated: 2026-12-21
+updated: 2026-12-23
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -15,9 +15,9 @@ class: ["Pistol"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 135 | Pistol | 30m | S/–/– | 1d10+6 E | 6 | 10 | 4 Full | Recharge | 4 kg | 5,000 | Very Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 135 | official | Pistol | 30m | S/–/– | 1d10+6 E | 6 | 10 | 4 Full | Recharge | 4 kg | 5,000 | Very Rare |
 
 ## Description
 

@@ -3,7 +3,7 @@ title: "Bakka-pattern Power Ram"
 slug: bakka-pattern-power-ram
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -15,9 +15,9 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Dam | Pen | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|
-| DH1 Book of Judgement | 63 | Melee | 2d10 I | 6 | Power Field, Unwieldy | 25 kg | 1250 | Rare |
+| Source | Page | Authority | Class | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| DH1 Book of Judgement | 63 | official | Melee | 2d10 I | 6 | Power Field, Unwieldy | 25 kg | 1250 | Rare |
 
 ## Description
 

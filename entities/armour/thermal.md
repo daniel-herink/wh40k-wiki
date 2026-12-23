@@ -3,7 +3,7 @@ title: "Thermal"
 slug: thermal
 type: armour
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [rt]
 tags: [armour, line-rt]
 sources:
@@ -14,9 +14,9 @@ sources:
 
 ## Stats by game line
 
-| Source | Page | Locations | AP | Wt | Availability |
-|---|---|---|---|---|---|
-| RT intothestorm | 131 | All | 3 | 12 kg | Rare |
+| Source | Page | Authority | Locations | AP | Wt | Availability |
+|---|---|---|---|---|---|---|
+| RT intothestorm | 131 | official | All | 3 | 12 kg | Rare |
 
 ## Description
 

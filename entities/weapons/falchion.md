@@ -3,7 +3,7 @@ title: "Falchion"
 slug: falchion
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -15,9 +15,9 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| RT intothestorm | 124 | Melee | — | 1d5+3 R | 0 | Primitive | 2 kg | Average |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| RT intothestorm | 124 | official | Melee | — | 1d5+3 R | 0 | Primitive | 2 kg | Average |
 
 ## Description
 

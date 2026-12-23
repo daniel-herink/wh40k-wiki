@@ -3,7 +3,7 @@ title: "Refuge in Defiance"
 slug: refuge-in-defiance
 type: force-field
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dw]
 tags: [force-field, line-dw]
 sources:
@@ -14,9 +14,9 @@ sources:
 
 ## Stats by game line
 
-| Source | Page | Protection | Overload | Wt | Req | Renown |
-|---|---|---|---|---|---|---|
-| DW honourthechapter | 137 | 35 | 01 | 3 kg | 50 | Hero |
+| Source | Page | Authority | Protection | Overload | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|
+| DW honourthechapter | 137 | official | 35 | 01 | 3 kg | 50 | Hero |
 
 ## Description
 

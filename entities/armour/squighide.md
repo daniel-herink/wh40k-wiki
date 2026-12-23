@@ -3,7 +3,7 @@ title: "Squighide"
 slug: squighide
 type: armour
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [rt]
 tags: [armour, line-rt]
 sources:
@@ -14,9 +14,9 @@ sources:
 
 ## Stats by game line
 
-| Source | Page | Locations | AP | Wt | Availability |
-|---|---|---|---|---|---|
-| RT intothestorm | 146 | Body. Arms, legs | 3 | 4 kg | Scarce/Plentiful |
+| Source | Page | Authority | Locations | AP | Wt | Availability |
+|---|---|---|---|---|---|---|
+| RT intothestorm | 146 | official | Body. Arms, legs | 3 | 4 kg | Scarce/Plentiful |
 
 ## Description
 

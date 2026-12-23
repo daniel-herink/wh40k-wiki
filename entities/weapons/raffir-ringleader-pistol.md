@@ -3,7 +3,7 @@ title: "Raffir Ringleader Pistol"
 slug: raffir-ringleader-pistol
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -15,9 +15,9 @@ class: ["Pistol"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Book of Judgement | 64 | Pistol | 30m | S/-/- | 1d10+4 I | 3 | 5 | 2 Full | — | .25 kg | 500 | Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Book of Judgement | 64 | official | Pistol | 30m | S/-/- | 1d10+4 I | 3 | 5 | 2 Full | — | .25 kg | 500 | Rare |
 
 ## Description
 

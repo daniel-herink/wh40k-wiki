@@ -3,7 +3,7 @@ title: "Sacristan Bolt Pistol"
 slug: sacristan-bolt-pistol
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1, rt]
 tags: [weapon, line-dh1, line-rt]
 sources:
@@ -17,10 +17,10 @@ class: ["Pistol"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook (as “Sacristan Bolter”) | 188 | Pistol | 30m | S/2/– | 1d10+6 X | 4 | 6 | Full | — | 3.3 kg | 380 | Rare |
-| RT faithandcoin | 82 | Pistol | 30m | S/2/– | 1d10+6 X | 4 | 6 | Full | Tearing, Reliable | 3.5 kg | — | Very Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook (as “Sacristan Bolter”) | 188 | official | Pistol | 30m | S/2/– | 1d10+6 X | 4 | 6 | Full | — | 3.3 kg | 380 | Rare |
+| RT faithandcoin | 82 | official | Pistol | 30m | S/2/– | 1d10+6 X | 4 | 6 | Full | Tearing, Reliable | 3.5 kg | — | Very Rare |
 
 ## Description
 

@@ -3,7 +3,7 @@ title: "Phobos Stubber"
 slug: phobos-stubber
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -15,9 +15,9 @@ class: ["Pistol"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 122 | Pistol | 30m | S/3/– | 1d10+3 I | 0 | 9 | Full | — | 1.3 kg | 50 | Plentiful |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 122 | official | Pistol | 30m | S/3/– | 1d10+3 I | 0 | 9 | Full | — | 1.3 kg | 50 | Plentiful |
 
 ## Description
 

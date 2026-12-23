@@ -3,7 +3,7 @@ title: "Diagnostor Helmet"
 slug: diagnostor-helmet
 type: armour
 created: 2026-12-18
-updated: 2026-12-21
+updated: 2026-12-23
 lines: [dw]
 tags: [armour, line-dw]
 sources:
@@ -14,9 +14,9 @@ sources:
 
 ## Stats by game line
 
-| Source | Page | Locations | AP | Wt | Req | Renown |
-|---|---|---|---|---|---|---|
-| DW Core Rulebook | 166 | Head | 8 | 30 kg | 15 | – |
+| Source | Page | Authority | Locations | AP | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|
+| DW Core Rulebook | 166 | official | Head | 8 | 30 kg | 15 | – |
 
 ## Description
 

@@ -3,7 +3,7 @@ title: "Astartes Heavy Flamer"
 slug: astartes-heavy-flamer
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dw, bc]
 tags: [weapon, line-dw, line-bc]
 sources:
@@ -17,10 +17,10 @@ class: ["Heavy"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability | Req | Renown |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW Core Rulebook | 146 | Heavy | 30m | S/–/– | 2d10+6 E | 6 | 10 | 2 Full | Flame | 65 kg | — | 15 | – |
-| BC Core Rulebook (as “Legion Heavy Flamer”) | 156 | Heavy | 30m | S/–/– | 1d10+12E | 6 | 15 | 2 Full | Flame, Spray | 25 kg | Very Rare | — | — |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DW Core Rulebook | 146 | official | Heavy | 30m | S/–/– | 2d10+6 E | 6 | 10 | 2 Full | Flame | 65 kg | — | 15 | – |
+| BC Core Rulebook (as “Legion Heavy Flamer”) | 156 | official | Heavy | 30m | S/–/– | 1d10+12E | 6 | 15 | 2 Full | Flame, Spray | 25 kg | Very Rare | — | — |
 
 ## Description
 

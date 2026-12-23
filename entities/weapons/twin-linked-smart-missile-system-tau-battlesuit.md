@@ -3,7 +3,7 @@ title: "Twin-Linked Smart Missile System (Tau Battlesuit)"
 slug: twin-linked-smart-missile-system-tau-battlesuit
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -16,9 +16,9 @@ class: ["Heavy"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special |
-|---|---|---|---|---|---|---|---|---|---|
-| RT Twilight Crusade (as “Twin-Linked Smart Missile System”) | 78 | Heavy | 150m | S/–/6 | 2d10+4 X | 4 | 48 | 2 Full | Twin-linked |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special |
+|---|---|---|---|---|---|---|---|---|---|---|
+| RT Twilight Crusade (as “Twin-Linked Smart Missile System”) | 78 | official | Heavy | 150m | S/–/6 | 2d10+4 X | 4 | 48 | 2 Full | Twin-linked |
 
 ## Mounted on
 

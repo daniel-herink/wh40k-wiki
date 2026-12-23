@@ -3,7 +3,7 @@ title: "Terminator Armour"
 slug: terminator-armour
 type: armour
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [bc]
 tags: [armour, line-bc]
 sources:
@@ -14,9 +14,9 @@ sources:
 
 ## Stats by game line
 
-| Source | Page | Locations | AP | Wt | Availability |
-|---|---|---|---|---|---|
-| BC Core Rulebook | 175 | All | 14 | 400 kg | Near Unique |
+| Source | Page | Authority | Locations | AP | Wt | Availability |
+|---|---|---|---|---|---|---|
+| BC Core Rulebook | 175 | official | All | 14 | 400 kg | Near Unique |
 
 ## Description
 

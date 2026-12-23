@@ -3,7 +3,7 @@ title: "Skapulan Bolter"
 slug: skapulan-bolter
 type: weapon
 created: 2026-12-21
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -15,9 +15,9 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW Core Rulebook | 168 | Basic | 120m | S/2/4 | 2d10+9 X | 7 | 28 | Full | Accurate, Tearing, Special | 16 kg | 75 | Hero |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DW Core Rulebook | 168 | official | Basic | 120m | S/2/4 | 2d10+9 X | 7 | 28 | Full | Accurate, Tearing, Special | 16 kg | 75 | Hero |
 
 ## Description
 

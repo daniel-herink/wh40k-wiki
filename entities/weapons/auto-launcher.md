@@ -3,7 +3,7 @@ title: "Auto-Launcher"
 slug: auto-launcher
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -15,9 +15,9 @@ class: ["Heavy"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|
-| RT intothestorm | 114 | Heavy | 15m | S/-/- | * | * | 3 | 3 Full | 30 kg | Very Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT intothestorm | 114 | official | Heavy | 15m | S/-/- | * | * | 3 | 3 Full | 30 kg | Very Rare |
 
 ## Description
 

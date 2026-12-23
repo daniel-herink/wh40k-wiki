@@ -3,7 +3,7 @@ title: "Smart Missile System (Tau Battlesuit)"
 slug: smart-missile-system-tau-battlesuit
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [rt, dw]
 tags: [weapon, line-rt, line-dw]
 sources:
@@ -17,10 +17,10 @@ class: ["Heavy"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT taucharacterguide (as “Smart Missile System”) | 36 | Heavy | 150m | S/–/6 | 2d10+4 X | 4 | 48 | 2 Full | — | 30 kg | Very Rare |
-| DW markofthexenos (as “Smart Missile System”) | 11 | Heavy | 90m | –/–/4 | 1d10+12 X | 4 | — | — | Arm Weapon Mounting | — | — |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT taucharacterguide (as “Smart Missile System”) | 36 | official | Heavy | 150m | S/–/6 | 2d10+4 X | 4 | 48 | 2 Full | — | 30 kg | Very Rare |
+| DW markofthexenos (as “Smart Missile System”) | 11 | official | Heavy | 90m | –/–/4 | 1d10+12 X | 4 | — | — | Arm Weapon Mounting | — | — |
 
 ## Mounted on
 

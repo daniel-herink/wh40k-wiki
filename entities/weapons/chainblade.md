@@ -3,7 +3,7 @@ title: "Chainblade"
 slug: chainblade
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh2]
 tags: [weapon, line-dh2]
 sources:
@@ -15,9 +15,9 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| DH2 Core Rulebook | 160 | Melee | — | 1d10+1 R | 1 | Tearing | 2 kg | Scarce |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| DH2 Core Rulebook | 160 | official | Melee | — | 1d10+1 R | 1 | Tearing | 2 kg | Scarce |
 
 ## Description
 

@@ -3,7 +3,7 @@ title: "Seeker Missile"
 slug: seeker-missile
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -15,9 +15,9 @@ class: ["Heavy"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special |
-|---|---|---|---|---|---|---|---|---|---|
-| DW markofthexenos | 11 | Heavy | 500m | S/–/– | 3d10+10 X | 8 | — | — | Mounted |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special |
+|---|---|---|---|---|---|---|---|---|---|---|
+| DW markofthexenos | 11 | official | Heavy | 500m | S/–/– | 3d10+10 X | 8 | — | — | Mounted |
 
 ## Description
 

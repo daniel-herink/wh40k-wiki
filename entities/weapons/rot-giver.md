@@ -3,7 +3,7 @@ title: "Rot Giver"
 slug: rot-giver
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -15,9 +15,9 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt |
-|---|---|---|---|---|---|---|---|
-| DH1 The Radical's Handbook | 183 | Melee | — | 2d10+2 R | 4 | Gift of Rot, Unwieldy† | 7 kg |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt |
+|---|---|---|---|---|---|---|---|---|
+| DH1 The Radical's Handbook | 183 | official | Melee | — | 2d10+2 R | 4 | Gift of Rot, Unwieldy† | 7 kg |
 
 ## Description
 

@@ -3,7 +3,7 @@ title: "Autopistol"
 slug: autopistol
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -35,14 +35,14 @@ aliases: ["Orthlack Mark IV Thollos Autopistol", "Orthlak Mark IV"]
 
 ## Autopistol
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability | Req | Renown |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 131 | Pistol | 30m | S/–/6 | 1d10+2 I | 0 | 18 | Full | — | 2.5 kg | 75 | Common | — | — |
-| RT Core Rulebook | 119 | Pistol | 30m | S/–/6 | 1d10+2 I | 0 | 18 | Full | – | 2.5 kg | — | Common | — | — |
-| DW Core Rulebook | 146 | Pistol | 30m | S/–/6 | 1d10+2 I | 0 | 18 | Full | – | 2.5 kg | — | — | N/A | – |
-| BC Core Rulebook | 155 | Pistol | 30m | S/–/6 | 1d10+2 I | 0 | 18 | Full | — | 1.5 kg | — | Average | — | — |
-| OW Core Rulebook | 175 | Pistol | 30m | S/–/6 | 1d10+2 I | 0 | 18 | Full | — | 1.5 kg | — | Average | — | — |
-| DH2 Core Rulebook | 154 | Pistol | 30m | S/–/6 | 1d10+2 I | 0 | 18 | Full | — | 1.5 kg | — | Average | — | — |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 131 | official | Pistol | 30m | S/–/6 | 1d10+2 I | 0 | 18 | Full | — | 2.5 kg | 75 | Common | — | — |
+| RT Core Rulebook | 119 | official | Pistol | 30m | S/–/6 | 1d10+2 I | 0 | 18 | Full | – | 2.5 kg | — | Common | — | — |
+| DW Core Rulebook | 146 | official | Pistol | 30m | S/–/6 | 1d10+2 I | 0 | 18 | Full | – | 2.5 kg | — | — | N/A | – |
+| BC Core Rulebook | 155 | official | Pistol | 30m | S/–/6 | 1d10+2 I | 0 | 18 | Full | — | 1.5 kg | — | Average | — | — |
+| OW Core Rulebook | 175 | official | Pistol | 30m | S/–/6 | 1d10+2 I | 0 | 18 | Full | — | 1.5 kg | — | Average | — | — |
+| DH2 Core Rulebook | 154 | official | Pistol | 30m | S/–/6 | 1d10+2 I | 0 | 18 | Full | — | 1.5 kg | — | Average | — | — |
 
 ### Description
 
@@ -82,9 +82,9 @@ _Source: DH2 Core Rulebook, p. 156_
 
 ## Orthlack Mark IV Thollos Autopistol
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook (as “Orthlak Mark IV”) | 178 | Pistol | 30m | S/–/6 | 1d10+4 I | 0 | 12 | Full | — | 2.5 kg | 75 | Scarce |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook (as “Orthlak Mark IV”) | 178 | official | Pistol | 30m | S/–/6 | 1d10+4 I | 0 | 12 | Full | — | 2.5 kg | 75 | Scarce |
 
 ### Description
 

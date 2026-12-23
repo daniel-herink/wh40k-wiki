@@ -3,7 +3,7 @@ title: "Fusion Blaster (Tau Battlesuit)"
 slug: fusion-blaster-tau-battlesuit
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -16,9 +16,9 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|
-| RT taucharacterguide (as “Fusion Blaster”) | 36 | Basic | 20m | S/–/– | 2d10+8 E | 12 | 8 | 2 Full | 7.5 kg | Very Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT taucharacterguide (as “Fusion Blaster”) | 36 | official | Basic | 20m | S/–/– | 2d10+8 E | 12 | 8 | 2 Full | 7.5 kg | Very Rare |
 
 ## Mounted on
 

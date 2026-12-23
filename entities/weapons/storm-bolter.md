@@ -3,7 +3,7 @@ title: "Storm Bolter"
 slug: storm-bolter
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1, rt, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-ow, line-dh2]
 sources:
@@ -32,10 +32,10 @@ aliases: ["Godwyn-De'az Storm Bolter", "Ryza-pattern Storm Bolter", "Storm Bolte
 
 ## Storm Bolter
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| OW Core Rulebook | 175 | Basic | 90m | S/2/4 | 1d10+5 X | 4 | 60 | Full | Storm, Tearing | 9 kg | Extremely Rare |
-| DH2 Core Rulebook | 153 | Basic | 90m | S/2/4 | 1d10+5 X | 4 | 60 | Full | Storm, Tearing | 9 kg | Extremely Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| OW Core Rulebook | 175 | official | Basic | 90m | S/2/4 | 1d10+5 X | 4 | 60 | Full | Storm, Tearing | 9 kg | Extremely Rare |
+| DH2 Core Rulebook | 153 | official | Basic | 90m | S/2/4 | 1d10+5 X | 4 | 60 | Full | Storm, Tearing | 9 kg | Extremely Rare |
 
 ### Description
 
@@ -51,9 +51,9 @@ _Source: DH2 Core Rulebook, p. 152_
 
 ## Storm Bolter (Mars)
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Core Rulebook | 119 | Basic | 90m | S/2/4 | 1d10+5 X | 4 | 60 | Full | Storm, Tearing | 9 kg | Extremely Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT Core Rulebook | 119 | official | Basic | 90m | S/2/4 | 1d10+5 X | 4 | 60 | Full | Storm, Tearing | 9 kg | Extremely Rare |
 
 ### Description
 
@@ -61,10 +61,10 @@ Same text as [Storm Bolter](#storm-bolter).
 
 ## Godwyn-De'az Storm Bolter
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Blood of Martyrs | 115 | Basic | 90m | S/2/4 | 1d10+5 X | 4 | 60 | Full | Reliable, Tearing, Storm | 12 kg | 9,000 | Extremely Rare |
-| DH2 Dark Heresy Second Edtiion - Enemies Within | 44 | Basic | 80m | S/2/4 | 1d10+5 X | 4 | 60 | Full | Reliable, Storm, Tearing | 8 kg | — | Near Unique |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Blood of Martyrs | 115 | official | Basic | 90m | S/2/4 | 1d10+5 X | 4 | 60 | Full | Reliable, Tearing, Storm | 12 kg | 9,000 | Extremely Rare |
+| DH2 Dark Heresy Second Edtiion - Enemies Within | 44 | official | Basic | 80m | S/2/4 | 1d10+5 X | 4 | 60 | Full | Reliable, Storm, Tearing | 8 kg | — | Near Unique |
 
 ### Description
 
@@ -74,9 +74,9 @@ _Source: DH1 Blood of Martyrs, p. 115_
 
 ## Ryza-pattern Storm Bolter
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Ascension | 138 | Basic | 90m | S/2/4 | 1d10+5 X | 4 | 60 | Full | Storm, Tearing | 9 kg | Extremely Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Ascension | 138 | official | Basic | 90m | S/2/4 | 1d10+5 X | 4 | 60 | Full | Storm, Tearing | 9 kg | Extremely Rare |
 
 ### Description
 

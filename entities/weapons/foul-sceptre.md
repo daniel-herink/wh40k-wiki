@@ -3,7 +3,7 @@ title: "Foul Sceptre"
 slug: foul-sceptre
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -15,9 +15,9 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT hostileacquisitions | 54 | Basic | 70m | S/–/– | 2d10+5 E | 10 | – | – | Recharge, Shocking, Toxic | 4 kg | Near Unique |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT hostileacquisitions | 54 | official | Basic | 70m | S/–/– | 2d10+5 E | 10 | – | – | Recharge, Shocking, Toxic | 4 kg | Near Unique |
 
 ## Description
 

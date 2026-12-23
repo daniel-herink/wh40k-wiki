@@ -3,7 +3,7 @@ title: "Assault Shotgun"
 slug: assault-shotgun
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [bc]
 tags: [weapon, line-bc]
 sources:
@@ -15,9 +15,9 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| BC Core Rulebook | 155 | Basic | 30m | S/3/– | 1d10+4 I | 0 | 12 | 2 Full | Scatter | 5.5 kg | Scarce |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| BC Core Rulebook | 155 | official | Basic | 30m | S/3/– | 1d10+4 I | 0 | 12 | 2 Full | Scatter | 5.5 kg | Scarce |
 
 ## Description
 

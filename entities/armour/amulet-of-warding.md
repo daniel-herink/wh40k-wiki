@@ -3,7 +3,7 @@ title: "Amulet of Warding"
 slug: amulet-of-warding
 type: armour
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1]
 tags: [armour, line-dh1]
 sources:
@@ -14,9 +14,9 @@ sources:
 
 ## Stats by game line
 
-| Source | Page | Locations | AP | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 138 | Head, Arms, Body, Legs | † | 1 kg | 30,000 | Very Rare |
+| Source | Page | Authority | Locations | AP | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 138 | official | Head, Arms, Body, Legs | † | 1 kg | 30,000 | Very Rare |
 
 ## Description
 

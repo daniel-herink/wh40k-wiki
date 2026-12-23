@@ -3,7 +3,7 @@ title: "Reaver Long Rifle"
 slug: reaver-long-rifle
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [bc]
 tags: [weapon, line-bc]
 sources:
@@ -15,9 +15,9 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| BC Core Rulebook | 162 | Basic | 150m | S/–/– | 1d10+4 R | 2 | 4 | Full | Accurate, Felling (3), Toxic (0) | 3 kg | Scarce |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| BC Core Rulebook | 162 | official | Basic | 150m | S/–/– | 1d10+4 R | 2 | 4 | Full | Accurate, Felling (3), Toxic (0) | 3 kg | Scarce |
 
 ## Description
 

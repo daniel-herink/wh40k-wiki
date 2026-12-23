@@ -3,7 +3,7 @@ title: "Wrathful Augment"
 slug: wrathful-augment
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -15,9 +15,9 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW emperorschosen | 49 | Basic | 100m | S/3/– | 1d10+11 X | 4 | 28 | Full | Special, Tearing | 18 kg | 60 | Famed |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DW emperorschosen | 49 | official | Basic | 100m | S/3/– | 1d10+11 X | 4 | 28 | Full | Special, Tearing | 18 kg | 60 | Famed |
 
 ## Description
 

@@ -3,7 +3,7 @@ title: "Apostatic Matrix"
 slug: apostatic-matrix
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -15,9 +15,9 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Radical's Handbook | 192 | Melee | — | 1d10 I | 0 | Balanced, Shocking | 4 kg | 30,000 | Very Rare |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 The Radical's Handbook | 192 | official | Melee | — | 1d10 I | 0 | Balanced, Shocking | 4 kg | 30,000 | Very Rare |
 
 ## Description
 

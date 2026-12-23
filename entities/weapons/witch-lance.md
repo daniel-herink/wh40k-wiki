@@ -3,7 +3,7 @@ title: "Witch Lance"
 slug: witch-lance
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1, rt]
 tags: [weapon, line-dh1, line-rt]
 sources:
@@ -16,10 +16,10 @@ class: ["Melee or Thrown", "Melee/ Thrown"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 189 | Melee or Thrown | 10m | 1d10+4 E | 6 | Power Field, Special | 5 kg | 2,800 | Very Rare |
-| RT faithandcoin | 90 | Melee/ Thrown | —/10m | 1d10+4 E | 6 | Cleansing Fire, Power Field, Sanctified | 5 kg | — | Very Rare |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 189 | official | Melee or Thrown | 10m | 1d10+4 E | 6 | Power Field, Special | 5 kg | 2,800 | Very Rare |
+| RT faithandcoin | 90 | official | Melee/ Thrown | —/10m | 1d10+4 E | 6 | Cleansing Fire, Power Field, Sanctified | 5 kg | — | Very Rare |
 
 ## Description
 

@@ -3,7 +3,7 @@ title: "Venator Blade"
 slug: venator-blade
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [dh1, ow]
 tags: [weapon, line-dh1, line-ow]
 sources:
@@ -16,10 +16,10 @@ class: ["Melee, Thrown", "Melee/ Thrown"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Lathe Worlds | 65 | Melee, Thrown | 3m | 1d5+3 R | 4 | Razor Sharp | 0.5 kg | 2500 | Very Rare |
-| OW Shield of Humanity | 129 | Melee/ Thrown | 6m | 1d5+2 R | 2 | Balanced, Felling (2), Razor Sharp | 0.5 kg | — | Extremely Rare |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 The Lathe Worlds | 65 | official | Melee, Thrown | 3m | 1d5+3 R | 4 | Razor Sharp | 0.5 kg | 2500 | Very Rare |
+| OW Shield of Humanity | 129 | official | Melee/ Thrown | 6m | 1d5+2 R | 2 | Balanced, Felling (2), Razor Sharp | 0.5 kg | — | Extremely Rare |
 
 ## Description
 

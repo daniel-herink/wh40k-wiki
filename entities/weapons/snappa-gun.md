@@ -3,7 +3,7 @@ title: "Snappa Gun"
 slug: snappa-gun
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [bc]
 tags: [weapon, line-bc]
 sources:
@@ -15,9 +15,9 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| BC Tome of Blood | 84 | Melee | 3m | S/–/– | 1d10+6 R | 0 | — | — | Living Weapon††, Tearing | 7.5 kg | Scarce |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| BC Tome of Blood | 84 | official | Melee | 3m | S/–/– | 1d10+6 R | 0 | — | — | Living Weapon††, Tearing | 7.5 kg | Scarce |
 
 ## Description
 

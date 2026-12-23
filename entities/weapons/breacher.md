@@ -3,7 +3,7 @@ title: "Breacher"
 slug: breacher
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -15,9 +15,9 @@ class: ["Exotic"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 136 | Exotic | — | 1d10+5 R | 4 | Special, Tearing, Unwieldy | 18 kg | 750 | Scarce |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 136 | official | Exotic | — | 1d10+5 R | 4 | Special, Tearing, Unwieldy | 18 kg | 750 | Scarce |
 
 ## Description
 

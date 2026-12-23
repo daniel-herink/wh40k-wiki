@@ -3,7 +3,7 @@ title: "Flying Claw"
 slug: flying-claw
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -15,9 +15,9 @@ class: ["Melee/ Thrown"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| RT faithandcoin | 90 | Melee/ Thrown | —/10m | 1d10+3 R | 2 | Flexible, Primitive, Snare, Tearing | 1.5 kg | Rare |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| RT faithandcoin | 90 | official | Melee/ Thrown | —/10m | 1d10+3 R | 2 | Flexible, Primitive, Snare, Tearing | 1.5 kg | Rare |
 
 ## Description
 

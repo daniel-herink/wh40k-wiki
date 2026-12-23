@@ -3,7 +3,7 @@ title: "Choppa"
 slug: choppa
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1, dh2]
 tags: [weapon, line-dh1, line-dh2]
 sources:
@@ -16,10 +16,10 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Creatures Anathema | 103 | Melee | – | – | 1d10+1 R | 2 | – | – | Tearing, Unbalanced | 5 kg | 600 | Scarce/Common† |
-| DH2 Enemies Without | 49 | Melee | – | – | 1d10+1 R | 2 | – | – | Unbalanced | 1 kg | — | Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Creatures Anathema | 103 | official | Melee | – | – | 1d10+1 R | 2 | – | – | Tearing, Unbalanced | 5 kg | 600 | Scarce/Common† |
+| DH2 Enemies Without | 49 | official | Melee | – | – | 1d10+1 R | 2 | – | – | Unbalanced | 1 kg | — | Rare |
 
 ## Description
 

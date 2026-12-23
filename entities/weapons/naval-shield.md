@@ -3,7 +3,7 @@ title: "Naval Shield"
 slug: naval-shield
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -15,9 +15,9 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 164 | Melee | — | 1d5+2 I | 0 | Defensive, Primitive | 9 kg | 75 | Average |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 164 | official | Melee | — | 1d5+2 I | 0 | Defensive, Primitive | 9 kg | 75 | Average |
 
 ## Description
 

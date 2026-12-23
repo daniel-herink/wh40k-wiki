@@ -3,7 +3,7 @@ title: "Power Sword"
 slug: power-sword
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1, rt, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-ow, line-dh2]
 sources:
@@ -28,11 +28,11 @@ aliases: ["Power Sword (Mordian)"]
 
 ## Power Sword
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 140 | Melee | — | 1d10+5 E | 6 | Balanced, Power Field | 3.5 kg | 2,500 | Very Rare |
-| OW Core Rulebook | 186 | Melee | — | 1d10+5 E | 5 | Power Field, Balanced | 3 kg | — | Very Rare |
-| DH2 Core Rulebook | 160 | Melee | — | 1d10+5 E | 5 | Balanced, Power Field | 3 kg | — | Very Rare |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 140 | official | Melee | — | 1d10+5 E | 6 | Balanced, Power Field | 3.5 kg | 2,500 | Very Rare |
+| OW Core Rulebook | 186 | official | Melee | — | 1d10+5 E | 5 | Power Field, Balanced | 3 kg | — | Very Rare |
+| DH2 Core Rulebook | 160 | official | Melee | — | 1d10+5 E | 5 | Balanced, Power Field | 3 kg | — | Very Rare |
 
 ### Description
 
@@ -54,9 +54,9 @@ _Source: DH2 Core Rulebook, p. 162_
 
 ## Power Sword (Mordian)
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| RT Core Rulebook | 132 | Melee | — | 1d10+5 E | 5 | Power Field, Balanced | 3 kg | Very Rare |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| RT Core Rulebook | 132 | official | Melee | — | 1d10+5 E | 5 | Power Field, Balanced | 3 kg | Very Rare |
 
 ### Description
 

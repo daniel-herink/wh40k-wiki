@@ -3,7 +3,7 @@ title: "Nemesis Doomfist"
 slug: nemesis-doomfist
 type: weapon
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -15,9 +15,9 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Dam | Pen | Special | Wt | Min. Rank |
-|---|---|---|---|---|---|---|---|
-| DH1 Daemon Hunter | 132 | Melee | 2d10+5 E | 6 | Power Field, Sanctified, Unwieldy | 1500 kg | 8 |
+| Source | Page | Authority | Class | Dam | Pen | Special | Wt | Min. Rank |
+|---|---|---|---|---|---|---|---|---|
+| DH1 Daemon Hunter | 132 | official | Melee | 2d10+5 E | 6 | Power Field, Sanctified, Unwieldy | 1500 kg | 8 |
 
 ## Description
 

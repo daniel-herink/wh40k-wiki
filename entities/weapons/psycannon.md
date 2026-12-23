@@ -3,7 +3,7 @@ title: "Psycannon"
 slug: psycannon
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [dh2]
 tags: [weapon, line-dh2]
 sources:
@@ -15,9 +15,9 @@ class: ["Heavy"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH2 Enemies Beyond | 42 | Heavy | 120m | –/2/5 | 2d10+5 X | 5 | 40 | 3 Full | Daemonbane, Reliable, Tearing | 20 kg | Near Unique |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH2 Enemies Beyond | 42 | official | Heavy | 120m | –/2/5 | 2d10+5 X | 5 | 40 | 3 Full | Daemonbane, Reliable, Tearing | 20 kg | Near Unique |
 
 ## Description
 

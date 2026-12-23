@@ -3,7 +3,7 @@ title: "Bulldog Heavy Stubber"
 slug: bulldog-heavy-stubber
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -15,9 +15,9 @@ class: ["Heavy"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Book of Judgement | 64 | Heavy | 120m | -/-/8 | 1d10+4 I | 3 | 50 | Full | Reliable | 30 kg | 800 | Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Book of Judgement | 64 | official | Heavy | 120m | -/-/8 | 1d10+4 I | 3 | 50 | Full | Reliable | 30 kg | 800 | Rare |
 
 ## Description
 

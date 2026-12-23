@@ -3,7 +3,7 @@ title: "Las Carbine"
 slug: las-carbine
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1, rt, bc, ow]
 tags: [weapon, line-dh1, line-rt, line-bc, line-ow]
 sources:
@@ -28,11 +28,11 @@ aliases: ["Lascarbine (Locke)"]
 
 ## Las Carbine
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 131 | Basic | 60m | S/2/– | 1d10+2 E | 0 | 40 | Full | Reliable | 3 kg | 75 | Common |
-| BC Core Rulebook | 155 | Basic | 75m | S/2/– | 1d10+3 E | 0 | 60 | Half | Reliable | 2.5 kg | — | Common |
-| OW Core Rulebook | 175 | Basic | 75m | S/2/– | 1d10+3 E | 0 | 60 | Half | Reliable | 2.5 kg | — | Common |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 131 | official | Basic | 60m | S/2/– | 1d10+2 E | 0 | 40 | Full | Reliable | 3 kg | 75 | Common |
+| BC Core Rulebook | 155 | official | Basic | 75m | S/2/– | 1d10+3 E | 0 | 60 | Half | Reliable | 2.5 kg | — | Common |
+| OW Core Rulebook | 175 | official | Basic | 75m | S/2/– | 1d10+3 E | 0 | 60 | Half | Reliable | 2.5 kg | — | Common |
 
 ### Description
 
@@ -54,9 +54,9 @@ _Source: OW Core Rulebook, p. 176_
 
 ## Lascarbine (Locke)
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Core Rulebook | 119 | Basic | 60m | S/2/– | 1d10+3 E | 0 | 40 | 2 Full | Reliable | 2.5 kg | Scarce |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT Core Rulebook | 119 | official | Basic | 60m | S/2/– | 1d10+3 E | 0 | 40 | 2 Full | Reliable | 2.5 kg | Scarce |
 
 ### Description
 

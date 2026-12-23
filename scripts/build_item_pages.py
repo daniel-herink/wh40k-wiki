@@ -336,6 +336,9 @@ def collect(manifest, raw_dir: Path, only, aliases, skip_pages=None, overrides=N
                     d = override["desc"]
                     text = text_under(md, d["page"], d["heading"]) if "heading" in d else \
                         text_between(md, d["page"], *d["between"])
+                    if text and "more" in d:          # the entry goes on at the top of the next page
+                        more = text_between(md, *d["more"])
+                        text = f"{text} {more}" if more else ""
                     if not text:
                         sys.exit(f"row_overrides.json: text not found for {canon} ({rec['slug']} p{d['page']})")
                     e = {"match": "linked" if "heading" in d else "exact", "text": text, "page": d["page"],
@@ -375,6 +378,24 @@ def source_label(a, book_meta) -> str:
     return f"{LINE_SHORT[a['line']]} {book_short(book)}"
 
 
+def cite(a, book_meta, page) -> str:
+    """Source and page; a book that is not official says what it is: "RT Eldar Character Guide, p. 47 (fan)"."""
+    return f"{source_label(a, book_meta)}, p. {page}" + not_official(a, book_meta)
+
+
+def not_official(a, book_meta) -> str:
+    auth = book_meta[a["slug"]]["authority"]
+    return "" if auth == "official" else f" ({auth})"
+
+
+def fan_note(item, book_meta) -> list[str]:
+    """Opening line of an item that only fan books have (user decision, docs/PLAN.md)."""
+    if not item["appearances"] or any(a["authority"] != "fan" for a in item["appearances"]):
+        return []
+    books = list(dict.fromkeys(source_label(a, book_meta) for a in item["appearances"]))
+    return [f"> **Fan-made:** this item is not from an official rulebook. It appears only in {' and '.join(books)}.", ""]
+
+
 def book_short(book: str) -> str:
     b = re.sub(r"^(Dark Heresy( Second Edition)?|Rogue Trader|Deathwatch|Black Crusade|Only War)\s*[-–]\s*", "",
                book, flags=re.I)
@@ -395,7 +416,7 @@ def stats_table(item, book_meta, cols_all) -> list[str]:
     if cols_all is COLUMNS["gear"]:   # gear Dam/Pen/Special only when some row has a real value (not just dashes)
         used = [c for c in used if c not in ("Dam", "Pen", "Special") or any(
             not re.fullmatch(r"[–—\-\s]*", a["cells"].get(c) or "") for a in item["appearances"])]
-    head = ["Source", "Page"] + [{"Upgrades": "Can Upgrade", "Rank": "Min. Rank"}.get(c, c) for c in used]
+    head = ["Source", "Page", "Authority"] + [{"Upgrades": "Can Upgrade", "Rank": "Min. Rank"}.get(c, c) for c in used]
     out = ["| " + " | ".join(head) + " |", "|" + "---|" * len(head)]
     corr_notes = []
     for a in sorted(item["appearances"], key=order_key):
@@ -410,7 +431,7 @@ def stats_table(item, book_meta, cols_all) -> list[str]:
                 corr_notes.append(f"※ {src} p. {a['page']}: {c} printed as “{a['corrected'][c]}”, corrected to "
                                   f"“{a['cells'][c]}” (printing error).")
             vals.append(v)
-        out.append("| " + " | ".join([src, str(a["page"])] + vals) + " |")
+        out.append("| " + " | ".join([src, str(a["page"]), a["authority"]] + vals) + " |")
     if corr_notes:
         out += [""] + [f"_{n}_" for n in corr_notes]
     return out
@@ -453,7 +474,7 @@ def category_notes(apps, book_meta) -> list[str]:
             if (a["slug"], c["page"], c["heading"]) in seen:
                 continue
             seen.add((a["slug"], c["page"], c["heading"]))
-            ref = f"{source_label(a, book_meta)}, p. {c['page']}"
+            ref = cite(a, book_meta, c["page"])
             twin = next((n for n in notes if word_sim(n["text"], c["text"]) >= REPRINT), None)
             if twin:
                 twin["also"].append(ref)
@@ -503,7 +524,7 @@ def description_block(item, book_meta, level="##", grouped=False, seen_text=None
     else:
         base = with_text[0]
         out += [f"{level} Description", ""] + desc_lines(base["desc"]) + ["",
-                f"_Source: {source_label(base, book_meta)}, p. {base['desc_page']}"
+                f"_Source: {cite(base, book_meta, base['desc_page'])}"
                 + (f" (described under “{display_heading(base['desc_heading'])}”)"
                    if base["desc_match"] not in ("exact", "plural", "manual") else "")
                 + (" (from the surrounding text; the book gives this item no description of its own)"
@@ -517,12 +538,15 @@ def description_block(item, book_meta, level="##", grouped=False, seen_text=None
             sim = word_sim(base["desc"], a["desc"])
             (same if sim >= REPRINT else differs).append((a, sim))
         if same:
-            out += ["Same text in: " + "; ".join(f"{source_label(a, book_meta)} p. {a['desc_page']}"
+            out += ["Same text in: " + "; ".join(f"{source_label(a, book_meta)} p. {a['desc_page']}{not_official(a, book_meta)}"
                                                  for a, _ in same) + ".", ""]
         sub = "#" * (len(level) + 1)
         for a, sim in differs:
-            out += [f"{sub} {LINE_NAMES[a['line']]}", ""] + desc_lines(a["desc"]) + ["",
-                    f"_Source: {source_label(a, book_meta)}, p. {a['desc_page']}_", ""]
+            head = LINE_NAMES[a["line"]]
+            if not_official(a, book_meta):
+                head += f" – {source_label(a, book_meta).split(' ', 1)[1]}{not_official(a, book_meta)}"
+            out += [f"{sub} {head}", ""] + desc_lines(a["desc"]) + ["",
+                    f"_Source: {cite(a, book_meta, a['desc_page'])}_", ""]
     cats = [] if grouped else category_notes(apps, book_meta)
     if cats:
         out += [f"{level} Category notes", ""] + cats
@@ -534,7 +558,7 @@ def description_block(item, book_meta, level="##", grouped=False, seen_text=None
                 if any(word_sim(body, x) >= REPRINT for x in seen_txt):
                     continue
                 seen_txt.append(body)
-                notes.append(f"{fn} ({source_label(a, book_meta)}, p. {a['page']})")
+                notes.append(f"{fn} ({cite(a, book_meta, a['page'])})")
     if notes:
         out += [f"{level} Table notes", ""] + [f"- {n}" for n in notes] + [""]
     return out
@@ -563,7 +587,8 @@ def frontmatter(item, slug, page_type, book_meta, today, extra=None) -> list[str
     fm = ["---", f"title: \"{item['name']}\"", f"slug: {slug}", f"type: {page_type}",
           f"created: {today}", f"updated: {today}",
           f"lines: [{', '.join(lines)}]",
-          f"tags: [{', '.join([page_type] + [f'line-{l}' for l in lines] + (['no-description'] if not has_desc else []))}]",
+          f"tags: [{', '.join([page_type] + [f'line-{l}' for l in lines] + (['no-description'] if not has_desc else []) + (['fan-made'] if fan_note(item, book_meta) else []))}]",
+          *(["authority: fan"] if fan_note(item, book_meta) else []),
           "sources:"] + [f"  - \"{s}\"" for s in srcs]
     aka = sorted(n for n in item["names_seen"] if norm_key(n) != norm_key(item["name"]) or n != clean_name(n))
     if aka:
@@ -579,6 +604,7 @@ def render_item_page(item, slug, page_type, book_meta, today) -> str:
     classes = sorted({a["cells"].get("Class") for a in apps if a["cells"].get("Class")})
     extra = [f"class: [{', '.join(json.dumps(c) for c in classes)}]"] if classes else None
     out = frontmatter(item, slug, page_type, book_meta, today, extra) + ["", f"# {item['name']}", ""]
+    out += fan_note(item, book_meta)
     out += ["## Stats by game line", ""] + stats_table(item, book_meta, COLUMNS[item["kind"]]) + [""]
     out += equivalent_line(item) + description_block(item, book_meta) + rule_boxes([item], book_meta)
     return "\n".join(out).rstrip() + "\n"
@@ -598,7 +624,7 @@ def render_group_page(title, members, slug, page_type, book_meta, today, rules=(
                 f"_Source: {source_label(r, book_meta)}, p. {r['page']}_", ""]
     seen_text: dict[str, str] = {}
     for it in members:
-        out += [f"## {it['name']}", ""] + stats_table(it, book_meta, COLUMNS[it["kind"]]) + [""]
+        out += [f"## {it['name']}", ""] + fan_note(it, book_meta) + stats_table(it, book_meta, COLUMNS[it["kind"]]) + [""]
         out += equivalent_line(it)
         out += description_block(it, book_meta, level="###", grouped=True, seen_text=seen_text)
         for a in it["appearances"]:
@@ -622,7 +648,7 @@ def render_category_page(cat_slug, label, members, book_meta, today) -> str:
     out.append("")
     for it in members:
         cols = COLUMNS["grenade" if it["kind"] == "grenade" else "gear"]
-        out += [f"## {it['name']}", ""] + stats_table(it, book_meta, cols) + [""]
+        out += [f"## {it['name']}", ""] + fan_note(it, book_meta) + stats_table(it, book_meta, cols) + [""]
         out += description_block(it, book_meta, level="###")
         if it.get("see_also"):
             out += ["See also: " + ", ".join(f"[{n}]({link})" for n, link in it["see_also"]) + ".", ""]

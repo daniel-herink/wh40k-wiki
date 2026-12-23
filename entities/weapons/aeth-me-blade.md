@@ -3,7 +3,7 @@ title: "Aethéme Blade"
 slug: aeth-me-blade
 type: weapon
 created: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-23
 lines: [bc]
 tags: [weapon, line-bc]
 sources:
@@ -16,9 +16,9 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| BC Tome of Excess (as “Æthéme Blade”) | 39 | Melee | – | 1d5 R | 1 | Varies with loaded toxins | 1 kg | Rare |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| BC Tome of Excess (as “Æthéme Blade”) | 39 | official | Melee | – | 1d5 R | 1 | Varies with loaded toxins | 1 kg | Rare |
 
 ## Description
 

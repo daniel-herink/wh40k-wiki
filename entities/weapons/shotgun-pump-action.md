@@ -3,7 +3,7 @@ title: "Shotgun (Pump-Action)"
 slug: shotgun-pump-action
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [ow]
 tags: [weapon, line-ow]
 sources:
@@ -15,9 +15,9 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| OW Core Rulebook | 175 | Basic | 30m | S/–/– | 1d10+3 I | 0 | 12 | 2 Full | Scatter | 5 kg | Average |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| OW Core Rulebook | 175 | official | Basic | 30m | S/–/– | 1d10+3 I | 0 | 12 | 2 Full | Scatter | 5 kg | Average |
 
 ## Description
 

@@ -3,7 +3,7 @@ title: "Harness of Rage"
 slug: harness-of-rage
 type: armour
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [bc]
 tags: [armour, line-bc]
 sources:
@@ -14,9 +14,9 @@ sources:
 
 ## Stats by game line
 
-| Source | Page | Locations | AP | Wt | Availability |
-|---|---|---|---|---|---|
-| BC Tome of Blood | 44 | All | 6 | 22 kg | Extremely Rare |
+| Source | Page | Authority | Locations | AP | Wt | Availability |
+|---|---|---|---|---|---|---|
+| BC Tome of Blood | 44 | official | All | 6 | 22 kg | Extremely Rare |
 
 ## Description
 

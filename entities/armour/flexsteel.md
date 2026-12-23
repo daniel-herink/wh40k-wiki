@@ -3,7 +3,7 @@ title: "Flexsteel"
 slug: flexsteel
 type: armour
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [rt]
 tags: [armour, line-rt]
 sources:
@@ -14,9 +14,9 @@ sources:
 
 ## Stats by game line
 
-| Source | Page | Locations | AP | Wt | Availability |
-|---|---|---|---|---|---|
-| RT intothestorm | 131 | Arms, Body, Legs | 4 | 7 kg | Very Rare |
+| Source | Page | Authority | Locations | AP | Wt | Availability |
+|---|---|---|---|---|---|---|
+| RT intothestorm | 131 | official | Arms, Body, Legs | 4 | 7 kg | Very Rare |
 
 ## Description
 

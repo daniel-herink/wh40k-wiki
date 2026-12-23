@@ -3,7 +3,7 @@ title: "Abyssal Staff"
 slug: abyssal-staff
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -15,9 +15,9 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special |
-|---|---|---|---|---|---|---|---|---|---|
-| DW outerreach | 125 | Basic | 35m | S/–/– | Special | 0 | – | – | Special |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special |
+|---|---|---|---|---|---|---|---|---|---|---|
+| DW outerreach | 125 | official | Basic | 35m | S/–/– | Special | 0 | – | – | Special |
 
 ## Description
 

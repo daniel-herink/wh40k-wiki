@@ -3,7 +3,7 @@ title: "Bolter Cane"
 slug: bolter-cane
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -15,9 +15,9 @@ class: ["Pistol"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT intothestorm | 114 | Pistol | 30m | S/–/– | 1d10+5 X | 4 | 1 | 2 Full | Tearing | 3 kg | Very Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT intothestorm | 114 | official | Pistol | 30m | S/–/– | 1d10+5 X | 4 | 1 | 2 Full | Tearing | 3 kg | Very Rare |
 
 ## Description
 

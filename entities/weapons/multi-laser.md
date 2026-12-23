@@ -3,7 +3,7 @@ title: "Multi-Laser"
 slug: multi-laser
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1, bc, ow]
 tags: [weapon, line-dh1, line-bc, line-ow]
 sources:
@@ -23,9 +23,9 @@ aliases: ["M41 Multi-laser", "M41 Multilaser"]
 
 ## Multi-Laser
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 178 | Heavy | 250m | –/–/10 | 3d10+3 E | 4 | 60 | 3 Full | — | 50kg† | 2,000 | Scarce |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 178 | official | Heavy | 250m | –/–/10 | 3d10+3 E | 4 | 60 | 3 Full | — | 50kg† | 2,000 | Scarce |
 
 ### Description
 
@@ -41,10 +41,10 @@ _Source: DH1 The Inquisitor's Handbook, p. 174_
 
 ## M41 Multi-laser
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| BC Core Rulebook (as “M41 Multilaser”) | 155 | Heavy | 150m | –/–/5 | 2d10+10 E | 2 | 100 | 2 Full | Reliable | 35 kg | Very Rare |
-| OW Core Rulebook | 175 | Heavy | 150m | –/–/5 | 2d10+10 E | 2 | 100 | 2 Full | Reliable | 35 kg | Very Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| BC Core Rulebook (as “M41 Multilaser”) | 155 | official | Heavy | 150m | –/–/5 | 2d10+10 E | 2 | 100 | 2 Full | Reliable | 35 kg | Very Rare |
+| OW Core Rulebook | 175 | official | Heavy | 150m | –/–/5 | 2d10+10 E | 2 | 100 | 2 Full | Reliable | 35 kg | Very Rare |
 
 ### Description
 

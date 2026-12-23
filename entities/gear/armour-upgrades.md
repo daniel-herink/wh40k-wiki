@@ -3,7 +3,7 @@ title: "Armour Upgrades"
 slug: gear/armour-upgrades
 type: gear-category
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [rt, bc, dh2]
 tags: [gear, armour-upgrades] 
 sources:
@@ -49,9 +49,9 @@ sources:
 
 ## Ablative
 
-| Source | Page | Can Upgrade | Wt |
-|---|---|---|---|
-| BC Core Rulebook | 179 | Flak, Mesh, Carapace, and Power armour | +2 kg |
+| Source | Page | Authority | Can Upgrade | Wt |
+|---|---|---|---|---|
+| BC Core Rulebook | 179 | official | Flak, Mesh, Carapace, and Power armour | +2 kg |
 
 ### Description
 
@@ -61,9 +61,9 @@ _Source: BC Core Rulebook, p. 178_
 
 ## Adamantine Chainguard
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| DH2 Dark Heresy Second Edtiion - Enemies Within | 50 | +4 kg | Very Rare |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| DH2 Dark Heresy Second Edtiion - Enemies Within | 50 | official | +4 kg | Very Rare |
 
 ### Description
 
@@ -73,9 +73,9 @@ _Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 50_
 
 ## Advanced Materials
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| RT hostileacquisitions | 65 | +0 | Very Rare |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| RT hostileacquisitions | 65 | official | +0 | Very Rare |
 
 ### Description
 
@@ -85,9 +85,9 @@ _Source: RT hostileacquisitions, p. 64_
 
 ## Auto-Senses
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| DH2 Dark Heresy Second Edtiion - Enemies Within | 50 | +2 kg | Very Rare |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| DH2 Dark Heresy Second Edtiion - Enemies Within | 50 | official | +2 kg | Very Rare |
 
 ### Description
 
@@ -97,9 +97,9 @@ _Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 50_
 
 ## Brazier of Saint Roberto
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| DH2 Dark Heresy Second Edtiion - Enemies Within | 50 | +10 kg | Common |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| DH2 Dark Heresy Second Edtiion - Enemies Within | 50 | official | +10 kg | Common |
 
 ### Description
 
@@ -109,9 +109,9 @@ _Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 50_
 
 ## Ceramite
 
-| Source | Page | Can Upgrade | Wt |
-|---|---|---|---|
-| BC Core Rulebook | 179 | Any | +2 kg |
+| Source | Page | Authority | Can Upgrade | Wt |
+|---|---|---|---|---|
+| BC Core Rulebook | 179 | official | Any | +2 kg |
 
 ### Description
 
@@ -121,9 +121,9 @@ _Source: BC Core Rulebook, p. 178_
 
 ## Ceramite Plating
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| DH2 Dark Heresy Second Edtiion - Enemies Within | 50 | +2 kg | Rare |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| DH2 Dark Heresy Second Edtiion - Enemies Within | 50 | official | +2 kg | Rare |
 
 ### Description
 
@@ -133,9 +133,9 @@ _Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 50_
 
 ## Concealed Weapon
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| RT hostileacquisitions | 65 | + Weight of Weapon | Special |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| RT hostileacquisitions | 65 | official | + Weight of Weapon | Special |
 
 ### Description
 
@@ -145,9 +145,9 @@ _Source: RT hostileacquisitions, p. 64_
 
 ## Deflective Construction
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| RT hostileacquisitions | 65 | +1 | Scarce |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| RT hostileacquisitions | 65 | official | +1 | Scarce |
 
 ### Description
 
@@ -157,9 +157,9 @@ _Source: RT hostileacquisitions, p. 64_
 
 ## Devotional Iconography
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| DH2 Dark Heresy Second Edtiion - Enemies Within | 50 | +1 kg | Common |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| DH2 Dark Heresy Second Edtiion - Enemies Within | 50 | official | +1 kg | Common |
 
 ### Description
 
@@ -169,9 +169,9 @@ _Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 50_
 
 ## Hexagrammatic Wards
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| DH2 Dark Heresy Second Edtiion - Enemies Within | 50 | — | Extremely Rare |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| DH2 Dark Heresy Second Edtiion - Enemies Within | 50 | official | — | Extremely Rare |
 
 ### Description
 
@@ -181,9 +181,9 @@ _Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 50_
 
 ## Impact Gel Cells
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| RT hostileacquisitions | 65 | +0.5 | Rare |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| RT hostileacquisitions | 65 | official | +0.5 | Rare |
 
 ### Description
 
@@ -193,9 +193,9 @@ _Source: RT hostileacquisitions, p. 64_
 
 ## Insulated
 
-| Source | Page | Can Upgrade | Wt |
-|---|---|---|---|
-| BC Core Rulebook | 179 | Any | +1 kg |
+| Source | Page | Authority | Can Upgrade | Wt |
+|---|---|---|---|---|
+| BC Core Rulebook | 179 | official | Any | +1 kg |
 
 ### Description
 
@@ -205,9 +205,9 @@ _Source: BC Core Rulebook, p. 179_
 
 ## Lathe-wrought
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| RT hostileacquisitions | 65 | X 1/2 | Near-Unique |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| RT hostileacquisitions | 65 | official | X 1/2 | Near-Unique |
 
 ### Description
 
@@ -217,9 +217,9 @@ _Source: RT hostileacquisitions, p. 64_
 
 ## Lumen-heraldry
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| RT hostileacquisitions | 65 | +0 | Scarce |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| RT hostileacquisitions | 65 | official | +0 | Scarce |
 
 ### Description
 
@@ -229,9 +229,9 @@ _Source: RT hostileacquisitions, p. 64_
 
 ## Nightshroud Layer
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| RT hostileacquisitions | 65 | +2 | Scarce |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| RT hostileacquisitions | 65 | official | +2 | Scarce |
 
 ### Description
 
@@ -241,9 +241,9 @@ _Source: RT hostileacquisitions, p. 64_
 
 ## Pentagramatic Wards
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| DH2 Enemies Beyond | 46 | – | Extremely Rare |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| DH2 Enemies Beyond | 46 | official | – | Extremely Rare |
 
 ### Description
 
@@ -253,9 +253,9 @@ _Source: DH2 Enemies Beyond, p. 45_
 
 ## Power Assisted
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| RT hostileacquisitions | 65 | +15 | Very Rare |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| RT hostileacquisitions | 65 | official | +15 | Very Rare |
 
 ### Description
 
@@ -265,9 +265,9 @@ _Source: RT hostileacquisitions, p. 65_
 
 ## Reflec Coating
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| RT hostileacquisitions | 65 | +0 | Rare |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| RT hostileacquisitions | 65 | official | +0 | Rare |
 
 ### Description
 
@@ -277,9 +277,9 @@ _Source: RT hostileacquisitions, p. 65_
 
 ## Refractory
 
-| Source | Page | Can Upgrade | Wt |
-|---|---|---|---|
-| BC Core Rulebook | 179 | Mesh | +1 kg |
+| Source | Page | Authority | Can Upgrade | Wt |
+|---|---|---|---|---|
+| BC Core Rulebook | 179 | official | Mesh | +1 kg |
 
 ### Description
 
@@ -289,9 +289,9 @@ _Source: BC Core Rulebook, p. 179_
 
 ## Robes of Torment
 
-| Source | Page | Can Upgrade | Wt | Availability |
-|---|---|---|---|---|
-| BC Tome of Excess | 40 | Any type of armour | +6 kg | Rare |
+| Source | Page | Authority | Can Upgrade | Wt | Availability |
+|---|---|---|---|---|---|
+| BC Tome of Excess | 40 | official | Any type of armour | +6 kg | Rare |
 
 ### Description
 
@@ -301,9 +301,9 @@ _Source: BC Tome of Excess, p. 40_
 
 ## Servo-manipulators
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| RT hostileacquisitions | 65 | +1 | Rare |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| RT hostileacquisitions | 65 | official | +1 | Rare |
 
 ### Description
 
@@ -313,9 +313,9 @@ _Source: RT hostileacquisitions, p. 65_
 
 ## Sonic Shrieker
 
-| Source | Page | Can Upgrade | Wt | Availability |
-|---|---|---|---|---|
-| BC Tome of Excess | 40 | Power Armour | +1kg | Near Unique |
+| Source | Page | Authority | Can Upgrade | Wt | Availability |
+|---|---|---|---|---|---|
+| BC Tome of Excess | 40 | official | Power Armour | +1kg | Near Unique |
 
 ### Description
 
@@ -325,9 +325,9 @@ _Source: BC Tome of Excess, p. 40_
 
 ## Spikes
 
-| Source | Page | Can Upgrade | Wt |
-|---|---|---|---|
-| BC Core Rulebook | 179 | Flak, Carapace, Power | +1.5 kg |
+| Source | Page | Authority | Can Upgrade | Wt |
+|---|---|---|---|---|
+| BC Core Rulebook | 179 | official | Flak, Carapace, Power | +1.5 kg |
 
 ### Description
 
@@ -337,9 +337,9 @@ _Source: BC Core Rulebook, p. 179_
 
 ## Thermal
 
-| Source | Page | Can Upgrade | Wt |
-|---|---|---|---|
-| BC Core Rulebook | 179 | Any | +1 kg |
+| Source | Page | Authority | Can Upgrade | Wt |
+|---|---|---|---|---|
+| BC Core Rulebook | 179 | official | Any | +1 kg |
 
 ### Description
 
@@ -349,9 +349,9 @@ _Source: BC Core Rulebook, p. 179_
 
 ## Tool Mount
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| RT hostileacquisitions | 65 | +0.1 | Common |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| RT hostileacquisitions | 65 | official | +0.1 | Common |
 
 ### Description
 
@@ -361,9 +361,9 @@ _Source: RT hostileacquisitions, p. 65_
 
 ## Truesilver Filigree
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| DH2 Enemies Beyond | 46 | – | Very Rare |
+| Source | Page | Authority | Wt | Availability |
+|---|---|---|---|---|
+| DH2 Enemies Beyond | 46 | official | – | Very Rare |
 
 ### Description
 
@@ -373,9 +373,9 @@ _Source: DH2 Enemies Beyond, p. 45_
 
 ## Vac-Sealed
 
-| Source | Page | Can Upgrade | Wt |
-|---|---|---|---|
-| BC Core Rulebook | 179 | Mesh, Carapace, or Power Armour that covers all locations | +2 kg |
+| Source | Page | Authority | Can Upgrade | Wt |
+|---|---|---|---|---|
+| BC Core Rulebook | 179 | official | Mesh, Carapace, or Power Armour that covers all locations | +2 kg |
 
 ### Description
 

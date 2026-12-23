@@ -3,7 +3,7 @@ title: "The Shadow in the Sky"
 slug: the-shadow-in-the-sky
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -15,9 +15,9 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Dam | Pen | Special | Wt | Req | Renown |
-|---|---|---|---|---|---|---|---|---|
-| DW firstfounding | 100 | Melee | 1d10+5 E | 6 | Balanced, Power Field | 6 kg | 20 | Respected |
+| Source | Page | Authority | Class | Dam | Pen | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|
+| DW firstfounding | 100 | official | Melee | 1d10+5 E | 6 | Balanced, Power Field | 6 kg | 20 | Respected |
 
 ## Description
 

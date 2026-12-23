@@ -3,7 +3,7 @@ title: "Flail of Chastisement"
 slug: flail-of-chastisement
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [rt, dh2]
 tags: [weapon, line-rt, line-dh2]
 sources:
@@ -16,10 +16,10 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| RT faithandcoin | 90 | Melee | 5m | 2d10+3 R | 0 | Flexible, Primitive, Sanctified, Snare, Tearing | 4 kg | Extremely Rare |
-| DH2 Dark Heresy Second Edtiion - Enemies Within | 47 | Melee | – | 1d10+8 R | 2 | Crippling (2), Flexible, Primitive (8), Snare (2) | 3 kg | Rare |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| RT faithandcoin | 90 | official | Melee | 5m | 2d10+3 R | 0 | Flexible, Primitive, Sanctified, Snare, Tearing | 4 kg | Extremely Rare |
+| DH2 Dark Heresy Second Edtiion - Enemies Within | 47 | official | Melee | – | 1d10+8 R | 2 | Crippling (2), Flexible, Primitive (8), Snare (2) | 3 kg | Rare |
 
 ## Description
 

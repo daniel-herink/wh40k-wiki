@@ -3,7 +3,7 @@ title: "Astartes Lightning Claw"
 slug: astartes-lightning-claw
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dw, bc]
 tags: [weapon, line-dw, line-bc]
 sources:
@@ -17,10 +17,10 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability | Req | Renown |
-|---|---|---|---|---|---|---|---|---|---|---|
-| DW Core Rulebook | 155 | Melee | — | 1d10+6 E | 8 | Power Field, Special, Tearing | 30 kg | — | 30/45 | Distinguished |
-| BC Core Rulebook (as “Lightning Claw”) | 165 | Melee | — | 1d10+6 E | 8 | Power Field, Proven (4), Special | 30 kg | Extremely Rare | — | — |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| DW Core Rulebook | 155 | official | Melee | — | 1d10+6 E | 8 | Power Field, Special, Tearing | 30 kg | — | 30/45 | Distinguished |
+| BC Core Rulebook (as “Lightning Claw”) | 165 | official | Melee | — | 1d10+6 E | 8 | Power Field, Proven (4), Special | 30 kg | Extremely Rare | — | — |
 
 ## Description
 

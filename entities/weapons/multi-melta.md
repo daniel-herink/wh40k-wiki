@@ -3,7 +3,7 @@ title: "Multi-melta"
 slug: multi-melta
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1, rt, dw, bc, ow]
 tags: [weapon, line-dh1, line-rt, line-dw, line-bc, line-ow]
 sources:
@@ -25,12 +25,12 @@ aliases: ["Astartes Multi-melta (Maxima)", "Multi-Melta (Mars)"]
 
 ## Multi-melta
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability | Req | Renown |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 178 | Heavy | 60m | S/–/– | 4d10+12 E | 12 | 10 | 2 Full | Blast (1) | 55 kg | 8,500 | Very Rare | — | — |
-| DW Core Rulebook (as “Astartes Multi-melta (Maxima)”) | 146 | Heavy | 60m | S/–/– | 4d10+6 E | 13 | 12 | 2 Full | Blast (1) | 72 kg | — | — | 35 | Respected |
-| BC Core Rulebook | 155 | Heavy | 60m | S/–/– | 2d10+16E | 12 | 12 | 2 Full | Melta, Blast (1) | 40 kg | — | Very Rare | — | — |
-| OW Core Rulebook | 175 | Heavy | 60m | S/–/– | 2d10+16 E | 12 | 12 | Full | Melta, Blast (1) | 40 kg | — | Extremely Rare | — | — |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 178 | official | Heavy | 60m | S/–/– | 4d10+12 E | 12 | 10 | 2 Full | Blast (1) | 55 kg | 8,500 | Very Rare | — | — |
+| DW Core Rulebook (as “Astartes Multi-melta (Maxima)”) | 146 | official | Heavy | 60m | S/–/– | 4d10+6 E | 13 | 12 | 2 Full | Blast (1) | 72 kg | — | — | 35 | Respected |
+| BC Core Rulebook | 155 | official | Heavy | 60m | S/–/– | 2d10+16E | 12 | 12 | 2 Full | Melta, Blast (1) | 40 kg | — | Very Rare | — | — |
+| OW Core Rulebook | 175 | official | Heavy | 60m | S/–/– | 2d10+16 E | 12 | 12 | Full | Melta, Blast (1) | 40 kg | — | Extremely Rare | — | — |
 
 ### Description
 
@@ -60,9 +60,9 @@ _Source: OW Core Rulebook, p. 181_
 
 ## Multi-Melta (Mars)
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Core Rulebook | 119 | Heavy | 60m | S/3/– | 4d10+5 E | 13 | 10 | 2 Full | Blast (1) | 40 kg | Very Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT Core Rulebook | 119 | official | Heavy | 60m | S/3/– | 4d10+5 E | 13 | 10 | 2 Full | Blast (1) | 40 kg | Very Rare |
 
 ### Description
 

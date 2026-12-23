@@ -3,7 +3,7 @@ title: "Heavy Bolter"
 slug: heavy-bolter
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1, rt, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -34,12 +34,12 @@ aliases: ["Godwyn-De'az Heavy Bolter", "Heavy Bolter (Solar)"]
 
 ## Heavy Bolter
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 131 | Heavy | 120m | –/–/10 | 2d10 X | 5 | 60 | 2 Full | — | 40 kg | 2,000 | Very Rare |
-| BC Core Rulebook | 155 | Heavy | 150m | –/–/6 | 1d10+8X | 5 | 60 | Full | Tearing | 40 kg | — | Very Rare |
-| OW Core Rulebook | 175 | Heavy | 150m | –/–/6 | 1d10+8 X | 5 | 60 | Full | Tearing | 40 kg | — | Very Rare |
-| DH2 Core Rulebook | 153 | Heavy | 150m | –/–/6 | 1d10+8 X | 5 | 60 | Full | Tearing | 40 kg | — | Very Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 131 | official | Heavy | 120m | –/–/10 | 2d10 X | 5 | 60 | 2 Full | — | 40 kg | 2,000 | Very Rare |
+| BC Core Rulebook | 155 | official | Heavy | 150m | –/–/6 | 1d10+8X | 5 | 60 | Full | Tearing | 40 kg | — | Very Rare |
+| OW Core Rulebook | 175 | official | Heavy | 150m | –/–/6 | 1d10+8 X | 5 | 60 | Full | Tearing | 40 kg | — | Very Rare |
+| DH2 Core Rulebook | 153 | official | Heavy | 150m | –/–/6 | 1d10+8 X | 5 | 60 | Full | Tearing | 40 kg | — | Very Rare |
 
 ### Description
 
@@ -63,9 +63,9 @@ _Source: DH2 Core Rulebook, p. 152_
 
 ## Heavy Bolter (Solar)
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Core Rulebook | 119 | Heavy | 120m | –/–/10 | 2d10+2 X | 5 | 60 | Full | Tearing | 40 kg | Very Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT Core Rulebook | 119 | official | Heavy | 120m | –/–/10 | 2d10+2 X | 5 | 60 | Full | Tearing | 40 kg | Very Rare |
 
 ### Description
 
@@ -75,6 +75,6 @@ _Source: RT Core Rulebook, p. 123_
 
 ## Godwyn-De'az Heavy Bolter
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH2 Dark Heresy Second Edtiion - Enemies Within | 44 | Heavy | 140m | –/–/6 | 1d10+8 X | 5 | 80 | Full | Reliable, Tearing | 35 kg | Extremely Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH2 Dark Heresy Second Edtiion - Enemies Within | 44 | official | Heavy | 140m | –/–/6 | 1d10+8 X | 5 | 80 | Full | Reliable, Tearing | 35 kg | Extremely Rare |

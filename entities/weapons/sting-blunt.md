@@ -3,7 +3,7 @@ title: "Sting-Blunt"
 slug: sting-blunt
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -15,9 +15,9 @@ class: ["Pistol"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Daemon Hunter | 68 | Pistol | 30m | S/2/– | 1d10 R | 0 | 5 | Full | Shocking | 1.5 kg | 350 | Common |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Daemon Hunter | 68 | official | Pistol | 30m | S/2/– | 1d10 R | 0 | 5 | Full | Shocking | 1.5 kg | 350 | Common |
 
 ## Description
 

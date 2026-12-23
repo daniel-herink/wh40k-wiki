@@ -3,7 +3,7 @@ title: "Carnodon"
 slug: carnodon
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -15,9 +15,9 @@ class: ["Pistol"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 122 | Pistol | 35m | S/3/– | 1d10+4 I | 2 | 6 | Full | Accurate | 2.5 kg | 200 | Scarce |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 122 | official | Pistol | 35m | S/3/– | 1d10+4 I | 2 | 6 | Full | Accurate | 2.5 kg | 200 | Scarce |
 
 ## Description
 

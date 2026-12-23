@@ -3,7 +3,7 @@ title: "Xenos Hides"
 slug: xenos-hides
 type: armour
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1, bc]
 tags: [armour, line-dh1, line-bc]
 sources:
@@ -16,10 +16,10 @@ aliases: ["Xeno Hides"]
 
 ## Stats by game line
 
-| Source | Page | Locations | AP | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|
-| DH1 Core Rulebook (as “Xeno Hides”) | 146 | Body | 6 | 22 kg | 5,000 | Very Rare |
-| BC Core Rulebook | 175 | Arms, Body | 6 | 9.5 kg | — | Rare |
+| Source | Page | Authority | Locations | AP | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|
+| DH1 Core Rulebook (as “Xeno Hides”) | 146 | official | Body | 6 | 22 kg | 5,000 | Very Rare |
+| BC Core Rulebook | 175 | official | Arms, Body | 6 | 9.5 kg | — | Rare |
 
 ## Description
 

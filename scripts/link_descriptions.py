@@ -514,7 +514,7 @@ def trim_trailer(text: str) -> str:
     # A caption can land mid-sentence ("the name given Table 5-8: Melee Weapons"), so it is cut wherever it appears,
     # except a cross-reference: "roll on Table 5–3: Hallucinogen Effects from page 146" / "(see Table 6-2: ...)"
     # (DH2 Enemies Within p45 Psychotroke Grenade was truncated at "roll on").
-    text = re.sub(r"(?<!\bon)(?<!\bsee)(?<!\bin)(?<!\bfrom)(?<!\(see)\s+\bTable \d+\s*[–—-]\s*\d+\s*:.*$", "",
+    text = re.sub(r"(?<!\bon)(?<!\bsee)(?<!\bin)(?<!\bfrom)(?<!\(see)(?<!\bboth)(?<!\beither)\s+\bTable \d+\s*[–—-]\s*\d+\s*:.*$", "",
                   " " + text).strip()
     text = re.sub(r"\s*\b\d{0,3}\s*Chapter [IVXL]+\s*:\s*\w+\s*\d{0,3}\s*$", "", text)
     text = re.sub(r"(?<=[.!?”])\s+\d{2,3}$", "", text.strip())   # the page number printed below the column
@@ -562,7 +562,7 @@ def text_between(md: Path, page: int, start: str, end: str) -> str:
     without a label ("Another sign of the Enoulians") is part of the text and is kept."""
     t = " ".join(page_text(md, page).split())
     i = t.find(start)
-    j = t.find(end, i + 1) if i >= 0 else -1
+    j = (t.find(end, i + 1) if end else len(t)) if i >= 0 else -1       # "" = to the end of the page
     if j <= 0:
         return ""
     return (t[i:j].split(": ", 1)[1] if ": " in start else t[i:j]).strip()

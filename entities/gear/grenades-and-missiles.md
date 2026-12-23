@@ -3,7 +3,7 @@ title: "Grenades, Missiles and Explosives"
 slug: gear/grenades-and-missiles
 type: gear-category
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [gear, grenades-and-missiles] 
 sources:
@@ -26,6 +26,7 @@ sources:
   - "ow/ow-core-rulebook"
   - "ow/ow-hammer-of-the-emperor"
   - "rt/rt-corerulebook"
+  - "rt/rt-eldar-character-guide"
   - "rt/rt-faithandcoin"
   - "rt/rt-hostileacquisitions"
   - "rt/rt-intothestorm"
@@ -146,9 +147,9 @@ sources:
 
 ## Abyssal Charge
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| DH2 Enemies Beyond | 42 | Thrown | SBx3 | 1d10+4 X | 4 | Blast (3), Crippling (2), Tainted | 0.5 kg | Extremely Rare |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| DH2 Enemies Beyond | 42 | official | Thrown | SBx3 | 1d10+4 X | 4 | Blast (3), Crippling (2), Tainted | 0.5 kg | Extremely Rare |
 
 ### Description
 
@@ -158,9 +159,9 @@ _Source: DH2 Enemies Beyond, p. 41_
 
 ## Aetherflare
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| RT hostileacquisitions | 53 | Thrown | SBx3 | 1d10+6 E | 0 | Blast (4) | 1 kg | Near-Unique |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| RT hostileacquisitions | 53 | official | Thrown | SBx3 | 1d10+6 E | 0 | Blast (4) | 1 kg | Near-Unique |
 
 ### Description
 
@@ -170,9 +171,9 @@ _Source: RT hostileacquisitions, p. 53 (described under “Stryxis Aetherflare�
 
 ## Airburst Torpedo
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Lost Dataslate (The Lathe Worlds Companion) | 9 | — | — | 1d10+2 X | 0 | Blast (8), Tearing, † | 3 kg | 200 | Rare |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 The Lost Dataslate (The Lathe Worlds Companion) | 9 | official | — | — | 1d10+2 X | 0 | Blast (8), Tearing, † | 3 kg | 200 | Rare |
 
 ### Description
 
@@ -190,10 +191,10 @@ _Source: DH1 The Lost Dataslate (The Lathe Worlds Companion), p. 10_
 
 ## Anti-Plant Grenade
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| RT Core Rulebook (as “Anti-Plant”) | 128 | Thrown | SBx3 | 3d10 E† | 0 | Blast (3) | 0.5 kg | Very Rare |
-| OW Core Rulebook | 184 | Thrown | SBx3 | 3d10 E† | 0 | Blast (3) | 0.5 kg | Scarce |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| RT Core Rulebook (as “Anti-Plant”) | 128 | official | Thrown | SBx3 | 3d10 E† | 0 | Blast (3) | 0.5 kg | Very Rare |
+| OW Core Rulebook | 184 | official | Thrown | SBx3 | 3d10 E† | 0 | Blast (3) | 0.5 kg | Scarce |
 
 ### Description
 
@@ -210,9 +211,9 @@ Same text in: OW Core Rulebook p. 183.
 
 ## Anti-Plant Round
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| OW Core Rulebook | 184 | — | — | 3d10 E† | 0 | Blast (5) | 1 kg | Rare |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| OW Core Rulebook | 184 | official | — | — | 3d10 E† | 0 | Blast (5) | 1 kg | Rare |
 
 ### Description
 
@@ -230,9 +231,9 @@ _Source: OW Core Rulebook, p. 183 (described under “Anti-plant”)_
 
 ## Astartes Anti-Plant Grenade
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Req | Renown |
-|---|---|---|---|---|---|---|---|---|---|
-| DW ritesofbattle | 148 | Thrown | SBx3 | 3d10 E* | 0 | Blast (3) | 0.5 kg | 18 | — |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|
+| DW ritesofbattle | 148 | official | Thrown | SBx3 | 3d10 E* | 0 | Blast (3) | 0.5 kg | 18 | — |
 
 ### Description
 
@@ -246,9 +247,9 @@ _Source: DW ritesofbattle, p. 137 (described under “Astartes Anti-plant Grenad
 
 ## Astartes Anti-Plant Missile
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Req | Renown |
-|---|---|---|---|---|---|---|---|---|---|
-| DW ritesofbattle | 148 | — | — | 5d10 E* | 0 | Blast (5) | 1 kg | 25 | — |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|
+| DW ritesofbattle | 148 | official | — | — | 5d10 E* | 0 | Blast (5) | 1 kg | 25 | — |
 
 ### Description
 
@@ -262,9 +263,9 @@ _Source: DW ritesofbattle, p. 137 (described under “Astartes Anti-plant Grenad
 
 ## Astartes Blind Grenade
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Req | Renown |
-|---|---|---|---|---|---|---|---|---|---|
-| DW Core Rulebook | 151 | Thrown | SBx3 | – | 0 | Smoke | 0.8 kg | 10 | – |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|
+| DW Core Rulebook | 151 | official | Thrown | SBx3 | – | 0 | Smoke | 0.8 kg | 10 | – |
 
 ### Description
 
@@ -274,11 +275,11 @@ _Source: DW Core Rulebook, p. 151_
 
 ## Astartes Frag Grenade
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability | Req | Renown |
-|---|---|---|---|---|---|---|---|---|---|---|
-| DW Core Rulebook | 151 | Thrown | SBx3 | 2d10 X | 0 | Blast (5) | 0.8 kg | — | 1† | – |
-| DW finalsanction (as “Frag Grenade”) | 20 | — | SB x 3 | 2d10 | 0 | Blast (5) | — | — | — | — |
-| BC Core Rulebook (as “Legion Frag Grenade”) | 160 | Thrown | SBx3 | 2d10+2 X | 0 | Blast (4) | .7 kg | Scarce | — | — |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| DW Core Rulebook | 151 | official | Thrown | SBx3 | 2d10 X | 0 | Blast (5) | 0.8 kg | — | 1† | – |
+| DW finalsanction (as “Frag Grenade”) | 20 | official | — | SB x 3 | 2d10 | 0 | Blast (5) | — | — | — | — |
+| BC Core Rulebook (as “Legion Frag Grenade”) | 160 | official | Thrown | SBx3 | 2d10+2 X | 0 | Blast (4) | .7 kg | Scarce | — | — |
 
 ### Description
 
@@ -306,9 +307,9 @@ _Source: BC Core Rulebook, p. 160_
 
 ## Astartes Frag Missile
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Req | Renown |
-|---|---|---|---|---|---|---|---|---|---|
-| DW Core Rulebook | 151 | – | – | 2d10 X | 4 | Blast (8), Devastating (1) | 2 kg | 5† | – |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|
+| DW Core Rulebook | 151 | official | – | – | 2d10 X | 4 | Blast (8), Devastating (1) | 2 kg | 5† | – |
 
 ### Description
 
@@ -322,9 +323,9 @@ _Source: DW Core Rulebook, p. 151 (described under “Astartes Frag Grenades and
 
 ## Astartes Incendiary Grenade
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Req | Renown |
-|---|---|---|---|---|---|---|---|---|---|
-| DW Core Rulebook | 151 | Thrown | SBx3 | 1d10+4 E | 0 | Blast (3) | 1 kg | 15 | – |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|
+| DW Core Rulebook | 151 | official | Thrown | SBx3 | 1d10+4 E | 0 | Blast (3) | 1 kg | 15 | – |
 
 ### Description
 
@@ -334,9 +335,9 @@ _Source: DW Core Rulebook, p. 151 (described under “Astartes Incendiary Grenad
 
 ## Astartes Incendiary Missile
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Req | Renown |
-|---|---|---|---|---|---|---|---|---|---|
-| DW Core Rulebook | 151 | – | – | 1d10+3 E | 0 | Blast (5) | 2 kg | 15 | – |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|
+| DW Core Rulebook | 151 | official | – | – | 1d10+3 E | 0 | Blast (5) | 2 kg | 15 | – |
 
 ### Description
 
@@ -346,11 +347,11 @@ _Source: DW Core Rulebook, p. 151 (described under “Astartes Incendiary Grenad
 
 ## Astartes Krak Grenade
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability | Req | Renown |
-|---|---|---|---|---|---|---|---|---|---|---|
-| DW Core Rulebook | 151 | Thrown | SBx3 | 3d10+4 X | 6 | – | 0.8 kg | — | 1† | – |
-| DW finalsanction (as “Krak Grenade”) | 20 | — | SB x 3 | 3d10+4 | 6 | — | — | — | — | — |
-| BC Core Rulebook (as “Legion Krak Grenade”) | 160 | Thrown | SBx3 | 2d10+8 X | 6 | — | .7 kg | Rare | — | — |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| DW Core Rulebook | 151 | official | Thrown | SBx3 | 3d10+4 X | 6 | – | 0.8 kg | — | 1† | – |
+| DW finalsanction (as “Krak Grenade”) | 20 | official | — | SB x 3 | 3d10+4 | 6 | — | — | — | — | — |
+| BC Core Rulebook (as “Legion Krak Grenade”) | 160 | official | Thrown | SBx3 | 2d10+8 X | 6 | — | .7 kg | Rare | — | — |
 
 ### Description
 
@@ -378,9 +379,9 @@ _Source: BC Core Rulebook, p. 161_
 
 ## Astartes Krak Missile
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Req | Renown |
-|---|---|---|---|---|---|---|---|---|---|
-| DW Core Rulebook | 151 | – | – | 4d10+6 X | 10 | Blast (1) | 2 kg | 5† | – |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|
+| DW Core Rulebook | 151 | official | – | – | 4d10+6 X | 10 | Blast (1) | 2 kg | 5† | – |
 
 ### Description
 
@@ -394,9 +395,9 @@ _Source: DW Core Rulebook, p. 151 (described under “Astartes Krak Grenades and
 
 ## Astartes Nova Grenade
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Req | Renown |
-|---|---|---|---|---|---|---|---|---|---|
-| DW Core Rulebook | 151 | Thrown | SBx3 | 1d10 E | 0 | Blast (3) | 0.8 kg | 15 | – |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|
+| DW Core Rulebook | 151 | official | Thrown | SBx3 | 1d10 E | 0 | Blast (3) | 0.8 kg | 15 | – |
 
 ### Description
 
@@ -406,9 +407,9 @@ _Source: DW Core Rulebook, p. 152_
 
 ## Astartes Plasma Grenade
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Req | Renown |
-|---|---|---|---|---|---|---|---|---|---|
-| DW Core Rulebook | 151 | Thrown | SBx3 | 1d10+12 E | 8 | Blast (1), Special, Volatile | 2 kg | 20 | Distinguished |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|
+| DW Core Rulebook | 151 | official | Thrown | SBx3 | 1d10+12 E | 8 | Blast (1), Special, Volatile | 2 kg | 20 | Distinguished |
 
 ### Description
 
@@ -418,9 +419,9 @@ _Source: DW Core Rulebook, p. 152_
 
 ## Astartes Plasma Missile
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Req | Renown |
-|---|---|---|---|---|---|---|---|---|---|
-| DW Core Rulebook | 151 | – | – | 2d10+12 E | 12 | Blast (3), Special, Volatile | 3 kg | 25 | Distinguished |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|
+| DW Core Rulebook | 151 | official | – | – | 2d10+12 E | 12 | Blast (3), Special, Volatile | 3 kg | 25 | Distinguished |
 
 ### Description
 
@@ -430,9 +431,9 @@ _Source: DW Core Rulebook, p. 152_
 
 ## Astartes Stasis Grenade
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Req | Renown |
-|---|---|---|---|---|---|---|---|---|---|
-| DW Core Rulebook | 151 | Thrown | SBx3 | – | 0 | – | 1 kg | N/A | N/A |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|
+| DW Core Rulebook | 151 | official | Thrown | SBx3 | – | 0 | – | 1 kg | N/A | N/A |
 
 ### Description
 
@@ -442,9 +443,9 @@ _Source: DW Core Rulebook, p. 152_
 
 ## Astartes Stun Grenade
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Req | Renown |
-|---|---|---|---|---|---|---|---|---|---|
-| DW Core Rulebook | 151 | Thrown | SBx3 | – | 0 | Blast (5) | 0.8 kg | 10 | – |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|
+| DW Core Rulebook | 151 | official | Thrown | SBx3 | – | 0 | Blast (5) | 0.8 kg | 10 | – |
 
 ### Description
 
@@ -454,10 +455,10 @@ _Source: DW Core Rulebook, p. 152_
 
 ## Blight Grenade
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| DW markofthexenos (as “Blight Grenades”) | 127 | Thrown | SBx3 | 3d10+5 I | 0 | Blast (), Devastating (3), Toxic† | — | — |
-| BC Core Rulebook | 160 | Thrown | SBx3 | 2d10 E | 0 | Toxic (2), Blast (6) | .5 kg | Scarce |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| DW markofthexenos (as “Blight Grenades”) | 127 | official | Thrown | SBx3 | 3d10+5 I | 0 | Blast (), Devastating (3), Toxic† | — | — |
+| BC Core Rulebook | 160 | official | Thrown | SBx3 | 2d10 E | 0 | Toxic (2), Blast (6) | .5 kg | Scarce |
 
 ### Description
 
@@ -473,12 +474,12 @@ _Source: BC Core Rulebook, p. 160_
 
 ## Blind Grenade
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|
-| DH1 Core Rulebook (as “Blind”) | 132 | Thrown | SB×3 | — | 0 | Smoke | 0.5 kg | 25 | Scarce |
-| RT Core Rulebook (as “Blind”) | 128 | Thrown | SBx3 | — | 0 | Smoke | 0.5 kg | — | Rare |
-| OW Core Rulebook | 184 | Thrown | SBx3 | 2d10 E | 0 | Smoke (3) | 0.5 kg | — | Scarce |
-| DH2 Core Rulebook | 158 | Thrown | SBx3 | — | 0 | Smoke (2) | 0.5 kg | — | Scarce |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Core Rulebook (as “Blind”) | 132 | official | Thrown | SB×3 | — | 0 | Smoke | 0.5 kg | 25 | Scarce |
+| RT Core Rulebook (as “Blind”) | 128 | official | Thrown | SBx3 | — | 0 | Smoke | 0.5 kg | — | Rare |
+| OW Core Rulebook | 184 | official | Thrown | SBx3 | 2d10 E | 0 | Smoke (3) | 0.5 kg | — | Scarce |
+| DH2 Core Rulebook | 158 | official | Thrown | SBx3 | — | 0 | Smoke (2) | 0.5 kg | — | Scarce |
 
 ### Description
 
@@ -510,9 +511,9 @@ _Source: DH2 Core Rulebook, p. 158_
 
 ## Blind Round
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| OW Core Rulebook | 184 | — | — | 2d10 E | 0 | Smoke (6) | 1 kg | Rare |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| OW Core Rulebook | 184 | official | — | — | 2d10 E | 0 | Smoke (6) | 1 kg | Rare |
 
 ### Description
 
@@ -526,9 +527,9 @@ _Source: OW Core Rulebook, p. 183 (described under “Blind”)_
 
 ## Bloodfire
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| RT intothestorm | 118 | Thrown | SBx3 | Special | 0 | — | 0.5 kg | Rare |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| RT intothestorm | 118 | official | Thrown | SBx3 | Special | 0 | — | 0.5 kg | Rare |
 
 ### Description
 
@@ -538,9 +539,9 @@ _Source: RT intothestorm, p. 117_
 
 ## Bomb Squig
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| RT intothestorm | 144 | Thrown | 3d10m | 4d10+5 | 0 | Accurate, Blast (1d5) | 5 kg | Extremely Rare/Rare |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| RT intothestorm | 144 | official | Thrown | 3d10m | 4d10+5 | 0 | Accurate, Blast (1d5) | 5 kg | Extremely Rare/Rare |
 
 ### Description
 
@@ -550,9 +551,9 @@ _Source: RT intothestorm, p. 144_
 
 ## Buzza Bomb
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| BC Tome of Blood | 84 | Thrown | SBx3 | 1d10+5 R | 0 | Blast (4), Crippling (1), Devastating (1), Living Weapon††, Primitive (7) | 1 kg | Scarce |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| BC Tome of Blood | 84 | official | Thrown | SBx3 | 1d10+5 R | 0 | Blast (4), Crippling (1), Devastating (1), Living Weapon††, Primitive (7) | 1 kg | Scarce |
 
 ### Description
 
@@ -566,9 +567,9 @@ _Source: BC Tome of Blood, p. 82_
 
 ## Cataclysmus Device
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Lost Dataslate (The Lathe Worlds Companion) | 9 | Thrown | SBx3 | 4d10+20 X | 12 | Blast (12), † | 1 kg | 1000 | Near Unqiue |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 The Lost Dataslate (The Lathe Worlds Companion) | 9 | official | Thrown | SBx3 | 4d10+20 X | 12 | Blast (12), † | 1 kg | 1000 | Near Unqiue |
 
 ### Description
 
@@ -582,9 +583,9 @@ _Source: DH1 The Lost Dataslate (The Lathe Worlds Companion), p. 10_
 
 ## Choke
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| RT intothestorm | 118 | Thrown | SBx3 | Special | 0 | — | 0.5 kg | Rare |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| RT intothestorm | 118 | official | Thrown | SBx3 | Special | 0 | — | 0.5 kg | Rare |
 
 ### Description
 
@@ -594,9 +595,9 @@ _Source: RT intothestorm, p. 117_
 
 ## Choke Grenade
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| DH2 Core Rulebook | 158 | Thrown | SBx3 | Special | 0 | Blast (3) | 0.5 kg | Scarce |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| DH2 Core Rulebook | 158 | official | Thrown | SBx3 | Special | 0 | Blast (3) | 0.5 kg | Scarce |
 
 ### Description
 
@@ -606,9 +607,9 @@ _Source: DH2 Core Rulebook, p. 158 (described under “Choke”)_
 
 ## Concussion Grenade
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Req | Renown |
-|---|---|---|---|---|---|---|---|---|---|
-| DW ritesofbattle | 148 | Thrown | SBx3 | 4d10 I | 3 | Concussive, Blast (3) | 0.5 kg | 18 | — |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|
+| DW ritesofbattle | 148 | official | Thrown | SBx3 | 4d10 I | 3 | Concussive, Blast (3) | 0.5 kg | 18 | — |
 
 ### Description
 
@@ -618,9 +619,9 @@ _Source: DW ritesofbattle, p. 137 (described under “Concussion Grenades & Miss
 
 ## Concussion Missile
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Req | Renown |
-|---|---|---|---|---|---|---|---|---|---|
-| DW ritesofbattle | 148 | — | — | 6d10 I | 5 | Concussive, Blast (5) | 1 kg | 20 | — |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|
+| DW ritesofbattle | 148 | official | — | — | 6d10 I | 5 | Concussive, Blast (5) | 1 kg | 20 | — |
 
 ### Description
 
@@ -630,9 +631,9 @@ _Source: DW ritesofbattle, p. 137 (described under “Concussion Grenades & Miss
 
 ## Cryo Grenade
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Req | Renown |
-|---|---|---|---|---|---|---|---|---|---|
-| DW ritesofbattle | 148 | Thrown | SBx3 | Special | 3 | Blast (3) | 0.5 kg | 18 | — |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|
+| DW ritesofbattle | 148 | official | Thrown | SBx3 | Special | 3 | Blast (3) | 0.5 kg | 18 | — |
 
 ### Description
 
@@ -642,9 +643,9 @@ _Source: DW ritesofbattle, p. 137_
 
 ## Cyclonic Missile
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| RT faithandcoin | 87 | — | — | 5d10+10 X | 1 | Blast (15) | 1 kg | Near Unique |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| RT faithandcoin | 87 | official | — | — | 5d10+10 X | 1 | Blast (15) | 1 kg | Near Unique |
 
 ### Description
 
@@ -658,10 +659,10 @@ _Source: RT faithandcoin, p. 87_
 
 ## Det-cord, Det-tape
 
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook (as “Det-Cord and Tape”) | 179 | 1 kg | 20 | Common |
-| RT intothestorm | 139 | 1 kg | — | Common |
+| Source | Page | Authority | Wt | Cost | Availability |
+|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook (as “Det-Cord and Tape”) | 179 | official | 1 kg | 20 | Common |
+| RT intothestorm | 139 | official | 1 kg | — | Common |
 
 ### Description
 
@@ -677,16 +678,19 @@ _Source: RT intothestorm, p. 136_
 
 ## Eldar Plasma Grenade
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| RT The Soul Reaver | 110 | Thrown | SBx3 | 1d10+6 E | 4 | Blast (4), Shocking | 0.5 kg | Common |
-| DH2 Enemies Without | 48 | Thrown | SBx3 | 1d10+8 E | 8 | Blast (4), Shocking | 0.5 kg | Very Rare |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| RT The Soul Reaver | 110 | official | Thrown | SBx3 | 1d10+6 E | 4 | Blast (4), Shocking | 0.5 kg | Common |
+| DH2 Enemies Without | 48 | official | Thrown | SBx3 | 1d10+8 E | 8 | Blast (4), Shocking | 0.5 kg | Very Rare |
+| RT Eldar Character Guide | 54 | fan | Thrown | SBx3 | 1d10+6 E | 4 | Blast 4, Shocking | 0.5 kg | Common |
 
 ### Description
 
 The Eldar long ago refined the use of plasma in weaponry, creating devices that are stable and safe to use while still proving effective against the enemy. Their plasma grenades are a case in point— where human-made plasma warheads rely on the unstable and destructive nature of uncontained plasma, Eldar plasma grenades unleash a precise pulse of heat and electromagnetic force that not only burns, but also leaves foes disoriented.
 
 _Source: RT The Soul Reaver, p. 110_
+
+Same text in: RT Eldar Character Guide p. 47 (fan).
 
 #### Dark Heresy (2nd ed.)
 
@@ -696,9 +700,9 @@ _Source: DH2 Enemies Without, p. 47_
 
 ## EMP Grenade
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Req | Renown |
-|---|---|---|---|---|---|---|---|---|---|
-| DW Core Rulebook | 151 | Thrown | SBx3 | – | 0 | Haywire (3) | 0.5 kg | 30 | Respected |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|
+| DW Core Rulebook | 151 | official | Thrown | SBx3 | – | 0 | Haywire (3) | 0.5 kg | 30 | Respected |
 
 ### Description
 
@@ -708,9 +712,9 @@ _Source: DW Core Rulebook, p. 152_
 
 ## EMP Torpedo
 
-| Source | Page | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|
-| DH1 The Lost Dataslate (The Lathe Worlds Companion) | 9 | Haywire (6) | 5 kg | 1150 | Very Rare |
+| Source | Page | Authority | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|
+| DH1 The Lost Dataslate (The Lathe Worlds Companion) | 9 | official | Haywire (6) | 5 kg | 1150 | Very Rare |
 
 ### Description
 
@@ -724,9 +728,10 @@ _Source: DH1 The Lost Dataslate (The Lathe Worlds Companion), p. 10_
 
 ## Filament
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| RT Core Rulebook | 128 | Thrown | SBx3 | 4d10+4 R | 6 | Blast (1), Tearing | 0.5 kg | Extremely Rare |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| RT Core Rulebook | 128 | official | Thrown | SBx3 | 4d10+4 R | 6 | Blast (1), Tearing | 0.5 kg | Extremely Rare |
+| RT Eldar Character Guide (as “Xenofilament Grenade”) | 54 | fan | Thrown | SBx3 | 4d10+4 R | 6 | Blast 1, Tearing | 0.5 kg | Extremely Rare |
 
 ### Description
 
@@ -734,13 +739,19 @@ The exotic filament grenade carries compressed segments of monomolecular wire th
 
 _Source: RT Core Rulebook, p. 127 (described under “Xeno Filament”)_
 
+#### Rogue Trader – Eldar Character Guide (fan)
+
+The exotic filament grenade carries compressed segments of monomolecular wire that expand into a cloud of deadly razor-sharp filaments on detonation, slicing through flesh and bone.
+
+_Source: RT Eldar Character Guide, p. 47 (fan)_
+
 ## Fire Bomb
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 132 | Thrown | SB×3 | 1d10+3 E | 6 | Blast (3) | 0.5 kg | 5 | Plentiful |
-| OW Core Rulebook (as “Fire Bomb Grenade”) | 184 | Thrown | SBx3 | 1d10+3 E | 6 | Blast (3), Flame | 0.5 kg | — | Plentiful |
-| DH2 Core Rulebook | 158 | Thrown | SBx3 | 1d10+2 E | 0 | Blast (2), Flame | 0.5 kg | — | Plentiful |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 132 | official | Thrown | SB×3 | 1d10+3 E | 6 | Blast (3) | 0.5 kg | 5 | Plentiful |
+| OW Core Rulebook (as “Fire Bomb Grenade”) | 184 | official | Thrown | SBx3 | 1d10+3 E | 6 | Blast (3), Flame | 0.5 kg | — | Plentiful |
+| DH2 Core Rulebook | 158 | official | Thrown | SBx3 | 1d10+2 E | 0 | Blast (2), Flame | 0.5 kg | — | Plentiful |
 
 ### Description
 
@@ -768,9 +779,9 @@ _Source: DH2 Core Rulebook, p. 158_
 
 ## Foulswarm Grenade
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| BC Tome of Decay | 45 | Thrown | SBx3 | 2d10 X | 6 | Blast (3), Corrosive, Smoke (6), Toxic (3) | 1.5 kg | Extremely Rare |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| BC Tome of Decay | 45 | official | Thrown | SBx3 | 2d10 X | 6 | Blast (3), Corrosive, Smoke (6), Toxic (3) | 1.5 kg | Extremely Rare |
 
 ### Description
 
@@ -784,13 +795,13 @@ _Source: BC Tome of Decay, p. 45_
 
 ## Frag Grenade
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|
-| DH1 Core Rulebook (as “Frag”) | 132 | Thrown | SB×3 | 2d10 X | 0 | Blast (4) | 0.5 kg | 10 | Common |
-| RT Core Rulebook (as “Frag”) | 128 | Thrown | SBx3 | 2d10 X | 0 | Blast (4) | 0.5 kg | — | Common |
-| BC Core Rulebook | 160 | Thrown | SBx3 | 2d10 X | 0 | Blast (3) | .5 kg | — | Common |
-| OW Core Rulebook | 184 | Thrown | SBx3 | 2d10 X | 0 | Blast (3), Ogryn-Proof | 0.5 kg | — | Common |
-| DH2 Core Rulebook | 158 | Thrown | SBx3 | 2d10 X | 0 | Blast (3) | 0.5 kg | — | Common |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Core Rulebook (as “Frag”) | 132 | official | Thrown | SB×3 | 2d10 X | 0 | Blast (4) | 0.5 kg | 10 | Common |
+| RT Core Rulebook (as “Frag”) | 128 | official | Thrown | SBx3 | 2d10 X | 0 | Blast (4) | 0.5 kg | — | Common |
+| BC Core Rulebook | 160 | official | Thrown | SBx3 | 2d10 X | 0 | Blast (3) | .5 kg | — | Common |
+| OW Core Rulebook | 184 | official | Thrown | SBx3 | 2d10 X | 0 | Blast (3), Ogryn-Proof | 0.5 kg | — | Common |
+| DH2 Core Rulebook | 158 | official | Thrown | SBx3 | 2d10 X | 0 | Blast (3) | 0.5 kg | — | Common |
 
 ### Description
 
@@ -824,13 +835,13 @@ _Source: DH2 Core Rulebook, p. 158_
 
 ## Frag Missile
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 178 | — | — | 2d10 X | 4 | Blast (6) | 0.5 kg | 75 | Average |
-| RT Core Rulebook | 128 | — | — | 2d10 X | 4 | Blast (6) | 1 kg | — | Average |
-| BC Core Rulebook | 160 | — | — | 2d10+2 X | 2 | Blast (5), Devastating (1) | .5 kg | — | Average |
-| OW Core Rulebook | 184 | — | — | 2D10+2 X | 2 | Blast (5), | 0.5 kg | — | Average |
-| DH2 Core Rulebook | 158 | — | — | 2d10+2 X | 2 | Blast (5) | 1 kg | — | Average |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 178 | official | — | — | 2d10 X | 4 | Blast (6) | 0.5 kg | 75 | Average |
+| RT Core Rulebook | 128 | official | — | — | 2d10 X | 4 | Blast (6) | 1 kg | — | Average |
+| BC Core Rulebook | 160 | official | — | — | 2d10+2 X | 2 | Blast (5), Devastating (1) | .5 kg | — | Average |
+| OW Core Rulebook | 184 | official | — | — | 2D10+2 X | 2 | Blast (5), | 0.5 kg | — | Average |
+| DH2 Core Rulebook | 158 | official | — | — | 2d10+2 X | 2 | Blast (5) | 1 kg | — | Average |
 
 ### Description
 
@@ -864,9 +875,9 @@ _Source: DH2 Core Rulebook, p. 158_
 
 ## Frag Round
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| OW Core Rulebook | 184 | — | — | 2d10 X | 3 | Blast (5) | 1 kg | Common |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| OW Core Rulebook | 184 | official | — | — | 2d10 X | 3 | Blast (5) | 1 kg | Common |
 
 ### Description
 
@@ -880,9 +891,9 @@ _Source: OW Core Rulebook, p. 183 (described under “Frag”)_
 
 ## Fyceline
 
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 179 | 1 kg | 70 | Average |
+| Source | Page | Authority | Wt | Cost | Availability |
+|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 179 | official | 1 kg | 70 | Average |
 
 ### Description
 
@@ -892,9 +903,9 @@ _Source: DH1 The Inquisitor's Handbook, p. 179_
 
 ## Geode
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| RT Core Rulebook | 128 | Thrown | SBx3 | 2d10+3 R | 4 | Blast (3) | 0.5 kg | Extremely Rare |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| RT Core Rulebook | 128 | official | Thrown | SBx3 | 2d10+3 R | 4 | Blast (3) | 0.5 kg | Extremely Rare |
 
 ### Description
 
@@ -904,9 +915,9 @@ _Source: RT Core Rulebook, p. 126 (described under “Egerian Geode”)_
 
 ## Graviton Grenade
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| DH2 Enemies Without | 46 | Thrown | SBx3 | 1d10+7 I | 7 | Blast (3), Concussive (3), Graviton | 1 kg | Near Unique |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| DH2 Enemies Without | 46 | official | Thrown | SBx3 | 1d10+7 I | 7 | Blast (3), Concussive (3), Graviton | 1 kg | Near Unique |
 
 ### Description
 
@@ -916,9 +927,9 @@ _Source: DH2 Enemies Without, p. 45_
 
 ## Gunmetal Solid Mark III Frag Grenade
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook (as “Mark III FG”) | 178 | Thrown | SB×3m | 2d10 X | 0 | Blast (5) | 0.8 kg | 10 | Scarce |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook (as “Mark III FG”) | 178 | official | Thrown | SB×3m | 2d10 X | 0 | Blast (5) | 0.8 kg | 10 | Scarce |
 
 ### Description
 
@@ -928,13 +939,13 @@ _Source: DH1 The Inquisitor's Handbook, p. 177 (described under “Gunmetal Soli
 
 ## Hallucinogen Grenade
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|
-| DH1 Core Rulebook (as “Hallucinogen”) | 132 | Thrown | SB×3 | Special | 0 | — | 0.5 kg | 40 | Rare |
-| RT Core Rulebook (as “Hallucinogen”) | 128 | Thrown | SBx3 | — | 0 | — | 0.5 kg | — | Rare |
-| BC Core Rulebook | 160 | Thrown | SBx3 | — | 0 | Hallucinogenic (2), Blast (6) | .5 kg | — | Scarce |
-| OW Core Rulebook | 184 | Thrown | SBx3 | — | 0 | Hallucinogenic (2), Blast (6) | 0.5 kg | — | Scarce |
-| DH2 Core Rulebook | 158 | Thrown | SBx3 | — | 0 | Blast (6), Hallucinogenic (2) | 0.5 kg | — | Scarce |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Core Rulebook (as “Hallucinogen”) | 132 | official | Thrown | SB×3 | Special | 0 | — | 0.5 kg | 40 | Rare |
+| RT Core Rulebook (as “Hallucinogen”) | 128 | official | Thrown | SBx3 | — | 0 | — | 0.5 kg | — | Rare |
+| BC Core Rulebook | 160 | official | Thrown | SBx3 | — | 0 | Hallucinogenic (2), Blast (6) | .5 kg | — | Scarce |
+| OW Core Rulebook | 184 | official | Thrown | SBx3 | — | 0 | Hallucinogenic (2), Blast (6) | 0.5 kg | — | Scarce |
+| DH2 Core Rulebook | 158 | official | Thrown | SBx3 | — | 0 | Blast (6), Hallucinogenic (2) | 0.5 kg | — | Scarce |
 
 ### Description
 
@@ -972,9 +983,9 @@ _Source: DH2 Core Rulebook, p. 158_
 
 ## Haywire
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| RT intothestorm | 118 | Thrown | SBx3 | Special | 1 | Blast (2) | 0.5 kg | Near Unique |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| RT intothestorm | 118 | official | Thrown | SBx3 | Special | 1 | Blast (2) | 0.5 kg | Near Unique |
 
 ### Description
 
@@ -984,11 +995,11 @@ _Source: RT intothestorm, p. 117_
 
 ## Haywire Grenade
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Lathe Worlds | 66 | Thrown | SBx3 | — | 0 | Haywire (3) | 0.5 kg | 200 | Very Rare |
-| BC Core Rulebook | 160 | Thrown | SBx3 | — | 0 | Haywire (3) | .5 kg | — | Rare |
-| DH2 Core Rulebook | 158 | Thrown | SBx3 | — | 0 | Haywire (2) | 0.5 kg | — | Very Rare |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 The Lathe Worlds | 66 | official | Thrown | SBx3 | — | 0 | Haywire (3) | 0.5 kg | 200 | Very Rare |
+| BC Core Rulebook | 160 | official | Thrown | SBx3 | — | 0 | Haywire (3) | .5 kg | — | Rare |
+| DH2 Core Rulebook | 158 | official | Thrown | SBx3 | — | 0 | Haywire (2) | 0.5 kg | — | Very Rare |
 
 ### Description
 
@@ -1010,9 +1021,9 @@ _Source: DH2 Core Rulebook, p. 158_
 
 ## Hopper Mine
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Req | Renown |
-|---|---|---|---|---|---|---|---|---|---|
-| DW ritesofbattle | 148 | Placed Explosive | 2m | 4d10+5 I | 3 | Blast | 2 kg | 5 | — |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|
+| DW ritesofbattle | 148 | official | Placed Explosive | 2m | 4d10+5 I | 3 | Blast | 2 kg | 5 | — |
 
 ### Description
 
@@ -1022,9 +1033,9 @@ _Source: DW ritesofbattle, p. 137 (described under “Leaper Mine”)_
 
 ## Howler
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| RT intothestorm | 118 | Thrown | SBx3 | 3d10 X | 1 | Blast (3), Shocking | 0.5 kg | Scarce |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| RT intothestorm | 118 | official | Thrown | SBx3 | 3d10 X | 1 | Blast (3), Shocking | 0.5 kg | Scarce |
 
 ### Description
 
@@ -1034,9 +1045,9 @@ _Source: RT intothestorm, p. 117 (described under “Howler Grenade”)_
 
 ## Incendiary Torpedo
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Lost Dataslate (The Lathe Worlds Companion) | 9 | — | — | 2d10 E | 0 | Blast (4), † | 3 kg | 300 | Very Rare |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 The Lost Dataslate (The Lathe Worlds Companion) | 9 | official | — | — | 2d10 E | 0 | Blast (4), † | 3 kg | 300 | Very Rare |
 
 ### Description
 
@@ -1054,9 +1065,9 @@ _Source: DH1 The Lost Dataslate (The Lathe Worlds Companion), p. 10_
 
 ## Inferno
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| RT intothestorm | 118 | Thrown | SBx3 | 1d10+3 E | 6 | Blast (2), Flame | 0.5 kg | Rare |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| RT intothestorm | 118 | official | Thrown | SBx3 | 1d10+3 E | 6 | Blast (2), Flame | 0.5 kg | Rare |
 
 ### Description
 
@@ -1066,9 +1077,9 @@ _Source: RT intothestorm, p. 117 (described under “Inferno Grenade”)_
 
 ## Inhalation Grenade
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Req | Renown |
-|---|---|---|---|---|---|---|---|---|---|
-| DW ritesofbattle | 148 | Thrown | SBx3 | ** | 0 | Blast (5) | 2 kg | — | — |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|
+| DW ritesofbattle | 148 | official | Thrown | SBx3 | ** | 0 | Blast (5) | 2 kg | — | — |
 
 ### Description
 
@@ -1082,9 +1093,9 @@ _Source: DW ritesofbattle, p. 137_
 
 ## Iron-Eater Grenade
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| OW Hammer of The Emperor | 116 | Thrown | SBx3 | 2d10 E | 5 | Blast (2), Corrosive | 0.5 kg | Very Rare |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| OW Hammer of The Emperor | 116 | official | Thrown | SBx3 | 2d10 E | 5 | Blast (2), Corrosive | 0.5 kg | Very Rare |
 
 ### Description
 
@@ -1094,9 +1105,9 @@ _Source: OW Hammer of The Emperor, p. 116_
 
 ## Kinetic
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| RT intothestorm | 118 | Thrown | SBx3 | Special | 0 | Blast (2) | 0.5 kg | Extremely Rare |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| RT intothestorm | 118 | official | Thrown | SBx3 | Special | 0 | Blast (2) | 0.5 kg | Extremely Rare |
 
 ### Description
 
@@ -1106,13 +1117,13 @@ _Source: RT intothestorm, p. 117 (described under “Kinetic Grenade”)_
 
 ## Krak Grenade
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|
-| DH1 Core Rulebook (as “Krak”) | 132 | Thrown | SB×3 | 2d10+4 X | 6 | — | 0.5 kg | 50 | Rare |
-| RT Core Rulebook (as “Krak”) | 128 | Thrown | SBx3 | 2d10+4 X | 6 | — | 0.5 kg | — | Rare |
-| BC Core Rulebook | 160 | Thrown | SBx3 | 2d10+4 X | 6 | Concussive (0) | .5 kg | — | Rare |
-| OW Core Rulebook | 184 | Thrown | SBx3 | 2d10+4 X | 6 | Concussive (0) | 0.5 kg | — | Rare |
-| DH2 Core Rulebook | 158 | Thrown | SBx3 | 2d10+4 X | 6 | Concussive (0) | 0.5 kg | — | Rare |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Core Rulebook (as “Krak”) | 132 | official | Thrown | SB×3 | 2d10+4 X | 6 | — | 0.5 kg | 50 | Rare |
+| RT Core Rulebook (as “Krak”) | 128 | official | Thrown | SBx3 | 2d10+4 X | 6 | — | 0.5 kg | — | Rare |
+| BC Core Rulebook | 160 | official | Thrown | SBx3 | 2d10+4 X | 6 | Concussive (0) | .5 kg | — | Rare |
+| OW Core Rulebook | 184 | official | Thrown | SBx3 | 2d10+4 X | 6 | Concussive (0) | 0.5 kg | — | Rare |
+| DH2 Core Rulebook | 158 | official | Thrown | SBx3 | 2d10+4 X | 6 | Concussive (0) | 0.5 kg | — | Rare |
 
 ### Description
 
@@ -1150,13 +1161,13 @@ _Source: DH2 Core Rulebook, p. 158_
 
 ## Krak Missile
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 178 | — | — | 3d10+10 X | 10 | Blast (1) | 1.5 kg | 150 | Average |
-| RT Core Rulebook | 128 | — | — | 3d10+10 X | 10 | Blast (1) | 1 kg | — | Scarce |
-| BC Core Rulebook | 160 | — | — | 3d10+8 X | 8 | Concussive (3), Proven (2) | .5 kg | — | Scarce |
-| OW Core Rulebook | 184 | — | — | 3d10+8 X | 8 | Concussive (3), Proven (2) | 0.5 kg | — | Scarce |
-| DH2 Core Rulebook | 158 | — | — | 3d10+8 X | 8 | Concussive (3), Proven (2) | 1 kg | — | Scarce |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 178 | official | — | — | 3d10+10 X | 10 | Blast (1) | 1.5 kg | 150 | Average |
+| RT Core Rulebook | 128 | official | — | — | 3d10+10 X | 10 | Blast (1) | 1 kg | — | Scarce |
+| BC Core Rulebook | 160 | official | — | — | 3d10+8 X | 8 | Concussive (3), Proven (2) | .5 kg | — | Scarce |
+| OW Core Rulebook | 184 | official | — | — | 3d10+8 X | 8 | Concussive (3), Proven (2) | 0.5 kg | — | Scarce |
+| DH2 Core Rulebook | 158 | official | — | — | 3d10+8 X | 8 | Concussive (3), Proven (2) | 1 kg | — | Scarce |
 
 ### Description
 
@@ -1190,9 +1201,9 @@ _Source: DH2 Core Rulebook, p. 158_
 
 ## Kyaire Riveblade Grenade
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| DH2 Enemies Without | 53 | Thrown | 3xSB | 1d10+6 R | 10 | Razor Sharp | 1 kg | Very Rare |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| DH2 Enemies Without | 53 | official | Thrown | 3xSB | 1d10+6 R | 10 | Razor Sharp | 1 kg | Very Rare |
 
 ### Description
 
@@ -1202,9 +1213,9 @@ _Source: DH2 Enemies Without, p. 53_
 
 ## Life-Seeker Missile
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| RT faithandcoin | 87 | — | — | 2d10+4 X | 8 | Blast (1) | 1 kg | Very Rare |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| RT faithandcoin | 87 | official | — | — | 2d10+4 X | 8 | Blast (1) | 1 kg | Very Rare |
 
 ### Description
 
@@ -1218,9 +1229,9 @@ _Source: RT faithandcoin, p. 87_
 
 ## Limpet Mine
 
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 179 | 3 kg | 55 | Scarce |
+| Source | Page | Authority | Wt | Cost | Availability |
+|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 179 | official | 3 kg | 55 | Scarce |
 
 ### Description
 
@@ -1230,9 +1241,9 @@ _Source: DH1 The Inquisitor's Handbook, p. 179 (described under “Cressin Patte
 
 ## Maccabian Frag Grenade
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| OW Hammer of The Emperor | 116 | Thrown | SBx3 | 2d10+1 X | 0 | Blast (3), Sanctified | 0.5 kg | Rare |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| OW Hammer of The Emperor | 116 | official | Thrown | SBx3 | 2d10+1 X | 0 | Blast (3), Sanctified | 0.5 kg | Rare |
 
 ### Description
 
@@ -1242,9 +1253,9 @@ _Source: OW Hammer of The Emperor, p. 116_
 
 ## Microgrenade (Frag)
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| RT hostileacquisitions | 53 | Thrown | SBx3 | 2d10 X | 0 | Blast (2) | 0.5 kg | Extremely Rare |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| RT hostileacquisitions | 53 | official | Thrown | SBx3 | 2d10 X | 0 | Blast (2) | 0.5 kg | Extremely Rare |
 
 ### Description
 
@@ -1254,9 +1265,9 @@ _Source: RT hostileacquisitions, p. 52 (from the surrounding text; the book give
 
 ## Microgrenade (Krak)
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| RT hostileacquisitions | 53 | Thrown | SBx3 | 2d10+2 X | 5 | – | 0.5 kg | Extremely Rare |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| RT hostileacquisitions | 53 | official | Thrown | SBx3 | 2d10+2 X | 5 | – | 0.5 kg | Extremely Rare |
 
 ### Description
 
@@ -1266,9 +1277,9 @@ _Source: RT hostileacquisitions, p. 52 (from the surrounding text; the book give
 
 ## Minefield Missile
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| OW Core Rulebook | 184 | — | — | 2d10 X | 1 | Blast (1) | 0.5 kg | Rare |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| OW Core Rulebook | 184 | official | — | — | 2d10 X | 1 | Blast (1) | 0.5 kg | Rare |
 
 ### Description
 
@@ -1278,10 +1289,10 @@ _Source: OW Core Rulebook, p. 184 (described under “Minefield”)_
 
 ## Minefield Round
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| RT intothestorm | 118 | † | † | 2d10 X | 1 | Blast (1) | 2 kg | Rare |
-| OW Core Rulebook | 184 | — | — | 2d10 X | 1 | Blast (1) | 1 kg | Rare |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| RT intothestorm | 118 | official | † | † | 2d10 X | 1 | Blast (1) | 2 kg | Rare |
+| OW Core Rulebook | 184 | official | — | — | 2d10 X | 1 | Blast (1) | 1 kg | Rare |
 
 ### Description
 
@@ -1301,9 +1312,9 @@ Same text in: OW Core Rulebook p. 184.
 
 ## Monoball Grenade
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Req | Renown |
-|---|---|---|---|---|---|---|---|---|---|
-| DW ritesofbattle | 148 | Thrown | SBx3 | 5d10+5 R | 6 | Blast (3), Tearing | 0.5 kg | 50 | Distinguished |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|
+| DW ritesofbattle | 148 | official | Thrown | SBx3 | 5d10+5 R | 6 | Blast (3), Tearing | 0.5 kg | 50 | Distinguished |
 
 ### Description
 
@@ -1313,9 +1324,9 @@ _Source: DW ritesofbattle, p. 138_
 
 ## Nail Bomb
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 122 | Thrown | SB×3m | 1d10+1 X | 0 | Blast (2), Unreliable | 1 kg | 20 | Average |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 122 | official | Thrown | SB×3m | 1d10+1 X | 0 | Blast (2), Unreliable | 1 kg | 20 | Average |
 
 ### Description
 
@@ -1325,14 +1336,14 @@ _Source: DH1 The Inquisitor's Handbook, p. 123 (described under “Nail Bomb”)
 
 ## Photon Flash Grenade
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability | Req | Renown |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Core Rulebook (as “Photon Flash”) | 132 | Thrown | SB×3 | Special | 0 | — | 0.5 kg | 60 | Scarce | — | — |
-| RT Core Rulebook (as “Photon Flash”) | 128 | Thrown | SBx3 | Special | 0 | — | 0.5 kg | — | Rare | — | — |
-| DW Core Rulebook | 151 | Thrown | SBx3 | Special | 0 | – | 0.5 kg | — | — | 5 | – |
-| BC Core Rulebook (as “Photon Flash”) | 160 | Thrown | SBx3 | — | 0 | Blast (10) | .5 kg | — | Rare | — | — |
-| OW Core Rulebook | 184 | Thrown | SBx3 | — | 0 | Blast (10) | 0.5 kg | — | Rare | — | — |
-| DH2 Core Rulebook | 158 | Thrown | SBx3 | — | 0 | Blast (6) | 0.5 kg | — | Rare | — | — |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Core Rulebook (as “Photon Flash”) | 132 | official | Thrown | SB×3 | Special | 0 | — | 0.5 kg | 60 | Scarce | — | — |
+| RT Core Rulebook (as “Photon Flash”) | 128 | official | Thrown | SBx3 | Special | 0 | — | 0.5 kg | — | Rare | — | — |
+| DW Core Rulebook | 151 | official | Thrown | SBx3 | Special | 0 | – | 0.5 kg | — | — | 5 | – |
+| BC Core Rulebook (as “Photon Flash”) | 160 | official | Thrown | SBx3 | — | 0 | Blast (10) | .5 kg | — | Rare | — | — |
+| OW Core Rulebook | 184 | official | Thrown | SBx3 | — | 0 | Blast (10) | 0.5 kg | — | Rare | — | — |
+| DH2 Core Rulebook | 158 | official | Thrown | SBx3 | — | 0 | Blast (6) | 0.5 kg | — | Rare | — | — |
 
 ### Description
 
@@ -1376,9 +1387,9 @@ _Source: DH2 Core Rulebook, p. 159_
 
 ## Photon Flash Round
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| OW Core Rulebook | 184 | — | — | — | 0 | Blast (12) | 1 kg | Rare |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| OW Core Rulebook | 184 | official | — | — | — | 0 | Blast (12) | 1 kg | Rare |
 
 ### Description
 
@@ -1392,11 +1403,11 @@ _Source: OW Core Rulebook, p. 184 (described under “Photon Flash”)_
 
 ## Photon Grenade
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| RT taucharacterguide (as “Tau Photon Grenade”) | 29 | Thrown | SBx3m | – | – | Blast (12) | 0.5 kg | Rare |
-| RT Twilight Crusade (as “Tau Photon Grenade”) | 114 | Thrown | SBx3m | — | — | Blast (12) | 0.5 kg | Rare |
-| DH2 Enemies Without | 51 | Thrown | 3xSB | – | — | Blast (12) | 0.5 kg | Very Rare |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| RT taucharacterguide (as “Tau Photon Grenade”) | 29 | official | Thrown | SBx3m | – | – | Blast (12) | 0.5 kg | Rare |
+| RT Twilight Crusade (as “Tau Photon Grenade”) | 114 | official | Thrown | SBx3m | — | — | Blast (12) | 0.5 kg | Rare |
+| DH2 Enemies Without | 51 | official | Thrown | 3xSB | – | — | Blast (12) | 0.5 kg | Very Rare |
 
 ### Description
 
@@ -1418,9 +1429,9 @@ _Source: DH2 Enemies Without, p. 51_
 
 ## Plasma Grenade
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| RT Core Rulebook (as “Plasma”) | 128 | Thrown | SBx3 | 1d10+6 | 6 | Blast (1) | 4 kg | Very Rare |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| RT Core Rulebook (as “Plasma”) | 128 | official | Thrown | SBx3 | 1d10+6 | 6 | Blast (1) | 4 kg | Very Rare |
 
 ### Description
 
@@ -1434,10 +1445,10 @@ _Source: RT Core Rulebook, p. 127_
 
 ## Psychotroke Grenade
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|
-| DH1 Daemon Hunter (as “Psykotroke Grenades”) | 68 | Thrown | SBx3m | † | † | Blast (3) | 1 kg | 500 | Rare |
-| DH2 Dark Heresy Second Edtiion - Enemies Within | 45 | Thrown | SBx3 | — | — | Blast (3), Hallucinogenic (4) | 1 kg | — | Rare |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Daemon Hunter (as “Psykotroke Grenades”) | 68 | official | Thrown | SBx3m | † | † | Blast (3) | 1 kg | 500 | Rare |
+| DH2 Dark Heresy Second Edtiion - Enemies Within | 45 | official | Thrown | SBx3 | — | — | Blast (3), Hallucinogenic (4) | 1 kg | — | Rare |
 
 ### Description
 
@@ -1453,12 +1464,12 @@ _Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 45_
 
 ## Psyk-Out Grenade
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|
-| DH1 Daemon Hunter | 68 | Thrown | SBx3m | 1d10 X† | 0 | Blast (3) | 1 kg | 5000 | Very Rare |
-| RT faithandcoin | 87 | Thrown | SBx3 | — | 0 | Blast (3), Stun | 0.5 kg | — | Extremely Rare |
-| DH2 Enemies Beyond | 42 | Thrown | SBx3 | 1d10 X | 0 | Blast (3), Smoke (3) | 1 kg | — | Extremely Rare |
-| DH2 Dark Heresy Second Edtiion - Enemies Within | 45 | Thrown | SBx3 | 1d10 X | 0 | Blast (3), Smoke (3) | 1 kg | — | Extremely Rare |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Daemon Hunter | 68 | official | Thrown | SBx3m | 1d10 X† | 0 | Blast (3) | 1 kg | 5000 | Very Rare |
+| RT faithandcoin | 87 | official | Thrown | SBx3 | — | 0 | Blast (3), Stun | 0.5 kg | — | Extremely Rare |
+| DH2 Enemies Beyond | 42 | official | Thrown | SBx3 | 1d10 X | 0 | Blast (3), Smoke (3) | 1 kg | — | Extremely Rare |
+| DH2 Dark Heresy Second Edtiion - Enemies Within | 45 | official | Thrown | SBx3 | 1d10 X | 0 | Blast (3), Smoke (3) | 1 kg | — | Extremely Rare |
 
 ### Description
 
@@ -1490,9 +1501,9 @@ _Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 45_
 
 ## Purity Round
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Lathe Worlds | 66 | — | — | — | — | Haywire (2) | — | 300 | Very Rare |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 The Lathe Worlds | 66 | official | — | — | — | — | Haywire (2) | — | 300 | Very Rare |
 
 ### Description
 
@@ -1502,9 +1513,9 @@ _Source: DH1 The Lathe Worlds, p. 65_
 
 ## Rad
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| RT hostileacquisitions | 53 | Thrown | SBx3 | 1d10 E | 0 | Blast (10) | 1 kg | Extremely Rare |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| RT hostileacquisitions | 53 | official | Thrown | SBx3 | 1d10 E | 0 | Blast (10) | 1 kg | Extremely Rare |
 
 ### Description
 
@@ -1514,12 +1525,12 @@ _Source: RT hostileacquisitions, p. 52_
 
 ## Rad Grenade
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|
-| DH1 Daemon Hunter (as “Rad Grenades”) | 68 | Thrown | SBx3m | 1d10 E | 0 | Blast (2) | 1 kg | 500 | Rare |
-| RT faithandcoin | 87 | Thrown | SBx3 | 2d10 X | 0 | Blast (3), Toxic | 1 kg | — | Rare |
-| BC Tome of Decay | 45 | Thrown | SBx3 | 1d10 E | 0 | Blast (2), Irradiated (2) | 1 kg | — | Very Rare |
-| DH2 Dark Heresy Second Edtiion - Enemies Within | 45 | Thrown | SBx3 | 1d10 E | 0 | Blast (2) | 1 kg | — | Very Rare |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Daemon Hunter (as “Rad Grenades”) | 68 | official | Thrown | SBx3m | 1d10 E | 0 | Blast (2) | 1 kg | 500 | Rare |
+| RT faithandcoin | 87 | official | Thrown | SBx3 | 2d10 X | 0 | Blast (3), Toxic | 1 kg | — | Rare |
+| BC Tome of Decay | 45 | official | Thrown | SBx3 | 1d10 E | 0 | Blast (2), Irradiated (2) | 1 kg | — | Very Rare |
+| DH2 Dark Heresy Second Edtiion - Enemies Within | 45 | official | Thrown | SBx3 | 1d10 E | 0 | Blast (2) | 1 kg | — | Very Rare |
 
 ### Description
 
@@ -1551,9 +1562,9 @@ _Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 45_
 
 ## Rad Missile
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| BC Tome of Decay | 45 | — | — | 1d10+4 E | 2 | Blast (4), Irradiated (4) | 2 kg | Extremely Rare |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| BC Tome of Decay | 45 | official | — | — | 1d10+4 E | 2 | Blast (4), Irradiated (4) | 2 kg | Extremely Rare |
 
 ### Description
 
@@ -1563,9 +1574,9 @@ _Source: BC Tome of Decay, p. 45_
 
 ## Scare
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| RT hostileacquisitions | 53 | Thrown | SBx3 | – | – | – | 1 kg | Scarce |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| RT hostileacquisitions | 53 | official | Thrown | SBx3 | – | – | – | 1 kg | Scarce |
 
 ### Description
 
@@ -1575,9 +1586,9 @@ _Source: RT hostileacquisitions, p. 53_
 
 ## Scatter Missile
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| OW Core Rulebook | 184 | — | — | 2d10 X | 0 | Blast (10) | 0.5 kg | Rare |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| OW Core Rulebook | 184 | official | — | — | 2d10 X | 0 | Blast (10) | 0.5 kg | Rare |
 
 ### Description
 
@@ -1587,10 +1598,10 @@ _Source: OW Core Rulebook, p. 184 (described under “Scatter”)_
 
 ## Scatter Round
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| RT intothestorm | 118 | † | † | 2d10 X | 0 | Blast (4) | 2 kg | Very Rare |
-| OW Core Rulebook | 184 | — | — | 1d10+3 X | 0 | Blast (7) | 1 kg | Very Rare |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| RT intothestorm | 118 | official | † | † | 2d10 X | 0 | Blast (4) | 2 kg | Very Rare |
+| OW Core Rulebook | 184 | official | — | — | 1d10+3 X | 0 | Blast (7) | 1 kg | Very Rare |
 
 ### Description
 
@@ -1610,12 +1621,12 @@ Same text in: OW Core Rulebook p. 184.
 
 ## Smoke Grenade
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| RT Core Rulebook (as “Smoke”) | 128 | Thrown | SBx3 | — | 0 | Smoke†† | 0.5 kg | Common |
-| BC Core Rulebook | 160 | Thrown | SBx3 | — | 0 | Smoke | .5 kg | Common |
-| OW Core Rulebook | 184 | Thrown | SBx3 | — | 0 | Smoke (6)†† | 0.5 kg | Common |
-| DH2 Core Rulebook | 158 | Thrown | SBx3 | — | 0 | Smoke (4) | 0.5 kg | Common |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| RT Core Rulebook (as “Smoke”) | 128 | official | Thrown | SBx3 | — | 0 | Smoke†† | 0.5 kg | Common |
+| BC Core Rulebook | 160 | official | Thrown | SBx3 | — | 0 | Smoke | .5 kg | Common |
+| OW Core Rulebook | 184 | official | Thrown | SBx3 | — | 0 | Smoke (6)†† | 0.5 kg | Common |
+| DH2 Core Rulebook | 158 | official | Thrown | SBx3 | — | 0 | Smoke (4) | 0.5 kg | Common |
 
 ### Description
 
@@ -1643,9 +1654,9 @@ _Source: DH2 Core Rulebook, p. 159_
 
 ## Smoke Round
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| OW Core Rulebook | 184 | — | — | — | 0 | Smoke (9)†† | 1 kg | Scarce |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| OW Core Rulebook | 184 | official | — | — | — | 0 | Smoke (9)†† | 1 kg | Scarce |
 
 ### Description
 
@@ -1663,9 +1674,9 @@ _Source: OW Core Rulebook, p. 184 (described under “Smoke”)_
 
 ## Spore Bomb
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| DH2 Dark Heresy Second Edtiion - Enemies Within | 45 | Thrown | SBx3 | — | — | Blast (5) | 2 kg | Very Rare |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| DH2 Dark Heresy Second Edtiion - Enemies Within | 45 | official | Thrown | SBx3 | — | — | Blast (5) | 2 kg | Very Rare |
 
 ### Description
 
@@ -1675,9 +1686,9 @@ _Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 46_
 
 ## Standard Torpedo
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Lost Dataslate (The Lathe Worlds Companion) | 9 | — | — | 1d10+12 I | 4 | Blast (2), † | 3 kg | 150 | Rare |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 The Lost Dataslate (The Lathe Worlds Companion) | 9 | official | — | — | 1d10+12 I | 4 | Blast (2), † | 3 kg | 150 | Rare |
 
 ### Description
 
@@ -1695,9 +1706,9 @@ _Source: DH1 The Lost Dataslate (The Lathe Worlds Companion), p. 10_
 
 ## Starflare
 
-| Source | Page | Class | Range | Dam | Pen | Wt | Availability |
-|---|---|---|---|---|---|---|---|
-| RT intothestorm | 118 | † | † | — | 0 | 1 kg | Scarce |
+| Source | Page | Authority | Class | Range | Dam | Pen | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|
+| RT intothestorm | 118 | official | † | † | — | 0 | 1 kg | Scarce |
 
 ### Description
 
@@ -1711,9 +1722,9 @@ _Source: RT intothestorm, p. 117 (described under “Starflare Round”)_
 
 ## Starflare Round
 
-| Source | Page | Class | Range | Dam | Pen | Wt | Availability |
-|---|---|---|---|---|---|---|---|
-| OW Core Rulebook | 184 | — | — | — | 0 | 1 kg | Scarce |
+| Source | Page | Authority | Class | Range | Dam | Pen | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|
+| OW Core Rulebook | 184 | official | — | — | — | 0 | 1 kg | Scarce |
 
 ### Description
 
@@ -1727,9 +1738,9 @@ _Source: OW Core Rulebook, p. 185 (described under “Starflare”)_
 
 ## Stasis Grenade
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Lost Dataslate (The Lathe Worlds Companion) | 9 | Thrown | SBx3 | † | † | Indirect, † | 0.5 kg | 8000 | Very Rare |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 The Lost Dataslate (The Lathe Worlds Companion) | 9 | official | Thrown | SBx3 | † | † | Indirect, † | 0.5 kg | 8000 | Very Rare |
 
 ### Description
 
@@ -1743,9 +1754,9 @@ _Source: DH1 The Lost Dataslate (The Lathe Worlds Companion), p. 9 (described un
 
 ## Stasis Mine
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Lost Dataslate (The Lathe Worlds Companion) | 9 | — | — | † | † | Blast (6), † | 20 kg | 19000 | Very Rare |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 The Lost Dataslate (The Lathe Worlds Companion) | 9 | official | — | — | † | † | Blast (6), † | 20 kg | 19000 | Very Rare |
 
 ### Description
 
@@ -1759,9 +1770,9 @@ _Source: DH1 The Lost Dataslate (The Lathe Worlds Companion), p. 9 (described un
 
 ## Stikkbomb
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| RT intothestorm | 144 | Thrown | SBx3 | 2d10+5 X | 2 | Blast (1) | 1 kg | Scarce/Common |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| RT intothestorm | 144 | official | Thrown | SBx3 | 2d10+5 X | 2 | Blast (1) | 1 kg | Scarce/Common |
 
 ### Description
 
@@ -1771,9 +1782,9 @@ _Source: RT intothestorm, p. 144 (described under “Stikkbombz”)_
 
 ## Stinkbomb
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| RT intothestorm | 144 | Thrown | SBx3 | Special | 0 | Smoke | 1.5 kg | Rare/Average |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| RT intothestorm | 144 | official | Thrown | SBx3 | Special | 0 | Smoke | 1.5 kg | Rare/Average |
 
 ### Description
 
@@ -1783,13 +1794,13 @@ _Source: RT intothestorm, p. 144 (described under “Stinkbombz”)_
 
 ## Stun Grenade
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook (as “Stun”) | 178 | Thrown | SB×3m | special | 0 | Blast (3) | 0.2 kg | 40 | Scarce |
-| RT Core Rulebook (as “Stun”) | 128 | Thrown | SBx3 | — | 0 | Blast (3) | 0.2 kg | — | Scarce |
-| BC Core Rulebook | 160 | Thrown | SBx3 | — | 0 | Blast (3), Concussive (2) | .5 kg | — | Common |
-| OW Core Rulebook | 184 | Thrown | SBx3 | — | 0 | Blast (3), Concussive (2) | 0.5 kg | — | Common |
-| DH2 Core Rulebook | 158 | Thrown | SBx3 | — | 0 | Blast (3), Concussive (2) | 0.5 kg | — | Common |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook (as “Stun”) | 178 | official | Thrown | SB×3m | special | 0 | Blast (3) | 0.2 kg | 40 | Scarce |
+| RT Core Rulebook (as “Stun”) | 128 | official | Thrown | SBx3 | — | 0 | Blast (3) | 0.2 kg | — | Scarce |
+| BC Core Rulebook | 160 | official | Thrown | SBx3 | — | 0 | Blast (3), Concussive (2) | .5 kg | — | Common |
+| OW Core Rulebook | 184 | official | Thrown | SBx3 | — | 0 | Blast (3), Concussive (2) | 0.5 kg | — | Common |
+| DH2 Core Rulebook | 158 | official | Thrown | SBx3 | — | 0 | Blast (3), Concussive (2) | 0.5 kg | — | Common |
 
 ### Description
 
@@ -1823,9 +1834,9 @@ _Source: DH2 Core Rulebook, p. 159_
 
 ## Stunner
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| RT intothestorm | 118 | Thrown | SBx3 | Special | 0 | — | 0.5 kg | Rare |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| RT intothestorm | 118 | official | Thrown | SBx3 | Special | 0 | — | 0.5 kg | Rare |
 
 ### Description
 
@@ -1835,9 +1846,9 @@ _Source: RT intothestorm, p. 118_
 
 ## Tanglefoot
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| RT intothestorm | 118 | Thrown | SBx3 | — | 0 | Blast (2) Snare | 0.5 kg | Extremely Rare |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| RT intothestorm | 118 | official | Thrown | SBx3 | — | 0 | Blast (2) Snare | 0.5 kg | Extremely Rare |
 
 ### Description
 
@@ -1847,9 +1858,9 @@ _Source: RT intothestorm, p. 118_
 
 ## Tears of the Emperor
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| DH2 Dark Heresy Second Edtiion - Enemies Within | 45 | Thrown | SBx3 | 1d10 X | 0 | Blast (2), Sanctified | – | Near Unique |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| DH2 Dark Heresy Second Edtiion - Enemies Within | 45 | official | Thrown | SBx3 | 1d10 X | 0 | Blast (2), Sanctified | – | Near Unique |
 
 ### Description
 
@@ -1859,9 +1870,9 @@ _Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 46_
 
 ## Toxin
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| RT intothestorm | 118 | Thrown | SBx3 | Special | 0 | — | 0.5 kg | Rare |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| RT intothestorm | 118 | official | Thrown | SBx3 | Special | 0 | — | 0.5 kg | Rare |
 
 ### Description
 
@@ -1871,9 +1882,9 @@ _Source: RT intothestorm, p. 118_
 
 ## Tube Charge
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| OW Hammer of The Emperor | 116 | Thrown | SBx2 | 3d10 X | 0 | Blast (4) | 1 kg | Scarce |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| OW Hammer of The Emperor | 116 | official | Thrown | SBx2 | 3d10 X | 0 | Blast (4) | 1 kg | Scarce |
 
 ### Description
 
@@ -1883,9 +1894,9 @@ _Source: OW Hammer of The Emperor, p. 116_
 
 ## Virus
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| RT Core Rulebook | 128 | Thrown | SBx3 | 3d10 I | 0 | Toxic††† | 0.5 kg | Extremely Rare |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| RT Core Rulebook | 128 | official | Thrown | SBx3 | 3d10 I | 0 | Toxic††† | 0.5 kg | Extremely Rare |
 
 ### Description
 
@@ -1899,10 +1910,10 @@ _Source: RT Core Rulebook, p. 127_
 
 ## Vortex Grenade
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability | Req | Renown |
-|---|---|---|---|---|---|---|---|---|---|---|
-| RT faithandcoin | 87 | Thrown | SBx3 | — | 0 | Blast (3) | 1.5 kg | Near Unique | — | — |
-| DW Core Rulebook | 151 | Thrown | SBx3 | Special | 0 | – | 1 kg | — | N/A | N/A |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT faithandcoin | 87 | official | Thrown | SBx3 | — | 0 | Blast (3) | 1.5 kg | Near Unique | — | — |
+| DW Core Rulebook | 151 | official | Thrown | SBx3 | Special | 0 | – | 1 kg | — | N/A | N/A |
 
 ### Description
 
@@ -1922,9 +1933,9 @@ _Source: DW Core Rulebook, p. 153_
 
 ## Web
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| RT hostileacquisitions | 53 | Thrown | SBx3 | – | – | Blast (4), Snare | 1 kg | Scarce |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| RT hostileacquisitions | 53 | official | Thrown | SBx3 | – | – | Blast (4), Snare | 1 kg | Scarce |
 
 ### Description
 
@@ -1934,10 +1945,10 @@ _Source: RT hostileacquisitions, p. 53_
 
 ## Web Grenade
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| BC Core Rulebook | 160 | Thrown | SBx3 | — | 0 | Snare (2) | .5 kg | Rare |
-| DH2 Core Rulebook | 158 | Thrown | SBx3 | — | 0 | Blast (3), Snare (2) | 0.5 kg | Rare |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| BC Core Rulebook | 160 | official | Thrown | SBx3 | — | 0 | Snare (2) | .5 kg | Rare |
+| DH2 Core Rulebook | 158 | official | Thrown | SBx3 | — | 0 | Blast (3), Snare (2) | 0.5 kg | Rare |
 
 ### Description
 
@@ -1953,9 +1964,9 @@ _Source: DH2 Core Rulebook, p. 159_
 
 ## Web Missile
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| RT hostileacquisitions | 53 | – | – | – | – | Blast (6), Snare | 2 kg | Rare |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| RT hostileacquisitions | 53 | official | – | – | – | – | Blast (6), Snare | 2 kg | Rare |
 
 ### Description
 
@@ -1965,9 +1976,9 @@ _Source: RT hostileacquisitions, p. 53 (described under “Web”)_
 
 ## Whitefire Grenade
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| DH2 Dark Heresy Second Edtiion - Enemies Within | 45 | Thrown | SBx3 | 1d10+4 X | 3 | Blast (3), Corrosive, Flame, Smoke (5), Toxic (2) | 1 kg | Extremely Rare |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| DH2 Dark Heresy Second Edtiion - Enemies Within | 45 | official | Thrown | SBx3 | 1d10+4 X | 3 | Blast (3), Corrosive, Flame, Smoke (5), Toxic (2) | 1 kg | Extremely Rare |
 
 ### Description
 
@@ -1977,9 +1988,9 @@ _Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 46_
 
 ## ‘Sploding Squig
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| RT intothestorm | 144 | Thrown | SBx3 | 2d10 R | 0 | Blast (2) | 1 kg | Extremely Rare/Rare |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| RT intothestorm | 144 | official | Thrown | SBx3 | 2d10 R | 0 | Blast (2) | 1 kg | Extremely Rare/Rare |
 
 ### Description
 
@@ -1989,9 +2000,9 @@ _Source: RT intothestorm, p. 144_
 
 ## “Ironfaith” Incense Grenade
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| DH2 Enemies Beyond | 42 | Thrown | SBx3 | 1d10 X | 0 | Daemonbane, Sanctified, Smoke (3) | 0.5 kg | Rare |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| DH2 Enemies Beyond | 42 | official | Thrown | SBx3 | 1d10 X | 0 | Daemonbane, Sanctified, Smoke (3) | 0.5 kg | Rare |
 
 ### Description
 

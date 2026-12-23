@@ -3,7 +3,7 @@ title: "Shardnet"
 slug: shardnet
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -15,9 +15,9 @@ class: ["Melee/ Thrown"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| RT The Soul Reaver | 113 | Melee/ Thrown | 5m | 2d5 R | 1 | Flexible, Snare, Crippling (1d5), Shocking | 3 kg | Rare |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| RT The Soul Reaver | 113 | official | Melee/ Thrown | 5m | 2d5 R | 1 | Flexible, Snare, Crippling (1d5), Shocking | 3 kg | Rare |
 
 ## Description
 

@@ -3,7 +3,7 @@ title: "Quicksilver Blade"
 slug: quicksilver-blade
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -15,9 +15,9 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Dam | Pen | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|
-| DH1 Daemon Hunter | 71 | Melee | 1d10+2 R | 0 | Balanced | 2 kg | 1000 | Rare |
+| Source | Page | Authority | Class | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| DH1 Daemon Hunter | 71 | official | Melee | 1d10+2 R | 0 | Balanced | 2 kg | 1000 | Rare |
 
 ## Description
 

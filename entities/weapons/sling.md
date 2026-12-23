@@ -3,7 +3,7 @@ title: "Sling"
 slug: sling
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1, rt, ow]
 tags: [weapon, line-dh1, line-rt, line-ow]
 sources:
@@ -17,11 +17,11 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 132 | Basic | 15m | S/–/– | 1d10–2 I | 0 | 1 | Full | Primitive | 0.5 kg | 10 | Plentiful |
-| RT Core Rulebook | 120 | Basic | 15m | S/–/– | 1d10–2 I | 0 | 1 | Full | Primitive | 0.5 kg | — | Plentiful |
-| OW Core Rulebook | 176 | Basic | 15m | S/–/– | 1d10–2 I | 0 | 1 | Full | Primitive (5) | 0.5 kg | — | Plentiful |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 132 | official | Basic | 15m | S/–/– | 1d10–2 I | 0 | 1 | Full | Primitive | 0.5 kg | 10 | Plentiful |
+| RT Core Rulebook | 120 | official | Basic | 15m | S/–/– | 1d10–2 I | 0 | 1 | Full | Primitive | 0.5 kg | — | Plentiful |
+| OW Core Rulebook | 176 | official | Basic | 15m | S/–/– | 1d10–2 I | 0 | 1 | Full | Primitive (5) | 0.5 kg | — | Plentiful |
 
 ## Description
 

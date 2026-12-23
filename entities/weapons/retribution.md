@@ -3,7 +3,7 @@ title: "Retribution"
 slug: retribution
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -15,9 +15,9 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT hostileacquisitions | 50 | Basic | 90m | S/–/– ※ | 1d10+3 E | 0 | 10 | Full | Accurate | 4 kg | Very Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT hostileacquisitions | 50 | official | Basic | 90m | S/–/– ※ | 1d10+3 E | 0 | 10 | Full | Accurate | 4 kg | Very Rare |
 
 _※ RT hostileacquisitions p. 50: RoF printed as “S–/–”, corrected to “S/–/–” (printing error)._
 

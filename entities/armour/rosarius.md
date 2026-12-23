@@ -3,7 +3,7 @@ title: "Rosarius"
 slug: rosarius
 type: armour
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [dh1, ow]
 tags: [armour, line-dh1, line-ow]
 sources:
@@ -15,10 +15,10 @@ sources:
 
 ## Stats by game line
 
-| Source | Page | Locations | AP | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 190 | Head, Arms, Body, Legs | † | 2 kg | 25,000 | Rare |
-| OW Shield of Humanity | 131 | All | – | 0.6 kg | — | Very Rare |
+| Source | Page | Authority | Locations | AP | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 190 | official | Head, Arms, Body, Legs | † | 2 kg | 25,000 | Rare |
+| OW Shield of Humanity | 131 | official | All | – | 0.6 kg | — | Very Rare |
 
 ## Description
 

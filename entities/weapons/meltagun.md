@@ -3,7 +3,7 @@ title: "Meltagun"
 slug: meltagun
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1, rt, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -30,12 +30,12 @@ aliases: ["Meltagun (Mars)", "Meltagun (Mezoa)", "Ultimo", "Voss-pattern Mark II
 
 ## Meltagun
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 131 | Basic | 20m | S/–/– | 2d10+4 E | 12 | 5 | 2 Full | — | 8 kg | 4,000 | Rare |
-| BC Core Rulebook | 155 | Basic | 20m | S/–/– | 2d10+10E | 12 | 5 | 2 Full | Melta | 15 kg | — | Very Rare |
-| OW Core Rulebook | 175 | Basic | 20m | S/–/– | 2d10+10 E | 12 | 5 | Full | Melta | 15 kg | — | Very Rare |
-| DH2 Core Rulebook | 153 | Basic | 20m | S/–/– | 2d10+10 E | 12 | 5 | Full | Melta | 15 kg | — | Very Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 131 | official | Basic | 20m | S/–/– | 2d10+4 E | 12 | 5 | 2 Full | — | 8 kg | 4,000 | Rare |
+| BC Core Rulebook | 155 | official | Basic | 20m | S/–/– | 2d10+10E | 12 | 5 | 2 Full | Melta | 15 kg | — | Very Rare |
+| OW Core Rulebook | 175 | official | Basic | 20m | S/–/– | 2d10+10 E | 12 | 5 | Full | Melta | 15 kg | — | Very Rare |
+| DH2 Core Rulebook | 153 | official | Basic | 20m | S/–/– | 2d10+10 E | 12 | 5 | Full | Melta | 15 kg | — | Very Rare |
 
 ### Description
 
@@ -63,9 +63,9 @@ _Source: DH2 Core Rulebook, p. 156_
 
 ## Meltagun (Mars)
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|
-| RT Core Rulebook | 119 | Basic | 20m | S/–/– | 2d10+8 E | 13 | 5 | 2 Full | 40 kg | Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT Core Rulebook | 119 | official | Basic | 20m | S/–/– | 2d10+8 E | 13 | 5 | 2 Full | 40 kg | Rare |
 
 ### Description
 
@@ -75,9 +75,9 @@ _Source: RT Core Rulebook, p. 123 (described under “Meltagun (Mars- and Mezoa-
 
 ## Meltagun (Mezoa)
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|
-| RT Core Rulebook | 119 | Basic | 20m | S/–/– | 2d10+8 E | 13 | 10 | 3 Full | 46 kg | Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT Core Rulebook | 119 | official | Basic | 20m | S/–/– | 2d10+8 E | 13 | 10 | 3 Full | 46 kg | Rare |
 
 ### Description
 
@@ -85,9 +85,9 @@ Same text as [Meltagun (Mars)](#meltagun-mars).
 
 ## Voss-pattern Mark III Ultimo Meltagun
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook (as “Ultimo”) | 178 | Basic | 40m | S/–/– | 2d10+2 E | 8 | 5 | 2 Full | — | 10 kg | 2,500 | Very Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook (as “Ultimo”) | 178 | official | Basic | 40m | S/–/– | 2d10+2 E | 8 | 5 | 2 Full | — | 10 kg | 2,500 | Very Rare |
 
 ### Description
 

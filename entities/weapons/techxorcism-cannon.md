@@ -3,7 +3,7 @@ title: "Techxorcism Cannon"
 slug: techxorcism-cannon
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [dh1]
 tags: [weapon, line-dh1, no-description]
 sources:
@@ -15,9 +15,9 @@ class: ["Heavy"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Lost Dataslate (The Lathe Worlds Companion) | 8 | Heavy | 120m | S/–/– | 2d10+6 E | 6 | 20 | 2 Full | Blast (4), Haywire (4), Shocking | 40 kg | 5800 | Very Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 The Lost Dataslate (The Lathe Worlds Companion) | 8 | official | Heavy | 120m | S/–/– | 2d10+6 E | 6 | 20 | 2 Full | Blast (4), Haywire (4), Shocking | 40 kg | 5800 | Very Rare |
 
 ## Description
 

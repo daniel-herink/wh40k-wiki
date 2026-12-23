@@ -3,7 +3,7 @@ title: "Kroot Leathers"
 slug: kroot-leathers
 type: armour
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [rt]
 tags: [armour, line-rt]
 sources:
@@ -14,9 +14,9 @@ sources:
 
 ## Stats by game line
 
-| Source | Page | Locations | AP | Wt | Availability |
-|---|---|---|---|---|---|
-| RT intothestorm | 147 | All | 2 | 4 kg | Very Rare/Rare |
+| Source | Page | Authority | Locations | AP | Wt | Availability |
+|---|---|---|---|---|---|---|
+| RT intothestorm | 147 | official | All | 2 | 4 kg | Very Rare/Rare |
 
 ## Description
 

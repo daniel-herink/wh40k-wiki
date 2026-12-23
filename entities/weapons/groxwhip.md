@@ -3,7 +3,7 @@ title: "Groxwhip"
 slug: groxwhip
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [rt, ow]
 tags: [weapon, line-rt, line-ow]
 sources:
@@ -16,10 +16,10 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| RT Core Rulebook | 132 | Melee | 3m | 1d10+3 R | 0 | Flexible, Tearing, Primitive | 4 kg | Scarce |
-| OW Core Rulebook | 186 | Melee | 3m | 1d10+3 R | 0 | Flexible, Tearing, Primitive (6) | 4 kg | Scarce |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| RT Core Rulebook | 132 | official | Melee | 3m | 1d10+3 R | 0 | Flexible, Tearing, Primitive | 4 kg | Scarce |
+| OW Core Rulebook | 186 | official | Melee | 3m | 1d10+3 R | 0 | Flexible, Tearing, Primitive (6) | 4 kg | Scarce |
 
 ## Description
 

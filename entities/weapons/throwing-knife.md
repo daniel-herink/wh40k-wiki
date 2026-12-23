@@ -3,7 +3,7 @@ title: "Throwing Knife"
 slug: throwing-knife
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [ow]
 tags: [weapon, line-ow]
 sources:
@@ -15,9 +15,9 @@ class: ["Thrown"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| OW Hammer of The Emperor | 114 | Thrown | SBx2m | S/2/– | 1d5+3 R | 0 | — | — | Accurate | 0.5 kg | Common |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| OW Hammer of The Emperor | 114 | official | Thrown | SBx2m | S/2/– | 1d5+3 R | 0 | — | — | Accurate | 0.5 kg | Common |
 
 ## Description
 

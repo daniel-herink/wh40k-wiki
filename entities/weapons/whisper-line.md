@@ -3,7 +3,7 @@ title: "Whisper Line"
 slug: whisper-line
 type: weapon
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -15,9 +15,9 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Creatures Anathema | 88 | Melee | 1m | – | 1d10+1 R | 4 | – | – | Flexible, Tearing | .5 kg | 4,500 | Very Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Creatures Anathema | 88 | official | Melee | 1m | – | 1d10+1 R | 4 | – | – | Flexible, Tearing | .5 kg | 4,500 | Very Rare |
 
 ## Description
 

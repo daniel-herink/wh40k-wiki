@@ -3,7 +3,7 @@ title: "Razor Web"
 slug: razor-web
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [bc]
 tags: [weapon, line-bc]
 sources:
@@ -15,9 +15,9 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| BC Core Rulebook | 162 | Basic | 50m | S/–/– | 1d10+2 R | 3 | 6 | 2 Full | Blast (2), Crippling (3), Snare (1) | 12 kg | Extremely Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| BC Core Rulebook | 162 | official | Basic | 50m | S/–/– | 1d10+2 R | 3 | 6 | 2 Full | Blast (2), Crippling (3), Snare (1) | 12 kg | Extremely Rare |
 
 ## Description
 

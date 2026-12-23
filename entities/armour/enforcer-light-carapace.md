@@ -3,7 +3,7 @@ title: "Enforcer Light Carapace"
 slug: enforcer-light-carapace
 type: armour
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1, rt, dh2]
 tags: [armour, line-dh1, line-rt, line-dh2, no-description]
 sources:
@@ -16,11 +16,11 @@ sources:
 
 ## Stats by game line
 
-| Source | Page | Locations | AP | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 146 | Arms, Body, Legs | 5 | 15 kg | 575 | Rare |
-| RT Core Rulebook | 139 | All | 5 | 15 kg | — | Rare |
-| DH2 Core Rulebook | 168 | All | 5 | 15 kg | — | Rare |
+| Source | Page | Authority | Locations | AP | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 146 | official | Arms, Body, Legs | 5 | 15 kg | 575 | Rare |
+| RT Core Rulebook | 139 | official | All | 5 | 15 kg | — | Rare |
+| DH2 Core Rulebook | 168 | official | All | 5 | 15 kg | — | Rare |
 
 ## Description
 

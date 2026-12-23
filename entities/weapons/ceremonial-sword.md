@@ -3,7 +3,7 @@ title: "Ceremonial Sword"
 slug: ceremonial-sword
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -15,9 +15,9 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Dam | Pen | Special | Wt | Req | Renown |
-|---|---|---|---|---|---|---|---|---|
-| DW Core Rulebook | 155 | Melee | 1d10+3 R | 2 | Balanced | 5 kg | 3††† | – |
+| Source | Page | Authority | Class | Dam | Pen | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|
+| DW Core Rulebook | 155 | official | Melee | 1d10+3 R | 2 | Balanced | 5 kg | 3††† | – |
 
 ## Description
 

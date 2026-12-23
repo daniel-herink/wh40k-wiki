@@ -3,7 +3,7 @@ title: "Flak Armour"
 slug: flak-armour
 type: armour
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [armour, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -31,14 +31,14 @@ aliases: ["Flak Cloak", "Flak Coat", "Flak Gauntlets", "Flak Greatcoat", "Flak H
 
 ## Imperial Guard Flak Armour
 
-| Source | Page | Locations | AP | Wt | Cost | Availability | Req | Renown |
-|---|---|---|---|---|---|---|---|---|
-| DH1 Core Rulebook (as “Guard Flak Armour”) | 146 | All | 4 | 11 kg | 300 | Scarce | — | — |
-| RT Core Rulebook (as “Guard Flak Armour”) | 139 | All | 4 | 11 kg | — | Scarce | — | — |
-| DW Core Rulebook (as “Flak Armour”) | 166 | All | 4 | 15 kg | — | — | N/A | – |
-| BC Core Rulebook (as “Guard Flak Armour”) | 175 | All | 4 | 11 kg | — | Scarce | — | — |
-| OW Core Rulebook | 196 | All | 4 | 11 kg | — | Scarce | — | — |
-| DH2 Core Rulebook | 168 | All | 4 | 11 kg | — | Scarce | — | — |
+| Source | Page | Authority | Locations | AP | Wt | Cost | Availability | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|
+| DH1 Core Rulebook (as “Guard Flak Armour”) | 146 | official | All | 4 | 11 kg | 300 | Scarce | — | — |
+| RT Core Rulebook (as “Guard Flak Armour”) | 139 | official | All | 4 | 11 kg | — | Scarce | — | — |
+| DW Core Rulebook (as “Flak Armour”) | 166 | official | All | 4 | 15 kg | — | — | N/A | – |
+| BC Core Rulebook (as “Guard Flak Armour”) | 175 | official | All | 4 | 11 kg | — | Scarce | — | — |
+| OW Core Rulebook | 196 | official | All | 4 | 11 kg | — | Scarce | — | — |
+| DH2 Core Rulebook | 168 | official | All | 4 | 11 kg | — | Scarce | — | — |
 
 ### Description
 
@@ -48,36 +48,36 @@ _Source: DW Core Rulebook, p. 167_
 
 ## Flak Cloak
 
-| Source | Page | Locations | AP | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 146 | Body | 3 | 8 kg | 80 | Scarce |
-| RT Core Rulebook | 139 | Arms, Body, Legs | 3 | 8 kg | — | Scarce |
-| BC Core Rulebook | 175 | Arms, Body, Legs | 3 | 8 kg | — | Scarce |
-| OW Core Rulebook | 196 | Arms, Body, Legs | 3 | 8 kg | — | Scarce |
-| DH2 Core Rulebook | 168 | Arms, Body, Legs | 3 | 8 kg | — | Scarce |
+| Source | Page | Authority | Locations | AP | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 146 | official | Body | 3 | 8 kg | 80 | Scarce |
+| RT Core Rulebook | 139 | official | Arms, Body, Legs | 3 | 8 kg | — | Scarce |
+| BC Core Rulebook | 175 | official | Arms, Body, Legs | 3 | 8 kg | — | Scarce |
+| OW Core Rulebook | 196 | official | Arms, Body, Legs | 3 | 8 kg | — | Scarce |
+| DH2 Core Rulebook | 168 | official | Arms, Body, Legs | 3 | 8 kg | — | Scarce |
 
 ## Flak Coat
 
-| Source | Page | Locations | AP | Wt | Availability |
-|---|---|---|---|---|---|
-| RT Core Rulebook | 139 | Arms, Body, Legs | 3 | 5 kg | Average |
-| OW Core Rulebook | 196 | Arms, Body | 3 | 5 kg | Average |
-| DH2 Core Rulebook | 168 | Arms, Body | 3 | 5 kg | Average |
+| Source | Page | Authority | Locations | AP | Wt | Availability |
+|---|---|---|---|---|---|---|
+| RT Core Rulebook | 139 | official | Arms, Body, Legs | 3 | 5 kg | Average |
+| OW Core Rulebook | 196 | official | Arms, Body | 3 | 5 kg | Average |
+| DH2 Core Rulebook | 168 | official | Arms, Body | 3 | 5 kg | Average |
 
 ## Flak Gauntlets
 
-| Source | Page | Locations | AP | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 146 | Arms | 2 | 1 kg | 50 | Average |
-| BC Core Rulebook | 175 | Arms | 2 | 1 kg | — | Average |
-| OW Core Rulebook | 196 | Arms | 2 | 1 kg | — | Average |
-| DH2 Core Rulebook | 168 | Arms | 2 | 1 kg | — | Average |
+| Source | Page | Authority | Locations | AP | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 146 | official | Arms | 2 | 1 kg | 50 | Average |
+| BC Core Rulebook | 175 | official | Arms | 2 | 1 kg | — | Average |
+| OW Core Rulebook | 196 | official | Arms | 2 | 1 kg | — | Average |
+| DH2 Core Rulebook | 168 | official | Arms | 2 | 1 kg | — | Average |
 
 ## Flak Greatcoat
 
-| Source | Page | Locations | AP | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 182 | Arms, Body | 4 | 9 kg | 150 | Average |
+| Source | Page | Authority | Locations | AP | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 182 | official | Arms, Body | 4 | 9 kg | 150 | Average |
 
 ### Description
 
@@ -87,40 +87,40 @@ _Source: DH1 The Inquisitor's Handbook, p. 182_
 
 ## Flak Helmet
 
-| Source | Page | Locations | AP | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 146 | Head | 2 | 2 kg | 25 | Average |
-| RT Core Rulebook | 139 | Head | 2 | 2 kg | — | Average |
-| BC Core Rulebook | 175 | Head | 2 | 2 kg | — | Average |
-| OW Core Rulebook | 196 | Head | 2 | 2 kg | — | Average |
-| DH2 Core Rulebook | 168 | Head | 2 | 2 kg | — | Average |
+| Source | Page | Authority | Locations | AP | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 146 | official | Head | 2 | 2 kg | 25 | Average |
+| RT Core Rulebook | 139 | official | Head | 2 | 2 kg | — | Average |
+| BC Core Rulebook | 175 | official | Head | 2 | 2 kg | — | Average |
+| OW Core Rulebook | 196 | official | Head | 2 | 2 kg | — | Average |
+| DH2 Core Rulebook | 168 | official | Head | 2 | 2 kg | — | Average |
 
 ## Flak Jacket
 
-| Source | Page | Locations | AP | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 146 | Arms, Body, Legs | 3 | 6 kg | 100 | Average |
-| BC Core Rulebook | 175 | Arms, Body | 3 | 5 kg | — | Average |
+| Source | Page | Authority | Locations | AP | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 146 | official | Arms, Body, Legs | 3 | 6 kg | 100 | Average |
+| BC Core Rulebook | 175 | official | Arms, Body | 3 | 5 kg | — | Average |
 
 ## Flak Vest
 
-| Source | Page | Locations | AP | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 146 | Body | 3 | 5 kg | 50 | Average |
-| BC Core Rulebook | 175 | Body | 3 | 5 kg | — | Average |
-| OW Core Rulebook | 196 | Body | 3 | 5 kg | — | Average |
-| DH2 Core Rulebook | 168 | Body | 3 | 5 kg | — | Average |
+| Source | Page | Authority | Locations | AP | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 146 | official | Body | 3 | 5 kg | 50 | Average |
+| BC Core Rulebook | 175 | official | Body | 3 | 5 kg | — | Average |
+| OW Core Rulebook | 196 | official | Body | 3 | 5 kg | — | Average |
+| DH2 Core Rulebook | 168 | official | Body | 3 | 5 kg | — | Average |
 
 ## Light Flak Cloak
 
-| Source | Page | Locations | AP | Wt | Availability |
-|---|---|---|---|---|---|
-| BC Core Rulebook | 175 | Arms, Body Legs | 2 | 4 kg | Scarce |
-| OW Core Rulebook | 196 | Arms, Body, Legs | 2 | 4 kg | Scarce |
-| DH2 Core Rulebook | 168 | Arms, Body, Legs | 2 | 4 kg | Scarce |
+| Source | Page | Authority | Locations | AP | Wt | Availability |
+|---|---|---|---|---|---|---|
+| BC Core Rulebook | 175 | official | Arms, Body Legs | 2 | 4 kg | Scarce |
+| OW Core Rulebook | 196 | official | Arms, Body, Legs | 2 | 4 kg | Scarce |
+| DH2 Core Rulebook | 168 | official | Arms, Body, Legs | 2 | 4 kg | Scarce |
 
 ## Light Flak Coat
 
-| Source | Page | Locations | AP | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 146 | Arms, Body, Legs | 2 | 4 kg | 80 | Scarce |
+| Source | Page | Authority | Locations | AP | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 146 | official | Arms, Body, Legs | 2 | 4 kg | 80 | Scarce |

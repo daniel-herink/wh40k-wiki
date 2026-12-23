@@ -3,7 +3,7 @@ title: "Percussion Mallet"
 slug: percussion-mallet
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -15,9 +15,9 @@ class: ["Melee, Thrown"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Lathe Worlds | 65 | Melee, Thrown | 6m | 1d10+2† E | 5 | Unwieldy | 4 kg | 3000 | Rare |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 The Lathe Worlds | 65 | official | Melee, Thrown | 6m | 1d10+2† E | 5 | Unwieldy | 4 kg | 3000 | Rare |
 
 ## Description
 

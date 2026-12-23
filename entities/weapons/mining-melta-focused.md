@@ -3,7 +3,7 @@ title: "Mining Melta (Focused)"
 slug: mining-melta-focused
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -15,9 +15,9 @@ class: ["Heavy"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT faithandcoin | 82 | Heavy | 5m | S/–/– | 3d10+8 E | 13 | 6 | 3 Full | Overheats | 36 kg | Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT faithandcoin | 82 | official | Heavy | 5m | S/–/– | 3d10+8 E | 13 | 6 | 3 Full | Overheats | 36 kg | Rare |
 
 ## Description
 

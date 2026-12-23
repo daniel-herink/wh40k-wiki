@@ -3,7 +3,7 @@ title: "Carapace Chestplate"
 slug: carapace-chestplate
 type: armour
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1, rt, bc, ow, dh2]
 tags: [armour, line-dh1, line-rt, line-bc, line-ow, line-dh2, no-description]
 sources:
@@ -19,13 +19,13 @@ aliases: ["Carapace Chest Plate", "Chest Carapace Plate"]
 
 ## Stats by game line
 
-| Source | Page | Locations | AP | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|
-| DH1 Core Rulebook (as “Carapace Chest Plate”) | 146 | Body | 6 | 7 kg | 600 | Rare |
-| RT Core Rulebook | 139 | Body | 6 | 7 kg | — | Rare |
-| BC Core Rulebook (as “Chest Carapace Plate”) | 175 | Body | 6 | 7 kg | — | Rare |
-| OW Core Rulebook | 196 | Body | 6 | 7 kg | — | Rare |
-| DH2 Core Rulebook | 168 | Body | 6 | 7 kg | — | Rare |
+| Source | Page | Authority | Locations | AP | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|
+| DH1 Core Rulebook (as “Carapace Chest Plate”) | 146 | official | Body | 6 | 7 kg | 600 | Rare |
+| RT Core Rulebook | 139 | official | Body | 6 | 7 kg | — | Rare |
+| BC Core Rulebook (as “Chest Carapace Plate”) | 175 | official | Body | 6 | 7 kg | — | Rare |
+| OW Core Rulebook | 196 | official | Body | 6 | 7 kg | — | Rare |
+| DH2 Core Rulebook | 168 | official | Body | 6 | 7 kg | — | Rare |
 
 ## Description
 

@@ -3,7 +3,7 @@ title: "Catalytic Mass Driver"
 slug: catalytic-mass-driver
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1, ow]
 tags: [weapon, line-dh1, line-ow]
 sources:
@@ -16,10 +16,10 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Lathe Worlds | 61 | Basic | 120m | S/–/5 | 1d10 R | 12 | N/A | N/A | — | 7 kg | 600 | Very Rare |
-| OW Shield of Humanity | 127 | Basic | 120m | S/–/5 | 1d10 R | 12 | N/A | N/A | – | 7 kg | — | Extremely Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 The Lathe Worlds | 61 | official | Basic | 120m | S/–/5 | 1d10 R | 12 | N/A | N/A | — | 7 kg | 600 | Very Rare |
+| OW Shield of Humanity | 127 | official | Basic | 120m | S/–/5 | 1d10 R | 12 | N/A | N/A | – | 7 kg | — | Extremely Rare |
 
 ## Description
 

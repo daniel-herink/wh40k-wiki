@@ -3,7 +3,7 @@ title: "Fire Lance"
 slug: fire-lance
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -16,10 +16,10 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|
-| DH1 Heresy Begets Retribution (Ascension and Blood of Martyrs Companion) | 10 | Melee | — | 1d10 R | 0 | Special | 4 kg | 550 | Rare |
-| DH1 Blood of Martyrs | 117 | Melee | — | 1d10 R | 0 | Special | 4 kg | 550 | Rare |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Heresy Begets Retribution (Ascension and Blood of Martyrs Companion) | 10 | official | Melee | — | 1d10 R | 0 | Special | 4 kg | 550 | Rare |
+| DH1 Blood of Martyrs | 117 | official | Melee | — | 1d10 R | 0 | Special | 4 kg | 550 | Rare |
 
 ## Description
 

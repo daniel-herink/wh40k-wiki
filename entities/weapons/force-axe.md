@@ -3,7 +3,7 @@ title: "Force Axe"
 slug: force-axe
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1, rt, ow]
 tags: [weapon, line-dh1, line-rt, line-ow]
 sources:
@@ -17,11 +17,11 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 189 | Melee | — | 1d10+3 R | 2 | Special, Unbalanced | 4.5 kg | 4,000 | Very Rare |
-| RT intothestorm | 127 | Melee | — | 1d10+3 R | 3 | Force, Unbalanced | 8 kg | — | Near Unique |
-| OW Hammer of The Emperor | 118 | Melee | — | 1d10+3 R | 2 | Force, Unbalanced | 6.5 kg | — | Near Unique |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 189 | official | Melee | — | 1d10+3 R | 2 | Special, Unbalanced | 4.5 kg | 4,000 | Very Rare |
+| RT intothestorm | 127 | official | Melee | — | 1d10+3 R | 3 | Force, Unbalanced | 8 kg | — | Near Unique |
+| OW Hammer of The Emperor | 118 | official | Melee | — | 1d10+3 R | 2 | Force, Unbalanced | 6.5 kg | — | Near Unique |
 
 ## Description
 

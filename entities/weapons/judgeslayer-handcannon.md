@@ -3,7 +3,7 @@ title: "“Judgeslayer” Handcannon"
 slug: judgeslayer-handcannon
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -15,9 +15,9 @@ class: ["Pistol"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Book of Judgement | 64 | Pistol | 20m | S/-/- | 1d10+2 I | 6 | 4 | 2 Full | Unreliable, Unstable | 3.5 kg | 100 | Average |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Book of Judgement | 64 | official | Pistol | 20m | S/-/- | 1d10+2 I | 6 | 4 | 2 Full | Unreliable, Unstable | 3.5 kg | 100 | Average |
 
 ## Description
 

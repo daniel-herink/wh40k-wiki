@@ -3,7 +3,7 @@ title: "Astartes Digital Weapons"
 slug: astartes-digital-weapons
 type: weapon
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dw]
 tags: [weapon, line-dw, no-description]
 sources:
@@ -19,9 +19,9 @@ aliases: ["Astartes Digital Flamer", "Astartes Digital Laser", "Astartes Digital
 
 ## Astartes Digital Flamer
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW Core Rulebook | 154 | Pistol | 4m | S/–/– | 2d10+2 E | 3 | 1 | Special | Flame†† | 0.1 kg | 35 | Famed |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DW Core Rulebook | 154 | official | Pistol | 4m | S/–/– | 2d10+2 E | 3 | 1 | Special | Flame†† | 0.1 kg | 35 | Famed |
 
 Equivalent weapon: [Astartes Flamer](astartes-flamer.md).
 
@@ -31,15 +31,15 @@ Equivalent weapon: [Astartes Flamer](astartes-flamer.md).
 
 ## Astartes Digital Laser
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW Core Rulebook | 154 | Pistol | 4m | S/–/– | 1d10+4 E | 7 | 1 | Special | Reliable | 0.1 kg | 35 | Famed |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DW Core Rulebook | 154 | official | Pistol | 4m | S/–/– | 1d10+4 E | 7 | 1 | Special | Reliable | 0.1 kg | 35 | Famed |
 
 ## Astartes Digital Melta
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW Core Rulebook | 154 | Pistol | 4m | S/–/– | 2d10+5 E | 12 | 1 | Special | – | 0.1 kg | 35 | Famed |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DW Core Rulebook | 154 | official | Pistol | 4m | S/–/– | 2d10+5 E | 12 | 1 | Special | – | 0.1 kg | 35 | Famed |
 
 Equivalent weapon: [Astartes Meltagun (Vulkan)](astartes-meltagun-vulkan.md).
 

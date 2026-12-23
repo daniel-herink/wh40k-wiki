@@ -3,7 +3,7 @@ title: "Malleus Psycannon"
 slug: malleus-psycannon
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -15,9 +15,9 @@ class: ["Heavy"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Ascension | 138 | Heavy | 120m | S/–/5 | 2d10+5 X | 5 | 40 | 3 Full | Tearing, Reliable, Sanctified | 20 kg | Extremely Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Ascension | 138 | official | Heavy | 120m | S/–/5 | 2d10+5 X | 5 | 40 | 3 Full | Tearing, Reliable, Sanctified | 20 kg | Extremely Rare |
 
 ## Description
 

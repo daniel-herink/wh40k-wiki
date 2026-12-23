@@ -3,7 +3,7 @@ title: "Deathwatch Relic Blade"
 slug: deathwatch-relic-blade
 type: weapon
 created: 2026-12-21
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -15,9 +15,9 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW Core Rulebook | 168 | Melee | – | – | 2d10+7 E | 9 | – | N/A | Power Field, Special | 25 kg | 50 | Hero |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DW Core Rulebook | 168 | official | Melee | – | – | 2d10+7 E | 9 | – | N/A | Power Field, Special | 25 kg | 50 | Hero |
 
 ## Description
 

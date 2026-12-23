@@ -3,7 +3,7 @@ title: "Crimson Armour"
 slug: crimson-armour
 type: armour
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [dh1, ow]
 tags: [armour, line-dh1, line-ow]
 sources:
@@ -15,10 +15,10 @@ sources:
 
 ## Stats by game line
 
-| Source | Page | Locations | AP | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|
-| DH1 The Lathe Worlds | 65 | All | 6 | 6 kg | 12,500 | Extremely Rare |
-| OW Shield of Humanity | 131 | All | 6 | 6 kg | — | Near Unique |
+| Source | Page | Authority | Locations | AP | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|
+| DH1 The Lathe Worlds | 65 | official | All | 6 | 6 kg | 12,500 | Extremely Rare |
+| OW Shield of Humanity | 131 | official | All | 6 | 6 kg | — | Near Unique |
 
 ## Description
 

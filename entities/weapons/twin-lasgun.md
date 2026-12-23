@@ -3,7 +3,7 @@ title: "Twin Lasgun"
 slug: twin-lasgun
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -15,9 +15,9 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 178 | Basic | 100m | S/2/– | 1d10+4 E | 0 | 18 | Full | Tearing, Unreliable | 7 kg | 220 | Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 178 | official | Basic | 100m | S/2/– | 1d10+4 E | 0 | 18 | Full | Tearing, Unreliable | 7 kg | 220 | Rare |
 
 ## Description
 

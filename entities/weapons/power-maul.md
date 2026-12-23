@@ -3,7 +3,7 @@ title: "Power Maul"
 slug: power-maul
 type: weapon
 created: 2026-12-21
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1, rt, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-ow, line-dh2]
 sources:
@@ -26,14 +26,14 @@ aliases: ["Agni-pattern Power Maul", "Agni-pattern Power Maul (High power)", "Ag
 
 ## Power Maul
 
-| Source | Page | Mode | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|
-| RT Core Rulebook | 132 | High | Melee | — | 1d10+5 E | 4 | Power Field, Shocking | 3.5 kg | Very Rare |
-| RT Core Rulebook | 132 | Low | Melee | — | 1d10+1 E | 2 | Shocking | — | — |
-| OW Core Rulebook | 186 | High | Melee | — | 1d10+5 E | 4 | Power Field, Shocking | 3.5 kg | Very Rare |
-| OW Core Rulebook | 186 | Low | Melee | — | 1d10 +1 E | 2 | Shocking | — | — |
-| DH2 Core Rulebook | 160 | High | Melee | — | 1d10+5 E | 4 | Power Field, Shocking | 3.5 kg | Very Rare |
-| DH2 Core Rulebook | 160 | Low | Melee | — | 1d10+1 E | 2 | Shocking | — | — |
+| Source | Page | Authority | Mode | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| RT Core Rulebook | 132 | official | High | Melee | — | 1d10+5 E | 4 | Power Field, Shocking | 3.5 kg | Very Rare |
+| RT Core Rulebook | 132 | official | Low | Melee | — | 1d10+1 E | 2 | Shocking | — | — |
+| OW Core Rulebook | 186 | official | High | Melee | — | 1d10+5 E | 4 | Power Field, Shocking | 3.5 kg | Very Rare |
+| OW Core Rulebook | 186 | official | Low | Melee | — | 1d10 +1 E | 2 | Shocking | — | — |
+| DH2 Core Rulebook | 160 | official | High | Melee | — | 1d10+5 E | 4 | Power Field, Shocking | 3.5 kg | Very Rare |
+| DH2 Core Rulebook | 160 | official | Low | Melee | — | 1d10+1 E | 2 | Shocking | — | — |
 
 ### Description
 
@@ -55,10 +55,10 @@ _Source: DH2 Core Rulebook, p. 162_
 
 ## Agni-pattern Power Maul
 
-| Source | Page | Mode | Class | Dam | Pen | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|
-| DH1 Book of Judgement | 63 | Low | Melee | 1d10 I | 0 | Shocking | .75 kg | 1,500 | Rare |
-| DH1 Book of Judgement | 63 | High | Melee | 1d10 +4 E | 4 | Power Field | .75 kg | 1,500 | Rare |
+| Source | Page | Authority | Mode | Class | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Book of Judgement | 63 | official | Low | Melee | 1d10 I | 0 | Shocking | .75 kg | 1,500 | Rare |
+| DH1 Book of Judgement | 63 | official | High | Melee | 1d10 +4 E | 4 | Power Field | .75 kg | 1,500 | Rare |
 
 ### Description
 
@@ -68,9 +68,9 @@ _Source: DH1 Book of Judgement, p. 62 (described under “Agni-pattern Power Mau
 
 ## Cyclopea-pattern Power Maul
 
-| Source | Page | Class | Dam | Pen | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|
-| DH1 Book of Judgement | 63 | Melee | 2D10 I | 5 | Power Field, Unwieldy, Shocking, Special | 8.5 kg | 4,000 | Rare |
+| Source | Page | Authority | Class | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| DH1 Book of Judgement | 63 | official | Melee | 2D10 I | 5 | Power Field, Unwieldy, Shocking, Special | 8.5 kg | 4,000 | Rare |
 
 ### Description
 
@@ -80,10 +80,10 @@ _Source: DH1 Book of Judgement, p. 62_
 
 ## Lathe-pattern Power Maul
 
-| Source | Page | Mode | Class | Dam | Pen | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|
-| DH1 Book of Judgement | 63 | Low | Melee | 1d10-1 I | 0 | Shocking | .5 kg | 2,100 | Very Rare |
-| DH1 Book of Judgement | 63 | High | Melee | 1d10 +5 I | 5 | Power Field | .5 kg | 2,100 | Very Rare |
+| Source | Page | Authority | Mode | Class | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Book of Judgement | 63 | official | Low | Melee | 1d10-1 I | 0 | Shocking | .5 kg | 2,100 | Very Rare |
+| DH1 Book of Judgement | 63 | official | High | Melee | 1d10 +5 I | 5 | Power Field | .5 kg | 2,100 | Very Rare |
 
 ### Description
 

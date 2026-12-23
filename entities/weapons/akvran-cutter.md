@@ -3,7 +3,7 @@ title: "Akvran Cutter"
 slug: akvran-cutter
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [dh2]
 tags: [weapon, line-dh2]
 sources:
@@ -15,9 +15,9 @@ class: ["Thrown"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH2 Enemies Without | 53 | Thrown | 3xSB | S/–/– | 2d10 E | 6 | 1 | – | Blast (3), Concussive (3), Proven (4) | 1 kg | Extremely Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH2 Enemies Without | 53 | official | Thrown | 3xSB | S/–/– | 2d10 E | 6 | 1 | – | Blast (3), Concussive (3), Proven (4) | 1 kg | Extremely Rare |
 
 ## Description
 

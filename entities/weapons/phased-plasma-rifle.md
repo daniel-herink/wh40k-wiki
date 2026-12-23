@@ -3,7 +3,7 @@ title: "Phased Plasma Rifle"
 slug: phased-plasma-rifle
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1, ow]
 tags: [weapon, line-dh1, line-ow]
 sources:
@@ -16,10 +16,10 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Lathe Worlds | 61 | Basic | 100m | S/2/4 | 2d10 E | 6 | N/A | N/A | — | 12 kg | 1200 | Very Rare |
-| OW Shield of Humanity | 127 | Basic | 100m | S/2/4 | 2d10 E | 6 | N/A | N/A | — | 12 kg | — | Extremely Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 The Lathe Worlds | 61 | official | Basic | 100m | S/2/4 | 2d10 E | 6 | N/A | N/A | — | 12 kg | 1200 | Very Rare |
+| OW Shield of Humanity | 127 | official | Basic | 100m | S/2/4 | 2d10 E | 6 | N/A | N/A | — | 12 kg | — | Extremely Rare |
 
 ## Description
 

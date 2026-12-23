@@ -3,7 +3,7 @@ title: "Soulfire Lance"
 slug: soulfire-lance
 type: weapon
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [bc]
 tags: [weapon, line-bc]
 sources:
@@ -16,10 +16,10 @@ class: ["Basic", "Melee"]
 
 ## Stats by game line
 
-| Source | Page | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| BC Tome of Blood | 43 | Melee | Melee | — | — | 1d10 I | 2 | — | — | Balanced + Howling, Piercing | 4 kg |
-| BC Tome of Blood | 43 | Ranged | Basic | 30m | S/–/– | 2d10+6 I | 0 | — | — | Felling (2), Spray, Warp Weapon + Howling, Piercing | 4 kg |
+| Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| BC Tome of Blood | 43 | official | Melee | Melee | — | — | 1d10 I | 2 | — | — | Balanced + Howling, Piercing | 4 kg |
+| BC Tome of Blood | 43 | official | Ranged | Basic | 30m | S/–/– | 2d10+6 I | 0 | — | — | Felling (2), Spray, Warp Weapon + Howling, Piercing | 4 kg |
 
 ## Description
 

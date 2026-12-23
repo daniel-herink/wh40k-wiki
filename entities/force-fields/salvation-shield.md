@@ -3,7 +3,7 @@ title: "Salvation Shield"
 slug: salvation-shield
 type: force-field
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [rt]
 tags: [force-field, line-rt]
 sources:
@@ -14,9 +14,9 @@ sources:
 
 ## Stats by game line
 
-| Source | Page | Protection | Wt | Availability |
-|---|---|---|---|---|
-| RT intothestorm | 131 | 70 | .05 kg | Near Unique |
+| Source | Page | Authority | Protection | Wt | Availability |
+|---|---|---|---|---|---|
+| RT intothestorm | 131 | official | 70 | .05 kg | Near Unique |
 
 ## Description
 

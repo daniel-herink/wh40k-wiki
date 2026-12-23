@@ -3,7 +3,7 @@ title: "Condemnor (Crossbow)"
 slug: condemnor-crossbow
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -15,9 +15,9 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT faithandcoin | 82 | Basic | 45m | S/–/– | 1d10+3 R | 2 | 1 | 2 Full | Accurate, Sanctified | 7.5 kg | Extremely Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT faithandcoin | 82 | official | Basic | 45m | S/–/– | 1d10+3 R | 2 | 1 | 2 Full | Accurate, Sanctified | 7.5 kg | Extremely Rare |
 
 ## Description
 

@@ -3,7 +3,7 @@ title: "Plague Sword"
 slug: plague-sword
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1, bc]
 tags: [weapon, line-dh1, line-bc]
 sources:
@@ -17,10 +17,10 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|
-| DH1 Daemon Hunter (as “Plaguesword”) | 103 | Melee | — | 1d10+1 R | 2 | Balanced, Toxic | 4 kg | — | Very Rare |
-| BC Core Rulebook | 165 | Melee | — | 1d10+3 R | 4 | Balanced, Toxic (2) †††† | 2 kg | — | Extremely Rare |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Daemon Hunter (as “Plaguesword”) | 103 | official | Melee | — | 1d10+1 R | 2 | Balanced, Toxic | 4 kg | — | Very Rare |
+| BC Core Rulebook | 165 | official | Melee | — | 1d10+3 R | 4 | Balanced, Toxic (2) †††† | 2 kg | — | Extremely Rare |
 
 ## Description
 

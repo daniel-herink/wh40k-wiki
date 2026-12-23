@@ -3,7 +3,7 @@ title: "Shredder"
 slug: shredder
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -16,10 +16,10 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT hostileacquisitions | 54 | Basic | 60m | S/–/– | 3d10+5 R | 2 | 12 | 2 Full | Reliable, Blast (4), Tearing | 2 kg | Near Unique |
-| RT The Soul Reaver | 111 | Basic | 60m | S/–/– | 2d10+5 R | 2 | 12 | 2 Full | Reliable, Blast (3), Tearing | 2 kg | Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT hostileacquisitions | 54 | official | Basic | 60m | S/–/– | 3d10+5 R | 2 | 12 | 2 Full | Reliable, Blast (4), Tearing | 2 kg | Near Unique |
+| RT The Soul Reaver | 111 | official | Basic | 60m | S/–/– | 2d10+5 R | 2 | 12 | 2 Full | Reliable, Blast (3), Tearing | 2 kg | Rare |
 
 ## Description
 

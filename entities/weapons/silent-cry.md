@@ -3,7 +3,7 @@ title: "Silent Cry"
 slug: silent-cry
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -15,9 +15,9 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW honourthechapter | 133 | Basic | 250m | S/–/– | 1d10+12 X | 5 | 24 | Full | Accurate, Felling (2), Razor Sharp, Tearing, †† | 17 kg | 50 | Hero |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DW honourthechapter | 133 | official | Basic | 250m | S/–/– | 1d10+12 X | 5 | 24 | Full | Accurate, Felling (2), Razor Sharp, Tearing, †† | 17 kg | 50 | Hero |
 
 ## Description
 

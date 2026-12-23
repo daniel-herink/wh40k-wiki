@@ -3,7 +3,7 @@ title: "Demolisher Cannon"
 slug: demolisher-cannon
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [ow]
 tags: [weapon, line-ow]
 sources:
@@ -15,9 +15,9 @@ class: ["Vehicle"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| OW Core Rulebook | 175 | Vehicle | 50m | S/–/– | 4d10+20 X | 10 | 2 | Full | Blast (10), Concussive (3) | 400 kg | Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| OW Core Rulebook | 175 | official | Vehicle | 50m | S/–/– | 4d10+20 X | 10 | 2 | Full | Blast (10), Concussive (3) | 400 kg | Rare |
 
 ## Description
 

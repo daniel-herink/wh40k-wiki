@@ -3,7 +3,7 @@ title: "Shard Rifle"
 slug: shard-rifle
 type: weapon
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -15,9 +15,9 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Creatures Anathema | 88 | Basic | 70m | S/3/– | 1d10+2 R | 0 | 40 | 2 Full | Tearing | 2 kg | 5,500 | Very Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Creatures Anathema | 88 | official | Basic | 70m | S/3/– | 1d10+2 R | 0 | 40 | 2 Full | Tearing | 2 kg | 5,500 | Very Rare |
 
 ## Description
 

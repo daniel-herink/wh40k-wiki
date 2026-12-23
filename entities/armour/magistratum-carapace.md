@@ -3,7 +3,7 @@ title: "Magistratum Carapace"
 slug: magistratum-carapace
 type: armour
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1]
 tags: [armour, line-dh1]
 sources:
@@ -14,9 +14,9 @@ sources:
 
 ## Stats by game line
 
-| Source | Page | Locations | AP | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 126 | Head, Arms, Body, Legs | 5 | 16 kg | 1,100 | Rare |
+| Source | Page | Authority | Locations | AP | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 126 | official | Head, Arms, Body, Legs | 5 | 16 kg | 1,100 | Rare |
 
 ## Description
 

@@ -3,7 +3,7 @@ title: "Nemesis Force Halberd"
 slug: nemesis-force-halberd
 type: weapon
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -15,9 +15,9 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Dam | Pen | Special | Wt | Min. Rank |
-|---|---|---|---|---|---|---|---|
-| DH1 Daemon Hunter | 132 | Melee | 1d10+3 E | 2 | Power Field, Sanctified, Tearing | 9 kg | 3 |
+| Source | Page | Authority | Class | Dam | Pen | Special | Wt | Min. Rank |
+|---|---|---|---|---|---|---|---|---|
+| DH1 Daemon Hunter | 132 | official | Melee | 1d10+3 E | 2 | Power Field, Sanctified, Tearing | 9 kg | 3 |
 
 ## Description
 

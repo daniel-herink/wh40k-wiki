@@ -3,7 +3,7 @@ title: "Knife"
 slug: knife
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1, rt, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -19,13 +19,13 @@ class: ["Melee, Thrown", "Melee/ Thrown", "Melee/Thrown"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 140 | Melee, Thrown | 3m | 1d5 R | 0 | Primitive | 0.5 kg | 5 | Abundant |
-| RT Core Rulebook | 132 | Melee/Thrown | 5m | 1d5 R | 0 | Primitive | 1 kg | — | Plentiful |
-| BC Core Rulebook | 166 | Melee/ Thrown | — | 1d5 R | 0 | — | 1 kg | — | Plentiful |
-| OW Core Rulebook | 186 | Melee/Thrown | 5m | 1d5 R | 0 | — | 1 kg | — | Plentiful |
-| DH2 Core Rulebook | 160 | Melee/ Thrown | 5m | 1d5 R | 0 | — | 1 kg | — | Plentiful |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 140 | official | Melee, Thrown | 3m | 1d5 R | 0 | Primitive | 0.5 kg | 5 | Abundant |
+| RT Core Rulebook | 132 | official | Melee/Thrown | 5m | 1d5 R | 0 | Primitive | 1 kg | — | Plentiful |
+| BC Core Rulebook | 166 | official | Melee/ Thrown | — | 1d5 R | 0 | — | 1 kg | — | Plentiful |
+| OW Core Rulebook | 186 | official | Melee/Thrown | 5m | 1d5 R | 0 | — | 1 kg | — | Plentiful |
+| DH2 Core Rulebook | 160 | official | Melee/ Thrown | 5m | 1d5 R | 0 | — | 1 kg | — | Plentiful |
 
 ## Description
 

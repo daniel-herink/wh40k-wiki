@@ -3,7 +3,7 @@ title: "Chainmail Suit"
 slug: chainmail-suit
 type: armour
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [ow, dh2]
 tags: [armour, line-ow, line-dh2, no-description]
 sources:
@@ -15,10 +15,10 @@ sources:
 
 ## Stats by game line
 
-| Source | Page | Locations | AP | Wt | Availability |
-|---|---|---|---|---|---|
-| OW Core Rulebook | 196 | Arms, Body, Legs | 3 | 15 kg | Common |
-| DH2 Core Rulebook | 168 | Arms, Body, Legs | 3 | 15 kg | Common |
+| Source | Page | Authority | Locations | AP | Wt | Availability |
+|---|---|---|---|---|---|---|
+| OW Core Rulebook | 196 | official | Arms, Body, Legs | 3 | 15 kg | Common |
+| DH2 Core Rulebook | 168 | official | Arms, Body, Legs | 3 | 15 kg | Common |
 
 ## Description
 

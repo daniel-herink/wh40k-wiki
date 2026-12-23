@@ -3,7 +3,7 @@ title: "Krootbow"
 slug: krootbow
 type: weapon
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [rt, dw, ow]
 tags: [weapon, line-rt, line-dw, line-ow]
 sources:
@@ -19,12 +19,12 @@ class: ["Basic", "\u2014", "\u2020"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT edgeoftheabyss | 69 | Basic | 40m | S/4/8 | 1d10+3 R | 3 | 20 | 2 Full | Tearing, Toxic | — | — |
-| RT intothestorm | 147 | † | † | † | † | † | † | † | † | † | † |
-| DW markofthexenos (as “Kroot Bow”) | 11 | Basic | 40m | S/4/8 | 1d10+3 R | 3 | 20 | 2 Full | Tearing, Toxic | — | — |
-| OW Enemies of the Imperium | 106 | — | 40m | S/4/8 | 1d10+3 R | 3 | 20 | 2 Full | Tearing, Toxic | — | — |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT edgeoftheabyss | 69 | official | Basic | 40m | S/4/8 | 1d10+3 R | 3 | 20 | 2 Full | Tearing, Toxic | — | — |
+| RT intothestorm | 147 | official | † | † | † | † | † | † | † | † | † | † |
+| DW markofthexenos (as “Kroot Bow”) | 11 | official | Basic | 40m | S/4/8 | 1d10+3 R | 3 | 20 | 2 Full | Tearing, Toxic | — | — |
+| OW Enemies of the Imperium | 106 | official | — | 40m | S/4/8 | 1d10+3 R | 3 | 20 | 2 Full | Tearing, Toxic | — | — |
 
 ## Description
 

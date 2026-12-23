@@ -3,7 +3,7 @@ title: "Heavy Stubber"
 slug: heavy-stubber
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1, rt, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -31,12 +31,12 @@ aliases: ["Heavy Stubber (Orthlack)", "Heavy Stubber (Ursid)"]
 
 ## Heavy Stubber
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 131 | Heavy | 120m | –/–/10 | 1d10+4 I | 3 | 200 | 2 Full | — | 35 kg | 750 | Scarce |
-| BC Core Rulebook | 155 | Heavy | 100m | –/–/8 | 1d10+5 I | 3 | 75 | 2 Full | — | 30 kg | — | Rare |
-| OW Core Rulebook | 175 | Heavy | 100m | –/–/8 | 1d10+4 I | 3 | 75 | 2 Full | Ogryn-Proof | 30 kg | — | Rare |
-| DH2 Core Rulebook | 154 | Heavy | 100m | –/–/8 | 1d10+4 I | 3 | 80 | 2 Full | — | 30 kg | — | Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 131 | official | Heavy | 120m | –/–/10 | 1d10+4 I | 3 | 200 | 2 Full | — | 35 kg | 750 | Scarce |
+| BC Core Rulebook | 155 | official | Heavy | 100m | –/–/8 | 1d10+5 I | 3 | 75 | 2 Full | — | 30 kg | — | Rare |
+| OW Core Rulebook | 175 | official | Heavy | 100m | –/–/8 | 1d10+4 I | 3 | 75 | 2 Full | Ogryn-Proof | 30 kg | — | Rare |
+| DH2 Core Rulebook | 154 | official | Heavy | 100m | –/–/8 | 1d10+4 I | 3 | 80 | 2 Full | — | 30 kg | — | Rare |
 
 ### Description
 
@@ -64,9 +64,9 @@ _Source: DH2 Core Rulebook, p. 157_
 
 ## Heavy Stubber (Orthlack)
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Core Rulebook | 119 | Heavy | 120m | –/–/10 | 1d10+5 I | 3 | 200 | 2 Full | – | 35 kg | Average |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT Core Rulebook | 119 | official | Heavy | 120m | –/–/10 | 1d10+5 I | 3 | 200 | 2 Full | – | 35 kg | Average |
 
 ### Description
 
@@ -76,9 +76,9 @@ _Source: RT Core Rulebook, p. 122 (described under “Heavy Stubber”)_
 
 ## Heavy Stubber (Ursid)
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Core Rulebook | 119 | Heavy | 120m | –/–/10 | 1d10+5 I | 3 | 40 | Full | – | 35 kg | Scarce |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT Core Rulebook | 119 | official | Heavy | 120m | –/–/10 | 1d10+5 I | 3 | 40 | Full | – | 35 kg | Scarce |
 
 ### Description
 

@@ -3,7 +3,7 @@ title: "Burst"
 slug: burst
 type: weapon
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -15,9 +15,9 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 162 | Basic | 5m | S/–/– | 1d5 E | 0 | 1 | 2 Full | Flame, Primitive | 3 kg | 50 | Scarce |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 162 | official | Basic | 5m | S/–/– | 1d5 E | 0 | 1 | 2 Full | Flame, Primitive | 3 kg | 50 | Scarce |
 
 ## Description
 

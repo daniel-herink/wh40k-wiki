@@ -3,7 +3,7 @@ title: "Deathroar"
 slug: deathroar
 type: weapon
 created: 2026-12-21
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -15,9 +15,9 @@ class: ["Pistol"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW Core Rulebook | 168 | Pistol | 40m | S/–/– | 2d10+13 E | 10 | 10 | 3 Full | Blast (1), Felling (1), Volatile | 7 kg | 70 | Hero |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DW Core Rulebook | 168 | official | Pistol | 40m | S/–/– | 2d10+13 E | 10 | 10 | 3 Full | Blast (1), Felling (1), Volatile | 7 kg | 70 | Hero |
 
 ## Description
 

@@ -3,7 +3,7 @@ title: "Deathwatch Scout Armour"
 slug: deathwatch-scout-armour
 type: armour
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dw]
 tags: [armour, line-dw]
 sources:
@@ -14,9 +14,9 @@ sources:
 
 ## Stats by game line
 
-| Source | Page | Locations | AP | Wt | Req | Renown |
-|---|---|---|---|---|---|---|
-| DW ritesofbattle | 148 | Arms, Body, Legs | 6 | 30 kg | N/A | — |
+| Source | Page | Authority | Locations | AP | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|
+| DW ritesofbattle | 148 | official | Arms, Body, Legs | 6 | 30 kg | N/A | — |
 
 ## Description
 

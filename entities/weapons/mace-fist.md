@@ -3,7 +3,7 @@ title: "Mace-Fist"
 slug: mace-fist
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [ow]
 tags: [weapon, line-ow]
 sources:
@@ -15,9 +15,9 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| OW Shield of Humanity | 129 | Melee | – | 1d10+4 I | 1 | Concussive (2), Inaccurate, Ogryn-Proof | 16 kg | Average |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| OW Shield of Humanity | 129 | official | Melee | – | 1d10+4 I | 1 | Concussive (2), Inaccurate, Ogryn-Proof | 16 kg | Average |
 
 ## Description
 

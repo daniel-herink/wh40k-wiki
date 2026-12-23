@@ -3,7 +3,7 @@ title: "Arbites Riot Armour"
 slug: arbites-riot-armour
 type: armour
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 lines: [dh1]
 tags: [armour, line-dh1]
 sources:
@@ -14,9 +14,9 @@ sources:
 
 ## Stats by game line
 
-| Source | Page | Locations | AP | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|
-| DH1 Book of Judgement | 67 | All | 1 | 4 kg | 270 | Very Rare |
+| Source | Page | Authority | Locations | AP | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|
+| DH1 Book of Judgement | 67 | official | All | 1 | 4 kg | 270 | Very Rare |
 
 ## Description
 

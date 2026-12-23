@@ -3,7 +3,7 @@ title: "Displacer Field"
 slug: displacer-field
 type: force-field
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [rt, bc, ow, dh2]
 tags: [force-field, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -17,12 +17,12 @@ sources:
 
 ## Stats by game line
 
-| Source | Page | Protection | Wt | Availability |
-|---|---|---|---|---|
-| RT intothestorm | 131 | 55 | 2 kg | Near Unique |
-| BC Core Rulebook | 180 | 55 | 2 2 | Near Unique |
-| OW Core Rulebook | 197 | 55 | 2 2 | Near Unique |
-| DH2 Core Rulebook | 170 | 55 | 2 kg | Near Unique |
+| Source | Page | Authority | Protection | Wt | Availability |
+|---|---|---|---|---|---|
+| RT intothestorm | 131 | official | 55 | 2 kg | Near Unique |
+| BC Core Rulebook | 180 | official | 55 | 2 2 | Near Unique |
+| OW Core Rulebook | 197 | official | 55 | 2 2 | Near Unique |
+| DH2 Core Rulebook | 170 | official | 55 | 2 kg | Near Unique |
 
 ## Description
 
