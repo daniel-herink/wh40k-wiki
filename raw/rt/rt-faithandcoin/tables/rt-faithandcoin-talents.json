@@ -1,0 +1,61 @@
+{
+ "slug": "rt-faithandcoin",
+ "talents": [
+  {
+   "name": "BESTIAL MINION",
+   "page": 70,
+   "text": [
+    "This Explorer gains a bestial minion in the form of some cyber-creature bonded to his will or a wild beast that he has tamed with the Wrangling Skill. This creature follows his basic commands, and takes its Turn immediately after each of his Turns during combat. If he somehow loses this creature, through its untimely death or another unfortunate separation, he can acquire a new one at the Game Master’s discretion after a suitable period of time spent arranging for its replacement (or mourning its loss)."
+   ],
+   "prerequisites": "Wrangling"
+  },
+  {
+   "name": "COORDINATED STRIKE",
+   "page": 70,
+   "text": [
+    "The Explorer and his bestial charge act in deadly unison, working to provide openings and opportunities for each other to exploit in battle. Whether hunting their quarry as a pack or striking to create openings for one another, the two can synchronise their assaults with practiced lethality. As a Reaction, after hitting with a ranged or melee attack, this Explorer may make a Challenging (+0) Wrangling Test. If he succeeds, one creature he acquired with the Bestial Minion Talent gains a +20 bonus to the next Attack Action it makes against that target until the end of its next Turn."
+   ],
+   "prerequisites": "Wrangling +10, Bestial Minion"
+  },
+  {
+   "name": "MIND SIGHT",
+   "page": 72,
+   "text": [
+    "The Explorer has honed his mind to the unholy traces of the witch, and possesses a preternatural ability to detect psykers and the influence of Warp entities. This Explorer may spend a Fate Point to automatically succeed on a Psyniscience Test with a number of Degrees of Success equal to his Perception Bonus."
+   ],
+   "prerequisites": "Psyniscience"
+  },
+  {
+   "name": "DISCERNING EYE",
+   "page": 74,
+   "text": [
+    "The Explorer has an unparalleled ability to read the history of an item from every line in its moulding or dent in its frame. If there is anything worth knowing about a given object or artefact, this Explorer can find it. This Explorer may spend a Fate Point to automatically succeed on any Evaluate Test with a number of Degrees of Success equal to his Intelligence Bonus. Whenever he spends a Fate Point this way, he also gains some form of insight into the history of the item, either from relevant knowledge of his own, clues or signs hidden on the item itself, or some other source of the Game Master’s discretion."
+   ],
+   "prerequisites": "Intelligence 40, Evaluate +10"
+  },
+  {
+   "name": "FAITH HEALING",
+   "page": 76,
+   "text": [
+    "This Explorer’s holy fervour is such that it inspires confidence and trust from all of his allies. Even in the direst times, he stands as a beacon of the Emperor’s light. Whenever this Explorer successfully removes Damage from an ally with the Medicae Skill, that ally gains a +5 bonus to the next Test he makes before the end of the encounter for each point of Damage removed this way (to a maximum of +30)."
+   ],
+   "prerequisites": "Medicae, Pure Faith"
+  },
+  {
+   "name": "RAGE OF THE ZEALOT",
+   "page": 78,
+   "text": [
+    "This Explorer is a warrior of boundless battle-fury, cutting down his hated foes with unconcealed, visceral gusto. When dealing Damage to a foe included in one of the Talent Groups of his Hatred Talent with a melee attack, this Explorer inflicts Righteous Fury on a result of 9 or 10."
+   ],
+   "prerequisites": "Hatred (Any One)"
+  },
+  {
+   "name": "FIREBRAND’S CALL",
+   "page": 78,
+   "text": [
+    "In battle, this Explorer is a blazing pyre of the Emperor’s wrath, smiting the enemies of humanity while crying out terrible words of detestation to inspire his allies to greater and greater acts of violence. Whenever this Explorer inflicts Righteous Fury upon a foe, he may spend a Fate Point and make a Challenging (+0) Fellowship Test. If he succeeds, allies within 30 metres inflict additional Damage equal to his Fellowship Bonus when attacking that foe until the beginning of the Explorer’s next Turn."
+   ],
+   "prerequisites": "Litany of Hate, Rage of the Zealot"
+  }
+ ]
+}

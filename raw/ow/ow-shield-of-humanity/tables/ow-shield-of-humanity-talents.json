@@ -1,0 +1,414 @@
+{
+ "slug": "ow-shield-of-humanity",
+ "talents": [
+  {
+   "name": "Accelerated Repairs",
+   "page": 103,
+   "text": [
+    "It is a constant source of great vexation to the Adeptus Mechanicus that the revered machine-spirits of tank and bastion and cannon are often placed in harm’s way at a much greater rate than the appropriate rites of repair can be offered. Since the needs of the Imperium’s war machines are such that it cannot be any other way, skilled and pragmatic Tech- Priests often set themselves to mastering the rites for use at a more practical pace.",
+    "The character may now perform Repair Tests at a swifter rate. When opting to perform a Repair Test as a Rush Job (as described on page 282 of the Only War Core Rulebook), he suffers a –10 penalty instead of the normal –30. When electing to make Careful Repairs (as described on page 282 of the Only War Core Rulebook), he increases the Repair Time by 25% instead of 50% (so that a repair that would normally take 12 hours takes a total of 15 hours, instead of the 18 it would normally take with Careful Repairs)."
+   ],
+   "tier": "2",
+   "prerequisites": "Any Essential Repair Skill +20 (see page 281 of the Only War Core Rulebook), Tech-Use +10",
+   "aptitudes": "Intelligence, Tech"
+  },
+  {
+   "name": "Aspire to Vengeance",
+   "page": 103,
+   "text": [
+    "Although death in service to the Imperium is no tragedy in the eyes of the Adeptus Ministorum, it is owed to every soldier martyred for the Imperium that his death shall be avenged. Some among the Imperium’s clergy hold this principle in particularly high regard, and their strikes are lent a terrible fervour when they witness a death among their flock.",
+    "Whenever a Player Character, Comrade, or allied NPC within 50 metres is slain by an enemy, this character enters a hateful fury. Until the end of the encounter, he increases any Critical Damage that he inflicts because of Righteous Fury by 3."
+   ],
+   "tier": "2",
+   "prerequisites": "Weapon Skill 40, Willpower 40",
+   "aptitudes": "Fellowship, Offence"
+  },
+  {
+   "name": "Battlefield Tech-Wright",
+   "page": 103,
+   "text": [
+    "Veteran Enginseers who have survived long tours of duty with the Imperial Guard learn to perform their vital tasks in any circumstance, whether welding tank treads in pouring rain or carefully activating a recalcitrant cogitator while an artillery bombardment shakes the ground below their feet.",
+    "The character no longer suffers any penalties to Tech-Use or Repair Tests due to external distractions and reduces all penalties from poor tools or working conditions by a total of 10 (so a Hard (–20) Repair Test to fix a tank mired in a swamp would become Difficult (–10) instead)."
+   ],
+   "tier": "2",
+   "prerequisites": "Any Essential Repair Skill +10 (see page 281 of the Only War Core Rulebook), Willpower 35",
+   "aptitudes": "Willpower, Tech"
+  },
+  {
+   "name": "Blessing of Flame",
+   "page": 104,
+   "text": [
+    "Deep study of the Ecclesiarchy’s rites has taught the character how to prepare the promethium fuel of flame weapons to cleanse the taint of Daemons. Through a combination of blessings and the mixture of certain sacred unguents into the fuel, a weapon’s flames can become capable of harming even the most potent of Warp-spawned fiends.",
+    "As a Full Action, this character may make a Challenging (+0) Scholastic Lore (Imperial Creed) Test to bless a single weapon with the Flame Quality. A weapon so blessed (gains automatically sets Daemons aflame when it strikes them and gains the Sanctified Quality for a number of Rounds equal to this character’s Willpower Bonus or until the Clip is depleted (if it has one)."
+   ],
+   "tier": "3",
+   "prerequisites": "Willpower 45, Scholastic Lore (Imperial Creed) +20",
+   "aptitudes": "Ballistic Skill, Knowledge"
+  },
+  {
+   "name": "Brute of Burden",
+   "page": 104,
+   "text": [
+    "Moving equipment is one of a soldier’s most important jobs on the battlefield, but some soldiers are obviously more adept at such labour than others. Some regiments have even been known to train their Ogryn auxiliaries specifically for this purpose to ease logistical burdens, so that whole encampments can be moved on the backs of loyal soldiers.",
+    "Draw on external power Toughness Tech sources to heal injuries.",
+    "This character adds an amount equal to the value of his Size Trait to the total of his Strength Bonus and Toughness Bonus for the purposes of lifting, carrying, or pushing heavy loads. In addition, he gains a +20 bonus on Toughness Tests to avoid gaining Fatigue from a forced march."
+   ],
+   "tier": "1",
+   "prerequisites": "Strength 45",
+   "aptitudes": "Strength, General"
+  },
+  {
+   "name": "Confessor",
+   "page": 104,
+   "text": [
+    "All those seconded from the Ministorum to attend the Imperial Guard as their flock are skilled in rousing the spirits of fighting men towards courage and battle. A rare few also train in the more merciful aspects of the Emperor’s protection, learning to assuage the guilt and fear and trauma suffered in the course of endless war. By hearing the confessions of Guardsmen and granting counsel and penance, those trained in the Confessor’s arts can ease troubled souls back into their proper focus.",
+    "The character may hear the confessions of his squad mates between missions, and grant them a reprieve from their concerns. Whenever a character in the Squad spends XP to remove Insanity Points, he may remove an additional Insanity Point for each 100 XP spent. Characters in the Squad still cannot reduce any Degrees of Madness gained prior to spending XP—such trauma has already become too much a part of them for remedy."
+   ],
+   "tier": "2",
+   "prerequisites": "Fellowship 35, Willpower 35, Ministorum Priest",
+   "aptitudes": "Fellowship, Leadership"
+  },
+  {
+   "name": "Desperate Strength",
+   "page": 105,
+   "text": [
+    "Many warriors are capable of calling upon seemingly unnatural power when death looms over them. The rage of a wounded Ogryn is particularly terrible to behold, and never more so when the fear of death manages to enter one’s thick skull. Once driven by such desperation, even the most dullminded warrior can draw on reserves of terrifying might.",
+    "While the character is Heavily Damaged, he gains the Unnatural Strength (1) and Unnatural Toughness (1) Traits (or increases the value of each of these Traits by 1 if he already possess them). While the character is suffering from Critical Damage, he increases the value of each of these Traits by an additional 1. The character still determines his threshold for being Heavily Damaged based on his Toughness Bonus before this Trait is applied."
+   ],
+   "tier": "3",
+   "prerequisites": "Toughness 50, Frenzy",
+   "aptitudes": "Toughness, Defence"
+  },
+  {
+   "name": "Ears to the Ground",
+   "page": 105,
+   "text": [
+    "Some in the Imperial Guard develop something of a black market over the course of long service, as errors in requisitions pile up and armaments or other items are shipped to the wrong front to be under-supplied or made overabundant. In some poorly-disciplined regiments, a few individuals make careers out of becoming unofficial quartermasters of such materiel, but the trade can be found even where there is greater scrutiny.",
+    "The character has learned how to make the appropriate discreet inquiries to get involved in such trades. He gains +20 to Commerce Tests when trading or bartering excess gear as described on page 162 of the Only War Core Rulebook. Furthermore, the character has learned to avoid official attention from the Commissars and other disciplinary bodies, and gains +10 to Deceive Tests to avoid or deflect such notice about these dealings."
+   ],
+   "tier": "1",
+   "prerequisites": "Commerce, Perception 30",
+   "aptitudes": "Perception, Social"
+  },
+  {
+   "name": "Giantkiller",
+   "page": 105,
+   "text": [
+    "Ratling marksmen often boast that their smaller size makes them especially suited to taking down larger foes, as they can see details that would be missed by a larger observer. Human snipers claim that the Ratlings train at such tasks as a vindictive way of compensating for their short stature. Whichever claim is true, many a Guardsman owes his life to such expertly placed shots.",
+    "When firing at a target with a Size Trait with a value greater than his own, this character adds the difference in the values of their Size Traits to the Damage of the attack.",
+    "Example: Tomard the Ratling fires his long las at an onrushing Ork Nob. As a Ratling, Tomard possesses the Size (3) Trait, while",
+    "the Ork Nob is a hulking Size (5). Tomard’s shot inflicts +2",
+    "Damage, as the Ork’s Size Trait has a value 2 points higher",
+    "than his own."
+   ],
+   "tier": "3",
+   "prerequisites": "Ballistic Skill 50,The Bigger They Are",
+   "aptitudes": "Ballistic Skill, Finesse"
+  },
+  {
+   "name": "Imperial Commander",
+   "page": 105,
+   "text": [
+    "Through long experience and service, some men become adopted as brothers-in-arms by every group they serve with, from abhumans to the Adeptus Terra. These paragons of duty are able to command unquestioning attention and obedience from any soldier in the Imperial war machine. They do not do so out of any greater authority than usual, but by their shared bonds of service.",
+    "The character never suffers penalties due to unfamiliarity or outsider status to Interaction Tests with soldiers serving in the Imperial Guard. This includes all auxiliary forces sworn to the Imperial Guard from the Adeptus Mechanicus, Adeptus Ministorum, and elsewhere. When commanding a combined force of multiple different elements (such as Guardsmen and Ogryns, or the Crimson Guard and a Ministorum detachment), the character gains a +20 bonus to any Command Tests to maintain order in the ranks."
+   ],
+   "tier": "3",
+   "prerequisites": "Fellowship 45, Willpower 40",
+   "aptitudes": "Fellowship, Leadership"
+  },
+  {
+   "name": "Initiated Maintenance",
+   "page": 105,
+   "text": [
+    "Although the deepest mysteries of technology are reserved for those in the ranks of the Red Priesthood of Mars, it is possible for a soldier dedicated to the Cult Mechanicus to learn a number of secrets appropriate to his station. In the Crimson Guard, it is common for the common troopers to learn advanced maintenance rites beyond those disseminated by the Departmento Munitorum. This character has mastered the secrets of the maintenance rites for all weapons within the arsenal of the Imperial Guard. The machine spirits of lasgun and flamer respond to him, and even the volatile war-spirit of plasma weaponry acknowledges his touch.",
+    "Weapons this character wields only Jam on a result of 100, and weapons with the Overheat Quality that he wields only Overheat on a result of 96–100."
+   ],
+   "tier": "1",
+   "prerequisites": "Common Lore (Adeptus Mechanicus) +10",
+   "aptitudes": "Ballistic Skill, Tech"
+  },
+  {
+   "name": "Integrated Weapon Expertise",
+   "page": 106,
+   "text": [
+    "The character has learned to correct for the failings of his mortal flesh through his bond to the unflinching steel and circuitry of his weapons, pushing these systems beyond human limits to make his shots strike home.",
+    "Whenever this character succeeds on a Ballistic Skill Test with an Integrated Weapon he may choose to gain 1 Level of Fatigue. If he does so, he scores an additional two Degrees of Success on that Test."
+   ],
+   "tier": "2",
+   "prerequisites": "Ballistic Skill 40, Implanted Potentia or Mechanicus Implants",
+   "aptitudes": "Ballistic Skill, Defence"
+  },
+  {
+   "name": "Integrated Weapon Mastery",
+   "page": 106,
+   "text": [
+    "The character has learned to regulate the energy flows from his potentia coil with unusual discipline, and can draw upon his natural bioelectric reserves to supplement the power they grant to his weaponry.",
+    "As a Free Action, the character may choose to gain a number of Levels of Fatigue up his Toughness Bonus. For each level of Fatigue the character gains in this way, he increases the Damage and Penetration of each of his integrate weapons by 1 for a number of Rounds equal to his Willpower Bonus."
+   ],
+   "tier": "3",
+   "prerequisites": "Toughness 40, Willpower 40, Implanted Potentia or Mechanicus Implants, Integrated Weapon Expertise",
+   "aptitudes": "Ballistic Skill, Defence"
+  },
+  {
+   "name": "It Not So Dark",
+   "page": 106,
+   "text": [
+    "While no Ogryn ever truly feels comfortable confined in small spaces, some of them learn to suppress their fear and act normally once they have been made to enter such areas. Some extraordinary souls even submit themselves to small confines on their own limited initiative, and the rest simply make the best of the situation when necessary.",
+    "The character no longer suffers a penalty to act in confined spaces from the “But It Dark in Dere!” Trait. In addition, the Ogryn may make a Hard (–20) Willpower Test to enter a confined space of his own accord if his duties demand it. If he fails, he must still be ordered into such a space as normal."
+   ],
+   "tier": "1",
+   "prerequisites": "Ogryn, Willpower 40",
+   "aptitudes": "Willpower, General"
+  },
+  {
+   "name": "Litany of Condemnation",
+   "page": 106,
+   "text": [
+    "When confronted by the otherworldly horrors of Daemons and the foul forms of mutants, even the redoubtable soldiers of the Imperial Guard often find their resolve wavering. For this reason, the Adeptus Ministorum trains its preachers to stoke the fires of hate against these unnatural foes, that they might bolster the courage of soldiers confronting them.",
+    "This character scores an additional three Degrees of Success whenever he succeeds on a Command Test to use the Terrify Special Use of the Command Skill to counteract the presence of Daemons, mutants, and the unnatural effects of the Warp."
+   ],
+   "tier": "1",
+   "prerequisites": "Willpower 40, Scholastic Lore (Imperial Creed) +10",
+   "aptitudes": "Willpower, Social"
+  },
+  {
+   "name": "Little ‘Un",
+   "page": 106,
+   "text": [
+    "Beyond trained handlers and assigned charges, it is rare for any human to get on well with Ogryns, however wellmeaning the large abhumans can be. Occasionally particularly large soldiers get special attention from them as easier to pick out of the “little ’uns.” However, it is also possible for any man to learn the right mix of words and demeanour that allow them to command Ogryns with ease.",
+    "This character scores an additional two Degrees of Success whenever he succeeds on a Fellowship-based Test directed at an Ogryn. Furthermore, he is able to inspire a fierce loyalty in the large abhumans, who may re-rolled any failed Tests to resist coercion or other inducement to betray or turn against him."
+   ],
+   "tier": "1",
+   "prerequisites": "Fellowship 30, Non-Ogryn",
+   "aptitudes": "Fellowship, General"
+  },
+  {
+   "name": "Loyal Demeanour",
+   "page": 107,
+   "text": [
+    "The officers and even common soldiery of the Imperial Guard rarely take the words of Ogryns seriously. Typically this matters very little, with not even Bone ’eads having much to contribute to discussions of any sort. The rare Ogryns entrusted with matters of importance either learn to impress listeners with an obvious display of stern devotion to duty.",
+    "This character never suffers penalties to Fellowship Tests for not being taken seriously or due to being an Ogryn, and may re-roll one failed Charm Test per game session."
+   ],
+   "tier": "1",
+   "prerequisites": "Ogryn",
+   "aptitudes": "Fellowship, Leadership"
+  },
+  {
+   "name": "Overlooked",
+   "page": 107,
+   "text": [
+    "While the small stature of a Ratling limits the great deeds of might and valour that can be accomplished by his strength of arms, it goes a long way to ensuring his survival on a chaotic battlefield. Many a Ratling veteran has mastered the art of looking harmless, or at least less harmful than his brothers-in-arms.",
+    "Any enemy who this character has not already attacked this encounter must pass a Routine (+20) Intelligence Test to attack this character so long as there is a friendly character with a Size Trait with a higher value within 5 metres. If a foe fails this Test, he ignores this character in favour of a larger nearby target."
+   ],
+   "tier": "1",
+   "prerequisites": "Perception 35, Unremarkable",
+   "aptitudes": "Perception, Defence"
+  },
+  {
+   "name": "Perfected Maintenance",
+   "page": 107,
+   "text": [
+    "The character can now maintain the weapons from his Standard Kit to a vastly higher standard of operation if given sufficient time to enact the proper rites, speak the supplications of the machine spirits, and anoint his wargear and equipment for battle.",
+    "Once per game session, this character may make a Challenging (+0) Tech-Use Test as a Full Action to substantially improve the functioning of one piece of his personal equipment. If he succeeds, the chosen item counts as being one level of Craftsmanship higher the end of the game session, plus one additional level per Degree of Success he scores beyond the first (to a maximum of Best Craftsmanship)."
+   ],
+   "tier": "2",
+   "prerequisites": "Common Lore (Adeptus Mechanicus) +20, Initiated Maintenance",
+   "aptitudes": "Ballistic Skill, Tech"
+  },
+  {
+   "name": "Potentia Coil Induction",
+   "page": 107,
+   "text": [
+    "The Crimson Guard are said to be as relentless as machines on the march, capable of making journeys on foot with full kit that other regiments could not manage unburdened. While much of this claim can be attributed to their fearsome reputation, the veteran warriors of the Adeptus Mechanicus can achieve feats far beyond the endurance of frail human flesh by drawing on external reserves of power.",
+    "The character has learned to feed additional power to his potentia coil through electoo inductors and eliminate any weariness or strain he suffers from. When in the presence of a suitable power source, such as a portable generator or the power plant of one of his regiment’s fighting vehicles, he may make an Ordinary (+10) Toughness Test and recover from a number of levels of Fatigue equal to the Degrees of Success achieved on the Test."
+   ],
+   "tier": "1",
+   "prerequisites": "Implanted Potentia or Mechanicus Implants, Toughness 35",
+   "aptitudes": "Toughness, Tech"
+  },
+  {
+   "name": "Rabbit Punch",
+   "page": 107,
+   "text": [
+    "Although Ratlings are more commonly reviled for weakness or frailty than renowned for strength, veterans of the Imperial Guard rarely relish the notion of brawling with these small warriors. All too often, they carry the memories (and scars) from altercations with Ratlings they underestimated. Although small, such fighters possess the cunning and speed to become unsurpassed masters of dirty fighting.",
+    "This character has learned how to match finesse to brutality and hit any enemy exactly where it hurts the most. When making an Unarmed Attack (see page 251 of the Only War Core Rulebook), this character adds his Agility Bonus to Damage instead of his Strength Bonus."
+   ],
+   "tier": "1",
+   "prerequisites": "Agility 35, Weapon Skill 35",
+   "aptitudes": "Agility, Finesse"
+  },
+  {
+   "name": "Ratling Requisitions",
+   "page": 108,
+   "text": [
+    "The common reputation of Ratlings as thieves does much to keep the eyes of quartermasters on any Ratling in their vicinity. For some Ratlings, this deters them enough to try their luck elsewhere, or even to behave honestly and accept assigned ration limits. For others, it is taken as a challenge to master the art of purloining small items with a “five-fingered requisition”—something the small, quick folk excel at.",
+    "When making Requisitions during after receiving Mission Assignment Gear, the character may spend a Fate Point to automatically acquire any single small item of Rare availability or less that might be reasonably held in the regiments stores. The item must be approximately the size of a laspistol or smaller, although larger items may be acquired with a plan or an Agility Test at the GM’s discretion. The character is subject to severe punishments if his theft is discovered, but the GM should remember that quartermasters are busy men who can rarely find time to take a complete inventory (and so many authority figures may assume the character requisitioned the item normally). If the character wishes to return the item to stores after the mission, it can be assumed the return is just as successful as the acquisition."
+   ],
+   "tier": "2",
+   "prerequisites": "Agility 45, Ratling",
+   "aptitudes": "Agility, Social"
+  },
+  {
+   "name": "Relic Bearer",
+   "page": 108,
+   "text": [
+    "Every regiment maintains a number of sacred relics central to its history and identity as a fighting unit. Foremost among them is the regimental standard flown at its founding, which holds a unique honour and is borne by the regimental standard bearer. However, the collection is typically vast, and also includes such items as the remains of revered leaders and warriors, fragments of their ancient wargear, or the spent casings of miraculous and decisive shots from the regiment’s weaponry. One of the duties of the chaplains and preachers seconded by the Adeptus Ministorum is to tend to these relics just as they tend to the spirits of soldiers, and the worthiest of them are often permitted to bear a relic from the regiment’s vaults into battle as a symbol of pride and victory.",
+    "The character has earned this rare honour, and possesses a relic as part of his Standard Kit—perhaps the finger bone of a blessed Imperial saint, a scrap of the death shroud used to swaddle the remains of a valiant Lord General, or the shattered remains of a glorious hero’s favoured weapon. While he displays this relic, all allies within 30 metres gain a +20 bonus on Tests to resist Fear and Pinning, as well as any Tests to avoid gaining Corruption or Insanity Points.",
+    "However, the loss of a relic is a deep and terrible shame. If the character loses the relic or allows it to be destroyed, he immediately loses all remaining Fate Points for the session, and ceases to gain any benefit from this Talent. In order to benefit from this Talent again, the character must recover or restore the relic."
+   ],
+   "tier": "3",
+   "prerequisites": "Logistics Rating 40+, Scholastic Lore (Imperial Creed) +20",
+   "aptitudes": "Fellowship, Social"
+  },
+  {
+   "name": "Ripper Charge",
+   "page": 108,
+   "text": [
+    "Ogryns typically take to all aspects of combat with enthusiasm, but their limited grasp of tactics tends to lead them straight towards the enemy with great haste—something most commanding officers find commendable. While some are capable of sufficient restraint (or child-like glee at loud noises) to hold back and fire their ripper guns, most simply charge forwards heedlessly. The cleverest of them—and some other soldiers gifted with a similar lust for battle or a dangerous excess of bravado—realise it is possible to do both at once, and try it at every opportunity.",
+    "The character may spend a Full Action to make a Charge Move directly towards a distant enemy. As long as the Charge Move does not bring the character into melee range of the enemy, he may immediately make a Full Auto Burst Action with a ranged weapon as a Free Action. The difficulty of this attack is Challenging (+0) instead of Difficult (–10) as with a normal Full Auto Burst."
+   ],
+   "tier": "2",
+   "prerequisites": "Strength 45, Bulging Biceps",
+   "aptitudes": "Ballistic Skill, Offence"
+  },
+  {
+   "name": "Strength in the Creed",
+   "page": 108,
+   "text": [
+    "For the zealous preacher and the dutiful soldier, there is no greater solace than the words of the Imperial Creed. The most devoted amongst the warriors of the Imperium can draw strength from the words as surely as combat stimms, and bring the Emperor’s wrath to bear in accord with his word.",
+    "Whenever this character spends a Fate Point to gain a +10 bonus on a Test before rolling, he gains an additional +20 bonus (to a total of a +30 bonus) instead."
+   ],
+   "tier": "1",
+   "prerequisites": "Ministorum Priest or 10+ Insanity Points",
+   "aptitudes": "Willpower, Offence"
+  },
+  {
+   "name": "Suffer Not the Work of Heretics",
+   "page": 108,
+   "text": [
+    "Some servants of the God-Emperor are satisfied by a heretic dead at their feet, but for many more, it is not enough until all that he has wrought is torn down. From the profane idols of his blasphemous devotion to his unsanctified machines of war, all that is crafted by the hand of the heretic is as surely doomed as the blasphemer himself. By devoting himself to this ideal, the character has learned to unmake the works of his most hated foes among the enemies of the Imperium.",
+    "When attacking an enemy for whom he possesses an appropriate Hatred Talent, or a vehicle, structure or object crafted by such an enemy, he increases the Penetration of all attacks by an amount equal to his Willpower Bonus.",
+    "If the character possesses the Inspire Wrath Talent from the Only War Core Rulebook, he passes this benefit along with any Hatred Talents when using it. Characters so affected gain benefits based on the Willpower Bonus of the character who inspired them."
+   ],
+   "tier": "3",
+   "prerequisites": "Hatred (any one), Ministorum Priest or 20+ Insanity Points",
+   "aptitudes": "Willpower, Offence"
+  },
+  {
+   "name": "Surefoot Wayfinder",
+   "page": 109,
+   "text": [
+    "Ratlings are no more inherently inclined towards the wilderness than normal humans, as they come from a wide variety of worlds with many different levels of habitation and biomes. However, they often display a practiced hand at outdoorsmanship on par with the best trackers. Ratlings who dedicate themselves to making the most of this advantage can slip through small spaces and easily spot details that would escape more distantly placed eyes.",
+    "The character ignores penalties to his Movement Rate due to thick terrain, although particularly dangerous environments, such as burning buildings, can still penalise him at the GM’s discretion. He may also re-roll one failed Test for the Tracking Special Use of the Survival Skill per Game Session."
+   ],
+   "tier": "2",
+   "prerequisites": "Survival +10",
+   "aptitudes": "Perception, Fieldcraft"
+  },
+  {
+   "name": "Tear ‘em Ter Bits!",
+   "page": 109,
+   "text": [
+    "A truly enraged Ogryn is a terrible thing to behold, as childlike glee and enthusiasm gives way to something altogether fiercer and more primal. Enemies that provoke an Ogryn into such a state find only the small mercy that they do not have to endure such a terror for long, although their surviving comrades are likely to remember the grisly scene for the rest of their lives.",
+    "Once per encounter, when this character inflicts Critical Damage on an enemy by dealing Damage in excess of the enemy’s Wounds, he may spend a Fate Point to instantly slay his foe in an exceptionally gruesome manner. The enemy may be literally pulled apart by the Ogryn’s blows, cleaved into bits, or dismembered in some other terrifying display of might. He gains the Fear (2) Trait against all foes who witnessed this savage display until the end of the encounter."
+   ],
+   "tier": "3",
+   "prerequisites": "Ogryn, Strength 50",
+   "aptitudes": "Strength, Offence"
+  },
+  {
+   "name": "The Bigger They Are",
+   "page": 109,
+   "text": [
+    "Many Ratling marksmen specialise in taking down larger foes, from xenos beasts to the war machines of traitors. With a practised eye, they can size up a target for any weak points or vulnerabilities and land an expertly placed shot just where they need it.",
+    "When making a single-shot ranged attack against a target with a Size Trait with a value greater than his own, the character may modify his Hit Location result by an amount up to twice the value of the target’s Size Trait.",
+    "Example: Tomard the Ratling lands a hit on the Side Armour of a Leman Russ tank controlled by the Severan Dominate with a roll",
+    "of 13. This would normally result in a Hit Location result of 31,",
+    "indicating that he had struck the Hull. However, the Leman Russ",
+    "is a massive Size (7), allowing him to modify his Hit Location",
+    "result by up to 14 in either direction—enough to strike the",
+    "Leman Russ’s Motive Systems instead!"
+   ],
+   "tier": "2",
+   "prerequisites": "Ballistic Skill 40",
+   "aptitudes": "Ballistic Skill, Finesse"
+  },
+  {
+   "name": "Thunderous Castigation",
+   "page": 109,
+   "text": [
+    "The most zealous warrior-priests of the Adeptus Ministorum never enter a fight silently, but let their scorn and hate for their enemies resound forth in fiery oration. Such is their fervour and their fury that foes have been defeated by condemnation alone, as they flee rather than face the wrath of the God-Emperor.",
+    "The character may choose to orate against his enemies as a Free Action immediately after rolling for Initiative by making a Hard (–20) Command Test. If he succeeds, enemies treat the character as if he possess the Fear (1) Trait for the remainder of the combat. The value of the Fear Trait granted to the character is increased by 1 for every three degrees of success scored on the Command Test beyond the first, to a maximum of Fear (3)."
+   ],
+   "tier": "3",
+   "prerequisites": "Command +20, Scholastic Lore (Imperial Creed) +20",
+   "aptitudes": "Fellowship, Leadership"
+  },
+  {
+   "name": "Underfoot Assault",
+   "page": 109,
+   "text": [
+    "Most Ratlings and other small fighters in the Imperial Guard prefer to avoid melee combat, mastering the long las or similar weapons over the combat knife and other tools of close quarters fighting. Exceptions do exist, and the best of these daring warriors can dart about beneath a larger foe to strike with unavoidable precision.",
+    "When making a melee attack against a foe with a Size Trait with a value greater than his own, this character imposes a penalty to any Parry or Dodge Tests made to avoid his melee attacks equal to ten times the difference in the value of their Size Traits."
+   ],
+   "tier": "3",
+   "prerequisites": "Agility 40, Weapon Skill 40",
+   "aptitudes": "Weapon Skill, Finesse"
+  },
+  {
+   "name": "Unusual Companion",
+   "page": 109,
+   "text": [
+    "Most Guardsmen fight alongside other humans for their entire lives, serving without ever working directly with abhumans and other auxiliaries on the battlefield. Sometimes, however, soldiers will end up with an unexpected squad member from a very different background.",
+    "Whenever this character receives a Comrade, he can choose for that Comrade to be a standard human Comrade, or to be an Ogryn Comrade (see page 119), Ratling Comrade (see page 120), or Servitor Comrade (see page 121). Other requirements for acquiring Servitor Comrades still apply as normal."
+   ],
+   "tier": "1",
+   "prerequisites": "Fellowship 30",
+   "aptitudes": "General, Social"
+  },
+  {
+   "name": "Urge the Penitent",
+   "page": 110,
+   "text": [
+    "Failure in battle is a sin against the God-Emperor, with victory as the only absolution possible. His most devoted servants take any sign of weakness in their flesh or spirit as an inducement to redouble their efforts, and force open the jaws of the defeat that victory might be snatched from within.",
+    "The character gains a +10 bonus whenever he re-rolls a Test with a Fate Point after failing his initial attempt. He may spend a Reaction to pass this benefit to any ally spending Fate Points to re-roll a Test, as long as the ally is within line of sight and communication range."
+   ],
+   "tier": "1",
+   "prerequisites": "Command +10, Scholastic Lore (Imperial Creed)",
+   "aptitudes": "Fellowship, Social"
+  },
+  {
+   "name": "Vengeful Protector",
+   "page": 110,
+   "text": [
+    "Ogryns often form strong bonds of devotion and loyalty to their squad mates, sometimes treating them more as family than brothers-in-arms. When these beloved comrades are harmed, they instantly turn an equally strong but opposite focus to the transgressor—a vengeful rage at all those who would harm their adopted kin. Other soldiers often form similar bonds, though the wrath of an Ogryn is especially terrible to behold.",
+    "Whenever an ally within 10 metres suffers Critical Damage because of an enemy, this character increases the Damage he inflicts with melee attacks by +X until the end of the encounter, where X is equal to the value of his Size Trait."
+   ],
+   "tier": "2",
+   "prerequisites": "Weapon Skill 45, Strength 45",
+   "aptitudes": "Strength, Offence"
+  },
+  {
+   "name": "Vitality Coils",
+   "page": 110,
+   "text": [
+    "The potentia coil implanted in the initiates of the Cult Mechanicus is thoroughly integrated with both the biological and mechanical components of their frame. This most sacred implant assists in the regulation of everything from the devotee’s bioelectric reserves to his heart rate, becoming the lynchpin of his vital functions. In dire circumstances, a hardy servant of the Machine God can draw greater power into his potentia coil to supplement these functions and accelerate his body’s healing.",
+    "The character has learned to feed additional power to his potentia coil through electoo inductors, and can supercharge it to maximum capacity to restore lost Wounds. Once per game session when in the presence of a suitable power source, such as a portable generator or the power plant of one of his regiment’s fighting vehicles, he may make a Challenging (+0) Toughness Test as a Full Action. If he succeeds, he removes 1d5 Wounds, plus 1 Wound per additional Degree of Success he scores on the Test. He cannot remove Critical Damage this way. However, the restoration process is potentially volatile, and any irregularities in the power feed can have deadly consequences. If he fails the Test, he suffers 1 Damage ignoring armour and Toughness Bonus, plus 1 additional Damage for every three Degrees of Failure he scores on the Test."
+   ],
+   "tier": "3",
+   "prerequisites": "Implanted Potentia or Mechanicus Implants, Potentia Coil Induction, Toughness 45",
+   "aptitudes": "Toughness, Tech"
+  },
+  {
+   "name": "Wild Charge",
+   "page": 110,
+   "text": [
+    "The great bulk of an Ogryn makes for intimidating charges upon enemy battle lines, as blazing ripper guns and huge combat blades tear into the foe. These assaults are rarely anything approaching disciplined, but the frenzy of a massive abhuman soldier bearing down on his target often exceeds the value of a more coordinated assault. While Ogryns are not the only ones who can attack with such ferocity, few normal humans can match the brute might that their size grants them.",
+    "Whenever this character makes a Charge Action against a target with a Size Trait with a value smaller than his own, he may make a Challenging (+0) Opposed Strength Test against the target as a Free Action. If he wins the Opposed Test, his target suffers a –30 penalty to Tests to Dodge or Parry his attack."
+   ],
+   "tier": "2",
+   "prerequisites": "Strength 45, Berserk Charge",
+   "aptitudes": "Strength, Offence"
+  }
+ ]
+}

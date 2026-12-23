@@ -1,0 +1,61 @@
+---
+title: "Lightning Attack"
+slug: lightning-attack
+type: talent
+created: 2026-12-22
+updated: 2026-12-22
+lines: [dh1, rt, dw, bc, ow, dh2]
+tags: [talent, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
+sources:
+  - "dh1/dh1-core-rulebook p118"
+  - "rt/rt-corerulebook p102"
+  - "dw/dw-corerulebook p122"
+  - "bc/bc-core-rulebook p128"
+  - "ow/ow-core-rulebook p148"
+  - "dh2/dh2-core-rulebook p130"
+---
+
+# Lightning Attack
+
+## Requirements by game line
+
+| Source | Page | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|
+| DH1 Core Rulebook | 118 | — | Swift Attack | — |
+| RT Core Rulebook | 102 | — | Swift Attack | — |
+| DW Core Rulebook | 122 | — | Swift Attack | — |
+| BC Core Rulebook | 128 | 3 | Swift Attack | — |
+| OW Core Rulebook | 148 | 3 | Swift Attack | Weapon Skill, Finesse |
+| DH2 Core Rulebook | 130 | 3 | Swift Attack | Weapon Skill, Finesse |
+
+## Rules text
+
+As a Full Action, you may make three melee attacks on your Turn. This Talent replaces Swift Attack. You may not use the Dual Strike talent during a Lightning Attack Full Action.
+
+_Source: DH1 Core Rulebook, p. 118_
+
+### Rogue Trader
+
+The Explorer’s speed with weapons is legendary, allowing him to launch flurries of attacks. As a Full Action, the character may make three melee attacks on his Turn. The effects of this Talent replace those of Swift Attack rather than adding to them. The use of Lightning Attack may not be combined with Dual Strike. If the Explorer has the Two-Weapon Wielder Talent and is wielding two melee weapons, he gets the advantage of Lightning Attack with only one of the weapons, and a single attack with the other. If he has the Two-Weapon Wielder Talent and is wielding a melee weapon in one hand and a gun in the other, he gets the advantage of Lightning Attack with the melee weapon and a single attack with the gun.
+
+_Source: RT Core Rulebook, p. 102_
+
+Same text in: DW Core Rulebook p. 122.
+
+### Black Crusade
+
+The character’s speed with weapons is legendary, allowing him to launch flurries of attacks in melee. A Heretic with this Talent may make the Lightning Attack Combat Action (see page 238).
+
+_Source: BC Core Rulebook, p. 128_
+
+### Only War
+
+The character’s speed with weapons is unmatched, allowing him to launch flurries of attacks in melee. A Player Character with this Talent may make the Lightning Attack Combat Action (see page 246).
+
+_Source: OW Core Rulebook, p. 148_
+
+### Dark Heresy (2nd ed.)
+
+The Acolyte’s speed with weapons is unmatched, allowing him to launch flurries of attacks in melee. He can make the Lightning Attack action (see page 222).
+
+_Source: DH2 Core Rulebook, p. 130_

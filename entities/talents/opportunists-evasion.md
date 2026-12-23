@@ -1,0 +1,27 @@
+---
+title: "Opportunist's Evasion"
+slug: opportunists-evasion
+type: talent
+created: 2026-12-22
+updated: 2026-12-22
+lines: [rt]
+tags: [talent, line-rt]
+sources:
+  - "rt/rt-taucharacterguide p21"
+---
+
+# Opportunist's Evasion
+
+## Requirements by game line
+
+| Source | Page | Prerequisites |
+|---|---|---|
+| RT taucharacterguide | 21 | Agility 45, Hard Target |
+
+## Rules text
+
+Pathfinders are skilled at creating openings for their allies to exploit, both strategically and in personal combat. To manoeuvre a target into the optimal position for his allies to strike it down, a Pathfinder must often put himself in harm’s way, risking his life to expose a weakness in his enemy’s defences.
+
+Whenever this Explorer succeeds on a Dodge or Parry Test to avoid an attack made by an enemy within 20 metres, his allies gain a +20 bonus to Weapon Skill and Ballistic Skill Tests made against that foe until the beginning of this Explorer’s next Turn.
+
+_Source: RT taucharacterguide, p. 21_

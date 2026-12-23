@@ -1,0 +1,53 @@
+---
+title: "Crack Shot"
+slug: crack-shot
+type: talent
+created: 2026-12-22
+updated: 2026-12-22
+lines: [dh1, rt, dw, bc, ow]
+tags: [talent, line-dh1, line-rt, line-dw, line-bc, line-ow]
+sources:
+  - "dh1/dh1-core-rulebook p115"
+  - "rt/rt-corerulebook p97"
+  - "dw/dw-corerulebook p116"
+  - "bc/bc-core-rulebook p122"
+  - "ow/ow-core-rulebook p143"
+---
+
+# Crack Shot
+
+## Requirements by game line
+
+| Source | Page | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|
+| DH1 Core Rulebook | 115 | — | Ballistic Skill 40 | — |
+| RT Core Rulebook | 97 | — | Ballistic Skill 40 | — |
+| DW Core Rulebook | 116 | — | Ballistic Skill 40 | — |
+| BC Core Rulebook | 122 | 2 | Ballistic Skill 50 | — |
+| OW Core Rulebook | 143 | 2 | Ballistic Skill 50 | Ballistic Skill, Finesse |
+
+## Rules text
+
+You are able to target your shots at the places where they will inflict more harm. When your ranged attack deals Critical Damage, you deal an extra 2 points.
+
+_Source: DH1 Core Rulebook, p. 115_
+
+### Rogue Trader
+
+The Explorer can place his shots where they will inflict more harm: at creases, gaps, or joints in armour. When his ranged attack causes Critical Damage, add +2 to the Damage.
+
+_Source: RT Core Rulebook, p. 97_
+
+### Deathwatch
+
+The character can place his shots where they inflict more harm, at creases, gaps, or joints in armour. When the character’s ranged attack causes Critical Damage, add +2 to the Damage.
+
+_Source: DW Core Rulebook, p. 116_
+
+Same text in: OW Core Rulebook p. 143.
+
+### Black Crusade
+
+The character can place his shots where it inflicts more harm such as at creases, gaps or joints in armour. When the character’s ranged attack causes Critical Damage, add +2 to the Damage result.
+
+_Source: BC Core Rulebook, p. 122_

@@ -1,0 +1,25 @@
+---
+title: "Labyrinth Conditioning"
+slug: labyrinth-conditioning
+type: talent
+created: 2026-12-22
+updated: 2026-12-22
+lines: [dh1]
+tags: [talent, line-dh1]
+sources:
+  - "dh1/dh1-the-inquisitor-s-handbook p84"
+---
+
+# Labyrinth Conditioning
+
+## Requirements by game line
+
+| Source | Page | Prerequisites |
+|---|---|---|
+| DH1 The Inquisitor's Handbook | 84 | — |
+
+## Rules text
+
+Your mind is a carefully constructed maze of shut-outs and thought-dams designed to thwart the attempts of others who would learn what you wish to keep secret. You gain a +10 bonus on Deceive Tests when being questioned and to resist anyone using the Intimidate skill on you. You also have a +10 bonus to Willpower to resist Interrogation and mind reading effects such as Mind Scan. In the case of a Psychic Power effect, this bonus can be combined with bonuses to resist Psychic Powers from other Talents.
+
+_Source: DH1 The Inquisitor's Handbook, p. 84_

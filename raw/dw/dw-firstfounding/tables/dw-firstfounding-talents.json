@@ -1,0 +1,78 @@
+{
+ "slug": "dw-firstfounding",
+ "talents": [
+  {
+   "name": "GuerIlla traInInG",
+   "page": 19,
+   "text": [
+    "Left with an incredibly low number of men after the massacre at Istvaan V, the Raven Guard had to become masters of rapid deployment, stealth, and guerilla tactics. Each Battle-Brother was expertly trained in covert operations to help them deal with their incredibly low numbers. This training and tradition has carried on through the millennia, and members of the Raven Guard chapter are still revered for their ability to operate secretively and silently, even in their bulky power armour. The Battle-Brother does not take the penalties to Silent Move and Concealment normally inflicted by power armour."
+   ]
+  },
+  {
+   "name": "artIfIcer",
+   "page": 25,
+   "text": [
+    "The people of Nocturne and the Salamanders alike hold great respect for artisans and other skilled craftsmen, and every Battle-Brother of the Salamanders is trained to some degree in the skills of the smith. As a result, many Salamanders Space Marines carry into battle items of wargear which have been crafted by their own hands, or at least refined and embellished, and their arms and armour are often further refined over the long decades of the Battle-Brother’s service. When this Talent is purchased, select a single item of the Battle- Brother’s standard issue wargear, or an item that he has gained permanently from Signature Wargear Talents. That item is upgraded to Exceptional craftsmanship, or becomes Master-Crafted if it was already of Exceptional craftsmanship. The Battle-Brother must still possess the normal Renown Requirement to possess an item of higher craftsmanship. This Talent can be purchased multiple times, as limited by its availability in the advance scheme, and may be applied to the same item multiple times."
+   ]
+  },
+  {
+   "name": "born In tHe saddle",
+   "page": 33,
+   "text": [
+    "The White Scars are legendarily skilled at fighting whilst mounted upon bikes, their metal steeds serving more as an extension to the rider’s body than as a distinct object. A White Scars Space Marine mounted on a Bike or Attack Bike does not suffer any penalty for the vehicle’s size when performing the Dodge Reaction, and may attempt to turn up to 180 degrees in any direction (instead of the normal 90 degrees) by increasing the difficulty of any Drive Test by one degree, or attempting a Challenging (+0) Drive Test if none would normally be required."
+   ]
+  },
+  {
+   "name": "mental fortitude",
+   "page": 50,
+   "text": [
+    "The Ravenwing are required to possess absolute strength of character, unclouded by doubt or disloyalty and untroubled by spiritual turmoil or corruption. Each and every Battle- Brother of the Ravenwing must have exceptional mental fortitude, even by the high standards of the Astartes. The Battle-Brother gains a +20 bonus on all Tests to resist gaining Corruption or Insanity Points, and on all Tests to resist any mind-influencing effects (including but not limited to psychic powers) that would subvert, cloud, alter, or control his mind."
+   ]
+  },
+  {
+   "name": "deAtHWIng AssAUlt",
+   "page": 51,
+   "text": [
+    "The Deathwing favour rapid teleport attacks, appearing literally from nowhere (often collaborating with Ravenwing squadrons to ensure precision) to deliver overwhelming force against an unprepared enemy. Teleportation is the easiest way to strike from nowhere in Terminator Armour, but other methods work as effectively for a veteran of countless wars. Against an enemy who is Surprised or Unaware, the Battle- Brother’s attacks gain the Proven (3) quality."
+   ]
+  },
+  {
+   "name": "patient hunter",
+   "page": 61,
+   "text": [
+    "The Battle-Brother understands well that stealth is not merely a matter of silence and shadow, but of timing and awareness, and he can elude the gaze of his enemies simply by understanding what they can see and hear, and always being where they aren’t looking. The Battle-Brother may treat the Concealment, Shadowing and Silent Move Skills as if they were Perception-based Skills. This means that they will, for example, benefit from the Wolf Senses Solo Mode Ability. The effects of this talent do not apply if the Battle-Brother is wearing Terminator Armour."
+   ]
+  },
+  {
+   "name": "sudden attack",
+   "page": 61,
+   "text": [
+    "The Battle-Brother is well-versed in the arts of surprise and disruption, and can stall large numbers of enemies with careful planning and cunning. When attacking a Horde which is unaware of his presence, using ranged weapons or placed explosives, the Battle-Brother deals an additional 1d10 damage to the Horde’s Magnitude, and the Horde must make a Hard (–20) Pinning Test or become Pinned (see page 248 of the Deathwatch rulebook)."
+   ]
+  },
+  {
+   "name": "mentor",
+   "page": 64,
+   "text": [
+    "The Wolf Priest has seen much and learned much, and now passes that hard-won insight to his Battle-Brothers. Many of the oldest Wolf Priests have seen the lives of heroes pass before them, and given guidance to virtually peerless warriors during their youth. While in Squad Mode, all of those in Support Range of the Wolf Priest add +10 to all Tests made with any Skill which the Wolf Priest is trained in. Additionally, the Wolf",
+    "Priest may spend a Fate Point on behalf of any other member of the Kill-Team within Support Range, granting one of the normal benefits of spending a Fate Point to that character."
+   ]
+  },
+  {
+   "name": "tyrannic war stratagem",
+   "page": 71,
+   "text": [
+    "The Battle-Brother’s hard-won experience against the Tyranids has resulted in him mastering, or in some cases even devising, a variety of unusual strategies intended to combat the unique menace of the Great Devourer. The Battle-Brother gains a +10 bonus on all Tactics Tests that relate specifically to combating the Tyranids, and gains a single one of the Stratagems described below. This Talent may be purchased multiple times, each time requiring that a different Stratagem be selected. The bonus to Tactics Tests remains at +10 no matter how many times the Talent is purchased. Bulwark: The Battle-Brother has stood his ground in the face of endless swarms of Tyranids, a veritable sea of claws, teeth and chitin crashing against him. When fighting against a Horde, the Battle-Brother may attempt to Parry melee attacks, but suffers a penalty equal to half the Horde’s Magnitude (rounding up) on the Test, due to the sheer number of creatures attacking. Cleansing Flame: The agility of many Tyranids is startling, permitting them to evade even the burning jets of promethium produced by Flamer weaponry, but the Battle-Brother is wise to their trickery. Any creature attempting an Agility Test to avoid being hit by a Flame weapon must re-roll successful Tests. Against Hordes of Tyranids, the amount of random Magnitude damage dealt by a Flame weapon may be rolled twice, selecting the highest result. Grenadier: Amongst the best-known of the stratagems devised by the Tyrannic War Veterans, the use of Krak",
+    "Grenades to slay monstrous foes in melee is a risky but rewarding tactic. The Battle-Brother may use a Krak Grenade as his chosen weapon for any Charge Attack, Standard Attack or All-Out Attack action, suffering a –20 penalty to hit due to the difficulty of the attack. However, if the attack roll succeeds, the Battle-Brother deals the normal damage of an Astartes Krak Grenade (with its associated Pen value), adding +1 to the Pen for every Degree of Success on the attack roll (to represent the grenade being thrust into vulnerable points in the creature’s carapace). Master of Venoms: Typically, any poison employed against Tyranids will be useless against the following generation of creatures, rendering commonly-used toxins largely irrelevant against the Tyranids. The Battle-Brother may concoct a new toxin during the preparation phase of a mission, which will be effective against the Tyranids for a time. For the duration of the mission, a single non-powered weapon (i.e., not a chainsword, power sword, force weapon, etc) may be given the Toxic quality, and he may requisition special poisondelivery bolter shells for 5 requisition per clip, which deal –2 damage but gain the Toxic quality. All weapons the Battle- Brother wields with the Toxic quality may affect Tyranids in spite of their normal immunity to poisons. Slaughter the Swarm: The seething, endless tides of lesser Tyranids are a struggle to deal with even using massive firepower, but the Battle-Brother has learned to place his shots for maximum effect. When calculating the number of hits inflicted against a Horde, the Battle-Brother scores a number of bonus hits (after all other modifiers) equal to either his Intelligence Bonus or his Perception Bonus (whichever is higher). Withdraw: The terrifying onslaught of swift creatures such as Genestealers is deadly even to the Astartes, and many warriors have fallen to the razor-sharp talons of these creatures. Those who survive such attacks learn the value of evasion at all costs, hurling themselves beyond the reach of those deadly claws. The Battle-Brother, if engaged in melee, may attempt to disengage from combat when Dodging by taking a –20 penalty on the Dodge Test. If the Test is successful, the Battle-Brother moves his Agility Bonus in metres and is prone, but no longer in melee."
+   ],
+   "groups": "Bulwark, Cleansing Flame, Grenadier, Master of Venoms, Slaughter the Swarm, Withdraw"
+  },
+  {
+   "name": "honour or death",
+   "page": 73,
+   "text": [
+    "The Battle-Brother is a champion of the Ultramarines and of the Adeptus Astartes as a whole, and stands defiant against the mightiest of foes. It is his duty and his honour to face enemy champions in battle, and often to deal the killing blow against such creatures. Once per combat, when attacking an enemy Elite- or Master-level creature in melee, the Battle- Brother may choose to gain one of the following benefits: his weapon gains the Proven (3) quality, his weapon gains the Felling (1) quality, his weapon gains the Razor-Sharp quality, or he receives an additional +1 Renown (if Elite) or +1d5 Renown (if a Master) if he slays the creature single-handed."
+   ]
+  }
+ ]
+}

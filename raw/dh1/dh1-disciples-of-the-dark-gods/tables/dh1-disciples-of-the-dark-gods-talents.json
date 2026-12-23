@@ -1,0 +1,85 @@
+{
+ "slug": "dh1-disciples-of-the-dark-gods",
+ "talents": [
+  {
+   "name": "Psychic Spite",
+   "page": 27,
+   "text": [
+    "Few emotions echo louder in the warp than unrestrained malice and hatred, particularly when driven by the madness and bitterness that consumes many rogue psykers and witches. Some powerful psykers learn the art of channelling their own pain and spite into their powers, rending and blasting their enemies with the force of their hatred. When manifesting a Psychic Power that causes direct injury (i.e., has a Damage listing) in conjunction with the use of the Corpus Conversion talent, the attack’s Damage roll gains the Tearing Quality."
+   ],
+   "prerequisites": "Psy Rating 4, Corpus Conversion."
+  },
+  {
+   "name": "Psychic Supremacy",
+   "page": 27,
+   "text": [
+    "The levels of godlike power attained by the greatest psykers are enough to set themselves apart from their inferiors. This preeminence is not simply in terms of the raw force they wield, but the ease and subtlety that they are able to apply when they focus their minds to manifest their abilities not as a sledgehammer, but as a scalpel. When using half or less of their maximum possible Power Dice when manifesting a power from their chosen Discipline, the psyker ignores the first “9” rolled when determining if Psychic Phenomena are generated (although the number still counts towards beating the power’s Threshold, etc.). A second or subsequent “9” result in the same Power Roll generates phenomena as normal. Additionally, detecting or tracing a Psychic Power used in this way suffers a –10 Penalty."
+   ],
+   "groups": "Biomancy, Divination, Pyromancy, Telekinetics, Telepathy.",
+   "prerequisites": "Psi Rating 5, Discipline Focus Talent for the chosen Talent Group."
+  },
+  {
+   "name": "Psychic Vampire",
+   "page": 27,
+   "text": [
+    "Some of the most black-hearted witches and rogues develop a taste for killing with their powers that goes beyond mere sadism or megalomania, becoming a terrible addiction. In time and if they have the power, some eventually learn to feed upon the release of psychic potential that occurs when a sentient creature’s life is extinguished, stealing the merest fraction of their victim’s life energy to feed their own. Every time the psyker kills an intelligent, self-willed creature not of the Warp (this power does not work on daemons, servitors, animals, and machines, for example) directly with psychic energy, he may immediately heal 1d5–1 lost Wounds by passing a Challenging (+0) Willpower Test. He cannot gain “extra” Wounds. The use of this Talent is a Free Action. For Player Characters, each use of this Talent inflicts 1d5–2 Corruption Points and is Addictive (see Mental Disorders on page 234 of Dark Heresy)."
+   ],
+   "prerequisites": "Psy Rating 4, 30+ Corruption Points (if a Player Character), one or more Psychic Powers that can be used to directly kill with psychic energy (Bio-Lightning, Blood Boil, Psychic Blade, Soul Killer, etc.)."
+  },
+  {
+   "name": "Sorcerer",
+   "page": 118,
+   "text": [
+    "You may utilise the powers of sorcery and channel the power of the warp through a combination of esoteric lore, skill, and focused will. You count as having an effective Psy Rating of 2 (roll 2d10, etc.) and may learn a number of Arcana powers equal to three times your Willpower bonus, with Major powers counting as two powers each, without the necessity of further Talents. When choosing Arcana powers, you are not bound by a particular type of power (such as the psyker Discipline framework), as sorcery is a fragmented and contradictory business. Characters, however, can only fill these power slots by seeking and mastering the rituals independently (either by dangerous experimentation, ancient lore, or dark bargains) and cannot be develop them naturally. If a Character who already has a Psy Rating gains this Talent, it works differently (see page 119)."
+   ],
+   "prerequisites": "Intelligence 35, Willpower 35, Forbidden Lore (Warp or Daemonology) +10 or Scholastic Lore (Occult) +10."
+  },
+  {
+   "name": "Master Sorcerer",
+   "page": 118,
+   "text": [
+    "Your mastery of the dark arts is great, and you have learned to avoid the pitfalls that beset lesser practitioners of the craft, channeling far more raw power than most. You count as having an effective Psy Rating of 4 (roll 4d10, etc.), a +10 bonus to Daemonic Mastery Tests, and are immune to the effects of Daemonic Presence. Master sorcerers are extraordinarily rare, rarer perhaps even than alpha-level psykers, and with good reason, as few possess the dedication and strength of mind to enact their will on the warp in this way. Most are destroyed before they attain such skill. If a character with a normal Psy Rating gains this Talent, it works differently (see page 119)."
+   ],
+   "prerequisites": "Intelligence 40, Willpower 50, Sorcerer."
+  },
+  {
+   "name": "Minor Arcana",
+   "page": 118,
+   "text": [
+    "You have acquired an additional Minor Arcana power over the amount usually allowed. This must be learned or researched as normal."
+   ],
+   "prerequisites": "Sorcerer."
+  },
+  {
+   "name": "Major Arcana",
+   "page": 118,
+   "text": [
+    "You have acquired an additional Major Arcana power over the amount usually allowed. This must be learned or researched as normal."
+   ],
+   "prerequisites": "Willpower 45, Sorcerer."
+  },
+  {
+   "name": "Sublime Arts",
+   "page": 118,
+   "text": [
+    "You may utilise your sorcery without the usual needs for obvious vocalisations, gestures, and the like, simply enacting the patterns needed mentally by sheer dint of concentration and unyielding mental strength. However, the Threshold of Arcana powers used this way is increased by an additional +2."
+   ],
+   "prerequisites": "Perception 40, Intelligence 45, Sorcerer."
+  },
+  {
+   "name": "Consumed by Spite",
+   "page": 127,
+   "text": [
+    "The soul and mind of a Pilgrim of Hayte has been so damaged and consumed by bitterness and malice that there is room for little else. Physical suffering has little meaning to one, other than the pleasure of inflicting it on others. Those with the Talent receive a +10 bonus to resist Fear and any attempt to directly control or influence their minds. In addition, they receive a +30 bonus to resist the effects of Intimidation and Interrogation. They may also ignore the effects of being Stunned with a successful Difficult (–10) Willpower Test."
+   ]
+  },
+  {
+   "name": "Touched by The Fates",
+   "page": 189,
+   "text": [
+    "The NPC has a number of Fate Points equal to half his Willpower Bonus (rounding up). He may use these Fate Points in exactly the same way as Player Characters and may even “burn” a Fate Point to survive death and destruction (if possible), although this should always happen “off camera.” If in any given situation the NPC would be defeated and the scenario resolved in the Acolytes’ favour, the NPC will return another day (probably for revenge!). In addition, the rules for Righteous Fury also apply to this NPC."
+   ],
+   "prerequisites": "Non Player Characters only, they must have free will, and may not be applied to Daemons and other non-living creatures."
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "slug": "dh1-the-radical-s-handbook",
+ "talents": [
+  {
+   "name": "Daemonic Essence",
+   "page": 69,
+   "text": [
+    "The daemon is bound to your flesh and being. When it rises to the surface, it suffuses your blood and bones, insinuates itself into your thoughts, and touches all around with the shadow of the warp. Once activated, this Talent has a number effects listed below that last for 10 Rounds of combat, or 1 minute of narrative time. At the end of this time the effects of this Talent end. While this Talent is active the character is subject to the following rules: • The character has the Daemonic, Dark Sight, From Beyond, and Warp Instability Traits. • The character generates a Daemonic Presence. Within an area equal to the character’s Willpower all other characters (friend and foe alike) suffer a –10 penalty to Willpower Test. Within this area all characters experience a single phenomenon that is generated randomly from Table 12-8: Daemonic Phenomena on page 357 of the Dark Heresy Rulebook."
+   ]
+  },
+  {
+   "name": "Monster Beneath the Skin",
+   "page": 70,
+   "text": [
+    "While the daemon within you reigns, the monster that is lurking beneath your skin and behind your eyes is visible to all: your body warps, phases and changes as you are flooded with raw daemonic power. Once activated, this Talent has a number of effects listed below that last for 10 Rounds of combat, or 1 minute of narrative time. At the end of this time the effects of this Talent end. While this Talent is active the character is subject to the following rules: • The character gains the following Traits: Fear (2), Improved Natural Weapons (that also have a Pen of 3 and the Tearing quality), and Unnatural Strength (x2) (Note: This substitutes for, rather than stacks with, any Unnatural Strength Trait that the character already has). • The character gains a randomly determined Unholy Change (roll on Table 12-7: Unholy Changes on page 356 of the Dark Heresy Rulebook). The effects of this Unholy Change are different every time the character’s Daemonic Talents are activated. Once this Talent is no longer active, the character’s appearance will return to normal."
+   ],
+   "prerequisites": "Daemonic Essence"
+  },
+  {
+   "name": "Power of the Warp",
+   "page": 70,
+   "text": [
+    "The power of the warp flows through you when the daemon within is unleashed, allowing you to violate reality with powerful sorceries and psychic power. Once activated, this Talent has a number effects listed below that last for 10 Rounds of combat, or 1 minute of narrative time. At the end of this time the effects of this Talent end. While this Talent is",
+    "active the character is subject to the following rules: The character gains a Psy-rating of 4 and may choose a number of Psychic Powers and/or Sorcery Arcana equal to his Willpower Bonus. The character does not suffer Psychic Phenomena or Perils of the Warp when using his powers, but when a 9 is rolled on the power dice, the character suffers an automatic Wound for every 9 rolled. These Wounds are not reduced by Toughness, Armour or any other effect, and any Critical Damage results will default to Energy Damage to the Head."
+   ]
+  },
+  {
+   "name": "Ruin Incarnate",
+   "page": 70,
+   "text": [
+    "Note: This Talent is automatically gained when a character with the Daemon Vessel Elite Advance package reaches 91 Corruption Points."
+   ],
+   "prerequisites": "Daemonic Essence and 91 Corruption points"
+  },
+  {
+   "name": "Sorcerer",
+   "page": 169,
+   "text": [
+    "The Acolyte may use the powers of sorcery to channel the warp through a combination of esoteric lore, skill and focused will. He counts as having an effective Psy Rating of 2 and may learn a number of Arcana powers equal to three times his WP Bonus. Major powers count as two powers when determining the amount of powers a sorcerer can learn. When choosing Arcana powers, the sorcerer is not bound by a particular type of power (such as the psyker’s Discipline framework), as sorcery is a fragmented and contradictory business. Characters, however, can only fill these power slots",
+    "by seeking and mastering the rituals independently, either by dangerous experimentation, ancient lore, or dark bargains, and cannot be develop them naturally."
+   ],
+   "prerequisites": "Intelligence 35+, Willpower 35+, Forbidden Lore (Demonology or Warp) +10."
+  },
+  {
+   "name": "Master Sorcerer",
+   "page": 170,
+   "text": [
+    "The Acolyte’s mastery of the dark arts is great, and he has learned to avoid the pitfalls that beset lesser practitioners of the craft. He may channel far more raw power than most and counts as having an effective Psy Rating of 4, a +10 bonus to Daemonic Mastery Tests, and is immune to the effects of Daemonic Presence. Master sorcerers are extraordinarily rare, and with good reason. Few possess the dedication and strength of mind to enact their will on the warp in this way, and most are destroyed before they attain such skill."
+   ],
+   "prerequisites": "Intelligence 40+, Willpower 50+, Sorcerer, Forbidden Lore (Demonology or Warp) +20."
+  },
+  {
+   "name": "Minor Arcana",
+   "page": 170,
+   "text": [
+    "The sorcerer has acquired an additional Minor Arcana Power over the amount usually allowed; this must be learned or researched as normal."
+   ],
+   "prerequisites": "Sorcerer."
+  },
+  {
+   "name": "Major Arcana",
+   "page": 170,
+   "text": [
+    "The sorcerer has acquired an additional Major Arcana Power over the amount usually allowed; this must be learned or researched as normal."
+   ],
+   "prerequisites": "Willpower 45+, Sorcerer."
+  },
+  {
+   "name": "Sublime Arts",
+   "page": 170,
+   "text": [
+    "The sorcerer may use his powers without the usual need for obvious vocalisations, gestures, and the like, simply enacting the patterns needed mentally by sheer dint of concentration and unyielding mental strength. However, the Threshold of Arcana Powers used this way is increased by an additional +2."
+   ],
+   "prerequisites": "Perception 40+, Intelligence 45+, Sorcerer."
+  },
+  {
+   "name": "Fuelled by Flesh",
+   "page": 170,
+   "text": [
+    "In manifesting their powers, many sorcerers practice some form of self-mutilation in order to further augment and empower their incantations with their own suffering and bodily sacrifice. Each time an arcana is unsuccessfully manifested, the sorcerer with this talent can opt to re-roll the dice at the cost of inflicting 1d5 Damage on themselves (Armour, Toughness Bonus, and other protections do not apply to this Damage). An unfortunate side-effect is that it leaves the sorcerer’s flesh a mangled mess of cuts and wounds in a state of constant recovery and open to infection. As a result, the sorcerer suffers –20 to resist the effects of diseases and poisons, and if wounded by a Toxic weapon, he suffers an additional 1d10 points of damage with no reduction from his Armour or Toughness Bonus."
+   ],
+   "prerequisites": "Sorcerer."
+  }
+ ]
+}

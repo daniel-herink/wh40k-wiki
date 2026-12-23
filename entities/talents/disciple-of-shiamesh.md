@@ -1,0 +1,25 @@
+---
+title: "Disciple of Shiamesh"
+slug: disciple-of-shiamesh
+type: talent
+created: 2026-12-22
+updated: 2026-12-22
+lines: [rt]
+tags: [talent, line-rt]
+sources:
+  - "rt/rt-the-soul-reaver p101"
+---
+
+# Disciple of Shiamesh
+
+## Requirements by game line
+
+| Source | Page | Prerequisites |
+|---|---|---|
+| RT The Soul Reaver | 101 | Chem-Use +20, Scholastic Lore (Chymistry) +20 |
+
+## Rules text
+
+The Dark Eldar have an appreciation for poisoning as an art form, and some choose to master that art, becoming the deadliest and most skilful of poisoners. This character may spend a Fate Point to automatically pass a Chem-Use Test, succeeding by a number of Degrees of Success equal to his Intelligence Bonus. In addition, when wielding any weapon which has the Toxic Quality, the Dark Eldar adds his Intelligence Bonus to the weapon’s Damage. He also adds the Felling (1) Quality to the weapon if it does not already have that Quality, or increases its Felling Quality by 1 if it does.
+
+_Source: RT The Soul Reaver, p. 101_

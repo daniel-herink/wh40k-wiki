@@ -1,0 +1,45 @@
+---
+title: "Weapon-Tech"
+slug: weapon-tech
+type: talent
+created: 2026-12-22
+updated: 2026-12-22
+lines: [dw, bc, ow, dh2]
+tags: [talent, line-dw, line-bc, line-ow, line-dh2]
+sources:
+  - "dw/dw-corerulebook p130"
+  - "bc/bc-core-rulebook p135"
+  - "ow/ow-core-rulebook p154"
+  - "dh2/dh2-core-rulebook p134"
+---
+
+# Weapon-Tech
+
+## Requirements by game line
+
+| Source | Page | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|
+| DW Core Rulebook | 130 | — | Techmarine | — |
+| BC Core Rulebook | 135 | 1 | Tech Use +10, Intelligence 40 | — |
+| OW Core Rulebook | 154 | 1 | Tech Use +10, Intelligence 40 | Intelligence, Tech |
+| DH2 Core Rulebook | 134 | 1 | Intelligence 40, Tech Use +10 | Intelligence, Tech |
+
+## Rules text
+
+It is in the nature of a Techmarine to become concerned with learning the blessed and secret intricacies of weaponry. Once per combat, the Techmarine can enhance his weapon or seek out the weak points in an opponent’s armour, increasing the Techmarine’s deadliness. The effects of this mean that for one Round per combat encounter, a weapon personally wielded by the Techmarine from the Melta, Plasma, Power, or Exotic category increases its Damage and Penetration by an amount equal to the character’s Intelligence Bonus.
+
+_Source: DW Core Rulebook, p. 130_
+
+### Black Crusade
+
+The character has developed an extensive understanding of advanced technological weapons and their functions, opening them up and learning what makes them tick, hum or click. Once per combat, the character can enhance his weapon increasing it firepower and deadliness. For one Round per combat Encounter, a weapon personally wielded by the character from the Melta, Plasma, Power, or Exotic category increases its Damage and Penetration by an amount equal to his Intelligence Bonus.
+
+_Source: BC Core Rulebook, p. 135_
+
+Same text in: OW Core Rulebook p. 154.
+
+### Dark Heresy (2nd ed.)
+
+The Acolyte calls upon the blessings of the Omnissiah, channelling his faith into his weapon and performing armament rituals to more readily smite his foes. Once per combat encounter, as a Free Action, this character may enhance any Melta, Plasma, Power, or Exotic weapon he is personally wielding. This increases the weapon’s damage and penetration by an amount equal to the character’s Intelligence bonus until the end of the round.
+
+_Source: DH2 Core Rulebook, p. 134_

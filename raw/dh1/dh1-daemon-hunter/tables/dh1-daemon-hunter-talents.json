@@ -1,0 +1,132 @@
+{
+ "slug": "dh1-daemon-hunter",
+ "talents": [
+  {
+   "name": "Warp Bane",
+   "page": 121,
+   "text": [
+    "Grey Knights have access to a series of new Talents during their psychic training.",
+    "The Grey Knight triggers only a single Psychic Phenomena regardless of the number of 9's rolled on the power dice. If the Grey Knights are using Brotherhood of Psykers to activate a psychic power then the Grey Knight acting as the powers focus triggers the Psychic Phenomena regardless of whose Power Die results in a 9."
+   ]
+  },
+  {
+   "name": "Brotherhood of Psykers",
+   "page": 121,
+   "text": [
+    "Grey Knights have access to a series of new Talents during their psychic training.",
+    "The Grey Knight is trained in the skill of combining his power with others. Only Grey Knights with this Talent may act as a focus or lend their own psychic power to an attempt to Combine Powers."
+   ]
+  },
+  {
+   "name": "Psy-weapon Attunement",
+   "page": 121,
+   "text": [
+    "Grey Knights have access to a series of new Talents during their psychic training.",
+    "The Grey Knight can attune his Psybolt or Psyflame ammunition to his psychic powers. When firing a weapon with Psybolt ammunition, Psyflame ammunition or a Nemesis Force weapon he treats the weapon as having the Proven Quality equal to his base Psy Rating (see page 130)."
+   ]
+  },
+  {
+   "name": "Focus of the Justicar",
+   "page": 121,
+   "text": [
+    "Grey Knights have access to a series of new Talents during their psychic training.",
+    "The Grey Knight is experienced in acting as the Focus for combined psychic powers. Brothers who aid the psyker may roll half their Psy Rating in support of the character’s combined psychic power rather than their full Psy Rating. If they do so they are not restricted to a Half Action on their next turn but still cannot use a power of their own."
+   ]
+  },
+  {
+   "name": "Feared by the Warp",
+   "page": 121,
+   "text": [
+    "Grey Knights have access to a series of new Talents during their psychic training.",
+    "The character does not falter when acting as a focus for his brothers’ psychic powers. When he is acting as the Focus, only this character's Power Dice are used to determine whether or not the power causes a Psychic Phenomenon. The character must roll at least one Power Dice when activating the psychic power."
+   ]
+  },
+  {
+   "name": "Malleus conditioning",
+   "page": 44,
+   "text": [
+    "Many Inquisitors of the Ordo Malleus expend considerable effort to make sure that their agents are well protected against the Daemons of the Warp. As such, any character with this Talent ignores the negative modifier to Willpower Tests from the Daemonic Presence Trait. In addition, the character is immune to Warp Shock. The character still gains Insanity as normal, but does not gain Corruption from Warp Shock."
+   ]
+  },
+  {
+   "name": "intellectualiZation",
+   "page": 50,
+   "text": [
+    "The character is adept at rationalizing words and text and stripping them of their power over him. If called to make a Test against Fear, Insanity or Corruption as a result of reading or hearing forbidden words or language (such as from reading a corrupted tome), the character may reroll any failed Willpower Tests substituting his Intelligence for Willpower on the reroll."
+   ]
+  },
+  {
+   "name": "sPeed reading",
+   "page": 50,
+   "text": [
+    "Through years of practice the character has developed the ability read text at an astonishing rate. The character may make a Challenging (+0) Literacy Test to read text at the rate of 20 pages per minute, plus an additional 5 pages per minute per degree of success. The character automatically passes any Total Recall Tests required of him to recall the information within the book."
+   ]
+  },
+  {
+   "name": "aura oF FaitH",
+   "page": 50,
+   "text": [
+    "Daemonic entities reel from the Acolyte, their daemonic powers cleansed in his presence. Any Daemon within a radius equal to the Acolyte's Willpower Bonus in meters suffers 1d5 damage if it fails a Warp Instability Test plus an additional 1d5 damage per degree of failure. This damage is not affected by armour or Toughness Bonus."
+   ]
+  },
+  {
+   "name": "rite oF BanisHMent",
+   "page": 50,
+   "text": [
+    "This rite is closely guarded, written only in the most sacred texts and taught only to experienced Banishers. With this rite the Daemonic can be banished from the material world. The character chooses a single daemonic entity and spends three Rounds inscribing holy symbols into the floor in up to a 10m radius. The targetted daemon need not be present at the time of the inscribing. While in the area the chosen daemon does not benefit from the Daemonic Trait and may not enter or leave the area unless it passes a Very Hard (–30) Willpower Test."
+   ]
+  },
+  {
+   "name": "cult BrieFing",
+   "page": 52,
+   "text": [
+    "The character has undergone indoctrination so that he may blend into a Chaos cult. Depending on the type of cult he has been tasked with infiltrating, he gains the following benefits: Political: The character has spent weeks memorizing the intricate relationships of noble families, powerful local Governors, cabinet advisors and military personnel. The character may treat all Common Lore Skills as Basic Skills. In addition, he is treated as having the Total Recall Talent when attempting to recall someone's name within one world’s political or social elite. Heretek: The character has spent hours alongside Tech-Priests, learning their ways and examining their mannerisms. He has been implanted with a single augmetic designed to appear \"questionable\" to Mechanicus observers. He is trained in the Tech- Use Skill and gains one of the following Talents: Autosanguine, Logis Implant, Orthoproxy or Technical Knock. Pleasure: Steady doses of poison within controlled environments, chemical treatments, and dozens of surgeries have prepared the character to resist the call of a pleasure cult while simultaneously making them look like a perfect candidate. The character gains +5 Fellowship and chooses either the Chem-Geld or Decadence Talent. Infestation: These cults can be some of the hardest to infiltrate, requiring years of training and surgery to prepare an Acolyte to be a plausible candidate. The character is trained in the Medicae Skill and gains the Hardy Talent. Blood: Endless hours of martial training and physical conditioning have prepared the Acolyte to impress cult members with his martial prowess. The character gains the Melee Weapon Training (any, choose one) and Frenzy Talents. Culture: Hypno-indoctrination and months of linguistic drills have prepared the character to blend seamlessly in with a society alien to his own and work his way into the halls of power. The character chooses one Homeworld other than his own and gains all the Traits associated with that Homeworld (both negative and positive)."
+   ]
+  },
+  {
+   "name": "daeMonYM (Minor, lesser, and greater)",
+   "page": 54,
+   "text": [
+    "Daemonym is a series of Talents available to the Daemonym Seeker, reflecting the character's growing knowledge of the daemon's True Name and special training in how to use that name against the daemon. This is a difficult undertaking, as the True Name of a Greater Daemon is usually very long and quite complex. Pronunciation must be exact, and the name may even have a melody, requiring the name to be sung. The GM should create the Daemon, if there is not a suitable one already in the campaign, and careful planning should be taken with regards to the character's motivations and how this zealous pursuit will effect the game. Minor daeMonYM",
+    "The character has begun to understand the very basics of the subject's True Name, granting a certain level of control over the worshippers of the daemon. While the devoted cult may know nothing of the daemon's true nature they are still susceptible to coercion and subtle manipulation by those who do understand the nature of the beast. Effect: When dealing with human cultists who are servants of the chosen daemon, the character gains a +10 bonus to any Interaction Tests and may even command them as if the cultists are his subordinates per the GM’s discretion. lesser daeMonYM",
+    "At this stage of his studies, the Seeker understand the True Name of the daemon on a conceptual level, giving him a great deal of power. While not in full control, the Daemonym allows the Seeker to sap much of the fearsome strength away from their powerful foe. Effect: The character gains +10 WS on any melee attacks against his chosen daemon and any of its minions. The GM has the final say on what counts as such a minion. Furthermore, any melee weapon counts as Sanctified against the daemon and his minions when the character wields it. greater daeMonYM",
+    "The Acolyte has mastery over his foe's True Name, understanding all its subtle nuances and pronunciation. While many may view this knowledge as heresy, some within the Ordo Malleus know that this gives the Seeker great power against his chosen enemy. Effect: The character is capable of performing the intricate reading of the daemon's True Name from the Liber Daemonic (or similar text) and may banish the daemon with this knowledge. As a Full Action the character makes a Literacy Test opposed by the daemon's Willpower or Toughness (player's choice) dealing 1d10 damage per degree of success that cannot be reduced by armour (but may be reduced by Toughness). The damage counts as Sanctified and is of any type the GM feels is appropriate. The daemon's True Name may require more than a Full Action to recite, but the mere act of doing so deals damage to the daemon every round."
+   ]
+  },
+  {
+   "name": "sicarius tutoring",
+   "page": 56,
+   "text": [
+    "Each Acolyte receives different training from their Ordo Sicarius contacts before returning to the service of the Ordo Malleus. When this Talent is purchased the Acolyte gains a different benefit depending upon his career, as follows: Adept: The character is forced to memorized a staggering number of reasonable responses to common inquiries, allowing him to craft logical lies quickly. The character may use Intelligence in place of Fellowship for all Deceive Tests. Arbitrator: The character has spent countless hours tracking masters of the arts of stealth, honing an ability to notice even the faintest traces of a target's passing. The character gains the Talented (Shadowing) Talent. Assassin: The character is forced to remain motionless for days a time, his exact position monitored by servitors for even the slightlest twitch. The character gains the Talented (Concealment) Talent. Battle Sister: Learning from some of the most skilled swordsmen the Ordo Sicarius has to offer, the Battle Sister learns to trust the Chainsword as she would her Bolter. The character gains the Swift Attack Talent. Cleric: Months of working alongside the most resolute murderers in the Calixis Sector has taught the character how to unnerve even these hardened men. The character gains the Disturbing Voice Talent. Guardsman: The weapon training of the character is augmented further by experts within the Ordo Sicarius. The character gains an Exotic Weapon Training Talent of his choice. Imperial Psyker: The Ordo tests the physical limitations of the character mercilessly. The character gains one additional Wound. Scum: A myriad of false identities, pulled strings, and brazen lies has created a persona with contacts in a useful orginization. The Acolyte gains a Peer Talent of his choice. Tech-Priest: The character studies hundreds of logistaristic formulae that map out the most successful line of questioning for advantageous results. The character may use Intelligence in place of Fellowship for all Inquiry Tests."
+   ]
+  },
+  {
+   "name": "Blessed FlaMe",
+   "page": 58,
+   "text": [
+    "Specialized training in holy litanies of maintenance combined with blessed promethium allows the Acolyte to bring his flamers to bear against daemons with potent effect. The character treats all Flame weapons as having the Sanctified Trait (see page 66). So skilled is the character with flamer weaponry that he can even use an Astartes Incenerator (see page 132) without the penalty for not being an Adeptus Astartes."
+   ]
+  },
+  {
+   "name": "FlaMes oF FaitH",
+   "page": 58,
+   "text": [
+    "The Acolyte’s faith in both the God-Emperor of Mankind and his trusted weapon causes Psyflame ammunition to burn even brighter. The acolyte is treated as having a Psy Rating of 3 when using weapons loaded with Psyflame Ammunition."
+   ]
+  },
+  {
+   "name": "MecHadendrite use (tecHsorcist)",
+   "page": 60,
+   "text": [
+    "The Techsorcist has chosen to alter one of his mechadendrites to assist in his duties. This mechadendrite has special electronic wards put in place to resist the effects of corruption from Chaos-infested machine spirits. It also houses a small memory unit for storing proscribed documents and is set to automatically wipe itself upon removal of the mechadendrite or the death of the Techsorcist. When using a mechadendrite the Techsorcist gains a +10 to Forbidden Lore (Tech- Heresy) rolls, and a +10 to all Tech-Use Tests when interfacing with a corrupted machine spirit."
+   ]
+  },
+  {
+   "name": "eMPeror's tarot",
+   "page": 62,
+   "text": [
+    "Once per Game Session, the Psyker may read the portents of the Emperor's Tarot. This requires a psychic power roll with a Threshold of 12. Should he succeed, the character has divined the truth of a situation, reading the strands of time to see a fragment of the future and past at once. The character may make a single Common Lore, Scholastic Lore, or Forbidden Lore Test treating the Skill as trained. If the Acolyte has the Skill trained he may instead reroll the Test if failed. The character is also prone to visions of the future during his use of the Emperor's Tarot and the GM may wish to seed prophetic glimpses into the use of this psychic power."
+   ]
+  }
+ ]
+}

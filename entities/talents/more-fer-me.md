@@ -1,0 +1,25 @@
+---
+title: "More Fer Me!"
+slug: more-fer-me
+type: talent
+created: 2026-12-22
+updated: 2026-12-22
+lines: [rt]
+tags: [talent, line-rt]
+sources:
+  - "rt/rt-intothestorm p66"
+---
+
+# More Fer Me!
+
+## Requirements by game line
+
+| Source | Page | Prerequisites |
+|---|---|---|
+| RT intothestorm | 66 | Ork, Weapon Skill 40 |
+
+## Rules text
+
+When confronted by numerous foes, the Ork is only encouraged by the prospect of so many enemies. When outnumbered in melee, he gains the same bonus to hit as his enemies would. This bonus applies even if he has the Combat Master Talent, which would deny his enemies the outnumbering bonus.
+
+_Source: RT intothestorm, p. 66_

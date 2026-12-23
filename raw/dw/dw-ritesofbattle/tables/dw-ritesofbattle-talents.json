@@ -1,0 +1,56 @@
+{
+ "slug": "dw-ritesofbattle",
+ "talents": [
+  {
+   "name": "SIEGECRAFT",
+   "page": 49,
+   "text": [
+    "The Adeptus Astartes of the Imperial Fists Chapter are renowned for their ability to craft fortifications that have stood the tests of the worst enemies of Mankind. If he has time to prepare the battlefield (1d5 hours at a minimum), the Imperial Fist may improve the Armour Points of a piece of cover by a number equal to his Intelligence Bonus. At the GM’s discretion, this effect may apply to a number of pieces of cover equal to the Space Marine’s Rank. This bonus stacks with that of the Siege Master ability, but the bonus points are added after any effect from Siege Master. The effects of this Talent cannot be applied more than once to any piece of cover, and the effects are permanent."
+   ]
+  },
+  {
+   "name": "ICON OF DUTY",
+   "page": 109,
+   "text": [
+    "Chaplains are the spiritual advisors of a Chapter as well as those responsible for its morale. While they do not worship the Emperor in the same fashion as the teeming masses of the Ecclesiarchy, they are the closest thing the Adeptus Astartes has to men of faith-their focus however being more on the spirit of the Chapter rather than the Imperial Creed. Icon of Duty allows a Chaplain to tap into this fighting spirit to boost the will of the Battle- Brothers around him, spurring them on to victory and reminding them of their sacred place in the defence of the Imperium of Man. At any point during a game session a Chaplain may spend a Fate Point to gain one of the following effects on himself and all Battle-Brothers within Support Range of him. • Hardened Will: The Chaplain and his allies steel themselves against mental and spiritual assault gaining a +10 to all Willpower Tests. • Fearsome Assault: While this ability is active, the Chaplain and all Battle-Brothers in his Kill-team gain the Fear (1) Trait. If the Chaplain or any of the Battle-Brothers already possess the Fear Trait, it is instead increased by one level to a maximum of 3. • Extreme Prejudice: The Chaplain whips his fellow Battle- Brothers into rage against a single type of foe. The Chaplain and any Battle-Brothers of his Kill-team in support range may re-roll a failed Weapon Skill Test against a foe during a charge. To gain this bonus, the Chaplain must possess a Hatred Talent against this enemy. All of these benefits last for the duration of single encounter once activated and only one effect may be active at any one time; should the Chaplain use a different ability it will immediately end the effects of the previous one."
+   ]
+  },
+  {
+   "name": "CHOSEN REPRESENTATIVE",
+   "page": 123,
+   "text": [
+    "The Battle-Brother represents his Chapter, the Deathwatch or the Adeptus Astartes in his dealing with others and is seen as the “face” of his organisation. While all Battle-Brothers are seen as representatives of the Space Marines, this talent brings with it the weight of respect and the force of the Imperial war machine. When the Battle-Brother is dealing with other Imperial factions he gains the right to speak for his organisation and make dealings on their behalf. In addition to the role-playing benefits of this special dispensation, the Battle-Brother gains +10 to all Fellowship Tests when dealing with Imperial Authorities and can (with the GM’s consent) spend a Fate point to gain the instant and total support of a local NPC or military force."
+   ]
+  },
+  {
+   "name": "WEB OF PEERS",
+   "page": 126,
+   "text": [
+    "During their travels the Battle-Brother has come into contact with dozens of different organisations and individuals from all across the Imperium. With such a commanding presence and memorable appearance (few forget meeting a member of the Adeptus Astartes) it is possible that NPCs will have heard of the Battle-Brother before they meet him. Whenever the Battle- Brother meets an NPC (though not a fellow Space Marine) for the first time he should roll 1d10. If the roll is equal or less than his Fellowship Bonus then the NPC has heard of him (for better or worse) and the Battle-Brother gains a +10 on all Fellowship Tests when dealing with the NPC or his organisation. At the GM’s discretion this reputation might also have other consequences depending on the Battle-Brother’s past actions. This bonus is cumulative with other Fellowship bonuses from talents such as Peer and Good Reputation."
+   ]
+  },
+  {
+   "name": "COMMANDING PRESENCE",
+   "page": 130,
+   "text": [
+    "Some Space Marines are born for greatness and shine like beacons of leadership and strength amongst their Battle- Brothers. These powerful and charismatic individuals invariably rise in rank and end up commanding scores of men in battle where their natural abilities can be used to the greatest effect and they can claim glory in the name of the Emperor. A Battle-Brother with this talent has both a knack for command and a naturally impressive presence that shrouds him in awe and demands respect. This presence has two effects: the first is that the Battle-Brother may use his Strength characteristic for Fellowship Tests should his Strength be higher. The second is that the Battle-Brother never suffers more than –20 to any Fellowship Test (including when using his Strength as Fellowship as noted above) regardless of modifiers."
+   ]
+  },
+  {
+   "name": "SURVIVOR",
+   "page": 133,
+   "text": [
+    "The Battle-Brother has come into contact with countless alien horrors and other deadly perils and lived to fight another day. This feat of survival means that he is better equipped to deal with certain foes and hazards as he has encountered them before. When the Battle-Brother takes this Talent he chooses a single Characteristic from: Strength, Toughness, Agility, Intelligence, Perception, Willpower or Fellowship. This represents some situation in which the Battle-Brother was tested, such as surviving a virulent poison with Toughness or solving an alien riddle with Intelligence. Once per game session the Battle-Brother may call on his experience to remove all negative modifiers from a test associated with his chosen Characteristic, in effect making it a Challenging (+0) Test plus any bonuses that might apply."
+   ]
+  },
+  {
+   "name": "FORGING THE BOND",
+   "page": 227,
+   "text": [
+    "Cost: 500 xp",
+    "The Space Marine is gifted at adapting to the fighting styles and traditions of other Chapters, and while serving in the Deathwatch has forged strong bonds of brotherhood with his Kill-team. •At Rank 1–3, the Space Marine may benefit from the Squad Mode abilities specific to any other Chapter. When members of the Kill-team activate a Chapter-specific Squad Mode ability, the activating Battle-Brother can choose to allow any Space Marines from a different Chapter possessing this Talent to benefit from the ability as well. If he chooses to do so, activating the Squad Mode ability costs an additional 3 Cohesion (total, not per Battle-Brother). •At Rank 4–5, the Talent functions as above, but the cost is reduced to 2 additional Cohesion. •At Rank 6–8, the Talent functions as above, but the cost is reduced to 1 additional Cohesion."
+   ],
+   "prerequisites": "Adeptus Astartes, Deathwatch"
+  }
+ ]
+}

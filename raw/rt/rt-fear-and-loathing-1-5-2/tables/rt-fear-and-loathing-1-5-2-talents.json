@@ -1,0 +1,69 @@
+{
+ "slug": "rt-fear-and-loathing-1-5-2",
+ "talents": [
+  {
+   "name": "FAST SHOT",
+   "page": 62,
+   "text": [
+    "The Dark Reaper Exarch can release a fusillade of shots that seem impossible for a lesser being. In fact, they are. When the Dark Reaper Exarch fires a non-vehicle ranged weapon, that weapon fires an additional shot at no cost. A single shot becomes two, a three-shot semi-auto burst becomes four, and so on. In the case of single shot, this second shot must be rolled for separately. For semi and full auto, simply increase the fire rate by 1. Bonuses such as aiming and Mighty Shot are applied to these extra shots when applicable."
+   ],
+   "prerequisites": "Dark Reaper Alternate Career"
+  },
+  {
+   "name": "MELTA WEAPON EXPERTISE",
+   "page": 63,
+   "text": [
+    "When firing any Melta weapon, this character counts its Range as being increased by a number of meters equal to two times his Ballistic Skill Bonus."
+   ],
+   "prerequisites": "Fire Dragon Alternate Career"
+  },
+  {
+   "name": "MELTA WEAPON MASTERY",
+   "page": 63,
+   "text": [
+    "Whenever this character makes an attack with a Melta weapon, he deals +2 additional Penetration for every two Degrees of Success he scores on the Ballistic Skill Test. This bonus applies after the doubling of Penetration for the Melta Quality whenever that Quality takes effect."
+   ],
+   "prerequisites": "Fire Dragon Alternate Career"
+  },
+  {
+   "name": "SHIELD OF GRACE",
+   "page": 64,
+   "text": [
+    "The Howling Banshee’s acrobatics reaches its incredible pinnacle, the fight now resembling The Matrix. At the start of the round, if the Howling Banshee is in melee, she may gain a PR 60 shield against melee attacks that does not overload as a free action. If she does this, she may not make any combat actions except a Melee Standard Attack. This shield must be declared at the start of the round if it is to continue."
+   ],
+   "prerequisites": "Howling Banshee Alternate Career"
+  },
+  {
+   "name": "STALKER",
+   "page": 65,
+   "text": [
+    "The Striking Scorpion masters the art of the alpha strike from a hidden position, making sure the gank results in maximum carnage and clear advantage for his allies. On the round a Striking Scorpion attacks from concealment against a surprised opponent, he may make a Challenging (+0) Weapon Skill test. If he succeeds, he gains the Flesh Render talent for that round. Don’t waste the opportunity."
+   ],
+   "prerequisites": "Striking Scorpion Alternate Career"
+  },
+  {
+   "name": "CYNOSURE",
+   "page": 66,
+   "text": [
+    "The Shadow Spectre hones his discerning eye, making missing a rare opportunity. Once per encounter, the Shadow Spectre may reroll a miss or Jam result when using the Prism Rifle or Blaster. During this round, successful dodge tests against the attack must be rerolled as well."
+   ],
+   "prerequisites": "Shadow Spectre Alternate Career"
+  },
+  {
+   "name": "LAS WEAPON EXPERTISE",
+   "page": 67,
+   "text": [
+    "When firing any Las weapon, he imposes a -5 penalty on Dodge tests for every degree of success (Max -30)"
+   ],
+   "prerequisites": "Swooping Hawk Alternate Career"
+  },
+  {
+   "name": "LAS WEAPON MASTERY",
+   "page": 67,
+   "text": [
+    "Whenever this character makes an attack with a Las weapon, he deals +1 additional Damage for every two Degrees of Success he scores on the Ballistic Skill Test."
+   ],
+   "prerequisites": "Swooping Hawk Alternate Career"
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "slug": "rt-edgeoftheabyss",
+ "talents": [
+  {
+   "name": "Sorcerer",
+   "page": 86,
+   "text": [
+    "The Explorer has mastered the basics of Sorcery. He may choose any one Psychic Technique (not Navigator Power) with an xp cost of 200 or less that he may now use as a sorcerous power. He is not required to pay the xp cost of the Psychic Technique, as this is already included in the Sorcerer Talent. However, he must follow any prerequisites for the Psychic Technique. He may use this power as if he was a Psyker with a Psy Rating equal to half his unmodified Intelligence Bonus (no benefits from Unnatural Intelligence, for example). The Focus Power Test for this power becomes Intelligence for the Explorer. If the Test was Opposed Willpower originally, the Explorer will use his Intelligence, although his opponents use Willpower."
+   ],
+   "prerequisites": "Intelligence 35, Forbidden Lore (Warp or Daemonology), Scholastic Lore (Occult)."
+  },
+  {
+   "name": "Master Sorcerer",
+   "page": 86,
+   "text": [
+    "The Explorer has become a master of the forbidden arts. When using his sorcerous powers, he may use them as if he is a Psyker with a Psy Rating equal to his full unmodified Intelligence Bonus."
+   ],
+   "prerequisites": "Sorcerer, Intelligence 45, Forbidden Lore (Warp or Daemonology)+10, Scholastic Lore (Occult)+10."
+  },
+  {
+   "name": "Sorcerous Power",
+   "page": 86,
+   "text": [
+    "The Explorer has mastered another forbidden sorcerous power. He may choose any one Psychic Technique, paying the",
+    "xp cost listed in the technique plus any additional costs (see the sidebar Becoming a Sorcerer) as the cost of the Talent. However, he must follow any prerequisites for the Psychic Technique. The Focus Power Test for this power becomes Intelligence for the Explorer. If the Test was Opposed Willpower originally, the Explorer will use his Intelligence, although his opponents use Willpower."
+   ],
+   "prerequisites": "Sorcerer"
+  }
+ ]
+}

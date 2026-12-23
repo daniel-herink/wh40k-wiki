@@ -1,0 +1,41 @@
+---
+title: "Warp Lock"
+slug: warp-lock
+type: talent
+created: 2026-12-22
+updated: 2026-12-22
+lines: [bc, ow, dh2]
+tags: [talent, line-bc, line-ow, line-dh2]
+sources:
+  - "bc/bc-core-rulebook p134"
+  - "ow/ow-core-rulebook p154"
+  - "dh2/dh2-core-rulebook p134"
+---
+
+# Warp Lock
+
+## Requirements by game line
+
+| Source | Page | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|
+| BC Core Rulebook | 134 | 3 | Psy Rating, Strong Minded, Willpower 50 | — |
+| OW Core Rulebook | 154 | 3 | Psy Rating, Strong Minded, Willpower 50 | Willpower, Psyker |
+| DH2 Core Rulebook | 134 | 3 | Psy rating, Strong Minded, Willpower 50 | Willpower, Psyker |
+
+## Rules text
+
+The character has learned to swiftly cut himself off from the warp to protect himself from harm and cocoon his mind against the worst of its effects. Once per game session the character may ignore a Psychic Phenomenon result he has rolled (including a result which would indicate rolling on the Perils of the Warp Table) completely negating its effects. Such rapid dislocation from the warp is stressful and traumatic to the character’s mind, however, and he suffers 1d5 Damage (not reduced by armour or Toughness) as a result, and may not make any Focus Power Tests or sustain other Psychic Powers until the beginning of his next Turn.
+
+_Source: BC Core Rulebook, p. 134_
+
+### Only War
+
+The character has learned to swiftly cut himself off from the Warp to protect himself from harm. Once per game session, the character may ignore a Psychic Phenomenon result he has rolled (including a result that would indicate rolling on the Perils of the Warp Table) completely negating its effects. Such rapid dislocation from the Warp, through, is stressful and traumatic to the character’s mind and they will suffer 1d5 Energy Damage to the Head location (not reduced by Armour or Toughness) as a result, and may not make any Focus Power Tests or sustain other Psychic Powers until the beginning of his next Turn.
+
+_Source: OW Core Rulebook, p. 154_
+
+### Dark Heresy (2nd ed.)
+
+The Acolyte has learned to swiftly cut himself offfrom the Warp to protect himself from harm. Once per game session, he may ignore the Psychic Phenomena he has rolled (including the Perils of the Warp result on Table 6–2: Psychic Phenomena, see page 196), completely negating its effects. Such rapid dislocation from the Warp, though, is stressful and traumatic to his mind. He suffers 1d5 Energy damage to the Head location (not reduced by Armour or Toughness) as a result, and cannot make any Focus Power tests or sustain other psychic powers until the beginning of his next turn.
+
+_Source: DH2 Core Rulebook, p. 134_

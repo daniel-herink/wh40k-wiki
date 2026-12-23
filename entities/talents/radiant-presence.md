@@ -1,0 +1,33 @@
+---
+title: "Radiant Presence"
+slug: radiant-presence
+type: talent
+created: 2026-12-22
+updated: 2026-12-22
+lines: [bc, ow]
+tags: [talent, line-bc, line-ow]
+sources:
+  - "bc/bc-core-rulebook p131"
+  - "ow/ow-core-rulebook p151"
+---
+
+# Radiant Presence
+
+## Requirements by game line
+
+| Source | Page | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|
+| BC Core Rulebook | 131 | 1 | Fellowship 30 | — |
+| OW Core Rulebook | 151 | 1 | Fellowship 40 | Fellowship, Leadership |
+
+## Rules text
+
+There is something wondrous and bewitching about the character, the way he holds himself and the look in his eyes that puts people at ease, blurring their minds and drawing their focus like moths to a flame. Everyone within 20 metres that can see the character feels a touch of euphoria just by being near him and suffer lessened effects from things that would upset of distress them. Those affected gain a +10 to Willpower Tests to resist Fear or against Intimidation attempts. This ability affects all those close to the character indiscriminately, though not the character himself.
+
+_Source: BC Core Rulebook, p. 131_
+
+### Only War
+
+There is something strong and inspiring about the character, the way he holds himself and the look in his eyes, that puts people at ease, filling them with confidence. Everyone within 20 metres that can see the character feels inspired just by being near them and suffers lessened effects from things that would upset or distress them. Those affected gain a +10 to Willpower Tests to resist Fear or against Intimidation attempts. This ability affects all allies close to the character, though not the character himself.
+
+_Source: OW Core Rulebook, p. 151_

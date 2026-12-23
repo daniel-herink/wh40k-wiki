@@ -1,0 +1,75 @@
+---
+title: "Good Reputation"
+slug: good-reputation
+type: talent
+created: 2026-12-22
+updated: 2026-12-22
+lines: [dh1, rt, dw]
+tags: [talent, talent-group, line-dh1, line-rt, line-dw]
+sources:
+  - "dh1/dh1-core-rulebook p117"
+  - "dh1/dh1-ascension p113"
+  - "rt/rt-corerulebook p100"
+  - "rt/rt-hostileacquisitions p48"
+  - "rt/rt-the-navis-primer p56"
+  - "rt/rt-intothestorm p66"
+  - "dw/dw-corerulebook p120"
+aliases: ["Peer (Seceded Worlds) and Good Reputation (Seceded Worlds)"]
+---
+
+# Good Reputation
+
+## Requirements by game line
+
+| Source | Page | Prerequisites |
+|---|---|---|
+| DH1 Core Rulebook | 117 | Fellowship 50, Peer |
+| DH1 Ascension | 113 | Fellowship 50, Peer (of that group) |
+| RT Core Rulebook | 100 | Fellowship 50, Peer |
+| RT hostileacquisitions (as Peer (Seceded Worlds) and Good Reputation (Seceded Worlds)) | 48 | — |
+| RT The Navis Primer | 56 | — |
+| RT intothestorm | 66 | — |
+| DW Core Rulebook | 120 | Fellowship 50, Peer (of that group) |
+
+## Specialisations
+
+- **DH1 Core Rulebook:** Administratum, Ecclesiarchy, Imperial Guard, Imperial Navy, Inquisition, Underworld
+- **DH1 Ascension:** Academics, Adeptus Arbites, Adeptus Astartes, Adeptus Mechanicus, Adepta Sororitas, Adeptus Titanicus, Administratum, Astropaths, Chartist Captains, Cult (specific), Death Worlders, Ecclesiarchy, Enforcers, Feral Worlders, Government, Hivers, Imperial Guard, Imperial Navy, Inquisition, Middle Class, Military, Navigators, Nobility, Officio Assassinorum, PDF, Pilgrims, Planet (specific), Recidivist Organisation (specific), Rogue Trader, Underworld, Void Born, Workers
+- **RT Core Rulebook:** Academics, Adeptus Arbites, Adeptus Mechanicus, Administratum, Astropaths, Ecclesiarchy, Feral Worlders, Government, Hivers, Imperial Guard, Imperial Navy, Inquisition, Middle Classes, Nobility, the Insane, Underworld, Void Born, Workers, Underworld
+- **RT The Navis Primer:** Bad Moons, Blood Axes, Death Skulls, Evil Suns, Goffs, Snakebites, Mekboyz, Painboyz, Runtherdz, Freebooterz
+- **RT intothestorm:** Bad Moons, Blood Axes, Death Skulls, Evil Suns, Goffs, Snakebites, Mekboys, Painboys, Runtherdz, Freebooterz
+- **DW Core Rulebook:** Adeptus Arbites, Adeptus Astra Telepathica, Adeptus Astartes, Adeptus Mechanicus, Adepta Sororitas, Adeptus Titanicus, Administratum, Astropaths, Chartist Captains, Ecclesiarchy, Imperial Guard, Imperial Navy, Inquisition, Navigators, Officio Assassinorum, PDF, Planetary Governors, Rogue Trader, Schola Progenium, Scholastica Psykana
+
+## Rules text
+
+You are well respected within your social group or organisation. You gain an additional +10 bonus to Fellowship Tests when dealing with this group. This Talent is cumulative with the Peer talent, for a total of a +20 bonus.
+
+_Source: DH1 Core Rulebook, p. 117_
+
+### Dark Heresy (1st ed.) – Ascension
+
+You are well respected within your social group or organisation. You gain an additional +10 bonus to Fellowship Tests when dealing with this group. This Talent is cumulative with Peer, for a total of a +20 bonus. This bonus also applies to Influence tests when dealing with this particular group. The GM and player may agree to award this Talent when appropriate to the adventure or campaign.
+
+_Source: DH1 Ascension, p. 113_
+
+Same text in: DW Core Rulebook p. 120.
+
+### Rogue Trader – Core Rulebook
+
+The Explorer’s reputation precedes him in interactions with a specific group or organisation, opening doors that might otherwise remain closed. The Explorer gains an additional +10 bonus to Fellowship Tests when dealing with this group. This Talent is cumulative with Peer, for a total bonus of +20.
+
+_Source: RT Core Rulebook, p. 100_
+
+### Rogue Trader – hostileacquisitions: Peer (Seceded Worlds) and Good Reputation (Seceded Worlds)
+
+These talents apply specifically to the world or worlds that the Explorer has led from the rule of the Imperium; Secessionist leaders are often loved by their people.
+
+_Source: RT hostileacquisitions, p. 48_
+
+### Rogue Trader – The Navis Primer
+
+This Talent functions exactly as described in the ROGUE TRADER Core Rulebook, but with the additional Talent Groups listed above. References in the advance scheme to “Own Clan” require the Ork to pick the appropriate option for his listed clan, chosen during character generation. References to “Any Ork” allow any of the above Ork-specific options to be chosen.
+
+_Source: RT The Navis Primer, p. 56_
+
+Same text in: RT intothestorm p. 66.

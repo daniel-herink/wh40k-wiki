@@ -1,0 +1,27 @@
+---
+title: "Warp Awareness"
+slug: warp-awareness
+type: talent
+created: 2026-12-22
+updated: 2026-12-22
+lines: [dh2]
+tags: [talent, line-dh2]
+sources:
+  - "dh2/dh2-enemies-beyond p38"
+---
+
+# Warp Awareness
+
+## Requirements by game line
+
+| Source | Page | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|
+| DH2 Enemies Beyond | 38 | 2 | Warp Sense | Perception, Psyker |
+
+## Rules text
+
+The Astropath’s psychic senses are unparalleled, perceiving the ripples of the Warp as easily as a normal man sees light and dark.
+
+Effect: The Astropath may use his Psyniscience skill in place of his Awareness skill for Awareness tests.
+
+_Source: DH2 Enemies Beyond, p. 38_

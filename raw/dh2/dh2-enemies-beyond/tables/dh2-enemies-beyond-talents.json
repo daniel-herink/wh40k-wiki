@@ -1,0 +1,233 @@
+{
+ "slug": "dh2-enemies-beyond",
+ "talents": [
+  {
+   "name": "Bound to the Highest Power",
+   "page": 37,
+   "text": [
+    "The Astropath’s connection to the Emperor protects him from the dangers of the Warp and the predations of its unholy denizens. Imbued with only a minuscule fraction of the Emperor’s power, it is enough to safeguard the Astropath’s soul and protect his allies.",
+    "Effect: The Astropath may spend a Fate Point to ignore a result on Table 6–2: Psychic Phenomena (see page 196 of the Dark Heresy Core Rulebook) he has rolled (including a result of Perils of the Warp), completely negating its effects. Doing so requires him to distance himself from the Warp, and he cannot use the Focus Power action or sustain psychic powers until the start of his next turn."
+   ],
+   "tier": "3",
+   "prerequisites": "Warp Lock",
+   "aptitudes": "Willpower, Defence"
+  },
+  {
+   "name": "Supreme Telepath",
+   "page": 37,
+   "text": [
+    "The Astropath is a potent psyker and master of mental powers. When turning his psychic gift to the art of telepathy, the Astropath can push his powers beyond their limits, saved from danger by his bond with the Emperor.",
+    "Effect: Before making a Focus Power test to manifest a power from the Telepathy discipline or the Astropath elite advance, the Astropath may spend a Fate point to increase his psy rating by an amount equal to half his Willpower bonus (rounded down) for that test."
+   ],
+   "tier": "3",
+   "prerequisites": "Fellowship 40, Willpower 50",
+   "aptitudes": "Fellowship"
+  },
+  {
+   "name": "Second Sight",
+   "page": 37,
+   "text": [
+    "With practice and focus, the Astropath has honed his psychic senses and extended his unnatural sight. Even bereft of eyes, the Astropath sees more than a normal man.",
+    "Effect: The value of the Astropath’s Unnatural Senses trait increases to twice his Willpower characteristic."
+   ],
+   "tier": "2",
+   "prerequisites": "Perception 35",
+   "aptitudes": "Perception, Willpower"
+  },
+  {
+   "name": "Soul Ward",
+   "page": 37,
+   "text": [
+    "Soul-bound to the Emperor, the Astropath’s mind and body are shielded against the Warp, even as he draws from it to fuel his own abilities. When the vagaries of the Warp and the assaults of its denizens threaten the Astropath, he relies on his mental and spiritual fortitude—and the Emperor’s Grace—to protect himself.",
+    "Effect: The Astropath may re-roll Willpower tests he must make due to results on Table 6–2: Psychic Phenomena or Table 6–3: Perils of the Warp (see pages 196 and 197 of the Dark Heresy Core Rulebook), tests to avoid gaining mutations, and tests to resist daemonic possession."
+   ],
+   "tier": "3",
+   "prerequisites": "Strong Minded, Willpower 50",
+   "aptitudes": "Defence, Willpower"
+  },
+  {
+   "name": "Warp Awareness",
+   "page": 38,
+   "text": [
+    "The Astropath’s psychic senses are unparalleled, perceiving the ripples of the Warp as easily as a normal man sees light and dark.",
+    "Effect: The Astropath may use his Psyniscience skill in place of his Awareness skill for Awareness tests."
+   ],
+   "tier": "2",
+   "prerequisites": "Warp Sense",
+   "aptitudes": "Perception, Psyker"
+  },
+  {
+   "name": "Bodyguard",
+   "page": 61,
+   "text": [
+    "The Acolyte has trained to protect his allies or superiors, prepared to even throw himself in the way of a bolt shell or whirring chain blade if necessary.",
+    "Effect: After an enemy makes a successful attack against an ally, the character may use a Reaction to move up to his Half Move distance in order to interpose himself between the attacker and target. The attack is then resolved against the character instead of the original target. In the case of a melee attack, the character may also attempt to Parry the attack as part of his Reaction."
+   ],
+   "tier": "1",
+   "prerequisites": "Agility 35",
+   "aptitudes": "Agility, Defence"
+  },
+  {
+   "name": "Bulwark of Faith",
+   "page": 61,
+   "text": [
+    "The Acolyte’s faith is both a shield and a weapon. So filled with righteous fervour is he that Daemons recoil from the blinding light of his faith, their unholy forms sundered.",
+    "Effect: When the character passes a Fear test caused by a Daemon, the Daemon suffers 1 Energy damage ignoring armour and Toughness bonus for each degree of success on the Fear test."
+   ],
+   "tier": "2",
+   "prerequisites": "Willpower 45, Iron Faith",
+   "aptitudes": "Defence, Willpower"
+  },
+  {
+   "name": "Daemonhunter",
+   "page": 61,
+   "text": [
+    "Through years of experience and countless encounters that would blast the sanity and soul of a lesser man, the Acolyte has honed his abilities to uncover and destroy the Daemon wherever it may be found. He knows and recognises the spoor of the Daemon, and his righteous anger ensures that his blows land squarely on the unholy adversary.",
+    "Effect: The Acolyte may re-roll failed Awareness and Psyniscience tests to detect the presence of Daemons. In addition, his attacks against Daemons gain the Proven (3) quality."
+   ],
+   "tier": "2",
+   "prerequisites": "Forbidden Lore (Daemonology), Willpower 40",
+   "aptitudes": "Offence, Willpower"
+  },
+  {
+   "name": "Daemonic Disruption",
+   "page": 61,
+   "text": [
+    "The Untouchable’s very presence is anathema to Daemons, and only the strongest can threaten him. Creatures of the Warp that lay claw upon the Untouchable must struggle to maintain their hold in reality, lest mere contact hurl them back into the Immaterium.",
+    "Effect: Whenever a creature with the Warp Instability trait makes a successful attack test against this character, it must immediately test for Warp Instability after resolving the attack."
+   ],
+   "tier": "3",
+   "prerequisites": "Bane of the Daemon, Willpower 50, Untouchable elite advance",
+   "aptitudes": "Willpower"
+  },
+  {
+   "name": "Daemonologist",
+   "page": 61,
+   "text": [
+    "The Acolyte is practiced in the dark arts, and knowledgeable in the strengths and vulnerabilities of Warp creatures. He is especially skilled at banishing Daemons—or harnessing them—through the use of his psychic abilities.",
+    "Effect: When the character takes the Focus Power action and the target of the psychic power is a Daemon, he gains a +10 bonus to",
+    "the Focus Power test. At the GM’s discretion, this",
+    "bonus may apply to other tests, such as rituals to summon or bind a Daemon."
+   ],
+   "tier": "2",
+   "prerequisites": "Psy rating 3, Willpower 45, Forbidden Lore (Daemonology)",
+   "aptitudes": "Psyker, Willpower"
+  },
+  {
+   "name": "Dark Soul",
+   "page": 61,
+   "text": [
+    "Whether through devotion to the Emperor, sheer willpower, single-minded dedication to his duty, or the blessing of some dark power, the Acolyte’s internal corruption remains outwardly invisible. With",
+    "no mutations to mark him as accursed, the Acolyte",
+    "can continue his radical work without detection.",
+    "Effect: When the character would test to gain a mutation as a result of increasing Corruption, he may choose to automatically pass the test. If he does, he also gains a Malignancy and increases his",
+    "Corruption total by 1d10."
+   ],
+   "tier": "3",
+   "prerequisites": "Hardened Soul, 20 Corruption points",
+   "aptitudes": "Toughness, Willpower"
+  },
+  {
+   "name": "Hardened Soul",
+   "page": 61,
+   "text": [
+    "The Acolyte knows that he must sacrifice his own salvation in order to safeguard humanity, but that he must resist the corruption for as long as possible. Through practiced meditation, self-flagellation, prayer and fasting, force of will, or even sorcerous rites, the character staves off the effects of his growing corruption, delaying the inevitable.",
+    "Effect: Whenever the character would gain Corruption points, he may reduce the amount gained by half (rounded up) and gain Insanity points equal to the amount reduced."
+   ],
+   "tier": "2",
+   "prerequisites": "Willpower 35, 10 Corruption points",
+   "aptitudes": "Defence, Willpower"
+  },
+  {
+   "name": "Inspiring Aura",
+   "page": 62,
+   "text": [
+    "The Acolyte’s strength of will inspires those under his command and his comrades in equal measure. Looking to his faithful example, his allies can overcome their own fear in order to do the Emperor’s work.",
+    "Effect: The character can affect allies of any kind—not only subordinates—with the Terrify special use for the Command skill (see page 101 of the Dark Heresy Core Rulebook). This need not represent threats and intimidation, but might represent inspiring words, encouragement, or sheer steadfastness in the face of terrifying foes."
+   ],
+   "tier": "2",
+   "prerequisites": "Halo of Command",
+   "aptitudes": "Leadership, Willpower"
+  },
+  {
+   "name": "Instrument of His Will",
+   "page": 62,
+   "text": [
+    "The Acolyte strikes down daemonic foes with holy fury, his blows landing as if guided by the hand of the Emperor Himself. The keen edge of his faith and hatred presents the true threat to the Daemon, not his physical strength or the potency of his weapon.",
+    "Effect: After making a successful attack against a Daemon (this can include striking it with a psychic power), the character may spend a Fate point to increase the damage of the first hit he inflicts as part of that attack by an amount equal to twice his Willpower bonus. This additional damage ignores armour and Toughness bonus."
+   ],
+   "tier": "3",
+   "prerequisites": "Willpower 50",
+   "aptitudes": "Offence, Willpower"
+  },
+  {
+   "name": "Iron Faith",
+   "page": 62,
+   "text": [
+    "The Acolyte’s faith is as unyielding as plasteel, and it protects him against the unnatural aura of the daemonic. With the strength of his conviction, he faces down the otherworldly terrors of the Warp the way a lesser man might look down the barrel of a lasgun.",
+    "Effect: The character is immune to the effects of the Baneful Presence trait."
+   ],
+   "tier": "3",
+   "prerequisites": "Iron Resolve",
+   "aptitudes": "Defence, Willpower"
+  },
+  {
+   "name": "Iron Resolve",
+   "page": 62,
+   "text": [
+    "The Acolyte is inured to the terrors of both combat and the Warp, knowing that he must control his fear in order to face foes that threaten both body and soul. When confronted with the machinations of heretics, threats to life and limb, and even the otherworldly creatures of the Warp, the Acolyte stands firm.",
+    "Effect: After failing a Fear or Pinning test, the character",
+    "can re-roll the test with a –10 modifier."
+   ],
+   "tier": "2",
+   "prerequisites": "Resistance (Fear), Jaded",
+   "aptitudes": "Defence, Willpower"
+  },
+  {
+   "name": "One-on-One",
+   "page": 62,
+   "text": [
+    "The Acolyte is a master of single combat. Without the distractions of multiple opponents, he fights at his best, taking every opening and leaving none.",
+    "Effect: When fighting a single enemy in melee",
+    "combat, the character scores extra degrees of success",
+    "on successful Weapon Skill tests equal to half of his Weapon Skill bonus (rounded down)."
+   ],
+   "tier": "2",
+   "prerequisites": "Weapon Skill 40",
+   "aptitudes": "Finesse, Weapon Skill"
+  },
+  {
+   "name": "Rites of Banishment",
+   "page": 62,
+   "text": [
+    "In battle against the daemonic, the Acolyte ceaselessly intones sacred rites and invocations against the Daemon, calling on the Emperor to cast the abominations back into the Warp. These holy words disrupt the Daemon’s hold in the material universe, weakening its malefic form.",
+    "Effect: Once per round as a Half Action, the character may speak the litanies and invocations to disrupt Daemons. Until the beginning of his next turn, Daemons within a distance equal to twice the character’s Willpower bonus in meters suffer a –10 penalty to Willpower tests."
+   ],
+   "tier": "2",
+   "prerequisites": "Common Lore (Imperial Creed) +10 or Forbidden Lore (Daemonology)",
+   "aptitudes": "Offence, Willpower"
+  },
+  {
+   "name": "Sanctic Purity",
+   "page": 62,
+   "text": [
+    "Sanctic Daemonology is often considered the most pure of psychic disciplines. Practitioners can seem beyond the dangers of the Warp that all too often plague other psykers. Such mastery is taxing, but an experienced Daemonologist can resist the influence of the Warp where other psykers would succumb.",
+    "Effect: When the character triggers Psychic Phenomena when manifesting a power from the Sanctic Daemonology discipline, he may spend a Fate point in order to negate the result entirely."
+   ],
+   "tier": "3",
+   "prerequisites": "Daemonologist, Favoured by the Warp, Willpower 50",
+   "aptitudes": "Psyker, Willpower"
+  },
+  {
+   "name": "Shield Wall",
+   "page": 62,
+   "text": [
+    "The Acolyte is a master of the art of weapon-and-shield combat. Forgoing the offensive abilities of a second weapon or the advantages of ranged weaponry, he proves the superiority of this most ancient and honourable of fighting styles. His shield seems to always be in the right position to block his foe’s strike, leaving his target open for the inevitable counter.",
+    "Effect: When armed with a shield, the character can re-roll one failed Evasion test to Parry an attack per round."
+   ],
+   "tier": "3",
+   "prerequisites": "Ambidextrous, Weapon Skill 40",
+   "aptitudes": "Defence, Weapon Skill"
+  }
+ ]
+}

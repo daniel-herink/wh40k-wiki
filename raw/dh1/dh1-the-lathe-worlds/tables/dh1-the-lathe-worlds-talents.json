@@ -1,0 +1,131 @@
+{
+ "slug": "dh1-the-lathe-worlds",
+ "talents": [
+  {
+   "name": "COGS WITHIN COGS",
+   "page": 31,
+   "text": [
+    "An Acuitor Mech-Assassin who interfaces with any machine may make a Challenging (+0) Tech-Use Test. If he succeeds, he may pre-set that machine to activate, deactivate, or follow another such simple protocol within its usual repertoire, at either a given time within the next 24 hours or upon his remote command, provided that he is within a number of kilometres equal to his Intelligence Bonus of the machine when he wishes to activate it. The Acuitor must choose the machine’s action upon making his Tech-Use Test, and makes any other necessary Tests (such as Security to bypass a guarded cogitator’s internal defences or Forbidden Lore (Archeotech) to decipher an ancient device’s function) while programming the action."
+   ],
+   "prerequisites": "Int 35"
+  },
+  {
+   "name": "WHISPER OF SAMADHI",
+   "page": 31,
+   "text": [
+    "Acuitor Mech-Assassins are consummate infiltrators, and while they have little trouble passing as normal Tech- Priests when dealing with commoners across the Sector, their targets are hardly limited to those outside of the Adeptus Mechanicus. Part of the ancient data tracks of Samadhi helps them to overcome this problem, however. When dealing with other Tech-Priests, an Acuitor may lace portions of the Secret Archive of Samadhi into his binaric cant, subtly scrambling the judgement of the listener. As such, when dealing with other Tech-Priests, Acuitor Mech-Assassins may use their Intelligence Characteristic instead of their Fellowship when using the Deceive Skill, and may use the Mimic Talent to copy the subtleties of the vocal codes and ciphers of any Tech-Priest they impersonate with it."
+   ],
+   "prerequisites": "Int 35, Mimic, Deceive"
+  },
+  {
+   "name": "ALL-SEEING EYE",
+   "page": 35,
+   "text": [
+    "At some point during his service to the Lords Dragon, an Agent will be instructed in how to gain limited access to the Praecursator Grid. To access to the Praecursator Grid, the Acolyte should make a Hard (–20) Tech-Use Test. If he succeeds, the Acolyte gains the most recently recorded information, usually no more than a day old. If the Acolyte gains 3 or more Degrees of Success, he gains complete access to the Grid on that planet, and may look through any pict feed and access any archived data. Access to the Praecursator Grid must be gained personally, and the GM has final determination on whether the Acolyte can access the Grid, as well as whether the Grid is functioning within the requested area."
+   ]
+  },
+  {
+   "name": "METAL FATIGUE",
+   "page": 35,
+   "text": [
+    "Tech-heresy is a grave matter, and one that the Mechanicus does not take lightly. Hereteks and others who would misuse the Omnissiah’s gifts are the greatest enemies of the Lords Dragon, and they have developed many ways to drive information from those they capture. One of the more insidious interrogation methods is that of Metal Fatigue, where a small bionic implant is used to slowly disintegrate the subject’s cybernetic components. This causes an excruciating pain that very few can resist, and those who do often die in agony, bereft of their bionics. The Acolyte can use Metal Fatigue by making an Opposed Tech-Use Test against the subject’s Toughness. For every Degree of Success the Acolyte gains, the subject takes 1 Damage and suffers a –10 penalty to the Interrogation Test that follows. If the subject takes Damage equal to his Toughness Bonus, he permanently loses one randomly chosen cybernetic. The subject of the interrogation must have at least one cybernetic implant for the Acolyte to use this Talent."
+   ]
+  },
+  {
+   "name": "THE POWER WITHIN",
+   "page": 39,
+   "text": [
+    "The Malatek’s dangerous experiments with captured psykers lead him to believe that either true progress can be made by looking inwards to the emerging psychic race that is humanity, or that there is a technological means to stop the psychic downfall of Mankind. The Acolyte is treated as having the Resistance (Psychic Powers) Talent, takes all Fear Tests caused by psychic powers at one level lower (Fear (2) becomes Fear (1), Fear (1) is ignored, etc), and once per session may automatically pass a Forbidden Lore (Psykers) or Forbidden Lore (Warp) Test with the Degrees of Success equal to his Intelligence Bonus."
+   ]
+  },
+  {
+   "name": "THE POWER WITHOUT",
+   "page": 39,
+   "text": [
+    "The Malatek’s iconoclastic work with Cold Trade prizes lead him to believe that the lack of true divinity is what makes xenos technology so inferior, or that only by harnessing the power of xenos technology can the alien’s foul presence be vanquished from the Omnissiah’s domain. The Acolyte can use all xenos weapons and wargear with only a –10 penalty to their operation, takes all Fear Tests caused by xenos at one level lower (Fear (2) becomes Fear (1), Fear (1) is ignored, etc), and once per session may automatically pass a Forbidden Lore (Archeotech) or Forbidden Lore (Xenos) Test with the Degrees of Success equal to his Intelligence Bonus."
+   ]
+  },
+  {
+   "name": "THE POWER BEYOND",
+   "page": 39,
+   "text": [
+    "The Malatek’s unsanctioned tests on captured heretek devices lead him to believe that the power of Chaos is something to be pitied, as it will never know the purity of the machine, or that harnessing the weapons of the Warp in conjunction with the blessings of the Omnissiah is the true path to defeating Chaos. The Acolyte can use all daemonic weapons and wargear, as well as any equipment deemed “corrupted” by the power of the Warp, with only a –10 penalty to their operation, takes all Fear Tests caused by Daemons at one level lower (Fear (2) becomes Fear (1), Fear (1) is ignored, etc.), and once per session may automatically pass a Forbidden Lore (Daemonology) or Forbidden Lore (Occult) Test with the Degrees of Success equal to his Intelligence Bonus."
+   ]
+  },
+  {
+   "name": "REFORMED SKIN",
+   "page": 44,
+   "text": [
+    "Either because he has decided to bring the word of the Pure Form to the Calixis Sector, or because he simply cannot live without his cybernetic implants, the Acolyte has chosen to take on the new flesh and join the ranks of the Reformed. A member of the Cult of the Pure Form can take this Talent as many times as he has missing limbs/senses/respiratory systems/etc. due to removing them via the Purity of Flesh talent, or any time he loses a limb due to Critical Damage. When taken, he gains a replacement that will either be a vatgrown limb, or perhaps the reclaimed and purified flesh from a Servitor. Treat this replacement as a Poor-Quality cybernetic of the same, although it is not a cybernetic and does not add to the his Toughness Bonus. There are no vat-grown equivalents for Auger Arrays, Cortex Implants, Cranial Armour, Mechadendrites of any type, Mechanicus Implants, Mind Impulse Units, or any other form of cybernetic from any other DARK HERESY supplement. Any Fate Points gained from the Purity of Flesh Talent are lost when the limbs/senses/etc. are replaced. This Talent costs no experience to purchase, and other than in life-threatening situations the character is under no obligation to replace his missing limbs with vat-grown alternatives."
+   ]
+  },
+  {
+   "name": "GIFT OF PURITY",
+   "page": 44,
+   "text": [
+    "The Acolyte has forsaken the cybernetic, cast out the desire for the bionic, and joined the ranks of the Untouched. Never will sacred flesh be sullied by the implantation of devices that rob the Acolyte of his purity. The character cannot, under any circumstances, choose or accept the implantation of cybernetics/bionics, even if the result of refusing them would be death. If the character finds himself implanted with cybernetics/ bionics against his will, then he must remove them as soon as possible, exchanging this Talent for the Purity of Flesh Talent. This Talent costs no xp to purchase, and is automatically granted to members of the Cult of the Pure Form who have no cybernetics/bionics when they take the alternate rank."
+   ]
+  },
+  {
+   "name": "PURITY OF FLESH",
+   "page": 44,
+   "text": [
+    "The Acolyte has participated in the Purity of Flesh ritual and emerged alive. Taking his place amongst the Shriven, he has become truly blessed, and despite his missing limbs, eyes, and other organs, he feels more complete now than he ever did with his soulless metallic attachments. Truly the God-Emperor of Mankind is watching him! All cybernetics/bionics that the character had previously must be removed, including internal cybernetic implants. If doing so would normally result in the character’s death, such as in the case of a Bionic Respiratory System, the character instead permanently reduces his Toughness by 1d5 and Wounds by 1 (and the character must immediately take the Reformed Skin Talent to stop himself from dying). The effects of removing these cybernetic implants follow the rules for Critical Damage (see page 201, DARK HERESY Core Rulebook), and for implants that have additional effects (MIUs, Cranial Armour, etc.), these benefits are lost once the cybernetics have been removed. The character gains 1 additional Fate Point for every two bionics that he has removed (with the exception of Mechadendrites) and the character must remove all his cybernetics/bionics. This Talent costs no experience to purchase and is automatically granted to members of the Cult of the Pure Form who have cybernetics/bionics when they take the Alternate Rank. The character counts as having the Gift of Purity Talent for the purposes of refusing new cybernetics."
+   ]
+  },
+  {
+   "name": "RITE OF IGNITION",
+   "page": 50,
+   "text": [
+    "The Adeptus Mechanicus has many rites and rituals associated with coaxing machine spirits to life, so many, in fact, that knowing all of them would be quite impossible. Lathesmasters tend to be more practical than their Tech-Priest masters, and often there are tense conditions when it is not always practical to chant a three hundred line Canticle of Initiation. Most have their own, self-taught “rite of ignition,” a form of prayer to the machine-spirit that involves striking the object in question several times, usually with sufficient force for activation. They tend not to enact this rite in the presence of Tech-Priests, as many would consider it heresy, but few can argue with its effectiveness. The Lathesmaster may substitute their Strength Characteristic for their Intelligence Characteristic when making a Tech-Use Test to start or activate machinery. More sophisticated or delicate machinery may not respond well to the Rite of Ignition, so GMs have the final say regarding which objects this Talent may be used upon."
+   ]
+  },
+  {
+   "name": "STRENGTH OF THE LATHES",
+   "page": 50,
+   "text": [
+    "Blistering heat, dense smog, toxic fumes, open flames, and exposed electrical conduits are all common sights on the forge worlds of the Calixis Sector. To most people this sort of environment would be a death sentence, but to the Lathesmasters it is home. After long years in such settings, these hardy workers never shy away from such conditions, and most even thrive in such dreadful environments. Any time a Lathesmaster would gain a level of Fatigue, except those caused by psychic powers, he may make a Challenging (+0) Toughness Test and if successful, he does not gain the level of Fatigue. Additionally, Lathesmasters take half as long to recover from Fatigue as normal."
+   ]
+  },
+  {
+   "name": "LUMINEN BARRIER",
+   "page": 57,
+   "text": [
+    "Much like the celebrated Electro-Priests, the Acolyte can draw upon all of his power to create a shimmering barrier of pure energy, one capable of deflecting any attack. As a Full Action, the player can activate a Luminen Barrier which remains active for a number of Rounds equal to the Acolyte’s base Willpower Bonus. The barrier has a Rating equal to the Acolyte’s base Willpower Characteristic. As long as the barrier is active, the Acolyte can attempt to stop incoming Ranged and Melee attacks by rolling a 1d100 and comparing it to the barrier’s Rating. If the roll is equal to or under the Rating, the attack is stopped completely. If the roll is over the Rating, the attack penetrates the barrier and causes Damage as normal. This roll is made before reductions for Armour and Toughness Bonus. If the 1d100 roll ever results in a 01-05, the barrier stops the attack, but is overloaded in the process. It instantly collapses, and the Acolyte must pass a Challenging (+0) Toughness Test or gain 1 level of Fatigue. An Acolyte can use Luminen Barrier a number of times equal to his Willpower Bonus every 24 hours; however, upon the second activation of the ability within 24 hours, and upon each subsequent activation in that time, he gains 1 level of Fatigue. Luminen Barrier is available to Tech-Priests Rank 6 (Technomancer or Mech-Deacon) and above and costs 400 xp."
+   ],
+   "prerequisites": "Luminen Shield, Electoo Inductors, Potentia Coil."
+  },
+  {
+   "name": "LUMINEN FLARE",
+   "page": 58,
+   "text": [
+    "The Acolyte has mastered the ability to channel his will through the Potentia Coil into a powerful blast of energy that brings the fury of the Omnissiah to all who might stand in his path. On a successful Ballistic Skill Test, he may direct this energy at a single target within 20 metres The attack deals 1d10 plus his Willpower Bonus in Energy Damage, and has the Blast (X) Quality, where X equals the Acolyte’s Willpower Bonus. This counts as a Half Action, and each time the Acolyte uses this Talent, he must first pass a Challenging (+0) Toughness Test or gain a level of Fatigue. Luminen Flare is available to Tech-Priests Rank 5 (Tech- Priest) and above and costs 300 xp."
+   ],
+   "prerequisites": "Luminen Blast, Electoo Inductors, Potentia Coil."
+  },
+  {
+   "name": "LUMINEN SHIELD",
+   "page": 58,
+   "text": [
+    "Focusing his energy in all directions at once, the Acolyte is capable of creating a hazy field of static, strong enough to turn aside incoming blows and stop weapons fire in its tracks. As a Full Action, he may activate a Luminen Shield which remains active for a number of Rounds equal to the Acolyte’s base Willpower Bonus. The shield has a rating equal to the half the Acolyte's Willpower Characteristic, rounded up (e.g. an Acolyte with a Willpower of 43 would have a Luminen Shield with a Rating of 22). As long as the shield is active, the Acolyte may attempt to stop incoming Ranged and Melee attacks by rolling a 1d100 and comparing it to the shield’s Rating. If the roll is equal to or under the Rating, the attack is stopped completely. If the roll is over the Rating, the attack penetrates the shield and causes Damage as normal. This roll is made before reductions for Toughness/Armour. If the 1d100 roll ever results in a 01-04, the shield stops the attack, but is overloaded in the process. It instantly collapses, and the Acolyte must pass a Challenging (+0) Toughness Test or gain 1 level of Fatigue. An Acolyte can use Luminen Shield a number of times equal to his Willpower Bonus every 24 hours; however, upon the second activation of the ability within 24 hours, and upon each subsequent activation in that time, he gains 1 level of Fatigue. Luminen Shield is available to Tech-Priests Rank 4 (Enginseer) and above and costs 200 xp."
+   ],
+   "prerequisites": "Electoo Inductors, Potentia Coil."
+  },
+  {
+   "name": "LUMINEN SURGE",
+   "page": 58,
+   "text": [
+    "The Acolyte is able to channel even more power through his hands, sheathing them in a glowing torrent of power that can rend armour and bone alike. He must touch his enemy for this ability to work. In combat, he must either make a successful Challenging (+0) Weapon Skill Test or be Grappling to deliver the blast. Each Luminen Surge deals 2d10+3 points of Energy Damage. This counts as a Half Action, and each time the Acolyte uses this Talent, he must pass a Challenging (+0) Toughness Test or gain a level of Fatigue. Luminen Surge is available to Tech-Priests Rank 4 (Enginseer) and above and costs 200 xp."
+   ],
+   "prerequisites": "Luminen Shock, Electoo Inductors, Potentia Coil."
+  },
+  {
+   "name": "THE FLESH IS WEAK (X)",
+   "page": 58,
+   "text": [
+    "The Acolyte’s body has undergone significant bionic replacement, to the point that he is far more machine than man. This Talent grants the character the Machine Trait (see page 330, DARK HERESY Core Rulebook) with Armour Points equal to the number of times this Talent is taken. The Acolyte may purchase this Talent multiple times, in accordance with his Career Path. In this case, note the number of times this Talent has been taken (e.g. The Flesh is Weak [3]). The Flesh is Weak is available to Tech-Priests at Rank 2, Rank 4, Rank 6, and Rank 8. It costs 100 xp at Ranks 2 and 4, 200 xp at Rank 6, and 300 xp at Rank 8."
+   ],
+   "prerequisites": "None."
+  }
+ ]
+}

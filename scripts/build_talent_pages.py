@@ -1,0 +1,165 @@
+#!/usr/bin/env python3
+"""build_talent_pages.py -- entities/talents/SLUG.md from raw/LINE/BOOK/tables/BOOK-talents.json (extract_talents.py)
+
+One page per talent; a talent taken in groups (Resistance (Cold), Weapon Training (Bolt)) is one page listing its
+specialisations (user decision). Differences between game lines are shown on the page: a requirements table with a row
+per source, then the rules text of the earliest official source, then each source whose text differs.
+data/talent_aliases.json joins spelling variants; similar names are only reported, in logs/talent_merge_review.txt.
+
+Usage: python scripts/build_talent_pages.py --manifest data/extraction_manifest.json --raw-dir raw --out entities
+"""
+import argparse
+import datetime as dt
+import difflib
+import json
+import re
+import shutil
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from build_item_pages import (LINE_NAMES, LINE_ORDER, REPRINT, display_heading, md_cell, order_key, slugify,  # noqa: E402
+                              source_label, word_sim)
+from page_io import snapshot, write_page  # noqa: E402
+
+FIELDS = [("tier", "Tier"), ("prerequisites", "Prerequisites"), ("aptitudes", "Aptitudes"), ("alignment", "Alignment"),
+          ("career", "Career"), ("replaces", "Replaces")]
+
+
+def key(name: str) -> str:
+    return re.sub(r"[^a-z0-9]", "", name.lower())
+
+
+def title(name: str) -> str:
+    name = re.sub(r"(?i)\b(tormentor) s\b", r"\1's", name)          # RT Soul Reaver: apostrophe missing in the text layer
+    name = re.sub(r"(?i)\s*\(talent of reputation and power\)", "", name)
+    name = re.sub(r"^\W*\*", "", name).replace("’", "'").replace("‘", "'")
+    words = display_heading(name.lower()).split()
+    small = {"a", "an", "and", "by", "for", "from", "in", "of", "on", "or", "the", "to", "with", "is", "at"}
+    out = [w.lower() if i and w.lower() in small else w for i, w in enumerate(words)]
+    s = re.sub(r"-([a-z])", lambda m: "-" + m[1].upper(), " ".join(out)).rstrip(" :")
+    s = {"One-On-One": "One-on-One", "Lock on": "Lock On"}.get(s, s)
+    return s[:1].upper() + s[1:]
+
+
+def whole_sentences(text: list[str]) -> list[str]:
+    """Join a paragraph the column or page break cut in two."""
+    out: list[str] = []
+    for t in text:
+        if out and not re.search(r"[.!?:;)”’\"*|]$", out[-1]) and not t.startswith(("|", "•", "Special:", "Talent Use:", "Effect:")):
+            out[-1] += ("" if re.search(r"[a-z]-$", out[-1]) else " ") + t
+        else:
+            out.append(t)
+    return out
+
+
+def value(v: str | None) -> str:
+    return (v or "").strip().rstrip(".:").strip()
+
+
+def label(a, meta, multi) -> str:
+    s = source_label(a, meta)
+    return f"{s} (as {a['printed']})" if a["printed"] in multi else s
+
+
+def render(name, apps, slug, meta, today) -> str:
+    lines = sorted({a["line"] for a in apps}, key=LINE_ORDER.index)
+    fan = all(a["authority"] != "official" for a in apps)
+    groups = [a for a in apps if value(a.get("groups"))]
+    tags = ["talent"] + (["talent-group"] if groups else []) + [f"line-{x}" for x in lines] + (["fan-made"] if fan else [])
+    srcs = list(dict.fromkeys(f"{a['line']}/{a['slug']} p{a['page']}" for a in apps))
+    aka = sorted({a["printed"] for a in apps if key(a["printed"]) != key(name)})
+    out = ["---", f"title: {json.dumps(name, ensure_ascii=False)}", f"slug: {slug}", "type: talent", f"created: {today}",
+           f"updated: {today}", f"lines: [{', '.join(lines)}]", f"tags: [{', '.join(tags)}]"]
+    if fan:
+        out.append("authority: fan")
+    out += ["sources:"] + [f'  - "{x}"' for x in srcs]
+    if aka:
+        out.append("aliases: [" + ", ".join(json.dumps(x, ensure_ascii=False) for x in aka) + "]")
+    out += ["---", "", f"# {name}", "", "## Requirements by game line", ""]
+    cols = [(f, h) for f, h in FIELDS if f == "prerequisites" or any(value(a.get(f)) for a in apps)]
+    out += ["| Source | Page | " + " | ".join(h for _, h in cols) + " |", "|" + "---|" * (len(cols) + 2)]
+    for a in apps:
+        out.append(f"| {md_cell(label(a, meta, aka))} | {a['page']} | "
+                   + " | ".join(md_cell(value(a.get(f))) for f, _ in cols) + " |")
+    out.append("")
+    if groups:
+        out += ["## Specialisations", ""] + [f"- **{label(a, meta, aka)}:** {value(a['groups'])}" for a in groups] + [""]
+    out += ["## Rules text", ""]
+    shown = []               # [text, appearance, [sources with the same text]]
+    for a in apps:
+        text = " ".join(a["text"])
+        if not text:
+            continue
+        same = next((x for x in shown if x[1]["printed"] == a["printed"] and word_sim(x[0], text) >= REPRINT), None)
+        if same:
+            same[2].append(a)
+        else:
+            shown.append([text, a, []])
+    if not shown:
+        out += ["_No rules text in source._", ""]
+    per_line = [x[1]["line"] for x in shown]
+    for n, (_, a, same) in enumerate(shown):
+        if n or a["printed"] in aka:
+            head = LINE_NAMES[a["line"]]
+            if per_line.count(a["line"]) > 1:
+                head += " – " + source_label(a, meta).split(" ", 1)[1]
+            if a["printed"] in aka:
+                head += f": {a['printed']}"
+            out += [f"### {head}", ""]
+        for t in a["text"]:
+            out += [t, ""]
+        out += [f"_Source: {source_label(a, meta)}, p. {a['page']}_", ""]
+        if same:
+            out += ["Same text in: " + "; ".join(f"{source_label(b, meta)} p. {b['page']}" for b in same) + ".", ""]
+    return "\n".join(out).rstrip() + "\n"
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--manifest", type=Path, required=True)
+    ap.add_argument("--raw-dir", type=Path, required=True)
+    ap.add_argument("--out", type=Path, required=True)
+    ap.add_argument("--aliases", type=Path, default=Path("data/talent_aliases.json"))
+    ap.add_argument("--review", type=Path, default=Path("logs/talent_merge_review.txt"))
+    args = ap.parse_args()
+    alias = {key(k): [v] if isinstance(v, str) else v for k, v in json.loads(args.aliases.read_text()).items() if k != "_comment"}
+    meta, pages, used = {}, {}, set()
+    for r in json.loads(args.manifest.read_text()):
+        f = args.raw_dir / r["line"] / r["slug"] / "tables" / f"{r['slug']}-talents.json"
+        if not r["include"] or not f.exists():
+            continue
+        meta[r["slug"]] = r
+        for t in json.loads(f.read_text())["talents"]:
+            printed = title(t["name"])
+            if key(printed) in alias:
+                used.add(key(printed))
+            for name in alias.get(key(printed), [printed]):
+                pages.setdefault(key(name), {"name": name, "apps": []})["apps"].append(
+                    {**t, "text": whole_sentences(t["text"]), "printed": printed, "line": r["line"], "slug": r["slug"], "authority": r["authority"], "priority": r["priority"]})
+    unused = set(alias) - used - {key("Unshakable Faith")}
+    if unused:
+        print("WARNING unused aliases:", sorted(unused))
+    taken = {p.stem for p in args.out.rglob("*.md") if p.parent.name != "talents"}
+    folder = args.out / "talents"
+    previous = snapshot([folder])
+    shutil.rmtree(folder, ignore_errors=True)
+    today = dt.date.today().isoformat()
+    for p in pages.values():
+        p["apps"].sort(key=order_key)
+        slug = slugify(p["name"])
+        slug += "-talent" if slug in taken else ""
+        path = folder / f"{slug}.md"
+        write_page(path, render(p["name"], p["apps"], slug, meta, today), previous.get(path))
+    ks = sorted(pages)
+    near = [f"{pages[a]['name']}  |  {pages[b]['name']}" for i, a in enumerate(ks) for b in ks[i + 1:]
+            if difflib.SequenceMatcher(None, a, b).ratio() >= 0.86]
+    args.review.write_text("Talents with similar names (NOT merged). Add to data/talent_aliases.json to merge.\n\n" + "\n".join(near) + "\n")
+    n = sum(len(p["apps"]) for p in pages.values())
+    print(f"{len(pages)} talent pages from {n} entries in {len(meta)} books; "
+          f"{sum(len({a['line'] for a in p['apps']}) > 1 for p in pages.values())} in 2+ lines; {len(near)} similar names -> {args.review}")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

@@ -1,0 +1,27 @@
+---
+title: "Vigilant"
+slug: vigilant
+type: talent
+created: 2026-12-22
+updated: 2026-12-22
+lines: [ow]
+tags: [talent, line-ow]
+sources:
+  - "ow/ow-hammer-of-the-emperor p106"
+---
+
+# Vigilant
+
+## Requirements by game line
+
+| Source | Page | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|
+| OW Hammer of The Emperor | 106 | 1 | Perception 35 | Offence, Perception |
+
+## Rules text
+
+This character has a keen eye, and can hold details in his vision without losing sight of the whole picture, even in tense situations. Thanks to this focus, he can prepare himself to strike at the slightest hint of movement and often catches more dexterous adversaries off guard.
+
+When using the Overwatch Action, this character may use his Perception Characteristic instead of his Agility Characteristic when determining whether he or his triggering target takes an Action first, as well as for any Opposed Agility Tests that Overwatch calls for him to make.
+
+_Source: OW Hammer of The Emperor, p. 106_

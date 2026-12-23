@@ -1,0 +1,25 @@
+---
+title: "Grand Oratory"
+slug: grand-oratory
+type: talent
+created: 2026-12-22
+updated: 2026-12-22
+lines: [rt]
+tags: [talent, line-rt]
+sources:
+  - "rt/rt-hostileacquisitions p48"
+---
+
+# Grand Oratory
+
+## Requirements by game line
+
+| Source | Page | Prerequisites |
+|---|---|---|
+| RT hostileacquisitions | 48 | Charm +10, Command +10, Master Orator |
+
+## Rules text
+
+The Explorer’s words inspire loyalty and dissent in equal measure, and can influence hundreds of individuals at once. His Fellowship Tests and Fellowship-based Skill Tests affect 100 times the normal number of targets.
+
+_Source: RT hostileacquisitions, p. 48_

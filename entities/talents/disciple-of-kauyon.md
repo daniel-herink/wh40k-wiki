@@ -1,0 +1,27 @@
+---
+title: "Disciple of Kauyon"
+slug: disciple-of-kauyon
+type: talent
+created: 2026-12-22
+updated: 2026-12-22
+lines: [rt]
+tags: [talent, line-rt]
+sources:
+  - "rt/rt-taucharacterguide p9"
+---
+
+# Disciple of Kauyon
+
+## Requirements by game line
+
+| Source | Page | Prerequisites |
+|---|---|---|
+| RT taucharacterguide | 9 | Bonding Ritual |
+
+## Rules text
+
+The Tau war doctrine of Kauyon, otherwise known as the Patient Hunter, revolves around using one unit as bait to draw the enemy into a perfect trap.
+
+A Tau Explorer with this Talent is skilled at acting as the bait in this tactic, and can perform the Perfect Lure Action.
+
+_Source: RT taucharacterguide, p. 9_

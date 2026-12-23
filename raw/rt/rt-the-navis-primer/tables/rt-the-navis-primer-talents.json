@@ -1,0 +1,228 @@
+{
+ "slug": "rt-the-navis-primer",
+ "talents": [
+  {
+   "name": "TOUCHED BY THE FATES",
+   "page": 5,
+   "text": [
+    "Some of the adversaries presented here are extremely dangerous individuals, meant to be rivals or even nemeses to Explorers. An NPC with this Talent has a number of Fate Points equal to half his Willpower Bonus (rounding up). He may use these Fate Points in the exact same way as an Explorer, and may even “burn” a Fate Point to survive death and destruction. In addition, the rules for Righteous Fury apply to this character."
+   ]
+  },
+  {
+   "name": "ANNUVA POWER",
+   "page": 55,
+   "text": [
+    "The Weirdboy feels the aggression and violent desires of creatures other than Orks. While not",
+    "as potent as the Waaagh!, these energies are nonetheless a useful source of power. When determining the bonus Psy Rating gained from the Power of Da Waaagh!, the Weirdboy counts every two friendly non-Orks (who may not have the Machine Trait, as they’re not really people, or be wild animals, or members of any lesser Orkoid species like Gretchin, Squigs, or Snotlings, which are “too puny”) within 5 metres as a single Ork. Additionally, his familiarity with non-Orkoid species allows his to extend any of his beneficial powers that normally only affect other Orks to any non-Orks who he considers “not too bad fer squishy gitz” (this does not include Gretchin and other lesser Orkoid creatures)."
+   ],
+   "prerequisites": "Ork, Da Power of Waaagh!, Da Nekst Best Fing"
+  },
+  {
+   "name": "DA BIG SHOUT",
+   "page": 55,
+   "text": [
+    "The Weirdboy has found that he can project his voice out across the cold, dark void for others like him to hear. The Weirdboy gains the Astrotelepathy Psychic Technique, but when using it, he may send messages of no more than one word per point of Willpower Bonus. When he makes his Focus Power Test, the Weirdboy must also shout the message as loudly as possible (the player may choose whether or not he wishes to do so as well)."
+   ],
+   "prerequisites": "Ork, The Power of Da Waaagh!, Psy Rating 2, Willpower 35"
+  },
+  {
+   "name": "DA NEKST BEST FING",
+   "page": 55,
+   "text": [
+    "The Ork has become sufficiently familiar with and comfortable around non-Orks that he draws a measure of confidence and resolve from their presence. When determining the bonus to Willpower gained from the Mob Rule Trait, the Ork counts every two non-Orks (which may not have the Machine Trait, as they’re not really people, or be wild animals, or any lesser Orkoid creatures like Gretchin, Squigs or Snotlings, who don’t count either) within 10m as a single Ork."
+   ],
+   "prerequisites": "Ork, Mob Rule"
+  },
+  {
+   "name": "DA POWER OF WAAAGH!",
+   "page": 55,
+   "text": [
+    "Orks use different rules for Psychic Techniques than Imperial Psykers (mostly characterised by markedly less restraint, concern for collateral damage, and subtlety). Weirdboyz may not use their Psychic Powers at the Fettered or Push Strength, and count their Psy Rating as 1 higher for each Ork within 10 metres. Weirdboyz still incur Warp interference on any roll of doubles on a Focus Power Test, but they use Table 3–2: Weird Fings (see page 58) instead of Table 6–2: Psychic Phenomena (see page 160 of the ROGUE TRADER Core Rulebook), and roll on Table 3–3: ‘Eadbang (see page 59) instead of Table 6–3: Perils of the Warp (see page 161 of the ROGUE TRADER Core Rulebook). A Weirdboy adds +5 per point of his Psy Rating above 3 to the results of all of his rolls on these Tables. Finally, Weirdboyz find it hard to suppress the Waaagh! energy for long periods without unleashing a power (see Weirdboy Waaagh! Discipline on page 104). A Weirdboy may never exceed Psy Rating 10."
+   ],
+   "prerequisites": "Ork, Psy Rating"
+  },
+  {
+   "name": "DED ‘ARD",
+   "page": 56,
+   "text": [
+    "The Ork is extremely resilient, to the point where even normally fatal wounds barely phase him. When suffering from Blood Loss, the Ork needs only Test to avoid death every Toughness Bonus Rounds instead of every Round. Additionally, the Ork may re-roll any failed Toughness Tests to avoid dying immediately due to Critical Damage."
+   ],
+   "prerequisites": "Ork, ‘Ard, Toughness 50"
+  },
+  {
+   "name": "ENEMY",
+   "page": 56,
+   "text": [
+    "This Talent functions exactly as described in the ROGUE TRADER Core Rulebook, but with the additional Talent Groups listed above. References in the advance scheme to “Own Clan” require the Ork to pick the appropriate option for his listed clan, chosen during character generation. References to “Any Ork” allow any of the above Ork-specific options to be chosen."
+   ],
+   "groups": "Bad Moons, Blood Axes, Death Skulls, Evil Suns, Goffs, Snakebites, Mekboyz, Painboyz, Runtherdz, Freebooterz"
+  },
+  {
+   "name": "GLOWY BUBBLE",
+   "page": 56,
+   "text": [
+    "The Weirdboy is wreathed in an aura of flickering, pulsating green power that seems to dampen the blows and shots of its enemies. This aura fades when away from violence and the clamour of other Orks, but when battle is joined, this bubble of energy bursts into life with no conscious effort on the Weirdboy’s part. This field provides cover to the Weirdboy, though it does not obscure his appearance or conceal his presence and actually hinders his ability to hide, imposing a –30 penalty on all Concealment Tests. The field provides the Weirdboy (and anyone standing behind him) with cover with a number of Armour Points equal to the Weirdboy’s Psy Rating at the start of combat. This cover can be reduced by Damage as normal for cover, but the Weirdboy may refresh them by making a Challenging (+0) Willpower Test as a Half Action."
+   ],
+   "prerequisites": "Ork, Da Power of Da Waaagh!, Willpower 40"
+  },
+  {
+   "name": "GLOWY STICK",
+   "page": 56,
+   "text": [
+    "The Weirdboy’s barely-constrained power seeps into the battered copper rod he constantly clutches. The Weirdboy’s staff, or any other Melee weapon, he holds, so long as it is in his hands, gains the Force Quality (see page 66). If the Weirdboy is not carrying a weapon, his unarmed Melee Attacks gain the Force Quality."
+   ],
+   "prerequisites": "Ork, Da Power of Waaagh!, WS 45, WP 35"
+  },
+  {
+   "name": "GOOD REPUTATION",
+   "page": 56,
+   "text": [
+    "This Talent functions exactly as described in the ROGUE TRADER Core Rulebook, but with the additional Talent Groups listed above. References in the advance scheme to “Own Clan” require the Ork to pick the appropriate option for his listed clan, chosen during character generation. References to “Any Ork” allow any of the above Ork-specific options to be chosen."
+   ],
+   "groups": "Bad Moons, Blood Axes, Death Skulls, Evil Suns, Goffs, Snakebites, Mekboyz, Painboyz, Runtherdz, Freebooterz"
+  },
+  {
+   "name": "LOTSA POWER!",
+   "page": 56,
+   "text": [
+    "The Weirdboy has learned how to extend his reach and harness even greater quantities of power. The Weirdboy may choose at the start of any combat, after rolling for Initiative, to use this Talent to increase the radius of his Power of Da Waaagh! Talent, allowing him to gain Psy Rating from Orks within a number of metres equal to 5 plus his Willpower Bonus."
+   ],
+   "prerequisites": "Ork, Da Power of Waaagh!, Willpower 40"
+  },
+  {
+   "name": "MAKE IT STOP!",
+   "page": 56,
+   "text": [
+    "The Weirdboy bellows in pain, confusion, and rage, and tries to silence the power and noise in his head. As a Full Action, the Weirdboy clutches his head or curls into a foetal ball. For that Round, and a number of Rounds afterwards equal to his Willpower Bonus, the Weirdboy does not gain any Psy Rating from others nearby."
+   ],
+   "prerequisites": "Ork, Da Power of Waaagh!"
+  },
+  {
+   "name": "MINDERZ",
+   "page": 56,
+   "text": [
+    "In many tribes and warbands, Weirdboyz are continually escorted by large, burly Orks called Minderz. These Orks are charged with keeping the Weirdboy under control, directing him to battle and keeping him there, sometimes even physically pointing the errant psyker at the enemy like a particularly surly and unpredictable artillery piece. Each time he takes this Talent, the Weirdboy gains a single Minder (see page 57). Each Minder follows the Weirdboy and obeys his general directions within reason—as a Greenskin, he is subject to the Might Makes Right Trait. Should the Weirdboy fail a Fear or Pinning Test, the Minder attempts to grapple the Weirdboy, holding him in place and preventing him from fleeing or hiding. When a Minder perishes (and, indeed, given the unpredictable power of a Weirdboy, this is far more a question of “when” than “if ”), the Weirdboy may replace him at no cost with another, suspiciously similar Minder at an appropriate opportunity (as determined by the GM)."
+   ],
+   "prerequisites": "Ork, Da Power of Waaagh!"
+  },
+  {
+   "name": "OH ZOG!",
+   "page": 56,
+   "text": [
+    "The Weirdboy has mustered sufficient control over his powers to divert dangerous surges and backlash into other, weaker Greenskins nearby. After making a roll on Table 3–3: ‘Eadbang (see page 59), the Weirdboy may spend a Fate Point to immediately kill a single Gretchin, Squig, or Snotling that he has gained through the Runtz Talent. The creature shrieks and then explodes in a shower of green sparks and a small cloud of acrid smoke, and the Weirdboy suffers none of the effects from the result of that roll on Table 3–3: ‘Eadbang."
+   ],
+   "prerequisites": "Ork, Da Power of Waaagh!, Runtz"
+  },
+  {
+   "name": "PEER",
+   "page": 57,
+   "text": [
+    "This Talent functions exactly as described in the ROGUE TRADER Core Rulebook, but with the additional Talent Groups listed above. References in the advance scheme to “Own Clan” require the Ork to pick the appropriate option for his listed clan, chosen during character generation. References to “Any Ork” allow any of the above Ork-specific options to be chosen."
+   ],
+   "groups": "Bad Moons, Blood Axes, Death Skulls, Evil Suns, Goffs, Snakebites, Mekboyz, Painboyz, Runtherdz, Freebooterz"
+  },
+  {
+   "name": "RIVAL",
+   "page": 57,
+   "text": [
+    "This Talent functions exactly as described in the ROGUE TRADER Core Rulebook, but with the additional Talent Groups listed above. References to “Own Clan” require the Ork to pick the appropriate option for his listed clan, chosen during character generation. References to “Any Ork” allow the Ork to choose any of the above Ork-specific options."
+   ],
+   "groups": "Bad Moons, Blood Axes, Death Skulls, Evil Suns, Goffs, Snakebites, Mekboyz, Painboyz, Runtherdz, Freebooterz"
+  },
+  {
+   "name": "RUNTZ",
+   "page": 57,
+   "text": [
+    "The Ork is constantly followed by slaves and pets, some of which may even have been spawned from the spores he sheds. The Ork has a number of Runtz in his impromptu entourage equal to the number of times he has taken this Talent. These may be Attack Squigs, Gretchin, or Snotlings, in any combination. Snotlings, due to their lack of size and general uselessness, count as half a Runt for the purposes of this Talent. Should any of the Ork’s Runtz die due to battle or simple mistreatment (more than a few Gretchin have died due to being accidentally sat on by their masters, or from injuries suffered when kicked a little too hard), a new one will take its place at the next opportunity the GM deems appropriate (such as the next time the Weirdboy is on a planet’s surface for more than a few hours). An Ork’s Runtz will follow his commands, often under the threat of being kicked, and as Greenskins are subject to Might Makes Right (see page 52). See page 57 for the profiles for Gretchin, Squigs, and Snotlings."
+   ],
+   "prerequisites": "Ork"
+  },
+  {
+   "name": "SPARKY SQUIGS",
+   "page": 57,
+   "text": [
+    "The Weirdboy is accompanied by a swarm of mutant Buzzer Squigs that spark and glow with lurid green light. This swarm follows the Weirdboy everywhere, with each one acting as a tiny reservoir of Waaagh! energy. As a Free Action, a Weirdboy may absorb the energy of the swarm, killing the tiny creatures. This adds a +20 bonus to the next Focus Power Test that he makes this Turn. A new swarm of Sparky Squigs will spawn from the Weirdboy after 2d5 days. While the Weirdboy is accompanied by the swarm, all of his unarmed melee attacks gain the Shocking Quality."
+   ],
+   "prerequisites": "Ork, Da Power of Waaagh!, Runtz"
+  },
+  {
+   "name": "THROO DA KOSMOS",
+   "page": 57,
+   "text": [
+    "The Weirdboy has learned how to stare into the depths of the Warp and guide starships through its ephemeral and inconstant hazards. Lacking the ritual and careful observances of a Navigator’s trade, a Weirdboy guides a vessel by instinct rather than hard-won skill. The Weirdboy may attempt to guide a vessel through the Warp using the normal rules for doing so found in the ROGUE TRADER Core Rulebook, or those found on page 26 of this volume, with a number of changes. The Weirdboy cannot make an estimate of the journey’s duration—he automatically counts as failing any such attempt by 1 Degree of Failure. Furthermore, he cannot and need not locate the Astronomican, and simply suffers a –20 Penalty on all Tests to navigate the Warp. Finally, the Weirdboy does not use the Navigate (Warp) Skill when navigating the Warp—he relies on alien instincts to guide him to a new world upon which to wage war, and thus should make a Survival Test in lieu of any Navigation (Warp) Tests he is called upon to make, modified in the same way and with the same results."
+   ],
+   "prerequisites": "Ork, Da Power of Waaagh!, Psyniscience +10"
+  },
+  {
+   "name": "TOO ‘ARD TA CARE",
+   "page": 57,
+   "text": [
+    "The Ork is simply unconcerned with trivial matters like extreme temperatures, hard vacuum, poison, disease or breathing. The character gains a +20 bonus on all Toughness Tests to resist the effects of heat, cold, vacuum, suffocation, disease, poison, and any other adverse environmental conditions that require a Toughness Test to resist."
+   ],
+   "prerequisites": "Ork, ‘Ard, Toughness 50"
+  },
+  {
+   "name": "WARPHEAD",
+   "page": 57,
+   "text": [
+    "The Weirdboy’s fractured mind has grown addicted to the rush and clamour that comes from unleashing his powers, but that same crazed psyche strangely gives him a greater degree of control over those powers. Whenever rolling on Table 3–3: Eadbang or Table 4–5: Power Burst Effects, the Weirdboy may modify the result up or down by an amount up to his current Insanity Point Total. In addition, he gains a +20 bonus on all Interaction Skill Tests when dealing with Ork Madboyz (that is, any Ork with 10 or more Insanity Points or who has a Mental Disorder of some sort). The Weirdboy also develops a Minor Compulsion focused around the use of his powers at any and all potential opportunities (see Types of Mental Disorder on page 297–298 of the ROGUE TRADER Core Rulebook)."
+   ],
+   "prerequisites": "Ork, Da Power of Waaagh!, Psy Rating 4, 20+ Insanity Points"
+  },
+  {
+   "name": "XENOS WEAPON PROFICIENCY (ORK)",
+   "page": 57,
+   "text": [
+    "Orks know from the moment they burst from the ground how to wield a basic range of weaponry. This Ork is proficient in the use of shootas, sluggas, big choppas, choppas, and all Primitive Melee Weapons, and thus does not suffer the penalty for wielding these weapons untrained."
+   ],
+   "prerequisites": "Ork"
+  },
+  {
+   "name": "UNHALLOWED DISCOVERY",
+   "page": 68,
+   "text": [
+    "By integrating psychically charged xenos artefacts into his bionic form through arcane processes, an Acolyte of Abraxas can channel the power of the artefact through his mind, performing feats much like those of true psykers by virtue of their tainted relics. The Psychic Technique that the Explorer can use depends on the origin and nature of the artefact; the player and the GM should work together to choose an appropriate power from this volume, the ROGUE TRADER Core Rulebook, or another ROGUE TRADER supplement that contains relevant powers (such as EDGE OF THE ABYSS). The character gains Psy Rating 1 (or his Psy Rating increases by 1 if he already has a Psy Rating), and uses the Renegade Psykers and Sorcerers section of Table 6-1: Psychic Strength on page 157 of the ROGUE TRADER Core Rulebook. When an Explorer gains this Talent, he immediately learns a single Psychic Technique (as discussed above). The Explorer may ultimately incorporate as many as three such Artefacts into his body, each giving access to a particular Technique as determined by the player and the GM. If the artefact is ever removed, the Explorer loses the psychic power until such time as the artefact is returned to him (provided he survives having it torn out of his cyber-mantle). Each time he acquires or replaces an artefact, however, and each time he rolls on Table 6–3: Perils of the Warp (see page 161 of the Rogue Trader Core Rulebook), he gains 1d5 Corruption Points and suffers 1d5 Energy Damage not reduced by Armour or Toughness Bonus in addition to any other results as the strange device gains an ever greater hold over his augmented mind and body."
+   ],
+   "prerequisites": "Intelligence 40, Integrated Psychically-Charged Xenos Artefact"
+  },
+  {
+   "name": "CORRUPTED CHARGE",
+   "page": 68,
+   "text": [
+    "Some Acolytes of Abraxas have spent a great deal of time mastering the art of channelling their internal energies through their unsanctioned acquisitions, and have found that it can have unexpected—and deadly— results. Damage from this character’s Luminen Shock and Luminen Blast Talents gains the Force Quality. If the character fails his Focus Power Test to activate the Force Quality, however, he suffers 1d5 Energy Damage not reduced by Armour or Toughness Bonus."
+   ],
+   "prerequisites": "Intelligence 45, 2+ Integrated Psychically-Charged Xenos Artefacts"
+  },
+  {
+   "name": "PSYCHIC AWAKENING",
+   "page": 70,
+   "text": [
+    "This character was either a minor unsanctioned psyker hiding his abilities from those around him or a nascent psyker completely unaware of his own status. In either case, an Explorer with this Talent has experienced the realisation of a terrible new power of the mind, and must come to grips with his situation or die trying. The character gains Psy Rating 1, and uses the Renegade Psykers and Sorcerers section of Table 6-1: Psychic Strength on page 157 of the ROGUE TRADER Core Rulebook. If the character already possessed a Psy Rating, thanks to his Origin Path or for any other reason, he increases his Psy Rating by 1 instead. When an Explorer gains this Talent, he also selects a Psychic Discipline (or other grouping of Psychic Techniques, such as the Renegade Psyker Techniques on page 100) from which he can learn Techniques, and immediately learns a single Psychic Technique with a Value of 200 xp or less from that Discipline (for which he meets the prerequisites). He does not gain the Basic Technique of that Discipline if it has one. Under normal circumstances, the newly realised psyker may only choose from the Renegade Psychic Techniques, the Astropath Psychic Disciplines in this book, and other Psychic Disciplines available to Astropaths from books such as the ROGUE TRADER Core Rulebook and INTO THE STORM. Once he has selected a Discipline, he may only purchase Techniques from that Discipline. If he has already chosen a Psychic Discipline for any reason, he may switch to a new Discipline, and retains any Techniques he learned from the old one, but may not purchase any new Techniques from it after switching."
+   ],
+   "prerequisites": "WP 35"
+  },
+  {
+   "name": "PROFIT BY THE WITCH",
+   "page": 72,
+   "text": [
+    "The Explorer is adept at dealing with psykers, both on the battlefield and as business associates. Whenever the Explorer completes an Endeavour directly involving a psyker or group of psykers from outside of the crew, increase the group’s Profit Factor by an additional 1 point."
+   ],
+   "prerequisites": "Int 35"
+  },
+  {
+   "name": "MINDTRAP MAZE",
+   "page": 72,
+   "text": [
+    "The Explorer has trained his intellect to be like a steel trap, and it snaps shut at the slightest provocation by psychic presences. Psykers who attempt to transgress the boundary of his mind often find themselves confronted by confusing images and cunning mental ruses that leave them exhausted and disoriented. The Explorer may add twice his Intelligence Bonus to any Opposed Willpower Test that he must make because of another creature’s psychic power. If he wins this Opposed Test, the psyker attempting to tamper with his mind gains one level of Fatigue."
+   ],
+   "prerequisites": "WP 40, Int 40"
+  },
+  {
+   "name": "SECRETS OF THE SEERS",
+   "page": 124,
+   "text": [
+    "Eldar possess an innate connection to the substance known as Wraithbone, and those initiated in the Path of the Seer can interact with artefacts sculpted from it in a way that strangers to these mystic secrets cannot hope to understand. Those with the Secrets of the Seers Talent can access the Witch-Edge Quality of the weapons they wield, which lie dormant in the hands of untrained users."
+   ]
+  }
+ ]
+}

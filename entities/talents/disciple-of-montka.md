@@ -1,0 +1,31 @@
+---
+title: "Disciple of Mont'ka"
+slug: disciple-of-montka
+type: talent
+created: 2026-12-22
+updated: 2026-12-22
+lines: [rt]
+tags: [talent, line-rt]
+sources:
+  - "rt/rt-taucharacterguide p10"
+  - "rt/rt-twilight-crusade p113"
+---
+
+# Disciple of Mont'ka
+
+## Requirements by game line
+
+| Source | Page | Prerequisites |
+|---|---|---|
+| RT taucharacterguide | 10 | Agility 40, Silent Move +10 |
+| RT Twilight Crusade | 113 | Ag 40, Silent Move +10 |
+
+## Rules text
+
+The Tau war doctrine of Mont’ka, otherwise known as the Killing Blow, revolves around swiftly dealing a perfectly timed overwhelming blow to quickly eliminate a target.
+
+Whenever the Explorer strikes an Unaware target, he inflicts additional Damage equal to his Degrees of Success on the Weapon Skill or Ballistic Skill Test.
+
+_Source: RT taucharacterguide, p. 10_
+
+Same text in: RT Twilight Crusade p. 113.

@@ -1,0 +1,29 @@
+---
+title: "A Machine of Flesh"
+slug: a-machine-of-flesh
+type: talent
+created: 2026-12-22
+updated: 2026-12-22
+lines: [rt]
+tags: [talent, talent-group, line-rt]
+sources:
+  - "rt/rt-intothestorm p83"
+---
+
+# A Machine of Flesh
+
+## Requirements by game line
+
+| Source | Page | Prerequisites |
+|---|---|---|
+| RT intothestorm | 83 | — |
+
+## Specialisations
+
+- **RT intothestorm:** Brute, Clawed/Fanged, Feels No Pain, Multiple Arms, Nightsider, Regeneration, Sonar Sense, Sturdy, Tough Hide, Venomous, Winged
+
+## Rules text
+
+Flesh is not a weakness as far as you are concerned, but rather a font of untapped potential. Locked within your genes and your tissues are the secrets to greater power, and though you do not eschew the purity of steel nor your existing implants, you see them only as part of the mechanism by which you can better yourself. You gain one of the following mutations: Brute, Clawed/Fanged, Feels No Pain, Nightsider, Tough Hide, or Venomous, or one of the following Traits: Regeneration, Sonar Sense or Sturdy. You gain that Trait or the effects of the Mutation (although, as you are either grafting biological systems into your body or manipulating your own genetic structure, whether or not you are actually a mutant is debatable).
+
+_Source: RT intothestorm, p. 83_

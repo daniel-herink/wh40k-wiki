@@ -1,0 +1,27 @@
+---
+title: "Master of Technology"
+slug: master-of-technology
+type: talent
+created: 2026-12-22
+updated: 2026-12-22
+lines: [rt]
+tags: [talent, line-rt]
+sources:
+  - "rt/rt-taucharacterguide p10"
+---
+
+# Master of Technology
+
+## Requirements by game line
+
+| Source | Page | Prerequisites |
+|---|---|---|
+| RT taucharacterguide | 10 | Scholastic Lore (Tau Empire), Common Lore (War) |
+
+## Rules text
+
+The Tau Explorer has intricate knowledge of the machinery and equipment his culture produces.
+
+The Explorer may spend a Fate Point to automatically succeed on any Tech-Use Test with a number of Degrees of Success equal to his Intelligence Bonus.
+
+_Source: RT taucharacterguide, p. 10_

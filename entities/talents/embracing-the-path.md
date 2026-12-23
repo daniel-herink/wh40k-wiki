@@ -1,0 +1,26 @@
+---
+title: "Embracing the Path"
+slug: embracing-the-path
+type: talent
+created: 2026-12-22
+updated: 2026-12-22
+lines: [rt]
+tags: [talent, line-rt, fan-made]
+authority: fan
+sources:
+  - "rt/rt-eldar-character-guide p43"
+---
+
+# Embracing the Path
+
+## Requirements by game line
+
+| Source | Page | Prerequisites |
+|---|---|---|
+| RT Eldar Character Guide | 43 | Eldar, Traveling the Path, Purchased 10 Skill, Talent, or Characteristic Advances |
+
+## Rules text
+
+Relating to Path (Starting Skills and Talents do not count). After keeping to a path for a prolonged period of time, a true understanding and comprehension of it becomes apparent to the Outcast. Benefits are gained depending on which “Path of Ages Past” was selected upon character creation. The Outcast may automatically succeed on any test relating to their Path once per session. In instances where Degrees of Success matter, the Outcast is assumed to succeed by the minimum number of Degrees needed to be successful.
+
+_Source: RT Eldar Character Guide, p. 43_

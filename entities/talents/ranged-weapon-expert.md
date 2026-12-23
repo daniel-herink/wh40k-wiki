@@ -1,0 +1,33 @@
+---
+title: "Ranged Weapon Expert"
+slug: ranged-weapon-expert
+type: talent
+created: 2026-12-22
+updated: 2026-12-22
+lines: [ow]
+tags: [talent, talent-group, line-ow]
+sources:
+  - "ow/ow-hammer-of-the-emperor p103"
+---
+
+# Ranged Weapon Expert
+
+## Requirements by game line
+
+| Source | Page | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|
+| OW Hammer of The Emperor | 103 | 3 | Ballistic Skill 50, Weapon Training (Chosen Group) | Finesse, Ballistic Skill |
+
+## Specialisations
+
+- **OW Hammer of The Emperor:** Bolt, Flame, Heavy, Las, Launcher, Melta, Plasma, Low Tech, and Solid Projectile
+
+## Rules text
+
+Though capable with a variety of ranged weapons, the character has honed his training to become particularly lethal with a certain, specific kind of arm. His experience with this weapon is so expansive that he treats it less as a separate object and more as a part of his own body. As such, he can be extremely accurate with it, taking careful aim even under the worst stresses that the battlefield can throw at him.
+
+Once per combat encounter, this character may take an Aim Action as a Free Action before making an attack with a weapon of the chosen group.
+
+A character must possess the corresponding Weapon Training in order to select this Talent. A character can select this Talent more than once, each time with a different specialisation.
+
+_Source: OW Hammer of The Emperor, p. 103_

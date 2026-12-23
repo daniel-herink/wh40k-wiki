@@ -1,0 +1,85 @@
+{
+ "slug": "dh1-the-inquisitor-s-handbook",
+ "talents": [
+  {
+   "name": "Pure Faith",
+   "page": 51,
+   "text": [
+    "Your faith in the God-Emperor of Mankind, His divine power and grace, is total and complete. This faith wraps around you and suffuses your soul, armouring you so the foul influences and weapons of the heretic cannot bear to touch you. Pure Faith provides all of the following benefits:",
+    "• You are always immune to the effects of Daemonic Presence (including the negative modifiers to your Willpower). • You may avoid taking a Fear Test, avoid acquiring Insanity Points and avoid gaining Corruption Points by spending a Fate Point. These safeguards remain in place for the duration of the encounter only. • You may burn a Fate Point to resist the effects of any single Daemonic or psychic attack, effectively allowing you to emerge unscathed as if by a miracle."
+   ]
+  },
+  {
+   "name": "Purge the Unclean",
+   "page": 52,
+   "text": [
+    "You can focus your faith through words, gestures and force of will, such that a Daemon may be cowed or cast out by the power of the Emperor.",
+    "• As a Half Action, you may spend a Fate Point to intone holy words to repel a warp entity. Make an opposed Willpower Test against the warp entity. If the Test succeeds, the warp creature is repelled a distance of metres away equal to twice your Willpower Bonus. It cannot approach closer than this distance for 2d5 Rounds. • As a Full Action, you may spend a Fate Point to speak the rites of exorcism and force out a possessing warp entity from its host. Make an opposed Willpower Test against the warp entity. If the Test succeeds, the warp entity is driven out of the thing it was possessing and manifests in an adjacent space to its former host. The warp entity may not possess the host again for a number of hours equal to twice your Willpower Bonus. • As a Full Action, you may burn a Fate Point to chant the Litanies of Detestation to purge a warp entity from reality. You must actually be confronting the thing and not just thinking about it. Test your Willpower. If you pass, you deal Damage equal to your Willpower Bonus plus your Willpower Bonus for each degree of success. On a failed Test, the warp creature takes Damage equal to your Willpower Bonus. Damage inflicted by this method is not reduced by the creature’s Toughness Bonus, Daemonic Aura, Armour or any other forms of protection."
+   ],
+   "prerequisites": "Pure Faith"
+  },
+  {
+   "name": "Divine Ministration",
+   "page": 52,
+   "text": [
+    "You are a vessel for the Emperor’s mercy and beneficence, your skill and faith in His divinity can heal where no mere skill can.",
+    "• When Testing Medicae, you may spend a Fate Point to restore an amount of Damage equal to your Willpower Bonus instead of the normal amount. This amount is then added to and multiplied in the normal way depending on the type of care (see the Medicae skill description on page 104 of Dark Heresy). In the case of first aid to a Lightly Wounded character, you restore an amount of Damage equal to your Willpower Bonus plus your Intelligence Bonus. • You may spend a Fate Point to remove all Fatigue from a number of people equal to twice your Willpower Bonus. • You may burn a Fate Point to allow a character who has just died to become Critically Wounded instead. This power has its limits though, (bullet to the chest—yes, missing a head—no) and it’s subject to the GMs approval. If use of the Divine Ministration fails to work in this way, the Fate Point is not lost."
+   ],
+   "prerequisites": "Pure Faith"
+  },
+  {
+   "name": "Wrath of the Righteous",
+   "page": 52,
+   "text": [
+    "You are a killing angel and you visit the Emperor’s righteous fury on those who deny His dominion over the stars or those who profane that which is sacred.",
+    "• When making an attack, you may spend a Fate Point to deal an additional 1d5 points of Damage. • At any time while you are attacking, you may burn a Fate Point to trigger Righteous Fury on a single successful attack. The attack automatically deals the maximum Damage for the weapon plus 1d10 points of Damage. If the second roll results in 10, further Damage is possible (see Righteous Fury on page 195 of Dark Heresy)."
+   ],
+   "prerequisites": "Pure Faith"
+  },
+  {
+   "name": "Blessed Radiance",
+   "page": 52,
+   "text": [
+    "Your holiness shines out, allowing all to see the truth of their own souls. Where you tread, those who follow need have no fear of the darkness, nor suffer the predations of the blasphemous.",
+    "• When spending a Fate Point to activate the Pure Faith talent, you extend the immunity to Daemonic presence to a number of targets equal to twice your Willpower Bonus. • As a Free Action, you may bestow a single Fate Point to an ally. If the Fate Point is unspent, it returns to you at the end of the encounter. • Upon burning a Fate Point, you and a number of allies equal to twice your Willpower Bonus become immune to the effects of Daemonic presence, Fear Tests and Corruption Points. In addition, all affected targets gain a +10 bonus on Tests made to resist psychic attack or any other form of psychic manipulation—affected targets take only half Damage from psychic and warp sources. These benefits last for the duration of the encounter."
+   ],
+   "prerequisites": "Purge the Unclean, Divine Ministration or Wrath of the Righteous."
+  },
+  {
+   "name": "Beast Hunter",
+   "page": 64,
+   "text": [
+    "Many feral worlders were beast hunters long before they saw Imperial service. Of them, many come from cultures where, to survive their forbears, they had to become adept at bringing down the largest and most dangerous of prey. Such hard-won wisdom is rarely forgotten by their descendants. Whenever you score a Critical Effect against a creature with a Size class of Hulking or larger, increase your Damage by +3. This does not apply to artificial constructs such as servitors, warp creatures such as Daemons, entities with the From Beyond trait, or things with a completely unrecognisable anatomy."
+   ]
+  },
+  {
+   "name": "Machinator Array",
+   "page": 71,
+   "text": [
+    "The tech-priest’s cyber-mantle and potentia coil have been further upgraded to handle more powerful loads and heavy gear, as well as armour their vital organs against damage and reinforce their limbs to support the extra weight. This has an effect of increasing the Secutor’s size and bulk somewhat and adding to their strength and durability. Increase your Strength and Toughness Characteristics by +10 each and reduce your Agility and Fellowship both by –5. You now also weigh around three times as much as a normal person of your size and you may no longer swim. You also suffer a –10 to Move Silently Tests. Thanks to your additional augmetics any Ballistic Mechadendrite you possess may mount a single Pistol weapon or one-handed Melee weapon rather than the usual compact laser design (you must have the appropriate Talent to use it)."
+   ]
+  },
+  {
+   "name": "The Reaping",
+   "page": 76,
+   "text": [
+    "The deadly fighting arts of the Moritat teach a special manoeuvre only made possible by their near preternatural skill with a blade, allowing one great devastating cut with which several opponents can be despatched in a great effusion of sacred blood. By taking a Full Action in combat while using a sword or similarly edged weapon, you can make a single attack against every eligible target in close combat with you. You declare which target you attack first and then move in a clockwise or counter-clockwise direction (your choice) making an attack against each target in turn. Test Weapon Skill and roll Damage separately. These attacks can be Parried or Dodged as normal, but if an attack is successfully Parried, the Reaping blow is stopped and you can make no further attacks."
+   ]
+  },
+  {
+   "name": "Duty Unto Death",
+   "page": 80,
+   "text": [
+    "Such is the power of your faith that it can sustain you where mere flesh would fail. You may spend a Fate Point to ignore the effects of injury (including critical hits that do not kill outright), Fatigue and Stunning during an encounter. This Talent does not stop you being injured, and you may still be killed normally. It just allows you to temporarily ignore the effects of your injuries while a particular combat lasts."
+   ],
+   "prerequisites": "WP 45, Pure Faith"
+  },
+  {
+   "name": "Labyrinth Conditioning",
+   "page": 84,
+   "text": [
+    "Your mind is a carefully constructed maze of shut-outs and thought-dams designed to thwart the attempts of others who would learn what you wish to keep secret. You gain a +10 bonus on Deceive Tests when being questioned and to resist anyone using the Intimidate skill on you. You also have a +10 bonus to Willpower to resist Interrogation and mind reading effects such as Mind Scan. In the case of a Psychic Power effect, this bonus can be combined with bonuses to resist Psychic Powers from other Talents."
+   ]
+  }
+ ]
+}

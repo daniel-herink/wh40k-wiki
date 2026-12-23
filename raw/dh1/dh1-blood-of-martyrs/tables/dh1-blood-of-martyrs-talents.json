@@ -1,0 +1,260 @@
+{
+ "slug": "dh1-blood-of-martyrs",
+ "talents": [
+  {
+   "name": "cHAIN WEAPON EXPERt",
+   "page": 66,
+   "text": [
+    "The character knows that fear is for the enemy, fear and wrath. When wielding a Chain Weapon that has a chance of striking the user, like an Eviscerator, the user deftly turns the blade to its side after the swing and only takes damage equal to his unmodif ied Strength Bonus in Impact damage rather than the weapon’s full damage when he hits himself. He reduces this damage as normal with armour and Toughness of the location."
+   ],
+   "prerequisites": "Melee Weapon Training (Chain)"
+  },
+  {
+   "name": "fLAME WEAPON EXPERt",
+   "page": 66,
+   "text": [
+    "When wielding a Flame Weapon, the character knows exactly when to release the trigger to avoid jamming the weapon or when to push its functions in the glorious name of the God-Emperor. A character with this talent may treat all Flame weapons as reliable."
+   ],
+   "prerequisites": "Basic Weapon Training (Flame)"
+  },
+  {
+   "name": "DRILL INstRUctION",
+   "page": 70,
+   "text": [
+    "The character may bellow commands to all those in earshot. So precise are these commands that all those who obey find that they are able to perform in ways they are unaccustomed to. The character chooses a single Basic, Pistol or Melee weapon training skill that he has and makes a Challenging (+0) Command Test. If successful, anyone under his command or who chooses to obey (including other Acolytes) are treated as if they too have that weapon training talent until the end of the encounter or until this talent is used again."
+   ]
+  },
+  {
+   "name": "LITANY OF BATTLE",
+   "page": 83,
+   "text": [
+    "The Battle Sister knows hundreds of litanies and always recites exactly the most appropriate verse in battle, bolstering her allies with the wisdom of saints. The Sister of Battle may spend a fate point to allow an ally who can hear her to re-roll a failed Weapon Skill or Ballistic skill test. Characters may still only re-roll a test once."
+   ]
+  },
+  {
+   "name": "TESTS OF FAITH",
+   "page": 84,
+   "text": [
+    "The Battle Sister’s faith has been tested in the fires of combat and she has emerged with her faith tempered and sharpened. Once per game session the Battle Sister may activate an Emperor’s Wrath Faith talent without spending a Fate Point. The effect activates as normal as if the character had spent a Fate Point but not as if she burned a Fate Point."
+   ]
+  },
+  {
+   "name": "MIRACULOUS SURVIVAL",
+   "page": 85,
+   "text": [
+    "The Sister of Battle is not merely protected by her faith in the Emperor, it is clear to all that He has plans for her and she will not die until He ordains it. When the Sister of Battle burns a Fate Point to avoid death, she stands up (or climbs her way out of the rubble, etc.) at the beginning of her next action completely unharmed in any way. She has full wounds, no fatigue and is cured of any critical effects that she has sustained, even if the damage was incurred before the event that would have caused her death."
+   ]
+  },
+  {
+   "name": "HIT AND RUN",
+   "page": 88,
+   "text": [
+    "Seraphim are masters of battlefield mobility and find that rapid response is one of their greatest assets. A Seraphim with this talent may make a Disengage action as a Half Action. The Seraphim may choose to take a Full action to disengage, if she does she moves her full Jump Pack speed rather than half her speed."
+   ]
+  },
+  {
+   "name": "HOLY HATRED",
+   "page": 90,
+   "text": [
+    "Celestians know that those who do not serve the Emperor with the entirety of their existence are merely heretics, mutants, or worse waiting to happen. Against any target that is not a true servant of the Imperium of Mankind (GM’s discretion) the Celestian is treated as having the Hatred talent. If the Celestian has a Hatred talent appropriate to the target she gains an additional +5 to WS Tests to hit the target. This talent cannot be shared by the effects of the Litany of Hate talent."
+   ]
+  },
+  {
+   "name": "ONLY IN DEATH...",
+   "page": 92,
+   "text": [
+    "Once per encounter the Repentia can make an attempt to rid herself of the taint of the Ruinous Powers. She must add an additional 1d10 damage to her next melee attack that hits. Once the attack has hit, regardless of whether or not damage was dealt, the Repentia suffers 1d5 wounds that are not reduced by armour or Toughness."
+   ]
+  },
+  {
+   "name": "pure faith",
+   "page": 102,
+   "text": [
+    "Among the teeming billions of the faithful, a rare handful of individuals are truly touched by the God- Emperor’s divine hand. These servants are shielded from the power of warp by the blessed light of Terra and their own unwavering faith in the destiny and righteousness of the Master of Mankind. Characters with this Talent gain access to the following abilities: • They are completely immune to Daemonic Presence and are unaffected by it. • They may spend a Fate Point to ignore a Fear Test (see Dark Heresy page 232). They must do so as soon as the Fear Test would be required and before any rolls are made. • They may spend a Fate Point to avoid gaining Insanity or Corruption for an encounter, as determined by the GM. • They may burn a Fate Point to ignore the effects of a single daemonic psychic attack that effects them. They must do so as soon as the power manifests, before they make any rolls to resist or any of the power’s effects are applied."
+   ]
+  },
+  {
+   "name": "Burden of guilt",
+   "page": 104,
+   "text": [
+    "The God-Emperor suffers not the lies of his enemies and in His presence even the darkest of hearts will feel the weight of their falsehood heavy on their shoulders. With this Talent the faithful projects the Emperor’s disdain for deceit so that all who look upon him or hear his voice will feel their own secrets gnawing at their conscience like a frenzied rat hungry for escape.",
+    "Effect: Any character that can hear the voice of the faithful, either face to face or via remote means such as a vox, will find it difficult to lie to them. If the character’s Willpower is equal to or less than the faithful’s then he must win an Opposed Willpower Test with the faithful to utter an out and out lie without making a choking or coughing noise. The GM may however grant the character a bonus of +10 to +30 depending on whether or not they are merely bending the truth or as a result of the severity of the lie. Characters with a Willpower higher than the faithful are unaffected by this Talent. GM should note that clever NPCs will seldom lie directly, and may choose not to answer or change the subject if they suspect something is up. Burn: The faithful automatically wins the Opposed Test, in addition he may attempt this Talent against those with a Willpower higher than his (though he must make an Opposed Test as normal)."
+   ],
+   "prerequisites": "Pure Faith"
+  },
+  {
+   "name": "holy radiance",
+   "page": 104,
+   "text": [
+    "To stand in the presence of a truly faithful disciple of the God- Emperor is to bath in their conf idence and conviction. With this Talent the faithful emanates an aura of pure faith and devotion to the Emperor that others nearby can experience. This aura will banish fear and doubt as well as steeling hearts and minds against the evils of the warp, giving the followers of the Creed the strength to stand against the foulest of foes.",
+    "Effect: All allies of the faithful that can both see and hear him will gain immunity to Daemonic Presence just as if they had the Pure Faith Talent themselves. In addition his calming presence will reassure his allies that the Emperor is with them and grants a +10 on all Fear Test regardless of their source. Burn: Allies of the faithful that can both see and hear him are immediately freed from the effects of Fear and any ongoing psychic powers cast by daemons. In addition they will also become immune to Fear for the remainder of the encounter."
+   ],
+   "prerequisites": "Pure Faith"
+  },
+  {
+   "name": "Blessed ignorance",
+   "page": 104,
+   "text": [
+    "Look not upon the daemon, the heretic or the unclean enemies of the Emperor; it is through your eyes the foes of purity will lay siege to your soul. This Talent allows the faithful to blind himself or others to creatures and objects which would rend his mind or tarnish his soul. Unfortunately for the faithful, that which he cannot see can still tear his throat out...",
+    "Effect: The faithful and a number of allies up to his Fellowship Bonus cannot perceive anything that would either force a Fear Test, inflict Insanity Points or inflict Corruption Points. Such creatures and objects become effectively invisible to them (in actuality those affected simply cannot look directly at them). This means that the faithful and his allies will not need to make Fear Tests and will not suffer Insanity Points or Corruption Points from such sources. However this in no way prevents such a creature from attacking or acting in any other way, and should the faithful or his allies attempt to fight such creatures they must do so as if they were blind (see page 201 in the Dark Heresy rulebook). This Talent can be combined with the Master Orator Talent to affect more allies. Burn: This Talent can be used retroactively after an encounter, causing the faithful and his allies to completely forget recent events and negate any Corruption Points, Insanity Points or lasting Fear effects gained as a result of the combat/encounter."
+   ],
+   "prerequisites": "Pure Faith, Holy Radiance"
+  },
+  {
+   "name": "light of the emperor",
+   "page": 104,
+   "text": [
+    "Open your mind, body, and soul to the light of the Emperor and let it wash away your fear; in His radiance you are protected and none can stand against your sword. This Talent fills the mind of the faithful and his allies with a powerful calm, preventing even the most horrific of things from unsettling them and allowing them to fight the foes of the Emperor with detached brutality.",
+    "Effect: The faithful and a number of his allies up to twice his Fellowship bonus gain a +20 on Fear Tests. In addition creatures with a Fear Rating of 1 do not cause them to take Fear Tests. Such is the disturbing calm this Talent bestows upon the faithful, however, that while under its effects they will suffer a –20 on all Interaction Skill Tests as they fail to read emotions in others and display none themselves. This Talent can be combined with the Master Orator Talent to affect more allies. Burn: The effects last for the entire game session."
+   ],
+   "prerequisites": "Pure Faith, Holy Radiance"
+  },
+  {
+   "name": "SPIRIT OF THE MARTYR",
+   "page": 105,
+   "text": [
+    "It is through sacrifice and blood that we shall prove our devotion to the Emperor; we offer up our lives willingly in His service so that He may judge us worthy in His light. With this Talent the faithful infuses himself and his allies with the spirit of the holy martyr, strengthening life and limb against hardship so that he might go on serving the Master of Mankind where others fail.",
+    "Effect: The faithful and a number of his allies up to his Fellowship Bonus become hardened against injury, especially grievous and mortal wounds. While the power lasts, they add the faithful’s Willpower Bonus to their Toughness Bonus when reducing Impact and Rending Damage. In addition all critical damage suffered is reduced by 1. Burn: The faithful (though not his allies) can ignore death effects from critical hits (though they may still lose limbs etc) until the end of the encounter (at which point they will suffer as normal, dying unless they burn a Fate Point)."
+   ],
+   "prerequisites": "Pure Faith, Blessed Ignorance"
+  },
+  {
+   "name": "SOUL DECAY",
+   "page": 105,
+   "text": [
+    "The wicked and the corrupt will rot in the sight of the Emperor’s faithful, His divine light turning their dark hearts to acid in their chests and burning them with their sin. This Talent turns a creature’s corruption inwards, wracking its body with pain and burning its flesh as its evil is reflected back upon it by the blessed presence of the Emperor’s chosen.",
+    "Effect: The faithful can choose a single creature that he can both see and which can also hear his voice, but which may not have a Willpower greater than his or more than twice his number of Wounds. The chosen creature and the faithful must then make an Opposed Willpower Test. If the creature fails then it will be struck with Soul Decay for the remainder of the encounter/combat. If the creature has any Corruption Points then it will suffer a –10 on all tests as it is wracked with pain. In addition Daemons and psykers also suffer 1 point of damage each round that cannot be reduced by armour or Toughness, until they flee the faithful’s sight. Burn: The faithful will affect all creatures within his sight with Soul Decay."
+   ],
+   "prerequisites": "Pure Faith, Burden of Guilt"
+  },
+  {
+   "name": "SPIRITUAL MIRROR",
+   "page": 105,
+   "text": [
+    "Fear is the currency of the alien, the heretic, and the mutant; through the strength of the God-Emperor and the will of the just, the faithful will repay such coin in kind. This Talent allows the faithful to turn fear back upon his foes and break their minds as the minds of his flock may be broken, visiting upon them the darkest darkness from within their own twisted hearts.",
+    "Effect: This Talent will affect both the faithful and a number of his allies up to his Fellowship Bonus. While in effect, whenever they are affected by a result on the Shock Table (see page 232 in the DARK HERESY RULEBOOK), the source of the Fear must also make a Challenging (+0) Willpower Test or",
+    "suffer an identical result (as if they themselves had failed a Fear Test and rolled it on the Shock Table). Creatures immune to Fear are not affected by this ability. Burn: The faithful and his allies must still make Fear Tests and roll on the Shock Table; however they are no longer affected by the results."
+   ],
+   "prerequisites": "Pure Faith, Light of the Emperor"
+  },
+  {
+   "name": "REPEL DAEMON",
+   "page": 105,
+   "text": [
+    "Cast out the daemon, the unclean, and the spawn of the warp; from His holy graces you are delivered into the light and from the darkness of the pit your foes will return. This Talent allows the faithful to force a creature of the warp, such as a daemon, to retreat and can, with a suitable strength of will, keep it at bay, powerless to approach the favoured servant of the God-Emperor.",
+    "Effect: The faithful utters a prayer of warding and makes a powerful gesture against all warp spawn in his presence. While in effect any creature of the warp, such as a daemon, must win an Opposed Willpower Test to approach the faithful closer than 3 times his Willpower Bonus in metres. Should the creature pass this test it must win a second Opposed Willpower Test to touch the faithful. Creatures which are within this radius when the ability is activated and fail the Opposed Willpower Test are immediately pushed to a distance of 3 times the Willpower Bonus of the faithful. This power only repels daemons from the faithful and not from his allies, though they can stay close to him to benefit from it. In addition this Talent only repels daemons and does not hurt them, prevent them from using ranged weapons and psychic powers or penalise them in any other way.",
+    "Burn: The effects last for the entire game session."
+   ],
+   "prerequisites": "Pure Faith, Holy Radiance, Soul Decay"
+  },
+  {
+   "name": "daemon trap",
+   "page": 106,
+   "text": [
+    "Just as the sign of the Emperor is abhorrent to the daemon, so too are the marks of his faith; these sacred runes are the shackles of the just and the chains of the true, binding and fettering the warp spawn within a prison of the Materium. This Talent allows the faithful to trap a daemon by blessing a specially constructed protective circle with potent symbols and the divine power of the God-Emperor.",
+    "Effect: The faithful must draw a protective circle on the ground, taking at least 5 minutes. This circle can be no larger in diameter than the faithful’s Willpower Bonus in metres, though it can be constructed out of any materials at hand (chalk, twigs, blood etc). The faithful then blesses the circle. From this moment it becomes a daemon trap and any daemon stepping into it or trying to cross it must make a Hard (–20) Willpower Test or become trapped and unable to leave the circle. Trapped daemons cannot themselves disturb the circle, though they can otherwise act normally. If a trapped daemon attempts to use a psychic power, its Threshold is increased by 10 ref lecting the difficulty of drawing from the warp while within the circle. The circle will remain indef initely until it is broken in some way. A daemon will remain trapped in the circle until it is broken and the daemon freed or the daemon is destroyed and returns to the warp. Burn: The faithful can construct vast daemon traps up to 10 times his Willpower Bonus in metres diameter. Such traps take at least an hour to construct."
+   ],
+   "prerequisites": "Pure Faith, Repel Daemon"
+  },
+  {
+   "name": "holy light",
+   "page": 106,
+   "text": [
+    "From His eyes the sight of clarity, from His mouth the words of truth and from His heart the light of the just which shines across the stars into the darkest corners of His domain. This Talent summons a divine light from within the faithful which causes him to glow with a pearly white radiance, dispelling darkness and making him hard to look upon, especially by the corrupt or the servants of the warp.",
+    "Effect: The faithful burns with a bright white inner light illuminating the area around him as clear as day for 10 metres, and in twilight for another 10 metres. Looking at the faithful close up is hard, and melee attacks, or point blank ranged attacks are at a –20 to hit. At range however he does stand out and provides a +10 bonus to ranged attacks taken at long and extreme range. This does more than merely illuminate, however; it also burns those touched by the warp. Creatures with 20 or more Corruption Points, daemons, or psykers which stand within 5 metres of the faithful will suffer 1d10 Energy damage each round to their least armoured location. They must also make an Easy (+20) Willpower Test each round or catch on fire (see page 210 in the Dark Heresy rulebook). Burn: The effects of this Talent last for the entire game session."
+   ],
+   "prerequisites": "Pure Faith, Holy Radiance"
+  },
+  {
+   "name": "divine symBol",
+   "page": 106,
+   "text": [
+    "With His mark you are protected, with His sign you shield yourself against the dark and with His symbol you lock your soul against the evil of the warp. This Talent allows the faithful to place a divine mark upon himself or one of his allies, protecting them from psychic attack, possession and other daemonic tampering.",
+    "Effect: The faithful inscribes the divine symbol onto himself or an ally. The bearer of the symbol is then immune to possession while its power lasts. In addition the bearer gains a +30 on all Tests to resist psychic powers, be they from daemons or other sources. Finally daemons and other creatures of the warp will suffer a –10 to hit the bearer with their natural weapons such as claws and fangs. This Talent will not work if the subject has more than 20 Corruption Points (such individuals have a gateway in their soul through which the evils of the warp might travel). Burn: The faithful can affect himself and up to a number of allies equal to his Willpower Bonus."
+   ],
+   "prerequisites": "Pure Faith, Daemon Trap"
+  },
+  {
+   "name": "seal of purity",
+   "page": 106,
+   "text": [
+    "And the enemies of the God-Emperor looked upon His seal and despaired, for in its shadow they were powerless and could only cower before His might. With this Talent the faithful can inscribe a potent and sacred version of the Aquila upon the ground and bless it with the divine power of the God-Emperor himself so that his foes might recoil from its presence and be unable to cross its outstretched wings.",
+    "Effect: Crafting a Seal of Purity takes no less than 1 hour to complete and requires a suitable surface and materials (such as chalk, bones, blood etc). The faithful then blesses the seal. Once blessed no daemon or creature of warp can cross the seal or any point within 10 metres of it (for this reason seals are often placed on doors, bridges and the like). Nor can daemons disturb the seal directly (though their human minions might). Finally psychic powers used by daemons cannot cross the seal, their effects negated if their target or area of effect lies beyond it. The seal will remain active and in place until it is broken. Greater daemons are not affected by this ability. Burn: The seal will also repel any creature with a strong connection to the warp—creatures with 20 or more Corruption Points or a Psy Rating of 3 or more."
+   ],
+   "prerequisites": "Pure Faith, Divine Symbol"
+  },
+  {
+   "name": "grace",
+   "page": 107,
+   "text": [
+    "The child of the man holds within him the seed of the God- Emperor’s divinity, which may be nurtured and grown only through the power of true faith. With this Talent the faithful imparts a fragment of his divine connection to the God- Emperor onto his allies, blessing them with a powerful Grace to shape their destiny and protect them from harm.",
+    "Effect: The faithful can choose to share his Fate Points with his allies, allowing him to spend a Fate Point to allow an ally that he can see to re-roll a failed test. In addition to this effect the faithful also enhances his own fate and will recover any Fate Points used in this encounter (including the one spent to activate this Talent) on a 1d10 roll of 8, 9 or 10. If the faithful is a Void Born this roll replaces the roll from the Charmed Trait (see page 21 in the Dark Heresy rulebook). This Talent only works on humans (i.e. not mutants, xenos etc) and only on those with 20 or fewer Corruption Points. Burn: In addition to the above effects, at the end of the encounter every ally that the faithful can see regains one spent fate point and immediately regains a further spent fate point on a 1d10 roll of 8, 9 or 10 (replacing Charmed)."
+   ],
+   "prerequisites": "Pure Faith"
+  },
+  {
+   "name": "martyr’s gift",
+   "page": 107,
+   "text": [
+    "Only through pain and blood is the body made pure, its fragile flesh made whole through the sacrifice of the faithful and the tears of the willing martyr. With this Talent the faithful can heal the injured, knitting together bloody flesh and mending splintered bones. Such a great gift comes with a heavy price however, and for every cut or rend the faithful restores he will himself suffer a similar wound.",
+    "Effect: The faithful can heal wounded creatures by laying on his hands and taking their injuries onto himself. This is a Full Action and requires the subject to remain perfectly still (i.e. they may take no actions themselves). The faithful can then transfer any amount of Damage from the subject to themselves at ratio of 1:1. The faithful can also transfer Critical Damage from the subject in the same way, suffering 5 wounds for each Critical effect healed while the subject will be miraculously healed of them. Note that it is entirely possible for the faithful to kill himself if he uses this Talent to heal multiple critically wounded subjects. If the faithful suffers critical damage from healing it is considered energy damage. Burn: The faithful may use this Talent to bring back the recently deceased (provided of course their body is relatively intact) as if they had burned a Fate Point to avoid death (see page 185 in the Dark Heresy rulebook). Doing so however immediately removes all the faithful’s wounds and inflicts 1d10 points of critical damage upon him which cannot be reduced by armour or Toughness."
+   ],
+   "prerequisites": "Pure Faith"
+  },
+  {
+   "name": "divine endurance",
+   "page": 107,
+   "text": [
+    "In the service of the God-Emperor a man will endure as the Imperium has endured and he will stand unbowed and unbroken as has the Imperium of Mankind. With this Talent the faithful imparts the ageless endurance of the Imperium, realm of the God-Emperor, into his allies, allowing them to press on even when their bodies grow tired or their limbs weary—motivated by visions of the glory of the Emperor’s domain which has lasted millennia.",
+    "Effect: The faithful can grant this ability to himself and a number of his allies equal to his Fellowship Bonus. While it lasts, both the faithful and his allies will ignore any Fatigue levels they suffer, regardless of the source. In addition, any Fatigue levels they may have already suffered are ignored for the duration of the ability. At the GM’s discretion he may extend the duration of this ability to last for the course of a journey (provided it is for a suitably holy purpose) such as a trek across a world or climbing a mountain. This Talent can be combined with the Master Orator Talent to affect more allies. Burn: Those affected by Divine Endurance also again the Unnatural Toughness (x2) Trait (see page 332 in the Dark Heresy rulebook) for the duration of the encounter."
+   ],
+   "prerequisites": "Pure Faith"
+  },
+  {
+   "name": "respite",
+   "page": 108,
+   "text": [
+    "The strong are bolstered by the word of the God-Emperor and the prayers of the faithful. With an open heart and a vengeful mind the songs of the just will lift him up and allow him to soar like a holy warrior striking fear into the souls of the unclean. With this Talent the faithful may pray for one of his allies, granting them the strength and spirit to overcome their wounds, cast off their mortal shackles, and push on to the very edge of death itself.",
+    "Effect: The faithful may choose a single ally which can both see him and hear his voice. As long as the faithful then spends a Full Action each round praying, the ally will gain respite from his injuries and may ignore the effects of Fatigue and critical injuries. Note however that this does not heal the subject in any way and missing limbs, bleeding and the like will continue to affect them. It also does not prevent the subject from dying if they suffer a fatal critical effect. Burn: The faithful may affect a number of allies up to twice his Fellowship Bonus."
+   ],
+   "prerequisites": "Pure Faith, Divine Endurance"
+  },
+  {
+   "name": "divine ministration",
+   "page": 108,
+   "text": [
+    "Blessed are the hands of the healer that they may restore the mangled limbs of the faithful and send them back into the fray. This Talent allows the faithful to enhance his healing abilities and dispel the effects of fatigue upon his allies, restoring their vigour and allowing them to continue to bring death and ruin to the God-Emperor’s foes.",
+    "Effect: The faithful can use this Talent to add their Willpower Bonus to the amount of Damage they heal using the Medicae skills (See page 104 in the Dark Heresy rulebook). This ability only works once for each test made, though it may be activated after the faithful has successfully passed a skill test and may effect multiple skill tests performed on multiple targets in succession. Alternatively the faithful may use this Talent to remove all levels of Fatigue from allies who can both see him and hear his voice. Finally such is the intuitive healing ability this Talent imparts on the faithful that all Medicae tests, even those made without activating the Talent, are made easier by one step (i.e. Difficult (–10) Tests become Challenging (+0), Challenging (+0) become Routine (+10) etc). This Talent only works on subjects with 20 or fewer Corruption Points. Burn: The faithful restores all Wounds to a single ally when using the Medicae skill to heal them."
+   ],
+   "prerequisites": "Pure Faith, Martyr’s Gift"
+  },
+  {
+   "name": "miraculous recovery",
+   "page": 108,
+   "text": [
+    "Potent is the power of the God-Emperor that even the greatest of injuries and the most grievous of wounds are as nothing when bathed in his divine light. This Talent allows the faithful to perform a miraculous healing and mend broken limbs, torn flesh, and missing ears. Only the faithful may benefit from this miracle however and they seldom survive completely intact.",
+    "Effect: The faithful can remove a crippling injury from a creature by spending a night praying over their body and",
+    "beseeching the aid of the God-Emperor. In the morning the creature can remove a single crippling injury (such as broken limb or missing nose). However missing limbs and eyes cannot be restored with this Talent. Such is the strain of this ritual on both the faithful and the subject that upon its completion both will suffer 1d5 Insanity Points which cannot be prevented in any way (such as with the use of other Faith Talents). Only subjects with 20 or fewer Corruption Points can benefit from this Talent. Burn: Even missing limbs or eyes can be restored."
+   ],
+   "prerequisites": "Pure Faith, Divine Ministrations"
+  },
+  {
+   "name": "mental calm",
+   "page": 108,
+   "text": [
+    "Clear your mind of fear, madness and decay; in the service of the God-Emperor no man need carry humanity’s burden alone—we are the teeming masses of humanity and rightful masters of the galaxy. This Talent allows the faithful to wash away recent horrors and reinforce a sense of purpose and might in his followers focusing their minds to the single task of service to the Emperor.",
+    "Effect: The faithful can use this Talent as a Full Action in the turn after he or any of his allies gain Insanity Points. The ability washes away the taint of madness, negating 1d5 Insanity Points gained by either the faithful, or one of his allies, in the previous round. In addition the calm instilled by this ability will remain for the rest of the encounter and reduce any further Insanity Point gains by 1. Burn: The Talent will affect both the faithful and a number of his allies up to twice his Fellowship Bonus."
+   ],
+   "prerequisites": "Pure Faith, Grace"
+  },
+  {
+   "name": "spiritual cleansing",
+   "page": 108,
+   "text": [
+    "Your body is a temple to the God-Emperor, your blood and bones your sacrament, your soul a symbol of your faith; let none foul your temple lest your faith be likewise fouled. This Talent allows the faithful to purge his soul of some of the taint of the warp, casting off a portion of its dark power before it has time to take root and begin a slow decay of spirit.",
+    "Effect: The faithful can use this Talent as a Full Action in the turn after he or any of his allies gain Corruption Points. The ability purges the touch of the warp negating 1d5 Corruption Points gained by either the faithful, or one of his allies, in the previous round. In addition the warp protection invoked with this ability will remain for the rest of the encounter and reduce any further Corruption Point gains by 1. Characters with 20 or more Corruption Points cannot benefit from this ability—they are too far gone already. Burn: The Talent will affect both the faithful and a number of his allies up to twice his Fellowship Bonus."
+   ],
+   "prerequisites": "Pure Faith, Divine Endurance"
+  }
+ ]
+}

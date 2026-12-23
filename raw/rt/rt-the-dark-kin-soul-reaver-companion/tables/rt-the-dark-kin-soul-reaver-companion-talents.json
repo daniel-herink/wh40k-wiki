@@ -1,0 +1,50 @@
+{
+ "slug": "rt-the-dark-kin-soul-reaver-companion",
+ "talents": [
+  {
+   "name": "Passing Slash",
+   "page": 9,
+   "text": [
+    "This warrior has studied the high-speed kill through exhaustive personal experience, and slows for nothing—least of all his hapless foes!",
+    "Once per Round, when the Explorer flies within 1 metre of a foe as part of a Full Move Action, he may make a Difficult (–10) Pilot Personal Test (or a Hard (–20 Drive (Skimmer) Test if he is driving an appropriate vehicle with the Open-Topped Trait). If he succeeds, he may make a melee Standard Attack Action against the target as a Free Action. He gains a +1 bonus to Damage on the attack for every two Degrees of Success he scored on the Pilot (Personal) or Drive (Skimmer)Test."
+   ],
+   "prerequisites": "WS 35, Pilot (Any One)"
+  },
+  {
+   "name": "Arterial Strike",
+   "page": 9,
+   "text": [
+    "There is more to slaying the lesser creatures than raw velocity and power, and this character has mastered not just the brute technique but the delicate art of killing this way.",
+    "The Explorer may make a melee Called Shot Attack Action in place of the Standard Attack Action a when making an attack with the Passing Slash Talent."
+   ],
+   "prerequisites": "WS 40, Passing Slash"
+  },
+  {
+   "name": "Tormentor’s Inspiration",
+   "page": 11,
+   "text": [
+    "Madness has entirely consumed this Dark Eldar’s mind, and of this insanity comes a brilliance unparalleled in its acuity and depravity.",
+    "Whenever this Explorer gains a Pain Token, he gains a +10 bonus to the next Intelligence-based Test that he makes before the end of his next Turn."
+   ],
+   "prerequisites": "Power Through Pain, Surgical Precision"
+  },
+  {
+   "name": "Master Duellist",
+   "page": 13,
+   "text": [
+    "This warrior has survived countless duels to the death and learned the bitter lessons that only such battles can teach, finding victory in the spattered blood of the vanquished.",
+    "Once per Round, when the Explorer successfully Parries a foe’s attack, he may make an Opposed Weapon Skill Test against that enemy. If he wins the Opposed Test, his foe suffers a –10 penalty on all Weapon Skill Tests to Parry the Explorer’s Attacks or Attack the Explorer until the end of the next Round. If the Explorer wins by four or more Degrees of Success, he disarms his opponent, forcing him to drop the weapon he used to attack."
+   ],
+   "prerequisites": "WS 40, Wall of Steel"
+  },
+  {
+   "name": "Murderous Onslaught",
+   "page": 13,
+   "text": [
+    "This Explorer descends into a cold fury in battle, his mind finding a state of dissonant clarity and savage precision in the storm of bloodshed that swells around him.",
+    "The Explorer may enter a Frenzy as a Free Action when making a Charge Action. Whenever the Explorer hits with a Melee Attack while Frenzied, he may spend a Pain Token. If he does, he may use any of the following Actions while Frenzied until the end of his next Turn (instead of being limited to only All-Out Attack and advancing towards the nearest foe): Aim, Called Shot, Charge, Dual Strike, Feint, Manoeuvre, Stun, and Swift Attack."
+   ],
+   "prerequisites": "WS 45, Battle Rage, Blademaster, Frenzy"
+  }
+ ]
+}

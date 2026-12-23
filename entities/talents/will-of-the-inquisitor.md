@@ -1,0 +1,27 @@
+---
+title: "Will of the Inquisitor"
+slug: will-of-the-inquisitor
+type: talent
+created: 2026-12-22
+updated: 2026-12-22
+lines: [dh2]
+tags: [talent, line-dh2]
+sources:
+  - "dh2/dh2-core-rulebook p90"
+---
+
+# Will of the Inquisitor
+
+## Requirements by game line
+
+| Source | Page | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|
+| DH2 Core Rulebook | 90 | 3 | Fated, Intelligence 50, Perception 50, Willpower 55 | Knowledge, Willpower |
+
+## Rules text
+
+Perhaps the single most defining mark of an Inquisitor is his strength of will. Often it seems he can bend probabilities or shrug offlethal blows through sheer concentration, without the aid of arcane powers or ancient devices. For those who cannot accept defeat, surely anything is possible.
+
+Effect: Before rolling the d100 when making a test, the character may spend one Fate point to count as having rolled a result of 01 on that roll.
+
+_Source: DH2 Core Rulebook, p. 90_

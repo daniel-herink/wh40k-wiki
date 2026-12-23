@@ -1,0 +1,27 @@
+---
+title: "Pugilist"
+slug: pugilist
+type: talent
+created: 2026-12-22
+updated: 2026-12-22
+lines: [ow]
+tags: [talent, line-ow]
+sources:
+  - "ow/ow-hammer-of-the-emperor p103"
+---
+
+# Pugilist
+
+## Requirements by game line
+
+| Source | Page | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|
+| OW Hammer of The Emperor | 103 | 1 | Strength 30 | Offense, Strength |
+
+## Rules text
+
+When facing down the terrible foes of the Imperium, most soldiers prefer to be standing behind the largest guns available. Though this is perhaps wise, it is rarely the case for the vast majority of Guardsmen. As such, many Guardsmen become adept at fighting with other weapons, including their bare hands.
+
+This character may make a Feint Action as a Free Action when making an unarmed All-Out Attack Action or Standard Attack Action. Additionally, he may make Called Shot Actions as a Half Action when making unarmed attacks.
+
+_Source: OW Hammer of The Emperor, p. 103_

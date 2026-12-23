@@ -1,0 +1,37 @@
+---
+title: "Electro Graft Use"
+slug: electro-graft-use
+type: talent
+created: 2026-12-22
+updated: 2026-12-22
+lines: [dh1, rt, dw]
+tags: [talent, line-dh1, line-rt, line-dw]
+sources:
+  - "dh1/dh1-core-rulebook p116"
+  - "rt/rt-corerulebook p98"
+  - "dw/dw-corerulebook p117"
+---
+
+# Electro Graft Use
+
+## Requirements by game line
+
+| Source | Page | Prerequisites |
+|---|---|---|
+| DH1 Core Rulebook | 116 | — |
+| RT Core Rulebook | 98 | Mechanicus Implants |
+| DW Core Rulebook | 117 | Techmarine or Mechanicus Implants |
+
+## Rules text
+
+You have the ability to use an electro graft to access data points and commune with machine spirits. This grants you a +10 bonus to Common Lore, Inquiry or Tech-Use Tests whilst connected to a data point.
+
+_Source: DH1 Core Rulebook, p. 116_
+
+### Rogue Trader
+
+The Explorer may use his Electro Graft to access data ports and commune with machine spirits. This grants a +10 bonus to Common Lore, Inquiry, or Tech-Use Tests whilst connected to a data port.
+
+_Source: RT Core Rulebook, p. 98_
+
+Same text in: DW Core Rulebook p. 117.

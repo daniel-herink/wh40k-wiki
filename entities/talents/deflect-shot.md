@@ -1,0 +1,45 @@
+---
+title: "Deflect Shot"
+slug: deflect-shot
+type: talent
+created: 2026-12-22
+updated: 2026-12-22
+lines: [dh1, dw, bc, ow]
+tags: [talent, line-dh1, line-dw, line-bc, line-ow]
+sources:
+  - "dh1/dh1-core-rulebook p115"
+  - "dw/dw-corerulebook p116"
+  - "bc/bc-core-rulebook p123"
+  - "ow/ow-core-rulebook p143"
+---
+
+# Deflect Shot
+
+## Requirements by game line
+
+| Source | Page | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|
+| DH1 Core Rulebook | 115 | — | Agility 50 | — |
+| DW Core Rulebook | 116 | — | Agility 50 | — |
+| BC Core Rulebook | 123 | 2 | Agility 50 | — |
+| OW Core Rulebook | 143 | 2 | Agility 50 | Weapon Skill, Defence |
+
+## Rules text
+
+You are able to knock aside Thrown weapons and shots fired from Primitive weapons. You may spend a Reaction to Parry an incoming ranged attack so long as the attack is from a Primitive or Thrown weapon.
+
+_Source: DH1 Core Rulebook, p. 115_
+
+### Deathwatch
+
+The character’s weapons move with such speed that they can deflect thrown weapons and shots fired from primitive weapons. The character may spend a Reaction to Parry an incoming ranged attack from a primitive or thrown weapon.
+
+_Source: DW Core Rulebook, p. 116_
+
+### Black Crusade
+
+The character’s weapons move with such speed that they can deflect thrown weapons and shots fired from primitive weapons. When the character is armed with a readied melee weapon they add his Weapon Skill Bonus to his armour points on all locations (even unarmed locations) when calculating Damage from hits from ranged weapons with the Primitive Special Quality or Thrown weapons.
+
+_Source: BC Core Rulebook, p. 123_
+
+Same text in: OW Core Rulebook p. 143.

@@ -1,0 +1,20 @@
+{
+ "slug": "dh1-haarlock-s-legacy-03-dead-stars",
+ "talents": [
+  {
+   "name": "TOUCHED BY THE FATES",
+   "page": 60,
+   "text": [
+    "The NPC has a number of Fate Points equal to half their Willpower Bonus (rounding up). They may use these Fate Points in exactly the same way as Player Characters and may even “burn” a Fate Point to survive death and destruction (if possible), although this should always happen “off camera.” In any situation where they would be defeated and the scenario resolved in the Acolytes favour, they simply return another day (probably for revenge!) In addition, the rules for Righteous Fury also apply to this NPC."
+   ],
+   "prerequisites": "Non Player Characters only; they must have free will. This talent may not be applied to Daemons and other non-living creatures."
+  },
+  {
+   "name": "CONSUMED BY SPITE",
+   "page": 64,
+   "text": [
+    "The soul and mind of a Pilgrim of Hayte has been so damaged and consumed by bitterness and malice that there is room for little else. Physical suffering has little meaning to one, other than the pleasure of inflicting it on others. Those with the Talent receive a +10 bonus to resist Fear and any attempt to directly control or influence their minds. In addition, they receive a +30 bonus to resist the effects of Intimidation and Interrogation. They may also ignore the effects of being Stunned with a successful Difficult (–10) Willpower Test."
+   ]
+  }
+ ]
+}

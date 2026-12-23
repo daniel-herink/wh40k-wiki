@@ -1,0 +1,40 @@
+{
+ "slug": "dh1-book-of-judgement",
+ "talents": [
+  {
+   "name": "PACK HUNTER",
+   "page": 46,
+   "text": [
+    "By relaying sensory data from multiple cybermastiffs to one another, the Handler is able to combine their efforts into a single hunting party far more capable than any individual within the group. For every cybermastiff controlled by the Handler participating in the hunt, the Handler receives a +10 bonus to Tracking Tests. In addition, he may gain bonuses from Heightened Senses talents or applicable gear possessed by one of his controlled hounds."
+   ]
+  },
+  {
+   "name": "WOLF PACK TACTICS",
+   "page": 46,
+   "text": [
+    "Some Cyber-mastiff Handlers are adept at working alongside their charges, even in the thick of battle. These front-line Handlers often fight beside their hounds as trusted and familiar allies. When ganging up on an opponent with his cyber-mastiff, a Cybermastiff Handler imposes a -20 penalty to all Dodge or Parry Skill Tests made by his target."
+   ]
+  },
+  {
+   "name": "legalese",
+   "page": 50,
+   "text": [
+    "The Acolyte is adept at flooding a target with legal jargon and facts to beffudle and scare them. The Acolyte may use Scholastic Lore (Judgement) as if it were Blather or Intimidate. This ability only works on targets for whom the laws of the Imperium hold at least a modicum of fear. A ganger or Imperial citizen is very wary of the law, a Chaos Legionairre, however, is probably not. At the GM's discretion, some targets (usually those not a part of the Imperium of Mankind) may not be affected by this Talent."
+   ]
+  },
+  {
+   "name": "unparalleled proFiCienCy",
+   "page": 56,
+   "text": [
+    "The Adept has spent years studying a single subject, and knows minutia that would baff le even other scholars. So skilled is the Verispex Adepts at memorization of facts that he adds half his Unaugmented Intelligence Bonus (rounding up) to the Degrees of Success of any successful Scholastic Lore Test."
+   ]
+  },
+  {
+   "name": "seen this BeFore",
+   "page": 56,
+   "text": [
+    "The Adept has witnessed so many crime scenes that he begins to quickly identify. The Adept may make an Intelligence Test in place of any skill Test with the Investigation skill descriptor."
+   ]
+  }
+ ]
+}

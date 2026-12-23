@@ -24,7 +24,7 @@ Goal: extract everything usable: weapons and armour (priority 1), then talents/t
    - Entities: weapons/<slug>.md with per-line variant sections (stats differ across lines), linked to their prose description and the weapon-quality glossary.
    - Also covers: armour (AP by location, Wt, Avail), ammunition, upgrades/attachments, weapon qualities (glossary pages).
    - Validation: every row has Class and Damage; Pen and Clip are numeric or "—"; row counts match a hand count for one table per book.
-4. Talents and traits: talent tables (Name/Prerequisites/Benefit) plus descriptions, one glossary page each, with per-line variants.
+4. Talents and traits: talent tables (Name/Prerequisites/Benefit) plus descriptions, one glossary page each, with per-line variants. Talents: done 2026-12-22 (scripts/extract_talents.py, scripts/build_talent_pages.py -> entities/talents/); a talent taken in groups (Resistance (Cold)) is one page listing its specialisations (user decision). Traits: not started.
 5. Careers/classes: DH1 career ranks/advance tables (the cost-column layout), DH2 roles/backgrounds/homeworlds, RT/DW/BC/OW equivalents.
 6. Creatures and NPCs: "<Name> Profile" stat blocks (WS..Fel with Unnatural bonus), Move, Wounds, Skills/Talents/Traits linked to glossaries, Armour, Weapons linked to the weapon pages. Start with the bestiaries.
 7. Psychic powers, skills, gear and cybernetics, then RT ships and components.

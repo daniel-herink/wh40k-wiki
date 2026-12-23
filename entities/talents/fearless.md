@@ -1,0 +1,49 @@
+---
+title: "Fearless"
+slug: fearless
+type: talent
+created: 2026-12-22
+updated: 2026-12-22
+lines: [dh1, rt, dw, bc, ow]
+tags: [talent, line-dh1, line-rt, line-dw, line-bc, line-ow]
+sources:
+  - "dh1/dh1-core-rulebook p116"
+  - "rt/rt-corerulebook p99"
+  - "dw/dw-corerulebook p119"
+  - "bc/bc-core-rulebook p125"
+  - "ow/ow-core-rulebook p145"
+---
+
+# Fearless
+
+## Requirements by game line
+
+| Source | Page | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|
+| DH1 Core Rulebook | 116 | — | — | — |
+| RT Core Rulebook | 99 | — | — | — |
+| DW Core Rulebook | 119 | — | — | — |
+| BC Core Rulebook | 125 | 3 | Nerves of Steel | — |
+| OW Core Rulebook | 145 | 3 | Nerves of Steel | Willpower, Defence |
+
+## Rules text
+
+Whether through fervent loyalty or a derangement of the mind, you are impossible to frighten or unnerve. You are immune to the effects of Fear and Pinning, but to disengage from combat or back down from a fight you must first succeed on a Willpower Test.
+
+_Source: DH1 Core Rulebook, p. 116_
+
+### Rogue Trader
+
+Through hard experience with horrifying situations, fear no longer commands the Explorer’s actions. He is immune to the effects of Fear and Pinning, but disengaging from combat or backing down from a fight requires a successful Willpower Test.
+
+_Source: RT Core Rulebook, p. 99_
+
+Same text in: DW Core Rulebook p. 119.
+
+### Black Crusade
+
+Through hard experience with horrifying situations, fear no longer commands the character’s actions. The character is immune to the effects of Fear and Pinning, but disengaging from combat or backing down from a fight is difficult for him to stomach and as such requires a successful Willpower Test.
+
+_Source: BC Core Rulebook, p. 125_
+
+Same text in: OW Core Rulebook p. 145.

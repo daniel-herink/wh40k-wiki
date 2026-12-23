@@ -1,0 +1,45 @@
+---
+title: "Preternatural Speed"
+slug: preternatural-speed
+type: talent
+created: 2026-12-22
+updated: 2026-12-22
+lines: [dw, bc, ow, dh2]
+tags: [talent, line-dw, line-bc, line-ow, line-dh2]
+sources:
+  - "dw/dw-corerulebook p125"
+  - "bc/bc-core-rulebook p130"
+  - "ow/ow-core-rulebook p151"
+  - "dh2/dh2-core-rulebook p131"
+---
+
+# Preternatural Speed
+
+## Requirements by game line
+
+| Source | Page | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|
+| DW Core Rulebook | 125 | — | Weapon Skill 40, Agility 50 | — |
+| BC Core Rulebook | 130 | 3 | Weapon Skill 40, Agility 50 | — |
+| OW Core Rulebook | 151 | 3 | Weapon Skill 40, Agility 50 | Agility, Offence |
+| DH2 Core Rulebook | 131 | 3 | Weapon Skill 40, Agility 50 | Agility, Offence |
+
+## Rules text
+
+The character is a swift moving bringer of death, a living, bloody scythe before whom foes die like corn before the reaper. The character may use Swift Attack and Lighting Attack as a Half Action rather than a Full Action. In addition, the character may use the Swift Attack and Lightning Attack Talents during a Charge.
+
+_Source: DW Core Rulebook, p. 125_
+
+### Black Crusade
+
+The character is a swift moving bringer of death; a living, bloody scythe before whom foes fall like corn before the reaper. When making a Charge Move the character doubles his normal charge movement (i.e. a character with an AB of 3 has a charge movement of 9 metres, which is then doubled to 18 metres by the Preternatural Speed Talent).
+
+_Source: BC Core Rulebook, p. 130_
+
+Same text in: OW Core Rulebook p. 151.
+
+### Dark Heresy (2nd ed.)
+
+The Acolyte is a swift-moving bringer of death, a living, bloody scythe before whom foes die like corn before the reaper. When making a Charge action, he doubles his normal Charge movement (for instance, if he has an Agility bonus of 3 and thus a Charge movement of 9 metres, his movement is then doubled to 18 metres with this talent).
+
+_Source: DH2 Core Rulebook, p. 131_

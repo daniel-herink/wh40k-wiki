@@ -1,0 +1,25 @@
+---
+title: "Mind Sight"
+slug: mind-sight
+type: talent
+created: 2026-12-22
+updated: 2026-12-22
+lines: [rt]
+tags: [talent, line-rt]
+sources:
+  - "rt/rt-faithandcoin p72"
+---
+
+# Mind Sight
+
+## Requirements by game line
+
+| Source | Page | Prerequisites |
+|---|---|---|
+| RT faithandcoin | 72 | Psyniscience |
+
+## Rules text
+
+The Explorer has honed his mind to the unholy traces of the witch, and possesses a preternatural ability to detect psykers and the influence of Warp entities. This Explorer may spend a Fate Point to automatically succeed on a Psyniscience Test with a number of Degrees of Success equal to his Perception Bonus.
+
+_Source: RT faithandcoin, p. 72_

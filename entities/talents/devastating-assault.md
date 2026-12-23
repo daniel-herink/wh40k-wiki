@@ -1,0 +1,25 @@
+---
+title: "Devastating Assault"
+slug: devastating-assault
+type: talent
+created: 2026-12-22
+updated: 2026-12-22
+lines: [dh2]
+tags: [talent, line-dh2]
+sources:
+  - "dh2/dh2-core-rulebook p126"
+---
+
+# Devastating Assault
+
+## Requirements by game line
+
+| Source | Page | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|
+| DH2 Core Rulebook | 126 | 2 | Weapon Skill 35 | Weapon Skill, Offence |
+
+## Rules text
+
+The Acolyte launches a furious attack on his foe, the rage of the Emperor powering his assault. Once per turn, after resolving an All Out Attack action that successfully hits, the character may make a second All Out Attack action against the same target as a Free Action, with the same bonuses and penalties as the first.
+
+_Source: DH2 Core Rulebook, p. 126_

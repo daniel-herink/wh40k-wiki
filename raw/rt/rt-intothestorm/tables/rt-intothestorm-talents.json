@@ -1,0 +1,253 @@
+{
+ "slug": "rt-intothestorm",
+ "talents": [
+  {
+   "name": "FLAGELLANT",
+   "page": 28,
+   "text": [
+    "You have dedicated your pain to the Emperor. Each day, you must spend twenty minutes praying and inflicting 1 point of damage upon yourself. You may not treat this Damage or allow it to be healed. Once you have castigated your flesh, you gain a +10 bonus to Willpower Tests made to resist mind control or Malignancy. Additionally, if you have the Frenzy talent, you may enter a frenzied state as a Free Action. Should you fail to flagellate yourself on any given day, you take a –5 penalty to all Tests due to shame and guilt."
+   ]
+  },
+  {
+   "name": "ANCESTRAL BLESSING",
+   "page": 51,
+   "text": [
+    "The Shaper’s rituals are attuned to asking the warrior spirits of his ancestors for aid in battle. The Kroot may affect himself and a number of Kroot equal to his Willpower Bonus with this ability. The Shaper may apply the benefits of this Talent to non-Kroot allies, but he must first pass a Challenging (+0) Willpower Test. Those who benefit from this ritual gain a +2 bonus to melee damage rolls for a number of rounds equal to the Shaper’s Willpower Bonus. This ability may be used only once per day."
+   ],
+   "prerequisites": "Shamanic Powers"
+  },
+  {
+   "name": "BLOOD OF THE STALKER",
+   "page": 51,
+   "text": [
+    "The Shaper daubs the blood of a local predator upon his exposed skin and those of his allies, cawing a prayer to gain the favour of his ancestors in the coming hunt. The Shaper",
+    "may apply this Talent to himself and a number of Kroot equal to his Willpower Bonus. The Shaper may apply the benefits of this Talent to non-Kroot allies, but he must first pass a Challenging (+0) Willpower Test. Those who benefit from this ritual gain an additional degree of success on any passed Concealment, Shadowing, or Silent Move Tests."
+   ],
+   "prerequisites": "Shamanic Powers"
+  },
+  {
+   "name": "GREED IS GOOD",
+   "page": 52,
+   "text": [
+    "The mercenary fights all the harder to gain his reward, and lets nothing stand in his way. The character may re-roll any failed Willpower Test to avoid Fear and Pinning."
+   ],
+   "prerequisites": "Mercenary Trait"
+  },
+  {
+   "name": "HYPERACTIVE NYMUNE ORGAN",
+   "page": 52,
+   "text": [
+    "The Kroot’s nymune organs are hyperactive, storing greater amounts of energy. The Kroot’s metabolism is sped up, improving his raw muscle speed, reflexes, and reaction time. The Kroot gains one additional Reaction per round. When taking the Full Move action, the Kroot may move an extra number of metres equal to his unmodified Agility Bonus. When taking the Run action, he may double his movement for one Round. He gains one level of Fatigue if he uses this Talent in two consecutive Turns unless he passes a Challenging (+0) Toughness Test."
+   ],
+   "prerequisites": "Kroot"
+  },
+  {
+   "name": "KROOT LEAP",
+   "page": 52,
+   "text": [
+    "Kroot are adept at using their long legs to jump, hop, and leap long distances. The Kroot has learned to use this advantage whilst rushing an enemy in close combat. When taking the Charge action, the Kroot can ignore obstacles between him and his target by making a Running Vertical Jump (see page 266 of the ROGUE TRADER Core Rulebook). This Talent may only be used if there is room for the Kroot to land next to his target and if there is enough overhead space for the Kroot to leap over the obstacles. For example, a wall that goes from floor to ceiling may not be leapt over, nor would something taller than the Kroot’s vertical jump distance. If the Kroot successfully strikes his target whilst using this Talent, the Kroot may make a Knock-Down Action (see page 241 of the ROGUE TRADER Core Rulebook) against the target as a Free Action."
+   ],
+   "prerequisites": "Kroot, Strength 45+, Agility 45+"
+  },
+  {
+   "name": "MERCENARY",
+   "page": 52,
+   "text": [
+    "Kroot mercenaries may make a roll against the group’s Profit Factor instead of his Willpower when attempting to resist Fear and Pinning. All Kroot start with this Talent."
+   ],
+   "prerequisites": "Kroot"
+  },
+  {
+   "name": "PROPHETIC DREAMS",
+   "page": 52,
+   "text": [
+    "Many Shapers seek guidance from their ancestors in visions and dreams. Often, these visions may grant the Shaper insight into the future, although such glimpses are quite difficult to interpret.",
+    "The Kroot may enter a trance during his normal sleep cycle.",
+    "During this trance, he may receive a vision that grants him some",
+    "foreknowledge of the future. The Kroot may re-roll one failed",
+    "Test during the next 24 hours. In addition, the GM may (if he",
+    "chooses) describe a vision that is granted to the Shaper. This",
+    "vision should provide a hint or a clue as to significant events",
+    "that are likely to occur to the Shaper (or to those he is closely",
+    "connected with, such as other members of his Kindred or other",
+    "player characters). These visions may relate to something that is likely to occur in the next week or even years hence."
+   ],
+   "prerequisites": "Shamanic Powers"
+  },
+  {
+   "name": "Da Nekst Best Fing",
+   "page": 64,
+   "text": [
+    "The Ork has become sufficiently familiar with and comfortable around non-Orks that he draws a measure of confidence and resolve from their presence. When determining the bonus to Willpower gained from the Mob Rule trait, the Ork counts every two non-Orks (which may not have the Machine Trait, as they’re not really people; wild animals, or any lesser Orkoid creatures like Gretchin, Squigs or Snotlings don’t count either) within 10m as an Ork.",
+    "**Example:**",
+    "Grakzog, an Ork Freebooter working for humans, is preparing to lead a boarding action onto an enemy vessel. There are no Orks around, but there are 4 humans within 10m of him. Because he has Da Nekst Best Fing, he gains a +20 bonus to his Willpower against Pinning and Fear, because each human counts as half an Ork for the purposes of Mob Rule. The Gretchin cowering behind his legs doesn’t count at all, with or without the talent."
+   ],
+   "prerequisites": "Ork, Mob Rule"
+  },
+  {
+   "name": "Ded ‘Ard",
+   "page": 65,
+   "text": [
+    "The Ork is extremely resilient, to the point where even normally",
+    "fatal wounds are survivable. When suffering from Blood",
+    "Loss, the Ork needs only test to avoid death every five",
+    "rounds instead of every round. Additionally, the Ork",
+    "may re-roll any failed Toughness Tests to avoid",
+    "dying immediately due to a Critical Damage."
+   ],
+   "prerequisites": "Ork, ‘Ard, Toughness 50"
+  },
+  {
+   "name": "Enemy",
+   "page": 65,
+   "text": [
+    "This talent functions exactly as described in the ROGUE TRADER Core Rulebook, but with the additional Talent Groups listed above. References in the advance scheme to “Own Klan” require the Ork to pick the appropriate option for his listed Klan, chosen during character generation. References to “Any Ork” allow any of the above Ork-specific options to be chosen."
+   ],
+   "groups": "Bad Moons, Blood Axes, Death Skulls, Evil Suns, Goffs, Snakebites, Mekboys, Painboys, Runtherdz, Freebooterz."
+  },
+  {
+   "name": "Give it Sum Dakka!",
+   "page": 66,
+   "text": [
+    "The Ork uses his Shoota with great enthusiasm, forcing the enemy to keep their heads down as he approaches. The Ork may use Suppressive Fire as a Half Action instead of a Full Action."
+   ],
+   "prerequisites": "Ork, Bulging Biceps, Strength 50"
+  },
+  {
+   "name": "Good Reputation",
+   "page": 66,
+   "text": [
+    "This talent functions exactly as described in the ROGUE TRADER Core Rulebook, but with the additional Talent Groups listed above. References in the advance scheme to “Own Klan” require the Ork to pick the appropriate option for his listed Klan, chosen during character generation. References to “Any Ork” allow any of the above Ork-specific options to be chosen."
+   ],
+   "groups": "Bad Moons, Blood Axes, Death Skulls, Evil Suns, Goffs, Snakebites, Mekboys, Painboys, Runtherdz, Freebooterz."
+  },
+  {
+   "name": "Lissen Ta Me, Cos I’z Da Biggest",
+   "page": 66,
+   "text": [
+    "The Ork knows how to get his way and bully his way around, even amongst non-Orks. The Ork may use his Might Makes Right rule with any allies, not just Greenskins. Additionally, he may affect a number of creatures with Might Makes Right equal to ten times his Strength bonus."
+   ],
+   "prerequisites": "Ork, Might Makes Right, Intimidate +10"
+  },
+  {
+   "name": "More fer Me!",
+   "page": 66,
+   "text": [
+    "When confronted by numerous foes, the Ork is only encouraged by the prospect of so many enemies. When outnumbered in melee, he gains the same bonus to hit as his enemies would. This bonus applies even if he has the Combat Master Talent, which would deny his enemies the outnumbering bonus."
+   ],
+   "prerequisites": "Ork, Weapon Skill 40"
+  },
+  {
+   "name": "Peer",
+   "page": 66,
+   "text": [
+    "This talent functions exactly as described in the ROGUE TRADER Core Rulebook, but with the additional Talent Groups listed above. References in the advance scheme to “Own Klan” require the Ork to pick the appropriate option for his listed Klan, chosen during character generation. References to “Any Ork” allow any of the above Ork-specific options to be chosen."
+   ],
+   "groups": "Bad Moons, Blood Axes, Death Skulls, Evil Suns, Goffs, Snakebites, Mekboys, Painboys, Runtherdz, Freebooterz."
+  },
+  {
+   "name": "Rival",
+   "page": 66,
+   "text": [
+    "This talent functions exactly as described in the ROGUE TRADER Core Rulebook, but with the additional Talent",
+    "Groups listed above. References in the advance scheme to “Own Klan” require the Ork to pick the appropriate option for his listed Klan, chosen during character generation. References to “Any Ork” allow any of the above Ork-specific options to be chosen."
+   ],
+   "groups": "Bad Moons, Blood Axes, Death Skulls, Evil Suns, Goffs, Snakebites, Mekboys, Painboys, Runtherdz, Freebooterz."
+  },
+  {
+   "name": "Runtz",
+   "page": 66,
+   "text": [
+    "The Ork is constantly followed by slaves and pets, some of which may even have been spawned from the spores he sheds. The Ork has a number of Runts in his impromptu entourage equal to the number of times he has taken this talent. These may be Attack Squigs, Gretchin, or Snotlings, in any combination. Snotlings, due to their lack of size and general uselessness, count as half a Runt for the purposes of this talent. Should any of the Ork’s Runts die due to battle or simple mistreatment (more than a few Gretchin have died due to being accidentally sat on by their masters, or from injuries suffered when kicked a little too hard), a new one will take its place, at the next opportunity the GM deems appropriate (such as the next time you’re on a planet’s surface for more than a few hours). An Ork’s Runts will follow its commands, often under the threat of being kicked by the Ork, and as Greenskins are subject to the Might Makes Right rule."
+   ],
+   "prerequisites": "Ork"
+  },
+  {
+   "name": "Too ‘Ard Ta Care",
+   "page": 66,
+   "text": [
+    "The Ork is simply unconcerned with trivial matters like extreme temperatures, hard vacuum, poison, disease or breathing. The character gains a +20 bonus on all Toughness Tests to resist the effects of heat, cold, vacuum, suffocation, disease, poison and any other adverse environmental conditions which require a Toughness Test to resist."
+   ],
+   "prerequisites": "Ork, ‘Ard, Toughness 50"
+  },
+  {
+   "name": "WAAAGH!",
+   "page": 66,
+   "text": [
+    "The Ork hurls itself into melee with reckless abandon, smashing through the enemy lines like a wrecking ball. If he successfully hits his target using the Charge Action, he may spend his Reaction to make an additional attack using the same bonuses or penalties as the original attack."
+   ],
+   "prerequisites": "Ork, Berserk Charge, Furious Assault, Weapon Skill 40"
+  },
+  {
+   "name": "Xenos Weapon Proficiency (Ork)",
+   "page": 66,
+   "text": [
+    "Orks know from the moment they burst from the ground how to wield a basic range of weaponry. The Ork is proficient in the use of, and can use without penalty, Shootas, Sluggas, Big Choppas, Choppas and all Primitive Melee Weapons."
+   ],
+   "prerequisites": "Ork"
+  },
+  {
+   "name": "PHYSICAL PERFECTION",
+   "page": 75,
+   "text": [
+    "Similar to the Explorator Talent The Flesh is Weak (see the ROGUE TRADER CORE RULEBOOK page 107), the Augmenticist’s body has been modified to the point where it is almost totally mechanical. This Talent grants the Explorer one level of the Machine Trait. This Talent can only be taken up to three times, gaining one additional level of the Machine Trait each time. Additionally, the Explorer’s Wounds may be healed with the Tech-Use Skill in place of Medicae. However, due to the esoteric nature of the aumentations, any Tech-Use Test to do suffers a –20 penalty, in addition to any other modifiers."
+   ],
+   "prerequisites": "Augmenticist Alternate Career"
+  },
+  {
+   "name": "BEST OF THE BEST",
+   "page": 81,
+   "text": [
+    "The Flight Marshall is simply the finest pilot in the sky, the void, or even five meters off the ground on a dare. His reputation is based on considerable skills, alongside a meticulously cultivated image; there are few in the business who are not in awe of his legend. Pirates, renegades, blood-red ork fightas, even the elegant and deadly Eldar corsairs; so far none have bested him. Whenever making an Opposed Pilot Test, if the Flight Marshal and his opponent both make the same number of degrees of success, the Flight Marshal counts as winning the Test (in essence, he wins ties). The Flight Marshal also wins ties when making any opposed Interaction Skill Tests with other members of the Imperial Navy."
+   ],
+   "prerequisites": "Pilot (Flyers and Space Craft) +20, Pilot (Personal) +10"
+  },
+  {
+   "name": "A MACHINE OF FLESH",
+   "page": 83,
+   "text": [
+    "Flesh is not a weakness as far as you are concerned, but rather a font of untapped potential. Locked within your genes and your tissues are the secrets to greater power, and though you do not eschew the purity of steel nor your existing implants, you see them only as part of the mechanism by which you can better yourself. You gain one of the following mutations: Brute, Clawed/Fanged, Feels No Pain, Nightsider, Tough Hide, or Venomous, or one of the following Traits: Regeneration, Sonar Sense or Sturdy. You gain that Trait or the effects of the Mutation (although, as you are either grafting biological systems into your body or manipulating your own genetic structure, whether or not you are actually a mutant is debatable)."
+   ],
+   "groups": "Brute, Clawed/Fanged, Feels No Pain, Multiple Arms, Nightsider, Regeneration, Sonar Sense, Sturdy, Tough Hide, Venomous, Winged"
+  },
+  {
+   "name": "LEGENDARY",
+   "page": 90,
+   "text": [
+    "Your name is known on hundreds, even thousands of worlds and maybe even beyond. Your reputation is larger-than-life, preceding you by light years for good or ill. Many will bow down before you as you approach, tales of your exploits giving them reason to revere you, but as many will reach for their blades and watch you warily or shy away in dread at the mention of your name. Any successful Influence Tests the Explorer makes using Profit Factor automatically gain an additional two ‘bonus’ degrees of success. In a Social Challenge, any successful Interaction Skill Tests made by the Explorer automatically gain an additional two ‘bonus’ degrees of success. In Combat, the Explorer counts as having the Fear (1) Trait."
+   ]
+  },
+  {
+   "name": "WATCHFUL FOR BETRAYAL",
+   "page": 90,
+   "text": [
+    "You are constantly wary of attack from all sides, taking no chances that you may be brought low by an unseen enemy at any moment. As long as you are conscious and your senses are not impaired (such as by drugs or a blindfold, the GM has final arbitration of this), you cannot be Surprised."
+   ],
+   "prerequisites": "Awareness, Light Sleeper, Paranoia, Perception 40"
+  },
+  {
+   "name": "DED SNEAKY",
+   "page": 93,
+   "text": [
+    "The prospect of an Ork bursting from a concealed position and attacking is an unsettling one to say the least, and the few who survive the experience never forget the sight of a hulking green-skinned monster appearing nearby with a gigantic blade in hand. During any turn in which the Ork Kommando begins unseen by his enemy and chooses to reveal itself and attack them, he counts as having the Fear (1) Trait—or if he already has the Fear Trait, he counts his Fear Trait as one hgiehr than normal."
+   ],
+   "prerequisites": "Ork, Concealment +10, Silent Move +10"
+  },
+  {
+   "name": "WORKY GUBBINZ",
+   "page": 96,
+   "text": [
+    "The Ork has an innate and instinctive skill with machinery, allowing him to perform feats of engineering that defy logic, cobbling together random lumps of wrecked technology and scrap metal into something bizarre and startlingly effective. Orks with this talent gain the following benefits: An Ork with this talent counts all Ork-made weapons as Reliable—his greater understanding of them allows him to use the weapons more effectively than other Orks. An Ork with this talent may attempt a Tech-Use Test to quickly “kustomise” any device he comes across, whether it needs it or not. With weapons, this takes a number of minutes equal to the number of half actions the gun normally takes to reload. If the test is successful, then the gun’s craftsmanship improves by one step until the next time it needs to be reloaded, at which point it breaks and will need to be repaired. If the Ork “kustomises” another hand-held device or piece of gear, all tests to use the object gain a +5 bonus for a number of hours equal to the Ork’s Willpower Bonus, at which point it will cease functioning. The GM can devise alternative effects for a Mekboy’s “kustomisations.” In all cases, if the test is failed, then the device breaks and will not work until repaired fully."
+   ],
+   "prerequisites": "Ork, Tech-Use +10, Willpower 30+"
+  },
+  {
+   "name": "SURVIVAL MASTER",
+   "page": 99,
+   "text": [
+    "The Torchbearer’s ability to thrive in the most inhospitable and desolate areas allows him to continue his holy mission where others would fall. Be it endless desert dunes, rainforests of entangling fauna, barren mountain ranges, or even hideous death worlds, he can persevere. The character may re-roll all failed Survival, Tracking, and Wrangling Skill Tests, although each check can only be re-rolled once."
+   ],
+   "prerequisites": "Toughness (40)"
+  }
+ ]
+}

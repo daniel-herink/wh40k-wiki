@@ -1,0 +1,53 @@
+{
+ "slug": "rt-the-fringe-is-yours",
+ "talents": [
+  {
+   "name": "MASTER OF THE HUNT",
+   "page": 105,
+   "text": [
+    "The character is first into any fray he enters. When executing a Full Move or Charge action, the character may move an additional amount equal to half his Knight’s Tactical Movement speed (rounded up)."
+   ],
+   "prerequisites": "Knight Questoris"
+  },
+  {
+   "name": "MASTER OF THE JOUST",
+   "page": 105,
+   "text": [
+    "The character is a master of landing precise blows. When executing a Charge action, the character may reroll the attack if it misses."
+   ],
+   "prerequisites": "Knight Questoris"
+  },
+  {
+   "name": "HELL RIDER",
+   "page": 105,
+   "text": [
+    "Renowned for his prowess on a score of battlefields, the Knight lives for battle. During the first round of combat, the character may move an additional amount equal to his Knight’s Tactical Movement speed, and his weapons gain the Tearing quality if it did not already possess it."
+   ],
+   "prerequisites": "Knight Questoris"
+  },
+  {
+   "name": "FAVORED OF MARS",
+   "page": 105,
+   "text": [
+    "So experienced is the character that the Magi of Mars entrust him with the finest artifice. The character selects a single weapon on his Knight – this weapon gains +2 damage, and +10 to Ballistic Skill or Weapon Skill tests to fire it. The weapon is considered Master- Crafted Quality."
+   ],
+   "prerequisites": "Knight Questoris"
+  },
+  {
+   "name": "INDOMITABLE",
+   "page": 105,
+   "text": [
+    "The character will not die when there is duty to be done. At the end of the character’s turn, roll a 1d10. On a 7+, the character’s Knight recovers a number of lost structural integrity equal to the character’s unmodified Intelligence bonus."
+   ],
+   "prerequisites": "Knight Seneschal."
+  },
+  {
+   "name": "FREEBLADE KNIGHT",
+   "page": 107,
+   "text": [
+    "The character is alone in the galaxy, and must be resourceful to keep his Knight repaired and armed. The character gains a +20 to his Acquisition tests to obtain Knight-class weapons and equipment. This bonus does NOT apply to Acquisition Tests for new Knight Chassis."
+   ],
+   "prerequisites": "Freeblade Knight"
+  }
+ ]
+}

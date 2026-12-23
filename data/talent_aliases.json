@@ -1,0 +1,22 @@
+{
+ "_comment": "Printed talent name -> page title(s). Only the same talent: spelling variants, numbered or bracketed forms, one group's parts. Different names for what may be one talent are NOT merged; see logs/talent_merge_review.txt.",
+ "Polygot": "Polyglot",
+ "Unshakable Faith": "Unshakeable Faith",
+ "Psychic Techniques": "Psychic Technique",
+ "The Flesh is Weak (X)": "The Flesh is Weak",
+ "Psy Rating 1": "Psy Rating",
+ "Psy Rating 2": "Psy Rating",
+ "Psy Rating 3": "Psy Rating",
+ "Psy Rating 4": "Psy Rating",
+ "Psy Rating 5": "Psy Rating",
+ "Psy Rating 6": "Psy Rating",
+ "Signature Wargear (Master)": "Signature Wargear",
+ "Signature Wargear (Hero)": "Signature Wargear",
+ "Hatred (Imperial Organisations)": "Hatred",
+ "Peer (Seceded Worlds) and Good Reputation (Seceded Worlds)": [
+  "Peer",
+  "Good Reputation"
+ ],
+ "Mechadendrite Use (Techsorcist)": "Mechadendrite Use",
+ "Daemonym (Minor, Lesser, and Greater)": "Daemonym"
+}
