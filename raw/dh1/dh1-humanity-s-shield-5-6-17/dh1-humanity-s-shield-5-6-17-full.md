@@ -1155,15 +1155,27 @@ Not all brawlers rely upon raw muscle to defeat the foe. In fact, some of the mo
 
 <!-- page 67 -->
 
-New Alternate Rank: Brawler Rank: 3+ Requirements: Weapon Skill 30+, Strength 30+, Melee Weapon Training (Any) Classes: Any except Tech Priest
+New Alternate Rank: Brawler Rank: 3+
+
+Requirements: Weapon Skill 30+, Strength 30+, Melee Weapon Training (Any)
+
+Classes: Any except Tech Priest
 
 New Talents
 
-Follow Through Prerequisites: Crushing Blow The Brawler is able to throw their entire body behind any swing, giving all melee attacks a +2 Armor Penetration.
+Follow Through
+
+Prerequisites: Crushing Blow
+
+The Brawler is able to throw their entire body behind any swing, giving all melee attacks a +2 Armor Penetration.
 
 Melee Weapon Training (Improvised) The Brawler treats anything that can be wielded as a weapon as a club (see the Dark Heresy Core Rulebook).
 
-Weapon Mastery Prerequisites: Crushing Blow, Melee Weapon Training (Improvised) The Brawler is so skilled in wielding melee weapons that none of them count as Primitive for the purposes of Armor reduction and they gain an additional +2 Damage.
+Weapon Mastery
+
+Prerequisites: Crushing Blow, Melee Weapon Training (Improvised)
+
+The Brawler is so skilled in wielding melee weapons that none of them count as Primitive for the purposes of Armor reduction and they gain an additional +2 Damage.
 
 <!-- page 68 -->
 
@@ -1185,17 +1197,29 @@ Breachers are to be found at many different levels of the Imperial Guard’s reg
 
 <!-- page 69 -->
 
-New Alternate Rank: Breacher Rank: 3+ Requirements: Int 30+, Demolitions Classes: Any Except Tech Priest
+New Alternate Rank: Breacher Rank: 3+
+
+Requirements: Int 30+, Demolitions Classes: Any Except Tech Priest
 
 New Talents
 
-Acrobatic Avoidance Prerequisites: Acrobatics +10, Demolition +10, Dodge
+Acrobatic Avoidance
+
+Prerequisites: Acrobatics +10, Demolition +10, Dodge
 
 The Breacher knows how best to get out of the radius of explosions. When making a Dodge test to avoid an explosive, first make a Challenging (+0) Acrobatics Test. This increases the number of spaces the Breacher may dodge out of a blast.
 
-Precise Detonation Prerequisites: Demolitions +20 The Breacher makes a Challenging (+0) Demolitions Test before throwing or placing an explosive. If successful, the explosive gains +1 Damage and +1 Penetration for each degree of success when it is set off (if thrown) and +2 damage and +1 Penetration for each degree when it is set off (if placed).
+Precise Detonation
 
-Shockwave Enhancement Prerequisites: Demolition +20, Precise Detonation The Breacher treats all Blast Radii as 2 greater than listed.
+Prerequisites: Demolitions +20
+
+The Breacher makes a Challenging (+0) Demolitions Test before throwing or placing an explosive. If successful, the explosive gains +1 Damage and +1 Penetration for each degree of success when it is set off (if thrown) and +2 damage and +1 Penetration for each degree when it is set off (if placed).
+
+Shockwave Enhancement
+
+Prerequisites: Demolition +20, Precise Detonation
+
+The Breacher treats all Blast Radii as 2 greater than listed.
 
 <!-- page 70 -->
 
@@ -1215,13 +1239,23 @@ position allows them unfettered access to any member of the Imperial Guard or an
 
 Thanks to both their training and, typically, natural inclination, Commissars prefer to carry out their work as close to the front lines as possible. Most serve alongside their charges, taking the fight to the God-Emperor’s enemies while ensuring the moral purity and unquestioning loyalty of those in their care by example, and, when called for, visiting the harsh justice of Him on Earth to cowards and backsliders. Despite their constant, inimitable presence and the punishment they mete out, Commissars are typically seen as a blessing by the Guardsmen they are sent to watch over, a gift from the God- Emperor himself and an omen of sure victory.
 
-New Alternate Rank: Commissar Rank: 3+ Requirements: Command or Intimidate +10,Destined to Lead, Powerful Presence Classes: Adepta Sororitas, Adept, Arbitrator, Guardsman, Scum
+New Alternate Rank: Commissar Rank: 3+
+
+Requirements: Command or Intimidate +10,Destined to Lead, Powerful Presence Classes: Adepta Sororitas, Adept, Arbitrator, Guardsman, Scum
 
 New Talents
 
-Leadership Unquestioned Prerequisite: Destined to Lead The choice selected with the Destined to Lead talent now extends to a range of 2*Fellowship Bonus in meters and is an Easy (+10) Test.
+Leadership Unquestioned
 
-Undaunted Presence Prerequisite: Powerful Presence The choice selected with the Powerful Presence talent now grants +15 or -15 instead of +10 or -10.
+Prerequisite: Destined to Lead
+
+The choice selected with the Destined to Lead talent now extends to a range of 2*Fellowship Bonus in meters and is an Easy (+10) Test.
+
+Undaunted Presence
+
+Prerequisite: Powerful Presence
+
+The choice selected with the Powerful Presence talent now grants +15 or -15 instead of +10 or -10.
 
 <!-- page 71 -->
 
@@ -1233,25 +1267,49 @@ Undaunted Presence Prerequisite: Powerful Presence The choice selected with the 
 
 Commissar-Captain is a rarely-seen rank that is an intermediary position between a full Commissar and a Commissar-General. Though the particular role of a Commissar-Captain is not easily defined, it has been observed that Commissars who maintain this rank have been seen supervising at a regimental level.
 
-New Alternate Rank: Commissar-Captain Rank: 6+ Requirements: Command or Intimidate +20, Leadership Unquestioned, Undaunted Presence Classes: Adepta Sororitas, Adept, Arbitrator, Guardsman, Scum
+New Alternate Rank: Commissar-Captain Rank: 6+
+
+Requirements: Command or Intimidate +20, Leadership Unquestioned, Undaunted Presence
+
+Classes: Adepta Sororitas, Adept, Arbitrator, Guardsman, Scum
 
 New Talents
 
-Leadership Eternal Prerequisites: Leadership Unquestioned The choice Selected with the Destined to Lead talent now extends to a range of 3*Fellowship Bonus in meters and is now a Very Easy (+20) Test.
+Leadership Eternal
 
-Radiant Presence Prerequisites: Undaunted Presence The choice selected with the Powerful Presence talent now grants +20 or -20 instead of +15 or -15
+Prerequisites: Leadership Unquestioned
+
+The choice Selected with the Destined to Lead talent now extends to a range of 3*Fellowship Bonus in meters and is now a Very Easy (+20) Test.
+
+Radiant Presence
+
+Prerequisites: Undaunted Presence
+
+The choice selected with the Powerful Presence talent now grants +20 or -20 instead of +15 or -15
 
 <!-- page 73 -->
 
 Commissar-General is the senior-most rank within the Commissariat. Besides their usual duties, these highly experienced Commissars are also tasked with the additional responsibilities of assigning Commissars under their command to overwatch Imperial Guard officers and promoting Commissar Cadets to full-Commissar status.
 
-New Alternate Rank: Commissar-General Rank: 8+ Requirements: Talented (Command) or Talented (Intimidate), Leadership Eternal, Radiant Presence Classes: Adepta Sororitas, Adept, Arbitrator, Guardsman, Scum
+New Alternate Rank: Commissar-General Rank: 8+
+
+Requirements: Talented (Command) or Talented (Intimidate), Leadership Eternal, Radiant Presence
+
+Classes: Adepta Sororitas, Adept, Arbitrator, Guardsman, Scum
 
 New Talents
 
-Leadership Exemplified Prerequisites: Leadership Eternal. The choice selected with the Destined to Lead talent now extends to a range of 5*Fellowship Bonus in meters and may be performed as a Free Action.
+Leadership Exemplified
 
-Unrelenting Presence Prerequisites: Radiant Presence The choice selected with Powerful Presence may now be used twice per round (or strategic round if space combat).
+Prerequisites: Leadership Eternal.
+
+The choice selected with the Destined to Lead talent now extends to a range of 5*Fellowship Bonus in meters and may be performed as a Free Action.
+
+Unrelenting Presence
+
+Prerequisites: Radiant Presence
+
+The choice selected with Powerful Presence may now be used twice per round (or strategic round if space combat).
 
 ## Commissar-General
 
@@ -1261,11 +1319,21 @@ Unrelenting Presence Prerequisites: Radiant Presence The choice selected with Po
 
 Unlike a Master Sergeant, First Sergeants become liaisons and advisors to their company commander, and use their battlefield experience to recommend tactics and strategies to their commanding officer.
 
-New Alternate Rank: First Sergeant Rank: 3+ Classes: Adepta Sororitas, Adept, Arbitrator, Guardsman, Scum Prerequisites: Command, Watch Your Backs!, Work the System
+New Alternate Rank: First Sergeant Rank: 3+ Classes: Adepta Sororitas, Adept, Arbitrator, Guardsman, Scum
 
-Keep Moving! Prerequisites: Watch Your Backs The test to use the Watch your Backs talent becomes Easy (+10) and the benefit now also allows a number of targets equal to Fellowship Bonus to treat Acrobatics as an Untrained Basic Skill if they do not have it, or allows the Bonus to Dodge to apply to Acrobatics if they do.
+Prerequisites: Command, Watch Your Backs!, Work the System
 
-Logistically Minded Prerequisites: Work the System The bonus gained from a successful test to use the Work the System talent increases to 100+100*Degrees of Success.
+Keep Moving!
+
+Prerequisites: Watch Your Backs
+
+The test to use the Watch your Backs talent becomes Easy (+10) and the benefit now also allows a number of targets equal to Fellowship Bonus to treat Acrobatics as an Untrained Basic Skill if they do not have it, or allows the Bonus to Dodge to apply to Acrobatics if they do.
+
+Logistically Minded
+
+Prerequisites: Work the System
+
+The bonus gained from a successful test to use the Work the System talent increases to 100+100*Degrees of Success.
 
 <!-- page 75 -->
 
@@ -1313,15 +1381,21 @@ New Alternate Rank: Medic Rank: 0+ Starting Skills: Chem-Use, Literacy, Medicae,
 
 New Talents
 
-Medical Adaptability Prerequisites: Medicae +10
+Medical Adaptability
+
+Prerequisites: Medicae +10
 
 The Medic is incredibly capable at keeping things sanitary in even the most frightful conditions. The Medic cannot ever take a penalty lower than -10 on any Medicae Test (-20 if using Ascension).
 
-Medical Miracle Prerequisites: Medicae +20
+Medical Miracle
+
+Prerequisites: Medicae +20
 
 The Medic now treats all patients he treats as Lightly Wounded. If the patient already counts as lightly wounded, they instead heal an additional number of wounds equal to their Intelligence Bonus.
 
-Surgical Expertise Prerequisites: Master Chirurgeon
+Surgical Expertise
+
+Prerequisites: Master Chirurgeon
 
 The Medic has learned and mastered the art of surgery. Whenever they use Medicae to treat Critical Wounds, they may be treated as normal wounds for the purpose of determining how many are restored. This also removes any critical effects (provided limbs are available to be reattached, skin is able to be sewn up, etc.).
 
@@ -1349,11 +1423,15 @@ New Alternate Rank: Operator Rank: 0+ Starting Skills: Drive (Ground Vehicle), D
 
 New Talents
 
-Machine Spirit’s Grace Prerequisites: Drive (Ground Vehicle,Hover Vehicle, Walker), Pilot (Civilian, Military, Spacecraft)
+Machine Spirit’s Grace
+
+Prerequisites: Drive (Ground Vehicle,Hover Vehicle, Walker), Pilot (Civilian, Military, Spacecraft)
 
 Make a Challenging (+0) Drive or Pilot Test. All those aboard gain a 5+(5*Degrees of Success) bonus to their next attack or avoidance roll.
 
-One with the Chassis Prerequisites: Drive (Ground Vehicle,Hover Vehicle, Walker), Pilot (Civilian, Military, Spacecraft)
+One with the Chassis
+
+Prerequisites: Drive (Ground Vehicle,Hover Vehicle, Walker), Pilot (Civilian, Military, Spacecraft)
 
 The Operator no longer factors in a vehicle’s Size Modifier to pilot or drive checks.
 
@@ -1383,13 +1461,19 @@ knowledge of every last threat the environment might pose to his comrades. In a 
 
 Lastly, the scout must be a master of stealth. Even in those regiments specialising in such tactics, the scout must be an expert in all forms of camouflage and adept at silent movement, and he must pass on his skills to his comrades as much as he can manage. After all, the effective stealth of the group depends on the subtlety of each individual member.
 
-New Alternate Rank: Scout Rank: 4+ Classes: Any except Tech-Priest Prerequisites: Agility 40+, Concealment, Shadowing, Silent Move
+New Alternate Rank: Scout Rank: 4+ Classes: Any except Tech-Priest
 
-Light Feet Prerequisites:Acrobatics, Concealment +10
+Prerequisites: Agility 40+, Concealment, Shadowing, Silent Move
+
+Light Feet
+
+Prerequisites:Acrobatics, Concealment +10
 
 The Scout takes no penalty for attempting to Concealment, Shadowing, or Silent Move for moving at a faster pace.
 
-Sudden Strike Prerequisites: Concealment +10, Silent Move +10
+Sudden Strike
+
+Prerequisites: Concealment +10, Silent Move +10
 
 The Scout gains +4 Damage when attacking an unaware or surprised target.
 
@@ -1401,7 +1485,9 @@ The Scout gains +4 Damage when attacking an unaware or surprised target.
 
 Following the path of a First Sergeant, the Sergeant Major is the senior enlisted advisor and liaison to a regimental commanding officer or to an even higher-ranked Imperial Guard officer, and is the senior enlisted man for his entire regiment. When more than one regiment is involved in a campaign, the senior officer, usually a Governor-Militant, will appoint one of the available Sergeants Major to the title of Command Sergeant Major, indicating that he is the most senior of the Sergeants Major within all of the Imperial forces assigned to that theatre for the duration of the campaign.
 
-New Alternate Rank: Sergeant Major Rank: 5+ Classes: Adepta Sororitas, Adept, Arbitrator, Guardsman, Scum Prerequisites: Command +10, Keep Moving!, Logistically Minded
+New Alternate Rank: Sergeant Major Rank: 5+ Classes: Adepta Sororitas, Adept, Arbitrator, Guardsman, Scum
+
+Prerequisites: Command +10, Keep Moving!, Logistically Minded
 
 New Talents
 
@@ -1467,15 +1553,21 @@ The expertise that sharpshooters hold is hardly limited to their conventional we
 
 distant for most troopers to hit, they usually extend to other weapon systems. While every sharpshooter has his favourite weapon, all are well able to use a wide range of different systems, from missile launchers to sniper rifles. Regardless of the weapon being used, the sharpshooter displays a keen ability to locate an enemy, draw a bead on him, and to unleash the killing round at the most opportune moment. The sharpshooter is a master of the doctrine of “one shot, one kill” and can be relied upon to send a single round, bolt or blast towards the heart of an enemy where hundreds, even thousands of rapid fire weapons have missed their mark. When confronted with such a foe, any unit commander worth his commission knows which of his troopers is best suited to fire the shot that might very well turn the battle that wins the war that defeats the enemy once and for all.
 
-New Rank: Sharpshooter Rank: 5+ Classes: Any except Tech-Priest Prerequisites: Ballistic Skill 40+, Deadeye Shot, Marksman
+New Rank: Sharpshooter Rank: 5+ Classes: Any except Tech-Priest
+
+Prerequisites: Ballistic Skill 40+, Deadeye Shot, Marksman
 
 New Talents
 
-Armor Piercing Accuracy Prerequisites: Mighty Shot, Crack Shot, Sharpshooter
+Armor Piercing Accuracy
+
+Prerequisites: Mighty Shot, Crack Shot, Sharpshooter
 
 All weapons with the Accurate Quality are treated as though they have +2 Armor Penetration, which stacks with modifications and ammo types.
 
-Consistent Grouping Prerequisites: Mighty Shot, Crack Shot, Sharpshooter
+Consistent Grouping
+
+Prerequisites: Mighty Shot, Crack Shot, Sharpshooter
 
 All weapons with the Accurate Quality treat any damage die that rolls than a 3 as a 3.
 

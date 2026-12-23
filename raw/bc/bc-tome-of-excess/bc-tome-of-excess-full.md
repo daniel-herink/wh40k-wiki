@@ -1729,17 +1729,35 @@ The new Talents presented here introduce additional options and abilities for He
 
 #### Addictrix
 
-Tier: 3 Prerequisite: Fellowship 50, Charm +10 Alignment: Slaanesh The Heretic is a master of seduction and manipulation, and has ways of securing power over those who succumb to his wiles. The Heretic may attempt to seduce an NPC into his service, and ensure continued service by making the NPC dependent on something only the Heretic can offer. First, the Heretic must defeat the chosen NPC in a social confrontation as described on page 60. Should the Heretic succeed, he can take advantage of his victim’s demoralised state and introduce him to whatever addicting substance the Heretic offers. The NPC becomes a Minion of the Heretic, retaining their profile and gear, and gaining a Loyalty value and the Monodevotant Trait.
+Tier: 3
+
+Prerequisite: Fellowship 50, Charm +10
+
+Alignment: Slaanesh
+
+The Heretic is a master of seduction and manipulation, and has ways of securing power over those who succumb to his wiles. The Heretic may attempt to seduce an NPC into his service, and ensure continued service by making the NPC dependent on something only the Heretic can offer. First, the Heretic must defeat the chosen NPC in a social confrontation as described on page 60. Should the Heretic succeed, he can take advantage of his victim’s demoralised state and introduce him to whatever addicting substance the Heretic offers. The NPC becomes a Minion of the Heretic, retaining their profile and gear, and gaining a Loyalty value and the Monodevotant Trait.
 
 This Talent is not effective on NPCs with a higher Infamy than the Heretic or the Touched by the Fates Trait, or NPCs categorised as Masters. Other NPCs may also be unaffected at the GM’s discretion, such as those with the From Beyond or Machine Traits. The Heretic may only have a single seduced Minion in his service, but may discard him at any time by cutting off his supply—although the NPC may cause problems for the Heretic once he has recovered his senses! The seduced Minion does not count toward the character’s limit. The GM and player should work together to determine the Minion’s addiction, though it does not necessarily need to be the same substance every time—some Heretics have much to offer.
 
 #### Beloved Leader
 
-Tier: 1 Prerequisite: Charm, Fellowship 40 Alignment: Slaanesh Whether due to brainwashing, charisma, hypno-doctrination, or even a blessing from Slaanesh himself, this Heretic’s Minions are devoutly loyal. This Heretic’s Minions are extraordinarily dedicated to completing tasks to his satisfaction, whether through fear of punishment or a desire to please. The character increases the Loyalty of all his Minions by +10.
+Tier: 1
+
+Prerequisite: Charm, Fellowship 40
+
+Alignment: Slaanesh
+
+Whether due to brainwashing, charisma, hypno-doctrination, or even a blessing from Slaanesh himself, this Heretic’s Minions are devoutly loyal. This Heretic’s Minions are extraordinarily dedicated to completing tasks to his satisfaction, whether through fear of punishment or a desire to please. The character increases the Loyalty of all his Minions by +10.
 
 #### Horde Minion of Chaos
 
-Tier: 3 Prerequisite: Fellowship 45, Infamy 50 Alignment: Unaligned Through various means, the character has acquired a veritable Horde of servants. Though individually insignificant, when drawn together by the personal magnetism and dread reputation of the Heretic, these creatures pose a formidable threat. Horde
+Tier: 3
+
+Prerequisite: Fellowship 45, Infamy 50
+
+Alignment: Unaligned
+
+Through various means, the character has acquired a veritable Horde of servants. Though individually insignificant, when drawn together by the personal magnetism and dread reputation of the Heretic, these creatures pose a formidable threat. Horde
 
 Cast down the idols! Destroy the temples! Slay the priests! Show these fools that they worship nothing more than a rotting corpse!
 
@@ -1749,19 +1767,43 @@ Minions come in a variety of forms, such as crazed cultists, swarms of daemonic 
 
 #### Lord of Chaos
 
-Tier: 3 Prerequisite: Fellowship 40, Infamy 60, Air of Authority Alignment: Unaligned Through dint of his fearsome reputation, prophesied destiny, or even a daemonic pact, the character can attract—and keep—a considerably larger retinue than his peers. The character may have a number of Minions equal to one and a half times his Fellowship Bonus, rounded down.
+Tier: 3
+
+Prerequisite: Fellowship 40, Infamy 60, Air of Authority
+
+Alignment: Unaligned
+
+Through dint of his fearsome reputation, prophesied destiny, or even a daemonic pact, the character can attract—and keep—a considerably larger retinue than his peers. The character may have a number of Minions equal to one and a half times his Fellowship Bonus, rounded down.
 
 #### Minion Improvement
 
-Tier: 2 Prerequisite: Superior Minion of Chaos Alignment: Unaligned The Heretic’s Superior Minion gains 500 xp to spend on Advancements, as detailed on page 50. This Talent may be selected any number of times, but the Superior Minion’s total xp can never exceed 50% of the Heretic’s total. Note additional purchases on the Heretic’s character sheet as Minion Improvement (X), where X is the number of times the Talent has been purchased.
+Tier: 2
+
+Prerequisite: Superior Minion of Chaos
+
+Alignment: Unaligned
+
+The Heretic’s Superior Minion gains 500 xp to spend on Advancements, as detailed on page 50. This Talent may be selected any number of times, but the Superior Minion’s total xp can never exceed 50% of the Heretic’s total. Note additional purchases on the Heretic’s character sheet as Minion Improvement (X), where X is the number of times the Talent has been purchased.
 
 #### Superior Minion of Chaos
 
-Tier: 3 Prerequisite: Fellowship 55, Infamy 60 Alignment: Unaligned Through various means, the character has acquired a Superior Minion. Such a Minion may be almost as powerful as the character, and is capable of improving as its abilities are tested in the pursuit of the character’s dark designs. The character must be wary, for such creatures may be loath to accept orders. For details on creating a Superior Minion, see page 50.
+Tier: 3
+
+Prerequisite: Fellowship 55, Infamy 60
+
+Alignment: Unaligned
+
+Through various means, the character has acquired a Superior Minion. Such a Minion may be almost as powerful as the character, and is capable of improving as its abilities are tested in the pursuit of the character’s dark designs. The character must be wary, for such creatures may be loath to accept orders. For details on creating a Superior Minion, see page 50.
 
 #### Tyrant
 
-Tier: 2 Prerequisite: Any Minion of Chaos Talent, Fellowship 35 Alignment: Unaligned The Heretic ensures Loyalty through a fearful reputation and the actions to back it up. The base Loyalty of the Heretic’s Minions is equal to the Heretic’s Infamy, rather than his Fellowship. This value can be modified by Traits and Talents as usual.
+Tier: 2
+
+Prerequisite: Any Minion of Chaos Talent, Fellowship 35
+
+Alignment: Unaligned
+
+The Heretic ensures Loyalty through a fearful reputation and the actions to back it up. The base Loyalty of the Heretic’s Minions is equal to the Heretic’s Infamy, rather than his Fellowship. This value can be modified by Traits and Talents as usual.
 
 <!-- page 54 -->
 
@@ -1855,7 +1897,9 @@ The Price of Failure: If the rite failed, the Flesh Shaper must roll 1d10 on Tab
 
 The Warp is an endless ocean, and within its currents and flows there exist a multitude of vile entities that call no one Chaos God their patron. These loathsome, formless, craven, and vindictive creatures are possessed of limited intelligence but boundless hunger. Careless servants of the Chaos Gods often attempt to summon these hideous abominations in the hope of directing their eternally ravenous nature towards the enemy, but Lesser Daemons are very hard to control, especially in large numbers.
 
-Requirements: The Ritual of Loathing is a ritual the Heretics might turn to out of desperation, as it allows them to summon the lowest of the low, the very dregs of the Warp— Furies, Ebon Geists,
+Requirements: The Ritual of Loathing is a ritual the Heretics might turn to out of desperation, as it allows them to summon the lowest of the low, the very dregs of the Warp—
+
+Furies, Ebon Geists,
 
 Unclean Spirits, Nether Swarms, and other incarnate lesser Daemons. These gibbering hordes are plentiful, and can be summoned from even the most basic Chaos shrine and with limited preparation, but every Heretic must be aware that the more they summon, the more uncontrollable they become. The Heretic conducting the ritual must pass a Challenging (+0) Forbidden Lore (Daemonology) Test, modified by Table 2–8: Expanded Ritual Modifiers. The Heretic must also pass a Routine (+20) Daemonic Mastery Test to control the Daemons, with a –10 penalty for every additional Daemon summoned after the first.
 
@@ -2125,7 +2169,11 @@ The following entries taken from Table 3–1: Social Conflict Talents on page 64
 
 #### Air of Authority
 
-Tier: 1 Prerequisite: Fellowship 30 The character was born to command; bystanders and opponents cannot help but take note of what he is saying. In addition to the normal benefits, when making a Command Skill Test in a Social Conflict add a +10 bonus in addition to any other modifiers.
+Tier: 1
+
+Prerequisite: Fellowship 30
+
+The character was born to command; bystanders and opponents cannot help but take note of what he is saying. In addition to the normal benefits, when making a Command Skill Test in a Social Conflict add a +10 bonus in addition to any other modifiers.
 
 <!-- page 65 -->
 
@@ -2141,31 +2189,59 @@ Additional d5 Willpower loss for Implied Threat Fel 35 every Degree of Success I
 
 #### Cold Hearted
 
-Tier: 1 Prerequisite: None The character is devoid of sentiment and is seldom swayed by the emotions of others. In addition to the normal benefits (especially that Seduction Tests automatically fail against him), when in a Social Conflict any attempt to Charm the character gives him a +20 to the Opposed Test in addition to any other modifiers.
+Tier: 1
+
+Prerequisite: None
+
+The character is devoid of sentiment and is seldom swayed by the emotions of others. In addition to the normal benefits (especially that Seduction Tests automatically fail against him), when in a Social Conflict any attempt to Charm the character gives him a +20 to the Opposed Test in addition to any other modifiers.
 
 #### Dark Oratory
 
-Tier: 2 Prerequisite: Fellowship 40 The character is a natural rabble-rouser with a talent for enthralling and swaying crowds to his cause. When in a Social Conflict against a crowd the character doubles his Infamy reserve for this encounter only.
+Tier: 2
+
+Prerequisite: Fellowship 40
+
+The character is a natural rabble-rouser with a talent for enthralling and swaying crowds to his cause. When in a Social Conflict against a crowd the character doubles his Infamy reserve for this encounter only.
 
 #### Demagogue
 
-Tier: 3 Prerequisite: Air of Authority The character can influence large audiences. In addition to the normal benefits, when in a Social Conflict against more than one opponent, including crowds, the character saps 1d10 instead of 1d5 Willpower against all foes if he used Charm or Intimidate in the Opposed Test.
+Tier: 3
+
+Prerequisite: Air of Authority
+
+The character can influence large audiences. In addition to the normal benefits, when in a Social Conflict against more than one opponent, including crowds, the character saps 1d10 instead of 1d5 Willpower against all foes if he used Charm or Intimidate in the Opposed Test.
 
 #### Disturbing Voice
 
-Tier: 1 Prerequisite: None The character’s voice has a particularly baleful quality. In addition to the normal benefits, in a Social Conflict this character will get +10 to the Opposed Test if he uses the Intimidate Skill. Using any other Skill or Fellowship incurs a –10 modifier.
+Tier: 1
+
+Prerequisite: None
+
+The character’s voice has a particularly baleful quality. In addition to the normal benefits, in a Social Conflict this character will get +10 to the Opposed Test if he uses the Intimidate Skill. Using any other Skill or Fellowship incurs a –10 modifier.
 
 #### Eloquent
 
-Tier: 2 Prerequisite: Fellowship 30, Charm and/or Inquiry The character has a flair for words and language, able to sway and bamboozle an opponent in a riot of syntax. In a Social Conflict, if the character uses Charm or Inquiry in the Opposed Test then any spent Infamy from that round is returned back into the reserve as long as he Successfully made the test. Note that he does not have to win the Opposed Test, but must have successfully beaten the target number to keep the spent Infamy.
+Tier: 2
+
+Prerequisite: Fellowship 30, Charm and/or Inquiry
+
+The character has a flair for words and language, able to sway and bamboozle an opponent in a riot of syntax. In a Social Conflict, if the character uses Charm or Inquiry in the Opposed Test then any spent Infamy from that round is returned back into the reserve as long as he Successfully made the test. Note that he does not have to win the Opposed Test, but must have successfully beaten the target number to keep the spent Infamy.
 
 #### Implied Threat
 
-Tier: 2 Prerequisite: Fellowship 35 The character is adroit at loading seemingly innocuous phrases with threats, dark promises, or insults. In a Social Conflict, if the character wins the Opposed Test, for every extra Degree of Success the character wins by, the loser takes an additional 1d5 Willpower loss for the round. Note that for this Talent to take effect, the character’s contribution in the Verbal Contact stage needs to contain at least one veiled threat or loaded phrase.
+Tier: 2
+
+Prerequisite: Fellowship 35
+
+The character is adroit at loading seemingly innocuous phrases with threats, dark promises, or insults. In a Social Conflict, if the character wins the Opposed Test, for every extra Degree of Success the character wins by, the loser takes an additional 1d5 Willpower loss for the round. Note that for this Talent to take effect, the character’s contribution in the Verbal Contact stage needs to contain at least one veiled threat or loaded phrase.
 
 #### Inspire Wrath
 
-Tier: 2 Prerequisite: Air of Authority The character can inspire hatred in others. In addition to the normal benefits, in a Social Conflict this character gives all other Heretics on the same side an additional 10 Infamy into their reserves for this encounter only.
+Tier: 2
+
+Prerequisite: Air of Authority
+
+The character can inspire hatred in others. In addition to the normal benefits, in a Social Conflict this character gives all other Heretics on the same side an additional 10 Infamy into their reserves for this encounter only.
 
 <!-- page 66 -->
 
@@ -2185,25 +2261,51 @@ Whilst the combat is ongoing, and in the aftermath, Game Masters are encouraged 
 
 #### Mimic
 
-Tier: 1 Prerequisite: None The character is a gifted impersonator. In addition to the normal benefits and stipulations, in a Social Conflict if this character mimics his foe to ridicule and disparage in the Verbal Contact stage, then the opponent loses 1d10 rather than 1d5 Willpower should the character win the round.
+Tier: 1
+
+Prerequisite: None
+
+The character is a gifted impersonator. In addition to the normal benefits and stipulations, in a Social Conflict if this character mimics his foe to ridicule and disparage in the Verbal Contact stage, then the opponent loses 1d10 rather than 1d5 Willpower should the character win the round.
 
 #### Nerves of Steel
 
-Tier: 2 Prerequisite: None The character remains calm and impervious to intimidating behaviour. In addition to the normal benefits, in a Social Conflict the character gains +20 in the Opposed Test if his opponent uses the Intimidate Skill.
+Tier: 2
+
+Prerequisite: None
+
+The character remains calm and impervious to intimidating behaviour. In addition to the normal benefits, in a Social Conflict the character gains +20 in the Opposed Test if his opponent uses the Intimidate Skill.
 
 #### Peer
 
-Tier: 1 Prerequisite: Fellowship 30 The character has specialist knowledge when it comes to a certain group or organisation. In addition to the normal benefits, in a Social Conflict involving a member of the group the character has ties with, he gains an additional 20 to his Infamy reserve for this encounter only.
+Tier: 1
 
-Pity the Weak Tier: 1 Prerequisite: Strength 35, Willpower 35 The character despises those weaker than him. All benefits and penalties as described in the Talent’s original entry apply in a Social Conflict.
+Prerequisite: Fellowship 30
+
+The character has specialist knowledge when it comes to a certain group or organisation. In addition to the normal benefits, in a Social Conflict involving a member of the group the character has ties with, he gains an additional 20 to his Infamy reserve for this encounter only.
+
+Pity the Weak
+
+Tier: 1
+
+Prerequisite: Strength 35, Willpower 35
+
+The character despises those weaker than him. All benefits and penalties as described in the Talent’s original entry apply in a Social Conflict.
 
 #### Polygot
 
-Tier: 1 Prerequisite: Intelligence 40, Fellowship 30 The character has an innate ability with unknown languages. In addition to the normal benefits, in a Social Conflict the character gains +20 to all Opposed Tests when going against an opponent who is speaking in a different language.
+Tier: 1
+
+Prerequisite: Intelligence 40, Fellowship 30
+
+The character has an innate ability with unknown languages. In addition to the normal benefits, in a Social Conflict the character gains +20 to all Opposed Tests when going against an opponent who is speaking in a different language.
 
 #### Unremarkable
 
-Tier: 1 Prerequisite: None The character’s face does not stick in people’s memories, and few would consider conversation, let alone verbal sparring, with such a bland countenance. In addition to the normal benefits, in a Social Conflict the character gains +20 in addition to any other modifiers when he is using the Deceive Skill in the Opposed Test. However, a character with this Talent must halve his Infamy reserve before the Social Conflict begins.
+Tier: 1
+
+Prerequisite: None
+
+The character’s face does not stick in people’s memories, and few would consider conversation, let alone verbal sparring, with such a bland countenance. In addition to the normal benefits, in a Social Conflict the character gains +20 in addition to any other modifiers when he is using the Deceive Skill in the Opposed Test. However, a character with this Talent must halve his Infamy reserve before the Social Conflict begins.
 
 <!-- page 67 -->
 
@@ -2345,23 +2447,33 @@ Glorifying Act Prerequisite
 
 #### A Tail of Skulls
 
-Prerequisite: None Reward: 2 CP, 1 Infamy The Heretic must fashion a chain of eight skulls and wear them openly about his person at all times. The skulls must be from victims he has slain himself. Infamy and Corruption are rewarded on the addition of the eighth skull to the chain.
+Prerequisite: None
+
+Reward: 2 CP, 1 Infamy The Heretic must fashion a chain of eight skulls and wear them openly about his person at all times. The skulls must be from victims he has slain himself. Infamy and Corruption are rewarded on the addition of the eighth skull to the chain.
 
 #### A Bloody Altar
 
-Prerequisite: None Reward: 2 CP, 2 Infamy Directly in the aftermath of a Combat, the Heretic must fashion an altar to Khorne by piling the bodies of the dead to form Khorne’s Mark upon the ground. There needs to be at least eight bodies, two of which the Heretic must have slain himself. The altar takes at least twenty minutes of narrative time to fashion.
+Prerequisite: None
+
+Reward: 2 CP, 2 Infamy Directly in the aftermath of a Combat, the Heretic must fashion an altar to Khorne by piling the bodies of the dead to form Khorne’s Mark upon the ground. There needs to be at least eight bodies, two of which the Heretic must have slain himself. The altar takes at least twenty minutes of narrative time to fashion.
 
 #### Spine Ripper
 
-Prerequisite: Sure Strike Reward: 2 CP, 1 Infamy The Heretic must rip the spine and skull from a still-living victim, hold it aloft, and shout out as loudly as possible “Blood for the Blood God!” The skull and spine must be intact and undamaged in any way.
+Prerequisite: Sure Strike
+
+Reward: 2 CP, 1 Infamy The Heretic must rip the spine and skull from a still-living victim, hold it aloft, and shout out as loudly as possible “Blood for the Blood God!” The skull and spine must be intact and undamaged in any way.
 
 #### One Less Witch
 
-Prerequisite: None Reward: 1 CP, 2 Infamy The Heretic must single-handedly slay a Psyker. The Psyker or Sorcerer must have a Psy Rating of 5 or above for Khorne to notice and Infamy be rewarded.
+Prerequisite: None
+
+Reward: 1 CP, 2 Infamy The Heretic must single-handedly slay a Psyker. The Psyker or Sorcerer must have a Psy Rating of 5 or above for Khorne to notice and Infamy be rewarded.
 
 #### No Plan Should Survive the Enemy
 
-Prerequisite: Frenzy Reward: 2 CP, 3 Infamy When facing or approaching an enemy, the Heretic must charge and attack, screaming his own name and loud exhortations to Khorne while running directly at the enemy no matter the consequences. Khorne only takes notice if this is an unexpected act that leaves comrades and the enemy in disarray. The GM should only offer rewards for this act if the Compact had come up with a complex and subtle plan, which is effectively left in tatters due to the action of the Heretic.
+Prerequisite: Frenzy
+
+Reward: 2 CP, 3 Infamy When facing or approaching an enemy, the Heretic must charge and attack, screaming his own name and loud exhortations to Khorne while running directly at the enemy no matter the consequences. Khorne only takes notice if this is an unexpected act that leaves comrades and the enemy in disarray. The GM should only offer rewards for this act if the Compact had come up with a complex and subtle plan, which is effectively left in tatters due to the action of the Heretic.
 
 Table 3–5: Glorifying Acts of Tzeentch
 
@@ -2371,23 +2483,33 @@ Glorifying Act Prerequisite
 
 #### Reality Bleeds
 
-Prerequisite: None Reward: 3 CP, 1 Infamy The Heretic must deliberately try and access Table 6–2: Psychic Phenomena (see page 210 of the Black Crusade Core Rulebook) twice in a row. Note that there are no guarantees to accessing this table, but by pushing the bounds of his power, the Heretic can increase his chances.
+Prerequisite: None
+
+Reward: 3 CP, 1 Infamy The Heretic must deliberately try and access Table 6–2: Psychic Phenomena (see page 210 of the Black Crusade Core Rulebook) twice in a row. Note that there are no guarantees to accessing this table, but by pushing the bounds of his power, the Heretic can increase his chances.
 
 #### Sowing Discord
 
-Prerequisite: Deceive Reward: 1 CP, 2 Infamy The Heretic fools or manipulates a Warlord or high-ranking member of a rival organisation into lying to his closest advisors against his will. This can be achieved via black mail, deception, or outright falsehood.
+Prerequisite: Deceive
+
+Reward: 1 CP, 2 Infamy The Heretic fools or manipulates a Warlord or high-ranking member of a rival organisation into lying to his closest advisors against his will. This can be achieved via black mail, deception, or outright falsehood.
 
 #### Frame the Fool
 
-Prerequisite: None Reward: 2 CP, 2-3 Infamy The Heretic must dispose of a close relative, friend, or business partner of the intended target, and then leave the body so that mutual friends or associates discover it. The Heretic must then fabricate and mislead the target’s peers into believing he is the suspect. 2 Infamy is rewarded for this. However, if the target is unjustly executed because of the murder, then the Heretic gains 3 Infamy.
+Prerequisite: None
+
+Reward: 2 CP, 2-3 Infamy The Heretic must dispose of a close relative, friend, or business partner of the intended target, and then leave the body so that mutual friends or associates discover it. The Heretic must then fabricate and mislead the target’s peers into believing he is the suspect. 2 Infamy is rewarded for this. However, if the target is unjustly executed because of the murder, then the Heretic gains 3 Infamy.
 
 #### Disrupt the Ritual
 
-Prerequisite: None Reward: 2 CP, 3 Infamy The Heretic must disrupt or interrupt the ritual of a rival Chaos God or the Emperor. This must be a deliberate act of sabotage. Tzeentch only takes notice if the ritual is broken at the most opportune time to cause the greatest devastation and havoc.
+Prerequisite: None
+
+Reward: 2 CP, 3 Infamy The Heretic must disrupt or interrupt the ritual of a rival Chaos God or the Emperor. This must be a deliberate act of sabotage. Tzeentch only takes notice if the ritual is broken at the most opportune time to cause the greatest devastation and havoc.
 
 #### Served His Use
 
-Prerequisite: Logic Reward: 3 CP, 2 Infamy The Heretic must slay a being in thrall to the character. The thrall, whether a willing servant or one that has been coerced, must perform its required task and then be led to believe the hold the Heretic has is relinquished. At this point, the Heretic must devote the thrall’s soul to Tzeentch.
+Prerequisite: Logic
+
+Reward: 3 CP, 2 Infamy The Heretic must slay a being in thrall to the character. The thrall, whether a willing servant or one that has been coerced, must perform its required task and then be led to believe the hold the Heretic has is relinquished. At this point, the Heretic must devote the thrall’s soul to Tzeentch.
 
 <!-- page 73 -->
 
@@ -2401,23 +2523,33 @@ Master Unleash the Buboes 3 CP 3 Infamy Chirurgeon
 
 #### Start the Plague
 
-Prerequisite: None Reward: 2 CP, 2 Infamy The Heretic must infect a single victim with a virulent plague, one of Nurgle’s blessings. He must then transfer the victim to another area to infect this population. Infecting a being and leaving him in his natural habitat is not enough; if the victim is then moved to another planet, so he infects the native population there, then Father Nurgle takes notice.
+Prerequisite: None
+
+Reward: 2 CP, 2 Infamy The Heretic must infect a single victim with a virulent plague, one of Nurgle’s blessings. He must then transfer the victim to another area to infect this population. Infecting a being and leaving him in his natural habitat is not enough; if the victim is then moved to another planet, so he infects the native population there, then Father Nurgle takes notice.
 
 #### Foster Famine
 
-Prerequisite: None Reward: 2 CP, 1 Infamy The Heretic must destroy a large body or amount of foodstuffs. This could be a grain store amidst a starving populace, a massive plantation of vital crops, or poisoning a huge body of drinking water on a desert world. The amount must be significant for Nurgle to take notice, it needs to affect at least an entire city’s worth of mortals, but the larger the population the better.
+Prerequisite: None
+
+Reward: 2 CP, 1 Infamy The Heretic must destroy a large body or amount of foodstuffs. This could be a grain store amidst a starving populace, a massive plantation of vital crops, or poisoning a huge body of drinking water on a desert world. The amount must be significant for Nurgle to take notice, it needs to affect at least an entire city’s worth of mortals, but the larger the population the better.
 
 #### Celebrate the Swarm
 
-Prerequisite: None Reward: 1 CP, 1-2 Infamy The Heretic must create or smuggle in a large swarm of creatures to appear in a crowded and public place. The swarm could consist of vermin, insects, or any others that causes panic in large numbers. The swarm must be released at the most opportune time to create the greatest discord.
+Prerequisite: None
+
+Reward: 1 CP, 1-2 Infamy The Heretic must create or smuggle in a large swarm of creatures to appear in a crowded and public place. The swarm could consist of vermin, insects, or any others that causes panic in large numbers. The swarm must be released at the most opportune time to create the greatest discord.
 
 #### Nurgle’s Incubator
 
-Prerequisite: Toughness 40 Reward: 3 CP, 4 Infamy The Heretic must become host to a terrible parasitic creature of Nurgle. The nature of the creature is up to the GM and player; it could be a nest of fist-sized flies, fluke-like creatures living in pustules upon the Heretic’s neck, or something equally foul. The gestation period must be at least one month, in that time the Heretic should make frequent Toughness Tests or suffer ill effects at the GM’s discretion for failing to appreciate Father Nurgle’s blessings.
+Prerequisite: Toughness 40
+
+Reward: 3 CP, 4 Infamy The Heretic must become host to a terrible parasitic creature of Nurgle. The nature of the creature is up to the GM and player; it could be a nest of fist-sized flies, fluke-like creatures living in pustules upon the Heretic’s neck, or something equally foul. The gestation period must be at least one month, in that time the Heretic should make frequent Toughness Tests or suffer ill effects at the GM’s discretion for failing to appreciate Father Nurgle’s blessings.
 
 #### Unleash the Buboes
 
-Prerequisite: Master Chirurgeon Reward: 3 CP, 3 Infamy The Heretic must devise a terrible virus or plague to be unleashed on an unsuspecting population. The creation of this disease can be of any origin, or it could be stolen or coerced from a third party. Nurgle only blesses his follower if he secretly infects one of his fellow Compact members with the new disease, which should require serious medicae attention to remedy.
+Prerequisite: Master Chirurgeon
+
+Reward: 3 CP, 3 Infamy The Heretic must devise a terrible virus or plague to be unleashed on an unsuspecting population. The creation of this disease can be of any origin, or it could be stolen or coerced from a third party. Nurgle only blesses his follower if he secretly infects one of his fellow Compact members with the new disease, which should require serious medicae attention to remedy.
 
 Table 3–7: Glorifying Acts of Slaanesh
 
@@ -2427,25 +2559,35 @@ Glorifying Act Prerequisite
 
 #### Burning the Saint
 
-Prerequisite: None Reward: 2 CP, 2-3 Infamy The Heretic must publicly execute an avatar of a rival god (such as the Emperor, or either of the three other Ruinous Powers), and then make sure that all present know this was through the machinations of an agent of Slaanesh. For example, if a Champion of Nurgle was immolated in a crowded plaza, and then the flames were to go on and fashion the Mark of Slaanesh, that might gain the Dark Prince’s attention.
+Prerequisite: None
+
+Reward: 2 CP, 2-3 Infamy The Heretic must publicly execute an avatar of a rival god (such as the Emperor, or either of the three other Ruinous Powers), and then make sure that all present know this was through the machinations of an agent of Slaanesh. For example, if a Champion of Nurgle was immolated in a crowded plaza, and then the flames were to go on and fashion the Mark of Slaanesh, that might gain the Dark Prince’s attention.
 
 #### Seducing the Weak
 
-Prerequisite: None Reward: 3 CP, 2 Infamy The Heretic must seduce and form a relationship with the victim. Once the victim has revealed his or her darkest secret, then the secret must be revealed to all who would be affected by its revelation. Once exposed, the victim is slain publicly in a humiliating manner.
+Prerequisite: None
+
+Reward: 3 CP, 2 Infamy The Heretic must seduce and form a relationship with the victim. Once the victim has revealed his or her darkest secret, then the secret must be revealed to all who would be affected by its revelation. Once exposed, the victim is slain publicly in a humiliating manner.
 
 #### Desire to Kill
 
-Prerequisite: Cold Hearted Reward: 2 CP, 1+ Infamy The Heretic must foster and encourage a coterie of exotic killers. The victims may start innocent, or deep down already have the desire to take lives. The Heretic must guide and encourage and witness the victim’s first kill, and then persuade his protégé onto the next. Slaanesh only rewards the Heretic for developing assassins beyond mere murderous thugs, however. The victim must slay two mortals before the Heretic is rewarded with a point of Infamy, and each death must reflect the excesses of Slaanesh in some manner. This could be force-feeding an ascetic preacher until intestinal rupturing occurs, or blinding a famous pilot with plasma flares until his skull boils, or bombard a violone master with sounds such that his skull ruptures. The Heretic receives 1 Infamy for each devoted assassin he “creates.”
+Prerequisite: Cold Hearted
+
+Reward: 2 CP, 1+ Infamy The Heretic must foster and encourage a coterie of exotic killers. The victims may start innocent, or deep down already have the desire to take lives. The Heretic must guide and encourage and witness the victim’s first kill, and then persuade his protégé onto the next. Slaanesh only rewards the Heretic for developing assassins beyond mere murderous thugs, however. The victim must slay two mortals before the Heretic is rewarded with a point of Infamy, and each death must reflect the excesses of Slaanesh in some manner. This could be force-feeding an ascetic preacher until intestinal rupturing occurs, or blinding a famous pilot with plasma flares until his skull boils, or bombard a violone master with sounds such that his skull ruptures. The Heretic receives 1 Infamy for each devoted assassin he “creates.”
 
 <!-- page 74 -->
 
 #### Your Greatest Desire
 
-Prerequisite: Fellowship 40 Reward: 2 CP, 1 or 3 Infamy The Heretic must select a target and then fulfill that mortal’s greatest desires, no matter what the vice is. Only when the target is at his most euphoric can his soul be harvested for Slaanesh. The GM must gauge when the target is slain: if the Heretic does it too early or late, then he gains only 1 Infamy. To get 3 Infamy, the target must be taken at the pinnacle of his ecstasy.
+Prerequisite: Fellowship 40
+
+Reward: 2 CP, 1 or 3 Infamy The Heretic must select a target and then fulfill that mortal’s greatest desires, no matter what the vice is. Only when the target is at his most euphoric can his soul be harvested for Slaanesh. The GM must gauge when the target is slain: if the Heretic does it too early or late, then he gains only 1 Infamy. To get 3 Infamy, the target must be taken at the pinnacle of his ecstasy.
 
 #### Kiss of the Dark Prince
 
-Prerequisite: Charm Reward: 2 CP, 4 Infamy The Heretic must convert six mortals loyal to the False- Emperor to the worship of Slaanesh. These six must be brought together and then forced to fight to the death. Only when the lone survivor is branded with the Mark of Slaanesh does the Heretic receive his reward.
+Prerequisite: Charm
+
+Reward: 2 CP, 4 Infamy The Heretic must convert six mortals loyal to the False- Emperor to the worship of Slaanesh. These six must be brought together and then forced to fight to the death. Only when the lone survivor is branded with the Mark of Slaanesh does the Heretic receive his reward.
 
 #### Creating New Acts
 

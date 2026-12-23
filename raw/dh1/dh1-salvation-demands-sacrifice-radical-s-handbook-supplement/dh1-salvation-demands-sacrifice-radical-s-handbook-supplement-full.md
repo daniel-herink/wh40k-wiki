@@ -111,7 +111,9 @@ Demagogues who serve Radical Inquisitors usually assume the role through necessi
 
 #### New Talent: Inspire Wrath
 
-Prerequisites: Fellowship 30+. Your words are capable of making individuals and crowds turn to violent anger. You gain +20 to Interaction Skill Tests when trying to inspire hate or anger against a particular object of your venomous words. Under these circumstances, you double the number of individuals you affect within a group. When combined with the Master Orator Talent, this results in you being able to affect 20 times the normal number of people.
+Prerequisites: Fellowship 30+.
+
+Your words are capable of making individuals and crowds turn to violent anger. You gain +20 to Interaction Skill Tests when trying to inspire hate or anger against a particular object of your venomous words. Under these circumstances, you double the number of individuals you affect within a group. When combined with the Master Orator Talent, this results in you being able to affect 20 times the normal number of people.
 
 <!-- page 5 -->
 

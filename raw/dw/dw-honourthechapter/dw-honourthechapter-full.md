@@ -209,7 +209,9 @@ Sword Brethren lead assaults or form immovable living bulwarks against anything 
 
 #### PLAYING A SWORD BROTHER
 
-Requirements: Black Templars only, cannot be a Techmarine, Rank 4+, WS 50+ Cost: 1,000xp
+Requirements: Black Templars only, cannot be a Techmarine, Rank 4+, WS 50+
+
+Cost: 1,000xp
 
 #### Sword Brethren Wargear
 
@@ -251,7 +253,9 @@ Templars is present and able to take the brother’s confession, he must assume 
 
 #### PLAYING THE EMPEROR’S CHAMPION
 
-Requirements: Black Templars only, Renown 60+, WS 50+, cannot be an Apothecary or Techmarine Cost: 500xp. To become the Emperor’s Champion is no matter of training, but rather a calling that most Black Templars aspire to, but few ever achieve—to be chosen to serve as the Emperor’s Champion is to be chosen by the Emperor Himself. A Battle-Brother of the Black Templars Chapter who fulfils the requirements listed above may, during the Preparation phase of a Mission, take on the calling of the Emperor’s Champion. This represents the divine vision during the Battle-Brother’s prayer, followed by confession with a Chaplain (preferably a Black Templar, or other Son of Dorn) and being granted the sacred wargear from the Deathwatch armouries. For the duration of the mission, the character possesses the blessed and iconic wargear of the Emperor’s Champion, and benefits from the Emperor’s Champion special abilities “The Templar’s Vows” and “Slayer of Champions.” At the end of the mission, the character ceases being the Emperor’s Champion, relinquishing the wargear and losing access to the special abilities. The experience point expenditure is permanent. Becoming the Emperor’s Champion is a singular honour and few Space Marines attain that status more than once in their lives. Normally (except at the GM’s discretion), a character may only become the Emperor’s Champion once.
+Requirements: Black Templars only, Renown 60+, WS 50+, cannot be an Apothecary or Techmarine
+
+Cost: 500xp. To become the Emperor’s Champion is no matter of training, but rather a calling that most Black Templars aspire to, but few ever achieve—to be chosen to serve as the Emperor’s Champion is to be chosen by the Emperor Himself. A Battle-Brother of the Black Templars Chapter who fulfils the requirements listed above may, during the Preparation phase of a Mission, take on the calling of the Emperor’s Champion. This represents the divine vision during the Battle-Brother’s prayer, followed by confession with a Chaplain (preferably a Black Templar, or other Son of Dorn) and being granted the sacred wargear from the Deathwatch armouries. For the duration of the mission, the character possesses the blessed and iconic wargear of the Emperor’s Champion, and benefits from the Emperor’s Champion special abilities “The Templar’s Vows” and “Slayer of Champions.” At the end of the mission, the character ceases being the Emperor’s Champion, relinquishing the wargear and losing access to the special abilities. The experience point expenditure is permanent. Becoming the Emperor’s Champion is a singular honour and few Space Marines attain that status more than once in their lives. Normally (except at the GM’s discretion), a character may only become the Emperor’s Champion once.
 
 #### Emperor’s Champion Wargear
 
@@ -373,7 +377,11 @@ This Oath may be selected by a Kill-team which has selected a Battle-Brother of 
 
 "'
 
-rituals of oath-taking are of particular significance to the Black Templars, for the selection and swearing of an oath represents the culmination of a time of fasting and prayer for every Battle-Brother, and signifies the final moments of calm before battle is joined. The Oath of the Endless Crusade is one of the most commonly taken of the Black Templars’ oaths, drawing upon ten millennia of perpetual crusading, and is believed to have been originally composed by Sigismund himself, upon becoming the Chapter’s first High Marshal. Taking the Oath of the Endless Crusade means committing utterly to the indiscriminate destruction of all creatures who would oppose mankind’s dominion of the galaxy. Prerequisite: Any Battle-Brother of the Black Templars Chapter. Effect: Those that take the Oath of the Endless Crusade are inspired to greater feats of wrath and valour and strive to push ever onwards to victory and the annihilation of their foes. All members of a Kill-team that take this Oath gain the Brutal Charge Trait (see page 130 of the DEATHWATCH Core Rulebook) and gain an additional point of Renown for each Primary and Secondary Objective that the Killteam completes, as long as they were personally involved and the objective required that the enemy be assaulted and exterminated—the Black Templars do not see the valour in defence while there are yet foes to slay. Squad Mode Abilities: Bolter Assault, Furious Charge, Regroup.
+rituals of oath-taking are of particular significance to the Black Templars, for the selection and swearing of an oath represents the culmination of a time of fasting and prayer for every Battle-Brother, and signifies the final moments of calm before battle is joined. The Oath of the Endless Crusade is one of the most commonly taken of the Black Templars’ oaths, drawing upon ten millennia of perpetual crusading, and is believed to have been originally composed by Sigismund himself, upon becoming the Chapter’s first High Marshal. Taking the Oath of the Endless Crusade means committing utterly to the indiscriminate destruction of all creatures who would oppose mankind’s dominion of the galaxy.
+
+Prerequisite: Any Battle-Brother of the Black Templars Chapter. Effect: Those that take the Oath of the Endless Crusade are inspired to greater feats of wrath and valour and strive to push ever onwards to victory and the annihilation of their foes. All members of a Kill-team that take this Oath gain the Brutal Charge Trait (see page 130 of the DEATHWATCH Core Rulebook) and gain an additional point of Renown for each Primary and Secondary Objective that the Killteam completes, as long as they were personally involved and the objective required that the enemy be assaulted and exterminated—the Black Templars do not see the valour in defence while there are yet foes to slay.
+
+Squad Mode Abilities: Bolter Assault, Furious Charge, Regroup.
 
 <!-- page 18 -->
 
@@ -539,7 +547,11 @@ This is a new Solo Mode Ability available to Battle- Brothers of the Storm Warde
 
 #### NEW OATH: OATH OF THE FINAL DUEL
 
-This Oath may be selected by a Kill-team which has selected a Battle-Brother of the Storm Warden Chapter to be their leader. Oath-taking is described on page 228 of the DEATHWATCH Core Rulebook. Sworn upon a rough-hewn altar of vitrified sand taken from the shores of one of Sacris’ storm-wracked seas, the Storm Wardens regard this oath as an acceptance of the end that they may face in honourable combat, and with that acceptance, free themselves of the burdens of doubt or self-preservation. Prerequisite: Any Battle-Brother of the Storm Wardens Chapter Effect: Those that take the Oath of the Final Duel do so silently, each confronting the notion of their own fate and their own demise. Their silent vow sworn, the Killteam face battle prepared to die, with every moment of continued existence a blessing from the Emperor. Any member of a Kill-team which takes this Oath gains a +10 bonus to Weapon Skill when engaged in single combat with an enemy. Squad Mode Abilities: Furious Charge, Soak Fire, Tank Hunter
+This Oath may be selected by a Kill-team which has selected a Battle-Brother of the Storm Warden Chapter to be their leader. Oath-taking is described on page 228 of the DEATHWATCH Core Rulebook. Sworn upon a rough-hewn altar of vitrified sand taken from the shores of one of Sacris’ storm-wracked seas, the Storm Wardens regard this oath as an acceptance of the end that they may face in honourable combat, and with that acceptance, free themselves of the burdens of doubt or self-preservation.
+
+Prerequisite: Any Battle-Brother of the Storm Wardens Chapter Effect: Those that take the Oath of the Final Duel do so silently, each confronting the notion of their own fate and their own demise. Their silent vow sworn, the Killteam face battle prepared to die, with every moment of continued existence a blessing from the Emperor. Any member of a Kill-team which takes this Oath gains a +10 bonus to Weapon Skill when engaged in single combat with an enemy.
+
+Squad Mode Abilities: Furious Charge, Soak Fire, Tank Hunter
 
 #&
 

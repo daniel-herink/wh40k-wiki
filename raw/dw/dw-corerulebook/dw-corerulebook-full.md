@@ -3463,31 +3463,45 @@ Table 4–1: Talents, Continued
 
 #### ABHOR THE WITCH
 
-Prerequisites: Adeptus Astartes, may not be taken by characters with a Psy Rating The Battle-Brother spends the time before battle armouring himself against the power of the warp by reciting canticles and litanies of hate and contempt against the unclean powers. This Talent may be used in the Oath Making phase before undertaking a mission. The Battle-Brother spends a Fate Point in the Oath Making phase and counts as having spent this Fate Point for the duration of the mission. During the mission, the Battle-Brother must take a Challenging (+0) Willpower Test whenever he is the subject of the effects of a Psychic Power, daemonic power other warp-based power. If the Willpower Test succeeds, then the Battle-Brother is unaffected by the power. If the Test fails, then the power affects him as normal. The effects of this Talent also apply to powers that cause Damage indirectly such as blasts, and those used by friendly psykers which might be beneficial to the Battle-Brother. A power that is resisted by a Battle-Brother using this Talent is not nullified if others will be affected by it as normal.
+Prerequisites: Adeptus Astartes, may not be taken by characters with a Psy Rating
+
+The Battle-Brother spends the time before battle armouring himself against the power of the warp by reciting canticles and litanies of hate and contempt against the unclean powers. This Talent may be used in the Oath Making phase before undertaking a mission. The Battle-Brother spends a Fate Point in the Oath Making phase and counts as having spent this Fate Point for the duration of the mission. During the mission, the Battle-Brother must take a Challenging (+0) Willpower Test whenever he is the subject of the effects of a Psychic Power, daemonic power other warp-based power. If the Willpower Test succeeds, then the Battle-Brother is unaffected by the power. If the Test fails, then the power affects him as normal. The effects of this Talent also apply to powers that cause Damage indirectly such as blasts, and those used by friendly psykers which might be beneficial to the Battle-Brother. A power that is resisted by a Battle-Brother using this Talent is not nullified if others will be affected by it as normal.
 
 #### AIR OF AUTHORITY
 
-Prerequisites: Fellowship 30 The character was born to command, either motivating or terrifying those under his charge. On a successful Command Test, the character may affect a number of targets equal to 1d10 plus his Fellowship Bonus. Furthermore the character’s voice commands such respect that even those not in his retinue pay heed. The character may make a Command Test on those not under his authority with a –10 penalty. This Talent has no effect on hostile targets, and only affects NPCs.
+Prerequisites: Fellowship 30
+
+The character was born to command, either motivating or terrifying those under his charge. On a successful Command Test, the character may affect a number of targets equal to 1d10 plus his Fellowship Bonus. Furthermore the character’s voice commands such respect that even those not in his retinue pay heed. The character may make a Command Test on those not under his authority with a –10 penalty. This Talent has no effect on hostile targets, and only affects NPCs.
 
 #### AMBIDEXTROUS
 
-Prerequisites: Agility 30 This Talent does not represent true ambidexterity so much as sufficient training with both hands to make the distinction moot. The character may use either hand equally well for any task, and does not suffer the –20 penalty for actions using his off hand. Special: When combined with a Two-Weapon Wielder Talent, the penalty for making attacks with both weapons in the same turn drops to –10.
+Prerequisites: Agility 30
+
+This Talent does not represent true ambidexterity so much as sufficient training with both hands to make the distinction moot. The character may use either hand equally well for any task, and does not suffer the –20 penalty for actions using his off hand. Special: When combined with a Two-Weapon Wielder Talent, the penalty for making attacks with both weapons in the same turn drops to –10.
 
 #### ARMOUR-MONGER
 
-Prerequisites: Techmarine The finest armours and most powerful shields are all products of the followers of the machine god, based on the fabled and ancient designs of man’s glorious past. With years of training, a Techmarine can learn to enhance these protections, or use them in their optimum fashion. The Techmarine increases the Armour Points of any armour he wears by 2 on all locations it would normally cover as long as he has at least an hour each day to bless and prepare the armour. This bonus applies only to armour worn by the Techmarine.
+Prerequisites: Techmarine
+
+The finest armours and most powerful shields are all products of the followers of the machine god, based on the fabled and ancient designs of man’s glorious past. With years of training, a Techmarine can learn to enhance these protections, or use them in their optimum fashion. The Techmarine increases the Armour Points of any armour he wears by 2 on all locations it would normally cover as long as he has at least an hour each day to bless and prepare the armour. This bonus applies only to armour worn by the Techmarine.
 
 #### ASTARTES WEAPON SPECIALISATION
 
-Prerequisites: Adeptus Astartes, Astartes Weapon Training A Space Marine is a master of the tools of warfare, but through long practice and affinity he may reach a level of mastery with a particular type of weapon so that it becomes a tool of perfect destruction. When this Talent is taken, a type and class of weapons must be specified, such as bolt (pistols) or melee (chain). This Talent may be taken multiple times for different types and classes of weapons. When using the specified type of weapon, the Battle-Brother never suffers a penalty greater than –30 when using the weapon.
+Prerequisites: Adeptus Astartes, Astartes Weapon Training
+
+A Space Marine is a master of the tools of warfare, but through long practice and affinity he may reach a level of mastery with a particular type of weapon so that it becomes a tool of perfect destruction. When this Talent is taken, a type and class of weapons must be specified, such as bolt (pistols) or melee (chain). This Talent may be taken multiple times for different types and classes of weapons. When using the specified type of weapon, the Battle-Brother never suffers a penalty greater than –30 when using the weapon.
 
 #### ASTARTES WEAPON TRAINING
 
-Prerequisites: Adeptus Astartes Battle-Brothers of the Adeptus Astartes spend years becoming proficient with all manner of weapons. By the time that a Battle-Brother has entered service in a squad, he will have not only trained with both heavy and melee weapons, but used those weapons on countless battlefields. The Battle-Brother is proficient with bolt, chain, melta, plasma, power, flame, primitive (ranged and melee), las weapons, launchers, solid projectile, and thrown weapons of all Classes. In essence, the only weapons that the Battle-Brother is not proficient with are exotic weapons; for these, he must acquire individual proficiencies as normal.
+Prerequisites: Adeptus Astartes
+
+Battle-Brothers of the Adeptus Astartes spend years becoming proficient with all manner of weapons. By the time that a Battle-Brother has entered service in a squad, he will have not only trained with both heavy and melee weapons, but used those weapons on countless battlefields. The Battle-Brother is proficient with bolt, chain, melta, plasma, power, flame, primitive (ranged and melee), las weapons, launchers, solid projectile, and thrown weapons of all Classes. In essence, the only weapons that the Battle-Brother is not proficient with are exotic weapons; for these, he must acquire individual proficiencies as normal.
 
 #### ASSASSIN STRIKE
 
-Prerequisites: Agility 40, Acrobatics The character’s natural agility and graceful martial forms turn him into a dervish of death on the battlefield. After making a melee attack, a successful Acrobatics Test allows the character to move at half rate as a Free Action. Opponents do not receive free attacks resulting from this move. The character may only make this move once per Round.
+Prerequisites: Agility 40, Acrobatics
+
+The character’s natural agility and graceful martial forms turn him into a dervish of death on the battlefield. After making a melee attack, a successful Acrobatics Test allows the character to move at half rate as a Free Action. Opponents do not receive free attacks resulting from this move. The character may only make this move once per Round.
 
 #### AUTOSANGUINE
 
@@ -3495,17 +3509,23 @@ The ancient and blessed technology of the Mechanicus flows through the character
 
 #### BASIC WEAPON TRAINING
 
-Talent Groups: Bolt, Las, Launcher, Melta, Plasma, Primitive, SP and Universal The character has received Basic Weapon Training in a group of weapons, and can use them without penalty. The Universal group includes the Bolt, Las, Launcher, Melta, Plasma, and SP groups. Weapon Skill or Ballistic Skill Tests used with a weapon that a character does not have training for suffer a –20 penalty.
+Talent Groups: Bolt, Las, Launcher, Melta, Plasma, Primitive, SP and Universal
+
+The character has received Basic Weapon Training in a group of weapons, and can use them without penalty. The Universal group includes the Bolt, Las, Launcher, Melta, Plasma, and SP groups. Weapon Skill or Ballistic Skill Tests used with a weapon that a character does not have training for suffer a –20 penalty.
 
 <!-- page 115 -->
 
 #### BASTION OF IRON WILL
 
-Prerequisites: Psy Rating, Strong Minded, Willpower 40 The character’s sheer willpower and psychic focus have become one and the same over years of practice and training, such that their combined use is second nature. The character doubles his Psy Rating on any Opposed Test involving the Psyniscience Skill or Psychic Powers.
+Prerequisites: Psy Rating, Strong Minded, Willpower 40
+
+The character’s sheer willpower and psychic focus have become one and the same over years of practice and training, such that their combined use is second nature. The character doubles his Psy Rating on any Opposed Test involving the Psyniscience Skill or Psychic Powers.
 
 #### BATTLE RAGE
 
-Prerequisites: Frenzy Long experience and indomitable will have allowed the character to master the beast within him, directing its rage while keeping a clear head. The character may Parry while Frenzied.
+Prerequisites: Frenzy
+
+Long experience and indomitable will have allowed the character to master the beast within him, directing its rage while keeping a clear head. The character may Parry while Frenzied.
 
 #### BERSERK CHARGE
 
@@ -3517,27 +3537,39 @@ The character has optimised his use of Techna-Lingua for controlling servitors. 
 
 #### BLADEMASTER
 
-Prerequisites: Weapon Skill 30, Melee Weapon Training The character’s mastery of bladed weapons and martial disciplines has no peer. When attacking with any bladed weapon, including chainswords and power swords, the character may re-roll one missed attack per Round.
+Prerequisites: Weapon Skill 30, Melee Weapon Training
+
+The character’s mastery of bladed weapons and martial disciplines has no peer. When attacking with any bladed weapon, including chainswords and power swords, the character may re-roll one missed attack per Round.
 
 #### BLIND FIGHTING
 
-Prerequisites: Perception 30 Years of practice and development of other senses allows the character to fight in close combat without the benefit of sight. This Talent reduces all penalties for obscured vision by half, permitting the character to fight in fog, smoke, or darkness more effectively.
+Prerequisites: Perception 30
+
+Years of practice and development of other senses allows the character to fight in close combat without the benefit of sight. This Talent reduces all penalties for obscured vision by half, permitting the character to fight in fog, smoke, or darkness more effectively.
 
 #### BOLTER DRILL
 
-Prerequisites: Adeptus Astartes Weapon Training The skill of an Adeptus Astartes with bolters of all types can be honed by training and combat, allowing Space Marines to unleash devastating volleys of disciplined fire that cut down their enemies like the sweep of a scythe. When firing any class of Bolt weapon on Full or Semi-Auto, the Battle-Brother may opt to increase the weapon’s rate of fire by +1 (this bonus applies to any and all bolt weapons wielded by the Space Marine, meaning that if he is firing more than one bolt weapon at a time, the bonus will apply to all such weapons). This Talent only applies to personal weaponry and does not impact vehicle-mounted weapons of any kind.
+Prerequisites: Adeptus Astartes Weapon Training
+
+The skill of an Adeptus Astartes with bolters of all types can be honed by training and combat, allowing Space Marines to unleash devastating volleys of disciplined fire that cut down their enemies like the sweep of a scythe. When firing any class of Bolt weapon on Full or Semi-Auto, the Battle-Brother may opt to increase the weapon’s rate of fire by +1 (this bonus applies to any and all bolt weapons wielded by the Space Marine, meaning that if he is firing more than one bolt weapon at a time, the bonus will apply to all such weapons). This Talent only applies to personal weaponry and does not impact vehicle-mounted weapons of any kind.
 
 #### BULGING BICEPS
 
-Prerequisites: Strength 45 Whereas a weaker man would be sent flying when using heavy weapons, the character’s strong physique allows him to remain standing . The character can fire heavy weapons using Semi-Auto Burst or Full Auto Burst without bracing, and he does not suffer the –30 penalty for failing to brace.
+Prerequisites: Strength 45
+
+Whereas a weaker man would be sent flying when using heavy weapons, the character’s strong physique allows him to remain standing . The character can fire heavy weapons using Semi-Auto Burst or Full Auto Burst without bracing, and he does not suffer the –30 penalty for failing to brace.
 
 #### CALL TO VENGEANCE
 
-Prerequisites: Adeptus Astartes, Fellowship 40 When a Space Marine falls in battle, one of his Battle-Brothers may inspire those who remain to great deeds in revenge for their fallen comrade. When another member of the unit is killed or taken out of action, the Battle-Brother may take a Full Action and spend a Fate Point to call his remaining brothers to revenge the fallen. The character may raise his weapon in defiance and speak an oath of hatred, or recite one of the canticles of vengeance. No matter how it is embodied, his action restores the Battle-Brother and all those in Support Range of him to their starting Cohesion.
+Prerequisites: Adeptus Astartes, Fellowship 40
+
+When a Space Marine falls in battle, one of his Battle-Brothers may inspire those who remain to great deeds in revenge for their fallen comrade. When another member of the unit is killed or taken out of action, the Battle-Brother may take a Full Action and spend a Fate Point to call his remaining brothers to revenge the fallen. The character may raise his weapon in defiance and speak an oath of hatred, or recite one of the canticles of vengeance. No matter how it is embodied, his action restores the Battle-Brother and all those in Support Range of him to their starting Cohesion.
 
 #### CATFALL
 
-Prerequisites: Agility 30 Gymnastic ability and natural balance enables the character to fall great distances without harm. Whenever he falls, the character may take an Agility Test as a Free Action. Success, and each additional Degree of Success, reduces the distance fallen by a number of metres equal to the character’s Agility Bonus for the purposes of determining Damage from the fall.
+Prerequisites: Agility 30
+
+Gymnastic ability and natural balance enables the character to fall great distances without harm. Whenever he falls, the character may take an Agility Test as a Free Action. Success, and each additional Degree of Success, reduces the distance fallen by a number of metres equal to the character’s Agility Bonus for the purposes of determining Damage from the fall.
 
 #### CHEM GELD
 
@@ -3547,19 +3579,27 @@ Either chemical and surgical treatments or sheer will has rendered the character
 
 #### CLEANSE AND PURIFY
 
-Prerequisites: Basic Weapons Training (Flame) Talent or equivalent The character can control the flowering flow of promethium like no other, manipulating flame like an old accomplice. The targets of the character’s flamer attacks take a –20 penalty to their Agility tests to escape its effects, and when used against an enemy with the Horde trait, the number of hits on the Horde is increased by +1d5.
+Prerequisites: Basic Weapons Training (Flame) Talent or equivalent
+
+The character can control the flowering flow of promethium like no other, manipulating flame like an old accomplice. The targets of the character’s flamer attacks take a –20 penalty to their Agility tests to escape its effects, and when used against an enemy with the Horde trait, the number of hits on the Horde is increased by +1d5.
 
 #### COMBAT FORMATION
 
-Prerequisites: Intelligence 40 The character has directed his comrades to prepare for danger, planning out their actions for many contingencies if attacked. Before rolling Initiative, all other members of the group may choose to use the character’s Intelligence Bonus for all Initiative rolls rather than individual Agility Bonuses.
+Prerequisites: Intelligence 40
+
+The character has directed his comrades to prepare for danger, planning out their actions for many contingencies if attacked. Before rolling Initiative, all other members of the group may choose to use the character’s Intelligence Bonus for all Initiative rolls rather than individual Agility Bonuses.
 
 #### COMBAT MASTER
 
-Prerequisites: Weapon Skill 30 The character’s weapon seems to be everywhere at once, keeping many more opponents at bay in close combat than would seem possible. Opponents fighting the character in hand-to-hand combat gain no bonuses for outnumbering him.
+Prerequisites: Weapon Skill 30
+
+The character’s weapon seems to be everywhere at once, keeping many more opponents at bay in close combat than would seem possible. Opponents fighting the character in hand-to-hand combat gain no bonuses for outnumbering him.
 
 #### COMBAT SENSE
 
-Prerequisites: Perception 40 The character has the ability to consciously recognise the proddings of his subconscious as it reacts to his preternaturally sharp senses, giving the character an edge that mere speed cannot match. The character may use his Perception Bonus in place of his Agility Bonus when rolling Initiative.
+Prerequisites: Perception 40
+
+The character has the ability to consciously recognise the proddings of his subconscious as it reacts to his preternaturally sharp senses, giving the character an edge that mere speed cannot match. The character may use his Perception Bonus in place of his Agility Bonus when rolling Initiative.
 
 #### CONCEALED CAVITY
 
@@ -3567,45 +3607,65 @@ The character’s flesh or augmetics conceals a small compartment. This might be
 
 #### COUNTER ATTACK
 
-Prerequisites: Weapon Skill 40 The character’s lightning ripostes are things of deadly beauty, swift and invisible as the wind. After successfully Parrying an opponent’s attack, the character may immediately make an attack against that opponent using the weapon with which he Parried as a Free Action. This attack suffers a –20 penalty.
+Prerequisites: Weapon Skill 40
+
+The character’s lightning ripostes are things of deadly beauty, swift and invisible as the wind. After successfully Parrying an opponent’s attack, the character may immediately make an attack against that opponent using the weapon with which he Parried as a Free Action. This attack suffers a –20 penalty.
 
 #### CRACK SHOT
 
-Prerequisites: Ballistic Skill 40 The character can place his shots where they inflict more harm, at creases, gaps, or joints in armour. When the character’s ranged attack causes Critical Damage, add +2 to the Damage.
+Prerequisites: Ballistic Skill 40
+
+The character can place his shots where they inflict more harm, at creases, gaps, or joints in armour. When the character’s ranged attack causes Critical Damage, add +2 to the Damage.
 
 #### CRIPPLING STRIKE
 
-Prerequisites: Weapon Skill 50 The character can land his blows precisely where they inflict the most harm, cutting into seams or hammering at weak points. When the character’s melee attack causes Critical Damage add +4 Damage.
+Prerequisites: Weapon Skill 50
+
+The character can land his blows precisely where they inflict the most harm, cutting into seams or hammering at weak points. When the character’s melee attack causes Critical Damage add +4 Damage.
 
 #### CRUSHING BLOW
 
-Prerequisites: Strength 40 The character has the ability to focus his entire body into close combat attacks. The character adds +2 to damage inflicted in melee.
+Prerequisites: Strength 40
+
+The character has the ability to focus his entire body into close combat attacks. The character adds +2 to damage inflicted in melee.
 
 #### DEADEYE SHOT
 
-Prerequisites: Ballistic Skill 30 The character’s rock-steady hand and hawk-like eyesight make him a dreaded marksman. No target, however precise, can escape his crosshairs. When making a called shot, the character suffers a –10 penalty instead of –20.
+Prerequisites: Ballistic Skill 30
+
+The character’s rock-steady hand and hawk-like eyesight make him a dreaded marksman. No target, however precise, can escape his crosshairs. When making a called shot, the character suffers a –10 penalty instead of –20.
 
 #### DEATH FROM ABOVE
 
-Prerequisites: Adeptus Astartes, Pilot (Personal) A Space Marine descending into battle on trails of fire is a true angel of death come to bring ruin and ending on all who stand in his way. When the Battle-Brother makes a Charge Action using a jump pack, his melee attack deals an extra d10 Damage for every two Degrees of Success, to a maximum bonus of 2d10.
+Prerequisites: Adeptus Astartes, Pilot (Personal)
+
+A Space Marine descending into battle on trails of fire is a true angel of death come to bring ruin and ending on all who stand in his way. When the Battle-Brother makes a Charge Action using a jump pack, his melee attack deals an extra d10 Damage for every two Degrees of Success, to a maximum bonus of 2d10.
 
 #### DEATHWATCH TRAINING
 
-Prerequisites: Adeptus Astartes, member of the Deathwatch All Deathwatch Space Marines automatically confirm any Righteous Fury results (see page 245) against alien enemies without needing to re-roll the Ballistic Skill Test or Weapon Skill Test.
+Prerequisites: Adeptus Astartes, member of the Deathwatch
+
+All Deathwatch Space Marines automatically confirm any Righteous Fury results (see page 245) against alien enemies without needing to re-roll the Ballistic Skill Test or Weapon Skill Test.
 
 #### DEFLECT SHOT
 
-Prerequisites: Agility 50 The character’s weapons move with such speed that they can deflect thrown weapons and shots fired from primitive weapons. The character may spend a Reaction to Parry an incoming ranged attack from a primitive or thrown weapon.
+Prerequisites: Agility 50
+
+The character’s weapons move with such speed that they can deflect thrown weapons and shots fired from primitive weapons. The character may spend a Reaction to Parry an incoming ranged attack from a primitive or thrown weapon.
 
 <!-- page 117 -->
 
 #### DIE HARD
 
-Prerequisites: Willpower 40 Through either willpower or sheer stubbornness, the character refuses to cross into shadow. When the character suffers from blood loss, he may roll twice to avoid death.
+Prerequisites: Willpower 40
+
+Through either willpower or sheer stubbornness, the character refuses to cross into shadow. When the character suffers from blood loss, he may roll twice to avoid death.
 
 #### DISARM
 
-Prerequisites: Agility 30 The character can wrest weapons from his opponent’s hands through practised technique or brute force. If in close combat, the character may use a Full Action to disarm his foe by making an Opposed Weapon Skill Test. If the character wins the Test, the enemy drops his weapon at his feet. Should the character obtain three or more Degrees of Success, he may take the enemy’s weapon from him.
+Prerequisites: Agility 30
+
+The character can wrest weapons from his opponent’s hands through practised technique or brute force. If in close combat, the character may use a Full Action to disarm his foe by making an Opposed Weapon Skill Test. If the character wins the Test, the enemy drops his weapon at his feet. Should the character obtain three or more Degrees of Success, he may take the enemy’s weapon from him.
 
 #### DISTURBING VOICE
 
@@ -3617,27 +3677,39 @@ The character has experience of fighting in paired teams that work together to t
 
 #### DUAL SHOT
 
-Prerequisites: Agility 40, Two-Weapon Wielder The character’s skill with guns is such that he can target two shots on exactly the same point. When armed with two pistols, the character may fire both simultaneously as a Full Action. A single Ballistic Skill Test is made, and if successful, the character hits his target with both shots. As the character is firing both guns as a single attack, he may take an Aim Action before firing to get a +10 or +20 bonus to the BS Test, and a red-dot laser sight mounted on any one of the weapons provides its +10 bonus. The character does not suffer from the normal –20 Ballistic Skill penalty for wielding two weapons. If the attack hits, the target’s armour gets applied as normal to both hits individually, but Toughness only counts once against the combined damage rolls of both hits. A single successful Dodge Test from the target avoids both shots.
+Prerequisites: Agility 40, Two-Weapon Wielder
+
+The character’s skill with guns is such that he can target two shots on exactly the same point. When armed with two pistols, the character may fire both simultaneously as a Full Action. A single Ballistic Skill Test is made, and if successful, the character hits his target with both shots. As the character is firing both guns as a single attack, he may take an Aim Action before firing to get a +10 or +20 bonus to the BS Test, and a red-dot laser sight mounted on any one of the weapons provides its +10 bonus. The character does not suffer from the normal –20 Ballistic Skill penalty for wielding two weapons. If the attack hits, the target’s armour gets applied as normal to both hits individually, but Toughness only counts once against the combined damage rolls of both hits. A single successful Dodge Test from the target avoids both shots.
 
 #### DUAL STRIKE
 
-Prerequisites: Agility 40, Two-Weapon Wielder The character’s skill with melee weapons can place two blows together to maximise Damage. When armed with two melee weapons, the character may attack with both simultaneously as a Full Action. Make a single Weapon Skill Test. If the test is successful, the character hits the target with both weapons. As the character is swinging both weapons as a single attack, he may take an Aim Action before attacking to get a +10 or +20 bonus to the WS Test. The character does not suffer from the normal –20 WS penalty for wielding two weapons. If the attack hits, the target’s armour gets applied as normal to both hits individually, but Toughness only counts once against the combined Damage rolls of both hits. A single successful Dodge or Parry Test from the target avoids both blows.
+Prerequisites: Agility 40, Two-Weapon Wielder
+
+The character’s skill with melee weapons can place two blows together to maximise Damage. When armed with two melee weapons, the character may attack with both simultaneously as a Full Action. Make a single Weapon Skill Test. If the test is successful, the character hits the target with both weapons. As the character is swinging both weapons as a single attack, he may take an Aim Action before attacking to get a +10 or +20 bonus to the WS Test. The character does not suffer from the normal –20 WS penalty for wielding two weapons. If the attack hits, the target’s armour gets applied as normal to both hits individually, but Toughness only counts once against the combined Damage rolls of both hits. A single successful Dodge or Parry Test from the target avoids both blows.
 
 #### DUTY UNTO DEATH
 
-Prerequisites: Willpower 45 The character’s will or faith can sustain him when his flesh fails. He ignores the effects of injury, Fatigue, and Stunning during combat. This Talent does not prevent the Damage, but allows the character to temporarily ignore its effects for the duration of the combat. Death still affects him normally.
+Prerequisites: Willpower 45
+
+The character’s will or faith can sustain him when his flesh fails. He ignores the effects of injury, Fatigue, and Stunning during combat. This Talent does not prevent the Damage, but allows the character to temporarily ignore its effects for the duration of the combat. Death still affects him normally.
 
 #### ELECTRICAL SUCCOUR
 
-Prerequisites: Techmarine or Mechanicus Implants The character can channel the sacred flow of energy from his Potentia Coil or other energy source to replenish his flesh. Whilst in contact with a functioning, powered machine or fully charged battery or power cell, the character may make an Ordinary (+10) Toughness Test. Success removes one level of Fatigue plus one additional level of Fatigue for each additional Degree of Success. This takes one minute of meditation and ritual incantation.
+Prerequisites: Techmarine or Mechanicus Implants
+
+The character can channel the sacred flow of energy from his Potentia Coil or other energy source to replenish his flesh. Whilst in contact with a functioning, powered machine or fully charged battery or power cell, the character may make an Ordinary (+10) Toughness Test. Success removes one level of Fatigue plus one additional level of Fatigue for each additional Degree of Success. This takes one minute of meditation and ritual incantation.
 
 #### ELECTRO GRAFT USE
 
-Prerequisites: Techmarine or Mechanicus Implants The character may use his Electro Graft to access data ports and commune with machine spirits. This grants a +10 bonus to Common Lore, Inquiry, or Tech-Use Tests whilst connected to a data port.
+Prerequisites: Techmarine or Mechanicus Implants
+
+The character may use his Electro Graft to access data ports and commune with machine spirits. This grants a +10 bonus to Common Lore, Inquiry, or Tech-Use Tests whilst connected to a data port.
 
 #### ENEMY
 
-Talent Groups: Adeptus Arbites, Adeptus Astra Telepathica, Adeptus Astartes, Adeptus Mechanicus, Adepta Sororitas, Adeptus Titanicus, Administratum, Astropaths, Chartist Captains, Ecclesiarchy, Imperial Guard, Imperial Navy, Inquisition, Navigators, Officio Assassinorum, PDF, Planetary Governors, Rogue Trader, Schola Progenium, Scholastica Psykana The opposite of Good Reputation, the character is particularly despised by a specific social group or organisation. The character suffers an additional –10 penalty to Fellowship Tests when dealing with this group. This Talent is cumulative with the Rival talent, for a total –20 penalty.
+Talent Groups: Adeptus Arbites, Adeptus Astra Telepathica, Adeptus Astartes, Adeptus Mechanicus, Adepta Sororitas, Adeptus Titanicus, Administratum, Astropaths, Chartist Captains, Ecclesiarchy, Imperial Guard, Imperial Navy, Inquisition, Navigators, Officio Assassinorum, PDF, Planetary Governors, Rogue Trader, Schola Progenium, Scholastica Psykana
+
+The opposite of Good Reputation, the character is particularly despised by a specific social group or organisation. The character suffers an additional –10 penalty to Fellowship Tests when dealing with this group. This Talent is cumulative with the Rival talent, for a total –20 penalty.
 
 <!-- page 118 -->
 
@@ -3661,29 +3733,41 @@ The GM and player may agree to award This talent when appropriate to the adventu
 
 #### ENERGY CACHE
 
-Prerequisites: Techmarine or Mechanicus Implants The character has learned to focus the power stored within his Potentia Coil with greater efficiency. The character no longer gains Fatigue from using Luminen Charge, Luminen Shock, and Luminen Blast.
+Prerequisites: Techmarine or Mechanicus Implants
+
+The character has learned to focus the power stored within his Potentia Coil with greater efficiency. The character no longer gains Fatigue from using Luminen Charge, Luminen Shock, and Luminen Blast.
 
 #### ENHANCED BIONIC FRAME
 
-Prerequisites: Machinator Array The character’s already impressive bionic body structure is steadied by a gyro-array guided by a targeting system linked to the machine-spirit. The character gains the Auto-stabilised Trait (see page 130).
+Prerequisites: Machinator Array
+
+The character’s already impressive bionic body structure is steadied by a gyro-array guided by a targeting system linked to the machine-spirit. The character gains the Auto-stabilised Trait (see page 130).
 
 #### EXOTIC WEAPON TRAINING
 
-Talent Groups: Each exotic weapon The character is trained to use a particularly obscure type of weapon, allowing him to use armaments few others have ever seen. Weapons requiring this unique Talent are noted in their armoury descriptions. Weapon Skill or Ballistic Skill Tests used with a weapon that a character does not have training for suffer a –20 penalty.
+Talent Groups: Each exotic weapon
+
+The character is trained to use a particularly obscure type of weapon, allowing him to use armaments few others have ever seen. Weapons requiring this unique Talent are noted in their armoury descriptions. Weapon Skill or Ballistic Skill Tests used with a weapon that a character does not have training for suffer a –20 penalty.
 
 #### EYE OF VENGEANCE
 
-Prerequisites: Astartes Weapons Training, Ballistic Skill 50 The Battle-Brother can focus his intent on where it is likely to do most Damage to his enemy and then strike the target down with a single shot. The Battle-Brother may declare that he is using this Talent before he makes a single ranged attack. If the attack hits, it ignores an additional point of armour per Degree of Success. If a 10 is rolled for Damage, it automatically triggers Righteous Fury without the need for another Ballistic Skill Test (see Righteous Fury on page 245 in Chapter VIII: Combat). This Talent may not be used in conjunction with Blast weapons, Semi or Full-Auto Bursts, or Flame weapons. It may, however, be used in conjunction with accurate weapons and in conjunction with making Called Shots and taking Aim Actions.
+Prerequisites: Astartes Weapons Training, Ballistic Skill 50
+
+The Battle-Brother can focus his intent on where it is likely to do most Damage to his enemy and then strike the target down with a single shot. The Battle-Brother may declare that he is using this Talent before he makes a single ranged attack. If the attack hits, it ignores an additional point of armour per Degree of Success. If a 10 is rolled for Damage, it automatically triggers Righteous Fury without the need for another Ballistic Skill Test (see Righteous Fury on page 245 in Chapter VIII: Combat). This Talent may not be used in conjunction with Blast weapons, Semi or Full-Auto Bursts, or Flame weapons. It may, however, be used in conjunction with accurate weapons and in conjunction with making Called Shots and taking Aim Actions.
 
 <!-- page 119 -->
 
 #### EXEMPLAR OF HONOUR
 
-Prerequisites: Adeptus Astartes The Battle-Brother exemplifies all that is finest in an Adeptus Astartes to the extent that his presence can rally his brothers and inspire them to fight together against overwhelming odds. The Battle-Brother may spend a Fate Point as a Free Action to regain Cohesion equal to his Fellowship Bonus. He may do this once per Round.
+Prerequisites: Adeptus Astartes
+
+The Battle-Brother exemplifies all that is finest in an Adeptus Astartes to the extent that his presence can rally his brothers and inspire them to fight together against overwhelming odds. The Battle-Brother may spend a Fate Point as a Free Action to regain Cohesion equal to his Fellowship Bonus. He may do this once per Round.
 
 #### FAVOURED BY THE WARP
 
-Prerequisite: Willpower 35 Whenever a Psychic Power results in Psychic Phenomena, the character may roll twice on that table and take the more favourable result.
+Prerequisite: Willpower 35
+
+Whenever a Psychic Power results in Psychic Phenomena, the character may roll twice on that table and take the more favourable result.
 
 #### FEARLESS
 
@@ -3691,23 +3775,33 @@ Through hard experience with horrifying situations, fear no longer commands the 
 
 #### FEEDBACK SCREECH
 
-Prerequisites: Techmarine or Mechanicus Implants The character can scramble his vox synthesizers, causing a hideous blast of noise that shocks and distracts others. All unprotected creatures within a 30-meter radius who have the ability to hear must make a Willpower Test or lose a Half Action on their next turn as they involuntarily react to the cacophonous shriek.
+Prerequisites: Techmarine or Mechanicus Implants
+
+The character can scramble his vox synthesizers, causing a hideous blast of noise that shocks and distracts others. All unprotected creatures within a 30-meter radius who have the ability to hear must make a Willpower Test or lose a Half Action on their next turn as they involuntarily react to the cacophonous shriek.
 
 #### FERRIC LURE
 
-Prerequisites: Techmarine or Mechanicus Implants The character can cause an unsecured metal object within his field of vision to fly into his hand. The object may weigh up to 1 kilogram per point of the character’s Willpower Bonus, and must lie within 20 metres. Using this Talent requires a Full Action and a successful a Willpower Test.
+Prerequisites: Techmarine or Mechanicus Implants
+
+The character can cause an unsecured metal object within his field of vision to fly into his hand. The object may weigh up to 1 kilogram per point of the character’s Willpower Bonus, and must lie within 20 metres. Using this Talent requires a Full Action and a successful a Willpower Test.
 
 #### FERRIC SUMMONS
 
-Prerequisites: Techmarine or Mechanicus Implants, Ferric Lure The character can call an unsecured metal object to his hand as with Ferric Lure. The character may summon objects of up to 2 kilograms per point of Willpower Bonus, and the object may be up to 40 metres distant. The character must spend a Full Action and succeed on a Willpower Test to enact this rite.
+Prerequisites: Techmarine or Mechanicus Implants, Ferric Lure
+
+The character can call an unsecured metal object to his hand as with Ferric Lure. The character may summon objects of up to 2 kilograms per point of Willpower Bonus, and the object may be up to 40 metres distant. The character must spend a Full Action and succeed on a Willpower Test to enact this rite.
 
 #### FLAME WEAPON TRAINING
 
-Talent Groups: Universal The sight of flaming streams of promethium brings joy to the Explorer’s heart and dread to his foes. He has mastered the art of a wide variety of flamer weapons. The Universal Talent group encompasses all non-Exotic weapons with the Flame special quality.
+Talent Groups: Universal
+
+The sight of flaming streams of promethium brings joy to the Explorer’s heart and dread to his foes. He has mastered the art of a wide variety of flamer weapons. The Universal Talent group encompasses all non-Exotic weapons with the Flame special quality.
 
 #### FLESH RENDER
 
-Prerequisites: Adeptus Astartes The Battle-Brother has a taste for the massive damage that can be inflicted with chain weapons and other melee weapons that rip apart the flesh of their enemies. When inflicting Damage with a melee weapon that has the Tearing quality, the character rolls a single additional die for Damage and picks the highest roll. For weapons that inflict several dice worth of Damage, only a single additional die is rolled.
+Prerequisites: Adeptus Astartes
+
+The Battle-Brother has a taste for the massive damage that can be inflicted with chain weapons and other melee weapons that rip apart the flesh of their enemies. When inflicting Damage with a melee weapon that has the Tearing quality, the character rolls a single additional die for Damage and picks the highest roll. For weapons that inflict several dice worth of Damage, only a single additional die is rolled.
 
 #### EXAMPLE
 
@@ -3715,7 +3809,9 @@ Averrus, a Deathwatch Assault Marine, attacks a Tyranid Hormagaunt with his chai
 
 #### FORESIGHT
 
-Prerequisites: Intelligence 30 Logic and analysis do for the character what Tarot and the bones claim to do for the superstitious masses. By careful consideration of all the possible consequences, and examination of all evidence and information, the character can identify the best path for success. By spending 10 minutes studying or analysing a problem, the character gains a +10 bonus to his next Intelligence Test.
+Prerequisites: Intelligence 30
+
+Logic and analysis do for the character what Tarot and the bones claim to do for the superstitious masses. By careful consideration of all the possible consequences, and examination of all evidence and information, the character can identify the best path for success. By spending 10 minutes studying or analysing a problem, the character gains a +10 bonus to his next Intelligence Test.
 
 <!-- page 120 -->
 
@@ -3725,49 +3821,73 @@ The character’s temper and passion boil just below the surface of his psyche, 
 
 #### FURIOUS ASSAULT
 
-Prerequisites: Weapon Skill 35 The character’s speed and martial prowess allow him to land several blows where lesser combatants land one. If the character successfully hits his target using the All Out Attack Action, he may spend his Reaction to make an additional attack using the same bonuses or penalties as the original attack.
+Prerequisites: Weapon Skill 35
+
+The character’s speed and martial prowess allow him to land several blows where lesser combatants land one. If the character successfully hits his target using the All Out Attack Action, he may spend his Reaction to make an additional attack using the same bonuses or penalties as the original attack.
 
 #### GOOD REPUTATION
 
-Prerequisites: Fellowship 50, Peer (of that group) Talent Groups: Adeptus Arbites, Adeptus Astra Telepathica, Adeptus Astartes, Adeptus Mechanicus, Adepta Sororitas, Adeptus Titanicus, Administratum, Astropaths, Chartist Captains, Ecclesiarchy, Imperial Guard, Imperial Navy, Inquisition, Navigators, Officio Assassinorum, PDF, Planetary Governors, Rogue Trader, Schola Progenium, Scholastica Psykana The character is well respected within a social group or organisation. The character gains an additional +10 bonus to Fellowship Tests when dealing with this group. This Talent is cumulative with Peer, for a total of a +20 bonus. This bonus also applies to Influence Tests when dealing with this particular group. The GM and player may agree to award this Talent when appropriate to the adventure or campaign.
+Prerequisites: Fellowship 50, Peer (of that group)
+
+Talent Groups: Adeptus Arbites, Adeptus Astra Telepathica, Adeptus Astartes, Adeptus Mechanicus, Adepta Sororitas, Adeptus Titanicus, Administratum, Astropaths, Chartist Captains, Ecclesiarchy, Imperial Guard, Imperial Navy, Inquisition, Navigators, Officio Assassinorum, PDF, Planetary Governors, Rogue Trader, Schola Progenium, Scholastica Psykana
+
+The character is well respected within a social group or organisation. The character gains an additional +10 bonus to Fellowship Tests when dealing with this group. This Talent is cumulative with Peer, for a total of a +20 bonus. This bonus also applies to Influence Tests when dealing with this particular group. The GM and player may agree to award this Talent when appropriate to the adventure or campaign.
 
 #### GUN BLESSING
 
-Prerequisites: Techmarine Utilising his sacred ability to subtly affect ferrous materials, the character may un-jam a number of weapons equal to his Intelligence Bonus, so long as they are within a 10-meter radius. A successful Intelligence Test indicates the character has appeased the spirits of the weapons. This blessing requires a Full Action.
+Prerequisites: Techmarine
+
+Utilising his sacred ability to subtly affect ferrous materials, the character may un-jam a number of weapons equal to his Intelligence Bonus, so long as they are within a 10-meter radius. A successful Intelligence Test indicates the character has appeased the spirits of the weapons. This blessing requires a Full Action.
 
 #### GUNSLINGER
 
-Prerequisites: Ballistic Skill 40, Two-Weapon Wielder The character has trained with pistols for so long that they are like extensions of his own body, barely requiring conscious thought to aim and fire. When armed with two pistols, the character reduces the penalty for Two-Weapon Fighting by –10. If the character also possesses the Ambidextrous Talent, the penalty is reduced to 0.
+Prerequisites: Ballistic Skill 40, Two-Weapon Wielder
+
+The character has trained with pistols for so long that they are like extensions of his own body, barely requiring conscious thought to aim and fire. When armed with two pistols, the character reduces the penalty for Two-Weapon Fighting by –10. If the character also possesses the Ambidextrous Talent, the penalty is reduced to 0.
 
 #### HAMMER BLOW
 
-Prerequisites: Adeptus Astartes The Battle-Brother strikes a single blow with such focus and force that it breaks armour and pulps flesh as it strikes. When the Battle-Brother makes an All Out Attack manoeuvre to make a single melee attack, he may add half his Strength Bonus to the weapon’s Armour Penetration. The attack also counts as having the Shocking quality to represent the concussive force of the blow’s impact.
+Prerequisites: Adeptus Astartes
+
+The Battle-Brother strikes a single blow with such focus and force that it breaks armour and pulps flesh as it strikes. When the Battle-Brother makes an All Out Attack manoeuvre to make a single melee attack, he may add half his Strength Bonus to the weapon’s Armour Penetration. The attack also counts as having the Shocking quality to represent the concussive force of the blow’s impact.
 
 #### HARD TARGET
 
-Prerequisites: Agility 40 Light on his feet, the character dodges and weaves as he moves, skills learned from long years in the line of fire. When the character performs a Charge or Run Action, opponents suffer a –20 penalty to Ballistic Skill Tests made to hit the character with a ranged weapon. This penalty continues until the start of the character’s next turn.
+Prerequisites: Agility 40
+
+Light on his feet, the character dodges and weaves as he moves, skills learned from long years in the line of fire. When the character performs a Charge or Run Action, opponents suffer a –20 penalty to Ballistic Skill Tests made to hit the character with a ranged weapon. This penalty continues until the start of the character’s next turn.
 
 #### HARDY
 
-Prerequisites: Toughness 40 The character’s constitution rebounds quickly from shock or injury. When undergoing medical treatment or healing from injures, the character recovers Damage as if Lightly Damaged.
+Prerequisites: Toughness 40
+
+The character’s constitution rebounds quickly from shock or injury. When undergoing medical treatment or healing from injures, the character recovers Damage as if Lightly Damaged.
 
 #### HATRED
 
-Talent Groups: Chaos Space Marines, Daemons, Mutants, Psykers, Xenos (specific), other A group, organisation, or race has wronged the character in the past, fuelling this animosity. When fighting opponents of that group in close combat, the character gains a +10 bonus to all Weapon Skill Tests made against them.
+Talent Groups: Chaos Space Marines, Daemons, Mutants, Psykers, Xenos (specific), other
+
+A group, organisation, or race has wronged the character in the past, fuelling this animosity. When fighting opponents of that group in close combat, the character gains a +10 bonus to all Weapon Skill Tests made against them.
 
 #### HEAVY WEAPON TRAINING
 
-Talent Groups: Bolt, Las, Launcher, Melta, Plasma, Primitive, and SP The character can employ some of the most devastating weapons of the battlefield. The character can use weapons of the groups for which he has selected this Talent, choosing one new group each time the character obtains it. When a character attempts to use a weapon he does not have the correct Weapon Training Talent for, he suffers a –20 penalty to any relevant Weapon Skill or Ballistic Skill Test.
+Talent Groups: Bolt, Las, Launcher, Melta, Plasma, Primitive, and SP
+
+The character can employ some of the most devastating weapons of the battlefield. The character can use weapons of the groups for which he has selected this Talent, choosing one new group each time the character obtains it. When a character attempts to use a weapon he does not have the correct Weapon Training Talent for, he suffers a –20 penalty to any relevant Weapon Skill or Ballistic Skill Test.
 
 <!-- page 121 -->
 
 #### HEIGHTENED SENSES
 
-Talent Groups: Sight, Sound, Smell, Taste, Touch Either genetics or augmetics have made one of the character’s senses are superior to others. When the character gains this Talent, select one of the five senses. The character gains a +10 bonus to any tests specifically involving this sense. Thus, Heightened Senses (Sight) would apply to an Awareness Test to see a distant flock of shale crows, but not to a Ballistic Skill Test or a Weapon Skill Test simply because the character is using his eyes.
+Talent Groups: Sight, Sound, Smell, Taste, Touch
+
+Either genetics or augmetics have made one of the character’s senses are superior to others. When the character gains this Talent, select one of the five senses. The character gains a +10 bonus to any tests specifically involving this sense. Thus, Heightened Senses (Sight) would apply to an Awareness Test to see a distant flock of shale crows, but not to a Ballistic Skill Test or a Weapon Skill Test simply because the character is using his eyes.
 
 #### HIP SHOOTING
 
-Prerequisites: Ballistic Skill 40, Agility 40 The character’s prowess with ranged weapons is such that he can still fire accurately without his eye behind the weapon’s sights. As a Full Action, the character may both move up to his Full Move rate and make a single attack with a ranged weapon. This attack can only be a single shot—no automatic fire.
+Prerequisites: Ballistic Skill 40, Agility 40
+
+The character’s prowess with ranged weapons is such that he can still fire accurately without his eye behind the weapon’s sights. As a Full Action, the character may both move up to his Full Move rate and make a single attack with a ranged weapon. This attack can only be a single shot—no automatic fire.
 
 #### HUNTER OF ALIENS
 
@@ -3775,57 +3895,83 @@ Aliens are a foul and constant threat to the Imperium, and the character has tak
 
 #### IMPROVED WARP SENSE
 
-Prerequisites: Warp Sense The character can now see the warp and physical universe side by side, no longer taking any concentration on his part. After gaining this Talent, the character may use the Psyniscience Skill as a Free Action.
+Prerequisites: Warp Sense
+
+The character can now see the warp and physical universe side by side, no longer taking any concentration on his part. After gaining this Talent, the character may use the Psyniscience Skill as a Free Action.
 
 #### INFUSED KNOWLEDGE
 
-Prerequisites: Intelligence 40 The character has been infused with a great wealth of lore and knowledge, either through punishing noetic techniques or by arcane methods kept secret by the guardians of technology and knowledge. The character treats all Common and Scholastic Lore Skills as Basic Skills. This Talent also provides a +10 bonus to any tests involving Common or Scholastic Lore for which the character already possesses the Skill.
+Prerequisites: Intelligence 40
+
+The character has been infused with a great wealth of lore and knowledge, either through punishing noetic techniques or by arcane methods kept secret by the guardians of technology and knowledge. The character treats all Common and Scholastic Lore Skills as Basic Skills. This Talent also provides a +10 bonus to any tests involving Common or Scholastic Lore for which the character already possesses the Skill.
 
 #### INDEPENDENT TARGETING
 
-Prerequisites: Ballistic Skill 40 The character has developed his peripheral vision and situational awareness to a point where he can fire in two directions within a split second. When firing two weapons as part of a single Action, the targets need not be fewer than 10 metres apart.
+Prerequisites: Ballistic Skill 40
+
+The character has developed his peripheral vision and situational awareness to a point where he can fire in two directions within a split second. When firing two weapons as part of a single Action, the targets need not be fewer than 10 metres apart.
 
 #### INTO THE JAWS OF HELL
 
-Prerequisites: Iron Discipline The character inspires loyalty and devotion in his followers such that they would follow him into the warp vortices of the Maw or on a boarding action against xenos corsairs. In personal combat, while visible to the character, the followers are immune to Fear and Pinning.
+Prerequisites: Iron Discipline
+
+The character inspires loyalty and devotion in his followers such that they would follow him into the warp vortices of the Maw or on a boarding action against xenos corsairs. In personal combat, while visible to the character, the followers are immune to Fear and Pinning.
 
 #### INSPIRE WRATH
 
-Prerequisites: Fellowship 30 The character knows just the turn of phrase that incites individuals or groups to rage against others. The character’s rhetoric grants him +20 to Interaction Tests when inspiring hatred or anger, and this Talent doubles the number of individuals affected. This Talent can be combined with Master Orator to further increase the number of listeners affected.
+Prerequisites: Fellowship 30
+
+The character knows just the turn of phrase that incites individuals or groups to rage against others. The character’s rhetoric grants him +20 to Interaction Tests when inspiring hatred or anger, and this Talent doubles the number of individuals affected. This Talent can be combined with Master Orator to further increase the number of listeners affected.
 
 #### IRON DISCIPLINE
 
-Prerequisites: Willpower 30, Command Iron sharpens iron. The character does not coddle his subordinates nor motivate them through kindness. The character’s stalwart example and stern leadership exhorts them with steel instead of spoils. If the character is visible to his followers, either in person or via vox- or pict-caster, they may re-roll failed Willpower Tests made to resist Fear and Pinning. Iron Discipline can affect a number of targets equal to the character’s Willpower Bonus, who must be under the character’s command. Player characters can benefit from Iron Discipline if the character with this Talent is the official group leader.
+Prerequisites: Willpower 30, Command
+
+Iron sharpens iron. The character does not coddle his subordinates nor motivate them through kindness. The character’s stalwart example and stern leadership exhorts them with steel instead of spoils. If the character is visible to his followers, either in person or via vox- or pict-caster, they may re-roll failed Willpower Tests made to resist Fear and Pinning. Iron Discipline can affect a number of targets equal to the character’s Willpower Bonus, who must be under the character’s command. Player characters can benefit from Iron Discipline if the character with this Talent is the official group leader.
 
 <!-- page 122 -->
 
 #### IRON JAW
 
-Prerequisites: Toughness 40 The character has taken blows from Orks and given back as good as he got. The character can bounce back from most strikes without ill effects. If ever Stunned, a successful Toughness Test allows the character to ignore the effects.
+Prerequisites: Toughness 40
+
+The character has taken blows from Orks and given back as good as he got. The character can bounce back from most strikes without ill effects. If ever Stunned, a successful Toughness Test allows the character to ignore the effects.
 
 #### JADED
 
-Prerequisites: Willpower 30 The character’s wide travels have shown him both wonders and horrors beyond the ken of most. The galaxy has thrown its worst at the character, and he has yet to flinch. Mundane events, from death’s horrific visage to xenos abominations, do not cause Insanity Points, nor Fear Tests. Terrors of the warp still affects the character normally.
+Prerequisites: Willpower 30
+
+The character’s wide travels have shown him both wonders and horrors beyond the ken of most. The galaxy has thrown its worst at the character, and he has yet to flinch. Mundane events, from death’s horrific visage to xenos abominations, do not cause Insanity Points, nor Fear Tests. Terrors of the warp still affects the character normally.
 
 #### KILLING STRIKE
 
-Prerequisites: Adeptus Astartes Space Marines are amongst the deadliest warriors in the galaxy, and they have learned how best to place their blows for maximum effect. When taking the All-Out Attack action, a Space Marine may spend a Fate Point (before rolling the dice) to make his melee attacks for that round impossible to parry or dodge.
+Prerequisites: Adeptus Astartes
+
+Space Marines are amongst the deadliest warriors in the galaxy, and they have learned how best to place their blows for maximum effect. When taking the All-Out Attack action, a Space Marine may spend a Fate Point (before rolling the dice) to make his melee attacks for that round impossible to parry or dodge.
 
 #### LEAP UP
 
-Prerequisites: Agility 30 A combination of athletic ability and speed allow the character to spring to his feet in virtually any circumstance. The character may stand up as a Free Action.
+Prerequisites: Agility 30
+
+A combination of athletic ability and speed allow the character to spring to his feet in virtually any circumstance. The character may stand up as a Free Action.
 
 #### LAST MAN STANDING
 
-Prerequisites: Nerves of Steel The character has developed a sixth sense about hails of gunfire, allowing him to sense gaps and pauses in the lethal rain. The character is immune to Pinning by pistols and Basic Weapons, and he adds +1 AP to the value of any cover protecting him from ranged attacks.
+Prerequisites: Nerves of Steel
+
+The character has developed a sixth sense about hails of gunfire, allowing him to sense gaps and pauses in the lethal rain. The character is immune to Pinning by pistols and Basic Weapons, and he adds +1 AP to the value of any cover protecting him from ranged attacks.
 
 #### LIGHT SLEEPER
 
-Prerequisites: Perception 30 The slightest change in conditions or disturbance brings the character from sleep to full awareness, remaining alert even in slumber. The character is always assumed to be awake, even when asleep, for the purposes of Awareness Tests or surprise. Unfortunately, the character’s sleep is not deep and can be frequently interrupted, resulting in a less-than-cheery disposition when awake.
+Prerequisites: Perception 30
+
+The slightest change in conditions or disturbance brings the character from sleep to full awareness, remaining alert even in slumber. The character is always assumed to be awake, even when asleep, for the purposes of Awareness Tests or surprise. Unfortunately, the character’s sleep is not deep and can be frequently interrupted, resulting in a less-than-cheery disposition when awake.
 
 #### LIGHTNING ATTACK
 
-Prerequisites: Swift Attack The character’s speed with weapons is legendary, allowing him to launch flurries of attacks in melee. As a Full Action, the character may make three melee attacks on his turn. The effects of this Talent replace those of Swift Attack rather than adding to them. The use of Lightning Attack may not be combined with Dual Strike. If the character has the Two-Weapon Wielder Talent and is wielding two melee weapons, the character gains the advantage of Lightning Attack with only one of the weapons, and a single attack with the other. If the character has the Two-Weapon Wielder Talent and is wielding a melee weapon in one hand and a gun in the other, they gain the advantage of Lightning Attack with the melee weapon and a single attack with the gun.
+Prerequisites: Swift Attack
+
+The character’s speed with weapons is legendary, allowing him to launch flurries of attacks in melee. As a Full Action, the character may make three melee attacks on his turn. The effects of this Talent replace those of Swift Attack rather than adding to them. The use of Lightning Attack may not be combined with Dual Strike. If the character has the Two-Weapon Wielder Talent and is wielding two melee weapons, the character gains the advantage of Lightning Attack with only one of the weapons, and a single attack with the other. If the character has the Two-Weapon Wielder Talent and is wielding a melee weapon in one hand and a gun in the other, they gain the advantage of Lightning Attack with the melee weapon and a single attack with the gun.
 
 #### LIGHTNING REFLEXES
 
@@ -3833,7 +3979,9 @@ The character always expects trouble, even in the most innocuous situations, all
 
 #### LITANY OF HATE
 
-Prerequisites: Hatred (any) The character’s belief in the righteousness of his hatred is so ingrained in his being that he can inspire the same hate in others. As a Full Action, make a Charm Test to extend the effects of the character’s Hatred Talent to nearby allies. Success on the test confers a +10 bonus to WS when fighting hated foes to one ally per point of the character’s Fellowship Bonus. The effects last for the duration of the encounter.
+Prerequisites: Hatred (any)
+
+The character’s belief in the righteousness of his hatred is so ingrained in his being that he can inspire the same hate in others. As a Full Action, make a Charm Test to extend the effects of the character’s Hatred Talent to nearby allies. Success on the test confers a +10 bonus to WS when fighting hated foes to one ally per point of the character’s Fellowship Bonus. The effects last for the duration of the encounter.
 
 #### LOGIS IMPLANT
 
@@ -3841,39 +3989,55 @@ The character’s logis processors work with preternatural speed, filtering sens
 
 #### LUMINEN BLAST
 
-Prerequisites: Techmarine or Mechanicus Implants The Omnissiah has blessed the character with augmetic conduits that parallel the bones of his arms. By reciting the proper litany, the character can channel the energy stored in his Potentia Coil down these channels and direct it at enemies. Success on a Ballistic Skill Test allows the character to direct this energy against a single target within 10 metres. The target takes 1d10 plus the character’s Willpower Bonus of Energy Damage with the Shocking Quality. The character must pass a Toughness Test when he uses this ability or gain a level of Fatigue. Talent Use: Half Action Attack
+Prerequisites: Techmarine or Mechanicus Implants
+
+The Omnissiah has blessed the character with augmetic conduits that parallel the bones of his arms. By reciting the proper litany, the character can channel the energy stored in his Potentia Coil down these channels and direct it at enemies. Success on a Ballistic Skill Test allows the character to direct this energy against a single target within 10 metres. The target takes 1d10 plus the character’s Willpower Bonus of Energy Damage with the Shocking Quality. The character must pass a Toughness Test when he uses this ability or gain a level of Fatigue. Talent Use: Half Action Attack
 
 <!-- page 123 -->
 
 #### LUMINEN CHARGE
 
-Prerequisites: Techmarine or Mechanicus Implants The character has mastered the union between his holy mechanical elements and his mortal flesh, allowing the former to power the latter. With a successful Toughness Test, the character may recharge or power machinery with his internal coils. This requires one minute of meditation and ritual incantation. The difficulty of the Toughness Test varies depending on the nature of the powered system:
+Prerequisites: Techmarine or Mechanicus Implants
+
+The character has mastered the union between his holy mechanical elements and his mortal flesh, allowing the former to power the latter. With a successful Toughness Test, the character may recharge or power machinery with his internal coils. This requires one minute of meditation and ritual incantation. The difficulty of the Toughness Test varies depending on the nature of the powered system:
 
 The character must pass a Toughness Test when he uses this ability or gain a level of Fatigue. No matter the power bestowed upon the character by the Omnissiah, some systems are either too large or too alien for this Talent—the GM is the final judge.
 
 #### LUMINEN SHOCK
 
-Prerequisites: Techmarine or Mechanicus Implants The power of the character’s Potentia Coil flows through a network of inductors within his flesh. This allows the character to channel this energy into his blows. In close combat, a successful Weapon Skill Test or Grapple delivers the shock. The Luminen Shock inflicts 1d10+3 points of Energy Damage with the Shocking Quality. The character must pass a Toughness Test when he uses this ability or gain a level of Fatigue. Talent Use: Half Action Attack
+Prerequisites: Techmarine or Mechanicus Implants
+
+The power of the character’s Potentia Coil flows through a network of inductors within his flesh. This allows the character to channel this energy into his blows. In close combat, a successful Weapon Skill Test or Grapple delivers the shock. The Luminen Shock inflicts 1d10+3 points of Energy Damage with the Shocking Quality. The character must pass a Toughness Test when he uses this ability or gain a level of Fatigue. Talent Use: Half Action Attack
 
 #### MACHINATOR ARRAY
 
-Prerequisites: Mechanicus Implants The character has returned to the crèches of the Mechanicus so the Priesthood of Mars may bring him closer to the most holy of forms by adding an extensive machinator array to the character’s existing augmetics. The character’s Strength and Toughness Characteristics are increased by +10. Reduce the character’s Agility and Fellowship by –5. The character’s mass increases to three times that of a normal person, and the character may no longer stay afloat or swim in water or similar liquids. The character may mount a single pistol or close combat weapon on any Servo-Arm or Servo-Harness he possesses. The character must still have the proper Talent to use the mounted weapon.
+Prerequisites: Mechanicus Implants
+
+The character has returned to the crèches of the Mechanicus so the Priesthood of Mars may bring him closer to the most holy of forms by adding an extensive machinator array to the character’s existing augmetics. The character’s Strength and Toughness Characteristics are increased by +10. Reduce the character’s Agility and Fellowship by –5. The character’s mass increases to three times that of a normal person, and the character may no longer stay afloat or swim in water or similar liquids. The character may mount a single pistol or close combat weapon on any Servo-Arm or Servo-Harness he possesses. The character must still have the proper Talent to use the mounted weapon.
 
 #### MAGLEV GRACE
 
-Prerequisites: Mechanicus Implants The character is implanted with anti-grav coils throughout his lower body, allowing him to hover just off the ground. Using a Half Action, the character may hover 20–30 centimetres off the ground for a number of minutes equal to 1d10 plus the character’s Toughness Bonus. The character must employ a Half Action each Round to maintaining the rite, and may use the other actions to move normally. The character may activate this rite to slow his rate of descent when falling, reducing all falling Damage to 1d10+3 Impact. Each use of Maglev Grace exhausts the power stored in the character’s Potentia Coil, and so this Talent cannot be reused until the Coil has been recharged (usually 1d5 hours).
+Prerequisites: Mechanicus Implants
+
+The character is implanted with anti-grav coils throughout his lower body, allowing him to hover just off the ground. Using a Half Action, the character may hover 20–30 centimetres off the ground for a number of minutes equal to 1d10 plus the character’s Toughness Bonus. The character must employ a Half Action each Round to maintaining the rite, and may use the other actions to move normally. The character may activate this rite to slow his rate of descent when falling, reducing all falling Damage to 1d10+3 Impact. Each use of Maglev Grace exhausts the power stored in the character’s Potentia Coil, and so this Talent cannot be reused until the Coil has been recharged (usually 1d5 hours).
 
 #### MAGLEV TRANSCENDENCE
 
-Prerequisites: Mechanicus Implants, Maglev Grace The character has proven his devotion to the Machine God by lacing anti-grav coils through every portion of his body. Using a Half Action, the character may hover 20–30 centimetres off the ground for a number of minutes equal to 2d10 plus the character’s Toughness Bonus. The character must employ a Half Action each Round to concentrate on maintaining this rite, but any Move Action allows the character to move up to his running speed. The character can slow his rate of descent when falling so long as this rite is active when the character reaches the ground, taking no falling Damage. Each time the character enacts this rite, it drains 50% of the power stored in his Potentia Coil.
+Prerequisites: Mechanicus Implants, Maglev Grace
+
+The character has proven his devotion to the Machine God by lacing anti-grav coils through every portion of his body. Using a Half Action, the character may hover 20–30 centimetres off the ground for a number of minutes equal to 2d10 plus the character’s Toughness Bonus. The character must employ a Half Action each Round to concentrate on maintaining this rite, but any Move Action allows the character to move up to his running speed. The character can slow his rate of descent when falling so long as this rite is active when the character reaches the ground, taking no falling Damage. Each time the character enacts this rite, it drains 50% of the power stored in his Potentia Coil.
 
 #### MARKSMAN
 
-Prerequisites: Ballistic Skill 35 The character’s steady hand and eagle eye allows him to keep crosshairs steady on any target, regardless of range. Distance is no protection against the character’s marksmanship, and he suffers no penalties for Ballistic Skill Tests at long or extended range.
+Prerequisites: Ballistic Skill 35
+
+The character’s steady hand and eagle eye allows him to keep crosshairs steady on any target, regardless of range. Distance is no protection against the character’s marksmanship, and he suffers no penalties for Ballistic Skill Tests at long or extended range.
 
 #### MASTER CHIRURGEON
 
-Prerequisites: Medicae +10 The character’s advanced medical skills enable him to knit flesh with deft same mastery. The character’s exceptional education in use of the Narthecium, med-slate, and supplemental drugs give his patients an enormous advantage. The character gains a +10 bonus on all Medicae Tests. If treating a Heavily or Critically Damaged patient, a successful test heals 2 Wounds instead of 1. If the patient is in danger of losing a limb from a Critical Hit (see Chapter VIII: Combat), the character provides the patient with a +20 bonus to the Toughness Test to prevent limb loss.
+Prerequisites: Medicae +10
+
+The character’s advanced medical skills enable him to knit flesh with deft same mastery. The character’s exceptional education in use of the Narthecium, med-slate, and supplemental drugs give his patients an enormous advantage. The character gains a +10 bonus on all Medicae Tests. If treating a Heavily or Critically Damaged patient, a successful test heals 2 Wounds instead of 1. If the patient is in danger of losing a limb from a Critical Hit (see Chapter VIII: Combat), the character provides the patient with a +20 bonus to the Toughness Test to prevent limb loss.
 
 Luminen Charge Difficulty
 
@@ -3891,15 +4055,23 @@ Luminen Charge Difficulty
 
 #### MASTER ENGINSEER
 
-Prerequisites: Tech Use +20, Mechanicus or Techmarine Implants The character’s knowledge of engines and their machine spirits surpasses all but the most venerable servants of the Machine-God. The character can almost feel the plasma pulsing through a reactor’s conduits as if it were his own veins. The character may spend a Fate Point for automatic success on a Tech Use Test for enhancement, repair, or upgrade of a machine’s system, taking the minimum amount of time possible on the task.
+Prerequisites: Tech Use +20, Mechanicus or Techmarine Implants
+
+The character’s knowledge of engines and their machine spirits surpasses all but the most venerable servants of the Machine-God. The character can almost feel the plasma pulsing through a reactor’s conduits as if it were his own veins. The character may spend a Fate Point for automatic success on a Tech Use Test for enhancement, repair, or upgrade of a machine’s system, taking the minimum amount of time possible on the task.
 
 #### MASTER ORATOR
 
-Prerequisites: Fellowship 30 The character has learned the techniques required to influence large audiences. The character’s Fellowship Tests and Fellowship-based Skill Tests affect 10 times the normal number of targets.
+Prerequisites: Fellowship 30
+
+The character has learned the techniques required to influence large audiences. The character’s Fellowship Tests and Fellowship-based Skill Tests affect 10 times the normal number of targets.
 
 #### MECHADENDRITE USE
 
-Prerequisites: Mechanicus or Techmarine Implants Talent Groups: Servo-arm, Weapon, Utility Though there are many different types of Mechadendrite, this Talent divides them into two broad categories: Servo-Arm: Servo-arms are powerful mechanical arms fitted with piston-driven claws that are equally effective as weapons as they are at repairing machines. Weapon: Mechadendrites of this type end in either ranged or close combat weapons, and have the supplemental support and strength necessary for combat. Servo-Arms and the Servo-Harness may also count as this type. Utility: Including such varied types as Machine Spirit Interface, Manipulator, Medicae, Utility, Optical, and countless others, these Mechadendrites generally require less hardy mountings, but all interface with the Cyber Mantle in a similar manner.
+Prerequisites: Mechanicus or Techmarine Implants
+
+Talent Groups: Servo-arm, Weapon, Utility
+
+Though there are many different types of Mechadendrite, this Talent divides them into two broad categories: Servo-Arm: Servo-arms are powerful mechanical arms fitted with piston-driven claws that are equally effective as weapons as they are at repairing machines. Weapon: Mechadendrites of this type end in either ranged or close combat weapons, and have the supplemental support and strength necessary for combat. Servo-Arms and the Servo-Harness may also count as this type. Utility: Including such varied types as Machine Spirit Interface, Manipulator, Medicae, Utility, Optical, and countless others, these Mechadendrites generally require less hardy mountings, but all interface with the Cyber Mantle in a similar manner.
 
 #### MEDITATION
 
@@ -3907,15 +4079,21 @@ The character has mastered his body and its reactions by the practice of meditat
 
 #### MELEE WEAPON TRAINING
 
-Talent Groups: Chain, Shock, Power, Primitive, Universal The character has trained extensively with hand-to-hand weaponry, becoming proficient in the use of virtually all hand-held close combat arms. The “Universal” group includes the Primitive, Chain, Shock and Power groups. When a character attempts to use a weapon he does not have the correct Weapon Training Talent for, he suffers a –20 penalty to any relevant Weapon Skill or Ballistic Skill Test.
+Talent Groups: Chain, Shock, Power, Primitive, Universal
+
+The character has trained extensively with hand-to-hand weaponry, becoming proficient in the use of virtually all hand-held close combat arms. The “Universal” group includes the Primitive, Chain, Shock and Power groups. When a character attempts to use a weapon he does not have the correct Weapon Training Talent for, he suffers a –20 penalty to any relevant Weapon Skill or Ballistic Skill Test.
 
 #### MENTAL RAGE
 
-Prerequisites: Frenzy The character’s madness and hate open his mind to the warp, allowing the character to use its power with little conscious thought. While in a Frenzied state, the character may use his Psychic Powers normally.
+Prerequisites: Frenzy
+
+The character’s madness and hate open his mind to the warp, allowing the character to use its power with little conscious thought. While in a Frenzied state, the character may use his Psychic Powers normally.
 
 #### MIGHTY SHOT
 
-Prerequisites: Ballistic Skill 40 The character knows the weak points in every armour and material, and has the skill to ensure that his shots land exactly where they do the most damage. The character adds +2 to Damage inflicted with a ranged weapon.
+Prerequisites: Ballistic Skill 40
+
+The character knows the weak points in every armour and material, and has the skill to ensure that his shots land exactly where they do the most damage. The character adds +2 to Damage inflicted with a ranged weapon.
 
 #### MIMIC
 
@@ -3937,27 +4115,41 @@ The character knows that danger lurks behind every corner and knows the galaxy w
 
 #### PEER
 
-Prerequisites: Fellowship 30 Talent Groups: Adeptus Arbites, Adeptus Astra Telepathica, Adeptus Astartes, Adeptus Mechanicus, Adepta Sororitas, Adeptus Titanicus, Administratum, Astropaths, Chartist Captains, Ecclesiarchy, Imperial Guard, Imperial Navy, Inquisition, Navigators, Officio Assassinorum, PDF, Planetary Governors, Rogue Trader, Schola Progenium, Scholastica Psykana The character knows how to deal with a particular social group or organisation. He gains a +10 bonus to all Fellowship Tests when interacting with the chosen group. The GM and player may agree to award this Talent when appropriate to the adventure or campaign.
+Prerequisites: Fellowship 30
+
+Talent Groups: Adeptus Arbites, Adeptus Astra Telepathica, Adeptus Astartes, Adeptus Mechanicus, Adepta Sororitas, Adeptus Titanicus, Administratum, Astropaths, Chartist Captains, Ecclesiarchy, Imperial Guard, Imperial Navy, Inquisition, Navigators, Officio Assassinorum, PDF, Planetary Governors, Rogue Trader, Schola Progenium, Scholastica Psykana
+
+The character knows how to deal with a particular social group or organisation. He gains a +10 bonus to all Fellowship Tests when interacting with the chosen group. The GM and player may agree to award this Talent when appropriate to the adventure or campaign.
 
 #### PISTOL WEAPON TRAINING
 
-Talent Groups: Bolt, Las, Launcher, Melta, Primitive, Plasma SP, Universal The character has practised with nearly every single-handed ranged weapon within the confines of the Imperium, and no small number without. This talent confers proficiency with most pistol-type weapons, including the Bolt, Las, Launcher, Melta, Plasma, Primitive, and SP groups. When a character attempts to use a weapon he does not have the correct Weapon Training Talent for, he suffers a –20 penalty to any relevant Weapon Skill or Ballistic Skill Test.
+Talent Groups: Bolt, Las, Launcher, Melta, Primitive, Plasma SP, Universal
+
+The character has practised with nearly every single-handed ranged weapon within the confines of the Imperium, and no small number without. This talent confers proficiency with most pistol-type weapons, including the Bolt, Las, Launcher, Melta, Plasma, Primitive, and SP groups. When a character attempts to use a weapon he does not have the correct Weapon Training Talent for, he suffers a –20 penalty to any relevant Weapon Skill or Ballistic Skill Test.
 
 #### POLYGLOT
 
-Prerequisites: Intelligence 40, Fel 30 The character has an innate ability to derive meaning from unknown languages, and make himself understood using this intuitive grasp. The character treats all languages as Basic Skills. This is not the same as true knowledge of the language, and tests using this Talent suffer a –10 penalty due to the simplistic nature of translation.
+Prerequisites: Intelligence 40, Fel 30
+
+The character has an innate ability to derive meaning from unknown languages, and make himself understood using this intuitive grasp. The character treats all languages as Basic Skills. This is not the same as true knowledge of the language, and tests using this Talent suffer a –10 penalty due to the simplistic nature of translation.
 
 #### PRECISE BLOW
 
-Prerequisites: Weapon Skill 40, Sure Strike The character’s eye, hand, and weapon act seamlessly together, placing the character blows exactly where the character intends. When making a called shot with a melee weapon, the character does not incur the normal –20 penalty.
+Prerequisites: Weapon Skill 40, Sure Strike
+
+The character’s eye, hand, and weapon act seamlessly together, placing the character blows exactly where the character intends. When making a called shot with a melee weapon, the character does not incur the normal –20 penalty.
 
 #### PRETERNATURAL SPEED
 
-Prerequisites: Weapon Skill 40, Agility 50 The character is a swift moving bringer of death, a living, bloody scythe before whom foes die like corn before the reaper. The character may use Swift Attack and Lighting Attack as a Half Action rather than a Full Action. In addition, the character may use the Swift Attack and Lightning Attack Talents during a Charge.
+Prerequisites: Weapon Skill 40, Agility 50
+
+The character is a swift moving bringer of death, a living, bloody scythe before whom foes die like corn before the reaper. The character may use Swift Attack and Lighting Attack as a Half Action rather than a Full Action. In addition, the character may use the Swift Attack and Lightning Attack Talents during a Charge.
 
 #### PROSANGUINE
 
-Prerequisites: Autosanguine Through the application of his will, the character may speed the function of his Autosanguinators. By spending 10 minutes in meditation and ritual incantation, the character may make a Tech-Use Test, and if successful, remove 1d5 points of Damage. If the character rolls a 96–100, he overstrains his implants, losing the ability to use them for one week. During that week, the character may use neither the Autosanguine nor Prosanguine Talents. Using Prosanguine requires 10 minutes of meditation and ritual incantation.
+Prerequisites: Autosanguine
+
+Through the application of his will, the character may speed the function of his Autosanguinators. By spending 10 minutes in meditation and ritual incantation, the character may make a Tech-Use Test, and if successful, remove 1d5 points of Damage. If the character rolls a 96–100, he overstrains his implants, losing the ability to use them for one week. During that week, the character may use neither the Autosanguine nor Prosanguine Talents. Using Prosanguine requires 10 minutes of meditation and ritual incantation.
 
 #### PSY RATING
 
@@ -3965,7 +4157,9 @@ The character is a psyker; their power in game terms is rated on a scale of 1 to
 
 #### PSYCHIC TECHNIQUES
 
-Talent Groups: See Psychic Techniques Either through training or natural development, the character has learned an additional Psychic Technique. Once this Talent has been selected, the character may select one new Psychic Technique in any Discipline he possesses with an XP cost equal to or lower than the Talent’s XP cost. Note that when a Psychic Technique is selected, the character does not have to spend more XP -he spent the required XP when he purchased the Talent. This Talent may be chosen multiple times, each selection granting an additional Technique.
+Talent Groups: See Psychic Techniques
+
+Either through training or natural development, the character has learned an additional Psychic Technique. Once this Talent has been selected, the character may select one new Psychic Technique in any Discipline he possesses with an XP cost equal to or lower than the Talent’s XP cost. Note that when a Psychic Technique is selected, the character does not have to spend more XP -he spent the required XP when he purchased the Talent. This Talent may be chosen multiple times, each selection granting an additional Technique.
 
 #### QUICK DRAW
 
@@ -3973,7 +4167,9 @@ The character has practiced so frequently with his weapons that they practically
 
 #### RAPID REACTION
 
-Prerequisites: Agility 40 The character has honed his reactions to a razor’s edge, allowing them to act while most stand dumbfounded. When surprised or ambushed, a successful Agility Test allows the character to act normally.
+Prerequisites: Agility 40
+
+The character has honed his reactions to a razor’s edge, allowing them to act while most stand dumbfounded. When surprised or ambushed, a successful Agility Test allows the character to act normally.
 
 <!-- page 126 -->
 
@@ -3983,29 +4179,41 @@ The firing ranges and weapon drill chambers are the character’s constant abode
 
 #### RESISTANCE
 
-Talent Groups: Cold, Fear, Heat, Poisons, Psychic Powers The character’s background, experience, training, exposure, or plain stubbornness has developed a resistance within him. Each time the character selects this Talent, choose one area of resistance. The character gains a +10 bonus when making tests to resist the effects of this group. The character’s GM may wish to approve certain choices or have them justified by the character’s past.
+Talent Groups: Cold, Fear, Heat, Poisons, Psychic Powers
+
+The character’s background, experience, training, exposure, or plain stubbornness has developed a resistance within him. Each time the character selects this Talent, choose one area of resistance. The character gains a +10 bonus when making tests to resist the effects of this group. The character’s GM may wish to approve certain choices or have them justified by the character’s past.
 
 #### RITE OF AWE
 
-Prerequisites: Mechanicus or Techmarine Implants The augmetic blessing of the Omnissiah on the character’s voice box allows him to recite infrasonic liturgies that trigger awe and fear. All humans, regardless of their ability to hear, within a 50-meter radius feel a sense of dread and take a –10 penalty to their next Skill Test (including Weapon Skill and Ballistic Skill Tests). Player characters may ignore these effects with a successful Willpower Test. Whilst incanting the rite, the character may not talk or communicate with others. The rite requires one-Half Action speaking the litany in Techna-Lingua, and it is considered very bad form to break off the recitation before completion. Humans without auditory implants cannot hear infrasonic sounds, and though still affected do not know the character is speaking.
+Prerequisites: Mechanicus or Techmarine Implants
+
+The augmetic blessing of the Omnissiah on the character’s voice box allows him to recite infrasonic liturgies that trigger awe and fear. All humans, regardless of their ability to hear, within a 50-meter radius feel a sense of dread and take a –10 penalty to their next Skill Test (including Weapon Skill and Ballistic Skill Tests). Player characters may ignore these effects with a successful Willpower Test. Whilst incanting the rite, the character may not talk or communicate with others. The rite requires one-Half Action speaking the litany in Techna-Lingua, and it is considered very bad form to break off the recitation before completion. Humans without auditory implants cannot hear infrasonic sounds, and though still affected do not know the character is speaking.
 
 #### RITE OF FEAR
 
-Prerequisites: Mechanicus or Techmarine Implants The character’s infrasonic dirges cause terror in the weak. All humans, regardless of their ability to hear, within a 50-meter radius treat the character as if he had a Fear Rating of 1. While incanting the dirge, the character may not communicate in any other way. The rite requires one-Half Action chanting in Techna-Lingua, and most would not consider halting the incantations prior to their completion. Humans without auditory augmentation cannot hear infrasonic sounds, and though still affected do not know the character is speaking.
+Prerequisites: Mechanicus or Techmarine Implants
+
+The character’s infrasonic dirges cause terror in the weak. All humans, regardless of their ability to hear, within a 50-meter radius treat the character as if he had a Fear Rating of 1. While incanting the dirge, the character may not communicate in any other way. The rite requires one-Half Action chanting in Techna-Lingua, and most would not consider halting the incantations prior to their completion. Humans without auditory augmentation cannot hear infrasonic sounds, and though still affected do not know the character is speaking.
 
 #### RITE OF PURE THOUGHT
 
-Prerequisites: Mechanicus or Techmarine Implants The character has replaced the creative half of his brain with sacred cranial circuitry. The character can no longer feel emotion, and instead embraces the crystal purity of logic. The character is immune to Fear, Pinning, and any effects that stem from emotional disturbance. The character’s GM removes any Mental Disorders that no longer apply, and grant
+Prerequisites: Mechanicus or Techmarine Implants
+
+The character has replaced the creative half of his brain with sacred cranial circuitry. The character can no longer feel emotion, and instead embraces the crystal purity of logic. The character is immune to Fear, Pinning, and any effects that stem from emotional disturbance. The character’s GM removes any Mental Disorders that no longer apply, and grant
 
 the character appropriate new ones of equal severity. The character’s comrades may find the character somewhat cold, though other followers of the Omnissiah will rejoice in the character’s newfound freedom.
 
 #### RITE OF SANCTIONING
 
-Prerequisites: Psy Rating The character has been trained to resist the dangers of the warp: his resistance has been weighed and measured and found to be sufficient for his power to be sanctioned. This ceremony changes a psyker, and the character bears these physical changes along with a Sanctioning Mark. Choose one result on the Psychic Phenomena chart on page (other than Perils of the Warp). When rolling for Psychic Phenomena, the character may substitute the specified result for the effect rolled on the table, so long as the character did not roll Perils of the Warp.
+Prerequisites: Psy Rating
+
+The character has been trained to resist the dangers of the warp: his resistance has been weighed and measured and found to be sufficient for his power to be sanctioned. This ceremony changes a psyker, and the character bears these physical changes along with a Sanctioning Mark. Choose one result on the Psychic Phenomena chart on page (other than Perils of the Warp). When rolling for Psychic Phenomena, the character may substitute the specified result for the effect rolled on the table, so long as the character did not roll Perils of the Warp.
 
 #### RIVAL
 
-Talent Groups: Adeptus Arbites, Adeptus Astra Telepathica, Adeptus Astartes, Adeptus Mechanicus, Adepta Sororitas, Adeptus Titanicus, Administratum, Astropaths, Chartist Captains, Ecclesiarchy, Imperial Guard, Imperial Navy, Inquisition, Navigators, Officio Assassinorum, PDF, Planetary Governors, Rogue Trader, Schola Progenium, Scholastica Psykana This Talent represents aggressive competition and some animosity with a particular social group or organisation. The character suffer a –10 penalty to all Fellowship Tests when interacting with the group in question. The GM and player may agree to award this Talent when appropriate to the storyline. This Talent may be removed with an Elite Advance and the approval of the GM if the character has taken suitable actions to earn the trust of the group.
+Talent Groups: Adeptus Arbites, Adeptus Astra Telepathica, Adeptus Astartes, Adeptus Mechanicus, Adepta Sororitas, Adeptus Titanicus, Administratum, Astropaths, Chartist Captains, Ecclesiarchy, Imperial Guard, Imperial Navy, Inquisition, Navigators, Officio Assassinorum, PDF, Planetary Governors, Rogue Trader, Schola Progenium, Scholastica Psykana
+
+This Talent represents aggressive competition and some animosity with a particular social group or organisation. The character suffer a –10 penalty to all Fellowship Tests when interacting with the group in question. The GM and player may agree to award this Talent when appropriate to the storyline. This Talent may be removed with an Elite Advance and the approval of the GM if the character has taken suitable actions to earn the trust of the group.
 
 #### SCOURGE OF HERETICS
 
@@ -4013,13 +4221,17 @@ The character has taken a vow to purge heretics wherever he finds them and has h
 
 #### SERVO-HARNESS INTEGRATION
 
-Prerequisites: Techmarine Implants, Mechadendrite Use (Servo-arm) The Techmarine has had his implanted systems integrated with a many-armed servo harness, allowing him to use its pincer-arms and weapon arrays as if they were extra limbs of his body. The Techmarine may be fitted with and use a Servoharness (see page 177 in Chapter V: Armoury) and may use weapons fitted to the harness in which he is proficient.
+Prerequisites: Techmarine Implants, Mechadendrite Use (Servo-arm)
+
+The Techmarine has had his implanted systems integrated with a many-armed servo harness, allowing him to use its pincer-arms and weapon arrays as if they were extra limbs of his body. The Techmarine may be fitted with and use a Servoharness (see page 177 in Chapter V: Armoury) and may use weapons fitted to the harness in which he is proficient.
 
 <!-- page 127 -->
 
 #### SHARPSHOOTER
 
-Prerequisites: Ballistic Skill 40, Deadeye Shot The character’s steady hand and eagle eye allow him to place shots exactly where he wants. When making a Called Shot, the character does not incur the normal –20 penalty. The effect of this Talent replaces those of Deadeye Shot.
+Prerequisites: Ballistic Skill 40, Deadeye Shot
+
+The character’s steady hand and eagle eye allow him to place shots exactly where he wants. When making a Called Shot, the character does not incur the normal –20 penalty. The effect of this Talent replaces those of Deadeye Shot.
 
 #### SIGNATURE WARGEAR
 
@@ -4027,11 +4239,15 @@ A tool of war has served the Battle-Brother in countless victories, and is alway
 
 #### SIGNATURE WARGEAR (MASTER)
 
-Prerequisites: Signature Wargear for the item selected The Battle-Brother has forged a bond with his chosen tool of war, and can perform impressive feats with it. The maximum Requisition cost of his Signature Wargear increases to 40. (At the time this Talent is purchased, you may choose to apply additional Upgrades to your existing Signature Wargear, or replace the Signature Wargear item with a new item worth up to 40 Requisition.) Choose one applicable effect from the table below and apply it when equipped with the Signature Wargear.
+Prerequisites: Signature Wargear for the item selected
+
+The Battle-Brother has forged a bond with his chosen tool of war, and can perform impressive feats with it. The maximum Requisition cost of his Signature Wargear increases to 40. (At the time this Talent is purchased, you may choose to apply additional Upgrades to your existing Signature Wargear, or replace the Signature Wargear item with a new item worth up to 40 Requisition.) Choose one applicable effect from the table below and apply it when equipped with the Signature Wargear.
 
 #### SIGNATURE WARGEAR (HERO)
 
-Talent Groups: Weapon, Armour, Relic, and Wargear (includes Servitors) The Battle-Brother has been permanently entrusted with artificer armour, a Space Marine relic, master-crafted weapon, or some other prestigious and rare tool of the Adeptus Astartes. Select one item from the Armoury (excluding unusual ammunition) with a Requisition cost of 70 or less. This Requisition limit may include Upgrades and/or Craftsmanship modifiers in its calculation. This item is permanently in the Battle-Brother’s possession without the need to Requisition it, effectively becoming standard issue for him. He must meet any Renown requirement for the item. A Battle-Brother may purchase this Talent multiple times in accordance with his Career Advances. Each time, note the item it applies to such as Signature Wargear (Artificer Armour).
+Talent Groups: Weapon, Armour, Relic, and Wargear (includes Servitors)
+
+The Battle-Brother has been permanently entrusted with artificer armour, a Space Marine relic, master-crafted weapon, or some other prestigious and rare tool of the Adeptus Astartes. Select one item from the Armoury (excluding unusual ammunition) with a Requisition cost of 70 or less. This Requisition limit may include Upgrades and/or Craftsmanship modifiers in its calculation. This item is permanently in the Battle-Brother’s possession without the need to Requisition it, effectively becoming standard issue for him. He must meet any Renown requirement for the item. A Battle-Brother may purchase this Talent multiple times in accordance with his Career Advances. Each time, note the item it applies to such as Signature Wargear (Artificer Armour).
 
 #### SOUND CONSTITUTION
 
@@ -4047,7 +4263,9 @@ The character can move at great speeds. When taking a Full Move Action, the char
 
 #### STALWART DEFENCE
 
-Prerequisites: Adeptus Astartes The Battle-Brother stands immovable and indomitable, as if he were made of rock and iron against which foes break like water against a cliff. The Battle-Brother may spend a Fate Point as a Full Action to adopt a Stalwart Defence. While adopting this condition, the Battle-Brother may not move and may not Dodge. He may make a Parry reaction against all successful strikes against him, and all Damage he suffers is reduced by –2. Furthermore, the character’s enemies gain no benefits for outnumbering the Battle-Brother in close combat. These effects last until the Battle-Brother chooses to end his Stalwart Defence or until he is rendered incapable of fighting.
+Prerequisites: Adeptus Astartes
+
+The Battle-Brother stands immovable and indomitable, as if he were made of rock and iron against which foes break like water against a cliff. The Battle-Brother may spend a Fate Point as a Full Action to adopt a Stalwart Defence. While adopting this condition, the Battle-Brother may not move and may not Dodge. He may make a Parry reaction against all successful strikes against him, and all Damage he suffers is reduced by –2. Furthermore, the character’s enemies gain no benefits for outnumbering the Battle-Brother in close combat. These effects last until the Battle-Brother chooses to end his Stalwart Defence or until he is rendered incapable of fighting.
 
 Table 4–2: Signature Wargear (Master)
 
@@ -4066,7 +4284,9 @@ Table 4–2: Signature Wargear (Master)
 
 #### STEP ASIDE
 
-Prerequisites: Agility 40, Dodge The character can sway his body out of the path of an attack, causing it to pass through thin air. The character may make an additional Dodge once per Round. In effect, this gives the character a second Reaction that may only be used to Dodge, allowing two Dodges in a Turn. However, the character may still only attempt a single Dodge against one attack.
+Prerequisites: Agility 40, Dodge
+
+The character can sway his body out of the path of an attack, causing it to pass through thin air. The character may make an additional Dodge once per Round. In effect, this gives the character a second Reaction that may only be used to Dodge, allowing two Dodges in a Turn. However, the character may still only attempt a single Dodge against one attack.
 
 #### STREET FIGHTING
 
@@ -4074,19 +4294,27 @@ The character is an experienced survivor of the kind of murderous fights that oc
 
 #### STORM OF IRON
 
-Prerequisites: Adeptus Astartes When facing massed enemy, the Battle-Brother’s firepower is laid down in precise patterns and well trained rhythm, so that they create a storm of iron that kills and maims many. By such discipline, the Battle-Brother has faced enemies many times his number and emerged victorious. When using a flamer or firing a Semi or Full Auto Burst against an enemy with the Horde trait, the Battle-Brother doubles any Damage that he deals to the Horde’s Magnitude. For example, if the Battle- Brother’s attacks would reduce the Horde’s Magnitude by 5, this amount is doubled to 10.
+Prerequisites: Adeptus Astartes
+
+When facing massed enemy, the Battle-Brother’s firepower is laid down in precise patterns and well trained rhythm, so that they create a storm of iron that kills and maims many. By such discipline, the Battle-Brother has faced enemies many times his number and emerged victorious. When using a flamer or firing a Semi or Full Auto Burst against an enemy with the Horde trait, the Battle-Brother doubles any Damage that he deals to the Horde’s Magnitude. For example, if the Battle- Brother’s attacks would reduce the Horde’s Magnitude by 5, this amount is doubled to 10.
 
 #### STRONG MINDED
 
-Prerequisites: Willpower 30, Resistance (Psychic Powers) The character’s conditioned mind acts as a fortress against psychic attacks. The character may re-roll failed Willpower Tests to resist any Psychic Powers that affect his mind. Psychic Powers that have a physical effect, such as Telekinesis, are unaffected by this Talent.
+Prerequisites: Willpower 30, Resistance (Psychic Powers)
+
+The character’s conditioned mind acts as a fortress against psychic attacks. The character may re-roll failed Willpower Tests to resist any Psychic Powers that affect his mind. Psychic Powers that have a physical effect, such as Telekinesis, are unaffected by this Talent.
 
 #### SURE STRIKE
 
-Prerequisites: Weapon Skill 30 The character has a degree of control over where his melee attacks land. When determining hit location for a melee attack, the character may use the dice as rolled, or he may reverse them, choosing the preferred location. For example, if Cassus rolls a 37 to hit a Chaos Heretic, this would ordinarily strike the Right Leg. However, since he has the Sure Strike talent, he could choose to hit the Body (37).
+Prerequisites: Weapon Skill 30
+
+The character has a degree of control over where his melee attacks land. When determining hit location for a melee attack, the character may use the dice as rolled, or he may reverse them, choosing the preferred location. For example, if Cassus rolls a 37 to hit a Chaos Heretic, this would ordinarily strike the Right Leg. However, since he has the Sure Strike talent, he could choose to hit the Body (37).
 
 #### SWIFT ATTACK
 
-Prerequisites: Weapon Skill 35 The character’s speed and martial ability allows him to land flurries of blows. As a Full Action, the character may make two melee attacks. If the character has the Two-Weapon Wielder Talent and is wielding two melee weapons, the character gains the advantage of Swift Attack with only one of the weapons, and a single attack with the other. If the character had the Two-Weapon Wielder Talent and is wielding a melee weapon in one hand and a gun in the other, the character gets the advantage of Swift Attack with the melee weapon and a single attack with the gun.
+Prerequisites: Weapon Skill 35
+
+The character’s speed and martial ability allows him to land flurries of blows. As a Full Action, the character may make two melee attacks. If the character has the Two-Weapon Wielder Talent and is wielding two melee weapons, the character gains the advantage of Swift Attack with only one of the weapons, and a single attack with the other. If the character had the Two-Weapon Wielder Talent and is wielding a melee weapon in one hand and a gun in the other, the character gets the advantage of Swift Attack with the melee weapon and a single attack with the gun.
 
 #### TAKEDOWN
 
@@ -4094,55 +4322,81 @@ As a Half Action, the character may declare that he is attempting a takedown bef
 
 #### TALENTED
 
-Talent Groups: Any Skill The character has an affinity for a particular Skill. Choose any one of the character’s Skills, and gain a +10 bonus to tests made using the Skill.
+Talent Groups: Any Skill
+
+The character has an affinity for a particular Skill. Choose any one of the character’s Skills, and gain a +10 bonus to tests made using the Skill.
 
 #### TARGET SELECTION
 
-Prerequisites: BS 50 The character’s dread gaze marks out his chosen victim, and not even the riotous confusion of close combat interferes. The character may shoot into melee with no penalty.
+Prerequisites: BS 50
+
+The character’s dread gaze marks out his chosen victim, and not even the riotous confusion of close combat interferes. The character may shoot into melee with no penalty.
 
 #### TECHNICAL KNOCK
 
-Prerequisites: Intelligence 30 Either through the ease of long practice, or the proper ritual to appease a weapon’s machine spirit, the character can clear stoppages with a simple knock. The character may un-jam any gun as a Half Action, but may only perform this rite on one weapon per Round. The character must touch the weapon to enact this rite.
+Prerequisites: Intelligence 30
+
+Either through the ease of long practice, or the proper ritual to appease a weapon’s machine spirit, the character can clear stoppages with a simple knock. The character may un-jam any gun as a Half Action, but may only perform this rite on one weapon per Round. The character must touch the weapon to enact this rite.
 
 <!-- page 129 -->
 
 #### THE FLESH IS WEAK
 
-Prerequisites: Mechanicus or Techmarine Implants The character’s body has undergone significant bionic replacement to the point where he is far more machine than man. This Talent grants the character the Machine Trait (see page 133) with Armour Points equal to the number of times this Talent has been taken. The character may purchase this Talent multiple times in accordance with his Career Path. In this case, note the number of times this Talent has been taken, such as The Flesh is Weak 3.
+Prerequisites: Mechanicus or Techmarine Implants
+
+The character’s body has undergone significant bionic replacement to the point where he is far more machine than man. This Talent grants the character the Machine Trait (see page 133) with Armour Points equal to the number of times this Talent has been taken. The character may purchase this Talent multiple times in accordance with his Career Path. In this case, note the number of times this Talent has been taken, such as The Flesh is Weak 3.
 
 #### THUNDER CHARGE
 
-Prerequisites: Adeptus Astartes The Battle-Brother charges into combat using his armoured body as an additional weapon. Driven by his armour and the Battle-Brother’s enhanced muscle, the impact of such a charge is like being struck by a thunderbolt. When the Battle- Brother makes a Charge Action, first make an unarmed attack (see page 245 for more details) against every opponent he is charging. This represents slamming into the enemy with the character’s armoured bulk. This attack automatically also has the potential to knock the opponent down in the same way as if the Battle-Brother had used the Knock Down Action see page 241 for more details). Once this attack has been resolved, the Battle-Brother may make his normal Charge Attack as normal. If the Battle-Brother charges a Horde, he may make d5+1 unarmed attacks against the Horde.
+Prerequisites: Adeptus Astartes
+
+The Battle-Brother charges into combat using his armoured body as an additional weapon. Driven by his armour and the Battle-Brother’s enhanced muscle, the impact of such a charge is like being struck by a thunderbolt. When the Battle- Brother makes a Charge Action, first make an unarmed attack (see page 245 for more details) against every opponent he is charging. This represents slamming into the enemy with the character’s armoured bulk. This attack automatically also has the potential to knock the opponent down in the same way as if the Battle-Brother had used the Knock Down Action see page 241 for more details). Once this attack has been resolved, the Battle-Brother may make his normal Charge Attack as normal. If the Battle-Brother charges a Horde, he may make d5+1 unarmed attacks against the Horde.
 
 #### THROWN WEAPON TRAINING
 
-Talent Groups: Universal The character’s mastery of the balance, spin, and weight of thrown weapons makes him a formidable foe at any distance, even if only armed with a knife. The Universal group includes the Primitive, Chain, Shock, and Power weapon groups. When a character attempts to use a weapon he does not have the correct Weapon Training Talent for, he suffers a –20 penalty to any relevant Weapon Skill or Ballistic Skill Test.
+Talent Groups: Universal
+
+The character’s mastery of the balance, spin, and weight of thrown weapons makes him a formidable foe at any distance, even if only armed with a knife. The Universal group includes the Primitive, Chain, Shock, and Power weapon groups. When a character attempts to use a weapon he does not have the correct Weapon Training Talent for, he suffers a –20 penalty to any relevant Weapon Skill or Ballistic Skill Test.
 
 #### TOTAL RECALL
 
-Prerequisites: Intelligence 30 Mental conditioning or augmentation enables the character to record and recall great amounts of information, effectively granting him a perfect memory. The character can automatically remember trivial facts or pieces of information he might feasibly have picked up in the past. When dealing with more detailed, complex, or obscure facts, such as the exact layout of a defence network, the GM may require a successful Intelligence Test to recall the information.
+Prerequisites: Intelligence 30
+
+Mental conditioning or augmentation enables the character to record and recall great amounts of information, effectively granting him a perfect memory. The character can automatically remember trivial facts or pieces of information he might feasibly have picked up in the past. When dealing with more detailed, complex, or obscure facts, such as the exact layout of a defence network, the GM may require a successful Intelligence Test to recall the information.
 
 #### TRUE GRIT
 
-Prerequisites: Toughness 40 The character is able to shrug off wounds that would fell lesser men. Whenever the character suffers Critical Damage, halve the result (rounding up). Example: Agamemnon takes a grievous wound from a tyranid warrior. After reduction for Armour and Toughness, the Scything Talon strike still does 8 Damage. Unfortunately, it’s been tough going and Agamemnon only has 4 Wounds remaining, which would normally result in 4 points of Critical Damage. However, since he has the True Grit Talent, he only takes 2 points of Critical Damage.
+Prerequisites: Toughness 40
+
+The character is able to shrug off wounds that would fell lesser men. Whenever the character suffers Critical Damage, halve the result (rounding up). Example: Agamemnon takes a grievous wound from a tyranid warrior. After reduction for Armour and Toughness, the Scything Talon strike still does 8 Damage. Unfortunately, it’s been tough going and Agamemnon only has 4 Wounds remaining, which would normally result in 4 points of Critical Damage. However, since he has the True Grit Talent, he only takes 2 points of Critical Damage.
 
 #### TWO-WEAPON WIELDER
 
-Talent Groups: Ballistic, Melee Prerequisites: Ballistic Skill 35 or Weapon Skill 35, Agility 35 Years of training allow the character to use a weapon in each hand when needed. When armed with two weapons of the same type, the character may spend a Full Action to attack with both. Both tests made to attack with the weapons suffer a –20 penalty (see Chapter VIII: Combat for more details on fighting with two weapons). The character must possess Two-Weapon Wielder (Melee) and Two-Weapon Wielder (Ballistic) if he wishes to use a gun and hand weapon with this Talent.
+Talent Groups: Ballistic, Melee
+
+Prerequisites: Ballistic Skill 35 or Weapon Skill 35, Agility 35
+
+Years of training allow the character to use a weapon in each hand when needed. When armed with two weapons of the same type, the character may spend a Full Action to attack with both. Both tests made to attack with the weapons suffer a –20 penalty (see Chapter VIII: Combat for more details on fighting with two weapons). The character must possess Two-Weapon Wielder (Melee) and Two-Weapon Wielder (Ballistic) if he wishes to use a gun and hand weapon with this Talent.
 
 #### UNARMED MASTER
 
-Prerequisites: Weapons Skill 45, Agility 40, Unarmed Warrior The character has developed unequalled mastery of unarmed combat techniques. The character’s unarmed combat attacks do 1d10 + Strength Bonus in Impact Damage, and these attacks no longer have the Primitive quality.
+Prerequisites: Weapons Skill 45, Agility 40, Unarmed Warrior
+
+The character has developed unequalled mastery of unarmed combat techniques. The character’s unarmed combat attacks do 1d10 + Strength Bonus in Impact Damage, and these attacks no longer have the Primitive quality.
 
 <!-- page 130 -->
 
 #### UNARMED WARRIOR
 
-Prerequisites: Weapons Skill 35, Agility 35 Due to extensive training in unarmed combat, the character’s unarmed combat attacks do 1d10–3 + Strength Bonus in Damage instead of 1d5–3. Because of the character’s advanced training against both armed and unarmed foes, he does not count as Unarmed, as defined on page 245, when making attacks against armed opponents. The character’s unarmed attacks still count as having the Primitive quality.
+Prerequisites: Weapons Skill 35, Agility 35
+
+Due to extensive training in unarmed combat, the character’s unarmed combat attacks do 1d10–3 + Strength Bonus in Damage instead of 1d5–3. Because of the character’s advanced training against both armed and unarmed foes, he does not count as Unarmed, as defined on page 245, when making attacks against armed opponents. The character’s unarmed attacks still count as having the Primitive quality.
 
 #### UNBOWED AND UNBROKEN
 
-Prerequisites: Adeptus Astartes, Fellowship 40 The Battle-Brother is a source of inspiration to those around him; when all seems lost, he stands defiant and by his deeds raises the warrior spirits of his comrades. If the squad has suffered Cohesion Damage caused by the enemy in the present or previous Round, the Battle-Brother may declare that his next Action is an act to demonstrate that the squad is unbowed and unbroken. His next Action may be one of the following: a ranged attack against the enemy, a melee attack against the enemy, or a Challenging (+0) Fellowship Test that represents a roar of defiance or exhortation to heroism. If the test involved in the Action (the attack roll or Fellowship Test) succeeds, then the Battle-Brother and those within Support Range of him regain all of the Cohesion they lost to Cohesion damage in this or the last round.
+Prerequisites: Adeptus Astartes, Fellowship 40
+
+The Battle-Brother is a source of inspiration to those around him; when all seems lost, he stands defiant and by his deeds raises the warrior spirits of his comrades. If the squad has suffered Cohesion Damage caused by the enemy in the present or previous Round, the Battle-Brother may declare that his next Action is an act to demonstrate that the squad is unbowed and unbroken. His next Action may be one of the following: a ranged attack against the enemy, a melee attack against the enemy, or a Challenging (+0) Fellowship Test that represents a roar of defiance or exhortation to heroism. If the test involved in the Action (the attack roll or Fellowship Test) succeeds, then the Battle-Brother and those within Support Range of him regain all of the Cohesion they lost to Cohesion damage in this or the last round.
 
 #### UNSHAKEABLE FAITH
 
@@ -4150,31 +4404,45 @@ The character’s confidence in the Emperor is so strong that the character can 
 
 #### WALL OF STEEL
 
-Prerequisites: Agility 35 The character’s skill with blades is so profound that to try to land a blow on him is like trying to strike an invisible wall of steel, as the character’s blade is constantly in the correct place to deflect an attack. The character may make one additional Parry per Round, in effect giving the character a second Reaction that may only be used to Parry. The character may only attempt a single Parry against any one attack.
+Prerequisites: Agility 35
+
+The character’s skill with blades is so profound that to try to land a blow on him is like trying to strike an invisible wall of steel, as the character’s blade is constantly in the correct place to deflect an attack. The character may make one additional Parry per Round, in effect giving the character a second Reaction that may only be used to Parry. The character may only attempt a single Parry against any one attack.
 
 #### WARP AFFINITY
 
-Prerequisites: Psy Rating The character has a special connection to the warp, allowing him to sense and avoid its less desirable effects as he channels its power. The character may not select this Talent if he has undergone the Rite of Sanctioning. When rolling for Psychic Phenomenon, the character may discard the die roll, gaining 1d5 Corruption Points, and then re-roll with no modifiers.
+Prerequisites: Psy Rating
+
+The character has a special connection to the warp, allowing him to sense and avoid its less desirable effects as he channels its power. The character may not select this Talent if he has undergone the Rite of Sanctioning. When rolling for Psychic Phenomenon, the character may discard the die roll, gaining 1d5 Corruption Points, and then re-roll with no modifiers.
 
 #### WARP CONDUIT
 
-Prerequisites: Psy Rating, Strong Minded, Willpower 50 The sheer power of the character’s mind allows him to channel vast amounts of warp energy. When pushing, the character may add +1 to his Psy Rating and subtract –10 on any resultant Psychic Phenomenon rolls.
+Prerequisites: Psy Rating, Strong Minded, Willpower 50
+
+The sheer power of the character’s mind allows him to channel vast amounts of warp energy. When pushing, the character may add +1 to his Psy Rating and subtract –10 on any resultant Psychic Phenomenon rolls.
 
 #### WARP SENSE
 
-Prerequisites: Psy Rating, Psyniscience Skill, Perception 30 The character’s senses have evolved to perceive the warp in parallel with the physical world, though it requires some concentration to do so. After gaining this Talent, using the Psyniscience Skill requires a Half Action instead of a Full Action.
+Prerequisites: Psy Rating, Psyniscience Skill, Perception 30
+
+The character’s senses have evolved to perceive the warp in parallel with the physical world, though it requires some concentration to do so. After gaining this Talent, using the Psyniscience Skill requires a Half Action instead of a Full Action.
 
 #### WEAPON-TECH
 
-Prerequisites: Techmarine It is in the nature of a Techmarine to become concerned with learning the blessed and secret intricacies of weaponry. Once per combat, the Techmarine can enhance his weapon or seek out the weak points in an opponent’s armour, increasing the Techmarine’s deadliness. The effects of this mean that for one Round per combat encounter, a weapon personally wielded by the Techmarine from the Melta, Plasma, Power, or Exotic category increases its Damage and Penetration by an amount equal to the character’s Intelligence Bonus.
+Prerequisites: Techmarine
+
+It is in the nature of a Techmarine to become concerned with learning the blessed and secret intricacies of weaponry. Once per combat, the Techmarine can enhance his weapon or seek out the weak points in an opponent’s armour, increasing the Techmarine’s deadliness. The effects of this mean that for one Round per combat encounter, a weapon personally wielded by the Techmarine from the Melta, Plasma, Power, or Exotic category increases its Damage and Penetration by an amount equal to the character’s Intelligence Bonus.
 
 #### WHIRLWIND OF DEATH
 
-Prerequisites: Adeptus Astartes When facing massed opponents in combat, the Battle-Brother becomes a whirlwind of death, moving, hacking, gutting, and beheading with ceaseless fury. When attacking an enemy with the Horde trait in close combat, the Battle-Brother doubles any Damage dealt to the Horde’s Magnitude. For example, if the Battle-Brother’s attacks would reduce the Horde’s Magnitude by 3, this amount is doubled to 6.
+Prerequisites: Adeptus Astartes
+
+When facing massed opponents in combat, the Battle-Brother becomes a whirlwind of death, moving, hacking, gutting, and beheading with ceaseless fury. When attacking an enemy with the Horde trait in close combat, the Battle-Brother doubles any Damage dealt to the Horde’s Magnitude. For example, if the Battle-Brother’s attacks would reduce the Horde’s Magnitude by 3, this amount is doubled to 6.
 
 #### WISDOM OF THE ANCIENTS
 
-Prerequisites: Adeptus Astartes, Intelligence 40 The Battle-Brother has survived many wars, seen much, and been favoured with the experience of his chapter’s most ancient warriors. Within their mind and soul, they hold the well of knowledge that stretches back far before they were raised to become one of the Adeptus Astartes. The Battle- Brother may spend a Fate Point during a combat to get insight on a situation. This is represented by the player asking the GM a question about the immediate situation the Battle- Brothers faces, which the GM should answer as helpfully as possible. For example when trapped in a genestealer-infested space hulk, the question might be, “What is the most likely route to the main reactor?”
+Prerequisites: Adeptus Astartes, Intelligence 40
+
+The Battle-Brother has survived many wars, seen much, and been favoured with the experience of his chapter’s most ancient warriors. Within their mind and soul, they hold the well of knowledge that stretches back far before they were raised to become one of the Adeptus Astartes. The Battle- Brother may spend a Fate Point during a combat to get insight on a situation. This is represented by the player asking the GM a question about the immediate situation the Battle- Brothers faces, which the GM should answer as helpfully as possible. For example when trapped in a genestealer-infested space hulk, the question might be, “What is the most likely route to the main reactor?”
 
 <!-- page 131 -->
 
@@ -7451,25 +7719,43 @@ The Adeptus Astartes hold their oaths to their Primarch, the Emperor, and their 
 
 #### OATH OF THE ASTARTES
 
-A Battle-Brother’s loyalty to his Chapter and Primarch is second only to his loyalty to the Emperor. Those who serve in the Deathwatch are no different. These Space Marines learn to share this loyalty with their newfound brothers in arms. Taking the Oath of the Astartes means studying the Codex Astartes and drilling with squad tactics until the Battle- Brother’s skills are honed to a fine edge. Prerequisite: Tactical Marine, Assault Marine or Devastator Marine Effect: Those who take this oath have added faith in their Battle-Brothers and a keener understanding of the strength of their squad. A Kill-team which takes this oath before a Mission may add +2 to their Cohesion for the duration of that Mission. Squad Mode Abilities: Squad Advance, Bolter Assault and Tactical Spacing.
+A Battle-Brother’s loyalty to his Chapter and Primarch is second only to his loyalty to the Emperor. Those who serve in the Deathwatch are no different. These Space Marines learn to share this loyalty with their newfound brothers in arms. Taking the Oath of the Astartes means studying the Codex Astartes and drilling with squad tactics until the Battle- Brother’s skills are honed to a fine edge.
+
+Prerequisite: Tactical Marine, Assault Marine or Devastator Marine
+
+Effect: Those who take this oath have added faith in their Battle-Brothers and a keener understanding of the strength of their squad. A Kill-team which takes this oath before a Mission may add +2 to their Cohesion for the duration of that Mission. Squad Mode Abilities: Squad Advance, Bolter Assault and Tactical Spacing.
 
 <!-- page 230 -->
 
 #### OATH TO THE EMPEROR
 
-A Battle-Brother’s loyalty to the Emperor is a vital part of his existence, a value instilled in him since his induction and a shield he carries with him wherever he goes. Often before battle, Space Marines gather in the Watch Fortress’ grand shrine to the Emperor and reaffirm these oaths of loyalty, giving themselves a greater sense of purpose and renewing their fervour for defending the Imperium. Prerequisite: Tactical Marine, Librarian or Apothecary Effect: Those who take the Oath to the Emperor before battle have spent long hours praying to the Emperor and are filled with his righteous zeal. All members of the Kill-team may add +10 to Willpower Tests for the duration of the Mission. Squad Mode Abilities: Fire for Effect, Regroup and Strongpoint.
+A Battle-Brother’s loyalty to the Emperor is a vital part of his existence, a value instilled in him since his induction and a shield he carries with him wherever he goes. Often before battle, Space Marines gather in the Watch Fortress’ grand shrine to the Emperor and reaffirm these oaths of loyalty, giving themselves a greater sense of purpose and renewing their fervour for defending the Imperium.
+
+Prerequisite: Tactical Marine, Librarian or Apothecary Effect: Those who take the Oath to the Emperor before battle have spent long hours praying to the Emperor and are filled with his righteous zeal. All members of the Kill-team may add +10 to Willpower Tests for the duration of the Mission. Squad Mode Abilities: Fire for Effect, Regroup and Strongpoint.
 
 #### OATH OF GLORY
 
-The Adeptus Astartes relentlessly seek glory in the Emperor’s name, often pushing themselves to feats of greatness (even by the high standards of the superhuman Space Marines) against the Imperium’s foes. Such feats become the tales of glory told within a Chapter and can earn those responsible great respect and standing amongst their peers. Prerequisite: Tactical Marine or Assault Marine Effect: Those that take the Oath of Glory pledge to the Emperor, their Chapter, their Primarch, and their Battle- Brothers to prove themselves in battle above and beyond their duty. All members of a Kill-team which take this oath will gain an additional point of Renown for each Primary and Secondary Objective that the Kill-team completes, as long as they are personally involved. Squad Mode Abilities: Squad Advance, Bolter Assault and Furious Charge.
+The Adeptus Astartes relentlessly seek glory in the Emperor’s name, often pushing themselves to feats of greatness (even by the high standards of the superhuman Space Marines) against the Imperium’s foes. Such feats become the tales of glory told within a Chapter and can earn those responsible great respect and standing amongst their peers.
+
+Prerequisite: Tactical Marine or Assault Marine
+
+Effect: Those that take the Oath of Glory pledge to the Emperor, their Chapter, their Primarch, and their Battle- Brothers to prove themselves in battle above and beyond their duty. All members of a Kill-team which take this oath will gain an additional point of Renown for each Primary and Secondary Objective that the Kill-team completes, as long as they are personally involved. Squad Mode Abilities: Squad Advance, Bolter Assault and Furious Charge.
 
 #### OATH OF KNOWLEDGE
 
-Knowledge is power, and on the battlefield it can mean the difference between anticipating a foe’s attacks and being caught off guard. Many Battle-Brothers study the Imperium’s foes to learn their strengths and weaknesses so they may better kill them in combat. However, the Imperium’s foes are near infinite and a Battle-Brother’s time is not. Prerequisite: Librarian or Apothecary Effect: Those who take the Oath of Knowledge endeavour to learn all they can of their foes. A Kill-team which takes this oath may choose a single kind of foe (i.e. Ork, Tau, Tyranid), and for the duration of the Mission all members of the team will gain a +10 to Weapon Skill and Ballistic Skill Tests against this chosen enemy with ranged or melee weapons. Alternatively a Librarian who takes the Oath of Knowledge (or is part of a Kill-team which selects it) may instead choose to study their powers more exhaustively and steel himself against the perils of the warp. This grants the Librarian the ability to re-roll the results of any rolls on Table 6–1: Psychic Phenomena (see page 187) for the duration of the Mission. Squad Mode Abilities: Go to Ground, Dig In and Strongpoint.
+Knowledge is power, and on the battlefield it can mean the difference between anticipating a foe’s attacks and being caught off guard. Many Battle-Brothers study the Imperium’s foes to learn their strengths and weaknesses so they may better kill them in combat. However, the Imperium’s foes are near infinite and a Battle-Brother’s time is not.
+
+Prerequisite: Librarian or Apothecary
+
+Effect: Those who take the Oath of Knowledge endeavour to learn all they can of their foes. A Kill-team which takes this oath may choose a single kind of foe (i.e. Ork, Tau, Tyranid), and for the duration of the Mission all members of the team will gain a +10 to Weapon Skill and Ballistic Skill Tests against this chosen enemy with ranged or melee weapons. Alternatively a Librarian who takes the Oath of Knowledge (or is part of a Kill-team which selects it) may instead choose to study their powers more exhaustively and steel himself against the perils of the warp. This grants the Librarian the ability to re-roll the results of any rolls on Table 6–1: Psychic Phenomena (see page 187) for the duration of the Mission. Squad Mode Abilities: Go to Ground, Dig In and Strongpoint.
 
 #### OATH OF LOYALTY
 
-As important as loyalty to the Chapter is loyalty to one’s comrades. Knowing they can be relied upon in combat to watch a Battle-Brother’s back and support his attacks is key to the squad’s strength and effectiveness. An Oath of Loyalty is a way of strengthening that faith within the squad and boosting a Battle-Brother’s own connection with his Kill-team. Prerequisite: Tactical Marine or Apothecary Effect: Those who take the Oath of Loyalty spend time with their Battle-Brothers to strengthen their camaraderie. A Killteam which takes this oath gains a +1 bonus on Cohesion Challenge rolls and their leader may add +10 to all tests to resist Cohesion damage. Squad Mode Abilities: Tactical Spacing, Regroup and Soak Fire.
+As important as loyalty to the Chapter is loyalty to one’s comrades. Knowing they can be relied upon in combat to watch a Battle-Brother’s back and support his attacks is key to the squad’s strength and effectiveness. An Oath of Loyalty is a way of strengthening that faith within the squad and boosting a Battle-Brother’s own connection with his Kill-team.
+
+Prerequisite: Tactical Marine or Apothecary
+
+Effect: Those who take the Oath of Loyalty spend time with their Battle-Brothers to strengthen their camaraderie. A Killteam which takes this oath gains a +1 bonus on Cohesion Challenge rolls and their leader may add +10 to all tests to resist Cohesion damage. Squad Mode Abilities: Tactical Spacing, Regroup and Soak Fire.
 
 Table 7–16: Oaths
 
@@ -7488,7 +7774,11 @@ Table 7–16: Oaths
 
 #### OATH OF THE WEAPON
 
-Space Marines drill constantly, and when they are not fighting. they are training for combat. Some Battle-Brothers take this a step further and take oaths to ensure their weapons do not fail them in combat, blessing bolters and chainswords so that the Emperor might ensure their effectiveness against His enemies. Prerequisite: Techmarine or Devastator Marine Effect: Those taking the Oath of the Weapon pray over their weapons before battle and strive to extinguish even the smallest element of chance in their function. A Kill-team which takes this oath may ignore the effects of Jams (see page 249) with their personal weaponry and re-roll Weapon Skill Tests to confirm Righteous Fury (see page 245) with melee weapons for the duration of the Mission. Squad Mode Abilities: Fire Support, Fire for Effect and Tank Buster.
+Space Marines drill constantly, and when they are not fighting. they are training for combat. Some Battle-Brothers take this a step further and take oaths to ensure their weapons do not fail them in combat, blessing bolters and chainswords so that the Emperor might ensure their effectiveness against His enemies.
+
+Prerequisite: Techmarine or Devastator Marine
+
+Effect: Those taking the Oath of the Weapon pray over their weapons before battle and strive to extinguish even the smallest element of chance in their function. A Kill-team which takes this oath may ignore the effects of Jams (see page 249) with their personal weaponry and re-roll Weapon Skill Tests to confirm Righteous Fury (see page 245) with melee weapons for the duration of the Mission. Squad Mode Abilities: Fire Support, Fire for Effect and Tank Buster.
 
 ## ARMING
 

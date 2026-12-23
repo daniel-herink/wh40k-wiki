@@ -4279,7 +4279,13 @@ The arrayed regiments of the Severan Dominate fight much like the regiments of t
 
 #### Armour-Breaker
 
-Tier: 2 Prerequisite: Ballistic Skill 35, Common Lore (Tech) Aptitudes: Ballistic Skill, Finesse Battlefield Requirement: If a Squad destroys three or more enemy vehicles in the course of a single mission, each member gains the ability to purchase the Armour-Breaker Talent. Description: The character has proven himself an expert at taking down enemy armour, and has intimately familiarised himself with the weak points and manoeuvring capabilities of dozens, if not hundreds, of types of enemy vehicles.
+Tier: 2
+
+Prerequisite: Ballistic Skill 35, Common Lore (Tech)
+
+Aptitudes: Ballistic Skill, Finesse
+
+Battlefield Requirement: If a Squad destroys three or more enemy vehicles in the course of a single mission, each member gains the ability to purchase the Armour-Breaker Talent. Description: The character has proven himself an expert at taking down enemy armour, and has intimately familiarised himself with the weak points and manoeuvring capabilities of dozens, if not hundreds, of types of enemy vehicles.
 
 When one of this character’s attacks inflicts Critical Damage on a vehicle, add +2 to the Damage result.
 
@@ -4287,7 +4293,13 @@ Spend a Fate Point after winning an Opposed Willpower Test against a Psyker to p
 
 #### Scourge of War
 
-Tier: 3 Prerequisite: Fellowship 35, Strength 35, Hatred (Severan Dominate or Other) Aptitudes: Leadership, Strength Battlefield Requirement: If a character personally slays at least seven foes and gains four or more Degrees of Success on an Intimidate Test when fighting against the forces of a specific kind of enemy over the course of a single mission, he gains the ability to purchase the Scourge of War Talent. Description: Such is this character’s reputation for cutting a bloody swathe through the forces of the his enemies that traitors shudder at the mention of his name or his unit insignia. On the battlefield, dark whispers say that he is the righteous instrument of the God-Emperor, striking with greatest vengeance upon all betrayers.
+Tier: 3
+
+Prerequisite: Fellowship 35, Strength 35, Hatred (Severan Dominate or Other)
+
+Aptitudes: Leadership, Strength
+
+Battlefield Requirement: If a character personally slays at least seven foes and gains four or more Degrees of Success on an Intimidate Test when fighting against the forces of a specific kind of enemy over the course of a single mission, he gains the ability to purchase the Scourge of War Talent. Description: Such is this character’s reputation for cutting a bloody swathe through the forces of the his enemies that traitors shudder at the mention of his name or his unit insignia. On the battlefield, dark whispers say that he is the righteous instrument of the God-Emperor, striking with greatest vengeance upon all betrayers.
 
 Once per encounter as a Free Action while fighting the chosen foe, this character may spend a Fate Point and make a Challenging (+0) Intimidate Test. If he succeeds, he gains the Fear (1) Trait against the chosen foe until the end of the encounter.
 
@@ -4299,13 +4311,25 @@ Waaagh! Grimtoof fights in massed hordes, led by rampaging Warbosses. A Ork unit
 
 #### Horde Fighter
 
-Tier: 2 Prerequisite: Ballistic Skill 35 Aptitudes: Ballistic Skill, Offence Battlefield Requirement: If a character kills four or more enemy troops with a single attack during a mission, he gains the ability to purchase the Horde Fighter Talent. Description: The character is adept at taking out massed enemy units. If he focuses, he knows just where to place a grenade, rocket, or artillery strike for maximum damage.
+Tier: 2
+
+Prerequisite: Ballistic Skill 35
+
+Aptitudes: Ballistic Skill, Offence
+
+Battlefield Requirement: If a character kills four or more enemy troops with a single attack during a mission, he gains the ability to purchase the Horde Fighter Talent. Description: The character is adept at taking out massed enemy units. If he focuses, he knows just where to place a grenade, rocket, or artillery strike for maximum damage.
 
 When using a weapon with the Blast Quality, this character may spend a Fate Point as a Free Action to increase its Blast Quality by 1d5 until the end of his Turn.
 
 #### Demoralising Decapitation
 
-Tier: 3 Prerequisite: Weapon Skill 40, Fellowship 35, Combat Master Aptitudes: Social, Weapon Skill Battlefield Requirement: If a character fights a Elite-level or Master-level NPC in hand-to-hand combat during a mission without aid and not only survives but wins, he gains the ability to purchase the Demoralising Decapitation Talent. Description: The character has mastered the art of causing panic in an enemy by taking out its leadership, either with a stoic flourish of the blade or a triumphant cry of victory.
+Tier: 3
+
+Prerequisite: Weapon Skill 40, Fellowship 35, Combat Master
+
+Aptitudes: Social, Weapon Skill
+
+Battlefield Requirement: If a character fights a Elite-level or Master-level NPC in hand-to-hand combat during a mission without aid and not only survives but wins, he gains the ability to purchase the Demoralising Decapitation Talent. Description: The character has mastered the art of causing panic in an enemy by taking out its leadership, either with a stoic flourish of the blade or a triumphant cry of victory.
 
 Once per encounter, when the character kills an Elite-level or Master-level foe who is in charge of a unit (whether that enemy is a Formation Overseer or leading individual NPCs), all of that foe’s subordinates who witness the death of their leader must make at a Hard (–20) Willpower Test. Orks affected by this ability do not apply the bonuses from their Mob Rule Trait to the Test. Each foe who fails is shaken by the upset victory and suffers a –10 penalty to all Tests for the remainder of the encounter.
 
@@ -4315,13 +4339,25 @@ The cruel Dark Eldar are masters of small, lightning raids. The Dark Eldar focus
 
 #### Heroic Resilience
 
-Tier: 2 Prerequisite: Willpower 35 Aptitudes: Defence, Willpower Battlefield Requirement: If a character suffers five or more points of Critical Damage in a single battle during a mission (and lives), he gains the ability to purchase the Heroic Resilience Talent. Description: The character can endure exertion that would fell a lesser fighter, pushing past safe limits to finish the fight.
+Tier: 2
+
+Prerequisite: Willpower 35
+
+Aptitudes: Defence, Willpower
+
+Battlefield Requirement: If a character suffers five or more points of Critical Damage in a single battle during a mission (and lives), he gains the ability to purchase the Heroic Resilience Talent. Description: The character can endure exertion that would fell a lesser fighter, pushing past safe limits to finish the fight.
 
 If this character would be rendered unconscious by a Critical Effect or excessive levels of Fatigue, he may make a Challenging (+0) Willpower Test. If he succeeds, he remains conscious, but suffers 1 Damage ignoring Armour and Toughness at the end of each of his Turns. At the beginning of each of his Turns, he may choose to collapse (falling unconscious) to end this effect.
 
 #### Blistering Evasion
 
-Tier: 3 Prerequisite: Perception 35, Dodge +10 or Parry +10 Aptitudes: Perception, Finesse Battlefield Requirement: If a character successfully Evades three consecutive attacks without being struck while on a mission, he gains the ability to purchase the Blistering Evasion Talent. Description: The character has fought foes swifter than himself on numerous occasions, and has learned how to preempt movements too fast for human eyes to track.
+Tier: 3
+
+Prerequisite: Perception 35, Dodge +10 or Parry +10
+
+Aptitudes: Perception, Finesse
+
+Battlefield Requirement: If a character successfully Evades three consecutive attacks without being struck while on a mission, he gains the ability to purchase the Blistering Evasion Talent. Description: The character has fought foes swifter than himself on numerous occasions, and has learned how to preempt movements too fast for human eyes to track.
 
 Whenever this character makes a successful Evasion Test against an attack, he imposes a –10 on Ballistic Skill Tests and Weapon Skill Tests to hit him with attacks until the start of his next Turn.
 
@@ -4333,13 +4369,25 @@ The Kroot are masters of ambush and concealment. Kroot Fighter Talents focus on 
 
 #### Battlefield Awareness
 
-Tier: 2 Prerequisite: Intelligence 30, Perception 30, Scholastic Lore (Tactica Imperialis) Aptitudes: Intelligence, Fieldcraft Battlefield Requirement: If the Squad successfully surprises a group of foes that is attempting to remain concealed (with at least one Degree of Success on its Stealth Test), each member gains the ability to purchase the Battlefield Awareness Talent. Description: The character has a honed his understanding of tactics and battlefield strategy to a razor’s edge, and he is often able to anticipate his enemy’s next move.
+Tier: 2
+
+Prerequisite: Intelligence 30, Perception 30, Scholastic Lore (Tactica Imperialis)
+
+Aptitudes: Intelligence, Fieldcraft
+
+Battlefield Requirement: If the Squad successfully surprises a group of foes that is attempting to remain concealed (with at least one Degree of Success on its Stealth Test), each member gains the ability to purchase the Battlefield Awareness Talent. Description: The character has a honed his understanding of tactics and battlefield strategy to a razor’s edge, and he is often able to anticipate his enemy’s next move.
 
 Whenever this character spends a Fate Point to re-roll a failed Perception Test, roll 1d10. On a result of 9, he regains the spent Fate Point (he still gains the benefit of spending it).
 
 #### Jungle Stalker
 
-Tier: 3 Prerequisite: Perception 35, Toughness 35, Survival +10 Aptitudes: Fieldcraft, Perception Battlefield Requirement: If a character catches at least three foes unawares in a forest, jungle, or similar area over the course of a single mission, he gains the ability to purchase the Jungle Stalker Talent. Description: The character is a master of jungle and forest fighting, slinking through the shadows to strike at his foes.
+Tier: 3
+
+Prerequisite: Perception 35, Toughness 35, Survival +10
+
+Aptitudes: Fieldcraft, Perception
+
+Battlefield Requirement: If a character catches at least three foes unawares in a forest, jungle, or similar area over the course of a single mission, he gains the ability to purchase the Jungle Stalker Talent. Description: The character is a master of jungle and forest fighting, slinking through the shadows to strike at his foes.
 
 This character counts any Cover provided by dense foliage, wooded forests, and other, similar natural environments as providing an additional +2 AP to himself and any allies within 5 metres.
 
@@ -4349,13 +4397,25 @@ The servants of the Ruinous Powers are terrifying to the uninitiated, and the th
 
 #### Shield of Piety
 
-Tier: 2 Prerequisite: Fellowship 30, Willpower 30, Unshakeable Faith Aptitudes: Defence, Fellowship Battlefield Requirement: If the Squad succeeds on three or more Fear Tests or Malignancy Tests (or any combination of the two totalling 3 successful Tests) over the course of a single mission, each member of the Squad gains the ability to purchase the Shield of Piety Talent. Description: The character has learned to share a portion of his unwavering faith with those around him. He is a bulwark of calm and resilience, even in the most horrific circumstances, and can use his oratory skills to keep the minds of those around him clear of the taint of madness and Chaos.
+Tier: 2
+
+Prerequisite: Fellowship 30, Willpower 30, Unshakeable Faith
+
+Aptitudes: Defence, Fellowship
+
+Battlefield Requirement: If the Squad succeeds on three or more Fear Tests or Malignancy Tests (or any combination of the two totalling 3 successful Tests) over the course of a single mission, each member of the Squad gains the ability to purchase the Shield of Piety Talent. Description: The character has learned to share a portion of his unwavering faith with those around him. He is a bulwark of calm and resilience, even in the most horrific circumstances, and can use his oratory skills to keep the minds of those around him clear of the taint of madness and Chaos.
 
 Whenever a member of his Squad within communication range would gain Corruption Points or Insanity Points, this character may spend a Fate Point and make a Difficult (–10) Fellowship Test as a Reaction. If he succeeds, that character gains 1d5 fewer Insanity Points or Corruption Points (to a minimum of 0) instead.
 
 #### Warp Banisher
 
-Tier: 3 Prerequisite: Willpower 40, Resistance (Psychic Powers) Aptitudes: Psyker, Willpower Battlefield Requirement: If a character succeeds on an Opposed Willpower Test to resist the effects of a Psychic Power by four or more Degrees of Success while on a mission, he gains the ability to purchase the Warp Banisher Talent. Description: This character’s mind is extraordinarily resilient against the power of the witch, allowing him to throw off foul sorceries and other attempts to pry into his mental realm and subvert him from within.
+Tier: 3
+
+Prerequisite: Willpower 40, Resistance (Psychic Powers)
+
+Aptitudes: Psyker, Willpower
+
+Battlefield Requirement: If a character succeeds on an Opposed Willpower Test to resist the effects of a Psychic Power by four or more Degrees of Success while on a mission, he gains the ability to purchase the Warp Banisher Talent. Description: This character’s mind is extraordinarily resilient against the power of the witch, allowing him to throw off foul sorceries and other attempts to pry into his mental realm and subvert him from within.
 
 Whenever this character succeeds on an Opposed Willpower Test to resist the effects of a Psychic Power, he may spend a Fate Point. If he does so, the enemy who targeted him with the Psychic Power cannot use Psychic Powers until the end of its next Turn. If that enemy has the Daemonic Trait, it also suffers 1d5 Energy Damage with the Sanctified Quality that ignores its Armour and Toughness Bonus.
 

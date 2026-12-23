@@ -1,8 +1,8 @@
 {
  "slug": "dh2-enemies-beyond",
  "pages": 146,
- "chars": 639567,
- "avg_chars": 4380,
+ "chars": 639678,
+ "avg_chars": 4381,
  "empty_pages": [
   1,
   2,
@@ -19,6 +19,6 @@
  "tables_rendered": 6,
  "lig_joins": 1,
  "dup_ratio": 0.0,
- "seconds": 28.8,
+ "seconds": 24.9,
  "error": null
 }

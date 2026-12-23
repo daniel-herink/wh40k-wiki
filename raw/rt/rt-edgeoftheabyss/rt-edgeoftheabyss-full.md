@@ -955,7 +955,9 @@ Beyond the Imperium’s borders, the untamed wilds of space hold myriad threats 
 
 Some of the adversaries presented here are extremely dangerous individuals, meant to be rivals or even nemesis to Explorers. Therefore, some may have this Talent. TOUCHED BY THE FATES (TALENT)
 
-Prerequisites: Non-player Characters only, must have free will, may not be applied to Daemons or other nonliving creatures. The NPC has a number of Fate Points equal to half his Willpower Bonus (rounding up). He may use these Fate Points in the exact same way as an Explorer, and may even “burn” a Fate Point to survive death and destruction. In addition, the rules for Righteous Fury apply to this character.
+Prerequisites: Non-player Characters only, must have free will, may not be applied to Daemons or other nonliving creatures.
+
+The NPC has a number of Fate Points equal to half his Willpower Bonus (rounding up). He may use these Fate Points in the exact same way as an Explorer, and may even “burn” a Fate Point to survive death and destruction. In addition, the rules for Righteous Fury apply to this character.
 
 ## The Orks of Undred-Undred Teef
 
@@ -1612,11 +1614,19 @@ The ways that a psyker can manifest his formidable powers are almost limitless. 
 
 #### AGONISING GRASP
 
-Value: 300 xp Prerequisites: None Focus Power Test: Opposed Willpower Range: 4m x Psy Rating With a simple hand gesture, the psyker seizes the target’s vital organs with his mind, squeezing and twisting to cause agonising pain and bleeding. The psyker selects one target within range and makes an Opposed Willpower Test (the Focus Power Test) with the target. If the target loses the test, it is stunned for one round, plus one additional round for every degree of success the psyker beat it by. If it loses by four degrees or more, it also takes 1d5 R damage not reduced by armour or Toughness Bonus from internal injuries. This power has no affect against non-living creatures or targets with the Machine Trait.
+Value: 300 xp
+
+Prerequisites: None
+
+Focus Power Test: Opposed Willpower Range: 4m x Psy Rating With a simple hand gesture, the psyker seizes the target’s vital organs with his mind, squeezing and twisting to cause agonising pain and bleeding. The psyker selects one target within range and makes an Opposed Willpower Test (the Focus Power Test) with the target. If the target loses the test, it is stunned for one round, plus one additional round for every degree of success the psyker beat it by. If it loses by four degrees or more, it also takes 1d5 R damage not reduced by armour or Toughness Bonus from internal injuries. This power has no affect against non-living creatures or targets with the Machine Trait.
 
 #### DARK CURSE
 
-Value: 300 xp Prerequisites: Warp Secrets Focus Power Test: Opposed Willpower Range: 10m x Psy Rating The psyker opens his senses to the warp, influencing the malign energies to blight and curse a victim. The psyker makes an Opposed Willpower Test (the Focus Power Test) with one target within range. If the psyker wins, the target suffers a –10 to all Skill and Characteristic Tests for one hour, plus one additional hour for every degree of success the psyker beat the target by. If the psyker wins and scores three or more degrees of success on his Test, he can choose to blind or deafen the target in addition to the other penalties (provided the target has eyes or ears). Blood wells up within the target’s eyes or ears and it is blinded or deafened for one hour. If the psyker wins and scores five or more degrees of success, he can permanently blind or deafen the target (again, assuming the target can be deafened or blinded). The target’s eyes or ears rupture in a shower of blood, dealing 2d5 Rending
+Value: 300 xp
+
+Prerequisites: Warp Secrets
+
+Focus Power Test: Opposed Willpower Range: 10m x Psy Rating The psyker opens his senses to the warp, influencing the malign energies to blight and curse a victim. The psyker makes an Opposed Willpower Test (the Focus Power Test) with one target within range. If the psyker wins, the target suffers a –10 to all Skill and Characteristic Tests for one hour, plus one additional hour for every degree of success the psyker beat the target by. If the psyker wins and scores three or more degrees of success on his Test, he can choose to blind or deafen the target in addition to the other penalties (provided the target has eyes or ears). Blood wells up within the target’s eyes or ears and it is blinded or deafened for one hour. If the psyker wins and scores five or more degrees of success, he can permanently blind or deafen the target (again, assuming the target can be deafened or blinded). The target’s eyes or ears rupture in a shower of blood, dealing 2d5 Rending
 
 <!-- page 84 -->
 
@@ -1624,19 +1634,35 @@ damage to the head location and permanently blinding or deafening the target (if
 
 #### FLESH WARP
 
-Value: 200 xp Prerequisites: None Focus Power Test: Willpower Range: Self The psyker can mould his flesh like others would mould clay, making himself stronger, tougher, or faster. However, every change comes with a price. If the psyker succeeds on his Focus Power Test, he may increase one of the following Characteristics by 1d10 plus 1 additional point per Psy Rating: Strength, Toughness, or Agility. However, he must decrease one of the other three Characteristics by 1d5. These changes only last as long as the technique is sustained. If the psyker succeeds on his Focus Power Test by two or more degrees, he may alter his appearance. Gender, height, and body mass must remain the same, as must eye-colour. However the psyker can change hair colour, skin tone, muscle tone, and even apparent age—within 10 years of his actual age.
+Value: 200 xp
+
+Prerequisites: None
+
+Focus Power Test: Willpower Range: Self The psyker can mould his flesh like others would mould clay, making himself stronger, tougher, or faster. However, every change comes with a price. If the psyker succeeds on his Focus Power Test, he may increase one of the following Characteristics by 1d10 plus 1 additional point per Psy Rating: Strength, Toughness, or Agility. However, he must decrease one of the other three Characteristics by 1d5. These changes only last as long as the technique is sustained. If the psyker succeeds on his Focus Power Test by two or more degrees, he may alter his appearance. Gender, height, and body mass must remain the same, as must eye-colour. However the psyker can change hair colour, skin tone, muscle tone, and even apparent age—within 10 years of his actual age.
 
 #### SERPENT’S SCALES
 
-Value: 300 xp Prerequisites: Flesh Warp Focus Power Test: Willpower Range: Self The psyker warps his flesh into something alien and utterly terrible. His skin hardens into rough scales, his arms ripple with cords of muscle, and his hands warp into sharp talons. The psyker increases his Strength (not Strength Bonus) by a value equal to twice his Psy Rating, and gains additional AP equal to his Psy Rating to all locations that stacks with any armour he may be wearing. He cannot use weapons, however both of his hands count as melee weapons that deal 1d10+SB Rending Damage with the Toxic Quality.
+Value: 300 xp
+
+Prerequisites: Flesh Warp
+
+Focus Power Test: Willpower Range: Self The psyker warps his flesh into something alien and utterly terrible. His skin hardens into rough scales, his arms ripple with cords of muscle, and his hands warp into sharp talons. The psyker increases his Strength (not Strength Bonus) by a value equal to twice his Psy Rating, and gains additional AP equal to his Psy Rating to all locations that stacks with any armour he may be wearing. He cannot use weapons, however both of his hands count as melee weapons that deal 1d10+SB Rending Damage with the Toxic Quality.
 
 #### SUMMON DAEMON
 
-Value: 700 xp Prerequisites: Warp Secrets or Warpfire, Dark Curse Focus Power Test: Opposed Willpower Range: 1m The psyker’s mind descends into the warp, making contact with one of its nefarious denizens. Through force of will, the psyker attempts to compel the creature to do his bidding, though the process scars his soul. The psyker selects a Daemon to compel (what Daemons may be available are up to the GM), but must select one with a lower Willpower than the psyker. The power takes three rounds to manifest, during which the psyker may not move or take any action. At the end of the three rounds, the pysker must make an Opposed Willpower Test (the Focus Power Test), with the Daemon. Should he win the Test, the daemon appears within one metre of the psyker, under his control. He directs its actions, and it attacks targets of his choice. Each five rounds the psyker must spend a half action to make an Opposed Willpower Test with the Daemon—if he fails or loses the test the Daemon breaks free from his control and immediately attacks the fool that summoned it. It will remain for five rounds before vanishing. If the psyker wins, he can chose to direct its actions for another five rounds, or banish it back into the warp. Such is the nature of this power that the psyker gains 1d10+4 Corruption Points for manifesting it. In addition, if he ever rolls Dark Summoning on the Perils of the Warp Table, the daemon that appears will be one of the daemons he summons or has summoned in the past, eager for revenge.
+Value: 700 xp
+
+Prerequisites: Warp Secrets or Warpfire, Dark Curse
+
+Focus Power Test: Opposed Willpower Range: 1m The psyker’s mind descends into the warp, making contact with one of its nefarious denizens. Through force of will, the psyker attempts to compel the creature to do his bidding, though the process scars his soul. The psyker selects a Daemon to compel (what Daemons may be available are up to the GM), but must select one with a lower Willpower than the psyker. The power takes three rounds to manifest, during which the psyker may not move or take any action. At the end of the three rounds, the pysker must make an Opposed Willpower Test (the Focus Power Test), with the Daemon. Should he win the Test, the daemon appears within one metre of the psyker, under his control. He directs its actions, and it attacks targets of his choice. Each five rounds the psyker must spend a half action to make an Opposed Willpower Test with the Daemon—if he fails or loses the test the Daemon breaks free from his control and immediately attacks the fool that summoned it. It will remain for five rounds before vanishing. If the psyker wins, he can chose to direct its actions for another five rounds, or banish it back into the warp. Such is the nature of this power that the psyker gains 1d10+4 Corruption Points for manifesting it. In addition, if he ever rolls Dark Summoning on the Perils of the Warp Table, the daemon that appears will be one of the daemons he summons or has summoned in the past, eager for revenge.
 
 #### TIDE OF LIES
 
-Value: 500 xp Prerequisites: Warp Secrets Focus Power Test: Opposed Willpower Range: 5m x Psy Rating The psyker’s mind descends into the warp, whispering lies and half-truths into the ears of his enemies, overcoming their senses and turning them against their fellows. The psyker makes an Opposed Willpower Test (the Focus Power Test) against a number of targets equal to his Psy Rating within range. If he wins the Test, he can choose one of the following effects.
+Value: 500 xp
+
+Prerequisites: Warp Secrets
+
+Focus Power Test: Opposed Willpower Range: 5m x Psy Rating The psyker’s mind descends into the warp, whispering lies and half-truths into the ears of his enemies, overcoming their senses and turning them against their fellows. The psyker makes an Opposed Willpower Test (the Focus Power Test) against a number of targets equal to his Psy Rating within range. If he wins the Test, he can choose one of the following effects.
 
 41 n, 001.816.M allachai Ster Journals of M From the day. It scourge to this e to fight its , and I continu e to combating edicated my lif rsion I have d haos is a perve The taint of C ave seen e increase. I h heir foul scourg ave only seen t e, however, I h in the Expans ver my years ke up gladly. O is a task I ta ture Vall. f that foul crea barbed ships o e burned by the peror, only to b ight of the Em turned to the l savage worlds far too many are slain. eror when they reach the Emp rey their souls guess, and p uity I can only rvivors on Iniq s await the su What horror ders of the he Rogue Tra rock, and if t d world to bed rn that tainte a host and bu I would raise in my power, If it was rds fall Sadly, my wo do this deed. the strength to y would have ng enough, the eir squabbles lo put aside th Expanse could on deaf ears.
 
@@ -1650,11 +1676,19 @@ He can force his targets to believe one falsehood for a number of minutes equal 
 
 #### WARPFIRE
 
-Value: 200 xp Prerequisites: None Focus Power Test: Willpower Range: 5m x Psy Rating The psyker ignites the very air with the power of the warp, hurling balls of multi-hued flame at his unfortunate target. The psyker makes a Willpower Test (the Focus Power Test) to hurl warpfire at a single target within range. The target may dodge the attack, but suffers a –10 penalty to the Dodge Test for every degree of success the psyker scores on his Focus Power Test. The attack deals 1d10 E damage with +1 Damage per Psy Rating. The target must also make an Agility Test or be set on fire.
+Value: 200 xp
+
+Prerequisites: None
+
+Focus Power Test: Willpower Range: 5m x Psy Rating The psyker ignites the very air with the power of the warp, hurling balls of multi-hued flame at his unfortunate target. The psyker makes a Willpower Test (the Focus Power Test) to hurl warpfire at a single target within range. The target may dodge the attack, but suffers a –10 penalty to the Dodge Test for every degree of success the psyker scores on his Focus Power Test. The attack deals 1d10 E damage with +1 Damage per Psy Rating. The target must also make an Agility Test or be set on fire.
 
 #### WARP SECRETS
 
-Value: 100 xp Prerequisites: None Focus Power Test: Willpower Range: Self The psyker listens to the whispers of the denizens of the warp, learning secrets and gaining hits of things yet to come. If the psyker succeeds on his Focus Power Test, he gains a +10 bonus to one WS, BS, or Skill Test every round for one round, plus one additional round for every degree of success. The bonus takes effect at the start of the psyker’s next turn. Alternatively, the psyker can learn one secret about one target within line of sight. The GM determines what secret to reveal, and should moderate how important the secret is based on how many degrees of success the psyker scores on his Focus Power Test. However, before revealing the secret,
+Value: 100 xp
+
+Prerequisites: None
+
+Focus Power Test: Willpower Range: Self The psyker listens to the whispers of the denizens of the warp, learning secrets and gaining hits of things yet to come. If the psyker succeeds on his Focus Power Test, he gains a +10 bonus to one WS, BS, or Skill Test every round for one round, plus one additional round for every degree of success. The bonus takes effect at the start of the psyker’s next turn. Alternatively, the psyker can learn one secret about one target within line of sight. The GM determines what secret to reveal, and should moderate how important the secret is based on how many degrees of success the psyker scores on his Focus Power Test. However, before revealing the secret,
 
 the GM should roll secretly to see if the secret is true or not— the warp is fickle and often deceitful. On an 80 or higher, the warp lies to the psyker, and the GM should make up a falsehood to reveal instead. Decrease the threshold by 10 for every degree of success the psyker scored on his Focus Power Test (the more important the secret, the less likely it’s true).
 
@@ -1678,15 +1712,21 @@ In ROGUE TRADER, the powers sorcerers have access to are the same as those avail
 
 #### Sorcerer (Talent)
 
-Prerequisites: Intelligence 35, Forbidden Lore (Warp or Daemonology), Scholastic Lore (Occult). The Explorer has mastered the basics of Sorcery. He may choose any one Psychic Technique (not Navigator Power) with an xp cost of 200 or less that he may now use as a sorcerous power. He is not required to pay the xp cost of the Psychic Technique, as this is already included in the Sorcerer Talent. However, he must follow any prerequisites for the Psychic Technique. He may use this power as if he was a Psyker with a Psy Rating equal to half his unmodified Intelligence Bonus (no benefits from Unnatural Intelligence, for example). The Focus Power Test for this power becomes Intelligence for the Explorer. If the Test was Opposed Willpower originally, the Explorer will use his Intelligence, although his opponents use Willpower.
+Prerequisites: Intelligence 35, Forbidden Lore (Warp or Daemonology), Scholastic Lore (Occult).
+
+The Explorer has mastered the basics of Sorcery. He may choose any one Psychic Technique (not Navigator Power) with an xp cost of 200 or less that he may now use as a sorcerous power. He is not required to pay the xp cost of the Psychic Technique, as this is already included in the Sorcerer Talent. However, he must follow any prerequisites for the Psychic Technique. He may use this power as if he was a Psyker with a Psy Rating equal to half his unmodified Intelligence Bonus (no benefits from Unnatural Intelligence, for example). The Focus Power Test for this power becomes Intelligence for the Explorer. If the Test was Opposed Willpower originally, the Explorer will use his Intelligence, although his opponents use Willpower.
 
 #### Master Sorcerer (Talent)
 
-Prerequisites: Sorcerer, Intelligence 45, Forbidden Lore (Warp or Daemonology)+10, Scholastic Lore (Occult)+10. The Explorer has become a master of the forbidden arts. When using his sorcerous powers, he may use them as if he is a Psyker with a Psy Rating equal to his full unmodified Intelligence Bonus.
+Prerequisites: Sorcerer, Intelligence 45, Forbidden Lore (Warp or Daemonology)+10, Scholastic Lore (Occult)+10.
+
+The Explorer has become a master of the forbidden arts. When using his sorcerous powers, he may use them as if he is a Psyker with a Psy Rating equal to his full unmodified Intelligence Bonus.
 
 #### Sorcerous Power (Talent)
 
-Prerequisites: Sorcerer The Explorer has mastered another forbidden sorcerous power. He may choose any one Psychic Technique, paying the
+Prerequisites: Sorcerer
+
+The Explorer has mastered another forbidden sorcerous power. He may choose any one Psychic Technique, paying the
 
 Sorcery Talents are available to anyone to take, with the exception of player characters who are Untouchables or otherwise completely isolated from the Warp (if there is some question as to who may qualify this, the final determination is up to the GM). Anyone may take these Talents, even psykers, provided they meet the prerequisites listed before each Talent, and the prerequisites listed below. A source of learning. All sorcerers must have access to some source of knowledge from which they can learn the sorcerous arts. What form this source takes is a matter of roleplaying more than rules, and should be determined by the GM and the player. Some likely sources include: • Ancient tomes and grimoires containing information on the Daemonic and malefic, preferably written by other sorcerers. • Another sorcerer willing to take on an apprentice. • A dark pact through a fell power of the warp, such as a daemon or another warp entity. It is up for the GM to determine whether the source is authentic or truthful enough to provide actual information, or if it will simply lead the player’s character astray and teach him nothing of value. Time for study. Each time a sorcerer takes a new sorcery Talent, he must spend a great deal of time learning to use his abilities. Before he can utilise his Talent, he must spend time equal to 2d10 weeks minus his Intelligence bonus—to a minimum of one week—studying his source of learning. Spend Experience Points. Each sorcery Talent should always cost a certain amount of Experience Points. Since these are essentially Elite Advances, the GM is the final arbitrator of how much these cost. However, provided here are several guidelines, and unless the GM has a very good reason, the xp cost should never be less than what is listed here. • Sorcerer: 750 xp • Master Sorcerer: 1000 xp • Sorcerous Power: The xp cost of the psychic power +250 additional xp.
 
@@ -1826,7 +1866,9 @@ Their position weakened, House Krin worked hard to reclaim what it had lost, tur
 
 #### ENDEAVOUR COMPONENT: BACKING FROM HOUSE KRIN
 
-Requirement: The Explorers must have a Profit Factor of 45, or a Profit Factor of 35 and the Peer (Nobility) Talent to use this Endeavour Component. Every year, dozens of Rogue Traders deal with House Krin for loans, using the finances obtained to fund a planned expedition. Successfully negotiating for backing of this sort is a tricky matter, for House Krin’s brokers are skilled, cunning
+Requirement: The Explorers must have a Profit Factor of 45, or a Profit Factor of 35 and the Peer (Nobility) Talent to use this Endeavour Component.
+
+Every year, dozens of Rogue Traders deal with House Krin for loans, using the finances obtained to fund a planned expedition. Successfully negotiating for backing of this sort is a tricky matter, for House Krin’s brokers are skilled, cunning
 
 <!-- page 94 -->
 
@@ -1844,7 +1886,9 @@ Unfettered by the laws of the Imperium, and able to exert its power across the b
 
 #### ENDEAVOUR COMPONENT: CONTACTS IN THE KASBALLICA
 
-Requirement: Must either have the Peer (Underworld) Talent, or have dealt with the Kasballica Mission before. The Kasballica Mission is always attempting to deal more closely and more effectively with Rogue Traders, and a few of the more unscrupulous Rogue Traders have seen the advantages this sort of arrangement could have. With greater access
+Requirement: Must either have the Peer (Underworld) Talent, or have dealt with the Kasballica Mission before.
+
+The Kasballica Mission is always attempting to deal more closely and more effectively with Rogue Traders, and a few of the more unscrupulous Rogue Traders have seen the advantages this sort of arrangement could have. With greater access
 
 <!-- page 95 -->
 
@@ -1862,7 +1906,9 @@ often contain those of less beneficent motives. More than one Rogue Trader has b
 
 #### ENDEAVOUR COMPONENT: ASCELINITE PILGRIMS
 
-Requirement: None So eager are the Apostles of Saint Asceline to voyage to new worlds, that they can normally be relied upon to gather in large numbers, eager to aid those that would convey them across the void. Carrying a pilgrimage of Ascelinites can be of benefit to a Rogue Trader, helping to convert native populations to the worship of the Emperor, or becoming colonists, eager settle newly-discovered worlds. A cunning Rogue Trader can turn an Ascelinite Pilgrimage to his advantage in a number of situations. Taking aboard Ascelinite Pilgrims reduces Crew Morale by 1, as supplies are stretched a little bit more thinly by the additional passengers, but while they remain on board, they grant an additional 50 Achievement Points towards completing any Creed objective.
+Requirement: None
+
+So eager are the Apostles of Saint Asceline to voyage to new worlds, that they can normally be relied upon to gather in large numbers, eager to aid those that would convey them across the void. Carrying a pilgrimage of Ascelinites can be of benefit to a Rogue Trader, helping to convert native populations to the worship of the Emperor, or becoming colonists, eager settle newly-discovered worlds. A cunning Rogue Trader can turn an Ascelinite Pilgrimage to his advantage in a number of situations. Taking aboard Ascelinite Pilgrims reduces Crew Morale by 1, as supplies are stretched a little bit more thinly by the additional passengers, but while they remain on board, they grant an additional 50 Achievement Points towards completing any Creed objective.
 
 ## THE INQUISITION
 
@@ -1876,7 +1922,9 @@ The various threats and conspiracies that lurk within the Calixis Sector alone a
 
 #### ENDEAVOUR COMPONENT: INQUISITORIAL ATTENTIONS
 
-Requirements: None The Inquisition or its agents have contacted a Rogue Trader, demanding his cooperation and aid in a secret matter. This may range from simply transporting a team of Throne Agents to a far-flung location to aiding in a full-scale military campaign. Often, the Rogue Trader may not even know the point of what he has been contracted to do, simply the requirements he must complete. This Endeavour Component is unique in that the Rogue Trader does not seek it out. The Inquisition chooses the Rogue Trader, based on their own unknowable criteria. They will request some sort of service. If the service is performed satisfactorily, the Rogue Trader receives 100 Achievement Points towards any objective he is working towards. If the task is performed especially well, he and his crew also receive the Peer (Inquisition) Talent. However, the consequences of failing the Inquisition are always dire.
+Requirements: None
+
+The Inquisition or its agents have contacted a Rogue Trader, demanding his cooperation and aid in a secret matter. This may range from simply transporting a team of Throne Agents to a far-flung location to aiding in a full-scale military campaign. Often, the Rogue Trader may not even know the point of what he has been contracted to do, simply the requirements he must complete. This Endeavour Component is unique in that the Rogue Trader does not seek it out. The Inquisition chooses the Rogue Trader, based on their own unknowable criteria. They will request some sort of service. If the service is performed satisfactorily, the Rogue Trader receives 100 Achievement Points towards any objective he is working towards. If the task is performed especially well, he and his crew also receive the Peer (Inquisition) Talent. However, the consequences of failing the Inquisition are always dire.
 
 <!-- page 97 -->
 
@@ -1914,7 +1962,9 @@ sighting another fleet, similar in size but in another neighbouring system. Spre
 
 #### ENDEAVOUR COMPONENT: COMMISSIONED BY THE IMPERIAL NAVY
 
-Requirement: Must either have the Peer (Imperial Navy) Talent, or some other relationship with the Imperial Navy (perhaps on one Explorer’s Origin Path). The Confederacy preys on the weak, but reserve their most heated ire for anyone they come across with close ties to the Imperium. Often, this means Rogue Traders feel the brunt of their wrath. In response, however, the Imperial Navy squadrons of Passage Watch 27 Est have been ordered to eliminate this insult to the Imperium. In fact, it is rumoured they are charged with this task by shadowy forces high up in the Imperial hierarchy, those with a deeper interest in the Contessas. However, space is large, and Battlefleet Koronus has paid handsomely for those willing to destroy their foes in the Imperium’s name. This Component can be included in an Endeavour the Contessas have become involved in. Perhaps they attack the Explorers in the midst of an unrelated task, or the Explorers find a valuable system under the Contessas’ control. In any case, they can make their elimination profitable by dealing with the Imperial Navy. Should an arrangement be settled, the Explorers can earn 50 Achievement Points for every vessel of frigate size or smaller captured or destroyed and 75 for anything larger. They can also keep the ships they capture, provided they can assure the Navy they won’t end up in the Confederacy’s hands.
+Requirement: Must either have the Peer (Imperial Navy) Talent, or some other relationship with the Imperial Navy (perhaps on one Explorer’s Origin Path).
+
+The Confederacy preys on the weak, but reserve their most heated ire for anyone they come across with close ties to the Imperium. Often, this means Rogue Traders feel the brunt of their wrath. In response, however, the Imperial Navy squadrons of Passage Watch 27 Est have been ordered to eliminate this insult to the Imperium. In fact, it is rumoured they are charged with this task by shadowy forces high up in the Imperial hierarchy, those with a deeper interest in the Contessas. However, space is large, and Battlefleet Koronus has paid handsomely for those willing to destroy their foes in the Imperium’s name. This Component can be included in an Endeavour the Contessas have become involved in. Perhaps they attack the Explorers in the midst of an unrelated task, or the Explorers find a valuable system under the Contessas’ control. In any case, they can make their elimination profitable by dealing with the Imperial Navy. Should an arrangement be settled, the Explorers can earn 50 Achievement Points for every vessel of frigate size or smaller captured or destroyed and 75 for anything larger. They can also keep the ships they capture, provided they can assure the Navy they won’t end up in the Confederacy’s hands.
 
 ## SALVATORUM LABORUS
 
@@ -1940,7 +1990,9 @@ No Salvatorum missionaries advertise their affiliation with the sect except to o
 
 #### HELP THE SALVATORUM LABORUS CADRE
 
-Requirement: Must either have the Peer (Ecclesiarchy) Talent, Peer (Rogue Traders) Talent, or the Peer (Workers) Talent, depending. Must be embarked on an Endeavour that the Salvatorum Laborus has taken an interest in. This Component can be included in any Endeavour that the Salvatorum Laborus has taken an interest in and decided to become involved in. Due to their interests, this is most likely to be a Creed Endeavour, but it is not limited to Creed Endeavours. The Salvatorum Laborus might want to accompany a military expedition to help convert recently pacified forces, or an exploration mission in case it discovers a heathen world. In any case, this Endeavour Component can be added once the Explorers realize that members of the Salvatorum Laborus have become involved with their Endeavour. At this point, they can decide how to deal with them. Some Rogue Traders might decide on a simple but direct approach, eliminating the Salvatorum agents and capturing their leaders. It is likely puritan-minded members of the Ecclesiarchy or Ordo Hereticus, or vindictive Rogue Traders such as Lord- Admiral Bastille the Seventh would reward the Explorers handsomely to receive the leaders of a Salvatorum cell alive. However, this is not an easy task, as the agents of Salvatorum Laborus will fight hard and possibly even rally members of the Rogue Trader’s own crew to their cause. On the other hand, the Explorers could choose to support the actions of the Laborus agents, reasoning that it is better to direct their actions and position ones self to benefit from them. How they do this depends on the Salvatorum Laborus’s goals, and the goals of the Explorer’s Endeavour. They could adjust the Endeavour to benefit from Laborus’s efforts, or even redirect the Salvatorum Laborus’s attentions onto the Endeavour of a rival. Either way, should the Explorers be able to benefit from the Salvatorum Laborus, they gain an additional 50 Achievement Points towards completing any objective they are working on.
+Requirement: Must either have the Peer (Ecclesiarchy) Talent, Peer (Rogue Traders) Talent, or the Peer (Workers) Talent, depending. Must be embarked on an Endeavour that the Salvatorum Laborus has taken an interest in.
+
+This Component can be included in any Endeavour that the Salvatorum Laborus has taken an interest in and decided to become involved in. Due to their interests, this is most likely to be a Creed Endeavour, but it is not limited to Creed Endeavours. The Salvatorum Laborus might want to accompany a military expedition to help convert recently pacified forces, or an exploration mission in case it discovers a heathen world. In any case, this Endeavour Component can be added once the Explorers realize that members of the Salvatorum Laborus have become involved with their Endeavour. At this point, they can decide how to deal with them. Some Rogue Traders might decide on a simple but direct approach, eliminating the Salvatorum agents and capturing their leaders. It is likely puritan-minded members of the Ecclesiarchy or Ordo Hereticus, or vindictive Rogue Traders such as Lord- Admiral Bastille the Seventh would reward the Explorers handsomely to receive the leaders of a Salvatorum cell alive. However, this is not an easy task, as the agents of Salvatorum Laborus will fight hard and possibly even rally members of the Rogue Trader’s own crew to their cause. On the other hand, the Explorers could choose to support the actions of the Laborus agents, reasoning that it is better to direct their actions and position ones self to benefit from them. How they do this depends on the Salvatorum Laborus’s goals, and the goals of the Explorer’s Endeavour. They could adjust the Endeavour to benefit from Laborus’s efforts, or even redirect the Salvatorum Laborus’s attentions onto the Endeavour of a rival. Either way, should the Explorers be able to benefit from the Salvatorum Laborus, they gain an additional 50 Achievement Points towards completing any objective they are working on.
 
 <!-- page 100 -->
 
@@ -2288,13 +2340,25 @@ Vaults of the Forgotten introduces the Explorers to a location and situation in 
 
 There are a number of ways Vaults of the Forgotten can be integrated into an existing campaign, a few examples of which are presented below. As the expedition to Egaria Omega has been sponsored by the Kasballica Mission, which is based on Footfall, these adventure seeds all assume that the PCs have at some point stopped off there and got themselves involved, one way or another, in this undertaking. If this is not convenient to the GM (perhaps because the Explorers dare not set foot there having made powerful enemies!) then the business of buying in to the venture could always have been conducted elsewhere, or by brokers and agents of the Explorers’ dynasty. Each of these Adventure Seeds is an Endeavour (see page 279 of ROGUE TRADER). If the group does not meet an Endeavour’s Requirements, then doing so could either form part of the adventure, the GM could forego the requirement, or he could simply choose one that does apply. ADVENTURE SEED 1: A SIMPLE CONTRACT
 
-Lesser, +1 Profit Factor, Trade The Explorers have been commissioned to make a supply run to the Egaria Omega expedition, payment being offered as a stake in its outcome. They are not made aware that the patrons of the expedition are the agents of the Kasballica Mission, though they may find this out during the adventure itself. Ferrying the supplies from their vessel to the surface should take around twelve hours, during which time the Explorers have plenty of opportunity to interact with the staff and become embroiled in unfolding events. Requirements: The Explorer’s vessel must have the Cargo Hold and Lighter Bay Supplemental Component. ADVENTURE SEED 2: AGENTS OF THE MISSION
+Lesser, +1 Profit Factor, Trade The Explorers have been commissioned to make a supply run to the Egaria Omega expedition, payment being offered as a stake in its outcome. They are not made aware that the patrons of the expedition are the agents of the Kasballica Mission, though they may find this out during the adventure itself. Ferrying the supplies from their vessel to the surface should take around twelve hours, during which time the Explorers have plenty of opportunity to interact with the staff and become embroiled in unfolding events.
 
-Lesser, +1 or 2 Profit Factor, Criminal The Explorers have connections with the Mission and have been asked to visit the expedition to find out why it has yet to deliver any results. The Explorers can handle this task however they like, interviewing the overseer, touring the site and interacting with the staff. Requirements: At least one of the Explorers must have the Good Reputation (Underworld) Talent, in which case this Endeavour will earn +1 Profit Factor, or the Peer (Underworld) Talent, which will earn them +2 Profit Factor (the Kasballica Mission is willing to pay well for the best!). ADVENTURE SEED 3: WINDFALL
+Requirements: The Explorer’s vessel must have the Cargo Hold and Lighter Bay Supplemental Component. ADVENTURE SEED 2: AGENTS OF THE MISSION
 
-Greater, +3 Profit Factor, Trade One of the group has won a cut in the Egaria Omega expedition in a high-stakes game of regicide in one of the less respectable gambling dens of Footfall. The visit to Egaria Omega has been arranged so that the Explorers can familiarise themselves with the undertaking, and events proceed from there. Requirements: The group must have a Profit Factor of at least 40 (it was a high stakes game that not just anyone was allowed to enter!) ADVENTURE SEED 4: A DEAL TOO GOOD TO PASS UP
+Lesser, +1 or 2 Profit Factor, Criminal The Explorers have connections with the Mission and have been asked to visit the expedition to find out why it has yet to deliver any results. The Explorers can handle this task however they like, interviewing the overseer, touring the site and interacting with the staff.
 
-Greater, +x Profit Factor, Special Agents of the Kasballica Mission have approached the Explorers and offered them a stake in the Egaria Omega expedition. They are visiting in order to size up the offer before putting their money where their mouth is. Requirements: The group must stake between two and four points of their Profit Factor in their investment in the expedition. If the Endeavour is successful, they receive double that number of points back. If it is not, they lose the points from their total.
+Requirements: At least one of the Explorers must have the Good Reputation (Underworld) Talent, in which case this Endeavour will earn +1 Profit Factor, or the Peer (Underworld) Talent, which will earn them +2 Profit Factor (the Kasballica Mission is willing to pay well for the best!).
+
+ADVENTURE SEED 3: WINDFALL
+
+Greater, +3 Profit Factor, Trade One of the group has won a cut in the Egaria Omega expedition in a high-stakes game of regicide in one of the less respectable gambling dens of Footfall. The visit to Egaria Omega has been arranged so that the Explorers can familiarise themselves with the undertaking, and events proceed from there.
+
+Requirements: The group must have a Profit Factor of at least 40 (it was a high stakes game that not just anyone was allowed to enter!)
+
+ADVENTURE SEED 4: A DEAL TOO GOOD TO PASS UP
+
+Greater, +x Profit Factor, Special Agents of the Kasballica Mission have approached the Explorers and offered them a stake in the Egaria Omega expedition. They are visiting in order to size up the offer before putting their money where their mouth is.
+
+Requirements: The group must stake between two and four points of their Profit Factor in their investment in the expedition. If the Endeavour is successful, they receive double that number of points back. If it is not, they lose the points from their total.
 
 #### THE LETTER OF INTRODUCTION
 

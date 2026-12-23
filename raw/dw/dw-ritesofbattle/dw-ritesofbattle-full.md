@@ -2433,7 +2433,9 @@ truly unreachable through even the most determined efforts of his Battle-Brother
 
 ## PREREQUISITES
 
-Requirements: Rank 4 or more, Renown 40+, one or more Honours, WS 50+ Cost: 4000 xp
+Requirements: Rank 4 or more, Renown 40+, one or more Honours, WS 50+
+
+Cost: 4000 xp
 
 #### DEATHWATCH CHAMPION WARGEAR
 
@@ -2475,7 +2477,9 @@ To this existing panoply Deathwatch Chaplains also commonly add many xenos troph
 
 ## PREREQUISITES
 
-Requirements: Rank 4 or more, Willpower 45+, Fellowship 40+, cannot be a Librarian or Techmarine, cannot be a Space Wolf Cost: 3000 xp
+Requirements: Rank 4 or more, Willpower 45+, Fellowship 40+, cannot be a Librarian or Techmarine, cannot be a Space Wolf
+
+Cost: 3000 xp
 
 #### DEATHWATCH CHAPLAIN WARGEAR
 
@@ -2523,7 +2527,9 @@ It is a rare and valued Kill-team that is accompanied by a Deathwatch Dreadnough
 
 ## PREREQUISITES
 
-Requirements: 0 Fate Points, Renown 60+, Must have performed a great deed, may not be a Librarian Cost: 5000 xp
+Requirements: 0 Fate Points, Renown 60+, Must have performed a great deed, may not be a Librarian
+
+Cost: 5000 xp
 
 <!-- page 113 -->
 
@@ -2701,7 +2707,9 @@ Deathwatch Keepers gain a clavis (see page 145) and a power weapon of choice (po
 
 ## PREREQUISITES
 
-Requirements: Rank 5 or more, Fellowship 40+, Renown 50+ Cost: 3000 xp
+Requirements: Rank 5 or more, Fellowship 40+, Renown 50+
+
+Cost: 3000 xp
 
 #### KEEPER SPECIAL ABILITY: OATH BOUND
 
@@ -2739,7 +2747,9 @@ impossible to say. The responses of the Deathwatch to those brave enough to leve
 
 ## PREREQUISITES
 
-Requirements: Rank 1 or more, Fellowship 40+, cannot be a Techmarine or Apothecary Cost: 1000 xp
+Requirements: Rank 1 or more, Fellowship 40+, cannot be a Techmarine or Apothecary
+
+Cost: 1000 xp
 
 <!-- page 126 -->
 
@@ -2781,7 +2791,9 @@ the threat. If the Imperial response proves weak or ineffective it may then fall
 
 ## PREREQUISITES
 
-Requirements: Rank 5 or more, Renown 60+, Command +20, Must have distinguished himself as a leader on a least one mission, must have earned the Crux Terminatus Cost: 3000 xp
+Requirements: Rank 5 or more, Renown 60+, Command +20, Must have distinguished himself as a leader on a least one mission, must have earned the Crux Terminatus
+
+Cost: 3000 xp
 
 #### DEATHWATCH WATCH CAPTAIN WARGEAR
 
@@ -2837,7 +2849,9 @@ Space Marines in Terminator armour excel in city assaults, boarding actions or a
 
 ## PREREQUISITES
 
-Requirements: Rank 4+, Terminator Honours (the Crux Terminatus) Cost: 2000 xp
+Requirements: Rank 4+, Terminator Honours (the Crux Terminatus)
+
+Cost: 2000 xp
 
 #### FIRST COMPANY VETERAN SPECIAL ABILITY: BATTLE-HARDENED
 
@@ -5437,7 +5451,11 @@ A Deathwatch Kill-team that serves together over a number of missions learns to 
 
 #### NEW TALENT: FORGING THE BOND
 
-Cost: 500 xp Prerequisites: Adeptus Astartes, Deathwatch The Space Marine is gifted at adapting to the fighting styles and traditions of other Chapters, and while serving in the Deathwatch has forged strong bonds of brotherhood with his Kill-team. •At Rank 1–3, the Space Marine may benefit from the Squad Mode abilities specific to any other Chapter. When members of the Kill-team activate a Chapter-specific Squad Mode ability, the activating Battle-Brother can choose to allow any Space Marines from a different Chapter possessing this Talent to benefit from the ability as well. If he chooses to do so, activating the Squad Mode ability costs an additional 3 Cohesion (total, not per Battle-Brother). •At Rank 4–5, the Talent functions as above, but the cost is reduced to 2 additional Cohesion. •At Rank 6–8, the Talent functions as above, but the cost is reduced to 1 additional Cohesion.
+Cost: 500 xp
+
+Prerequisites: Adeptus Astartes, Deathwatch
+
+The Space Marine is gifted at adapting to the fighting styles and traditions of other Chapters, and while serving in the Deathwatch has forged strong bonds of brotherhood with his Kill-team. •At Rank 1–3, the Space Marine may benefit from the Squad Mode abilities specific to any other Chapter. When members of the Kill-team activate a Chapter-specific Squad Mode ability, the activating Battle-Brother can choose to allow any Space Marines from a different Chapter possessing this Talent to benefit from the ability as well. If he chooses to do so, activating the Squad Mode ability costs an additional 3 Cohesion (total, not per Battle-Brother). •At Rank 4–5, the Talent functions as above, but the cost is reduced to 2 additional Cohesion. •At Rank 6–8, the Talent functions as above, but the cost is reduced to 1 additional Cohesion.
 
 <!-- page 228 -->
 

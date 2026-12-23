@@ -121,7 +121,9 @@ Non-Player Character profiles are provided for many of the unique individuals in
 
 #### touChed By the FateS (taLent)
 
-Prerequisites: Non Player Characters only; they must have free will. This talent may not be applied to Daemons and other non-living creatures. The NPC has a number of Fate Points equal to half their Willpower Bonus (rounding up). They may use these Fate Points in exactly the same way as Player Characters and may even “burn” a Fate Point to survive death and destruction (if possible), although this should always happen “off camera.” In any situation where they would be defeated and the scenario resolved in the Acolytes favour, they simply return another day (probably for revenge!) In addition, the rules for Righteous Fury also apply to this NPC.
+Prerequisites: Non Player Characters only; they must have free will. This talent may not be applied to Daemons and other non-living creatures.
+
+The NPC has a number of Fate Points equal to half their Willpower Bonus (rounding up). They may use these Fate Points in exactly the same way as Player Characters and may even “burn” a Fate Point to survive death and destruction (if possible), although this should always happen “off camera.” In any situation where they would be defeated and the scenario resolved in the Acolytes favour, they simply return another day (probably for revenge!) In addition, the rules for Righteous Fury also apply to this NPC.
 
 <!-- page 10 -->
 

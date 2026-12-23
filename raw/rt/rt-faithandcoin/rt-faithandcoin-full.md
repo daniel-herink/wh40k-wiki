@@ -887,7 +887,11 @@ Advance Cost Type Prerequisite Dodge 100 Skill Awareness 100 Skill Scholastic Lo
 
 ## BECOMING A BEASTMASTER
 
-Beastmasters are not only those inclined towards exotic pets, but those who have real talent when it comes to training and commanding various creatures. Some Beastmasters develop real respect for their charges, while others rule their bestial subordinates through fear alone. In return, trained beasts can offer anything from a sharp set of jaws to nimble fingers to keep senses Required Career: Any Explorer Alternate Rank: 3 or higher (10,000 xp) Requirements: Agility 35, Intelligence 35 Other Requirements: This Explorer must have tamed a wild creature in the past (without being fatally mauled in the process).
+Beastmasters are not only those inclined towards exotic pets, but those who have real talent when it comes to training and commanding various creatures. Some Beastmasters develop real respect for their charges, while others rule their bestial subordinates through fear alone. In return, trained beasts can offer anything from a sharp set of jaws to nimble fingers to keep senses Required Career: Any Explorer Alternate Rank: 3 or higher (10,000 xp)
+
+Requirements: Agility 35, Intelligence 35
+
+Other Requirements: This Explorer must have tamed a wild creature in the past (without being fatally mauled in the process).
 
 #### WHERE TO FIND CREATURES
 
@@ -895,11 +899,15 @@ The ROGUE TRADER Core Rulebook contains the Grapplehawk, an augmented, cyberneti
 
 #### NEW TALENT: BESTIAL MINION
 
-Prerequisite: Wrangling This Explorer gains a bestial minion in the form of some cyber-creature bonded to his will or a wild beast that he has tamed with the Wrangling Skill. This creature follows his basic commands, and takes its Turn immediately after each of his Turns during combat. If he somehow loses this creature, through its untimely death or another unfortunate separation, he can acquire a new one at the Game Master’s discretion after a suitable period of time spent arranging for its replacement (or mourning its loss).
+Prerequisite: Wrangling
+
+This Explorer gains a bestial minion in the form of some cyber-creature bonded to his will or a wild beast that he has tamed with the Wrangling Skill. This creature follows his basic commands, and takes its Turn immediately after each of his Turns during combat. If he somehow loses this creature, through its untimely death or another unfortunate separation, he can acquire a new one at the Game Master’s discretion after a suitable period of time spent arranging for its replacement (or mourning its loss).
 
 #### NEW TALENT: COORDINATED STRIKE
 
-Prerequisite: Wrangling +10, Bestial Minion The Explorer and his bestial charge act in deadly unison, working to provide openings and opportunities for each other to exploit in battle. Whether hunting their quarry as a pack or striking to create openings for one another, the two can synchronise their assaults with practiced lethality. As a Reaction, after hitting with a ranged or melee attack, this Explorer may make a Challenging (+0) Wrangling Test. If he succeeds, one creature he acquired with the Bestial Minion Talent gains a +20 bonus to the next Attack Action it makes against that target until the end of its next Turn.
+Prerequisite: Wrangling +10, Bestial Minion
+
+The Explorer and his bestial charge act in deadly unison, working to provide openings and opportunities for each other to exploit in battle. Whether hunting their quarry as a pack or striking to create openings for one another, the two can synchronise their assaults with practiced lethality. As a Reaction, after hitting with a ranged or melee attack, this Explorer may make a Challenging (+0) Wrangling Test. If he succeeds, one creature he acquired with the Bestial Minion Talent gains a +20 bonus to the next Attack Action it makes against that target until the end of its next Turn.
 
 <!-- page 71 -->
 
@@ -923,11 +931,17 @@ Missionaries occasionally employ individuals who fall into this broad category, 
 
 #### NEW TALENT: MIND SIGHT
 
-Prerequisites: Psyniscience The Explorer has honed his mind to the unholy traces of the witch, and possesses a preternatural ability to detect psykers and the influence of Warp entities. This Explorer may spend a Fate Point to automatically succeed on a Psyniscience Test with a number of Degrees of Success equal to his Perception Bonus.
+Prerequisites: Psyniscience
+
+The Explorer has honed his mind to the unholy traces of the witch, and possesses a preternatural ability to detect psykers and the influence of Warp entities. This Explorer may spend a Fate Point to automatically succeed on a Psyniscience Test with a number of Degrees of Success equal to his Perception Bonus.
 
 ## BECOMING A WITCH FINDER
 
-Great reserves of mental fortitude are required to combat the malefic presence of Warp-spawn and resist the corrupting influence of the psyker. It is not a path that all are suited for as it requires self-discipline and a will of steel as well as intense training to hone the skills that allow a warrior to fight with both mind and body. The life of a Witch Finder is not an easy one, although the rewards can be great —depending on that Witch Finder’s personal motivation. For some, the work itself might be divine and assist them ascend to the Holy Throne in the afterlife, while for others, it might be a means to protect a group or ideal they find important. For some particularly jaded individuals, this treacherous path might be nothing more than a brutal livelihood. Required Career: Any Non-Psyker Explorer Alternate Rank: 3 or higher (10,000 xp) Requirements: Perception 40 Other Requirements: This Explorer must have defeated at least one hostile psyker using non-lethal methods.
+Great reserves of mental fortitude are required to combat the malefic presence of Warp-spawn and resist the corrupting influence of the psyker. It is not a path that all are suited for as it requires self-discipline and a will of steel as well as intense training to hone the skills that allow a warrior to fight with both mind and body. The life of a Witch Finder is not an easy one, although the rewards can be great —depending on that Witch Finder’s personal motivation. For some, the work itself might be divine and assist them ascend to the Holy Throne in the afterlife, while for others, it might be a means to protect a group or ideal they find important. For some particularly jaded individuals, this treacherous path might be nothing more than a brutal livelihood. Required Career: Any Non-Psyker Explorer Alternate Rank: 3 or higher (10,000 xp)
+
+Requirements: Perception 40
+
+Other Requirements: This Explorer must have defeated at least one hostile psyker using non-lethal methods.
 
 <!-- page 73 -->
 
@@ -951,11 +965,17 @@ The safety of a Rogue Trader’s retinue is often the ideal placement for a Reli
 
 #### NEW TALENT: DISCERNING EYE
 
-Prerequisites: Intelligence 40, Evaluate +10 The Explorer has an unparalleled ability to read the history of an item from every line in its moulding or dent in its frame. If there is anything worth knowing about a given object or artefact, this Explorer can find it. This Explorer may spend a Fate Point to automatically succeed on any Evaluate Test with a number of Degrees of Success equal to his Intelligence Bonus. Whenever he spends a Fate Point this way, he also gains some form of insight into the history of the item, either from relevant knowledge of his own, clues or signs hidden on the item itself, or some other source of the Game Master’s discretion.
+Prerequisites: Intelligence 40, Evaluate +10
+
+The Explorer has an unparalleled ability to read the history of an item from every line in its moulding or dent in its frame. If there is anything worth knowing about a given object or artefact, this Explorer can find it. This Explorer may spend a Fate Point to automatically succeed on any Evaluate Test with a number of Degrees of Success equal to his Intelligence Bonus. Whenever he spends a Fate Point this way, he also gains some form of insight into the history of the item, either from relevant knowledge of his own, clues or signs hidden on the item itself, or some other source of the Game Master’s discretion.
 
 ## BECOMING A RELIQUARIST
 
-The life of a Reliquarist is one of (sometimes lapsed) piety mixed with adventure, as the task of retrieving relics thought long-lost or held by the foes of the Imperium can be fraught with perils both spiritual and material. It often requires diligent hours of study, although these periods are ordinarily punctuated with sudden flurries of activity, when all could be won or lost not through an in-depth knowledge of hagiography but by cool wits and the ability to know when trouble is about to start. A Reliquarist’s life might not necessarily be one of fame and glory, but it is one that can be ultimately satisfying in its own way, whether the reward comes from an underworld accounts ledger or the blessing of an Adeptus Ministorum official. Required Career: Rogue Trader, Explorator, Missionary, Seneschal, or Void-Master Alternate Rank: 1 or higher (5,000 xp) Requirements: Intelligence 40 Other Requirements: This Explorer must have uncovered at least one lost relic, researched its origins, and determined its place in the lore of the Imperial Creed.
+The life of a Reliquarist is one of (sometimes lapsed) piety mixed with adventure, as the task of retrieving relics thought long-lost or held by the foes of the Imperium can be fraught with perils both spiritual and material. It often requires diligent hours of study, although these periods are ordinarily punctuated with sudden flurries of activity, when all could be won or lost not through an in-depth knowledge of hagiography but by cool wits and the ability to know when trouble is about to start. A Reliquarist’s life might not necessarily be one of fame and glory, but it is one that can be ultimately satisfying in its own way, whether the reward comes from an underworld accounts ledger or the blessing of an Adeptus Ministorum official. Required Career: Rogue Trader, Explorator, Missionary, Seneschal, or Void-Master Alternate Rank: 1 or higher (5,000 xp)
+
+Requirements: Intelligence 40
+
+Other Requirements: This Explorer must have uncovered at least one lost relic, researched its origins, and determined its place in the lore of the Imperial Creed.
 
 <!-- page 75 -->
 
@@ -979,11 +999,17 @@ In their methodology, the Adherents try to emulate Aleynikov’s methods and mot
 
 ## BECOMING AN ADHERENT OF ALEYNIKOV
 
-Whilst a lack of direction might be a hindrance in many situations, it is actually a boon for an Adherent of Aleynikov. Theirs lives have meaning without the boundaries of specific rules and regulations, drawing inspiration from the stories of Nadine Aleynikov’s own exploits during the course of her life. Some Adherents might focus more heavily on one area of study or service than another as their situation dictates, but they all share a determination to spread the Imperial faith. Required Career: Any Human Explorer Alternate Rank: 1 or higher (5,000 xp) Requirements: Fellowship 35, Willpower 35 Other Requirements: This Explorer must have spent time studying the teachings of Nadine Aleynikov and ministering to the afflicted in the Koronus Expanse.
+Whilst a lack of direction might be a hindrance in many situations, it is actually a boon for an Adherent of Aleynikov. Theirs lives have meaning without the boundaries of specific rules and regulations, drawing inspiration from the stories of Nadine Aleynikov’s own exploits during the course of her life. Some Adherents might focus more heavily on one area of study or service than another as their situation dictates, but they all share a determination to spread the Imperial faith. Required Career: Any Human Explorer Alternate Rank: 1 or higher (5,000 xp)
+
+Requirements: Fellowship 35, Willpower 35
+
+Other Requirements: This Explorer must have spent time studying the teachings of Nadine Aleynikov and ministering to the afflicted in the Koronus Expanse.
 
 #### NEW TALENT: FAITH HEALING
 
-Prerequisites: Medicae, Pure Faith This Explorer’s holy fervour is such that it inspires confidence and trust from all of his allies. Even in the direst times, he stands as a beacon of the Emperor’s light. Whenever this Explorer successfully removes Damage from an ally with the Medicae Skill, that ally gains a +5 bonus to the next Test he makes before the end of the encounter for each point of Damage removed this way (to a maximum of +30).
+Prerequisites: Medicae, Pure Faith
+
+This Explorer’s holy fervour is such that it inspires confidence and trust from all of his allies. Even in the direst times, he stands as a beacon of the Emperor’s light. Whenever this Explorer successfully removes Damage from an ally with the Medicae Skill, that ally gains a +5 bonus to the next Test he makes before the end of the encounter for each point of Damage removed this way (to a maximum of +30).
 
 <!-- page 77 -->
 
@@ -1005,15 +1031,23 @@ Advance Cost Type Prerequisite Command 100 Skill Intimidate 100 Skill Melee Weap
 
 ## BECOMING A RED CONSECRATOR
 
-Most Red Consecrators are locals of Loretta, having been raised for a life of brutal piety at the temple-fortress there. However, some off-worlders have taken up the oath of the Red Consecrators after visiting Loretta and training with the warrior-ascetics who occupy it. Such outsiders must first prove themselves to the fanatics who comprise the Blood Tears, winning a number of duels against the champions of the sect to demonstrate their dedication and worth. Required Career: Any Human Explorer except for Explorator, Astropath, and Navigator Alternate Rank: 1 or higher (5,000 xp) Requirements: Weapon Skill 35, Fellowship 35 Other Requirements: This Explorer must have had an opportunity to train with the Blood Tears on Loretta (or one of their wandering acolytes, the Red Consecrators).
+Most Red Consecrators are locals of Loretta, having been raised for a life of brutal piety at the temple-fortress there. However, some off-worlders have taken up the oath of the Red Consecrators after visiting Loretta and training with the warrior-ascetics who occupy it. Such outsiders must first prove themselves to the fanatics who comprise the Blood Tears, winning a number of duels against the champions of the sect to demonstrate their dedication and worth. Required Career: Any Human Explorer except for Explorator, Astropath, and Navigator Alternate Rank: 1 or higher (5,000 xp)
+
+Requirements: Weapon Skill 35, Fellowship 35
+
+Other Requirements: This Explorer must have had an opportunity to train with the Blood Tears on Loretta (or one of their wandering acolytes, the Red Consecrators).
 
 #### NEW TALENT: RAGE OF THE ZEALOT
 
-Prerequisites: Hatred (Any One) This Explorer is a warrior of boundless battle-fury, cutting down his hated foes with unconcealed, visceral gusto. When dealing Damage to a foe included in one of the Talent Groups of his Hatred Talent with a melee attack, this Explorer inflicts Righteous Fury on a result of 9 or 10.
+Prerequisites: Hatred (Any One)
+
+This Explorer is a warrior of boundless battle-fury, cutting down his hated foes with unconcealed, visceral gusto. When dealing Damage to a foe included in one of the Talent Groups of his Hatred Talent with a melee attack, this Explorer inflicts Righteous Fury on a result of 9 or 10.
 
 #### NEW TALENT: FIREBRAND’S CALL
 
-Prerequisites: Litany of Hate, Rage of the Zealot In battle, this Explorer is a blazing pyre of the Emperor’s wrath, smiting the enemies of humanity while crying out terrible words of detestation to inspire his allies to greater and greater acts of violence. Whenever this Explorer inflicts Righteous Fury upon a foe, he may spend a Fate Point and make a Challenging (+0) Fellowship Test. If he succeeds, allies within 30 metres inflict additional Damage equal to his Fellowship Bonus when attacking that foe until the beginning of the Explorer’s next Turn.
+Prerequisites: Litany of Hate, Rage of the Zealot
+
+In battle, this Explorer is a blazing pyre of the Emperor’s wrath, smiting the enemies of humanity while crying out terrible words of detestation to inspire his allies to greater and greater acts of violence. Whenever this Explorer inflicts Righteous Fury upon a foe, he may spend a Fate Point and make a Challenging (+0) Fellowship Test. If he succeeds, allies within 30 metres inflict additional Damage equal to his Fellowship Bonus when attacking that foe until the beginning of the Explorer’s next Turn.
 
 <!-- page 79 -->
 
@@ -1039,11 +1073,17 @@ members of this order frequently memorise vast quantities of information as part
 
 ## BECOMING AN ORDER OF THE HAMMER INITIATE
 
-Joining the Order of the Hammer requires years of study of various texts written by Nicomedes Keefe on subjects from philosophy to agriculture. Typically, an initiate’s studies are overseen by an established member of the Order. Though most members undertake their studies on the world of Foulstone, memorising vast quantities of information while living as an ascetic at the hermitage, sometimes an itinerant member of the Order of the Hammer takes on an apprentice on the road. Required Career: Any Human Explorer Alternate Rank: 1 or higher (5,000 xp) Requirements: Intelligence 35, Toughness 35 Other Requirements: This Explorer must have studied under one or more of the ascetics of Foulstone, and made at least one pilgrimmage to the Shrine of the Hammer on that world.
+Joining the Order of the Hammer requires years of study of various texts written by Nicomedes Keefe on subjects from philosophy to agriculture. Typically, an initiate’s studies are overseen by an established member of the Order. Though most members undertake their studies on the world of Foulstone, memorising vast quantities of information while living as an ascetic at the hermitage, sometimes an itinerant member of the Order of the Hammer takes on an apprentice on the road. Required Career: Any Human Explorer Alternate Rank: 1 or higher (5,000 xp)
+
+Requirements: Intelligence 35, Toughness 35
+
+Other Requirements: This Explorer must have studied under one or more of the ascetics of Foulstone, and made at least one pilgrimmage to the Shrine of the Hammer on that world.
 
 #### CONVINCING RHETORIC
 
-Prerequisites: Common Lore (Any One), Scholastic Lore (Any One), Trade (Any One), Total Recall This Explorer’s practiced speech is carefully crafted, helping him to turn allies to his cause through carefully calculated appeals to emotion and reason alike. This character may use his Intelligence Characteristic in place of his Fellowship Characteristic for Charm, Command, Blather, Performer (Storyteller) Tests.
+Prerequisites: Common Lore (Any One), Scholastic Lore (Any One), Trade (Any One), Total Recall
+
+This Explorer’s practiced speech is carefully crafted, helping him to turn allies to his cause through carefully calculated appeals to emotion and reason alike. This character may use his Intelligence Characteristic in place of his Fellowship Characteristic for Charm, Command, Blather, Performer (Storyteller) Tests.
 
 <!-- page 81 -->
 
@@ -2163,23 +2203,33 @@ However the Explorers learn of the rumoured tomb of Saint Cognatius, they are un
 
 ## ENDEAVOUR I: DUTY UNTO THE EMPEROR
 
-Lesser Endeavour, +1 Profit Factor, Creed Having learned of the location of a possible resting place of Saint Cognatius, the Explorers might decide to investigate it as a matter of duty to the Emperor and the Ecclesiarchy. They do so as adherents of the Imperial Creed, but being scions of a Rogue Trader dynasty they hope to turn at least a small profit for their trouble. The Explorers’ aim is to uncover the truth behind these rumours and to report back to the representatives of the Ecclesiarchy in the Calixis Sector. In so doing, they can earn the blessings (and favour) of influential officers of the faith in the Calixis Sector. The Game Master can use the Exploit a Resource World Endeavour (see page 280 of the ROGUE TRADER Core Rulebook) as a general guideline for this venture. Requirements: The Explorers must not have the Rival or Enemy (Ecclesiarchy) Talents.
+Lesser Endeavour, +1 Profit Factor, Creed Having learned of the location of a possible resting place of Saint Cognatius, the Explorers might decide to investigate it as a matter of duty to the Emperor and the Ecclesiarchy. They do so as adherents of the Imperial Creed, but being scions of a Rogue Trader dynasty they hope to turn at least a small profit for their trouble. The Explorers’ aim is to uncover the truth behind these rumours and to report back to the representatives of the Ecclesiarchy in the Calixis Sector. In so doing, they can earn the blessings (and favour) of influential officers of the faith in the Calixis Sector. The Game Master can use the Exploit a Resource World Endeavour (see page 280 of the ROGUE TRADER Core Rulebook) as a general guideline for this venture.
+
+Requirements: The Explorers must not have the Rival or Enemy (Ecclesiarchy) Talents.
 
 ## ENDEAVOUR II: A FAST THRONE
 
-Lesser Endeavour, +1 Profit Factor, Trade The Explorers determine to locate the supposed location of the Saint’s tomb and make a few fast Thrones by selling it on to the highest bidder. Veteran adventurers, they know that few serious buyers are likely to purchase the information unless it can be verified by way of concrete proof. They must travel to the rumoured location in order to confirm or deny the rumours before returning to civilisation with sufficient evidence to attract a buyer. The Game Master can use the Retrieve a Blessed Relic Endeavour (see page 44) as a guideline for this venture. Requirements: The Explorers must have a Profit Factor of at least 40 or find a way to provide incontrovertible evidence of their claims (in order to be taken seriously by potential buyers of the location of the Tomb of Cognatius).
+Lesser Endeavour, +1 Profit Factor, Trade The Explorers determine to locate the supposed location of the Saint’s tomb and make a few fast Thrones by selling it on to the highest bidder. Veteran adventurers, they know that few serious buyers are likely to purchase the information unless it can be verified by way of concrete proof. They must travel to the rumoured location in order to confirm or deny the rumours before returning to civilisation with sufficient evidence to attract a buyer. The Game Master can use the Retrieve a Blessed Relic Endeavour (see page 44) as a guideline for this venture.
+
+Requirements: The Explorers must have a Profit Factor of at least 40 or find a way to provide incontrovertible evidence of their claims (in order to be taken seriously by potential buyers of the location of the Tomb of Cognatius).
 
 ## ENDEAVOUR III: MONOPOLY OF FAITH
 
-Greater Endeavour, +3 Profit Factor, Creed Having learned that rumours of the Tomb of Cognatius have surfaced, the Explorers recognise a chance to set up a pilgrim trail, access to which they could have exclusive control over. If they can confirm the status of the resting place and secure it from their competitors, they should be able to establish a thriving trade in transporting pilgrims to and from the site. The Game Master can use the Establish a Pilgrimage Route Endeavour (see page 54) as a guideline for this venture. Requirements: The Explorers’ vessel must have the Barracks Supplemental Component or other appropriate holds for passengers. If their ship has Luxury Passenger Quarters they are able to attract a better class of pilgrim and so increase the Profit Factor to be had from this Endeavour by a further +1.
+Greater Endeavour, +3 Profit Factor, Creed Having learned that rumours of the Tomb of Cognatius have surfaced, the Explorers recognise a chance to set up a pilgrim trail, access to which they could have exclusive control over. If they can confirm the status of the resting place and secure it from their competitors, they should be able to establish a thriving trade in transporting pilgrims to and from the site. The Game Master can use the Establish a Pilgrimage Route Endeavour (see page 54) as a guideline for this venture.
+
+Requirements: The Explorers’ vessel must have the Barracks Supplemental Component or other appropriate holds for passengers. If their ship has Luxury Passenger Quarters they are able to attract a better class of pilgrim and so increase the Profit Factor to be had from this Endeavour by a further +1.
 
 ## ENDEAVOUR IV: TOMB TRADERS
 
-Greater Endeavour, +3 Profit Factor, Trade If, as the rumours suggest, the resting place of Saint Cognatius has been found, then it must surely be replete with holy relics. The Explorers recognise the potential profits to be made importing genuine saintly relics into the Calixis Sector and intend to establish a secret trade route. The Game Master can use the Establish a Trade Route Endeavour (see page 282 of the ROGUE TRADER Core Rulebook) as a guideline for this venture. Requirements: The Explorer’s vessel must have the Compartmentalised Cargo Hold Supplemental Component (or other appropriate cargo space), in order to transport whatever relics they recover safely and, importantly, without attracting undue attention when they return to Imperial space.
+Greater Endeavour, +3 Profit Factor, Trade If, as the rumours suggest, the resting place of Saint Cognatius has been found, then it must surely be replete with holy relics. The Explorers recognise the potential profits to be made importing genuine saintly relics into the Calixis Sector and intend to establish a secret trade route. The Game Master can use the Establish a Trade Route Endeavour (see page 282 of the ROGUE TRADER Core Rulebook) as a guideline for this venture.
+
+Requirements: The Explorer’s vessel must have the Compartmentalised Cargo Hold Supplemental Component (or other appropriate cargo space), in order to transport whatever relics they recover safely and, importantly, without attracting undue attention when they return to Imperial space.
 
 ## ENDEAVOUR V: MISSION FROM ABOVE
 
-Grand Endeavour, +5 Profit Factor, Creed, Trade This Endeavour combines the two themes of Trade and Creed and presents the possibility of handsome profits. To start, the Explorers plan to establish exclusive control over the pilgrim routes, transporting the faithful to and from the tomb. Their plans go much further than this, however. If these plans come to fruition, the Explorers should be able to demand generous grants and donations from the converts to this new branch of the faith, establish their own clergy, shrines, reliquaries, and all the profitable accoutrements of a full-blown Imperial cult. The Game Master can use the Establish an Imperial Colony Endeavour (see page 279 of the ROGUE TRADER Core Rulebook) as a general guideline for this venture. Requirements: This ambitious Endeavour is only possible if the Explorers have a Profit Factor of at least 50 or the backing of an organisation or individual with a comparable amount of influence and power in the Koronus Expanse (though, of course, any such patrons would want something in return for their assistance).
+Grand Endeavour, +5 Profit Factor, Creed, Trade This Endeavour combines the two themes of Trade and Creed and presents the possibility of handsome profits. To start, the Explorers plan to establish exclusive control over the pilgrim routes, transporting the faithful to and from the tomb. Their plans go much further than this, however. If these plans come to fruition, the Explorers should be able to demand generous grants and donations from the converts to this new branch of the faith, establish their own clergy, shrines, reliquaries, and all the profitable accoutrements of a full-blown Imperial cult. The Game Master can use the Establish an Imperial Colony Endeavour (see page 279 of the ROGUE TRADER Core Rulebook) as a general guideline for this venture.
+
+Requirements: This ambitious Endeavour is only possible if the Explorers have a Profit Factor of at least 50 or the backing of an organisation or individual with a comparable amount of influence and power in the Koronus Expanse (though, of course, any such patrons would want something in return for their assistance).
 
 <!-- page 120 -->
 

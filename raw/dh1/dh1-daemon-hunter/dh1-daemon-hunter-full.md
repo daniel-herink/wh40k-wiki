@@ -673,7 +673,9 @@ The stories included in these Background Packages are not intended to be restric
 
 ## CORPOREAL SANCTIFICATION
 
-Career: Any Cost: 100 xp With the constant threat of Daemonic incursions from various sources within and without, the Ordo Malleus within the Calixis Sector has taken a unique approach to combating these foes. Through various rituals, both mystical and technological, the Ordo has been able to cover individuals with ritual warding glyphs that repel daemons. Without a Psyker’s mental strength to power these wards, the symbols are carved directly into the recipient’s bones and flesh. While this is an incredibly painful process, the results are worth it, as the recipient of this distinct honour becomes one of the finest weapons against Daemons in the Malleus arsenal. The one downside is that the warding process affects individuals differently. Some say this is due to the persons own psyche fuelling the wards in subtly different ways. Others, primarily Monodominant Inquisitors, feel that the entire process is corrupt and should be ended immediately. A character taking this Background Package has been taken at a very young age by the Ordo Malleus Calixian, and has been inscribed with very powerful warding sigils and symbols. Most normal Imperial society will shy away from this person as even if they do not understand what the symbols mean, as they tend to provoke a very primal fear within people. Inquisitors and other scholars see the character as an instrument of the God-Emperor's divine will and tend to be less wary around him.
+Career: Any
+
+Cost: 100 xp With the constant threat of Daemonic incursions from various sources within and without, the Ordo Malleus within the Calixis Sector has taken a unique approach to combating these foes. Through various rituals, both mystical and technological, the Ordo has been able to cover individuals with ritual warding glyphs that repel daemons. Without a Psyker’s mental strength to power these wards, the symbols are carved directly into the recipient’s bones and flesh. While this is an incredibly painful process, the results are worth it, as the recipient of this distinct honour becomes one of the finest weapons against Daemons in the Malleus arsenal. The one downside is that the warding process affects individuals differently. Some say this is due to the persons own psyche fuelling the wards in subtly different ways. Others, primarily Monodominant Inquisitors, feel that the entire process is corrupt and should be ended immediately. A character taking this Background Package has been taken at a very young age by the Ordo Malleus Calixian, and has been inscribed with very powerful warding sigils and symbols. Most normal Imperial society will shy away from this person as even if they do not understand what the symbols mean, as they tend to provoke a very primal fear within people. Inquisitors and other scholars see the character as an instrument of the God-Emperor's divine will and tend to be less wary around him.
 
 #### eFFects
 
@@ -769,7 +771,9 @@ Many Inquisitors of the Ordo Malleus expend considerable effort to make sure tha
 
 ## DAEMONIC VANQUISHER
 
-Career: Any Cost: 300 xp When the Emperor calls, anyone who can hear it must answer. Few men or women have defeated a Daemon in combat, and the Ordo Malleus spends considerable effort recruiting these invaluable soldiers to their cause. Whether it was in a oneon-one confrontation or with a group (such as a platoon of Imperial Guardsmen), the character has defeated one of the foul denizens of the Warp. It is clear to all those who have heard the tale that the character is blessed by the Emperor for his bravery in the face of such a horror.
+Career: Any
+
+Cost: 300 xp When the Emperor calls, anyone who can hear it must answer. Few men or women have defeated a Daemon in combat, and the Ordo Malleus spends considerable effort recruiting these invaluable soldiers to their cause. Whether it was in a oneon-one confrontation or with a group (such as a platoon of Imperial Guardsmen), the character has defeated one of the foul denizens of the Warp. It is clear to all those who have heard the tale that the character is blessed by the Emperor for his bravery in the face of such a horror.
 
 #### eFFects
 
@@ -777,7 +781,9 @@ Apply all of the following to your character: Skills: The Character gains the Fo
 
 ## FATE-EATER
 
-Career: Any Cost: 400xp The light of the God-Emperor shines upon all of humanity, guiding Mankind through the Warp. Faith in the God- Emperor protects from the ravages of Chaos. Imperial citizens will often look to the Emperor's Tarot to receive insight into the God-Emperor's plan and to know their destiny. Some are told that they have none. It is believed that these individuals are doomed to commit heresies so great that the God-Emperor has turned his back upon them. Others hold that they are protected from the plots of some great Daemon by the grace of the God-Emperor. Perhaps both are true. Whatever is true about these individuals, they are extremely rare. The futures of such people are unknown, for they are anathema to the twisted machinations of those who would plot against Mankind and are highly sought after by the Ordo Malleus as Acolytes against the forces of the Chaos Gods. The unknown effect of being without fate is that the character consumes the fate of others. They are a hole in the weave of the future, and those they slay were not meant to die then. Thus, a Fate-Eater is cursed (or blessed) with the duty of fulfilling the destiny of his victims.
+Career: Any
+
+Cost: 400xp The light of the God-Emperor shines upon all of humanity, guiding Mankind through the Warp. Faith in the God- Emperor protects from the ravages of Chaos. Imperial citizens will often look to the Emperor's Tarot to receive insight into the God-Emperor's plan and to know their destiny. Some are told that they have none. It is believed that these individuals are doomed to commit heresies so great that the God-Emperor has turned his back upon them. Others hold that they are protected from the plots of some great Daemon by the grace of the God-Emperor. Perhaps both are true. Whatever is true about these individuals, they are extremely rare. The futures of such people are unknown, for they are anathema to the twisted machinations of those who would plot against Mankind and are highly sought after by the Ordo Malleus as Acolytes against the forces of the Chaos Gods. The unknown effect of being without fate is that the character consumes the fate of others. They are a hole in the weave of the future, and those they slay were not meant to die then. Thus, a Fate-Eater is cursed (or blessed) with the duty of fulfilling the destiny of his victims.
 
 #### eFFects
 
@@ -785,7 +791,9 @@ Apply all of the following to your character: Talents: The character gains the D
 
 ## HOST-BOUND
 
-Career: Any except Tech-Priest or Sanctioned Psyker Cost: 400 xp The discovery of the stasis chambers aboard the Space Hulk Unbound Corruption would have led any proper Inquisitor to destroy every cryo-coffin. Unfortunately it was the cybernetically resurrected Inquisitor Herrod who stumbled upon those within the vast chamber. Unknown dark rituals had been performed on hundreds of Imperial citizens, preparing them as an army of Daemonhosts for a now dead cabal. Thus prepared, but never filled with a Daemon, the mortals were blessed with some limited defence against the warp, and slumbered undisturbed aboard the Unbound Corruption until Herrod found them. The Tyrantine Cabal now allows these poor souls to filter back into the population at large, placing them in positions to be selected as Acolytes. Most live quiet lives of faith, as any other Imperial citizen, believing that they have simply emerged from a long trip in stasis as pilgrims to a new planet. Many, however, are recruited into the Ordo Malleus to serve as tools against the Daemonic.
+Career: Any except Tech-Priest or Sanctioned Psyker
+
+Cost: 400 xp The discovery of the stasis chambers aboard the Space Hulk Unbound Corruption would have led any proper Inquisitor to destroy every cryo-coffin. Unfortunately it was the cybernetically resurrected Inquisitor Herrod who stumbled upon those within the vast chamber. Unknown dark rituals had been performed on hundreds of Imperial citizens, preparing them as an army of Daemonhosts for a now dead cabal. Thus prepared, but never filled with a Daemon, the mortals were blessed with some limited defence against the warp, and slumbered undisturbed aboard the Unbound Corruption until Herrod found them. The Tyrantine Cabal now allows these poor souls to filter back into the population at large, placing them in positions to be selected as Acolytes. Most live quiet lives of faith, as any other Imperial citizen, believing that they have simply emerged from a long trip in stasis as pilgrims to a new planet. Many, however, are recruited into the Ordo Malleus to serve as tools against the Daemonic.
 
 #### eFFects
 
@@ -1149,13 +1157,19 @@ This is the Advance Table associated with the cell. Members may purchase abiliti
 
 ## CARTA EXTREMIS HUNTERS
 
-Those members of the Calixian Ordo Malleus who are given the solemn duty of hunting down traitor Inquisitors are often the most fervent when it comes to screening their Acolytes. Many times, an Inquistor will want only those Acolytes who have proven themselves resilient to Daemonic manipulations to accompany him during such an investigation. In these situations, it is common for him to form a cell of Acolytes who specialise in tracking down people who do not wish to be found. Induction Cost: 100 xp Requirements: When the cell is created the group must include at least one Assassin. The cell must also have an average Rank of no less than 5, as only experienced Acolytes could ever be expected to accompany an Inquisitor on such an assignment. Hidden Adversary: Due to their constant need to trail targets, all members of this cell receive Training in the Shadowing Skill.
+Those members of the Calixian Ordo Malleus who are given the solemn duty of hunting down traitor Inquisitors are often the most fervent when it comes to screening their Acolytes. Many times, an Inquistor will want only those Acolytes who have proven themselves resilient to Daemonic manipulations to accompany him during such an investigation. In these situations, it is common for him to form a cell of Acolytes who specialise in tracking down people who do not wish to be found. Induction Cost: 100 xp
+
+Requirements: When the cell is created the group must include at least one Assassin. The cell must also have an average Rank of no less than 5, as only experienced Acolytes could ever be expected to accompany an Inquisitor on such an assignment.
+
+Hidden Adversary: Due to their constant need to trail targets, all members of this cell receive Training in the Shadowing Skill.
 
 Carta Extremis Hunters Advances
 
 ## RELIQUARY RETREIVAL STRIKE TEAM
 
-The curators of the Reliquary assigned to the Scholariate at Arms are extremely proactive about recovering interesting artefacts. Inquisitors may call upon the Reliquary to assemble a strike team to recover a lost artefact or even a rare alien device. These cells may find themselves working for a single Inquisitor on several missions, or the Reliquary may loan them out to a series of Inquisitors. The Career of those Acolytes assigned to one of the Retrieval Teams would be quite exciting and impressive—if they were permitted to ever tell anyone. Induction Cost: 100 xp Requirements: The cell must include at least one Acolyte with the Agent of Reliquary 26 Alternate Career rank or take orders from an appropriate NPC in service of Reliquary 26. Picked up a thing or two: Those serving Reliquary 26 often see things that man should not see. Each Acolyte may choose to train in one Scholastic or Forbidden Lore Skill.
+The curators of the Reliquary assigned to the Scholariate at Arms are extremely proactive about recovering interesting artefacts. Inquisitors may call upon the Reliquary to assemble a strike team to recover a lost artefact or even a rare alien device. These cells may find themselves working for a single Inquisitor on several missions, or the Reliquary may loan them out to a series of Inquisitors. The Career of those Acolytes assigned to one of the Retrieval Teams would be quite exciting and impressive—if they were permitted to ever tell anyone. Induction Cost: 100 xp
+
+Requirements: The cell must include at least one Acolyte with the Agent of Reliquary 26 Alternate Career rank or take orders from an appropriate NPC in service of Reliquary 26. Picked up a thing or two: Those serving Reliquary 26 often see things that man should not see. Each Acolyte may choose to train in one Scholastic or Forbidden Lore Skill.
 
 Name Cost Type Prerequisites Concealment 100 Skill — Disguise 100 Skill — Inquiry 100 Skill — Scholastic Lore (Judgement) 100 Skill — Resistance (Psychic Powers) 100 Talent — Concealment +10 200 Skill Concealment Forbidden Lore (Heresy) 200 Skill — Shadowing +10 200 Skill Shadowing Peer (Inquisition) 200 Talent — Talented (Shadowing) 200 Talent — Forbidden Lore (Inquisition) 300 Skill — Deadeye Shot 300 Talent BS 30 Strong Minded 300 Talent WP 30, Resistance (Psychic Powers) Good Reputation (Inquisition) 500 Talent Fel 50, Peer (Inquisition) Mental Fortress 500 Talent WP 50, Strong Minded
 
@@ -1167,7 +1181,11 @@ Name Cost Type Prerequisites Awareness 100 Skill — Barter 100 Skill — Cipher
 
 ## SCHOLARIATE FATESTALKERS
 
-Omens foretelling great Daemonic threats are of the utmost interest to the Ordo Malleus. Preventing such terrible occurrences is its primary purpose. While deciphering and halting such events demands significant resources, so does the uncovering of the prophecies themselves. Fatestalkers are learned Acolytes given the task of assembling complete prophecies from fragments scattered across the Calixis Sector. Comprised of scholars, historians, and legend seekers, the Fatestalkers employed by the Scholariate at Arms are one of their most important resources. Induction Cost: 100 xp Requirements: The cell must contain at least one Adept with the Scholastic Lore (Legend) Skill. Well Read: Even the most barbaric among the Fatestalkers are prepared to deal with odd passages of text or strange heretical wording. Acolytes treat Literacy as a Basic Skill and gain the Talented (Literacy) Talent.
+Omens foretelling great Daemonic threats are of the utmost interest to the Ordo Malleus. Preventing such terrible occurrences is its primary purpose. While deciphering and halting such events demands significant resources, so does the uncovering of the prophecies themselves. Fatestalkers are learned Acolytes given the task of assembling complete prophecies from fragments scattered across the Calixis Sector. Comprised of scholars, historians, and legend seekers, the Fatestalkers employed by the Scholariate at Arms are one of their most important resources. Induction Cost: 100 xp
+
+Requirements: The cell must contain at least one Adept with the Scholastic Lore (Legend) Skill.
+
+Well Read: Even the most barbaric among the Fatestalkers are prepared to deal with odd passages of text or strange heretical wording. Acolytes treat Literacy as a Basic Skill and gain the Talented (Literacy) Talent.
 
 Scholariate Fatestalkers Advances
 
@@ -1177,7 +1195,11 @@ Ordo Malleus Retinue Advances
 
 ## ORDO MALLEUS RETINUE
 
-Each of the Holy Ordos of the Inquisition is unique in its purpose and focus. Those who hunt the daemonic have rarified skillsets that allow them, as a group, to cope with the horrors they will face. Inquisitors of the Ordo Malleus often provide additional training and conditioning to those Acolytes who prove themselves useful. While some Inquisitors will tailor the training regimen they place Acolytes into, Ordo Malleus Cells likely have a few traits in common. Induction Cost: 200 xp Requirements: The cell must serve an Ordo Malleus Inquisitor who provides additional training to them. Ordo Malleus Conditioning: The Acolytes gain the Ordo Malleus Conditioning Talent (see page 43).
+Each of the Holy Ordos of the Inquisition is unique in its purpose and focus. Those who hunt the daemonic have rarified skillsets that allow them, as a group, to cope with the horrors they will face. Inquisitors of the Ordo Malleus often provide additional training and conditioning to those Acolytes who prove themselves useful. While some Inquisitors will tailor the training regimen they place Acolytes into, Ordo Malleus Cells likely have a few traits in common. Induction Cost: 200 xp
+
+Requirements: The cell must serve an Ordo Malleus Inquisitor who provides additional training to them.
+
+Ordo Malleus Conditioning: The Acolytes gain the Ordo Malleus Conditioning Talent (see page 43).
 
 Name Cost Type Prerequisites Awareness 100 Skill — Ciphers (Acolyte) 100 Skill — Secret Tongue (Acolyte) 100 Skill — Chem Geld 100 Talent — Forbidden Lore (Daemonology) 200 Skill — Forbidden Lore (Warp) 200 Skill — Interrogation 200 Skill — Logic 200 Skill — Forbidden Lore (Daemonology) +10 300 Skill Forbidden Lore (Daemonology) Melee Weapon Training (Power) 300 Talent — Hatred (Daemons) 300 Talent —
 

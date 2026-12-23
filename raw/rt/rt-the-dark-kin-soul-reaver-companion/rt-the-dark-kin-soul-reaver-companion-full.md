@@ -201,17 +201,25 @@ Advance Cost Type Prerequisites Trade (Voidfarer) 100 Skill Common Lore (Dark El
 
 Despite their relentless savagery, Dark Eldar warriors do occasionally serve in the company of Rogue Traders. Though only the most audacious of Rogue Traders openly employ xenos, let alone the callous and treacherous Eldar, those who do find themselves in command of Dark Eldar mercenaries quickly learn to value the swift wits and swifter reflexes of their sinister subordinates. On the surface of alien worlds, in strange skies, and even in the deep void, the Dark Eldar practice their killing art with equal grace. And so long as a Rogue Trader can pay the great and terrible toll the Dark Eldar demand and direct their fickle attentions elsewhere, he finds their thirsty blades at his side—and not in his back.
 
-Required Careers: Any Dark Eldar Alternate Rank: Rank 2 or higher (7,000 xp) Requirements: Ag 35, Pilot (Any One) Other Requirements: The Explorer must have the chance to hone his skills as a pilot of Dark Eldar craft. This could have been amidst the Hellion gangs who haunt the spires of Dark Eldar settlements, the Reaver jebike riders whose deadly chases swirl around the arenas, or even the elite pilots who guide the deadly Dark Eldar transports across the battlefield or their eldritch voidships through the Webway on their way to raid vulnerable worlds.
+Required Careers: Any Dark Eldar Alternate Rank: Rank 2 or higher (7,000 xp)
+
+Requirements: Ag 35, Pilot (Any One)
+
+Other Requirements: The Explorer must have the chance to hone his skills as a pilot of Dark Eldar craft. This could have been amidst the Hellion gangs who haunt the spires of Dark Eldar settlements, the Reaver jebike riders whose deadly chases swirl around the arenas, or even the elite pilots who guide the deadly Dark Eldar transports across the battlefield or their eldritch voidships through the Webway on their way to raid vulnerable worlds.
 
 #### Passing Slash (Talent)
 
-Prerequisites: WS 35, Pilot (Any One) This warrior has studied the high-speed kill through exhaustive personal experience, and slows for nothing—least of all his hapless foes!
+Prerequisites: WS 35, Pilot (Any One)
+
+This warrior has studied the high-speed kill through exhaustive personal experience, and slows for nothing—least of all his hapless foes!
 
 Once per Round, when the Explorer flies within 1 metre of a foe as part of a Full Move Action, he may make a Difficult (–10) Pilot Personal Test (or a Hard (–20 Drive (Skimmer) Test if he is driving an appropriate vehicle with the Open-Topped Trait). If he succeeds, he may make a melee Standard Attack Action against the target as a Free Action. He gains a +1 bonus to Damage on the attack for every two Degrees of Success he scored on the Pilot (Personal) or Drive (Skimmer)Test.
 
 #### Arterial Strike (Talent)
 
-Prerequisites: WS 40, Passing Slash There is more to slaying the lesser creatures than raw velocity and power, and this character has mastered not just the brute technique but the delicate art of killing this way.
+Prerequisites: WS 40, Passing Slash
+
+There is more to slaying the lesser creatures than raw velocity and power, and this character has mastered not just the brute technique but the delicate art of killing this way.
 
 The Explorer may make a melee Called Shot Attack Action in place of the Standard Attack Action a when making an attack with the Passing Slash Talent.
 
@@ -247,7 +255,11 @@ Fleshcrafter Disciple Advances
 
 Advance Cost Type Prerequisites Tech-Use 100 Skill Trade (Armourer) 100 Skill Trade (Armourer) +10 100 Skill Trade (Armourer) Trade (Chymist) +10 100 Skill Trade (Chymist) Trade (Chymist) +20 200 Skill Trade (Chymist) +10 Intimidate +20 200 Skill Intimidate +10 Medicae +10 200 Skill Medicae Medicae +20 200 Skill Medicae +10 Orthoproxy 200 Talent Pity the Weak 200 Talent S 35, WP 35 Resistance (Psychic Techniques) 200 Talent Siphon Pain 200 Talent Power Through Pain, Corruption 10+ Forbidden Lore (Webway) 300 Skill Tech-Use +10 300 Skill Tech-Use Tech-Use +20 300 Skill Tech-Use +10 Exotic Weapon Training (Any Dark Eldar) 300 Talent Sound Constitution x4 300 Talent Surgical Precision 400 Talent Int 40, Medicae Crushing Blow 500 Talent S 40 Duty Unto Death 500 Talent WP 40 Infused Knowledge 500 Talent Int 40 Master Chirurgeon 500 Talent Medicae +10 Tormentor’s Inspiration 500 Talent Power Through Pain, Surgical Precision Two-Weapon Wielder (Melee) 500 Talent WS 35, Ag 35 Tormented Physique 900 Trait Power Through Pain, Corruption 30+ Multiple Arms 1000 Trait Tormented Physique, Corruption 35+
 
-Required Careers: Any Dark Eldar Alternate Rank: Rank 4 or higher (13,000 xp) Requirements: Int 40, Medicae, Trade (Chymist) Other Requirements: The Explorer must have had the opportunity to train in the Dark Eldar ways of the fleshcrafter, the poisoner, and the alchemist, and learned to wield the double-edged scalpel of depraved healing and exquisite harm that comes with starting down this dark and twisted path.
+Required Careers: Any Dark Eldar Alternate Rank: Rank 4 or higher (13,000 xp)
+
+Requirements: Int 40, Medicae, Trade (Chymist)
+
+Other Requirements: The Explorer must have had the opportunity to train in the Dark Eldar ways of the fleshcrafter, the poisoner, and the alchemist, and learned to wield the double-edged scalpel of depraved healing and exquisite harm that comes with starting down this dark and twisted path.
 
 #### Tormentor’s Inspiration (Talent)
 
@@ -259,7 +271,9 @@ Once during an encounter in which he has gained three or more Pain Tokens, the E
 
 #### Tormented Physique (Trait)
 
-Prerequisites: Dark Eldar, Corruption 30+ This twisted creature has gone to lengths even others of its depraved kin deem mad, twisting its body through atrocious augmentations in pursuit of new pleasure and pain. Even the fleshcrafted horrors that this wretched and wracked terror has inflicted on itself, however, do not truly give form to the abomination of a soul that resides within, and so it ever seeks to create new and more monstrous things.
+Prerequisites: Dark Eldar, Corruption 30+
+
+This twisted creature has gone to lengths even others of its depraved kin deem mad, twisting its body through atrocious augmentations in pursuit of new pleasure and pain. Even the fleshcrafted horrors that this wretched and wracked terror has inflicted on itself, however, do not truly give form to the abomination of a soul that resides within, and so it ever seeks to create new and more monstrous things.
 
 The Explorer gains the Natural Armour (2) Trait, the Toxic Trait, becomes immune to the effects of diseases, poisons, toxic effects, and gains no benefit from combat drugs of any sort. Additionally, the Explorer gains one additional Vile Pleasure (see page 99 of The Soul Reaver) of his choice (he can still only gain a single Pain Token per Action or non-Action event, except as dictated by individual Vile Pleasures).
 
@@ -305,16 +319,24 @@ Incubus Initiate Advances
 
 Advance Cost Type Prerequisites Common Lore (War) +10 200 Skill Common Lore (War) Common Lore (War) +20 200 Skill Common Lore (War) +10 Blind Fighting 200 Talent Per 30 Chem Geld 200 Talent Counter-Attack 200 Talent WS 40 Furious Assault 200 Talent WS 35 Berserk Charge 300 Talent Blademaster 300 Talent WS 30, Melee Weapon Training Crushing Blow 300 Talent S 40 Dual Strike 300 Talent Ag 40, Two-Weapon Wielder (Melee) Frenzy 300 Talent Battle Rage 400 Talent Frenzy Wall of Steel 400 Talent Ag 35 Exotic Weapon Training (Klaive) 500 Talent WS 50 Iron Jaw 500 Talent T 40 Master Duellist 500 Talent WS 40, Wall of Steel Siphon Pain 500 Talent Power Through Pain, Corruption 10+ True Grit 500 Talent T 40 Exotic Weapon Training (Bloodstone) 600 Talent WP 40 Exotic Weapon Training (Demiklaives) 600 Talent WS 55 Lightning Attack 600 Talent Swift Attack Tormentor’s Majesty 750 Talent Power Through Pain Murderous Onslaught 1000 Talent WS 50, Battle Rage, Blademaster, Frenzy
 
-Required Careers: Any Dark Eldar Alternate Rank: Rank 6 or higher (21,000 xp) Requirements: WS 45, WP 35 Other Requirements: The Explorer must have had the chance to train in the arts of the Incubi, usually at one of their obsidian shrines in the Webway cities of the Dark Eldar.
+Required Careers: Any Dark Eldar Alternate Rank: Rank 6 or higher (21,000 xp)
+
+Requirements: WS 45, WP 35
+
+Other Requirements: The Explorer must have had the chance to train in the arts of the Incubi, usually at one of their obsidian shrines in the Webway cities of the Dark Eldar.
 
 #### Master Duellist (Talent)
 
-Prerequisites: WS 40, Wall of Steel This warrior has survived countless duels to the death and learned the bitter lessons that only such battles can teach, finding victory in the spattered blood of the vanquished.
+Prerequisites: WS 40, Wall of Steel
+
+This warrior has survived countless duels to the death and learned the bitter lessons that only such battles can teach, finding victory in the spattered blood of the vanquished.
 
 Once per Round, when the Explorer successfully Parries a foe’s attack, he may make an Opposed Weapon Skill Test against that enemy. If he wins the Opposed Test, his foe suffers a –10 penalty on all Weapon Skill Tests to Parry the Explorer’s Attacks or Attack the Explorer until the end of the next Round. If the Explorer wins by four or more Degrees of Success, he disarms his opponent, forcing him to drop the weapon he used to attack.
 
 #### Murderous Onslaught (Talent)
 
-Prerequisites: WS 45, Battle Rage, Blademaster, Frenzy This Explorer descends into a cold fury in battle, his mind finding a state of dissonant clarity and savage precision in the storm of bloodshed that swells around him.
+Prerequisites: WS 45, Battle Rage, Blademaster, Frenzy
+
+This Explorer descends into a cold fury in battle, his mind finding a state of dissonant clarity and savage precision in the storm of bloodshed that swells around him.
 
 The Explorer may enter a Frenzy as a Free Action when making a Charge Action. Whenever the Explorer hits with a Melee Attack while Frenzied, he may spend a Pain Token. If he does, he may use any of the following Actions while Frenzied until the end of his next Turn (instead of being limited to only All-Out Attack and advancing towards the nearest foe): Aim, Called Shot, Charge, Dual Strike, Feint, Manoeuvre, Stun, and Swift Attack.

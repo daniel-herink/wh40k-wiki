@@ -1123,7 +1123,9 @@ consider him divorced from reality and driven mad. His thought patterns are remo
 
 #### Effects
 
-Prerequisite: The character must possess the Rite of Clear Thought Talent. Characteristics: Reduce Fellowship by –10, and increase Intelligence and Willpower by +5.
+Prerequisite: The character must possess the Rite of Clear Thought Talent.
+
+Characteristics: Reduce Fellowship by –10, and increase Intelligence and Willpower by +5.
 
 ## Primaris Psyker
 
@@ -1377,7 +1379,11 @@ Characteristics: Gain +5 Perception, +3 Agility, and +3 Willpower. Lose –5 Fel
 
 –Interrogator Albin Thrace, newly returned from sanctioning
 
-Restrictions: Imperial Psykers and Tech-Priests may not take this Transition Package. Prerequisites: Psy Rating 1 or higher or Nascent Psyker (Trait) Ascended Career: Interrogator, Inquisitor, Primaris Psyker, Sage Most psykers are detected whilst they are yet young and their powers are rude and immature. They are scooped up by the Black Ships and sent to Holy Terra where they are judged according to their ability and potential. According to Imperial Law, this is something all psykers must undergo, and indeed the vast majority do. The remainder—rogues, witches, and renegades— are hunted down, to be sent to the Black Ships in turn, or burnt on the pyre. In fact, one of the duties of the Inquisition, and the Ordo Hereticus especially, is to do just that. However, there are cases of psychic powers manifesting in individuals later in their life. Sometimes these individuals are already servants of the Holy Ordos. In these cases, that person (and possibly his superiors, depending on how forthcoming the individual is about his newfound powers) is faced with a choice. His first option is to attempt to hide his abilities from those around him. This can be difficult; the effects of psychic powers can be easily recognised, and Imperial servants are charged to always be watchful for rogues. However, his status in the Inquisition may aid him, as an Inquisitor and his closest retinue are generally considered beyond the reach of Imperial law. His second option is the exact opposite; come clean and submit willingly to the Black Ships. Indeed, for most puritan Inquisitors, this is the only choice. Those who travel to Holy Terra to be judged by the Scholastica Psykana run the risk of being sacrificed to power the Astronomicon or nourish the God-Emperor with their souls. In truth, however, the risk is far less for a tried and tested Throne Agent. His years of service have likely hardened his mind against horrors that would drive a lesser soul mad, and his veteran experience is not something to be discounted. Most Throne Agents return to serve alongside their colleagues after several years. Their minds are honed and opened by the rigourous training of the Scholastica Psykana, and their souls are strengthened against the predications of the warp.
+Restrictions: Imperial Psykers and Tech-Priests may not take this Transition Package.
+
+Prerequisites: Psy Rating 1 or higher or Nascent Psyker (Trait)
+
+Ascended Career: Interrogator, Inquisitor, Primaris Psyker, Sage Most psykers are detected whilst they are yet young and their powers are rude and immature. They are scooped up by the Black Ships and sent to Holy Terra where they are judged according to their ability and potential. According to Imperial Law, this is something all psykers must undergo, and indeed the vast majority do. The remainder—rogues, witches, and renegades— are hunted down, to be sent to the Black Ships in turn, or burnt on the pyre. In fact, one of the duties of the Inquisition, and the Ordo Hereticus especially, is to do just that. However, there are cases of psychic powers manifesting in individuals later in their life. Sometimes these individuals are already servants of the Holy Ordos. In these cases, that person (and possibly his superiors, depending on how forthcoming the individual is about his newfound powers) is faced with a choice. His first option is to attempt to hide his abilities from those around him. This can be difficult; the effects of psychic powers can be easily recognised, and Imperial servants are charged to always be watchful for rogues. However, his status in the Inquisition may aid him, as an Inquisitor and his closest retinue are generally considered beyond the reach of Imperial law. His second option is the exact opposite; come clean and submit willingly to the Black Ships. Indeed, for most puritan Inquisitors, this is the only choice. Those who travel to Holy Terra to be judged by the Scholastica Psykana run the risk of being sacrificed to power the Astronomicon or nourish the God-Emperor with their souls. In truth, however, the risk is far less for a tried and tested Throne Agent. His years of service have likely hardened his mind against horrors that would drive a lesser soul mad, and his veteran experience is not something to be discounted. Most Throne Agents return to serve alongside their colleagues after several years. Their minds are honed and opened by the rigourous training of the Scholastica Psykana, and their souls are strengthened against the predications of the warp.
 
 #### Effects
 
@@ -2527,15 +2533,21 @@ Replaces: Acrobatics, Climb, Contortionist, Dodge, Swim Athletic mastery reflect
 
 #### Commerce Mastery
 
-Replaces: Barter, Evaluate, Trade (Merchant) Commerce mastery is the mastery of all manner of commercial transactions and estimation of potential value.
+Replaces: Barter, Evaluate, Trade (Merchant)
+
+Commerce mastery is the mastery of all manner of commercial transactions and estimation of potential value.
 
 #### Common Lore Mastery
 
-Replaces: Common Lore (all skill groups) A mastery of common lore reflects a profound knowledge of the Imperium and those who dwell within it.
+Replaces: Common Lore (all skill groups)
+
+A mastery of common lore reflects a profound knowledge of the Imperium and those who dwell within it.
 
 #### Cryptological Mastery
 
-Replaces: Ciphers (all skill groups), Secret Tongue (all skill groups) A character with cryptological mastery is an expert in all manner of secret communications and is able to crack codes and create complex cryptic languages.
+Replaces: Ciphers (all skill groups), Secret Tongue (all skill groups)
+
+A character with cryptological mastery is an expert in all manner of secret communications and is able to crack codes and create complex cryptic languages.
 
 Table 4–1: Mastered Skills
 
@@ -2573,11 +2585,15 @@ Replaces: Carouse, Gamble, Performer (all skill Groups), Decadent mastery is the
 
 #### Charismatic Mastery
 
-Replaces: Blather, Charm, Command Charismatic mastery reflects a peerless ability to influence others through force of personality, oratory, skill with conversation, and flattery.
+Replaces: Blather, Charm, Command
+
+Charismatic mastery reflects a peerless ability to influence others through force of personality, oratory, skill with conversation, and flattery.
 
 #### Driving Mastery
 
-Replaces: Driving (all skill groups) A character with driving mastery has the ability to control all forms of vehicle with equal skill.
+Replaces: Driving (all skill groups)
+
+A character with driving mastery has the ability to control all forms of vehicle with equal skill.
 
 <!-- page 104 -->
 
@@ -2587,7 +2603,9 @@ Replaces: Navigation (Surface), Survival, Tracking, Wrangling Fieldcraft mastery
 
 #### Forbidden Lore Mastery
 
-Replaces: Forbidden Lore (all skill groups) Forbidden Lore Mastery represents a character’s extensive knowledge of things that it is better not to know; from the ways of aliens to the mysteries of the warp and the power of daemons.
+Replaces: Forbidden Lore (all skill groups)
+
+Forbidden Lore Mastery represents a character’s extensive knowledge of things that it is better not to know; from the ways of aliens to the mysteries of the warp and the power of daemons.
 
 #### Investigation Mastery
 
@@ -2595,15 +2613,21 @@ Replaces: Inquiry, Interrogation, Intimidate, Investigation Mastery is the maste
 
 #### Linguistic Mastery
 
-Replaces: Lip Reading, Literacy, Speak Language (High Gothic, Low Gothic, Ship Dialect, Tribal Dialect) A character who has Linguistic Mastery has command of High and Low Gothic and can decipher all its derivative dialects in verbal and written form.
+Replaces: Lip Reading, Literacy, Speak Language (High Gothic, Low Gothic, Ship Dialect, Tribal Dialect)
+
+A character who has Linguistic Mastery has command of High and Low Gothic and can decipher all its derivative dialects in verbal and written form.
 
 #### Observation Mastery
 
-Replaces: Awareness, Scrutiny, Search Observation Mastery represents a highly trained ability to notice details about places, people, and situations.
+Replaces: Awareness, Scrutiny, Search
+
+Observation Mastery represents a highly trained ability to notice details about places, people, and situations.
 
 #### Piloting Mastery
 
-Replaces: Pilot (all skill groups), Navigation (Stellar) A character who has achieved Piloting Mastery controls all craft that soar through the air and void with peerless skill.
+Replaces: Pilot (all skill groups), Navigation (Stellar)
+
+A character who has achieved Piloting Mastery controls all craft that soar through the air and void with peerless skill.
 
 #### Scholastic Mastery
 
@@ -2615,11 +2639,15 @@ Replaces: Deceive, Disguise, Security, Slight of Hand Shadow Crafts are the skil
 
 #### Stealth Mastery
 
-Replaces: Concealment, Silent Move, Shadowing A character with Stealth Mastery moves like a ghost, unseen and unheard unless he wishes to be.
+Replaces: Concealment, Silent Move, Shadowing
+
+A character with Stealth Mastery moves like a ghost, unseen and unheard unless he wishes to be.
 
 #### Tech Lore Mastery
 
-Replaces: Chem-Use, Demolition, Medicae, Tech Use Tech Lore Mastery is the mastery of all of the knowledge of machines, their spirits, of biology and the alchemical mysteries of chemicals.
+Replaces: Chem-Use, Demolition, Medicae, Tech Use
+
+Tech Lore Mastery is the mastery of all of the knowledge of machines, their spirits, of biology and the alchemical mysteries of chemicals.
 
 #### Warp Lore Mastery
 
@@ -2659,7 +2687,9 @@ Paragon Talents may be gained by characters in two ways: by purchasing them with
 
 #### Basic Weapons Expertise
 
-Replaces: Basic Weapon Training (Bolt, Flame, Las, Launcher, Melta, Plasma, Primitive, SP) The character can use all basic weapons, with the exception of exotic weaponry, without penalty.
+Replaces: Basic Weapon Training (Bolt, Flame, Las, Launcher, Melta, Plasma, Primitive, SP)
+
+The character can use all basic weapons, with the exception of exotic weaponry, without penalty.
 
 <!-- page 106 -->
 
@@ -2703,7 +2733,11 @@ Disturbing Voice, Feedback Screech, Mimic, Rite of Awe, Rite Voice of the Omniss
 
 #### Berserker
 
-Prerequisites: Weapon Skill 50, Strength 40 Replaces: Battle Rage, Berserk Charge, Frenzy, Furious Assault The character fights with an unrestrained fury that only the death of all those who stand against him can sate. When the character makes a charge manoeuvre, he gains a +20 bonus to Weapon Skill instead of the usual +10 and may instantly enter a Frenzied state as a free action. While frenzied, the character gains a +10 bonus to Weapon Skill, Strength, Toughness, and Willpower, but suffers a –20 penalty to
+Prerequisites: Weapon Skill 50, Strength 40
+
+Replaces: Battle Rage, Berserk Charge, Frenzy, Furious Assault
+
+The character fights with an unrestrained fury that only the death of all those who stand against him can sate. When the character makes a charge manoeuvre, he gains a +20 bonus to Weapon Skill instead of the usual +10 and may instantly enter a Frenzied state as a free action. While frenzied, the character gains a +10 bonus to Weapon Skill, Strength, Toughness, and Willpower, but suffers a –20 penalty to
 
 Ballistic Skill and Intelligence. While frenzied, the character must attack the nearest enemy in melee combat if possible. If the character is not engaged with the nearest enemy, he must move towards that enemy and engage them if possible. While frenzied, the character is immune to fear, pinning, stunning effects, and the effects of fatigue and will not retreat or flee but may Parry and Dodge. The character remains Frenzied for the duration of the combat. Whenever the character hits an opponent whilst using the All-Out Attack Manoeuvre, he may spend his reaction to make an extra attack (this extra attack retains any bonuses or penalties of the original attack).
 
@@ -2711,23 +2745,43 @@ Ballistic Skill and Intelligence. While frenzied, the character must attack the 
 
 #### Blade Dancer
 
-Prerequisites: Agility 40, Acrobatics skill, Weapon Skill 40, Melee Weapon Training (any) Replaces: Assassin’s Strike, Blade Master, Combat Master, Counter Attack, Wall of Steel The character fights with a deadly, athletic grace; flipping over opponents, deflecting blows, repositioning and killing with swift, precise cuts. When attacking with a sword or a knife of any type, including chainswords and powerswords, the character may re-roll a missed attack once per round, and may make an additional parry once per round. In effect, this gives the character a second Reaction that may only be used to parry, thus allowing him to make two parries in a turn. Note he may still only attempt a single parry against any one attack. When the character successfully parries an opponent’s attack, he may immediately make an attack against that opponent using the weapon which was used to parry. This attack takes a –10 penalty to the test. Opponents fighting the character in hand-to-hand gain no bonuses for outnumbering. After the character makes a melee attack, he may make an Acrobatics test to make a move equal to half his move rate. This move is as a Free Action and the opponent may not take the customary free attack for the character Fleeing (see page 192 of the Dark Heresy Rulebook).
+Prerequisites: Agility 40, Acrobatics skill, Weapon Skill 40, Melee Weapon Training (any)
+
+Replaces: Assassin’s Strike, Blade Master, Combat Master, Counter Attack, Wall of Steel
+
+The character fights with a deadly, athletic grace; flipping over opponents, deflecting blows, repositioning and killing with swift, precise cuts. When attacking with a sword or a knife of any type, including chainswords and powerswords, the character may re-roll a missed attack once per round, and may make an additional parry once per round. In effect, this gives the character a second Reaction that may only be used to parry, thus allowing him to make two parries in a turn. Note he may still only attempt a single parry against any one attack. When the character successfully parries an opponent’s attack, he may immediately make an attack against that opponent using the weapon which was used to parry. This attack takes a –10 penalty to the test. Opponents fighting the character in hand-to-hand gain no bonuses for outnumbering. After the character makes a melee attack, he may make an Acrobatics test to make a move equal to half his move rate. This move is as a Free Action and the opponent may not take the customary free attack for the character Fleeing (see page 192 of the Dark Heresy Rulebook).
 
 #### Call of Iron
 
-Prerequisites: Mechanicus Implants Replaces: Ferric Lure, Ferric Summons The character may lift or move any unsecured metal objects weighing up to 2 kilograms per point of Willpower Bonus within a 40m range. He may move the objects slowly anywhere within 30m but cannot make attacks with objects he manipulates. Once he ceases controlling the object, it falls to the ground. Alternatively, the character may instantly call the metal objects to him. The character must make a Willpower Test and spend a Half Action to activate this Talent, and it may be ended as a Free Action.
+Prerequisites: Mechanicus Implants
+
+Replaces: Ferric Lure, Ferric Summons
+
+The character may lift or move any unsecured metal objects weighing up to 2 kilograms per point of Willpower Bonus within a 40m range. He may move the objects slowly anywhere within 30m but cannot make attacks with objects he manipulates. Once he ceases controlling the object, it falls to the ground. Alternatively, the character may instantly call the metal objects to him. The character must make a Willpower Test and spend a Half Action to activate this Talent, and it may be ended as a Free Action.
 
 #### Conditioned Intellect
 
-Prerequisites: Intelligence 40 Replaces: Foresight, Total Recall By spending ten minutes studying or analysing a problem, the character gains a +10 bonus to his next Intelligence Test. If the character succeeds, he counts as having passed by an additional degree of success. The character can also automatically remember any piece of information he might feasibly have picked up in the past. When trying to recall more detailed or obscure facts, such as the precise layout of a crime scene or a page he read in an ancient grimoire five years ago, the character must make an Intelligence Test.
+Prerequisites: Intelligence 40
+
+Replaces: Foresight, Total Recall
+
+By spending ten minutes studying or analysing a problem, the character gains a +10 bonus to his next Intelligence Test. If the character succeeds, he counts as having passed by an additional degree of success. The character can also automatically remember any piece of information he might feasibly have picked up in the past. When trying to recall more detailed or obscure facts, such as the precise layout of a crime scene or a page he read in an ancient grimoire five years ago, the character must make an Intelligence Test.
 
 #### Death Blow
 
-Prerequisites: Weapon Skill 50, Strength 40 Replaces: Crippling Strike, Crushing Blow, Precise Blow, Sure Strike The character can kill with a single, immensely powerful blow to the enemy’s most vulnerable points. The character adds +2 to all damage he inflicts in melee. Further, when the character deals critical damage to an opponent using a melee weapon, he deals an additional 4 points. The character may nominate the location hit by any successful melee attack. The nominated location is automatically the location hit by the attack.
+Prerequisites: Weapon Skill 50, Strength 40
+
+Replaces: Crippling Strike, Crushing Blow, Precise Blow, Sure Strike
+
+The character can kill with a single, immensely powerful blow to the enemy’s most vulnerable points. The character adds +2 to all damage he inflicts in melee. Further, when the character deals critical damage to an opponent using a melee weapon, he deals an additional 4 points. The character may nominate the location hit by any successful melee attack. The nominated location is automatically the location hit by the attack.
 
 #### Electro Illumination
 
-Prerequisites: Mechanicus Implants Replaces: Energy Cache, Luminen Blast, Luminen Charge, Luminen Shock The Tech-Priest has mastered the electricity that flows through his biological and mechanical components, allowing him to use it as a deadly weapon or to feed the hungry circuits of machines. The Tech-Priest may blast his enemies with electricity at a distance by making a ranged attack (requiring a Ballistic Skill test) against a single target within 10 meters, ignoring all range modifiers (the bonus for Aiming still applies, but not for Short or Point-Blank range). The Tech-Priest may also deliver a deadly shock to an opponent in combat by either making a single melee attack, or by grappling to deliver the blast (yes, this Talent may be used while grappling). The attack does 1d10 + Willpower Bonus Energy damage, has a Penetration equal to the character’s Willpower Bonus, and has the Shocking quality. The Tech-Priest may opt to spend wounds to boost the Damage and Penetration of the attack by one point each per wound. If the loss of these wounds cause critical damage, it counts as Energy Damage to the Tech- Priest’s body. On a successful Toughness Test, the Tech-Priest may use his bio-electrical field to recharge or power machinery. This takes one minute of meditation and ritual incantation to activate. The difficulty of the Toughness Test varies depending on the nature of the technology, as follows:
+Prerequisites: Mechanicus Implants
+
+Replaces: Energy Cache, Luminen Blast, Luminen Charge, Luminen Shock
+
+The Tech-Priest has mastered the electricity that flows through his biological and mechanical components, allowing him to use it as a deadly weapon or to feed the hungry circuits of machines. The Tech-Priest may blast his enemies with electricity at a distance by making a ranged attack (requiring a Ballistic Skill test) against a single target within 10 meters, ignoring all range modifiers (the bonus for Aiming still applies, but not for Short or Point-Blank range). The Tech-Priest may also deliver a deadly shock to an opponent in combat by either making a single melee attack, or by grappling to deliver the blast (yes, this Talent may be used while grappling). The attack does 1d10 + Willpower Bonus Energy damage, has a Penetration equal to the character’s Willpower Bonus, and has the Shocking quality. The Tech-Priest may opt to spend wounds to boost the Damage and Penetration of the attack by one point each per wound. If the loss of these wounds cause critical damage, it counts as Energy Damage to the Tech- Priest’s body. On a successful Toughness Test, the Tech-Priest may use his bio-electrical field to recharge or power machinery. This takes one minute of meditation and ritual incantation to activate. The difficulty of the Toughness Test varies depending on the nature of the technology, as follows:
 
 Difficulty Example Ordinary (+10) Chemical Battery, Glow Globe
 
@@ -2745,27 +2799,49 @@ Note that at the GM’s discretion, some technology is simply too arcane, broken
 
 #### Exemplar of Metal
 
-Prerequisites: Mechanicus Implants Replaces: Enhanced Bionic Frame, Machinator Array, Mechadendrite Use (Gun, Manipulator, Medicae, Optical, Utility), The Flesh is Weak Haloed by prehensile mechadenrities bearing blades, tools and weaponry, the Tech-Priest has passed far from the weak human form and is now an exemplar of the strength of the machine. The Tech-Priest has been enhanced to the point where his body is a powerful frame of metal driven by pistons and servos rather than muscle. This Talent completely exchanges its benefits for those of the Talents it replaces (including the Characteristic increases from Machinator Array and the Armour increases from The Flesh Is Weak). The Talents that are replaced by Exemplar of Metal can nevermore be taken by the character. The character’s Strength and Toughness are increased by +10 each, and his Agility and Fellowship reduced by –5. The character weighs three times as much as a normal person of his size, may no longer swim, and has the Auto-stabilised and Machine (7) Traits (see page 329 and page 330 of the Dark Heresy Rulebook). The Tech-Priest may use any type of mechadendrite and any Ballistic Mechadendrite he possesses, and may mount a single pistol type weapon or close combat weapon for which he has the Weapon Training Talent to use, rather than the usual compact laser design.
+Prerequisites: Mechanicus Implants
+
+Replaces: Enhanced Bionic Frame, Machinator Array, Mechadendrite Use (Gun, Manipulator, Medicae, Optical, Utility), The Flesh is Weak
+
+Haloed by prehensile mechadenrities bearing blades, tools and weaponry, the Tech-Priest has passed far from the weak human form and is now an exemplar of the strength of the machine. The Tech-Priest has been enhanced to the point where his body is a powerful frame of metal driven by pistons and servos rather than muscle. This Talent completely exchanges its benefits for those of the Talents it replaces (including the Characteristic increases from Machinator Array and the Armour increases from The Flesh Is Weak). The Talents that are replaced by Exemplar of Metal can nevermore be taken by the character. The character’s Strength and Toughness are increased by +10 each, and his Agility and Fellowship reduced by –5. The character weighs three times as much as a normal person of his size, may no longer swim, and has the Auto-stabilised and Machine (7) Traits (see page 329 and page 330 of the Dark Heresy Rulebook). The Tech-Priest may use any type of mechadendrite and any Ballistic Mechadendrite he possesses, and may mount a single pistol type weapon or close combat weapon for which he has the Weapon Training Talent to use, rather than the usual compact laser design.
 
 #### Gravitic Levitation
 
-Prerequisites: Mechanicus Implants (Potentia Coil) Replaces: Maglev Grace, Maglev Transcendence The character has mastered the secrets of anti-Gravitic field generation. He floats above the ground and can even raise himself to float through the air in defiance of gravity. The character may hover, at will, 20 to 30 centimetres off the ground, and may move normally while doing so. He may deactivate and reactivate this effect at will as a Free Action. Should the character fall, he takes no damage so long as this rite is active when he reaches the ground. Once every 6 hours, the character may spend a Half Action to gain the Flyer (3) trait, which he may maintain for a number of minutes equal to the character’s Toughness Bonus.
+Prerequisites: Mechanicus Implants (Potentia Coil)
+
+Replaces: Maglev Grace, Maglev Transcendence
+
+The character has mastered the secrets of anti-Gravitic field generation. He floats above the ground and can even raise himself to float through the air in defiance of gravity. The character may hover, at will, 20 to 30 centimetres off the ground, and may move normally while doing so. He may deactivate and reactivate this effect at will as a Free Action. Should the character fall, he takes no damage so long as this rite is active when he reaches the ground. Once every 6 hours, the character may spend a Half Action to gain the Flyer (3) trait, which he may maintain for a number of minutes equal to the character’s Toughness Bonus.
 
 #### Gunfighter Saint
 
-Prerequisites: Ballistic Skill 40, Agility 40, Pistol Weapon Training (any) Replaces: Ambidextrous, Two-Weapon Wielder (Ballistic), Dual Shot, Independent Targeting, and Gunslinger Talents. The character is a gunfighter of terrifying skill; in his hands, pistols seem to have a will of their own, a will that wants only to bring death to the living. When this character is fighting with two pistols at the same time, he may shoot with either hand without penalty. When using the Multiple Attacks Combat Action, he may fire both pistols at the same target by making a single Ballistic Skill Test, or he may shoot one pistol at one target and his other pistol as a second target by making two separate Ballistic Skill Tests.
+Prerequisites: Ballistic Skill 40, Agility 40, Pistol Weapon Training (any)
+
+Replaces: Ambidextrous, Two-Weapon Wielder (Ballistic), Dual Shot, Independent Targeting, and Gunslinger Talents.
+
+The character is a gunfighter of terrifying skill; in his hands, pistols seem to have a will of their own, a will that wants only to bring death to the living. When this character is fighting with two pistols at the same time, he may shoot with either hand without penalty. When using the Multiple Attacks Combat Action, he may fire both pistols at the same target by making a single Ballistic Skill Test, or he may shoot one pistol at one target and his other pistol as a second target by making two separate Ballistic Skill Tests.
 
 #### Heavy Weapons Expertise
 
-Replaces: Heavy Weapons Training (Bolt, Flame, Las, Launcher, Melta, Plasma, Primitive, SP) The character can use all heavy weapons, with the exception of exotic weaponry, without penalty.
+Replaces: Heavy Weapons Training (Bolt, Flame, Las, Launcher, Melta, Plasma, Primitive, SP)
+
+The character can use all heavy weapons, with the exception of exotic weaponry, without penalty.
 
 #### Heroic Leadership
 
-Prerequisites: Fellowship 30, Willpower 30, Command Replaces: Air of Authority, Iron Discipline, Into the Jaws of Hell, Master Orator The character’s presence, deeds, and words inspire those around him to face the darkness without fear and perform deeds equal to the greatest heroes of the Imperium. On a successful Command Test, the character may affect a number of friendly targets equal to 1d10 x his Fellowship Bonus. All those affected by his command test are ‘inspired’ by his Leadership. He may attempt to get non-servants to follow his commands by making a Command Test with a –10 penalty. While he is visible to them, his minions and those ‘inspired’ by his leadership are immune to fear and pinning and may re-roll failed Willpower Tests. Note that this Talent may affect those whom he does not normally have formal authority over. In this case it is his inspiring words and deeds that motivate those around him, regardless of relative rank or status. In addition, all other Fellowship Tests and Fellowshipbased Skill Tests can affect 10 times the normal number of people.
+Prerequisites: Fellowship 30, Willpower 30, Command
+
+Replaces: Air of Authority, Iron Discipline, Into the Jaws of Hell, Master Orator
+
+The character’s presence, deeds, and words inspire those around him to face the darkness without fear and perform deeds equal to the greatest heroes of the Imperium. On a successful Command Test, the character may affect a number of friendly targets equal to 1d10 x his Fellowship Bonus. All those affected by his command test are ‘inspired’ by his Leadership. He may attempt to get non-servants to follow his commands by making a Command Test with a –10 penalty. While he is visible to them, his minions and those ‘inspired’ by his leadership are immune to fear and pinning and may re-roll failed Willpower Tests. Note that this Talent may affect those whom he does not normally have formal authority over. In this case it is his inspiring words and deeds that motivate those around him, regardless of relative rank or status. In addition, all other Fellowship Tests and Fellowshipbased Skill Tests can affect 10 times the normal number of people.
 
 #### Heightened Reactions
 
-Prerequisites: Agility 40, Perception 40 Replaces: Combat Sense, Quick Draw, Paranoia, Rapid Reaction, Rapid Reload, Leap Up, Light Sleeper, Lightning Reflexes The character is constantly attuned to danger and reacts faster than sight when under pressure. When rolling for Initiative, the character has a +2 bonus and may add either twice his Agility Bonus, or his Agility and Perception bonus, to the roll. When surprised or ambushed, he may make an Agility Test to act normally. He is always considered to be awake, even if he is asleep, when making Awareness Tests. In addition, the GM may secretly test the character’s Perception to see if he notices hidden threats. Ready actions and standing up are Free Actions for the character, and all reload times are reduced by half (round down)—so a half action reload become a Free Action, a full action reload becomes a half action and so on.
+Prerequisites: Agility 40, Perception 40
+
+Replaces: Combat Sense, Quick Draw, Paranoia, Rapid Reaction, Rapid Reload, Leap Up, Light Sleeper, Lightning Reflexes
+
+The character is constantly attuned to danger and reacts faster than sight when under pressure. When rolling for Initiative, the character has a +2 bonus and may add either twice his Agility Bonus, or his Agility and Perception bonus, to the roll. When surprised or ambushed, he may make an Agility Test to act normally. He is always considered to be awake, even if he is asleep, when making Awareness Tests. In addition, the GM may secretly test the character’s Perception to see if he notices hidden threats. Ready actions and standing up are Free Actions for the character, and all reload times are reduced by half (round down)—so a half action reload become a Free Action, a full action reload becomes a half action and so on.
 
 #### Pure Faith
 
@@ -2775,55 +2851,97 @@ For more information about Pure Faith and other related Talents, see pages 50–
 
 #### Indomitable Fortitude
 
-Prerequisites: Toughness 40, Willpower 40 Replaces: Die Hard, Hardy, Iron Jaw, Resistance (Cold, Heat, Poisons), True Grit The character’s unbending will, combined with a constitution like tempered steel, allows him to disregard injuries that would cripple others. The character has a +10 bonus to Toughness tests to resist the effects of heat, cold, poisons, suffocation (see page 210 of the Dark Heresy Rulebook), vacuum (see page 210 of the Dark Heresy Rulebook), to avoid permanently losing a broken limb (see page 211 of the Dark Heresy Rulebook) and to resist the negative effects of critical damage. Whenever the character does suffer critical damage, halve the result (rounding up). Further, when the character suffers from blood loss, he may roll twice to avoid death. For the purposes of removing damage, the character is always considered to be lightly wounded, and when he becomes stunned, he may make a Toughness Test with a +10 bonus to shrug off its effects.
+Prerequisites: Toughness 40, Willpower 40
+
+Replaces: Die Hard, Hardy, Iron Jaw, Resistance (Cold, Heat, Poisons), True Grit
+
+The character’s unbending will, combined with a constitution like tempered steel, allows him to disregard injuries that would cripple others. The character has a +10 bonus to Toughness tests to resist the effects of heat, cold, poisons, suffocation (see page 210 of the Dark Heresy Rulebook), vacuum (see page 210 of the Dark Heresy Rulebook), to avoid permanently losing a broken limb (see page 211 of the Dark Heresy Rulebook) and to resist the negative effects of critical damage. Whenever the character does suffer critical damage, halve the result (rounding up). Further, when the character suffers from blood loss, he may roll twice to avoid death. For the purposes of removing damage, the character is always considered to be lightly wounded, and when he becomes stunned, he may make a Toughness Test with a +10 bonus to shrug off its effects.
 
 #### Machine Spirit Empathy
 
-Prerequisites: Intelligence 30, Fellowship 30, Mechanicus Implants Replaces: Binary Chatter, Electro Graft Use, Gun Blessing, Technical Knock The character can form close bonds with the spirits of devices and machinery; coaxing information from them, soothing their anger, and persuading them to do his bidding. The character gains a +10 bonus to any attempt to instruct, program or question servitors, semi-sentient devices, data stores and similar systems, and gains a further +10 bonus to Common Lore, Inquiry or Tech-Use Tests while connected directly to a machine via a data point. The character may also un-jam a weapon by touching it as a Half Action. He may restore an uncooperative but intact machine to function by touching it and passing a Challenging (+0) Fellowship Test. As a Full Action, the character may un-jam weapons within a 10 meter radius by passing a Challenging (+0) Intelligence Test. If the test is passed, the character may unjam a number of weapons equal to their Intelligence Bonus plus the number of degrees of success.
+Prerequisites: Intelligence 30, Fellowship 30, Mechanicus Implants
+
+Replaces: Binary Chatter, Electro Graft Use, Gun Blessing, Technical Knock
+
+The character can form close bonds with the spirits of devices and machinery; coaxing information from them, soothing their anger, and persuading them to do his bidding. The character gains a +10 bonus to any attempt to instruct, program or question servitors, semi-sentient devices, data stores and similar systems, and gains a further +10 bonus to Common Lore, Inquiry or Tech-Use Tests while connected directly to a machine via a data point. The character may also un-jam a weapon by touching it as a Half Action. He may restore an uncooperative but intact machine to function by touching it and passing a Challenging (+0) Fellowship Test. As a Full Action, the character may un-jam weapons within a 10 meter radius by passing a Challenging (+0) Intelligence Test. If the test is passed, the character may unjam a number of weapons equal to their Intelligence Bonus plus the number of degrees of success.
 
 #### Melee Weapon Expertise
 
-Replaces: Melee Weapon Training (Chain, Power, Primitive, Shock) The character can use all melee weapons, with the exception of exotic weaponry, without penalty.
+Replaces: Melee Weapon Training (Chain, Power, Primitive, Shock)
+
+The character can use all melee weapons, with the exception of exotic weaponry, without penalty.
 
 #### Mental Aegis
 
-Prerequisites: Willpower 50 Replaces: Mental Fortress, Resistance (Psychics), Strong Minded Either through subconsciously repeated words of warding, or through sheer force of will, the character is armoured against witchery and the powers of the warp. Such are the strengths of
+Prerequisites: Willpower 50
+
+Replaces: Mental Fortress, Resistance (Psychics), Strong Minded
+
+Either through subconsciously repeated words of warding, or through sheer force of will, the character is armoured against witchery and the powers of the warp. Such are the strengths of
 
 the character’s defences, that should a psyker turn his gaze on the character the backlash may kill him. The character has a +10 bonus to all tests he makes to resist the effects of all psychic or warp based effects (including daemonic abilities and sorcery) and may re-roll failed Willpower Tests to resist any psychic powers that affect his mind. In addition, when the character is the target of a psychic attack of any kind (including direct physical attacks using telekinesis) he may force the attacking psyker to make a Willpower Test. On a failure, the attacking psyker suffers 1d10 points of damage plus 1 damage per point of the character’s Willpower Bonus. This damage is considered Impact Damage, directed at the head (more specifically, the face). The attacking psyker can reduce this damage by an amount equal to his Willpower Bonus but this damage bypasses armour and Toughness Bonus.
 
 #### Peerless Marksman
 
-Prerequisites: Ballistic Skill 40, Replaces: Crack Shot, Deadeye Shot, Marksman, Mighty Shot, Sharpshooter The character’s marksmanship is so developed that he can kill a distant target with a single shot. The character adds +2 to damage inflicted with ranged weapons, and when he inflicts critical damage with a ranged weapon, he causes a further 4 points of damage. Further, when making a called shot, the character does not incur the normal –20 penalty and suffers no penalties for shooting at long or extended range.
+Prerequisites: Ballistic Skill 40,
+
+Replaces: Crack Shot, Deadeye Shot, Marksman, Mighty Shot, Sharpshooter
+
+The character’s marksmanship is so developed that he can kill a distant target with a single shot. The character adds +2 to damage inflicted with ranged weapons, and when he inflicts critical damage with a ranged weapon, he causes a further 4 points of damage. Further, when making a called shot, the character does not incur the normal –20 penalty and suffers no penalties for shooting at long or extended range.
 
 <!-- page 110 -->
 
 #### Pistol Expertise
 
-Replaces: Pistol Training (Bolt, Flame, Las, Launcher, Melta, Plasma, Primitive, SP) The character can use all pistols, with the exception of exotic weaponry, without penalty.
+Replaces: Pistol Training (Bolt, Flame, Las, Launcher, Melta, Plasma, Primitive, SP)
+
+The character can use all pistols, with the exception of exotic weaponry, without penalty.
 
 #### Purity of the Machine
 
-Prerequisites: Mechanicus Implants Replaces: Autosanguine, Chem Geld, Orthoproxy, Prosanguine, Rite of Pure Thought The character has been freed of the weakness of his remaining flesh’s desires and physical vulnerability. Blessed technology filters the character’s blood, making him immune to its whispers and mitigating its vulnerability, while cranial circuitry suffuses his thoughts beneath layers of binary prayer. For the purposes of healing, the character is always considered to be Lightly Wounded. In addition, the character heals at an increased rate, removing 2 points of damage each day. Once every 12 hours, the character may make a Tech-Use Test. On a success, he may remove 1d5 points of damage plus one point per degree of success. This process of regeneration takes ten minutes of meditation and ritual incantation to activate. This paragon Talent grants the character a +20 bonus to Willpower Tests made to resist mind control, interrogation and intimidation, and he is immune to Fear and Pinning. Seduction attempts against him automatically fail, and the difficulty of all Charm Tests made against him increases by two steps (a Challenging (+0) Test becomes Hard (–20) and so on). When taking this Talent, the character gains 1d5 insanity points. The GM should remove any Mental Disorders that are no longer relevant to the character’s machine-like psychology, and substitute new ones of equal severity.
+Prerequisites: Mechanicus Implants
+
+Replaces: Autosanguine, Chem Geld, Orthoproxy, Prosanguine, Rite of Pure Thought
+
+The character has been freed of the weakness of his remaining flesh’s desires and physical vulnerability. Blessed technology filters the character’s blood, making him immune to its whispers and mitigating its vulnerability, while cranial circuitry suffuses his thoughts beneath layers of binary prayer. For the purposes of healing, the character is always considered to be Lightly Wounded. In addition, the character heals at an increased rate, removing 2 points of damage each day. Once every 12 hours, the character may make a Tech-Use Test. On a success, he may remove 1d5 points of damage plus one point per degree of success. This process of regeneration takes ten minutes of meditation and ritual incantation to activate. This paragon Talent grants the character a +20 bonus to Willpower Tests made to resist mind control, interrogation and intimidation, and he is immune to Fear and Pinning. Seduction attempts against him automatically fail, and the difficulty of all Charm Tests made against him increases by two steps (a Challenging (+0) Test becomes Hard (–20) and so on). When taking this Talent, the character gains 1d5 insanity points. The GM should remove any Mental Disorders that are no longer relevant to the character’s machine-like psychology, and substitute new ones of equal severity.
 
 #### Storm of Blows
 
-Prerequisites: Weapon Skill 35, Agility 40 Replaces: Ambidextrous, Dual Strike, Lightning Attack, Swift Attack, Two-Weapon Wielder (Melee) The character becomes a storm of violence and death in battle, raining blows on his enemies with remorseless fury. As a Full Action, the character may make three melee attacks. If the character is armed with a melee weapon in each hand he may make four melee attacks as a Full Action, choosing how many attacks he makes with each weapon. These attacks, made with either hand, do not suffer any penalty to hit. When armed with two melee weapons and taking a Full Action to make multiple attacks, the character may make swap two attacks for a single attack made with both weapons simultaneously as a Full Action. Make a single Weapon Skill Test. On a success, the target is hit with both weapons. The target’s armour gets applied as normal to both hits individually, but Toughness only counts once against the combined damage rolls of both hits. A single successful Dodge or Parry Test from the target avoids both blows. The remaining two attacks may be made normally with either weapon or swapped for a further simultaneous strike with both weapons.
+Prerequisites: Weapon Skill 35, Agility 40
+
+Replaces: Ambidextrous, Dual Strike, Lightning Attack, Swift Attack, Two-Weapon Wielder (Melee)
+
+The character becomes a storm of violence and death in battle, raining blows on his enemies with remorseless fury. As a Full Action, the character may make three melee attacks. If the character is armed with a melee weapon in each hand he may make four melee attacks as a Full Action, choosing how many attacks he makes with each weapon. These attacks, made with either hand, do not suffer any penalty to hit. When armed with two melee weapons and taking a Full Action to make multiple attacks, the character may make swap two attacks for a single attack made with both weapons simultaneously as a Full Action. Make a single Weapon Skill Test. On a success, the target is hit with both weapons. The target’s armour gets applied as normal to both hits individually, but Toughness only counts once against the combined damage rolls of both hits. A single successful Dodge or Parry Test from the target avoids both blows. The remaining two attacks may be made normally with either weapon or swapped for a further simultaneous strike with both weapons.
 
 #### Soul of Stone
 
-Prerequisites: Willpower 40 Replaces: Armour of Contempt, Fearless, Insanely Faithful, Jaded, Resistance (Fear), Unshakeable Faith The character’s soul is as cold and unfeeling as stone. Sights that would terrify others are as nothing to them and the corrupting claws of the warp can find no purchase within them. The character is immune to the effects of fear, pinning, and intimidation, and never gains insanity points from sights of blood, death or violence, or indeed any mundane horror. Whenever the character would gain corruption points, reduce the amount he would earn by 5. In addition, he may test Willpower as a Free Action to ignore the effects of his accumulated corruption for 1 minute.
+Prerequisites: Willpower 40
+
+Replaces: Armour of Contempt, Fearless, Insanely Faithful, Jaded, Resistance (Fear), Unshakeable Faith
+
+The character’s soul is as cold and unfeeling as stone. Sights that would terrify others are as nothing to them and the corrupting claws of the warp can find no purchase within them. The character is immune to the effects of fear, pinning, and intimidation, and never gains insanity points from sights of blood, death or violence, or indeed any mundane horror. Whenever the character would gain corruption points, reduce the amount he would earn by 5. In addition, he may test Willpower as a Free Action to ignore the effects of his accumulated corruption for 1 minute.
 
 #### Thrown Weapon Expertise
 
-Replaces: Thrown Weapon Training (Primitive, Chain, Shock, Power) The character can use all thrown weapons, with the exception of exotic weaponry, without penalty.
+Replaces: Thrown Weapon Training (Primitive, Chain, Shock, Power)
+
+The character can use all thrown weapons, with the exception of exotic weaponry, without penalty.
 
 #### Transcendent Hate
 
-Prerequisites: Fellowship 30 Replaces: Hatred (all), Inspire Wrath, Litany of Hate The character’s hate for his enemies is so profound that it has transcended single groups and is projected onto any who stand against him. The character may declare any enemy a hated foe and gain a +10 bonus to all Weapon Skill Tests made to attack him. As a Full Action, the character may make an Easy (+20) Charm Test to extend the effects of his Hatred Talent to those around him. A successful test grants two allies per point of the character’s Fellowship Bonus a +10 bonus to Weapon Skill Tests when fighting the hated foe. The effects last for the duration of the encounter. In addition, this Talent grants the character a +20 bonus to Interaction Tests when inspiring hatred or anger, and allows him to affect double the normal number of individuals when doing so. This Talent can be combined with Master Orator to further increase the number of listeners affected.
+Prerequisites: Fellowship 30
+
+Replaces: Hatred (all), Inspire Wrath, Litany of Hate
+
+The character’s hate for his enemies is so profound that it has transcended single groups and is projected onto any who stand against him. The character may declare any enemy a hated foe and gain a +10 bonus to all Weapon Skill Tests made to attack him. As a Full Action, the character may make an Easy (+20) Charm Test to extend the effects of his Hatred Talent to those around him. A successful test grants two allies per point of the character’s Fellowship Bonus a +10 bonus to Weapon Skill Tests when fighting the hated foe. The effects last for the duration of the encounter. In addition, this Talent grants the character a +20 bonus to Interaction Tests when inspiring hatred or anger, and allows him to affect double the normal number of individuals when doing so. This Talent can be combined with Master Orator to further increase the number of listeners affected.
 
 #### Unarmed Ascendant Mastery
 
-Prerequisites: Weapons Skill 45, Agility 45 Replaces: Disarm, Unarmed Master, Unarmed Warrior, Takedown, Street Fighting The character has mastered techniques of unarmed combat to such a level that he is as lethal unarmed as armed; able to strike with hammer-like force, knock out opponents with a well-placed blow, or take an enemy’s weapon from his hands at will. The character’s unarmed combat attacks do 1d10+SB (I) points of damage and no longer have the Primitive quality. If the character deals critical damage when unarmed, using an improvised weapon, or a knife, then he deals an additional +4 points. As a Free Action, the character may declare that he is attempting to takedown an opponent before testing Weapon
+Prerequisites: Weapons Skill 45, Agility 45
+
+Replaces: Disarm, Unarmed Master, Unarmed Warrior, Takedown, Street Fighting
+
+The character has mastered techniques of unarmed combat to such a level that he is as lethal unarmed as armed; able to strike with hammer-like force, knock out opponents with a well-placed blow, or take an enemy’s weapon from his hands at will. The character’s unarmed combat attacks do 1d10+SB (I) points of damage and no longer have the Primitive quality. If the character deals critical damage when unarmed, using an improvised weapon, or a knife, then he deals an additional +4 points. As a Free Action, the character may declare that he is attempting to takedown an opponent before testing Weapon
 
 <!-- page 111 -->
 
@@ -2831,11 +2949,19 @@ Skill. If he hits and does at least 1 point of damage, this damage is ignored an
 
 #### Unassailable Grace
 
-Prerequisites: Agility 50, Dodge Replaces: Deflect Shot, Hard Target, Step Aside The character reacts to attacks so quickly and fluidly that he seems to dance through blade swings and gunfire, knocking bullets from the air and pivoting aside from danger. The character may make an additional reaction per round. In effect, this gives him a second Reaction that may only be used to Dodge, thus allowing him to make two Dodges in a turn. Note he may still only attempt a single Dodge against any one attack. The character may spend a reaction to knock an incoming ranged attack out of the air with a melee weapon, so long as the attack is from a Primitive or Thrown weapon. If the character fails to knock the attack out of the air, he may also try to dodge the attack so long as he has a reaction remaining. Additionally, whenever the character charges or runs, all opponents take a –20 penalty to Ballistic Skill Tests made to hit him with a ranged weapon. This penalty lasts until the start of his next turn.
+Prerequisites: Agility 50, Dodge
+
+Replaces: Deflect Shot, Hard Target, Step Aside
+
+The character reacts to attacks so quickly and fluidly that he seems to dance through blade swings and gunfire, knocking bullets from the air and pivoting aside from danger. The character may make an additional reaction per round. In effect, this gives him a second Reaction that may only be used to Dodge, thus allowing him to make two Dodges in a turn. Note he may still only attempt a single Dodge against any one attack. The character may spend a reaction to knock an incoming ranged attack out of the air with a melee weapon, so long as the attack is from a Primitive or Thrown weapon. If the character fails to knock the attack out of the air, he may also try to dodge the attack so long as he has a reaction remaining. Additionally, whenever the character charges or runs, all opponents take a –20 penalty to Ballistic Skill Tests made to hit him with a ranged weapon. This penalty lasts until the start of his next turn.
 
 #### Voice of the Omnissiah
 
-Prerequisites: Mechanicus Implants Replaces: Disturbing Voice, Feedback Screech, Mimic, Rite of Awe, Rite of Fear The character has total control over the emissions from his vox unit implants enabling him to produce blurts of disturbing binary code, imitate others voices, or turn his own synthesised voice into a fearful distorted rasp. The character may produce a terrifying voice to gain +10 bonus to all Intimidate or Interrogation Tests. Activating this effect is a free action. The character may attempt to mimic the voice of others. The character must have listened to the target for at least ten minutes in order to study his voice properly. The character must also understand the language and be of the same race (a human, for example, cannot convincingly copy an Ork). Listeners must succeed on a Difficult (–10) Scrutiny Test to realise the character is not the person he is mimicking. As a Full Action, the character may cause all creatures within a 50 metre radius to make a Willpower Test or lose a Half Action on the next turn and take a –10 penalty on their next test. All enemies consider the character to have a Fear Rating of 1 for two minutes, during which time the character may not speak but may otherwise act normally.
+Prerequisites: Mechanicus Implants
+
+Replaces: Disturbing Voice, Feedback Screech, Mimic, Rite of Awe, Rite of Fear
+
+The character has total control over the emissions from his vox unit implants enabling him to produce blurts of disturbing binary code, imitate others voices, or turn his own synthesised voice into a fearful distorted rasp. The character may produce a terrifying voice to gain +10 bonus to all Intimidate or Interrogation Tests. Activating this effect is a free action. The character may attempt to mimic the voice of others. The character must have listened to the target for at least ten minutes in order to study his voice properly. The character must also understand the language and be of the same race (a human, for example, cannot convincingly copy an Ork). Listeners must succeed on a Difficult (–10) Scrutiny Test to realise the character is not the person he is mimicking. As a Full Action, the character may cause all creatures within a 50 metre radius to make a Willpower Test or lose a Half Action on the next turn and take a –10 penalty on their next test. All enemies consider the character to have a Fear Rating of 1 for two minutes, during which time the character may not speak but may otherwise act normally.
 
 ## Talents of Influence
 
@@ -2907,17 +3033,27 @@ The Talents featured in this section represent the broad relationship between a 
 
 #### Enemy
 
-Talent Groups: Academics, Adeptus Arbites, Adeptus Astartes, Adeptus Mechanicus, Adepta Sororitas, Adeptus Titanicus, Administratum, Astropaths, Chartist Captains, Cult (specific), Death Worlders, Ecclesiarchy, Enforcers, Feral Worlders, Government, Hivers, Imperial Guard, Imperial Navy, Inquisition, Middle Class, Military, Navigators, Nobility, Officio Assassinorum, PDF, Pilgrims, Planet (specific), Recidivist Organisation (specific), Rogue Trader, Underworld, Void Born, Workers The opposite of Good Reputation, you are particularly despised by a specific social group or organisation. You suffer an additional –10 penalty to Fellowship Tests when dealing
+Talent Groups: Academics, Adeptus Arbites, Adeptus Astartes, Adeptus Mechanicus, Adepta Sororitas, Adeptus Titanicus, Administratum, Astropaths, Chartist Captains, Cult (specific), Death Worlders, Ecclesiarchy, Enforcers, Feral Worlders, Government, Hivers, Imperial Guard, Imperial Navy, Inquisition, Middle Class, Military, Navigators, Nobility, Officio Assassinorum, PDF, Pilgrims, Planet (specific), Recidivist Organisation (specific), Rogue Trader, Underworld, Void Born, Workers
+
+The opposite of Good Reputation, you are particularly despised by a specific social group or organisation. You suffer an additional –10 penalty to Fellowship Tests when dealing
 
 with this group. This Talent is cumulative with the Rival Talent, for a total –20 penalty. The GM and player may agree to award this Talent when appropriate to the adventure or campaign. This Talent can be removed with an Elite Advance, and the approval of the GM, if the Acolyte has redeemed himself with the group in question.
 
 #### Good Reputation
 
-Prerequisites: Fellowship 50, Peer (of that group) Talent Groups: Academics, Adeptus Arbites, Adeptus Astartes, Adeptus Mechanicus, Adepta Sororitas, Adeptus Titanicus, Administratum, Astropaths, Chartist Captains, Cult (specific), Death Worlders, Ecclesiarchy, Enforcers, Feral Worlders, Government, Hivers, Imperial Guard, Imperial Navy, Inquisition, Middle Class, Military, Navigators, Nobility, Officio Assassinorum, PDF, Pilgrims, Planet (specific), Recidivist Organisation (specific), Rogue Trader, Underworld, Void Born, Workers You are well respected within your social group or organisation. You gain an additional +10 bonus to Fellowship Tests when dealing with this group. This Talent is cumulative with Peer, for a total of a +20 bonus. This bonus also applies to Influence tests when dealing with this particular group. The GM and player may agree to award this Talent when appropriate to the adventure or campaign.
+Prerequisites: Fellowship 50, Peer (of that group)
+
+Talent Groups: Academics, Adeptus Arbites, Adeptus Astartes, Adeptus Mechanicus, Adepta Sororitas, Adeptus Titanicus, Administratum, Astropaths, Chartist Captains, Cult (specific), Death Worlders, Ecclesiarchy, Enforcers, Feral Worlders, Government, Hivers, Imperial Guard, Imperial Navy, Inquisition, Middle Class, Military, Navigators, Nobility, Officio Assassinorum, PDF, Pilgrims, Planet (specific), Recidivist Organisation (specific), Rogue Trader, Underworld, Void Born, Workers
+
+You are well respected within your social group or organisation. You gain an additional +10 bonus to Fellowship Tests when dealing with this group. This Talent is cumulative with Peer, for a total of a +20 bonus. This bonus also applies to Influence tests when dealing with this particular group. The GM and player may agree to award this Talent when appropriate to the adventure or campaign.
 
 #### Peer
 
-Prerequisites: Fellowship 30 Talent Groups: Academics, Adeptus Arbites, Adeptus Astartes, Adeptus Mechanicus, Adepta Sororitas, Adeptus Titanicus, Administratum, Astropaths, Chartist Captains, Cult (specific), Death Worlders, Ecclesiarchy, Enforcers, Feral Worlders, Government, Hivers, Imperial Guard, Imperial Navy, Inquisition, Middle Class, Military, Navigators, Nobility, Officio Assassinorum, PDF, Pilgrims, Planet (specific), Recidivist Organisation (specific), Rogue Trader, Underworld, Void Born, Workers You know how to deal with a particular social group or organisation. You gain a +10 bonus to all Fellowship Tests when interacting with your chosen group. The GM and player may agree to award this Talent when appropriate to the campaign.
+Prerequisites: Fellowship 30
+
+Talent Groups: Academics, Adeptus Arbites, Adeptus Astartes, Adeptus Mechanicus, Adepta Sororitas, Adeptus Titanicus, Administratum, Astropaths, Chartist Captains, Cult (specific), Death Worlders, Ecclesiarchy, Enforcers, Feral Worlders, Government, Hivers, Imperial Guard, Imperial Navy, Inquisition, Middle Class, Military, Navigators, Nobility, Officio Assassinorum, PDF, Pilgrims, Planet (specific), Recidivist Organisation (specific), Rogue Trader, Underworld, Void Born, Workers
+
+You know how to deal with a particular social group or organisation. You gain a +10 bonus to all Fellowship Tests when interacting with your chosen group. The GM and player may agree to award this Talent when appropriate to the campaign.
 
 <!-- page 114 -->
 
@@ -2927,7 +3063,9 @@ Glavius Wroth is a staunch Amalathian who has built a reputation as a pragmatic 
 
 #### Rival
 
-Talent Groups: Academics, Adeptus Arbites, Adeptus Astartes, Adeptus Mechanicus, Adepta Sororitas, Adeptus Titanicus, Administratum, Astropaths, Chartist Captains, Cult (specific), Death Worlders, Ecclesiarchy, Enforcers, Feral Worlders, Government, Hivers, Imperial Guard, Imperial Navy, Inquisition, Middle Class, Military, Navigators, Nobility, Officio Assassinorum, PDF, Pilgrims, Planet (specific), Recidivist Organisation (specific), Rogue Trader, Underworld, Void Born, Workers Essentially the opposite of Peer, this Talent represents aggressive competition and some animosity with a particular social group or organisation. You suffer a –10 penalty to all Fellowship tests when interacting with the group in question. The GM and player may agree to award this Talent when appropriate to the storyline. This Talent may be removed with an Elite Advance and the approval of the GM if the character has taken suitable actions to earn the trust of the group.
+Talent Groups: Academics, Adeptus Arbites, Adeptus Astartes, Adeptus Mechanicus, Adepta Sororitas, Adeptus Titanicus, Administratum, Astropaths, Chartist Captains, Cult (specific), Death Worlders, Ecclesiarchy, Enforcers, Feral Worlders, Government, Hivers, Imperial Guard, Imperial Navy, Inquisition, Middle Class, Military, Navigators, Nobility, Officio Assassinorum, PDF, Pilgrims, Planet (specific), Recidivist Organisation (specific), Rogue Trader, Underworld, Void Born, Workers
+
+Essentially the opposite of Peer, this Talent represents aggressive competition and some animosity with a particular social group or organisation. You suffer a –10 penalty to all Fellowship tests when interacting with the group in question. The GM and player may agree to award this Talent when appropriate to the storyline. This Talent may be removed with an Elite Advance and the approval of the GM if the character has taken suitable actions to earn the trust of the group.
 
 ## Reputation and Power
 
@@ -2961,7 +3099,9 @@ All the Talents in this section have a career restriction that lists the career 
 
 #### Acolyte Network
 
-Career: Inquisitor The character maintains one or more cells of chosen acolytes who perform missions for him, and can act as his proxies and agents when he are not present. These acolytes are talented servants who carry out dangerous missions and investigations at the will of their Inquisitor, often on their own and with little direct intervention from their master. The number of acolyte cells an Inquisitor maintains beyond his personal cadre varies as much as the nature of individual Inquisitors. Some maintain vast networks of dozens of acolytes working alone or in cells, others maintain only a single cell of carefully
+Career: Inquisitor
+
+The character maintains one or more cells of chosen acolytes who perform missions for him, and can act as his proxies and agents when he are not present. These acolytes are talented servants who carry out dangerous missions and investigations at the will of their Inquisitor, often on their own and with little direct intervention from their master. The number of acolyte cells an Inquisitor maintains beyond his personal cadre varies as much as the nature of individual Inquisitors. Some maintain vast networks of dozens of acolytes working alone or in cells, others maintain only a single cell of carefully
 
 <!-- page 116 -->
 
@@ -2969,25 +3109,35 @@ chosen servants. The advantage of maintaining an acolyte network is that an Inqu
 
 #### Ally of the Departmento Munitorum
 
-Career: Hierophant, Magos, Primaris Psyker, Sage The character is a close associate of the Departmento Munitorum, the military arm of the Adeptus Administratum that is responsible for the gathering and distribution of every aspect of the resources consumed by the Imperium’s armed forces. The character may be closely involved in the supply of men or material to the Munitorum, or indeed have held a position of importance within the Departmento, and so has close ties with senior figures within its ranks. Such connections are of great use in securing the supply of weaponry, equipment and military aide. Effect: The character may re-roll failed influences tests when attempting to requisition equipment or troops from the Imperial Guard, Imperial Navy, or a PDF.
+Career: Hierophant, Magos, Primaris Psyker, Sage
+
+The character is a close associate of the Departmento Munitorum, the military arm of the Adeptus Administratum that is responsible for the gathering and distribution of every aspect of the resources consumed by the Imperium’s armed forces. The character may be closely involved in the supply of men or material to the Munitorum, or indeed have held a position of importance within the Departmento, and so has close ties with senior figures within its ranks. Such connections are of great use in securing the supply of weaponry, equipment and military aide. Effect: The character may re-roll failed influences tests when attempting to requisition equipment or troops from the Imperial Guard, Imperial Navy, or a PDF.
 
 #### Conciliator
 
-Career: Hierophant, Inquisitor, Judge, Magos The character has a reputation for working towards the conciliation of, and unity amongst, the various factions, divisions, and organisations that exist within the Imperium. This reputation allows the character to access equipment and aid from within those organisations that are the central pillars of Imperial order. Many Inquisitors of Amalathian conviction, and their most trusted comrades, have such reputations. Effect: This Talent grants the character the option to reroll a failed Influence Test when attempting to requisition or commission equipment or services from the Adeptus Administratum, Imperial Guard, Ecclesiarchy, or Adeptus
+Career: Hierophant, Inquisitor, Judge, Magos
+
+The character has a reputation for working towards the conciliation of, and unity amongst, the various factions, divisions, and organisations that exist within the Imperium. This reputation allows the character to access equipment and aid from within those organisations that are the central pillars of Imperial order. Many Inquisitors of Amalathian conviction, and their most trusted comrades, have such reputations. Effect: This Talent grants the character the option to reroll a failed Influence Test when attempting to requisition or commission equipment or services from the Adeptus Administratum, Imperial Guard, Ecclesiarchy, or Adeptus
 
 Mechanicus. This Talent may only be used when the cadre’s influence is being used overtly; it may not be used when influence is being used subtly.
 
 #### Committed Xanthite
 
-Career: Inquisitor Within the Inquisition, the character is viewed as a radical who embraces the Xanthite doctrine of using the enemies’ weapons against them. This view may have been formed through deeds, rumour, or open declaration. To be viewed as a Xanthite is highly dangerous as, perhaps of all radicals factions, Xanthites are prone to the censure of their peers. Effect: This Talent grants the character the ability to attempt to requisition items of a forbidden and dangerous nature through exerting influence over other Xanthites. He may also re-roll failed Influence Tests when trying to exert any type of influence over other Xanthites or any of their servants. The character’s radicalism, however, means that any overt use of influence on puritan Inquisitors, or their servants, automatically fails.
+Career: Inquisitor
+
+Within the Inquisition, the character is viewed as a radical who embraces the Xanthite doctrine of using the enemies’ weapons against them. This view may have been formed through deeds, rumour, or open declaration. To be viewed as a Xanthite is highly dangerous as, perhaps of all radicals factions, Xanthites are prone to the censure of their peers. Effect: This Talent grants the character the ability to attempt to requisition items of a forbidden and dangerous nature through exerting influence over other Xanthites. He may also re-roll failed Influence Tests when trying to exert any type of influence over other Xanthites or any of their servants. The character’s radicalism, however, means that any overt use of influence on puritan Inquisitors, or their servants, automatically fails.
 
 #### Crimelord
 
-Career: Desperado or Death Cult Assassin The character is a respected and feared figure amongst criminal organisations within the Calixis sector. His Inquisitorial associations are either not known by his criminal associates, or rumours of his power within the governing powers of the sector only help to enhance his mystique. The character’s association with an Inquisitor and his Cadre may be extremely useful in acquiring information and less than savoury help, but also makes dealings with keepers of Imperial or sector laws extremely difficult. Effect: This Talent grants the character the option to re-roll failed Influence Tests when dealing with the underworld and recidivist organisations, and low-life scum such as hive gangs, assassin guilds and smugglers. This Talent, however, may not be used in conjunction with overt displays of Inquisitorial or Imperial authority. The character’s association with the Inquisitorial cadre means that successful Influence Tests made to influence the Adeptus Arbites or Enforcers must be re-rolled. If influence is used subtly, however, no re-roll is needed.
+Career: Desperado or Death Cult Assassin
+
+The character is a respected and feared figure amongst criminal organisations within the Calixis sector. His Inquisitorial associations are either not known by his criminal associates, or rumours of his power within the governing powers of the sector only help to enhance his mystique. The character’s association with an Inquisitor and his Cadre may be extremely useful in acquiring information and less than savoury help, but also makes dealings with keepers of Imperial or sector laws extremely difficult. Effect: This Talent grants the character the option to re-roll failed Influence Tests when dealing with the underworld and recidivist organisations, and low-life scum such as hive gangs, assassin guilds and smugglers. This Talent, however, may not be used in conjunction with overt displays of Inquisitorial or Imperial authority. The character’s association with the Inquisitorial cadre means that successful Influence Tests made to influence the Adeptus Arbites or Enforcers must be re-rolled. If influence is used subtly, however, no re-roll is needed.
 
 #### Denouncer
 
-Career: Inquisitor The character has denounced the actions of one or more of his peers, calling them unclean in the sight of the Emperor and citing evidence of their crimes. Such a denunciation can make others within the Inquisition see the character as an unflinching servant of justice, while to others it may make him seem a traitor to the realities of the Inquisition. Not all denunciations result in the denounced Inquisitor being condemned; if he is not, then by making an unsupported denunciation, an Inquisitor casts his own judgement into doubt and makes at least one enemy who never forgives him.
+Career: Inquisitor
+
+The character has denounced the actions of one or more of his peers, calling them unclean in the sight of the Emperor and citing evidence of their crimes. Such a denunciation can make others within the Inquisition see the character as an unflinching servant of justice, while to others it may make him seem a traitor to the realities of the Inquisition. Not all denunciations result in the denounced Inquisitor being condemned; if he is not, then by making an unsupported denunciation, an Inquisitor casts his own judgement into doubt and makes at least one enemy who never forgives him.
 
 <!-- page 117 -->
 
@@ -2995,13 +3145,17 @@ Effect: The character and the GM must agree who was the subject of the PC’s de
 
 #### Hidden Cultist
 
-Career: Death Cultist, Desperado, Hierophant, Inquisitor, Interrogator, Primaris Psyker The character is secretly a member of the inner circle of a cult. His identity concealed, the character can manipulate the workings and activities of the cult from within, using them as weapons against other enemies or as part of a wider and more subtle conspiracy. The cult in question may be a sect of the Imperial Creed, or a more sinister organisation that follows heretical beliefs, or even one that is engaged in the worship of daemons and the Dark Gods of Chaos. In these later cases, the character treads a dangerous path of radicalism, on one side of which is the wrath of the heretics they manipulate, and on the other discovery by and condemnation of their peers.
+Career: Death Cultist, Desperado, Hierophant, Inquisitor, Interrogator, Primaris Psyker
+
+The character is secretly a member of the inner circle of a cult. His identity concealed, the character can manipulate the workings and activities of the cult from within, using them as weapons against other enemies or as part of a wider and more subtle conspiracy. The cult in question may be a sect of the Imperial Creed, or a more sinister organisation that follows heretical beliefs, or even one that is engaged in the worship of daemons and the Dark Gods of Chaos. In these later cases, the character treads a dangerous path of radicalism, on one side of which is the wrath of the heretics they manipulate, and on the other discovery by and condemnation of their peers.
 
 Effect: The player and Game Master should agree on a specific cult that the character is manipulating from within. Possibilities might include the Red Redemption, The Pale Throng, The Brotherhood of Horned Darkness, or any that are active in the campaign being played (for ideas of possible cults and details of their activities see Disciples of the Dark Gods). The character may only subtly influence the cult, but does not suffer any negative penalty for doing so. When attempting to manipulate the cult, if the character fails his Influence Test by four degrees or more, his identity and role have been discovered by the cult or by others outside of it (such as other members of the Inquisition). The Game Master should decide which, and on appropriate consequences of this revealing of the hidden cultist.
 
 #### Lord of Domains
 
-Career: Hierophant, Inquisitor, Interrogator, Sage, Primaris Pysker The character has holdings on a number of worlds within the Calixis Sector. These holdings may vary from great estates maintained by armies of servants, to a quiet retreat on a distant pleasure world. These holdings are the bases of operation for the character and their comrades, as well as fortresses from interference and places were things may be done and stored in private. Such holdings, however, drain wealth like a glutton at feast; thousands of servants, materials and supplies must all be bought and paid for alongside guards and security, without which such holdings would be worthless to a servant of the Inquisition. Effect: When a character takes this Talent he must specify how many holdings he is going to maintain, what the nature of each of those holdings is, and where the holdings are located in the Calixis Sector. For every holding, the cadre’s influence is reduced permanently by the amount indicated in the Influence column in Table 4–6: Domain Guidelines. Once created, the domain counts as an organisation under the control of the character. The domain has an Influence value equal to the amount listed under the Influence column on Table 4–6.
+Career: Hierophant, Inquisitor, Interrogator, Sage, Primaris Pysker
+
+The character has holdings on a number of worlds within the Calixis Sector. These holdings may vary from great estates maintained by armies of servants, to a quiet retreat on a distant pleasure world. These holdings are the bases of operation for the character and their comrades, as well as fortresses from interference and places were things may be done and stored in private. Such holdings, however, drain wealth like a glutton at feast; thousands of servants, materials and supplies must all be bought and paid for alongside guards and security, without which such holdings would be worthless to a servant of the Inquisition. Effect: When a character takes this Talent he must specify how many holdings he is going to maintain, what the nature of each of those holdings is, and where the holdings are located in the Calixis Sector. For every holding, the cadre’s influence is reduced permanently by the amount indicated in the Influence column in Table 4–6: Domain Guidelines. Once created, the domain counts as an organisation under the control of the character. The domain has an Influence value equal to the amount listed under the Influence column on Table 4–6.
 
 Table 4–6: Domain Guidelines
 
@@ -3025,49 +3179,69 @@ The table above presents only broad guidelines of the cost and nature of domains
 
 #### Member of the Tyrantine Cabal
 
-Career: Any The character is a member of the Tyrantine Cabal and has been branded with an electoo in the form of a star haloed chalice which is the mark of the Spectarians. The character is an acknowledged member of the Cabal whose chief concern is the meaning of the Prophecy of Darkness and the Tyrant Star. As such, he has access to the resources amassed by Lord Inquisitor Zerbe in the Bastion Serpentis on the Scintillan moon of Lachesis, which includes vast stores of knowledge, cells, laboratories, dangerous objects, and weaponry. It is also possible for him to call on the aide of other Spectarians and even can try and mobilise the collective will of the Cabal to a particular end. Much, however, depends on the character’s status within the Tyrantine Cabal and the disposition of its other disparate members. Much of the most precious information and resources are hoarded by Zerbe’s inner circle and are both unknown and unavailable to most members of the Cabal. Effects: The character may gain access to the Bastion Serpentis without the use of Influence. He may also re-roll failed Influence tests when trying to influence other members of the Tyrantine Cabal, or to requisition equipment or services from those resources assembled by the Cabal for the use of its members.
+Career: Any
+
+The character is a member of the Tyrantine Cabal and has been branded with an electoo in the form of a star haloed chalice which is the mark of the Spectarians. The character is an acknowledged member of the Cabal whose chief concern is the meaning of the Prophecy of Darkness and the Tyrant Star. As such, he has access to the resources amassed by Lord Inquisitor Zerbe in the Bastion Serpentis on the Scintillan moon of Lachesis, which includes vast stores of knowledge, cells, laboratories, dangerous objects, and weaponry. It is also possible for him to call on the aide of other Spectarians and even can try and mobilise the collective will of the Cabal to a particular end. Much, however, depends on the character’s status within the Tyrantine Cabal and the disposition of its other disparate members. Much of the most precious information and resources are hoarded by Zerbe’s inner circle and are both unknown and unavailable to most members of the Cabal. Effects: The character may gain access to the Bastion Serpentis without the use of Influence. He may also re-roll failed Influence tests when trying to influence other members of the Tyrantine Cabal, or to requisition equipment or services from those resources assembled by the Cabal for the use of its members.
 
 #### Oath Bonded to the Angels of Death
 
-Career: Inquisitor, Magos The character has an honour bond with one of the chapters of Adeptus Astartes; a bond that is formed from debts of respect and blood and sealed with solemn oaths. Such a bond is a very rare thing even within the ranks of the Inquisition and is one of the greatest expressions of military power an individual can possess. Though an oath bond carries with it no deference nor submission to the direct command of the Inquisitor, it affects the heart and soul a Space Marine: his pride and honour. Invoking a bond of oaths, an Inquisitor can call on the might of the Space Marines with a familial
+Career: Inquisitor, Magos
+
+The character has an honour bond with one of the chapters of Adeptus Astartes; a bond that is formed from debts of respect and blood and sealed with solemn oaths. Such a bond is a very rare thing even within the ranks of the Inquisition and is one of the greatest expressions of military power an individual can possess. Though an oath bond carries with it no deference nor submission to the direct command of the Inquisitor, it affects the heart and soul a Space Marine: his pride and honour. Invoking a bond of oaths, an Inquisitor can call on the might of the Space Marines with a familial
 
 request, and receive their aid with greater swiftness and surety than the most renowned Inquisitors who petition a Chapter Master citing only the authority of the Holy Ordos. Such a bond may, however, inhibit him in his dealings with other Chapters of Space Marines who may see the character’s oath bond as precluding their involvement with one so closely connected to a single Chapter. Effect: The character and Game Master must agree on a specific Space Marine Chapter that the Inquisitor is oath bonded to. When requisitioning aide from this Chapter the character counts any negative availability modifiers greater than Extremely Rare (–30) as Extremely Rare (–30) (see Table 1–5 Availability Modifiers in Chapter I: Additional Rules) and may re-roll all failed Influence tests involving the specified Chapter, including tests for requisitions. If the character uses his influence with any Chapter of Space Marines other than the one he has an oath bond with, he suffers a –20 penalty to all Influence tests.
 
 #### Outspoken Monodominant
 
-Career: Inquisitor, Judge The character is a fanatical puritan of the Monodominant creed who announces loudly his beliefs with impassioned rhetoric and a history of deeds soaked in blood and fire. Such firebrand puritans are seen by many of their peers as, at best, lacking subtlety, and at worst as crude, short-sighted, and dangerous. To others who share the character’s bombastic and intolerant beliefs, he is a shining example of what a true servant of the God-Emperor should be, and many can use their reputation to great effect when dealing with those of a like mind. The Mondominant’s intolerance of psykers and mutants of all kinds also puts them into conflict with the Adeptus Astra Telepathica, the Navis Nobilite, and indeed other members of the Inquisition. Effect: The character and his cadre suffer a –50 penalty when attempting to use influence subtly (rather than the usual –30 penalty). He must also re-roll any successful test to use influence on Astropaths, psykers, Navigators, and Radical Inquisitors. He may, however, re-roll failed tests when attempting to influence an Individual or organisation that broadly shares the Monodominant intolerance of all deviancy, heresy and mutation. Within the Calixis Sector, the cult of the Red Redemption is one such organisation.
+Career: Inquisitor, Judge
+
+The character is a fanatical puritan of the Monodominant creed who announces loudly his beliefs with impassioned rhetoric and a history of deeds soaked in blood and fire. Such firebrand puritans are seen by many of their peers as, at best, lacking subtlety, and at worst as crude, short-sighted, and dangerous. To others who share the character’s bombastic and intolerant beliefs, he is a shining example of what a true servant of the God-Emperor should be, and many can use their reputation to great effect when dealing with those of a like mind. The Mondominant’s intolerance of psykers and mutants of all kinds also puts them into conflict with the Adeptus Astra Telepathica, the Navis Nobilite, and indeed other members of the Inquisition. Effect: The character and his cadre suffer a –50 penalty when attempting to use influence subtly (rather than the usual –30 penalty). He must also re-roll any successful test to use influence on Astropaths, psykers, Navigators, and Radical Inquisitors. He may, however, re-roll failed tests when attempting to influence an Individual or organisation that broadly shares the Monodominant intolerance of all deviancy, heresy and mutation. Within the Calixis Sector, the cult of the Red Redemption is one such organisation.
 
 #### Pious Observation
 
-Career: Hierophant, Inquisitor, Interrogator, Judge, Primaris Psyker, Sage The character makes a great show of his devotion to the Imperial Creed, and his intense faith in the Emperor is well known throughout his peers and those of consequence. The character caries with him an air of gravity and holy purpose, often quoting from sacred works to illustrate his points, and is arrayed in clothes woven in holy writ and is ever seeking guidance through prayer. Such a reputation for devotion makes him the natural ally of the Ecclesiarchy and those of most closely bound to the Imperial Creed. Effect: The character may re-roll failed Influence Tests when overtly influencing members of the Ecclesiarchy.
+Career: Hierophant, Inquisitor, Interrogator, Judge, Primaris Psyker, Sage
+
+The character makes a great show of his devotion to the Imperial Creed, and his intense faith in the Emperor is well known throughout his peers and those of consequence. The character caries with him an air of gravity and holy purpose, often quoting from sacred works to illustrate his points, and is arrayed in clothes woven in holy writ and is ever seeking guidance through prayer. Such a reputation for devotion makes him the natural ally of the Ecclesiarchy and those of most closely bound to the Imperial Creed. Effect: The character may re-roll failed Influence Tests when overtly influencing members of the Ecclesiarchy.
 
 <!-- page 119 -->
 
 #### Renowned Warrior
 
-Career: Inquisitor, Interrogator, Storm Trooper The character is a warrior famed for his skill and bravery and whose deeds are spoken of with respect by fellow soldiers. Such a hero can use his renown as a tool to manipulate those who idolise him or are awed by his reputation. From persuading Imperial Guard officers to change their plans, to getting access into the restricted records of Battle Fleet Calixis, the renown of a warrior earned in blood can open many doors far away from the battlefield. Effect: The character may re-roll failed tests when overtly using his influence to manipulate or control members of the Imperial Guard, Imperial Navy, or PDF.
+Career: Inquisitor, Interrogator, Storm Trooper
+
+The character is a warrior famed for his skill and bravery and whose deeds are spoken of with respect by fellow soldiers. Such a hero can use his renown as a tool to manipulate those who idolise him or are awed by his reputation. From persuading Imperial Guard officers to change their plans, to getting access into the restricted records of Battle Fleet Calixis, the renown of a warrior earned in blood can open many doors far away from the battlefield. Effect: The character may re-roll failed tests when overtly using his influence to manipulate or control members of the Imperial Guard, Imperial Navy, or PDF.
 
 #### Revolutionary
 
-Career: Hierophant, Inquisitor, Interrogator, Judge, Magos, Sage, Primaris Pysker The character believes in dangerous philosophies that countenance change in the body Imperium. These views, even if not loudly voiced, make him distrusted by the conservative forces that pervade the Imperium. Such individuals, however, often cultivate contacts and relationships with the most brilliant minds in the Imperium and their allies may be found in unexpected places both high and low. Effect: The character must re-roll successful Influence Tests when attempting to overtly Influence within the Administratum, Ecclesiarchy, Adeptus Arbites or puritan Inquisitors who follow the Amalathian philosophy. He may, however, choose a number of organisations in which he has comrades of a similar progressive spirit. The number of organisations that the character may nominate is equal to his Fellowship bonus. When subtly using influence within the organisations, the character may re-roll failed Influence Tests and cannot be forced to re-roll successful Influence tests when it is being used subtly on the specified organisations.
+Career: Hierophant, Inquisitor, Interrogator, Judge, Magos, Sage, Primaris Pysker
+
+The character believes in dangerous philosophies that countenance change in the body Imperium. These views, even if not loudly voiced, make him distrusted by the conservative forces that pervade the Imperium. Such individuals, however, often cultivate contacts and relationships with the most brilliant minds in the Imperium and their allies may be found in unexpected places both high and low. Effect: The character must re-roll successful Influence Tests when attempting to overtly Influence within the Administratum, Ecclesiarchy, Adeptus Arbites or puritan Inquisitors who follow the Amalathian philosophy. He may, however, choose a number of organisations in which he has comrades of a similar progressive spirit. The number of organisations that the character may nominate is equal to his Fellowship bonus. When subtly using influence within the organisations, the character may re-roll failed Influence Tests and cannot be forced to re-roll successful Influence tests when it is being used subtly on the specified organisations.
 
 #### Shadow Lord
 
-Career: Desperado, Inquisitor, Judge, Sage The character dwells in a realm of secrets and lies where he is one of the masters of the hidden and unseen. Using spies, trickery and subtle manipulation of peerless nuance he achieves his ends without his enemies realising who has undone them, and his allies never know who they are aiding. Such shadow lords are the true masters of the hidden and secret wars that rage within the heart of the Imperium. Effect: The character only suffers a –10 penalty for using influence subtly. The character also never loses Influence for failing an Influence Test by four or more degrees when he is using his influence subtly (see Decreases Due to Excessive Use on page 15).
+Career: Desperado, Inquisitor, Judge, Sage
+
+The character dwells in a realm of secrets and lies where he is one of the masters of the hidden and unseen. Using spies, trickery and subtle manipulation of peerless nuance he achieves his ends without his enemies realising who has undone them, and his allies never know who they are aiding. Such shadow lords are the true masters of the hidden and secret wars that rage within the heart of the Imperium. Effect: The character only suffers a –10 penalty for using influence subtly. The character also never loses Influence for failing an Influence Test by four or more degrees when he is using his influence subtly (see Decreases Due to Excessive Use on page 15).
 
 #### Sleeper Agent
 
-Career: Desperado, Inquisitor, Interrogator, Primaris Psyker The character retains an agent imbedded within the organisation of his supposed allies or enemies. These agents may have had their true identities concealed, even from themselves, by
+Career: Desperado, Inquisitor, Interrogator, Primaris Psyker
+
+The character retains an agent imbedded within the organisation of his supposed allies or enemies. These agents may have had their true identities concealed, even from themselves, by
 
 psychic manipulation or may simply be masters of infiltration and deception. These sleeper agents spend years working their way into the heart of an organisation. Once imbedded, they wait until they are activated. Most sleeper agents are only of use for a very limited time once activated, and so are only used in the greatest of need. Effect: Setting up a sleeper agent within an organisation permanently reduces the Throne Agents’ Influence by -5. When attempting to use his influence to subtly manipulate or control others, the character may declare that he is activating a sleeper agent. The use of this Talent must be declared before the Influence Test is made. Once the use of a sleeper agent is declared, the test is passed automatically with no need to roll. If the number of degrees of success needs to be determined, they are equal to the roll of 1d5. Once the effects of the successful test are worked out, the sleeper agent is expended and cannot be used again. However, the Throne Agent may reduce the group’s Influence by -5 to set up another sleeper agent in a different organisation.
 
 #### The Ear of the Lord Sector
 
-Career: Hierophant, Inquisitor, Judge, Sage The character is able to exert influence over one of the most powerful men in the Calixis Sector: Lord Sector Marius Hax, the Imperial Commander of the Sector who rules it in the name of the God-Emperor of Mankind. The character’s influence over Hax may be because he is a trusted confidant or advisor to the Lord Sector, or alternatively, he may have corrupted a number of his inner circle so that they whisper certain advice in the great man’s ear. Having the ability to manipulate such a powerful individual is a weapon of unparalleled power; using it can effect changes far beyond the scope of the character’s power. To manipulate an individual such as Marius Hax is a dangerous enterprise; the Lord Sector is paranoid, intelligent, and his anger is formidable. Making the slightest wrong move in manipulating him is potentially fatal. Effect: The character may elect to subtly manipulate the Sector Governor to exert his influence to achieve the character’s ends. Such a manipulation requires an Influence test with a –20 modifier (for using influence subtly) to manipulate Marius Hax to use his influence as the character desires. The test is not opposed. If the test is failed by two degrees of failure or more, then this Talent is lost permanently and may never be purchased again. If the test is failed by four degrees of failure or more, this Talent is lost permanently and Lord Sector Marius Hax becomes the cadre’s personal enemy. If the test succeeds, then the character may immediately use an Influence value of 130 for a single Influence Test of any kind.
+Career: Hierophant, Inquisitor, Judge, Sage
+
+The character is able to exert influence over one of the most powerful men in the Calixis Sector: Lord Sector Marius Hax, the Imperial Commander of the Sector who rules it in the name of the God-Emperor of Mankind. The character’s influence over Hax may be because he is a trusted confidant or advisor to the Lord Sector, or alternatively, he may have corrupted a number of his inner circle so that they whisper certain advice in the great man’s ear. Having the ability to manipulate such a powerful individual is a weapon of unparalleled power; using it can effect changes far beyond the scope of the character’s power. To manipulate an individual such as Marius Hax is a dangerous enterprise; the Lord Sector is paranoid, intelligent, and his anger is formidable. Making the slightest wrong move in manipulating him is potentially fatal. Effect: The character may elect to subtly manipulate the Sector Governor to exert his influence to achieve the character’s ends. Such a manipulation requires an Influence test with a –20 modifier (for using influence subtly) to manipulate Marius Hax to use his influence as the character desires. The test is not opposed. If the test is failed by two degrees of failure or more, then this Talent is lost permanently and may never be purchased again. If the test is failed by four degrees of failure or more, this Talent is lost permanently and Lord Sector Marius Hax becomes the cadre’s personal enemy. If the test succeeds, then the character may immediately use an Influence value of 130 for a single Influence Test of any kind.
 
 #### Voice of the Masses
 
-Career: Hierophant, Desperado The character has cultivated a wide and popular reputation as someone who empathises with those outside of the spheres of direct Imperial power. Such a reputation may have been acquired from sermons on the importance of all faithful subjects of the God-Emperor, or it may be that he has acquired a reputation as one who has backed the weaker local faction
+Career: Hierophant, Desperado
+
+The character has cultivated a wide and popular reputation as someone who empathises with those outside of the spheres of direct Imperial power. Such a reputation may have been acquired from sermons on the importance of all faithful subjects of the God-Emperor, or it may be that he has acquired a reputation as one who has backed the weaker local faction
 
 <!-- page 120 -->
 
@@ -3075,15 +3249,21 @@ against the might of the great organisations of the Imperium. No matter what its
 
 #### Warmonger
 
-Career: Hierophant, Inquisitor, Judge, Magos The character is a notorious warmonger who ferments violence and is unceasing in his advocacy of breaking any threat with iron and fire. Such a reputation can win the character many allies amongst the agencies of war within the Imperium. It may also, however, turn others who hold a more subtle and conciliatory philosophy away from aiding him. Effect: The character may re-roll failed Influence Tests when overtly attempting to requisition weapons and military forces. However, he also suffers a –20 penalty to Influence Tests when attempting to use their influence in any other way.
+Career: Hierophant, Inquisitor, Judge, Magos
+
+The character is a notorious warmonger who ferments violence and is unceasing in his advocacy of breaking any threat with iron and fire. Such a reputation can win the character many allies amongst the agencies of war within the Imperium. It may also, however, turn others who hold a more subtle and conciliatory philosophy away from aiding him. Effect: The character may re-roll failed Influence Tests when overtly attempting to requisition weapons and military forces. However, he also suffers a –20 penalty to Influence Tests when attempting to use their influence in any other way.
 
 #### Watched From On High
 
-Career: Any The character has been marked for greatness by the powers that be who watch the progress of his career with a keen interest. When the character succeeds, the attention of his superiors is confirmed, and his power and prestige is enhanced by that of those whose eye he is beneath. Those who watch over the character may be secret watchers whom the character is completely unaware of, or they may be powerful mentors amongst the most senior ranks of the organisation in which they serve. Effect: Whenever Influence is awarded for completing an adventure successfully, the cadre gains a bonus of+1 Influence to the group’s total.
+Career: Any
+
+The character has been marked for greatness by the powers that be who watch the progress of his career with a keen interest. When the character succeeds, the attention of his superiors is confirmed, and his power and prestige is enhanced by that of those whose eye he is beneath. Those who watch over the character may be secret watchers whom the character is completely unaware of, or they may be powerful mentors amongst the most senior ranks of the organisation in which they serve. Effect: Whenever Influence is awarded for completing an adventure successfully, the cadre gains a bonus of+1 Influence to the group’s total.
 
 #### Wide Correspondence
 
-Career: Hierophant, Inquisitor, Judge, Sage The character communicates widely, and has countless people with which he exchanges information, rumours, and ideas. These correspondences may take the form of encrypted astropathic messages to and from Administratum Prefects, sealed parchment letters carried from the hand of writer to reader by trusted couriers, or pictographic recordings held on data-slates carried by intermediaries. Such a correspondence brings to light all manner of information, some of great import, others seemingly trivial pieces of gossip, but all are of incalculable wealth to someone who knows when and how to deploy such information. Effect: The character may use influence to try and gather information on any topic from any source within the Imperium, though he must always do so with the subtle use of influence. In addition the Game Master and player should also mutually create close correspondents who are individuals who regularly correspond with the character. The maximum number of these close correspondents is equal to the character’s Fellowship bonus. Each close correspondent should be a named individual and their position within the Imperium should be agreed upon.
+Career: Hierophant, Inquisitor, Judge, Sage
+
+The character communicates widely, and has countless people with which he exchanges information, rumours, and ideas. These correspondences may take the form of encrypted astropathic messages to and from Administratum Prefects, sealed parchment letters carried from the hand of writer to reader by trusted couriers, or pictographic recordings held on data-slates carried by intermediaries. Such a correspondence brings to light all manner of information, some of great import, others seemingly trivial pieces of gossip, but all are of incalculable wealth to someone who knows when and how to deploy such information. Effect: The character may use influence to try and gather information on any topic from any source within the Imperium, though he must always do so with the subtle use of influence. In addition the Game Master and player should also mutually create close correspondents who are individuals who regularly correspond with the character. The maximum number of these close correspondents is equal to the character’s Fellowship bonus. Each close correspondent should be a named individual and their position within the Imperium should be agreed upon.
 
 #### Excommunicate Traitoris
 
@@ -3091,7 +3271,9 @@ There is one Talent of Reputation and Power that is not one that players can pur
 
 #### Excommunicate Traitoris (Talent of Reputation and Power)
 
-Career: Any but by extension all members of the Inquisitor’s cadre The character has been judged by his peers to have betrayed the ideals they were oath bound to uphold, to have broken with the ancient trust of the God- Emperor of Mankind, and to have become an enemy to those who once called him brother and stood by his side. Being named Excommunicate Traitoris effectively means that the Inquisitor and his Cadre can no longer take their place amongst their peers without their lives being forfeit. They also will not have access to many of the resources that they once enjoyed and will be hunted for the rest of their days by other Inquisitors. This exiled and condemned status, however, is far from the end of an Inquisitor’s power. Using sympathetic comrades and allies within the Inquisition, hy can still achieve much. On many worlds, there is little or no means for other Imperial authorities to confirm an Inquisitor’s status and very few would dare do so in any case. Effect: The character, and by extension the entire cadre, may not use influence within the Inquisition, though they may continue to do so subtly. In any circumstance where the player overtly uses his Inquisitorial authority with members of Imperial organisations, there is a chance that other members of the Inquisition will hear of it and come to bring the character down. The chance should be determined by the GM, but in most cases it can be considered to be equal to the Influence of the organisation, or individual, that the character is attempting to influence. For example, if an Imperial official had an Influence of 45, then the GM would roll a d100. If the result was equal to or under 45, then the excommunicated character would soon find other Inquisitors and their Acolytes or Throne Agents coming for them with violent intent.
+Career: Any but by extension all members of the Inquisitor’s cadre
+
+The character has been judged by his peers to have betrayed the ideals they were oath bound to uphold, to have broken with the ancient trust of the God- Emperor of Mankind, and to have become an enemy to those who once called him brother and stood by his side. Being named Excommunicate Traitoris effectively means that the Inquisitor and his Cadre can no longer take their place amongst their peers without their lives being forfeit. They also will not have access to many of the resources that they once enjoyed and will be hunted for the rest of their days by other Inquisitors. This exiled and condemned status, however, is far from the end of an Inquisitor’s power. Using sympathetic comrades and allies within the Inquisition, hy can still achieve much. On many worlds, there is little or no means for other Imperial authorities to confirm an Inquisitor’s status and very few would dare do so in any case. Effect: The character, and by extension the entire cadre, may not use influence within the Inquisition, though they may continue to do so subtly. In any circumstance where the player overtly uses his Inquisitorial authority with members of Imperial organisations, there is a chance that other members of the Inquisition will hear of it and come to bring the character down. The chance should be determined by the GM, but in most cases it can be considered to be equal to the Influence of the organisation, or individual, that the character is attempting to influence. For example, if an Imperial official had an Influence of 45, then the GM would roll a d100. If the result was equal to or under 45, then the excommunicated character would soon find other Inquisitors and their Acolytes or Throne Agents coming for them with violent intent.
 
 <!-- page 121 -->
 
@@ -3099,7 +3281,9 @@ The character may ask a ‘special favour’ of these correspondents, which allo
 
 #### Worthy of the Calixian Elite
 
-Career: Death Cult Assassin, Hierophant, Inquisitor, Interrogator, Judge, Sage, Primaris Pysker The character moves amongst the most refined social circles of the sector, and is welcomed in the company of the most wealthy and powerful as an equal. Such associations give the character unrivalled influence over, and knowledge of, the nobility. However, as is true for any who move amongst the high born, the character has acquired enemies and vendettas like a flame gathers insects. Effect: The character may re-roll any Influence Test when using their influence on the nobility or others who might be considered part of the high-born elite (such as very wealthy merchants). He also, however, has a number of enemies who have sworn a vendetta against him for some real or imagined insult or slight. The character has a number of enemies equal to the cadre’s influence, divided by ten, rounding up. As the cadre’s influence increases, the character acquires new enemies amongst the nobility. Each enemy actively works against the character to undermine him, thwart his activities, or assassinate him. Each enemy must be individually identified by the Game Master, though their identities may be unknown to the character.
+Career: Death Cult Assassin, Hierophant, Inquisitor, Interrogator, Judge, Sage, Primaris Pysker
+
+The character moves amongst the most refined social circles of the sector, and is welcomed in the company of the most wealthy and powerful as an equal. Such associations give the character unrivalled influence over, and knowledge of, the nobility. However, as is true for any who move amongst the high born, the character has acquired enemies and vendettas like a flame gathers insects. Effect: The character may re-roll any Influence Test when using their influence on the nobility or others who might be considered part of the high-born elite (such as very wealthy merchants). He also, however, has a number of enemies who have sworn a vendetta against him for some real or imagined insult or slight. The character has a number of enemies equal to the cadre’s influence, divided by ten, rounding up. As the cadre’s influence increases, the character acquires new enemies amongst the nobility. Each enemy actively works against the character to undermine him, thwart his activities, or assassinate him. Each enemy must be individually identified by the Game Master, though their identities may be unknown to the character.
 
 Table 4–7: Other Ascendant Talents
 
@@ -3121,7 +3305,9 @@ The Talents presented in this section represent new Talents used by characters c
 
 #### Ascended Psychic Power
 
-Prerequisites: Psy Rating 1+ The Throne Agent may select one Ascended Psychic Power. He gains the ability to use the Rank 1 version of that Power for no additional experience cost. At any point later in his
+Prerequisites: Psy Rating 1+
+
+The Throne Agent may select one Ascended Psychic Power. He gains the ability to use the Rank 1 version of that Power for no additional experience cost. At any point later in his
 
 The character can protect themselves from corrupting and mentally damaging Rite of Protection WP 40 experiences. Target Selection BS 50 The character can shoot into melee without penalty. The Flesh is Weak Mechanicus Implants The character gains the Machine Trait. The Emperor Protects Pure Faith Spend a Fate Point to inspire fearlessness and heroism.
 
@@ -3135,35 +3321,51 @@ career, he may purchase the use of that Power’s Ranks 2 and 3 by spending the 
 
 #### Combat Formation
 
-Prerequisites: Intelligence 40 The Throne Agent has directed his comrades to be prepared for danger, planning out their actions for many contingencies if attacked. Before rolling initiative, all other members of the group may choose to use the character’s Intelligence Bonus for all initiative rolls rather than their individual Agility Bonuses.
+Prerequisites: Intelligence 40
+
+The Throne Agent has directed his comrades to be prepared for danger, planning out their actions for many contingencies if attacked. Before rolling initiative, all other members of the group may choose to use the character’s Intelligence Bonus for all initiative rolls rather than their individual Agility Bonuses.
 
 #### Combat Sense
 
-Prerequisites: Perception 40 The Throne Agent has the ability to consciously recognise the proddings of his subconscious as it reacts to his preternaturally sharp senses, giving him an edge that mere speed cannot match. He can use his Perception Bonus in place of his Agility Bonus when rolling Initiative.
+Prerequisites: Perception 40
+
+The Throne Agent has the ability to consciously recognise the proddings of his subconscious as it reacts to his preternaturally sharp senses, giving him an edge that mere speed cannot match. He can use his Perception Bonus in place of his Agility Bonus when rolling Initiative.
 
 #### Enhanced Bionic Frame
 
-Prerequisites: Machinator Array The Throne Agent’s already impressive bionic body structure is steadied by a gyro-array guided by a targeting system linked to the machine-spirit. The Throne Agent gains the Auto-stabilised Trait (see Dark Heresy page 329).
+Prerequisites: Machinator Array
+
+The Throne Agent’s already impressive bionic body structure is steadied by a gyro-array guided by a targeting system linked to the machine-spirit. The Throne Agent gains the Auto-stabilised Trait (see Dark Heresy page 329).
 
 #### Favoured by Fate
 
-Prerequisites: None The Throne Agent is particularly blessed by the Emperor’s Grace, or perhaps simply destined for greatness. The Throne Agent gains 1 permanent Fate Point.
+Prerequisites: None
+
+The Throne Agent is particularly blessed by the Emperor’s Grace, or perhaps simply destined for greatness. The Throne Agent gains 1 permanent Fate Point.
 
 #### Guardian
 
-Prerequisites: Agility 40 Years of serving as a bodyguard allows the Throne Agent to put himself in the line of fire, or to take a murderous attack that was intended for another. He may sacrifice all of his Actions for the next Round to switch places with an ally within 2 metres (as long as there is no obstruction in the way). This may be done at any time, even interrupting another action. The character becomes the target of any attacks previously targeting the ally. This Talent may not be used more than once per combat.
+Prerequisites: Agility 40
+
+Years of serving as a bodyguard allows the Throne Agent to put himself in the line of fire, or to take a murderous attack that was intended for another. He may sacrifice all of his Actions for the next Round to switch places with an ally within 2 metres (as long as there is no obstruction in the way). This may be done at any time, even interrupting another action. The character becomes the target of any attacks previously targeting the ally. This Talent may not be used more than once per combat.
 
 #### Infused Knowledge
 
-Prerequisites: Intelligence 40 The Throne Agent has been infused with a great wealth of lore and knowledge, either through punishing noetic techniques or by arcane methods kept secret by the guardians of technology and knowledge. The Throne Agent treats all Common and Scholastic Lore Skills as untrained Basic Skills. This Talent also provides a +10 bonus to any Tests involving Common or Scholastic Lore for which he already possesses the Skill.
+Prerequisites: Intelligence 40
+
+The Throne Agent has been infused with a great wealth of lore and knowledge, either through punishing noetic techniques or by arcane methods kept secret by the guardians of technology and knowledge. The Throne Agent treats all Common and Scholastic Lore Skills as untrained Basic Skills. This Talent also provides a +10 bonus to any Tests involving Common or Scholastic Lore for which he already possesses the Skill.
 
 #### Machinator Array
 
-Prerequisites: Mechanicus Implants The Throne Agent has returned to the crèches of the Mechanicus so they can bring him closer to the most holy of forms, adding an extensive machinator array to his existing augmetics. The Throne Agent’s Strength and Toughness Characteristics are increased by +10, and his Agility and Fellowship are reduced by –5. His mass increases to three times that of a normal person, and he may no longer stay afloat or swim in water or similar liquids. The character may mount a single pistol type or close combat weapon on any Ballistic Mechadendrites he possesses. He must still have the proper Talent to use the mounted weapon.
+Prerequisites: Mechanicus Implants
+
+The Throne Agent has returned to the crèches of the Mechanicus so they can bring him closer to the most holy of forms, adding an extensive machinator array to his existing augmetics. The Throne Agent’s Strength and Toughness Characteristics are increased by +10, and his Agility and Fellowship are reduced by –5. His mass increases to three times that of a normal person, and he may no longer stay afloat or swim in water or similar liquids. The character may mount a single pistol type or close combat weapon on any Ballistic Mechadendrites he possesses. He must still have the proper Talent to use the mounted weapon.
 
 #### Mnemonic Purging
 
-Prerequisites: Intelligence 45, Willpower 45 The character has been conditioned and trained so that he is able to deliberately remove his memories. Such an ability may be used to prevent others extracting dangerous information from the character by torture or psychic violation of his mind. It might also be used by the character to protect himself from insanity or the corrupting touch of Chaos by removing the memories of past events. To use this Talent, the character must specify a particular memory he wants to remove. The character must then make a Willpower test, modified by the GM for the approximate size of the memory involved using the guidelines in Table 4–8: Memory Purging Modifiers and Required Time.
+Prerequisites: Intelligence 45, Willpower 45
+
+The character has been conditioned and trained so that he is able to deliberately remove his memories. Such an ability may be used to prevent others extracting dangerous information from the character by torture or psychic violation of his mind. It might also be used by the character to protect himself from insanity or the corrupting touch of Chaos by removing the memories of past events. To use this Talent, the character must specify a particular memory he wants to remove. The character must then make a Willpower test, modified by the GM for the approximate size of the memory involved using the guidelines in Table 4–8: Memory Purging Modifiers and Required Time.
 
 Table 4–8: Memory Purging Modifiers and Required Time
 
@@ -3179,35 +3381,51 @@ that the character has acquired as a result. Half of any Corruption points acqui
 
 #### Perfect Shot
 
-Prerequisite: Vindicare Assassin, BS 60 Vindicare Assassins are renowned for their matchless skill as a sniper—slaying one target leads naturally to centring the next in the cross-hairs. If the character kills a target with an Exitus weapon, he may use a reaction to Aim at another eligible target (as if he were taking a Half Action to Aim).
+Prerequisite: Vindicare Assassin, BS 60
+
+Vindicare Assassins are renowned for their matchless skill as a sniper—slaying one target leads naturally to centring the next in the cross-hairs. If the character kills a target with an Exitus weapon, he may use a reaction to Aim at another eligible target (as if he were taking a Half Action to Aim).
 
 #### Polyglot
 
-Prerequisites: Intelligence 40, Fel 30 The Throne Agent has an innate ability to derive meaning from unknown languages and make himself understood using this intuitive grasp. He treats all languages as Basic Skills. This is not the same as true knowledge of the language, and tests using this Talent suffer a –10 penalty due to the simplistic nature of translation.
+Prerequisites: Intelligence 40, Fel 30
+
+The Throne Agent has an innate ability to derive meaning from unknown languages and make himself understood using this intuitive grasp. He treats all languages as Basic Skills. This is not the same as true knowledge of the language, and tests using this Talent suffer a –10 penalty due to the simplistic nature of translation.
 
 #### Rite of Protection
 
-Prerequisites: Willpower 40 The character is able to deliberately induce a state of consciousness where he can function, but remembers nothing of what has passed after a certain time. This ability is taught to agents of the Inquisition as the Rite of Protection and is used when confronting things the mere memory of would break the mind and soul of even the most hardened operative. When such a perilous phase of a mission is begun, the character prepares his mind so that after it is complete he has no memory of the horrors he has faced. Thus, being Rite protected, he can face what horrors await and, if he survives, be untouched in mind and soul. To use this Talent the character must pass a Routine (+10) Willpower Test and specify how long he wishes the Rite of Protection to last. If the test is failed, the character does not gain the benefits of the Rite of Protection and may not attempt to use it again until 24 hours have passed. The length of time specified for the duration of the Rite of Protection can be no greater than a day, but may be expressed in terms such as ‘until we have cleansed the Temple Catacombs.’ If the test is passed, the character can act normally, but at the end of the specified time he loses all memory of what happened from the point that he began the Rite of Protection until that moment. Any Insanity gained during this time is removed and the effects of any resulting shock, trauma or mental disorders are lost. Likewise any corruption gained during this time is halved.
+Prerequisites: Willpower 40
+
+The character is able to deliberately induce a state of consciousness where he can function, but remembers nothing of what has passed after a certain time. This ability is taught to agents of the Inquisition as the Rite of Protection and is used when confronting things the mere memory of would break the mind and soul of even the most hardened operative. When such a perilous phase of a mission is begun, the character prepares his mind so that after it is complete he has no memory of the horrors he has faced. Thus, being Rite protected, he can face what horrors await and, if he survives, be untouched in mind and soul. To use this Talent the character must pass a Routine (+10) Willpower Test and specify how long he wishes the Rite of Protection to last. If the test is failed, the character does not gain the benefits of the Rite of Protection and may not attempt to use it again until 24 hours have passed. The length of time specified for the duration of the Rite of Protection can be no greater than a day, but may be expressed in terms such as ‘until we have cleansed the Temple Catacombs.’ If the test is passed, the character can act normally, but at the end of the specified time he loses all memory of what happened from the point that he began the Rite of Protection until that moment. Any Insanity gained during this time is removed and the effects of any resulting shock, trauma or mental disorders are lost. Likewise any corruption gained during this time is halved.
 
 #### Target Selection
 
-Prerequisites: BS 50 The character’s dread gaze marks out his chosen victim, and not even the riotous confusion of close combat interferes. The character may shoot into melee with no penalty.
+Prerequisites: BS 50
+
+The character’s dread gaze marks out his chosen victim, and not even the riotous confusion of close combat interferes. The character may shoot into melee with no penalty.
 
 #### The Emperor Protects
 
-Prerequisites: Pure Faith The power of the Emperor flows through the Explorer, protecting the faithful and emboldening them to heroism in the face of terrible things. By spending a Fate Point, the character grants himself and a number of allies equal to his Willpower Bonus immunity to the effects of Fear and Pinning. Additionally, all ranged or close combat acts made against the character and the specified allies are at a –10 modifier. These benefits last for the duration of the encounter. By burning a Fate point, the character may allow an ally (never himself ) to resist the effects of any single attack, effectively allowing the ally to emerge unscathed as if by a miracle. The Fate point must be burnt once the attack has hit but before Damage has been rolled.
+Prerequisites: Pure Faith
+
+The power of the Emperor flows through the Explorer, protecting the faithful and emboldening them to heroism in the face of terrible things. By spending a Fate Point, the character grants himself and a number of allies equal to his Willpower Bonus immunity to the effects of Fear and Pinning. Additionally, all ranged or close combat acts made against the character and the specified allies are at a –10 modifier. These benefits last for the duration of the encounter. By burning a Fate point, the character may allow an ally (never himself ) to resist the effects of any single attack, effectively allowing the ally to emerge unscathed as if by a miracle. The Fate point must be burnt once the attack has hit but before Damage has been rolled.
 
 #### The Flesh is Weak
 
-Prerequisites: Mechanicus Implants The Throne Agent’s body has undergone significant bionic replacement to the point where he is far more machine than man. This Talent grants the Throne Agent the Machine Trait (see page 365 of the Dark Heresy Rulebook) with Armour Points equal to the number of times this Talent has been taken. The Throne Agent may purchase this Talent multiple times in accordance with his Career Advances. In this case, note the number of times this Talent has been taken, such as The Flesh is Weak 3.
+Prerequisites: Mechanicus Implants
+
+The Throne Agent’s body has undergone significant bionic replacement to the point where he is far more machine than man. This Talent grants the Throne Agent the Machine Trait (see page 365 of the Dark Heresy Rulebook) with Armour Points equal to the number of times this Talent has been taken. The Throne Agent may purchase this Talent multiple times in accordance with his Career Advances. In this case, note the number of times this Talent has been taken, such as The Flesh is Weak 3.
 
 #### Unarmed Master
 
-Prerequisites: Weapon Skill 45, Agility 40, Unarmed Warrior The Throne Agent has developed unequalled mastery of unarmed combat techniques. His unarmed combat attacks do 1d10+SB (I) Damage and his attacks no longer have the Primitive quality.
+Prerequisites: Weapon Skill 45, Agility 40, Unarmed Warrior
+
+The Throne Agent has developed unequalled mastery of unarmed combat techniques. His unarmed combat attacks do 1d10+SB (I) Damage and his attacks no longer have the Primitive quality.
 
 #### Unarmed Warrior
 
-Prerequisites: Weapons Skill 35, Agility 35 Due to extensive training in unarmed combat, the Throne Agent’s unarmed combat attacks do 1d10–3 (+SB) I Damage instead of 1d5–3. Because of his advanced training against both armed and unarmed foes, he does not count as Unarmed, as defined on page 199 of the Dark Heresy Rulebook, when making attacks against armed opponents. The character’s attacks still count as having the Primitive quality.
+Prerequisites: Weapons Skill 35, Agility 35
+
+Due to extensive training in unarmed combat, the Throne Agent’s unarmed combat attacks do 1d10–3 (+SB) I Damage instead of 1d5–3. Because of his advanced training against both armed and unarmed foes, he does not count as Unarmed, as defined on page 199 of the Dark Heresy Rulebook, when making attacks against armed opponents. The character’s attacks still count as having the Primitive quality.
 
 <!-- page 124 -->
 
@@ -4750,7 +4968,9 @@ Though the adversaries presented here have names, stories, and motivations, they
 
 As has already been stated, the adversaries contained within are a cut above your average opponent. To better enhance their abilities, one new Trait and one new Talent that have been introduced previously in other Dark Heresy products have been re-introduced here. Touched by the Fates (Talent)
 
-Prerequisites: Non-player Characters only (they must have free will) and may not applied to Daemons and other non-living creatures. The NPC has a number of Fate Points equal to half his Willpower Bonus (rounding up). He may use these Fate Points in exactly the same way as Player Characters and may even ‘burn’ a Fate Point to survive death and destruction at the GM’s discretion. The NPC also benefits from the rules for Righteous Fury. Improved Natural Weapons (Trait)
+Prerequisites: Non-player Characters only (they must have free will) and may not applied to Daemons and other non-living creatures.
+
+The NPC has a number of Fate Points equal to half his Willpower Bonus (rounding up). He may use these Fate Points in exactly the same way as Player Characters and may even ‘burn’ a Fate Point to survive death and destruction at the GM’s discretion. The NPC also benefits from the rules for Righteous Fury. Improved Natural Weapons (Trait)
 
 This creature’s attacks are powerful enough to crush plasteel or punch through armour. The creature gains all the benefits of the Natural Weapons Trait, except that its attacks do not count as Primitive. Undying (Trait)
 

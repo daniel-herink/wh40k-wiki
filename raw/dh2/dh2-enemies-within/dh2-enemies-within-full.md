@@ -769,11 +769,27 @@ The following talents are available only to a Sister of Battle character, and ar
 
 #### blessed mArtyrdom
 
-Battle Sisters ight with the irm conviction that their souls are secure, protected eternally by the Emperor. Emboldened by this knowledge, they can stride forward without fear, trusting that no fleshly wounds can lay their spirits low. Many wondrous miracles have been recorded at times when faithful champions of the Adepta Sororitas have been struck down, only to rise again or perform an even greater miracle in their death throes. Those who witness these blood-stained miracles are invariably illed with holy awe. Tier: 2 Prerequisites: Ceaseless Crusader, Shielding Faith Aptitudes: Leadership, Willpower Effect: Whenever this character burns Fate threshold to survive a mortal blow, each other friendly character who witnesses her miraculous survival regains 1 spent Fate point. When this character dies in battle, each other friendly character who witnesses her glorious demise regains all spent Fate points.
+Battle Sisters ight with the irm conviction that their souls are secure, protected eternally by the Emperor. Emboldened by this knowledge, they can stride forward without fear, trusting that no fleshly wounds can lay their spirits low. Many wondrous miracles have been recorded at times when faithful champions of the Adepta Sororitas have been struck down, only to rise again or perform an even greater miracle in their death throes. Those who witness these blood-stained miracles are invariably illed with holy awe.
+
+Tier: 2
+
+Prerequisites: Ceaseless Crusader, Shielding Faith
+
+Aptitudes: Leadership, Willpower
+
+Effect: Whenever this character burns Fate threshold to survive a mortal blow, each other friendly character who witnesses her miraculous survival regains 1 spent Fate point. When this character dies in battle, each other friendly character who witnesses her glorious demise regains all spent Fate points.
 
 #### CeAseless CrusAder
 
-When faced with the enemies of the Imperium, the Sisters of Battle have been known to display inhuman endurance, pursuing their enemies tirelessly. Those who witness their miraculous stamina on the battlefield are often illed with zeal of their own to rejoin the battle in spite of fatigue and injuries. Tier: 1 Prerequisite: Willpower 45 Aptitudes: Leadership, Willpower Effect: As a free action, this character may spend a Fate point to ignore the effects of Fatigue until the end of the encounter. When she does so, each other friendly character within 30 metres removes 1 level of Fatigue.
+When faced with the enemies of the Imperium, the Sisters of Battle have been known to display inhuman endurance, pursuing their enemies tirelessly. Those who witness their miraculous stamina on the battlefield are often illed with zeal of their own to rejoin the battle in spite of fatigue and injuries.
+
+Tier: 1
+
+Prerequisite: Willpower 45
+
+Aptitudes: Leadership, Willpower
+
+Effect: As a free action, this character may spend a Fate point to ignore the effects of Fatigue until the end of the encounter. When she does so, each other friendly character within 30 metres removes 1 level of Fatigue.
 
 ### sister of bAttle speCiAl rules
 
@@ -801,33 +817,87 @@ A Sister of Battle character gains access to a special set of talents. These tal
 
 #### CleAnse with fire
 
-It is the charge of the Adepta Sororitas to scourge the wicked, and some take to this task with a terrifying efficacy, charring their heretical enemies with deadly flame weapons and scattering the ash underfoot. Tier: 2 Prerequisite: Ballistic Skill 40 Aptitudes: Willpower, Offence Effect: When attacking with a weapon with the Flame quality, this character can re-roll any results lower than her Willpower bonus on damage rolls.
+It is the charge of the Adepta Sororitas to scourge the wicked, and some take to this task with a terrifying efficacy, charring their heretical enemies with deadly flame weapons and scattering the ash underfoot.
+
+Tier: 2
+
+Prerequisite: Ballistic Skill 40
+
+Aptitudes: Willpower, Offence
+
+Effect: When attacking with a weapon with the Flame quality, this character can re-roll any results lower than her Willpower bonus on damage rolls.
 
 #### divine vengeAnCe
 
-Members of the Adepta Sororitas are illed with the light of the Emperor, inspired by His presence, and on the battlefield they shine brightly indeed. To the Sisters of Battle, wars of faith are religious expressions as significant and irreplaceable as prayer. To slay the Emperor’s foes is an act of worship, and for their piety, Battle Sisters are rewarded with the Emperor’s grace. Tier: 2 Prerequisites: Cleanse with Fire, Ballistic Skill 45 Aptitudes: Ballistic Skill, Offence Effect: The first time in each combat that this character inflicts Righteous Fury upon an enemy, she regains 1 spent Fate point.
+Members of the Adepta Sororitas are illed with the light of the Emperor, inspired by His presence, and on the battlefield they shine brightly indeed. To the Sisters of Battle, wars of faith are religious expressions as significant and irreplaceable as prayer. To slay the Emperor’s foes is an act of worship, and for their piety, Battle Sisters are rewarded with the Emperor’s grace.
+
+Tier: 2
+
+Prerequisites: Cleanse with Fire, Ballistic Skill 45
+
+Aptitudes: Ballistic Skill, Offence
+
+Effect: The first time in each combat that this character inflicts Righteous Fury upon an enemy, she regains 1 spent Fate point.
 
 <!-- page 40 -->
 
 #### emperor’s guidAnCe
 
-The Battle Sister beseeches the Emperor to guide her strikes, finding the gap in even the strongest of armour. With a mighty blow, she lashes out to smite her enemy. Tier: 2 Prerequisites: Insanity 25, Furious Zeal Aptitudes: Willpower, Offence Effect: As a Free Action, this character may spend a Fate point to increase the penetration of her weapon by her Insanity bonus until the end of her next turn.
+The Battle Sister beseeches the Emperor to guide her strikes, finding the gap in even the strongest of armour. With a mighty blow, she lashes out to smite her enemy.
+
+Tier: 2
+
+Prerequisites: Insanity 25, Furious Zeal
+
+Aptitudes: Willpower, Offence
+
+Effect: As a Free Action, this character may spend a Fate point to increase the penetration of her weapon by her Insanity bonus until the end of her next turn.
 
 #### furious zeAl
 
-The Sister of Battle wields her faith as she would a blade, slashing through all impediments to deliver the Emperor’s Justice. Her sword-arm is strong, and she fights with no regard for her own life and with no fear of defeat. Tier: 1 Prerequisites: Insanity 10, Hatred (Any One) Aptitudes: Weapon Skill, Offence Effect: This character adds her Insanity bonus to damage she inflicts with melee attacks against targets included in one or more of her Hatred talents.
+The Sister of Battle wields her faith as she would a blade, slashing through all impediments to deliver the Emperor’s Justice. Her sword-arm is strong, and she fights with no regard for her own life and with no fear of defeat.
+
+Tier: 1
+
+Prerequisites: Insanity 10, Hatred (Any One)
+
+Aptitudes: Weapon Skill, Offence
+
+Effect: This character adds her Insanity bonus to damage she inflicts with melee attacks against targets included in one or more of her Hatred talents.
 
 #### spirit of the mArtyr
 
-The Battle Sister asks for the protection of the Emperor, that she might shrug of hideous strikes long enough to bring down justice on His foes. Even this brief prayer can grant seemingly miraculous resistance, as bullets ricochet of of her armour and mortal blows fall just short. Tier: 2 Prerequisites: Insanity 20, Furious Zeal Aptitudes: Willpower, Defence Effect: As a free action, this character may spend a Fate point to gain additional Armour points on all locations equal to her Insanity bonus until the end of her next turn.
+The Battle Sister asks for the protection of the Emperor, that she might shrug of hideous strikes long enough to bring down justice on His foes. Even this brief prayer can grant seemingly miraculous resistance, as bullets ricochet of of her armour and mortal blows fall just short.
+
+Tier: 2
+
+Prerequisites: Insanity 20, Furious Zeal
+
+Aptitudes: Willpower, Defence
+
+Effect: As a free action, this character may spend a Fate point to gain additional Armour points on all locations equal to her Insanity bonus until the end of her next turn.
 
 #### shielding fAith
 
-The warriors of the Adepta Sororitas are well-known for being warded against the power of the witch, for their faith in the Emperor blasts through sorcery just as their holy bolters pierce flesh and bone. Sisters of Battle have been known to walk through gouts of sorcerous flame and come out untouched by the unholy ire, and to brush aside even the most beguiling illusions of the foul denizens of the Warp. Tier: 1 Prerequisite: Deny the Witch Aptitudes: Willpower, Defence Effect: When using the Deny the Witch talent to make an Evasion reaction against a psychic power, this character may spend a Fate point to automatically pass the test with a number of degrees of success equal to her Willpower bonus. If she does so, the psyker must make a Fear test against a Fear rating of 1.
+The warriors of the Adepta Sororitas are well-known for being warded against the power of the witch, for their faith in the Emperor blasts through sorcery just as their holy bolters pierce flesh and bone. Sisters of Battle have been known to walk through gouts of sorcerous flame and come out untouched by the unholy ire, and to brush aside even the most beguiling illusions of the foul denizens of the Warp.
+
+Tier: 1
+
+Prerequisite: Deny the Witch
+
+Aptitudes: Willpower, Defence
+
+Effect: When using the Deny the Witch talent to make an Evasion reaction against a psychic power, this character may spend a Fate point to automatically pass the test with a number of degrees of success equal to her Willpower bonus. If she does so, the psyker must make a Fear test against a Fear rating of 1.
 
 #### zeAlot’s pAssion
 
-As they are illed with mercy for the Emperor’s chosen, the Sisters of Battle hold in equal measure hatred for His foes. The wrathful oratory of a member of the Adepta Sororitas is something to behold, and few can stand before her fury. Tier: 3 Aptitudes: Fellowship, Offence Prerequisites: Fellowship 35, Spirit of the Martyr Effect: As a Free Action, this character may spend a Fate point and choose a foe. Until the end of the encounter, she and each of her allies within ten times her Willpower bonus in metres count as possessing the Hatred talent against that kind of enemy.
+As they are illed with mercy for the Emperor’s chosen, the Sisters of Battle hold in equal measure hatred for His foes. The wrathful oratory of a member of the Adepta Sororitas is something to behold, and few can stand before her fury.
+
+Tier: 3
+
+Aptitudes: Fellowship, Offence
+
+Prerequisites: Fellowship 35, Spirit of the Martyr Effect: As a Free Action, this character may spend a Fate point and choose a foe. Until the end of the encounter, she and each of her allies within ten times her Willpower bonus in metres count as possessing the Hatred talent against that kind of enemy.
 
 <!-- page 41 -->
 
@@ -1676,47 +1746,111 @@ The following presents each new talent, including its effects, prerequisites, an
 
 #### Aegis of Contempt
 
-Tier: 3 Prerequisites: Shared Destiny, Shield of Contempt, Hatred (any) Aptitudes: Defence, Leadership The Inquisitor wards his mind and soul to withstand the influence of the Archenemy of Mankind. Just as his Acolytes help him to guard Mankind against such damnation, so does he guard them, strengthening their resolve with benedictions of hatred and cleansing prayers. Whenever this character or an ally within 10 metres gains Corruption, reduce the amount gained by 1 to a minimum of 0. In addition, an ally within 10 metres can spend a Fate point to gain 0 Corruption instead. These effects do not stack when there are multiple characters with this talent within range.
+Tier: 3
+
+Prerequisites: Shared Destiny, Shield of Contempt, Hatred (any)
+
+Aptitudes: Defence, Leadership
+
+The Inquisitor wards his mind and soul to withstand the influence of the Archenemy of Mankind. Just as his Acolytes help him to guard Mankind against such damnation, so does he guard them, strengthening their resolve with benedictions of hatred and cleansing prayers. Whenever this character or an ally within 10 metres gains Corruption, reduce the amount gained by 1 to a minimum of 0. In addition, an ally within 10 metres can spend a Fate point to gain 0 Corruption instead. These effects do not stack when there are multiple characters with this talent within range.
 
 #### divine proteCtion
 
-Tier: 3 Prerequisites: Ballistic Skill 45, Willpower 35 Aptitudes: Finesse Those who hunt the witch and mutant often prefer to use cleansing ire to purify their unclean enemies. As if to further demonstrate the cleansing power of flame, some such blessed warriors even use flamers and similar weapons when their allies are in the line of ire, yet miraculously leave them unaffected. If a supposed ally does succumb to the flames, surely that is only evidence of concealed heresy. When the Acolyte attacks using a weapon with the Spray quality, it only strikes enemies within the area of effect; the attack does not harm allies.
+Tier: 3
+
+Prerequisites: Ballistic Skill 45, Willpower 35
+
+Aptitudes: Finesse
+
+Those who hunt the witch and mutant often prefer to use cleansing ire to purify their unclean enemies. As if to further demonstrate the cleansing power of flame, some such blessed warriors even use flamers and similar weapons when their allies are in the line of ire, yet miraculously leave them unaffected. If a supposed ally does succumb to the flames, surely that is only evidence of concealed heresy. When the Acolyte attacks using a weapon with the Spray quality, it only strikes enemies within the area of effect; the attack does not harm allies.
 
 #### flAgellAnt
 
-Tier: 1 Prerequisites: Willpower 30 Aptitudes: Offence, Toughness The Acolyte knows that pain is cleansing, and regularly mortiies his own flesh to atone for his sins. As a Full Action, the character can inflict some suitable punishment on his own body, suffering 1d5–2 levels of Fatigue (to a minimum of 1). He then gains a +10 bonus on Willpower tests to resist Fear, Pinning, psychic powers, or suffering Corruption, for one hour or until the end of the current encounter. If the Acolyte also possesses the Frenzy talent, he can enter a Frenzied state as a Free Action while under the effects of this talent.
+Tier: 1
+
+Prerequisites: Willpower 30
+
+Aptitudes: Offence, Toughness
+
+The Acolyte knows that pain is cleansing, and regularly mortiies his own flesh to atone for his sins. As a Full Action, the character can inflict some suitable punishment on his own body, suffering 1d5–2 levels of Fatigue (to a minimum of 1). He then gains a +10 bonus on Willpower tests to resist Fear, Pinning, psychic powers, or suffering Corruption, for one hour or until the end of the current encounter. If the Acolyte also possesses the Frenzy talent, he can enter a Frenzied state as a Free Action while under the effects of this talent.
 
 #### into the JAws of hell
 
-Tier: 3 Prerequisites: Adamantium Faith, Halo of Command, Will of the Inquisitor Aptitudes: Leadership, Willpower The Inquisitor’s strength of conviction and faith in the Emperor— or perhaps the fear of his retribution—inspire those at his side to ight on, even in the face of overwhelming odds and the terrors of the galaxy. Servants and allies within 10 metres can subtract the Inquisitor’s Fellowship bonus from their degrees of failure on a failed Fear or Pinning test, so long as the Inquisitor passes the test. If this reduces the degrees of failure to 0 or less, a character counts as having passed the test with 1 degree of success. The effects of this talent apply to Acolytes in the Inquisitor’s warband and to other servants of the Imperium fighting under the Inquisitor’s orders, as well as others at the GM’s discretion.
+Tier: 3
+
+Prerequisites: Adamantium Faith, Halo of Command, Will of the Inquisitor
+
+Aptitudes: Leadership, Willpower
+
+The Inquisitor’s strength of conviction and faith in the Emperor— or perhaps the fear of his retribution—inspire those at his side to ight on, even in the face of overwhelming odds and the terrors of the galaxy. Servants and allies within 10 metres can subtract the Inquisitor’s Fellowship bonus from their degrees of failure on a failed Fear or Pinning test, so long as the Inquisitor passes the test. If this reduces the degrees of failure to 0 or less, a character counts as having passed the test with 1 degree of success. The effects of this talent apply to Acolytes in the Inquisitor’s warband and to other servants of the Imperium fighting under the Inquisitor’s orders, as well as others at the GM’s discretion.
 
 #### indomitAble ConviCtion
 
-Tier: 3 Prerequisites: Shared Destiny, Strength through Conviction, Resistance (Fear), Jaded Aptitudes: Leadership, Willpower An Inquisitor must often share a part of his burden of knowledge and understanding with those who serve alongside him. Although some Acolytes might succumb to madness and despair, those who undergo such mental trials with their sanity intact come out stronger for it. An Inquisitor can also benefit from such an experience, drawing strength from his comrades and renewing his faith in his duty to Mankind. Whenever this character or an ally within 10 metres gains Insanity, reduce the amount gained by 1. In addition, an ally within 10 metres can spend a Fate point to gain 0 Insanity instead. These effects do not stack when there are multiple characters with this talent within range.
+Tier: 3
+
+Prerequisites: Shared Destiny, Strength through Conviction, Resistance (Fear), Jaded
+
+Aptitudes: Leadership, Willpower
+
+An Inquisitor must often share a part of his burden of knowledge and understanding with those who serve alongside him. Although some Acolytes might succumb to madness and despair, those who undergo such mental trials with their sanity intact come out stronger for it. An Inquisitor can also benefit from such an experience, drawing strength from his comrades and renewing his faith in his duty to Mankind. Whenever this character or an ally within 10 metres gains Insanity, reduce the amount gained by 1. In addition, an ally within 10 metres can spend a Fate point to gain 0 Insanity instead. These effects do not stack when there are multiple characters with this talent within range.
 
 <!-- page 59 -->
 
 #### mounted wArrior
 
-Tier: 1 Prerequisites: Rank 2 (Trained) in any Operate skill or Rank 2 (Trained) in Survival skill, Ballistic Skill 30 or Weapon Skill 30 Specialisations: Melee, Ranged Aptitudes: Weapon Skill or Ballistic Skill, Offence Hard-won experience fighting from the saddle or seat of a vehicle has trained the Acolyte to adjust for the motion of mounted combat, moving with the vehicle instead of fighting against it. When a character purchases this talent, he selects the specialisation that matches the characteristic prerequisite and aptitude used in purchase. He then reduces any penalty for making corresponding attacks (Melee or Ranged) from a moving vehicle or mount by 10 for each time the talent has been purchased in that specialisation. This applies to both ordinary attack actions and vehicle combat actions, such as Hit and Run.
+Tier: 1
+
+Prerequisites: Rank 2 (Trained) in any Operate skill or Rank 2 (Trained) in Survival skill, Ballistic Skill 30 or Weapon Skill 30
+
+Specialisations: Melee, Ranged
+
+Aptitudes: Weapon Skill or Ballistic Skill, Offence
+
+Hard-won experience fighting from the saddle or seat of a vehicle has trained the Acolyte to adjust for the motion of mounted combat, moving with the vehicle instead of fighting against it. When a character purchases this talent, he selects the specialisation that matches the characteristic prerequisite and aptitude used in purchase. He then reduces any penalty for making corresponding attacks (Melee or Ranged) from a moving vehicle or mount by 10 for each time the talent has been purchased in that specialisation. This applies to both ordinary attack actions and vehicle combat actions, such as Hit and Run.
 
 #### penitent psyker
 
-Tier: 2 Prerequisites: Psy rating, Strong Minded, Willpower 40 Aptitudes: Psyker, Defence Psykers are hated and shunned throughout the Imperium, and even those psykers who serve the Emperor often struggle with their curse. Whether a rogue psyker taken under an Inquisitor’s wing or a sanctioned psyker whose faith condemns his abilities, such an individual might develop the ability to act as a kind of psychic lightning rod, sacrificing his own flesh in order to protect his allies from the Warp-spawned powers of the witch and wyrd.
+Tier: 2
+
+Prerequisites: Psy rating, Strong Minded, Willpower 40
+
+Aptitudes: Psyker, Defence
+
+Psykers are hated and shunned throughout the Imperium, and even those psykers who serve the Emperor often struggle with their curse. Whether a rogue psyker taken under an Inquisitor’s wing or a sanctioned psyker whose faith condemns his abilities, such an individual might develop the ability to act as a kind of psychic lightning rod, sacrificing his own flesh in order to protect his allies from the Warp-spawned powers of the witch and wyrd.
 
 When the psyker or an ally within 10 metres becomes the target of a psychic power, the psyker may voluntarily suffer any number of levels of Fatigue. Each level of Fatigue suffered grants the target a +10 bonus on any Opposed test to resist the power or Evasion test to avoid its effects. If the target’s test to resist or avoid the power results in a roll of doubles, the psyker generates Psychic Phenomena, just as if he had used the Focus Power action.
 
 #### purity of hAtred
 
-Tier: 2 Prerequisites: Hatred (Any) Specialisations: Any group for which the character possesses the Hatred talent Aptitudes: Offence, Willpower The Acolyte has honed his hatred to a razor’s edge, pure and unsullied by mercy or doubt. When facing the object of his hatred, whether it be the witch, mutant, heretic, or traitor, the Acolyte is an instrument of the Emperor’s Will, despatching His judgement upon the enemies of humanity as if guided by His very hand. When selecting this talent, the character chooses one specific group for which he possesses the Hatred talent. Against opponents of this group, the Acolyte’s attacks gain the Vengeful (9) quality. If the Acolyte’s weapon or attacks already possess this quality, decrease the value by one (to a minimum of 1).
+Tier: 2
+
+Prerequisites: Hatred (Any)
+
+Specialisations: Any group for which the character possesses the Hatred talent
+
+Aptitudes: Offence, Willpower
+
+The Acolyte has honed his hatred to a razor’s edge, pure and unsullied by mercy or doubt. When facing the object of his hatred, whether it be the witch, mutant, heretic, or traitor, the Acolyte is an instrument of the Emperor’s Will, despatching His judgement upon the enemies of humanity as if guided by His very hand. When selecting this talent, the character chooses one specific group for which he possesses the Hatred talent. Against opponents of this group, the Acolyte’s attacks gain the Vengeful (9) quality. If the Acolyte’s weapon or attacks already possess this quality, decrease the value by one (to a minimum of 1).
 
 #### tAinted psyker
 
-Tier: 2 Prerequisites: Psy rating, Rank 2 (Trained) in Psyniscience skill, 10 Corruption points Aptitudes: Knowledge, Psyker Though all psykers draw their power from the Warp, the Scholastica Psykana teaches that the Warp is something to fear. Some psykers ignore these warnings, whether wyrds who escaped the Black Ships, scholars of malefic lore, or even sanctioned psykers fallen from grace. Such tainted psykers embrace the true potential the Warp offers, and even heed its denizens’ whispered promises of greater power. When making a Focus Power test, the character may gain a number of Corruption points up to his psy rating. For each point he gains in this way, he gains a +10 bonus to the Focus Power test but adds +5 to rolls on Table 6–2: Psychic Phenomena (see page 196 of the DARK HERESY Core Rulebook).
+Tier: 2
+
+Prerequisites: Psy rating, Rank 2 (Trained) in Psyniscience skill, 10 Corruption points
+
+Aptitudes: Knowledge, Psyker
+
+Though all psykers draw their power from the Warp, the Scholastica Psykana teaches that the Warp is something to fear. Some psykers ignore these warnings, whether wyrds who escaped the Black Ships, scholars of malefic lore, or even sanctioned psykers fallen from grace. Such tainted psykers embrace the true potential the Warp offers, and even heed its denizens’ whispered promises of greater power. When making a Focus Power test, the character may gain a number of Corruption points up to his psy rating. For each point he gains in this way, he gains a +10 bonus to the Focus Power test but adds +5 to rolls on Table 6–2: Psychic Phenomena (see page 196 of the DARK HERESY Core Rulebook).
 
 #### witCh finder
 
-Tier: 2 Prerequisites: Rank 2 (Trained) in the Forbidden Lore (Psykers) skill, Willpower 45 Aptitudes: Knowledge, Perception In order to root out the witch, wyrd, and sorcerer, an Inquisitor or Acolyte must be able to detect and follow the sign and spoor of the psyker. Although some are themselves psykers, or employ the services of such, others train their own senses and mind to detect even the subtlest traces of psychic activity. The character counts as possessing the Psyniscience skill at Rank 1 (Known), even though he is not a psyker. Note that he cannot spend experience to gain additional ranks in the skill.
+Tier: 2
+
+Prerequisites: Rank 2 (Trained) in the Forbidden Lore (Psykers) skill, Willpower 45
+
+Aptitudes: Knowledge, Perception
+
+In order to root out the witch, wyrd, and sorcerer, an Inquisitor or Acolyte must be able to detect and follow the sign and spoor of the psyker. Although some are themselves psykers, or employ the services of such, others train their own senses and mind to detect even the subtlest traces of psychic activity. The character counts as possessing the Psyniscience skill at Rank 1 (Known), even though he is not a psyker. Note that he cannot spend experience to gain additional ranks in the skill.
 
 <!-- page 60 -->
 
@@ -1738,51 +1872,95 @@ The following minor psychic powers are available to any character with a psy rat
 
 #### AurA of feAr
 
-Summoning his eldritch powers, the psyker projects a fearful aura. All those who witness him see their own deepest fears projected onto the psyker, not with their eyes, but in their minds. Value: 200 xp Prerequisite: Fellowship 35, 5+ Insanity points Action: Full Action Focus Power: Hard (–20) Willpower test Range: Self Sustained: Half Action Subtype: Concentration Effect: The psyker gains the Fear (1) trait as long as he sustains this power. Psychic Phenomena: Instead of rolling for Psychic Phenomena should the situation call for it, the psyker instead must take a Fear (4) test and also suffer Warp Shock as per page 289 of the DARK HERESY Core Rulebook if he fails.
+Summoning his eldritch powers, the psyker projects a fearful aura. All those who witness him see their own deepest fears projected onto the psyker, not with their eyes, but in their minds. Value: 200 xp
+
+Prerequisite: Fellowship 35, 5+ Insanity points
+
+Action: Full Action Focus Power: Hard (–20) Willpower test Range: Self Sustained: Half Action Subtype: Concentration Effect: The psyker gains the Fear (1) trait as long as he sustains this power. Psychic Phenomena: Instead of rolling for Psychic Phenomena should the situation call for it, the psyker instead must take a Fear (4) test and also suffer Warp Shock as per page 289 of the DARK HERESY Core Rulebook if he fails.
 
 #### deJA vu
 
-The psyker reaches into his target’s mind and momentarily scrambles synapses and memories, causing the target to relive his last few moments. Value: 200 xp Prerequisite: Willpower 35 Action: Half Action Focus Power: Opposed Difficult (–10) Willpower test Range: 5 metres x psy rating Sustained: No Subtype: Concentration Effect: The psyker selects a single target, who opposes the test with an Ordinary (+10) Willpower test. If the psyker succeeds, the target must repeat his last exploit, such as firing a gun at a target who is no longer there or diving for cover from a grenade that has already detonated. This repeated deed counts as the target’s Action for the round. If the action would be obviously harmful to the target (but not to an ally), the target automatically wins the Opposed test (scoring 1 more degree of success than the psyker).
+The psyker reaches into his target’s mind and momentarily scrambles synapses and memories, causing the target to relive his last few moments. Value: 200 xp
+
+Prerequisite: Willpower 35
+
+Action: Half Action Focus Power: Opposed Difficult (–10) Willpower test Range: 5 metres x psy rating Sustained: No Subtype: Concentration Effect: The psyker selects a single target, who opposes the test with an Ordinary (+10) Willpower test. If the psyker succeeds, the target must repeat his last exploit, such as firing a gun at a target who is no longer there or diving for cover from a grenade that has already detonated. This repeated deed counts as the target’s Action for the round. If the action would be obviously harmful to the target (but not to an ally), the target automatically wins the Opposed test (scoring 1 more degree of success than the psyker).
 
 #### foretelling
 
-Focussing his preternatural senses onto another person or object, the psyker receives a brief glimpse of the future. Value: 100 xp Prerequisite: Perception 35 Action: Full Action Focus Power: Difficult (–10) Psyniscience test Range: 5 metres x psy rating Sustained: No Subtype: Concentration Effect: The psyker chooses a single character or item within range and receives a brief and unclear image of the future, giving him a rough idea of one thing that will happen to the target within a number of minutes up to the psyker’s PR. The GM decides what information the psyker receives, with additional degrees of success on the Focus Power test yielding more important information. For example, the psyker might learn that the character will be the target of an attack or will himself become violent, or that a cogitator will be accessed by an unknown individual. The psyker cannot select himself as the target of this power.
+Focussing his preternatural senses onto another person or object, the psyker receives a brief glimpse of the future. Value: 100 xp
+
+Prerequisite: Perception 35
+
+Action: Full Action Focus Power: Difficult (–10) Psyniscience test Range: 5 metres x psy rating Sustained: No Subtype: Concentration Effect: The psyker chooses a single character or item within range and receives a brief and unclear image of the future, giving him a rough idea of one thing that will happen to the target within a number of minutes up to the psyker’s PR. The GM decides what information the psyker receives, with additional degrees of success on the Focus Power test yielding more important information. For example, the psyker might learn that the character will be the target of an attack or will himself become violent, or that a cogitator will be accessed by an unknown individual. The psyker cannot select himself as the target of this power.
 
 <!-- page 61 -->
 
 #### ignite
 
-The psyker draws upon his anger, whether knowingly or not, and channels the Warp to produce a physical manifestation of his burning rage. Value: 100 xp Prerequisite: Willpower 30 Action: Half Action Focus Power: Challenging (+0) Willpower test Range: 5 metres x psy rating Sustained: Half Action Subtype: Attack, Concentration Effect: The psyker creates a small flame, approximately a centimetre across, at a point within range and line of sight. The flame is not large or hot enough to inflict damage, but can illuminate roughly a 5 metre radius. It can also ignite combustible materials at the GM’s discretion, with the chance of igniting an object increasing the longer the psyker sustains the power. If the target of this power is a character, he must pass a Challenging (+0) Agility test each round the psyker sustains the power after the first, or catch ire. The target gains a +30 bonus to this test on any round during which he performs an action with the Movement subtype.
+The psyker draws upon his anger, whether knowingly or not, and channels the Warp to produce a physical manifestation of his burning rage. Value: 100 xp
+
+Prerequisite: Willpower 30
+
+Action: Half Action Focus Power: Challenging (+0) Willpower test Range: 5 metres x psy rating Sustained: Half Action Subtype: Attack, Concentration Effect: The psyker creates a small flame, approximately a centimetre across, at a point within range and line of sight. The flame is not large or hot enough to inflict damage, but can illuminate roughly a 5 metre radius. It can also ignite combustible materials at the GM’s discretion, with the chance of igniting an object increasing the longer the psyker sustains the power. If the target of this power is a character, he must pass a Challenging (+0) Agility test each round the psyker sustains the power after the first, or catch ire. The target gains a +30 bonus to this test on any round during which he performs an action with the Movement subtype.
 
 #### ill omen
 
-Drawing on Mankind’s natural, and often quite justified, superstitious fears, the psyker bleeds just a miniscule drop of the Warp’s influence into the world. The result, while perhaps logically explainable, nonetheless instils a deep unease in those who witness it—an unmistakable sense of worse things to come. The exact nature of the omen could take any number of forms, including a raven crying three times, a small plant wilting, a disturbingly familiar patina of rust, animals spooking with no apparent cause, or anything else that might unnerve the target. Value: 200 xp Prerequisite: Rank 1 (Known) in the Psyniscience skill Action: Full Action Focus Power: Difficult (–10) Willpower test Range: 10 metres x psy rating Sustained: No Subtype: Concentration Effect: The psyker chooses a single target within range and line of sight, who opposes this power with a Challenging (+0) Logic test. If the power is used during structured time and the target fails to resist, he suffers a –10 penalty to all tests for PR rounds. If used during narrative time, the psyker instead chooses a time within the next PR hours for the target to experience the omen. The GM determines the effects on the target’s behaviour, but a likely result is that the target rethinks his current course of action or direction he is travelling. The GM should use the psyker’s degrees of success and PR, as well as his suggestion for the form of the omen, in determining the outcome.
+Drawing on Mankind’s natural, and often quite justified, superstitious fears, the psyker bleeds just a miniscule drop of the Warp’s influence into the world. The result, while perhaps logically explainable, nonetheless instils a deep unease in those who witness it—an unmistakable sense of worse things to come. The exact nature of the omen could take any number of forms, including a raven crying three times, a small plant wilting, a disturbingly familiar patina of rust, animals spooking with no apparent cause, or anything else that might unnerve the target. Value: 200 xp
+
+Prerequisite: Rank 1 (Known) in the Psyniscience skill
+
+Action: Full Action Focus Power: Difficult (–10) Willpower test Range: 10 metres x psy rating Sustained: No Subtype: Concentration Effect: The psyker chooses a single target within range and line of sight, who opposes this power with a Challenging (+0) Logic test. If the power is used during structured time and the target fails to resist, he suffers a –10 penalty to all tests for PR rounds. If used during narrative time, the psyker instead chooses a time within the next PR hours for the target to experience the omen. The GM determines the effects on the target’s behaviour, but a likely result is that the target rethinks his current course of action or direction he is travelling. The GM should use the psyker’s degrees of success and PR, as well as his suggestion for the form of the omen, in determining the outcome.
 
 #### impel
 
-Developing psykers often instinctively exhibit rudimentary versions of the abilities shown in the disciplines of the Scholastica Psykana. Whereas an accomplished telekine can manipulate objects with more deftness than he could with his actual hands, an untrained psyker might simply lash out, shoving objects with blunt, yet effective, mental force. Value: 100 xp Prerequisite: Willpower 30 Action: Half Action Focus Power: Ordinary (+10) Willpower test Range: 5 metres x psy rating Sustained: No Subtype: Attack, Concentration Effect: The psyker chooses a target, which can be an object or character, and pushes it directly away from him a number of metres equal to his psy rating. To determine the maximum weight the psyker can push, consult the table on page 248 of the DARK HERESY Core Rulebook, substituting the psyker’s PR and WPB for SB and TB. If the target is a character, he opposes the power with a Challenging (+0) Strength test. If the target fails with two or more degrees of failure, he is also knocked Prone. If the psyker wins by 3 or more degrees of success, the target suffers 1d5+PR damage and 1 level of Fatigue.
+Developing psykers often instinctively exhibit rudimentary versions of the abilities shown in the disciplines of the Scholastica Psykana. Whereas an accomplished telekine can manipulate objects with more deftness than he could with his actual hands, an untrained psyker might simply lash out, shoving objects with blunt, yet effective, mental force. Value: 100 xp
+
+Prerequisite: Willpower 30
+
+Action: Half Action Focus Power: Ordinary (+10) Willpower test Range: 5 metres x psy rating Sustained: No Subtype: Attack, Concentration Effect: The psyker chooses a target, which can be an object or character, and pushes it directly away from him a number of metres equal to his psy rating. To determine the maximum weight the psyker can push, consult the table on page 248 of the DARK HERESY Core Rulebook, substituting the psyker’s PR and WPB for SB and TB. If the target is a character, he opposes the power with a Challenging (+0) Strength test. If the target fails with two or more degrees of failure, he is also knocked Prone. If the psyker wins by 3 or more degrees of success, the target suffers 1d5+PR damage and 1 level of Fatigue.
 
 #### luCk
 
-Many undiscovered psykers are known for their luck or good fortune. Such psykers might not even be aware of their own true nature, but subconsciously manipulate events through a variety of psychic effects, from telepathic hints to telekinetic nudges. Of course, if others knew the true reason for their ability to seemingly defy the odds, they would not consider these psykers fortunate, but damned—as might a psyker himself. Value: 100 xp Prerequisite: Perception 30 Action: Half Action Focus Power: Challenging (+0) Awareness test Range: Self Sustained: No Subtype: Concentration Effect: If the Focus Power test is successful, the psyker gains a bonus of 5 plus his psy rating on the next test he attempts this round. If the psyker fails the Focus Power test by 2 or more degrees of failure, his misguided attempt to call on the Warp backires, and the resultant psychic ripples inflict a penalty equal to twice his psy rating on his next test this round.
+Many undiscovered psykers are known for their luck or good fortune. Such psykers might not even be aware of their own true nature, but subconsciously manipulate events through a variety of psychic effects, from telepathic hints to telekinetic nudges. Of course, if others knew the true reason for their ability to seemingly defy the odds, they would not consider these psykers fortunate, but damned—as might a psyker himself. Value: 100 xp
+
+Prerequisite: Perception 30
+
+Action: Half Action Focus Power: Challenging (+0) Awareness test Range: Self Sustained: No Subtype: Concentration Effect: If the Focus Power test is successful, the psyker gains a bonus of 5 plus his psy rating on the next test he attempts this round. If the psyker fails the Focus Power test by 2 or more degrees of failure, his misguided attempt to call on the Warp backires, and the resultant psychic ripples inflict a penalty equal to twice his psy rating on his next test this round.
 
 <!-- page 62 -->
 
 #### suggestion
 
-Although a far cry from the mind-influencing techniques of a trained telepath, many wyrds and nascent psykers possess a preternatural ability to convince others of small falsehoods. As with many of the powers such psykers evince, this is a useful survival mechanism, allowing the psyker to evade detection. Value: 200 xp Prerequisite: Rank 1 (Known) in the Deceive skill Action: Full Action Focus Power: Difficult (–10) Opposed Willpower test Range: 1 metres x psy rating Sustained: No Subtype: Concentration Effect: The psyker convinces the target of a small, but potentially important lie. The target opposes this with a Challenging (+0) Willpower test, which the GM should modify based on the credibility and scope of the lie. In the case of clearly impossible lies, the target succeeds automatically (scoring 1 more degree of success than the psyker). For instance, a human psyker might suggest that a guard has already checked his identification, but would have no possibility of convincing that same guard that the psyker is a Space Marine.
+Although a far cry from the mind-influencing techniques of a trained telepath, many wyrds and nascent psykers possess a preternatural ability to convince others of small falsehoods. As with many of the powers such psykers evince, this is a useful survival mechanism, allowing the psyker to evade detection. Value: 200 xp
+
+Prerequisite: Rank 1 (Known) in the Deceive skill
+
+Action: Full Action Focus Power: Difficult (–10) Opposed Willpower test Range: 1 metres x psy rating Sustained: No Subtype: Concentration Effect: The psyker convinces the target of a small, but potentially important lie. The target opposes this with a Challenging (+0) Willpower test, which the GM should modify based on the credibility and scope of the lie. In the case of clearly impossible lies, the target succeeds automatically (scoring 1 more degree of success than the psyker). For instance, a human psyker might suggest that a guard has already checked his identification, but would have no possibility of convincing that same guard that the psyker is a Space Marine.
 
 #### summon vermin
 
-Reaching out with his mind, the psyker calls out to nearby minor creatures, who unknowingly heed his summons. Value: 100 xp Prerequisite: Fellowship 30 Action: Full Action Focus Power: Challenging (+0) Willpower test Range: 1 kilometre x psy rating Sustained: No Subtype: Concentration Effect: A number of small animals—such as rats, snakes, and similar small creatures—up to the psyker’s PR within range come to the psyker’s current location as quickly as possible. The time until the creatures appear depends on their speed and proximity, and they are likely to arrive over the course of several rounds or minutes. Once the creatures arrive, they behave normally and are not compelled to obey the psyker.
+Reaching out with his mind, the psyker calls out to nearby minor creatures, who unknowingly heed his summons. Value: 100 xp
+
+Prerequisite: Fellowship 30
+
+Action: Full Action Focus Power: Challenging (+0) Willpower test Range: 1 kilometre x psy rating Sustained: No Subtype: Concentration Effect: A number of small animals—such as rats, snakes, and similar small creatures—up to the psyker’s PR within range come to the psyker’s current location as quickly as possible. The time until the creatures appear depends on their speed and proximity, and they are likely to arrive over the course of several rounds or minutes. Once the creatures arrive, they behave normally and are not compelled to obey the psyker.
 
 #### weApon Jinx
 
-The psyker reaches out with his power, fouling the mechanisms of nearby weapons. Value: 200 xp Prerequisite: Intelligence 35 Action: Half Action Focus Power: Difficult (–10) Willpower test Range: 5 metres x psy rating Sustained: No Subtype: Concentration Effect: The psyker chooses a number of ranged weapons within range up to the psyker’s psy rating, with each Best craftsmanship weapon counting as two weapons for the purposes of this power. Affected weapons count as Poor craftsmanship until repaired. If the psyker’s degrees of success on the Focus Power test exceed the psy rating of the power, then the affected weapons also jam immediately. Should the psyker fail the test with 2 or more degrees of failure, his own ranged weapons jam immediately.
+The psyker reaches out with his power, fouling the mechanisms of nearby weapons. Value: 200 xp
+
+Prerequisite: Intelligence 35
+
+Action: Half Action Focus Power: Difficult (–10) Willpower test Range: 5 metres x psy rating Sustained: No Subtype: Concentration Effect: The psyker chooses a number of ranged weapons within range up to the psyker’s psy rating, with each Best craftsmanship weapon counting as two weapons for the purposes of this power. Affected weapons count as Poor craftsmanship until repaired. If the psyker’s degrees of success on the Focus Power test exceed the psy rating of the power, then the affected weapons also jam immediately. Should the psyker fail the test with 2 or more degrees of failure, his own ranged weapons jam immediately.
 
 #### word of beAsts
 
-Many untrained psykers, both in the wilds of feral worlds and the depths of hive cities, develop an instinctive ability to communicate with beasts and lower creatures. Whether this ability represents true telepathy or something else is impossible to say. Value: 100 xp Prerequisite: Fellowship 35 Action: Half Action Focus Power: Difficult (–10) Opposed Willpower test Range: 10 metres Sustained: No Subtype: Concentration Effect: The psyker opens a limited telepathic link with an animal, which resists the power with a Challenging (+0) Willpower test. If the psyker succeeds, he chooses one of the following effects: Impression Reading: The psyker receives a mental impression of the animal’s recent experiences. These are not thoughts in the sense of a sentient being, but merely vague impressions and unclear images. The GM determines the level of detail and form of the information received based on the intelligence and senses of the animal, as well as the PR of the psyker. The amount of information is based on the psyker’s degrees of success on the Focus Power test. Empathic Link: The psyker establishes a bond with the animal that persists after the telepathic link ends. The animal follows the psyker and obeys his commands to the best of its ability, exactly as if he had tamed and trained it with the Wrangling special use of the Survival skill (see page 116 of the DARK HERESY Core Rulebook)
+Many untrained psykers, both in the wilds of feral worlds and the depths of hive cities, develop an instinctive ability to communicate with beasts and lower creatures. Whether this ability represents true telepathy or something else is impossible to say. Value: 100 xp
+
+Prerequisite: Fellowship 35
+
+Action: Half Action Focus Power: Difficult (–10) Opposed Willpower test Range: 10 metres Sustained: No Subtype: Concentration Effect: The psyker opens a limited telepathic link with an animal, which resists the power with a Challenging (+0) Willpower test. If the psyker succeeds, he chooses one of the following effects: Impression Reading: The psyker receives a mental impression of the animal’s recent experiences. These are not thoughts in the sense of a sentient being, but merely vague impressions and unclear images. The GM determines the level of detail and form of the information received based on the intelligence and senses of the animal, as well as the PR of the psyker. The amount of information is based on the psyker’s degrees of success on the Focus Power test. Empathic Link: The psyker establishes a bond with the animal that persists after the telepathic link ends. The animal follows the psyker and obeys his commands to the best of its ability, exactly as if he had tamed and trained it with the Wrangling special use of the Survival skill (see page 116 of the DARK HERESY Core Rulebook)
 
 <!-- page 63 -->
 

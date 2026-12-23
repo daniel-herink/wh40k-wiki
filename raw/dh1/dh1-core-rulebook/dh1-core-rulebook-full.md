@@ -5265,7 +5265,9 @@ Whereas a weaker man would be sent flying when using powerful weapons, your stro
 
 #### Catfall
 
-Prerequisites: Agility 30. You are nimble and balanced, like a cat, and are able to fall much greater distances unharmed than others might. Whenever you fall, you may Test Agility as a Free Action. On a success, and for every degree of success, reduce the distance fallen by a number of metres equal to your Agility Bonus for the purposes of determining the Damage dealt by the fall.
+Prerequisites: Agility 30.
+
+You are nimble and balanced, like a cat, and are able to fall much greater distances unharmed than others might. Whenever you fall, you may Test Agility as a Free Action. On a success, and for every degree of success, reduce the distance fallen by a number of metres equal to your Agility Bonus for the purposes of determining the Damage dealt by the fall.
 
 #### Chem Geld
 
@@ -5357,7 +5359,9 @@ You are able to knock your opponent’s weapons from their hands. When engaged w
 
 #### Discipline Focus
 
-Talent Groups: Biomancy, Divination, Pyromancy, Telekinetics, Telepathy. Prerequisites: Psy Rating 3
+Talent Groups: Biomancy, Divination, Pyromancy, Telekinetics, Telepathy.
+
+Prerequisites: Psy Rating 3
 
 You devote a great deal of time and effort into mastering your Discipline. Choose one of your Disciplines. You gain a +2 to Power Rolls made to manifest any powers of this Discipline.
 
@@ -5461,7 +5465,9 @@ Out Attack Manoeuvre, you may spend your Reaction to make an extra attack (this 
 
 #### Good Reputation
 
-Prerequisites: Fellowship 50, Peer. Talent Groups: Administratum, Ecclesiarchy, Imperial Guard, Imperial Navy, Inquisition, Underworld
+Prerequisites: Fellowship 50, Peer.
+
+Talent Groups: Administratum, Ecclesiarchy, Imperial Guard, Imperial Navy, Inquisition, Underworld
 
 You are well respected within your social group or organisation. You gain an additional +10 bonus to Fellowship Tests when dealing with this group. This Talent is cumulative with the Peer talent, for a total of a +20 bonus.
 
@@ -5497,7 +5503,9 @@ Talent Groups: Criminals, Cult (specific), Daemons, Xeno (specific), Psykers, He
 
 You have reason to hate one particular race or organisation, and your malice hones your melee attacks. Choose one race or group from those listed above. When fighting opponents that qualify as members of that group, you gain a +10 bonus to all Weapon Skill Tests made to attack them.
 
-Heavy Weapon Training Talent Groups: Bolt, Flame, Las, Launcher, Melta, Plasma, Primitive, SP.
+Heavy Weapon Training
+
+Talent Groups: Bolt, Flame, Las, Launcher, Melta, Plasma, Primitive, SP.
 
 You know how to use one particular type of heavy weapon, and can use weapons of that type without penalty.
 
@@ -5643,7 +5651,9 @@ You are skilled at speaking to large audiences. Your Fellowship Tests and Fellow
 
 #### Mechadendrite Use
 
-Prerequisites: Tech-Priest (Cyber Mantle/Cranial Circuitry). Talent Groups: Gun, Manipulator, Medicae, Optical, Utility.
+Prerequisites: Tech-Priest (Cyber Mantle/Cranial Circuitry).
+
+Talent Groups: Gun, Manipulator, Medicae, Optical, Utility.
 
 You have been given the appropriate training, initiation and hypnodoctrination to use a particular type of mechadendrite.
 
@@ -5707,7 +5717,9 @@ You are always on the look out for danger and secretly know that the galaxy is o
 
 #### Peer
 
-Prerequisites: Fellowship 30. Talent Groups: Academics, Adeptus Arbites, Adeptus Mechanicus, Administratum, Astropaths, Ecclesiarchy, Feral Worlders, Government, Hivers, Inquisition, Middle Classes, Military, Nobility, The Insane, Underworld, Void Born, Workers.
+Prerequisites: Fellowship 30.
+
+Talent Groups: Academics, Adeptus Arbites, Adeptus Mechanicus, Administratum, Astropaths, Ecclesiarchy, Feral Worlders, Government, Hivers, Inquisition, Middle Classes, Military, Nobility, The Insane, Underworld, Void Born, Workers.
 
 You know how to deal with a particular social group or organisation. You gain a +10 bonus to all Fellowship Tests when interacting with your chosen group.
 
@@ -5919,7 +5931,9 @@ Drake has the True Grit talent and is shot for 12 points of Damage. He has a TB 
 
 #### Two-Weapon Wielder
 
-Talent Groups: Ballistic, Melee. Prerequisites: Ballistic Skill 35 or Weapon Skill 35, Agility 35.
+Talent Groups: Ballistic, Melee.
+
+Prerequisites: Ballistic Skill 35 or Weapon Skill 35, Agility 35.
 
 When armed with two weapons of a particular type, you may spend a Full Action to attack with both on your turn. Each Test made to attack with the weapons takes a –20 penalty (see Chapter VII: Playing the Game, page 197 for more details). You must take Two-Weapon Wielder (Melee) and Two-Weapon Wielder (Ballistic) if you wish to use a gun and hand weapon at the same time.
 

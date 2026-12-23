@@ -1,7 +1,7 @@
 {
  "slug": "rt-fear-and-loathing-1-5-2",
  "pages": 123,
- "chars": 255070,
+ "chars": 255081,
  "avg_chars": 2073,
  "empty_pages": [
   1,
@@ -19,6 +19,6 @@
  "tables_rendered": 0,
  "lig_joins": 0,
  "dup_ratio": 0.0,
- "seconds": 10.8,
+ "seconds": 9.7,
  "error": null
 }

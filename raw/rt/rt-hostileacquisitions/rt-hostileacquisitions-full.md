@@ -561,19 +561,27 @@ Advance Cost Type Prerequisites Logic 100 Skill Common Lore (Tech) 200 Skill Com
 
 #### ApostAte MeChAnIC (tAlent)
 
-Prerequisites: Tech-Use +10 The Explorer modifies himself with arcane technology and now wields techno-arcane powers normally the preserve of the Priesthood of Mars. For the purpose of fulfilling prerequisites, the Explorer counts as possessing the Mechanicus Implants Trait. He does not gain any of the normal effects of the Trait, and he may not necessarily have the same implants, but rather equivalent devices of his own devising.
+Prerequisites: Tech-Use +10
+
+The Explorer modifies himself with arcane technology and now wields techno-arcane powers normally the preserve of the Priesthood of Mars. For the purpose of fulfilling prerequisites, the Explorer counts as possessing the Mechanicus Implants Trait. He does not gain any of the normal effects of the Trait, and he may not necessarily have the same implants, but rather equivalent devices of his own devising.
 
 #### subVersIVe progrAMMIng (tAlent)
 
-Prerequisites: Mechanicus Implants The Explorer has devised a binary argot that confuses and subverts the programming of servitors and other machinecreatures, allowing him to direct their actions. As a Half Action, the Explorer may attempt to command a creature with the Machine Trait and an Intelligence of 20 or less. Make an Opposed Challenging (+0) Tech-Use vs. Willpower Test. If he succeeds, the creature must follow the Explorer’s commands for the following Round. The Explorer may continue to maintain control by spending a Half Action in subsequent Rounds. If he chooses to do this, he must make another opposed Test after four Rounds to maintain the link. The commands must be simple and achievable in one round. Some examples include “Flee,” “Fall,” and “Attack the closest target.”
+Prerequisites: Mechanicus Implants
+
+The Explorer has devised a binary argot that confuses and subverts the programming of servitors and other machinecreatures, allowing him to direct their actions. As a Half Action, the Explorer may attempt to command a creature with the Machine Trait and an Intelligence of 20 or less. Make an Opposed Challenging (+0) Tech-Use vs. Willpower Test. If he succeeds, the creature must follow the Explorer’s commands for the following Round. The Explorer may continue to maintain control by spending a Half Action in subsequent Rounds. If he chooses to do this, he must make another opposed Test after four Rounds to maintain the link. The commands must be simple and achievable in one round. Some examples include “Flee,” “Fall,” and “Attack the closest target.”
 
 #### luMInen deseCrAtIon (tAlent)
 
-Prerequisites: Mechanicus Implants The Explorer’s implants generate a violent techsorcism pulse, allowing him to disable technology in his presence. A single gesture and most sophisticated devices simply cease to function. A successful Challenging (+0) Ballistic Skill Test allows him to direct the energy against a single target within 10 metres. This is a ranged attack and can be Dodged but not blocked by Fields or other protective devices. If the target is carrying any electrical devices—including energy weapons and bionic systems—then they cease to operate for 1d5 rounds, as if their power had run out. If the target is a vehicle, then it immediately suffers a Critical Hit as if the user had scored Righteous Fury, subtracting one to the Critical Hit result (a result of zero results in no Critical Hit).
+Prerequisites: Mechanicus Implants
+
+The Explorer’s implants generate a violent techsorcism pulse, allowing him to disable technology in his presence. A single gesture and most sophisticated devices simply cease to function. A successful Challenging (+0) Ballistic Skill Test allows him to direct the energy against a single target within 10 metres. This is a ranged attack and can be Dodged but not blocked by Fields or other protective devices. If the target is carrying any electrical devices—including energy weapons and bionic systems—then they cease to operate for 1d5 rounds, as if their power had run out. If the target is a vehicle, then it immediately suffers a Critical Hit as if the user had scored Righteous Fury, subtracting one to the Critical Hit result (a result of zero results in no Critical Hit).
 
 #### VIle IntrusIon (tAlent)
 
-Prerequisites: Electrograft Use, Mechanicus Implants The Explorer is skilled at gaining access to the knowledge of the most sophisticated machine spirits, assailing them with scrap-code and malicious spirits of his own creation, until they break under the strain. The Explorer gains a +20 bonus on all Tech-Use and Security Tests made to gain unauthorised access to an electronic system such as a Cogitator or an electronic lock, so long as the character can connect directly to it using his implants.
+Prerequisites: Electrograft Use, Mechanicus Implants
+
+The Explorer is skilled at gaining access to the knowledge of the most sophisticated machine spirits, assailing them with scrap-code and malicious spirits of his own creation, until they break under the strain. The Explorer gains a +20 bonus on all Tech-Use and Security Tests made to gain unauthorised access to an electronic system such as a Cogitator or an electronic lock, so long as the character can connect directly to it using his implants.
 
 <!-- page 35 -->
 
@@ -599,7 +607,11 @@ Table 2—2: Cold Trade Broker Advances
 
 Advance Cost Type Prerequisites Barter 200 Skill Barter +10 200 Skill Barter Blather 200 Skill Blather +10 200 Skill Blather Blather +20 200 Skill Blather +10 Commerce 200 Skill Commerce +10 200 Skill Commerce Deceive 200 Skill Deceive +10 200 Skill Deceive Evaluate 200 Skill Evaluate +10 200 Skill Evaluate Forbidden Lore (Xenos) 200 Skill Forbidden Lore (Xenos) +10 200 Skill Forbidden Lore (Xenos) Speak Language (Eldar) 200 Skill Speak Language (Ork) 200 Skill Speak Language (Trader’s Cant) 200 Skill Exotic Weapon Training (Choose One) x2 200 Talent Jaded 200 Talent Paranoia 200 Talent Peer (Underworld) 200 Talent Resistance (Psychic Techniques) 200 Talent Unremarkable 200 Talent Concealed Cavity 500 Talent Hard Bargain 500 Talent Strong Mind 500 Talent WP 30, Resistance (Psychic Techniques)
 
-and find themselves in the possession of xenos artefacts. There are those who, having no personal use for such an object, would simply seek to dispose of it as quickly as possible. It is this sort of simpleton who is most often crushed by Imperial authority or the agents of the Inquisition. Those with more subtlety and cunning, perhaps with previous connections in the black market trade, eventually make contact with those who know the true value of the objects in question. These more experienced brokers also know the value of capable agents, and through whatever means necessary will try to procure their permanent services. Those few who actively seek the life of a Cold Trade broker are a cold and merciless bunch, better suited to life amongst criminals and aliens than among the upright citizens of the Imperium. Required Careers: Any Alternate Rank: 2 or Higher (7,000xp) Requirements: One of the following Skills: (Barter, Commerce, or Forbidden Lore (Xenos) ). Other Requirements: The Explorer must have actively participated in the trade of proscribed alien artefacts before taking this career. Benefits: The Explorer gains the Cold Trader Trait. Special: Cold Trade brokers automatically receive the Talent Enemy (Inquisition).
+and find themselves in the possession of xenos artefacts. There are those who, having no personal use for such an object, would simply seek to dispose of it as quickly as possible. It is this sort of simpleton who is most often crushed by Imperial authority or the agents of the Inquisition. Those with more subtlety and cunning, perhaps with previous connections in the black market trade, eventually make contact with those who know the true value of the objects in question. These more experienced brokers also know the value of capable agents, and through whatever means necessary will try to procure their permanent services. Those few who actively seek the life of a Cold Trade broker are a cold and merciless bunch, better suited to life amongst criminals and aliens than among the upright citizens of the Imperium. Required Careers: Any Alternate Rank: 2 or Higher (7,000xp)
+
+Requirements: One of the following Skills: (Barter, Commerce, or Forbidden Lore (Xenos) ).
+
+Other Requirements: The Explorer must have actively participated in the trade of proscribed alien artefacts before taking this career. Benefits: The Explorer gains the Cold Trader Trait. Special: Cold Trade brokers automatically receive the Talent Enemy (Inquisition).
 
 #### Cold trAder (trAIt)
 
@@ -633,7 +645,9 @@ organisation, turning them into bitter cynics seeking to bilk the faithful, hone
 
 #### Cold reAdIng (tAlent)
 
-Requirements: Blather +10, Scrutiny +10. Utilising a combination of fast-talking and body language interpretation, the Charlatan can quickly assess attentive crowds and potential customers. Preying on the fears and superstitions of the populace, the Charlatan draws his crowds into unwittingly telling him exactly what it is they believe will save them from the horrors of everyday life in the Expanse. Prior to making a Commerce, Barter, or Charm Test, the Charlatan may make a Blather Test opposed by the target’s Willpower or Scrutiny. If the Blather Test is a success, the Charlatan has hooked the target into giving up some vital information and the Charlatan may then make a Challenging (+0) Scrutiny Test to assess the importance of the information gained. If successful, the Charlatan gains a +5 bonus to his next Commerce, Barter, or Charm Test against the target for each point of Perception Bonus. He has ascertained information about the target, which will aid him in his pitch, negotiations, or diplomacy.
+Requirements: Blather +10, Scrutiny +10.
+
+Utilising a combination of fast-talking and body language interpretation, the Charlatan can quickly assess attentive crowds and potential customers. Preying on the fears and superstitions of the populace, the Charlatan draws his crowds into unwittingly telling him exactly what it is they believe will save them from the horrors of everyday life in the Expanse. Prior to making a Commerce, Barter, or Charm Test, the Charlatan may make a Blather Test opposed by the target’s Willpower or Scrutiny. If the Blather Test is a success, the Charlatan has hooked the target into giving up some vital information and the Charlatan may then make a Challenging (+0) Scrutiny Test to assess the importance of the information gained. If successful, the Charlatan gains a +5 bonus to his next Commerce, Barter, or Charm Test against the target for each point of Perception Bonus. He has ascertained information about the target, which will aid him in his pitch, negotiations, or diplomacy.
 
 <!-- page 39 -->
 
@@ -689,11 +703,15 @@ Advance Cost Type Prerequisites Awareness 100 Skill Inquiry 100 Skill Awareness 
 
 #### kIller’s eye (tAlent)
 
-Prerequisites: Perception 35 and either Sure Strike or Deadeye Shot The Explorer can find the weaknesses of his prey with only a few moments of observation. When he makes a Called Shot attack and scores a number of Degrees of Success on the attack roll equal to or greater than the target’s Agility Bonus, he immediately inflicts a 1d5 critical damage result on the target in addition to any normal damage. Roll on the appropriate Critical Hit table for the damage type and location struck. Any modifiers to critical damage from Talents or other sources apply as normal. However, the Critical Damage inflicted from this ability does not stack with actual Critical Hits.
+Prerequisites: Perception 35 and either Sure Strike or Deadeye Shot
+
+The Explorer can find the weaknesses of his prey with only a few moments of observation. When he makes a Called Shot attack and scores a number of Degrees of Success on the attack roll equal to or greater than the target’s Agility Bonus, he immediately inflicts a 1d5 critical damage result on the target in addition to any normal damage. Roll on the appropriate Critical Hit table for the damage type and location struck. Any modifiers to critical damage from Talents or other sources apply as normal. However, the Critical Damage inflicted from this ability does not stack with actual Critical Hits.
 
 #### tAke theM AlIVe (tAlent)
 
-Prerequisites: Perception 35 and either Sure Strike or Deadeye Shot The Explorer is well versed in laying his enemies low without killing them, able to incapacitate his targets and limit the damage he inflicts to them. When the Explorer makes a Called Shot attack against an enemy, he may choose to reduce the damage he inflicts after reduction by the target’s Armour or Toughness Bonus by a number equal to his Perception Bonus, and inflict a level of Fatigue for each point of damage reduced in this way. In addition, the Explorer’s familiarity with non-
+Prerequisites: Perception 35 and either Sure Strike or Deadeye Shot
+
+The Explorer is well versed in laying his enemies low without killing them, able to incapacitate his targets and limit the damage he inflicts to them. When the Explorer makes a Called Shot attack against an enemy, he may choose to reduce the damage he inflicts after reduction by the target’s Armour or Toughness Bonus by a number equal to his Perception Bonus, and inflict a level of Fatigue for each point of damage reduced in this way. In addition, the Explorer’s familiarity with non-
 
 lethal weaponry means that enemies do not gain the usual bonuses from armour to resist the stunning effect of Shocking weapons, and suffer a –10 penalty to avoid or escape any attack with the Snare quality.
 
@@ -727,7 +745,9 @@ Other Requirements: An Explorer must have already engaged in at least one captur
 
 #### Cold soul (tAlent)
 
-Prerequisites: Insanity (20+ Points) The Explorer has become disconnected from normal human emotions or feelings as his sense of humanity drains away. He is nearly immune to any human emotions, is incapable of mercy or compassion, and has no regard for appeals for either. He is humanity stripped bare of what makes mankind more than an animal, still a reasoning being but with a soul that has diminished to a bare spark of light. This Talent grants a +30 bonus when opposing any Fellowship or Interrogation Test, and suffer –20 to any Fellowship based Tests they make, due to their unnerving countenance. The Explorer removes any current Mental Disorders and also never rolls on the Mental Trauma table—such feelings are beyond him now—but must pay double normal Experience Points when attempting to remove Insanity Points. Should a player’s Insanity Points drop below 10, then he may remove this Talent at the GM’s discretion.
+Prerequisites: Insanity (20+ Points)
+
+The Explorer has become disconnected from normal human emotions or feelings as his sense of humanity drains away. He is nearly immune to any human emotions, is incapable of mercy or compassion, and has no regard for appeals for either. He is humanity stripped bare of what makes mankind more than an animal, still a reasoning being but with a soul that has diminished to a bare spark of light. This Talent grants a +30 bonus when opposing any Fellowship or Interrogation Test, and suffer –20 to any Fellowship based Tests they make, due to their unnerving countenance. The Explorer removes any current Mental Disorders and also never rolls on the Mental Trauma table—such feelings are beyond him now—but must pay double normal Experience Points when attempting to remove Insanity Points. Should a player’s Insanity Points drop below 10, then he may remove this Talent at the GM’s discretion.
 
 <!-- page 45 -->
 
@@ -753,7 +773,9 @@ Advance Cost Type Prerequisites Barter 200 Skill Carouse 200 Skill Charm 200 Ski
 
 #### CoMbAt flAIr (tAlent)
 
-Prerequisites: Blademaster, Charm (+10), WS 40 The Explorer’s skills in melee are without parallel, but more importantly he fights with a stylish jaunty confidence guaranteed to impress even his foes. Fast on your feet and faster with witty repartee, if your blade does not pierce their flesh then your barbed banter will surely pierce their composure. This Talent allows the Explorer to make an
+Prerequisites: Blademaster, Charm (+10), WS 40
+
+The Explorer’s skills in melee are without parallel, but more importantly he fights with a stylish jaunty confidence guaranteed to impress even his foes. Fast on your feet and faster with witty repartee, if your blade does not pierce their flesh then your barbed banter will surely pierce their composure. This Talent allows the Explorer to make an
 
 opposed Challenging (+0) Charm versus Willpower Test as a Half Action against any foes in close combat each combat round. Should he win, his he imposes a –10 penalty to his foes’ Weapon Skill, increasing by 5 for every degree of success. This penalty applies for one full Round. Multiple Explorers may use this Talent with a cumulative effect. At the GM’s discretion, opponents with the Bestial, Daemonic, From Beyond, or Machine Trait are immune to this Talent.
 
@@ -795,7 +817,9 @@ These talents apply specifically to the world or worlds that the Explorer has le
 
 In this instance, Imperial Organisations is a catch-all term for the following groups: the Adepta Sororitas, Adeptus Arbites, Adeptus Astartes, Adeptus Mechanicus, Administratum, Astropaths, Ecclesiarchy, Imperial Guard, Imperial Navy, Inquisition and Navigators. Each time you select the Hatred (Imperial Organisations) advance, select one of the above listed organisations—this is the organisation subject to your hatred.
 
-grAnd orAtory (tAlent) Prerequisites: Charm +10, Command +10, Master Orator
+grAnd orAtory (tAlent)
+
+Prerequisites: Charm +10, Command +10, Master Orator
 
 The Explorer’s words inspire loyalty and dissent in equal measure, and can influence hundreds of individuals at once. His Fellowship Tests and Fellowship-based Skill Tests affect 100 times the normal number of targets.
 
@@ -2973,7 +2997,9 @@ Following are examples of Nemesis profiles that can be augmented by the GM using
 
 #### tOUCheD By the fates (talent)
 
-Prerequisites: Non-player Characters only, must have free will, may not be applied to Daemons or other nonliving creatures. The NPC has a number of Fate Points equal to half his Willpower Bonus (rounding up). He may use these Fate Points in the exact same way as an Explorer, and may even “burn” a Fate Point to survive death and destruction. In addition, the rules for Righteous Fury apply to this character.
+Prerequisites: Non-player Characters only, must have free will, may not be applied to Daemons or other nonliving creatures.
+
+The NPC has a number of Fate Points equal to half his Willpower Bonus (rounding up). He may use these Fate Points in the exact same way as an Explorer, and may even “burn” a Fate Point to survive death and destruction. In addition, the rules for Righteous Fury apply to this character.
 
 profile could be constructed based on choices from the Nemesis Path, to help provide a GM with guidance if he wants to construct his own profiles.
 

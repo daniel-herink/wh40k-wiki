@@ -1,7 +1,7 @@
 {
  "slug": "dw-honourthechapter",
  "pages": 146,
- "chars": 656035,
+ "chars": 656041,
  "avg_chars": 4493,
  "empty_pages": [
   2,
@@ -17,6 +17,6 @@
  "tables_rendered": 4,
  "lig_joins": 0,
  "dup_ratio": 0.0369,
- "seconds": 32.7,
+ "seconds": 29.1,
  "error": null
 }

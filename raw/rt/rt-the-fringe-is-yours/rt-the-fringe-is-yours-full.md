@@ -225,7 +225,9 @@ When wielding a melee weapon with the Balanced quality, the Harlequin may substi
 
 #### BLADE DANCER
 
-(Prerequisite: WS 40, TWW(Melee)) When armed with two single-handed melee weapons with the Balanced Quality, the character reduces the penalties for Two-Weapon Fighting (see page 252)
+(Prerequisite: WS 40, TWW(Melee))
+
+When armed with two single-handed melee weapons with the Balanced Quality, the character reduces the penalties for Two-Weapon Fighting (see page 252)
 
 by 10 (so –20 would drop to –10). If taken with the Ambidextrous Talent, this drops the penalty to +0.
 
@@ -419,11 +421,15 @@ The Scar Veterans are slabs of muscle and scale, and fight until either they or 
 
 #### CHAMPION SPAWNING
 
-(Prerequisite: Rank 1 Only) The character’s spawning was especially significant. Perhaps all the character’s spawn brothers were a unique color, or perhaps the character was the only member of his spawning. Either way, the character is marked for greatness. Enemies attempting a Charge Action against the character must make a Challenging (+0) Willpower test. If this test is failed, the enemy gains no benefits from the Charge Action (such as bonus to hit or bonus damage).
+(Prerequisite: Rank 1 Only)
+
+The character’s spawning was especially significant. Perhaps all the character’s spawn brothers were a unique color, or perhaps the character was the only member of his spawning. Either way, the character is marked for greatness. Enemies attempting a Charge Action against the character must make a Challenging (+0) Willpower test. If this test is failed, the enemy gains no benefits from the Charge Action (such as bonus to hit or bonus damage).
 
 #### PREDATORY FIGHTER
 
-(Prerequisite: WS 30) The Scar Veteran’s battle frenzy comes to the fore in the most pitched of mortal combats. Whenever the character succeeds on a WS test with 4 or more Degrees of Success, he may immediately perform another attack in melee combat, stacking with talents that grant additional attacks. This attack may not
+(Prerequisite: WS 30)
+
+The Scar Veteran’s battle frenzy comes to the fore in the most pitched of mortal combats. Whenever the character succeeds on a WS test with 4 or more Degrees of Success, he may immediately perform another attack in melee combat, stacking with talents that grant additional attacks. This attack may not
 
 <!-- page 19 -->
 
@@ -431,15 +437,21 @@ generate further attacks. However, to leave a melee combat, the character must m
 
 #### SACRED DUTY
 
-(Prerequisite: Guardian) The Scar Veteran becomes adept at using his own body as a shield to guard his allies. Use of the Guardian Talent requires only a half action instead of a full action. However, the remaining half action may only be used to activate the Guardian talent again on a separate target.
+(Prerequisite: Guardian)
+
+The Scar Veteran becomes adept at using his own body as a shield to guard his allies. Use of the Guardian Talent requires only a half action instead of a full action. However, the remaining half action may only be used to activate the Guardian talent again on a separate target.
 
 #### SKILLED RIDER
 
-(Prerequisite: Wrangling +10) The Scar Veteran becomes more adept at controlling his mount, and recovering from mishaps. If the character would be thrown or forced off his mount for any reason, he may make an Ordinary (+10) Wrangling test. If he succeeds, he may either remain on his Mount or fall safely to the ground, landing on his feet. Additionally, this character can mount or dismount as a Half Action.
+(Prerequisite: Wrangling +10)
+
+The Scar Veteran becomes more adept at controlling his mount, and recovering from mishaps. If the character would be thrown or forced off his mount for any reason, he may make an Ordinary (+10) Wrangling test. If he succeeds, he may either remain on his Mount or fall safely to the ground, landing on his feet. Additionally, this character can mount or dismount as a Half Action.
 
 #### GUIDING HAND OF ULUMAK
 
-(Prerequisite: WS 35, Predatory Fighter) Through meditations on the will of Ulumak, an Old One renowned for his martial prowess, the Scar Veteran tempers his battle frenzy and improves his technique. Predatory Fighter extra attacks are now triggered on 3 or more Degrees of Success.
+(Prerequisite: WS 35, Predatory Fighter)
+
+Through meditations on the will of Ulumak, an Old One renowned for his martial prowess, the Scar Veteran tempers his battle frenzy and improves his technique. Predatory Fighter extra attacks are now triggered on 3 or more Degrees of Success.
 
 #### UNSTOPPABLE CHARGE
 
@@ -447,21 +459,29 @@ generate further attacks. However, to leave a melee combat, the character must m
 
 #### DUELIST
 
-(Prerequisite: WS 35, Sure Strike) Single combat is honorable. Only one will walk away. When engaged in melee with only a single opponent who is not engaged in melee with anyone else, this character counts as scoring an additional
+(Prerequisite: WS 35, Sure Strike)
+
+Single combat is honorable. Only one will walk away. When engaged in melee with only a single opponent who is not engaged in melee with anyone else, this character counts as scoring an additional
 
 two Degrees of Success on successful Weapon Skill tests.
 
-ABIDING RESILIENCE (Prerequisite: T 40)
+ABIDING RESILIENCE
+
+(Prerequisite: T 40)
 
 Very little can halt the Scar Veteran’s devotion to his allies and his duty, not even grievous wounds. When this character expends a Fate Point to regain Wounds, he regains a number of Wounds equal to 1d5 + his Toughness Bonus (instead of 1d5 Wounds as normal) and removes 1 level of Fatigue.
 
 #### PRIME GUARDIAN
 
-(Prerequisite: Per 45) Nothing escapes the watchful gaze of the Scar Veteran. A sixth sense guides him when an ambush is near. The character gains the Unnatural Senses (Special) trait, with a range of 50m. Within this range, the character may make a Challenging (+0) Awareness test to know the position of enemies hidden or concealed, via the Concealment skill, wargear, or other esoteric means. This Unnatural Sense will not show the type, size, or armament, or any other information of detected enemies, only their presence. Enemies concealed in cover retain their cover bonuses if the character or his allies attack the detected enemies.
+(Prerequisite: Per 45)
+
+Nothing escapes the watchful gaze of the Scar Veteran. A sixth sense guides him when an ambush is near. The character gains the Unnatural Senses (Special) trait, with a range of 50m. Within this range, the character may make a Challenging (+0) Awareness test to know the position of enemies hidden or concealed, via the Concealment skill, wargear, or other esoteric means. This Unnatural Sense will not show the type, size, or armament, or any other information of detected enemies, only their presence. Enemies concealed in cover retain their cover bonuses if the character or his allies attack the detected enemies.
 
 #### ETERNITY WARDEN
 
-(Prerequisite: WS 40, Duelist) The Martial Challenge is the purest form of expression. In single combat, enemies will know each other better than lovers, and nothing may break the bond of battle. When engaged in melee with only a single opponent who is not engaged in melee with anyone else, the character may reroll one failed WS test per round. If the character spends a fate point during combat with a single opponent who is not engaged in melee with anyone else, no other enemies may join that combat until either the enemy or the character is killed. Enemies may still attempt to fire into melee, however.
+(Prerequisite: WS 40, Duelist)
+
+The Martial Challenge is the purest form of expression. In single combat, enemies will know each other better than lovers, and nothing may break the bond of battle. When engaged in melee with only a single opponent who is not engaged in melee with anyone else, the character may reroll one failed WS test per round. If the character spends a fate point during combat with a single opponent who is not engaged in melee with anyone else, no other enemies may join that combat until either the enemy or the character is killed. Enemies may still attempt to fire into melee, however.
 
 <!-- page 20 -->
 
@@ -575,7 +595,9 @@ Allied psykers within 100m may use the character (the Arcane Vassal) for the pur
 
 #### SKILLED RIDER
 
-(Prerequisite: Wrangling +10) The Skink Oracle becomes more adept at controlling his mount, and recovering from mishaps. If the character would be thrown or forced off his mount for any reason, he may make an Ordinary (+10) Wrangling test. If he succeeds, he may either remain
+(Prerequisite: Wrangling +10)
+
+The Skink Oracle becomes more adept at controlling his mount, and recovering from mishaps. If the character would be thrown or forced off his mount for any reason, he may make an Ordinary (+10) Wrangling test. If he succeeds, he may either remain
 
 <!-- page 26 -->
 
@@ -699,7 +721,11 @@ The High Psykana Discipline contains two Basic techniques – Drain Psykana and 
 
 #### Drain Psykana
 
-Value: Free (300 xp) Prerequisites: None Focus Power Time: Half Action Focus Power Test: Willpower (+0) Range: 5m x Psy Rating Sustained: No
+Value: Free (300 xp)
+
+Prerequisites: None
+
+Focus Power Time: Half Action Focus Power Test: Willpower (+0) Range: 5m x Psy Rating Sustained: No
 
 <!-- page 33 -->
 
@@ -709,7 +735,11 @@ Alternatively, the Psyker may choose to perform the Focus Power test as a Full A
 
 #### Soul Quench
 
-Value: Free (300 xp) Prerequisites: None Focus Power Time: Full Action Focus Power Test: Willpower (+0) Range: 10m x Psy Rating Sustained: No
+Value: Free (300 xp)
+
+Prerequisites: None
+
+Focus Power Time: Full Action Focus Power Test: Willpower (+0) Range: 10m x Psy Rating Sustained: No
 
 The Psyker makes a Focus Power test. If he succeeds, the psyker produces one psychic bolt, plus an additional bolt per two degrees of success, which he may distribute amongst any number of targets within Psy Rating meters of his original target. The number of bolts cannot exceed the psyker's effective psy rating. Soul Quench hits as long as the psyker passes his Focus Power test, and targets may Dodge as normal. Each bolt does 1d10+Psy Rating energy damage, with a Pen of 4.
 
@@ -717,7 +747,11 @@ Alternatively, the psyker may choose to perform the Focus Power test at a -20 pe
 
 #### Apotheosis
 
-Value: 300 xp Prerequisites: None Focus Power Time: Full Action Focus Power Test: Willpower (+0) Range: 10m x Psy Rating Sustained: No
+Value: 300 xp
+
+Prerequisites: None
+
+Focus Power Time: Full Action Focus Power Test: Willpower (+0) Range: 10m x Psy Rating Sustained: No
 
 The Psyker makes a Focus Power test, targeting an ally or himself. If he succeeds, the target heals a number of wounds equal to the Psyker's effective Psy Rating.
 
@@ -727,7 +761,11 @@ Alternatively, the psyker may choose to perform the Focus Power test at a -10 pe
 
 #### Hand of Glory
 
-Value: 300 xp Prerequisites: None Focus Power Time: Full Action Focus Power Test: Willpower (+0) Range: 10m x Psy Rating Sustained: No
+Value: 300 xp
+
+Prerequisites: None
+
+Focus Power Time: Full Action Focus Power Test: Willpower (+0) Range: 10m x Psy Rating Sustained: No
 
 The Psyker makes a Focus Power test, targeting an ally or himself. If he succeeds, the target gains a bonus of 5x effective Psy Rating to their Weapon Skill, Ballistic Skill, OR Agility.
 
@@ -735,7 +773,11 @@ Alternatively, the psyker may choose to perform the Focus Power test at a -10 pe
 
 #### Walk Between Worlds
 
-Value: 300 xp Prerequisites: None Focus Power Time: Half Action Focus Power Test: Willpower (+0) Range: 10m x Psy Rating Sustained: No
+Value: 300 xp
+
+Prerequisites: None
+
+Focus Power Time: Half Action Focus Power Test: Willpower (+0) Range: 10m x Psy Rating Sustained: No
 
 The Psyker makes a Focus Power test, targeting an ally or himself. If he succeeds, the target gains the Incorporeal Trait until the beginning of the Psyker's next round, and may immediately make a free Full Move.
 
@@ -743,7 +785,11 @@ Alternatively, the psyker may choose to perform the Focus Power test at a -20 pe
 
 #### Tempest
 
-Value: 300 xp Prerequisites: None Focus Power Time: Full Action Focus Power Test: Willpower (+0) Range: 10m x Psy Rating Sustained: Yes
+Value: 300 xp
+
+Prerequisites: None
+
+Focus Power Time: Full Action Focus Power Test: Willpower (+0) Range: 10m x Psy Rating Sustained: Yes
 
 <!-- page 34 -->
 
@@ -753,13 +799,21 @@ While this power may be sustained, the blast location may NOT be moved.
 
 #### Arcane Unforging
 
-Value: 300 xp Prerequisites: None Focus Power Time: Half Action Focus Power Test: Willpower (-10) Range: 10m x Psy Rating Sustained: No
+Value: 300 xp
+
+Prerequisites: None
+
+Focus Power Time: Half Action Focus Power Test: Willpower (-10) Range: 10m x Psy Rating Sustained: No
 
 The Psyker makes a Focus Power test, opposed by the target's Willpower. If he succeeds, the psyker inflicts a number of wounds to the target equal to the target's armor value. These wounds ignore the target's armor and toughness bonus.
 
 #### Fiery Convocation
 
-Value: 400 xp Prerequisites: None Focus Power Time: Full Action Focus Power Test: Willpower (-20) Range: 10m x Psy Rating Sustained: Yes
+Value: 400 xp
+
+Prerequisites: None
+
+Focus Power Time: Full Action Focus Power Test: Willpower (-20) Range: 10m x Psy Rating Sustained: Yes
 
 The Psyker makes a Focus Power test. If he succeeds, the psyker produces a raging fiery inferno that burns across the battlefield. Fiery Convocation hits as long as the psyker passes his Focus Power test, and targets may Dodge as normal. The blast scatters as normal if the psyker "misses." The Fiery Convocation deals
 
@@ -879,15 +933,21 @@ Air Caste Sky Captains are adept in both air vehicles and voidships, having lite
 
 #### PUSH THE LIMIT
 
-(Prerequisite: Pilot or Drive (Any), Technical Knock) Once per round, the character may choose to add +10 to any Vehicle Movement Combat Action. If the test is failed, his vehicle loses 1 point of Structural Integrity per Degree of Failure.
+(Prerequisite: Pilot or Drive (Any), Technical Knock)
+
+Once per round, the character may choose to add +10 to any Vehicle Movement Combat Action. If the test is failed, his vehicle loses 1 point of Structural Integrity per Degree of Failure.
 
 #### FIGHTER ACE
 
-(Prerequisite: Pilot or Drive (Any) +10) The character no longer suffers penalties to vehicle dodges from the vehicle's size bonus.
+(Prerequisite: Pilot or Drive (Any) +10)
+
+The character no longer suffers penalties to vehicle dodges from the vehicle's size bonus.
 
 #### ACE SKY CAPTAIN
 
-(Prerequisite: Pilot or Drive (Any) +10) When the character fails a Drive or Pilot test, he may spend a fate point to reduce his Degrees of Failure on the Test by his Agility Bonus.
+(Prerequisite: Pilot or Drive (Any) +10)
+
+When the character fails a Drive or Pilot test, he may spend a fate point to reduce his Degrees of Failure on the Test by his Agility Bonus.
 
 #### EXPERIMENTAL RAILGUN SHOT
 
@@ -895,7 +955,9 @@ Rather than firing a T’au Macrocannon in a standard salvo, the character may o
 
 #### TANK HUNTER
 
-(Prerequisite: BS 40) When making a ranged attack against a vehicle, the character adds his Ballistic Skill Bonus to the Penetration Value of his weapon.
+(Prerequisite: BS 40)
+
+When making a ranged attack against a vehicle, the character adds his Ballistic Skill Bonus to the Penetration Value of his weapon.
 
 #### GRAVITY WAVE PROJECTION
 
@@ -907,7 +969,9 @@ When piloting a starship, the character may choose to perform a Maneuver Action 
 
 #### VOIDSHIP HUNTER
 
-(Prerequisite: Void Tactician, Tank Hunter) The character grants voidship macrobatteries he fires the Penetrator Rounds (X) Quality, where X is equal to his Perception bonus. If the weapon already possesses the Penetrator Rounds quality, use the higher of the two.
+(Prerequisite: Void Tactician, Tank Hunter)
+
+The character grants voidship macrobatteries he fires the Penetrator Rounds (X) Quality, where X is equal to his Perception bonus. If the weapon already possesses the Penetrator Rounds quality, use the higher of the two.
 
 <!-- page 40 -->
 
@@ -929,7 +993,9 @@ As a Full Action, the character makes a Challenging (+0) Intimidate or Difficult
 
 #### PERSUASIVE CHARM
 
-Prerequisites: Fel 35, Charm Once per mission, before making an Acquisition Test of Scale (Minor) or easier, the character can make a Diffiult (–10) Charm Test in an attempt to convince the business partner to assist the Explorers. If he succeeds, the Explorer gains a +5 bonus on the Acquisition Test for every Degree of Success this character scores on the Charm Test, to a maximum of +30.
+Prerequisites: Fel 35, Charm
+
+Once per mission, before making an Acquisition Test of Scale (Minor) or easier, the character can make a Diffiult (–10) Charm Test in an attempt to convince the business partner to assist the Explorers. If he succeeds, the Explorer gains a +5 bonus on the Acquisition Test for every Degree of Success this character scores on the Charm Test, to a maximum of +30.
 
 #### MORALE REASSESSMENT PROGRAM
 
@@ -937,7 +1003,9 @@ The character may make a Challenging (+0) Charm test, restoring 3 Morale, +3 Mor
 
 #### MASS MARKET NEGOTIATIONS
 
-Prerequisites: Fel 40, Persuasive Charm Once per mission, before making an Acquisition Test of scale (Significant) or harder, the character can make a Hard (–20) Charm Test in an attempt to convince the business partner to assist the Explorers.
+Prerequisites: Fel 40, Persuasive Charm
+
+Once per mission, before making an Acquisition Test of scale (Significant) or harder, the character can make a Hard (–20) Charm Test in an attempt to convince the business partner to assist the Explorers.
 
 <!-- page 41 -->
 
@@ -945,9 +1013,15 @@ If he succeeds, the Explorer gains a +10 bonus on the Acquisition Test for every
 
 #### WAR ECONOMY
 
-Prerequisite: Mass Market Negotiations Once per mission, before making an Acquisition Test for units and formations used in Large-Scale Warfare, (see Battlefleet Koronus, Waging War), the character can make a Very Hard (–30) Charm Test in an attempt to convince the business partner to assist the Explorers. If he succeeds, the Explorer gains a bonus of 5x the character's Fellowship Bonus on the Acquisition Test.
+Prerequisite: Mass Market Negotiations
 
-WOULD YOU KINDLY... Prerequisite: The Right Word As a Full action, the character makes a Hard (-20) Charm test, opposed by the target's Willpower. The target must be in visual and audible range, and not hidden away in a vehicle or within a structure. If the character succeeds, the target views the character as a trusted ally for a number of rounds equal to the character's Fellowship bonus. The target will perform actions that benefit the character, including attacking former allies in combat. The target will not obey extreme requests, such as self harm. Once the effect wears off, the target may not come under the effect again for a number of days equal to 10 minus the character's Fellowship bonus. Only one target may be "puppeted" by the Water Caste at a time.
+Once per mission, before making an Acquisition Test for units and formations used in Large-Scale Warfare, (see Battlefleet Koronus, Waging War), the character can make a Very Hard (–30) Charm Test in an attempt to convince the business partner to assist the Explorers. If he succeeds, the Explorer gains a bonus of 5x the character's Fellowship Bonus on the Acquisition Test.
+
+WOULD YOU KINDLY...
+
+Prerequisite: The Right Word
+
+As a Full action, the character makes a Hard (-20) Charm test, opposed by the target's Willpower. The target must be in visual and audible range, and not hidden away in a vehicle or within a structure. If the character succeeds, the target views the character as a trusted ally for a number of rounds equal to the character's Fellowship bonus. The target will perform actions that benefit the character, including attacking former allies in combat. The target will not obey extreme requests, such as self harm. Once the effect wears off, the target may not come under the effect again for a number of days equal to 10 minus the character's Fellowship bonus. Only one target may be "puppeted" by the Water Caste at a time.
 
 #### A NEW KIND OF BUSINESS
 
@@ -1323,13 +1397,21 @@ Action: Free Action Opposed: No Range: 1 meter x PR Sustained: Yes The Shadowsee
 
 #### Dance of Shadows
 
-Value: 100 xp Prerequisites: None Focus Power Time: Half Action Focus Power Test: Willpower (+0) Range: 10m x Psy Rating Sustained: Yes
+Value: 100 xp
+
+Prerequisites: None
+
+Focus Power Time: Half Action Focus Power Test: Willpower (+0) Range: 10m x Psy Rating Sustained: Yes
 
 The Psyker makes a Focus Power test. If she succeeds, the Psyker targets an ally within range. All Ballistic Skill and Awareness tests against the targeted ally suffer a -30 penalty. A Challenging (+0) Psyniscience test will alert enemies to the presence of the psychically clouded ally.
 
 #### Peal of Discord
 
-Value: 300 xp Prerequisites: None Focus Power Time: Full Action Focus Power Test: Willpower (+0) Range: 3m x Psy Rating Sustained: No
+Value: 300 xp
+
+Prerequisites: None
+
+Focus Power Time: Full Action Focus Power Test: Willpower (+0) Range: 3m x Psy Rating Sustained: No
 
 The Psyker makes a Focus Power test. If she succeeds, all enemies in range of the power suffer a number of hits equal to the Psyker’s effective psy rating, dealing 1d10+5 energy damage with a Pen of 0 to the Body location. The attack may be dodged, but it is treated as a Blast, originating from the Psyker.
 
@@ -1337,19 +1419,31 @@ The Psyker makes a Focus Power test. If she succeeds, all enemies in range of th
 
 #### Shards of Light
 
-Value: 300 xp Prerequisites: None Focus Power Time: Full Action Focus Power Test: Willpower (+0) Range: 10m x Psy Rating Sustained: No
+Value: 300 xp
+
+Prerequisites: None
+
+Focus Power Time: Full Action Focus Power Test: Willpower (+0) Range: 10m x Psy Rating Sustained: No
 
 The Psyker makes a Focus Power test. If she succeeds, the psyker produces one psychic bolt, plus two additional bolts per degree of success, which she may distribute amongst any number of targets within Psy Rating meters of her original target. The number of bolts cannot exceed double the psyker's effective psy rating. Shards of Light hits as long as the psyker passes his Focus Power test, and targets may Dodge as normal. Each bolt does 1d10+3 energy damage, with a Pen of 0. Enemies struck by at least one bolt must take a Challenging (+0) Toughness test or suffer Blindness until the start of the Shadowseer’s next round.
 
 #### Fog of Dreams
 
-Value: 300 xp Prerequisites: None Focus Power Time: Full Action Focus Power Test: Willpower (-10) Range: 10m x Psy Rating Sustained: Yes
+Value: 300 xp
+
+Prerequisites: None
+
+Focus Power Time: Full Action Focus Power Test: Willpower (-10) Range: 10m x Psy Rating Sustained: Yes
 
 The Psyker makes a Focus Power test. If she succeeds, the Psyker targets an enemy within range. The enemy’s Weapon Skill and Ballistic Skill are reduced to 10 for as long as the power is sustained, and they may not benefit from bonuses to Weapon Skill or Ballistic Skill tests.
 
 #### Laugh of Sorrows
 
-Value: 400 xp Prerequisites: None Focus Power Time: Full Action Focus Power Test: Willpower (-20) Range: 10m x Psy Rating Sustained: No
+Value: 400 xp
+
+Prerequisites: None
+
+Focus Power Time: Full Action Focus Power Test: Willpower (-20) Range: 10m x Psy Rating Sustained: No
 
 The Psyker makes a Focus Power test. If she succeeds, the Psyker targets an enemy, and makes two opposed Willpower tests. For every degree the enemy loses by in either test, they take 1d5 wounds,
 
@@ -1357,7 +1451,11 @@ ignoring armor and toughness. If the Psyker instead loses in either test, the Ps
 
 #### Mirror of Minds
 
-Value: 500 xp Prerequisites: None Focus Power Time: Full Action Focus Power Test: Willpower (-30) Range: 10m x Psy Rating Sustained: No
+Value: 500 xp
+
+Prerequisites: None
+
+Focus Power Time: Full Action Focus Power Test: Willpower (-30) Range: 10m x Psy Rating Sustained: No
 
 The Psyker makes a Focus Power test. If she succeeds, the Psyker targets an enemy, and makes an Opposed Willpower test. If the Psyker succeeds, the enemy immediately takes wounds equal to the power’s effective Psy Rating, ignoring armor and toughness, and must make another opposed Willpower Test. This pattern continues until the enemy is dead, or the Psyker loses the opposed Willpower test.
 
@@ -1435,7 +1533,9 @@ Advance Cost Type Prerequisites Chem Use 200 Skill Chem Use +10 200 Skill Chem U
 
 #### NEW TALENTS
 
-ARTISAN OF LHILITU Prerequisite: Disciple of Shiamesh
+ARTISAN OF LHILITU
+
+Prerequisite: Disciple of Shiamesh
 
 A Lhamaean can kill with a single poisoned caress, resulting in a painful yet artistic death. The Lhamaean inflicts a penalty on Toughness tests from the Toxic quality equal to 5x the Lhamaean’s Intelligence Bonus. In addition, if the Lhamaean rolls a 10 on any d10 of damage from the Toxic quality, then the enemy must make a Challenging (+0) Toughness test or be slain instantly.
 
@@ -2847,35 +2947,53 @@ stand to reason that your GM and you should discuss what type of Knight the char
 
 #### KNIGHT APPARENT (TRAIT)
 
-Prerequisite: None. The character has begun his journey towards becoming a full-fledged Knight. A lack of experience means the Character is not as effective at wielding his knight, but this is merely a learning phase. The character suffers from -10 to his WS and BS while piloting a Knight, and subtracts 15 from the Protection Rating of his Ion Shield, or Gauntlet Field (Directed component only).
+Prerequisite: None.
+
+The character has begun his journey towards becoming a full-fledged Knight. A lack of experience means the Character is not as effective at wielding his knight, but this is merely a learning phase. The character suffers from -10 to his WS and BS while piloting a Knight, and subtracts 15 from the Protection Rating of his Ion Shield, or Gauntlet Field (Directed component only).
 
 #### KNIGHT QUESTORIS (TRAIT)
 
-Prerequisite: Knight Apparent trait, one victory while piloting Knight Armor. The character has become the fabled “Knight in Shining Armor,” and his presence on the battlefield prompts awe and respect. The character no longer suffers a penalty to his WS and BS while piloting a Knight, and his Ion Shield or Gauntlet Field (Directed component only) is resolved at the normal PR50.
+Prerequisite: Knight Apparent trait, one victory while piloting Knight Armor.
+
+The character has become the fabled “Knight in Shining Armor,” and his presence on the battlefield prompts awe and respect. The character no longer suffers a penalty to his WS and BS while piloting a Knight, and his Ion Shield or Gauntlet Field (Directed component only) is resolved at the normal PR50.
 
 In addition, by paying additional XP when taking this talent, the character selects a Household Rank to enter into – these may grant further bonuses, detailed later. Choose wisely, as once a rank is chosen it may not be switched or replaced!
 
 #### KNIGHT SENESCHAL (TRAIT)
 
-Prerequisite: Knight-Questoris Trait, GM-determined number of victories while piloting Knight Armor. The character is a grizzled veteran of Knightly combat. No enemy can faze him, and no foe can stand up to him. His mastery of combat and manipulation of the Knight Ion Field are unparalleled. The character gains a +10 bonus to his WS and BS while piloting a Knight, and adds 15 to the Protection Rating of his Ion Shield, or Gauntlet Field (Both directed and close-combat components).
+Prerequisite: Knight-Questoris Trait, GM-determined number of victories while piloting Knight Armor.
+
+The character is a grizzled veteran of Knightly combat. No enemy can faze him, and no foe can stand up to him. His mastery of combat and manipulation of the Knight Ion Field are unparalleled. The character gains a +10 bonus to his WS and BS while piloting a Knight, and adds 15 to the Protection Rating of his Ion Shield, or Gauntlet Field (Both directed and close-combat components).
 
 #### MASTER OF THE HUNT (TALENT)
 
-Prerequisite: Knight Questoris The character is first into any fray he enters. When executing a Full Move or Charge action, the character may move an additional amount equal to half his Knight’s Tactical Movement speed (rounded up).
+Prerequisite: Knight Questoris
 
-MASTER OF THE JOUST (TALENT) Prerequisite: Knight Questoris The character is a master of landing precise blows. When executing a Charge action, the character may reroll the attack if it misses.
+The character is first into any fray he enters. When executing a Full Move or Charge action, the character may move an additional amount equal to half his Knight’s Tactical Movement speed (rounded up).
+
+MASTER OF THE JOUST (TALENT)
+
+Prerequisite: Knight Questoris
+
+The character is a master of landing precise blows. When executing a Charge action, the character may reroll the attack if it misses.
 
 #### HELL RIDER (TALENT)
 
-Prerequisite: Knight Questoris Renowned for his prowess on a score of battlefields, the Knight lives for battle. During the first round of combat, the character may move an additional amount equal to his Knight’s Tactical Movement speed, and his weapons gain the Tearing quality if it did not already possess it.
+Prerequisite: Knight Questoris
+
+Renowned for his prowess on a score of battlefields, the Knight lives for battle. During the first round of combat, the character may move an additional amount equal to his Knight’s Tactical Movement speed, and his weapons gain the Tearing quality if it did not already possess it.
 
 #### FAVORED OF MARS (TALENT)
 
-Prerequisite: Knight Questoris So experienced is the character that the Magi of Mars entrust him with the finest artifice. The character selects a single weapon on his Knight – this weapon gains +2 damage, and +10 to Ballistic Skill or Weapon Skill tests to fire it. The weapon is considered Master- Crafted Quality.
+Prerequisite: Knight Questoris
+
+So experienced is the character that the Magi of Mars entrust him with the finest artifice. The character selects a single weapon on his Knight – this weapon gains +2 damage, and +10 to Ballistic Skill or Weapon Skill tests to fire it. The weapon is considered Master- Crafted Quality.
 
 #### INDOMITABLE (TALENT)
 
-Prerequisite: Knight Seneschal. The character will not die when there is duty to be done. At the end of the character’s turn, roll a 1d10. On a 7+, the character’s Knight recovers a number of lost structural integrity equal to the character’s unmodified Intelligence bonus.
+Prerequisite: Knight Seneschal.
+
+The character will not die when there is duty to be done. At the end of the character’s turn, roll a 1d10. On a 7+, the character’s Knight recovers a number of lost structural integrity equal to the character’s unmodified Intelligence bonus.
 
 <!-- page 106 -->
 
@@ -2915,7 +3033,9 @@ Freeblade Knights are one of those exceptions to the rule – Knights who travel
 
 #### FREEBLADE KNIGHT (TALENT)
 
-Prerequisite: Freeblade Knight The character is alone in the galaxy, and must be resourceful to keep his Knight repaired and armed. The character gains a +20 to his Acquisition tests to obtain Knight-class weapons and equipment. This bonus does NOT apply to Acquisition Tests for new Knight Chassis.
+Prerequisite: Freeblade Knight
+
+The character is alone in the galaxy, and must be resourceful to keep his Knight repaired and armed. The character gains a +20 to his Acquisition tests to obtain Knight-class weapons and equipment. This bonus does NOT apply to Acquisition Tests for new Knight Chassis.
 
 CUSTOMIZING KNIGHTS
 

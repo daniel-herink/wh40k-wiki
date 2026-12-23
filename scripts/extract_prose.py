@@ -272,6 +272,7 @@ def extract_page(page, zones: list[dict] | None = None, join: str = "") -> tuple
         if b.get("type") != 0:
             continue
         lines, line_sizes, line_leads, line_fonts, line_max, sizes, bold = [], [], [], [], [], [], 0
+        line_ends = []          # (right edge, width of the first word)
         # Group surviving glyphs by baseline. Ghost-layered PDFs (Rites of Battle) make MuPDF emit dozens of
         # tiny "lines" on one baseline ('Dem', 'em', 'emea'...); rendering each separately gives "D em ea no ur".
         rows: dict[float, list[dict]] = {}
@@ -317,10 +318,18 @@ def extract_page(page, zones: list[dict] | None = None, join: str = "") -> tuple
                 line_leads.append(leading_run(kept))
                 line_fonts.append(sorted({g["font"] for g in kept if g["c"].strip()}))
                 line_max.append(max((g["size"] for g in kept if g["c"].strip()), default=0.0))
+                ink = [g for g in kept if g["c"].strip()]
+                word = []
+                for g in kept[kept.index(ink[0]):] if ink else []:
+                    if not g["c"].strip():
+                        break
+                    word.append(g)
+                line_ends.append((max(g["bbox"][2] for g in ink), word[-1]["bbox"][2] - word[0]["bbox"][0])
+                                 if ink else (0.0, 0.0))
         if lines:
             sizes.sort()
             blocks.append({"bbox": b["bbox"], "lines": lines, "line_sizes": line_sizes, "line_leads": line_leads,
-                           "line_fonts": line_fonts, "line_max": line_max,
+                           "line_fonts": line_fonts, "line_max": line_max, "line_ends": line_ends,
                            "size": sizes[len(sizes) // 2], "bold": bold > len(sizes) / 2})
     # one placeholder per structured table, positioned where the table sits so reading_order() places it
     for i, z in enumerate(zones):
@@ -482,6 +491,31 @@ def is_junk(text: str) -> bool:
     return not vis or bad / len(vis) > 0.3
 
 
+# rule labels of talents, each on its own line above the rules text
+LABEL_RE = re.compile(r"\W?(Tier|Prerequisites?|Pre-?[Rr]equisites?|Requirements?|Talent Groups?|Specialisations?|Aptitudes?|"
+                      r"Replaces|Alignment|Career)\s*:")
+
+
+def label_breaks(lines: list[str], ends: list[tuple[float, float]], right: float) -> set[int]:
+    """Indexes of lines that start a new paragraph after a talent's label lines ("Prerequisites: Agility 40"). A label
+    goes on over the next line only if that line's first word would not have fitted on this one."""
+    out, inside = set(), False
+    for i, ln in enumerate(lines):
+        if LABEL_RE.match(ln):
+            if i:
+                out.add(i)
+            inside = True
+        elif inside:
+            end, word = ends[i - 1][0], ends[i][1]
+            prev = lines[i - 1].rstrip()
+            wraps = end + word + 2 > right and (prev[-1:] in ",(" or not re.match(r"(The|This|A|An|When|Whenever|While|If|You|Your|"
+                                                r"Once|After|Through|Many|Some|In|By|With|From|To|Years|All|There|Those)\b", ln))
+            if not (wraps or prev.endswith(",") or re.search(r"\b(and|or|of|the|in|any)$", prev)):
+                out.add(i)
+                inside = False
+    return out
+
+
 def render_block(b: dict, body_size: float, book_body_font: str | None = None,
                  page_tables: list[dict] | None = None) -> str:
     """Split leading heading-sized lines (run-in headings like 'BREAKING A HORDE When...') from body text."""
@@ -514,7 +548,9 @@ def render_block(b: dict, body_size: float, book_body_font: str | None = None,
         for f in fs:
             tally[f] = tally.get(f, 0) + 1
     body_font = max(tally, key=tally.get) if tally else None
-    # paragraphs: break before every line that opens with a run-in heading
+    ends = b.get("line_ends", [])[n_head:]
+    breaks = label_breaks(lines, ends, b["bbox"][2]) if len(ends) == len(lines) else set()
+    # paragraphs: break before every line that opens with a run-in heading, and around talent labels
     paras, cur, cur_head = [], [], None
     for i, ln in enumerate(lines):
         prev = lines[i - 1] if i else None
@@ -544,6 +580,9 @@ def render_block(b: dict, body_size: float, book_body_font: str | None = None,
                 paras.append((cur_head, cur))
             cur_head, cur = h, [ln[len(h):].lstrip()] if ln[len(h):].strip() else []
         else:
+            if i in breaks and (cur or cur_head):
+                paras.append((cur_head, cur))
+                cur_head, cur = None, []
             cur.append(ln)
     paras.append((cur_head, cur))
     for j, (h, ls) in enumerate(paras):
@@ -817,7 +856,7 @@ def extract_book(job: dict) -> dict:
             for b in ordered:       # a drop cap alone on its line leaves an empty line behind
                 if b.get("lines") and any(not ln for ln in b["lines"]):
                     keep = [j for j, ln in enumerate(b["lines"]) if ln]
-                    for key in ("lines", "line_sizes", "line_leads", "line_fonts", "line_max"):
+                    for key in ("lines", "line_sizes", "line_leads", "line_fonts", "line_max", "line_ends"):
                         if key in b:
                             b[key] = [b[key][j] for j in keep]
             ordered = [b for b in ordered if "table" in b or b.get("lines")]

@@ -1037,11 +1037,27 @@ The following talents are available only to an Astropath character, and are purc
 
 #### Bound to the Highest Power
 
-The Astropath’s connection to the Emperor protects him from the dangers of the Warp and the predations of its unholy denizens. Imbued with only a minuscule fraction of the Emperor’s power, it is enough to safeguard the Astropath’s soul and protect his allies. Tier: 3 Prerequisites: Warp Lock Aptitudes: Willpower, Defence Effect: The Astropath may spend a Fate Point to ignore a result on Table 6–2: Psychic Phenomena (see page 196 of the Dark Heresy Core Rulebook) he has rolled (including a result of Perils of the Warp), completely negating its effects. Doing so requires him to distance himself from the Warp, and he cannot use the Focus Power action or sustain psychic powers until the start of his next turn.
+The Astropath’s connection to the Emperor protects him from the dangers of the Warp and the predations of its unholy denizens. Imbued with only a minuscule fraction of the Emperor’s power, it is enough to safeguard the Astropath’s soul and protect his allies.
+
+Tier: 3
+
+Prerequisites: Warp Lock
+
+Aptitudes: Willpower, Defence
+
+Effect: The Astropath may spend a Fate Point to ignore a result on Table 6–2: Psychic Phenomena (see page 196 of the Dark Heresy Core Rulebook) he has rolled (including a result of Perils of the Warp), completely negating its effects. Doing so requires him to distance himself from the Warp, and he cannot use the Focus Power action or sustain psychic powers until the start of his next turn.
 
 #### Supreme Telepath
 
-The Astropath is a potent psyker and master of mental powers. When turning his psychic gift to the art of telepathy, the Astropath can push his powers beyond their limits, saved from danger by his bond with the Emperor. Tier: 3 Prerequisites: Fellowship 40, Willpower 50 Aptitudes: Fellowship Effect: Before making a Focus Power test to manifest a power from the Telepathy discipline or the Astropath elite advance, the Astropath may spend a Fate point to increase his psy rating by an amount equal to half his Willpower bonus (rounded down) for that test.
+The Astropath is a potent psyker and master of mental powers. When turning his psychic gift to the art of telepathy, the Astropath can push his powers beyond their limits, saved from danger by his bond with the Emperor.
+
+Tier: 3
+
+Prerequisites: Fellowship 40, Willpower 50
+
+Aptitudes: Fellowship
+
+Effect: Before making a Focus Power test to manifest a power from the Telepathy discipline or the Astropath elite advance, the Astropath may spend a Fate point to increase his psy rating by an amount equal to half his Willpower bonus (rounded down) for that test.
 
 ### Astropath Special Rules
 
@@ -1071,7 +1087,15 @@ discipline powers as a prerequisite.
 
 #### Second Sight
 
-With practice and focus, the Astropath has honed his psychic senses and extended his unnatural sight. Even bereft of eyes, the Astropath sees more than a normal man. Tier: 2 Prerequisites: Perception 35 Aptitudes: Perception, Willpower Effect: The value of the Astropath’s Unnatural Senses trait increases to twice his Willpower characteristic.
+With practice and focus, the Astropath has honed his psychic senses and extended his unnatural sight. Even bereft of eyes, the Astropath sees more than a normal man.
+
+Tier: 2
+
+Prerequisites: Perception 35
+
+Aptitudes: Perception, Willpower
+
+Effect: The value of the Astropath’s Unnatural Senses trait increases to twice his Willpower characteristic.
 
 #### Soul Ward
 
@@ -1079,11 +1103,25 @@ Soul-bound to the Emperor, the Astropath’s mind and body are shielded against 
 
 <!-- page 38 -->
 
-Tier: 3 Prerequisites: Strong Minded, Willpower 50 Aptitudes: Defence, Willpower Effect: The Astropath may re-roll Willpower tests he must make due to results on Table 6–2: Psychic Phenomena or Table 6–3: Perils of the Warp (see pages 196 and 197 of the Dark Heresy Core Rulebook), tests to avoid gaining mutations, and tests to resist daemonic possession.
+Tier: 3
+
+Prerequisites: Strong Minded, Willpower 50
+
+Aptitudes: Defence, Willpower
+
+Effect: The Astropath may re-roll Willpower tests he must make due to results on Table 6–2: Psychic Phenomena or Table 6–3: Perils of the Warp (see pages 196 and 197 of the Dark Heresy Core Rulebook), tests to avoid gaining mutations, and tests to resist daemonic possession.
 
 #### Warp Awareness
 
-The Astropath’s psychic senses are unparalleled, perceiving the ripples of the Warp as easily as a normal man sees light and dark. Tier: 2 Prerequisites: Warp Sense Aptitudes: Perception, Psyker Effect: The Astropath may use his Psyniscience skill in place of his Awareness skill for Awareness tests.
+The Astropath’s psychic senses are unparalleled, perceiving the ripples of the Warp as easily as a normal man sees light and dark.
+
+Tier: 2
+
+Prerequisites: Warp Sense
+
+Aptitudes: Perception, Psyker
+
+Effect: The Astropath may use his Psyniscience skill in place of his Awareness skill for Awareness tests.
 
 #### Astropath Psychic Powers
 
@@ -1091,13 +1129,21 @@ The following psychic powers are available only to an Astropath character, and a
 
 #### Astral Telepathy
 
-Although the true practice of astrotelepathy involves long and complex rituals unique to each Astropath, these psykers often evince the ability to communicate telepathically at a distance unseen amongst other telepaths. A practiced Astropath can communicate with even non-psykers at orbital ranges. Value: 200 xp Prerequisite: Telepathic Link, Willpower 40 Action: Full Action Focus Power: Hard (–20) Opposed Willpower test Range: 1,000 kilometres x psy rating Sustained: No Subtype: Concentration Effect: The psyker chooses a person he is aware of within range who resists the power with a Willpower test. This can be someone the psyker has met personally, or someone he is aware of by description. If the power succeeds, the psyker can transmit a brief verbal message of no more than 5 seconds x psy rating.
+Although the true practice of astrotelepathy involves long and complex rituals unique to each Astropath, these psykers often evince the ability to communicate telepathically at a distance unseen amongst other telepaths. A practiced Astropath can communicate with even non-psykers at orbital ranges. Value: 200 xp
+
+Prerequisite: Telepathic Link, Willpower 40
+
+Action: Full Action Focus Power: Hard (–20) Opposed Willpower test Range: 1,000 kilometres x psy rating Sustained: No Subtype: Concentration Effect: The psyker chooses a person he is aware of within range who resists the power with a Willpower test. This can be someone the psyker has met personally, or someone he is aware of by description. If the power succeeds, the psyker can transmit a brief verbal message of no more than 5 seconds x psy rating.
 
 If the target is aware of the psyker’s action, he may choose to fail the Willpower test, counting as having rolled a 100.
 
 #### Telepathic Bond
 
-Some Astropaths hone their abilities to better communicate with non-psykers. The ability to hold a silent telepathic conversation is invaluable for the servants of an Inquisitor. Without betraying their position or intentions, the psyker and his allies coordinate their plans and achieve their mission. Value: 200 xp Prerequisite: Telepathic Link, Fellowship 35 Action: Full Action Focus Power: Difficult (–10) Opposed Willpower test Range: 20 metres x psy rating Sustained: Free Action Subtype: Concentration
+Some Astropaths hone their abilities to better communicate with non-psykers. The ability to hold a silent telepathic conversation is invaluable for the servants of an Inquisitor. Without betraying their position or intentions, the psyker and his allies coordinate their plans and achieve their mission. Value: 200 xp
+
+Prerequisite: Telepathic Link, Fellowship 35
+
+Action: Full Action Focus Power: Difficult (–10) Opposed Willpower test Range: 20 metres x psy rating Sustained: Free Action Subtype: Concentration
 
 Effect: The psyker establishes a telepathic bond with a number of individuals up to half his psy rating, who resist the power with a Willpower test. As long as the bond is held, the psyker and targets can send and receive messages telepathically. This does not grant full awareness of all of the characters’ thoughts, but allows each character to choose what messages to send. All characters involved in the bond receive all messages.
 
@@ -1105,13 +1151,21 @@ If a target is aware of the psyker’s action, he may choose to fail the Willpow
 
 #### Mind Scan
 
-Exhibiting his full psychic potential, the Astropath strips back the layers of his target’s psyche, exposing truths even unknown to the victim. With each passing moment, more truths are revealed, until the Astropath gains unfettered access to his target’s mind. Value: 300 xp Prerequisite: Fellowship 40, Telepathic Bond, Willpower 50 Action: Full Action Focus Power: Hard (–20) Willpower test Range: 1 metre x psy rating Sustained: Full Action Subtype: Concentration Effect: The psyker chooses a target within range and line of sight who resists the power with a Willpower test. The target may attempt to resist each round the power is sustained. If the target wins, the psyker is repelled from his mind and gains no further information. The information the psyker learns corresponds to the number of rounds he successfully sustains the power:
+Exhibiting his full psychic potential, the Astropath strips back the layers of his target’s psyche, exposing truths even unknown to the victim. With each passing moment, more truths are revealed, until the Astropath gains unfettered access to his target’s mind. Value: 300 xp
+
+Prerequisite: Fellowship 40, Telepathic Bond, Willpower 50 Action: Full Action
+
+Focus Power: Hard (–20) Willpower test Range: 1 metre x psy rating Sustained: Full Action Subtype: Concentration Effect: The psyker chooses a target within range and line of sight who resists the power with a Willpower test. The target may attempt to resist each round the power is sustained. If the target wins, the psyker is repelled from his mind and gains no further information. The information the psyker learns corresponds to the number of rounds he successfully sustains the power:
 
 • First Round: The psyker learns basic information, including the target’s name, mood, and general state of health. • Second Round: The psyker accesses the target’s surface thoughts and learns his number of Insanity points and number of Corruption points. • Third Round: The psyker successfully gains access to the target’s short-term memory and learns of any mental disorders. • Fourth Round: The target’s subconscious is revealed. • Fifth Round: The target’s mind is laid bare for the psyker to plunder at will, from the target’s happiest memories to his darkest secrets.
 
 #### Thought Shield
 
-Drawing on the strength of the Emperor Himself, the Astropath summons a shield of Warp power, the better to protect his mind and soul from psychic and daemonic attack. Many Astropaths attribute such an ability to their strength of faith. Value: 300 xp Prerequisite: Strong Minded Action: Reaction Focus Power: Hard (–20) Willpower test Range: Self Sustained: No Subtype: Concentration Effect: The psyker can choose to use this power when he is the target of a rival psyker’s mind-influencing ability, a Daemon’s attempt to possess him, or any creature’s attempt to subvert his control of himself. If the power succeeds, the psyker successfully shields his mind from the influence or possession attempt, which immediately fails.
+Drawing on the strength of the Emperor Himself, the Astropath summons a shield of Warp power, the better to protect his mind and soul from psychic and daemonic attack. Many Astropaths attribute such an ability to their strength of faith. Value: 300 xp
+
+Prerequisite: Strong Minded
+
+Action: Reaction Focus Power: Hard (–20) Willpower test Range: Self Sustained: No Subtype: Concentration Effect: The psyker can choose to use this power when he is the target of a rival psyker’s mind-influencing ability, a Daemon’s attempt to possess him, or any creature’s attempt to subvert his control of himself. If the power succeeds, the psyker successfully shields his mind from the influence or possession attempt, which immediately fails.
 
 <!-- page 39 -->
 
@@ -2098,11 +2152,19 @@ The practice of Sanctic Daemonology is amongst the most difficult arts a psyker 
 
 #### Banishment
 
-Speaking words of banishment, the psyker draws on his faith and reaches out to sever the cords tying a Daemon to reality. Its hold in realspace broken, the Daemon is cast back into the depths of the Warp. Value: 300 xp Prerequisite: Psy rating 3 Action: Full Action Focus Power: Hard (–20) Willpower test Range: 10 metres x psy rating Sustained: No Subtype: Attack, Concentration Effect: The psyker selects a target in range and line of sight, which must possess the Warp Instability trait. The targeted Daemon must immediately make a Willpower test, with a –5 penalty for each degree of success on the Focus Power test. The target suffers 1 point of Energy damage per degree of failure on the test, ignoring Toughness bonus and armour. If this would deal damage equal to or in excess of the target’s remaining wounds, it is immediately cast back into the Warp.
+Speaking words of banishment, the psyker draws on his faith and reaches out to sever the cords tying a Daemon to reality. Its hold in realspace broken, the Daemon is cast back into the depths of the Warp. Value: 300 xp
+
+Prerequisite: Psy rating 3
+
+Action: Full Action Focus Power: Hard (–20) Willpower test Range: 10 metres x psy rating Sustained: No Subtype: Attack, Concentration Effect: The psyker selects a target in range and line of sight, which must possess the Warp Instability trait. The targeted Daemon must immediately make a Willpower test, with a –5 penalty for each degree of success on the Focus Power test. The target suffers 1 point of Energy damage per degree of failure on the test, ignoring Toughness bonus and armour. If this would deal damage equal to or in excess of the target’s remaining wounds, it is immediately cast back into the Warp.
 
 #### Cleansing Flame
 
-The psyker projects his purity in a great gout of holy flames. The azure fires burn hotter than any mundane flame, blazing with the righteousness of the Emperor. Heretics and Daemons cannot hope to stand against the purifying flame. Value: 300 xp Prerequisite: Psy raging 4 Action: Half Action Focus Power: Challenging (+0) Willpower test Range: 5 metres x psy rating Sustained: No Subtype: Attack, Concentration Effect: When a character is set on fire by this power, the damage he suffers from the flames counts as having the Sanctified quality.
+The psyker projects his purity in a great gout of holy flames. The azure fires burn hotter than any mundane flame, blazing with the righteousness of the Emperor. Heretics and Daemons cannot hope to stand against the purifying flame. Value: 300 xp
+
+Prerequisite: Psy raging 4
+
+Action: Half Action Focus Power: Challenging (+0) Willpower test Range: 5 metres x psy rating Sustained: No Subtype: Attack, Concentration Effect: When a character is set on fire by this power, the damage he suffers from the flames counts as having the Sanctified quality.
 
 Psychic Bolt C l e a n s i n g F l a m e
 
@@ -2162,7 +2224,11 @@ withWarpfire
 
 #### Exorcism
 
-Many psykers who follow the path of Daemonology know that the best weapons against the Daemon are faith and psychic powers; only with the energies of the Warp is it truly possible to fight the Warp. Bolstering his ritual with psychic current, the psyker prepares to exorcise a Daemon. Value: 200 xp Prerequisite: Willpower 40 Action: Full Action Focus Power: Difficult (–10) Opposed Willpower test Range: 5 metres x psy rating Sustained: Half Action Subtype: Attack, Concentration Effect: The psyker selects a single target character with the Daemonic trait, which opposes the power with a Willpower test. If the psyker wins the opposed test, the character suffers Willpower damage equal to the user’s psy rating for each degree of success on the psyker’s test.
+Many psykers who follow the path of Daemonology know that the best weapons against the Daemon are faith and psychic powers; only with the energies of the Warp is it truly possible to fight the Warp. Bolstering his ritual with psychic current, the psyker prepares to exorcise a Daemon. Value: 200 xp
+
+Prerequisite: Willpower 40
+
+Action: Full Action Focus Power: Difficult (–10) Opposed Willpower test Range: 5 metres x psy rating Sustained: Half Action Subtype: Attack, Concentration Effect: The psyker selects a single target character with the Daemonic trait, which opposes the power with a Willpower test. If the psyker wins the opposed test, the character suffers Willpower damage equal to the user’s psy rating for each degree of success on the psyker’s test.
 
 ## Sanctic Powers
 
@@ -2208,13 +2274,21 @@ Holy damage
 
 #### Hammerhand
 
-Imbuing his muscles with psychic force, the psyker brings down the wrath of the Emperor of Mankind in powerful strikes that shatter ceramite and plasteel. Value: 300 xp Prerequisite: Psy rating 3 Action: Half Action Focus Power: Difficult (–10) Willpower test Range: 5 metres x psy rating Sustained: Free Action Subtype: Concentration Effect: The psyker selects a number of allies within range equal to his psy rating (which may include the psyker). While the power persists, the affected characters gain the Unnatural Strength (X) trait where X is equal to the user’s psy rating, or increases their existing trait’s value by 4. This benefit ends if a character moves out of range.
+Imbuing his muscles with psychic force, the psyker brings down the wrath of the Emperor of Mankind in powerful strikes that shatter ceramite and plasteel. Value: 300 xp
+
+Prerequisite: Psy rating 3
+
+Action: Half Action Focus Power: Difficult (–10) Willpower test Range: 5 metres x psy rating Sustained: Free Action Subtype: Concentration Effect: The psyker selects a number of allies within range equal to his psy rating (which may include the psyker). While the power persists, the affected characters gain the Unnatural Strength (X) trait where X is equal to the user’s psy rating, or increases their existing trait’s value by 4. This benefit ends if a character moves out of range.
 
 <!-- page 57 -->
 
 #### Holocaust
 
-The psyker ignites his very soul in a devastating conflagration that washes out from him in all directions. It is said that the flames of this power burn not only flesh, but the very souls of the psyker’s enemies, destroying them utterly—and that the psyker risks consuming his own soul in the process. Value: 500 xp Prerequisite: Psy rating 5 Action: Full Action Focus Power: Hard (–20) Willpower test Range: Self Sustained: Full Action Subtype: Attack, Concentration Effect: Each round the psyker sustains Holocaust, he emits a psychic blast centred on himself. He is not affected by the blast, but each turn the psyker sustains the power he suffers 1d10+psy rating Energy damage, ignoring armour and Toughness bonus.
+The psyker ignites his very soul in a devastating conflagration that washes out from him in all directions. It is said that the flames of this power burn not only flesh, but the very souls of the psyker’s enemies, destroying them utterly—and that the psyker risks consuming his own soul in the process. Value: 500 xp
+
+Prerequisite: Psy rating 5
+
+Action: Full Action Focus Power: Hard (–20) Willpower test Range: Self Sustained: Full Action Subtype: Attack, Concentration Effect: Each round the psyker sustains Holocaust, he emits a psychic blast centred on himself. He is not affected by the blast, but each turn the psyker sustains the power he suffers 1d10+psy rating Energy damage, ignoring armour and Toughness bonus.
 
 Psychic Blast H o l o c a u s t
 
@@ -2224,19 +2298,35 @@ Special: Blast (PR), Flame, Warp Weapon
 
 #### Psychic Communion
 
-Establishing a psychic link with his allies, the psyker ensures that they act in concert, the better to deliver righteous judgement on the Emperor’s foes. Value: 100 xp Prerequisite: Perception 35 Action: Full Action Focus Power: Ordinary (+10) Willpower test Range: 10 metres x psy rating Sustained: Free Action Subtype: Concentration Effect: The psyker selects a number of allies up to psy rating within range. While the power persists, the psyker and his affected allies add +2 to their Initiative. This can change an already established Initiative order.
+Establishing a psychic link with his allies, the psyker ensures that they act in concert, the better to deliver righteous judgement on the Emperor’s foes. Value: 100 xp
+
+Prerequisite: Perception 35
+
+Action: Full Action Focus Power: Ordinary (+10) Willpower test Range: 10 metres x psy rating Sustained: Free Action Subtype: Concentration Effect: The psyker selects a number of allies up to psy rating within range. While the power persists, the psyker and his affected allies add +2 to their Initiative. This can change an already established Initiative order.
 
 #### Purge Soul
 
-Using the corruption in his target’s soul as kindling, the psyker ignites an inner fire, burning away the target’s tainted soul. Value: 200 xp Prerequisite: Willpower 35 Action: Half Action Focus Power: Difficult (–10) Opposed Willpower test Range: 10 metres x psy rating Sustained: No Subtype: Attack, Concentration Effect: The psyker chooses a target within range and line of sight, who opposes the power with a Willpower test. If the psyker wins the Opposed test, the target suffers 1 point of Energy damage per degree of success on the test, plus an amount equal to the target’s Corruption bonus, ignoring armour and Toughness bonus.
+Using the corruption in his target’s soul as kindling, the psyker ignites an inner fire, burning away the target’s tainted soul. Value: 200 xp
+
+Prerequisite: Willpower 35
+
+Action: Half Action Focus Power: Difficult (–10) Opposed Willpower test Range: 10 metres x psy rating Sustained: No Subtype: Attack, Concentration Effect: The psyker chooses a target within range and line of sight, who opposes the power with a Willpower test. If the psyker wins the Opposed test, the target suffers 1 point of Energy damage per degree of success on the test, plus an amount equal to the target’s Corruption bonus, ignoring armour and Toughness bonus.
 
 #### Sanctuary
 
-The psyker summons a barrier of holy force, pushing back the Daemon and deflecting the blows of heretics. Value: 400 xp Prerequisite: Willpower 45 Action: Full Action Focus Power: Challenging (+0) Willpower test Range: Self Sustained: Half Action Subtype: Concentration Effect: The psyker selects a number of allies up to psy rating (which may include the psyker) within 10 metres x psy rating. For the duration of the power, each affected character benefits from a force field with a protection rating of 5 x PR and no overload chance. In addition, Daemons must pass a Challenging (+0) Willpower test in order to move toward an affected character.
+The psyker summons a barrier of holy force, pushing back the Daemon and deflecting the blows of heretics. Value: 400 xp
+
+Prerequisite: Willpower 45
+
+Action: Full Action Focus Power: Challenging (+0) Willpower test Range: Self Sustained: Half Action Subtype: Concentration Effect: The psyker selects a number of allies up to psy rating (which may include the psyker) within 10 metres x psy rating. For the duration of the power, each affected character benefits from a force field with a protection rating of 5 x PR and no overload chance. In addition, Daemons must pass a Challenging (+0) Willpower test in order to move toward an affected character.
 
 #### Word of the Emperor
 
-The psyker speaks with the very voice of the Emperor, causing his enemies to cringe in pain and terror. Bolstering his denunciations and catechisms of hate with psychic resonance, the psyker ensures that heretics and Daemons must struggle past his holy words in order to lay hand or claw upon him. Value: 200 xp Prerequisite: Fellowship 30 Action: Half Action Focus Power: Difficult (–10) Willpower test Range: 10 metres x psy rating Sustained: Half Action Subtype: Concentration Effect: Whilst the power remains in effect, whenever a character within range takes an Attack action targeting the psyker, the attacker must pass a Challenging (+0) Willpower test or suffer a –5 penalty to his attack roll for each degree of failure.
+The psyker speaks with the very voice of the Emperor, causing his enemies to cringe in pain and terror. Bolstering his denunciations and catechisms of hate with psychic resonance, the psyker ensures that heretics and Daemons must struggle past his holy words in order to lay hand or claw upon him. Value: 200 xp
+
+Prerequisite: Fellowship 30
+
+Action: Half Action Focus Power: Difficult (–10) Willpower test Range: 10 metres x psy rating Sustained: Half Action Subtype: Concentration Effect: Whilst the power remains in effect, whenever a character within range takes an Attack action targeting the psyker, the attacker must pass a Challenging (+0) Willpower test or suffer a –5 penalty to his attack roll for each degree of failure.
 
 <!-- page 58 -->
 
@@ -2246,11 +2336,19 @@ Malefic Daemonology is not viewed as a psychic discipline by the Adeptus Astra T
 
 #### Cursed Earth
 
-The psyker calls forth crackling tendrils of dark energy to imbue an area of ground with the power of the Warp. This area of cursed earth helps Daemons sustain their grip in reality, weakening the veil between realspace and the Warp. Those who step on the cursed ground feel revulsion and terror, recoiling from the unnatural presence. Value: 100 xp Prerequisite: Willpower 40 Action: Full Action Focus Power: Difficult (–10) Willpower test Range: 1 metre x psy rating Sustained: Free Action Subtype: Concentration Effect: The psyker selects an area of ground with a radius in metres equal to psy rating. While the power is sustained, Daemons standing within this area increase the value of their Daemonic trait by half psy rating and receive a bonus of +5 x psy rating to Warp Instability tests. In addition, psychic powers used within the affected area add +10 to Focus Power tests and rolls on Table 6–2: Psychic Phenomena (see page 196 of the Dark Heresy Core Rulebook). Those in the presence of the Cursed Earth may experience disturbing Warp phenomena at the GM’s discretion (see Table 3–2: Warp Phenomena on page 137).
+The psyker calls forth crackling tendrils of dark energy to imbue an area of ground with the power of the Warp. This area of cursed earth helps Daemons sustain their grip in reality, weakening the veil between realspace and the Warp. Those who step on the cursed ground feel revulsion and terror, recoiling from the unnatural presence. Value: 100 xp
+
+Prerequisite: Willpower 40
+
+Action: Full Action Focus Power: Difficult (–10) Willpower test Range: 1 metre x psy rating Sustained: Free Action Subtype: Concentration Effect: The psyker selects an area of ground with a radius in metres equal to psy rating. While the power is sustained, Daemons standing within this area increase the value of their Daemonic trait by half psy rating and receive a bonus of +5 x psy rating to Warp Instability tests. In addition, psychic powers used within the affected area add +10 to Focus Power tests and rolls on Table 6–2: Psychic Phenomena (see page 196 of the Dark Heresy Core Rulebook). Those in the presence of the Cursed Earth may experience disturbing Warp phenomena at the GM’s discretion (see Table 3–2: Warp Phenomena on page 137).
 
 #### Dark Flame
 
-Drawing on his own corruption, the psyker projects a gout of dark Warp-fire. The unnatural flames burn with the fires of the psyker’s own damnation, consuming the souls of his enemies as surely as their bodies. Value: 100 xp Prerequisite: 10 Corruption points Action: Half Action Focus Power: Challenging (+0) Willpower test Range: 5 metres x psy rating Sustained: No Subtype: Attack, Concentration Effect: Any character who suffers damage from Dark Flame must succeed at an Easy (+30) Willpower test or gain 1 Corruption point for each degree of failure.
+Drawing on his own corruption, the psyker projects a gout of dark Warp-fire. The unnatural flames burn with the fires of the psyker’s own damnation, consuming the souls of his enemies as surely as their bodies. Value: 100 xp
+
+Prerequisite: 10 Corruption points
+
+Action: Half Action Focus Power: Challenging (+0) Willpower test Range: 5 metres x psy rating Sustained: No Subtype: Attack, Concentration Effect: Any character who suffers damage from Dark Flame must succeed at an Easy (+30) Willpower test or gain 1 Corruption point for each degree of failure.
 
 Psychic Bolt D a r k F l a m e
 
@@ -2262,15 +2360,25 @@ Rng 5m x PR Dmg 1d10+PR+CB (E) Pen CB
 
 The psyker opens his soul to the Warp, his eyes reflecting a dark vision of the Realm of Chaos. Those who witness this sight are seared to the very soul. Value: 200 xp
 
-Prerequisite: 15 Corruption points, Willpower 45 Action: Half Action Focus Power: Difficult (–10) Willpower test Range: 5 metres x psy rating Sustained: No Subtype: Attack, Concentration Effect: This power affects all characters within range and line of sight, friend and foe, who do not possess the Daemonic trait. Each affected character opposes the power with a Challenging (+0) Willpower test. Any character who fails suffers Energy damage equal to the user’s psy rating plus Corruption bonus, ignoring armour and Toughness bonus, and gains Insanity points and Corruption points equal to half the user’s psy rating.
+Prerequisite: 15 Corruption points, Willpower 45
+
+Action: Half Action Focus Power: Difficult (–10) Willpower test Range: 5 metres x psy rating Sustained: No Subtype: Attack, Concentration Effect: This power affects all characters within range and line of sight, friend and foe, who do not possess the Daemonic trait. Each affected character opposes the power with a Challenging (+0) Willpower test. Any character who fails suffers Energy damage equal to the user’s psy rating plus Corruption bonus, ignoring armour and Toughness bonus, and gains Insanity points and Corruption points equal to half the user’s psy rating.
 
 #### Incursion
 
-Not content with merely summoning Daemons forth into reality, the psyker bends his unnatural powers toward the cowing of these unholy entities. Channelling the stuff of the Warp from which they are made, the psyker binds Daemons to his will. Value: 100 xp Prerequisite: Willpower 45 Action: Full Action Focus Power: Difficult (–10) Willpower test Range: Self Sustained: Free Action Subtype: Concentration Effect: As long as this power remains in effect, the psyker gains a bonus to his Daemonic Mastery tests (see page 59) of +10 x psy rating.
+Not content with merely summoning Daemons forth into reality, the psyker bends his unnatural powers toward the cowing of these unholy entities. Channelling the stuff of the Warp from which they are made, the psyker binds Daemons to his will. Value: 100 xp
+
+Prerequisite: Willpower 45
+
+Action: Full Action Focus Power: Difficult (–10) Willpower test Range: Self Sustained: Free Action Subtype: Concentration Effect: As long as this power remains in effect, the psyker gains a bonus to his Daemonic Mastery tests (see page 59) of +10 x psy rating.
 
 #### Possession
 
-For most psykers, the possibility of a Daemon of the Warp possessing their body is their greatest fear, a fear that they must contend with each time they use their unnatural powers. For some, however, it is merely another path to power. Confident in his own strength of will, the psyker allows a minor Warp beast to temporarily enter his flesh, imbuing him with unholy resilience and strength. Value: 200 xp Prerequisite: 20 Corruption points Action: Full Action Focus Power: Difficult (–10) Willpower test Range: Self Sustained: Free Action Subtype: Concentration Effect: While the power is sustained, the psyker gains the Daemonic (X) and Unnatural Strength (X) traits, where X equals half his psy rating, as well as the Deadly Natural Weapons trait. In addition, the psyker must succeed at a Challenging (+0) Willpower test each round the power is sustained or enter a Frenzied state per the Frenzy talent (see page 127 of the Dark Heresy Core Rulebook). While Frenzied, the psyker must continue to sustain the power (in a special exception to the prohibition on using psychic powers while Frenzied). Psychic Phenomena: A result of Psychic Phenomena when using this power means that a more powerful Daemon, as chosen by the GM, has taken the psyker’s invitation. The psyker must succeed in an Opposed Willpower test against the Daemon or become possessed (see page 69).
+For most psykers, the possibility of a Daemon of the Warp possessing their body is their greatest fear, a fear that they must contend with each time they use their unnatural powers. For some, however, it is merely another path to power. Confident in his own strength of will, the psyker allows a minor Warp beast to temporarily enter his flesh, imbuing him with unholy resilience and strength. Value: 200 xp
+
+Prerequisite: 20 Corruption points
+
+Action: Full Action Focus Power: Difficult (–10) Willpower test Range: Self Sustained: Free Action Subtype: Concentration Effect: While the power is sustained, the psyker gains the Daemonic (X) and Unnatural Strength (X) traits, where X equals half his psy rating, as well as the Deadly Natural Weapons trait. In addition, the psyker must succeed at a Challenging (+0) Willpower test each round the power is sustained or enter a Frenzied state per the Frenzy talent (see page 127 of the Dark Heresy Core Rulebook). While Frenzied, the psyker must continue to sustain the power (in a special exception to the prohibition on using psychic powers while Frenzied). Psychic Phenomena: A result of Psychic Phenomena when using this power means that a more powerful Daemon, as chosen by the GM, has taken the psyker’s invitation. The psyker must succeed in an Opposed Willpower test against the Daemon or become possessed (see page 69).
 
 <!-- page 59 -->
 
@@ -2304,7 +2412,11 @@ after wounding foes
 
 #### Sacrifice
 
-The psyker uses the flesh and blood of a willing or unwilling victim to fuel his dark powers. Whether ending a life or merely opening a vein, the sacrifice calls out to the Warp, drawing the attentions of Daemons and bolstering the psyker’s malevolent abilities. Value: 100 xp Prerequisite: Willpower 45 Action: Half Action Focus Power: Ordinary (+10) Willpower test Range: Self Sustained: No Subtype: Concentration Effect: This power can only be used if the psyker has inflicted damage on a target (possibly himself) since the beginning of the previous round. If the Focus Power test succeeds, the psyker gains a +5 bonus to his next Focus Power test for each point of damage inflicted (after reductions for armour and Toughness bonus) with the preceding attack. This bonus must be used within 1 hour.
+The psyker uses the flesh and blood of a willing or unwilling victim to fuel his dark powers. Whether ending a life or merely opening a vein, the sacrifice calls out to the Warp, drawing the attentions of Daemons and bolstering the psyker’s malevolent abilities. Value: 100 xp
+
+Prerequisite: Willpower 45
+
+Action: Half Action Focus Power: Ordinary (+10) Willpower test Range: Self Sustained: No Subtype: Concentration Effect: This power can only be used if the psyker has inflicted damage on a target (possibly himself) since the beginning of the previous round. If the Focus Power test succeeds, the psyker gains a +5 bonus to his next Focus Power test for each point of damage inflicted (after reductions for armour and Toughness bonus) with the preceding attack. This bonus must be used within 1 hour.
 
 #### Summoning
 
@@ -2346,7 +2458,11 @@ powers
 
 #### Summoning
 
-Drawing on his Warp-born powers, the psyker weakens the veil twixt reality and the Immaterium, paving the way to summon forth its unholy denizens. Value: 50 xp Prerequisite: Willpower 35 Action: Full Action Focus Power: Challenging (+0) Willpower test Range: Self Sustained: Free Action Subtype: Concentration Effect: As long as this power is sustained, the psyker gains a bonus of +10 x psy rating to Forbidden Lore (Daemonology) tests made to summon Daemons.
+Drawing on his Warp-born powers, the psyker weakens the veil twixt reality and the Immaterium, paving the way to summon forth its unholy denizens. Value: 50 xp
+
+Prerequisite: Willpower 35
+
+Action: Full Action Focus Power: Challenging (+0) Willpower test Range: Self Sustained: Free Action Subtype: Concentration Effect: As long as this power is sustained, the psyker gains a bonus of +10 x psy rating to Forbidden Lore (Daemonology) tests made to summon Daemons.
 
 <!-- page 60 -->
 
@@ -2404,25 +2520,63 @@ The following presents each new talent, including its effects, prerequisites, an
 
 #### Bodyguard
 
-The Acolyte has trained to protect his allies or superiors, prepared to even throw himself in the way of a bolt shell or whirring chain blade if necessary. Tier: 1 Prerequisites: Agility 35 Aptitudes: Agility, Defence Effect: After an enemy makes a successful attack against an ally, the character may use a Reaction to move up to his Half Move distance in order to interpose himself between the attacker and target. The attack is then resolved against the character instead of the original target. In the case of a melee attack, the character may also attempt to Parry the attack as part of his Reaction.
+The Acolyte has trained to protect his allies or superiors, prepared to even throw himself in the way of a bolt shell or whirring chain blade if necessary.
+
+Tier: 1
+
+Prerequisites: Agility 35
+
+Aptitudes: Agility, Defence
+
+Effect: After an enemy makes a successful attack against an ally, the character may use a Reaction to move up to his Half Move distance in order to interpose himself between the attacker and target. The attack is then resolved against the character instead of the original target. In the case of a melee attack, the character may also attempt to Parry the attack as part of his Reaction.
 
 #### Bulwark of Faith
 
-The Acolyte’s faith is both a shield and a weapon. So filled with righteous fervour is he that Daemons recoil from the blinding light of his faith, their unholy forms sundered. Tier: 2 Prerequisites: Willpower 45, Iron Faith Aptitudes: Defence, Willpower Effect: When the character passes a Fear test caused by a Daemon, the Daemon suffers 1 Energy damage ignoring armour and Toughness bonus for each degree of success on the Fear test.
+The Acolyte’s faith is both a shield and a weapon. So filled with righteous fervour is he that Daemons recoil from the blinding light of his faith, their unholy forms sundered.
+
+Tier: 2
+
+Prerequisites: Willpower 45, Iron Faith
+
+Aptitudes: Defence, Willpower
+
+Effect: When the character passes a Fear test caused by a Daemon, the Daemon suffers 1 Energy damage ignoring armour and Toughness bonus for each degree of success on the Fear test.
 
 #### Daemonhunter
 
 Through years of experience and countless encounters that would blast the sanity and soul of a lesser man, the Acolyte has honed his abilities to uncover and destroy the Daemon wherever it may be found. He knows and recognises the spoor of the Daemon, and his righteous anger ensures that his blows land squarely on the unholy adversary.
 
-Tier: 2 Prerequisites: Forbidden Lore (Daemonology), Willpower 40 Aptitudes: Offence, Willpower Effect: The Acolyte may re-roll failed Awareness and Psyniscience tests to detect the presence of Daemons. In addition, his attacks against Daemons gain the Proven (3) quality.
+Tier: 2
+
+Prerequisites: Forbidden Lore (Daemonology), Willpower 40
+
+Aptitudes: Offence, Willpower
+
+Effect: The Acolyte may re-roll failed Awareness and Psyniscience tests to detect the presence of Daemons. In addition, his attacks against Daemons gain the Proven (3) quality.
 
 #### Daemonic Disruption
 
-The Untouchable’s very presence is anathema to Daemons, and only the strongest can threaten him. Creatures of the Warp that lay claw upon the Untouchable must struggle to maintain their hold in reality, lest mere contact hurl them back into the Immaterium. Tier: 3 Prerequisites: Bane of the Daemon, Willpower 50, Untouchable elite advance Aptitudes: Willpower Effect: Whenever a creature with the Warp Instability trait makes a successful attack test against this character, it must immediately test for Warp Instability after resolving the attack.
+The Untouchable’s very presence is anathema to Daemons, and only the strongest can threaten him. Creatures of the Warp that lay claw upon the Untouchable must struggle to maintain their hold in reality, lest mere contact hurl them back into the Immaterium.
+
+Tier: 3
+
+Prerequisites: Bane of the Daemon, Willpower 50, Untouchable elite advance
+
+Aptitudes: Willpower
+
+Effect: Whenever a creature with the Warp Instability trait makes a successful attack test against this character, it must immediately test for Warp Instability after resolving the attack.
 
 #### Daemonologist
 
-The Acolyte is practiced in the dark arts, and knowledgeable in the strengths and vulnerabilities of Warp creatures. He is especially skilled at banishing Daemons—or harnessing them—through the use of his psychic abilities. Tier: 2 Prerequisites: Psy rating 3, Willpower 45, Forbidden Lore (Daemonology) Aptitudes: Psyker, Willpower Effect: When the character takes the Focus Power action and the target of the psychic power is a Daemon, he gains a +10 bonus to
+The Acolyte is practiced in the dark arts, and knowledgeable in the strengths and vulnerabilities of Warp creatures. He is especially skilled at banishing Daemons—or harnessing them—through the use of his psychic abilities.
+
+Tier: 2
+
+Prerequisites: Psy rating 3, Willpower 45, Forbidden Lore (Daemonology)
+
+Aptitudes: Psyker, Willpower
+
+Effect: When the character takes the Focus Power action and the target of the psychic power is a Daemon, he gains a +10 bonus to
 
 the Focus Power test. At the GM’s discretion, this
 
@@ -2434,7 +2588,11 @@ Whether through devotion to the Emperor, sheer willpower, single-minded dedicati
 
 no mutations to mark him as accursed, the Acolyte
 
-can continue his radical work without detection. Tier: 3 Prerequisites: Hardened Soul, 20 Corruption points
+can continue his radical work without detection.
+
+Tier: 3
+
+Prerequisites: Hardened Soul, 20 Corruption points
 
 Aptitudes: Toughness, Willpower
 
@@ -2448,23 +2606,57 @@ The Acolyte knows that he must sacrifice his own salvation in order to safeguard
 
 <!-- page 62 -->
 
-Tier: 2 Prerequisites: Willpower 35, 10 Corruption points Aptitudes: Defence, Willpower Effect: Whenever the character would gain Corruption points, he may reduce the amount gained by half (rounded up) and gain Insanity points equal to the amount reduced.
+Tier: 2
+
+Prerequisites: Willpower 35, 10 Corruption points
+
+Aptitudes: Defence, Willpower
+
+Effect: Whenever the character would gain Corruption points, he may reduce the amount gained by half (rounded up) and gain Insanity points equal to the amount reduced.
 
 #### Inspiring Aura
 
-The Acolyte’s strength of will inspires those under his command and his comrades in equal measure. Looking to his faithful example, his allies can overcome their own fear in order to do the Emperor’s work. Tier: 2 Prerequisites: Halo of Command Aptitudes: Leadership, Willpower Effect: The character can affect allies of any kind—not only subordinates—with the Terrify special use for the Command skill (see page 101 of the Dark Heresy Core Rulebook). This need not represent threats and intimidation, but might represent inspiring words, encouragement, or sheer steadfastness in the face of terrifying foes.
+The Acolyte’s strength of will inspires those under his command and his comrades in equal measure. Looking to his faithful example, his allies can overcome their own fear in order to do the Emperor’s work.
+
+Tier: 2
+
+Prerequisites: Halo of Command
+
+Aptitudes: Leadership, Willpower
+
+Effect: The character can affect allies of any kind—not only subordinates—with the Terrify special use for the Command skill (see page 101 of the Dark Heresy Core Rulebook). This need not represent threats and intimidation, but might represent inspiring words, encouragement, or sheer steadfastness in the face of terrifying foes.
 
 #### Instrument of His Will
 
-The Acolyte strikes down daemonic foes with holy fury, his blows landing as if guided by the hand of the Emperor Himself. The keen edge of his faith and hatred presents the true threat to the Daemon, not his physical strength or the potency of his weapon. Tier: 3 Prerequisites: Willpower 50 Aptitudes: Offence, Willpower Effect: After making a successful attack against a Daemon (this can include striking it with a psychic power), the character may spend a Fate point to increase the damage of the first hit he inflicts as part of that attack by an amount equal to twice his Willpower bonus. This additional damage ignores armour and Toughness bonus.
+The Acolyte strikes down daemonic foes with holy fury, his blows landing as if guided by the hand of the Emperor Himself. The keen edge of his faith and hatred presents the true threat to the Daemon, not his physical strength or the potency of his weapon.
+
+Tier: 3
+
+Prerequisites: Willpower 50
+
+Aptitudes: Offence, Willpower
+
+Effect: After making a successful attack against a Daemon (this can include striking it with a psychic power), the character may spend a Fate point to increase the damage of the first hit he inflicts as part of that attack by an amount equal to twice his Willpower bonus. This additional damage ignores armour and Toughness bonus.
 
 #### Iron Faith
 
-The Acolyte’s faith is as unyielding as plasteel, and it protects him against the unnatural aura of the daemonic. With the strength of his conviction, he faces down the otherworldly terrors of the Warp the way a lesser man might look down the barrel of a lasgun. Tier: 3 Prerequisites: Iron Resolve Aptitudes: Defence, Willpower Effect: The character is immune to the effects of the Baneful Presence trait.
+The Acolyte’s faith is as unyielding as plasteel, and it protects him against the unnatural aura of the daemonic. With the strength of his conviction, he faces down the otherworldly terrors of the Warp the way a lesser man might look down the barrel of a lasgun.
+
+Tier: 3
+
+Prerequisites: Iron Resolve
+
+Aptitudes: Defence, Willpower
+
+Effect: The character is immune to the effects of the Baneful Presence trait.
 
 #### Iron Resolve
 
-The Acolyte is inured to the terrors of both combat and the Warp, knowing that he must control his fear in order to face foes that threaten both body and soul. When confronted with the machinations of heretics, threats to life and limb, and even the otherworldly creatures of the Warp, the Acolyte stands firm. Tier: 2 Prerequisites: Resistance (Fear), Jaded
+The Acolyte is inured to the terrors of both combat and the Warp, knowing that he must control his fear in order to face foes that threaten both body and soul. When confronted with the machinations of heretics, threats to life and limb, and even the otherworldly creatures of the Warp, the Acolyte stands firm.
+
+Tier: 2
+
+Prerequisites: Resistance (Fear), Jaded
 
 Aptitudes: Defence, Willpower
 
@@ -2474,7 +2666,13 @@ can re-roll the test with a –10 modifier.
 
 #### One-on-One
 
-The Acolyte is a master of single combat. Without the distractions of multiple opponents, he fights at his best, taking every opening and leaving none. Tier: 2 Prerequisites: Weapon Skill 40 Aptitudes: Finesse, Weapon Skill
+The Acolyte is a master of single combat. Without the distractions of multiple opponents, he fights at his best, taking every opening and leaving none.
+
+Tier: 2
+
+Prerequisites: Weapon Skill 40
+
+Aptitudes: Finesse, Weapon Skill
 
 Effect: When fighting a single enemy in melee
 
@@ -2484,15 +2682,39 @@ on successful Weapon Skill tests equal to half of his Weapon Skill bonus (rounde
 
 #### Rites of Banishment
 
-In battle against the daemonic, the Acolyte ceaselessly intones sacred rites and invocations against the Daemon, calling on the Emperor to cast the abominations back into the Warp. These holy words disrupt the Daemon’s hold in the material universe, weakening its malefic form. Tier: 2 Prerequisites: Common Lore (Imperial Creed) +10 or Forbidden Lore (Daemonology) Aptitudes: Offence, Willpower Effect: Once per round as a Half Action, the character may speak the litanies and invocations to disrupt Daemons. Until the beginning of his next turn, Daemons within a distance equal to twice the character’s Willpower bonus in meters suffer a –10 penalty to Willpower tests.
+In battle against the daemonic, the Acolyte ceaselessly intones sacred rites and invocations against the Daemon, calling on the Emperor to cast the abominations back into the Warp. These holy words disrupt the Daemon’s hold in the material universe, weakening its malefic form.
+
+Tier: 2
+
+Prerequisites: Common Lore (Imperial Creed) +10 or Forbidden Lore (Daemonology)
+
+Aptitudes: Offence, Willpower
+
+Effect: Once per round as a Half Action, the character may speak the litanies and invocations to disrupt Daemons. Until the beginning of his next turn, Daemons within a distance equal to twice the character’s Willpower bonus in meters suffer a –10 penalty to Willpower tests.
 
 #### Sanctic Purity
 
-Sanctic Daemonology is often considered the most pure of psychic disciplines. Practitioners can seem beyond the dangers of the Warp that all too often plague other psykers. Such mastery is taxing, but an experienced Daemonologist can resist the influence of the Warp where other psykers would succumb. Tier: 3 Prerequisites: Daemonologist, Favoured by the Warp, Willpower 50 Aptitudes: Psyker, Willpower Effect: When the character triggers Psychic Phenomena when manifesting a power from the Sanctic Daemonology discipline, he may spend a Fate point in order to negate the result entirely.
+Sanctic Daemonology is often considered the most pure of psychic disciplines. Practitioners can seem beyond the dangers of the Warp that all too often plague other psykers. Such mastery is taxing, but an experienced Daemonologist can resist the influence of the Warp where other psykers would succumb.
+
+Tier: 3
+
+Prerequisites: Daemonologist, Favoured by the Warp, Willpower 50
+
+Aptitudes: Psyker, Willpower
+
+Effect: When the character triggers Psychic Phenomena when manifesting a power from the Sanctic Daemonology discipline, he may spend a Fate point in order to negate the result entirely.
 
 #### Shield Wall
 
-The Acolyte is a master of the art of weapon-and-shield combat. Forgoing the offensive abilities of a second weapon or the advantages of ranged weaponry, he proves the superiority of this most ancient and honourable of fighting styles. His shield seems to always be in the right position to block his foe’s strike, leaving his target open for the inevitable counter. Tier: 3 Prerequisites: Ambidextrous, Weapon Skill 40 Aptitudes: Defence, Weapon Skill Effect: When armed with a shield, the character can re-roll one failed Evasion test to Parry an attack per round.
+The Acolyte is a master of the art of weapon-and-shield combat. Forgoing the offensive abilities of a second weapon or the advantages of ranged weaponry, he proves the superiority of this most ancient and honourable of fighting styles. His shield seems to always be in the right position to block his foe’s strike, leaving his target open for the inevitable counter.
+
+Tier: 3
+
+Prerequisites: Ambidextrous, Weapon Skill 40
+
+Aptitudes: Defence, Weapon Skill
+
+Effect: When armed with a shield, the character can re-roll one failed Evasion test to Parry an attack per round.
 
 <!-- page 63 -->
 

@@ -3163,19 +3163,37 @@ Charge attacks are more difficult to Wild Charge S 45, Berserk Charge Strength O
 
 #### Accelerated Repairs
 
-Tier: 2 Prerequisites: Any Essential Repair Skill +20 (see page 281 of the Only War Core Rulebook), Tech-Use +10 Aptitudes: Intelligence, Tech It is a constant source of great vexation to the Adeptus Mechanicus that the revered machine-spirits of tank and bastion and cannon are often placed in harm’s way at a much greater rate than the appropriate rites of repair can be offered. Since the needs of the Imperium’s war machines are such that it cannot be any other way, skilled and pragmatic Tech- Priests often set themselves to mastering the rites for use at a more practical pace.
+Tier: 2
+
+Prerequisites: Any Essential Repair Skill +20 (see page 281 of the Only War Core Rulebook), Tech-Use +10
+
+Aptitudes: Intelligence, Tech
+
+It is a constant source of great vexation to the Adeptus Mechanicus that the revered machine-spirits of tank and bastion and cannon are often placed in harm’s way at a much greater rate than the appropriate rites of repair can be offered. Since the needs of the Imperium’s war machines are such that it cannot be any other way, skilled and pragmatic Tech- Priests often set themselves to mastering the rites for use at a more practical pace.
 
 The character may now perform Repair Tests at a swifter rate. When opting to perform a Repair Test as a Rush Job (as described on page 282 of the Only War Core Rulebook), he suffers a –10 penalty instead of the normal –30. When electing to make Careful Repairs (as described on page 282 of the Only War Core Rulebook), he increases the Repair Time by 25% instead of 50% (so that a repair that would normally take 12 hours takes a total of 15 hours, instead of the 18 it would normally take with Careful Repairs).
 
 #### Aspire to Vengeance
 
-Tier: 2 Prerequisites: Weapon Skill 40, Willpower 40 Aptitudes: Fellowship, Offence Although death in service to the Imperium is no tragedy in the eyes of the Adeptus Ministorum, it is owed to every soldier martyred for the Imperium that his death shall be avenged. Some among the Imperium’s clergy hold this principle in particularly high regard, and their strikes are lent a terrible fervour when they witness a death among their flock.
+Tier: 2
+
+Prerequisites: Weapon Skill 40, Willpower 40
+
+Aptitudes: Fellowship, Offence
+
+Although death in service to the Imperium is no tragedy in the eyes of the Adeptus Ministorum, it is owed to every soldier martyred for the Imperium that his death shall be avenged. Some among the Imperium’s clergy hold this principle in particularly high regard, and their strikes are lent a terrible fervour when they witness a death among their flock.
 
 Whenever a Player Character, Comrade, or allied NPC within 50 metres is slain by an enemy, this character enters a hateful fury. Until the end of the encounter, he increases any Critical Damage that he inflicts because of Righteous Fury by 3.
 
 #### Battlefield Tech-Wright
 
-Tier: 2 Prerequisites: Any Essential Repair Skill +10 (see page 281 of the Only War Core Rulebook), Willpower 35 Aptitudes: Willpower, Tech Veteran Enginseers who have survived long tours of duty with the Imperial Guard learn to perform their vital tasks in any circumstance, whether welding tank treads in pouring rain or carefully activating a recalcitrant cogitator while an artillery bombardment shakes the ground below their feet.
+Tier: 2
+
+Prerequisites: Any Essential Repair Skill +10 (see page 281 of the Only War Core Rulebook), Willpower 35
+
+Aptitudes: Willpower, Tech
+
+Veteran Enginseers who have survived long tours of duty with the Imperial Guard learn to perform their vital tasks in any circumstance, whether welding tank treads in pouring rain or carefully activating a recalcitrant cogitator while an artillery bombardment shakes the ground below their feet.
 
 The character no longer suffers any penalties to Tech-Use or Repair Tests due to external distractions and reduces all penalties from poor tools or working conditions by a total of 10 (so a Hard (–20) Repair Test to fix a tank mired in a swamp would become Difficult (–10) instead).
 
@@ -3215,13 +3233,25 @@ Vitality Coils
 
 #### Blessing of Flame
 
-Tier: 3 Prerequisites: Willpower 45, Scholastic Lore (Imperial Creed) +20 Aptitudes: Ballistic Skill, Knowledge Deep study of the Ecclesiarchy’s rites has taught the character how to prepare the promethium fuel of flame weapons to cleanse the taint of Daemons. Through a combination of blessings and the mixture of certain sacred unguents into the fuel, a weapon’s flames can become capable of harming even the most potent of Warp-spawned fiends.
+Tier: 3
+
+Prerequisites: Willpower 45, Scholastic Lore (Imperial Creed) +20
+
+Aptitudes: Ballistic Skill, Knowledge
+
+Deep study of the Ecclesiarchy’s rites has taught the character how to prepare the promethium fuel of flame weapons to cleanse the taint of Daemons. Through a combination of blessings and the mixture of certain sacred unguents into the fuel, a weapon’s flames can become capable of harming even the most potent of Warp-spawned fiends.
 
 As a Full Action, this character may make a Challenging (+0) Scholastic Lore (Imperial Creed) Test to bless a single weapon with the Flame Quality. A weapon so blessed (gains automatically sets Daemons aflame when it strikes them and gains the Sanctified Quality for a number of Rounds equal to this character’s Willpower Bonus or until the Clip is depleted (if it has one).
 
 #### Brute of Burden
 
-Tier: 1 Prerequisites: Strength 45 Aptitudes: Strength, General Moving equipment is one of a soldier’s most important jobs on the battlefield, but some soldiers are obviously more adept at such labour than others. Some regiments have even been known to train their Ogryn auxiliaries specifically for this purpose to ease logistical burdens, so that whole encampments can be moved on the backs of loyal soldiers.
+Tier: 1
+
+Prerequisites: Strength 45
+
+Aptitudes: Strength, General
+
+Moving equipment is one of a soldier’s most important jobs on the battlefield, but some soldiers are obviously more adept at such labour than others. Some regiments have even been known to train their Ogryn auxiliaries specifically for this purpose to ease logistical burdens, so that whole encampments can be moved on the backs of loyal soldiers.
 
 Draw on external power Toughness Tech sources to heal injuries.
 
@@ -3229,7 +3259,13 @@ This character adds an amount equal to the value of his Size Trait to the total 
 
 #### Confessor
 
-Tier: 2 Prerequisites: Fellowship 35, Willpower 35, Ministorum Priest Aptitudes: Fellowship, Leadership All those seconded from the Ministorum to attend the Imperial Guard as their flock are skilled in rousing the spirits of fighting men towards courage and battle. A rare few also train in the more merciful aspects of the Emperor’s protection, learning to assuage the guilt and fear and trauma suffered in the course of endless war. By hearing the confessions of Guardsmen and granting counsel and penance, those trained in the Confessor’s arts can ease troubled souls back into their proper focus.
+Tier: 2
+
+Prerequisites: Fellowship 35, Willpower 35, Ministorum Priest
+
+Aptitudes: Fellowship, Leadership
+
+All those seconded from the Ministorum to attend the Imperial Guard as their flock are skilled in rousing the spirits of fighting men towards courage and battle. A rare few also train in the more merciful aspects of the Emperor’s protection, learning to assuage the guilt and fear and trauma suffered in the course of endless war. By hearing the confessions of Guardsmen and granting counsel and penance, those trained in the Confessor’s arts can ease troubled souls back into their proper focus.
 
 The character may hear the confessions of his squad mates between missions, and grant them a reprieve from their concerns. Whenever a character in the Squad spends XP to remove Insanity Points, he may remove an additional Insanity Point for each 100 XP spent. Characters in the Squad still cannot reduce any Degrees of Madness gained prior to spending XP—such trauma has already become too much a part of them for remedy.
 
@@ -3237,19 +3273,37 @@ The character may hear the confessions of his squad mates between missions, and 
 
 #### Desperate Strength
 
-Tier: 3 Prerequisites: Toughness 50, Frenzy Aptitudes: Toughness, Defence Many warriors are capable of calling upon seemingly unnatural power when death looms over them. The rage of a wounded Ogryn is particularly terrible to behold, and never more so when the fear of death manages to enter one’s thick skull. Once driven by such desperation, even the most dullminded warrior can draw on reserves of terrifying might.
+Tier: 3
+
+Prerequisites: Toughness 50, Frenzy
+
+Aptitudes: Toughness, Defence
+
+Many warriors are capable of calling upon seemingly unnatural power when death looms over them. The rage of a wounded Ogryn is particularly terrible to behold, and never more so when the fear of death manages to enter one’s thick skull. Once driven by such desperation, even the most dullminded warrior can draw on reserves of terrifying might.
 
 While the character is Heavily Damaged, he gains the Unnatural Strength (1) and Unnatural Toughness (1) Traits (or increases the value of each of these Traits by 1 if he already possess them). While the character is suffering from Critical Damage, he increases the value of each of these Traits by an additional 1. The character still determines his threshold for being Heavily Damaged based on his Toughness Bonus before this Trait is applied.
 
 #### Ears to the Ground
 
-Tier: 1 Prerequisites: Commerce, Perception 30 Aptitudes: Perception, Social Some in the Imperial Guard develop something of a black market over the course of long service, as errors in requisitions pile up and armaments or other items are shipped to the wrong front to be under-supplied or made overabundant. In some poorly-disciplined regiments, a few individuals make careers out of becoming unofficial quartermasters of such materiel, but the trade can be found even where there is greater scrutiny.
+Tier: 1
+
+Prerequisites: Commerce, Perception 30
+
+Aptitudes: Perception, Social
+
+Some in the Imperial Guard develop something of a black market over the course of long service, as errors in requisitions pile up and armaments or other items are shipped to the wrong front to be under-supplied or made overabundant. In some poorly-disciplined regiments, a few individuals make careers out of becoming unofficial quartermasters of such materiel, but the trade can be found even where there is greater scrutiny.
 
 The character has learned how to make the appropriate discreet inquiries to get involved in such trades. He gains +20 to Commerce Tests when trading or bartering excess gear as described on page 162 of the Only War Core Rulebook. Furthermore, the character has learned to avoid official attention from the Commissars and other disciplinary bodies, and gains +10 to Deceive Tests to avoid or deflect such notice about these dealings.
 
 #### Giantkiller
 
-Tier: 3 Prerequisites: Ballistic Skill 50,The Bigger They Are Aptitudes: Ballistic Skill, Finesse Ratling marksmen often boast that their smaller size makes them especially suited to taking down larger foes, as they can see details that would be missed by a larger observer. Human snipers claim that the Ratlings train at such tasks as a vindictive way of compensating for their short stature. Whichever claim is true, many a Guardsman owes his life to such expertly placed shots.
+Tier: 3
+
+Prerequisites: Ballistic Skill 50,The Bigger They Are
+
+Aptitudes: Ballistic Skill, Finesse
+
+Ratling marksmen often boast that their smaller size makes them especially suited to taking down larger foes, as they can see details that would be missed by a larger observer. Human snipers claim that the Ratlings train at such tasks as a vindictive way of compensating for their short stature. Whichever claim is true, many a Guardsman owes his life to such expertly placed shots.
 
 When firing at a target with a Size Trait with a value greater than his own, this character adds the difference in the values of their Size Traits to the Damage of the attack.
 
@@ -3263,13 +3317,25 @@ than his own.
 
 #### Imperial Commander
 
-Tier: 3 Prerequisites: Fellowship 45, Willpower 40 Aptitudes: Fellowship, Leadership Through long experience and service, some men become adopted as brothers-in-arms by every group they serve with, from abhumans to the Adeptus Terra. These paragons of duty are able to command unquestioning attention and obedience from any soldier in the Imperial war machine. They do not do so out of any greater authority than usual, but by their shared bonds of service.
+Tier: 3
+
+Prerequisites: Fellowship 45, Willpower 40
+
+Aptitudes: Fellowship, Leadership
+
+Through long experience and service, some men become adopted as brothers-in-arms by every group they serve with, from abhumans to the Adeptus Terra. These paragons of duty are able to command unquestioning attention and obedience from any soldier in the Imperial war machine. They do not do so out of any greater authority than usual, but by their shared bonds of service.
 
 The character never suffers penalties due to unfamiliarity or outsider status to Interaction Tests with soldiers serving in the Imperial Guard. This includes all auxiliary forces sworn to the Imperial Guard from the Adeptus Mechanicus, Adeptus Ministorum, and elsewhere. When commanding a combined force of multiple different elements (such as Guardsmen and Ogryns, or the Crimson Guard and a Ministorum detachment), the character gains a +20 bonus to any Command Tests to maintain order in the ranks.
 
 #### Initiated Maintenance
 
-Tier: 1 Prerequisites: Common Lore (Adeptus Mechanicus) +10 Aptitudes: Ballistic Skill, Tech Although the deepest mysteries of technology are reserved for those in the ranks of the Red Priesthood of Mars, it is possible for a soldier dedicated to the Cult Mechanicus to learn a number of secrets appropriate to his station. In the Crimson Guard, it is common for the common troopers to learn advanced maintenance rites beyond those disseminated by the Departmento Munitorum. This character has mastered the secrets of the maintenance rites for all weapons within the arsenal of the Imperial Guard. The machine spirits of lasgun and flamer respond to him, and even the volatile war-spirit of plasma weaponry acknowledges his touch.
+Tier: 1
+
+Prerequisites: Common Lore (Adeptus Mechanicus) +10
+
+Aptitudes: Ballistic Skill, Tech
+
+Although the deepest mysteries of technology are reserved for those in the ranks of the Red Priesthood of Mars, it is possible for a soldier dedicated to the Cult Mechanicus to learn a number of secrets appropriate to his station. In the Crimson Guard, it is common for the common troopers to learn advanced maintenance rites beyond those disseminated by the Departmento Munitorum. This character has mastered the secrets of the maintenance rites for all weapons within the arsenal of the Imperial Guard. The machine spirits of lasgun and flamer respond to him, and even the volatile war-spirit of plasma weaponry acknowledges his touch.
 
 Weapons this character wields only Jam on a result of 100, and weapons with the Overheat Quality that he wields only Overheat on a result of 96–100.
 
@@ -3277,31 +3343,61 @@ Weapons this character wields only Jam on a result of 100, and weapons with the 
 
 #### Integrated Weapon Expertise
 
-Tier: 2 Prerequisites: Ballistic Skill 40, Implanted Potentia or Mechanicus Implants Aptitudes: Ballistic Skill, Defence The character has learned to correct for the failings of his mortal flesh through his bond to the unflinching steel and circuitry of his weapons, pushing these systems beyond human limits to make his shots strike home.
+Tier: 2
+
+Prerequisites: Ballistic Skill 40, Implanted Potentia or Mechanicus Implants
+
+Aptitudes: Ballistic Skill, Defence
+
+The character has learned to correct for the failings of his mortal flesh through his bond to the unflinching steel and circuitry of his weapons, pushing these systems beyond human limits to make his shots strike home.
 
 Whenever this character succeeds on a Ballistic Skill Test with an Integrated Weapon he may choose to gain 1 Level of Fatigue. If he does so, he scores an additional two Degrees of Success on that Test.
 
 #### Integrated Weapon Mastery
 
-Tier: 3 Prerequisites: Toughness 40, Willpower 40, Implanted Potentia or Mechanicus Implants, Integrated Weapon Expertise Aptitudes: Ballistic Skill, Defence The character has learned to regulate the energy flows from his potentia coil with unusual discipline, and can draw upon his natural bioelectric reserves to supplement the power they grant to his weaponry.
+Tier: 3
+
+Prerequisites: Toughness 40, Willpower 40, Implanted Potentia or Mechanicus Implants, Integrated Weapon Expertise
+
+Aptitudes: Ballistic Skill, Defence
+
+The character has learned to regulate the energy flows from his potentia coil with unusual discipline, and can draw upon his natural bioelectric reserves to supplement the power they grant to his weaponry.
 
 As a Free Action, the character may choose to gain a number of Levels of Fatigue up his Toughness Bonus. For each level of Fatigue the character gains in this way, he increases the Damage and Penetration of each of his integrate weapons by 1 for a number of Rounds equal to his Willpower Bonus.
 
 #### It Not So Dark
 
-Tier: 1 Prerequisites: Ogryn, Willpower 40 Aptitudes: Willpower, General While no Ogryn ever truly feels comfortable confined in small spaces, some of them learn to suppress their fear and act normally once they have been made to enter such areas. Some extraordinary souls even submit themselves to small confines on their own limited initiative, and the rest simply make the best of the situation when necessary.
+Tier: 1
+
+Prerequisites: Ogryn, Willpower 40
+
+Aptitudes: Willpower, General
+
+While no Ogryn ever truly feels comfortable confined in small spaces, some of them learn to suppress their fear and act normally once they have been made to enter such areas. Some extraordinary souls even submit themselves to small confines on their own limited initiative, and the rest simply make the best of the situation when necessary.
 
 The character no longer suffers a penalty to act in confined spaces from the “But It Dark in Dere!” Trait. In addition, the Ogryn may make a Hard (–20) Willpower Test to enter a confined space of his own accord if his duties demand it. If he fails, he must still be ordered into such a space as normal.
 
 #### Litany of Condemnation
 
-Tier: 1 Prerequisites: Willpower 40, Scholastic Lore (Imperial Creed) +10 Aptitudes: Willpower, Social When confronted by the otherworldly horrors of Daemons and the foul forms of mutants, even the redoubtable soldiers of the Imperial Guard often find their resolve wavering. For this reason, the Adeptus Ministorum trains its preachers to stoke the fires of hate against these unnatural foes, that they might bolster the courage of soldiers confronting them.
+Tier: 1
+
+Prerequisites: Willpower 40, Scholastic Lore (Imperial Creed) +10
+
+Aptitudes: Willpower, Social
+
+When confronted by the otherworldly horrors of Daemons and the foul forms of mutants, even the redoubtable soldiers of the Imperial Guard often find their resolve wavering. For this reason, the Adeptus Ministorum trains its preachers to stoke the fires of hate against these unnatural foes, that they might bolster the courage of soldiers confronting them.
 
 This character scores an additional three Degrees of Success whenever he succeeds on a Command Test to use the Terrify Special Use of the Command Skill to counteract the presence of Daemons, mutants, and the unnatural effects of the Warp.
 
 #### Little ‘Un
 
-Tier: 1 Prerequisites: Fellowship 30, Non-Ogryn Aptitudes: Fellowship, General Beyond trained handlers and assigned charges, it is rare for any human to get on well with Ogryns, however wellmeaning the large abhumans can be. Occasionally particularly large soldiers get special attention from them as easier to pick out of the “little ’uns.” However, it is also possible for any man to learn the right mix of words and demeanour that allow them to command Ogryns with ease.
+Tier: 1
+
+Prerequisites: Fellowship 30, Non-Ogryn
+
+Aptitudes: Fellowship, General
+
+Beyond trained handlers and assigned charges, it is rare for any human to get on well with Ogryns, however wellmeaning the large abhumans can be. Occasionally particularly large soldiers get special attention from them as easier to pick out of the “little ’uns.” However, it is also possible for any man to learn the right mix of words and demeanour that allow them to command Ogryns with ease.
 
 This character scores an additional two Degrees of Success whenever he succeeds on a Fellowship-based Test directed at an Ogryn. Furthermore, he is able to inspire a fierce loyalty in the large abhumans, who may re-rolled any failed Tests to resist coercion or other inducement to betray or turn against him.
 
@@ -3309,19 +3405,35 @@ This character scores an additional two Degrees of Success whenever he succeeds 
 
 #### Loyal Demeanour
 
-Tier: 1 Prerequisites: Ogryn Aptitudes: Fellowship, Leadership The officers and even common soldiery of the Imperial Guard rarely take the words of Ogryns seriously. Typically this matters very little, with not even Bone ’eads having much to contribute to discussions of any sort. The rare Ogryns entrusted with matters of importance either learn to impress listeners with an obvious display of stern devotion to duty.
+Tier: 1
+
+Prerequisites: Ogryn
+
+Aptitudes: Fellowship, Leadership
+
+The officers and even common soldiery of the Imperial Guard rarely take the words of Ogryns seriously. Typically this matters very little, with not even Bone ’eads having much to contribute to discussions of any sort. The rare Ogryns entrusted with matters of importance either learn to impress listeners with an obvious display of stern devotion to duty.
 
 This character never suffers penalties to Fellowship Tests for not being taken seriously or due to being an Ogryn, and may re-roll one failed Charm Test per game session.
 
 #### Overlooked
 
-Tier: 1 Prerequisites: Perception 35, Unremarkable Aptitudes: Perception, Defence While the small stature of a Ratling limits the great deeds of might and valour that can be accomplished by his strength of arms, it goes a long way to ensuring his survival on a chaotic battlefield. Many a Ratling veteran has mastered the art of looking harmless, or at least less harmful than his brothers-in-arms.
+Tier: 1
+
+Prerequisites: Perception 35, Unremarkable
+
+Aptitudes: Perception, Defence
+
+While the small stature of a Ratling limits the great deeds of might and valour that can be accomplished by his strength of arms, it goes a long way to ensuring his survival on a chaotic battlefield. Many a Ratling veteran has mastered the art of looking harmless, or at least less harmful than his brothers-in-arms.
 
 Any enemy who this character has not already attacked this encounter must pass a Routine (+20) Intelligence Test to attack this character so long as there is a friendly character with a Size Trait with a higher value within 5 metres. If a foe fails this Test, he ignores this character in favour of a larger nearby target.
 
 #### Perfected Maintenance
 
-Tier: 2 Prerequisites: Common Lore (Adeptus Mechanicus) +20, Initiated Maintenance Aptitudes: Ballistic Skill, Tech
+Tier: 2
+
+Prerequisites: Common Lore (Adeptus Mechanicus) +20, Initiated Maintenance
+
+Aptitudes: Ballistic Skill, Tech
 
 The character can now maintain the weapons from his Standard Kit to a vastly higher standard of operation if given sufficient time to enact the proper rites, speak the supplications of the machine spirits, and anoint his wargear and equipment for battle.
 
@@ -3329,13 +3441,25 @@ Once per game session, this character may make a Challenging (+0) Tech-Use Test 
 
 #### Potentia Coil Induction
 
-Tier: 1 Prerequisites: Implanted Potentia or Mechanicus Implants, Toughness 35 Aptitudes: Toughness, Tech The Crimson Guard are said to be as relentless as machines on the march, capable of making journeys on foot with full kit that other regiments could not manage unburdened. While much of this claim can be attributed to their fearsome reputation, the veteran warriors of the Adeptus Mechanicus can achieve feats far beyond the endurance of frail human flesh by drawing on external reserves of power.
+Tier: 1
+
+Prerequisites: Implanted Potentia or Mechanicus Implants, Toughness 35
+
+Aptitudes: Toughness, Tech
+
+The Crimson Guard are said to be as relentless as machines on the march, capable of making journeys on foot with full kit that other regiments could not manage unburdened. While much of this claim can be attributed to their fearsome reputation, the veteran warriors of the Adeptus Mechanicus can achieve feats far beyond the endurance of frail human flesh by drawing on external reserves of power.
 
 The character has learned to feed additional power to his potentia coil through electoo inductors and eliminate any weariness or strain he suffers from. When in the presence of a suitable power source, such as a portable generator or the power plant of one of his regiment’s fighting vehicles, he may make an Ordinary (+10) Toughness Test and recover from a number of levels of Fatigue equal to the Degrees of Success achieved on the Test.
 
 #### Rabbit Punch
 
-Tier: 1 Prerequisites: Agility 35, Weapon Skill 35 Aptitudes: Agility, Finesse Although Ratlings are more commonly reviled for weakness or frailty than renowned for strength, veterans of the Imperial Guard rarely relish the notion of brawling with these small warriors. All too often, they carry the memories (and scars) from altercations with Ratlings they underestimated. Although small, such fighters possess the cunning and speed to become unsurpassed masters of dirty fighting.
+Tier: 1
+
+Prerequisites: Agility 35, Weapon Skill 35
+
+Aptitudes: Agility, Finesse
+
+Although Ratlings are more commonly reviled for weakness or frailty than renowned for strength, veterans of the Imperial Guard rarely relish the notion of brawling with these small warriors. All too often, they carry the memories (and scars) from altercations with Ratlings they underestimated. Although small, such fighters possess the cunning and speed to become unsurpassed masters of dirty fighting.
 
 This character has learned how to match finesse to brutality and hit any enemy exactly where it hurts the most. When making an Unarmed Attack (see page 251 of the Only War Core Rulebook), this character adds his Agility Bonus to Damage instead of his Strength Bonus.
 
@@ -3343,13 +3467,25 @@ This character has learned how to match finesse to brutality and hit any enemy e
 
 #### Ratling Requisitions
 
-Tier: 2 Prerequisites: Agility 45, Ratling Aptitudes: Agility, Social The common reputation of Ratlings as thieves does much to keep the eyes of quartermasters on any Ratling in their vicinity. For some Ratlings, this deters them enough to try their luck elsewhere, or even to behave honestly and accept assigned ration limits. For others, it is taken as a challenge to master the art of purloining small items with a “five-fingered requisition”—something the small, quick folk excel at.
+Tier: 2
+
+Prerequisites: Agility 45, Ratling
+
+Aptitudes: Agility, Social
+
+The common reputation of Ratlings as thieves does much to keep the eyes of quartermasters on any Ratling in their vicinity. For some Ratlings, this deters them enough to try their luck elsewhere, or even to behave honestly and accept assigned ration limits. For others, it is taken as a challenge to master the art of purloining small items with a “five-fingered requisition”—something the small, quick folk excel at.
 
 When making Requisitions during after receiving Mission Assignment Gear, the character may spend a Fate Point to automatically acquire any single small item of Rare availability or less that might be reasonably held in the regiments stores. The item must be approximately the size of a laspistol or smaller, although larger items may be acquired with a plan or an Agility Test at the GM’s discretion. The character is subject to severe punishments if his theft is discovered, but the GM should remember that quartermasters are busy men who can rarely find time to take a complete inventory (and so many authority figures may assume the character requisitioned the item normally). If the character wishes to return the item to stores after the mission, it can be assumed the return is just as successful as the acquisition.
 
 #### Relic Bearer
 
-Tier: 3 Prerequisites: Logistics Rating 40+, Scholastic Lore (Imperial Creed) +20 Aptitudes: Fellowship, Social Every regiment maintains a number of sacred relics central to its history and identity as a fighting unit. Foremost among them is the regimental standard flown at its founding, which holds a unique honour and is borne by the regimental standard bearer. However, the collection is typically vast, and also includes such items as the remains of revered leaders and warriors, fragments of their ancient wargear, or the spent casings of miraculous and decisive shots from the regiment’s weaponry. One of the duties of the chaplains and preachers seconded by the Adeptus Ministorum is to tend to these relics just as they tend to the spirits of soldiers, and the worthiest of them are often permitted to bear a relic from the regiment’s vaults into battle as a symbol of pride and victory.
+Tier: 3
+
+Prerequisites: Logistics Rating 40+, Scholastic Lore (Imperial Creed) +20
+
+Aptitudes: Fellowship, Social
+
+Every regiment maintains a number of sacred relics central to its history and identity as a fighting unit. Foremost among them is the regimental standard flown at its founding, which holds a unique honour and is borne by the regimental standard bearer. However, the collection is typically vast, and also includes such items as the remains of revered leaders and warriors, fragments of their ancient wargear, or the spent casings of miraculous and decisive shots from the regiment’s weaponry. One of the duties of the chaplains and preachers seconded by the Adeptus Ministorum is to tend to these relics just as they tend to the spirits of soldiers, and the worthiest of them are often permitted to bear a relic from the regiment’s vaults into battle as a symbol of pride and victory.
 
 The character has earned this rare honour, and possesses a relic as part of his Standard Kit—perhaps the finger bone of a blessed Imperial saint, a scrap of the death shroud used to swaddle the remains of a valiant Lord General, or the shattered remains of a glorious hero’s favoured weapon. While he displays this relic, all allies within 30 metres gain a +20 bonus on Tests to resist Fear and Pinning, as well as any Tests to avoid gaining Corruption or Insanity Points.
 
@@ -3357,19 +3493,37 @@ However, the loss of a relic is a deep and terrible shame. If the character lose
 
 #### Ripper Charge
 
-Tier: 2 Prerequisites: Strength 45, Bulging Biceps Aptitudes: Ballistic Skill, Offence Ogryns typically take to all aspects of combat with enthusiasm, but their limited grasp of tactics tends to lead them straight towards the enemy with great haste—something most commanding officers find commendable. While some are capable of sufficient restraint (or child-like glee at loud noises) to hold back and fire their ripper guns, most simply charge forwards heedlessly. The cleverest of them—and some other soldiers gifted with a similar lust for battle or a dangerous excess of bravado—realise it is possible to do both at once, and try it at every opportunity.
+Tier: 2
+
+Prerequisites: Strength 45, Bulging Biceps
+
+Aptitudes: Ballistic Skill, Offence
+
+Ogryns typically take to all aspects of combat with enthusiasm, but their limited grasp of tactics tends to lead them straight towards the enemy with great haste—something most commanding officers find commendable. While some are capable of sufficient restraint (or child-like glee at loud noises) to hold back and fire their ripper guns, most simply charge forwards heedlessly. The cleverest of them—and some other soldiers gifted with a similar lust for battle or a dangerous excess of bravado—realise it is possible to do both at once, and try it at every opportunity.
 
 The character may spend a Full Action to make a Charge Move directly towards a distant enemy. As long as the Charge Move does not bring the character into melee range of the enemy, he may immediately make a Full Auto Burst Action with a ranged weapon as a Free Action. The difficulty of this attack is Challenging (+0) instead of Difficult (–10) as with a normal Full Auto Burst.
 
 #### Strength in the Creed
 
-Tier: 1 Prerequisites: Ministorum Priest or 10+ Insanity Points Aptitudes: Willpower, Offence For the zealous preacher and the dutiful soldier, there is no greater solace than the words of the Imperial Creed. The most devoted amongst the warriors of the Imperium can draw strength from the words as surely as combat stimms, and bring the Emperor’s wrath to bear in accord with his word.
+Tier: 1
+
+Prerequisites: Ministorum Priest or 10+ Insanity Points
+
+Aptitudes: Willpower, Offence
+
+For the zealous preacher and the dutiful soldier, there is no greater solace than the words of the Imperial Creed. The most devoted amongst the warriors of the Imperium can draw strength from the words as surely as combat stimms, and bring the Emperor’s wrath to bear in accord with his word.
 
 Whenever this character spends a Fate Point to gain a +10 bonus on a Test before rolling, he gains an additional +20 bonus (to a total of a +30 bonus) instead.
 
 #### Suffer Not the Work of Heretics
 
-Tier: 3 Prerequisites: Hatred (any one), Ministorum Priest or 20+ Insanity Points Aptitudes: Willpower, Offence Some servants of the God-Emperor are satisfied by a heretic dead at their feet, but for many more, it is not enough until all that he has wrought is torn down. From the profane idols of his blasphemous devotion to his unsanctified machines of war, all that is crafted by the hand of the heretic is as surely doomed as the blasphemer himself. By devoting himself to this ideal, the character has learned to unmake the works of his most hated foes among the enemies of the Imperium.
+Tier: 3
+
+Prerequisites: Hatred (any one), Ministorum Priest or 20+ Insanity Points
+
+Aptitudes: Willpower, Offence
+
+Some servants of the God-Emperor are satisfied by a heretic dead at their feet, but for many more, it is not enough until all that he has wrought is torn down. From the profane idols of his blasphemous devotion to his unsanctified machines of war, all that is crafted by the hand of the heretic is as surely doomed as the blasphemer himself. By devoting himself to this ideal, the character has learned to unmake the works of his most hated foes among the enemies of the Imperium.
 
 When attacking an enemy for whom he possesses an appropriate Hatred Talent, or a vehicle, structure or object crafted by such an enemy, he increases the Penetration of all attacks by an amount equal to his Willpower Bonus.
 
@@ -3379,19 +3533,37 @@ If the character possesses the Inspire Wrath Talent from the Only War Core Ruleb
 
 #### Surefoot Wayfinder
 
-Tier: 2 Prerequisites: Survival +10 Aptitudes: Perception, Fieldcraft Ratlings are no more inherently inclined towards the wilderness than normal humans, as they come from a wide variety of worlds with many different levels of habitation and biomes. However, they often display a practiced hand at outdoorsmanship on par with the best trackers. Ratlings who dedicate themselves to making the most of this advantage can slip through small spaces and easily spot details that would escape more distantly placed eyes.
+Tier: 2
+
+Prerequisites: Survival +10
+
+Aptitudes: Perception, Fieldcraft
+
+Ratlings are no more inherently inclined towards the wilderness than normal humans, as they come from a wide variety of worlds with many different levels of habitation and biomes. However, they often display a practiced hand at outdoorsmanship on par with the best trackers. Ratlings who dedicate themselves to making the most of this advantage can slip through small spaces and easily spot details that would escape more distantly placed eyes.
 
 The character ignores penalties to his Movement Rate due to thick terrain, although particularly dangerous environments, such as burning buildings, can still penalise him at the GM’s discretion. He may also re-roll one failed Test for the Tracking Special Use of the Survival Skill per Game Session.
 
 #### Tear ‘em Ter Bits!
 
-Tier: 3 Prerequisites: Ogryn, Strength 50 Aptitudes: Strength, Offence A truly enraged Ogryn is a terrible thing to behold, as childlike glee and enthusiasm gives way to something altogether fiercer and more primal. Enemies that provoke an Ogryn into such a state find only the small mercy that they do not have to endure such a terror for long, although their surviving comrades are likely to remember the grisly scene for the rest of their lives.
+Tier: 3
+
+Prerequisites: Ogryn, Strength 50
+
+Aptitudes: Strength, Offence
+
+A truly enraged Ogryn is a terrible thing to behold, as childlike glee and enthusiasm gives way to something altogether fiercer and more primal. Enemies that provoke an Ogryn into such a state find only the small mercy that they do not have to endure such a terror for long, although their surviving comrades are likely to remember the grisly scene for the rest of their lives.
 
 Once per encounter, when this character inflicts Critical Damage on an enemy by dealing Damage in excess of the enemy’s Wounds, he may spend a Fate Point to instantly slay his foe in an exceptionally gruesome manner. The enemy may be literally pulled apart by the Ogryn’s blows, cleaved into bits, or dismembered in some other terrifying display of might. He gains the Fear (2) Trait against all foes who witnessed this savage display until the end of the encounter.
 
 #### The Bigger They Are
 
-Tier: 2 Prerequisites: Ballistic Skill 40 Aptitudes: Ballistic Skill, Finesse Many Ratling marksmen specialise in taking down larger foes, from xenos beasts to the war machines of traitors. With a practised eye, they can size up a target for any weak points or vulnerabilities and land an expertly placed shot just where they need it.
+Tier: 2
+
+Prerequisites: Ballistic Skill 40
+
+Aptitudes: Ballistic Skill, Finesse
+
+Many Ratling marksmen specialise in taking down larger foes, from xenos beasts to the war machines of traitors. With a practised eye, they can size up a target for any weak points or vulnerabilities and land an expertly placed shot just where they need it.
 
 When making a single-shot ranged attack against a target with a Size Trait with a value greater than his own, the character may modify his Hit Location result by an amount up to twice the value of the target’s Size Trait.
 
@@ -3409,19 +3581,37 @@ Leman Russ’s Motive Systems instead!
 
 #### Thunderous Castigation
 
-Tier: 3 Prerequisites: Command +20, Scholastic Lore (Imperial Creed) +20 Aptitudes: Fellowship, Leadership The most zealous warrior-priests of the Adeptus Ministorum never enter a fight silently, but let their scorn and hate for their enemies resound forth in fiery oration. Such is their fervour and their fury that foes have been defeated by condemnation alone, as they flee rather than face the wrath of the God-Emperor.
+Tier: 3
+
+Prerequisites: Command +20, Scholastic Lore (Imperial Creed) +20
+
+Aptitudes: Fellowship, Leadership
+
+The most zealous warrior-priests of the Adeptus Ministorum never enter a fight silently, but let their scorn and hate for their enemies resound forth in fiery oration. Such is their fervour and their fury that foes have been defeated by condemnation alone, as they flee rather than face the wrath of the God-Emperor.
 
 The character may choose to orate against his enemies as a Free Action immediately after rolling for Initiative by making a Hard (–20) Command Test. If he succeeds, enemies treat the character as if he possess the Fear (1) Trait for the remainder of the combat. The value of the Fear Trait granted to the character is increased by 1 for every three degrees of success scored on the Command Test beyond the first, to a maximum of Fear (3).
 
 #### Underfoot Assault
 
-Tier: 3 Prerequisites: Agility 40, Weapon Skill 40 Aptitudes: Weapon Skill, Finesse Most Ratlings and other small fighters in the Imperial Guard prefer to avoid melee combat, mastering the long las or similar weapons over the combat knife and other tools of close quarters fighting. Exceptions do exist, and the best of these daring warriors can dart about beneath a larger foe to strike with unavoidable precision.
+Tier: 3
+
+Prerequisites: Agility 40, Weapon Skill 40
+
+Aptitudes: Weapon Skill, Finesse
+
+Most Ratlings and other small fighters in the Imperial Guard prefer to avoid melee combat, mastering the long las or similar weapons over the combat knife and other tools of close quarters fighting. Exceptions do exist, and the best of these daring warriors can dart about beneath a larger foe to strike with unavoidable precision.
 
 When making a melee attack against a foe with a Size Trait with a value greater than his own, this character imposes a penalty to any Parry or Dodge Tests made to avoid his melee attacks equal to ten times the difference in the value of their Size Traits.
 
 #### Unusual Companion
 
-Tier: 1 Prerequisites: Fellowship 30 Aptitudes: General, Social Most Guardsmen fight alongside other humans for their entire lives, serving without ever working directly with abhumans and other auxiliaries on the battlefield. Sometimes, however, soldiers will end up with an unexpected squad member from a very different background.
+Tier: 1
+
+Prerequisites: Fellowship 30
+
+Aptitudes: General, Social
+
+Most Guardsmen fight alongside other humans for their entire lives, serving without ever working directly with abhumans and other auxiliaries on the battlefield. Sometimes, however, soldiers will end up with an unexpected squad member from a very different background.
 
 Whenever this character receives a Comrade, he can choose for that Comrade to be a standard human Comrade, or to be an Ogryn Comrade (see page 119), Ratling Comrade (see page 120), or Servitor Comrade (see page 121). Other requirements for acquiring Servitor Comrades still apply as normal.
 
@@ -3429,25 +3619,49 @@ Whenever this character receives a Comrade, he can choose for that Comrade to be
 
 #### Urge the Penitent
 
-Tier: 1 Prerequisites: Command +10, Scholastic Lore (Imperial Creed) Aptitudes: Fellowship, Social Failure in battle is a sin against the God-Emperor, with victory as the only absolution possible. His most devoted servants take any sign of weakness in their flesh or spirit as an inducement to redouble their efforts, and force open the jaws of the defeat that victory might be snatched from within.
+Tier: 1
+
+Prerequisites: Command +10, Scholastic Lore (Imperial Creed)
+
+Aptitudes: Fellowship, Social
+
+Failure in battle is a sin against the God-Emperor, with victory as the only absolution possible. His most devoted servants take any sign of weakness in their flesh or spirit as an inducement to redouble their efforts, and force open the jaws of the defeat that victory might be snatched from within.
 
 The character gains a +10 bonus whenever he re-rolls a Test with a Fate Point after failing his initial attempt. He may spend a Reaction to pass this benefit to any ally spending Fate Points to re-roll a Test, as long as the ally is within line of sight and communication range.
 
 #### Vengeful Protector
 
-Tier: 2 Prerequisites: Weapon Skill 45, Strength 45 Aptitudes: Strength, Offence Ogryns often form strong bonds of devotion and loyalty to their squad mates, sometimes treating them more as family than brothers-in-arms. When these beloved comrades are harmed, they instantly turn an equally strong but opposite focus to the transgressor—a vengeful rage at all those who would harm their adopted kin. Other soldiers often form similar bonds, though the wrath of an Ogryn is especially terrible to behold.
+Tier: 2
+
+Prerequisites: Weapon Skill 45, Strength 45
+
+Aptitudes: Strength, Offence
+
+Ogryns often form strong bonds of devotion and loyalty to their squad mates, sometimes treating them more as family than brothers-in-arms. When these beloved comrades are harmed, they instantly turn an equally strong but opposite focus to the transgressor—a vengeful rage at all those who would harm their adopted kin. Other soldiers often form similar bonds, though the wrath of an Ogryn is especially terrible to behold.
 
 Whenever an ally within 10 metres suffers Critical Damage because of an enemy, this character increases the Damage he inflicts with melee attacks by +X until the end of the encounter, where X is equal to the value of his Size Trait.
 
 #### Vitality Coils
 
-Tier: 3 Prerequisites: Implanted Potentia or Mechanicus Implants, Potentia Coil Induction, Toughness 45 Aptitudes: Toughness, Tech The potentia coil implanted in the initiates of the Cult Mechanicus is thoroughly integrated with both the biological and mechanical components of their frame. This most sacred implant assists in the regulation of everything from the devotee’s bioelectric reserves to his heart rate, becoming the lynchpin of his vital functions. In dire circumstances, a hardy servant of the Machine God can draw greater power into his potentia coil to supplement these functions and accelerate his body’s healing.
+Tier: 3
+
+Prerequisites: Implanted Potentia or Mechanicus Implants, Potentia Coil Induction, Toughness 45
+
+Aptitudes: Toughness, Tech
+
+The potentia coil implanted in the initiates of the Cult Mechanicus is thoroughly integrated with both the biological and mechanical components of their frame. This most sacred implant assists in the regulation of everything from the devotee’s bioelectric reserves to his heart rate, becoming the lynchpin of his vital functions. In dire circumstances, a hardy servant of the Machine God can draw greater power into his potentia coil to supplement these functions and accelerate his body’s healing.
 
 The character has learned to feed additional power to his potentia coil through electoo inductors, and can supercharge it to maximum capacity to restore lost Wounds. Once per game session when in the presence of a suitable power source, such as a portable generator or the power plant of one of his regiment’s fighting vehicles, he may make a Challenging (+0) Toughness Test as a Full Action. If he succeeds, he removes 1d5 Wounds, plus 1 Wound per additional Degree of Success he scores on the Test. He cannot remove Critical Damage this way. However, the restoration process is potentially volatile, and any irregularities in the power feed can have deadly consequences. If he fails the Test, he suffers 1 Damage ignoring armour and Toughness Bonus, plus 1 additional Damage for every three Degrees of Failure he scores on the Test.
 
 #### Wild Charge
 
-Tier: 2 Prerequisites: Strength 45, Berserk Charge Aptitudes: Strength, Offence The great bulk of an Ogryn makes for intimidating charges upon enemy battle lines, as blazing ripper guns and huge combat blades tear into the foe. These assaults are rarely anything approaching disciplined, but the frenzy of a massive abhuman soldier bearing down on his target often exceeds the value of a more coordinated assault. While Ogryns are not the only ones who can attack with such ferocity, few normal humans can match the brute might that their size grants them.
+Tier: 2
+
+Prerequisites: Strength 45, Berserk Charge
+
+Aptitudes: Strength, Offence
+
+The great bulk of an Ogryn makes for intimidating charges upon enemy battle lines, as blazing ripper guns and huge combat blades tear into the foe. These assaults are rarely anything approaching disciplined, but the frenzy of a massive abhuman soldier bearing down on his target often exceeds the value of a more coordinated assault. While Ogryns are not the only ones who can attack with such ferocity, few normal humans can match the brute might that their size grants them.
 
 Whenever this character makes a Charge Action against a target with a Size Trait with a value smaller than his own, he may make a Challenging (+0) Opposed Strength Test against the target as a Free Action. If he wins the Opposed Test, his target suffers a –30 penalty to Tests to Dodge or Parry his attack.
 
@@ -3473,7 +3687,13 @@ These Orders reflect the training common to the disciples of the Machine God. So
 
 #### Attend the Machine Spirit
 
-Type: Order (Half Action) Prerequisites: Common Lore (Adeptus Mechanicus), Tech-Use +10 Aptitudes: Intelligence, Tech Effect: The character has passed some of his extensive technological knowledge on to his Comrade, enabling the Comrade to assist with complex activation rites and the careful calibration of complex technologies. When assisted by his Comrade, the character can more easily accomplish anything from reinitialising the generatorium plant of a Leman Russ to performing pinpoint scans with an auspex.
+Type: Order (Half Action)
+
+Prerequisites: Common Lore (Adeptus Mechanicus), Tech-Use +10
+
+Aptitudes: Intelligence, Tech
+
+Effect: The character has passed some of his extensive technological knowledge on to his Comrade, enabling the Comrade to assist with complex activation rites and the careful calibration of complex technologies. When assisted by his Comrade, the character can more easily accomplish anything from reinitialising the generatorium plant of a Leman Russ to performing pinpoint scans with an auspex.
 
 A Character can use this Order when he attempts to activate or operate a piece of technology that requires a Tech- Use Test. The character’s Comrade assists him with the Test, granting the character a +10 bonus. The character’s Comrade must be in Cohesion to enact this Order. This Order is usable with a Servitor Comrade.
 
@@ -3515,13 +3735,25 @@ Order (Full Action)
 
 #### Honour the Weapon
 
-Type: Order (Half Action) Prerequisites: Common Lore (Adeptus Mechanicus), Common Lore (Tech) Aptitudes: Ballistic Skill, Tech Effect: The character has ensured his comrade is well-versed in the maintenance and care of all weapons in the arsenal of the Imperial Guard, so that he may ensure that their machine spirits are kept in proper order. When excessive use or hazardous circumstances rile the spirits of his squad’s weapons, he may send his comrade to undo the harm with the briefest of signals.
+Type: Order (Half Action)
+
+Prerequisites: Common Lore (Adeptus Mechanicus), Common Lore (Tech)
+
+Aptitudes: Ballistic Skill, Tech
+
+Effect: The character has ensured his comrade is well-versed in the maintenance and care of all weapons in the arsenal of the Imperial Guard, so that he may ensure that their machine spirits are kept in proper order. When excessive use or hazardous circumstances rile the spirits of his squad’s weapons, he may send his comrade to undo the harm with the briefest of signals.
 
 The character may issue this Order whenever a character in his squad (including himself ) is suffering from a weapon Jam. His Comrade immediately repairs the Jam without a Test, as long as the character with the Jammed weapon is within five meters. The character’s Comrade must be within communication range to enact this Order. This Order is usable with a Servitor Comrade.
 
 #### Preserve the Burning Chariot
 
-Type: Order (Full Action) Prerequisites: Adeptus Mechanicus, Any Essential Repair Skill +10 (see page 281 of the Only War Core Rulebook) Aptitudes: Intelligence, Tech Effect: The loss of valuable technology to war is an unfortunate and inevitable reality for its devoted caretakers, but they nonetheless drill ceaselessly in all possible means of preserving it against harm for as long as possible. Through careful study of the volatile war spirits of armoured vehicles, the character is able to direct his comrade to put out fires aboard any vehicle aboard which they travel.
+Type: Order (Full Action)
+
+Prerequisites: Adeptus Mechanicus, Any Essential Repair Skill +10 (see page 281 of the Only War Core Rulebook)
+
+Aptitudes: Intelligence, Tech
+
+Effect: The loss of valuable technology to war is an unfortunate and inevitable reality for its devoted caretakers, but they nonetheless drill ceaselessly in all possible means of preserving it against harm for as long as possible. Through careful study of the volatile war spirits of armoured vehicles, the character is able to direct his comrade to put out fires aboard any vehicle aboard which they travel.
 
 This Order can be used to direct a Comrade to assist in fire-fighting efforts, or to direct him to put out a fire while the character performs other Actions. If the Comrade is assisting his controlling Player Character in putting out a fire, he grants the relevant Test a +20 bonus. A Comrade that is being directed to put out a fire on his own does so if the controlling Player Character passes a Hard (–20) Command Test. Note that the difficulty of this Test is due to being on board a burning vehicle, rather than in addition to that penalty. This Order is usable with a Servitor Comrade.
 
@@ -3537,7 +3769,13 @@ Intelligence Tech
 
 #### Unwind the Machine-Cant Secrets
 
-Type: Order (Full Action) Prerequisites: Adeptus Mechanicus, Common Lore (Adeptus Mechanicus) +20, Forbidden Lore (Archeotech) Aptitudes: Intelligence, Tech Effect: In the 41st Millennium, technology is ill-understood, and even familiar devices often contain functions unknown to all but the initiates of the Omnissiah.
+Type: Order (Full Action)
+
+Prerequisites: Adeptus Mechanicus, Common Lore (Adeptus Mechanicus) +20, Forbidden Lore (Archeotech)
+
+Aptitudes: Intelligence, Tech
+
+Effect: In the 41st Millennium, technology is ill-understood, and even familiar devices often contain functions unknown to all but the initiates of the Omnissiah.
 
 This Order can be used whenever the character interacts with a new piece of archeotech, xenotech, or other unfamiliar machinery. So long as the Comrade is within communication range, the character can command him to assist in unwinding the complex metal riddle that conceals the device’s purpose; he may make a Routine (+20) Forbidden Lore (Archeotech) Test to discover the machine’s function. If he succeeds on this Test, he not only determines the device’s purpose, but also gains a +20 bonus on any Tech-Uses Tests he makes involving the device until the end of the encounter. This Order is usable with a Servitor Comrade.
 
@@ -3549,13 +3787,25 @@ These Orders represent the fiery oratory of a trained preacher from the Adeptus 
 
 #### Cleanse with Fire!
 
-Type: Order (Half Action) Prerequisites: Scholastic Lore (Imperial Creed), Weapon Training (Flame) Aptitudes: Ballistic Skill, Offence Effect: The character has ensured his Comrade is equipped with the necessary tools to create and maintain his battlepyres. Thanks to these efforts, the comrade carries a hand flamer, burning brazier, censer full of igniferous fluids, or similar tool of cleansing and purification. When commanded, the Comrade joins his effort to the fiery assaults of the character to bring burning light into the darkness of enemy forces, to ensure its continued flame.
+Type: Order (Half Action)
+
+Prerequisites: Scholastic Lore (Imperial Creed), Weapon Training (Flame)
+
+Aptitudes: Ballistic Skill, Offence
+
+Effect: The character has ensured his Comrade is equipped with the necessary tools to create and maintain his battlepyres. Thanks to these efforts, the comrade carries a hand flamer, burning brazier, censer full of igniferous fluids, or similar tool of cleansing and purification. When commanded, the Comrade joins his effort to the fiery assaults of the character to bring burning light into the darkness of enemy forces, to ensure its continued flame.
 
 The character can issue this Order whenever any enemy within 10 meters of the character’s Comrade is on fire. Until this character’s next Turn, the chosen foe suffers a –20 penalty on any Tests to extinguish its flames, and suffers an additional 1d5 Damage from the effects of the Flame Quality whenever it affects him. The character’s Comrade must be in Cohesion to enact this Order.
 
 #### Cower Not Before the Enemy!
 
-Type: Sweeping Order (Free Action) Prerequisites: Ministorum Priest or 10+ Insanity Points Aptitudes: Fellowship, Leadership Effect: The Imperium has no room for shirkers or the dereliction of duty, and it is one of the duties of a battle preacher to see that every soldier gives his all in the God- Emperor’s wars. Hesitation and flight have no place among the actions of a right-thinking soldier, and the fiery rhetoric of the Adeptus Ministorum serves to remind even the most petrified warrior of his duty to the Imperial Guard.
+Type: Sweeping Order (Free Action)
+
+Prerequisites: Ministorum Priest or 10+ Insanity Points
+
+Aptitudes: Fellowship, Leadership
+
+Effect: The Imperium has no room for shirkers or the dereliction of duty, and it is one of the duties of a battle preacher to see that every soldier gives his all in the God- Emperor’s wars. Hesitation and flight have no place among the actions of a right-thinking soldier, and the fiery rhetoric of the Adeptus Ministorum serves to remind even the most petrified warrior of his duty to the Imperial Guard.
 
 Table 3–6: Priest Orders
 
@@ -3563,13 +3813,25 @@ As part of this Order, the character must make a Challenging (+0) Charm or Comma
 
 #### Do Not Wait for Death!
 
-Type: Sweeping Order (Free Action) Prerequisites: Command +10, Ministorum Priest Aptitudes: Fellowship, Leadership Effect: There is no mortal figure held in higher esteem across the Imperium than the warrior-martyr, who deals death as easily as he accepts it. The Adeptus Ministorum trains its preachers to seek to evoke this ideal among even the most hesitant. Those who are most skilled in rhetoric can inspire feats of nearsuicidal bravery from those around them, encouraging them to lay aside all doubt in the prosecution of their cause.
+Type: Sweeping Order (Free Action)
+
+Prerequisites: Command +10, Ministorum Priest
+
+Aptitudes: Fellowship, Leadership
+
+Effect: There is no mortal figure held in higher esteem across the Imperium than the warrior-martyr, who deals death as easily as he accepts it. The Adeptus Ministorum trains its preachers to seek to evoke this ideal among even the most hesitant. Those who are most skilled in rhetoric can inspire feats of nearsuicidal bravery from those around them, encouraging them to lay aside all doubt in the prosecution of their cause.
 
 As part of this Order, the character must make a Hard (–20) Charm or Command Test. If he succeeds, all Comrades in communication range leap to the fore of the battle, intercepting blows meant for their brethren without regard for their own lives. Until the end of this character’s next Turn, as long as a character’s Comrade is in cohesion with him, the Comrade is struck instead of the character with any attack that would have hit the character. However, if the Attack Test result was a double, the Attack hits the character and is resolved normally.
 
 #### Let the Creed Resound!
 
-Type: Passive Prerequisites: Command +10, Ministorum Priest Aptitudes: Fellowship, Leadership Effect: Even the best orator must be heard in order to have an effect—a requirement often difficult to meet on a chaotic battlefield. To overcome this barrier, the character has trained his Comrade to relay his words so that they may be more easily passed through the ranks of the Imperial Guard.
+Type: Passive
+
+Prerequisites: Command +10, Ministorum Priest
+
+Aptitudes: Fellowship, Leadership
+
+Effect: Even the best orator must be heard in order to have an effect—a requirement often difficult to meet on a chaotic battlefield. To overcome this barrier, the character has trained his Comrade to relay his words so that they may be more easily passed through the ranks of the Imperial Guard.
 
 As long as this character’s Comrade is in Cohesion with him, the character counts as being equipped with a Laud Hailer, and can affect up to twice the normal number of subjects with his Interaction Skill Tests. This effect stacks with Talents such as Master Orator.
 
@@ -3609,13 +3871,25 @@ These Orders are derived from the Departmento Munitorumapproved training regimen
 
 #### Cut Loose!
 
-Type: Order (Half Action) Prerequisites: Strength 35, Ogryn Comrade Aptitudes: Ballistic Skill, Offence Effect: Ogryns are notorious among the quartermasters of the Imperial Guard for their prodigious expenditure of ammunition. They rarely, if ever, seem to grasp such concepts of “burst fire” or “aiming,” and sometimes unload full clips into empty air when startled. The most disciplined among their number (for what such a label is worth), and others who work with these massive warriors, can occasionally manage to convince their Comrades to keep the barrels of their ripper guns pointing directly towards the enemy. Though they cannot curb their Comrades’ tendency to overexpend ammunition, this habit can still be made to serve the Imperium, as the wild hail of bullets makes it difficult to evade any more carefully placed fire.
+Type: Order (Half Action)
+
+Prerequisites: Strength 35, Ogryn Comrade
+
+Aptitudes: Ballistic Skill, Offence
+
+Effect: Ogryns are notorious among the quartermasters of the Imperial Guard for their prodigious expenditure of ammunition. They rarely, if ever, seem to grasp such concepts of “burst fire” or “aiming,” and sometimes unload full clips into empty air when startled. The most disciplined among their number (for what such a label is worth), and others who work with these massive warriors, can occasionally manage to convince their Comrades to keep the barrels of their ripper guns pointing directly towards the enemy. Though they cannot curb their Comrades’ tendency to overexpend ammunition, this habit can still be made to serve the Imperium, as the wild hail of bullets makes it difficult to evade any more carefully placed fire.
 
 As part of this order, the character’s Comrade wildly unloads as many shots as possible; until the end of the Turn, enemies must re-roll successful Dodge Tests made to avoid attacks by the character. The character’s Comrade must be within Cohesion for him to enact this Order.
 
 #### Get Behind Me!
 
-Type: Order (Half Action) Prerequisites: Toughness 50, Ogryn, non-Ogryn Comrade Aptitudes: Toughness, Defence Effect: Although Ogryns are famously protective of their brothers-in-arms, they are not similarly renowned for taking initiative in their defence of these wards. It usually falls to an Ogryn’s squad mates to determine how his strength and bulk can best shield them in any given situation. However, there are exceptions—Ogryns with the ability to think on
+Type: Order (Half Action)
+
+Prerequisites: Toughness 50, Ogryn, non-Ogryn Comrade
+
+Aptitudes: Toughness, Defence
+
+Effect: Although Ogryns are famously protective of their brothers-in-arms, they are not similarly renowned for taking initiative in their defence of these wards. It usually falls to an Ogryn’s squad mates to determine how his strength and bulk can best shield them in any given situation. However, there are exceptions—Ogryns with the ability to think on
 
 Table 3–7: Ogryn Orders
 
@@ -3633,13 +3907,25 @@ The Ogryn’s Comrade moves behind his massive ally. While sheltered in this way
 
 #### Take ‘em Down!
 
-Type: Order (Half Action) Prerequisites: Strength 45, Ogryn Aptitudes: Strength, Offence Effect: The great strength of an Ogryn’s blows can slay almost any foe, but sometimes particularly nimble foes can still prove difficult to kill as they evade strike after strike. An Ogryn frustrated in this way can call upon the aid of his Comrade to help pin down a mobile foe or bowl the enemy over. Once put on the ground and slammed by the full weight of an Ogryn moments later, the enemy rarely gets back up.
+Type: Order (Half Action)
+
+Prerequisites: Strength 45, Ogryn
+
+Aptitudes: Strength, Offence
+
+Effect: The great strength of an Ogryn’s blows can slay almost any foe, but sometimes particularly nimble foes can still prove difficult to kill as they evade strike after strike. An Ogryn frustrated in this way can call upon the aid of his Comrade to help pin down a mobile foe or bowl the enemy over. Once put on the ground and slammed by the full weight of an Ogryn moments later, the enemy rarely gets back up.
 
 As part of this Order, the character’s Comrade moves to engage one foe within his Charge Move distance. The target must make a Challenging (+0) Dodge Test or be knocked Prone. This character’s Comrade must be in Cohesion to enact this Order.
 
 #### Thump ‘em!
 
-Type: Order (Half Action) Prerequisites: Ogryn, Ogryn Comrade, Frenzy Aptitudes: Weapon Skill, Offence Effect: If the power of one Ogryn striking a target is deadly, then surely any two Ogryns that manage to coordinate their blows are a force to be reckoned with. Although no Ogryn tolerates long hours of combat drills with anything resembling good grace, sometimes the basic concepts nevertheless sink into their thick skulls with startling effect.
+Type: Order (Half Action)
+
+Prerequisites: Ogryn, Ogryn Comrade, Frenzy
+
+Aptitudes: Weapon Skill, Offence
+
+Effect: If the power of one Ogryn striking a target is deadly, then surely any two Ogryns that manage to coordinate their blows are a force to be reckoned with. Although no Ogryn tolerates long hours of combat drills with anything resembling good grace, sometimes the basic concepts nevertheless sink into their thick skulls with startling effect.
 
 The next melee attack Action the character undertake inflicts an additional +4 Damage and gains the Concussive (0) Quality. The character’s Comrade must be in Cohesion to enact this Order.
 
@@ -3661,13 +3947,25 @@ These Orders are derived from the Departmento Munitorumapproved training regimen
 
 #### Distance, Elevation, Wind Speed?
 
-Type: Order (Full Action) Prerequisites: Perception 35, Ratling Comrade Aptitudes: Ballistic Skill, Fieldcraft Effect: At the utmost extremes of a weapon’s effective firing distance, even the slightest variable in environmental conditions can throw off the accuracy of a shot. Hitting a target at these ranges is as much logic and mathematics as aim, but a well-trained Comrade can help the character quickly determine any adjustments necessary to place his shot.
+Type: Order (Full Action)
+
+Prerequisites: Perception 35, Ratling Comrade
+
+Aptitudes: Ballistic Skill, Fieldcraft
+
+Effect: At the utmost extremes of a weapon’s effective firing distance, even the slightest variable in environmental conditions can throw off the accuracy of a shot. Hitting a target at these ranges is as much logic and mathematics as aim, but a well-trained Comrade can help the character quickly determine any adjustments necessary to place his shot.
 
 On any Turn in which the character’s Comrade has enacted this Order, the character’s ranged weapons treat targets out to three times their weapon’s Range as being at Long Range, and treat targets beyond four times their weapon’s Range as being at Extreme Range. The character’s Comrade must be in Cohesion to enact this Order.
 
 #### Keep Them Off Balance!
 
-Type: Order (Half Action) Prerequisites: Agility 40, Ratling Comrade Aptitudes: Agility, Finesse Effect: The best Ratling fighters are masters of misdirection and improvisation, and they often pass these skills on to their Comrades. Working as a well-honed team, the character and his Comrade create openings for each other’s attacks, and then ruthlessly exploit them.
+Type: Order (Half Action)
+
+Prerequisites: Agility 40, Ratling Comrade
+
+Aptitudes: Agility, Finesse
+
+Effect: The best Ratling fighters are masters of misdirection and improvisation, and they often pass these skills on to their Comrades. Working as a well-honed team, the character and his Comrade create openings for each other’s attacks, and then ruthlessly exploit them.
 
 This Order can only be issued after the character has inflicted Damage an enemy with an attack. When the character’s Comrade enacts this Order, the enemy Damaged by the character’s attack must make a Challenging (+0) Toughness Test; if he fails, he is Stunned for one Round. The character’s Comrade must be in Cohesion to enact this Order.
 
@@ -3675,11 +3973,23 @@ Table 3–8: Ratling Orders
 
 #### Hostiles Detected!
 
-Type: Sweeping Order (Special) Prerequisites: Perception 40, Ratling Aptitudes: Perception, Fieldcraft Effect: The keen eyes of a Ratling have more uses than simply bringing down distant targets. The character may issue this Order when one or more of the other Player Characters have been Surprised. All Comrades affected by this Order immediately spend a Half Action to benefit from cover as if they had been issued the Take Cover! Generic Order, even if their controlling Player Character was Surprised and cannot act.
+Type: Sweeping Order (Special)
+
+Prerequisites: Perception 40, Ratling
+
+Aptitudes: Perception, Fieldcraft
+
+Effect: The keen eyes of a Ratling have more uses than simply bringing down distant targets. The character may issue this Order when one or more of the other Player Characters have been Surprised. All Comrades affected by this Order immediately spend a Half Action to benefit from cover as if they had been issued the Take Cover! Generic Order, even if their controlling Player Character was Surprised and cannot act.
 
 #### They’ll Never Know What Hit Them!
 
-Type: Order (Half or Full Action) Prerequisites: Ratling, Ratling Comrade, Stealth +10 Aptitudes: Agility, Fieldcraft Effect: The character has trained his Comrade to cover his tracks, set up blinds, and provide diversions for any searching eyes from the enemy camp. When working together, the two soldiers can pass unseen through nearly any terrain to arrive at the perfect sniper’s perch, then rain shot after shot onto their vulnerable targets without being spotted.
+Type: Order (Half or Full Action)
+
+Prerequisites: Ratling, Ratling Comrade, Stealth +10
+
+Aptitudes: Agility, Fieldcraft
+
+Effect: The character has trained his Comrade to cover his tracks, set up blinds, and provide diversions for any searching eyes from the enemy camp. When working together, the two soldiers can pass unseen through nearly any terrain to arrive at the perfect sniper’s perch, then rain shot after shot onto their vulnerable targets without being spotted.
 
 As part of this Action, the character’s Comrade must expend a Half Action, or a Full Action if the character has made an attack since the beginning of his last Turn. All attempts to spot the character or his Comrade suffer a –20 penalty during any Round in which the character’s Comrade has enacted this Order. This Order can be issued outside of combat, in which case its effects can be assumed to apply until the Comrade ceases to work at providing concealment. The character’s Comrade must be in Cohesion to enact this Order.
 
@@ -3715,19 +4025,37 @@ These Orders are used to direct Servitor Comrades, such as those possessed by a 
 
 #### Armour Negation Protocols
 
-Type: Order (Half Action) Prerequisites: Lathe-pattern Breacher Servitor Comrade Aptitudes: Weapon Skill, Offence Effect: The necessities of war require the Imperium to not only muster every weapon in its arsenal, but to make weapons of its tools if this proves insufficient. Although breacher servitors are primarily intended for use in mining operations, the powerful drills that make them capable of piercing the roots of mountains are just as capable of punching through the armour of enemy troops should their master wish it.
+Type: Order (Half Action)
+
+Prerequisites: Lathe-pattern Breacher Servitor Comrade
+
+Aptitudes: Weapon Skill, Offence
+
+Effect: The necessities of war require the Imperium to not only muster every weapon in its arsenal, but to make weapons of its tools if this proves insufficient. Although breacher servitors are primarily intended for use in mining operations, the powerful drills that make them capable of piercing the roots of mountains are just as capable of punching through the armour of enemy troops should their master wish it.
 
 The character’s melee attacks gain +5 Penetration until the end of the Turn. The character’s Comrade must be in Cohesion to enact this Order.
 
 #### Attack Pattern Gladius Ultra
 
-Type: Attack Order (Half Action) Prerequisites: Clipaeus-class Combat Servitor Comrade Aptitudes: None Effect: The primary function of a Clipaeus-class Combat Servitor is to defend its assigned master, a goal which it pursues with ruthless efficiency. Once cleared for action by a brief directive, it unleashes an unrelenting series of brutal jabs and thrusts with its potent electro-gladius, slaying or incapacitating any who presume to threaten its charge.
+Type: Attack Order (Half Action)
+
+Prerequisites: Clipaeus-class Combat Servitor Comrade
+
+Aptitudes: None
+
+Effect: The primary function of a Clipaeus-class Combat Servitor is to defend its assigned master, a goal which it pursues with ruthless efficiency. Once cleared for action by a brief directive, it unleashes an unrelenting series of brutal jabs and thrusts with its potent electro-gladius, slaying or incapacitating any who presume to threaten its charge.
 
 As part of this Order, the character’s Comrade makes a Standard Melee Attack Action against a target within melee range. The character’s Comrade must be within communication range to enact this Order. If it is also in Cohesion, it gains a +10 bonus to its Weapon Skill Test.
 
 #### Attack Pattern Pugnis Furioso
 
-Type: Order (Half Action) Prerequisites: Pugnis-class Combat Servitor Comrade Aptitudes: None Effect: The Pugnis-class Combat Servitor is a common sight on battlefields throughout the galaxy, as are the torn and battered corpses left crushed by its heavy servo-fists. Tech- Priests assigned to combat duties quickly learn how best to coordinate their attacks with the massive strength behind these blows. Those with the resources and training to control several such servitors find some basic adjustments to the servitors’ default attack patterns provide even more impressive results
+Type: Order (Half Action)
+
+Prerequisites: Pugnis-class Combat Servitor Comrade
+
+Aptitudes: None
+
+Effect: The Pugnis-class Combat Servitor is a common sight on battlefields throughout the galaxy, as are the torn and battered corpses left crushed by its heavy servo-fists. Tech- Priests assigned to combat duties quickly learn how best to coordinate their attacks with the massive strength behind these blows. Those with the resources and training to control several such servitors find some basic adjustments to the servitors’ default attack patterns provide even more impressive results
 
 <!-- page 117 -->
 
@@ -3785,7 +4113,13 @@ The character gains a +5 bonus to Weapon Skill Tests for Melee Attacks and infli
 
 #### Barrier Removal Process
 
-Type: Order (Full Action) Prerequisites: Lathe-pattern Breacher Servitor Comrade Aptitudes: None Effect: Whether working in a mine or tearing open the walls of a heretic fortress, the diamond-tipped drills of a Lathe-pattern Breacher Servitor have few equals for efficiency or power. Such a servitor can work ceaselessly for days to excavate a vast tunnel, or force entry to a fortified bunker in mere minutes.
+Type: Order (Full Action)
+
+Prerequisites: Lathe-pattern Breacher Servitor Comrade
+
+Aptitudes: None
+
+Effect: Whether working in a mine or tearing open the walls of a heretic fortress, the diamond-tipped drills of a Lathe-pattern Breacher Servitor have few equals for efficiency or power. Such a servitor can work ceaselessly for days to excavate a vast tunnel, or force entry to a fortified bunker in mere minutes.
 
 As part of this Order, the character’s Comrade begins drilling through a wall or other obstructing surface. It continues to spend Full Actions enacting this Order until instructed to do otherwise or until it has completely bored through whatever barrier or surface it was set upon. The
 
@@ -3801,7 +4135,13 @@ rate is doubled, while it may be halved or further reduced by reinforced or hard
 
 #### Bastion Protocols
 
-Type: Order (Half Action) Prerequisites: Servitor Comrade Aptitudes: Intelligence, Defence Effect: Many Tech-Priests add basic bodyguard protocols to the servitors they control, so that their lives and knowledge can be preserved at a minimal cost in resources.
+Type: Order (Half Action)
+
+Prerequisites: Servitor Comrade
+
+Aptitudes: Intelligence, Defence
+
+Effect: Many Tech-Priests add basic bodyguard protocols to the servitors they control, so that their lives and knowledge can be preserved at a minimal cost in resources.
 
 The character orders his Servitor to protect him; until he gives the Servitor the signal to stand down as a Free Action, whenever an attack would strike him, it strikes the Servitor, and vice-versa. The Servitor must be in Cohesion to enact this Order.
 
@@ -3809,31 +4149,61 @@ The character orders his Servitor to protect him; until he gives the Servitor th
 
 #### Combat Mnemo-Analysis
 
-Type: Order (Full Action) Prerequisites: Scrutiny +10, Servitor Comrade Aptitudes: Perception, Knowledge Effect: The addition of mnemo-analysis capabilities is a favoured choice among the myriad common adjustments and recalibrations possible for servitors among the Tech-Priests who serve with the Imperial Guard. When outfitted with the appropriate optical enhancements and other upgrades, a servitor becomes capable of providing valuable metrics on the combat style and manoeuvres of any enemy on the battlefield. This data is provided to its master in a number of arcane ways, from brief bursts of Techna-Lingua code phrases to voxtransmissions sent to a matching mnemo-implant installed in the Tech-Priest’s skull. Once gathered, this information makes it all but impossible for the enemy under analysis to surprise the Tech-Priest or act in a way he cannot counter.
+Type: Order (Full Action)
+
+Prerequisites: Scrutiny +10, Servitor Comrade
+
+Aptitudes: Perception, Knowledge
+
+Effect: The addition of mnemo-analysis capabilities is a favoured choice among the myriad common adjustments and recalibrations possible for servitors among the Tech-Priests who serve with the Imperial Guard. When outfitted with the appropriate optical enhancements and other upgrades, a servitor becomes capable of providing valuable metrics on the combat style and manoeuvres of any enemy on the battlefield. This data is provided to its master in a number of arcane ways, from brief bursts of Techna-Lingua code phrases to voxtransmissions sent to a matching mnemo-implant installed in the Tech-Priest’s skull. Once gathered, this information makes it all but impossible for the enemy under analysis to surprise the Tech-Priest or act in a way he cannot counter.
 
 When this Order is enacted, the character designates a single foe within his line of sight as the target. Until the beginning of the character’s next Turn, the target suffers a –20 penalty to Dodge and Parry Tests to evade the character’s attacks, and the character gains a +20 bonus to Dodge and Parry Tests to avoid the target’s attacks. The character’s Comrade must be in Cohesion to enact this Order.
 
 #### Emergency Overrides
 
-Type: Order (Full Action) Prerequisites: Servitor Comrade, Tech-Use +10 Aptitudes: Intelligence, Tech Effect: As servitors become damaged working in the hazardous conditions of the battlefield, the efficiency of their masters drop drastically. A damaged servitor is more a hindrance than an aid, which is an intolerable situation to the demands of the Imperial war machine. For this reason, many among the Adeptus Mechanicus integrate emergency compensators and power sources into their servitors to allow them to serve through severe damage. These measures can be more destructive in the long term than the damage they mitigate, but this trade off is often deemed acceptable in the heat of battle.
+Type: Order (Full Action)
+
+Prerequisites: Servitor Comrade, Tech-Use +10
+
+Aptitudes: Intelligence, Tech
+
+Effect: As servitors become damaged working in the hazardous conditions of the battlefield, the efficiency of their masters drop drastically. A damaged servitor is more a hindrance than an aid, which is an intolerable situation to the demands of the Imperial war machine. For this reason, many among the Adeptus Mechanicus integrate emergency compensators and power sources into their servitors to allow them to serve through severe damage. These measures can be more destructive in the long term than the damage they mitigate, but this trade off is often deemed acceptable in the heat of battle.
 
 As part of this Order, the character issuing it must choose one of his Servitor Comrades who is Wounded and make a Routine (+20) Tech-Use Test. If he succeeds, the Comrade engages its fail-safes and can act as if it was not Wounded or Dead until the end of the encounter, regardless of any further damage it suffers. At the end of the encounter, the Tech-Priest must make a Hard (–20) Tech-Use Test to compensate for this dangerous straining of its systems; if he succeeds, the Servitor becomes Wounded, but if he fails, it collapses into a pile of scrap and blood, dead and unsuitable for further use. The character’s Comrade must be in Cohesion to enact this Order.
 
 #### Flame Sweep Initiation
 
-Type: Attack Order (Half Action) Prerequisites: Incendio-class Gun Servitor Comrade Aptitudes: None Effect: The Imperial Guard typically relies on dedicated weapon specialists trained in the use of flame weapons to flush enemies from their bunkers and trenches, and to put fire to their lesser fortifications. When assisted by Incendioclass Gun Servitors, this task can be accomplished where such specialists are unavailable, or when they must perform other battlefield roles. Gun servitors are an efficient alternative to ordinary troopers, who bring with them the concerns of morale or frailty common to mortal flesh.
+Type: Attack Order (Half Action)
+
+Prerequisites: Incendio-class Gun Servitor Comrade
+
+Aptitudes: None
+
+Effect: The Imperial Guard typically relies on dedicated weapon specialists trained in the use of flame weapons to flush enemies from their bunkers and trenches, and to put fire to their lesser fortifications. When assisted by Incendioclass Gun Servitors, this task can be accomplished where such specialists are unavailable, or when they must perform other battlefield roles. Gun servitors are an efficient alternative to ordinary troopers, who bring with them the concerns of morale or frailty common to mortal flesh.
 
 As part of this Order, the character’s Comrade makes a Standard Ranged Attack Action with its integrated flamer. Enemies in the area of effect can attempt to avoid the attack with a Challenging (+0) Agility Test, as normal.
 
 #### Heavy Firepower Assault
 
-Type: Attack Order (Full Action) Prerequisites: Jovian-pattern Gun Servitor Comrade Aptitudes: None Effect: The big guns of the Imperial Guard are numberless, from the vaunted Deathstrike Missile Launchers and the mighty Earthshaker batteries of the artillery regiments, all the way down to the man-portable weapons carried by the heavy weapon teams of an infantry squad. However, all of these weapons have their origins in the forges of the Adeptus Mechanicus, and they have their own delivery platforms to use.
+Type: Attack Order (Full Action)
+
+Prerequisites: Jovian-pattern Gun Servitor Comrade
+
+Aptitudes: None
+
+Effect: The big guns of the Imperial Guard are numberless, from the vaunted Deathstrike Missile Launchers and the mighty Earthshaker batteries of the artillery regiments, all the way down to the man-portable weapons carried by the heavy weapon teams of an infantry squad. However, all of these weapons have their origins in the forges of the Adeptus Mechanicus, and they have their own delivery platforms to use.
 
 As part of this Order, the character’s Comrade takes a Standard Ranged Attack Action, Semi-Auto Burst Action, or Full Auto Burst Action with one weapon against a target within range of that weapon. The character’s Comrade must be within Cohesion to enact this Order.
 
 #### Heavy Suppression Barrage
 
-Type: Attack Order (Full Action) Prerequisites: Jovian-pattern Gun Servitor Comrade Aptitudes: Ballistic Skill, Offence Effect: Gun Servitors can make use of their integrated weapons as easily as a trained gunner. Servitors equipped with the appropriate weaponry can lay down withering hails of suppressive fire unmatched by the common soldiery.
+Type: Attack Order (Full Action)
+
+Prerequisites: Jovian-pattern Gun Servitor Comrade
+
+Aptitudes: Ballistic Skill, Offence
+
+Effect: Gun Servitors can make use of their integrated weapons as easily as a trained gunner. Servitors equipped with the appropriate weaponry can lay down withering hails of suppressive fire unmatched by the common soldiery.
 
 This Order can only be issued to Servitor Comrades outfitted with a weapon capable of semi- or fully automatic fire. As part of this Order, the character designates a kill zone, which is any general area, such as a corridor or tree line, that encompasses a 45 degree arc in the direction the Comrade is facing. Then, as part of the Order, the Comrade unleashes Suppressing Fire as detailed on page 248 of the Only War Core Rulebook.
 
@@ -3841,13 +4211,25 @@ This Order can only be issued to Servitor Comrades outfitted with a weapon capab
 
 #### Interdiction Manoeuvre Pattern
 
-Type: Order (Full Action) Prerequisites: Clipaeus-class Combat Servitor Comrade Aptitudes: Weapon Skill, Defence Effect: The advanced bodyguard protocols imprinted in the Clipaeus-class of servitors grants them unparalleled ability to respond to approaching threats. When placed on alert status by the commands of their master, they wait for attackers to approach, then explode into motion with a swift and deadly pre-emptive strike.
+Type: Order (Full Action)
+
+Prerequisites: Clipaeus-class Combat Servitor Comrade
+
+Aptitudes: Weapon Skill, Defence
+
+Effect: The advanced bodyguard protocols imprinted in the Clipaeus-class of servitors grants them unparalleled ability to respond to approaching threats. When placed on alert status by the commands of their master, they wait for attackers to approach, then explode into motion with a swift and deadly pre-emptive strike.
 
 The character gives his Servitor the directive to defend him. Until the beginning of the character’s next Turn, the first time an enemy approaches within 5 metres of the character, his Servitor moves to intercept and makes a Challenging (+0) Weapon Skill Test. If it succeeds, it inflicts a single hit on the target with its electro-gladius. If the approaching character was making a Charge Action against the character, his attack now targets the Servitor instead of his original target. The Servitor must be in Cohesion to enact this Order.
 
 #### Precision Firepower Delivery
 
-Type: Attack Order (Full Action) Prerequisites: Jovian-pattern Gun Servitor Comrade Aptitudes: Ballistic Skill, Finesse Effect: After extensive service, many Gun Servitors end up modified extensively with enhanced targeting protocols and data uplinks that enable pinpoint accuracy, allowing them to unleash their armament to devastating effect. The enhancements made to facilitate this are often unique to each servitor, as they must be integrated carefully with consideration to its optical implants and any relevant cybernetic systems installed in its master.
+Type: Attack Order (Full Action)
+
+Prerequisites: Jovian-pattern Gun Servitor Comrade
+
+Aptitudes: Ballistic Skill, Finesse
+
+Effect: After extensive service, many Gun Servitors end up modified extensively with enhanced targeting protocols and data uplinks that enable pinpoint accuracy, allowing them to unleash their armament to devastating effect. The enhancements made to facilitate this are often unique to each servitor, as they must be integrated carefully with consideration to its optical implants and any relevant cybernetic systems installed in its master.
 
 This Order may only be issued to Servitor Comrades outfitted with a weapon capable of firing single shots. As part of this Order, the character’s Comrade makes a Standard Ranged Attack Action against a target within the range of its integrated heavy weapon, which is used for the attack. The Servitor must be in communication range to enact this Order.
 

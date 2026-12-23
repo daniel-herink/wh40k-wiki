@@ -3075,63 +3075,119 @@ The Heretic can find a complete listing of the Talents available in BLACK CRUSAD
 
 #### AIR OF AUTHORITY
 
-Tier: 1 Prerequisite: Fellowship 30 The character was born to command, either motivating or terrifying those under their charge. When making Command Skill Tests, the character may affect a number of targets equal to 10 times his Fellowship bonus. If the character has Minions (see page 135) they are also more devoted to him and add +10 to their Loyalty when in his presence. This talent has no effect on hostile targets, and only affects NPCs.
+Tier: 1
+
+Prerequisite: Fellowship 30
+
+The character was born to command, either motivating or terrifying those under their charge. When making Command Skill Tests, the character may affect a number of targets equal to 10 times his Fellowship bonus. If the character has Minions (see page 135) they are also more devoted to him and add +10 to their Loyalty when in his presence. This talent has no effect on hostile targets, and only affects NPCs.
 
 #### AMBIDEXTROUS
 
-Tier: 1 Prerequisite: Agility 30 This talent does not represent true ambidexterity so much as sufficient training with both hands to make the distinction mute. The character may use either hand equally well for any task, and does not suffer the –20 penalty for actions using his off hand. Special: When combined with the Two-Weapon Wielder Talent, the penalty for making attacks with both weapons in the same Turn drops to –10.
+Tier: 1
+
+Prerequisite: Agility 30
+
+This talent does not represent true ambidexterity so much as sufficient training with both hands to make the distinction mute. The character may use either hand equally well for any task, and does not suffer the –20 penalty for actions using his off hand. Special: When combined with the Two-Weapon Wielder Talent, the penalty for making attacks with both weapons in the same Turn drops to –10.
 
 #### ANCIENT WARRIOR
 
-Tier: 1 Prerequisite: Fellowship 35, Willpower 35 The character is either a veteran of the Long War or has served with those that have fought in its many wars down the centuries. Though the character does not need to be a
+Tier: 1
+
+Prerequisite: Fellowship 35, Willpower 35
+
+The character is either a veteran of the Long War or has served with those that have fought in its many wars down the centuries. Though the character does not need to be a
 
 Chaos Space Marine to take this talent it is rare for those outside their ranks to possess it. This Talent must be taken at Character Creation. The character can command special respect from other veterans of the Long War and gains a +10 to all Fellowship Tests and Skill Tests based on Fellowship when dealing with such NPCs. In addition, Chaos Space Marine Minions of the character increase their loyalty by +10. Long War weaponry is also easier for him to obtain and all weapons with the word “Legion” in the title count as one Availability category easier than normal (i.e. Rare becomes Scarce, Scarce becomes Average, etc.). Finally, veterans of the Long War are despised by the Imperium and the Adeptus Astartes especially, and should the character’s past become known by these powers it is likely to end in blood...
 
 #### ARMOUR-MONGER
 
-Tier: 2 Prerequisite: Intelligence 35, Tech-Use, Trade (Armourer) The character is a skilled armourer and constantly tinkers and improves his armour or keeps it in pristine shape by repairing the slightest Damage it sustains. With years of training the character has even learned to enhance the protection afforded by his armour and learned how to use it in its optimum fashion. The character increases the Armour Points of any armour he wears by 2 on all locations it would normally cover as long as he has at least an hour each day to clean and repair it or make minor modifications. This bonus applies only to armour worn by the character as it combines his training as much as his skill at armoury.
+Tier: 2
+
+Prerequisite: Intelligence 35, Tech-Use, Trade (Armourer)
+
+The character is a skilled armourer and constantly tinkers and improves his armour or keeps it in pristine shape by repairing the slightest Damage it sustains. With years of training the character has even learned to enhance the protection afforded by his armour and learned how to use it in its optimum fashion. The character increases the Armour Points of any armour he wears by 2 on all locations it would normally cover as long as he has at least an hour each day to clean and repair it or make minor modifications. This bonus applies only to armour worn by the character as it combines his training as much as his skill at armoury.
 
 <!-- page 120 -->
 
 #### ARMS MASTER
 
-Tier: 3 Prerequisite: Weapon Skill 40, Ballistic Skill 40, Weapon Training (any two) The Heretic is a true master of weapons and there is practically nothing he cannot pick up and use with ease, from boltguns to plasma pistol or powerblades to shock mauls. When the Heretic uses a weapon he is untrained in, he only suffers a –10 penalty, rather than a –20. The only exceptions to the Arms Master Talent are exotic weapons, which are so unusual or rare that they always require their own weapon training Talents to use without penalty and gain no bonus when combined with this talent.
+Tier: 3
+
+Prerequisite: Weapon Skill 40, Ballistic Skill 40, Weapon Training (any two)
+
+The Heretic is a true master of weapons and there is practically nothing he cannot pick up and use with ease, from boltguns to plasma pistol or powerblades to shock mauls. When the Heretic uses a weapon he is untrained in, he only suffers a –10 penalty, rather than a –20. The only exceptions to the Arms Master Talent are exotic weapons, which are so unusual or rare that they always require their own weapon training Talents to use without penalty and gain no bonus when combined with this talent.
 
 #### ASSASSIN STRIKE
 
-Tier: 3 Prerequisite: Agility 40, Acrobatics The character’s natural agility and graceful martial forms turn him into a dervish of death on the battlefield. After making a melee attack, a successful Acrobatics Skill Test allows the character to move at half rate as a Free Action. The character’s opponent does not receive a free attack resulting from this move. The character may only make this move once per round.
+Tier: 3
+
+Prerequisite: Agility 40, Acrobatics
+
+The character’s natural agility and graceful martial forms turn him into a dervish of death on the battlefield. After making a melee attack, a successful Acrobatics Skill Test allows the character to move at half rate as a Free Action. The character’s opponent does not receive a free attack resulting from this move. The character may only make this move once per round.
 
 #### BALEFUL DIRGE
 
-Tier: 2 Prerequisite: Disturbing Voice, Intimidate+10 The character can sing an unnatural droning dirge which makes the skin of those nearby crawl and their minds shy away from its discordant notes. Singing the dirge takes some concentration and requires a Half Action each round to maintain. All creatures which can hear the character within a 30-metre radius must make a Willpower Test or suffer a –10 on their next roll. As long as the dirge is maintained, all those affected by it must test each turn to see if they suffer its effects. Once a creature passes a Willpower Test however, it has completely overcome the dirge and is not affected by it for the remainder of the encounter.
+Tier: 2
+
+Prerequisite: Disturbing Voice, Intimidate+10
+
+The character can sing an unnatural droning dirge which makes the skin of those nearby crawl and their minds shy away from its discordant notes. Singing the dirge takes some concentration and requires a Half Action each round to maintain. All creatures which can hear the character within a 30-metre radius must make a Willpower Test or suffer a –10 on their next roll. As long as the dirge is maintained, all those affected by it must test each turn to see if they suffer its effects. Once a creature passes a Willpower Test however, it has completely overcome the dirge and is not affected by it for the remainder of the encounter.
 
 #### BASTION OF IRON WILL
 
-Tier: 3 Prerequisite: Psy Rating, Strong Minded, Willpower 40 The character’s sheer willpower and psychic focus have become one and the same over years of practice and training, such that their combined use is second nature. The character adds 5 x his Psy Rating on any Opposed Test involving defending against the Psyniscience Skill or Psychic Powers.
+Tier: 3
+
+Prerequisite: Psy Rating, Strong Minded, Willpower 40
+
+The character’s sheer willpower and psychic focus have become one and the same over years of practice and training, such that their combined use is second nature. The character adds 5 x his Psy Rating on any Opposed Test involving defending against the Psyniscience Skill or Psychic Powers.
 
 #### BATTLE RAGE
 
-Tier: 2 Prerequisite: Frenzy Long experience and indomitable will have allowed the character to master the beast within; directing its rage while keeping his head despite the howling bloodlust in his mind. The character may Parry while frenzied. In addition such is the character’s control he may reroll a failed roll to snap out of Frenzy or resist entering Frenzy if he so chooses.
+Tier: 2
+
+Prerequisite: Frenzy
+
+Long experience and indomitable will have allowed the character to master the beast within; directing its rage while keeping his head despite the howling bloodlust in his mind. The character may Parry while frenzied. In addition such is the character’s control he may reroll a failed roll to snap out of Frenzy or resist entering Frenzy if he so chooses.
 
 #### BERSERK CHARGE
 
-Tier: 1 Prerequisite: None The character has learned to put the whole force of his momentum behind his weapon blows and when the character charges into combat, few can stand before him. If the character uses the Charge Action, he gains a +30 bonus to Weapon Skill instead of +20.
+Tier: 1
+
+Prerequisite: None
+
+The character has learned to put the whole force of his momentum behind his weapon blows and when the character charges into combat, few can stand before him. If the character uses the Charge Action, he gains a +30 bonus to Weapon Skill instead of +20.
 
 #### BETRAYER
 
-Tier: 2 Prerequisite: Cold Hearted, Intimidate The character has little regard for the lives of others should it advance his goals. Once per game session the character may kill either an allied NPC (i.e. an NPC which is openly friendly toward the PC and trusts him) or one of his own Minions. Such calculated cruelty boosts the Heretic’s reputation, granting him a +10 bonus on his next Infamy Test if the victim was an NPC and +20 if it was a Minion (and harder to replace). Killing NPCs and Minions usually has consequences as well which should be determined by the GM.
+Tier: 2
+
+Prerequisite: Cold Hearted, Intimidate
+
+The character has little regard for the lives of others should it advance his goals. Once per game session the character may kill either an allied NPC (i.e. an NPC which is openly friendly toward the PC and trusts him) or one of his own Minions. Such calculated cruelty boosts the Heretic’s reputation, granting him a +10 bonus on his next Infamy Test if the victim was an NPC and +20 if it was a Minion (and harder to replace). Killing NPCs and Minions usually has consequences as well which should be determined by the GM.
 
 #### BLADEMASTER
 
-Tier: 3 Prerequisite: Weapon Skill 30, Weapon Training (any melee) The character’s mastery of bladed weapons and his martial disciplines has no peer. When attacking with any bladed weapon, including chainswords, axes, and powerswords, the character may reroll one missed attack per round.
+Tier: 3
+
+Prerequisite: Weapon Skill 30, Weapon Training (any melee)
+
+The character’s mastery of bladed weapons and his martial disciplines has no peer. When attacking with any bladed weapon, including chainswords, axes, and powerswords, the character may reroll one missed attack per round.
 
 #### BLADE DANCER
 
-Tier: 3 Prerequisite: Weapon Skill 40, Two-Weapon Wielder (Melee) The character has mastered the difficult ability to wield a blade or other melee weapon in either hand making expert simultaneous attacks as he weaves a deadly pattern of steel. When armed with two singled handed melee weapons with the Balanced Quality, the character reduces the penalties for Two-Weapon Fighting (see page 243) by 10 (so –20 would drop to –10). If taken with the Ambidextrous Talent, this drops the penalty to +0.
+Tier: 3
+
+Prerequisite: Weapon Skill 40, Two-Weapon Wielder (Melee)
+
+The character has mastered the difficult ability to wield a blade or other melee weapon in either hand making expert simultaneous attacks as he weaves a deadly pattern of steel. When armed with two singled handed melee weapons with the Balanced Quality, the character reduces the penalties for Two-Weapon Fighting (see page 243) by 10 (so –20 would drop to –10). If taken with the Ambidextrous Talent, this drops the penalty to +0.
 
 #### BLASPHEMOUS INCANTATION
 
-Tier: 3 Prerequisite: Psy Rating As a realm of coherent thought and tangible emotion, the warp is influenced by the minds of mortals. Using complex formulae and ritualistic incantations to focus and direct thoughts, a mortal mind can exert influence over the Immaterium more easily. However, the tiniest slip in focus and concentration, the slightest mispronunciation in the incantation, can result in the warp being unleashed in a dangerous and destructive manner. Using a power with an incantation increases the Focus Power Test by a Half Action, as the psyker requires a few moments to speak the required words. Powers for which the Focus Power Test takes a Reaction cannot be used with an invocation. Using a power with an invocation grants the psyker a +1 bonus to his
+Tier: 3
+
+Prerequisite: Psy Rating
+
+As a realm of coherent thought and tangible emotion, the warp is influenced by the minds of mortals. Using complex formulae and ritualistic incantations to focus and direct thoughts, a mortal mind can exert influence over the Immaterium more easily. However, the tiniest slip in focus and concentration, the slightest mispronunciation in the incantation, can result in the warp being unleashed in a dangerous and destructive manner. Using a power with an incantation increases the Focus Power Test by a Half Action, as the psyker requires a few moments to speak the required words. Powers for which the Focus Power Test takes a Reaction cannot be used with an invocation. Using a power with an invocation grants the psyker a +1 bonus to his
 
 <!-- page 121 -->
 
@@ -3139,33 +3195,61 @@ Psy Rating, after determining Psychic Strength. This bonus to PR does not influe
 
 #### BLIND FIGHTING
 
-Tier: 1 Prerequisite: Perception 30 Years of practice and development of other senses allows the character to fight in close combat without the benefit of sight. This talent reduces all penalties for fighting with a melee weapon while suffering from obscured vision by half (rounded up), permitting the character to fight in fog, smoke or darkness more effectively. See page 245 for a full list of attack penalties based on lighting and vision. Note this talent only improves a character’s chances to hit with melee weapons and has not effect on ranged weapon attacks.
+Tier: 1
+
+Prerequisite: Perception 30
+
+Years of practice and development of other senses allows the character to fight in close combat without the benefit of sight. This talent reduces all penalties for fighting with a melee weapon while suffering from obscured vision by half (rounded up), permitting the character to fight in fog, smoke or darkness more effectively. See page 245 for a full list of attack penalties based on lighting and vision. Note this talent only improves a character’s chances to hit with melee weapons and has not effect on ranged weapon attacks.
 
 #### BLOOD GOD’S CONTEMPT
 
-Tier: 3 Prerequisite: Frenzy, Willpower 40 The character spends the time before battle armouring himself against the power of the warp by cursing the names of sorcerers and showing his fearlessness before his feeble power and all those who wield the power of the warp. This talent may be used at any time by a character as long as he has at least an hour to perform his ritual of contempt (a player may say his character has already performed the ritual before play begins if the GM agrees). The character must also spend one Infamy Point. During the game session whenever the character is the subject of the effects of a psychic power, daemonic power or other warp based power, he may make a Willpower Test (make this test before any tests he would normally be permitted to resist the effects of the power). If the Willpower test is passed the character is unaffected by the psychic power. If the test is failed then the psychic power affects him as normal and he becomes Frenzied in addition to any other effects (see page 124). The effects of this talent only apply to powers that directly affect the character (such as targeted powers or powers which catch him in their area of effect) and not powers which may harm him indirectly (such as attack from summoned daemons or falling or flung debris from a telekinetic). In addition, powers used by friendly psykers must also be resisted (and also cause Frenzy should he fail to resist them). A power that is resisted by a character using this talent is not nullified and others are affected by it as normal.
+Tier: 3
+
+Prerequisite: Frenzy, Willpower 40
+
+The character spends the time before battle armouring himself against the power of the warp by cursing the names of sorcerers and showing his fearlessness before his feeble power and all those who wield the power of the warp. This talent may be used at any time by a character as long as he has at least an hour to perform his ritual of contempt (a player may say his character has already performed the ritual before play begins if the GM agrees). The character must also spend one Infamy Point. During the game session whenever the character is the subject of the effects of a psychic power, daemonic power or other warp based power, he may make a Willpower Test (make this test before any tests he would normally be permitted to resist the effects of the power). If the Willpower test is passed the character is unaffected by the psychic power. If the test is failed then the psychic power affects him as normal and he becomes Frenzied in addition to any other effects (see page 124). The effects of this talent only apply to powers that directly affect the character (such as targeted powers or powers which catch him in their area of effect) and not powers which may harm him indirectly (such as attack from summoned daemons or falling or flung debris from a telekinetic). In addition, powers used by friendly psykers must also be resisted (and also cause Frenzy should he fail to resist them). A power that is resisted by a character using this talent is not nullified and others are affected by it as normal.
 
 #### BOLTER DRILL
 
-Tier: 3 Prerequisite: Weapon Training (Bolter), BS 40 The character is a master of the boltgun, either because of his training in the Space Marine Legions or because of long years of practise and copious amounts of ammo. The character can use bolters of all types to unleash devastating volleys of
+Tier: 3
+
+Prerequisite: Weapon Training (Bolter), BS 40
+
+The character is a master of the boltgun, either because of his training in the Space Marine Legions or because of long years of practise and copious amounts of ammo. The character can use bolters of all types to unleash devastating volleys of
 
 disciplined fire that can cut down his enemies like the sweep of a scythe. When firing any class of Bolt weapon on full or semi-auto the character may score one additional Degree of Success (provided the Test is successful) if he does not take a Move Action in his turn.
 
 #### BULGING BICEPS
 
-Tier: 2 Prerequisite: Strength 45 Whereas a weaker man would be sent flying when using heavy weapons, the character’s strong physique allows him to remain standing. The character can fire heavy weapons using Semi-Auto Burst or Full Auto Burst without bracing, and he does not suffer the -30 penalty for failing to brace. In addition whenever the character uses the Athletics Heft Special Skill Use (see page 96) he may add +20 to his Athletics Skill Test to reflect his massive muscles.
+Tier: 2
+
+Prerequisite: Strength 45
+
+Whereas a weaker man would be sent flying when using heavy weapons, the character’s strong physique allows him to remain standing. The character can fire heavy weapons using Semi-Auto Burst or Full Auto Burst without bracing, and he does not suffer the -30 penalty for failing to brace. In addition whenever the character uses the Athletics Heft Special Skill Use (see page 96) he may add +20 to his Athletics Skill Test to reflect his massive muscles.
 
 #### CATFALL
 
-Tier: 1 Prerequisite: Agility 30 Gymnastic ability and natural balance enables the character to fall great distances without harm. The character automatically reduces the distance of all falls by a number of metres equal to his Agility Bonus, ignoring this distance as if it did not exist. In addition the character adds +20 to his Acrobatics Skill Tests when using the Jump Special Skill Use as it pertains to reducing Damage from falling.
+Tier: 1
+
+Prerequisite: Agility 30
+
+Gymnastic ability and natural balance enables the character to fall great distances without harm. The character automatically reduces the distance of all falls by a number of metres equal to his Agility Bonus, ignoring this distance as if it did not exist. In addition the character adds +20 to his Acrobatics Skill Tests when using the Jump Special Skill Use as it pertains to reducing Damage from falling.
 
 #### COLD HEARTED
 
-Tier: 1 Prerequisite: None The character is almost devoid of sentiment or physical lusts and is seldom swayed by the emotions of others, almost to an unnatural degree. Seduction attempts against him automatically fail, and he gains a +20 to his Willpower when making Opposed Tests against an opponent using the Charm Skill. Taking this Talent gives the character one Corruption Point.
+Tier: 1
+
+Prerequisite: None
+
+The character is almost devoid of sentiment or physical lusts and is seldom swayed by the emotions of others, almost to an unnatural degree. Seduction attempts against him automatically fail, and he gains a +20 to his Willpower when making Opposed Tests against an opponent using the Charm Skill. Taking this Talent gives the character one Corruption Point.
 
 #### CHILD OF THE WARP
 
-Tier: 2 Prerequisite: Psy Rating As a result of prolonged exposure to the warp and excessive use of psychic powers the character has become saturated with warp energy. This grants greater connection to the warp and increases the character’s Psy Rating by +1 when he chooses to Push (see Chapter VI: Powers of the Warp). The downside, however, is that the warp is always partially manifest in his presence and he generates constant psychic phenomena. At the start of each game session the character should roll 1d10 on Table 4-4: Child of the Warp to determine the nature of these persistent effects which follow him for the duration of the session. Alternatively, with the GM’s consent the player may select one phenomena from the following list that always effects him, eliminating the need to roll each session. Note that the character still suffers from Psychic Phenomena and Perils of the Warp as normal.
+Tier: 2
+
+Prerequisite: Psy Rating
+
+As a result of prolonged exposure to the warp and excessive use of psychic powers the character has become saturated with warp energy. This grants greater connection to the warp and increases the character’s Psy Rating by +1 when he chooses to Push (see Chapter VI: Powers of the Warp). The downside, however, is that the warp is always partially manifest in his presence and he generates constant psychic phenomena. At the start of each game session the character should roll 1d10 on Table 4-4: Child of the Warp to determine the nature of these persistent effects which follow him for the duration of the session. Alternatively, with the GM’s consent the player may select one phenomena from the following list that always effects him, eliminating the need to roll each session. Note that the character still suffers from Psychic Phenomena and Perils of the Warp as normal.
 
 <!-- page 122 -->
 
@@ -3193,41 +3277,77 @@ Bloody Tears: Blood weeps from stone and wood 0 within 10 metres of the psyker.
 
 #### COMBAT FORMATION
 
-Tier: 1 Prerequisite: Intelligence 40 The character has directed his comrades to be prepared for danger, planning out his actions for many contingencies if attacked. Before rolling initiative, all members of the group (including the character) add +1 to his Initiative Rolls. Any member of the group may also choose to use the Intelligence Bonus of the character for their initiative roll rather than their own Agility Bonus.
+Tier: 1
+
+Prerequisite: Intelligence 40
+
+The character has directed his comrades to be prepared for danger, planning out his actions for many contingencies if attacked. Before rolling initiative, all members of the group (including the character) add +1 to his Initiative Rolls. Any member of the group may also choose to use the Intelligence Bonus of the character for their initiative roll rather than their own Agility Bonus.
 
 #### COMBAT MASTER
 
-Tier: 2 Prerequisite: Weapon Skill 30 The character’s weapon seems to be everywhere at once, keeping many more opponents at bay in close combat than would seem possible. Opponents fighting the character in hand-to-hand combat gain no bonuses for Ganging Up (see page 245).
+Tier: 2
+
+Prerequisite: Weapon Skill 30
+
+The character’s weapon seems to be everywhere at once, keeping many more opponents at bay in close combat than would seem possible. Opponents fighting the character in hand-to-hand combat gain no bonuses for Ganging Up (see page 245).
 
 #### COMBAT SENSE
 
-Tier: 1 Prerequisite: Perception 40 The character has the ability to consciously recognise the prodding of his subconscious as it reacts to his preternaturally sharp senses, giving the character an edge that mere speed cannot match. The character may use his Perception Bonus in place of his Agility Bonus when rolling Initiative.
+Tier: 1
+
+Prerequisite: Perception 40
+
+The character has the ability to consciously recognise the prodding of his subconscious as it reacts to his preternaturally sharp senses, giving the character an edge that mere speed cannot match. The character may use his Perception Bonus in place of his Agility Bonus when rolling Initiative.
 
 #### COUNTER ATTACK
 
-Tier: 2 Prerequisite: Weapon Skill 40 The character’s lightning ripostes are things of deadly beauty; swift and invisible as the wind. After successfully parrying an opponent’s attack, the character may immediately make an attack against that opponent using the weapon with which he
+Tier: 2
+
+Prerequisite: Weapon Skill 40
+
+The character’s lightning ripostes are things of deadly beauty; swift and invisible as the wind. After successfully parrying an opponent’s attack, the character may immediately make an attack against that opponent using the weapon with which he
 
 parried as a Free Action even though it is not his turn. This attack suffers a –20 penalty and may not be combined with any ability which allows more than one hit or attack such as Lighting Attack or Two-Weapon Fighting.
 
 #### CORPUS CONVERSION
 
-Tier: 2 Prerequisite: Psy Rating, Human To the truly dedicated Sorcerer, the flesh is a fleeting inconvenience, a transitory shell to contain his glory until he ascends to something greater. Such beings, whether truly blessed by the Dark Gods, or merely insane, are willing to burn his flesh in exchange for power, gathering the corrosive power of the Warp and holding it within muscle, bone, sinew and hair until the time comes to unleash it. A psyker with the Corpus Conversion Talent gains access to this Path to Power, and may elect to use it before he attempts his Focus Power Test. The psyker may gain a number of bonus Degrees of Success no greater than his Toughness Bonus on his Focus Power Test. However, for every Degree of Success gained in this way, the psyker suffers 1d10 Toughness Damage (note, this is not permanent Toughness Damage) and one Corruption Point as the energies of the warp poison his body from within. Traitor Legion characters may not benefit from Corpus Conversion; the taint-resistant metabolism of the Astartes makes them incapable of burning away his flesh to fuel warp-based powers.
+Tier: 2
+
+Prerequisite: Psy Rating, Human
+
+To the truly dedicated Sorcerer, the flesh is a fleeting inconvenience, a transitory shell to contain his glory until he ascends to something greater. Such beings, whether truly blessed by the Dark Gods, or merely insane, are willing to burn his flesh in exchange for power, gathering the corrosive power of the Warp and holding it within muscle, bone, sinew and hair until the time comes to unleash it. A psyker with the Corpus Conversion Talent gains access to this Path to Power, and may elect to use it before he attempts his Focus Power Test. The psyker may gain a number of bonus Degrees of Success no greater than his Toughness Bonus on his Focus Power Test. However, for every Degree of Success gained in this way, the psyker suffers 1d10 Toughness Damage (note, this is not permanent Toughness Damage) and one Corruption Point as the energies of the warp poison his body from within. Traitor Legion characters may not benefit from Corpus Conversion; the taint-resistant metabolism of the Astartes makes them incapable of burning away his flesh to fuel warp-based powers.
 
 #### CRACK SHOT
 
-Tier: 2 Prerequisite: Ballistic Skill 50 The character can place his shots where it inflicts more harm such as at creases, gaps or joints in armour. When the character’s ranged attack causes Critical Damage, add +2 to the Damage result.
+Tier: 2
+
+Prerequisite: Ballistic Skill 50
+
+The character can place his shots where it inflicts more harm such as at creases, gaps or joints in armour. When the character’s ranged attack causes Critical Damage, add +2 to the Damage result.
 
 #### CRIPPLING STRIKE
 
-Tier: 2 Prerequisite: Weapon Skill 50 The character can land his blows precisely where they inflict the most harm, cutting into seams or hammering at weak points. When the character’s melee attack causes Critical Damage add +2 to the Damage result.
+Tier: 2
+
+Prerequisite: Weapon Skill 50
+
+The character can land his blows precisely where they inflict the most harm, cutting into seams or hammering at weak points. When the character’s melee attack causes Critical Damage add +2 to the Damage result.
 
 #### CRUSHING BLOW
 
-Tier: 3 Prerequisite: Weapon Skill 40 The character can channel the kinetic energy of his entire body into close combat attacks. The character adds half his Weapon Skill Bonus to Damage he inflicts in melee.
+Tier: 3
+
+Prerequisite: Weapon Skill 40
+
+The character can channel the kinetic energy of his entire body into close combat attacks. The character adds half his Weapon Skill Bonus to Damage he inflicts in melee.
 
 #### CURSED HEIRLOOM
 
-Tier: 1 Prerequisite: None Passed down through the ages, the character has come into possession of an ancient ancestral heirloom. The character may choose any weapon (melee or ranged) or armour from Chapter V: Armoury with an Availability of Very Rare or less without the need to make an Acquisition Test. He must, however, roll
+Tier: 1
+
+Prerequisite: None
+
+Passed down through the ages, the character has come into possession of an ancient ancestral heirloom. The character may choose any weapon (melee or ranged) or armour from Chapter V: Armoury with an Availability of Very Rare or less without the need to make an Acquisition Test. He must, however, roll
 
 <!-- page 123 -->
 
@@ -3259,33 +3379,59 @@ Toxic: Touched by the unhallowed hands of those dedicated to Nurgle in times pas
 
 #### DEADEYE SHOT
 
-Tier: 1 Prerequisite: Ballistic Skill 30 The character’s rock-steady hand and hawk-like eyesight make him a dreaded marksman. No target, however precise, can escape his crosshairs. When making a Called Shot (see page 234) ranged attack, the character reduces the penalty by 10 (so a –20 becomes a –10 instead).
+Tier: 1
+
+Prerequisite: Ballistic Skill 30
+
+The character’s rock-steady hand and hawk-like eyesight make him a dreaded marksman. No target, however precise, can escape his crosshairs. When making a Called Shot (see page 234) ranged attack, the character reduces the penalty by 10 (so a –20 becomes a –10 instead).
 
 #### DEFLECT SHOT
 
-Tier: 2 Prerequisite: Agility 50
+Tier: 2
+
+Prerequisite: Agility 50
 
 The character’s weapons move with such speed that they can deflect thrown weapons and shots fired from primitive weapons. When the character is armed with a readied melee weapon they add his Weapon Skill Bonus to his armour points on all locations (even unarmed locations) when calculating Damage from hits from ranged weapons with the Primitive Special Quality or Thrown weapons.
 
 #### DEMAGOGUE
 
-Tier: 3 Prerequisite: Air of Authority The character has learned the techniques required to influence large audiences. When the character uses the Charm or Intimidate Skill to affect more than one person they may affect up to a 100 times his Fellowship Bonus. In addition such is the character’s natural magnetism and charisma that he adds +10 to the loyalty of all his Minions.
+Tier: 3
+
+Prerequisite: Air of Authority
+
+The character has learned the techniques required to influence large audiences. When the character uses the Charm or Intimidate Skill to affect more than one person they may affect up to a 100 times his Fellowship Bonus. In addition such is the character’s natural magnetism and charisma that he adds +10 to the loyalty of all his Minions.
 
 #### DIE HARD
 
-Tier: 1 Prerequisite: Willpower 40 Through either willpower or sheer stubbornness, the Heretic refuses to die. When he suffers from blood loss, he may roll twice to avoid death.
+Tier: 1
+
+Prerequisite: Willpower 40
+
+Through either willpower or sheer stubbornness, the Heretic refuses to die. When he suffers from blood loss, he may roll twice to avoid death.
 
 #### DISARM
 
-Tier: 1 Prerequisite: Agility 30 The character can wrest weapons from his opponent’s hands through practised technique or brute force. If in close combat, the character may use a Full Action to disarm his foe by making an Opposed Weapon Skill Test. If the character wins the test, the enemy drops his weapon at his feet. Should the character obtain three or more Degrees of Success, he may take the enemy’s weapon from him.
+Tier: 1
+
+Prerequisite: Agility 30
+
+The character can wrest weapons from his opponent’s hands through practised technique or brute force. If in close combat, the character may use a Full Action to disarm his foe by making an Opposed Weapon Skill Test. If the character wins the test, the enemy drops his weapon at his feet. Should the character obtain three or more Degrees of Success, he may take the enemy’s weapon from him.
 
 #### DISTURBING VOICE
 
-Tier: 1 Prerequisite: None The character’s voice has particularly baleful or menacing qualities, causing others to quail before it. The character gains a +10 bonus to all Intimidate Skill Tests, but suffers a –10 penalty to Fellowship Tests when dealing with others in a non-threatening manner, such as animals, children or the easily startled. In addition, the character is more adept at instilling fear in his followers and when using the Special Skill Use Terrify (see page 97), and adds +10 to his Command Skill Test to counter the effects of Fear.
+Tier: 1
+
+Prerequisite: None
+
+The character’s voice has particularly baleful or menacing qualities, causing others to quail before it. The character gains a +10 bonus to all Intimidate Skill Tests, but suffers a –10 penalty to Fellowship Tests when dealing with others in a non-threatening manner, such as animals, children or the easily startled. In addition, the character is more adept at instilling fear in his followers and when using the Special Skill Use Terrify (see page 97), and adds +10 to his Command Skill Test to counter the effects of Fear.
 
 #### DOUBLE TEAM
 
-Tier: 1 Prerequisite: None The character has experience fighting in paired teams that work together to take down their enemies. When ganging up on an opponent, the character gains an additional +10 bonus to Weapon Skill Tests. If one or more of the other allies ganging up on the opponent have this Talent, both gain an additional +10 bonus, for a total of +20. This bonus is in addition to the normal bonus gained from Ganging Up on an opponent (see page 245).
+Tier: 1
+
+Prerequisite: None
+
+The character has experience fighting in paired teams that work together to take down their enemies. When ganging up on an opponent, the character gains an additional +10 bonus to Weapon Skill Tests. If one or more of the other allies ganging up on the opponent have this Talent, both gain an additional +10 bonus, for a total of +20. This bonus is in addition to the normal bonus gained from Ganging Up on an opponent (see page 245).
 
 <!-- page 124 -->
 
@@ -3295,13 +3441,21 @@ The Vortex is a complex place ruled by lords and princes uncounted all under the
 
 #### ENEMY
 
-Tier: 1 Prerequisite: None Specialisations: Adeptus Arbites, Adeptus Astra Telepathica, Adeptus Astartes, Adeptus Mechanicus, Adepta Sororitas, Adeptus Titanicus, Administratum, Astropaths, Daemon Prince, Ecclesiarchy, Chartist Captains, Imperial Guard, Imperial Navy, Inquisition, Navigators, Officio Assassinorum, Planetary Defence Forces, Planetary Governors or Warlords, Rogue Trader, Schola Progenium, Scholastica Psykana, Traitor Legions
+Tier: 1
+
+Prerequisite: None
+
+Specialisations: Adeptus Arbites, Adeptus Astra Telepathica, Adeptus Astartes, Adeptus Mechanicus, Adepta Sororitas, Adeptus Titanicus, Administratum, Astropaths, Daemon Prince, Ecclesiarchy, Chartist Captains, Imperial Guard, Imperial Navy, Inquisition, Navigators, Officio Assassinorum, Planetary Defence Forces, Planetary Governors or Warlords, Rogue Trader, Schola Progenium, Scholastica Psykana, Traitor Legions
 
 The opposite of Peer; the character is particularly despised and possibly hunted by a specific social group or organisation. The character suffers an additional –10 penalty to Fellowship Tests when dealing with this group and the GM may use them to complicate his life from time to time. Unlike other talents this talent does not cost any experience points to purchase and cannot be taken as an advance. Instead the GM and player may agree to award this talent when appropriate to the adventure or campaign. This talent can be removed with an Elite Advance, and the approval of the GM, if the character has redeemed himself with the group in question. This Talent may be awarded multiple times for the same group, in which case it should be listed as Enemy (X), with X equalling the number of times the Talent has been awarded. This can be used to represent groups who particularly hate the Heretic, and want to see him dead. In game terms, the penalty to Fellowship Tests increases to –10 times X, with X being the number of times the Talent has been awarded.
 
 #### EXCESSIVE WEALTH
 
-Tier: 1 Prerequisite: Infamy 40 For whatever reason the character has more resources and hard currency than normal, perhaps because he have been granted a large boon by his secret masters, have found a cache of hidden supplies in the wastes of the Vortex, or he have simply stolen it.
+Tier: 1
+
+Prerequisite: Infamy 40
+
+For whatever reason the character has more resources and hard currency than normal, perhaps because he have been granted a large boon by his secret masters, have found a cache of hidden supplies in the wastes of the Vortex, or he have simply stolen it.
 
 <!-- page 125 -->
 
@@ -3309,37 +3463,69 @@ The character gains a +10 bonus to his Infamy whenever he makes an Acquisition T
 
 #### EXOTIC WEAPON TRAINING
 
-Tier: 2 Prerequisite: None Specialisations (each single exotic weapon) The character is trained to use a particularly obscure type of weapon, allowing him to use armaments few others have ever seen. Weapons requiring this unique talent are noted in their armoury descriptions. When a character attempts to use a weapon he does not have the correct Weapon Training Talent for, he suffers a –20 penalty to any relevant Weapon Skill or Ballistic Skill Test. Unlike other kinds of weapons training this talent applies only to a single weapon and not a class of weapons.
+Tier: 2
+
+Prerequisite: None
+
+Specialisations (each single exotic weapon) The character is trained to use a particularly obscure type of weapon, allowing him to use armaments few others have ever seen. Weapons requiring this unique talent are noted in their armoury descriptions. When a character attempts to use a weapon he does not have the correct Weapon Training Talent for, he suffers a –20 penalty to any relevant Weapon Skill or Ballistic Skill Test. Unlike other kinds of weapons training this talent applies only to a single weapon and not a class of weapons.
 
 #### EYE OF VENGEANCE
 
-Tier: 3 Prerequisite: Ballistic Skill 50 The character can focus his intent on where it is likely to do most damage to his enemy and then strike them down with a single shot. Before making a Standard Attack ranged attack action, the character may spend an Infamy Point. If he does so, his attack deals +X Damage and gains +X Pen, where X equals the number of Degrees of Success scored on the attack roll.
+Tier: 3
+
+Prerequisite: Ballistic Skill 50
+
+The character can focus his intent on where it is likely to do most damage to his enemy and then strike them down with a single shot. Before making a Standard Attack ranged attack action, the character may spend an Infamy Point. If he does so, his attack deals +X Damage and gains +X Pen, where X equals the number of Degrees of Success scored on the attack roll.
 
 #### FAVOURED BY THE WARP
 
-Tier: 3 Prerequisite: Willpower 35 Whenever a Power Roll results in Psychic Phenomena, the character may roll one additional time on that table and take the more favourable result. Perils of the Warp affect him as normal—such is the capacious nature of the gods that not even the “favoured” can avoid their gaze from time to time...
+Tier: 3
+
+Prerequisite: Willpower 35
+
+Whenever a Power Roll results in Psychic Phenomena, the character may roll one additional time on that table and take the more favourable result. Perils of the Warp affect him as normal—such is the capacious nature of the gods that not even the “favoured” can avoid their gaze from time to time...
 
 #### FEARLESS
 
-Tier: 3 Prerequisite: Nerves of Steel Through hard experience with horrifying situations, fear no longer commands the character’s actions. The character is immune to the effects of Fear and Pinning, but disengaging from combat or backing down from a fight is difficult for him to stomach and as such requires a successful Willpower Test.
+Tier: 3
+
+Prerequisite: Nerves of Steel
+
+Through hard experience with horrifying situations, fear no longer commands the character’s actions. The character is immune to the effects of Fear and Pinning, but disengaging from combat or backing down from a fight is difficult for him to stomach and as such requires a successful Willpower Test.
 
 #### FERRIC SUMMONS
 
-Tier: 1 Prerequisite: Ferric Lure Implants, Mechanicus Implants The Heretic can call an unsecured metal object to his hand as with Ferric Lure Implants, but may summon objects of up to 2 kilograms per point of his Willpower Bonus and may summon objects up to 40 metres distant.
+Tier: 1
+
+Prerequisite: Ferric Lure Implants, Mechanicus Implants
+
+The Heretic can call an unsecured metal object to his hand as with Ferric Lure Implants, but may summon objects of up to 2 kilograms per point of his Willpower Bonus and may summon objects up to 40 metres distant.
 
 #### FLESH RENDER
 
-Tier: 1 Prerequisite: Weapon Training (Chain) The character has a taste for the massive damage that can be inflicted with chain weapons and other melee weapons that
+Tier: 1
+
+Prerequisite: Weapon Training (Chain)
+
+The character has a taste for the massive damage that can be inflicted with chain weapons and other melee weapons that
 
 rip apart the flesh of his enemies. When inflicting Damage with a melee weapon that has the Tearing Quality, the character rolls two additional die for Damage, rather than the normal one for using a Tearing weapon, and discards the lowest two Damage dice results.
 
 #### FORESIGHT
 
-Tier: 2 Prerequisite: Intelligence 30 Logic and analysis do for the character what animal entrails and the bones claim to do for the superstitious masses. By careful consideration of all the possible consequences, and examination of all evidence and information, the character can identify the best path for success. By spending ten minutes studying or analysing a problem, the character gains a +10 bonus to his next Intelligence Test or a Skill Test based on Intelligence.
+Tier: 2
+
+Prerequisite: Intelligence 30
+
+Logic and analysis do for the character what animal entrails and the bones claim to do for the superstitious masses. By careful consideration of all the possible consequences, and examination of all evidence and information, the character can identify the best path for success. By spending ten minutes studying or analysing a problem, the character gains a +10 bonus to his next Intelligence Test or a Skill Test based on Intelligence.
 
 #### FRENZY
 
-Tier: 1 Prerequisite: None The character’s temper and passion boil just below the surface of his psyche, mostly held in check by his rational mind, but easily released when needed. If the character spends one full round fuelling his anger—through flagellation, drugs, or other means— on the next round he goes into an uncontrolled rage, gaining a +10 bonus to Weapon Skill, Strength, Toughness, and Willpower, but suffering a –20 penalty to Ballistic Skill, Intelligence and Fellowship. The character must attack the nearest enemy in melee
+Tier: 1
+
+Prerequisite: None
+
+The character’s temper and passion boil just below the surface of his psyche, mostly held in check by his rational mind, but easily released when needed. If the character spends one full round fuelling his anger—through flagellation, drugs, or other means— on the next round he goes into an uncontrolled rage, gaining a +10 bonus to Weapon Skill, Strength, Toughness, and Willpower, but suffering a –20 penalty to Ballistic Skill, Intelligence and Fellowship. The character must attack the nearest enemy in melee
 
 <!-- page 126 -->
 
@@ -3347,41 +3533,81 @@ combat if possible. If he is not engaged with the nearest enemy, he must move to
 
 #### FURIOUS ASSAULT
 
-Tier: 2 Prerequisite: Weapon Skill 35 The character’s speed and martial prowess allow him to land several blows where lesser combatants land one. If the character successfully hits his target using the All Out Attack Action, he may spend his Reaction (and thus not being able to parry or dodge until his next turn) to make an additional attack using the same bonuses or penalties as the original attack.
+Tier: 2
+
+Prerequisite: Weapon Skill 35
+
+The character’s speed and martial prowess allow him to land several blows where lesser combatants land one. If the character successfully hits his target using the All Out Attack Action, he may spend his Reaction (and thus not being able to parry or dodge until his next turn) to make an additional attack using the same bonuses or penalties as the original attack.
 
 #### GREATER MINION OF CHAOS
 
-Tier: 3 Prerequisite: Fellowship 55, Infamy 50 Though various means the character has acquired a Greater Minion. Such a Minion may almost be as powerful as the character themselves and come in a myriad of forms such as a brutal Chaos Space Marine, a potent Heretic Sorcerer or a hulking mutant monstrosity. Details on creating a Greater Minion can be found on page 135. This talent may be taken more than once, each time adding another Greater Minion to the character’s retinue.
+Tier: 3
+
+Prerequisite: Fellowship 55, Infamy 50
+
+Though various means the character has acquired a Greater Minion. Such a Minion may almost be as powerful as the character themselves and come in a myriad of forms such as a brutal Chaos Space Marine, a potent Heretic Sorcerer or a hulking mutant monstrosity. Details on creating a Greater Minion can be found on page 135. This talent may be taken more than once, each time adding another Greater Minion to the character’s retinue.
 
 #### GUNSLINGER
 
-Tier: 3 Prerequisite: Ballistic Skill 40, Two-Weapon Wielder The character has trained with pistols for so long that they are like extensions of his own body, barely requiring conscious thought to aim and fire. When armed with two pistol-class weapons, both of which he can use single-handedly, the character reduces the penalty for Two-Weapon Fighting by 10 (so –20 would drop to –10). If taken with the Ambidextrous Talent, this drops the penalty to +0.
+Tier: 3
+
+Prerequisite: Ballistic Skill 40, Two-Weapon Wielder
+
+The character has trained with pistols for so long that they are like extensions of his own body, barely requiring conscious thought to aim and fire. When armed with two pistol-class weapons, both of which he can use single-handedly, the character reduces the penalty for Two-Weapon Fighting by 10 (so –20 would drop to –10). If taken with the Ambidextrous Talent, this drops the penalty to +0.
 
 #### HAMMER BLOW
 
-Tier: 3 Prerequisite: Crushing Blow The character strikes a single blow with such focus and force that it breaks armour and pulps flesh as it strikes. When the character makes an All Out Attack manoeuvre to make a single melee attack he may add half his Strength Bonus to
+Tier: 3
+
+Prerequisite: Crushing Blow
+
+The character strikes a single blow with such focus and force that it breaks armour and pulps flesh as it strikes. When the character makes an All Out Attack manoeuvre to make a single melee attack he may add half his Strength Bonus to
 
 the weapon’s Armour Penetration. The attack also counts as having the Concussive (2) Special Quality to represent the shocking force of the blow’s impact.
 
 #### HARD TARGET
 
-Tier: 2 Prerequisite: Agility 40 Light-footed, the character dodges and weaves through combat with a lithe grave, skills learned from long years in the line of fire. When the character performs a Charge or Run action, opponents suffer a –20 penalty to Ballistic Skill Tests made to hit the character with a ranged weapon. This penalty continues until the start of the character’s next turn.
+Tier: 2
+
+Prerequisite: Agility 40
+
+Light-footed, the character dodges and weaves through combat with a lithe grave, skills learned from long years in the line of fire. When the character performs a Charge or Run action, opponents suffer a –20 penalty to Ballistic Skill Tests made to hit the character with a ranged weapon. This penalty continues until the start of the character’s next turn.
 
 #### HARDY
 
-Tier: 2 Prerequisite: Toughness 40 The character’s constitution rebounds quickly from shock or injury. When undergoing medical treatment or healing from injures , the character always recovers Damage as if lightly wounded regardless of the level of Damage he has sustained.
+Tier: 2
+
+Prerequisite: Toughness 40
+
+The character’s constitution rebounds quickly from shock or injury. When undergoing medical treatment or healing from injures , the character always recovers Damage as if lightly wounded regardless of the level of Damage he has sustained.
 
 #### HATRED
 
-Tier: 2 Prerequisite: None Specialisations: Adeptus Arbites, Adeptus Astartes, Adeptus Mechanicus, Adepta Sororitas, Chaos Space Marines, Daemons, Ecclesiarchy, Heretics, Imperial Guard, Imperial Navy, Inquisition, Mutants, Psykers, Renegades, Xenos (specific) A group, organisation or race has wronged the character in the past, fuelling this animosity. When fighting opponents of that group in close combat, the character gains a +10 bonus to all Weapon Skill Tests made against him. The character also finds it difficult to back down from a fight with his hated foe and must make a Willpower Test to retreat or surrender when fighting him unless massively outnumbered or outclassed.
+Tier: 2
+
+Prerequisite: None
+
+Specialisations: Adeptus Arbites, Adeptus Astartes, Adeptus Mechanicus, Adepta Sororitas, Chaos Space Marines, Daemons, Ecclesiarchy, Heretics, Imperial Guard, Imperial Navy, Inquisition, Mutants, Psykers, Renegades, Xenos (specific)
+
+A group, organisation or race has wronged the character in the past, fuelling this animosity. When fighting opponents of that group in close combat, the character gains a +10 bonus to all Weapon Skill Tests made against him. The character also finds it difficult to back down from a fight with his hated foe and must make a Willpower Test to retreat or surrender when fighting him unless massively outnumbered or outclassed.
 
 #### HEIGHTENED SENSES
 
-Tier: 1 Prerequisite: None Specialisations: Sight, Sound, Smell, Taste, Touch Either genetics or augmetics have rendered one of the character’s senses superior to others. When the character gains this Talent, select one of the five senses: The character gains a +10 bonus to any tests specifically involving this sense. Thus, Heightened Senses (Sight) would apply to an Awareness Test to see a flock of Shale Crows, but not to a Ballistic Skill Test simply because the character is using his eyes. This talent may be taken more than once, each time with a different specialisation.
+Tier: 1
+
+Prerequisite: None
+
+Specialisations: Sight, Sound, Smell, Taste, Touch
+
+Either genetics or augmetics have rendered one of the character’s senses superior to others. When the character gains this Talent, select one of the five senses: The character gains a +10 bonus to any tests specifically involving this sense. Thus, Heightened Senses (Sight) would apply to an Awareness Test to see a flock of Shale Crows, but not to a Ballistic Skill Test simply because the character is using his eyes. This talent may be taken more than once, each time with a different specialisation.
 
 #### HIP SHOOTING
 
-Tier: 2 Prerequisite: Ballistic Skill 40, Agility 40 The character’s prowess with ranged weapons is such that he can still fire accurately without his eye behind the sights. As a Full Action, the character may both move up to his Full Move rate and make a single attack with a ranged weapon. This attack can only be a single shot and may not be a semi or full automatic
+Tier: 2
+
+Prerequisite: Ballistic Skill 40, Agility 40
+
+The character’s prowess with ranged weapons is such that he can still fire accurately without his eye behind the sights. As a Full Action, the character may both move up to his Full Move rate and make a single attack with a ranged weapon. This attack can only be a single shot and may not be a semi or full automatic
 
 <!-- page 127 -->
 
@@ -3389,91 +3615,173 @@ ranged attack. Characters with the Two-Weapon Fighting talent may use this talen
 
 #### HOTSHOT PILOT
 
-Tier: 2 Prerequisite: Agility 40, Operate (any one) The character can pilot or drive vehicles as if they were extensions of his own body and has a natural understanding of anything with wheels, wings or legs. The character counts as having all Operate Skills (essentially, he can drive or fly anything) at Rank 1 (Known). If he wishs to later improve his Operate Skills they must be bought using experience points (from Rank 1) as normal. Such is his skill he also adds one Degree of Success to any successful Operate Tests.
+Tier: 2
+
+Prerequisite: Agility 40, Operate (any one)
+
+The character can pilot or drive vehicles as if they were extensions of his own body and has a natural understanding of anything with wheels, wings or legs. The character counts as having all Operate Skills (essentially, he can drive or fly anything) at Rank 1 (Known). If he wishs to later improve his Operate Skills they must be bought using experience points (from Rank 1) as normal. Such is his skill he also adds one Degree of Success to any successful Operate Tests.
 
 #### INFUSED KNOWLEDGE
 
-Tier: 3 Prerequisite: Intelligence 40, Lore (any one) The character has been infused with a great wealth of lore and knowledge, either through punishing noetic techniques, by arcane methods kept secret by the guardians of technology and knowledge, or a dark pact with the gods for secret lore. The character counts as having all Common Lore and Scholastic Lore (essentially, he knows something about everything) at Rank 1 (Known). If he wishes to later improve his Lore Skills they must be bought using experience points (from Rank 1) as normal. Such is his skill that he also adds one Degree of Success to any successful Common or Scholastic Lore Tests.
+Tier: 3
+
+Prerequisite: Intelligence 40, Lore (any one)
+
+The character has been infused with a great wealth of lore and knowledge, either through punishing noetic techniques, by arcane methods kept secret by the guardians of technology and knowledge, or a dark pact with the gods for secret lore. The character counts as having all Common Lore and Scholastic Lore (essentially, he knows something about everything) at Rank 1 (Known). If he wishes to later improve his Lore Skills they must be bought using experience points (from Rank 1) as normal. Such is his skill that he also adds one Degree of Success to any successful Common or Scholastic Lore Tests.
 
 #### INDEPENDENT TARGETING
 
-Tier: 2 Prerequisite: Ballistic Skill 40 The character has developed his peripheral vision and situational awareness to a point where he can fire in two directions within a split second. When firing two weapons as part of a single action (using the Two-Weapon Fighting talent), the targets need not be less than 10 metres apart.
+Tier: 2
+
+Prerequisite: Ballistic Skill 40
+
+The character has developed his peripheral vision and situational awareness to a point where he can fire in two directions within a split second. When firing two weapons as part of a single action (using the Two-Weapon Fighting talent), the targets need not be less than 10 metres apart.
 
 #### INSPIRE WRATH
 
-Tier: 2 Prerequisite: Air of Authority The character’s personal vitriol and bitter hatred is so ingrained in his being that the character can inspire the same hate in others. As a Full Action, the character can make a Charm Test to grant the effects of the Hatred Talent to any people in his immediate vicinity. Success on the test grants the Hatred Talent to the listeners (with the object of hate chosen by the character) for the duration of an encounter. Listeners can resist the effects of the characters speech (and therefore not be burdened with his chosen hatred) by passing an Opposed Willpower Test against the character’s Charm Skill Test. Inspire Wrath affects up to 10 times the character’s Fellowship, which can be increased with the use of the Demagogue Talent as normal. Both players and GMs should bear in mind, however, that once a crowd has been inspired to hatred or mindless anger the effects can be unpredictable...
+Tier: 2
+
+Prerequisite: Air of Authority
+
+The character’s personal vitriol and bitter hatred is so ingrained in his being that the character can inspire the same hate in others. As a Full Action, the character can make a Charm Test to grant the effects of the Hatred Talent to any people in his immediate vicinity. Success on the test grants the Hatred Talent to the listeners (with the object of hate chosen by the character) for the duration of an encounter. Listeners can resist the effects of the characters speech (and therefore not be burdened with his chosen hatred) by passing an Opposed Willpower Test against the character’s Charm Skill Test. Inspire Wrath affects up to 10 times the character’s Fellowship, which can be increased with the use of the Demagogue Talent as normal. Both players and GMs should bear in mind, however, that once a crowd has been inspired to hatred or mindless anger the effects can be unpredictable...
 
 #### INTO THE JAWS OF HELL
 
-Tier: 3 Prerequisite: Iron Discipline, Fellowship 50 The Heretic’s leadership is so stern and terrifying that his followers would rather die at the hands of a Grey Knight Terminator than disobey him. His followers become immune to the effects of Fear and Pinning as long as he is physically there to lead them and they can see him leading by example. Heretics cannot benefit from the Into the Jaws of Hell of another Heretic.
+Tier: 3
+
+Prerequisite: Iron Discipline, Fellowship 50
+
+The Heretic’s leadership is so stern and terrifying that his followers would rather die at the hands of a Grey Knight Terminator than disobey him. His followers become immune to the effects of Fear and Pinning as long as he is physically there to lead them and they can see him leading by example. Heretics cannot benefit from the Into the Jaws of Hell of another Heretic.
 
 #### IRON DISCIPLINE
 
-Tier: 2 Prerequisite: Fellowship 30 Iron sharpens iron. The character does not coddle his subordinates nor motivate them through kindness. The character’s stalwart example and stern leadership exhorts them with steel instead of spoils. If the character is visible to his followers, either in person or via vox- or pict-caster, they may reroll failed Willpower Tests made to resist Fear and Pinning. Heretics cannot benefit from the Iron Discipline of another Heretic.
+Tier: 2
+
+Prerequisite: Fellowship 30
+
+Iron sharpens iron. The character does not coddle his subordinates nor motivate them through kindness. The character’s stalwart example and stern leadership exhorts them with steel instead of spoils. If the character is visible to his followers, either in person or via vox- or pict-caster, they may reroll failed Willpower Tests made to resist Fear and Pinning. Heretics cannot benefit from the Iron Discipline of another Heretic.
 
 #### IRON JAW
 
-Tier: 1 Prerequisite: Toughness 40 The character has taken blows from Orks and given back as good as he got. The character can bounce back from most strikes without ill effects. If ever Stunned, a successful Toughness Test allows the character to ignore the effects.
+Tier: 1
+
+Prerequisite: Toughness 40
+
+The character has taken blows from Orks and given back as good as he got. The character can bounce back from most strikes without ill effects. If ever Stunned, a successful Toughness Test allows the character to ignore the effects.
 
 #### JADED
 
-Tier: 1 Prerequisite: Willpower 30 The character’s wide travels have shown him both wonders and horrors beyond the ken of most. The galaxy has thrown its worst at the character and he has yet to flinch. Dead bodies, xenos creatures, and other terrifying but natural occurrences do not elicit Fear Tests. Terrors of the Warp still affect the character normally.
+Tier: 1
+
+Prerequisite: Willpower 30
+
+The character’s wide travels have shown him both wonders and horrors beyond the ken of most. The galaxy has thrown its worst at the character and he has yet to flinch. Dead bodies, xenos creatures, and other terrifying but natural occurrences do not elicit Fear Tests. Terrors of the Warp still affect the character normally.
 
 #### KILLING STRIKE
 
-Tier: 2 Prerequisite: Weapon Skill 50 With expert precision the character can land blows which defy his opponent’s ability to counter, sliced through his defences as surely as a powerblade cuts flesh. When making an All Out Attack, the character may spend one Infamy Point to choose to make that melee attack unavoidable with the Parry or Dodge Skills. Other means of stopping attacks (such as Shadow Fields or Displacement Fields) are unaffected.
+Tier: 2
+
+Prerequisite: Weapon Skill 50
+
+With expert precision the character can land blows which defy his opponent’s ability to counter, sliced through his defences as surely as a powerblade cuts flesh. When making an All Out Attack, the character may spend one Infamy Point to choose to make that melee attack unavoidable with the Parry or Dodge Skills. Other means of stopping attacks (such as Shadow Fields or Displacement Fields) are unaffected.
 
 #### LEAP UP
 
-Tier: 1 Prerequisite: Agility 30 A combination of athletic ability and speed allow the character to spring to his feet in virtually any circumstance. The character may stand up as a Free Action.
+Tier: 1
+
+Prerequisite: Agility 30
+
+A combination of athletic ability and speed allow the character to spring to his feet in virtually any circumstance. The character may stand up as a Free Action.
 
 <!-- page 128 -->
 
 #### LEGION WEAPON TRAINING
 
-Tier: 1 Prerequisite: Chaos Space Marine Chaos Space Marines spend years becoming proficient with all manner of weapons, and by the time a Space Marine enters service in a Legion he has not only trained with both heavy and melee weapons, but used those weapons on countless battle fields. Chaos Space Marines are proficient with all weapons of the Bolt, Chain, Melta, Plasma, Power, Flame, Primary, Las, Solid Projectile, Thrown, and Launcher categories. In essence the only weapons that a Chaos Space Marine is not proficient with are Exotic Weapons; for these he must acquire individual Talents as normal.
+Tier: 1
+
+Prerequisite: Chaos Space Marine
+
+Chaos Space Marines spend years becoming proficient with all manner of weapons, and by the time a Space Marine enters service in a Legion he has not only trained with both heavy and melee weapons, but used those weapons on countless battle fields. Chaos Space Marines are proficient with all weapons of the Bolt, Chain, Melta, Plasma, Power, Flame, Primary, Las, Solid Projectile, Thrown, and Launcher categories. In essence the only weapons that a Chaos Space Marine is not proficient with are Exotic Weapons; for these he must acquire individual Talents as normal.
 
 #### LESSER MINION OF CHAOS
 
-Tier: 1 Prerequisite: Fellowship 35 Though various means the character has acquired a Lesser Minion. Such a Minion is considerably less powerful than the character, though useful nevertheless. Minions come in a myriad of forms such as a brutal subservient cultist, a tainted servitor, or a feral xenos hound. Details on creating a Lesser Minion can be found on page 135. This Talent may be taken more than once, each time adding another Lesser Minion to the character’s retinue.
+Tier: 1
+
+Prerequisite: Fellowship 35
+
+Though various means the character has acquired a Lesser Minion. Such a Minion is considerably less powerful than the character, though useful nevertheless. Minions come in a myriad of forms such as a brutal subservient cultist, a tainted servitor, or a feral xenos hound. Details on creating a Lesser Minion can be found on page 135. This Talent may be taken more than once, each time adding another Lesser Minion to the character’s retinue.
 
 #### LIGHT SLEEPER
 
-Tier: 1 Prerequisite: Perception 30 The slightest change in conditions or the slightest disturbance brings the character from sleep to full awareness, remaining alert even in slumber. The character is always assumed to be awake, even when asleep, for the purposes of Awareness Tests or surprise. Unfortunately, the character’s sleep is not deep and can be frequently interrupted, resulting in a less-thancheery disposition when awake.
+Tier: 1
+
+Prerequisite: Perception 30
+
+The slightest change in conditions or the slightest disturbance brings the character from sleep to full awareness, remaining alert even in slumber. The character is always assumed to be awake, even when asleep, for the purposes of Awareness Tests or surprise. Unfortunately, the character’s sleep is not deep and can be frequently interrupted, resulting in a less-thancheery disposition when awake.
 
 #### LIGHTNING ATTACK
 
-Tier: 3 Prerequisite: Swift Attack The character’s speed with weapons is legendary, allowing him to launch flurries of attacks in melee. A Heretic with this Talent may make the Lightning Attack Combat Action (see page 238).
+Tier: 3
+
+Prerequisite: Swift Attack
+
+The character’s speed with weapons is legendary, allowing him to launch flurries of attacks in melee. A Heretic with this Talent may make the Lightning Attack Combat Action (see page 238).
 
 #### LIGHTNING REFLEXES
 
-Tier: 1 Prerequisite: None The character always expects trouble, even in the most innocuous situations, allowing him to act quickly when needed. When making an Initiative Roll the character may roll twice and add the highest of the two dice result to his Agility Bonus.
+Tier: 1
+
+Prerequisite: None
+
+The character always expects trouble, even in the most innocuous situations, allowing him to act quickly when needed. When making an Initiative Roll the character may roll twice and add the highest of the two dice result to his Agility Bonus.
 
 #### LUMINEN BLAST
 
-Tier: 3 Prerequisites: Luminen Shock, Luminen Capacitors, Mechanicus Implants
+Tier: 3
+
+Prerequisites: Luminen Shock, Luminen Capacitors, Mechanicus Implants
 
 The energies charged in the Heretic’s Luminen Capacitors can be expelled in a ranged attack with a Ballistic Skill Test directing this energy against a single target within 10 metres inflicting 1d10 plus twice the character’s Willpower Bonus in Energy Damage with Pen 2 and the Shocking and Blast (X) Quality. X equals any value between 1 and the Heretic’s Intelligence Bonus, chosen by the Heretic at the time of firing. The attack uses a Half Action to accomplish (counting as a Single Attack Action) and the character must pass a Toughness Test when he uses this ability or gain a level of Fatigue.
 
 #### LUMINEN SHOCK
 
-Tier: 2 Prerequisites: Luminen Capacitors, Mechanicus Implants The energies charged in the Heretic’s Luminen Capacitors can be expelled as he grapples with an opponent. By making a successful melee attack (without penalties for being unarmed) or instead of doing Damage during a grapple, the Heretic may deal 1d10 plus his Willpower Bonus in Energy Damage with Pen 2 and the Shocking Quality.
+Tier: 2
+
+Prerequisites: Luminen Capacitors, Mechanicus Implants
+
+The energies charged in the Heretic’s Luminen Capacitors can be expelled as he grapples with an opponent. By making a successful melee attack (without penalties for being unarmed) or instead of doing Damage during a grapple, the Heretic may deal 1d10 plus his Willpower Bonus in Energy Damage with Pen 2 and the Shocking Quality.
 
 #### MAGLEV TRANSCENDENCE
 
-Tier: 2 Prerequisite: Maglev Coils/Mechanicus Implants The Heretic has learned how to better use his inbuilt maglev coils. He may hover for a number of minutes equal to 1d10 plus twice his Toughness bonus. He may move his Run speed when making a Half Move Action, and suffers no Damage from falling if the Coils are active. Each use expends half the power stored in the coils (therefore he may use the Coils twice before recharging them).
+Tier: 2
+
+Prerequisite: Maglev Coils/Mechanicus Implants
+
+The Heretic has learned how to better use his inbuilt maglev coils. He may hover for a number of minutes equal to 1d10 plus twice his Toughness bonus. He may move his Run speed when making a Half Move Action, and suffers no Damage from falling if the Coils are active. Each use expends half the power stored in the coils (therefore he may use the Coils twice before recharging them).
 
 #### MARKSMAN
 
-Tier: 2 Prerequisite: Ballistic Skill 35 The character’s steady hand and eagle eye allows him to keep crosshairs steady on any target, regardless of range. Distance is no protection against the character’s marksmanship and he suffers no penalties for Ballistic Skill Tests at long or extended range.
+Tier: 2
+
+Prerequisite: Ballistic Skill 35
+
+The character’s steady hand and eagle eye allows him to keep crosshairs steady on any target, regardless of range. Distance is no protection against the character’s marksmanship and he suffers no penalties for Ballistic Skill Tests at long or extended range.
 
 #### MASTER CHIRURGEON
 
-Tier: 3 Prerequisite: Medicae +10 The character’s advanced medical skills enable him to knit flesh with deft mastery. The character’s exceptional education in the use of the Narthecium, Med-Slate and supplemental drugs give his patients an enormous advantage. The character gains a +10 bonus on all Medicae Skill Tests. Any successful heal attempt (including Heavily and Critically wounded patients) by the character heals 2 additional Wounds. If his patient is in danger of losing a limb from a Critical Hit (see Chapter VII: Combat), the character provides the patient with a +20 bonus to the Toughness Test to prevent limb loss.
+Tier: 3
+
+Prerequisite: Medicae +10
+
+The character’s advanced medical skills enable him to knit flesh with deft mastery. The character’s exceptional education in the use of the Narthecium, Med-Slate and supplemental drugs give his patients an enormous advantage. The character gains a +10 bonus on all Medicae Skill Tests. Any successful heal attempt (including Heavily and Critically wounded patients) by the character heals 2 additional Wounds. If his patient is in danger of losing a limb from a Critical Hit (see Chapter VII: Combat), the character provides the patient with a +20 bonus to the Toughness Test to prevent limb loss.
 
 #### MASTER ENGINSEER
 
-Tier: 3 Prerequisite: Tech Use +20, Mechanicus Implants The character’s knowledge of engines and their machine spirits
+Tier: 3
+
+Prerequisite: Tech Use +20, Mechanicus Implants
+
+The character’s knowledge of engines and their machine spirits
 
 <!-- page 129 -->
 
@@ -3481,41 +3789,81 @@ surpasses that of the hidebound savants of the Omnissiah and their blinkered thi
 
 #### MASTERY
 
-Tier: 3 Prerequisite: Rank 4 in Selected Skill Specialisations: Any Skill The character has become a consummate master of a single skill and can perform feats with it that would baffle lesser men. The character may spend an Infamy Point to automatically pass a Skill Test with his chosen skill provided the final modifier to his Skill Test is 0 or greater. In addition to simply passing the test the character passes it by a number of Degrees of Success equal to the Characteristic Bonus of its associated Characteristic. This Talent may be taken more than once, each time for a different Skill.
+Tier: 3
+
+Prerequisite: Rank 4 in Selected Skill
+
+Specialisations: Any Skill
+
+The character has become a consummate master of a single skill and can perform feats with it that would baffle lesser men. The character may spend an Infamy Point to automatically pass a Skill Test with his chosen skill provided the final modifier to his Skill Test is 0 or greater. In addition to simply passing the test the character passes it by a number of Degrees of Success equal to the Characteristic Bonus of its associated Characteristic. This Talent may be taken more than once, each time for a different Skill.
 
 #### MECHADENDRITE USE
 
-Tier: 2 Prerequisite: Mechanicus Implants Specialisations: Weapon, Utility The character is trained in the use of a particular kind of Mechendrite (extra mechanical arms often sprouting from a cyber mantle mounted on the character’s back) in much the same way as Weapon Training allows the use of weapons. Though there are many different types of Mechadendrite, this talent divides them into two categories: Weapon: Mechadendrites of this type end in either ranged or close combat weapons, and have the supplemental support and strength necessary for combat. Utility: Including such varied types as Machine Spirit Interface, Manipulator, Medicae, Utility, Optical and countless others, these Mechadendrites generally require less hardy mountings, but all interface with the Cyber Mantle in a similar manner.
+Tier: 2
+
+Prerequisite: Mechanicus Implants
+
+Specialisations: Weapon, Utility
+
+The character is trained in the use of a particular kind of Mechendrite (extra mechanical arms often sprouting from a cyber mantle mounted on the character’s back) in much the same way as Weapon Training allows the use of weapons. Though there are many different types of Mechadendrite, this talent divides them into two categories: Weapon: Mechadendrites of this type end in either ranged or close combat weapons, and have the supplemental support and strength necessary for combat. Utility: Including such varied types as Machine Spirit Interface, Manipulator, Medicae, Utility, Optical and countless others, these Mechadendrites generally require less hardy mountings, but all interface with the Cyber Mantle in a similar manner.
 
 #### MEDITATION
 
-Tier: 1 Prerequisite: None The character has mastered his body and its reactions by the practice of meditative techniques, shutting down unnecessary functions that enables him to refresh both body and mind. Success on a Willpower Test and 10 minutes without interruption removes one level of Fatigue.
+Tier: 1
+
+Prerequisite: None
+
+The character has mastered his body and its reactions by the practice of meditative techniques, shutting down unnecessary functions that enables him to refresh both body and mind. Success on a Willpower Test and 10 minutes without interruption removes one level of Fatigue.
 
 #### MIGHTY SHOT
 
-Tier: 3 Prerequisite: Ballistic Skill 40 The character knows the weak points in every armour and material, and has the skill to ensure that his shots land exactly
+Tier: 3
+
+Prerequisite: Ballistic Skill 40
+
+The character knows the weak points in every armour and material, and has the skill to ensure that his shots land exactly
 
 where they do the most damage. The character adds half his Ballistic Skill Bonus to Damage the character inflict with a ranged weapon.
 
 #### MIMIC
 
-Tier: 1 Prerequisite: None Vox synthesisers, training, or innate abilities allow the character to accurately mimic the voice of another. The character must study the voice patterns of his intended target for at least one hour for proper imitation, and speak the same language. The character cannot accurately copy the voice of a xenos due to the difference in physiology and the subtle complexities of most alien languages. Listeners must pass a Scrutiny Skill Test with a –10 penalty to penetrate the deception. If the character’s study relied on vox recordings, or comm-link conversations rather than in-person observation, then there is no penalty to the Scrutiny Skill Test to see through it. The character’s deception automatically fails if the listener can clearly see him.
+Tier: 1
+
+Prerequisite: None
+
+Vox synthesisers, training, or innate abilities allow the character to accurately mimic the voice of another. The character must study the voice patterns of his intended target for at least one hour for proper imitation, and speak the same language. The character cannot accurately copy the voice of a xenos due to the difference in physiology and the subtle complexities of most alien languages. Listeners must pass a Scrutiny Skill Test with a –10 penalty to penetrate the deception. If the character’s study relied on vox recordings, or comm-link conversations rather than in-person observation, then there is no penalty to the Scrutiny Skill Test to see through it. The character’s deception automatically fails if the listener can clearly see him.
 
 #### MINION OF CHAOS
 
-Tier: 2 Prerequisite: Fellowship 45, Infamy 30 Though various means the character has acquired a Minion. Such a Minion is less powerful than the character, though tougher than most and come in a variety of forms such as a disturbing wyrd sorcerer, a well-trained traitor guardsman, or a bloodthirsty alien mercenary. Details on creating a Minion can be found on page 135. This talent may be taken more than once, each time adding another Minion to the character’s retinue.
+Tier: 2
+
+Prerequisite: Fellowship 45, Infamy 30
+
+Though various means the character has acquired a Minion. Such a Minion is less powerful than the character, though tougher than most and come in a variety of forms such as a disturbing wyrd sorcerer, a well-trained traitor guardsman, or a bloodthirsty alien mercenary. Details on creating a Minion can be found on page 135. This talent may be taken more than once, each time adding another Minion to the character’s retinue.
 
 #### NERVES OF STEEL
 
-Tier: 2 Prerequisite: None Long years on the battlefield enable the character to remain calm as fire rains down all around him. The character may reroll failed Willpower Tests to avoid or recover from Pinning. In addition is seldom impressed by the aggressive displays of his enemies and gains a +10 to Willpower Tests when resisting the effects of enemy Intimidation Skill attempts.
+Tier: 2
+
+Prerequisite: None
+
+Long years on the battlefield enable the character to remain calm as fire rains down all around him. The character may reroll failed Willpower Tests to avoid or recover from Pinning. In addition is seldom impressed by the aggressive displays of his enemies and gains a +10 to Willpower Tests when resisting the effects of enemy Intimidation Skill attempts.
 
 #### NEVER DIE
 
-Tier: 3 Prerequisite: Willpower 50, Toughness 50 The character’s will or devotion to the gods can sustain him when his flesh fails him. The character can spend one Infamy Point to ignore the effects of injury, Fatigue, and Stunning for a single combat. This talent does not prevent the Damage, but allows the character to temporarily ignore its effects for the duration of the combat. Death still affects him normally.
+Tier: 3
+
+Prerequisite: Willpower 50, Toughness 50
+
+The character’s will or devotion to the gods can sustain him when his flesh fails him. The character can spend one Infamy Point to ignore the effects of injury, Fatigue, and Stunning for a single combat. This talent does not prevent the Damage, but allows the character to temporarily ignore its effects for the duration of the combat. Death still affects him normally.
 
 #### ORTHOPROXY
 
-Tier: 1 Prerequisite: None Either part of the character’s brain has been removed or an inhibitor such as a reason inhibitor circuit has been
+Tier: 1
+
+Prerequisite: None
+
+Either part of the character’s brain has been removed or an inhibitor such as a reason inhibitor circuit has been
 
 <!-- page 130 -->
 
@@ -3523,35 +3871,67 @@ implanted within the character’s skull, allowing him ignore mental strain that
 
 #### PARANOIA
 
-Tier: 2 Prerequisite: None The character knows that danger lurks behind every corner and knows the galaxy hits him with everything it has as soon as he let his guard down. The character gains a +2 bonus on Initiative rolls, and the GM may secretly test using the character’s Perception to notice hidden threats. The price of this eternal vigilance is a twitchy disposition and the inability to relax.
+Tier: 2
+
+Prerequisite: None
+
+The character knows that danger lurks behind every corner and knows the galaxy hits him with everything it has as soon as he let his guard down. The character gains a +2 bonus on Initiative rolls, and the GM may secretly test using the character’s Perception to notice hidden threats. The price of this eternal vigilance is a twitchy disposition and the inability to relax.
 
 #### PEER
 
-Tier: 1 Prerequisite: Fellowship 30 Specialisations: Adeptus Arbites, Adeptus Astra Telepathica, Adeptus Astartes, Adeptus Mechanicus, Adepta Sororitas, Adeptus Titanicus, Administratum, Astropaths, Daemon Prince, Ecclesiarchy, Chartist Captains, Imperial Guard, Imperial Navy, Inquisition, Navigators, Officio Assassinorum, Planetary Defence Forces, Planetary Governors or Warlords, Rogue Trader, Schola Progenium, Scholastica Psykana, Traitor Legions The character knows how to deal with a particular social group or organisation. The character gains a +10 bonus to all Fellowship Tests when interacting with this chosen group and at the GM’s discretion my call upon them for favours from time to time. The GM and player may agree to award this talent when appropriate to the adventure or campaign, though the character must still pay the experience cost for the talent as normal. For some more details on groups which can be Peers see the Powers Within and Without sidebar on page 123. This Talent may be awarded multiple times for the same group, in which case it should be listed as Peer (X), with X equalling the number of times the Talent has been awarded. This can be used to represent groups who particularly like the Heretic, and may even be staunch allies. In game terms, the bonus to Fellowship Tests increases to +10 times X, with X being the number of times the Talent has been awarded.
+Tier: 1
+
+Prerequisite: Fellowship 30
+
+Specialisations: Adeptus Arbites, Adeptus Astra Telepathica, Adeptus Astartes, Adeptus Mechanicus, Adepta Sororitas, Adeptus Titanicus, Administratum, Astropaths, Daemon Prince, Ecclesiarchy, Chartist Captains, Imperial Guard, Imperial Navy, Inquisition, Navigators, Officio Assassinorum, Planetary Defence Forces, Planetary Governors or Warlords, Rogue Trader, Schola Progenium, Scholastica Psykana, Traitor Legions
+
+The character knows how to deal with a particular social group or organisation. The character gains a +10 bonus to all Fellowship Tests when interacting with this chosen group and at the GM’s discretion my call upon them for favours from time to time. The GM and player may agree to award this talent when appropriate to the adventure or campaign, though the character must still pay the experience cost for the talent as normal. For some more details on groups which can be Peers see the Powers Within and Without sidebar on page 123. This Talent may be awarded multiple times for the same group, in which case it should be listed as Peer (X), with X equalling the number of times the Talent has been awarded. This can be used to represent groups who particularly like the Heretic, and may even be staunch allies. In game terms, the bonus to Fellowship Tests increases to +10 times X, with X being the number of times the Talent has been awarded.
 
 #### PITY THE WEAK
 
-Tier: 1 Prerequisite: Strength 35, Willpower 35 Despised are the weak for they cannot stand alone against the power of the gods. The character has nothing but contempt for those less powerful than himself and gains a +10 on Command, Commerce, Deception, and Intimidation Skill Tests when opposed by someone with either a Strength or Willpower Characteristic lower than themselves. Unfortunately, the character also has trouble hiding his contempt from such people and suffers a –10 to Charm Skill Tests when dealing the same people.
+Tier: 1
+
+Prerequisite: Strength 35, Willpower 35
+
+Despised are the weak for they cannot stand alone against the power of the gods. The character has nothing but contempt for those less powerful than himself and gains a +10 on Command, Commerce, Deception, and Intimidation Skill Tests when opposed by someone with either a Strength or Willpower Characteristic lower than themselves. Unfortunately, the character also has trouble hiding his contempt from such people and suffers a –10 to Charm Skill Tests when dealing the same people.
 
 #### POLYGLOT
 
-Tier: 1 Prerequisite: Intelligence 40, Fellowship 30 The character has an innate ability to derive meaning from unknown languages, and can make himself understood using this intuitive grasp. The character can make untrained Skill Tests with the Linguistics Skill even though it is a Specialist Skill. Being a Polyglot is not the same as having a true knowledge of a language, and characters must make a Linguistics Skill Test (along with the –20 modifier for being untrained) to have more than the most basic conversations or exchanges of ideas.
+Tier: 1
+
+Prerequisite: Intelligence 40, Fellowship 30
+
+The character has an innate ability to derive meaning from unknown languages, and can make himself understood using this intuitive grasp. The character can make untrained Skill Tests with the Linguistics Skill even though it is a Specialist Skill. Being a Polyglot is not the same as having a true knowledge of a language, and characters must make a Linguistics Skill Test (along with the –20 modifier for being untrained) to have more than the most basic conversations or exchanges of ideas.
 
 #### PRECISE BLOW
 
-Tier: 2 Category: Weapon Skill 40, Sure Strike The character’s eye, hand, and weapon act seamlessly together, placing the characters blows where he intends. When making a Called Shot (see page 234) melee attack, the character reduces the penalty by 10 (so a –20 becomes a –10 instead). If combined with Sure Strike, this reduces the penalty to 0.
+Tier: 2
+
+Category: Weapon Skill 40, Sure Strike The character’s eye, hand, and weapon act seamlessly together, placing the characters blows where he intends. When making a Called Shot (see page 234) melee attack, the character reduces the penalty by 10 (so a –20 becomes a –10 instead). If combined with Sure Strike, this reduces the penalty to 0.
 
 #### PRETERNATURAL SPEED
 
-Tier: 3 Prerequisite: Weapon Skill 40, Agility 50 The character is a swift moving bringer of death; a living, bloody scythe before whom foes fall like corn before the reaper. When making a Charge Move the character doubles his normal charge movement (i.e. a character with an AB of 3 has a charge movement of 9 metres, which is then doubled to 18 metres by the Preternatural Speed Talent).
+Tier: 3
+
+Prerequisite: Weapon Skill 40, Agility 50
+
+The character is a swift moving bringer of death; a living, bloody scythe before whom foes fall like corn before the reaper. When making a Charge Move the character doubles his normal charge movement (i.e. a character with an AB of 3 has a charge movement of 9 metres, which is then doubled to 18 metres by the Preternatural Speed Talent).
 
 #### PROSANGUINE
 
-Tier: 2 Prerequisite: Black Blood (Autosanguine) Implants, Mechanicus Implants Through iron will or warp-spawned powers, the Heretek may boost his Black Blood implants to greater levels of effort. He must spend 10 minutes in mediation and make a Tech-Use Test. If he succeeds, he heals 1d5 points of Damage plus one additional point of Damage for every two Degrees of Success. If he rolls a 96 or higher, he loses the ability to use his Black Blood implants or the Prosanguine Talent for one week.
+Tier: 2
+
+Prerequisite: Black Blood (Autosanguine) Implants, Mechanicus Implants
+
+Through iron will or warp-spawned powers, the Heretek may boost his Black Blood implants to greater levels of effort. He must spend 10 minutes in mediation and make a Tech-Use Test. If he succeeds, he heals 1d5 points of Damage plus one additional point of Damage for every two Degrees of Success. If he rolls a 96 or higher, he loses the ability to use his Black Blood implants or the Prosanguine Talent for one week.
 
 #### PSY RATING
 
-Tier: 3 Prerequisite: Psyker The character is a psyker, his power in game terms rated on a scale of 1 to 10, where Psy Rating 1 is the lowest to warrant the attentions of the gods and tap into the warp, and a rating of 10 represents one of the most powerful sorcerers or daemon princes in existence. See Chapter VI: The Powers of the Warp for detailed rules on the game mechanics of this ability. Increasing a character’s Psy Rating represents that character unlocking more of his psychic potential and becoming more and more powerful. A character may take this talent multiples times. Each time this talent is taken the character’s Psy Rating is increased
+Tier: 3
+
+Prerequisite: Psyker
+
+The character is a psyker, his power in game terms rated on a scale of 1 to 10, where Psy Rating 1 is the lowest to warrant the attentions of the gods and tap into the warp, and a rating of 10 represents one of the most powerful sorcerers or daemon princes in existence. See Chapter VI: The Powers of the Warp for detailed rules on the game mechanics of this ability. Increasing a character’s Psy Rating represents that character unlocking more of his psychic potential and becoming more and more powerful. A character may take this talent multiples times. Each time this talent is taken the character’s Psy Rating is increased
 
 <!-- page 131 -->
 
@@ -3559,69 +3939,135 @@ by 1, to a maximum of 10. An increase in Psy Ratings in BLACK CRUSADE does not g
 
 #### PSYCHIC POWER
 
-Tier: 1 Prerequisite: Psyker Either through training or natural development, the character has learned an additional Psychic Power. This power must be selected from one of the powers presented in Chapter VI: Psychic Powers. The experience cost and requirements for psychic powers are not the same as other Talents (as detailed on page 77) and can instead be found in Chapter VI: Psychic Powers. Characters must have the Psyker trait to take this talent.
+Tier: 1
+
+Prerequisite: Psyker
+
+Either through training or natural development, the character has learned an additional Psychic Power. This power must be selected from one of the powers presented in Chapter VI: Psychic Powers. The experience cost and requirements for psychic powers are not the same as other Talents (as detailed on page 77) and can instead be found in Chapter VI: Psychic Powers. Characters must have the Psyker trait to take this talent.
 
 #### QUICK DRAW
 
-Tier: 1 Prerequisite: None The character has practiced so frequently with his weapons that they practically leap into his hands in response to a simple thought. The character can draw and ready a weapon as a Free Action when the character is armed with a Pistol or Basic-class ranged weapon, or a melee weapon that can be wielded in one hand.
+Tier: 1
+
+Prerequisite: None
+
+The character has practiced so frequently with his weapons that they practically leap into his hands in response to a simple thought. The character can draw and ready a weapon as a Free Action when the character is armed with a Pistol or Basic-class ranged weapon, or a melee weapon that can be wielded in one hand.
 
 #### RADIANT PRESENCE
 
-Tier: 1 Prerequisite: Fellowship 30 There is something wondrous and bewitching about the character, the way he holds himself and the look in his eyes that puts people at ease, blurring their minds and drawing their focus like moths to a flame. Everyone within 20 metres that can see the character feels a touch of euphoria just by being near him and suffer lessened effects from things that would upset of distress them. Those affected gain a +10 to Willpower Tests to resist Fear or against Intimidation attempts. This ability affects all those close to the character indiscriminately, though not the character himself.
+Tier: 1
+
+Prerequisite: Fellowship 30
+
+There is something wondrous and bewitching about the character, the way he holds himself and the look in his eyes that puts people at ease, blurring their minds and drawing their focus like moths to a flame. Everyone within 20 metres that can see the character feels a touch of euphoria just by being near him and suffer lessened effects from things that would upset of distress them. Those affected gain a +10 to Willpower Tests to resist Fear or against Intimidation attempts. This ability affects all those close to the character indiscriminately, though not the character himself.
 
 #### RAPID REACTION
 
-Tier: 2 Prerequisite: Agility 40 The character has honed his reactions to a razor’s edge, allowing him to act while most stand dumbfounded. When surprised or ambushed, a successful Agility Test allows the character to act normally.
+Tier: 2
+
+Prerequisite: Agility 40
+
+The character has honed his reactions to a razor’s edge, allowing him to act while most stand dumbfounded. When surprised or ambushed, a successful Agility Test allows the character to act normally.
 
 #### RAPID RELOAD
 
-Tier: 1 Prerequisite: None The firing ranges and weapon drill chambers are the character’s constant abode, and hours of reloading countless magazines or power cells means that he can replace them without looking and without thinking. The character halves all reload times, rounding down. Thus, Half Action reload become a Free Action, a Full Action reload becomes a Half Action and so on.
+Tier: 1
+
+Prerequisite: None
+
+The firing ranges and weapon drill chambers are the character’s constant abode, and hours of reloading countless magazines or power cells means that he can replace them without looking and without thinking. The character halves all reload times, rounding down. Thus, Half Action reload become a Free Action, a Full Action reload becomes a Half Action and so on.
 
 #### RAPTOR
 
-Tier: 1 Prerequisite: Operate (Aeronautica) Many warriors of the Ruinous Powers, especially those of the Space Marine Legions, use jump packs so that he might close quickly with his foes and rip them to pieces face to face. When the character makes a Charge Action using a Jump Pack his melee attack deals an extra d10 of Damage for every two Degrees of Success he scores on his Weapon Skill Test to a maximum of two extra d10.
+Tier: 1
+
+Prerequisite: Operate (Aeronautica)
+
+Many warriors of the Ruinous Powers, especially those of the Space Marine Legions, use jump packs so that he might close quickly with his foes and rip them to pieces face to face. When the character makes a Charge Action using a Jump Pack his melee attack deals an extra d10 of Damage for every two Degrees of Success he scores on his Weapon Skill Test to a maximum of two extra d10.
 
 <!-- page 132 -->
 
 #### RESISTANCE
 
-Tier: 1 Prerequisite: None Specialisations: Cold, Fear, Heat, Poisons, Psychic Powers The character’s background, experience, training, exposure, or plain stubbornness has developed a resistance within him. Each time the character select this talent, choose one area of resistance. The character gains a +10 bonus when making tests to resist the effects of this group. The character’s GM may wish to approve certain choices or have them justified by the character’s past.
+Tier: 1
+
+Prerequisite: None
+
+Specialisations: Cold, Fear, Heat, Poisons, Psychic Powers
+
+The character’s background, experience, training, exposure, or plain stubbornness has developed a resistance within him. Each time the character select this talent, choose one area of resistance. The character gains a +10 bonus when making tests to resist the effects of this group. The character’s GM may wish to approve certain choices or have them justified by the character’s past.
 
 #### SACRIFICE
 
-Tier: 2 Prerequisite: Psy Rating The Chaos Gods are said to demand blood and sacrifice from their followers, and those on the path to glory are always eager to offer such things in exchange for greater power. For sorcerers in particular, the offering of blood and life allow more ambitious use of their powers. A psyker with the Sacrifice Talent may ritually prepare and slay a sacrificial victim (which must be a human or intelligent xenos). It takes a Forbidden Lore (Warp) Skill Test, taking 2d5 minutes to prepare and anoint a bound and helpless sacrificial victim. Once prepared, it takes a Full Round action to slay the victim. In the subsequent turn, the psyker gains a +5 bonus to his Focus Power Test for every Degree of Success scored on Forbidden Lore (Warp) Skill Test. In addition, should any Psychic Phenomena or Perils of the Warp occur, the effects are focused through the dying victim. Any effects that would normally affect the psyker instead cause the body to burn to ash in a blaze of iridescent warp-flame, dealing 1d10 Energy Damage to anyone within three metres of the victim (gaining the Warp Weapon trait and increasing the area to a five-metre radius if it was caused by Perils of the Warp).
+Tier: 2
+
+Prerequisite: Psy Rating
+
+The Chaos Gods are said to demand blood and sacrifice from their followers, and those on the path to glory are always eager to offer such things in exchange for greater power. For sorcerers in particular, the offering of blood and life allow more ambitious use of their powers. A psyker with the Sacrifice Talent may ritually prepare and slay a sacrificial victim (which must be a human or intelligent xenos). It takes a Forbidden Lore (Warp) Skill Test, taking 2d5 minutes to prepare and anoint a bound and helpless sacrificial victim. Once prepared, it takes a Full Round action to slay the victim. In the subsequent turn, the psyker gains a +5 bonus to his Focus Power Test for every Degree of Success scored on Forbidden Lore (Warp) Skill Test. In addition, should any Psychic Phenomena or Perils of the Warp occur, the effects are focused through the dying victim. Any effects that would normally affect the psyker instead cause the body to burn to ash in a blaze of iridescent warp-flame, dealing 1d10 Energy Damage to anyone within three metres of the victim (gaining the Warp Weapon trait and increasing the area to a five-metre radius if it was caused by Perils of the Warp).
 
 #### SHARPSHOOTER
 
-Tier: 2 Prerequisite: Ballistic Skill 40, Deadeye Shot The Heretic’s steady hand and eagle eye allow him to place shots or strikes exactly where he wants. When making a Called Shot (see page 234), the character reduces the penalty by 10 (so a –20 becomes a –10 instead). If combined with Deadeye shot, this reduces the penalty to 0.
+Tier: 2
+
+Prerequisite: Ballistic Skill 40, Deadeye Shot
+
+The Heretic’s steady hand and eagle eye allow him to place shots or strikes exactly where he wants. When making a Called Shot (see page 234), the character reduces the penalty by 10 (so a –20 becomes a –10 instead). If combined with Deadeye shot, this reduces the penalty to 0.
 
 #### SIDEARM
 
-Tier: 3 Prerequisite: Two-Weapon Wielder Many champions of the gods, and despised captains of the Imperium, favour fighting with both blade and pistol. When armed with a pistol and melee weapon in either hand (which the character could normally use single-handedly), the character reduces the penalty for Two-Weapon Fighting by 10 (so –20 would drop to –10). If taken with the Ambidextrous Talent, this drops the penalty to +0.
+Tier: 3
+
+Prerequisite: Two-Weapon Wielder
+
+Many champions of the gods, and despised captains of the Imperium, favour fighting with both blade and pistol. When armed with a pistol and melee weapon in either hand (which the character could normally use single-handedly), the character reduces the penalty for Two-Weapon Fighting by 10 (so –20 would drop to –10). If taken with the Ambidextrous Talent, this drops the penalty to +0.
 
 #### SOUND CONSTITUTION
 
-Tier: 1 Prerequisite: None The character gains an additional Wound. The character may purchase this Talent multiple times up to his Toughness Bonus. When a character has gained this Talent multiple times note the number of times it has been taken after the talent, such as Sound Constitution (3).
+Tier: 1
+
+Prerequisite: None
+
+The character gains an additional Wound. The character may purchase this Talent multiple times up to his Toughness Bonus. When a character has gained this Talent multiple times note the number of times it has been taken after the talent, such as Sound Constitution (3).
 
 #### SPRINT
 
-Tier: 3 Prerequisite: None The character can move at great speeds. When taking a Full Move Action, the character can move an extra number of metres equal to his Agility Bonus. When taking the run action, the character may double his movement for one round. The character gains one level of Fatigue if he uses this Talent two turns in a row.
+Tier: 3
+
+Prerequisite: None
+
+The character can move at great speeds. When taking a Full Move Action, the character can move an extra number of metres equal to his Agility Bonus. When taking the run action, the character may double his movement for one round. The character gains one level of Fatigue if he uses this Talent two turns in a row.
 
 #### STEP ASIDE
 
-Tier: 3 Prerequisite: Agility 40, Dodge, Parry The character can sway his body out of the path of an attack, causing it to pass through thin air, or turn his blade in mid-swing to deflect a blow. The character may make an additional Evasion attempt (either a dodge or a parry) once per round. In effect, this gives the character a second Reaction that may only be used for Dodge or Parry attempts, allowing two dodges, two parries or a dodge and a parry in a turn. However, the character may still only attempt a single dodge or parry against each individual attack.
+Tier: 3
+
+Prerequisite: Agility 40, Dodge, Parry
+
+The character can sway his body out of the path of an attack, causing it to pass through thin air, or turn his blade in mid-swing to deflect a blow. The character may make an additional Evasion attempt (either a dodge or a parry) once per round. In effect, this gives the character a second Reaction that may only be used for Dodge or Parry attempts, allowing two dodges, two parries or a dodge and a parry in a turn. However, the character may still only attempt a single dodge or parry against each individual attack.
 
 #### STORM OF IRON
 
-Tier: 2 Prerequisite: Ballistic Skill 40, Weapon Training (any ranged) When facing the massed enemies, the Heretic lays down a storm of firepower that even the most foolhardy cannot push through. When the Heretic deals Damage to a Horde with a semi-auto burst, a full-auto burst, or a weapon with the Spray or Blast Qualities, the Heretic deals additional Damage to the Horde equal to half his Ballistic Skill Bonus. This additional Damage is applied once per attack, not once per hit.
+Tier: 2
+
+Prerequisite: Ballistic Skill 40, Weapon Training (any ranged)
+
+When facing the massed enemies, the Heretic lays down a storm of firepower that even the most foolhardy cannot push through. When the Heretic deals Damage to a Horde with a semi-auto burst, a full-auto burst, or a weapon with the Spray or Blast Qualities, the Heretic deals additional Damage to the Horde equal to half his Ballistic Skill Bonus. This additional Damage is applied once per attack, not once per hit.
 
 #### STREET FIGHTING
 
-Tier: 1 Prerequisite: Weapon Skill 30 The character is adept at close and dirty fighting, favouring small weapons or even his bare hands to take down his foes. When armed with a knife (powered, chain or otherwise), similar small weapon, or simply armed with his bare hands, he adds his Weapon Skill Bonus to any Critical Damage he inflicts.
+Tier: 1
+
+Prerequisite: Weapon Skill 30
+
+The character is adept at close and dirty fighting, favouring small weapons or even his bare hands to take down his foes. When armed with a knife (powered, chain or otherwise), similar small weapon, or simply armed with his bare hands, he adds his Weapon Skill Bonus to any Critical Damage he inflicts.
 
 #### STRONG MINDED
 
-Tier: 2 Prerequisite: Willpower 30, Resistance (Psychic Techniques) The Heretic’s mind acts as a fortress against psychic attacks. He
+Tier: 2
+
+Prerequisite: Willpower 30, Resistance (Psychic Techniques)
+
+The Heretic’s mind acts as a fortress against psychic attacks. He
 
 <!-- page 133 -->
 
@@ -3629,39 +4075,71 @@ may reroll failed Willpower Tests to resist any Psychic Powers that affect his m
 
 #### SURE STRIKE
 
-Tier: 1 Category: Weapon Skill 30 The character’s eye, hand and weapon act seamlessly together, placing the characters blows where he intends. When making a Called Shot (see page 234) melee attack, the character reduces the penalty by 10 (so a – 20 becomes a –10 instead).
+Tier: 1
+
+Category: Weapon Skill 30 The character’s eye, hand and weapon act seamlessly together, placing the characters blows where he intends. When making a Called Shot (see page 234) melee attack, the character reduces the penalty by 10 (so a – 20 becomes a –10 instead).
 
 #### SWIFT ATTACK
 
-Tier: 2 Prerequisite: Weapon Skill 30 The character’s speed with weapons is legendary, allowing him to launch flurries of attacks in melee. When a character makes a melee attack, he scores one hit on the initial Degree of Success on his Weapon Skill Test, plus one additional hit for every two additional Degrees of Success. Additional hits are counted as separate hits for all intents and purposes, roll their Damage separately and are reduced by Armour and Toughness as normal. Additional hits are made against the same body location as the original hit. When using Dodge or Parry against a Swift Attack then each Degree of Success scored with a Dodge or Parry Skill Test negates one hit from the Swift Attack. If a character is fighting with a weapon in either hand or benefits from a Talent or Power which allows him to make more than one attack in his turn only one of his attacks may be a Lightning Attack and have the chance of scoring additional hits. Melee weapons with the Unwieldy Special Quality cannot be used to make Lightning Attacks.
+Tier: 2
+
+Prerequisite: Weapon Skill 30
+
+The character’s speed with weapons is legendary, allowing him to launch flurries of attacks in melee. When a character makes a melee attack, he scores one hit on the initial Degree of Success on his Weapon Skill Test, plus one additional hit for every two additional Degrees of Success. Additional hits are counted as separate hits for all intents and purposes, roll their Damage separately and are reduced by Armour and Toughness as normal. Additional hits are made against the same body location as the original hit. When using Dodge or Parry against a Swift Attack then each Degree of Success scored with a Dodge or Parry Skill Test negates one hit from the Swift Attack. If a character is fighting with a weapon in either hand or benefits from a Talent or Power which allows him to make more than one attack in his turn only one of his attacks may be a Lightning Attack and have the chance of scoring additional hits. Melee weapons with the Unwieldy Special Quality cannot be used to make Lightning Attacks.
 
 #### TAKEDOWN
 
-Tier: 1 Prerequisite: None As a Half Action or when making a Charge Attack the character may declare that he is attempting a takedown against an opponent in melee combat. He then roll to hit (using his Weapon Skill) as normal; using any modifiers for weapons and talents (or the +20 bonus from Charging). If the character hits and would have done at least one point of Damage (after reduction for Armour and Toughness) it is ignored, but the character’s opponent must make a Challenging (+0) Toughness Test or be stunned for 1 round and knocked prone. In addition, when performing a Stun Action, the character does not suffer a –20 penalty to his Weapon Skill.
+Tier: 1
+
+Prerequisite: None
+
+As a Half Action or when making a Charge Attack the character may declare that he is attempting a takedown against an opponent in melee combat. He then roll to hit (using his Weapon Skill) as normal; using any modifiers for weapons and talents (or the +20 bonus from Charging). If the character hits and would have done at least one point of Damage (after reduction for Armour and Toughness) it is ignored, but the character’s opponent must make a Challenging (+0) Toughness Test or be stunned for 1 round and knocked prone. In addition, when performing a Stun Action, the character does not suffer a –20 penalty to his Weapon Skill.
 
 #### TARGET SELECTION
 
-Tier: 3 Prerequisite: Ballistic Skill 50 The character’s dread gaze marks out his chosen victim, and not even the riotous confusion of close combat interferes. The character may shoot into melee with no penalty. If he aims beforehand, he can avoid any chance of hitting friendly targets.
+Tier: 3
+
+Prerequisite: Ballistic Skill 50
+
+The character’s dread gaze marks out his chosen victim, and not even the riotous confusion of close combat interferes. The character may shoot into melee with no penalty. If he aims beforehand, he can avoid any chance of hitting friendly targets.
 
 #### TECHNICAL KNOCK
 
-Tier: 1 Prerequisite: Intelligence 30 Either through the ease of long practice, or the proper ritual to appease a weapon’s machine spirit, the character can clear stoppages with a simple knock or solid smack of his hand to a weapon. The character may un-jam any gun as a Half Action, but may only use this talent on one weapon per round. The character must touch the weapon (often quickly and violently) to make this talent work.
+Tier: 1
+
+Prerequisite: Intelligence 30
+
+Either through the ease of long practice, or the proper ritual to appease a weapon’s machine spirit, the character can clear stoppages with a simple knock or solid smack of his hand to a weapon. The character may un-jam any gun as a Half Action, but may only use this talent on one weapon per round. The character must touch the weapon (often quickly and violently) to make this talent work.
 
 #### THUNDER CHARGE
 
-Tier: 3 Prerequisite: Strength 50 The character charges into combat using his body as an additional weapon to push foes away or to the ground. Driven by rage and momentum, the impact of such a charge can knock a foe flying or bring them their knees. When the character makes a Charge Action he can barrel through foes to get to his target. Make an Opposed Strength Test between the character and each foe in his way (i.e., each foe his charge would take him past or through). Those that fail are knocked to the ground. Once the character has tested to knock down those in his way, he may complete his Charge and make his attacks against his intended target.
+Tier: 3
+
+Prerequisite: Strength 50
+
+The character charges into combat using his body as an additional weapon to push foes away or to the ground. Driven by rage and momentum, the impact of such a charge can knock a foe flying or bring them their knees. When the character makes a Charge Action he can barrel through foes to get to his target. Make an Opposed Strength Test between the character and each foe in his way (i.e., each foe his charge would take him past or through). Those that fail are knocked to the ground. Once the character has tested to knock down those in his way, he may complete his Charge and make his attacks against his intended target.
 
 #### TOTAL RECALL
 
-Tier: 1 Prerequisite: Intelligence 30 Mental conditioning or mental augmentation enables the character to record and recall great amounts of information, effectively granting him a perfect memory. The character can automatically remember trivial facts or pieces of information the character might feasibly have picked up in the past. When dealing with more detailed, complex or obscure facts, such as the exact layout of a defence network, the GM may require a successful Intelligence Test to recall the information.
+Tier: 1
+
+Prerequisite: Intelligence 30
+
+Mental conditioning or mental augmentation enables the character to record and recall great amounts of information, effectively granting him a perfect memory. The character can automatically remember trivial facts or pieces of information the character might feasibly have picked up in the past. When dealing with more detailed, complex or obscure facts, such as the exact layout of a defence network, the GM may require a successful Intelligence Test to recall the information.
 
 #### TRUE GRIT
 
-Tier: 3 Prerequisite: Toughness 40 The character is able to shrug off wounds that would fell lesser men. Whenever the character suffers Critical Damage (after reduction for Armour and Toughness) reduce the amount by his Toughness Bonus (to a minimum of 1).
+Tier: 3
+
+Prerequisite: Toughness 40
+
+The character is able to shrug off wounds that would fell lesser men. Whenever the character suffers Critical Damage (after reduction for Armour and Toughness) reduce the amount by his Toughness Bonus (to a minimum of 1).
 
 #### TWO-WEAPON WIELDER
 
-Tier: 2 Category: Melee, Ranged Intensive training allows the character to use a weapon in each hand when needed. When armed with two one-handed weapons (either melee or ranged weapons), after making a Half Action Attack (this can be a Single Attack, a Swift Attack, or a Lightning Attack with a melee weapon, or a single shot, semi-auto burst, or full-auto burst with a ranged weapon), he may make a Half Action Attack following the same restrictions with the other weapon. (in effect, this allows
+Tier: 2
+
+Category: Melee, Ranged Intensive training allows the character to use a weapon in each hand when needed. When armed with two one-handed weapons (either melee or ranged weapons), after making a Half Action Attack (this can be a Single Attack, a Swift Attack, or a Lightning Attack with a melee weapon, or a single shot, semi-auto burst, or full-auto burst with a ranged weapon), he may make a Half Action Attack following the same restrictions with the other weapon. (in effect, this allows
 
 <!-- page 134 -->
 
@@ -3669,39 +4147,75 @@ the character to attack twice in a round; once from each of his weapons). Both t
 
 #### UNARMED MASTER
 
-Tier: 2 Prerequisite: Weapon Skill 45, Agility 40, Unarmed Warrior The Heretic possesses unparalleled mastery of unarmed combat. He counts as having the Deadly Natural Weapon Trait.
+Tier: 2
+
+Prerequisite: Weapon Skill 45, Agility 40, Unarmed Warrior
+
+The Heretic possesses unparalleled mastery of unarmed combat. He counts as having the Deadly Natural Weapon Trait.
 
 #### UNARMED WARRIOR
 
-Tier: 1 Prerequisite: Weapon Skill 35, Agility 35 Due to extensive training in techniques of unarmed combat the character has gained the Natural Weapon Trait (see page 142) improving all his unarmed attacks from 1d5-3 to 1d10 Primitive (7) and meaning he counts as armed even when facing opponents with weapons while bare handed.
+Tier: 1
+
+Prerequisite: Weapon Skill 35, Agility 35
+
+Due to extensive training in techniques of unarmed combat the character has gained the Natural Weapon Trait (see page 142) improving all his unarmed attacks from 1d5-3 to 1d10 Primitive (7) and meaning he counts as armed even when facing opponents with weapons while bare handed.
 
 #### UNHOLY DEVOTION
 
-Tier: 3 Prerequisite: Minion of Chaos The character’s Minions are fanatically devoted to him and would gladly die in his name. Whenever the character would be hit by a ranged attack he can make an Agility Test for any of his Minions which are no further away from him than his Agility Bonus in metres. If he passes the test then they suffer the hit instead as they have thrown themselves in front of their master, and all the hits effects are worked out against the Minion. Provided they are close enough any number of Minions may try to protect the character in this way—forming a human shield against harm. This Talent only works with Minions and not allied NPCs no matter how favourably they view the character!
+Tier: 3
+
+Prerequisite: Minion of Chaos
+
+The character’s Minions are fanatically devoted to him and would gladly die in his name. Whenever the character would be hit by a ranged attack he can make an Agility Test for any of his Minions which are no further away from him than his Agility Bonus in metres. If he passes the test then they suffer the hit instead as they have thrown themselves in front of their master, and all the hits effects are worked out against the Minion. Provided they are close enough any number of Minions may try to protect the character in this way—forming a human shield against harm. This Talent only works with Minions and not allied NPCs no matter how favourably they view the character!
 
 #### UNREMARKABLE
 
-Tier: 1 Prerequisite: None Something about the character’s face just doesn’t stick in people’s memories. The character can more easily blend into crowds or pass himself off as a nobody. Any attempts to recall the character’s face or spot him in a crowd suffer a –20 penalty. In addition the character gains a +20 when using the Deceive Skill to either convince someone he has never seen or met him before or if he is trying to appear harmless and ordinary. Naturally this Talent doesn’t work if the character wears distinctive clothes or armour, or carries unique weaponry—a Chaos Space Marine hiding in a crowd of Imperial citizens is pretty easy to spot, especially since they are probably running screaming in all directions...
+Tier: 1
+
+Prerequisite: None
+
+Something about the character’s face just doesn’t stick in people’s memories. The character can more easily blend into crowds or pass himself off as a nobody. Any attempts to recall the character’s face or spot him in a crowd suffer a –20 penalty. In addition the character gains a +20 when using the Deceive Skill to either convince someone he has never seen or met him before or if he is trying to appear harmless and ordinary. Naturally this Talent doesn’t work if the character wears distinctive clothes or armour, or carries unique weaponry—a Chaos Space Marine hiding in a crowd of Imperial citizens is pretty easy to spot, especially since they are probably running screaming in all directions...
 
 #### UNSHAKEABLE WILL
 
-Tier: 2 Prerequisite: Willpower 35 The character’s faith in the gods and in himself are so strong that he can face any danger with a sneer and a ready insult. The character may reroll any failed Willpower Tests to avoid the effects of Fear.
+Tier: 2
+
+Prerequisite: Willpower 35
+
+The character’s faith in the gods and in himself are so strong that he can face any danger with a sneer and a ready insult. The character may reroll any failed Willpower Tests to avoid the effects of Fear.
 
 #### WAR CRY
 
-Tier: 3 Prerequisite: Strength 50, Willpower 50, Disturbing Voice There is something supernatural about the character’s bellowing voice, its tones filled with the wails of daemons and its words repellent to the mind, causing terror in the weak. The character may declare at the start of any of his turns that he is making a war cry as a Free Action. All creatures within a 50-metre radius treat the character as if he had a Fear Rating of 1 provided they can hear him (though they do not need to be able to see him) until the start of his next turn. While screaming his bloodcurdling war cry, the character may not communicate in any other way. Making a war cry is taxing however and at the end of any encounter in which it is used (even if only for a single turn) the character suffers a level of Fatigue.
+Tier: 3
+
+Prerequisite: Strength 50, Willpower 50, Disturbing Voice
+
+There is something supernatural about the character’s bellowing voice, its tones filled with the wails of daemons and its words repellent to the mind, causing terror in the weak. The character may declare at the start of any of his turns that he is making a war cry as a Free Action. All creatures within a 50-metre radius treat the character as if he had a Fear Rating of 1 provided they can hear him (though they do not need to be able to see him) until the start of his next turn. While screaming his bloodcurdling war cry, the character may not communicate in any other way. Making a war cry is taxing however and at the end of any encounter in which it is used (even if only for a single turn) the character suffers a level of Fatigue.
 
 #### WARP CONDUIT
 
-Tier: 2 Prerequisite: Psy Rating, Strong Minded, Willpower 50 The sheer power of the character’s mind allows the character to channel vast amounts of Warp Energy when he chooses to exert himself. When Pushing (see page 207), the character may spend one Infamy Point to add 1d5 to his Psy Rating. Channelling such vast amounts of power is dangerous, however, and he must add +30 to any resultant Psychic Phenomenon rolls.
+Tier: 2
+
+Prerequisite: Psy Rating, Strong Minded, Willpower 50
+
+The sheer power of the character’s mind allows the character to channel vast amounts of Warp Energy when he chooses to exert himself. When Pushing (see page 207), the character may spend one Infamy Point to add 1d5 to his Psy Rating. Channelling such vast amounts of power is dangerous, however, and he must add +30 to any resultant Psychic Phenomenon rolls.
 
 #### WARP LOCK
 
-Tier: 3 Prerequisite: Psy Rating, Strong Minded, Willpower 50 The character has learned to swiftly cut himself off from the warp to protect himself from harm and cocoon his mind against the worst of its effects. Once per game session the character may ignore a Psychic Phenomenon result he has rolled (including a result which would indicate rolling on the Perils of the Warp Table) completely negating its effects. Such rapid dislocation from the warp is stressful and traumatic to the character’s mind, however, and he suffers 1d5 Damage (not reduced by armour or Toughness) as a result, and may not make any Focus Power Tests or sustain other Psychic Powers until the beginning of his next Turn.
+Tier: 3
+
+Prerequisite: Psy Rating, Strong Minded, Willpower 50
+
+The character has learned to swiftly cut himself off from the warp to protect himself from harm and cocoon his mind against the worst of its effects. Once per game session the character may ignore a Psychic Phenomenon result he has rolled (including a result which would indicate rolling on the Perils of the Warp Table) completely negating its effects. Such rapid dislocation from the warp is stressful and traumatic to the character’s mind, however, and he suffers 1d5 Damage (not reduced by armour or Toughness) as a result, and may not make any Focus Power Tests or sustain other Psychic Powers until the beginning of his next Turn.
 
 #### WARP SENSE
 
-Tier: 1 Prerequisite: Psy Rating, Psyniscience, Perception 30 The character’s senses have evolved to perceive the Warp in parallel with the physical world. After gaining this talent, using the Psyniscience Skill requires a Free Action instead of
+Tier: 1
+
+Prerequisite: Psy Rating, Psyniscience, Perception 30
+
+The character’s senses have evolved to perceive the Warp in parallel with the physical world. After gaining this talent, using the Psyniscience Skill requires a Free Action instead of
 
 <!-- page 135 -->
 
@@ -3709,21 +4223,39 @@ a Half Action. In addition, the character can passively detect psychic effects a
 
 #### WEAPON-TECH
 
-Tier: 1 Prerequisite: Tech Use +10, Intelligence 40 The character has developed an extensive understanding of advanced technological weapons and their functions, opening them up and learning what makes them tick, hum or click. Once per combat, the character can enhance his weapon increasing it firepower and deadliness. For one Round per combat Encounter, a weapon personally wielded by the character from the Melta, Plasma, Power, or Exotic category increases its Damage and Penetration by an amount equal to his Intelligence Bonus.
+Tier: 1
+
+Prerequisite: Tech Use +10, Intelligence 40
+
+The character has developed an extensive understanding of advanced technological weapons and their functions, opening them up and learning what makes them tick, hum or click. Once per combat, the character can enhance his weapon increasing it firepower and deadliness. For one Round per combat Encounter, a weapon personally wielded by the character from the Melta, Plasma, Power, or Exotic category increases its Damage and Penetration by an amount equal to his Intelligence Bonus.
 
 #### WEAPON TRAINING
 
-Tier: 1 Prerequisite: None Specialisations: Bolt, Chain, Heavy, Las, Launcher, Melta, Plasma, Power, Primary, Shock, Solid Projectile and Throwing The character can employ some of the most devastating weapons of the battlefield. The character can use all weapons with Class: Pistol, Basic, Heavy, Throwing, and Melee within the group he has selected with this talent. When a character attempts to use a weapon he does not have the correct Weapon
+Tier: 1
+
+Prerequisite: None
+
+Specialisations: Bolt, Chain, Heavy, Las, Launcher, Melta, Plasma, Power, Primary, Shock, Solid Projectile and Throwing
+
+The character can employ some of the most devastating weapons of the battlefield. The character can use all weapons with Class: Pistol, Basic, Heavy, Throwing, and Melee within the group he has selected with this talent. When a character attempts to use a weapon he does not have the correct Weapon
 
 Training Talent for, he suffers a –20 penalty to any relevant Weapon Skill or Ballistic Skill Test. This talent may be taken more than once, each time with a different specialisation.
 
 #### WHIRLWIND OF DEATH
 
-Tier: 2 Prerequisite: Weapon Skill 40, Weapon Training (any melee) When facing massed opponents in combat the character becomes a whirlwind of death, moving, hacking, gutting, and beheading with ceaseless fury. When attacking a Horde, the character deals additional Magnitude damage equal to half his Weapon Skill Bonus.
+Tier: 2
+
+Prerequisite: Weapon Skill 40, Weapon Training (any melee)
+
+When facing massed opponents in combat the character becomes a whirlwind of death, moving, hacking, gutting, and beheading with ceaseless fury. When attacking a Horde, the character deals additional Magnitude damage equal to half his Weapon Skill Bonus.
 
 #### WISDOM OF THE ANCIENTS
 
-Tier: 2 Prerequisite: Intelligence 40 The character has survived many wars, seen much and been favoured with the experience of countless ancient warriors during his life. Within his mind and soul he holds the well of knowledge and wisdom that stretches back to the early years of the Long War. The character may spend an Infamy Point to get insight on a situation and ask the GM a question (which he should answer as helpfully as possible) about the immediate situation which his character faces. The question can be anything the character might legitimately know from stories he has heard or his own experience. For example, when raiding an Imperial cruiser the question might be “where are the Navigator’s quarters.”
+Tier: 2
+
+Prerequisite: Intelligence 40
+
+The character has survived many wars, seen much and been favoured with the experience of countless ancient warriors during his life. Within his mind and soul he holds the well of knowledge and wisdom that stretches back to the early years of the Long War. The character may spend an Infamy Point to get insight on a situation and ask the GM a question (which he should answer as helpfully as possible) about the immediate situation which his character faces. The question can be anything the character might legitimately know from stories he has heard or his own experience. For example, when raiding an Imperial cruiser the question might be “where are the Navigator’s quarters.”
 
 <!-- page 136 -->
 
@@ -6709,7 +7241,11 @@ With the weapon and the daemon both prepared, the matter of binding the two toge
 
 #### FORGE THE ACCURSED WEAPON
 
-This ritual binds a daemon into a single weapon of the Heretic’s choosing, sealing them together into a single hellish device. Requirements: An appropriate weapon must be selected and anointed in a ritualistic fashion, and a ritual performed in a space with some significance. One example is the weapon is anointed in human blood, daubing blasphemous runes upon it, and a single daemon must be summoned and held under the Heretic’s control. An example location might be one where the veil between reality and the warp is thin, or upon ground which is sacred to an enemy of Chaos and has been defiled through sacrifice and iconoclastic acts. An example ceremony is one in which the weapon and the daemon must be within a ritual circle painted in a mixture of blood and bone dust and marked with runes of binding and enslavement. In addition, eight cultists must assist the ritual, bound in chains of black iron, chanting for eight hours before the ritual begins, and sacrificed to the Dark Gods at its conclusion. A Hellish (–60) Forbidden Lore (Warp or Daemonology) Test is required to successfully perform the ritual, modified by Table 5–22: Summoning Ritual Modifiers. The GM should also apply any other modifiers he feels are appropriate. Effects: The daemon is bound within the weapon, creating a
+This ritual binds a daemon into a single weapon of the Heretic’s choosing, sealing them together into a single hellish device.
+
+Requirements: An appropriate weapon must be selected and anointed in a ritualistic fashion, and a ritual performed in a space with some significance. One example is the weapon is anointed in human blood, daubing blasphemous runes upon it, and a single daemon must be summoned and held under the Heretic’s control.
+
+An example location might be one where the veil between reality and the warp is thin, or upon ground which is sacred to an enemy of Chaos and has been defiled through sacrifice and iconoclastic acts. An example ceremony is one in which the weapon and the daemon must be within a ritual circle painted in a mixture of blood and bone dust and marked with runes of binding and enslavement. In addition, eight cultists must assist the ritual, bound in chains of black iron, chanting for eight hours before the ritual begins, and sacrificed to the Dark Gods at its conclusion. A Hellish (–60) Forbidden Lore (Warp or Daemonology) Test is required to successfully perform the ritual, modified by Table 5–22: Summoning Ritual Modifiers. The GM should also apply any other modifiers he feels are appropriate. Effects: The daemon is bound within the weapon, creating a
 
 Table 5–21: Legacy of Slaughter
 
@@ -7147,7 +7683,9 @@ Certain powers, Nurgle, Slaanesh, and Tzeentch Powers, are Aligned with that god
 
 #### POWER FORMAT
 
-Each Psychic Power is presented using the following format: Name: The power’s name. Alternate Names: A variety of alternate names commonly used to refer to the power. Some are used by Chaos psykers, others by Astartes Librarians, Astropaths and Eldar Farseers. Value: This number represents the amount of Experience required to learn the power. Psychic powers may be purchased with Experience Points. Prerequisites: Some techniques require the psyker to have learnt other ways to use his abilities, or devoted his soul to a particular Chaos God. The psyker must possess the Powers (or other prerequisites) listed in order to learn the power. Action: The Focus Power Action (see page 236) required to activate the power. This is usually a Free Action, Half Action, Full Action, Reaction or an Extended Action.
+Each Psychic Power is presented using the following format: Name: The power’s name. Alternate Names: A variety of alternate names commonly used to refer to the power. Some are used by Chaos psykers, others by Astartes Librarians, Astropaths and Eldar Farseers. Value: This number represents the amount of Experience required to learn the power. Psychic powers may be purchased with Experience Points.
+
+Prerequisites: Some techniques require the psyker to have learnt other ways to use his abilities, or devoted his soul to a particular Chaos God. The psyker must possess the Powers (or other prerequisites) listed in order to learn the power. Action: The Focus Power Action (see page 236) required to activate the power. This is usually a Free Action, Half Action, Full Action, Reaction or an Extended Action.
 
 <!-- page 214 -->
 
@@ -7159,15 +7697,27 @@ These powers are the basic list of powers, not linked to any one of the Chaos Go
 
 #### ABHORRENT WARD [CORRUPTION]
 
-Alternate Names: Repulsive Shield, Mantle of Esh’raiik, Bulwark of Detestation Value: 300xp Prerequisites: Corruption 30+, Psy Rating 4 Action: Half Action Focus Power: Challenging (+0) Corruption Test Range: Self Sustained: Half Action Subtype: Concentration Description: The Sorcerer’s tainted soul draws to it the denizens of the warp, who clamour to his presence. At his command, they can press against the skin of reality, their shrieks and howls and the visions they inflict horrific to behold. Few beings have the mental fortitude to gaze upon a being surrounded by a cacophonous swarm of daemons, disrupting their ability to target him. While this power remains in effect, any creature attempting to target the Sorcerer with any form of attack must attempt a Willpower Test, with a –5 times the Sorcerer’s Psy Rating penalty. If the attacker succeeds at this test, he may attack as normal. However, failure means that his revulsion prevents him attacking. He may choose another target to attack instead. Psychic Phenomena: The pressure of daemonic horde tearing at the fabric of existence thins the veil, making it risky for psykers to draw too deeply from the warp. While this power remains in effect, any psyker within 30m must add +20 to all rolls on the Psychic Phenomena table (including any generated by this power).
+Alternate Names: Repulsive Shield, Mantle of Esh’raiik, Bulwark of Detestation Value: 300xp
+
+Prerequisites: Corruption 30+, Psy Rating 4
+
+Action: Half Action Focus Power: Challenging (+0) Corruption Test Range: Self Sustained: Half Action Subtype: Concentration Description: The Sorcerer’s tainted soul draws to it the denizens of the warp, who clamour to his presence. At his command, they can press against the skin of reality, their shrieks and howls and the visions they inflict horrific to behold. Few beings have the mental fortitude to gaze upon a being surrounded by a cacophonous swarm of daemons, disrupting their ability to target him. While this power remains in effect, any creature attempting to target the Sorcerer with any form of attack must attempt a Willpower Test, with a –5 times the Sorcerer’s Psy Rating penalty. If the attacker succeeds at this test, he may attack as normal. However, failure means that his revulsion prevents him attacking. He may choose another target to attack instead. Psychic Phenomena: The pressure of daemonic horde tearing at the fabric of existence thins the veil, making it risky for psykers to draw too deeply from the warp. While this power remains in effect, any psyker within 30m must add +20 to all rolls on the Psychic Phenomena table (including any generated by this power).
 
 #### DOOMBOLT
 
-Alternate Names: Shards of Malice, Fist of Ruin Value: 200xp Prerequisites: None Action: Half Action Focus Power: Challenging (+0) Willpower Test Range: 20 metres x Psy Rating Sustained: No Subtype: Attack, Concentration Description: Known by a variety of names, the Doombolt is a common destructive power utilised by a great many Chaos magos to strike down their foes. Formed from the coalesced spite and loathing of the Sorcerer, they are corrosive bolts of dark energy, raining down like black hail upon the enemy. As the Sorcerer conjures these bitter projectiles with clenched fists, he fills the air with the stench of brimstone and the booming roar of daemons for the brief moment of the power’s manifestation. Doombolt is a Psychic Barrage that deals 1d10+ Psy Rating Energy Damage with a Pen of 8.
+Alternate Names: Shards of Malice, Fist of Ruin Value: 200xp
+
+Prerequisites: None
+
+Action: Half Action Focus Power: Challenging (+0) Willpower Test Range: 20 metres x Psy Rating Sustained: No Subtype: Attack, Concentration Description: Known by a variety of names, the Doombolt is a common destructive power utilised by a great many Chaos magos to strike down their foes. Formed from the coalesced spite and loathing of the Sorcerer, they are corrosive bolts of dark energy, raining down like black hail upon the enemy. As the Sorcerer conjures these bitter projectiles with clenched fists, he fills the air with the stench of brimstone and the booming roar of daemons for the brief moment of the power’s manifestation. Doombolt is a Psychic Barrage that deals 1d10+ Psy Rating Energy Damage with a Pen of 8.
 
 #### FOUL CAGE
 
-Alternate Names: Chains of Torment, Bonds of Flesh Value: 300xp Prerequisites: Psy Rating 4 Action: Full Action Focus Power: Opposed Challenging (+0) Willpower Test Range: 25 metres x Psy Rating Sustained: Half Action
+Alternate Names: Chains of Torment, Bonds of Flesh Value: 300xp
+
+Prerequisites: Psy Rating 4
+
+Action: Full Action Focus Power: Opposed Challenging (+0) Willpower Test Range: 25 metres x Psy Rating Sustained: Half Action
 
 <!-- page 215 -->
 
@@ -7179,25 +7729,45 @@ Subtype: Attack, Concentration Description: Great long bonds of warp-spawned rop
 
 #### GIFT OF CHAOS
 
-Alternate Names: Fleshy Curse, Indigo Fire of Change, Festus’ Transfiguration Value: 400xp Prerequisites: Psy Rating 5, Infamy 40+ Action: Half Action Focus Power: Opposed Hard (–20) Willpower Test Range: 1 metre x Psy Rating Sustained: No Subtype: Attack, Concentration Description: The Sorcerer tears a miniscule hole in reality for the briefest of moments, exposing a single foe to the full splendour of the warp. In seconds, their flesh is remade anew by the glory of Chaos, creating a howling, screaming mass of corrupted matter that thrashes and flails as it succumbs to mutation after mutation. The target opposes this power with a Toughness Test. If the target wins, it suffers no Damage. If it loses, it suffers 1d10 Damage +2 per Degree of Failure, ignoring Toughness Bonus and Armour. If the target loses the Test by four or more Degrees, the target mutates, immediately suffering a random Gift of Gods (see page 291)—at the GM’s discretion, minor NPCs or adversaries can simply be transformed into a mewling, disgusting, and harmless Chaos Spawn, effectively killing them.
+Alternate Names: Fleshy Curse, Indigo Fire of Change, Festus’ Transfiguration Value: 400xp
+
+Prerequisites: Psy Rating 5, Infamy 40+
+
+Action: Half Action Focus Power: Opposed Hard (–20) Willpower Test Range: 1 metre x Psy Rating Sustained: No Subtype: Attack, Concentration Description: The Sorcerer tears a miniscule hole in reality for the briefest of moments, exposing a single foe to the full splendour of the warp. In seconds, their flesh is remade anew by the glory of Chaos, creating a howling, screaming mass of corrupted matter that thrashes and flails as it succumbs to mutation after mutation. The target opposes this power with a Toughness Test. If the target wins, it suffers no Damage. If it loses, it suffers 1d10 Damage +2 per Degree of Failure, ignoring Toughness Bonus and Armour. If the target loses the Test by four or more Degrees, the target mutates, immediately suffering a random Gift of Gods (see page 291)—at the GM’s discretion, minor NPCs or adversaries can simply be transformed into a mewling, disgusting, and harmless Chaos Spawn, effectively killing them.
 
 #### HATESTORM
 
-Alternate Names: Dream of Rage, Deluge of Fury Value: 400xp Prerequisites: Psy Rating 4, Frenzy, Hatred (Any One) Action: Half Action Focus Power: Difficult (–10) Willpower Test Range: 5 metres x Psy Rating radius Sustained: Half Action Subtype: Attack Description: The Sorcerer calls upon the dark gods to gift him with a portion of their own hatred, and becomes the crackling focus of an aura of dark energy. Anyone caught within this explosion of unholy power finds himself with a psychotic hatred of all living things, hurling themselves at their foes at the first opportunity. The hellish psychic echoes
+Alternate Names: Dream of Rage, Deluge of Fury Value: 400xp
+
+Prerequisites: Psy Rating 4, Frenzy, Hatred (Any One) Action: Half Action
+
+Focus Power: Difficult (–10) Willpower Test Range: 5 metres x Psy Rating radius Sustained: Half Action Subtype: Attack Description: The Sorcerer calls upon the dark gods to gift him with a portion of their own hatred, and becomes the crackling focus of an aura of dark energy. Anyone caught within this explosion of unholy power finds himself with a psychotic hatred of all living things, hurling themselves at their foes at the first opportunity. The hellish psychic echoes
 
 of the warp are easy for a Sorcerer to find, though a challenge to control, often proving overwhelming for the unsuspecting. While this power remains in effect, the Sorcerer, and all creatures within the power’s radius immediately enter a Frenzied state, as if they had the Frenzy Talent. They will remain in this state for as long as they remain within the power’s radius. The Sorcerer may continue to manifest psychic powers even while Frenzied.
 
 #### HOST OF FIENDS
 
-Alternate Names: Cavalcade of Horrors, Cacophonous Mass Value: 200xp Prerequisites: Psy Rating 3 Action: Full Action Focus Power: Challenging (+0) Willpower Test Range: 5 metres per Psy Rating radius Sustained: Free Action Subtype: Attack, Concentration Description: The veil between reality and the warp is made thin and porous, allowing even the least of daemons to scratch and claw at the edge of the universe, their distant shrieks and howls and the nightmarish images they produce tormenting all mortals within their reach. Those who call such forces into being revel in the blasphemy they inflict and the suffering that comes from their presence. All of the Sorcerer’s enemies within range of this power suffer a –2 x PR penalty to all Willpower Tests. In addition, every time a creature affected by this power fails a Willpower Test, they gain 1d5 Corruption Points for every Degree of Failure.
+Alternate Names: Cavalcade of Horrors, Cacophonous Mass Value: 200xp
+
+Prerequisites: Psy Rating 3
+
+Action: Full Action Focus Power: Challenging (+0) Willpower Test Range: 5 metres per Psy Rating radius Sustained: Free Action Subtype: Attack, Concentration Description: The veil between reality and the warp is made thin and porous, allowing even the least of daemons to scratch and claw at the edge of the universe, their distant shrieks and howls and the nightmarish images they produce tormenting all mortals within their reach. Those who call such forces into being revel in the blasphemy they inflict and the suffering that comes from their presence. All of the Sorcerer’s enemies within range of this power suffer a –2 x PR penalty to all Willpower Tests. In addition, every time a creature affected by this power fails a Willpower Test, they gain 1d5 Corruption Points for every Degree of Failure.
 
 #### WARPTIME
 
-Alternate Names: Swift as Karanak, Gods’ Speed Value: 400xp Prerequisites: Psy Rating 4 Action: Half Action Focus Power: Difficult (–10) Willpower Test Range: Self Sustained: Free Action Subtype: Concentration Description: The timeless nature of the warp grants the cunning Sorcerer the means to defy the normal limits of time, hastening his movements and reflexes such that his enemies appear to be moving in slow motion. Many liken it to the terrifying speed of Khorne’s hunting hound, a figure that holds particular horror for psykers. The Sorcerer gains the Unnatural Weapon Skill, Unnatural Ballistic Skill and Unnatural Agility traits, all at values equal to his Psy Rating.
+Alternate Names: Swift as Karanak, Gods’ Speed Value: 400xp
+
+Prerequisites: Psy Rating 4
+
+Action: Half Action Focus Power: Difficult (–10) Willpower Test Range: Self Sustained: Free Action Subtype: Concentration Description: The timeless nature of the warp grants the cunning Sorcerer the means to defy the normal limits of time, hastening his movements and reflexes such that his enemies appear to be moving in slow motion. Many liken it to the terrifying speed of Khorne’s hunting hound, a figure that holds particular horror for psykers. The Sorcerer gains the Unnatural Weapon Skill, Unnatural Ballistic Skill and Unnatural Agility traits, all at values equal to his Psy Rating.
 
 #### WIND OF CHAOS [CORRUPTION]
 
-Alternate Names: Stream of Corruption, Scintillating Cascade, Blue Fire of Tzeentch, Whirlwind of Fangs Value: 300xp Prerequisites: Corruption 30+ Action: Half Action Focus Power: Opposed Challenging (+0) Corruption Test Range: 5 metres x Psy Rating Sustained: No Subtype: Attack, Concentration
+Alternate Names: Stream of Corruption, Scintillating Cascade, Blue Fire of Tzeentch, Whirlwind of Fangs Value: 300xp
+
+Prerequisites: Corruption 30+
+
+Action: Half Action Focus Power: Opposed Challenging (+0) Corruption Test Range: 5 metres x Psy Rating Sustained: No Subtype: Attack, Concentration
 
 <!-- page 216 -->
 
@@ -7209,15 +7779,27 @@ These seven powers are linked to Nurgle, and selecting them takes a Sorcerer fur
 
 #### CHOIR OF POXES
 
-Alternate Names: Litany of Pestilence, Delirious Chant Value: 100xp Prerequisites: Aligned Nurgle Action: Full Action Focus Power: Difficult Opposed (–10) Willpower Test Range: 30 metres Sustained: No Subtype: Attack, Concentration Description: As enacted by Nurgle’s daemonic legions, the Sorcerer’s throat rattles with the names of every disease he has ever suffered from, and every disease that Nurgle has ever gifted mortals with. Those caught within earshot of this pestilential incantation find themselves wracked with spasms of pain and delirium, as the Sorcerer speaks the true names of different diseases, invoking plagues both ancient and yet to occur. Creatures caught within range of this power may oppose the Focus Power Test with a Toughness Test, suffering an additional –10 penalty if they have the Heightened Senses (Hearing) Talent. Any creature that fails to resist this power takes 1d10 + Psy Rating Damage and is stunned until the start of its next turn.
+Alternate Names: Litany of Pestilence, Delirious Chant Value: 100xp
+
+Prerequisites: Aligned Nurgle
+
+Action: Full Action Focus Power: Difficult Opposed (–10) Willpower Test Range: 30 metres Sustained: No Subtype: Attack, Concentration Description: As enacted by Nurgle’s daemonic legions, the Sorcerer’s throat rattles with the names of every disease he has ever suffered from, and every disease that Nurgle has ever gifted mortals with. Those caught within earshot of this pestilential incantation find themselves wracked with spasms of pain and delirium, as the Sorcerer speaks the true names of different diseases, invoking plagues both ancient and yet to occur. Creatures caught within range of this power may oppose the Focus Power Test with a Toughness Test, suffering an additional –10 penalty if they have the Heightened Senses (Hearing) Talent. Any creature that fails to resist this power takes 1d10 + Psy Rating Damage and is stunned until the start of its next turn.
 
 #### INVIOLABLE FLESH
 
-Alternate Names: Effluent Form, Vigour Mortis Value: 200xp Prerequisites: Aligned Nurgle, Toughness 40+ Action: Half Action Focus Power: Hard (–20) Willpower Test Range: Self Sustained: Free Action Subtype: Concentration Description: The Sorcerer’s flesh twists and changes to resemble the blessed effluents of the Plague God, becoming crusted with filth and foulness such that the blows of the enemy do not cut so deep. Gifted with such a pestilential form, the Sorcerer can shrug off injuries that would fell a lesser man. While this power is in effect, the Sorcerer gains the Unnatural Toughness Trait with a rating equal to the sorcerer’s Psy Rating. However, so encumbered by filth is the Sorcerer that he suffers a –10 penalty to his Agility characteristic.
+Alternate Names: Effluent Form, Vigour Mortis Value: 200xp
+
+Prerequisites: Aligned Nurgle, Toughness 40+
+
+Action: Half Action Focus Power: Hard (–20) Willpower Test Range: Self Sustained: Free Action Subtype: Concentration Description: The Sorcerer’s flesh twists and changes to resemble the blessed effluents of the Plague God, becoming crusted with filth and foulness such that the blows of the enemy do not cut so deep. Gifted with such a pestilential form, the Sorcerer can shrug off injuries that would fell a lesser man. While this power is in effect, the Sorcerer gains the Unnatural Toughness Trait with a rating equal to the sorcerer’s Psy Rating. However, so encumbered by filth is the Sorcerer that he suffers a –10 penalty to his Agility characteristic.
 
 #### LEPER’S CURSE
 
-Alternate Names: Dessicant Word, Thousandth Necrotic Invocation, The Final Curse Value: 400xp Prerequisites: Mark of Nurgle, Psy Rating 5 Action: Half Action Focus Power: Challenging (+0) Willpower Test
+Alternate Names: Dessicant Word, Thousandth Necrotic Invocation, The Final Curse Value: 400xp
+
+Prerequisites: Mark of Nurgle, Psy Rating 5
+
+Action: Half Action Focus Power: Challenging (+0) Willpower Test
 
 <!-- page 217 -->
 
@@ -7225,21 +7807,37 @@ Range: 5 metres x Psy Rating Sustained: None Subtype: Attack, Concentration Desc
 
 #### NURGLE’S ROT [CORRUPTION]
 
-Alternate Names: The Destroyer Hive, Heart of Contagion, Pandemic’s Herald Value: 400xp Prerequisites: Corruption 30+, Aligned Nurgle Action: Half Action Focus Power: Challenging (+0) Corruption Test Range: 5 metres x Psy Rating radius Sustained: Half Action Subtype: Attack, Concentration Description: The grandest and most infamous of Nurgle’s contagions, Nurgle’s Rot is known by many names and has appeared on countless worlds, leaving entire populations desolated by this terrible daemonic pathogen. Nurgle’s devoted sorcerers take on all manner of diseases, serving as host to the creations of the Lord of Plagues. From this seething mass of decay and entropy, these devotees of pestilence summon forth the psychic echo of this paragon of plagues, inflicting it upon those nearby. The infectious gift of Nurgle is cast outward to embrace all who stray too near to the Sorcerer. Creatures within range of the Sorcerer while this power remains in effect suffer 1d10 + Psy Rating Damage, with the Tainted and Toxic (4) qualities. The damage ignores Armour unless it is environmentally sealed. Those Devoted to Nurgle are unaffected by this power. Psychic Phenomena: While this power remains in effect, the air within the power’s range is filled with a thick, acrid fog and swarms of massive bloated flies. Any creature within range that is not devoted to Nurgle suffers a –5 penalty to Weapon Skill, Ballistic Skill, Intelligence, Perception and Fellowship Tests as the foul vapour and buzzing flies hinder their concentration and drive them to distraction. This is in addition to any normal Psychic Phenomena.
+Alternate Names: The Destroyer Hive, Heart of Contagion, Pandemic’s Herald Value: 400xp
+
+Prerequisites: Corruption 30+, Aligned Nurgle
+
+Action: Half Action Focus Power: Challenging (+0) Corruption Test Range: 5 metres x Psy Rating radius Sustained: Half Action Subtype: Attack, Concentration Description: The grandest and most infamous of Nurgle’s contagions, Nurgle’s Rot is known by many names and has appeared on countless worlds, leaving entire populations desolated by this terrible daemonic pathogen. Nurgle’s devoted sorcerers take on all manner of diseases, serving as host to the creations of the Lord of Plagues. From this seething mass of decay and entropy, these devotees of pestilence summon forth the psychic echo of this paragon of plagues, inflicting it upon those nearby. The infectious gift of Nurgle is cast outward to embrace all who stray too near to the Sorcerer. Creatures within range of the Sorcerer while this power remains in effect suffer 1d10 + Psy Rating Damage, with the Tainted and Toxic (4) qualities. The damage ignores Armour unless it is environmentally sealed. Those Devoted to Nurgle are unaffected by this power. Psychic Phenomena: While this power remains in effect, the air within the power’s range is filled with a thick, acrid fog and swarms of massive bloated flies. Any creature within range that is not devoted to Nurgle suffers a –5 penalty to Weapon Skill, Ballistic Skill, Intelligence, Perception and Fellowship Tests as the foul vapour and buzzing flies hinder their concentration and drive them to distraction. This is in addition to any normal Psychic Phenomena.
 
 #### FIELD OF PESTILENCE
 
-Alternate Names: Pestilent Earth, The Plaguefather’s Quagmire Value: 300xp Prerequisites: Aligned Nurgle Action: Full Action Focus Power: Hard (–20) Willpower Test Range: 5 metres x Psy Rating radius Sustained: Free Action
+Alternate Names: Pestilent Earth, The Plaguefather’s Quagmire Value: 300xp
+
+Prerequisites: Aligned Nurgle
+
+Action: Full Action Focus Power: Hard (–20) Willpower Test Range: 5 metres x Psy Rating radius Sustained: Free Action
 
 Subtype: Concentration Description: While touching the ground beneath his feet, the Sorcerer conjures forth a wave of pestilence and decay, turning hardened soil into a morass of greenish-grey sludge. Many sorcerers invoke litanies of infertility or speak prayers of desecration, while others trace abhorrent runes in the dirt or pour jars of diseased blood onto the ground. Many sorcerers believe that this power was granted to mortals by one of the most renowned of Nurgle’s daemons. While this power remains in effect, the ground around the Sorcerer, which moves as he does (centred on him at all times), becomes swamp-like. Any creature—with the exception of the Sorcerer himself—within the power’s radius must pass a Challenging (+0) Agility Test or fall whenever attempting to move faster than a normal Half Action movement rate.
 
 #### PUTREFYING EMBRACE
 
-Alternate Names: Epidemic Touch, Hand of Filth Value: 200xp Prerequisites: Mark of Nurgle Action: Half Action Focus Power: Very Hard (–30) Willpower Test Range: Self Sustained: Yes Subtype: Concentration Description: The Sorcerer reaches out with arms dripping in foulness, to corrupt anything he touches. A single touch spreads stinking pus and other vile fluids, defiling anything they are left upon. The sorcerer’s unarmed melee attacks deal 1d10+Psy Rating I Damage and gain the Toxic (3) Quality, and he counts as having the Deadly Natural Weapons Trait. The Sorcerer’s Strength Bonus is not added to the Damage.
+Alternate Names: Epidemic Touch, Hand of Filth Value: 200xp
+
+Prerequisites: Mark of Nurgle
+
+Action: Half Action Focus Power: Very Hard (–30) Willpower Test Range: Self Sustained: Yes Subtype: Concentration Description: The Sorcerer reaches out with arms dripping in foulness, to corrupt anything he touches. A single touch spreads stinking pus and other vile fluids, defiling anything they are left upon. The sorcerer’s unarmed melee attacks deal 1d10+Psy Rating I Damage and gain the Toxic (3) Quality, and he counts as having the Deadly Natural Weapons Trait. The Sorcerer’s Strength Bonus is not added to the Damage.
 
 #### RAIN OF FOULNESS
 
-Alternate Names: Torrent of Decay, the Grandfather’s Gift Value: 300xp Prerequisites: Aligned Nurgle Action: Half Action Focus Power: Challenging (+0) Willpower Test Range: 20m x Psy Rating Sustained: Half Action Subtype: Attack, Concentration Description: At the Sorcerer’s command, the skies fill with brooding, discoloured clouds that split open and pour filth and rotten blood down upon the Sorcerer’s foes. Few can do little more than flee from this downpour of vileness. The most devout of Nurgle’s sorcerers speak of this power as being a gift from Grandfather Nurgle, bestowed upon the world from the Plague Lord’s domain. This power is a Psychic Blast with a radius of 1+ the Degrees of Success on the Focus Power Test. Anyone caught within the area of effect suffers 1d10+7 I Damage with a Pen equal to Psy Rating and the Toxic (3) Quality, and must take a Pinning Test.
+Alternate Names: Torrent of Decay, the Grandfather’s Gift Value: 300xp
+
+Prerequisites: Aligned Nurgle
+
+Action: Half Action Focus Power: Challenging (+0) Willpower Test Range: 20m x Psy Rating Sustained: Half Action Subtype: Attack, Concentration Description: At the Sorcerer’s command, the skies fill with brooding, discoloured clouds that split open and pour filth and rotten blood down upon the Sorcerer’s foes. Few can do little more than flee from this downpour of vileness. The most devout of Nurgle’s sorcerers speak of this power as being a gift from Grandfather Nurgle, bestowed upon the world from the Plague Lord’s domain. This power is a Psychic Blast with a radius of 1+ the Degrees of Success on the Focus Power Test. Anyone caught within the area of effect suffers 1d10+7 I Damage with a Pen equal to Psy Rating and the Toxic (3) Quality, and must take a Pinning Test.
 
 <!-- page 218 -->
 
@@ -7249,21 +7847,37 @@ These six powers are linked to Slaanesh, and selecting them takes a Sorcerer fur
 
 #### ACQUIESCENCE
 
-Alternate Names: Moment of Submission, Silver Haze Value: 300xp Prerequisites: Devoted to Slaanesh, WP 50+, Psy Rating 4 Action: Half Action Focus Power: Challenging (+0) Opposed Willpower Test Range: 20 metres x Psy Rating Sustained: No Subtype: Attack, Concentration Description: The Sorcerer conjures a spark of delusion, overwhelming the target’s mind with contradictory thoughts and feelings that drive him to distraction, incapable of performing any action amidst the psychic fog. Slaanesh sorcerers sometimes describe the power as a silvery fog that overwhelms all sensation, conjured with entrancing words whispered under the breath. The Sorcerer nominates a single enemy within range, who resists the power with a Willpower Test. Every Degree of Success on the Sorcerer’s Focus Power Test causes the victim to be Stunned for 1 turn. Losing the Test by five or more Degrees causes the victim to be rendered unconscious instead.
+Alternate Names: Moment of Submission, Silver Haze Value: 300xp
+
+Prerequisites: Devoted to Slaanesh, WP 50+, Psy Rating 4 Action: Half Action
+
+Focus Power: Challenging (+0) Opposed Willpower Test Range: 20 metres x Psy Rating Sustained: No Subtype: Attack, Concentration Description: The Sorcerer conjures a spark of delusion, overwhelming the target’s mind with contradictory thoughts and feelings that drive him to distraction, incapable of performing any action amidst the psychic fog. Slaanesh sorcerers sometimes describe the power as a silvery fog that overwhelms all sensation, conjured with entrancing words whispered under the breath. The Sorcerer nominates a single enemy within range, who resists the power with a Willpower Test. Every Degree of Success on the Sorcerer’s Focus Power Test causes the victim to be Stunned for 1 turn. Losing the Test by five or more Degrees causes the victim to be rendered unconscious instead.
 
 #### ECSTATIC OBLIVION
 
-Alternate Names: Pleasure from Pain, Desolate Soul Value: 250xp Prerequisites: Mark of Slaanesh, Toughness 40+, Psy Rating 4 Action: Half Action Focus Power: Challenging (+0) Willpower Test Range: Self Sustained: Free Action Subtype: Concentration Description: The Sorcerer summons up every flickering moment of stray emotion he can find within the Immaterium, and draws them into himself, overwhelming his own senses and rendering him oblivious to the sensations of battle around him. Many sorcerers become addicted to the sensations they conjure, burning away their soul with warp-spawned ecstasy. While this power remains in effect, the Sorcerer cannot be stunned or rendered unconscious, nor is he affected by fatigue. In addition, he is so addled by sensation that he can push his body far beyond its normal limits, gaining Unnatural Strength and Unnatural Agility at a value equal to half the Sorcerer’s Psy Rating. However, he suffers a –20 penalty to all Perception Tests.
+Alternate Names: Pleasure from Pain, Desolate Soul Value: 250xp
+
+Prerequisites: Mark of Slaanesh, Toughness 40+, Psy Rating 4 Action: Half Action
+
+Focus Power: Challenging (+0) Willpower Test Range: Self Sustained: Free Action Subtype: Concentration Description: The Sorcerer summons up every flickering moment of stray emotion he can find within the Immaterium, and draws them into himself, overwhelming his own senses and rendering him oblivious to the sensations of battle around him. Many sorcerers become addicted to the sensations they conjure, burning away their soul with warp-spawned ecstasy. While this power remains in effect, the Sorcerer cannot be stunned or rendered unconscious, nor is he affected by fatigue. In addition, he is so addled by sensation that he can push his body far beyond its normal limits, gaining Unnatural Strength and Unnatural Agility at a value equal to half the Sorcerer’s Psy Rating. However, he suffers a –20 penalty to all Perception Tests.
 
 #### HELLSHRIEK [CORRUPTION]
 
-Alternate Names: Eidolon’s Call, Psyren Song Value: 400xp Prerequisites: Mark of Slaanesh, Corruption 50+ Action: Half Action Focus Power: Challenging (+0) Corruption Test Range: 3 metres x Psy Rating radius Sustained: No Subtype: Attack, Concentration
+Alternate Names: Eidolon’s Call, Psyren Song Value: 400xp
+
+Prerequisites: Mark of Slaanesh, Corruption 50+ Action: Half Action
+
+Focus Power: Challenging (+0) Corruption Test Range: 3 metres x Psy Rating radius Sustained: No Subtype: Attack, Concentration
 
 Description: The Sorcerer reaches deep into the warp and produces a soul-shattering noise that inflicts terrible pain upon those that hear it. Many sorcerers attribute this power to the genetic tampering of Fabius Bile during the early days of the Heresy, and to the engineered talents of Lord-Commander Eidolon of the Emperor’s Children. A Hellshriek is a Psychic Blast centred on the Sorcerer. Any creature within the area of effect, with the exception of the Sorcerer, suffers 2d10 + Psy Rating Rending Damage with the Concussive (1) and Warp Weapon Qualities. Psychic Phenomena: The shrieking cry of the Sorcerer reverberates through the warp, echoing for moments after the initial blast of sound, lingering in the ears and minds of those nearby. Until the start of the Sorcerer’s next turn, all creatures within range of the power suffer a –20 penalty to all Perception Tests. This is in addition to any normal psychic phenomena.
 
 #### LASH OF SUBMISSION
 
-Alternate Names: Bond of Dominion, Beam of Slaanesh Value: 400xp Prerequisites: Aligned Slaanesh, Willpower 50+, Psy Rating 4 Action: Half Action Focus Power: Challenging Opposed (+0) Willpower Test Range: Psy Rating metres Sustained: No Subtype: Attack, Concentration Description: The Sorcerer projects a lurid, glowing cord of energy that wraps itself around his enemies, worming itself into their minds and overwhelming their will for a few brief moments. Many sorcerers take a perverse pleasure in making others dance like puppets for them, becoming enthralled by
+Alternate Names: Bond of Dominion, Beam of Slaanesh Value: 400xp
+
+Prerequisites: Aligned Slaanesh, Willpower 50+, Psy Rating 4 Action: Half Action
+
+Focus Power: Challenging Opposed (+0) Willpower Test Range: Psy Rating metres Sustained: No Subtype: Attack, Concentration Description: The Sorcerer projects a lurid, glowing cord of energy that wraps itself around his enemies, worming itself into their minds and overwhelming their will for a few brief moments. Many sorcerers take a perverse pleasure in making others dance like puppets for them, becoming enthralled by
 
 <!-- page 219 -->
 
@@ -7271,11 +7885,19 @@ the power and dominance they can exert and delighting in the horrific acts they 
 
 #### SOUL’S SECRETS UNLEASHED
 
-Alternate Names: Mastery of the Soul, The Dark Prince’s Whisper, Insidious Utterances Value: 500xp Prerequisites: Mark of Slaanesh, WP 50+, Psy Rating 6 Action: Full Action Focus Power: Very Hard (–30) Opposed Willpower Test Range: 25 metres x Psy Rating Sustained: No Subtype: Attack, Concentration Description: The Sorcerer becomes a mouthpiece for the infinite voice of Slaanesh, crawling deep into the mind of a chosen victim, calling forth the darkest desires from the depths of his victim’s soul, unleashing them and giving them free reign. Slaanesh sorcerers consider this power to be the greatest of blessings they can bestow upon a mortal soul. The Sorcerer nominates a single creature within range, who may resist this power with a Willpower Test (the opposing Test for the Focus Power Test). If this test is failed, then the victim’s darkest impulses take control of his mind for a number of turns equal to the Sorcerer’s Psy Rating. During this time, he acts in accordance with the most destructive side of his personality, unrestrained by self-control, and attacks the nearest target (creature, Heretic, or NPC) with his most powerful weapons. He will not take suicidal actions such as leaping off a building to attack someone in melee, but he still takes otherwise foolhardy risks and automatically passes Willpower Tests to resist Fear or Pinning. He is also immune to stunning and the effects of Fatigue.
+Alternate Names: Mastery of the Soul, The Dark Prince’s Whisper, Insidious Utterances Value: 500xp
+
+Prerequisites: Mark of Slaanesh, WP 50+, Psy Rating 6 Action: Full Action
+
+Focus Power: Very Hard (–30) Opposed Willpower Test Range: 25 metres x Psy Rating Sustained: No Subtype: Attack, Concentration Description: The Sorcerer becomes a mouthpiece for the infinite voice of Slaanesh, crawling deep into the mind of a chosen victim, calling forth the darkest desires from the depths of his victim’s soul, unleashing them and giving them free reign. Slaanesh sorcerers consider this power to be the greatest of blessings they can bestow upon a mortal soul. The Sorcerer nominates a single creature within range, who may resist this power with a Willpower Test (the opposing Test for the Focus Power Test). If this test is failed, then the victim’s darkest impulses take control of his mind for a number of turns equal to the Sorcerer’s Psy Rating. During this time, he acts in accordance with the most destructive side of his personality, unrestrained by self-control, and attacks the nearest target (creature, Heretic, or NPC) with his most powerful weapons. He will not take suicidal actions such as leaping off a building to attack someone in melee, but he still takes otherwise foolhardy risks and automatically passes Willpower Tests to resist Fear or Pinning. He is also immune to stunning and the effects of Fatigue.
 
 #### SYMPHONY OF PAIN
 
-Alternate Names: N’Kari’s Concerto, Malignant Song Value: 300xp Prerequisites: Mark of Slaanesh, Toughness 40+, Psy Rating 4 Action: Full Action Focus Power: Hard (–20) Willpower Test Range: 5 metres x Psy Rating radius Sustained: Half Action Subtype: Attack, Concentration Description: The Sorcerer casts his arms wide, as if conducting a great orchestra of cavorting daemons that howl and dance around his echo within the Immaterium. Their siren call warps the minds of those nearby, causing blinding sheets of pain. This power emanates from the Sorcerer in all directions, out to the listed radius. All creatures within that range—excepting those Devoted to Slaanesh—while the power remains in effect, are stunned for one turn and gain a number of levels of Fatigue equal to the Sorcerer’s Psy Rating if they roll a double on any Test they make for any Action they attempt.
+Alternate Names: N’Kari’s Concerto, Malignant Song Value: 300xp
+
+Prerequisites: Mark of Slaanesh, Toughness 40+, Psy Rating 4 Action: Full Action
+
+Focus Power: Hard (–20) Willpower Test Range: 5 metres x Psy Rating radius Sustained: Half Action Subtype: Attack, Concentration Description: The Sorcerer casts his arms wide, as if conducting a great orchestra of cavorting daemons that howl and dance around his echo within the Immaterium. Their siren call warps the minds of those nearby, causing blinding sheets of pain. This power emanates from the Sorcerer in all directions, out to the listed radius. All creatures within that range—excepting those Devoted to Slaanesh—while the power remains in effect, are stunned for one turn and gain a number of levels of Fatigue equal to the Sorcerer’s Psy Rating if they roll a double on any Test they make for any Action they attempt.
 
 ## TZEENTCH POWERS
 
@@ -7283,45 +7905,81 @@ These nine powers are linked to Tzeentch, and selecting them will take a Sorcere
 
 #### BOLT OF CHANGE
 
-Alternate Names: Crimson Fire of Tzeentch, M’Kachan’s Wrath, The Inevitable Gift Value: 500xp Prerequisites: Mark of Tzeentch, WP 50+, Psy Rating 5 Action: Half Action Focus Power: Challenging (+0) Willpower Test Range: 10 metres x Psy Rating Sustained: No Subtype: Attack, Concentration Description: The Sorcerer focuses his will and his wrath into a searing bolt of warp-flame—often red, due to the pervasive lore of the many-coloured fires of Tzeentch—that reduces enemies to twitching masses of mutating gore, or swirling whirlwinds of iridescent ash. Few substances can withstand the corrupting energies of a Bolt of Change. Bolt of Change is a Psychic Bolt that deals Xd10 Energy Damage with a Pen of 9 (where X equals the sorcerer’s Psy Rating), and with the Felling (Psy Rating) Quality. In addition, a living creature struck by a Bolt of Change must immediately make a Challenging (+0) Toughness Test. Failure indicates that the target gains 1d5 Corruption Points for every Degree of Failure. Five or more Degrees of Failure indicates that the target becomes subject to swift and catastrophic mutation, transforming into a Chaos Spawn that swiftly collapses into a puddle of shrieking ichor.
+Alternate Names: Crimson Fire of Tzeentch, M’Kachan’s Wrath, The Inevitable Gift Value: 500xp
+
+Prerequisites: Mark of Tzeentch, WP 50+, Psy Rating 5 Action: Half Action
+
+Focus Power: Challenging (+0) Willpower Test Range: 10 metres x Psy Rating Sustained: No Subtype: Attack, Concentration Description: The Sorcerer focuses his will and his wrath into a searing bolt of warp-flame—often red, due to the pervasive lore of the many-coloured fires of Tzeentch—that reduces enemies to twitching masses of mutating gore, or swirling whirlwinds of iridescent ash. Few substances can withstand the corrupting energies of a Bolt of Change. Bolt of Change is a Psychic Bolt that deals Xd10 Energy Damage with a Pen of 9 (where X equals the sorcerer’s Psy Rating), and with the Felling (Psy Rating) Quality. In addition, a living creature struck by a Bolt of Change must immediately make a Challenging (+0) Toughness Test. Failure indicates that the target gains 1d5 Corruption Points for every Degree of Failure. Five or more Degrees of Failure indicates that the target becomes subject to swift and catastrophic mutation, transforming into a Chaos Spawn that swiftly collapses into a puddle of shrieking ichor.
 
 #### BOON OF TZEENTCH
 
-Alternate Names: The Cyclops’ Gift, Emerald Flame of Tzeentch Value: 300xp Prerequisites: Aligned Tzeentch, Psy Rating 4 Action: Half Action Focus Power: Challenging (+0) Willpower Test Range: Self Sustained: No Subtype: Attack, Concentration Description: The Sorcerer reaches deep into the warp for greater power, bolstering his already potent abilities further. Many sorcerers learn this power from ancient copies and fragments of the Book of Magnus, conjuring a searing green fire that augments sorcerous might in those strong enough to wield it, and which may immolate those who grasp foolishly at the power it provides. The Sorcerer gains a bonus to his Psy Rating for every Degree of Success he scores on the Focus Power Test, which may only be used on the next power the Sorcerer uses and only if that power is used at the Unfettered power level or Higher. However, upon using that bonus Psy Rating, the Sorcerer suffers an immediate hit, dealing 1d5 plus Psy Rating of the second power Damage with a Pen of 4 and the Shocking Quality. This hit cannot be Dodged, Parried, or blocked through a Field Save.
+Alternate Names: The Cyclops’ Gift, Emerald Flame of Tzeentch Value: 300xp
+
+Prerequisites: Aligned Tzeentch, Psy Rating 4
+
+Action: Half Action Focus Power: Challenging (+0) Willpower Test Range: Self Sustained: No Subtype: Attack, Concentration Description: The Sorcerer reaches deep into the warp for greater power, bolstering his already potent abilities further. Many sorcerers learn this power from ancient copies and fragments of the Book of Magnus, conjuring a searing green fire that augments sorcerous might in those strong enough to wield it, and which may immolate those who grasp foolishly at the power it provides. The Sorcerer gains a bonus to his Psy Rating for every Degree of Success he scores on the Focus Power Test, which may only be used on the next power the Sorcerer uses and only if that power is used at the Unfettered power level or Higher. However, upon using that bonus Psy Rating, the Sorcerer suffers an immediate hit, dealing 1d5 plus Psy Rating of the second power Damage with a Pen of 4 and the Shocking Quality. This hit cannot be Dodged, Parried, or blocked through a Field Save.
 
 <!-- page 220 -->
 
 #### FLICKER
 
-Alternate Names: Warpstep, Ephemeral Passage, Violet Fire of Transition Value: 400xp Prerequisites: Mark of Tzeentch, Willpower 50+, Psy Rating 4 Action: Half Action Focus Power: Difficult (–10) Willpower Test Range: Self Sustained: Free Action Subtype: Concentration Description: The Sorcerer creates a shimmering field of unreality around him, his image becoming transparent and intermittent as he flickers between reality and the warp. In this manner, he may step through solid objects as if they were air, and the blows of the enemy pass through him as if he were nothing more than a holographic image. For as long as this power remains in effect, the Sorcerer gains the Incorporeal Trait (see Chapter IV: Talents and Traits), and counts his Agility Bonus as equal to the Sorcerer’s Psy Rating for the purposes of determining how far he may move, and he may move as easily vertically as horizontally. While in this state, the Sorcerer cannot cross psychically charged barriers, holy wards or energy wards designed to bend reality or manipulate the warp, such as a Gellar Field or Void Shield.
+Alternate Names: Warpstep, Ephemeral Passage, Violet Fire of Transition Value: 400xp
+
+Prerequisites: Mark of Tzeentch, Willpower 50+, Psy Rating 4
+
+Action: Half Action Focus Power: Difficult (–10) Willpower Test Range: Self Sustained: Free Action Subtype: Concentration Description: The Sorcerer creates a shimmering field of unreality around him, his image becoming transparent and intermittent as he flickers between reality and the warp. In this manner, he may step through solid objects as if they were air, and the blows of the enemy pass through him as if he were nothing more than a holographic image. For as long as this power remains in effect, the Sorcerer gains the Incorporeal Trait (see Chapter IV: Talents and Traits), and counts his Agility Bonus as equal to the Sorcerer’s Psy Rating for the purposes of determining how far he may move, and he may move as easily vertically as horizontally. While in this state, the Sorcerer cannot cross psychically charged barriers, holy wards or energy wards designed to bend reality or manipulate the warp, such as a Gellar Field or Void Shield.
 
 #### GHOLAM CURSE
 
-Alternate Names: Puppetmaster Sigil, Dance of Lies Value: 300xp Prerequisites: Aligned Tzeentch, Willpower 50+, Psy Rating 5 Action: Half Action Focus Power: Challenging (+0) Opposed Willpower Test Range: 20 metres x Psy Rating Sustained: No Subtype: Attack, Concentration Description: The Sorcerer reaches into the mind of an enemy, and bends their body to his will. Many sorcerers conjure sigils that appear upon the victim, and whisper commands that the victim’s body will obey without question. The Sorcerer must target a single enemy within range and line of sight, who may resist the power with a Willpower Test. If the target fails the test, then his actions in his next turn may be decided by the Sorcerer. The victim cannot deal damage to himself with his actions. Any tests the victim attempts while controlled by the Sorcerer gains a bonus equal to twice the Sorcerer’s Psy Rating.
+Alternate Names: Puppetmaster Sigil, Dance of Lies Value: 300xp
+
+Prerequisites: Aligned Tzeentch, Willpower 50+, Psy Rating 5
+
+Action: Half Action Focus Power: Challenging (+0) Opposed Willpower Test Range: 20 metres x Psy Rating Sustained: No Subtype: Attack, Concentration Description: The Sorcerer reaches into the mind of an enemy, and bends their body to his will. Many sorcerers conjure sigils that appear upon the victim, and whisper commands that the victim’s body will obey without question. The Sorcerer must target a single enemy within range and line of sight, who may resist the power with a Willpower Test. If the target fails the test, then his actions in his next turn may be decided by the Sorcerer. The victim cannot deal damage to himself with his actions. Any tests the victim attempts while controlled by the Sorcerer gains a bonus equal to twice the Sorcerer’s Psy Rating.
 
 #### MANTLE OF LIES
 
-Alternate Names: Changeling, Veil of Illusion Value: 200xp Prerequisites: Aligned Tzeentch, Intelligence 40+, Fellowship 40+ Action: Half Action Focus Power: Difficult (–10) Willpower Test Range: 25 metres x Psy Rating Sustained: Half Action Subtype: Concentration Description: The Sorcerer calls upon the Weaver of Fates to bless him with the power of confusion. An illusion is woven over the Sorcerer and a target of his choice, and even the closest allies of the victim can seldom see the truth of the matter. The Sorcerer nominates a single enemy within range and line of sight. While this power remains in effect, the Sorcerer appears to be the target, and the target appears to be the Sorcerer. The illusion is almost flawless, and is difficult for even the most careful observers to see through. A creature can attempt an Awareness Test, with a penalty equal to five times the Sorcerer’s Psy Rating, in order to see through the illusion.
+Alternate Names: Changeling, Veil of Illusion Value: 200xp
+
+Prerequisites: Aligned Tzeentch, Intelligence 40+, Fellowship 40+
+
+Action: Half Action Focus Power: Difficult (–10) Willpower Test Range: 25 metres x Psy Rating Sustained: Half Action Subtype: Concentration Description: The Sorcerer calls upon the Weaver of Fates to bless him with the power of confusion. An illusion is woven over the Sorcerer and a target of his choice, and even the closest allies of the victim can seldom see the truth of the matter. The Sorcerer nominates a single enemy within range and line of sight. While this power remains in effect, the Sorcerer appears to be the target, and the target appears to be the Sorcerer. The illusion is almost flawless, and is difficult for even the most careful observers to see through. A creature can attempt an Awareness Test, with a penalty equal to five times the Sorcerer’s Psy Rating, in order to see through the illusion.
 
 #### MINDSCOURGE
 
-Alternate Names: Death of Thought Value: 300xp Prerequisites: Aligned Tzeentch, Hatred (any), Psy Rating 5 Action: Half Action Focus Power: Challenging (+0) Willpower Test Range: 25 metres x Psy Rating Sustained: No Subtype: Attack, Concentration Description: At first, all the victim feels is a sharp stabbing pain in his head. However, the Sorcerer has placed a sliver of psychic energy in the victim’s mind, which will inflict debilitating pain as it moves through the victim’s psyche, leaving him ultimately comatose. This power is a Psychic Bolt which deals 1d10 + Psy Rating Energy Damage with the Warp Weapon and Shocking Qualities. After suffering Damage from this power, the target suffers 1d5 Damage to Intelligence, Willpower and Fellowship every turn for a number of turns equal to the Degrees of Success on the Focus Power Test. This power can only affect creatures with a mind, so non-Heretics with the Machine Trait, plant life, and other creatures at the GM’s discretion may be unaffected.
+Alternate Names: Death of Thought Value: 300xp
+
+Prerequisites: Aligned Tzeentch, Hatred (any), Psy Rating 5 Action: Half Action
+
+Focus Power: Challenging (+0) Willpower Test Range: 25 metres x Psy Rating Sustained: No Subtype: Attack, Concentration Description: At first, all the victim feels is a sharp stabbing pain in his head. However, the Sorcerer has placed a sliver of psychic energy in the victim’s mind, which will inflict debilitating pain as it moves through the victim’s psyche, leaving him ultimately comatose. This power is a Psychic Bolt which deals 1d10 + Psy Rating Energy Damage with the Warp Weapon and Shocking Qualities. After suffering Damage from this power, the target suffers 1d5 Damage to Intelligence, Willpower and Fellowship every turn for a number of turns equal to the Degrees of Success on the Focus Power Test. This power can only affect creatures with a mind, so non-Heretics with the Machine Trait, plant life, and other creatures at the GM’s discretion may be unaffected.
 
 <!-- page 221 -->
 
 #### PROTEAN FORM [CORRUPTION]
 
-Alternate Names: Flesh of Clay, Chimeric Transmutation, Blue Fire of Transformation Value: 500xp Prerequisites: Mark of Tzeentch, Corruption 50+, Toughness 50+, Willpower 50+, Psy Rating 6, Corpus Conversion Action: Full Action Focus Power: Challenging (+0) Corruption Test Range: Self Sustained: Free Action Subtype: Attack, Concentration Description: The Sorcerer distends and warps his form into a new and horrific shape, channelling the power of Chaos into his own corrupt flesh to bless his enemies with a glorious image of change. Sorcerers of Tzeentch consider this power to be amongst the greatest blessings Tzeentch can bestow upon a mortal—the power to change themselves into any form they choose. Upon successfully using this power, the Sorcerer gains Unnatural Characteristics equal to twice his Psy Rating, divided as he chooses amongst his Characteristics. Alternately, the Sorcerer may choose to gain a number of Traits from the following list, each Trait taking the place of two points of Unnatural Characteristics he would gain normally. Amphibious, Amorphous, Burrower (2), Flyer (3), Deadly Natural Weapons, Multiple Arms (1), Natural Armour (2), Sonar Sense, Sturdy, Unnatural Senses (5). Traits with a value in parenthesis can be taken multiple times, each time after the first adding +1 to the listed value. However, so unstable is the Sorcerer’s form that he cannot easily maintain his shape, gaining the Warp Instability Trait. Should he be reduced to 0 wounds, the power’s effects end immediately, leaving the Sorcerer Stunned until the end of his next turn as his body swiftly returns to its natural shape. Psychic Phenomena: The constant stream of warp energy pouring through the Sorcerer’s body causes ripples in reality that cannot easily be contained. At the start of the Sorcerer’s turn, every turn this power remains in effect, roll on Table 6–2: Psychic Phenomena and apply the result immediately, re-rolling results of 75 or higher. The second results stand.
+Alternate Names: Flesh of Clay, Chimeric Transmutation, Blue Fire of Transformation Value: 500xp
+
+Prerequisites: Mark of Tzeentch, Corruption 50+, Toughness 50+, Willpower 50+, Psy Rating 6, Corpus Conversion
+
+Action: Full Action Focus Power: Challenging (+0) Corruption Test Range: Self Sustained: Free Action Subtype: Attack, Concentration Description: The Sorcerer distends and warps his form into a new and horrific shape, channelling the power of Chaos into his own corrupt flesh to bless his enemies with a glorious image of change. Sorcerers of Tzeentch consider this power to be amongst the greatest blessings Tzeentch can bestow upon a mortal—the power to change themselves into any form they choose. Upon successfully using this power, the Sorcerer gains Unnatural Characteristics equal to twice his Psy Rating, divided as he chooses amongst his Characteristics. Alternately, the Sorcerer may choose to gain a number of Traits from the following list, each Trait taking the place of two points of Unnatural Characteristics he would gain normally. Amphibious, Amorphous, Burrower (2), Flyer (3), Deadly Natural Weapons, Multiple Arms (1), Natural Armour (2), Sonar Sense, Sturdy, Unnatural Senses (5). Traits with a value in parenthesis can be taken multiple times, each time after the first adding +1 to the listed value. However, so unstable is the Sorcerer’s form that he cannot easily maintain his shape, gaining the Warp Instability Trait. Should he be reduced to 0 wounds, the power’s effects end immediately, leaving the Sorcerer Stunned until the end of his next turn as his body swiftly returns to its natural shape. Psychic Phenomena: The constant stream of warp energy pouring through the Sorcerer’s body causes ripples in reality that cannot easily be contained. At the start of the Sorcerer’s turn, every turn this power remains in effect, roll on Table 6–2: Psychic Phenomena and apply the result immediately, re-rolling results of 75 or higher. The second results stand.
 
 #### PSYPHON
 
-Alternate Names: Thoughtleech, Violet Flame of Deprivation Value: 200xp Prerequisites: Aligned Tzeentch, Willpower 40+, Psy Rating 4 Action: Half Action Focus Power: Challenging (+0) Opposed Willpower Test Range: 5 metres x Psy Rating Sustained: Free Action Subtype: Attack, Concentration Description: The Sorcerer locks his gaze with a victim, drawing away his will and using that stolen mental strength to bolster his own. Frequent use of this power has been known to result in a coma or braindeath for the victim, and leave fleeting echoes of memory in the Sorcerer. The Sorcerer nominates a single enemy within range and line of sight, who may resist this power with a Willpower Test. If the target fails to resist, he suffers 2d10 Willpower Damage, and the Sorcerer gains Unnatural Willpower (1), +1 for every full 5
+Alternate Names: Thoughtleech, Violet Flame of Deprivation Value: 200xp
+
+Prerequisites: Aligned Tzeentch, Willpower 40+, Psy Rating 4 Action: Half Action
+
+Focus Power: Challenging (+0) Opposed Willpower Test Range: 5 metres x Psy Rating Sustained: Free Action Subtype: Attack, Concentration Description: The Sorcerer locks his gaze with a victim, drawing away his will and using that stolen mental strength to bolster his own. Frequent use of this power has been known to result in a coma or braindeath for the victim, and leave fleeting echoes of memory in the Sorcerer. The Sorcerer nominates a single enemy within range and line of sight, who may resist this power with a Willpower Test. If the target fails to resist, he suffers 2d10 Willpower Damage, and the Sorcerer gains Unnatural Willpower (1), +1 for every full 5
 
 points of Willpower Damage the power inflicts. This Unnatural Willpower remains for as long as the power’s effects persist.
 
 #### VILE REVELATION
 
-Alternate Names: Orange Fire of Prophecy, Harrowing Glimpse of Destiny, The Unforeseen Future Value: 300xp Prerequisites: Mark of Tzeentch, Perception 50+, Psy Rating 5 Action: Half Action Focus Power: Difficult (–10) Opposed Perception Test Range: Self Sustained: Half Action Subtype: Concentration Description: The Sorcerer feels the shifts and flows of the warp keenly, and can discern brief slivers of events yet to come from this morass of swirling potential. Many Sorcerers are driven mad by the visions they receive from the Immaterium. While this power remains in effect, the Sorcerer can see enough of the future to grant him an advantage in his endeavours. The Sorcerer gains a bonus on all tests while this power remains in effect equal to twice his Psy Rating. However, he suffers 1d5 points of Intelligence Damage every turn this power is in effect.
+Alternate Names: Orange Fire of Prophecy, Harrowing Glimpse of Destiny, The Unforeseen Future Value: 300xp
+
+Prerequisites: Mark of Tzeentch, Perception 50+, Psy Rating 5 Action: Half Action
+
+Focus Power: Difficult (–10) Opposed Perception Test Range: Self Sustained: Half Action Subtype: Concentration Description: The Sorcerer feels the shifts and flows of the warp keenly, and can discern brief slivers of events yet to come from this morass of swirling potential. Many Sorcerers are driven mad by the visions they receive from the Immaterium. While this power remains in effect, the Sorcerer can see enough of the future to grant him an advantage in his endeavours. The Sorcerer gains a bonus on all tests while this power remains in effect equal to twice his Psy Rating. However, he suffers 1d5 points of Intelligence Damage every turn this power is in effect.
 
 ## EXALTED POWERS
 
@@ -7329,7 +7987,11 @@ These powers are powerful and difficult to obtain, though several of them are si
 
 #### BLASPHEMY MADE FLESH [CORRUPTION]
 
-Alternate Names: Transcendence of Esh’raiik, Desolation of the Soul Value: 500xp Prerequisites: Corruption 60+, Psy Rating 6, Abhorrent Ward Action: Half Action Focus Power: Difficult (–10) Corruption Test Range: Self Sustained: Free Action Subtype: Concentration Description: The Sorcerer’s soul is the foulest of blasphemies, utterly awful to behold and almost impossible for mortal beings to look upon him without feeling nauseous or repelled. So vile is the Sorcerer’s nature that daemons swarm around him, desperate to tear through the veil and revel in the horror of the Sorcerer’s presence. This power, and its lesser version, was devised by the sorcerer Esh’raiik to turn his foulness into an advantage. While this power remains in effect, any creature attempting to target the Sorcerer—with a melee attack, a ranged attack, a psychic power, or any other form of attack – must attempt a Willpower Test, with a –5 times the Sorcerer’s Psy Rating penalty. If the attacker passes the Test, he may attack as normal. However, failure means his revulsion prevents him attacking, wasting the action and any remaining actions that turn.
+Alternate Names: Transcendence of Esh’raiik, Desolation of the Soul Value: 500xp
+
+Prerequisites: Corruption 60+, Psy Rating 6, Abhorrent Ward Action: Half Action
+
+Focus Power: Difficult (–10) Corruption Test Range: Self Sustained: Free Action Subtype: Concentration Description: The Sorcerer’s soul is the foulest of blasphemies, utterly awful to behold and almost impossible for mortal beings to look upon him without feeling nauseous or repelled. So vile is the Sorcerer’s nature that daemons swarm around him, desperate to tear through the veil and revel in the horror of the Sorcerer’s presence. This power, and its lesser version, was devised by the sorcerer Esh’raiik to turn his foulness into an advantage. While this power remains in effect, any creature attempting to target the Sorcerer—with a melee attack, a ranged attack, a psychic power, or any other form of attack – must attempt a Willpower Test, with a –5 times the Sorcerer’s Psy Rating penalty. If the attacker passes the Test, he may attack as normal. However, failure means his revulsion prevents him attacking, wasting the action and any remaining actions that turn.
 
 <!-- page 222 -->
 
@@ -7337,25 +7999,45 @@ Psychic Phenomena: The pressure of daemonic horde tearing at the fabric of exist
 
 #### HELLISH BLAST
 
-Alternate Names: Savage Conjuration, Ygethmor’s Wrath Value: 600xp Prerequisites: Psy Rating 5, Hatred (any) Action: Half Action Focus Power: Challenging (+0) Willpower Test Range: 30 metres x Psy Rating Sustained: No Subtype: Attack, Concentration Description: The Sorcerer reaches into the warp for pure destructive force, gathering up raw hatred and the most concentrated spite. The sorcerer Ygethmor, who has long been an advisor to Warmaster Abaddon, calls down anger and fury and coalesced wrath in a skull-like conjuration made of black flame and crimson lightning. This power is a Psychic Blast with a radius of the Sorcerer’s Psy Rating in metres, which deals 3d10 + Psy Rating Energy Damage with a Pen of 10 and the Flame and Tearing Qualities.
+Alternate Names: Savage Conjuration, Ygethmor’s Wrath Value: 600xp
+
+Prerequisites: Psy Rating 5, Hatred (any)
+
+Action: Half Action Focus Power: Challenging (+0) Willpower Test Range: 30 metres x Psy Rating Sustained: No Subtype: Attack, Concentration Description: The Sorcerer reaches into the warp for pure destructive force, gathering up raw hatred and the most concentrated spite. The sorcerer Ygethmor, who has long been an advisor to Warmaster Abaddon, calls down anger and fury and coalesced wrath in a skull-like conjuration made of black flame and crimson lightning. This power is a Psychic Blast with a radius of the Sorcerer’s Psy Rating in metres, which deals 3d10 + Psy Rating Energy Damage with a Pen of 10 and the Flame and Tearing Qualities.
 
 #### MAELSTROM OF RAGE
 
-Alternate Names: Slaughterer’s Song, Deepest Fury Value: 400xp Prerequisites: Psy Rating 6, Frenzy, Hatred (Any One) Action: Half Action Focus Power: Challenging (+0) Willpower Test Range: 10 metres x Psy Rating radius Sustained: Half Action Subtype: Attack Description: The Sorcerer reaches deep into the warp, bringing forth the deepest, darkest rage and hatred he can find, unleashing it upon all those nearby. While there are no sorcerers devoted to Khorne, many do offer up prayers to the Blood God, seeking to beseech the source of all rage. While this power remains in effect, the Sorcerer and all creatures within the power’s radius immediately enter a Frenzied state, as if they had the Frenzy Talent. In addition, they gain the Hatred Talent against all enemies. They will remain in this state for as long as they remain within the power’s radius.
+Alternate Names: Slaughterer’s Song, Deepest Fury Value: 400xp
+
+Prerequisites: Psy Rating 6, Frenzy, Hatred (Any One) Action: Half Action
+
+Focus Power: Challenging (+0) Willpower Test Range: 10 metres x Psy Rating radius Sustained: Half Action Subtype: Attack Description: The Sorcerer reaches deep into the warp, bringing forth the deepest, darkest rage and hatred he can find, unleashing it upon all those nearby. While there are no sorcerers devoted to Khorne, many do offer up prayers to the Blood God, seeking to beseech the source of all rage. While this power remains in effect, the Sorcerer and all creatures within the power’s radius immediately enter a Frenzied state, as if they had the Frenzy Talent. In addition, they gain the Hatred Talent against all enemies. They will remain in this state for as long as they remain within the power’s radius.
 
 #### PRIMORDIAL ANNIHILATION [CORRUPTION]
 
-Alternate Names: Laughter of Thirsting Gods Value: 1000xp Prerequisites: Psy Rating 7, Corruption 70+ Action: Full Action Focus Power: Hard (–20) Corruption Test Range: 10 metres x Psy Rating radius Sustained: No Subtype: Attack, Concentration Description: The Sorcerer unleashes the raw power of the warp into reality, burning away the sham of the material
+Alternate Names: Laughter of Thirsting Gods Value: 1000xp
+
+Prerequisites: Psy Rating 7, Corruption 70+
+
+Action: Full Action Focus Power: Hard (–20) Corruption Test Range: 10 metres x Psy Rating radius Sustained: No Subtype: Attack, Concentration Description: The Sorcerer unleashes the raw power of the warp into reality, burning away the sham of the material
 
 universe. Few things can stand before the relentless tide of the Immaterium, and fewer emerge unscathed. Many sorcerers think of this power as being a reflection of the true nature of the Chaos Gods, the purest manifestation of their desires. Primordial Annihilation must be used at the Push power level. This power is a Psychic Blast, centred on the Sorcerer himself, with a radius equal to the range of the power. All creatures within the radius, except for the Sorcerer himself, take a single hit dealing 1d10 Energy Damage times the Sorcerer’s Psy Rating, with the Flame and Warp Weapon qualities. Psychic Phenomena: The warp boils forth in an unstoppable tide, doing far more than simply burn away everything in its path. Roll twice on Table 6–3: Perils of the Warp and apply both effects immediately, instead of any normal Psychic Phenomena.
 
 #### SHATTERTIME
 
-Alternate Names: Sunder the Clock, Defile Time Value: 400xp Prerequisites: Psy Rating 6, Precognition Action: Half Action Focus Power: Hard (–20) Willpower Test Range: Self Sustained: Free Action Subtype: Concentration Description: The Sorcerer draws upon the timeless nature of the warp and uses it to unravel the hindrances of linear time, stepping from moment to moment in no particular order. The Sorcerer gains the Unnatural Weapon Skill, Unnatural Ballistic Skill, and Unnatural Agility Traits, all at values equal to his Psy Rating. In addition, the Sorcerer can choose to vanish from reality during any given round, for a total number of rounds (which do not have to be consecutive) equal to the Degrees of Success on the Focus Power Test. He will reappear in exactly the same place he vanished from when he chooses to reappear.
+Alternate Names: Sunder the Clock, Defile Time Value: 400xp
+
+Prerequisites: Psy Rating 6, Precognition
+
+Action: Half Action Focus Power: Hard (–20) Willpower Test Range: Self Sustained: Free Action Subtype: Concentration Description: The Sorcerer draws upon the timeless nature of the warp and uses it to unravel the hindrances of linear time, stepping from moment to moment in no particular order. The Sorcerer gains the Unnatural Weapon Skill, Unnatural Ballistic Skill, and Unnatural Agility Traits, all at values equal to his Psy Rating. In addition, the Sorcerer can choose to vanish from reality during any given round, for a total number of rounds (which do not have to be consecutive) equal to the Degrees of Success on the Focus Power Test. He will reappear in exactly the same place he vanished from when he chooses to reappear.
 
 #### SUNDER THE VEIL
 
-Alternate Names: The Calling, Summoning the Horde Value: 500xp Prerequisites: Psy Rating 5, Forbidden Lore (Warp) +20 Action: Full Action Focus Power: Arduous (–40) Willpower Test Range: 10 metres per Psy Rating radius Sustained: Half Action Subtype: Attack, Concentration Description: The veil between reality and the warp is breached, allowing daemons to pour through and wreak havoc upon the material universe for a brief time. To be able to tear open the veil with a thought is considered by many sorcerers to be the pinnacle of arcane might. The Sorcerer creates an area of the listed radius, within which the barrier between warpspace and reality is broken. Within this area, all psychic powers must be used at the Push power level, and +20 is added to all rolls on the Psychic Phenomena table. Further, for every Degree of Success on the Focus Power Test, a single lesser daemon of the Sorcerer’s choice will manifest within the area, each remaining for a number of rounds equal to the Sorcerer’s Psy Rating before it vanishes back into the warp. This power may not be re-used until its effects have ended.
+Alternate Names: The Calling, Summoning the Horde Value: 500xp
+
+Prerequisites: Psy Rating 5, Forbidden Lore (Warp) +20 Action: Full Action
+
+Focus Power: Arduous (–40) Willpower Test Range: 10 metres per Psy Rating radius Sustained: Half Action Subtype: Attack, Concentration Description: The veil between reality and the warp is breached, allowing daemons to pour through and wreak havoc upon the material universe for a brief time. To be able to tear open the veil with a thought is considered by many sorcerers to be the pinnacle of arcane might. The Sorcerer creates an area of the listed radius, within which the barrier between warpspace and reality is broken. Within this area, all psychic powers must be used at the Push power level, and +20 is added to all rolls on the Psychic Phenomena table. Further, for every Degree of Success on the Focus Power Test, a single lesser daemon of the Sorcerer’s choice will manifest within the area, each remaining for a number of rounds equal to the Sorcerer’s Psy Rating before it vanishes back into the warp. This power may not be re-used until its effects have ended.
 
 <!-- page 223 -->
 
@@ -7369,7 +8051,11 @@ Telepaths are able to contact and control the minds of others. From outright men
 
 #### COMPEL
 
-Alternate Names: Subversion, Puppetmaster Value: 200xp Prerequisites: Delude, Thought Sending Action: Half Action Focus Power: Difficult (–10) Opposed Willpower Test Range: 5 metres per Psy Rating Sustained: No Subtype: Attack, Concentration Description: The psyker reaches into the target’s mind and forces him to perform an action against his will. The most powerful of psykers can force a man to take his own life, overwhelming even the basic survival instinct. Few psykers are that powerful, but the havoc that a ruthless psyker can cause by bending minds is still considerable.
+Alternate Names: Subversion, Puppetmaster Value: 200xp
+
+Prerequisites: Delude, Thought Sending
+
+Action: Half Action Focus Power: Difficult (–10) Opposed Willpower Test Range: 5 metres per Psy Rating Sustained: No Subtype: Attack, Concentration Description: The psyker reaches into the target’s mind and forces him to perform an action against his will. The most powerful of psykers can force a man to take his own life, overwhelming even the basic survival instinct. Few psykers are that powerful, but the havoc that a ruthless psyker can cause by bending minds is still considerable.
 
 Table 6–4: Mind Probe
 
@@ -7379,11 +8065,19 @@ The psyker must nominate a single target within range and line of sight, who may
 
 #### DELUDE
 
-Alternate Names: Witch’s Deception, Obfuscate Value: 100xp Prerequisites: Thought Sending Action: Half Action Focus Power: Challenging (+0) Opposed Willpower Test Range: 1 metre per Psy Rating Sustained: Free Action Subtype: Concentration Description: The psyker clouds the target’s perceptions, tricking him into feeling that the psyker is someone to be trusted implicitly, reacting positively to interactions with him. The deceptive potential of psykers is a constant fear for the authorities of the Imperium and for good reason, as renegade witches throughout the history of mankind have used their powers to subvert and defy authority figures. The psyker must nominate a single target within range and line of sight, who may resist with a Willpower Test. While this power remains in effect, the psyker gains a +5 x Psy Rating bonus to all Interaction Skill Tests against that target. Note that this power is not “mind control” as such and the psyker cannot force others to act against their better judgement or harm themselves, nor does it obscure acts of overt hostility by the psyker.
+Alternate Names: Witch’s Deception, Obfuscate Value: 100xp
+
+Prerequisites: Thought Sending
+
+Action: Half Action Focus Power: Challenging (+0) Opposed Willpower Test Range: 1 metre per Psy Rating Sustained: Free Action Subtype: Concentration Description: The psyker clouds the target’s perceptions, tricking him into feeling that the psyker is someone to be trusted implicitly, reacting positively to interactions with him. The deceptive potential of psykers is a constant fear for the authorities of the Imperium and for good reason, as renegade witches throughout the history of mankind have used their powers to subvert and defy authority figures. The psyker must nominate a single target within range and line of sight, who may resist with a Willpower Test. While this power remains in effect, the psyker gains a +5 x Psy Rating bonus to all Interaction Skill Tests against that target. Note that this power is not “mind control” as such and the psyker cannot force others to act against their better judgement or harm themselves, nor does it obscure acts of overt hostility by the psyker.
 
 #### INSPIRE
 
-Alternate Names: Embolden, Defy Fear Value: 100xp Prerequisites: Thought Sending, Resistance (Fear) Action: Half Action Focus Power: Challenging (+0) Opposed Willpower Test Range: 3 metres per Psy Rating radius Sustained: Free Action Subtype: Concentration
+Alternate Names: Embolden, Defy Fear Value: 100xp
+
+Prerequisites: Thought Sending, Resistance (Fear) Action: Half Action
+
+Focus Power: Challenging (+0) Opposed Willpower Test Range: 3 metres per Psy Rating radius Sustained: Free Action Subtype: Concentration
 
 The psyker makes initial contact, and learns basic information about the target, such as his name, mood, One – Initial Contact and his approximate state of physical and mental health. Two – Surface Thoughts
 
@@ -7405,21 +8099,37 @@ Description: The psyker can bolster the resolve of his comrades with waves of em
 
 #### MIND LINK
 
-Alternate Names: Warp Whisper, Silent Voice Value: 200xp Prerequisites: Thought Sending Action: Half Action Focus Power: Ordinary (+10) Willpower Test Range: 1 kilometre per Psy Rating Sustained: Free Action Subtype: Concentration Description: A natural development of the simplest telepathic techniques, the psyker forms a lingering mental bond between himself and several others, allowing them to share thoughts over considerable distances. Chaos cultists regard such communication as the speech of the daemonic, a truer, purer way of conveying information, and secret organisations of all kinds value the swift and silent communion that telepathy allows. While this power remains in effect, a number of willing creatures equal to the psyker’s Willpower Bonus are mentally linked, allowing them to communicate instantly and silently. This power requires line of sight between the psyker and all the other participants at the moment the power is used, but once the power is in effect, line of sight is no longer necessary.
+Alternate Names: Warp Whisper, Silent Voice Value: 200xp
+
+Prerequisites: Thought Sending
+
+Action: Half Action Focus Power: Ordinary (+10) Willpower Test Range: 1 kilometre per Psy Rating Sustained: Free Action Subtype: Concentration Description: A natural development of the simplest telepathic techniques, the psyker forms a lingering mental bond between himself and several others, allowing them to share thoughts over considerable distances. Chaos cultists regard such communication as the speech of the daemonic, a truer, purer way of conveying information, and secret organisations of all kinds value the swift and silent communion that telepathy allows. While this power remains in effect, a number of willing creatures equal to the psyker’s Willpower Bonus are mentally linked, allowing them to communicate instantly and silently. This power requires line of sight between the psyker and all the other participants at the moment the power is used, but once the power is in effect, line of sight is no longer necessary.
 
 #### MIND PROBE
 
-Alternate Names: Thoughtworm, Deep Interrogation, Thief of Memory Value: 200xp Prerequisites: Thought Sending Action: Half Action Focus Power: Challenging (+0) Opposed Willpower Test Range: 1 metre per Psy Rating Sustained: Full Action Subtype: Attack, Concentration Description: The psyker reaches into the mind of a single creature, unravelling the layers and defences within it to uncover thoughts both obvious and hidden. The servants of the Inquisition frequently employ such methods to interrogate particularly resistant suspects, and it is for this reason that they are so feared by enemies of the Imperium, but they are far from the only group who employ psykers to steal secrets from the minds of their foes. It takes five rounds of sustained effort to completely probe the mind of an individual. It requires a Focus Power Test, opposed by the target’s Willpower Test, each round the power is sustained, with the same modifiers as the initial test to use the power (though there is no chance of Psychic Phenomena for any round after the first). If the psyker wins the Focus Power
+Alternate Names: Thoughtworm, Deep Interrogation, Thief of Memory Value: 200xp
+
+Prerequisites: Thought Sending
+
+Action: Half Action Focus Power: Challenging (+0) Opposed Willpower Test Range: 1 metre per Psy Rating Sustained: Full Action Subtype: Attack, Concentration Description: The psyker reaches into the mind of a single creature, unravelling the layers and defences within it to uncover thoughts both obvious and hidden. The servants of the Inquisition frequently employ such methods to interrogate particularly resistant suspects, and it is for this reason that they are so feared by enemies of the Imperium, but they are far from the only group who employ psykers to steal secrets from the minds of their foes. It takes five rounds of sustained effort to completely probe the mind of an individual. It requires a Focus Power Test, opposed by the target’s Willpower Test, each round the power is sustained, with the same modifiers as the initial test to use the power (though there is no chance of Psychic Phenomena for any round after the first). If the psyker wins the Focus Power
 
 Test, he gleans information from the target’s mind, depending on how long he has successfully maintained the power. If the psyker fails the Focus Power Test, he is ejected from the target’s mind, unable to dig any deeper, and the power’s effects end. However, the psyker retains any knowledge he has already gained from the power’s use up until that point. A psyker can attempt to perform this power subtly, preventing the target from knowing that his mind has been infiltrated. This changes the Focus Power Test to a Hard (–20) Opposed Willpower Test, and the power may only be used at the Fettered power level.
 
 #### PSYCHIC SCREAM
 
-Alternate Names: The Banshee’s Wail, Splinter of Agony, Soul-killer Value: 300xp Prerequisites: Thought Sending Action: Half Action Focus Power: Hard (–20) Willpower Test Range: 5 metres per Psy Rating Sustained: No Subtype: Attack, Concentration Description: The psyker’s mind unleashes a wave of psychic force that resonates in the target’s mind, inflicting great pain that can injure or incapacitate an enemy. The Eldar tell of the wail of the banshee that calls souls from their body, a cry that is felt rather than heard, while many psykers both sanctioned and renegade know of telepathic attacks that can wrack a mind with agony and wound the soul. This power is a Psychic Bolt which deals 1d10 Explosive Damage, +2 for every point of Psy Rating, with the Shocking and Warp Weapon Qualities. The target suffers a penalty to his Toughness Test to resist the effects of the Shocking quality equal to –5 x the psyker’s Psy Rating. Additionally, if successfully used, this power will always hit the target’s head—as the power affects the target’s mind directly—rather than a random location.
+Alternate Names: The Banshee’s Wail, Splinter of Agony, Soul-killer Value: 300xp
+
+Prerequisites: Thought Sending
+
+Action: Half Action Focus Power: Hard (–20) Willpower Test Range: 5 metres per Psy Rating Sustained: No Subtype: Attack, Concentration Description: The psyker’s mind unleashes a wave of psychic force that resonates in the target’s mind, inflicting great pain that can injure or incapacitate an enemy. The Eldar tell of the wail of the banshee that calls souls from their body, a cry that is felt rather than heard, while many psykers both sanctioned and renegade know of telepathic attacks that can wrack a mind with agony and wound the soul. This power is a Psychic Bolt which deals 1d10 Explosive Damage, +2 for every point of Psy Rating, with the Shocking and Warp Weapon Qualities. The target suffers a penalty to his Toughness Test to resist the effects of the Shocking quality equal to –5 x the psyker’s Psy Rating. Additionally, if successfully used, this power will always hit the target’s head—as the power affects the target’s mind directly—rather than a random location.
 
 #### THOUGHT SENDING
 
-Alternate Names: Echo of Thought, Whispered Will Value: 100xp Prerequisites: None Action: Free Action Focus Power: Simple (+40) Opposed Willpower Test Range: 1 kilometre per Psy Rating radius Sustained: No Subtype: None Description: The psyker can send his thoughts into the minds of those around him. This is the most crude and basic of telepathic techniques, known to vast numbers of psykers of many species and allegiance. The psyker can broadcast a short message—no more than one sentence per Psy Rating—to a number of individuals (no more than two for each Degree of Success scored on the Focus Power Test), or indiscriminately to every single creature within range. Minds who do not wish to be contacted in this way may resist with a Willpower Test, gaining a +20 to their test if they do not share a language with the psyker, as many of the mind’s processes are still linked to the structure of language.
+Alternate Names: Echo of Thought, Whispered Will Value: 100xp
+
+Prerequisites: None
+
+Action: Free Action Focus Power: Simple (+40) Opposed Willpower Test Range: 1 kilometre per Psy Rating radius Sustained: No Subtype: None Description: The psyker can send his thoughts into the minds of those around him. This is the most crude and basic of telepathic techniques, known to vast numbers of psykers of many species and allegiance. The psyker can broadcast a short message—no more than one sentence per Psy Rating—to a number of individuals (no more than two for each Degree of Success scored on the Focus Power Test), or indiscriminately to every single creature within range. Minds who do not wish to be contacted in this way may resist with a Willpower Test, gaining a +20 to their test if they do not share a language with the psyker, as many of the mind’s processes are still linked to the structure of language.
 
 <!-- page 226 -->
 
@@ -7429,31 +8139,55 @@ The art of telekinesis is the translation of mental imperative into physical for
 
 #### FORCE BOLT
 
-Alternate Names: Kurnous’ Arrow, Mind-bullet, Destructive Impulse, Furious Echo Value: 200xp Prerequisites: Mind over Matter Action: Half Action Focus Power: Ordinary (+10) Willpower Test Range: 10 metres per Psy Rating Sustained: No Subtype: Attack Description: The psyker gathers up his will, coalescing it into a fist-sized bolt. The Eldar, when inclined to tell of their lore at all, speak of the arrows of the hunter-god Kurnous that strike invisibly and silently, while the psykers of the Imperium, when not teaching of bland and clinical telekinesis, speak of destructive thoughts and righteous fury given physical form. This power is a Psychic Bolt that deals 1d10+2 Impact Damage, +2 per point of Psy Rating, with a Pen of 0. If the psyker hits after scoring at least four Degrees of Success the target is also thrown 1d5 metres away and knocked prone
+Alternate Names: Kurnous’ Arrow, Mind-bullet, Destructive Impulse, Furious Echo Value: 200xp
+
+Prerequisites: Mind over Matter
+
+Action: Half Action Focus Power: Ordinary (+10) Willpower Test Range: 10 metres per Psy Rating Sustained: No Subtype: Attack Description: The psyker gathers up his will, coalescing it into a fist-sized bolt. The Eldar, when inclined to tell of their lore at all, speak of the arrows of the hunter-god Kurnous that strike invisibly and silently, while the psykers of the Imperium, when not teaching of bland and clinical telekinesis, speak of destructive thoughts and righteous fury given physical form. This power is a Psychic Bolt that deals 1d10+2 Impact Damage, +2 per point of Psy Rating, with a Pen of 0. If the psyker hits after scoring at least four Degrees of Success the target is also thrown 1d5 metres away and knocked prone
 
 (certain especially large targets such as battle tanks, Greater Daemons, and Titans are immune to this at the GM’s discretion).
 
 #### FORCE STORM
 
-Alternate Names: The Maiden’s Scorn, Witch-Barrage, Telekinetic Onslaught Value: 350xp Prerequisites: Force Bolt, Mind over Matter Action: Half Action Focus Power: Difficult (–10) Willpower Test Range: 10 metres per Psy Rating Sustained: No Subtype: Attack, Concentration Description: The psyker’s will is extended out into a great flurry of bolts of invisible force, akin to a storm of fire from an automatic weapon. The scholars of the Imperium maintain chain-bound grimoires of witch-lore that speak of barrages of ghostly force, or onslaughts of telekinetic brutality, while Eldar Warlocks sing songs of Lileath, the Maiden, whose ire manifested as punishing blasts that shine like moonlight. This power is a Psychic Storm that deals 1d10 Impact Damage +3 per point of Psy Rating, with a Pen of 0.
+Alternate Names: The Maiden’s Scorn, Witch-Barrage, Telekinetic Onslaught Value: 350xp
+
+Prerequisites: Force Bolt, Mind over Matter
+
+Action: Half Action Focus Power: Difficult (–10) Willpower Test Range: 10 metres per Psy Rating Sustained: No Subtype: Attack, Concentration Description: The psyker’s will is extended out into a great flurry of bolts of invisible force, akin to a storm of fire from an automatic weapon. The scholars of the Imperium maintain chain-bound grimoires of witch-lore that speak of barrages of ghostly force, or onslaughts of telekinetic brutality, while Eldar Warlocks sing songs of Lileath, the Maiden, whose ire manifested as punishing blasts that shine like moonlight. This power is a Psychic Storm that deals 1d10 Impact Damage +3 per point of Psy Rating, with a Pen of 0.
 
 #### MIND OVER MATTER
 
-Alternate Names: Spectral Hands, Ethereal Motion Value: 100xp Prerequisites: None Action: Half Action Focus Power: Willpower Test; Special – See Below Range: 5 metres per Psy Rating Sustained: Half Action Subtype: Attack (if used to throw target), Concentration Description: The basic talent of telekinesis is a versatile and immensely useful tool in any psyker’s arsenal, a valuable means of exerting his will upon his immediate surroundings. Human psykers, whether sanctioned by the Imperium or lurking in the shadows beneath so-called civilisation, speak of reaching out with hands of spectral presence, or imbuing objects with motion or inertia that should otherwise not exist. A psyker with this power may use it in one of three ways: constant motion, rapid push or forceful throw. When using constant motion, the Focus Power Test is Routine (+20), and the psyker may move any object within range and line of sight that weighs no more than 10kg x Psy Rating. Objects moved in this way can only be moved too slowly to be used to attack, and when released the object drifts slowly to the ground. When using a rapid push, the Focus Power Test is Ordinary (+10), and Opposed by a Strength Test from a single target within range and line of sight. If the target fails the test, he is thrown backwards Psy Rating metres, plus an additional metre for every Degree of Success on the Focus Power Test. When using a forceful throw, the Focus Power Test is Challenging (+0), and allows the psyker to lift an object weighing no more than 5kg x Psy Rating and thrown at an enemy within range, hitting them to deal 1d10 Impact Damage +1 for every 5kg of the object’s weight.
+Alternate Names: Spectral Hands, Ethereal Motion Value: 100xp
+
+Prerequisites: None
+
+Action: Half Action Focus Power: Willpower Test; Special – See Below Range: 5 metres per Psy Rating Sustained: Half Action Subtype: Attack (if used to throw target), Concentration Description: The basic talent of telekinesis is a versatile and immensely useful tool in any psyker’s arsenal, a valuable means of exerting his will upon his immediate surroundings. Human psykers, whether sanctioned by the Imperium or lurking in the shadows beneath so-called civilisation, speak of reaching out with hands of spectral presence, or imbuing objects with motion or inertia that should otherwise not exist. A psyker with this power may use it in one of three ways: constant motion, rapid push or forceful throw. When using constant motion, the Focus Power Test is Routine (+20), and the psyker may move any object within range and line of sight that weighs no more than 10kg x Psy Rating. Objects moved in this way can only be moved too slowly to be used to attack, and when released the object drifts slowly to the ground. When using a rapid push, the Focus Power Test is Ordinary (+10), and Opposed by a Strength Test from a single target within range and line of sight. If the target fails the test, he is thrown backwards Psy Rating metres, plus an additional metre for every Degree of Success on the Focus Power Test. When using a forceful throw, the Focus Power Test is Challenging (+0), and allows the psyker to lift an object weighing no more than 5kg x Psy Rating and thrown at an enemy within range, hitting them to deal 1d10 Impact Damage +1 for every 5kg of the object’s weight.
 
 <!-- page 227 -->
 
 #### PRECISION TELEKINESIS
 
-Alternate Names: Subtle Will, Geisthand, Iridescent Grasp of Edriané, Value: 100xp Prerequisites: Mind over Matter Action: Half Action Focus Power: Challenging (+0) Willpower Test Range: 5 metres per Psy Rating Sustained: Half Action Subtype: Concentration Description: The true Telekine does not just manipulate large objects with clumsy force. Precision and care are essential for the more complex applications of telekinetic force. Adeptus Astra Telepathica Savants speak of the subtle will as a state of calm determination, while Eldar legend tells of the seeress Edriané, whose gifts produced a psychic touch of peerless dexterity. This power allows the psyker to perform any task he could accomplish with his bare hands, such as operating complex controls, picking a pocket, wielding a weapon or grabbing an adversary. In any situation where the task in question would require a Characteristic Test, the psyker substitutes his Willpower instead. The psyker’s Psy Rating substitutes for his Strength Bonus while using this power.
+Alternate Names: Subtle Will, Geisthand, Iridescent Grasp of Edriané, Value: 100xp
+
+Prerequisites: Mind over Matter
+
+Action: Half Action Focus Power: Challenging (+0) Willpower Test Range: 5 metres per Psy Rating Sustained: Half Action Subtype: Concentration Description: The true Telekine does not just manipulate large objects with clumsy force. Precision and care are essential for the more complex applications of telekinetic force. Adeptus Astra Telepathica Savants speak of the subtle will as a state of calm determination, while Eldar legend tells of the seeress Edriané, whose gifts produced a psychic touch of peerless dexterity. This power allows the psyker to perform any task he could accomplish with his bare hands, such as operating complex controls, picking a pocket, wielding a weapon or grabbing an adversary. In any situation where the task in question would require a Characteristic Test, the psyker substitutes his Willpower instead. The psyker’s Psy Rating substitutes for his Strength Bonus while using this power.
 
 #### TELEKINETIC SHIELD
 
-Alternate Names: Bulwark, Kineshield, Bunker of Will Value: 200xp Prerequisites: Mind over Matter, Willpower 45+ Action: Half Action Focus Power: Ordinary (+10) Willpower Test Range: Self Sustained: Free Action Subtype: Concentration Description: The psyker constructs a barrier of denial and defiance that deflects the attacks of his enemies as if it were a solid object. Ancient, long-buried lore from the time of the Heresy calls these manifestations Kineshields, and explains that great psykers of the past could once protect squads, or even armies, of warriors beneath great and impervious barriers of this sort. While this power remains in effect, the psyker is considered to have all locations protected by cover with an AP value equal to his PR. This cover is not ignored by weapons with the Warp Weapon Quality.
+Alternate Names: Bulwark, Kineshield, Bunker of Will Value: 200xp
+
+Prerequisites: Mind over Matter, Willpower 45+
+
+Action: Half Action Focus Power: Ordinary (+10) Willpower Test Range: Self Sustained: Free Action Subtype: Concentration Description: The psyker constructs a barrier of denial and defiance that deflects the attacks of his enemies as if it were a solid object. Ancient, long-buried lore from the time of the Heresy calls these manifestations Kineshields, and explains that great psykers of the past could once protect squads, or even armies, of warriors beneath great and impervious barriers of this sort. While this power remains in effect, the psyker is considered to have all locations protected by cover with an AP value equal to his PR. This cover is not ignored by weapons with the Warp Weapon Quality.
 
 #### TELEKINETIC WEAPON
 
-Alternate Names: Keenest Edge, Wyrd-knife, Ephemeral Razor Value: 200xp Prerequisites: Mind over Matter Action: Half Action Focus Power: Difficult (–10) Willpower Test Range: Self Sustained: Free Action Subtype: Attack, Concentration Description: The psyker’s mind cuts deeper than any mortal blade, manifesting as an impossibly sharp blade of psychic force that shears through flesh and armour with contemptuous ease. Rumours abound of psychic murder-cults in the depths of hive-worlds that employ these powers as tools of assassination, slaying without any tangible weapon.
+Alternate Names: Keenest Edge, Wyrd-knife, Ephemeral Razor Value: 200xp
+
+Prerequisites: Mind over Matter
+
+Action: Half Action Focus Power: Difficult (–10) Willpower Test Range: Self Sustained: Free Action Subtype: Attack, Concentration Description: The psyker’s mind cuts deeper than any mortal blade, manifesting as an impossibly sharp blade of psychic force that shears through flesh and armour with contemptuous ease. Rumours abound of psychic murder-cults in the depths of hive-worlds that employ these powers as tools of assassination, slaying without any tangible weapon.
 
 Table 6 –5 : Personal Augury Results
 
@@ -7483,21 +8217,37 @@ Diviners seek to discern the hidden past and know the course of future events. T
 
 #### PRECOGNITION
 
-Alternate Names: Momentary Foresight, Defy the Crone, Fortune’s Favour Value: 100xp Prerequisites: Psyniscience Rank 1 Action: Half Action Focus Power: Ordinary (+10) Psyniscience Test Range: Self Sustained: Free Action Subtype: Concentration Description: The psyker’s mind skims the warp for glimpses of the immediate future, seeking to discern threats to himself so that he may avoid them. Many latent psykers are unknowing of the gift they possess, considering their survival to be a matter of luck, while Eldar seers describe it as an act of defiance against the fate-weaving Crone Goddess, Morai-Heg. While this power remains in effect, the psyker gains a bonus to all Evasion Tests equal to twice his Psy Rating.
+Alternate Names: Momentary Foresight, Defy the Crone, Fortune’s Favour Value: 100xp
+
+Prerequisites: Psyniscience Rank 1
+
+Action: Half Action Focus Power: Ordinary (+10) Psyniscience Test Range: Self Sustained: Free Action Subtype: Concentration Description: The psyker’s mind skims the warp for glimpses of the immediate future, seeking to discern threats to himself so that he may avoid them. Many latent psykers are unknowing of the gift they possess, considering their survival to be a matter of luck, while Eldar seers describe it as an act of defiance against the fate-weaving Crone Goddess, Morai-Heg. While this power remains in effect, the psyker gains a bonus to all Evasion Tests equal to twice his Psy Rating.
 
 <!-- page 228 -->
 
 #### PRETERNATURAL AWARENESS
 
-Alternate Names: Unavoidable Sight Value: 100xp Prerequisites: Precognition Action: Half Action Focus Power: Challenging (+0) Psyniscience Test Range: Self Sustained: Free Action Subtype: Attack, Concentration Description: The psyker’s perceptions are focussed on his immediate surroundings, searching for even the slightest disturbance or most minor change. While this power remains in effect, the psyker gains the Unnatural Perception Trait, at a rating equal to his Psy Rating. In addition, he gains a bonus to his Initiative equal to the Degrees of Success on his Focus Power Test.
+Alternate Names: Unavoidable Sight Value: 100xp
+
+Prerequisites: Precognition
+
+Action: Half Action Focus Power: Challenging (+0) Psyniscience Test Range: Self Sustained: Free Action Subtype: Attack, Concentration Description: The psyker’s perceptions are focussed on his immediate surroundings, searching for even the slightest disturbance or most minor change. While this power remains in effect, the psyker gains the Unnatural Perception Trait, at a rating equal to his Psy Rating. In addition, he gains a bonus to his Initiative equal to the Degrees of Success on his Focus Power Test.
 
 #### PRECOGNITIVE DODGE
 
-Alternate Names: Whispers of Fate, Prophet’s Escape Value: 200xp Prerequisites: Precognition Action: Reaction Focus Power: Difficult (–10) Perception Test Range: Self Sustained: No Subtype: Concentration Description: The psyker’s awareness of the warp grants him the means to elude his opponents’ attacks without needing to rely on mortal reflexes. It takes a skilled psyker to reflexively observe the warp in this way, and such a difficult technique is often performed only by the most potent of diviners, such as Eldar Farseers. In any situation where the psyker would be called upon to make an Evasion Test, he may instead attempt to use this power. If the power is successful, the psyker avoids the attack exactly as if he had passed an Evasion Test.
+Alternate Names: Whispers of Fate, Prophet’s Escape Value: 200xp
+
+Prerequisites: Precognition
+
+Action: Reaction Focus Power: Difficult (–10) Perception Test Range: Self Sustained: No Subtype: Concentration Description: The psyker’s awareness of the warp grants him the means to elude his opponents’ attacks without needing to rely on mortal reflexes. It takes a skilled psyker to reflexively observe the warp in this way, and such a difficult technique is often performed only by the most potent of diviners, such as Eldar Farseers. In any situation where the psyker would be called upon to make an Evasion Test, he may instead attempt to use this power. If the power is successful, the psyker avoids the attack exactly as if he had passed an Evasion Test.
 
 #### PERSONAL AUGURY
 
-Alternate Names: Tarot Reading, Casting the Runes Value: 200xp Prerequisites: Precognition Action: Special
+Alternate Names: Tarot Reading, Casting the Runes Value: 200xp
+
+Prerequisites: Precognition
+
+Action: Special
 
 Table 6–6: The Contempt of the Warp
 
@@ -7505,7 +8255,11 @@ Focus Power: Challenging (+0) Psyniscience Test Range: 1 metre Sustained: No Sub
 
 #### GLIMPSE
 
-Alternate Names: Moment of Insight, Witch’s Ruse, Outcome Thief Value: 100xp Prerequisites: Precognition Action: Half Action Focus Power: Challenging (+0) Psyniscience Test Range: Self Sustained: No Subtype: None Description: The psyker reaches into the warp to grasp a single moment from the possible futures arrayed before him—a moment in which he succeeds at a particular task— and the trials and travails that could prevent that moment coming to pass. Unscrupulous psykers have frequently used this technique to perform all manner of illicit tasks, their
+Alternate Names: Moment of Insight, Witch’s Ruse, Outcome Thief Value: 100xp
+
+Prerequisites: Precognition
+
+Action: Half Action Focus Power: Challenging (+0) Psyniscience Test Range: Self Sustained: No Subtype: None Description: The psyker reaches into the warp to grasp a single moment from the possible futures arrayed before him—a moment in which he succeeds at a particular task— and the trials and travails that could prevent that moment coming to pass. Unscrupulous psykers have frequently used this technique to perform all manner of illicit tasks, their
 
 Roll Effect 01-50 Ignored: Silence and stillness greet the Heretic’s efforts; he has failed, but survived unscathed.
 
@@ -7537,7 +8291,11 @@ uncanny proficiency in a vast range of tasks due as much to prophetic talent as 
 
 #### PRECOGNITIVE STRIKE
 
-Alternate Names: Khaine’s Ruthless Blade, Templar’s Foresight Value: 300xp Prerequisites: Precognition, Precognitive Dodge Action: Free Action Focus Power: Difficult (–10) Psyniscience Test Range: Self Sustained: No Description: To discern one’s own future is sometimes deemed easier than discerning the futures of others—to look for the echoes of one’s own soul, rather than those of unfamiliar foes. However, the psyker has learned to do just that, seeing the way his foes fight and discerning moments of weakness, discerning opportunities to strike. Eldar Warlocks often turn this technique to their advantage, striking with uncanny accuracy. The psyker gains a bonus on the first Weapon Skill or Ballistic Skill Test during this turn, equal to +5 x his Psy Rating.
+Alternate Names: Khaine’s Ruthless Blade, Templar’s Foresight Value: 300xp
+
+Prerequisites: Precognition, Precognitive Dodge
+
+Action: Free Action Focus Power: Difficult (–10) Psyniscience Test Range: Self Sustained: No Description: To discern one’s own future is sometimes deemed easier than discerning the futures of others—to look for the echoes of one’s own soul, rather than those of unfamiliar foes. However, the psyker has learned to do just that, seeing the way his foes fight and discerning moments of weakness, discerning opportunities to strike. Eldar Warlocks often turn this technique to their advantage, striking with uncanny accuracy. The psyker gains a bonus on the first Weapon Skill or Ballistic Skill Test during this turn, equal to +5 x his Psy Rating.
 
 #### Rites and Rituals
 
@@ -7579,7 +8337,11 @@ The number of Chaos Rituals that exist within the 41st Millennium is immense, an
 
 #### CHAOS RITUAL TEMPLATE
 
-A ritual can be defined by the following criteria. Description: This section describes what the ritual is for, why it is carried out, its origin and any other pertinent facts. Requirements: What is needed to perform the ritual-specific components, time, place, etc., as well as any Skill Tests, Corruption or Infamy level, known Talents or Traits needed to make the ritual work properly. How well these Tests are made and the wider makeup of the ritual may affect the quality of the results achieved. Many factors both esoteric and mundane may affect a ritual’s chance of success. Particular examples for daemonic rituals can be found on Table 6–7: Summonining Ritual Modifiers. Effects: The successful effect of the ritual. Duration: How long the ritual’s effects last. Cost: The cost in physical and spiritual terms to those that carry out the ritual; from physical harm to the wrath of the daemonic. The Price of Failure: All attempts to control the warp have an unpleasant cost should they fail. These consequences are listed here, usually represented by Psychic Phenomena,
+A ritual can be defined by the following criteria. Description: This section describes what the ritual is for, why it is carried out, its origin and any other pertinent facts.
+
+Requirements: What is needed to perform the ritual-specific components, time, place, etc., as well as any Skill Tests, Corruption or Infamy level, known Talents or Traits needed to make the ritual work properly. How well these Tests are made and the wider makeup of the ritual may affect the quality of the results achieved.
+
+Many factors both esoteric and mundane may affect a ritual’s chance of success. Particular examples for daemonic rituals can be found on Table 6–7: Summonining Ritual Modifiers. Effects: The successful effect of the ritual. Duration: How long the ritual’s effects last. Cost: The cost in physical and spiritual terms to those that carry out the ritual; from physical harm to the wrath of the daemonic. The Price of Failure: All attempts to control the warp have an unpleasant cost should they fail. These consequences are listed here, usually represented by Psychic Phenomena,
 
 immediate Perils of the Warp, or in the specific cases of summoning or warp-rift opening rituals, an effect called Contempt of the Warp as detailed in Table 6–6: The Contempt of the Warp.
 
@@ -7601,17 +8363,29 @@ While Khorne employs no sorcerers, he is nevertheless frequently reliant upon th
 
 <!-- page 231 -->
 
-ritual summons a Bloodletter, one of the daemonic footsoldiers of Khorne, to do their bidding and slaughter their enemies. Requirements: The ritual must take place at the site of battle or murder and requires an inscribed summoning circle marked out with invocations and sigils sacred to the Blood God. Braziers of boiling blood and burning coals must be placed at the cardinal points of the circle, and an adult human who has killed another during his life or a predatory beast must be ritually killed and bled to summon the daemon as the correct prayers to the Lord of Skulls are roared with bestial fervour. A Hard (–20) Lore (Daemonology) Test is required to successfully conduct the ritual, modified by Table 6–7: Summoning Ritual Modifiers. If the daemon is successfully summoned, then a Daemonic Mastery Test must immediately be taken in order to control it. Effects: A Bloodletter (see page 352) appears at the centre of the summoning circle. Duration: Once summoned, the Bloodletter remains corporeal for 1d5+5 rounds, plus an additional round for every Degree of Success on the test to complete the ritual. This duration may be extended further by areas where the veil between reality and the warp is thin, or if the daemon slays enough living creatures to empower it further (this last is up to the GM, however he should keep in mind that daemons are often empowered by death and bloodshed, and may remain in the material realm longer because of it.) At the GM’s Discretion, the ritual may be enacted to summon a daemon for a specific task. In that case, the daemon may remain corporeal long enough to accomplish this. Cost: Whether successful or not, the ritual causes an immediate roll on Table 6–2: Psychic Phenomena. Further, the mindless rage that accompanies a ritual to Khorne forces all participants to make a Challenging (+0) Willpower Test or enter a frenzied state, as per the Frenzy Talent (see page 124), lashing out at all those nearby. This may prevent the Daemonic Mastery Test being attempted. The Price of Failure: Failure results in a Test for the Contempt of the Warp (see Table 6–6: Summoning Ritual Modifiers), modified by +10 for every Degree of Failure after the first.
+ritual summons a Bloodletter, one of the daemonic footsoldiers of Khorne, to do their bidding and slaughter their enemies.
+
+Requirements: The ritual must take place at the site of battle or murder and requires an inscribed summoning circle marked out with invocations and sigils sacred to the Blood God. Braziers of boiling blood and burning coals must be placed at the cardinal points of the circle, and an adult human who has killed another during his life or a predatory beast must be ritually killed and bled to summon the daemon as the correct prayers to the Lord of Skulls are roared with bestial fervour. A Hard (–20) Lore (Daemonology) Test is required to successfully conduct the ritual, modified by Table 6–7: Summoning Ritual Modifiers.
+
+If the daemon is successfully summoned, then a Daemonic Mastery Test must immediately be taken in order to control it. Effects: A Bloodletter (see page 352) appears at the centre of the summoning circle. Duration: Once summoned, the Bloodletter remains corporeal for 1d5+5 rounds, plus an additional round for every Degree of Success on the test to complete the ritual. This duration may be extended further by areas where the veil between reality and the warp is thin, or if the daemon slays enough living creatures to empower it further (this last is up to the GM, however he should keep in mind that daemons are often empowered by death and bloodshed, and may remain in the material realm longer because of it.) At the GM’s Discretion, the ritual may be enacted to summon a daemon for a specific task. In that case, the daemon may remain corporeal long enough to accomplish this. Cost: Whether successful or not, the ritual causes an immediate roll on Table 6–2: Psychic Phenomena. Further, the mindless rage that accompanies a ritual to Khorne forces all participants to make a Challenging (+0) Willpower Test or enter a frenzied state, as per the Frenzy Talent (see page 124), lashing out at all those nearby. This may prevent the Daemonic Mastery Test being attempted. The Price of Failure: Failure results in a Test for the Contempt of the Warp (see Table 6–6: Summoning Ritual Modifiers), modified by +10 for every Degree of Failure after the first.
 
 #### SUMMON SLAANESH’S HANDMAIDEN
 
-The servants of the Prince of Torments are many and varied, but most numerous amongst them are the Daemonettes, handmaidens and courtiers to their master and creator. Cultists of excess draw Daemonettes into the material world to partake of mortal sensation or to engage in orgies of destruction. Requirements: The ritual must take place in a location where great debauchery and excess has taken place, and requires an inscribed summoning circle marked out with invocations and symbols sacred to the Dark Prince. Braziers of hallucinogenic incense and vast quantities of intoxicating elixirs are spread around the ritual site. Six adult humans made delirious by blessed narcotics must be slashed with anointed knives, marked with daemonic runes, and then murdered. A Hard (–20) Lore (Daemonology) Test is required to successfully conduct the ritual, modified by Table 6–7: Summoning Ritual Modifiers. If the daemon is successfully summoned, then a Daemonic Mastery Test must immediately be taken in order to control it.
+The servants of the Prince of Torments are many and varied, but most numerous amongst them are the Daemonettes, handmaidens and courtiers to their master and creator. Cultists of excess draw Daemonettes into the material world to partake of mortal sensation or to engage in orgies of destruction.
+
+Requirements: The ritual must take place in a location where great debauchery and excess has taken place, and requires an inscribed summoning circle marked out with invocations and symbols sacred to the Dark Prince. Braziers of hallucinogenic incense and vast quantities of intoxicating elixirs are spread around the ritual site. Six adult humans made delirious by blessed narcotics must be slashed with anointed knives, marked with daemonic runes, and then murdered. A Hard (–20) Lore (Daemonology) Test is required to successfully conduct the ritual, modified by Table 6–7: Summoning Ritual Modifiers.
+
+If the daemon is successfully summoned, then a Daemonic Mastery Test must immediately be taken in order to control it.
 
 Effects: A Daemonette (see page 353) appears at the centre of the summoning circle. Duration: Once summoned, the Daemonette remains corporeal for 1d5+5 rounds, plus an additional round for every Degree of Success on the test to complete the ritual. This duration may be extended further by areas where the veil between reality and the warp is thin, or if the daemon slays enough living creatures to empower it further. At the GM’s Discretion, the ritual may be enacted to summon a daemon for a specific task. In that case, the daemon may remain corporeal long enough to accomplish this. Cost: Whether successful or not, the ritual causes an immediate roll on Table 6–2: Psychic Phenomena. Further, the overwhelming ecstasy that accompanies a ritual to Slaanesh forces all participants to make a Challenging (+0) Willpower Test or become Stunned as they writhe in joy and agony. This may prevent the Daemonic Mastery Test being attempted. The Price of Failure: Failure results in a Test for the Contempt of the Warp (see Table 6–6: Summoning Ritual Modifiers), modified by +10 for every Degree of Failure after the first.
 
 #### SUMMON THE CACKLING SPELLFIEND
 
-The Horrors of Tzeentch are bizarre, unpredictable creatures wrought from flame and magic and twisted flesh, frequently called upon by sorcerers and cultists to wreak havoc upon the world, their myriad limbs and pseudopodia spitting arcane flame with the kind of insane abandon that only a daemon could manage. Requirements: The ritual must take place in a location desolated by fire or magic and requires an inscribed summoning circle marked out with symbols sacred to the Changer of Ways. Enchanted braziers spewing multi-coloured smoke and flame are arrayed at random points around the circle and an adult human branded with arcane runes, to be reduced to ashes by magic and flame at the culmination of the ritual. A Hard (–20) Lore (Daemonology) Test is required to successfully conduct the ritual, modified by Table 6–7: Summoning Ritual Modifiers. If the daemon is successfully summoned, then a Daemonic Mastery Test must immediately be taken in order to control it. Effects: A Pink Horror (see page 254) appears at the centre of the summoning circle. Duration: Once summoned, the Pink Horror remains corporeal for 1d5+5 rounds, plus an additional round for every Degree of Success on the test to complete the ritual. This duration may be extended further by areas where the veil between reality and the warp is thin, or if the daemon slays enough living creatures to empower it further. At the GM’s Discretion, the ritual may be enacted to summon a daemon for a specific task. In that case, the daemon may remain corporeal long enough to accomplish this. Cost: Whether successful or not, the ritual causes an immediate roll on Table 6–2: Psychic Phenomena, adding +20 to the roll due to the influx of untamed arcane power that accompanies Tzeentch rituals. The Price of Failure: Failure results in a Test for the Contempt of the Warp (see Table 6–6: Contempt of the Warp), modified by +10 for every Degree of Failure after the first.
+The Horrors of Tzeentch are bizarre, unpredictable creatures wrought from flame and magic and twisted flesh, frequently called upon by sorcerers and cultists to wreak havoc upon the world, their myriad limbs and pseudopodia spitting arcane flame with the kind of insane abandon that only a daemon could manage.
+
+Requirements: The ritual must take place in a location desolated by fire or magic and requires an inscribed summoning circle marked out with symbols sacred to the Changer of Ways. Enchanted braziers spewing multi-coloured smoke and flame are arrayed at random points around the circle and an adult human branded with arcane runes, to be reduced to ashes by magic and flame at the culmination of the ritual. A Hard (–20) Lore (Daemonology) Test is required to successfully conduct the ritual, modified by Table 6–7: Summoning Ritual Modifiers.
+
+If the daemon is successfully summoned, then a Daemonic Mastery Test must immediately be taken in order to control it. Effects: A Pink Horror (see page 254) appears at the centre of the summoning circle. Duration: Once summoned, the Pink Horror remains corporeal for 1d5+5 rounds, plus an additional round for every Degree of Success on the test to complete the ritual. This duration may be extended further by areas where the veil between reality and the warp is thin, or if the daemon slays enough living creatures to empower it further. At the GM’s Discretion, the ritual may be enacted to summon a daemon for a specific task. In that case, the daemon may remain corporeal long enough to accomplish this. Cost: Whether successful or not, the ritual causes an immediate roll on Table 6–2: Psychic Phenomena, adding +20 to the roll due to the influx of untamed arcane power that accompanies Tzeentch rituals. The Price of Failure: Failure results in a Test for the Contempt of the Warp (see Table 6–6: Contempt of the Warp), modified by +10 for every Degree of Failure after the first.
 
 <!-- page 232 -->
 

@@ -1727,11 +1727,15 @@ The following Talents may only be taken by Kroot characters (or, in the case of 
 
 #### ANCESTRAL BLESSING
 
-Prerequisites: Shamanic Powers The Shaper’s rituals are attuned to asking the warrior spirits of his ancestors for aid in battle. The Kroot may affect himself and a number of Kroot equal to his Willpower Bonus with this ability. The Shaper may apply the benefits of this Talent to non-Kroot allies, but he must first pass a Challenging (+0) Willpower Test. Those who benefit from this ritual gain a +2 bonus to melee damage rolls for a number of rounds equal to the Shaper’s Willpower Bonus. This ability may be used only once per day.
+Prerequisites: Shamanic Powers
+
+The Shaper’s rituals are attuned to asking the warrior spirits of his ancestors for aid in battle. The Kroot may affect himself and a number of Kroot equal to his Willpower Bonus with this ability. The Shaper may apply the benefits of this Talent to non-Kroot allies, but he must first pass a Challenging (+0) Willpower Test. Those who benefit from this ritual gain a +2 bonus to melee damage rolls for a number of rounds equal to the Shaper’s Willpower Bonus. This ability may be used only once per day.
 
 #### BLOOD OF THE STALKER
 
-Prerequisites: Shamanic Powers The Shaper daubs the blood of a local predator upon his exposed skin and those of his allies, cawing a prayer to gain the favour of his ancestors in the coming hunt. The Shaper
+Prerequisites: Shamanic Powers
+
+The Shaper daubs the blood of a local predator upon his exposed skin and those of his allies, cawing a prayer to gain the favour of his ancestors in the coming hunt. The Shaper
 
 <!-- page 52 -->
 
@@ -1739,23 +1743,33 @@ may apply this Talent to himself and a number of Kroot equal to his Willpower Bo
 
 #### GREED IS GOOD
 
-Prerequisites: Mercenary Trait The mercenary fights all the harder to gain his reward, and lets nothing stand in his way. The character may re-roll any failed Willpower Test to avoid Fear and Pinning.
+Prerequisites: Mercenary Trait
+
+The mercenary fights all the harder to gain his reward, and lets nothing stand in his way. The character may re-roll any failed Willpower Test to avoid Fear and Pinning.
 
 #### HYPERACTIVE NYMUNE ORGAN
 
-Prerequisites: Kroot The Kroot’s nymune organs are hyperactive, storing greater amounts of energy. The Kroot’s metabolism is sped up, improving his raw muscle speed, reflexes, and reaction time. The Kroot gains one additional Reaction per round. When taking the Full Move action, the Kroot may move an extra number of metres equal to his unmodified Agility Bonus. When taking the Run action, he may double his movement for one Round. He gains one level of Fatigue if he uses this Talent in two consecutive Turns unless he passes a Challenging (+0) Toughness Test.
+Prerequisites: Kroot
+
+The Kroot’s nymune organs are hyperactive, storing greater amounts of energy. The Kroot’s metabolism is sped up, improving his raw muscle speed, reflexes, and reaction time. The Kroot gains one additional Reaction per round. When taking the Full Move action, the Kroot may move an extra number of metres equal to his unmodified Agility Bonus. When taking the Run action, he may double his movement for one Round. He gains one level of Fatigue if he uses this Talent in two consecutive Turns unless he passes a Challenging (+0) Toughness Test.
 
 #### KROOT LEAP
 
-Prerequisites: Kroot, Strength 45+, Agility 45+ Kroot are adept at using their long legs to jump, hop, and leap long distances. The Kroot has learned to use this advantage whilst rushing an enemy in close combat. When taking the Charge action, the Kroot can ignore obstacles between him and his target by making a Running Vertical Jump (see page 266 of the ROGUE TRADER Core Rulebook). This Talent may only be used if there is room for the Kroot to land next to his target and if there is enough overhead space for the Kroot to leap over the obstacles. For example, a wall that goes from floor to ceiling may not be leapt over, nor would something taller than the Kroot’s vertical jump distance. If the Kroot successfully strikes his target whilst using this Talent, the Kroot may make a Knock-Down Action (see page 241 of the ROGUE TRADER Core Rulebook) against the target as a Free Action.
+Prerequisites: Kroot, Strength 45+, Agility 45+
+
+Kroot are adept at using their long legs to jump, hop, and leap long distances. The Kroot has learned to use this advantage whilst rushing an enemy in close combat. When taking the Charge action, the Kroot can ignore obstacles between him and his target by making a Running Vertical Jump (see page 266 of the ROGUE TRADER Core Rulebook). This Talent may only be used if there is room for the Kroot to land next to his target and if there is enough overhead space for the Kroot to leap over the obstacles. For example, a wall that goes from floor to ceiling may not be leapt over, nor would something taller than the Kroot’s vertical jump distance. If the Kroot successfully strikes his target whilst using this Talent, the Kroot may make a Knock-Down Action (see page 241 of the ROGUE TRADER Core Rulebook) against the target as a Free Action.
 
 #### MERCENARY
 
-Prerequisites: Kroot Kroot mercenaries may make a roll against the group’s Profit Factor instead of his Willpower when attempting to resist Fear and Pinning. All Kroot start with this Talent.
+Prerequisites: Kroot
+
+Kroot mercenaries may make a roll against the group’s Profit Factor instead of his Willpower when attempting to resist Fear and Pinning. All Kroot start with this Talent.
 
 #### PROPHETIC DREAMS
 
-Prerequisites: Shamanic Powers Many Shapers seek guidance from their ancestors in visions and dreams. Often, these visions may grant the Shaper insight into the future, although such glimpses are quite difficult to interpret.
+Prerequisites: Shamanic Powers
+
+Many Shapers seek guidance from their ancestors in visions and dreams. Often, these visions may grant the Shaper insight into the future, although such glimpses are quite difficult to interpret.
 
 KROOT WEAPONS
 
@@ -2175,7 +2189,9 @@ The following new talents are intended for use with Ork characters, and are avai
 
 #### Da Nekst Best Fing
 
-Prerequisites: Ork, Mob Rule The Ork has become sufficiently familiar with and comfortable around non-Orks that he draws a measure of confidence and resolve from their presence. When determining the bonus to Willpower gained from the Mob Rule trait, the Ork counts every two non-Orks (which may not have the Machine Trait, as they’re not really people; wild animals, or any lesser Orkoid creatures like Gretchin, Squigs or Snotlings don’t count either) within 10m as an Ork.
+Prerequisites: Ork, Mob Rule
+
+The Ork has become sufficiently familiar with and comfortable around non-Orks that he draws a measure of confidence and resolve from their presence. When determining the bonus to Willpower gained from the Mob Rule trait, the Ork counts every two non-Orks (which may not have the Machine Trait, as they’re not really people; wild animals, or any lesser Orkoid creatures like Gretchin, Squigs or Snotlings don’t count either) within 10m as an Ork.
 
 #### EXAMPLE
 
@@ -2211,7 +2227,9 @@ Move: 3/6/9/18 Wounds: 10 Skills: Awareness +10 (Per), Tracking +20 (Int) Talent
 
 #### Ded ‘Ard
 
-Prerequisites: Ork, ‘Ard, Toughness 50 The Ork is extremely resilient, to the point where even normally
+Prerequisites: Ork, ‘Ard, Toughness 50
+
+The Ork is extremely resilient, to the point where even normally
 
 fatal wounds are survivable. When suffering from Blood
 
@@ -2225,51 +2243,73 @@ dying immediately due to a Critical Damage.
 
 #### Enemy
 
-Talent Groups: Bad Moons, Blood Axes, Death Skulls, Evil Suns, Goffs, Snakebites, Mekboys, Painboys, Runtherdz, Freebooterz. This talent functions exactly as described in the ROGUE TRADER Core Rulebook, but with the additional Talent Groups listed above. References in the advance scheme to “Own Klan” require the Ork to pick the appropriate option for his listed Klan, chosen during character generation. References to “Any Ork” allow any of the above Ork-specific options to be chosen.
+Talent Groups: Bad Moons, Blood Axes, Death Skulls, Evil Suns, Goffs, Snakebites, Mekboys, Painboys, Runtherdz, Freebooterz.
+
+This talent functions exactly as described in the ROGUE TRADER Core Rulebook, but with the additional Talent Groups listed above. References in the advance scheme to “Own Klan” require the Ork to pick the appropriate option for his listed Klan, chosen during character generation. References to “Any Ork” allow any of the above Ork-specific options to be chosen.
 
 <!-- page 66 -->
 
 #### Give it Sum Dakka!
 
-Prerequisites: Ork, Bulging Biceps, Strength 50 The Ork uses his Shoota with great enthusiasm, forcing the enemy to keep their heads down as he approaches. The Ork may use Suppressive Fire as a Half Action instead of a Full Action.
+Prerequisites: Ork, Bulging Biceps, Strength 50
+
+The Ork uses his Shoota with great enthusiasm, forcing the enemy to keep their heads down as he approaches. The Ork may use Suppressive Fire as a Half Action instead of a Full Action.
 
 #### Good Reputation
 
-Talent Groups: Bad Moons, Blood Axes, Death Skulls, Evil Suns, Goffs, Snakebites, Mekboys, Painboys, Runtherdz, Freebooterz. This talent functions exactly as described in the ROGUE TRADER Core Rulebook, but with the additional Talent Groups listed above. References in the advance scheme to “Own Klan” require the Ork to pick the appropriate option for his listed Klan, chosen during character generation. References to “Any Ork” allow any of the above Ork-specific options to be chosen.
+Talent Groups: Bad Moons, Blood Axes, Death Skulls, Evil Suns, Goffs, Snakebites, Mekboys, Painboys, Runtherdz, Freebooterz.
+
+This talent functions exactly as described in the ROGUE TRADER Core Rulebook, but with the additional Talent Groups listed above. References in the advance scheme to “Own Klan” require the Ork to pick the appropriate option for his listed Klan, chosen during character generation. References to “Any Ork” allow any of the above Ork-specific options to be chosen.
 
 #### Lissen Ta Me, Cos I’z Da Biggest
 
-Prerequisites: Ork, Might Makes Right, Intimidate +10 The Ork knows how to get his way and bully his way around, even amongst non-Orks. The Ork may use his Might Makes Right rule with any allies, not just Greenskins. Additionally, he may affect a number of creatures with Might Makes Right equal to ten times his Strength bonus.
+Prerequisites: Ork, Might Makes Right, Intimidate +10
+
+The Ork knows how to get his way and bully his way around, even amongst non-Orks. The Ork may use his Might Makes Right rule with any allies, not just Greenskins. Additionally, he may affect a number of creatures with Might Makes Right equal to ten times his Strength bonus.
 
 #### More fer Me!
 
-Prerequisites: Ork, Weapon Skill 40 When confronted by numerous foes, the Ork is only encouraged by the prospect of so many enemies. When outnumbered in melee, he gains the same bonus to hit as his enemies would. This bonus applies even if he has the Combat Master Talent, which would deny his enemies the outnumbering bonus.
+Prerequisites: Ork, Weapon Skill 40
+
+When confronted by numerous foes, the Ork is only encouraged by the prospect of so many enemies. When outnumbered in melee, he gains the same bonus to hit as his enemies would. This bonus applies even if he has the Combat Master Talent, which would deny his enemies the outnumbering bonus.
 
 #### Peer
 
-Talent Groups: Bad Moons, Blood Axes, Death Skulls, Evil Suns, Goffs, Snakebites, Mekboys, Painboys, Runtherdz, Freebooterz. This talent functions exactly as described in the ROGUE TRADER Core Rulebook, but with the additional Talent Groups listed above. References in the advance scheme to “Own Klan” require the Ork to pick the appropriate option for his listed Klan, chosen during character generation. References to “Any Ork” allow any of the above Ork-specific options to be chosen.
+Talent Groups: Bad Moons, Blood Axes, Death Skulls, Evil Suns, Goffs, Snakebites, Mekboys, Painboys, Runtherdz, Freebooterz.
+
+This talent functions exactly as described in the ROGUE TRADER Core Rulebook, but with the additional Talent Groups listed above. References in the advance scheme to “Own Klan” require the Ork to pick the appropriate option for his listed Klan, chosen during character generation. References to “Any Ork” allow any of the above Ork-specific options to be chosen.
 
 #### Rival
 
-Talent Groups: Bad Moons, Blood Axes, Death Skulls, Evil Suns, Goffs, Snakebites, Mekboys, Painboys, Runtherdz, Freebooterz. This talent functions exactly as described in the ROGUE TRADER Core Rulebook, but with the additional Talent
+Talent Groups: Bad Moons, Blood Axes, Death Skulls, Evil Suns, Goffs, Snakebites, Mekboys, Painboys, Runtherdz, Freebooterz.
+
+This talent functions exactly as described in the ROGUE TRADER Core Rulebook, but with the additional Talent
 
 Groups listed above. References in the advance scheme to “Own Klan” require the Ork to pick the appropriate option for his listed Klan, chosen during character generation. References to “Any Ork” allow any of the above Ork-specific options to be chosen.
 
 #### Runtz
 
-Prerequisite: Ork The Ork is constantly followed by slaves and pets, some of which may even have been spawned from the spores he sheds. The Ork has a number of Runts in his impromptu entourage equal to the number of times he has taken this talent. These may be Attack Squigs, Gretchin, or Snotlings, in any combination. Snotlings, due to their lack of size and general uselessness, count as half a Runt for the purposes of this talent. Should any of the Ork’s Runts die due to battle or simple mistreatment (more than a few Gretchin have died due to being accidentally sat on by their masters, or from injuries suffered when kicked a little too hard), a new one will take its place, at the next opportunity the GM deems appropriate (such as the next time you’re on a planet’s surface for more than a few hours). An Ork’s Runts will follow its commands, often under the threat of being kicked by the Ork, and as Greenskins are subject to the Might Makes Right rule.
+Prerequisite: Ork
+
+The Ork is constantly followed by slaves and pets, some of which may even have been spawned from the spores he sheds. The Ork has a number of Runts in his impromptu entourage equal to the number of times he has taken this talent. These may be Attack Squigs, Gretchin, or Snotlings, in any combination. Snotlings, due to their lack of size and general uselessness, count as half a Runt for the purposes of this talent. Should any of the Ork’s Runts die due to battle or simple mistreatment (more than a few Gretchin have died due to being accidentally sat on by their masters, or from injuries suffered when kicked a little too hard), a new one will take its place, at the next opportunity the GM deems appropriate (such as the next time you’re on a planet’s surface for more than a few hours). An Ork’s Runts will follow its commands, often under the threat of being kicked by the Ork, and as Greenskins are subject to the Might Makes Right rule.
 
 #### Too ‘Ard Ta Care
 
-Prerequisites: Ork, ‘Ard, Toughness 50 The Ork is simply unconcerned with trivial matters like extreme temperatures, hard vacuum, poison, disease or breathing. The character gains a +20 bonus on all Toughness Tests to resist the effects of heat, cold, vacuum, suffocation, disease, poison and any other adverse environmental conditions which require a Toughness Test to resist.
+Prerequisites: Ork, ‘Ard, Toughness 50
+
+The Ork is simply unconcerned with trivial matters like extreme temperatures, hard vacuum, poison, disease or breathing. The character gains a +20 bonus on all Toughness Tests to resist the effects of heat, cold, vacuum, suffocation, disease, poison and any other adverse environmental conditions which require a Toughness Test to resist.
 
 #### WAAAGH!
 
-Prerequisites: Ork, Berserk Charge, Furious Assault, Weapon Skill 40 The Ork hurls itself into melee with reckless abandon, smashing through the enemy lines like a wrecking ball. If he successfully hits his target using the Charge Action, he may spend his Reaction to make an additional attack using the same bonuses or penalties as the original attack.
+Prerequisites: Ork, Berserk Charge, Furious Assault, Weapon Skill 40
+
+The Ork hurls itself into melee with reckless abandon, smashing through the enemy lines like a wrecking ball. If he successfully hits his target using the Charge Action, he may spend his Reaction to make an additional attack using the same bonuses or penalties as the original attack.
 
 #### Xenos Weapon Proficiency (Ork)
 
-Prerequisites: Ork Orks know from the moment they burst from the ground how to wield a basic range of weaponry. The Ork is proficient in the use of, and can use without penalty, Shootas, Sluggas, Big Choppas, Choppas and all Primitive Melee Weapons.
+Prerequisites: Ork
+
+Orks know from the moment they burst from the ground how to wield a basic range of weaponry. The Ork is proficient in the use of, and can use without penalty, Shootas, Sluggas, Big Choppas, Choppas and all Primitive Melee Weapons.
 
 <!-- page 67 -->
 
@@ -2885,7 +2925,9 @@ A flyer also forms a strong connection to his craft, growing to feel as though
 
 #### BEST OF THE BEST (TALENT)
 
-Prerequisites: Pilot (Flyers and Space Craft) +20, Pilot (Personal) +10 The Flight Marshall is simply the finest pilot in the sky, the void, or even five meters off the ground on a dare. His reputation is based on considerable skills, alongside a meticulously cultivated image; there are few in the business who are not in awe of his legend. Pirates, renegades, blood-red ork fightas, even the elegant and deadly Eldar corsairs; so far none have bested him. Whenever making an Opposed Pilot Test, if the Flight Marshal and his opponent both make the same number of degrees of success, the Flight Marshal counts as winning the Test (in essence, he wins ties). The Flight Marshal also wins ties when making any opposed Interaction Skill Tests with other members of the Imperial Navy.
+Prerequisites: Pilot (Flyers and Space Craft) +20, Pilot (Personal) +10
+
+The Flight Marshall is simply the finest pilot in the sky, the void, or even five meters off the ground on a dare. His reputation is based on considerable skills, alongside a meticulously cultivated image; there are few in the business who are not in awe of his legend. Pirates, renegades, blood-red ork fightas, even the elegant and deadly Eldar corsairs; so far none have bested him. Whenever making an Opposed Pilot Test, if the Flight Marshal and his opponent both make the same number of degrees of success, the Flight Marshal counts as winning the Test (in essence, he wins ties). The Flight Marshal also wins ties when making any opposed Interaction Skill Tests with other members of the Imperial Navy.
 
 his starfighter is an extension of himself. He can gauge his engine’s performance by the pitch of the vibrations through his cockpit even as he can tell how many tonnes of ordnance remain in his bays by the sharpness of his
 
@@ -3259,7 +3301,9 @@ Your name is known on hundreds, even thousands of worlds and maybe even beyond. 
 
 #### WATCHFUL FOR BETRAYAL (TALENT)
 
-Prerequisites: Awareness, Light Sleeper, Paranoia, Perception 40 You are constantly wary of attack from all sides, taking no chances that you may be brought low by an unseen enemy at any moment. As long as you are conscious and your senses are not impaired (such as by drugs or a blindfold, the GM has final arbitration of this), you cannot be Surprised.
+Prerequisites: Awareness, Light Sleeper, Paranoia, Perception 40
+
+You are constantly wary of attack from all sides, taking no chances that you may be brought low by an unseen enemy at any moment. As long as you are conscious and your senses are not impaired (such as by drugs or a blindfold, the GM has final arbitration of this), you cannot be Surprised.
 
 <!-- page 91 -->
 
@@ -3401,7 +3445,9 @@ explosives made by
 
 #### DED SNEAKY (TALENT)
 
-Prerequisites: Ork, Concealment +10, Silent Move +10 The prospect of an Ork bursting from a concealed position and attacking is an unsettling one to say the least, and the few who survive the experience never forget the sight of a hulking green-skinned monster appearing nearby with a gigantic blade in hand. During any turn in which the Ork Kommando begins unseen by his enemy and chooses to reveal itself and attack them, he counts as having the Fear (1) Trait—or if he already has the Fear Trait, he counts his Fear Trait as one hgiehr than normal.
+Prerequisites: Ork, Concealment +10, Silent Move +10
+
+The prospect of an Ork bursting from a concealed position and attacking is an unsettling one to say the least, and the few who survive the experience never forget the sight of a hulking green-skinned monster appearing nearby with a gigantic blade in hand. During any turn in which the Ork Kommando begins unseen by his enemy and chooses to reveal itself and attack them, he counts as having the Fear (1) Trait—or if he already has the Fear Trait, he counts his Fear Trait as one hgiehr than normal.
 
 Mekboys to breach bunkers and set traps. Their tendency towards demolitions is both a matter of tactical effectiveness and of mutual competition—seeing which Kommandos can sneak the closest, plant the biggest bombs, and cause the biggest explosions without ever being spotted. For all their inclination towards stealth, Kommandos are still Orks, and the chance to cause a good explosion is a hard thing to pass up.
 
@@ -3491,7 +3537,9 @@ Advance Cost Type Prerequisites Barter +10 200 Skill Barter Common Lore (Orks) +
 
 #### WORKY GUBBINZ (TALENT)
 
-Prerequisites: Ork, Tech-Use +10, Willpower 30+ The Ork has an innate and instinctive skill with machinery, allowing him to perform feats of engineering that defy logic, cobbling together random lumps of wrecked technology and scrap metal into something bizarre and startlingly effective. Orks with this talent gain the following benefits: An Ork with this talent counts all Ork-made weapons as Reliable—his greater understanding of them allows him to use the weapons more effectively than other Orks. An Ork with this talent may attempt a Tech-Use Test to quickly “kustomise” any device he comes across, whether it needs it or not. With weapons, this takes a number of minutes equal to the number of half actions the gun normally takes to reload. If the test is successful, then the gun’s craftsmanship improves by one step until the next time it needs to be reloaded, at which point it breaks and will need to be repaired. If the Ork “kustomises” another hand-held device or piece of gear, all tests to use the object gain a +5 bonus for a number of hours equal to the Ork’s Willpower Bonus, at which point it will cease functioning. The GM can devise alternative effects for a Mekboy’s “kustomisations.” In all cases, if the test is failed, then the device breaks and will not work until repaired fully.
+Prerequisites: Ork, Tech-Use +10, Willpower 30+
+
+The Ork has an innate and instinctive skill with machinery, allowing him to perform feats of engineering that defy logic, cobbling together random lumps of wrecked technology and scrap metal into something bizarre and startlingly effective. Orks with this talent gain the following benefits: An Ork with this talent counts all Ork-made weapons as Reliable—his greater understanding of them allows him to use the weapons more effectively than other Orks. An Ork with this talent may attempt a Tech-Use Test to quickly “kustomise” any device he comes across, whether it needs it or not. With weapons, this takes a number of minutes equal to the number of half actions the gun normally takes to reload. If the test is successful, then the gun’s craftsmanship improves by one step until the next time it needs to be reloaded, at which point it breaks and will need to be repaired. If the Ork “kustomises” another hand-held device or piece of gear, all tests to use the object gain a +5 bonus for a number of hours equal to the Ork’s Willpower Bonus, at which point it will cease functioning. The GM can devise alternative effects for a Mekboy’s “kustomisations.” In all cases, if the test is failed, then the device breaks and will not work until repaired fully.
 
 things all lead towards a young Ork eventually realising his fate and taking up spanner and oil squig to become a Mekboy. Trial and error—usually lots of error, but Orks are tough enough not to care too much—hone the Ork’s skill with machinery, and failed experiments are routinely sold to gullible Orks.
 
@@ -3661,7 +3709,9 @@ While all Missionaries who travel through the Expanse are expected to operate in
 
 #### SURVIVAL MASTER (TALENT)
 
-Prerequisites: Toughness (40) The Torchbearer’s ability to thrive in the most inhospitable and desolate areas allows him to continue his holy mission where others would fall. Be it endless desert dunes, rainforests of entangling fauna, barren mountain ranges, or even hideous death worlds, he can persevere. The character may re-roll all failed Survival, Tracking, and Wrangling Skill Tests, although each check can only be re-rolled once.
+Prerequisites: Toughness (40)
+
+The Torchbearer’s ability to thrive in the most inhospitable and desolate areas allows him to continue his holy mission where others would fall. Be it endless desert dunes, rainforests of entangling fauna, barren mountain ranges, or even hideous death worlds, he can persevere. The character may re-roll all failed Survival, Tracking, and Wrangling Skill Tests, although each check can only be re-rolled once.
 
 or perhaps simply forgotten for decades at a time. As such, they are experts in survival, and are expected to endure the predations of both nature and man. When they arrive on a new world they may know nothing other than the fragmentary reports of passing explorers who mentioned the unprofitable natives encountered and little else. Other planets may provide nothing but a Ministorum beacon designed to attract their attention, left behind by ancient Missionaria Galaxia probes. So Torchbearers learn to travel light with a wide range of essential gear, building and creating whatever else they need—for their skills are great and their needs are few. In little time they can fashion permanent missions where the newly faithful may learn to properly worship their God- Emperor.
 
@@ -8016,7 +8066,11 @@ The telepathy discipline is iconic for Astropaths, but a skilled telepath can ac
 
 #### Beacon
 
-Value: 200xp Prerequisites: None Focus Power Test: Willpower Focus Power Time: Full Action Range: special Sustained: Yes With this power the psyker is able to create a small psychic beacon within the Empyrean that can only be seen with psychic senses. With the beacon in place, the psyker is able to
+Value: 200xp
+
+Prerequisites: None
+
+Focus Power Test: Willpower Focus Power Time: Full Action Range: special Sustained: Yes With this power the psyker is able to create a small psychic beacon within the Empyrean that can only be seen with psychic senses. With the beacon in place, the psyker is able to
 
 #### NEW PSYCHIC POWERS
 
@@ -8026,7 +8080,11 @@ determine how far away he is from that beacon as if it were a fixed point in spa
 
 #### Chaos Mind
 
-Value: 300xp Prerequisites: Terrify Focus Power Test: Opposed Willpower Focus Power Time: Half Action Range: 1m x Psy Rating Sustained: No The psyker is able to form a bridge between his mind and the mind of the target. Through this connection, the psyker is able to pour through the raw power of the warp into the target’s mind, blowing out blood vessels and causing a psycho-induced stroke. Many fear the use of this power due to the devastating effects it has on both the psyker and the target. When using this power, the psyker makes an Opposed Willpower Test against the target. Should the psyker succeed, the target suffers 1d10+ Psy Rating damage. This damage cannot be reduced due to armour (unless the armour is warded) or Toughness. Daemons and other creatures of the warp are immune to this ability, as are Untouchables and other similar types. Should the psyker fail the Focus Power Test, he suffers 1d5 Insanity Points as he is witness to the awful visions of Chaos.
+Value: 300xp
+
+Prerequisites: Terrify
+
+Focus Power Test: Opposed Willpower Focus Power Time: Half Action Range: 1m x Psy Rating Sustained: No The psyker is able to form a bridge between his mind and the mind of the target. Through this connection, the psyker is able to pour through the raw power of the warp into the target’s mind, blowing out blood vessels and causing a psycho-induced stroke. Many fear the use of this power due to the devastating effects it has on both the psyker and the target. When using this power, the psyker makes an Opposed Willpower Test against the target. Should the psyker succeed, the target suffers 1d10+ Psy Rating damage. This damage cannot be reduced due to armour (unless the armour is warded) or Toughness. Daemons and other creatures of the warp are immune to this ability, as are Untouchables and other similar types. Should the psyker fail the Focus Power Test, he suffers 1d5 Insanity Points as he is witness to the awful visions of Chaos.
 
 <!-- page 195 -->
 
@@ -8042,11 +8100,19 @@ Any psychic attack that attacks the mind of the psyker must pass an Opposed Will
 
 #### Mental Alacrity
 
-Value: 200xp Prerequisites: Inspire Focus Power Test: Willpower Focus Power Time: Half Action Range: Self or 1m x Psy Rating Sustained: Yes Within the Scholastica Psykana and the Adeptus Astra Telepathica, there are many exercises and meditations that are taught to the psykers and Astropaths to enhance their senses and make up for the loss of their sight. In addition, there are also certain powers that can enhance the mental clarity and acuity of the psyker or a nearby ally, giving him a much needed edge in terms of mental awareness. By making a Focus Power Test, the psyker gains a bonus to his Perception characteristic. Should the Test succeed, the psyker gains a bonus to his Perception that is equal to his Psy Rating plus his Willpower Bonus. In addition, he may also bestow this bonus onto any ally who is within range. This bonus lasts for 1 round.
+Value: 200xp
+
+Prerequisites: Inspire
+
+Focus Power Test: Willpower Focus Power Time: Half Action Range: Self or 1m x Psy Rating Sustained: Yes Within the Scholastica Psykana and the Adeptus Astra Telepathica, there are many exercises and meditations that are taught to the psykers and Astropaths to enhance their senses and make up for the loss of their sight. In addition, there are also certain powers that can enhance the mental clarity and acuity of the psyker or a nearby ally, giving him a much needed edge in terms of mental awareness. By making a Focus Power Test, the psyker gains a bonus to his Perception characteristic. Should the Test succeed, the psyker gains a bonus to his Perception that is equal to his Psy Rating plus his Willpower Bonus. In addition, he may also bestow this bonus onto any ally who is within range. This bonus lasts for 1 round.
 
 #### Mind Ward
 
-Value: 100xp Prerequisites: None Focus Power Test: Willpower Focus Power Time: Half Action Range: Self Sustained: Yes There are many ways to gain entry into the mind of another person. With this power, those ways become much more limited. The psyker is able to erect psychic defences and bulwarks that help prevent mental attacks. In fact, the psyker is even able to use this power to steel his mind against such events as Fear. The psyker makes a Focus Power Test and the degrees of success determine how much protection is gained by use of this power (see Table 6–1: Mind Ward). This power may not be made at the Fettered Psychic Strength. The benefits on the table stack.
+Value: 100xp
+
+Prerequisites: None
+
+Focus Power Test: Willpower Focus Power Time: Half Action Range: Self Sustained: Yes There are many ways to gain entry into the mind of another person. With this power, those ways become much more limited. The psyker is able to erect psychic defences and bulwarks that help prevent mental attacks. In fact, the psyker is even able to use this power to steel his mind against such events as Fear. The psyker makes a Focus Power Test and the degrees of success determine how much protection is gained by use of this power (see Table 6–1: Mind Ward). This power may not be made at the Fettered Psychic Strength. The benefits on the table stack.
 
 Psychic attacks that attack the mind of the psyker with a Psy Rating of 5 or less are negated. In addition to this, the psyker is also immune to the effects of Fear as long as the power is maintained.
 
@@ -8056,7 +8122,11 @@ Divination concerns itself with the prediction of future events, and seeing the 
 
 #### Auto-Séance
 
-Value: 200xp Prerequisites: Psychometry Focus Power Test: Psyniscience Focus Power Time: Two Full Actions Range: special Sustained: Yes Astropaths are far more than mere telepaths. With their psychic abilities they are able to peer into the streams of time and space and see events from past, present, and future. A hallmark power taught within the hallowed halls of the Adeptus Astra Telepathica, the auto-séance is a power by which the psyker opens up his mind and analyses the auras and psychic resonances around him. Through this power, he is able to augment and enhance the powers of another psyker. By doing this, he also acts as a buffer—preventing the worst parts of any psychic feedback or attacks as a result of using other psychic powers. The most common use of the auto-séance is to enhance another psyker’s use of Psychometry to read the auras of other objects and to detect any taint of warp-craft or other warp-intrusions. However, it can be used to enhance any power from the Divination Discipline.
+Value: 200xp
+
+Prerequisites: Psychometry
+
+Focus Power Test: Psyniscience Focus Power Time: Two Full Actions Range: special Sustained: Yes Astropaths are far more than mere telepaths. With their psychic abilities they are able to peer into the streams of time and space and see events from past, present, and future. A hallmark power taught within the hallowed halls of the Adeptus Astra Telepathica, the auto-séance is a power by which the psyker opens up his mind and analyses the auras and psychic resonances around him. Through this power, he is able to augment and enhance the powers of another psyker. By doing this, he also acts as a buffer—preventing the worst parts of any psychic feedback or attacks as a result of using other psychic powers. The most common use of the auto-séance is to enhance another psyker’s use of Psychometry to read the auras of other objects and to detect any taint of warp-craft or other warp-intrusions. However, it can be used to enhance any power from the Divination Discipline.
 
 When using this power, the psyker clears his mind and makes a Focus Power Test. Should the Focus Power Test succeed, the other psyker that is being enhanced activates any divination power that he knows. If that power succeeds, then that psyker gains a bonus to his Psy Rating equal to half of the Psy Rating of the psyker using the auto-séance power. In addition, up to half of any damage suffered by the other psyker from either the use of other divination powers or through any Psychic Phenomena or Perils of the Warp events may be transferred to the psyker maintaining the auto-séance power.
 
@@ -8082,11 +8152,19 @@ The psyker can now discern the nature of any person, place, or object’s connec
 
 #### Detect Taint
 
-Value: 100xp Prerequisites: None Focus Power Test: Psyniscience Focus Power Time: Half Action Range: 1m x Psy Rating Sustained: No Psykers, by their very nature, are attuned to the warp. They channel the power of that realm in order to make use of their powers. With this power, the psyker is able to detect the tell-tale ‘odour’ of the warp on objects, places, and even people. Depending on the ability of the psyker, it can even be used to detect possession, psychic ability, and more. The psyker makes a Focus Power Test and the degrees of success on that Test determines how well he can discern the touch of the Empyrean on things (see Table 6-2: Detect Taint). This power does not go into great detail (i.e. it will detect Dark Pacts, but not the nature of them), however, it can be useful in determining the location of psykana devices, witches, warp gates, etc.
+Value: 100xp
+
+Prerequisites: None
+
+Focus Power Test: Psyniscience Focus Power Time: Half Action Range: 1m x Psy Rating Sustained: No Psykers, by their very nature, are attuned to the warp. They channel the power of that realm in order to make use of their powers. With this power, the psyker is able to detect the tell-tale ‘odour’ of the warp on objects, places, and even people. Depending on the ability of the psyker, it can even be used to detect possession, psychic ability, and more. The psyker makes a Focus Power Test and the degrees of success on that Test determines how well he can discern the touch of the Empyrean on things (see Table 6-2: Detect Taint). This power does not go into great detail (i.e. it will detect Dark Pacts, but not the nature of them), however, it can be useful in determining the location of psykana devices, witches, warp gates, etc.
 
 #### The Action Again
 
-Value: 300xp Prerequisites: Divining the Future Focus Power Test: Psyniscience Focus Power Time: Free Action Range: Self Sustained: No With this power, a psyker is able to snatch a glimpse of the future and see briefly the outcome of his actions. Through this flash of insight, the psyker may be able to correct his actions and avoid tragedy. On a successful Focus Power Test, the psyker is able to re-roll any single Test within a number of rounds equal to his Psy Rating. He may reroll any Test, but must accept the outcome of the second roll. The fates are fickle and punish those who look too much into their own destiny. Thus, this power may only be used once every 24 hours and may not be used at the Fettered Psychic Strength.
+Value: 300xp
+
+Prerequisites: Divining the Future
+
+Focus Power Test: Psyniscience Focus Power Time: Free Action Range: Self Sustained: No With this power, a psyker is able to snatch a glimpse of the future and see briefly the outcome of his actions. Through this flash of insight, the psyker may be able to correct his actions and avoid tragedy. On a successful Focus Power Test, the psyker is able to re-roll any single Test within a number of rounds equal to his Psy Rating. He may reroll any Test, but must accept the outcome of the second roll. The fates are fickle and punish those who look too much into their own destiny. Thus, this power may only be used once every 24 hours and may not be used at the Fettered Psychic Strength.
 
 #### TELEKINESIS DISCIPLINE
 
@@ -8094,11 +8172,19 @@ The power of telekinesis is commonly associated with the ability to lift and thr
 
 #### Death Grip
 
-Value: 200xp Prerequisites: Telekinetic Crush Focus Power Test: Opposed Willpower Focus Power Time: Half Action Range: 1m x Psy Rating Sustained: No Using the power of his mind, the psyker is able to create a telekinetic grip on a living creature’s vital organs and squeeze them. Needless to say, this can simply stun the target or cause immediate death. The psyker makes an Opposed Willpower Test against the target. If successful, he inflicts 1d10 Rending Damage with the Shocking Quality to the target, with a bonus of +1 Damage per Psy Rating. This damage is not reduced for armour (unless warded) or Toughness Bonus. Additionally, this power will only work on living beings and animals. It will not work against daemons, non -living, or other denizens of the warp.
+Value: 200xp
+
+Prerequisites: Telekinetic Crush
+
+Focus Power Test: Opposed Willpower Focus Power Time: Half Action Range: 1m x Psy Rating Sustained: No Using the power of his mind, the psyker is able to create a telekinetic grip on a living creature’s vital organs and squeeze them. Needless to say, this can simply stun the target or cause immediate death. The psyker makes an Opposed Willpower Test against the target. If successful, he inflicts 1d10 Rending Damage with the Shocking Quality to the target, with a bonus of +1 Damage per Psy Rating. This damage is not reduced for armour (unless warded) or Toughness Bonus. Additionally, this power will only work on living beings and animals. It will not work against daemons, non -living, or other denizens of the warp.
 
 #### Levitation
 
-Value: 400xp Prerequisites: Precision Telekinesis Focus Power Test: Willpower Focus Power Time: Half Action Range: Self Sustained: Yes The psyker is able to call upon his telekinetic abilities to be able to lift himself into the air. By the time a psyker learns this power, he is able to maintain his delicate concentration to block outside distractions and keep his focus on the task at hand. By making a Focus Power Test, the psyker is able to levitate himself up to a height equal to his Psy Rating. This power is not flight, but merely a vertical movement. The psyker can also use this power to lift objects or others into the
+Value: 400xp
+
+Prerequisites: Precision Telekinesis
+
+Focus Power Test: Willpower Focus Power Time: Half Action Range: Self Sustained: Yes The psyker is able to call upon his telekinetic abilities to be able to lift himself into the air. By the time a psyker learns this power, he is able to maintain his delicate concentration to block outside distractions and keep his focus on the task at hand. By making a Focus Power Test, the psyker is able to levitate himself up to a height equal to his Psy Rating. This power is not flight, but merely a vertical movement. The psyker can also use this power to lift objects or others into the
 
 <!-- page 197 -->
 
@@ -8108,11 +8194,19 @@ Table 6—3: New Psychic Powers
 
 #### Psycho-Kinetic Mist
 
-Value: 200xp Prerequisites: None Focus Power Test: Willpower Focus Power Time: Half Action Range: 1m x Psy Rating Radius Sustained: No By calling on the powers of the warp, the psyker is able to conjure up a psycho-kinetic material that can be shaped by the psyker’s mind. With this power, the material manifests as a hazy, gauzy, white vapour that obscures vision of all within its area. All attempts made to attack those within the area of effect suffer a –10 penalty to Weapon Skill Tests and a –20 penalty to Ballistic Skill Tests. Those who are within the area of effect are also affected by these penalties as well. The mist follows the psyker wherever he goes, but only lasts a number of rounds equal to the degrees of success achieved on the Focus Power Test. Once the power expires, the mist evaporates.
+Value: 200xp
+
+Prerequisites: None
+
+Focus Power Test: Willpower Focus Power Time: Half Action Range: 1m x Psy Rating Radius Sustained: No By calling on the powers of the warp, the psyker is able to conjure up a psycho-kinetic material that can be shaped by the psyker’s mind. With this power, the material manifests as a hazy, gauzy, white vapour that obscures vision of all within its area. All attempts made to attack those within the area of effect suffer a –10 penalty to Weapon Skill Tests and a –20 penalty to Ballistic Skill Tests. Those who are within the area of effect are also affected by these penalties as well. The mist follows the psyker wherever he goes, but only lasts a number of rounds equal to the degrees of success achieved on the Focus Power Test. Once the power expires, the mist evaporates.
 
 #### Psycho-Kinetic Shield
 
-Value: 300xp Prerequisites: Psycho-Kinetic Mist, Precision Telekinesis Focus Power Test: Willpower Focus Power Time: Full Action Range: Personal/ 2m Sustained: Yes The psyker is able to mentally shape a psycho-kinetic mist into a barrier capable of withstanding physical attacks. The barrier only protects a 90 degree arc around a character (the psyker may move the barrier as a Half Action), but must be positioned in a way to protect the Psyker or a nearby ally within 2m. The psyker makes a Focus Power Test to call this shield into being. The shield provides a number of AP equal to the psyker’s Psy Rating. The barrier is not only effective against physical and ranged attacks, but also against psychic and daemonic attacks. It takes a Half Action to move the shield from either the psyker to an ally, or vice versa. Once the power expires, the shield evaporates completely.
+Value: 300xp
+
+Prerequisites: Psycho-Kinetic Mist, Precision Telekinesis Focus Power Test: Willpower
+
+Focus Power Time: Full Action Range: Personal/ 2m Sustained: Yes The psyker is able to mentally shape a psycho-kinetic mist into a barrier capable of withstanding physical attacks. The barrier only protects a 90 degree arc around a character (the psyker may move the barrier as a Half Action), but must be positioned in a way to protect the Psyker or a nearby ally within 2m. The psyker makes a Focus Power Test to call this shield into being. The shield provides a number of AP equal to the psyker’s Psy Rating. The barrier is not only effective against physical and ranged attacks, but also against psychic and daemonic attacks. It takes a Half Action to move the shield from either the psyker to an ally, or vice versa. Once the power expires, the shield evaporates completely.
 
 Name Focus Time Sustain Xp Value Focus Power Test Prerequisite Telepathy Beacon Full Action Yes 200 Willpower None Chaos Mind Half Action No 300 Opposed Willpower Terrify Mental Alacrity Half Action Yes 200 Willpower Inspire Mind Ward Half Action Yes 100 Willpower None Divination Auto-Séance Two Full Actions Yes 200 Psyniscience Psychometry Detect Taint Half Action No 100 Psyniscience None The Action Again Free Action No 300 Psyniscience Divining the Future Telekinetics Death Grip Half Action No 200 Opposed Willpower Telekinetic Crush Levitation Half Action Yes 400 Opposed Willpower Precision Telekinesis Psycho-kinetic Mist Half Action No 200 Willpower None Psycho-kinetic Shield Full Action Yes 300 Willpower Psycho-kinetic Mist, Precision Telekinesis
 
@@ -8224,17 +8318,29 @@ Masters of Theosophamy are relatively common in the Koronus Expanse. The Astropa
 
 #### Banishment
 
-Value: 500xp Prerequisites: Seal the Breach Focus Power Test: Opposed Willpower Focus Power Time: Full Action Range: 5m x Psy Rating Sustained: No By tapping into the ability to sense tenuous connections between the warp and warp–entities, the psyker is able to attack the ties and create a discordant resonance within them. Banishment disrupts the connection between daemons and the warp, and thus only affects target with the Daemonic Trait (or creatures determined to be warp-entities by the GM). To use the power, the psyker makes an Opposed Willpower Test against the target. For every Degree of Success on the Focus Power Test, the target takes 1d10 points of damage, ignoring armour and Toughness. Should the psyker win the Test by 5 or more Degrees of Success, the entity is flung screaming back into the warp, and is utterly destroyed!
+Value: 500xp
+
+Prerequisites: Seal the Breach
+
+Focus Power Test: Opposed Willpower Focus Power Time: Full Action Range: 5m x Psy Rating Sustained: No By tapping into the ability to sense tenuous connections between the warp and warp–entities, the psyker is able to attack the ties and create a discordant resonance within them. Banishment disrupts the connection between daemons and the warp, and thus only affects target with the Daemonic Trait (or creatures determined to be warp-entities by the GM). To use the power, the psyker makes an Opposed Willpower Test against the target. For every Degree of Success on the Focus Power Test, the target takes 1d10 points of damage, ignoring armour and Toughness. Should the psyker win the Test by 5 or more Degrees of Success, the entity is flung screaming back into the warp, and is utterly destroyed!
 
 #### Rebuke the Mutant
 
-Value: 200xp Prerequisites: None Focus Power Test: Psyniscience Focus Power Time: Half Action Range: 10m x Psy Rating (max. 50m) Sustained: Yes The foul mutant cannot bear to stand against he who has stood before the God–Emperor. Those who dare gaze upon him have their own imperfections reflected back upon them; only the most corrupt and stalwart can stand against this. When using this technique, the psyker opens himself up to the currents of the warp and acts as a mirror, revealing to the viewer what he truly is. This technique only affects individuals with mutations (including minor ones) and Navigators—who are themselves mutants. It does not affect abhumans and aliens. A successful Focus Power Test grants the psyker the Fear (1) Trait against those affected by the technique. Each turn they begin within 10 metres of the psyker, they must make a Hard (–20) Willpower Test or take 1d10 R damage as their tainted body rebels. This damage is not reduced by armour or Toughness.
+Value: 200xp
+
+Prerequisites: None
+
+Focus Power Test: Psyniscience Focus Power Time: Half Action Range: 10m x Psy Rating (max. 50m) Sustained: Yes The foul mutant cannot bear to stand against he who has stood before the God–Emperor. Those who dare gaze upon him have their own imperfections reflected back upon them; only the most corrupt and stalwart can stand against this. When using this technique, the psyker opens himself up to the currents of the warp and acts as a mirror, revealing to the viewer what he truly is. This technique only affects individuals with mutations (including minor ones) and Navigators—who are themselves mutants. It does not affect abhumans and aliens. A successful Focus Power Test grants the psyker the Fear (1) Trait against those affected by the technique. Each turn they begin within 10 metres of the psyker, they must make a Hard (–20) Willpower Test or take 1d10 R damage as their tainted body rebels. This damage is not reduced by armour or Toughness.
 
 Table 6—3: New Psychic Powers
 
 #### Sanctuary
 
-Value: 300xp Prerequisites: Soul of Adamantium Focus Power Test: Psyniscience Focus Power Time: Half/Full Action Range: self/special Sustained: Yes By tapping into the various breaches and cracks that exist in the real world, the psyker is able to wrap himself within tendrils of warp energy and use them to gird himself against harm. By succeeding on a Focus Power Test and taking a Half Action anyone wishing to target the psyker with a ranged attack or approach within three metres of the psyker must pass a Challenging (+0) Willpower Test or forgo their turn as the energies of the warp hold them at bay. In addition, while this technique is active, any attacks against the psyker with the Warp Weapon Trait that hit the psyker do not ignore armour, and deal only half damage. Should the psyker make any type of ranged attacks while this technique is active, it ends immediately.
+Value: 300xp
+
+Prerequisites: Soul of Adamantium
+
+Focus Power Test: Psyniscience Focus Power Time: Half/Full Action Range: self/special Sustained: Yes By tapping into the various breaches and cracks that exist in the real world, the psyker is able to wrap himself within tendrils of warp energy and use them to gird himself against harm. By succeeding on a Focus Power Test and taking a Half Action anyone wishing to target the psyker with a ranged attack or approach within three metres of the psyker must pass a Challenging (+0) Willpower Test or forgo their turn as the energies of the warp hold them at bay. In addition, while this technique is active, any attacks against the psyker with the Warp Weapon Trait that hit the psyker do not ignore armour, and deal only half damage. Should the psyker make any type of ranged attacks while this technique is active, it ends immediately.
 
 Name Focus Time Sustain Xp Value Focus Power Test Prerequisite Theosophamy Banishment Full Action No 500 Opposed Willpower Seal the Breach Rebuke the Mutant Half Action Yes 200 Psyniscience None Sanctuary Half/Full Action Yes 300 Psyniscience Soul of Adamantium Seal the Breach Half Action Yes 300 Opposed Willpower None Soul of Adamantium Half Action Yes 200 Willpower None Warp Weapon Full Action Yes 300 Willpower Soul of Adamantium, Sanctuary
 
@@ -8244,15 +8350,27 @@ By spending a Full Action instead of a Half Action, the psyker can extend this p
 
 #### Seal the Breach
 
-Value: 300xp Prerequisites: None Focus Power Test: Opposed Willpower Focus Power Time: Half Action Range: 5m x Psy Rating radius Sustained: No Seal the Breach allows the psyker to sever the connection between the mortal universe and the warp. Creatures with the Daemonic Trait that draw upon this energy will have their power leeched away as they attempt to exist within real space; they will perish if they fail to re-establish a connection with their realm (or be forced to flee back to it). In addition, this technique will also affect other psykers and those who draw upon the warp (such as sorcerers). The psyker makes a single Opposed Willpower Test against all daemonic creatures within a number of metres equal to the range of this technique. Should the psyker achieve more successes, the daemonic take damage equal to the psyker’s Psy Rating for every degree of success on this Test. This damage cannot be reduced by armour. Psykers, and warp-sorcerers, suffer a -10 penalty on their Tests to manifest psychic powers and techniques for every Degree of Success instead of damage.
+Value: 300xp
+
+Prerequisites: None
+
+Focus Power Test: Opposed Willpower Focus Power Time: Half Action Range: 5m x Psy Rating radius Sustained: No Seal the Breach allows the psyker to sever the connection between the mortal universe and the warp. Creatures with the Daemonic Trait that draw upon this energy will have their power leeched away as they attempt to exist within real space; they will perish if they fail to re-establish a connection with their realm (or be forced to flee back to it). In addition, this technique will also affect other psykers and those who draw upon the warp (such as sorcerers). The psyker makes a single Opposed Willpower Test against all daemonic creatures within a number of metres equal to the range of this technique. Should the psyker achieve more successes, the daemonic take damage equal to the psyker’s Psy Rating for every degree of success on this Test. This damage cannot be reduced by armour. Psykers, and warp-sorcerers, suffer a -10 penalty on their Tests to manifest psychic powers and techniques for every Degree of Success instead of damage.
 
 #### Soul of Adamantium
 
-Value: 200xp Prerequisites: None Focus Power Test: Willpower Focus Power Time: Half Action Range: Self Sustained: Yes The psyker’s mind is a powerful weapon, and the psyker with faith in the God-Emperor is doubly so. With this technique, the psyker’s mind clings to the bond between himself and the Holy God-Emperor of Mankind, believing with absolute faith and certainty that nothing in this world can harm him. While this power is active, the psyker is immune to any effects that penalise his Willpower, he cannot gain Corruption Points, and any attacks against him that possess the Warp Weapon Trait treats the psyker as if he possessed the Holy Trait.
+Value: 200xp
+
+Prerequisites: None
+
+Focus Power Test: Willpower Focus Power Time: Half Action Range: Self Sustained: Yes The psyker’s mind is a powerful weapon, and the psyker with faith in the God-Emperor is doubly so. With this technique, the psyker’s mind clings to the bond between himself and the Holy God-Emperor of Mankind, believing with absolute faith and certainty that nothing in this world can harm him. While this power is active, the psyker is immune to any effects that penalise his Willpower, he cannot gain Corruption Points, and any attacks against him that possess the Warp Weapon Trait treats the psyker as if he possessed the Holy Trait.
 
 #### Warp Weapon
 
-Value: 300xp Prerequisites: Soul of Adamantium, Sanctuary Focus Power Test: Willpower Focus Power Time: Full Action Range: Special Sustained: Yes Psykers who possess undying faith in the God-Emperor are able to perform amazing feats that can only be done by creatures and beings not from this realm. By tapping into the streams of warp energy that pass through the mortal realm, and through their faith, the psyker is able to temporarily wrap
+Value: 300xp
+
+Prerequisites: Soul of Adamantium, Sanctuary
+
+Focus Power Test: Willpower Focus Power Time: Full Action Range: Special Sustained: Yes Psykers who possess undying faith in the God-Emperor are able to perform amazing feats that can only be done by creatures and beings not from this realm. By tapping into the streams of warp energy that pass through the mortal realm, and through their faith, the psyker is able to temporarily wrap
 
 a single melee weapon with this energy. This energy only lasts for a short amount of time, but during that time, the weapon becomes insubstantial and passes through the toughest armour. The technique only affects melee weapons, and only those being held by the psyker (once he relinquishes it from his grip, it loses this power) with the Warp Weapon Trait (see ROGUE TRADER Core Rulebook, page 368 for details).
 

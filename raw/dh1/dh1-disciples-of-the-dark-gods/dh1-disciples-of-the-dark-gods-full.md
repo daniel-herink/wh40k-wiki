@@ -603,15 +603,23 @@ The following section details a number of psyker Talents and powers that manifes
 
 #### Psychic Spite
 
-Prerequisite: Psy Rating 4, Corpus Conversion. Few emotions echo louder in the warp than unrestrained malice and hatred, particularly when driven by the madness and bitterness that consumes many rogue psykers and witches. Some powerful psykers learn the art of channelling their own pain and spite into their powers, rending and blasting their enemies with the force of their hatred. When manifesting a Psychic Power that causes direct injury (i.e., has a Damage listing) in conjunction with the use of the Corpus Conversion talent, the attack’s Damage roll gains the Tearing Quality.
+Prerequisite: Psy Rating 4, Corpus Conversion.
+
+Few emotions echo louder in the warp than unrestrained malice and hatred, particularly when driven by the madness and bitterness that consumes many rogue psykers and witches. Some powerful psykers learn the art of channelling their own pain and spite into their powers, rending and blasting their enemies with the force of their hatred. When manifesting a Psychic Power that causes direct injury (i.e., has a Damage listing) in conjunction with the use of the Corpus Conversion talent, the attack’s Damage roll gains the Tearing Quality.
 
 #### Psychic Supremacy
 
-Talent Groups: Biomancy, Divination, Pyromancy, Telekinetics, Telepathy. Prerequisite: Psi Rating 5, Discipline Focus Talent for the chosen Talent Group. The levels of godlike power attained by the greatest psykers are enough to set themselves apart from their inferiors. This preeminence is not simply in terms of the raw force they wield, but the ease and subtlety that they are able to apply when they focus their minds to manifest their abilities not as a sledgehammer, but as a scalpel. When using half or less of their maximum possible Power Dice when manifesting a power from their chosen Discipline, the psyker ignores the first “9” rolled when determining if Psychic Phenomena are generated (although the number still counts towards beating the power’s Threshold, etc.). A second or subsequent “9” result in the same Power Roll generates phenomena as normal. Additionally, detecting or tracing a Psychic Power used in this way suffers a –10 Penalty.
+Talent Groups: Biomancy, Divination, Pyromancy, Telekinetics, Telepathy.
+
+Prerequisite: Psi Rating 5, Discipline Focus Talent for the chosen Talent Group.
+
+The levels of godlike power attained by the greatest psykers are enough to set themselves apart from their inferiors. This preeminence is not simply in terms of the raw force they wield, but the ease and subtlety that they are able to apply when they focus their minds to manifest their abilities not as a sledgehammer, but as a scalpel. When using half or less of their maximum possible Power Dice when manifesting a power from their chosen Discipline, the psyker ignores the first “9” rolled when determining if Psychic Phenomena are generated (although the number still counts towards beating the power’s Threshold, etc.). A second or subsequent “9” result in the same Power Roll generates phenomena as normal. Additionally, detecting or tracing a Psychic Power used in this way suffers a –10 Penalty.
 
 #### Psychic Vampire
 
-Prerequisite: Psy Rating 4, 30+ Corruption Points (if a Player Character), one or more Psychic Powers that can be used to directly kill with psychic energy (Bio-Lightning, Blood Boil, Psychic Blade, Soul Killer, etc.). Some of the most black-hearted witches and rogues develop a taste for killing with their powers that goes beyond mere sadism or megalomania, becoming a terrible addiction. In time and if they have the power, some eventually learn to feed upon the release of psychic potential that occurs when a sentient creature’s life is extinguished, stealing the merest fraction of their victim’s life energy to feed their own. Every time the psyker kills an intelligent, self-willed creature not of the Warp (this power does not work on daemons, servitors, animals, and machines, for example) directly with psychic energy, he may immediately heal 1d5–1 lost Wounds by passing a Challenging (+0) Willpower Test. He cannot gain “extra” Wounds. The use of this Talent is a Free Action. For Player Characters, each use of this Talent inflicts 1d5–2 Corruption Points and is Addictive (see Mental Disorders on page 234 of Dark Heresy).
+Prerequisite: Psy Rating 4, 30+ Corruption Points (if a Player Character), one or more Psychic Powers that can be used to directly kill with psychic energy (Bio-Lightning, Blood Boil, Psychic Blade, Soul Killer, etc.).
+
+Some of the most black-hearted witches and rogues develop a taste for killing with their powers that goes beyond mere sadism or megalomania, becoming a terrible addiction. In time and if they have the power, some eventually learn to feed upon the release of psychic potential that occurs when a sentient creature’s life is extinguished, stealing the merest fraction of their victim’s life energy to feed their own. Every time the psyker kills an intelligent, self-willed creature not of the Warp (this power does not work on daemons, servitors, animals, and machines, for example) directly with psychic energy, he may immediately heal 1d5–1 lost Wounds by passing a Challenging (+0) Willpower Test. He cannot gain “extra” Wounds. The use of this Talent is a Free Action. For Player Characters, each use of this Talent inflicts 1d5–2 Corruption Points and is Addictive (see Mental Disorders on page 234 of Dark Heresy).
 
 <!-- page 28 -->
 
@@ -657,7 +665,11 @@ Untouchables are extraordinarily rare individuals who cast no shadow in the warp
 
 #### Untouchable (Elite Advance)
 
-With the GM’s permission, players may elect to create an Untouchable Acolyte. Such individuals are very rare, even in the ranks of the Inquisition, but their singular gift can make them invaluable tools in the God-Emperor’s service. The Untouchable trait may be bought only during Character Creation (such individuals are born, not made) as a special Elite Advance. Cost: 400 xp Prerequisites: Available to any non-psyker character, may only be taken during Character Creation. Effects: The character gains the Untouchable trait as shown previously. Additionally, their Fellowship Characteristic is halved and they suffer an additional –10 penalty to Fellowship Tests involving any character who has a Psy Rating. The character may never gain Psychic Powers, Pure Faith, Sorcery, or related Talents.
+With the GM’s permission, players may elect to create an Untouchable Acolyte. Such individuals are very rare, even in the ranks of the Inquisition, but their singular gift can make them invaluable tools in the God-Emperor’s service. The Untouchable trait may be bought only during Character Creation (such individuals are born, not made) as a special Elite Advance. Cost: 400 xp
+
+Prerequisites: Available to any non-psyker character, may only be taken during Character Creation.
+
+Effects: The character gains the Untouchable trait as shown previously. Additionally, their Fellowship Characteristic is halved and they suffer an additional –10 penalty to Fellowship Tests involving any character who has a Psy Rating. The character may never gain Psychic Powers, Pure Faith, Sorcery, or related Talents.
 
 <!-- page 30 -->
 
@@ -2494,7 +2506,11 @@ Although for the most part NPC driven rituals need little hard definition other 
 
 #### Chaos Ritual Template
 
-A ritual can be defined by the following criteria. Description: This section details what the ritual is for, why it is carried out, its origin, and any other pertinent facts. Requirements: What is needed to perform the ritual—specific components, time, place, etc., as well as any Skill Tests or level of Corruption needed to make it work correctly. How well or poorly these Tests are made and the wider makeup of the ritual may affect the quality of the results achieved. Many factors both esoteric and mundane may affect a ritual’s chance of success. Particular examples for daemonic rituals can be found on Table 4-2: Summoning Ritual Modifiers. Effect: The successful effect of the ritual. Duration: How long the ritual’s effects last. Cost: The cost in physical and spiritual terms to those that carry out the ritual, including any Insanity and Corruption accrued. The Price of Failure: All attempts to control the warp have an unpleasant cost should they fail. These are listed here, usually represented by Psychic Phenomena, immediate Perils of the Warp, or in the specific case of summoning or warp-rift opening rituals, an effect called Contempt of the Warp as detailed in Table 4-1: The Contempt of the Warp.
+A ritual can be defined by the following criteria. Description: This section details what the ritual is for, why it is carried out, its origin, and any other pertinent facts.
+
+Requirements: What is needed to perform the ritual—specific components, time, place, etc., as well as any Skill Tests or level of Corruption needed to make it work correctly. How well or poorly these Tests are made and the wider makeup of the ritual may affect the quality of the results achieved. Many factors both esoteric and mundane may affect a ritual’s chance of success. Particular examples for daemonic rituals can be found on Table 4-2: Summoning Ritual Modifiers.
+
+Effect: The successful effect of the ritual. Duration: How long the ritual’s effects last. Cost: The cost in physical and spiritual terms to those that carry out the ritual, including any Insanity and Corruption accrued. The Price of Failure: All attempts to control the warp have an unpleasant cost should they fail. These are listed here, usually represented by Psychic Phenomena, immediate Perils of the Warp, or in the specific case of summoning or warp-rift opening rituals, an effect called Contempt of the Warp as detailed in Table 4-1: The Contempt of the Warp.
 
 Table 4-1: The Contempt of the Warp
 
@@ -2528,7 +2544,11 @@ Commanding a daemon is no minor thing, as even the lesser entities that may answ
 
 #### Example Chaos Ritual: Summon Incarnate Daemon (Bloodletter)
 
-This ritual is used by malefic cultists intent on murder to summon a Bloodletter, one of the daemon servants of Khorne, to do their bidding and slaughter their enemies. Other variations on this ritual may exist, but this is a common example. Requirements: The ritual must take place at a site of battle or murder and requires an inscribed summoning circle marked out with invocations and symbols sacred to the Blood God. Braziers of boiling blood and burning coals must be placed at the cardinal points of the circle, and an adult human who has killed another during his life or a predatory beast must be ritually killed and bled to summon the daemon, with the correct prayers to the Blood God intoned while this is performed. A Hard (–20) Forbidden Lore (Daemonology) Test is required to successfully conduct the ritual, modified by Table 4-2: Summoning Ritual Modifiers. If the daemon is successfully summoned, then a Daemonic Mastery Test must immediately be taken in order to control it. Effect: A Bloodletter is summoned (see page 351 of Dark Heresy). Duration: Once summoned, the Bloodletter remains in corporal form for 1d5+ (the number of successes in the Summoning Test) hours or until it is destroyed. This duration may be extended dramatically in areas where the barrier between the warp and reality is thin or the daemon kills a sufficienct number of living creatures to empower it further. Cost: The ritual, whether successful or not, incurs 1d5 Insanity Points and 1d5+2 Corruption Points upon those involved in the summoning. The Price of Failure: Failure results in a Test for the Contempt of the Warp (see Table 4-1: The Contempt of the Warp) modified by +10 for each degree of failure.
+This ritual is used by malefic cultists intent on murder to summon a Bloodletter, one of the daemon servants of Khorne, to do their bidding and slaughter their enemies. Other variations on this ritual may exist, but this is a common example.
+
+Requirements: The ritual must take place at a site of battle or murder and requires an inscribed summoning circle marked out with invocations and symbols sacred to the Blood God. Braziers of boiling blood and burning coals must be placed at the cardinal points of the circle, and an adult human who has killed another during his life or a predatory beast must be ritually killed and bled to summon the daemon, with the correct prayers to the Blood God intoned while this is performed. A Hard (–20) Forbidden Lore (Daemonology) Test is required to successfully conduct the ritual, modified by Table 4-2: Summoning Ritual Modifiers. If the daemon is successfully summoned, then a Daemonic Mastery Test must immediately be taken in order to control it.
+
+Effect: A Bloodletter is summoned (see page 351 of Dark Heresy). Duration: Once summoned, the Bloodletter remains in corporal form for 1d5+ (the number of successes in the Summoning Test) hours or until it is destroyed. This duration may be extended dramatically in areas where the barrier between the warp and reality is thin or the daemon kills a sufficienct number of living creatures to empower it further. Cost: The ritual, whether successful or not, incurs 1d5 Insanity Points and 1d5+2 Corruption Points upon those involved in the summoning. The Price of Failure: Failure results in a Test for the Contempt of the Warp (see Table 4-1: The Contempt of the Warp) modified by +10 for each degree of failure.
 
 Table 4-2: Summoning Ritual Modifiers
 
@@ -2572,23 +2592,33 @@ The practice of using the dark arts to channel the warp is even more difficult a
 
 #### Sorcerer (Talent)
 
-Prerequisites: Intelligence 35, Willpower 35, Forbidden Lore (Warp or Daemonology) +10 or Scholastic Lore (Occult) +10. You may utilise the powers of sorcery and channel the power of the warp through a combination of esoteric lore, skill, and focused will. You count as having an effective Psy Rating of 2 (roll 2d10, etc.) and may learn a number of Arcana powers equal to three times your Willpower bonus, with Major powers counting as two powers each, without the necessity of further Talents. When choosing Arcana powers, you are not bound by a particular type of power (such as the psyker Discipline framework), as sorcery is a fragmented and contradictory business. Characters, however, can only fill these power slots by seeking and mastering the rituals independently (either by dangerous experimentation, ancient lore, or dark bargains) and cannot be develop them naturally. If a Character who already has a Psy Rating gains this Talent, it works differently (see page 119).
+Prerequisites: Intelligence 35, Willpower 35, Forbidden Lore (Warp or Daemonology) +10 or Scholastic Lore (Occult) +10.
+
+You may utilise the powers of sorcery and channel the power of the warp through a combination of esoteric lore, skill, and focused will. You count as having an effective Psy Rating of 2 (roll 2d10, etc.) and may learn a number of Arcana powers equal to three times your Willpower bonus, with Major powers counting as two powers each, without the necessity of further Talents. When choosing Arcana powers, you are not bound by a particular type of power (such as the psyker Discipline framework), as sorcery is a fragmented and contradictory business. Characters, however, can only fill these power slots by seeking and mastering the rituals independently (either by dangerous experimentation, ancient lore, or dark bargains) and cannot be develop them naturally. If a Character who already has a Psy Rating gains this Talent, it works differently (see page 119).
 
 #### Master Sorcerer (Talent)
 
-Prerequisites: Intelligence 40, Willpower 50, Sorcerer. Your mastery of the dark arts is great, and you have learned to avoid the pitfalls that beset lesser practitioners of the craft, channeling far more raw power than most. You count as having an effective Psy Rating of 4 (roll 4d10, etc.), a +10 bonus to Daemonic Mastery Tests, and are immune to the effects of Daemonic Presence. Master sorcerers are extraordinarily rare, rarer perhaps even than alpha-level psykers, and with good reason, as few possess the dedication and strength of mind to enact their will on the warp in this way. Most are destroyed before they attain such skill. If a character with a normal Psy Rating gains this Talent, it works differently (see page 119).
+Prerequisites: Intelligence 40, Willpower 50, Sorcerer.
+
+Your mastery of the dark arts is great, and you have learned to avoid the pitfalls that beset lesser practitioners of the craft, channeling far more raw power than most. You count as having an effective Psy Rating of 4 (roll 4d10, etc.), a +10 bonus to Daemonic Mastery Tests, and are immune to the effects of Daemonic Presence. Master sorcerers are extraordinarily rare, rarer perhaps even than alpha-level psykers, and with good reason, as few possess the dedication and strength of mind to enact their will on the warp in this way. Most are destroyed before they attain such skill. If a character with a normal Psy Rating gains this Talent, it works differently (see page 119).
 
 #### Minor Arcana (Talent)
 
-Prerequisites: Sorcerer. You have acquired an additional Minor Arcana power over the amount usually allowed. This must be learned or researched as normal.
+Prerequisites: Sorcerer.
+
+You have acquired an additional Minor Arcana power over the amount usually allowed. This must be learned or researched as normal.
 
 #### Major Arcana (Talent)
 
-Prerequisites: Willpower 45, Sorcerer. You have acquired an additional Major Arcana power over the amount usually allowed. This must be learned or researched as normal.
+Prerequisites: Willpower 45, Sorcerer.
+
+You have acquired an additional Major Arcana power over the amount usually allowed. This must be learned or researched as normal.
 
 #### Sublime Arts (Talent)
 
-Prerequisites: Perception 40, Intelligence 45, Sorcerer. You may utilise your sorcery without the usual needs for obvious vocalisations, gestures, and the like, simply enacting the patterns needed mentally by sheer dint of concentration and unyielding mental strength. However, the Threshold of Arcana powers used this way is increased by an additional +2.
+Prerequisites: Perception 40, Intelligence 45, Sorcerer.
+
+You may utilise your sorcery without the usual needs for obvious vocalisations, gestures, and the like, simply enacting the patterns needed mentally by sheer dint of concentration and unyielding mental strength. However, the Threshold of Arcana powers used this way is increased by an additional +2.
 
 You think you know the truth? You are wrong! Your false temple will burn, and your lies will crumble.
 
@@ -4059,7 +4089,9 @@ Profiles for the most wanted heretics in the Calixis Sector are not included in 
 
 Touched by The Fates (Talent)
 
-Prerequisites: Non Player Characters only, they must have free will, and may not be applied to Daemons and other non-living creatures. The NPC has a number of Fate Points equal to half his Willpower Bonus (rounding up). He may use these Fate Points in exactly the same way as Player Characters and may even “burn” a Fate Point to survive death and destruction (if possible), although this should always happen “off camera.” If in any given situation the NPC would be defeated and the scenario resolved in the Acolytes’ favour, the NPC will return another day (probably for revenge!). In addition, the rules for Righteous Fury also apply to this NPC.
+Prerequisites: Non Player Characters only, they must have free will, and may not be applied to Daemons and other non-living creatures.
+
+The NPC has a number of Fate Points equal to half his Willpower Bonus (rounding up). He may use these Fate Points in exactly the same way as Player Characters and may even “burn” a Fate Point to survive death and destruction (if possible), although this should always happen “off camera.” If in any given situation the NPC would be defeated and the scenario resolved in the Acolytes’ favour, the NPC will return another day (probably for revenge!). In addition, the rules for Righteous Fury also apply to this NPC.
 
 <!-- page 190 -->
 

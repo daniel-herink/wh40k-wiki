@@ -1,8 +1,8 @@
 {
  "slug": "rt-faithandcoin",
  "pages": 145,
- "chars": 640317,
- "avg_chars": 4415,
+ "chars": 640342,
+ "avg_chars": 4416,
  "empty_pages": [
   1,
   62,
@@ -18,6 +18,6 @@
  "tables_rendered": 24,
  "lig_joins": 5,
  "dup_ratio": 0.0577,
- "seconds": 29.6,
+ "seconds": 26.2,
  "error": null
 }

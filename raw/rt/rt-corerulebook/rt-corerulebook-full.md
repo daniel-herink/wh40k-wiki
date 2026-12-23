@@ -2137,19 +2137,27 @@ The Explorer can find a complete listing of the Talents available in Rogue Trade
 
 #### aIR of authoRItY
 
-Prerequisites: Fellowship 30 The Explorer was born to command, either motivating or terrifying those under his charge. On a successful Command Test, the Explorer may affect a number of targets equal to 1d10 plus his Fellowship Bonus. This talent has no effect on hostile targets, and only affects NPCs.
+Prerequisites: Fellowship 30
+
+The Explorer was born to command, either motivating or terrifying those under his charge. On a successful Command Test, the Explorer may affect a number of targets equal to 1d10 plus his Fellowship Bonus. This talent has no effect on hostile targets, and only affects NPCs.
 
 #### amBIdeXtRous
 
-Prerequisites: Agility 30 This Talent does not represent true ambidexterity so much as sufficient training with both hands to make the distinction moot. The Explorer can use either hand equally well for any task, and does not suffer the –20 penalty for actions using his off hand. Special: When combined with a Two-Weapon Wielder Talent, the penalty for making attacks with both weapons in the same Turn drops to –10.
+Prerequisites: Agility 30
+
+This Talent does not represent true ambidexterity so much as sufficient training with both hands to make the distinction moot. The Explorer can use either hand equally well for any task, and does not suffer the –20 penalty for actions using his off hand. Special: When combined with a Two-Weapon Wielder Talent, the penalty for making attacks with both weapons in the same Turn drops to –10.
 
 #### aRmouR of coNtemPt
 
-Prerequisites: Willpower 40 The Explorer’s hatred of all the impure armours his soul against malign influence. Whenever the Explorer gains Corruption Points, reduce the total by 1, to a minimum of 0. With a successful Willpower Test, taken as a Free Action, he may ignore the effects of accumulated Corruption Points for 1 Round.
+Prerequisites: Willpower 40
+
+The Explorer’s hatred of all the impure armours his soul against malign influence. Whenever the Explorer gains Corruption Points, reduce the total by 1, to a minimum of 0. With a successful Willpower Test, taken as a Free Action, he may ignore the effects of accumulated Corruption Points for 1 Round.
 
 #### assassIN stRIke
 
-Prerequisites: Agility 40, Acrobatics The Explorer’s natural agility and graceful martial forms turn him into a dervish of death on the battlefield. After making a melee attack, a successful Acrobatics Test allows him to move at half rate as a Free Action. The Explorer’s opponent does not receive a free attack resulting from this move. He may only take this additional move once per Round.
+Prerequisites: Agility 40, Acrobatics
+
+The Explorer’s natural agility and graceful martial forms turn him into a dervish of death on the battlefield. After making a melee attack, a successful Acrobatics Test allows him to move at half rate as a Free Action. The Explorer’s opponent does not receive a free attack resulting from this move. He may only take this additional move once per Round.
 
 #### autosaNguINe
 
@@ -2157,15 +2165,21 @@ The ancient and blessed technology of the Mechanicus or some corrupt xeno tech f
 
 #### BasIc WeaPoN tRaININg
 
-Talent Groups: Bolt, Las, Launcher, Primitive, SP, Universal The Explorer has received Basic Weapon Training in a group of weapons, and can use them without penalty. The Universal group includes the Bolt, Las, Launcher, Melta, Plasma, and SP groups. When a character attempts to use a weapon he does not have the correct Weapon Training Talent for, he suffers a –20 penalty to any relevant Weapon Skill or Ballistic Skill Test.
+Talent Groups: Bolt, Las, Launcher, Primitive, SP, Universal
+
+The Explorer has received Basic Weapon Training in a group of weapons, and can use them without penalty. The Universal group includes the Bolt, Las, Launcher, Melta, Plasma, and SP groups. When a character attempts to use a weapon he does not have the correct Weapon Training Talent for, he suffers a –20 penalty to any relevant Weapon Skill or Ballistic Skill Test.
 
 #### BastIoN of IRoN WIll
 
-Prerequisites: Psy Rating, Strong Minded, Will Power 40 The Explorer’s sheer willpower and psychic focus have become one and the same over years of practice and training, such that their combined use is second nature. He doubles his defensive Psy Rating on any Opposed Test involving the Psyniscience Skill or Psychic Techniques.
+Prerequisites: Psy Rating, Strong Minded, Will Power 40
+
+The Explorer’s sheer willpower and psychic focus have become one and the same over years of practice and training, such that their combined use is second nature. He doubles his defensive Psy Rating on any Opposed Test involving the Psyniscience Skill or Psychic Techniques.
 
 #### Battle Rage
 
-Prerequisites: Frenzy Talent Long experience and indomitable will have allowed the Explorer to master the beast within, directing its rage while keeping a level head. He can Parry while Frenzied.
+Prerequisites: Frenzy Talent
+
+Long experience and indomitable will have allowed the Explorer to master the beast within, directing its rage while keeping a level head. He can Parry while Frenzied.
 
 #### BeRseRk chaRge
 
@@ -2177,17 +2191,23 @@ The Explorer has optimised his use of Techna-Lingua for controlling servitors. H
 
 #### BlademasteR
 
-Prerequisites: Weapon Skill 30, Melee Weapon Training The Explorer’s mastery of bladed weapons and their martial disciplines has no peer. When attacking with any bladed weapon, including chain weapons, power axes, and power swords, he may re-roll one missed attack per Round.
+Prerequisites: Weapon Skill 30, Melee Weapon Training
+
+The Explorer’s mastery of bladed weapons and their martial disciplines has no peer. When attacking with any bladed weapon, including chain weapons, power axes, and power swords, he may re-roll one missed attack per Round.
 
 <!-- page 96 -->
 
 #### Blessed RadIaNce
 
-Prerequisites: Purge the Unclean, Divine Ministration, the Emperor Protects, or Wrath of the Righteous The Explorer’s holiness shines out, allowing all to see the truth of their own souls. Where he treads, those who follow need have no fear of the darkness, nor suffer the predations of the blasphemous. When spending a Fate Point to activate the Pure Faith Talent, the Explorer extends the immunity to daemonic presence to a number of targets equal to twice his Willpower Bonus. As a free action, he may bestow a single Fate Point to an ally. If the Fate Point is unspent, it returns at the end of the encounter. Upon burning a Fate Point, the Explorer and a number of allies equal to twice his Willpower Bonus become immune to the effects of daemonic presence, Fear Tests, and Corruption Points. In addition, all affected targets gain a +10 bonus on Tests made to resist psychic attack or any other form of psychic manipulation. In addition, affected targets take only half Damage from psychic and warp sources. These benefits last for the duration of the encounter.
+Prerequisites: Purge the Unclean, Divine Ministration, the Emperor Protects, or Wrath of the Righteous
+
+The Explorer’s holiness shines out, allowing all to see the truth of their own souls. Where he treads, those who follow need have no fear of the darkness, nor suffer the predations of the blasphemous. When spending a Fate Point to activate the Pure Faith Talent, the Explorer extends the immunity to daemonic presence to a number of targets equal to twice his Willpower Bonus. As a free action, he may bestow a single Fate Point to an ally. If the Fate Point is unspent, it returns at the end of the encounter. Upon burning a Fate Point, the Explorer and a number of allies equal to twice his Willpower Bonus become immune to the effects of daemonic presence, Fear Tests, and Corruption Points. In addition, all affected targets gain a +10 bonus on Tests made to resist psychic attack or any other form of psychic manipulation. In addition, affected targets take only half Damage from psychic and warp sources. These benefits last for the duration of the encounter.
 
 #### BlINd fIghtINg
 
-Prerequisites: Perception 30 Years of practice and development of the Explorer’s other senses allows him to fight in close combat without the benefit of sight. This Talent reduces all penalties for obscured vision by half, permitting the character to fight in fog, smoke, or darkness.
+Prerequisites: Perception 30
+
+Years of practice and development of the Explorer’s other senses allows him to fight in close combat without the benefit of sight. This Talent reduces all penalties for obscured vision by half, permitting the character to fight in fog, smoke, or darkness.
 
 #### BloodtRackeR
 
@@ -2195,11 +2215,15 @@ The Explorer is an experienced and cunning bounty hunter who commands the highes
 
 #### BulgINg BIcePs
 
-Prerequisites: Strength 45 Whereas a weaker man would be sent flying when using powerful weapons, the Explorer’s strong physique allows him to remain standing. He can fire heavy weapons using Semi- Auto Burst or Full Auto Burst without bracing, and he does not suffer the -30 penalty for failing to brace.
+Prerequisites: Strength 45
+
+Whereas a weaker man would be sent flying when using powerful weapons, the Explorer’s strong physique allows him to remain standing. He can fire heavy weapons using Semi- Auto Burst or Full Auto Burst without bracing, and he does not suffer the -30 penalty for failing to brace.
 
 #### catfall
 
-Prerequisites: Agility 30 Gymnastic ability and natural balance enables the Explorer to fall far greater distances without harm than the common man. Whenever he falls, he may take an Agility Test as a Free Action. Success, and each additional Degree of Success, reduces the distance fallen by a number of metres equal to the character’s Agility Bonus for the purposes of determining the Damage from the fall.
+Prerequisites: Agility 30
+
+Gymnastic ability and natural balance enables the Explorer to fall far greater distances without harm than the common man. Whenever he falls, he may take an Agility Test as a Free Action. Success, and each additional Degree of Success, reduces the distance fallen by a number of metres equal to the character’s Agility Bonus for the purposes of determining the Damage from the fall.
 
 #### chem geld
 
@@ -2207,21 +2231,29 @@ Either chemical and surgical treatments or sheer will has rendered the Explorer 
 
 #### cleaNse aNd PuRIfY
 
-Prerequisites: Flame Weapons Training (Universal) Talent The Explorer can control the flow of molten promethium like no other, manipulating flame like an old accomplice. The targets of his flamer attacks take a –20 penalty their Agility Tests to escape its effects.
+Prerequisites: Flame Weapons Training (Universal) Talent
+
+The Explorer can control the flow of molten promethium like no other, manipulating flame like an old accomplice. The targets of his flamer attacks take a –20 penalty their Agility Tests to escape its effects.
 
 #### comBat foRmatIoN
 
-Prerequisites: Intelligence 40 The Explorer has directed his comrades to be prepared for danger, planning out their actions for many contingencies if attacked. Before rolling initiative, all other members of the group may choose to use the character’s Intelligence Bonus for all initiative rolls rather than individual Agility Bonuses.
+Prerequisites: Intelligence 40
+
+The Explorer has directed his comrades to be prepared for danger, planning out their actions for many contingencies if attacked. Before rolling initiative, all other members of the group may choose to use the character’s Intelligence Bonus for all initiative rolls rather than individual Agility Bonuses.
 
 <!-- page 97 -->
 
 #### comBat masteR
 
-Prerequisites: Weapon Skill 30 The Explorer’s weapon seems to be everywhere at once, keeping many more opponents at bay in close combat than even skilled fighters. Opponents gain no bonuses for outnumbering the character in hand-to-hand combat.
+Prerequisites: Weapon Skill 30
+
+The Explorer’s weapon seems to be everywhere at once, keeping many more opponents at bay in close combat than even skilled fighters. Opponents gain no bonuses for outnumbering the character in hand-to-hand combat.
 
 #### comBat seNse
 
-Prerequisites: Perception 40 The Explorer has the ability to consciously recognise the proddings of his subconscious as it reacts to his preternaturally sharp senses, giving the character an edge that mere speed cannot match. He can use his Perception Bonus in place of his Agility Bonus when rolling Initiative.
+Prerequisites: Perception 40
+
+The Explorer has the ability to consciously recognise the proddings of his subconscious as it reacts to his preternaturally sharp senses, giving the character an edge that mere speed cannot match. He can use his Perception Bonus in place of his Agility Bonus when rolling Initiative.
 
 #### coNcealed caVItY
 
@@ -2229,19 +2261,27 @@ The character’s flesh or augmetics conceals a small compartment. This might be
 
 #### couNteR attack
 
-Prerequisites: Weapon Skill 40 The Explorer’s lightning ripostes are things of beauty—if they were slow enough to be seen. After successfully Parrying an opponent’s attack, he may immediately make an attack against that opponent using the Parry weapon as a Free Action. This attack suffers a –20 penalty.
+Prerequisites: Weapon Skill 40
+
+The Explorer’s lightning ripostes are things of beauty—if they were slow enough to be seen. After successfully Parrying an opponent’s attack, he may immediately make an attack against that opponent using the Parry weapon as a Free Action. This attack suffers a –20 penalty.
 
 #### cRack shot
 
-Prerequisites: Ballistic Skill 40 The Explorer can place his shots where they will inflict more harm: at creases, gaps, or joints in armour. When his ranged attack causes Critical Damage, add +2 to the Damage.
+Prerequisites: Ballistic Skill 40
+
+The Explorer can place his shots where they will inflict more harm: at creases, gaps, or joints in armour. When his ranged attack causes Critical Damage, add +2 to the Damage.
 
 #### cRIPPlINg stRIke
 
-Prerequisites: Weapon Skill 50 The Explorer can land blows precisely where they will inflict the most harm, cutting into seams or hammering at weak points. When the character’s melee attack causes Critical Damage, add +4 Damage.
+Prerequisites: Weapon Skill 50
+
+The Explorer can land blows precisely where they will inflict the most harm, cutting into seams or hammering at weak points. When the character’s melee attack causes Critical Damage, add +4 Damage.
 
 #### cRushINg BloW
 
-Prerequisites: Strength 40 The Explorer has the ability to focus his entire body into close combat attacks., adding +2 to damage inflicted in melee.
+Prerequisites: Strength 40
+
+The Explorer has the ability to focus his entire body into close combat attacks., adding +2 to damage inflicted in melee.
 
 #### daRk soul
 
@@ -2249,19 +2289,27 @@ Prolonged exposure to darkness has acted as an inoculation against all that is f
 
 #### deadeYe shot
 
-Prerequisites: Ballistic Skill 30 The Explorer’s rock-steady hand and hawk-like eyesight make him a dreaded marksman. No target, however precise, can escape his crosshairs. When making a called shot, the character takes a –10 penalty instead of –20.
+Prerequisites: Ballistic Skill 30
+
+The Explorer’s rock-steady hand and hawk-like eyesight make him a dreaded marksman. No target, however precise, can escape his crosshairs. When making a called shot, the character takes a –10 penalty instead of –20.
 
 #### decadeNce
 
-Prerequisites: Toughness 30 Through conditioning or long years of abuse, the Explorer has built up a tolerance to many inebriants, drugs, and chemicals. When drinking alcohol or similar beverages, he does not pass out until he has failed a number of Toughness Tests equal to twice his Toughness Bonus. The character also gains a +10 bonus to resist the effects of addiction.
+Prerequisites: Toughness 30
+
+Through conditioning or long years of abuse, the Explorer has built up a tolerance to many inebriants, drugs, and chemicals. When drinking alcohol or similar beverages, he does not pass out until he has failed a number of Toughness Tests equal to twice his Toughness Bonus. The character also gains a +10 bonus to resist the effects of addiction.
 
 #### dIe haRd
 
-Prerequisites: Willpower 40 Through either willpower or sheer stubbornness, the Explorer refuses to cross into shadow. When he suffers from blood loss, the character may roll twice to avoid death.
+Prerequisites: Willpower 40
+
+Through either willpower or sheer stubbornness, the Explorer refuses to cross into shadow. When he suffers from blood loss, the character may roll twice to avoid death.
 
 #### dIsaRm
 
-Prerequisites: Agility 30 The Explorer can wrest weapons from an opponent’s hands through practiced technique or brute force. If in close combat, he may use a Full Action to disarm his foe by making an Opposed Weapon Skill Test. If he wins the Test, the opponent drops his weapon at his feet. If the character scores three or more Degrees of Success, he takes his opponent’s weapon.
+Prerequisites: Agility 30
+
+The Explorer can wrest weapons from an opponent’s hands through practiced technique or brute force. If in close combat, he may use a Full Action to disarm his foe by making an Opposed Weapon Skill Test. If he wins the Test, the opponent drops his weapon at his feet. If the character scores three or more Degrees of Success, he takes his opponent’s weapon.
 
 #### dIstuRBINg VoIce
 
@@ -2269,7 +2317,9 @@ The Explorer’s voice has particularly baleful or menacing qualities, causing o
 
 #### dIVINe mINIstRatIoN
 
-Prerequisites: Pure Faith The Explorer is a vessel for the Emperor’s mercy and beneficence, his faith in his divinity can heal where no mere skill can. When testing Medicae, the Explorer may spend a Fate Point to restore an amount of Damage equal to his Willpower Bonus
+Prerequisites: Pure Faith
+
+The Explorer is a vessel for the Emperor’s mercy and beneficence, his faith in his divinity can heal where no mere skill can. When testing Medicae, the Explorer may spend a Fate Point to restore an amount of Damage equal to his Willpower Bonus
 
 <!-- page 98 -->
 
@@ -2281,45 +2331,65 @@ The Explorer has the experience from many mass combats and swirling melees under
 
 #### dual shot
 
-Prerequisites: Agility 40, Two-Weapon Wielder (Ballistic) The Explorer’s skill with guns is such that he can target two shots on exactly the same point. When armed with two pistols, he can fire both simultaneously as a Full Action. Make a single Ballistic Skill Test, and if successful he hits his target with both shots. As the character is firing both guns as a single attack, he may take an Aim Action before firing to get a +10 or +20 bonus to the BS Test, and a red-dot laser sight mounted on any one of the weapons will provide its +10 bonus. The Explorer does not suffer from the normal –20 BS penalty for wielding two weapons. If he hits, the target’s Armour gets applied as normal to both hits individually, but Toughness only counts once against the combined Damage rolls of both hits. A single successful Dodge Test from the target will avoid both shots.
+Prerequisites: Agility 40, Two-Weapon Wielder (Ballistic)
+
+The Explorer’s skill with guns is such that he can target two shots on exactly the same point. When armed with two pistols, he can fire both simultaneously as a Full Action. Make a single Ballistic Skill Test, and if successful he hits his target with both shots. As the character is firing both guns as a single attack, he may take an Aim Action before firing to get a +10 or +20 bonus to the BS Test, and a red-dot laser sight mounted on any one of the weapons will provide its +10 bonus. The Explorer does not suffer from the normal –20 BS penalty for wielding two weapons. If he hits, the target’s Armour gets applied as normal to both hits individually, but Toughness only counts once against the combined Damage rolls of both hits. A single successful Dodge Test from the target will avoid both shots.
 
 #### dual stRIke
 
-Prerequisites: Agility 40, Two-Weapon Wielder (Melee) The Explorer’s skill with melee weapons can place two blows together to maximise damage. When armed with two melee weapons, he can attack with both simultaneously as a Full Action. Make a single Weapon Skill Test, and if successful, he hits the target with both weapons. As he is swinging both weapons as a single attack, the character may take an Aim Action before attacking to get a +10 or +20 bonus to the WS Test. He does not suffer from the normal –20 WS penalty for wielding two weapons. If he hits, the target’s Armour gets applied as normal to both hits individually, but Toughness only counts once against the combined Damage rolls of both hits. A single successful Dodge or Parry Test from the target will avoid both blows.
+Prerequisites: Agility 40, Two-Weapon Wielder (Melee)
+
+The Explorer’s skill with melee weapons can place two blows together to maximise damage. When armed with two melee weapons, he can attack with both simultaneously as a Full Action. Make a single Weapon Skill Test, and if successful, he hits the target with both weapons. As he is swinging both weapons as a single attack, the character may take an Aim Action before attacking to get a +10 or +20 bonus to the WS Test. He does not suffer from the normal –20 WS penalty for wielding two weapons. If he hits, the target’s Armour gets applied as normal to both hits individually, but Toughness only counts once against the combined Damage rolls of both hits. A single successful Dodge or Parry Test from the target will avoid both blows.
 
 #### dutY uNto death
 
-Prerequisites: Will Power 45 The Explorer’s will or faith can sustain him when his flesh is weak. He ignores the effects of injury, Fatigue, and Stunning during combat. This Talent does not prevent the Damage, but allows the character to temporarily ignore its effects for the duration of the combat. Death still affects him normally.
+Prerequisites: Will Power 45
+
+The Explorer’s will or faith can sustain him when his flesh is weak. He ignores the effects of injury, Fatigue, and Stunning during combat. This Talent does not prevent the Damage, but allows the character to temporarily ignore its effects for the duration of the combat. Death still affects him normally.
 
 #### electRIcal succouR
 
-Prerequisites: Mechanicus Implants The Explorer can channel the sacred flow of energy from his Potentia Coil or other energy source to replenish his flesh. Whilst in contact with a functioning, powered machine, or fully charged battery or power cell, the character may make an Ordinary (+10) Toughness Test. Success removes one level of Fatigue plus one additional level of Fatigue for each additional Degree of Success. This takes one minute of meditation and ritual incantation.
+Prerequisites: Mechanicus Implants
+
+The Explorer can channel the sacred flow of energy from his Potentia Coil or other energy source to replenish his flesh. Whilst in contact with a functioning, powered machine, or fully charged battery or power cell, the character may make an Ordinary (+10) Toughness Test. Success removes one level of Fatigue plus one additional level of Fatigue for each additional Degree of Success. This takes one minute of meditation and ritual incantation.
 
 #### electRo gRaft use
 
-Prerequisites: Mechanicus Implants The Explorer may use his Electro Graft to access data ports and commune with machine spirits. This grants a +10 bonus to Common Lore, Inquiry, or Tech-Use Tests whilst connected to a data port.
+Prerequisites: Mechanicus Implants
+
+The Explorer may use his Electro Graft to access data ports and commune with machine spirits. This grants a +10 bonus to Common Lore, Inquiry, or Tech-Use Tests whilst connected to a data port.
 
 #### eNemY
 
-Talent Groups: Academics, Adepta Sororitas, Adeptus Arbites, Adeptus Mechanicus, Administratum, Astropaths, Ecclesiarchy, Government, Imperial Guard, Imperial Navy, Inquisition, Military, Navigators, Nobility, Rogue Trader, Underworld, Workers The opposite of Good Reputation on page 99, the Explorer is particularly despised by a specific social group or organisation. He suffers an additional –10 penalty to Fellowship Tests when dealing with this group. This Talent is cumulative with the Rival Talent, for a total –20 penalty. The GM and player may agree to award this Talent when appropriate to the adventure or campaign. This Talent can be removed with an Elite Advance and the approval of the GM if the Acolyte has redeemed herself with the group in question.
+Talent Groups: Academics, Adepta Sororitas, Adeptus Arbites, Adeptus Mechanicus, Administratum, Astropaths, Ecclesiarchy, Government, Imperial Guard, Imperial Navy, Inquisition, Military, Navigators, Nobility, Rogue Trader, Underworld, Workers
+
+The opposite of Good Reputation on page 99, the Explorer is particularly despised by a specific social group or organisation. He suffers an additional –10 penalty to Fellowship Tests when dealing with this group. This Talent is cumulative with the Rival Talent, for a total –20 penalty. The GM and player may agree to award this Talent when appropriate to the adventure or campaign. This Talent can be removed with an Elite Advance and the approval of the GM if the Acolyte has redeemed herself with the group in question.
 
 #### eNeRgY cache
 
-Prerequisites: Mechanicus Implants The Explorer has learned to focus the power stored within his Potentia Coil with greater efficiency. He no longer gains Fatigue from using Luminen Charge, Luminen Shock, and Luminen Blast.
+Prerequisites: Mechanicus Implants
+
+The Explorer has learned to focus the power stored within his Potentia Coil with greater efficiency. He no longer gains Fatigue from using Luminen Charge, Luminen Shock, and Luminen Blast.
 
 <!-- page 99 -->
 
 #### eNhaNced BIoNIc fRame
 
-Prerequisites: Machinator Array The Explorer’s already impressive bionic body structure is steadied by a gyro-array guided by a targeting system linked to the machine-spirit. The Explorer gains the Auto-stablilised Trait (see page 364).
+Prerequisites: Machinator Array
+
+The Explorer’s already impressive bionic body structure is steadied by a gyro-array guided by a targeting system linked to the machine-spirit. The Explorer gains the Auto-stablilised Trait (see page 364).
 
 #### eXotIc WeaPoN tRaININg
 
-Talent Groups: All Exotic Weapons The Explorer has received Exotic Weapon Training in a single Exotic Weapon, and can use it without penalty.
+Talent Groups: All Exotic Weapons
+
+The Explorer has received Exotic Weapon Training in a single Exotic Weapon, and can use it without penalty.
 
 #### faVouRed BY the WaRP
 
-Prerequisite: Willpower 35 Whenever a Focus Power Test results in Psychic Phenomena, the Explorer may roll twice on that table and take the more favourable result.
+Prerequisite: Willpower 35
+
+Whenever a Focus Power Test results in Psychic Phenomena, the Explorer may roll twice on that table and take the more favourable result.
 
 #### feaRless
 
@@ -2327,23 +2397,33 @@ Through hard experience with horrifying situations, fear no longer commands the 
 
 #### feedBack scReech
 
-Prerequisites: Mechanicus Implants The Explorer can haywire his vox synthesisers, causing a hideous blast of noise that shocks and distracts others. All unprotected creatures within a 30-metre radius who have the ability to hear must make a Willpower Test or lose a Half Action on their next Turn as they involuntarily react to the cacophonous shriek.
+Prerequisites: Mechanicus Implants
+
+The Explorer can haywire his vox synthesisers, causing a hideous blast of noise that shocks and distracts others. All unprotected creatures within a 30-metre radius who have the ability to hear must make a Willpower Test or lose a Half Action on their next Turn as they involuntarily react to the cacophonous shriek.
 
 #### feRRIc luRe
 
-Prerequisites: Mechanicus Implants The Explorer can cause an unsecured metal object within his field of vision to fly into his hand. The object may mass up to 1 kilogram per point of the character’s Willpower Bonus, and must lie within a 20 metres. Using this Talent requires a Full Action and a successful a Willpower Test
+Prerequisites: Mechanicus Implants
+
+The Explorer can cause an unsecured metal object within his field of vision to fly into his hand. The object may mass up to 1 kilogram per point of the character’s Willpower Bonus, and must lie within a 20 metres. Using this Talent requires a Full Action and a successful a Willpower Test
 
 #### feRRIc summoNs
 
-Prerequisites: Mechanicus Implants, Ferric Lure The Explorer can call an unsecured metal object to his hand as with Ferric Lure. But he may summon objects of up to 2 kilograms per point of his Willpower Bonus. The object may be up to 40 metres distant. The character must spend a Full Action and succeed on a Willpower Test to enact this rite.
+Prerequisites: Mechanicus Implants, Ferric Lure
+
+The Explorer can call an unsecured metal object to his hand as with Ferric Lure. But he may summon objects of up to 2 kilograms per point of his Willpower Bonus. The object may be up to 40 metres distant. The character must spend a Full Action and succeed on a Willpower Test to enact this rite.
 
 #### flame WeaPoN tRaININg
 
-Talent Groups: Universal The sight of flaming streams of promethium brings joy to the Explorer’s heart and dread to his foes. He has mastered the art of a wide variety of flamer weapons. The Universal Talent group encompasses all non-Exotic weapons with the Flame special quality.
+Talent Groups: Universal
+
+The sight of flaming streams of promethium brings joy to the Explorer’s heart and dread to his foes. He has mastered the art of a wide variety of flamer weapons. The Universal Talent group encompasses all non-Exotic weapons with the Flame special quality.
 
 #### foResIght
 
-Prerequisites: Intelligence 30 Logic and analysis do for the Explorer what Tarot and the bones claim to do for the superstitious masses. By careful consideration of all the possible consequences, and examination of all evidence and information, he can identify the best path for success. By spending ten minutes studying or analysing a problem, he gains a +10 bonus to his next Intelligence Test.
+Prerequisites: Intelligence 30
+
+Logic and analysis do for the Explorer what Tarot and the bones claim to do for the superstitious masses. By careful consideration of all the possible consequences, and examination of all evidence and information, he can identify the best path for success. By spending ten minutes studying or analysing a problem, he gains a +10 bonus to his next Intelligence Test.
 
 #### fReNZY
 
@@ -2355,23 +2435,35 @@ enemy and engage it if possible. The character will not take obviously suicidal 
 
 #### fuRIous assault
 
-Prerequisites: Weapon Skill 35 The Explorer’s speed and martial prowess allow him to land several blows where lesser combatants land one. If he successfully hits his target using the All Out Attack Action, he may spend his Reaction to make an additional attack using the same bonuses or penalties as the original attack.
+Prerequisites: Weapon Skill 35
+
+The Explorer’s speed and martial prowess allow him to land several blows where lesser combatants land one. If he successfully hits his target using the All Out Attack Action, he may spend his Reaction to make an additional attack using the same bonuses or penalties as the original attack.
 
 #### good RePutatIoN
 
-Prerequisites: Fellowship 50, Peer Talent Groups: Academics, Adeptus Arbites, Adeptus Mechanicus, Administratum, Astropaths, Ecclesiarchy, Feral Worlders, Government, Hivers, Imperial Guard, Imperial Navy, Inquisition, Middle Classes, Nobility, the Insane, Underworld, Void Born, Workers, Underworld The Explorer’s reputation precedes him in interactions with a specific group or organisation, opening doors that might otherwise remain closed. The Explorer gains an additional +10 bonus to Fellowship Tests when dealing with this group. This Talent is cumulative with Peer, for a total bonus of +20.
+Prerequisites: Fellowship 50, Peer
+
+Talent Groups: Academics, Adeptus Arbites, Adeptus Mechanicus, Administratum, Astropaths, Ecclesiarchy, Feral Worlders, Government, Hivers, Imperial Guard, Imperial Navy, Inquisition, Middle Classes, Nobility, the Insane, Underworld, Void Born, Workers, Underworld
+
+The Explorer’s reputation precedes him in interactions with a specific group or organisation, opening doors that might otherwise remain closed. The Explorer gains an additional +10 bonus to Fellowship Tests when dealing with this group. This Talent is cumulative with Peer, for a total bonus of +20.
 
 #### guaRdIaN
 
-Prerequisites: Agility 40 Years of serving as a bodyguard allow the Explorer to put himself in the line of fire, or to take a murderous attack that was intended for another. He may sacrifice all of his Actions for the next Round to switch places with an ally within 2 metres (as long as there is no obstruction in the way). This may be done at any time, even interrupting another action. The character become the target of any attacks previously targeting the ally. This Talent may not be used more than once per combat.
+Prerequisites: Agility 40
+
+Years of serving as a bodyguard allow the Explorer to put himself in the line of fire, or to take a murderous attack that was intended for another. He may sacrifice all of his Actions for the next Round to switch places with an ally within 2 metres (as long as there is no obstruction in the way). This may be done at any time, even interrupting another action. The character become the target of any attacks previously targeting the ally. This Talent may not be used more than once per combat.
 
 #### guN BlessINg
 
-Prerequisites: Mechanicus Implants Using the Explorer’s sacred ability to subtly affect ferrous materials, he can un-jam a number of weapons equal to his Intelligence Bonus, so long as they are within a 10-metre radius. A successful Intelligence Test indicates the character has appeased the spirits of the weapons. This blessing requires a Full Action.
+Prerequisites: Mechanicus Implants
+
+Using the Explorer’s sacred ability to subtly affect ferrous materials, he can un-jam a number of weapons equal to his Intelligence Bonus, so long as they are within a 10-metre radius. A successful Intelligence Test indicates the character has appeased the spirits of the weapons. This blessing requires a Full Action.
 
 #### guNslINgeR
 
-Prerequisites: Ballistic Skill 40, Two-Weapon Wielder The Explorer has trained with pistols for so long that they are like extensions of his own body, barely requiring conscious thought to aim and fire. When armed with two pistols, he reduces the penalty for Two-Weapon Fighting by –10. If he also possesses the Ambidextrous Talent, the penalty is reduced to 0.
+Prerequisites: Ballistic Skill 40, Two-Weapon Wielder
+
+The Explorer has trained with pistols for so long that they are like extensions of his own body, barely requiring conscious thought to aim and fire. When armed with two pistols, he reduces the penalty for Two-Weapon Fighting by –10. If he also possesses the Ambidextrous Talent, the penalty is reduced to 0.
 
 #### haRd BaRgaIN
 
@@ -2379,83 +2471,121 @@ The Explorer’s shrewd negotiations and bartering skills are without peer, and 
 
 #### haRd taRget
 
-Prerequisites: Agility 40 Light on his feet, the Explorer dodges and weaves as he moves, skills learned from long years in the line of fire. When he selects the Charge or Run Actions, opponents suffer a –20 penalty to Ballistic Skill Tests made to hit the character with a ranged weapon. This penalty continues until the start of the Explorer’s next Turn.
+Prerequisites: Agility 40
+
+Light on his feet, the Explorer dodges and weaves as he moves, skills learned from long years in the line of fire. When he selects the Charge or Run Actions, opponents suffer a –20 penalty to Ballistic Skill Tests made to hit the character with a ranged weapon. This penalty continues until the start of the Explorer’s next Turn.
 
 #### haRdY
 
-Prerequisites: Toughness 40 The Explorer’s constitution rebounds quickly from shock or injury. When undergoing medical treatment or healing from injures, he recovers Damage as if Lightly Wounded.
+Prerequisites: Toughness 40
+
+The Explorer’s constitution rebounds quickly from shock or injury. When undergoing medical treatment or healing from injures, he recovers Damage as if Lightly Wounded.
 
 #### hatRed
 
-Talent Groups: Criminals, Rogue Trader (specific), Pirates, Xeno (specific), Psykers, Mutants A group, organisation or race has wronged the Explorer in the past, fuelling this animosity. When fighting opponents of that group in close combat, he gains a +10 bonus to all Weapon Skill Tests made against them.
+Talent Groups: Criminals, Rogue Trader (specific), Pirates, Xeno (specific), Psykers, Mutants
+
+A group, organisation or race has wronged the Explorer in the past, fuelling this animosity. When fighting opponents of that group in close combat, he gains a +10 bonus to all Weapon Skill Tests made against them.
 
 #### heaVY WeaPoN tRaININg
 
-Talent Groups: Bolt, Flame, Las, Launcher, Melta, Plasma, Primitive, and SP The Explorer can employ some of the most devastating weapons of the battlefield, able to vaporise single foes and strike fear into the machine spirits of vehicles everywhere. He can use weapons of the groups for which this Talent has been selected, choosing one new group each time. When a character attempts to use a weapon and he does not have the correct Weapon Training Talent for, he suffers a –20 penalty to any relevant Weapon Skill or Ballistic Skill Test.
+Talent Groups: Bolt, Flame, Las, Launcher, Melta, Plasma, Primitive, and SP
+
+The Explorer can employ some of the most devastating weapons of the battlefield, able to vaporise single foes and strike fear into the machine spirits of vehicles everywhere. He can use weapons of the groups for which this Talent has been selected, choosing one new group each time. When a character attempts to use a weapon and he does not have the correct Weapon Training Talent for, he suffers a –20 penalty to any relevant Weapon Skill or Ballistic Skill Test.
 
 <!-- page 101 -->
 
 #### heIghteNed seNses
 
-Talent Groups: Sight, Sound, Smell, Taste, Touch Either genetics or augmetics have made one of the Explorer’s senses superior to others. When he gains this Talent, select one of the five senses. The character gains a +10 bonus to any Tests specifically involving this sense. Thus, Heightened Senses (Sight) would apply to an Awareness Test to see a distant flock of shale crows, but not to something as general as a Ballistic Skill Test with any ranged weapon or a Weapon Skill Test simply because the character is using his eyes.
+Talent Groups: Sight, Sound, Smell, Taste, Touch
+
+Either genetics or augmetics have made one of the Explorer’s senses superior to others. When he gains this Talent, select one of the five senses. The character gains a +10 bonus to any Tests specifically involving this sense. Thus, Heightened Senses (Sight) would apply to an Awareness Test to see a distant flock of shale crows, but not to something as general as a Ballistic Skill Test with any ranged weapon or a Weapon Skill Test simply because the character is using his eyes.
 
 #### hIP shootINg
 
-Prerequisites: Ballistic Skill 40, Agility 40 The Explorer’s prowess with ranged weapons is such that he can still fire accurately without using the sights. As a Full Action, the character may both move up to his Full Move rate and make a single attack with a ranged weapon. This attack can only be a single shot—no automatic fire.
+Prerequisites: Ballistic Skill 40, Agility 40
+
+The Explorer’s prowess with ranged weapons is such that he can still fire accurately without using the sights. As a Full Action, the character may both move up to his Full Move rate and make a single attack with a ranged weapon. This attack can only be a single shot—no automatic fire.
 
 #### hotshot PIlot
 
-Prerequisites: Any Pilot Skill, Agility 40 The Explorer can pilot vehicles as if they were extensions of his own body. He may only select this Talent if he has obtained one Pilot Skill as an Advanced Skill. The character treats all other Pilot skills as Basic Skills, and receives a +10 bonus to the Pilot Skills he already possesses.
+Prerequisites: Any Pilot Skill, Agility 40
+
+The Explorer can pilot vehicles as if they were extensions of his own body. He may only select this Talent if he has obtained one Pilot Skill as an Advanced Skill. The character treats all other Pilot skills as Basic Skills, and receives a +10 bonus to the Pilot Skills he already possesses.
 
 #### INfused kNoWledge
 
-Prerequisites: Intelligence 40 The Explorer has been infused with a great wealth of lore and knowledge, either through punishing noetic techniques or by arcane methods kept secret by the guardians of technology and knowledge. The Explorer treats all Common and Scholastic Lore Skills as untrained Basic Skills. This Talent also provides a +10 bonus to any Tests involving Common or Scholastic Lore for which he already possesses the Skill.
+Prerequisites: Intelligence 40
+
+The Explorer has been infused with a great wealth of lore and knowledge, either through punishing noetic techniques or by arcane methods kept secret by the guardians of technology and knowledge. The Explorer treats all Common and Scholastic Lore Skills as untrained Basic Skills. This Talent also provides a +10 bonus to any Tests involving Common or Scholastic Lore for which he already possesses the Skill.
 
 #### ImPRoVed WaRP seNse
 
-Prerequisites: Warp Sense The Explorer can now see the warp and physical universe side by side, no longer taking any concentration on his part. After gaining this Talent, the character may use the Psyniscience Skill as a Free Action.
+Prerequisites: Warp Sense
+
+The Explorer can now see the warp and physical universe side by side, no longer taking any concentration on his part. After gaining this Talent, the character may use the Psyniscience Skill as a Free Action.
 
 #### INdePeNdeNt taRgetINg
 
-Prerequisites: Ballistic Skill 40 The Explorer has developed his peripheral vision and situational awareness to a point where he can fire in two directions within a split second. When firing two weapons as part of a single action, the targets need not be less than 10 metres apart.
+Prerequisites: Ballistic Skill 40
+
+The Explorer has developed his peripheral vision and situational awareness to a point where he can fire in two directions within a split second. When firing two weapons as part of a single action, the targets need not be less than 10 metres apart.
 
 #### INto the jaWs of hell
 
-Prerequisites: Iron Discipline The Explorer inspires loyalty and devotion in his followers such that they would follow him into the warp or on a boarding action against xeno corsairs. In personal combat, while visible to them, they are immune to Fear and Pinning. While the character is known to be on board a ship in which he serves, the ship has a +5 bonus to its Morale.
+Prerequisites: Iron Discipline
+
+The Explorer inspires loyalty and devotion in his followers such that they would follow him into the warp or on a boarding action against xeno corsairs. In personal combat, while visible to them, they are immune to Fear and Pinning. While the character is known to be on board a ship in which he serves, the ship has a +5 bonus to its Morale.
 
 #### INsPIRe WRath
 
-Prerequisites: Fellowship 30 The Explorer knows just the turn of phrase that incites individuals or groups to rage against others. His rhetoric grants +20 to Interaction Tests when inspiring hatred or anger, and double the number of individuals affected. This Talent can be combined with Master Orator to further increase the number of listeners affected.
+Prerequisites: Fellowship 30
+
+The Explorer knows just the turn of phrase that incites individuals or groups to rage against others. His rhetoric grants +20 to Interaction Tests when inspiring hatred or anger, and double the number of individuals affected. This Talent can be combined with Master Orator to further increase the number of listeners affected.
 
 #### IRoN dIscIPlINe
 
-Prerequisites: Willpower 30, Command Iron sharpens iron. The Explorer does not coddle his crew, nor motivate them through kindness. His stalwart example and stern leadership exhorts them with steel instead of spoils. If the character is visible to his followers, either in person or via vox- or pict-caster, they may re-roll failed Willpower Tests made to resist Fear and Pinning. Iron Discipline can affect a number of targets equal to the character’s Willpower Bonus, who must be under his command. PCs can benefit from Iron Discipline if the character with this Talent is the official group leader. If the Explorer is leading a boarding action (see page 215), he gains a +10 bonus to his Command Tests.
+Prerequisites: Willpower 30, Command
+
+Iron sharpens iron. The Explorer does not coddle his crew, nor motivate them through kindness. His stalwart example and stern leadership exhorts them with steel instead of spoils. If the character is visible to his followers, either in person or via vox- or pict-caster, they may re-roll failed Willpower Tests made to resist Fear and Pinning. Iron Discipline can affect a number of targets equal to the character’s Willpower Bonus, who must be under his command. PCs can benefit from Iron Discipline if the character with this Talent is the official group leader. If the Explorer is leading a boarding action (see page 215), he gains a +10 bonus to his Command Tests.
 
 #### IRoN jaW
 
-Prerequisites: Toughness 40 The Explorer has taken blows from Orks and given back as good as he got. He can bounce back from most strikes without ill effects. If ever Stunned, a successful Toughness Test allows him to ignore the effects.
+Prerequisites: Toughness 40
+
+The Explorer has taken blows from Orks and given back as good as he got. He can bounce back from most strikes without ill effects. If ever Stunned, a successful Toughness Test allows him to ignore the effects.
 
 #### jaded
 
-Prerequisites: Willpower 30 The Explorer’s wide travels have shown both wonders and horrors beyond the ken of most. The galaxy has thrown its worst at him and he has yet to flinch. Outrageous events, from death’s horrific visage to xenos abominations, will not cause Insanity Points or Fear Tests. Terrors of the Warp still affect the character normally.
+Prerequisites: Willpower 30
+
+The Explorer’s wide travels have shown both wonders and horrors beyond the ken of most. The galaxy has thrown its worst at him and he has yet to flinch. Outrageous events, from death’s horrific visage to xenos abominations, will not cause Insanity Points or Fear Tests. Terrors of the Warp still affect the character normally.
 
 #### leaP uP
 
-Prerequisites: Agility 30 A combination of athletic ability and speed allow the Explorer to spring to his feet in virtually any circumstance. He may stand up as a Free Action.
+Prerequisites: Agility 30
+
+A combination of athletic ability and speed allow the Explorer to spring to his feet in virtually any circumstance. He may stand up as a Free Action.
 
 <!-- page 102 -->
 
 #### last maN staNdINg
 
-Prerequisites: Nerves of Steel The Explorer has developed a sixth sense about hails of gunfire, allowing him to sense gaps and pauses in the lethal rain. He is immune to Pinning by Pistols and Basic Weapons, and adds +1 AP to the value of any cover protecting him from ranged attacks.
+Prerequisites: Nerves of Steel
+
+The Explorer has developed a sixth sense about hails of gunfire, allowing him to sense gaps and pauses in the lethal rain. He is immune to Pinning by Pistols and Basic Weapons, and adds +1 AP to the value of any cover protecting him from ranged attacks.
 
 #### lIght sleePeR
 
-Prerequisites: Perception 30 The slightest change in conditions or disturbance brings the Explorer from sleep to full awareness, remaining alert even in slumber. He is always assumed to be awake, even when asleep, for the purposes of Awareness Tests or surprise. Unfortunately, the character’s sleep is not deep and can be frequently interrupted, resulting in a less-than-cheery disposition when awake.
+Prerequisites: Perception 30
+
+The slightest change in conditions or disturbance brings the Explorer from sleep to full awareness, remaining alert even in slumber. He is always assumed to be awake, even when asleep, for the purposes of Awareness Tests or surprise. Unfortunately, the character’s sleep is not deep and can be frequently interrupted, resulting in a less-than-cheery disposition when awake.
 
 #### lIghtNINg attack
 
-Prerequisites: Swift Attack The Explorer’s speed with weapons is legendary, allowing him to launch flurries of attacks. As a Full Action, the character may make three melee attacks on his Turn. The effects of this Talent replace those of Swift Attack rather than adding to them. The use of Lightning Attack may not be combined with Dual Strike. If the Explorer has the Two-Weapon Wielder Talent and is wielding two melee weapons, he gets the advantage of Lightning Attack with only one of the weapons, and a single attack with the other. If he has the Two-Weapon Wielder Talent and is wielding a melee weapon in one hand and a gun in the other, he gets the advantage of Lightning Attack with the melee weapon and a single attack with the gun.
+Prerequisites: Swift Attack
+
+The Explorer’s speed with weapons is legendary, allowing him to launch flurries of attacks. As a Full Action, the character may make three melee attacks on his Turn. The effects of this Talent replace those of Swift Attack rather than adding to them. The use of Lightning Attack may not be combined with Dual Strike. If the Explorer has the Two-Weapon Wielder Talent and is wielding two melee weapons, he gets the advantage of Lightning Attack with only one of the weapons, and a single attack with the other. If he has the Two-Weapon Wielder Talent and is wielding a melee weapon in one hand and a gun in the other, he gets the advantage of Lightning Attack with the melee weapon and a single attack with the gun.
 
 #### lIghtNINg RefleXes
 
@@ -2463,7 +2593,9 @@ The Explorer always expects trouble, even in the most innocuous situations, allo
 
 #### lItaNY of hate
 
-Prerequisites: Hatred (any) The Explorer’s belief in the righteousness of his hatred is so ingrained that he can rouse others to join his crusade. As a Full Action, the character may make a Charm Test to extend the effects of his Hatred Talent to any allies in the immediate vicinity. Success on the Test confers a +10 bonus to Weapon Skill when fighting hated foes to one target per point of the Explorer’s Fellowship Bonus. The effects last for the duration of the encounter.
+Prerequisites: Hatred (any)
+
+The Explorer’s belief in the righteousness of his hatred is so ingrained that he can rouse others to join his crusade. As a Full Action, the character may make a Charm Test to extend the effects of his Hatred Talent to any allies in the immediate vicinity. Success on the Test confers a +10 bonus to Weapon Skill when fighting hated foes to one target per point of the Explorer’s Fellowship Bonus. The effects last for the duration of the encounter.
 
 #### logIs ImPlaNt
 
@@ -2473,11 +2605,15 @@ possible outcomes lets him anticipate the movement of his opponents. By using hi
 
 #### lumINeN Blast
 
-Prerequisites: Mechanicus Implants The Omnissiah has blessed the Explorer with augmetic conduits that parallel the bones of his arms. By reciting the proper litany, he can channel the energy stored in his Potentia Coil down these channels and direct it at his enemies. Success on a Ballistic Skill Test allows him direct this energy against a single target within 10 meters. The target takes 1d10 plus the Explorer’s Willpower Bonus in Energy Damage. The character must pass a Toughness Test when using this ability or gain a level of Fatigue. Talent Use: Half Action Attack
+Prerequisites: Mechanicus Implants
+
+The Omnissiah has blessed the Explorer with augmetic conduits that parallel the bones of his arms. By reciting the proper litany, he can channel the energy stored in his Potentia Coil down these channels and direct it at his enemies. Success on a Ballistic Skill Test allows him direct this energy against a single target within 10 meters. The target takes 1d10 plus the Explorer’s Willpower Bonus in Energy Damage. The character must pass a Toughness Test when using this ability or gain a level of Fatigue. Talent Use: Half Action Attack
 
 #### lumINeN chaRge
 
-Prerequisites: Mechanicus Implants The Explorer has mastered the union between his holy mechanical elements and his mortal flesh, allowing the former to power the latter. With a successful Toughness Test the character may recharge or power machinery with his internal coils. This requires one minute of meditation and ritual incantation. The difficulty of the Toughness Test varies depending on the nature of the powered system:
+Prerequisites: Mechanicus Implants
+
+The Explorer has mastered the union between his holy mechanical elements and his mortal flesh, allowing the former to power the latter. With a successful Toughness Test the character may recharge or power machinery with his internal coils. This requires one minute of meditation and ritual incantation. The difficulty of the Toughness Test varies depending on the nature of the powered system:
 
 Difficulty Example Ordinary (+10) Simple Power Cell, Illuminator
 
@@ -2493,7 +2629,9 @@ The Explorer must pass a Toughness Test when he uses this ability or gain a leve
 
 #### lumINeN shock
 
-Prerequisites: Mechanicus Implants The power of the Explorer’s Potentia Coil flows through a network of inductors within his flesh, allowing him to channel this energy into his blows. In close combat, a successful Weapon Skill Test or Grapple delivers the shock. The Luminen Shock inflicts 1d10+3 points of Energy Damage with the Shocking
+Prerequisites: Mechanicus Implants
+
+The power of the Explorer’s Potentia Coil flows through a network of inductors within his flesh, allowing him to channel this energy into his blows. In close combat, a successful Weapon Skill Test or Grapple delivers the shock. The Luminen Shock inflicts 1d10+3 points of Energy Damage with the Shocking
 
 <!-- page 103 -->
 
@@ -2501,39 +2639,59 @@ Quality (see page 116). The Explorer must pass a Toughness Test when using this 
 
 #### machINatoR aRRaY
 
-Prerequisites: Mechanicus Implants The Explorer has returned to the crèches of the Mechanicus so they can bring him closer to the most holy of forms, adding an extensive machinator array to his existing augmetics. The Explorer’s Strength and Toughness Characteristics are increased by +10, and his Agility and Fellowship are reduced by –5. His mass increases to three times that of a normal person, and he may no longer stay afloat or swim in water or similar liquids. The character may mount a single pistol type or close combat weapon on any Ballistic Mechadendrites he posseses. He must still have the proper Talent to use the mounted weapon.
+Prerequisites: Mechanicus Implants
+
+The Explorer has returned to the crèches of the Mechanicus so they can bring him closer to the most holy of forms, adding an extensive machinator array to his existing augmetics. The Explorer’s Strength and Toughness Characteristics are increased by +10, and his Agility and Fellowship are reduced by –5. His mass increases to three times that of a normal person, and he may no longer stay afloat or swim in water or similar liquids. The character may mount a single pistol type or close combat weapon on any Ballistic Mechadendrites he posseses. He must still have the proper Talent to use the mounted weapon.
 
 #### magleV gRace
 
-Prerequisites: Mechanicus Implants The Explorer stitches augmetic coils throughout the systems or flesh of his legs, granting him the ability to float a short distance above the ground. Using a Half Action, the character may hover 20 to 30 centimetres off the ground for a number of minutes equal to 1d10 plus his Toughness Bonus. The Explorer must employ a Half Action each round to maintaining the rite, and may use the other actions to move normally. He may activate this rite to slow his rate of descent when falling, reducing all falling Damage to 1d10+3 Impact. Each use of Maglev Grace exhausts the power stored in the Potentia Coil, and cannot be reused until the Coil has been recharged.
+Prerequisites: Mechanicus Implants
+
+The Explorer stitches augmetic coils throughout the systems or flesh of his legs, granting him the ability to float a short distance above the ground. Using a Half Action, the character may hover 20 to 30 centimetres off the ground for a number of minutes equal to 1d10 plus his Toughness Bonus. The Explorer must employ a Half Action each round to maintaining the rite, and may use the other actions to move normally. He may activate this rite to slow his rate of descent when falling, reducing all falling Damage to 1d10+3 Impact. Each use of Maglev Grace exhausts the power stored in the Potentia Coil, and cannot be reused until the Coil has been recharged.
 
 #### magleV tRaNsceNdeNce
 
-Prerequisites: Mechanicus Implants, Maglev Grace The Explorer has proven his devotion to the Machine God by lacing augmetic coils through every portion of his body. Using a Half Action, he may hover 20–30 centimetres off the ground for a number of minutes equal to 2d10 plus his Toughness Bonus. The Explorer must employ a Half Action each round to concentrate on maintaining this rite, but any Move Action allows him to move up to his running speed. He can slow his rate of descent when falling so long as this rite is active when he reaches the ground, taking no falling damage. Each time he enacts this rite, it drains 50% of his Potentia Coil.
+Prerequisites: Mechanicus Implants, Maglev Grace
+
+The Explorer has proven his devotion to the Machine God by lacing augmetic coils through every portion of his body. Using a Half Action, he may hover 20–30 centimetres off the ground for a number of minutes equal to 2d10 plus his Toughness Bonus. The Explorer must employ a Half Action each round to concentrate on maintaining this rite, but any Move Action allows him to move up to his running speed. He can slow his rate of descent when falling so long as this rite is active when he reaches the ground, taking no falling damage. Each time he enacts this rite, it drains 50% of his Potentia Coil.
 
 #### maRksmaN
 
-Prerequisites: Ballistic Skill 35 The Explorer’s steady hand and eagle eye allows him to keep crosshairs steady on any target, regardless of range. Distance is no protection against his fire. The Explorer suffers no penalties for Ballistic Skill Tests at long or extended range.
+Prerequisites: Ballistic Skill 35
+
+The Explorer’s steady hand and eagle eye allows him to keep crosshairs steady on any target, regardless of range. Distance is no protection against his fire. The Explorer suffers no penalties for Ballistic Skill Tests at long or extended range.
 
 #### masteR & commaNdeR
 
-Prerequisites: Intelligence 35, Fellowship 35 There can be only one commander of a vessel, and the Explorer’s guiding hand, stern judgment, and sage leadership have captained his crew through countless conflicts. By spending a Half Action in combat to direct the efforts of his allies, none of them suffer the penalties for ganging up until his next Turn. If defending against a boarding action, a Half Action directs the efforts of his armsmen, granting them a +10 bonus in combat (see page 215).
+Prerequisites: Intelligence 35, Fellowship 35
+
+There can be only one commander of a vessel, and the Explorer’s guiding hand, stern judgment, and sage leadership have captained his crew through countless conflicts. By spending a Half Action in combat to direct the efforts of his allies, none of them suffer the penalties for ganging up until his next Turn. If defending against a boarding action, a Half Action directs the efforts of his armsmen, granting them a +10 bonus in combat (see page 215).
 
 #### masteR chIRuRgeoN
 
-Prerequisites: Medicae +10 The Explorer’s advanced medical skills enable him knit flesh with deft mastery. His exceptional education in use of the Narthecium, Med-Slate, and supplemental drugs gives his patients an enormous advantage. The Explorer gains a +10 bonus on all Medicae Tests. If treating a Heavily or Critically Wounded patient, a successful Test heals 2 points of Damage instead of 1. If the patient is in danger of losing a limb from a Critical Hit (see Chapter IX: Playing the Game), the Explorer provides him with a +20 bonus to the Toughness Test to prevent limb loss.
+Prerequisites: Medicae +10
+
+The Explorer’s advanced medical skills enable him knit flesh with deft mastery. His exceptional education in use of the Narthecium, Med-Slate, and supplemental drugs gives his patients an enormous advantage. The Explorer gains a +10 bonus on all Medicae Tests. If treating a Heavily or Critically Wounded patient, a successful Test heals 2 points of Damage instead of 1. If the patient is in danger of losing a limb from a Critical Hit (see Chapter IX: Playing the Game), the Explorer provides him with a +20 bonus to the Toughness Test to prevent limb loss.
 
 #### masteR eNgINseeR
 
-Prerequisites: Tech-Use +20, Mechanicus or Explorator Implants The Explorer’s knowledge of starships and their machine spirits surpasses all his planet-bound brethren. The character can almost feel the plasma pulsing through the ship’s conduits as if it were his own veins. He may spend a Fate Point for automatic success on a Tech-Use Test for enhancement, repair, or upgrade of starship systems, taking the minimum amount of time possible on the task.
+Prerequisites: Tech-Use +20, Mechanicus or Explorator Implants
+
+The Explorer’s knowledge of starships and their machine spirits surpasses all his planet-bound brethren. The character can almost feel the plasma pulsing through the ship’s conduits as if it were his own veins. He may spend a Fate Point for automatic success on a Tech-Use Test for enhancement, repair, or upgrade of starship systems, taking the minimum amount of time possible on the task.
 
 #### masteR oRatoR
 
-Prerequisites: Fellowship 30 The Explorer has learned the techniques required to influence large audiences. His Fellowship Tests and Fellowship-based Skill Tests affect 10 times the normal number of targets.
+Prerequisites: Fellowship 30
+
+The Explorer has learned the techniques required to influence large audiences. His Fellowship Tests and Fellowship-based Skill Tests affect 10 times the normal number of targets.
 
 #### mechadeNdRIte use
 
-Prerequisites: Explorator Talent Groups: Weapon, Utility Though there are many different types of Mechadendrite, this Talent divides them into two broad categories: Weapon: Mechadendrites of this type end in either ranged or close combat weapons, and have the supplemental support and strength necessary for combat. Utility: Including such varied types as Machine Spirit Interface, Manipulator, Medicae, Utility, Optical, and countless others, these Mechadendrites generally require less hardy mountings, but all interface with the Cyber Mantle in a similar manner.
+Prerequisites: Explorator
+
+Talent Groups: Weapon, Utility
+
+Though there are many different types of Mechadendrite, this Talent divides them into two broad categories: Weapon: Mechadendrites of this type end in either ranged or close combat weapons, and have the supplemental support and strength necessary for combat. Utility: Including such varied types as Machine Spirit Interface, Manipulator, Medicae, Utility, Optical, and countless others, these Mechadendrites generally require less hardy mountings, but all interface with the Cyber Mantle in a similar manner.
 
 <!-- page 104 -->
 
@@ -2543,11 +2701,15 @@ The Explorer has mastered his body and its reactions by prayer to the Emperor, s
 
 #### melee WeaPoN tRaININg
 
-Talent Groups: Primitive, Universal The Explorer has trained extensively with hand-to-hand weaponry, becoming proficient in the use of virtually all hand-held close combat arms. The universal group includes the Chain, Shock, and Power groups, and allows proficient use off all those weapon types. When a character attempts to use a weapon he does not have the correct Weapon Training Talent for, he suffers a –20 penalty to any relevant Weapon Skill or Ballistic Skill Test.
+Talent Groups: Primitive, Universal
+
+The Explorer has trained extensively with hand-to-hand weaponry, becoming proficient in the use of virtually all hand-held close combat arms. The universal group includes the Chain, Shock, and Power groups, and allows proficient use off all those weapon types. When a character attempts to use a weapon he does not have the correct Weapon Training Talent for, he suffers a –20 penalty to any relevant Weapon Skill or Ballistic Skill Test.
 
 #### mIghtY shot
 
-Prerequisites: Ballistic Skill 40 The Explorer knows the weak points in every armour and material, and has the skill to place shots exactly where they will do the most damage. He adds +2 to Damage with a ranged weapon.
+Prerequisites: Ballistic Skill 40
+
+The Explorer knows the weak points in every armour and material, and has the skill to place shots exactly where they will do the most damage. He adds +2 to Damage with a ranged weapon.
 
 #### mImIc
 
@@ -2559,7 +2721,9 @@ The Explorer was born with the Navigator gene, either of the Navis Nobilite or i
 
 #### NaVIgatoR PoWeR
 
-Prerequisites: Navigator The Explorer’s trainers or natural ability allows use of an additional Navigator Power. This Talent may be chosen multiple times, each selection granting a new Power.
+Prerequisites: Navigator
+
+The Explorer’s trainers or natural ability allows use of an additional Navigator Power. This Talent may be chosen multiple times, each selection granting a new Power.
 
 #### NeRVes of steel
 
@@ -2575,7 +2739,9 @@ The Explorer knows that danger lurks behind every corner and knows the galaxy wi
 
 #### PeeR
 
-Prerequisites: Fellowship 30 Talent Groups: Academics, Adeptus Arbites, Adeptus Mechanicus, Administratum, Astropaths, Ecclesiarchy, Feral Worlders,
+Prerequisites: Fellowship 30
+
+Talent Groups: Academics, Adeptus Arbites, Adeptus Mechanicus, Administratum, Astropaths, Ecclesiarchy, Feral Worlders,
 
 <!-- page 105 -->
 
@@ -2583,19 +2749,27 @@ Government, Hivers, Inquisition, Middle Classes, Military, Nobility, the Insane,
 
 #### PIstol WeaPoN tRaININg
 
-Talent Groups: Primitive, Universal The Explorer has practiced with nearly every single-handed ranged weapon within the confines of the Imperium, and no small number without. The Universal group confers proficiency with most pistol weapons, including the Bolt, Las, Launcher, Melta, Plasma, and SP groups. When a character attempts to use a weapon he does not have the correct Weapon Training Talent for, he suffers a –20% penalty to any relevant Weapon Skill or Ballistic Skill Test.
+Talent Groups: Primitive, Universal
+
+The Explorer has practiced with nearly every single-handed ranged weapon within the confines of the Imperium, and no small number without. The Universal group confers proficiency with most pistol weapons, including the Bolt, Las, Launcher, Melta, Plasma, and SP groups. When a character attempts to use a weapon he does not have the correct Weapon Training Talent for, he suffers a –20% penalty to any relevant Weapon Skill or Ballistic Skill Test.
 
 #### PolYglot
 
-Prerequisites: Intelligence 40, Fel 30 The Explorer has an innate ability to derive meaning from unknown languages and make himself understood using this intuitive grasp. He treats all languages as Basic Skills. This is not the same as true knowledge of the language, and tests using this Talent suffer a –10 penalty due to the simplistic nature of translation.
+Prerequisites: Intelligence 40, Fel 30
+
+The Explorer has an innate ability to derive meaning from unknown languages and make himself understood using this intuitive grasp. He treats all languages as Basic Skills. This is not the same as true knowledge of the language, and tests using this Talent suffer a –10 penalty due to the simplistic nature of translation.
 
 #### PRecIse BloW
 
-Prerequisites: Weapon Skill 40, Sure Strike The Explorer’s eye, hand, and weapon act seamlessly together, placing blows exactly where the attacker intends. When making a called shot with a melee weapon, the Explorer does not incur the –20 penalty.
+Prerequisites: Weapon Skill 40, Sure Strike
+
+The Explorer’s eye, hand, and weapon act seamlessly together, placing blows exactly where the attacker intends. When making a called shot with a melee weapon, the Explorer does not incur the –20 penalty.
 
 #### PRosaNguINe
 
-Prerequisites: Autosanguine Through the Explorer’s iron will or via appeals to the Omnissiah, he is able to speed the function of his Autosanguinators. By spending 10 minutes in meditation and ritual incantation, the character may make a Tech-Use Test, and if successful, remove 1d5 points of Damage. If he rolls a 96–100, he overstrains his implants, losing the ability to use them for one week. During that week, the Explorer may use neither the Autosanguine nor Prosanguine Talents.
+Prerequisites: Autosanguine
+
+Through the Explorer’s iron will or via appeals to the Omnissiah, he is able to speed the function of his Autosanguinators. By spending 10 minutes in meditation and ritual incantation, the character may make a Tech-Use Test, and if successful, remove 1d5 points of Damage. If he rolls a 96–100, he overstrains his implants, losing the ability to use them for one week. During that week, the Explorer may use neither the Autosanguine nor Prosanguine Talents.
 
 #### PsY RatINg
 
@@ -2605,11 +2779,15 @@ represents that character unlocking more of his psychic potential and becoming m
 
 #### PsYchIc dIscIPlINe
 
-Talent Groups: Psy Rating The Explorer gains access to a new Psychic Discipline, and may select techniques from this new field of study as his abilities increase. Psykers may access a maximum of three separate Disciplines. For further details, see Chapter VI: Psychic Powers.
+Talent Groups: Psy Rating
+
+The Explorer gains access to a new Psychic Discipline, and may select techniques from this new field of study as his abilities increase. Psykers may access a maximum of three separate Disciplines. For further details, see Chapter VI: Psychic Powers.
 
 #### PsYchIc techNIque
 
-Talent Groups: See Psychic Techniques Either through training or natural development, the Explorer has learned an additional Psychic Technique. Once this Talent has been selected, the Explorer may select one new Psychic Technique in any Discipline he possesses with an xp cost equal to or lower than the Talent’s xp cost. Note that when a Psychic Technique is selected, the Explorer does not have to spend more xp–he spent the required xp when he purchased the Talent. This Talent may be chosen multiple times, each selection granting an additional Technique.
+Talent Groups: See Psychic Techniques
+
+Either through training or natural development, the Explorer has learned an additional Psychic Technique. Once this Talent has been selected, the Explorer may select one new Psychic Technique in any Discipline he possesses with an xp cost equal to or lower than the Talent’s xp cost. Note that when a Psychic Technique is selected, the Explorer does not have to spend more xp–he spent the required xp when he purchased the Talent. This Talent may be chosen multiple times, each selection granting an additional Technique.
 
 #### PuRe faIth
 
@@ -2617,7 +2795,9 @@ The Explorer’s faith in the God Emperor of Mankind, his divine power and grace
 
 #### PuRge the uNcleaN
 
-Prerequisites: Pure Faith The Explorer can focus his faith through words, gestures, and force of will such that a daemon may be cowed or cast out by the power of the Emperor. As a half action, the Explorer may spend a Fate Point to intone holy words to repel a warp entity. Make an opposed Willpower Test against the warp entity. If the Test succeeds, the warp creature is repelled a distance of metres away equal to twice the character’s Willpower Bonus. It cannot approach closer than this distance for 2d5 Rounds. As a full action, the Explorer may spend a Fate Point to
+Prerequisites: Pure Faith
+
+The Explorer can focus his faith through words, gestures, and force of will such that a daemon may be cowed or cast out by the power of the Emperor. As a half action, the Explorer may spend a Fate Point to intone holy words to repel a warp entity. Make an opposed Willpower Test against the warp entity. If the Test succeeds, the warp creature is repelled a distance of metres away equal to twice the character’s Willpower Bonus. It cannot approach closer than this distance for 2d5 Rounds. As a full action, the Explorer may spend a Fate Point to
 
 <!-- page 106 -->
 
@@ -2629,7 +2809,9 @@ The Explorer has practised so frequently with his weapons that they practically 
 
 #### RaPId ReactIoN
 
-Prerequisites: Agility 40 The Explorer has honed his reactions to a razor’s edge, allowing him to act while most stand dumbfounded. When surprised or ambushed, a successful Agility Test allows him to act normally.
+Prerequisites: Agility 40
+
+The Explorer has honed his reactions to a razor’s edge, allowing him to act while most stand dumbfounded. When surprised or ambushed, a successful Agility Test allows him to act normally.
 
 #### RaPId Reload
 
@@ -2641,35 +2823,49 @@ The Explorer’s Warrant of Trade is ancient and hallowed, signed before the Imp
 
 #### ResIstaNce
 
-Talent Groups: Cold, Fear, Heat, Poisons, Psychic Techniques The Explorer’s background, experience, training, exposure, or plain stubbornness has inured him to a particular type of hardship. Each time the Explorer selects this Talent, choose one group. He gains a +10 bonus when making Tests to resist
+Talent Groups: Cold, Fear, Heat, Poisons, Psychic Techniques
+
+The Explorer’s background, experience, training, exposure, or plain stubbornness has inured him to a particular type of hardship. Each time the Explorer selects this Talent, choose one group. He gains a +10 bonus when making Tests to resist
 
 the effects of this group. The GM may wish to approve certain choices or have them justified by the character’s past.
 
 #### RIte of aWe
 
-Prerequisites: Explorator The Omnissiah has augmetically blessed the Explorer’s voice box, allowing him to recite infrasonic liturgies that trigger awe and fear. All humans, regardless of their ability to hear, within a 50-metre radius feel a sense of dread and take a –10 penalty to their next Skill Test. Characters may ignore these effects with a successful Willpower Test. Whilst incanting the rite, the character may not talk or communicate with others. The rite requires two minutes of litanies, and it is considered very bad form to break off the recitation before completion. Humans without auditory implants cannot hear infrasonic sound, and though still affected, will not know the Explorer is speaking.
+Prerequisites: Explorator
+
+The Omnissiah has augmetically blessed the Explorer’s voice box, allowing him to recite infrasonic liturgies that trigger awe and fear. All humans, regardless of their ability to hear, within a 50-metre radius feel a sense of dread and take a –10 penalty to their next Skill Test. Characters may ignore these effects with a successful Willpower Test. Whilst incanting the rite, the character may not talk or communicate with others. The rite requires two minutes of litanies, and it is considered very bad form to break off the recitation before completion. Humans without auditory implants cannot hear infrasonic sound, and though still affected, will not know the Explorer is speaking.
 
 #### RIte of feaR
 
-Prerequisites: Explorator The Explorer’s infrasonic dirges cause terror in the weak. All humans, regardless of their ability to hear, within a 50-metre radius treat the character as if he has a Fear Rating of 1. While incanting the dirge, he may not communicate in any other way. The rite requires two minutes of chanting, and most would not consider halting the incantations prior to their completion. Humans without auditory augmentation cannot hear infrasonic sound, and though still affected, will not know the Explorer is speaking.
+Prerequisites: Explorator
+
+The Explorer’s infrasonic dirges cause terror in the weak. All humans, regardless of their ability to hear, within a 50-metre radius treat the character as if he has a Fear Rating of 1. While incanting the dirge, he may not communicate in any other way. The rite requires two minutes of chanting, and most would not consider halting the incantations prior to their completion. Humans without auditory augmentation cannot hear infrasonic sound, and though still affected, will not know the Explorer is speaking.
 
 #### RIte of PuRe thought
 
-Prerequisites: Explorator The Explorer has replaced the creative half of his brain with sacred cranial circuitry. He can no longer feel emotion, and instead embraces the crystal purity of logic, making him immune to Fear, Pinning and any effects that stem from emotional disturbance. The GM will remove any Mental Disorders that no longer apply, and grant appropriate new ones of equal severity. The character’s fellow Explorers may find him somewhat cold, though other followers of the Omnissiah will rejoice in his newfound freedom.
+Prerequisites: Explorator
+
+The Explorer has replaced the creative half of his brain with sacred cranial circuitry. He can no longer feel emotion, and instead embraces the crystal purity of logic, making him immune to Fear, Pinning and any effects that stem from emotional disturbance. The GM will remove any Mental Disorders that no longer apply, and grant appropriate new ones of equal severity. The character’s fellow Explorers may find him somewhat cold, though other followers of the Omnissiah will rejoice in his newfound freedom.
 
 #### RIte of saNctIoNINg
 
-Prerequisites: Psy Rating, Special The Explorer has been brought before the Emperor and has received a miniscule fraction of His awesome strength, making the character far more resistant to the predations of the Warp. Choose one result on the Psychic Phenomena chart on page 160 (other than Perils of the Warp). When rolling for Psychic Phenomena, the Explorer may substitute his trademark result for the effect rolled on the table, so long as he does not roll Perils of the Warp.
+Prerequisites: Psy Rating, Special
+
+The Explorer has been brought before the Emperor and has received a miniscule fraction of His awesome strength, making the character far more resistant to the predations of the Warp. Choose one result on the Psychic Phenomena chart on page 160 (other than Perils of the Warp). When rolling for Psychic Phenomena, the Explorer may substitute his trademark result for the effect rolled on the table, so long as he does not roll Perils of the Warp.
 
 <!-- page 107 -->
 
 #### RIVal
 
-Talent Groups: Academics, Adepta Sororitas, Adeptus Arbites, Adeptus Mechanicus, Administratum, Astropaths, Ecclesiarchy, Government, Imperial Guard, Imperial Navy, Inquisition, Middle Class, Military, Navigators, Nobility, Rogue Traders, Underworld, Workers Essentially the opposite of Peer on page 103, this Talent represents aggressive competition and some animosity with a particular social group or organisation. The Explorer suffers a –10 penalty to all Fellowship Tests when interacting with the group in question. The GM and player may agree to award this Talent when appropriate to the storyline. This Talent may be removed with an Elite Advance and the approval of the GM if the player has taken suitable actions to earn the trust of the group.
+Talent Groups: Academics, Adepta Sororitas, Adeptus Arbites, Adeptus Mechanicus, Administratum, Astropaths, Ecclesiarchy, Government, Imperial Guard, Imperial Navy, Inquisition, Middle Class, Military, Navigators, Nobility, Rogue Traders, Underworld, Workers
+
+Essentially the opposite of Peer on page 103, this Talent represents aggressive competition and some animosity with a particular social group or organisation. The Explorer suffers a –10 penalty to all Fellowship Tests when interacting with the group in question. The GM and player may agree to award this Talent when appropriate to the storyline. This Talent may be removed with an Elite Advance and the approval of the GM if the player has taken suitable actions to earn the trust of the group.
 
 #### shaRPshooteR
 
-Prerequisites: Ballistic Skill 40, Deadeye Shot The Explorer’s steady hand and eagle eye allow him to place shots exactly where he wants. When making a called shot, he does not incur the normal –20 penalty. This Talent replaces the effects of Deadeye Shot.
+Prerequisites: Ballistic Skill 40, Deadeye Shot
+
+The Explorer’s steady hand and eagle eye allow him to place shots exactly where he wants. When making a called shot, he does not incur the normal –20 penalty. This Talent replaces the effects of Deadeye Shot.
 
 #### souNd coNstItutIoN
 
@@ -2681,19 +2877,27 @@ The Explorer’s fleet feet can propel him faster than his comrades. When taking
 
 #### steP asIde
 
-Prerequisites: Agility 40, Dodge The Explorer can sway his body out of the path of an attack, causing it to pass through thin air. He may make an additional Dodge once per Round. In effect this gives him a second Reaction that may only be used to Dodge, allowing two Dodges in a Turn. However, he may still only attempt a single Dodge against one attack.
+Prerequisites: Agility 40, Dodge
+
+The Explorer can sway his body out of the path of an attack, causing it to pass through thin air. He may make an additional Dodge once per Round. In effect this gives him a second Reaction that may only be used to Dodge, allowing two Dodges in a Turn. However, he may still only attempt a single Dodge against one attack.
 
 #### stRoNg mINded
 
-Prerequisites: Willpower 30, Resistance (Psychic Techniques) The Explorer’s mind acts as a fortress against psychic attacks. He may re-roll failed Willpower Tests to resist any Psychic Techniques that affect his mind. Psychic Techniques that have a physical effect, such as Telekinesis, are unaffected by this Talent.
+Prerequisites: Willpower 30, Resistance (Psychic Techniques)
+
+The Explorer’s mind acts as a fortress against psychic attacks. He may re-roll failed Willpower Tests to resist any Psychic Techniques that affect his mind. Psychic Techniques that have a physical effect, such as Telekinesis, are unaffected by this Talent.
 
 #### suRe stRIke
 
-Prerequisites: Weapon Skill 30 The Explorer can direct his blows far better than most, giving him some control over where they land. When determining hit location for a melee attack, he may use the dice as he rolled them or reverse them, choosing the location he prefers. For example, if Vidor rolls a 37 to hit an Eldar corsair, this would ordinarily strike the Right Leg (73). However, since he has the Sure Strike Talent, he could choose to hit the corsair in the Body (37).
+Prerequisites: Weapon Skill 30
+
+The Explorer can direct his blows far better than most, giving him some control over where they land. When determining hit location for a melee attack, he may use the dice as he rolled them or reverse them, choosing the location he prefers. For example, if Vidor rolls a 37 to hit an Eldar corsair, this would ordinarily strike the Right Leg (73). However, since he has the Sure Strike Talent, he could choose to hit the corsair in the Body (37).
 
 #### sWIft attack
 
-Prerequisites: Weapon Skill 35 The Explorer’s speed and martial ability allow him to land flurries of blows. As a Full Action, he may make two melee attacks on his Turn. If he has the Two-Weapon Wielder Talent and is wielding two melee weapons, he gets the advantage of Swift Attack with only one of the weapons, and a single attack with the other. If he has the Two-Weapon Wielder Talent and is wielding a melee weapon in one hand and a gun in the other, he gets the advantage of Swift Attack with the melee weapon and a single attack with the gun.
+Prerequisites: Weapon Skill 35
+
+The Explorer’s speed and martial ability allow him to land flurries of blows. As a Full Action, he may make two melee attacks on his Turn. If he has the Two-Weapon Wielder Talent and is wielding two melee weapons, he gets the advantage of Swift Attack with only one of the weapons, and a single attack with the other. If he has the Two-Weapon Wielder Talent and is wielding a melee weapon in one hand and a gun in the other, he gets the advantage of Swift Attack with the melee weapon and a single attack with the gun.
 
 <!-- page 108 -->
 
@@ -2703,43 +2907,65 @@ As a Half Action the Explorer may declare that he is attempting a takedown befor
 
 #### taleNted
 
-Talent Groups: Any skill The Explorer has a natural affinity for a particular Skill. He chooses any one Skill and gains +10 bonus to Tests made using that Skill.
+Talent Groups: Any skill
+
+The Explorer has a natural affinity for a particular Skill. He chooses any one Skill and gains +10 bonus to Tests made using that Skill.
 
 #### techNIcal kNock
 
-Prerequisites: Intelligence 30 Either through the ease of long practice, or the proper ritual to appease a weapon’s machine spirit, the Explorer can clear stoppages in weapons. He may un-jam any gun as a Half Action, but may only perform this rite on one weapon per Round. He must touch the weapon to enact this rite.
+Prerequisites: Intelligence 30
+
+Either through the ease of long practice, or the proper ritual to appease a weapon’s machine spirit, the Explorer can clear stoppages in weapons. He may un-jam any gun as a Half Action, but may only perform this rite on one weapon per Round. He must touch the weapon to enact this rite.
 
 #### the emPeRoR PRotects
 
-Prerequisites: Pure Faith The power of the Emperor flows through the Explorer, protecting the faithful and emboldening them to heroism in the face of terrible things. By spending a Fate Point, the character grants himself and a number of allies equal to his Willpower Bonus immunity to the effects of Fear and Pinning. Additionally all ranged or close combat acts made against the character and the specified allies are at a –10 modifier. These benefits last for the duration of the encounter. By burning a Fate point, the character may allow an ally (never himself ) to resist the effects of any single attack, effectively allowing the ally to emerge unscathed as if by a miracle. The Fate point must be burnt once the attack has hit but before Damage has been rolled.
+Prerequisites: Pure Faith
+
+The power of the Emperor flows through the Explorer, protecting the faithful and emboldening them to heroism in the face of terrible things. By spending a Fate Point, the character grants himself and a number of allies equal to his Willpower Bonus immunity to the effects of Fear and Pinning. Additionally all ranged or close combat acts made against the character and the specified allies are at a –10 modifier. These benefits last for the duration of the encounter. By burning a Fate point, the character may allow an ally (never himself ) to resist the effects of any single attack, effectively allowing the ally to emerge unscathed as if by a miracle. The Fate point must be burnt once the attack has hit but before Damage has been rolled.
 
 #### the flesh Is Weak
 
-Prerequisites: Mechanicus Implants The Explorer’s body has undergone significant bionic replacement to the point where he is far more machine than man. This Talent grants the Explorer the Machine Trait (see page 365) with Armour Points equal to the number of times this Talent has been taken. The Explorer may purchase this Talent multiple times in accordance with his Career Advances. In this case, note the number of times this Talent has been taken, such as The Flesh is Weak 3.
+Prerequisites: Mechanicus Implants
+
+The Explorer’s body has undergone significant bionic replacement to the point where he is far more machine than man. This Talent grants the Explorer the Machine Trait (see page 365) with Armour Points equal to the number of times this Talent has been taken. The Explorer may purchase this Talent multiple times in accordance with his Career Advances. In this case, note the number of times this Talent has been taken, such as The Flesh is Weak 3.
 
 #### thRoWN WeaPoN tRaININg
 
-Talent Groups: Universal The Explorer’s mastery of the balance, spin, and weight of thrown weapons makes him a formidable foe at any distance, even if only armed with a knife. The Universal group includes all thrown weapons from the Primitive, Chain, Shock, and Power groups. When a character attempts to use a weapon he does not have the correct Weapon Training Talent for, he suffers a –20 penalty to any relevant Weapon Skill or Ballistic Skill Test.
+Talent Groups: Universal
+
+The Explorer’s mastery of the balance, spin, and weight of thrown weapons makes him a formidable foe at any distance, even if only armed with a knife. The Universal group includes all thrown weapons from the Primitive, Chain, Shock, and Power groups. When a character attempts to use a weapon he does not have the correct Weapon Training Talent for, he suffers a –20 penalty to any relevant Weapon Skill or Ballistic Skill Test.
 
 #### total Recall
 
-Prerequisites: Intelligence 30 Mental conditioning or augmetics enable the Explorer to record and recall great amounts of information, effectively granting him a perfect memory. He can automatically remember trivial facts or pieces of information that might feasibly have picked up in the past. When dealing with more detailed, complex, or obscure facts, such as the deck plans of a space hulk or a complex xeno pictograph, the GM may require an Intelligence Test.
+Prerequisites: Intelligence 30
+
+Mental conditioning or augmetics enable the Explorer to record and recall great amounts of information, effectively granting him a perfect memory. He can automatically remember trivial facts or pieces of information that might feasibly have picked up in the past. When dealing with more detailed, complex, or obscure facts, such as the deck plans of a space hulk or a complex xeno pictograph, the GM may require an Intelligence Test.
 
 #### tRue gRIt
 
-Prerequisites: Toughness 40 The Explorer is able to shrug off wounds that would fell lesser men. Whenever he suffers Critical Damage, halve the result (rounding up).
+Prerequisites: Toughness 40
+
+The Explorer is able to shrug off wounds that would fell lesser men. Whenever he suffers Critical Damage, halve the result (rounding up).
 
 #### tWo-WeaPoN WIeldeR
 
-Talent Groups: Ballistic, Melee Prerequisites: Ballistic Skill 35 or Weapon Skill 35, Agility 35 Years of training allow the Explorer to use a weapon in each hand when needed. When armed with two weapons of the same type, he may spend a Full Action to attack with both. Both tests made to attack with the weapons suffer a –20 penalty (see Chapter IX: Playing the Game for more details on fighting with two weapons). He must possess Two- Weapon Wielder (Melee) and Two-Weapon Wielder (Ballistic) if he wishes to use a gun and hand weapon with this Talent.
+Talent Groups: Ballistic, Melee
+
+Prerequisites: Ballistic Skill 35 or Weapon Skill 35, Agility 35
+
+Years of training allow the Explorer to use a weapon in each hand when needed. When armed with two weapons of the same type, he may spend a Full Action to attack with both. Both tests made to attack with the weapons suffer a –20 penalty (see Chapter IX: Playing the Game for more details on fighting with two weapons). He must possess Two- Weapon Wielder (Melee) and Two-Weapon Wielder (Ballistic) if he wishes to use a gun and hand weapon with this Talent.
 
 #### uNaRmed masteR
 
-Prerequisites: Weapon Skill 45, Agility 40, Unarmed Warrior The Explorer has developed unequalled mastery of unarmed combat techniques. His unarmed combat attacks do 1d10+SB (I) Damage and his attacks no longer have the Primitive quality.
+Prerequisites: Weapon Skill 45, Agility 40, Unarmed Warrior
+
+The Explorer has developed unequalled mastery of unarmed combat techniques. His unarmed combat attacks do 1d10+SB (I) Damage and his attacks no longer have the Primitive quality.
 
 #### uNaRmed WaRRIoR
 
-Prerequisites: Weapons Skill 35, Agility 35 Due to extensive training in unarmed combat, the Explorer’s unarmed combat attacks do 1d10- 3 (+SB) Damage instead of 1d5-3. Because
+Prerequisites: Weapons Skill 35, Agility 35
+
+Due to extensive training in unarmed combat, the Explorer’s unarmed combat attacks do 1d10- 3 (+SB) Damage instead of 1d5-3. Because
 
 <!-- page 109 -->
 
@@ -2755,31 +2981,45 @@ The Explorer’s confidence in the Emperor and his abilities is so strong that h
 
 #### VoId tactIcIaN
 
-Prerequisites: Intelligence 35 The Explorer’s ability to conceptualise three-dimensional space gives him an advantage in starship combat, granting a +10 bonus to Ballistic Skill Tests made to fire a starship’s guns in combat.
+Prerequisites: Intelligence 35
+
+The Explorer’s ability to conceptualise three-dimensional space gives him an advantage in starship combat, granting a +10 bonus to Ballistic Skill Tests made to fire a starship’s guns in combat.
 
 #### Wall of steel
 
-Prerequisites: Agility 35 The Explorer’s skill with blades is so profound that the merest hint of attack allows him to assume a defensive position. He may make one additional Parry per Round, in effect granting a second Reaction that may only be used to Parry. He may only attempt a single Parry against any one attack.
+Prerequisites: Agility 35
+
+The Explorer’s skill with blades is so profound that the merest hint of attack allows him to assume a defensive position. He may make one additional Parry per Round, in effect granting a second Reaction that may only be used to Parry. He may only attempt a single Parry against any one attack.
 
 #### WaRP affINItY
 
-Prerequisites: Psy Rating The Explorer has a special connection to the warp, allowing him to occasionally sense and avoid its less desirable effects as he channels its power. The character may not select this Talent if he has undergone the Rite of Sanctioning. When rolling for Psychic Phenomenon, the Explorer may discard the die roll, suffer 1d5 Corruption Points, and then re-roll with no modifiers.
+Prerequisites: Psy Rating
+
+The Explorer has a special connection to the warp, allowing him to occasionally sense and avoid its less desirable effects as he channels its power. The character may not select this Talent if he has undergone the Rite of Sanctioning. When rolling for Psychic Phenomenon, the Explorer may discard the die roll, suffer 1d5 Corruption Points, and then re-roll with no modifiers.
 
 #### WaRP coNduIt
 
-Prerequisites: Psy Rating, Strong Minded, Willpower 50 The sheer power of the Explorer’s mind allows him to channel much more warp energy than his peers. When pushing, he may add a +1 bonus to his Psy Rating and subtract –10 on any resultant Psychic Phenomenon rolls.
+Prerequisites: Psy Rating, Strong Minded, Willpower 50
+
+The sheer power of the Explorer’s mind allows him to channel much more warp energy than his peers. When pushing, he may add a +1 bonus to his Psy Rating and subtract –10 on any resultant Psychic Phenomenon rolls.
 
 #### WaRP seNse
 
-Prerequisites: Navigator or Psy Rating, Psyniscience Skill, Perception 30 The Explorer’s senses have evolved to perceive the warp in parallel with the physical world, though it requires some concentration to do so. After gaining this Talent, using the Psyniscience Skill requires a Half Action instead of a Full Action.
+Prerequisites: Navigator or Psy Rating, Psyniscience Skill, Perception 30
+
+The Explorer’s senses have evolved to perceive the warp in parallel with the physical world, though it requires some concentration to do so. After gaining this Talent, using the Psyniscience Skill requires a Half Action instead of a Full Action.
 
 #### WhIsPeRs
 
-Prerequisites: Intelligence 45, Fellowship 35 Such is the Explorer’s reputation for having ears everywhere aboard the ship and a finely tuned network of invisible informants that the crew no longer even bothers to keep secrets from him. The Explorer receives a +10 bonus to any Skill Test for Investigation or the Interview special use of the Inquiry Skill.
+Prerequisites: Intelligence 45, Fellowship 35
+
+Such is the Explorer’s reputation for having ears everywhere aboard the ship and a finely tuned network of invisible informants that the crew no longer even bothers to keep secrets from him. The Explorer receives a +10 bonus to any Skill Test for Investigation or the Interview special use of the Inquiry Skill.
 
 #### WRath of the RIghteous
 
-Prerequisites: Pure Faith The Explorer is a killing angel, and he visits the Emperor’s righteous fury on those who deny His dominion over the stars, or who profane that which is sacred. When making an attack, the Explorer may spend a Fate Point to deal an additional 1d5 points of Damage. At any time while the Explorer is attacking, he may burn a Fate Point to trigger Righteous Fury on a single successful attack. The attack automatically deals the maximum Damage for the weapon plus 1d10 points of Damage. If the second roll results in 10, further Damage is possible (see Righteous Fury on page 245).
+Prerequisites: Pure Faith
+
+The Explorer is a killing angel, and he visits the Emperor’s righteous fury on those who deny His dominion over the stars, or who profane that which is sacred. When making an attack, the Explorer may spend a Fate Point to deal an additional 1d5 points of Damage. At any time while the Explorer is attacking, he may burn a Fate Point to trigger Righteous Fury on a single successful attack. The attack automatically deals the maximum Damage for the weapon plus 1d10 points of Damage. If the second roll results in 10, further Damage is possible (see Righteous Fury on page 245).
 
 <!-- page 110 -->
 
@@ -4890,7 +5130,11 @@ encompass, but there are many more that may exist elsewhere, taught by ancient w
 
 #### PsYchIc techNIques
 
-The Basic Techniques for each Psycic Discipline represent the first blunt uses of the individual discipline. Telepathy allows basic communication, usually broadcast only, for example. But with the purchase of the right psychic techniques, a psyker can greatly expand the capability and flexibility of his individual powers. Many of the more advanced techniques draw upon more basic skills, and they will have lesser techniques as requirements. The Psychic Techniques are grouped in trees as they represent different ways to use a psychic power. Some powers lend themselves to diversity, such as Telepathy which has two technique trees below, while others tend to be more direct and less variable, such as Telekinesis. Value: This number represents the amount of xp required to learn the technique. Once the psyker has spent xp to acquire the Psychic Technique Talent, he may learn a single technique of equal or less xp value from a Discipline he has access to and may use it at will. Prerequisites: Some techniques require the psyker to have learned other ways to use his abilities. The psyker must possess the Techniques (or other requirements, if any) listed in order to learn the technique. Focus Power Test: Most techniques require the psyker to succeed at a Focus Power Test to activate. Remember that rolling doubles on the Focus Power Test invokes Psychic Phenomena (see page 160) unless the power is being used at Fettered Psychic Strength. Range: Psychic Techniques have a range in metres (m) or kilometres (km), varying by the strength of the psyker’s Psy Rating (PR).
+The Basic Techniques for each Psycic Discipline represent the first blunt uses of the individual discipline. Telepathy allows basic communication, usually broadcast only, for example. But with the purchase of the right psychic techniques, a psyker can greatly expand the capability and flexibility of his individual powers. Many of the more advanced techniques draw upon more basic skills, and they will have lesser techniques as requirements. The Psychic Techniques are grouped in trees as they represent different ways to use a psychic power. Some powers lend themselves to diversity, such as Telepathy which has two technique trees below, while others tend to be more direct and less variable, such as Telekinesis. Value: This number represents the amount of xp required to learn the technique. Once the psyker has spent xp to acquire the Psychic Technique Talent, he may learn a single technique of equal or less xp value from a Discipline he has access to and may use it at will.
+
+Prerequisites: Some techniques require the psyker to have learned other ways to use his abilities. The psyker must possess the Techniques (or other requirements, if any) listed in order to learn the technique.
+
+Focus Power Test: Most techniques require the psyker to succeed at a Focus Power Test to activate. Remember that rolling doubles on the Focus Power Test invokes Psychic Phenomena (see page 160) unless the power is being used at Fettered Psychic Strength. Range: Psychic Techniques have a range in metres (m) or kilometres (km), varying by the strength of the psyker’s Psy Rating (PR).
 
 #### Discipline Mastery
 
@@ -5092,7 +5336,11 @@ The psyker can send his thoughts into the minds of those around him. This can be
 
 #### Special Power: Astral Telepathy
 
-Value: Free (Astropaths only) Prerequisites: Soul-bound to the Emperor Focus Power Test: Willpower As part of the Soul Binding process, astropaths become able to send and receive messages across vast distances using the warp as a medium. Using astro-telepathic abilities in this way requires careful concentration, meditation, and freedom from distraction, and so cannot be done “on the move,” let alone during combat or strife. Transmitting a message over interstellar distances normally takes 1d5 hours (this time may be adjusted at the GM’s discretion based on the length and complexity of the message). Astropathic communication in this way is a matter of sending and receiving messages that must themselves be encapsulated and encrypted lest they become lost in the warp, hopelessly garbled, or worse yet, intercepted. As a result, messages sent over long distances are often ‘packets’ of information, akin in some ways to letters or brief recordings from the real world absorbed and sent on their way to be (hopefully) caught and possibly relayed on by other astropaths to their intended destination. This process is not instantaneous. However, it is considerably faster than warp travel—an astropathic signal will cross a solar system in moments, across a subsector in hours, a sector in days and, if strong enough, a Segmentum in weeks and so on.
+Value: Free (Astropaths only)
+
+Prerequisites: Soul-bound to the Emperor
+
+Focus Power Test: Willpower As part of the Soul Binding process, astropaths become able to send and receive messages across vast distances using the warp as a medium. Using astro-telepathic abilities in this way requires careful concentration, meditation, and freedom from distraction, and so cannot be done “on the move,” let alone during combat or strife. Transmitting a message over interstellar distances normally takes 1d5 hours (this time may be adjusted at the GM’s discretion based on the length and complexity of the message). Astropathic communication in this way is a matter of sending and receiving messages that must themselves be encapsulated and encrypted lest they become lost in the warp, hopelessly garbled, or worse yet, intercepted. As a result, messages sent over long distances are often ‘packets’ of information, akin in some ways to letters or brief recordings from the real world absorbed and sent on their way to be (hopefully) caught and possibly relayed on by other astropaths to their intended destination. This process is not instantaneous. However, it is considerably faster than warp travel—an astropathic signal will cross a solar system in moments, across a subsector in hours, a sector in days and, if strong enough, a Segmentum in weeks and so on.
 
 An astropath’s “signal strength”—broadly how far in average conditions in the warp he may transmit clearly with a successful focused use of his power—is determined by his Psy Rating (see Table 6–5: Astral Signals). After this distance, unless relayed on, the signal will sharply degrade, imposing a –20 penalty to understand per additional range bracket until it dissolves into nothingness. Picking up an astropathic communication by its intended target within clear range is a Routine (+10) Psyniscience Test for an astropath in a meditative state to receive one, and a Challenging (+0) test for one going about ordinary life, increasing to Hard (–20) if he is in life or death combat or other such distracting circumstances.
 
@@ -5100,7 +5348,11 @@ An astropath’s “signal strength”—broadly how far in average conditions i
 
 #### Mental Bond
 
-Value: 300 xp Prerequisites: Mind Link Focus Power Test: Willpower Range: 1 km x Psy Rating With a successful Focus Power Test, the psyker can create a permanent Fettered Strength telepathic connection to another being. The psyker must succeed at a Difficult (–10) Focus Power Test in order to forge the link, and doing so takes 1d5 hours. If the Test is failed, the psyker must start the process again. If he succeeds, a permanent mental link is formed. No effort is needed to establish or maintain the link, it automatically works as long as the psyker and his target are within range of each other and the psyker wishes to engage
+Value: 300 xp
+
+Prerequisites: Mind Link
+
+Focus Power Test: Willpower Range: 1 km x Psy Rating With a successful Focus Power Test, the psyker can create a permanent Fettered Strength telepathic connection to another being. The psyker must succeed at a Difficult (–10) Focus Power Test in order to forge the link, and doing so takes 1d5 hours. If the Test is failed, the psyker must start the process again. If he succeeds, a permanent mental link is formed. No effort is needed to establish or maintain the link, it automatically works as long as the psyker and his target are within range of each other and the psyker wishes to engage
 
 <!-- page 164 -->
 
@@ -5112,13 +5364,21 @@ it. The psyker can only maintain one Mental Bond at a time. If the target dies, 
 
 #### Mind’s Eye
 
-Value: 200 xp Prerequisites: None Focus Power Test: None This technique allows the psyker to increase the range of all of his Telepathic communications (with the exception of Astrotelepathy) by a factor of 10. Thus, standard Telepathy would have a range of 10km x Psy Rating, Short Range Telepathy would be 100m x Psy Rating, and so forth.
+Value: 200 xp
+
+Prerequisites: None
+
+Focus Power Test: None This technique allows the psyker to increase the range of all of his Telepathic communications (with the exception of Astrotelepathy) by a factor of 10. Thus, standard Telepathy would have a range of 10km x Psy Rating, Short Range Telepathy would be 100m x Psy Rating, and so forth.
 
 #### astRoPathIc RelaYs
 
 #### Mind Link
 
-Value: 200 xp Prerequisites: None Focus Power Test: Willpower Range: 1km x Psy Rating A successful Focus Power Test allows the psyker to create a Fettered Strength telepathic communication link for a number of willing minds up to his Willpower Bonus at the same time. This technique does not require line of sight.
+Value: 200 xp
+
+Prerequisites: None
+
+Focus Power Test: Willpower Range: 1km x Psy Rating A successful Focus Power Test allows the psyker to create a Fettered Strength telepathic communication link for a number of willing minds up to his Willpower Bonus at the same time. This technique does not require line of sight.
 
 Astropathic relays are techno-arcane installations found both aboard major star vessels and in spires and facilities on important worlds designed to boost an astropath’s gifts. Sending and receiving from a relay provides an astropath with the following benefits. Astropathic Choir: For each astropath in the choir assisting the sending astropath, the sending astropath’s Psy Rating for transmission is boosted by +1 to a maximum of +5. However, weaker astropaths are at risk of burn out. If a signal is sent at the Push Psychic Strength, the astropath suffers a +20 on any rolls on the Psychic Phenomena or Perils of the Warp charts. Dispersal Scoop: +10 to Psyniscience tests to detect astral signals. Hexagrammatic Warding: All rolls on the Psychic Phenomena and Perils of the Warp Charts are at –10. The following table displays the base time for an astrotelepathic message to reach its destination, the distance that such a message travels, the required Psy Rating one needs to send it, and the Focus Power Test difficulty for doing so.
 
@@ -5156,17 +5416,27 @@ The psyker may plunder the target’s mind at will. Any information contained in
 
 #### Mind Probe
 
-Value: 200 xp Prerequisites: None Focus Power Test: Opposed Willpower Range: 1m x Psy Rating This technique allows the psyker to peel back the layers of another’s mind to read the basic surface thoughts and beyond. It takes 5 rounds of sustained effort to complete the mind probe. The psyker must win an Opposed Willpower Test to successfully establish the forced link to the target’s mind. Each Round, the psyker digs successively deeper into the subject’s consciousness. If the psyker wins the Opposed Willpower Test, he gleans certain information from the target’s mind, depending on what level of contact he has achieved (see Table 6–6: Mind Probe). If the psyker fails the Opposed Willpower Test, the probe is rebuffed, the technique fails, and the psyker suffers one level of Fatigue for every degree of failure. This is also not a gentle process, brute force is a factor, and the target will be aware that his mind is being plundered. However, the psyker retains any knowledge he received at each level he successfully attained. If the psyker wants to perform the Probe without the target’s knowledge, then the psyker takes a –20 penalty to the Opposed Willpower Test and can only use this technique at the Fettered Psychic Strength.
+Value: 200 xp
+
+Prerequisites: None
+
+Focus Power Test: Opposed Willpower Range: 1m x Psy Rating This technique allows the psyker to peel back the layers of another’s mind to read the basic surface thoughts and beyond. It takes 5 rounds of sustained effort to complete the mind probe. The psyker must win an Opposed Willpower Test to successfully establish the forced link to the target’s mind. Each Round, the psyker digs successively deeper into the subject’s consciousness. If the psyker wins the Opposed Willpower Test, he gleans certain information from the target’s mind, depending on what level of contact he has achieved (see Table 6–6: Mind Probe). If the psyker fails the Opposed Willpower Test, the probe is rebuffed, the technique fails, and the psyker suffers one level of Fatigue for every degree of failure. This is also not a gentle process, brute force is a factor, and the target will be aware that his mind is being plundered. However, the psyker retains any knowledge he received at each level he successfully attained. If the psyker wants to perform the Probe without the target’s knowledge, then the psyker takes a –20 penalty to the Opposed Willpower Test and can only use this technique at the Fettered Psychic Strength.
 
 #### Mind Scan
 
-Value: 300 xp Prerequisites: Mind’s Eye, Mind Probe Focus Power Test: Willpower Range: 250m x Psy Rating The psyker extends his mind to contact and identify other sentient minds within range. This technique does not require line of sight, enabling the psyker to garner impressions and information about the consciousnesses within range. The information the psyker receives from this technique is based on the degrees of success from the Focus Power Test: One Success: The psyker gains a crude impression of the number of conscious minds in his range and his general position in
+Value: 300 xp
+
+Prerequisites: Mind’s Eye, Mind Probe
+
+Focus Power Test: Willpower Range: 250m x Psy Rating The psyker extends his mind to contact and identify other sentient minds within range. This technique does not require line of sight, enabling the psyker to garner impressions and information about the consciousnesses within range. The information the psyker receives from this technique is based on the degrees of success from the Focus Power Test: One Success: The psyker gains a crude impression of the number of conscious minds in his range and his general position in
 
 relation to them. Two Successes: The psyker knows the number, general location and relative ‘strength’ of conscious minds within the area of effect, and may determine if those minds are themselves psykers with a successful Challenging (+0) Psyniscience Test. Three Successes: As per two successes, plus the psyker may attempt to initiate telepathic communication with any of the minds he has sensed in the area. Four or More Successes: As per three successes, plus the psyker may attempt to carry out a Mind Probe on one of the minds he has sensed in the area. Untouchables, mindless creatures—such as servitors or robots—and other psychically inert creatures are invisible to Mind Scan. Also, individuals with the Resistance (Psychic Techniques) Talent inflict a –10 penalty on the Psyker’s Focus Power Test (the penalty does not stack with itself ). Other creatures or individuals that are resistant to psychic powers may be hidden entirely at the GM’s discretion.
 
 #### Psychic Scream
 
-Value: 300 xp Prerequisites: Mind Probe Focus Power Test: Willpower Range: 5m x Psy Rating
+Value: 300 xp
+
+Prerequisites: Mind Probe Focus Power Test: Willpower Range: 5m x Psy Rating
 
 By focusing all of his will behind one massive psychic scream, the psyker can injure or stun an opponent out to a range of 5m x Psy Rating. The psyker must pass a Focus Power Test to hit his target, and deals 1d10 Impact Damage (with a bonus of +1 per Psy Rating) with the Shocking quality (see page 116). The target suffers a penalty to his Toughness Test to resist Stunning equal to –5 times the psyker’s Psy Rating. If the target fails the Toughness Test, he is stunned for a number of rounds equal to half of the psyker’s Psy Rating (rounding up).
 
@@ -5174,31 +5444,55 @@ By focusing all of his will behind one massive psychic scream, the psyker can in
 
 #### Short Range Telepathy
 
-Value: 100 xp Prerequisites: None Focus Power Test: Willpower Range: 10m x Psy Rating A successful Focus Power Test allows the psyker to establish and maintain a single telepathic connection to another character at Unfettered Psychic Strength. However, using this ability does not provoke Psychic Phenomena.
+Value: 100 xp
+
+Prerequisites: None
+
+Focus Power Test: Willpower Range: 10m x Psy Rating A successful Focus Power Test allows the psyker to establish and maintain a single telepathic connection to another character at Unfettered Psychic Strength. However, using this ability does not provoke Psychic Phenomena.
 
 #### Terrify
 
-Value: 200 xp Prerequisites: Mind Probe Focus Power Test: Willpower Range: 5m x Psy Rating By using his psychic abilities to intrude forcefully on another mind, the psyker assails his target with raw fear and horrific imagery. If the psyker succeeds at the Focus Power Test, the target is affected as if the psyker possessed the Fear (1) Trait. The psyker may increase the level of the Fear Trait by 1 for every 3 Psy Rating he uses in the Focus Power Test.
+Value: 200 xp
+
+Prerequisites: Mind Probe
+
+Focus Power Test: Willpower Range: 5m x Psy Rating By using his psychic abilities to intrude forcefully on another mind, the psyker assails his target with raw fear and horrific imagery. If the psyker succeeds at the Focus Power Test, the target is affected as if the psyker possessed the Fear (1) Trait. The psyker may increase the level of the Fear Trait by 1 for every 3 Psy Rating he uses in the Focus Power Test.
 
 #### Telepathic Domination Techniques
 
 #### Beastmaster
 
-Value: 200 xp Prerequisites: None Focus Power Test: Opposed Willpower Range: 5m x Psy Rating The psyker can establish rudimentary control over animals. He can affect a number of animals (creatures with the Bestial trait) equal to his Psy Rating, and if the psyker succeeds at the Opposed Willpower Test, the target animals must follow his psychic commands. Each round, the psyker may spend a Reaction to give a single animal a simple command such as “Come here”, “Guard me,” “Run,” “Attack,” and so forth. The animal will do its best to follow the command. If the animal feels threatened, becomes injured, or is commanded to act in manner contrary to its nature, it may make a further Opposed Willpower Test against the psyker with a +10 bonus to break free of the psyker’s control. How the animal reacts if it breaks free depends largely on how the psyker treated the animal.
+Value: 200 xp
+
+Prerequisites: None
+
+Focus Power Test: Opposed Willpower Range: 5m x Psy Rating The psyker can establish rudimentary control over animals. He can affect a number of animals (creatures with the Bestial trait) equal to his Psy Rating, and if the psyker succeeds at the Opposed Willpower Test, the target animals must follow his psychic commands. Each round, the psyker may spend a Reaction to give a single animal a simple command such as “Come here”, “Guard me,” “Run,” “Attack,” and so forth. The animal will do its best to follow the command. If the animal feels threatened, becomes injured, or is commanded to act in manner contrary to its nature, it may make a further Opposed Willpower Test against the psyker with a +10 bonus to break free of the psyker’s control. How the animal reacts if it breaks free depends largely on how the psyker treated the animal.
 
 Table 6–7: Telepathic Domination Techniques
 
 #### Compel
 
-Value: 200 xp Prerequisites: Delude Focus Power Test: Opposed Willpower Range: 5m x Psy Rating The next level of compulsion, this technique allows the psyker to force others to briefly act against their will. The psyker makes an Opposed Willpower Test against the target. If the psyker succeeds, the target must follow his commands. The commands must be simple and achievable in one round. Some examples include “Flee,” “Fall,” “Attack the closest target,” and so forth. If the command is a potentially suicidal act, the target gets a +20 to his Opposed Willpower Test.
+Value: 200 xp
+
+Prerequisites: Delude
+
+Focus Power Test: Opposed Willpower Range: 5m x Psy Rating The next level of compulsion, this technique allows the psyker to force others to briefly act against their will. The psyker makes an Opposed Willpower Test against the target. If the psyker succeeds, the target must follow his commands. The commands must be simple and achievable in one round. Some examples include “Flee,” “Fall,” “Attack the closest target,” and so forth. If the command is a potentially suicidal act, the target gets a +20 to his Opposed Willpower Test.
 
 #### Delude
 
-Value: 100 xp Prerequisites: None Focus Power Test: Opposed Willpower Range: 1m x Psy Rating One of the simpler Telepathic tricks, Delude allows the psyker to subtly mask his intentions and manipulate others into reacting favourably to him for a short time. The psyker makes an Opposed Willpower Test against the target. If the psyker succeeds, the target will find the psyker to be a person deserving of respect and react positively to any friendly overtures he makes. For as long as the psyker maintains this power, he gains a +30 bonus to all Interaction Skill Tests against the target. Note that this technique is not ‘mind control’ as such and the psyker cannot force others to act against their better judgement, harm themselves, nor hide acts of overt hostility by the psyker.
+Value: 100 xp
+
+Prerequisites: None
+
+Focus Power Test: Opposed Willpower Range: 1m x Psy Rating One of the simpler Telepathic tricks, Delude allows the psyker to subtly mask his intentions and manipulate others into reacting favourably to him for a short time. The psyker makes an Opposed Willpower Test against the target. If the psyker succeeds, the target will find the psyker to be a person deserving of respect and react positively to any friendly overtures he makes. For as long as the psyker maintains this power, he gains a +30 bonus to all Interaction Skill Tests against the target. Note that this technique is not ‘mind control’ as such and the psyker cannot force others to act against their better judgement, harm themselves, nor hide acts of overt hostility by the psyker.
 
 #### Dominate
 
-Value: 300 xp Prerequisites: Sensory Deprivation Focus Power Test: Opposed Willpower Range: 5m x Psy Rating The psyker has gained the most infamous power attributed to witches and renegades, the control of another’s mind. The psyker makes an Opposed Willpower Test against the target. If the psyker succeeds, the target is controlled as if he were a puppet. For as long as the psyker maintains the power, he can divide his Actions between himself and the target. The dominated target uses its own Characteristics, but at a –10
+Value: 300 xp
+
+Prerequisites: Sensory Deprivation
+
+Focus Power Test: Opposed Willpower Range: 5m x Psy Rating The psyker has gained the most infamous power attributed to witches and renegades, the control of another’s mind. The psyker makes an Opposed Willpower Test against the target. If the psyker succeeds, the target is controlled as if he were a puppet. For as long as the psyker maintains the power, he can divide his Actions between himself and the target. The dominated target uses its own Characteristics, but at a –10
 
 Name Focus Time Sustain xp Value Focus Power Test Inspire Half Action Yes 100 Willpower Delude Half Action Yes 100 Opposed Willpower Beastmaster Half Action Yes 200 Opposed Willpower Compel Half Action No 200 Opposed Willpower Sensory Deprivation Half Action Yes 200 Opposed Willpower Dominate Half Action Yes 300 Opposed Willpower Puppet Master Full Action Yes 300 Opposed Willpower Reprogram Full Action Yes 500 Opposed Willpower
 
@@ -5224,17 +5518,29 @@ penalty to all Tests—except Opposed Willpower Tests—due to the crudity of th
 
 #### Inspire
 
-Value: 100 xp Prerequisites: None Focus Power Test: Willpower Range: 2m x Psy Rating The psyker can bolster his comrades by sending out waves of reassurance and martial spite. A number of targets equal to the psyker’s Psy Rating (including the psyker himself ) may immediately overcome the effects of Pinning and gain a +10 bonus to all Willpower rolls to resist Fear. This effect lasts as long as the targets stay within range of the psyker and the psyker maintains the power.
+Value: 100 xp
+
+Prerequisites: None
+
+Focus Power Test: Willpower Range: 2m x Psy Rating The psyker can bolster his comrades by sending out waves of reassurance and martial spite. A number of targets equal to the psyker’s Psy Rating (including the psyker himself ) may immediately overcome the effects of Pinning and gain a +10 bonus to all Willpower rolls to resist Fear. This effect lasts as long as the targets stay within range of the psyker and the psyker maintains the power.
 
 #### Puppet Master
 
-Value: 300 xp Prerequisites: Dominate Focus Power Test: Opposed Willpower Range: 1 km x Psy Rating This rare and dreaded power takes psychic domination to its final expression. The psyker makes an Opposed Willpower Test against the target—in this Test, the psyker suffers a –10 penalty. If the psyker wins, the target’s body is completely under his control. The psyker’s mind leaves his body behind to take over the victim’s body completely, whilst the victim’s consciousness is suppressed into a nightmarish dream state. The psyker’s own body is vulnerable during this time, as if he were in a deep sleep. The psyker may end this power at any time but suffers 1d5 Fatigue levels for doing so. The possessed target retains its prior physical characteristics (Weapon Skill, Ballistic Skill, Strength, Toughness, and Agility), but its mental characteristics (Intelligence, Willpower, and Fellowship) are those of the psyker. The psyker in control of the body may use either his skills or the target’s at a –10 penalty. Any action deemed suicidal
+Value: 300 xp
+
+Prerequisites: Dominate
+
+Focus Power Test: Opposed Willpower Range: 1 km x Psy Rating This rare and dreaded power takes psychic domination to its final expression. The psyker makes an Opposed Willpower Test against the target—in this Test, the psyker suffers a –10 penalty. If the psyker wins, the target’s body is completely under his control. The psyker’s mind leaves his body behind to take over the victim’s body completely, whilst the victim’s consciousness is suppressed into a nightmarish dream state. The psyker’s own body is vulnerable during this time, as if he were in a deep sleep. The psyker may end this power at any time but suffers 1d5 Fatigue levels for doing so. The possessed target retains its prior physical characteristics (Weapon Skill, Ballistic Skill, Strength, Toughness, and Agility), but its mental characteristics (Intelligence, Willpower, and Fellowship) are those of the psyker. The psyker in control of the body may use either his skills or the target’s at a –10 penalty. Any action deemed suicidal
 
 forces another Opposed Willpower Test to try and break the hold. However, the target is now suffering a –10 penalty rather than the psyker. Should the target’s body be killed, the psyker’s consciousness is hurled violently out of the dying vessel, suffering 1d5 Wounds—these Wounds bypass all defences—and 1d10 Insanity Points. If the distance between the psyker and his victim reaches beyond the technique’s range, the link is severed, and the psyker returns to his own body whilst suffering 1d5 Fatigue levels in the process.
 
 #### Reprogram
 
-Value: 500 xp Prerequisites: Dominate, Mind Probe Focus Power Test: Opposed Willpower Range: 1m Requiring utmost skill and experience, this technique enables the psyker to enter into another mind and completely reprogram the contents, insidiously reshaping its memories and experiences as he desires. This can be something as simple as an engram designed to fool casual searches by other telepaths, or something more crafted and elaborate to remake an entire personality and constructed as ‘false self ’ the unfortunate victim will believe to be true. The briefest expression of this power takes 2d5 rounds. The psyker must win an Opposed Willpower Test against the victim, delving one level deeper into the target’s mind with every two degrees of success. If the target wins, he rejects the reprogramming and forces the psyker out ending the procedure and inflicting a Fatigue level on the psyker, who may not re-attempt this technique for 1d5 hours. This is also not a gentle process, and the target will be aware that his mind is being reordered until the reprogramming is successful, at which point the reprogramming itself will be forgotten as an event, buried deep in the subject’s unconscious mind. For every 2 Psy Rating the psyker uses, he gains a +10 bonus to the Opposed Willpower Test. The effects of Reprogramming are permanent unless they are forcibly broken down (see The Danger of Paradox section). At the end of this process, the psyker’s results will depend on the amount of successes he has achieved.
+Value: 500 xp
+
+Prerequisites: Dominate, Mind Probe
+
+Focus Power Test: Opposed Willpower Range: 1m Requiring utmost skill and experience, this technique enables the psyker to enter into another mind and completely reprogram the contents, insidiously reshaping its memories and experiences as he desires. This can be something as simple as an engram designed to fool casual searches by other telepaths, or something more crafted and elaborate to remake an entire personality and constructed as ‘false self ’ the unfortunate victim will believe to be true. The briefest expression of this power takes 2d5 rounds. The psyker must win an Opposed Willpower Test against the victim, delving one level deeper into the target’s mind with every two degrees of success. If the target wins, he rejects the reprogramming and forces the psyker out ending the procedure and inflicting a Fatigue level on the psyker, who may not re-attempt this technique for 1d5 hours. This is also not a gentle process, and the target will be aware that his mind is being reordered until the reprogramming is successful, at which point the reprogramming itself will be forgotten as an event, buried deep in the subject’s unconscious mind. For every 2 Psy Rating the psyker uses, he gains a +10 bonus to the Opposed Willpower Test. The effects of Reprogramming are permanent unless they are forcibly broken down (see The Danger of Paradox section). At the end of this process, the psyker’s results will depend on the amount of successes he has achieved.
 
 <!-- page 168 -->
 
@@ -5242,7 +5548,11 @@ Major Reprogramming: Given extensive time, effort and the malign will to do so, 
 
 #### Sensory Deprivation
 
-Value: 200 xp Prerequisites: Compel Focus Power Test: Opposed Willpower Range: 10m x Psy Rating The psyker has learned how to block the messages of the target’s senses. The psyker makes an Opposed Willpower Test against the target. If he succeeds, the target is struck deaf, blind, and is unable to scent or taste for as long as the psyker maintains the power plus 1d5 rounds. This power can also be used as a crude form of effective ‘invisibility’ allowing the psyker to pass unnoticed to sight or sound. The psyker selects a number of targets equal to his Willpower Bonus and selects which single sense he wishes to suppress. This must be the same sense for each target. Each target must make an Opposed Willpower Test. Those that fail notice nothing out of the ordinary, and the sensory information is successfully masked by the psyker until he stops maintaining the power.
+Value: 200 xp
+
+Prerequisites: Compel
+
+Focus Power Test: Opposed Willpower Range: 10m x Psy Rating The psyker has learned how to block the messages of the target’s senses. The psyker makes an Opposed Willpower Test against the target. If he succeeds, the target is struck deaf, blind, and is unable to scent or taste for as long as the psyker maintains the power plus 1d5 rounds. This power can also be used as a crude form of effective ‘invisibility’ allowing the psyker to pass unnoticed to sight or sound. The psyker selects a number of targets equal to his Willpower Bonus and selects which single sense he wishes to suppress. This must be the same sense for each target. Each target must make an Opposed Willpower Test. Those that fail notice nothing out of the ordinary, and the sensory information is successfully masked by the psyker until he stops maintaining the power.
 
 <!-- page 169 -->
 
@@ -5266,7 +5576,11 @@ Degrees of Success Result
 
 #### Augury
 
-Value: 200 xp Prerequisites: Foreshadow Focus Power Test: Psyniscience Range: 1m By reading the Emperor’s Tarot for a specific individual, the psyker can grant insight into what troubles lay ahead. A specific question must be asked, though it can be as detailed as “What must we overcome to defeat the xenos on Choir?” or as broad as “How can I turn a greater profit?” After that, the psyker will read the Emperor’s Tarot for the subject as they both concentrate on the question asked. At the end of this time, typically 30 minutes—though some readings take longer to interpret—the psyker makes a Psyniscience Test. Every two degrees of success reveals more information. However, any rolls on the Psychic Phenemona chart that are provoked from this technique also add +10.
+Value: 200 xp
+
+Prerequisites: Foreshadow
+
+Focus Power Test: Psyniscience Range: 1m By reading the Emperor’s Tarot for a specific individual, the psyker can grant insight into what troubles lay ahead. A specific question must be asked, though it can be as detailed as “What must we overcome to defeat the xenos on Choir?” or as broad as “How can I turn a greater profit?” After that, the psyker will read the Emperor’s Tarot for the subject as they both concentrate on the question asked. At the end of this time, typically 30 minutes—though some readings take longer to interpret—the psyker makes a Psyniscience Test. Every two degrees of success reveals more information. However, any rolls on the Psychic Phenemona chart that are provoked from this technique also add +10.
 
 The psyker gains superficial impressions about the target person. This includes the three strongest emotions the target is currently experiencing, his race, whether or not he has any psychic powers, and a rough idea of his state of mental and physical health (No numbers, just good, poor, weak, etc.). Lastly, it determines if the target is an untouchable–naturally, in this case, the psyker receives no further information, including the effects from this technique!
 
@@ -5312,11 +5626,19 @@ sentence of advice to the subject about the clearest path to his answer.
 
 #### blessed by the Emperor
 
-Value: 300 xp Prerequisites: Divining the Future Focus Power Test: Psyniscience Range: 5m x Psy Rating At this level of skill, the psyker has learned how to explore multiple outcomes to different choices and actions, and to be able to sort through them to choose the safest course. The psyker must succeed at a Focus Power Test. If successful, the psyker gains a +20 bonus to all Weapon Skill and Ballistic Skill Tests, and Ballistic Skill Tests against him are at a –30 penalty. Additionally, he can shout warnings to his comrades within 5m x Psy Rating and warn them of incoming attacks. Allies beyond this range are outside of the scope of his power to foresee. All Ballistic Skill Tests against those so warned suffer a –10 penalty. This technique may not be used at the Fettered Psychic Strength.
+Value: 300 xp
+
+Prerequisites: Divining the Future
+
+Focus Power Test: Psyniscience Range: 5m x Psy Rating At this level of skill, the psyker has learned how to explore multiple outcomes to different choices and actions, and to be able to sort through them to choose the safest course. The psyker must succeed at a Focus Power Test. If successful, the psyker gains a +20 bonus to all Weapon Skill and Ballistic Skill Tests, and Ballistic Skill Tests against him are at a –30 penalty. Additionally, he can shout warnings to his comrades within 5m x Psy Rating and warn them of incoming attacks. Allies beyond this range are outside of the scope of his power to foresee. All Ballistic Skill Tests against those so warned suffer a –10 penalty. This technique may not be used at the Fettered Psychic Strength.
 
 #### Divining the Future
 
-Value: 200 xp Prerequisites: Augury Focus Power Test: Psyniscience Range: Personal Divining the Future represents the psyker’s growing affinity for the Emperor’s Tarot, and his ability to access answers about the future with greater speed and precision. Just like Augury,
+Value: 200 xp
+
+Prerequisites: Augury
+
+Focus Power Test: Psyniscience Range: Personal Divining the Future represents the psyker’s growing affinity for the Emperor’s Tarot, and his ability to access answers about the future with greater speed and precision. Just like Augury,
 
 Table 6–12: Divining The Future
 
@@ -5326,15 +5648,27 @@ a specific question must be asked, though it can be as detailed as “When will 
 
 #### Foreshadow
 
-Value: 100 xp Prerequisites: None Focus Power Test: Willpower Range: Personal Peering in to the future for a brief instant, the psyker is able to see possible outcomes and potential dangers. Until the end of the next turn, the psyker gains a +30 bonus to one skill roll. This power must be used at the Unfettered Psychic Strength.
+Value: 100 xp
+
+Prerequisites: None
+
+Focus Power Test: Willpower Range: Personal Peering in to the future for a brief instant, the psyker is able to see possible outcomes and potential dangers. Until the end of the next turn, the psyker gains a +30 bonus to one skill roll. This power must be used at the Unfettered Psychic Strength.
 
 #### In Harm’s Way
 
-Value: 200 xp Prerequisites: None Focus Power Test: Willpower Range: Personal By taking a deep look into the near future, the psyker can anticipate the actions of his enemies. Until the end of the next turn, the psyker gains a +20 bonus to all Weapon Skill and Ballistic Skill Tests. Moreover, all Ballistic Skill tests made against him are at a –20 penalty. This power must be used at the Unfettered Psychic Strength.
+Value: 200 xp
+
+Prerequisites: None
+
+Focus Power Test: Willpower Range: Personal By taking a deep look into the near future, the psyker can anticipate the actions of his enemies. Until the end of the next turn, the psyker gains a +20 bonus to all Weapon Skill and Ballistic Skill Tests. Moreover, all Ballistic Skill tests made against him are at a –20 penalty. This power must be used at the Unfettered Psychic Strength.
 
 #### Psycholocation
 
-Value: 100 xp Prerequisites: None Focus Power Test: Psyniscience Range: 1km x Psy Rating By succeeding at a Psyniscience Test, the psyker can locate and track down a single object or person in his immediate vicinity. The psyker can find anything, but there must be some degree of familiarity. Touching a lock and trying to find the key to that lock is fine, but just thinking “I want a key”
+Value: 100 xp
+
+Prerequisites: None
+
+Focus Power Test: Psyniscience Range: 1km x Psy Rating By succeeding at a Psyniscience Test, the psyker can locate and track down a single object or person in his immediate vicinity. The psyker can find anything, but there must be some degree of familiarity. Touching a lock and trying to find the key to that lock is fine, but just thinking “I want a key”
 
 0 Opposition:The psyker can determine the greatest opposition that the subject will face.
 
@@ -5364,7 +5698,11 @@ without a corresponding lock will not work. In the same vein, the psyker must ha
 
 #### Psychometry
 
-Value: 200 xp Prerequisites: Augury Focus Power Test: Psyniscience Range: 1m x Psy Rating radius Learning to read the Tarot is in part the act of learning to divine the Emperor’s word from psychic impressions. Refining this skill allows the psyker to learn more about others from the crude psychic traces they leave behind on objects and places in the world around them. In its simplest form, the psyker can gain rough impressions from an object or a general area by maintaining physical contact and making a Psyniscience Test. More information beyond the strongest emotions requires time, and the longer the psyker stays in a given area, the more information he can ascertain. These numbers are modified by the raw strength of the psyker, and he may subtract a number of rounds equal to his Psy Rating from each result level. Example: A psyker with Psy Rating 5 will get the first result in 5 rounds, the second result in 10, etc.
+Value: 200 xp
+
+Prerequisites: Augury
+
+Focus Power Test: Psyniscience Range: 1m x Psy Rating radius Learning to read the Tarot is in part the act of learning to divine the Emperor’s word from psychic impressions. Refining this skill allows the psyker to learn more about others from the crude psychic traces they leave behind on objects and places in the world around them. In its simplest form, the psyker can gain rough impressions from an object or a general area by maintaining physical contact and making a Psyniscience Test. More information beyond the strongest emotions requires time, and the longer the psyker stays in a given area, the more information he can ascertain. These numbers are modified by the raw strength of the psyker, and he may subtract a number of rounds equal to his Psy Rating from each result level. Example: A psyker with Psy Rating 5 will get the first result in 5 rounds, the second result in 10, etc.
 
 Table 6–14: Psychometry
 
@@ -5384,7 +5722,11 @@ The psyker discovers an additional fact about the +10 person as determined by th
 
 #### Walking the Path
 
-Value: 200 xp Prerequisites: Divining the Future Focus Power Test: Psyniscience Range: Personal (1m x Psy Rating) At this level of skill, the psyker has learned how to explore multiple outcomes to different choices and actions, and to be able to sort through them in less than a heartbeat. The psyker must succeed at a Focus Power Test. If successful, the psyker gains a +10 bonus to all Weapon Skill and Ballistic Skill Tests, and Ballistic Skill Tests against him are at a –20 penalty—these benefits apply for one round, unless the psyker sustains this technique. Additionally, he can see glimpses of the dangers in his immediate vicinity and shout warnings to his comrades within 1m x Psy Rating to warn them of incoming attacks. Allies beyond this range are outside of the scope of his power to foresee. All Ballistic Attacks against those so warned suffer a –5 penalty. This technique may not be used at the Fettered Psychic Strength.
+Value: 200 xp
+
+Prerequisites: Divining the Future
+
+Focus Power Test: Psyniscience Range: Personal (1m x Psy Rating) At this level of skill, the psyker has learned how to explore multiple outcomes to different choices and actions, and to be able to sort through them in less than a heartbeat. The psyker must succeed at a Focus Power Test. If successful, the psyker gains a +10 bonus to all Weapon Skill and Ballistic Skill Tests, and Ballistic Skill Tests against him are at a –20 penalty—these benefits apply for one round, unless the psyker sustains this technique. Additionally, he can see glimpses of the dangers in his immediate vicinity and shout warnings to his comrades within 1m x Psy Rating to warn them of incoming attacks. Allies beyond this range are outside of the scope of his power to foresee. All Ballistic Attacks against those so warned suffer a –5 penalty. This technique may not be used at the Fettered Psychic Strength.
 
 <!-- page 172 -->
 
@@ -5402,19 +5744,35 @@ Table 6–15: Telekinetic Force Techniques
 
 #### Precision Telekinesis
 
-Value: 100 xp Prerequisites: None Focus Power Test: Willpower Range: 5m x Psy Rating Unlike the first gross manipulations of Telekinesis, this allows the psyker to fine tune his ability until he can do anything at range that he could do with his bare hands. In any situation where the task in question would require a Characteristic Test, the psyker substitutes Willpower instead. The psyker’s Psy Rating substitutes for his Strength Bonus when using this technique.
+Value: 100 xp
+
+Prerequisites: None
+
+Focus Power Test: Willpower Range: 5m x Psy Rating Unlike the first gross manipulations of Telekinesis, this allows the psyker to fine tune his ability until he can do anything at range that he could do with his bare hands. In any situation where the task in question would require a Characteristic Test, the psyker substitutes Willpower instead. The psyker’s Psy Rating substitutes for his Strength Bonus when using this technique.
 
 #### Force Bolt
 
-Value: 100 xp Prerequisites: None Focus Power Test: Willpower Range: 10m x Psy Rating The psyker can hurl a bolt of force at an opponent. The psyker makes a Ballistic Skill Test to hit the target, and deals 1d10 Impact Damage with a bonus of +2 Damage per Psy Rating.
+Value: 100 xp
+
+Prerequisites: None
+
+Focus Power Test: Willpower Range: 10m x Psy Rating The psyker can hurl a bolt of force at an opponent. The psyker makes a Ballistic Skill Test to hit the target, and deals 1d10 Impact Damage with a bonus of +2 Damage per Psy Rating.
 
 #### Telekinetic Crush
 
-Value: 200 xp Prerequisites: None Focus Power Test: Opposed Willpower Range: 10m x Psy Rating The psyker can wrap a target in crushing bands of force. Make an Opposed Test, pitting the psyker’s Willpower against the target’s Toughness. If the psyker wins, he may inflict 1d10 Impact Damage with a bonus of +1 Damage per Psy Rating. The psyker may also Grapple the opponent (see page 240), substituting his Willpower bonus for his Strength bonus.
+Value: 200 xp
+
+Prerequisites: None
+
+Focus Power Test: Opposed Willpower Range: 10m x Psy Rating The psyker can wrap a target in crushing bands of force. Make an Opposed Test, pitting the psyker’s Willpower against the target’s Toughness. If the psyker wins, he may inflict 1d10 Impact Damage with a bonus of +1 Damage per Psy Rating. The psyker may also Grapple the opponent (see page 240), substituting his Willpower bonus for his Strength bonus.
 
 #### Telekinetic Weapon
 
-Value: 200 xp Prerequisites: Force Bolt Focus Power Test: Willpower Range: Personal Shaping the force of the psyker’s mind into a blade of destructive force, the Telekinetic Weapon is a powerful manifestation of
+Value: 200 xp
+
+Prerequisites: Force Bolt
+
+Focus Power Test: Willpower Range: Personal Shaping the force of the psyker’s mind into a blade of destructive force, the Telekinetic Weapon is a powerful manifestation of
 
 Name Focus Time Sustain xp Value Focus Power Test Precision Telekinesis Half Action Yes 100 No/Willpower Force Bolt Half Action No 100 Willpower Telekinetic Crush Half Action No 200 Opposed Willpower Telekinetic Weapon Half Action Yes 200 Willpower Telekinetic Shield Half Action Yes 200 No Force Shards Half Action Yes 400 Willpower Storm of Force Full Action Yes 500 Willpower
 
@@ -5424,11 +5782,19 @@ the psyker’s discipline and control. The Telekinetic Weapon counts as a sword 
 
 #### Telekinetic Shield
 
-Value: 200 xp Prerequisites: Telekinetic Crush Focus Power Test: Willpower Range: Personal The psyker can create a field of telekinetic energy for selfdefence. The form-fitting shield grants the psyker 1 point of AP per Psy Rating—this technique lasts for one round unless the psyker chooses to sustain it. This protection counts as armour on every location that stacks with any other armour the psyker may be wearing. The shield is not opaque and does not block line of sight. The defence provided by this power will also work against attacks with the Warp Weapon quality.
+Value: 200 xp
+
+Prerequisites: Telekinetic Crush
+
+Focus Power Test: Willpower Range: Personal The psyker can create a field of telekinetic energy for selfdefence. The form-fitting shield grants the psyker 1 point of AP per Psy Rating—this technique lasts for one round unless the psyker chooses to sustain it. This protection counts as armour on every location that stacks with any other armour the psyker may be wearing. The shield is not opaque and does not block line of sight. The defence provided by this power will also work against attacks with the Warp Weapon quality.
 
 #### Force Shards
 
-Value: 400 xp Prerequisites: Precision Telekinesis, Telekinetic Weapon Focus Power Test: Willpower Range: 5m x Psy Rating
+Value: 400 xp
+
+Prerequisites: Precision Telekinesis, Telekinetic Weapon Focus Power Test: Willpower
+
+Range: 5m x Psy Rating
 
 #### PsYchIc PoWeRs IN
 
@@ -5438,7 +5804,11 @@ This technique is an elegant manifestation of the psyker’s killing will in the
 
 #### Storm of Force
 
-Value: 500 xp Prerequisites: Telekinetic Weapon Focus Power Test: Willpower Range: 5m x Psy Rating radius The psyker has developed his powers to the furthest reaches. He can generate a rain of force bolts that can smash his enemies in a savage storm of psychic fury. The psyker can pick out a number of targets equal to his Psy Rating for each round that he maintains this power. The psyker must make a Ballistic Skill Test to hit each of the targets, and deals 2d10 Impact Damage with a bonus of +2 Damage per Psy Rating. No target may be hit more than once a round.
+Value: 500 xp
+
+Prerequisites: Telekinetic Weapon
+
+Focus Power Test: Willpower Range: 5m x Psy Rating radius The psyker has developed his powers to the furthest reaches. He can generate a rain of force bolts that can smash his enemies in a savage storm of psychic fury. The psyker can pick out a number of targets equal to his Psy Rating for each round that he maintains this power. The psyker must make a Ballistic Skill Test to hit each of the targets, and deals 2d10 Impact Damage with a bonus of +2 Damage per Psy Rating. No target may be hit more than once a round.
 
 The psychic powers rules presented here offer an alternate interpretation to those found in daRk HeResy, but are intended to offer a complementary alternative rather than replace them. So how do the rules here work with daRk HeResy material if you wish to import one to the other? Psychic Techniques and Psychic Powers are considered the same for all purposes, meaning that Resistance (Psychic Powers) also functions against Psychic Techniques, and vice versa. Psy Rating is Psy Rating. The two crossover exactly. Anything that increases a power threshold in daRk HeResy, decreases Psy Rating in Rogue TRadeR. A rough guideline is that for every 4 pts of increase in threshold, lower the psy rating by 1. Talents or other abilities that allow a bonus to Power Rolls (such as Discipline Focus) instead add to Focus Power Tests. Each +1 bonus to a Power Roll translates to +5 to the Focus Power Test. If you wish to use the Psychic Strength listed here (Fettered, Unfettered and Push) simply divide the Psyker’s Type into Sanctioned and Renegade brackets and use the rules here accordingly. Those wishing to convert material over from the daRk HeResy line will find that any of the psychic powers found there can be represented by taking a themed psychic discipline and its ancillary powers as appropriate psychic techniques centred on it. •Untouchables: An Untouchable reduces the Psy Rating of any psyker (within 5 metres) by 5. All other rules for Untouchables are unchanged. •Sorcerers: The rules for Sorcery (see disciples of THe daRk gods) remain unchanged except that any use of a sorcery power will use the Sorcerer row on Table 6–1. •Daemons & Warp Entities: Creatures with the Daemonic or Stuff of Nightmares Trait always use their powers at Unfettered level only, and whilst they may generate Psychic Phenomena from the powers they employ at the GM’s discretion, they are never adversely affected by them or suffer Perils of the Warp.
 

@@ -893,7 +893,9 @@ so that he may continue to stand his Vigil until it is over and his remains may 
 
 #### BecomIng A FUrIoso dreAdnoUgHt
 
-Requirements: 0 Fate Points, WS 60+, Renown 80+, Must have performed a great deed, must be a Blood Angel Cost: 6000xp
+Requirements: 0 Fate Points, WS 60+, Renown 80+, Must have performed a great deed, must be a Blood Angel
+
+Cost: 6000xp
 
 #### HonoUr And dUty Beyond deAtH
 
@@ -972,7 +974,9 @@ A tiny number of Furioso Dreadnoughts house crippled Librarians, creating someth
 
 #### plAyIng A lIBrArIAn dreAdnoUgHt
 
-Requirements: 0 Fate Points, WS 60+, Renown 80+, must have performed a great deed, must be a Blood Angel, Psy Rating 6, WP 60+ Cost: 8000xp
+Requirements: 0 Fate Points, WS 60+, Renown 80+, must have performed a great deed, must be a Blood Angel, Psy Rating 6, WP 60+
+
+Cost: 8000xp
 
 #### librarian dreadnought wargear
 
@@ -998,7 +1002,9 @@ the Adeptus Astartes. Should such a holy relic be lost upon the field of battle,
 
 #### plAyIng A sAngUInAry prIest
 
-Requirements: Blood Angels only, Apothecaries only, Rank 1 only. Cost: 500xp
+Requirements: Blood Angels only, Apothecaries only, Rank 1 only.
+
+Cost: 500xp
 
 #### sanguinary priest wargear
 
@@ -1122,7 +1128,11 @@ effect, all enemy ranged attacks against any member of the Kill-Team except the 
 
 This Oath may be selected by a Kill-Team which has selected a Battle-Brother of the Blood Angels Chapter to be their leader. Oath-taking is described on page 228 of the Deathwatch rulebook. The Blood Angels, like their Primarch, believe absolutely in the promise of a better future for Mankind, citing their transformation from wretched wasteland dwellers to beings of
 
-angelic mien as an example of this. Blood Angels Space Marines strive to protect that hope, even if it takes the final breath of the very last Son of Sanguinius to bring about that future. Prerequisite: Any Battle-Brother of the Blood Angels Chapter Effect: Those that take the Oath of Hope stand as paragons of humanity and avatars of the Emperor’s grace, and few true servants of the Imperium can help but feel inspired by so powerful a presence. A Kill-Team which takes this oath gains a +20 bonus to all Tests to resist Fear and Pinning, as do any other servants of the Imperium within 100m of the Kill-Team. Squad Mode Abilities: Bolter Assault, Furious Charge, Squad Advance
+angelic mien as an example of this. Blood Angels Space Marines strive to protect that hope, even if it takes the final breath of the very last Son of Sanguinius to bring about that future.
+
+Prerequisite: Any Battle-Brother of the Blood Angels Chapter Effect: Those that take the Oath of Hope stand as paragons of humanity and avatars of the Emperor’s grace, and few true servants of the Imperium can help but feel inspired by so powerful a presence. A Kill-Team which takes this oath gains a +20 bonus to all Tests to resist Fear and Pinning, as do any other servants of the Imperium within 100m of the Kill-Team.
+
+Squad Mode Abilities: Bolter Assault, Furious Charge, Squad Advance
 
 <!-- page 47 -->
 
@@ -1168,7 +1178,9 @@ as masters of petty empires, other times enslaving entire species of aliens to t
 
 #### plAyIng A rAvenWIng veterAn
 
-Requirements: Dark Angels only, Ag 45+, Per 35+, WP 35+, Rank 1 only Cost: 1,000xp
+Requirements: Dark Angels only, Ag 45+, Per 35+, WP 35+, Rank 1 only
+
+Cost: 1,000xp
 
 #### ravenwing veteran wargear
 
@@ -1202,7 +1214,9 @@ Most of the time, the Deathwing B a t t l e - Brother’s oaths to the Inner Cir
 
 #### plAyIng A deAtHWIng termInAtor
 
-Requirements: Dark Angels only, Rank 4 or more, Terminator Honours (the Crux Terminatus) Cost: 3,000xp
+Requirements: Dark Angels only, Rank 4 or more, Terminator Honours (the Crux Terminatus)
+
+Cost: 3,000xp
 
 #### deathwing terminator wargear
 
@@ -1274,7 +1288,11 @@ Action: Free Action Cost: 2 Sustained: Yes Effects: While even a single Dark Ang
 
 #### neW oAtH: oAtH oF vengeAnce
 
-This Oath may be selected by a Kill-Team which has selected a Battle-Brother of the Dark Angels Chapter to be their leader. Oath-taking is described on page 228 of the Deathwatch rulebook. The Dark Angels do not suffer those who stand against Mankind, or those who rebel or betray. Many are the litanies of retribution and declarations of hatred intoned upon the eve of battle by the Dark Angels, but all have a singular purpose—to incite the servants of the Emperor to wrath and retribution. A Dark Angel enacts vengeance not only for the acts already committed against Mankind, but is also vigilant for all those misdeeds yet to come, and by swearing this oath, exhorts his allies to do likewise. Prerequisite: Any Battle-Brother of the Dark Angels Chapter. Effect: Those that take the Oath of Vengeance contemplate the wrongs done to them and the masses of Humanity by heretics, aliens and daemons, hardening themselves for the battles to come. A Kill-Team which takes this Oath gains +1 Cohesion when any member of the Kill-Team takes any Test to resist Cohesion Damage and passes by 2 or more Degrees of Success, as their determination is strengthened by the attacks of their foes. Squad Mode Abilities: Fire Support, Dig In, Strongpoint
+This Oath may be selected by a Kill-Team which has selected a Battle-Brother of the Dark Angels Chapter to be their leader. Oath-taking is described on page 228 of the Deathwatch rulebook. The Dark Angels do not suffer those who stand against Mankind, or those who rebel or betray. Many are the litanies of retribution and declarations of hatred intoned upon the eve of battle by the Dark Angels, but all have a singular purpose—to incite the servants of the Emperor to wrath and retribution. A Dark Angel enacts vengeance not only for the acts already committed against Mankind, but is also vigilant for all those misdeeds yet to come, and by swearing this oath, exhorts his allies to do likewise.
+
+Prerequisite: Any Battle-Brother of the Dark Angels Chapter.
+
+Effect: Those that take the Oath of Vengeance contemplate the wrongs done to them and the masses of Humanity by heretics, aliens and daemons, hardening themselves for the battles to come. A Kill-Team which takes this Oath gains +1 Cohesion when any member of the Kill-Team takes any Test to resist Cohesion Damage and passes by 2 or more Degrees of Success, as their determination is strengthened by the attacks of their foes. Squad Mode Abilities: Fire Support, Dig In, Strongpoint
 
 <!-- page 55 -->
 
@@ -1330,7 +1348,11 @@ Action: Full Action Cost: 3 Sustained: Yes Effects: For the Imperial Fists, a si
 
 #### neW oAtH: mAsters oF tHe crAFt
 
-In addition to having overcome the challenges of siege warfare, many Imperial Fists veterans are masters of its technical aspects. These masters of the art of siegecraft seek to pass on their expertise to those around them. Prerequisite: Imperial Fist Tactical Marine, Assault Marine, Chaplain, Devastator or Librarian. Effect: By the application of insight, experience and logic, the Imperial Fist team leader instils his Battle-Brothers with an understanding of siegecraft. A Kill-team which takes this oath before a Mission may add +20 to all Tactics (Assault Doctrine) and Tactic (Defence Doctrine) Skill tests. Squad Mode Abilities: Furious Charge, Squad Advance, Dig In, Strongpoint.
+In addition to having overcome the challenges of siege warfare, many Imperial Fists veterans are masters of its technical aspects. These masters of the art of siegecraft seek to pass on their expertise to those around them.
+
+Prerequisite: Imperial Fist Tactical Marine, Assault Marine, Chaplain, Devastator or Librarian.
+
+Effect: By the application of insight, experience and logic, the Imperial Fist team leader instils his Battle-Brothers with an understanding of siegecraft. A Kill-team which takes this oath before a Mission may add +20 to all Tactics (Assault Doctrine) and Tactic (Defence Doctrine) Skill tests. Squad Mode Abilities: Furious Charge, Squad Advance, Dig In, Strongpoint.
 
 <!-- page 58 -->
 
@@ -1382,7 +1404,9 @@ Level Simple Intermediate Trained Expert Weapon Skill 500 1,000 1,500 2,000 Ball
 
 #### plAyIng A WolF scoUt
 
-Requirements: Space Wolves only, Rank 1 only, Tactical Marines only Cost: 200xp
+Requirements: Space Wolves only, Rank 1 only, Tactical Marines only
+
+Cost: 200xp
 
 #### wolf scout wargear
 
@@ -1424,7 +1448,9 @@ face. In the ranks of the Deathwatch, the Wolf Priest faces enemies he might nev
 
 #### plAyIng A WolF prIest
 
-Requirements: Space Wolves only, Rank 4 or more, Willpower 45+, Fellowship 45+, Intelligence 45+, cannot be a Librarian or Techmarine Cost: 4,000xp
+Requirements: Space Wolves only, Rank 4 or more, Willpower 45+, Fellowship 45+, Intelligence 45+, cannot be a Librarian or Techmarine
+
+Cost: 4,000xp
 
 #### wolf priest wargear
 
@@ -1442,7 +1468,9 @@ Advance Cost Type Prerequisites Command 200 Skill – Command +10 200 Skill Comm
 
 #### Oath of War
 
-This Oath may be selected by a Kill-Team which has selected Wolf Priest to be their leader. Oath-taking is described on page 228 of the Deathwatch rulebook. Wolf Priests embody the cycle of life and death, and for the Wolves of Fenris, the purest expression of this cycle is warfare. War is the formalised act of survival, the moment where the survival of one being or species is anathema to the survival of another, and few understand the harsh necessities of survival better than those who have endured the brutality of Fenris. Prerequisite: Any Wolf Priest of the Space Wolves Chapter. Effect: Those who take this Oath feast and drink in the days before battle is joined, celebrating the lives they have led and the victories they have won, for soon they may die—to sleep upon the red snow, as the Fenrisians say—and it is better that one has no regrets when one’s thread is cut. All Battle-
+This Oath may be selected by a Kill-Team which has selected Wolf Priest to be their leader. Oath-taking is described on page 228 of the Deathwatch rulebook. Wolf Priests embody the cycle of life and death, and for the Wolves of Fenris, the purest expression of this cycle is warfare. War is the formalised act of survival, the moment where the survival of one being or species is anathema to the survival of another, and few understand the harsh necessities of survival better than those who have endured the brutality of Fenris.
+
+Prerequisite: Any Wolf Priest of the Space Wolves Chapter. Effect: Those who take this Oath feast and drink in the days before battle is joined, celebrating the lives they have led and the victories they have won, for soon they may die—to sleep upon the red snow, as the Fenrisians say—and it is better that one has no regrets when one’s thread is cut. All Battle-
 
 Brothers within Support Range of the Wolf Priest gain the Fearless Talent, and the Kill-Team may nominate a single type of enemy (such as Tyranid Genestealers, Tau Fire Warriors, etc); against this enemy, all members of the Kill-Team gain +10 to hit and +2 to damage with all weapons and attacks. Squad Mode Abilities: Furious Charge, Squad Advance, Tactical Spacing
 
@@ -1530,7 +1558,11 @@ Action: Reaction Cost: 3 Sustained: No Effects: The Space Wolves are not ones to
 
 #### neW oAtH: oAtH oF tHe WolF-kIng
 
-This Oath may be selected by a Kill-Team which has selected a Battle-Brother of the Space Wolves Chapter to be their leader. Oath-taking is described on page 228 of the Deathwatch rulebook. The Space Wolves look to the example of their father and master, Leman Russ, the Wolf-King of Fenris, in all aspects of battle. The Wolf-King’s cunning and ruthlessness are as legendary as his might and valour, and the Space Wolves seek to emulate this. Once committed to battle, the Wolves know only to see it through, and are unceasing in their pursuit of victory, heedless of peril and inured to doubt. Prerequisite: Any Battle-Brother of the Space Wolves Chapter. Effect: Those who take this Oath do not meditate upon the philosophies of war, but rather steel themselves for the brutality of conflict and the necessary atrocities that accompany it. Any Squad Attack Pattern used by a member of this Kill-Team has its cost reduced by 1, to a minimum of 1. Squad Mode Abilities: Bolter Assault, Fire for Effect, Furious Charge
+This Oath may be selected by a Kill-Team which has selected a Battle-Brother of the Space Wolves Chapter to be their leader. Oath-taking is described on page 228 of the Deathwatch rulebook. The Space Wolves look to the example of their father and master, Leman Russ, the Wolf-King of Fenris, in all aspects of battle. The Wolf-King’s cunning and ruthlessness are as legendary as his might and valour, and the Space Wolves seek to emulate this. Once committed to battle, the Wolves know only to see it through, and are unceasing in their pursuit of victory, heedless of peril and inured to doubt.
+
+Prerequisite: Any Battle-Brother of the Space Wolves Chapter.
+
+Effect: Those who take this Oath do not meditate upon the philosophies of war, but rather steel themselves for the brutality of conflict and the necessary atrocities that accompany it. Any Squad Attack Pattern used by a member of this Kill-Team has its cost reduced by 1, to a minimum of 1. Squad Mode Abilities: Bolter Assault, Fire for Effect, Furious Charge
 
 <!-- page 68 -->
 
@@ -1570,7 +1602,9 @@ won knowledge still further. And then, his mission complete, he may take up his 
 
 #### plAyIng A tyrAnnIc WAr veterAn
 
-Requirements: Ultramarines only, Rank 1 only Cost: 1,000xp Tyrannic War Veterans gain a clip of Hellfire Rounds as standard issue wargear (see page 28 of the Deathwatch rulebook). In addition, an Apothecary or Tactical Marine with this Advanced Speciality gains an Astartes Chainsword, while an Assault Marine gains an Astartes Bolter with shot selector.
+Requirements: Ultramarines only, Rank 1 only
+
+Cost: 1,000xp Tyrannic War Veterans gain a clip of Hellfire Rounds as standard issue wargear (see page 28 of the Deathwatch rulebook). In addition, an Apothecary or Tactical Marine with this Advanced Speciality gains an Astartes Chainsword, while an Assault Marine gains an Astartes Bolter with shot selector.
 
 #### tyrannic war veteran special ability: the scars of experience
 
@@ -1586,7 +1620,9 @@ Battle-Brother has purchased. This requires a Full-Round Action and costs a sing
 
 #### New talent: tyrannic war stratagem
 
-Talent Groups: Bulwark, Cleansing Flame, Grenadier, Master of Venoms, Slaughter the Swarm, Withdraw The Battle-Brother’s hard-won experience against the Tyranids has resulted in him mastering, or in some cases even devising, a variety of unusual strategies intended to combat the unique menace of the Great Devourer. The Battle-Brother gains a +10 bonus on all Tactics Tests that relate specifically to combating the Tyranids, and gains a single one of the Stratagems described below. This Talent may be purchased multiple times, each time requiring that a different Stratagem be selected. The bonus to Tactics Tests remains at +10 no matter how many times the Talent is purchased. Bulwark: The Battle-Brother has stood his ground in the face of endless swarms of Tyranids, a veritable sea of claws, teeth and chitin crashing against him. When fighting against a Horde, the Battle-Brother may attempt to Parry melee attacks, but suffers a penalty equal to half the Horde’s Magnitude (rounding up) on the Test, due to the sheer number of creatures attacking. Cleansing Flame: The agility of many Tyranids is startling, permitting them to evade even the burning jets of promethium produced by Flamer weaponry, but the Battle-Brother is wise to their trickery. Any creature attempting an Agility Test to avoid being hit by a Flame weapon must re-roll successful Tests. Against Hordes of Tyranids, the amount of random Magnitude damage dealt by a Flame weapon may be rolled twice, selecting the highest result. Grenadier: Amongst the best-known of the stratagems devised by the Tyrannic War Veterans, the use of Krak
+Talent Groups: Bulwark, Cleansing Flame, Grenadier, Master of Venoms, Slaughter the Swarm, Withdraw
+
+The Battle-Brother’s hard-won experience against the Tyranids has resulted in him mastering, or in some cases even devising, a variety of unusual strategies intended to combat the unique menace of the Great Devourer. The Battle-Brother gains a +10 bonus on all Tactics Tests that relate specifically to combating the Tyranids, and gains a single one of the Stratagems described below. This Talent may be purchased multiple times, each time requiring that a different Stratagem be selected. The bonus to Tactics Tests remains at +10 no matter how many times the Talent is purchased. Bulwark: The Battle-Brother has stood his ground in the face of endless swarms of Tyranids, a veritable sea of claws, teeth and chitin crashing against him. When fighting against a Horde, the Battle-Brother may attempt to Parry melee attacks, but suffers a penalty equal to half the Horde’s Magnitude (rounding up) on the Test, due to the sheer number of creatures attacking. Cleansing Flame: The agility of many Tyranids is startling, permitting them to evade even the burning jets of promethium produced by Flamer weaponry, but the Battle-Brother is wise to their trickery. Any creature attempting an Agility Test to avoid being hit by a Flame weapon must re-roll successful Tests. Against Hordes of Tyranids, the amount of random Magnitude damage dealt by a Flame weapon may be rolled twice, selecting the highest result. Grenadier: Amongst the best-known of the stratagems devised by the Tyrannic War Veterans, the use of Krak
 
 Grenades to slay monstrous foes in melee is a risky but rewarding tactic. The Battle-Brother may use a Krak Grenade as his chosen weapon for any Charge Attack, Standard Attack or All-Out Attack action, suffering a –20 penalty to hit due to the difficulty of the attack. However, if the attack roll succeeds, the Battle-Brother deals the normal damage of an Astartes Krak Grenade (with its associated Pen value), adding +1 to the Pen for every Degree of Success on the attack roll (to represent the grenade being thrust into vulnerable points in the creature’s carapace). Master of Venoms: Typically, any poison employed against Tyranids will be useless against the following generation of creatures, rendering commonly-used toxins largely irrelevant against the Tyranids. The Battle-Brother may concoct a new toxin during the preparation phase of a mission, which will be effective against the Tyranids for a time. For the duration of the mission, a single non-powered weapon (i.e., not a chainsword, power sword, force weapon, etc) may be given the Toxic quality, and he may requisition special poisondelivery bolter shells for 5 requisition per clip, which deal –2 damage but gain the Toxic quality. All weapons the Battle- Brother wields with the Toxic quality may affect Tyranids in spite of their normal immunity to poisons. Slaughter the Swarm: The seething, endless tides of lesser Tyranids are a struggle to deal with even using massive firepower, but the Battle-Brother has learned to place his shots for maximum effect. When calculating the number of hits inflicted against a Horde, the Battle-Brother scores a number of bonus hits (after all other modifiers) equal to either his Intelligence Bonus or his Perception Bonus (whichever is higher). Withdraw: The terrifying onslaught of swift creatures such as Genestealers is deadly even to the Astartes, and many warriors have fallen to the razor-sharp talons of these creatures. Those who survive such attacks learn the value of evasion at all costs, hurling themselves beyond the reach of those deadly claws. The Battle-Brother, if engaged in melee, may attempt to disengage from combat when Dodging by taking a –20 penalty on the Dodge Test. If the Test is successful, the Battle-Brother moves his Agility Bonus in metres and is prone, but no longer in melee.
 
@@ -1600,7 +1636,9 @@ for the Ultramarines, and considered itself honour bound to inform the Chapter. 
 
 #### plAyIng An HonoUr gUArd
 
-Requirements: Ultramarines only, Rank 6+, Renown 80+, WS 50+, must have the Duty Unto Death and Exemplar of Honour Talents, may not be a Librarian, Apothecary or Techmarine. Cost: 5,000xp
+Requirements: Ultramarines only, Rank 6+, Renown 80+, WS 50+, must have the Duty Unto Death and Exemplar of Honour Talents, may not be a Librarian, Apothecary or Techmarine.
+
+Cost: 5,000xp
 
 <!-- page 73 -->
 
@@ -1662,7 +1700,9 @@ metres as a Free Action, or an additional Reaction. The choice of benefit may be
 
 #### neW oAtH: oAtH oF dUty
 
-This Oath may be selected by a Kill-Team which has selected a Battle-Brother of the Ultramarines Chapter to be their leader. Oath-taking is described on page 228 of the Deathwatch Rulebook. Taken upon a volume of the Codex Astartes, the Oath of Duty is an avowal of one’s duty, stated for all to hear and its fulfilment is promised upon a sacred tome. The Ultramarines hold that an oath sworn upon something sacred is unbreakable, for to break such a vow would not only be disgraceful, but blasphemous, and few can refute such reasoning. Prerequisite: Any Battle-Brother of the Ultramarines Chapter.
+This Oath may be selected by a Kill-Team which has selected a Battle-Brother of the Ultramarines Chapter to be their leader. Oath-taking is described on page 228 of the Deathwatch Rulebook. Taken upon a volume of the Codex Astartes, the Oath of Duty is an avowal of one’s duty, stated for all to hear and its fulfilment is promised upon a sacred tome. The Ultramarines hold that an oath sworn upon something sacred is unbreakable, for to break such a vow would not only be disgraceful, but blasphemous, and few can refute such reasoning.
+
+Prerequisite: Any Battle-Brother of the Ultramarines Chapter.
 
 Table 2-14: Ultramarines Additional Pasts
 

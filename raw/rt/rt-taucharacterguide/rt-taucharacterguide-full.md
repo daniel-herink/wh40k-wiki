@@ -303,19 +303,25 @@ The Tau are a culture truly alien to the citizens of the Imperium. Their ways of
 
 #### Blessing of the Ethereals
 
-Prerequisites: Willpower 40 At some point in life, this Explorer was blessed by an Ethereal for some worthy feat. In times of great peril, he is able to draw upon this memory to find reserves of strength and determination to soldier on when others would falter and fail.
+Prerequisites: Willpower 40
+
+At some point in life, this Explorer was blessed by an Ethereal for some worthy feat. In times of great peril, he is able to draw upon this memory to find reserves of strength and determination to soldier on when others would falter and fail.
 
 Whenever the Explorer is suffering from Critical Damage, he is immune to the effects of Fear and Pinning, but disengaging from combat or backing down from a fight without a direct order from a superior requires a Challenging (+0) Willpower Test.
 
 #### Bonding Ritual
 
-Prerequisites: Willpower 35 The ancient Fire caste ritual of Ta’lissera is often performed amongst close-knit groups of Tau Warriors, further solidifying their bond to one another and ensuring they will do absolutely anything to protect the group. Many warriors who undergo this rite carry a symbolic Bonding Knife as a sign of their pact.
+Prerequisites: Willpower 35
+
+The ancient Fire caste ritual of Ta’lissera is often performed amongst close-knit groups of Tau Warriors, further solidifying their bond to one another and ensuring they will do absolutely anything to protect the group. Many warriors who undergo this rite carry a symbolic Bonding Knife as a sign of their pact.
 
 As long as the Explorer is in a group containing another individual with this Talent, he feels empowered to fight on no matter the cost. The first time the Explorer suffers Critical Damage each encounter, if there is another character with this Talent within 20 metres, this Explorer automatically passes any Tests he is required to make by the Critical Effect and ignores any non-permanent effects that the Critical Effect would have (such as gaining Levels of Fatigue or being knocked Prone, but not losing a limb or being slain outright).
 
 #### Disciple of Kauyon
 
-Prerequisites: Bonding Ritual The Tau war doctrine of Kauyon, otherwise known as the Patient Hunter, revolves around using one unit as bait to draw the enemy into a perfect trap.
+Prerequisites: Bonding Ritual
+
+The Tau war doctrine of Kauyon, otherwise known as the Patient Hunter, revolves around using one unit as bait to draw the enemy into a perfect trap.
 
 A Tau Explorer with this Talent is skilled at acting as the bait in this tactic, and can perform the Perfect Lure Action.
 
@@ -327,29 +333,39 @@ Type: Full Action Subtype: Movement, Fellowship The Explorer makes a Challenging
 
 #### Disciple of Mont’ka
 
-Prerequisites: Agility 40, Silent Move +10 The Tau war doctrine of Mont’ka, otherwise known as the Killing Blow, revolves around swiftly dealing a perfectly timed overwhelming blow to quickly eliminate a target.
+Prerequisites: Agility 40, Silent Move +10
+
+The Tau war doctrine of Mont’ka, otherwise known as the Killing Blow, revolves around swiftly dealing a perfectly timed overwhelming blow to quickly eliminate a target.
 
 Whenever the Explorer strikes an Unaware target, he inflicts additional Damage equal to his Degrees of Success on the Weapon Skill or Ballistic Skill Test.
 
 #### Envoy of the Greater Good
 
-Prerequisites: Fellowship 45, Charm +10 From long practice, the Tau Empire has established first contact practices that have served them well in establishingpositive and productive relationships with new groups and species they encounter.
+Prerequisites: Fellowship 45, Charm +10
+
+From long practice, the Tau Empire has established first contact practices that have served them well in establishingpositive and productive relationships with new groups and species they encounter.
 
 The Explorer permanently loses the Speak Not Unto The Alien Trait. Additionally, whenever this Tau Explorer meets an organisation or race that has not previously encountered Tau, he may spend a Fate Point and make a Routine (+20) Charm Test. If he succeeds, he gains a +10 bonus on all Interaction Skill Tests with this group for the remainder of the encounter. Furthermore, through this conversation, he is able to extract some important piece of information about the culture, group, or species with which he is speaking that might be helpful in subsequent dealings with the group (subject to the GM’s discretion).
 
 #### Exemplar of the Selfless Cause
 
-Prerequisites: Bonding Ritual, Command +10 This Tau has learned to truly lead by example, and his very action inspires his followers to achieve things they themselves did not know possible.
+Prerequisites: Bonding Ritual, Command +10
+
+This Tau has learned to truly lead by example, and his very action inspires his followers to achieve things they themselves did not know possible.
 
 The Explorer gains the Follow My Lead Action, as per the Exemplar of Unity Classified Competency (see page 7). If he already possesses this ability, the bonus it provides increases to +20 (rather than +10).
 
 #### Fire Caste Weapon Training
 
-Prerequisites: None This Explorer is proficient in the use of all Tau weaponry, and can wield these weapons without suffering the penalty for untrained weapon use.
+Prerequisites: None
+
+This Explorer is proficient in the use of all Tau weaponry, and can wield these weapons without suffering the penalty for untrained weapon use.
 
 #### Fire Support
 
-Prerequisites: Ballistic Skill 40, Fellowship 35 Tactical foresight, to the Tau, is often the key to victory, including ensuring the proper assets are in play to make victory certain.
+Prerequisites: Ballistic Skill 40, Fellowship 35
+
+Tactical foresight, to the Tau, is often the key to victory, including ensuring the proper assets are in play to make victory certain.
 
 Once per encounter, provided he is in a location where such assets are available and he is equipped with a markerlight, the Explorer may illuminate a target by making
 
@@ -367,37 +383,49 @@ Penetration of 10.
 
 #### Furious Fusillade
 
-Prerequisites: Ballistic Skill 40, Crack Shot Tau war doctrine encourages unrelenting hails of precision ranged fire to bring down their target.
+Prerequisites: Ballistic Skill 40, Crack Shot
+
+Tau war doctrine encourages unrelenting hails of precision ranged fire to bring down their target.
 
 Whenever this character succeeds on the Ballistic Skill Test for a Semi-Auto Attack Action or Full Auto Attack Action while benefitting from an Aim Action, he automatically scores an additional Degree of Success on the Test.
 
 #### Greater than the Sum
 
-Prerequisites: Fellowship 45, New Allies The Tau doctrine of the Greater Good prescribes that each individual submits their best qualities to the whole. This often means that Tau are exposed to the finest qualities other individuals possess, and sometimes learn from their example.
+Prerequisites: Fellowship 45, New Allies
+
+The Tau doctrine of the Greater Good prescribes that each individual submits their best qualities to the whole. This often means that Tau are exposed to the finest qualities other individuals possess, and sometimes learn from their example.
 
 Once per session, the Explorer may spend a Fate Point and either gain the benefits of a Talent an ally possesses or grant the benefits of a Talent he possesses to an ally. The character temporarily receiving the effects of the Talent need not meet its Prerequisites to benefit from it. This effect persists until the end of the encounter.
 
 #### Master of Technology
 
-Prerequisites: Scholastic Lore (Tau Empire), Common Lore (War) The Tau Explorer has intricate knowledge of the machinery and equipment his culture produces.
+Prerequisites: Scholastic Lore (Tau Empire), Common Lore (War)
+
+The Tau Explorer has intricate knowledge of the machinery and equipment his culture produces.
 
 The Explorer may spend a Fate Point to automatically succeed on any Tech-Use Test with a number of Degrees of Success equal to his Intelligence Bonus.
 
 #### New Allies
 
-Prerequisites: Fellowship 30 This Fire Warrior has grown accustomed to working with xenos allies, whether these be Kroot mercenaries, Vespid warriors, Eldar wanderers, or even human Gue’va.
+Prerequisites: Fellowship 30
+
+This Fire Warrior has grown accustomed to working with xenos allies, whether these be Kroot mercenaries, Vespid warriors, Eldar wanderers, or even human Gue’va.
 
 This Explorer’s For the Greater Good!, Supporting Fire, and Classified Competency Traits, and any Talents he possesses that reference Tau characters can include any trusted ally (such as other Explorers), instead of only allied Tau characters.
 
 #### Strength through Unity
 
-Prerequisites: Fellowship 40, Bonding Ritual Although normally weak in close combat, many Tau Warriors find additional strength when fighting alongside their allies.
+Prerequisites: Fellowship 40, Bonding Ritual
+
+Although normally weak in close combat, many Tau Warriors find additional strength when fighting alongside their allies.
 
 When engaged in melee combat, for each ally with the Bonded Talent engaged with the same target, the Explorer gains an additional +5 bonus to Weapon Skill Tests and inflicts an additional 1 Damage with melee attacks.
 
 #### Superior Supply Chain
 
-Prerequisites: None The Explorer gains a +20 bonus to Acquisition Tests to acquire Tau weapons, wargear, and other equipment.
+Prerequisites: None
+
+The Explorer gains a +20 bonus to Acquisition Tests to acquire Tau weapons, wargear, and other equipment.
 
 <!-- page 11 -->
 
@@ -425,13 +453,17 @@ This creature suffers a –20 penalty on all Fellowship-based Tests when dealing
 
 #### Supporting Fire
 
-Prerequisites: None Tau prefer ranged combat over barbaric melee, and seek to cut down their foes before they reach close combat.
+Prerequisites: None
+
+Tau prefer ranged combat over barbaric melee, and seek to cut down their foes before they reach close combat.
 
 Any time an enemy makes a Charge Action to become engaged in melee with an allied Tau character within 20 metres, this Explorer may spend his Reaction to make a Standard Ranged Attack at a –20 penalty against the enemy. This attack resolves before the target completes its Charge Action.
 
 #### Tactical Flexibility
 
-Prerequisites: Sprint, Scholastic Lore (Tau Empire) Unlike many other races that the Tau Empire has encountered, the Tau find no fault in retreating from a hopeless situation in favour of saving strength for a better occasion.
+Prerequisites: Sprint, Scholastic Lore (Tau Empire)
+
+Unlike many other races that the Tau Empire has encountered, the Tau find no fault in retreating from a hopeless situation in favour of saving strength for a better occasion.
 
 Once per encounter, as a Half Action, the Explorer may make a Challenging (+0) Scholastic Lore (Tau Empire) Test. If he succeeds, he and each other Tau ally within 20 metres may immediately make a Disengage Action as a Free Action.
 
@@ -443,13 +475,17 @@ When wielding a weapon for which he lacks the Ranged Weapon Training, Melee Weap
 
 #### Technology Triumphant
 
-Prerequisites: Scholastic Lore (Tau Empire) +10 , Tech-Use +20 The Tau take much of their military strength from their everadapting technology, and use improvements and innovations to gain an edge on the battlefield.
+Prerequisites: Scholastic Lore (Tau Empire) +10 , Tech-Use +20
+
+The Tau take much of their military strength from their everadapting technology, and use improvements and innovations to gain an edge on the battlefield.
 
 Once per game session, this character may work to enhance a single piece of technology by making a Hard (–20) Tech- Use Test. If he succeeds, he permanently improves the Craftsmanship of the item from Poor to Common, Common to Good, or Good to Best. The amount of time this upgrade process takes varies by item, based on the GM’s discretion (as obviously, modifying a plasma pistol is a smaller undertaking than completely reengineering a plasma drive).
 
 #### Through Unity, Devastation
 
-Prerequisites: Ballistic Skill 45, Furious Fusillade, Command +20 A wise Tau commander knows the value of directing all available fire on a single high-value target and can discern how to strategically rip apart even massive foes with concentrated volleys.
+Prerequisites: Ballistic Skill 45, Furious Fusillade, Command +20
+
+A wise Tau commander knows the value of directing all available fire on a single high-value target and can discern how to strategically rip apart even massive foes with concentrated volleys.
 
 An Explorer with this Talent may spend a Fate Point and make a Challenging (+0) Ballistic Skill Test as a Full Action. If he succeeds, he chooses a single target within range; that target is Marked for one round, plus one additional Round for every Degree of Success he scored on the Test. As long as the target is Marked, allied Tau characters who hit it with ranged attacks may roll twice for Damage, taking the higher result.
 
@@ -649,15 +685,23 @@ Pathfinder Advances
 
 Advance Cost Type Prerequisites Awareness +10 100 Skill Awareness Concealment 100 Skill Silent Move +10 100 Skill Silent Move Sleight of Hand 100 Skill Tracking 100 Skill Concealment +10 200 Skill Concealment Dodge +10 200 Skill Dodge Navigate (Surface) +10 200 Skill Navigate (Surface) Tracking +10 200 Skill Tracking Combat Sense 200 Talent Per 40 Paranoia 200 Talent Unremarkable 200 Talent Demolitions 300 Skill Navigate (Surface) +20 300 Skill Navigate (Surface) +10 Security 300 Skill Shadowing 300 Skill Deadeye Shot 300 Talent BS 30 Guided Precision 300 Talent BS 40, Deadeye Shot Hard Target 300 Talent Ag 40 Demolition +10 400 Skill Demolition Silent Move +20 400 Skill Silent Move +10 Hip Shooting 500 Talent BS 40, Ag 40 Last Man Standing 500 Talent Nerves of Steel Talented (Silent Move) 500 Talent Opportunist’s Evasion 600 Talent Ag 45, Hard Target
 
-has continued to hone his skills as a stealth specialist, contributing to victory after victory for the Tau Empire from the shadows. Such individuals who do not pursue the greater honour of a more visible role are extremely rare, but their impact on the outcome of a battle can be as significant as that of even a prominent leader—and working in perfect tandem with a skilled commander, both warriors can achieve far grander successes than either could ever hope to win alone. Required Careers: Tau Fire Warrior Alternate Rank: Rank 2 or higher (7,000 xp) Requirements: Ag 35, Nerves of Steel, Silent Move Other Requirements: A member of the Fire caste must prove himself capable at the art of stealth before even being accepted to undertake the training to become a Pathfinder, for the Fire caste has no shortage of recruits seeking to take on this dangerous battlefield role. After demonstrating the aptitude— and the mettle—to serve in this role, an Explorer must have the opportunity to undergo the training given to a Pathfinder.
+has continued to hone his skills as a stealth specialist, contributing to victory after victory for the Tau Empire from the shadows. Such individuals who do not pursue the greater honour of a more visible role are extremely rare, but their impact on the outcome of a battle can be as significant as that of even a prominent leader—and working in perfect tandem with a skilled commander, both warriors can achieve far grander successes than either could ever hope to win alone. Required Careers: Tau Fire Warrior Alternate Rank: Rank 2 or higher (7,000 xp)
+
+Requirements: Ag 35, Nerves of Steel, Silent Move
+
+Other Requirements: A member of the Fire caste must prove himself capable at the art of stealth before even being accepted to undertake the training to become a Pathfinder, for the Fire caste has no shortage of recruits seeking to take on this dangerous battlefield role. After demonstrating the aptitude— and the mettle—to serve in this role, an Explorer must have the opportunity to undergo the training given to a Pathfinder.
 
 #### New Talent: Guided Precision
 
-Prerequisites: Ballistic Skill 40, Deadeye Shot Whenever this Explorer hits a target with a markerlight (see page 25), other characters who attack his Marked target gain an additional +10 bonus to hit and ignore a number of APs of Cover up to the Explorer’s Perception Bonus.
+Prerequisites: Ballistic Skill 40, Deadeye Shot
+
+Whenever this Explorer hits a target with a markerlight (see page 25), other characters who attack his Marked target gain an additional +10 bonus to hit and ignore a number of APs of Cover up to the Explorer’s Perception Bonus.
 
 #### New Talent: Opportunist’s Evasion
 
-Prerequisites: Agility 45, Hard Target Pathfinders are skilled at creating openings for their allies to exploit, both strategically and in personal combat. To manoeuvre a target into the optimal position for his allies to strike it down, a Pathfinder must often put himself in harm’s way, risking his life to expose a weakness in his enemy’s defences.
+Prerequisites: Agility 45, Hard Target
+
+Pathfinders are skilled at creating openings for their allies to exploit, both strategically and in personal combat. To manoeuvre a target into the optimal position for his allies to strike it down, a Pathfinder must often put himself in harm’s way, risking his life to expose a weakness in his enemy’s defences.
 
 Whenever this Explorer succeeds on a Dodge or Parry Test to avoid an attack made by an enemy within 20 metres, his allies gain a +20 bonus to Weapon Skill and Ballistic Skill Tests made against that foe until the beginning of this Explorer’s next Turn.
 
@@ -677,7 +721,11 @@ Battlesuit pilots also sometimes use drones for support, controlling the roving 
 
 In addition to the most common types of drone seen on the battlefield, the Earth caste has crafted numerous experimental offshoots, from the command-link drone that accompanies Commander Shadowsun to the terrain-altering grav-inhibitor
 
-drone used by some Pathfinder teams. These purpose-built drones allow the Tau Empire to explore new configurations and technologies, and the Earth caste’s innovative engineers are constantly developing new prototypes to test in the furnace of war. The warriors tasked with managing these and other drones are a critical part of the Tau doctrine of war, and must learn to direct their AI charges with the utmost precision. Required Careers: Tau Fire Warrior Alternate Rank: Rank 3 or higher (10,000 xp) Requirements: Int 40, Tech-Use +10 Other Requirements: To become a Drone Handler, a member of the Fire caste must display an aptitude for technology and undergo the proper training to guide and coordinate the actions of one or more drones on the battlefield.
+drone used by some Pathfinder teams. These purpose-built drones allow the Tau Empire to explore new configurations and technologies, and the Earth caste’s innovative engineers are constantly developing new prototypes to test in the furnace of war. The warriors tasked with managing these and other drones are a critical part of the Tau doctrine of war, and must learn to direct their AI charges with the utmost precision. Required Careers: Tau Fire Warrior Alternate Rank: Rank 3 or higher (10,000 xp)
+
+Requirements: Int 40, Tech-Use +10
+
+Other Requirements: To become a Drone Handler, a member of the Fire caste must display an aptitude for technology and undergo the proper training to guide and coordinate the actions of one or more drones on the battlefield.
 
 <!-- page 23 -->
 
@@ -687,13 +735,17 @@ Advance Cost Type Prerequisites Awareness +10 100 Skill Awareness Blather 100 Sk
 
 #### New Talent: Priority Fire
 
-Prerequisites: Perception 35, Quick Draw One of the most foundational skills of any military commander is the elimination of the enemy in the most efficient and effective manner possible. Maintaining disciplined target priority allows a force to multiply its effective strength and minimise the power its enemies can project against it.
+Prerequisites: Perception 35, Quick Draw
+
+One of the most foundational skills of any military commander is the elimination of the enemy in the most efficient and effective manner possible. Maintaining disciplined target priority allows a force to multiply its effective strength and minimise the power its enemies can project against it.
 
 Once per Round, as a Half Action or Reaction, this Explorer may have one Drone under his control immediately make an Attack Action against any foe within range as a Free Action.
 
 #### New Talent: Swarm Protocols
 
-Prerequisites: Intelligence 45, Trade (Technomat) A truly skilful Drone Controller can direct his charges with such finesse and keen perception that they appear to act on their own, reacting to their own battlefield conditions and circumstances, yet with a unity of purpose that transcends squads of even the most seasoned veterans.
+Prerequisites: Intelligence 45, Trade (Technomat)
+
+A truly skilful Drone Controller can direct his charges with such finesse and keen perception that they appear to act on their own, reacting to their own battlefield conditions and circumstances, yet with a unity of purpose that transcends squads of even the most seasoned veterans.
 
 Whenever this Explorer takes an Action that gives directions to one or more of his drones, he may have it affect a number of drones up to his Intelligence Bonus instead.
 
@@ -765,17 +817,25 @@ Battlesuit Pilot Advances
 
 Advance Cost Type Prerequisites Pilot (Personal) 100 Skill Pilot (Personal) +10 200 Skill Pilot (Personal) Guardian 200 Talent Ag 40 Pilot (Personal) +20 300 Skill Pilot (Personal) +10 Advanced Battlesuit Training 300 Talent Ag 40, Pilot (Personal) +10 Cleanse and Purify 300 Talent Flame Weapon Training (Universal) Dual Shot 300 Talent Ag 40, Two-Weapon Wielder Independent Targeting 300 Talent BS 40 Orthoproxy 300 Talent Catfall 400 Talent Ag 30 Furious Assault 400 Talent WS 35 Rapid Reaction 500 Talent Ag 40 Technical Knock 500 Talent Int 30 Talented (Pilot) 500 Talent Hotshot Pilot 750 Talent Ag 40, Pilot (Any) Step Aside 750 Talent Ag 40, Dodge Exemplar of the Selfless Cause 800 Talent Bonding Ritual, Command +10 Disciple of Kauyon 800 Talent Bonding Ritual Veteran’s Reflexes 1000 Talent Ag 45, Talented (Pilot)
 
-the Fire caste. In the hands of their esteemed wielders, this equipment has become the stuff of legends within the Tau Empire, for the tools and weapons heroes use to accomplish their greatest deeds are ever tied to their stories. Still, the words of Commander Puretide ring across the centuries: “The mind that directs the sword is more dangerous than the blade.” No matter how deadly his wargear, it is the pilot whose skill must bring it to bear. Required Careers: Tau Fire Warrior Alternate Rank: Rank 5 or higher (17,000 xp) Requirements: Ag 45 Other Requirements: A member of the Fire caste must have earned the rank of Shas’ui, proving himself worthy of the honour of wearing a mighty battlesuit. Once he does so, he must undergo the considerable training associated with piloting a battlesuit before being assigned to use one on the battlefield.
+the Fire caste. In the hands of their esteemed wielders, this equipment has become the stuff of legends within the Tau Empire, for the tools and weapons heroes use to accomplish their greatest deeds are ever tied to their stories. Still, the words of Commander Puretide ring across the centuries: “The mind that directs the sword is more dangerous than the blade.” No matter how deadly his wargear, it is the pilot whose skill must bring it to bear. Required Careers: Tau Fire Warrior Alternate Rank: Rank 5 or higher (17,000 xp)
+
+Requirements: Ag 45
+
+Other Requirements: A member of the Fire caste must have earned the rank of Shas’ui, proving himself worthy of the honour of wearing a mighty battlesuit. Once he does so, he must undergo the considerable training associated with piloting a battlesuit before being assigned to use one on the battlefield.
 
 #### New Talent: Advanced Battlesuit Training
 
-Prerequisites: Agility 40, Pilot (Personal) +10 To a skilled pilot, a battlesuit is like a second skin, providing its wearer with incredible offensive capability and stout protection with little to no sacrifice in mobility and dexterity.
+Prerequisites: Agility 40, Pilot (Personal) +10
+
+To a skilled pilot, a battlesuit is like a second skin, providing its wearer with incredible offensive capability and stout protection with little to no sacrifice in mobility and dexterity.
 
 This Explorer no longer grants a bonus to enemies attempting to hit him with attacks based on the Size Trait of any battlesuit he pilots.
 
 #### New Talent: Veteran’s Reflexes
 
-Prerequisites: Agility 45, Talented (Pilot) The greatest Tau battlesuit pilots can use their battlesuits in ways few others can even imagine. Their control of the suit’s motive systems is so precise and their reflexes so sharp that while piloting the massive armour they can actually transcend the limitations of their flesh-and-blood bodies, reacting to the whirling chaos of battle with a grace that they could never achieve outside their battlesuit.
+Prerequisites: Agility 45, Talented (Pilot)
+
+The greatest Tau battlesuit pilots can use their battlesuits in ways few others can even imagine. Their control of the suit’s motive systems is so precise and their reflexes so sharp that while piloting the massive armour they can actually transcend the limitations of their flesh-and-blood bodies, reacting to the whirling chaos of battle with a grace that they could never achieve outside their battlesuit.
 
 This Explorer may use his Pilot (Personal) Skill in place of his Acrobatics, Dodge, and Parry Skills for any Test he is called upon to make while piloting a battlesuit.
 

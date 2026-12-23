@@ -1317,7 +1317,9 @@ The following new Talents are intended for use with Ork Weirdboy characters.
 
 #### ANNUVA POWER
 
-Prerequisites: Ork, Da Power of Waaagh!, Da Nekst Best Fing The Weirdboy feels the aggression and violent desires of creatures other than Orks. While not
+Prerequisites: Ork, Da Power of Waaagh!, Da Nekst Best Fing
+
+The Weirdboy feels the aggression and violent desires of creatures other than Orks. While not
 
 &%
 
@@ -1325,53 +1327,77 @@ as potent as the Waaagh!, these energies are nonetheless a useful source of powe
 
 #### DA BIG SHOUT
 
-Prerequisites: Ork, The Power of Da Waaagh!, Psy Rating 2, Willpower 35 The Weirdboy has found that he can project his voice out across the cold, dark void for others like him to hear. The Weirdboy gains the Astrotelepathy Psychic Technique, but when using it, he may send messages of no more than one word per point of Willpower Bonus. When he makes his Focus Power Test, the Weirdboy must also shout the message as loudly as possible (the player may choose whether or not he wishes to do so as well).
+Prerequisites: Ork, The Power of Da Waaagh!, Psy Rating 2, Willpower 35
+
+The Weirdboy has found that he can project his voice out across the cold, dark void for others like him to hear. The Weirdboy gains the Astrotelepathy Psychic Technique, but when using it, he may send messages of no more than one word per point of Willpower Bonus. When he makes his Focus Power Test, the Weirdboy must also shout the message as loudly as possible (the player may choose whether or not he wishes to do so as well).
 
 #### DA NEKST BEST FING
 
-Prerequisites: Ork, Mob Rule The Ork has become sufficiently familiar with and comfortable around non-Orks that he draws a measure of confidence and resolve from their presence. When determining the bonus to Willpower gained from the Mob Rule Trait, the Ork counts every two non-Orks (which may not have the Machine Trait, as they’re not really people, or be wild animals, or any lesser Orkoid creatures like Gretchin, Squigs or Snotlings, who don’t count either) within 10m as a single Ork.
+Prerequisites: Ork, Mob Rule
+
+The Ork has become sufficiently familiar with and comfortable around non-Orks that he draws a measure of confidence and resolve from their presence. When determining the bonus to Willpower gained from the Mob Rule Trait, the Ork counts every two non-Orks (which may not have the Machine Trait, as they’re not really people, or be wild animals, or any lesser Orkoid creatures like Gretchin, Squigs or Snotlings, who don’t count either) within 10m as a single Ork.
 
 #### DA POWER OF WAAAGH!
 
-Prerequisites: Ork, Psy Rating Orks use different rules for Psychic Techniques than Imperial Psykers (mostly characterised by markedly less restraint, concern for collateral damage, and subtlety). Weirdboyz may not use their Psychic Powers at the Fettered or Push Strength, and count their Psy Rating as 1 higher for each Ork within 10 metres. Weirdboyz still incur Warp interference on any roll of doubles on a Focus Power Test, but they use Table 3–2: Weird Fings (see page 58) instead of Table 6–2: Psychic Phenomena (see page 160 of the ROGUE TRADER Core Rulebook), and roll on Table 3–3: ‘Eadbang (see page 59) instead of Table 6–3: Perils of the Warp (see page 161 of the ROGUE TRADER Core Rulebook). A Weirdboy adds +5 per point of his Psy Rating above 3 to the results of all of his rolls on these Tables. Finally, Weirdboyz find it hard to suppress the Waaagh! energy for long periods without unleashing a power (see Weirdboy Waaagh! Discipline on page 104). A Weirdboy may never exceed Psy Rating 10.
+Prerequisites: Ork, Psy Rating
+
+Orks use different rules for Psychic Techniques than Imperial Psykers (mostly characterised by markedly less restraint, concern for collateral damage, and subtlety). Weirdboyz may not use their Psychic Powers at the Fettered or Push Strength, and count their Psy Rating as 1 higher for each Ork within 10 metres. Weirdboyz still incur Warp interference on any roll of doubles on a Focus Power Test, but they use Table 3–2: Weird Fings (see page 58) instead of Table 6–2: Psychic Phenomena (see page 160 of the ROGUE TRADER Core Rulebook), and roll on Table 3–3: ‘Eadbang (see page 59) instead of Table 6–3: Perils of the Warp (see page 161 of the ROGUE TRADER Core Rulebook). A Weirdboy adds +5 per point of his Psy Rating above 3 to the results of all of his rolls on these Tables. Finally, Weirdboyz find it hard to suppress the Waaagh! energy for long periods without unleashing a power (see Weirdboy Waaagh! Discipline on page 104). A Weirdboy may never exceed Psy Rating 10.
 
 <!-- page 56 -->
 
 #### DED ‘ARD
 
-Prerequisites: Ork, ‘Ard, Toughness 50 The Ork is extremely resilient, to the point where even normally fatal wounds barely phase him. When suffering from Blood Loss, the Ork needs only Test to avoid death every Toughness Bonus Rounds instead of every Round. Additionally, the Ork may re-roll any failed Toughness Tests to avoid dying immediately due to Critical Damage.
+Prerequisites: Ork, ‘Ard, Toughness 50
+
+The Ork is extremely resilient, to the point where even normally fatal wounds barely phase him. When suffering from Blood Loss, the Ork needs only Test to avoid death every Toughness Bonus Rounds instead of every Round. Additionally, the Ork may re-roll any failed Toughness Tests to avoid dying immediately due to Critical Damage.
 
 #### ENEMY
 
-Talent Groups: Bad Moons, Blood Axes, Death Skulls, Evil Suns, Goffs, Snakebites, Mekboyz, Painboyz, Runtherdz, Freebooterz This Talent functions exactly as described in the ROGUE TRADER Core Rulebook, but with the additional Talent Groups listed above. References in the advance scheme to “Own Clan” require the Ork to pick the appropriate option for his listed clan, chosen during character generation. References to “Any Ork” allow any of the above Ork-specific options to be chosen.
+Talent Groups: Bad Moons, Blood Axes, Death Skulls, Evil Suns, Goffs, Snakebites, Mekboyz, Painboyz, Runtherdz, Freebooterz
+
+This Talent functions exactly as described in the ROGUE TRADER Core Rulebook, but with the additional Talent Groups listed above. References in the advance scheme to “Own Clan” require the Ork to pick the appropriate option for his listed clan, chosen during character generation. References to “Any Ork” allow any of the above Ork-specific options to be chosen.
 
 #### GLOWY BUBBLE
 
-Prerequisites: Ork, Da Power of Da Waaagh!, Willpower 40 The Weirdboy is wreathed in an aura of flickering, pulsating green power that seems to dampen the blows and shots of its enemies. This aura fades when away from violence and the clamour of other Orks, but when battle is joined, this bubble of energy bursts into life with no conscious effort on the Weirdboy’s part. This field provides cover to the Weirdboy, though it does not obscure his appearance or conceal his presence and actually hinders his ability to hide, imposing a –30 penalty on all Concealment Tests. The field provides the Weirdboy (and anyone standing behind him) with cover with a number of Armour Points equal to the Weirdboy’s Psy Rating at the start of combat. This cover can be reduced by Damage as normal for cover, but the Weirdboy may refresh them by making a Challenging (+0) Willpower Test as a Half Action.
+Prerequisites: Ork, Da Power of Da Waaagh!, Willpower 40
+
+The Weirdboy is wreathed in an aura of flickering, pulsating green power that seems to dampen the blows and shots of its enemies. This aura fades when away from violence and the clamour of other Orks, but when battle is joined, this bubble of energy bursts into life with no conscious effort on the Weirdboy’s part. This field provides cover to the Weirdboy, though it does not obscure his appearance or conceal his presence and actually hinders his ability to hide, imposing a –30 penalty on all Concealment Tests. The field provides the Weirdboy (and anyone standing behind him) with cover with a number of Armour Points equal to the Weirdboy’s Psy Rating at the start of combat. This cover can be reduced by Damage as normal for cover, but the Weirdboy may refresh them by making a Challenging (+0) Willpower Test as a Half Action.
 
 #### GLOWY STICK
 
-Prerequisites: Ork, Da Power of Waaagh!, WS 45, WP 35 The Weirdboy’s barely-constrained power seeps into the battered copper rod he constantly clutches. The Weirdboy’s staff, or any other Melee weapon, he holds, so long as it is in his hands, gains the Force Quality (see page 66). If the Weirdboy is not carrying a weapon, his unarmed Melee Attacks gain the Force Quality.
+Prerequisites: Ork, Da Power of Waaagh!, WS 45, WP 35
+
+The Weirdboy’s barely-constrained power seeps into the battered copper rod he constantly clutches. The Weirdboy’s staff, or any other Melee weapon, he holds, so long as it is in his hands, gains the Force Quality (see page 66). If the Weirdboy is not carrying a weapon, his unarmed Melee Attacks gain the Force Quality.
 
 #### GOOD REPUTATION
 
-Talent Groups: Bad Moons, Blood Axes, Death Skulls, Evil Suns, Goffs, Snakebites, Mekboyz, Painboyz, Runtherdz, Freebooterz This Talent functions exactly as described in the ROGUE TRADER Core Rulebook, but with the additional Talent Groups listed above. References in the advance scheme to “Own Clan” require the Ork to pick the appropriate option for his listed clan, chosen during character generation. References to “Any Ork” allow any of the above Ork-specific options to be chosen.
+Talent Groups: Bad Moons, Blood Axes, Death Skulls, Evil Suns, Goffs, Snakebites, Mekboyz, Painboyz, Runtherdz, Freebooterz
+
+This Talent functions exactly as described in the ROGUE TRADER Core Rulebook, but with the additional Talent Groups listed above. References in the advance scheme to “Own Clan” require the Ork to pick the appropriate option for his listed clan, chosen during character generation. References to “Any Ork” allow any of the above Ork-specific options to be chosen.
 
 #### LOTSA POWER!
 
-Prerequisites: Ork, Da Power of Waaagh!, Willpower 40 The Weirdboy has learned how to extend his reach and harness even greater quantities of power. The Weirdboy may choose at the start of any combat, after rolling for Initiative, to use this Talent to increase the radius of his Power of Da Waaagh! Talent, allowing him to gain Psy Rating from Orks within a number of metres equal to 5 plus his Willpower Bonus.
+Prerequisites: Ork, Da Power of Waaagh!, Willpower 40
+
+The Weirdboy has learned how to extend his reach and harness even greater quantities of power. The Weirdboy may choose at the start of any combat, after rolling for Initiative, to use this Talent to increase the radius of his Power of Da Waaagh! Talent, allowing him to gain Psy Rating from Orks within a number of metres equal to 5 plus his Willpower Bonus.
 
 #### MAKE IT STOP!
 
-Prerequisites: Ork, Da Power of Waaagh! The Weirdboy bellows in pain, confusion, and rage, and tries to silence the power and noise in his head. As a Full Action, the Weirdboy clutches his head or curls into a foetal ball. For that Round, and a number of Rounds afterwards equal to his Willpower Bonus, the Weirdboy does not gain any Psy Rating from others nearby.
+Prerequisites: Ork, Da Power of Waaagh!
+
+The Weirdboy bellows in pain, confusion, and rage, and tries to silence the power and noise in his head. As a Full Action, the Weirdboy clutches his head or curls into a foetal ball. For that Round, and a number of Rounds afterwards equal to his Willpower Bonus, the Weirdboy does not gain any Psy Rating from others nearby.
 
 #### MINDERZ
 
-Prerequisites: Ork, Da Power of Waaagh! In many tribes and warbands, Weirdboyz are continually escorted by large, burly Orks called Minderz. These Orks are charged with keeping the Weirdboy under control, directing him to battle and keeping him there, sometimes even physically pointing the errant psyker at the enemy like a particularly surly and unpredictable artillery piece. Each time he takes this Talent, the Weirdboy gains a single Minder (see page 57). Each Minder follows the Weirdboy and obeys his general directions within reason—as a Greenskin, he is subject to the Might Makes Right Trait. Should the Weirdboy fail a Fear or Pinning Test, the Minder attempts to grapple the Weirdboy, holding him in place and preventing him from fleeing or hiding. When a Minder perishes (and, indeed, given the unpredictable power of a Weirdboy, this is far more a question of “when” than “if ”), the Weirdboy may replace him at no cost with another, suspiciously similar Minder at an appropriate opportunity (as determined by the GM).
+Prerequisites: Ork, Da Power of Waaagh!
+
+In many tribes and warbands, Weirdboyz are continually escorted by large, burly Orks called Minderz. These Orks are charged with keeping the Weirdboy under control, directing him to battle and keeping him there, sometimes even physically pointing the errant psyker at the enemy like a particularly surly and unpredictable artillery piece. Each time he takes this Talent, the Weirdboy gains a single Minder (see page 57). Each Minder follows the Weirdboy and obeys his general directions within reason—as a Greenskin, he is subject to the Might Makes Right Trait. Should the Weirdboy fail a Fear or Pinning Test, the Minder attempts to grapple the Weirdboy, holding him in place and preventing him from fleeing or hiding. When a Minder perishes (and, indeed, given the unpredictable power of a Weirdboy, this is far more a question of “when” than “if ”), the Weirdboy may replace him at no cost with another, suspiciously similar Minder at an appropriate opportunity (as determined by the GM).
 
 ## OH ZOG!
 
-Prerequisites: Ork, Da Power of Waaagh!, Runtz The Weirdboy has mustered sufficient control over his powers to divert dangerous surges and backlash into other, weaker Greenskins nearby. After making a roll on Table 3–3: ‘Eadbang (see page 59), the Weirdboy may spend a Fate Point to immediately kill a single Gretchin, Squig, or Snotling that he has gained through the Runtz Talent. The creature shrieks and then explodes in a shower of green sparks and a small cloud of acrid smoke, and the Weirdboy suffers none of the effects from the result of that roll on Table 3–3: ‘Eadbang.
+Prerequisites: Ork, Da Power of Waaagh!, Runtz
+
+The Weirdboy has mustered sufficient control over his powers to divert dangerous surges and backlash into other, weaker Greenskins nearby. After making a roll on Table 3–3: ‘Eadbang (see page 59), the Weirdboy may spend a Fate Point to immediately kill a single Gretchin, Squig, or Snotling that he has gained through the Runtz Talent. The creature shrieks and then explodes in a shower of green sparks and a small cloud of acrid smoke, and the Weirdboy suffers none of the effects from the result of that roll on Table 3–3: ‘Eadbang.
 
 &&
 
@@ -1379,37 +1405,53 @@ Prerequisites: Ork, Da Power of Waaagh!, Runtz The Weirdboy has mustered suffici
 
 #### PEER
 
-Talent Groups: Bad Moons, Blood Axes, Death Skulls, Evil Suns, Goffs, Snakebites, Mekboyz, Painboyz, Runtherdz, Freebooterz This Talent functions exactly as described in the ROGUE TRADER Core Rulebook, but with the additional Talent Groups listed above. References in the advance scheme to “Own Clan” require the Ork to pick the appropriate option for his listed clan, chosen during character generation. References to “Any Ork” allow any of the above Ork-specific options to be chosen.
+Talent Groups: Bad Moons, Blood Axes, Death Skulls, Evil Suns, Goffs, Snakebites, Mekboyz, Painboyz, Runtherdz, Freebooterz
+
+This Talent functions exactly as described in the ROGUE TRADER Core Rulebook, but with the additional Talent Groups listed above. References in the advance scheme to “Own Clan” require the Ork to pick the appropriate option for his listed clan, chosen during character generation. References to “Any Ork” allow any of the above Ork-specific options to be chosen.
 
 #### RIVAL
 
-Talent Groups: Bad Moons, Blood Axes, Death Skulls, Evil Suns, Goffs, Snakebites, Mekboyz, Painboyz, Runtherdz, Freebooterz This Talent functions exactly as described in the ROGUE TRADER Core Rulebook, but with the additional Talent Groups listed above. References to “Own Clan” require the Ork to pick the appropriate option for his listed clan, chosen during character generation. References to “Any Ork” allow the Ork to choose any of the above Ork-specific options.
+Talent Groups: Bad Moons, Blood Axes, Death Skulls, Evil Suns, Goffs, Snakebites, Mekboyz, Painboyz, Runtherdz, Freebooterz
+
+This Talent functions exactly as described in the ROGUE TRADER Core Rulebook, but with the additional Talent Groups listed above. References to “Own Clan” require the Ork to pick the appropriate option for his listed clan, chosen during character generation. References to “Any Ork” allow the Ork to choose any of the above Ork-specific options.
 
 #### RUNTZ
 
-Prerequisite: Ork The Ork is constantly followed by slaves and pets, some of which may even have been spawned from the spores he sheds. The Ork has a number of Runtz in his impromptu entourage equal to the number of times he has taken this Talent. These may be Attack Squigs, Gretchin, or Snotlings, in any combination. Snotlings, due to their lack of size and general uselessness, count as half a Runt for the purposes of this Talent. Should any of the Ork’s Runtz die due to battle or simple mistreatment (more than a few Gretchin have died due to being accidentally sat on by their masters, or from injuries suffered when kicked a little too hard), a new one will take its place at the next opportunity the GM deems appropriate (such as the next time the Weirdboy is on a planet’s surface for more than a few hours). An Ork’s Runtz will follow his commands, often under the threat of being kicked, and as Greenskins are subject to Might Makes Right (see page 52). See page 57 for the profiles for Gretchin, Squigs, and Snotlings.
+Prerequisite: Ork
+
+The Ork is constantly followed by slaves and pets, some of which may even have been spawned from the spores he sheds. The Ork has a number of Runtz in his impromptu entourage equal to the number of times he has taken this Talent. These may be Attack Squigs, Gretchin, or Snotlings, in any combination. Snotlings, due to their lack of size and general uselessness, count as half a Runt for the purposes of this Talent. Should any of the Ork’s Runtz die due to battle or simple mistreatment (more than a few Gretchin have died due to being accidentally sat on by their masters, or from injuries suffered when kicked a little too hard), a new one will take its place at the next opportunity the GM deems appropriate (such as the next time the Weirdboy is on a planet’s surface for more than a few hours). An Ork’s Runtz will follow his commands, often under the threat of being kicked, and as Greenskins are subject to Might Makes Right (see page 52). See page 57 for the profiles for Gretchin, Squigs, and Snotlings.
 
 #### SPARKY SQUIGS
 
-Prerequisites: Ork, Da Power of Waaagh!, Runtz The Weirdboy is accompanied by a swarm of mutant Buzzer Squigs that spark and glow with lurid green light. This swarm follows the Weirdboy everywhere, with each one acting as a tiny reservoir of Waaagh! energy. As a Free Action, a Weirdboy may absorb the energy of the swarm, killing the tiny creatures. This adds a +20 bonus to the next Focus Power Test that he makes this Turn. A new swarm of Sparky Squigs will spawn from the Weirdboy after 2d5 days. While the Weirdboy is accompanied by the swarm, all of his unarmed melee attacks gain the Shocking Quality.
+Prerequisites: Ork, Da Power of Waaagh!, Runtz
+
+The Weirdboy is accompanied by a swarm of mutant Buzzer Squigs that spark and glow with lurid green light. This swarm follows the Weirdboy everywhere, with each one acting as a tiny reservoir of Waaagh! energy. As a Free Action, a Weirdboy may absorb the energy of the swarm, killing the tiny creatures. This adds a +20 bonus to the next Focus Power Test that he makes this Turn. A new swarm of Sparky Squigs will spawn from the Weirdboy after 2d5 days. While the Weirdboy is accompanied by the swarm, all of his unarmed melee attacks gain the Shocking Quality.
 
 &'
 
 #### THROO DA KOSMOS
 
-Prerequisites: Ork, Da Power of Waaagh!, Psyniscience +10 The Weirdboy has learned how to stare into the depths of the Warp and guide starships through its ephemeral and inconstant hazards. Lacking the ritual and careful observances of a Navigator’s trade, a Weirdboy guides a vessel by instinct rather than hard-won skill. The Weirdboy may attempt to guide a vessel through the Warp using the normal rules for doing so found in the ROGUE TRADER Core Rulebook, or those found on page 26 of this volume, with a number of changes. The Weirdboy cannot make an estimate of the journey’s duration—he automatically counts as failing any such attempt by 1 Degree of Failure. Furthermore, he cannot and need not locate the Astronomican, and simply suffers a –20 Penalty on all Tests to navigate the Warp. Finally, the Weirdboy does not use the Navigate (Warp) Skill when navigating the Warp—he relies on alien instincts to guide him to a new world upon which to wage war, and thus should make a Survival Test in lieu of any Navigation (Warp) Tests he is called upon to make, modified in the same way and with the same results.
+Prerequisites: Ork, Da Power of Waaagh!, Psyniscience +10
+
+The Weirdboy has learned how to stare into the depths of the Warp and guide starships through its ephemeral and inconstant hazards. Lacking the ritual and careful observances of a Navigator’s trade, a Weirdboy guides a vessel by instinct rather than hard-won skill. The Weirdboy may attempt to guide a vessel through the Warp using the normal rules for doing so found in the ROGUE TRADER Core Rulebook, or those found on page 26 of this volume, with a number of changes. The Weirdboy cannot make an estimate of the journey’s duration—he automatically counts as failing any such attempt by 1 Degree of Failure. Furthermore, he cannot and need not locate the Astronomican, and simply suffers a –20 Penalty on all Tests to navigate the Warp. Finally, the Weirdboy does not use the Navigate (Warp) Skill when navigating the Warp—he relies on alien instincts to guide him to a new world upon which to wage war, and thus should make a Survival Test in lieu of any Navigation (Warp) Tests he is called upon to make, modified in the same way and with the same results.
 
 #### TOO ‘ARD TA CARE
 
-Prerequisites: Ork, ‘Ard, Toughness 50 The Ork is simply unconcerned with trivial matters like extreme temperatures, hard vacuum, poison, disease or breathing. The character gains a +20 bonus on all Toughness Tests to resist the effects of heat, cold, vacuum, suffocation, disease, poison, and any other adverse environmental conditions that require a Toughness Test to resist.
+Prerequisites: Ork, ‘Ard, Toughness 50
+
+The Ork is simply unconcerned with trivial matters like extreme temperatures, hard vacuum, poison, disease or breathing. The character gains a +20 bonus on all Toughness Tests to resist the effects of heat, cold, vacuum, suffocation, disease, poison, and any other adverse environmental conditions that require a Toughness Test to resist.
 
 #### WARPHEAD
 
-Prerequisites: Ork, Da Power of Waaagh!, Psy Rating 4, 20+ Insanity Points The Weirdboy’s fractured mind has grown addicted to the rush and clamour that comes from unleashing his powers, but that same crazed psyche strangely gives him a greater degree of control over those powers. Whenever rolling on Table 3–3: Eadbang or Table 4–5: Power Burst Effects, the Weirdboy may modify the result up or down by an amount up to his current Insanity Point Total. In addition, he gains a +20 bonus on all Interaction Skill Tests when dealing with Ork Madboyz (that is, any Ork with 10 or more Insanity Points or who has a Mental Disorder of some sort). The Weirdboy also develops a Minor Compulsion focused around the use of his powers at any and all potential opportunities (see Types of Mental Disorder on page 297–298 of the ROGUE TRADER Core Rulebook).
+Prerequisites: Ork, Da Power of Waaagh!, Psy Rating 4, 20+ Insanity Points
+
+The Weirdboy’s fractured mind has grown addicted to the rush and clamour that comes from unleashing his powers, but that same crazed psyche strangely gives him a greater degree of control over those powers. Whenever rolling on Table 3–3: Eadbang or Table 4–5: Power Burst Effects, the Weirdboy may modify the result up or down by an amount up to his current Insanity Point Total. In addition, he gains a +20 bonus on all Interaction Skill Tests when dealing with Ork Madboyz (that is, any Ork with 10 or more Insanity Points or who has a Mental Disorder of some sort). The Weirdboy also develops a Minor Compulsion focused around the use of his powers at any and all potential opportunities (see Types of Mental Disorder on page 297–298 of the ROGUE TRADER Core Rulebook).
 
 #### XENOS WEAPON PROFICIENCY (ORK)
 
-Prerequisites: Ork Orks know from the moment they burst from the ground how to wield a basic range of weaponry. This Ork is proficient in the use of shootas, sluggas, big choppas, choppas, and all Primitive Melee Weapons, and thus does not suffer the penalty for wielding these weapons untrained.
+Prerequisites: Ork
+
+Orks know from the moment they burst from the ground how to wield a basic range of weaponry. This Ork is proficient in the use of shootas, sluggas, big choppas, choppas, and all Primitive Melee Weapons, and thus does not suffer the penalty for wielding these weapons untrained.
 
 <!-- page 58 -->
 
@@ -1715,15 +1757,23 @@ Force weapons are unique in that they only function properly when wielded by a t
 
 Advance Cost Type Prerequisites Scholastic Lore (Occult) 100 Skill Trade (Archaeologist) 100 Skill Common Lore (Koronus Expanse) 200 Skill Common Lore (Koronus Expanse) +10 200 Skill Common Lore (Koronus Expanse) Common Lore (Tech) +20 200 Skill Common Lore (Tech) +10 Forbidden Lore (Adeptus Mechanicus) +20 200 Skill Forbidden Lore (Adeptus Mechanicus) Forbidden Lore (Archeotech) +20 200 Skill Forbidden Lore (Archeotech) +10 Forbidden Lore (Xenos) 200 Skill Forbidden Lore (Xenos) +10 200 Skill Forbidden Lore (Xenos) Scholastic Lore (Legend) 200 Skill Trade (Archaeologist) +10 200 Skill Trade (Archaeologist) Trade (Archaeologist) +20 200 Skill Trade (Archaeologist) +10 Dark Soul 30 0 Talent Infused Knowledge 300 Talent Int 40 Resistance (Psychic Techniques) 400 Talent Strong Minded 400 Talent WP 30, Resistance (Psychic Techniques) Corrupted Charge 500 Talent Int 45, 2+ Xenos Artefacts Unhallowed Discovery (x3) 500 Talent Int 40, Xenos Artefact Warp Conduit 500 Talent Psy Rating, Strong Minded, WP 50 Maglev Transcendence 600 Talent Maglev Grace, Mechanicus Implants
 
-Required Career: Explorator Alternate Rank: 3 or higher (10,000 xp) Requirements: Willpower 35, Forbidden Lore (Adeptus Mechanicus) +10 Skill, Forbidden Lore (Archeotech) +10 Skill. Other Requirements: The Explorer may not possess the Untouchable Trait and must have uncovered at least one psychically active artefact that has lead him to his morbid fascination with such devices before selecting this Alternate Career Rank. Special: The Explorer receives the Enemy (Adeptus Mechanicus) and Rival (Adeptus Mechanicus) Talents when taking this Alternate Career Rank.
+Required Career: Explorator Alternate Rank: 3 or higher (10,000 xp)
+
+Requirements: Willpower 35, Forbidden Lore (Adeptus Mechanicus) +10 Skill, Forbidden Lore (Archeotech) +10 Skill. Other Requirements: The Explorer may not possess the Untouchable Trait and must have uncovered at least one psychically active artefact that has lead him to his morbid fascination with such devices before selecting this Alternate Career Rank.
+
+Special: The Explorer receives the Enemy (Adeptus Mechanicus) and Rival (Adeptus Mechanicus) Talents when taking this Alternate Career Rank.
 
 #### UNHALLOWED DISCOVERY (TALENT)
 
 #### CORRUPTED CHARGE (TALENT)
 
-Prerequisites: Intelligence 45, 2+ Integrated Psychically-Charged Xenos Artefacts Some Acolytes of Abraxas have spent a great deal of time mastering the art of channelling their internal energies through their unsanctioned acquisitions, and have found that it can have unexpected—and deadly— results. Damage from this character’s Luminen Shock and Luminen Blast Talents gains the Force Quality. If the character fails his Focus Power Test to activate the Force Quality, however, he suffers 1d5 Energy Damage not reduced by Armour or Toughness Bonus.
+Prerequisites: Intelligence 45, 2+ Integrated Psychically-Charged Xenos Artefacts
 
-Prerequisites: Intelligence 40, Integrated Psychically-Charged Xenos Artefact By integrating psychically charged xenos artefacts into his bionic form through arcane processes, an Acolyte of Abraxas can channel the power of the artefact through his mind, performing feats much like those of true psykers by virtue of their tainted relics. The Psychic Technique that the Explorer can use depends on the origin and nature of the artefact; the player and the GM should work together to choose an appropriate power from this volume, the ROGUE TRADER Core Rulebook, or another ROGUE TRADER supplement that contains relevant powers (such as EDGE OF THE ABYSS). The character gains Psy Rating 1 (or his Psy Rating increases by 1 if he already has a Psy Rating), and uses the Renegade Psykers and Sorcerers section of Table 6-1: Psychic Strength on page 157 of the ROGUE TRADER Core Rulebook. When an Explorer gains this Talent, he immediately learns a single Psychic Technique (as discussed above). The Explorer may ultimately incorporate as many as three such Artefacts into his body, each giving access to a particular Technique as determined by the player and the GM. If the artefact is ever removed, the Explorer loses the psychic power until such time as the artefact is returned to him (provided he survives having it torn out of his cyber-mantle). Each time he acquires or replaces an artefact, however, and each time he rolls on Table 6–3: Perils of the Warp (see page 161 of the Rogue Trader Core Rulebook), he gains 1d5 Corruption Points and suffers 1d5 Energy Damage not reduced by Armour or Toughness Bonus in addition to any other results as the strange device gains an ever greater hold over his augmented mind and body.
+Some Acolytes of Abraxas have spent a great deal of time mastering the art of channelling their internal energies through their unsanctioned acquisitions, and have found that it can have unexpected—and deadly— results. Damage from this character’s Luminen Shock and Luminen Blast Talents gains the Force Quality. If the character fails his Focus Power Test to activate the Force Quality, however, he suffers 1d5 Energy Damage not reduced by Armour or Toughness Bonus.
+
+Prerequisites: Intelligence 40, Integrated Psychically-Charged Xenos Artefact
+
+By integrating psychically charged xenos artefacts into his bionic form through arcane processes, an Acolyte of Abraxas can channel the power of the artefact through his mind, performing feats much like those of true psykers by virtue of their tainted relics. The Psychic Technique that the Explorer can use depends on the origin and nature of the artefact; the player and the GM should work together to choose an appropriate power from this volume, the ROGUE TRADER Core Rulebook, or another ROGUE TRADER supplement that contains relevant powers (such as EDGE OF THE ABYSS). The character gains Psy Rating 1 (or his Psy Rating increases by 1 if he already has a Psy Rating), and uses the Renegade Psykers and Sorcerers section of Table 6-1: Psychic Strength on page 157 of the ROGUE TRADER Core Rulebook. When an Explorer gains this Talent, he immediately learns a single Psychic Technique (as discussed above). The Explorer may ultimately incorporate as many as three such Artefacts into his body, each giving access to a particular Technique as determined by the player and the GM. If the artefact is ever removed, the Explorer loses the psychic power until such time as the artefact is returned to him (provided he survives having it torn out of his cyber-mantle). Each time he acquires or replaces an artefact, however, and each time he rolls on Table 6–3: Perils of the Warp (see page 161 of the Rogue Trader Core Rulebook), he gains 1d5 Corruption Points and suffers 1d5 Energy Damage not reduced by Armour or Toughness Bonus in addition to any other results as the strange device gains an ever greater hold over his augmented mind and body.
 
 '(
 
@@ -1749,13 +1799,19 @@ Advance Cost Type Prerequisites Awareness 100 Skill Concealment 100 Skill Forbid
 
 #### PSYCHIC AWAKENING (TALENT)
 
-Prerequisites: WP 35 This character was either a minor unsanctioned psyker hiding his abilities from those around him or a nascent psyker completely unaware of his own status. In either case, an Explorer with this Talent has experienced the realisation of a terrible new power of the mind, and must come to grips with his situation or die trying. The character gains Psy Rating 1, and uses the Renegade Psykers and Sorcerers section of Table 6-1: Psychic Strength on page 157 of the ROGUE TRADER Core Rulebook. If the character already possessed a Psy Rating, thanks to his Origin Path or for any other reason, he increases his Psy Rating by 1 instead. When an Explorer gains this Talent, he also selects a Psychic Discipline (or other grouping of Psychic Techniques, such as the Renegade Psyker Techniques on page 100) from which he can learn Techniques, and immediately learns a single Psychic Technique with a Value of 200 xp or less from that Discipline (for which he meets the prerequisites). He does not gain the Basic Technique of that Discipline if it has one. Under normal circumstances, the newly realised psyker may only choose from the Renegade Psychic Techniques, the Astropath Psychic Disciplines in this book, and other Psychic Disciplines available to Astropaths from books such as the ROGUE TRADER Core Rulebook and INTO THE STORM. Once he has selected a Discipline, he may only purchase Techniques from that Discipline. If he has already chosen a Psychic Discipline for any reason, he may switch to a new Discipline, and retains any Techniques he learned from the old one, but may not purchase any new Techniques from it after switching.
+Prerequisites: WP 35
+
+This character was either a minor unsanctioned psyker hiding his abilities from those around him or a nascent psyker completely unaware of his own status. In either case, an Explorer with this Talent has experienced the realisation of a terrible new power of the mind, and must come to grips with his situation or die trying. The character gains Psy Rating 1, and uses the Renegade Psykers and Sorcerers section of Table 6-1: Psychic Strength on page 157 of the ROGUE TRADER Core Rulebook. If the character already possessed a Psy Rating, thanks to his Origin Path or for any other reason, he increases his Psy Rating by 1 instead. When an Explorer gains this Talent, he also selects a Psychic Discipline (or other grouping of Psychic Techniques, such as the Renegade Psyker Techniques on page 100) from which he can learn Techniques, and immediately learns a single Psychic Technique with a Value of 200 xp or less from that Discipline (for which he meets the prerequisites). He does not gain the Basic Technique of that Discipline if it has one. Under normal circumstances, the newly realised psyker may only choose from the Renegade Psychic Techniques, the Astropath Psychic Disciplines in this book, and other Psychic Disciplines available to Astropaths from books such as the ROGUE TRADER Core Rulebook and INTO THE STORM. Once he has selected a Discipline, he may only purchase Techniques from that Discipline. If he has already chosen a Psychic Discipline for any reason, he may switch to a new Discipline, and retains any Techniques he learned from the old one, but may not purchase any new Techniques from it after switching.
 
 ## BECOMING AN AWAKENED PSYKER
 
 Awakened Psykers do not choose their path, but they must walk it nonetheless, treading the shadowy realm between the Imperium’s harsh justice for the unsanctioned psyker and the Warp’s terrible hunger for their soul. They must live with the knowledge that they cannot balance between these two fates forever. No matter how powerful they may become, fear is their constant companion and paranoia their only shield against the darkness. To slip is to be discovered—or far, far worse.
 
-Required Career: Any Human, except Astropath Transcendent or Navigator. Alternate Rank: Rank 3 or higher (10,000 xp) Requirements: WP 35 Other Requirements: Explorers with the Untouchable Trait may never select this Alternate Career Rank. Special: Upon selecting this Alternate Career Rank, an Explorer gains 1d5 Insanity and Corruption Points as the power of the Warp makes itself manifest. The Explorer gains the Psychic Awakening, Enemy (Ecclesiarchy), and Rival (Inquisition) Talents.
+Required Career: Any Human, except Astropath Transcendent or Navigator. Alternate Rank: Rank 3 or higher (10,000 xp)
+
+Requirements: WP 35
+
+Other Requirements: Explorers with the Untouchable Trait may never select this Alternate Career Rank. Special: Upon selecting this Alternate Career Rank, an Explorer gains 1d5 Insanity and Corruption Points as the power of the Warp makes itself manifest. The Explorer gains the Psychic Awakening, Enemy (Ecclesiarchy), and Rival (Inquisition) Talents.
 
 '*
 
@@ -1789,15 +1845,23 @@ Forbidden Lore (Xenos) +10 300 Skill Forbidden Lore (Xenos) Hard Target 300 Tale
 
 ## BECOMING A BONETRADER
 
-Bonetraders, either by research or bitter experience, gird themselves in knowledge of the “gifts” of the psyker, so better to exploit their talents for profit. When mere encounters with the savage Rak’Gol or terrible, undying Yu’Vath guardians are not the worst risks of a planetside venture to a grave-world, it pays to have an understanding of the perils you face— and several countermeasures against your own unpredictable subordinates close to hand. If a Bonetrader is not just to survive, but to profit, he must carefully weigh the thrones and blood that any prospective venture may cost him. Required Career: Any except Astropath Transcendent, Navigator, or Ork Weirdboy Alternate Rank: Rank 3 or higher (10,000 xp) Requirements: Int 35, WP 35 Other Requirements: The Explorer may not possess a Psy Rating or the Untouchable Trait and must have made at least one sale of a psychically-active artefact or otherwise been involved in business dealings that included psykers before taking this Alternate Career Rank. Benefits: The Explorer gains the Profit by the Witch Talent.
+Bonetraders, either by research or bitter experience, gird themselves in knowledge of the “gifts” of the psyker, so better to exploit their talents for profit. When mere encounters with the savage Rak’Gol or terrible, undying Yu’Vath guardians are not the worst risks of a planetside venture to a grave-world, it pays to have an understanding of the perils you face— and several countermeasures against your own unpredictable subordinates close to hand. If a Bonetrader is not just to survive, but to profit, he must carefully weigh the thrones and blood that any prospective venture may cost him. Required Career: Any except Astropath Transcendent, Navigator, or Ork Weirdboy Alternate Rank: Rank 3 or higher (10,000 xp)
+
+Requirements: Int 35, WP 35
+
+Other Requirements: The Explorer may not possess a Psy Rating or the Untouchable Trait and must have made at least one sale of a psychically-active artefact or otherwise been involved in business dealings that included psykers before taking this Alternate Career Rank. Benefits: The Explorer gains the Profit by the Witch Talent.
 
 #### PROFIT BY THE WITCH (TALENT)
 
-Requirements: Int 35 The Explorer is adept at dealing with psykers, both on the battlefield and as business associates. Whenever the Explorer completes an Endeavour directly involving a psyker or group of psykers from outside of the crew, increase the group’s Profit Factor by an additional 1 point.
+Requirements: Int 35
+
+The Explorer is adept at dealing with psykers, both on the battlefield and as business associates. Whenever the Explorer completes an Endeavour directly involving a psyker or group of psykers from outside of the crew, increase the group’s Profit Factor by an additional 1 point.
 
 #### MINDTRAP MAZE (TALENT)
 
-Requirements: WP 40, Int 40 The Explorer has trained his intellect to be like a steel trap, and it snaps shut at the slightest provocation by psychic presences. Psykers who attempt to transgress the boundary of his mind often find themselves confronted by confusing images and cunning mental ruses that leave them exhausted and disoriented. The Explorer may add twice his Intelligence Bonus to any Opposed Willpower Test that he must make because of another creature’s psychic power. If he wins this Opposed Test, the psyker attempting to tamper with his mind gains one level of Fatigue.
+Requirements: WP 40, Int 40
+
+The Explorer has trained his intellect to be like a steel trap, and it snaps shut at the slightest provocation by psychic presences. Psykers who attempt to transgress the boundary of his mind often find themselves confronted by confusing images and cunning mental ruses that leave them exhausted and disoriented. The Explorer may add twice his Intelligence Bonus to any Opposed Willpower Test that he must make because of another creature’s psychic power. If he wins this Opposed Test, the psyker attempting to tamper with his mind gains one level of Fatigue.
 
 ("
 
@@ -1825,9 +1889,15 @@ Advance Cost Type Prerequisites Awareness 100 Skill Ciphers (Underworld) 100 Ski
 
 #### MASTERMIND (TRAIT)
 
-Prerequisites: Int 30, WP 30, Implanted Colchite Device Implanted with a Stryxis psy-motivator at the base of his cerebellum, this character can control specifically fitted servitors as though they were extensions of his own body. When actively controlled, the servitors use the Explorer’s WS and BS and can perform more complicated actions that might otherwise be beyond their normal mental capabilities (a battle servitor could open a door or a drone could pick up a delicate object without breaking it, for instance). The Explorer can control one servitor for each time this Talent is taken, but is limited to controlling one servitor for every 10 points of his Intelligence Characteristic (rounded up), up to a maximum of 5 servitors. For instance, a character with an Intelligence of 36 could only ever control 3 servitors at once, even if he takes this Talent a fourth time. The range of control extends 20m x the character’s Willpower Bonus (so a character with WP 23 could control his servitors up to 40m away); if the servitor goes beyond the maximum control range or the psychic link is broken (such as by the presence of an Untouchable), the servitor reverts to its normal routines. Only servitors that have been fitted with Colchite implants attuned to the character can be thus controlled. While actively controlling one or more servitors, the character must concentrate intently and can only take a Half Action on each of his Turns. If the character stops concentrating or his concentration is broken, the servitors merely resume their normal routine and follow the last instructions given to them.
+Prerequisites: Int 30, WP 30, Implanted Colchite Device
 
-an extra price, of course), they cannot actually implant the psy-motivator into a character. This requires a Chirurgeon or other individual with advanced medicae knowledge. Usually, the only visible, external indication of the implant is a small scar at the base of the skull. Required Careers: Any Alternate Rank: 3 or higher (10,000 xp) Requirements: Int 35, WP 30 Other Requirements: The Explorer may not have the Untouchable Trait. The Explorer must acquire one “Colchite” implant directly from a Stryxis trader or other appropriate marketplace (at which they are considered to be Very Rare), plus one per servitor he wishes to equip, and then undergo
+Implanted with a Stryxis psy-motivator at the base of his cerebellum, this character can control specifically fitted servitors as though they were extensions of his own body. When actively controlled, the servitors use the Explorer’s WS and BS and can perform more complicated actions that might otherwise be beyond their normal mental capabilities (a battle servitor could open a door or a drone could pick up a delicate object without breaking it, for instance). The Explorer can control one servitor for each time this Talent is taken, but is limited to controlling one servitor for every 10 points of his Intelligence Characteristic (rounded up), up to a maximum of 5 servitors. For instance, a character with an Intelligence of 36 could only ever control 3 servitors at once, even if he takes this Talent a fourth time. The range of control extends 20m x the character’s Willpower Bonus (so a character with WP 23 could control his servitors up to 40m away); if the servitor goes beyond the maximum control range or the psychic link is broken (such as by the presence of an Untouchable), the servitor reverts to its normal routines. Only servitors that have been fitted with Colchite implants attuned to the character can be thus controlled. While actively controlling one or more servitors, the character must concentrate intently and can only take a Half Action on each of his Turns. If the character stops concentrating or his concentration is broken, the servitors merely resume their normal routine and follow the last instructions given to them.
+
+an extra price, of course), they cannot actually implant the psy-motivator into a character. This requires a Chirurgeon or other individual with advanced medicae knowledge. Usually, the only visible, external indication of the implant is a small scar at the base of the skull. Required Careers: Any Alternate Rank: 3 or higher (10,000 xp)
+
+Requirements: Int 35, WP 30
+
+Other Requirements: The Explorer may not have the Untouchable Trait. The Explorer must acquire one “Colchite” implant directly from a Stryxis trader or other appropriate marketplace (at which they are considered to be Very Rare), plus one per servitor he wishes to equip, and then undergo
 
 surgery to put the device in place. He must also possess at least one servitor with which to bond in this way (see page 374-375 of the ROGUE TRADER Core Rulebook for various servitor profiles or page 108 of this volume for the rules for Psychic Familiars, which can also be used to generate servitor-like creatures). Benefits: The Explorer gains the Mastermind Trait. Special: The strange xenotech used by the Stryxis has a peculiar residual effect. Very rarely, servitors equipped with this technology run out of control when exposed to Eldar. Any servitor with such an implant gains the Hatred (Eldar) Talent.
 
@@ -1855,15 +1925,23 @@ Advance Cost Type Prerequisite Awareness +20 200 Skill Awareness +10 Climb 200 S
 
 ## BECOMING A DEFENDER OF THE FOURTH CIPHER
 
-The Vigil consists partially of former soldiers and mercenaries and partially of warriors of faith, but all are united by their devotion to the cause. Few ever veer too far from the teachings of Saint Numeri IV, who taught his philosophy of redemption across numerous worlds in the Calixis Sector in the long-forgotten past. Members of the Vigil of the Fourth Cipher are given a copy of the Saint’s writings on the proper ways to return the witch and the apostate to the Emperor’s embrace upon the completion of their training, and most keep this hallowed volume—part prayer-book and part instruction manual on “redeeming heretics” with a staggering variety of weapons and other commonly available implements—on their persons at all times. Required Career: Missionary or Arch-militant Alternate Rank: 2 or higher (7,000 xp) Requirements: Willpower 30. Other Requirements: The Explorer must take the time necessary to initiate himself in the ways of the Vigil of the Fourth Cipher, studying with another member of the order to learn its ways. Benefits: The Explorer gains the Unfaltering Redemption Talent.
+The Vigil consists partially of former soldiers and mercenaries and partially of warriors of faith, but all are united by their devotion to the cause. Few ever veer too far from the teachings of Saint Numeri IV, who taught his philosophy of redemption across numerous worlds in the Calixis Sector in the long-forgotten past. Members of the Vigil of the Fourth Cipher are given a copy of the Saint’s writings on the proper ways to return the witch and the apostate to the Emperor’s embrace upon the completion of their training, and most keep this hallowed volume—part prayer-book and part instruction manual on “redeeming heretics” with a staggering variety of weapons and other commonly available implements—on their persons at all times. Required Career: Missionary or Arch-militant Alternate Rank: 2 or higher (7,000 xp)
+
+Requirements: Willpower 30.
+
+Other Requirements: The Explorer must take the time necessary to initiate himself in the ways of the Vigil of the Fourth Cipher, studying with another member of the order to learn its ways. Benefits: The Explorer gains the Unfaltering Redemption Talent.
 
 #### UNFALTERING REDEMPTION (TRAIT)
 
-Requirements: WP 30 The Explorer’s faith in the Emperor allows him to stand confident that the witch will never escape judgement nor redemption, even in the face of overwhelming odds. When the Explorer spends a Fate Point to re-roll a Weapon Skill, Ballistic Skill, or Opposed Willpower Test against a psyker, he adds a bonus equal to his Willpower Bonus multiplied by five (to a maximum of +30) to the result of the re-roll.
+Requirements: WP 30
+
+The Explorer’s faith in the Emperor allows him to stand confident that the witch will never escape judgement nor redemption, even in the face of overwhelming odds. When the Explorer spends a Fate Point to re-roll a Weapon Skill, Ballistic Skill, or Opposed Willpower Test against a psyker, he adds a bonus equal to his Willpower Bonus multiplied by five (to a maximum of +30) to the result of the re-roll.
 
 #### ETERNAL VIGILANCE (TRAIT)
 
-Requirements: Per 35, Paranoia The Explorer’s is well aware that his vigil never ends, and remains ready to smite those who stray from the Emperor’s light at all times. Once per game session, an Explorer with this Talent may nominate another single character within line of sight as the target of his vigil. He may only have one such character targeted this way at a time. Once per Encounter, he may make a Standard Attack Action against the target of his vigil as a Reaction. He gains the benefits of a Full Action Aim Action for this attack (see page 238 of the ROGUE TRADER Core Rulebook).
+Requirements: Per 35, Paranoia
+
+The Explorer’s is well aware that his vigil never ends, and remains ready to smite those who stray from the Emperor’s light at all times. Once per game session, an Explorer with this Talent may nominate another single character within line of sight as the target of his vigil. He may only have one such character targeted this way at a time. Once per Encounter, he may make a Standard Attack Action against the target of his vigil as a Reaction. He gains the benefits of a Full Action Aim Action for this attack (see page 238 of the ROGUE TRADER Core Rulebook).
 
 (&
 
@@ -1893,7 +1971,11 @@ The only requirement to join the Elutrian Confederacy is the Navigator gene, but
 
 #### THE WARP UNBOUND (NAVIGATOR POWER)
 
-Required Careers: Navigator Alternate Rank: 1 or higher (5,000 xp) Requirements: None Other Requirements: The Explorer must have had contact with a member of the Elutrian Confederacy and been initiated into the teachings of the order before taking this Alternate Career Rank. Benefits: The Explorer gains The Warp Unbound as a new Navigator power (which he may improve in the same manner as any other Navigator Power). Special: The Explorer gains the Rival (Astropaths) and Enemy (Inquisition) Talents.
+Required Careers: Navigator Alternate Rank: 1 or higher (5,000 xp)
+
+Requirements: None
+
+Other Requirements: The Explorer must have had contact with a member of the Elutrian Confederacy and been initiated into the teachings of the order before taking this Alternate Career Rank. Benefits: The Explorer gains The Warp Unbound as a new Navigator power (which he may improve in the same manner as any other Navigator Power). Special: The Explorer gains the Rival (Astropaths) and Enemy (Inquisition) Talents.
 
 By gazing directly into the mind of a psyker, the Navigator is able to pierce the barrier between the psyker and the Warp, opening a door to the Empyrean and unleashing a storm a chaos that devastates his victim from within. Novice: The Navigator chooses a psyker or Daemon in line of sight and within a number of metres equal to 3 times his Perception Bonus. He then makes an Opposed Willpower Test against the target. If he is successful, the target suffers 1d10 Energy Damage, ignoring Armour and Toughness Bonus. The target may not use Psychic Techniques at the Fettered level until the end of the next Round, plus one Round per Degree by which the Navigator wins the Opposed Test. A single foe may only ever suffer from the negative effects of one instance of this power at a time. If the Navigator has the Hatred Talent that includes his target, he gains a +10 bonus to his Opposed Willpower Test. Adept: As per Novice, but the psyker also cannot use Psychic Techniques at the Unfettered level for the duration that he is affected by this power. If the Navigator has the Hatred Talent that includes his target, he gains an additional +10 bonus to his Opposed Willpower Test (to a total of +20). Master: As per Adept, but the power also affects all other psykers and Daemons within a number of metres around the target equal to the Navigator’s Perception Bonus. If the Navigator has the Hatred Talent that includes his target, increase the Damage that the target suffers from this power by an amount equal to Navigator’s Perception Bonus.
 
@@ -1925,11 +2007,17 @@ Advance Cost Type Prerequisites Awareness 100 Skill Awareness +10 200 Skill Awar
 
 #### MINDLINKED (TRAIT)
 
-Prerequisites: Ag 40, Per 35 When a Warder and his charge undergo the Ritual of Psylakis, each ones’ mind is forever psychically linked to that of the other. While not a direct telepathic link allowing complex verbal communication, the Warder and his charge are constantly aware of the other’s presence, and any strong emotions the other feels. The Warder unerringly knows the location of the psyker in his care if they are within 1km x the Warder’s Perception Bonus of one another, and he can sense his charge’s presence and general, relative position up to 1,000 km away. Additionally, when a Psychic Technique is used against the protected psyker, add the sum of the Warder’s Willpower Bonus and Perception Bonus to the result of the psyker’s Opposed Tests; the Warder may also add the sum of the protected psyker’s Willpower and Perception Bonuses to Opposed Tests to resist psychic attacks directed at him. If the telepathic link between the Warder and his charge is unexpectedly broken (such as by death or the presence of an Untouchable) both must pass a Challenging (+0) Willpower Test or immediately suffer 1d5 Fatigue. If one or the other dies, the survivor suffers 1d10 Insanity Points from the backlash; if one dies violently, the survivor suffers 2d10 Insanity points instead.
+Prerequisites: Ag 40, Per 35
+
+When a Warder and his charge undergo the Ritual of Psylakis, each ones’ mind is forever psychically linked to that of the other. While not a direct telepathic link allowing complex verbal communication, the Warder and his charge are constantly aware of the other’s presence, and any strong emotions the other feels. The Warder unerringly knows the location of the psyker in his care if they are within 1km x the Warder’s Perception Bonus of one another, and he can sense his charge’s presence and general, relative position up to 1,000 km away. Additionally, when a Psychic Technique is used against the protected psyker, add the sum of the Warder’s Willpower Bonus and Perception Bonus to the result of the psyker’s Opposed Tests; the Warder may also add the sum of the protected psyker’s Willpower and Perception Bonuses to Opposed Tests to resist psychic attacks directed at him. If the telepathic link between the Warder and his charge is unexpectedly broken (such as by death or the presence of an Untouchable) both must pass a Challenging (+0) Willpower Test or immediately suffer 1d5 Fatigue. If one or the other dies, the survivor suffers 1d10 Insanity Points from the backlash; if one dies violently, the survivor suffers 2d10 Insanity points instead.
 
 Candidates for the Psylakis Brotherhood must meet certain physical and mental criteria and undergo intensive training and instruction within the Brotherhood’s compound. Many are deemed insufficient on grounds that seem entirely arbitrary to outsiders, and most of these warriors go on to join other mercenary companies in the Expanse or to serve as security forces on Rogue Trader vessels. Those who do not wash out may continue their training for months or even years, honing their skills and senses until they are deemed ready. Once a candidate finally completes the training, the potential Warder is matched to a charge and both undergo the secret ritual, linking their psyches unto death—and some claim, even beyond.
 
-Required Careers: Any except Navigator, Astropath, or Ork Alternate Rank: Rank 4 or higher (13,000 xp) Requirements: Ag 40, Per 35 Other Requirements: The Explorer may not have a Psy Rating or the Untouchable Trait. The Explorer must have been trained by the Psylakis Brotherhood and must have undergone their secret rites that create the psychic link between the Warder and his charge. Benefits: The Explorer gains the Mindlinked Trait.
+Required Careers: Any except Navigator, Astropath, or Ork Alternate Rank: Rank 4 or higher (13,000 xp)
+
+Requirements: Ag 40, Per 35
+
+Other Requirements: The Explorer may not have a Psy Rating or the Untouchable Trait. The Explorer must have been trained by the Psylakis Brotherhood and must have undergone their secret rites that create the psychic link between the Warder and his charge. Benefits: The Explorer gains the Mindlinked Trait.
 
 (*
 
@@ -1959,7 +2047,11 @@ In appearance, Witnesses of Dusk are little different from any other Astropath�
 
 Aside from the group’s shadowy origins, the difference between a Witness of Dusk and any other Astropath is one of training, aptitude, and focus; namely, focusing one’s psychic abilities on seeing without sight. As part of this persecuted group, Obscuriate Watchers face a gauntlet of dangerous rumours, suppositions, and outright hostility in places, even those as wild and chaotic as the Koronus Expanse.
 
-Fortunately, the Witness of Dusk’s uncanny abilities are strong and he is likely to find himself in high demand from organisations like the Kasballica all the way up to prestigious Rogue Traders like Aspyce Chorda. At the very least, a Witness of Dusk is a novelty that causes all kinds of discussion and speculation amongst almost any company on Footfall. Naturally, the clannish and aloof nature of the Witnesses of Dusk upbringing is likely to make them suspicious of others and slow to trust. Witnesses of Dusk rarely share their innermost doubts, thoughts, or feelings unless with someone with whom they truly feel a strong connection. Having little other choice in the course of his life, Obscuriate Watchers tend to revel in their association with Rogue Traders and being beyond Imperial rule; it provides a sense of freedom they otherwise rarely get to indulge. Required Career: Astropath Transcendent Alternate Rank: 1 or higher (5,000 xp) Requirements: Int 40 Other Requirements: The Explorer must have a history with the Witnesses of Dusk, having trained with their order for some years before selecting this Alternate Career Rank. Special: The Explorer gains the Blind Fighting, Dark Soul, Rival (Astropaths), Rival (Inquisition), and Enemy (Astropaths) Talents.
+Fortunately, the Witness of Dusk’s uncanny abilities are strong and he is likely to find himself in high demand from organisations like the Kasballica all the way up to prestigious Rogue Traders like Aspyce Chorda. At the very least, a Witness of Dusk is a novelty that causes all kinds of discussion and speculation amongst almost any company on Footfall. Naturally, the clannish and aloof nature of the Witnesses of Dusk upbringing is likely to make them suspicious of others and slow to trust. Witnesses of Dusk rarely share their innermost doubts, thoughts, or feelings unless with someone with whom they truly feel a strong connection. Having little other choice in the course of his life, Obscuriate Watchers tend to revel in their association with Rogue Traders and being beyond Imperial rule; it provides a sense of freedom they otherwise rarely get to indulge. Required Career: Astropath Transcendent Alternate Rank: 1 or higher (5,000 xp)
+
+Requirements: Int 40
+
+Other Requirements: The Explorer must have a history with the Witnesses of Dusk, having trained with their order for some years before selecting this Alternate Career Rank. Special: The Explorer gains the Blind Fighting, Dark Soul, Rival (Astropaths), Rival (Inquisition), and Enemy (Astropaths) Talents.
 
 )"
 
@@ -1993,7 +2085,9 @@ GM-granted advances skip the first step described above, with the GM setting a p
 
 #### ACCURSED (TRAIT)
 
-Prerequisite: Must possess a Psy Rating Beings that are afflicted with this malediction draw much unwelcome interest from the powers of the Warp, but through harsh experience, some learn to turn these attentions elsewhere. Whenever a being with this Trait uses a Psychic Technique at the Push level, he may add an additional 1 to his Psy Rating and an additional +10 to any rolls he must make on Table 6–3: Psychic Phenomena and Table 6–4: Perils of the Warp (see pages 161-162 in the ROGUE TRADER Core Rulebook). However, whenever he suffers the effects of a roll on Table 6–3: Psychic Phenomena) or Table 6–4: Perils of the Warp, he may attempt an Ordinary (+10) Willpower Test with a –5 penalty per point of Psy Rating he used for the Focus Power Test. If he succeeds, he does not suffer the effects of the result, instead inflicting the result upon another target of his choosing within Psy Rating x 5 metres (if the result affects an area, then the area is centred on his target instead of himself). If there are no eligible targets within that range, or if he fails in his attempt to shunt the Warp’s malice aside, the Explorer suffers the effects as normal.
+Prerequisite: Must possess a Psy Rating
+
+Beings that are afflicted with this malediction draw much unwelcome interest from the powers of the Warp, but through harsh experience, some learn to turn these attentions elsewhere. Whenever a being with this Trait uses a Psychic Technique at the Push level, he may add an additional 1 to his Psy Rating and an additional +10 to any rolls he must make on Table 6–3: Psychic Phenomena and Table 6–4: Perils of the Warp (see pages 161-162 in the ROGUE TRADER Core Rulebook). However, whenever he suffers the effects of a roll on Table 6–3: Psychic Phenomena) or Table 6–4: Perils of the Warp, he may attempt an Ordinary (+10) Willpower Test with a –5 penalty per point of Psy Rating he used for the Focus Power Test. If he succeeds, he does not suffer the effects of the result, instead inflicting the result upon another target of his choosing within Psy Rating x 5 metres (if the result affects an area, then the area is centred on his target instead of himself). If there are no eligible targets within that range, or if he fails in his attempt to shunt the Warp’s malice aside, the Explorer suffers the effects as normal.
 
 #### ELITE ADVANCE PACKAGES
 
@@ -2007,7 +2101,11 @@ Elite Advance Packages take the concept of Elite Advances a step further, provid
 
 At the beginning of 817.M41, Inquisitor Herrod attended a highly unusual and clandestine meeting with one of the preeminent Rogue Traders of the Expanse, Calligos Winterscale. The two men consulted in private for many hours aboard Winterscale’s Grand Cruiser, the Emperor’s Vow. Afterwards, Winterscale, his vessel, and the Inquisitor’s retinue departed for the Maw on a desperate and daring task—their destination the mysterious station of passage known as the Witch-Cursed World. The details of this incident remain locked under numerous levels of Inquisitional ciphers, but it is known at least that Winterscale departed the Witch-Cursed World accompanied by a large number of Astropaths whom he claimed to have rescued from that dark planet. Whispered questions buzz throughout Footfall and Port
 
-Wander alike concerning the significance and outcome of Winterscale’s enigmatic mission: Why was the Inquisition involved? Why did they approach Calligos Winterscale? From what were the Astropaths rescued? No definitive answers seem forthcoming, but the Astropaths that have returned from the Witch-Cursed World bear undeniable effects: the bond between these Astropaths and the God-Emperor has somehow been sundered. Many have completely lost their sanity due to this profound loss, but others have discovered that they possess unusual traits that linger on from their ordeal. Known as Hexicars, these psykers are somehow able to twist their psychic talents in such a way as to inflict dire curses upon their enemies. The most zealous hunter of truth regarding the Hexicars and their origin is none other than Lord-Captain Sylvia Locke of the Imperial Navy. Under special orders from Commodore Wake, Locke has undertaken a far-reaching investigation of her own into the Witch-Cursed World, and her vessel—the Dauntlessclass Light Cruiser Aegis—has been scouring ports across the Expanse following a web of hints, legends, and lies. So far, the Lord-Captain’s quest has no conclusion, only a theory that the destruction of the Astropaths’ soul-bonds to the Emperor is at the heart of the issue and the main reason behind the Inquisition’s interest. Nor is Lord-Captain Locke the only interested party; many ships belonging to the reviled cannibal Saynay clan have inquired into the Hexicars as well, and in the slave pits of Iniquity, there are whispers that Karrad Vall has issued a bounty for acquiring Hexicars into his bloody court in the Citadel of Skulls. Within the Expanse, Hexicars are considered omens of misfortune and are often blamed for accidents, theft, and murder. Shunned by the authorities at Port Wander, some Hexicars have found their unusual abilities put to use by Rogue Traders that put in at Footfall. Calligos Winterscale is known to employ the services of a handful of Hexicars, but many scoff that doing so has doomed even the legendary Winterscale dynasty, and all Calligos has struggled for shall soon be brought to ruin. Requirements: The character must be human and possess a Psy Rating and the Soul-Bound Trait. Advance Cost: 300 xp Effect: The character loses the Soul-Bound Trait if he has it and gains the Accursed Trait in its place. The character gains 1d10 Corruption Points and 1d10 Insanity Points, and automatically gains one Malignancy of his choice (see page 300 of the ROGUE TRADER Core Rulebook).
+Wander alike concerning the significance and outcome of Winterscale’s enigmatic mission: Why was the Inquisition involved? Why did they approach Calligos Winterscale? From what were the Astropaths rescued? No definitive answers seem forthcoming, but the Astropaths that have returned from the Witch-Cursed World bear undeniable effects: the bond between these Astropaths and the God-Emperor has somehow been sundered. Many have completely lost their sanity due to this profound loss, but others have discovered that they possess unusual traits that linger on from their ordeal. Known as Hexicars, these psykers are somehow able to twist their psychic talents in such a way as to inflict dire curses upon their enemies. The most zealous hunter of truth regarding the Hexicars and their origin is none other than Lord-Captain Sylvia Locke of the Imperial Navy. Under special orders from Commodore Wake, Locke has undertaken a far-reaching investigation of her own into the Witch-Cursed World, and her vessel—the Dauntlessclass Light Cruiser Aegis—has been scouring ports across the Expanse following a web of hints, legends, and lies. So far, the Lord-Captain’s quest has no conclusion, only a theory that the destruction of the Astropaths’ soul-bonds to the Emperor is at the heart of the issue and the main reason behind the Inquisition’s interest. Nor is Lord-Captain Locke the only interested party; many ships belonging to the reviled cannibal Saynay clan have inquired into the Hexicars as well, and in the slave pits of Iniquity, there are whispers that Karrad Vall has issued a bounty for acquiring Hexicars into his bloody court in the Citadel of Skulls. Within the Expanse, Hexicars are considered omens of misfortune and are often blamed for accidents, theft, and murder. Shunned by the authorities at Port Wander, some Hexicars have found their unusual abilities put to use by Rogue Traders that put in at Footfall. Calligos Winterscale is known to employ the services of a handful of Hexicars, but many scoff that doing so has doomed even the legendary Winterscale dynasty, and all Calligos has struggled for shall soon be brought to ruin.
+
+Requirements: The character must be human and possess a Psy Rating and the Soul-Bound Trait.
+
+Advance Cost: 300 xp Effect: The character loses the Soul-Bound Trait if he has it and gains the Accursed Trait in its place. The character gains 1d10 Corruption Points and 1d10 Insanity Points, and automatically gains one Malignancy of his choice (see page 300 of the ROGUE TRADER Core Rulebook).
 
 )$
 
@@ -2027,7 +2125,9 @@ An Explorer who develops this condition—and indeed, it can only be described a
 
 #### WHISPERS UNHEARD (TRAIT)
 
-Prerequisite: 15+ Insanity Points The Warp flows and echoes in the mind of this Explorer, and sometimes thoughts, feelings, and fears wash up on the shores of his psyche. As a Half Action, the Explorer may make an Intelligence Test to attempt to access these stranded, tattered memories. If he passes the Test and his roll is also lower than or equal to his total Insanity Points, he gains the following benefits and consequences until the end of his next Turn: he may treat any Skill based on Intelligence as a Basic Skill, adds a bonus equal to his half of his Insanity Points (rounded up) to any Intelligence-based Tests he makes, and gains 1d5–2 (to a minimum of 0) Insanity Points for each successful Intelligence-based Test he makes during that time.
+Prerequisite: 15+ Insanity Points
+
+The Warp flows and echoes in the mind of this Explorer, and sometimes thoughts, feelings, and fears wash up on the shores of his psyche. As a Half Action, the Explorer may make an Intelligence Test to attempt to access these stranded, tattered memories. If he passes the Test and his roll is also lower than or equal to his total Insanity Points, he gains the following benefits and consequences until the end of his next Turn: he may treat any Skill based on Intelligence as a Basic Skill, adds a bonus equal to his half of his Insanity Points (rounded up) to any Intelligence-based Tests he makes, and gains 1d5–2 (to a minimum of 0) Insanity Points for each successful Intelligence-based Test he makes during that time.
 
 ## UNTOUCHABLE
 
@@ -2041,7 +2141,9 @@ A handful of extremely rare individuals in the 41st Millennium cast no shadow in
 
 #### UNTOUCHABLE (X) (TRAIT)
 
-Prerequisites: Character Creation Only, Must Not Possess a Psy Rating Untouchables have no presence in the warp and inhibit psychic energy in the immediate area. This Trait has different levels of effect. The number in parentheses indicates the Untouchable’s level of power. Psychic Invulnerability: An Untouchable is completely immune to Psychic Powers and Psychic energy and effects directed against them (as well as special abilities used by creatures with the Daemonic Trait, the Warp Weapon Quality, possession, sorcery, Corruption Points from warp shock, and so forth). Untouchables cannot be detected by means of Psyniscience and similar abilities. Powers of this type directed at an Untouchable, even if successfully manifested, simply fail. If an Untouchable is caught in the effect of a Psychic Power, Psychic Phenomena, or Perils of the Warp over a wide area, it simply fails to affect him, although it may affect other people normally, subject to the Psychic Disruption effect, below. Psychic Disruption: All Psychic Powers manifested within a radius equal to the Untouchable’s Willpower Bonus in metres reduce their effective Psy Rating by the level of the Untouchable Trait (X). Additionally, creatures subject to Warp Instability suffer double Damage from its effects while in this area. Note: It may still be possible to indirectly affect an Untouchable with a Psychic Power—for example, a boulder telekinetically dropped from a great height on an Untouchable can still flatten him. The exact effects of indirect powers and the interpretation of what the Untouchable’s ability is able to affect is left to the discretion of the GM. THE POWER OF AN UNTOUCHABLE
+Prerequisites: Character Creation Only, Must Not Possess a Psy Rating
+
+Untouchables have no presence in the warp and inhibit psychic energy in the immediate area. This Trait has different levels of effect. The number in parentheses indicates the Untouchable’s level of power. Psychic Invulnerability: An Untouchable is completely immune to Psychic Powers and Psychic energy and effects directed against them (as well as special abilities used by creatures with the Daemonic Trait, the Warp Weapon Quality, possession, sorcery, Corruption Points from warp shock, and so forth). Untouchables cannot be detected by means of Psyniscience and similar abilities. Powers of this type directed at an Untouchable, even if successfully manifested, simply fail. If an Untouchable is caught in the effect of a Psychic Power, Psychic Phenomena, or Perils of the Warp over a wide area, it simply fails to affect him, although it may affect other people normally, subject to the Psychic Disruption effect, below. Psychic Disruption: All Psychic Powers manifested within a radius equal to the Untouchable’s Willpower Bonus in metres reduce their effective Psy Rating by the level of the Untouchable Trait (X). Additionally, creatures subject to Warp Instability suffer double Damage from its effects while in this area. Note: It may still be possible to indirectly affect an Untouchable with a Psychic Power—for example, a boulder telekinetically dropped from a great height on an Untouchable can still flatten him. The exact effects of indirect powers and the interpretation of what the Untouchable’s ability is able to affect is left to the discretion of the GM. THE POWER OF AN UNTOUCHABLE
 
 The Game Master should consider carefully before deciding to permit a character to select the Untouchable Trait for a Rogue Trader campaign. Untouchables are extremely rare in the Warhammer 40,000 universe, but aside from that, they can also significantly alter the balance of the game. Even a single Untouchable character can make it very difficult for a psychic enemy to provide a challenge to the Explorers. The social effects of an Untouchable in a game such as ROGUE TRADER can also make many scenes awkward, as some NPCs may find the character offputting at best and intolerable at worst (at the GM’s discretion). THE UNTOUCHABLE TRAIT
 
@@ -2049,7 +2151,11 @@ There are levels built into the Untouchable Trait to provide a granular approach
 
 other such august agencies. An Untouchable’s singular gift makes him an invaluable tool in the God-Emperor’s service. However, many Untouchables themselves consider their ability a curse, for it forever separates them from the rest of humanity. Socially, Untouchables are often ostracized, shunned, and even attacked by those who were once friends and neighbours. Unable to understand the effects of their unique nature, some Untouchables take their own lives rather than face existence alone. There are some Rogue Trader dynasties in the Koronus Expanse who have spent fortunes seeking out and acquiring Untouchables to further their own endeavours. To have and maintain an Untouchable can be a powerful bargaining chip and advantage when dealing with psychic agents, such as officials of the Adeptus Astra Telepathica, the Inquisition, and even some alien races like the Eldar. The calculating Rogue Trader Jonquin Saul is particularly interested in such people, and he has paid agents across the Expanse to keep him informed of the arrival or discovery of any
 
-such Blanks. Aoife Armengarde has also expressed interest in Untouchables, but her approach is to offer them sanctuary first and a give them a place in her own plots for profit only after she has granted them her protection. Requirements: The character must be human, and cannot possess a Psy Rating. The character may not take this Elite Advance at any other time than character creation. Navigators may not select this Elite Advance. Advance Cost: 500 xp, plus 100 xp per level of the Trait beyond the first. Effect: The character gains the Untouchable Trait. Additionally, he reduces his Fellowship Characteristic by one-half (rounding up) and suffers an additional –20 penalty to Fellowship Tests involving any creature that has a Psy Rating or the Psyniscience Skill. The character may never gain nor benefit from the positive effects of Psychic Powers, Sorcery, Pure Faith, Navigator Powers, or any other related Talents, Traits, or abilities. As always, the GM is the final arbiter of any further restrictions or effects of this Trait.
+such Blanks. Aoife Armengarde has also expressed interest in Untouchables, but her approach is to offer them sanctuary first and a give them a place in her own plots for profit only after she has granted them her protection.
+
+Requirements: The character must be human, and cannot possess a Psy Rating. The character may not take this Elite Advance at any other time than character creation. Navigators may not select this Elite Advance.
+
+Advance Cost: 500 xp, plus 100 xp per level of the Trait beyond the first. Effect: The character gains the Untouchable Trait. Additionally, he reduces his Fellowship Characteristic by one-half (rounding up) and suffers an additional –20 penalty to Fellowship Tests involving any creature that has a Psy Rating or the Psyniscience Skill. The character may never gain nor benefit from the positive effects of Psychic Powers, Sorcery, Pure Faith, Navigator Powers, or any other related Talents, Traits, or abilities. As always, the GM is the final arbiter of any further restrictions or effects of this Trait.
 
 )&
 
@@ -2063,7 +2169,11 @@ Countless members of space-going vessels interact with machinery on a daily basi
 
 )'
 
-Akin to watching a psyker play regicide, witnessing a Cog Whisperer step in to solve problems with an errant machine can be an awe-inspiring experience, but their doubters are many. Besides the scrutiny of many Explorators and the righteous indignation of others, many simply consider Cog Whisperers to be insane, and they may not be wrong. Requirements: Per 30, WP 30 Advance Cost: 300 xp Effect: When a player chooses this Elite Advance, he may select one sufficiently sophisticated machine (such as a single component aboard a voidship, a specific starfighter, or an archeotech relic). When dealing with the chosen machine, the Explorer may spend a Fate Point to immediately determine the cause of any problem afflicting the machine and add a bonus equal to Intelligence Bonus times five (to a maximum of +30) to the next Test to repair or alleviate that problem. The Explorer gains a +10 bonus to all Tests made using this machine. If the machine is ever destroyed, even if the Explorer is not present, he gains 2d10 Insanity Points immediately as he inexplicably becomes aware of its “death.” He may transfer this Talent to a new machine if given the proper time to bond with it and grow used to its “personality” and foibles.
+Akin to watching a psyker play regicide, witnessing a Cog Whisperer step in to solve problems with an errant machine can be an awe-inspiring experience, but their doubters are many. Besides the scrutiny of many Explorators and the righteous indignation of others, many simply consider Cog Whisperers to be insane, and they may not be wrong.
+
+Requirements: Per 30, WP 30
+
+Advance Cost: 300 xp Effect: When a player chooses this Elite Advance, he may select one sufficiently sophisticated machine (such as a single component aboard a voidship, a specific starfighter, or an archeotech relic). When dealing with the chosen machine, the Explorer may spend a Fate Point to immediately determine the cause of any problem afflicting the machine and add a bonus equal to Intelligence Bonus times five (to a maximum of +30) to the next Test to repair or alleviate that problem. The Explorer gains a +10 bonus to all Tests made using this machine. If the machine is ever destroyed, even if the Explorer is not present, he gains 2d10 Insanity Points immediately as he inexplicably becomes aware of its “death.” He may transfer this Talent to a new machine if given the proper time to bond with it and grow used to its “personality” and foibles.
 
 <!-- page 88 -->
 
@@ -2201,11 +2311,19 @@ As a Full Action, the psyker is able to focus his energy, to draw power from the
 
 #### Embrace of Emptiness
 
-Value: 100 xp Prerequisites: None Focus Power Time: Half Action Focus Power Test: Willpower Range: 1m x Psy Rating Sustained: No Within the depths of the void, it is not uncommon for a vessel to suffer a catastrophe that leaves its crew injured and the craft distant from any aid. By exercising his understanding of the void, a psyker who has mastered this power can wrap himself or an ally in the void’s icy embrace, stabilizing the target and allowing it to survive the harshest of conditions for some time. This technique requires delicate focus to take its full effect, and so it cannot place an unwilling target into the protective sleep it grants to allies. However, in a pinch, some Astropaths have used it to slow and disorient attackers The psyker activates this Technique with a Focus Power Test. If he succeeds and his target is a willing ally, the target’s core body temperature drops and all of his metabolic processes virtually cease. The character immediately enters a trance, which lasts for a number of days up to the Psy Rating at which the power was activated (the psyker chooses the number of days at the time of activation). For this time, the target does not need to breath or eat, ignores environment effects including that of the vacuum, and he does not need to roll to survive ongoing negative effects such as Blood Loss. Each Degree of Success on the Focus Power Test doubles the maximum potential duration. Characters under the effects of Embrace of Emptiness appear dead to all mundane senses. Further, they may not take any Actions, nor may they exit this state until its duration expires or they have the assistance of a psyker trained in this Technique. If he succeeds but the target chooses to resist the Technique, the target must make a Challenging (+0) Toughness Test. If it fails, it gains 1 level of Fatigue and its movement speed is halved until the end of its next Turn.
+Value: 100 xp
+
+Prerequisites: None
+
+Focus Power Time: Half Action Focus Power Test: Willpower Range: 1m x Psy Rating Sustained: No Within the depths of the void, it is not uncommon for a vessel to suffer a catastrophe that leaves its crew injured and the craft distant from any aid. By exercising his understanding of the void, a psyker who has mastered this power can wrap himself or an ally in the void’s icy embrace, stabilizing the target and allowing it to survive the harshest of conditions for some time. This technique requires delicate focus to take its full effect, and so it cannot place an unwilling target into the protective sleep it grants to allies. However, in a pinch, some Astropaths have used it to slow and disorient attackers The psyker activates this Technique with a Focus Power Test. If he succeeds and his target is a willing ally, the target’s core body temperature drops and all of his metabolic processes virtually cease. The character immediately enters a trance, which lasts for a number of days up to the Psy Rating at which the power was activated (the psyker chooses the number of days at the time of activation). For this time, the target does not need to breath or eat, ignores environment effects including that of the vacuum, and he does not need to roll to survive ongoing negative effects such as Blood Loss. Each Degree of Success on the Focus Power Test doubles the maximum potential duration. Characters under the effects of Embrace of Emptiness appear dead to all mundane senses. Further, they may not take any Actions, nor may they exit this state until its duration expires or they have the assistance of a psyker trained in this Technique. If he succeeds but the target chooses to resist the Technique, the target must make a Challenging (+0) Toughness Test. If it fails, it gains 1 level of Fatigue and its movement speed is halved until the end of its next Turn.
 
 #### Quest for Warmth
 
-Value: 200 xp Prerequisites: None Focus Power Time: Half Action Focus Power Test: Psyniscience Range: 2 VU x Psy Rating Sustained: No Many psykers who embrace the Voidfrost Discipline do so as part of an effort to find other minds amongst the expanse of the void. This is typically a reaction to their desperate need for respite from their isolation—particularly common among
+Value: 200 xp
+
+Prerequisites: None
+
+Focus Power Time: Half Action Focus Power Test: Psyniscience Range: 2 VU x Psy Rating Sustained: No Many psykers who embrace the Voidfrost Discipline do so as part of an effort to find other minds amongst the expanse of the void. This is typically a reaction to their desperate need for respite from their isolation—particularly common among
 
 those Astropaths who man facilities that are distant from all of humanity. As these characters continue to extend their minds into the void, they become ever more capable at identifying any signs of sentient life—including the minds of xenos. A psyker who activates this power extends his mind deeply into the void, searching for any other active minds. With a successful Focus Power Test, the direction and distance to any concentrations of sentient life within range are immediately identified, regardless of any shielding or attempts at concealment. Refer to Table 4–2: Quest Results for specific results. Note also that the psyker becomes vulnerable while using this ability and suffers a –20 penalty to resist any invasive Psychic Techniques.
 
@@ -2247,7 +2365,11 @@ with that species.
 
 #### The Void’s Touch
 
-Value: 200 xp Prerequisites: None Focus Power Time: Half Action Focus Power Test: Willpower Range: 5m x Psy Rating Sustained: No As a psyker’s relationship to the dark chill of the void grows stronger, he often gains the ability to draw upon its inherent nature. One of the first stages of this process is in the mastery of a technique that siphons warmth from objects or individuals into himself, ripping the heat out of any objects between himself and his target, creating a frozen path straight to his foe. The attack seems slow-moving at first, but rapidly accelerates as the psyker directs it on towards the object of his enmity. It is also notoriously difficult to avoid this power, as the psyker can easily redirect the trail of frost with his mind, trapping his foe within an ever-strinking cage of cold. The psyker chooses an enemy within range and line of sight and then makes a Focus Power Test. If he succeeds, the psyker begins to rapidly drain the heat from any surface or object that both he and his opponent are touching. The pulse of cold ignores cover and travels in a line towards the target across the surface that connects the two, dealing 1d5 + Psy Rating Energy Damage with a Pen of 6 and inflicting one level of Fatigue on the target. It may be Dodged as normal, but the target suffers a –5 penalty to this Test for each Degree of Success that the psyker scored on his Focus Power Test if the target is still touching the connecting surface at the end of
+Value: 200 xp
+
+Prerequisites: None
+
+Focus Power Time: Half Action Focus Power Test: Willpower Range: 5m x Psy Rating Sustained: No As a psyker’s relationship to the dark chill of the void grows stronger, he often gains the ability to draw upon its inherent nature. One of the first stages of this process is in the mastery of a technique that siphons warmth from objects or individuals into himself, ripping the heat out of any objects between himself and his target, creating a frozen path straight to his foe. The attack seems slow-moving at first, but rapidly accelerates as the psyker directs it on towards the object of his enmity. It is also notoriously difficult to avoid this power, as the psyker can easily redirect the trail of frost with his mind, trapping his foe within an ever-strinking cage of cold. The psyker chooses an enemy within range and line of sight and then makes a Focus Power Test. If he succeeds, the psyker begins to rapidly drain the heat from any surface or object that both he and his opponent are touching. The pulse of cold ignores cover and travels in a line towards the target across the surface that connects the two, dealing 1d5 + Psy Rating Energy Damage with a Pen of 6 and inflicting one level of Fatigue on the target. It may be Dodged as normal, but the target suffers a –5 penalty to this Test for each Degree of Success that the psyker scored on his Focus Power Test if the target is still touching the connecting surface at the end of
 
 *%
 
@@ -2255,7 +2377,11 @@ his Dodge. Targets that suffer Damage from this attack (after reductions for Arm
 
 #### Breathstealing Barrage
 
-Value: 300 xp Prerequisites: The Void’s Touch Focus Power Time: Full Action Focus Power Test: Willpower Range: 10m x Psy Rating Sustained: No The void is tranquil, but that desolate quiet can kill. Life can hardly survive without some shelter from the lifeless emptiness. Some psykers embrace this destructive nature as a method to overcome their foes, while they maintain their own composure through contact with the icy chill of the void. The psyker focuses his will as a cluster of energy bolts. These bolts are a physical manifestation of the cold energy drawn from the depths of the void. These bolts first appear near the psyker, then must physically travel the distance to his target or targets. If the Focus Power Test succeeds, then the psyker produces one psychic bolt for the initial success, plus one for every two additional Degrees of Success, which he may distribute amongst any number of targets within Psy Rating metres of his original target. The number of bolts cannot exceed the psyker’s effective Psy Rating. Breathstealing Barrage hits as long as the psyker passes his Focus Power Test, and targets may Dodge as normal.
+Value: 300 xp
+
+Prerequisites: The Void’s Touch
+
+Focus Power Time: Full Action Focus Power Test: Willpower Range: 10m x Psy Rating Sustained: No The void is tranquil, but that desolate quiet can kill. Life can hardly survive without some shelter from the lifeless emptiness. Some psykers embrace this destructive nature as a method to overcome their foes, while they maintain their own composure through contact with the icy chill of the void. The psyker focuses his will as a cluster of energy bolts. These bolts are a physical manifestation of the cold energy drawn from the depths of the void. These bolts first appear near the psyker, then must physically travel the distance to his target or targets. If the Focus Power Test succeeds, then the psyker produces one psychic bolt for the initial success, plus one for every two additional Degrees of Success, which he may distribute amongst any number of targets within Psy Rating metres of his original target. The number of bolts cannot exceed the psyker’s effective Psy Rating. Breathstealing Barrage hits as long as the psyker passes his Focus Power Test, and targets may Dodge as normal.
 
 <!-- page 96 -->
 
@@ -2263,17 +2389,29 @@ Each bolt deals 1d10 + Psy Rating Energy Damage with a Pen of 4, with an additio
 
 #### Black Sleep
 
-Value: 300 xp Prerequisites: Embrace of Emptiness Focus Power Time: Full Action Focus Power Test: Opposed Willpower Range: 10m x Psy Rating Sustained: No The embrace of the void can offer comfort to an isolated psyker, but those who master its ways soon discover that it can also be a powerful ally. The chill of the void offers a myriad of options to those who commune with it to such a degree that its nature becomes an inherent part of their psyche. Critical among these abilities is the knack for inflicting the void’s essence upon a foe’s mind by forcing him to confront his insignificance in the vast, cold universe. While a psyker who has come to understand the nature of the void may find such truths comforting, other individuals who are less accustomed to the perspective rarely find it so pleasant. The psyker activates this Technique with a Focus Power Test, choosing a target point for the centre of the attack. All living creatures (but not Daemons, machines, or other non-living entities) except the psyker within a number of metres equal to his Psy Rating around the chosen point resist the Technique with an Opposed Willpower Test. Targets that fail this Opposed Test suffer one level of Fatigue, plus one level of Fatigue per three Degrees by which they failed the Test. The psyker gains one level of Fatigue for each target in the radius that resists the Technique. The Astropath may choose to have any target that passes into unconsciousness because of levels of Fatigue gained from this Technique freeze solid. Until it regains consciousness, a creature frozen this way does not need to breath and suffers no ill effects from the vacuum. However, also shatters if struck with sufficient force, and therefore counts its Toughness as 0 against any Impact Damage that it suffers.
+Value: 300 xp
+
+Prerequisites: Embrace of Emptiness
+
+Focus Power Time: Full Action Focus Power Test: Opposed Willpower Range: 10m x Psy Rating Sustained: No The embrace of the void can offer comfort to an isolated psyker, but those who master its ways soon discover that it can also be a powerful ally. The chill of the void offers a myriad of options to those who commune with it to such a degree that its nature becomes an inherent part of their psyche. Critical among these abilities is the knack for inflicting the void’s essence upon a foe’s mind by forcing him to confront his insignificance in the vast, cold universe. While a psyker who has come to understand the nature of the void may find such truths comforting, other individuals who are less accustomed to the perspective rarely find it so pleasant. The psyker activates this Technique with a Focus Power Test, choosing a target point for the centre of the attack. All living creatures (but not Daemons, machines, or other non-living entities) except the psyker within a number of metres equal to his Psy Rating around the chosen point resist the Technique with an Opposed Willpower Test. Targets that fail this Opposed Test suffer one level of Fatigue, plus one level of Fatigue per three Degrees by which they failed the Test. The psyker gains one level of Fatigue for each target in the radius that resists the Technique. The Astropath may choose to have any target that passes into unconsciousness because of levels of Fatigue gained from this Technique freeze solid. Until it regains consciousness, a creature frozen this way does not need to breath and suffers no ill effects from the vacuum. However, also shatters if struck with sufficient force, and therefore counts its Toughness as 0 against any Impact Damage that it suffers.
 
 #### Void Substantiation
 
-Value: 400 xp Prerequisites: Black Sleep Focus Power Time: Half Action Focus Power Test: Willpower Range: 1m x Psy Rating Sustained: Yes Through discipline, practice, and self-affirmation a psyker can come to embody the chill of the void. In doing so, he can learn not just to dwell within its isolation, but to find unity with the emptiness in doing so. A character who masters this ability becomes capable of surviving and acting normally without warmth, pressure, or breathable air, and can also use this power to blunt the effects of extreme cold or toxic atmospheres.
+Value: 400 xp
+
+Prerequisites: Black Sleep
+
+Focus Power Time: Half Action Focus Power Test: Willpower Range: 1m x Psy Rating Sustained: Yes Through discipline, practice, and self-affirmation a psyker can come to embody the chill of the void. In doing so, he can learn not just to dwell within its isolation, but to find unity with the emptiness in doing so. A character who masters this ability becomes capable of surviving and acting normally without warmth, pressure, or breathable air, and can also use this power to blunt the effects of extreme cold or toxic atmospheres.
 
 The psyker enters a brief trance state and makes a Focus Power Test; if he succeeds, the Technique activates. For as long as he sustains the Technique, the psyker has no need for air or warmth. For this time, he is also immune to all effects of suffocation and vacuum (see ROGUE TRADER Core Rulebook page 261) and gains the benefits of the Resistance (Cold) and Resistance (Poison) Talents for the duration of the ability. Further, he expresses a chilling aura that pervades his very being and rips the breath from those who strike at him. Whenever any creature would make a Melee Attack against him, that creature must first make a Challenging (+0) Toughness Test with a –5 Penalty for each Degree of Success the psyker scored on his Focus Power Test. If the creature fails, it suffers a –10 Penalty on the attack and gains one level of Fatigue as the cold radiating from the psyker saps its strength.
 
 #### Freeze the Soul
 
-Value: 400 xp Prerequisites: Breathstealing Barrage Focus Power Time: Full Action Focus Power Test: Willpower Range: 10m x Psy Rating Sustained: No There are few prodigies of the Voidfrost Discipline, but legends circulate of those who have completely mastered its ways. The stories tell that they drop the temperature in a room with their entrance and can freeze a man solid with a stare. The most terrifying of these tales are likely based upon the few psykers capable of using techniques like this one upon their opponents. The psyker is said to draw a chill wind from the lightless depths of the void down upon his foes, surrounding them with enveloping layers of ice and freezing their blood even as it pumps through their veins. Targets of this power die an agonising and rapid death, wracked by hours of exposure in the blink of an eye, shattering or crumbling in the unforgiving ethereal gale. This is a rare power, yet it has caused countless nightmares for those who have seen it used. Few can speak firsthand of the horror it inflicts upon its targets, for those who find themselves trapped within its pitiless blast rarely survive to recount the tale. The psyker begins by nominating a single point within range and line of sight. If he succeeds on his Focus Power Test, then each target within a radius of 2 x Psy Rating metres around the point he chooses is hit by the Technique. Attempts to Dodge Freeze the Soul are resolved in the same way as attempts to Dodge an Area Effect Attack (see page 239 of the ROGUE TRADER Core Rulebook). Anything hit by the attack suffers 2d10 + Psy Rating Energy Damage with a Pen of 6, with an additional bonus to Damage equal to the number of levels of Fatigue it currently has. In addition, the attack has the Snare Quality, as the bands of frost and ice close around anything caught in the blast.
+Value: 400 xp
+
+Prerequisites: Breathstealing Barrage
+
+Focus Power Time: Full Action Focus Power Test: Willpower Range: 10m x Psy Rating Sustained: No There are few prodigies of the Voidfrost Discipline, but legends circulate of those who have completely mastered its ways. The stories tell that they drop the temperature in a room with their entrance and can freeze a man solid with a stare. The most terrifying of these tales are likely based upon the few psykers capable of using techniques like this one upon their opponents. The psyker is said to draw a chill wind from the lightless depths of the void down upon his foes, surrounding them with enveloping layers of ice and freezing their blood even as it pumps through their veins. Targets of this power die an agonising and rapid death, wracked by hours of exposure in the blink of an eye, shattering or crumbling in the unforgiving ethereal gale. This is a rare power, yet it has caused countless nightmares for those who have seen it used. Few can speak firsthand of the horror it inflicts upon its targets, for those who find themselves trapped within its pitiless blast rarely survive to recount the tale. The psyker begins by nominating a single point within range and line of sight. If he succeeds on his Focus Power Test, then each target within a radius of 2 x Psy Rating metres around the point he chooses is hit by the Technique. Attempts to Dodge Freeze the Soul are resolved in the same way as attempts to Dodge an Area Effect Attack (see page 239 of the ROGUE TRADER Core Rulebook). Anything hit by the attack suffers 2d10 + Psy Rating Energy Damage with a Pen of 6, with an additional bonus to Damage equal to the number of levels of Fatigue it currently has. In addition, the attack has the Snare Quality, as the bands of frost and ice close around anything caught in the blast.
 
 *&
 
@@ -2299,7 +2437,11 @@ Psykers who learn the Soul Ward Discipline expect to rally their allies so that 
 
 #### Know Thy Place
 
-Value: 100 xp Prerequisites: None Focus Power Time: Full Action Focus Power Test: Opposed Willpower Range: 10m x Psy Rating Sustained: No Through the majesty of the God-Emperor, the psyker comes to understand his place in the galaxy, particularly with reference to the majesty of the God-Emperor and the terrors of the Warp. This understanding represents a reassurance for a psyker who has come to grips with it, but to the uninitiated, the perspective may be terrifying. The psyker activates this power with an Opposed Willpower Test against a living creature with an Intelligence Characteristic of at least 15 within range. If the psyker succeeds, the target is Stunned for one Round, plus one additional Round for every three Degrees of Success by which the psyker won the Opposed Test, and the creature treats the psyker as if he has a Fear Rating of 2 for the remainder of the Encounter, seeing him as a living conduit of the God Emperor’s scorn for His foes. This Technique may only be used once per encounter on any given foe.
+Value: 100 xp
+
+Prerequisites: None
+
+Focus Power Time: Full Action Focus Power Test: Opposed Willpower Range: 10m x Psy Rating Sustained: No Through the majesty of the God-Emperor, the psyker comes to understand his place in the galaxy, particularly with reference to the majesty of the God-Emperor and the terrors of the Warp. This understanding represents a reassurance for a psyker who has come to grips with it, but to the uninitiated, the perspective may be terrifying. The psyker activates this power with an Opposed Willpower Test against a living creature with an Intelligence Characteristic of at least 15 within range. If the psyker succeeds, the target is Stunned for one Round, plus one additional Round for every three Degrees of Success by which the psyker won the Opposed Test, and the creature treats the psyker as if he has a Fear Rating of 2 for the remainder of the Encounter, seeing him as a living conduit of the God Emperor’s scorn for His foes. This Technique may only be used once per encounter on any given foe.
 
 Name Focus Time Sustain xp Value Focus Power Test Know Thy Place Full Action No 100 Opposed Willpower Heresy’s Price Full Action Yes 100 Opposed Willpower Bastion of the Half Action Yes 200 Willpower Imperium
 
@@ -2315,21 +2457,37 @@ Glory of the Just Full Action Yes 400 Willpower Call of Faith Half Action Yes 40
 
 #### Heresy’s Price
 
-Value: 100 xp Prerequisites: None Focus Power Time: Full Action Focus Power Test: Opposed Willpower Range: 5m x Psy Rating Sustained: Yes Those who oppose the God-Emperor cannot hope to stand before His majesty. The divine grace of the Astropath’s soul bond represents a manifestation of His presence. A psyker who has studied the discipline of the Soul Ward is often capable of focusing the Warp’s energy to display this glory in a way that may distract his foes. As they lose focus, they often become prone to mistakes in battle, so that His presence serves as their downfall. The psyker activates the Technique with an Opposed Willpower Test and chooses a target within line of sight. As long as the psyker sustains this power or until the target breaks free, the target suffers a penalty to Weapons Skill, Ballistic Skill, and Dodge Tests equal to the psyker’s Psy Rating times three (to a maximum of –30). At the start of each of its Turns, the subject may attempt to break free from the effect with an identical Willpower Test as a Free Action.
+Value: 100 xp
+
+Prerequisites: None
+
+Focus Power Time: Full Action Focus Power Test: Opposed Willpower Range: 5m x Psy Rating Sustained: Yes Those who oppose the God-Emperor cannot hope to stand before His majesty. The divine grace of the Astropath’s soul bond represents a manifestation of His presence. A psyker who has studied the discipline of the Soul Ward is often capable of focusing the Warp’s energy to display this glory in a way that may distract his foes. As they lose focus, they often become prone to mistakes in battle, so that His presence serves as their downfall. The psyker activates the Technique with an Opposed Willpower Test and chooses a target within line of sight. As long as the psyker sustains this power or until the target breaks free, the target suffers a penalty to Weapons Skill, Ballistic Skill, and Dodge Tests equal to the psyker’s Psy Rating times three (to a maximum of –30). At the start of each of its Turns, the subject may attempt to break free from the effect with an identical Willpower Test as a Free Action.
 
 #### Bastion of the Imperium
 
-Value: 200 xp Prerequisites: Heresy’s Price Focus Power Time: Half Action Focus Power Test: Willpower Range: Touch Sustained: Yes A psyker who has begun to master the discipline of Soul Warding may pass the protection of the God-Emperor on to those who most need it. After focusing his will through a moment of prayer, the psyker hones in upon the essence of his Soul Binding. Channelling the energies of the Warp through his focus, he grants the target a temporary physical manifestation of that sacred protection. To activate this Technique, the psyker must touch a target (other than himself ) and make a Focus Power Test. If he succeeds, the character the psyker wishes to protect briefly glows with light, which slowly sputters out of existence as it prevents harm meant for the target. This protection remains in effect as long as the psyker sustains the power or until the shield has been depleted, and reduces the Damage of all Attacks that hit its target by an amount equal to the psyker’s Psy Rating. The shield persists until it has reduced the Damage from one attack, plus one additional attack per Degree of Success that the psyker scores on his Focus Power Test.
+Value: 200 xp
+
+Prerequisites: Heresy’s Price
+
+Focus Power Time: Half Action Focus Power Test: Willpower Range: Touch Sustained: Yes A psyker who has begun to master the discipline of Soul Warding may pass the protection of the God-Emperor on to those who most need it. After focusing his will through a moment of prayer, the psyker hones in upon the essence of his Soul Binding. Channelling the energies of the Warp through his focus, he grants the target a temporary physical manifestation of that sacred protection. To activate this Technique, the psyker must touch a target (other than himself ) and make a Focus Power Test. If he succeeds, the character the psyker wishes to protect briefly glows with light, which slowly sputters out of existence as it prevents harm meant for the target. This protection remains in effect as long as the psyker sustains the power or until the shield has been depleted, and reduces the Damage of all Attacks that hit its target by an amount equal to the psyker’s Psy Rating. The shield persists until it has reduced the Damage from one attack, plus one additional attack per Degree of Success that the psyker scores on his Focus Power Test.
 
 #### Chorus of the Righteous
 
-Value: 200 xp Prerequisites: Know Thy Place Focus Power Time: Half Action Focus Power Test: Willpower Range: 2m x Psy Rating Sustained: Yes Drawing upon his connection to the God-Emperor through his Soul Binding, the psyker may motivate his companions to
+Value: 200 xp
+
+Prerequisites: Know Thy Place
+
+Focus Power Time: Half Action Focus Power Test: Willpower Range: 2m x Psy Rating Sustained: Yes Drawing upon his connection to the God-Emperor through his Soul Binding, the psyker may motivate his companions to
 
 fight with ever greater fervour. The psyker and all emblems of the Imperium briefly flare with a blinding white light. As this happens, targets can hear the voices of an Astropathic Choir join in song, in praise of their mission, and casting damnation upon their foes. All targets immediately sense a powerful rush of vindication in their battle against those who would dare to oppose their sacred cause. The psyker chooses a number of allies (excluding himself ) up to his Psy Rating within range. As long as the psyker sustains this power, each of these allies gains a +5 bonus to Weapon Skill and Ballistic Skill Tests, with an additional +5 bonus to these Tests for every Degree of Success the psyker scored on his Focus Power Test (to a maximum of +30).
 
 #### Strength of Truth
 
-Value: 300 xp Prerequisites: Chorus of the Righteous Focus Power Time: Half Action Focus Power Test: Willpower Range: 2m x Psy Rating Sustained: Yes Those who choose to master the skills of the Soul Ward invariably have an incredible degree of trust in their abilities and in the cause of the God-Emperor. For some, this faith was instilled in childhood; for others, it came as part of their life experience. In all cases, an individual’s survival of the Soul Binding process served as a confirmation of this faith. With this power, the psyker gains the ability to share his faith
+Value: 300 xp
+
+Prerequisites: Chorus of the Righteous
+
+Focus Power Time: Half Action Focus Power Test: Willpower Range: 2m x Psy Rating Sustained: Yes Those who choose to master the skills of the Soul Ward invariably have an incredible degree of trust in their abilities and in the cause of the God-Emperor. For some, this faith was instilled in childhood; for others, it came as part of their life experience. In all cases, an individual’s survival of the Soul Binding process served as a confirmation of this faith. With this power, the psyker gains the ability to share his faith
 
 *(
 
@@ -2339,11 +2497,19 @@ with others, using the Warp to make it physically manifest within the bodies and
 
 #### Enduring Faith
 
-Value: 300 xp Prerequisites: Chorus of the Righteous Focus Power Time: Full Action Focus Power Test: Willpower Range: Touch Sustained: No It is said that the God-Emperor lends his strength to those who display the faith required to help themselves. A psyker who has learned this ability may grant a restorative boon to those who have served Him already, that they might continue to do His most holy work without the need for rest. Legends say that some Astropathic Choirs have remained continuously active for years by sharing this technique amongst their members. The psyker activates this Technique by touching a willing target (other than himself ) and making a Focus Power Test. If he succeeds, the target character may remove a number of levels of Fatigue equal to the number of Degrees of Success the psyker scored on his Focus Power Test. The psyker may extend the benefits of this power to a number of other allies (excluding himself ) in physical contact with him equal to half of his Psy Rating (rounded up).
+Value: 300 xp
+
+Prerequisites: Chorus of the Righteous
+
+Focus Power Time: Full Action Focus Power Test: Willpower Range: Touch Sustained: No It is said that the God-Emperor lends his strength to those who display the faith required to help themselves. A psyker who has learned this ability may grant a restorative boon to those who have served Him already, that they might continue to do His most holy work without the need for rest. Legends say that some Astropathic Choirs have remained continuously active for years by sharing this technique amongst their members. The psyker activates this Technique by touching a willing target (other than himself ) and making a Focus Power Test. If he succeeds, the target character may remove a number of levels of Fatigue equal to the number of Degrees of Success the psyker scored on his Focus Power Test. The psyker may extend the benefits of this power to a number of other allies (excluding himself ) in physical contact with him equal to half of his Psy Rating (rounded up).
 
 #### Reward of the Renegade
 
-Value: 300 xp Prerequisites: Bastion of the Imperium Focus Power Time: Reaction Focus Power Test: Opposed Willpower Range: 5m x Psy Rating Sustained: No Those who would dare to act against the Imperium do so with the knowledge that they are in opposition to the divinely mandated will of the God Emperor. To undertake such a path is to betray all of Mankind. This treason is a folly of the highest order, and yet there are those who continue to follow this path towards destruction. With this technique, the psyker uses his Soul Binding to punish these offenders, shielding his allies with a luminescent corona and turning the wickedness of his foes back upon them. The psyker may make a Focus Power Test to manifest this Technique as a Reaction against an enemy who attacks an ally (excluding himself ) in range and currently under the effects of a beneficial Technique that the psyker is Sustaining. If the psyker wins the Opposed Test, he returns the attacker’s intended malice back on him, absorbing the blow and preventing all Damage that the triggering attack would deal. If the psyker wins the Opposed
+Value: 300 xp
+
+Prerequisites: Bastion of the Imperium
+
+Focus Power Time: Reaction Focus Power Test: Opposed Willpower Range: 5m x Psy Rating Sustained: No Those who would dare to act against the Imperium do so with the knowledge that they are in opposition to the divinely mandated will of the God Emperor. To undertake such a path is to betray all of Mankind. This treason is a folly of the highest order, and yet there are those who continue to follow this path towards destruction. With this technique, the psyker uses his Soul Binding to punish these offenders, shielding his allies with a luminescent corona and turning the wickedness of his foes back upon them. The psyker may make a Focus Power Test to manifest this Technique as a Reaction against an enemy who attacks an ally (excluding himself ) in range and currently under the effects of a beneficial Technique that the psyker is Sustaining. If the psyker wins the Opposed Test, he returns the attacker’s intended malice back on him, absorbing the blow and preventing all Damage that the triggering attack would deal. If the psyker wins the Opposed
 
 *)
 
@@ -2351,11 +2517,19 @@ Test by two or more Degrees, the attacking foe also suffers an amount of Energy 
 
 #### Glory of the Just
 
-Value: 400 xp Prerequisites: Strength of Truth Focus Power Time: Full Action Focus Power Test: Willpower Range: 2m x Psy Rating Sustained: Yes As an Astropath’s mastery of the Soul Ward school grows, so to do the methods by which he may grant the Emperor’s blessing upon his allies. There are no limits to the number of ways that the God-Emperor may bless those who act in his name. He may reach across time and space to aid those who act in his service for the good of all Mankind. Those who receive the blessing bestowed by this technique may begin to realise just how far his reach can extend. Targets can feel the flow of time slow for their enemies as they become more capable of granting justice to those who have offended Him. The psyker chooses a number of allies (excluding himself ) up to his Psy Rating within range. As long as the psyker sustains this power, each of these allies gains a +5 bonus to Strength and Toughness, plus an additional +5 per two Degrees of Success that he scored on his Focus Power Test (to a maximum of +30). Further, any time one of these allies spends a Fate Point, the psyker may make an Arduous (–40) Willpower Test as a Free Action; if he succeeds, he restores the Fate Point to the character who spent it and gains one level of Fatigue. At the end of each Round that the psyker chose to sustain this power, he gains one level of Fatigue.
+Value: 400 xp
+
+Prerequisites: Strength of Truth
+
+Focus Power Time: Full Action Focus Power Test: Willpower Range: 2m x Psy Rating Sustained: Yes As an Astropath’s mastery of the Soul Ward school grows, so to do the methods by which he may grant the Emperor’s blessing upon his allies. There are no limits to the number of ways that the God-Emperor may bless those who act in his name. He may reach across time and space to aid those who act in his service for the good of all Mankind. Those who receive the blessing bestowed by this technique may begin to realise just how far his reach can extend. Targets can feel the flow of time slow for their enemies as they become more capable of granting justice to those who have offended Him. The psyker chooses a number of allies (excluding himself ) up to his Psy Rating within range. As long as the psyker sustains this power, each of these allies gains a +5 bonus to Strength and Toughness, plus an additional +5 per two Degrees of Success that he scored on his Focus Power Test (to a maximum of +30). Further, any time one of these allies spends a Fate Point, the psyker may make an Arduous (–40) Willpower Test as a Free Action; if he succeeds, he restores the Fate Point to the character who spent it and gains one level of Fatigue. At the end of each Round that the psyker chose to sustain this power, he gains one level of Fatigue.
 
 #### Call of Faith
 
-Value: 400 xp Prerequisites: Enduring Faith Focus Power Time: Half Action Focus Power Test: Willpower Range: 2m x Psy Rating Sustained: Yes Those who have faith in the God-Emperor are often capable of performing actions of superhuman endurance. While many do so through nothing but their faith, those under the influence of this technique are aided by the energy of the Warp as focused through a psyker’s Soul Binding. In this way, they may continue to serve the Imperium, overcoming even the most potent of foes. The psyker activates this Technique by making a Focus Power Test and choosing one ally (other than himself ) within range who is currently benefiting from the effects of one of his Sustained Techniques, plus one additional ally benefiting from the effects of his sustained Techniques per three Degrees of Success he scores on the Focus Power Test. If he succeeds, the target may ignore the effects of Critical Damage (not including death or the loss of limb or eye) as long as the psyker sustains the power.
+Value: 400 xp
+
+Prerequisites: Enduring Faith
+
+Focus Power Time: Half Action Focus Power Test: Willpower Range: 2m x Psy Rating Sustained: Yes Those who have faith in the God-Emperor are often capable of performing actions of superhuman endurance. While many do so through nothing but their faith, those under the influence of this technique are aided by the energy of the Warp as focused through a psyker’s Soul Binding. In this way, they may continue to serve the Imperium, overcoming even the most potent of foes. The psyker activates this Technique by making a Focus Power Test and choosing one ally (other than himself ) within range who is currently benefiting from the effects of one of his Sustained Techniques, plus one additional ally benefiting from the effects of his sustained Techniques per three Degrees of Success he scores on the Focus Power Test. If he succeeds, the target may ignore the effects of Critical Damage (not including death or the loss of limb or eye) as long as the psyker sustains the power.
 
 <!-- page 100 -->
 
@@ -2419,11 +2593,19 @@ Most psykers exhibit some minor abilities before they are identified by the Adep
 
 #### Mental Force
 
-Value: 100 xp Prerequisites: None Focus Power Time: Half Action Focus Power Test: Willpower Range: 1m x Psy Rating Sustained: No One of the most common ways that a person can first exhibit psychic abilities is with a powerful blast of mental energy. It might be used to save a life, destroy an object, or simply unleash an inhuman burst of strength. Most psykers’ first, instinctive forays into Warp-born powers are abrupt and unexpected, especially by the psyker. This psychic power may become more powerful through training, but it is never suited to fine manipulation; it has all the subtlety of a hammer and can only be effectively applied to similar ends. The psyker activates this power by choosing a target and unleashing his mind at it with a Focus Power Test. The strength is sufficient to abruptly move 50 x Psy Rating kilograms 10 metres in any direction. If used to attack a foe directly, it hits automatically and deals 1d10 + Psy Rating Impact Damage with the Primitive and Unstable Qualities, but can be Dodged as normal. Each Degree of Success adds another metre to the distance that the psyker can move the object or target.
+Value: 100 xp
+
+Prerequisites: None
+
+Focus Power Time: Half Action Focus Power Test: Willpower Range: 1m x Psy Rating Sustained: No One of the most common ways that a person can first exhibit psychic abilities is with a powerful blast of mental energy. It might be used to save a life, destroy an object, or simply unleash an inhuman burst of strength. Most psykers’ first, instinctive forays into Warp-born powers are abrupt and unexpected, especially by the psyker. This psychic power may become more powerful through training, but it is never suited to fine manipulation; it has all the subtlety of a hammer and can only be effectively applied to similar ends. The psyker activates this power by choosing a target and unleashing his mind at it with a Focus Power Test. The strength is sufficient to abruptly move 50 x Psy Rating kilograms 10 metres in any direction. If used to attack a foe directly, it hits automatically and deals 1d10 + Psy Rating Impact Damage with the Primitive and Unstable Qualities, but can be Dodged as normal. Each Degree of Success adds another metre to the distance that the psyker can move the object or target.
 
 #### Defraud
 
-Value: 100 xp Prerequisites: None Focus Power Time: Half Action Focus Power Test: Opposed Willpower Range: Touch Sustained: No Some untrained psykers first exercise their blasphemous powers when they desperately need to convince someone of something. This might be a lie told to an authority figure, a true but unbelievable tale told in desperation, or even a negotiation made to their advantage. Regardless of the precise motivations, the rogue psyker taps into previously unknown talents to focus Warp energy to bolster his persuasiveness. The psyker chooses a target, makes physical contact and a Focus Power Test. If he succeeds, the psyker receives a bonus of 10 + Psy Rating to his next Interaction Skill Test with the target. Each Degree of Success provides an additional +5 bonus to that Test. Anyone other than the target who can see or hear the psyker notices the use of this Technique if he succeeds at a Difficult (–10) Awareness Test. Those who pass the Test notice that the psyker’s eyes glow, his voice assumes an unnatural tone, or his skin ripples with unholy light—all sure signs of the Warp contamination he risks.
+Value: 100 xp
+
+Prerequisites: None
+
+Focus Power Time: Half Action Focus Power Test: Opposed Willpower Range: Touch Sustained: No Some untrained psykers first exercise their blasphemous powers when they desperately need to convince someone of something. This might be a lie told to an authority figure, a true but unbelievable tale told in desperation, or even a negotiation made to their advantage. Regardless of the precise motivations, the rogue psyker taps into previously unknown talents to focus Warp energy to bolster his persuasiveness. The psyker chooses a target, makes physical contact and a Focus Power Test. If he succeeds, the psyker receives a bonus of 10 + Psy Rating to his next Interaction Skill Test with the target. Each Degree of Success provides an additional +5 bonus to that Test. Anyone other than the target who can see or hear the psyker notices the use of this Technique if he succeeds at a Difficult (–10) Awareness Test. Those who pass the Test notice that the psyker’s eyes glow, his voice assumes an unnatural tone, or his skin ripples with unholy light—all sure signs of the Warp contamination he risks.
 
 <!-- page 102 -->
 
@@ -2435,17 +2617,29 @@ Incite Rage Half Action No 300 Opposed Willpower Shifting Lines of Fate Reaction
 
 #### Mind’s Shadow
 
-Value: 100 xp Prerequisites: None Focus Power Time: Half Action Focus Power Test: Willpower Range: Self Sustained: Yes Isolation is second nature to some people. Some find that this is not a truth to mourn and embrace the idea of seeing without being seen. Novice psykers with this mindset often come into their powers when trying to avoid notice. This might be part of an effort to avoid a bully or other petty oppressor, but could also be to avoid a deadly political rival or elude the notice of marks recently liberated of their possessions. The character activates this Technique with a Focus Power Test. As long as he sustains this Technique, he gains a bonus equal to his Psy Rating times three (to a maximum of +30) to his Concealment and Silent Move Skill Tests, and may make a Concealment Test as a Free Action at the end of each of his Turns if he did not Run, attack, or do anything else that would draw attention that Turn.
+Value: 100 xp
+
+Prerequisites: None
+
+Focus Power Time: Half Action Focus Power Test: Willpower Range: Self Sustained: Yes Isolation is second nature to some people. Some find that this is not a truth to mourn and embrace the idea of seeing without being seen. Novice psykers with this mindset often come into their powers when trying to avoid notice. This might be part of an effort to avoid a bully or other petty oppressor, but could also be to avoid a deadly political rival or elude the notice of marks recently liberated of their possessions. The character activates this Technique with a Focus Power Test. As long as he sustains this Technique, he gains a bonus equal to his Psy Rating times three (to a maximum of +30) to his Concealment and Silent Move Skill Tests, and may make a Concealment Test as a Free Action at the end of each of his Turns if he did not Run, attack, or do anything else that would draw attention that Turn.
 
 #### Alter Memories
 
-Value: 200 xp Prerequisites: Defraud Focus Power Time: Full Action Focus Power Test: Opposed Willpower Range: Touch Sustained: No As novice psykers come to grips with their newfound talents, they often begin to dabble with their powers. Those who have learned of their abilities to manipulate others’ minds soon attempt to push these abilities even further. This psychic trick can be used either to completely erase the memory of a single event or to implant a new memory. In either case, this may cause problems for the victim when he is unable to later reconcile the missing or new experiences with his real memories, and a sufficiently deeply planted and influential memory might even fundamentally change the subject’s deep-seated opinions, values, or beliefs.
+Value: 200 xp
+
+Prerequisites: Defraud
+
+Focus Power Time: Full Action Focus Power Test: Opposed Willpower Range: Touch Sustained: No As novice psykers come to grips with their newfound talents, they often begin to dabble with their powers. Those who have learned of their abilities to manipulate others’ minds soon attempt to push these abilities even further. This psychic trick can be used either to completely erase the memory of a single event or to implant a new memory. In either case, this may cause problems for the victim when he is unable to later reconcile the missing or new experiences with his real memories, and a sufficiently deeply planted and influential memory might even fundamentally change the subject’s deep-seated opinions, values, or beliefs.
 
 The psyker activates this Technique by touching his target and making a Focus Power Test. For every point of Psy Rating, the target suffers a –5 penalty on the Opposed Willpower Test. If the psyker wins the Opposed Test, he erases or inserts one memory of up to one minute of his choosing (though he must be aware of any specific memories that he is trying to erase or replace). Changes made are permanent, but the target may be able to discern a fraudulent experience or find a gap in his memory by making a Hard (–20) Logic Test later. The implanted memories only include 2 senses, typically sight and sound, and last for one minute. For each Degree of Success on the Test, the psyker may add an additional sense and one additional minute to a false memory or erase one additional minute of memory.
 
 #### Ætheric Appendage
 
-Value: 200 xp Prerequisites: Mental Force Focus Power Time: Half Action Focus Power Test: Willpower Range: Self Sustained: Yes With sufficient practice and control, any psyker can learn to manifest his Warp-spawned powers with finesse rather than with simple brute force. Not every rogue psyker embraces his newfound talents, but some give in to temptation and experiment with their abilities. Some discover that they can use their minds to perform even the most delicate of tasks from a distance and conceptualise this ability by manifesting invisible limbs. The psyker activates this Technique with a Focus Power Test. If he succeeds, he creates an invisible, dextrous limb or tendril that remains so long as he sustains this power, plus one additional limb per two Degrees of Success on his Focus Power Test. These appendages can stretch up to his Psy Rating in metres and the psyker can perform any task that he can perform with his hands with them. Further, he can thin them into elegant razors to eviscerate his foes. While sustaining this power, he gains the Multiple Arms (X) Trait, with X equal to the number of limbs he creates. Unarmed attacks with these limbs have the following profile: (Melee; Psy Rating Metres; 1d5 + Psy Rating R; Pen Psy Rating).
+Value: 200 xp
+
+Prerequisites: Mental Force
+
+Focus Power Time: Half Action Focus Power Test: Willpower Range: Self Sustained: Yes With sufficient practice and control, any psyker can learn to manifest his Warp-spawned powers with finesse rather than with simple brute force. Not every rogue psyker embraces his newfound talents, but some give in to temptation and experiment with their abilities. Some discover that they can use their minds to perform even the most delicate of tasks from a distance and conceptualise this ability by manifesting invisible limbs. The psyker activates this Technique with a Focus Power Test. If he succeeds, he creates an invisible, dextrous limb or tendril that remains so long as he sustains this power, plus one additional limb per two Degrees of Success on his Focus Power Test. These appendages can stretch up to his Psy Rating in metres and the psyker can perform any task that he can perform with his hands with them. Further, he can thin them into elegant razors to eviscerate his foes. While sustaining this power, he gains the Multiple Arms (X) Trait, with X equal to the number of limbs he creates. Unarmed attacks with these limbs have the following profile: (Melee; Psy Rating Metres; 1d5 + Psy Rating R; Pen Psy Rating).
 
 "!"
 
@@ -2453,15 +2647,27 @@ Value: 200 xp Prerequisites: Mental Force Focus Power Time: Half Action Focus Po
 
 #### Desperate Transmogrification
 
-Value: 200 xp Prerequisites: None Focus Power Time: Full Action Focus Power Test: Willpower Range: Touch Sustained: No Sometimes, desperation drives renegade psykers to attempt to heal themselves or comrades by infusing the raw power of the Warp into an injury. Sadly, things seldom turn out the way everyone might have hoped as the stuff of Chaos surges into the wound. The psyker activates this power by selecting a willing, living target that has suffered Damage. If he succeeds, the psyker removes 1d5 + Psy Rating Damage. Each Degree of Success removes an additional 2 points of Damage. The target immediately gains a number of Corruption Points equal to the amount of Damage that the psyker removed. This Technique does not work on targets with the Untouchable or Machine Traits or on non-living creatures like Daemons.
+Value: 200 xp
+
+Prerequisites: None
+
+Focus Power Time: Full Action Focus Power Test: Willpower Range: Touch Sustained: No Sometimes, desperation drives renegade psykers to attempt to heal themselves or comrades by infusing the raw power of the Warp into an injury. Sadly, things seldom turn out the way everyone might have hoped as the stuff of Chaos surges into the wound. The psyker activates this power by selecting a willing, living target that has suffered Damage. If he succeeds, the psyker removes 1d5 + Psy Rating Damage. Each Degree of Success removes an additional 2 points of Damage. The target immediately gains a number of Corruption Points equal to the amount of Damage that the psyker removed. This Technique does not work on targets with the Untouchable or Machine Traits or on non-living creatures like Daemons.
 
 #### Incite Rage
 
-Value: 300 xp Prerequisites: Defraud Focus Power Time: Half Action Focus Power Test: Opposed Willpower Range: 5m x Psy Rating Sustained: No As the psyker is increasingly exposed to the Warp, he may begin to embrace its savage aspects. Many who begin to see these unholy patterns soon learn to inflict them on others. In this way, they can manipulate others’ emotions, turning them towards violence for its own bloody sake. The psyker activates this Technique with a Focus Power Test. If the psyker wins the Opposed Test, his target becomes Frenzied (see pages 98–99 of the ROGUE TRADER Core Rulebook). The target stays Frenzied for a number of Rounds equal to the psyker’s Psy Rating. Each Degree of Success on the Focus Power Test causes the infectious fury to spread to another target of the psyker’s choice within range whose Willpower Characteristic is lower than that of the first target.
+Value: 300 xp
+
+Prerequisites: Defraud
+
+Focus Power Time: Half Action Focus Power Test: Opposed Willpower Range: 5m x Psy Rating Sustained: No As the psyker is increasingly exposed to the Warp, he may begin to embrace its savage aspects. Many who begin to see these unholy patterns soon learn to inflict them on others. In this way, they can manipulate others’ emotions, turning them towards violence for its own bloody sake. The psyker activates this Technique with a Focus Power Test. If the psyker wins the Opposed Test, his target becomes Frenzied (see pages 98–99 of the ROGUE TRADER Core Rulebook). The target stays Frenzied for a number of Rounds equal to the psyker’s Psy Rating. Each Degree of Success on the Focus Power Test causes the infectious fury to spread to another target of the psyker’s choice within range whose Willpower Characteristic is lower than that of the first target.
 
 #### Shifting Lines of Fate
 
-Value: 300 xp Prerequisites: Desperate Transmogrification Focus Power Time: Reaction Focus Power Test: Psyniscience Range: Self Sustained: No Those who learn to live in concert with the Warp often choose to accept its fickle nature. For every benefit they receive, there is invariably some price to be paid. In times of greatest desperation, when they have nothing to lose but their souls, these psykers peer deeply into the writhing pattern that underlies the convenient and sanity-preserving masquerade that some sentient species call “causality,” finding a way to avoid even the most dire of straits at any cost.
+Value: 300 xp
+
+Prerequisites: Desperate Transmogrification
+
+Focus Power Time: Reaction Focus Power Test: Psyniscience Range: Self Sustained: No Those who learn to live in concert with the Warp often choose to accept its fickle nature. For every benefit they receive, there is invariably some price to be paid. In times of greatest desperation, when they have nothing to lose but their souls, these psykers peer deeply into the writhing pattern that underlies the convenient and sanity-preserving masquerade that some sentient species call “causality,” finding a way to avoid even the most dire of straits at any cost.
 
 "!#
 
@@ -2469,11 +2675,19 @@ As a Reaction, the psyker may make a Focus Power Test; if he succeeds, he briefl
 
 #### Warp Lens
 
-Value: 300 xp Prerequisites: None Focus Power Time: Full Action Focus Power Test: Psyniscience Range: 1km x Psy Rating Sustained: Yes Even those who have come to master the ways of the Warp often maintain unreasonable expectations for the secrets that it might surrender. As they explore the unholy reaches of this space with their minds, they continuously seek to divine new abilities and information. Sometimes, these glimpses shed valuable light upon a situation, but other times they merely lead into the deepest of shadowed corners from which no mortal mind returns unscathed. The psyker designates a location within range and makes a Focus Power Test. If he succeeds, he sees the location as if he was present. Additionally, the GM secretly rolls 1d10 and adds the psyker’s Psy Rating. The psyker may sustain his psychic vigil for as long as he pleases, but after a number of minutes equal to the psyker’s Psy Rating plus the secretly rolled 1d10, the vision might (or might not) become tainted by the Warp, slightly erroneous, or completely false, at the GM’s discretion. The psyker may only use this Technique once per hour.
+Value: 300 xp
+
+Prerequisites: None
+
+Focus Power Time: Full Action Focus Power Test: Psyniscience Range: 1km x Psy Rating Sustained: Yes Even those who have come to master the ways of the Warp often maintain unreasonable expectations for the secrets that it might surrender. As they explore the unholy reaches of this space with their minds, they continuously seek to divine new abilities and information. Sometimes, these glimpses shed valuable light upon a situation, but other times they merely lead into the deepest of shadowed corners from which no mortal mind returns unscathed. The psyker designates a location within range and makes a Focus Power Test. If he succeeds, he sees the location as if he was present. Additionally, the GM secretly rolls 1d10 and adds the psyker’s Psy Rating. The psyker may sustain his psychic vigil for as long as he pleases, but after a number of minutes equal to the psyker’s Psy Rating plus the secretly rolled 1d10, the vision might (or might not) become tainted by the Warp, slightly erroneous, or completely false, at the GM’s discretion. The psyker may only use this Technique once per hour.
 
 #### Common Thoughts
 
-Value: 400 xp Prerequisites: Alter Memories Focus Power Time: Half Action Focus Power Test: Psyniscience Range: 5m x Psy Rating Sustained: Yes Many untrained psykers ascribe to a belief that the Warp holds boundless information and that all sentient creatures share a link to its nature. Some who follow this philosophy attempt to use its ways to establish communications with those whom they might not otherwise understand. This could include other humans who speak a different dialect, xenos, and even entities of questionable degrees of sentience. The psyker designates a target individual within range and makes a Focus Power Test. If he succeeds, he immediately traces a psychic link between himself, the target, and two additional individuals within range for each Degree of Success he scored on the Focus Power Test. As long as he sustains the Technique, he and the other subjects may communicate telepathically and
+Value: 400 xp
+
+Prerequisites: Alter Memories
+
+Focus Power Time: Half Action Focus Power Test: Psyniscience Range: 5m x Psy Rating Sustained: Yes Many untrained psykers ascribe to a belief that the Warp holds boundless information and that all sentient creatures share a link to its nature. Some who follow this philosophy attempt to use its ways to establish communications with those whom they might not otherwise understand. This could include other humans who speak a different dialect, xenos, and even entities of questionable degrees of sentience. The psyker designates a target individual within range and makes a Focus Power Test. If he succeeds, he immediately traces a psychic link between himself, the target, and two additional individuals within range for each Degree of Success he scored on the Focus Power Test. As long as he sustains the Technique, he and the other subjects may communicate telepathically and
 
 <!-- page 104 -->
 
@@ -2481,15 +2695,27 @@ intuitively, circumventing the need for a shared language or even similar modes 
 
 #### Shielded by the Warp
 
-Value: 400 xp Prerequisites: Desperate Transmogrification Focus Power Time: Half Action Focus Power Test: Willpower Range: Self Sustained: Yes Those who become servants of the Warp may often look to the Warp to protect them. In a very real sense, the Warp may answer a psyker’s call, granting him some protection so that he may continue in his service to that entity. The psyker may activate this power by making a Focus Power Test. If he succeeds, he shrouds himself in a Warp field that inflicts a penalty equal to his Psy Rating on any Weapon Skill or Ballistic Skill Tests for attacks directed at him. Any enemy who fails a Weapon Skill or Ballistic Skill Test when attacking a character protected by this power suffers 1 Insanity Point, plus an additional Insanity Point for every two Degrees of Success that the psyker scored on his Focus Power Test. The psyker may only take Move Actions while sustaining this Technique.
+Value: 400 xp
+
+Prerequisites: Desperate Transmogrification
+
+Focus Power Time: Half Action Focus Power Test: Willpower Range: Self Sustained: Yes Those who become servants of the Warp may often look to the Warp to protect them. In a very real sense, the Warp may answer a psyker’s call, granting him some protection so that he may continue in his service to that entity. The psyker may activate this power by making a Focus Power Test. If he succeeds, he shrouds himself in a Warp field that inflicts a penalty equal to his Psy Rating on any Weapon Skill or Ballistic Skill Tests for attacks directed at him. Any enemy who fails a Weapon Skill or Ballistic Skill Test when attacking a character protected by this power suffers 1 Insanity Point, plus an additional Insanity Point for every two Degrees of Success that the psyker scored on his Focus Power Test. The psyker may only take Move Actions while sustaining this Technique.
 
 #### Spiteshards
 
-Value: 400 xp Prerequisites: Ætheric Appendage Focus Power Time: Full Action Focus Power Test: Willpower Range: 10m x Psy Rating Sustained: No With practice, a psyker may learn to coalesce his spite into something physical by translating it through the Warp, manifesting this power as a volley of razor-edged crystals of pulsating darkness that pierce through armour, corrupting anything they touch. As the psyker becomes more and more attuned to his malice, however, the Warp gains an ever more potent hold over his soul. The psyker focuses his will, pulling forth his hatred into the physical realm as jagged stakes of shadowy crystal from the Immaterium. These shards appear near the psyker, then must physically travel the distance to his target. If the Focus Power Test succeeds, the psyker produces one shard, plus one additional shard for every two Degrees of Success on the Test. The number of hits scored in this manner may not exceed the psyker’s effective Psy Rating when using this power. Spiteshards hit automatically, but may be Dodged as if they were any other kind of Ranged Attack. The psyker gains 1d5–2 Corruption Points (to a minimum of 0) each time he successfully manifests this power. Each Spiteshard deals 1d5 Damage with a Penetration of 5, and with a bonus to Damage and Penetration equal to the psyker’s Psy Rating. Any creature that suffers Damage (after reductions for Armour and Toughness Bonus) from a Spiteshard must make a Challenging (+0) Willpower Test or gain 1d5 Corruption points.
+Value: 400 xp
+
+Prerequisites: Ætheric Appendage
+
+Focus Power Time: Full Action Focus Power Test: Willpower Range: 10m x Psy Rating Sustained: No With practice, a psyker may learn to coalesce his spite into something physical by translating it through the Warp, manifesting this power as a volley of razor-edged crystals of pulsating darkness that pierce through armour, corrupting anything they touch. As the psyker becomes more and more attuned to his malice, however, the Warp gains an ever more potent hold over his soul. The psyker focuses his will, pulling forth his hatred into the physical realm as jagged stakes of shadowy crystal from the Immaterium. These shards appear near the psyker, then must physically travel the distance to his target. If the Focus Power Test succeeds, the psyker produces one shard, plus one additional shard for every two Degrees of Success on the Test. The number of hits scored in this manner may not exceed the psyker’s effective Psy Rating when using this power. Spiteshards hit automatically, but may be Dodged as if they were any other kind of Ranged Attack. The psyker gains 1d5–2 Corruption Points (to a minimum of 0) each time he successfully manifests this power. Each Spiteshard deals 1d5 Damage with a Penetration of 5, and with a bonus to Damage and Penetration equal to the psyker’s Psy Rating. Any creature that suffers Damage (after reductions for Armour and Toughness Bonus) from a Spiteshard must make a Challenging (+0) Willpower Test or gain 1d5 Corruption points.
 
 #### Warp Spasm
 
-Value: 400 xp Prerequisites: Shielded by the Warp Focus Power Time: Full Action Focus Power Test: Willpower Range: Self Sustained: Yes With enough experience, many psykers learn to channel the Warp directly into their bodies to enhance their natural talents. When the Imperium formally trains an individual, such techniques are reserved for masters who have the willpower necessary to overcome the substantial risks. Conversely, renegades who have no formal training are much more likely to dabble in powers they do not understand, and may be corrupted by the experience. The psyker stretches his mind out into the Warp and draws its powers into his body with a Focus Power Test. As long as the psyker sustains the power, his Strength and Toughness Characteristics both increase by an amount equal to his Psy Rating, plus an additional 1d10 for each Degree of Success he scores on the Test. However, as the Warp flows through his body, it also touches deeply upon his mind and soul. Each Round that he sustains the power, the psyker gains 1 Corruption Point.
+Value: 400 xp
+
+Prerequisites: Shielded by the Warp
+
+Focus Power Time: Full Action Focus Power Test: Willpower Range: Self Sustained: Yes With enough experience, many psykers learn to channel the Warp directly into their bodies to enhance their natural talents. When the Imperium formally trains an individual, such techniques are reserved for masters who have the willpower necessary to overcome the substantial risks. Conversely, renegades who have no formal training are much more likely to dabble in powers they do not understand, and may be corrupted by the experience. The psyker stretches his mind out into the Warp and draws its powers into his body with a Focus Power Test. As long as the psyker sustains the power, his Strength and Toughness Characteristics both increase by an amount equal to his Psy Rating, plus an additional 1d10 for each Degree of Success he scores on the Test. However, as the Warp flows through his body, it also touches deeply upon his mind and soul. Each Round that he sustains the power, the psyker gains 1 Corruption Point.
 
 "!$
 
@@ -2531,11 +2757,19 @@ Name Focus Time Sustain xp Value Focus Power Test Frazzle Half Action No 100 Wil
 
 #### Frazzle
 
-Value: 100 xp Prerequisites: None Focus Power Time: Half Action Focus Power: Willpower Range: 10m x Psy Rating Sustained: No With a thunderous roar, the Weirdboy unleashes a blast of energy that courses through his target and leaps to those unfortunate enough to be standing near it. If he succeeds on his Focus Power Test, the psyker hits his target with a bolt of crackling energy that deals 1d10 + Psy Rating Energy Damage with the Shocking Quality. For each Degree of Success on the Focus Power Test, the attack may affect another additional target within 3 metres of the original target for half of the Damage of the original attack. The bolt can be Dodged like any other ranged attack.
+Value: 100 xp
+
+Prerequisites: None
+
+Focus Power Time: Half Action Focus Power: Willpower Range: 10m x Psy Rating Sustained: No With a thunderous roar, the Weirdboy unleashes a blast of energy that courses through his target and leaps to those unfortunate enough to be standing near it. If he succeeds on his Focus Power Test, the psyker hits his target with a bolt of crackling energy that deals 1d10 + Psy Rating Energy Damage with the Shocking Quality. For each Degree of Success on the Focus Power Test, the attack may affect another additional target within 3 metres of the original target for half of the Damage of the original attack. The bolt can be Dodged like any other ranged attack.
 
 #### Up an’ at ‘Em!
 
-Value: 100 xp Prerequisites: None Focus Power: Willpower Focus Power Time: Half Action Range: 1m x Psy Rating Sustained: Yes The Weirdboy leads by insane example, psychically (and psychotically) inspiring his comrades to charge along with him even as he rushes towards a certain, grisly end. As long as the Weirdboy sustains this power, all allied Orks within range ignore the effects of Fatigue, gain a bonus equal to the Weirdboy’s Psy Rating times 5 (to a maximum of +30) to all Tests to resist Pinning and Fear, and may re-roll any rolls they must make on Table 10-4: The Shock Table (See ROGUE TRADER Core Rulebook, page 294).
+Value: 100 xp
+
+Prerequisites: None
+
+Focus Power: Willpower Focus Power Time: Half Action Range: 1m x Psy Rating Sustained: Yes The Weirdboy leads by insane example, psychically (and psychotically) inspiring his comrades to charge along with him even as he rushes towards a certain, grisly end. As long as the Weirdboy sustains this power, all allied Orks within range ignore the effects of Fatigue, gain a bonus equal to the Weirdboy’s Psy Rating times 5 (to a maximum of +30) to all Tests to resist Pinning and Fear, and may re-roll any rolls they must make on Table 10-4: The Shock Table (See ROGUE TRADER Core Rulebook, page 294).
 
 "!&
 
@@ -2543,11 +2777,19 @@ Value: 100 xp Prerequisites: None Focus Power: Willpower Focus Power Time: Half 
 
 #### Warpath
 
-Value: 200 xp Prerequisites: None Focus Power: Willpower Focus Power Time: Full Action Range: 1m x Psy Rating Sustained: Yes Crackling green energy surges out from the Weirdboy, striking the nearby Orks and stoking the fires of their battle frenzy to devastating new heights. As long as the psyker sustains this power, allied Orks (including the psyker) within the radius gain a bonus to the Damage of their melee attacks equal to half of the Weirdboy’s Psy Rating (rounded up). Additionally, each allied Ork within the radius may re-roll one failed Weapon Skill Test per Round.
+Value: 200 xp
+
+Prerequisites: None
+
+Focus Power: Willpower Focus Power Time: Full Action Range: 1m x Psy Rating Sustained: Yes Crackling green energy surges out from the Weirdboy, striking the nearby Orks and stoking the fires of their battle frenzy to devastating new heights. As long as the psyker sustains this power, allied Orks (including the psyker) within the radius gain a bonus to the Damage of their melee attacks equal to half of the Weirdboy’s Psy Rating (rounded up). Additionally, each allied Ork within the radius may re-roll one failed Weapon Skill Test per Round.
 
 #### Dis iz Takin’ Too Long!
 
-Value: 200 xp Prerequisites: Up an’ at ‘Em! Focus Power: Willpower Focus Power Time: Full Action Range: Special Sustained: No The Weirdboy calls upon the Waaagh!, channelling his impatience to accelerate whatever mode of transportation he happens to be using (be that his feet or a mighty voidship) in a swell of brilliant, crackling energy.
+Value: 200 xp
+
+Prerequisites: Up an’ at ‘Em!
+
+Focus Power: Willpower Focus Power Time: Full Action Range: Special Sustained: No The Weirdboy calls upon the Waaagh!, channelling his impatience to accelerate whatever mode of transportation he happens to be using (be that his feet or a mighty voidship) in a swell of brilliant, crackling energy.
 
 "!'
 
@@ -2555,15 +2797,27 @@ If the psyker succeeds on his Focus Power Test, he immediately surges forward. I
 
 #### Smash da Gitz
 
-Value: 200 xp Prerequisites: Warpath Focus Power: Willpower Focus Power Time: Half Action Range: 5m x Psy Rating Sustained: Yes The Weirdboy energises his weapon (or just his fist) with a voracious green charge that shreds through metal and flesh alike when he strikes. As long as the psyker sustains this power, melee attacks that he makes lose the Primitive Quality if they have it, gain the Tearing Quality, and gain a bonus to Penetration equal to his Psy Rating. Additionally, he may extend this bonus to one additional allied Ork within range, plus one additional allied Ork per Degree of Success he scores on the Focus Power Test.
+Value: 200 xp
+
+Prerequisites: Warpath
+
+Focus Power: Willpower Focus Power Time: Half Action Range: 5m x Psy Rating Sustained: Yes The Weirdboy energises his weapon (or just his fist) with a voracious green charge that shreds through metal and flesh alike when he strikes. As long as the psyker sustains this power, melee attacks that he makes lose the Primitive Quality if they have it, gain the Tearing Quality, and gain a bonus to Penetration equal to his Psy Rating. Additionally, he may extend this bonus to one additional allied Ork within range, plus one additional allied Ork per Degree of Success he scores on the Focus Power Test.
 
 #### We’z Gotta Be Lucky
 
-Value: 300 xp Prerequisites: Smash da Gitz, Up an’ at Em! Focus Power: Willpower Focus Power Time: Full Action Range: 5m x Psy Rating Sustained: Yes The Weirdboy appeals to the primal force of the Waaagh! for good fortune, an unearthly glow filling his eyes and those of his allies as they rush forward, heedless of risk. As long as the psyker sustains this power, he may choose to re-roll (or have any allied Orks in range re-roll) a number of Characteristic Tests per Round equal to his Psy Rating. If, however, the psyker or one of his allies fails a Test rerolled this way, the Weirdboy has aroused the ire of Gork (or possibly Mork) for squandering an opportunity. The power ends, and the Weirdboy must immediately roll once on Table 3-2: Weird Fings (see page 58) and loses any unused re-rolls for that Round.
+Value: 300 xp
+
+Prerequisites: Smash da Gitz, Up an’ at Em!
+
+Focus Power: Willpower Focus Power Time: Full Action Range: 5m x Psy Rating Sustained: Yes The Weirdboy appeals to the primal force of the Waaagh! for good fortune, an unearthly glow filling his eyes and those of his allies as they rush forward, heedless of risk. As long as the psyker sustains this power, he may choose to re-roll (or have any allied Orks in range re-roll) a number of Characteristic Tests per Round equal to his Psy Rating. If, however, the psyker or one of his allies fails a Test rerolled this way, the Weirdboy has aroused the ire of Gork (or possibly Mork) for squandering an opportunity. The power ends, and the Weirdboy must immediately roll once on Table 3-2: Weird Fings (see page 58) and loses any unused re-rolls for that Round.
 
 #### Zzap
 
-Value: 300 xp Prerequisites: Frazzle Focus Power: Willpower Focus Power Time: Half Action Range: 5m x Psy Rating Sustained: No The Weirdboy unleashes a burst of ravening green electricity that surges forward, turning organic tissue to ash and the hardest alloys to molten slag. If the psyker succeeds on his Focus Power Test, he strikes his target with a searing beam that deals 1d5 + Psy Rating
+Value: 300 xp
+
+Prerequisites: Frazzle
+
+Focus Power: Willpower Focus Power Time: Half Action Range: 5m x Psy Rating Sustained: No The Weirdboy unleashes a burst of ravening green electricity that surges forward, turning organic tissue to ash and the hardest alloys to molten slag. If the psyker succeeds on his Focus Power Test, he strikes his target with a searing beam that deals 1d5 + Psy Rating
 
 <!-- page 108 -->
 
@@ -2571,25 +2825,45 @@ Energy Damage, with a Penetration of 4, plus an additional 2 Penetration per Deg
 
 #### ‘Ere We Go
 
-Value: 400 xp Prerequisites: Dis is Takin’ Too Long, Frazzle Focus Power: Willpower Focus Power Time: Full Action Range: 10m x Psy Rating Sustained: No The Weirdboy opens a temporary rift through the Warp, helping his allies get to battle more quickly in a flash of green luminescence and an instant of screaming terror. The Weirdboy teleports himself and a number of Ork allies equal to his Psy Rating to a location no more than 10 times his Psy Rating in metres away. Each traveller must succeed at a Challenging (+0) Willpower Test or be Stunned for the next Round as he violently revisits his lunch. Anyone who fails this Test by three or more Degrees of Failure gains 1d5 Insanity Points.
+Value: 400 xp
+
+Prerequisites: Dis is Takin’ Too Long, Frazzle
+
+Focus Power: Willpower Focus Power Time: Full Action Range: 10m x Psy Rating Sustained: No The Weirdboy opens a temporary rift through the Warp, helping his allies get to battle more quickly in a flash of green luminescence and an instant of screaming terror. The Weirdboy teleports himself and a number of Ork allies equal to his Psy Rating to a location no more than 10 times his Psy Rating in metres away. Each traveller must succeed at a Challenging (+0) Willpower Test or be Stunned for the next Round as he violently revisits his lunch. Anyone who fails this Test by three or more Degrees of Failure gains 1d5 Insanity Points.
 
 #### Deff Wave
 
-Value: 400 xp Prerequisites: Zzap, Warpath Focus Power: Willpower Focus Power Time: Full Action Range: 5m x Psy Rating Sustained: No The Ork philosophy of warfare typically ascribes to a simple maxim: more is better and you can never have enough. A roiling shockwave of manifest emotion, the Deff Wave churns through the Materium as a testament to this belief, scourging all organic matter in its path. The Deff Wave fires in a cone in front of the Weirdboy, like a weapon with the Flame Quality, and ignores cover and even solid objects such as walls between the Weirdboy and his targets (but not Armour Points granted by worn armour or Toughness Bonus). Each target caught in the Deff Wave must make a Challenging (+0) Agility Test to evade or a Difficult (–10) Toughness Test to endure or suffer 2d5 + Psy Rating Rending Damage with the Unstable Quality, as its flesh is twisted and crushed by the unleashed power of the Waaagh! Inanimate objects are unaffected by this psychic assault and creatures with the Daemonic and Machine Traits suffer only half Damage (rounded up) from Deff Wave.
+Value: 400 xp
+
+Prerequisites: Zzap, Warpath
+
+Focus Power: Willpower Focus Power Time: Full Action Range: 5m x Psy Rating Sustained: No The Ork philosophy of warfare typically ascribes to a simple maxim: more is better and you can never have enough. A roiling shockwave of manifest emotion, the Deff Wave churns through the Materium as a testament to this belief, scourging all organic matter in its path. The Deff Wave fires in a cone in front of the Weirdboy, like a weapon with the Flame Quality, and ignores cover and even solid objects such as walls between the Weirdboy and his targets (but not Armour Points granted by worn armour or Toughness Bonus). Each target caught in the Deff Wave must make a Challenging (+0) Agility Test to evade or a Difficult (–10) Toughness Test to endure or suffer 2d5 + Psy Rating Rending Damage with the Unstable Quality, as its flesh is twisted and crushed by the unleashed power of the Waaagh! Inanimate objects are unaffected by this psychic assault and creatures with the Daemonic and Machine Traits suffer only half Damage (rounded up) from Deff Wave.
 
 #### Krump ‘Em All
 
-Value: 400 xp Prerequisites: Smash da Gitz, Zzap Focus Power: Willpower Focus Power Time: Full Action Range: 2m x Psy Rating Sustained: No The Weirdboy unleashes the fury of the Waaagh! upon his enemies (along with anyone else with the poor luck to be standing nearby), calling upon the primordial gods of the Orks to “Krump all ‘dese gitz good!”
+Value: 400 xp
+
+Prerequisites: Smash da Gitz, Zzap
+
+Focus Power: Willpower Focus Power Time: Full Action Range: 2m x Psy Rating Sustained: No The Weirdboy unleashes the fury of the Waaagh! upon his enemies (along with anyone else with the poor luck to be standing nearby), calling upon the primordial gods of the Orks to “Krump all ‘dese gitz good!”
 
 With a savage crash, everything within range (including the Weirdboy) suffers 1d10 Impact Damage with a bonus to Damage and Penetration equal to the Weirdboy’s Psy Rating and is knocked prone. Anyone in the area (including the Weirdboy himself) may make a Challenging (+0) Agility Test with –5 Penalty for each Degree of Success that the Weirdboy scored on his Focus Power Test to drop prone and thus avoid the Damage.
 
 #### ‘Ead To ‘Ead
 
-Value: 500 xp Prerequisites: Dis is Takin’ Too Long, Smash da Gitz Focus Power: Opposed Willpower Focus Power Time: Half Action Range: 2m x Psy Rating Sustained: No Orks resolve almost all problems and quandaries through violence, especially questions of leadership and succession. As such, a display of brute savagery against a notable foe can help to rally the entire mob, inspiring each Ork in the mob. The Weirdboy pits the raw might of the Waaagh! against a single foe, attempting to psychically bludgeon him into submission and thus instill new fervour in other nearby Orks. The psyker makes an Opposed Willpower Test against a single foe within range. If he wins the Opposed Test, the psyker stuns his opponent for one Round, plus one additional Round per Degree of Success he achieves. If the target also has a Psy Rating, it also suffers 1d5 Energy Damage for each Degree of Success that the psyker scores, which ignores Armour (but not Toughness Bonus). Additionally, if the Weirdboy achieves three or more Degrees of Success on the Focus Power Test, each allied Ork within 10 metres who witnessed the attack is so inspired by his display that he may make an immediate Charge Action as a Free Action.
+Value: 500 xp
+
+Prerequisites: Dis is Takin’ Too Long, Smash da Gitz
+
+Focus Power: Opposed Willpower Focus Power Time: Half Action Range: 2m x Psy Rating Sustained: No Orks resolve almost all problems and quandaries through violence, especially questions of leadership and succession. As such, a display of brute savagery against a notable foe can help to rally the entire mob, inspiring each Ork in the mob. The Weirdboy pits the raw might of the Waaagh! against a single foe, attempting to psychically bludgeon him into submission and thus instill new fervour in other nearby Orks. The psyker makes an Opposed Willpower Test against a single foe within range. If he wins the Opposed Test, the psyker stuns his opponent for one Round, plus one additional Round per Degree of Success he achieves. If the target also has a Psy Rating, it also suffers 1d5 Energy Damage for each Degree of Success that the psyker scores, which ignores Armour (but not Toughness Bonus). Additionally, if the Weirdboy achieves three or more Degrees of Success on the Focus Power Test, each allied Ork within 10 metres who witnessed the attack is so inspired by his display that he may make an immediate Charge Action as a Free Action.
 
 #### I’z Gunna Squig Ya!
 
-Value: 500 xp Prerequisites: Zzap, Dis is Takin’ Too Long Focus Power: Opposed Willpower Focus Power Time: Full Action Range: 1m x Psy Rating Sustained: No Of all the many powers available to a Weirdboy, this is undoubtedly one of the strangest. Called the “Zogwurt Speshul” by some Orks, the Weirdboy summons up the bizarre and incomprehensible energies of the Waaagh! and attempts to transform one of his enemies into a Squig. The psyker makes an Opposed Willpower Test against a single target within range. If he succeeds, the target suffers 1d5 Rending Damage per Degree of Success that is not reduced by Armour or Toughness Bonus as the target’s body is warped and wracked by baleful energies. Further, if the target suffers Damage (after reduction for Armour and Toughness Bonus) in excess of twice its Toughness Bonus from the attack and does not have the Daemonic or Machine Trait, it is also transformed into a rampaging, hostile Squig (see page 57 for profile). Characters with Fate Points may “burn” a Fate Point to avoid ending up as a hyper-carnivorous ball of teeth for the rest of their (presumably short) lives.
+Value: 500 xp
+
+Prerequisites: Zzap, Dis is Takin’ Too Long
+
+Focus Power: Opposed Willpower Focus Power Time: Full Action Range: 1m x Psy Rating Sustained: No Of all the many powers available to a Weirdboy, this is undoubtedly one of the strangest. Called the “Zogwurt Speshul” by some Orks, the Weirdboy summons up the bizarre and incomprehensible energies of the Waaagh! and attempts to transform one of his enemies into a Squig. The psyker makes an Opposed Willpower Test against a single target within range. If he succeeds, the target suffers 1d5 Rending Damage per Degree of Success that is not reduced by Armour or Toughness Bonus as the target’s body is warped and wracked by baleful energies. Further, if the target suffers Damage (after reduction for Armour and Toughness Bonus) in excess of twice its Toughness Bonus from the attack and does not have the Daemonic or Machine Trait, it is also transformed into a rampaging, hostile Squig (see page 57 for profile). Characters with Fate Points may “burn” a Fate Point to avoid ending up as a hyper-carnivorous ball of teeth for the rest of their (presumably short) lives.
 
 "!(
 
@@ -3610,13 +3884,17 @@ When creatures of the Warp enter the material world, they do not lose their abil
 
 #### SIREN’S WHISPER
 
-Prerequisites: Daemonic Trait Focus Power Time: Half Action Focus Power Test: Opposed Willpower Range: 20m x Psy Rating Sustained: Yes In order to successfully corrupt humanity, Daemons pursue a broad range of different approaches. For some individuals, punishment and agony is the most effective tool available. For others, the offer of pleasure can be incredibly addictive. Those Daemons that most commonly induce euphoria in their prey often begin with psychic techniques that fog the mind as they simultaneously overwhelm the sensory organs. This technique represents one method of overcoming the defences of a single individual for these purposes. Under its influence, a target may become far easier to manipulate and thus bind to the cause of the Ruinous Powers. Alternatively, a Daemon
+Prerequisites: Daemonic Trait
+
+Focus Power Time: Half Action Focus Power Test: Opposed Willpower Range: 20m x Psy Rating Sustained: Yes In order to successfully corrupt humanity, Daemons pursue a broad range of different approaches. For some individuals, punishment and agony is the most effective tool available. For others, the offer of pleasure can be incredibly addictive. Those Daemons that most commonly induce euphoria in their prey often begin with psychic techniques that fog the mind as they simultaneously overwhelm the sensory organs. This technique represents one method of overcoming the defences of a single individual for these purposes. Under its influence, a target may become far easier to manipulate and thus bind to the cause of the Ruinous Powers. Alternatively, a Daemon
 
 might use this against a foe that must be quickly overcome— after all, in a euphoric state, a target is seldom capable of mounting an effective defence. The Daemon selects a target within range and makes an Opposed Fellowship Test, which the target resists with his Willpower. If the Daemon wins the Opposed Test, it inflicts 1d10 Willpower Damage on the target, plus an additional 1d5 Willpower Damage for every two Degrees by which it won the Opposed Test. If the target’s Willpower drops to zero because of this power, it falls under the sway of the Daemon (instead of suffering the normal effects of having zero Willpower) as long as the Daemon sustains the Technique. The target loses the ability to act of its own volition and simply remains standing, catatonic. Each Round, at the start of the Daemon’s Turn, it may spend a Free Action to make a Challenging (+0) Fellowship Test to convince the target to take any action of the Daemon’s choosing, which it obeys without question. If any of the target’s allies are present, any single ally may attempt to appeal to his erstwhile friend, spending his Reaction to make this Fellowship Test into an Opposed Fellowship Test against the Daemon. The winner of this Opposed Fellowship Test then issues the order to the victim of this power. When the Daemon stops sustaining this power, the target is released from its grasp and immediately suffers all of the effects of having zero Willpower until it can recover from this Characteristic Damage (see page 251 of the ROGUE TRADER Core Rulebook).
 
 #### CALL TO ECSTASY
 
-Prerequisites: Daemonic Trait Focus Power Time: Full Action Focus Power Test: Opposed Willpower Range: 10m x Psy Rating Sustained: Yes The power of the Immaterium is vastly potent and its applications are boundless. Just as the Warp can rend a body with raw energy, it can also fill it with joy and pleasure. Those who serve the Ruinous Powers often have a knack for turning anything into an effective weapon. The battlefield applications for pain and destruction are abundantly clear. An exhibition of joy in the midst of a violent confrontation has the potential to be a deadly application of a technique that also has tremendous potential applications in more peaceful encounters. The Call to Ecstasy causes its victims to experience and exhibit a near fanatical degree of euphoria. Its most common application may be in the realm of politics or negotiation, where such a spectacle could be disastrous. However, when the air is littered with gunfire, cavorting joyfully through the firing lanes can be terminal. The Daemon selects a target within range and makes an Opposed Fellowship Test, which the target resists with his Willpower. If the Daemon wins, the subject is immediately compelled to spend all of its Actions dancing and singing at the top of his lungs for as long as the Daemon sustains the power. The subject may not take any other Actions or Reactions while under the Technique’s effects, but at the beginning of each of its Turns, it may attempt to wrest its mind from the Daemon’s control and make a Challenging (+0) Willpower Test with a –5 Penalty for each Degree
+Prerequisites: Daemonic Trait
+
+Focus Power Time: Full Action Focus Power Test: Opposed Willpower Range: 10m x Psy Rating Sustained: Yes The power of the Immaterium is vastly potent and its applications are boundless. Just as the Warp can rend a body with raw energy, it can also fill it with joy and pleasure. Those who serve the Ruinous Powers often have a knack for turning anything into an effective weapon. The battlefield applications for pain and destruction are abundantly clear. An exhibition of joy in the midst of a violent confrontation has the potential to be a deadly application of a technique that also has tremendous potential applications in more peaceful encounters. The Call to Ecstasy causes its victims to experience and exhibit a near fanatical degree of euphoria. Its most common application may be in the realm of politics or negotiation, where such a spectacle could be disastrous. However, when the air is littered with gunfire, cavorting joyfully through the firing lanes can be terminal. The Daemon selects a target within range and makes an Opposed Fellowship Test, which the target resists with his Willpower. If the Daemon wins, the subject is immediately compelled to spend all of its Actions dancing and singing at the top of his lungs for as long as the Daemon sustains the power. The subject may not take any other Actions or Reactions while under the Technique’s effects, but at the beginning of each of its Turns, it may attempt to wrest its mind from the Daemon’s control and make a Challenging (+0) Willpower Test with a –5 Penalty for each Degree
 
 <!-- page 142 -->
 
@@ -3628,7 +3906,9 @@ by which the Daemon won the Opposed Test. If the target succeeds, the target esc
 
 #### REALM OF DECAY
 
-Prerequisites: Daemonic Trait Focus Power Time: Half Action Focus Power Test: Willpower Range: 3m x Psy Rating Sustained: Yes At times, the Warp’s corruption may be almost invisible as it inflicts its damage through treachery and concealment. However, when its unholy nature is fully unleashed, its merest hint can be devastating to a mortal psyche. A Daemon in service to Nurgle may choose to expose the faintest hint of his dark god’s power into the material world. In doing so, those exposed are completely overwhelmed by its presence, such that they may become incapable of normal function.
+Prerequisites: Daemonic Trait
+
+Focus Power Time: Half Action Focus Power Test: Willpower Range: 3m x Psy Rating Sustained: Yes At times, the Warp’s corruption may be almost invisible as it inflicts its damage through treachery and concealment. However, when its unholy nature is fully unleashed, its merest hint can be devastating to a mortal psyche. A Daemon in service to Nurgle may choose to expose the faintest hint of his dark god’s power into the material world. In doing so, those exposed are completely overwhelmed by its presence, such that they may become incapable of normal function.
 
 #### PLAGUEBEARER
 
@@ -3636,7 +3916,9 @@ The Daemon makes a Focus Power Test to exude a hideously foul cloud of corruptio
 
 #### BREATH OF THE PLAGUELORD
 
-Prerequisites: Daemonic Trait Focus Power Time: Full Action Focus Power Test: Willpower Range: 10m x Psy Rating Sustained: No Among the horrors that dwell within the Warp are creatures that embrace the essence of corruption and decay for its own sake. They revel in the very process of destruction. These entities long to see those who would dare oppose them reduced to a
+Prerequisites: Daemonic Trait
+
+Focus Power Time: Full Action Focus Power Test: Willpower Range: 10m x Psy Rating Sustained: No Among the horrors that dwell within the Warp are creatures that embrace the essence of corruption and decay for its own sake. They revel in the very process of destruction. These entities long to see those who would dare oppose them reduced to a
 
 These servants of Nurgle are devoted to spreading his corruption throughout their travels. Their exposed intestines, cyclopean eye, and horns strike fear in those who face them, while their plagueswords infect anyone they wound.
 
@@ -3656,7 +3938,9 @@ feeble state prior to their complete defeat. Nurgle’s Embrace is a wasting dis
 
 #### SORCERER’S TRIBUTE
 
-Prerequisites: Daemonic Trait Focus Power Time: Half Action Focus Power Test: Willpower Range: 20m x Psy Rating Sustained: No Some Daemons are capable of inflicting the twisting nature of the Warp directly upon their material targets. Those subjected to such attacks may become dramatically transformed by the Warp energy that wreathes them. Often, such an attack may appear as a searing blast of Warp-flame, symbolic of the many-coloured fires of Tzeentch. The Daemon activates this Technique by selecting a target within range and making a Focus Power Test. The attack deals 1d10 Energy Damage with a Pen of 5, plus an additional 1d10 Energy Damage per two Degrees of Success on the Focus Power Test. Any living creature affected by the Technique must immediately make a Challenging (+0)
+Prerequisites: Daemonic Trait
+
+Focus Power Time: Half Action Focus Power Test: Willpower Range: 20m x Psy Rating Sustained: No Some Daemons are capable of inflicting the twisting nature of the Warp directly upon their material targets. Those subjected to such attacks may become dramatically transformed by the Warp energy that wreathes them. Often, such an attack may appear as a searing blast of Warp-flame, symbolic of the many-coloured fires of Tzeentch. The Daemon activates this Technique by selecting a target within range and making a Focus Power Test. The attack deals 1d10 Energy Damage with a Pen of 5, plus an additional 1d10 Energy Damage per two Degrees of Success on the Focus Power Test. Any living creature affected by the Technique must immediately make a Challenging (+0)
 
 ERS]V&¶""+7ZcVd`WCVgV] ReZ`_EcR_dW`c^ReZ`_d
 
@@ -3668,7 +3952,9 @@ Toughness Test. Failure indicates that the target gains 1d5 Corruption Points, p
 
 #### FIRES OF REVELATION
 
-Prerequisites: Daemonic Trait Focus Power Time: Full Action Focus Power Test: Opposed Willpower Range: 2m x Psy Rating Sustained: No Those who put their trust in the Warp are constantly compelled to draw others under its influence. This strategy is as fundamental to the nature of mortal cultists as it is to the most powerful Daemonic entities. Some of these beings are capable of using their Warp-spawned powers to twist mortal minds into completely new systems of belief. By exploiting their inherently psychic nature, they can delicately manipulate an individual’s core personality so that it assumes an entirely new outlook, sometimes without their subject’s knowledge. The Daemon selects a target and makes a Focus Power Test. On success, the Daemon is able to dominate the target’s thoughts and alter some aspect of their belief system. The severity of this change is directly proportionate to the Psy Rating of the Daemon (see Table 5–11: Fire of Revelation Transformations). On 3+ Degrees of Success, the subject does not realise that the change in beliefs has occurred. If a character with Fate Points falls under the sway of this power, he may “burn” a Fate Point to permanently remove the Daemon’s mystical influence over him. If he does so, he also becomes immune to any future uses of this power by the same Daemon.
+Prerequisites: Daemonic Trait
+
+Focus Power Time: Full Action Focus Power Test: Opposed Willpower Range: 2m x Psy Rating Sustained: No Those who put their trust in the Warp are constantly compelled to draw others under its influence. This strategy is as fundamental to the nature of mortal cultists as it is to the most powerful Daemonic entities. Some of these beings are capable of using their Warp-spawned powers to twist mortal minds into completely new systems of belief. By exploiting their inherently psychic nature, they can delicately manipulate an individual’s core personality so that it assumes an entirely new outlook, sometimes without their subject’s knowledge. The Daemon selects a target and makes a Focus Power Test. On success, the Daemon is able to dominate the target’s thoughts and alter some aspect of their belief system. The severity of this change is directly proportionate to the Psy Rating of the Daemon (see Table 5–11: Fire of Revelation Transformations). On 3+ Degrees of Success, the subject does not realise that the change in beliefs has occurred. If a character with Fate Points falls under the sway of this power, he may “burn” a Fate Point to permanently remove the Daemon’s mystical influence over him. If he does so, he also becomes immune to any future uses of this power by the same Daemon.
 
 <!-- page 144 -->
 

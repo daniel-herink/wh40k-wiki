@@ -1301,7 +1301,9 @@ Movement: 4/8/12/24 Wounds: 13 Skills: Athletics (S) +10, Awareness (Per) +10, C
 
 #### TOUCHED BY THE FATES (TALENT)
 
-Prerequisites: Non Player Characters only; they must have free will. This talent may not be applied to Daemons and other non-living creatures. The NPC has a number of Fate Points equal to half their Willpower Bonus (rounding up). They may use these Fate Points in exactly the same way as Player Characters and may even “burn” a Fate Point to survive death and destruction (if possible), although this should always happen “off camera.” In any situation where they would be defeated and the scenario resolved in the Acolytes favour, they simply return another day (probably for revenge!) In addition, the rules for Righteous Fury also apply to this NPC.
+Prerequisites: Non Player Characters only; they must have free will. This talent may not be applied to Daemons and other non-living creatures.
+
+The NPC has a number of Fate Points equal to half their Willpower Bonus (rounding up). They may use these Fate Points in exactly the same way as Player Characters and may even “burn” a Fate Point to survive death and destruction (if possible), although this should always happen “off camera.” In any situation where they would be defeated and the scenario resolved in the Acolytes favour, they simply return another day (probably for revenge!) In addition, the rules for Righteous Fury also apply to this NPC.
 
 #### IMPROVED NATURAL WEAPONS (TRAIT)
 

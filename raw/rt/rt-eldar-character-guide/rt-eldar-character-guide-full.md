@@ -405,11 +405,23 @@ Navigation (Advanced, Exploration) Intelligence, Skill Group: Webway The Explore
 
 Eldar Talents These talents may be selected whenever an “Eldar Talent” talent appears on the Path of the Outcast advance table, provided that the Outcast meets all the prerequisites of the talent.
 
-Ancient and Ruthless Command: Requirements: Eldar, Into the Jaws of Hell, Iron Discipline, Air of Authority The Eldar are dwindling in number, and grow fewer with each passing century. This has lead to a grim determination in those left behind and fills them with an almost supernatural drive and courage, but in the eyes of their foes an otherworldly terror and ruthlessness. The Outcast gains the Fearless talent, and may spend a fate point to gain the From Beyond trait until the end of the encounter and all the benefits it entails.
+Ancient and Ruthless Command:
 
-Aspect Armor Mastery Pre-Requisites: Eldar This talent reflects that the Explorer has not only familiarized themselves with the use of Aspect Armor, but has begun customizing it to their own specifications. The Explorer may now add half their Rank (rounded down) to the Armor Points provided by Aspect Armor.
+Requirements: Eldar, Into the Jaws of Hell, Iron Discipline, Air of Authority
 
-Aspect Warrior Exarch: Pre-Requisites: Varies (See Below): Dark Reaper: Eldar, Rank 8, BS 55, 5 Ranged Talents, Exotic Weapon Training (Reaper Launcher) Fire Dragon: Eldar, Rank 8, BS 55, 5 Ranged Talents, Exotic Weapon Training (Fusion Gun) Howling Banshee: Eldar, Rank 8, WS 55, 5 Melee Talents, Exotic Weapon Training (Banshee Power Sword) Shadow Spectre: Eldar, Rank 8, BS 55, 5 Ranged Talents, Exotic Weapon Training (Prism Rifle) Striking Scorpion: Eldar, Rank 8, WS 55, 5 Melee Talents, Exotic Weapon Training (Scorpion Chainsword) Swooping Hawk: Eldar, Rank 8, BS 55, 5 Ranged Talents, Exotic Weapon Training (Swooping Hawk Grenade Pack, Lasblaster) Warp Spider: Eldar, Rank 8, BS 55, 5 Ranged Talents, Exotic Weapon Training (Death Spinner)
+The Eldar are dwindling in number, and grow fewer with each passing century. This has lead to a grim determination in those left behind and fills them with an almost supernatural drive and courage, but in the eyes of their foes an otherworldly terror and ruthlessness. The Outcast gains the Fearless talent, and may spend a fate point to gain the From Beyond trait until the end of the encounter and all the benefits it entails.
+
+Aspect Armor Mastery
+
+Pre-Requisites: Eldar
+
+This talent reflects that the Explorer has not only familiarized themselves with the use of Aspect Armor, but has begun customizing it to their own specifications. The Explorer may now add half their Rank (rounded down) to the Armor Points provided by Aspect Armor.
+
+Aspect Warrior Exarch:
+
+Pre-Requisites: Varies (See Below):
+
+Dark Reaper: Eldar, Rank 8, BS 55, 5 Ranged Talents, Exotic Weapon Training (Reaper Launcher) Fire Dragon: Eldar, Rank 8, BS 55, 5 Ranged Talents, Exotic Weapon Training (Fusion Gun) Howling Banshee: Eldar, Rank 8, WS 55, 5 Melee Talents, Exotic Weapon Training (Banshee Power Sword) Shadow Spectre: Eldar, Rank 8, BS 55, 5 Ranged Talents, Exotic Weapon Training (Prism Rifle) Striking Scorpion: Eldar, Rank 8, WS 55, 5 Melee Talents, Exotic Weapon Training (Scorpion Chainsword) Swooping Hawk: Eldar, Rank 8, BS 55, 5 Ranged Talents, Exotic Weapon Training (Swooping Hawk Grenade Pack, Lasblaster) Warp Spider: Eldar, Rank 8, BS 55, 5 Ranged Talents, Exotic Weapon Training (Death Spinner)
 
 Other: WS or BS 55, 5 Ranged or Melee Talents, Exotic Weapon Training (Weapon(s) of Aspect)
 
@@ -417,37 +429,89 @@ Other: WS or BS 55, 5 Ranged or Melee Talents, Exotic Weapon Training (Weapon(s)
 
 Aspect Warriors are specialized soldiers that fill a niche depending on their training. Those that become lost on the Path of the Warrior become Exarchs, leaders and high priests of the warrior temples that train these Aspects. Becoming an Exarch grants certain bonuses to the preferred weaponry of the Aspect, detailed in the Requirement. When an Exarch wields the preferred weapon of their Aspect it is treated as two qualities higher than it actually is (Example: Common quality would be Best quality in their hands), gains an additional +2 Damage, +2 Penetration, and the Proven (4) Quality. This talent may only be taken once. These bonuses cannot be applied to Voidship weapons.
 
-Cover and Displace: Requirements: Eldar, Rank 7, Acrobatics +20, Tracking +20 Some outcasts are exceptional snipers and are experts at hiding, displacing, and making use of cover. The armor points of any cover the outcast benefits from are doubled (for the outcast only). The outcast can re-roll failed Agility Tests when moving through difficult terrain.
+Cover and Displace:
 
-Eldar Psychic Discipline Requirements: Eldar, Psy Rating, The Path of the Seer Career Path Eldar Seers select one additional Psychic Discipline at Character Creation that is drawn from the following list. The Seer may only ever possess one instance of this talent, meaning it may never be purchased by way of the Psychic Discipline Talent or Eldar Talent. After selecting this talent, the Seer gains the ability to purchase Eldar Psychic Powers from the discipline they selected. The Seer may select either the Eldar Farseer, Eldar Warlock, or Eldar Void Dreamer Disciplines, detailed in the Psychic Powers section.
+Requirements: Eldar, Rank 7, Acrobatics +20, Tracking +20
 
-Exarch of Weapons: Requirement: Eldar, Any Seven Exotic Weapon Proficiency (Eldar) Talents, Weapons of a Dying Age Through practice, exposure, and dedication, the Outcast has mastered the wide variety present in the Eldar arsenal. The versatility offered by dedicated training makes the Outcast a force to be reckoned with on the battlefield. The Outcast is considered to be proficient with all Exotic Eldar Weapons.
+Some outcasts are exceptional snipers and are experts at hiding, displacing, and making use of cover. The armor points of any cover the outcast benefits from are doubled (for the outcast only). The outcast can re-roll failed Agility Tests when moving through difficult terrain.
+
+Eldar Psychic Discipline
+
+Requirements: Eldar, Psy Rating, The Path of the Seer Career Path
+
+Eldar Seers select one additional Psychic Discipline at Character Creation that is drawn from the following list. The Seer may only ever possess one instance of this talent, meaning it may never be purchased by way of the Psychic Discipline Talent or Eldar Talent. After selecting this talent, the Seer gains the ability to purchase Eldar Psychic Powers from the discipline they selected. The Seer may select either the Eldar Farseer, Eldar Warlock, or Eldar Void Dreamer Disciplines, detailed in the Psychic Powers section.
+
+Exarch of Weapons:
+
+Requirement: Eldar, Any Seven Exotic Weapon Proficiency (Eldar) Talents, Weapons of a Dying Age
+
+Through practice, exposure, and dedication, the Outcast has mastered the wide variety present in the Eldar arsenal. The versatility offered by dedicated training makes the Outcast a force to be reckoned with on the battlefield. The Outcast is considered to be proficient with all Exotic Eldar Weapons.
 
 <!-- page 43 -->
 
-Embracing the Path: Requirement: Eldar, Traveling the Path, Purchased 10 Skill, Talent, or Characteristic Advances Relating to Path (Starting Skills and Talents do not count). After keeping to a path for a prolonged period of time, a true understanding and comprehension of it becomes apparent to the Outcast. Benefits are gained depending on which “Path of Ages Past” was selected upon character creation. The Outcast may automatically succeed on any test relating to their Path once per session. In instances where Degrees of Success matter, the Outcast is assumed to succeed by the minimum number of Degrees needed to be successful.
+Embracing the Path:
 
-Leader of Outcasts: Requirements: Eldar, The Path of the Outcast Career Path, Must be taken at character creation Through some circumstance or by their own volition and drive, the outcast has become incredibly adept at leading their fellows and surviving the dangers of the galaxy. The outcast may purchase Fellowship characteristic advances at a cost of Simple for 100, Intermediate for 250, Trained for 500, and Expert for 1000.
+Requirement: Eldar, Traveling the Path, Purchased 10 Skill, Talent, or Characteristic Advances
 
-Outcast Weapon Training: Requirements: Eldar The Outcast has familiarized themselves with the common weapons of their race found in the Koronus Expanse. The outcast is proficient in using Shuriken Pistol, Shuriken Catapult, Shuriken Cannon, Splinter Pistol, Splinter Rifle, and Ranger Long rifle, Eldar Plasma Grenade, Xenofilament Grenade, as well as Primitive and Melee Weapons from throughout the galaxy.
+Relating to Path (Starting Skills and Talents do not count). After keeping to a path for a prolonged period of time, a true understanding and comprehension of it becomes apparent to the Outcast. Benefits are gained depending on which “Path of Ages Past” was selected upon character creation. The Outcast may automatically succeed on any test relating to their Path once per session. In instances where Degrees of Success matter, the Outcast is assumed to succeed by the minimum number of Degrees needed to be successful.
 
-Precision Fire: Requirements: Eldar, Deadeye Shot, Hip Shooting, Crack Shot With the dwindling numbers of Eldar in the galaxy, accuracy and efficiency in shooting are paramount. Long hours of practice, both intentional and impromptu, have lead to the
+Leader of Outcasts:
+
+Requirements: Eldar, The Path of the Outcast Career Path, Must be taken at character creation
+
+Through some circumstance or by their own volition and drive, the outcast has become incredibly adept at leading their fellows and surviving the dangers of the galaxy. The outcast may purchase Fellowship characteristic advances at a cost of Simple for 100, Intermediate for 250, Trained for 500, and Expert for 1000.
+
+Outcast Weapon Training:
+
+Requirements: Eldar
+
+The Outcast has familiarized themselves with the common weapons of their race found in the Koronus Expanse. The outcast is proficient in using Shuriken Pistol, Shuriken Catapult, Shuriken Cannon, Splinter Pistol, Splinter Rifle, and Ranger Long rifle, Eldar Plasma Grenade, Xenofilament Grenade, as well as Primitive and Melee Weapons from throughout the galaxy.
+
+Precision Fire:
+
+Requirements: Eldar, Deadeye Shot, Hip Shooting, Crack Shot
+
+With the dwindling numbers of Eldar in the galaxy, accuracy and efficiency in shooting are paramount. Long hours of practice, both intentional and impromptu, have lead to the
 
 Outcast possessing an almost preternatural accuracy. The outcast no longer suffers penalties from firing into melee.
 
-Secrets of the Seers Requirements: Eldar, Psy Rating, The Path of the Seer Career Path Eldar possess an innate connection to the substance known as Wraithbone, and those initiated in the path of the seer can interact with artefacts sculpted from it in a way that strangers to these mystic secrets cannot hope to understand. Those with the Secrets of the Seers Talent can access the Witch-Edge quality of the weapons they wield, which lie dormant in the hands of untrained users.
+Secrets of the Seers
 
-Swift and Silent: Requirements: Eldar, Rank 7, Concealment +20, Shadowing +20, Silent Move +20 Spending years alone on strange worlds, walking the Webway and shadowing the enemies of the Eldar certain outcasts learn to be ghosts; mere shadows within shadows. The outcast may re-roll any failed concealment or silent move tests. In addition, the outcast gains a bonus degree of success to any successful Concealment or Silent Move Tests. The outcast also never suffers penalties to Concealment or Silent Move as a result of terrain, lighting, or related factors.
+Requirements: Eldar, Psy Rating, The Path of the Seer Career Path
 
-Traveling the Paths Prerequisite: Eldar, Purchased 5 Skill, Talent, or Characteristic Advances Relating to Path (Starting Skill and Talents do not count). Beginning down a path is an incredibly difficult and time consuming process, but once the Outcast begins to embrace and devote themselves towards a path, incredible things can occur. Benefits are gained depending on which “Path of Ages Past” was selected upon character creation. The Outcast gains the ability to choose either the original roll or the reroll when utilizing their “Path of Ages Past” Reroll.
+Eldar possess an innate connection to the substance known as Wraithbone, and those initiated in the path of the seer can interact with artefacts sculpted from it in a way that strangers to these mystic secrets cannot hope to understand. Those with the Secrets of the Seers Talent can access the Witch-Edge quality of the weapons they wield, which lie dormant in the hands of untrained users.
 
-Traversing the Paths: Prerequisite: Eldar. Eldar are incredibly long lived, and embark upon many different paths in their life. Choose another Path from the “Paths of Ages Past” Section, you gain that benefit in addition to the one selected at Character Creation. This talent may be purchased a maximum of two times.
+Swift and Silent:
+
+Requirements: Eldar, Rank 7, Concealment +20, Shadowing +20, Silent Move +20
+
+Spending years alone on strange worlds, walking the Webway and shadowing the enemies of the Eldar certain outcasts learn to be ghosts; mere shadows within shadows. The outcast may re-roll any failed concealment or silent move tests. In addition, the outcast gains a bonus degree of success to any successful Concealment or Silent Move Tests. The outcast also never suffers penalties to Concealment or Silent Move as a result of terrain, lighting, or related factors.
+
+Traveling the Paths
+
+Prerequisite: Eldar, Purchased 5 Skill, Talent, or Characteristic Advances Relating to Path (Starting Skill and Talents do not count).
+
+Beginning down a path is an incredibly difficult and time consuming process, but once the Outcast begins to embrace and devote themselves towards a path, incredible things can occur. Benefits are gained depending on which “Path of Ages Past” was selected upon character creation. The Outcast gains the ability to choose either the original roll or the reroll when utilizing their “Path of Ages Past” Reroll.
+
+Traversing the Paths:
+
+Prerequisite: Eldar.
+
+Eldar are incredibly long lived, and embark upon many different paths in their life. Choose another Path from the “Paths of Ages Past” Section, you gain that benefit in addition to the one selected at Character Creation. This talent may be purchased a maximum of two times.
 
 <!-- page 44 -->
 
-Wanderer's Familiarity Requirements: Eldar, Psy Rating, The Path of the Seer Career Path Through hard won practice and exposure to the warp, the Explorer has become more resistant to the perilous eddies of the warp. Choose one result on the Psychic Phenomena chart on page 160 of the Rogue Trader Core Rulebook (Other than Perils of the Warp). When rolling for Psychic Phenomena, the Explorer may substitute his trademark result for the effect rolled on the table, so long as he does not roll Perils of the Warp
+Wanderer's Familiarity
 
-Weapons of a Dying Age Requirements: Eldar, Any Three Exotic Weapon Proficiency (Eldar) Talents Variety and preparation help survive this warstruck time, and the Outcast has begun to embrace this. The vast array of Eldar weaponry has become much less confusing through exposure and training. The Outcast reduces the penalty for using Exotic Eldar Weapons with which he is not proficient by half.
+Requirements: Eldar, Psy Rating, The Path of the Seer Career Path
+
+Through hard won practice and exposure to the warp, the Explorer has become more resistant to the perilous eddies of the warp. Choose one result on the Psychic Phenomena chart on page 160 of the Rogue Trader Core Rulebook (Other than Perils of the Warp). When rolling for Psychic Phenomena, the Explorer may substitute his trademark result for the effect rolled on the table, so long as he does not roll Perils of the Warp
+
+Weapons of a Dying Age
+
+Requirements: Eldar, Any Three Exotic Weapon Proficiency (Eldar) Talents
+
+Variety and preparation help survive this warstruck time, and the Outcast has begun to embrace this. The vast array of Eldar weaponry has become much less confusing through exposure and training. The Outcast reduces the penalty for using Exotic Eldar Weapons with which he is not proficient by half.
 
 <!-- page 45 -->
 
@@ -689,7 +753,9 @@ Spirit Shield Focus Power Time: Half Action Focus Power Test: Willpower Range: 5
 
 #### Withering Radiance
 
-Requirements: Shearing Light Psychic Power Focus Power Time: Half Action Focus Power: Willpower Range: Self Sustained: Yes Drawing forth the very stuff of the Warp, the Void Dreamer forms a deadly spear made of pure amber energy. This spear is a deadly weapon when hurled at a foe, but on top of its impossibly sharp edge, it also withers those it strikes with the fury of time itself, inflicting ravages of years in the instant the strike lands. If the psyker succeeds on the Focus Power Test, he calls a weapon with the following profile into being: Brilliant Withering Spear (Melee; 1d10 + X E, Pen X; Balanced) or (Thrown; X x 10 metres; 1d10 + X E; Pen X; Accurate), where X equals the psyker’s Psy Rating when he calls it forth. Further, when a target suffers Damage (after reductions from Armour and Toughness Bonus) from an attack with this weapon, it must immediately make a Difficult (–10) Toughness Test. If it succeeds, it gains one level of Fatigue. If it fails, it gains one level of Fatigue and suffers 1d10 Characteristic Damage to a randomly chosen Characteristic. This Characteristic Damage does not begin to heal while the psyker who inflicted it draws breath. Only the psyker may wield this weapon and it vanishes moments after he stops sustaining the Technique or after it strikes (or misses) when thrown.
+Requirements: Shearing Light Psychic Power
+
+Focus Power Time: Half Action Focus Power: Willpower Range: Self Sustained: Yes Drawing forth the very stuff of the Warp, the Void Dreamer forms a deadly spear made of pure amber energy. This spear is a deadly weapon when hurled at a foe, but on top of its impossibly sharp edge, it also withers those it strikes with the fury of time itself, inflicting ravages of years in the instant the strike lands. If the psyker succeeds on the Focus Power Test, he calls a weapon with the following profile into being: Brilliant Withering Spear (Melee; 1d10 + X E, Pen X; Balanced) or (Thrown; X x 10 metres; 1d10 + X E; Pen X; Accurate), where X equals the psyker’s Psy Rating when he calls it forth. Further, when a target suffers Damage (after reductions from Armour and Toughness Bonus) from an attack with this weapon, it must immediately make a Difficult (–10) Toughness Test. If it succeeds, it gains one level of Fatigue. If it fails, it gains one level of Fatigue and suffers 1d10 Characteristic Damage to a randomly chosen Characteristic. This Characteristic Damage does not begin to heal while the psyker who inflicted it draws breath. Only the psyker may wield this weapon and it vanishes moments after he stops sustaining the Technique or after it strikes (or misses) when thrown.
 
 <!-- page 61 -->
 

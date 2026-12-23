@@ -3192,37 +3192,53 @@ A number of NPCs in this appendix possess the following Talents:
 
 #### Blessing of the Ethereals
 
-Prerequisites: WP 40 At some point in life, this Tau warrior was blessed by an Ethereal for some worthy feat. In times of great peril, he is able to draw upon the memory to find reserves of strength and determination to soldier on when others would falter and fail. Whenever the Tau is suffering from Critical Damage, he is immune to the effects of Fear and Pinning, but disengaging from combat or backing down from a fight without a direct order from a superior requires a Challenging (+0) Willpower Test.
+Prerequisites: WP 40
+
+At some point in life, this Tau warrior was blessed by an Ethereal for some worthy feat. In times of great peril, he is able to draw upon the memory to find reserves of strength and determination to soldier on when others would falter and fail. Whenever the Tau is suffering from Critical Damage, he is immune to the effects of Fear and Pinning, but disengaging from combat or backing down from a fight without a direct order from a superior requires a Challenging (+0) Willpower Test.
 
 #### Bonding Ritual
 
-Prerequisites: WP 35 The ancient Fire caste ritual of Ta’lissera is often performed amongst close-knit groups of Tau Warriors, further solidifying their bond to one another and ensuring they will do absolutely anything to protect the group. Many warriors who undergo this rite carry a symbolic bonding knife as a sign of their pact.
+Prerequisites: WP 35
+
+The ancient Fire caste ritual of Ta’lissera is often performed amongst close-knit groups of Tau Warriors, further solidifying their bond to one another and ensuring they will do absolutely anything to protect the group. Many warriors who undergo this rite carry a symbolic bonding knife as a sign of their pact.
 
 As long as the Tau NPC is in a group containing another individual with this Talent, he feels empowered to fight on no matter the cost. The first time the NPC suffers Critical Damage each encounter, if there is another character with this Talent within 20 metres, this Tau NPC automatically passes any Tests he is required to make by the Critical Effect and ignores any non-permanent effects that the Critical Effect would have (such as gaining Levels of Fatigue or being knocked Prone, but not losing a limb or being slain outright).
 
 #### Disciple of Mont’ka
 
-Prerequisites: Ag 40, Silent Move +10 The Tau war doctrine of Mont’ka, otherwise known as the Killing Blow, revolves around swiftly dealing a perfectly timed overwhelming blow to quickly eliminate a target. Whenever the Tau NPC strikes an Unaware target, he inflicts additional Damage equal to his Degrees of Success on the Weapon Skill or Ballistic Skill Test.
+Prerequisites: Ag 40, Silent Move +10
+
+The Tau war doctrine of Mont’ka, otherwise known as the Killing Blow, revolves around swiftly dealing a perfectly timed overwhelming blow to quickly eliminate a target. Whenever the Tau NPC strikes an Unaware target, he inflicts additional Damage equal to his Degrees of Success on the Weapon Skill or Ballistic Skill Test.
 
 #### Fire Caste Weapon Training
 
-Prerequisites: None This Tau warrior is proficient in the use of all Tau weaponry, and can wield these weapons without suffering the penalty for untrained weapon use.
+Prerequisites: None
+
+This Tau warrior is proficient in the use of all Tau weaponry, and can wield these weapons without suffering the penalty for untrained weapon use.
 
 #### Greater than the Sum
 
-Prerequisites: Fel 45 The Tau doctrine of the Greater Good prescribes that each individual submits their best qualities to the whole. This often means that Tau are exposed to the finest qualities other individuals possess, and sometimes learn from their example. Once per session, the NPC may spend a Fate Point and either gain the benefits of a Talent an ally possesses or grant the benefits of a Talent he possesses to an ally. The character temporarily receiving the effects of the Talent need not meet its Prerequisites to benefit from it. This effect persists until the end of the encounter.
+Prerequisites: Fel 45
+
+The Tau doctrine of the Greater Good prescribes that each individual submits their best qualities to the whole. This often means that Tau are exposed to the finest qualities other individuals possess, and sometimes learn from their example. Once per session, the NPC may spend a Fate Point and either gain the benefits of a Talent an ally possesses or grant the benefits of a Talent he possesses to an ally. The character temporarily receiving the effects of the Talent need not meet its Prerequisites to benefit from it. This effect persists until the end of the encounter.
 
 #### Strength through Unity
 
-Prerequisites: Bonding Ritual, Fel 40 Although normally weak in close combat, many Tau Warriors find additional strength when fighting alongside their allies. When engaged in melee combat, for each ally with the Bonded Talent engaged with the same target, the Tau Warrior gains an additional +5 bonus to Weapon Skill Tests and inflicts an additional 1 Damage with melee attacks.
+Prerequisites: Bonding Ritual, Fel 40
+
+Although normally weak in close combat, many Tau Warriors find additional strength when fighting alongside their allies. When engaged in melee combat, for each ally with the Bonded Talent engaged with the same target, the Tau Warrior gains an additional +5 bonus to Weapon Skill Tests and inflicts an additional 1 Damage with melee attacks.
 
 #### Supporting Fire
 
-Prerequisites: None Tau prefer ranged combat over barbaric melee, and seek to cut down their foes before they reach close combat. Any time an enemy makes a Charge Action to become engaged in melee with an allied Tau character within 20 metres, a Tau NPC may choose to spend his Reaction to make a Standard Ranged Attack at a –20 penalty against the enemy. This attack resolves before the target completes its Charge Action.
+Prerequisites: None
+
+Tau prefer ranged combat over barbaric melee, and seek to cut down their foes before they reach close combat. Any time an enemy makes a Charge Action to become engaged in melee with an allied Tau character within 20 metres, a Tau NPC may choose to spend his Reaction to make a Standard Ranged Attack at a –20 penalty against the enemy. This attack resolves before the target completes its Charge Action.
 
 #### Tactical Flexibility
 
-Prerequisites: None Unlike many other races that the Tau Empire has encountered, the Tau find no fault in retreating from a hopeless situation in favour of saving strength for a better occasion. Once per encounter, as a Half Action, the Explorer may make a Challenging (+0) Scholastic Lore (Tau Empire) Test. If he succeeds, he and each other Tau ally within 20 metres may immediately make a Disengage Action as a Free Action.
+Prerequisites: None
+
+Unlike many other races that the Tau Empire has encountered, the Tau find no fault in retreating from a hopeless situation in favour of saving strength for a better occasion. Once per encounter, as a Half Action, the Explorer may make a Challenging (+0) Scholastic Lore (Tau Empire) Test. If he succeeds, he and each other Tau ally within 20 metres may immediately make a Disengage Action as a Free Action.
 
 <!-- page 114 -->
 

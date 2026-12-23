@@ -3713,7 +3713,9 @@ Many Tech-Priests of varying ranks serve in Explorator Fleet KX–557.V, some ce
 
 The NPCs presented in this chapter are individuals of some import, their destinies perhaps tied to that of the Expanse. These characters could prove to be steadfast allies or hated nemeses of the Explorers. As such, some possess the following Talent. TOUCHED BY THE FATES (TALENT)
 
-Prerequisites: Non-Player Characters only, must have free will The NPC has a number of Fate Points equal to half his Willpower Bonus (rounding up). He may use these Fate Points in the exact same way as an Explorer, and may even “burn” a Fate Point to survive death and destruction. In addition, the rules for Righteous Fury apply to this character.
+Prerequisites: Non-Player Characters only, must have free will
+
+The NPC has a number of Fate Points equal to half his Willpower Bonus (rounding up). He may use these Fate Points in the exact same way as an Explorer, and may even “burn” a Fate Point to survive death and destruction. In addition, the rules for Righteous Fury apply to this character.
 
 even patterns and schematics held secret by the Mechanicus. Parting with such wondrous items is no trifling matter, however, and to do so risks detection by the authorities of the Explorator Fleet. Such discovery would bring down the full wrath of Magos Trannarch and Explorator Fleet KX–557.V on the apostate Tech-Priest, and on his illicit trading partners. Even a Rogue Trader would be unable to defend such actions in the eyes of the Adeptus Mechanicus.
 

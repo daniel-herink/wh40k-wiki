@@ -1,7 +1,7 @@
 {
  "slug": "rt-the-dark-kin-soul-reaver-companion",
  "pages": 13,
- "chars": 32540,
+ "chars": 32551,
  "avg_chars": 2503,
  "empty_pages": [
   1
@@ -16,6 +16,6 @@
  "tables_rendered": 1,
  "lig_joins": 0,
  "dup_ratio": 0.0,
- "seconds": 1.6,
+ "seconds": 1.3,
  "error": null
 }

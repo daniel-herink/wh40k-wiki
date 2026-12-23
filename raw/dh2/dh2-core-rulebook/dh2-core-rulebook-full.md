@@ -2323,7 +2323,15 @@ The following talents are available only to characters with the Inquisitor elite
 
 #### ComPlete Control
 
-The Inquisitor uses his experience in the subtle dance of politics, manoeuvring through social strata and working contacts established across the sector to alter the awareness others have of a group, the better to aid in his goals. Tier: 2 Prerequisite: Perception 45 Aptitudes: Intelligence, Social Effect: The character may spend a Fate point to increase or decrease his warband’s Subtlety value by 1d10 + his Willpower bonus at any time.
+The Inquisitor uses his experience in the subtle dance of politics, manoeuvring through social strata and working contacts established across the sector to alter the awareness others have of a group, the better to aid in his goals.
+
+Tier: 2
+
+Prerequisite: Perception 45
+
+Aptitudes: Intelligence, Social
+
+Effect: The character may spend a Fate point to increase or decrease his warband’s Subtlety value by 1d10 + his Willpower bonus at any time.
 
 ### inquisitor sPeCial rules
 
@@ -2347,7 +2355,15 @@ An Inquisitor character gains access to a special set of talents. These talents 
 
 #### fated
 
-Knowing that failure means a horrible end for Mankind, Inquisitors strive with unmatched zeal and refusal to despair. They often appear greater than other mortals, defying death and inflicting wondrous devastation on their enemies. Tier: 3 Prerequisites: Inspired Intuition, Shield of Contempt, Strength through Conviction Aptitudes: Knowledge, Willpower Effect: When this talent is acquired, the character immediately increases his Fate threshold by one.
+Knowing that failure means a horrible end for Mankind, Inquisitors strive with unmatched zeal and refusal to despair. They often appear greater than other mortals, defying death and inflicting wondrous devastation on their enemies.
+
+Tier: 3
+
+Prerequisites: Inspired Intuition, Shield of Contempt, Strength through Conviction
+
+Aptitudes: Knowledge, Willpower
+
+Effect: When this talent is acquired, the character immediately increases his Fate threshold by one.
 
 #### insPired intuition
 
@@ -2355,33 +2371,85 @@ Having investigated all manner of heresies through the long years, the Inquisito
 
 <!-- page 90 -->
 
-Tier: 2 Prerequisite: Intelligence 50 Aptitudes: Perception, Social Effect: The character may spend a Fate point to gain exceptional insight into his immediate status. This is represented by the player asking the GM a question about the current situation the character faces, which the GM should answer as helpfully as possible.
+Tier: 2
+
+Prerequisite: Intelligence 50
+
+Aptitudes: Perception, Social
+
+Effect: The character may spend a Fate point to gain exceptional insight into his immediate status. This is represented by the player asking the GM a question about the current situation the character faces, which the GM should answer as helpfully as possible.
 
 #### JaCk of all trades
 
-Each investigation is unique, as each heresy is a different, foul abomination upon the soul of humanity. With each investigation and the approach taken to eradicate it, the Inquisitor sharpens his abilities in ways normal practice could not accomplish. Tier: 2 Prerequisite: Intelligence 45 Aptitudes: Knowledge Effect: When this talent is acquired, the character gains all unknown non-Specialist skills as Known skills (rank 1).
+Each investigation is unique, as each heresy is a different, foul abomination upon the soul of humanity. With each investigation and the approach taken to eradicate it, the Inquisitor sharpens his abilities in ways normal practice could not accomplish.
+
+Tier: 2
+
+Prerequisite: Intelligence 45
+
+Aptitudes: Knowledge
+
+Effect: When this talent is acquired, the character gains all unknown non-Specialist skills as Known skills (rank 1).
 
 #### master of all trades
 
 As the Inquisitor learns new abilities and hones his skills, with time he can master those to which he devotes his attention. His prowess in such areas might approach the finest specialists, greatly aiding in his struggle against Mankind’s enemies.
 
-Tier: 3 Prerequisites: Intelligence 55, Jack of all Trades Aptitudes: Knowledge Effect: When this talent is acquired, the character immediately advances all Known skills (rank 1) to Trained (rank 2).
+Tier: 3
+
+Prerequisites: Intelligence 55, Jack of all Trades
+
+Aptitudes: Knowledge
+
+Effect: When this talent is acquired, the character immediately advances all Known skills (rank 1) to Trained (rank 2).
 
 #### shared destiny
 
-Those who fight at the side of an Inquisitor know each battle can be their last, but a good Inquisitor watches over his own. With one eye on his Acolytes and another on their enemies, he ensures his people live to fight another day. Tier: 1 Prerequisite: Willpower 40 Aptitudes: Fellowship, Leadership Effect: The character may spend two Fate points as a Free Action to grant another character within 10 metres a Fate point. Likewise, any character in 10 metres may spend two Fate points as a Free Action to grant this character a Fate point. This does not allow characters to gain Fate points in excess of their Fate threshold.
+Those who fight at the side of an Inquisitor know each battle can be their last, but a good Inquisitor watches over his own. With one eye on his Acolytes and another on their enemies, he ensures his people live to fight another day.
+
+Tier: 1
+
+Prerequisite: Willpower 40
+
+Aptitudes: Fellowship, Leadership
+
+Effect: The character may spend two Fate points as a Free Action to grant another character within 10 metres a Fate point. Likewise, any character in 10 metres may spend two Fate points as a Free Action to grant this character a Fate point. This does not allow characters to gain Fate points in excess of their Fate threshold.
 
 #### shield of ContemPt
 
-Mental disciplines and rites to protect the flesh are essential to resist the foul temptations of the Ruinous Powers. His mind and body prepared and strengthened, the Inquisitor stands ready to repel the taint of Chaos. Tier: 2 Prerequisite: Willpower 50 Aptitudes: Defence, Toughness Effect: Whenever this character would gain any amount of Corruption points, he may spend a Fate point to gain 0 instead
+Mental disciplines and rites to protect the flesh are essential to resist the foul temptations of the Ruinous Powers. His mind and body prepared and strengthened, the Inquisitor stands ready to repel the taint of Chaos.
+
+Tier: 2
+
+Prerequisite: Willpower 50
+
+Aptitudes: Defence, Toughness
+
+Effect: Whenever this character would gain any amount of Corruption points, he may spend a Fate point to gain 0 instead
 
 #### strength through ConviCtion
 
-An Inquisitor is privy to terrible truths, and has been witness to things that would drive others to madness and beyond. His will steeled to adamantium levels, he can ignore that which would bring others to their knees in gibbering hysteria. Tier: 2 Prerequisite: Willpower 50 Aptitudes: Defence, Willpower Effect: Whenever this character would gain any amount of Insanity points, he may spend a Fate point to gain 0 instead.
+An Inquisitor is privy to terrible truths, and has been witness to things that would drive others to madness and beyond. His will steeled to adamantium levels, he can ignore that which would bring others to their knees in gibbering hysteria.
+
+Tier: 2
+
+Prerequisite: Willpower 50
+
+Aptitudes: Defence, Willpower
+
+Effect: Whenever this character would gain any amount of Insanity points, he may spend a Fate point to gain 0 instead.
 
 #### Will of the inquisitor
 
-Perhaps the single most defining mark of an Inquisitor is his strength of will. Often it seems he can bend probabilities or shrug offlethal blows through sheer concentration, without the aid of arcane powers or ancient devices. For those who cannot accept defeat, surely anything is possible. Tier: 3 Prerequisites: Fated, Intelligence 50, Perception 50, Willpower 55 Aptitudes: Knowledge, Willpower Effect: Before rolling the d100 when making a test, the character may spend one Fate point to count as having rolled a result of 01 on that roll.
+Perhaps the single most defining mark of an Inquisitor is his strength of will. Often it seems he can bend probabilities or shrug offlethal blows through sheer concentration, without the aid of arcane powers or ancient devices. For those who cannot accept defeat, surely anything is possible.
+
+Tier: 3
+
+Prerequisites: Fated, Intelligence 50, Perception 50, Willpower 55
+
+Aptitudes: Knowledge, Willpower
+
+Effect: Before rolling the d100 when making a test, the character may spend one Fate point to count as having rolled a result of 01 on that roll.
 
 <!-- page 91 -->
 
@@ -2457,35 +2525,99 @@ The following talents are available to characters with the Untouchable elite adv
 
 #### bane of the daemon
 
-Those creations of the Ruinous Powers that rely on constant bloodshed or emotional damage to sustain their essences away from the Immaterium’s embrace find themselves weakened when near the Untouchable. Only the strongest of these creatures can maintain themselves, lest they be hurled back to the Warp to face the wrath of their unholy masters. Tier: 2 Prerequisite: Willpower 40 Aptitudes: Defence, Willpower Effect: Creatures with the Warp Instability trait within WPB metres of the Untouchable suffer a penalty on their Willpower test to remain in realspace equal to five times the Untouchable’s WPB.
+Those creations of the Ruinous Powers that rely on constant bloodshed or emotional damage to sustain their essences away from the Immaterium’s embrace find themselves weakened when near the Untouchable. Only the strongest of these creatures can maintain themselves, lest they be hurled back to the Warp to face the wrath of their unholy masters.
+
+Tier: 2
+
+Prerequisite: Willpower 40
+
+Aptitudes: Defence, Willpower
+
+Effect: Creatures with the Warp Instability trait within WPB metres of the Untouchable suffer a penalty on their Willpower test to remain in realspace equal to five times the Untouchable’s WPB.
 
 #### daemoniC anathema
 
-The Untouchable’s control over his soulless condition has grown to the extent that even the denizens of the Warp rightly fear his presence. Those Daemons who dare enter reality near him find themselves weakened and more easily banished back to the unnatural realm of the Immaterium. Tier: 3 Prerequisites: Warp Anathema, Willpower 55 Aptitudes: Willpower Effect: All creatures with the Daemonic trait within WPB metres of the character do not gain any benefits from that trait.
+The Untouchable’s control over his soulless condition has grown to the extent that even the denizens of the Warp rightly fear his presence. Those Daemons who dare enter reality near him find themselves weakened and more easily banished back to the unnatural realm of the Immaterium.
+
+Tier: 3
+
+Prerequisites: Warp Anathema, Willpower 55
+
+Aptitudes: Willpower
+
+Effect: All creatures with the Daemonic trait within WPB metres of the character do not gain any benefits from that trait.
 
 #### null field
 
-Untouchables of greater power present a stronger aversion to the Immaterium, encompassing a wider area surrounding them. In this region, psykers see their powers fail and despair, knowing an Untouchable is nearby. Tier: 3 Prerequisites: Psychic Null, Willpower 50 Aptitudes: Willpower Effect: The effects of Psychic Null apply to all characters within WPB metres of the character.
+Untouchables of greater power present a stronger aversion to the Immaterium, encompassing a wider area surrounding them. In this region, psykers see their powers fail and despair, knowing an Untouchable is nearby.
+
+Tier: 3
+
+Prerequisites: Psychic Null, Willpower 50
+
+Aptitudes: Willpower
+
+Effect: The effects of Psychic Null apply to all characters within WPB metres of the character.
 
 #### PsyChiC null
 
-Psykers rightly fear an Untouchable, for their vaunted powers can fade away against the spiritual abyss that he reflects in the Warp. Even the mightiest arcane blasts can dissipate when they strike a soulless one. Tier: 2 Prerequisite: Willpower 40 Aptitudes: Defence, Willpower Effect: The character gains the Deny the Witch talent. He also gains a +20 bonus when making Evasion tests against psychic attacks and when making Opposed tests to resist psychic powers. This talent stacks with Resistance (Psychic Powers) and can be purchased multiple times; each time a character purchases it, increase the bonus it grants by +5.
+Psykers rightly fear an Untouchable, for their vaunted powers can fade away against the spiritual abyss that he reflects in the Warp. Even the mightiest arcane blasts can dissipate when they strike a soulless one.
+
+Tier: 2
+
+Prerequisite: Willpower 40
+
+Aptitudes: Defence, Willpower
+
+Effect: The character gains the Deny the Witch talent. He also gains a +20 bonus when making Evasion tests against psychic attacks and when making Opposed tests to resist psychic powers. This talent stacks with Resistance (Psychic Powers) and can be purchased multiple times; each time a character purchases it, increase the bonus it grants by +5.
 
 #### soulless aura
 
-Many feel the Untouchable’s unnatural essence as a subconscious irritation. Those unused to this often find their emotional stability irritated to distraction from his mere presence. Tier: 1 Prerequisite: Willpower 30 Aptitudes: Finesse, Willpower Effect: Enemy characters within WPB metres of the Untouchable suffer a –10 penalty to all Charm and Deceive tests.
+Many feel the Untouchable’s unnatural essence as a subconscious irritation. Those unused to this often find their emotional stability irritated to distraction from his mere presence.
+
+Tier: 1
+
+Prerequisite: Willpower 30
+
+Aptitudes: Finesse, Willpower
+
+Effect: Enemy characters within WPB metres of the Untouchable suffer a –10 penalty to all Charm and Deceive tests.
 
 #### WarP anathema
 
-Some Untouchables darken the Immaterium so strongly that psykers reel from them in pain. Those who draw their powers from the Warp can even be reduced to normal mortals, cut offfrom access to the Sea of Souls by a being without a soul. Tier: 3 Prerequisites: Warp Disruption, Willpower 55 Aptitudes: Intelligence, Willpower Effect: Characters affected by Warp Disruption reduce their psy rating by 2, instead of the normal amount. This talent can be purchased multiple times; each time a character purchases it the reduction in psy rating increases by 1. If purchased 3 times, for example, the reduction would be 4.
+Some Untouchables darken the Immaterium so strongly that psykers reel from them in pain. Those who draw their powers from the Warp can even be reduced to normal mortals, cut offfrom access to the Sea of Souls by a being without a soul.
+
+Tier: 3
+
+Prerequisites: Warp Disruption, Willpower 55
+
+Aptitudes: Intelligence, Willpower
+
+Effect: Characters affected by Warp Disruption reduce their psy rating by 2, instead of the normal amount. This talent can be purchased multiple times; each time a character purchases it the reduction in psy rating increases by 1. If purchased 3 times, for example, the reduction would be 4.
 
 #### WarP bane
 
-The abyss where the Untouchable’s soul should be is unrelenting in its psychic haemorrhage, and increases the anathema he projects into larger areas. Psykers can suddenly find themselves diminished as an Untouchable charges forward, emanating a wavefront they find terrible to contemplate. Tier: 3 Prerequisites: Warp Disruption, Willpower 55 Aptitudes: Willpower Effect: The effects of Warp Disruption apply to all characters with a psy rating within two times WPB metres of the character, instead of the normal amount.
+The abyss where the Untouchable’s soul should be is unrelenting in its psychic haemorrhage, and increases the anathema he projects into larger areas. Psykers can suddenly find themselves diminished as an Untouchable charges forward, emanating a wavefront they find terrible to contemplate.
+
+Tier: 3
+
+Prerequisites: Warp Disruption, Willpower 55
+
+Aptitudes: Willpower
+
+Effect: The effects of Warp Disruption apply to all characters with a psy rating within two times WPB metres of the character, instead of the normal amount.
 
 #### WarP disruPtion
 
-Often a Psyker can sense that an Untouchable is lurking nearby simply through the lessening of his own Warp-based powers. Feeling his psychic abilities drain away, he knows his own death is perhaps close as well. Tier: 2 Prerequisite: Willpower 45 Aptitudes: Perception, Willpower Effect: All characters with a psy rating within WPB metres of the character reduce their base psy rating by 1 while they remain within range. Characters reduced to a psy rating of 0 cannot use any psychic powers.
+Often a Psyker can sense that an Untouchable is lurking nearby simply through the lessening of his own Warp-based powers. Feeling his psychic abilities drain away, he knows his own death is perhaps close as well.
+
+Tier: 2
+
+Prerequisite: Willpower 45
+
+Aptitudes: Perception, Willpower
+
+Effect: All characters with a psy rating within WPB metres of the character reduce their base psy rating by 1 while they remain within range. Characters reduced to a psy rating of 0 cannot use any psychic powers.
 
 <!-- page 94 -->
 
@@ -3093,7 +3225,9 @@ The following section provides in-depth descriptions of the skills in DARK HERES
 
 #### aCrobatiCs (agility)
 
-Aptitudes: Agility, General Skill Use: Full Action unless otherwise noted. Acrobatics covers feats of agile movement, graceful motion, and mastery of balance and form. With this skill, characters can leap nimbly across gaping chasms, maintain their balance on a pitching ship deck, or fall gracefully to the ground without snapping their limbs. In combat, an accomplished acrobat can somersault, flip,
+Aptitudes: Agility, General
+
+Skill Use: Full Action unless otherwise noted. Acrobatics covers feats of agile movement, graceful motion, and mastery of balance and form. With this skill, characters can leap nimbly across gaping chasms, maintain their balance on a pitching ship deck, or fall gracefully to the ground without snapping their limbs. In combat, an accomplished acrobat can somersault, flip,
 
 ### sPeCial uses for aCrobatiCs
 
@@ -3195,7 +3329,9 @@ Tech-Use Intelligence Tech Crafting, Investigation Agility
 
 ### athletiCs (strength)
 
-Aptitudes: Strength, General Skill Use: Full Action unless otherwise noted. Acolytes are often dependent upon their physical abilities, particularly when situations become violent. Athletics measures a character’s ability to run long distances without tiring, climb sheer surfaces, and lift heavy loads. It also allows a character to push himself to greater levels of endurance and shrug offthe effects of fatigue when running, swimming, or climbing. A character’s background might dispose him more towards certain types of athletics. A GM can keep this in mind when determining the difficulty of a test. For example, a character from a desert world or could be required to make more difficult Athletics tests to swim across a river than an Acolyte who grew up on an aquatic agri-world would.
+Aptitudes: Strength, General
+
+Skill Use: Full Action unless otherwise noted. Acolytes are often dependent upon their physical abilities, particularly when situations become violent. Athletics measures a character’s ability to run long distances without tiring, climb sheer surfaces, and lift heavy loads. It also allows a character to push himself to greater levels of endurance and shrug offthe effects of fatigue when running, swimming, or climbing. A character’s background might dispose him more towards certain types of athletics. A GM can keep this in mind when determining the difficulty of a test. For example, a character from a desert world or could be required to make more difficult Athletics tests to swim across a river than an Acolyte who grew up on an aquatic agri-world would.
 
 The GM can call on a player to use the Athletics skill when: • He must swim across a body of water or try to stay afloat. • He wishes to push himself beyond his limits and keep going even when exhausted. • He wants to climb a cliffor cross extremely rough ground.
 
@@ -3215,7 +3351,9 @@ Lip reading allows an Acolyte to effectively understand a conversation even thou
 
 ### aWareness (PerCePtion)
 
-Aptitudes: Perception, Fieldcraft Skill Use: Free Action made in reaction to something. Awareness represents the character’s general awareness of his surroundings and the ability to notice inconsistencies that others might dismiss. It encompasses a basic alertness to any changes that might be detected by the senses, including visual cues, sounds, odours, and even air pressure. A highly-trained observer is just as capable of noticing and identifying the presence of a new factor as they are the absence of a common one. Threats to the Mankind can lurk in the shadows of any location, and often the subtlest of cues can reveal far deeper meanings. In general, Awareness is used when trying to spot items or individuals that are either hidden or not easy to notice. Scrutiny (see page 114) is used to interpret hidden emotions, motivations, or other undercurrents. So while spotting someone hidden would be Awareness, determining whether someone is lying or being deceitful would be Scrutiny. When Awareness is used against an opponent (such as to spot an ambush) it is an Opposed test (see page 24). Awareness opposes and is opposed by Stealth. The GM can call on a player to use the Awareness skill when: • He is walking into an ambush or being spied upon by a hidden foe. • He wants to search an area for clues or find a hidden item. • He is trying to eavesdrop on a conversation or there is a chance of overhearing some pertinent information.
+Aptitudes: Perception, Fieldcraft
+
+Skill Use: Free Action made in reaction to something. Awareness represents the character’s general awareness of his surroundings and the ability to notice inconsistencies that others might dismiss. It encompasses a basic alertness to any changes that might be detected by the senses, including visual cues, sounds, odours, and even air pressure. A highly-trained observer is just as capable of noticing and identifying the presence of a new factor as they are the absence of a common one. Threats to the Mankind can lurk in the shadows of any location, and often the subtlest of cues can reveal far deeper meanings. In general, Awareness is used when trying to spot items or individuals that are either hidden or not easy to notice. Scrutiny (see page 114) is used to interpret hidden emotions, motivations, or other undercurrents. So while spotting someone hidden would be Awareness, determining whether someone is lying or being deceitful would be Scrutiny. When Awareness is used against an opponent (such as to spot an ambush) it is an Opposed test (see page 24). Awareness opposes and is opposed by Stealth. The GM can call on a player to use the Awareness skill when: • He is walking into an ambush or being spied upon by a hidden foe. • He wants to search an area for clues or find a hidden item. • He is trying to eavesdrop on a conversation or there is a chance of overhearing some pertinent information.
 
 AWARENESS EXAMPLE MODIFIERS
 
@@ -3223,7 +3361,9 @@ AWARENESS EXAMPLE MODIFIERS
 
 ### Charm (felloWshiP)
 
-Aptitudes: Fellowship, Social Skill Use: 1 minute. Charm is a measure of a character’s knack for impressing people and swaying their reactions. The acting character’s attitude is key in distinguishing between this and other types of Interaction skills. Charm requires the Acolyte to assume a non-hostile attitude and not make any explicit or implicit threats. Instead, the character’s persuasive efforts are dependent upon perceived generosity and good intentions. Such an approach may be completely foreign to some Acolytes, who find persuasion more appealing when matched with force or logic. Others, particularly those who come from luxury or who are masters of manipulation, might use this as their favoured approach to all problems. Often, bonuses or penalties can result from a character’s appearance and style of dress. Refer to Chapter VIII: Narrative Tools for more information on social interaction. When Charm is used against an opponent (such as to change his mood) it is an Opposed test (see page 24). Charm is opposed by Willpower. The GM can call on a player to use the Charm skill when: • He wants to make someone like him for whatever reason. • He wishes to distract someone by drawing his focus away from others. • He is gathering information from locals or strangers.
+Aptitudes: Fellowship, Social
+
+Skill Use: 1 minute. Charm is a measure of a character’s knack for impressing people and swaying their reactions. The acting character’s attitude is key in distinguishing between this and other types of Interaction skills. Charm requires the Acolyte to assume a non-hostile attitude and not make any explicit or implicit threats. Instead, the character’s persuasive efforts are dependent upon perceived generosity and good intentions. Such an approach may be completely foreign to some Acolytes, who find persuasion more appealing when matched with force or logic. Others, particularly those who come from luxury or who are masters of manipulation, might use this as their favoured approach to all problems. Often, bonuses or penalties can result from a character’s appearance and style of dress. Refer to Chapter VIII: Narrative Tools for more information on social interaction. When Charm is used against an opponent (such as to change his mood) it is an Opposed test (see page 24). Charm is opposed by Willpower. The GM can call on a player to use the Charm skill when: • He wants to make someone like him for whatever reason. • He wishes to distract someone by drawing his focus away from others. • He is gathering information from locals or strangers.
 
 CHARM EXAMPLE MODIFIERS
 
@@ -3245,7 +3385,9 @@ An Acolyte can use the Command skill to terrify his followers into fearing him m
 
 ### Command (felloWshiP)
 
-Aptitudes: Fellowship, Leadership Skill Use: Half Action for simple commands, Full Action for more involved direction. Often, a single character is unable to adequately resolve a crisis. At times, even a warband of Acolytes are inadequate to the challenge. Under these circumstances, characters may need to rally a much larger group to assist. Coordinating their allies so that everyone can work together effectively relies upon the Command skill. It represents the ability to effectively motivate and organise others. Characters with a noble background might have some training in this skill. Those with military service are of course practiced with it; even those who have only been given commands are very familiar with the practice and can issue them as well. Other characters might have learned it as a bureaucratic manager or a tribal leader. In contrast, characters accustomed to working independently could have little aptitude for commanding (or being commanded by) others.
+Aptitudes: Fellowship, Leadership
+
+Skill Use: Half Action for simple commands, Full Action for more involved direction. Often, a single character is unable to adequately resolve a crisis. At times, even a warband of Acolytes are inadequate to the challenge. Under these circumstances, characters may need to rally a much larger group to assist. Coordinating their allies so that everyone can work together effectively relies upon the Command skill. It represents the ability to effectively motivate and organise others. Characters with a noble background might have some training in this skill. Those with military service are of course practiced with it; even those who have only been given commands are very familiar with the practice and can issue them as well. Other characters might have learned it as a bureaucratic manager or a tribal leader. In contrast, characters accustomed to working independently could have little aptitude for commanding (or being commanded by) others.
 
 The GM can call on a player to use the Command skill when: • He wishes to send an NPC ally into an extremely dangerous situation or into open combat. • He needs to rally his allied fighting forces or organise them in the face of a surprise attack.
 
@@ -3265,7 +3407,9 @@ A character can use the Commerce skill to determine the worth of an item or comm
 
 ### CommerCe (intelligenCe)
 
-Aptitudes: Intelligence, Knowledge Skill Use: 1 minute, or more for complex deals. The worlds of the Imperium are highly specialised and woven together in a huge, interconnected web to transport goods and services to ensure mutual survival. Few, if any, planets could hope to survive on their own for more than a few months without external support. Forge worlds need food and raw materials from other systems, agri-worlds can seldom produce the machinery required for their harvests, and hive worlds are often so densely occupied that their only local product is the world’s population. The Commerce skill represents the understanding of trade, value, and exchange, which allows these worlds to continue to exist at a planetary level, and also more locally at a habway marketplace. Many within the Imperium’s vast bureaucracy, and even its military, learn this skill. All humans must practise it to a certain degree, as they acquire the basic necessities for life. Ultimately, thieves and merchants are the most adept, as they must know the value of any goods they plan to steal or sell. When Commerce is used against an opponent (such as to gain a bonus on a Requisition test) it is always an Opposed test (see page 24). Commerce opposes, and is opposed by, either Commerce or Willpower. The GM can call on a player to use the Commerce skill when: • He wants to gain a bonus when attempting a Requisition test (see “The Emperor Provides...” on page 143). • He wishes to track down a rare item in a hive market. • He wants to know how much an item is worth.
+Aptitudes: Intelligence, Knowledge
+
+Skill Use: 1 minute, or more for complex deals. The worlds of the Imperium are highly specialised and woven together in a huge, interconnected web to transport goods and services to ensure mutual survival. Few, if any, planets could hope to survive on their own for more than a few months without external support. Forge worlds need food and raw materials from other systems, agri-worlds can seldom produce the machinery required for their harvests, and hive worlds are often so densely occupied that their only local product is the world’s population. The Commerce skill represents the understanding of trade, value, and exchange, which allows these worlds to continue to exist at a planetary level, and also more locally at a habway marketplace. Many within the Imperium’s vast bureaucracy, and even its military, learn this skill. All humans must practise it to a certain degree, as they acquire the basic necessities for life. Ultimately, thieves and merchants are the most adept, as they must know the value of any goods they plan to steal or sell. When Commerce is used against an opponent (such as to gain a bonus on a Requisition test) it is always an Opposed test (see page 24). Commerce opposes, and is opposed by, either Commerce or Willpower. The GM can call on a player to use the Commerce skill when: • He wants to gain a bonus when attempting a Requisition test (see “The Emperor Provides...” on page 143). • He wishes to track down a rare item in a hive market. • He wants to know how much an item is worth.
 
 COMMERCE EXAMPLE MODIFIERS
 
@@ -3273,7 +3417,9 @@ COMMERCE EXAMPLE MODIFIERS
 
 ### Common lore (intelligenCe)
 
-Aptitudes: Intelligence, General Skill Use: Free Action. All Common Lore skills represent the common knowledge an individual might know about the general information, procedures, divisions, traditions, famed individuals, and superstitions of a particular world, group, organisation, or race. Such information is deeper than mere knowledge of the subject’s existence, and more reflects a degree of familiarity that indicates a measure of dedicated interest in the area. This skill differs from Scholastic Lore, which represents scholarly learning one might gain through study and research, and Forbidden Lore, which involves hidden or proscribed knowledge. Common Lore deals with basic information gained from prolonged exposure to a culture or area. Unlike some other skills, Common Lore has multiple Specialisations (see page 95 for more information on how Specialisations work). The Specialisations for this skill are as follows: Adepta Sororitas: Knowledge of the women of the Adepta Sororitas and their spiritual culture, as well as their highly specialised equipment. Adeptus Arbites: Knowledge of its various arms and sub-sects, including details of rank structure, common procedures, and the basic tenets of Imperial Justice. Adeptus Astartes: Information concerning the physiologically and psychologically modified Space Marines, the Imperium’s most potent defenders. Few outside their ranks gain such knowledge, which can include the culture of a Chapter and its history, wargear, unusual physiology, and battle cants. Adeptus Astra Telepathica: Knowledge of how psykers are gathered and sanctioned, including how Astropaths are used throughout the Imperium, and the basics of astro-telepathy. Adeptus Mechanicus: A general understanding of the symbols and practices that the Cult of the Machine God commonly uses. Administratum: Broad knowledge of the labyrinthine workings, rules, traditions, and dictates of the Adeptus Administratum. Askellon Sector: Information concerning the basic layout and history of the sector, including Juno and the Grand Worlds, plus many of the Tributary Worlds. Chartist Captains: Knowledge of the merchant vessels across Askellon, which complete centuries-long circuits through series of neighbouring worlds as the primary means of Imperial commerce. Collegia Titanicus: Familiarity with those who control the Battle Titans of the Adeptus Mechanicus, some of the most potent planet-bound weapons known to the Imperium. Ecclesiarchy: Understanding of the structure of the Adeptus Ministorum and its role in the worship of the Emperor. Imperial Creed: Knowledge of the rites, practices, and personages of the Imperial Cult, the most common observances and festivals in honour of the Emperor. Imperial Guard: Basic information about the ranking system, logistics, structure, and basic tactical and strategic practices of the Imperial Guard, as well as particularly famed regiments. Imperial Navy: Basic information about the ranks, customs, uniforms, and particular traditions of the Imperial Navy, as well as famous admirals and ships. Imperium: Knowledge of the segmenta, sectors, and best-known worlds of the Imperium.
+Aptitudes: Intelligence, General
+
+Skill Use: Free Action. All Common Lore skills represent the common knowledge an individual might know about the general information, procedures, divisions, traditions, famed individuals, and superstitions of a particular world, group, organisation, or race. Such information is deeper than mere knowledge of the subject’s existence, and more reflects a degree of familiarity that indicates a measure of dedicated interest in the area. This skill differs from Scholastic Lore, which represents scholarly learning one might gain through study and research, and Forbidden Lore, which involves hidden or proscribed knowledge. Common Lore deals with basic information gained from prolonged exposure to a culture or area. Unlike some other skills, Common Lore has multiple Specialisations (see page 95 for more information on how Specialisations work). The Specialisations for this skill are as follows: Adepta Sororitas: Knowledge of the women of the Adepta Sororitas and their spiritual culture, as well as their highly specialised equipment. Adeptus Arbites: Knowledge of its various arms and sub-sects, including details of rank structure, common procedures, and the basic tenets of Imperial Justice. Adeptus Astartes: Information concerning the physiologically and psychologically modified Space Marines, the Imperium’s most potent defenders. Few outside their ranks gain such knowledge, which can include the culture of a Chapter and its history, wargear, unusual physiology, and battle cants. Adeptus Astra Telepathica: Knowledge of how psykers are gathered and sanctioned, including how Astropaths are used throughout the Imperium, and the basics of astro-telepathy. Adeptus Mechanicus: A general understanding of the symbols and practices that the Cult of the Machine God commonly uses. Administratum: Broad knowledge of the labyrinthine workings, rules, traditions, and dictates of the Adeptus Administratum. Askellon Sector: Information concerning the basic layout and history of the sector, including Juno and the Grand Worlds, plus many of the Tributary Worlds. Chartist Captains: Knowledge of the merchant vessels across Askellon, which complete centuries-long circuits through series of neighbouring worlds as the primary means of Imperial commerce. Collegia Titanicus: Familiarity with those who control the Battle Titans of the Adeptus Mechanicus, some of the most potent planet-bound weapons known to the Imperium. Ecclesiarchy: Understanding of the structure of the Adeptus Ministorum and its role in the worship of the Emperor. Imperial Creed: Knowledge of the rites, practices, and personages of the Imperial Cult, the most common observances and festivals in honour of the Emperor. Imperial Guard: Basic information about the ranking system, logistics, structure, and basic tactical and strategic practices of the Imperial Guard, as well as particularly famed regiments. Imperial Navy: Basic information about the ranks, customs, uniforms, and particular traditions of the Imperial Navy, as well as famous admirals and ships. Imperium: Knowledge of the segmenta, sectors, and best-known worlds of the Imperium.
 
 <!-- page 104 -->
 
@@ -3285,7 +3431,9 @@ COMMON LORE EXAMPLE MODIFIERS
 
 ### deCeive (felloWshiP)
 
-Aptitudes: Fellowship, Social Skill Use: 1 minute, or more for complex deceptions. Acolytes often need to mislead those around them, as the Inquisition’s cause involves secrets that could shatter the minds of unprepared innocents. Perpetrators are seldom cooperative, unless they believe that there might be some reward for their service. No matter the motive or the target, all of these untruths are spoken in the service of the Emperor.
+Aptitudes: Fellowship, Social
+
+Skill Use: 1 minute, or more for complex deceptions. Acolytes often need to mislead those around them, as the Inquisition’s cause involves secrets that could shatter the minds of unprepared innocents. Perpetrators are seldom cooperative, unless they believe that there might be some reward for their service. No matter the motive or the target, all of these untruths are spoken in the service of the Emperor.
 
 ### sPeCial use for deCeive
 
@@ -3305,7 +3453,9 @@ DECEIVE EXAMPLE MODIFIERS
 
 ### dodge (agility)
 
-Aptitudes: Agility, Defence Skill Use: Reaction. Dodge is the ability to avoid blows in melee, elude incoming fire, or leap out of the way of falling debris. It combines nimbleness of movement with trained reflexes and an awareness of all kinds of danger. A character can use his Dodge skill to evade either melee attacks or ranged attacks. Dodging an attack is made as a Reaction to a foe’s successful attack. A success indicates that the attack has been avoided and it does not hit the character. In the case of attacks which cause multiple hits (such as automatic fire) each degree of success a character achieves on his Dodge test cancels one hit from the attack. Any excess hits not cancelled by Dodging are then applied to the character as normal.
+Aptitudes: Agility, Defence
+
+Skill Use: Reaction. Dodge is the ability to avoid blows in melee, elude incoming fire, or leap out of the way of falling debris. It combines nimbleness of movement with trained reflexes and an awareness of all kinds of danger. A character can use his Dodge skill to evade either melee attacks or ranged attacks. Dodging an attack is made as a Reaction to a foe’s successful attack. A success indicates that the attack has been avoided and it does not hit the character. In the case of attacks which cause multiple hits (such as automatic fire) each degree of success a character achieves on his Dodge test cancels one hit from the attack. Any excess hits not cancelled by Dodging are then applied to the character as normal.
 
 The GM can call on a player to use the Dodge skill when: • He is attacked in melee. • He is attacked with a ranged weapon. • He needs to avoid hazards such as falling wreckage or leap from a collapsing bridge.
 
@@ -3315,7 +3465,9 @@ DODGE EXAMPLE MODIFIERS
 
 ### forbidden lore (intelligenCe)
 
-Aptitudes: Intelligence, Knowledge Skill Use: Free Action. All Forbidden Lore skills represent information proscribed or hidden from the average Imperial citizen. In many cases, it is a heinous crime to even possess such data and can quickly draw Inquisitorial attention (even if the possessor himself is working for an Inquisitor). Forbidden Lore has several different Specialisations (see page 95) as listed below. These include all Common Lore (page 102) and Scholastic Lore (page 113) Specialisations, as each area also has blasphemous and dangerous knowledge beyond what is generally known, or secrets the group obsessively keeps to itself: Archaeotech: Knowledge of the great, lost tech devices of times past, and clues to their mysterious functions and purposes. Chaos Space Marines: Information concerning those Adeptus Astartes who turned traitor, as well as the paths they embrace and the equipment they use. Criminal Cartels and Smugglers: Information regarding organised groups that flout the Emperor’s Law in Askellon, such as those engaging in the Faceless Trade of proscribed artefacts.
+Aptitudes: Intelligence, Knowledge
+
+Skill Use: Free Action. All Forbidden Lore skills represent information proscribed or hidden from the average Imperial citizen. In many cases, it is a heinous crime to even possess such data and can quickly draw Inquisitorial attention (even if the possessor himself is working for an Inquisitor). Forbidden Lore has several different Specialisations (see page 95) as listed below. These include all Common Lore (page 102) and Scholastic Lore (page 113) Specialisations, as each area also has blasphemous and dangerous knowledge beyond what is generally known, or secrets the group obsessively keeps to itself: Archaeotech: Knowledge of the great, lost tech devices of times past, and clues to their mysterious functions and purposes. Chaos Space Marines: Information concerning those Adeptus Astartes who turned traitor, as well as the paths they embrace and the equipment they use. Criminal Cartels and Smugglers: Information regarding organised groups that flout the Emperor’s Law in Askellon, such as those engaging in the Faceless Trade of proscribed artefacts.
 
 ### sPeCial use for dodge
 
@@ -3337,7 +3489,9 @@ FORBIDDEN LORE EXAMPLE MODIFIERS
 
 ### inquiry (felloWshiP)
 
-Aptitudes: Fellowship, Social Skill Use: One hour or more, depending on the nature of the inquiries, the size of the group targeted, and information sought. Inquiry is used to gain information by asking questions, stimulating conversation, or simply eavesdropping—all essential for unravelling heresies and identifying those who would act against Mankind. Unlike Charm or Intimidate, which focus on changing a character’s disposition or influencing specific individuals, Inquiry can focus on gaining information from both individuals and large groups, and may involve a great deal of time and effort. One or two degrees of success reveals basic information about an area, population group, or specific individuals, while additional degrees of success on a successful test allows the GM to impart more valuable or secretive information to his players. The GM can call on a player to make an Inquiry test when: • He is trying to track down a local crime lord in a hive. • He attempts to learn the attitudes of the local populace towards their leaders. • He seeks a specific type of location such as a shop or tavern.
+Aptitudes: Fellowship, Social
+
+Skill Use: One hour or more, depending on the nature of the inquiries, the size of the group targeted, and information sought. Inquiry is used to gain information by asking questions, stimulating conversation, or simply eavesdropping—all essential for unravelling heresies and identifying those who would act against Mankind. Unlike Charm or Intimidate, which focus on changing a character’s disposition or influencing specific individuals, Inquiry can focus on gaining information from both individuals and large groups, and may involve a great deal of time and effort. One or two degrees of success reveals basic information about an area, population group, or specific individuals, while additional degrees of success on a successful test allows the GM to impart more valuable or secretive information to his players. The GM can call on a player to make an Inquiry test when: • He is trying to track down a local crime lord in a hive. • He attempts to learn the attitudes of the local populace towards their leaders. • He seeks a specific type of location such as a shop or tavern.
 
 INQUIRY EXAMPLE MODIFIERS
 
@@ -3345,7 +3499,9 @@ INQUIRY EXAMPLE MODIFIERS
 
 ### interrogation (WillPoWer)
 
-Aptitudes: Willpower, Social Skill Use: One hour or more, depending on the invasiveness of the interrogation and the subject. Interrogation allows a character to extract information from an unwilling subject. The application differs from brutal torture, which involves more physical damage. Rather, it represents skilled application of psychology, various devices, serums, and other, usually less physically-damaging, techniques. The GM may modify the difficulty of the test according to the availability of tools, facilities and other conditions. This is always an Opposed test, pitting the character’s Interrogation skill against an opponent’s Willpower. If the character wins the Opposed test, he gets one answer for each degree of success. If his opponent wins the Opposed test, the interrogator gets nothing of worth. A roll with two or more degrees of failure inflicts 1d10 plus the interrogator’s Willpower bonus in damage to the subject, and prevents any further interrogation for 1d5 days. If the interrogator suffers four or more degrees of failure, he deals the same damage and the subject gains a +30 bonus to Willpower tests made to resist Interrogation at the hands of the character or his allies. Each Interrogation test inflicts one level of Fatigue on the target, regardless of success. The GM can have a player make an Interrogation test when: • He attempts to force an Imperial Adept to reveal hidden information about his superiors. • He is attempting to learn about battle plans from an Imperial Guard commander. • He seeks to have a cultist reveal a hidden meeting place.
+Aptitudes: Willpower, Social
+
+Skill Use: One hour or more, depending on the invasiveness of the interrogation and the subject. Interrogation allows a character to extract information from an unwilling subject. The application differs from brutal torture, which involves more physical damage. Rather, it represents skilled application of psychology, various devices, serums, and other, usually less physically-damaging, techniques. The GM may modify the difficulty of the test according to the availability of tools, facilities and other conditions. This is always an Opposed test, pitting the character’s Interrogation skill against an opponent’s Willpower. If the character wins the Opposed test, he gets one answer for each degree of success. If his opponent wins the Opposed test, the interrogator gets nothing of worth. A roll with two or more degrees of failure inflicts 1d10 plus the interrogator’s Willpower bonus in damage to the subject, and prevents any further interrogation for 1d5 days. If the interrogator suffers four or more degrees of failure, he deals the same damage and the subject gains a +30 bonus to Willpower tests made to resist Interrogation at the hands of the character or his allies. Each Interrogation test inflicts one level of Fatigue on the target, regardless of success. The GM can have a player make an Interrogation test when: • He attempts to force an Imperial Adept to reveal hidden information about his superiors. • He is attempting to learn about battle plans from an Imperial Guard commander. • He seeks to have a cultist reveal a hidden meeting place.
 
 INTERROGATION EXAMPLE MODIFIERS
 
@@ -3355,11 +3511,15 @@ INTERROGATION EXAMPLE MODIFIERS
 
 ### linguistiCs (intelligenCe)
 
-Aptitudes: Intelligence, General Skill Use: Free Action. Linguistics represents the ability to speak, read, and write specific languages, codes, and ciphers. Talents determine the languages a specific character knows, such as the Low Gothic of the masses, a feral world’s regional dialect, or even a xenos tongue. When attempting to use a language the character knows, a Linguistics test is only required for a particularly difficult task, such as translating an ancient version of the language or attempting to understand a garbled vox-intercept. Unknown languages, however, always require a Linguistics test to understand on even a basic level. A character might need to speak with a human from a rediscovered world that was forgotten for millennia, or a researcher may need to comprehend a xenos prophecy that predates the Great Crusade. Communicating with those whose language is foreign depends upon a character’s knowledge and aptitude in the Linguistics skill. Two key factors play into determining the difficulty for a Linguistics test. The first is the complexity of the message; simple greetings or warnings are far easier to interpret than more complex philosophical or religious concepts. Such communications might not necessitate a test, even if the message is delivered in an entirely foreign tongue. The second difficulty factor is a measure of how foreign the language is to any the character knows. If the communication arrives in a pidgin or archaic dialect of the character’s native tongue, then translation could be challenging, but feasible. Conversely, if the message is in a language that a xenos race developed in an entirely different part of the galaxy, deciphering it without additional context might be impossible. Any character who has this a skill knows how to read and write in his primary language. For most of the Imperium, this is Low Gothic. Note that all Acolytes are capable of basic communication in Low Gothic that would not require a skill test, such as normal conversation or reading standard Munitorum manuals. Linguistics is a Specialist skill (see page 95) and requires a player to choose a speciality when first taken. The Linguistics skill may be taken more than once, each time with a new speciality. The GM can call on a player to use the Linguistics skill when: • He must decipher an archaic version of his language. • He wishes to compose a moving piece of prose. • He is trying to convey a message using subtle subtext or a INTIMIDATE EXAMPLE MODIFIERS limited vocabulary.
+Aptitudes: Intelligence, General
+
+Skill Use: Free Action. Linguistics represents the ability to speak, read, and write specific languages, codes, and ciphers. Talents determine the languages a specific character knows, such as the Low Gothic of the masses, a feral world’s regional dialect, or even a xenos tongue. When attempting to use a language the character knows, a Linguistics test is only required for a particularly difficult task, such as translating an ancient version of the language or attempting to understand a garbled vox-intercept. Unknown languages, however, always require a Linguistics test to understand on even a basic level. A character might need to speak with a human from a rediscovered world that was forgotten for millennia, or a researcher may need to comprehend a xenos prophecy that predates the Great Crusade. Communicating with those whose language is foreign depends upon a character’s knowledge and aptitude in the Linguistics skill. Two key factors play into determining the difficulty for a Linguistics test. The first is the complexity of the message; simple greetings or warnings are far easier to interpret than more complex philosophical or religious concepts. Such communications might not necessitate a test, even if the message is delivered in an entirely foreign tongue. The second difficulty factor is a measure of how foreign the language is to any the character knows. If the communication arrives in a pidgin or archaic dialect of the character’s native tongue, then translation could be challenging, but feasible. Conversely, if the message is in a language that a xenos race developed in an entirely different part of the galaxy, deciphering it without additional context might be impossible. Any character who has this a skill knows how to read and write in his primary language. For most of the Imperium, this is Low Gothic. Note that all Acolytes are capable of basic communication in Low Gothic that would not require a skill test, such as normal conversation or reading standard Munitorum manuals. Linguistics is a Specialist skill (see page 95) and requires a player to choose a speciality when first taken. The Linguistics skill may be taken more than once, each time with a new speciality. The GM can call on a player to use the Linguistics skill when: • He must decipher an archaic version of his language. • He wishes to compose a moving piece of prose. • He is trying to convey a message using subtle subtext or a INTIMIDATE EXAMPLE MODIFIERS limited vocabulary.
 
 ### intimidate (strength)
 
-Aptitudes: Strength, Social Skill Use: Full Action. The Imperium of Man is constantly at war. Seditious fools across its reach and xenos races from outside its boundaries all work to bring about the downfall of humanity. It is not enough to stop those who have already taken action; it is also vital to prevent others from following these fools or dabbling in matters far beyond their understanding. Fear often serves as the preferred tool for preventing insurrection and heresy. The Intimidate skill is a measure of a character’s knack for instilling fear. He may use this ability to make someone perform an action against his will, or extract information from an unwilling subject. It is distinguished from the Command skill largely by the authority that the acting character presents. Refer to page 277 for more information on social interaction. When Intimidate is used against an opponent (such as to frighten him into doing the character’s bidding), it is an Opposed test (see page 24). Intimidate is opposed by Willpower. The GM can call on a player to use the Intimidate skill when: • He wants someone to get out of his way. • He wants to coerce someone into acting a certain way. • He is trying to make an opponent back down from a fight.
+Aptitudes: Strength, Social
+
+Skill Use: Full Action. The Imperium of Man is constantly at war. Seditious fools across its reach and xenos races from outside its boundaries all work to bring about the downfall of humanity. It is not enough to stop those who have already taken action; it is also vital to prevent others from following these fools or dabbling in matters far beyond their understanding. Fear often serves as the preferred tool for preventing insurrection and heresy. The Intimidate skill is a measure of a character’s knack for instilling fear. He may use this ability to make someone perform an action against his will, or extract information from an unwilling subject. It is distinguished from the Command skill largely by the authority that the acting character presents. Refer to page 277 for more information on social interaction. When Intimidate is used against an opponent (such as to frighten him into doing the character’s bidding), it is an Opposed test (see page 24). Intimidate is opposed by Willpower. The GM can call on a player to use the Intimidate skill when: • He wants someone to get out of his way. • He wants to coerce someone into acting a certain way. • He is trying to make an opponent back down from a fight.
 
 +30: Opponent is obviously inferior to the character, perhaps a lowly dreg or unfortunate slave. +20: Opponent is at a disadvantage to the character, such as being outnumbered or wounded. +10: Opponent is weaker than the character (either in physical stature or social status). +0: Opponent is the physical or social equal of the character. –10: Opponent is stronger than the character (either in physical stature or social status). –20: Opponent has an obvious advantage over the character, such as better weapons or more allies. –30: Opponent is considerably more powerful than the character, such as a planetary ruler or warlord.
 
@@ -3373,7 +3533,9 @@ There are many different languages in the galaxy, and Linguistics does not autom
 
 ### logiC (intelligenCe)
 
-Aptitudes: Intelligence, Knowledge Skill Use: 1 minute, or longer for particularly complex problems. The Logic skill represents the ability to think rationally, solve puzzles, and dissect information clearly and quickly. It can be applied to analyse complex statistics, architectural anomalies, or even achieve some degree of understanding with regards to complex technologies. This skill encompasses the character’s basic functional understanding of mathematics, physics, and engineering. Note that this does not include an understanding of complex theories or the terminology involved with them—that would fall more commonly under Scholastic Lore.
+Aptitudes: Intelligence, Knowledge
+
+Skill Use: 1 minute, or longer for particularly complex problems. The Logic skill represents the ability to think rationally, solve puzzles, and dissect information clearly and quickly. It can be applied to analyse complex statistics, architectural anomalies, or even achieve some degree of understanding with regards to complex technologies. This skill encompasses the character’s basic functional understanding of mathematics, physics, and engineering. Note that this does not include an understanding of complex theories or the terminology involved with them—that would fall more commonly under Scholastic Lore.
 
 ### st languages of the 41 millennium
 
@@ -3403,7 +3565,9 @@ LOGIC EXAMPLE MODIFIERS
 
 ### mediCae (intelligenCe)
 
-Aptitudes: Intelligence, Fieldcraft Skill Use: Full Action. Medicae represents the ability to set broken bones, heal wounds, or even perform complicated surgeries such as attaching cybernetics. The techniques involved in treatment may vary substantially based upon the character’s background. A character that learned basic survival skills on a death world might know substantially different treatment methods than one who dwelt within a forge world. Varied backgrounds often lead to changes in the expected outcomes for medical conditions and treatments. A terrible disease that is considered untreatable on a hive world might have a routinely available herbal remedy on a feral world, for example. All characters who face frequent physical trauma achieve some degree of competence in Medicae. This may simply be enough to bind their own wounds in order to avoid an easily-followed trail of blood. Those who specialise in this field may be viewed as saviours by their patients. Alternatively, some may see the healers as blasphemers who have dabbled in treatments that might only be the province of the Emperor or the Omnissiah. The Medicae skill often relies on certain tools (see Chapter V: Armoury) for more complex procedures; even a simple medi-kit can make a significant difference to the effects of this skill. The GM can call on a player to use the Medicae skill when: • He wants to apply first aid to a wounded ally. • He wishes to diagnose an affliction and work out a suitable treatment to treat a fellow member of his warband. • He is trying to perform a surgical procedure such as the careful removal of a limb or organ, or replace the same with cybernetic devices.
+Aptitudes: Intelligence, Fieldcraft
+
+Skill Use: Full Action. Medicae represents the ability to set broken bones, heal wounds, or even perform complicated surgeries such as attaching cybernetics. The techniques involved in treatment may vary substantially based upon the character’s background. A character that learned basic survival skills on a death world might know substantially different treatment methods than one who dwelt within a forge world. Varied backgrounds often lead to changes in the expected outcomes for medical conditions and treatments. A terrible disease that is considered untreatable on a hive world might have a routinely available herbal remedy on a feral world, for example. All characters who face frequent physical trauma achieve some degree of competence in Medicae. This may simply be enough to bind their own wounds in order to avoid an easily-followed trail of blood. Those who specialise in this field may be viewed as saviours by their patients. Alternatively, some may see the healers as blasphemers who have dabbled in treatments that might only be the province of the Emperor or the Omnissiah. The Medicae skill often relies on certain tools (see Chapter V: Armoury) for more complex procedures; even a simple medi-kit can make a significant difference to the effects of this skill. The GM can call on a player to use the Medicae skill when: • He wants to apply first aid to a wounded ally. • He wishes to diagnose an affliction and work out a suitable treatment to treat a fellow member of his warband. • He is trying to perform a surgical procedure such as the careful removal of a limb or organ, or replace the same with cybernetic devices.
 
 MEDICAE EXAMPLE MODIFIERS
 
@@ -3435,7 +3599,9 @@ The Medicae skill can be used to cover a character’s understanding of drugs, p
 
 ### navigate (intelligenCe)
 
-Aptitudes: Intelligence, Fieldcraft Skill Use: 1 minute for simple location; 1d5 hours for plotting courses or routes. Acolytes charged with investigating threats against humanity must often travel to foreign locations in order to perform their holy duties. Heresy can lurk anywhere, hidden within a planet’s depths or even in the dank corridors of a voidcraft. At times, characters might even need to travel among inhuman passages designed by xenos sensibilities. Navigate represents the ability to plot and follow a course from one point to another, either on the surface of a planet or across the stars. In order to use this skill, the character must have access to a map of the relevant region. Alternatively, Navigate can also be used to generate a map or to provide directions to someone unfamiliar with a route. In these cases, the character often starts with only a rough map or a blank parchment and must first construct the guide. The usability of the product created is directly proportionate to the success on the test made to create it. All characters have some basic aptitude with maps, though the subject matter and complexity is relative to their background. A feudal world character might recognise and understand the basics of topographic maps that are completely foreign to a character that came to maturity on a void station. Similarly, a character that is familiar only with travel inside an Imperial hive may be confounded when travelling without man-made landmarks, such as across a barren desert or a trackless sea.
+Aptitudes: Intelligence, Fieldcraft
+
+Skill Use: 1 minute for simple location; 1d5 hours for plotting courses or routes. Acolytes charged with investigating threats against humanity must often travel to foreign locations in order to perform their holy duties. Heresy can lurk anywhere, hidden within a planet’s depths or even in the dank corridors of a voidcraft. At times, characters might even need to travel among inhuman passages designed by xenos sensibilities. Navigate represents the ability to plot and follow a course from one point to another, either on the surface of a planet or across the stars. In order to use this skill, the character must have access to a map of the relevant region. Alternatively, Navigate can also be used to generate a map or to provide directions to someone unfamiliar with a route. In these cases, the character often starts with only a rough map or a blank parchment and must first construct the guide. The usability of the product created is directly proportionate to the success on the test made to create it. All characters have some basic aptitude with maps, though the subject matter and complexity is relative to their background. A feudal world character might recognise and understand the basics of topographic maps that are completely foreign to a character that came to maturity on a void station. Similarly, a character that is familiar only with travel inside an Imperial hive may be confounded when travelling without man-made landmarks, such as across a barren desert or a trackless sea.
 
 #### surfaCe
 
@@ -3465,7 +3631,9 @@ NAVIGATE (WARP) EXAMPLE MODIFIERS
 
 ### oPerate (agility)
 
-Aptitudes: Agility, Fieldcraft Skill Use: Half Action. The Operate skill represents a character’s aptitude to control and direct all manner of vehicles and heavy equipment. Through the remarkable consistency of Standard Template Construction, the control systems used to operate dramatically different vehicles are extremely similar. In many instances, this may be due to an interaction between the vehicle’s machine spirit and the controlled systems used to direct the craft. In other cases, this is due to a simplification or approximation of controls, intended to reduce the effort required to learn to operate the vehicle.
+Aptitudes: Agility, Fieldcraft
+
+Skill Use: Half Action. The Operate skill represents a character’s aptitude to control and direct all manner of vehicles and heavy equipment. Through the remarkable consistency of Standard Template Construction, the control systems used to operate dramatically different vehicles are extremely similar. In many instances, this may be due to an interaction between the vehicle’s machine spirit and the controlled systems used to direct the craft. In other cases, this is due to a simplification or approximation of controls, intended to reduce the effort required to learn to operate the vehicle.
 
 <!-- page 112 -->
 
@@ -3511,7 +3679,9 @@ Voidships are large (often hundreds of metres or even several kilometres in leng
 
 ### Parry (WeaPon skill)
 
-Aptitudes: Weapon skill, Defence Skill Use: Reaction. When engaged in combat, avoiding an opponent’s assault is often every bit as crucial as striking the critical blow. Parry is the ability to block attacks in close combat, deflecting them using one’s hands or weapons. An Acolyte targeted by melee attacks can turn aside these attacks using the Parry skill. This is a Reaction (and as such can usually only be attempted once each turn) and can only be used against close combat attacks from foes engaged with the character in melee. A success indicates that the attack has been parried and does not hit the character. In the case of attacks which cause multiple hits (such as those from a foe with the Lightning Attack talent) each degree of success a character achieves on his Parry test discounts one hit from the attack. Any excess hits not discounted by Parrying are then applied to the character as normal.
+Aptitudes: Weapon skill, Defence
+
+Skill Use: Reaction. When engaged in combat, avoiding an opponent’s assault is often every bit as crucial as striking the critical blow. Parry is the ability to block attacks in close combat, deflecting them using one’s hands or weapons. An Acolyte targeted by melee attacks can turn aside these attacks using the Parry skill. This is a Reaction (and as such can usually only be attempted once each turn) and can only be used against close combat attacks from foes engaged with the character in melee. A success indicates that the attack has been parried and does not hit the character. In the case of attacks which cause multiple hits (such as those from a foe with the Lightning Attack talent) each degree of success a character achieves on his Parry test discounts one hit from the attack. Any excess hits not discounted by Parrying are then applied to the character as normal.
 
 The GM can call on a player to use the Parry skill when: • He is attacked in melee and wishes to deflect the blow.
 
@@ -3521,7 +3691,9 @@ PARRY EXAMPLE MODIFIERS
 
 ### PsynisCienCe (PerCePtion)
 
-Aptitudes: Perception, Psyker Skill Use: Half Action. Those with the Psyniscience skill sense the currents and eddies of the Warp and Immaterium. Characters can use the skill to detect the presence or absence of Daemons and the use of psychic powers. Psyniscience also allows detection of psychic phenomena, disturbances, voids, or other areas where the flow of the Immaterium has been unsettled or disrupted. The difficulty for a Psyniscience test is based upon the potency of any nearby Warp activity. In general, the more powerful the activity, the easier it may be to sense. At the same time, by attempting to identify such a presence, a character must temporarily open his mind to its influence. Particularly potent threats may be able to seize this opportunity, and react aggressively to the probe. While subtler activity is far less dangerous to the acting character, it is also far more difficult to sense. To purchase this skill, the character must have a special ability stating he has access to it (such as the Psyker trait), reflecting his attunement to the Warp. Unless otherwise noted, he can use the Psyniscience skill to detect entities, locales, and events up to a number of kilometres away equal to his Perception bonus. The GM can, though, alter this range depending on the situation. A character who is not a psyker can also use this skill, representing his ability to recognise the subtle phenomena, such as strange patterns of dust motes or odd sensory distortions, which often accompany psychic disturbances. The general results of Psyniscience tests are summarized on Table 3–4: Psyniscience Results. The GM can call on a player to use the Psyniscience skill when: • He is hunting for the location of a Daemon. • He wishes to determine whether a psyker has used his powers recently in the area. • He is trying to find a weak point between realspace and the Immaterium.
+Aptitudes: Perception, Psyker
+
+Skill Use: Half Action. Those with the Psyniscience skill sense the currents and eddies of the Warp and Immaterium. Characters can use the skill to detect the presence or absence of Daemons and the use of psychic powers. Psyniscience also allows detection of psychic phenomena, disturbances, voids, or other areas where the flow of the Immaterium has been unsettled or disrupted. The difficulty for a Psyniscience test is based upon the potency of any nearby Warp activity. In general, the more powerful the activity, the easier it may be to sense. At the same time, by attempting to identify such a presence, a character must temporarily open his mind to its influence. Particularly potent threats may be able to seize this opportunity, and react aggressively to the probe. While subtler activity is far less dangerous to the acting character, it is also far more difficult to sense. To purchase this skill, the character must have a special ability stating he has access to it (such as the Psyker trait), reflecting his attunement to the Warp. Unless otherwise noted, he can use the Psyniscience skill to detect entities, locales, and events up to a number of kilometres away equal to his Perception bonus. The GM can, though, alter this range depending on the situation. A character who is not a psyker can also use this skill, representing his ability to recognise the subtle phenomena, such as strange patterns of dust motes or odd sensory distortions, which often accompany psychic disturbances. The general results of Psyniscience tests are summarized on Table 3–4: Psyniscience Results. The GM can call on a player to use the Psyniscience skill when: • He is hunting for the location of a Daemon. • He wishes to determine whether a psyker has used his powers recently in the area. • He is trying to find a weak point between realspace and the Immaterium.
 
 PSYNISCIENCE EXAMPLE MODIFIERS
 
@@ -3545,7 +3717,9 @@ Exact position of the unnatural creatures Four+ or psykers present.
 
 ### sCholastiC lore (intelligenCe)
 
-Aptitudes: Intelligence, Knowledge Skill Use: Free Action. All Scholastic Lore skills represent information that an Acolyte would need to learn in a formal setting or institution of learning, whether from a knowledgeable mentor, an organisation, or even the careful study of rare tomes. Unlike Common Lore, this information is not readily available to the average inhabitant of a planet, but differs from Forbidden Lore in that it is not proscribed from study. Scholastic Lore has several Specialisations (see page 95). These include all those for Common Lore, as even commonly known information can be studied to greater depths. Scholastic Lore Specialisations are as follows: Astromancy: A knowledge of stars, singularities, and the worlds around them, as well as theoretical understanding of how to use magnascopes, astrolithic charts, and the like. Beasts: An understanding of the genus and families of animals and familiarity with the characteristics and appearances of the many semi-sentient creatures to be found across the sector.
+Aptitudes: Intelligence, Knowledge
+
+Skill Use: Free Action. All Scholastic Lore skills represent information that an Acolyte would need to learn in a formal setting or institution of learning, whether from a knowledgeable mentor, an organisation, or even the careful study of rare tomes. Unlike Common Lore, this information is not readily available to the average inhabitant of a planet, but differs from Forbidden Lore in that it is not proscribed from study. Scholastic Lore has several Specialisations (see page 95). These include all those for Common Lore, as even commonly known information can be studied to greater depths. Scholastic Lore Specialisations are as follows: Astromancy: A knowledge of stars, singularities, and the worlds around them, as well as theoretical understanding of how to use magnascopes, astrolithic charts, and the like. Beasts: An understanding of the genus and families of animals and familiarity with the characteristics and appearances of the many semi-sentient creatures to be found across the sector.
 
 Bureaucracy: A familiarity with the rules and regulations involved with Askellian governments, particularly the Adeptus Administratum, and their many and varied departments, bureaus, and polices. Chymistry: A knowledge of chemicals, their alchemical applications in a number of uses, and their prevalence or scarcity throughout the Imperium. Cryptology: An understanding of codes, ciphers, cryptographs, secret languages, and numerical keys. This may be used to either create or decipher encryptions. Heraldry: A grasp of the principles and devices of heraldry, as well as a knowledge of the most common seals and heraldic devices used by the Askellon’s noble houses and families. Imperial Warrants: Information concerning the establishment, legal scope, and use of the warrants granted to Rogue Traders, as well as the best-known and dynastic warrants of the Imperium. Judgement: Knowledge of the proper sentences for the multitude of crimes and heresies punishable by Imperial law. Legend: Going beyond archaic knowledge, this encompasses momentous portions of mythic history, such as the Dark Age of Technology, the Age of Strife, the Great Crusade, and the Horus Heresy, retold in the form of epic, apocryphal fables. Numerology: An understanding of the mysterious link between numbers and the physical universe, from low kharmic theory to the infamous Kappellax Correlation. Occult: An understanding of obscure and hermetic (though not clearly heretical) rituals, theories, and superstitions, as well as the better-known mystical uses of occult items. Philosophy: Knowledge concerning the theories of thought, belief, existence, and other intangibles. As it also includes logic and debate, it may be used for crafting arguments or creating philosophical tracts. Tactica Imperialis: The codified military doctrines of the Imperial Guard and Imperial Navy, as well as other systems of troop deployment and battle techniques used by the Imperium. This knowledge may be used to devise a battle plan or deduce the likely flow of war fought by Imperial forces. The Game Master can call on a player to use a Scholastic Lore skill when: • He wishes to recount legends from humanity’s past. • He wishes to understand an obscure ruling made by a Judge of the Adeptus Arbites. • He seeks to identify a rare beast.
 
@@ -3557,7 +3731,9 @@ SCHOLASTIC LORE EXAMPLE MODIFIERS
 
 ### sCrutiny (PerCePtion)
 
-Aptitudes: Perception, General Skill Use: Half Action. The Scrutiny skill helps assess the people or objects an Acolyte encounters. A character can use this skill to determine an individual’s truthfulness, his motives, and appraise his personality and temperament. It can also be used to analyse an object or display in detail, determining information that may be hidden or simply not readily apparent. This test may also be used when methodically searching an area or object for clues or other inconsistencies. It is characteristic of a mental analysis of the person or object in question, to identify any inconsistencies between its appearance, signs of wear, and overall style. Any disparity can be a sign of other dangers; one sewer section lacking the foetid odour of the rest may be just as troubling as a suspicious bulge beneath a suspect’s clothing. In general, Scrutiny is used to interpret hidden emotions, motivations, or details unnoticeable unless subjected to a careful analysis. Awareness is used when trying to spot items or individuals. Thus, while spotting someone hidden would be Awareness (see page 100), and telling when someone is lying would be Scrutiny. Scrutiny is opposed by the Deceive skill.
+Aptitudes: Perception, General
+
+Skill Use: Half Action. The Scrutiny skill helps assess the people or objects an Acolyte encounters. A character can use this skill to determine an individual’s truthfulness, his motives, and appraise his personality and temperament. It can also be used to analyse an object or display in detail, determining information that may be hidden or simply not readily apparent. This test may also be used when methodically searching an area or object for clues or other inconsistencies. It is characteristic of a mental analysis of the person or object in question, to identify any inconsistencies between its appearance, signs of wear, and overall style. Any disparity can be a sign of other dangers; one sewer section lacking the foetid odour of the rest may be just as troubling as a suspicious bulge beneath a suspect’s clothing. In general, Scrutiny is used to interpret hidden emotions, motivations, or details unnoticeable unless subjected to a careful analysis. Awareness is used when trying to spot items or individuals. Thus, while spotting someone hidden would be Awareness (see page 100), and telling when someone is lying would be Scrutiny. Scrutiny is opposed by the Deceive skill.
 
 The GM can call on a player to use the Scrutiny skill when: • He wants to tell if someone is lying. • He wants to collate information and conclusions from a complex report. • He is interpreting augur or auspex readings and determining what these results mean.
 
@@ -3577,7 +3753,9 @@ A character with the Security skill can fashion and set traps, given enough time
 
 ### seCurity (intelligenCe)
 
-Aptitudes: Intelligence, Tech Skill Use: 1 minute, reduced by 10 seconds for each degree of success. The Security skill deals with mastery of locks and safeguards, including breaking into secure places or protecting them from intrusion. A character with the Security skill is trained to bypass locks or defeat codes, whether using cogitators and tech against machine spirits or simple mechanical devices against physical latches. Acolytes with Security are also able to safeguard systems and locales by making passive defences more secure, and even setting traps for unwary intruders and thieves. The GM can call on a player to use the Security skill when: • He wants to open a locked door. • He wishes to break into a cogitator and discover its secrets. • He is trying to lay traps for an ambush or to protect a camp.
+Aptitudes: Intelligence, Tech
+
+Skill Use: 1 minute, reduced by 10 seconds for each degree of success. The Security skill deals with mastery of locks and safeguards, including breaking into secure places or protecting them from intrusion. A character with the Security skill is trained to bypass locks or defeat codes, whether using cogitators and tech against machine spirits or simple mechanical devices against physical latches. Acolytes with Security are also able to safeguard systems and locales by making passive defences more secure, and even setting traps for unwary intruders and thieves. The GM can call on a player to use the Security skill when: • He wants to open a locked door. • He wishes to break into a cogitator and discover its secrets. • He is trying to lay traps for an ambush or to protect a camp.
 
 SECURITY EXAMPLE MODIFIERS
 
@@ -3585,7 +3763,9 @@ SECURITY EXAMPLE MODIFIERS
 
 ### sleight of hand (agility)
 
-Aptitudes: Agility, Knowledge Skill Use: Half Action, or can be performed as a Free Action with an additional –10 penalty. Acolytes use the Sleight of Hand skill for any task requiring a combination of deception and dexterity. A charlatan or confidence man utilises very comparable skills to those of a pickpocket when committing his crimes. The test can substitute papers, remove jewellery, or obtain a target’s oath-cog or ident-seal. Sleight of Hand also allows a character to conceal his actions when in plain sight, such as hiding weapons from someone searching his person. The difficulty of the test depends on the size of the object and the intensity of observation. This is always an Opposed test against the opponent’s Awareness or Scrutiny. The GM can call on a player to use Sleight of Hand when: • He attempts to steal something from the target’s pocket. • He seeks to palm evidence at a crime scene. • He tries to plant illegal narcotics into a suspect’s robes.
+Aptitudes: Agility, Knowledge
+
+Skill Use: Half Action, or can be performed as a Free Action with an additional –10 penalty. Acolytes use the Sleight of Hand skill for any task requiring a combination of deception and dexterity. A charlatan or confidence man utilises very comparable skills to those of a pickpocket when committing his crimes. The test can substitute papers, remove jewellery, or obtain a target’s oath-cog or ident-seal. Sleight of Hand also allows a character to conceal his actions when in plain sight, such as hiding weapons from someone searching his person. The difficulty of the test depends on the size of the object and the intensity of observation. This is always an Opposed test against the opponent’s Awareness or Scrutiny. The GM can call on a player to use Sleight of Hand when: • He attempts to steal something from the target’s pocket. • He seeks to palm evidence at a crime scene. • He tries to plant illegal narcotics into a suspect’s robes.
 
 SLEIGHT OF HAND EXAMPLE MODIFIERS
 
@@ -3593,7 +3773,9 @@ SLEIGHT OF HAND EXAMPLE MODIFIERS
 
 ### stealth (agility)
 
-Aptitudes: Agility, Fieldcraft Skill Use: Free Action as part of Movement. Stealth is a measure of a character’s ability to remain unnoticed while moving through the dense crowds of a hive, the open croplands of an agri-world, or the blast craters of a scarred battlefield. In some environments, this requires the character to remain unseen, but in others it is far more important for the character to be inconspicuous. A character that can blend in amongst the massed labourers of a manufactorum might be just as adept at infiltrating a complex as one who might scale the walls in the dead of night. An Acolyte with this skill can move silently or conceal himself from others, either to escape from his foes or take them by surprise. The difficulty for a Stealth test is generally based upon the environment where it is attempted, as well as the character’s outerwear, clothing, and armour. Some gear may assist a character in remaining unseen, though if this equipment is identified, it can often reveal the infiltrator’s true nature. In some instances, defenders might use abilities and equipment that have the potential to offset the character’s own equipment. In these cases, strategy and timing can be crucial to remaining undetected.
+Aptitudes: Agility, Fieldcraft
+
+Skill Use: Free Action as part of Movement. Stealth is a measure of a character’s ability to remain unnoticed while moving through the dense crowds of a hive, the open croplands of an agri-world, or the blast craters of a scarred battlefield. In some environments, this requires the character to remain unseen, but in others it is far more important for the character to be inconspicuous. A character that can blend in amongst the massed labourers of a manufactorum might be just as adept at infiltrating a complex as one who might scale the walls in the dead of night. An Acolyte with this skill can move silently or conceal himself from others, either to escape from his foes or take them by surprise. The difficulty for a Stealth test is generally based upon the environment where it is attempted, as well as the character’s outerwear, clothing, and armour. Some gear may assist a character in remaining unseen, though if this equipment is identified, it can often reveal the infiltrator’s true nature. In some instances, defenders might use abilities and equipment that have the potential to offset the character’s own equipment. In these cases, strategy and timing can be crucial to remaining undetected.
 
 <!-- page 117 -->
 
@@ -3623,7 +3805,9 @@ STEALTH EXAMPLE MODIFIERS
 
 ### survival (PerCePtion)
 
-Aptitudes: Perception, Fieldcraft Skill Use: Full Action. The Survival skill is a measure of a character’s ability to subsist without the support of civilisation. It is absolutely vital for those who dwell in the untamed wilds, far from the protection of fortified encampments or cities. Those who live within the urban jungles of underhives or city ruins must also achieve some mastery of this field, as they cannot depend upon reliable sources of food and water. The knacks associated with this field often have applications even within structured society, especially for those with a more independent nature. A character with the Survival skill can live offthe land, ride beasts, and predict weather with only a minimum of equipment and without the need for resupply or support. It can be used to create primitive items such as bows or blades, as well as basic clothing. Survival is also used to track prey (human or otherwise) across all kinds of terrain by following the tell-tale signs they leave on the environment around them.
+Aptitudes: Perception, Fieldcraft
+
+Skill Use: Full Action. The Survival skill is a measure of a character’s ability to subsist without the support of civilisation. It is absolutely vital for those who dwell in the untamed wilds, far from the protection of fortified encampments or cities. Those who live within the urban jungles of underhives or city ruins must also achieve some mastery of this field, as they cannot depend upon reliable sources of food and water. The knacks associated with this field often have applications even within structured society, especially for those with a more independent nature. A character with the Survival skill can live offthe land, ride beasts, and predict weather with only a minimum of equipment and without the need for resupply or support. It can be used to create primitive items such as bows or blades, as well as basic clothing. Survival is also used to track prey (human or otherwise) across all kinds of terrain by following the tell-tale signs they leave on the environment around them.
 
 ### sPeCial uses for survival
 
@@ -3649,7 +3833,9 @@ basic or complex technical devices with the right amount of time and materials. 
 
 ### teCh-use (intelligenCe)
 
-Aptitudes: Intelligence, Tech Skill Use: 1 minute, or more for more complex systems. Tech-Use is a measure of an Acolyte’s ability to use and interact with all manner of technological devices, from proper implementation of the Rites of Striking to the temperatures of holy lubricants a machine spirit finds most soothing. It can also be used to build
+Aptitudes: Intelligence, Tech
+
+Skill Use: 1 minute, or more for more complex systems. Tech-Use is a measure of an Acolyte’s ability to use and interact with all manner of technological devices, from proper implementation of the Rites of Striking to the temperatures of holy lubricants a machine spirit finds most soothing. It can also be used to build
 
 These are some of the special uses of the Tech-Use skill:
 
@@ -3671,7 +3857,9 @@ not know this until the time of activation. In some situations, the GM might des
 
 ### trade (intelligenCe)
 
-Aptitudes: Intelligence, General Skill Use: Variable depending on task and complexity. Trade skills allow Acolytes to practice a craft, from cooking a fine dinner to preserving a corpse. They can identify the work of particularly famous or infamous artisans, or recall information concerning items of their trade. See the Crafting sidebar on page 97 for the kinds of things that can be created using Trade. Trade tests can represent the work of hours, weeks, or months depending on the complexity of the task at hand. However, tests that involve the examination of an item to recall information require a Full Action.
+Aptitudes: Intelligence, General
+
+Skill Use: Variable depending on task and complexity. Trade skills allow Acolytes to practice a craft, from cooking a fine dinner to preserving a corpse. They can identify the work of particularly famous or infamous artisans, or recall information concerning items of their trade. See the Crafting sidebar on page 97 for the kinds of things that can be created using Trade. Trade tests can represent the work of hours, weeks, or months depending on the complexity of the task at hand. However, tests that involve the examination of an item to recall information require a Full Action.
 
 The following is a list of common Trade Specialities: Agri: Used to grow, care for, and harvest crops and animals. Archaeologist: Used to locate, examine, and analyse ancient ruins and artefacts. Armourer: Used to design, upgrade, and forge weaponry, from personal arms to starship batteries. Astrographer: Used to create two- and three-dimensional representations of stellar locations and Warp routes. Chymist: Used to create poisons, drugs, and a wide variety of other compounds. Cryptographer: Used to create or decode complicated ciphers, codes, and other puzzles. Cook: Used to cook meals and determine if scavenged food is edible. Explorator: Used in the exploration of unknown stellar regions. Linguist: Used to learn or decipher new languages, both spoken and written, and even create new ones in some cases. Loremancer: Used to recount events in a variety of ways, from dry recitations or texts to epic operas or statuary. Morticator: Used to prepare, preserve, and often render down corpse remains into ingredients for a variety of preparations. Performancer: Used to perform for audiences in a variety of entertaining art forms, often using dance, song, and poetry. Prospector: Used to find and identify valuable minerals. Scrimshawer: Used to inscribe patterns, text, and art onto a variety of materials. Sculptor: Used to create inspiring works of art in stone, metal, and other materials, often as part of Imperial edifices. Shipwright: Used to design, upgrade, and manufacture void-capable vessels. Soothsayer: Used to “foretell” the future by a number of interpretative arts, though its effectiveness is suspect. Technomat: Used to maintain and repair technological devices, but through rote memorization rather than true understanding or comprehension. Voidfarer: Used in the day-to-day operation, logistics, and defence of starships. The GM can call on a player to use the Trade skill when: • He wants to prepare a sumptuous meal for a high-ranking planetary official. • He wishes to carve his sigil on a favoured chainsword. • He seeks to uncover the remains of a lost colony.
 
@@ -3919,107 +4107,261 @@ This section presents each talent, including its associated aptitudes, any prere
 
 #### adamantium faith
 
-Tier: 3 Prerequisites: Jaded, Resistance (Fear), Willpower 45 Aptitudes: Willpower, Defence The Acolyte has become inured to horrors that would cripple lesser men. This might come from years of facing incoming fire, staring down the terrors of the Warp, or simply his absolute faith in the Emperor. He can subtract his Willpower bonus from his degrees of failure on a failed Fear or Pinning test. If this reduces the result to zero or less, he counts as having passed the Fear test with 1 degree of success.
+Tier: 3
+
+Prerequisites: Jaded, Resistance (Fear), Willpower 45
+
+Aptitudes: Willpower, Defence
+
+The Acolyte has become inured to horrors that would cripple lesser men. This might come from years of facing incoming fire, staring down the terrors of the Warp, or simply his absolute faith in the Emperor. He can subtract his Willpower bonus from his degrees of failure on a failed Fear or Pinning test. If this reduces the result to zero or less, he counts as having passed the Fear test with 1 degree of success.
 
 #### ambideXtrous
 
-Tier: 1 Prerequisite: Agility 30 Aptitudes: Weapon Skill, Ballistic Skill This talent does not represent true ambidexterity so much as sufficient training with both hands to make the distinction moot. When combined with Two-Weapon Wielder talent, the penalty for making attacks with both weapons in the same turn drops to –10.
+Tier: 1
+
+Prerequisite: Agility 30
+
+Aptitudes: Weapon Skill, Ballistic Skill
+
+This talent does not represent true ambidexterity so much as sufficient training with both hands to make the distinction moot. When combined with Two-Weapon Wielder talent, the penalty for making attacks with both weapons in the same turn drops to –10.
 
 #### armour-monger
 
-Tier: 2 Prerequisites: Intelligence 35, Tech-Use, Trade (Armourer) Aptitudes: Intelligence, Tech The Acolyte is a skilled armourer, and constantly tinkers and improves his armour, or keeps it in pristine shape by repairing the slightest damage it sustains. With years of training, he has even learned to enhance the protection afforded by his armour and how to use it to its optimum. The character gains an extra amount of Armour points equal to his Intelligence bonus, which he can distribute to any locations that his armour would normally cover, as long as he has at least an hour each day to clean and repair it or make minor modifications. This bonus applies only to armour when the Acolyte is wearing it, as it combines his training with his skill at armoury.
+Tier: 2
+
+Prerequisites: Intelligence 35, Tech-Use, Trade (Armourer)
+
+Aptitudes: Intelligence, Tech
+
+The Acolyte is a skilled armourer, and constantly tinkers and improves his armour, or keeps it in pristine shape by repairing the slightest damage it sustains. With years of training, he has even learned to enhance the protection afforded by his armour and how to use it to its optimum. The character gains an extra amount of Armour points equal to his Intelligence bonus, which he can distribute to any locations that his armour would normally cover, as long as he has at least an hour each day to clean and repair it or make minor modifications. This bonus applies only to armour when the Acolyte is wearing it, as it combines his training with his skill at armoury.
 
 #### assassin strike
 
-Tier: 3 Prerequisites: Acrobatics, Agility 40 Aptitudes: Weapon Skill, Fieldcraft The character’s natural agility and graceful martial form turn him into a dervish of death in combat. After making a melee attack, a successful Challenging (+0) Acrobatics skill test allows the Acolyte to move at half rate as a Free Action. He may only make this move once per round, and the character’s opponent does not receive a free attack resulting from this move.
+Tier: 3
+
+Prerequisites: Acrobatics, Agility 40
+
+Aptitudes: Weapon Skill, Fieldcraft
+
+The character’s natural agility and graceful martial form turn him into a dervish of death in combat. After making a melee attack, a successful Challenging (+0) Acrobatics skill test allows the Acolyte to move at half rate as a Free Action. He may only make this move once per round, and the character’s opponent does not receive a free attack resulting from this move.
 
 #### bastion of iron Will
 
-Tier: 3 Prerequisites: Psy rating, Strong Minded, Willpower 40 Aptitudes: Willpower, Psyker The Acolyte’s sheer willpower and psychic focus have become one and the same, over years of practice and training, such that their combined use is second nature. He adds 5 x his psy rating to any Opposed test he makes when defending against psychic powers.
+Tier: 3
+
+Prerequisites: Psy rating, Strong Minded, Willpower 40
+
+Aptitudes: Willpower, Psyker
+
+The Acolyte’s sheer willpower and psychic focus have become one and the same, over years of practice and training, such that their combined use is second nature. He adds 5 x his psy rating to any Opposed test he makes when defending against psychic powers.
 
 #### battle rage
 
-Tier: 2 Prerequisite: Frenzy Aptitudes: Strength, Defence Long experience and indomitable will have allowed the character to master the beast within, directing its rage while keeping his head, despite the howling bloodlust in his mind. The Acolyte can Parry while Frenzied, and can re-roll a failed test to snap out of Frenzy or resist entering Frenzy if he so chooses.
+Tier: 2
+
+Prerequisite: Frenzy
+
+Aptitudes: Strength, Defence
+
+Long experience and indomitable will have allowed the character to master the beast within, directing its rage while keeping his head, despite the howling bloodlust in his mind. The Acolyte can Parry while Frenzied, and can re-roll a failed test to snap out of Frenzy or resist entering Frenzy if he so chooses.
 
 #### blademaster
 
-Tier: 3 Prerequisites: Weapon Skill 30, Weapon Training (any melee) Aptitudes: Weapon Skill, Finesse The Acolyte’s mastery of bladed weapons and their martial disciplines has no peer. When attacking with any bladed weapon, including chainswords, axes, and power swords, he can re-roll one missed attack per round.
+Tier: 3
+
+Prerequisites: Weapon Skill 30, Weapon Training (any melee)
+
+Aptitudes: Weapon Skill, Finesse
+
+The Acolyte’s mastery of bladed weapons and their martial disciplines has no peer. When attacking with any bladed weapon, including chainswords, axes, and power swords, he can re-roll one missed attack per round.
 
 #### blind fighting
 
-Tier: 1 Prerequisite: Perception 30 Aptitudes: Perception, Fieldcraft Years of practice and development of his other senses allows the Acolyte to fight in close combat without the benefit of sight. He ignores all penalties for fighting with a melee weapon while suffering from obscured vision, permitting him to fight in fog, smoke, or darkness more effectively. See page 229 for a full list of normal penalties based on lighting and vision. Note this talent only improves his chances to hit with melee weapons, and has no effect on ranged weapon attacks.
+Tier: 1
+
+Prerequisite: Perception 30
+
+Aptitudes: Perception, Fieldcraft
+
+Years of practice and development of his other senses allows the Acolyte to fight in close combat without the benefit of sight. He ignores all penalties for fighting with a melee weapon while suffering from obscured vision, permitting him to fight in fog, smoke, or darkness more effectively. See page 229 for a full list of normal penalties based on lighting and vision. Note this talent only improves his chances to hit with melee weapons, and has no effect on ranged weapon attacks.
 
 #### bulging biCePs
 
-Tier: 2 Prerequisite: Strength 45 Aptitudes: Strength, Offence Whereas a weaker man might be sent flying by the recoil of a heavy weapon, this Acolyte’s strong physique allows him to remain standing. He can fire a heavy weapon using Semi- Auto Burst or Full Auto Burst without bracing the weapon, and does not suffer the –30 penalty for failing to brace it. In addition, whenever he uses the Heft special use of the Athletics skill (see page 98) he can add +20 to his Athletics skill test to reflect his powerful musculature.
+Tier: 2
+
+Prerequisite: Strength 45
+
+Aptitudes: Strength, Offence
+
+Whereas a weaker man might be sent flying by the recoil of a heavy weapon, this Acolyte’s strong physique allows him to remain standing. He can fire a heavy weapon using Semi- Auto Burst or Full Auto Burst without bracing the weapon, and does not suffer the –30 penalty for failing to brace it. In addition, whenever he uses the Heft special use of the Athletics skill (see page 98) he can add +20 to his Athletics skill test to reflect his powerful musculature.
 
 <!-- page 125 -->
 
 #### Catfall
 
-Tier: 1 Prerequisite: Agility 30 Aptitudes: Agility, Fieldcraft Gymnastic ability and natural balance enables the Acolyte to fall great distances without harm. He automatically reduces the effective distance of all falls by a number of metres equal to his Agility bonus, ignoring this distance as if it did not exist. He also adds +20 to his Acrobatics skill tests when using the Jump special skill use, as it pertains to reducing damage from falling.
+Tier: 1
+
+Prerequisite: Agility 30
+
+Aptitudes: Agility, Fieldcraft
+
+Gymnastic ability and natural balance enables the Acolyte to fall great distances without harm. He automatically reduces the effective distance of all falls by a number of metres equal to his Agility bonus, ignoring this distance as if it did not exist. He also adds +20 to his Acrobatics skill tests when using the Jump special skill use, as it pertains to reducing damage from falling.
 
 #### Clues from the CroWds
 
-Tier: 1 Prerequisite: Fellowship 30 Aptitudes: General, Social It is often difficult to extract information from groups such as hive gangs or Administratum scribes, as often numbers can bolster recalcitrance to questioning. A veteran Acolyte knows that such groups can hold critical information to complete an investigation, and can throw more effective nets when interrogating groups and reveal valued clues. Once per day, he can re-roll a test made to gather information from a group of people.
+Tier: 1
+
+Prerequisite: Fellowship 30
+
+Aptitudes: General, Social
+
+It is often difficult to extract information from groups such as hive gangs or Administratum scribes, as often numbers can bolster recalcitrance to questioning. A veteran Acolyte knows that such groups can hold critical information to complete an investigation, and can throw more effective nets when interrogating groups and reveal valued clues. Once per day, he can re-roll a test made to gather information from a group of people.
 
 #### Combat master
 
-Tier: 2 Prerequisite: Weapon Skill 30 Aptitudes: Weapon Skill, Defence The Acolyte’s weapon seems to be everywhere at once, keeping many more opponents at bay in close combat than would seem possible. Opponents fighting him in hand-to-hand combat gain no bonuses for Ganging Up (see page 229).
+Tier: 2
+
+Prerequisite: Weapon Skill 30
+
+Aptitudes: Weapon Skill, Defence
+
+The Acolyte’s weapon seems to be everywhere at once, keeping many more opponents at bay in close combat than would seem possible. Opponents fighting him in hand-to-hand combat gain no bonuses for Ganging Up (see page 229).
 
 #### Constant vigilanCe
 
-Tier: 2 Prerequisites: Awareness +10, Intelligence 35 or Perception 35 Specialisations: Intelligence, Perception Aptitudes: Perception, Defence From years of surviving ambushes and surprise attacks, the Acolyte is always ready for battle. His subconscious is alert to the slightest footstep or activation of a lasgun pack, and he acts often before he is fully aware of the threat. When this talent is taken, the character selects the Specialisation that matches the prerequisite (Perception or Intelligence) used in purchase. He can use the characteristic that matches that Specialisation when rolling for Initiative instead of his Agility value, and rolls two dice for the roll (picking the highest of the two for his score).
+Tier: 2
+
+Prerequisites: Awareness +10, Intelligence 35 or Perception 35
+
+Specialisations: Intelligence, Perception
+
+Aptitudes: Perception, Defence
+
+From years of surviving ambushes and surprise attacks, the Acolyte is always ready for battle. His subconscious is alert to the slightest footstep or activation of a lasgun pack, and he acts often before he is fully aware of the threat. When this talent is taken, the character selects the Specialisation that matches the prerequisite (Perception or Intelligence) used in purchase. He can use the characteristic that matches that Specialisation when rolling for Initiative instead of his Agility value, and rolls two dice for the roll (picking the highest of the two for his score).
 
 #### ContaCt netWork
 
-Tier: 2 Prerequisites: Cover-Up, Intelligence 35 Aptitudes: Fellowship, Leadership Acolytes rely on a web of relationships, favours, debts, and obligations that can range from within a hab-block to spanning an entire system. Developing and exploiting this network properly allows them to gain access to weapons, travel berths, personnel, and other resources when needed; those who maximise their connections can ensure they are well-armed and well-prepared as they face a new heresy. An Acolyte with this talent can use his Fellowship characteristic in place of his Influence when making Requisition tests (see page 142).
+Tier: 2
+
+Prerequisites: Cover-Up, Intelligence 35
+
+Aptitudes: Fellowship, Leadership
+
+Acolytes rely on a web of relationships, favours, debts, and obligations that can range from within a hab-block to spanning an entire system. Developing and exploiting this network properly allows them to gain access to weapons, travel berths, personnel, and other resources when needed; those who maximise their connections can ensure they are well-armed and well-prepared as they face a new heresy. An Acolyte with this talent can use his Fellowship characteristic in place of his Influence when making Requisition tests (see page 142).
 
 #### Coordinated interrogation
 
-Tier: 2 Prerequisites: Clues from the Crowds, Strength 40 or Willpower 40 Aptitudes: Intelligence, Social A trained Acolyte, especially when working in conjunction with fellow veteran Acolytes, can induce cooperation from even the most hardened of suspects and captured heretics. He gains a +10 bonus to all Interrogation tests, and gains an additional +5 for each other character participating in the interrogation who also has Coordinated Interrogation. This counts as test assistance, and thus also gains the standard assistance bonuses as per page 25.
+Tier: 2
+
+Prerequisites: Clues from the Crowds, Strength 40 or Willpower 40
+
+Aptitudes: Intelligence, Social
+
+A trained Acolyte, especially when working in conjunction with fellow veteran Acolytes, can induce cooperation from even the most hardened of suspects and captured heretics. He gains a +10 bonus to all Interrogation tests, and gains an additional +5 for each other character participating in the interrogation who also has Coordinated Interrogation. This counts as test assistance, and thus also gains the standard assistance bonuses as per page 25.
 
 <!-- page 126 -->
 
 #### Counter attaCk
 
-Tier: 2 Prerequisite: Weapon Skill 40 Aptitudes: Weapon Skill, Defence The Acolyte’s lightning ripostes are things of deadly beauty; swift and invisible as the wind. Once per turn, after successfully Parrying an opponent’s attack, this character may immediately make a Standard Attack action as a Free Action against that opponent using the weapon with which he Parried. The character suffers a –20 penalty on the Weapon Skill test for this attack.
+Tier: 2
+
+Prerequisite: Weapon Skill 40
+
+Aptitudes: Weapon Skill, Defence
+
+The Acolyte’s lightning ripostes are things of deadly beauty; swift and invisible as the wind. Once per turn, after successfully Parrying an opponent’s attack, this character may immediately make a Standard Attack action as a Free Action against that opponent using the weapon with which he Parried. The character suffers a –20 penalty on the Weapon Skill test for this attack.
 
 #### Cover-uP
 
-Tier: 2 Prerequisite: Intelligence 35 Aptitudes: Intelligence, Knowledge Even the slightest whisper of the Inquisition’s presence can be enough to scatter suspected heretics and drive cults into hiding. To prevent the growth and spread of rumours, Acolytes use combinations of well-placed bribes, dire threats, and other means to keep their activities as secretive as possible. At the GM’s discretion, the character can reduce his Influence to increase his group’s Subtlety. For every point of Influence lost in this way, the Acolyte increases his warband’s Subtlety by 1d5.
+Tier: 2
+
+Prerequisite: Intelligence 35
+
+Aptitudes: Intelligence, Knowledge
+
+Even the slightest whisper of the Inquisition’s presence can be enough to scatter suspected heretics and drive cults into hiding. To prevent the growth and spread of rumours, Acolytes use combinations of well-placed bribes, dire threats, and other means to keep their activities as secretive as possible. At the GM’s discretion, the character can reduce his Influence to increase his group’s Subtlety. For every point of Influence lost in this way, the Acolyte increases his warband’s Subtlety by 1d5.
 
 #### Crushing bloW
 
-Tier: 3 Prerequisite: Weapon Skill 40 Aptitudes: Weapon Skill, Offence The Acolyte has the ability to focus his entire body into close combat attacks. He adds half his Weapon Skill bonus (rounding up) to damage he inflicts with melee attacks.
+Tier: 3
+
+Prerequisite: Weapon Skill 40
+
+Aptitudes: Weapon Skill, Offence
+
+The Acolyte has the ability to focus his entire body into close combat attacks. He adds half his Weapon Skill bonus (rounding up) to damage he inflicts with melee attacks.
 
 #### deathdealer
 
-Tier: 3 Prerequisites: Ballistic Skill 45 or Weapon Skill 45 Specialisations: Ranged, Melee Aptitudes: Perception, Finesse The Acolyte can place his hits where they inflict maximum harm, such as gaps or joints in armour. When this talent is taken, the character selects the Specialisation that matches the prerequisite used in purchase (Melee with Weapon Skill, Ranged with Ballistic Skill). When the character’s attack in that combat type inflicts Critical damage, he adds his Perception bonus to the damage result.
+Tier: 3
+
+Prerequisites: Ballistic Skill 45 or Weapon Skill 45
+
+Specialisations: Ranged, Melee
+
+Aptitudes: Perception, Finesse
+
+The Acolyte can place his hits where they inflict maximum harm, such as gaps or joints in armour. When this talent is taken, the character selects the Specialisation that matches the prerequisite used in purchase (Melee with Weapon Skill, Ranged with Ballistic Skill). When the character’s attack in that combat type inflicts Critical damage, he adds his Perception bonus to the damage result.
 
 #### deliCate interrogation
 
-Tier: 3 Prerequisites: Coordinated Interrogation, Fellowship 50 Aptitudes: Intelligence, Finesse Questioning suspects and witnesses is always a necessary part of any investigation. Such sessions must remain secretive or obscured, however, lest others learn of the Inquisition’s interest, and a variety of subterfuges, deceptions, and outright threats come into play to aid this effort. Whenever the Acolyte would decrease his warband’s Subtlety due to an interrogation, the amount of Subtlety lost is reduced by 1d5. If this results in a negative number, the Acolyte’s skilled efforts increase the warband’s Subtlety by 1.
+Tier: 3
+
+Prerequisites: Coordinated Interrogation, Fellowship 50
+
+Aptitudes: Intelligence, Finesse
+
+Questioning suspects and witnesses is always a necessary part of any investigation. Such sessions must remain secretive or obscured, however, lest others learn of the Inquisition’s interest, and a variety of subterfuges, deceptions, and outright threats come into play to aid this effort. Whenever the Acolyte would decrease his warband’s Subtlety due to an interrogation, the amount of Subtlety lost is reduced by 1d5. If this results in a negative number, the Acolyte’s skilled efforts increase the warband’s Subtlety by 1.
 
 #### deny the WitCh
 
-Tier: 2 Prerequisite: Willpower 35 Aptitudes: Willpower, Defence The Acolyte draws on his faith and mental fortitude to act as his shield against those tainted by the Warp. The character may use his Willpower characteristic when making an Evasion Reaction against ranged or melee attacks against him made with psychic powers. When successfully evading an attack with an area of effect, the character does not move but instead is simply unaffected by the psychic power.
+Tier: 2
+
+Prerequisite: Willpower 35
+
+Aptitudes: Willpower, Defence
+
+The Acolyte draws on his faith and mental fortitude to act as his shield against those tainted by the Warp. The character may use his Willpower characteristic when making an Evasion Reaction against ranged or melee attacks against him made with psychic powers. When successfully evading an attack with an area of effect, the character does not move but instead is simply unaffected by the psychic power.
 
 #### devastating assault
 
-Tier: 2 Prerequisite: Weapon Skill 35 Aptitudes: Weapon Skill, Offence The Acolyte launches a furious attack on his foe, the rage of the Emperor powering his assault. Once per turn, after resolving an All Out Attack action that successfully hits, the character may make a second All Out Attack action against the same target as a Free Action, with the same bonuses and penalties as the first.
+Tier: 2
+
+Prerequisite: Weapon Skill 35
+
+Aptitudes: Weapon Skill, Offence
+
+The Acolyte launches a furious attack on his foe, the rage of the Emperor powering his assault. Once per turn, after resolving an All Out Attack action that successfully hits, the character may make a second All Out Attack action against the same target as a Free Action, with the same bonuses and penalties as the first.
 
 #### die hard
 
-Tier: 1 Prerequisite: Willpower 40 Aptitudes: Willpower, Defence Through either mental resolve or sheer stubbornness, the Acolyte refuses to fall. When this character would suffer a level of Fatigue due to the Blood Loss condition, he makes a Challenging (+0) Willpower test; if he succeeds, he does not suffer a level of Fatigue.
+Tier: 1
+
+Prerequisite: Willpower 40
+
+Aptitudes: Willpower, Defence
+
+Through either mental resolve or sheer stubbornness, the Acolyte refuses to fall. When this character would suffer a level of Fatigue due to the Blood Loss condition, he makes a Challenging (+0) Willpower test; if he succeeds, he does not suffer a level of Fatigue.
 
 #### disarm
 
-Tier: 1 Prerequisite: Agility 30 Aptitudes: Weapon Skill, Defence The Acolyte can wrest weapons from his opponents’ hands through practised technique or brute force. As a Full Action, the character may make an Opposed Weapon Skill test against one target with whom he is engaged. If the Acolyte wins the test, the enemy drops his weapon to the ground. Should the Acolyte score three or more degrees of success, he can take the enemy’s weapon from him.
+Tier: 1
+
+Prerequisite: Agility 30
+
+Aptitudes: Weapon Skill, Defence
+
+The Acolyte can wrest weapons from his opponents’ hands through practised technique or brute force. As a Full Action, the character may make an Opposed Weapon Skill test against one target with whom he is engaged. If the Acolyte wins the test, the enemy drops his weapon to the ground. Should the Acolyte score three or more degrees of success, he can take the enemy’s weapon from him.
 
 #### double taP
 
-Tier: 2 Prerequisite: Two-Weapon Wielder Aptitudes: Finesse, Offence The Acolyte is practiced in making dual attacks, and can almost subconsciously tell when his hits strike to best effect. When making a second ranged attack action in the same turn against the same target, he gains a +20 bonus to the attack test if his first attack scored one or more successful hits.
+Tier: 2
+
+Prerequisite: Two-Weapon Wielder
+
+Aptitudes: Finesse, Offence
+
+The Acolyte is practiced in making dual attacks, and can almost subconsciously tell when his hits strike to best effect. When making a second ranged attack action in the same turn against the same target, he gains a +20 bonus to the attack test if his first attack scored one or more successful hits.
 
 <!-- page 127 -->
 
@@ -4029,11 +4371,23 @@ The Imperium is a vast machine made up of many divisions and sub-divisions of au
 
 #### double team
 
-Tier: 1 Prerequisite: None Aptitudes: General, Offence The Acolyte has experience of fighting in paired teams that work together to take down their enemies. When Ganging Up on an opponent, he gains an additional +10 bonus to Weapon Skill tests. If both the characters that outnumber the enemy have this talent, then both gain an additional +10 bonus, for a total of +20. This bonus is in addition to the normal bonus gained from Ganging Up on an opponent (see page 229).
+Tier: 1
+
+Prerequisite: None
+
+Aptitudes: General, Offence
+
+The Acolyte has experience of fighting in paired teams that work together to take down their enemies. When Ganging Up on an opponent, he gains an additional +10 bonus to Weapon Skill tests. If both the characters that outnumber the enemy have this talent, then both gain an additional +10 bonus, for a total of +20. This bonus is in addition to the normal bonus gained from Ganging Up on an opponent (see page 229).
 
 #### enemy
 
-Tier: 1 Prerequisite: None Specialisations: Any listed in the sidebar The Powers of Askellon above, and others at GM’s discretion Aptitudes: General, Social
+Tier: 1
+
+Prerequisite: None
+
+Specialisations: Any listed in the sidebar The Powers of Askellon above, and others at GM’s discretion
+
+Aptitudes: General, Social
 
 The opposite of Peer (see page 130); the Acolyte is particularly despised and possibly hunted by a specific social group or organisation, heretical cult, or xenos race. He suffers an additional –10 penalty to Fellowship and Influence tests when dealing with this group, and the GM can use them to complicate his life from time to time. Unlike other talents, Enemy does not cost any xp to purchase and cannot be taken as an advance. Instead the GM and player can agree to award it when appropriate to the adventure or campaign. It can be removed with the approval of the GM, if the character has redeemed himself with the group in question. The Enemy talent can be awarded multiple times for the same group, in which case it should be listed as Enemy (X), with X equalling the number of times the talent has been awarded. This can be used to represent groups who particularly hate the Acolyte and want to see him dead. In game terms, the penalty to Fellowship tests increases to –10 times X.
 
@@ -4041,247 +4395,615 @@ The opposite of Peer (see page 130); the Acolyte is particularly despised and po
 
 #### eXotiC WeaPon training
 
-Tier: 2 Prerequisite: None Specialisations: Each different exotic weapon Aptitudes: Intelligence, Finesse The Acolyte is trained to use a particularly obscure type of weapon, such as a graviton gun or needle pistol. Weapons requiring this unique talent are noted in their armoury descriptions. Unlike other kinds of weapons training, this talent applies only to a single weapon type and not a class of weapons. Note that an Exotic weapon with the Heavy class would also require the Weapon Training (Heavy) talent as well as Exotic Weapon Training in that specific weapon.
+Tier: 2
+
+Prerequisite: None
+
+Specialisations: Each different exotic weapon
+
+Aptitudes: Intelligence, Finesse
+
+The Acolyte is trained to use a particularly obscure type of weapon, such as a graviton gun or needle pistol. Weapons requiring this unique talent are noted in their armoury descriptions. Unlike other kinds of weapons training, this talent applies only to a single weapon type and not a class of weapons. Note that an Exotic weapon with the Heavy class would also require the Weapon Training (Heavy) talent as well as Exotic Weapon Training in that specific weapon.
 
 #### eye of vengeanCe
 
-Tier: 3 Prerequisite: Ballistic Skill 50 Aptitudes: Ballistic Skill, Offence The Acolyte can focus his intent on where it is likely to do most damage to his enemy and then strike his foe down with a single shot. Before making a ranged Standard Attack action, he can spend a Fate point. If he does so, he adds the number of degrees of success scored on the attack test to both his damage and penetration for the hit.
+Tier: 3
+
+Prerequisite: Ballistic Skill 50
+
+Aptitudes: Ballistic Skill, Offence
+
+The Acolyte can focus his intent on where it is likely to do most damage to his enemy and then strike his foe down with a single shot. Before making a ranged Standard Attack action, he can spend a Fate point. If he does so, he adds the number of degrees of success scored on the attack test to both his damage and penetration for the hit.
 
 #### faCe in a CroWd
 
-Tier: 2 Prerequisites: Clues from the Crowds, Fellowship 35 Aptitudes: Fellowship, Social A successful investigation often involves trailing suspects without their knowledge, the better to follow them to hidden dens of heretical worship or criminal activity. With training, the Acolyte can ensure none notice his presence, through careful replication of a crowd’s mannerisms or even joining gatherings while still keeping a careful eye on his quarry. When employing the Shadowing special use of the Stealth skill, he can use his Fellowship characteristic instead of his Agility.
+Tier: 2
+
+Prerequisites: Clues from the Crowds, Fellowship 35
+
+Aptitudes: Fellowship, Social
+
+A successful investigation often involves trailing suspects without their knowledge, the better to follow them to hidden dens of heretical worship or criminal activity. With training, the Acolyte can ensure none notice his presence, through careful replication of a crowd’s mannerisms or even joining gatherings while still keeping a careful eye on his quarry. When employing the Shadowing special use of the Stealth skill, he can use his Fellowship characteristic instead of his Agility.
 
 #### favoured by the WarP
 
-Tier: 3 Prerequisite: Willpower 35 Aptitudes: Willpower, Psyker Whenever this character rolls on Table 6–2: Psychic Phenomena (see page 196), so long as he does not receive the Perils of the Warp result, he may roll a second time and choose which result he receives.
+Tier: 3
+
+Prerequisite: Willpower 35
+
+Aptitudes: Willpower, Psyker
+
+Whenever this character rolls on Table 6–2: Psychic Phenomena (see page 196), so long as he does not receive the Perils of the Warp result, he may roll a second time and choose which result he receives.
 
 #### ferriC summons
 
-Tier: 1 Prerequisites: Ferric Lure Implants, Mechanicus Implants Aptitudes: Willpower, Tech The Acolyte has trained himself in better use of his Ferric Lure Implants (see page 182). He can summon to his hand an unsecured metal object weighing up to 2 kilograms per point of his Willpower bonus, and can summon such objects up to 40 metres distant.
+Tier: 1
+
+Prerequisites: Ferric Lure Implants, Mechanicus Implants
+
+Aptitudes: Willpower, Tech
+
+The Acolyte has trained himself in better use of his Ferric Lure Implants (see page 182). He can summon to his hand an unsecured metal object weighing up to 2 kilograms per point of his Willpower bonus, and can summon such objects up to 40 metres distant.
 
 #### flash of insight
 
-Tier: 3 Prerequisites: Contact Network, Coordinated Interrogation, Intelligence 40 Aptitudes: Perception, Knowledge Despite steady application of logic and careful analysis, some conundrums remain insoluble, but inspiration could come from outside sources, such as reading patterns from wisps of lho smoke or even making direct appeals to the Emperor for guidance. An Acolyte who has trained his mind to process such lateral data can leap to conclusions that direct thinking cannot provide, and thus quash even the most hidden of heresies. When stuck in an investigation, he can spend one Fate point to reveal a single clue or lead to aid in the progression of his efforts.
+Tier: 3
+
+Prerequisites: Contact Network, Coordinated Interrogation, Intelligence 40
+
+Aptitudes: Perception, Knowledge
+
+Despite steady application of logic and careful analysis, some conundrums remain insoluble, but inspiration could come from outside sources, such as reading patterns from wisps of lho smoke or even making direct appeals to the Emperor for guidance. An Acolyte who has trained his mind to process such lateral data can leap to conclusions that direct thinking cannot provide, and thus quash even the most hidden of heresies. When stuck in an investigation, he can spend one Fate point to reveal a single clue or lead to aid in the progression of his efforts.
 
 #### frenZy
 
-Tier: 1 Prerequisite: None Aptitudes: Strength, Offence The Acolyte’s temper and passion boil just below the surface of his psyche, mostly held in check by his rational mind, but easily released when needed. If he spends one full round fuelling his anger—by flagellation, drugs, or other means—on the next round, he goes into an uncontrolled rage, gaining a +10 bonus to Weapon Skill, Strength, Toughness, and Willpower, but suffering a –20 penalty to Ballistic Skill, Intelligence, and Fellowship. Note that characteristic penalties are different from characteristic damage (see page 188), and cannot reduce a characteristic below 1. While Frenzied, the character must attack the nearest enemy in melee combat if possible. If he is not engaged with the nearest enemy, he must move towards that enemy and engage it if possible. He will not take obviously suicidal actions such as leaping offa building in order to engage someone on the ground, but he will take any actions that offer a reasonable opportunity to engage in melee with the nearest enemy. While Frenzied, he is immune to Fear, Pinning, Stunning effects, and the effects of Fatigue; he cannot Parry, retreat, or flee. He remains Frenzied for the duration of the combat, and cannot use psychic powers while Frenzied. After combat ends, or if there are no more eligible enemy targets for the character to attack, he can make a Willpower test to snap out of his Frenzy. If he fails, he must continue to attack, favouring NPCs over PCs. Each successive round, however, he can make another Willpower test, with a cumulative +10 bonus to return to a stable state of mind and come out of Frenzy. After Frenzying, he cannot Frenzy again for at least an hour, as he recovers his mental and physical strength.
+Tier: 1
+
+Prerequisite: None
+
+Aptitudes: Strength, Offence
+
+The Acolyte’s temper and passion boil just below the surface of his psyche, mostly held in check by his rational mind, but easily released when needed. If he spends one full round fuelling his anger—by flagellation, drugs, or other means—on the next round, he goes into an uncontrolled rage, gaining a +10 bonus to Weapon Skill, Strength, Toughness, and Willpower, but suffering a –20 penalty to Ballistic Skill, Intelligence, and Fellowship. Note that characteristic penalties are different from characteristic damage (see page 188), and cannot reduce a characteristic below 1. While Frenzied, the character must attack the nearest enemy in melee combat if possible. If he is not engaged with the nearest enemy, he must move towards that enemy and engage it if possible. He will not take obviously suicidal actions such as leaping offa building in order to engage someone on the ground, but he will take any actions that offer a reasonable opportunity to engage in melee with the nearest enemy. While Frenzied, he is immune to Fear, Pinning, Stunning effects, and the effects of Fatigue; he cannot Parry, retreat, or flee. He remains Frenzied for the duration of the combat, and cannot use psychic powers while Frenzied. After combat ends, or if there are no more eligible enemy targets for the character to attack, he can make a Willpower test to snap out of his Frenzy. If he fails, he must continue to attack, favouring NPCs over PCs. Each successive round, however, he can make another Willpower test, with a cumulative +10 bonus to return to a stable state of mind and come out of Frenzy. After Frenzying, he cannot Frenzy again for at least an hour, as he recovers his mental and physical strength.
 
 #### halo of Command
 
-Tier: 3 Prerequisites: Fellowship 40, Willpower 40 Aptitudes: Fellowship, Leadership The Acolyte has trained himself to better to lead and sway others, either motivating or terrifying those around him to greater levels. When targeting friendly NPCs through skills that have either the Social or Leadership Aptitudes (such as Charm, Command, and Intimidate), he can affect those within 100 times his Fellowship bonus in metres rather than 10 times that number.
+Tier: 3
+
+Prerequisites: Fellowship 40, Willpower 40
+
+Aptitudes: Fellowship, Leadership
+
+The Acolyte has trained himself to better to lead and sway others, either motivating or terrifying those around him to greater levels. When targeting friendly NPCs through skills that have either the Social or Leadership Aptitudes (such as Charm, Command, and Intimidate), he can affect those within 100 times his Fellowship bonus in metres rather than 10 times that number.
 
 <!-- page 129 -->
 
 #### hammer bloW
 
-Tier: 3 Prerequisite: Crushing Blow Aptitudes: Strength, Offence The Acolyte strikes a single blow with such focus and force that it breaks armour and pulps flesh as it strikes. When he uses an All Out Attack action to make a single melee attack, he can add half his Strength bonus (rounded up) to the weapon’s penetration. The attack also counts as having the Concussive (2) weapon quality, to represent the shocking force of the blow’s impact.
+Tier: 3
+
+Prerequisite: Crushing Blow
+
+Aptitudes: Strength, Offence
+
+The Acolyte strikes a single blow with such focus and force that it breaks armour and pulps flesh as it strikes. When he uses an All Out Attack action to make a single melee attack, he can add half his Strength bonus (rounded up) to the weapon’s penetration. The attack also counts as having the Concussive (2) weapon quality, to represent the shocking force of the blow’s impact.
 
 #### hard target
 
-Tier: 2 Prerequisite: Agility 40 Aptitudes: Agility, Defence Light on his feet, the Acolyte dodges and weaves as he moves, skills learned from long years in the line of fire. When he performs a Charge or Run action, opponents suffer a –20 penalty to Ballistic Skill tests made to hit him with ranged attacks. This penalty continues until the start of his next turn.
+Tier: 2
+
+Prerequisite: Agility 40
+
+Aptitudes: Agility, Defence
+
+Light on his feet, the Acolyte dodges and weaves as he moves, skills learned from long years in the line of fire. When he performs a Charge or Run action, opponents suffer a –20 penalty to Ballistic Skill tests made to hit him with ranged attacks. This penalty continues until the start of his next turn.
 
 #### hardy
 
-Tier: 2 Prerequisite: Toughness 40 Aptitudes: Toughness, Defence The Acolyte’s constitution allows him to rebound quickly from shock or injury. When undergoing medical treatment or healing from injuries, he always recovers damage as if Lightly Damaged, regardless of the level of damage he sustained.
+Tier: 2
+
+Prerequisite: Toughness 40
+
+Aptitudes: Toughness, Defence
+
+The Acolyte’s constitution allows him to rebound quickly from shock or injury. When undergoing medical treatment or healing from injuries, he always recovers damage as if Lightly Damaged, regardless of the level of damage he sustained.
 
 #### hatred
 
-Tier: 2 Prerequisite: None Specialisations: Chaos Space Marines, Daemons, Mutants, Psykers, Xenos (specific), others including groups from the sidebar The Powers of Askellon on page 94. Aptitudes: Weapon Skill, Social A group, organisation, or race has wronged the character in the past, fuelling this animosity. When fighting opponents of that group in close combat, the Acolyte gains a +10 bonus to all Weapon Skill tests made against them. He also finds it difficult to back down from a fight with his hated foe, and must make a Challenging (+0) Willpower test to retreat or surrender when fighting them, unless suicidally outnumbered or outclassed.
+Tier: 2
+
+Prerequisite: None
+
+Specialisations: Chaos Space Marines, Daemons, Mutants, Psykers, Xenos (specific), others including groups from the sidebar The Powers of Askellon on page 94.
+
+Aptitudes: Weapon Skill, Social
+
+A group, organisation, or race has wronged the character in the past, fuelling this animosity. When fighting opponents of that group in close combat, the Acolyte gains a +10 bonus to all Weapon Skill tests made against them. He also finds it difficult to back down from a fight with his hated foe, and must make a Challenging (+0) Willpower test to retreat or surrender when fighting them, unless suicidally outnumbered or outclassed.
 
 #### hiP shooting
 
-Tier: 2 Prerequisites: Agility 40, Ballistic Skill 40 Aptitudes: Ballistic Skill, Finesse The Acolyte’s prowess with ranged weapons is such that he can still fire accurately without his eye behind the sights. As a Full Action, he can both move up to his Full Move rate and make a single attack with a ranged weapon. This attack can only be a single shot, and so cannot be a semi- or full-automatic ranged attack for example. Characters with the Two-Weapon Fighting talent can use this talent with Hip Shooting to make two single shots, if they are armed with a ranged weapon in each hand.
+Tier: 2
+
+Prerequisites: Agility 40, Ballistic Skill 40
+
+Aptitudes: Ballistic Skill, Finesse
+
+The Acolyte’s prowess with ranged weapons is such that he can still fire accurately without his eye behind the sights. As a Full Action, he can both move up to his Full Move rate and make a single attack with a ranged weapon. This attack can only be a single shot, and so cannot be a semi- or full-automatic ranged attack for example. Characters with the Two-Weapon Fighting talent can use this talent with Hip Shooting to make two single shots, if they are armed with a ranged weapon in each hand.
 
 #### indePendent targeting
 
-Tier: 2 Prerequisite: Ballistic Skill 40 Aptitudes: Ballistic Skill, Finesse The Acolyte has developed his situational awareness to a point where he can fire in two directions within a split second. When firing two weapons as part of a single action (using the Two- Weapon Fighting talent, for example), the character does not need his targets to be within 10 metres of each other.
+Tier: 2
+
+Prerequisite: Ballistic Skill 40
+
+Aptitudes: Ballistic Skill, Finesse
+
+The Acolyte has developed his situational awareness to a point where he can fire in two directions within a split second. When firing two weapons as part of a single action (using the Two- Weapon Fighting talent, for example), the character does not need his targets to be within 10 metres of each other.
 
 #### inesCaPable attaCk
 
-Tier: 2 Prerequisites: Ballistic Skill 40 or Weapon Skill 40, Perception 35 Specialisations: Ranged, Melee Aptitudes: Ballistic Skill or Weapon Skill, Finesse The Acolyte can anticipate his opponent’s reactions, and ensures his hits strike no matter how a foe tries to avoid them. This talent applies to Melee or Ranged attacks, depending on the Speciality chosen. After making a successful attack test of the appropriate type as part of an All Out Attack, Called Shot, Charge, Standard Attack, or Stun action, the character imposes a penalty on all evasion attempts (Dodge or Parry tests) made against this attack equal to 10 times the total degrees of success scored on the attack test.
+Tier: 2
+
+Prerequisites: Ballistic Skill 40 or Weapon Skill 40, Perception 35
+
+Specialisations: Ranged, Melee
+
+Aptitudes: Ballistic Skill or Weapon Skill, Finesse
+
+The Acolyte can anticipate his opponent’s reactions, and ensures his hits strike no matter how a foe tries to avoid them. This talent applies to Melee or Ranged attacks, depending on the Speciality chosen. After making a successful attack test of the appropriate type as part of an All Out Attack, Called Shot, Charge, Standard Attack, or Stun action, the character imposes a penalty on all evasion attempts (Dodge or Parry tests) made against this attack equal to 10 times the total degrees of success scored on the attack test.
 
 #### infused knoWledge
 
-Tier: 3 Prerequisites: Intelligence 40, Lore (any one) Aptitudes: Intelligence, Knowledge The Acolyte has been imbued with a great breadth of lore, either through punishing noetic techniques or by arcane methods kept secret by the guardians of technology and learning. He counts as having all Common Lore and Scholastic Lore skills at rank 1 (Known)—basically, he knows something about everything. If he wishes to later improve his Lore skills, these advances must be bought using experience points (from rank 1) as normal. He also adds one degree of success to any successful Common or Scholastic Lore tests, due to his ingrained training.
+Tier: 3
+
+Prerequisites: Intelligence 40, Lore (any one)
+
+Aptitudes: Intelligence, Knowledge
+
+The Acolyte has been imbued with a great breadth of lore, either through punishing noetic techniques or by arcane methods kept secret by the guardians of technology and learning. He counts as having all Common Lore and Scholastic Lore skills at rank 1 (Known)—basically, he knows something about everything. If he wishes to later improve his Lore skills, these advances must be bought using experience points (from rank 1) as normal. He also adds one degree of success to any successful Common or Scholastic Lore tests, due to his ingrained training.
 
 #### iron JaW
 
-Tier: 1 Prerequisite: Toughness 40 Aptitudes: Toughness, Defence The Acolyte has taken blows from Orks and given back as good as he got, bouncing back from most strikes without ill effects. Whenever this character becomes Stunned, he may make a Challenging (+0) Toughness test as a Free Action to ignore the effects.
+Tier: 1
+
+Prerequisite: Toughness 40
+
+Aptitudes: Toughness, Defence
+
+The Acolyte has taken blows from Orks and given back as good as he got, bouncing back from most strikes without ill effects. Whenever this character becomes Stunned, he may make a Challenging (+0) Toughness test as a Free Action to ignore the effects.
 
 #### Jaded
 
-Tier: 1 Prerequisite: Willpower 40 Aptitudes: Willpower, Defence The Acolyte’s wide travels have shown him both wonders and horrors beyond the ken of most. The galaxy has thrown its worst at him and he has yet to flinch. Mundane events, from death’s horrific visage to xenos abominations, do not force him to gain Insanity points or make Fear tests. Daemons, Warp manifestations, and other unnatural effects still affect him normally.
+Tier: 1
+
+Prerequisite: Willpower 40
+
+Aptitudes: Willpower, Defence
+
+The Acolyte’s wide travels have shown him both wonders and horrors beyond the ken of most. The galaxy has thrown its worst at him and he has yet to flinch. Mundane events, from death’s horrific visage to xenos abominations, do not force him to gain Insanity points or make Fear tests. Daemons, Warp manifestations, and other unnatural effects still affect him normally.
 
 <!-- page 130 -->
 
 #### keen intuition
 
-Tier: 1 Prerequisite: Intelligence 35 Aptitudes: Perception, Social The Acolyte has trained extensively to notice objects that seem out of place or hidden. This can bring the smallest irregularity to prominence, revealing the heresy festering beneath the surface. After failing an Awareness skill test, the character can re-roll the test with a –10 modifier.
+Tier: 1
+
+Prerequisite: Intelligence 35
+
+Aptitudes: Perception, Social
+
+The Acolyte has trained extensively to notice objects that seem out of place or hidden. This can bring the smallest irregularity to prominence, revealing the heresy festering beneath the surface. After failing an Awareness skill test, the character can re-roll the test with a –10 modifier.
 
 #### killing strike
 
-Tier: 2 Prerequisite: Weapon Skill 50 Aptitudes: Weapon Skill, Offence With expert precision, the Acolyte can land blows which defy his opponent’s ability to counter, slicing through defences as surely as a powerblade cuts flesh. At the beginning of each of his turns, the character may spend a Fate point to make his melee attacks unavoidable with the Dodge and Parry skills until the end of the round. Other means of avoiding or stopping attacks (such as displacer fields or alien protective devices) are unaffected.
+Tier: 2
+
+Prerequisite: Weapon Skill 50
+
+Aptitudes: Weapon Skill, Offence
+
+With expert precision, the Acolyte can land blows which defy his opponent’s ability to counter, slicing through defences as surely as a powerblade cuts flesh. At the beginning of each of his turns, the character may spend a Fate point to make his melee attacks unavoidable with the Dodge and Parry skills until the end of the round. Other means of avoiding or stopping attacks (such as displacer fields or alien protective devices) are unaffected.
 
 #### leaP uP
 
-Tier: 1 Prerequisite: Agility 30 Aptitudes: Agility, General A combination of athletic ability and speed allows the Acolyte to spring to his feet in virtually any circumstance. He can stand up as a Free Action.
+Tier: 1
+
+Prerequisite: Agility 30
+
+Aptitudes: Agility, General
+
+A combination of athletic ability and speed allows the Acolyte to spring to his feet in virtually any circumstance. He can stand up as a Free Action.
 
 #### lightning attaCk
 
-Tier: 3 Prerequisite: Swift Attack Aptitudes: Weapon Skill, Finesse The Acolyte’s speed with weapons is unmatched, allowing him to launch flurries of attacks in melee. He can make the Lightning Attack action (see page 222).
+Tier: 3
+
+Prerequisite: Swift Attack
+
+Aptitudes: Weapon Skill, Finesse
+
+The Acolyte’s speed with weapons is unmatched, allowing him to launch flurries of attacks in melee. He can make the Lightning Attack action (see page 222).
 
 #### luminen blast
 
-Tier: 3 Prerequisites: Luminen Shock, Luminen Capacitors, Mechanicus Implants Aptitudes: Ballistic Skill, Tech The energies charged in the Acolyte’s Luminen Capacitors can be expelled in a ranged attack. The character always counts as being equipped with a Pistol weapon with a 10m range. This can only be used in single shot mode, and deals 1d10 plus twice his Willpower bonus in Energy damage, with Pen 0 and the Shocking quality. The character always counts as having Weapon Training for this weapon and after making an attack with it, he must pass a Toughness test or suffer 1 level of Fatigue.
+Tier: 3
+
+Prerequisites: Luminen Shock, Luminen Capacitors, Mechanicus Implants
+
+Aptitudes: Ballistic Skill, Tech
+
+The energies charged in the Acolyte’s Luminen Capacitors can be expelled in a ranged attack. The character always counts as being equipped with a Pistol weapon with a 10m range. This can only be used in single shot mode, and deals 1d10 plus twice his Willpower bonus in Energy damage, with Pen 0 and the Shocking quality. The character always counts as having Weapon Training for this weapon and after making an attack with it, he must pass a Toughness test or suffer 1 level of Fatigue.
 
 #### luminen shoCk
 
-Tier: 2 Prerequisites: Luminen Capacitors, Mechanicus Implants Aptitudes: Weapon Skill, Tech The energies charged in the Acolyte’s Luminen Capacitors can be expelled by touching a foe. The character always counts as being equipped with a melee weapon that inflicts 1d10 plus his WPB in Energy damage, with Pen 0 and the Shocking quality. He always counts as having Weapon Training for it and after making this attack, he must pass a Toughness test or suffer 1 level of Fatigue.
+Tier: 2
+
+Prerequisites: Luminen Capacitors, Mechanicus Implants
+
+Aptitudes: Weapon Skill, Tech
+
+The energies charged in the Acolyte’s Luminen Capacitors can be expelled by touching a foe. The character always counts as being equipped with a melee weapon that inflicts 1d10 plus his WPB in Energy damage, with Pen 0 and the Shocking quality. He always counts as having Weapon Training for it and after making this attack, he must pass a Toughness test or suffer 1 level of Fatigue.
 
 #### maglev transCendenCe
 
-Tier: 2 Prerequisites: Maglev Coils, Mechanicus Implants Aptitudes: Intelligence, Tech The Acolyte has learned how to better use his implanted maglev coils, and can hover for a number of minutes equal to 1d10 plus twice his Toughness bonus. He can move his Run speed when making a Half Move action and suffers no damage from falling if the coils are active. Each use drains half the power stored in the coils (therefore he can use the coils twice before recharging them).
+Tier: 2
+
+Prerequisites: Maglev Coils, Mechanicus Implants
+
+Aptitudes: Intelligence, Tech
+
+The Acolyte has learned how to better use his implanted maglev coils, and can hover for a number of minutes equal to 1d10 plus twice his Toughness bonus. He can move his Run speed when making a Half Move action and suffers no damage from falling if the coils are active. Each use drains half the power stored in the coils (therefore he can use the coils twice before recharging them).
 
 <!-- page 131 -->
 
 #### marksman
 
-Tier: 2 Prerequisite: Ballistic Skill 35 Aptitudes: Ballistic Skill, Finesse The Acolyte’s steady hand and eagle eye allow him to keep crosshairs steady on any target, regardless of range. Distance is no protection against the character’s marksmanship, and he suffers no penalties for making Ballistic Skill tests at Long or Extreme range.
+Tier: 2
+
+Prerequisite: Ballistic Skill 35
+
+Aptitudes: Ballistic Skill, Finesse
+
+The Acolyte’s steady hand and eagle eye allow him to keep crosshairs steady on any target, regardless of range. Distance is no protection against the character’s marksmanship, and he suffers no penalties for making Ballistic Skill tests at Long or Extreme range.
 
 #### mastery
 
-Tier: 3 Prerequisite: Rank 4 in selected skill Specialisations: Any skill Aptitudes: Intelligence, Knowledge The Acolyte has mastered a single skill. He can spend a Fate point to automatically pass a skill test with his chosen skill, provided the final modifier to his skill test is Challenging (+0) or better. He scores a number of degrees of success equal to the characteristic bonus of the skill’s associated characteristic. This talent may be taken more than once, each time for a different skill.
+Tier: 3
+
+Prerequisite: Rank 4 in selected skill
+
+Specialisations: Any skill
+
+Aptitudes: Intelligence, Knowledge
+
+The Acolyte has mastered a single skill. He can spend a Fate point to automatically pass a skill test with his chosen skill, provided the final modifier to his skill test is Challenging (+0) or better. He scores a number of degrees of success equal to the characteristic bonus of the skill’s associated characteristic. This talent may be taken more than once, each time for a different skill.
 
 #### meChadendrite use
 
-Tier: 2 Prerequisite: Mechanicus Implants Specialisations: Weapon, Utility Aptitudes: Intelligence, Tech The Acolyte is trained in the use of a particular kind of mechadendrite (see page 183) in much the same way as Weapon Training allows the use of weapons. Though there are many different types of mechadendrites, this talent divides them into two broad categories: • Weapon: Mechadendrites of this type end in either ranged or close combat weapons, and have the supplemental power supplies and mechanical support necessary for combat. • Utility: Including such varied types as Manipulator, Medicae, Utility, Optical, and countless others, these generally require less hardy mountings, but all function in a similar manner.
+Tier: 2
+
+Prerequisite: Mechanicus Implants
+
+Specialisations: Weapon, Utility
+
+Aptitudes: Intelligence, Tech
+
+The Acolyte is trained in the use of a particular kind of mechadendrite (see page 183) in much the same way as Weapon Training allows the use of weapons. Though there are many different types of mechadendrites, this talent divides them into two broad categories: • Weapon: Mechadendrites of this type end in either ranged or close combat weapons, and have the supplemental power supplies and mechanical support necessary for combat. • Utility: Including such varied types as Manipulator, Medicae, Utility, Optical, and countless others, these generally require less hardy mountings, but all function in a similar manner.
 
 #### mighty shot
 
-Tier: 3 Prerequisite: Ballistic Skill 40 Aptitudes: Ballistic Skill, Offence The Acolyte knows the weak points in every type of armour and material, and has the skill to ensure that his shots land exactly where they can do the most damage. He adds half his Ballistic Skill bonus (rounded up) to damage he inflicts with ranged weapons.
+Tier: 3
+
+Prerequisite: Ballistic Skill 40
+
+Aptitudes: Ballistic Skill, Offence
+
+The Acolyte knows the weak points in every type of armour and material, and has the skill to ensure that his shots land exactly where they can do the most damage. He adds half his Ballistic Skill bonus (rounded up) to damage he inflicts with ranged weapons.
 
 #### never die
 
-Tier: 3 Prerequisites: Willpower 50, Toughness 50 Aptitudes: Toughness, Defence The Acolyte’s will or devotion to the Emperor can sustain him when his mortal body fails. He may spend one Fate point to ignore the effects of injury (such as those from Critical damage), Fatigue, and Stunning for a single combat, so long as they would not kill him immediately. This talent does not prevent the damage, but allows him to temporarily ignore its effects for the duration of the combat. Once the encounter ends, the effects trigger as normal.
+Tier: 3
+
+Prerequisites: Willpower 50, Toughness 50
+
+Aptitudes: Toughness, Defence
+
+The Acolyte’s will or devotion to the Emperor can sustain him when his mortal body fails. He may spend one Fate point to ignore the effects of injury (such as those from Critical damage), Fatigue, and Stunning for a single combat, so long as they would not kill him immediately. This talent does not prevent the damage, but allows him to temporarily ignore its effects for the duration of the combat. Once the encounter ends, the effects trigger as normal.
 
 #### noWhere to hide
 
-Tier: 1 Prerequisite: Perception 30 Aptitudes: Perception, Offence The Acolyte’s keen eye ensures he can spot soft points even in the most impregnable of protective cover. When he damages cover (see page 229), the character adds his degrees of success from the attack to the reduction of the cover’s Armour value. If using a weapon that does not require a skill test, he adds 1 instead.
+Tier: 1
+
+Prerequisite: Perception 30
+
+Aptitudes: Perception, Offence
+
+The Acolyte’s keen eye ensures he can spot soft points even in the most impregnable of protective cover. When he damages cover (see page 229), the character adds his degrees of success from the attack to the reduction of the cover’s Armour value. If using a weapon that does not require a skill test, he adds 1 instead.
 
 #### Peer
 
-Tier: 1 Prerequisite: Fellowship 30 Specialisations: Any listed in the sidebar The Powers of Askellon (see page 126), others at GM’s discretion Aptitudes: Fellowship, Social The Acolyte knows how to deal with a particular social group or organisation, or even xenos race. He gains a +10 bonus to all Fellowship and Influence tests when interacting with this chosen group, and at the GM’s discretion can sometimes call upon them for favours. The GM and player may agree to award this talent when appropriate to the adventure or campaign, though the character must still pay the experience cost for the Talent as normal. This talent can be awarded multiple times for the same group, in which case it should be listed as Peer (X), with X equalling the number of times the talent has been awarded. This can be used to represent groups who particularly like the character and may even be staunch allies. In game terms, the bonus to Fellowship tests increases to +10 times X. Additionally, when the character acquires this talent, he increases his Influence by 1.
+Tier: 1
+
+Prerequisite: Fellowship 30
+
+Specialisations: Any listed in the sidebar The Powers of Askellon (see page 126), others at GM’s discretion
+
+Aptitudes: Fellowship, Social
+
+The Acolyte knows how to deal with a particular social group or organisation, or even xenos race. He gains a +10 bonus to all Fellowship and Influence tests when interacting with this chosen group, and at the GM’s discretion can sometimes call upon them for favours. The GM and player may agree to award this talent when appropriate to the adventure or campaign, though the character must still pay the experience cost for the Talent as normal. This talent can be awarded multiple times for the same group, in which case it should be listed as Peer (X), with X equalling the number of times the talent has been awarded. This can be used to represent groups who particularly like the character and may even be staunch allies. In game terms, the bonus to Fellowship tests increases to +10 times X. Additionally, when the character acquires this talent, he increases his Influence by 1.
 
 #### PreCision killer
 
-Tier: 2 Prerequisites: Ballistic Skill 40 or Weapon Skill 40 Specialisations: Ranged, Melee Aptitudes: Ballistic Skill or Weapon Skill, Finesse The Acolyte’s eye, hand, and weapon act seamlessly together, placing his attacks exactly where he intends. When this talent is taken, the character selects the Specialisation that matches the Characteristic and Aptitude pair (Ballistic Skill or Weapon Skill) used in purchase. When making a Called Shot (see page 219) with a melee or ranged attack (depending on the Specialisation), he does not suffer the usual –20 penalty.
+Tier: 2
+
+Prerequisites: Ballistic Skill 40 or Weapon Skill 40
+
+Specialisations: Ranged, Melee
+
+Aptitudes: Ballistic Skill or Weapon Skill, Finesse
+
+The Acolyte’s eye, hand, and weapon act seamlessly together, placing his attacks exactly where he intends. When this talent is taken, the character selects the Specialisation that matches the Characteristic and Aptitude pair (Ballistic Skill or Weapon Skill) used in purchase. When making a Called Shot (see page 219) with a melee or ranged attack (depending on the Specialisation), he does not suffer the usual –20 penalty.
 
 #### Preternatural sPeed
 
-Tier: 3 Prerequisites: Weapon Skill 40, Agility 50 Aptitudes: Agility, Offence The Acolyte is a swift-moving bringer of death, a living, bloody scythe before whom foes die like corn before the reaper. When making a Charge action, he doubles his normal Charge movement (for instance, if he has an Agility bonus of 3 and thus a Charge movement of 9 metres, his movement is then doubled to 18 metres with this talent).
+Tier: 3
+
+Prerequisites: Weapon Skill 40, Agility 50
+
+Aptitudes: Agility, Offence
+
+The Acolyte is a swift-moving bringer of death, a living, bloody scythe before whom foes die like corn before the reaper. When making a Charge action, he doubles his normal Charge movement (for instance, if he has an Agility bonus of 3 and thus a Charge movement of 9 metres, his movement is then doubled to 18 metres with this talent).
 
 <!-- page 132 -->
 
 #### Prosanguine
 
-Tier: 2 Prerequisites: Autosanguine Implants, Mechanicus Implants Aptitudes: Toughness, Tech Through the Acolyte’s iron will, he is able to speed the function of his Autosanguinator. He must spend 10 minutes in meditation and make a Tech-Use test. If he succeeds, he removes 1d5 points of damage. If he rolls a 96 or higher, he loses the ability to use his Autosanguinator for one week.
+Tier: 2
+
+Prerequisites: Autosanguine Implants, Mechanicus Implants
+
+Aptitudes: Toughness, Tech
+
+Through the Acolyte’s iron will, he is able to speed the function of his Autosanguinator. He must spend 10 minutes in meditation and make a Tech-Use test. If he succeeds, he removes 1d5 points of damage. If he rolls a 96 or higher, he loses the ability to use his Autosanguinator for one week.
 
 #### quiCk draW
 
-Tier: 1 Prerequisite: None Aptitudes: Agility, Finesse The Acolyte has practised so frequently with his weapons that they practically leap into his hands in response to a simple thought. As a Free Action, the character may draw and ready a Pistol or Basic weapon, or a one-handed Melee weapon.
+Tier: 1
+
+Prerequisite: None
+
+Aptitudes: Agility, Finesse
+
+The Acolyte has practised so frequently with his weapons that they practically leap into his hands in response to a simple thought. As a Free Action, the character may draw and ready a Pistol or Basic weapon, or a one-handed Melee weapon.
 
 #### raPid reload
 
-Tier: 1 Prerequisite: None Aptitudes: Agility, Fieldcraft The firing ranges and weapon drill chambers are the Acolyte’s constant abode. Hours of reloading countless magazines or power cells means that he can replace them without looking and without thinking, even in the middle of combat. He halves all reload times, rounding down. Thus, a Half Action reload becomes a Free Action, a Full Action reload becomes a Half Action, and so on.
+Tier: 1
+
+Prerequisite: None
+
+Aptitudes: Agility, Fieldcraft
+
+The firing ranges and weapon drill chambers are the Acolyte’s constant abode. Hours of reloading countless magazines or power cells means that he can replace them without looking and without thinking, even in the middle of combat. He halves all reload times, rounding down. Thus, a Half Action reload becomes a Free Action, a Full Action reload becomes a Half Action, and so on.
 
 #### resistanCe
 
-Tier: 1 Prerequisite: None Specialisations: Cold, Fear, Heat, Poisons, Psychic Powers, Radiation, Vacuum, Other Aptitudes: Toughness, Defence The Acolyte’s background, experience, training, exposure, or plain stubbornness has developed a resistance within him. Each time he selects this talent, choose one area of resistance. He gains a +10 bonus when making tests to resist effects of this type. The GM can require approval for certain choices, or justification based on the Acolyte’s past.
+Tier: 1
+
+Prerequisite: None
+
+Specialisations: Cold, Fear, Heat, Poisons, Psychic Powers, Radiation, Vacuum, Other
+
+Aptitudes: Toughness, Defence
+
+The Acolyte’s background, experience, training, exposure, or plain stubbornness has developed a resistance within him. Each time he selects this talent, choose one area of resistance. He gains a +10 bonus when making tests to resist effects of this type. The GM can require approval for certain choices, or justification based on the Acolyte’s past.
 
 #### sound Constitution
 
-Tier: 1 Prerequisites: None Aptitudes: Toughness, General The Acolyte gains an additional wound. He can purchase this talent additional times up to twice his Toughness bonus. When he gains this talent multiple times, note the number of times it has been taken after the talent, such as Sound Constitution (3).
+Tier: 1
+
+Prerequisites: None
+
+Aptitudes: Toughness, General
+
+The Acolyte gains an additional wound. He can purchase this talent additional times up to twice his Toughness bonus. When he gains this talent multiple times, note the number of times it has been taken after the talent, such as Sound Constitution (3).
 
 #### sPrint
 
-Tier: 3 Prerequisite: None Aptitudes: Agility, Fieldcraft The Acolyte moves at great speeds, and when taking a Full Move action can move an extra number of metres equal to his Agility bonus. Additionally, whenever he takes a Run action, he may move double the normal distance. If he did so in the previous round, however, he suffers 1 level of Fatigue.
+Tier: 3
+
+Prerequisite: None
+
+Aptitudes: Agility, Fieldcraft
+
+The Acolyte moves at great speeds, and when taking a Full Move action can move an extra number of metres equal to his Agility bonus. Additionally, whenever he takes a Run action, he may move double the normal distance. If he did so in the previous round, however, he suffers 1 level of Fatigue.
 
 #### steP aside
 
-Tier: 3 Prerequisites: Agility 40, Dodge or Parry Aptitudes: Agility, Defence Swaying his body out of the path of an attack, the Acolyte causes the shot to pass through thin air, or turns his blade mid-swing to deflect a blow. He can make an additional Evasion attempt (either a Dodge or a Parry) once per round. In effect, this gives him a second Reaction that can only be used for Dodge or Parry attempts, allowing two Dodges, two Parries, or a Dodge and a Parry in each turn. However, he can still only attempt a single Dodge or Parry against each individual attack.
+Tier: 3
+
+Prerequisites: Agility 40, Dodge or Parry
+
+Aptitudes: Agility, Defence
+
+Swaying his body out of the path of an attack, the Acolyte causes the shot to pass through thin air, or turns his blade mid-swing to deflect a blow. He can make an additional Evasion attempt (either a Dodge or a Parry) once per round. In effect, this gives him a second Reaction that can only be used for Dodge or Parry attempts, allowing two Dodges, two Parries, or a Dodge and a Parry in each turn. However, he can still only attempt a single Dodge or Parry against each individual attack.
 
 #### strong minded
 
-Tier: 2 Prerequisites: Resistance (Psychic Powers), Willpower 30 Aptitudes: Willpower, Defence The Acolyte’s mind acts as a fortress against psychic attacks. He can re-roll failed Willpower tests to resist any psychic powers that affect his mind. This talent does not affect psychic powers that have a physical effect, such as Smite or Assail.
+Tier: 2
+
+Prerequisites: Resistance (Psychic Powers), Willpower 30
+
+Aptitudes: Willpower, Defence
+
+The Acolyte’s mind acts as a fortress against psychic attacks. He can re-roll failed Willpower tests to resist any psychic powers that affect his mind. This talent does not affect psychic powers that have a physical effect, such as Smite or Assail.
 
 #### suPerior Chirurgeon
 
-Tier: 3 Prerequisite: Rank 2 in the Medicae skill Aptitudes: Intelligence, Fieldcraft The Acolyte’s advanced medical training enables him to knit flesh with deft mastery, essential for treating combat casualties. His exceptional education in use of the Narthecium, Med-Slate, and supplemental drugs give his patients an enormous advantage. He gains a +20 bonus on all Medicae skill tests. When providing first aid, he ignores the penalties for Heavily Damaged patients and only suffers a –10 penalty for those suffering Critical damage.
+Tier: 3
+
+Prerequisite: Rank 2 in the Medicae skill
+
+Aptitudes: Intelligence, Fieldcraft
+
+The Acolyte’s advanced medical training enables him to knit flesh with deft mastery, essential for treating combat casualties. His exceptional education in use of the Narthecium, Med-Slate, and supplemental drugs give his patients an enormous advantage. He gains a +20 bonus on all Medicae skill tests. When providing first aid, he ignores the penalties for Heavily Damaged patients and only suffers a –10 penalty for those suffering Critical damage.
 
 #### sWift attaCk
 
-Tier: 2 Prerequisites: Weapon Skill 30 Aptitudes: Weapon Skill, Finesse The Acolyte’s ability with weapons is legendary, allowing him to attack with amazing speed in melee. He can make the Swift Attack action (see page 225).
+Tier: 2
+
+Prerequisites: Weapon Skill 30
+
+Aptitudes: Weapon Skill, Finesse
+
+The Acolyte’s ability with weapons is legendary, allowing him to attack with amazing speed in melee. He can make the Swift Attack action (see page 225).
 
 <!-- page 133 -->
 
 #### takedoWn
 
-Tier: 1 Prerequisite: None Aptitudes: Weapon Skill, Offence When making a Standard Attack or Charge action, the Acolyte can declare that he is attempting a takedown his target. He then rolls to hit (using his Weapon Skill) as normal, applying all the regular modifiers for the attack action. If the character hits and would have done at least 1 point of damage (after reduction for Armour and Toughness), no wounds are caused. Instead, the opponent must make a Challenging (+0) Toughness test or be Stunned for 1 Round and knocked Prone. In addition, when performing a Stun Action, the character does not suffer the normal –20 penalty to his Weapon Skill.
+Tier: 1
+
+Prerequisite: None
+
+Aptitudes: Weapon Skill, Offence
+
+When making a Standard Attack or Charge action, the Acolyte can declare that he is attempting a takedown his target. He then rolls to hit (using his Weapon Skill) as normal, applying all the regular modifiers for the attack action. If the character hits and would have done at least 1 point of damage (after reduction for Armour and Toughness), no wounds are caused. Instead, the opponent must make a Challenging (+0) Toughness test or be Stunned for 1 Round and knocked Prone. In addition, when performing a Stun Action, the character does not suffer the normal –20 penalty to his Weapon Skill.
 
 #### target seleCtion
 
-Tier: 3 Prerequisite: Ballistic Skill 50 Aptitudes: Ballistic Skill, Finesse The Acolyte’s dread gaze marks out his chosen victim, and not even the riotous confusion of close combat interferes. He can shoot into melee with no penalty. If he also makes an Aim action beforehand, he prevents any chance of hitting friendly targets as well.
+Tier: 3
+
+Prerequisite: Ballistic Skill 50
+
+Aptitudes: Ballistic Skill, Finesse
+
+The Acolyte’s dread gaze marks out his chosen victim, and not even the riotous confusion of close combat interferes. He can shoot into melee with no penalty. If he also makes an Aim action beforehand, he prevents any chance of hitting friendly targets as well.
 
 #### teChniCal knoCk
 
-Tier: 1 Prerequisite: Intelligence 30 Aptitudes: Intelligence, Tech Either through the ease of long practice, or the proper ritual to appease a weapon’s machine spirit, the Acolyte can clear stoppages with a simple knock or solid smack of his hand to a weapon. Once per round, he may attempt to unjam a gun (see page 224) as a Half Action rather than a Full Action. He must touch the weapon to make use of this talent.
+Tier: 1
+
+Prerequisite: Intelligence 30
+
+Aptitudes: Intelligence, Tech
+
+Either through the ease of long practice, or the proper ritual to appease a weapon’s machine spirit, the Acolyte can clear stoppages with a simple knock or solid smack of his hand to a weapon. Once per round, he may attempt to unjam a gun (see page 224) as a Half Action rather than a Full Action. He must touch the weapon to make use of this talent.
 
 #### thunder Charge
 
-Tier: 3 Prerequisite: Strength 50 Aptitudes: Strength, Offence The Acolyte charges into combat using his body as an additional weapon. Driven by his rage and momentum, the impact of such a charge can knock foes flying or bring them to their knees. When he makes a Charge action, he can barrel through enemies to get to his target. The character makes an Opposed Strength test against each foe in his way (those who his movement would take him past or through). Each foe that loses the Opposed test is knocked Prone. After resolving these Opposed tests, the character’s Charge action resolves against his original target as normal.
+Tier: 3
+
+Prerequisite: Strength 50
+
+Aptitudes: Strength, Offence
+
+The Acolyte charges into combat using his body as an additional weapon. Driven by his rage and momentum, the impact of such a charge can knock foes flying or bring them to their knees. When he makes a Charge action, he can barrel through enemies to get to his target. The character makes an Opposed Strength test against each foe in his way (those who his movement would take him past or through). Each foe that loses the Opposed test is knocked Prone. After resolving these Opposed tests, the character’s Charge action resolves against his original target as normal.
 
 #### true grit
 
-Tier: 3 Prerequisite: Toughness 40 Aptitudes: Toughness, Defence The Acolyte is able to shrug offwounds that would fell lesser men. Whenever he suffers Critical damage (after reduction for Armour and Toughness), reduce the amount by his Toughness bonus (to a minimum of 1 damage).
+Tier: 3
+
+Prerequisite: Toughness 40
+
+Aptitudes: Toughness, Defence
+
+The Acolyte is able to shrug offwounds that would fell lesser men. Whenever he suffers Critical damage (after reduction for Armour and Toughness), reduce the amount by his Toughness bonus (to a minimum of 1 damage).
 
 #### tWo-WeaPon master
 
-Tier: 3 Prerequisites: Agility 45, Ambidextrous, Ballistic Skill 40 or Weapon Skill 40, Two-Weapon Wielder (Melee, Ranged) Aptitudes: Finesse, Offence The Acolyte has mastered the difficult ability of wielding a weapon in each hand, making him deadly both in personal and shortranged attacks. When armed with two single-handed weapons (such as a pistol or sword in either hand), he ignores the –20 penalty for Two-Weapon Fighting (see page 228).
+Tier: 3
+
+Prerequisites: Agility 45, Ambidextrous, Ballistic Skill 40 or Weapon Skill 40, Two-Weapon Wielder (Melee, Ranged)
+
+Aptitudes: Finesse, Offence
+
+The Acolyte has mastered the difficult ability of wielding a weapon in each hand, making him deadly both in personal and shortranged attacks. When armed with two single-handed weapons (such as a pistol or sword in either hand), he ignores the –20 penalty for Two-Weapon Fighting (see page 228).
 
 #### tWo-WeaPon Wielder
 
-Tier: 2 Prerequisites: None Specialisations: Melee, Ranged Aptitudes: Weapon Skill or Ballistic Skill, Finesse Intensive training allows the Acolyte to use a weapon in each hand when needed. When armed with two one-handed weapons (ether melee or ranged weapons), after making a Half Action attack (this can be a Single Attack, a Swift Attack, or a Lightning Attack with a melee weapon, or it can be a single shot, semi-auto burst, or full auto burst with a ranged weapon), he can make a single additional Half Action attack following the same restrictions with the other weapon as a Free Action. In effect, this allows him to attack twice in a round, once from each of his weapons. Both of these attacks count as being part of the same Half Action, and both tests made to attack with the weapons suffer a –20 penalty. This talent can be taken twice, each time with a different specialisation (melee or ranged). If he possesses both talents, then he can fight with one melee and one ranged weapon. When this talent is taken with the melee focus it counts as having the Weapon Skill and Finesse aptitudes, and when it is taken with the ranged focus it counts as having the Ballistic Skill and Finesse aptitudes.
+Tier: 2
+
+Prerequisites: None
+
+Specialisations: Melee, Ranged
+
+Aptitudes: Weapon Skill or Ballistic Skill, Finesse
+
+Intensive training allows the Acolyte to use a weapon in each hand when needed. When armed with two one-handed weapons (ether melee or ranged weapons), after making a Half Action attack (this can be a Single Attack, a Swift Attack, or a Lightning Attack with a melee weapon, or it can be a single shot, semi-auto burst, or full auto burst with a ranged weapon), he can make a single additional Half Action attack following the same restrictions with the other weapon as a Free Action. In effect, this allows him to attack twice in a round, once from each of his weapons. Both of these attacks count as being part of the same Half Action, and both tests made to attack with the weapons suffer a –20 penalty. This talent can be taken twice, each time with a different specialisation (melee or ranged). If he possesses both talents, then he can fight with one melee and one ranged weapon. When this talent is taken with the melee focus it counts as having the Weapon Skill and Finesse aptitudes, and when it is taken with the ranged focus it counts as having the Ballistic Skill and Finesse aptitudes.
 
 #### unarmed sPeCialist
 
-Tier: 2 Prerequisites: Agility 35, Ambidextrous, Weapon Skill 35 Aptitudes: Strength, Offence After extensive training, the Acolyte has made his body as dangerous as any Munitorum-issued weapon. He gains the Deadly Natural Weapon trait (see page 135), and counts as armed even when facing weapon-wielding opponents while barehanded. While fighting barehanded, he can also re-roll the damage he inflicts.
+Tier: 2
+
+Prerequisites: Agility 35, Ambidextrous, Weapon Skill 35
+
+Aptitudes: Strength, Offence
+
+After extensive training, the Acolyte has made his body as dangerous as any Munitorum-issued weapon. He gains the Deadly Natural Weapon trait (see page 135), and counts as armed even when facing weapon-wielding opponents while barehanded. While fighting barehanded, he can also re-roll the damage he inflicts.
 
 #### WarP Conduit
 
-Tier: 2 Prerequisites: Psy rating, Strong Minded, Willpower 50 Aptitudes: Willpower, Psyker The sheer power of the Acolyte’s mind allows him to channel vast amounts of Warp energy when he chooses. When Pushing (see page 194), before rolling his Focus Power test the character may spend one Fate Point to add an additional 1d5 to the effective psy rating of the power. Channelling such vast amounts of power is dangerous, however, and so he adds +30 to rolls on Table 6–2: Psychic Phenomena when he makes as a result of this talent.
+Tier: 2
+
+Prerequisites: Psy rating, Strong Minded, Willpower 50
+
+Aptitudes: Willpower, Psyker
+
+The sheer power of the Acolyte’s mind allows him to channel vast amounts of Warp energy when he chooses. When Pushing (see page 194), before rolling his Focus Power test the character may spend one Fate Point to add an additional 1d5 to the effective psy rating of the power. Channelling such vast amounts of power is dangerous, however, and so he adds +30 to rolls on Table 6–2: Psychic Phenomena when he makes as a result of this talent.
 
 <!-- page 134 -->
 
 #### WarP loCk
 
-Tier: 3 Prerequisites: Psy rating, Strong Minded, Willpower 50 Aptitudes: Willpower, Psyker The Acolyte has learned to swiftly cut himself offfrom the Warp to protect himself from harm. Once per game session, he may ignore the Psychic Phenomena he has rolled (including the Perils of the Warp result on Table 6–2: Psychic Phenomena, see page 196), completely negating its effects. Such rapid dislocation from the Warp, though, is stressful and traumatic to his mind. He suffers 1d5 Energy damage to the Head location (not reduced by Armour or Toughness) as a result, and cannot make any Focus Power tests or sustain other psychic powers until the beginning of his next turn.
+Tier: 3
+
+Prerequisites: Psy rating, Strong Minded, Willpower 50
+
+Aptitudes: Willpower, Psyker
+
+The Acolyte has learned to swiftly cut himself offfrom the Warp to protect himself from harm. Once per game session, he may ignore the Psychic Phenomena he has rolled (including the Perils of the Warp result on Table 6–2: Psychic Phenomena, see page 196), completely negating its effects. Such rapid dislocation from the Warp, though, is stressful and traumatic to his mind. He suffers 1d5 Energy damage to the Head location (not reduced by Armour or Toughness) as a result, and cannot make any Focus Power tests or sustain other psychic powers until the beginning of his next turn.
 
 #### WarP sense
 
-Tier: 1 Prerequisites: Perception 30, Psy rating, Psyniscience Aptitudes: Perception, Psyker The Acolyte’s senses have evolved to perceive the Warp in parallel with the physical world. The character can use the Psyniscience Skill as a Free Action instead of as a Half Action. He can also passively detect psychic effects and entities without the need to actively seek them out. Whenever the character could detect such a Warp signature or a creature, the GM can allow him to make a Psyniscience skill test to detect it, in the same way he could use Awareness to spot an ambush without knowing it is there.
+Tier: 1
+
+Prerequisites: Perception 30, Psy rating, Psyniscience
+
+Aptitudes: Perception, Psyker
+
+The Acolyte’s senses have evolved to perceive the Warp in parallel with the physical world. The character can use the Psyniscience Skill as a Free Action instead of as a Half Action. He can also passively detect psychic effects and entities without the need to actively seek them out. Whenever the character could detect such a Warp signature or a creature, the GM can allow him to make a Psyniscience skill test to detect it, in the same way he could use Awareness to spot an ambush without knowing it is there.
 
 #### WeaPon-teCh
 
-Tier: 1 Prerequisites: Intelligence 40, Tech Use +10 Aptitudes: Intelligence, Tech The Acolyte calls upon the blessings of the Omnissiah, channelling his faith into his weapon and performing armament rituals to more readily smite his foes. Once per combat encounter, as a Free Action, this character may enhance any Melta, Plasma, Power, or Exotic weapon he is personally wielding. This increases the weapon’s damage and penetration by an amount equal to the character’s Intelligence bonus until the end of the round.
+Tier: 1
+
+Prerequisites: Intelligence 40, Tech Use +10
+
+Aptitudes: Intelligence, Tech
+
+The Acolyte calls upon the blessings of the Omnissiah, channelling his faith into his weapon and performing armament rituals to more readily smite his foes. Once per combat encounter, as a Free Action, this character may enhance any Melta, Plasma, Power, or Exotic weapon he is personally wielding. This increases the weapon’s damage and penetration by an amount equal to the character’s Intelligence bonus until the end of the round.
 
 #### WeaPon training
 
-Tier: 1 Prerequisite: None Specialisations: Bolt, Chain, Flame, Heavy, Las, Launcher, Melta, Plasma, Power, Low-Tech, Shock, and Solid Projectile Aptitudes: General, Finesse The Acolyte can use all weapons with Class: Pistol, Basic, Melee, Throwing, and Vehicle within the group he has selected with this talent. When a character attempts to use a weapon he does not have the correct Weapon Training talent for, he suffers a –20 penalty to any relevant Weapon Skill or Ballistic Skill test. The character can only use weapons with Class: Heavy without suffering the –20 penalty if he has both Weapon Training in the appropriate group and Weapon Training (Heavy). This talent can be taken more than once, each time with a different Specialisation. Note that a character without the Weapon Training (Low-Tech) talent operating a weapon that functions as a Low-Tech weapon in certain circumstances does not suffer this penalty, so long as he has the applicable Weapon Training talent for the weapon (Power for a power sword, for example).
+Tier: 1
+
+Prerequisite: None
+
+Specialisations: Bolt, Chain, Flame, Heavy, Las, Launcher, Melta, Plasma, Power, Low-Tech, Shock, and Solid Projectile
+
+Aptitudes: General, Finesse
+
+The Acolyte can use all weapons with Class: Pistol, Basic, Melee, Throwing, and Vehicle within the group he has selected with this talent. When a character attempts to use a weapon he does not have the correct Weapon Training talent for, he suffers a –20 penalty to any relevant Weapon Skill or Ballistic Skill test. The character can only use weapons with Class: Heavy without suffering the –20 penalty if he has both Weapon Training in the appropriate group and Weapon Training (Heavy). This talent can be taken more than once, each time with a different Specialisation. Note that a character without the Weapon Training (Low-Tech) talent operating a weapon that functions as a Low-Tech weapon in certain circumstances does not suffer this penalty, so long as he has the applicable Weapon Training talent for the weapon (Power for a power sword, for example).
 
 #### WhirlWind of death
 
-Tier: 2 Prerequisite: Weapon Skill 40 Aptitudes: Weapon Skill, Finesse When facing massed opponents in close quarters, the Acolyte becomes a streak of blows, moving, hacking, gutting, and beheading his enemies with ceaseless fury. As a Half Action, the character may make one Standard Attack action (see page 224) with a melee weapon against a foe, plus one additional Standard Attack action with the same weapon targeting each other foe also engaged in melee combat with the character beyond the first (to a maximum number of attacks up to his Weapon Skill bonus).
+Tier: 2
+
+Prerequisite: Weapon Skill 40
+
+Aptitudes: Weapon Skill, Finesse
+
+When facing massed opponents in close quarters, the Acolyte becomes a streak of blows, moving, hacking, gutting, and beheading his enemies with ceaseless fury. As a Half Action, the character may make one Standard Attack action (see page 224) with a melee weapon against a foe, plus one additional Standard Attack action with the same weapon targeting each other foe also engaged in melee combat with the character beyond the first (to a maximum number of attacks up to his Weapon Skill bonus).
 
 <!-- page 135 -->
 
@@ -7257,7 +7979,11 @@ All psychic powers fall under one of the many psychic disciplines, and are organ
 
 #### PoWer format
 
-Each psychic power is presented using the following format: Name: The power’s name. Value: This number represents the amount of experience required to learn the power. Psychic powers are purchased with experience points. Prerequisite: Some techniques require the psyker to have first learnt other ways to use his abilities. He must possess the powers (or other prerequisites) listed in order to learn the power. Action: The Focus Power action (see page 221) required to activate the power. This is usually a Free Action, Half Action, Full Action, Reaction, or an Extended Action. Focus Power: This states the characteristic used in Focus Power tests to activate this power (normally Willpower, but occasionally other characteristics are used), and whether the Focus Power test is Opposed. The difficulty of the power is also noted here. Range: The range at which the power can be used is usually expressed in metres or kilometres, multiplied by the PR at which the power was used. If the range is a radius, this is always measured with the psyker at its centre. Radius applies to a sphere around the psyker and so will extend up, down, and in every other direction. Sustained: This states whether the power can be sustained (see page 198), and what action is required to sustain the power. This entry will always be one of the following: No, Free Action, Half Action, or Full Action. Subtype: This denotes the specific action subtypes for the Focus Power test of the power. For more information on action subtypes see page 218. Effect: This details the power’s rules, including variables that the psyker’s effective psy rating, or the degrees of success from the Focus Power test, have on the power’s final strength. Whenever a power’s description refers to the psyker’s psy rating, it means the psyker’s effective psy rating for the power, not his base psy rating. Psychic Phenomena: Some unusual powers cause alternate or additional Psychic Phenomena. If the power uses only the normal Psychic Phenomena rules, this section will be absent.
+Each psychic power is presented using the following format: Name: The power’s name. Value: This number represents the amount of experience required to learn the power. Psychic powers are purchased with experience points.
+
+Prerequisite: Some techniques require the psyker to have first learnt other ways to use his abilities. He must possess the powers (or other prerequisites) listed in order to learn the power.
+
+Action: The Focus Power action (see page 221) required to activate the power. This is usually a Free Action, Half Action, Full Action, Reaction, or an Extended Action. Focus Power: This states the characteristic used in Focus Power tests to activate this power (normally Willpower, but occasionally other characteristics are used), and whether the Focus Power test is Opposed. The difficulty of the power is also noted here. Range: The range at which the power can be used is usually expressed in metres or kilometres, multiplied by the PR at which the power was used. If the range is a radius, this is always measured with the psyker at its centre. Radius applies to a sphere around the psyker and so will extend up, down, and in every other direction. Sustained: This states whether the power can be sustained (see page 198), and what action is required to sustain the power. This entry will always be one of the following: No, Free Action, Half Action, or Full Action. Subtype: This denotes the specific action subtypes for the Focus Power test of the power. For more information on action subtypes see page 218. Effect: This details the power’s rules, including variables that the psyker’s effective psy rating, or the degrees of success from the Focus Power test, have on the power’s final strength. Whenever a power’s description refers to the psyker’s psy rating, it means the psyker’s effective psy rating for the power, not his base psy rating. Psychic Phenomena: Some unusual powers cause alternate or additional Psychic Phenomena. If the power uses only the normal Psychic Phenomena rules, this section will be absent.
 
 <!-- page 201 -->
 
@@ -7267,23 +7993,43 @@ Artists of living flesh, Biomancers can push their own bodies beyond human limit
 
 #### enfeeble
 
-The psyker lashes at his target with tendrils of Warp energy. The vile power quickly strips the victim of vitality, draining its spirit with every caress. Value: 100 xp Prerequisite: Toughness 35 Action: Half Action Focus Power: Challenging (+0) Opposed Willpower test Range: 20 metres x psy rating Sustained: Half Action Subtype: Attack, Concentration Effect: The psyker nominates a single target in range and line of sight who opposes this power with a Toughness test. If the target fails to resist the power, it is Stunned for one round. In addition, as long as this power remains in effect, if the target rolls doubles on any test it makes, it suffers a number of levels of Fatigue equal to half the psyker’s psy rating (rounded down). A single target can only be affected by one instance of the Enfeeble power at a time, with other usages on the same target having no further effect.
+The psyker lashes at his target with tendrils of Warp energy. The vile power quickly strips the victim of vitality, draining its spirit with every caress. Value: 100 xp
+
+Prerequisite: Toughness 35
+
+Action: Half Action Focus Power: Challenging (+0) Opposed Willpower test Range: 20 metres x psy rating Sustained: Half Action Subtype: Attack, Concentration Effect: The psyker nominates a single target in range and line of sight who opposes this power with a Toughness test. If the target fails to resist the power, it is Stunned for one round. In addition, as long as this power remains in effect, if the target rolls doubles on any test it makes, it suffers a number of levels of Fatigue equal to half the psyker’s psy rating (rounded down). A single target can only be affected by one instance of the Enfeeble power at a time, with other usages on the same target having no further effect.
 
 #### enduranCe
 
-Focussing his mind on the injured bodies of his allies, the psyker energises their biology, initiating rapid cell growth. In moments, shattered bones re-knit, gaping wounds close and heal, and the effects of combat damage disappear. Value: 300 xp Prerequisite: Toughness 30 Action: Half Action Focus Power: Difficult (–10) Willpower test Range: 3 metres x psy rating radius Sustained: No Subtype: Concentration Effect: A number of allies in range equal to the psyker’s psy rating, plus the psyker himself, recover wounds equal to half the psyker’s psy rating, rounded up. They can also immediately overcome the effects of Pinning. This power is incredibly taxing and requires at least 12 hours of recovery before it may be used again.
+Focussing his mind on the injured bodies of his allies, the psyker energises their biology, initiating rapid cell growth. In moments, shattered bones re-knit, gaping wounds close and heal, and the effects of combat damage disappear. Value: 300 xp
+
+Prerequisite: Toughness 30
+
+Action: Half Action Focus Power: Difficult (–10) Willpower test Range: 3 metres x psy rating radius Sustained: No Subtype: Concentration Effect: A number of allies in range equal to the psyker’s psy rating, plus the psyker himself, recover wounds equal to half the psyker’s psy rating, rounded up. They can also immediately overcome the effects of Pinning. This power is incredibly taxing and requires at least 12 hours of recovery before it may be used again.
 
 #### haemorrhage
 
-Drawing on his mastery of the living body, the biomancer accelerates his victim’s heart rate beyond the bounds of biological possibility. Betrayed by his own body, the target’s blood boils over, flooding his brain and bursting his over-taxed veins. Those nearby have their own hearts caught in the unnatural rhythm, suffering the same fate. Value: 400 xp Prerequisite: Psy rating 4 Action: Half Action Focus Power: Difficult (–10) Opposed Willpower test Range: 10 metres x psy rating Sustained: No Subtype: Attack, Concentration Effect: The psyker nominates a single target in range and line of sight who opposes this power with a Toughness test. If the target fails to resist the power, it suffers Energy damage equal to the psyker’s psy rating, plus one additional damage per degree of failure on its Toughness test; this damage ignores Toughness bonus and Armour. If this damage successfully kills the target, the psyker may immediately recast this psychic power as a Free Action on any legal target within 5 metres of the original target.
+Drawing on his mastery of the living body, the biomancer accelerates his victim’s heart rate beyond the bounds of biological possibility. Betrayed by his own body, the target’s blood boils over, flooding his brain and bursting his over-taxed veins. Those nearby have their own hearts caught in the unnatural rhythm, suffering the same fate. Value: 400 xp
+
+Prerequisite: Psy rating 4
+
+Action: Half Action Focus Power: Difficult (–10) Opposed Willpower test Range: 10 metres x psy rating Sustained: No Subtype: Attack, Concentration Effect: The psyker nominates a single target in range and line of sight who opposes this power with a Toughness test. If the target fails to resist the power, it suffers Energy damage equal to the psyker’s psy rating, plus one additional damage per degree of failure on its Toughness test; this damage ignores Toughness bonus and Armour. If this damage successfully kills the target, the psyker may immediately recast this psychic power as a Free Action on any legal target within 5 metres of the original target.
 
 #### invigourate
 
-The psyker draws upon the energies of the Warp to galvanise the flesh, a possibly hazardous endeavour but one that can be essential to continue the warband’s efforts. Newly empowered, the Acolytes can continue afresh. Value: 100 xp Prerequisite: Toughness 30 Action: Half Action Focus Power: Challenging (+0) Willpower test Range: 1 metre Sustained: No Subtype: Concentration Effect: The psyker can remove a number of levels of Fatigue from himself and allies within range. He can chose how many levels to reduce per character, but the sum of all levels removed from all characters cannot exceed his psy rating. This power is very taxing and requires at least 12 hours of recovery before it can be used again.
+The psyker draws upon the energies of the Warp to galvanise the flesh, a possibly hazardous endeavour but one that can be essential to continue the warband’s efforts. Newly empowered, the Acolytes can continue afresh. Value: 100 xp
+
+Prerequisite: Toughness 30
+
+Action: Half Action Focus Power: Challenging (+0) Willpower test Range: 1 metre Sustained: No Subtype: Concentration Effect: The psyker can remove a number of levels of Fatigue from himself and allies within range. He can chose how many levels to reduce per character, but the sum of all levels removed from all characters cannot exceed his psy rating. This power is very taxing and requires at least 12 hours of recovery before it can be used again.
 
 #### iron arm
 
-The psyker’s flesh transforms, hardening into a slick, living metal, weighing him down but also rendering him incredibly resistant. His new form allows him to shrug offsmall arms fire and crush his enemies with his bare hands. Value: 400 xp Prerequisites: Strength 35, Toughness 35 Action: Half Action Focus Power: Hard (–20) Willpower test Range: Self Sustained: Free Action Subtype: Concentration Effect: While this power is in effect, the psyker gains the Unnatural Toughness and Unnatural Strength traits with ratings equal to half his psy rating, rounded up. However, his flesh’s sturdier form weighs the psyker down, causing him to suffer a –10 penalty to his Agility characteristic while the power is in effect.
+The psyker’s flesh transforms, hardening into a slick, living metal, weighing him down but also rendering him incredibly resistant. His new form allows him to shrug offsmall arms fire and crush his enemies with his bare hands. Value: 400 xp
+
+Prerequisites: Strength 35, Toughness 35
+
+Action: Half Action Focus Power: Hard (–20) Willpower test Range: Self Sustained: Free Action Subtype: Concentration Effect: While this power is in effect, the psyker gains the Unnatural Toughness and Unnatural Strength traits with ratings equal to half his psy rating, rounded up. However, his flesh’s sturdier form weighs the psyker down, causing him to suffer a –10 penalty to his Agility characteristic while the power is in effect.
 
 <!-- page 202 -->
 
@@ -7307,7 +8053,11 @@ psy rating 5
 
 #### life leeCh
 
-The psyker latches on to his target’s life force and tears it from the hapless victim’s body. The psyker absorbs this stolen essence, using it to reinvigourate and bolster his own flesh. Value: 400 xp Prerequisite: Toughness 40 Action: Full Action Focus Power: Opposed Difficult (–10) Willpower test Range: 10 metres x psy rating Sustained: Free Action Subtype: Attack, Concentration
+The psyker latches on to his target’s life force and tears it from the hapless victim’s body. The psyker absorbs this stolen essence, using it to reinvigourate and bolster his own flesh. Value: 400 xp
+
+Prerequisite: Toughness 40
+
+Action: Full Action Focus Power: Opposed Difficult (–10) Willpower test Range: 10 metres x psy rating Sustained: Free Action Subtype: Attack, Concentration
 
 #### Invigourate
 
@@ -7357,11 +8107,19 @@ Effect: The psyker nominates a single target in range and line of sight who oppo
 
 #### shaPe flesh
 
-Powerful biomancers are able to bend the living body to their will with great finesse. At the heights of ability, a psyker can mould flesh with an expertise any sculptor would envy. Value: 200 xp Prerequisites: Perception 35, Toughness 30 Action: Full Action Focus Power: Ordinary (+10) Willpower test Range: 1 metre Sustained: Free Action Subtype: Concentration Effect: The psyker chooses himself or an organic target that he can physically touch. The target’s physical appearance changes to a new form of the psyker’s choosing for the duration of the power. The amount and precision of the alterations depend on the final psy rating used. Following are some broad guidelines, but GMs can further alter the range of the power as needed. • PR 1–3: The psyker can alter subtle flesh shapes, tones, and colours to distort the appearance of the target. He does not have direct control over what the end result looks like. • PR 4–6: The psyker can alter flesh, hair, eyes, and any other physical features. He can choose how the features will be altered, but does not have the precision to mimic others. • PR 7–9: The psyker can change any physical feature of the target to resemble another individual. However, the psyker must have a pic record of the individual, or have seen him before. • PR 10+: The psyker can shape his target to exactly mimic another individual. Additionally, he can use the power to morph the target into a form that no longer appears human. All tests to identify the target’s true identity suffer a penalty equal to 5 x PR for the duration of the power. The effects of the power on a target other than the psyker remain in effect for the duration of the power, regardless of how far away from the psyker the target becomes.
+Powerful biomancers are able to bend the living body to their will with great finesse. At the heights of ability, a psyker can mould flesh with an expertise any sculptor would envy. Value: 200 xp
+
+Prerequisites: Perception 35, Toughness 30
+
+Action: Full Action Focus Power: Ordinary (+10) Willpower test Range: 1 metre Sustained: Free Action Subtype: Concentration Effect: The psyker chooses himself or an organic target that he can physically touch. The target’s physical appearance changes to a new form of the psyker’s choosing for the duration of the power. The amount and precision of the alterations depend on the final psy rating used. Following are some broad guidelines, but GMs can further alter the range of the power as needed. • PR 1–3: The psyker can alter subtle flesh shapes, tones, and colours to distort the appearance of the target. He does not have direct control over what the end result looks like. • PR 4–6: The psyker can alter flesh, hair, eyes, and any other physical features. He can choose how the features will be altered, but does not have the precision to mimic others. • PR 7–9: The psyker can change any physical feature of the target to resemble another individual. However, the psyker must have a pic record of the individual, or have seen him before. • PR 10+: The psyker can shape his target to exactly mimic another individual. Additionally, he can use the power to morph the target into a form that no longer appears human. All tests to identify the target’s true identity suffer a penalty equal to 5 x PR for the duration of the power. The effects of the power on a target other than the psyker remain in effect for the duration of the power, regardless of how far away from the psyker the target becomes.
 
 #### smite
 
-Drawing on the electric field of his own body, the psyker projects crackling bolts of bio-lightning, transforming his very life force into destructive energy. Diviners often claim that one can tell much about the state of a biomancer’s soul from the colour and appearance of this power. Value: 200 xp Prerequisite: Willpower 40 Action: Half Action Focus Power: Challenging (+0) Willpower test Range: 20 metres x psy rating Sustained: No Subtype: Attack, Concentration
+Drawing on the electric field of his own body, the psyker projects crackling bolts of bio-lightning, transforming his very life force into destructive energy. Diviners often claim that one can tell much about the state of a biomancer’s soul from the colour and appearance of this power. Value: 200 xp
+
+Prerequisite: Willpower 40
+
+Action: Half Action Focus Power: Challenging (+0) Willpower test Range: 20 metres x psy rating Sustained: No Subtype: Attack, Concentration
 
 psyChiC barrage S M I t e
 
@@ -7371,7 +8129,11 @@ rng 20m X pr dMg 1d10+pr (E) pen 4
 
 #### WarP sPeed
 
-Tapping into the power of the Empyrean, the psyker suffuses his body with energy, pushing himself beyond physical limits. While under the effects of this power, the psyker moves with unbelievable speed, ensuring that no heretic is swift enough to escape justice. Value: 500 xp Prerequisite: Psy rating 5 Action: Half Action Focus Power: Difficult (–10) Willpower test Range: Self Sustained: Free Action Subtype: Concentration Effect: The psyker gains the Unnatural Weapon Skill, Unnatural Ballistic Skill, and Unnatural Agility traits, all at values equal to his psy rating.
+Tapping into the power of the Empyrean, the psyker suffuses his body with energy, pushing himself beyond physical limits. While under the effects of this power, the psyker moves with unbelievable speed, ensuring that no heretic is swift enough to escape justice. Value: 500 xp
+
+Prerequisite: Psy rating 5
+
+Action: Half Action Focus Power: Difficult (–10) Willpower test Range: Self Sustained: Free Action Subtype: Concentration Effect: The psyker gains the Unnatural Weapon Skill, Unnatural Ballistic Skill, and Unnatural Agility traits, all at values equal to his psy rating.
 
 <!-- page 204 -->
 
@@ -7381,25 +8143,45 @@ Perhaps the most ancient of psychic disciplines, divination foretells the future
 
 #### foreboding
 
-The psyker gains an unnatural sixth sense. With this inexplicable insight, he knows how and where his enemies will attack, dodging blows and lasblasts with contemptuous and frightening ease. Value: 200 xp Prerequisite: Psyniscience rank 1 Action: Reaction Focus Power: Difficult (–10) Perception test Range: Self Sustained: No Subtype: Concentration Effect: In any situation where the psyker would be called upon to make an Evasion test, he may instead attempt to use this power. If the power is successful, the psyker avoids the attack exactly as if he has passed an Evasion test with the number of degrees of success he scored on the Focus Power test.
+The psyker gains an unnatural sixth sense. With this inexplicable insight, he knows how and where his enemies will attack, dodging blows and lasblasts with contemptuous and frightening ease. Value: 200 xp
+
+Prerequisite: Psyniscience rank 1
+
+Action: Reaction Focus Power: Difficult (–10) Perception test Range: Self Sustained: No Subtype: Concentration Effect: In any situation where the psyker would be called upon to make an Evasion test, he may instead attempt to use this power. If the power is successful, the psyker avoids the attack exactly as if he has passed an Evasion test with the number of degrees of success he scored on the Focus Power test.
 
 #### foreWarning
 
-Foreseeing his foes’ intentions, the psyker taps into the Warp and, like dropping a small pebble into a pool, sends ripples to slightly shift the course of events. Without moving a muscle, the psyker saves his ally from certain injury and leaves his enemy baffled. Value: 400 xp Prerequisite: Perception 50 Action: Half Action Focus Power: Challenging (+0) Psyniscience test Range: 3 metres x psy rating radius Sustained: Free Action Subtype: Concentration Effect: For the duration of this power, a number of allies within range equal to the psyker’s psy rating, plus the psyker himself, gain a bonus to all Evasion tests equal to twice the psyker’s psy rating. Allies affected by this power lose its benefits as soon as they move out of range.
+Foreseeing his foes’ intentions, the psyker taps into the Warp and, like dropping a small pebble into a pool, sends ripples to slightly shift the course of events. Without moving a muscle, the psyker saves his ally from certain injury and leaves his enemy baffled. Value: 400 xp
+
+Prerequisite: Perception 50
+
+Action: Half Action Focus Power: Challenging (+0) Psyniscience test Range: 3 metres x psy rating radius Sustained: Free Action Subtype: Concentration Effect: For the duration of this power, a number of allies within range equal to the psyker’s psy rating, plus the psyker himself, gain a bonus to all Evasion tests equal to twice the psyker’s psy rating. Allies affected by this power lose its benefits as soon as they move out of range.
 
 #### misfortune
 
-Twisting fate, the psyker focuses his inner eye to ensure that his foe suffers every possible calamity that ill-fortune could provide. From embarrassing mishaps to life-and-death struggles, chance itself betrays the target at every turn. Value: 300 xp Prerequisite: Willpower 45 Action: Half Action Focus Power: Difficult (–10) Opposed Willpower test Range: 20 metres x psy rating Sustained: Free Action Subtype: Attack, Concentration
+Twisting fate, the psyker focuses his inner eye to ensure that his foe suffers every possible calamity that ill-fortune could provide. From embarrassing mishaps to life-and-death struggles, chance itself betrays the target at every turn. Value: 300 xp
+
+Prerequisite: Willpower 45
+
+Action: Half Action Focus Power: Difficult (–10) Opposed Willpower test Range: 20 metres x psy rating Sustained: Free Action Subtype: Attack, Concentration
 
 Effect: The psyker nominates a single target in range and line of sight who opposes this power with a Willpower test. If the target fails to resist the power, misfortune follows it wherever it goes. For the duration of this power, the target’s Armour points are reduced in all locations by half the psyker’s psy rating, rounded up. The target’s weapons also jam on any attack in which they fail to hit their target.
 
 #### PerfeCt timing
 
-So accurate are the diviner’s premonitions, that he can predict the exact moment his foe will expose himself as a target. Further, the psyker can forge a link with his allies, momentarily intertwining their fortunes, so that they might fire in perfect unison, already squeezing their weapons’ triggers before the foe is aware. Value: 300 xp Prerequisite: Perception 55 Action: Half Action Focus Power: Difficult (–10) Psyniscience test Range: 3 metres x psy rating radius Sustained: Half Action Subtype: Concentration Effect: For the duration of this power, the psyker and a number of allies equal to his psy rating within range, ignore the effects of cover when firing on a target. If their attacks would strike a Hit Location on the enemy that would benefit from cover, that benefit is ignored. Allies affected by this power lose its benefits as soon as they move out of range.
+So accurate are the diviner’s premonitions, that he can predict the exact moment his foe will expose himself as a target. Further, the psyker can forge a link with his allies, momentarily intertwining their fortunes, so that they might fire in perfect unison, already squeezing their weapons’ triggers before the foe is aware. Value: 300 xp
+
+Prerequisite: Perception 55
+
+Action: Half Action Focus Power: Difficult (–10) Psyniscience test Range: 3 metres x psy rating radius Sustained: Half Action Subtype: Concentration Effect: For the duration of this power, the psyker and a number of allies equal to his psy rating within range, ignore the effects of cover when firing on a target. If their attacks would strike a Hit Location on the enemy that would benefit from cover, that benefit is ignored. Allies affected by this power lose its benefits as soon as they move out of range.
 
 #### PreCognition
 
-In one of the most viscerally intense applications of the Divination discipline, the psyker witnesses solid and perfectly lifelike visions of his own future. Peering into moments yet to come, he can use this information to ensure or avoid future fates. Value: 400 xp Prerequisites: Perception 45, Willpower 45 Action: Full Action Focus Power: Hard (–20) Psyniscience test Range: 5 metres x psy rating radius Sustained: No Subtype: Concentration Effect: The psyker gains a number of re-rolls equal to his psy rating that last until the beginning of the his next turn. For the duration of that round, whenever the psyker or an ally in range makes a test or damage roll, the psyker may spend one of the rerolls to allow that ally to re-roll all dice involved in the roll. If the psyker is killed or rendered Unconscious before the beginning of his next turn, all remaining re-rolls are lost.
+In one of the most viscerally intense applications of the Divination discipline, the psyker witnesses solid and perfectly lifelike visions of his own future. Peering into moments yet to come, he can use this information to ensure or avoid future fates. Value: 400 xp
+
+Prerequisites: Perception 45, Willpower 45
+
+Action: Full Action Focus Power: Hard (–20) Psyniscience test Range: 5 metres x psy rating radius Sustained: No Subtype: Concentration Effect: The psyker gains a number of re-rolls equal to his psy rating that last until the beginning of the his next turn. For the duration of that round, whenever the psyker or an ally in range makes a test or damage roll, the psyker may spend one of the rerolls to allow that ally to re-roll all dice involved in the roll. If the psyker is killed or rendered Unconscious before the beginning of his next turn, all remaining re-rolls are lost.
 
 <!-- page 205 -->
 
@@ -7409,11 +8191,19 @@ Some Divination powers allow a psyker to see visions of the past or future. Beca
 
 #### PresCienCe
 
-The psyker sees brief, fuzzy flashes into his immediate future, which he can use to guide the warband’s aim against their enemies. Though the glimpses are short, such foretelling can mean the difference between life and death when in combat. Value: 200 xp Prerequisite: Psyniscience Rank 1 Action: Half Action Focus Power: Challenging (+0) Psyniscience test Range: 3 metres x psy rating radius Sustained: Half Action Subtype: Concentration Effect: For the duration of this power, the psyker and a number of allies equal to his psy rating within range, gain a bonus to their Weapon Skill and Ballistic Skill tests equal to twice the psyker’s psy rating. Allies affected by this power lose its benefit as soon as they move out of range.
+The psyker sees brief, fuzzy flashes into his immediate future, which he can use to guide the warband’s aim against their enemies. Though the glimpses are short, such foretelling can mean the difference between life and death when in combat. Value: 200 xp
+
+Prerequisite: Psyniscience Rank 1
+
+Action: Half Action Focus Power: Challenging (+0) Psyniscience test Range: 3 metres x psy rating radius Sustained: Half Action Subtype: Concentration Effect: For the duration of this power, the psyker and a number of allies equal to his psy rating within range, gain a bonus to their Weapon Skill and Ballistic Skill tests equal to twice the psyker’s psy rating. Allies affected by this power lose its benefit as soon as they move out of range.
 
 #### sCrier's gaZe
 
-The most accomplished diviners are not only able to see into the future, but also the present. Unbound by the limits of mere physical vision, his mind peers far and wide, with little able to hide from his sight. Value: 200 xp Prerequisite: Psyniscience rank 2 Action: Special Focus Power: Challenging (+0) Psyniscience test Range: Self Sustained: No Subtype: Concentration Effect: To begin the ritual, the psyker must spend at least thirty minutes using assorted psychic foci to concentrate his vision— drawing Tarot cards, casting runes, gazing deep into fire, or other methods as varied as the stars of the Imperium. At the end of this time, he makes his Focus Power test to project his vision over the area, with the GM revealing information based on the degrees of success, as described on Table 6–4: Scrier’s Gaze Results.
+The most accomplished diviners are not only able to see into the future, but also the present. Unbound by the limits of mere physical vision, his mind peers far and wide, with little able to hide from his sight. Value: 200 xp
+
+Prerequisite: Psyniscience rank 2
+
+Action: Special Focus Power: Challenging (+0) Psyniscience test Range: Self Sustained: No Subtype: Concentration Effect: To begin the ritual, the psyker must spend at least thirty minutes using assorted psychic foci to concentrate his vision— drawing Tarot cards, casting runes, gazing deep into fire, or other methods as varied as the stars of the Imperium. At the end of this time, he makes his Focus Power test to project his vision over the area, with the GM revealing information based on the degrees of success, as described on Table 6–4: Scrier’s Gaze Results.
 
 ### Table 6–4: Scrier’s Gaze Results
 
@@ -7437,7 +8227,11 @@ Enemy Plans: The psyker breaks through the veil of time, seeing an area and the 
 
 #### WarP PerCePtion
 
-The psyker opens his senses to the Warp, allowing unnatural tendrils of energy to augment his own perceptions. His flesh no longer limited, he casts his gaze wider and hungrily scents prey from farther afield. Value: 100 xp Prerequisite: Willpower 35 Action: Half Action Focus Power: Challenging (+0) Psyniscience test Range: Self Sustained: Half Action Subtype: Concentration Effect: The psyker gains the Unnatural Senses (X) trait, where the X value is equal to the psy rating multiplied by 10.
+The psyker opens his senses to the Warp, allowing unnatural tendrils of energy to augment his own perceptions. His flesh no longer limited, he casts his gaze wider and hungrily scents prey from farther afield. Value: 100 xp
+
+Prerequisite: Willpower 35
+
+Action: Half Action Focus Power: Challenging (+0) Psyniscience test Range: Self Sustained: Half Action Subtype: Concentration Effect: The psyker gains the Unnatural Senses (X) trait, where the X value is equal to the psy rating multiplied by 10.
 
 <!-- page 206 -->
 
@@ -7471,7 +8265,11 @@ perception 45,WillpoWer 45
 
 #### Winding fate
 
-By touching a character or item, the psyker sees visions into that subject’s future and past. Though ghostly and laced with tendrils of Warp-smoke, these images reveal not only what was, but what is yet to be. Value: 500 xp Prerequisite: Perception 50 Action: Full Action
+By touching a character or item, the psyker sees visions into that subject’s future and past. Though ghostly and laced with tendrils of Warp-smoke, these images reveal not only what was, but what is yet to be. Value: 500 xp
+
+Prerequisite: Perception 50
+
+Action: Full Action
 
 #### Warp Perception
 
@@ -7521,11 +8319,19 @@ The most destructive discipline, pyromancy allows a psyker to control and create
 
 #### Cauterise
 
-With careful application of his powers, the psyker applies intense heat to a wound on his own flesh or to the flesh of an ally, quenching the flow of blood. The effect is quite painful, but certainly preferable to bleeding to death. The use of this power generates a focused and intense heat that rivals advanced medicae equipment, and certainly far exceeds the effects of ordinary battlefield cauterisations. Value: 300 xp Prerequisite: Willpower 45 Action: Half Action Focus Power: Routine (+20) Willpower test Range: 1 metre Sustained: No Subtype: Concentration Effect: The psyker chooses himself or another character he can physically touch. If the target is suffering from Blood Loss, successfully using the power removes that condition.
+With careful application of his powers, the psyker applies intense heat to a wound on his own flesh or to the flesh of an ally, quenching the flow of blood. The effect is quite painful, but certainly preferable to bleeding to death. The use of this power generates a focused and intense heat that rivals advanced medicae equipment, and certainly far exceeds the effects of ordinary battlefield cauterisations. Value: 300 xp
+
+Prerequisite: Willpower 45
+
+Action: Half Action Focus Power: Routine (+20) Willpower test Range: 1 metre Sustained: No Subtype: Concentration Effect: The psyker chooses himself or another character he can physically touch. If the target is suffering from Blood Loss, successfully using the power removes that condition.
 
 #### flame breath
 
-Using his body as a conduit for his Warp-drawn power, the psyker expels a torrent of flame from his mouth and eyes. Even his allies can find the sight terrifying as his foes are burned with his unnatural exhalations. Value: 300 xp Prerequisite: Psy rating 3 Action: Half Action Focus Power: Challenging (+0) Willpower test Range: 20 metres x psy rating Sustained: No Subtype: Attack
+Using his body as a conduit for his Warp-drawn power, the psyker expels a torrent of flame from his mouth and eyes. Even his allies can find the sight terrifying as his foes are burned with his unnatural exhalations. Value: 300 xp
+
+Prerequisite: Psy rating 3
+
+Action: Half Action Focus Power: Challenging (+0) Willpower test Range: 20 metres x psy rating Sustained: No Subtype: Attack
 
 psyChiC barrage f l A M e B r e A t h
 
@@ -7535,7 +8341,11 @@ rng 20m X pr dMg 1d10+2+2Xpr (E) pen 0
 
 #### fiery form
 
-Unnatural flame engulfs the psyker’s entire body. He is cloaked in sheets of fire that somehow do not harm him, but burns any nearby with horrifying results. Value: 400 xp Prerequisite: Psy rating 4 Action: Half Action Focus Power: Difficult (–10) Willpower test Range: Self Sustained: Half Action Subtype: Concentration Effect: While this power is in effect, all of the psyker’s melee attacks deal additional Energy damage equal to his psy rating and gain the Flame quality. In addition, at the end of each of the psyker’s turns in which he sustains this power, he emits a Psychic Blast centred on his location. Each character within the area of the blast, with the exception of the psyker himself, are struck.
+Unnatural flame engulfs the psyker’s entire body. He is cloaked in sheets of fire that somehow do not harm him, but burns any nearby with horrifying results. Value: 400 xp
+
+Prerequisite: Psy rating 4
+
+Action: Half Action Focus Power: Difficult (–10) Willpower test Range: Self Sustained: Half Action Subtype: Concentration Effect: While this power is in effect, all of the psyker’s melee attacks deal additional Energy damage equal to his psy rating and gain the Flame quality. In addition, at the end of each of the psyker’s turns in which he sustains this power, he emits a Psychic Blast centred on his location. Each character within the area of the blast, with the exception of the psyker himself, are struck.
 
 psyChiC blasT f I e r y f o r M
 
@@ -7545,7 +8355,11 @@ rng (sElf) dMg 1d10+pr (E) pen 0
 
 #### fire shield
 
-With but a gesture, the psyker summons a wall of shimmering, unnatural fire in the air before him. Any who would strike the pyromancer must contend with fiery retribution, as flames leap outward, travelling in reverse down the path of the bullet or lasbolt to strike the psyker’s assailant. Value: 300 xp Prerequisite: Agility 40 Action: Half Action Focus Power: Challenging (+0) Willpower test Range: 20 metres x psy rating Sustained: Free Action Subtype: Concentration Effect: While this power is in effect, any character in range and line of sight that successfully strikes the psyker with an attack immediately suffers Energy damage equal to the psyker’s psy rating. The degrees of success on this attack are equal to those from the Focus Power test, and the inflicted damage is not reduced by Armour or Toughness bonus.
+With but a gesture, the psyker summons a wall of shimmering, unnatural fire in the air before him. Any who would strike the pyromancer must contend with fiery retribution, as flames leap outward, travelling in reverse down the path of the bullet or lasbolt to strike the psyker’s assailant. Value: 300 xp
+
+Prerequisite: Agility 40
+
+Action: Half Action Focus Power: Challenging (+0) Willpower test Range: 20 metres x psy rating Sustained: Free Action Subtype: Concentration Effect: While this power is in effect, any character in range and line of sight that successfully strikes the psyker with an attack immediately suffers Energy damage equal to the psyker’s psy rating. The degrees of success on this attack are equal to those from the Focus Power test, and the inflicted damage is not reduced by Armour or Toughness bonus.
 
 psyChiC bolT f I r e S h I e l D
 
@@ -7591,7 +8405,11 @@ from target
 
 #### inferno
 
-Focussing his power, the psyker ignites the very atmosphere surrounding his target, placing his foe in the midst of a sudden and violent conflagration. Value: 500 xp Prerequisite: Psy rating 5 Action: Half Action Focus Power: Difficult (–10) Willpower test
+Focussing his power, the psyker ignites the very atmosphere surrounding his target, placing his foe in the midst of a sudden and violent conflagration. Value: 500 xp
+
+Prerequisite: Psy rating 5
+
+Action: Half Action Focus Power: Difficult (–10) Willpower test
 
 100 xp
 
@@ -7647,11 +8465,19 @@ rng 10m X pr dMg 2d10+3Xpr (E) pen 0
 
 #### maniPulate flame
 
-Reaching out with his mind, the psyker grasps nearby flame and moulds it to his desire. The flames dance to his tune, moving to untouched areas or falling quiet at their master’s command. Value: 100 xp Prerequisite: Willpower 35 Action: Half Action Focus Power: Routine (+20) Willpower test Range: 10 metres x psy rating Sustained: Half Action Subtype: Attack Effect: The psyker chooses a patch of fire in range and line of sight with a radius no greater than PR metres. Each round, he can either extinguish or control the fire. If he extinguishes the fire, this power ends and the fire goes out. If he controls the fire, he can move it up to a number of metres equal to his psy rating per round along a flammable surface.
+Reaching out with his mind, the psyker grasps nearby flame and moulds it to his desire. The flames dance to his tune, moving to untouched areas or falling quiet at their master’s command. Value: 100 xp
+
+Prerequisite: Willpower 35
+
+Action: Half Action Focus Power: Routine (+20) Willpower test Range: 10 metres x psy rating Sustained: Half Action Subtype: Attack Effect: The psyker chooses a patch of fire in range and line of sight with a radius no greater than PR metres. Each round, he can either extinguish or control the fire. If he extinguishes the fire, this power ends and the fire goes out. If he controls the fire, he can move it up to a number of metres equal to his psy rating per round along a flammable surface.
 
 #### molten beam
 
-The pyrokine projects from his hands a blindingly bright beam of sun-hot energy. At the touch of this blazing ray, plasteel liquefies and flesh bursts into ash. Value: 400 xp Prerequisite: Psy rating 4 Action: Half Action Focus Power: Challenging (+0) Willpower test Range: 5 metres x psy rating Sustained: No Subtype: Attack
+The pyrokine projects from his hands a blindingly bright beam of sun-hot energy. At the touch of this blazing ray, plasteel liquefies and flesh bursts into ash. Value: 400 xp
+
+Prerequisite: Psy rating 4
+
+Action: Half Action Focus Power: Challenging (+0) Willpower test Range: 5 metres x psy rating Sustained: No Subtype: Attack
 
 psyChiC bolT M o l t e n B e A M
 
@@ -7661,7 +8487,11 @@ rng 5m X pr dMg 1d10+5+3Xpr (E) pen 2Xpr
 
 #### sPontaneous Combustion
 
-In one of the purest displays of his power, the psyker ignites his enemies, burning them alive. The target’s blood boils and flesh smoulders, and as the psyker’s rage reaches its pinnacle, the target’s body begins to explode in blasts of ash and flame. Value: 200 xp Prerequisite: Willpower 40 Action: Half Action Focus Power: Ordinary (+10) Willpower test Range: 20 metres x psy rating Sustained: No Subtype: Attack
+In one of the purest displays of his power, the psyker ignites his enemies, burning them alive. The target’s blood boils and flesh smoulders, and as the psyker’s rage reaches its pinnacle, the target’s body begins to explode in blasts of ash and flame. Value: 200 xp
+
+Prerequisite: Willpower 40
+
+Action: Half Action Focus Power: Ordinary (+10) Willpower test Range: 20 metres x psy rating Sustained: No Subtype: Attack
 
 psyChiC bolT S P o n t A n e o u S c o M B u S t I o n
 
@@ -7671,7 +8501,11 @@ rng 20m X pr dMg 1d10+2+2Xpr (E) pen 0
 
 #### sunburst
 
-The psyker releases a nova of fiery energy from his body. As the psyker focuses his power, a blazing aura coalesces around him, growing brighter and hotter before rapidly expanding outward in all directions. As the calm at the eye of the firestorm, the psyker is untouched, while all around him is reduced to ash and cinder. Value: 400 xp Prerequisite: Psy rating 4 Action: Half Action Focus Power: Challenging (+0) Willpower test Range: 20 metres x psy rating Sustained: No Subtype: Attack
+The psyker releases a nova of fiery energy from his body. As the psyker focuses his power, a blazing aura coalesces around him, growing brighter and hotter before rapidly expanding outward in all directions. As the calm at the eye of the firestorm, the psyker is untouched, while all around him is reduced to ash and cinder. Value: 400 xp
+
+Prerequisite: Psy rating 4
+
+Action: Half Action Focus Power: Challenging (+0) Willpower test Range: 20 metres x psy rating Sustained: No Subtype: Attack
 
 psyChiC sTorM S u n B u r S t
 
@@ -7687,7 +8521,11 @@ Through the power of the Warp, telekines translate mental impulses into physical
 
 #### assail
 
-The psyker reaches out with his mind to pluck up whatever objects are available and hurl them at his target. If there is nothing suitable nearby, the psyker can direct his mental energies directly at his foe, pounding him with bolts of invisible force. Value: 200 xp Prerequisite: Willpower 40 Action: Half Action Focus Power: Ordinary (+10) Willpower test Range: 20 metres x psy rating Sustained: No Subtype: Attack, Concentration Effect: If the psyker scores at least three degrees of success on the Focus Power test for this attack, the target is also thrown 1d5 metres away and knocked Prone. Certain especially large targets such as battle tanks, Greater Daemons, and Titans are immune to this effect at the Game Master’s discretion.
+The psyker reaches out with his mind to pluck up whatever objects are available and hurl them at his target. If there is nothing suitable nearby, the psyker can direct his mental energies directly at his foe, pounding him with bolts of invisible force. Value: 200 xp
+
+Prerequisite: Willpower 40
+
+Action: Half Action Focus Power: Ordinary (+10) Willpower test Range: 20 metres x psy rating Sustained: No Subtype: Attack, Concentration Effect: If the psyker scores at least three degrees of success on the Focus Power test for this attack, the target is also thrown 1d5 metres away and knocked Prone. Certain especially large targets such as battle tanks, Greater Daemons, and Titans are immune to this effect at the Game Master’s discretion.
 
 psyChiC bolT A S S A I l
 
@@ -7697,7 +8535,11 @@ rng 20m X pr dMg 1d10+pr (i) pen 2
 
 #### Crush
 
-Rather than using his abilities to turn inanimate objects into weapons, the telekine focuses directly on his enemy to squeeze him in an invisible fist of power. Unless the target can repel the psychokinetic assault, he is bludgeoned horridly. Even should he survive, the overwhelming psychic force nonetheless pins him in place under a tremendous weight. Value: 300 xp Prerequisite: Willpower 45 Action: Half Action Focus Power: Challenging (+0) Opposed Willpower test Range: 10 metres x psy rating Sustained: No Subtype: Attack, Concentration Effect: The psyker nominates a single target in range and line of sight who opposes this power with a Toughness test. If the target fails to resist the power, it suffers the attack below.
+Rather than using his abilities to turn inanimate objects into weapons, the telekine focuses directly on his enemy to squeeze him in an invisible fist of power. Unless the target can repel the psychokinetic assault, he is bludgeoned horridly. Even should he survive, the overwhelming psychic force nonetheless pins him in place under a tremendous weight. Value: 300 xp
+
+Prerequisite: Willpower 45
+
+Action: Half Action Focus Power: Challenging (+0) Opposed Willpower test Range: 10 metres x psy rating Sustained: No Subtype: Attack, Concentration Effect: The psyker nominates a single target in range and line of sight who opposes this power with a Toughness test. If the target fails to resist the power, it suffers the attack below.
 
 psyChiC bolT c r u S h
 
@@ -7707,11 +8549,19 @@ speCial: snare (pr/2)
 
 #### gate of infinity
 
-Though it offers no physical attack, this power is nonetheless one of the most dangerous uses of the Telekinesis discipline. With it, the psyker tears open a hole in space so that he might pass through the Warp. Others might refuse to pass through the unreal pathway, however, fearful of any proximity to the Immaterium and its terrible denizens. Value: 400 xp Prerequisite: Psy rating 5 Action: Extended Action (3) Focus Power: Hard (–20) Willpower test Range: 1 kilometres x psy rating Sustained: No Subtype: Concentration Effect: The psyker chooses a point anywhere within 5 metres times his psy rating, and opens a gate to the Immaterium at that point. He then chooses a point within range of the power, and opens an exit to the gate at that location. The psyker must be aware of the location in which he is opening the exit to the gate, either having visited it before, seen it from afar, or simply studied it on a map. The gate lasts for a number of rounds equal to the psyker’s psy rating, and has a radius in metres equal to the psyker’s psy rating as well. For the duration of the power, the two sides of the gate are linked, and any person or objects may pass between them freely provided they can fit through the gate. This power is incredibly taxing and requires at least 12 hours of recovery before it may be used again.
+Though it offers no physical attack, this power is nonetheless one of the most dangerous uses of the Telekinesis discipline. With it, the psyker tears open a hole in space so that he might pass through the Warp. Others might refuse to pass through the unreal pathway, however, fearful of any proximity to the Immaterium and its terrible denizens. Value: 400 xp
+
+Prerequisite: Psy rating 5
+
+Action: Extended Action (3) Focus Power: Hard (–20) Willpower test Range: 1 kilometres x psy rating Sustained: No Subtype: Concentration Effect: The psyker chooses a point anywhere within 5 metres times his psy rating, and opens a gate to the Immaterium at that point. He then chooses a point within range of the power, and opens an exit to the gate at that location. The psyker must be aware of the location in which he is opening the exit to the gate, either having visited it before, seen it from afar, or simply studied it on a map. The gate lasts for a number of rounds equal to the psyker’s psy rating, and has a radius in metres equal to the psyker’s psy rating as well. For the duration of the power, the two sides of the gate are linked, and any person or objects may pass between them freely provided they can fit through the gate. This power is incredibly taxing and requires at least 12 hours of recovery before it may be used again.
 
 #### obJuration meChaniCum
 
-With this power, the psyker reaches into and disrupts the inner workings of nearby machines, jamming gears, blowing fuses, and severing power couplings. Those who rely on technology find themselves bereft of their support and helpless. Value: 300 xp Prerequisite: Intelligence 40 Action: Half Action Focus Power: Challenging (+0) Willpower test Range: 10 metres x psy rating Sustained: No Subtype: Concentration Effect: The psyker chooses a point anywhere within range and line of sight. This power creates a Haywire Field (see page 147) centred at this point, with a radius in metres equal to the psyker’s psy rating.
+With this power, the psyker reaches into and disrupts the inner workings of nearby machines, jamming gears, blowing fuses, and severing power couplings. Those who rely on technology find themselves bereft of their support and helpless. Value: 300 xp
+
+Prerequisite: Intelligence 40
+
+Action: Half Action Focus Power: Challenging (+0) Willpower test Range: 10 metres x psy rating Sustained: No Subtype: Concentration Effect: The psyker chooses a point anywhere within range and line of sight. This power creates a Haywire Field (see page 147) centred at this point, with a radius in metres equal to the psyker’s psy rating.
 
 <!-- page 211 -->
 
@@ -7767,7 +8617,11 @@ Summon a swirling torrent of Warp energy
 
 #### shoCkWave
 
-The psyker uses his unnatural control of the physical world to amplify a sound to impossible levels. From clapping his hands together, stamping on a hab floor, or even shouting, the psyker creates a sound that transforms into a powerful shockwave, bursting eardrums and knocking people offtheir feet. Value: 300 xp Prerequisite: Willpower 50 Action: Half Action Focus Power: Challenging (+0) Willpower test Range: Self
+The psyker uses his unnatural control of the physical world to amplify a sound to impossible levels. From clapping his hands together, stamping on a hab floor, or even shouting, the psyker creates a sound that transforms into a powerful shockwave, bursting eardrums and knocking people offtheir feet. Value: 300 xp
+
+Prerequisite: Willpower 50
+
+Action: Half Action Focus Power: Challenging (+0) Willpower test Range: Self
 
 400 xp
 
@@ -7783,19 +8637,35 @@ rng (sElf) dMg 1d10+pr (X) pen 0
 
 #### telekine dome
 
-The psyker shields himself and nearby allies with a dome of mental force, large enough to surround his group and protect them from harm. The protective shield deflects bullets and lasblasts, sending them ricocheting in all directions. Value: 300 xp Prerequisite: Psy rating 4 Action: Half Action Focus Power: Challenging (+0) Willpower test Range: 5 metres x psy rating Sustained: Free Action Subtype: Concentration Effect: The psyker chooses a point in range and line of sight, and creates a dome of invisible energy centred on that point with a radius equal to half the psyker’s psy rating, rounded up. Each ally (including the psyker, potentially) standing inside the dome gains a number of Armour points equal to the psy rating to all Hit Locations against any attack that originated outside of the dome’s radius. However, characters may still physically pass through the dome at no penalty.
+The psyker shields himself and nearby allies with a dome of mental force, large enough to surround his group and protect them from harm. The protective shield deflects bullets and lasblasts, sending them ricocheting in all directions. Value: 300 xp
+
+Prerequisite: Psy rating 4
+
+Action: Half Action Focus Power: Challenging (+0) Willpower test Range: 5 metres x psy rating Sustained: Free Action Subtype: Concentration Effect: The psyker chooses a point in range and line of sight, and creates a dome of invisible energy centred on that point with a radius equal to half the psyker’s psy rating, rounded up. Each ally (including the psyker, potentially) standing inside the dome gains a number of Armour points equal to the psy rating to all Hit Locations against any attack that originated outside of the dome’s radius. However, characters may still physically pass through the dome at no penalty.
 
 #### telekine shield
 
-Using the energy of the Warp, the psyker erects a wall of tangible force that moves with him. The shimmering barrier stops bullets and deflects blades, but as more and more kinetic energy is directed at him, the psyker’s mental shield wears down. Value: 200 xp Prerequisite: Intelligence 40 Action: Half Action Focus Power: Routine (+20) Willpower test Range: Self Sustained: Free Action Subtype: Concentration Effect: For the duration of the power, all of the psyker’s Hit Locations count as being protected by cover with an Armour Value equal to half this power’s psy rating. This shield can be damaged just like normal cover by damage that exceeds the shield’s Armour Value (see page 229). If the shield is reduced to 0 Armour points, the power stops, and is no longer sustained.
+Using the energy of the Warp, the psyker erects a wall of tangible force that moves with him. The shimmering barrier stops bullets and deflects blades, but as more and more kinetic energy is directed at him, the psyker’s mental shield wears down. Value: 200 xp
+
+Prerequisite: Intelligence 40
+
+Action: Half Action Focus Power: Routine (+20) Willpower test Range: Self Sustained: Free Action Subtype: Concentration Effect: For the duration of the power, all of the psyker’s Hit Locations count as being protected by cover with an Armour Value equal to half this power’s psy rating. This shield can be damaged just like normal cover by damage that exceeds the shield’s Armour Value (see page 229). If the shield is reduced to 0 Armour points, the power stops, and is no longer sustained.
 
 #### telekinetiC Control
 
-The telekine calls on his powers to reach out farther than his flesh can extend, distorting reality to grasp objects with eldritch hands. With invisible fingers perhaps only betrayed with frosted rime or whispered breezes, few can notice his subtle manipulations. Value: 100 xp Prerequisite: Willpower 35 Action: Half Action Focus Power: Routine (+20) Willpower test Range: 10 metres x psy rating Sustained: Half Action Subtype: Concentration Effect: The psyker chooses an object in range and line of sight with a weight no greater than 2 x PR kilograms. At the beginning of each of his turns, he can move the object in any direction up to a number of metres equal to twice his psy rating. If the object ever leaves the range of the power, the power ends.
+The telekine calls on his powers to reach out farther than his flesh can extend, distorting reality to grasp objects with eldritch hands. With invisible fingers perhaps only betrayed with frosted rime or whispered breezes, few can notice his subtle manipulations. Value: 100 xp
+
+Prerequisite: Willpower 35
+
+Action: Half Action Focus Power: Routine (+20) Willpower test Range: 10 metres x psy rating Sustained: Half Action Subtype: Concentration Effect: The psyker chooses an object in range and line of sight with a weight no greater than 2 x PR kilograms. At the beginning of each of his turns, he can move the object in any direction up to a number of metres equal to twice his psy rating. If the object ever leaves the range of the power, the power ends.
 
 #### vorteX of doom
 
-In perhaps the ultimate display of his mastery of both the physical world and the Warp, the psyker tears open a hole twixt the two. Around the roiling vortex, the laws of physical space are undone as the ravenous predations of Chaos devour all in the vicinity. This power is extraordinarily dangerous, and not only to the psyker’s enemies. The Vortex of Doom feeds on itself and can sustain its power without need of the psyker. Value: 400 xp Prerequisite: Psy rating 5 Action: Half Action Focus Power: Difficult (–10) Willpower test Range: 5 metres x psy rating Sustained: Half Action Subtype: Attack, Concentration Effect: The psyker chooses a point in range and line of sight, and creates a vortex of energy centred on that point that starts with a radius of 2 metres. Each character who is touching the vortex at the end of the psyker’s turn suffers damage as detailed below.
+In perhaps the ultimate display of his mastery of both the physical world and the Warp, the psyker tears open a hole twixt the two. Around the roiling vortex, the laws of physical space are undone as the ravenous predations of Chaos devour all in the vicinity. This power is extraordinarily dangerous, and not only to the psyker’s enemies. The Vortex of Doom feeds on itself and can sustain its power without need of the psyker. Value: 400 xp
+
+Prerequisite: Psy rating 5
+
+Action: Half Action Focus Power: Difficult (–10) Willpower test Range: 5 metres x psy rating Sustained: Half Action Subtype: Attack, Concentration Effect: The psyker chooses a point in range and line of sight, and creates a vortex of energy centred on that point that starts with a radius of 2 metres. Each character who is touching the vortex at the end of the psyker’s turn suffers damage as detailed below.
 
 psyChiC blasT v o r t e x o f D o o M
 
@@ -7819,23 +8689,43 @@ Perhaps due to Astropaths being amongst the more common types of psyker, many in
 
 #### dominate
 
-Demonstrating the superiority of his mutant mind, the telepath subverts his foe’s will and forces him to act against his every inclination. Few psychic abilities are so rightly feared. Value: 200 xp Prerequisite: Willpower 40 Action: Full Action Focus Power: Challenging (+0) Opposed Willpower test Range: 5 metres x psy rating Sustained: No Subtype: Concentration Effect: The psyker nominates a number targets in range and line of sight up to half his psy rating (rounded up) who oppose this power with a Willpower test. Each target that fails to resist the power must follow a simple command given by the psyker. Some example orders include “Flee,” “Fall,” or “Attack your friend.” If the command is a potentially suicidal act, each target receives a +20 to its Willpower test to Oppose the power. In all cases, the command must be achievable in a single round.
+Demonstrating the superiority of his mutant mind, the telepath subverts his foe’s will and forces him to act against his every inclination. Few psychic abilities are so rightly feared. Value: 200 xp
+
+Prerequisite: Willpower 40
+
+Action: Full Action Focus Power: Challenging (+0) Opposed Willpower test Range: 5 metres x psy rating Sustained: No Subtype: Concentration Effect: The psyker nominates a number targets in range and line of sight up to half his psy rating (rounded up) who oppose this power with a Willpower test. Each target that fails to resist the power must follow a simple command given by the psyker. Some example orders include “Flee,” “Fall,” or “Attack your friend.” If the command is a potentially suicidal act, each target receives a +20 to its Willpower test to Oppose the power. In all cases, the command must be achievable in a single round.
 
 #### erasure
 
-With a surgeon’s skill, the psyker opens up his target’s mind and slices away a memory, removing it forever. This power is of immense utility to an Inquisitor’s work, particularly one who wishes to operate discreetly, without the usual mess of an execution. Value: 100 xp Prerequisite: Fellowship 40 Action: Full Action Focus Power: Challenging (+0) Opposed Willpower test Range: 5 metres x psy rating Sustained: No Subtype: Concentration Effect: The psyker chooses a single foe in range and line of sight who opposes this power with a Willpower test. If he fails, the psyker removes a memory of a recent event from the target’s mind. The psyker can only remove an amount of time from the target’s memory up to 10 x PR minutes, and the event removed cannot have occurred more than PR hours prior to the use of this power. The enemy is left with a gap in his memory, with no recollection of what occurred during that time.
+With a surgeon’s skill, the psyker opens up his target’s mind and slices away a memory, removing it forever. This power is of immense utility to an Inquisitor’s work, particularly one who wishes to operate discreetly, without the usual mess of an execution. Value: 100 xp
+
+Prerequisite: Fellowship 40
+
+Action: Full Action Focus Power: Challenging (+0) Opposed Willpower test Range: 5 metres x psy rating Sustained: No Subtype: Concentration Effect: The psyker chooses a single foe in range and line of sight who opposes this power with a Willpower test. If he fails, the psyker removes a memory of a recent event from the target’s mind. The psyker can only remove an amount of time from the target’s memory up to 10 x PR minutes, and the event removed cannot have occurred more than PR hours prior to the use of this power. The enemy is left with a gap in his memory, with no recollection of what occurred during that time.
 
 #### halluCination
 
-The human mind’s grasp on reality is fragile and easily manipulated with sufficient power. With his own psychic senses, the telepath touches the psyche of his target and severs its connection to normal existence. Value: 200 xp Prerequisite: Fellowship 40 Action: Half Action Focus Power: Challenging (+0) Opposed Willpower test Range: 10 metres x psy rating Sustained: No Subtype: Concentration Effect: The psyker nominates a single target in range and line of sight who opposes this power with a Willpower test. If the target fails to resist the power, it must roll on Table 5–3: Hallucinogenic Effects on page 146, and immediately apply the effects. The effect rolled on the table lasts for a number of rounds equal to half the psyker’s psy rating, rounded up.
+The human mind’s grasp on reality is fragile and easily manipulated with sufficient power. With his own psychic senses, the telepath touches the psyche of his target and severs its connection to normal existence. Value: 200 xp
+
+Prerequisite: Fellowship 40
+
+Action: Half Action Focus Power: Challenging (+0) Opposed Willpower test Range: 10 metres x psy rating Sustained: No Subtype: Concentration Effect: The psyker nominates a single target in range and line of sight who opposes this power with a Willpower test. If the target fails to resist the power, it must roll on Table 5–3: Hallucinogenic Effects on page 146, and immediately apply the effects. The effect rolled on the table lasts for a number of rounds equal to half the psyker’s psy rating, rounded up.
 
 #### invisibility
 
-Clouding enemy minds, the psyker obscures his allies from their foes’ senses. Though eyes and other senses detect them as normal, their minds do not perceive them, save for a slight distortion in their vision. Value: 400 xp Prerequisites: Agility 30, psy rating 4 Action: Half Action Focus Power: Difficult (–10) Willpower test Range: 10 metres x psy rating Sustained: Free Action Subtype: Concentration Effect: The psyker nominates a single target within range and line of sight (this can be the psyker himself). For the duration of the power, the target counts having the Stealth skill at Known (rank 1), and gains a bonus to Stealth tests equal to +5 times the psyker’s psy rating. Additionally, all ranged attacks made against the target suffer a penalty equal to –5 times the psyker’s psy rating. If the target moves beyond the power’s range, he loses this power’s benefits.
+Clouding enemy minds, the psyker obscures his allies from their foes’ senses. Though eyes and other senses detect them as normal, their minds do not perceive them, save for a slight distortion in their vision. Value: 400 xp
+
+Prerequisites: Agility 30, psy rating 4
+
+Action: Half Action Focus Power: Difficult (–10) Willpower test Range: 10 metres x psy rating Sustained: Free Action Subtype: Concentration Effect: The psyker nominates a single target within range and line of sight (this can be the psyker himself). For the duration of the power, the target counts having the Stealth skill at Known (rank 1), and gains a bonus to Stealth tests equal to +5 times the psyker’s psy rating. Additionally, all ranged attacks made against the target suffer a penalty equal to –5 times the psyker’s psy rating. If the target moves beyond the power’s range, he loses this power’s benefits.
 
 #### mental fortitude
 
-Drawing from the limitless potential of the Warp, the psyker augments the mental abilities of his targets, providing defence against the stresses of combat and the terrors of the galaxy. Value: 300 xp Prerequisite: Adamantium Faith Action: Half Action Focus Power: Difficult (–10) Willpower test Range: 3 metres x psy rating radius Sustained: Free Action Subtype: Concentration Effect: For the duration of this power, a number of allies up to the psyker’s psy rating within range count as having the Adamantium Faith talent. Allies affected by this power lose its benefits as soon as they move out of range.
+Drawing from the limitless potential of the Warp, the psyker augments the mental abilities of his targets, providing defence against the stresses of combat and the terrors of the galaxy. Value: 300 xp
+
+Prerequisite: Adamantium Faith
+
+Action: Half Action Focus Power: Difficult (–10) Willpower test Range: 3 metres x psy rating radius Sustained: Free Action Subtype: Concentration Effect: For the duration of this power, a number of allies up to the psyker’s psy rating within range count as having the Adamantium Faith talent. Allies affected by this power lose its benefits as soon as they move out of range.
 
 <!-- page 214 -->
 
@@ -7881,7 +8771,11 @@ Control the actions of target
 
 #### PsyChiC shriek
 
-Drawing a deep soul-breath, the psyker unleashes a rippling Warp tide that sears the souls and blasts the minds of those in its path. The violent psychic wave is enough to overwhelm and shut down the minds of those it strikes, while those not slain outright are left reeling and dazed. Value: 300 xp Prerequisite: Psy rating 3 Action: Half Action
+Drawing a deep soul-breath, the psyker unleashes a rippling Warp tide that sears the souls and blasts the minds of those in its path. The violent psychic wave is enough to overwhelm and shut down the minds of those it strikes, while those not slain outright are left reeling and dazed. Value: 300 xp
+
+Prerequisite: Psy rating 3
+
+Action: Half Action
 
 ## Telepathy Powers
 
@@ -7929,15 +8823,27 @@ speCial: concussive (1)
 
 #### PuPPet master
 
-In the ultimate expression of telepathic power, the psyker utterly crushes his target’s will, locking him away in a dark corner of his own mind and taking complete control of his body. After recovering their wits, those subjected to this power are often struck with bouts of insecurity, never certain again if their actions are truly their own. Value: 400 xp Prerequisite: Fellowship 55 Action: Full Action Focus Power: Difficult (–10) Opposed Willpower test Range: 10 metres x psy rating Sustained: Special Subtype: Concentration Effect: The psyker nominates a single target in range and line of sight with total wounds no greater than 3 times the psyker’s psy rating, who opposes this power with a Willpower test. If the target fails to resist the power, it is controlled by the psyker like a puppet. For the duration of the power, the psyker can divide his Actions between himself and the target. The dominated target uses its own Characteristics, but at –10 due to the crudity of the control. If at any point the psyker would make the target perform a potentially suicidal action, the target can attempt a Challenging (+0) Opposed Willpower test to try to break free of the power. Additionally, the power breaks as soon as the target moves out of range.
+In the ultimate expression of telepathic power, the psyker utterly crushes his target’s will, locking him away in a dark corner of his own mind and taking complete control of his body. After recovering their wits, those subjected to this power are often struck with bouts of insecurity, never certain again if their actions are truly their own. Value: 400 xp
+
+Prerequisite: Fellowship 55
+
+Action: Full Action Focus Power: Difficult (–10) Opposed Willpower test Range: 10 metres x psy rating Sustained: Special Subtype: Concentration Effect: The psyker nominates a single target in range and line of sight with total wounds no greater than 3 times the psyker’s psy rating, who opposes this power with a Willpower test. If the target fails to resist the power, it is controlled by the psyker like a puppet. For the duration of the power, the psyker can divide his Actions between himself and the target. The dominated target uses its own Characteristics, but at –10 due to the crudity of the control. If at any point the psyker would make the target perform a potentially suicidal action, the target can attempt a Challenging (+0) Opposed Willpower test to try to break free of the power. Additionally, the power breaks as soon as the target moves out of range.
 
 #### telePathiC link
 
-In this, the simplest yet purest expression of his powers, the telepath establishes a mental connection to another, linking their minds and allowing him to receive or transmit thoughts. When stealth is essential, such silent communication is ideal. Value: 100 xp Prerequisite: Willpower 35 Action: Half Action Focus Power: Difficult (–10) Opposed Willpower test Range: 20 metres x psy rating Sustained: No Subtype: Concentration Effect: The psyker chooses a person in range and line of sight who opposes this power with a Willpower test. If the target fails, the psyker can either read the person’s thoughts or send him a brief mental message. • Thought Reading: The psyker reads the target’s thoughts, with the GM determining the nature of the information gained. The more degrees of success scored on the Focus Power test, the more information is gained overall. The higher the PR of the power, the more secretive the information gained. • Thought Sending: The psyker causes a message to appear in the target’s mind as if he has just heard it spoken aloud. The message can be no longer than 5 x PR seconds long. If the target of this power is aware of what the psyker is trying to do, he can voluntarily fail the opposed Willpower test, counting as having rolled a 100.
+In this, the simplest yet purest expression of his powers, the telepath establishes a mental connection to another, linking their minds and allowing him to receive or transmit thoughts. When stealth is essential, such silent communication is ideal. Value: 100 xp
+
+Prerequisite: Willpower 35
+
+Action: Half Action Focus Power: Difficult (–10) Opposed Willpower test Range: 20 metres x psy rating Sustained: No Subtype: Concentration Effect: The psyker chooses a person in range and line of sight who opposes this power with a Willpower test. If the target fails, the psyker can either read the person’s thoughts or send him a brief mental message. • Thought Reading: The psyker reads the target’s thoughts, with the GM determining the nature of the information gained. The more degrees of success scored on the Focus Power test, the more information is gained overall. The higher the PR of the power, the more secretive the information gained. • Thought Sending: The psyker causes a message to appear in the target’s mind as if he has just heard it spoken aloud. The message can be no longer than 5 x PR seconds long. If the target of this power is aware of what the psyker is trying to do, he can voluntarily fail the opposed Willpower test, counting as having rolled a 100.
 
 #### terrify
 
-Turning an eldritch key, the psyker unlocks his target’s deepest and strongest fears, exposing him to the worst recesses of his own psyche. These nightmarish visions are enough to drive even the strongest helplessly mad. Value: 400 xp Prerequisite: Fellowship 45 Action: Half Action Focus Power: Difficult (–10) Opposed Willpower test Range: 10 metres x psy rating Sustained: No Subtype: Concentration Effect: Slithering deep into the mind of his victim, the psyker unearths their greatest failings, greatest weaknesses, and greatest fears. Using these as tools against his opponent, the psyker can turn even the most courageous warriors into pathetic, whimpering cowards before him. The psyker nominates a single target in range and line of sight who opposes this power with a Willpower test. If the target fails to resist the power, it must roll on Table 8–11: Shock on page 287, adding +10 times the psyker’s psy rating to the roll in place of the normal addition for degrees of failure, and immediately apply the effects.
+Turning an eldritch key, the psyker unlocks his target’s deepest and strongest fears, exposing him to the worst recesses of his own psyche. These nightmarish visions are enough to drive even the strongest helplessly mad. Value: 400 xp
+
+Prerequisite: Fellowship 45
+
+Action: Half Action Focus Power: Difficult (–10) Opposed Willpower test Range: 10 metres x psy rating Sustained: No Subtype: Concentration Effect: Slithering deep into the mind of his victim, the psyker unearths their greatest failings, greatest weaknesses, and greatest fears. Using these as tools against his opponent, the psyker can turn even the most courageous warriors into pathetic, whimpering cowards before him. The psyker nominates a single target in range and line of sight who opposes this power with a Willpower test. If the target fails to resist the power, it must roll on Table 8–11: Shock on page 287, adding +10 times the psyker’s psy rating to the roll in place of the normal addition for degrees of failure, and immediately apply the effects.
 
 <!-- page 216 -->
 

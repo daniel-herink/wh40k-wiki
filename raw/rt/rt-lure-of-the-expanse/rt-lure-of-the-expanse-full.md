@@ -2441,7 +2441,9 @@ Movement: 3/6/9/18 Wounds: 22 Profit Factor: 50 Skills: Awareness (Per), Climb (
 
 #### Touched by the Fates
 
-Prerequisites: NPCs only, must have free will, may not be applied to Deamons or non-living creatures. The NPC has a number of Fate Points equal to half his Willpower Bonus (rounding up). These Fate Points may be spent or burned in exactly the same manner as player characters. In addition, this NPC gains the Righteous Fury rule.
+Prerequisites: NPCs only, must have free will, may not be applied to Deamons or non-living creatures.
+
+The NPC has a number of Fate Points equal to half his Willpower Bonus (rounding up). These Fate Points may be spent or burned in exactly the same manner as player characters. In addition, this NPC gains the Righteous Fury rule.
 
 and Commander, Melee Weapon Training (Universal), Peer (Imperial Navy), Pistol Training (Universal), Resistance (Fear), Two Weapon Wielder (Melee, Ballistic), Void Tactician. Armour: Reinforced captain’s uniform (arms 3, body 4, legs 3). Weapons: Naval pistol (20m; S/3/–; 1d10+4 I; Pen 0; clip 6; reload full; tearing), power maul (High: 1d10+8 E; Pen 4; power field, shocking; Low: 1d10+4 E; pen 2; shocking). Gear: 2 spare naval pistol clips, cybernetic leg, cybernetic arm, micro-bead, captain’s baton.
 

@@ -1827,61 +1827,89 @@ The following new Talents are intended for use with Dark Eldar characters:
 
 #### AGONY FROM AFAR
 
-Prerequisites: Dark Eldar, Deadeye Shot, Perception 45, Power Through Pain The confusion of a foe slain from afar, the panic of prey caught within a hail of fire—these things are joyous to behold. This character gains a Pain Token whenever a Ranged Attack that originated from within a number of metres around him equal to his Perception Bonus inflicts Critical Damage upon, Stuns, or slays a living creature, or causes it to fail a Fear or Pinning Test. This is cumulative with Pain Tokens gained from the Cruel Demise Vile Pleasure, if he is eligible to benefit from both.
+Prerequisites: Dark Eldar, Deadeye Shot, Perception 45, Power Through Pain
+
+The confusion of a foe slain from afar, the panic of prey caught within a hail of fire—these things are joyous to behold. This character gains a Pain Token whenever a Ranged Attack that originated from within a number of metres around him equal to his Perception Bonus inflicts Critical Damage upon, Stuns, or slays a living creature, or causes it to fail a Fear or Pinning Test. This is cumulative with Pain Tokens gained from the Cruel Demise Vile Pleasure, if he is eligible to benefit from both.
 
 #### CRUELTY
 
-Prerequisites: Dark Eldar, Pity the Weak, Weapon Skill 40 The Dark Eldar is vicious in battle and relishes the savage thrill of violence, as well as the sense of power derived from butchering those weaker than himself. When making a Melee Attack or a Ranged Attack at point blank range against an enemy that is Stunned or prone, the attack gains the Proven (4) Quality.
+Prerequisites: Dark Eldar, Pity the Weak, Weapon Skill 40
+
+The Dark Eldar is vicious in battle and relishes the savage thrill of violence, as well as the sense of power derived from butchering those weaker than himself. When making a Melee Attack or a Ranged Attack at point blank range against an enemy that is Stunned or prone, the attack gains the Proven (4) Quality.
 
 #### DISCIPLE OF SHIAMESH
 
-Prerequisites: Chem-Use +20, Scholastic Lore (Chymistry) +20 The Dark Eldar have an appreciation for poisoning as an art form, and some choose to master that art, becoming the deadliest and most skilful of poisoners. This character may spend a Fate Point to automatically pass a Chem-Use Test, succeeding by a number of Degrees of Success equal to his Intelligence Bonus. In addition, when wielding any weapon which has the Toxic Quality, the Dark Eldar adds his Intelligence Bonus to the weapon’s Damage. He also adds the Felling (1) Quality to the weapon if it does not already have that Quality, or increases its Felling Quality by 1 if it does.
+Prerequisites: Chem-Use +20, Scholastic Lore (Chymistry) +20
+
+The Dark Eldar have an appreciation for poisoning as an art form, and some choose to master that art, becoming the deadliest and most skilful of poisoners. This character may spend a Fate Point to automatically pass a Chem-Use Test, succeeding by a number of Degrees of Success equal to his Intelligence Bonus. In addition, when wielding any weapon which has the Toxic Quality, the Dark Eldar adds his Intelligence Bonus to the weapon’s Damage. He also adds the Felling (1) Quality to the weapon if it does not already have that Quality, or increases its Felling Quality by 1 if it does.
 
 <!-- page 102 -->
 
 #### KABALITE WEAPON TRAINING
 
-Prerequisites: Kabalite Warrior This Dark Eldar is familiar with the deadly tools of the Kabals, and can use them effectively in battle. The Kabalite Warrior is proficient in using the weapons of his organisation, which include splinter weapons and all Primitive Melee Weapons.
+Prerequisites: Kabalite Warrior
+
+This Dark Eldar is familiar with the deadly tools of the Kabals, and can use them effectively in battle. The Kabalite Warrior is proficient in using the weapons of his organisation, which include splinter weapons and all Primitive Melee Weapons.
 
 #### PITY THE WEAK
 
-Prerequisites: Strength 35, Willpower 35 Despised are the weak, for they cannot stand alone against the mighty. The character has nothing but contempt for those less powerful than himself and gains a +10 on Command, Commerce, Deception, and Intimidation Skill Tests when opposed by someone with either a Strength or Willpower Characteristic lower than his own, or whose Profit Factor or apparent social status is beneath his own. Unfortunately, the character also has trouble hiding his contempt for such people, and suffers a –10 to Charm Skill Tests when dealing with these individuals.
+Prerequisites: Strength 35, Willpower 35
+
+Despised are the weak, for they cannot stand alone against the mighty. The character has nothing but contempt for those less powerful than himself and gains a +10 on Command, Commerce, Deception, and Intimidation Skill Tests when opposed by someone with either a Strength or Willpower Characteristic lower than his own, or whose Profit Factor or apparent social status is beneath his own. Unfortunately, the character also has trouble hiding his contempt for such people, and suffers a –10 to Charm Skill Tests when dealing with these individuals.
 
 #### SIPHON PAIN
 
-Prerequisites: Power Through Pain, Corruption 10+ The Dark Eldar’s need for suffering increases, and he grasps further and further afield to sate his vile hunger. The character adds the first digit of his Corruption points in metres to the range at which he can gain Pain Tokens.
+Prerequisites: Power Through Pain, Corruption 10+
+
+The Dark Eldar’s need for suffering increases, and he grasps further and further afield to sate his vile hunger. The character adds the first digit of his Corruption points in metres to the range at which he can gain Pain Tokens.
 
 #### SURGICAL PRECISION
 
-Prerequisites: Medicae, Intelligence 30 The Dark Eldar often take prisoners alive, and many study hard to perfect the art of inflicting pinpoint cuts or shots that disable foes without slaying them, that they might eke more suffering from the wretches they fight. This Explorer has mastered the art of bringing down foes non-lethally, and whenever he deals Critical Damage to an opponent, he may make a Challenging (+0) Intelligence Test. If he succeeds, he may reduce this Damage by an amount up to his Intelligence Bonus and inflict 1 Fatigue upon his target for each Degree of Success he scored on the Intelligence Test. Further, this character gains a +30 bonus to any Medicae Skill Tests to treat wounds that he caused.
+Prerequisites: Medicae, Intelligence 30
+
+The Dark Eldar often take prisoners alive, and many study hard to perfect the art of inflicting pinpoint cuts or shots that disable foes without slaying them, that they might eke more suffering from the wretches they fight. This Explorer has mastered the art of bringing down foes non-lethally, and whenever he deals Critical Damage to an opponent, he may make a Challenging (+0) Intelligence Test. If he succeeds, he may reduce this Damage by an amount up to his Intelligence Bonus and inflict 1 Fatigue upon his target for each Degree of Success he scored on the Intelligence Test. Further, this character gains a +30 bonus to any Medicae Skill Tests to treat wounds that he caused.
 
 #### TORMENTOR S FURY
 
-Prerequisites: Dark Eldar, Power Through Pain The Dark Eldar can direct the pain he has imbibed into a heightened savagery in battle, delivering more vicious wounds with the momentum of the charge. After gaining at least one Pain Token in an encounter, the character may spend a Fate Point to gain the Berserk Charge Talent and Brutal Charge Trait for the remainder of the encounter.
+Prerequisites: Dark Eldar, Power Through Pain
+
+The Dark Eldar can direct the pain he has imbibed into a heightened savagery in battle, delivering more vicious wounds with the momentum of the charge. After gaining at least one Pain Token in an encounter, the character may spend a Fate Point to gain the Berserk Charge Talent and Brutal Charge Trait for the remainder of the encounter.
 
 #### TORMENTOR S MAJESTY
 
-Prerequisites: Dark Eldar, Power Through Pain The Dark Eldar radiates a terrifying and regal power when feeding upon the dread of lesser beings. After gaining at least three Pain Tokens in an encounter, the character may spend a Fate Point to gain the Fear (1) Trait or increase an existing Fear Trait by 1 (to a maximum of 3) for the rest of the encounter. While he benefits from this Fear Trait, he also adds a +10 bonus to all Intimidate and Command Tests.
+Prerequisites: Dark Eldar, Power Through Pain
+
+The Dark Eldar radiates a terrifying and regal power when feeding upon the dread of lesser beings. After gaining at least three Pain Tokens in an encounter, the character may spend a Fate Point to gain the Fear (1) Trait or increase an existing Fear Trait by 1 (to a maximum of 3) for the rest of the encounter. While he benefits from this Fear Trait, he also adds a +10 bonus to all Intimidate and Command Tests.
 
 #### TORMENTOR S MIGHT
 
-Prerequisites: Power Through Pain The Dark Eldar’s physical prowess is massively increased by the agony of others. After gaining at least three Pain Tokens in an encounter, the character may spend a Fate Point to gain the Unnatural Strength (x2) Trait for the remainder of the encounter.
+Prerequisites: Power Through Pain
+
+The Dark Eldar’s physical prowess is massively increased by the agony of others. After gaining at least three Pain Tokens in an encounter, the character may spend a Fate Point to gain the Unnatural Strength (x2) Trait for the remainder of the encounter.
 
 #### TORMENTOR S SUPREMACY
 
-Prerequisites: Power Through Pain, Tormentor’s Vigour The Dark Eldar is an unstoppable force in battle when glutted upon the terror of his enemies. After gaining at least four Pain Tokens in an encounter, the character may spend a Fate Point to gain the Stuff of Nightmares Trait for the remainder of the encounter.
+Prerequisites: Power Through Pain, Tormentor’s Vigour
+
+The Dark Eldar is an unstoppable force in battle when glutted upon the terror of his enemies. After gaining at least four Pain Tokens in an encounter, the character may spend a Fate Point to gain the Stuff of Nightmares Trait for the remainder of the encounter.
 
 #### TORMENTOR S VIGOUR
 
-Prerequisites: Power Through Pain The Dark Eldar is reinvigorated by the pain of others, turning mortal wounds into petty annoyances as he feeds. After spending a Fate Point to regain lost Wounds, the character regains 1d5 lost Wounds every time he gains a Pain Token for the rest of the encounter.
+Prerequisites: Power Through Pain
+
+The Dark Eldar is reinvigorated by the pain of others, turning mortal wounds into petty annoyances as he feeds. After spending a Fate Point to regain lost Wounds, the character regains 1d5 lost Wounds every time he gains a Pain Token for the rest of the encounter.
 
 #### TORMENTOR S WILL
 
-Prerequisites: Power Through Pain The Dark Eldar, when fuelled by pain, finds his thoughts unclouded by the petty frailties and fears of mortal existence. After gaining at least two Pain Tokens in an encounter, the character may spend a Fate Point to gain the From Beyond Trait for the remainder of the encounter.
+Prerequisites: Power Through Pain
+
+The Dark Eldar, when fuelled by pain, finds his thoughts unclouded by the petty frailties and fears of mortal existence. After gaining at least two Pain Tokens in an encounter, the character may spend a Fate Point to gain the From Beyond Trait for the remainder of the encounter.
 
 #### TRUEBORN
 
-Prerequisites: Dark Eldar The Dark Eldar was born to power and prestige, and raised to a life of refined cruelty and vicious politics. Unlike the teeming masses of the Dark City, the character was born naturally, and regards himself as superior to the half-born wretches grown in amniotic tanks and vitae wombs who he will strive to rule over. This Talent may only be purchased at character creation, and cannot be obtained at any later point. The character may purchase Fellowship characteristic advances at the lowest rate, with Simple advances costing 100 xp, Intermediate advances costing 250 xp, Trained advances costing 500 xp and Expert advances costing 1,000 xp.
+Prerequisites: Dark Eldar
+
+The Dark Eldar was born to power and prestige, and raised to a life of refined cruelty and vicious politics. Unlike the teeming masses of the Dark City, the character was born naturally, and regards himself as superior to the half-born wretches grown in amniotic tanks and vitae wombs who he will strive to rule over. This Talent may only be purchased at character creation, and cannot be obtained at any later point. The character may purchase Fellowship characteristic advances at the lowest rate, with Simple advances costing 100 xp, Intermediate advances costing 250 xp, Trained advances costing 500 xp and Expert advances costing 1,000 xp.
 
 <!-- page 103 -->
 
@@ -2403,7 +2431,9 @@ Even the least of Archons, Succubi, and Haemonculi are powerful individuals inde
 
 #### TOUCHED BY THE FATES (TALENT)
 
-Prerequisites: Non-player Characters only, must have free will, may not be applied to daemons or other nonliving creatures. The NPC has a number of Fate Points equal to half his Willpower Bonus (rounding up). He may use these Fate Points in the exact same way as an Explorer, and may even “burn” a Fate Point to survive death and destruction. In addition, the rules for Righteous Fury apply to this character.
+Prerequisites: Non-player Characters only, must have free will, may not be applied to daemons or other nonliving creatures.
+
+The NPC has a number of Fate Points equal to half his Willpower Bonus (rounding up). He may use these Fate Points in the exact same way as an Explorer, and may even “burn” a Fate Point to survive death and destruction. In addition, the rules for Righteous Fury apply to this character.
 
 #### ZAERGARN KUL, VENGEANCE IN FLESH
 

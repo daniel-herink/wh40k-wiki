@@ -1209,7 +1209,9 @@ Advance Cost Type Prerequisites Intimidate 200 Skill Intimidate +10 200 Skill In
 
 Issued Gear: Reaper Launcher, Reaper Rangefinder Aspect Gear: Heavy Aspect Armor, Tempest Launcher (Exarch)
 
-FAST SHOT (EXARCH TALENT) Prerequisite: Dark Reaper Alternate Career
+FAST SHOT (EXARCH TALENT)
+
+Prerequisite: Dark Reaper Alternate Career
 
 The Dark Reaper Exarch can release a fusillade of shots that seem impossible for a lesser being. In fact, they are. When the Dark Reaper Exarch fires a non-vehicle ranged weapon, that weapon fires an additional shot at no cost. A single shot becomes two, a three-shot semi-auto burst becomes four, and so on. In the case of single shot, this second shot must be rolled for separately. For semi and full auto, simply increase the fire rate by 1. Bonuses such as aiming and Mighty Shot are applied to these extra shots when applicable.
 
@@ -1231,11 +1233,15 @@ Issued Gear: Fusion Gun, Melta Bombs Aspect Gear: Heavy Aspect Armor, Firepike O
 
 #### MELTA WEAPON EXPERTISE (TALENT)
 
-Prerequisite: Fire Dragon Alternate Career When firing any Melta weapon, this character counts its Range as being increased by a number of meters equal to two times his Ballistic Skill Bonus.
+Prerequisite: Fire Dragon Alternate Career
+
+When firing any Melta weapon, this character counts its Range as being increased by a number of meters equal to two times his Ballistic Skill Bonus.
 
 #### MELTA WEAPON MASTERY (EXARCH TALENT)
 
-Prerequisite: Fire Dragon Alternate Career Whenever this character makes an attack with a Melta weapon, he deals +2 additional Penetration for every two Degrees of Success he scores on the Ballistic Skill Test. This bonus applies after the doubling of Penetration for the Melta Quality whenever that Quality takes effect.
+Prerequisite: Fire Dragon Alternate Career
+
+Whenever this character makes an attack with a Melta weapon, he deals +2 additional Penetration for every two Degrees of Success he scores on the Ballistic Skill Test. This bonus applies after the doubling of Penetration for the Melta Quality whenever that Quality takes effect.
 
 <!-- page 64 -->
 
@@ -1255,7 +1261,9 @@ Issued Gear: Banshee Power Sword, Shuriken Pistol, Banshee Mask Aspect Gear: Asp
 
 #### SHIELD OF GRACE (EXARCH TALENT)
 
-Prerequisite: Howling Banshee Alternate Career The Howling Banshee’s acrobatics reaches its incredible pinnacle, the fight now resembling The Matrix. At the start of the round, if the Howling Banshee is in melee, she may gain a PR 60 shield against melee attacks that does not overload as a free action. If she does this, she may not make any combat actions except a Melee Standard Attack. This shield must be declared at the start of the round if it is to continue.
+Prerequisite: Howling Banshee Alternate Career
+
+The Howling Banshee’s acrobatics reaches its incredible pinnacle, the fight now resembling The Matrix. At the start of the round, if the Howling Banshee is in melee, she may gain a PR 60 shield against melee attacks that does not overload as a free action. If she does this, she may not make any combat actions except a Melee Standard Attack. This shield must be declared at the start of the round if it is to continue.
 
 <!-- page 65 -->
 
@@ -1275,7 +1283,9 @@ Issued Gear: Scorpion Chainsword, Mandiblaster, Plasma Grenades Aspect Gear: Hea
 
 #### STALKER (EXARCH TALENT)
 
-Prerequisite: Striking Scorpion Alternate Career The Striking Scorpion masters the art of the alpha strike from a hidden position, making sure the gank results in maximum carnage and clear advantage for his allies. On the round a Striking Scorpion attacks from concealment against a surprised opponent, he may make a Challenging (+0) Weapon Skill test. If he succeeds, he gains the Flesh Render talent for that round. Don’t waste the opportunity.
+Prerequisite: Striking Scorpion Alternate Career
+
+The Striking Scorpion masters the art of the alpha strike from a hidden position, making sure the gank results in maximum carnage and clear advantage for his allies. On the round a Striking Scorpion attacks from concealment against a surprised opponent, he may make a Challenging (+0) Weapon Skill test. If he succeeds, he gains the Flesh Render talent for that round. Don’t waste the opportunity.
 
 <!-- page 66 -->
 
@@ -1295,7 +1305,9 @@ Issued Gear: Prism Rifle, Spectre Holofield Aspect Gear: Aspect Armor with Spect
 
 #### CYNOSURE (EXARCH TALENT)
 
-Prerequisite: Shadow Spectre Alternate Career The Shadow Spectre hones his discerning eye, making missing a rare opportunity. Once per encounter, the Shadow Spectre may reroll a miss or Jam result when using the Prism Rifle or Blaster. During this round, successful dodge tests against the attack must be rerolled as well.
+Prerequisite: Shadow Spectre Alternate Career
+
+The Shadow Spectre hones his discerning eye, making missing a rare opportunity. Once per encounter, the Shadow Spectre may reroll a miss or Jam result when using the Prism Rifle or Blaster. During this round, successful dodge tests against the attack must be rerolled as well.
 
 <!-- page 67 -->
 
@@ -1313,11 +1325,17 @@ TALENTS AND GEAR (THESE TALENTS ARE REPRINTED FROM ONLY WAR HOTE)
 
 Issued Gear: Lasblaster, Swooping Hawk Wings, Grenade Pack, Plasma Grenades, Haywire Grenades Aspect Gear: Aspect Armor, Hawk Talon OR Sunrifle (Exarch)
 
-LAS WEAPON EXPERTISE (TALENT) Prerequisite: Swooping Hawk Alternate Career When firing any Las weapon, he imposes a -5 penalty on Dodge tests for every degree of success (Max -30)
+LAS WEAPON EXPERTISE (TALENT)
+
+Prerequisite: Swooping Hawk Alternate Career
+
+When firing any Las weapon, he imposes a -5 penalty on Dodge tests for every degree of success (Max -30)
 
 #### LAS WEAPON MASTERY (EXARCH TALENT)
 
-Prerequisite: Swooping Hawk Alternate Career Whenever this character makes an attack with a Las weapon, he deals +1 additional Damage for every two Degrees of Success he scores on the Ballistic Skill Test.
+Prerequisite: Swooping Hawk Alternate Career
+
+Whenever this character makes an attack with a Las weapon, he deals +1 additional Damage for every two Degrees of Success he scores on the Ballistic Skill Test.
 
 <!-- page 68 -->
 
@@ -1337,7 +1355,9 @@ Issued Gear: Witchblade Psychic Powers: Found in Navis Primer, Void Dreamer Disc
 
 #### ELDRITCH MASTERY (TRAIT)
 
-Prerequisite: Void Dreamer or Warlock Alternate Career The Eldar modifies the way he casts his spess magic. -Fettered: Psy Rating half, auto succeed on Focus Power, DoS equal to Psy Rating minus 1d5 (Min 0) -Unfettered: Psy Rating Full, Psychic Phenomena on dubs or failure of Focus Power test -Push: Psy Rating Full + 4 max, Perils of the Warp on dubs or failure of Focus Power test, +15 per point pushed.
+Prerequisite: Void Dreamer or Warlock Alternate Career
+
+The Eldar modifies the way he casts his spess magic. -Fettered: Psy Rating half, auto succeed on Focus Power, DoS equal to Psy Rating minus 1d5 (Min 0) -Unfettered: Psy Rating Full, Psychic Phenomena on dubs or failure of Focus Power test -Push: Psy Rating Full + 4 max, Perils of the Warp on dubs or failure of Focus Power test, +15 per point pushed.
 
 <!-- page 69 -->
 
@@ -1355,7 +1375,9 @@ Advance Cost Type Prerequisites Intimidate 200 Skill Intimidate +10 200 Skill In
 
 Issued Gear: Witchblade OR Singing Spear, Runes of Warding, Runes of Witnessing Aspect Gear: Rune Armor Psychic Powers: Found in Navis Primer, Warlock Discipline
 
-SECRETS OF THE SEERS (TRAIT) Prerequisite: Void Dreamer or Warlock Alternate Career Allows access to Witch Edge Quality of weapons
+SECRETS OF THE SEERS (TRAIT)
+
+Prerequisite: Void Dreamer or Warlock Alternate Career Allows access to Witch Edge Quality of weapons
 
 <!-- page 70 -->
 

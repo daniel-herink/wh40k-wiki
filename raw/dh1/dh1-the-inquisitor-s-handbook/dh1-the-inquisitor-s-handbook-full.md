@@ -2089,25 +2089,33 @@ Your faith in the God-Emperor of Mankind, His divine power and grace, is total a
 
 #### Purge the Unclean (Talent)
 
-Prerequisites: Pure Faith You can focus your faith through words, gestures and force of will, such that a Daemon may be cowed or cast out by the power of the Emperor.
+Prerequisites: Pure Faith
+
+You can focus your faith through words, gestures and force of will, such that a Daemon may be cowed or cast out by the power of the Emperor.
 
 • As a Half Action, you may spend a Fate Point to intone holy words to repel a warp entity. Make an opposed Willpower Test against the warp entity. If the Test succeeds, the warp creature is repelled a distance of metres away equal to twice your Willpower Bonus. It cannot approach closer than this distance for 2d5 Rounds. • As a Full Action, you may spend a Fate Point to speak the rites of exorcism and force out a possessing warp entity from its host. Make an opposed Willpower Test against the warp entity. If the Test succeeds, the warp entity is driven out of the thing it was possessing and manifests in an adjacent space to its former host. The warp entity may not possess the host again for a number of hours equal to twice your Willpower Bonus. • As a Full Action, you may burn a Fate Point to chant the Litanies of Detestation to purge a warp entity from reality. You must actually be confronting the thing and not just thinking about it. Test your Willpower. If you pass, you deal Damage equal to your Willpower Bonus plus your Willpower Bonus for each degree of success. On a failed Test, the warp creature takes Damage equal to your Willpower Bonus. Damage inflicted by this method is not reduced by the creature’s Toughness Bonus, Daemonic Aura, Armour or any other forms of protection.
 
 #### Divine Ministration (Talent)
 
-Prerequisites: Pure Faith You are a vessel for the Emperor’s mercy and beneficence, your skill and faith in His divinity can heal where no mere skill can.
+Prerequisites: Pure Faith
+
+You are a vessel for the Emperor’s mercy and beneficence, your skill and faith in His divinity can heal where no mere skill can.
 
 • When Testing Medicae, you may spend a Fate Point to restore an amount of Damage equal to your Willpower Bonus instead of the normal amount. This amount is then added to and multiplied in the normal way depending on the type of care (see the Medicae skill description on page 104 of Dark Heresy). In the case of first aid to a Lightly Wounded character, you restore an amount of Damage equal to your Willpower Bonus plus your Intelligence Bonus. • You may spend a Fate Point to remove all Fatigue from a number of people equal to twice your Willpower Bonus. • You may burn a Fate Point to allow a character who has just died to become Critically Wounded instead. This power has its limits though, (bullet to the chest—yes, missing a head—no) and it’s subject to the GMs approval. If use of the Divine Ministration fails to work in this way, the Fate Point is not lost.
 
 #### Wrath of the Righteous (Talent)
 
-Prerequisites: Pure Faith You are a killing angel and you visit the Emperor’s righteous fury on those who deny His dominion over the stars or those who profane that which is sacred.
+Prerequisites: Pure Faith
+
+You are a killing angel and you visit the Emperor’s righteous fury on those who deny His dominion over the stars or those who profane that which is sacred.
 
 • When making an attack, you may spend a Fate Point to deal an additional 1d5 points of Damage. • At any time while you are attacking, you may burn a Fate Point to trigger Righteous Fury on a single successful attack. The attack automatically deals the maximum Damage for the weapon plus 1d10 points of Damage. If the second roll results in 10, further Damage is possible (see Righteous Fury on page 195 of Dark Heresy).
 
 #### Blessed Radiance (Talent)
 
-Prerequisites: Purge the Unclean, Divine Ministration or Wrath of the Righteous. Your holiness shines out, allowing all to see the truth of their own souls. Where you tread, those who follow need have no fear of the darkness, nor suffer the predations of the blasphemous.
+Prerequisites: Purge the Unclean, Divine Ministration or Wrath of the Righteous.
+
+Your holiness shines out, allowing all to see the truth of their own souls. Where you tread, those who follow need have no fear of the darkness, nor suffer the predations of the blasphemous.
 
 • When spending a Fate Point to activate the Pure Faith talent, you extend the immunity to Daemonic presence to a number of targets equal to twice your Willpower Bonus. • As a Free Action, you may bestow a single Fate Point to an ally. If the Fate Point is unspent, it returns to you at the end of the encounter. • Upon burning a Fate Point, you and a number of allies equal to twice your Willpower Bonus become immune to the effects of Daemonic presence, Fear Tests and Corruption Points. In addition, all affected targets gain a +10 bonus on Tests made to resist psychic attack or any other form of psychic manipulation—affected targets take only half Damage from psychic and warp sources. These benefits last for the duration of the encounter.
 
@@ -2747,7 +2755,9 @@ particular skills to lethal use in tracking down and defeating the enemies of th
 
 #### Duty Unto Death (Talent)
 
-Requirement: WP 45, Pure Faith Such is the power of your faith that it can sustain you where mere flesh would fail. You may spend a Fate Point to ignore the effects of injury (including critical hits that do not kill outright), Fatigue and Stunning during an encounter. This Talent does not stop you being injured, and you may still be killed normally. It just allows you to temporarily ignore the effects of your injuries while a particular combat lasts.
+Requirement: WP 45, Pure Faith
+
+Such is the power of your faith that it can sustain you where mere flesh would fail. You may spend a Fate Point to ignore the effects of injury (including critical hits that do not kill outright), Fatigue and Stunning during an encounter. This Talent does not stop you being injured, and you may still be killed normally. It just allows you to temporarily ignore the effects of your injuries while a particular combat lasts.
 
 <!-- page 81 -->
 
@@ -4924,7 +4934,11 @@ Using a pre-existing bionic arm, a pistol or a short, singlehanded melee weapon 
 
 #### Hermetic Infusion
 
-As another departure from the frailties of the flesh, the infuser system replaces human blood and blood processing organs with a far more efficient biomechanical serum, the most advanced forms of which contain legions of microscopic homunculitic machines that can search out and repair damage on a cellular level with frightening speed. Prerequisite: Tech-Priest, Autosanguine talent. Common: The tech-priest gains a +10 bonus on Tests made to resist toxins, diseases and radioactive contamination. As well, the tech-priest gains the Die Hard talent. Good: As Common, but the bonus on Tests increases to +20 and the tech-priest gains the Regeneration trait. Disadvantages: Aside from a greying of the flesh and visible withering of the tissues, Hermetic Infusion has one marked side effect: the tech-priest’s body can no longer use human blood, and so cannot be treated for Blood Loss or severe injuries by transfusion or regular medical treatments. Instead, the tech-priest must look to his own care (if possible) or that of a Magos Biologis to replace his lost serum.
+As another departure from the frailties of the flesh, the infuser system replaces human blood and blood processing organs with a far more efficient biomechanical serum, the most advanced forms of which contain legions of microscopic homunculitic machines that can search out and repair damage on a cellular level with frightening speed.
+
+Prerequisite: Tech-Priest, Autosanguine talent. Common: The tech-priest gains a +10 bonus on Tests made to resist toxins, diseases and radioactive contamination. As well, the tech-priest gains the Die Hard talent.
+
+Good: As Common, but the bonus on Tests increases to +20 and the tech-priest gains the Regeneration trait. Disadvantages: Aside from a greying of the flesh and visible withering of the tissues, Hermetic Infusion has one marked side effect: the tech-priest’s body can no longer use human blood, and so cannot be treated for Blood Loss or severe injuries by transfusion or regular medical treatments. Instead, the tech-priest must look to his own care (if possible) or that of a Magos Biologis to replace his lost serum.
 
 <!-- page 140 -->
 
