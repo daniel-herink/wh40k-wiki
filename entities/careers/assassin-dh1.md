@@ -22,7 +22,7 @@ sources:
 
 “When I kill, it is beautiful—an art form older than any painting or sculpture.”
 
-— Lyra Trix, Malfian Noble House Assassin. I
+— Lyra Trix, Malfian Noble House Assassin.
 
 In the Imperium assassination is a valued tool and it is used by all, from the agencies of the Adepta down to petty crime lords of the underhives—a professional killer is always in demand. Such individuals can range from freelancers, who are self-taught, to members of Assassin Orders and Guilds.
 

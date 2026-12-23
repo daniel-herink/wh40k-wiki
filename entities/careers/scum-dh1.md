@@ -22,7 +22,7 @@ sources:
 
 “You see, you’ve won again. I told you I was no good at cards. I’ll play one more round, but only because you insist.”
 
-— Reetheus Orl, Barking Saint, Hive Sibellius. A
+— Reetheus Orl, Barking Saint, Hive Sibellius.
 
 As has always been the case, the flotsam and jetsam of humanity seems to attract each other and thrives in the darkest of places. The Imperium is a vast and unforgivably hard regime to subsist in, and so the unwanted and uncared for fester and even flourish in the most unlikely and inhospitable places. The underhives, deserted hab-blocks and even entire moons that are now robbed of any valuable resource, hold what the enforcers collectively call scum. They are mankind’s detritus, who have no place in Imperial society—even the Ecclesiarchy seems to have given up on them, although some missionaries persist in trying to save their souls, even if their intercession is not requested!
 

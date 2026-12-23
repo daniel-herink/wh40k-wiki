@@ -1058,6 +1058,1592 @@
      "Expert": "1000"
     }
    ]
+  },
+  {
+   "page": 82,
+   "kind": "advances",
+   "title": "Rank 1 Battle Sister Advances",
+   "rows": [
+    {
+     "Advance": "Awareness",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Climb",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Common Lore (Ecclesiarchy)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Common Lore (Imperial Creed)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Performer (Singing)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Trade (Copyist)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Basic Weapon Training (Las)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Basic Weapon Training (SP)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Forbidden Lore (Heresy)",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Flagellant",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Pistol Training (Las)",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Pistol Training (SP)",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Faith Talent You may take this Talent two times at this Rank.",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "Varies"
+    }
+   ]
+  },
+  {
+   "page": 82,
+   "kind": "advances",
+   "title": "Rank 2 Battle Sister Advances",
+   "rows": [
+    {
+     "Advance": "Intimidate",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Performer (Singer) +10",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Performer (Singer)"
+    },
+    {
+     "Advance": "Tech Use",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Trade (Copyist) +10",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Trade (Copyist)"
+    },
+    {
+     "Advance": "Pistol Training (Bolt)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Quick Draw",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Scrutiny",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Secret Tongue (Sororitas War Cant)",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Basic Weapon Training (Flame)",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "Awareness"
+    },
+    {
+     "Advance": "Forbidden Lore (Ordo Hereticus)",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Hatred (Heretics)",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Hatred (Mutants)",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Hatred (Psykers)",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Scholastic Lore (Archaic)",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Scholastic Lore (Philosophy)",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Thrown Weapon Training",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Faith Talent",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "Varies"
+    }
+   ]
+  },
+  {
+   "page": 83,
+   "kind": "advances",
+   "title": "Rank 3 Battle Sister Advances",
+   "rows": [
+    {
+     "Advance": "Common Lore (Ecclesiarchy) +10",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Common Lore (Eccles.)"
+    },
+    {
+     "Advance": "Common Lore (Imperial Creed) +10",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Common Lore (Imp. Creed)"
+    },
+    {
+     "Advance": "Dodge",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Drive (Ground)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Melee Weapon Training (Chain)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Awareness +10",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Awareness"
+    },
+    {
+     "Advance": "Meditation",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Mighty Shot",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "BS 40"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Heavy Weapon Training (Bolt)",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Resistance (Psychic Powers)",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Search",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Ambidextrous",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Hatred (Abhumans)",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Hatred (Radical Inquisitors)",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Hatred (Xenos)",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Pistol Training (Flame)",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Rapid Reload",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Unshakeable Faith",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Faith Talent",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "Varies"
+    }
+   ]
+  },
+  {
+   "page": 83,
+   "kind": "advances",
+   "title": "Rank 4 Battle Sister Advances",
+   "rows": [
+    {
+     "Advance": "Climb +10",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Climb"
+    },
+    {
+     "Advance": "Common Lore (Imperium)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Common Lore (War)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Literacy +10",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Command",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Crack Shot",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "BS 40"
+    },
+    {
+     "Advance": "Forbidden Lore (Heresy) +10",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Forbidden Lore (Heresy)"
+    },
+    {
+     "Advance": "Forbidden Lore (Psykers)",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Basic Weapon Training (Melta)",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Cleanse and Purify",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "Basic Weapon (Flame)"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Armour of Contempt",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "WP 40"
+    },
+    {
+     "Advance": "Arms Master",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "BS 30, Basic Weapon Training (any two)"
+    },
+    {
+     "Advance": "Faith Talent",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "Varies"
+    },
+    {
+     "Advance": "Heavy Weapon Training (Flame)",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Litany of Battle",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Hardy",
+     "Cost": "400",
+     "Type": "T",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 84,
+   "kind": "advances",
+   "title": "Rank 5 Battle Sister Advances",
+   "rows": [
+    {
+     "Advance": "Common Lore (Ecclesiarchy) +20",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Common Lore (Ecclesiarchy) +10"
+    },
+    {
+     "Advance": "Common Lore (Imperial Creed) +20",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Common Lore (Imperial Creed) +10"
+    },
+    {
+     "Advance": "Dodge +10",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Dodge"
+    },
+    {
+     "Advance": "Literacy +20",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Nerves of Steel",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Awareness +20",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Awareness +10"
+    },
+    {
+     "Advance": "Common Lore (War) +10",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Common Lore (War)"
+    },
+    {
+     "Advance": "Drive (Hover)",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Scrutiny +10",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Scrutiny"
+    },
+    {
+     "Advance": "Search +10",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Search"
+    },
+    {
+     "Advance": "Silent Move",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Tech Use +10",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Tech Use"
+    },
+    {
+     "Advance": "Hip Shooting",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "BS 40, AG 40"
+    },
+    {
+     "Advance": "Jaded",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "WP 30"
+    },
+    {
+     "Advance": "Melee Weapon Training (Power)",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Die Hard",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "WP 40"
+    },
+    {
+     "Advance": "Faith Talent†",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "Varies"
+    },
+    {
+     "Advance": "Marksman",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "BS 35"
+    }
+   ]
+  },
+  {
+   "page": 84,
+   "kind": "advances",
+   "title": "Rank 6 Battle Sister Advances",
+   "rows": [
+    {
+     "Advance": "Heightened Senses (Hearing)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Heightened Senses (Sight)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Insanely Faithful",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Ciphers (Sororitas War Cant) +10",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Ciphers (Sororitas War Cant)"
+    },
+    {
+     "Advance": "Command +10",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Command"
+    },
+    {
+     "Advance": "Drive (Ground) +10",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Drive (Ground)"
+    },
+    {
+     "Advance": "Scholastic Lore (Imperial Creed)",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Scholastic Lore (Tactica Imperialis)",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Deadeye Shot",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "BS 30"
+    },
+    {
+     "Advance": "Light Sleeper",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "Per 30"
+    },
+    {
+     "Advance": "Peer (Adepta Sororitas)",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Search +20",
+     "Cost": "300",
+     "Type": "S",
+     "Prerequisites": "Search +10"
+    },
+    {
+     "Advance": "Faith Talent†",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "Varies"
+    },
+    {
+     "Advance": "Heavy Weapon Training (Melta)",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Litany of Hate",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "Hatred"
+    },
+    {
+     "Advance": "Tests of Faith",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "WP 30"
+    }
+   ]
+  },
+  {
+   "page": 85,
+   "kind": "advances",
+   "title": "Rank 7 Battle Sister Advances",
+   "rows": [
+    {
+     "Advance": "Climb +20",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Climb +10"
+    },
+    {
+     "Advance": "Common Lore (War) +20",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Common Lore (War) +10"
+    },
+    {
+     "Advance": "Charm",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Scholastic Lore (Archaic) +10",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Scholastic Lore (Archaic)"
+    },
+    {
+     "Advance": "Scholastic Lore (Bureaucracy)",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Scholastic Lore (Imperial Creed) +10",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Scholastic Lore (Imperial Creed)"
+    },
+    {
+     "Advance": "Scholastic Lore (Tactica Imperialis) +10",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Scholastic Lore (Tactica Imperialis)"
+    },
+    {
+     "Advance": "Scrutiny +20",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Scrutiny +10"
+    },
+    {
+     "Advance": "Search +20",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Search +10"
+    },
+    {
+     "Advance": "Tech-Use +10",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Tech-Use"
+    },
+    {
+     "Advance": "Counter-attack",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "WS 40"
+    },
+    {
+     "Advance": "Fearless",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Nerves of Steel",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Sharp Shooter",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Air of Authority",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Faith Talent",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "Varies"
+    },
+    {
+     "Advance": "Iron Discipline",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "WP 30, Command"
+    }
+   ]
+  },
+  {
+   "page": 85,
+   "kind": "advances",
+   "title": "Rank 8 Battle Sister Advances",
+   "rows": [
+    {
+     "Advance": "Scholastic Lore (Tactica Imperialis) +10",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Scholastic Lore (Tactica Imperialis)"
+    },
+    {
+     "Advance": "Command +20",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Command +20"
+    },
+    {
+     "Advance": "Scholastic Lore (Archaic) +20",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Scholastic Lore (Archaic) +10"
+    },
+    {
+     "Advance": "Scholastic Lore (Bureaucracy) +10",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Scholastic Lore (Bureaucracy)"
+    },
+    {
+     "Advance": "Scholastic Lore (Imperial Creed) +20",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Scholastic Lore (Imperial Creed) +10"
+    },
+    {
+     "Advance": "Scholastic Lore (Tactica Imperialis) +20",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Scholastic Lore (Tactica Imperialis) +10"
+    },
+    {
+     "Advance": "Blind Fighting",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "Per 30"
+    },
+    {
+     "Advance": "Foresight",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "Int 30"
+    },
+    {
+     "Advance": "Sound Constitution †",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Drive (Ground) +20",
+     "Cost": "300",
+     "Type": "S",
+     "Prerequisites": "Drive (Ground) +10"
+    },
+    {
+     "Advance": "Forbidden Lore (Psykers) +10",
+     "Cost": "300",
+     "Type": "S",
+     "Prerequisites": "Forbidden Lore (Psykers)"
+    },
+    {
+     "Advance": "Faith Talent",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "Varies"
+    },
+    {
+     "Advance": "Into the Jaws of Hell",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "Iron Discipline"
+    },
+    {
+     "Advance": "Peer (Ecclesiarchy)",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Miraculous Survival",
+     "Cost": "400",
+     "Type": "T",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 88,
+   "kind": "advances",
+   "title": "Seraphim Advances",
+   "rows": [
+    {
+     "Advance": "Navigation (Surface)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Two-Weapon Wielder (Ballistic)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "BS 35, Ag 35"
+    },
+    {
+     "Advance": "Two-Weapon Wielder (Melee)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "WS 35, Ag 35"
+    },
+    {
+     "Advance": "Dodge +10",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Navigation (Surface) +10",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Navigation (Surface)"
+    },
+    {
+     "Advance": "Pilot (Jump Pack) +10",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Pilot (Jump Pack)"
+    },
+    {
+     "Advance": "Hit And Run",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Leap Up",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Melee Weapon Training (Power)",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Pistol Training (Melta)",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Dual Shot",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Faith Talent",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "Varies"
+    },
+    {
+     "Advance": "Gunslinger",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "BS 40, Two Weapon Wielder"
+    },
+    {
+     "Advance": "Lightning Reflexes",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Pilot (Jump Pack) +20",
+     "Cost": "400",
+     "Type": "S",
+     "Prerequisites": "Pilot (Jump Pack) +10"
+    },
+    {
+     "Advance": "Independent Targeting",
+     "Cost": "400",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Tests of Faith",
+     "Cost": "400",
+     "Type": "T",
+     "Prerequisites": "WP 30"
+    }
+   ]
+  },
+  {
+   "page": 90,
+   "kind": "advances",
+   "title": "Celestian Advances",
+   "rows": [
+    {
+     "Advance": "Common Lore (War) +10",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Common Lore (War)"
+    },
+    {
+     "Advance": "Dodge +10",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Dodge"
+    },
+    {
+     "Advance": "Nerves of Steel",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Two-Weapon Wielder (Ballistic)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "BS 35, Ag 35"
+    },
+    {
+     "Advance": "Two-Weapon Wielder (Melee)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "WS 35, Ag 35"
+    },
+    {
+     "Advance": "Combat Master",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Berserk Charge",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Furious Assault",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "WS 35"
+    },
+    {
+     "Advance": "Melee Weapon Training (Power)",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Pistol Training (Melta)",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Strong Minded",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "Resistance (Psychic Powers)"
+    },
+    {
+     "Advance": "Command +10",
+     "Cost": "300",
+     "Type": "S",
+     "Prerequisites": "Command"
+    },
+    {
+     "Advance": "Air of Authority",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Blind Fighting",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "Per 30"
+    },
+    {
+     "Advance": "Dual Strike",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "Ag 40, Two Weapon Wielder (Melee)"
+    },
+    {
+     "Advance": "Faith Talent",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "Varies"
+    },
+    {
+     "Advance": "Intimidate +10",
+     "Cost": "400",
+     "Type": "S",
+     "Prerequisites": "Intimidate"
+    },
+    {
+     "Advance": "Counter-Attack",
+     "Cost": "400",
+     "Type": "T",
+     "Prerequisites": "WS 40"
+    }
+   ]
+  },
+  {
+   "page": 92,
+   "kind": "advances",
+   "title": "Sister Repentia Advances",
+   "rows": [
+    {
+     "Advance": "Dodge",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Intimidate",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Fearless",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Hatred (Heretics)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Hatred (Mutants)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Hatred (Psykers)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Hatred (Radical Inquisitors)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Hatred (Xenos)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Dodge +10",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Dodge"
+    },
+    {
+     "Advance": "Battle Rage",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "Frenzy"
+    },
+    {
+     "Advance": "Berserk Charge",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Combat Master",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "WS 30"
+    },
+    {
+     "Advance": "Crushing Blow",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "S 40"
+    },
+    {
+     "Advance": "Furious Assault",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "WS 35"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Dodge +20",
+     "Cost": "300",
+     "Type": "S",
+     "Prerequisites": "Dodge +10"
+    },
+    {
+     "Advance": "Blade Master",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "WS 30, Melee Weapon Training (any)"
+    },
+    {
+     "Advance": "Blind Fighting",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "Per 30"
+    },
+    {
+     "Advance": "Hard Target",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "Ag 40"
+    },
+    {
+     "Advance": "Lightning Attack",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "Swift Attack"
+    },
+    {
+     "Advance": "Only In Death...",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "Wp 40, 40+ Corruption Points"
+    },
+    {
+     "Advance": "Swift Attack",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "WS 35"
+    },
+    {
+     "Advance": "Step Aside",
+     "Cost": "400",
+     "Type": "T",
+     "Prerequisites": "Ag 40, Dodge"
+    },
+    {
+     "Advance": "Fearless",
+     "Cost": "500",
+     "Type": "T",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 94,
+   "kind": "advances",
+   "title": "Sister Dialogous Advances",
+   "rows": [
+    {
+     "Advance": "Common Lore (Imperium)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Drive (Ground Vehicle)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Lip Reading",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Scholastic Lore (Imperial Creed)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Secret Tongue (Ecclesiarchy)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Swim",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Trade (Copyist) +10",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Trade (Copyist)"
+    },
+    {
+     "Advance": "Lip Reading +10",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Lip Reading"
+    },
+    {
+     "Advance": "Scholastic Lore (Cryptology)",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Scholastic Lore (Philosophy)",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Speak Language (Hive Dialect)",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Trade (Copyist) +20",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Trade (Copyist) +10"
+    },
+    {
+     "Advance": "Scholastic Lore (Cryptology) +10",
+     "Cost": "300",
+     "Type": "S",
+     "Prerequisites": "Scholastic Lore (Cryptology)"
+    },
+    {
+     "Advance": "Faith Talent",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "Pure Faith"
+    },
+    {
+     "Advance": "Foresight",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "Int 30"
+    },
+    {
+     "Advance": "Forbidden Lore (Xenos)",
+     "Cost": "400",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Pure Faith",
+     "Cost": "400",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Total Recall",
+     "Cost": "400",
+     "Type": "T",
+     "Prerequisites": "Int 30"
+    }
+   ]
+  },
+  {
+   "page": 96,
+   "kind": "advances",
+   "title": "Sister Famulous Advances",
+   "rows": [
+    {
+     "Advance": "Awareness",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Common Lore (Administratum)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Drive (Ground Vehicle)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Scholastic Lore (Bureaucracy)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Scrutiny",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Swim",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Trade (Copyist)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Basic Weapon Training (SP)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Melee Weapon Training (Primitive)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Command",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Evaluate",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Inquiry",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Logic",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Decadence",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Faith Talent",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "Varies"
+    },
+    {
+     "Advance": "Total Recall",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Pure Faith",
+     "Cost": "400",
+     "Type": "T",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 98,
+   "kind": "advances",
+   "title": "Sister Hospitaller Advances",
+   "rows": [
+    {
+     "Advance": "Awareness",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Charm",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Drive (Ground Vehicle)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Scholastic Lore (Chymistry)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Trade (Apothecary)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Chem Use",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Common Lore (Tech)",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Common Lore (War)",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Tech Use",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Trade (Copyist)",
+     "Cost": "300",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Faith Talent",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "Varies"
+    },
+    {
+     "Advance": "Master Chirurgeon",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Pure Faith",
+     "Cost": "400",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Talented (Medicae)",
+     "Cost": "400",
+     "Type": "T",
+     "Prerequisites": "Medicae"
+    },
+    {
+     "Advance": "Good Reputation (Imperial Guard)",
+     "Cost": "500",
+     "Type": "T",
+     "Prerequisites": "Fel 50, Peer (Imperial Guard)"
+    }
+   ]
   }
  ]
 }

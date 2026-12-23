@@ -1,0 +1,247 @@
+---
+title: "Air Caste Sky Captain (RT)"
+slug: air-caste-sky-captain-rt
+type: career
+created: 2026-12-23
+updated: 2026-12-23
+lines: [rt]
+tags: [career, career-path, line-rt, fan-made]
+authority: fan
+sources:
+  - "rt/rt-the-fringe-is-yours p42"
+  - "rt/rt-the-fringe-is-yours p43"
+  - "rt/rt-the-fringe-is-yours p44"
+  - "rt/rt-the-fringe-is-yours p45"
+  - "rt/rt-the-fringe-is-yours p46"
+---
+
+# Air Caste Sky Captain (RT)
+
+> **Fan-made:** this career is not from an official rulebook. It appears only in RT The Fringe is Yours.
+
+## Description
+
+"When you take to the skies, and perform your mission, will you be a mercenary, a soldier, or a knight?"
+
+-Shas’o Korst’la VI, addressing House Air Detachments - the Fly Lords and the Strike Wyches
+
+The T’au Air Caste are one of five subspecies of T’au. They are the rarest, living their lives almost completely in space, their bodies grown tall and gaunt from lack of gravity. In ancient times, they bore membranous wings between their arms and legs, to better glide along the thermal currents of T’au. In current times, the Air Caste have traded physical wings for technological ones, and are genetically predisposed for piloting and vehicle operations.
+
+Every aspect of Air Caste physiology is advantageous for piloting. Their bones are long and hollow, leaving them weighing very little. Their eyes are focused to provide better depth perception, and their bodies can survive greater g-forces than their human contemporaries. However, they lack the battlefield experience in general that separates the often academy-fresh T’au from the human veterans of a hundred sorties. In this regard, T’au and Human pilots are evenly matched, the technology of the T’au against the tempered wisdom of Humanity.
+
+The Rogue Trader who acquires the services of an Air Caste Operator can consider himself lucky indeed, for the Sky Captain will bring his advanced technology and genetic predisposition to flight in the Rogue Trader’s service. It gives him the ability to gloat from his gilded command throne, for where he possesses a pilot literally bred for his job, his opponent is, more often than not…only human.
+
+NOTE: An Air Caste Sky Captain may field a maximum of ONE drone during missions.
+
+_Source: RT The Fringe is Yours, p. 42_
+
+## Starting package
+
+**Starting Skills:** Awareness, Common Lore (War), Navigation (Stellar), Pilot (Spacecraft, Flyers), Scholastic Lore (Astromancy), Speak Language (T’au, Low Gothic, High Gothic), Tech Use
+
+**Starting Talents:** Exotic Weapon Training (Pulse), Pistol Weapon Training (Universal), Nerves of Steel
+
+**Starting Traits:** Non-Imperial, Speak Not Unto The Alien
+
+**Starting Gear:** T’au Recon Armor, Good Quality Pulse Pistol Void Suit, Rebreather Note: An Air Caste Sky Captain may field a maximum of ONE drone during missions.
+
+_Source: RT The Fringe is Yours, p. 42_
+
+## Characteristic advances
+
+_The source gives no table of characteristic costs for this career._
+
+## Ranks
+
+### Rank 1
+
+Rank 1, 5,000–6,999 xp.
+
+| Advance | Cost | Type | Prerequisites |
+|---|---|---|---|
+| Common Lore (Imperial Navy) | 100 | Skill | — |
+| Dodge | 100 | Skill | — |
+| Drive (Ground Vehicle) | 100 | Skill | — |
+| Drive (Skimmer) | 100 | Skill | — |
+| Gamble | 100 | Skill | — |
+| Literacy | 100 | Skill | — |
+| Scrutiny | 100 | Skill | — |
+| Trade (Voidfarer) | 100 | Skill | — |
+| [Technical Knock](../talents/technical-knock.md) | 200 | Talent | Int 30 |
+| [Sound Constitution x2](../talents/sound-constitution.md) | 200 | Talent | — |
+| [Peer (Select One)](../talents/peer.md) | 500 | Talent | Fel 30 |
+| [Push the Limit](../talents/push-the-limit.md) | 500 | Talent | Pilot or Drive (Any), Technical |
+
+### Rank 2
+
+Rank 2, 7,000–9,999 xp.
+
+| Advance | Cost | Type | Prerequisites |
+|---|---|---|---|
+| Dodge +10 | 200 | Skill | Dodge |
+| Pilot (Flyers) +10 | 200 | Skill | Pilot (Flyers) |
+| Scrutiny +10 | 200 | Skill | Scrutiny |
+| Tech Use +10 | 200 | Skill | Tech Use |
+| Command | 200 | Skill | — |
+| Common Lore (Your Sector Here) | 200 | Skill | — |
+| Contortionist | 200 | Skill | — |
+| Forbidden Lore (Pirates) | 200 | Skill | — |
+| [Die Hard](../talents/die-hard.md) | 200 | Talent | — |
+| [Hatred (Pirates)](../talents/hatred.md) | 200 | Talent | — |
+| [Paranoia](../talents/paranoia.md) | 200 | Talent | — |
+| [Quick Draw](../talents/quick-draw.md) | 200 | Talent | — |
+| [Sprint](../talents/sprint.md) | 200 | Talent | — |
+| [Sound Constitution](../talents/sound-constitution.md) | 200 | Talent | — |
+| [Exotic Weapon Training (Choose One)](../talents/exotic-weapon-training.md) | 500 | Talent | — |
+| [Fighter Ace](../talents/fighter-ace.md) | 500 | Talent | Pilot or Drive (Any) +10 |
+
+### Rank 3
+
+Rank 3, 10,000–12,999 xp.
+
+| Advance | Cost | Type | Prerequisites |
+|---|---|---|---|
+| Dodge +20 | 200 | Skill | Dodge +10 |
+| Pilot (Flyers) +20 | 200 | Skill | Pilot (Flyers) +10 |
+| Pilot (Spacecraft) +20 | 200 | Skill | Pilot (Spacecraft) +10 |
+| Awareness +10 | 200 | Skill | Awareness |
+| Command +10 | 200 | Skill | Command |
+| Drive (Ground Vehicle) +10 | 200 | Skill | Drive (Ground Vehicle) |
+| Drive (Skimmer) +10 | 200 | Skill | Drive (Skimmer) |
+| Forbidden Lore (Xenos) +10 | 200 | Skill | Forbidden Lore (Xenos) |
+| Navigate (Stellar) +10 | 200 | Skill | Navigate (Stellar) |
+| Charm | 200 | Skill | — |
+| Deceive | 200 | Skill | — |
+| Sleight of Hand | 200 | Skill | — |
+| Survival | 200 | Skill | — |
+| [Hardy](../talents/hardy.md) | 200 | Talent | T 40 |
+| [Marksman](../talents/marksman.md) | 200 | Talent | — |
+| [Rapid Reload](../talents/rapid-reload.md) | 200 | Talent | — |
+| [Sound Constitution](../talents/sound-constitution.md) | 300 | Talent | — |
+| [Basic Weapon Training (Universal)](../talents/basic-weapon-training.md) | 500 | Talent | — |
+| [Ace Sky Captain](../talents/ace-sky-captain.md) | 500 | Talent | Pilot or Drive (Any) +10 |
+| [Experimental Railgun Shot](../talents/experimental-railgun-shot.md) | 500 | Talent | — |
+
+### Rank 4
+
+Rank 4, 13,000–16,999 xp.
+
+| Advance | Cost | Type | Prerequisites |
+|---|---|---|---|
+| Awareness +20 | 200 | Skill | Awareness +10 |
+| Command +20 | 200 | Skill | Command +10 |
+| Tech Use +20 | 200 | Skill | Tech Use +10 |
+| Charm +10 | 200 | Skill | Charm |
+| Contortionist +10 | 200 | Skill | Contortionist |
+| Deceive +10 | 200 | Skill | Deceive |
+| Common Lore (Your Sector Here) +10 | 200 | Skill | Common Lore (Your Sector Here) |
+| Climb | 200 | Skill | — |
+| Pilot (Personal) | 200 | Skill | — |
+| Trade (Shipwright) | 200 | Skill | — |
+| [Iron Discipline](../talents/iron-discipline.md) | 200 | Talent | — |
+| [Jaded](../talents/jaded.md) | 200 | Talent | WP 30 |
+| [Resistance (Fear)](../talents/resistance.md) | 200 | Talent | — |
+| [Talented (Choose One)](../talents/talented.md) | 200 | Talent | — |
+| [Sound Constitution](../talents/sound-constitution.md) | 300 | Talent | — |
+| [Hotshot Pilot](../talents/hotshot-pilot.md) | 500 | Talent | Pilot (Any), Ag 40 |
+| [Hip Shooting](../talents/hip-shooting.md) | 500 | Talent | BS 40, Ag 40 |
+| [Iron Jaw](../talents/iron-jaw.md) | 500 | Talent | T 40 |
+| [Logis Implant](../talents/logis-implant.md) | 500 | Talent | — |
+| [Thrown Weapon Training (Universal)](../talents/thrown-weapon-training.md) | 500 | Talent | — |
+| [Exotic Weapon Training (Choose One)](../talents/exotic-weapon-training.md) | 500 | Talent | — |
+| [Tank Hunter](../talents/tank-hunter.md) | 500 | Talent | BS 40 |
+| Gravity Wave Projector | 500 | Talent | — |
+
+### Rank 5
+
+Rank 5, 17,000–20,999 xp.
+
+| Advance | Cost | Type | Prerequisites |
+|---|---|---|---|
+| Common Lore (Your Sector Here) +20 | 200 | Skill | Common Lore (Your Sector Here) +10 |
+| Drive (Ground Vehicle) +20 | 200 | Skill | Drive (Ground Vehicle) +10 |
+| Drive (Skimmer) +20 | 200 | Skill | Drive (Skimmer) +10 |
+| Forbidden Lore (Xenos) +20 | 200 | Skill | Forbidden Lore (Xenos) +10 |
+| Common Lore (Imperial Navy) +10 | 200 | Skill | Common Lore (Imperial Navy) |
+| Common Lore (War) +10 | 200 | Skill | Common Lore (War) |
+| Gamble +10 | 200 | Skill | Gamble |
+| Scholastic Lore (Astromancy) +10 | 200 | Skill | Scholastic Lore (Astromancy) |
+| Demolition | 200 | Skill | — |
+| Security | 200 | Skill | — |
+| [Blind Fighting](../talents/blind-fighting.md) | 200 | Talent | Per 30 |
+| [Heightened Senses (Sight)](../talents/heightened-senses.md) | 200 | Talent | — |
+| [True Grit](../talents/true-grit.md) | 500 | Talent | T 40 |
+| [Mighty Shot](../talents/mighty-shot.md) | 500 | Talent | — |
+| [Deadeye Shot](../talents/deadeye-shot.md) | 500 | Talent | BS 30 |
+| [Strike Between Spheres](../talents/strike-between-spheres.md) | 500 | Talent | — |
+
+### Rank 6
+
+Rank 6, 21,000–24,999 xp.
+
+| Advance | Cost | Type | Prerequisites |
+|---|---|---|---|
+| Common Lore (Imperial Navy) +20 | 200 | Skill | Common Lore (Imperial Navy) +10 |
+| Common Lore (War) +20 | 200 | Skill | Common Lore (War) |
+| Contortionist +20 | 200 | Skill | +10 Contortionist +10 |
+| Deceive +20 | 200 | Skill | Deceive +10 |
+| Gamble +20 | 200 | Skill | Gamble +10 |
+| Scrutiny +20 | 200 | Skill | Scrutiny +10 |
+| Forbidden Lore (Pirates) +10 | 200 | Skill | Forbidden Lore |
+| Sleight of Hand +10 | 200 | Skill | (Pirates) Sleight of Hand |
+| Trade (Voidfarer) +10 | 200 | Skill | Trade (Voidfarer) |
+| Intimidate | 200 | Skill | — |
+| Wrangling | 200 | Skill | — |
+| [Sound Constitution](../talents/sound-constitution.md) | 300 | Talent | — |
+| [Crack Shot](../talents/crack-shot.md) | 200 | Talent | BS 40 |
+| [Hard Target](../talents/hard-target.md) | 200 | Talent | Ag 40 |
+| [Into the Jaws of Hell](../talents/into-the-jaws-of-hell.md) | 300 | Talent | Iron Discipline |
+| [Lightning Reflexes](../talents/lightning-reflexes.md) | 300 | Talent | — |
+| [Flame Weapon Training (Universal)](../talents/flame-weapon-training.md) | 500 | Talent | — |
+| [Heavy Weapon Training (Choose One)](../talents/heavy-weapon-training.md) | 500 | Talent | — |
+| [Void Tactician](../talents/void-tactician.md) | 500 | Talent | Int 35 |
+| [Repair Drones](../talents/repair-drones.md) | 500 | Talent | — |
+
+### Rank 7
+
+Rank 7, 25,000–29,999 xp.
+
+| Advance | Cost | Type | Prerequisites |
+|---|---|---|---|
+| Charm +20 | 200 | Skill | Charm +10 |
+| Forbidden Lore (Pirates) +20 | 200 | Skill | Forbidden Lore (Pirates) +10 |
+| Navigate (Stellar) +20 | 200 | Skill | Navigate (Stellar) +10 |
+| Scholastic Lore (Astromancy) +20 | 200 | Skill | Scholastic Lore (Astromancy) +10 |
+| Trade (Voidfarer) +20 | 200 | Skill | Trade (Voidfarer) +10 |
+| Intimidate +10 | 200 | Skill | Intimidate |
+| Pilot (Personal) +10 | 200 | Skill | Pilot (Personal) |
+| Trade (Shipwright) +10 | 200 | Skill | Trade (Shipwright) |
+| Navigate (Surface) | 200 | Skill | — |
+| [Sound Constitution](../talents/sound-constitution.md) | 300 | Talent | — |
+| [Fearless](../talents/fearless.md) | 500 | Talent | — |
+| [Last Man Standing](../talents/last-man-standing.md) | 500 | Talent | Nerves of Steel |
+| [Two Weapon Wielder (Ballistic)](../talents/two-weapon-wielder.md) | 500 | Talent | BS 35, Ag 35 |
+| [Sharpshooter](../talents/sharpshooter.md) | 800 | Talent | BS40, Deadeye Shot |
+
+### Rank 8
+
+Rank 8, 30,000–34,999 xp.
+
+| Advance | Cost | Type | Prerequisites |
+|---|---|---|---|
+| Intimidate +20 | 200 | Skill | Intimidate +10 |
+| Pilot (Personal) +20 | 200 | Skill | Pilot (Personal) +10 |
+| Sleight of Hand +20 | 200 | Skill | Sleight of Hand +10 |
+| Trade (Shipwright) +20 | 200 | Skill | Trade (Shipwright) +10 |
+| Navigate (Surface) +10 | 200 | Skill | Navigate (Surface) |
+| Survival +10 | 200 | Skill | Survival |
+| Wrangling +10 | 200 | Skill | Wrangling |
+| [Talented (Choose One)](../talents/talented.md) | 200 | Talent | — |
+| [Sound Constitution](../talents/sound-constitution.md) | 300 | Talent | — |
+| [Dual Shot](../talents/dual-shot.md) | 500 | Talent | Ag 40, TWW (Ballistic) |
+| [Independent Targeting](../talents/independent-targeting.md) | 500 | Talent | BS 40 |
+| [Exotic Weapon Training (Choose One)](../talents/exotic-weapon-training.md) | 500 | Talent | — |
+| [Good Reputation (Select One)](../talents/good-reputation.md) | 500 | Talent | Peer (Select One), Fel 45 |
+| [Voidship Hunter](../talents/voidship-hunter.md) | 500 | Talent | Void Tactician |
+
+_Source: RT The Fringe is Yours, p. 43–46_

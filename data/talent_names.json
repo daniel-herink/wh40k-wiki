@@ -167,6 +167,16 @@
    "Wrath of the Triarch",
    "Hemorrhage",
    "Phase Blade"
+  ],
+  "37": [
+   "Perfect Sweep",
+   "Ritual of Execration",
+   "Phase Walk",
+   "Hyperlogical Strategy",
+   "Mind in the Machine",
+   "Adaptive Tactics",
+   "Requiem of the Storm",
+   "Flesh Render"
   ]
  },
  "rt-the-fringe-is-yours": {
@@ -312,6 +322,14 @@
   "83": [
    "New Talent: Wraithbone Calling",
    "New Talent: Wraithbone Manipulation"
+  ]
+ },
+ "dh1-daemon-hunter": {
+  "114": [
+   "anD they shall KnOw nO fear..."
+  ],
+  "117": [
+   "stOrm bOlter speCialiZatiOn"
   ]
  }
 }

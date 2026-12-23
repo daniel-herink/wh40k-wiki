@@ -194,6 +194,64 @@
    ]
   },
   {
+   "name": "Perfect Sweep",
+   "page": 37,
+   "text": [
+    "The Vargard raises his weapon, waiting for the perfect moment to cause maximum damage. As a Full Action, the Vargard may perform one attack on every enemy adjacent to him."
+   ]
+  },
+  {
+   "name": "Ritual of Execration",
+   "page": 37,
+   "text": [
+    "For the target of a Vargard’s wrath, there is no escape but death. Once per session, the Vargard may perform a single special attack as a Full Action. This attack benefits from modifiers to attacks (such as Phase Blade). Damage caused by this attack ignores Toughness. If the target is suffering from Blood Loss, the attack may not be dodged, and deals an additional 1d10 damage."
+   ]
+  },
+  {
+   "name": "Phase Walk",
+   "page": 37,
+   "text": [
+    "The Cryptek is not bothered by trivial concerns such as time, distance, or the laws of physics when travelling. Instead, he walks the hidden paths of the Webway. As a Full Action, the Cryptek may enter the Webway and reappear anywhere within 20m. Enemies adjacent to the Cryptek’s exit point must make a Challenging (+0) Toughness Test as raw energy of the sundered Webway assail them, or take 1d10 Energy Damage that ignores armor and toughness."
+   ]
+  },
+  {
+   "name": "Hyperlogical Strategy",
+   "page": 37,
+   "text": [
+    "The Nemesor is adept at predicting the actions of his enemies, be them fleshy primitives or opposing dynasties. After initiative is rolled, the Nemesor may make a Challenging (+0) Perception test. If he succeeds, he may reduce all enemies’ initiatives by a value equal to his Perception Bonus."
+   ]
+  },
+  {
+   "name": "Mind in the Machine",
+   "page": 37,
+   "text": [
+    "The Nemesor can shut down his enemies’ technological “superiority” with but a wave. As a half action, the Nemesor may make a Challenging (+0)",
+    "Willpower test. If he succeeds, all enemy weapons within 30m, or one enemy weapon within 300m (chosen by the Nemesor), gains the Overheats quality, and suffer a penalty to BS tests equal to 5x the Nemesor’s Intelligence Bonus. If the test succeeds by three or more degrees, the Nemesor may immediately make a free shot with one weapon of his choice at a target of his choice as a Free Action. The BS penalty for a hijacked weapon does not apply, but it retains the Overheats quality. This free attack does not count towards the limit of one attack action per round."
+   ]
+  },
+  {
+   "name": "Adaptive Tactics",
+   "page": 37,
+   "text": [
+    "The Nemesor can impart the wisdom of eons to those in his Court. As a Half Action, the Nemesor may make a Challenging (+0) Intelligence test. If he succeeds, he generates a number of rerolls equal to his Intelligence bonus, which may be used by the Nemesor or his Court as needed."
+   ]
+  },
+  {
+   "name": "Requiem of the Storm",
+   "page": 37,
+   "text": [
+    "The Nemesor channels the elements themselves to strike down the foes of his dynasty. Once per encounter, as a Full Action, the Nemesor may make a Challenging (+0) WP Test. At the start of the FOLLOWING round, every enemy within the Nemesor’s line of sight gets hit by motherfucking lightning (or suitable effect as chosen by the Nemesor), dealing 3d10+10E damage at Pen 4. This attack may not be dodged, but is affected by protective Force Fields as normal. Note that if the Nemesor dies before the start of his next round, the Requiem of the Storm is disrupted, and fails to happen."
+   ]
+  },
+  {
+   "name": "Flesh Render",
+   "page": 37,
+   "text": [
+    "When inflicting damage with a melee weapon with the Tearing quality, the character rolls an additional die and picks the highest. Essentially, if a weapon rolls 1d10+X Tearing, roll 3d10 and pick the highest die result.",
+    "Note: The Ambush and Stealth Sniper Talents may be found in the Tau Talents section earlier."
+   ]
+  },
+  {
    "name": "FAST SHOT",
    "page": 62,
    "text": [

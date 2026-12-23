@@ -2,6 +2,1019 @@
  "book": "dh1-daemon-hunter",
  "tables": [
   {
+   "page": 50,
+   "kind": "advances",
+   "title": "Banisher Advances",
+   "rows": [
+    {
+     "Advance": "Awareness",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Common Lore (Ecclesiarchy)",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Common Lore (Imperial Creed)",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Inquiry",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Literacy",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Hatred (Daemons)",
+     "Cost": "100",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Melee Weapon Training (Primitive)",
+     "Cost": "100",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Pistol Training (Primitive)",
+     "Cost": "100",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Drive (Ground Vehicle)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Forbidden Lore (Daemonology)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Scholastic Lore (Occult)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Chem Geld",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Speed Reading",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Unremarkable",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Aura of Faith",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": "Rank 3"
+    },
+    {
+     "Advance": "Intellectualization",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": "Rank 2"
+    },
+    {
+     "Advance": "Total Recall",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": "Int 30"
+    },
+    {
+     "Advance": "Rite of Banishment",
+     "Cost": "400",
+     "Type": "Talent",
+     "Prerequisites": "Rank 4"
+    }
+   ]
+  },
+  {
+   "page": 52,
+   "kind": "advances",
+   "title": "Cult-Stalker Advances",
+   "rows": [
+    {
+     "Advance": "Blather",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Ciphers (Underworld)",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Deceive",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Inquiry",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Interrogation",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Scholastic Lore ( Judgement)",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Scrutiny",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Forbidden Lore (Cults)",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Concealed Cavity",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Unremarkable",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Hatred (Cults)",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Forbidden Lore (Cults) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Forbidden Lore (Cults)"
+    },
+    {
+     "Advance": "Inquiry +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Inquiry"
+    },
+    {
+     "Advance": "Cult Briefing",
+     "Cost": "400",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 54,
+   "kind": "advances",
+   "title": "Daemonym Seeker Advances",
+   "rows": [
+    {
+     "Advance": "Ciphers (Occult)",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "Ciphers (Occult) +10"
+    },
+    {
+     "Advance": "Evaluate",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Evaluate +10",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "Evaluate"
+    },
+    {
+     "Advance": "Forbidden Lore (Daemonology)",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Forbidden Lore (The Black Library)",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Forbidden Lore (The Black Library) +10",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "Forbidden Lore (The Black Library)"
+    },
+    {
+     "Advance": "Scholastic Lore (Legend)",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Scholastic Lore (Occult)",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Search",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Minor Daemonym",
+     "Cost": "100",
+     "Type": "Talent",
+     "Prerequisites": "Forbidden Lore (Daemonology)"
+    },
+    {
+     "Advance": "Talented (Forbidden Lore (Daemonology))",
+     "Cost": "100",
+     "Type": "Talent",
+     "Prerequisites": "Forbidden Lore (Daemonology)"
+    },
+    {
+     "Advance": "Scrutiny",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Scrut iny"
+    },
+    {
+     "Advance": "Search +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Search"
+    },
+    {
+     "Advance": "Basic Weapon Training (Bolt)",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Deadeye Shot",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "BS 30"
+    },
+    {
+     "Advance": "Die Hard",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "WP 40"
+    },
+    {
+     "Advance": "Lesser Daemonym",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Minor Daemonym"
+    },
+    {
+     "Advance": "Greater Daemonym",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Lesser Daemonym"
+    }
+   ]
+  },
+  {
+   "page": 56,
+   "kind": "advances",
+   "title": "Ordo Sicarius Initiate Advances",
+   "rows": [
+    {
+     "Advance": "Ciphers (Underworld)",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Deceive",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Deceive +10",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "Deceive"
+    },
+    {
+     "Advance": "Disguise",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Forbidden Lore (Officio Assassinorum)",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Forbidden Lore (Cults)",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Interrogation",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Concealment",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Forbidden Lore (Officio Assassinorum)+10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Forbidden Lore (Officio Assasniorum)"
+    },
+    {
+     "Advance": "Forbidden Lore (Cults) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Forbidden Lore (Cults)"
+    },
+    {
+     "Advance": "Inquiry",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Inquiry"
+    },
+    {
+     "Advance": "Shadowing",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Shadowing"
+    },
+    {
+     "Advance": "Hip Shooting",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "BS 40, Ag 40"
+    },
+    {
+     "Advance": "Minor Psychic Power (x2)",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Resistance (Fear)",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Sicarius Training",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Psy-Rating 1",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 58,
+   "kind": "advances",
+   "title": "Pyroclast Advances",
+   "rows": [
+    {
+     "Advance": "Common Lore (Imperial Creed)",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Demolition +10",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "Demolition"
+    },
+    {
+     "Advance": "Bulging Biceps",
+     "Cost": "100",
+     "Type": "Talent",
+     "Prerequisites": "S 45"
+    },
+    {
+     "Advance": "True Grit",
+     "Cost": "100",
+     "Type": "Talent",
+     "Prerequisites": "T 40"
+    },
+    {
+     "Advance": "Common Lore (Imperial Creed) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Common Lore (Imperial Creed)"
+    },
+    {
+     "Advance": "Intimidate +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Intimidate +10"
+    },
+    {
+     "Advance": "Armour of Contempt",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "WP 40"
+    },
+    {
+     "Advance": "Cleanse and Purify",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "Basic Weapon Training (Flame)"
+    },
+    {
+     "Advance": "Hatred (Daemons)",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Litany of Hate",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "Hatred (Any)"
+    },
+    {
+     "Advance": "Resistance (Fear)",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Resistance (Heat)",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Unshakeable Faith",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Blessed Flame",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": "Cleanse and Pu rify"
+    },
+    {
+     "Advance": "Flames of Faith",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Unshakeable Faith, Cleanse and Purify"
+    }
+   ]
+  },
+  {
+   "page": 60,
+   "kind": "advances",
+   "title": "Techsorcist Advances",
+   "rows": [
+    {
+     "Advance": "Common Lore (Imperial Creed) +10",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "Common Lore (Imperial Creed)"
+    },
+    {
+     "Advance": "Common Lore (Imperium) +10",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "Common Lore (Imperium)"
+    },
+    {
+     "Advance": "Forbidden Lore (Tech-Heresy)",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Armour of Contempt",
+     "Cost": "100",
+     "Type": "Talent",
+     "Prerequisites": "WP 40"
+    },
+    {
+     "Advance": "Autosanguine",
+     "Cost": "100",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Mechadendrite Use (Techsorcist)",
+     "Cost": "100",
+     "Type": "Talent",
+     "Prerequisites": "Tech-Priest,"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "100",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Forbidden Lore (Adeptus Mechanicus)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Forbidden Lore (Archeotech) + 10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Forbidden Lore (Archeotech)"
+    },
+    {
+     "Advance": "Forbidden Lore (Ordo Malleus)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Forbidden Lore (Tech-Heresy) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Fearless",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Furious Assault",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "WS 35"
+    },
+    {
+     "Advance": "Independent Targeting",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "BS 40"
+    }
+   ]
+  },
+  {
+   "page": 62,
+   "kind": "advances",
+   "title": "Theomancer Advances",
+   "rows": [
+    {
+     "Advance": "Deceive",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Psyniscience +10",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "Psyniscience"
+    },
+    {
+     "Advance": "Psyniscience +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Psyniscience +10"
+    },
+    {
+     "Advance": "Forbidden Lore (Psyker) +10",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "Forbidden Lore (Psyker)"
+    },
+    {
+     "Advance": "Logic",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Medicae",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Search",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Search +10",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "Search"
+    },
+    {
+     "Advance": "Psy Rating 3",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "Psy Rating 2"
+    },
+    {
+     "Advance": "Discipline Focus (Divination)",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "Psy Rating 3"
+    },
+    {
+     "Advance": "Emperor's Tarot",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Foresight",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "Int 30"
+    },
+    {
+     "Advance": "Psychic Power (Personal Augury)",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Power Well",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "Psy Rating 2"
+    }
+   ]
+  },
+  {
+   "page": 64,
+   "kind": "advances",
+   "title": "Carta Extremis Hunters Advances",
+   "rows": [
+    {
+     "Advance": "Concealment",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Disguise",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Inquiry",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Scholastic Lore (Judgement)",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Resistance (Psychic Powers)",
+     "Cost": "100",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Concealment +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Concealment"
+    },
+    {
+     "Advance": "Forbidden Lore (Heresy)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Shadowing +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Shadowing"
+    },
+    {
+     "Advance": "Peer (Inquisition)",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Talented (Shadowing)",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Forbidden Lore (Inquisition)",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Deadeye Shot",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": "BS 30"
+    },
+    {
+     "Advance": "Strong Minded",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": "WP 30, Resistance (Psychic Powers)"
+    },
+    {
+     "Advance": "Good Reputation (Inquisition)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Fel 50, Peer (Inquisition)"
+    },
+    {
+     "Advance": "Mental Fortress",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WP 50, Strong Minded"
+    }
+   ]
+  },
+  {
+   "page": 64,
+   "kind": "advances",
+   "title": "Reliquary Retrieval Strike Team Advances",
+   "rows": [
+    {
+     "Advance": "Awareness",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Barter",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Ciphers (Acolyte)",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Evaluate",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Awareness +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Aware ness"
+    },
+    {
+     "Advance": "Dodge",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Security",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Trade (Any)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Concealed Cavity",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Exotic Weapon Training (Any)",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 65,
+   "kind": "advances",
+   "title": "Scholariate Fatestalkers Advances",
+   "rows": [
+    {
+     "Advance": "Awareness",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Charm",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Ciphers (Occult)",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Literacy",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Ciphers (Occult) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Ciphers (Occult)"
+    },
+    {
+     "Advance": "Disguise",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Inquiry",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Scholastic Lore (Any)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Peer (Academics)",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Unremarkable",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 65,
+   "kind": "advances",
+   "title": "Ordo Malleus Retinue Advances",
+   "rows": [
+    {
+     "Advance": "Awareness",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Ciphers (Acolyte)",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Secret Tongue (Acolyte)",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Chem Geld",
+     "Cost": "100",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Forbidden Lore (Daemonology)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Forbidden Lore (Warp)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Interrogation",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Logic",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Forbidden Lore (Daemonology) +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Forbidden Lore (Daemonology)"
+    },
+    {
+     "Advance": "Melee Weapon Training (Power)",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Hatred (Daemons)",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
    "page": 114,
    "kind": "characteristics",
    "title": "Grey Knight Characteristic Advances",

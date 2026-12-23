@@ -24,7 +24,8 @@ from extract_tables import cells_of, glyph_rows, words_of
 ROOT = Path(__file__).resolve().parent.parent
 ADV = ["Advance", "Cost", "Type", "Prerequisites"]
 CHAR = ["Characteristic", "Simple", "Intermediate", "Trained", "Expert"]
-WORDS = {"advance": "Advance", "advances": "Advance", "cost": "Cost", "type": "Type", "prerequisite": "Prerequisites",
+ASCENDED = ["Characteristic", "Heroic", "Master"]          # DH1 Ascension, ranks 9-16
+WORDS = {"advance": "Advance", "name": "Advance", "heroic": "Heroic", "master": "Master", "advances": "Advance", "cost": "Cost", "type": "Type", "prerequisite": "Prerequisites",
          "prerequisites": "Prerequisites", "characteristic": "Characteristic", "simple": "Simple",
          "intermediate": "Intermediate", "trained": "Trained", "expert": "Expert"}
 # titles that are not above their table (margin, page before, or a damaged text layer): book -> page -> titles in order
@@ -74,7 +75,11 @@ TITLES = {
         94: ["Magos Advances", "Mech-Deacon Advances"],
         95: ["Omniprophet Advances", "Magos Errant Advances"],
     },
+    "rt-the-fringe-is-yours": {46: ["Rank 7 Air Caste Sky Captain Advances", "Rank 8 Air Caste Sky Captain Advances"],
+                               49: ["Rank 3 Water Caste Ambassador Advances", "Rank 4 Water Caste Ambassador Advances"]},
     "dh1-the-inquisitor-s-handbook": {
+        47: ["Nunciate Advances", "Hospitaller Advances"], 48: ["Curia Advances", "Almoness Advances"],
+        84: ["Tyrantine Shadow Agent"], 89: ["Red Redemptionist"], 91: ["Nascent Psyker"],
         56: ["Black Priest of Maccabeus"], 57: ["Bonded Emissary"], 59: ["Calixian Xeno-Arcanist"],
         62: ["Chaliced Commissariat Operative"], 64: ["Feral Warrior"], 65: ["Legate Investigator"],
         68: ["Malfian Bloodsworn"], 70: ["Mechanicus Secutor"], 74: ["Metallican Gunslinger"], 76: ["Moritat Reaper"],
@@ -84,6 +89,8 @@ TITLES = {
         44: ["Forsaken Priest"], 46: ["Heretek Savant"], 50: ["Imperial Diviner"], 52: ["Malefic Scholar"],
         54: ["Maletek Stalker"], 56: ["Mortiurge"], 58: ["Penal Legionnaire"], 60: ["Sin Eater"],
         62: ["Tainted Psyker"], 64: ["Warp Dabbler"], 66: ["Sworn Radical"], 73: ["Mark of the Phaenonite"]},
+    "dh1-blood-of-martyrs": {q: [f"Rank {n} Battle Sister Advances" for n in ns]
+                             for q, ns in ((82, (1, 2)), (83, (3, 4)), (84, (5, 6)), (85, (7, 8)))},
     "dw-ritesofbattle": {108: ["Deathwatch Chaplain Advances"], 112: ["Deathwatch Dreadnought Advances"],
                          120: ["Deathwatch Forge Master Advances"]},
     "dh1-creatures-anathema": {71: ["Verminspeaker"]},
@@ -136,11 +143,17 @@ def headers(row):
     """[(kind, [(x, column)])] for every table header in a row; two tables can stand side by side."""
     hits = [(x0, WORDS[squash(w)]) for x0, _, w in words_of(row) if squash(w) in WORDS]
     out = []
-    for names, kind, least in ((ADV, "advances", 3), (CHAR, "characteristics", 5)):
+    for names, kind, least in ((ADV, "advances", 3), (CHAR, "characteristics", 5),
+                               (ASCENDED, "characteristics", 3)):
         starts = [i for i, h in enumerate(hits) if h[1] == names[0]]
         for a, b in zip(starts, starts[1:] + [len(hits)]):
             cols = [h for h in hits[a:b] if h[1] in names]
-            if [c for _, c in cols] == [n for n in names if n in dict((c, 1) for _, c in cols)] and len(cols) >= least:
+            got = [c for _, c in cols]
+            # Tau Character Guide p13 prints "Simple Trained Intermediate Expert" over costs that rise left to right
+            if kind == "characteristics" and got == ["Characteristic", "Simple", "Trained", "Intermediate", "Expert"]:
+                cols = [(x, n) for (x, _), n in zip(cols, names)]
+                got = names
+            if got == [n for n in names if n in got] and len(cols) >= least:
                 out.append((kind, cols))
     return out
 
@@ -271,7 +284,7 @@ def page_tables(page, pno, slug=""):
         fix = FIXES.get((slug, pno), {})
         t["rows"] = [q for r in t["rows"] for q in ([dict(zip(ADV, x)) for x in fix[r["Advance"]]]
                                                     if r.get("Advance") in fix else [r])]
-        if t["rows"]:
+        if t["rows"] and (kind == "advances" or len(t["rows"]) > 1):      # one: the words stood in running text
             out.append(t)
     return out
 
@@ -285,8 +298,9 @@ def image_tables(slug):
             head = [WORDS.get(squash(h), h) for h in g[0]] if g else []
             kind = "advances" if head[:2] == ADV[:2] else "characteristics" if head[:2] == CHAR[:2] else None
             if kind:
+                note = re.search(r"(?m)^[*†‡][^\n]+$", m[3])
                 out.append({"page": int(m[1]), "kind": kind, "title": m[2], "image": True,
-                            "rows": [dict(zip(head, r)) for r in g[1:]]})
+                            "rows": [dict(zip(head, r)) for r in g[1:]], **({"note": note[0]} if note else {})})
     return out
 
 
@@ -305,7 +319,7 @@ def main():
         if not (folder / f"{b['slug']}-full.md").exists():
             continue
         doc = fitz.open(Path(a.collection_dir) / b["path"])
-        tables = [t for p in doc if b["line"] == "dw" or re.search(r"(?i)c\s*o\s*s\s*t|s\s*i\s*m\s*p", p.get_text()) for t in page_tables(p, p.number + 1, b["slug"])]
+        tables = [t for p in doc if b["line"] == "dw" or re.search(r"(?i)c\s*o\s*s\s*t|s\s*i\s*m\s*p|heroic", p.get_text()) for t in page_tables(p, p.number + 1, b["slug"])]
         for pno, names in TITLES.get(b["slug"], {}).items():
             for t, name in zip([t for t in tables if t["page"] == pno and t["kind"] == "advances"], names):
                 t["title"] = name

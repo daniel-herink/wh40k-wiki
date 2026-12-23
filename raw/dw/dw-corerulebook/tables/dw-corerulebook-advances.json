@@ -2,20 +2,6 @@
  "book": "dw-corerulebook",
  "tables": [
   {
-   "page": 58,
-   "kind": "characteristics",
-   "title": "There are a number of Skills and Talents that are appropriate",
-   "rows": [
-    {
-     "Characteristic": "Willpower",
-     "Simple": "200 xp",
-     "Intermediate": "500 xp",
-     "Trained": "1,000 xp",
-     "Expert": "1,500 xp"
-    }
-   ]
-  },
-  {
    "page": 61,
    "kind": "advances",
    "title": "Rank 1 General Space Marine Advances",
@@ -3169,7 +3155,8 @@
      "Type": "Talent",
      "Prerequisites": "Psy Rating, Psyniscience, Per 30"
     }
-   ]
+   ],
+   "note": "*See Chapter 6: Psychic Powers"
   },
   {
    "page": 83,
@@ -3237,7 +3224,8 @@
      "Type": "Talent",
      "Prerequisites": "Varies*"
     }
-   ]
+   ],
+   "note": "*See Chapter 6: Psychic Powers"
   },
   {
    "page": 83,
@@ -3403,7 +3391,8 @@
      "Type": "Talent",
      "Prerequisites": "WP 30, Resistance (Psychic Powers)"
     }
-   ]
+   ],
+   "note": "*See Chapter 6: Psychic Powers"
   },
   {
    "page": 83,
@@ -3473,7 +3462,8 @@
      "Type": "Talent",
      "Prerequisites": "Ag 40, Dodge"
     }
-   ]
+   ],
+   "note": "*See Chapter 6: Psychic Powers"
   },
   {
    "page": 84,
@@ -3543,7 +3533,8 @@
      "Type": "Talent",
      "Prerequisites": "Varies*"
     }
-   ]
+   ],
+   "note": "*See Chapter 6: Psychic Powers"
   },
   {
    "page": 86,

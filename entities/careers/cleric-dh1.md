@@ -22,7 +22,7 @@ sources:
 
 “By the Saints and the Sigillite himself! If you don’t move, I’ll take this hammer to your head!”
 
-— Preacher Silon Constantine, Fenksworld. T
+— Preacher Silon Constantine, Fenksworld.
 
 The Adeptus Ministorum, or Ecclesiarchy, tends to the religious needs of the Imperium. It is completely separate from the Adeptus Terra, concerned with looking after mankind’s spiritual needs rather than maintaining a galaxy-spanning empire. Nevertheless, the Ecclesiarchy is a vast and powerful institution comprising of millions of clergymen and hundreds of thousands of dioceses spread across the far reaches of Imperial space. In the past this has led the Ecclesiarchy into abuses of power and outright civil war, such as the Age of Apostasy. Yet the Ministorum endures, guiding humanity in its superstitious and dogmatic worship of the Emperor.
 

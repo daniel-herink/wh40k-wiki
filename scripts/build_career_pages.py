@@ -51,7 +51,7 @@ RT = {"Rogue Trader": 41, "Arch-militant": 45, "Astropath Transcendent": 49, "Ex
 DW = {"Apothecary": 69, "Assault Marine": 73, "Devastator Marine": 77, "Librarian": 81, "Tactical Marine": 85,
       "Techmarine": 89}
 # a table the text layer runs together, in its place
-LIBRARIAN = """| Technique | Description | Page |
+LIBRARIAN = """| Technique | Description | Printed page |
 |---|---|---|
 | Inspire | Bolster your comrades against pinning and fear. | 190 |
 | Augury | Read the Emperor’s Tarot to divine hints of the future. | 192 |
@@ -60,11 +60,51 @@ LIBRARIAN = """| Technique | Description | Page |
 | Iron Arm | Your arm is sheathed in a field of psychic energy, and you may ward off enemy attacks. | 194 |
 | Short Range Telepathy | You can communicate mind-to-mind. | 191 |
 | Smite | Conjure lethal bolts of lightning to blast your enemies. | 195 |"""
+# careers of supplements: name -> (book, description pages, package page, rank page span, name in the table titles)
+OTHER = {
+    "Kroot Mercenary": ("rt-intothestorm", [53], 53, (54, 56), None),
+    "Ork Freebooter": ("rt-intothestorm", [67], 67, (68, 70), None),
+    "Ork Weirdboy": ("rt-the-navis-primer", [61], 61, (62, 64), None),
+    "Kabalite Warrior": ("rt-the-soul-reaver", [103], 103, (104, 107), None),
+    "Wych": ("rt-the-dark-kin-soul-reaver-companion", [3], 3, (4, 7), None),
+    "Fire Warrior": ("rt-taucharacterguide", [12], 12, (13, 17), None),
+    "Path of the Outcast": ("rt-eldar-character-guide", [28], 29, (30, 33), "The Path of the Outcast"),
+    "Path of the Seer": ("rt-eldar-character-guide", [35], 36, (37, 40), "The Path of the Seer"),
+    "Cadre Fireblade": ("rt-fear-and-loathing-1-5-2", [9], 9, (10, 13), None),
+    "Pathfinder": ("rt-fear-and-loathing-1-5-2", [14], 14, (15, 18), None),
+    "Combat Engineer": ("rt-fear-and-loathing-1-5-2", [19], 19, (20, 23), None),
+    "Eldar Corsair": ("rt-fear-and-loathing-1-5-2", [28], 28, (29, 32), "Corsair"),
+    "Nemesor": ("rt-fear-and-loathing-1-5-2", [38], 38, (39, 41), None),
+    "Cryptek": ("rt-fear-and-loathing-1-5-2", [42], 42, (43, 45), None),
+    "Deathmark": ("rt-fear-and-loathing-1-5-2", [46], 46, (47, 49), None),
+    "Vargard": ("rt-fear-and-loathing-1-5-2", [50], 50, (51, 53), None),
+    "Triarch Praetorian": ("rt-fear-and-loathing-1-5-2", [54], 54, (55, 57), "Praetorian"),
+    "Aeldari Harlequin": ("rt-the-fringe-is-yours", [10], 10, (11, 14), "Harlequin"),
+    "Saurus Scar Veteran": ("rt-the-fringe-is-yours", [20], 20, (21, 24), "Scar Veteran"),
+    "Skink Oracle": ("rt-the-fringe-is-yours", [27], 27, (28, 31), None),
+    "Air Caste Sky Captain": ("rt-the-fringe-is-yours", [42], 42, (43, 46), None),
+    "Water Caste Ambassador": ("rt-the-fringe-is-yours", [47], 47, (48, 51), None),
+}
+# DH1 Ascension careers (ranks 9-16): name -> first page; the Palatine is in Heresy Begets Retribution
+ASCENDED = {"Crusader": 51, "Death Cult Assassin": 55, "Desperado": 59, "Hierophant": 63, "Interrogator": 67, "Judge": 71,
+            "Magos": 75, "Primaris Psyker": 79, "Sage": 83, "Storm Trooper": 87, "Vindicare Assassin": 91, "Inquisitor": 95}
+SORORITAS = ["Novice", "Cantus", "Constantia", "Dialogous|Hospitaller|Militant", "Famula|Curia|Elohiem",
+             "Nunciate|Almoness|Celestian", "Superior", "Legatine"]      # rank chart, Inquisitor's Handbook p43
 FIELD = re.compile(r"(?=\bStarting (?:Skills|Talents|Traits?|Gear|Rank):)")
 # talent names misspelt in the tables (shown as printed, linked to the right page)
 MISSPELT = {"Good Repuatation (Ecclesiarchy)": "Good Reputation", "Heightened Sense (Sight)": "Heightened Senses",
             "Hip Shooter": "Hip Shooting", "Lightningl Reflexes": "Lightning Reflexes", "Totall Recall": "Total Recall",
-            "Heavy Weapons Training": "Heavy Weapon Training"}
+            "Heavy Weapons Training": "Heavy Weapon Training", "Disciple of Shaimesh": "Disciple of Shiamesh",
+            "Favored by the Warp": "Favoured by the Warp", "Goos Reputation": "Good Reputation",
+            "Heightened Sense": "Heightened Senses", "Infused Knoweledge": "Infused Knowledge",
+            "Master Chirugeon": "Master Chirurgeon", "Resisitance": "Resistance", "Unarmed Mastery": "Unarmed Master",
+            "Warp Affinnity": "Warp Affinity", "Basic Weapon Expertise": "Basic Weapons Expertise (Ascension)",
+            "Heavy Weapon Expertise": "Heavy Weapons Expertise (Ascension)",
+            "Melee Weapons Expertise": "Melee Weapon Expertise (Ascension)", "Berzerker": "Berserker",
+            "Ear of the Lord Sector": "The Ear of the Lord Sector", "Heroic Leader": "Heroic Leadership",
+            "Transcendent Hatred": "Transcendent Hate", "Transendent Hate": "Transcendent Hate",
+            "Unarmed Ascendent Mastery": "Unarmed Ascendant Mastery", "Exotic Weapons Training": "Exotic Weapon Training",
+            "Exotic Weapon Proficiency": "Exotic Weapon Training", "Auto-Stabilized": "Auto-Stabilised"}
 TYPES = {"S": "Skill", "T": "Talent"}
 
 
@@ -99,9 +139,14 @@ def description(paras, stop):
     for p in paras:
         if stop.search(p):
             break
-        if p.startswith(("#", "<!--", "|")) or len(p) < 25:
+        if p.startswith(("#", "<!--", "|", "Table ")) or re.match(r"(Starting [\w ]+|Dark Eldar|Gear|Talents):", p):
             continue
-        if out and out[-1][-1:].isalnum() and p[0].islower():
+        p = re.sub(r"(?<=[.”]) [A-Z]$", "", p)                      # a drop capital left at the end of the line above
+        cut = out and re.search(r"(?:[a-z,]|Orders)$", out[-1]) and not re.match(r"[–—-]|\W*$", out[-1])
+        joins = out and (cut or re.search(r"[\w,’—-]$", out[-1]) and p[0].islower()) and not re.match(r"[–—“\"-]", p)
+        if len(p) < 25 and not joins:
+            continue
+        if joins:
             out[-1] += " " + p
         else:
             out.append(p)
@@ -130,6 +175,8 @@ def abilities(paras):
 class Talents:
     def __init__(self, out):
         self.at, self.missing = {}, {}
+        self.traits = {key(json.loads(re.search(r"(?m)^title: (.*)$", f.read_text())[1])): f.name
+                       for f in sorted((out / "traits").glob("*.md"))}
         for f in sorted((out / "talents").glob("*.md")):
             t = f.read_text()
             a = re.search(r"(?m)^aliases: (\[.*\])$", t)
@@ -141,36 +188,52 @@ class Talents:
     def link(self, name, where):
         plain = re.sub(r"\s*(\+ ?\d+|\(?x ?\d+\)?|[†‡*]+|\b\d+)\s*$", "", name).strip()
         base = re.sub(r"\s*\(.*", "", plain)
-        for n in (name, plain, base, MISSPELT.get(plain, ""), MISSPELT.get(base, "")):
+        for n in (name, plain, base, f"{base} (Ascension)", MISSPELT.get(plain, ""), MISSPELT.get(base, "")):
             if key(n) in self.at:
                 return f"[{md_cell(name)}](../talents/{self.at[key(n)]})"
+        for n in (plain, base, MISSPELT.get(plain, ""), "Unnatural Characteristic" if base.startswith("Unnatural ") else ""):
+            if key(n) in self.traits:
+                return f"[{md_cell(name)}](../traits/{self.traits[key(n)]})"
         self.missing.setdefault(plain, set()).add(where)
         return md_cell(name)
 
 
 def advance_table(t, talents, where):
+    for r in t["rows"]:                                # a footnote read as part of the last row
+        m = re.fullmatch(r"(.+?) (You may take this Talent .+)", r["Advance"])
+        if m:
+            r["Advance"], t["note"] = m[1] + "†", "† " + m[2]
     out = ["| Advance | Cost | Type | Prerequisites |", "|---|---|---|---|"]
     for r in t["rows"]:
         kind = TYPES.get(r.get("Type", ""), r.get("Type", ""))
-        name = talents.link(r["Advance"], where) if kind == "Talent" else md_cell(r["Advance"])
+        name = talents.link(r["Advance"], where) if re.search("Talent|Trait", kind) else md_cell(r["Advance"])
         out.append(f"| {name} | {md_cell(r['Cost'])} | {md_cell(kind) or '—'} | {md_cell(r.get('Prerequisites') or '') or '—'} |")
     return out + ([""] + [t["note"]] if t.get("note") else [])
 
 
 def characteristic_table(t):
     head = ["Characteristic", "Simple", "Intermediate", "Trained", "Expert"]
-    return ["| " + " | ".join(head) + " |", "|---|---|---|---|---|"] + \
+    if "Heroic" in t["rows"][0]:
+        head = ["Characteristic", "Heroic", "Master"]
+    return ["| " + " | ".join(head) + " |", "|" + "---|" * len(head)] + \
         ["| " + " | ".join(md_cell(r[h]) for h in head) + " |" for r in t["rows"]]
 
 
-def page(name, book, noun, pages, body, today):
+def page(name, book, noun, pages, body, today, meta=None):
     r = book.r
+    fan = r["authority"] == "fan"
     title = f"{name} ({r['line'].upper()})"
     slug = slugify(title)
     head = ["---", f"title: {json.dumps(title, ensure_ascii=False)}", f"slug: {slug}", "type: career", f"created: {today}",
-            f"updated: {today}", f"lines: [{r['line']}]", f"tags: [career, {noun}, line-{r['line']}]", "sources:"]
+            f"updated: {today}", f"lines: [{r['line']}]",
+            f"tags: [career, {noun}, line-{r['line']}{', fan-made' if fan else ''}]"] + (["authority: fan"] if fan else []) + ["sources:"]
+    if fan:
+        label = source_label({"slug": book.slug, "line": r["line"]}, meta)
+        body = [f"> **Fan-made:** this career is not from an official rulebook. It appears only in {label}.", ""] + body
     head += [f'  - "{r["line"]}/{r["slug"]} p{p}"' for p in pages] + ["---", "", f"# {title}", ""]
-    return slug, "\n".join(head + body).rstrip() + "\n"
+    text = "\n".join(head + body).rstrip() + "\n"
+    text = re.sub(r"(?<=[a-z]) (?=[,;] )", "", text).replace("t h e ", "the ")      # stray spaces in the text layer
+    return slug, text
 
 
 def main() -> int:
@@ -301,6 +364,161 @@ def main() -> int:
         body += ranks(dw, titles, DW_XP, range(61, 67), "Space Marine Advances (DW)")
     made.append(page("Space Marine Advances", dw, "speciality", range(61, 67), body + [src(dw, ["61–66"])], today))
 
+    # ---- supplements
+    books = {}
+
+    def book(slug):
+        return books.setdefault(slug, Book(args.raw_dir, meta[slug]))
+
+    def start_fields(paras):
+        """The "Starting ...:" paragraphs, with what follows a field printed as a paragraph of its own."""
+        text = "\n\n".join(re.sub(r"^NOTE:", "Note:", x) for x in paras if re.match(r"(Starting [\w ]+|NOTE):", x))
+        text = re.sub(r"(?<!\n)\s*\bStarting Trait:", "\n\nStarting Traits:", text)
+        return [re.sub(r"^(Starting [\w ]+:)\s*", r"**\1** ", " ".join(x.split()))
+                for x in re.split(r"(?=\bStarting (?:Skills|Talents|Traits|Gear|Wounds|Fate Points|Wealth):)|(?=\bMonthly Income:)", text) if x.strip()]
+
+    for name, (slug, desc, pack, span, tabname) in OTHER.items():
+        b, tabname = book(slug), tabname or name
+        text = [x for q in desc for x in b.prose(q)]
+        body = ["## Description", ""]
+        for x in description(text, re.compile(r"$^")):
+            body += [x, ""]
+        body += [src(b, desc), "", "## Starting package", ""]
+        fields = [re.sub(r"^.*?(?=Starting Skills:)", "", x) if "Starting Skills:" in x[:220] else x for x in b.prose(pack)]
+        found = start_fields(fields)
+        if not any("Starting Gear" in x for x in found):
+            raise SystemExit(f"no starting package: {name}")
+        for x in found:
+            body += [x, ""]
+        body += [src(b, [pack]), ""]
+        pages = range(span[0], span[1] + 1)
+        char = [i for i, t in enumerate(b.tables) if t["kind"] == "characteristics" and t["page"] == span[0]]
+        body += ["## Characteristic advances", ""]
+        if char:
+            b.used.add(char[0])
+            body += characteristic_table(b.tables[char[0]]) + [""]
+        else:
+            body += ["_The source gives no table of characteristic costs for this career._", ""]
+        titles = [[{"find": f"{tabname} Rank {n}" if slug == "rt-eldar-character-guide" else f"Rank {n} {tabname} Advances",
+                    "head": f"Rank {n}"}] for n in range(1, 9)]
+        body += ["## Ranks", ""] + ranks(b, titles, RT_XP, pages, f"{name} (RT)") + [src(b, [f"{span[0]}–{span[1]}"])]
+        made.append(page(name, b, "career-path", sorted({*desc, pack, *pages}), body, today, meta))
+
+    def ascended(name, b, first, last):
+        paras = [(q, x) for q in range(first, last + 1) for x in b.prose(q)]
+        i = next(k for k, (_, x) in enumerate(paras) if re.match(r"#+ Starting Skills, Talents", x))
+        j = next(k for k, (_, x) in enumerate(paras) if re.match(r"#+ Ascended Traits", x))
+        body = ["An Ascended Career: a DH1 character takes it up at Rank 9.", "", "## Description", ""]
+        for x in description([x for _, x in paras[:i]], re.compile(r"$^")):
+            body += [x, ""]
+        body += [src(b, sorted({q for q, _ in paras[:i]})), "", "## Starting talents and gear", ""]
+        pack = " ".join(x for _, x in paras[i + 1:j] if not x.startswith("#"))
+        for x in re.split(r"(?=\b(?:Skills|Talents|Gear):)", " ".join(pack.split())):
+            if x.strip():
+                body += [re.sub(r"^(\w+:)", r"**\1**", x.strip()), ""]
+        body += [src(b, [paras[i][0]]), "", "## Ascended traits", ""]
+        end = None
+        for k, (q, x) in enumerate(paras[j + 1:], j + 1):
+            if re.match(r"Advance Cost|Characteristic Heroic", x):
+                continue
+            if re.match(r"(Rank \d+ |#+ Rank \d)", x) or re.search(r"Characteristics? Advances$|^Advances$", x) or x.startswith(("|", "<!--")):
+                continue
+            if x.startswith("#"):
+                x = "### " + x.lstrip("# ")
+            body += [x, ""]
+            end = q
+        body += [src(b, sorted({paras[j][0], end})), "", "## Characteristic advances", ""]
+        char = [t for t in b.tables if t["kind"] == "characteristics" and first <= t["page"] <= last + 1]
+        if len(char) != 1:
+            raise SystemExit(f"{name}: {len(char)} characteristic tables")
+        b.used.add(b.tables.index(char[0]))
+        body += characteristic_table(char[0]) + ["", "## Ranks", ""]
+        for n in range(9, 17):
+            parts = [t for t in b.tables if re.match(rf"Rank {n} {name} Advances", t["title"])]
+            if not parts:
+                raise SystemExit(f"{name}: no Rank {n}")
+            for t in parts:
+                b.used.add(b.tables.index(t))
+            whole = {"rows": [r for t in parts for r in t["rows"]], **({"note": parts[-1]["note"]} if parts[-1].get("note") else {})}
+            body += [f"### Rank {n}", "", f"Rank {n}, {DW_XP[n - 9]} xp.", ""] + advance_table(whole, talents, f"{name} (DH1)") + [""]
+        lastp = max(t["page"] for t in b.tables if re.match(rf"Rank 16 {name} Advances", t["title"]))
+        body += [src(b, [f"{char[0]['page']}–{lastp}"])]
+        made.append(page(name, b, "ascended-career", range(first, lastp + 1), body, today, meta))
+
+    asc = book("dh1-ascension")
+    for name, first in ASCENDED.items():
+        ascended(name, asc, first, first + 1)
+    ascended("Palatine", book("dh1-heresy-begets-retribution-ascension-and-blood-of-martyrs-companion"), 6, 7)
+
+    # ---- Adepta Sororitas (Inquisitor's Handbook) and Battle Sister (Blood of Martyrs)
+    ih, bm, dhn = book("dh1-the-inquisitor-s-handbook"), book("dh1-blood-of-martyrs"), book("dh1-daemon-hunter")
+    body = ["Blood of Martyrs has another version of this career: [Battle Sister](battle-sister-dh1.md).", "", "## Description", ""]
+    for x in description(ih.prose(42) + ih.prose(43), re.compile(r"XP Level:")):
+        body += [re.sub(r" T$", "", x), ""]
+    body += [src(ih, [42, 43]), "", "## Starting package", ""]
+    for x in start_fields(ih.prose(43)):
+        body += [x, ""]
+    body += [src(ih, [43]), "", "## Characteristic advances", ""]
+    body += characteristic_table(ih.table("characteristics", None, [44])) + ["", "## Ranks", "", "| Rank | XP | Name |", "|---|---|---|"]
+    groups = [g.split("|") for g in SORORITAS]
+    body += [f"| {n} | {xp} | {' or '.join(g)} |" for n, (g, xp) in enumerate(zip(groups, DH1_XP), 1)] + [""]
+    titles = []
+    for k, g in enumerate(groups):
+        nxt = groups[k + 1] if k + 1 < len(groups) else []
+        titles.append([{"find": f"{n} Advances", "head": n, "note": f"Leads to {' or '.join([nxt[j]] if len(nxt) == len(g) else nxt)}." if nxt else ""}
+                       for j, n in enumerate(g)])
+    body += ranks(ih, titles, DH1_XP, range(44, 52), "Adepta Sororitas (DH1)") + [src(ih, ["44–51"])]
+    made.append(page("Adepta Sororitas", ih, "career-path", range(42, 52), body, today, meta))
+
+    body = ["The Inquisitor’s Handbook has another version of this career: [Adepta Sororitas](adepta-sororitas-dh1.md).", "", "## Description", ""]
+    for x in description(bm.prose(81), re.compile(r"$^")):
+        body += [x, ""]
+    body += [src(bm, [81]), "", "## Starting package", ""]
+    for x in start_fields(bm.prose(81)):
+        body += [x, ""]
+    body += [src(bm, [81]), "", "## Characteristic advances", ""]
+    body += characteristic_table(bm.table("characteristics", None, [82])) + ["", "## Ranks", ""]
+    body += ranks(bm, [[{"find": f"Rank {n} Battle Sister Advances", "head": f"Rank {n}"}] for n in range(1, 9)], DH1_XP,
+                  range(82, 86), "Battle Sister (DH1)") + [src(bm, ["82–85"])]
+    made.append(page("Battle Sister", bm, "career-path", range(81, 86), body, today, meta))
+
+    # ---- Grey Knight: a general career, psychic training and a choice of specialisation, each with ranks 1-8
+    body = ["## Description", ""]
+    for x in description(dhn.prose(113), re.compile(r"Given their skill and level")):
+        body += [x, ""]
+    training = next(x for x in dhn.prose(109) if "Starting Skills:" in x)
+    training = training[training.index("Characteristics: The Grey Knight"):]
+    body += [src(dhn, [113]), "", "## Starting package", ""]
+    for x in re.split(r"(?=Starting (?:Skills|Talents|Traits):)", training):
+        body += [re.sub(r"^((?:Starting )?\w+:)", r"**\1**", x.strip()), ""]
+    wounds = next(x for x in dhn.prose(110) if x.startswith("Grey Knights then determine"))
+    body += [wounds, "", next(x for x in dhn.prose(110) if x.startswith("Grey Knights begin play with a total")), "",
+             next(x for x in dhn.prose(110) if x.startswith("All of a Grey Knight's equipment")), "", src(dhn, [109, 110]), ""]
+    body += ["## Characteristic advances", ""] + characteristic_table(dhn.table("characteristics", None, [114])) + [""]
+    spec = {"Strike Squad Grey Knight": (123, "Strike Squad Grey Knight"), "Purgation Squad Grey Knight": (125, "Purgation Squad Grey Knight"),
+            "Grey Knight Purifier": (127, "Grey Knight Purifier")}
+    sections = [("General career", "Grey Knight Career", (114, 117), None), ("Psychic training", "Grey Knight Psychic Training", (120, 121), None)]
+    sections += [(f"Specialisation: {k}", v[1], (v[0] + 1, v[0] + 1), v[0]) for k, v in spec.items()]
+    for head, tabname, (a, z), text in sections:
+        body += [f"## {head}", ""]
+        if text:
+            for x in dhn.prose(text):
+                if x.lstrip("# ").lower() == tabname.lower():
+                    continue
+                if x.startswith("#"):
+                    h = x.lstrip("# ")
+                    x = "### " + h[:1].upper() + h[1:].lower()
+                body += [x, ""]
+            body += [src(dhn, [text]), ""]
+        titles = []
+        for n in range(1, 9):
+            find = f"Rank {n} {tabname} Advances"
+            if n == 6 and tabname.startswith("Strike"):          # titled "Grey Knight Space Marine" in the book
+                find = "Rank 6 Grey Knight Space Marine Advances"
+            titles.append([{"find": find, "head": f"{head.split(': ')[-1]}, Rank {n}"}])
+        body += ranks(dhn, titles, DW_XP, range(a, z + 1), "Grey Knight (DH1)") + [src(dhn, [a if a == z else f"{a}–{z}"]), ""]
+    made.append(page("Grey Knight", dhn, "career-path", range(109, 129), body, today, meta))
+
     folder = args.out / "careers"
     taken = {f.stem for f in args.out.rglob("*.md") if f.parent.name != "careers"}
     previous = snapshot([folder])
@@ -309,10 +527,10 @@ def main() -> int:
         if slug in taken or (folder / f"{slug}.md").exists():
             raise SystemExit(f"slug used twice: {slug}")
         write_page(folder / f"{slug}.md", text, previous.get(folder / f"{slug}.md"))
-    left = [f"{b.slug} p{t['page']} {t['title'][:70]}" for b in (dh1, rt, dw) for i, t in enumerate(b.tables) if i not in b.used]
+    left = [f"{b.slug} p{t['page']} {t['title'][:70]}" for b in (dh1, rt, dw, *books.values()) for i, t in enumerate(b.tables) if i not in b.used]
     miss = [f"{n}: {', '.join(sorted(w))}" for n, w in sorted(talents.missing.items())]
     args.review.write_text("Talents in career tables without a talent page\n\n" + "\n".join(miss)
-                           + "\n\nAdvance tables of the core books on no career page\n\n" + "\n".join(left) + "\n")
+                           + "\n\nAdvance tables of these books on no career page\n\n" + "\n".join(left) + "\n")
     print(f"{len(made)} career pages; {len(miss)} talent names without a page, {len(left)} tables unused -> {args.review}")
     return 0
 

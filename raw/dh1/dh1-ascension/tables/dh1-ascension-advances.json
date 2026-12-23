@@ -3,6 +3,58 @@
  "tables": [
   {
    "page": 52,
+   "kind": "characteristics",
+   "title": "Crusader Characteristics Advances",
+   "rows": [
+    {
+     "Characteristic": "Weapon Skill",
+     "Heroic": "1000",
+     "Master": "1500"
+    },
+    {
+     "Characteristic": "Ballistic Skill",
+     "Heroic": "3000",
+     "Master": "3500"
+    },
+    {
+     "Characteristic": "Strength",
+     "Heroic": "1000",
+     "Master": "1500"
+    },
+    {
+     "Characteristic": "Toughness",
+     "Heroic": "1500",
+     "Master": "2000"
+    },
+    {
+     "Characteristic": "Agility",
+     "Heroic": "1000",
+     "Master": "1500"
+    },
+    {
+     "Characteristic": "Intelligence",
+     "Heroic": "3000",
+     "Master": "3500"
+    },
+    {
+     "Characteristic": "Perception",
+     "Heroic": "1500",
+     "Master": "2000"
+    },
+    {
+     "Characteristic": "Willpower",
+     "Heroic": "3000",
+     "Master": "3500"
+    },
+    {
+     "Characteristic": "Fellowship",
+     "Heroic": "3000",
+     "Master": "3500"
+    }
+   ]
+  },
+  {
+   "page": 52,
    "kind": "advances",
    "title": "Rank 9 Crusader Advances",
    "rows": [
@@ -582,6 +634,58 @@
      "Cost": "700",
      "Type": "Faith Talent",
      "Prerequisites": "Pure Faith"
+    }
+   ]
+  },
+  {
+   "page": 56,
+   "kind": "characteristics",
+   "title": "Advances",
+   "rows": [
+    {
+     "Characteristic": "Weapon Skill",
+     "Heroic": "1,000",
+     "Master": "1,500"
+    },
+    {
+     "Characteristic": "Ballistic Skill",
+     "Heroic": "1,500",
+     "Master": "2,000"
+    },
+    {
+     "Characteristic": "Strength",
+     "Heroic": "1500",
+     "Master": "2,000"
+    },
+    {
+     "Characteristic": "Toughness",
+     "Heroic": "1,500",
+     "Master": "2,000"
+    },
+    {
+     "Characteristic": "Agility",
+     "Heroic": "1,000",
+     "Master": "1,500"
+    },
+    {
+     "Characteristic": "Intelligence",
+     "Heroic": "3,000",
+     "Master": "3,500"
+    },
+    {
+     "Characteristic": "Perception",
+     "Heroic": "3,000",
+     "Master": "3,500"
+    },
+    {
+     "Characteristic": "Willpower",
+     "Heroic": "1,500",
+     "Master": "2,000"
+    },
+    {
+     "Characteristic": "Fellowship",
+     "Heroic": "3,000",
+     "Master": "3,500"
     }
    ]
   },
@@ -1214,6 +1318,58 @@
      "Cost": "800",
      "Type": "Trait",
      "Prerequisites": "Unnatural Agility (x3)"
+    }
+   ]
+  },
+  {
+   "page": 60,
+   "kind": "characteristics",
+   "title": "Desperado Characteristic Advances",
+   "rows": [
+    {
+     "Characteristic": "Weapon Skill",
+     "Heroic": "1500",
+     "Master": "2000"
+    },
+    {
+     "Characteristic": "Ballistic Skill",
+     "Heroic": "1000",
+     "Master": "1500"
+    },
+    {
+     "Characteristic": "Strength",
+     "Heroic": "3000",
+     "Master": "5000"
+    },
+    {
+     "Characteristic": "Toughness",
+     "Heroic": "3000",
+     "Master": "5000"
+    },
+    {
+     "Characteristic": "Agility",
+     "Heroic": "1000",
+     "Master": "1500"
+    },
+    {
+     "Characteristic": "Intelligence",
+     "Heroic": "1500",
+     "Master": "2000"
+    },
+    {
+     "Characteristic": "Perception",
+     "Heroic": "1500",
+     "Master": "2000"
+    },
+    {
+     "Characteristic": "Willpower",
+     "Heroic": "1500",
+     "Master": "2000"
+    },
+    {
+     "Characteristic": "Fellowship",
+     "Heroic": "1000",
+     "Master": "1500"
     }
    ]
   },
@@ -1913,6 +2069,58 @@
   },
   {
    "page": 64,
+   "kind": "characteristics",
+   "title": "Hierophant Characteristic Advances",
+   "rows": [
+    {
+     "Characteristic": "Weapon Skill",
+     "Heroic": "1,500",
+     "Master": "2,000"
+    },
+    {
+     "Characteristic": "Ballistic Skill",
+     "Heroic": "1,500",
+     "Master": "2,000"
+    },
+    {
+     "Characteristic": "Strength",
+     "Heroic": "1,000",
+     "Master": "1,500"
+    },
+    {
+     "Characteristic": "Toughness",
+     "Heroic": "1,000",
+     "Master": "1,500"
+    },
+    {
+     "Characteristic": "Agility",
+     "Heroic": "1,500",
+     "Master": "2,000"
+    },
+    {
+     "Characteristic": "Intelligence",
+     "Heroic": "3,000",
+     "Master": "3,500"
+    },
+    {
+     "Characteristic": "Perception",
+     "Heroic": "3,000",
+     "Master": "3,500"
+    },
+    {
+     "Characteristic": "Willpower",
+     "Heroic": "1,000",
+     "Master": "1,500"
+    },
+    {
+     "Characteristic": "Fellowship",
+     "Heroic": "1,000",
+     "Master": "1,500"
+    }
+   ]
+  },
+  {
+   "page": 64,
    "kind": "advances",
    "title": "Rank 9 Hierophant Advances",
    "rows": [
@@ -2558,6 +2766,58 @@
      "Cost": "800",
      "Type": "Influence Talent",
      "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 68,
+   "kind": "characteristics",
+   "title": "Interrogator Characteristic Advances",
+   "rows": [
+    {
+     "Characteristic": "Weapon Skill",
+     "Heroic": "1,500",
+     "Master": "2,000"
+    },
+    {
+     "Characteristic": "Ballistic Skill",
+     "Heroic": "1,500",
+     "Master": "2,000"
+    },
+    {
+     "Characteristic": "Strength",
+     "Heroic": "3,000",
+     "Master": "3,500"
+    },
+    {
+     "Characteristic": "Toughness",
+     "Heroic": "3,000",
+     "Master": "3,500"
+    },
+    {
+     "Characteristic": "Agility",
+     "Heroic": "1,500",
+     "Master": "2,000"
+    },
+    {
+     "Characteristic": "Intelligence",
+     "Heroic": "1,000",
+     "Master": "1,500"
+    },
+    {
+     "Characteristic": "Perception",
+     "Heroic": "1,000",
+     "Master": "1,500"
+    },
+    {
+     "Characteristic": "Willpower",
+     "Heroic": "1,500",
+     "Master": "2,000"
+    },
+    {
+     "Characteristic": "Fellowship",
+     "Heroic": "1,000",
+     "Master": "1,500"
     }
    ]
   },
@@ -3236,6 +3496,58 @@
   },
   {
    "page": 72,
+   "kind": "characteristics",
+   "title": "Judge Characteristic Advances",
+   "rows": [
+    {
+     "Characteristic": "Weapon Skill",
+     "Heroic": "1,500",
+     "Master": "2,000"
+    },
+    {
+     "Characteristic": "Ballistic Skill",
+     "Heroic": "1,000",
+     "Master": "1,500"
+    },
+    {
+     "Characteristic": "Strength",
+     "Heroic": "3,000",
+     "Master": "3,500"
+    },
+    {
+     "Characteristic": "Toughness",
+     "Heroic": "1,000",
+     "Master": "1,500"
+    },
+    {
+     "Characteristic": "Agility",
+     "Heroic": "3,000",
+     "Master": "3,500"
+    },
+    {
+     "Characteristic": "Intelligence",
+     "Heroic": "1,000",
+     "Master": "1,500"
+    },
+    {
+     "Characteristic": "Perception",
+     "Heroic": "1,500",
+     "Master": "2,000"
+    },
+    {
+     "Characteristic": "Willpower",
+     "Heroic": "1,500",
+     "Master": "2,000"
+    },
+    {
+     "Characteristic": "Fellowship",
+     "Heroic": "1,500",
+     "Master": "2,000"
+    }
+   ]
+  },
+  {
+   "page": 72,
    "kind": "advances",
    "title": "Rank 9 Judge Advances",
    "rows": [
@@ -3898,6 +4210,58 @@
   },
   {
    "page": 76,
+   "kind": "characteristics",
+   "title": "Magos Characteristic Advances",
+   "rows": [
+    {
+     "Characteristic": "Weapon Skill",
+     "Heroic": "3,000",
+     "Master": "3,500"
+    },
+    {
+     "Characteristic": "Ballistic Skill",
+     "Heroic": "1,000",
+     "Master": "1,500"
+    },
+    {
+     "Characteristic": "Strength",
+     "Heroic": "1,500",
+     "Master": "2,000"
+    },
+    {
+     "Characteristic": "Toughness",
+     "Heroic": "1,000",
+     "Master": "1,500"
+    },
+    {
+     "Characteristic": "Agility",
+     "Heroic": "3,000",
+     "Master": "3,500"
+    },
+    {
+     "Characteristic": "Intelligence",
+     "Heroic": "1,000",
+     "Master": "1,500"
+    },
+    {
+     "Characteristic": "Perception",
+     "Heroic": "1,000",
+     "Master": "1,500"
+    },
+    {
+     "Characteristic": "Willpower",
+     "Heroic": "1,500",
+     "Master": "2,000"
+    },
+    {
+     "Characteristic": "Fellowship",
+     "Heroic": "N/A",
+     "Master": "N/A"
+    }
+   ]
+  },
+  {
+   "page": 76,
    "kind": "advances",
    "title": "Rank 9 Magos Advances",
    "rows": [
@@ -4530,6 +4894,58 @@
   },
   {
    "page": 80,
+   "kind": "characteristics",
+   "title": "Advances",
+   "rows": [
+    {
+     "Characteristic": "Weapon Skill",
+     "Heroic": "3,000",
+     "Master": "3,500"
+    },
+    {
+     "Characteristic": "Ballistic Skill",
+     "Heroic": "1,500",
+     "Master": "2,000"
+    },
+    {
+     "Characteristic": "Strength",
+     "Heroic": "1,500",
+     "Master": "2,000"
+    },
+    {
+     "Characteristic": "Toughness",
+     "Heroic": "1,500",
+     "Master": "2,000"
+    },
+    {
+     "Characteristic": "Agility",
+     "Heroic": "3,000",
+     "Master": "3,500"
+    },
+    {
+     "Characteristic": "Intelligence",
+     "Heroic": "1,000",
+     "Master": "1,500"
+    },
+    {
+     "Characteristic": "Perception",
+     "Heroic": "1,000",
+     "Master": "1,500"
+    },
+    {
+     "Characteristic": "Willpower",
+     "Heroic": "1,000",
+     "Master": "1,500"
+    },
+    {
+     "Characteristic": "Fellowship",
+     "Heroic": "3,000",
+     "Master": "3,500"
+    }
+   ]
+  },
+  {
+   "page": 80,
    "kind": "advances",
    "title": "Rank 9 Primaris Psyker Advances",
    "rows": [
@@ -5144,6 +5560,58 @@
   },
   {
    "page": 84,
+   "kind": "characteristics",
+   "title": "Sage Characteristic Advances",
+   "rows": [
+    {
+     "Characteristic": "Weapon Skill",
+     "Heroic": "1,500",
+     "Master": "2,000"
+    },
+    {
+     "Characteristic": "Ballistic Skill",
+     "Heroic": "1,500",
+     "Master": "2,000"
+    },
+    {
+     "Characteristic": "Strength",
+     "Heroic": "1,500",
+     "Master": "2,000"
+    },
+    {
+     "Characteristic": "Toughness",
+     "Heroic": "1,500",
+     "Master": "2,000"
+    },
+    {
+     "Characteristic": "Agility",
+     "Heroic": "3,000",
+     "Master": "3,500"
+    },
+    {
+     "Characteristic": "Intelligence",
+     "Heroic": "1,000",
+     "Master": "1,500"
+    },
+    {
+     "Characteristic": "Perception",
+     "Heroic": "1,000",
+     "Master": "1,500"
+    },
+    {
+     "Characteristic": "Willpower",
+     "Heroic": "1,000",
+     "Master": "1,500"
+    },
+    {
+     "Characteristic": "Fellowship",
+     "Heroic": "3,000",
+     "Master": "3,500"
+    }
+   ]
+  },
+  {
+   "page": 84,
    "kind": "advances",
    "title": "Rank 9 Sage Advances",
    "rows": [
@@ -5699,6 +6167,58 @@
      "Cost": "1000",
      "Type": "Talent",
      "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 88,
+   "kind": "characteristics",
+   "title": "Advances",
+   "rows": [
+    {
+     "Characteristic": "Weapon Skill",
+     "Heroic": "1,000",
+     "Master": "1,500"
+    },
+    {
+     "Characteristic": "Ballistic Skill",
+     "Heroic": "1,000",
+     "Master": "1,500"
+    },
+    {
+     "Characteristic": "Strength",
+     "Heroic": "1,000",
+     "Master": "1,500"
+    },
+    {
+     "Characteristic": "Toughness",
+     "Heroic": "1,500",
+     "Master": "2,000"
+    },
+    {
+     "Characteristic": "Agility",
+     "Heroic": "1,500",
+     "Master": "2,000"
+    },
+    {
+     "Characteristic": "Intelligence",
+     "Heroic": "3,000",
+     "Master": "3,500"
+    },
+    {
+     "Characteristic": "Perception",
+     "Heroic": "1,500",
+     "Master": "2,000"
+    },
+    {
+     "Characteristic": "Willpower",
+     "Heroic": "3,000",
+     "Master": "3,500"
+    },
+    {
+     "Characteristic": "Fellowship",
+     "Heroic": "3,000",
+     "Master": "3,500"
     }
    ]
   },
@@ -6335,6 +6855,58 @@
    ]
   },
   {
+   "page": 92,
+   "kind": "characteristics",
+   "title": "Advances",
+   "rows": [
+    {
+     "Characteristic": "Weapon Skill",
+     "Heroic": "1,500",
+     "Master": "2,000"
+    },
+    {
+     "Characteristic": "Ballistic Skill",
+     "Heroic": "1,000",
+     "Master": "1,500"
+    },
+    {
+     "Characteristic": "Strength",
+     "Heroic": "3,000",
+     "Master": "5000"
+    },
+    {
+     "Characteristic": "Toughness",
+     "Heroic": "3,000",
+     "Master": "5,000"
+    },
+    {
+     "Characteristic": "Agility",
+     "Heroic": "1,000",
+     "Master": "1500"
+    },
+    {
+     "Characteristic": "Intelligence",
+     "Heroic": "1,500",
+     "Master": "2,000"
+    },
+    {
+     "Characteristic": "Perception",
+     "Heroic": "1,000",
+     "Master": "1,500"
+    },
+    {
+     "Characteristic": "Willpower",
+     "Heroic": "1,500",
+     "Master": "2,000"
+    },
+    {
+     "Characteristic": "Fellowship",
+     "Heroic": "3,000",
+     "Master": "5,000"
+    }
+   ]
+  },
+  {
    "page": 93,
    "kind": "advances",
    "title": "Rank 9 Vindicare Assassin Advances",
@@ -6807,6 +7379,58 @@
      "Cost": "600",
      "Type": "Trait",
      "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 96,
+   "kind": "characteristics",
+   "title": "Inquisitor Characteristic Advances",
+   "rows": [
+    {
+     "Characteristic": "Weapon Skill",
+     "Heroic": "1,500",
+     "Master": "2,000"
+    },
+    {
+     "Characteristic": "Ballistic Skill",
+     "Heroic": "1,500",
+     "Master": "2,000"
+    },
+    {
+     "Characteristic": "Strength",
+     "Heroic": "3,000",
+     "Master": "3,500"
+    },
+    {
+     "Characteristic": "Toughness",
+     "Heroic": "3,000",
+     "Master": "3,500"
+    },
+    {
+     "Characteristic": "Agility",
+     "Heroic": "1,500",
+     "Master": "2,000"
+    },
+    {
+     "Characteristic": "Intelligence",
+     "Heroic": "1,000",
+     "Master": "1,500"
+    },
+    {
+     "Characteristic": "Perception",
+     "Heroic": "1,000",
+     "Master": "1,500"
+    },
+    {
+     "Characteristic": "Willpower",
+     "Heroic": "1,000",
+     "Master": "1,500"
+    },
+    {
+     "Characteristic": "Fellowship",
+     "Heroic": "1,000",
+     "Master": "1,500"
     }
    ]
   },

@@ -264,7 +264,7 @@ Rank 8, 30,000–34,999 xp.
 | [Heavy Weapon Training (Choose One)](../talents/heavy-weapon-training.md) | 500 | Talent | — |
 | [Into the Jaws of Hell](../talents/into-the-jaws-of-hell.md) | 500 | Talent | Iron Discipline |
 | [Lightning Attack](../talents/lightning-attack.md) | 500 | Talent | Swift Attack |
-| [Precise Blow](../talents/precise-blow.md) | 500 | Talent | WS 40 Sure Strike , |
+| [Precise Blow](../talents/precise-blow.md) | 500 | Talent | WS 40 Sure Strike, |
 | [Sprint](../talents/sprint.md) | 500 | Talent | — |
 | [Step Aside](../talents/step-aside.md) | 500 | Talent | Ag 40, Dodge |
 | [Sure Strike](../talents/sure-strike.md) | 500 | Talent | WS 30 |

@@ -1,0 +1,245 @@
+---
+title: "Combat Engineer (RT)"
+slug: combat-engineer-rt
+type: career
+created: 2026-12-23
+updated: 2026-12-23
+lines: [rt]
+tags: [career, career-path, line-rt, fan-made]
+authority: fan
+sources:
+  - "rt/rt-fear-and-loathing-1-5-2 p19"
+  - "rt/rt-fear-and-loathing-1-5-2 p20"
+  - "rt/rt-fear-and-loathing-1-5-2 p21"
+  - "rt/rt-fear-and-loathing-1-5-2 p22"
+  - "rt/rt-fear-and-loathing-1-5-2 p23"
+---
+
+# Combat Engineer (RT)
+
+> **Fan-made:** this career is not from an official rulebook. It appears only in RT Fear and Loathing 1.5.2.
+
+## Description
+
+"Shhhhh. Just let your inevitable doom happen,"
+
+-Fio'El Fal'Shia Kais, Combat Engineer, comforting an enemy in the sights of her Drones.
+
+The Combat Engineer is an Earth Caste Tau who takes to the field in a hybrid combat and support role. While of little offensive use themselves, the Combat Engineer is able to bring a wide variety of artificialintelligence Drones to the field. Gun Drones provide anti-infantry strength, while Missile Drones can harass the monstrous creatures of the galaxy. The Combat Engineer an also bring to bear a Shield Drone to protect her allies, or a Technical Drone to augment their prodigious skills at manipulating technology.
+
+Combat Engineers tend to be different from their Earth Caste brethren, as the rush of combat requires a completely different mindset to the laboratories and libraries most Earth Caste are accustomed to. It also requires a heavy focus on maintaining one’s drones to ensure a successful mission – a Combat Engineer isolated from their drones is nothing more than a fun-sized snack.
+
+Combat Engineers from the House of Korst’la can be found across the criminal underworld, offering their services to those that a Techpriest would never deign to associate with. It takes a hard man to stomach an Abominable Intelligence in a floating disk, a harder one yet to keep his poker face when under the watchful glare of a small legion of them.
+
+For those paying close attention, the Combat Engineer career is almost verbatim the Explorator class, with the addition of Drones and removal of Admech stuff. Also if anyone has a better picture to put in this section, it would be rather helpful, because I’m pretty sure now that this one is of that cancerous tumor Xeno.
+
+NOTE: If an Engineer takes a Certification talent, that gear immediately becomes part of her standard Gear.
+
+NOTE: An Engineer may buy as many drones as she wants, but can field only as many as she has Drone Slots. Drones not brought on missions are left on ship or other safe place, away from the battlefield.
+
+_Source: RT Fear and Loathing 1.5.2, p. 19_
+
+## Starting package
+
+**Starting Skills:** Common Lore (Tech), Literacy, Logic, Speak Language (Tech Lingua), Tech Use, Speak Language (Tau, Dark Eldar, Low Gothic, High Gothic)
+
+**Starting Talents:** Basic Weapon Training (Universal), Exotic Weapon Training (Pulse), Pistol Weapon Training (Universal), Logis Implant, Speak Not Unto the Alien
+
+**Starting Traits:** Earth Caste Implants (Equivalent to Mechanicus Implants, just less obtrusive)
+
+**Starting Gear:** Tau Recon Armor, Graviton Data Codec, Good Quality Wal’Ther PPK, Drone Slot (1), DX-4 Technical Drone Note: If an Engineer takes a Certification talent, that gear immediately becomes part of her standard Gear. Note: An Engineer may buy as many drones as she wants, but can field only as many as she has Drone Slots. Drones not brought on missions are left on ship or other safe place, away from the battlefield.
+
+_Source: RT Fear and Loathing 1.5.2, p. 19_
+
+## Characteristic advances
+
+_The source gives no table of characteristic costs for this career._
+
+## Ranks
+
+### Rank 1
+
+Rank 1, 5,000–6,999 xp.
+
+| Advance | Cost | Type | Prerequisites |
+|---|---|---|---|
+| Awareness | 100 | Skill | — |
+| Common Lore (Tech) | 100 | Skill | — |
+| Drive (Ground Vehicle) | 100 | Skill | — |
+| Forbidden Lore (Archeotech) | 100 | Skill | — |
+| Literacy | 100 | Skill | — |
+| Logic | 200 | Skill | — |
+| Scholastic Lore (Astromancy) | 100 | Skill | — |
+| Secret Tongue (Tech) | 100 | Skill | — |
+| Trade (Armourer) | 100 | Skill | — |
+| [Autosanguine](../talents/autosanguine.md) | 200 | Talent | — |
+| [Logis Implant](../talents/logis-implant.md) | 200 | Talent | — |
+| [Sound Constitution x2](../talents/sound-constitution.md) | 200 | Talent | Ag 40 |
+| [Peer (Underworld)](../talents/peer.md) | 500 | Talent | Fel 30 |
+| Gun Drone Certification | 500 | Special | — |
+
+### Rank 2
+
+Rank 2, 7,000–9,999 xp.
+
+| Advance | Cost | Type | Prerequisites |
+|---|---|---|---|
+| Awareness +10 | 200 | Skill | Awareness |
+| Common Lore (Tech) +10 | 200 | Skill | Common Lore (Tech) |
+| Forbidden Lore (Archeotech)+10 | 200 | Skill | Forbidden Lore (Archeotech) |
+| Dodge | — | — | — |
+| Logic +10 | 200 | Skill | Logic |
+| Medicae | 200 | Skill | — |
+| Scholastic Lore (Astromancy) +10 | 200 | Skill | Scholastic Lore (Astromancy) |
+| Tech Use +10 | 200 | Skill | Tech Use |
+| [Binary Chatter](../talents/binary-chatter.md) | 200 | Talent | — |
+| [Electro Graft Use](../talents/electro-graft-use.md) | 200 | Talent | — |
+| [Ferric Lure](../talents/ferric-lure.md) | 200 | Talent | E.C. Implants |
+| [Luminen Charge](../talents/luminen-charge.md) | 200 | Talent | E.C. Implants |
+| [Prosanguine](../talents/prosanguine.md) | 200 | Talent | — |
+| [Sound Constitution x2](../talents/sound-constitution.md) | 200 | Talent | — |
+| [Technical Knock](../talents/technical-knock.md) | 500 | Talent | — |
+| [Total Recall](../talents/total-recall.md) | 200 | Talent | — |
+| [Maglev Grace](../talents/maglev-grace.md) | 500 | Talent | — |
+| [Pistol Weapon Training (Universal)](../talents/pistol-weapon-training.md) | 500 | Talent | — |
+| Marker Drone Certification | 500 | Special | — |
+
+### Rank 3
+
+Rank 3, 10,000–12,999 xp.
+
+| Advance | Cost | Type | Prerequisites |
+|---|---|---|---|
+| Chem Use | 200 | Skill | — |
+| Common Lore (Your Sector Here) | 200 | Skill | — |
+| Common Lore (Tech) +20 | 200 | Skill | Common Lore (Tech) +10 |
+| Dodge +10 | — | — | Dodge |
+| Forbidden Lore (Archeotech) +20 | 200 | Skill | Forbidden Lore (Archeotech) +10 |
+| Medicae +10 | 200 | Skill | Medicae |
+| Navigate (Surface) | 200 | Skill | — |
+| Tech Use +20 | 200 | Skill | Tech Use +10 |
+| [Feedback Screech](../talents/feedback-screech.md) | 200 | Talent | E.C. Implants |
+| [Luminen Shock](../talents/luminen-shock.md) | 200 | Talent | E.C. Implants |
+| [Nerves of Steel](../talents/nerves-of-steel.md) | 200 | Talent | — |
+| [Sound Constitution](../talents/sound-constitution.md) | 200 | Talent | — |
+| [Gun Blessing](../talents/gun-blessing.md) | 500 | Talent | E.C. Implants |
+| [The Flesh is Weak 1](../talents/the-flesh-is-weak.md) | 500 | Talent | E.C. Implants |
+| [Maglev Transcendence](../talents/maglev-transcendence.md) | 500 | Talent | — |
+| Shield Drone Certification, Drone Slot (2) | 500 | Special | — |
+
+### Rank 4
+
+Rank 4, 13,000–16,999 xp.
+
+| Advance | Cost | Type | Prerequisites |
+|---|---|---|---|
+| Chem Use +10 | 200 | Skill | Chem Use |
+| Common Lore (Your Sector Here) +10 | 200 | Skill | Common Lore (Your Sector Here) |
+| Common Lore (War) +10 | 200 | Skill | Common Lore (War) |
+| Drive (Skimmer) | 200 | Skill | Vehicle) |
+| Medicae +20 | 200 | Skill | Medicae +10 |
+| Scholastic Lore (Astromancy) +10 | 200 | Skill | Scholastic Lore (Astromancy) |
+| Scholastic Lore (Chemistry) | 200 | Skill | — |
+| [Concealed Cavity](../talents/concealed-cavity.md) | 200 | Talent | — |
+| [Luminen Blast](../talents/luminen-blast.md) | 200 | Talent | E.C. Implants |
+| [Sound Constitution x2](../talents/sound-constitution.md) | 200 | Talent | — |
+| [Talented (Tech Use)](../talents/talented.md) | 200 | Talent | — |
+| [Exotic Weapon Training (Choose One)](../talents/exotic-weapon-training.md) | 500 | Talent | — |
+| [Ferric Summons](../talents/ferric-summons.md) | 500 | Talent | E.C. Implants, Ferric Lure |
+| [The Flesh is Weak 2](../talents/the-flesh-is-weak.md) | 500 | Talent | The Flesh is Weak 1 |
+| [Machinator Array](../talents/machinator-array.md) | 500 | Talent | E.C. Implants |
+| [Rite of Awe](../talents/rite-of-awe.md) | 500 | Talent | E.C. Implants |
+
+### Rank 5
+
+Rank 5, 17,000–20,999 xp.
+
+| Advance | Cost | Type | Prerequisites |
+|---|---|---|---|
+| Chem Use +20 | 200 | Skill | Chem Use +10 |
+| Common Lore (Imperial Navy) | 200 | Skill | — |
+| Navigate (Surface) +10 | 200 | Skill | Navigate (Surface) |
+| Pilot (Flyer) | — | — | — |
+| Scholastic Lore (Astromancy) +20 | 200 | Skill | Scholastic Lore (Astromancy) +10 |
+| Scholastic Lore (Chemistry) +10 | 200 | Skill | Scholastic Lore |
+| Scholastic Lore (Code of Fire) | 200 | Skill | (Chemistry) Scholastic Lore ( Code of Fire ) |
+| Trade (Archaeologist) | 200 | Skill | — |
+| [Electrical Succour](../talents/electrical-succour.md) | 200 | Talent | — |
+| [Rapid Reload](../talents/rapid-reload.md) | 200 | Talent | — |
+| [Sound Constitution x2](../talents/sound-constitution.md) | 200 | Talent | — |
+| [The Flesh is Weak 3](../talents/the-flesh-is-weak.md) | 500 | Talent | The Flesh is Weak 2 |
+| [Heavy Weapons Training (Choose One)](../talents/heavy-weapon-training.md) | 500 | Talent | — |
+| Infused Knowledge | — | — | Int 40 |
+| [Master Enginseer](../talents/master-enginseer.md) | 500 | Talent | Tech Use +10, E.C. |
+| [Rite of Fear](../talents/rite-of-fear.md) | 500 | Talent | Implants E.C. Implants |
+| Missile Drone Certification, Drone Slot (3) | 600 | Special | — |
+
+### Rank 6
+
+Rank 6, 21,000–24,999 xp.
+
+| Advance | Cost | Type | Prerequisites |
+|---|---|---|---|
+| Common Lore (Imperial Navy) +10 | 200 | Skill | Common Lore (Imperial Navy) |
+| Navigate (Surface) +20 | 200 | Skill | Navigate (Surface) +10 |
+| Pilot (Flyer) +10 | 200 | Skill | Pilot (Flyer) |
+| Pilot (Spacecraft) | — | — | — |
+| Scholastic Lore (Chemistry) +20 | 200 | Skill | Scholastic Lore (Chemistry) +10 |
+| Scholastic Lore (Code of Fire) +10 | 200 | Skill | Scholastic Lore ( Code of Fire ) |
+| Trade (Archaeologist) +10 | 200 | Skill | Trade (Archaeologist) |
+| Trade (Armourer) +10 | 200 | Skill | Trade (Armourer) |
+| Trade (Shipwright) | 200 | Skill | — |
+| [Iron Jaw](../talents/iron-jaw.md) | 200 | Talent | T40 |
+| [Sound Constitution](../talents/sound-constitution.md) | 200 | Talent | — |
+| [The Flesh is Weak 4](../talents/the-flesh-is-weak.md) | 500 | Talent | The Flesh is Weak3 |
+| [Deadeye Shot](../talents/deadeye-shot.md) | 500 | Talent | BS 30 |
+| [Energy Cache](../talents/energy-cache.md) | 500 | Talent | E.C. Implants |
+| XV-16-2 Technical Armor Certification | 500 | Special | — |
+
+### Rank 7
+
+Rank 7, 25,000–29,999 xp.
+
+| Advance | Cost | Type | Prerequisites |
+|---|---|---|---|
+| Awareness +20 | 200 | Skill | Awareness +10 |
+| Command | 200 | Skill | — |
+| Common Lore (Your Sector Here) +20 | 200 | Skill | Common Lore (Your Sector Here) +10 |
+| Dodge +20 | 200 | Skill | Dodge +10 |
+| Drive (Skimmer) +10 | 200 | Skill | Drive (Skimmer) |
+| Evaluate | 200 | Skill | — |
+| Navigate (Stellar) | 200 | Skill | — |
+| Scholastic Lore (Numerology) | 200 | Skill | — |
+| [Ambidextrous](../talents/ambidextrous.md) | 200 | Talent | Ag 30 |
+| [Sound Constitution x2](../talents/sound-constitution.md) | 200 | Talent | — |
+| [Heightened Senses (Choose One)](../talents/heightened-senses.md) | 200 | Talent | — |
+| [Flame Weapon Training (Universal)](../talents/flame-weapon-training.md) | 500 | Talent | — |
+| [Mighty Shot](../talents/mighty-shot.md) | 500 | Talent | BS 40 |
+| [Master Chirurgeon](../talents/master-chirurgeon.md) | 500 | Talent | Medicae +10 |
+| [Step Aside](../talents/step-aside.md) | 500 | Talent | Ag 40, Dodge |
+
+### Rank 8
+
+Rank 8, 30,000–34,999 xp.
+
+| Advance | Cost | Type | Prerequisites |
+|---|---|---|---|
+| Command +10 | 200 | Skill | Command |
+| Drive (Skimmer) +20 | 200 | Skill | Drive (Skimmer) +10 |
+| Evaluate +10 | 200 | Skill | Evaluate |
+| Navigate (Stellar) +10 | 200 | Skill | Navigate (Stellar) |
+| Scholastic Lore (Numerology) +10 | 200 | Skill | Scholastic Lore (Numerology) |
+| [Heightened Senses (Choose One)](../talents/heightened-senses.md) | 200 | Talent | — |
+| [Iron Discipline](../talents/iron-discipline.md) | 200 | Talent | WP 30, Command |
+| [Sound Constitution x2](../talents/sound-constitution.md) | 200 | Talent | — |
+| [Enhanced Bionic Frame](../talents/enhanced-bionic-frame.md) | 500 | Talent | Machinator Array |
+| [Exotic Weapon Training (Choose One)](../talents/exotic-weapon-training.md) | 500 | Talent | — |
+| [Hip Shooting](../talents/hip-shooting.md) | 500 | Talent | BS 40, Ag 40 |
+| [Independent Targeting](../talents/independent-targeting.md) | 500 | Talent | BS 40 |
+| [Marksman](../talents/marksman.md) | 500 | Talent | BS 35 |
+| [Thrown Weapon Training (Universal)](../talents/thrown-weapon-training.md) | 500 | Talent | — |
+| [Two Weapon Wielder (Ballistic)](../talents/two-weapon-wielder.md) | 500 | Talent | BS 35, Ag 35 |
+| [Void Tactician](../talents/void-tactician.md) | 500 | Talent | Int 35 |
+| [Good Reputation (Underworld)](../talents/good-reputation.md) | 500 | Talent | Peer (Underworld), Fel 45 |
+
+_Source: RT Fear and Loathing 1.5.2, p. 20–23_

@@ -1,0 +1,221 @@
+---
+title: "Pathfinder (RT)"
+slug: pathfinder-rt
+type: career
+created: 2026-12-23
+updated: 2026-12-23
+lines: [rt]
+tags: [career, career-path, line-rt, fan-made]
+authority: fan
+sources:
+  - "rt/rt-fear-and-loathing-1-5-2 p14"
+  - "rt/rt-fear-and-loathing-1-5-2 p15"
+  - "rt/rt-fear-and-loathing-1-5-2 p16"
+  - "rt/rt-fear-and-loathing-1-5-2 p17"
+  - "rt/rt-fear-and-loathing-1-5-2 p18"
+---
+
+# Pathfinder (RT)
+
+> **Fan-made:** this career is not from an official rulebook. It appears only in RT Fear and Loathing 1.5.2.
+
+## Description
+
+"Strike hard. Strike fast. Leave before you are seen."
+
+-Archon Khodexus, on how every mission should be ideally performed.
+
+The Pathfinder is a scout and ranger without peer, adept at reaching advance positions and providing support to his team, usually via heavy weaponry or Markerlight pinpointing. A team with a Pathfinder can operate further and faster than a team without, as the Pathfinder picks out high priority targets to be destroyed.
+
+A Pathfinder is often a solitary individual, who must understand the fact that they will be isolated from their team in a sniper position or advance target prioritization position. They risk being the first to be found and killed, alerting the enemy to an impending attack. Only the best survive or even prosper in this role, eventually joining the ranks of the Stealth Teams.
+
+Pathfinders of the House of Korst’la are deployed in advance of landing parties to scout out anything of potential values, to mark these zones for Phantomfish landing. A Pathfinder on one’s team means near perfect intelligence of what’s ahead, and the ability to counter any enemy’s strengths. Some Rogue Traders may harbor concerns that the Pathfinder doesn’t share EVERYTHING, with concentrated data bursts sent out to unknown locations at times, but their utility allays such doubts, at least until after the mission.
+
+For those paying close attention, the Pathfinder career is adapted from the Kroot Mercenary career, with the addition of drones and sniper talents.
+
+NOTE: If a Pathfinder takes a Certification talent, that gear immediately becomes part of his standard Gear.
+
+NOTE: A Pathfinder may buy as many drones as he wants, but can field only one at a time during missions. Drones not brought on missions are left on ship or other safe place, away from the battlefield.
+
+_Source: RT Fear and Loathing 1.5.2, p. 14_
+
+## Starting package
+
+**Starting Skills:** Awareness, Concealment, Dodge, Silent Move, Shadowing, Navigate (Surface), Speak Language (Tau, Dark Eldar, Low Gothic, High Gothic)
+
+**Starting Talents:** Basic Weapon Training (Universal), Exotic Weapon Training (Pulse), Pistol Weapon Training (Universal), Speak Not Unto the Alien
+
+**Starting Gear:** Tau Recon Armor, Graviton Data Codec, Good Quality Wal’Ther PPK, Common Quality Pathfinder Pulse Carbine, Photon Grenade x3 Note: If a Pathfinder takes a Certification talent, that gear immediately becomes part of his standard Gear. Note: A Pathfinder may buy as many drones as he wants, but can field only one at a time during missions. Drones not brought on missions are left on ship or other safe place, away from the battlefield.
+
+_Source: RT Fear and Loathing 1.5.2, p. 14_
+
+## Characteristic advances
+
+_The source gives no table of characteristic costs for this career._
+
+## Ranks
+
+### Rank 1
+
+Rank 1, 5,000–6,999 xp.
+
+| Advance | Cost | Type | Prerequisites |
+|---|---|---|---|
+| Awareness | 100 | Skill | — |
+| Climb | 100 | Skill | — |
+| Common Lore (War) | 100 | Skill | — |
+| Concealment | 100 | Skill | — |
+| Dodge | 100 | Skill | — |
+| Intimidate | 100 | Skill | — |
+| Silent Move | 100 | Skill | — |
+| Tracking | 100 | Skill | — |
+| Survival | 100 | Skill | — |
+| Wrangling | 100 | Skill | — |
+| Forbidden Lore (Xenos) | 200 | Skill | — |
+| [Peer (Underworld)](../talents/peer.md) | 500 | Talent | Fel 30 |
+| [Polyglot](../talents/polyglot.md) | 200 | Talent | — |
+
+### Rank 2
+
+Rank 2, 7,000–9,999 xp.
+
+| Advance | Cost | Type | Prerequisites |
+|---|---|---|---|
+| Acrobatics | 200 | Skill | — |
+| Barter | 200 | Skill | — |
+| Climb +10 | 200 | Skill | Climb |
+| Concealment +10 | 200 | Skill | Concealment |
+| Dodge +10 | 200 | Skill | — |
+| Navigate (Surface) +10 | 200 | Skill | Navigate (Surface) |
+| Scrutiny | 200 | Skill | — |
+| Search | 200 | Skill | — |
+| Silent Move +10 | 200 | Skill | Silent Move |
+| Survival +10 | 200 | Skill | Survival |
+| Swim | 200 | Skill | — |
+| [Exotic Weapon Training (Choose One) x3](../talents/exotic-weapon-training.md) | 200 | Talent | — |
+| [Sound Constitution x3](../talents/sound-constitution.md) | 200 | Talent | — |
+| [Marksman](../talents/marksman.md) | 200 | Talent | BS 35 |
+
+### Rank 3
+
+Rank 3, 10,000–12,999 xp.
+
+| Advance | Cost | Type | Prerequisites |
+|---|---|---|---|
+| Acrobatics +10 | 200 | Skill | Acrobatics |
+| Awareness +10 | 200 | Skill | Awareness |
+| Barter+10 | 200 | Skill | Barter |
+| Climb +20 | 200 | Skill | Climb +10 |
+| Concealment +20 | 200 | Skill | Concealment +10 |
+| Dodge +20 | 200 | Skill | Dodge +10 |
+| Drive (Skimmer) | — | — | — |
+| Intimidate +10 | 200 | Skill | Intimidate |
+| Navigate (Surface) +20 | 200 | Skill | Navigate (Surface) +10 |
+| Scrutiny +10 | 200 | Skill | Scrutiny |
+| Search +10 | 200 | Skill | Search |
+| Silent Move +20 | 200 | Skill | Silent Move +10 |
+| Survival +20 | 200 | Skill | Survival +10 |
+| Swim +10 | 200 | Skill | Swim |
+| [Deadeye Shot](../talents/deadeye-shot.md) | 500 | Talent | BS 30 |
+| [Sprint](../talents/sprint.md) | 200 | Talent | — |
+| Pulse Accelerator Drone Certification, Drone Slot (1) | 500 | Special | — |
+
+### Rank 4
+
+Rank 4, 13,000–16,999 xp.
+
+| Advance | Cost | Type | Prerequisites |
+|---|---|---|---|
+| Acrobatics +20 | 200 | Skill | Acrobatics +10 |
+| Awareness +20 | 200 | Skill | Awareness +10 |
+| Barter+20 | 200 | Skill | Barter +10 |
+| Common Lore (War) +10 | 200 | Skill | Common Lore |
+| Contortionist +20 | 200 | Skill | (War) Contortionist +10 |
+| Forbidden Lore (Xenos) +10 | 200 | Skill | Forbidden Lore (Xenos) |
+| Gamble | — | — | — |
+| Scrutiny +20 | 200 | Skill | Scrutiny +10 |
+| Search +20 | 200 | Skill | Search +10 |
+| [Bloodtracker](../talents/bloodtracker.md) | 200 | Talent | — |
+| [Catfall](../talents/catfall.md) | 200 | Talent | Ag 30 |
+| [Combat Sense](../talents/combat-sense.md) | 500 | Talent | Per 40 |
+| [Fieldcraft](../talents/fieldcraft.md) | 500 | Talent | — |
+| [Sharpshooter](../talents/sharpshooter.md) | 500 | Talent | BS 40, Deadeye |
+| [Stealth Sniper](../talents/stealth-sniper.md) | 500 | Talent | Shot |
+| Grav Inhibitor Drone Certification | 500 | Special | — |
+
+### Rank 5
+
+Rank 5, 17,000–20,999 xp.
+
+| Advance | Cost | Type | Prerequisites |
+|---|---|---|---|
+| Ciphers (Mercenary Cant) | 200 | Skill | Acrobatics +10 |
+| Common Lore (War) +20 | 200 | Skill | Common Lore |
+| Drive (Skimmer) +10 | 200 | Skill | (War) +10 Drive (Skimmer) |
+| Forbidden Lore (Xenos) +10 | 200 | Skill | Forbidden Lore (Xenos) |
+| Wrangling +10 | 200 | Skill | Wrangling |
+| [Exotic Weapon Training (Choose One)](../talents/exotic-weapon-training.md) | 200 | Talent | — |
+| [Hard Target](../talents/hard-target.md) | 200 | Talent | Ag 40 |
+| [Hardy](../talents/hardy.md) | 200 | Talent | T 40 |
+| [Light Sleeper](../talents/light-sleeper.md) | 200 | Talent | Per 30 |
+| [Ambush](../talents/ambush.md) | 500 | Talent | — |
+| [Mighty Shot](../talents/mighty-shot.md) | 500 | Talent | BS 40 |
+| XV-15 Stealth Suit Certification | 500 | Special | — |
+
+### Rank 6
+
+Rank 6, 21,000–24,999 xp.
+
+| Advance | Cost | Type | Prerequisites |
+|---|---|---|---|
+| Deceive | 200 | Skill | — |
+| Intimidate +20 | 200 | Skill | Intimidate +10 |
+| Drive (Skimmer) +20 | 200 | Skill | Drive (Skimmer) |
+| Quick Draw | 200 | Skill | +10 |
+| Resistance (Fear) | 200 | Skill | — |
+| Talented (Dodge) | 200 | Skill | — |
+| [Talented (Silent Move)](../talents/talented.md) | 200 | Talent | — |
+| [Talented (Concealment)](../talents/talented.md) | 200 | Talent | — |
+| [Step Aside](../talents/step-aside.md) | 200 | Talent | T 40 |
+| [Heightened Senses (Sight)](../talents/heightened-senses.md) | 300 | Talent | — |
+| [Heightened Senses (Hearing)](../talents/heightened-senses.md) | 300 | Talent | — |
+| [Hip Shooting](../talents/hip-shooting.md) | 200 | Talent | BS 40 Ag 40 |
+| [Leap Up](../talents/leap-up.md) | 200 | Talent | Ag 30 |
+| Recon Drone Certification | 600 | Special | — |
+
+### Rank 7
+
+Rank 7, 25,000–29,999 xp.
+
+| Advance | Cost | Type | Prerequisites |
+|---|---|---|---|
+| Carouse | 200 | Skill | — |
+| Ciphers (Mercenary Cant) +10 | 200 | Skill | Ciphers (Mercenary Cant) |
+| Deceive +10 | 200 | Skill | Deceive |
+| Gamble +10 | 200 | Skill | Gamble |
+| Wrangling +20 | 200 | Skill | Wrangling +10 |
+| [Sound Constitution x3](../talents/sound-constitution.md) | 200 | Talent | — |
+| [Peer (Mercenaries)](../talents/peer.md) | 200 | Talent | — |
+| [Flame Weapon Training (Universal)](../talents/flame-weapon-training.md) | 500 | Talent | — |
+| [Pistol Weapon Training (Universal)](../talents/pistol-weapon-training.md) | 500 | Talent | — |
+| [Exotic Weapon Training (Universal) x2](../talents/exotic-weapon-training.md) | 200 | Talent | — |
+
+### Rank 8
+
+Rank 8, 30,000–34,999 xp.
+
+| Advance | Cost | Type | Prerequisites |
+|---|---|---|---|
+| Carouse +10 | 200 | Skill | Carouse |
+| Ciphers (Mercenary Cant) +20 | 200 | Skill | Ciphers (Mercenary Cant) |
+| Deceive +20 | 200 | Skill | +10 Deceive +10 |
+| Gamble +20 | 200 | Skill | Gamble +10 |
+| Swim +20 | 200 | Skill | Swim +10 |
+| [Die Hard](../talents/die-hard.md) | 200 | Talent | WP 40 |
+| [Duty Unto Death](../talents/duty-unto-death.md) | 500 | Talent | WP 45 |
+| [Good Reputation (Mercenaries)](../talents/good-reputation.md) | 500 | Talent | Peer (Mercenaries), Fel 45 |
+| [Good Reputation (Underworld)](../talents/good-reputation.md) | 500 | Talent | Peer (Underworld), Fel 45 |
+| [Versatile Shooter](../talents/versatile-shooter.md) | 500 | Talent | Sharpshooter |
+| [Unnatural Perception x2](../traits/unnatural-characteristic.md) | 800 | Talent | — |
+
+_Source: RT Fear and Loathing 1.5.2, p. 15–18_

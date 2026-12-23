@@ -244,7 +244,7 @@ Rank 7, 25,000–29,999 xp.
 | [Iron Discipline](../talents/iron-discipline.md) | 500 | Talent | WP 30, Command |
 | [Lightningl Reflexes](../talents/lightning-reflexes.md) | 500 | Talent | — |
 | [Logis Implant](../talents/logis-implant.md) | 500 | Talent | — |
-| [Precise Blow](../talents/precise-blow.md) | 500 | Talent | WS 40 Sure Strike , |
+| [Precise Blow](../talents/precise-blow.md) | 500 | Talent | WS 40 Sure Strike, |
 | [Step Aside](../talents/step-aside.md) | 500 | Talent | Ag 40, Dodge |
 
 ### Rank 8

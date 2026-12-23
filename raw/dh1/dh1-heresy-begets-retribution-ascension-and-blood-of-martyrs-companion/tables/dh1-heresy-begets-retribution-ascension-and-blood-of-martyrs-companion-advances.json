@@ -3,6 +3,58 @@
  "tables": [
   {
    "page": 7,
+   "kind": "characteristics",
+   "title": "Palatine Characteristics Advances",
+   "rows": [
+    {
+     "Characteristic": "Weapon Skill",
+     "Heroic": "1500",
+     "Master": "2000"
+    },
+    {
+     "Characteristic": "Ballistic Skill",
+     "Heroic": "1000",
+     "Master": "1500"
+    },
+    {
+     "Characteristic": "Strength",
+     "Heroic": "1500",
+     "Master": "2000"
+    },
+    {
+     "Characteristic": "Toughness",
+     "Heroic": "3000",
+     "Master": "3500"
+    },
+    {
+     "Characteristic": "Agility",
+     "Heroic": "1500",
+     "Master": "2000"
+    },
+    {
+     "Characteristic": "Intelligence",
+     "Heroic": "3000",
+     "Master": "3500"
+    },
+    {
+     "Characteristic": "Perception",
+     "Heroic": "1500",
+     "Master": "2000"
+    },
+    {
+     "Characteristic": "Willpower",
+     "Heroic": "1000",
+     "Master": "1500"
+    },
+    {
+     "Characteristic": "Fellowship",
+     "Heroic": "1500",
+     "Master": "2000"
+    }
+   ]
+  },
+  {
+   "page": 7,
    "kind": "advances",
    "title": "Rank 9 Palatine Advances",
    "rows": [

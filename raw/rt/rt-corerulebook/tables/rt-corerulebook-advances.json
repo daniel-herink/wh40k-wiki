@@ -2,20 +2,6 @@
  "book": "rt-corerulebook",
  "tables": [
   {
-   "page": 38,
-   "kind": "characteristics",
-   "title": "Rogue Trader Characteristic Advance Scheme",
-   "rows": [
-    {
-     "Characteristic": "Willpower",
-     "Simple": "250 xp",
-     "Intermediate": "500 xp",
-     "Trained": "750 xp",
-     "Expert": "1,000 xp"
-    }
-   ]
-  },
-  {
    "page": 42,
    "kind": "characteristics",
    "title": "Rogue Trader Characteristic Advances",

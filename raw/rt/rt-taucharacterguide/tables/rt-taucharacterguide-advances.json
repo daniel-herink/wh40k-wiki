@@ -3,6 +3,76 @@
  "tables": [
   {
    "page": 13,
+   "kind": "characteristics",
+   "title": "Fire Warrior Characteristic Advances",
+   "rows": [
+    {
+     "Characteristic": "Weapon Skill",
+     "Simple": "500",
+     "Intermediate": "750",
+     "Trained": "1000",
+     "Expert": "2500"
+    },
+    {
+     "Characteristic": "Ballistic Skill",
+     "Simple": "100",
+     "Intermediate": "250",
+     "Trained": "500",
+     "Expert": "750"
+    },
+    {
+     "Characteristic": "Strength",
+     "Simple": "500",
+     "Intermediate": "750",
+     "Trained": "1000",
+     "Expert": "2500"
+    },
+    {
+     "Characteristic": "Toughness",
+     "Simple": "250",
+     "Intermediate": "500",
+     "Trained": "750",
+     "Expert": "1000"
+    },
+    {
+     "Characteristic": "Agility",
+     "Simple": "250",
+     "Intermediate": "500",
+     "Trained": "750",
+     "Expert": "1000"
+    },
+    {
+     "Characteristic": "Intelligence",
+     "Simple": "100",
+     "Intermediate": "250",
+     "Trained": "500",
+     "Expert": "750"
+    },
+    {
+     "Characteristic": "Perception",
+     "Simple": "100",
+     "Intermediate": "250",
+     "Trained": "500",
+     "Expert": "750"
+    },
+    {
+     "Characteristic": "Willpower",
+     "Simple": "250",
+     "Intermediate": "500",
+     "Trained": "750",
+     "Expert": "1000"
+    },
+    {
+     "Characteristic": "Fellowship",
+     "Simple": "250",
+     "Intermediate": "500",
+     "Trained": "750",
+     "Expert": "1000"
+    }
+   ]
+  },
+  {
+   "page": 13,
    "kind": "advances",
    "title": "Rank 1 Fire Warrior Advances",
    "rows": [

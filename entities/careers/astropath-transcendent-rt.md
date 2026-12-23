@@ -267,7 +267,7 @@ Rank 8, 30,000–34,999 xp.
 | [Iron Discipline](../talents/iron-discipline.md) | 500 | Talent | WP 30, Command |
 | [Lightningl Reflexes](../talents/lightning-reflexes.md) | 500 | Talent | — |
 | [Litany of Hate](../talents/litany-of-hate.md) | 500 | Talent | Hatred |
-| [Precise Blow](../talents/precise-blow.md) | 500 | Talent | WS 40 Sure Strike , |
+| [Precise Blow](../talents/precise-blow.md) | 500 | Talent | WS 40 Sure Strike, |
 | [Psy Rating 8](../talents/psy-rating.md) | 500 | Talent | Psy Rating 7 |
 | [Psychic Technique (x2)](../talents/psychic-technique.md) | 500 | Talent | — |
 | [Sprint](../talents/sprint.md) | 500 | Talent | — |

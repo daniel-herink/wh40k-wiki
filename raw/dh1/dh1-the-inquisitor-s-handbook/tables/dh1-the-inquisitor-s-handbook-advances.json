@@ -860,7 +860,7 @@
   {
    "page": 47,
    "kind": "advances",
-   "title": "Advances",
+   "title": "Hospitaller Advances",
    "rows": [
     {
      "Advance": "Awareness +20",
@@ -1066,7 +1066,7 @@
   {
    "page": 48,
    "kind": "advances",
-   "title": "Advances",
+   "title": "Almoness Advances",
    "rows": [
     {
      "Advance": "Chem-Use +20",
@@ -4353,7 +4353,7 @@
   {
    "page": 84,
    "kind": "advances",
-   "title": "Alternate Rank: 5 or higher (3,000 xp).",
+   "title": "Tyrantine Shadow Agent",
    "rows": [
     {
      "Advance": "Ciphers (Tenebrae Collegium)",
@@ -4643,7 +4643,7 @@
   {
    "page": 89,
    "kind": "advances",
-   "title": "away in the Segmentum Solar, blown like seeds in the Imperium. If, for example, another player is a psyker or a mutant",
+   "title": "Red Redemptionist",
    "rows": [
     {
      "Advance": "Secret Tongue (the Redemption)",
@@ -4728,7 +4728,7 @@
   {
    "page": 91,
    "kind": "advances",
-   "title": "",
+   "title": "Nascent Psyker",
    "rows": [
     {
      "Advance": "Deceit",

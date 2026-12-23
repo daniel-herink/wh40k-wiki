@@ -24,7 +24,7 @@ sources:
 
 “Imagine knowing there was a door to the realm of Daemons, and the slightest inattention on your behalf would see them batter it down and rip you to shreds. Now imagine that door is inside your head. That’s what being a psyker is like.”
 
-— Castus Lupa, Savant Adjunct. N
+— Castus Lupa, Savant Adjunct.
 
 No one knows when the first human psykers appeared; that information has been lost to the ravages of time, but one thing is certain, their emergence changed the fate of mankind forever. Psykers are both the greatest boon and curse that has afflicted humanity. The Emperor Himself is the most powerful psyker the human race has ever seen. Even ten thousand years after the Emperor was inducted into His sarcophagus, psykers continue to fuel the Imperium. Each day, innumerable souls are shipped to Terra in the Black Ships of the Inquisition. Once there they have the honour of becoming one with the Emperor’s Golden Throne, thus allowing His light to spread across the galaxy that the Imperium may endure.
 
