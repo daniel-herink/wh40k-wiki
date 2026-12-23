@@ -65,7 +65,8 @@ def _repair_for(font: str):
 
 def _page_has_repairable_type0(page) -> bool:
     for f in page.get_fonts():
-        if f[2] == "Type0" and _repair_for(f[3].split("+")[-1]):
+        # some PDFs name the font "ColumbusMT-Identity-H"; its spans say plain "ColumbusMT"
+        if f[2] == "Type0" and _repair_for(f[3].split("+")[-1].removesuffix("-Identity-H")):
             return True
     return False
 

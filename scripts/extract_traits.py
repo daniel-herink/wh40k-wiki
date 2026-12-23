@@ -131,8 +131,8 @@ def tidy(rec: dict, slug: str, ps) -> dict:
         if t:
             rec["text"].append(t)
     rec["text"] = [q.replace("come in one often different", "come in one of ten different") for q in rec["text"]]
-    # RT Navis Primer: the bullet glyph comes out as "s" ("... for the Test: sFettered: The psyker")
-    rec["text"] = [x for q in rec["text"] for x in re.sub(r"(?<=[.:)]) s(?=[A-Z][a-z]+: )", "\0- ", q).split("\0")]
+    # a run-in bullet list ("... for the Test: •Fettered: The psyker") becomes one line per bullet
+    rec["text"] = [x for q in rec["text"] for x in re.sub(r"(?<=[.:)]) •\s*(?=[A-Z][a-z]+: )", "\0- ", q).split("\0")]
     m = re.match(r"(.*?Career) (Allows access.*)", rec.get("prerequisites", ""))       # RT Fear and Loathing p69
     if m:
         rec["prerequisites"], rec["text"] = m[1], [m[2]] + rec["text"]
