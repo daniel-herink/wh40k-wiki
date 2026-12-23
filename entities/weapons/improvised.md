@@ -26,7 +26,7 @@ class: ["Melee"]
 | DH1 Core Rulebook | 140 | Melee | — | 1d10–2 I | 0 | Primitive, Unbalanced | — | — | — | — | — |
 | RT Core Rulebook | 132 | Melee | — | 1d10–2 I | 0 | Primitive, Unbalanced | — | — | — | — | — |
 | DW Core Rulebook | 155 | Melee | — | 1d10–2 I | 0 | Primitive, Unbalanced | – | — | — | N/A | – |
-| BC Core Rulebook | 166 | Melee | — | 1d10 I | 0 | Primitive (7), Unbalanced | Varies Plentiful | — | — | — | — |
+| BC Core Rulebook | 166 | Melee | — | 1d10 I | 0 | Primitive (7), Unbalanced | Varies | — | Plentiful | — | — |
 | OW Core Rulebook | 186 | Melee | — | 1d10–2 I | 0 | Ogryn-Proof, Primitive (7), Unbalanced | — | — | — | — | — |
 | DH2 Core Rulebook | 160 | Melee | — | 1d10–2 I | 0 | Primitive (7), Unbalanced | — | — | — | — | — |
 

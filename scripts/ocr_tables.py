@@ -1,4 +1,5 @@
-"""ocr_tables.py OCR_DIR OUT_MD -- turn OCR boxes of the DW core rulebook's image-only tables into markdown tables.
+"""ocr_tables.py OCR_DIR OUT_MD -- turn OCR boxes of a book's image-only tables into markdown tables. OUT_MD is
+data/ocr_tables/SLUG.md; the specs below are for dw-corerulebook, KORONUS for rt-thekoronusbestiary.
 
 Input is ocr_image_pages.py output (OCR_DIR/pNNN.json, PDF points). Many tables in this book are drawn as image
 fragments, so extract_prose.py and extract_tables.py never see them. SPECS gives each table's page, title, header,
@@ -17,7 +18,7 @@ from pathlib import Path
 SUBS = [(r"(?<=[a-z])- (?=[A-Z]?[a-z])", "-"), (r"\+ (\d)", r"+\1"), (r"\b(WS|BS|WP|Ag|Int|Per|Fel|T|S)(\d\d)\b", r"\1 \2"), (r"'", "’"),
         (r"(?<=\d) ?[-–] ?(?=\d)", "–"), (r"\(-(\d)", r"(–\1"), (r"(?<= )-(?=\d)", "–"), (r"(?<=\d)d (?=\d)", "d")]
 # (page, wrong, right): misreads corrected against the page image
-FIXES = [(280, "0⁻6", "9-0"), (213, "+24", "+2†"), (213, "÷", "‡"), (223, "To aand", "Tooth and"), (33, "proud", "Proud"),
+FIXES = [(138, "itselflargely", "itself—largely"), (280, "0⁻6", "9-0"), (213, "+24", "+2†"), (213, "÷", "‡"), (223, "To aand", "Tooth and"), (33, "proud", "Proud"),
          (207, "−", "-"), (75, "006", "900"), (67, "Talented (Drive [Ground Vehicles]", "Talented (Drive [Ground Vehicles])"),
          (189, "66-16", "91-99"),
          (193, "+6", "9+"), (132, "Blod Sadd Side", "Blood Soaked Tide"), (132, "TJoxic", "Toxic"),
@@ -26,7 +27,8 @@ FIXES = [(280, "0⁻6", "9-0"), (213, "+24", "+2†"), (213, "÷", "‡"), (223,
 RETYPE = [(254, "add  ", "addition to losing his hair, he is blinded for 1d10 Rounds and takes 3 levels of Fatigue."),
           (259, "10", "10+")]
 # labels the OCR missed: page, height, left edge, text
-MISSED = [(163, 477, 99, "7"), (206, 619, 48, "1"), (218, 316, 165, "1"), (218, 450, 165, "1"), (223, 176, 487, "2")]
+MISSED = [(163, 477, 99, "7"), (206, 619, 48, "1"), (218, 316, 165, "1"), (218, 450, 165, "1"), (223, 176, 487, "2"),
+          (138, 96, 56, "1")]
 # tables whose row label stands beside the first line of its group, not its middle: heights where the rows start
 BANDS = {"Table 8–4: Combat Difficulty Summary": [72, 132, 212, 328, 340, 424, 542]}
 ADVANCE_PAGES = [61, 62, 63, 64, 65, 66, 67, 68, 71, 75, 79, 83, 84, 87, 91]
@@ -184,6 +186,37 @@ for _i, _k in enumerate(("Energy", "Explosive", "Impact", "Rending")):
         _n += 2
 
 
+# RT Koronus Bestiary: two pages of small d10 tables in two columns, and one page of ordinary tables
+KORONUS_TRAITS = {130: "Table 4–3: Flora Species Traits", 134: "Table 4–6: Fauna Species Traits"}
+KORONUS_NOTES = {"Active Trap Species Traits": "Rolls as printed: 5 appears twice and 6 is missing.",
+                 "Exotic Species Traits": "Rolls as printed: 7 appears twice and 9 is missing.",
+                 "Ocean World Species Traits (p134)": "Rolls as printed: 5 is missing."}
+KORONUS = [
+    (138, "Table 4–11: Unusual Xenos Communication", ["Roll 1d5", "Method of Communication"], 73, 290, [56, 111], 562, 0, ""),
+    (138, "Table 4–12: Primitive Xenos Social Structures", ["Roll 1d10", "Social Structure"], 358, 735, [56, 112], 562, 0, ""),
+]
+
+
+def trait_tables(ocr: Path, page: int):
+    """(title, header, rows, note) of each small table; one cut off by the column's end goes on in the next column."""
+    out = []
+    bs = [x for x in boxes(ocr, page) if x["y"] > 58 and x["x0"] < 560]
+    for lo, hi in ((0, 285), (285, 560)):
+        col = [x for x in bs if lo <= x["x0"] < hi]
+        heads = [x for x in col if re.match(r"(Dice )?Roll \(?1d10", x["text"])]
+        titles = [max((x for x in col if 6 < h["y"] - x["y"] < 18), key=lambda x: x["y"]) for h in heads]
+        if out and heads:            # rows above the first title belong to the last table of the column before
+            out[-1][2].extend(table(col, 58, titles[0]["y"] - 5, [lo + 6 if lo else 54, 330 if page == 134 else 391], hi, 0))
+        for i, (h, t) in enumerate(zip(heads, titles)):
+            end = titles[i + 1]["y"] - 5 if i + 1 < len(heads) else 765
+            c0 = h["x0"]
+            c1 = min(x["x0"] for x in col if h["y"] + 5 < x["y"] < end and x["x0"] > c0 + 25)
+            note = KORONUS_NOTES.get(t["text"]) or KORONUS_NOTES.get(f"{t['text']} (p{page})", "")
+            out.append((f"{KORONUS_TRAITS[page]} – {clean(t['text'])}", ["Roll 1d10", "Species Trait"],
+                        table(col, h["y"] + 5, end, [c0, c1], hi, 0), note))
+    return out
+
+
 def clean(s: str) -> str:
     for a, b in SUBS:
         s = re.sub(a, b, s)
@@ -298,8 +331,13 @@ def advance_tables(ocr: Path, page: int):
 
 def main() -> int:
     ocr, out = Path(sys.argv[1]).expanduser(), Path(sys.argv[2])
-    found = [(p, t, ADV, rows, note) for p in ADVANCE_PAGES for t, rows, note in advance_tables(ocr, p)]
-    for p, title, head, y0, y1, cols, x1, label, note in SPECS:
+    slug = out.stem
+    if slug == "rt-thekoronusbestiary":
+        specs, found = KORONUS, [(p, *t) for p in KORONUS_TRAITS for t in trait_tables(ocr, p)]
+    else:
+        specs = SPECS
+        found = [(p, t, ADV, rows, note) for p in ADVANCE_PAGES for t, rows, note in advance_tables(ocr, p)]
+    for p, title, head, y0, y1, cols, x1, label, note in specs:
         bs = boxes(ocr, p)
         if any(title == r[1] for r in RULES):
             bs = split_boxes([x for x in bs if y0 < x["y"] < y1 and cols[0] - 8 <= x["x0"] < x1], cols,
@@ -315,7 +353,7 @@ def main() -> int:
             rows = [[re.sub(r"^-(?=\d+$)", "–", c) for c in r] for r in rows]
         found.append((p, title, head, rows, note))
     found.sort(key=lambda f: f[0])
-    text = ["# Image-only tables: dw-corerulebook", "",
+    text = [f"# Image-only tables: {slug}", "",
             "OCR of tables drawn as images in the PDF (scripts/ocr_image_pages.py, scripts/ocr_tables.py). Generated: "
             "correct a misread in FIXES in scripts/ocr_tables.py, not here.", ""]
     for p, title, head, rows, note in found:

@@ -5061,7 +5061,7 @@ Table 5–6: Melee Weapons (Cont)
 | Axe | Melee | — | 1d10+1 R | 0 | Unwieldy | 4 kg | Average |
 | Great Weapon | Melee | — | 2d10 | 0 | Unbalanced | 7 kg | Scarce |
 | Hammer | Melee | — | 1d10+1 I | 0 | Primitive (9), Unbalanced | 4 kg | Common |
-| Improvised | Melee | — | 1d10 I | 0 | Primitive (7), Unbalanced | Varies Plentiful |  |
+| Improvised | Melee | — | 1d10 I | 0 | Primitive (7), Unbalanced | Varies | Plentiful |
 | Knife | Melee/ Thrown | — | 1d5 R | 0 |  | 1 kg | Plentiful |
 | Scythe | Melee | — | 1d10+4 R | 3 | Unbalanced, Felling (1) | 6 kg | Common |
 | Shield | Melee | — | 1d10 I | 0 | Primitive (6), Defensive | 3 kg | Common |

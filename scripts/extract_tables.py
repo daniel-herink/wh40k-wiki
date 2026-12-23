@@ -476,7 +476,7 @@ def repair(cells):
             cells["Wt"], cells["Cost"], cells["Availability"] = m.group(1), m.group(2), m.group(3)
     # Wt | Availability: "14 kg Extremely Rare" with Availability empty
     if "Wt" in cells and "Availability" in cells and not cells["Availability"]:
-        m = re.match(r"^([\d.]+\s*(?:kg)?|—)\s+([A-Z].+)$", cells["Wt"])
+        m = re.match(r"^([\d.]+\s*(?:kg)?|—|Varies)\s+([A-Z].+)$", cells["Wt"])
         if m:
             cells["Wt"], cells["Availability"] = m.group(1), m.group(2)
     # Pen | Clip | Rld glued in Pen with Clip and Rld empty: "0 20(×3) Full (each)" (DH1 Inquisitor's Handbook p122

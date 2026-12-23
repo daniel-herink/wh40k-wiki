@@ -2542,8 +2542,8 @@
       "Dam": "1d10 I",
       "Pen": "0",
       "Special": "Primitive (7), Unbalanced",
-      "Wt": "Varies Plentiful",
-      "Availability": ""
+      "Wt": "Varies",
+      "Availability": "Plentiful"
      },
      "section": "Primary Weapons",
      "y": 152.0
