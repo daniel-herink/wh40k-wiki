@@ -17,12 +17,12 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| RT Core Rulebook | 101 | — | Any Pilot Skill, Agility 40 | — |
-| BC Core Rulebook | 127 | 2 | Agility 40, Operate (any one) | — |
-| OW Core Rulebook | 147 | 2 | Agility 40, Operate (any one) | Agility, Fieldcraft |
-| DH2 Enemies Without | 64 | 2 | Rank 2 in Survival or any Operate skill, Agility 35 | Agility, Tech |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| RT Core Rulebook | 101 | official | — | Any Pilot Skill, Agility 40 | — |
+| BC Core Rulebook | 127 | official | 2 | Agility 40, Operate (any one) | — |
+| OW Core Rulebook | 147 | official | 2 | Agility 40, Operate (any one) | Agility, Fieldcraft |
+| DH2 Enemies Without | 64 | official | 2 | Rank 2 in Survival or any Operate skill, Agility 35 | Agility, Tech |
 
 ## Rules text
 

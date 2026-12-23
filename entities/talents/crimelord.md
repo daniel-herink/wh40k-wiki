@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites | Career |
-|---|---|---|---|
-| DH1 Ascension | 116 | — | Desperado or Death Cult Assassin |
+| Source | Page | Authority | Prerequisites | Career |
+|---|---|---|---|---|
+| DH1 Ascension | 116 | official | — | Desperado or Death Cult Assassin |
 
 ## Rules text
 

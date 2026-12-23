@@ -13,11 +13,13 @@ sources:
 
 # Fleet Commands
 
+> **Fan-made:** this talent is not from an official rulebook. It appears only in RT The Fringe is Yours.
+
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT The Fringe is Yours | 58 | — |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT The Fringe is Yours | 58 | fan | — |
 
 ## Rules text
 
@@ -35,4 +37,4 @@ It’s a Trap! The Supreme Admiral would not have gotten to his current position
 
 The Scouring Sometimes a stubborn enemy will not yield. It is not enough to strike their ship, a Supreme Admiral must burn down their hearts and minds. Until the beginning of the next Space Combat Round, all Crew Population and Morale damage dealt by allied voidships is doubled (after accounting for modifiers from components, abilities, Extended Actions, etc.).
 
-_Source: RT The Fringe is Yours, p. 58_
+_Source: RT The Fringe is Yours, p. 58 (fan)_

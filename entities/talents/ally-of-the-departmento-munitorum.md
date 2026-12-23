@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites | Career |
-|---|---|---|---|
-| DH1 Ascension | 116 | — | Hierophant, Magos, Primaris Psyker, Sage |
+| Source | Page | Authority | Prerequisites | Career |
+|---|---|---|---|---|
+| DH1 Ascension | 116 | official | — | Hierophant, Magos, Primaris Psyker, Sage |
 
 ## Rules text
 

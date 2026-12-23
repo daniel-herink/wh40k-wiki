@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites |
-|---|---|---|---|
-| BC Core Rulebook | 128 | 1 | Chaos Space Marine |
+| Source | Page | Authority | Tier | Prerequisites |
+|---|---|---|---|---|
+| BC Core Rulebook | 128 | official | 1 | Chaos Space Marine |
 
 ## Rules text
 

@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| DH1 Core Rulebook | 119 | Willpower 50, Strong Minded |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| DH1 Core Rulebook | 119 | official | Willpower 50, Strong Minded |
 
 ## Rules text
 

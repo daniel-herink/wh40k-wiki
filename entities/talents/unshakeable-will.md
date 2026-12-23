@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites |
-|---|---|---|---|
-| BC Core Rulebook | 134 | 2 | Willpower 35 |
+| Source | Page | Authority | Tier | Prerequisites |
+|---|---|---|---|---|
+| BC Core Rulebook | 134 | official | 2 | Willpower 35 |
 
 ## Rules text
 

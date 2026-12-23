@@ -15,10 +15,10 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT Core Rulebook | 106 | Psy Rating, Special |
-| DW Core Rulebook | 126 | Psy Rating |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT Core Rulebook | 106 | official | Psy Rating, Special |
+| DW Core Rulebook | 126 | official | Psy Rating |
 
 ## Rules text
 

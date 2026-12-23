@@ -15,10 +15,10 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT taucharacterguide | 10 | Fellowship 45, New Allies |
-| RT Twilight Crusade | 113 | Fel 45 |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT taucharacterguide | 10 | official | Fellowship 45, New Allies |
+| RT Twilight Crusade | 113 | official | Fel 45 |
 
 ## Rules text
 
@@ -28,4 +28,4 @@ Once per session, the Explorer may spend a Fate Point and either gain the benefi
 
 _Source: RT taucharacterguide, p. 10_
 
-Same text in: RT Twilight Crusade p. 113.
+Same text in: RT Twilight Crusade, p. 113.

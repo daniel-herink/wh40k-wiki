@@ -18,13 +18,13 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH1 Ascension | 122 | — | Perception 40 | — |
-| RT Core Rulebook | 97 | — | Perception 40 | — |
-| DW Core Rulebook | 116 | — | Perception 40 | — |
-| BC Core Rulebook | 122 | 1 | Perception 40 | — |
-| OW Core Rulebook | 143 | 1 | Perception 30 | Perception, Fieldcraft |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH1 Ascension | 122 | official | — | Perception 40 | — |
+| RT Core Rulebook | 97 | official | — | Perception 40 | — |
+| DW Core Rulebook | 116 | official | — | Perception 40 | — |
+| BC Core Rulebook | 122 | official | 1 | Perception 40 | — |
+| OW Core Rulebook | 143 | official | 1 | Perception 30 | Perception, Fieldcraft |
 
 ## Rules text
 
@@ -32,7 +32,7 @@ The Throne Agent has the ability to consciously recognise the proddings of his s
 
 _Source: DH1 Ascension, p. 122_
 
-Same text in: RT Core Rulebook p. 97.
+Same text in: RT Core Rulebook, p. 97.
 
 ### Deathwatch
 
@@ -40,4 +40,4 @@ The character has the ability to consciously recognise the proddings of his subc
 
 _Source: DW Core Rulebook, p. 116_
 
-Same text in: BC Core Rulebook p. 122; OW Core Rulebook p. 143.
+Same text in: BC Core Rulebook, p. 122; OW Core Rulebook, p. 143.

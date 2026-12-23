@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH2 Enemies Beyond | 62 | 2 | Weapon Skill 40 | Finesse, Weapon Skill |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH2 Enemies Beyond | 62 | official | 2 | Weapon Skill 40 | Finesse, Weapon Skill |
 
 ## Rules text
 

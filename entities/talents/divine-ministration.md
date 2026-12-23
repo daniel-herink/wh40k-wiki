@@ -16,11 +16,11 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| DH1 The Inquisitor's Handbook | 52 | Pure Faith |
-| DH1 Blood of Martyrs | 108 | Pure Faith, Martyr’s Gift |
-| RT Core Rulebook | 97 | Pure Faith |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 52 | official | Pure Faith |
+| DH1 Blood of Martyrs | 108 | official | Pure Faith, Martyr’s Gift |
+| RT Core Rulebook | 97 | official | Pure Faith |
 
 ## Rules text
 

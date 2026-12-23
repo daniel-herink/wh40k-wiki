@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites | Replaces |
-|---|---|---|---|
-| DH1 Ascension | 108 | Fellowship 30, Willpower 30, Command | Air of Authority, Iron Discipline, Into the Jaws of Hell, Master Orator |
+| Source | Page | Authority | Prerequisites | Replaces |
+|---|---|---|---|---|
+| DH1 Ascension | 108 | official | Fellowship 30, Willpower 30, Command | Air of Authority, Iron Discipline, Into the Jaws of Hell, Master Orator |
 
 ## Rules text
 

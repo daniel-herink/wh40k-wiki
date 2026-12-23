@@ -16,11 +16,11 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| DH1 Core Rulebook | 114 | — |
-| RT Core Rulebook | 95 | — |
-| DW Core Rulebook | 114 | — |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| DH1 Core Rulebook | 114 | official | — |
+| RT Core Rulebook | 95 | official | — |
+| DW Core Rulebook | 114 | official | — |
 
 ## Rules text
 

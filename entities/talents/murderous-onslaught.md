@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT The Dark Kin (Soul Reaver Companion) | 13 | WS 45, Battle Rage, Blademaster, Frenzy |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT The Dark Kin (Soul Reaver Companion) | 13 | official | WS 45, Battle Rage, Blademaster, Frenzy |
 
 ## Rules text
 

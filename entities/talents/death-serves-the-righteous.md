@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| OW Hammer of The Emperor | 99 | 3 | Ballistic Skill 50, Deadeye Shot, Sharpshooter | Ballistic Skill, Offence |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| OW Hammer of The Emperor | 99 | official | 3 | Ballistic Skill 50, Deadeye Shot, Sharpshooter | Ballistic Skill, Offence |
 
 ## Rules text
 

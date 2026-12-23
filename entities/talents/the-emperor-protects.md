@@ -15,10 +15,10 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| DH1 Ascension | 123 | Pure Faith |
-| RT Core Rulebook | 108 | Pure Faith |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| DH1 Ascension | 123 | official | Pure Faith |
+| RT Core Rulebook | 108 | official | Pure Faith |
 
 ## Rules text
 
@@ -26,4 +26,4 @@ The power of the Emperor flows through the Explorer, protecting the faithful and
 
 _Source: DH1 Ascension, p. 123_
 
-Same text in: RT Core Rulebook p. 108.
+Same text in: RT Core Rulebook, p. 108.

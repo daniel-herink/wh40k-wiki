@@ -15,10 +15,10 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites |
-|---|---|---|---|
-| DH1 Core Rulebook | 115 | — | Psy Rating 2 |
-| BC Core Rulebook | 122 | 2 | Psy Rating, Human |
+| Source | Page | Authority | Tier | Prerequisites |
+|---|---|---|---|---|
+| DH1 Core Rulebook | 115 | official | — | Psy Rating 2 |
+| BC Core Rulebook | 122 | official | 2 | Psy Rating, Human |
 
 ## Rules text
 

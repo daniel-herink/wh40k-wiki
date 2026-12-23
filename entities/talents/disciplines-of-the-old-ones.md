@@ -13,11 +13,13 @@ sources:
 
 # Disciplines of the Old Ones
 
+> **Fan-made:** this talent is not from an official rulebook. It appears only in RT The Fringe is Yours.
+
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT The Fringe is Yours | 26 | — |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT The Fringe is Yours | 26 | fan | — |
 
 ## Rules text
 
@@ -35,4 +37,4 @@ Unfathomable Presence: The character gains a bonus of 5x Psy Rating to Willpower
 
 Higher State of Consciousness: The character may spend a fate point to gain the Phase trait for a number of rounds equal to his Psy Rating.
 
-_Source: RT The Fringe is Yours, p. 26_
+_Source: RT The Fringe is Yours, p. 26 (fan)_

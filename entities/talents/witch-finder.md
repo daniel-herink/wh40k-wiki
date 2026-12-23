@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH2 Dark Heresy Second Edtiion - Enemies Within | 59 | 2 | Rank 2 (Trained) in the Forbidden Lore (Psykers) skill, Willpower 45 | Knowledge, Perception |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH2 Dark Heresy Second Edtiion - Enemies Within | 59 | official | 2 | Rank 2 (Trained) in the Forbidden Lore (Psykers) skill, Willpower 45 | Knowledge, Perception |
 
 ## Rules text
 

@@ -19,14 +19,14 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 122 | — | — | — |
-| RT Core Rulebook | 107 | — | — | — |
-| DW Core Rulebook | 127 | — | — | — |
-| BC Core Rulebook | 132 | 1 | None | — |
-| OW Core Rulebook | 152 | 1 | None | Toughness, General |
-| DH2 Core Rulebook | 132 | 1 | None | Toughness, General |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH1 Core Rulebook | 122 | official | — | — | — |
+| RT Core Rulebook | 107 | official | — | — | — |
+| DW Core Rulebook | 127 | official | — | — | — |
+| BC Core Rulebook | 132 | official | 1 | None | — |
+| OW Core Rulebook | 152 | official | 1 | None | Toughness, General |
+| DH2 Core Rulebook | 132 | official | 1 | None | Toughness, General |
 
 ## Rules text
 
@@ -52,7 +52,7 @@ The character gains an additional Wound. The character may purchase this Talent 
 
 _Source: BC Core Rulebook, p. 132_
 
-Same text in: OW Core Rulebook p. 152.
+Same text in: OW Core Rulebook, p. 152.
 
 ### Dark Heresy (2nd ed.)
 

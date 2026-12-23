@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| OW Hammer of The Emperor | 101 | 2 | Intelligence 40, Swift Suture | Intelligence, Knowledge |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| OW Hammer of The Emperor | 101 | official | 2 | Intelligence 40, Swift Suture | Intelligence, Knowledge |
 
 ## Rules text
 

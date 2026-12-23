@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| OW Enemies of the Imperium | 139 | 2 | Fellowship 30, Willpower 30, Unshakeable Faith | Defence, Fellowship |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| OW Enemies of the Imperium | 139 | official | 2 | Fellowship 30, Willpower 30, Unshakeable Faith | Defence, Fellowship |
 
 ## Rules text
 

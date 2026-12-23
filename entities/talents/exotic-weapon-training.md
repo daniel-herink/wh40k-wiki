@@ -19,14 +19,14 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 116 | — | — | — |
-| RT Core Rulebook | 99 | — | — | — |
-| DW Core Rulebook | 118 | — | — | — |
-| BC Core Rulebook | 125 | 2 | None | — |
-| OW Core Rulebook | 144 | 2 | None | Intelligence, Finesse |
-| DH2 Core Rulebook | 128 | 2 | None | Intelligence, Finesse |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH1 Core Rulebook | 116 | official | — | — | — |
+| RT Core Rulebook | 99 | official | — | — | — |
+| DW Core Rulebook | 118 | official | — | — | — |
+| BC Core Rulebook | 125 | official | 2 | None | — |
+| OW Core Rulebook | 144 | official | 2 | None | Intelligence, Finesse |
+| DH2 Core Rulebook | 128 | official | 2 | None | Intelligence, Finesse |
 
 ## Specialisations
 
@@ -60,7 +60,7 @@ Specialisations (each single exotic weapon) The character is trained to use a pa
 
 _Source: BC Core Rulebook, p. 125_
 
-Same text in: OW Core Rulebook p. 144.
+Same text in: OW Core Rulebook, p. 144.
 
 ### Dark Heresy (2nd ed.)
 

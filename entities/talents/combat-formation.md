@@ -18,13 +18,13 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH1 Ascension | 122 | — | Intelligence 40 | — |
-| RT Core Rulebook | 96 | — | Intelligence 40 | — |
-| DW Core Rulebook | 116 | — | Intelligence 40 | — |
-| BC Core Rulebook | 122 | 1 | Intelligence 40 | — |
-| OW Core Rulebook | 142 | 1 | Intelligence 40 | Leadership, Fieldcraft |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH1 Ascension | 122 | official | — | Intelligence 40 | — |
+| RT Core Rulebook | 96 | official | — | Intelligence 40 | — |
+| DW Core Rulebook | 116 | official | — | Intelligence 40 | — |
+| BC Core Rulebook | 122 | official | 1 | Intelligence 40 | — |
+| OW Core Rulebook | 142 | official | 1 | Intelligence 40 | Leadership, Fieldcraft |
 
 ## Rules text
 
@@ -32,7 +32,7 @@ The Throne Agent has directed his comrades to be prepared for danger, planning o
 
 _Source: DH1 Ascension, p. 122_
 
-Same text in: RT Core Rulebook p. 96; DW Core Rulebook p. 116.
+Same text in: RT Core Rulebook, p. 96; DW Core Rulebook, p. 116.
 
 ### Black Crusade
 

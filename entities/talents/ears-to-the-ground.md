@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| OW Shield of Humanity | 105 | 1 | Commerce, Perception 30 | Perception, Social |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| OW Shield of Humanity | 105 | official | 1 | Commerce, Perception 30 | Perception, Social |
 
 ## Rules text
 

@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| DH1 Blood of Martyrs | 104 | Pure Faith |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| DH1 Blood of Martyrs | 104 | official | Pure Faith |
 
 ## Rules text
 

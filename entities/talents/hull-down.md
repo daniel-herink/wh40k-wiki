@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH2 Enemies Without | 64 | 3 | Rank 2 in Survival or any Operate skill | Agility, Fieldcraft |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH2 Enemies Without | 64 | official | 3 | Rank 2 in Survival or any Operate skill | Agility, Fieldcraft |
 
 ## Rules text
 

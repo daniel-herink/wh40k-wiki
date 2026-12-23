@@ -18,13 +18,13 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 114 | — | — | — |
-| RT Core Rulebook | 95 | — | — | — |
-| DW Core Rulebook | 115 | — | — | — |
-| BC Core Rulebook | 120 | 1 | None | — |
-| OW Core Rulebook | 142 | 1 | None | Strength, Offence |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH1 Core Rulebook | 114 | official | — | — | — |
+| RT Core Rulebook | 95 | official | — | — | — |
+| DW Core Rulebook | 115 | official | — | — | — |
+| BC Core Rulebook | 120 | official | 1 | None | — |
+| OW Core Rulebook | 142 | official | 1 | None | Strength, Offence |
 
 ## Rules text
 
@@ -38,7 +38,7 @@ The Explorer has learned to put the whole force of his momentum behind his weapo
 
 _Source: RT Core Rulebook, p. 95_
 
-Same text in: DW Core Rulebook p. 115.
+Same text in: DW Core Rulebook, p. 115.
 
 ### Black Crusade
 

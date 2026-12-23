@@ -178,11 +178,11 @@ Decision: Yes, separate. Merge the fan book's with the official here as well
 
 | Talent | Source | Replaces | Effect (quoted) |
 |---|---|---|---|
-| [Basic Weapons Expertise](../entities/talents/weapon-expertise-ascension.md) | DH1 Ascension, p. 105 (official) | Basic Weapon Training (Bolt, Flame, Las, Launcher, Melta, Plasma, Primitive, SP) | The character can use all basic weapons, with the exception of exotic weaponry, without penalty. |
-| [Heavy Weapons Expertise](../entities/talents/weapon-expertise-ascension.md) | DH1 Ascension, p. 108 (official) | Heavy Weapons Training (Bolt, Flame, Las, Launcher, Melta, Plasma, Primitive, SP) | The character can use all heavy weapons, with the exception of exotic weaponry, without penalty. |
-| [Melee Weapon Expertise](../entities/talents/weapon-expertise-ascension.md) | DH1 Ascension, p. 109 (official) | Melee Weapon Training (Chain, Power, Primitive, Shock) | The character can use all melee weapons, with the exception of exotic weaponry, without penalty. |
-| [Pistol Expertise](../entities/talents/weapon-expertise-ascension.md) | DH1 Ascension, p. 110 (official) | Pistol Training (Bolt, Flame, Las, Launcher, Melta, Plasma, Primitive, SP) | The character can use all pistols, with the exception of exotic weaponry, without penalty. |
-| [Thrown Weapon Expertise](../entities/talents/weapon-expertise-ascension.md) | DH1 Ascension, p. 110 (official) | Thrown Weapon Training (Primitive, Chain, Shock, Power) | The character can use all thrown weapons, with the exception of exotic weaponry, without penalty. |
+| [Basic Weapons Expertise](../entities/talents/basic-weapons-expertise-ascension.md) | DH1 Ascension, p. 105 (official) | Basic Weapon Training (Bolt, Flame, Las, Launcher, Melta, Plasma, Primitive, SP) | The character can use all basic weapons, with the exception of exotic weaponry, without penalty. |
+| [Heavy Weapons Expertise](../entities/talents/heavy-weapons-expertise-ascension.md) | DH1 Ascension, p. 108 (official) | Heavy Weapons Training (Bolt, Flame, Las, Launcher, Melta, Plasma, Primitive, SP) | The character can use all heavy weapons, with the exception of exotic weaponry, without penalty. |
+| [Melee Weapon Expertise](../entities/talents/melee-weapon-expertise-ascension.md) | DH1 Ascension, p. 109 (official) | Melee Weapon Training (Chain, Power, Primitive, Shock) | The character can use all melee weapons, with the exception of exotic weaponry, without penalty. |
+| [Pistol Expertise](../entities/talents/pistol-expertise-ascension.md) | DH1 Ascension, p. 110 (official) | Pistol Training (Bolt, Flame, Las, Launcher, Melta, Plasma, Primitive, SP) | The character can use all pistols, with the exception of exotic weaponry, without penalty. |
+| [Thrown Weapon Expertise](../entities/talents/thrown-weapon-expertise-ascension.md) | DH1 Ascension, p. 110 (official) | Thrown Weapon Training (Primitive, Chain, Shock, Power) | The character can use all thrown weapons, with the exception of exotic weaponry, without penalty. |
 
 **What differs:** only the weapon class and the Training talent each one replaces. None has a prerequisite, and the effect is otherwise word for word the same.
 

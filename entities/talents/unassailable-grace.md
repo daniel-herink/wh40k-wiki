@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites | Replaces |
-|---|---|---|---|
-| DH1 Ascension | 111 | Agility 50, Dodge | Deflect Shot, Hard Target, Step Aside |
+| Source | Page | Authority | Prerequisites | Replaces |
+|---|---|---|---|---|
+| DH1 Ascension | 111 | official | Agility 50, Dodge | Deflect Shot, Hard Target, Step Aside |
 
 ## Rules text
 

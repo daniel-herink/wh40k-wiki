@@ -13,14 +13,16 @@ sources:
 
 # Follow Through
 
+> **Fan-made:** this talent is not from an official rulebook. It appears only in DH1 Humanity's Shield (5-6-17).
+
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| DH1 Humanity's Shield (5-6-17) | 67 | Crushing Blow |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| DH1 Humanity's Shield (5-6-17) | 67 | fan | Crushing Blow |
 
 ## Rules text
 
 The Brawler is able to throw their entire body behind any swing, giving all melee attacks a +2 Armor Penetration.
 
-_Source: DH1 Humanity's Shield (5-6-17), p. 67_
+_Source: DH1 Humanity's Shield (5-6-17), p. 67 (fan)_

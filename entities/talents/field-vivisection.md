@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH2 Enemies Without | 64 | 2 | Ballistic Skill or Weapon Skill 40, Forbidden Lore (Xenos–Any), Rank 2 in the Medicae skill | Ballistic Skill or Weapon Skill, Knowledge |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH2 Enemies Without | 64 | official | 2 | Ballistic Skill or Weapon Skill 40, Forbidden Lore (Xenos–Any), Rank 2 in the Medicae skill | Ballistic Skill or Weapon Skill, Knowledge |
 
 ## Specialisations
 

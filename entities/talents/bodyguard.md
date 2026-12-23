@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH2 Enemies Beyond | 61 | 1 | Agility 35 | Agility, Defence |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH2 Enemies Beyond | 61 | official | 1 | Agility 35 | Agility, Defence |
 
 ## Rules text
 

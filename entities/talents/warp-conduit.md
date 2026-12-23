@@ -18,13 +18,13 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| RT Core Rulebook | 109 | — | Psy Rating, Strong Minded, Willpower 50 | — |
-| DW Core Rulebook | 130 | — | Psy Rating, Strong Minded, Willpower 50 | — |
-| BC Core Rulebook | 134 | 2 | Psy Rating, Strong Minded, Willpower 50 | — |
-| OW Core Rulebook | 154 | 2 | Psy Rating, Strong Minded, Willpower 50 | Willpower, Psyker |
-| DH2 Core Rulebook | 133 | 2 | Psy rating, Strong Minded, Willpower 50 | Willpower, Psyker |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| RT Core Rulebook | 109 | official | — | Psy Rating, Strong Minded, Willpower 50 | — |
+| DW Core Rulebook | 130 | official | — | Psy Rating, Strong Minded, Willpower 50 | — |
+| BC Core Rulebook | 134 | official | 2 | Psy Rating, Strong Minded, Willpower 50 | — |
+| OW Core Rulebook | 154 | official | 2 | Psy Rating, Strong Minded, Willpower 50 | Willpower, Psyker |
+| DH2 Core Rulebook | 133 | official | 2 | Psy rating, Strong Minded, Willpower 50 | Willpower, Psyker |
 
 ## Rules text
 

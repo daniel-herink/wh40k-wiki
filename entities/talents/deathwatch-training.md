@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| DW Core Rulebook | 116 | Adeptus Astartes, member of the Deathwatch |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| DW Core Rulebook | 116 | official | Adeptus Astartes, member of the Deathwatch |
 
 ## Rules text
 

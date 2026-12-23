@@ -19,14 +19,14 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 120 | — | Ballistic Skill 40 | — |
-| RT Core Rulebook | 104 | — | Ballistic Skill 40 | — |
-| DW Core Rulebook | 124 | — | Ballistic Skill 40 | — |
-| BC Core Rulebook | 129 | 3 | Ballistic Skill 40 | — |
-| OW Core Rulebook | 149 | 3 | Ballistic Skill 40 | Ballistic Skill, Offence |
-| DH2 Core Rulebook | 131 | 3 | Ballistic Skill 40 | Ballistic Skill, Offence |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH1 Core Rulebook | 120 | official | — | Ballistic Skill 40 | — |
+| RT Core Rulebook | 104 | official | — | Ballistic Skill 40 | — |
+| DW Core Rulebook | 124 | official | — | Ballistic Skill 40 | — |
+| BC Core Rulebook | 129 | official | 3 | Ballistic Skill 40 | — |
+| OW Core Rulebook | 149 | official | 3 | Ballistic Skill 40 | Ballistic Skill, Offence |
+| DH2 Core Rulebook | 131 | official | 3 | Ballistic Skill 40 | Ballistic Skill, Offence |
 
 ## Rules text
 
@@ -46,7 +46,7 @@ The character knows the weak points in every armour and material, and has the sk
 
 _Source: DW Core Rulebook, p. 124_
 
-Same text in: OW Core Rulebook p. 149.
+Same text in: OW Core Rulebook, p. 149.
 
 ### Black Crusade
 

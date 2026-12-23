@@ -13,14 +13,16 @@ sources:
 
 # Prime Guardian
 
+> **Fan-made:** this talent is not from an official rulebook. It appears only in RT The Fringe is Yours.
+
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT The Fringe is Yours | 19 | Per 45 |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT The Fringe is Yours | 19 | fan | Per 45 |
 
 ## Rules text
 
 Nothing escapes the watchful gaze of the Scar Veteran. A sixth sense guides him when an ambush is near. The character gains the Unnatural Senses (Special) trait, with a range of 50m. Within this range, the character may make a Challenging (+0) Awareness test to know the position of enemies hidden or concealed, via the Concealment skill, wargear, or other esoteric means. This Unnatural Sense will not show the type, size, or armament, or any other information of detected enemies, only their presence. Enemies concealed in cover retain their cover bonuses if the character or his allies attack the detected enemies.
 
-_Source: RT The Fringe is Yours, p. 19_
+_Source: RT The Fringe is Yours, p. 19 (fan)_

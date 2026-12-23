@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| OW Hammer of The Emperor | 102 | 3 | Perception 45, Bulging Biceps | Perception, Offence |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| OW Hammer of The Emperor | 102 | official | 3 | Perception 45, Bulging Biceps | Perception, Offence |
 
 ## Rules text
 

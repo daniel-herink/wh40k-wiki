@@ -13,14 +13,16 @@ sources:
 
 # Penetrating Blade
 
+> **Fan-made:** this talent is not from an official rulebook. It appears only in RT The Fringe is Yours.
+
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT The Fringe is Yours | 67 | — |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT The Fringe is Yours | 67 | fan | — |
 
 ## Rules text
 
 By exploiting the weaknesses her enemies show, the Succubus proves she was the correct one in the argument. The Succubus adds her Perception bonus to Melee Weapon Penetration. This bonus is factored in AFTER any Razor Sharp or other penetration-altering effects.
 
-_Source: RT The Fringe is Yours, p. 67_
+_Source: RT The Fringe is Yours, p. 67 (fan)_

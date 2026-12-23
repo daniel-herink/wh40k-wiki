@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH2 Dark Heresy Second Edtiion - Enemies Within | 58 | 3 | Ballistic Skill 45, Willpower 35 | Finesse |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH2 Dark Heresy Second Edtiion - Enemies Within | 58 | official | 3 | Ballistic Skill 45, Willpower 35 | Finesse |
 
 ## Rules text
 

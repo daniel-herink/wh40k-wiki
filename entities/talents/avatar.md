@@ -13,14 +13,16 @@ sources:
 
 # Avatar
 
+> **Fan-made:** this talent is not from an official rulebook. It appears only in RT The Fringe is Yours.
+
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT The Fringe is Yours | 9 | — |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT The Fringe is Yours | 9 | fan | — |
 
 ## Rules text
 
 The Harlequin may spend a Fate Point to grant a bonus of 5x the Harlequin’s Fellowship Bonus to an ally’s next Fellowship-based test. Furthermore, when the Harlequin spends a Fate Point to activate the effects of a Talent, Trait, or Ability, roll 1d10. On a 9+, the Harlequin may choose to have the effect occurs, but the Fate Point does not count as spent.
 
-_Source: RT The Fringe is Yours, p. 9_
+_Source: RT The Fringe is Yours, p. 9 (fan)_

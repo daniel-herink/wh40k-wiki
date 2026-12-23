@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites |
-|---|---|---|---|
-| BC Core Rulebook | 132 | 2 | Psy Rating |
+| Source | Page | Authority | Tier | Prerequisites |
+|---|---|---|---|---|
+| BC Core Rulebook | 132 | official | 2 | Psy Rating |
 
 ## Rules text
 

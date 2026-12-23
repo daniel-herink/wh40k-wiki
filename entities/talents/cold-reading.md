@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT hostileacquisitions | 38 | Blather +10, Scrutiny +10 |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT hostileacquisitions | 38 | official | Blather +10, Scrutiny +10 |
 
 ## Rules text
 

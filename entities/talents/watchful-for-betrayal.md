@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT intothestorm | 90 | Awareness, Light Sleeper, Paranoia, Perception 40 |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT intothestorm | 90 | official | Awareness, Light Sleeper, Paranoia, Perception 40 |
 
 ## Rules text
 

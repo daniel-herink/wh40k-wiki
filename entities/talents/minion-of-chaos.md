@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites |
-|---|---|---|---|
-| BC Core Rulebook | 129 | 2 | Fellowship 45, Infamy 30 |
+| Source | Page | Authority | Tier | Prerequisites |
+|---|---|---|---|---|
+| BC Core Rulebook | 129 | official | 2 | Fellowship 45, Infamy 30 |
 
 ## Rules text
 

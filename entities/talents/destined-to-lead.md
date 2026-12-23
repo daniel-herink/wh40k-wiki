@@ -14,16 +14,18 @@ aliases: ["Destined to Lead (Choose One)"]
 
 # Destined to Lead
 
+> **Fan-made:** this talent is not from an official rulebook. It appears only in DH1 Humanity's Shield (5-6-17).
+
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| DH1 Humanity's Shield (5-6-17) (as Destined to Lead (Choose One)) | 75 | — |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| DH1 Humanity's Shield (5-6-17) (as Destined to Lead (Choose One)) | 75 | fan | — |
 
 ## Rules text
 
-### Dark Heresy (1st ed.): Destined to Lead (Choose One)
+### Dark Heresy (1st ed.): Destined to Lead (Choose One) (fan)
 
 Inspire the Masses: As a half action, the Commissar may make a Challenging (+0) Command Test to allow all characters in a radius of Fellowship Bonus meters an immediate re-roll on a fear test with a +5 bonus +5 for every degree of success. The Commissar may spend a Fate point to remove fear from a number of targets equal to their Fellowship Bonus (Including themselves). This action may be undertaken even if the Commissar suffering a Fear effect, and is taken before any actions Fear forces.
 
-_Source: DH1 Humanity's Shield (5-6-17), p. 75_
+_Source: DH1 Humanity's Shield (5-6-17), p. 75 (fan)_

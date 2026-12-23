@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT The Soul Reaver | 102 | Power Through Pain |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT The Soul Reaver | 102 | official | Power Through Pain |
 
 ## Rules text
 

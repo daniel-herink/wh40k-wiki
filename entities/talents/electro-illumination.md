@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites | Replaces |
-|---|---|---|---|
-| DH1 Ascension | 107 | Mechanicus Implants | Energy Cache, Luminen Blast, Luminen Charge, Luminen Shock |
+| Source | Page | Authority | Prerequisites | Replaces |
+|---|---|---|---|---|
+| DH1 Ascension | 107 | official | Mechanicus Implants | Energy Cache, Luminen Blast, Luminen Charge, Luminen Shock |
 
 ## Rules text
 

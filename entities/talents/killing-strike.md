@@ -17,12 +17,12 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DW Core Rulebook | 122 | — | Adeptus Astartes | — |
-| BC Core Rulebook | 127 | 2 | Weapon Skill 50 | — |
-| OW Core Rulebook | 147 | 2 | Weapon Skill 50 | Weapon Skill, Offence |
-| DH2 Core Rulebook | 130 | 2 | Weapon Skill 50 | Weapon Skill, Offence |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DW Core Rulebook | 122 | official | — | Adeptus Astartes | — |
+| BC Core Rulebook | 127 | official | 2 | Weapon Skill 50 | — |
+| OW Core Rulebook | 147 | official | 2 | Weapon Skill 50 | Weapon Skill, Offence |
+| DH2 Core Rulebook | 130 | official | 2 | Weapon Skill 50 | Weapon Skill, Offence |
 
 ## Rules text
 

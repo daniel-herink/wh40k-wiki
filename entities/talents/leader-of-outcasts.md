@@ -13,14 +13,16 @@ sources:
 
 # Leader of Outcasts
 
+> **Fan-made:** this talent is not from an official rulebook. It appears only in RT Eldar Character Guide.
+
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT Eldar Character Guide | 43 | Eldar, The Path of the Outcast Career Path, Must be taken at character creation |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT Eldar Character Guide | 43 | fan | Eldar, The Path of the Outcast Career Path, Must be taken at character creation |
 
 ## Rules text
 
 Through some circumstance or by their own volition and drive, the outcast has become incredibly adept at leading their fellows and surviving the dangers of the galaxy. The outcast may purchase Fellowship characteristic advances at a cost of Simple for 100, Intermediate for 250, Trained for 500, and Expert for 1000.
 
-_Source: RT Eldar Character Guide, p. 43_
+_Source: RT Eldar Character Guide, p. 43 (fan)_

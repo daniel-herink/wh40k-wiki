@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH2 Enemies Without | 65 | 2 | Rank 3 in Forbidden Lore (Xenos–Any) | Intelligence, Knowledge |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH2 Enemies Without | 65 | official | 2 | Rank 3 in Forbidden Lore (Xenos–Any) | Intelligence, Knowledge |
 
 ## Rules text
 

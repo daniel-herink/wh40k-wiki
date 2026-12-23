@@ -19,14 +19,14 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 118 | — | Willpower 30 | — |
-| RT Core Rulebook | 101 | — | Willpower 30 | — |
-| DW Core Rulebook | 122 | — | Willpower 30 | — |
-| BC Core Rulebook | 127 | 1 | Willpower 30 | — |
-| OW Core Rulebook | 147 | 1 | Willpower 40 | Willpower, Defence |
-| DH2 Core Rulebook | 129 | 1 | Willpower 40 | Willpower, Defence |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH1 Core Rulebook | 118 | official | — | Willpower 30 | — |
+| RT Core Rulebook | 101 | official | — | Willpower 30 | — |
+| DW Core Rulebook | 122 | official | — | Willpower 30 | — |
+| BC Core Rulebook | 127 | official | 1 | Willpower 30 | — |
+| OW Core Rulebook | 147 | official | 1 | Willpower 40 | Willpower, Defence |
+| DH2 Core Rulebook | 129 | official | 1 | Willpower 40 | Willpower, Defence |
 
 ## Rules text
 

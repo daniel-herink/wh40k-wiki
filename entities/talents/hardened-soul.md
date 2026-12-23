@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH2 Enemies Beyond | 61 | 2 | Willpower 35, 10 Corruption points | Defence, Willpower |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH2 Enemies Beyond | 61 | official | 2 | Willpower 35, 10 Corruption points | Defence, Willpower |
 
 ## Rules text
 

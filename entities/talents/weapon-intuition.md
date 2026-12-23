@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH2 Enemies Without | 65 | 3 | Exotic Weapon Training (Any) | Intelligence, Finesse |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH2 Enemies Without | 65 | official | 3 | Exotic Weapon Training (Any) | Intelligence, Finesse |
 
 ## Rules text
 

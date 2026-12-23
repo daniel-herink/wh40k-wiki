@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT taucharacterguide | 21 | Agility 45, Hard Target |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT taucharacterguide | 21 | official | Agility 45, Hard Target |
 
 ## Rules text
 

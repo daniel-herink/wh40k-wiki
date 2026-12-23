@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| OW Shield of Humanity | 110 | 2 | Weapon Skill 45, Strength 45 | Strength, Offence |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| OW Shield of Humanity | 110 | official | 2 | Weapon Skill 45, Strength 45 | Strength, Offence |
 
 ## Rules text
 

@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| OW Enemies of the Imperium | 139 | 3 | Perception 35, Toughness 35, Survival +10 | Fieldcraft, Perception |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| OW Enemies of the Imperium | 139 | official | 3 | Perception 35, Toughness 35, Survival +10 | Fieldcraft, Perception |
 
 ## Rules text
 

@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| DH1 Blood of Martyrs | 110 | Pure Faith, Divine Guidance |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| DH1 Blood of Martyrs | 110 | official | Pure Faith, Divine Guidance |
 
 ## Rules text
 

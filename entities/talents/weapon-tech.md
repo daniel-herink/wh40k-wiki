@@ -18,13 +18,13 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DW Core Rulebook | 130 | — | Techmarine | — |
-| BC Core Rulebook | 135 | 1 | Tech Use +10, Intelligence 40 | — |
-| OW Core Rulebook | 154 | 1 | Tech Use +10, Intelligence 40 | Intelligence, Tech |
-| DH2 Core Rulebook | 134 | 1 | Intelligence 40, Tech Use +10 | Intelligence, Tech |
-| RT The Fringe is Yours | 71 | — | — | — |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DW Core Rulebook | 130 | official | — | Techmarine | — |
+| BC Core Rulebook | 135 | official | 1 | Tech Use +10, Intelligence 40 | — |
+| OW Core Rulebook | 154 | official | 1 | Tech Use +10, Intelligence 40 | Intelligence, Tech |
+| DH2 Core Rulebook | 134 | official | 1 | Intelligence 40, Tech Use +10 | Intelligence, Tech |
+| RT The Fringe is Yours | 71 | fan | — | — | — |
 
 ## Rules text
 
@@ -38,7 +38,7 @@ The character has developed an extensive understanding of advanced technological
 
 _Source: BC Core Rulebook, p. 135_
 
-Same text in: OW Core Rulebook p. 154.
+Same text in: OW Core Rulebook, p. 154.
 
 ### Dark Heresy (2nd ed.)
 
@@ -46,8 +46,8 @@ The Acolyte calls upon the blessings of the Omnissiah, channelling his faith int
 
 _Source: DH2 Core Rulebook, p. 134_
 
-### Rogue Trader
+### Rogue Trader (fan)
 
 For one Round per combat encounter, a weapon personally wielded by the Flash Git from the Melta, Plasma, Power, or Exotic category increases its Damage and Penetration by an amount equal to his Intelligence Bonus.
 
-_Source: RT The Fringe is Yours, p. 71_
+_Source: RT The Fringe is Yours, p. 71 (fan)_

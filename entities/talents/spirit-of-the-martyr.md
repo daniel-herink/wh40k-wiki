@@ -15,10 +15,10 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH1 Blood of Martyrs | 105 | — | Pure Faith, Blessed Ignorance | — |
-| DH2 Dark Heresy Second Edtiion - Enemies Within | 40 | 2 | Insanity 20, Furious Zeal | Willpower, Defence |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH1 Blood of Martyrs | 105 | official | — | Pure Faith, Blessed Ignorance | — |
+| DH2 Dark Heresy Second Edtiion - Enemies Within | 40 | official | 2 | Insanity 20, Furious Zeal | Willpower, Defence |
 
 ## Rules text
 

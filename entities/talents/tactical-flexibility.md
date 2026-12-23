@@ -15,10 +15,10 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT taucharacterguide | 11 | Sprint, Scholastic Lore (Tau Empire) |
-| RT Twilight Crusade | 113 | None |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT taucharacterguide | 11 | official | Sprint, Scholastic Lore (Tau Empire) |
+| RT Twilight Crusade | 113 | official | None |
 
 ## Rules text
 
@@ -28,4 +28,4 @@ Once per encounter, as a Half Action, the Explorer may make a Challenging (+0) S
 
 _Source: RT taucharacterguide, p. 11_
 
-Same text in: RT Twilight Crusade p. 113.
+Same text in: RT Twilight Crusade, p. 113.

@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT The Navis Primer | 72 | WP 40, Int 40 |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT The Navis Primer | 72 | official | WP 40, Int 40 |
 
 ## Rules text
 

@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| DH1 Ascension | 121 | Psy Rating 1+ |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| DH1 Ascension | 121 | official | Psy Rating 1+ |
 
 ## Rules text
 

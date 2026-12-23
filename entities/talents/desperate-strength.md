@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| OW Shield of Humanity | 105 | 3 | Toughness 50, Frenzy | Toughness, Defence |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| OW Shield of Humanity | 105 | official | 3 | Toughness 50, Frenzy | Toughness, Defence |
 
 ## Rules text
 

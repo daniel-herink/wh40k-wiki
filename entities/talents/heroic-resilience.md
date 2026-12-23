@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| OW Enemies of the Imperium | 138 | 2 | Willpower 35 | Defence, Willpower |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| OW Enemies of the Imperium | 138 | official | 2 | Willpower 35 | Defence, Willpower |
 
 ## Rules text
 

@@ -13,14 +13,16 @@ sources:
 
 # Watch Your Backs!
 
+> **Fan-made:** this talent is not from an official rulebook. It appears only in DH1 Humanity's Shield (5-6-17).
+
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| DH1 Humanity's Shield (5-6-17) | 84 | — |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| DH1 Humanity's Shield (5-6-17) | 84 | fan | — |
 
 ## Rules text
 
 As a half action make a Challenging (+0) Command Test, the Sergeant grants to a number of targets equal to his Fellowship Bonus a bonus to Dodge equal to 5+(5*Degrees of Success).
 
-_Source: DH1 Humanity's Shield (5-6-17), p. 84_
+_Source: DH1 Humanity's Shield (5-6-17), p. 84 (fan)_

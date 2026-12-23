@@ -19,14 +19,14 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 114 | — | Frenzy talent | — |
-| RT Core Rulebook | 95 | — | Frenzy Talent | — |
-| DW Core Rulebook | 115 | — | Frenzy | — |
-| BC Core Rulebook | 120 | 2 | Frenzy | — |
-| OW Core Rulebook | 142 | 2 | Frenzy | Strength, Defence |
-| DH2 Core Rulebook | 124 | 2 | Frenzy | Strength, Defence |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH1 Core Rulebook | 114 | official | — | Frenzy talent | — |
+| RT Core Rulebook | 95 | official | — | Frenzy Talent | — |
+| DW Core Rulebook | 115 | official | — | Frenzy | — |
+| BC Core Rulebook | 120 | official | 2 | Frenzy | — |
+| OW Core Rulebook | 142 | official | 2 | Frenzy | Strength, Defence |
+| DH2 Core Rulebook | 124 | official | 2 | Frenzy | Strength, Defence |
 
 ## Rules text
 
@@ -52,7 +52,7 @@ Long experience and indomitable will have allowed the character to master the be
 
 _Source: BC Core Rulebook, p. 120_
 
-Same text in: OW Core Rulebook p. 142.
+Same text in: OW Core Rulebook, p. 142.
 
 ### Dark Heresy (2nd ed.)
 

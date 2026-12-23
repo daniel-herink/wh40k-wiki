@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| DH1 Blood of Martyrs | 92 | — |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| DH1 Blood of Martyrs | 92 | official | — |
 
 ## Rules text
 

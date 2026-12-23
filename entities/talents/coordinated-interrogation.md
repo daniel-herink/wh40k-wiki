@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH2 Core Rulebook | 125 | 2 | Clues from the Crowds, Strength 40 or Willpower 40 | Intelligence, Social |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH2 Core Rulebook | 125 | official | 2 | Clues from the Crowds, Strength 40 or Willpower 40 | Intelligence, Social |
 
 ## Rules text
 

@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH2 Core Rulebook | 132 | 3 | Rank 2 in the Medicae skill | Intelligence, Fieldcraft |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH2 Core Rulebook | 132 | official | 3 | Rank 2 in the Medicae skill | Intelligence, Fieldcraft |
 
 ## Rules text
 

@@ -15,10 +15,10 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| DH1 The Inquisitor's Handbook | 52 | Purge the Unclean, Divine Ministration or Wrath of the Righteous |
-| RT Core Rulebook | 96 | Purge the Unclean, Divine Ministration, the Emperor Protects, or Wrath of the Righteous |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 52 | official | Purge the Unclean, Divine Ministration or Wrath of the Righteous |
+| RT Core Rulebook | 96 | official | Purge the Unclean, Divine Ministration, the Emperor Protects, or Wrath of the Righteous |
 
 ## Rules text
 
@@ -28,4 +28,4 @@ Your holiness shines out, allowing all to see the truth of their own souls. Wher
 
 _Source: DH1 The Inquisitor's Handbook, p. 52_
 
-Same text in: RT Core Rulebook p. 96.
+Same text in: RT Core Rulebook, p. 96.

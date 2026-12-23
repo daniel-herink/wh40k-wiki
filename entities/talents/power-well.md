@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| DH1 Core Rulebook | 121 | Psy Rating 2 |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| DH1 Core Rulebook | 121 | official | Psy Rating 2 |
 
 ## Rules text
 

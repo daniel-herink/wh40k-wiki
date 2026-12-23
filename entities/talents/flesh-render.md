@@ -15,10 +15,10 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites |
-|---|---|---|---|
-| DW Core Rulebook | 119 | — | Adeptus Astartes |
-| BC Core Rulebook | 125 | 1 | Weapon Training (Chain) |
+| Source | Page | Authority | Tier | Prerequisites |
+|---|---|---|---|---|
+| DW Core Rulebook | 119 | official | — | Adeptus Astartes |
+| BC Core Rulebook | 125 | official | 1 | Weapon Training (Chain) |
 
 ## Rules text
 

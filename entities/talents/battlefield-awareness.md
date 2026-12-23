@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| OW Enemies of the Imperium | 139 | 2 | Intelligence 30, Perception 30, Scholastic Lore (Tactica Imperialis) | Intelligence, Fieldcraft |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| OW Enemies of the Imperium | 139 | official | 2 | Intelligence 30, Perception 30, Scholastic Lore (Tactica Imperialis) | Intelligence, Fieldcraft |
 
 ## Rules text
 

@@ -22,17 +22,17 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH1 Ascension | 113 | — | — | — |
-| DH1 The Radical's Handbook | 147 | — | — | — |
-| RT Core Rulebook | 98 | — | — | — |
-| RT The Navis Primer | 56 | — | — | — |
-| RT intothestorm | 65 | — | — | — |
-| DW Core Rulebook | 117 | — | — | — |
-| BC Core Rulebook | 124 | 1 | None | — |
-| OW Core Rulebook | 144 | 1 | None | General, Social |
-| DH2 Core Rulebook | 127 | 1 | None | General, Social |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH1 Ascension | 113 | official | — | — | — |
+| DH1 The Radical's Handbook | 147 | official | — | — | — |
+| RT Core Rulebook | 98 | official | — | — | — |
+| RT The Navis Primer | 56 | official | — | — | — |
+| RT intothestorm | 65 | official | — | — | — |
+| DW Core Rulebook | 117 | official | — | — | — |
+| BC Core Rulebook | 124 | official | 1 | None | — |
+| OW Core Rulebook | 144 | official | 1 | None | General, Social |
+| DH2 Core Rulebook | 127 | official | 1 | None | General, Social |
 
 ## Specialisations
 
@@ -52,7 +52,7 @@ The opposite of Good Reputation, you are particularly despised by a specific soc
 
 _Source: DH1 Ascension, p. 113_
 
-Same text in: DH1 The Radical's Handbook p. 147; RT Core Rulebook p. 98.
+Same text in: DH1 The Radical's Handbook, p. 147; RT Core Rulebook, p. 98.
 
 ### Rogue Trader
 
@@ -60,7 +60,7 @@ This Talent functions exactly as described in the ROGUE TRADER Core Rulebook, bu
 
 _Source: RT The Navis Primer, p. 56_
 
-Same text in: RT intothestorm p. 65.
+Same text in: RT intothestorm, p. 65.
 
 ### Deathwatch
 
@@ -74,7 +74,7 @@ The opposite of Peer; the character is particularly despised and possibly hunted
 
 _Source: BC Core Rulebook, p. 124_
 
-Same text in: OW Core Rulebook p. 144.
+Same text in: OW Core Rulebook, p. 144.
 
 ### Dark Heresy (2nd ed.)
 

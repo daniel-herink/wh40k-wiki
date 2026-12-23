@@ -13,14 +13,16 @@ sources:
 
 # Work the System
 
+> **Fan-made:** this talent is not from an official rulebook. It appears only in DH1 Humanity's Shield (5-6-17).
+
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| DH1 Humanity's Shield (5-6-17) | 84 | — |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| DH1 Humanity's Shield (5-6-17) | 84 | fan | — |
 
 ## Rules text
 
 Sergeants are skilled at working under commanders and getting the job done no matter their disposition. Before any mission, the Sergeant may make a Challenging (+0) Blather test to fool the Imperial Bureaucracy, fast talk a superior, or convince a Guard Armorer. If successful, they gain a number of credits equal to 50+(50*Degrees of Success) to spend on additional equipment for their squad.
 
-_Source: DH1 Humanity's Shield (5-6-17), p. 84_
+_Source: DH1 Humanity's Shield (5-6-17), p. 84 (fan)_

@@ -16,11 +16,11 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| DH1 Core Rulebook | 115 | Agility 40, Two-Weapon Wielder |
-| RT Core Rulebook | 98 | Agility 40, Two-Weapon Wielder (Ballistic) |
-| DW Core Rulebook | 117 | Agility 40, Two-Weapon Wielder |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| DH1 Core Rulebook | 115 | official | Agility 40, Two-Weapon Wielder |
+| RT Core Rulebook | 98 | official | Agility 40, Two-Weapon Wielder (Ballistic) |
+| DW Core Rulebook | 117 | official | Agility 40, Two-Weapon Wielder |
 
 ## Rules text
 
@@ -34,4 +34,4 @@ The Explorer’s skill with guns is such that he can target two shots on exactly
 
 _Source: RT Core Rulebook, p. 98_
 
-Same text in: DW Core Rulebook p. 117.
+Same text in: DW Core Rulebook, p. 117.

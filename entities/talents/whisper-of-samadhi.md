@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| DH1 The Lathe Worlds | 31 | Int 35, Mimic, Deceive |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| DH1 The Lathe Worlds | 31 | official | Int 35, Mimic, Deceive |
 
 ## Rules text
 

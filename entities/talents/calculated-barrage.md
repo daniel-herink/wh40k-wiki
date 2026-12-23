@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| OW Hammer of The Emperor | 98 | 1 | Intelligence 35 | Ballistic Skill, Knowledge |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| OW Hammer of The Emperor | 98 | official | 1 | Intelligence 35 | Ballistic Skill, Knowledge |
 
 ## Rules text
 

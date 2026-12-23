@@ -13,14 +13,16 @@ sources:
 
 # Traveling the Paths
 
+> **Fan-made:** this talent is not from an official rulebook. It appears only in RT Eldar Character Guide.
+
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT Eldar Character Guide | 43 | Eldar, Purchased 5 Skill, Talent, or Characteristic Advances Relating to Path (Starting Skill and Talents do not count) |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT Eldar Character Guide | 43 | fan | Eldar, Purchased 5 Skill, Talent, or Characteristic Advances Relating to Path (Starting Skill and Talents do not count) |
 
 ## Rules text
 
 Beginning down a path is an incredibly difficult and time consuming process, but once the Outcast begins to embrace and devote themselves towards a path, incredible things can occur. Benefits are gained depending on which “Path of Ages Past” was selected upon character creation. The Outcast gains the ability to choose either the original roll or the reroll when utilizing their “Path of Ages Past” Reroll.
 
-_Source: RT Eldar Character Guide, p. 43_
+_Source: RT Eldar Character Guide, p. 43 (fan)_

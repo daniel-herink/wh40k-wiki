@@ -19,14 +19,14 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 123 | — | Weapon Skill 35 | — |
-| RT Core Rulebook | 107 | — | Weapon Skill 35 | — |
-| DW Core Rulebook | 128 | — | Weapon Skill 35 | — |
-| BC Core Rulebook | 133 | 2 | Weapon Skill 30 | — |
-| OW Core Rulebook | 152 | 2 | Weapon Skill 30 | Weapon Skill, Finesse |
-| DH2 Core Rulebook | 132 | 2 | Weapon Skill 30 | Weapon Skill, Finesse |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH1 Core Rulebook | 123 | official | — | Weapon Skill 35 | — |
+| RT Core Rulebook | 107 | official | — | Weapon Skill 35 | — |
+| DW Core Rulebook | 128 | official | — | Weapon Skill 35 | — |
+| BC Core Rulebook | 133 | official | 2 | Weapon Skill 30 | — |
+| OW Core Rulebook | 152 | official | 2 | Weapon Skill 30 | Weapon Skill, Finesse |
+| DH2 Core Rulebook | 132 | official | 2 | Weapon Skill 30 | Weapon Skill, Finesse |
 
 ## Rules text
 

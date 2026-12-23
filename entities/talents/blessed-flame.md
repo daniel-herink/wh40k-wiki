@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| DH1 Daemon Hunter | 58 | — |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| DH1 Daemon Hunter | 58 | official | — |
 
 ## Rules text
 

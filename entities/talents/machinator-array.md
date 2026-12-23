@@ -17,12 +17,12 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| DH1 The Inquisitor's Handbook | 71 | — |
-| DH1 Ascension | 122 | Mechanicus Implants |
-| RT Core Rulebook | 103 | Mechanicus Implants |
-| DW Core Rulebook | 123 | Mechanicus Implants |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 71 | official | — |
+| DH1 Ascension | 122 | official | Mechanicus Implants |
+| RT Core Rulebook | 103 | official | Mechanicus Implants |
+| DW Core Rulebook | 123 | official | Mechanicus Implants |
 
 ## Rules text
 
@@ -36,7 +36,7 @@ The Throne Agent has returned to the crèches of the Mechanicus so they can brin
 
 _Source: DH1 Ascension, p. 122_
 
-Same text in: RT Core Rulebook p. 103.
+Same text in: RT Core Rulebook, p. 103.
 
 ### Deathwatch
 

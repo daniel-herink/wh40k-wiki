@@ -15,10 +15,10 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| DH1 Core Rulebook | 120 | Frenzy |
-| DW Core Rulebook | 124 | Frenzy |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| DH1 Core Rulebook | 120 | official | Frenzy |
+| DW Core Rulebook | 124 | official | Frenzy |
 
 ## Rules text
 

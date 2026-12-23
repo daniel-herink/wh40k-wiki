@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH2 Core Rulebook | 125 | 2 | Cover-Up, Intelligence 35 | Fellowship, Leadership |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH2 Core Rulebook | 125 | official | 2 | Cover-Up, Intelligence 35 | Fellowship, Leadership |
 
 ## Rules text
 

@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH2 Core Rulebook | 90 | 1 | Willpower 40 | Fellowship, Leadership |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH2 Core Rulebook | 90 | official | 1 | Willpower 40 | Fellowship, Leadership |
 
 ## Rules text
 

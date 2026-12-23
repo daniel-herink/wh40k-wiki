@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| DH1 The Lathe Worlds | 57 | Luminen Shield, Electoo Inductors, Potentia Coil |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| DH1 The Lathe Worlds | 57 | official | Luminen Shield, Electoo Inductors, Potentia Coil |
 
 ## Rules text
 

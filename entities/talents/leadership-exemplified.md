@@ -13,14 +13,16 @@ sources:
 
 # Leadership Exemplified
 
+> **Fan-made:** this talent is not from an official rulebook. It appears only in DH1 Humanity's Shield (5-6-17).
+
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| DH1 Humanity's Shield (5-6-17) | 73 | Leadership Eternal |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| DH1 Humanity's Shield (5-6-17) | 73 | fan | Leadership Eternal |
 
 ## Rules text
 
 The choice selected with the Destined to Lead talent now extends to a range of 5*Fellowship Bonus in meters and may be performed as a Free Action.
 
-_Source: DH1 Humanity's Shield (5-6-17), p. 73_
+_Source: DH1 Humanity's Shield (5-6-17), p. 73 (fan)_

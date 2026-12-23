@@ -19,14 +19,14 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 122 | — | — | — |
-| RT Core Rulebook | 106 | — | — | — |
-| DW Core Rulebook | 126 | — | — | — |
-| BC Core Rulebook | 132 | 1 | None | — |
-| OW Core Rulebook | 151 | 1 | None | Toughness, Defence |
-| DH2 Core Rulebook | 132 | 1 | None | Toughness, Defence |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH1 Core Rulebook | 122 | official | — | — | — |
+| RT Core Rulebook | 106 | official | — | — | — |
+| DW Core Rulebook | 126 | official | — | — | — |
+| BC Core Rulebook | 132 | official | 1 | None | — |
+| OW Core Rulebook | 151 | official | 1 | None | Toughness, Defence |
+| DH2 Core Rulebook | 132 | official | 1 | None | Toughness, Defence |
 
 ## Specialisations
 
@@ -55,7 +55,7 @@ The character’s background, experience, training, exposure, or plain stubbornn
 
 _Source: DW Core Rulebook, p. 126_
 
-Same text in: BC Core Rulebook p. 132; OW Core Rulebook p. 151.
+Same text in: BC Core Rulebook, p. 132; OW Core Rulebook, p. 151.
 
 ### Dark Heresy (2nd ed.)
 

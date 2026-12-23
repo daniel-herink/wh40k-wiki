@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites |
-|---|---|---|---|
-| BC Core Rulebook | 122 | 1 | None |
+| Source | Page | Authority | Tier | Prerequisites |
+|---|---|---|---|---|
+| BC Core Rulebook | 122 | official | 1 | None |
 
 ## Rules text
 

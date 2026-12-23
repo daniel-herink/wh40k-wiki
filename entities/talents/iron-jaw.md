@@ -19,14 +19,14 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 118 | — | Toughness 40 | — |
-| RT Core Rulebook | 101 | — | Toughness 40 | — |
-| DW Core Rulebook | 122 | — | Toughness 40 | — |
-| BC Core Rulebook | 127 | 1 | Toughness 40 | — |
-| OW Core Rulebook | 147 | 1 | Toughness 40 | Toughness, Defence |
-| DH2 Core Rulebook | 129 | 1 | Toughness 40 | Toughness, Defence |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH1 Core Rulebook | 118 | official | — | Toughness 40 | — |
+| RT Core Rulebook | 101 | official | — | Toughness 40 | — |
+| DW Core Rulebook | 122 | official | — | Toughness 40 | — |
+| BC Core Rulebook | 127 | official | 1 | Toughness 40 | — |
+| OW Core Rulebook | 147 | official | 1 | Toughness 40 | Toughness, Defence |
+| DH2 Core Rulebook | 129 | official | 1 | Toughness 40 | Toughness, Defence |
 
 ## Rules text
 
@@ -46,7 +46,7 @@ The character has taken blows from Orks and given back as good as he got. The ch
 
 _Source: DW Core Rulebook, p. 122_
 
-Same text in: BC Core Rulebook p. 127; OW Core Rulebook p. 147.
+Same text in: BC Core Rulebook, p. 127; OW Core Rulebook, p. 147.
 
 ### Dark Heresy (2nd ed.)
 

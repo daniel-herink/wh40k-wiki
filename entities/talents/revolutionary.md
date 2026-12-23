@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites | Career |
-|---|---|---|---|
-| DH1 Ascension | 119 | — | Hierophant, Inquisitor, Interrogator, Judge, Magos, Sage, Primaris Pysker |
+| Source | Page | Authority | Prerequisites | Career |
+|---|---|---|---|---|
+| DH1 Ascension | 119 | official | — | Hierophant, Inquisitor, Interrogator, Judge, Magos, Sage, Primaris Pysker |
 
 ## Rules text
 

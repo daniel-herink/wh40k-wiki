@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT faithandcoin | 78 | Hatred (Any One) |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT faithandcoin | 78 | official | Hatred (Any One) |
 
 ## Rules text
 

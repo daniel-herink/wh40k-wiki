@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT The Soul Reaver | 101 | Chem-Use +20, Scholastic Lore (Chymistry) +20 |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT The Soul Reaver | 101 | official | Chem-Use +20, Scholastic Lore (Chymistry) +20 |
 
 ## Rules text
 

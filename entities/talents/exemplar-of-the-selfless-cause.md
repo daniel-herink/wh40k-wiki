@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT taucharacterguide | 10 | Bonding Ritual, Command +10 |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT taucharacterguide | 10 | official | Bonding Ritual, Command +10 |
 
 ## Rules text
 

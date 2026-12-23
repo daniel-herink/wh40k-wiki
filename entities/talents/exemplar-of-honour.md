@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| DW Core Rulebook | 119 | Adeptus Astartes |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| DW Core Rulebook | 119 | official | Adeptus Astartes |
 
 ## Rules text
 

@@ -19,14 +19,14 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 118 | — | Ballistic Skill 40, Agility 40 | — |
-| RT Core Rulebook | 101 | — | Ballistic Skill 40, Agility 40 | — |
-| DW Core Rulebook | 121 | — | Ballistic Skill 40, Agility 40 | — |
-| BC Core Rulebook | 126 | 2 | Ballistic Skill 40, Agility 40 | — |
-| OW Core Rulebook | 146 | 2 | Ballistic Skill 40, Agility 40 | Ballistic Skill, Finesse |
-| DH2 Core Rulebook | 129 | 2 | Agility 40, Ballistic Skill 40 | Ballistic Skill, Finesse |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH1 Core Rulebook | 118 | official | — | Ballistic Skill 40, Agility 40 | — |
+| RT Core Rulebook | 101 | official | — | Ballistic Skill 40, Agility 40 | — |
+| DW Core Rulebook | 121 | official | — | Ballistic Skill 40, Agility 40 | — |
+| BC Core Rulebook | 126 | official | 2 | Ballistic Skill 40, Agility 40 | — |
+| OW Core Rulebook | 146 | official | 2 | Ballistic Skill 40, Agility 40 | Ballistic Skill, Finesse |
+| DH2 Core Rulebook | 129 | official | 2 | Agility 40, Ballistic Skill 40 | Ballistic Skill, Finesse |
 
 ## Rules text
 
@@ -40,7 +40,7 @@ The Explorer’s prowess with ranged weapons is such that he can still fire accu
 
 _Source: RT Core Rulebook, p. 101_
 
-Same text in: DW Core Rulebook p. 121.
+Same text in: DW Core Rulebook, p. 121.
 
 ### Black Crusade
 
@@ -48,7 +48,7 @@ The character’s prowess with ranged weapons is such that he can still fire acc
 
 _Source: BC Core Rulebook, p. 126_
 
-Same text in: OW Core Rulebook p. 146.
+Same text in: OW Core Rulebook, p. 146.
 
 ### Dark Heresy (2nd ed.)
 

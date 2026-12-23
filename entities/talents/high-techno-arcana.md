@@ -13,11 +13,13 @@ sources:
 
 # High Techno-Arcana
 
+> **Fan-made:** this talent is not from an official rulebook. It appears only in RT The Fringe is Yours.
+
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT The Fringe is Yours | 84 | — |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT The Fringe is Yours | 84 | fan | — |
 
 ## Rules text
 
@@ -37,4 +39,4 @@ MACROTEK The Magi who keep the forges burning, the Macroteks can be said to be t
 
 STATARAGA Unlike the Malagra and Myrmidax who take a more personal approach to warfare, the Magos Stataraga masters the art of rapid charges for his supporting units. Vehicles with the Walker type and Battle Automata within 100m add the Magos Stataraga’s Intelligence Bonus to their charge distance.
 
-_Source: RT The Fringe is Yours, p. 84_
+_Source: RT The Fringe is Yours, p. 84 (fan)_

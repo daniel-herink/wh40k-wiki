@@ -13,11 +13,13 @@ sources:
 
 # Grand Stratagem
 
+> **Fan-made:** this talent is not from an official rulebook. It appears only in RT The Fringe is Yours.
+
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT The Fringe is Yours | 56 | — |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT The Fringe is Yours | 56 | fan | — |
 
 ## Rules text
 
@@ -43,4 +45,4 @@ The character selects a number of allied units equal to his Intelligence bonus. 
 
 A character can have a maximum number of illusory units equal to his Intelligence bonus – no spamming illusions!
 
-_Source: RT The Fringe is Yours, p. 56_
+_Source: RT The Fringe is Yours, p. 56 (fan)_

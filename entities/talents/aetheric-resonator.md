@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| DH1 The Radical's Handbook | 47 | Tech-Priest (Potentia Coil/Electoo Conductor) |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| DH1 The Radical's Handbook | 47 | official | Tech-Priest (Potentia Coil/Electoo Conductor) |
 
 ## Rules text
 

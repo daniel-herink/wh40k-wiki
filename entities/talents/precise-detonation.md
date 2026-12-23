@@ -13,14 +13,16 @@ sources:
 
 # Precise Detonation
 
+> **Fan-made:** this talent is not from an official rulebook. It appears only in DH1 Humanity's Shield (5-6-17).
+
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| DH1 Humanity's Shield (5-6-17) | 69 | Demolitions +20 |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| DH1 Humanity's Shield (5-6-17) | 69 | fan | Demolitions +20 |
 
 ## Rules text
 
 The Breacher makes a Challenging (+0) Demolitions Test before throwing or placing an explosive. If successful, the explosive gains +1 Damage and +1 Penetration for each degree of success when it is set off (if thrown) and +2 damage and +1 Penetration for each degree when it is set off (if placed).
 
-_Source: DH1 Humanity's Shield (5-6-17), p. 69_
+_Source: DH1 Humanity's Shield (5-6-17), p. 69 (fan)_

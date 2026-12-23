@@ -13,11 +13,13 @@ sources:
 
 # Mass Market Negotiations
 
+> **Fan-made:** this talent is not from an official rulebook. It appears only in RT The Fringe is Yours.
+
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT The Fringe is Yours | 40 | Fel 40, Persuasive Charm |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT The Fringe is Yours | 40 | fan | Fel 40, Persuasive Charm |
 
 ## Rules text
 
@@ -25,4 +27,4 @@ Once per mission, before making an Acquisition Test of scale (Significant) or ha
 
 If he succeeds, the Explorer gains a +10 bonus on the Acquisition Test for every Degree of Success this character scores on the Charm Test, to a maximum of +30.
 
-_Source: RT The Fringe is Yours, p. 40_
+_Source: RT The Fringe is Yours, p. 40 (fan)_

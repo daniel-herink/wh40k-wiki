@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| OW Hammer of The Emperor | 98 | 2 | Weapon Skill 40 Weapon Training (Chain) | Weapon Skill, Offence |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| OW Hammer of The Emperor | 98 | official | 2 | Weapon Skill 40 Weapon Training (Chain) | Weapon Skill, Offence |
 
 ## Rules text
 

@@ -19,14 +19,14 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 121 | — | Autosanguine | — |
-| RT Core Rulebook | 105 | — | Autosanguine | — |
-| DW Core Rulebook | 125 | — | Autosanguine | — |
-| BC Core Rulebook | 130 | 2 | Black Blood (Autosanguine) Implants, Mechanicus Implants | — |
-| OW Core Rulebook | 151 | 2 | Autosanguine Implants, Mechanicus Implants | Toughness, Tech |
-| DH2 Core Rulebook | 132 | 2 | Autosanguine Implants, Mechanicus Implants | Toughness, Tech |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH1 Core Rulebook | 121 | official | — | Autosanguine | — |
+| RT Core Rulebook | 105 | official | — | Autosanguine | — |
+| DW Core Rulebook | 125 | official | — | Autosanguine | — |
+| BC Core Rulebook | 130 | official | 2 | Black Blood (Autosanguine) Implants, Mechanicus Implants | — |
+| OW Core Rulebook | 151 | official | 2 | Autosanguine Implants, Mechanicus Implants | Toughness, Tech |
+| DH2 Core Rulebook | 132 | official | 2 | Autosanguine Implants, Mechanicus Implants | Toughness, Tech |
 
 ## Rules text
 
@@ -58,4 +58,4 @@ Through the character’s iron will, he is able to speed the function of his Aut
 
 _Source: OW Core Rulebook, p. 151_
 
-Same text in: DH2 Core Rulebook p. 132.
+Same text in: DH2 Core Rulebook, p. 132.

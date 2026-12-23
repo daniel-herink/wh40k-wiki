@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites | Replaces |
-|---|---|---|---|
-| DH1 Ascension | 109 | Toughness 40, Willpower 40 | Die Hard, Hardy, Iron Jaw, Resistance (Cold, Heat, Poisons), True Grit |
+| Source | Page | Authority | Prerequisites | Replaces |
+|---|---|---|---|---|
+| DH1 Ascension | 109 | official | Toughness 40, Willpower 40 | Die Hard, Hardy, Iron Jaw, Resistance (Cold, Heat, Poisons), True Grit |
 
 ## Rules text
 

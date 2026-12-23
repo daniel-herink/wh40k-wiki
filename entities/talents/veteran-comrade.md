@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| OW Hammer of The Emperor | 106 | 3 | Character Speciality that includes a Comrade | General, Leadership |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| OW Hammer of The Emperor | 106 | official | 3 | Character Speciality that includes a Comrade | General, Leadership |
 
 ## Rules text
 

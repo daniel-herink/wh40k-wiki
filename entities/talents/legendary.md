@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT intothestorm | 90 | — |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT intothestorm | 90 | official | — |
 
 ## Rules text
 

@@ -13,14 +13,16 @@ sources:
 
 # Leadership Eternal
 
+> **Fan-made:** this talent is not from an official rulebook. It appears only in DH1 Humanity's Shield (5-6-17).
+
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| DH1 Humanity's Shield (5-6-17) | 72 | Leadership Unquestioned |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| DH1 Humanity's Shield (5-6-17) | 72 | fan | Leadership Unquestioned |
 
 ## Rules text
 
 The choice Selected with the Destined to Lead talent now extends to a range of 3*Fellowship Bonus in meters and is now a Very Easy (+20) Test.
 
-_Source: DH1 Humanity's Shield (5-6-17), p. 72_
+_Source: DH1 Humanity's Shield (5-6-17), p. 72 (fan)_

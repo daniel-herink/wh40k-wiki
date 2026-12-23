@@ -18,13 +18,13 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 115 | — | Weapon Skill 50 | — |
-| RT Core Rulebook | 97 | — | Weapon Skill 50 | — |
-| DW Core Rulebook | 116 | — | Weapon Skill 50 | — |
-| BC Core Rulebook | 122 | 2 | Weapon Skill 50 | — |
-| OW Core Rulebook | 143 | 2 | Weapon Skill 50 | Weapon Skill, Finesse |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH1 Core Rulebook | 115 | official | — | Weapon Skill 50 | — |
+| RT Core Rulebook | 97 | official | — | Weapon Skill 50 | — |
+| DW Core Rulebook | 116 | official | — | Weapon Skill 50 | — |
+| BC Core Rulebook | 122 | official | 2 | Weapon Skill 50 | — |
+| OW Core Rulebook | 143 | official | 2 | Weapon Skill 50 | Weapon Skill, Finesse |
 
 ## Rules text
 
@@ -40,7 +40,7 @@ The Explorer can land blows precisely where they will inflict the most harm, cut
 
 _Source: RT Core Rulebook, p. 97_
 
-Same text in: DW Core Rulebook p. 116.
+Same text in: DW Core Rulebook, p. 116.
 
 ### Black Crusade
 
@@ -48,4 +48,4 @@ The character can land his blows precisely where they inflict the most harm, cut
 
 _Source: BC Core Rulebook, p. 122_
 
-Same text in: OW Core Rulebook p. 143.
+Same text in: OW Core Rulebook, p. 143.

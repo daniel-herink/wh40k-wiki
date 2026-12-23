@@ -17,12 +17,12 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| DH1 Core Rulebook | 122 | Tech-Priest (Respirator Unit) |
-| DH1 The Radical's Handbook | 148 | — |
-| RT Core Rulebook | 106 | Explorator |
-| DW Core Rulebook | 126 | Mechanicus or Techmarine Implants |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| DH1 Core Rulebook | 122 | official | Tech-Priest (Respirator Unit) |
+| DH1 The Radical's Handbook | 148 | official | — |
+| RT Core Rulebook | 106 | official | Explorator |
+| DW Core Rulebook | 126 | official | Mechanicus or Techmarine Implants |
 
 ## Rules text
 

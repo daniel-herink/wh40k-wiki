@@ -13,14 +13,16 @@ sources:
 
 # Precision Fire
 
+> **Fan-made:** this talent is not from an official rulebook. It appears only in RT Eldar Character Guide.
+
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT Eldar Character Guide | 43 | Eldar, Deadeye Shot, Hip Shooting, Crack Shot |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT Eldar Character Guide | 43 | fan | Eldar, Deadeye Shot, Hip Shooting, Crack Shot |
 
 ## Rules text
 
 With the dwindling numbers of Eldar in the galaxy, accuracy and efficiency in shooting are paramount. Long hours of practice, both intentional and impromptu, have lead to the Outcast possessing an almost preternatural accuracy. The outcast no longer suffers penalties from firing into melee.
 
-_Source: RT Eldar Character Guide, p. 43_
+_Source: RT Eldar Character Guide, p. 43 (fan)_

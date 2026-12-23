@@ -13,14 +13,16 @@ sources:
 
 # Murderous Spectacle
 
+> **Fan-made:** this talent is not from an official rulebook. It appears only in RT The Fringe is Yours.
+
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT The Fringe is Yours | 9 | — |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT The Fringe is Yours | 9 | fan | — |
 
 ## Rules text
 
 When the Harlequin performs a Charge action, he may spend a Fate Point. If he does so, his melee weapon improves its damage characteristic by 1d10. This cannot bring a melee weapon to perform more than three damage die.
 
-_Source: RT The Fringe is Yours, p. 9_
+_Source: RT The Fringe is Yours, p. 9 (fan)_

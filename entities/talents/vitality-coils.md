@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| OW Shield of Humanity | 110 | 3 | Implanted Potentia or Mechanicus Implants, Potentia Coil Induction, Toughness 45 | Toughness, Tech |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| OW Shield of Humanity | 110 | official | 3 | Implanted Potentia or Mechanicus Implants, Potentia Coil Induction, Toughness 45 | Toughness, Tech |
 
 ## Rules text
 

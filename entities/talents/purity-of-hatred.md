@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH2 Dark Heresy Second Edtiion - Enemies Within | 59 | 2 | Hatred (Any) | Offence, Willpower |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH2 Dark Heresy Second Edtiion - Enemies Within | 59 | official | 2 | Hatred (Any) | Offence, Willpower |
 
 ## Specialisations
 

@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT intothestorm | 66 | Ork, Bulging Biceps, Strength 50 |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT intothestorm | 66 | official | Ork, Bulging Biceps, Strength 50 |
 
 ## Rules text
 

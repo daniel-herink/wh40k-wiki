@@ -16,11 +16,11 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| OW Hammer of The Emperor | 103 | 1 | Operate (Any One), Technical Knock | Agility, Tech |
-| DH2 Enemies Without | 65 | 3 | Rank 2 in Survival or any Operate skill, Tech-Use | Perception, Tech |
-| RT The Fringe is Yours | 39 | — | Pilot or Drive (Any), Technical Knock | — |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| OW Hammer of The Emperor | 103 | official | 1 | Operate (Any One), Technical Knock | Agility, Tech |
+| DH2 Enemies Without | 65 | official | 3 | Rank 2 in Survival or any Operate skill, Tech-Use | Perception, Tech |
+| RT The Fringe is Yours | 39 | fan | — | Pilot or Drive (Any), Technical Knock | — |
 
 ## Rules text
 
@@ -38,8 +38,8 @@ Once per round, the character may add +20 to an Operate test (or Survival test i
 
 _Source: DH2 Enemies Without, p. 65_
 
-### Rogue Trader
+### Rogue Trader (fan)
 
 Once per round, the character may choose to add +10 to any Vehicle Movement Combat Action. If the test is failed, his vehicle loses 1 point of Structural Integrity per Degree of Failure.
 
-_Source: RT The Fringe is Yours, p. 39_
+_Source: RT The Fringe is Yours, p. 39 (fan)_

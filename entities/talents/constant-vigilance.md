@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH2 Core Rulebook | 125 | 2 | Awareness +10, Intelligence 35 or Perception 35 | Perception, Defence |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH2 Core Rulebook | 125 | official | 2 | Awareness +10, Intelligence 35 or Perception 35 | Perception, Defence |
 
 ## Specialisations
 

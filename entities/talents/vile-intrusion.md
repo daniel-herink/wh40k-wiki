@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT hostileacquisitions | 34 | Electrograft Use, Mechanicus Implants |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT hostileacquisitions | 34 | official | Electrograft Use, Mechanicus Implants |
 
 ## Rules text
 

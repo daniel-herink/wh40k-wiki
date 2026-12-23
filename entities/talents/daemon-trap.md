@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| DH1 Blood of Martyrs | 106 | Pure Faith, Repel Daemon |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| DH1 Blood of Martyrs | 106 | official | Pure Faith, Repel Daemon |
 
 ## Rules text
 

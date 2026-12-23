@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| OW Shield of Humanity | 104 | 2 | Fellowship 35, Willpower 35, Ministorum Priest | Fellowship, Leadership |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| OW Shield of Humanity | 104 | official | 2 | Fellowship 35, Willpower 35, Ministorum Priest | Fellowship, Leadership |
 
 ## Rules text
 

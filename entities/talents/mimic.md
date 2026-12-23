@@ -19,14 +19,14 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 120 | — | — | — |
-| RT Core Rulebook | 104 | — | — | — |
-| DW Core Rulebook | 124 | — | — | — |
-| BC Core Rulebook | 129 | 1 | None | — |
-| BC Tome of Excess | 66 | 1 | None | — |
-| OW Core Rulebook | 149 | 1 | None | Fellowship, Social |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH1 Core Rulebook | 120 | official | — | — | — |
+| RT Core Rulebook | 104 | official | — | — | — |
+| DW Core Rulebook | 124 | official | — | — | — |
+| BC Core Rulebook | 129 | official | 1 | None | — |
+| BC Tome of Excess | 66 | official | 1 | None | — |
+| OW Core Rulebook | 149 | official | 1 | None | Fellowship, Social |
 
 ## Rules text
 
@@ -52,7 +52,7 @@ Vox synthesisers, training, or innate abilities allow the character to accuratel
 
 _Source: BC Core Rulebook, p. 129_
 
-Same text in: OW Core Rulebook p. 149.
+Same text in: OW Core Rulebook, p. 149.
 
 ### Black Crusade – Tome of Excess
 

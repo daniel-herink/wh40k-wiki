@@ -13,14 +13,16 @@ sources:
 
 # Cybork Supremacy
 
+> **Fan-made:** this talent is not from an official rulebook. It appears only in RT The Fringe is Yours.
+
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT The Fringe is Yours | 76 | — |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT The Fringe is Yours | 76 | fan | — |
 
 ## Rules text
 
 The Ork has become so used to his cybernetics that they are just as ‘ard as he is. Any location covered by a bionic replacement gains a PR35 “shield” that does not overload, representing hits deflecting from heavily armored surfaces and materials.
 
-_Source: RT The Fringe is Yours, p. 76_
+_Source: RT The Fringe is Yours, p. 76 (fan)_

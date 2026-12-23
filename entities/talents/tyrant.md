@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Alignment |
-|---|---|---|---|---|
-| BC Tome of Excess | 53 | 2 | Any Minion of Chaos Talent, Fellowship 35 | Unaligned |
+| Source | Page | Authority | Tier | Prerequisites | Alignment |
+|---|---|---|---|---|---|
+| BC Tome of Excess | 53 | official | 2 | Any Minion of Chaos Talent, Fellowship 35 | Unaligned |
 
 ## Rules text
 

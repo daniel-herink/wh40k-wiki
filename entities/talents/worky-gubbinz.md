@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT intothestorm | 96 | Ork, Tech-Use +10, Willpower 30+ |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT intothestorm | 96 | official | Ork, Tech-Use +10, Willpower 30+ |
 
 ## Rules text
 

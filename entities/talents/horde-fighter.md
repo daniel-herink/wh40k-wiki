@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| OW Enemies of the Imperium | 138 | 2 | Ballistic Skill 35 | Ballistic Skill, Offence |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| OW Enemies of the Imperium | 138 | official | 2 | Ballistic Skill 35 | Ballistic Skill, Offence |
 
 ## Rules text
 

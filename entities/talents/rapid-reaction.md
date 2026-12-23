@@ -18,13 +18,13 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 122 | — | Agility 40 | — |
-| RT Core Rulebook | 106 | — | Agility 40 | — |
-| DW Core Rulebook | 125 | — | Agility 40 | — |
-| BC Core Rulebook | 131 | 2 | Agility 40 | — |
-| OW Core Rulebook | 151 | 2 | Agility 40 | Agility, Fieldcraft |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH1 Core Rulebook | 122 | official | — | Agility 40 | — |
+| RT Core Rulebook | 106 | official | — | Agility 40 | — |
+| DW Core Rulebook | 125 | official | — | Agility 40 | — |
+| BC Core Rulebook | 131 | official | 2 | Agility 40 | — |
+| OW Core Rulebook | 151 | official | 2 | Agility 40 | Agility, Fieldcraft |
 
 ## Rules text
 
@@ -38,7 +38,7 @@ The Explorer has honed his reactions to a razor’s edge, allowing him to act wh
 
 _Source: RT Core Rulebook, p. 106_
 
-Same text in: BC Core Rulebook p. 131; OW Core Rulebook p. 151.
+Same text in: BC Core Rulebook, p. 131; OW Core Rulebook, p. 151.
 
 ### Deathwatch
 

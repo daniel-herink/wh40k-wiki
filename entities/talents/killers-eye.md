@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT hostileacquisitions | 42 | Perception 35 and either Sure Strike or Deadeye Shot |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT hostileacquisitions | 42 | official | Perception 35 and either Sure Strike or Deadeye Shot |
 
 ## Rules text
 

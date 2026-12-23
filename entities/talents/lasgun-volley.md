@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| OW Hammer of The Emperor | 101 | 1 | Ballistic Skill 30, Weapon Training (Las) | Ballistic Skill, General |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| OW Hammer of The Emperor | 101 | official | 1 | Ballistic Skill 30, Weapon Training (Las) | Ballistic Skill, General |
 
 ## Rules text
 

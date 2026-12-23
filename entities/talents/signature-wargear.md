@@ -15,11 +15,11 @@ aliases: ["Signature Wargear (Hero)", "Signature Wargear (Master)"]
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| DW Core Rulebook | 127 | — |
-| DW Core Rulebook (as Signature Wargear (Master)) | 127 | Signature Wargear for the item selected |
-| DW Core Rulebook (as Signature Wargear (Hero)) | 127 | — |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| DW Core Rulebook | 127 | official | — |
+| DW Core Rulebook (as Signature Wargear (Master)) | 127 | official | Signature Wargear for the item selected |
+| DW Core Rulebook (as Signature Wargear (Hero)) | 127 | official | — |
 
 ## Specialisations
 

@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| OW Enemies of the Imperium | 137 | 2 | Ballistic Skill 35, Common Lore (Tech) | Ballistic Skill, Finesse |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| OW Enemies of the Imperium | 137 | official | 2 | Ballistic Skill 35, Common Lore (Tech) | Ballistic Skill, Finesse |
 
 ## Rules text
 

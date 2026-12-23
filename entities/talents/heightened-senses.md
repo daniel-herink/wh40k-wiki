@@ -18,13 +18,13 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 118 | — | — | — |
-| RT Core Rulebook | 101 | — | — | — |
-| DW Core Rulebook | 121 | — | — | — |
-| BC Core Rulebook | 126 | 1 | None | — |
-| OW Core Rulebook | 146 | 1 | None | Perception, Fieldcraft |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH1 Core Rulebook | 118 | official | — | — | — |
+| RT Core Rulebook | 101 | official | — | — | — |
+| DW Core Rulebook | 121 | official | — | — | — |
+| BC Core Rulebook | 126 | official | 1 | None | — |
+| OW Core Rulebook | 146 | official | 1 | None | Perception, Fieldcraft |
 
 ## Specialisations
 
@@ -46,7 +46,7 @@ Either genetics or augmetics have made one of the Explorer’s senses superior t
 
 _Source: RT Core Rulebook, p. 101_
 
-Same text in: DW Core Rulebook p. 121.
+Same text in: DW Core Rulebook, p. 121.
 
 ### Black Crusade
 
@@ -54,4 +54,4 @@ Either genetics or augmetics have rendered one of the character’s senses super
 
 _Source: BC Core Rulebook, p. 126_
 
-Same text in: OW Core Rulebook p. 146.
+Same text in: OW Core Rulebook, p. 146.

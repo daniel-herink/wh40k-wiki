@@ -13,14 +13,16 @@ sources:
 
 # The Right Word
 
+> **Fan-made:** this talent is not from an official rulebook. It appears only in RT The Fringe is Yours.
+
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT The Fringe is Yours | 40 | — |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT The Fringe is Yours | 40 | fan | — |
 
 ## Rules text
 
 As a Full action, the character makes a Challenging (+0) Charm test, opposed by the target's Willpower. If the character succeeds, the character suffers no penalties to further interactions from the Speak Not Unto The Alien trait with the target.
 
-_Source: RT The Fringe is Yours, p. 40_
+_Source: RT The Fringe is Yours, p. 40 (fan)_

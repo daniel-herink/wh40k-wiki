@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH2 Core Rulebook | 90 | 3 | Fated, Intelligence 50, Perception 50, Willpower 55 | Knowledge, Willpower |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH2 Core Rulebook | 90 | official | 3 | Fated, Intelligence 50, Perception 50, Willpower 55 | Knowledge, Willpower |
 
 ## Rules text
 

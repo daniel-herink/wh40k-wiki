@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT faithandcoin | 74 | Intelligence 40, Evaluate +10 |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT faithandcoin | 74 | official | Intelligence 40, Evaluate +10 |
 
 ## Rules text
 

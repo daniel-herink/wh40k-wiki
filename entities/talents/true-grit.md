@@ -19,14 +19,14 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 123 | — | Toughness 40 | — |
-| RT Core Rulebook | 108 | — | Toughness 40 | — |
-| DW Core Rulebook | 129 | — | Toughness 40 | — |
-| BC Core Rulebook | 133 | 3 | Toughness 40 | — |
-| OW Core Rulebook | 153 | 3 | Toughness 40 | Toughness, Defence |
-| DH2 Core Rulebook | 133 | 3 | Toughness 40 | Toughness, Defence |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH1 Core Rulebook | 123 | official | — | Toughness 40 | — |
+| RT Core Rulebook | 108 | official | — | Toughness 40 | — |
+| DW Core Rulebook | 129 | official | — | Toughness 40 | — |
+| BC Core Rulebook | 133 | official | 3 | Toughness 40 | — |
+| OW Core Rulebook | 153 | official | 3 | Toughness 40 | Toughness, Defence |
+| DH2 Core Rulebook | 133 | official | 3 | Toughness 40 | Toughness, Defence |
 
 ## Rules text
 
@@ -56,7 +56,7 @@ The character is able to shrug off wounds that would fell lesser men. Whenever t
 
 _Source: BC Core Rulebook, p. 133_
 
-Same text in: OW Core Rulebook p. 153.
+Same text in: OW Core Rulebook, p. 153.
 
 ### Dark Heresy (2nd ed.)
 

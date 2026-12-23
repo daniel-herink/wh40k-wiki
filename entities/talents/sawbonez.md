@@ -13,14 +13,16 @@ sources:
 
 # Sawbonez
 
+> **Fan-made:** this talent is not from an official rulebook. It appears only in RT The Fringe is Yours.
+
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT The Fringe is Yours | 72 | — |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT The Fringe is Yours | 72 | fan | — |
 
 ## Rules text
 
 The Painboy doubles the amount of wounds healed via the First Aid action, and doubles the damage inflicted for failing to perform the First Aid action.
 
-_Source: RT The Fringe is Yours, p. 72_
+_Source: RT The Fringe is Yours, p. 72 (fan)_

@@ -15,10 +15,10 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT Core Rulebook | 102 | Nerves of Steel |
-| DW Core Rulebook | 122 | Nerves of Steel |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT Core Rulebook | 102 | official | Nerves of Steel |
+| DW Core Rulebook | 122 | official | Nerves of Steel |
 
 ## Rules text
 
@@ -26,4 +26,4 @@ The Explorer has developed a sixth sense about hails of gunfire, allowing him to
 
 _Source: RT Core Rulebook, p. 102_
 
-Same text in: DW Core Rulebook p. 122.
+Same text in: DW Core Rulebook, p. 122.

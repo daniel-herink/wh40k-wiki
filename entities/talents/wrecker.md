@@ -13,14 +13,16 @@ sources:
 
 # Wrecker
 
+> **Fan-made:** this talent is not from an official rulebook. It appears only in RT The Fringe is Yours.
+
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT The Fringe is Yours | 60 | — |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT The Fringe is Yours | 60 | fan | — |
 
 ## Rules text
 
 The Sapper adds her Intelligence Bonus to the Penetration of weapons used against stationary structures and fortifications. If the target fortification is destroyed, the area is considered clear terrain for her allies.
 
-_Source: RT The Fringe is Yours, p. 60_
+_Source: RT The Fringe is Yours, p. 60 (fan)_

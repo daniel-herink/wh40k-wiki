@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| OW Hammer of The Emperor | 101 | 3 | Intelligence 35, Strong Minded | Defence, Intelligence |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| OW Hammer of The Emperor | 101 | official | 3 | Intelligence 35, Strong Minded | Defence, Intelligence |
 
 ## Rules text
 

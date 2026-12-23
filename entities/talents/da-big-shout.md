@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT The Navis Primer | 55 | Ork, The Power of Da Waaagh!, Psy Rating 2, Willpower 35 |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT The Navis Primer | 55 | official | Ork, The Power of Da Waaagh!, Psy Rating 2, Willpower 35 |
 
 ## Rules text
 

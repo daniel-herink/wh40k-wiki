@@ -15,10 +15,10 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT taucharacterguide | 10 | Agility 40, Silent Move +10 |
-| RT Twilight Crusade | 113 | Ag 40, Silent Move +10 |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT taucharacterguide | 10 | official | Agility 40, Silent Move +10 |
+| RT Twilight Crusade | 113 | official | Ag 40, Silent Move +10 |
 
 ## Rules text
 
@@ -28,4 +28,4 @@ Whenever the Explorer strikes an Unaware target, he inflicts additional Damage e
 
 _Source: RT taucharacterguide, p. 10_
 
-Same text in: RT Twilight Crusade p. 113.
+Same text in: RT Twilight Crusade, p. 113.

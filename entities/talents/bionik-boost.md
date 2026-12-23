@@ -13,14 +13,16 @@ sources:
 
 # Bionik Boost
 
+> **Fan-made:** this talent is not from an official rulebook. It appears only in RT The Fringe is Yours.
+
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT The Fringe is Yours | 76 | — |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT The Fringe is Yours | 76 | fan | — |
 
 ## Rules text
 
 The first thing an enterprising Cybork does with his new body is turn off all the power safeties, if there even were any to begin with. As a Half Action, the Cybork may spend a Fate Point and make a Challenging (+0) Tech-Use Test. If he succeeds, he gains either the Unnatural Strength or Unnatural Toughness Trait, or increases their current value by +1. These Traits persist for a number of Rounds equal to his Intelligence Bonus. The Cybork may end the effect at any time. At the end of each Round in which the character allows it to persist, he gains 1 level of Fatigue.
 
-_Source: RT The Fringe is Yours, p. 76_
+_Source: RT The Fringe is Yours, p. 76 (fan)_

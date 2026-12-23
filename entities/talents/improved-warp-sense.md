@@ -15,10 +15,10 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT Core Rulebook | 101 | Warp Sense |
-| DW Core Rulebook | 121 | Warp Sense |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT Core Rulebook | 101 | official | Warp Sense |
+| DW Core Rulebook | 121 | official | Warp Sense |
 
 ## Rules text
 
@@ -26,4 +26,4 @@ The Explorer can now see the warp and physical universe side by side, no longer 
 
 _Source: RT Core Rulebook, p. 101_
 
-Same text in: DW Core Rulebook p. 121.
+Same text in: DW Core Rulebook, p. 121.

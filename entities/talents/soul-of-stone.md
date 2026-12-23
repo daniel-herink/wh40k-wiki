@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites | Replaces |
-|---|---|---|---|
-| DH1 Ascension | 110 | Willpower 40 | Armour of Contempt, Fearless, Insanely Faithful, Jaded, Resistance (Fear), Unshakeable Faith |
+| Source | Page | Authority | Prerequisites | Replaces |
+|---|---|---|---|---|
+| DH1 Ascension | 110 | official | Willpower 40 | Armour of Contempt, Fearless, Insanely Faithful, Jaded, Resistance (Fear), Unshakeable Faith |
 
 ## Rules text
 

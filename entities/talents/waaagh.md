@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT intothestorm | 66 | Ork, Berserk Charge, Furious Assault, Weapon Skill 40 |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT intothestorm | 66 | official | Ork, Berserk Charge, Furious Assault, Weapon Skill 40 |
 
 ## Rules text
 

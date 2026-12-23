@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT faithandcoin | 72 | Psyniscience |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT faithandcoin | 72 | official | Psyniscience |
 
 ## Rules text
 

@@ -19,14 +19,14 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 120 | — | — | — |
-| RT Core Rulebook | 104 | — | — | — |
-| DW Core Rulebook | 124 | — | — | — |
-| BC Core Rulebook | 129 | 2 | None | — |
-| BC Tome of Excess | 66 | 2 | None | — |
-| OW Core Rulebook | 150 | 2 | None | Willpower, Defence |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH1 Core Rulebook | 120 | official | — | — | — |
+| RT Core Rulebook | 104 | official | — | — | — |
+| DW Core Rulebook | 124 | official | — | — | — |
+| BC Core Rulebook | 129 | official | 2 | None | — |
+| BC Tome of Excess | 66 | official | 2 | None | — |
+| OW Core Rulebook | 150 | official | 2 | None | Willpower, Defence |
 
 ## Rules text
 
@@ -52,7 +52,7 @@ Long years on the battlefield enable the character to remain calm as fire rains 
 
 _Source: BC Core Rulebook, p. 129_
 
-Same text in: OW Core Rulebook p. 150.
+Same text in: OW Core Rulebook, p. 150.
 
 ### Black Crusade – Tome of Excess
 

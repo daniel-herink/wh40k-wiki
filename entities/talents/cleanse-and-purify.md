@@ -17,12 +17,12 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 114 | — | Basic Weapon Training (Flame) talent | — |
-| RT Core Rulebook | 96 | — | Flame Weapons Training (Universal) Talent | — |
-| DW Core Rulebook | 116 | — | Basic Weapons Training (Flame) Talent or equivalent | — |
-| OW Hammer of The Emperor | 98 | 2 | Willpower 35, Weapon Training (Flame) | Offence, Willpower |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH1 Core Rulebook | 114 | official | — | Basic Weapon Training (Flame) talent | — |
+| RT Core Rulebook | 96 | official | — | Flame Weapons Training (Universal) Talent | — |
+| DW Core Rulebook | 116 | official | — | Basic Weapons Training (Flame) Talent or equivalent | — |
+| OW Hammer of The Emperor | 98 | official | 2 | Willpower 35, Weapon Training (Flame) | Offence, Willpower |
 
 ## Rules text
 

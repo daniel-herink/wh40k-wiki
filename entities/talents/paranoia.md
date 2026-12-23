@@ -18,13 +18,13 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 120 | — | — | — |
-| RT Core Rulebook | 104 | — | — | — |
-| DW Core Rulebook | 124 | — | — | — |
-| BC Core Rulebook | 130 | 2 | None | — |
-| OW Core Rulebook | 150 | 2 | None | Perception, Fieldcraft |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH1 Core Rulebook | 120 | official | — | — | — |
+| RT Core Rulebook | 104 | official | — | — | — |
+| DW Core Rulebook | 124 | official | — | — | — |
+| BC Core Rulebook | 130 | official | 2 | None | — |
+| OW Core Rulebook | 150 | official | 2 | None | Perception, Fieldcraft |
 
 ## Rules text
 
@@ -38,7 +38,7 @@ The Explorer knows that danger lurks behind every corner and knows the galaxy wi
 
 _Source: RT Core Rulebook, p. 104_
 
-Same text in: DW Core Rulebook p. 124; OW Core Rulebook p. 150.
+Same text in: DW Core Rulebook, p. 124; OW Core Rulebook, p. 150.
 
 ### Black Crusade
 

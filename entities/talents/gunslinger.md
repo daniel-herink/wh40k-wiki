@@ -18,13 +18,13 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 117 | — | Ballistic Skill 40, Two-Weapon Wielder | — |
-| RT Core Rulebook | 100 | — | Ballistic Skill 40, Two-Weapon Wielder | — |
-| DW Core Rulebook | 120 | — | Ballistic Skill 40, Two-Weapon Wielder | — |
-| BC Core Rulebook | 126 | 3 | Ballistic Skill 40, Two-Weapon Wielder | — |
-| OW Core Rulebook | 145 | 3 | Ballistic Skill 40, Two-Weapon Wielder (Ranged) | Ballistic Skill, Finesse |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH1 Core Rulebook | 117 | official | — | Ballistic Skill 40, Two-Weapon Wielder | — |
+| RT Core Rulebook | 100 | official | — | Ballistic Skill 40, Two-Weapon Wielder | — |
+| DW Core Rulebook | 120 | official | — | Ballistic Skill 40, Two-Weapon Wielder | — |
+| BC Core Rulebook | 126 | official | 3 | Ballistic Skill 40, Two-Weapon Wielder | — |
+| OW Core Rulebook | 145 | official | 3 | Ballistic Skill 40, Two-Weapon Wielder (Ranged) | Ballistic Skill, Finesse |
 
 ## Rules text
 
@@ -38,7 +38,7 @@ The Explorer has trained with pistols for so long that they are like extensions 
 
 _Source: RT Core Rulebook, p. 100_
 
-Same text in: DW Core Rulebook p. 120.
+Same text in: DW Core Rulebook, p. 120.
 
 ### Black Crusade
 
@@ -46,4 +46,4 @@ The character has trained with pistols for so long that they are like extensions
 
 _Source: BC Core Rulebook, p. 126_
 
-Same text in: OW Core Rulebook p. 145.
+Same text in: OW Core Rulebook, p. 145.

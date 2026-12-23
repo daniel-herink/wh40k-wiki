@@ -13,14 +13,16 @@ sources:
 
 # Gravity Wave Projection
 
+> **Fan-made:** this talent is not from an official rulebook. It appears only in RT The Fringe is Yours.
+
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT The Fringe is Yours | 39 | — |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT The Fringe is Yours | 39 | fan | — |
 
 ## Rules text
 
 If the character’s voidship possesses a Prow Deflector, the character may perform a Challenging (+0) Pilot (Spacecraft)+Maneuverability test as an Extended Action. If this test is successful, the character causes all enemy voidships within the front arc of the voidship to be pushed back 1d5 meters, as he has realigned the Deflector to shunt away enemy vessels. The vessel is shunted 1d5-1, minimum 1, if the target is a cruiser or battlecruiser, and 1d5-2, minimum 1, if the target is a grand cruiser or battleship.
 
-_Source: RT The Fringe is Yours, p. 39_
+_Source: RT The Fringe is Yours, p. 39 (fan)_

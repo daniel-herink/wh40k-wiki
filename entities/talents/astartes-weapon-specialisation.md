@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| DW Core Rulebook | 114 | Adeptus Astartes, Astartes Weapon Training |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| DW Core Rulebook | 114 | official | Adeptus Astartes, Astartes Weapon Training |
 
 ## Rules text
 

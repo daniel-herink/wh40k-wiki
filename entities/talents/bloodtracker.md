@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT Core Rulebook | 96 | — |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT Core Rulebook | 96 | official | — |
 
 ## Rules text
 

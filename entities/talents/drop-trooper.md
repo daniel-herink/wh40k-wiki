@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| OW Hammer of The Emperor | 99 | 1 | Operate (Aeronautica) | Agility, Tech |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| OW Hammer of The Emperor | 99 | official | 1 | Operate (Aeronautica) | Agility, Tech |
 
 ## Rules text
 

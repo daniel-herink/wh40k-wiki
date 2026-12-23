@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT taucharacterguide | 26 | Agility 45, Talented (Pilot) |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT taucharacterguide | 26 | official | Agility 45, Talented (Pilot) |
 
 ## Rules text
 

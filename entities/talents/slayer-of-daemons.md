@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| DW Core Rulebook | 127 | — |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| DW Core Rulebook | 127 | official | — |
 
 ## Rules text
 

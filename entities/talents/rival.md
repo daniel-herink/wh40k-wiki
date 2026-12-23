@@ -19,14 +19,14 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| DH1 Ascension | 114 | — |
-| DH1 The Radical's Handbook | 147 | — |
-| RT Core Rulebook | 107 | — |
-| RT The Navis Primer | 57 | — |
-| RT intothestorm | 66 | — |
-| DW Core Rulebook | 126 | — |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| DH1 Ascension | 114 | official | — |
+| DH1 The Radical's Handbook | 147 | official | — |
+| RT Core Rulebook | 107 | official | — |
+| RT The Navis Primer | 57 | official | — |
+| RT intothestorm | 66 | official | — |
+| DW Core Rulebook | 126 | official | — |
 
 ## Specialisations
 
@@ -43,7 +43,7 @@ Essentially the opposite of Peer, this Talent represents aggressive competition 
 
 _Source: DH1 Ascension, p. 114_
 
-Same text in: DH1 The Radical's Handbook p. 147; RT Core Rulebook p. 107; DW Core Rulebook p. 126.
+Same text in: DH1 The Radical's Handbook, p. 147; RT Core Rulebook, p. 107; DW Core Rulebook, p. 126.
 
 ### Rogue Trader – The Navis Primer
 

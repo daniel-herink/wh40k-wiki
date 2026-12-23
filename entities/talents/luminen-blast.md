@@ -19,14 +19,14 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 118 | — | Tech-Priest (Electoo inductor/Potentia coil) | — |
-| RT Core Rulebook | 102 | — | Mechanicus Implants | — |
-| DW Core Rulebook | 122 | — | Techmarine or Mechanicus Implants | — |
-| BC Core Rulebook | 128 | 3 | Luminen Shock, Luminen Capacitors, Mechanicus Implants | — |
-| OW Core Rulebook | 148 | 3 | Luminen Shock, Luminen Capacitors, Mechanicus Implants | Ballistic Skill, Tech |
-| DH2 Core Rulebook | 130 | 3 | Luminen Shock, Luminen Capacitors, Mechanicus Implants | Ballistic Skill, Tech |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH1 Core Rulebook | 118 | official | — | Tech-Priest (Electoo inductor/Potentia coil) | — |
+| RT Core Rulebook | 102 | official | — | Mechanicus Implants | — |
+| DW Core Rulebook | 122 | official | — | Techmarine or Mechanicus Implants | — |
+| BC Core Rulebook | 128 | official | 3 | Luminen Shock, Luminen Capacitors, Mechanicus Implants | — |
+| OW Core Rulebook | 148 | official | 3 | Luminen Shock, Luminen Capacitors, Mechanicus Implants | Ballistic Skill, Tech |
+| DH2 Core Rulebook | 130 | official | 3 | Luminen Shock, Luminen Capacitors, Mechanicus Implants | Ballistic Skill, Tech |
 
 ## Rules text
 

@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH2 Enemies Without | 64 | 2 | Int 40 | Knowledge, Perception |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH2 Enemies Without | 64 | official | 2 | Int 40 | Knowledge, Perception |
 
 ## Rules text
 

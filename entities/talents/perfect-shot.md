@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| DH1 Ascension | 123 | Vindicare Assassin, BS 60 |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| DH1 Ascension | 123 | official | Vindicare Assassin, BS 60 |
 
 ## Rules text
 

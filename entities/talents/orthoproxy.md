@@ -18,13 +18,13 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 120 | — | — | — |
-| RT Core Rulebook | 104 | — | — | — |
-| DW Core Rulebook | 124 | — | — | — |
-| BC Core Rulebook | 129 | 1 | None | — |
-| OW Core Rulebook | 150 | 1 | None | Willpower, Tech |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH1 Core Rulebook | 120 | official | — | — | — |
+| RT Core Rulebook | 104 | official | — | — | — |
+| DW Core Rulebook | 124 | official | — | — | — |
+| BC Core Rulebook | 129 | official | 1 | None | — |
+| OW Core Rulebook | 150 | official | 1 | None | Willpower, Tech |
 
 ## Rules text
 
@@ -38,7 +38,7 @@ A liturgical circuit has been implanted within the Explorer’s skull, allowing 
 
 _Source: RT Core Rulebook, p. 104_
 
-Same text in: DW Core Rulebook p. 124.
+Same text in: DW Core Rulebook, p. 124.
 
 ### Black Crusade
 
@@ -46,4 +46,4 @@ Either part of the character’s brain has been removed or an inhibitor such as 
 
 _Source: BC Core Rulebook, p. 129_
 
-Same text in: OW Core Rulebook p. 150.
+Same text in: OW Core Rulebook, p. 150.

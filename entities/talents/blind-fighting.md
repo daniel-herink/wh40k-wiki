@@ -19,14 +19,14 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 114 | — | Perception 30 | — |
-| RT Core Rulebook | 96 | — | Perception 30 | — |
-| DW Core Rulebook | 115 | — | Perception 30 | — |
-| BC Core Rulebook | 121 | 1 | Perception 30 | — |
-| OW Core Rulebook | 142 | 1 | Perception 30 | Perception, Fieldcraft |
-| DH2 Core Rulebook | 124 | 1 | Perception 30 | Perception, Fieldcraft |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH1 Core Rulebook | 114 | official | — | Perception 30 | — |
+| RT Core Rulebook | 96 | official | — | Perception 30 | — |
+| DW Core Rulebook | 115 | official | — | Perception 30 | — |
+| BC Core Rulebook | 121 | official | 1 | Perception 30 | — |
+| OW Core Rulebook | 142 | official | 1 | Perception 30 | Perception, Fieldcraft |
+| DH2 Core Rulebook | 124 | official | 1 | Perception 30 | Perception, Fieldcraft |
 
 ## Rules text
 
@@ -40,7 +40,7 @@ Years of practice and development of the Explorer’s other senses allows him to
 
 _Source: RT Core Rulebook, p. 96_
 
-Same text in: DW Core Rulebook p. 115.
+Same text in: DW Core Rulebook, p. 115.
 
 ### Black Crusade
 
@@ -48,7 +48,7 @@ Years of practice and development of other senses allows the character to fight 
 
 _Source: BC Core Rulebook, p. 121_
 
-Same text in: OW Core Rulebook p. 142.
+Same text in: OW Core Rulebook, p. 142.
 
 ### Dark Heresy (2nd ed.)
 

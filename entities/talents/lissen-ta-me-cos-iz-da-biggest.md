@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT intothestorm | 66 | Ork, Might Makes Right, Intimidate +10 |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT intothestorm | 66 | official | Ork, Might Makes Right, Intimidate +10 |
 
 ## Rules text
 

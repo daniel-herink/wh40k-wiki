@@ -17,12 +17,12 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DW Core Rulebook | 114 | — | Techmarine | — |
-| BC Core Rulebook | 119 | 2 | Intelligence 35, Tech-Use, Trade (Armourer) | — |
-| OW Core Rulebook | 141 | 2 | Intelligence 35, Tech-Use, Trade (Armourer) | Intelligence, Tech |
-| DH2 Core Rulebook | 124 | 2 | Intelligence 35, Tech-Use, Trade (Armourer) | Intelligence, Tech |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DW Core Rulebook | 114 | official | — | Techmarine | — |
+| BC Core Rulebook | 119 | official | 2 | Intelligence 35, Tech-Use, Trade (Armourer) | — |
+| OW Core Rulebook | 141 | official | 2 | Intelligence 35, Tech-Use, Trade (Armourer) | Intelligence, Tech |
+| DH2 Core Rulebook | 124 | official | 2 | Intelligence 35, Tech-Use, Trade (Armourer) | Intelligence, Tech |
 
 ## Rules text
 
@@ -36,7 +36,7 @@ The character is a skilled armourer and constantly tinkers and improves his armo
 
 _Source: BC Core Rulebook, p. 119_
 
-Same text in: OW Core Rulebook p. 141.
+Same text in: OW Core Rulebook, p. 141.
 
 ### Dark Heresy (2nd ed.)
 

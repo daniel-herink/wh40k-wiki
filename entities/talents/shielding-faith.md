@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH2 Dark Heresy Second Edtiion - Enemies Within | 40 | 1 | Deny the Witch | Willpower, Defence |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH2 Dark Heresy Second Edtiion - Enemies Within | 40 | official | 1 | Deny the Witch | Willpower, Defence |
 
 ## Rules text
 

@@ -13,14 +13,16 @@ sources:
 
 # Prophet of the Old Ones
 
+> **Fan-made:** this talent is not from an official rulebook. It appears only in RT The Fringe is Yours.
+
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT The Fringe is Yours | 26 | — |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT The Fringe is Yours | 26 | fan | — |
 
 ## Rules text
 
 At the start of a session, the character may spend a fate point and one hour to meditate on his future foes. He may select a Hatred to apply to himself and allies within 5x Willpower Bonus in meters for that session.
 
-_Source: RT The Fringe is Yours, p. 26_
+_Source: RT The Fringe is Yours, p. 26 (fan)_

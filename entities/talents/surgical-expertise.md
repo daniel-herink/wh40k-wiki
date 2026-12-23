@@ -13,14 +13,16 @@ sources:
 
 # Surgical Expertise
 
+> **Fan-made:** this talent is not from an official rulebook. It appears only in DH1 Humanity's Shield (5-6-17).
+
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| DH1 Humanity's Shield (5-6-17) | 77 | Master Chirurgeon |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| DH1 Humanity's Shield (5-6-17) | 77 | fan | Master Chirurgeon |
 
 ## Rules text
 
 The Medic has learned and mastered the art of surgery. Whenever they use Medicae to treat Critical Wounds, they may be treated as normal wounds for the purpose of determining how many are restored. This also removes any critical effects (provided limbs are available to be reattached, skin is able to be sewn up, etc.).
 
-_Source: DH1 Humanity's Shield (5-6-17), p. 77_
+_Source: DH1 Humanity's Shield (5-6-17), p. 77 (fan)_

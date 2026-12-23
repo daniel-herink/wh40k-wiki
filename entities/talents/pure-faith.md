@@ -16,11 +16,11 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| DH1 The Inquisitor's Handbook | 51 | — |
-| DH1 Blood of Martyrs | 102 | — |
-| RT Core Rulebook | 105 | — |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 51 | official | — |
+| DH1 Blood of Martyrs | 102 | official | — |
+| RT Core Rulebook | 105 | official | — |
 
 ## Rules text
 

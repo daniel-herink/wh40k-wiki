@@ -15,10 +15,10 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| DH1 Core Rulebook | 114 | Willpower 40 |
-| RT Core Rulebook | 95 | Willpower 40 |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| DH1 Core Rulebook | 114 | official | Willpower 40 |
+| RT Core Rulebook | 95 | official | Willpower 40 |
 
 ## Rules text
 

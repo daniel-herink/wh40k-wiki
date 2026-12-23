@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH2 Enemies Beyond | 62 | 2 | Resistance (Fear), Jaded | Defence, Willpower |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH2 Enemies Beyond | 62 | official | 2 | Resistance (Fear), Jaded | Defence, Willpower |
 
 ## Rules text
 

@@ -16,11 +16,11 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| BC Core Rulebook | 129 | 3 | Willpower 50, Toughness 50 | — |
-| OW Core Rulebook | 150 | 3 | Willpower 50, Toughness 50 | Toughness, Defence |
-| DH2 Core Rulebook | 131 | 3 | Willpower 50, Toughness 50 | Toughness, Defence |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| BC Core Rulebook | 129 | official | 3 | Willpower 50, Toughness 50 | — |
+| OW Core Rulebook | 150 | official | 3 | Willpower 50, Toughness 50 | Toughness, Defence |
+| DH2 Core Rulebook | 131 | official | 3 | Willpower 50, Toughness 50 | Toughness, Defence |
 
 ## Rules text
 
@@ -28,7 +28,7 @@ The character’s will or devotion to the gods can sustain him when his flesh fa
 
 _Source: BC Core Rulebook, p. 129_
 
-Same text in: OW Core Rulebook p. 150.
+Same text in: OW Core Rulebook, p. 150.
 
 ### Dark Heresy (2nd ed.)
 

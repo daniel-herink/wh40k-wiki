@@ -16,11 +16,11 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 115 | — | — | — |
-| RT Core Rulebook | 97 | — | — | — |
-| DH2 Enemies Beyond | 61 | 3 | Hardened Soul, 20 Corruption points | Toughness, Willpower |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH1 Core Rulebook | 115 | official | — | — | — |
+| RT Core Rulebook | 97 | official | — | — | — |
+| DH2 Enemies Beyond | 61 | official | 3 | Hardened Soul, 20 Corruption points | Toughness, Willpower |
 
 ## Rules text
 

@@ -15,10 +15,10 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| OW Hammer of The Emperor | 97 | 1 | Stealth | Agility, Fieldcraft |
-| RT Fear and Loathing 1.5.2 | 8 | — | — | — |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| OW Hammer of The Emperor | 97 | official | 1 | Stealth | Agility, Fieldcraft |
+| RT Fear and Loathing 1.5.2 | 8 | fan | — | — | — |
 
 ## Rules text
 
@@ -28,8 +28,8 @@ This character’s attacks against Unaware Targets inflict 1 additional Damage f
 
 _Source: OW Hammer of The Emperor, p. 97_
 
-### Rogue Trader
+### Rogue Trader (fan)
 
 This character’s attacks against Unaware Targets inflict 1 additional Damage for every 2 Degrees of Success on the Weapon Skill or Ballistic Skill Test beyond the first.
 
-_Source: RT Fear and Loathing 1.5.2, p. 8_
+_Source: RT Fear and Loathing 1.5.2, p. 8 (fan)_

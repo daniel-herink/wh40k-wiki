@@ -15,10 +15,10 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| DH1 The Inquisitor's Handbook | 52 | Pure Faith |
-| RT Core Rulebook | 105 | Pure Faith |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 52 | official | Pure Faith |
+| RT Core Rulebook | 105 | official | Pure Faith |
 
 ## Rules text
 

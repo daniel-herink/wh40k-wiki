@@ -18,13 +18,13 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 115 | — | Ballistic Skill 30 | — |
-| RT Core Rulebook | 97 | — | Ballistic Skill 30 | — |
-| DW Core Rulebook | 116 | — | Ballistic Skill 30 | — |
-| BC Core Rulebook | 123 | 1 | Ballistic Skill 30 | — |
-| OW Core Rulebook | 143 | 1 | Ballistic Skill 30 | Ballistic Skill, Finesse |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH1 Core Rulebook | 115 | official | — | Ballistic Skill 30 | — |
+| RT Core Rulebook | 97 | official | — | Ballistic Skill 30 | — |
+| DW Core Rulebook | 116 | official | — | Ballistic Skill 30 | — |
+| BC Core Rulebook | 123 | official | 1 | Ballistic Skill 30 | — |
+| OW Core Rulebook | 143 | official | 1 | Ballistic Skill 30 | Ballistic Skill, Finesse |
 
 ## Rules text
 
@@ -38,7 +38,7 @@ The Explorer’s rock-steady hand and hawk-like eyesight make him a dreaded mark
 
 _Source: RT Core Rulebook, p. 97_
 
-Same text in: DW Core Rulebook p. 116.
+Same text in: DW Core Rulebook, p. 116.
 
 ### Black Crusade
 
@@ -46,4 +46,4 @@ The character’s rock-steady hand and hawk-like eyesight make him a dreaded mar
 
 _Source: BC Core Rulebook, p. 123_
 
-Same text in: OW Core Rulebook p. 143.
+Same text in: OW Core Rulebook, p. 143.

@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites | Career |
-|---|---|---|---|
-| DH1 Ascension | 115 | — | Inquisitor |
+| Source | Page | Authority | Prerequisites | Career |
+|---|---|---|---|---|
+| DH1 Ascension | 115 | official | — | Inquisitor |
 
 ## Rules text
 

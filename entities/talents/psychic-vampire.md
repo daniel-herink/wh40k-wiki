@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| DH1 Disciples of The Dark Gods | 27 | Psy Rating 4, 30+ Corruption Points (if a Player Character), one or more Psychic Powers that can be used to directly kill with psychic energy (Bio-Lightning, Blood Boil, Psychic Blade, Soul Killer, etc.) |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| DH1 Disciples of The Dark Gods | 27 | official | Psy Rating 4, 30+ Corruption Points (if a Player Character), one or more Psychic Powers that can be used to directly kill with psychic energy (Bio-Lightning, Blood Boil, Psychic Blade, Soul Killer, etc.) |
 
 ## Rules text
 

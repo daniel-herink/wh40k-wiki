@@ -16,11 +16,11 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| DH1 Core Rulebook | 119 | Tech-Priest (Potentia coil) |
-| RT Core Rulebook | 103 | Mechanicus Implants |
-| DW Core Rulebook | 123 | Mechanicus Implants |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| DH1 Core Rulebook | 119 | official | Tech-Priest (Potentia coil) |
+| RT Core Rulebook | 103 | official | Mechanicus Implants |
+| DW Core Rulebook | 123 | official | Mechanicus Implants |
 
 ## Rules text
 

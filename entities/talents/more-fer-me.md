@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT intothestorm | 66 | Ork, Weapon Skill 40 |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT intothestorm | 66 | official | Ork, Weapon Skill 40 |
 
 ## Rules text
 

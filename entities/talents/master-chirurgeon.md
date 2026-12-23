@@ -18,13 +18,13 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 119 | — | Medicae +10 | — |
-| RT Core Rulebook | 103 | — | Medicae +10 | — |
-| DW Core Rulebook | 123 | — | Medicae +10 | — |
-| BC Core Rulebook | 128 | 3 | Medicae +10 | — |
-| OW Core Rulebook | 149 | 3 | Medicae +10 | Intelligence, Fieldcraft |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH1 Core Rulebook | 119 | official | — | Medicae +10 | — |
+| RT Core Rulebook | 103 | official | — | Medicae +10 | — |
+| DW Core Rulebook | 123 | official | — | Medicae +10 | — |
+| BC Core Rulebook | 128 | official | 3 | Medicae +10 | — |
+| OW Core Rulebook | 149 | official | 3 | Medicae +10 | Intelligence, Fieldcraft |
 
 ## Rules text
 

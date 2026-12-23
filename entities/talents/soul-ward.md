@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH2 Enemies Beyond | 37 | 3 | Strong Minded, Willpower 50 | Defence, Willpower |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH2 Enemies Beyond | 37 | official | 3 | Strong Minded, Willpower 50 | Defence, Willpower |
 
 ## Rules text
 

@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT intothestorm | 93 | Ork, Concealment +10, Silent Move +10 |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT intothestorm | 93 | official | Ork, Concealment +10, Silent Move +10 |
 
 ## Rules text
 

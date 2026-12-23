@@ -19,14 +19,14 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 117 | — | Toughness 40 | — |
-| RT Core Rulebook | 100 | — | Toughness 40 | — |
-| DW Core Rulebook | 120 | — | Toughness 40 | — |
-| BC Core Rulebook | 126 | 2 | Toughness 40 | — |
-| OW Core Rulebook | 146 | 2 | Toughness 40 | Toughness, Defence |
-| DH2 Core Rulebook | 129 | 2 | Toughness 40 | Toughness, Defence |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH1 Core Rulebook | 117 | official | — | Toughness 40 | — |
+| RT Core Rulebook | 100 | official | — | Toughness 40 | — |
+| DW Core Rulebook | 120 | official | — | Toughness 40 | — |
+| BC Core Rulebook | 126 | official | 2 | Toughness 40 | — |
+| OW Core Rulebook | 146 | official | 2 | Toughness 40 | Toughness, Defence |
+| DH2 Core Rulebook | 129 | official | 2 | Toughness 40 | Toughness, Defence |
 
 ## Rules text
 
@@ -52,7 +52,7 @@ The character’s constitution rebounds quickly from shock or injury. When under
 
 _Source: BC Core Rulebook, p. 126_
 
-Same text in: OW Core Rulebook p. 146.
+Same text in: OW Core Rulebook, p. 146.
 
 ### Dark Heresy (2nd ed.)
 

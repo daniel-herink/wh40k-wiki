@@ -17,12 +17,12 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| RT Core Rulebook | 103 | — | Tech-Use +20, Mechanicus or Explorator Implants | — |
-| DW Core Rulebook | 124 | — | Tech Use +20, Mechanicus or Techmarine Implants | — |
-| BC Core Rulebook | 128 | 3 | Tech Use +20, Mechanicus Implants | — |
-| OW Core Rulebook | 149 | 3 | Tech Use +20, Mechanicus Implants | Intelligence, Tech |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| RT Core Rulebook | 103 | official | — | Tech-Use +20, Mechanicus or Explorator Implants | — |
+| DW Core Rulebook | 124 | official | — | Tech Use +20, Mechanicus or Techmarine Implants | — |
+| BC Core Rulebook | 128 | official | 3 | Tech Use +20, Mechanicus Implants | — |
+| OW Core Rulebook | 149 | official | 3 | Tech Use +20, Mechanicus Implants | Intelligence, Tech |
 
 ## Rules text
 

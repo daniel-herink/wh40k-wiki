@@ -13,14 +13,16 @@ sources:
 
 # Bionik Kalibrashuns
 
+> **Fan-made:** this talent is not from an official rulebook. It appears only in RT The Fringe is Yours.
+
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT The Fringe is Yours | 76 | — |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT The Fringe is Yours | 76 | fan | — |
 
 ## Rules text
 
 Orks love a good upgrade just as anyone else. All of the Cybork’s cybernetics count as being one level of Craftsmanship higher than their base Craftsmanship (so for instance, a Poor Craftsmanship bionic arm would become Common Craftsmanship, or a Good Craftsmanship limb would become Best Craftsmanship).
 
-_Source: RT The Fringe is Yours, p. 76_
+_Source: RT The Fringe is Yours, p. 76 (fan)_

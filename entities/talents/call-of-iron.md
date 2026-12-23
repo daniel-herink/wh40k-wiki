@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites | Replaces |
-|---|---|---|---|
-| DH1 Ascension | 107 | Mechanicus Implants | Ferric Lure, Ferric Summons |
+| Source | Page | Authority | Prerequisites | Replaces |
+|---|---|---|---|---|
+| DH1 Ascension | 107 | official | Mechanicus Implants | Ferric Lure, Ferric Summons |
 
 ## Rules text
 

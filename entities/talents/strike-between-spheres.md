@@ -13,14 +13,16 @@ sources:
 
 # Strike Between Spheres
 
+> **Fan-made:** this talent is not from an official rulebook. It appears only in RT The Fringe is Yours.
+
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT The Fringe is Yours | 39 | — |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT The Fringe is Yours | 39 | fan | — |
 
 ## Rules text
 
 When piloting a starship, the character may choose to perform a Maneuver Action followed by Extended Actions, or perform Extended Actions followed by a Maneuver Action.
 
-_Source: RT The Fringe is Yours, p. 39_
+_Source: RT The Fringe is Yours, p. 39 (fan)_

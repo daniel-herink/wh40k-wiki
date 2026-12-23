@@ -16,11 +16,11 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| DH1 Ascension | 122 | Machinator Array |
-| RT Core Rulebook | 99 | Machinator Array |
-| DW Core Rulebook | 118 | Machinator Array |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| DH1 Ascension | 122 | official | Machinator Array |
+| RT Core Rulebook | 99 | official | Machinator Array |
+| DW Core Rulebook | 118 | official | Machinator Array |
 
 ## Rules text
 

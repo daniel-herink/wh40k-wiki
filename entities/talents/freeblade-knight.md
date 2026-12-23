@@ -13,14 +13,16 @@ sources:
 
 # Freeblade Knight
 
+> **Fan-made:** this talent is not from an official rulebook. It appears only in RT The Fringe is Yours.
+
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT The Fringe is Yours | 107 | Freeblade Knight |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT The Fringe is Yours | 107 | fan | Freeblade Knight |
 
 ## Rules text
 
 The character is alone in the galaxy, and must be resourceful to keep his Knight repaired and armed. The character gains a +20 to his Acquisition tests to obtain Knight-class weapons and equipment. This bonus does NOT apply to Acquisition Tests for new Knight Chassis.
 
-_Source: RT The Fringe is Yours, p. 107_
+_Source: RT The Fringe is Yours, p. 107 (fan)_

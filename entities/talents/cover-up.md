@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH2 Core Rulebook | 126 | 2 | Intelligence 35 | Intelligence, Knowledge |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH2 Core Rulebook | 126 | official | 2 | Intelligence 35 | Intelligence, Knowledge |
 
 ## Rules text
 

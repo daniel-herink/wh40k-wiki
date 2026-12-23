@@ -16,11 +16,11 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| BC Core Rulebook | 129 | 3 | Rank 4 in Selected Skill | — |
-| OW Core Rulebook | 149 | 3 | Rank 4 in Selected Skill | Intelligence, Knowledge |
-| DH2 Core Rulebook | 131 | 3 | Rank 4 in selected skill | Intelligence, Knowledge |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| BC Core Rulebook | 129 | official | 3 | Rank 4 in Selected Skill | — |
+| OW Core Rulebook | 149 | official | 3 | Rank 4 in Selected Skill | Intelligence, Knowledge |
+| DH2 Core Rulebook | 131 | official | 3 | Rank 4 in selected skill | Intelligence, Knowledge |
 
 ## Specialisations
 
@@ -34,7 +34,7 @@ The character has become a consummate master of a single skill and can perform f
 
 _Source: BC Core Rulebook, p. 129_
 
-Same text in: OW Core Rulebook p. 149.
+Same text in: OW Core Rulebook, p. 149.
 
 ### Dark Heresy (2nd ed.)
 

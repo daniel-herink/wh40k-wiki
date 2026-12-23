@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites | Replaces |
-|---|---|---|---|
-| DH1 Ascension | 110 | Weapons Skill 45, Agility 45 | Disarm, Unarmed Master, Unarmed Warrior, Takedown, Street Fighting |
+| Source | Page | Authority | Prerequisites | Replaces |
+|---|---|---|---|---|
+| DH1 Ascension | 110 | official | Weapons Skill 45, Agility 45 | Disarm, Unarmed Master, Unarmed Warrior, Takedown, Street Fighting |
 
 ## Rules text
 

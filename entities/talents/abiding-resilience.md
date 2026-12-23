@@ -15,10 +15,10 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| OW Hammer of The Emperor | 97 | 3 | Toughness 40 | Toughness, Defence |
-| RT The Fringe is Yours | 19 | — | T 40 | — |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| OW Hammer of The Emperor | 97 | official | 3 | Toughness 40 | Toughness, Defence |
+| RT The Fringe is Yours | 19 | fan | — | T 40 | — |
 
 ## Rules text
 
@@ -28,8 +28,8 @@ When this character expends a Fate Point to regain Wounds (see page 33 of the On
 
 _Source: OW Hammer of The Emperor, p. 97_
 
-### Rogue Trader
+### Rogue Trader (fan)
 
 Very little can halt the Scar Veteran’s devotion to his allies and his duty, not even grievous wounds. When this character expends a Fate Point to regain Wounds, he regains a number of Wounds equal to 1d5 + his Toughness Bonus (instead of 1d5 Wounds as normal) and removes 1 level of Fatigue.
 
-_Source: RT The Fringe is Yours, p. 19_
+_Source: RT The Fringe is Yours, p. 19 (fan)_

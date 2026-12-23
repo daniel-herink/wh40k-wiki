@@ -17,12 +17,12 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes | Replaces |
-|---|---|---|---|---|---|
-| DH1 Ascension | 107 | — | Agility 40, Acrobatics skill, Weapon Skill 40, Melee Weapon Training (any) | — | Assassin’s Strike, Blade Master, Combat Master, Counter Attack, Wall of Steel |
-| BC Core Rulebook | 120 | 3 | Weapon Skill 40, Two-Weapon Wielder (Melee) | — | — |
-| OW Core Rulebook | 142 | 3 | Weapon Skill 40, Two Weapon Wielder (Melee) | Weapon Skill, Finesse | — |
-| RT The Fringe is Yours | 9 | — | WS 40, TWW(Melee) | — | — |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes | Replaces |
+|---|---|---|---|---|---|---|
+| DH1 Ascension | 107 | official | — | Agility 40, Acrobatics skill, Weapon Skill 40, Melee Weapon Training (any) | — | Assassin’s Strike, Blade Master, Combat Master, Counter Attack, Wall of Steel |
+| BC Core Rulebook | 120 | official | 3 | Weapon Skill 40, Two-Weapon Wielder (Melee) | — | — |
+| OW Core Rulebook | 142 | official | 3 | Weapon Skill 40, Two Weapon Wielder (Melee) | Weapon Skill, Finesse | — |
+| RT The Fringe is Yours | 9 | fan | — | WS 40, TWW(Melee) | — | — |
 
 ## Rules text
 
@@ -36,12 +36,12 @@ The character has mastered the difficult ability to wield a blade or other melee
 
 _Source: BC Core Rulebook, p. 120_
 
-Same text in: OW Core Rulebook p. 142.
+Same text in: OW Core Rulebook, p. 142.
 
-### Rogue Trader
+### Rogue Trader (fan)
 
 When armed with two single-handed melee weapons with the Balanced Quality, the character reduces the penalties for Two-Weapon Fighting (see page 252)
 
 by 10 (so –20 would drop to –10). If taken with the Ambidextrous Talent, this drops the penalty to +0.
 
-_Source: RT The Fringe is Yours, p. 9_
+_Source: RT The Fringe is Yours, p. 9 (fan)_

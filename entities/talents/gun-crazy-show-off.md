@@ -13,14 +13,16 @@ sources:
 
 # Gun Crazy Show-Off
 
+> **Fan-made:** this talent is not from an official rulebook. It appears only in RT The Fringe is Yours.
+
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT The Fringe is Yours | 71 | — |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT The Fringe is Yours | 71 | fan | — |
 
 ## Rules text
 
 The Flash Git may spend a Fate Point after performing a ranged attack action of any kind. If he does so, he may immediately perform another ranged attack action of any kind as a Free Action. This additional ranged attack must target the closest enemy unit the Flash Git is able to harm with his weapons.
 
-_Source: RT The Fringe is Yours, p. 71_
+_Source: RT The Fringe is Yours, p. 71 (fan)_

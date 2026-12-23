@@ -13,14 +13,16 @@ sources:
 
 # Weapon Mastery
 
+> **Fan-made:** this talent is not from an official rulebook. It appears only in DH1 Humanity's Shield (5-6-17).
+
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| DH1 Humanity's Shield (5-6-17) | 67 | Crushing Blow, Melee Weapon Training (Improvised) |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| DH1 Humanity's Shield (5-6-17) | 67 | fan | Crushing Blow, Melee Weapon Training (Improvised) |
 
 ## Rules text
 
 The Brawler is so skilled in wielding melee weapons that none of them count as Primitive for the purposes of Armor reduction and they gain an additional +2 Damage.
 
-_Source: DH1 Humanity's Shield (5-6-17), p. 67_
+_Source: DH1 Humanity's Shield (5-6-17), p. 67 (fan)_

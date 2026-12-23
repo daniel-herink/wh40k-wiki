@@ -15,10 +15,10 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH1 Daemon Hunter | 121 | — | — | — |
-| DH2 Core Rulebook | 93 | 3 | Warp Disruption, Willpower 55 | Willpower |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH1 Daemon Hunter | 121 | official | — | — | — |
+| DH2 Core Rulebook | 93 | official | 3 | Warp Disruption, Willpower 55 | Willpower |
 
 ## Rules text
 

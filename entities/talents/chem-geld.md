@@ -16,11 +16,11 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| DH1 Core Rulebook | 114 | — |
-| RT Core Rulebook | 96 | — |
-| DW Core Rulebook | 115 | — |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| DH1 Core Rulebook | 114 | official | — |
+| RT Core Rulebook | 96 | official | — |
+| DW Core Rulebook | 115 | official | — |
 
 ## Rules text
 
@@ -34,4 +34,4 @@ Either chemical and surgical treatments or sheer will has rendered the Explorer 
 
 _Source: RT Core Rulebook, p. 96_
 
-Same text in: DW Core Rulebook p. 115.
+Same text in: DW Core Rulebook, p. 115.

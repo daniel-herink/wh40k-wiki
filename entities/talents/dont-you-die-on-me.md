@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| OW Hammer of The Emperor | 99 | 3 | Master Chirurgeon, Methodical Care | Intelligence, Knowledge |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| OW Hammer of The Emperor | 99 | official | 3 | Master Chirurgeon, Methodical Care | Intelligence, Knowledge |
 
 ## Rules text
 

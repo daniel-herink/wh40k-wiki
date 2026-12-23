@@ -18,13 +18,13 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH1 Ascension | 123 | — | Weapon Skill 45, Agility 40, Unarmed Warrior | — |
-| RT Core Rulebook | 108 | — | Weapon Skill 45, Agility 40, Unarmed Warrior | — |
-| DW Core Rulebook | 129 | — | Weapons Skill 45, Agility 40, Unarmed Warrior | — |
-| BC Core Rulebook | 134 | 2 | Weapon Skill 45, Agility 40, Unarmed Warrior | — |
-| OW Core Rulebook | 153 | 2 | Weapon Skill 45, Agility 40, Unarmed Warrior | Strength, Offence |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH1 Ascension | 123 | official | — | Weapon Skill 45, Agility 40, Unarmed Warrior | — |
+| RT Core Rulebook | 108 | official | — | Weapon Skill 45, Agility 40, Unarmed Warrior | — |
+| DW Core Rulebook | 129 | official | — | Weapons Skill 45, Agility 40, Unarmed Warrior | — |
+| BC Core Rulebook | 134 | official | 2 | Weapon Skill 45, Agility 40, Unarmed Warrior | — |
+| OW Core Rulebook | 153 | official | 2 | Weapon Skill 45, Agility 40, Unarmed Warrior | Strength, Offence |
 
 ## Rules text
 
@@ -32,7 +32,7 @@ The Throne Agent has developed unequalled mastery of unarmed combat techniques. 
 
 _Source: DH1 Ascension, p. 123_
 
-Same text in: RT Core Rulebook p. 108.
+Same text in: RT Core Rulebook, p. 108.
 
 ### Deathwatch
 

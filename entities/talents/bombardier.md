@@ -15,10 +15,10 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| OW Hammer of The Emperor | 98 | 3 | Ballistic Skill 40, Tech-Use, Weapon Training (Launcher) | Offence, Tech |
-| RT The Fringe is Yours | 74 | — | — | — |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| OW Hammer of The Emperor | 98 | official | 3 | Ballistic Skill 40, Tech-Use, Weapon Training (Launcher) | Offence, Tech |
+| RT The Fringe is Yours | 74 | fan | — | — | — |
 
 ## Rules text
 
@@ -28,8 +28,8 @@ This character may make ranged attacks with weapons with the Indirect Quality ta
 
 _Source: OW Hammer of The Emperor, p. 98_
 
-### Rogue Trader
+### Rogue Trader (fan)
 
 The Tankbusta may make ranged attacks with weapons with the Indirect Quality targeting locations he cannot see as a Half Action instead of a Full Action as normal. When firing a weapon with the Indirect Quality or throwing a grenade, the Tankbusta rolls twice to determine the direction that his attacks scatters and may choose either result.
 
-_Source: RT The Fringe is Yours, p. 74_
+_Source: RT The Fringe is Yours, p. 74 (fan)_

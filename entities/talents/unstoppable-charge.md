@@ -15,10 +15,10 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| OW Hammer of The Emperor | 106 | 2 | Weapon Skill 40, Survival +10 | Fieldcraft, Weapon Skill |
-| RT The Fringe is Yours | 19 | — | WS40, Wrangling +20 | — |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| OW Hammer of The Emperor | 106 | official | 2 | Weapon Skill 40, Survival +10 | Fieldcraft, Weapon Skill |
+| RT The Fringe is Yours | 19 | fan | — | WS40, Wrangling +20 | — |
 
 ## Rules text
 
@@ -28,8 +28,8 @@ When the character makes a melee attack as part of a Charge Action or a Crushing
 
 _Source: OW Hammer of The Emperor, p. 106_
 
-### Rogue Trader
+### Rogue Trader (fan)
 
 The Scar Veteran and his mount are as one, each supplementing the other in the heat of combat. When the character makes a melee attack as part of a Charge Action, his attack gains the Felling (1) Quality. In addition, whenever this character makes a melee attack when mounted, he deals additional Damage equal to his mount’s Strength Bonus.
 
-_Source: RT The Fringe is Yours, p. 19_
+_Source: RT The Fringe is Yours, p. 19 (fan)_

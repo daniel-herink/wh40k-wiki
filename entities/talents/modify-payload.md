@@ -15,10 +15,10 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| OW Hammer of The Emperor | 102 | 1 | Tech-Use | Intelligence, Tech |
-| RT The Fringe is Yours | 60 | — | — | — |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| OW Hammer of The Emperor | 102 | official | 1 | Tech-Use | Intelligence, Tech |
+| RT The Fringe is Yours | 60 | fan | — | — | — |
 
 ## Rules text
 
@@ -28,8 +28,8 @@ When preparing a grenade, missile, or round that has the Blast or Smoke Quality 
 
 _Source: OW Hammer of The Emperor, p. 102_
 
-### Rogue Trader
+### Rogue Trader (fan)
 
 The Sapper may alter a weapon with the Blast or Smoke quality with a Challenging (+0) Demolition test. If she succeeds, the weapon increases Damage (if it deals Damage normally) and its Blast or Smoke Quality by 1, plus 1 for every three additional Degrees of Success beyond the first that she scores on the Test. If she fails by a number of Degrees of Failure greater than her Intelligence Bonus, however, she accidentally triggers the device, causing it to detonate immediately.
 
-_Source: RT The Fringe is Yours, p. 60_
+_Source: RT The Fringe is Yours, p. 60 (fan)_

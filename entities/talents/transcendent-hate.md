@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites | Replaces |
-|---|---|---|---|
-| DH1 Ascension | 110 | Fellowship 30 | Hatred (all), Inspire Wrath, Litany of Hate |
+| Source | Page | Authority | Prerequisites | Replaces |
+|---|---|---|---|---|
+| DH1 Ascension | 110 | official | Fellowship 30 | Hatred (all), Inspire Wrath, Litany of Hate |
 
 ## Rules text
 

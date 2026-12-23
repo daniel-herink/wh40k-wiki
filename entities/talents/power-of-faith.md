@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| DH1 Heresy Begets Retribution (Ascension and Blood of Martyrs Companion) | 9 | — |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| DH1 Heresy Begets Retribution (Ascension and Blood of Martyrs Companion) | 9 | official | — |
 
 ## Rules text
 

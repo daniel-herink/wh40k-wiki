@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| DW Core Rulebook | 126 | Techmarine Implants, Mechadendrite Use (Servo-arm) |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| DW Core Rulebook | 126 | official | Techmarine Implants, Mechadendrite Use (Servo-arm) |
 
 ## Rules text
 

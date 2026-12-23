@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT faithandcoin | 78 | Litany of Hate, Rage of the Zealot |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT faithandcoin | 78 | official | Litany of Hate, Rage of the Zealot |
 
 ## Rules text
 

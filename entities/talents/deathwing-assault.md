@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| DW firstfounding | 51 | — |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| DW firstfounding | 51 | official | — |
 
 ## Rules text
 

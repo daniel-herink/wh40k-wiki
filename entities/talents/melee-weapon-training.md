@@ -18,12 +18,12 @@ aliases: ["Melee Weapon Training (Improvised)"]
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| DH1 Core Rulebook | 119 | — |
-| RT Core Rulebook | 104 | — |
-| DW Core Rulebook | 124 | — |
-| DH1 Humanity's Shield (5-6-17) (as Melee Weapon Training (Improvised)) | 67 | — |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| DH1 Core Rulebook | 119 | official | — |
+| RT Core Rulebook | 104 | official | — |
+| DW Core Rulebook | 124 | official | — |
+| DH1 Humanity's Shield (5-6-17) (as Melee Weapon Training (Improvised)) | 67 | fan | — |
 
 ## Specialisations
 
@@ -43,10 +43,10 @@ The Explorer has trained extensively with hand-to-hand weaponry, becoming profic
 
 _Source: RT Core Rulebook, p. 104_
 
-Same text in: DW Core Rulebook p. 124.
+Same text in: DW Core Rulebook, p. 124.
 
-### Dark Heresy (1st ed.) – Humanity's Shield (5-6-17): Melee Weapon Training (Improvised)
+### Dark Heresy (1st ed.) – Humanity's Shield (5-6-17): Melee Weapon Training (Improvised) (fan)
 
 The Brawler treats anything that can be wielded as a weapon as a club (see the Dark Heresy Core Rulebook).
 
-_Source: DH1 Humanity's Shield (5-6-17), p. 67_
+_Source: DH1 Humanity's Shield (5-6-17), p. 67 (fan)_

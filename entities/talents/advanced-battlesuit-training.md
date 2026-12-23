@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT taucharacterguide | 26 | Agility 40, Pilot (Personal) +10 |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT taucharacterguide | 26 | official | Agility 40, Pilot (Personal) +10 |
 
 ## Rules text
 

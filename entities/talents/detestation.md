@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| DW honourthechapter | 13 | Hatred (any) |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| DW honourthechapter | 13 | official | Hatred (any) |
 
 ## Rules text
 

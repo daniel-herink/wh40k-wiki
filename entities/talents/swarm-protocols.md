@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT taucharacterguide | 23 | Intelligence 45, Trade (Technomat) |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT taucharacterguide | 23 | official | Intelligence 45, Trade (Technomat) |
 
 ## Rules text
 

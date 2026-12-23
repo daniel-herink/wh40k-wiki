@@ -15,10 +15,10 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites |
-|---|---|---|---|
-| DW Core Rulebook | 115 | — | Adeptus Astartes Weapon Training |
-| BC Core Rulebook | 121 | 3 | Weapon Training (Bolter), BS 40 |
+| Source | Page | Authority | Tier | Prerequisites |
+|---|---|---|---|---|
+| DW Core Rulebook | 115 | official | — | Adeptus Astartes Weapon Training |
+| BC Core Rulebook | 121 | official | 3 | Weapon Training (Bolter), BS 40 |
 
 ## Rules text
 

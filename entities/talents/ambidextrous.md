@@ -19,14 +19,14 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 114 | — | Agility 30 | — |
-| RT Core Rulebook | 95 | — | Agility 30 | — |
-| DW Core Rulebook | 114 | — | Agility 30 | — |
-| BC Core Rulebook | 119 | 1 | Agility 30 | — |
-| OW Core Rulebook | 141 | 1 | Agility 30 | Weapon Skill, Ballistic Skill |
-| DH2 Core Rulebook | 124 | 1 | Agility 30 | Weapon Skill, Ballistic Skill |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH1 Core Rulebook | 114 | official | — | Agility 30 | — |
+| RT Core Rulebook | 95 | official | — | Agility 30 | — |
+| DW Core Rulebook | 114 | official | — | Agility 30 | — |
+| BC Core Rulebook | 119 | official | 1 | Agility 30 | — |
+| OW Core Rulebook | 141 | official | 1 | Agility 30 | Weapon Skill, Ballistic Skill |
+| DH2 Core Rulebook | 124 | official | 1 | Agility 30 | Weapon Skill, Ballistic Skill |
 
 ## Rules text
 
@@ -42,7 +42,7 @@ This Talent does not represent true ambidexterity so much as sufficient training
 
 _Source: RT Core Rulebook, p. 95_
 
-Same text in: DW Core Rulebook p. 114; BC Core Rulebook p. 119; OW Core Rulebook p. 141.
+Same text in: DW Core Rulebook, p. 114; BC Core Rulebook, p. 119; OW Core Rulebook, p. 141.
 
 ### Dark Heresy (2nd ed.)
 

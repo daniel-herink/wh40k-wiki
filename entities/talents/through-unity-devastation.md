@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT taucharacterguide | 11 | Ballistic Skill 45, Furious Fusillade, Command +20 |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT taucharacterguide | 11 | official | Ballistic Skill 45, Furious Fusillade, Command +20 |
 
 ## Rules text
 

@@ -15,10 +15,10 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| OW Hammer of The Emperor | 99 | 1 | Weapon Skill 35, Sure Strike | Finesse, Weapon Skill |
-| RT The Fringe is Yours | 19 | — | WS 35, Sure Strike | — |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| OW Hammer of The Emperor | 99 | official | 1 | Weapon Skill 35, Sure Strike | Finesse, Weapon Skill |
+| RT The Fringe is Yours | 19 | fan | — | WS 35, Sure Strike | — |
 
 ## Rules text
 
@@ -28,8 +28,8 @@ While engaged in melee with only a single opponent who is not engaged in melee w
 
 _Source: OW Hammer of The Emperor, p. 99_
 
-### Rogue Trader
+### Rogue Trader (fan)
 
 Single combat is honorable. Only one will walk away. When engaged in melee with only a single opponent who is not engaged in melee with anyone else, this character counts as scoring an additional two Degrees of Success on successful Weapon Skill tests.
 
-_Source: RT The Fringe is Yours, p. 19_
+_Source: RT The Fringe is Yours, p. 19 (fan)_

@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH2 Core Rulebook | 129 | 2 | Ballistic Skill 40 or Weapon Skill 40, Perception 35 | Ballistic Skill or Weapon Skill, Finesse |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH2 Core Rulebook | 129 | official | 2 | Ballistic Skill 40 or Weapon Skill 40, Perception 35 | Ballistic Skill or Weapon Skill, Finesse |
 
 ## Specialisations
 

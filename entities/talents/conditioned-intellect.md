@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites | Replaces |
-|---|---|---|---|
-| DH1 Ascension | 107 | Intelligence 40 | Foresight, Total Recall |
+| Source | Page | Authority | Prerequisites | Replaces |
+|---|---|---|---|---|
+| DH1 Ascension | 107 | official | Intelligence 40 | Foresight, Total Recall |
 
 ## Rules text
 

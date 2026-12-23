@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH2 Enemies Beyond | 62 | 3 | Daemonologist, Favoured by the Warp, Willpower 50 | Psyker, Willpower |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH2 Enemies Beyond | 62 | official | 3 | Daemonologist, Favoured by the Warp, Willpower 50 | Psyker, Willpower |
 
 ## Rules text
 

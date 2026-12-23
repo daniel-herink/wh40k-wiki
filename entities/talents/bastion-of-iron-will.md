@@ -18,13 +18,13 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| RT Core Rulebook | 95 | — | Psy Rating, Strong Minded, Will Power 40 | — |
-| DW Core Rulebook | 115 | — | Psy Rating, Strong Minded, Willpower 40 | — |
-| BC Core Rulebook | 120 | 3 | Psy Rating, Strong Minded, Willpower 40 | — |
-| OW Core Rulebook | 141 | 3 | Psy Rating, Strong Minded, Willpower 40 | Willpower, Psyker |
-| DH2 Core Rulebook | 124 | 3 | Psy rating, Strong Minded, Willpower 40 | Willpower, Psyker |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| RT Core Rulebook | 95 | official | — | Psy Rating, Strong Minded, Will Power 40 | — |
+| DW Core Rulebook | 115 | official | — | Psy Rating, Strong Minded, Willpower 40 | — |
+| BC Core Rulebook | 120 | official | 3 | Psy Rating, Strong Minded, Willpower 40 | — |
+| OW Core Rulebook | 141 | official | 3 | Psy Rating, Strong Minded, Willpower 40 | Willpower, Psyker |
+| DH2 Core Rulebook | 124 | official | 3 | Psy rating, Strong Minded, Willpower 40 | Willpower, Psyker |
 
 ## Rules text
 
@@ -32,7 +32,7 @@ The Explorer’s sheer willpower and psychic focus have become one and the same 
 
 _Source: RT Core Rulebook, p. 95_
 
-Same text in: DW Core Rulebook p. 115.
+Same text in: DW Core Rulebook, p. 115.
 
 ### Black Crusade
 
@@ -40,7 +40,7 @@ The character’s sheer willpower and psychic focus have become one and the same
 
 _Source: BC Core Rulebook, p. 120_
 
-Same text in: OW Core Rulebook p. 141.
+Same text in: OW Core Rulebook, p. 141.
 
 ### Dark Heresy (2nd ed.)
 

@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT intothestorm | 75 | Augmenticist Alternate Career |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT intothestorm | 75 | official | Augmenticist Alternate Career |
 
 ## Rules text
 

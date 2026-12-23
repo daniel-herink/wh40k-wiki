@@ -20,14 +20,14 @@ aliases: ["Polygot"]
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH1 Ascension | 123 | — | Intelligence 40, Fel 30 | — |
-| RT Core Rulebook | 105 | — | Intelligence 40, Fel 30 | — |
-| DW Core Rulebook | 125 | — | Intelligence 40, Fel 30 | — |
-| BC Core Rulebook | 130 | 1 | Intelligence 40, Fellowship 30 | — |
-| BC Tome of Excess (as Polygot) | 66 | 1 | Intelligence 40, Fellowship 30 | — |
-| OW Core Rulebook | 151 | 1 | Intelligence 40, Fellowship 30 | Intelligence, Social |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH1 Ascension | 123 | official | — | Intelligence 40, Fel 30 | — |
+| RT Core Rulebook | 105 | official | — | Intelligence 40, Fel 30 | — |
+| DW Core Rulebook | 125 | official | — | Intelligence 40, Fel 30 | — |
+| BC Core Rulebook | 130 | official | 1 | Intelligence 40, Fellowship 30 | — |
+| BC Tome of Excess (as Polygot) | 66 | official | 1 | Intelligence 40, Fellowship 30 | — |
+| OW Core Rulebook | 151 | official | 1 | Intelligence 40, Fellowship 30 | Intelligence, Social |
 
 ## Rules text
 
@@ -35,7 +35,7 @@ The Throne Agent has an innate ability to derive meaning from unknown languages 
 
 _Source: DH1 Ascension, p. 123_
 
-Same text in: RT Core Rulebook p. 105; DW Core Rulebook p. 125.
+Same text in: RT Core Rulebook, p. 105; DW Core Rulebook, p. 125.
 
 ### Black Crusade – Core Rulebook
 
@@ -43,7 +43,7 @@ The character has an innate ability to derive meaning from unknown languages, an
 
 _Source: BC Core Rulebook, p. 130_
 
-Same text in: OW Core Rulebook p. 151.
+Same text in: OW Core Rulebook, p. 151.
 
 ### Black Crusade – Tome of Excess: Polygot
 

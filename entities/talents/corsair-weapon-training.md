@@ -13,14 +13,16 @@ sources:
 
 # Corsair Weapon Training
 
+> **Fan-made:** this talent is not from an official rulebook. It appears only in RT Fear and Loathing 1.5.2.
+
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT Fear and Loathing 1.5.2 | 27 | — |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT Fear and Loathing 1.5.2 | 27 | fan | — |
 
 ## Rules text
 
 The Corsair is trained in the common tools of death used in the void and on missions. This comprises Exotic Weapon Training (Shuriken), Exotic Weapon Training (Lasblaster), and Exotic Weapon Training (Void Sabre).
 
-_Source: RT Fear and Loathing 1.5.2, p. 27_
+_Source: RT Fear and Loathing 1.5.2, p. 27 (fan)_

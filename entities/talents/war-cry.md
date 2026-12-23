@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites |
-|---|---|---|---|
-| BC Core Rulebook | 134 | 3 | Strength 50, Willpower 50, Disturbing Voice |
+| Source | Page | Authority | Tier | Prerequisites |
+|---|---|---|---|---|
+| BC Core Rulebook | 134 | official | 3 | Strength 50, Willpower 50, Disturbing Voice |
 
 ## Rules text
 

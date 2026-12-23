@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT The Dark Kin (Soul Reaver Companion) | 13 | WS 40, Wall of Steel |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT The Dark Kin (Soul Reaver Companion) | 13 | official | WS 40, Wall of Steel |
 
 ## Rules text
 

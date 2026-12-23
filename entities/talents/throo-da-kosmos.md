@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT The Navis Primer | 57 | Ork, Da Power of Waaagh!, Psyniscience +10 |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT The Navis Primer | 57 | official | Ork, Da Power of Waaagh!, Psyniscience +10 |
 
 ## Rules text
 

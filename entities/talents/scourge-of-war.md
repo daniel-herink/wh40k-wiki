@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| OW Enemies of the Imperium | 137 | 3 | Fellowship 35, Strength 35, Hatred (Severan Dominate or Other) | Leadership, Strength |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| OW Enemies of the Imperium | 137 | official | 3 | Fellowship 35, Strength 35, Hatred (Severan Dominate or Other) | Leadership, Strength |
 
 ## Rules text
 

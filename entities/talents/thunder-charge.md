@@ -17,12 +17,12 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DW Core Rulebook | 129 | — | Adeptus Astartes | — |
-| BC Core Rulebook | 133 | 3 | Strength 50 | — |
-| OW Core Rulebook | 153 | 3 | Strength 50 | Strength, Offence |
-| DH2 Core Rulebook | 133 | 3 | Strength 50 | Strength, Offence |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DW Core Rulebook | 129 | official | — | Adeptus Astartes | — |
+| BC Core Rulebook | 133 | official | 3 | Strength 50 | — |
+| OW Core Rulebook | 153 | official | 3 | Strength 50 | Strength, Offence |
+| DH2 Core Rulebook | 133 | official | 3 | Strength 50 | Strength, Offence |
 
 ## Rules text
 
@@ -36,7 +36,7 @@ The character charges into combat using his body as an additional weapon to push
 
 _Source: BC Core Rulebook, p. 133_
 
-Same text in: OW Core Rulebook p. 153.
+Same text in: OW Core Rulebook, p. 153.
 
 ### Dark Heresy (2nd ed.)
 

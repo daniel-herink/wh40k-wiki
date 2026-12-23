@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| DH1 Disciples of The Dark Gods | 27 | Psi Rating 5, Discipline Focus Talent for the chosen Talent Group |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| DH1 Disciples of The Dark Gods | 27 | official | Psi Rating 5, Discipline Focus Talent for the chosen Talent Group |
 
 ## Specialisations
 

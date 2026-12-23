@@ -18,13 +18,13 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DW Core Rulebook | 125 | — | Weapon Skill 40, Agility 50 | — |
-| BC Core Rulebook | 130 | 3 | Weapon Skill 40, Agility 50 | — |
-| OW Core Rulebook | 151 | 3 | Weapon Skill 40, Agility 50 | Agility, Offence |
-| DH2 Core Rulebook | 131 | 3 | Weapon Skill 40, Agility 50 | Agility, Offence |
-| RT The Fringe is Yours | 9 | — | — | — |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DW Core Rulebook | 125 | official | — | Weapon Skill 40, Agility 50 | — |
+| BC Core Rulebook | 130 | official | 3 | Weapon Skill 40, Agility 50 | — |
+| OW Core Rulebook | 151 | official | 3 | Weapon Skill 40, Agility 50 | Agility, Offence |
+| DH2 Core Rulebook | 131 | official | 3 | Weapon Skill 40, Agility 50 | Agility, Offence |
+| RT The Fringe is Yours | 9 | fan | — | — | — |
 
 ## Rules text
 
@@ -38,7 +38,7 @@ The character is a swift moving bringer of death; a living, bloody scythe before
 
 _Source: BC Core Rulebook, p. 130_
 
-Same text in: OW Core Rulebook p. 151.
+Same text in: OW Core Rulebook, p. 151.
 
 ### Dark Heresy (2nd ed.)
 
@@ -46,8 +46,8 @@ The Acolyte is a swift-moving bringer of death, a living, bloody scythe before w
 
 _Source: DH2 Core Rulebook, p. 131_
 
-### Rogue Trader
+### Rogue Trader (fan)
 
 The Harlequin may use the Swift Attack and Lightning Attack actions as a Half Action, or as part of a Charge Action.
 
-_Source: RT The Fringe is Yours, p. 9_
+_Source: RT The Fringe is Yours, p. 9 (fan)_

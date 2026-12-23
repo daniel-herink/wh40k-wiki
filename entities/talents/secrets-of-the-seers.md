@@ -15,10 +15,10 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT The Navis Primer | 124 | — |
-| RT Eldar Character Guide | 43 | Eldar, Psy Rating, The Path of the Seer Career Path |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT The Navis Primer | 124 | official | — |
+| RT Eldar Character Guide | 43 | fan | Eldar, Psy Rating, The Path of the Seer Career Path |
 
 ## Rules text
 
@@ -26,4 +26,4 @@ Eldar possess an innate connection to the substance known as Wraithbone, and tho
 
 _Source: RT The Navis Primer, p. 124_
 
-Same text in: RT Eldar Character Guide p. 43.
+Same text in: RT Eldar Character Guide, p. 43 (fan).

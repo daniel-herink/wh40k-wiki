@@ -13,14 +13,16 @@ sources:
 
 # Outcast Weapon Training
 
+> **Fan-made:** this talent is not from an official rulebook. It appears only in RT Eldar Character Guide.
+
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT Eldar Character Guide | 43 | Eldar |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT Eldar Character Guide | 43 | fan | Eldar |
 
 ## Rules text
 
 The Outcast has familiarized themselves with the common weapons of their race found in the Koronus Expanse. The outcast is proficient in using Shuriken Pistol, Shuriken Catapult, Shuriken Cannon, Splinter Pistol, Splinter Rifle, and Ranger Long rifle, Eldar Plasma Grenade, Xenofilament Grenade, as well as Primitive and Melee Weapons from throughout the galaxy.
 
-_Source: RT Eldar Character Guide, p. 43_
+_Source: RT Eldar Character Guide, p. 43 (fan)_

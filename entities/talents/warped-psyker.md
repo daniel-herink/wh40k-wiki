@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| DH1 The Radical's Handbook | 61 | Psy Rating 2, must have suffered Corruption Points because of the Perils of the Warp at least once previously |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| DH1 The Radical's Handbook | 61 | official | Psy Rating 2, must have suffered Corruption Points because of the Perils of the Warp at least once previously |
 
 ## Rules text
 

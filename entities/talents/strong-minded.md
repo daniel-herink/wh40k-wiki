@@ -19,14 +19,14 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 123 | — | Willpower 30, Resistance (Psychic Powers) | — |
-| RT Core Rulebook | 107 | — | Willpower 30, Resistance (Psychic Techniques) | — |
-| DW Core Rulebook | 128 | — | Willpower 30, Resistance (Psychic Powers) | — |
-| BC Core Rulebook | 132 | 2 | Willpower 30, Resistance (Psychic Techniques) | — |
-| OW Core Rulebook | 152 | 2 | Willpower 30, Resistance (Psychic Powers) | Willpower, Defence |
-| DH2 Core Rulebook | 132 | 2 | Resistance (Psychic Powers), Willpower 30 | Willpower, Defence |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH1 Core Rulebook | 123 | official | — | Willpower 30, Resistance (Psychic Powers) | — |
+| RT Core Rulebook | 107 | official | — | Willpower 30, Resistance (Psychic Techniques) | — |
+| DW Core Rulebook | 128 | official | — | Willpower 30, Resistance (Psychic Powers) | — |
+| BC Core Rulebook | 132 | official | 2 | Willpower 30, Resistance (Psychic Techniques) | — |
+| OW Core Rulebook | 152 | official | 2 | Willpower 30, Resistance (Psychic Powers) | Willpower, Defence |
+| DH2 Core Rulebook | 132 | official | 2 | Resistance (Psychic Powers), Willpower 30 | Willpower, Defence |
 
 ## Rules text
 
@@ -40,7 +40,7 @@ The Explorer’s mind acts as a fortress against psychic attacks. He may re-roll
 
 _Source: RT Core Rulebook, p. 107_
 
-Same text in: OW Core Rulebook p. 152.
+Same text in: OW Core Rulebook, p. 152.
 
 ### Deathwatch
 

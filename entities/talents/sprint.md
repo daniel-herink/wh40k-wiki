@@ -19,14 +19,14 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 122 | — | — | — |
-| RT Core Rulebook | 107 | — | — | — |
-| DW Core Rulebook | 127 | — | — | — |
-| BC Core Rulebook | 132 | 3 | None | — |
-| OW Core Rulebook | 152 | 3 | None | Agility, Fieldcraft |
-| DH2 Core Rulebook | 132 | 3 | None | Agility, Fieldcraft |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH1 Core Rulebook | 122 | official | — | — | — |
+| RT Core Rulebook | 107 | official | — | — | — |
+| DW Core Rulebook | 127 | official | — | — | — |
+| BC Core Rulebook | 132 | official | 3 | None | — |
+| OW Core Rulebook | 152 | official | 3 | None | Agility, Fieldcraft |
+| DH2 Core Rulebook | 132 | official | 3 | None | Agility, Fieldcraft |
 
 ## Rules text
 
@@ -46,7 +46,7 @@ The character can move at great speeds. When taking a Full Move Action, the char
 
 _Source: DW Core Rulebook, p. 127_
 
-Same text in: BC Core Rulebook p. 132; OW Core Rulebook p. 152.
+Same text in: BC Core Rulebook, p. 132; OW Core Rulebook, p. 152.
 
 ### Dark Heresy (2nd ed.)
 

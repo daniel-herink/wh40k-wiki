@@ -26,20 +26,20 @@ aliases: ["Peer (Seceded Worlds) and Good Reputation (Seceded Worlds)"]
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 121 | — | Fellowship 30 | — |
-| DH1 Ascension | 113 | — | Fellowship 30 | — |
-| DH1 The Radical's Handbook | 147 | — | — | — |
-| RT Core Rulebook | 104 | — | Fellowship 30 | — |
-| RT hostileacquisitions (as Peer (Seceded Worlds) and Good Reputation (Seceded Worlds)) | 48 | — | — | — |
-| RT The Navis Primer | 57 | — | — | — |
-| RT intothestorm | 66 | — | — | — |
-| DW Core Rulebook | 125 | — | Fellowship 30 | — |
-| BC Core Rulebook | 130 | 1 | Fellowship 30 | — |
-| BC Tome of Excess | 66 | 1 | Fellowship 30 | — |
-| OW Core Rulebook | 150 | 1 | Fellowship 30 | Fellowship, Social |
-| DH2 Core Rulebook | 131 | 1 | Fellowship 30 | Fellowship, Social |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH1 Core Rulebook | 121 | official | — | Fellowship 30 | — |
+| DH1 Ascension | 113 | official | — | Fellowship 30 | — |
+| DH1 The Radical's Handbook | 147 | official | — | — | — |
+| RT Core Rulebook | 104 | official | — | Fellowship 30 | — |
+| RT hostileacquisitions (as Peer (Seceded Worlds) and Good Reputation (Seceded Worlds)) | 48 | official | — | — | — |
+| RT The Navis Primer | 57 | official | — | — | — |
+| RT intothestorm | 66 | official | — | — | — |
+| DW Core Rulebook | 125 | official | — | Fellowship 30 | — |
+| BC Core Rulebook | 130 | official | 1 | Fellowship 30 | — |
+| BC Tome of Excess | 66 | official | 1 | Fellowship 30 | — |
+| OW Core Rulebook | 150 | official | 1 | Fellowship 30 | Fellowship, Social |
+| DH2 Core Rulebook | 131 | official | 1 | Fellowship 30 | Fellowship, Social |
 
 ## Specialisations
 
@@ -89,7 +89,7 @@ This Talent functions exactly as described in the ROGUE TRADER Core Rulebook, bu
 
 _Source: RT The Navis Primer, p. 57_
 
-Same text in: RT intothestorm p. 66.
+Same text in: RT intothestorm, p. 66.
 
 ### Deathwatch
 

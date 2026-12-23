@@ -16,11 +16,11 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| DH1 Disciples of The Dark Gods | 127 | — |
-| DH1 Haarlock's Legacy 01 - Tattered Fates | 60 | — |
-| DH1 Haarlock's Legacy 03 - Dead Stars | 64 | — |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| DH1 Disciples of The Dark Gods | 127 | official | — |
+| DH1 Haarlock's Legacy 01 - Tattered Fates | 60 | official | — |
+| DH1 Haarlock's Legacy 03 - Dead Stars | 64 | official | — |
 
 ## Rules text
 
@@ -28,4 +28,4 @@ The soul and mind of a Pilgrim of Hayte has been so damaged and consumed by bitt
 
 _Source: DH1 Disciples of The Dark Gods, p. 127_
 
-Same text in: DH1 Haarlock's Legacy 01 - Tattered Fates p. 60; DH1 Haarlock's Legacy 03 - Dead Stars p. 64.
+Same text in: DH1 Haarlock's Legacy 01 - Tattered Fates, p. 60; DH1 Haarlock's Legacy 03 - Dead Stars, p. 64.

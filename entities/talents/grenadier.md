@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH2 Enemies Without | 64 | 1 | Ballistic Skill 35 | Ballistic Skill, Finesse |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH2 Enemies Without | 64 | official | 1 | Ballistic Skill 35 | Ballistic Skill, Finesse |
 
 ## Rules text
 

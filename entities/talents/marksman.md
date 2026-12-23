@@ -19,14 +19,14 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 119 | — | Ballistic Skill 35 | — |
-| RT Core Rulebook | 103 | — | Ballistic Skill 35 | — |
-| DW Core Rulebook | 123 | — | Ballistic Skill 35 | — |
-| BC Core Rulebook | 128 | 2 | Ballistic Skill 35 | — |
-| OW Core Rulebook | 148 | 2 | Ballistic Skill 35 | Ballistic Skill, Finesse |
-| DH2 Core Rulebook | 131 | 2 | Ballistic Skill 35 | Ballistic Skill, Finesse |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH1 Core Rulebook | 119 | official | — | Ballistic Skill 35 | — |
+| RT Core Rulebook | 103 | official | — | Ballistic Skill 35 | — |
+| DW Core Rulebook | 123 | official | — | Ballistic Skill 35 | — |
+| BC Core Rulebook | 128 | official | 2 | Ballistic Skill 35 | — |
+| OW Core Rulebook | 148 | official | 2 | Ballistic Skill 35 | Ballistic Skill, Finesse |
+| DH2 Core Rulebook | 131 | official | 2 | Ballistic Skill 35 | Ballistic Skill, Finesse |
 
 ## Rules text
 
@@ -46,4 +46,4 @@ The character’s steady hand and eagle eye allows him to keep crosshairs steady
 
 _Source: DW Core Rulebook, p. 123_
 
-Same text in: BC Core Rulebook p. 128; OW Core Rulebook p. 148; DH2 Core Rulebook p. 131.
+Same text in: BC Core Rulebook, p. 128; OW Core Rulebook, p. 148; DH2 Core Rulebook, p. 131.

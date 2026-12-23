@@ -13,14 +13,16 @@ sources:
 
 # Logistical Mastery
 
+> **Fan-made:** this talent is not from an official rulebook. It appears only in DH1 Humanity's Shield (5-6-17).
+
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| DH1 Humanity's Shield (5-6-17) | 83 | — |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| DH1 Humanity's Shield (5-6-17) | 83 | fan | — |
 
 ## Rules text
 
 When attempting to obtain additional equipment with the Work the System Talent, success grants additional funds equal to 200+200*(Degrees of Success).
 
-_Source: DH1 Humanity's Shield (5-6-17), p. 83_
+_Source: DH1 Humanity's Shield (5-6-17), p. 83 (fan)_

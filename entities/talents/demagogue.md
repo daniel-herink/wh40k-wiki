@@ -15,10 +15,10 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites |
-|---|---|---|---|
-| BC Core Rulebook | 123 | 3 | Air of Authority |
-| BC Tome of Excess | 65 | 3 | Air of Authority |
+| Source | Page | Authority | Tier | Prerequisites |
+|---|---|---|---|---|
+| BC Core Rulebook | 123 | official | 3 | Air of Authority |
+| BC Tome of Excess | 65 | official | 3 | Air of Authority |
 
 ## Rules text
 

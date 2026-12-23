@@ -15,10 +15,10 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| OW Hammer of The Emperor | 101 | 3 | Ballistic Skill 50, Melta Weapon Expertise | Ballistic Skill, Offence |
-| RT Fear and Loathing 1.5.2 | 63 | — | Fire Dragon Alternate Career | — |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| OW Hammer of The Emperor | 101 | official | 3 | Ballistic Skill 50, Melta Weapon Expertise | Ballistic Skill, Offence |
+| RT Fear and Loathing 1.5.2 | 63 | fan | — | Fire Dragon Alternate Career | — |
 
 ## Rules text
 
@@ -28,4 +28,4 @@ Whenever this character makes an attack with a melta weapon (such as an inferno 
 
 _Source: OW Hammer of The Emperor, p. 101_
 
-Reprinted in shorter form in RT Fear and Loathing 1.5.2 p. 63 (fan-made). The fan book leaves out “beyond the first”, so Degrees of Success count from the first one.
+Reprinted in shorter form in RT Fear and Loathing 1.5.2, p. 63 (fan). The fan book leaves out “beyond the first”, so Degrees of Success count from the first one.

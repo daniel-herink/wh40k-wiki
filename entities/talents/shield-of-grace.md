@@ -13,14 +13,16 @@ sources:
 
 # Shield of Grace
 
+> **Fan-made:** this talent is not from an official rulebook. It appears only in RT Fear and Loathing 1.5.2.
+
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT Fear and Loathing 1.5.2 | 64 | Howling Banshee Alternate Career |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT Fear and Loathing 1.5.2 | 64 | fan | Howling Banshee Alternate Career |
 
 ## Rules text
 
 The Howling Banshee’s acrobatics reaches its incredible pinnacle, the fight now resembling The Matrix. At the start of the round, if the Howling Banshee is in melee, she may gain a PR 60 shield against melee attacks that does not overload as a free action. If she does this, she may not make any combat actions except a Melee Standard Attack. This shield must be declared at the start of the round if it is to continue.
 
-_Source: RT Fear and Loathing 1.5.2, p. 64_
+_Source: RT Fear and Loathing 1.5.2, p. 64 (fan)_

@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| DW Core Rulebook | 116 | Adeptus Astartes, Pilot (Personal) |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| DW Core Rulebook | 116 | official | Adeptus Astartes, Pilot (Personal) |
 
 ## Rules text
 

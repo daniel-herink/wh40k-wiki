@@ -18,13 +18,13 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 118 | — | Willpower 30, Command | — |
-| RT Core Rulebook | 101 | — | Willpower 30, Command | — |
-| DW Core Rulebook | 121 | — | Willpower 30, Command | — |
-| BC Core Rulebook | 127 | 2 | Fellowship 30 | — |
-| OW Core Rulebook | 147 | 2 | Fellowship 30 | Fellowship, Leadership |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH1 Core Rulebook | 118 | official | — | Willpower 30, Command | — |
+| RT Core Rulebook | 101 | official | — | Willpower 30, Command | — |
+| DW Core Rulebook | 121 | official | — | Willpower 30, Command | — |
+| BC Core Rulebook | 127 | official | 2 | Fellowship 30 | — |
+| OW Core Rulebook | 147 | official | 2 | Fellowship 30 | Fellowship, Leadership |
 
 ## Rules text
 

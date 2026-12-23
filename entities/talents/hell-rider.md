@@ -13,14 +13,16 @@ sources:
 
 # Hell Rider
 
+> **Fan-made:** this talent is not from an official rulebook. It appears only in RT The Fringe is Yours.
+
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT The Fringe is Yours | 105 | Knight Questoris |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT The Fringe is Yours | 105 | fan | Knight Questoris |
 
 ## Rules text
 
 Renowned for his prowess on a score of battlefields, the Knight lives for battle. During the first round of combat, the character may move an additional amount equal to his Knight’s Tactical Movement speed, and his weapons gain the Tearing quality if it did not already possess it.
 
-_Source: RT The Fringe is Yours, p. 105_
+_Source: RT The Fringe is Yours, p. 105 (fan)_

@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites | Replaces |
-|---|---|---|---|
-| DH1 Ascension | 108 | Agility 40, Perception 40 | Combat Sense, Quick Draw, Paranoia, Rapid Reaction, Rapid Reload, Leap Up, Light Sleeper, Lightning Reflexes |
+| Source | Page | Authority | Prerequisites | Replaces |
+|---|---|---|---|---|
+| DH1 Ascension | 108 | official | Agility 40, Perception 40 | Combat Sense, Quick Draw, Paranoia, Rapid Reaction, Rapid Reload, Leap Up, Light Sleeper, Lightning Reflexes |
 
 ## Rules text
 

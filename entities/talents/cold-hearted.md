@@ -16,11 +16,11 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| BC Core Rulebook | 121 | 1 | None | — |
-| BC Tome of Excess | 65 | 1 | None | — |
-| OW Core Rulebook | 142 | 1 | None | Willpower, Defence |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| BC Core Rulebook | 121 | official | 1 | None | — |
+| BC Tome of Excess | 65 | official | 1 | None | — |
+| OW Core Rulebook | 142 | official | 1 | None | Willpower, Defence |
 
 ## Rules text
 

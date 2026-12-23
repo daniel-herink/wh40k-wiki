@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| OW Hammer of The Emperor | 105 | 3 | Fellowship 45, Heroic Inspiration | Fellowship, Social |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| OW Hammer of The Emperor | 105 | official | 3 | Fellowship 45, Heroic Inspiration | Fellowship, Social |
 
 ## Rules text
 

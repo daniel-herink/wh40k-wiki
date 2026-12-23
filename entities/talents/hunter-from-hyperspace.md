@@ -13,14 +13,16 @@ sources:
 
 # Hunter from Hyperspace
 
+> **Fan-made:** this talent is not from an official rulebook. It appears only in RT Fear and Loathing 1.5.2.
+
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT Fear and Loathing 1.5.2 | 36 | — |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT Fear and Loathing 1.5.2 | 36 | fan | — |
 
 ## Rules text
 
 There’s never only ONE. Once per session, the Deathmark may open a portal to Hyperspace as a Full Action. At the start of the following round, a Deathmark identical statwise to the player, armed with a Synaptic Disintegrator, appears. This Deathmark may only perform a Half Action per turn (independent from the player’s actions), and can be differentiated from the player with a Hard (-20) Scrutiny test. This “clone” may benefit from the Deathmark’s Marked for Death ability, and hangs around for a number of rounds equal to the Deathmark’s Willpower, before phasing out.
 
-_Source: RT Fear and Loathing 1.5.2, p. 36_
+_Source: RT Fear and Loathing 1.5.2, p. 36 (fan)_

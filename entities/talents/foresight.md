@@ -18,13 +18,13 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 117 | — | Intelligence 30 | — |
-| RT Core Rulebook | 99 | — | Intelligence 30 | — |
-| DW Core Rulebook | 119 | — | Intelligence 30 | — |
-| BC Core Rulebook | 125 | 2 | Intelligence 30 | — |
-| OW Core Rulebook | 145 | 2 | Intelligence 30 | Intelligence, Knowledge |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH1 Core Rulebook | 117 | official | — | Intelligence 30 | — |
+| RT Core Rulebook | 99 | official | — | Intelligence 30 | — |
+| DW Core Rulebook | 119 | official | — | Intelligence 30 | — |
+| BC Core Rulebook | 125 | official | 2 | Intelligence 30 | — |
+| OW Core Rulebook | 145 | official | 2 | Intelligence 30 | Intelligence, Knowledge |
 
 ## Rules text
 
@@ -38,7 +38,7 @@ Logic and analysis do for the Explorer what Tarot and the bones claim to do for 
 
 _Source: RT Core Rulebook, p. 99_
 
-Same text in: DW Core Rulebook p. 119.
+Same text in: DW Core Rulebook, p. 119.
 
 ### Black Crusade
 
@@ -46,4 +46,4 @@ Logic and analysis do for the character what animal entrails and the bones claim
 
 _Source: BC Core Rulebook, p. 125_
 
-Same text in: OW Core Rulebook p. 145.
+Same text in: OW Core Rulebook, p. 145.

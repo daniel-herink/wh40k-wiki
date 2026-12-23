@@ -15,10 +15,10 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| OW Hammer of The Emperor | 104 | 2 | Stealth +10 | Ballistic Skill, Fieldcraft |
-| RT Fear and Loathing 1.5.2 | 8 | — | — | — |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| OW Hammer of The Emperor | 104 | official | 2 | Stealth +10 | Ballistic Skill, Fieldcraft |
+| RT Fear and Loathing 1.5.2 | 8 | fan | — | — | — |
 
 ## Rules text
 
@@ -28,8 +28,8 @@ Whenever this character makes a Standard Ranged Attack Action or Ranged Called S
 
 _Source: OW Hammer of The Emperor, p. 104_
 
-### Rogue Trader
+### Rogue Trader (fan)
 
 Whenever this character makes a Standard Ranged Attack Action or Ranged Called Shot Action against an enemy while he is in Cover or otherwise Concealed, he may make a Challenging (+0) Opposed Stealth Test, opposed by the Awareness Skill of any foes who might hear or see the shot. If he succeeds, he remains hidden from his enemies. The GM should adjust the Difficulty of the character’s Stealth Test or the enemy’s Awareness Test depending on the noise made by the weapon the character uses and any other environmental factors.
 
-_Source: RT Fear and Loathing 1.5.2, p. 8_
+_Source: RT Fear and Loathing 1.5.2, p. 8 (fan)_

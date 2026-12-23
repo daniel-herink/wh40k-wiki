@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| OW Hammer of The Emperor | 103 | 3 | Ballistic Skill 45 or Weapon Skill 45 or Willpower 45 | Offence, Willpower |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| OW Hammer of The Emperor | 103 | official | 3 | Ballistic Skill 45 or Weapon Skill 45 or Willpower 45 | Offence, Willpower |
 
 ## Rules text
 

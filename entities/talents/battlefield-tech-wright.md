@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| OW Shield of Humanity | 103 | 2 | Any Essential Repair Skill +10 (see page 281 of the Only War Core Rulebook), Willpower 35 | Willpower, Tech |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| OW Shield of Humanity | 103 | official | 2 | Any Essential Repair Skill +10 (see page 281 of the Only War Core Rulebook), Willpower 35 | Willpower, Tech |
 
 ## Rules text
 

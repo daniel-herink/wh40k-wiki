@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| DH1 Blood of Martyrs | 112 | Pure Faith, Divine Touch, Flames of Faith |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| DH1 Blood of Martyrs | 112 | official | Pure Faith, Divine Touch, Flames of Faith |
 
 ## Rules text
 

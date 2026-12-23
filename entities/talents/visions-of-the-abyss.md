@@ -15,9 +15,9 @@ aliases: ["Visons of the Abyss"]
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| DH1 The Radical's Handbook (as Visons of the Abyss) | 49 | Personal Augury Power |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| DH1 The Radical's Handbook (as Visons of the Abyss) | 49 | official | Personal Augury Power |
 
 ## Rules text
 

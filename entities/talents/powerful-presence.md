@@ -14,18 +14,20 @@ aliases: ["Powerful Presence (Choose One)"]
 
 # Powerful Presence
 
+> **Fan-made:** this talent is not from an official rulebook. It appears only in DH1 Humanity's Shield (5-6-17).
+
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| DH1 Humanity's Shield (5-6-17) (as Powerful Presence (Choose One)) | 75 | — |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| DH1 Humanity's Shield (5-6-17) (as Powerful Presence (Choose One)) | 75 | fan | — |
 
 ## Rules text
 
-### Dark Heresy (1st ed.): Powerful Presence (Choose One)
+### Dark Heresy (1st ed.): Powerful Presence (Choose One) (fan)
 
 Inspiring Leader: Once per round as a Free Action (or strategic round if space combat), choose one character. That character gains +10 to the next action of their choice. This bonus must be used before the Commissar’s next turn.
 
 Indomitable Presence: Once per round as a free action (or strategic round if space combat), the Commissar may choose one enemy. That enemy gains -10 to the next action of the Commissar’s choice. This must be used before the Commissar’s next turn.
 
-_Source: DH1 Humanity's Shield (5-6-17), p. 75_
+_Source: DH1 Humanity's Shield (5-6-17), p. 75 (fan)_

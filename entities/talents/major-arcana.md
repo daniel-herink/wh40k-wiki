@@ -15,10 +15,10 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| DH1 Disciples of The Dark Gods | 118 | Willpower 45, Sorcerer |
-| DH1 The Radical's Handbook | 170 | Willpower 45+, Sorcerer |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| DH1 Disciples of The Dark Gods | 118 | official | Willpower 45, Sorcerer |
+| DH1 The Radical's Handbook | 170 | official | Willpower 45+, Sorcerer |
 
 ## Rules text
 

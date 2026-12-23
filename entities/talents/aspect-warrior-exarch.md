@@ -13,11 +13,13 @@ sources:
 
 # Aspect Warrior Exarch
 
+> **Fan-made:** this talent is not from an official rulebook. It appears only in RT Eldar Character Guide.
+
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT Eldar Character Guide | 42 | Varies (See Below) |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT Eldar Character Guide | 42 | fan | Varies (See Below) |
 
 ## Rules text
 
@@ -25,4 +27,4 @@ Dark Reaper: Eldar, Rank 8, BS 55, 5 Ranged Talents, Exotic Weapon Training (Rea
 
 Other: WS or BS 55, 5 Ranged or Melee Talents, Exotic Weapon Training (Weapon(s) of Aspect)
 
-_Source: RT Eldar Character Guide, p. 42_
+_Source: RT Eldar Character Guide, p. 42 (fan)_

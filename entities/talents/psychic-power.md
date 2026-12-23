@@ -16,11 +16,11 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 122 | — | — | — |
-| BC Core Rulebook | 131 | 1 | Psyker | — |
-| OW Core Rulebook | 151 | 1 | Psyker | Willpower, Psyker |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH1 Core Rulebook | 122 | official | — | — | — |
+| BC Core Rulebook | 131 | official | 1 | Psyker | — |
+| OW Core Rulebook | 151 | official | 1 | Psyker | Willpower, Psyker |
 
 ## Specialisations
 

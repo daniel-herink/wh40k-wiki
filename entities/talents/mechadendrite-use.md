@@ -21,15 +21,15 @@ aliases: ["Mechadendrite Use (Techsorcist)"]
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 119 | — | Tech-Priest (Cyber Mantle/Cranial Circuitry) | — |
-| DH1 Daemon Hunter (as Mechadendrite Use (Techsorcist)) | 60 | — | — | — |
-| RT Core Rulebook | 103 | — | Explorator | — |
-| DW Core Rulebook | 124 | — | Mechanicus or Techmarine Implants | — |
-| BC Core Rulebook | 129 | 2 | Mechanicus Implants | — |
-| OW Core Rulebook | 149 | 2 | Mechanicus Implants | Intelligence, Tech |
-| DH2 Core Rulebook | 131 | 2 | Mechanicus Implants | Intelligence, Tech |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH1 Core Rulebook | 119 | official | — | Tech-Priest (Cyber Mantle/Cranial Circuitry) | — |
+| DH1 Daemon Hunter (as Mechadendrite Use (Techsorcist)) | 60 | official | — | — | — |
+| RT Core Rulebook | 103 | official | — | Explorator | — |
+| DW Core Rulebook | 124 | official | — | Mechanicus or Techmarine Implants | — |
+| BC Core Rulebook | 129 | official | 2 | Mechanicus Implants | — |
+| OW Core Rulebook | 149 | official | 2 | Mechanicus Implants | Intelligence, Tech |
+| DH2 Core Rulebook | 131 | official | 2 | Mechanicus Implants | Intelligence, Tech |
 
 ## Specialisations
 
@@ -70,7 +70,7 @@ The character is trained in the use of a particular kind of Mechendrite (extra m
 
 _Source: BC Core Rulebook, p. 129_
 
-Same text in: OW Core Rulebook p. 149.
+Same text in: OW Core Rulebook, p. 149.
 
 ### Dark Heresy (2nd ed.)
 

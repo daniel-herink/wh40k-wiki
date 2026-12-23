@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Alignment |
-|---|---|---|---|---|
-| BC Tome of Excess | 53 | 3 | Fellowship 55, Infamy 60 | Unaligned |
+| Source | Page | Authority | Tier | Prerequisites | Alignment |
+|---|---|---|---|---|---|
+| BC Tome of Excess | 53 | official | 3 | Fellowship 55, Infamy 60 | Unaligned |
 
 ## Rules text
 

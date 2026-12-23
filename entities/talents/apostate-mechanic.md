@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT hostileacquisitions | 34 | Tech-Use +10 |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT hostileacquisitions | 34 | official | Tech-Use +10 |
 
 ## Rules text
 

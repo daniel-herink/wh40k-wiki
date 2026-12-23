@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| DH1 The Radical's Handbook | 54 | Tech-Priest (Potentia Coil) |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| DH1 The Radical's Handbook | 54 | official | Tech-Priest (Potentia Coil) |
 
 ## Rules text
 

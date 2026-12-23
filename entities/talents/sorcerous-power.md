@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT edgeoftheabyss | 86 | Sorcerer |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT edgeoftheabyss | 86 | official | Sorcerer |
 
 ## Rules text
 

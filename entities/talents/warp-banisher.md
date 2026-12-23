@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| OW Enemies of the Imperium | 139 | 3 | Willpower 40, Resistance (Psychic Powers) | Psyker, Willpower |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| OW Enemies of the Imperium | 139 | official | 3 | Willpower 40, Resistance (Psychic Powers) | Psyker, Willpower |
 
 ## Rules text
 

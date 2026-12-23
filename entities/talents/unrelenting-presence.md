@@ -13,14 +13,16 @@ sources:
 
 # Unrelenting Presence
 
+> **Fan-made:** this talent is not from an official rulebook. It appears only in DH1 Humanity's Shield (5-6-17).
+
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| DH1 Humanity's Shield (5-6-17) | 73 | Radiant Presence |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| DH1 Humanity's Shield (5-6-17) | 73 | fan | Radiant Presence |
 
 ## Rules text
 
 The choice selected with Powerful Presence may now be used twice per round (or strategic round if space combat).
 
-_Source: DH1 Humanity's Shield (5-6-17), p. 73_
+_Source: DH1 Humanity's Shield (5-6-17), p. 73 (fan)_

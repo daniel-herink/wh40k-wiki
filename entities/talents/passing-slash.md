@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT The Dark Kin (Soul Reaver Companion) | 9 | WS 35, Pilot (Any One) |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT The Dark Kin (Soul Reaver Companion) | 9 | official | WS 35, Pilot (Any One) |
 
 ## Rules text
 

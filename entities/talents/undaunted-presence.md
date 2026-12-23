@@ -13,14 +13,16 @@ sources:
 
 # Undaunted Presence
 
+> **Fan-made:** this talent is not from an official rulebook. It appears only in DH1 Humanity's Shield (5-6-17).
+
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| DH1 Humanity's Shield (5-6-17) | 70 | Powerful Presence |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| DH1 Humanity's Shield (5-6-17) | 70 | fan | Powerful Presence |
 
 ## Rules text
 
 The choice selected with the Powerful Presence talent now grants +15 or -15 instead of +10 or -10.
 
-_Source: DH1 Humanity's Shield (5-6-17), p. 70_
+_Source: DH1 Humanity's Shield (5-6-17), p. 70 (fan)_

@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| OW Hammer of The Emperor | 98 | 3 | Two or more Cybernetics, Tech-Use +10, Cybernetic Boost | Intelligence, Tech |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| OW Hammer of The Emperor | 98 | official | 3 | Two or more Cybernetics, Tech-Use +10, Cybernetic Boost | Intelligence, Tech |
 
 ## Rules text
 

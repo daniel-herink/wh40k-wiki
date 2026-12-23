@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites | Replaces |
-|---|---|---|---|
-| DH1 Ascension | 108 | Mechanicus Implants | Enhanced Bionic Frame, Machinator Array, Mechadendrite Use (Gun, Manipulator, Medicae, Optical, Utility), The Flesh is Weak |
+| Source | Page | Authority | Prerequisites | Replaces |
+|---|---|---|---|---|
+| DH1 Ascension | 108 | official | Mechanicus Implants | Enhanced Bionic Frame, Machinator Array, Mechadendrite Use (Gun, Manipulator, Medicae, Optical, Utility), The Flesh is Weak |
 
 ## Rules text
 

@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| DW Core Rulebook | 114 | Adeptus Astartes, may not be taken by characters with a Psy Rating |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| DW Core Rulebook | 114 | official | Adeptus Astartes, may not be taken by characters with a Psy Rating |
 
 ## Rules text
 

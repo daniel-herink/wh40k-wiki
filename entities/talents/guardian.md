@@ -16,11 +16,11 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH1 Ascension | 122 | — | Agility 40 | — |
-| RT Core Rulebook | 100 | — | Agility 40 | — |
-| OW Hammer of The Emperor | 100 | 2 | Agility 40 | Agility, Defence |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH1 Ascension | 122 | official | — | Agility 40 | — |
+| RT Core Rulebook | 100 | official | — | Agility 40 | — |
+| OW Hammer of The Emperor | 100 | official | 2 | Agility 40 | Agility, Defence |
 
 ## Rules text
 
@@ -28,7 +28,7 @@ Years of serving as a bodyguard allows the Throne Agent to put himself in the li
 
 _Source: DH1 Ascension, p. 122_
 
-Same text in: RT Core Rulebook p. 100.
+Same text in: RT Core Rulebook, p. 100.
 
 ### Only War
 

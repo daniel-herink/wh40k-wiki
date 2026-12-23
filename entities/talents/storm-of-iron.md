@@ -16,11 +16,11 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DW Core Rulebook | 128 | — | Adeptus Astartes | — |
-| BC Core Rulebook | 132 | 2 | Ballistic Skill 40, Weapon Training (any ranged) | — |
-| OW Core Rulebook | 152 | 2 | Ballistic Skill 45, Weapon Training (any ranged) | Ballistic Skill, Offence |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DW Core Rulebook | 128 | official | — | Adeptus Astartes | — |
+| BC Core Rulebook | 132 | official | 2 | Ballistic Skill 40, Weapon Training (any ranged) | — |
+| OW Core Rulebook | 152 | official | 2 | Ballistic Skill 45, Weapon Training (any ranged) | Ballistic Skill, Offence |
 
 ## Rules text
 

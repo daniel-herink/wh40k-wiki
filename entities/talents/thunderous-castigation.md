@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| OW Shield of Humanity | 109 | 3 | Command +20, Scholastic Lore (Imperial Creed) +20 | Fellowship, Leadership |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| OW Shield of Humanity | 109 | official | 3 | Command +20, Scholastic Lore (Imperial Creed) +20 | Fellowship, Leadership |
 
 ## Rules text
 

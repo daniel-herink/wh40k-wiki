@@ -19,17 +19,17 @@ aliases: ["Psy Rating 1", "Psy Rating 2", "Psy Rating 3", "Psy Rating 4", "Psy R
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites |
-|---|---|---|---|
-| DH1 Core Rulebook (as Psy Rating 1) | 121 | — | — |
-| DH1 Core Rulebook (as Psy Rating 2) | 121 | — | Psy Rating 1 |
-| DH1 Core Rulebook (as Psy Rating 3) | 121 | — | Psy Rating 2 |
-| DH1 Core Rulebook (as Psy Rating 4) | 121 | — | Psy Rating 3 |
-| DH1 Core Rulebook (as Psy Rating 5) | 122 | — | Psy Rating 4 |
-| DH1 Core Rulebook (as Psy Rating 6) | 122 | — | Psy Rating 5 |
-| RT Core Rulebook | 105 | — | — |
-| DW Core Rulebook | 125 | — | — |
-| BC Core Rulebook | 130 | 3 | Psyker |
+| Source | Page | Authority | Tier | Prerequisites |
+|---|---|---|---|---|
+| DH1 Core Rulebook (as Psy Rating 1) | 121 | official | — | — |
+| DH1 Core Rulebook (as Psy Rating 2) | 121 | official | — | Psy Rating 1 |
+| DH1 Core Rulebook (as Psy Rating 3) | 121 | official | — | Psy Rating 2 |
+| DH1 Core Rulebook (as Psy Rating 4) | 121 | official | — | Psy Rating 3 |
+| DH1 Core Rulebook (as Psy Rating 5) | 122 | official | — | Psy Rating 4 |
+| DH1 Core Rulebook (as Psy Rating 6) | 122 | official | — | Psy Rating 5 |
+| RT Core Rulebook | 105 | official | — | — |
+| DW Core Rulebook | 125 | official | — | — |
+| BC Core Rulebook | 130 | official | 3 | Psyker |
 
 ## Rules text
 

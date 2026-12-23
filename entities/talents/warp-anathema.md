@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH2 Core Rulebook | 93 | 3 | Warp Disruption, Willpower 55 | Intelligence, Willpower |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH2 Core Rulebook | 93 | official | 3 | Warp Disruption, Willpower 55 | Intelligence, Willpower |
 
 ## Rules text
 

@@ -18,12 +18,12 @@ aliases: ["Unshakable Faith"]
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 123 | — | — | — |
-| RT Core Rulebook (as Unshakable Faith) | 109 | — | — | — |
-| DW Core Rulebook | 130 | — | — | — |
-| OW Core Rulebook | 154 | 2 | Willpower 35 | Willpower, Defence |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH1 Core Rulebook | 123 | official | — | — | — |
+| RT Core Rulebook (as Unshakable Faith) | 109 | official | — | — | — |
+| DW Core Rulebook | 130 | official | — | — | — |
+| OW Core Rulebook | 154 | official | 2 | Willpower 35 | Willpower, Defence |
 
 ## Rules text
 

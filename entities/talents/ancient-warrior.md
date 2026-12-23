@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites |
-|---|---|---|---|
-| BC Core Rulebook | 119 | 1 | Fellowship 35, Willpower 35 |
+| Source | Page | Authority | Tier | Prerequisites |
+|---|---|---|---|---|
+| BC Core Rulebook | 119 | official | 1 | Fellowship 35, Willpower 35 |
 
 ## Rules text
 

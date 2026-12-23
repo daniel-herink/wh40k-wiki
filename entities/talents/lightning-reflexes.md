@@ -18,13 +18,13 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 118 | — | — | — |
-| RT Core Rulebook | 102 | — | — | — |
-| DW Core Rulebook | 122 | — | — | — |
-| BC Core Rulebook | 128 | 1 | None | — |
-| OW Core Rulebook | 148 | 1 | None | Agility, Fieldcraft |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH1 Core Rulebook | 118 | official | — | — | — |
+| RT Core Rulebook | 102 | official | — | — | — |
+| DW Core Rulebook | 122 | official | — | — | — |
+| BC Core Rulebook | 128 | official | 1 | None | — |
+| OW Core Rulebook | 148 | official | 1 | None | Agility, Fieldcraft |
 
 ## Rules text
 
@@ -50,4 +50,4 @@ The character always expects trouble, even in the most innocuous situations, all
 
 _Source: BC Core Rulebook, p. 128_
 
-Same text in: OW Core Rulebook p. 148.
+Same text in: OW Core Rulebook, p. 148.

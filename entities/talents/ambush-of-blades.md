@@ -13,14 +13,16 @@ sources:
 
 # Ambush of Blades
 
+> **Fan-made:** this talent is not from an official rulebook. It appears only in RT Fear and Loathing 1.5.2.
+
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT Fear and Loathing 1.5.2 | 26 | — |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT Fear and Loathing 1.5.2 | 26 | fan | — |
 
 ## Rules text
 
 The Explorer has focused his efforts in the swirling art of melee. Melee Weapons used by the character have the Tearing Quality. If the weapon already has the Tearing Quality, then it gains Razor Sharp instead (Applied before any modifiers to Pen)
 
-_Source: RT Fear and Loathing 1.5.2, p. 26_
+_Source: RT Fear and Loathing 1.5.2, p. 26 (fan)_

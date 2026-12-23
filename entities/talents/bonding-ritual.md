@@ -15,10 +15,10 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT taucharacterguide | 9 | Willpower 35 |
-| RT Twilight Crusade | 113 | WP 35 |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT taucharacterguide | 9 | official | Willpower 35 |
+| RT Twilight Crusade | 113 | official | WP 35 |
 
 ## Rules text
 
@@ -28,4 +28,4 @@ As long as the Explorer is in a group containing another individual with this Ta
 
 _Source: RT taucharacterguide, p. 9_
 
-Same text in: RT Twilight Crusade p. 113.
+Same text in: RT Twilight Crusade, p. 113.

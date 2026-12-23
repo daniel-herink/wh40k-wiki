@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT faithandcoin | 76 | Medicae, Pure Faith |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT faithandcoin | 76 | official | Medicae, Pure Faith |
 
 ## Rules text
 

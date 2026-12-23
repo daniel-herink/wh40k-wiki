@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| OW Shield of Humanity | 108 | 2 | Strength 45, Bulging Biceps | Ballistic Skill, Offence |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| OW Shield of Humanity | 108 | official | 2 | Strength 45, Bulging Biceps | Ballistic Skill, Offence |
 
 ## Rules text
 

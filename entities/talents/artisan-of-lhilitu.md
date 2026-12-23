@@ -13,14 +13,16 @@ sources:
 
 # Artisan of Lhilitu
 
+> **Fan-made:** this talent is not from an official rulebook. It appears only in RT The Fringe is Yours.
+
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT The Fringe is Yours | 68 | Disciple of Shiamesh |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT The Fringe is Yours | 68 | fan | Disciple of Shiamesh |
 
 ## Rules text
 
 A Lhamaean can kill with a single poisoned caress, resulting in a painful yet artistic death. The Lhamaean inflicts a penalty on Toughness tests from the Toxic quality equal to 5x the Lhamaean’s Intelligence Bonus. In addition, if the Lhamaean rolls a 10 on any d10 of damage from the Toxic quality, then the enemy must make a Challenging (+0) Toughness test or be slain instantly.
 
-_Source: RT The Fringe is Yours, p. 68_
+_Source: RT The Fringe is Yours, p. 68 (fan)_

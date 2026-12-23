@@ -13,14 +13,16 @@ sources:
 
 # Indomitable
 
+> **Fan-made:** this talent is not from an official rulebook. It appears only in RT The Fringe is Yours.
+
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT The Fringe is Yours | 105 | Knight Seneschal |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT The Fringe is Yours | 105 | fan | Knight Seneschal |
 
 ## Rules text
 
 The character will not die when there is duty to be done. At the end of the character’s turn, roll a 1d10. On a 7+, the character’s Knight recovers a number of lost structural integrity equal to the character’s unmodified Intelligence bonus.
 
-_Source: RT The Fringe is Yours, p. 105_
+_Source: RT The Fringe is Yours, p. 105 (fan)_

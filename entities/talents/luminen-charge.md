@@ -16,11 +16,11 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| DH1 Core Rulebook | 119 | Tech-Priest (Electoo inductor/Potentia coil) |
-| RT Core Rulebook | 102 | Mechanicus Implants |
-| DW Core Rulebook | 123 | Techmarine or Mechanicus Implants |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| DH1 Core Rulebook | 119 | official | Tech-Priest (Electoo inductor/Potentia coil) |
+| RT Core Rulebook | 102 | official | Mechanicus Implants |
+| DW Core Rulebook | 123 | official | Techmarine or Mechanicus Implants |
 
 ## Rules text
 
@@ -54,4 +54,4 @@ The Explorer must pass a Toughness Test when he uses this ability or gain a leve
 
 _Source: RT Core Rulebook, p. 102_
 
-Same text in: DW Core Rulebook p. 123.
+Same text in: DW Core Rulebook, p. 123.

@@ -13,14 +13,16 @@ sources:
 
 # Master of the Joust
 
+> **Fan-made:** this talent is not from an official rulebook. It appears only in RT The Fringe is Yours.
+
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT The Fringe is Yours | 105 | Knight Questoris |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT The Fringe is Yours | 105 | fan | Knight Questoris |
 
 ## Rules text
 
 The character is a master of landing precise blows. When executing a Charge action, the character may reroll the attack if it misses.
 
-_Source: RT The Fringe is Yours, p. 105_
+_Source: RT The Fringe is Yours, p. 105 (fan)_

@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT faithandcoin | 80 | Common Lore (Any One), Scholastic Lore (Any One), Trade (Any One), Total Recall |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT faithandcoin | 80 | official | Common Lore (Any One), Scholastic Lore (Any One), Trade (Any One), Total Recall |
 
 ## Rules text
 

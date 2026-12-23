@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH2 Enemies Beyond | 37 | 3 | Fellowship 40, Willpower 50 | Fellowship |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH2 Enemies Beyond | 37 | official | 3 | Fellowship 40, Willpower 50 | Fellowship |
 
 ## Rules text
 

@@ -16,11 +16,11 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| BC Core Rulebook | 131 | 1 | Fellowship 30 | — |
-| OW Core Rulebook | 151 | 1 | Fellowship 40 | Fellowship, Leadership |
-| DH1 Humanity's Shield (5-6-17) | 72 | — | Undaunted Presence | — |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| BC Core Rulebook | 131 | official | 1 | Fellowship 30 | — |
+| OW Core Rulebook | 151 | official | 1 | Fellowship 40 | Fellowship, Leadership |
+| DH1 Humanity's Shield (5-6-17) | 72 | fan | — | Undaunted Presence | — |
 
 ## Rules text
 
@@ -34,8 +34,8 @@ There is something strong and inspiring about the character, the way he holds hi
 
 _Source: OW Core Rulebook, p. 151_
 
-### Dark Heresy (1st ed.)
+### Dark Heresy (1st ed.) (fan)
 
 The choice selected with the Powerful Presence talent now grants +20 or -20 instead of +15 or -15
 
-_Source: DH1 Humanity's Shield (5-6-17), p. 72_
+_Source: DH1 Humanity's Shield (5-6-17), p. 72 (fan)_

@@ -19,14 +19,14 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 114 | — | Strength 45 | — |
-| RT Core Rulebook | 96 | — | Strength 45 | — |
-| DW Core Rulebook | 115 | — | Strength 45 | — |
-| BC Core Rulebook | 121 | 2 | Strength 45 | — |
-| OW Core Rulebook | 142 | 2 | Strength 45 | Strength, Offence |
-| DH2 Core Rulebook | 124 | 2 | Strength 45 | Strength, Offence |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH1 Core Rulebook | 114 | official | — | Strength 45 | — |
+| RT Core Rulebook | 96 | official | — | Strength 45 | — |
+| DW Core Rulebook | 115 | official | — | Strength 45 | — |
+| BC Core Rulebook | 121 | official | 2 | Strength 45 | — |
+| OW Core Rulebook | 142 | official | 2 | Strength 45 | Strength, Offence |
+| DH2 Core Rulebook | 124 | official | 2 | Strength 45 | Strength, Offence |
 
 ## Rules text
 
@@ -40,7 +40,7 @@ Whereas a weaker man would be sent flying when using powerful weapons, the Explo
 
 _Source: RT Core Rulebook, p. 96_
 
-Same text in: DW Core Rulebook p. 115.
+Same text in: DW Core Rulebook, p. 115.
 
 ### Black Crusade
 
@@ -48,7 +48,7 @@ Whereas a weaker man would be sent flying when using heavy weapons, the characte
 
 _Source: BC Core Rulebook, p. 121_
 
-Same text in: OW Core Rulebook p. 142.
+Same text in: OW Core Rulebook, p. 142.
 
 ### Dark Heresy (2nd ed.)
 

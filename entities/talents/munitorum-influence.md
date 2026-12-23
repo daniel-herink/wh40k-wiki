@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| OW Core Rulebook | 150 | 2 | None | Fellowship, Social |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| OW Core Rulebook | 150 | official | 2 | None | Fellowship, Social |
 
 ## Rules text
 

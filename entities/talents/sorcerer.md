@@ -16,11 +16,11 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| DH1 Disciples of The Dark Gods | 118 | Intelligence 35, Willpower 35, Forbidden Lore (Warp or Daemonology) +10 or Scholastic Lore (Occult) +10 |
-| DH1 The Radical's Handbook | 169 | Intelligence 35+, Willpower 35+, Forbidden Lore (Demonology or Warp) +10 |
-| RT edgeoftheabyss | 86 | Intelligence 35, Forbidden Lore (Warp or Daemonology), Scholastic Lore (Occult) |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| DH1 Disciples of The Dark Gods | 118 | official | Intelligence 35, Willpower 35, Forbidden Lore (Warp or Daemonology) +10 or Scholastic Lore (Occult) +10 |
+| DH1 The Radical's Handbook | 169 | official | Intelligence 35+, Willpower 35+, Forbidden Lore (Demonology or Warp) +10 |
+| RT edgeoftheabyss | 86 | official | Intelligence 35, Forbidden Lore (Warp or Daemonology), Scholastic Lore (Occult) |
 
 ## Rules text
 

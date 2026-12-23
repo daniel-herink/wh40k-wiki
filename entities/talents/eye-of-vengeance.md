@@ -17,12 +17,12 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DW Core Rulebook | 118 | — | Astartes Weapons Training, Ballistic Skill 50 | — |
-| BC Core Rulebook | 125 | 3 | Ballistic Skill 50 | — |
-| OW Core Rulebook | 145 | 3 | Ballistic Skill 50 | Ballistic Skill, Offence |
-| DH2 Core Rulebook | 128 | 3 | Ballistic Skill 50 | Ballistic Skill, Offence |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DW Core Rulebook | 118 | official | — | Astartes Weapons Training, Ballistic Skill 50 | — |
+| BC Core Rulebook | 125 | official | 3 | Ballistic Skill 50 | — |
+| OW Core Rulebook | 145 | official | 3 | Ballistic Skill 50 | Ballistic Skill, Offence |
+| DH2 Core Rulebook | 128 | official | 3 | Ballistic Skill 50 | Ballistic Skill, Offence |
 
 ## Rules text
 
@@ -36,7 +36,7 @@ The character can focus his intent on where it is likely to do most damage to hi
 
 _Source: BC Core Rulebook, p. 125_
 
-Same text in: OW Core Rulebook p. 145.
+Same text in: OW Core Rulebook, p. 145.
 
 ### Dark Heresy (2nd ed.)
 

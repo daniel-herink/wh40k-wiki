@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH2 Enemies Beyond | 62 | 3 | Ambidextrous, Weapon Skill 40 | Defence, Weapon Skill |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH2 Enemies Beyond | 62 | official | 3 | Ambidextrous, Weapon Skill 40 | Defence, Weapon Skill |
 
 ## Rules text
 

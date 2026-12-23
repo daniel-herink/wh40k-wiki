@@ -18,13 +18,13 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 123 | — | Intelligence 30 | — |
-| RT Core Rulebook | 108 | — | Intelligence 30 | — |
-| DW Core Rulebook | 129 | — | Intelligence 30 | — |
-| BC Core Rulebook | 133 | 1 | Intelligence 30 | — |
-| OW Core Rulebook | 153 | 1 | Intelligence 30 | Intelligence, Knowledge |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH1 Core Rulebook | 123 | official | — | Intelligence 30 | — |
+| RT Core Rulebook | 108 | official | — | Intelligence 30 | — |
+| DW Core Rulebook | 129 | official | — | Intelligence 30 | — |
+| BC Core Rulebook | 133 | official | 1 | Intelligence 30 | — |
+| OW Core Rulebook | 153 | official | 1 | Intelligence 30 | Intelligence, Knowledge |
 
 ## Rules text
 
@@ -44,4 +44,4 @@ Mental conditioning or augmentation enables the character to record and recall g
 
 _Source: DW Core Rulebook, p. 129_
 
-Same text in: BC Core Rulebook p. 133; OW Core Rulebook p. 153.
+Same text in: BC Core Rulebook, p. 133; OW Core Rulebook, p. 153.

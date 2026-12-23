@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH2 Enemies Without | 65 | 1 | Agility 35, Rank 2 in the Dodge skill | Agility, Defence |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH2 Enemies Without | 65 | official | 1 | Agility 35, Rank 2 in the Dodge skill | Agility, Defence |
 
 ## Rules text
 

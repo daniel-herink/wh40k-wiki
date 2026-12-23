@@ -19,14 +19,14 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 116 | — | Willpower 35 | — |
-| RT Core Rulebook | 99 | — | Willpower 35 | — |
-| DW Core Rulebook | 119 | — | Willpower 35 | — |
-| BC Core Rulebook | 125 | 3 | Willpower 35 | — |
-| OW Core Rulebook | 145 | 3 | Willpower 35 | Willpower, Psyker |
-| DH2 Core Rulebook | 128 | 3 | Willpower 35 | Willpower, Psyker |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH1 Core Rulebook | 116 | official | — | Willpower 35 | — |
+| RT Core Rulebook | 99 | official | — | Willpower 35 | — |
+| DW Core Rulebook | 119 | official | — | Willpower 35 | — |
+| BC Core Rulebook | 125 | official | 3 | Willpower 35 | — |
+| OW Core Rulebook | 145 | official | 3 | Willpower 35 | Willpower, Psyker |
+| DH2 Core Rulebook | 128 | official | 3 | Willpower 35 | Willpower, Psyker |
 
 ## Rules text
 

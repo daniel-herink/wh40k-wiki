@@ -18,13 +18,13 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH1 Ascension | 123 | — | Weapons Skill 35, Agility 35 | — |
-| RT Core Rulebook | 108 | — | Weapons Skill 35, Agility 35 | — |
-| DW Core Rulebook | 130 | — | Weapons Skill 35, Agility 35 | — |
-| BC Core Rulebook | 134 | 1 | Weapon Skill 35, Agility 35 | — |
-| OW Core Rulebook | 154 | 1 | Weapon Skill 35, Agility 35 | Strength, Offence |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH1 Ascension | 123 | official | — | Weapons Skill 35, Agility 35 | — |
+| RT Core Rulebook | 108 | official | — | Weapons Skill 35, Agility 35 | — |
+| DW Core Rulebook | 130 | official | — | Weapons Skill 35, Agility 35 | — |
+| BC Core Rulebook | 134 | official | 1 | Weapon Skill 35, Agility 35 | — |
+| OW Core Rulebook | 154 | official | 1 | Weapon Skill 35, Agility 35 | Strength, Offence |
 
 ## Rules text
 
@@ -32,7 +32,7 @@ Due to extensive training in unarmed combat, the Throne Agent’s unarmed combat
 
 _Source: DH1 Ascension, p. 123_
 
-Same text in: RT Core Rulebook p. 108.
+Same text in: RT Core Rulebook, p. 108.
 
 ### Deathwatch
 

@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites | Replaces |
-|---|---|---|---|
-| DH1 Ascension | 110 | Mechanicus Implants | Autosanguine, Chem Geld, Orthoproxy, Prosanguine, Rite of Pure Thought |
+| Source | Page | Authority | Prerequisites | Replaces |
+|---|---|---|---|---|
+| DH1 Ascension | 110 | official | Mechanicus Implants | Autosanguine, Chem Geld, Orthoproxy, Prosanguine, Rite of Pure Thought |
 
 ## Rules text
 

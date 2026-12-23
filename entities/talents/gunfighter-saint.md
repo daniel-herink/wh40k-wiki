@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites | Replaces |
-|---|---|---|---|
-| DH1 Ascension | 108 | Ballistic Skill 40, Agility 40, Pistol Weapon Training (any) | Ambidextrous, Two-Weapon Wielder (Ballistic), Dual Shot, Independent Targeting, and Gunslinger Talents |
+| Source | Page | Authority | Prerequisites | Replaces |
+|---|---|---|---|---|
+| DH1 Ascension | 108 | official | Ballistic Skill 40, Agility 40, Pistol Weapon Training (any) | Ambidextrous, Two-Weapon Wielder (Ballistic), Dual Shot, Independent Targeting, and Gunslinger Talents |
 
 ## Rules text
 

@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| OW Enemies of the Imperium | 138 | 3 | Perception 35, Dodge +10 or Parry +10 | Perception, Finesse |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| OW Enemies of the Imperium | 138 | official | 3 | Perception 35, Dodge +10 or Parry +10 | Perception, Finesse |
 
 ## Rules text
 

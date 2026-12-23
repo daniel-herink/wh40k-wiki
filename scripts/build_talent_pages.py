@@ -65,9 +65,14 @@ def label(a, meta, multi) -> str:
     return f"{s} (as {a['printed']})" if a["printed"] in multi else s
 
 
+def cite(a, meta) -> str:
+    """Source and page; a book that is not official says what it is: "RT The Fringe is Yours, p. 8 (fan)"."""
+    return f"{source_label(a, meta)}, p. {a['page']}" + ("" if a["authority"] == "official" else f" ({a['authority']})")
+
+
 def render(name, apps, slug, meta, today) -> str:
     lines = sorted({a["line"] for a in apps}, key=LINE_ORDER.index)
-    fan = all(a["authority"] != "official" for a in apps)
+    fan = all(a["authority"] == "fan" for a in apps)
     groups = [a for a in apps if value(a.get("groups"))]
     tags = ["talent"] + (["talent-group"] if groups else []) + [f"line-{x}" for x in lines] + (["fan-made"] if fan else [])
     srcs = list(dict.fromkeys(f"{a['line']}/{a['slug']} p{a['page']}" for a in apps))
@@ -79,11 +84,15 @@ def render(name, apps, slug, meta, today) -> str:
     out += ["sources:"] + [f'  - "{x}"' for x in srcs]
     if aka:
         out.append("aliases: [" + ", ".join(json.dumps(x, ensure_ascii=False) for x in aka) + "]")
-    out += ["---", "", f"# {name}", "", "## Requirements by game line", ""]
+    out += ["---", "", f"# {name}", ""]
+    if fan:
+        books = list(dict.fromkeys(source_label(a, meta) for a in apps))
+        out += [f"> **Fan-made:** this talent is not from an official rulebook. It appears only in {' and '.join(books)}.", ""]
+    out += ["## Requirements by game line", ""]
     cols = [(f, h) for f, h in FIELDS if f == "prerequisites" or any(value(a.get(f)) for a in apps)]
-    out += ["| Source | Page | " + " | ".join(h for _, h in cols) + " |", "|" + "---|" * (len(cols) + 2)]
+    out += ["| Source | Page | Authority | " + " | ".join(h for _, h in cols) + " |", "|" + "---|" * (len(cols) + 3)]
     for a in apps:
-        out.append(f"| {md_cell(label(a, meta, aka))} | {a['page']} | "
+        out.append(f"| {md_cell(label(a, meta, aka))} | {a['page']} | {a['authority']} | "
                    + " | ".join(md_cell(value(a.get(f))) for f, _ in cols) + " |")
     out.append("")
     if groups:
@@ -112,17 +121,19 @@ def render(name, apps, slug, meta, today) -> str:
                 head += " – " + source_label(a, meta).split(" ", 1)[1]
             if a["printed"] in aka:
                 head += f": {a['printed']}"
+            if a["authority"] != "official":
+                head += f" ({a['authority']})"
             out += [f"### {head}", ""]
         for t in a["text"]:
             out += [t, ""]
-        out += [f"_Source: {source_label(a, meta)}, p. {a['page']}_", ""]
+        out += [f"_Source: {cite(a, meta)}_", ""]
         if same:
             fan_copy = [b for b in same if b["slug"] in FAN.get(name, {})]
             exact = [b for b in same if b not in fan_copy]
             if exact:
-                out += ["Same text in: " + "; ".join(f"{source_label(b, meta)} p. {b['page']}" for b in exact) + ".", ""]
+                out += ["Same text in: " + "; ".join(cite(b, meta) for b in exact) + ".", ""]
             for b in fan_copy:
-                out += [f"Reprinted in shorter form in {source_label(b, meta)} p. {b['page']} (fan-made). {FAN[name][b['slug']]}".rstrip(), ""]
+                out += [f"Reprinted in shorter form in {cite(b, meta)}. {FAN[name][b['slug']]}".rstrip(), ""]
     return "\n".join(out).rstrip() + "\n"
 
 
@@ -146,6 +157,8 @@ def main() -> int:
             if key(printed) in alias:
                 used.add(key(printed))
             for name in alias.get(key(printed), [printed]):
+                if name == f"{printed} (Ascension)":        # our own suffix, not a different printed name
+                    printed = name
                 pages.setdefault(key(name), {"name": name, "apps": []})["apps"].append(
                     {**t, "text": whole_sentences(t["text"]), "printed": printed, "line": r["line"], "slug": r["slug"], "authority": r["authority"], "priority": r["priority"]})
     unused = set(alias) - used - {key("Unshakable Faith")}

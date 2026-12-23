@@ -19,14 +19,14 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 115 | — | Willpower 40 | — |
-| RT Core Rulebook | 97 | — | Willpower 40 | — |
-| DW Core Rulebook | 117 | — | Willpower 40 | — |
-| BC Core Rulebook | 123 | 1 | Willpower 40 | — |
-| OW Core Rulebook | 143 | 1 | Willpower 40 | Willpower, Defence |
-| DH2 Core Rulebook | 126 | 1 | Willpower 40 | Willpower, Defence |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH1 Core Rulebook | 115 | official | — | Willpower 40 | — |
+| RT Core Rulebook | 97 | official | — | Willpower 40 | — |
+| DW Core Rulebook | 117 | official | — | Willpower 40 | — |
+| BC Core Rulebook | 123 | official | 1 | Willpower 40 | — |
+| OW Core Rulebook | 143 | official | 1 | Willpower 40 | Willpower, Defence |
+| DH2 Core Rulebook | 126 | official | 1 | Willpower 40 | Willpower, Defence |
 
 ## Rules text
 
@@ -52,7 +52,7 @@ Through either willpower or sheer stubbornness, the Heretic refuses to die. When
 
 _Source: BC Core Rulebook, p. 123_
 
-Same text in: OW Core Rulebook p. 143.
+Same text in: OW Core Rulebook, p. 143.
 
 ### Dark Heresy (2nd ed.)
 

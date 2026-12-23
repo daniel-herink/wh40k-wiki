@@ -28,23 +28,23 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| DH1 Disciples of The Dark Gods | 189 | Non Player Characters only, they must have free will, and may not be applied to Daemons and other non-living creatures |
-| DH1 Ascension | 197 | Non-player Characters only (they must have free will) and may not applied to Daemons and other non-living creatures |
-| DH1 The Radical's Handbook | 231 | Limited to Non-Player Characters with free will; may not be applied to daemons and other non-living creatures |
-| DH1 Apostasy Gambit 3 - The Chaos Commandment | 9 | Non Player Characters only; they must have free will. This talent may not be applied to Daemons and other non-living creatures |
-| DH1 Haarlock's Legacy 03 - Dead Stars | 60 | Non Player Characters only; they must have free will. This talent may not be applied to Daemons and other non-living creatures |
-| RT Stars of Inequity | 5 | — |
-| RT The Navis Primer | 5 | — |
-| RT thekoronusbestiary | 43 | — |
-| RT edgeoftheabyss | 51 | Non-player Characters only, must have free will, may not be applied to Daemons or other nonliving creatures |
-| RT hostileacquisitions | 126 | Non-player Characters only, must have free will, may not be applied to Daemons or other nonliving creatures |
-| RT Stars of Inequity | 128 | Non-Player Characters only, must have free will |
-| RT Warpstorm - 1 - The Frozen Reaches | 64 | — |
-| RT The Soul Reaver | 123 | Non-player Characters only, must have free will, may not be applied to daemons or other nonliving creatures |
-| RT Lure of the Expanse | 126 | NPCs only, must have free will, may not be applied to Deamons or non-living creatures |
-| DW achilusassault | 133 | Limited to Non-Player Characters with free will; may not be applied to daemons and other non-living creatures |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| DH1 Disciples of The Dark Gods | 189 | official | Non Player Characters only, they must have free will, and may not be applied to Daemons and other non-living creatures |
+| DH1 Ascension | 197 | official | Non-player Characters only (they must have free will) and may not applied to Daemons and other non-living creatures |
+| DH1 The Radical's Handbook | 231 | official | Limited to Non-Player Characters with free will; may not be applied to daemons and other non-living creatures |
+| DH1 Apostasy Gambit 3 - The Chaos Commandment | 9 | official | Non Player Characters only; they must have free will. This talent may not be applied to Daemons and other non-living creatures |
+| DH1 Haarlock's Legacy 03 - Dead Stars | 60 | official | Non Player Characters only; they must have free will. This talent may not be applied to Daemons and other non-living creatures |
+| RT Stars of Inequity | 5 | official | — |
+| RT The Navis Primer | 5 | official | — |
+| RT thekoronusbestiary | 43 | official | — |
+| RT edgeoftheabyss | 51 | official | Non-player Characters only, must have free will, may not be applied to Daemons or other nonliving creatures |
+| RT hostileacquisitions | 126 | official | Non-player Characters only, must have free will, may not be applied to Daemons or other nonliving creatures |
+| RT Stars of Inequity | 128 | official | Non-Player Characters only, must have free will |
+| RT Warpstorm - 1 - The Frozen Reaches | 64 | official | — |
+| RT The Soul Reaver | 123 | official | Non-player Characters only, must have free will, may not be applied to daemons or other nonliving creatures |
+| RT Lure of the Expanse | 126 | official | NPCs only, must have free will, may not be applied to Deamons or non-living creatures |
+| DW achilusassault | 133 | official | Limited to Non-Player Characters with free will; may not be applied to daemons and other non-living creatures |
 
 ## Rules text
 
@@ -52,7 +52,7 @@ The NPC has a number of Fate Points equal to half his Willpower Bonus (rounding 
 
 _Source: DH1 Disciples of The Dark Gods, p. 189_
 
-Same text in: DH1 The Radical's Handbook p. 231; DH1 Apostasy Gambit 3 - The Chaos Commandment p. 9; DH1 Haarlock's Legacy 03 - Dead Stars p. 60; DW achilusassault p. 133.
+Same text in: DH1 The Radical's Handbook, p. 231; DH1 Apostasy Gambit 3 - The Chaos Commandment, p. 9; DH1 Haarlock's Legacy 03 - Dead Stars, p. 60; DW achilusassault, p. 133.
 
 ### Dark Heresy (1st ed.) – Ascension
 
@@ -66,7 +66,7 @@ Some of the adversaries presented in this volume are extremely dangerous individ
 
 _Source: RT Stars of Inequity, p. 5_
 
-Same text in: RT The Navis Primer p. 5; RT thekoronusbestiary p. 43.
+Same text in: RT The Navis Primer, p. 5; RT thekoronusbestiary, p. 43.
 
 ### Rogue Trader – edgeoftheabyss
 
@@ -74,7 +74,7 @@ The NPC has a number of Fate Points equal to half his Willpower Bonus (rounding 
 
 _Source: RT edgeoftheabyss, p. 51_
 
-Same text in: RT hostileacquisitions p. 126; RT Stars of Inequity p. 128; RT The Soul Reaver p. 123.
+Same text in: RT hostileacquisitions, p. 126; RT Stars of Inequity, p. 128; RT The Soul Reaver, p. 123.
 
 ### Rogue Trader – Warpstorm - 1 - The Frozen Reaches
 

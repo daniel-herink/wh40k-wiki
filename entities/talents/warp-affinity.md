@@ -15,10 +15,10 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT Core Rulebook | 109 | Psy Rating |
-| DW Core Rulebook | 130 | Psy Rating |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT Core Rulebook | 109 | official | Psy Rating |
+| DW Core Rulebook | 130 | official | Psy Rating |
 
 ## Rules text
 
@@ -26,4 +26,4 @@ The Explorer has a special connection to the warp, allowing him to occasionally 
 
 _Source: RT Core Rulebook, p. 109_
 
-Same text in: DW Core Rulebook p. 130.
+Same text in: DW Core Rulebook, p. 130.

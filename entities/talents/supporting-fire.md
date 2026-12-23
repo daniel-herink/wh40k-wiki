@@ -15,10 +15,10 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT taucharacterguide | 11 | None |
-| RT Twilight Crusade | 113 | None |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT taucharacterguide | 11 | official | None |
+| RT Twilight Crusade | 113 | official | None |
 
 ## Rules text
 
@@ -28,4 +28,4 @@ Any time an enemy makes a Charge Action to become engaged in melee with an allie
 
 _Source: RT taucharacterguide, p. 11_
 
-Same text in: RT Twilight Crusade p. 113.
+Same text in: RT Twilight Crusade, p. 113.

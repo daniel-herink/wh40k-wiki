@@ -16,11 +16,11 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| DH1 Core Rulebook | 118 | Hatred (any) |
-| RT Core Rulebook | 102 | Hatred (any) |
-| DW Core Rulebook | 122 | Hatred (any) |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| DH1 Core Rulebook | 118 | official | Hatred (any) |
+| RT Core Rulebook | 102 | official | Hatred (any) |
+| DW Core Rulebook | 122 | official | Hatred (any) |
 
 ## Rules text
 

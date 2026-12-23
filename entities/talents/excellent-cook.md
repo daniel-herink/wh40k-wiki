@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| OW Hammer of The Emperor | 99 | 1 | Trade (Cook) +10 | Fieldcraft, General |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| OW Hammer of The Emperor | 99 | official | 1 | Trade (Cook) +10 | Fieldcraft, General |
 
 ## Rules text
 

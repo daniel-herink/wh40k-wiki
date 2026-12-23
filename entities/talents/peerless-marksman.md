@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites | Replaces |
-|---|---|---|---|
-| DH1 Ascension | 109 | Ballistic Skill 40, | Crack Shot, Deadeye Shot, Marksman, Mighty Shot, Sharpshooter |
+| Source | Page | Authority | Prerequisites | Replaces |
+|---|---|---|---|---|
+| DH1 Ascension | 109 | official | Ballistic Skill 40, | Crack Shot, Deadeye Shot, Marksman, Mighty Shot, Sharpshooter |
 
 ## Rules text
 

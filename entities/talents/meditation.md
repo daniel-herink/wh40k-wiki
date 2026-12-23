@@ -18,13 +18,13 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 119 | — | — | — |
-| RT Core Rulebook | 104 | — | — | — |
-| DW Core Rulebook | 124 | — | — | — |
-| BC Core Rulebook | 129 | 1 | None | — |
-| OW Core Rulebook | 149 | 1 | None | Willpower, Knowledge |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH1 Core Rulebook | 119 | official | — | — | — |
+| RT Core Rulebook | 104 | official | — | — | — |
+| DW Core Rulebook | 124 | official | — | — | — |
+| BC Core Rulebook | 129 | official | 1 | None | — |
+| OW Core Rulebook | 149 | official | 1 | None | Willpower, Knowledge |
 
 ## Rules text
 
@@ -44,7 +44,7 @@ The character has mastered his body and its reactions by the practice of meditat
 
 _Source: DW Core Rulebook, p. 124_
 
-Same text in: BC Core Rulebook p. 129.
+Same text in: BC Core Rulebook, p. 129.
 
 ### Only War
 

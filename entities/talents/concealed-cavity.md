@@ -16,11 +16,11 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| DH1 Core Rulebook | 115 | — |
-| RT Core Rulebook | 97 | — |
-| DW Core Rulebook | 116 | — |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| DH1 Core Rulebook | 115 | official | — |
+| RT Core Rulebook | 97 | official | — |
+| DW Core Rulebook | 116 | official | — |
 
 ## Rules text
 
@@ -34,4 +34,4 @@ The character’s flesh or augmetics conceals a small compartment. This might be
 
 _Source: RT Core Rulebook, p. 97_
 
-Same text in: DW Core Rulebook p. 116.
+Same text in: DW Core Rulebook, p. 116.

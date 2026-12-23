@@ -15,10 +15,10 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| DH1 Disciples of The Dark Gods | 118 | Perception 40, Intelligence 45, Sorcerer |
-| DH1 The Radical's Handbook | 170 | Perception 40+, Intelligence 45+, Sorcerer |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| DH1 Disciples of The Dark Gods | 118 | official | Perception 40, Intelligence 45, Sorcerer |
+| DH1 The Radical's Handbook | 170 | official | Perception 40+, Intelligence 45+, Sorcerer |
 
 ## Rules text
 

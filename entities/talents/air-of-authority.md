@@ -20,15 +20,15 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 114 | — | Fellowship 30 | — |
-| DH1 The Radical's Handbook | 147 | — | — | — |
-| RT Core Rulebook | 95 | — | Fellowship 30 | — |
-| DW Core Rulebook | 114 | — | Fellowship 30 | — |
-| BC Core Rulebook | 119 | 1 | Fellowship 30 | — |
-| BC Tome of Excess | 64 | 1 | Fellowship 30 | — |
-| OW Core Rulebook | 141 | 1 | Fellowship 30 | Fellowship, Leadership |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH1 Core Rulebook | 114 | official | — | Fellowship 30 | — |
+| DH1 The Radical's Handbook | 147 | official | — | — | — |
+| RT Core Rulebook | 95 | official | — | Fellowship 30 | — |
+| DW Core Rulebook | 114 | official | — | Fellowship 30 | — |
+| BC Core Rulebook | 119 | official | 1 | Fellowship 30 | — |
+| BC Tome of Excess | 64 | official | 1 | Fellowship 30 | — |
+| OW Core Rulebook | 141 | official | 1 | Fellowship 30 | Fellowship, Leadership |
 
 ## Rules text
 

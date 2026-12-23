@@ -19,14 +19,14 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 115 | — | Strength 40 | — |
-| RT Core Rulebook | 97 | — | Strength 40 | — |
-| DW Core Rulebook | 116 | — | Strength 40 | — |
-| BC Core Rulebook | 122 | 3 | Weapon Skill 40 | — |
-| OW Core Rulebook | 143 | 3 | Weapon Skill 40 | Weapon Skill, Offence |
-| DH2 Core Rulebook | 126 | 3 | Weapon Skill 40 | Weapon Skill, Offence |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH1 Core Rulebook | 115 | official | — | Strength 40 | — |
+| RT Core Rulebook | 97 | official | — | Strength 40 | — |
+| DW Core Rulebook | 116 | official | — | Strength 40 | — |
+| BC Core Rulebook | 122 | official | 3 | Weapon Skill 40 | — |
+| OW Core Rulebook | 143 | official | 3 | Weapon Skill 40 | Weapon Skill, Offence |
+| DH2 Core Rulebook | 126 | official | 3 | Weapon Skill 40 | Weapon Skill, Offence |
 
 ## Rules text
 

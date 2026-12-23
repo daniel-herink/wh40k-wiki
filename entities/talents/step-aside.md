@@ -19,14 +19,14 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 123 | — | Agility 40, Dodge | — |
-| RT Core Rulebook | 107 | — | Agility 40, Dodge | — |
-| DW Core Rulebook | 128 | — | Agility 40, Dodge | — |
-| BC Core Rulebook | 132 | 3 | Agility 40, Dodge, Parry | — |
-| OW Core Rulebook | 152 | 3 | Agility 40, Dodge or Parry | Agility, Defence |
-| DH2 Core Rulebook | 132 | 3 | Agility 40, Dodge or Parry | Agility, Defence |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH1 Core Rulebook | 123 | official | — | Agility 40, Dodge | — |
+| RT Core Rulebook | 107 | official | — | Agility 40, Dodge | — |
+| DW Core Rulebook | 128 | official | — | Agility 40, Dodge | — |
+| BC Core Rulebook | 132 | official | 3 | Agility 40, Dodge, Parry | — |
+| OW Core Rulebook | 152 | official | 3 | Agility 40, Dodge or Parry | Agility, Defence |
+| DH2 Core Rulebook | 132 | official | 3 | Agility 40, Dodge or Parry | Agility, Defence |
 
 ## Rules text
 
@@ -40,7 +40,7 @@ The Explorer can sway his body out of the path of an attack, causing it to pass 
 
 _Source: RT Core Rulebook, p. 107_
 
-Same text in: DW Core Rulebook p. 128.
+Same text in: DW Core Rulebook, p. 128.
 
 ### Black Crusade
 
@@ -48,7 +48,7 @@ The character can sway his body out of the path of an attack, causing it to pass
 
 _Source: BC Core Rulebook, p. 132_
 
-Same text in: OW Core Rulebook p. 152.
+Same text in: OW Core Rulebook, p. 152.
 
 ### Dark Heresy (2nd ed.)
 

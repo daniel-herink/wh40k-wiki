@@ -18,13 +18,13 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| RT Core Rulebook | 109 | — | Navigator or Psy Rating, Psyniscience Skill, Perception 30 | — |
-| DW Core Rulebook | 130 | — | Psy Rating, Psyniscience Skill, Perception 30 | — |
-| BC Core Rulebook | 134 | 1 | Psy Rating, Psyniscience, Perception 30 | — |
-| OW Core Rulebook | 154 | 1 | Psy Rating, Psyniscience, Perception 30 | Perception, Psyker |
-| DH2 Core Rulebook | 134 | 1 | Perception 30, Psy rating, Psyniscience | Perception, Psyker |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| RT Core Rulebook | 109 | official | — | Navigator or Psy Rating, Psyniscience Skill, Perception 30 | — |
+| DW Core Rulebook | 130 | official | — | Psy Rating, Psyniscience Skill, Perception 30 | — |
+| BC Core Rulebook | 134 | official | 1 | Psy Rating, Psyniscience, Perception 30 | — |
+| OW Core Rulebook | 154 | official | 1 | Psy Rating, Psyniscience, Perception 30 | Perception, Psyker |
+| DH2 Core Rulebook | 134 | official | 1 | Perception 30, Psy rating, Psyniscience | Perception, Psyker |
 
 ## Rules text
 
@@ -32,7 +32,7 @@ The Explorer’s senses have evolved to perceive the warp in parallel with the p
 
 _Source: RT Core Rulebook, p. 109_
 
-Same text in: DW Core Rulebook p. 130.
+Same text in: DW Core Rulebook, p. 130.
 
 ### Black Crusade
 
@@ -40,7 +40,7 @@ The character’s senses have evolved to perceive the Warp in parallel with the 
 
 _Source: BC Core Rulebook, p. 134_
 
-Same text in: OW Core Rulebook p. 154.
+Same text in: OW Core Rulebook, p. 154.
 
 ### Dark Heresy (2nd ed.)
 

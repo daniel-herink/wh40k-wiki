@@ -16,11 +16,11 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| DH1 Core Rulebook | 116 | Tech-Priest (Respirator Unit) |
-| RT Core Rulebook | 99 | Mechanicus Implants |
-| DW Core Rulebook | 119 | Techmarine or Mechanicus Implants |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| DH1 Core Rulebook | 116 | official | Tech-Priest (Respirator Unit) |
+| RT Core Rulebook | 99 | official | Mechanicus Implants |
+| DW Core Rulebook | 119 | official | Techmarine or Mechanicus Implants |
 
 ## Rules text
 
@@ -34,4 +34,4 @@ The Explorer can haywire his vox synthesisers, causing a hideous blast of noise 
 
 _Source: RT Core Rulebook, p. 99_
 
-Same text in: DW Core Rulebook p. 119.
+Same text in: DW Core Rulebook, p. 119.

@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH2 Dark Heresy Second Edtiion - Enemies Within | 39 | 2 | Cleanse with Fire, Ballistic Skill 45 | Ballistic Skill, Offence |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH2 Dark Heresy Second Edtiion - Enemies Within | 39 | official | 2 | Cleanse with Fire, Ballistic Skill 45 | Ballistic Skill, Offence |
 
 ## Rules text
 

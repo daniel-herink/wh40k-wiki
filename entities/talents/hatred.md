@@ -22,16 +22,16 @@ aliases: ["Hatred (Imperial Organisations)"]
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 118 | — | — | — |
-| DH1 The Radical's Handbook | 148 | — | — | — |
-| RT Core Rulebook | 100 | — | — | — |
-| RT hostileacquisitions (as Hatred (Imperial Organisations)) | 48 | — | — | — |
-| DW Core Rulebook | 120 | — | — | — |
-| BC Core Rulebook | 126 | 2 | None | — |
-| OW Core Rulebook | 146 | 2 | None | Weapon Skill, Social |
-| DH2 Core Rulebook | 129 | 2 | None | Weapon Skill, Social |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH1 Core Rulebook | 118 | official | — | — | — |
+| DH1 The Radical's Handbook | 148 | official | — | — | — |
+| RT Core Rulebook | 100 | official | — | — | — |
+| RT hostileacquisitions (as Hatred (Imperial Organisations)) | 48 | official | — | — | — |
+| DW Core Rulebook | 120 | official | — | — | — |
+| BC Core Rulebook | 126 | official | 2 | None | — |
+| OW Core Rulebook | 146 | official | 2 | None | Weapon Skill, Social |
+| DH2 Core Rulebook | 129 | official | 2 | None | Weapon Skill, Social |
 
 ## Specialisations
 
@@ -60,7 +60,7 @@ A group, organisation or race has wronged the Explorer in the past, fuelling thi
 
 _Source: RT Core Rulebook, p. 100_
 
-Same text in: DW Core Rulebook p. 120.
+Same text in: DW Core Rulebook, p. 120.
 
 ### Rogue Trader – hostileacquisitions: Hatred (Imperial Organisations)
 
@@ -74,4 +74,4 @@ A group, organisation or race has wronged the character in the past, fuelling th
 
 _Source: BC Core Rulebook, p. 126_
 
-Same text in: OW Core Rulebook p. 146; DH2 Core Rulebook p. 129.
+Same text in: OW Core Rulebook, p. 146; DH2 Core Rulebook, p. 129.

@@ -17,12 +17,12 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 119 | — | Fellowship 30 | — |
-| RT Core Rulebook | 103 | — | Fellowship 30 | — |
-| DW Core Rulebook | 124 | — | Fellowship 30 | — |
-| OW Core Rulebook | 149 | 3 | Inspire Wrath | Fellowship, Leadership |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH1 Core Rulebook | 119 | official | — | Fellowship 30 | — |
+| RT Core Rulebook | 103 | official | — | Fellowship 30 | — |
+| DW Core Rulebook | 124 | official | — | Fellowship 30 | — |
+| OW Core Rulebook | 149 | official | 3 | Inspire Wrath | Fellowship, Leadership |
 
 ## Rules text
 

@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| DH1 Ascension | 122 | Intelligence 45, Willpower 45 |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| DH1 Ascension | 122 | official | Intelligence 45, Willpower 45 |
 
 ## Rules text
 

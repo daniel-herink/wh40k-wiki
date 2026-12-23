@@ -13,14 +13,16 @@ sources:
 
 # Machine Spirit's Grace
 
+> **Fan-made:** this talent is not from an official rulebook. It appears only in DH1 Humanity's Shield (5-6-17).
+
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| DH1 Humanity's Shield (5-6-17) | 79 | Drive (Ground Vehicle,Hover Vehicle, Walker), Pilot (Civilian, Military, Spacecraft) |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| DH1 Humanity's Shield (5-6-17) | 79 | fan | Drive (Ground Vehicle,Hover Vehicle, Walker), Pilot (Civilian, Military, Spacecraft) |
 
 ## Rules text
 
 Make a Challenging (+0) Drive or Pilot Test. All those aboard gain a 5+(5*Degrees of Success) bonus to their next attack or avoidance roll.
 
-_Source: DH1 Humanity's Shield (5-6-17), p. 79_
+_Source: DH1 Humanity's Shield (5-6-17), p. 79 (fan)_

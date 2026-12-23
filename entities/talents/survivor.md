@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| DW ritesofbattle | 133 | — |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| DW ritesofbattle | 133 | official | — |
 
 ## Rules text
 

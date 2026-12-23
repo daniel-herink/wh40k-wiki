@@ -13,11 +13,13 @@ sources:
 
 # Shamanic Insights
 
+> **Fan-made:** this talent is not from an official rulebook. It appears only in RT The Fringe is Yours.
+
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT The Fringe is Yours | 70 | — |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT The Fringe is Yours | 70 | fan | — |
 
 ## Rules text
 
@@ -25,4 +27,4 @@ The Beastmaster fluidly controls his charges in the midst of battle. He may cont
 
 Razorwing Flock: Razorwing Flock Wing and Beak/Claw attacks are treated as having Pen 6. Clawed Fiend: For every 10 wounds a Clawed Fiend loses, he may make an extra Standard Attack in melee, or make an additional attack as per the Swift and Lightning Attack talents. Khymera: The Khymera gains a PR45 force field that does not overload naturally, and its attacks gain the Warp Weapon quality.
 
-_Source: RT The Fringe is Yours, p. 70_
+_Source: RT The Fringe is Yours, p. 70 (fan)_

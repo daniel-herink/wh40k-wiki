@@ -16,11 +16,11 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| DH1 Core Rulebook | 116 | Tech-Priest (Potentia coil) |
-| RT Core Rulebook | 98 | Mechanicus Implants |
-| DW Core Rulebook | 118 | Techmarine or Mechanicus Implants |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| DH1 Core Rulebook | 116 | official | Tech-Priest (Potentia coil) |
+| RT Core Rulebook | 98 | official | Mechanicus Implants |
+| DW Core Rulebook | 118 | official | Techmarine or Mechanicus Implants |
 
 ## Rules text
 
@@ -34,4 +34,4 @@ The Explorer has learned to focus the power stored within his Potentia Coil with
 
 _Source: RT Core Rulebook, p. 98_
 
-Same text in: DW Core Rulebook p. 118.
+Same text in: DW Core Rulebook, p. 118.

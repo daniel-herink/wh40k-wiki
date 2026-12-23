@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH2 Enemies Beyond | 61 | 2 | Forbidden Lore (Daemonology), Willpower 40 | Offence, Willpower |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH2 Enemies Beyond | 61 | official | 2 | Forbidden Lore (Daemonology), Willpower 40 | Offence, Willpower |
 
 ## Rules text
 

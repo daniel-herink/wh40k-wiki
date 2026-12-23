@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT intothestorm | 52 | Kroot, Strength 45+, Agility 45+ |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT intothestorm | 52 | official | Kroot, Strength 45+, Agility 45+ |
 
 ## Rules text
 

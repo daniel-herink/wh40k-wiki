@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH2 Core Rulebook | 128 | 2 | Clues from the Crowds, Fellowship 35 | Fellowship, Social |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH2 Core Rulebook | 128 | official | 2 | Clues from the Crowds, Fellowship 35 | Fellowship, Social |
 
 ## Rules text
 

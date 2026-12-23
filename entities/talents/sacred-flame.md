@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| OW Hammer of The Emperor | 104 | 3 | Willpower 40, Cleanse and Purify | Offence, Willpower |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| OW Hammer of The Emperor | 104 | official | 3 | Willpower 40, Cleanse and Purify | Offence, Willpower |
 
 ## Rules text
 

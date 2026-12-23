@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH2 Dark Heresy Second Edtiion - Enemies Within | 58 | 3 | Shared Destiny, Shield of Contempt, Hatred (any) | Defence, Leadership |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH2 Dark Heresy Second Edtiion - Enemies Within | 58 | official | 3 | Shared Destiny, Shield of Contempt, Hatred (any) | Defence, Leadership |
 
 ## Rules text
 

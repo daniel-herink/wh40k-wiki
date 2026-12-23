@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT The Soul Reaver | 102 | Dark Eldar, Power Through Pain |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT The Soul Reaver | 102 | official | Dark Eldar, Power Through Pain |
 
 ## Rules text
 

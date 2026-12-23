@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| OW Core Rulebook | 148 | 3 | Weapon Training (Las), BS 40 | Ballistic Skill, Offence |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| OW Core Rulebook | 148 | official | 3 | Weapon Training (Las), BS 40 | Ballistic Skill, Offence |
 
 ## Rules text
 

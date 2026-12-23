@@ -17,12 +17,12 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 115 | — | Agility 50 | — |
-| DW Core Rulebook | 116 | — | Agility 50 | — |
-| BC Core Rulebook | 123 | 2 | Agility 50 | — |
-| OW Core Rulebook | 143 | 2 | Agility 50 | Weapon Skill, Defence |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH1 Core Rulebook | 115 | official | — | Agility 50 | — |
+| DW Core Rulebook | 116 | official | — | Agility 50 | — |
+| BC Core Rulebook | 123 | official | 2 | Agility 50 | — |
+| OW Core Rulebook | 143 | official | 2 | Agility 50 | Weapon Skill, Defence |
 
 ## Rules text
 
@@ -42,4 +42,4 @@ The character’s weapons move with such speed that they can deflect thrown weap
 
 _Source: BC Core Rulebook, p. 123_
 
-Same text in: OW Core Rulebook p. 143.
+Same text in: OW Core Rulebook, p. 143.

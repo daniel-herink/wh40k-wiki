@@ -16,11 +16,11 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| DH1 Core Rulebook | 116 | Agility 40, Two-Weapon Wielder |
-| RT Core Rulebook | 98 | Agility 40, Two-Weapon Wielder (Melee) |
-| DW Core Rulebook | 117 | Agility 40, Two-Weapon Wielder |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| DH1 Core Rulebook | 116 | official | Agility 40, Two-Weapon Wielder |
+| RT Core Rulebook | 98 | official | Agility 40, Two-Weapon Wielder (Melee) |
+| DW Core Rulebook | 117 | official | Agility 40, Two-Weapon Wielder |
 
 ## Rules text
 

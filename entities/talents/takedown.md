@@ -19,14 +19,14 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 123 | — | — | — |
-| RT Core Rulebook | 108 | — | — | — |
-| DW Core Rulebook | 128 | — | — | — |
-| BC Core Rulebook | 133 | 1 | None | — |
-| OW Core Rulebook | 153 | 1 | None | Weapon Skill, Offence |
-| DH2 Core Rulebook | 133 | 1 | None | Weapon Skill, Offence |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH1 Core Rulebook | 123 | official | — | — | — |
+| RT Core Rulebook | 108 | official | — | — | — |
+| DW Core Rulebook | 128 | official | — | — | — |
+| BC Core Rulebook | 133 | official | 1 | None | — |
+| OW Core Rulebook | 153 | official | 1 | None | Weapon Skill, Offence |
+| DH2 Core Rulebook | 133 | official | 1 | None | Weapon Skill, Offence |
 
 ## Rules text
 
@@ -52,7 +52,7 @@ As a Half Action or when making a Charge Attack the character may declare that h
 
 _Source: BC Core Rulebook, p. 133_
 
-Same text in: OW Core Rulebook p. 153.
+Same text in: OW Core Rulebook, p. 153.
 
 ### Dark Heresy (2nd ed.)
 

@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| OW Shield of Humanity | 106 | 3 | Toughness 40, Willpower 40, Implanted Potentia or Mechanicus Implants, Integrated Weapon Expertise | Ballistic Skill, Defence |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| OW Shield of Humanity | 106 | official | 3 | Toughness 40, Willpower 40, Implanted Potentia or Mechanicus Implants, Integrated Weapon Expertise | Ballistic Skill, Defence |
 
 ## Rules text
 

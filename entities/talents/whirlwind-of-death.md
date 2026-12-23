@@ -17,12 +17,12 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DW Core Rulebook | 130 | — | Adeptus Astartes | — |
-| BC Core Rulebook | 135 | 2 | Weapon Skill 40, Weapon Training (any melee) | — |
-| OW Core Rulebook | 154 | 2 | Weapon Skill 40 | Weapon Skill, Finesse |
-| DH2 Core Rulebook | 134 | 2 | Weapon Skill 40 | Weapon Skill, Finesse |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DW Core Rulebook | 130 | official | — | Adeptus Astartes | — |
+| BC Core Rulebook | 135 | official | 2 | Weapon Skill 40, Weapon Training (any melee) | — |
+| OW Core Rulebook | 154 | official | 2 | Weapon Skill 40 | Weapon Skill, Finesse |
+| DH2 Core Rulebook | 134 | official | 2 | Weapon Skill 40 | Weapon Skill, Finesse |
 
 ## Rules text
 

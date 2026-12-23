@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT hostileacquisitions | 46 | Blademaster, Charm (+10), WS 40 |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT hostileacquisitions | 46 | official | Blademaster, Charm (+10), WS 40 |
 
 ## Rules text
 

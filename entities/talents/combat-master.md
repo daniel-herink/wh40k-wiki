@@ -19,14 +19,14 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 115 | — | Weapon Skill 30 | — |
-| RT Core Rulebook | 97 | — | Weapon Skill 30 | — |
-| DW Core Rulebook | 116 | — | Weapon Skill 30 | — |
-| BC Core Rulebook | 122 | 2 | Weapon Skill 30 | — |
-| OW Core Rulebook | 142 | 2 | Weapon Skill 30 | Weapon Skill, Defence |
-| DH2 Core Rulebook | 125 | 2 | Weapon Skill 30 | Weapon Skill, Defence |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH1 Core Rulebook | 115 | official | — | Weapon Skill 30 | — |
+| RT Core Rulebook | 97 | official | — | Weapon Skill 30 | — |
+| DW Core Rulebook | 116 | official | — | Weapon Skill 30 | — |
+| BC Core Rulebook | 122 | official | 2 | Weapon Skill 30 | — |
+| OW Core Rulebook | 142 | official | 2 | Weapon Skill 30 | Weapon Skill, Defence |
+| DH2 Core Rulebook | 125 | official | 2 | Weapon Skill 30 | Weapon Skill, Defence |
 
 ## Rules text
 
@@ -46,7 +46,7 @@ The character’s weapon seems to be everywhere at once, keeping many more oppon
 
 _Source: DW Core Rulebook, p. 116_
 
-Same text in: BC Core Rulebook p. 122; OW Core Rulebook p. 142.
+Same text in: BC Core Rulebook, p. 122; OW Core Rulebook, p. 142.
 
 ### Dark Heresy (2nd ed.)
 

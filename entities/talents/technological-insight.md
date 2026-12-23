@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT taucharacterguide | 11 | Scholastic Lore (Tau Empire), Tech-Use +10 |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT taucharacterguide | 11 | official | Scholastic Lore (Tau Empire), Tech-Use +10 |
 
 ## Rules text
 

@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| OW Shield of Humanity | 107 | 1 | Agility 35, Weapon Skill 35 | Agility, Finesse |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| OW Shield of Humanity | 107 | official | 1 | Agility 35, Weapon Skill 35 | Agility, Finesse |
 
 ## Rules text
 

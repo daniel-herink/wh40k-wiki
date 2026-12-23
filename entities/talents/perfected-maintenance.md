@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| OW Shield of Humanity | 107 | 2 | Common Lore (Adeptus Mechanicus) +20, Initiated Maintenance | Ballistic Skill, Tech |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| OW Shield of Humanity | 107 | official | 2 | Common Lore (Adeptus Mechanicus) +20, Initiated Maintenance | Ballistic Skill, Tech |
 
 ## Rules text
 

@@ -15,9 +15,9 @@ aliases: ["Daemonym (Minor, Lesser, and Greater)"]
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| DH1 Daemon Hunter (as Daemonym (Minor, Lesser, and Greater)) | 54 | — |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| DH1 Daemon Hunter (as Daemonym (Minor, Lesser, and Greater)) | 54 | official | — |
 
 ## Rules text
 

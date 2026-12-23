@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| DW jerichoreach | 140 | Hatred (Tyranids), Hunter of Aliens |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| DW jerichoreach | 140 | official | Hatred (Tyranids), Hunter of Aliens |
 
 ## Rules text
 

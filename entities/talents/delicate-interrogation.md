@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH2 Core Rulebook | 126 | 3 | Coordinated Interrogation, Fellowship 50 | Intelligence, Finesse |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH2 Core Rulebook | 126 | official | 3 | Coordinated Interrogation, Fellowship 50 | Intelligence, Finesse |
 
 ## Rules text
 

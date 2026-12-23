@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH2 Core Rulebook | 90 | 3 | Intelligence 55, Jack of all Trades | Knowledge |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH2 Core Rulebook | 90 | official | 3 | Intelligence 55, Jack of all Trades | Knowledge |
 
 ## Rules text
 

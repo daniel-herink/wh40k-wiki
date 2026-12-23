@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites | Replaces |
-|---|---|---|---|
-| DH1 Ascension | 106 | Weapon Skill 50, Strength 40 | Battle Rage, Berserk Charge, Frenzy, Furious Assault |
+| Source | Page | Authority | Prerequisites | Replaces |
+|---|---|---|---|---|
+| DH1 Ascension | 106 | official | Weapon Skill 50, Strength 40 | Battle Rage, Berserk Charge, Frenzy, Furious Assault |
 
 ## Rules text
 

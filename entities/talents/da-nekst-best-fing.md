@@ -15,10 +15,10 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT The Navis Primer | 55 | Ork, Mob Rule |
-| RT intothestorm | 64 | Ork, Mob Rule |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT The Navis Primer | 55 | official | Ork, Mob Rule |
+| RT intothestorm | 64 | official | Ork, Mob Rule |
 
 ## Rules text
 

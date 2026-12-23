@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| OW Shield of Humanity | 104 | 3 | Willpower 45, Scholastic Lore (Imperial Creed) +20 | Ballistic Skill, Knowledge |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| OW Shield of Humanity | 104 | official | 3 | Willpower 45, Scholastic Lore (Imperial Creed) +20 | Ballistic Skill, Knowledge |
 
 ## Rules text
 

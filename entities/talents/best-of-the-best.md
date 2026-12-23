@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT intothestorm | 81 | Pilot (Flyers and Space Craft) +20, Pilot (Personal) +10 |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT intothestorm | 81 | official | Pilot (Flyers and Space Craft) +20, Pilot (Personal) +10 |
 
 ## Rules text
 

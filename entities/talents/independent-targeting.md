@@ -19,14 +19,14 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 118 | — | Ballistic Skill 40 | — |
-| RT Core Rulebook | 101 | — | Ballistic Skill 40 | — |
-| DW Core Rulebook | 121 | — | Ballistic Skill 40 | — |
-| BC Core Rulebook | 127 | 2 | Ballistic Skill 40 | — |
-| OW Core Rulebook | 147 | 2 | Ballistic Skill 40 | Ballistic Skill, Finesse |
-| DH2 Core Rulebook | 129 | 2 | Ballistic Skill 40 | Ballistic Skill, Finesse |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH1 Core Rulebook | 118 | official | — | Ballistic Skill 40 | — |
+| RT Core Rulebook | 101 | official | — | Ballistic Skill 40 | — |
+| DW Core Rulebook | 121 | official | — | Ballistic Skill 40 | — |
+| BC Core Rulebook | 127 | official | 2 | Ballistic Skill 40 | — |
+| OW Core Rulebook | 147 | official | 2 | Ballistic Skill 40 | Ballistic Skill, Finesse |
+| DH2 Core Rulebook | 129 | official | 2 | Ballistic Skill 40 | Ballistic Skill, Finesse |
 
 ## Rules text
 
@@ -40,7 +40,7 @@ The Explorer has developed his peripheral vision and situational awareness to a 
 
 _Source: RT Core Rulebook, p. 101_
 
-Same text in: DW Core Rulebook p. 121; BC Core Rulebook p. 127.
+Same text in: DW Core Rulebook, p. 121; BC Core Rulebook, p. 127.
 
 ### Only War
 

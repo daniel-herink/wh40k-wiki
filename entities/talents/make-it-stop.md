@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT The Navis Primer | 56 | Ork, Da Power of Waaagh! |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT The Navis Primer | 56 | official | Ork, Da Power of Waaagh! |
 
 ## Rules text
 

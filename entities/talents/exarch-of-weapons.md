@@ -13,14 +13,16 @@ sources:
 
 # Exarch of Weapons
 
+> **Fan-made:** this talent is not from an official rulebook. It appears only in RT Eldar Character Guide.
+
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT Eldar Character Guide | 42 | Eldar, Any Seven Exotic Weapon Proficiency (Eldar) Talents, Weapons of a Dying Age |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT Eldar Character Guide | 42 | fan | Eldar, Any Seven Exotic Weapon Proficiency (Eldar) Talents, Weapons of a Dying Age |
 
 ## Rules text
 
 Through practice, exposure, and dedication, the Outcast has mastered the wide variety present in the Eldar arsenal. The versatility offered by dedicated training makes the Outcast a force to be reckoned with on the battlefield. The Outcast is considered to be proficient with all Exotic Eldar Weapons.
 
-_Source: RT Eldar Character Guide, p. 42_
+_Source: RT Eldar Character Guide, p. 42 (fan)_

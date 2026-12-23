@@ -18,13 +18,13 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH1 Ascension | 123 | — | BS 50 | — |
-| DW Core Rulebook | 128 | — | BS 50 | — |
-| BC Core Rulebook | 133 | 3 | Ballistic Skill 50 | — |
-| OW Core Rulebook | 153 | 3 | Ballistic Skill 50 | Ballistic Skill, Finesse |
-| DH2 Core Rulebook | 133 | 3 | Ballistic Skill 50 | Ballistic Skill, Finesse |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH1 Ascension | 123 | official | — | BS 50 | — |
+| DW Core Rulebook | 128 | official | — | BS 50 | — |
+| BC Core Rulebook | 133 | official | 3 | Ballistic Skill 50 | — |
+| OW Core Rulebook | 153 | official | 3 | Ballistic Skill 50 | Ballistic Skill, Finesse |
+| DH2 Core Rulebook | 133 | official | 3 | Ballistic Skill 50 | Ballistic Skill, Finesse |
 
 ## Rules text
 
@@ -32,7 +32,7 @@ The character’s dread gaze marks out his chosen victim, and not even the rioto
 
 _Source: DH1 Ascension, p. 123_
 
-Same text in: DW Core Rulebook p. 128.
+Same text in: DW Core Rulebook, p. 128.
 
 ### Black Crusade
 
@@ -40,7 +40,7 @@ The character’s dread gaze marks out his chosen victim, and not even the rioto
 
 _Source: BC Core Rulebook, p. 133_
 
-Same text in: OW Core Rulebook p. 153.
+Same text in: OW Core Rulebook, p. 153.
 
 ### Dark Heresy (2nd ed.)
 

@@ -15,10 +15,10 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| OW Hammer of The Emperor | 105 | 2 | Ballistic Skill 40 | Ballistic Skill, Finesse |
-| RT The Fringe is Yours | 39 | — | BS 40 | — |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| OW Hammer of The Emperor | 105 | official | 2 | Ballistic Skill 40 | Ballistic Skill, Finesse |
+| RT The Fringe is Yours | 39 | fan | — | BS 40 | — |
 
 ## Rules text
 
@@ -28,8 +28,8 @@ Making a ranged attack against a vehicle, the character adds his Ballistic Skill
 
 _Source: OW Hammer of The Emperor, p. 105_
 
-### Rogue Trader
+### Rogue Trader (fan)
 
 When making a ranged attack against a vehicle, the character adds his Ballistic Skill Bonus to the Penetration Value of his weapon.
 
-_Source: RT The Fringe is Yours, p. 39_
+_Source: RT The Fringe is Yours, p. 39 (fan)_

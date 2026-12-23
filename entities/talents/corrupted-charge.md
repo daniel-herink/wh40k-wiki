@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT The Navis Primer | 68 | Intelligence 45, 2+ Integrated Psychically-Charged Xenos Artefacts |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT The Navis Primer | 68 | official | Intelligence 45, 2+ Integrated Psychically-Charged Xenos Artefacts |
 
 ## Rules text
 

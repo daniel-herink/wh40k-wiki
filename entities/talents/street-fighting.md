@@ -17,12 +17,12 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 123 | — | — | — |
-| DW Core Rulebook | 128 | — | — | — |
-| BC Core Rulebook | 132 | 1 | Weapon Skill 30 | — |
-| OW Core Rulebook | 152 | 1 | Weapon Skill 30 | Weapon Skill, Offence |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH1 Core Rulebook | 123 | official | — | — | — |
+| DW Core Rulebook | 128 | official | — | — | — |
+| BC Core Rulebook | 132 | official | 1 | Weapon Skill 30 | — |
+| OW Core Rulebook | 152 | official | 1 | Weapon Skill 30 | Weapon Skill, Offence |
 
 ## Rules text
 
@@ -42,4 +42,4 @@ The character is adept at close and dirty fighting, favouring small weapons or e
 
 _Source: BC Core Rulebook, p. 132_
 
-Same text in: OW Core Rulebook p. 152.
+Same text in: OW Core Rulebook, p. 152.

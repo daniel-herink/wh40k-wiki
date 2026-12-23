@@ -15,10 +15,10 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| OW Hammer of The Emperor | 105 | 1 | Medicae | Finesse, Intelligence |
-| RT The Fringe is Yours | 72 | — | — | — |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| OW Hammer of The Emperor | 105 | official | 1 | Medicae | Finesse, Intelligence |
+| RT The Fringe is Yours | 72 | fan | — | — | — |
 
 ## Rules text
 
@@ -28,8 +28,8 @@ Whenever this character succeeds on a Test to use the First Aid Special Use of t
 
 _Source: OW Hammer of The Emperor, p. 105_
 
-### Rogue Trader
+### Rogue Trader (fan)
 
 Whenever the Painboy succeeds on a Test to use the First Aid Special Use of the Medicae Skill, he also ends the Blood Loss Condition if the patient is suffering it.
 
-_Source: RT The Fringe is Yours, p. 72_
+_Source: RT The Fringe is Yours, p. 72 (fan)_

@@ -19,14 +19,14 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 118 | — | Agility 30 | — |
-| RT Core Rulebook | 101 | — | Agility 30 | — |
-| DW Core Rulebook | 122 | — | Agility 30 | — |
-| BC Core Rulebook | 127 | 1 | Agility 30 | — |
-| OW Core Rulebook | 148 | 1 | Agility 30 | Agility, General |
-| DH2 Core Rulebook | 130 | 1 | Agility 30 | Agility, General |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH1 Core Rulebook | 118 | official | — | Agility 30 | — |
+| RT Core Rulebook | 101 | official | — | Agility 30 | — |
+| DW Core Rulebook | 122 | official | — | Agility 30 | — |
+| BC Core Rulebook | 127 | official | 1 | Agility 30 | — |
+| OW Core Rulebook | 148 | official | 1 | Agility 30 | Agility, General |
+| DH2 Core Rulebook | 130 | official | 1 | Agility 30 | Agility, General |
 
 ## Rules text
 
@@ -40,7 +40,7 @@ A combination of athletic ability and speed allow the Explorer to spring to his 
 
 _Source: RT Core Rulebook, p. 101_
 
-Same text in: DW Core Rulebook p. 122; BC Core Rulebook p. 127.
+Same text in: DW Core Rulebook, p. 122; BC Core Rulebook, p. 127.
 
 ### Only War
 

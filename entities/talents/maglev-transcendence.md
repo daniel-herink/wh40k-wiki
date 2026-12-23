@@ -19,14 +19,14 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 119 | — | Tech-Priest (Potentia coil), Maglev Grace | — |
-| RT Core Rulebook | 103 | — | Mechanicus Implants, Maglev Grace | — |
-| DW Core Rulebook | 123 | — | Mechanicus Implants, Maglev Grace | — |
-| BC Core Rulebook | 128 | 2 | Maglev Coils/Mechanicus Implants | — |
-| OW Core Rulebook | 148 | 2 | Maglev Coils/Mechanicus Implants | Intelligence, Tech |
-| DH2 Core Rulebook | 130 | 2 | Maglev Coils, Mechanicus Implants | Intelligence, Tech |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH1 Core Rulebook | 119 | official | — | Tech-Priest (Potentia coil), Maglev Grace | — |
+| RT Core Rulebook | 103 | official | — | Mechanicus Implants, Maglev Grace | — |
+| DW Core Rulebook | 123 | official | — | Mechanicus Implants, Maglev Grace | — |
+| BC Core Rulebook | 128 | official | 2 | Maglev Coils/Mechanicus Implants | — |
+| OW Core Rulebook | 148 | official | 2 | Maglev Coils/Mechanicus Implants | Intelligence, Tech |
+| DH2 Core Rulebook | 130 | official | 2 | Maglev Coils, Mechanicus Implants | Intelligence, Tech |
 
 ## Rules text
 
@@ -52,4 +52,4 @@ The Heretic has learned how to better use his inbuilt maglev coils. He may hover
 
 _Source: BC Core Rulebook, p. 128_
 
-Same text in: OW Core Rulebook p. 148; DH2 Core Rulebook p. 130.
+Same text in: OW Core Rulebook, p. 148; DH2 Core Rulebook, p. 130.

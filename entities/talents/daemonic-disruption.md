@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH2 Enemies Beyond | 61 | 3 | Bane of the Daemon, Willpower 50, Untouchable elite advance | Willpower |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH2 Enemies Beyond | 61 | official | 3 | Bane of the Daemon, Willpower 50, Untouchable elite advance | Willpower |
 
 ## Rules text
 

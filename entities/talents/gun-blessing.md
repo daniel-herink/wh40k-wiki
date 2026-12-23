@@ -16,11 +16,11 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| DH1 Core Rulebook | 117 | Tech-Priest (Electoo inductor/Potentia coil) |
-| RT Core Rulebook | 100 | Mechanicus Implants |
-| DW Core Rulebook | 120 | Techmarine |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| DH1 Core Rulebook | 117 | official | Tech-Priest (Electoo inductor/Potentia coil) |
+| RT Core Rulebook | 100 | official | Mechanicus Implants |
+| DW Core Rulebook | 120 | official | Techmarine |
 
 ## Rules text
 

@@ -15,10 +15,10 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| DH1 Daemon Hunter | 58 | — |
-| DH1 Blood of Martyrs | 111 | Pure Faith, Wrath of the Righteous |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| DH1 Daemon Hunter | 58 | official | — |
+| DH1 Blood of Martyrs | 111 | official | Pure Faith, Wrath of the Righteous |
 
 ## Rules text
 

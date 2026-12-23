@@ -18,13 +18,13 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 121 | — | Weapon Skill 40, Sure Strike | — |
-| RT Core Rulebook | 105 | — | Weapon Skill 40, Sure Strike | — |
-| DW Core Rulebook | 125 | — | Weapon Skill 40, Sure Strike | — |
-| BC Core Rulebook | 130 | 2 | — | — |
-| OW Core Rulebook | 151 | 2 | Weapon Skill 40, Sure Strike | Weapon Skill, Finesse |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH1 Core Rulebook | 121 | official | — | Weapon Skill 40, Sure Strike | — |
+| RT Core Rulebook | 105 | official | — | Weapon Skill 40, Sure Strike | — |
+| DW Core Rulebook | 125 | official | — | Weapon Skill 40, Sure Strike | — |
+| BC Core Rulebook | 130 | official | 2 | — | — |
+| OW Core Rulebook | 151 | official | 2 | Weapon Skill 40, Sure Strike | Weapon Skill, Finesse |
 
 ## Specialisations
 

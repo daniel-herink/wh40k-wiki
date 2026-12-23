@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| OW Hammer of The Emperor | 102 | 2 | Ballistic Skill 40, Weapon Training (Plasma) | Ballistic Skill, Tech |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| OW Hammer of The Emperor | 102 | official | 2 | Ballistic Skill 40, Weapon Training (Plasma) | Ballistic Skill, Tech |
 
 ## Rules text
 

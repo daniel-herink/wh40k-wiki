@@ -15,10 +15,10 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites |
-|---|---|---|---|
-| DW Core Rulebook | 130 | — | Adeptus Astartes, Intelligence 40 |
-| BC Core Rulebook | 135 | 2 | Intelligence 40 |
+| Source | Page | Authority | Tier | Prerequisites |
+|---|---|---|---|---|
+| DW Core Rulebook | 130 | official | — | Adeptus Astartes, Intelligence 40 |
+| BC Core Rulebook | 135 | official | 2 | Intelligence 40 |
 
 ## Rules text
 

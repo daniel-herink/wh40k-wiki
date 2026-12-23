@@ -16,10 +16,10 @@ aliases: ["Psychic Techniques"]
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT Core Rulebook | 105 | — |
-| DW Core Rulebook (as Psychic Techniques) | 125 | — |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT Core Rulebook | 105 | official | — |
+| DW Core Rulebook (as Psychic Techniques) | 125 | official | — |
 
 ## Specialisations
 

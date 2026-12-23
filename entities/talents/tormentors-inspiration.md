@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT The Dark Kin (Soul Reaver Companion) | 11 | Power Through Pain, Surgical Precision |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT The Dark Kin (Soul Reaver Companion) | 11 | official | Power Through Pain, Surgical Precision |
 
 ## Rules text
 

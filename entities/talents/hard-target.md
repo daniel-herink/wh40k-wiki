@@ -19,14 +19,14 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 117 | — | Agility 40 | — |
-| RT Core Rulebook | 100 | — | Agility 40 | — |
-| DW Core Rulebook | 120 | — | Agility 40 | — |
-| BC Core Rulebook | 126 | 2 | Agility 40 | — |
-| OW Core Rulebook | 146 | 2 | Agility 40 | Agility, Defence |
-| DH2 Core Rulebook | 129 | 2 | Agility 40 | Agility, Defence |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH1 Core Rulebook | 117 | official | — | Agility 40 | — |
+| RT Core Rulebook | 100 | official | — | Agility 40 | — |
+| DW Core Rulebook | 120 | official | — | Agility 40 | — |
+| BC Core Rulebook | 126 | official | 2 | Agility 40 | — |
+| OW Core Rulebook | 146 | official | 2 | Agility 40 | Agility, Defence |
+| DH2 Core Rulebook | 129 | official | 2 | Agility 40 | Agility, Defence |
 
 ## Rules text
 
@@ -40,7 +40,7 @@ Light on his feet, the Explorer dodges and weaves as he moves, skills learned fr
 
 _Source: RT Core Rulebook, p. 100_
 
-Same text in: DW Core Rulebook p. 120; OW Core Rulebook p. 146.
+Same text in: DW Core Rulebook, p. 120; OW Core Rulebook, p. 146.
 
 ### Black Crusade
 

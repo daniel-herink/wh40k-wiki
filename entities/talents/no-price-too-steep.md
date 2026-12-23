@@ -13,14 +13,16 @@ sources:
 
 # No Price Too Steep
 
+> **Fan-made:** this talent is not from an official rulebook. It appears only in RT The Fringe is Yours.
+
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT The Fringe is Yours | 9 | — |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT The Fringe is Yours | 9 | fan | — |
 
 ## Rules text
 
 If the Harlequin is forced to burn fate to live, he may immediately make a single Melee Standard Attack with any weapon he is wielding before resolving the lost fate point. If the target of his attacks are touched by Chaos, they may add their Willpower Skill bonus to damage inflicted, and may perform an additional attack in melee combat, stacking with talents that grant additional attacks, before resolving the Fate Point.
 
-_Source: RT The Fringe is Yours, p. 9_
+_Source: RT The Fringe is Yours, p. 9 (fan)_

@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT The Soul Reaver | 102 | Medicae, Intelligence 30 |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT The Soul Reaver | 102 | official | Medicae, Intelligence 30 |
 
 ## Rules text
 

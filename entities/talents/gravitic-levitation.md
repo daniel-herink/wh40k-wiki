@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites | Replaces |
-|---|---|---|---|
-| DH1 Ascension | 108 | Mechanicus Implants (Potentia Coil) | Maglev Grace, Maglev Transcendence |
+| Source | Page | Authority | Prerequisites | Replaces |
+|---|---|---|---|---|
+| DH1 Ascension | 108 | official | Mechanicus Implants (Potentia Coil) | Maglev Grace, Maglev Transcendence |
 
 ## Rules text
 

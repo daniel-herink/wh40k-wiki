@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT The Soul Reaver | 125 | — |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT The Soul Reaver | 125 | official | — |
 
 ## Rules text
 

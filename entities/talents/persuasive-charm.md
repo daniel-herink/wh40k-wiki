@@ -15,10 +15,10 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| OW Hammer of The Emperor | 102 | 2 | Fellowship 35, Charm | Fellowship, Social |
-| RT The Fringe is Yours | 40 | — | Fel 35, Charm | — |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| OW Hammer of The Emperor | 102 | official | 2 | Fellowship 35, Charm | Fellowship, Social |
+| RT The Fringe is Yours | 40 | fan | — | Fel 35, Charm | — |
 
 ## Rules text
 
@@ -28,8 +28,8 @@ Once per game session, before the Squad makes a Logistics Test, this character c
 
 _Source: OW Hammer of The Emperor, p. 102_
 
-### Rogue Trader
+### Rogue Trader (fan)
 
 Once per mission, before making an Acquisition Test of Scale (Minor) or easier, the character can make a Diffiult (–10) Charm Test in an attempt to convince the business partner to assist the Explorers. If he succeeds, the Explorer gains a +5 bonus on the Acquisition Test for every Degree of Success this character scores on the Charm Test, to a maximum of +30.
 
-_Source: RT The Fringe is Yours, p. 40_
+_Source: RT The Fringe is Yours, p. 40 (fan)_

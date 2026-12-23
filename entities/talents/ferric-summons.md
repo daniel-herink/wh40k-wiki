@@ -19,14 +19,14 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 117 | — | Tech-Priest (Electoo inductor/Potentia coil), Ferric Lure | — |
-| RT Core Rulebook | 99 | — | Mechanicus Implants, Ferric Lure | — |
-| DW Core Rulebook | 119 | — | Techmarine or Mechanicus Implants, Ferric Lure | — |
-| BC Core Rulebook | 125 | 1 | Ferric Lure Implants, Mechanicus Implants | — |
-| OW Core Rulebook | 145 | 1 | Ferric Lure Implants, Mechanicus Implants | Willpower, Tech |
-| DH2 Core Rulebook | 128 | 1 | Ferric Lure Implants, Mechanicus Implants | Willpower, Tech |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH1 Core Rulebook | 117 | official | — | Tech-Priest (Electoo inductor/Potentia coil), Ferric Lure | — |
+| RT Core Rulebook | 99 | official | — | Mechanicus Implants, Ferric Lure | — |
+| DW Core Rulebook | 119 | official | — | Techmarine or Mechanicus Implants, Ferric Lure | — |
+| BC Core Rulebook | 125 | official | 1 | Ferric Lure Implants, Mechanicus Implants | — |
+| OW Core Rulebook | 145 | official | 1 | Ferric Lure Implants, Mechanicus Implants | Willpower, Tech |
+| DH2 Core Rulebook | 128 | official | 1 | Ferric Lure Implants, Mechanicus Implants | Willpower, Tech |
 
 ## Rules text
 
@@ -40,7 +40,7 @@ The Explorer can call an unsecured metal object to his hand as with Ferric Lure.
 
 _Source: RT Core Rulebook, p. 99_
 
-Same text in: DW Core Rulebook p. 119.
+Same text in: DW Core Rulebook, p. 119.
 
 ### Black Crusade
 
@@ -48,7 +48,7 @@ The Heretic can call an unsecured metal object to his hand as with Ferric Lure I
 
 _Source: BC Core Rulebook, p. 125_
 
-Same text in: OW Core Rulebook p. 145.
+Same text in: OW Core Rulebook, p. 145.
 
 ### Dark Heresy (2nd ed.)
 

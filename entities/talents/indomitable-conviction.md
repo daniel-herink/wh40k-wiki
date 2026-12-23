@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH2 Dark Heresy Second Edtiion - Enemies Within | 58 | 3 | Shared Destiny, Strength through Conviction, Resistance (Fear), Jaded | Leadership, Willpower |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH2 Dark Heresy Second Edtiion - Enemies Within | 58 | official | 3 | Shared Destiny, Strength through Conviction, Resistance (Fear), Jaded | Leadership, Willpower |
 
 ## Rules text
 

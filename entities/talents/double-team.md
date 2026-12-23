@@ -19,14 +19,14 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 115 | — | — | — |
-| RT Core Rulebook | 98 | — | — | — |
-| DW Core Rulebook | 117 | — | — | — |
-| BC Core Rulebook | 123 | 1 | None | — |
-| OW Core Rulebook | 144 | 1 | None | General, Offence |
-| DH2 Core Rulebook | 127 | 1 | None | General, Offence |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH1 Core Rulebook | 115 | official | — | — | — |
+| RT Core Rulebook | 98 | official | — | — | — |
+| DW Core Rulebook | 117 | official | — | — | — |
+| BC Core Rulebook | 123 | official | 1 | None | — |
+| OW Core Rulebook | 144 | official | 1 | None | General, Offence |
+| DH2 Core Rulebook | 127 | official | 1 | None | General, Offence |
 
 ## Rules text
 
@@ -46,7 +46,7 @@ The character has experience of fighting in paired teams that work together to t
 
 _Source: DW Core Rulebook, p. 117_
 
-Same text in: OW Core Rulebook p. 144.
+Same text in: OW Core Rulebook, p. 144.
 
 ### Black Crusade
 

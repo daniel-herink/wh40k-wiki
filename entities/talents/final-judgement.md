@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| OW Hammer of The Emperor | 100 | 3 | Fellowship 45, Air of Authority, Deadeye Shot | Ballistic Skill, Leadership |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| OW Hammer of The Emperor | 100 | official | 3 | Fellowship 45, Air of Authority, Deadeye Shot | Ballistic Skill, Leadership |
 
 ## Rules text
 

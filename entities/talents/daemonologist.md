@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH2 Enemies Beyond | 61 | 2 | Psy rating 3, Willpower 45, Forbidden Lore (Daemonology) | Psyker, Willpower |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH2 Enemies Beyond | 61 | official | 2 | Psy rating 3, Willpower 45, Forbidden Lore (Daemonology) | Psyker, Willpower |
 
 ## Rules text
 

@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| DH1 The Radical's Handbook | 70 | Daemonic Essence and 91 Corruption points |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| DH1 The Radical's Handbook | 70 | official | Daemonic Essence and 91 Corruption points |
 
 ## Rules text
 

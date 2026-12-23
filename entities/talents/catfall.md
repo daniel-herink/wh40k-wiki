@@ -19,14 +19,14 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 114 | — | Agility 30 | — |
-| RT Core Rulebook | 96 | — | Agility 30 | — |
-| DW Core Rulebook | 115 | — | Agility 30 | — |
-| BC Core Rulebook | 121 | 1 | Agility 30 | — |
-| OW Core Rulebook | 142 | 1 | Agility 30 | Agility, Fieldcraft |
-| DH2 Core Rulebook | 125 | 1 | Agility 30 | Agility, Fieldcraft |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH1 Core Rulebook | 114 | official | — | Agility 30 | — |
+| RT Core Rulebook | 96 | official | — | Agility 30 | — |
+| DW Core Rulebook | 115 | official | — | Agility 30 | — |
+| BC Core Rulebook | 121 | official | 1 | Agility 30 | — |
+| OW Core Rulebook | 142 | official | 1 | Agility 30 | Agility, Fieldcraft |
+| DH2 Core Rulebook | 125 | official | 1 | Agility 30 | Agility, Fieldcraft |
 
 ## Rules text
 
@@ -52,4 +52,4 @@ Gymnastic ability and natural balance enables the character to fall great distan
 
 _Source: BC Core Rulebook, p. 121_
 
-Same text in: OW Core Rulebook p. 142; DH2 Core Rulebook p. 125.
+Same text in: OW Core Rulebook, p. 142; DH2 Core Rulebook, p. 125.

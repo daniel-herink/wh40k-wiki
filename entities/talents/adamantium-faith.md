@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH2 Core Rulebook | 124 | 3 | Jaded, Resistance (Fear), Willpower 45 | Willpower, Defence |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH2 Core Rulebook | 124 | official | 3 | Jaded, Resistance (Fear), Willpower 45 | Willpower, Defence |
 
 ## Rules text
 

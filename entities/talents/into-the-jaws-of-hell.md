@@ -19,14 +19,14 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 118 | — | Iron Discipline | — |
-| RT Core Rulebook | 101 | — | Iron Discipline | — |
-| DW Core Rulebook | 121 | — | Iron Discipline | — |
-| BC Core Rulebook | 127 | 3 | Iron Discipline, Fellowship 50 | — |
-| OW Core Rulebook | 147 | 3 | Iron Discipline, Fellowship 50 | Fellowship, Leadership |
-| DH2 Dark Heresy Second Edtiion - Enemies Within | 58 | 3 | Adamantium Faith, Halo of Command, Will of the Inquisitor | Leadership, Willpower |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH1 Core Rulebook | 118 | official | — | Iron Discipline | — |
+| RT Core Rulebook | 101 | official | — | Iron Discipline | — |
+| DW Core Rulebook | 121 | official | — | Iron Discipline | — |
+| BC Core Rulebook | 127 | official | 3 | Iron Discipline, Fellowship 50 | — |
+| OW Core Rulebook | 147 | official | 3 | Iron Discipline, Fellowship 50 | Fellowship, Leadership |
+| DH2 Dark Heresy Second Edtiion - Enemies Within | 58 | official | 3 | Adamantium Faith, Halo of Command, Will of the Inquisitor | Leadership, Willpower |
 
 ## Rules text
 

@@ -20,15 +20,15 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 115 | — | — | — |
-| DH1 The Radical's Handbook | 147 | — | — | — |
-| RT Core Rulebook | 97 | — | — | — |
-| DW Core Rulebook | 117 | — | — | — |
-| BC Core Rulebook | 123 | 1 | None | — |
-| BC Tome of Excess | 65 | 1 | None | — |
-| OW Core Rulebook | 143 | 1 | None | Fellowship, Social |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH1 Core Rulebook | 115 | official | — | — | — |
+| DH1 The Radical's Handbook | 147 | official | — | — | — |
+| RT Core Rulebook | 97 | official | — | — | — |
+| DW Core Rulebook | 117 | official | — | — | — |
+| BC Core Rulebook | 123 | official | 1 | None | — |
+| BC Tome of Excess | 65 | official | 1 | None | — |
+| OW Core Rulebook | 143 | official | 1 | None | Fellowship, Social |
 
 ## Rules text
 
@@ -48,7 +48,7 @@ The Explorer’s voice has particularly baleful or menacing qualities, causing o
 
 _Source: RT Core Rulebook, p. 97_
 
-Same text in: DW Core Rulebook p. 117.
+Same text in: DW Core Rulebook, p. 117.
 
 ### Black Crusade – Core Rulebook
 
@@ -56,7 +56,7 @@ The character’s voice has particularly baleful or menacing qualities, causing 
 
 _Source: BC Core Rulebook, p. 123_
 
-Same text in: OW Core Rulebook p. 143.
+Same text in: OW Core Rulebook, p. 143.
 
 ### Black Crusade – Tome of Excess
 

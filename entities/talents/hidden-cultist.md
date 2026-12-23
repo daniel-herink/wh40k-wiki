@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites | Career |
-|---|---|---|---|
-| DH1 Ascension | 117 | — | Death Cultist, Desperado, Hierophant, Inquisitor, Interrogator, Primaris Psyker |
+| Source | Page | Authority | Prerequisites | Career |
+|---|---|---|---|---|
+| DH1 Ascension | 117 | official | — | Death Cultist, Desperado, Hierophant, Inquisitor, Interrogator, Primaris Psyker |
 
 ## Rules text
 

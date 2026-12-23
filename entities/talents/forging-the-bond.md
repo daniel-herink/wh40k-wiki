@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| DW ritesofbattle | 227 | Adeptus Astartes, Deathwatch |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| DW ritesofbattle | 227 | official | Adeptus Astartes, Deathwatch |
 
 ## Rules text
 

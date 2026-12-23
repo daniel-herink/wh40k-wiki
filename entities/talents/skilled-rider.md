@@ -17,12 +17,12 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| OW Hammer of The Emperor | 104 | 2 | Survival +10 | Agility, Fieldcraft |
-| DH2 Enemies Without | 65 | 1 | Rank 2 in any Operate skill | Agility, Fieldcraft |
-| RT The Fringe is Yours | 19 | — | Wrangling +10 | — |
-| RT The Fringe is Yours | 25 | — | Wrangling +10 | — |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| OW Hammer of The Emperor | 104 | official | 2 | Survival +10 | Agility, Fieldcraft |
+| DH2 Enemies Without | 65 | official | 1 | Rank 2 in any Operate skill | Agility, Fieldcraft |
+| RT The Fringe is Yours | 19 | fan | — | Wrangling +10 | — |
+| RT The Fringe is Yours | 25 | fan | — | Wrangling +10 | — |
 
 ## Rules text
 
@@ -40,10 +40,10 @@ Whenever the character would be thrown from or tossed about within his vehicle, 
 
 _Source: DH2 Enemies Without, p. 65_
 
-### Rogue Trader
+### Rogue Trader (fan)
 
 The Scar Veteran becomes more adept at controlling his mount, and recovering from mishaps. If the character would be thrown or forced off his mount for any reason, he may make an Ordinary (+10) Wrangling test. If he succeeds, he may either remain on his Mount or fall safely to the ground, landing on his feet. Additionally, this character can mount or dismount as a Half Action.
 
-_Source: RT The Fringe is Yours, p. 19_
+_Source: RT The Fringe is Yours, p. 19 (fan)_
 
-Same text in: RT The Fringe is Yours p. 25.
+Same text in: RT The Fringe is Yours, p. 25 (fan).

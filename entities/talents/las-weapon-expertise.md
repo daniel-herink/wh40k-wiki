@@ -15,10 +15,10 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| OW Hammer of The Emperor | 101 | 2 | Ballistic Skill 35, Lasgun Volley | Ballistic Skill, General |
-| RT Fear and Loathing 1.5.2 | 67 | — | Swooping Hawk Alternate Career | — |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| OW Hammer of The Emperor | 101 | official | 2 | Ballistic Skill 35, Lasgun Volley | Ballistic Skill, General |
+| RT Fear and Loathing 1.5.2 | 67 | fan | — | Swooping Hawk Alternate Career | — |
 
 ## Rules text
 
@@ -28,4 +28,4 @@ Whenever this character attacks with a las weapon (such as a lasgun, lascarbine,
 
 _Source: OW Hammer of The Emperor, p. 101_
 
-Reprinted in shorter form in RT Fear and Loathing 1.5.2 p. 67 (fan-made). The fan book leaves out “beyond the first”, so Degrees of Success count from the first one.
+Reprinted in shorter form in RT Fear and Loathing 1.5.2, p. 67 (fan). The fan book leaves out “beyond the first”, so Degrees of Success count from the first one.

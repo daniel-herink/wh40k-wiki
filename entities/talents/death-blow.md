@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites | Replaces |
-|---|---|---|---|
-| DH1 Ascension | 107 | Weapon Skill 50, Strength 40 | Crippling Strike, Crushing Blow, Precise Blow, Sure Strike |
+| Source | Page | Authority | Prerequisites | Replaces |
+|---|---|---|---|---|
+| DH1 Ascension | 107 | official | Weapon Skill 50, Strength 40 | Crippling Strike, Crushing Blow, Precise Blow, Sure Strike |
 
 ## Rules text
 

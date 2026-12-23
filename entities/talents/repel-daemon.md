@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| DH1 Blood of Martyrs | 105 | Pure Faith, Holy Radiance, Soul Decay |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| DH1 Blood of Martyrs | 105 | official | Pure Faith, Holy Radiance, Soul Decay |
 
 ## Rules text
 

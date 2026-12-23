@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| OW Hammer of The Emperor | 98 | 2 | One or more Cybernetic Limbs, Tech-Use | Intelligence, Tech |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| OW Hammer of The Emperor | 98 | official | 2 | One or more Cybernetic Limbs, Tech-Use | Intelligence, Tech |
 
 ## Rules text
 

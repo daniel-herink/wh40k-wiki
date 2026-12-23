@@ -13,14 +13,16 @@ sources:
 
 # Corsair Jetpack Expertise
 
+> **Fan-made:** this talent is not from an official rulebook. It appears only in RT Fear and Loathing 1.5.2.
+
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT Fear and Loathing 1.5.2 | 26 | — |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT Fear and Loathing 1.5.2 | 26 | fan | — |
 
 ## Rules text
 
 The Corsair has begun to understand the intricacies of the Corsair Jetpack, and its uses in a sustained firefight. The Corsair gains the Auto-Stabilized Trait as long as he is wearing his Jetpack, and Acrobatics tests to escape melee combat are made as a Free Action instead of a Half.
 
-_Source: RT Fear and Loathing 1.5.2, p. 26_
+_Source: RT Fear and Loathing 1.5.2, p. 26 (fan)_

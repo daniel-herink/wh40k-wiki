@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| OW Shield of Humanity | 105 | 3 | Ballistic Skill 50,The Bigger They Are | Ballistic Skill, Finesse |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| OW Shield of Humanity | 105 | official | 3 | Ballistic Skill 50,The Bigger They Are | Ballistic Skill, Finesse |
 
 ## Rules text
 

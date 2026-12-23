@@ -16,11 +16,11 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| DH1 Core Rulebook | 123 | Agility 35 |
-| RT Core Rulebook | 109 | Agility 35 |
-| DW Core Rulebook | 130 | Agility 35 |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| DH1 Core Rulebook | 123 | official | Agility 35 |
+| RT Core Rulebook | 109 | official | Agility 35 |
+| DW Core Rulebook | 130 | official | Agility 35 |
 
 ## Rules text
 

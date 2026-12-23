@@ -19,14 +19,14 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 116 | — | — | — |
-| DH1 The Radical's Handbook | 147 | — | — | — |
-| RT Core Rulebook | 99 | — | — | — |
-| DW Core Rulebook | 119 | — | — | — |
-| BC Core Rulebook | 125 | 3 | Nerves of Steel | — |
-| OW Core Rulebook | 145 | 3 | Nerves of Steel | Willpower, Defence |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH1 Core Rulebook | 116 | official | — | — | — |
+| DH1 The Radical's Handbook | 147 | official | — | — | — |
+| RT Core Rulebook | 99 | official | — | — | — |
+| DW Core Rulebook | 119 | official | — | — | — |
+| BC Core Rulebook | 125 | official | 3 | Nerves of Steel | — |
+| OW Core Rulebook | 145 | official | 3 | Nerves of Steel | Willpower, Defence |
 
 ## Rules text
 
@@ -46,7 +46,7 @@ Through hard experience with horrifying situations, fear no longer commands the 
 
 _Source: RT Core Rulebook, p. 99_
 
-Same text in: DW Core Rulebook p. 119.
+Same text in: DW Core Rulebook, p. 119.
 
 ### Black Crusade
 
@@ -54,4 +54,4 @@ Through hard experience with horrifying situations, fear no longer commands the 
 
 _Source: BC Core Rulebook, p. 125_
 
-Same text in: OW Core Rulebook p. 145.
+Same text in: OW Core Rulebook, p. 145.

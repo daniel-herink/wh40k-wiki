@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| OW Shield of Humanity | 103 | 2 | Weapon Skill 40, Willpower 40 | Fellowship, Offence |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| OW Shield of Humanity | 103 | official | 2 | Weapon Skill 40, Willpower 40 | Fellowship, Offence |
 
 ## Rules text
 

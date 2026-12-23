@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| DW honourthechapter | 25 | — |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| DW honourthechapter | 25 | official | — |
 
 ## Rules text
 

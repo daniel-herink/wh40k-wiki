@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| OW Hammer of The Emperor | 104 | 2 | Ballistic Skill 35, Weapon Training (Solid Projectile) | Ballistic Skill, Finesse |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| OW Hammer of The Emperor | 104 | official | 2 | Ballistic Skill 35, Weapon Training (Solid Projectile) | Ballistic Skill, Finesse |
 
 ## Rules text
 

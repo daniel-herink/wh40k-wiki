@@ -13,14 +13,16 @@ sources:
 
 # Dispersed Formation
 
+> **Fan-made:** this talent is not from an official rulebook. It appears only in RT The Fringe is Yours.
+
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT The Fringe is Yours | 8 | — |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT The Fringe is Yours | 8 | fan | — |
 
 ## Rules text
 
 The Harlequin may use their full move rather than half move to determine if they may dodge Blasts.
 
-_Source: RT The Fringe is Yours, p. 8_
+_Source: RT The Fringe is Yours, p. 8 (fan)_

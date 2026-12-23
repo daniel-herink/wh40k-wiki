@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites | Career |
-|---|---|---|---|
-| DH1 Ascension | 116 | — | Hierophant, Inquisitor, Judge, Magos |
+| Source | Page | Authority | Prerequisites | Career |
+|---|---|---|---|---|
+| DH1 Ascension | 116 | official | — | Hierophant, Inquisitor, Judge, Magos |
 
 ## Rules text
 

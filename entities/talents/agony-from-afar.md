@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT The Soul Reaver | 101 | Dark Eldar, Deadeye Shot, Perception 45, Power Through Pain |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT The Soul Reaver | 101 | official | Dark Eldar, Deadeye Shot, Perception 45, Power Through Pain |
 
 ## Rules text
 

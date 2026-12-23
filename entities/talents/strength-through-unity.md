@@ -15,10 +15,10 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT taucharacterguide | 10 | Fellowship 40, Bonding Ritual |
-| RT Twilight Crusade | 113 | Bonding Ritual, Fel 40 |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT taucharacterguide | 10 | official | Fellowship 40, Bonding Ritual |
+| RT Twilight Crusade | 113 | official | Bonding Ritual, Fel 40 |
 
 ## Rules text
 
@@ -28,4 +28,4 @@ When engaged in melee combat, for each ally with the Bonded Talent engaged with 
 
 _Source: RT taucharacterguide, p. 10_
 
-Same text in: RT Twilight Crusade p. 113.
+Same text in: RT Twilight Crusade, p. 113.

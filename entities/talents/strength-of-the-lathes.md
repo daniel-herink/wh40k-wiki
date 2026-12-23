@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| DH1 The Lathe Worlds | 50 | — |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| DH1 The Lathe Worlds | 50 | official | — |
 
 ## Rules text
 

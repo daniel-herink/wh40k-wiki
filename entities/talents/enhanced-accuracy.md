@@ -13,14 +13,16 @@ sources:
 
 # Enhanced Accuracy
 
+> **Fan-made:** this talent is not from an official rulebook. It appears only in DH1 Humanity's Shield (5-6-17).
+
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| DH1 Humanity's Shield (5-6-17) | 86 | — |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| DH1 Humanity's Shield (5-6-17) | 86 | fan | — |
 
 ## Rules text
 
 Weapons with the Accurate Quality now grant an additional 1d10 damage per 2 degrees of success, up to a maximum of 2d10 bonus damage.
 
-_Source: DH1 Humanity's Shield (5-6-17), p. 86_
+_Source: DH1 Humanity's Shield (5-6-17), p. 86 (fan)_

@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| OW Shield of Humanity | 106 | 1 | Willpower 40, Scholastic Lore (Imperial Creed) +10 | Willpower, Social |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| OW Shield of Humanity | 106 | official | 1 | Willpower 40, Scholastic Lore (Imperial Creed) +10 | Willpower, Social |
 
 ## Rules text
 

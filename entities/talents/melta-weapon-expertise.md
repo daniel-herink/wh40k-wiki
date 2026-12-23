@@ -15,10 +15,10 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| OW Hammer of The Emperor | 101 | 2 | Ballistic Skill 40, Weapon Training (Melta) | Ballistic Skill, Offence |
-| RT Fear and Loathing 1.5.2 | 63 | — | Fire Dragon Alternate Career | — |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| OW Hammer of The Emperor | 101 | official | 2 | Ballistic Skill 40, Weapon Training (Melta) | Ballistic Skill, Offence |
+| RT Fear and Loathing 1.5.2 | 63 | fan | — | Fire Dragon Alternate Career | — |
 
 ## Rules text
 
@@ -28,4 +28,4 @@ When firing any melta weapon (such as an inferno pistol, meltagun, and multi-mel
 
 _Source: OW Hammer of The Emperor, p. 101_
 
-Reprinted in shorter form in RT Fear and Loathing 1.5.2 p. 63 (fan-made).
+Reprinted in shorter form in RT Fear and Loathing 1.5.2, p. 63 (fan).

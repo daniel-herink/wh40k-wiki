@@ -15,10 +15,10 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT taucharacterguide | 9 | Willpower 40 |
-| RT Twilight Crusade | 113 | WP 40 |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT taucharacterguide | 9 | official | Willpower 40 |
+| RT Twilight Crusade | 113 | official | WP 40 |
 
 ## Rules text
 
@@ -28,4 +28,4 @@ Whenever the Explorer is suffering from Critical Damage, he is immune to the eff
 
 _Source: RT taucharacterguide, p. 9_
 
-Same text in: RT Twilight Crusade p. 113.
+Same text in: RT Twilight Crusade, p. 113.

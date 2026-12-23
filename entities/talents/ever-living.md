@@ -13,14 +13,16 @@ sources:
 
 # Ever-Living
 
+> **Fan-made:** this talent is not from an official rulebook. It appears only in RT Fear and Loathing 1.5.2.
+
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT Fear and Loathing 1.5.2 | 35 | — |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT Fear and Loathing 1.5.2 | 35 | fan | — |
 
 ## Rules text
 
 The Resurrection Protocols that normally preserve a Necron’s form have been further enhanced. The first time a Necron would fail a Resurrection Protocols test by 3 or more degrees in an encounter, the result may be rerolled. The second result stands.
 
-_Source: RT Fear and Loathing 1.5.2, p. 35_
+_Source: RT Fear and Loathing 1.5.2, p. 35 (fan)_

@@ -16,11 +16,11 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| BC Core Rulebook | 135 | 1 | None | — |
-| OW Core Rulebook | 154 | 1 | None | General, Finesse |
-| DH2 Core Rulebook | 134 | 1 | None | General, Finesse |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| BC Core Rulebook | 135 | official | 1 | None | — |
+| OW Core Rulebook | 154 | official | 1 | None | General, Finesse |
+| DH2 Core Rulebook | 134 | official | 1 | None | General, Finesse |
 
 ## Specialisations
 

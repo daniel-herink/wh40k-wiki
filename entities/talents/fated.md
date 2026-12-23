@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH2 Core Rulebook | 89 | 3 | Inspired Intuition, Shield of Contempt, Strength through Conviction | Knowledge, Willpower |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH2 Core Rulebook | 89 | official | 3 | Inspired Intuition, Shield of Contempt, Strength through Conviction | Knowledge, Willpower |
 
 ## Rules text
 

@@ -13,14 +13,16 @@ sources:
 
 # War Economy
 
+> **Fan-made:** this talent is not from an official rulebook. It appears only in RT The Fringe is Yours.
+
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT The Fringe is Yours | 41 | Mass Market Negotiations |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT The Fringe is Yours | 41 | fan | Mass Market Negotiations |
 
 ## Rules text
 
 Once per mission, before making an Acquisition Test for units and formations used in Large-Scale Warfare, (see Battlefleet Koronus, Waging War), the character can make a Very Hard (–30) Charm Test in an attempt to convince the business partner to assist the Explorers. If he succeeds, the Explorer gains a bonus of 5x the character's Fellowship Bonus on the Acquisition Test.
 
-_Source: RT The Fringe is Yours, p. 41_
+_Source: RT The Fringe is Yours, p. 41 (fan)_

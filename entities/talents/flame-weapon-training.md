@@ -15,10 +15,10 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT Core Rulebook | 99 | — |
-| DW Core Rulebook | 119 | — |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT Core Rulebook | 99 | official | — |
+| DW Core Rulebook | 119 | official | — |
 
 ## Specialisations
 
@@ -31,4 +31,4 @@ The sight of flaming streams of promethium brings joy to the Explorer’s heart 
 
 _Source: RT Core Rulebook, p. 99_
 
-Same text in: DW Core Rulebook p. 119.
+Same text in: DW Core Rulebook, p. 119.

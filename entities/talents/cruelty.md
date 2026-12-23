@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT The Soul Reaver | 101 | Dark Eldar, Pity the Weak, Weapon Skill 40 |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT The Soul Reaver | 101 | official | Dark Eldar, Pity the Weak, Weapon Skill 40 |
 
 ## Rules text
 

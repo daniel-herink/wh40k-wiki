@@ -13,14 +13,16 @@ sources:
 
 # Prophet of the Waaagh!
 
+> **Fan-made:** this talent is not from an official rulebook. It appears only in RT The Fringe is Yours.
+
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT The Fringe is Yours | 75 | — |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT The Fringe is Yours | 75 | fan | — |
 
 ## Rules text
 
 The Warboss is guided by Gork and Mork, and every fight is consecrated to them. During a round the Warboss makes extra attacks with his WAAAGH talent, allies within 5x the Strength bonus of the Warboss may make an additional melee standard attack during their own turns, as they too are caught up in the swell of WAAAGH energy.
 
-_Source: RT The Fringe is Yours, p. 75_
+_Source: RT The Fringe is Yours, p. 75 (fan)_

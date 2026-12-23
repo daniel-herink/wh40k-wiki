@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH2 Dark Heresy Second Edtiion - Enemies Within | 59 | 1 | Rank 2 (Trained) in any Operate skill or Rank 2 (Trained) in Survival skill, Ballistic Skill 30 or Weapon Skill 30 | Weapon Skill or Ballistic Skill, Offence |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH2 Dark Heresy Second Edtiion - Enemies Within | 59 | official | 1 | Rank 2 (Trained) in any Operate skill or Rank 2 (Trained) in Survival skill, Ballistic Skill 30 or Weapon Skill 30 | Weapon Skill or Ballistic Skill, Offence |
 
 ## Specialisations
 

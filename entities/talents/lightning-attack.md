@@ -19,14 +19,14 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 118 | — | Swift Attack | — |
-| RT Core Rulebook | 102 | — | Swift Attack | — |
-| DW Core Rulebook | 122 | — | Swift Attack | — |
-| BC Core Rulebook | 128 | 3 | Swift Attack | — |
-| OW Core Rulebook | 148 | 3 | Swift Attack | Weapon Skill, Finesse |
-| DH2 Core Rulebook | 130 | 3 | Swift Attack | Weapon Skill, Finesse |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH1 Core Rulebook | 118 | official | — | Swift Attack | — |
+| RT Core Rulebook | 102 | official | — | Swift Attack | — |
+| DW Core Rulebook | 122 | official | — | Swift Attack | — |
+| BC Core Rulebook | 128 | official | 3 | Swift Attack | — |
+| OW Core Rulebook | 148 | official | 3 | Swift Attack | Weapon Skill, Finesse |
+| DH2 Core Rulebook | 130 | official | 3 | Swift Attack | Weapon Skill, Finesse |
 
 ## Rules text
 
@@ -40,7 +40,7 @@ The Explorer’s speed with weapons is legendary, allowing him to launch flurrie
 
 _Source: RT Core Rulebook, p. 102_
 
-Same text in: DW Core Rulebook p. 122.
+Same text in: DW Core Rulebook, p. 122.
 
 ### Black Crusade
 

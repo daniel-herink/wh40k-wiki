@@ -19,13 +19,13 @@ aliases: ["The Flesh is Weak (X)"]
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH1 The Lathe Worlds (as The Flesh is Weak (X)) | 58 | — | None | — |
-| DH1 Ascension | 123 | — | Mechanicus Implants | — |
-| RT Core Rulebook | 108 | — | Mechanicus Implants | — |
-| DW Core Rulebook | 129 | — | Mechanicus or Techmarine Implants | — |
-| OW Hammer of The Emperor | 105 | 3 | Two or more Cybernetics, Tech-Use +10 | Tech, Toughness |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH1 The Lathe Worlds (as The Flesh is Weak (X)) | 58 | official | — | None | — |
+| DH1 Ascension | 123 | official | — | Mechanicus Implants | — |
+| RT Core Rulebook | 108 | official | — | Mechanicus Implants | — |
+| DW Core Rulebook | 129 | official | — | Mechanicus or Techmarine Implants | — |
+| OW Hammer of The Emperor | 105 | official | 3 | Two or more Cybernetics, Tech-Use +10 | Tech, Toughness |
 
 ## Rules text
 
@@ -41,7 +41,7 @@ The Throne Agent’s body has undergone significant bionic replacement to the po
 
 _Source: DH1 Ascension, p. 123_
 
-Same text in: RT Core Rulebook p. 108.
+Same text in: RT Core Rulebook, p. 108.
 
 ### Deathwatch
 

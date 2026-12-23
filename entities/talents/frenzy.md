@@ -19,14 +19,14 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 117 | — | — | — |
-| RT Core Rulebook | 99 | — | — | — |
-| DW Core Rulebook | 120 | — | — | — |
-| BC Core Rulebook | 125 | 1 | None | — |
-| OW Core Rulebook | 145 | 1 | None | Strength, Offence |
-| DH2 Core Rulebook | 128 | 1 | None | Strength, Offence |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH1 Core Rulebook | 117 | official | — | — | — |
+| RT Core Rulebook | 99 | official | — | — | — |
+| DW Core Rulebook | 120 | official | — | — | — |
+| BC Core Rulebook | 125 | official | 1 | None | — |
+| OW Core Rulebook | 145 | official | 1 | None | Strength, Offence |
+| DH2 Core Rulebook | 128 | official | 1 | None | Strength, Offence |
 
 ## Rules text
 
@@ -40,7 +40,7 @@ The Explorer’s temper and passion boil just below the surface of his psyche, m
 
 _Source: RT Core Rulebook, p. 99_
 
-Same text in: DW Core Rulebook p. 120.
+Same text in: DW Core Rulebook, p. 120.
 
 ### Black Crusade
 
@@ -48,7 +48,7 @@ The character’s temper and passion boil just below the surface of his psyche, 
 
 _Source: BC Core Rulebook, p. 125_
 
-Same text in: OW Core Rulebook p. 145.
+Same text in: OW Core Rulebook, p. 145.
 
 ### Dark Heresy (2nd ed.)
 

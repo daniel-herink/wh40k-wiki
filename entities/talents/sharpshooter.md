@@ -18,13 +18,13 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 122 | — | Ballistic Skill 40, Deadeye Shot | — |
-| RT Core Rulebook | 107 | — | Ballistic Skill 40, Deadeye Shot | — |
-| DW Core Rulebook | 127 | — | Ballistic Skill 40, Deadeye Shot | — |
-| BC Core Rulebook | 132 | 2 | Ballistic Skill 40, Deadeye Shot | — |
-| OW Core Rulebook | 152 | 2 | Ballistic Skill 40, Deadeye Shot | Ballistic Skill, Finesse |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH1 Core Rulebook | 122 | official | — | Ballistic Skill 40, Deadeye Shot | — |
+| RT Core Rulebook | 107 | official | — | Ballistic Skill 40, Deadeye Shot | — |
+| DW Core Rulebook | 127 | official | — | Ballistic Skill 40, Deadeye Shot | — |
+| BC Core Rulebook | 132 | official | 2 | Ballistic Skill 40, Deadeye Shot | — |
+| OW Core Rulebook | 152 | official | 2 | Ballistic Skill 40, Deadeye Shot | Ballistic Skill, Finesse |
 
 ## Rules text
 
@@ -50,4 +50,4 @@ The Heretic’s steady hand and eagle eye allow him to place shots or strikes ex
 
 _Source: BC Core Rulebook, p. 132_
 
-Same text in: OW Core Rulebook p. 152.
+Same text in: OW Core Rulebook, p. 152.

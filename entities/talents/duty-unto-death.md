@@ -16,11 +16,11 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| DH1 The Inquisitor's Handbook | 80 | WP 45, Pure Faith |
-| RT Core Rulebook | 98 | Will Power 45 |
-| DW Core Rulebook | 117 | Willpower 45 |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 80 | official | WP 45, Pure Faith |
+| RT Core Rulebook | 98 | official | Will Power 45 |
+| DW Core Rulebook | 117 | official | Willpower 45 |
 
 ## Rules text
 
@@ -34,4 +34,4 @@ The Explorer’s will or faith can sustain him when his flesh is weak. He ignore
 
 _Source: RT Core Rulebook, p. 98_
 
-Same text in: DW Core Rulebook p. 117.
+Same text in: DW Core Rulebook, p. 117.

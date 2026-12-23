@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH2 Core Rulebook | 133 | 2 | Agility 35, Ambidextrous, Weapon Skill 35 | Strength, Offence |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH2 Core Rulebook | 133 | official | 2 | Agility 35, Ambidextrous, Weapon Skill 35 | Strength, Offence |
 
 ## Rules text
 

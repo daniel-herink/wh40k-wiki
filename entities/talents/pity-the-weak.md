@@ -16,11 +16,11 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites |
-|---|---|---|---|
-| RT The Soul Reaver | 102 | — | Strength 35, Willpower 35 |
-| BC Core Rulebook | 130 | 1 | Strength 35, Willpower 35 |
-| BC Tome of Excess | 66 | 1 | Strength 35, Willpower 35 |
+| Source | Page | Authority | Tier | Prerequisites |
+|---|---|---|---|---|
+| RT The Soul Reaver | 102 | official | — | Strength 35, Willpower 35 |
+| BC Core Rulebook | 130 | official | 1 | Strength 35, Willpower 35 |
+| BC Tome of Excess | 66 | official | 1 | Strength 35, Willpower 35 |
 
 ## Rules text
 

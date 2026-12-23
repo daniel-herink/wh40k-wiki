@@ -13,14 +13,16 @@ sources:
 
 # Medical Adaptability
 
+> **Fan-made:** this talent is not from an official rulebook. It appears only in DH1 Humanity's Shield (5-6-17).
+
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| DH1 Humanity's Shield (5-6-17) | 77 | Medicae +10 |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| DH1 Humanity's Shield (5-6-17) | 77 | fan | Medicae +10 |
 
 ## Rules text
 
 The Medic is incredibly capable at keeping things sanitary in even the most frightful conditions. The Medic cannot ever take a penalty lower than -10 on any Medicae Test (-20 if using Ascension).
 
-_Source: DH1 Humanity's Shield (5-6-17), p. 77_
+_Source: DH1 Humanity's Shield (5-6-17), p. 77 (fan)_

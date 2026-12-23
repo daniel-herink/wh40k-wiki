@@ -19,14 +19,14 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 115 | — | Agility 30 | — |
-| RT Core Rulebook | 97 | — | Agility 30 | — |
-| DW Core Rulebook | 117 | — | Agility 30 | — |
-| BC Core Rulebook | 123 | 1 | Agility 30 | — |
-| OW Core Rulebook | 143 | 1 | Agility 30 | Weapon Skill, Defence |
-| DH2 Core Rulebook | 126 | 1 | Agility 30 | Weapon Skill, Defence |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH1 Core Rulebook | 115 | official | — | Agility 30 | — |
+| RT Core Rulebook | 97 | official | — | Agility 30 | — |
+| DW Core Rulebook | 117 | official | — | Agility 30 | — |
+| BC Core Rulebook | 123 | official | 1 | Agility 30 | — |
+| OW Core Rulebook | 143 | official | 1 | Agility 30 | Weapon Skill, Defence |
+| DH2 Core Rulebook | 126 | official | 1 | Agility 30 | Weapon Skill, Defence |
 
 ## Rules text
 
@@ -46,7 +46,7 @@ The character can wrest weapons from his opponent’s hands through practised te
 
 _Source: DW Core Rulebook, p. 117_
 
-Same text in: BC Core Rulebook p. 123; OW Core Rulebook p. 143.
+Same text in: BC Core Rulebook, p. 123; OW Core Rulebook, p. 143.
 
 ### Dark Heresy (2nd ed.)
 

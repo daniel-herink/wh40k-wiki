@@ -15,10 +15,10 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| DH1 Disciples of The Dark Gods | 118 | Sorcerer |
-| DH1 The Radical's Handbook | 170 | Sorcerer |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| DH1 Disciples of The Dark Gods | 118 | official | Sorcerer |
+| DH1 The Radical's Handbook | 170 | official | Sorcerer |
 
 ## Rules text
 

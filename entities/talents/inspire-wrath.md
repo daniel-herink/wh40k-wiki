@@ -19,14 +19,14 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH1 Salvation Demands Sacrifice (Radical's Handbook Supplement) | 4 | — | Fellowship 30+ | — |
-| RT Core Rulebook | 101 | — | Fellowship 30 | — |
-| DW Core Rulebook | 121 | — | Fellowship 30 | — |
-| BC Core Rulebook | 127 | 2 | Air of Authority | — |
-| BC Tome of Excess | 65 | 2 | Air of Authority | — |
-| OW Core Rulebook | 147 | 2 | Air of Authority | Fellowship, Leadership |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH1 Salvation Demands Sacrifice (Radical's Handbook Supplement) | 4 | official | — | Fellowship 30+ | — |
+| RT Core Rulebook | 101 | official | — | Fellowship 30 | — |
+| DW Core Rulebook | 121 | official | — | Fellowship 30 | — |
+| BC Core Rulebook | 127 | official | 2 | Air of Authority | — |
+| BC Tome of Excess | 65 | official | 2 | Air of Authority | — |
+| OW Core Rulebook | 147 | official | 2 | Air of Authority | Fellowship, Leadership |
 
 ## Rules text
 
@@ -52,7 +52,7 @@ The character’s personal vitriol and bitter hatred is so ingrained in his bein
 
 _Source: BC Core Rulebook, p. 127_
 
-Same text in: OW Core Rulebook p. 147.
+Same text in: OW Core Rulebook, p. 147.
 
 ### Black Crusade – Tome of Excess
 

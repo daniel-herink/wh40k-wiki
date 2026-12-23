@@ -24,7 +24,7 @@ Goal: extract everything usable: weapons and armour (priority 1), then talents/t
    - Entities: weapons/<slug>.md with per-line variant sections (stats differ across lines), linked to their prose description and the weapon-quality glossary.
    - Also covers: armour (AP by location, Wt, Avail), ammunition, upgrades/attachments, weapon qualities (glossary pages).
    - Validation: every row has Class and Damage; Pen and Clip are numeric or "—"; row counts match a hand count for one table per book.
-4. Talents and traits: talent tables (Name/Prerequisites/Benefit) plus descriptions, one glossary page each, with per-line variants. Talents: done 2026-12-22 (scripts/extract_talents.py, scripts/build_talent_pages.py -> entities/talents/); a talent taken in groups (Resistance (Cold)) is one page listing its specialisations (user decision). Traits: not started.
+4. Talents and traits: talent tables (Name/Prerequisites/Benefit) plus descriptions, one glossary page each, with per-line variants. Talents: done 2026-12-22 (scripts/extract_talents.py, scripts/build_talent_pages.py -> entities/talents/); a talent taken in groups (Resistance (Cold)) is one page listing its specialisations (user decision). Shortened NPC versions of talents (Sister of Battle faith talents: DW Rising Tempest p126, DH2 Core p297) belong on the NPC stat blocks when those are ingested, not on the talent pages (user decision). Traits: not started.
 5. Careers/classes: DH1 career ranks/advance tables (the cost-column layout), DH2 roles/backgrounds/homeworlds, RT/DW/BC/OW equivalents.
 6. Creatures and NPCs: "<Name> Profile" stat blocks (WS..Fel with Unnatural bonus), Move, Wounds, Skills/Talents/Traits linked to glossaries, Armour, Weapons linked to the weapon pages. Start with the bestiaries.
 7. Psychic powers, skills, gear and cybernetics, then RT ships and components.
@@ -32,7 +32,7 @@ Goal: extract everything usable: weapons and armour (priority 1), then talents/t
 
 ## Decisions (user, 2026-12-17)
 - Repo location: /proj/staq7cana0/design_azp_01/devel/c78636/code/wh40k-wiki (git), next to Warhammer_40k/.
-- Fan-made material is included, tagged `authority: fan` plus a `fan-made` tag, and processed last. Expect messier extraction from it.
+- Fan-made material is included, tagged `authority: fan` plus a `fan-made` tag, and processed last. Expect messier extraction from it. Every page names the authority of each source (official/fan) in its table and marks fan citations "(fan)"; a page with only fan sources opens with a "Fan-made" note (user decision). Done for talents; the item pages have no fan sources yet.
 - Duplicates get one page per item, talent, creature etc. Differences between game lines go in tables or addendums within that one page:
   - Shared description prose comes from the earliest official source, with the source cited.
   - A "Stats by game line" table has one row per line/book, with page citations.

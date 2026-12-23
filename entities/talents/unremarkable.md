@@ -19,14 +19,14 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 123 | — | — | — |
-| DH1 The Radical's Handbook | 148 | — | — | — |
-| RT Core Rulebook | 109 | — | — | — |
-| BC Core Rulebook | 134 | 1 | None | — |
-| BC Tome of Excess | 66 | 1 | None | — |
-| OW Core Rulebook | 154 | 1 | None | General, Social |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH1 Core Rulebook | 123 | official | — | — | — |
+| DH1 The Radical's Handbook | 148 | official | — | — | — |
+| RT Core Rulebook | 109 | official | — | — | — |
+| BC Core Rulebook | 134 | official | 1 | None | — |
+| BC Tome of Excess | 66 | official | 1 | None | — |
+| OW Core Rulebook | 154 | official | 1 | None | General, Social |
 
 ## Rules text
 

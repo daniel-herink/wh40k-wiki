@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites | Replaces |
-|---|---|---|---|
-| DH1 Ascension | 109 | Willpower 50 | Mental Fortress, Resistance (Psychics), Strong Minded |
+| Source | Page | Authority | Prerequisites | Replaces |
+|---|---|---|---|---|
+| DH1 Ascension | 109 | official | Willpower 50 | Mental Fortress, Resistance (Psychics), Strong Minded |
 
 ## Rules text
 

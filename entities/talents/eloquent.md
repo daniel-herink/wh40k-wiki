@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites |
-|---|---|---|---|
-| BC Tome of Excess | 65 | 2 | Fellowship 30, Charm and/or Inquiry |
+| Source | Page | Authority | Tier | Prerequisites |
+|---|---|---|---|---|
+| BC Tome of Excess | 65 | official | 2 | Fellowship 30, Charm and/or Inquiry |
 
 ## Rules text
 

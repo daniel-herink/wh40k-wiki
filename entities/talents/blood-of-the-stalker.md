@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT intothestorm | 51 | Shamanic Powers |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT intothestorm | 51 | official | Shamanic Powers |
 
 ## Rules text
 

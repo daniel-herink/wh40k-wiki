@@ -18,13 +18,13 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 118 | — | Perception 30 | — |
-| RT Core Rulebook | 102 | — | Perception 30 | — |
-| DW Core Rulebook | 122 | — | Perception 30 | — |
-| BC Core Rulebook | 128 | 1 | Perception 30 | — |
-| OW Core Rulebook | 148 | 1 | Perception 30 | Perception, Fieldcraft |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH1 Core Rulebook | 118 | official | — | Perception 30 | — |
+| RT Core Rulebook | 102 | official | — | Perception 30 | — |
+| DW Core Rulebook | 122 | official | — | Perception 30 | — |
+| BC Core Rulebook | 128 | official | 1 | Perception 30 | — |
+| OW Core Rulebook | 148 | official | 1 | Perception 30 | Perception, Fieldcraft |
 
 ## Rules text
 
@@ -38,4 +38,4 @@ The slightest change in conditions or disturbance brings the Explorer from sleep
 
 _Source: RT Core Rulebook, p. 102_
 
-Same text in: DW Core Rulebook p. 122; BC Core Rulebook p. 128; OW Core Rulebook p. 148.
+Same text in: DW Core Rulebook, p. 122; BC Core Rulebook, p. 128; OW Core Rulebook, p. 148.

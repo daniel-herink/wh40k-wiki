@@ -22,16 +22,16 @@ aliases: ["Peer (Seceded Worlds) and Good Reputation (Seceded Worlds)"]
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| DH1 Core Rulebook | 117 | Fellowship 50, Peer |
-| DH1 Ascension | 113 | Fellowship 50, Peer (of that group) |
-| DH1 The Radical's Handbook | 147 | — |
-| RT Core Rulebook | 100 | Fellowship 50, Peer |
-| RT hostileacquisitions (as Peer (Seceded Worlds) and Good Reputation (Seceded Worlds)) | 48 | — |
-| RT The Navis Primer | 56 | — |
-| RT intothestorm | 66 | — |
-| DW Core Rulebook | 120 | Fellowship 50, Peer (of that group) |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| DH1 Core Rulebook | 117 | official | Fellowship 50, Peer |
+| DH1 Ascension | 113 | official | Fellowship 50, Peer (of that group) |
+| DH1 The Radical's Handbook | 147 | official | — |
+| RT Core Rulebook | 100 | official | Fellowship 50, Peer |
+| RT hostileacquisitions (as Peer (Seceded Worlds) and Good Reputation (Seceded Worlds)) | 48 | official | — |
+| RT The Navis Primer | 56 | official | — |
+| RT intothestorm | 66 | official | — |
+| DW Core Rulebook | 120 | official | Fellowship 50, Peer (of that group) |
 
 ## Specialisations
 
@@ -54,7 +54,7 @@ You are well respected within your social group or organisation. You gain an add
 
 _Source: DH1 Ascension, p. 113_
 
-Same text in: DW Core Rulebook p. 120.
+Same text in: DW Core Rulebook, p. 120.
 
 ### Dark Heresy (1st ed.) – The Radical's Handbook
 
@@ -82,4 +82,4 @@ This Talent functions exactly as described in the ROGUE TRADER Core Rulebook, bu
 
 _Source: RT The Navis Primer, p. 56_
 
-Same text in: RT intothestorm p. 66.
+Same text in: RT intothestorm, p. 66.

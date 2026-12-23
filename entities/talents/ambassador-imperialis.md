@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH2 Enemies Without | 64 | 2 | Fellowship 35, Intelligence 35 | Perception, Social |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH2 Enemies Without | 64 | official | 2 | Fellowship 35, Intelligence 35 | Perception, Social |
 
 ## Rules text
 

@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Alignment |
-|---|---|---|---|---|
-| BC Tome of Excess | 53 | 1 | Charm, Fellowship 40 | Slaanesh |
+| Source | Page | Authority | Tier | Prerequisites | Alignment |
+|---|---|---|---|---|---|
+| BC Tome of Excess | 53 | official | 1 | Charm, Fellowship 40 | Slaanesh |
 
 ## Rules text
 

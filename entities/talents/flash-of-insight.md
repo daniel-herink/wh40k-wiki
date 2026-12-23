@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH2 Core Rulebook | 128 | 3 | Contact Network, Coordinated Interrogation, Intelligence 40 | Perception, Knowledge |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH2 Core Rulebook | 128 | official | 3 | Contact Network, Coordinated Interrogation, Intelligence 40 | Perception, Knowledge |
 
 ## Rules text
 

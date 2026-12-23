@@ -15,10 +15,10 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT Core Rulebook | 105 | — |
-| DW Core Rulebook | 125 | — |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT Core Rulebook | 105 | official | — |
+| DW Core Rulebook | 125 | official | — |
 
 ## Specialisations
 
@@ -31,4 +31,4 @@ The Explorer has practiced with nearly every single-handed ranged weapon within 
 
 _Source: RT Core Rulebook, p. 105_
 
-Same text in: DW Core Rulebook p. 125.
+Same text in: DW Core Rulebook, p. 125.

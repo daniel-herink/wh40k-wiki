@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites | Replaces |
-|---|---|---|---|
-| DH1 Ascension | 111 | Mechanicus Implants | Disturbing Voice, Feedback Screech, Mimic, Rite of Awe, Rite of Fear |
+| Source | Page | Authority | Prerequisites | Replaces |
+|---|---|---|---|---|
+| DH1 Ascension | 111 | official | Mechanicus Implants | Disturbing Voice, Feedback Screech, Mimic, Rite of Awe, Rite of Fear |
 
 ## Rules text
 

@@ -13,11 +13,13 @@ sources:
 
 # The Fear
 
+> **Fan-made:** this talent is not from an official rulebook. It appears only in RT Fear and Loathing 1.5.2.
+
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT Fear and Loathing 1.5.2 | 35 | — |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT Fear and Loathing 1.5.2 | 35 | fan | — |
 
 ## Rules text
 
@@ -25,4 +27,4 @@ The Deathmark can make fear itself its weapon. The Deathmark may produce a singl
 
 The Globe persists until retrieved. If destroyed, a new one is generated the following session.
 
-_Source: RT Fear and Loathing 1.5.2, p. 35_
+_Source: RT Fear and Loathing 1.5.2, p. 35 (fan)_

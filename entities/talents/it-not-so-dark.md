@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| OW Shield of Humanity | 106 | 1 | Ogryn, Willpower 40 | Willpower, General |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| OW Shield of Humanity | 106 | official | 1 | Ogryn, Willpower 40 | Willpower, General |
 
 ## Rules text
 

@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites | Career |
-|---|---|---|---|
-| DH1 Ascension | 119 | — | Desperado, Inquisitor, Judge, Sage |
+| Source | Page | Authority | Prerequisites | Career |
+|---|---|---|---|---|
+| DH1 Ascension | 119 | official | — | Desperado, Inquisitor, Judge, Sage |
 
 ## Rules text
 

@@ -15,10 +15,10 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT The Navis Primer | 56 | Ork, ‘Ard, Toughness 50 |
-| RT intothestorm | 65 | Ork, ‘Ard, Toughness 50 |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT The Navis Primer | 56 | official | Ork, ‘Ard, Toughness 50 |
+| RT intothestorm | 65 | official | Ork, ‘Ard, Toughness 50 |
 
 ## Rules text
 
@@ -26,4 +26,4 @@ The Ork is extremely resilient, to the point where even normally fatal wounds ba
 
 _Source: RT The Navis Primer, p. 56_
 
-Same text in: RT intothestorm p. 65.
+Same text in: RT intothestorm, p. 65.

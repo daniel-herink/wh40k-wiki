@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites | Replaces |
-|---|---|---|---|
-| DH1 Ascension | 109 | Intelligence 30, Fellowship 30, Mechanicus Implants | Binary Chatter, Electro Graft Use, Gun Blessing, Technical Knock |
+| Source | Page | Authority | Prerequisites | Replaces |
+|---|---|---|---|---|
+| DH1 Ascension | 109 | official | Intelligence 30, Fellowship 30, Mechanicus Implants | Binary Chatter, Electro Graft Use, Gun Blessing, Technical Knock |
 
 ## Rules text
 

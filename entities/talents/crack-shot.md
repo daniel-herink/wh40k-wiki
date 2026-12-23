@@ -18,13 +18,13 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 115 | — | Ballistic Skill 40 | — |
-| RT Core Rulebook | 97 | — | Ballistic Skill 40 | — |
-| DW Core Rulebook | 116 | — | Ballistic Skill 40 | — |
-| BC Core Rulebook | 122 | 2 | Ballistic Skill 50 | — |
-| OW Core Rulebook | 143 | 2 | Ballistic Skill 50 | Ballistic Skill, Finesse |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH1 Core Rulebook | 115 | official | — | Ballistic Skill 40 | — |
+| RT Core Rulebook | 97 | official | — | Ballistic Skill 40 | — |
+| DW Core Rulebook | 116 | official | — | Ballistic Skill 40 | — |
+| BC Core Rulebook | 122 | official | 2 | Ballistic Skill 50 | — |
+| OW Core Rulebook | 143 | official | 2 | Ballistic Skill 50 | Ballistic Skill, Finesse |
 
 ## Rules text
 
@@ -44,7 +44,7 @@ The character can place his shots where they inflict more harm, at creases, gaps
 
 _Source: DW Core Rulebook, p. 116_
 
-Same text in: OW Core Rulebook p. 143.
+Same text in: OW Core Rulebook, p. 143.
 
 ### Black Crusade
 

@@ -15,10 +15,10 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| DH1 Core Rulebook | 115 | Toughness 30 |
-| RT Core Rulebook | 97 | Toughness 30 |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| DH1 Core Rulebook | 115 | official | Toughness 30 |
+| RT Core Rulebook | 97 | official | Toughness 30 |
 
 ## Rules text
 

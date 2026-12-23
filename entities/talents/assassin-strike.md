@@ -19,14 +19,14 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 114 | — | Agility 40, Acrobatics | — |
-| RT Core Rulebook | 95 | — | Agility 40, Acrobatics | — |
-| DW Core Rulebook | 114 | — | Agility 40, Acrobatics | — |
-| BC Core Rulebook | 120 | 3 | Agility 40, Acrobatics | — |
-| OW Core Rulebook | 141 | 3 | Agility 40, Acrobatics | Weapon Skill, Fieldcraft |
-| DH2 Core Rulebook | 124 | 3 | Acrobatics, Agility 40 | Weapon Skill, Fieldcraft |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH1 Core Rulebook | 114 | official | — | Agility 40, Acrobatics | — |
+| RT Core Rulebook | 95 | official | — | Agility 40, Acrobatics | — |
+| DW Core Rulebook | 114 | official | — | Agility 40, Acrobatics | — |
+| BC Core Rulebook | 120 | official | 3 | Agility 40, Acrobatics | — |
+| OW Core Rulebook | 141 | official | 3 | Agility 40, Acrobatics | Weapon Skill, Fieldcraft |
+| DH2 Core Rulebook | 124 | official | 3 | Acrobatics, Agility 40 | Weapon Skill, Fieldcraft |
 
 ## Rules text
 
@@ -46,7 +46,7 @@ The character’s natural agility and graceful martial forms turn him into a der
 
 _Source: DW Core Rulebook, p. 114_
 
-Same text in: BC Core Rulebook p. 120.
+Same text in: BC Core Rulebook, p. 120.
 
 ### Only War
 

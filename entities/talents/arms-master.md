@@ -16,11 +16,11 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 114 | — | Ballistic Skill 30, Basic Weapon Training in at least two groups of weapons | — |
-| BC Core Rulebook | 120 | 3 | Weapon Skill 40, Ballistic Skill 40, Weapon Training (any two) | — |
-| OW Core Rulebook | 141 | 3 | Weapon Skill 40, Ballistic Skill 40, Weapon Training (any two) | Weapon Skill, Ballistic Skill |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH1 Core Rulebook | 114 | official | — | Ballistic Skill 30, Basic Weapon Training in at least two groups of weapons | — |
+| BC Core Rulebook | 120 | official | 3 | Weapon Skill 40, Ballistic Skill 40, Weapon Training (any two) | — |
+| OW Core Rulebook | 141 | official | 3 | Weapon Skill 40, Ballistic Skill 40, Weapon Training (any two) | Weapon Skill, Ballistic Skill |
 
 ## Rules text
 
@@ -34,4 +34,4 @@ The Heretic is a true master of weapons and there is practically nothing he cann
 
 _Source: BC Core Rulebook, p. 120_
 
-Same text in: OW Core Rulebook p. 141.
+Same text in: OW Core Rulebook, p. 141.

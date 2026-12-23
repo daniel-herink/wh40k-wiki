@@ -16,11 +16,11 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| DH1 Core Rulebook | 116 | Tech-Priest (Electoo inductor/Potentia coil) |
-| RT Core Rulebook | 98 | Mechanicus Implants |
-| DW Core Rulebook | 117 | Techmarine or Mechanicus Implants |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| DH1 Core Rulebook | 116 | official | Tech-Priest (Electoo inductor/Potentia coil) |
+| RT Core Rulebook | 98 | official | Mechanicus Implants |
+| DW Core Rulebook | 117 | official | Techmarine or Mechanicus Implants |
 
 ## Rules text
 
@@ -34,4 +34,4 @@ The Explorer can channel the sacred flow of energy from his Potentia Coil or oth
 
 _Source: RT Core Rulebook, p. 98_
 
-Same text in: DW Core Rulebook p. 117.
+Same text in: DW Core Rulebook, p. 117.

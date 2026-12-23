@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT hostileacquisitions | 48 | Charm +10, Command +10, Master Orator |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT hostileacquisitions | 48 | official | Charm +10, Command +10, Master Orator |
 
 ## Rules text
 

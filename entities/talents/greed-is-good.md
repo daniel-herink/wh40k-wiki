@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT intothestorm | 52 | Mercenary Trait |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT intothestorm | 52 | official | Mercenary Trait |
 
 ## Rules text
 

@@ -15,10 +15,10 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT The Navis Primer | 57 | Ork, ‘Ard, Toughness 50 |
-| RT intothestorm | 66 | Ork, ‘Ard, Toughness 50 |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT The Navis Primer | 57 | official | Ork, ‘Ard, Toughness 50 |
+| RT intothestorm | 66 | official | Ork, ‘Ard, Toughness 50 |
 
 ## Rules text
 
@@ -26,4 +26,4 @@ The Ork is simply unconcerned with trivial matters like extreme temperatures, ha
 
 _Source: RT The Navis Primer, p. 57_
 
-Same text in: RT intothestorm p. 66.
+Same text in: RT intothestorm, p. 66.

@@ -19,14 +19,14 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 123 | — | Ballistic Skill 35 or Weapon Skill 35, Agility 35 | — |
-| RT Core Rulebook | 108 | — | Ballistic Skill 35 or Weapon Skill 35, Agility 35 | — |
-| DW Core Rulebook | 129 | — | Ballistic Skill 35 or Weapon Skill 35, Agility 35 | — |
-| BC Core Rulebook | 133 | 2 | — | — |
-| OW Core Rulebook | 153 | 2 | — | Weapon Skill or Ballistic Skill, Finesse |
-| DH2 Core Rulebook | 133 | 2 | None | Weapon Skill or Ballistic Skill, Finesse |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH1 Core Rulebook | 123 | official | — | Ballistic Skill 35 or Weapon Skill 35, Agility 35 | — |
+| RT Core Rulebook | 108 | official | — | Ballistic Skill 35 or Weapon Skill 35, Agility 35 | — |
+| DW Core Rulebook | 129 | official | — | Ballistic Skill 35 or Weapon Skill 35, Agility 35 | — |
+| BC Core Rulebook | 133 | official | 2 | — | — |
+| OW Core Rulebook | 153 | official | 2 | — | Weapon Skill or Ballistic Skill, Finesse |
+| DH2 Core Rulebook | 133 | official | 2 | None | Weapon Skill or Ballistic Skill, Finesse |
 
 ## Specialisations
 
@@ -49,7 +49,7 @@ Years of training allow the Explorer to use a weapon in each hand when needed. W
 
 _Source: RT Core Rulebook, p. 108_
 
-Same text in: DW Core Rulebook p. 129.
+Same text in: DW Core Rulebook, p. 129.
 
 ### Black Crusade
 
@@ -63,4 +63,4 @@ Intensive training allows the character to use a weapon in each hand when needed
 
 _Source: OW Core Rulebook, p. 153_
 
-Same text in: DH2 Core Rulebook p. 133.
+Same text in: DH2 Core Rulebook, p. 133.

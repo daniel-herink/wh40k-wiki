@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| OW Shield of Humanity | 108 | 3 | Hatred (any one), Ministorum Priest or 20+ Insanity Points | Willpower, Offence |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| OW Shield of Humanity | 108 | official | 3 | Hatred (any one), Ministorum Priest or 20+ Insanity Points | Willpower, Offence |
 
 ## Rules text
 

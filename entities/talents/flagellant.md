@@ -16,11 +16,11 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 117 | — | — | — |
-| RT intothestorm | 28 | — | — | — |
-| DH2 Dark Heresy Second Edtiion - Enemies Within | 58 | 1 | Willpower 30 | Offence, Toughness |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH1 Core Rulebook | 117 | official | — | — | — |
+| RT intothestorm | 28 | official | — | — | — |
+| DH2 Dark Heresy Second Edtiion - Enemies Within | 58 | official | 1 | Willpower 30 | Offence, Toughness |
 
 ## Rules text
 
@@ -28,7 +28,7 @@ You have dedicated your pain to the service of the Emperor. Each day, you must s
 
 _Source: DH1 Core Rulebook, p. 117_
 
-Same text in: RT intothestorm p. 28.
+Same text in: RT intothestorm, p. 28.
 
 ### Dark Heresy (2nd ed.)
 

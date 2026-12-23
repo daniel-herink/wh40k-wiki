@@ -13,14 +13,16 @@ sources:
 
 # Shockwave Enhancement
 
+> **Fan-made:** this talent is not from an official rulebook. It appears only in DH1 Humanity's Shield (5-6-17).
+
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| DH1 Humanity's Shield (5-6-17) | 69 | Demolition +20, Precise Detonation |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| DH1 Humanity's Shield (5-6-17) | 69 | fan | Demolition +20, Precise Detonation |
 
 ## Rules text
 
 The Breacher treats all Blast Radii as 2 greater than listed.
 
-_Source: DH1 Humanity's Shield (5-6-17), p. 69_
+_Source: DH1 Humanity's Shield (5-6-17), p. 69 (fan)_

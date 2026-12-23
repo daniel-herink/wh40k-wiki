@@ -15,10 +15,10 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| OW Hammer of The Emperor | 101 | 3 | Perception 40, Vigilant | Offence, Perception |
-| RT Fear and Loathing 1.5.2 | 8 | — | — | — |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| OW Hammer of The Emperor | 101 | official | 3 | Perception 40, Vigilant | Offence, Perception |
+| RT Fear and Loathing 1.5.2 | 8 | fan | — | — | — |
 
 ## Rules text
 
@@ -28,8 +28,8 @@ The character may make Dodge Reactions while maintaining an Aim Action or Overwa
 
 _Source: OW Hammer of The Emperor, p. 101_
 
-### Rogue Trader
+### Rogue Trader (fan)
 
 The character may make Dodge Reactions while maintaining an Aim Action or Overwatch Action without losing the benefits of the Action.
 
-_Source: RT Fear and Loathing 1.5.2, p. 8_
+_Source: RT Fear and Loathing 1.5.2, p. 8 (fan)_

@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH2 Dark Heresy Second Edtiion - Enemies Within | 59 | 2 | Psy rating, Strong Minded, Willpower 40 | Psyker, Defence |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH2 Dark Heresy Second Edtiion - Enemies Within | 59 | official | 2 | Psy rating, Strong Minded, Willpower 40 | Psyker, Defence |
 
 ## Rules text
 

@@ -13,14 +13,16 @@ sources:
 
 # Fieldcraft
 
+> **Fan-made:** this talent is not from an official rulebook. It appears only in RT Fear and Loathing 1.5.2.
+
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT Fear and Loathing 1.5.2 | 8 | — |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT Fear and Loathing 1.5.2 | 8 | fan | — |
 
 ## Rules text
 
 Gain +10 to all Concealment, Shadowing, and Silent Move tests. Treat all forests, jungles, and similar environments as open terrain.
 
-_Source: RT Fear and Loathing 1.5.2, p. 8_
+_Source: RT Fear and Loathing 1.5.2, p. 8 (fan)_

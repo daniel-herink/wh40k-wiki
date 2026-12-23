@@ -16,11 +16,11 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| DH1 Core Rulebook | 123 | — |
-| RT Core Rulebook | 108 | — |
-| DW Core Rulebook | 129 | — |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| DH1 Core Rulebook | 123 | official | — |
+| RT Core Rulebook | 108 | official | — |
+| DW Core Rulebook | 129 | official | — |
 
 ## Specialisations
 
@@ -40,4 +40,4 @@ The Explorer’s mastery of the balance, spin, and weight of thrown weapons make
 
 _Source: RT Core Rulebook, p. 108_
 
-Same text in: DW Core Rulebook p. 129.
+Same text in: DW Core Rulebook, p. 129.

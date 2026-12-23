@@ -18,13 +18,13 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 117 | — | Weapon Skill 35 | — |
-| RT Core Rulebook | 100 | — | Weapon Skill 35 | — |
-| DW Core Rulebook | 120 | — | Weapon Skill 35 | — |
-| BC Core Rulebook | 126 | 2 | Weapon Skill 35 | — |
-| OW Core Rulebook | 145 | 2 | Weapon Skill 35 | Weapon Skill, Offence |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH1 Core Rulebook | 117 | official | — | Weapon Skill 35 | — |
+| RT Core Rulebook | 100 | official | — | Weapon Skill 35 | — |
+| DW Core Rulebook | 120 | official | — | Weapon Skill 35 | — |
+| BC Core Rulebook | 126 | official | 2 | Weapon Skill 35 | — |
+| OW Core Rulebook | 145 | official | 2 | Weapon Skill 35 | Weapon Skill, Offence |
 
 ## Rules text
 
@@ -38,7 +38,7 @@ The Explorer’s speed and martial prowess allow him to land several blows where
 
 _Source: RT Core Rulebook, p. 100_
 
-Same text in: DW Core Rulebook p. 120.
+Same text in: DW Core Rulebook, p. 120.
 
 ### Black Crusade
 
@@ -46,4 +46,4 @@ The character’s speed and martial prowess allow him to land several blows wher
 
 _Source: BC Core Rulebook, p. 126_
 
-Same text in: OW Core Rulebook p. 145.
+Same text in: OW Core Rulebook, p. 145.

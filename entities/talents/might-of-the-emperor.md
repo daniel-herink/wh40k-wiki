@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| DH1 Blood of Martyrs | 111 | Pure Faith, Hand of the Emperor, The Passion |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| DH1 Blood of Martyrs | 111 | official | Pure Faith, Hand of the Emperor, The Passion |
 
 ## Rules text
 

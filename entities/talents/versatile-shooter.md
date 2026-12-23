@@ -15,10 +15,10 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| OW Hammer of The Emperor | 106 | 3 | Sharpshooter, Target Selection | Ballistic Skill, Finesse |
-| RT Fear and Loathing 1.5.2 | 8 | — | — | — |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| OW Hammer of The Emperor | 106 | official | 3 | Sharpshooter, Target Selection | Ballistic Skill, Finesse |
+| RT Fear and Loathing 1.5.2 | 8 | fan | — | — | — |
 
 ## Rules text
 
@@ -28,8 +28,8 @@ When firing a single shot from a single Pistol, Heavy, or Vehicle weapon with th
 
 _Source: OW Hammer of The Emperor, p. 106_
 
-### Rogue Trader
+### Rogue Trader (fan)
 
 When firing a single shot from a single Pistol, Heavy, or Vehicle weapon with the Accurate Quality and while benefitting from an Aim Action, this character treats that weapon as if it was a Basic weapon for the purposes inflicting additional Damage for additional Degrees of Success on his Ballistic Skill Test.
 
-_Source: RT Fear and Loathing 1.5.2, p. 8_
+_Source: RT Fear and Loathing 1.5.2, p. 8 (fan)_

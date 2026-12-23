@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT The Navis Primer | 55 | Ork, Da Power of Waaagh!, Da Nekst Best Fing |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT The Navis Primer | 55 | official | Ork, Da Power of Waaagh!, Da Nekst Best Fing |
 
 ## Rules text
 

@@ -13,14 +13,16 @@ sources:
 
 # Torments of the Fiery Pit
 
+> **Fan-made:** this talent is not from an official rulebook. It appears only in RT The Fringe is Yours.
+
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT The Fringe is Yours | 9 | — |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT The Fringe is Yours | 9 | fan | — |
 
 ## Rules text
 
 At the start of their round, the Harlequin may spend a Fate Point. If they do so, they may add their Weapon Skill bonus to damage inflicted, and may perform an additional attack in melee combat, stacking with talents that grant additional attacks, until the start of their next turn.
 
-_Source: RT The Fringe is Yours, p. 9_
+_Source: RT The Fringe is Yours, p. 9 (fan)_

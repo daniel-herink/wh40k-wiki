@@ -19,14 +19,14 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH1 Ascension | 122 | — | Intelligence 40 | — |
-| RT Core Rulebook | 101 | — | Intelligence 40 | — |
-| DW Core Rulebook | 121 | — | Intelligence 40 | — |
-| BC Core Rulebook | 127 | 3 | Intelligence 40, Lore (any one) | — |
-| OW Core Rulebook | 147 | 3 | Intelligence 40, Lore (any one) | Intelligence, Knowledge |
-| DH2 Core Rulebook | 129 | 3 | Intelligence 40, Lore (any one) | Intelligence, Knowledge |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH1 Ascension | 122 | official | — | Intelligence 40 | — |
+| RT Core Rulebook | 101 | official | — | Intelligence 40 | — |
+| DW Core Rulebook | 121 | official | — | Intelligence 40 | — |
+| BC Core Rulebook | 127 | official | 3 | Intelligence 40, Lore (any one) | — |
+| OW Core Rulebook | 147 | official | 3 | Intelligence 40, Lore (any one) | Intelligence, Knowledge |
+| DH2 Core Rulebook | 129 | official | 3 | Intelligence 40, Lore (any one) | Intelligence, Knowledge |
 
 ## Rules text
 
@@ -34,7 +34,7 @@ The Throne Agent has been infused with a great wealth of lore and knowledge, eit
 
 _Source: DH1 Ascension, p. 122_
 
-Same text in: RT Core Rulebook p. 101; DW Core Rulebook p. 121.
+Same text in: RT Core Rulebook, p. 101; DW Core Rulebook, p. 121.
 
 ### Black Crusade
 

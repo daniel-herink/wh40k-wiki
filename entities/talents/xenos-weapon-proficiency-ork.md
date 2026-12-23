@@ -15,10 +15,10 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT The Navis Primer | 57 | Ork |
-| RT intothestorm | 66 | Ork |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT The Navis Primer | 57 | official | Ork |
+| RT intothestorm | 66 | official | Ork |
 
 ## Rules text
 

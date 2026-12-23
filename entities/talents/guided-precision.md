@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT taucharacterguide | 21 | Ballistic Skill 40, Deadeye Shot |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT taucharacterguide | 21 | official | Ballistic Skill 40, Deadeye Shot |
 
 ## Rules text
 

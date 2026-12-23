@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| OW Enemies of the Imperium | 138 | 3 | Weapon Skill 40, Fellowship 35, Combat Master | Social, Weapon Skill |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| OW Enemies of the Imperium | 138 | official | 3 | Weapon Skill 40, Fellowship 35, Combat Master | Social, Weapon Skill |
 
 ## Rules text
 

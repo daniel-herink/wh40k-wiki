@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| RT Core Rulebook | 103 | Intelligence 35, Fellowship 35 |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| RT Core Rulebook | 103 | official | Intelligence 35, Fellowship 35 |
 
 ## Rules text
 

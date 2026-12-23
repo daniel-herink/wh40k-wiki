@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH2 Enemies Beyond | 62 | 2 | Common Lore (Imperial Creed) +10 or Forbidden Lore (Daemonology) | Offence, Willpower |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH2 Enemies Beyond | 62 | official | 2 | Common Lore (Imperial Creed) +10 or Forbidden Lore (Daemonology) | Offence, Willpower |
 
 ## Rules text
 

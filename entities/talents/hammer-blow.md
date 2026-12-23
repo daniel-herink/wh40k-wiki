@@ -17,12 +17,12 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DW Core Rulebook | 120 | — | Adeptus Astartes | — |
-| BC Core Rulebook | 126 | 3 | Crushing Blow | — |
-| OW Core Rulebook | 146 | 3 | Crushing Blow | Strength, Offence |
-| DH2 Core Rulebook | 129 | 3 | Crushing Blow | Strength, Offence |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DW Core Rulebook | 120 | official | — | Adeptus Astartes | — |
+| BC Core Rulebook | 126 | official | 3 | Crushing Blow | — |
+| OW Core Rulebook | 146 | official | 3 | Crushing Blow | Strength, Offence |
+| DH2 Core Rulebook | 129 | official | 3 | Crushing Blow | Strength, Offence |
 
 ## Rules text
 
@@ -30,7 +30,7 @@ The Battle-Brother strikes a single blow with such focus and force that it break
 
 _Source: DW Core Rulebook, p. 120_
 
-Same text in: BC Core Rulebook p. 126.
+Same text in: BC Core Rulebook, p. 126.
 
 ### Only War
 

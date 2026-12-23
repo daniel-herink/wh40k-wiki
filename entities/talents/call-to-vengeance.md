@@ -14,9 +14,9 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Prerequisites |
-|---|---|---|
-| DW Core Rulebook | 115 | Adeptus Astartes, Fellowship 40 |
+| Source | Page | Authority | Prerequisites |
+|---|---|---|---|
+| DW Core Rulebook | 115 | official | Adeptus Astartes, Fellowship 40 |
 
 ## Rules text
 

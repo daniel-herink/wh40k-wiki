@@ -19,14 +19,14 @@ sources:
 
 ## Requirements by game line
 
-| Source | Page | Tier | Prerequisites | Aptitudes |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 114 | — | Weapon Skill 30, Melee Weapon Training | — |
-| RT Core Rulebook | 95 | — | Weapon Skill 30, Melee Weapon Training | — |
-| DW Core Rulebook | 115 | — | Weapon Skill 30, Melee Weapon Training | — |
-| BC Core Rulebook | 120 | 3 | Weapon Skill 30, Weapon Training (any melee) | — |
-| OW Core Rulebook | 142 | 3 | Weapon Skill 30, Weapon Training (any melee) | Weapon Skill, Finesse |
-| DH2 Core Rulebook | 124 | 3 | Weapon Skill 30, Weapon Training (any melee) | Weapon Skill, Finesse |
+| Source | Page | Authority | Tier | Prerequisites | Aptitudes |
+|---|---|---|---|---|---|
+| DH1 Core Rulebook | 114 | official | — | Weapon Skill 30, Melee Weapon Training | — |
+| RT Core Rulebook | 95 | official | — | Weapon Skill 30, Melee Weapon Training | — |
+| DW Core Rulebook | 115 | official | — | Weapon Skill 30, Melee Weapon Training | — |
+| BC Core Rulebook | 120 | official | 3 | Weapon Skill 30, Weapon Training (any melee) | — |
+| OW Core Rulebook | 142 | official | 3 | Weapon Skill 30, Weapon Training (any melee) | Weapon Skill, Finesse |
+| DH2 Core Rulebook | 124 | official | 3 | Weapon Skill 30, Weapon Training (any melee) | Weapon Skill, Finesse |
 
 ## Rules text
 
@@ -46,7 +46,7 @@ The character’s mastery of bladed weapons and martial disciplines has no peer.
 
 _Source: DW Core Rulebook, p. 115_
 
-Same text in: OW Core Rulebook p. 142.
+Same text in: OW Core Rulebook, p. 142.
 
 ### Black Crusade
 
