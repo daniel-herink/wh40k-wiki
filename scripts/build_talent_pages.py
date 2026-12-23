@@ -26,6 +26,9 @@ FIELDS = [("tier", "Tier"), ("prerequisites", "Prerequisites"), ("aptitudes", "A
           ("career", "Career"), ("replaces", "Replaces")]
 
 
+FAN = json.loads((Path(__file__).resolve().parent.parent / "data/talent_fan_reprints.json").read_text())
+
+
 def key(name: str) -> str:
     return re.sub(r"[^a-z0-9]", "", name.lower())
 
@@ -91,6 +94,9 @@ def render(name, apps, slug, meta, today) -> str:
         text = " ".join(a["text"])
         if not text:
             continue
+        if shown and a["slug"] in FAN.get(name, {}):
+            shown[0][2].append(a)
+            continue
         same = next((x for x in shown if x[1]["printed"] == a["printed"] and word_sim(x[0], text) >= REPRINT), None)
         if same:
             same[2].append(a)
@@ -111,7 +117,12 @@ def render(name, apps, slug, meta, today) -> str:
             out += [t, ""]
         out += [f"_Source: {source_label(a, meta)}, p. {a['page']}_", ""]
         if same:
-            out += ["Same text in: " + "; ".join(f"{source_label(b, meta)} p. {b['page']}" for b in same) + ".", ""]
+            fan_copy = [b for b in same if b["slug"] in FAN.get(name, {})]
+            exact = [b for b in same if b not in fan_copy]
+            if exact:
+                out += ["Same text in: " + "; ".join(f"{source_label(b, meta)} p. {b['page']}" for b in exact) + ".", ""]
+            for b in fan_copy:
+                out += [f"Reprinted in shorter form in {source_label(b, meta)} p. {b['page']} (fan-made). {FAN[name][b['slug']]}".rstrip(), ""]
     return "\n".join(out).rstrip() + "\n"
 
 

@@ -8,6 +8,7 @@ lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [talent, talent-group, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
   - "dh1/dh1-core-rulebook p118"
+  - "dh1/dh1-the-radical-s-handbook p148"
   - "rt/rt-corerulebook p100"
   - "rt/rt-hostileacquisitions p48"
   - "dw/dw-corerulebook p120"
@@ -24,6 +25,7 @@ aliases: ["Hatred (Imperial Organisations)"]
 | Source | Page | Tier | Prerequisites | Aptitudes |
 |---|---|---|---|---|
 | DH1 Core Rulebook | 118 | — | — | — |
+| DH1 The Radical's Handbook | 148 | — | — | — |
 | RT Core Rulebook | 100 | — | — | — |
 | RT hostileacquisitions (as Hatred (Imperial Organisations)) | 48 | — | — | — |
 | DW Core Rulebook | 120 | — | — | — |
@@ -45,6 +47,12 @@ aliases: ["Hatred (Imperial Organisations)"]
 You have reason to hate one particular race or organisation, and your malice hones your melee attacks. Choose one race or group from those listed above. When fighting opponents that qualify as members of that group, you gain a +10 bonus to all Weapon Skill Tests made to attack them.
 
 _Source: DH1 Core Rulebook, p. 118_
+
+### Dark Heresy (1st ed.) – The Radical's Handbook
+
+This is another talent where the reversal of the standard groups can lead to interesting situations and excellent roleplaying opportunities. If a faction of the Inquisition or Imperial organisation wrongs the Acolyte during the course of a scenario, make the appropriate Hatred talent available to them after the session. They needn’t accept the offer if they’re willing to forgive, but should they desire revenge…
+
+_Source: DH1 The Radical's Handbook, p. 148_
 
 ### Rogue Trader – Core Rulebook
 

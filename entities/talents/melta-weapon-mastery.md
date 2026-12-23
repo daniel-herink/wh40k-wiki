@@ -28,8 +28,4 @@ Whenever this character makes an attack with a melta weapon (such as an inferno 
 
 _Source: OW Hammer of The Emperor, p. 101_
 
-### Rogue Trader
-
-Whenever this character makes an attack with a Melta weapon, he deals +2 additional Penetration for every two Degrees of Success he scores on the Ballistic Skill Test. This bonus applies after the doubling of Penetration for the Melta Quality whenever that Quality takes effect.
-
-_Source: RT Fear and Loathing 1.5.2, p. 63_
+Reprinted in shorter form in RT Fear and Loathing 1.5.2 p. 63 (fan-made). The fan book leaves out “beyond the first”, so Degrees of Success count from the first one.

@@ -4,10 +4,11 @@ slug: swift-suture
 type: talent
 created: 2026-12-22
 updated: 2026-12-22
-lines: [ow]
-tags: [talent, line-ow]
+lines: [rt, ow]
+tags: [talent, line-rt, line-ow]
 sources:
   - "ow/ow-hammer-of-the-emperor p105"
+  - "rt/rt-the-fringe-is-yours p72"
 ---
 
 # Swift Suture
@@ -17,6 +18,7 @@ sources:
 | Source | Page | Tier | Prerequisites | Aptitudes |
 |---|---|---|---|---|
 | OW Hammer of The Emperor | 105 | 1 | Medicae | Finesse, Intelligence |
+| RT The Fringe is Yours | 72 | — | — | — |
 
 ## Rules text
 
@@ -25,3 +27,9 @@ This character knows the deleterious effects of letting blood seep from an injur
 Whenever this character succeeds on a Test to use the First Aid Special Use of the Medicae Skill, he also ends the Blood Loss Condition if the patient is suffering it.
 
 _Source: OW Hammer of The Emperor, p. 105_
+
+### Rogue Trader
+
+Whenever the Painboy succeeds on a Test to use the First Aid Special Use of the Medicae Skill, he also ends the Blood Loss Condition if the patient is suffering it.
+
+_Source: RT The Fringe is Yours, p. 72_

@@ -2,6 +2,198 @@
  "slug": "rt-fear-and-loathing-1-5-2",
  "talents": [
   {
+   "name": "Ambush",
+   "page": 8,
+   "text": [
+    "This character’s attacks against Unaware Targets inflict 1 additional Damage for every 2 Degrees of Success on the Weapon Skill or Ballistic Skill Test beyond the first."
+   ]
+  },
+  {
+   "name": "Bonding Knife Ritual",
+   "page": 8,
+   "text": [
+    "Talents that affect minions and underlings may also affect other player characters (such as Iron Discipline and Into the Jaws of Hell)."
+   ]
+  },
+  {
+   "name": "Fieldcraft",
+   "page": 8,
+   "text": [
+    "Gain +10 to all Concealment, Shadowing, and Silent Move tests. Treat all forests, jungles, and similar environments as open terrain."
+   ]
+  },
+  {
+   "name": "Lock On",
+   "page": 8,
+   "text": [
+    "The character may make Dodge Reactions while maintaining an Aim Action or Overwatch Action without losing the benefits of the Action."
+   ]
+  },
+  {
+   "name": "Stealth Sniper",
+   "page": 8,
+   "text": [
+    "Whenever this character makes a Standard Ranged Attack Action or Ranged Called Shot Action against an enemy while he is in Cover or otherwise Concealed, he may make a Challenging (+0) Opposed Stealth Test, opposed by the Awareness Skill of any foes who might hear or see the shot. If he succeeds, he remains hidden from his enemies. The GM should adjust the Difficulty of the character’s Stealth Test or the enemy’s Awareness Test depending on the noise made by the weapon the character uses and any other environmental factors."
+   ]
+  },
+  {
+   "name": "Versatile Shooter",
+   "page": 8,
+   "text": [
+    "When firing a single shot from a single Pistol, Heavy, or Vehicle weapon with the Accurate Quality and while benefitting from an Aim Action, this character treats that weapon as if it was a Basic weapon for the purposes inflicting additional Damage for additional Degrees of Success on his Ballistic Skill Test."
+   ]
+  },
+  {
+   "name": "Vigilant",
+   "page": 8,
+   "text": [
+    "When using the Overwatch Action, this character may use his Perception Characteristic instead of his Agility Characteristic when determining whether he or his triggering target takes an Action first, as well as for any Opposed Agility Tests that Overwatch calls for him to make."
+   ]
+  },
+  {
+   "name": "Ambush of Blades",
+   "page": 26,
+   "text": [
+    "The Explorer has focused his efforts in the swirling art of melee. Melee Weapons used by the character have the Tearing Quality. If the weapon already has the Tearing Quality, then it gains Razor Sharp instead (Applied before any modifiers to Pen)"
+   ]
+  },
+  {
+   "name": "Bladestorm",
+   "page": 26,
+   "text": [
+    "Shuriken weaponry gains additional strength in the hands of one trained in their use. When wielding a Shuriken weapon (Shuriken Pistol, Shuriken Catapult and Dire Avenger variant, Shuriken Cannon), any confirmed Righteous Fury damage rolls are resolved at Pen 12 instead of the weapon’s normal Penetration value."
+   ]
+  },
+  {
+   "name": "Battle Focus",
+   "page": 26,
+   "text": [
+    "The Eldar are widely known as fast and agile. The character may fire a Pistol or Basic weapon, with all normal bonuses, after performing the Run Action. This may not be performed for Heavy weapons unless the weapon is Auto-Stabilized. This talent has no effect when riding a vehicle."
+   ]
+  },
+  {
+   "name": "Corsair Jetpack Expertise",
+   "page": 26,
+   "text": [
+    "The Corsair has begun to understand the intricacies of the Corsair Jetpack, and its uses in a sustained firefight. The Corsair gains the Auto-Stabilized Trait as long as he is wearing his Jetpack, and Acrobatics tests to escape melee combat are made as a Free Action instead of a Half."
+   ]
+  },
+  {
+   "name": "Corsair Jetpack Mastery",
+   "page": 26,
+   "text": [
+    "The Corsair has mastered the art of the Corsair Jetpack, granting him unprecedented control as he surges through the air. The Corsair gains an additional Move action while wearing a Corsair Jetpack. Essentially, the Corsair may move into combat, perform an attack, and move out of combat into cover."
+   ]
+  },
+  {
+   "name": "Corsair Weapon Training",
+   "page": 27,
+   "text": [
+    "The Corsair is trained in the common tools of death used in the void and on missions. This comprises Exotic Weapon Training (Shuriken), Exotic Weapon Training (Lasblaster), and Exotic Weapon Training (Void Sabre)."
+   ]
+  },
+  {
+   "name": "Felarch",
+   "page": 27,
+   "text": [
+    "Now a veteran of many campaigns and battles, the Felarch can augment his allies’s experience with the many years of his own. Whenever the GM hands out Experience to the Explorers, each gains an additional 50 XP."
+   ]
+  },
+  {
+   "name": "Gyrinx Bond",
+   "page": 27,
+   "text": [
+    "Where it came from, nobody knows. It just kind of appeared one day. While annoying when they sit on cogitator interface terminals and claw at the upholstery, the Corsair loves his new feline pet, the desire to hug and cuddle the shit out of it overwhelming. The Corsair gains a Gyrinx pet. If it dies, well whaddya know, it secretly had a kitten!"
+   ]
+  },
+  {
+   "name": "Sidearm",
+   "page": 27,
+   "text": [
+    "When armed with a pistol in one hand and melee weapon in the other (both of which the character could normally use single-handed), the character reduces the penalty for Two-Weapon Fighting by 10 (so –20 would drop to –10). If taken with the Ambidextrous Talent, this drops the penalty to 0."
+   ]
+  },
+  {
+   "name": "Ever-Living",
+   "page": 35,
+   "text": [
+    "The Resurrection Protocols that normally preserve a Necron’s form have been further enhanced. The first time a Necron would fail a Resurrection Protocols test by 3 or more degrees in an encounter, the result may be rerolled. The second result stands."
+   ]
+  },
+  {
+   "name": "Synaptic Flaying",
+   "page": 35,
+   "text": [
+    "The Deathmark’s attacks reduce his foe’s mind to a gibbering mess before the body. The Deathmark’s attacks to the head automatically confirm Righteous Fury."
+   ]
+  },
+  {
+   "name": "The Fear",
+   "page": 35,
+   "text": [
+    "The Deathmark can make fear itself its weapon. The Deathmark may produce a single silver sphere, a Nightmare Globe. Tossing it into a crowd of enemies forces a Fear (3) test as their minds are wracked with visions of death and insanity. This is a Half Action.",
+    "The Globe persists until retrieved. If destroyed, a new one is generated the following session."
+   ]
+  },
+  {
+   "name": "Dimensional Oubliette",
+   "page": 36,
+   "text": [
+    "The Deathmark can hide as long as he needs in Hyperspace. As a half action, the Deathmark may open a portal to a pocket dimension in 10m. The portal may be closed as a Free Action. The interior of the portal is considered vacuum and inflicts -30 to all sensory tests, but is quite comfy for the Deathmark. While in Hyperspace, the Deathmark may not affect, or be affected by, the material world. He may, however, make a portal back as a Half Action, though the Portal back must be within 10m of the location he first entered Hyperspace."
+   ]
+  },
+  {
+   "name": "Hunter from Hyperspace",
+   "page": 36,
+   "text": [
+    "There’s never only ONE. Once per session, the Deathmark may open a portal to Hyperspace as a Full Action. At the start of the following round, a Deathmark identical statwise to the player, armed with a Synaptic Disintegrator, appears. This Deathmark may only perform a Half Action per turn (independent from the player’s actions), and can be differentiated from the player with a Hard (-20) Scrutiny test. This “clone” may benefit from the Deathmark’s Marked for Death ability, and hangs around for a number of rounds equal to the Deathmark’s Willpower, before phasing out."
+   ]
+  },
+  {
+   "name": "Entropic Scarabs",
+   "page": 36,
+   "text": [
+    "The Triarch Praetorian’s weapons swarm with tiny scarabs, which consume enemy armor. The armor of enemies hit by the Praetorian’s attacks loses 1d10 AP, and the environmental sealing trait if it had it."
+   ]
+  },
+  {
+   "name": "Voice of the Triarch",
+   "page": 36,
+   "text": [
+    "The Triarch passes judgement on his enemies, forcing them to stand and fight. As a Half Action, the Praetorian unleashes an energy pulse, slowing down all opponent’s motor systems and preventing all enemies from taking Move Actions in a 5m radius. This stolen energy is then redirected to a temporary defensive field, providing a Force Field with PR of 10x the number of foes slowed this way. The Force",
+    "Field dissipates the following turn, and opponents are once more free to move as well."
+   ]
+  },
+  {
+   "name": "Power Spike",
+   "page": 36,
+   "text": [
+    "The Triarch Praetorian can boost his Court in technological as well as ideological ways. As a Half Action, the Triarch Praetorian summons forth a Pylon, which boosts the energy flow of all weapons in a 10m radius. Ranged weapons within the radius gain an additional shot in their Semi-Auto and Full Auto modes, while melee weapons gain a free attack at normal WS. This pylon has BS 40, Wounds 15, Armour 4, the Machine and Unnatural Senses (100m) Traits, and may defend itself with a Lightning Arc (100m; S/–/–; 2d10 E; Pen 10; Shocking). Note the Pylon does not benefit from an extra shot."
+   ]
+  },
+  {
+   "name": "Wrath of the Triarch",
+   "page": 36,
+   "text": [
+    "The ancient codes the Triarch Praetorian enforces demand honor in all things, and there are few things more honorable than single combat. Once per session, as a Full Action special attack, the Triarch Praetorian may charge at a foe, dealing an extra 1d10 damage for every 10m he traverses. This attack may not be shielded, but can be dodged at a penalty equal to the distance the Praetorian charged (rounded down to the nearest tens place). If the attack is successful, a miniscule Tesseract Labyrinth triggers, sealing both the Praetorian and his foe within a pocket dimension 3m in radius. The newly generated “arena” is automatically shut down when either the Praetorian or his challenger wins. The arena lasts for a number of rounds equal to the Praetorian’s WP bonus, but may be released at any time of the Praetorian’s choosing."
+   ]
+  },
+  {
+   "name": "Hemorrhage",
+   "page": 36,
+   "text": [
+    "In defense of his charges, the Vargard learns where best to strike at the marauding enfleshed. After resolving the Vargard’s melee attacks, the target must take a Difficult (-10) Toughness test or begin to suffer from the Blood Loss injury effect."
+   ]
+  },
+  {
+   "name": "Phase Blade",
+   "page": 36,
+   "text": [
+    "The Vargard’s blade phases through armor to deal maximum damage to the flesh beneath. If the",
+    "Vargard’s WS test succeeds by 3 or more Degrees of Success, the attack may not be Parried, and ignores armor and protective fields. The attack may be dodged as normal."
+   ]
+  },
+  {
    "name": "FAST SHOT",
    "page": 62,
    "text": [

@@ -28,8 +28,4 @@ Whenever this character makes an attack with a las weapon (such as a lasgun, las
 
 _Source: OW Hammer of The Emperor, p. 101_
 
-### Rogue Trader
-
-Whenever this character makes an attack with a Las weapon, he deals +1 additional Damage for every two Degrees of Success he scores on the Ballistic Skill Test.
-
-_Source: RT Fear and Loathing 1.5.2, p. 67_
+Reprinted in shorter form in RT Fear and Loathing 1.5.2 p. 67 (fan-made). The fan book leaves out “beyond the first”, so Degrees of Success count from the first one.

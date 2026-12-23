@@ -1,0 +1,26 @@
+---
+title: "Leadership Unquestioned"
+slug: leadership-unquestioned
+type: talent
+created: 2026-12-22
+updated: 2026-12-22
+lines: [dh1]
+tags: [talent, line-dh1, fan-made]
+authority: fan
+sources:
+  - "dh1/dh1-humanity-s-shield-5-6-17 p70"
+---
+
+# Leadership Unquestioned
+
+## Requirements by game line
+
+| Source | Page | Prerequisites |
+|---|---|---|
+| DH1 Humanity's Shield (5-6-17) | 70 | Destined to Lead |
+
+## Rules text
+
+The choice selected with the Destined to Lead talent now extends to a range of 2*Fellowship Bonus in meters and is an Easy (+10) Test.
+
+_Source: DH1 Humanity's Shield (5-6-17), p. 70_

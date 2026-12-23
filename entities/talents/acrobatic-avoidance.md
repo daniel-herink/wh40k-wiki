@@ -1,0 +1,26 @@
+---
+title: "Acrobatic Avoidance"
+slug: acrobatic-avoidance
+type: talent
+created: 2026-12-22
+updated: 2026-12-22
+lines: [dh1]
+tags: [talent, line-dh1, fan-made]
+authority: fan
+sources:
+  - "dh1/dh1-humanity-s-shield-5-6-17 p69"
+---
+
+# Acrobatic Avoidance
+
+## Requirements by game line
+
+| Source | Page | Prerequisites |
+|---|---|---|
+| DH1 Humanity's Shield (5-6-17) | 69 | Acrobatics +10, Demolition +10, Dodge |
+
+## Rules text
+
+The Breacher knows how best to get out of the radius of explosions. When making a Dodge test to avoid an explosive, first make a Challenging (+0) Acrobatics Test. This increases the number of spaces the Breacher may dodge out of a blast.
+
+_Source: DH1 Humanity's Shield (5-6-17), p. 69_

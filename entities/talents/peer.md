@@ -9,6 +9,7 @@ tags: [talent, talent-group, line-dh1, line-rt, line-dw, line-bc, line-ow, line-
 sources:
   - "dh1/dh1-core-rulebook p121"
   - "dh1/dh1-ascension p113"
+  - "dh1/dh1-the-radical-s-handbook p147"
   - "rt/rt-corerulebook p104"
   - "rt/rt-hostileacquisitions p48"
   - "rt/rt-the-navis-primer p57"
@@ -29,6 +30,7 @@ aliases: ["Peer (Seceded Worlds) and Good Reputation (Seceded Worlds)"]
 |---|---|---|---|---|
 | DH1 Core Rulebook | 121 | — | Fellowship 30 | — |
 | DH1 Ascension | 113 | — | Fellowship 30 | — |
+| DH1 The Radical's Handbook | 147 | — | — | — |
 | RT Core Rulebook | 104 | — | Fellowship 30 | — |
 | RT hostileacquisitions (as Peer (Seceded Worlds) and Good Reputation (Seceded Worlds)) | 48 | — | — | — |
 | RT The Navis Primer | 57 | — | — | — |
@@ -62,6 +64,12 @@ _Source: DH1 Core Rulebook, p. 121_
 You know how to deal with a particular social group or organisation. You gain a +10 bonus to all Fellowship Tests when interacting with your chosen group. The GM and player may agree to award this Talent when appropriate to the campaign.
 
 _Source: DH1 Ascension, p. 113_
+
+### Dark Heresy (1st ed.) – The Radical's Handbook
+
+As with Good Reputation, the Talent Group for Peer should be expanded to include all the requisite organizations for your campaign. By creative use of the Peer and Rival talents, you and your players can set up dynamic conflicts between power groups within or without their number.
+
+_Source: DH1 The Radical's Handbook, p. 147_
 
 ### Rogue Trader – Core Rulebook
 

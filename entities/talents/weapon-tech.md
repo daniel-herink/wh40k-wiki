@@ -4,13 +4,14 @@ slug: weapon-tech
 type: talent
 created: 2026-12-22
 updated: 2026-12-22
-lines: [dw, bc, ow, dh2]
-tags: [talent, line-dw, line-bc, line-ow, line-dh2]
+lines: [rt, dw, bc, ow, dh2]
+tags: [talent, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
   - "dw/dw-corerulebook p130"
   - "bc/bc-core-rulebook p135"
   - "ow/ow-core-rulebook p154"
   - "dh2/dh2-core-rulebook p134"
+  - "rt/rt-the-fringe-is-yours p71"
 ---
 
 # Weapon-Tech
@@ -23,6 +24,7 @@ sources:
 | BC Core Rulebook | 135 | 1 | Tech Use +10, Intelligence 40 | — |
 | OW Core Rulebook | 154 | 1 | Tech Use +10, Intelligence 40 | Intelligence, Tech |
 | DH2 Core Rulebook | 134 | 1 | Intelligence 40, Tech Use +10 | Intelligence, Tech |
+| RT The Fringe is Yours | 71 | — | — | — |
 
 ## Rules text
 
@@ -43,3 +45,9 @@ Same text in: OW Core Rulebook p. 154.
 The Acolyte calls upon the blessings of the Omnissiah, channelling his faith into his weapon and performing armament rituals to more readily smite his foes. Once per combat encounter, as a Free Action, this character may enhance any Melta, Plasma, Power, or Exotic weapon he is personally wielding. This increases the weapon’s damage and penetration by an amount equal to the character’s Intelligence bonus until the end of the round.
 
 _Source: DH2 Core Rulebook, p. 134_
+
+### Rogue Trader
+
+For one Round per combat encounter, a weapon personally wielded by the Flash Git from the Melta, Plasma, Power, or Exotic category increases its Damage and Penetration by an amount equal to his Intelligence Bonus.
+
+_Source: RT The Fringe is Yours, p. 71_

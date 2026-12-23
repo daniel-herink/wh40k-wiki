@@ -1,0 +1,26 @@
+---
+title: "The Laughing God's Blessing"
+slug: the-laughing-gods-blessing
+type: talent
+created: 2026-12-22
+updated: 2026-12-22
+lines: [rt]
+tags: [talent, line-rt, fan-made]
+authority: fan
+sources:
+  - "rt/rt-the-fringe-is-yours p9"
+---
+
+# The Laughing God's Blessing
+
+## Requirements by game line
+
+| Source | Page | Prerequisites |
+|---|---|---|
+| RT The Fringe is Yours | 9 | — |
+
+## Rules text
+
+The Harlequin has reached the point where the influence of the Laughing God can be keenly felt, his voice guiding the Harlequin’s tongue, his hand holding the Harlequin’s soul. The Harlequin may spend a Fate Point to automatically succeed on any Fellowshipbased test, with degrees of success equal to the Harlequin’s Fellowship Bonus.
+
+_Source: RT The Fringe is Yours, p. 9_

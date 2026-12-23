@@ -1,0 +1,304 @@
+{
+ "_comment": "Talents whose name is not a usable heading in the extracted text (plain line, run into a paragraph, or under a heading that does not say 'talent'). slug -> page -> names as printed; extract_talents.py stops if one is not found.",
+ "dh1-humanity-s-shield-5-6-17": {
+  "67": [
+   "Follow Through",
+   "Melee Weapon Training (Improvised)",
+   "Weapon Mastery"
+  ],
+  "69": [
+   "Acrobatic Avoidance",
+   "Precise Detonation",
+   "Shockwave Enhancement"
+  ],
+  "70": [
+   "Leadership Unquestioned",
+   "Undaunted Presence"
+  ],
+  "72": [
+   "Leadership Eternal",
+   "Radiant Presence"
+  ],
+  "73": [
+   "Leadership Exemplified",
+   "Unrelenting Presence"
+  ],
+  "75": [
+   "Destined to Lead (Choose One)",
+   "Powerful Presence (Choose One)"
+  ],
+  "77": [
+   "Medical Adaptability",
+   "Medical Miracle",
+   "Surgical Expertise"
+  ],
+  "79": [
+   "Machine Spirit’s Grace",
+   "One with the Chassis"
+  ],
+  "83": [
+   "Duck and Cover!",
+   "Logistical Mastery"
+  ],
+  "84": [
+   "Watch Your Backs!",
+   "Work the System"
+  ],
+  "86": [
+   "Armor Piercing Accuracy",
+   "Consistent Grouping",
+   "Enhanced Accuracy"
+  ]
+ },
+ "dh1-the-radical-s-handbook": {
+  "47": [
+   "Anima Aura",
+   "Nightmare Field",
+   "Aetheric Resonator"
+  ],
+  "49": [
+   "Visons of the Abyss"
+  ],
+  "54": [
+   "Maletek Warp Coil"
+  ],
+  "56": [
+   "Last Killer Standing"
+  ],
+  "61": [
+   "Warped Psyker"
+  ],
+  "147": [
+   "Air of Authority",
+   "Disturbing Voice",
+   "Fearless",
+   "Good Reputation",
+   "Rival",
+   "Peer",
+   "Enemy"
+  ],
+  "148": [
+   "Hatred",
+   "Rite of Awe",
+   "Rite of Fear",
+   "Unremarkable"
+  ],
+  "231": [
+   "Touched by The Fates (Talent)"
+  ]
+ },
+ "dh1-ascension": {
+  "197": [
+   "Touched by the Fates (Talent)"
+  ]
+ },
+ "dw-achilusassault": {
+  "133": [
+   "TOUCHED BY THE FATES (TALENT)"
+  ]
+ },
+ "rt-edgeoftheabyss": {
+  "51": [
+   "TOUCHED BY THE FATES (TALENT)"
+  ]
+ },
+ "rt-lure-of-the-expanse": {
+  "126": [
+   "Touched by the Fates"
+  ]
+ },
+ "rt-stars-of-inequity": {
+  "128": [
+   "TOUCHED BY THE FATES (TALENT)"
+  ]
+ },
+ "rt-warpstorm-1-the-frozen-reaches": {
+  "64": [
+   "TOUCHED BY THE FATES (TALENT)"
+  ]
+ },
+ "rt-faithandcoin": {
+  "80": [
+   "CONVINCING RHETORIC"
+  ]
+ },
+ "dw-jerichoreach": {
+  "140": [
+   "new talent: tyranid Hunter"
+  ]
+ },
+ "rt-fear-and-loathing-1-5-2": {
+  "8": [
+   "Ambush",
+   "Bonding Knife Ritual",
+   "Fieldcraft",
+   "Lock On",
+   "Stealth Sniper",
+   "Versatile Shooter",
+   "Vigilant"
+  ],
+  "26": [
+   "Ambush of Blades",
+   "Bladestorm",
+   "Battle Focus",
+   "Corsair Jetpack Expertise",
+   "Corsair Jetpack Mastery"
+  ],
+  "27": [
+   "Corsair Weapon Training",
+   "Felarch",
+   "Gyrinx Bond",
+   "Sidearm"
+  ],
+  "35": [
+   "Ever-Living",
+   "Synaptic Flaying",
+   "The Fear"
+  ],
+  "36": [
+   "Dimensional Oubliette",
+   "Hunter from Hyperspace",
+   "Entropic Scarabs",
+   "Voice of the Triarch",
+   "Power Spike",
+   "Wrath of the Triarch",
+   "Hemorrhage",
+   "Phase Blade"
+  ]
+ },
+ "rt-the-fringe-is-yours": {
+  "8": [
+   "HARLEQUIN WEAPON TRAINING",
+   "BLADESTORM",
+   "DISPERSED FORMATION",
+   "RISING CRESCENDO",
+   "CEGORACH’S JEST"
+  ],
+  "9": [
+   "MURDEROUS SPECTACLE",
+   "DRAMATIC ENTRANCE",
+   "TORMENTS OF THE FIERY PIT",
+   "PRISMATIC BLUR",
+   "BALANCED FINESSE",
+   "BLADE DANCER",
+   "HEROES’ PATH",
+   "NO PRICE TOO STEEP",
+   "AVATAR",
+   "THE LAUGHING GOD’S BLESSING",
+   "PRETERNATURAL SPEED"
+  ],
+  "18": [
+   "CHAMPION SPAWNING",
+   "PREDATORY FIGHTER"
+  ],
+  "19": [
+   "SACRED DUTY",
+   "SKILLED RIDER",
+   "GUIDING HAND OF ULUMAK",
+   "UNSTOPPABLE CHARGE",
+   "DUELIST",
+   "ABIDING RESILIENCE",
+   "PRIME GUARDIAN",
+   "ETERNITY WARDEN"
+  ],
+  "25": [
+   "ARCANE VASSAL",
+   "SKILLED RIDER"
+  ],
+  "26": [
+   "HERALD OF COSMIC EVENTS",
+   "PROPHET OF THE OLD ONES",
+   "TELEPATHIC CONFABULATION",
+   "DISCIPLINES OF THE OLD ONES"
+  ],
+  "39": [
+   "PUSH THE LIMIT",
+   "FIGHTER ACE",
+   "ACE SKY CAPTAIN",
+   "EXPERIMENTAL RAILGUN SHOT",
+   "TANK HUNTER",
+   "GRAVITY WAVE PROJECTION",
+   "STRIKE BETWEEN SPHERES",
+   "VOIDSHIP HUNTER"
+  ],
+  "40": [
+   "REPAIR DRONES",
+   "THE RIGHT WORD",
+   "FORCEFUL PRESENCE",
+   "PERSUASIVE CHARM",
+   "MORALE REASSESSMENT PROGRAM",
+   "MASS MARKET NEGOTIATIONS"
+  ],
+  "41": [
+   "WAR ECONOMY",
+   "WOULD YOU KINDLY...",
+   "A NEW KIND OF BUSINESS"
+  ],
+  "56": [
+   "GRAND STRATAGEM"
+  ],
+  "58": [
+   "FLEET COMMANDS"
+  ],
+  "59": [
+   "FIRESIGHT CONTROLLER"
+  ],
+  "60": [
+   "STEADY HAND",
+   "MODIFY PAYLOAD",
+   "WRECKER"
+  ],
+  "61": [
+   "ENHANCED SHRIEKER ENZYMES",
+   "MOCKING LAUGHTER"
+  ],
+  "66": [
+   "ANCIENT NEMESIS"
+  ],
+  "67": [
+   "QUICKSILVER DODGE",
+   "PENETRATING BLADE"
+  ],
+  "68": [
+   "ARTISAN OF LHILITU"
+  ],
+  "69": [
+   "SCOURGE AUGMENTATION"
+  ],
+  "70": [
+   "SHAMANIC INSIGHTS"
+  ],
+  "71": [
+   "WEAPON TECH",
+   "GUN CRAZY SHOW-OFF"
+  ],
+  "72": [
+   "SWIFT SUTURE",
+   "SAWBONEZ",
+   "GET BACK IN DA FIGHT!"
+  ],
+  "73": [
+   "THUNDA-KRASH!"
+  ],
+  "74": [
+   "BOMBARDIER",
+   "GLORY HOG"
+  ],
+  "75": [
+   "PROPHET OF THE WAAAGH!",
+   "AN’ DEY KNOW NO ZOGGIN’ FEAR",
+   "ORKS IS NEVA BEATEN!"
+  ],
+  "76": [
+   "BIONIK BOOST",
+   "BIONIK KALIBRASHUNS",
+   "CYBORK SUPREMACY"
+  ],
+  "81": [
+   "CYBERTHEURGY"
+  ],
+  "84": [
+   "HIGH TECHNO-ARCANA"
+  ]
+ }
+}

@@ -4,10 +4,11 @@ slug: bombardier
 type: talent
 created: 2026-12-22
 updated: 2026-12-22
-lines: [ow]
-tags: [talent, line-ow]
+lines: [rt, ow]
+tags: [talent, line-rt, line-ow]
 sources:
   - "ow/ow-hammer-of-the-emperor p98"
+  - "rt/rt-the-fringe-is-yours p74"
 ---
 
 # Bombardier
@@ -17,6 +18,7 @@ sources:
 | Source | Page | Tier | Prerequisites | Aptitudes |
 |---|---|---|---|---|
 | OW Hammer of The Emperor | 98 | 3 | Ballistic Skill 40, Tech-Use, Weapon Training (Launcher) | Offence, Tech |
+| RT The Fringe is Yours | 74 | — | — | — |
 
 ## Rules text
 
@@ -25,3 +27,9 @@ Due to many years of training, and an obsession that squad mates might find unne
 This character may make ranged attacks with weapons with the Indirect Quality targeting locations he cannot see as a Half Action instead of a Full Action as normal. When firing a weapon with the Indirect Quality or throwing a grenade, this character rolls twice to determine the direction that his attacks scatters and may choose either result.
 
 _Source: OW Hammer of The Emperor, p. 98_
+
+### Rogue Trader
+
+The Tankbusta may make ranged attacks with weapons with the Indirect Quality targeting locations he cannot see as a Half Action instead of a Full Action as normal. When firing a weapon with the Indirect Quality or throwing a grenade, the Tankbusta rolls twice to determine the direction that his attacks scatters and may choose either result.
+
+_Source: RT The Fringe is Yours, p. 74_

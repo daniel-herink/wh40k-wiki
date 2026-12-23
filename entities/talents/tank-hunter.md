@@ -4,10 +4,11 @@ slug: tank-hunter
 type: talent
 created: 2026-12-22
 updated: 2026-12-22
-lines: [ow]
-tags: [talent, line-ow]
+lines: [rt, ow]
+tags: [talent, line-rt, line-ow]
 sources:
   - "ow/ow-hammer-of-the-emperor p105"
+  - "rt/rt-the-fringe-is-yours p39"
 ---
 
 # Tank Hunter
@@ -17,6 +18,7 @@ sources:
 | Source | Page | Tier | Prerequisites | Aptitudes |
 |---|---|---|---|---|
 | OW Hammer of The Emperor | 105 | 2 | Ballistic Skill 40 | Ballistic Skill, Finesse |
+| RT The Fringe is Yours | 39 | — | BS 40 | — |
 
 ## Rules text
 
@@ -25,3 +27,9 @@ The character has faced enemy war machines on numerous occasions, whether the co
 Making a ranged attack against a vehicle, the character adds his Ballistic Skill Bonus to the Penetration value of his weapon.
 
 _Source: OW Hammer of The Emperor, p. 105_
+
+### Rogue Trader
+
+When making a ranged attack against a vehicle, the character adds his Ballistic Skill Bonus to the Penetration Value of his weapon.
+
+_Source: RT The Fringe is Yours, p. 39_

@@ -8,6 +8,7 @@ lines: [dh1, rt, dw]
 tags: [talent, talent-group, line-dh1, line-rt, line-dw]
 sources:
   - "dh1/dh1-ascension p114"
+  - "dh1/dh1-the-radical-s-handbook p147"
   - "rt/rt-corerulebook p107"
   - "rt/rt-the-navis-primer p57"
   - "rt/rt-intothestorm p66"
@@ -21,6 +22,7 @@ sources:
 | Source | Page | Prerequisites |
 |---|---|---|
 | DH1 Ascension | 114 | — |
+| DH1 The Radical's Handbook | 147 | — |
 | RT Core Rulebook | 107 | — |
 | RT The Navis Primer | 57 | — |
 | RT intothestorm | 66 | — |
@@ -29,6 +31,7 @@ sources:
 ## Specialisations
 
 - **DH1 Ascension:** Academics, Adeptus Arbites, Adeptus Astartes, Adeptus Mechanicus, Adepta Sororitas, Adeptus Titanicus, Administratum, Astropaths, Chartist Captains, Cult (specific), Death Worlders, Ecclesiarchy, Enforcers, Feral Worlders, Government, Hivers, Imperial Guard, Imperial Navy, Inquisition, Middle Class, Military, Navigators, Nobility, Officio Assassinorum, PDF, Pilgrims, Planet (specific), Recidivist Organisation (specific), Rogue Trader, Underworld, Void Born, Workers
+- **DH1 The Radical's Handbook:** Academics, Adepta Sororitas, Adeptus Arbites, Adeptus Mechanicus, Administratum, Astropaths, Ecclesiarchy, Feral Worlders, Government, Hivers, Imperial Guard, Imperial Navy, Inquisition, Middle Class, Military, Nobility, Underworld, Void Born, Workers
 - **RT Core Rulebook:** Academics, Adepta Sororitas, Adeptus Arbites, Adeptus Mechanicus, Administratum, Astropaths, Ecclesiarchy, Government, Imperial Guard, Imperial Navy, Inquisition, Middle Class, Military, Navigators, Nobility, Rogue Traders, Underworld, Workers
 - **RT The Navis Primer:** Bad Moons, Blood Axes, Death Skulls, Evil Suns, Goffs, Snakebites, Mekboyz, Painboyz, Runtherdz, Freebooterz
 - **RT intothestorm:** Bad Moons, Blood Axes, Death Skulls, Evil Suns, Goffs, Snakebites, Mekboys, Painboys, Runtherdz, Freebooterz
@@ -40,7 +43,7 @@ Essentially the opposite of Peer, this Talent represents aggressive competition 
 
 _Source: DH1 Ascension, p. 114_
 
-Same text in: RT Core Rulebook p. 107; DW Core Rulebook p. 126.
+Same text in: DH1 The Radical's Handbook p. 147; RT Core Rulebook p. 107; DW Core Rulebook p. 126.
 
 ### Rogue Trader – The Navis Primer
 

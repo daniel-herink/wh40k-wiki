@@ -1,0 +1,26 @@
+---
+title: "Unrelenting Presence"
+slug: unrelenting-presence
+type: talent
+created: 2026-12-22
+updated: 2026-12-22
+lines: [dh1]
+tags: [talent, line-dh1, fan-made]
+authority: fan
+sources:
+  - "dh1/dh1-humanity-s-shield-5-6-17 p73"
+---
+
+# Unrelenting Presence
+
+## Requirements by game line
+
+| Source | Page | Prerequisites |
+|---|---|---|
+| DH1 Humanity's Shield (5-6-17) | 73 | Radiant Presence |
+
+## Rules text
+
+The choice selected with Powerful Presence may now be used twice per round (or strategic round if space combat).
+
+_Source: DH1 Humanity's Shield (5-6-17), p. 73_

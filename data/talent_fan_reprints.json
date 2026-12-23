@@ -1,0 +1,15 @@
+{
+ "_comment": "User decision: a fan book's version of an official talent is shown as a source of the official text, with a note on any rules difference. Page title -> {book: note}.",
+ "Las Weapon Expertise": {
+  "rt-fear-and-loathing-1-5-2": "The fan book leaves out “beyond the first”, so Degrees of Success count from the first one."
+ },
+ "Las Weapon Mastery": {
+  "rt-fear-and-loathing-1-5-2": "The fan book leaves out “beyond the first”, so Degrees of Success count from the first one."
+ },
+ "Melta Weapon Expertise": {
+  "rt-fear-and-loathing-1-5-2": ""
+ },
+ "Melta Weapon Mastery": {
+  "rt-fear-and-loathing-1-5-2": "The fan book leaves out “beyond the first”, so Degrees of Success count from the first one."
+ }
+}

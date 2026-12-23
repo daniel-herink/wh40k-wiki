@@ -1,0 +1,13 @@
+{
+ "slug": "dw-achilusassault",
+ "talents": [
+  {
+   "name": "TOUCHED BY THE FATES",
+   "page": 133,
+   "text": [
+    "The NPC has a number of Fate Points equal to half his Willpower Bonus (rounding up). He may use these Fate Points in exactly the same way as Player Characters and may even ‘burn’ a Fate Point to survive death and destruction (if possible), although this should always happen ‘off camera’. If in any given situation the NPC would be defeated and the scenario resolved in the Acolytes’ favour, the NPC will return another day (probably for revenge!). In addition, the rules for Righteous Fury also apply to this NPC."
+   ],
+   "prerequisites": "Limited to Non-Player Characters with free will; may not be applied to daemons and other non-living creatures."
+  }
+ ]
+}

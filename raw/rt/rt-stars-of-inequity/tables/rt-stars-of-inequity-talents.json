@@ -7,6 +7,14 @@
    "text": [
     "Some of the adversaries presented in this volume are extremely dangerous individuals, meant to be rivals or even nemeses to Explorers. An NPC with this Talent has a number of Fate Points equal to half his Willpower Bonus (rounding up). He may use these Fate Points in the exact same way as an Explorer, and may even “burn” a Fate Point to survive death and destruction. In addition, the rules for Righteous Fury apply to this character."
    ]
+  },
+  {
+   "name": "TOUCHED BY THE FATES",
+   "page": 128,
+   "text": [
+    "The NPC has a number of Fate Points equal to half his Willpower Bonus (rounding up). He may use these Fate Points in the exact same way as an Explorer, and may even “burn” a Fate Point to survive death and destruction. In addition, the rules for Righteous Fury apply to this character."
+   ],
+   "prerequisites": "Non-Player Characters only, must have free will"
   }
  ]
 }

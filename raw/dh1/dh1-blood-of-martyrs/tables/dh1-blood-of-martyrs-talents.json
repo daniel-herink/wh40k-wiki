@@ -255,6 +255,141 @@
     "Effect: The faithful can use this Talent as a Full Action in the turn after he or any of his allies gain Corruption Points. The ability purges the touch of the warp negating 1d5 Corruption Points gained by either the faithful, or one of his allies, in the previous round. In addition the warp protection invoked with this ability will remain for the rest of the encounter and reduce any further Corruption Point gains by 1. Characters with 20 or more Corruption Points cannot benefit from this ability—they are too far gone already. Burn: The Talent will affect both the faithful and a number of his allies up to twice his Fellowship Bonus."
    ],
    "prerequisites": "Pure Faith, Divine Endurance"
+  },
+  {
+   "name": "revelation",
+   "page": 109,
+   "text": [
+    "Free the mind from doubt, fear, and darkness! Look to the light of the God-Emperor and let his divine presence remind you of your purpose—you are the faithful of the Imperium and you cannot falter in the face of its foes. This Talent allows the faithful to free his mind, or that of his allies from the grip of fear or the insidious powers of the psyker, restoring them to clarity and control.",
+    "Effect: The faithful uses this ability as a Full Action affecting both himself and a number of allies equal to his Fellowship Bonus that can both see and hear him. Those affected will immediately overcome the effects of Fear (i.e., the results of their roll on the Shock Table) and may act normally on their following turn. In addition recipients of this ability may also make a Challenging (+0) Willpower Test to free themselves of any detrimental ongoing psychic powers. This Talent can be combined with the Master Orator Talent to affect more allies. Burn: Those affected by this ability automatically pass all Fear Tests for the remainder of the encounter."
+   ],
+   "prerequisites": "Pure Faith, Mental Calm"
+  },
+  {
+   "name": "no rest for the faithful",
+   "page": 109,
+   "text": [
+    "Only in death does duty to the God-Emperor end, and only when faith is extinguished will you truly die. With this Talent the faithful push themselves beyond the frailties of their mortal frames, shaking off wounds, casting aside injury and ignoring pain so that they may serve His will until the end. Such a divine drive has its price and once the faithful’s task is done his body may never recover.",
+    "Effect: With this ability the faithful and a number of his allies up to his Fellowship Bonus may ignore the effects of critical injuries for the duration of the encounter, with the exception of those that would result in limb loss or death. However, should they suffer a critical effect that would result in death they can instead choose to permanently lose 1d10 Toughness and choose to suffer another lesser critical effect (of the GM’s choosing) to the same body location and of the same damage type as the one that would have killed them (which will affect them normally). This ability is",
+    "also hugely taxing and once the encounter ends any of those who have benefited from it will suffer 1d5 Fatigue levels (quite possibly knocking them unconscious). Burn: Those affected by this ability may ignore the effects of limb loss just as with other types of critical damage, but only for the duration of the encounter, after which the critical damage will take effect (i.e. a lost limb kept functioning for the battle will now return to its crippled state)."
+   ],
+   "prerequisites": "Pure Faith, Respite"
+  },
+  {
+   "name": "resurrection",
+   "page": 109,
+   "text": [
+    "And he rose anew, as if lifted from the grave by the hand of the God-Emperor, restored by divine providence and ready once again to face the foes of mankind. With this Talent the faithful channels the power of his faith into a fallen comrade, filling their broken frame with life and purpose and tasking them once more with carrying on the Emperor’s holy crusade.",
+    "Effect: Whenever the faithful or one of his allies (who can hear him) dies and spends a Fate Point to avoid death (See page 185 in the Dark Heresy rulebook) he may use this ability to revitalise them. The target is immediately restored to full Wounds, has all critical damage and levels of Fatigue removed, crippled limbs and blindness are healed (though not lost limbs), and the effects of any toxins are negated. In effect, the target is restored completely. Burn: For the duration of the encounter (provided the faithful is alive) whenever the faithful or his allies burn Fate to avoid death they will benefit from the effects of the Resurrection."
+   ],
+   "prerequisites": "Pure Faith, Divine Ministration, No Rest for the Faithful"
+  },
+  {
+   "name": "Wrath of the Righteous",
+   "page": 110,
+   "text": [
+    "May the God-Emperor guide my hand toward the foes that I might rend him with my righteous indignation, breaking his bones, spilling his blood and piercing his flesh with my faith. This ability focuses the faithful’s Emperor-born rage into his attacks, channelling His divine anger and wrath into each stroke of his blade as he fells the heretics and the unbelievers.",
+    "Effect: With this Talent the faithful and a number of his allies up to his Fellowship Bonus which can both see him and hear his voice are filled with the Emperor’s wrath. This increases all damage inflicted in melee (i.e. with melee weapons or when fighting unarmed) by 1d5. In addition this Talent also increases the chances of Righteous Fury (see page 195 in the Dark Heresy Rulebook) so that it occurs on a roll of 9 or 10 rather than just 10. Note however this only affects the first damage roll to trigger Righteous Fury and not any subsequent damage rolls to determine its effects (i.e. the open ended damage rolls). This Talent can be combined with the Master Orator Talent to affect more allies. Burn: The damage from Wrath of the Righteous is increased to 2d10."
+   ],
+   "prerequisites": "Pure Faith"
+  },
+  {
+   "name": "Hand of the Emperor",
+   "page": 110,
+   "text": [
+    "And lo, the hand of the God-Emperor came down upon the heretic, the mutant, and the alien, crushing them beneath its fury and revealing to them the folly of their ways. This ability charges the faithful with a potent strength, binding his frame in divine energies and strengthening bone and muscle so that he might better crush his foes with mighty blows and",
+    "unforgiving brutality.",
+    "Effect: The faithful and a number of his allies up to his Fellowship Bonus are filled with the might of the God-Emperor, increasing their strength and physical power. All those affected gain the Unnatural Strength (x2) trait as their muscles harden. However with this strength comes a lumbering slowness and a reduction of movement. Those affected have their Agility Bonus reduced by 2 for the duration of the ability (note that this will affect everything dependant on AB such as movement and initiative). Burn: The faithful and his allies gain the Unnatural Strength (x3) trait rather than Unnatural Strength (x2)."
+   ],
+   "prerequisites": "Pure Faith"
+  },
+  {
+   "name": "Divine Guidance",
+   "page": 110,
+   "text": [
+    "Let the Emperor guide my aim, let his eye be my eye as I fire my weapon at the foes of the Imperium so that my shots might strike true and send my enemies to their eternal rest. This ability guides the aim of the faithful so that they sense more than see when to fire at the enemy, their shots striking home over extreme distances or even in the pitch-dark, guided to their targets by the will of the God-Emperor and the power of their faith.",
+    "Effect: With this Talent the faithful and a number of his allies up to his Fellowship Bonus can be blessed with Divine Guidance. Those affected can then ignore a single range penalty (regardless of size) when making ranged attacks. So for example they could choose to make a Called Shot (see page 198 in the Dark Heresy Rulebook) and ignore the –20 to hit, or fire at a target at Extreme Range (see page 198 in the Dark Heresy Rulebook) and ignore the –30 to hit, or a Scrawny Target (see page 199 in the Dark Heresy Rulebook) and ignore the –10 to hit. Only one penalty may be ignored however and if multiple penalties are at work only the largest may be ignored. In addition there is a chance that a good shot may bypass the target’s armour, finding a chink or hole that only divine providence could guide a round through. If the faithful or his allies score (and confirm with a second attack roll) Righteous Fury (see Dark Heresy page 195) with a ranged attack, they may choose to ignore its effects and instead discount the target’s armour (effectively only reducing damage based on the target’s Toughness Bonus). Burn: The faithful and his allies ignore all penalties to hit with ranged weapons provided they do not exceed a total of -60 to hit. In addition they may fire blind (such as through doors or into darkness) without penalty, though there must still be a target in the path of their fire for a there to be a chance to score a hit."
+   ],
+   "prerequisites": "Pure Faith, Wrath of the Righteous"
+  },
+  {
+   "name": "The Passion",
+   "page": 110,
+   "text": [
+    "Your love for the God-Emperor will know no bounds, his glory will fill your heart to bursting and you will run and scream with joy at the sound of His name; filled with his divine light you are a tireless soldier of the Imperium and a holy instrument of the faith. This ability infuses the faithful with a powerful passion and energy, allowing him and his",
+    "allies to move in a frenzy of righteous speed so that they might better reach their foes and rend them to pieces.",
+    "Effect: The faithful and a number of his allies up to his Fellowship Bonus are gifted with a fathomless passion for serving the God-Emperor, increasing their agility and speed. All those affected gain the Unnatural Agility (x2) trait as their limbs quicken and their movement becomes blurred (note that this will affect everything dependant on AB such as movement and initiative). In addition such is their zeal that they react to attacks with blinding speed and an almost divine sixth sense. This adds +10 to both Dodge and Parry Tests as well as allowing them to roll two dice and choose the highest when determining initiative. Burn: The faithful and his allies gain the Unnatural Agility (x3) trait rather than Unnatural Agility (x2)."
+   ],
+   "prerequisites": "Pure Faith, Divine Guidance"
+  },
+  {
+   "name": "Flames of Faith",
+   "page": 111,
+   "text": [
+    "Holy is the flame of the Emperor, that it might burn away the evil of his enemies and cast those spawned from the warp back into their places of freezing darkness and unending night. This Talent places a powerful blessing on the fires of the faithful making them burn more fiercely and making them especially deadly to daemons and creatures of the Immaterium.",
+    "Effect: As a Full Action the faithful may bless a burning fire (up to twice his Fellowship Bonus in metres diameter), a clip of incendiary ammunition (this could also be a grenade or rocket round) or a weapon that produces flame (such as a flamer, though not a melta gun or plasma gun). Such blessed fire then burns hotter and will inflict an additional 1d10 damage on all those that come into contact with it. It also has a greater chance of setting things on fire and imposes a –10 penalty to Agility Tests by those who are touched by it to avoid bursting into flame. In addition, it is deadly to daemons, inflicting a further 1d10 damage and counting as a holy attack when used against daemons.",
+    "Burn: The fires burn hotter still. They inflict 2d10 additional damage rather than 1d10, and all their damage counts as Explosive rather than Energy as the fire literally tears the target into flaming gobbets of meat!"
+   ],
+   "prerequisites": "Pure Faith, Wrath of the Righteous"
+  },
+  {
+   "name": "Righteous Frenzy",
+   "page": 111,
+   "text": [
+    "Never forget the righteousness of our cause, for to waver in our conviction to the God-Emperor is to invite his foes into our heart and infect us with their filth. With this Talent the faithful and his allies fill themselves with a divine madness and rage against their foes, flying into a righteous frenzy and striking out at the unbelievers and the heretics like a bottomless pit of anger.",
+    "Effect: By taking a Full Action, chanting and screaming prayers, the faithful and a number of allies up to his Fellowship Bonus that can both see him and hear his voice can enter into a frenzy. For the duration of the encounter the",
+    "faithful and his allies are considered to be in a state of frenzy just as if they had the Frenzy Talent (see Dark Heresy page 116). This works in exactly the same way as the Talent with the exception that those under the ability’s effects will never attack each other regardless of the circumstances. In addition, if the faithful already has the Frenzy Talent, using this ability becomes easier and he may trigger it with a free action. This Talent can be combined with the Master Orator Talent to affect more allies. Burn: Such is the power of the Frenzy that the faithful and his allies gain strength from shedding the blood of their foes. Whenever they kill a foe in their frenzied state they immediately recover 1d5 lost Wounds. Only the character which deals the killing blow gains the benefit."
+   ],
+   "prerequisites": "Pure Faith, Wrath of the Righteous, The Passion"
+  },
+  {
+   "name": "Might of the Emperor",
+   "page": 111,
+   "text": [
+    "Blessed are the faithful, for they have within them the power of the God-Emperor and are transformed by it into His divine vessel and tool of vengeance. This Talent allows the faithful to become a vessel for the Emperor’s power increasing his strength and stamina but at the same time overcoming him with a religious mania which can blind him to reason and make his words unintelligible to the ears of common men.",
+    "Effect: With this ability the faithful fills himself with divine power and grows in physical power and might. He increases all his physical characteristics (Strength, Toughness and Agility) by +10 (with the corresponding +1 to their characteristic bonuses). However the power also fills the faithful’s mind with religious madness and visions of the God-Emperor’s glory, diminishing his ability to think and interact socially. This has the effect of reducing all his mental characteristics (Perception, Intelligence, and Fellowship) with the exception of Willpower by –10 (with the corresponding –1 to their characteristic bonuses). In addition he speaks in a mix of religious riddles and holy verse which can be difficult to understand (requiring a Hard (–30) Intelligence Test or a Challenging (+0) Common Lore (Imperial Creed) Test). The GM should encourage players to role-play this mania. Burn: The effects last for an entire game session rather than just a single encounter."
+   ],
+   "prerequisites": "Pure Faith, Hand of the Emperor, The Passion"
+  },
+  {
+   "name": "The Unforgiving Blade",
+   "page": 111,
+   "text": [
+    "Blessed are the blades that smite the daemon, the witch, and the psyker. With divine steel the children of the warp are cut deep, and their blood spilled as a sign of their betrayal of the purity of humanity. This ability allows the faithful to bless a blade to deal horrific damage to those who are either touched by the warp or call upon its powers as part of their cursed existence.",
+    "Effect: With this Talent the faithful can place a potent blessing on a single melee weapon that already inflicts Rending Damage. The blessed weapon inflicts an extra 1d10 damage and gains 2 more points of penetration when used against daemons, psykers and creatures with 20 or more",
+    "corruption points. In addition, blows from this weapon count as holy attacks when used against daemons. Such a weapon is difficult for the unclean to wield, and when grasped by a psyker or character with 20 or more corruption points it will burn, inflicting 1d5 Energy Damage each round he holds it which cannot be reduced by armour or Toughness. Burn: The faithful can bless a number of weapons equal to twice his Fellowship Bonus provided he can lay hands on each one (a Half Action per weapon)."
+   ],
+   "prerequisites": "Pure Faith, Wrath of the Righteous"
+  },
+  {
+   "name": "Divine Touch",
+   "page": 112,
+   "text": [
+    "Even the lightest of touches by those blessed by the divine God-Emperor are as acid to the flesh of the corrupt, the pure light of the faithful’s soul burning into the vile darkness of the heretic’s mind and causing him to cry out in pain and despair. This Talent allows the faithful to bring terrible pain and crippling agony to those tainted by the warp, either diminishing their power (in the case of daemons) or causing them debilitating torment (in the case of psykers and others tainted by the warp).",
+    "Effect: With this ability the faithful lays hands upon the corrupt and warp tainted causing them excruciating pain.",
+    "This requires the faithful to touch the target (standard melee attack) on exposed skin (this may be a Called Shot –20 at the GM’s discretion). If the target is a psyker or has 20 or more corruption points they must make a Challenging (+0) Willpower Test. If they fail then the faithful rolls 1d5+2 and applies the effects of an Energy Critical to the location touch. Note however that no actual wounds are inflicted but Stunning and levels of Fatigue are applied. The ability can also be used on daemons forcing them to make an Instability Test (see Dark Heresy page 333) with a –30 penalty. Burn: The faithful may make Divine Touch attacks until the end of the encounter. In addition the faithful rolls 1d10+2 to determine the effects of the critical. If used on a daemon they suffer a -60 to their Instability Test rather than a –30."
+   ],
+   "prerequisites": "Pure Faith, The Passion, Divine Guidance"
+  },
+  {
+   "name": "Religious Hysteria",
+   "page": 112,
+   "text": [
+    "Together the faithful are unstoppable. We are the teeming billions of humanity, the God-Emperor’s faithful and his devoted servants. Our power lives on the lips of the devout and spreads like fire through the air on the strength of our words. This ability starts a chain of religious hysteria which spreads through the minds of citizens and can turn a crowd of sullen hab workers into a raging mob of religious zealots ready to tear the throats from the unrighteous.",
+    "Effect: This Talent allows the faithful to spread a religious rapture among Imperial citizen filling them with righteous zeal. For this to take root the faithful must be able to preach to a group of citizens for at least 10 minutes and have their attention for the duration of that time. After this, the faithful makes an Opposed Willpower Test with the crowd (which can be of any size provided they can see and hear him without",
+    "the means of technology, i.e. in the flesh) to see if his message has taken root. If it does the crowd will become a mob and begin to spread the word of the Emperor. For the next 24 hours any person the mob comes into contact with must pass a Challenging (+0) Willpower Test or join the mob. The faithful can then direct the mob against his enemies (as long as they can reasonably also be the enemies of the Emperor), either in his initial sermon or by leading them. The mob, and all of its members, will benefit from the Hatred Talent (see Dark Heresy page 117) toward a single foe, described by the faithful in his sermon. This is not mind control and will not cause the members of the mob to needlessly endanger themselves or act wildly out of character, but it will awaken their natural devotion to the Imperium and hatred of the Emperor’s enemies. Burn: Those affected by Religious Hysteria will also gain the effects of Righteous Frenzy. This of course will probably reduce an entire area into chaos and madness as the population turns in upon itself in an orgy of cleansing violence."
+   ],
+   "prerequisites": "Pure Faith, Righteous Frenzy"
+  },
+  {
+   "name": "Soul Storm",
+   "page": 112,
+   "text": [
+    "You are the centre of the God-Emperor’s might, you are his focus upon the world of men and through your will and your soul flows his burning light. This ability allows the faithful to unleash a fearsome soul storm in a flash of blinding light and burning flame, cleansing an area of the warp, its spawn, and those touched by its corrupting influence.",
+    "Effect: This Talent grants the faithful the ability to conjure a Soul Storm, a blast of pure holy energy that bursts from his eyes and mouth to consume everything nearby tainted by the warp. Triggering the soul storm is a Full Action and will affect everything within a radius of 10 metres times the faithful’s Willpower Bonus. Psykers and anyone with corruption points in this area will immediately suffer 1d10 Energy damage not reduced by armour or Toughness. In addition Psykers must pass a Challenging (+0) Willpower Test or suffer an additional 1d10 damage (also not reduced by armour or Toughness) and lose access to their powers for the remainder of the encounter.",
+    "Those with corruption points will also take an additional 1 point of damage for every corruption point they have (also not reduced by armour or Toughness) as their taint burns within their soul. Daemons caught in the area of effect will also suffer 1d10 Energy Damage (not reduced for armour or Toughness) and must pass a Challenging (+0) Willpower Test or lose access to their powers in the same way as psykers. Note however that very powerful daemons (those with a Willpower of 50 or more) are not affected by this power at all, though they may cringe from the Emperor’s light. Conjuring a Soul Storm is massively taxing to the faithful and will immediately inflict a number of levels of fatigue equal to his Toughness Bonus (effectively knocking him unconscious and causing him to collapse). Even when he comes to, the faithful may not conjure another Soul Storm for at least 24 hours. Burn: All damage inflicted by the Soul Storm is doubled."
+   ],
+   "prerequisites": "Pure Faith, Divine Touch, Flames of Faith"
   }
  ]
 }

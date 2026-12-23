@@ -2,6 +2,62 @@
  "slug": "dh1-the-radical-s-handbook",
  "talents": [
   {
+   "name": "Anima Aura",
+   "page": 47,
+   "text": [
+    "You have integrated the forbidden principles of the vile Sarcosan Wave Generator into your augmetic systems, allowing you to generate a field of energy that can keep what remains of your flesh animate even after it has been damaged or necrotised. By spending a Half Action you may activate the Anima Aura. The aura last for a number of Rounds equal 1d10 plus your Toughness Bonus. For as long as the Anima Aura is active, you have the Stuff of Nightmares Trait (see page 332 of the Dark Heresy Rulebook). While active, the aura also creates discordant moaning like the keening of damned souls. Each time you use this Talent you gain 1d5 Insanity Points and a level of Fatigue."
+   ],
+   "prerequisites": "Tech-Priest (Potentia Coil)"
+  },
+  {
+   "name": "Nightmare Field",
+   "page": 47,
+   "text": [
+    "You have integrated strange arcane devices into the field generation capabilities of your Potentia Coil and Cranial Circuitry. These proscribed augmentations allow you to produce a mixture of subharmonic and electromagnetic interference patterns that generate a primal terror that you can taste and tune through your Cranial Circuitry. By spending a Half Action, you may produce an effect which is the same as that of the Terrify Psychic Power (see page 180 of the Dark Heresy Rulebook) but with no power roll, psychic phenomena or possible Overbleed. The effects of the Nightmare Field are not psychic and so will not be affected by rules which govern psychic powers. When the field is activated, it makes a noise like an unearthly shrieking. Each time you use this Talent you gain 1d5 Insanity Points and a level of Fatigue."
+   ],
+   "prerequisites": "Tech-Priest (Potentia Coil/Cranial Circuitry)"
+  },
+  {
+   "name": "Aetheric Resonator",
+   "page": 47,
+   "text": [
+    "You can use the power of your Potentia Coil to power a hidden lattice of techno-arcane circuitry wards which create a resonant aetheric disruption field that can bar the passage of the warp energies and blunt psychic force directed against you—but not without risk of dangerous feedback contamination. The field is triggered by passing a Difficult (–10) Toughness Test and can be kept active for up to your Toughness Bonus in combat Rounds before it must re-activated again. If the Test is failed, the Tech-Priest suffers a level of Fatigue; if it is passed, the field is successfully charged and the Tech-Priest’s body and any armour he is wearing counts as being Hexagramatically Warded (see page 189 of The Inquisitor’s Handbook). Additionally, at the end of every combat Round the Resonator is active roll 1d10; on a roll of a ‘9’ you suffer 1d5 Corruption Points from the twisting energies of the warp bleeding into your body and mind."
+   ],
+   "prerequisites": "Tech-Priest (Potentia Coil/Electoo Conductor)"
+  },
+  {
+   "name": "Visons of the Abyss",
+   "page": 49,
+   "text": [
+    "To progress as an Imperial Diviner is to have survived gazing into the seething Chaos of the Warp time and again, and the Psyker must become partly inured to its visions or have long since succumbed to madness. Whenever called on to suffer Corruption Points due to Warp Shock (See page 238 of Dark Heresy) or similar circumstances, they reduce the amount taken by –1."
+   ],
+   "prerequisites": "Personal Augury Power"
+  },
+  {
+   "name": "Maletek Warp Coil",
+   "page": 54,
+   "text": [
+    "The potentia coil powering the Maletek Stalker’s implants is a dark fusion of ancient technology and occult science, engraved with dark runes and suffused with the energies of the warp. As a result, a Stalker’s implants may ‘heal’ on their own if damaged just as normal flesh would, slowly re-knitting and repairing themselves (he still may not be healed by first aid, only by the Stalker’s natural healing and Talents). Additionally, every time the Maletek Stalker personally kills (that is to say strikes the fatal blow) a living sentient creature, he may immediately restore 1D5–2 (with a minimum result of 1) lost Wounds up to the character’s starting total. Damage which has been caused by ‘Holy’ weapons may not be healed in this manner. This baleful regeneration may also heal the effects of Critical Damage, but cannot be used to restore severed limbs. When a Maletek Stalker suffers Critical Damage to his body location, roll on the Psychic Phenomena table (see page 162 of Dark Heresy) and apply –20 to the result. The effects occur just as if the Stalker were a psyker."
+   ],
+   "prerequisites": "Tech-Priest (Potentia Coil)."
+  },
+  {
+   "name": "Last Killer Standing",
+   "page": 56,
+   "text": [
+    "Veteran of a hundred gun battles, summary executions and black operations, you have learned to stay alive regardless of the odds when the bullets and las-bolts fly by, using the environment to your best advantage. You are immune to pinning caused by small arms fire (pistol and basic weapons), and additionally you add +1 AP to the defensive value of any cover protecting you against ranged weapons fire while you are deliberately hiding behind it."
+   ],
+   "prerequisites": "Nerves of Steel."
+  },
+  {
+   "name": "Warped Psyker",
+   "page": 61,
+   "text": [
+    "Psykers who allow the taint of the warp to sink into them skirt increasingly closer to the edge of madness and daemonic corruption at every turn, and have been plagued with dark dreams and nightmarish visions of the chaotic realms beyond. This stain of the soul can have some advantages, however, as it provides a degree of tolerance to the reality-shattering touch the daemon can cause by its very intrusion into the mortal plane. With this Talent, you are immune to the effects of Daemonic Presence."
+   ],
+   "prerequisites": "Psy Rating 2, must have suffered Corruption Points because of the Perils of the Warp at least once previously."
+  },
+  {
    "name": "Daemonic Essence",
    "page": 69,
    "text": [
@@ -31,6 +87,86 @@
     "Note: This Talent is automatically gained when a character with the Daemon Vessel Elite Advance package reaches 91 Corruption Points."
    ],
    "prerequisites": "Daemonic Essence and 91 Corruption points"
+  },
+  {
+   "name": "Air of Authority",
+   "page": 147,
+   "text": [
+    "The appearance of authority influences others in many ways. Those that act with confidence and resolve encounter far fewer questions than the insecure. By taking a –10 penalty to Deceive Tests, they can affect a number of targets equal to 1d10 plus your Fellowship Bonus."
+   ]
+  },
+  {
+   "name": "Disturbing Voice",
+   "page": 147,
+   "text": [
+    "Cult leaders motivate their flock by fear far more frequently than by example, and while most Acolytes don’t use these techniques, they can be rewarding for those adept at these methods. This talent grants a +10 bonus to Command tests if the Acolyte has intimidated the individual or group in the past."
+   ]
+  },
+  {
+   "name": "Fearless",
+   "page": 147,
+   "text": [
+    "Panic need not only apply to combat. If the player and GM agree when the Acolyte takes this talent, it can apply to covert operations and deception as well as combat. The Acolyte lowers the difficulty of Security or Tech-Use (is made against a security system) by one level, but must make a Willpower Test to cease tampering."
+   ]
+  },
+  {
+   "name": "Good Reputation",
+   "page": 147,
+   "text": [
+    "Though only briefly touched upon in the main rules, Good reputation can apply to radical groups just as easily as it can to more traditional ones. If your players continue to assist a less-than-reputable organisations, fighting fire with fire, allow them to further this relationship with an Elite Advance, though discovery of such a close bond by the wrong people could have dire consequences.",
+    "The GM should expand the available Talent Groups from those given in the Dark Heresy rulebook on page 116 to include those both those given for the Rival and Enemy talents below and any appropriate to the campaign. By granting Acolytes a good reputation with the wrong people, such as heretical organizations or cults, they must balance their two circles, which can be quite complex at social gatherings where both may be represented. This can offer a wealth of roleplaying opportunities for your group."
+   ]
+  },
+  {
+   "name": "Rival",
+   "page": 147,
+   "text": [
+    "Essentially the opposite of Peer (see page 120 in the Dark Heresy Rulebook), this talent represents aggressive competition and some animosity with a particular social group or organization. You suffer a –10 penalty to all Fellowship tests when interacting with the group in question. The GM and player may agree to award this talent when appropriate to the storyline. This talent may be removed with an Elite Advance and the approval of the GM if the player has taken suitable actions to earn the trust of the group."
+   ],
+   "groups": "Academics, Adepta Sororitas, Adeptus Arbites, Adeptus Mechanicus, Administratum, Astropaths, Ecclesiarchy, Feral Worlders, Government, Hivers, Imperial Guard, Imperial Navy, Inquisition, Middle Class, Military, Nobility, Underworld, Void Born, Workers."
+  },
+  {
+   "name": "Peer",
+   "page": 147,
+   "text": [
+    "As with Good Reputation, the Talent Group for Peer should be expanded to include all the requisite organizations for your campaign. By creative use of the Peer and Rival talents, you and your players can set up dynamic conflicts between power groups within or without their number."
+   ]
+  },
+  {
+   "name": "Enemy",
+   "page": 147,
+   "text": [
+    "The opposite of Good Reputation (see page 116 in the Dark Heresy Rulebook), you are particularly despised by a specific social group or organization. You suffer an additional –10 penalty to Fellowship Tests when dealing with this group. This talent is cumulative with the Rival talent, for a total –20 penalty. The GM and player may agree to award this talent when appropriate to the adventure or campaign. This talent can be removed with an Elite Advance and the approval of the GM if the Acolyte has redeemed herself with the group in question."
+   ],
+   "groups": "Academics, Adepta Sororitas, Adeptus Arbites, Adeptus Mechanicus, Administratum, Astropaths, Ecclesiarchy, Feral Worlders, Government, Hivers, Imperial Guard, Imperial Navy, Inquisition, Middle Class, Military, Nobility, Underworld, Void Born, Workers"
+  },
+  {
+   "name": "Hatred",
+   "page": 148,
+   "text": [
+    "This is another talent where the reversal of the standard groups can lead to interesting situations and excellent roleplaying opportunities. If a faction of the Inquisition or Imperial organisation wrongs the Acolyte during the course of a scenario, make the appropriate Hatred talent available to them after the session. They needn’t accept the offer if they’re willing to forgive, but should they desire revenge…"
+   ]
+  },
+  {
+   "name": "Rite of Awe",
+   "page": 148,
+   "text": [
+    "Radical Tech-Priests may choose an alternate use of this talent before they begin the liturgy. Instead of the normal effect, you can choose to receive a +10 bonus to your next Command or Intimidate Test on any target(s) within the area of effect."
+   ]
+  },
+  {
+   "name": "Rite of Fear",
+   "page": 148,
+   "text": [
+    "Before beginning the rite, the Tech-Priest may choose this alternate effect: he receives a +10 bonus to his next Interrogation or Intimidate Test on any individual(s) within the 50m radius."
+   ]
+  },
+  {
+   "name": "Unremarkable",
+   "page": 148,
+   "text": [
+    "In the shadow war, this talent becomes doubly effective, as the –20 penalty applies to all tests involving observation of you and study of your habits. However, outside your inner circle of companions, others may not recall enough about your looks or persona to effectively counter those imitating you!"
+   ]
   },
   {
    "name": "Sorcerer",
@@ -80,6 +216,14 @@
     "In manifesting their powers, many sorcerers practice some form of self-mutilation in order to further augment and empower their incantations with their own suffering and bodily sacrifice. Each time an arcana is unsuccessfully manifested, the sorcerer with this talent can opt to re-roll the dice at the cost of inflicting 1d5 Damage on themselves (Armour, Toughness Bonus, and other protections do not apply to this Damage). An unfortunate side-effect is that it leaves the sorcerer’s flesh a mangled mess of cuts and wounds in a state of constant recovery and open to infection. As a result, the sorcerer suffers –20 to resist the effects of diseases and poisons, and if wounded by a Toxic weapon, he suffers an additional 1d10 points of damage with no reduction from his Armour or Toughness Bonus."
    ],
    "prerequisites": "Sorcerer."
+  },
+  {
+   "name": "Touched by The Fates",
+   "page": 231,
+   "text": [
+    "The NPC has a number of Fate Points equal to half his Willpower Bonus (rounding up). He may use these Fate Points in exactly the same way as Player Characters and may even “burn” a Fate Point to survive death and destruction (if possible), although this should always happen “off camera.” If in any given situation the NPC would be defeated and the scenario resolved in the Acolytes’ favour, the NPC will return another day (probably for revenge!). In addition, the rules for Righteous Fury also apply to this NPC."
+   ],
+   "prerequisites": "Limited to Non-Player Characters with free will; may not be applied to daemons and other non-living creatures."
   }
  ]
 }

@@ -1,0 +1,26 @@
+---
+title: "Corsair Jetpack Mastery"
+slug: corsair-jetpack-mastery
+type: talent
+created: 2026-12-22
+updated: 2026-12-22
+lines: [rt]
+tags: [talent, line-rt, fan-made]
+authority: fan
+sources:
+  - "rt/rt-fear-and-loathing-1-5-2 p26"
+---
+
+# Corsair Jetpack Mastery
+
+## Requirements by game line
+
+| Source | Page | Prerequisites |
+|---|---|---|
+| RT Fear and Loathing 1.5.2 | 26 | — |
+
+## Rules text
+
+The Corsair has mastered the art of the Corsair Jetpack, granting him unprecedented control as he surges through the air. The Corsair gains an additional Move action while wearing a Corsair Jetpack. Essentially, the Corsair may move into combat, perform an attack, and move out of combat into cover.
+
+_Source: RT Fear and Loathing 1.5.2, p. 26_

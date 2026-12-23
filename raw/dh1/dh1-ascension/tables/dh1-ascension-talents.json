@@ -607,6 +607,14 @@
     "Due to extensive training in unarmed combat, the Throne Agent’s unarmed combat attacks do 1d10–3 (+SB) I Damage instead of 1d5–3. Because of his advanced training against both armed and unarmed foes, he does not count as Unarmed, as defined on page 199 of the Dark Heresy Rulebook, when making attacks against armed opponents. The character’s attacks still count as having the Primitive quality."
    ],
    "prerequisites": "Weapons Skill 35, Agility 35"
+  },
+  {
+   "name": "Touched by the Fates",
+   "page": 197,
+   "text": [
+    "The NPC has a number of Fate Points equal to half his Willpower Bonus (rounding up). He may use these Fate Points in exactly the same way as Player Characters and may even ‘burn’ a Fate Point to survive death and destruction at the GM’s discretion. The NPC also benefits from the rules for Righteous Fury."
+   ],
+   "prerequisites": "Non-player Characters only (they must have free will) and may not applied to Daemons and other non-living creatures."
   }
  ]
 }

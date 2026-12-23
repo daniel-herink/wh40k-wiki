@@ -1,0 +1,26 @@
+---
+title: "Dispersed Formation"
+slug: dispersed-formation
+type: talent
+created: 2026-12-22
+updated: 2026-12-22
+lines: [rt]
+tags: [talent, line-rt, fan-made]
+authority: fan
+sources:
+  - "rt/rt-the-fringe-is-yours p8"
+---
+
+# Dispersed Formation
+
+## Requirements by game line
+
+| Source | Page | Prerequisites |
+|---|---|---|
+| RT The Fringe is Yours | 8 | — |
+
+## Rules text
+
+The Harlequin may use their full move rather than half move to determine if they may dodge Blasts.
+
+_Source: RT The Fringe is Yours, p. 8_

@@ -28,8 +28,4 @@ When firing any melta weapon (such as an inferno pistol, meltagun, and multi-mel
 
 _Source: OW Hammer of The Emperor, p. 101_
 
-### Rogue Trader
-
-When firing any Melta weapon, this character counts its Range as being increased by a number of meters equal to two times his Ballistic Skill Bonus.
-
-_Source: RT Fear and Loathing 1.5.2, p. 63_
+Reprinted in shorter form in RT Fear and Loathing 1.5.2 p. 63 (fan-made).

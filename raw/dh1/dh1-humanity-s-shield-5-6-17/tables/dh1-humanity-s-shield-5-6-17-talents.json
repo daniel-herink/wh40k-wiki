@@ -1,0 +1,206 @@
+{
+ "slug": "dh1-humanity-s-shield-5-6-17",
+ "talents": [
+  {
+   "name": "Follow Through",
+   "page": 67,
+   "text": [
+    "The Brawler is able to throw their entire body behind any swing, giving all melee attacks a +2 Armor Penetration."
+   ],
+   "prerequisites": "Crushing Blow"
+  },
+  {
+   "name": "Melee Weapon Training (Improvised)",
+   "page": 67,
+   "text": [
+    "The Brawler treats anything that can be wielded as a weapon as a club (see the Dark Heresy Core Rulebook)."
+   ]
+  },
+  {
+   "name": "Weapon Mastery",
+   "page": 67,
+   "text": [
+    "The Brawler is so skilled in wielding melee weapons that none of them count as Primitive for the purposes of Armor reduction and they gain an additional +2 Damage."
+   ],
+   "prerequisites": "Crushing Blow, Melee Weapon Training (Improvised)"
+  },
+  {
+   "name": "Acrobatic Avoidance",
+   "page": 69,
+   "text": [
+    "The Breacher knows how best to get out of the radius of explosions. When making a Dodge test to avoid an explosive, first make a Challenging (+0) Acrobatics Test. This increases the number of spaces the Breacher may dodge out of a blast."
+   ],
+   "prerequisites": "Acrobatics +10, Demolition +10, Dodge"
+  },
+  {
+   "name": "Precise Detonation",
+   "page": 69,
+   "text": [
+    "The Breacher makes a Challenging (+0) Demolitions Test before throwing or placing an explosive. If successful, the explosive gains +1 Damage and +1 Penetration for each degree of success when it is set off (if thrown) and +2 damage and +1 Penetration for each degree when it is set off (if placed)."
+   ],
+   "prerequisites": "Demolitions +20"
+  },
+  {
+   "name": "Shockwave Enhancement",
+   "page": 69,
+   "text": [
+    "The Breacher treats all Blast Radii as 2 greater than listed."
+   ],
+   "prerequisites": "Demolition +20, Precise Detonation"
+  },
+  {
+   "name": "Leadership Unquestioned",
+   "page": 70,
+   "text": [
+    "The choice selected with the Destined to Lead talent now extends to a range of 2*Fellowship Bonus in meters and is an Easy (+10) Test."
+   ],
+   "prerequisites": "Destined to Lead"
+  },
+  {
+   "name": "Undaunted Presence",
+   "page": 70,
+   "text": [
+    "The choice selected with the Powerful Presence talent now grants +15 or -15 instead of +10 or -10."
+   ],
+   "prerequisites": "Powerful Presence"
+  },
+  {
+   "name": "Leadership Eternal",
+   "page": 72,
+   "text": [
+    "The choice Selected with the Destined to Lead talent now extends to a range of 3*Fellowship Bonus in meters and is now a Very Easy (+20) Test."
+   ],
+   "prerequisites": "Leadership Unquestioned"
+  },
+  {
+   "name": "Radiant Presence",
+   "page": 72,
+   "text": [
+    "The choice selected with the Powerful Presence talent now grants +20 or -20 instead of +15 or -15"
+   ],
+   "prerequisites": "Undaunted Presence"
+  },
+  {
+   "name": "Leadership Exemplified",
+   "page": 73,
+   "text": [
+    "The choice selected with the Destined to Lead talent now extends to a range of 5*Fellowship Bonus in meters and may be performed as a Free Action."
+   ],
+   "prerequisites": "Leadership Eternal."
+  },
+  {
+   "name": "Unrelenting Presence",
+   "page": 73,
+   "text": [
+    "The choice selected with Powerful Presence may now be used twice per round (or strategic round if space combat)."
+   ],
+   "prerequisites": "Radiant Presence"
+  },
+  {
+   "name": "Destined to Lead (Choose One)",
+   "page": 75,
+   "text": [
+    "Inspire the Masses: As a half action, the Commissar may make a Challenging (+0) Command Test to allow all characters in a radius of Fellowship Bonus meters an immediate re-roll on a fear test with a +5 bonus +5 for every degree of success. The Commissar may spend a Fate point to remove fear from a number of targets equal to their Fellowship Bonus (Including themselves). This action may be undertaken even if the Commissar suffering a Fear effect, and is taken before any actions Fear forces."
+   ]
+  },
+  {
+   "name": "Powerful Presence (Choose One)",
+   "page": 75,
+   "text": [
+    "Inspiring Leader: Once per round as a Free Action (or strategic round if space combat), choose one character. That character gains +10 to the next action of their choice. This bonus must be used before the Commissar’s next turn.",
+    "Indomitable Presence: Once per round as a free action (or strategic round if space combat), the Commissar may choose one enemy. That enemy gains -10 to the next action of the Commissar’s choice. This must be used before the Commissar’s next turn."
+   ]
+  },
+  {
+   "name": "Medical Adaptability",
+   "page": 77,
+   "text": [
+    "The Medic is incredibly capable at keeping things sanitary in even the most frightful conditions. The Medic cannot ever take a penalty lower than -10 on any Medicae Test (-20 if using Ascension)."
+   ],
+   "prerequisites": "Medicae +10"
+  },
+  {
+   "name": "Medical Miracle",
+   "page": 77,
+   "text": [
+    "The Medic now treats all patients he treats as Lightly Wounded. If the patient already counts as lightly wounded, they instead heal an additional number of wounds equal to their Intelligence Bonus."
+   ],
+   "prerequisites": "Medicae +20"
+  },
+  {
+   "name": "Surgical Expertise",
+   "page": 77,
+   "text": [
+    "The Medic has learned and mastered the art of surgery. Whenever they use Medicae to treat Critical Wounds, they may be treated as normal wounds for the purpose of determining how many are restored. This also removes any critical effects (provided limbs are available to be reattached, skin is able to be sewn up, etc.)."
+   ],
+   "prerequisites": "Master Chirurgeon"
+  },
+  {
+   "name": "Machine Spirit’s Grace",
+   "page": 79,
+   "text": [
+    "Make a Challenging (+0) Drive or Pilot Test. All those aboard gain a 5+(5*Degrees of Success) bonus to their next attack or avoidance roll."
+   ],
+   "prerequisites": "Drive (Ground Vehicle,Hover Vehicle, Walker), Pilot (Civilian, Military, Spacecraft)"
+  },
+  {
+   "name": "One with the Chassis",
+   "page": 79,
+   "text": [
+    "The Operator no longer factors in a vehicle’s Size Modifier to pilot or drive checks."
+   ],
+   "prerequisites": "Drive (Ground Vehicle,Hover Vehicle, Walker), Pilot (Civilian, Military, Spacecraft)"
+  },
+  {
+   "name": "Duck and Cover!",
+   "page": 83,
+   "text": [
+    "When a target is affected by the Watch Your Backs! Talent, they may re-roll one Dodge or Acrobatics test per round."
+   ]
+  },
+  {
+   "name": "Logistical Mastery",
+   "page": 83,
+   "text": [
+    "When attempting to obtain additional equipment with the Work the System Talent, success grants additional funds equal to 200+200*(Degrees of Success)."
+   ]
+  },
+  {
+   "name": "Watch Your Backs!",
+   "page": 84,
+   "text": [
+    "As a half action make a Challenging (+0) Command Test, the Sergeant grants to a number of targets equal to his Fellowship Bonus a bonus to Dodge equal to 5+(5*Degrees of Success)."
+   ]
+  },
+  {
+   "name": "Work the System",
+   "page": 84,
+   "text": [
+    "Sergeants are skilled at working under commanders and getting the job done no matter their disposition. Before any mission, the Sergeant may make a Challenging (+0) Blather test to fool the Imperial Bureaucracy, fast talk a superior, or convince a Guard Armorer. If successful, they gain a number of credits equal to 50+(50*Degrees of Success) to spend on additional equipment for their squad."
+   ]
+  },
+  {
+   "name": "Armor Piercing Accuracy",
+   "page": 86,
+   "text": [
+    "All weapons with the Accurate Quality are treated as though they have +2 Armor Penetration, which stacks with modifications and ammo types."
+   ],
+   "prerequisites": "Mighty Shot, Crack Shot, Sharpshooter"
+  },
+  {
+   "name": "Consistent Grouping",
+   "page": 86,
+   "text": [
+    "All weapons with the Accurate Quality treat any damage die that rolls than a 3 as a 3."
+   ],
+   "prerequisites": "Mighty Shot, Crack Shot, Sharpshooter"
+  },
+  {
+   "name": "Enhanced Accuracy",
+   "page": 86,
+   "text": [
+    "Weapons with the Accurate Quality now grant an additional 1d10 damage per 2 degrees of success, up to a maximum of 2d10 bonus damage."
+   ]
+  }
+ ]
+}

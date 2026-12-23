@@ -8,6 +8,7 @@ lines: [dh1, rt, dw]
 tags: [talent, line-dh1, line-rt, line-dw]
 sources:
   - "dh1/dh1-core-rulebook p122"
+  - "dh1/dh1-the-radical-s-handbook p148"
   - "rt/rt-corerulebook p106"
   - "dw/dw-corerulebook p126"
 ---
@@ -19,6 +20,7 @@ sources:
 | Source | Page | Prerequisites |
 |---|---|---|
 | DH1 Core Rulebook | 122 | Tech-Priest (Respirator Unit) |
+| DH1 The Radical's Handbook | 148 | — |
 | RT Core Rulebook | 106 | Explorator |
 | DW Core Rulebook | 126 | Mechanicus or Techmarine Implants |
 
@@ -27,6 +29,12 @@ sources:
 You may recite an infrasonic liturgy that causes awe and fear. All humans within a 50 metre radius regardless of their ability to hear, feel a sense of dread and religious guilt. Alongside these emotional effects, all humans take a –10 penalty to their next Skill Test. Characters may make a Willpower Test to shake off these effects. Whilst incanting the rite, you may not talk on any additional frequency. The rite is two minutes long, and it is considered very bad form to break off incantations at any point within the liturgy. Note that humans without auditory implants cannot hear infrasonic sound, and thus will assume you are not speaking.
 
 _Source: DH1 Core Rulebook, p. 122_
+
+### Dark Heresy (1st ed.) – The Radical's Handbook
+
+Radical Tech-Priests may choose an alternate use of this talent before they begin the liturgy. Instead of the normal effect, you can choose to receive a +10 bonus to your next Command or Intimidate Test on any target(s) within the area of effect.
+
+_Source: DH1 The Radical's Handbook, p. 148_
 
 ### Rogue Trader
 

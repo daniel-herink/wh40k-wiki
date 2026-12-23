@@ -2,6 +2,14 @@
  "slug": "rt-edgeoftheabyss",
  "talents": [
   {
+   "name": "TOUCHED BY THE FATES",
+   "page": 51,
+   "text": [
+    "The NPC has a number of Fate Points equal to half his Willpower Bonus (rounding up). He may use these Fate Points in the exact same way as an Explorer, and may even “burn” a Fate Point to survive death and destruction. In addition, the rules for Righteous Fury apply to this character."
+   ],
+   "prerequisites": "Non-player Characters only, must have free will, may not be applied to Daemons or other nonliving creatures."
+  },
+  {
    "name": "Sorcerer",
    "page": 86,
    "text": [

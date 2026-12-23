@@ -4,10 +4,11 @@ slug: versatile-shooter
 type: talent
 created: 2026-12-22
 updated: 2026-12-22
-lines: [ow]
-tags: [talent, line-ow]
+lines: [rt, ow]
+tags: [talent, line-rt, line-ow]
 sources:
   - "ow/ow-hammer-of-the-emperor p106"
+  - "rt/rt-fear-and-loathing-1-5-2 p8"
 ---
 
 # Versatile Shooter
@@ -17,6 +18,7 @@ sources:
 | Source | Page | Tier | Prerequisites | Aptitudes |
 |---|---|---|---|---|
 | OW Hammer of The Emperor | 106 | 3 | Sharpshooter, Target Selection | Ballistic Skill, Finesse |
+| RT Fear and Loathing 1.5.2 | 8 | — | — | — |
 
 ## Rules text
 
@@ -25,3 +27,9 @@ This character has honed his ability with single-shot weapons to the point that 
 When firing a single shot from a single Pistol, Heavy, or Vehicle weapon with the Accurate Quality and while benefitting from an Aim Action, this character treats that weapon as if it was a Basic weapon for the purposes inflicting additional Damage for additional Degrees of Success on his Ballistic Skill Test (see the Accurate Quality on page 169 of the Only War Core Rulebook).
 
 _Source: OW Hammer of The Emperor, p. 106_
+
+### Rogue Trader
+
+When firing a single shot from a single Pistol, Heavy, or Vehicle weapon with the Accurate Quality and while benefitting from an Aim Action, this character treats that weapon as if it was a Basic weapon for the purposes inflicting additional Damage for additional Degrees of Success on his Ballistic Skill Test.
+
+_Source: RT Fear and Loathing 1.5.2, p. 8_

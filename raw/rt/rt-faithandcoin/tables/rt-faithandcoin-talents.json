@@ -56,6 +56,14 @@
     "In battle, this Explorer is a blazing pyre of the Emperor’s wrath, smiting the enemies of humanity while crying out terrible words of detestation to inspire his allies to greater and greater acts of violence. Whenever this Explorer inflicts Righteous Fury upon a foe, he may spend a Fate Point and make a Challenging (+0) Fellowship Test. If he succeeds, allies within 30 metres inflict additional Damage equal to his Fellowship Bonus when attacking that foe until the beginning of the Explorer’s next Turn."
    ],
    "prerequisites": "Litany of Hate, Rage of the Zealot"
+  },
+  {
+   "name": "CONVINCING RHETORIC",
+   "page": 80,
+   "text": [
+    "This Explorer’s practiced speech is carefully crafted, helping him to turn allies to his cause through carefully calculated appeals to emotion and reason alike. This character may use his Intelligence Characteristic in place of his Fellowship Characteristic for Charm, Command, Blather, Performer (Storyteller) Tests."
+   ],
+   "prerequisites": "Common Lore (Any One), Scholastic Lore (Any One), Trade (Any One), Total Recall"
   }
  ]
 }

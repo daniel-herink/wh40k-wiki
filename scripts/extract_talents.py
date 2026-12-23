@@ -18,7 +18,7 @@ from pathlib import Path
 RANGES = {      # slug: [(first page, last page, "all" | "label")]
     "dh1-core-rulebook": [(114, 123, "all")],
     "dh1-ascension": [(105, 123, "label")],
-    "dh1-blood-of-martyrs": [(104, 108, "all")],
+    "dh1-blood-of-martyrs": [(104, 112, "all")],
     "dh1-disciples-of-the-dark-gods": [(27, 27, "label")],
     "dh1-the-lathe-worlds": [(57, 58, "label")],
     "dh2-core-rulebook": [(89, 90, "all"), (93, 93, "all"), (124, 134, "all")],
@@ -49,6 +49,11 @@ SKIP = {"talent descriptions", "specialist talents", "powers within and without"
 # A talent outside RANGES is a box on a career page; only its first paragraph is rules text, the next ones are the
 # page's own text. Boxes with more: which paragraphs to keep.
 KEEP = {("dh2-core-rulebook", "warp disruption"): [0, 1],
+        ("dh1-ascension", "touched by the fates"): [0], ("dh1-humanity-s-shield-5-6-17", "radiant presence"): [0],
+        ("dh1-the-radical-s-handbook", "anima aura"): [1], ("dh1-the-radical-s-handbook", "aetheric resonator"): [0],
+        ("dh1-the-radical-s-handbook", "visons of the abyss"): [0], ("dh1-the-radical-s-handbook", "warped psyker"): [0],
+        ("dw-jerichoreach", "tyranid hunter"): [0], ("rt-lure-of-the-expanse", "touched by the fates"): [0],
+        ("rt-stars-of-inequity", "touched by the fates"): [0], ("rt-the-fringe-is-yours", "cybork supremacy"): [0],
         ("dh1-ascension", "ascended psychic power"): [0, 4], ("dh1-the-lathe-worlds", "luminen barrier"): [0],
         ("dh1-ascension", "excommunicate traitoris (talent of reputation and power)"): [0],
         ("bc-tome-of-excess", "horde minion of chaos"): [0, 3],
@@ -147,23 +152,58 @@ def grey_knights(ps) -> list[dict]:
     return out
 
 
+NAMES = json.loads((Path(__file__).resolve().parent.parent / "data/talent_names.json").read_text())
+MARK = "#### \u2020named "        # put in front of a name from NAMES
+STOP = re.compile(r"Special: If The Lathe Worlds|From the Journals of|Should have remembered that semicolon|Profiles? for ")
+
+
+def mark_names(slug: str, ps: list[tuple[int, str]]) -> list[tuple[int, str]]:
+    """Turn each name listed in data/talent_names.json into a heading of its own."""
+    for page, names in NAMES.get(slug, {}).items():
+        for name in names:
+            def bare(q):
+                return plain(q.lstrip("# "))
+            here = [n for n, (p, q) in enumerate(ps) if p == int(page) and not q.startswith(MARK)]
+            same = [n for n in here if bare(ps[n][1]) == plain(name)]
+            n = next((n for n in same if ps[n][1].startswith("#")), same[0] if same else None)
+            if n is None:
+                n = next((n for n in here if ps[n][1].startswith(name + " ")), None)
+            if n is None:
+                n = next((n for n in here if ps[n][1].endswith(" " + name)), None)
+            if n is None:
+                raise SystemExit(f"talent_names.json: {slug} p{page} {name!r} not found")
+            q, head = ps[n][1], (int(page), MARK + name)
+            if bare(q) == plain(name):
+                new = [head]
+            elif q.startswith(name + " "):
+                new = [head, (int(page), q[len(name):].strip())]
+            else:
+                new = [(int(page), q[:-len(name)].strip()), head]
+            ps[n:n + 1] = new
+    return ps
+
+
 def extract(slug: str, md: Path) -> list[dict]:
     ps, out = paragraphs(md), []
     if slug == "dh1-daemon-hunter":
         out += grey_knights(ps)
+    ps = mark_names(slug, ps)
     i = 0
     while i < len(ps):
         page, q = ps[i]
         i += 1
         if not q.startswith("#") and not bare_heading(ps, i - 1):
             continue
-        head = re.sub(r"\s+", " ", q.lstrip("# ")).strip()
+        named = q.startswith(MARK)
+        head = re.sub(r"\s+", " ", q[len(MARK):] if named else q.lstrip("# ")).strip()
         if plain(head) == "new talent:" and i < len(ps) and ps[i][1].startswith("#"):      # the name is the next heading
             head = "New Talent: " + ps[i][1].lstrip("# ")
             i += 1
         said = talent_name(head)
         mode = next((m for a, b, m in RANGES.get(slug, ()) if a <= page <= b), None)
         labelled = i < len(ps) and LABEL.match(ps[i][1])
+        if named:
+            mode = "all"
         if mode == "below" and i + 1 < len(ps) and ps[i + 1][1].startswith("Tier:"):
             mode = "all"
         if not said and not (mode == "all" or (mode == "label" and labelled)) or plain(head) in SKIP | SUB:
@@ -177,13 +217,19 @@ def extract(slug: str, md: Path) -> list[dict]:
                     i += 1
                     continue
                 break
-            if bare_heading(ps, i):
+            if bare_heading(ps, i) or (named and STOP.match(q2)):
                 break
             if q2.startswith(("|", "<!--")) or re.match(r"Table [\dA-Z]+\s*[–—-]\s*\d+", q2) or p2 > page + 1:
                 break
             i += 1
             if not JUNK.match(q2):
                 add(rec, q2)
+        if named and rec["text"] and "prerequisites" not in rec:        # "(Prerequisite: WS 40)", "(WS40, Wrangling +20) The ..."
+            m = re.match(r"\((WS ?\d[^)]*)\)\s*", rec["text"][0])
+            if m:
+                rec["prerequisites"], rec["text"][0] = m[1], rec["text"][0][m.end():]
+        if q.startswith("#") and rec.get("prerequisites", "").endswith(")") and rec["prerequisites"].count(")") > rec["prerequisites"].count("("):
+            rec["prerequisites"] = rec["prerequisites"][:-1]
         key = (slug, plain(rec["name"]))
         if key in PIECES:
             rec = {"name": rec["name"], "page": page, "text": []}
@@ -205,6 +251,8 @@ def extract(slug: str, md: Path) -> list[dict]:
             rec.pop("career", None)
         if key == ("ow-core-rulebook", "sure strike") and "prerequisites" not in rec:      # misprinted label
             rec["prerequisites"] = rec.pop("groups")
+        if key == ("dh1-ascension", "touched by the fates"):      # the next entry's name
+            rec["text"][0] = rec["text"][0].removesuffix(" Improved Natural Weapons (Trait)")
         if rec["text"]:                        # page number run onto the last line
             rec["text"][-1] = re.sub(r"(?<=[.!?]) \d{1,3}$", "", rec["text"][-1])
         out.append(rec)

@@ -9,6 +9,7 @@ tags: [talent, talent-group, line-dh1, line-rt, line-dw]
 sources:
   - "dh1/dh1-core-rulebook p117"
   - "dh1/dh1-ascension p113"
+  - "dh1/dh1-the-radical-s-handbook p147"
   - "rt/rt-corerulebook p100"
   - "rt/rt-hostileacquisitions p48"
   - "rt/rt-the-navis-primer p56"
@@ -25,6 +26,7 @@ aliases: ["Peer (Seceded Worlds) and Good Reputation (Seceded Worlds)"]
 |---|---|---|
 | DH1 Core Rulebook | 117 | Fellowship 50, Peer |
 | DH1 Ascension | 113 | Fellowship 50, Peer (of that group) |
+| DH1 The Radical's Handbook | 147 | — |
 | RT Core Rulebook | 100 | Fellowship 50, Peer |
 | RT hostileacquisitions (as Peer (Seceded Worlds) and Good Reputation (Seceded Worlds)) | 48 | — |
 | RT The Navis Primer | 56 | — |
@@ -53,6 +55,14 @@ You are well respected within your social group or organisation. You gain an add
 _Source: DH1 Ascension, p. 113_
 
 Same text in: DW Core Rulebook p. 120.
+
+### Dark Heresy (1st ed.) – The Radical's Handbook
+
+Though only briefly touched upon in the main rules, Good reputation can apply to radical groups just as easily as it can to more traditional ones. If your players continue to assist a less-than-reputable organisations, fighting fire with fire, allow them to further this relationship with an Elite Advance, though discovery of such a close bond by the wrong people could have dire consequences.
+
+The GM should expand the available Talent Groups from those given in the Dark Heresy rulebook on page 116 to include those both those given for the Rival and Enemy talents below and any appropriate to the campaign. By granting Acolytes a good reputation with the wrong people, such as heretical organizations or cults, they must balance their two circles, which can be quite complex at social gatherings where both may be represented. This can offer a wealth of roleplaying opportunities for your group.
+
+_Source: DH1 The Radical's Handbook, p. 147_
 
 ### Rogue Trader – Core Rulebook
 

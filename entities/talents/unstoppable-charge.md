@@ -4,10 +4,11 @@ slug: unstoppable-charge
 type: talent
 created: 2026-12-22
 updated: 2026-12-22
-lines: [ow]
-tags: [talent, line-ow]
+lines: [rt, ow]
+tags: [talent, line-rt, line-ow]
 sources:
   - "ow/ow-hammer-of-the-emperor p106"
+  - "rt/rt-the-fringe-is-yours p19"
 ---
 
 # Unstoppable Charge
@@ -17,6 +18,7 @@ sources:
 | Source | Page | Tier | Prerequisites | Aptitudes |
 |---|---|---|---|---|
 | OW Hammer of The Emperor | 106 | 2 | Weapon Skill 40, Survival +10 | Fieldcraft, Weapon Skill |
+| RT The Fringe is Yours | 19 | — | WS40, Wrangling +20 | — |
 
 ## Rules text
 
@@ -25,3 +27,9 @@ Experienced Rough Riders are true masters of mounted warfare, often able to end 
 When the character makes a melee attack as part of a Charge Action or a Crushing Charge Mounted Special Action, his attack gains the Felling (X) Quality, where X is equal to half of his Weapon Skill Bonus (rounded up) (see Mounted Combat on page 132). In addition, whenever this character makes a melee attack as part of a Crushing Charge Mounted Special Action, he deals additional Damage equal to his mount’s Strength Bonus.
 
 _Source: OW Hammer of The Emperor, p. 106_
+
+### Rogue Trader
+
+The Scar Veteran and his mount are as one, each supplementing the other in the heat of combat. When the character makes a melee attack as part of a Charge Action, his attack gains the Felling (1) Quality. In addition, whenever this character makes a melee attack when mounted, he deals additional Damage equal to his mount’s Strength Bonus.
+
+_Source: RT The Fringe is Yours, p. 19_

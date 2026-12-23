@@ -1,0 +1,26 @@
+---
+title: "Arcane Vassal"
+slug: arcane-vassal
+type: talent
+created: 2026-12-22
+updated: 2026-12-22
+lines: [rt]
+tags: [talent, line-rt, fan-made]
+authority: fan
+sources:
+  - "rt/rt-the-fringe-is-yours p25"
+---
+
+# Arcane Vassal
+
+## Requirements by game line
+
+| Source | Page | Prerequisites |
+|---|---|---|
+| RT The Fringe is Yours | 25 | — |
+
+## Rules text
+
+Allied psykers within 100m may use the character (the Arcane Vassal) for the purposes of line of sight and distance for their own powers. This requires no action on the part of the Arcane Vassal, and the allied psyker casts the power as normal. If Psychic Phenomena or Perils of the Warp is generated, the result affects the allied psyker only. However, the Arcane Vassal takes wounds equal to the effective Psy Rating used for the power. Try not to get splatted.
+
+_Source: RT The Fringe is Yours, p. 25_

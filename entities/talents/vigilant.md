@@ -4,10 +4,11 @@ slug: vigilant
 type: talent
 created: 2026-12-22
 updated: 2026-12-22
-lines: [ow]
-tags: [talent, line-ow]
+lines: [rt, ow]
+tags: [talent, line-rt, line-ow]
 sources:
   - "ow/ow-hammer-of-the-emperor p106"
+  - "rt/rt-fear-and-loathing-1-5-2 p8"
 ---
 
 # Vigilant
@@ -17,6 +18,7 @@ sources:
 | Source | Page | Tier | Prerequisites | Aptitudes |
 |---|---|---|---|---|
 | OW Hammer of The Emperor | 106 | 1 | Perception 35 | Offence, Perception |
+| RT Fear and Loathing 1.5.2 | 8 | — | — | — |
 
 ## Rules text
 
@@ -25,3 +27,9 @@ This character has a keen eye, and can hold details in his vision without losing
 When using the Overwatch Action, this character may use his Perception Characteristic instead of his Agility Characteristic when determining whether he or his triggering target takes an Action first, as well as for any Opposed Agility Tests that Overwatch calls for him to make.
 
 _Source: OW Hammer of The Emperor, p. 106_
+
+### Rogue Trader
+
+When using the Overwatch Action, this character may use his Perception Characteristic instead of his Agility Characteristic when determining whether he or his triggering target takes an Action first, as well as for any Opposed Agility Tests that Overwatch calls for him to make.
+
+_Source: RT Fear and Loathing 1.5.2, p. 8_

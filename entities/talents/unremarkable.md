@@ -8,6 +8,7 @@ lines: [dh1, rt, bc, ow]
 tags: [talent, line-dh1, line-rt, line-bc, line-ow]
 sources:
   - "dh1/dh1-core-rulebook p123"
+  - "dh1/dh1-the-radical-s-handbook p148"
   - "rt/rt-corerulebook p109"
   - "bc/bc-core-rulebook p134"
   - "bc/bc-tome-of-excess p66"
@@ -21,6 +22,7 @@ sources:
 | Source | Page | Tier | Prerequisites | Aptitudes |
 |---|---|---|---|---|
 | DH1 Core Rulebook | 123 | — | — | — |
+| DH1 The Radical's Handbook | 148 | — | — | — |
 | RT Core Rulebook | 109 | — | — | — |
 | BC Core Rulebook | 134 | 1 | None | — |
 | BC Tome of Excess | 66 | 1 | None | — |
@@ -31,6 +33,12 @@ sources:
 You have a forgettable face and are able to blend in with a crowd. Attempts to notice you when amongst other people or anyone attempting to describe you or recall details about you incurs a –20 penalty.
 
 _Source: DH1 Core Rulebook, p. 123_
+
+### Dark Heresy (1st ed.) – The Radical's Handbook
+
+In the shadow war, this talent becomes doubly effective, as the –20 penalty applies to all tests involving observation of you and study of your habits. However, outside your inner circle of companions, others may not recall enough about your looks or persona to effectively counter those imitating you!
+
+_Source: DH1 The Radical's Handbook, p. 148_
 
 ### Rogue Trader
 

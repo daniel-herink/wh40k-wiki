@@ -1,0 +1,26 @@
+---
+title: "Logistical Mastery"
+slug: logistical-mastery
+type: talent
+created: 2026-12-22
+updated: 2026-12-22
+lines: [dh1]
+tags: [talent, line-dh1, fan-made]
+authority: fan
+sources:
+  - "dh1/dh1-humanity-s-shield-5-6-17 p83"
+---
+
+# Logistical Mastery
+
+## Requirements by game line
+
+| Source | Page | Prerequisites |
+|---|---|---|
+| DH1 Humanity's Shield (5-6-17) | 83 | — |
+
+## Rules text
+
+When attempting to obtain additional equipment with the Work the System Talent, success grants additional funds equal to 200+200*(Degrees of Success).
+
+_Source: DH1 Humanity's Shield (5-6-17), p. 83_

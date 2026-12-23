@@ -1,0 +1,26 @@
+---
+title: "Forceful Presence"
+slug: forceful-presence
+type: talent
+created: 2026-12-22
+updated: 2026-12-22
+lines: [rt]
+tags: [talent, line-rt, fan-made]
+authority: fan
+sources:
+  - "rt/rt-the-fringe-is-yours p40"
+---
+
+# Forceful Presence
+
+## Requirements by game line
+
+| Source | Page | Prerequisites |
+|---|---|---|
+| RT The Fringe is Yours | 40 | — |
+
+## Rules text
+
+As a Full Action, the character makes a Challenging (+0) Intimidate or Difficult (-10) Charm test. If the character succeeds, enemies firing at the character suffer a penalty of 5x Degrees of Success to their Ballistic Skill tests. Weapon Skill tests are unaffected.
+
+_Source: RT The Fringe is Yours, p. 40_

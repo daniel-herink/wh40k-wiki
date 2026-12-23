@@ -8,6 +8,7 @@ lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [talent, talent-group, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
   - "dh1/dh1-ascension p113"
+  - "dh1/dh1-the-radical-s-handbook p147"
   - "rt/rt-corerulebook p98"
   - "rt/rt-the-navis-primer p56"
   - "rt/rt-intothestorm p65"
@@ -24,6 +25,7 @@ sources:
 | Source | Page | Tier | Prerequisites | Aptitudes |
 |---|---|---|---|---|
 | DH1 Ascension | 113 | — | — | — |
+| DH1 The Radical's Handbook | 147 | — | — | — |
 | RT Core Rulebook | 98 | — | — | — |
 | RT The Navis Primer | 56 | — | — | — |
 | RT intothestorm | 65 | — | — | — |
@@ -35,6 +37,7 @@ sources:
 ## Specialisations
 
 - **DH1 Ascension:** Academics, Adeptus Arbites, Adeptus Astartes, Adeptus Mechanicus, Adepta Sororitas, Adeptus Titanicus, Administratum, Astropaths, Chartist Captains, Cult (specific), Death Worlders, Ecclesiarchy, Enforcers, Feral Worlders, Government, Hivers, Imperial Guard, Imperial Navy, Inquisition, Middle Class, Military, Navigators, Nobility, Officio Assassinorum, PDF, Pilgrims, Planet (specific), Recidivist Organisation (specific), Rogue Trader, Underworld, Void Born, Workers
+- **DH1 The Radical's Handbook:** Academics, Adepta Sororitas, Adeptus Arbites, Adeptus Mechanicus, Administratum, Astropaths, Ecclesiarchy, Feral Worlders, Government, Hivers, Imperial Guard, Imperial Navy, Inquisition, Middle Class, Military, Nobility, Underworld, Void Born, Workers
 - **RT Core Rulebook:** Academics, Adepta Sororitas, Adeptus Arbites, Adeptus Mechanicus, Administratum, Astropaths, Ecclesiarchy, Government, Imperial Guard, Imperial Navy, Inquisition, Military, Navigators, Nobility, Rogue Trader, Underworld, Workers
 - **RT The Navis Primer:** Bad Moons, Blood Axes, Death Skulls, Evil Suns, Goffs, Snakebites, Mekboyz, Painboyz, Runtherdz, Freebooterz
 - **RT intothestorm:** Bad Moons, Blood Axes, Death Skulls, Evil Suns, Goffs, Snakebites, Mekboys, Painboys, Runtherdz, Freebooterz
@@ -49,7 +52,7 @@ The opposite of Good Reputation, you are particularly despised by a specific soc
 
 _Source: DH1 Ascension, p. 113_
 
-Same text in: RT Core Rulebook p. 98.
+Same text in: DH1 The Radical's Handbook p. 147; RT Core Rulebook p. 98.
 
 ### Rogue Trader
 

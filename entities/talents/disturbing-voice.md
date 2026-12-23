@@ -8,6 +8,7 @@ lines: [dh1, rt, dw, bc, ow]
 tags: [talent, line-dh1, line-rt, line-dw, line-bc, line-ow]
 sources:
   - "dh1/dh1-core-rulebook p115"
+  - "dh1/dh1-the-radical-s-handbook p147"
   - "rt/rt-corerulebook p97"
   - "dw/dw-corerulebook p117"
   - "bc/bc-core-rulebook p123"
@@ -22,6 +23,7 @@ sources:
 | Source | Page | Tier | Prerequisites | Aptitudes |
 |---|---|---|---|---|
 | DH1 Core Rulebook | 115 | — | — | — |
+| DH1 The Radical's Handbook | 147 | — | — | — |
 | RT Core Rulebook | 97 | — | — | — |
 | DW Core Rulebook | 117 | — | — | — |
 | BC Core Rulebook | 123 | 1 | None | — |
@@ -33,6 +35,12 @@ sources:
 You have a sinister and upsetting voice. This may be due to infrasonic cadences produced by a vox synthesiser, interrogation training or just an inborn air of malice. You gain +10 bonus to all Intimidate or Interrogation Tests when you use your voice. You take a –10 penalty to Fellowship Tests when dealing with persons who are likely to be off put by your manner (psykers, small children, nervous Grox and so on).
 
 _Source: DH1 Core Rulebook, p. 115_
+
+### Dark Heresy (1st ed.) – The Radical's Handbook
+
+Cult leaders motivate their flock by fear far more frequently than by example, and while most Acolytes don’t use these techniques, they can be rewarding for those adept at these methods. This talent grants a +10 bonus to Command tests if the Acolyte has intimidated the individual or group in the past.
+
+_Source: DH1 The Radical's Handbook, p. 147_
 
 ### Rogue Trader
 

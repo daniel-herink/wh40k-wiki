@@ -1,0 +1,26 @@
+---
+title: "Entropic Scarabs"
+slug: entropic-scarabs
+type: talent
+created: 2026-12-22
+updated: 2026-12-22
+lines: [rt]
+tags: [talent, line-rt, fan-made]
+authority: fan
+sources:
+  - "rt/rt-fear-and-loathing-1-5-2 p36"
+---
+
+# Entropic Scarabs
+
+## Requirements by game line
+
+| Source | Page | Prerequisites |
+|---|---|---|
+| RT Fear and Loathing 1.5.2 | 36 | — |
+
+## Rules text
+
+The Triarch Praetorian’s weapons swarm with tiny scarabs, which consume enemy armor. The armor of enemies hit by the Praetorian’s attacks loses 1d10 AP, and the environmental sealing trait if it had it.
+
+_Source: RT Fear and Loathing 1.5.2, p. 36_

@@ -2,6 +2,618 @@
  "slug": "rt-the-fringe-is-yours",
  "talents": [
   {
+   "name": "HARLEQUIN WEAPON TRAINING",
+   "page": 8,
+   "text": [
+    "The Harlequin trains with the weapons of their troupe. This comprises Exotic Weapon Training (Shuriken), Exotic Weapon Training (Harlequin Weaponry), and Exotic Weapon Training (Fusion)."
+   ]
+  },
+  {
+   "name": "BLADESTORM",
+   "page": 8,
+   "text": [
+    "When the Harlequin scores Righteous Fury while wielding a Shuriken weapon of any kind, damage rolls are resolved at Pen 12 instead of the weapon’s normal Penetration value for that hit."
+   ]
+  },
+  {
+   "name": "DISPERSED FORMATION",
+   "page": 8,
+   "text": [
+    "The Harlequin may use their full move rather than half move to determine if they may dodge Blasts."
+   ]
+  },
+  {
+   "name": "RISING CRESCENDO",
+   "page": 8,
+   "text": [
+    "When performing any type of movement action or charge, Harlequins may move an additional number of meters equal to the value of their unmodified Agility Bonus. Furthermore, the Harlequin may Charge according to their Run distance."
+   ]
+  },
+  {
+   "name": "CEGORACH’S JEST",
+   "page": 8,
+   "text": [
+    "A Harlequin may make the Disengage Action as a",
+    "Half Action, and may perform a full move rather than a half move as part of the Action. If they spend a Fate Point as part of the action, they may then perform a Ranged Attack action of their choice, but only against the enemy they Disengaged from."
+   ]
+  },
+  {
+   "name": "MURDEROUS SPECTACLE",
+   "page": 9,
+   "text": [
+    "When the Harlequin performs a Charge action, he may spend a Fate Point. If he does so, his melee weapon improves its damage characteristic by 1d10. This cannot bring a melee weapon to perform more than three damage die."
+   ]
+  },
+  {
+   "name": "DRAMATIC ENTRANCE",
+   "page": 9,
+   "text": [
+    "When an ally within Full Move range of the Harlequin is the target of a Charge action, or the enemy decides to be cute and WALK into melee, the Harlequin may, as a Reaction, immediately perform a Full Move action to bring him adjacent to the targeted ally."
+   ]
+  },
+  {
+   "name": "TORMENTS OF THE FIERY PIT",
+   "page": 9,
+   "text": [
+    "At the start of their round, the Harlequin may spend a Fate Point. If they do so, they may add their Weapon Skill bonus to damage inflicted, and may perform an additional attack in melee combat, stacking with talents that grant additional attacks, until the start of their next turn."
+   ]
+  },
+  {
+   "name": "PRISMATIC BLUR",
+   "page": 9,
+   "text": [
+    "When the Harlequin performs the Run action, they gain a PR60 Defensive Field, that does not overload under normal conditions, representing accelerated holo-fields, until the start of their next round."
+   ]
+  },
+  {
+   "name": "BALANCED FINESSE",
+   "page": 9,
+   "text": [
+    "When wielding a melee weapon with the Balanced quality, the Harlequin may substitute their Agility Bonus for their Strength bonus for melee damage. After all, synth-muscle grafts on a Harlequin would just look silly! However, all strength-based tests made by the Harlequin are at a -10 penalty."
+   ]
+  },
+  {
+   "name": "BLADE DANCER",
+   "page": 9,
+   "text": [
+    "When armed with two single-handed melee weapons with the Balanced Quality, the character reduces the penalties for Two-Weapon Fighting (see page 252)",
+    "by 10 (so –20 would drop to –10). If taken with the Ambidextrous Talent, this drops the penalty to +0."
+   ],
+   "prerequisites": "WS 40, TWW(Melee)"
+  },
+  {
+   "name": "HEROES’ PATH",
+   "page": 9,
+   "text": [
+    "The Harlequin may spend a Fate Point. If he does so, he gains the Unnatural Speed trait, and gains a bonus equal to 5x his Willpower Bonus to perform the Charge action, until the start of his next round."
+   ]
+  },
+  {
+   "name": "NO PRICE TOO STEEP",
+   "page": 9,
+   "text": [
+    "If the Harlequin is forced to burn fate to live, he may immediately make a single Melee Standard Attack with any weapon he is wielding before resolving the lost fate point. If the target of his attacks are touched by Chaos, they may add their Willpower Skill bonus to damage inflicted, and may perform an additional attack in melee combat, stacking with talents that grant additional attacks, before resolving the Fate Point."
+   ]
+  },
+  {
+   "name": "AVATAR",
+   "page": 9,
+   "text": [
+    "The Harlequin may spend a Fate Point to grant a bonus of 5x the Harlequin’s Fellowship Bonus to an ally’s next Fellowship-based test. Furthermore, when the Harlequin spends a Fate Point to activate the effects of a Talent, Trait, or Ability, roll 1d10. On a 9+, the Harlequin may choose to have the effect occurs, but the Fate Point does not count as spent."
+   ]
+  },
+  {
+   "name": "THE LAUGHING GOD’S BLESSING",
+   "page": 9,
+   "text": [
+    "The Harlequin has reached the point where the influence of the Laughing God can be keenly felt, his voice guiding the Harlequin’s tongue, his hand holding the Harlequin’s soul. The Harlequin may spend a Fate Point to automatically succeed on any Fellowshipbased test, with degrees of success equal to the Harlequin’s Fellowship Bonus."
+   ]
+  },
+  {
+   "name": "PRETERNATURAL SPEED",
+   "page": 9,
+   "text": [
+    "The Harlequin may use the Swift Attack and Lightning Attack actions as a Half Action, or as part of a Charge Action."
+   ]
+  },
+  {
+   "name": "CHAMPION SPAWNING",
+   "page": 18,
+   "text": [
+    "The character’s spawning was especially significant. Perhaps all the character’s spawn brothers were a unique color, or perhaps the character was the only member of his spawning. Either way, the character is marked for greatness. Enemies attempting a Charge Action against the character must make a Challenging (+0) Willpower test. If this test is failed, the enemy gains no benefits from the Charge Action (such as bonus to hit or bonus damage)."
+   ],
+   "prerequisites": "Rank 1 Only"
+  },
+  {
+   "name": "PREDATORY FIGHTER",
+   "page": 18,
+   "text": [
+    "The Scar Veteran’s battle frenzy comes to the fore in the most pitched of mortal combats. Whenever the character succeeds on a WS test with 4 or more Degrees of Success, he may immediately perform another attack in melee combat, stacking with talents that grant additional attacks. This attack may not",
+    "generate further attacks. However, to leave a melee combat, the character must make a Hard (-20) Willpower Test."
+   ],
+   "prerequisites": "WS 30"
+  },
+  {
+   "name": "SACRED DUTY",
+   "page": 19,
+   "text": [
+    "The Scar Veteran becomes adept at using his own body as a shield to guard his allies. Use of the Guardian Talent requires only a half action instead of a full action. However, the remaining half action may only be used to activate the Guardian talent again on a separate target."
+   ],
+   "prerequisites": "Guardian"
+  },
+  {
+   "name": "SKILLED RIDER",
+   "page": 19,
+   "text": [
+    "The Scar Veteran becomes more adept at controlling his mount, and recovering from mishaps. If the character would be thrown or forced off his mount for any reason, he may make an Ordinary (+10) Wrangling test. If he succeeds, he may either remain on his Mount or fall safely to the ground, landing on his feet. Additionally, this character can mount or dismount as a Half Action."
+   ],
+   "prerequisites": "Wrangling +10"
+  },
+  {
+   "name": "GUIDING HAND OF ULUMAK",
+   "page": 19,
+   "text": [
+    "Through meditations on the will of Ulumak, an Old One renowned for his martial prowess, the Scar Veteran tempers his battle frenzy and improves his technique. Predatory Fighter extra attacks are now triggered on 3 or more Degrees of Success."
+   ],
+   "prerequisites": "WS 35, Predatory Fighter"
+  },
+  {
+   "name": "UNSTOPPABLE CHARGE",
+   "page": 19,
+   "text": [
+    "The Scar Veteran and his mount are as one, each supplementing the other in the heat of combat. When the character makes a melee attack as part of a Charge Action, his attack gains the Felling (1) Quality. In addition, whenever this character makes a melee attack when mounted, he deals additional Damage equal to his mount’s Strength Bonus."
+   ],
+   "prerequisites": "WS40, Wrangling +20"
+  },
+  {
+   "name": "DUELIST",
+   "page": 19,
+   "text": [
+    "Single combat is honorable. Only one will walk away. When engaged in melee with only a single opponent who is not engaged in melee with anyone else, this character counts as scoring an additional",
+    "two Degrees of Success on successful Weapon Skill tests."
+   ],
+   "prerequisites": "WS 35, Sure Strike"
+  },
+  {
+   "name": "ABIDING RESILIENCE",
+   "page": 19,
+   "text": [
+    "Very little can halt the Scar Veteran’s devotion to his allies and his duty, not even grievous wounds. When this character expends a Fate Point to regain Wounds, he regains a number of Wounds equal to 1d5 + his Toughness Bonus (instead of 1d5 Wounds as normal) and removes 1 level of Fatigue."
+   ],
+   "prerequisites": "T 40"
+  },
+  {
+   "name": "PRIME GUARDIAN",
+   "page": 19,
+   "text": [
+    "Nothing escapes the watchful gaze of the Scar Veteran. A sixth sense guides him when an ambush is near. The character gains the Unnatural Senses (Special) trait, with a range of 50m. Within this range, the character may make a Challenging (+0) Awareness test to know the position of enemies hidden or concealed, via the Concealment skill, wargear, or other esoteric means. This Unnatural Sense will not show the type, size, or armament, or any other information of detected enemies, only their presence. Enemies concealed in cover retain their cover bonuses if the character or his allies attack the detected enemies."
+   ],
+   "prerequisites": "Per 45"
+  },
+  {
+   "name": "ETERNITY WARDEN",
+   "page": 19,
+   "text": [
+    "The Martial Challenge is the purest form of expression. In single combat, enemies will know each other better than lovers, and nothing may break the bond of battle. When engaged in melee with only a single opponent who is not engaged in melee with anyone else, the character may reroll one failed WS test per round. If the character spends a fate point during combat with a single opponent who is not engaged in melee with anyone else, no other enemies may join that combat until either the enemy or the character is killed. Enemies may still attempt to fire into melee, however."
+   ],
+   "prerequisites": "WS 40, Duelist"
+  },
+  {
+   "name": "ARCANE VASSAL",
+   "page": 25,
+   "text": [
+    "Allied psykers within 100m may use the character (the Arcane Vassal) for the purposes of line of sight and distance for their own powers. This requires no action on the part of the Arcane Vassal, and the allied psyker casts the power as normal. If Psychic Phenomena or Perils of the Warp is generated, the result affects the allied psyker only. However, the Arcane Vassal takes wounds equal to the effective Psy Rating used for the power. Try not to get splatted."
+   ]
+  },
+  {
+   "name": "SKILLED RIDER",
+   "page": 25,
+   "text": [
+    "The Skink Oracle becomes more adept at controlling his mount, and recovering from mishaps. If the character would be thrown or forced off his mount for any reason, he may make an Ordinary (+10) Wrangling test. If he succeeds, he may either remain",
+    "on his Mount or fall safely to the ground, landing on his feet. Additionally, this character can mount or dismount as a Half Action."
+   ],
+   "prerequisites": "Wrangling +10"
+  },
+  {
+   "name": "HERALD OF COSMIC EVENTS",
+   "page": 26,
+   "text": [
+    "At the start of a combat encounter, roll 1d10. If the result is a 3+, the character may reroll a single d10 if he rolls doubles on the Psychic Phenomena / Perils of the Warp Tables. The second result stands. However, on a 1 or 2, the character must add 5x his Psy Rating to the result of any roll on the Psychic Phenomena / Perils of the Warp Tables."
+   ]
+  },
+  {
+   "name": "PROPHET OF THE OLD ONES",
+   "page": 26,
+   "text": [
+    "At the start of a session, the character may spend a fate point and one hour to meditate on his future foes. He may select a Hatred to apply to himself and allies within 5x Willpower Bonus in meters for that session."
+   ]
+  },
+  {
+   "name": "TELEPATHIC CONFABULATION",
+   "page": 26,
+   "text": [
+    "At the start of an encounter, the character and an allied psyker may exchange a single psychic power with each other. The powers return at the end of the encounter."
+   ]
+  },
+  {
+   "name": "DISCIPLINES OF THE OLD ONES",
+   "page": 26,
+   "text": [
+    "The Skink Oracle meditates on the wisdom of his enlightened forebears, enhancing body and mind to better fight the ancient enemy featured in the last book. Select a single discipline from the list below when this talent is taken. No discipline may be taken twice. Note that in all cases, only the character is affected, not any mounts or allies.",
+    "Reservoir of Eldritch Energy: When using a Psychic Power at the Push level, the character may choose to not receive the bonus Psy Rating. He may instead choose to \"store\" the bonus psy ratings for the use in his next psychic power. If the character generates Psychic Phenomena or Perils of the Warp at the time of storing, the bonus Psy Rating is lost, and affects the result of the table as normal.",
+    "Soul of Stone: If the character generates Psychic Phenomena or Perils of the Warp, he may modify the result by adding or subtracting up to the value of his psy rating, instead of accepting the original result.",
+    "Harmonic Convergence: The character may add 1 to his Psy rating when using a Psychic Power at the Fettered or Unfettered level.",
+    "Transcendent Healing: The character may spend a Fate Point to gain the Regeneration (Psy Rating) trait for a number of rounds equal to his Psy Rating.",
+    "Unfathomable Presence: The character gains a bonus of 5x Psy Rating to Willpower tests resisting enemy Psychic Powers that target or affect him.",
+    "Higher State of Consciousness: The character may spend a fate point to gain the Phase trait for a number of rounds equal to his Psy Rating."
+   ]
+  },
+  {
+   "name": "PUSH THE LIMIT",
+   "page": 39,
+   "text": [
+    "Once per round, the character may choose to add +10 to any Vehicle Movement Combat Action. If the test is failed, his vehicle loses 1 point of Structural Integrity per Degree of Failure."
+   ],
+   "prerequisites": "Pilot or Drive (Any), Technical Knock"
+  },
+  {
+   "name": "FIGHTER ACE",
+   "page": 39,
+   "text": [
+    "The character no longer suffers penalties to vehicle dodges from the vehicle's size bonus."
+   ],
+   "prerequisites": "Pilot or Drive (Any) +10"
+  },
+  {
+   "name": "ACE SKY CAPTAIN",
+   "page": 39,
+   "text": [
+    "When the character fails a Drive or Pilot test, he may spend a fate point to reduce his Degrees of Failure on the Test by his Agility Bonus."
+   ],
+   "prerequisites": "Pilot or Drive (Any) +10"
+  },
+  {
+   "name": "EXPERIMENTAL RAILGUN SHOT",
+   "page": 39,
+   "text": [
+    "Rather than firing a T’au Macrocannon in a standard salvo, the character may opt to perform a special attack. The character selects a point in space, up to 2x the range of the weapon, and performs a Challenging (+0) Ballistic Skill test as an Extended Action. If this test is successful, the weapon draws a line, 1 VU in thickness, from its origin to its maximum range. EVERYTHING under this line is hit. The damage is calculated as a salvo based on the Degrees of Success on the test, and the damage ignores void shields, holo-fields, quantum shields, and armor. Once performed, the character must wait 1d5 rounds, as overloaded coils and burnt-out cores are replaced."
+   ]
+  },
+  {
+   "name": "TANK HUNTER",
+   "page": 39,
+   "text": [
+    "When making a ranged attack against a vehicle, the character adds his Ballistic Skill Bonus to the Penetration Value of his weapon."
+   ],
+   "prerequisites": "BS 40"
+  },
+  {
+   "name": "GRAVITY WAVE PROJECTION",
+   "page": 39,
+   "text": [
+    "If the character’s voidship possesses a Prow Deflector, the character may perform a Challenging (+0) Pilot (Spacecraft)+Maneuverability test as an Extended Action. If this test is successful, the character causes all enemy voidships within the front arc of the voidship to be pushed back 1d5 meters, as he has realigned the Deflector to shunt away enemy vessels. The vessel is shunted 1d5-1, minimum 1, if the target is a cruiser or battlecruiser, and 1d5-2, minimum 1, if the target is a grand cruiser or battleship."
+   ]
+  },
+  {
+   "name": "STRIKE BETWEEN SPHERES",
+   "page": 39,
+   "text": [
+    "When piloting a starship, the character may choose to perform a Maneuver Action followed by Extended Actions, or perform Extended Actions followed by a Maneuver Action."
+   ]
+  },
+  {
+   "name": "VOIDSHIP HUNTER",
+   "page": 39,
+   "text": [
+    "The character grants voidship macrobatteries he fires the Penetrator Rounds (X) Quality, where X is equal to his Perception bonus. If the weapon already possesses the Penetrator Rounds quality, use the higher of the two."
+   ],
+   "prerequisites": "Void Tactician, Tank Hunter"
+  },
+  {
+   "name": "REPAIR DRONES",
+   "page": 40,
+   "text": [
+    "Once per encounter, the character may perform a Challenging (+0) Command test. If this test is successful, he releases repair drones to begin repairing the vessel. For a number of rounds equal to the character’s Intelligence bonus, the drones restore 1d5 Hull Integrity to the voidship at the start of the character’s turn."
+   ]
+  },
+  {
+   "name": "THE RIGHT WORD",
+   "page": 40,
+   "text": [
+    "As a Full action, the character makes a Challenging (+0) Charm test, opposed by the target's Willpower. If the character succeeds, the character suffers no penalties to further interactions from the Speak Not Unto The Alien trait with the target."
+   ]
+  },
+  {
+   "name": "FORCEFUL PRESENCE",
+   "page": 40,
+   "text": [
+    "As a Full Action, the character makes a Challenging (+0) Intimidate or Difficult (-10) Charm test. If the character succeeds, enemies firing at the character suffer a penalty of 5x Degrees of Success to their Ballistic Skill tests. Weapon Skill tests are unaffected."
+   ]
+  },
+  {
+   "name": "PERSUASIVE CHARM",
+   "page": 40,
+   "text": [
+    "Once per mission, before making an Acquisition Test of Scale (Minor) or easier, the character can make a Diffiult (–10) Charm Test in an attempt to convince the business partner to assist the Explorers. If he succeeds, the Explorer gains a +5 bonus on the Acquisition Test for every Degree of Success this character scores on the Charm Test, to a maximum of +30."
+   ],
+   "prerequisites": "Fel 35, Charm"
+  },
+  {
+   "name": "MORALE REASSESSMENT PROGRAM",
+   "page": 40,
+   "text": [
+    "The character may make a Challenging (+0) Charm test, restoring 3 Morale, +3 Morale per Degree of Success on the test. The character may choose to boost this to 5 Morale, +5 Morale per Degree of Success, but suffers 1 Crew Population loss per Degree of Success, as undesired or suspect elements of the crew disappear in the night..."
+   ]
+  },
+  {
+   "name": "MASS MARKET NEGOTIATIONS",
+   "page": 40,
+   "text": [
+    "Once per mission, before making an Acquisition Test of scale (Significant) or harder, the character can make a Hard (–20) Charm Test in an attempt to convince the business partner to assist the Explorers.",
+    "If he succeeds, the Explorer gains a +10 bonus on the Acquisition Test for every Degree of Success this character scores on the Charm Test, to a maximum of +30."
+   ],
+   "prerequisites": "Fel 40, Persuasive Charm"
+  },
+  {
+   "name": "WAR ECONOMY",
+   "page": 41,
+   "text": [
+    "Once per mission, before making an Acquisition Test for units and formations used in Large-Scale Warfare, (see Battlefleet Koronus, Waging War), the character can make a Very Hard (–30) Charm Test in an attempt to convince the business partner to assist the Explorers. If he succeeds, the Explorer gains a bonus of 5x the character's Fellowship Bonus on the Acquisition Test."
+   ],
+   "prerequisites": "Mass Market Negotiations"
+  },
+  {
+   "name": "WOULD YOU KINDLY...",
+   "page": 41,
+   "text": [
+    "As a Full action, the character makes a Hard (-20) Charm test, opposed by the target's Willpower. The target must be in visual and audible range, and not hidden away in a vehicle or within a structure. If the character succeeds, the target views the character as a trusted ally for a number of rounds equal to the character's Fellowship bonus. The target will perform actions that benefit the character, including attacking former allies in combat. The target will not obey extreme requests, such as self harm. Once the effect wears off, the target may not come under the effect again for a number of days equal to 10 minus the character's Fellowship bonus. Only one target may be \"puppeted\" by the Water Caste at a time."
+   ],
+   "prerequisites": "The Right Word"
+  },
+  {
+   "name": "A NEW KIND OF BUSINESS",
+   "page": 41,
+   "text": [
+    "Wars cost money to make money – nobody can dispute that. Even the best Ambassadors struggle to coordinate the networks that war needs. However, careful manipulation of these webs can result in immediate returns on investments, so the war can be entered without fear of loss. Warfare Endeavors no longer cost Profit Factor to start."
+   ]
+  },
+  {
+   "name": "GRAND STRATAGEM",
+   "page": 56,
+   "text": [
+    "Through contemplations on the Teachings of Puretide and application of his own experiences, the Shas’o High Commander can impart the appropriate combat maneuver to his troops, depending on the situation. At the beginning of a Strategic Turn of Large-Scale Warfare, the Shas’o High Commander may make a Challenging (+0) Command Test. If he succeeds, he may apply a Grand Strategem to all unit movement or combat that turn. Every time this talent is taken, select a new Grand Stratagem to learn and use. All Grand Stratagems last until the start of the next Strategic Round unless otherwise noted.",
+    "Mont’ka - The Killing Blow The Mont’ka tactic is the application of overwhelming force designed to wipe out critical enemy units in a single well-placed strike. Allied units deal 1d10+5 additional damage, but take +10 additional damage from enemy units.",
+    "Kau’yon – The Patient Hunter The polar opposite of Mont’ka, Kau’yon is the use of “lures” or an exposed ally to lure the enemy into a prepared killing field. The character selects a unit to be the Lure. Enemies who attack the Lure deal +10 additional damage, but take 1d10+5 additional damage from all other allied units.",
+    "Che’lel’va – The Lightning Drive The Lightning Drive is a favorite of House Detachments, the application of the raiding tactics of their allies to open warfare leading to a completely new style of warfare. All allied units may execute a free Advance order in addition to their normal order for the turn.",
+    "Dao’he – The Power of Money The well-paid soldier is an effective soldier. Until the start of the next round, all allied units may use the group’s Profit Factor instead of their Characteristic Score for tests they are required to make, and automatically pass any Morale tests they are required to make. However, the final Profit Factor reward at the end of the endeavor is reduced by 1 for every time this Stratagem is used.",
+    "Rinyon – The Encirclement A surrounded enemy has nowhere to run, nowhere to retreat to, and only a single place to die. Attacks made by allied units deal half of their damage as additional Morale damage. If the unit has performed the Flanking Maneuver order, then the Morale damage is equal to the full damage inflicted instead of half.",
+    "Rip’yka – The Thousand Daggers A single cut may heal, while a thousand guarantees death. When attacking an enemy unit, each allied unit deals an additional +5 damage for every previous allied unit that attacked that same enemy.",
+    "For example, Unit A attacks the Enemy A and deals base damage. Unit B attacks Enemy A and deals +5 damage. Unit C joins the fray, Brazzers-style, and deals +10 damage.",
+    "Mon’wern’a – The Grand Delusion A skilled Commander can make a unit appear in multiple places at once, and force the enemy to chase ghosts. This one is by far the hardest to manage, and requires a modicum of trust between GM and Player.",
+    "The character selects a number of allied units equal to his Intelligence bonus. He then makes a copy of each unit adjacent to the unit, and makes a note secretly of which is the “real” unit and which is the “illusory” one. Illusory units move and act like their real counterparts. When either unit comes under attack, the character reveals if the unit attacked is the real or illusory one. If the attacked unit is real, combat proceeds as normal. If the attacked unit is illusory, the attack is wasted and the illusory unit disappears.",
+    "A character can have a maximum number of illusory units equal to his Intelligence bonus – no spamming illusions!"
+   ]
+  },
+  {
+   "name": "FLEET COMMANDS",
+   "page": 58,
+   "text": [
+    "By analyzing the situation of his fleet and the condition of the enemy, the Kor’o Supreme Admiral issues precise commands to his fleet, pushing them beyond their limits to victory. At the beginning of a Space Combat Round, the Kor’o Supreme Admiral may make a Challenging (+0) Command Test. If he succeeds, he may apply a Fleet Command to all unit movement or combat that turn. Every time this talent is taken, select a new Fleet Command to learn and use. All Fleet Commands last until the start of the next Strategic Round unless otherwise noted.",
+    "Accelerate! The Supreme Admiral guides his fighters to the locations they will be of most use. All Fighters, Bombers, Torpedo Bombers, and Assault Boats double their speed until the start of the next Space Combat Round.",
+    "To the Skies! The Supreme Admiral readies the next wave of fighters, and steels the hearts of the brave pilots ready to take to the skies. All currently-deployed Fighters, Bombers, Torpedo Bombers, and Assault Boats are restored to full Squadron Size and strength, but no new squadrons may be readied this Space Combat Round.",
+    "Evasive Maneuvers! Ordering his squadrons into a defensive stance, the Supreme Admiral prioritizes the lives of his pilots over striking the enemy. All currently-deployed Fighters, Bombers, Torpedo Bombers, and Assault Boats double their Craft Rating against other enemy squadrons, and enemy turrets provide no bonus to hit these squadrons. However, attacks against voidships only deal 1d10 damage instead of 1d10+4.",
+    "Concentrated Fire The Supreme Admiral capitalizes on a momentary lapse of the enemy’s defenses, or perhaps even makes one. If a voidship under the command of the Supreme Admiral attacks an enemy voidship, allied voidships firing on that same enemy ignore the enemy’s Void Shields (It is assumed the ships are firing before the Void Shields can be brought back online).",
+    "It’s a Trap! The Supreme Admiral would not have gotten to his current position without the occasional clever ruse. The Supreme Admiral selects a voidship in his fleet, which immediately powers down and drifts as if it was Hulked. In any following round, the Supreme Admiral may command this voidship to re-engage and attack any unsuspecting enemies nearby. The voidship inflicts an automatic critical hit (1d5) in addition to normal damage with each hit / salvo until the beginning of the next Space Combat Round.",
+    "The Scouring Sometimes a stubborn enemy will not yield. It is not enough to strike their ship, a Supreme Admiral must burn down their hearts and minds. Until the beginning of the next Space Combat Round, all Crew Population and Morale damage dealt by allied voidships is doubled (after accounting for modifiers from components, abilities, Extended Actions, etc.)."
+   ]
+  },
+  {
+   "name": "FIRESIGHT CONTROLLER",
+   "page": 59,
+   "text": [
+    "The Firesight Controller is a lesser form of the Drone Controller used by the Earth Caste Drone Combat Engineers, able to maintain control over the bearer’s drones, but with greater effort on the user required.",
+    "The bearer of a Firesight Controller may control a number of drones up to his unmodified Intelligence bonus. In addition, the drones use the bearer’s Ballistic Skill for the purposes of all shooting. The Firesight Controller grants the bearer’s drones each one Half action (in addition to the drone’s normal Reaction). These may be Move Actions, Attack Actions, etc, with the limitation that a maximum of two Attack actions may be performed between the bearer and their drones (for example, the bearer and one drone, or two drones). These actions are determined by the owner giving up his own half action to allow the drone to act. Aim Actions by the character may be applied to the drones."
+   ]
+  },
+  {
+   "name": "STEADY HAND",
+   "page": 60,
+   "text": [
+    "The Sapper reduces Degrees of Failure on failed Demolition tests by her Agility Bonus."
+   ]
+  },
+  {
+   "name": "MODIFY PAYLOAD",
+   "page": 60,
+   "text": [
+    "The Sapper may alter a weapon with the Blast or Smoke quality with a Challenging (+0) Demolition test. If she succeeds, the weapon increases Damage (if it deals Damage normally) and its Blast or Smoke Quality by 1, plus 1 for every three additional Degrees of Success beyond the first that she scores on the Test. If she fails by a number of Degrees of Failure greater than her Intelligence Bonus, however, she accidentally triggers the device, causing it to detonate immediately."
+   ]
+  },
+  {
+   "name": "WRECKER",
+   "page": 60,
+   "text": [
+    "The Sapper adds her Intelligence Bonus to the Penetration of weapons used against stationary structures and fortifications. If the target fortification is destroyed, the area is considered clear terrain for her allies."
+   ]
+  },
+  {
+   "name": "ENHANCED SHRIEKER ENZYMES",
+   "page": 61,
+   "text": [
+    "When an enemy dies to the Toxic Quality of a Shrieker Cannon’s Shrieker Ammunition, nearby enemies within a number of meters equal to the Death Jester’s Ballistic Skill Bonus must make an Agility Test. If this test is failed, the enemies must make a Challenging (+0) Toughness test as if they were the target of the Shrieker ammunition as well. These additional toxic hits cannot trigger further hits – only a Nanyte Blaster can do that! Against hordes or formations, the number of Agility tests required is equal to the Death Jester’s Ballistic Skill bonus."
+   ]
+  },
+  {
+   "name": "MOCKING LAUGHTER",
+   "page": 61,
+   "text": [
+    "After successfully resolving a ranged attack action against any kind against a target, that enemy cannot benefit from any rerolls to Willpower or Fellowship-based tests, or benefit from any talents or abilities that automatically pass Willpower or Fellowship-based tests, until the start of the Death Jester’s next round. If the enemy is forced to roll on the Shock table, a value equal to 5x the Death Jester’s Fellowship bonus is added to the roll."
+   ]
+  },
+  {
+   "name": "ANCIENT NEMESIS",
+   "page": 66,
+   "text": [
+    "The vindictive Drukhari remembers every person who ever wronged him, and focuses that distilled hatred against those who stand in his way of power. At the start of a combat encounter, the Dracon can make a Challenging (+0) Intelligence test. If this test is successful, then for the rest of the encounter, the targets of the Dracon’s attacks inflict a penalty to the enemy’s Dodge and Parry tests, equal to 5 x Degrees of Success on the Dracon’s Ballistic Skill or Weapon Skill test, until the beginning of the Dracon’s next turn."
+   ]
+  },
+  {
+   "name": "QUICKSILVER DODGE",
+   "page": 67,
+   "text": [
+    "On the battlefield, the Succubus is untouchable. In the cadence of melee combat, she is even more so. The Succubus gains an innate PR50 shield that cannot overload, which represents mad dodging skills. This does NOT count as an actual dodge / parry, and may be taken in addition to regular reactions. This increases to PR65 in close combat."
+   ]
+  },
+  {
+   "name": "PENETRATING BLADE",
+   "page": 67,
+   "text": [
+    "By exploiting the weaknesses her enemies show, the Succubus proves she was the correct one in the argument. The Succubus adds her Perception bonus to Melee Weapon Penetration. This bonus is factored in AFTER any Razor Sharp or other penetration-altering effects."
+   ]
+  },
+  {
+   "name": "ARTISAN OF LHILITU",
+   "page": 68,
+   "text": [
+    "A Lhamaean can kill with a single poisoned caress, resulting in a painful yet artistic death. The Lhamaean inflicts a penalty on Toughness tests from the Toxic quality equal to 5x the Lhamaean’s Intelligence Bonus. In addition, if the Lhamaean rolls a 10 on any d10 of damage from the Toxic quality, then the enemy must make a Challenging (+0) Toughness test or be slain instantly."
+   ],
+   "prerequisites": "Disciple of Shiamesh"
+  },
+  {
+   "name": "SCOURGE AUGMENTATION",
+   "page": 69,
+   "text": [
+    "The Scourge have ravaged their bodies, but gained new horrific abilities in return. The Scourge Solarite gains the Flyer (8) and Auto-Stabilized traits, along with a sick set of feathered wings. Dodge tests while flying gain a +10 bonus. However, the Scourge Solarite subtracts 5 from his Toughness score from the hollowing of bones, reassignment of body mass, and prioritization of Wing Day over Arm Day and Leg Day."
+   ]
+  },
+  {
+   "name": "SHAMANIC INSIGHTS",
+   "page": 70,
+   "text": [
+    "The Beastmaster fluidly controls his charges in the midst of battle. He may control up to three (3) creatures that he has personally tamed with the Wrangling Skill. Each creature may make its own Full Action, which may include Move Actions, Attack Actions, etc, with the limitation that if a Beastmaster has his creatures attack, he himself may perform no Attack actions. In addition, the Beastmaster enhances his creatures with new abilities or qualities. Below are listed the baseline creatures a Beastmaster is expected to tame, but GMs and players are encouraged to come up with new abilities!",
+    "Razorwing Flock: Razorwing Flock Wing and Beak/Claw attacks are treated as having Pen 6. Clawed Fiend: For every 10 wounds a Clawed Fiend loses, he may make an extra Standard Attack in melee, or make an additional attack as per the Swift and Lightning Attack talents. Khymera: The Khymera gains a PR45 force field that does not overload naturally, and its attacks gain the Warp Weapon quality."
+   ]
+  },
+  {
+   "name": "WEAPON TECH",
+   "page": 71,
+   "text": [
+    "For one Round per combat encounter, a weapon personally wielded by the Flash Git from the Melta, Plasma, Power, or Exotic category increases its Damage and Penetration by an amount equal to his Intelligence Bonus."
+   ]
+  },
+  {
+   "name": "GUN CRAZY SHOW-OFF",
+   "page": 71,
+   "text": [
+    "The Flash Git may spend a Fate Point after performing a ranged attack action of any kind. If he does so, he may immediately perform another ranged attack action of any kind as a Free Action. This additional ranged attack must target the closest enemy unit the Flash Git is able to harm with his weapons."
+   ]
+  },
+  {
+   "name": "SWIFT SUTURE",
+   "page": 72,
+   "text": [
+    "Whenever the Painboy succeeds on a Test to use the First Aid Special Use of the Medicae Skill, he also ends the Blood Loss Condition if the patient is suffering it."
+   ]
+  },
+  {
+   "name": "SAWBONEZ",
+   "page": 72,
+   "text": [
+    "The Painboy doubles the amount of wounds healed via the First Aid action, and doubles the damage inflicted for failing to perform the First Aid action."
+   ]
+  },
+  {
+   "name": "GET BACK IN DA FIGHT!",
+   "page": 72,
+   "text": [
+    "Whenever an ally dies from Blood Loss or due to a failed Characteristic Test, the Painboy has a chance to bring the fallen ally back from the brink for a number of Rounds equal to his Intelligence Bonus. During this time, if he is close enough to treat his “dead” ally, this character may spend a Fate Point make a Very Hard (–30) Medicae Test in an attempt to revive him. This Test requires a Full Action, and he must spend a Fate Point each time he wishes to attempt it. If he succeeds on one of these Tests within a number of Rounds equal to his Intelligence Bonus, he manages to bring the fallen ally back from the edge. Resuscitating a character in this way does not reverse any other consequences of the injury that “killed” the character, such as lost limbs or Characteristic Damage."
+   ]
+  },
+  {
+   "name": "THUNDA-KRASH!",
+   "page": 73,
+   "text": [
+    "Swooping in from on high, the Stormboy crashes into melee with thunderous force, ready to destroy whatever caught his eye. When the character makes a melee attack as part of a Charge Action, his attack gains the Felling Quality. The Felling Quality is improved by +1 for every four points of the Stormboy’s Weapon Skill bonus (For example, WS Bonus of 1-4 grants Felling, WS Bonus of 5-8 grants Felling (2), etc). In addition, once per encounter, he may overload his jump pack, dealing a number of additional d10 of damage equal to the tens place of the distance charged, with the Blast (X) quality, where X is equal to the tens place of the distance charged. Please note that the shortest possible distance between target and Stormboy should be used to calculate this distance."
+   ]
+  },
+  {
+   "name": "BOMBARDIER",
+   "page": 74,
+   "text": [
+    "The Tankbusta may make ranged attacks with weapons with the Indirect Quality targeting locations he cannot see as a Half Action instead of a Full Action as normal. When firing a weapon with the Indirect Quality or throwing a grenade, the Tankbusta rolls twice to determine the direction that his attacks scatters and may choose either result."
+   ]
+  },
+  {
+   "name": "GLORY HOG",
+   "page": 74,
+   "text": [
+    "When the Tankbusta destroys a vehicle, he gains the Fear (1) trait, or increases his Fear Rating by 1, until the end of his next Round."
+   ]
+  },
+  {
+   "name": "PROPHET OF THE WAAAGH!",
+   "page": 75,
+   "text": [
+    "The Warboss is guided by Gork and Mork, and every fight is consecrated to them. During a round the Warboss makes extra attacks with his WAAAGH talent, allies within 5x the Strength bonus of the Warboss may make an additional melee standard attack during their own turns, as they too are caught up in the swell of WAAAGH energy."
+   ]
+  },
+  {
+   "name": "AN’ DEY KNOW NO ZOGGIN’ FEAR",
+   "page": 75,
+   "text": [
+    "Sometimes, the scarier an opponent is, the more encouraging it is for an Ork to fight. As a Free Action, the Warboss may spend a fate point when confronted with an enemy with a Fear Rating. The Warboss and all allies within 5x the Strength bonus of the Warboss ignore the Fear test, and instead gain a bonus of +5 WS or BS per level of Fear Rating the enemy has until the end of the encounter."
+   ]
+  },
+  {
+   "name": "ORKS IS NEVA BEATEN!",
+   "page": 75,
+   "text": [
+    "The Warboss has led his boyz to the moment they ascend to legend, and nothing can stop the advance of da Orkz! As a Free Action, the Warboss may spend a Fate Point to grant himself and all allies within 5x the Strength bonus of the Warboss Unnatural Toughness x2, or increase the level of Unnatural Toughness by +1. This lasts for a number of rounds equal to the Warboss’s WP Bonus."
+   ]
+  },
+  {
+   "name": "BIONIK BOOST",
+   "page": 76,
+   "text": [
+    "The first thing an enterprising Cybork does with his new body is turn off all the power safeties, if there even were any to begin with. As a Half Action, the Cybork may spend a Fate Point and make a Challenging (+0) Tech-Use Test. If he succeeds, he gains either the Unnatural Strength or Unnatural Toughness Trait, or increases their current value by +1. These Traits persist for a number of Rounds equal to his Intelligence Bonus. The Cybork may end the effect at any time. At the end of each Round in which the character allows it to persist, he gains 1 level of Fatigue."
+   ]
+  },
+  {
+   "name": "BIONIK KALIBRASHUNS",
+   "page": 76,
+   "text": [
+    "Orks love a good upgrade just as anyone else. All of the Cybork’s cybernetics count as being one level of Craftsmanship higher than their base Craftsmanship (so for instance, a Poor Craftsmanship bionic arm would become Common Craftsmanship, or a Good Craftsmanship limb would become Best Craftsmanship)."
+   ]
+  },
+  {
+   "name": "CYBORK SUPREMACY",
+   "page": 76,
+   "text": [
+    "The Ork has become so used to his cybernetics that they are just as ‘ard as he is. Any location covered by a bionic replacement gains a PR35 “shield” that does not overload, representing hits deflecting from heavily armored surfaces and materials."
+   ]
+  },
+  {
+   "name": "CYBERTHEURGY",
+   "page": 81,
+   "text": [
+    "The Magos Dominus can augment his Cybernetica in powerful but dangerous ways. To cast a Cybertheurgy power, the Magos Dominus targets a single Battle Automata under the effect of his Cortex Controller, and makes a Challenging (+0) Forbidden Lore (Cybernetica) test as a Half Action at the power’s listed bonus or penalty. This Half Action counts as an attack, but the Magos may still perform Move or other actions. Success means the power has successfully gone off, and lasts until the beginning of the Magos Dominus’s next turn. If the test is failed, the power fails to take effect. A result of dubs on the test (once sufficiently checked) means there was a mishap during the casting, though the power may still pass or fail depending on the result. In case of a mishap, roll 1d10 and consult the Cybernetic Mishap table. Mishaps also last until the start of the Magos Dominus’s next round, except for Malifica."
+   ]
+  },
+  {
+   "name": "HIGH TECHNO-ARCANA",
+   "page": 84,
+   "text": [
+    "The Archmagos has become a master of a specific field of scholarly or forbidden arts in the halls of the great data repositories, but his true expertise lies on the battlefield, where he augments his allies through control of data flows, small augmentations, or flat destruction. The Archmagos selects a SINGLE High Techno-Arcana. He may not switch this choice out later – choose wisely!",
+    "ARCHIMANDRITE Having reached the highest ranks of the Mechanicum, the Archimandrite is a master of keeping his equipment in top shape, be it his favorite plasma gun, or the tanks of his Taghmata. At the end of the Archimandrite’s turn, every allied vehicle within 50m may roll a 1d10 – on a 7+, the vehicle restores lost hull integrity equal to the Archimandrite’s Intelligence Bonus.",
+    "MALAGRA The Archmagos is a Warlord among Warlords, and has learned the most efficient ways to destroy organic enemies. The Malagra gains the Monster Hunter talent, and gains a +10 to all Weapon Skill tests.",
+    "MYRMIDAX A Lord of the Myrmidon Sub-Cult, the Myrmidax has perfected the art of ranged killing. The Myrmidax gains a +10 to all Ballistic Skill tests, and gains the Auto-stabilized traits. He may apply the effects of Two-Weapon Fighting to basic weapons, and may perform the Called Shot action with a +10 bonus. However, he may no longer execute the Run action.",
+    "ORDINATOR Those who are called upon to break fortifications and fortresses, the Ordinators take perverse joy in their jobs. The Ordinator gains the Tank Hunter and Wrecker talents, and Orbital Bombardments called by an Ordinator do not scatter.",
+    "LACHRIMALLUS Overseers and work masters, the Lachrimallus are looked down upon by their peers, but serve a vital purpose, augmenting their workers and allies. The Lachrimallus and Allies within 20m gain the Regeneration trait.",
+    "MACROTEK The Magi who keep the forges burning, the Macroteks can be said to be the opposite of the Ordinators – where Ordinators destroy, Macroteks build. The Macrotek may, as a Full Action, add a number of Armor Points equal to his unmodified Intelligence Bonus to any Cover.",
+    "STATARAGA Unlike the Malagra and Myrmidax who take a more personal approach to warfare, the Magos Stataraga masters the art of rapid charges for his supporting units. Vehicles with the Walker type and Battle Automata within 100m add the Magos Stataraga’s Intelligence Bonus to their charge distance."
+   ]
+  },
+  {
    "name": "MASTER OF THE HUNT",
    "page": 105,
    "text": [

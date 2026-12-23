@@ -28,8 +28,4 @@ Whenever this character attacks with a las weapon (such as a lasgun, lascarbine,
 
 _Source: OW Hammer of The Emperor, p. 101_
 
-### Rogue Trader
-
-When firing any Las weapon, he imposes a -5 penalty on Dodge tests for every degree of success (Max -30)
-
-_Source: RT Fear and Loathing 1.5.2, p. 67_
+Reprinted in shorter form in RT Fear and Loathing 1.5.2 p. 67 (fan-made). The fan book leaves out “beyond the first”, so Degrees of Success count from the first one.

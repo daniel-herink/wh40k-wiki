@@ -1,0 +1,13 @@
+{
+ "slug": "rt-lure-of-the-expanse",
+ "talents": [
+  {
+   "name": "Touched by the Fates",
+   "page": 126,
+   "text": [
+    "The NPC has a number of Fate Points equal to half his Willpower Bonus (rounding up). These Fate Points may be spent or burned in exactly the same manner as player characters. In addition, this NPC gains the Righteous Fury rule."
+   ],
+   "prerequisites": "NPCs only, must have free will, may not be applied to Deamons or non-living creatures."
+  }
+ ]
+}

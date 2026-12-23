@@ -4,11 +4,13 @@ slug: skilled-rider
 type: talent
 created: 2026-12-22
 updated: 2026-12-22
-lines: [ow, dh2]
-tags: [talent, line-ow, line-dh2]
+lines: [rt, ow, dh2]
+tags: [talent, line-rt, line-ow, line-dh2]
 sources:
   - "ow/ow-hammer-of-the-emperor p104"
   - "dh2/dh2-enemies-without p65"
+  - "rt/rt-the-fringe-is-yours p19"
+  - "rt/rt-the-fringe-is-yours p25"
 ---
 
 # Skilled Rider
@@ -19,6 +21,8 @@ sources:
 |---|---|---|---|---|
 | OW Hammer of The Emperor | 104 | 2 | Survival +10 | Agility, Fieldcraft |
 | DH2 Enemies Without | 65 | 1 | Rank 2 in any Operate skill | Agility, Fieldcraft |
+| RT The Fringe is Yours | 19 | — | Wrangling +10 | — |
+| RT The Fringe is Yours | 25 | — | Wrangling +10 | — |
 
 ## Rules text
 
@@ -35,3 +39,11 @@ Often, the best way to overcome the heretic is with merciless speed, and so many
 Whenever the character would be thrown from or tossed about within his vehicle, he makes an Ordinary (+10) Agility test. If he succeeds, the character may choose to either land safely on his feet or retain in his original position in the vehicle. In addition, once per round the character can attempt an Ordinary (+10) Agility test to Mount or Dismount a vehicle as a Free Action.
 
 _Source: DH2 Enemies Without, p. 65_
+
+### Rogue Trader
+
+The Scar Veteran becomes more adept at controlling his mount, and recovering from mishaps. If the character would be thrown or forced off his mount for any reason, he may make an Ordinary (+10) Wrangling test. If he succeeds, he may either remain on his Mount or fall safely to the ground, landing on his feet. Additionally, this character can mount or dismount as a Half Action.
+
+_Source: RT The Fringe is Yours, p. 19_
+
+Same text in: RT The Fringe is Yours p. 25.

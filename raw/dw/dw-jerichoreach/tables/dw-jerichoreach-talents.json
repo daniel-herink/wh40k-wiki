@@ -1,0 +1,13 @@
+{
+ "slug": "dw-jerichoreach",
+ "talents": [
+  {
+   "name": "tyranid Hunter",
+   "page": 140,
+   "text": [
+    "The Battle-Brother is well versed in the ways of slaying Tyranids, having studied their strengths and weaknesses extensively and putting this knowledge into practice almost instinctively. The Battle-Brother gains a bonus degree of success on all Forbidden Lore (Xenos) and Tactics (any) Tests that pertain specifically to fighting the Tyranids, and when in combat with Tyranid creatures, any Fate Point the character spends grants two of the possible benefits (which must be different benefits—you cannot select the same benefit twice)."
+   ],
+   "prerequisites": "Hatred (Tyranids), Hunter of Aliens"
+  }
+ ]
+}

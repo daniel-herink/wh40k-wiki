@@ -1,0 +1,26 @@
+---
+title: "Undaunted Presence"
+slug: undaunted-presence
+type: talent
+created: 2026-12-22
+updated: 2026-12-22
+lines: [dh1]
+tags: [talent, line-dh1, fan-made]
+authority: fan
+sources:
+  - "dh1/dh1-humanity-s-shield-5-6-17 p70"
+---
+
+# Undaunted Presence
+
+## Requirements by game line
+
+| Source | Page | Prerequisites |
+|---|---|---|
+| DH1 Humanity's Shield (5-6-17) | 70 | Powerful Presence |
+
+## Rules text
+
+The choice selected with the Powerful Presence talent now grants +15 or -15 instead of +10 or -10.
+
+_Source: DH1 Humanity's Shield (5-6-17), p. 70_

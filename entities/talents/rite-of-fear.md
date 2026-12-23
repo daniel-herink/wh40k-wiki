@@ -8,6 +8,7 @@ lines: [dh1, rt, dw]
 tags: [talent, line-dh1, line-rt, line-dw]
 sources:
   - "dh1/dh1-core-rulebook p122"
+  - "dh1/dh1-the-radical-s-handbook p148"
   - "rt/rt-corerulebook p106"
   - "dw/dw-corerulebook p126"
 ---
@@ -19,6 +20,7 @@ sources:
 | Source | Page | Prerequisites |
 |---|---|---|
 | DH1 Core Rulebook | 122 | Tech-Priest (Respirator Unit) |
+| DH1 The Radical's Handbook | 148 | — |
 | RT Core Rulebook | 106 | Explorator |
 | DW Core Rulebook | 126 | Mechanicus or Techmarine Implants |
 
@@ -29,6 +31,12 @@ You may recite an infrasonic dirge, which causes terror within the weak.
 All humans, regardless of their ability to hear, within a 50 metre radius consider you to have a Fear Rating of 1. Whilst incanting the dirge, you may not talk on any additional frequency. The rite is two minutes long, and it is considered very bad form to break off incantations at any point within the liturgy. Note that humans without auditory implants cannot hear infrasonic sound, and thus will assume you are not speaking.
 
 _Source: DH1 Core Rulebook, p. 122_
+
+### Dark Heresy (1st ed.) – The Radical's Handbook
+
+Before beginning the rite, the Tech-Priest may choose this alternate effect: he receives a +10 bonus to his next Interrogation or Intimidate Test on any individual(s) within the 50m radius.
+
+_Source: DH1 The Radical's Handbook, p. 148_
 
 ### Rogue Trader
 
