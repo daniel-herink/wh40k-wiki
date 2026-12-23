@@ -255,3 +255,11 @@ Rank 8, 10,000–14,999 xp.
 | [Miraculous Survival](../talents/miraculous-survival.md) | 400 | Talent | — |
 
 _Source: DH1 Blood of Martyrs, p. 82–85_
+
+## Alternate ranks
+
+These name this career in their requirements; ranks open to any career are not listed.
+
+- [Celestian](../alternate-ranks/celestian-dh1.md)
+- [Seraphim](../alternate-ranks/seraphim-dh1.md)
+- [Sister Repentia](../alternate-ranks/sister-repentia-dh1.md)

@@ -104,6 +104,11 @@ MISSPELT = {"Good Repuatation (Ecclesiarchy)": "Good Reputation", "Heightened Se
             "Ear of the Lord Sector": "The Ear of the Lord Sector", "Heroic Leader": "Heroic Leadership",
             "Transcendent Hatred": "Transcendent Hate", "Transendent Hate": "Transcendent Hate",
             "Unarmed Ascendent Mastery": "Unarmed Ascendant Mastery", "Exotic Weapons Training": "Exotic Weapon Training",
+            "Armor of Contempt": "Armour of Contempt", "Autosangine": "Autosanguine", "Deadey Shot": "Deadeye Shot",
+            "Good Repuation": "Good Reputation", "Lightening Reflexes": "Lightning Reflexes", "Mediation": "Meditation",
+            "Orothoproxy": "Orthoproxy", "Pistol Weapons Training": "Pistol Weapon Training",
+            "Strong Mind": "Strong Minded", "Unparralled Proficiency": "Unparalleled Proficiency",
+            "The Reaping New Talent, see sidebar.": "The Reaping",
             "Exotic Weapon Proficiency": "Exotic Weapon Training", "Auto-Stabilized": "Auto-Stabilised"}
 TYPES = {"S": "Skill", "T": "Talent"}
 
@@ -185,6 +190,9 @@ class Talents:
         for f in sorted((out / "talents").glob("*.md")):
             self.at[key(json.loads(re.search(r"(?m)^title: (.*)$", f.read_text())[1]))] = f.name
 
+        self.names = {f.name: json.loads(re.search(r"(?m)^title: (.*)$", f.read_text())[1])
+                      for d in ("traits", "talents") for f in (out / d).glob("*.md")}
+
     def link(self, name, where):
         plain = re.sub(r"\s*(\+ ?\d+|\(?x ?\d+\)?|[†‡*]+|\b\d+)\s*$", "", name).strip()
         base = re.sub(r"\s*\(.*", "", plain)
@@ -234,6 +242,12 @@ def page(name, book, noun, pages, body, today, meta=None):
     text = "\n".join(head + body).rstrip() + "\n"
     text = re.sub(r"(?<=[a-z]) (?=[,;] )", "", text).replace("t h e ", "the ")      # stray spaces in the text layer
     return slug, text
+
+
+def career_tables(out):
+    """Tables used by the career pages, {(book, index)}, and {line: {career: page title}} (written by main())."""
+    d = json.loads((Path(__file__).resolve().parent.parent / "logs/career_tables.json").read_text())
+    return {(b, i) for b, i in d["used"]}, d["titles"]
 
 
 def main() -> int:
@@ -523,7 +537,25 @@ def main() -> int:
     taken = {f.stem for f in args.out.rglob("*.md") if f.parent.name != "careers"}
     previous = snapshot([folder])
     shutil.rmtree(folder, ignore_errors=True)
+    every = (dh1, rt, dw, *books.values())
+    titles = {}
     for slug, text in made:
+        full = json.loads(re.search(r"(?m)^title: (.*)$", text)[1])
+        if not full.startswith("Space Marine Advances"):
+            titles.setdefault(full.rsplit("(", 1)[1][:-1].lower(), {})[full.rsplit(" (", 1)[0]] = full
+    Path("logs/career_tables.json").write_text(json.dumps({"used": sorted((b.slug, i) for b in every for i in b.used), "titles": titles}, indent=1, ensure_ascii=False) + "\n")
+    from build_rank_pages import careers_of, collect, give_titles
+    ranks_ = [e for e in collect(args.manifest, args.raw_dir, {(b.slug, i) for b in every for i in b.used}) if e["kind"] != "custom-chapter"]
+    give_titles(ranks_, {f.stem for f in args.out.rglob("*.md") if f.parent.name not in ("careers", "alternate-ranks")} | {m[0] for m in made})
+    back = {}
+    for e in ranks_:
+        for n in careers_of(e, titles):
+            back.setdefault(titles[e["book"]["line"]][n], []).append(f"[{e['name']}](../alternate-ranks/{e['slug']}.md)" + (" (fan)" if e["book"]["authority"] == "fan" else ""))
+    for slug, text in made:
+        full = json.loads(re.search(r"(?m)^title: (.*)$", text)[1])
+        if full in back:
+            text = text.rstrip() + "\n\n## Alternate ranks\n\nThese name this career in their requirements; ranks open to any career are not listed.\n\n" \
+                + "\n".join(f"- {x}" for x in sorted(back[full])) + "\n"
         if slug in taken or (folder / f"{slug}.md").exists():
             raise SystemExit(f"slug used twice: {slug}")
         write_page(folder / f"{slug}.md", text, previous.get(folder / f"{slug}.md"))

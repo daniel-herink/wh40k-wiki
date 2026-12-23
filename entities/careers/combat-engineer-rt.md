@@ -243,3 +243,9 @@ Rank 8, 30,000–34,999 xp.
 | [Good Reputation (Underworld)](../talents/good-reputation.md) | 500 | Talent | Peer (Underworld), Fel 45 |
 
 _Source: RT Fear and Loathing 1.5.2, p. 20–23_
+
+## Alternate ranks
+
+These name this career in their requirements; ranks open to any career are not listed.
+
+- [Combat Sapper](../alternate-ranks/combat-sapper-rt.md) (fan)

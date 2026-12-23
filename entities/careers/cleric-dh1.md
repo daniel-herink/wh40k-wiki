@@ -397,3 +397,20 @@ Rank 8, 10,000–14,999 xp.
 | [Sound Constitution](../talents/sound-constitution.md) | 300 | Talent | — |
 
 _Source: DH1 Core Rulebook, p. 64–68_
+
+## Alternate ranks
+
+These name this career in their requirements; ranks open to any career are not listed.
+
+- [Arch Exorcist](../alternate-ranks/arch-exorcist-dh1.md)
+- [Banisher](../alternate-ranks/banisher-dh1.md)
+- [Black Priest of Maccabeus](../alternate-ranks/black-priest-of-maccabeus-dh1.md)
+- [Calixian Witchfinder](../alternate-ranks/calixian-witchfinder-dh1.md)
+- [Confessor](../alternate-ranks/confessor-dh1.md)
+- [Cult of the Pure Form](../alternate-ranks/cult-of-the-pure-form-dh1.md)
+- [Daemonym Seeker](../alternate-ranks/daemonym-seeker-dh1.md)
+- [Demagogue](../alternate-ranks/demagogue-dh1.md)
+- [Forsaken Priest](../alternate-ranks/forsaken-priest-dh1.md)
+- [Frateris Militia](../alternate-ranks/frateris-militia-dh1.md)
+- [Legate Investigator](../alternate-ranks/legate-investigator-dh1.md)
+- [Redemptionist](../alternate-ranks/redemptionist-dh1.md)

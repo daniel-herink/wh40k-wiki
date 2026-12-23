@@ -448,3 +448,17 @@ Rank 8, 10,000–14,999 xp.
 | Performer (Musician) | 300 | Skill | — |
 
 _Source: DH1 Core Rulebook, p. 90–95_
+
+## Alternate ranks
+
+These name this career in their requirements; ranks open to any career are not listed.
+
+- [Acuitor Mech-Assassin](../alternate-ranks/acuitor-mech-assassin-dh1.md)
+- [Agent of the Lords Dragon](../alternate-ranks/agent-of-the-lords-dragon-dh1.md)
+- [Bonded Emissary](../alternate-ranks/bonded-emissary-dh1.md)
+- [Calixian Malatek](../alternate-ranks/calixian-malatek-dh1.md)
+- [Cyber-mastiff Handler](../alternate-ranks/cyber-mastiff-handler-dh1.md)
+- [Factor of the Lathes](../alternate-ranks/factor-of-the-lathes-dh1.md)
+- [Heretek Savant](../alternate-ranks/heretek-savant-dh1.md)
+- [Mechanicus Secutor](../alternate-ranks/mechanicus-secutor-dh1.md)
+- [Techsorcist](../alternate-ranks/techsorcist-dh1.md)

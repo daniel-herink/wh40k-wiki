@@ -245,3 +245,9 @@ Rank 8, 30,000–34,999 xp.
 | [Voidship Hunter](../talents/voidship-hunter.md) | 500 | Talent | Void Tactician |
 
 _Source: RT The Fringe is Yours, p. 43–46_
+
+## Alternate ranks
+
+These name this career in their requirements; ranks open to any career are not listed.
+
+- [Kor’o Supreme Admiral](../alternate-ranks/koro-supreme-admiral-rt.md) (fan)

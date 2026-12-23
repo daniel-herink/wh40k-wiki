@@ -276,3 +276,14 @@ Rank 8, 30,000–34,999 xp.
 | [Unnatural Agility (x3)](../traits/unnatural-characteristic.md) | 1000 | Trait | WS 45, Ag 40, Unarmed Warrior |
 
 _Source: RT The Soul Reaver, p. 104–107_
+
+## Alternate ranks
+
+These name this career in their requirements; ranks open to any career are not listed.
+
+- [Dracon](../alternate-ranks/dracon-rt.md) (fan)
+- [Fleshcrafter Disciple](../alternate-ranks/fleshcrafter-disciple-rt.md)
+- [Incubus Initiate](../alternate-ranks/incubus-initiate-rt.md)
+- [Lhamaean](../alternate-ranks/lhamaean-rt.md) (fan)
+- [Scourge Solarite](../alternate-ranks/scourge-solarite-rt.md) (fan)
+- [Skyterror](../alternate-ranks/skyterror-rt.md)

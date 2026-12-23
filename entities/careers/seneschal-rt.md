@@ -275,3 +275,10 @@ Rank 8, 30,000–34,999 xp.
 | [Hotshot Pilot](../talents/hotshot-pilot.md) | 500 | Talent | Pilot Skill, Ag 40 |
 
 _Source: RT Core Rulebook, p. 66–68_
+
+## Alternate ranks
+
+These name this career in their requirements; ranks open to any career are not listed.
+
+- [Acquisitionist](../alternate-ranks/acquisitionist-rt.md)
+- [Reliquarist](../alternate-ranks/reliquarist-rt.md)

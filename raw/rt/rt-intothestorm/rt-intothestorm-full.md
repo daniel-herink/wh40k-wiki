@@ -989,7 +989,7 @@ Scholastic Lore (Legend) as an untrained Basic Skill.
 
 ### 9emembe r Your Forebears
 
-Though I ha ve no doubt that your studies have give n you a thor ough knowledge of the history of our family, it would be remiss of me to make light the exploits of my predecessors. 6 ne can never dismiss the experiences of those who have com e before, for in their triumphs and failures can be found th e most crucial of details. I will never forget the lessons taught to me by the ta les of your great-g randmother / elen Armen garde, whose instincts for spotting attempts upon her life failed her only once. /er w ary manner a nd cunning w ere an inspiration to me, a nd I have si nce weathered no fewer tha n fourteen assassination at tempts thanks to her example. Consider deeply the legacy left behind by your ancestor s; it would b e foolish to ig nore them.
+Though I ha ve no doubt that your studies have give n you a thor ough knowledge of the history of our family, it would be remiss of me to make light the exploits of my predecessors. 6 ne can never dismiss the experiences of those who have com e before, for in their triumphs and failures can be found th e most crucial of details. I will never forget the lessons taught to me by the ta les of your great-g randmother / elen Armengarde, whose instincts for spotting attempts upon her life failed her only once. /er w ary manner a nd cunning w ere an inspiration to me, a nd I have si nce weathered no fewer tha n fourteen assassination at tempts thanks to her example. Consider deeply the legacy left behind by your ancestor s; it would b e foolish to ig nore them.
 
 © A. A.
 
@@ -2587,11 +2587,11 @@ Acquisitionist Advances
 
 Advance Cost Type Prerequisite Ciphers (Underworld) 100 Skill Common Lore (Underworld) +10 100 Skill Common Lore (Underworld) Drive (Skimmer) 200 Skill Forbidden Lore (Pirates) 200 Skill Gamble +10 200 Skill Gamble Interrogation 200 Skill Intimidate 200 Skill Secret Tongue (Underdecks) 200 Skill Interrogation +10 500 Skill Interrogation Decadence 100 Talent T 30 Disturbing Voice 200 Talent Hatred (Criminals, Pirates, or Rogue Trader) 200 Talents Peer (Hivers) 200 Talent Peer (Underworld) 200 Talent Peer (Workers) 200 Talent Bloodtracker 300 Talent Concealed Cavity 300 Talent Paranoia 300 Talent Paranoia Crippling Strike 500 Talent WS 50 Good Reputation (Choose one) 500 Talent Fel 50, Peer
 
-¨Entrusted aboard the void clipper 9utius Vulpex, enroute to Port Wand er from Corpse-For tune, 02.814.M41.
+–Entrusted aboard the void clipper Rutius Vulpex, enroute to Port Wander from Corpse-Fortune, 02.814.M41.
 
-To Lady Igrain e Armengarde, my daughter and heir, A Warrant of Tr ade confers two thin gs upon its bearer! t he power to profit, a nd a host of enemies . I was reminded of t his fact several days journey out of Foot fall, when 9ubius C arlon, my esteemed seneschal, stor med unannounced in to my stateroom and deposited a young man’s severed head upon the amberwood writing desk where I now Xuill this mis sive. The griaaly trophy, 9ubius inform ed me, belonged to what had been a m ind-cleansed agent o f one of our dynast y’s many rivals. T he poor dupe had apparently been smuggled aboard with the n ew ratings we took on at Footfall. Th e agent’s mind had b een engramically im printed with orders to sabotage the Ba nsidhe’s secondary plasma furnace . Carlon, a savant rumoured to have a thousand eyes across the Expanse, ca ught wind of the plot and captured the un fortunate drone in th e act of dismantling an essential drive pla te. 9ubius learned m uch from the wouldbe saboteur, though how he interrogated a mind-cleansed slave without psyker aid remains a mystery. W hen it comes to me n such as Carlon, it is perhaps best not to inXuire about methodology. My seneschal did swear, on the saboteur’s liberated h ead, that the party responsible wo uld be met with appropriate reprisal. I p ity all who draw C arlon’s ire, for experience has taught me t hat when he makes such a pledge, he pursues it with the tenacity of a Maleaiel pit leech. I will not speculate upon the i dentity of the sabot eur’s master, but suffice to say that if yo u see Lord-Captain W ilhelm Shrake at court, please inXuire as to how his plasma burns have healed.
+To Lady Igraine Armengarde, my daughter and heir, A Warrant of Trade confers two things upon its bearer: the power to profit, and a host of enemies. I was reminded of this fact several days journey out of Footfall, when Rubius Carlon, my esteemed seneschal, stormed unannounced into my stateroom and deposited a young man’s severed head upon the amberwood writing desk where I now quill this missive. The grizzly trophy, Rubius informed me, belonged to what had been a mind-cleansed agent of one of our dynasty’s many rivals. The poor dupe had apparently been smuggled aboard with the new ratings we took on at Footfall. The agent’s mind had been engramically imprinted with orders to sabotage the Bansidhe’s secondary plasma furnace. Carlon, a savant rumoured to have a thousand eyes across the Expanse, caught wind of the plot and captured the unfortunate drone in the act of dismantling an essential drive plate. Rubius learned much from the would-be saboteur, though how he interrogated a mind-cleansed slave without psyker aid remains a mystery. When it comes to men such as Carlon, it is perhaps best not to inquire about methodology. My seneschal did swear, on the saboteur’s liberated head, that the party responsible would be met with appropriate reprisal. I pity all who draw Carlon’s ire, for experience has taught me that when he makes such a pledge, he pursues it with the tenacity of a Maleziel pit leech. I will not speculate upon the identity of the saboteur’s master, but suffice to say that if you see Lord-Captain Wilhelm Shrake at court, please inquire as to how his plasma burns have healed.
 
-Your devoted m other, Lord-Captain A oife Armengarde Bearer of the Armengarde Warrant and master of the cruiser Bansidhe
+Your devoted mother, Lord-Captain Aoife Armengarde, Bearer of the Armengarde Warrant and master of the cruiser Bansidhe
 
 <!-- page 75 -->
 
@@ -2697,11 +2697,11 @@ limitations of the flesh and embrace the potentialities of the machine.
 
 Required Career: Any, except Explorator, Missionary, Ork, and Kroot. Alternate Rank: 2 or higher (7,000 xp) Other Requirements: The Explorer must have at least 1 bionic replacement limb and 1 implant system when this Alternate Rank is taken. Additionally, he may possess no cybernetic gear of Poor quality, and at least one implant must be of Best Craftsmanship.
 
-M41. on, 004.815. er from Basti Port Wand alfien-rout to e /awk of M ard the frigat Entrusted abo
+–Entrusted aboard the frigate Hawk of Malfi en-rout to Port Wander from Bastion, 004.815.M41.
 
-eir, ughter and h ngarde, my da graine Arme To Lady I ckwork e infamous clo t /adrak, th host to Coun ip has played eks my ´agsh st several we For the pa re true. g this man a rs surroundin hat the rumou experience t now say from antus. I can count of C his servitor h morning by tal, buffed eac n lustrous me dy is plated i inch of his bo Every visible ind ind lurks beh tion, a keen m e for conversa h he is not on leam. Thoug a blinding g attendants to y of the eighth da is no fop. 6n ty, the Count spite his vani ces daily. +e l eyes he repla the artificia tained space hulk cap ip .obbla, a ed by +a Sh e were attack Malificum w the Cinerius our tour of the were it not for onfrontation escaped the c uld not have y own ship co eefnasha. M by +ak T ensive action, a valiant def ed my crew in drak. As I l of Count /a tial prowess enhanced mar l ount’s persona ands. The C ith his bare h reebootera w y nine 6rk F the Count sla I witnessed port. we return to ed as soon as be fully repair his body can ures me that surgeon ass
+To Lady Igraine Armengarde, my daughter and heir, For the past several weeks my flagship has played host to Count Hadrak, the infamous clockwork count of Cantus. I can now say from experience that the rumours surrounding this man are true. Every visible inch of his body is plated in lustrous metal, buffed each morning by his servitor attendants to a blinding gleam. Though he is not one for conversation, a keen mind lurks behind the artificial eyes he replaces daily. Despite his vanity, the Count is no fop. On the eighth day of our tour of the Cinerius Malificum we were attacked by Da Ship Gobbla, a space hulk captained by Dak Teefnasha. My own ship could not have escaped the confrontation were it not for the enhanced martial prowess of Count Hadrak. As I led my crew in a valiant defensive action, I witnessed the Count slay nine Ork Freebooterz with his bare hands. The Count’s personal surgeon assures me that his body can be fully repaired as soon as we return to port.
 
-oted mother, Your dev engarde n Aoife Arm Lord-Captai ansidhe the cruiser B nd master of de Warrant a e Armengar Bearer of th
+Your devoted mother, Lord-Captain Aoife Armengarde, Bearer of the Armengarde Warrant and master of the cruiser Bansidhe
 
 <!-- page 77 -->
 
@@ -3109,25 +3109,9 @@ While some careers are the result of specialised training or years of intensive 
 
 Other Requirements: The character must have a ougness of 40 or higher, and must posses the Melee Weapon Training (Universal), True Grit, and Die Hard Talents.
 
-T h
+Dearest Ingraine, Although I have often said you must be willing to use whatever resources are available, I warn you to be cautious of the gland warriors. Though they do indeed live up their reputation, they are a dangerous and unpredictable lot. The glands and organs that boost their combat abilities also send a berserker fury through their veins. I have heard dark tales of gland warrior bodyguards falling on those whom they were supposed to protect, overwhelmed by bloodlust. Do not tell our aristocratic cousins, but I would sooner trust a barbarian Kroot with my safety. At least they are loyal so long as the money lasts. —A. A.
 
 Traits: All Gland Warriors receive the Lostok Augmentation Trait upon taking the Alternate Rank.
-
-us of be cautio you to I warn vailable, es are a r resourc hateve to use w e willing u must b said yo ve often gh I ha Althou
-
-ine, t Ingra +eares
-
-. The table lot npredic us and u dangero ey are a tion, th ir reputa e up the deed liv ey do in hough th iors. T nd warr the gla
-
-d dark ve hear ns. I ha their vei through er fury berserk o send a ilities als bat ab their com t boost gans tha s and or gland
-
-lust. y blood helmed b , overw protect posed to ere sup m they w se who g on tho ds fallin odyguar arrior b gland w tales of
-
-y are least the ty. At my safe ot with ian 2ro barbar r trust a ld soone t I wou sins, bu ratic cou aristoc t tell our +o no
-
-s. ney last s the mo o long a loyal s
-
-A. ©A.
 
 <!-- page 87 -->
 
@@ -3395,33 +3379,13 @@ Career, it does not re-list the Navigator’s starting Skills and
 
 Talents. All Skills and Talents listed here are in addition to the Navigator’s starting Skills and Talents.
 
-¨Entrusted abo ard the Naval scout V igilo Umbra , en-rou te to P ort Wa 0 .81 nder fr .M41. om 9it ammero n,
+–Entrusted aboard the Naval scout Vigilo Umbra, en-route to Port Wander from Ritammeron, 097.819.M41.
 
-To my faithful daughter and h eir, th e Lady Igrai ne Arm engarde ,
+To my faithful daughter and heir, the Lady Igraine Armengarde, It is my regrettable duty to inform you that our dynasty’s senior Navigator, Mondrovax Brom, has taken his place at the foot of the Golden Throne. Though you knew him only as a jovial old man with boney knees, I shall forever remember him as a sage, explorer, confidante, and friend. No one can replace him in my heart. But someone must replace him aboard the Bansidhe. For this reason the Bansidhe rendezvoused with the Splendour Unknowing, a highliner maintained by House Aleene. It was aboard this stately craft that I had the pleasure meeting Mondovus Gral.
 
-It is m y regre ttable duty to i nform y ou that our dynasty ’s senior Navigator, M ondrova x Brom ,
+Expecting to deal with House functionaries, it came as a surprise when a charming young navigator greeted me at the main airlock. Though his third eye was evident, he exhibited nothing in the way of obvious mutation. Though he was unnaturally pale for one so young, he nevertheless possessed strikingly handsome features and charm to match. We spent much of the evening discussing Mondrovax with obvious fondness in our voices. Mondovus, as it happened, is Mondrovax’s maternal nephew, and had many a tale to tell about his uncle’s exploits before his service to the Armengarde dynasty. We bantered long into the night, and raised many a toast to well-remembered Mondrovax. In the midst of that night of fond reminiscences, we managed to negotiate a contract between the Armengarde dynasty and House Aleene. A skilful navigator once again guides the Bansidhe through the turbulent routes of the Expanse. What a pity that it could not be Mondovus.
 
-has take n his pl ace at th e foot o f the .olden Thro ne. Tho ugh you knew h im only as a jov ial old man
-
-with b oney knees, I s hall fore ver remember him as a sage, explorer , confida nte, and friend. No one can
-
-replace him in my heart. But someone m ust replace him abo ard the Bansid he. For this rea son the
-
-Bansid he rend eavoused with th e Splendour Unknow ing, a h ighliner maintained by /ouse A leene. It
-
-was abo ard this stately craft tha t I had the pleasure meeting Mondo vus .ra l.
-
-Expecting to de al with /ouse f unctiona ries, it came as a surprise w hen a ch arming young n avigato r
-
-greeted me at the mai n airlock. Thou gh his third ey e was evident, h e exhibited not hing in the way
-
-of obvious mu tation. T hough he was unnaturally pale fo r one so young, he nevertheless possess ed
-
-striking ly hands ome features an d charm to match. W e spent m uch of t he evening discussing M ondrova x
-
-with obvious fondnes s in our voices. Mondo vus, as it happened, is a Mondr nd had ovax’s m many a aterna tale to t l nephew ell abou , t his unc le’s exploits before his service to ban the Arm tered lon engard g into t e dynast he night y. We , and ra ised man y a toas t to wel l-remem bered M In the ondrov midst o ax. f that n ight of fond re miniscen ces, we manage d to ne A gotiate rmengar a contra de dyna ct betw sty and een the /ous e Aleen e. A skilful navigator once a throu gain gu gh the tu ides the rbulent Bansid routes o he f the Expanse. W hat a pity tha t it could not be Mondo vus.
-
-Yours in mour ning, Lord-C aptain A oife A rmenga rde Bearer of the A rmenda rde Warrant an d master of the cruiser B ansidh e
+Yours in mourning, Lord-Captain Aoife Armengarde, Bearer of the Armendarde Warrant and master of the cruiser Bansidhe
 
 <!-- page 93 -->
 

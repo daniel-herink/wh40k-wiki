@@ -219,3 +219,9 @@ Rank 8, 30,000–34,999 xp.
 | [Unnatural Perception x2](../traits/unnatural-characteristic.md) | 800 | Talent | — |
 
 _Source: RT Fear and Loathing 1.5.2, p. 15–18_
+
+## Alternate ranks
+
+These name this career in their requirements; ranks open to any career are not listed.
+
+- [Firesight Marksman](../alternate-ranks/firesight-marksman-rt.md) (fan)

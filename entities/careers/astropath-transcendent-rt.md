@@ -275,3 +275,10 @@ Rank 8, 30,000–34,999 xp.
 | [Two-Weapon Wielder (Ballistic)](../talents/two-weapon-wielder.md) | 500 | Talent | BS 35, Ag 35 |
 
 _Source: RT Core Rulebook, p. 50–52_
+
+## Alternate ranks
+
+These name this career in their requirements; ranks open to any career are not listed.
+
+- [Transubstantial Initiate](../alternate-ranks/transubstantial-initiate-rt.md)
+- [Witness of Dusk](../alternate-ranks/witness-of-dusk-rt.md)

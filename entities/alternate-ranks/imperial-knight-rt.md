@@ -1,0 +1,60 @@
+---
+title: "Imperial Knight (RT)"
+slug: imperial-knight-rt
+type: alternate-rank
+created: 2026-12-23
+updated: 2026-12-23
+lines: [rt]
+tags: [elite-advance, line-rt, fan-made]
+authority: fan
+sources:
+  - "rt/rt-the-fringe-is-yours p104"
+---
+
+# Imperial Knight (RT)
+
+> **Fan-made:** this is not from an official rulebook. It appears only in RT The Fringe is Yours.
+
+## Description
+
+Iqta’dar, Jagirdar, Bhattara, or other esoteric name depending on their House’s traditions.
+
+One does not simply “become” an Imperial Knight, but must be born into it. Usually. It is only in the rarest of unlikely situations that an outsider may become a Noble and learn the intricacies of piloting a Knight. Nonetheless, those who do find themselves behind the interface of an armored robot second only in power to the Titan Legions. As a Noble’s career expands, his Knight exerts a greater effect on his mind, driving home the constant drive for honor, valor, and loyalty, not to mention a growing nearautistic need for tradition and stability…
+
+## Requirements
+
+**Restrictions:** Only Human, non-mutant, non-psykers can select this Elite Advance package. This must be selected at character generation (which may cause an XP deficit which must be paid off through play),
+
+## Advances
+
+| Advance | Cost | Type | Prerequisites |
+|---|---|---|---|
+| Drive (Walker) +10 | 200 | Skill | Drive (Walker) |
+| Drive (Walker) +20 | 200 | Skill | Drive (Walker) +10 |
+| Tech Use | 200 | Skill | — |
+| Tech Use +10 | 200 | Skill | Tech Use |
+| Intimidate | 200 | Skill | — |
+| Intimidate +10 | 200 | Skill | Intimidate |
+| Command | 200 | Skill | — |
+| Command +10 | 200 | Skill | Command |
+| Scholastic Lore (Beasts) | 200 | Skill | — |
+| Scholastic Lore (Heraldry) | 200 | Skill | — |
+| Navigate (Surface) | 200 | Skill | — |
+| [Resistance (Psychic Powers)](../talents/resistance.md) | 200 | Talent | — |
+| [Air of Authority](../talents/air-of-authority.md) | 300 | Talent | Fel 30 |
+| [Independent Targeting](../talents/independent-targeting.md) | 300 | Talent | BS 40 |
+| [Logis Implant](../talents/logis-implant.md) | 300 | Talent | — |
+| [Fearless](../talents/fearless.md) | 500 | Talent | — |
+| [Swift Attack](../talents/swift-attack.md) | 500 | Talent | WS 35 |
+| [Lightning Attack](../talents/lightning-attack.md) | 500 | Talent | Swift Attack |
+| Monster Hunter | 500 | Talent | — |
+| [Good Reputation (Your Knightly House Here)](../talents/good-reputation.md) | 500 | Talent | Peer (Your Knightly |
+| [Knight Questoris](../traits/knight-questoris.md) | 600 | Trait | House Here), Fel 50 Knight Apparent, 1 victory in a Knight |
+| [Master of the Hunt](../talents/master-of-the-hunt.md) | 600 | Talent | Knight Questoris |
+| [Master of the Joust](../talents/master-of-the-joust.md) | 600 | Talent | Knight Questoris |
+| [Hell Rider](../talents/hell-rider.md) | 600 | Talent | Knight Questoris |
+| [Favored of Mars](../talents/favored-of-mars.md) | 600 | Talent | Knight Questoris |
+| [Knight Seneschal](../traits/knight-seneschal.md) | 800 | Trait | Knight Questoris, X |
+| [Indomitable](../talents/indomitable.md) | 800 | Talent | victories in a Knight Knight Seneschal |
+
+_Source: RT The Fringe is Yours, p. 104_

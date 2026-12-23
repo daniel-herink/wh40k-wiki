@@ -384,3 +384,19 @@ Rank 8, 10,000–14,999 xp.
 | [Sound Constitution](../talents/sound-constitution.md) | 300 | Talent | — |
 
 _Source: DH1 Core Rulebook, p. 52–56_
+
+## Alternate ranks
+
+These name this career in their requirements; ranks open to any career are not listed.
+
+- [Agent of the Lords Dragon](../alternate-ranks/agent-of-the-lords-dragon-dh1.md)
+- [Chastener](../alternate-ranks/chastener-dh1.md)
+- [Confessor](../alternate-ranks/confessor-dh1.md)
+- [Cult of the Pure Form](../alternate-ranks/cult-of-the-pure-form-dh1.md)
+- [Cult-Stalker](../alternate-ranks/cult-stalker-dh1.md)
+- [Legate Investigator](../alternate-ranks/legate-investigator-dh1.md)
+- [Malfian Bloodsworn](../alternate-ranks/malfian-bloodsworn-dh1.md)
+- [Mortiurge](../alternate-ranks/mortiurge-dh1.md)
+- [Sin Eater](../alternate-ranks/sin-eater-dh1.md)
+- [Suffering Marshal](../alternate-ranks/suffering-marshal-dh1.md)
+- [Warden of the Divisio Immoralis](../alternate-ranks/warden-of-the-divisio-immoralis-dh1.md)

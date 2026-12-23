@@ -1,0 +1,39 @@
+---
+title: "Ultramarines Chapter Advances (DW)"
+slug: ultramarines-chapter-advances-dw
+type: alternate-rank
+created: 2026-12-23
+updated: 2026-12-23
+lines: [dw]
+tags: [chapter-advances, line-dw]
+sources:
+  - "dw/dw-corerulebook p68"
+---
+
+# Ultramarines Chapter Advances (DW)
+
+For Space Marines of this Chapter, whatever their Speciality. See also the [Space Marine and Deathwatch advances](../careers/space-marine-advances-dw.md).
+
+## Advances
+
+| Advance | Cost | Type | Prerequisites |
+|---|---|---|---|
+| Charm | 400 | Skill | — |
+| Charm +10 | 400 | Skill | Charm |
+| Charm +20 | 400 | Skill | Charm +10 |
+| Command | 400 | Skill | — |
+| Command +10 | 400 | Skill | Command |
+| Command +20 | 400 | Skill | Command +10 |
+| Performer (any) | 200 | Skill | — |
+| Performer (any) +10 | 200 | Skill | Performer (same skill group) |
+| Tactics (any) | 400 | Skill | — |
+| Tactics (any) +10 | 400 | Skill | Tactics (same Skill group) |
+| Tactics (any) +20 | 400 | Skill | Tactics (same Skill group) +10 |
+| [Duty Unto Death](../talents/duty-unto-death.md) | 800 | Talent | WP 45 |
+| [Exemplar of Honour](../talents/exemplar-of-honour.md) | 800 | Talent | — |
+| [Good Reputation (any)](../talents/good-reputation.md) | 800 | Talent | Fellowship 50, Peer (same Skill group) |
+| [Hatred (Tyranids)](../talents/hatred.md) | 500 | Talent | — |
+| [Peer (any)](../talents/peer.md) | 500 | Talent | Fel 30 |
+| [Talented (Command)](../talents/talented.md) | 500 | Talent | — |
+
+_Source: DW Core Rulebook, p. 68_

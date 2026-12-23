@@ -385,3 +385,18 @@ Rank 8, 10,000–14,999 xp.
 | [Sound Constitution](../talents/sound-constitution.md) | 300 | Talent | — |
 
 _Source: DH1 Core Rulebook, p. 84–88_
+
+## Alternate ranks
+
+These name this career in their requirements; ranks open to any career are not listed.
+
+- [Cult of the Pure Form](../alternate-ranks/cult-of-the-pure-form-dh1.md)
+- [Cult-Stalker](../alternate-ranks/cult-stalker-dh1.md)
+- [Demagogue](../alternate-ranks/demagogue-dh1.md)
+- [Frateris Militia](../alternate-ranks/frateris-militia-dh1.md)
+- [Lathesmaster](../alternate-ranks/lathesmaster-dh1.md)
+- [Malfian Bloodsworn](../alternate-ranks/malfian-bloodsworn-dh1.md)
+- [Malifixer](../alternate-ranks/malifixer-dh1.md)
+- [Metallican Gunslinger](../alternate-ranks/metallican-gunslinger-dh1.md)
+- [Reclaimator](../alternate-ranks/reclaimator-dh1.md)
+- [Suffering Marshal](../alternate-ranks/suffering-marshal-dh1.md)

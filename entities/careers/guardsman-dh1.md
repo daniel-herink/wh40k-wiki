@@ -376,3 +376,20 @@ Rank 8, 10,000–14,999 xp.
 | [Sound Constitution](../talents/sound-constitution.md) | 300 | Talent | — |
 
 _Source: DH1 Core Rulebook, p. 70–74_
+
+## Alternate ranks
+
+These name this career in their requirements; ranks open to any career are not listed.
+
+- [Chaliced Commissariat Operative](../alternate-ranks/chaliced-commissariat-operative-dh1.md)
+- [Chastener](../alternate-ranks/chastener-dh1.md)
+- [Crimson Guard](../alternate-ranks/crimson-guard-dh1.md)
+- [Cult of the Pure Form](../alternate-ranks/cult-of-the-pure-form-dh1.md)
+- [Drill Abbot](../alternate-ranks/drill-abbot-dh1.md)
+- [Feral Warrior](../alternate-ranks/feral-warrior-dh1.md)
+- [Legate Investigator](../alternate-ranks/legate-investigator-dh1.md)
+- [Malfian Bloodsworn](../alternate-ranks/malfian-bloodsworn-dh1.md)
+- [Penal Legionnaire](../alternate-ranks/penal-legionnaire-dh1.md)
+- [Pyroclast](../alternate-ranks/pyroclast-dh1.md)
+- [Sin Eater](../alternate-ranks/sin-eater-dh1.md)
+- [Suffering Marshal](../alternate-ranks/suffering-marshal-dh1.md)

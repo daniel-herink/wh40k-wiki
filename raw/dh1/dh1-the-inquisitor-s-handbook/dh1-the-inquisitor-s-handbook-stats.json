@@ -1,7 +1,7 @@
 {
  "slug": "dh1-the-inquisitor-s-handbook",
  "pages": 257,
- "chars": 1007648,
+ "chars": 1007524,
  "avg_chars": 3920,
  "empty_pages": [
   1,
@@ -19,8 +19,8 @@
  "running_dropped": 188,
  "drop_caps": 51,
  "tables_rendered": 79,
- "lig_joins": 1,
+ "lig_joins": 0,
  "dup_ratio": 0.0006,
- "seconds": 42.4,
+ "seconds": 43.5,
  "error": null
 }

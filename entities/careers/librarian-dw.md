@@ -197,3 +197,9 @@ Rank 8, 45,000–49,999 xp.
 *See Chapter 6: Psychic Powers
 
 _Source: DW Core Rulebook, p. 82–83_
+
+## Alternate ranks
+
+These name this career in their requirements; ranks open to any career are not listed.
+
+- [Deathwatch Epistolary](../alternate-ranks/deathwatch-epistolary-dw.md)

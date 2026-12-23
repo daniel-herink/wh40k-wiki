@@ -1,0 +1,52 @@
+---
+title: "Kor’o Supreme Admiral (RT)"
+slug: koro-supreme-admiral-rt
+type: alternate-rank
+created: 2026-12-23
+updated: 2026-12-23
+lines: [rt]
+tags: [alternate-rank, line-rt, fan-made]
+authority: fan
+sources:
+  - "rt/rt-the-fringe-is-yours p57"
+---
+
+# Kor’o Supreme Admiral (RT)
+
+> **Fan-made:** this is not from an official rulebook. It appears only in RT The Fringe is Yours.
+
+## Description
+
+For every High Commander on the ground, there is a dedicated Supreme Admiral of the Air Caste to support him from the sky. The Admiral is a veteran of dozens of interstellar battles, and can direct the fleet under his command as if they were a mighty shoal of predatory fish. The Admiral commands sternly but clearly, the vessels and strike craft pushed beyond their limit to seize victory on the Winds of Spess. A fleet shepherded by a Kor’o Admiral is almost guaranteed victory.
+
+## Requirements
+
+**Required Career:** Air Caste Sky Captain
+
+**Alternate Rank:** 8 (30,000 xp or higher)
+
+Careers: [Air Caste Sky Captain](../careers/air-caste-sky-captain-rt.md).
+
+## Advances
+
+| Advance | Cost | Type | Prerequisites |
+|---|---|---|---|
+| Logic | 200 | Skill | — |
+| Logic +10 | 200 | Skill | Logic |
+| Logic +20 | 200 | Skill | Logic +10 |
+| Navigate (Stellar) | 200 | Skill | — |
+| Navigate (Stellar) +10 | 200 | Skill | Navigate (Stellar) |
+| Navigate (Stellar) +20 | 200 | Skill | Navigate (Stellar) +10 |
+| Navigate (ZFR Hyperspace) | 200 | Skill | — |
+| Navigate (ZFR Hyperspace) +10 | 200 | Skill | Navigate (ZFR Hyperspace) |
+| Navigate (Webway) | 200 | Skill | — |
+| [Air of Authority](../talents/air-of-authority.md) | 200 | Talent | Fel 30 |
+| [Talented (Pilot (Spacecraft))](../talents/talented.md) | 200 | Talent | — |
+| [Combat Formation](../talents/combat-formation.md) | 500 | Talent | Int 30 |
+| [Foresight](../talents/foresight.md) | 500 | Talent | Int 30 |
+| Master and Commander | 500 | Talent | Int 35, Fel 35 |
+| [Voidship Hunter](../talents/voidship-hunter.md) | 500 | Talent | Void Tactician |
+| [Good Reputation (Underworld)](../talents/good-reputation.md) | 500 | Talent | Fel 45, Peer (Underworld) |
+| Fleet Commands x4 | 400 | Order | — |
+
+_Source: RT The Fringe is Yours, p. 57_

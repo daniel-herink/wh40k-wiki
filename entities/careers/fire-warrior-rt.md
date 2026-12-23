@@ -290,3 +290,14 @@ Rank 8, 30,000–34,999 xp.
 | [Through Unity, Devastation](../talents/through-unity-devastation.md) | 1000 | Talent | BS 45, Furious Fusillade, Command +20 |
 
 _Source: RT taucharacterguide, p. 13–17_
+
+## Alternate ranks
+
+These name this career in their requirements; ranks open to any career are not listed.
+
+- [Battlesuit Pilot](../alternate-ranks/battlesuit-pilot-rt.md)
+- [Combat Sapper](../alternate-ranks/combat-sapper-rt.md) (fan)
+- [Drone Handler](../alternate-ranks/drone-handler-rt.md)
+- [Firesight Marksman](../alternate-ranks/firesight-marksman-rt.md) (fan)
+- [Pathfinder](../alternate-ranks/pathfinder-rt-alternate-rank.md)
+- [Shas’o High Commander](../alternate-ranks/shaso-high-commander-rt.md) (fan)

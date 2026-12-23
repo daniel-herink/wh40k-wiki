@@ -272,3 +272,11 @@ Rank 8, 30,000–34,999 xp.
 | [Unarmed Master](../talents/unarmed-master.md) | 500 | Talent | WS 45, Ag 40 Unarmed Warrior |
 
 _Source: RT Core Rulebook, p. 58–60_
+
+## Alternate ranks
+
+These name this career in their requirements; ranks open to any career are not listed.
+
+- [Defender of the Fourth Cipher](../alternate-ranks/defender-of-the-fourth-cipher-rt.md)
+- [Reliquarist](../alternate-ranks/reliquarist-rt.md)
+- [Torchbearer](../alternate-ranks/torchbearer-rt.md)

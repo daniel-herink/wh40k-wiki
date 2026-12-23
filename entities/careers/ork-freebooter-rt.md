@@ -264,3 +264,16 @@ Rank 8, 30,000–34,999 xp.
 | [WAAAGH!](../talents/waaagh.md) | 500 | Talent | Ork, Berserk Charge, Furious Assault, WS 40 |
 
 _Source: RT intothestorm, p. 68–70_
+
+## Alternate ranks
+
+These name this career in their requirements; ranks open to any career are not listed.
+
+- [Cybork](../alternate-ranks/cybork-rt.md) (fan)
+- [Flash Git](../alternate-ranks/flash-git-rt.md) (fan)
+- [Ork Kommando](../alternate-ranks/ork-kommando-rt.md)
+- [Ork Mekboy](../alternate-ranks/ork-mekboy-rt.md)
+- [Painboy](../alternate-ranks/painboy-rt.md) (fan)
+- [Stormboy](../alternate-ranks/stormboy-rt.md) (fan)
+- [Tankbusta](../alternate-ranks/tankbusta-rt.md) (fan)
+- [Warboss](../alternate-ranks/warboss-rt.md) (fan)

@@ -275,3 +275,10 @@ Rank 8, 30,000–34,999 xp.
 | [Thrown Weapon Training (Universal)](../talents/thrown-weapon-training.md) | 500 | Talent | — |
 
 _Source: RT Core Rulebook, p. 62–64_
+
+## Alternate ranks
+
+These name this career in their requirements; ranks open to any career are not listed.
+
+- [Elutrian Devotee](../alternate-ranks/elutrian-devotee-rt.md)
+- [Navis Scion](../alternate-ranks/navis-scion-rt.md)

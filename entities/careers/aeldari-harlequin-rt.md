@@ -260,3 +260,11 @@ Rank 8, 30,000–34,999 xp.
 | [Unnatural Agility x3](../traits/unnatural-characteristic.md) | 1000 | Talent | — |
 
 _Source: RT The Fringe is Yours, p. 11–14_
+
+## Alternate ranks
+
+These name this career in their requirements; ranks open to any career are not listed.
+
+- [Death Jester](../alternate-ranks/death-jester-rt.md) (fan)
+- [Shadowseer](../alternate-ranks/shadowseer-rt.md) (fan)
+- [Solitaire](../alternate-ranks/solitaire-rt.md) (fan)

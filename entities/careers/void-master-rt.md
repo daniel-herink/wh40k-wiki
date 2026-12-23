@@ -275,3 +275,10 @@ Rank 8, 30,000–34,999 xp.
 | [Unarmed Master](../talents/unarmed-master.md) | 500 | Talent | WS 45, Ag 40 Unarmed Warrior |
 
 _Source: RT Core Rulebook, p. 70–72_
+
+## Alternate ranks
+
+These name this career in their requirements; ranks open to any career are not listed.
+
+- [Flight Marshal](../alternate-ranks/flight-marshal-rt.md)
+- [Reliquarist](../alternate-ranks/reliquarist-rt.md)

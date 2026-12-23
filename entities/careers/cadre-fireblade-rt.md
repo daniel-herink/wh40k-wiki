@@ -250,3 +250,9 @@ Rank 8, 30,000–34,999 xp.
 | [Versatile Shooter](../talents/versatile-shooter.md) | 500 | Talent | Sharpshooter |
 
 _Source: RT Fear and Loathing 1.5.2, p. 10–13_
+
+## Alternate ranks
+
+These name this career in their requirements; ranks open to any career are not listed.
+
+- [Shas’o High Commander](../alternate-ranks/shaso-high-commander-rt.md) (fan)

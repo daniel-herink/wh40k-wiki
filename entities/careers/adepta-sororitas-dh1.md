@@ -456,3 +456,9 @@ Rank 8, 10,000–14,999 xp.
 | [Sound Constitution](../talents/sound-constitution.md) | 300 | Talent | — |
 
 _Source: DH1 The Inquisitor's Handbook, p. 44–51_
+
+## Alternate ranks
+
+These name this career in their requirements; ranks open to any career are not listed.
+
+- [Sister Oblatia](../alternate-ranks/sister-oblatia-dh1.md)

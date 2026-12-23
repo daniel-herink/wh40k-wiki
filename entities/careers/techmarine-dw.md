@@ -172,3 +172,9 @@ Rank 8, 45,000–49,999 xp.
 | [The Flesh is Weak 5](../talents/the-flesh-is-weak.md) | 1,000 | Talent | The Flesh is Weak 4 |
 
 _Source: DW Core Rulebook, p. 90–91_
+
+## Alternate ranks
+
+These name this career in their requirements; ranks open to any career are not listed.
+
+- [Deathwatch Forge Master](../alternate-ranks/deathwatch-forge-master-dw.md)

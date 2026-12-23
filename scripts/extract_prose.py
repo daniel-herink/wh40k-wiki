@@ -878,6 +878,17 @@ def extract_book(job: dict) -> dict:
             if right.startswith("<!-- whole page -->"):
                 page_texts[pno - 1] = right.split("-->", 1)[1].strip()
                 continue
+            if right.startswith("<!-- replaces:"):       # paragraphs named by their first letters: slanted notes, out of order
+                names, right = right[len("<!-- replaces:"):].split("-->", 1)
+                names = [n.strip() for n in names.split(" | ")]
+                own = page_texts[pno - 1].split("\n\n")
+                bare = [re.sub(r"\s", "", q) for q in own]             # stray spaces are repaired later: compare without them
+                hit = [j for j, q in enumerate(bare) if any(q == n if len(n) < 6 else q.startswith(n) for n in names)]
+                if len(hit) != len(names):
+                    raise ValueError(f"p{pno}: {len(hit)} of {len(names)} paragraphs found for data/ocr_text")
+                own[hit[0]] = right.strip()
+                page_texts[pno - 1] = "\n\n".join(q for j, q in enumerate(own) if j not in hit[1:])
+                continue
             if right.startswith("<!-- before own text -->"):        # index entries, then the readable rest
                 right = right.split("-->", 1)[1].strip()
                 own = [q for q in drop_scrambled(page_texts[pno - 1], right).split("\n\n") if len(q.strip()) > 1]

@@ -372,3 +372,18 @@ Rank 8, 10,000–14,999 xp.
 | [Sound Constitution](../talents/sound-constitution.md) | 300 | Talent | — |
 
 _Source: DH1 Core Rulebook, p. 58–62_
+
+## Alternate ranks
+
+These name this career in their requirements; ranks open to any career are not listed.
+
+- [Agent of the Lords Dragon](../alternate-ranks/agent-of-the-lords-dragon-dh1.md)
+- [Chastener](../alternate-ranks/chastener-dh1.md)
+- [Cult of the Pure Form](../alternate-ranks/cult-of-the-pure-form-dh1.md)
+- [Maletek Stalker](../alternate-ranks/maletek-stalker-dh1.md)
+- [Malfian Bloodsworn](../alternate-ranks/malfian-bloodsworn-dh1.md)
+- [Metallican Gunslinger](../alternate-ranks/metallican-gunslinger-dh1.md)
+- [Moritat Reaper](../alternate-ranks/moritat-reaper-dh1.md)
+- [Redemptionist](../alternate-ranks/redemptionist-dh1.md)
+- [Sin Eater](../alternate-ranks/sin-eater-dh1.md)
+- [Suffering Marshal](../alternate-ranks/suffering-marshal-dh1.md)

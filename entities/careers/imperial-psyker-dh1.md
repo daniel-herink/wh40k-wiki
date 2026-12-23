@@ -538,3 +538,15 @@ Rank 8, 10,000–14,999 xp.
 | Forbidden Lore (Daemonology) +10 | 300 | Skill | Forbidden Lore (Daemonology) |
 
 _Source: DH1 Core Rulebook, p. 76–82_
+
+## Alternate ranks
+
+These name this career in their requirements; ranks open to any career are not listed.
+
+- [Cult of the Pure Form](../alternate-ranks/cult-of-the-pure-form-dh1.md)
+- [Demagogue](../alternate-ranks/demagogue-dh1.md)
+- [Imperial Diviner](../alternate-ranks/imperial-diviner-dh1.md)
+- [Legate Investigator](../alternate-ranks/legate-investigator-dh1.md)
+- [Tainted Psyker](../alternate-ranks/tainted-psyker-dh1.md)
+- [Templar Calix of the Scholastia Psykana](../alternate-ranks/templar-calix-of-the-scholastia-psykana-dh1.md)
+- [Theomancer](../alternate-ranks/theomancer-dh1.md)

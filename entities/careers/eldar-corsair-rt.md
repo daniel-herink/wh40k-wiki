@@ -256,3 +256,16 @@ Rank 8, 30,000–34,999 xp.
 | [Unnatural Agility x3](../traits/unnatural-characteristic.md) | 1000 | Talent | Unnatural Agility x2 |
 
 _Source: RT Fear and Loathing 1.5.2, p. 29–32_
+
+## Alternate ranks
+
+These name this career in their requirements; ranks open to any career are not listed.
+
+- [Dark Reaper](../alternate-ranks/dark-reaper-rt.md) (fan)
+- [Fire Dragon](../alternate-ranks/fire-dragon-rt.md) (fan)
+- [Howling Banshee](../alternate-ranks/howling-banshee-rt.md) (fan)
+- [Shadow Spectre](../alternate-ranks/shadow-spectre-rt.md) (fan)
+- [Striking Scorpion](../alternate-ranks/striking-scorpion-rt.md) (fan)
+- [Swooping Hawk](../alternate-ranks/swooping-hawk-rt.md) (fan)
+- [Void Dreamer](../alternate-ranks/void-dreamer-rt.md) (fan)
+- [Warlock](../alternate-ranks/warlock-rt.md) (fan)

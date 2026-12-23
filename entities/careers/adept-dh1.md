@@ -389,3 +389,19 @@ Rank 8, 10,000–14,999 xp.
 | Unnatural Intelligence | 500 | — | — |
 
 _Source: DH1 Core Rulebook, p. 46–50_
+
+## Alternate ranks
+
+These name this career in their requirements; ranks open to any career are not listed.
+
+- [Agent of the Lords Dragon](../alternate-ranks/agent-of-the-lords-dragon-dh1.md)
+- [Bonded Emissary](../alternate-ranks/bonded-emissary-dh1.md)
+- [Calixian Xeno-Arcanist](../alternate-ranks/calixian-xeno-arcanist-dh1.md)
+- [Cult of the Pure Form](../alternate-ranks/cult-of-the-pure-form-dh1.md)
+- [Daemonym Seeker](../alternate-ranks/daemonym-seeker-dh1.md)
+- [Demagogue](../alternate-ranks/demagogue-dh1.md)
+- [Frateris Militia](../alternate-ranks/frateris-militia-dh1.md)
+- [Legate Investigator](../alternate-ranks/legate-investigator-dh1.md)
+- [Magistrate](../alternate-ranks/magistrate-dh1.md)
+- [Malefic Scholar](../alternate-ranks/malefic-scholar-dh1.md)
+- [Verispex Adept](../alternate-ranks/verispex-adept-dh1.md)

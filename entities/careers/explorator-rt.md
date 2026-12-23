@@ -277,3 +277,13 @@ Rank 8, 30,000–34,999 xp.
 | [Void Tactician](../talents/void-tactician.md) | 500 | Talent | Int 35 |
 
 _Source: RT Core Rulebook, p. 54–56_
+
+## Alternate ranks
+
+These name this career in their requirements; ranks open to any career are not listed.
+
+- [Acolyte of Abraxas](../alternate-ranks/acolyte-of-abraxas-rt.md)
+- [Archmagos](../alternate-ranks/archmagos-rt.md) (fan)
+- [Genetor](../alternate-ranks/genetor-rt.md)
+- [Magos Dominus](../alternate-ranks/magos-dominus-rt.md) (fan)
+- [Reliquarist](../alternate-ranks/reliquarist-rt.md)

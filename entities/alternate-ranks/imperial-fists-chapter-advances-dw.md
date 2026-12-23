@@ -1,0 +1,32 @@
+---
+title: "Imperial Fists Chapter Advances (DW)"
+slug: imperial-fists-chapter-advances-dw
+type: alternate-rank
+created: 2026-12-23
+updated: 2026-12-23
+lines: [dw]
+tags: [chapter-advances, line-dw]
+sources:
+  - "dw/dw-ritesofbattle p50"
+---
+
+# Imperial Fists Chapter Advances (DW)
+
+For Space Marines of this Chapter, whatever their Speciality. See also the [Space Marine and Deathwatch advances](../careers/space-marine-advances-dw.md).
+
+## Advances
+
+| Advance | Cost | Type | Prerequisites |
+|---|---|---|---|
+| Tactics (any) | 100 | Skill | — |
+| Tactics (any) +10 | 100 | Skill | Tactics (any) |
+| Tactics (any) +20 | 100 | Skill | Tactics (any) +10 |
+| Lore: Forbidden (Traitor Legions) | 100 | Skill | — |
+| Lore: Forbidden (Traitor Legions) +10 | 100 | Skill | Lore: Forbidden (Traitor Legions) |
+| Lore: Forbidden (Traitor Legions) +20 | 100 | Skill | Lore: Forbidden (Traitor Legions) +10 |
+| [Siegecraft](../talents/siegecraft.md) | 500 | Talent | — |
+| [Hatred (Traitor Legions)](../talents/hatred.md) | 300 | Talent | — |
+| [Eye of Vengeance](../talents/eye-of-vengeance.md) | 1000 | Talent | Adeptus Astartes, BS 50 |
+| [Peer (Adeptus Astartes)](../talents/peer.md) | 400 | Talent | Fel 30 |
+
+_Source: DW ritesofbattle, p. 50_

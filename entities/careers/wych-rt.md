@@ -289,3 +289,14 @@ Rank 8, 30,000–34,999 xp.
 | [Tormentor’s Supremacy](../talents/tormentors-supremacy.md) | 1000 | Talent | Power Through Pain, Tormentor’s Vigour |
 
 _Source: RT The Dark Kin (Soul Reaver Companion), p. 4–7_
+
+## Alternate ranks
+
+These name this career in their requirements; ranks open to any career are not listed.
+
+- [Beastmaster](../alternate-ranks/beastmaster-rt-fan.md) (fan)
+- [Fleshcrafter Disciple](../alternate-ranks/fleshcrafter-disciple-rt.md)
+- [Incubus Initiate](../alternate-ranks/incubus-initiate-rt.md)
+- [Lhamaean](../alternate-ranks/lhamaean-rt.md) (fan)
+- [Skyterror](../alternate-ranks/skyterror-rt.md)
+- [Succubus](../alternate-ranks/succubus-rt.md) (fan)

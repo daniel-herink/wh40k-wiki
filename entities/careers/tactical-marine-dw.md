@@ -148,3 +148,9 @@ Rank 8, 45,000–49,999 xp.
 | [Stalwart Defence](../talents/stalwart-defence.md) | 800 | Talent | — |
 
 _Source: DW Core Rulebook, p. 86–87_
+
+## Alternate ranks
+
+These name this career in their requirements; ranks open to any career are not listed.
+
+- [Wolf Scout](../alternate-ranks/wolf-scout-dw.md)

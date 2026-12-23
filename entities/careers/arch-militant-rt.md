@@ -275,3 +275,10 @@ Rank 8, 30,000–34,999 xp.
 | [Wall of Steel](../talents/wall-of-steel.md) | 500 | Talent | Ag 35 |
 
 _Source: RT Core Rulebook, p. 46–48_
+
+## Alternate ranks
+
+These name this career in their requirements; ranks open to any career are not listed.
+
+- [Defender of the Fourth Cipher](../alternate-ranks/defender-of-the-fourth-cipher-rt.md)
+- [Gland Warrior](../alternate-ranks/gland-warrior-rt.md)
