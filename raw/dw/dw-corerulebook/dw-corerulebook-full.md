@@ -167,11 +167,13 @@ Alan Merrett, Games Workshop 2010
 
 <!-- page 8 -->
 
-)RUPRUH WKDQDKXQGU HGFHQWXULHVW KH(PSHURUK DVVDWLPPRE LOHRQWKH*RO GHQ 7KURQHRI (DUWK+HLV WKHPDVWHURI 0DQNLQGE\ WKHZLOORIWKH JRGVDQGPD VWHU RIDPLOOLR QZRUOGVE\WK HPLJKWRIKLV LQH[KDXVWLEOH DUPLHV+HLV DURWWLQJFDUF DVV ZULWKLQJL QYLVLEO\ZLWK SRZHUIURPWK H'DUN$JHRI 7HFKQRORJ\+ HLVWKH&DUU LRQ /RUGRIWK H,PSHULXPIR UZKRPDWKRX VDQGVRXOVDUH VDFULÀFHGHYH U\GD\VRWKD WKH PD\QHYHU WUXO\GLH
+#### It is the 41st Millennium...
 
-<HWLQKLV GHDWKOHVVVWDW HWKH(PSHUR U FRQWLQXHV KLVHWHUQDOYLJ LODQFH0LJKW \ EDWWOHÁHHWV FURVV WKH ' DHPRQLQIHVWH G PLDVPD R I WKH ZDUS WKH RQO\ URX WH EHWZHHQ G LVWDQW VWDUV WKHLU ZD\ O LW E\ WKH $VWURQRPLFDQ WKH SV\FKL F PDQLIHVWDW LRQ RI WKH ( PSHURU·V ZLO O 9DVWDUPL HVJLYHEDWWOH LQKLVQDPHR Q XQFRXQWHG ZRUOGV*UHDW HVWDPRQJVWKL V VROGLHUV DU H WKH $GHSWX V $VWDUWHV WK H 6SDFH 0D ULQHV ELRHQJ LQHHUHG VXSHU ZDUULRUV 7KHLU FRPUD GHV LQ DUP V DUH OHJLRQ WKH ,PSHULD O *XDUG DQG FRXQWOHVV S ODQHWDU\ GHIH QFH IRUFHV WK H HYHUYLJLOD QW,QTXLVLWLRQ DQGWKH7HFK 3ULHVWV RI WKH $GHSWXV 0HFKDQLFXV WR QDPH E XW D IHZ %X W IRU DOO WKHLU PXOWLWXGHV WKH\DUHEDU HO\HQRXJKWR KROG RŊ WK H HYHUSUHVHQ W WKUHDW IURP DOLHQVKHUH WLFVPXWDQWV³ DQGZRUVH
+For more than a hundred centuries the Emperor has sat immobile on the Golden Throne of Earth. He is the master of Mankind by the will of the gods, and master of a million worlds by the might of his inexhaustible armies. He is a rotting carcass writhing invisibly with power from the Dark Age of Technology. He is the Carrion Lord of the Imperium for whom a thousand souls are sacrificed every day, so that he may never truly die.
 
-7REHDP DQLQVXFKWLP HVLVWREHRQ HDPRQJVWXQ WROGELOORQV,W LVWROLYHLQ WKH FUXHOOHVWDQ GPRVWEORRG \UHJLPHLPDJ LQDEOH)RUJH WWKHSRZHURI WHFKQRORJ\D QG VFLHQFHIRU VRPXFKKDVE HHQIRUJRWWHQ QHYHUWREHUH OHDUQHG)RUJ HWWKHSURPLVH RI SURJUHVVDQ GXQGHUVWDQG LQJIRULQWKH JULPGDUNQHVV RIWKHIDUIXW XUHWKHUHLVRQ O\ ZDU7KHUH LVQRSHDFHDP RQJVWWKHVWDU VRQO\DQHWHU QLW\RIFDUQDJ HDQGVODXJKW HU DQGWKHODX JKWHURIWKLUV WLQJJRGV
+Yet in his deathless state, the Emperor continues his eternal vigilance. Mighty battlefleets cross the Daemon-infested miasma of the warp, the only route between distant stars, their way lit by the Astronomican, the psychic manifestation of the Emperor’s will. Vast armies give battle in his name on uncounted worlds. Greatest amongst his soldiers are the Adeptus Astartes, the Space Marines, bio-engineered super-warriors. Their comrades in arms are legion: the Imperial Guard and countless planetary defence forces, the ever-vigilant Inquisition and the Tech-Priests of the Adeptus Mechanicus, to name but a few. But for all their multitudes, they are barely enough to hold off the ever-present threat from aliens, heretics, mutants—and worse.
+
+To be a man in such times is to be one amongst untold billons. It is to live in the cruellest and most bloody regime imaginable. Forget the power of technology and science, for so much has been forgotten, never to be re-learned. Forget the promise of progress and understanding, for in the grim darkness of the far future, there is only war. There is no peace amongst the stars, only an eternity of carnage and slaughter, and the laughter of thirsting gods.
 
 <!-- page 9 -->
 
@@ -338,6 +340,27 @@ been destroyed, leaving no records of the deeds. Others have been lost in more r
 Each Chapter has its own methods of recruiting young warriors to fill its ranks. Many are based on a single homeworld and recruit solely from that populace, setting trials and tests for prospective candidates to weed out all but the strongest and the
 
 most faithful. These worlds are often technologically backward with strong militaristic societies, where male children who show potential are pushed harder and harder, that they may one day have a chance to join the ranks of the Space Marines, who are often known to such peoples as ‘star warriors’, ‘sky knights,’ or similar names. Because feral worlds are rough, primitive, and untamed, their inhabitants invariably provide excellent recruits. For true aggression and nigh-psychotic killer-instinct, however, few recruits can best the murderous city-scum that roam the darkest pits of the Hive worlds. Driven to extremes of violence by the pressures of hive world living, these merciless killers are usually ignored by the authorities. They make ideal Space Marine recruits, and whole gangs of city-scum are sometimes hunted down and made to undergo the trials. Some recruits are drawn from the more civilised worlds of the Imperium, but not very many. Those planets used by the Space Marines as recruiting worlds are observed closely by the Chapter’s Apothecaries and Chaplains. The population’s genetic purity must be maintained, in order to conserve those qualities that serve the Space Marines’ purposes best. Their spiritual health is also maintained, to ensure that no trace of the influence of the Ruinous Powers becomes manifest. Such observations are in general carried out from a distance, and it is rare for the society to have any direct contact
+
+#### ORGANISATION
+
+At the core of the Codex Astartes is the organisation of the Chapter. A Chapter comprises ten Companies, each consisting of a hundred Space Marines.
+
+| Headquarters | Members |
+|---|---|
+| Armoury | Techmarines & Servitors, Whirlwinds, Vindicators, Predators |
+| Headquarters Staff | Master of the Chapter, Senior Officers, Administrative Staff, Support Personnel |
+| Librarians | Chief Librarian, Epistoleries, Codiciers, Lexicaniums |
+
+| Group | Company | Officers | Squads | Support |
+|---|---|---|---|---|
+| Veterans | 1st (Veteran) Company | Captain, Chaplain, Apothecary, Standard Bearer | 20 Terminator or 10 Veteran | Dreadnoughts, Rhinos, Land Raiders |
+| Battle Companies | 2nd–5th Companies | Captain, Chaplain, Apothecary, Standard Bearer | 6 Tactical, 2 Assault, 2 Devastator | Dreadnoughts, Rhinos, Bikes, Land Raiders |
+| Reserve Companies | 6th–7th Companies | Captain, Chaplain, Apothecary, Standard Bearer | 10 Tactical | Dreadnoughts, Rhinos, Land Raiders |
+| Reserve Companies | 8th Company | Captain, Chaplain, Apothecary, Standard Bearer | 10 Assault | Dreadnoughts, Rhinos, Land Raiders, Bikes |
+| Reserve Companies | 9th Company | Captain, Chaplain, Apothecary, Standard Bearer | 10 Devastator | Dreadnoughts, Rhinos |
+| Scouts | 10th (Scout) Company | Captain, Chaplain, Apothecary | Scouts | — |
+
+Battle Companies form the main battle strength of a Chapter, with the other Companies providing support. Once a campaign is underway, casualties in the Battle Companies are replaced from the Reserve Companies to keep them near to full strength. Most Chapters prefer not to commit their entire force to any one campaign as heavy losses could effectively destroy the Chapter.
 
 <!-- page 16 -->
 
@@ -945,8 +968,6 @@ who would contest the right to lead the Crusade will battle one another with var
 
 The Black Templars have no single home world. Instead, they live in their Crusade fleets, upon many battle-barges, strike cruisers, training vessels, and gigantic forgeships. The Black Templars establish chapter keeps on every world they conquer or reclaim for the Emperor. The main purpose of the chapter keeps is to recruit new Space Marines from the population, and to act as staging posts for mustering the Crusades. These chapter keeps are sizeable, with chambers to accommodate two to three companies of Space Marines, but are far smaller than the fortress-monasteries of other Chapters. However, there have been hundreds of chapter keeps established over the millennia, some of which are still standing, others which have fallen into ruin and disrepair and are no longer manned. The High Marshal himself has his own battle-barge, the Eternal Crusader, and he can travel from Crusade to Crusade lending his military genius and spiritual guidance to those under his command. The Eternal Crusader is gigantic, even for a battle-barge, having been expanded and refitted over ten
 
-## 7KH( PSH URU·V &KDP SLRQ
-
 thousand years with extra docking facilities for escort ships, additional launch bays for shuttles and Thunderhawk gunships, as well as accommodation for twice as many Space Marines than a normal battle-barge.
 
 ## RIGHTEOUS ZEAL
@@ -957,7 +978,9 @@ All Space Marines are renowned for their fervent dedication, but the extent of t
 
 In battle, the Black Templars seek to continue to fight in the manner of their founder, Sigismund, preferring close combat over ranged warfare. Face-to-face with his enemy, a Black Templar seeks to earn glory and respect and be sure that his foe is truly vanquished, fighting with righteous fury and the noblest ideals of honour. This is truly emphasised by the fanaticism of Black Templar Battle-Brothers, whose righteous anger makes them loathe to retreat before an enemy. They will instead drive towards the foe relentlessly, their own casualties only serving to spur them on still further, hungry for vengeance on the slayers of their brethren.
 
-2QWKHH YHRIEDWW OHDOORI WKH%DWWOH %URWKHUV RID%ODF N7HPSODU IRUFHSUD \WRJHWKHU ZLV VHHNLQJS GRPDQG XULW\ WKHVWUHQJ WKWRVOD\ WKHHQHPL HVRIWKH( PSHURU6 KRXOGRQH EHJLIWHG ZLWKDYLV (PSHUR LRQIURPW UKHZLOO KH SUHVHQWKLP VHOIWRWK H&KDSODLQ VZKRZLO ODQRLQWK LPDVWKH( PSHURU·V E &KDPSLRQ HHQWUXVWHG +HZLOO ZLWKWKH EHVWZHDS RQVDQGD UPRXULQW KHIRUFH$ OWKRXJKW KHDFWXDOZ HDSRQDQ FKDQJ GDUPRXU HWKHVHYH PD\ VWPHQWVD UHDOZD\V NQRZQDV WKH%ODFN 6ZRUGDQG WKH$UPR XURI)DLW K,QEDWW GXW\DQG OHLWLVWKH KRQRXURI WKH(PSH URU·V&KDP SLRQWRVH HNRXWWKH FKDPSLRQ VRIWKHHQ HP\DQGF VLQJ KDOOHQJHWK OHFRPEDW HPWR MXVWDV6L JLVPXQGG LGDWWKH% DWWOHRIWK H(PSHURU ·V3DODFHD WWKHKHLJK WRIWKH+ $OWKRXJ RUXV+HUHV KIHZIRH \ VKDYHVSH FLÀFFKDP SLRQVLWLV XVXDOO\V XIÀFLHQWI RUWKH(PS HURU·V&KD HQ PSLRQWR HP\OHDGH NLOODQ\ UDVZHOOD VDQ\RQH HOVHZKRLV XQOXFN\H QRXJKWRF URVVKLVSD WK,WLVFR QVLGHUHGD WKH( EDGRPHQ PSHURU·V& IRU KDPSLRQW RIDOODQG LIKHGRHV VRLWLVWK HGXW\RI KLVIHOORZ EUHWKUHQW REHDUKLV WKHÀHOGR ERG\IURP IEDWWOHDQ GUHFODLP WKH$UPRX URI)DLWK DQGWKH% ODFN6ZRU G
+#### The Emperor’s Champion
+
+On the eve of battle, all of the Battle-Brothers of a Black Templar force pray together, seeking purity, wisdom, and the strength to slay the enemies of the Emperor. Should one be gifted with a vision from the Emperor, he will present himself to the Chaplains, who will anoint him as the Emperor’s Champion. He will be entrusted with the best weapons and armour in the force. Although the actual weapon and armour may change, these vestments are always known as the Black Sword and the Armour of Faith. In battle, it is the duty and honour of the Emperor’s Champion to seek out the champions of the enemy and challenge them to single combat, just as Sigismund did at the Battle of the Emperor’s Palace at the height of the Horus Heresy. Although few foes have specific champions, it is usually sufficient for the Emperor’s Champion to kill any enemy leader, as well as anyone else who is unlucky enough to cross his path. It is considered a bad omen for the Emperor’s Champion to fall, and if he does so, it is the duty of his fellow brethren to bear his body from the field of battle and reclaim the Armour of Faith and the Black Sword.
 
 <!-- page 41 -->
 
@@ -1009,8 +1032,6 @@ and purifying their blood as they slumber. This is even true of many Blood Angel
 
 The Blood Angels adhere closely to the organisation laid down in Roboute Guilliman’s Codex Astartes, and the Chapter’s Battle-Brothers are equipped in a similar manner to most other Space Marines. The Battle-Brothers often display a savage desire to engage their foes in the fury of close combat, their rage growing all the stronger the closer to succumbing to the Red Thirst the Blood Angel steps. Most of the time, the Blood Angels are able to hold their curse in check, but those they engage in assault soon discover the bloodthirsty savagery of the sons of Sanguinius. Blood Angels are unique amongst the Space Marines in that their gene-seed contains the encoded experience of their Primarch, and most deeply imprinted of all is the memory of Sanguinius’ final battle with Horus. Sometimes, on the eve of battle, an event or circumstance will trigger this embedded memory and the Battle-Brother’s mind is suddenly wrenched into the distant past. The Black Rage overcomes the Blood Angel as the memories and consciousness of Sanguinius intrude upon his mind, and dire events ten thousand years old flood into the present. A warrior overcome with the Black Rage appears half mad with fury; he is unable to distinguish past from present and does not recognise his comrades. He may believe he is Sanguinius
 
-6$1*8,1,86
-
 #### BLOOD ANGELS CHARACTERS
 
 The Blood Angels’ battle honours encompass millennia of victories, many purchased with ferocity in closequarters combat. Blood Angels Space Marines have developed great manual dexterity and coordination in the pursuit of art, due to their exceptionally long life spans. Blood Angels Space Marines gain the following benefits: +5 Weapon Skill, +5 Agility, and the Blood Frenzy Solo Mode ability (see page 217).
@@ -1021,9 +1042,11 @@ The Red Thirst is a Demeanour (see page 32) unique to Space Marines from the Blo
 
 upon the eve of his destruction, and the bloody battles of the Horus Heresy are raging all around him. Such a Battle-Brother stands at the end of his travails, for his path leads only to the Death Company, where he and the Chapter’s other damned souls will fight one final battle in Sanguinius’ name under the guidance of a Chaplain. These individuals each fight their own battle, perhaps believing themselves to be waging the wars of the Horus Heresy at the side of their beloved primarch. Death for the members of the Death Company is a blessed mercy, for those not consumed in the cleansing fires of battle must be restrained and imprisoned, for their safety and that of their brethren, until the next battle.
 
-7KHSULPDUFKRIWKH%ORRG$QJHOV/HJLRQ6DQJXLQLXVZDVDUDGLDQWZDUULRUVDLGWRKDYHEHHQERUQDORIWXSRQ DQJHOLFSLQLRQV+LVFRXQWHQDQFHZDVQREOHDQGSXUHDQGKHZRUHSHUIHFWO\VFXOSWHGDUPRXURIVKLQLQJJROG 6DQJXLQLXVZDVVDLGWRKDYHEHHQEOHVVHGZLWKWKHJLIWRUEXUGHQRISURSKHF\+HZDVLQPDQ\ZD\VWKH PRVWEHORYHGRIWKH(PSHURU·VVRQVWKHXQFRXQWHGPXOWLWXGHVVLQJLQJKLVSUDLVHVZLWKHYHU\YLFWRU\KHODLG EHIRUHKLVIDWKHU6DQJXLQLXVZDVSRVVHVVHGRIDQDELGLQJVHQVHRIMXVWLFHGHYRWLQJKLVOLIHWREULQJLQJDERXW WKHXWRSLDWKH(PSHURUSURFODLPHG
-
 ### The Sons o f the Red An gel are noble, bu t I sense som ething sinister about them. –S.S.
+
+#### SANGUINIUS
+
+The primarch of the Blood Angels Legion, Sanguinius was a radiant warrior said to have been born aloft upon angelic pinions. His countenance was noble and pure and he wore perfectly sculpted armour of shining gold. Sanguinius was said to have been blessed with the gift, or burden, of prophecy. He was in many ways the most beloved of the Emperor’s sons, the uncounted multitudes singing his praises with every victory he laid before his father. Sanguinius was possessed of an abiding sense of justice, devoting his life to bringing about the utopia the Emperor proclaimed.
 
 <!-- page 45 -->
 
@@ -1049,17 +1072,17 @@ After the fall of Caliban, the senior members of the Legion assembled in secret 
 
 Space Marines of the Dark Angels Legion had turned to the Ruinous Powers. Should this dreadful truth ever become known, they feared, the Dark Angels would be reviled as traitors, and all hope of expunging the stain to their honour would be lost forever. An Inner Circle of the Legion’s most senior officers was formed to forever guard this dangerous knowledge, and each member swore oaths of unspeakable binding. The Grand Masters of the Inner Circle swore that so long as even one of the traitor Fallen remained alive and unrepentant, the Dark Angels would be Unforgiven, cursed by their own brothers to atone for all eternity for the sins of the past. Until every last Fallen Dark Angel was captured and made to repent, there could be no peace for the true sons of the Lion. This would be the true mission of the Inner Circle, and, through its machinations, that of the entire Chapter. The Inner Circle passed on their terrible knowledge only sparingly. The truth of what occurred on Caliban is withheld from new recruits, and only told to the Battle-Brothers one passage at a time. Much of the Dark Angels’ teachings to their brethren are couched in allegory and myth, the same essential truths told and retold, in one form after another. The first such allegory a Dark Angel is told recounts the so-called Tale of Two-Heads-Talking, in which a band of Deathwing Terminators returned to the planet of their birth to find their people enslaved by hideous xenos overlords. Daubing their armour white, as was the tradition of their people, the Terminators began their death-quest. They defeated their enemy, but at the cost of the life of their beloved librarian. Similar tales are told at every stage in a Dark Angel’s progression through the ranks, the details changing from one story to the next, but the essential truth remaining. Each tells of a group of heroes returning to their home world to find their people enthralled by a traitor, and only at the cost of eternal shame are the enemies defeated. Even then, some always escape.
 
-7+(/,21
-
 Only on his ascension to the First Company, called the Deathwing, does a Battle-Brother begin to learn the truth of the events that transpired at the very dawn of the Age of the Imperium. Rising through the intricate and convoluted ranks of the Inner Circle, he learns more and more, the secrets one by one unveiled as his masters’ trust in him increases. Only upon ascension to the rank of Grand Master is the truth revealed, and even then, it is likely that there remain revelations known only to the holder of the title of Supreme Grand Master, the Chapter Master of the Dark Angels. Only the most trusted of brethren are considered for membership of the Inner Circle. These Space Marines are observed from afar, and it may be many decades before they are finally approached. Only warriors who have fought through the ranks for many years and have proved their loyalty to the Chapter time and time again are allowed to progress. Silent and hooded brothers lead them before the Inner Circle for judgement, and soon after they are elevated to the Deathwing—or else they disappear forever.
 
 ## COMBAT DOCTRINE
 
 With the breakup of the Space Marine Legions after the Horus Heresy, the Dark Angels were split into Chapters according to Roboute Guilliman’s Codex Astartes. With the exception of the Deathwing and the Ravenwing, the Dark Angels follow standard Space Marine combat doctrine, and their dogged resistance against overwhelming odds is legendary. In situations where even other Space Marines might withdraw and redeploy, the Dark Angels will fight to the bitter end rather than give ground to their foes. This is also reflected in their stubborn refusal to move in the face of the enemy, even in situations where it would sometimes be tactically beneficial for them to do so.
 
-7KHSULPDUFKRIWKH'DUN$QJHOVZDVQDPHG/LRQ(O·-RQVRQEXWPRVWFDOOKLPVLPSO\¶7KH/LRQ·:KHQWKH SULPDUFKVZHUHVFDWWHUHGDFURVVWKHJDOD[\-RQVRQFDPHWR&DOLEDQJURZLQJWRPDWXULW\DPRQJVWWKHEHDVW KDXQWHGIRUHVWVQRWOD\LQJH\HVXSRQDQRWKHUKXPDQXQWLOKHZDVD\RXQJDGXOW+DYLQJSURYHGKLPVHOIWRWKH NQLJKWO\RUGHUWKDWGHIHQGHGWKHSHRSOHVRI&DOLEDQIURPWKH&KDRVEHDVWVRIWKHGDUNIRUHVWV-RQVRQTXLFNO\ URVHWRSRZHUDQGOHGDFUXVDGHWRVOD\WKHEHDVWVDQGGHOLYHUWKHSHRSOHRI&DOLEDQIURPWKHLUHYLO
+#### THE LION
 
-7KH/LRQZDVVDLGWRKDYHEHHQWHPSHUDPHQWDODQGWDFLWXUQEXWDEULOOLDQWVWUDWHJLVWDQGXQVWRSSDEOHRQFHGHFLGHG XSRQDFRXUVHRIDFWLRQ7KHVHTXDOLWLHVVHUYHGKLPZHOOZKHQKHUHXQLWHGZLWKWKH(PSHURUDQGOHGWKH'DUN $QJHOV/HJLRQLQWKH*UHDW&UXVDGH2QHRIWKHJUHDWWUDJHGLHVRIWKH+RUXV+HUHV\LVWKDWZKLOH-RQVRQHDUQHG JORU\DPRQJVWWKHVWDUV/XWKHUKLVFORVHVWIULHQGDQGWUXVWHGVHFRQGLQFRPPDQGWXUQHGDJDLQVWKLPOHDGLQJ WKRVH6SDFH0DULQHVZKRUHPDLQHGRQ&DOLEDQWRWKHVHUYLFHRI&KDRV5HWXUQLQJWR&DOLEDQ-RQVRQGLVFRYHUHG KLVEORRGEURWKHU·VWUHDFKHU\6RWHUULEOHZDVKLVYHQJHDQFHVRELWWHUKLVVHQVHRIEHWUD\DOWKDWWKHHQVXLQJEDWWOH VDZWKHGHVWUXFWLRQRI&DOLEDQLWVHOI$WWKHFRQFOXVLRQRIWKHEDWWOHWKHWUDLWRU/XWKHUZDVFDSWXUHGE\WKHOR\DO 'DUN$QJHOVEXWRIWKH/LRQWKHUHZDVQRWUDFH
+The primarch of the Dark Angels was named Lion El’Jonson, but most call him simply ‘The Lion’. When the primarchs were scattered across the galaxy, Jonson came to Caliban, growing to maturity amongst the beast-haunted forests, not laying eyes upon another human until he was a young adult. Having proved himself to the knightly order that defended the peoples of Caliban from the Chaos beasts of the dark forests, Jonson quickly rose to power and led a crusade to slay the beasts and deliver the people of Caliban from their evil.
+
+The Lion was said to have been temperamental and taciturn, but a brilliant strategist and unstoppable once decided upon a course of action. These qualities served him well when he reunited with the Emperor and led the Dark Angels Legion in the Great Crusade. One of the great tragedies of the Horus Heresy is that while Jonson earned glory amongst the stars, Luther, his closest friend and trusted second in command, turned against him, leading those Space Marines who remained on Caliban to the service of Chaos. Returning to Caliban, Jonson discovered his blood-brother’s treachery. So terrible was his vengeance, so bitter his sense of betrayal, that the ensuing battle saw the destruction of Caliban itself. At the conclusion of the battle, the traitor Luther was captured by the loyal Dark Angels, but of the Lion, there was no trace.
 
 <!-- page 47 -->
 
@@ -1109,13 +1132,13 @@ The Space Wolves have a very different approach to martial strategy from many of
 
 Wolf progresses through his life, he may rise through the ranks until he is old and his fangs are long. If his bravery and might are proven beyond question, he may be invited to join the Wolf Guard, or even become a mighty Wolf Lord and lead one of the Chapter’s Great Companies. Most Space Wolves begin their careers as Blood Claws, hotheaded young warriors who cannot wait to prove themselves, charging in howling packs at the front lines of the enemy in their efforts to garner personal glory. The Blood Claws are the shock troops of the Space Wolves and spearhead the majority of assaults. If they survive to become mature and capable warriors, they will be elevated to the ranks of the Grey Hunters, tempered by battle but nonetheless ready to give their lives in the name of honour. When the Space Wolves are fully mature, their hair grey and their canines pronounced, they are likely to be inducted into the Long Fangs, veteran warriors who are disciplined and steady even in the heat of battle, and hence entrusted with the company’s heavy weapons. The bravest and strongest of the Space Wolves, after proving themselves in a feat of exceptional valour or martial prowess, may become Wolf Guards. It is not by age or maturity that one attains such a coveted rank, but by deed, and so a newly raised Blood Claw has the same chance of joining the ranks of the Wolf Guard as does a veteran Long Fang. The Wolf Guard may lead less experienced packs into battle, or form a retinue for the mightiest warrior of the Great Company— the Wolf Lord himself. Few can stand before these heroic warriors, equipped as they are with the best wargear in the company’s armoury, making them virtually unstoppable in close combat.
 
-866 $15 /(0
+#### LEMAN RUSS
 
-HURHVRI DQFLHQWK RXVRIWKH PRVWIDP RQHRIWKH 5XVVLV Q/HPDQ OYHV/HJLR 6SDFH:R UFKRIWKH H 7KHSULPD KLVWRU\:KHQWK ·VEORRG\ ,PSHULXP ZQRIWKH KHYHU\GD GHHGVDWW WHOORIKLV \OHJHQGV LXP0DQ D WKH,PSHU DVGLVFRYHUHGE\ 7KHUHKHZ I)HQULV HZRUOGR FDVWWRWK 5XVVZDV WKHZDUS WWHUHGWR VZHUHVFD VKH SULPDUFK HOSOHVVSULPDUFK \RXQJK DQVOD\WKH UDWKHUWK FXEV%XW RIHHGKHU IRUSUH\W QWKHKXQW VKHZROIR KHP PLJKW\ QULVUXOLQJRYHUW ULEHVRI)H HUHGWKHW DQGFRQTX GPDWXULW\ UFKUHDFKH WKHSULPD ZQ6RRQ LPDVKHUR QLWRU UDLVHGK UFKDQGKLVSURJH SULPD SHURUWKH RIWKH(P HGWKHHDUV RLWVUHDFK XVV·VH[SO RI.LQJ5 KHQZRUG DVNLQJ: &UXVDGH WKH*UHDW UHIURQWRI WKHYHU\IR LVSODFHDW XVVWRRNK HGDQG5 ZHUHXQLW
+The primarch of the Space Wolves Legion, Leman Russ, is one of the most famous of the ancient heroes of the Imperium. Many legends tell of his deeds at the very dawn of the Imperium’s bloody history. When the primarchs were scattered to the warp, Russ was cast to the world of Fenris. There he was discovered by a mighty she-wolf on the hunt for prey to feed her cubs. But rather than slay the young, helpless primarch, she raised him as her own. Soon, the primarch reached maturity and conquered the tribes of Fenris, ruling over them as king. When word of King Russ’s exploits reached the ears of the Emperor, the primarch and his progenitor were united, and Russ took his place at the very forefront of the Great Crusade.
 
-RGOR\DOO\ ROYHVVWR KH6SDFH: DVXQGHUW ZDVUHQW ,PSHULXP HQDVFHQW PHDQGWK +HUHV\FD KH+RUXV DQG :KHQW RWKHUVWKH7KRXV KLOHEU KHLUHUVWZ DJDLQVWW DVIRXJKW VWEDWWOHZ HLUJUHDWH PSHURU7K RIWKH( H DWWKHVLGH LRQGHFLPDWHGWK ROYHV/HJ UH6SDFH: WKHHQWL HUR7KHUH OGRI3URVS KRPHZRU WUDLWRUV· LRQDWWKH 6RQV/HJ LJKW SHURLQDQ QLQJ3URV NVDQGEXU HWLFDOZRU QWKHLUKHU VWLQJGRZ GV6RQVFD 7KRXVDQ
+When the Horus Heresy came and the nascent Imperium was rent asunder, the Space Wolves stood loyally at the side of the Emperor. Their greatest battle was fought against their erstwhile brothers, the Thousand Sons Legion, at the traitors’ home world of Prospero. There, the entire Space Wolves Legion decimated the Thousands Sons, casting down their heretical works and burning Prospero in a night.
 
-(PSHURU·V XURIWKH VWLQKRQR JUHDWIHD GXULQJWKH V+HUHV\ WKH+RUX LQDWLRQRI WKHFXOP ORQJDIWHU UFK·V ,WZDV NQRZWKHLUSULPD ROYHV R6SDFH: 7KRXJKQ LVDSSHDUHG DQ5XVVG WKDW/HP HQ7KURQH WRWKH*ROG FH DVFHQVLRQ QHGD\WKH6SD KRQRXU2 OOHGLQKLV RIDOHLVÀ GDKRUQ FK\HDUDQ JWDEOHHD DWWKHORQ DFHLVVHW LOO IDWHDSO HVWEDWWOHRIDOOZ WKHJUHDW VVRQVDQG WXUQWRKL FKVKDOOUH WKHSULPDU JUHDWHVW WKHQHHGLV HOOZKHQ :ROYHVW W EHIRXJK
+It was long after the culmination of the Horus Heresy, during the great feast in honour of the Emperor’s ascension to the Golden Throne, that Leman Russ disappeared. Though no Space Wolves know their primarch’s fate, a place is set at the long table each year, and a horn of ale is filled in his honour. One day, the Space Wolves tell, when the need is greatest, the primarch shall return to his sons, and the greatest battle of all will be fought.
 
 <!-- page 50 -->
 
@@ -1222,6 +1245,10 @@ The Ultramarines often serve as the standard against which all Space Marines are
 #### HONOUR THE CODEX
 
 Honour the Codex is a Demeanour (see page 32) unique to Space Marines from the Ultramarines Chapter. In all of their duties, from battle to study, the Ultramarines are thorough, analytical, and attentive to every detail. They are slow to anger and rarely make a rash decision. By constant recourse to the articles of faith enshrined within the Codex Astartes, the Ultramarines are able to face any eventuality with wellpractised battle drills and established doctrine. In their dealings with Battle-Brothers from other Chapters, Ultramarines often fulfil the role of facilitator and peacemaker. While the Battle-Brothers of some Chapters display extremes of character, from hotheaded to taciturn, the Ultramarines are balanced in their approach, and often able to broker agreements between wildly differing points of view. This is evidenced in the fact that a high proportion of Deathwatch leaders are drawn from the Ultramarines and their successors, a fact that has more to do with their outlook and character than it does with their numerical superiority. An Ultramarine is likely to turn to the vast tracts of the Codex Astartes that he has memorised for the solution to a problem.
+
+#### Roboute Guilliman
+
+The primarch of the Ultramarines was the great hero of the Imperium Roboute Guilliman. Of all of the Emperor’s gene-sons, Guilliman was held as the most noble of character and spirit. He was a military genius and a puissant warrior, as were all of the primarchs, but alone amongst them Guilliman rebuilt that which he cast down, ensuring that worlds liberated from tyranny during the Great Crusade were thriving within months. Roboute Guilliman was a man of refined mind, his strategic insight complemented by an appreciation for the fineries of disciplines as diverse as government and art.
 
 <!-- page 56 -->
 
@@ -1873,6 +1900,22 @@ Once per day, the Apothecary can create a virulent poison that he can hand out t
 
 The Apothecary may restore 1d5 additional Wounds with any successful Medicae Test for First Aid (see page 102).
 
+Deathwatch Apothecary Characteristic Advances
+
+<!-- table: ocr (image in the PDF; see data/ocr_tables) -->
+
+| Characteristic | Simple | Intermediate | Trained | Expert |
+|---|---|---|---|---|
+| Weapon Skill | 200 | 500 | 1,000 | 1,500 |
+| Ballistic Skill | 500 | 1,000 | 1,500 | 2,000 |
+| Strength | 500 | 1,000 | 1,500 | 2,000 |
+| Toughness | 500 | 1,000 | 1,500 | 2,000 |
+| Agility | 500 | 1,000 | 1,500 | 2,000 |
+| Intelligence | 200 | 500 | 1,000 | 1,500 |
+| Perception | 200 | 500 | 1,000 | 1,500 |
+| Willpower | 500 | 1,000 | 1,500 | 2,000 |
+| Fellowship | 500 | 1,000 | 1,500 | 2,000 |
+
 <!-- page 71 -->
 
 Rank 2 Deathwatch Apothecary Advances
@@ -1958,13 +2001,15 @@ Rank 8 Deathwatch Apothecary Advances
 
 ## &NCR LNMF,DM
 
-6QVJGCXGTCIGOCP5RCEG/CTKPGUCTGVJGUWDLGEVQHO[VJCPFNGIGPFVJG FGUEGPFCPVUQHOKIJV[JGTQGUYJQYGPVVQYCTDGUKFGVJG'ORGTQTJKOUGNH/CP[ CTGVCWIJVVJGPCOGUQHVJGITGCVGUVJGTQGUCPFEGNGDTCVGVJGKTITGCVGUVFGGFUCU RTQENCKOGFHTQOEQWPVNGUUOKNNKQPUQHRWNRKVUCETQUUVJGGPVKTG+ORGTKWO
+#### Gods Among Men
 
-;GVXGT[HGYYKNNGXGTUGGC5RCEG/CTKPGHQTVJGKTPWODGTUCTGUQHGYEQORCTGF VQVJGITGCVUGGVJKPIOCUUQHJWOCPKV[1PN[YJGPYCTEQOGUVQJKUYQTNFCPF YKVJKVVJGJQUVUQHVJG+ORGTKWOUCTOKGUYKNNCEQOOQPOCPJCXGCP[EJCPEG QHUGVVKPIG[GUWRQPC5RCEG/CTKPGNGVCNQPGEQPXGTUKPIYKVJJKO
+To the average man, Space Marines are the subject of myth and legend, the descendants of mighty heroes who went to war beside the Emperor himself. Many are taught the names of the greatest heroes, and celebrate their greatest deeds, as proclaimed from countless millions of pulpits across the entire Imperium.
 
-/QUVEQOOQPOGPYJQFQJCXGECWUGVQKPVGTCEVYKVJC5RCEG/CTKPGCTGNKMGN[ VQJQNFJKOUWEJCYGVJCVJGOC[NQUGVJGRQYGTQHYQTFU#VVJGXGT[NGCUV C5RCEG/CTKPGYKNNDGTGICTFGFCPFCFFTGUUGFYKVJITGCVFGHGTGPEGGXGPVJG JKIJGUVTCPMKPIQHHKEKCNUDQYKPIVJGKTJGCFVQVJG$CVVNG$TQVJGT#UYGNNVJG[ UJQWNFHQTVJGXGT[HCEVVJCVC5RCEG/CTKPGJCUEQOGVQVJGKTYQTNFKUUWTGUKIP VJCVVJGGPGOKGUQHVJG'ORGTQTCTGCDTQCFCPFQPN[JKUUVTGPIVJCPFDTCXGT[ YKNNJQNFVJGOCVDC[
+Yet, very few will ever see a Space Marine, for their numbers are so few compared to the great, seething mass of humanity. Only when war comes to his world, and with it the hosts of the Imperium’s armies, will a common man have any chance of setting eyes upon a Space Marine, let alone conversing with him.
 
-6JGOCPPGTKPYJKEJ5RCEG/CTKPGUCTGYQPVVQKPVGTCEVYKVJEQOOQP*WOCPKV[ XCTKGUGPQTOQWUN[DWVOQUVCTGCNQQHUQFGFKECVGFVQVJGKTQYPOKUUKQPVJGKT XGT[PCVWTGUQCRCTVHTQOYJCVVJG[QPEGYGTGVJCVVJG[JCXGNKVVNGKPEQOOQP YKVJQTFKPCT[RGQRNG/QUV5RCEG/CTKPGUECTGQPN[HQTVJGVTCFKVKQPUQHVJGKT %JCRVGTCPFVJGVCUMQHFGHGCVKPIVJG'ORGTQTUGPGOKGUCPFMPQYUQNKVVNG QHVJGVTKXKCNECTGUQHPQTOCNNKHGVJCVXGT[NKVVNGEQOOQPITQWPFGZKUVU'XGP YJGPKPVGTCEVKPIYKVJCOKIJV[YCTTKQTRGTJCRUCFGEQTCVGFXGVGTCP+ORGTKCN )WCTFUOCPUQVQVCNKUVJG5RCEG/CTKPGUFGFKECVKQPVQJKUFWV[VJCVHGYECPNKXG WRVQJKUUVCPFCTFU+VKUTCTGKPFGGFHQTCPQTOCNOCPVQDGTGICTFGFD[C5RCEG /CTKPGCUCPGSWCN1PN[VJGITGCVGUVQHVJG+ORGTKWOUJGTQGUOGPUWEJCUVJG .QTF5QNCT/CEJCTKWUJCXGGCTPGFUWEJCPJQPQWTQHEQWPVKPICOQPIUVVJGKT HTKGPFUQPGQTOQTG5RCEG/CTKPGUQHVJG#FGRVWU#UVCTVGU
+Most common men who do have cause to interact with a Space Marine are likely to hold him such awe that he may lose the power of words. At the very least, a Space Marine will be regarded and addressed with great deference, even the highest-ranking officials bowing their head to the Battle-Brother. As well they should, for the very fact that a Space Marine has come to their world is sure sign that the enemies of the Emperor are abroad, and only his strength and bravery will hold them at bay.
+
+The manner in which Space Marines are wont to interact with common Humanity varies enormously, but most are aloof, so dedicated to their own mission, their very nature so apart from what they once were, that they have little in common with ordinary people. Most Space Marines care only for the traditions of their Chapter and the task of defeating the Emperor’s enemies, and know so little of the trivial cares of normal life that very little common ground exists. Even when interacting with a mighty warrior, perhaps a decorated veteran Imperial Guardsman, so total is the Space Marine’s dedication to his duty that few can live up to his standards. It is rare indeed for a normal man to be regarded by a Space Marine as an equal. Only the greatest of the Imperium’s heroes—men such as the Lord Solar Macharius—have earned such an honour of counting amongst their friends one or more Space Marines of the Adeptus Astartes.
 
 <!-- page 73 -->
 
@@ -2001,6 +2046,22 @@ The Assault Marine may add 20 metres the movement rate of his Jump Pack with a s
 #### Wrathful Descent
 
 When making a Charge against a Horde, the Assault Marine may inflict an additional 1d10 damage to the Horde’s Magnitude after a successful melee attack. This ability only functions when in Squad Mode.
+
+Deathwatch Assault Marine Characteristic Advances
+
+<!-- table: ocr (image in the PDF; see data/ocr_tables) -->
+
+| Characteristic | Simple | Intermediate | Trained | Expert |
+|---|---|---|---|---|
+| Weapon Skill | 200 | 500 | 1,000 | 1,500 |
+| Ballistic Skill | 750 | 1,500 | 2,000 | 5,000 |
+| Strength | 200 | 500 | 1,000 | 1,500 |
+| Toughness | 500 | 1,000 | 1,500 | 2,000 |
+| Agility | 200 | 500 | 1,000 | 1,500 |
+| Intelligence | 750 | 1,500 | 2,000 | 5,000 |
+| Perception | 200 | 500 | 1,000 | 1,500 |
+| Willpower | 750 | 1,500 | 2,000 | 5,000 |
+| Fellowship | 500 | 1,000 | 1,500 | 2,000 |
 
 <!-- page 75 -->
 
@@ -2074,15 +2135,15 @@ Rank 8 Deathwatch Assault Marine Advances
 
 <!-- page 76 -->
 
-### 6SDFH0DULQHVDQGWKH(FFOHVLDUFK\
+#### SPACE MARINES AND THE ECCLESIARCHY
 
-7KHUHKDVEHHQFRQÇLFWEHWZHHQWKH$GHSWXV0LQLVWRUXPDQGWKH&KDSWHUV RI WKH $GHSWXV $VWDUWHV IRU PLOOHQQLD 7KH\ DUH ULYDOV LQ SRZHU OLNH DQ\ RI WKH ,PSHULXP½V LQVWLWXWLRQV EXW PRUH LPSRUWDQWO\ WKHLU EHOLHIV GLIIHU DW D YHU\ IXQGDPHQWDO OHYHO ,Q SDUWLFXODU WKHUH LV D VFKLVP LQ WKH FOHUJ\½V WKLQNLQJ FRQFHUQLQJ WKH 6SDFH 0DULQHV 2Q WKH RQH KDQG WKH6SDFH0DULQHVDERYHDOORWKHUVFDQWUXO\EHFDOOHGWKHVRQVRIWKH (PSHURU7KH\DUHZKROO\KLVFUHDWLRQDQGDUHHYHQEOHVVHGZLWKHOHPHQWV RIWKH(PSHURU½VRZQJHQHWLFVWUXFWXUH7KH\DUHWKHIRXQGHUVRIWKH ,PSHULXP DQG WKH VXSUHPH GHIHQGHUV RI +XPDQLW\ 7KH 6SDFH 0DULQHV DUHXQVZHUYLQJO\OR\DOWRWKH(PSHURUDQGZRXOGGLHLQWKHGHIHQFHRI KLVGRPDLQV
+THERE HAS BEEN CONFLICT BETWEEN THE ADEPTUS MINISTORUM AND THE CHAPTERS OF THE ADEPTUS ASTARTES FOR MILLENNIA. THEY ARE RIVALS IN POWER LIKE ANY OF THE IMPERIUM’S INSTITUTIONS, BUT MORE IMPORTANTLY, THEIR BELIEFS DIFFER AT A VERY FUNDAMENTAL LEVEL. IN PARTICULAR, THERE IS A SCHISM IN THE CLERGY’S THINKING CONCERNING THE SPACE MARINES. ON THE ONE HAND, THE SPACE MARINES ABOVE ALL OTHERS CAN TRULY BE CALLED THE SONS OF THE EMPEROR. THEY ARE WHOLLY HIS CREATION AND ARE EVEN BLESSED WITH ELEMENTS OF THE EMPEROR’S OWN GENETIC STRUCTURE. THEY ARE THE FOUNDERS OF THE IMPERIUM AND THE SUPREME DEFENDERS OF HUMANITY. THE SPACE MARINES ARE UNSWERVINGLY LOYAL TO THE EMPEROR AND WOULD DIE IN THE DEFENCE OF HIS DOMAINS.
 
-+RZHYHUWKH6SDFH0DULQH&KDSWHUVGRQRWDGKHUHWRWKHWHDFKLQJVRI WKH(FFOHVLDUFK\7KHLUEHOLHIVYDU\ZLOGO\IURP&KDSWHUWR&KDSWHUZLWK HDFKZRUVKLSSLQJWKH(PSHURUDQGWKHLUSULPDUFKVWRGLIIHULQJGHJUHHV 7KH\KDYHWKHLURZQWUDGLWLRQVFHUHPRQLHVDQGEHOLHIVVRPHRIZKLFKDUH YHU\EDUEDULFFRPSDUHGWRWKHZHOORUGHUHGULWHVRIWKH(FFOHVLDUFK\ 7KH6SDFH0DULQHVZRUVKLSWKH(PSHURUDVDJUHDWDQGJLIWHGPDQEXW WKH\ GR QRW FRQVLGHU KLP D JRG LQ WKH VDPH VHQVH DV SUHDFKHG E\ WKH (FFOHVLDUFK\+LVEORRGSXPSVWKURXJKWKHLUYHLQVDQGKHLVFRQVLGHUHG WKHXOWLPDWHH[DPSOHRIPDQNLQGEXWKHLVDPDQQRQHWKHOHVV$OVRLWLV DPDWWHURIGHEDWHZKHWKHUWKH6SDFH0DULQHVDUHWUXO\KXPDQDWDOO 7KHLUJHQHWLFDOO\HQJLQHHUHGERGLHVDUHIDUVXSHULRUWRDQRUPDOKXPDQ HQRXJKWRPDNHWKHPDVHSDUDWHUDFHLQWKHH\HVRIVRPH)HZFDQUHODWH WR D PRQVWURXV JLDQW ZKR FDQ VSLW DFLG FUXVK D PDQ½V VNXOO ZLWK RQH KDQGDQGSUDFWLFHDFWVRIEORRGVDFULÆFH
+HOWEVER, THE SPACE MARINE CHAPTERS DO NOT ADHERE TO THE TEACHINGS OF THE ECCLESIARCHY. THEIR BELIEFS VARY WILDLY FROM CHAPTER TO CHAPTER, WITH EACH WORSHIPPING THE EMPEROR AND THEIR PRIMARCHS TO DIFFERING DEGREES. THEY HAVE THEIR OWN TRADITIONS, CEREMONIES, AND BELIEFS, SOME OF WHICH ARE VERY BARBARIC COMPARED TO THE WELL-ORDERED RITES OF THE ECCLESIARCHY. THE SPACE MARINES WORSHIP THE EMPEROR AS A GREAT AND GIFTED MAN, BUT THEY DO NOT CONSIDER HIM A GOD IN THE SAME SENSE AS PREACHED BY THE ECCLESIARCHY. HIS BLOOD PUMPS THROUGH THEIR VEINS, AND HE IS CONSIDERED THE ULTIMATE EXAMPLE OF MANKIND, BUT HE IS A MAN NONETHELESS. ALSO, IT IS A MATTER OF DEBATE WHETHER THE SPACE MARINES ARE TRULY HUMAN AT ALL. THEIR GENETICALLY ENGINEERED BODIES ARE FAR SUPERIOR TO A NORMAL HUMAN, ENOUGH TO MAKE THEM A SEPARATE RACE IN THE EYES OF SOME. FEW CAN RELATE TO A MONSTROUS GIANT WHO CAN SPIT ACID, CRUSH A MAN’S SKULL WITH ONE HAND, AND PRACTICE ACTS OF BLOOD SACRIFICE.
 
-$Q XQHDV\ FRPSURPLVH KDV EHHQ UHDFKHG RYHU WKH PLOOHQQLD ZKLFK FDQ EHVXPPHGXSDVDQDJUHHPHQWWRGLIIHU7KH(FFOHVLDUFK\GRHVQRWVHQG LWV &RQIHVVRUV DQG 0LVVLRQDULHV WR WKH 6SDFH 0DULQH ZRUOGV DQG WKH &KDSWHUV RI WKH $GHSWXV $VWDUWHV GR QRW LQWHUIHUH ZLWK WKH $GHSWXV 0LQLVWRUXP6SDFH0DULQH&KDSODLQVDUHJLYHQWKHLUSUHFLRXVURVDULXVE\ WKH(FFOHVLDUFK\DVDV\PEROLFOLQNEHWZHHQWKHWZRLQVWLWXWLRQVEXWWKH &KDSODLQVVWLOOSUHDFKWKHLURZQYHUVLRQRIWKH,PSHULDO&UHHGWRWKHLU EUHWKUHQ
+AN UNEASY COMPROMISE HAS BEEN REACHED OVER THE MILLENNIA, WHICH CAN BE SUMMED UP AS AN AGREEMENT TO DIFFER. THE ECCLESIARCHY DOES NOT SEND ITS CONFESSORS AND MISSIONARIES TO THE SPACE MARINE WORLDS, AND THE CHAPTERS OF THE ADEPTUS ASTARTES DO NOT INTERFERE WITH THE ADEPTUS MINISTORUM. SPACE MARINE CHAPLAINS ARE GIVEN THEIR PRECIOUS ROSARIUS BY THE ECCLESIARCHY AS A SYMBOLIC LINK BETWEEN THE TWO INSTITUTIONS, BUT THE CHAPLAINS STILL PREACH THEIR OWN VERSION OF THE IMPERIAL CREED TO THEIR BRETHREN.
 
-7KLVXQHDV\WUXFHKDVEHHQVKDWWHUHGDWWLPHVZKHQDSDUWLFXODUO\]HDORXV &DUGLQDORU&RQIHVVRUKDVURXVHGWKHLUHRIWKH6SDFH0DULQH&KDSWHUV ZLWKKLVZRUGVRUGHHGV7KHVHIHXGVDUHXVXDOO\UHVROYHGTXLFNO\WKRXJK QRWDOZD\VZLWKRXWEORRGVKHGDQGWKHUHODWLYHSHDFHEHWZHHQWKHWZR RUJDQLVDWLRQVUHWXUQV
+THIS UNEASY TRUCE HAS BEEN SHATTERED AT TIMES WHEN A PARTICULARLY ZEALOUS CARDINAL OR CONFESSOR HAS ROUSED THE IRE OF THE SPACE MARINE CHAPTERS WITH HIS WORDS OR DEEDS. THESE FEUDS ARE USUALLY RESOLVED QUICKLY, THOUGH NOT ALWAYS WITHOUT BLOODSHED, AND THE RELATIVE PEACE BETWEEN THE TWO ORGANISATIONS RETURNS.
 
 <!-- page 77 -->
 
@@ -2119,6 +2180,22 @@ They have no conception of the application of strategic power. They do not under
 While the uncounted masses of the Imperial Guard engage in century-spanning wars in which millions lay down their lives to advance but a mile, the Space Marines carry the fight to the very heart of the enemy. By cutting out that heart, by brandishing it before his eyes even as he dies, by crushing it to a pulp before his cowering followers, the Space Marines win the battles that win the wars that win the crusades that ultimately decide the balance of power in the entire galaxy.”
 
 –Discourses on the Seventy-Nine Truths of Statecraft
+
+Deathwatch Devastator Marine Characteristic Advances
+
+<!-- table: ocr (image in the PDF; see data/ocr_tables) -->
+
+| Characteristic | Simple | Intermediate | Trained | Expert |
+|---|---|---|---|---|
+| Weapon Skill | 750 | 1,500 | 2,000 | 5,000 |
+| Ballistic Skill | 200 | 500 | 1,000 | 1,500 |
+| Strength | 200 | 500 | 1,000 | 1,500 |
+| Toughness | 500 | 1,000 | 1,500 | 2,000 |
+| Agility | 750 | 1,500 | 2,000 | 5,000 |
+| Intelligence | 750 | 1,500 | 2,000 | 5,000 |
+| Perception | 200 | 500 | 1,000 | 1,500 |
+| Willpower | 500 | 1,000 | 1,500 | 2,000 |
+| Fellowship | 500 | 1,000 | 1,500 | 2,000 |
 
 <!-- page 79 -->
 
@@ -2185,15 +2262,19 @@ Rank 8 Deathwatch Devastator Marine Advances
 
 <!-- page 80 -->
 
-## 7KH 7UDL WRU/ HJLR QV
+#### The Traitor Legions
 
-:LWKWKHG HIHDWRIW KH7UDLWRU /HJLRQVG XULQJWKH+ RUXV+HU HV\WKHYD QTXLVKHG6 SDFH0DU LQWR LQHVZHUH WKH(\HRI GULYHQ 7HUURU7K HUHFORVHW RWKHLQWHQ VHHQHUJLHV RIWKHZDU SWKH\WRR NZRUOGVI RUWKHLURZ WKHORUGV QEHFRPLQ DQGPDVWH J UVRIGDHP RQUHDOPV XQGHUWKH SDWURQDJH RIWKHLUFK RVHQJRGV )URPWKHV WK HLQIHUQDO H&KDRV6S UHJLRQV DFH0DUL QHVFRQWLQ XHWRODXQ FKWKHLUZ DUVRIYHQ JHDQFHDJ DLQVWWKH ,PSHULXP ZDUSHG :LWKLQW UHDOPVW KHLU LPHKDVE HHQDEROLVK HGVRWKD WWKHYHU\ VDPH6SD FH0DULQH ZDUULRUV W ZKRIRXJK KH(PSHU WDJDLQVW RUWHQWKRX VDQG\HDU VDJRVWLOO OLYHDQGFR QWLQXHWR PDNHZDU DJDLQVWWK H,PSHULXP VWUDQ )RUWKHP GVRIWLPH WKH KDYHEHFR PHLQWHUZ RYHQVRWK DWWKHSD VWSUHVHQW DQGIXWX UHKDYHPH UJHGLQWR HWHUQDOE RQHHQGOHV DWWOH7KHL V UGHIHDWJQ DZVDWWK HPOLNHDF DQFHUDQG WKHLUKDWU HGRIWKH, PSHULXP WR ZKLFKWKH\ IRUJHEXUQ KHOSHG VXQGLPPH G7KHVHG HDGO\ZDU ULRUVZKRZ HUHRQFH QREOH6SDF H0DULQHV KDYHEHFR UHDYHUV PHHPELWWH GHWHUPLQH UHG GWRGHVWUR \WKDWZK LFKWKH\R QFHVWURYH WRXSKROG
+With the defeat of the Traitor Legions during the Horus Heresy, the vanquished Space Marines were driven into the Eye of Terror. There, close to the intense energies of the warp, they took worlds for their own, becoming the lords and masters of daemon realms under the patronage of their chosen gods. From these infernal regions, the Chaos Space Marines continue to launch their wars of vengeance against the Imperium. Within their warped realms, time has been abolished, so that the very same Space Marine warriors who fought against the Emperor ten thousand years ago still live and continue to make war against the Imperium. For them, the strands of time have become interwoven so that the past, present, and future have merged into one endless, eternal battle. Their defeat gnaws at them like a cancer, and their hatred of the Imperium which they helped to forge burns undimmed. These deadly warriors who were once noble Space Marines have become embittered reavers determined to destroy that which they once strove to uphold.
 
-:LWKLQ WKHHYHUF KDQJLQJG HOLULXPRI WKHGDHP RQZRUOGV PRVW&K DRV6SDFH 0DULQHV H[ KDYHVXUY WUHPHVRI LYHGWKH WKHZDUSLQ JLQÁXHQF HRI&KDR VE\WKHVW UHQJWKRI WKHLUKDWUH GIRUWKH (PSHURU IRUJRW 7KH\KDYH WHQQRUIR QRW UJLYHQWK HPRUWDOX QLYHUVHZ KLFKH[SHO OHGWKHPD QGVWLOOH[ DFWDEORR W G\YHQJHD KHWLGHVR QFHZKHQ IWKHZDUS FDUU\WKH PEDFNWK HUH7KH\D UHFDUULHG IRUWKE\D QFLHQWZD UVKLSVWKD IURP WKDYHVXU WKHWLPHR YLYHG IWKH+HU HV\EXWDU HQRZHQF UXVWHGZLW KPLOOHQQL DRIEDURT XHGHFRUDW LRQDQGVF EDWWOHZ DUUHGE\R RXQGV7K OG HÀFNOHWLG HVRIWKHZ DUSFDQF DUU\WKH& KDRV6SDF H0DULQHV WRDQ\ZK 7K HUHLQWKH H\GHVFHQG JDOD[\ XSRQXQV XVSHFWLQJZ RUOGVSOX QGHULQJD OOWKH\FDQ DQGUD]LQ JDQ\WKLQJ WKH\FDQQ UHWUHDW RWWDNHEH LQJRQFHP IRUH RUHWRWKH (\HRI7HU URU7KRXJ KORFDOIRU FHVPD\P RXQWDFRX UDJHRXVDQ D GGHVSHUD JDLQVWWKH WHGHIHQFH LQYDGHUV WKH\DUHGR RPHGXQOH VV6SDFH0 DULQHVDU HRQKDQG 7KHQEURW KHUZLOOÀ PRUH JKWEURWKH ZLWKDOOW URQFH KHELWWHUQ HVVDQGKD WUHGXQOHD VKHGDWWK HKHLJKWRI WKH+RUXV +HUHV\WH QWKRXVDQ G\HDUVDJR
+Within the ever-changing delirium of the daemon worlds, most Chaos Space Marines have survived the extremes of the warping influence of Chaos by the strength of their hatred for the Emperor. They have not forgotten, nor forgiven, the mortal universe which expelled them and still exact a bloody vengeance when the tides of the warp carry them back there. They are carried forth by ancient warships that have survived from the time of the Heresy, but are now encrusted with millennia of baroque decoration and scarred by old battle wounds. The fickle tides of the warp can carry the Chaos Space Marines to anywhere in the galaxy. They descend upon unsuspecting worlds, plundering all they can and razing anything they cannot take before retreating once more to the Eye of Terror. Though local forces may mount a courageous and desperate defence against the invaders, they are doomed unless Space Marines are on hand. Then, brother will fight brother once more, with all the bitterness and hatred unleashed at the height of the Horus Heresy ten thousand years ago.
 
-## 5HQHJD GH6SD FH0DU LQHV
+#### Renegade Space Marines
 
-$OWKRXJK WKH+RUX V+HUHV\U HSUHVHQWV E\IDUWKH ODUJHVWD QGPRVWG HYDVWDWLQJ H[DPSOH FDV RI6SDFH0 WLQJRIIWK DULQHV HLUYRZV RIOR\DOW\ DQGWXUQL QJRQWKR VHWKH\ZH UHFUHDWHG WRGHIHQG WKHUHKD LQVWDQF YHEHHQRW HVRIUHEHO KHU OLRQWKURXJ KRXWWKHP LOOHQQLD) RUWXQDWHO \WKHFRUH SUHFDXWLRQ VHQVKULQH $ GZLWKLQW VWDUWHVKD KH&RGH[ YHHQVXUH GWKDWVXF KUHEHOOLRQ VKDYHUHP DLQHGUHO DWLYHO\VP DOOLQVFDO HWKRXJK DWUD HDFKUHSUH JLFDQGWR VHQWV WDOO\XQIRU JLYDEOHEH WUD\DO,W LVWKRXJKW WKDWVHYH UDOGR]HQ &KDSWHUV KDYHUHQHJ RDWKVRIV HGRQWKHL HUYLFHVRP U HWKURXJK VHGXFWLRQ E\&KDRV RWKHUVWKU RXJKKXEU LVDOLHQLQ WHUYHQWLRQ RIK RUWKHIR HUHWLFDOHO VWHULQJ HPHQWVRI WKHLUSDUW LFXODU&KD SWHUGRJP D7KHVHU HQHJDGHVD UHSXUVXHG E\WKH6S ZLWKWK DFH0DUL HVDPHKDW QHV UHGDQGIH URFLW\LQZ KLFKWKH7 UDLWRU/HJ LRQVDUHKH OG,QPDQ \FDVHVLQ D IDFWWKHU UHKXQWHG HQHJDGHV GRZQZLW KHYHQJUH DWHU]HDO DQGEURXJ KWWRMXVW LFHE\WKR VHZKRWK H\RQFHVW FDOOHG RRGEHVLGH EURWKHU DQG
+Although the Horus Heresy represents by far the largest and most devastating example of Space Marines casting off their vows of loyalty and turning on those they were created to defend, there have been other instances of rebellion throughout the millennia. Fortunately, the core precautions enshrined within the Codex Astartes have ensured that such rebellions have remained relatively small in scale, though each represents a tragic and totally unforgivable betrayal. It is thought that several dozen Chapters have reneged on their oaths of service, some through seduction by Chaos, others through hubris, alien intervention, or the fostering of heretical elements of their particular Chapter dogma. These renegades are pursued by the Space Marines with the same hatred and ferocity in which the Traitor Legions are held. In many cases, in fact, the renegades are hunted down with even greater zeal, and brought to justice by those who they once stood beside and called brother.
+
+“There are some secrets of the Deathwatch even I dare not seek out...”
+
+–Quist
 
 <!-- page 81 -->
 
@@ -2236,6 +2317,22 @@ Your arm is sheathed in a field of psychic Iron Arm energy, and you may ward off
 Short Range You can communicate mind-to-mind. 191 Telepathy
 
 Conjure lethal bolts of lightning to blast Smite 195 your enemies.
+
+Deathwatch Librarian Characteristic Advances
+
+<!-- table: ocr (image in the PDF; see data/ocr_tables) -->
+
+| Characteristic | Simple | Intermediate | Trained | Expert |
+|---|---|---|---|---|
+| Weapon Skill | 200 | 500 | 1,000 | 1,500 |
+| Ballistic Skill | 750 | 1,500 | 2,000 | 5,000 |
+| Strength | 500 | 1,000 | 1,500 | 2,000 |
+| Toughness | 500 | 1,000 | 1,500 | 2,000 |
+| Agility | 750 | 1,500 | 2,000 | 5,000 |
+| Intelligence | 200 | 500 | 1,000 | 1,500 |
+| Perception | 200 | 500 | 1,000 | 1,500 |
+| Willpower | 200 | 500 | 1,000 | 1,500 |
+| Fellowship | 750 | 1,500 | 2,000 | 5,000 |
 
 <!-- page 83 -->
 
@@ -2312,15 +2409,15 @@ Rank 5 Deathwatch Librarian Advances
 
 <!-- page 84 -->
 
-## 6SHFLDOLVW6SDFH0DULQH5DQNV
+#### Specialist Space Marine Ranks
 
-$VLGHIURPWKH%DWWOH%URWKHUVDQGWKHLUVXSHULRUVD&KDSWHUFRQWDLQVPDQ\PRUH6SDFH0DULQHVZKRVHUYH DVVSHFLDOLVWV6RPHRIWKHVHVXFKDVWKH&KDSODLQVDUHSDUWRIWKHHVWDEOLVKPHQWRIDVSHFLÀFFRPSDQ\ZKLOH RWKHUVVXFKDVWKH7HFKPDULQHVDUHSDUWRIDVHSDUDWHERG\ZLWKLQWKH&KDSWHUDQGDWWDFKHGWRDEDWWOHIRUFH DVUHTXLUHG
+Aside from the Battle-Brothers and their superiors, a Chapter contains many more Space Marines who serve as specialists. Some of these, such as the Chaplains, are part of the establishment of a specific company, while others, such as the Techmarines, are part of a separate body within the Chapter, and attached to a battle force as required.
 
-&KDSODLQVDUHPLJKW\ZDUULRUVDQGWUXO\LQVSLUDWLRQDOOHDGHUV7KHLUGXW\LVWRWHQGWRWKHVSLULWXDOZHOIDUHRI WKHEUHWKUHQRQDQGRIIRIWKHEDWWOHÀHOG0DQ\RIWKHVLJKWVD6SDFH0DULQHPXVWZLWQHVVDQGPDQ\RIWKHIHOO EHLQJVKHPXVWIDFHDUHVRLQIHUQDOWKDWWKHVRXORIDQRUGLQDU\PDQZRXOGEHVHDUHGWRDVKHV7KHPLQLVWUDWLRQV RIWKH&KDSODLQVHQVXUHWKDW6SDFH0DULQHVUHPDLQSXUHRIKHDUWDUPRXULQJWKHLUVRXOVZLWKXQVKDNDEOHIDLWK -XVWDVWKH&KDSODLQVVHHWRWKHVSLULWXDOZHOOEHLQJRIWKH%DWWOH%URWKHUVVRWKH$SRWKHFDULHVORRNWRWKHLU ERGLO\KHDOWK7KHVHZDUULRUVZRXOGJLYHWKHLUODVWGURSRIEORRGWKDWD6SDFH0DULQHPLJKWFRQWLQXHWRÀJKW DQGWKH\DUHDEOHWRKHDOWKHPRVWJULHYRXVRIEDWWOHÀHOGLQMXULHV7KH$SRWKHFDULHVDUHDVVLJQHGWKHPRVWVDFUHG RIGXWLHVWKDWRIUHFRYHULQJWKHJHQHVHHGRIDIDOOHQ%DWWOH%URWKHUVRWKDWWKH&KDSWHU·VJHQHWLFIXWXUHPLJKW EHHQVXUHGDQGKLVPHPRU\OLYHVRQLQWKHLQKHULWDQFHRIIXWXUHJHQHUDWLRQVRI6SDFH0DULQHV
+Chaplains are mighty warriors and truly inspirational leaders. Their duty is to tend to the spiritual welfare of the brethren, on and off of the battlefield. Many of the sights a Space Marine must witness and many of the fell beings he must face are so infernal that the soul of an ordinary man would be seared to ashes. The ministrations of the Chaplains ensure that Space Marines remain pure of heart, armouring their souls with unshakable faith. Just as the Chaplains see to the spiritual well being of the Battle-Brothers, so the Apothecaries look to their bodily health. These warriors would give their last drop of blood that a Space Marine might continue to fight, and they are able to heal the most grievous of battlefield injuries. The Apothecaries are assigned the most sacred of duties, that of recovering the gene-seed of a fallen Battle-Brother, so that the Chapter’s genetic future might be ensured and his memory lives on in the inheritance of future generations of Space Marines.
 
-)RUWKHPLJKWLHVWKHURHVRID&KDSWHUHYHQGHDWKGRHVQRWVSHOOWKHHQGRIVHUYLFH(YHQLID6SDFH0DULQH·VERG\ LVFULSSOHGVRXWWHUO\WKDWQRKRSHRIKHDOLQJH[LVWVKLVEURNHQIRUPPD\EHLQWHUUHGLQWRWKHFHUDPLWHVDUFRSKDJXV RID'UHDGQRXJKWZKHUHKLVZLOOGULYHVDWRZHULQJHQJLQHRIGHVWUXFWLRQ6XFKKHURHVDUHPLJKWLO\UHYHUHGE\WKH 6SDFH0DULQHVDQGWKH%DWWOH%URWKHU·VZRUGVDQGGHHGVDUHWKHYHU\VWXIIRI&KDSWHUOHJHQG
+For the mightiest heroes of a Chapter, even death does not spell the end of service. Even if a Space Marine’s body is crippled so utterly that no hope of healing exists, his broken form may be interred into the ceramite sarcophagus of a Dreadnought, where his will drives a towering engine of destruction. Such heroes are mightily revered by the Space Marines, and the Battle-Brother’s words and deeds are the very stuff of Chapter legend.
 
-7KRVH1HRSK\WHVZKRVKRZDQDIÀQLW\IRUWKHZRUNLQJVRIWKHPDFKLQHDUHDVVLJQHGWRWKH)RUJHZKHUH WKH\XQGHUJRH[WHQVLYHWUDLQLQJLQWKHPDVWHU\RIDOORIWKH&KDSWHU·VZHDSRQU\DQGYHKLFOHV7KHVHVRFDOOHG 7HFKPDULQHVDUHGLVSDWFKHGWR0DUVZKHUHWKH\DUHLQGXFWHGLQWRWKHVHFUHWVRIWKH&XOW0HFKDQLFXVE\WKHWHFK SULHVWVRIWKH2PQLVVLDK,QEDWWOHWKH7HFKPDULQHVRSHUDWHPDLQWDLQDQGUHSDLUWKH&KDSWHU·VPDQ\IHDUVRPH HQJLQHVRIZDU
+Those Neophytes who show an affinity for the workings of the machine are assigned to the Forge, where they undergo extensive training in the mastery of all of the Chapter’s weaponry and vehicles. These so-called Techmarines are dispatched to Mars, where they are inducted into the secrets of the Cult Mechanicus by the tech-priests of the Omnissiah. In battle, the Techmarines operate, maintain, and repair the Chapter’s many fearsome engines of war.
 
 Rank 6 Deathwatch Librarian Advances
 
@@ -2391,6 +2488,22 @@ The Tactical Marine gains a +10 bonus to all Ballistic Skill Tests and +2 to Dam
 
 When initiating a Squad Mode ability, the Tactical Marine may share the benefits of his Chapter’s Squad Mode abilities with the members of his Kill-team as if they were part of his Chapter. This requires a successful Hard (-20) Command Test. At Rank 3, the Command Test becomes Challenging (+0). At Rank 7, the Command Test becomes Routine (+20).
 
+Deathwatch Tactical Marine Characteristic Advances
+
+<!-- table: ocr (image in the PDF; see data/ocr_tables) -->
+
+| Characteristic | Simple | Intermediate | Trained | Expert |
+|---|---|---|---|---|
+| Weapon Skill | 500 | 1,000 | 1,500 | 2,000 |
+| Ballistic Skill | 500 | 1,000 | 1,500 | 2,000 |
+| Strength | 500 | 1,000 | 1,500 | 2,000 |
+| Toughness | 500 | 1,000 | 1,500 | 2,000 |
+| Agility | 500 | 1,000 | 1,500 | 2,000 |
+| Intelligence | 500 | 1,000 | 1,500 | 2,000 |
+| Perception | 500 | 1,000 | 1,500 | 2,000 |
+| Willpower | 200 | 500 | 1,000 | 1,500 |
+| Fellowship | 200 | 500 | 1,000 | 1,500 |
+
 <!-- page 87 -->
 
 Rank 3 Deathwatch Tactical Marine Advances
@@ -2459,7 +2572,15 @@ Rank 8 Deathwatch Tactical Marine Advances
 
 <!-- page 88 -->
 
+#### The Mission of the Adeptus Astartes
 
+“We are the slayers of kings, the destroyers of worlds, bringers of ruination in all its forms. These things we do in the name of the Emperor and in the defence of Mankind. Let none stay our wrath.”
+
+–Cato Sicarius, Captain of the Ultramarines 2nd Company
+
+Compared to the teeming masses of Humanity, the numbers of warriors that the Space Marine Chapters can field is utterly miniscule. No census of the Imperium’s population has ever, or indeed could ever, be taken, and the true numbers of Space Marines is also vague. Yet, there can scarcely be more than a million Adeptus Astartes in service, which roughly equates to the number of worlds held to be ruled by the Senatorum Imperialis. The Space Marines are the very epitome of an elite force. While the Imperial Navy is possessed of the greatest firepower and the Imperial Guard the greatest manpower, the Space Marines represent the pinnacle of the surgical strike. Where an Imperial Guard army group of many thousands of warriors might batter itself to pieces against an enemy of equal numbers, the Space Marines would cut straight to the enemy’s heart, unstoppable power amassed at the very forefront of the assault. They do not engage the enemy’s main line, but instead bypass or smash straight through its weakest point, striking directly at the high command or other targets of strategic importance. By eliminating such targets with ruthless, overwhelming power, the remainder of the enemy forces are wont to crumble, and the Space Marines leave their final destruction, which may be a protracted affair to the Imperial Guard.
+
+It is the combination of a Space Marine’s indomitable courage, his genetically-engineered body, his devastating weaponry and, most importantly of all, the doctrine under which he serves that makes him a peerless instrument of the Emperor’s will. No foe in the entire galaxy is safe when a Chapter Master turns his attentions towards his hiding place, for time after time, a Space Marine battle force of a mere hundred or so warriors has defeated a foe countless times its own number by the timeless military principle of bringing to bear the utmost force at the most enemy’s most vulnerable point. In serving in the ranks of the Deathwatch, a Space Marine is continuing this principle, refining it, and bringing it to bear at the very tip of the spear which is plunged directly into the heart of the vilest foes of Mankind.
 
 <!-- page 89 -->
 
@@ -2490,6 +2611,22 @@ The Techmarine can add a number of Armour Points equal to his unmodified Intelli
 #### Blessed by the Omnissiah
 
 The Techmarine begins the game with the Mechanicus Implants Trait and the Electro-Graft Use and Mechadendrite Use (Servo-Arm) Talents.
+
+Deathwatch Techmarine Characteristic Advances
+
+<!-- table: ocr (image in the PDF; see data/ocr_tables) -->
+
+| Characteristic | Simple | Intermediate | Trained | Expert |
+|---|---|---|---|---|
+| Weapon Skill | 500 | 1,000 | 1,500 | 2,000 |
+| Ballistic Skill | 500 | 1,000 | 1,500 | 2,000 |
+| Strength | 200 | 500 | 1,000 | 1,500 |
+| Toughness | 200 | 500 | 1,000 | 1,500 |
+| Agility | 750 | 1,500 | 2,000 | 5,000 |
+| Intelligence | 200 | 500 | 1,000 | 1,500 |
+| Perception | 500 | 1,000 | 1,500 | 2,000 |
+| Willpower | 750 | 1,500 | 2,000 | 5,000 |
+| Fellowship | 750 | 1,500 | 2,000 | 5,000 |
 
 <!-- page 91 -->
 
@@ -3738,6 +3875,18 @@ Prerequisites: Ballistic Skill 35 The character’s steady hand and eagle eye al
 
 Prerequisites: Medicae +10 The character’s advanced medical skills enable him to knit flesh with deft same mastery. The character’s exceptional education in use of the Narthecium, med-slate, and supplemental drugs give his patients an enormous advantage. The character gains a +10 bonus on all Medicae Tests. If treating a Heavily or Critically Damaged patient, a successful test heals 2 Wounds instead of 1. If the patient is in danger of losing a limb from a Critical Hit (see Chapter VIII: Combat), the character provides the patient with a +20 bonus to the Toughness Test to prevent limb loss.
 
+Luminen Charge Difficulty
+
+<!-- table: ocr (image in the PDF; see data/ocr_tables) -->
+
+| Difficulty | Example |
+|---|---|
+| Ordinary (+10) | Simple Power Cell, Illuminator |
+| Challenging (+0) | Weapon Charge Pack, Data Slate, Bridge Terminal |
+| Difficult (–10) | Hotshot Charge Pack, Shuttle Electronics, Servo-Skull |
+| Hard (–20) | Lascannon Charge Pack, Servitor, Bridge Hololith |
+| Very Hard (–30) | Ship’s Cogitator Core, Reactor Machine Spirit, Xenos Tech |
+
 <!-- page 124 -->
 
 #### MASTER ENGINSEER
@@ -4461,15 +4610,15 @@ Table 5–3: Craftsmanship and Requisition Costs
 
 • Mounted weapons are heavy weapons too large and powerful to be man-portable. They are fired using the appropriate Heavy Weapon Training Talents, but must be mounted on a weapons platform (such as Terminator armour) or a vehicle. Some Melee weapons (such as the Chainfist) are also in this category. Range: This number determines how far the weapon can fire accurately in metres. The weapon’s Short Range is half this number, while its Long Range is double this number (for range bonuses and penalties see Chapter VIII: Combat, page 247–249). Weapons cannot be fired at targets more than four times their Range distance away. RoF (Rate of Fire): This tells you if the weapon fires on either semi-auto or full auto and how many rounds or charges it expends when doing so. A weapon’s RoF has three entries indicating the modes it can fire in. The first entry indicates whether the weapon can fire singly (with an S). The second entry indicates whether or not it can fire semi-automatically, and the number listed describes the number of shots fired by this mode. Finally, the third entry describes if the weapon can fire on full automatic and how many shots are fired when this happens. Any mode in which the weapon cannot fire is indicated with a “-”. Some weapons can fire in more than one mode. If this is the case, each of its different rates of fire is listed in its profile. Characters must choose which mode to fire their weapon in before making their attack. Dam (Damage): The Damage the weapon does and the type of damage it inflicts for the purpose of Criticals (as shown in brackets): (E): Energy, (X) Explosive, (R) Rending, (I) Impact. Pen (Penetration): Reflects how good the weapon is at cutting through armour. When a shot or blow from this weapon hits a target, reduce the target’s Armour Points by the weapon’s Penetration, with results of less than 0 counting as 0 (i.e. the armour provides no protection at all). Then work out damage as normal. For example, if a weapon with a Penetration of 3 hits a target with 5 Armour Points, the target
 
-## %RUQ RID 7KRX VDQG )RUJ HV
-
 counts as only having 2 Armour Points against any damage the hit deals. Note that Penetration has no effect on fields, but it does affect cover. Clip: How many rounds/charges the weapon holds when fully loaded. Rld (Reload): How many Actions the weapon takes to reload. This is generally Half (for a Half Action) or Full (for a Full Action). Some weapons can take a number of Actions over several Rounds. The number of Rounds is given as a number; for example 2 Full means that reloading takes 2 Full Rounds. Special: Tells you if the weapon has any special Qualities such as creating a blast when fired or needing to recharge between shots. Wt (Weight): Represents how much the weapon weighs, normally in kg (kilograms). Req (Requisition): The number of Requisition Points required to acquire a weapon from the armoury. Higher Requisition Point costs represent items that are more difficult to keep in supply and must be reserved for more challenging Missions. Items listed as N/A are not typically stocked in Watch Station armouries. Renown: The minimum Renown Rank required to Requisition the item. If no Rank is listed, then anyone may Requisition the item.
 
 #### SPECIAL ISSUE OF WARGEAR
 
 The GM, at his discretion, may simply award the Killteam with a particular item, weapon, or other piece of wargear if he feels it is appropriate.
 
-7KH'HDW KZDWFKGU DZVLWVDUP VIURPDY DVWDUUD\ RIVRXUFHV &RXQWOHVV IRUJHZRUO GVIDFWRUL ODER HVDQGDUW XU WR VXS LÀFHUV SO\ WKH WK RXVDQG & KDSWHUV RI WKH $GHS WXV $VWDU WHV HDFK WLWKLQJ VR PH SRUWLRQ WKH'HD LQ WXUQ WKZDWFK WR :LWKQR VWDQGDUGI RUWKHVHF RQWULEXWLR QVQRUDQ \FDWDORJX HRIWKHZ HQ RUOGVDQG FRXQWHUHG VSHFLHV LQWKHFRX UVHRIWKH 'HDWKZD WFK·VGXW\ RQHFDQR QO\JXHVV KRZPDQ\ PRGHOVD ZHDSR QGSDWWHUQ QVFLUFXOD VRI WHWKURXJK WKHLUUDQ NV:KLOH WKH*RGZ \QSDWWHUQ EROWJXQL VWKHPRVW QXPHURXV WKHVWDSOH GHVLJQRI $GHSWXV$ VWDUWHVZ HDSRQLWLV IDUIURPW KHRQO\RQ H6SDFH: ROYHVRIWH QFDUU\WKH MXVW )HQULVSD DVWKH5D WWHUQ YHQ*XDU GIDYRXU+ DZN·V7D ORQVSDWWH UQOLJKWQLQ JFODZV ,WZRXOGE HLPSRVVL HDFKDQG EOHWRGHWD HYHU\ZH LO DSRQDQG YDULDQWSD WWHUQWREH IRXQGLQ D'HDWKZ DWFKDUPR XU\RUHYH RI QDVPDOO WKHPVR IUDFWLRQ WKHZHDSR QVDUPRX UDQGHTXL SPHQWLQW KLV&KDSWH UUHSUHVHQ WWKHPRVW FRPPRQG HVLJQV
+#### Born of a Thousand Forges
+
+The Deathwatch draws its arms from a vast array of sources. Countless forge worlds, factories, and artificers labour to supply the thousand Chapters of the Adeptus Astartes, each tithing some portion in turn to the Deathwatch. With no standard for these contributions, nor any catalogue of the worlds and species encountered in the course of the Deathwatch’s duty, one can only guess how many models and patterns of weapons circulate through their ranks. While the Godwyn-pattern boltgun is the most numerous design of the staple Adeptus Astartes weapon, it is far from the only one. Space Wolves often carry the Fenris-pattern, just as the Raven Guard favour Hawk’s Talons-pattern lightning claws. It would be impossible to detail each and every weapon and variant pattern to be found in a Deathwatch armoury (or even a small fraction of them), so the weapons, armour, and equipment in this Chapter represent the most common designs.
 
 <!-- page 143 -->
 
@@ -5148,6 +5297,16 @@ Painstakingly cared for and customised for each esteemed bearer, artificer armou
 
 In most Codex Chapters, Neophyte Space Marines serve in the 10th Company as Scouts as their first assignment. Scouts are placed under the instruction of an experienced sergeant, who both takes command of the squad and teaches the Scouts what it means to be a Space Marine. During this time, Scouts wear lighter, less-encumbering armour than the power armour worn by the Initiate Battle-Brothers of the Chapter. This armour is a version of carapace armour that offers protection while at the same time is extremely well-suited for stealth and skirmishing. Astartes Scout Armour provides a +10 bonus to Concealment Skill Tests and does not inflict a penalty to Silent Move and Concealment Skill Tests based on AP (see page 160).
 
+Table 5–13: Power Unit Critical Effects
+
+<!-- table: ocr (image in the PDF; see data/ocr_tables) -->
+
+| Critical Damage | Result |
+|---|---|
+| 1–3 | Unaffected: The power unit continues functioning normally. |
+| 4–5 | Damaged: The power flow is diminished, causing system failures and difficulty moving. All benefits granted by the armour (except its inherent AP) are lost. All physical actions suffer a –10 penalty. Decrease Base Movement by 2. |
+| 6+ | Unpowered: The suit completely shuts down. All benefits granted by the armour including History (but not its inherent AP) are lost. The wearer must make an Arduous (—40) Strength Test to simply move. If he passes the test, his Base Movement is still reduced to 1, and all physical actions suffer a –30 penalty. |
+
 <!-- page 165 -->
 
 #### ASTARTES TERMINATOR ARMOUR
@@ -5162,9 +5321,9 @@ also increase the Squad’s effective Rank by 1 for the purposes of determining 
 
 Primitive armour is the norm on many feudal or feral planets, the lower levels of some hives where technology is unreliable or too expensive, and many alien worlds. Protection at this level often consists of reinforced animal hides, metal plating worn over the chest, chainmail, or a combination of these and other crude methods. Armour with the Primitive Quality only offers full protection against weapons also having the Primitive Quality. Otherwise, it only provides half its normal AP value (rounding up). Primitive armour’s APs are halved before being reduced by the weapon’s penetration.
 
-## 7KH&UX[7HUPLQDWXV
+#### The Crux Terminatus
 
-(DFK7HUPLQDWRUEHDUVDEDGJHXSRQKLVOHIWVKRXOGHUJXDUGWKDWLVPDGHIURPVWRQHDQGLVVDLGWRLQFRUSRUDWH IUDJHPHQWVRIWKH(PSHURU·VDUPRXU$WWKHFOLPD[RIWKH+RUXV+HUHV\WKH(PSHURUSHUVRQDOO\OHGDQ DWWDFNRQWKH:DUPDVWHU·VEDWWOHEDUJHDORQJVLGHKLVPRVWWUXVWHGZDUULRUV'XULQJWKHÀHUFHÀJKWLQJWKH (PSHURUFDPHIDFHWRIDFHZLWK+RUXV,QWKHEDWWOHWKDWIROORZHG+RUXVJUHLYRXVO\ZRXQGHGWKH(PSHURU )ROORZLQJ+RUXV·GHIHDWWKHOHJHQGVVD\WKDWWKH(PSHURUGHFUHHGWKDWKLVDUPRXUEHWDNHQRIIDQGPHOWHG GRZQDQGWKDWWKHSLHFHVEHPDGHLQWREDGJHVWKDWDOO7HUPLQDWRUVZRXOGZHDULQUHFRJQLWLRQRIWKHVHUYLFH SHUIRUPHGLQWKHGHIHDWRI+RUXV+RZHYHULIWKLVLVWUXHWKHQHDFKVXLWRI7HUPLQDWRUDUPRXUPXVWRQO\ FRQWDLQWKHPRVWPLQLVFXOHRIIUDJPHQWV
+Each Terminator bears a badge upon his left shoulder guard that is made from stone and is said to incorporate fragements of the Emperor’s armour. At the climax of the Horus Heresy, the Emperor personally led an attack on the Warmaster’s battle barge alongside his most trusted warriors. During the fierce fighting, the Emperor came face to face with Horus. In the battle that followed, Horus greivously wounded the Emperor. Following Horus’ defeat, the legends say that the Emperor decreed that his armour be taken off and melted down, and that the pieces be made into badges that all Terminators would wear in recognition of the service performed in the defeat of Horus. However, if this is true, then each suit of Terminator armour must only contain the most miniscule of fragments.
 
 <!-- page 166 -->
 
@@ -5194,12 +5353,6 @@ Relatively lightweight and cheap to produce, flak armour is one of the most comm
 
 Astartes power armour comprises the highest quality ceramite and adamantite plating—the strongest protective materials the Imperium can produce. However, the armour-piercing claws of some xenos, and the assaults of their twisted weapons, call for better defences than any armour can provide. In these situations, the Adeptus Astartes utilise force fields, which provide protection of an altogether different level. Force fields are designed to deflect rather than merely absorb incoming attacks; this makes them capable of averting blows from even the most powerful weapons. Force field projectors are often small devices, easily fitted onto armour, shields, or weaponry. The technology to produce such powerful emanations from such tiny devices
 
-## H5HVROYLDWH 7KH&UXFLEO
-
-EDORI0DJRV 5HDFKWKHUHH[LVWVDFD HFKDQLFXVRIWKH-HULFKR :LWKLQWKH$GHSWXV0 WXG\RI[HQRV RWHGWRWKHVKDGRZHGV 5HVROYLDWHZKRDUHGHY NQRZQDVWKH&UXFLEOH PHFKDQLVP·V DZV FRQGHPQ WKH DOLHQ PQLVVLDK·V 8QLYHUVDO / PDFKLQH VSLULWV 7KH 2 QRZOHGJHDQG &XOW·VTXHVWWRUHFRYHUN VZDUQLQJWKH0DFKLQH SHUYHUVLRQ'HVSLWHWKL VFDQPDNHLW VDJDLQVWPDQNLQG·VIRH GULYHVIRUQHZZHDSRQ RWKHUV·PRUHSUDJPDWLF IDOOVLQWRWKHLU OLHQWHFKQRORJ\ZKHQLW SSRUWXQLW\SUHVHQWHGE\D GLIÀFXOWWRLJQRUHWKHR RWKLVVWDWHRI HDUHDORJLFDOFRUROODU\W NHWKH&UXFLEOH5HVROYLDW KDQGV2UJDQLVDWLRQVOL DIIDLUV
-
-KDQLFXV 0DJL FLUFOH RI $GHSWXV 0HF EDUHO\ WROHUDWHG WKLV 6HOGRP VSRNHQ RI DQG HQRVDQGRWKHU YLFHVWKURXJKWKH2UGR; PEHURIFDSWXUHGDOLHQGH DFTXLUHVDQXQXVXDOQX VXUURXQGHGE\ 6DFHOOXPVLWVRQ9RUPRV HQWLRQHG7KHLU'LRFWDO FKDQQHOVEHWWHUOHIWXQP RXJKHODERUDWH WKH\KDYHPDGHSXUHWKU HG[HQRVPRQROLWKVWKDW P\VWHULRXVDTXLODWRSS WKHFRUUXSWLRQ \WKH\ODERXUWRUHPRYH HHSZLWKLQWKLVVDQFWXDU ULWHVRIFRQVHFUDWLRQ' WKLQDQGEULQJ HNQRZOHGJHWUDSSHGZL JKWWRWKHPWRLVRODWHWK IURPWKHPDFKLQHVEURX \VXFKDVWKH HYHUDOLWHPVRIWHFKQRORJ WKH8QLYHUVDO/DZV6 LWLQWRFRPSOLDQFHZLWK UFXODWLRQDIWHU PDGHWKHLUZD\LQWRFL NLQJVFUHHQKDYHTXLHWO\ (03JUHQDGHDQGPDV &UXFLEOH VDQFWXV9HULÀGDHµE\WKH EHLQJGHFODUHG´7HFKQR
-
 is also a highly guarded secret of the Adeptus Mechanicus, and virtually all force fields are centuries old, at least. The Adeptus Astartes and the Deathwatch are fortunate to have more than their fair share of these precious machines and carefully control their deployment.
 
 #### FIELD RULES
@@ -5213,6 +5366,12 @@ A combat shield is a compromise between flexibility and defence, trading the str
 #### ASTARTES STORM SHIELD
 
 Storm shields are large and heavy shields that can house extensive webs of field generation circuitry in their thick plating. Its energy field can fend off bullets and blasts from afar, while the physical shield itself protects against melee attacks. A storm shield provides +4 Armour Points to the Arm wielding the shield and to the Body location. Storm Shields also have the Defensive Quality. It also reduces the time necessary for a Guarded Attack to a Half Action. If used to bash an enemy, a storm shield does 1d10 Impact damage but suffers a –20 penalty to the attack roll.
+
+#### The Crucible Resolviate
+
+Within the Adeptus Mechanicus of the Jericho Reach, there exists a cabal of Magos, known as the Crucible Resolviate, who are devoted to the shadowed study of xenos machine spirits. The Omnissiah’s Universal Laws condemn the alien mechanism’s perversion. Despite this warning, the Machine Cult’s quest to recover knowledge and others’ more pragmatic drives for new weapons against mankind’s foes can make it difficult to ignore the opportunity presented by alien technology when it falls into their hands. Organisations like the Crucible Resolviate are a logical corollary to this state of affairs.
+
+Seldom spoken of and barely tolerated, this circle of Adeptus Mechanicus Magi acquires an unusual number of captured alien devices through the Ordo Xenos and other channels better left unmentioned. Their Dioctal Sacellum sits on Vormos, surrounded by mysterious, aquila-topped xenos monoliths that they have made pure through elaborate rites of consecration. Deep within this sanctuary, they labour to remove the corruption from the machines brought to them, to isolate the knowledge trapped within and bring it into compliance with the Universal Laws. Several items of technology, such as the EMP grenade and masking screen have quietly made their way into circulation after being declared “Technosanctus Verifidae” by the Crucible.
 
 <!-- page 168 -->
 
@@ -5924,6 +6083,17 @@ Table 6–3: Telepathy Powers
 | Mind Probe | 750 | Mind Scan |
 | Mind Scan | 500 | Long-range Telepathy |
 | Short-range Telepathy | 500 | — |
+
+Astrotelepathy Range
+
+<!-- table: ocr (image in the PDF; see data/ocr_tables) -->
+
+| Psy Rating | Result |
+|---|---|
+| Psy Rating 1–3 | The message can reach out to a recipient in the same system. |
+| Psy Rating 4–6 | The message can reach out to a recipient in the same sub-sector. |
+| Psy Rating 7–9 | The message can reach out to a recipient in the same sector. |
+| Psy Rating 10+ | The message can reach out to a recipient in an adjacent sector. |
 
 <!-- page 192 -->
 
@@ -9207,13 +9377,13 @@ The Administratum is by far the largest of all of the branches of the Adeptus Te
 
 The Adeptus Astra Telepathica is dedicated to the recruitment and training of psykers for service throughout the Imperium. The headquarters of the organisation are on Earth, but its spaceships travel the Imperium and its offices extend over most of human space. Its chief responsibility is to train psykers to serve as Astropaths through the Scholastica Psykana. It is the Adeptus Astra Telepathica that maintains the League of Black Ships. These ships travel around a huge circuit, visiting each world every hundred years or so. As the fleet approaches its destination, the ruling Imperial Commander is instructed to prepare the customary levy of psykers. Once the levy has been collected, the Black Ships’ captains make an initial evaluation of their cargo before proceeding to the next world in their circuit. When the holds are full, the Black Ships
 
-7+( 628/ %,1' ,1*
-
 turn towards Earth. There, the suitable are trained as psykers in the Scholastica Psykana. Some become sanctioned psykers, destined to serve the armies of the Imperial Guard and other organisations. Others undergo the Soul Binding and become Astropaths, The rest are judged too dangerous to live and are sacrificed to the psychic fire of the Astronomican. The Astropaths of the Adeptus Astra Telepathica are vital to human society because they afford the only means of communicating over interstellar distances. Astropaths are capable of sending telepathic messages across space and they can receive messages sent by other Astropaths if their minds are correctly attuned. Telepathic messages travel through the warp faster than light, although not instantaneously and not without the risk of becoming garbled or unintelligible. The need for Astropaths is enormous. They are a common sight in the Imperium and are easily distinguished by their green robes. Astropaths serve in the Fleet as ship-board and shorebased communicators.
 
-1RRUGLQD U\SV\NHU FRXOGWUDQ VPLWDPHV VDJHWKURX JKWKHZD USQRUFRX VXFKY OGKHUHFHL DVWGLVWDQ YHDWHOHSD FHV$VWURS WKLFPHVVD DWKVRQO\ JHRYHU JDLQWKLV DELOLW\DVD UHVXOWRI VSH PDQ\\HDU FLDOULWXDO VRIWUDLQL ZKLFKFRP QJFXOPLQ ELQHVVRP DWLQJLQD HRIWKH( PSHURU·V SRZHUZLW KWKHLURZ %LQGLQJ Q7KLVULW EULQJVWKH XDONQRZ PLQGRIWK QDVWKH6 HSV\NHUF RXO ORVHWRWKH SV\FKLFJ UHDWQHVVRI WKH(P WKH(PSH SHURU·VYD URU,QWK VWSRZHUL HSURFHVVV VWUDQVIHUU RPHRI HGWRWKH$ VWURSDWK
+#### THE SOUL BINDING
 
-7KHWUDQV IHUHQFHRI HQHUJ\LVW UDXPDWLF IRUWKHSV\ NHUDQGQ RWDOOVXUY QRWDOO LYHGHVSLW RIWKRVHWK H\HDUVRI DWVXUYLYH SUHSDUDWLR UHWDLQWKH QDQG LUVDQLW\( YHQWKHV XUYLYRUVVX H\H IIHUGDPD VDQGRWKH JHWRWKHV UVHQVHVV HQVLWLYHQH RWKDWDOP UYHVRIWKH RVWDOO$VW URSDWKVDU HEOLQGDQ GRWKHUVOD RUWRXFK FNDVHQVH ,QIDFWWK RIVPHOO HLULQFUHDV KHDULQJWD HGSV\FKLF VWH VNLOOVWHQG WRPDNH XSIRUWKLV DSSHDU ORVVRIVLJ EOLQGZHU KWVRWKD HLWQRWIR WWKH\ZRX UWKHLUGLVW OGQRW RUWHGVXQ NHQDQGHP SW\H\HVR FNHWV
+No ordinary psyker could transmit a message through the warp, nor could he receive a telepathic message over such vast distances. Astropaths only gain this ability as a result of many years of training, culminating in a special ritual which combines some of the Emperor’s power with their own. This ritual, known as the Soul Binding, brings the mind of the psyker close to the psychic greatness of the Emperor. In the process, some of the Emperor’s vast power is transferred to the Astropath.
+
+The transference of energy is traumatic for the psyker, and not all survive despite years of preparation, and not all of those that survive retain their sanity. Even the survivors suffer damage to the sensitive nerves of the eyes and other senses, so that almost all Astropaths are blind and others lack a sense of smell, hearing, taste or touch. In fact, their increased psychic skills tend to make up for this loss of sight, so that they would not appear blind were it not for their distorted, sunken and empty eye sockets.
 
 <!-- page 287 -->
 
@@ -9239,13 +9409,9 @@ The Inquisition is often described as the left hand of the Emperor. It is a secr
 
 The Space Marines of the Adeptus Astartes are the geneticallyengineered superhuman elite of the Imperium’s military. Each is equipped with the very finest weapons and armour, and are all but immune to pain and fear. They are organised into independent armies of around one thousand warriors, called Chapters, a thousand of which are spread out across the Imperium, ready to react to any threat no matter its nature. A million or so warriors may not seem a large number to defend an entire galactic empire, but such is the strength and devotion of the Adeptus Astartes that each is the equal of dozens of lesser warriors.
 
-$786 50,1 (;7(
+#### EXTERMINATUS
 
-DWWKHUH HVSUHDGWK QWDQGZLG VRSUHYDOH RQWKDWLV VDVLWXDWL RUXQFRYHU Q,QTXLVLW SSRUW EHWKDWD RQDQGVX VLRQLWPD\ LGHFROOXVL 2QRFFD LQFOXGHSODQHWZ FRXOG VLWXDWLRQV LRQ6XFK RUUHGHPSW YHWR VROXWLRQ OGRQO\VHU VVLELOLW\RI LGXDOZRX LVQRSR RYHPHQWRULQGLY IWKHP UHPRYDOR ZKHUHWKH QGLYLGXDO ULQJV HPHQWRUL WWKDWLWE HWLFDOPRY KDQH[WHQ IRUDKHU VPD\JURZWRVXF \DOLHQ UYHQWLRQE HDFK,QWH VHWKH\SU YHUVLYHFDX HQWKHVXE VWUHQJWK VDOYDWLRQ LRQEH\RQG DSRSXODW HJPHQWRI DODUJHV
-
-FRYHUWO\ RYHUWO\RU HUHLWKHU LQJPDQQ WKLVDODUP VSUHDGLQ UVFDQDOVR LEHGSRZH SRQVH QGSURVFU UHVVLYHUHV RIGDUND DWDQDJJ :RUVKLS SURYHQWKHRU\WK LWLVD VWHP$OVR RUOGRUV\ DFHRIDZ DJLQJ WKHSRSXO OGGLVFRXU VZD\RYHU HUVLYHZRU KROGLQJ WDFWZLWKDVXEY LQFRQ OHWRWKRVH IXOH[DPS VDSRZHU FDQVHUYHD LQWKUHDWV WRFHUWD GHVLJQV KHURXV WKHLUWUHDF PSODWLQJ IURPFRQWH DOOHDQLQJ IDKHUHWLF RWKHUVR
-
-DSODQHW DOOOLIHRQ LFDWLRQRI WKHHUDG PLQDWXV³ ³([WHU QHUHFRXUVH RQO\EHR VLWRUV VWKHUHFDQ WO\,QTXL VLWXDWLRQ UWDNHQOLJK ,QWKHVH QGLVQHYHUXQGH FDVHVD H[WUHPHRI WKHPRVW QO\XVHGLQ VDQG QDWXVLVR KDWDWKRX K([WHUPL LVEHWWHUW $OWKRXJ LGHWKHJXLOW\,W DORQJV WPD\IDOO HLQQRFHQ LW\WKDWWK D\EH HSRVVLELO RIOLYHVP HQHGWRWK JKELOOLRQV DUHKDUG LVKHUHV\$OWKRX SUHDGK HIUHHWRV LOW\PDQE DVLQJOHJX WHUP HDWKWKDQ WKHORQJ WVVXIIHUG UHVDYHGLQ LQQRFHQ VVELOOLRQVPRUHD FRXQWOH RVHGWKDW HWKUHDWS VXFKLVWK WHUPLQDWXV LQJDQ([ ORVWGXU
+On occasion it may be that an Inquisitor uncovers a situation that is so prevalent and widespread that there is no possibility of solution or redemption. Such situations could include planet-wide collusion and support for a heretical movement or individual, where the removal of the movement or individual would only serve to strengthen the subversive cause they preach. Intervention by aliens may grow to such an extent that it brings a large segment of a population beyond salvation. Worship of dark and proscribed powers can also spread in this alarming manner, either overtly or covertly, holding sway over the populace of a world or system. Also, it is a proven theory that an aggressive response to certain threats can serve as a powerful example to those in contact with a subversive world, discouraging others of a heretical leaning from contemplating their treacherous designs. In these situations there can only be one recourse—Exterminatus—the eradication of all life on a planet. Although Exterminatus is only used in the most extreme of cases and is never undertaken lightly, Inquisitors are hardened to the possibility that the innocent may fall alongside the guilty. It is better that a thousand innocents suffer death than a single guilty man be free to spread his heresy. Although billions of lives may be lost during an Exterminatus, such is the threat posed that countless billions more are saved in the long term.
 
 <!-- page 288 -->
 
@@ -9373,25 +9539,43 @@ The Jericho Reach is a region of space long lost by Humanity. It has succumbed t
 
 <!-- page 291 -->
 
-7+($*(62)+80$1,7<
+#### THE AGES OF HUMANITY
 
-VWWRWK0LOOHQQLD³7KH$JHRI7HUUD +XPDQLW\GRPLQDWHV(DUWK&LYLOLVDWLRQVULVHDQGIDOO7KH6RODU6\VWHPLVFRORQLVHG0DQNLQGOLYHV RQ0DUVDQGWKHPRRQVRI-XSLWHU6DWXUQDQG1HSWXQH
+#### 1st to 5th Millennia—The Age of Terra
 
-WKWRWK0LOOHQQLD³7KH'DUN$JHRI7HFKQRORJ\ 0DQNLQGEHJLQVWRFRORQLVHWKHVWDUVXVLQJVXEOLJKWVSDFHFUDIW$WÀUVWRQO\QHDUE\V\VWHPVFDQEH UHDFKHGDQGWKHFRORQLHVPXVWVXUYLYHDVLQGHSHQGHQWVWDWHVVLQFHWKH\DUHVHSDUDWHGIURP(DUWKE\XS WRWHQJHQHUDWLRQVRIWUDYHO
+Humanity dominates Earth. Civilisations rise and fall. The Solar System is colonised. Mankind lives on Mars and the moons of Jupiter, Saturn and Neptune.
 
-WKWRQG0LOOHQQLD³7KH'DUN$JHRI7HFKQRORJ\ 7KHLQYHQWLRQRIWKHZDUSGULYHDFFHOHUDWHVFRORQLVDWLRQRIWKHJDOD[\)HGHUDWLRQVDQGHPSLUHVDUH IRXQGHG7KHÀUVWDOLHQVDUHHQFRXQWHUHGDQGWKHÀUVW$OLHQ:DUVDUHIRXJKW7KHÀUVWKXPDQSV\NHUV DUHVFLHQWLÀFDOO\SURYHQWRH[LVWDQGEHJLQWRDSSHDUWKURXJKRXWWKHKXPDQZRUOGV
+#### 15th to 18th Millennia—The Dark Age of Technology
 
-QGWRWK0LOOHQQLD³7KH'DUN$JHRI7HFKQRORJ\ 7KHÀUVW1DYLJDWRUVDUHERUQDOORZLQJKXPDQVSDFHVKLSVWRPDNHHYHQORQJHUTXLFNHUZDUSMXPSV 0DQNLQGHQWHUVDJROGHQDJHRIHQOLJKWHQPHQWDVVFLHQWLÀFDQGWHFKQRORJLFDOSURJUHVVDFFHOHUDWHV +XPDQZRUOGVXQLWHDQGQRQDJJUHVVLRQSDFWVDUHVHFXUHGZLWKGR]HQVRIDOLHQUDFHV
+Mankind begins to colonise the stars using sub-light spacecraft. At first only nearby systems can be reached and the colonies must survive as independent states since they are separated from Earth by up to ten generations of travel.
 
-WKWRWK0LOOHQQLD³7KH$JHRI6WULIH 7HUULEOHZDUSVWRUPVLQWHUUXSWLQWHUVWHOODUWUDYHO6SRUDGLFDWÀUVWWKHVWRUPVHYHQWXDOO\SUHYHQWDQ\ ZDUSMXPSVEHLQJPDGH7KHLQFLGHQFHRIKXPDQPXWDWLRQLQFUHDVHVUDSLGO\DQG0DQNLQGHQWHUVD GDUNSHULRGRIDQDUFK\DQGGHVSDLU
+#### 18th to 22nd Millennia—The Dark Age of Technology
 
-WKWRWK0LOOHQQLD³7KH$JHRI6WULIH +XPDQZRUOGVDUHULSSHGDSDUWE\FLYLOZDUVUHYROWVDOLHQSUHGDWLRQDQGLQYDVLRQ+XPDQSV\NHUVDQG RWKHUPXWDQWVGRPLQDWHVRPHZRUOGVDQGWKHVHUDSLGO\IDOOSUH\WRZDUSFUHDWXUHVOHDYLQJ+XPDQLW\ RQWKHEULQNRIH[WLQFWLRQ
+The invention of the warp drive accelerates colonisation of the galaxy. Federations and empires are founded. The first aliens are encountered and the first Alien Wars are fought. The first human psykers are scientifically proven to exist and begin to appear throughout the human worlds.
 
-WK0LOOHQQLXP³7KH*UHDW&UXVDGH (DUWKLVFRQTXHUHGE\WKH(PSHURUDQGHQWHUVDQDOOLDQFHZLWKWKH0HFKDQLFXPRI0DUV7KHZDUS VWRUPVÀQDOO\DEDWHDQGLQWHUVWHOODUWUDYHOLVSRVVLEOHDJDLQ7KH(PSHURUEXLOGVWKH$VWURQRPLFDQDQG FUHDWHVWKH6SDFH0DULQH/HJLRQV+XPDQZRUOGVDUHUHXQLWHGE\WKH(PSHURULQD*UHDW&UXVDGHWKDW ODVWVIRUWZRKXQGUHG\HDUV
+#### 22nd to 25th Millennia—The Dark Age of Technology
 
-VW0LOOHQQLXP³7KH+RUXV+HUHV\ :DUPDVWHU+RUXVWKH(PSHURU·VPRVWEHORYHGJHQHVRQWXUQVXSRQWKRVHKHZDVVZRUQWRVHUYHDQG OHDGVRQHWKLUGRI+XPDQLW\·VKRVWVDJDLQVW(DUWK7KH(PSHURUIDFHVKLVHUVWZKLOHVHUYDQWLQVLQJOH FRPEDW7KH0DVWHURI0DQNLQGLVYLFWRULRXV\HWVXIIHUVVXFKKRUULÀFZRXQGVWKDWRQO\KLVDVFHQVLRQ WRWKHOLIHVXVWDLQLQJ*ROGHQ7KURQHFDQVDYHKLP7KH$JHRIWKH,PSHULXPEHJLQV
+The first Navigators are born, allowing human spaceships to make even longer, quicker warp jumps. Mankind enters a golden age of enlightenment as scientific and technological progress accelerates. Human worlds unite and non-aggression pacts are secured with dozens of alien races.
 
-VWWRVW0LOOHQQLD³7KH$JHRIWKH,PSHULXP +XPDQLW\ LV ERXQG ZLWKLQ WKH RUJDQLVDWLRQV DQG VRFLHWLHV RI WKH ,PSHULDO DGPLQLVWUDWLRQ 7KH (PSHURU·VOLIHLVRQO\PDLQWDLQHGE\WKHDUFDQHZRUNLQJVRIWKH*ROGHQ7KURQHDQGFRQWLQXRXVKXPDQ VDFULÀFH,PSHULDOVHUYDQWVZRUNIRUWKHIXUWKHUDQFHRI+XPDQLW\DQGLWVVXUYLYDODJDLQVWWKHP\ULDG SHULOVWKDWWKUHDWHQWRGHVWUR\LW3V\NHUVDQGWKHKRUURUVRIZDUSVSDFHDUHFRQWUROOHGE\WKHYLJLODQFH RIWKH,QTXLVLWLRQSODQHWDU\FRPPDQGHUVDQGRWKHU,PSHULDOVHUYDQWV3V\NHUVFRQWLQXHWRHPHUJH LQHYHUJUHDWHUQXPEHUV$QDUFKLFDQWLJRYHUQPHQWDODQGSUHGDWRU\JURXSVDVVRFLDWHGZLWKZDUS FUHDWXUHVDQGDOLHQGRPLQDWLRQDUHVWHDGLO\JDLQLQJSRZHULQVSLWHRIHYHU\HIIRUWWRVXSSUHVVWKHP
+#### 25th to 26th Millennia—The Age of Strife
+
+Terrible warp storms interrupt interstellar travel. Sporadic at first, the storms eventually prevent any warp jumps being made. The incidence of human mutation increases rapidly and Mankind enters a dark period of anarchy and despair.
+
+#### 26th to 30th Millennia—The Age of Strife
+
+Human worlds are ripped apart by civil wars, revolts, alien predation and invasion. Human psykers and other mutants dominate some worlds and these rapidly fall prey to warp creatures, leaving Humanity on the brink of extinction.
+
+#### 30th Millennium—The Great Crusade
+
+Earth is conquered by the Emperor and enters an alliance with the Mechanicum of Mars. The warp storms finally abate and interstellar travel is possible again. The Emperor builds the Astronomican and creates the Space Marine Legions. Human worlds are reunited by the Emperor in a Great Crusade that lasts for two hundred years.
+
+#### 31st Millennium—The Horus Heresy
+
+Warmaster Horus, the Emperor’s most beloved gene-son, turns upon those he was sworn to serve and leads one third of Humanity’s hosts against Earth. The Emperor faces his erstwhile servant in single combat. The Master of Mankind is victorious, yet suffers such horrific wounds that only his ascension to the life-sustaining Golden Throne can save him. The Age of the Imperium begins.
+
+#### 31st to 41st Millennia—The Age of the Imperium
+
+Humanity is bound within the organisations and societies of the Imperial administration. The Emperor’s life is only maintained by the arcane workings of the Golden Throne and continuous human sacrifice. Imperial servants work for the furtherance of Humanity and its survival against the myriad perils that threaten to destroy it. Psykers and the horrors of warp space are controlled by the vigilance of the Inquisition, planetary commanders, and other Imperial servants. Psykers continue to emerge in ever greater numbers. Anarchic, anti-governmental and predatory groups associated with warp creatures and alien domination are steadily gaining power in spite of every effort to suppress them.
 
 <!-- page 292 -->
 
@@ -9699,11 +9883,11 @@ While Watch Fortresses are relatively scarce, there are far more of the smaller 
 
 more than a single Kill-team and the Battle-Brothers are rarely stationed on one for any great length of time; the resources of the Deathwatch too scarce for every such station to be permanently staffed. Instead, Watch Stations may be used as a staging point should a threat become apparent, and to this end they are always stocked with vast reserves of ammunition, arms and equipment. While they are not always manned by Battle-Brothers, many Watch Stations are home to a skeleton crew of sensor-techs and watch-serfs. These live out their entire lives performing their duty, ever watchful for the threat of the alien and ready to call upon their masters should such an event occur. Many of these serfs have lived and died and never met a Battle-Brother, yet all are indoctrinated and conditioned into their duty, and their watch never tires. A great many Watch Stations are not crewed by men at all, but are controlled by machine spirits. It is only by the blessings of the very highest acolytes of the Machine God that this is possible, for such devices that can be entrusted are rare indeed. Orbiting many a Dead world might be found, by one who knows to look, a silent mechanical picket, its glass eyes scrutinising the surface far below, its transmitters trained upon distant relay stations. The primary task of any Watch Station is to gather information and to pass this back to the Watch Fortress. The nature of the information may be detailed activity logs compiled by watch-serfs, or at the other extreme, it may be the
 
-### 4XDUDQWLQHG:RUOGV
+#### QUARANTINED WORLDS
 
-7KHUHDUHVRPHZRUOGVLQWKHJDOD[\WKDWDUHNQRZQWRKDUERXUOLIHIRUPV VRGDQJHURXVRUYLOHWKDWWKH,PSHULXPKDVLPSRVHGDTXDUDQWLQHXSRQWKHP WKDWQRQHPD\VHWIRRWXSRQWKHVXUIDFH0DQ\RIWKHVHDUHFODVVLÆHGDV 'HDWK:RUOGVSODQHWVWKDWWHHPZLWKOLIHIRUPVVRSUHGDWRU\WKDWHYHQ WKHPRVWVHDVRQHGDQGZHOOHTXLSSHGH[SORUHULVOLNHO\WREHVODLQZLWKLQ PLQXWHV RI GLVHPEDUNLQJ KLV ODQGHU 2WKHU TXDUDQWLQHG ZRUOGV PLJKW KDUERXUWKHUHPDLQVRIORQJH[WLQFWDOLHQFLYLOLVDWLRQVDQGEHKRVWWR WKRXVDQGVRIVHDOHGWRPEVZLWKLQZKLFKOD\UHOLFVWRRGDQJHURXVWREH DOORZHGWRIDOOLQWRWKHZURQJKDQGV6RPHZRUOGVKDUERXUPLFURVFRSLF OLIH VR GHDGO\ WKDW WR VLPSO\ EUHDWKH WKH DLU ZRXOG FDXVH RQH WR GLH KRUULEO\ZLWKLQPLQXWHV
+There are some worlds in the galaxy that are known to harbour life forms so dangerous or vile that the Imperium has imposed a quarantine upon them, that none may set foot upon the surface. Many of these are classified as Death Worlds, planets that teem with life forms so predatory that even the most seasoned and well-equipped explorer is likely to be slain within minutes of disembarking his lander. Other quarantined worlds might harbour the remains of long extinct alien civilisations, and be host to thousands of sealed tombs within which lay relics too dangerous to be allowed to fall into the wrong hands. Some worlds harbour microscopic life so deadly that to simply breathe the air would cause one to die horribly within minutes.
 
-0DQ\RIWKHVHZRUOGVDUHJXDUGHGE\ORQHO\:DWFK6WDWLRQVEXWWKHUH DUH VLPSO\ WRR PDQ\ RI WKHP DFURVV WKH JDOD[\ IRU DOO RI WKHP WR EH ZDWFKHG RYHU LQ WKLV ZD\ $URXQG WKHVH DUH SODFHG EHDFRQV ZDUQLQJ DQ\ DSSURDFKLQJ VSDFHFUDIW WKDW WR WUHVSDVV IXUWKHU LV WR LQYLWH WKH UHWULEXWLRQ RI WKH ,QTXLVLWLRQ 7KRVH IRROLVK HQRXJK WR LJQRUH WKHVH ZDUQLQJVUDUHO\VXUYLYHZKDWHYHULWLVWKHEHDFRQVDUHZDUQLQJDJDLQVW EXWWKHLULGHQWLWLHVDUHORJJHGQRQHWKHOHVVVRWKDWWKH,QTXLVLWLRQPLJKW KXQWGRZQDQ\VXUYLYRUVDQGSXQLVKWKHPIRUWKHLUFULPH0DQ\DUHWKH EDQGVRIRXWFDVWVUHEHOVDQGSLUDWHVWKDWKDYHVRPHKRZVXUYLYHGWKH SHULOVRID'HDWK:RUOGRQO\WREHKXQWHGGRZQDQGVODLQE\D'HDWKZDWFK .LOOWHDP
+Many of these worlds are guarded by lonely Watch Stations, but there are simply too many of them across the galaxy for all of them to be watched over in this way. Around these are placed beacons, warning any approaching spacecraft that to trespass further is to invite the retribution of the Inquisition. Those foolish enough to ignore these warnings rarely survive whatever it is the beacons are warning against, but their identities are logged nonetheless, so that the Inquisition might hunt down any survivors and punish them for their crime. Many are the bands of outcasts, rebels and pirates that have somehow survived the perils of a Death World, only to be hunted down and slain by a Deathwatch Kill-team.
 
 <!-- page 310 -->
 
@@ -9715,11 +9899,19 @@ Those Chapters which undertook the great oath that created the Deathwatch provid
 
 Aside from the obvious skill the warrior has displayed, perhaps more important is his purity of heart and his soundness of mind. To face the xenos is to bear witness to the most vile, depraved horrors that creation can produce, as if the universe had mutated and life itself turned against Mankind. Space Marines, above all others, are created to defend the Imperium from against the most severe of threats, and recognise the dangers aliens pose to Humanity. There are some intelligent races that are so utterly different in form and nature that just to consider them is challenging, and to look upon them is mind shattering. In fact, some are so utterly alien that only an experienced xenos fighter would recognise them at all, for they may appear as pools of slime, a cloud of darting motes or a noxious mist creeping along the ground. Many aliens make war upon Humanity in ways quite unimaginable to the common man. In fact, many are not making war at all, from their own perspective at least, but are instead hunting prey, harvesting sustenance or subjugating recalcitrant slaves. A Space Marine inducted into the Deathwatch must be able to face all of these truths, and stand firm, his sanity intact. Another theatre of war that the Space Marines are uniquely equipped to fight in is that of the microscopic. Every alien race is the product of a unique biological inheritance, having evolved, in most cases, in an eco-system of limitless variety. Even non-violent contact with an alien might result in microbial contamination that would cause a normal man to sicken and die within hours. Space Marines are sealed within nigh-impenetrable armour and blessed with the very toughest of bio-engineered immune systems, and most importantly, well versed in the proper first contact doctrine (point one of which is to shoot first). The process by which a Battle-Brother is selected for service in the Deathwatch varies, but the most common is by recommendation of the Chapter’s Captains, Apothecaries
 
+#### THE PUREST OF THE PURE
+
+It is a rare thing indeed that a Chapter’s genetic inheritance is entirely free of taint. While most impurities are of little or no consequence, others are a matter for great concern amongst a Chapter’s Apothecaries, their effects constantly guarded against. Two of the Imperium’s most celebrated Chapters are afflicted by such an inheritance - the Blood Angels and the Space Wolves. The former suffer from the Red Thirst, which condemns a Battle-Brother to suffer such overpowering visions of the death of his Primarch that he becomes a frothing madman, and must enter the ranks of the Death Company. The latter may suffer from the Curse of the Wulfen, and become a raging beast of muscle and fangs. If there is any possibility that a Battle-Brother susceptible to such a fate may succumb to it, he will not be dispatched to serve in the Deathwatch, for only the Apothecaries of his own Chapter can guard against his curse, and administer to him the final rites should he fall prey to it.
+
 <!-- page 311 -->
 
 and Chaplains. Each of these is uniquely placed in their field to pass judgement on the matter, and it is usual that all three must agree before taking the matter to their Chapter Master. The Battle-Brother’s Captain has witnessed him in battle, and knows well his capabilities. The Apothecary is able to account for his bodily health and fitness, crucial to the warrior’s ability to fight the alien on every possible level. It is the Chaplain’s task to monitor and foster his charge’s spiritual well being, which again is crucial to his ability to serve. Only after these three, and possibly others, have debated and considered the matter deeply will they approach the Chapter Master and recommend the Brother for service in the Deathwatch. The decision as to whether to advance the Brother further falls entirely to the Master of the Chapter, and he may call the warrior before him to speak for himself so that the Master might reach a proper opinion. The Chapter Master’s responsibility in this matter is grave indeed, for the oath of service to the Deathwatch is solemn and terrible, and in it is vested the last, best hope for Mankind against the dire prophesies of alien apocalypse. To present a Battle-Brother not equal to the task would do great dishonour to the Chapter in question, and could have ramifications for entire worlds. Should a battle be lost because the warrior faltered at a crucial point, should a Watch Fortress be breached because a Battle-Brother was lax in his duties, or should a planet be abandoned because a Space Marine doubted that it could be held, then the fate of Mankind itself might be compromised. If and when a Battle-Brother is judged worthy to serve in the Deathwatch, his name and his deeds are forwarded to the nearest Watch Fortress, to be considered by the Watch Commander. In many cases, this is the last the Chapter will hear of the matter, for the call to service may never come. It may be, however, that the Deathwatch has need of reinforcements due to recent battle losses, or
 
 perhaps is planning a mission that requires additional warriors, or indeed intends to establish a new Watch Fortress. In such cases, the Battle-Brother may be sent for straight away, and called upon to serve in a Kill-team. Another method by which a warrior might come to serve is for the Deathwatch to make a general request of other Chapters in the region. The Watch Commander might visit each of these Chapters and make his plea to the Chapter Masters in question, or if circumstances do not permit such a nicety, he may transmit astropathic communiqués encrypted with the very highest of cipher-seals, or dispatch trusted Brothers of the same Chapter if at all possible, to make the request on his behalf. In some cases, the request for service might come not from the Deathwatch, but from the Inquisition. Such would be the case when an Inquisitor of the Ordo Xenos had cause to take to the field of battle alongside Battle-Brothers of a Space Marine Chapter, and was especially impressed with the fighting abilities of one or more individuals. Although the agents of the Inquisition have the authority to order almost any of the Imperium’s fighting forces to serve in their cause, they do not have such overt power over the Adeptus Astartes. Instead, an Inquisitor may request of a Chapter that its warriors serve his cadre, and he may, if suitably impressed, recommend to a Watch Commander that the Battle- Brother serve in one of his Kill-teams. Service in the Deathwatch is understood by ancient convention to be limited to a single mission. In practice, however, a mission could be defined as a campaign or a vigil spanning an indefinite period of time. When chosen to serve in the Deathwatch, the warrior often bids his Brothers farewell as if he will never see them or fight by their sides again. Given the foes that he is likely to face, this may well be the truth. Some Chapters have developed highly formal rituals to mark a Battle-Brother’s departure for service in the Deathwatch. Some Chapters, such as the Storm Wardens, assemble the Brother’s entire company, or even the whole Chapter, to salute him as he leaves upon one of the Deathwatch’s blackpainted Thunderhawk gunships. Other Chapters convene a solemn service led by the most senior Chaplain, the massed ranks bowing their heads in prayer for their departing Brother. The Space Wolves engage in a raucous, nightlong celebration in which the Great Company’s cellar is drained, while in the Black Templars, the entire fighting company kneels in allnight, silent vigil before a chapel dedicated to Rogal Dorn. However the Battle-Brother’s departure is marked, he sets aside his service to his Chapter, if only for a short period, and turns his back upon his former comrades as he boards the waiting transport. Upon entering service with the Deathwatch, the Space Marine must undertake the most solemn of vows. The Oath of Binding holds the warrior to secrecy, forbidding him from disclosing anything of what he sees or experiences whilst serving with the Chapter. He is foresworn even from confiding in the Brothers of his own parent Chapter, unless they too have served in the Deathwatch. By ancient convention, those who wear the silver shoulder plate of the Deathwatch are never questioned as to what they have seen and done, and even the most inexperienced Scout knows what grave insult would be offered by doing so.
+
+#### Kill-ships: The Doom of Worlds
+
+Deathwatch Kill-ships are automated drone-vessels, guided by the most advanced of war-spirits, which are used in the most extreme of circumstances to enact Exterminatus upon a world that has been lost to the Imperium. They are equipped with the most valuable of cloaking devices, often unique examples of long lost knowledge dating back to the Dark Age of Technology. The mission of a Kill-ship is to enter a system entirely undetected, to slip silently past whatever sentinels the invaders may have put in place at its edges, and to approach the target world unseen. Travelling on silent running, the Kill-ship enters orbit, delivers its lethal payload, and then slingshots itself away using the planet’s own gravity. Even as the Kill-ship departs, the apocalypse is descending upon the doomed world, the final act of vengeance and denial enacted in its wake.
 
 <!-- page 312 -->
 
@@ -9749,15 +9941,15 @@ Some of the equipment used by the Deathwatch is so highly prized that it cannot 
 
 The threat posed by the many alien species of the galaxy manifests itself in many different forms. Some species are overtly hostile, while others are more pernicious. Some regard Mankind as nothing more than a food source, while others seek to twist and manipulate it to their own advantage. There are those alien empires that would dominate Humanity, and others that would simply eradicate every last trace of it. Aside from the obvious threat of outright war and invasion, and the loss of worlds, lives and resources that accompanies it, the dangers posed by the xenos can be far more insidious and subtle. Some races seek to infiltrate individual societies and corrupt them from within, weakening them against the eventual invasion, or precipitating outright revolution in which the aliens themselves are installed as masters. There are those foolish or dispossessed of some communities that willingly turn to the xenos for salvation when their own lot appears so desperate that even faith in the Emperor is insufficient. Alien emissaries and demagogues move amongst the outcasts and the desperate, establishing themselves as saviours or visionaries, and slowly replacing the God- Emperor of Mankind as the object of the peoples’ veneration. Sometimes this is accompanied by simple guile, but all too often domination is achieved by way of psychic or genetic manipulation, enslaving entire planetary populations to the will of the xenos.
 
-7+('($7+:$7&+$1'7+(&2'(;$67$57(6
+#### The Deathwatch and the Codex Astartes
 
-$OWKRXJKFRXQWHGDVD&KDSWHUWKH'HDWKZDWFKKDVDKLJKO\XQXVXDORUJDQLVDWLRQZKLFKEHDUVOLWWOH UHVHPEODQFHWRWKDWODLGGRZQLQWKH&RGH[$VWDUWHV:KLOHDUHJXODU¶&RGH[·&KDSWHULVRUJDQLVHGVRDV WREHKLJKO\PRELOHDQGÁH[LEOHDQGWREHGHSOR\HGDOPRVWDQ\ZKHUHLQWKHJDOD[\RQVKRUWQRWLFHWKH 'HDWKZDWFKRIWHQIRFXVHVRQRQHWKUHDWLQRQHUHJLRQ7KLVPHDQVWKDWD:DWFK&RPPDQGHULVDEOHWR WDLORUKLVIRUFHVWRWKHWDVNDWKDQG6RPH:DWFK)RUWUHVVHVVWDQGJXDUGRYHUYDVW2UNHPSLUHVHYHUUHDG\ WRRSSRVHWKHQLJKXQVWRSSDEOHLQYDVLRQVWKH\SHULRGLFDOO\XQOHDVK2WKHUVJXDUGDJDLQVWPRUHVKDGRZ\ WKUHDWVIDUKDUGHUWRGHWHFW\HWHYHU\ELWDVGDQJHURXV6WLOOPRUHIDFHDP\ULDGRIIRHVDQGPXVWFRQVWDQWO\ DGDSWWRDQHYHUFKDQJLQJVWUDWHJLFVLWXDWLRQ
+Although counted as a Chapter, the Deathwatch has a highly unusual organisation, which bears little resemblance to that laid down in the Codex Astartes. While a regular, ‘Codex’ Chapter is organised so as to be highly mobile and flexible, and to be deployed almost anywhere in the galaxy on short notice, the Deathwatch often focuses on one threat, in one region. This means that a Watch Commander is able to tailor his forces to the task at hand. Some Watch Fortresses stand guard over vast Ork empires, ever ready to oppose the nigh-unstoppable invasions they periodically unleash. Others guard against more shadowy threats, far harder to detect yet every bit as dangerous. Still more face a myriad of foes and must constantly adapt to an ever-changing strategic situation.
 
-7KH'HDWKZDWFKKDVDFFHVVWRDOORIWKHVSHFLDOLVHGZDUPDFKLQHVXVHGE\RWKHU&KDSWHUVDQGPRUH(YHQ LID:DWFK)RUWUHVVPDNHVQRUHJXODUXVHRIVXFKHTXLSPHQWLWNHHSVPRWKEDOOHGVWRFNVRIHYHU\WKLQJIURP DWWDFNELNHVWRVWULNHFUXLVHUVIRUXVHDVDQGZKHQUHTXLUHG
+The Deathwatch has access to all of the specialised war machines used by other Chapters, and more. Even if a Watch Fortress makes no regular use of such equipment, it keeps mothballed stocks of everything from attack bikes to strike cruisers, for use as and when required.
 
-,QVWUXFWXUHWKH'HDWKZDWFKGRHVQRWDGKHUHWRWKHVWULFWRUJDQLVDWLRQRIVTXDGVDQGFRPSDQLHVWKDWWKH&RGH[ $VWDUWHVGLFWDWHV7KHRQO\UHOHYDQWWDFWLFDOXQLWLVWKH.LOOWHDPZKLFKPD\EHRUJDQLVHGDQGHTXLSSHGLQDQ\ ZD\WKH:DWFK&DSWDLQVGHHPDSSURSULDWH,QRQHPLVVLRQWKHWHDPPD\JRWRZDURQ6SDFH0DULQHELNHVDQGLQ WKHQH[WPRXQWHGRQDPLJKW\/DQG5DLGHU7KRVH%DWWOH%URWKHUVZLWKWKHUHTXLVLWHNQRZOHGJHPLJKWJRWRZDU FODGLQKXONLQJ7HUPLQDWRUDUPRXURULQOLJKWZHLJKW6FRXWDUPRXUZLWKFKDPHOHRQLFFORDNV2FFDVLRQDOO\VHYHUDO .LOOWHDPVDUHFRPELQHGLQWRDODUJHUIRUFHDVXUHVLJQWKDWDKLJKO\GDQJHURXVIRHLVWREHIDFHG
+In structure, the Deathwatch does not adhere to the strict organisation of squads and companies that the Codex Astartes dictates. The only relevant tactical unit is the Kill-team, which may be organised and equipped in any way the Watch Captains deem appropriate. In one mission the team may go to war on Space Marine bikes, and in the next mounted on a mighty Land Raider. Those Battle-Brothers with the requisite knowledge might go to war clad in hulking Terminator armour, or in lightweight Scout armour with chameleonic cloaks. Occasionally, several Kill-teams are combined into a larger force, a sure sign that a highly dangerous foe is to be faced.
 
-,WLVSHUKDSVLQHYLWDEOHWKDW6SDFH0DULQHVQHZWRDWHUPRIVHUYLFHLQWKH'HDWKZDWFKPLJKWH[SHULHQFH DSHULRGLQZKLFKWKH\PXVWDGMXVWWRWKLVIRUHLJQPRGHRIRUJDQLVDWLRQ7KLVLVHVSHFLDOO\WKHFDVHZKHQLW FRPHVWR&KDSWHUVWKDWDGKHUHULJLGO\WRWKH&RGH[$VWDUWHVVXFKDVWKH8OWUDPDULQHVDQGWKHLU6XFFHVVRUV ,QSUDFWLFHD%DWWOH%URWKHUZKRFRXOGQRWDGMXVWZRXOGQRWEHVHQWWRWKH'HDWKZDWFKDQGWKRVHWKDW GRDUHRIWHQWKHPRVWKLJKO\HIIHFWLYHRIZDUULRUV
+It is perhaps inevitable that Space Marines new to a term of service in the Deathwatch might experience a period in which they must adjust to this foreign mode of organisation. This is especially the case when it comes to Chapters that adhere rigidly to the Codex Astartes, such as the Ultramarines and their Successors. In practice, a Battle-Brother who could not adjust would not be sent to the Deathwatch, and those that do are often the most highly effective of warriors.
 
 <!-- page 314 -->
 
@@ -9833,13 +10025,13 @@ The galaxy is truly ancient, and evidence of extinct stellar empires abounds. Co
 
 The ancient oaths under which the Deathwatch was formed bind it to the combating of the xenos menace, wherever it may be found and whatever form it might take. The missions undertaken by the Deathwatch are many and varied, and range from standing sentinel against a general threat to accompanying an alienhunting Inquisitor in a desperate mission beyond the fringes of known space. Despite the variety of mission profiles in which the Deathwatch excels, there are a number that form the basis of most operations. One of the simplest, yet arguably the most taxing, duties of the Deathwatch is to stand eternal vigil against the actions of the xenos. This is the basis of the system of Watch Fortresses and Watch Stations. Each is located in an area where there exists a known threat, or in a strategically significant region through which such a threat might approach Imperial worlds. An example of the former would be a Watch Station placed on the outer reaches of a system known to harbour the remains of an ancient xenos race, with its mission being to guard against the enemy’s return. An example of the latter would be a Watch Fortress positioned at the confluence of known warp routes, along which alien invasions are known or are likely to travel. Investigation of potential threats is a vital task of the Deathwatch. Individual Kill-teams are often called upon to perform sweeps of areas in which dangerous aliens are suspected of operating. Newly discovered worlds, visited by Explorators or Rogue Traders may be judged as dangerous, and require a Deathwatch investigation, sometimes accompanied by an Inquisitor or other specialists. Such missions can be perilous and the Kill-teams must be well prepared to face any threat. They are frequently undertaken far from any possibility of reinforcement or rescue should things go awry, so the Battle-Brothers must look to each other for support, and
 
-$16 85,7 $1'3 &$/6 5$',
-
 carry with them as much ammunition as possible. Investigation missions can take the Kill-team to a staggering variety of worlds and environments, all of which its members must be prepared for. The Battle-Brothers might be expected to cross a burning desert of jagged sulphur crystals, or acid swamps infested with alien predators. In all likelihood, intelligence as to the nature of any
 
-\WKH SRZHUHGE KRPLVHP HDFKRIZ GLYLGXDOV XQWOHVVLQ HXSRIFR XWLRQPDG VDQLQVWLW PDQ\ TXLVLWLRQL LDDJUHDW 7KH,Q 2YHUWKHPLOOHQQ KHVHHVÀW VGXW\DV WRHQDFWKL PSHULXP LHVLQWKH, KH WDXWKRULW DSSOLHG7 YHU\KLJKHV VSRZHUVKRXOGEH WKL DVWRKRZ WV·EHOLHIV LWVDGKHUHQ FRUGLQJWR HGHDFKDF DYHHPHUJ V GRFWULQHVK DQGWKH5DGLFDO DQV WKH3XULW HFDPSV³ RRSSRVLW HGLQWRWZ RDGO\GLYLG RI RQVDUHEU UHJDUGOHVV PDQ\IDFWL GZLWKRXWPHUF\ R\H VWEHGHVWU HULXPPX WRWKH,PS DOOWKUHDWV DQ\DQG DWH HOLHYHWKDW OH[WHUPLQ 3XULWDQVE RNDQGWKH\ZLO \OR ZKHUHWKH UHDWVHYHU\ HHVXFKWK 3XULWDQVV HH[WUHPH WKH H7KHPRU GLFDOVRQ WKHLUVRXUF EHFRQWDLQHG5D D\ IKHUHWLFVP QXPEHUR RIDVPDOO DWWKHVLQV ODWLRQVWK WKH HWDU\SRSX QHPLHVLQ HQWLUHSODQ HDSRQVRIWKHLUH Z XVLQJWKH LQFOXGLQJ LUGLVSRVDO KRGDWWKH HDQ\PHW DV RIWHQXV RUOGWKDWK RWKHUKDQG DWXVDJDLQVWDZ PLQ DFW([WHU WRUPD\HQ DQ,QTXLVL VD3XULW SODQV7KX WV HRIWKHLU VDPHFXOWLV IXUWKHUDQF \VHHNRXWWKRVH PD ,QTXLVLWRU D5DGLFDO XOWZKLOH VKLSSLQJF [HQRVZRU UDWHGE\D EHHQLQÀOW VHUYLFH ZQ HPWRKLVR WXUQLQJWK WVRUHYHQ WKHLUVHFUH IOHDUQLQJ QWHQWLRQR ZLWKWKHL
+#### RADICALS AND PURITANS
 
-DQRWKHU ZLWKRQH YLROHQWO\ ODVKRIWHQ LVLWRUVWRF RVHG,QTX ULFDOO\RSS IRUGLDPHW KDW QFRPPRQ HEDWWOHVW ,WLVQRWX HLQYROYHGLQWK FRP GQHYHUEH DFWLRQVDQ YHWKHVHI FKDUHDER 'HDWKZDW DV RUVRIWKH HUHJDUGHG 7KHZDUUL OWKRXJKLWFDQE GD VLPSOHDQ LVVLRQLV UV7KHLUP ,QTXLVLWR HHQULYDO WKH UDJHEHWZ WLQYROYH VRPHWLPHV ,QTXLVLWRUVGRQR QW HUYLHZSRL GWRQHLWK PLVDOOLH WKHVSHFWUX DQHQGRI LWK WKH3XULW RUNLQJZ RFFXS\LQJ LUSRVLWLRQZKHQZ WKH PRGHUDWH VWVWHQGWR KHH[WUHPL LFWVDQGW RZQFRQÁ VH WFKLQWKHLU UHYHQUHIX 'HDWKZD GHUWRDFFHGHWRR DQ DWFK&RPP NRIWKH: WLVWKHWDV WKZDWFK, IWKH'HD UHTXHVWVR RUPDNLQJ V LSOH DQGSULQF MXGJHPHQW RKLVRZQ FFRUGLQJW HGRHVVRD VWVDQGK VXFKUHTXH
+The Inquisition is an institution made up of countless individuals, each of whom is empowered by the very highest authorities in the Imperium to enact his duty as he sees fit. Over the millennia, a great many doctrines have emerged, each according to its adherents’ beliefs as to how this power should be applied. The many factions are broadly divided into two opposite camps—the Puritans and the Radicals. Puritans believe that any and all threats to the Imperium must be destroyed without mercy, regardless of their source. The more extreme Puritans see such treats everywhere they look, and they will exterminate entire planetary populations that the sins of a small number of heretics may be contained. Radicals, on the other hand, often use any method at their disposal, including using the weapons of their enemies in the furtherance of their plans. Thus, a Puritan Inquisitor may enact Exterminatus against a world that has been infiltrated by a xenos-worshipping cult, while a Radical Inquisitor may seek out those same cultists, with the intention of learning their secrets or even turning them to his own service.
+
+It is not uncommon for diametrically opposed Inquisitors to clash, often violently, with one another. The warriors of the Deathwatch are above these factions, and never become involved in the battles that sometimes rage between rival Inquisitors. Their mission is simple, and although it can be regarded as occupying the Puritan end of the spectrum, is allied to neither viewpoint. Inquisitors do not involve the Deathwatch in their own conflicts, and the extremists tend to moderate their position when working with, or making requests of, the Deathwatch. It is the task of the Watch Commander to accede to, or even refuse, such requests, and he does so according to his own judgement and principles.
 
 <!-- page 319 -->
 
@@ -9855,39 +10047,53 @@ While the vast majority of the missions the Deathwatch performs are undertaken a
 
 is truly awe inspiring for the common soldier, serving as an example and often bolstering a faltering assault. It is regarded as preferable that conventional forces such as planetary defence forces and the Imperial Guard learn as little as possible of the Deathwatch and its methods. The Deathwatch never seeks selfaggrandisement, and victory is routinely ascribed to the deeds of other units. It is only at the highest echelons of the Imperium’s military machine that there exists any awareness of the existence and mission of the Deathwatch, and even then, there is much hearsay and speculation. It is almost, though not entirely, impossible for a common general, even a Lord
 
-%/$ &. 6+, (/' 6
-
 Militant to simply ‘request’ the aid of the Deathwatch. Rather, the Deathwatch intervenes where it sees the need to do so, sometimes not even announcing its presence to theatre commanders, other times working closely with them. Due to its close connections to the Inquisition, an Inquisitor himself may request the deployment of the Deathwatch, and occasionally a general might petition him to do so on his own behalf. Regardless of the manner in which it came about, the involvement of even a single Deathwatch Kill-team can turn the tide in a centuries-long war of attrition, and spell victory for the forces of the God-Emperor of Mankind.
 
-(YHU\VR RIWHQSH UKDSVRQ O\RQFHL QWKHVHUY LFHRID: DWFK&R PPDQGH UDZDUU EHD LRU ULQJQR& KDSWHULF RQRJUDSK \KLVDU PRXUSDL QWHGHQWL UHO\EODFN SUHVHQW VKLPVHOI DWWKH :DWFK) RUWUHVV% \DQFLHQ WWUDGLWL RQWKHVH ZDUULRU VDUHQRW TXHVWLRQ S HGRU UHVVHGWR H[SODLQW KHLURULJ LQV7KH: DWFK&R PPDQGH UKDVWKH ULJKWWR WXUQWKHP DZD\ EXWLQ SUDFWLFHW KLVUDUHO \RFFXUV
+#### BLACK SHIELDS
 
-:KRDUH WKHVHP\ VWHULRXV ZDUULRUV ZKRVKU RXGWKHLU &KDSWHU V\PEROV DQGRIW EHQH HQKLGHW DWKGDU KHLUIDFH NKRRGV" V 6RPHVD \WKDWW KH\DUH WKHODVW RIWKHLU &KDSWHUV WKHLU% KDYLQJ DWWOH%U EHHQORVW RWKHUV WRZDUG LVDVWHURU WKHLUUHY HUVLEOHGH VWDELOLVD WLRQRIWK HLUJHQH WK VHHG2WK DWWKHVHO HUVZKLVS RQHVWUDQ HU JHUVPLJ KWKDYH UHPDLQHG WUXHWR WKHLURDW KVZKLOH DOORIWKH DJDLQ LUIHOORZV VWWKHP WXUQHG 6RPHPD \HYHQEH WUDLWRUV WXUQHGE DFNWRWK HOLJKWE XWKDXQW E HGE\DO ODVSKHP LIHRIVLQ \WKH\FD DQG QQHYHU FRQIHVV
+Every so often, perhaps only once in the service of a Watch Commander, a warrior bearing no Chapter iconography, his armour painted entirely black, presents himself at the Watch Fortress. By ancient tradition, these warriors are not questioned or pressed to explain their origins. The Watch Commander has the right to turn them away, but in practice this rarely occurs.
 
-:KDWP DQ\RIWK HVHZDUU LRUVKDYH LQFRPP RQLVWKD WZKHQWK H\HQWHU VHUYLFHZ LW LWKWKH' LVLQYDULD HDWKZDWF EO\IRUO K LIH7KH\ KDYHQR &KDSWHU WRUHWXUQ WRDQGQ R%DWWOH %URWKHU DUHSR VWRUHMRLQ VVHVVHGRI 6RPH DGRXUI DWDOLVP DVLIWKH\ VHHNGHD WKLQVHU YLFH2WK HUVVHUYH I DVLIZLWK RHWKH\V HYHU\[H OD\DQXQ QRV QDPHGV LQRIWKH LURZQLV DEVROYHG
+Who are these mysterious warriors, who shroud their Chapter symbols and often hide their faces beneath dark hoods? Some say that they are the last of their Chapters, their Battle-Brothers having been lost to war, disaster or the irreversible destabilisation of their gene-seed. Others whisper that these lone strangers might have remained true to their oaths while all of their fellows turned against them. Some may even be traitors turned back to the light, but haunted by a life of sin and blasphemy they can never confess.
 
-0RVWUD UHRIDOOLV ZKHQRQH RIWKHVHV RFDOOHG¶ %ODFN6K LHOGV·ULVHV WKURXJK WKHUDQN 7K VRIWKH' LVKDVKD HDWKZDWF SSHQHGR K QO\RQFHL QWKHUHF RUGHGKLV WRU\RIWK H-HULFKR 5HDFK: DWFK)RU RID: WUHVVLQW DWFK&RP KHFDVH PDQGHU E\WKHQD PHRI,VU DÀO7KL VGRXUZD UULRUOHG KLVIRUFH I VDJDLQVW RHVIRURYH DP\ULD UWKUHHG GRI HFDGHVEH IRUHKHZD VORVWRQ DPLVVLRQ KHDWWHQ GHGLQSHU VRQDJDL 0LUH QVWWKHS 'HVSLWH HUQLFLRXV WKHUDSL GLQWHUYH QWLRQRI DVXEVWDQ WLDOEDWW OHJURXS IURPWKH 'DUN$ ,VUDÀO·V QJHOV&KD ERG\ZDV SWHU QHYHUUHF RYHUHG\ HWKLVQD PHLVKRQ RXUHGLQ WKH:DWF K)RUWUH VVWRWKLV GD\
+What many of these warriors have in common is that when they enter service with the Deathwatch, it is invariably for life. They have no Chapter to return to, and no Battle-Brothers to rejoin. Some are possessed of a dour fatalism, as if they seek death in service. Others serve as if with every xenos foe they slay an unnamed sin of their own is absolved.
 
-3UHVHU YDWLRQRI OLIHIRU LWVRZQ VDNHLVQ RWWREH FRPPHQ GHGZKHQ VDFULÀF FK HRŊHUVD DQFHRIJ UHDVRQD DLQ1RQ EOH HWKHOHVV WKHSXUS RVHOHVVZD VWHRIOLI HLVHTXDO O\WREHD YRLGHG7 SHUVR KHORVVRI QQHOLPS WUDLQHG OLHVWKHO RVVRIUHV RXUFHVHT XLSPHQW DQGNQR ZOHGJH$ WUXHZ DUULRUGR KLVYDOXH HVQRWEH DVDUHV OLWWOH RXUFH7K HGXW\R IWKHFRP PDQGHU LVWRMXGJ HZKDWP HDQVVKR WR XOGEHX DFKLHYHH QGHUWDNH DFKREMHF Q WLYH+H PXVWEH DZDUHR IZKDWL VWREHJ DLQHGDQ GZKDW FRPPD PD\EH QGHUZK ORVW$ RSODFHVK LVWURRSV LQDSRV LWLRQZK HUHKHPD \OLNHO\ ORVHPRUH JD WKDQKH LQULVNV PD\OLN PRUHWKD HO\ QWKHOLY HVRIKLV PHQ+ HULVNVID UPRUHK HULVNVI DLOXUH/ IDLOXU RVVLVDFF HLVQRW HSWDEOH
+Most rare of all is when one of these so-called ‘Black Shields’ rises through the ranks of the Deathwatch. This has happened only once in the recorded history of the Jericho Reach Watch Fortress, in the case of a Watch Commander by the name of Israfil. This dour warrior led his forces against a myriad of foes for over three decades, before he was lost on a mission he attended in person, against the pernicious Mire. Despite the rapid intervention of a substantial battle group from the Dark Angels Chapter, Israfil’s body was never recovered, yet his name is honoured in the Watch Fortress to this day.
+
+Preservation of life for its own sake is not to be commended when sacrifice offers a reasonable chance of gain. Nonetheless, the purposeless waste of life is equally to be avoided. The loss of trained personnel implies the loss of resources, equipment and knowledge. A true warrior does not belittle his value as a resource. The duty of the commander is to judge what means should be undertaken to achieve each objective. He must be aware of what is to be gained and what may be lost. A commander who places his troops in a position where he may likely lose more than he may likely gain risks more than the lives of his men. He risks far more; he risks failure. Loss is acceptable, failure is not.
 
 <!-- page 321 -->
 
-## ħ([WUDFWIURPWKH7KLUG%RRNRI,QGRFWULQDWLRQ
+#### CATECHISM OF THE XENOS
 
-&$7(&+,602)7+(;(126
+To be Unclean
 
-## 7REH8QFOHDQ 7KDWLVWKH0DUNRIWKH;HQRV
+That is the Mark of the Xenos
 
-## 7REH,PSXUH 7KDWLVWKH0DUNRIWKH;HQRV
+To be Impure
 
-## 7REH$EKRUUHG 7KDWLVWKH0DUNRIWKH;HQRV
+That is the Mark of the Xenos
 
-## 7REH5HYLOHG 7KDWLVWKH0DUNRIWKH;HQRV
+To be Abhorred
 
-## 7REH+XQWHG 7KDWLVWKH0DUNRIWKH;HQRV
+That is the Mark of the Xenos
 
-## 7REH3XUJHG 7KDWLVWKHIDWHRIWKH;HQRV
+To be Reviled
 
-## 7REH&OHDQVHG )RUWKDWLVWKHIDWHRIDOO;HQRV
+That is the Mark of the Xenos
+
+To be Hunted
+
+That is the Mark of the Xenos
+
+To be Purged
+
+That is the fate of the Xenos
+
+To be Cleansed
+
+For that is the fate of all Xenos
+
+–Extract from the Third Book of Indoctrination
 
 <!-- page 322 -->
 
@@ -10187,17 +10393,13 @@ Watch Fortress Erioch is a vast space bastion that lies in the outer reaches of 
 
 in 756.M41, no more than two hundred Battle-Brothers were gathered within the Fortress. As a matter of course, most of the Deathwatch Space Marines within the Jericho Reach only spend brief periods in the Watch Fortress before leaving again to fulfil their missions or to garrison other Watch Stations within the Reach. Indeed, some never see the Fortress during their service in the region. Instead, they spend their time on one bloody battlefield after another, or as the lone warden in Watch Stations far from their Battle-Brothers. The only exception are the guardians of the Chamber of Vigilance; a ten-strong squad of Deathwatch Space Marines. Joining them is a position of great honour, and only Battle-Brothers who have performed a feat of exemplary courage and dedication during their time of service are considered for service among these guardians. Aside from the Deathwatch and their servants—including cloisters of Navigators and Astropaths permanently sworn to their service—Watch Fortress Erioch occasionally hosts members of the Inquisition and their attendant cadre of throne agents, acolytes, and other minions. Most of these Inquisitors come to consult with the Chamber of Vigilance, to examine some article recovered by the Deathwatch, or to make a request for aide in person. In the long millennia, many Inquisitors have passed through the Watch Fortress. Some stay for extended periods, others barely a few hours. Some leave artefacts within one of the Fortress’s vaults, sealed to all but them, or those to which they entrust the cipher, key or secret of its opening. Some vaults have remained sealed in this way for millennia; the horrors or secrets within shut away even from the Deathwatch itself. Despite the power of the Inquisition and the ancient and honoured role of the Inquisitor of the Chamber, the sole and final authority of the Watch Fortress, and thereby all the Deathwatch Marines in the Jericho Reach is the Master of Vigilance, a position held by the most senior Deathwatch Captain in the Jericho Reach. Others that have thought to act otherwise, including certain members of the Inquisition, have paid for this mistake with their lives.
 
-## VWHP FK6\ (ULR 7KH
-
 #### PLACES OF TRAINING AND DEVOTION
 
 Within Watch Fortress Erioch are many places in which the Battle-Brothers of the Deathwatch may hone their skills and temper their spirits. There are huge ranges housed in vast chambers where live-fire exercises and marksmanship drills can be performed in environments ranging from tangled ruins to liquid-filled tunnels or the chill of hard vacuum. Alongside these are hundreds of smaller melee and exercise chambers where new skills with blade, fist, and body can be passed from Battle-Brother to Battle-Brother. Numerous clusters of armoured fighting cages (said to have been introduced by a Watch Captain originating from the Imperial Fists) exist where Battle-Brothers can test their skill of arms against each other. There are also libraries filled with tactical treatises, past mission logs and spiritual texts for the edification of a Battle- Brother’s mental faculties. For those Space Marines who are psychically-gifted Librarians, there are specialised warded and shielded chantries for a Psyker to sharpen his own unique gifts in the Emperor’s service. In addition to these places that hone a warrior’s body and mind, there are sanctuaries in which Space Marines can armour their soul. These scattered sanctums are often centred on the tombs of fallen Battle-Brothers and are reached by a long and tangled journey into the Fortresses’ deeps. Amid the silent waft of incense, the Deathwatch meditate on their duty and do observance to the traditions of their home Chapter. Many of these small devotional shrines hold banners and relics given as a mark of honour by Chapters whose brethren have died as part of the Deathwatch. It is said that the marks of over a hundred Chapters can be found in the sanctuaries of Watch Fortress Erioch, including the liveries and icons of Chapters forgotten in the long millennia. Each shrine is venerated by any member of that Chapter that comes to the Fortress.
 
-PSOHG WDULVDFUX H(ULRFKV GUHDG7K \VWHU\DQG SODFHRIP DVEHHQD DOZD\VK WHPLVDQG ODQHWV FKVWDUV\V DUHVHYHQS 7KH(ULR WKLVDQFLHQWVWDU QG RQV$URX LQVORZH JPHDVXUHG WKLVEHLQ ZKRVHGHD GUDZQ LWHGZDUI H[DFWDVLI DQJU\ZK PDWKHPDWLFDOO\ KHP EHWZHHQW JGLVWDQFH WKHVSDFLQ XODUDQG UIHFWO\FLUF I+RO\ RIHDFKSH WKHVL]HR WKHRUELW OLWWOHODUJHUWKDQ D OGLDPHWHU ILGHQWLFD DUHURFNR DQHWLVDE (DFKSO HZLWK LFDUWLVDQ KHLUVXUIDF E\DFRVP HYHUH[LVWHGRQW LQJ IOLIHKDY DQ\VLJQR IOLIHDQG O\GHYRLGR FRPSOHWH WUDQJHU HOI$OODUH VXUIDFHV6 7HUUDLWV WKDWFRYHUWKHLU XVW VRIJUH\G WKHSODLQ WRGLVWXUE QRZLQGV ZDWHUDQG WKHIHZ SKHUHQR WSULQWVRI QRDWPRV QHWVDQGWKHIRR SOD DUNWKHVH UGHEULVP WKHUVWHOOD HRULWHVRUR HUVRIPHW QVWKDW PSDFWFUDW KHRQO\VLJ \HWQRL LQWKHGXVWDVW VVHG DLQLPSUH XUIDFHUHP WRWKHLUV HYHQWXUHG PVWRKDY VXUYH\WHD ,PSHULDO DFHV KHLUJULPI WRXFKHGW DOLYHHYHU DQ\WKLQJ
+#### The Erioch System
 
-:DWFK LQZK\WKH RUGVH[SOD NQRZQUHF DWFK1R KH'HDWKZ RUWUHVVRIW H:DWFK) ODQHWLVWK DVEHHQ WKHVL[WKS DYLJDWRUK &LUFOLQJ ULRFKXQOHVVLWV1 K( LSFDQUHDF GD\QRVK P7RWKLV ULRFKV\VWH GLQWKH( HDOVSDFH ZDVSODFH VWHQWHU5 )RUWUHVV WKHQYLVLWRUVPX YHQ HZDUS( DWHLWLQWK KRZWRORF PDWLRQRI HFUHWLQIRU WKHPRVWV JUDQWHG WDOO HRUQRWD VWHP·VHGJ DWWKHV\
-
-UHPDLQ LVKHVLWWR VQDWXUHZ JDERXWLW LIVRPHWKLQ KDQFHDV RXQGE\F VLVWEHLQJI HHPVWRUH HPLWVHOIV 7KHV\VW HG XQREVHUY
+The Erioch star system is, and always has been, a place of mystery and dread. The Erioch star is a crumpled, angry white dwarf whose death is being measured in slow eons. Around this ancient star are seven planets, the orbit of each perfectly circular, and the spacing distance between them mathematically exact as if drawn by a cosmic artisan. Each planet is a bare rock of identical diameter, a little larger than the size of Holy Terra itself. All are completely devoid of life and any sign of life having ever existed on their surface, with no atmosphere, no water, and no winds to disturb the plains of grey dust that cover their surfaces. Stranger yet, no impact craters of meteorites or other stellar debris mark these planets, and the footprints of the few Imperial survey teams to have ventured to their surface remain impressed in the dust as the only signs that anything alive ever touched their grim faces. Circling the sixth planet is the Watch Fortress of the Deathwatch. No known records explain why the Watch Fortress was placed in the Erioch system. To this day, no ship can reach Erioch unless its Navigator has been granted the most secret information of how to locate it in the warp. Even then, visitors must enter Realspace at the system’s edge, or not at all. The system itself seems to resist being found by chance, as if something about its nature wishes it to remain unobserved.
 
 <!-- page 331 -->
 
@@ -10217,21 +10419,21 @@ The exterior of Watch Fortress Erioch bristles with weaponry. Its sides are stud
 
 <!-- page 332 -->
 
-## 5HODWLRQVEHWZHHQWKH'HDWKZDWFKDQGWKH&UXVDGH
+#### Relations between the Deathwatch and the Crusade
 
-7KH$FKLOXV&UXVDGHDQGWKH'HDWKZDWFKKDYHGLIIHUHQWFRQFHUQVLQWKH-HULFKR5HDFKFRQFHUQVZKLFKRIWHQ DUHLQFORVHFRQFRUGEXWQRWDOZD\VVR
+The Achilus Crusade and the Deathwatch have different concerns in the Jericho Reach, concerns which often are in close concord, but not always so.
 
-7KH$FKLOXV&UXVDGHLVFRPPDQGHGE\WKHVWDQGLQJGHFUHHRIWKH+LJK/RUGVRI7HUUDWRUHFRQTXHUWKH -HULFKR5HDFKWREULQJLWVZRUOGVZLWKLQ,PSHULDOUXOHWRGHQ\WKHPWRWKH(QHPLHVRI0DQNLQGDQGWR GHVWUR\WKRVHHQHPLHVZKHUHYHULWHQFRXQWHUVWKHP,WVXQGLVSXWHGPDVWHULVWKH/RUG0LOLWDQW7HWUDUFKXV %HQHDWKKLPDUHKLVIDYRXUHGJHQHUDOVDGPLUDOVDQGDUFKFRQIHVVRUV$OVRLQDOOLDQFHZLWKWKH&UXVDGHDUH WKHFRPPDQGHUVRIWKHYDULRXV6SDFH0DULQHGHWDFKPHQWV7LWDQ/HJLRQVDQG0HFKDQLFXV$UFKPDJRVRYHU ZKLFKWKH/RUG0LOLWDQW·VDXWKRULW\ZKLOHQRWLRQDOO\DEVROXWHLVQHYHUTXLWHDVFHUWDLQ
+The Achilus Crusade is commanded by the standing decree of the High Lords of Terra to re-conquer the Jericho Reach, to bring its worlds within Imperial rule, to deny them to the Enemies of Mankind, and to destroy those enemies wherever it encounters them. Its undisputed master is the Lord Militant Tetrarchus. Beneath him are his favoured generals, admirals, and arch-confessors. Also in alliance with the Crusade are the commanders of the various Space Marine detachments, Titan Legions, and Mechanicus Archmagos, over which the Lord Militant’s authority, while notionally absolute, is never quite as certain.
 
-7KH'HDWKZDWFKRQWKHRWKHUKDQGKDYHDIDUROGHUDQGVDFURVDQFWGXW\PDQGDWHGE\KLJKDQGDQFLHQW DXWKRULW\WRPDLQWDLQDZDWFKRYHUWKH-HULFKR5HDFKDQGSURWHFWDJDLQVWWKHGDUNQHVVWKDWJDWKHUVZLWKLQ LWDQGWKHGRRPWKDWVKDOORQHGD\FRPHWRSDVV7KH'HDWKZDWFKSHUIRUPWKHLUGXWLHVLQPDQ\ZD\VEXW FKLHÁ\E\ÀJKWLQJWKHHQHPLHVRI0DQNLQGDQGLQFDUU\LQJRXWWKHLUXQUHOHQWLQJYLJLOZLWKRXWFHDVHRU UHVSLWH7KH\DUHQRWLQIDFWSDUWRIWKH&UXVDGHQRUDUHWKH\ERXQGWRREH\LWVPDVWHURUKLVDJHQWVEHIRUH WKHLURZQRDWKVZRUQGXW\
+The Deathwatch, on the other hand, have a far older and sacrosanct duty, mandated by high and ancient authority, to maintain a watch over the Jericho Reach and protect against the darkness that gathers within it and the doom that shall one day come to pass. The Deathwatch perform their duties in many ways, but chiefly by fighting the enemies of Mankind and in carrying out their unrelenting vigil without cease or respite. They are not, in fact, part of the Crusade, nor are they bound to obey its master or his agents before their own oath-sworn duty.
 
-$WSUHVHQWWKH'HDWKZDWFKE\WKHLURZQZLOODQGWRWKHLURZQGHVLJQPRXQWPLVVLRQVWRGHVWUR\7\UDQLG DJJUHVVRUVUHFRYHU[HQRVDUWHIDFWVIURP&KDRVKHOGZRUOGVDQGLQWHUIHUHDQGGHVWUR\7DXDWWHPSWVWRH[SDQG WKHLULQWHUHVWVLQWKHUHJLRQ7KH\FRQGXFWWKHLURZQPLVVLRQVWRJDWKHULQWHOOLJHQFHDQGORRNWRJDXJHDQG VWRSWKHWKUHDWVWKH\HQFRXQWHU7KH'HDWKZDWFKGRHVWKHVHWKLQJVDFFRUGLQJWRWKHLURZQDJHQGDDQG EHFDXVHLWLVWKHLUQDWXUHQRWEHFDXVHWKH\DUHRUGHUHGWRGRVRE\WKH&UXVDGH·VPDVWHUV2QRFFDVLRQWKH 'HDWKZDWFK·VDJHQGDPD\FRLQFLGHZLWKWKDWRIWKH$FKLOXV&UXVDGHRUWKH\PD\UHVSRQGIDYRXUDEO\WRD UHTXHVWIRUDVVLVWDQFHIURPLWVKLJKFRPPDQGRUHYHQWRWKHGLVWUHVVFDOOVRIPHPEHUVRIWKH&UXVDGHIRUFHV ,QWKRVHFDVHVDQGIRUWKDWWLPHWKHWZRPD\ZRUNLQFRQFHUWWRZDUGDFRPPRQJRDO2QFHWKDWJRDOLV DFKLHYHGKRZHYHUWKH'HDWKZDWFKZLOOSXUVXHWKHLURZQSODQVDQGORRNWRWKHLURZQFRXQVHO
+At present, the Deathwatch, by their own will and to their own design, mount missions to destroy Tyranid aggressors, recover xenos artefacts from Chaos-held worlds, and interfere and destroy Tau attempts to expand their interests in the region. They conduct their own missions to gather intelligence and look to gauge and stop the threats they encounter. The Deathwatch does these things according to their own agenda, and because it is their nature, not because they are ordered to do so by the Crusade’s masters. On occasion, the Deathwatch’s agenda may coincide with that of the Achilus Crusade, or they may respond favourably to a request for assistance from its high command, or even to the distress calls of members of the Crusade forces. In those cases and for that time, the two may work in concert toward a common goal. Once that goal is achieved, however, the Deathwatch will pursue their own plans and look to their own counsel.
 
-7KLVDXWRQRP\KDVRQRFFDVLRQOHGWRIULFWLRQEHWZHHQWKH'HDWKZDWFKDQGWKRVHLQYROYHGLQWKH$FKLOXV &UXVDGHSDUWLFXODUO\WKRVHZKRFRPPDQGWKH&UXVDGHDQGWKHUHIRUHNQRZVRPHWKLQJRIWKH'HDWKZDWFK·V SUHVHQFHLQWKH-HULFKR5HDFK
+This autonomy has, on occasion, led to friction between the Deathwatch and those involved in the Achilus Crusade, particularly those who command the Crusade (and therefore know something of the Deathwatch’s presence in the Jericho Reach).
 
-7KHH[LVWHQFHRIWKH'HDWKZDWFKLVQRWDZLGHO\XQGHUVWRRGIDFWDPRQJVWWKHIRUFHVRIWKH$FKLOXV&UXVDGH 0HPEHUVRI&KDSWHUVRIWKH$GHSWXV$VWDUWHV,QTXLVLWRUVDQGRWKHUVHQLRUVHUYDQWVRIWKH*RG(PSHURU NQRZRIWKH'HDWKZDWFKEXWYHU\IHZDSDUWIURPVHQLRUFRPPDQGHUVDQGSRZHUIXOSHHUVRIWKH,PSHULXP DUHDZDUHWKDWWKH'HDWKZDWFKDUHDFWLYHLQWKH-HULFKR5HDFK)HZHUVWLOORIWKRVHZRUWKLHVDUHDZDUHRIWKH H[WHQWRI'HDWKZDWFKRSHUDWLRQVRUKROGLQJVLQWKHDUHDOHWDORQHWKHH[LVWHQFHRI:DWFK)RUWUHVV(ULRFK +RZHYHUWKDQNVWRLWVYLJLOWKH'HDWKZDWFKKDVSUHFLVHDQGLQGHSWKNQRZOHGJHRIERWKWKH&UXVDGHDQG LWVGLVSRVVHVVLRQVDQGSURJUHVV7KLVNQRZOHGJHRXWVWULSVWKDWSRVVHVVHGE\WKHPDVWHUVRIWKH&UXVDGHDQG LWLVLQIRUPDWLRQWKH'HDWKZDWFKLVQRWRIWHQLQFOLQHGWRVKDUH
+The existence of the Deathwatch is not a widely understood fact amongst the forces of the Achilus Crusade. Members of Chapters of the Adeptus Astartes, Inquisitors, and other senior servants of the God-Emperor know of the Deathwatch, but very few apart from senior commanders and powerful peers of the Imperium are aware that the Deathwatch are active in the Jericho Reach. Fewer still of those worthies are aware of the extent of Deathwatch operations or holdings in the area, let alone the existence of Watch Fortress Erioch. However, thanks to its vigil, the Deathwatch has precise and in-depth knowledge of both the Crusade and its dispossessions and progress. This knowledge outstrips that possessed by the masters of the Crusade, and it is information the Deathwatch is not often inclined to share.
 
-7KHGXW\RIWKH'HDWKZDWFKLVDIWHUDOODVHFUHWRQH
+The duty of the Deathwatch is, after all, a secret one.
 
 <!-- page 333 -->
 
@@ -10347,19 +10549,19 @@ Lord Militant Achilus was a war-forged veteran of many campaigns before the Aqui
 
 While travelling to review the progress of the primary forward battlegroups aboard the grand cruiser Proclamation of Wrath in 786.M41, the ship suffered a catastrophic Gellar Field failure and was lost with all hands. The Lord Militant and his command staff were among those drowned in the raw energies of the Warp. Until his death, Achilus had pursued a strategy that focused on securing a stable, fortified base of operations near the Warp Gate; a careful campaign to bring the Reach under his heel, followed by a drive by the Crusade directly against those parts of the Jericho Reach threatened by Tau expansion and perhaps beyond. His hope was to swiftly secure the coreward swathe of the Reach and continue to press mercilessly on, but aside from an initial string of successes, the Crusade forces (often parcelled out piecemeal) met with repeated delays and, in some theatres, outright defeat at the hands of the vile and heretic inhabitants of the Reach’s core worlds. Meanwhile, the Tau appeared to press the matter by their incursions into the region. The Crusade had begun to stall dangerously, its forces slowly declining from hundreds of minor engagements, while Achilus’s intransigence caused discontent with his Space Marine and Mechanicus allies who pressed for more decisive action.
 
-#### ,JQR UDQW $UPL HV
+#### Ignorant Armies
 
-7RSURWHF WWKHVHFUH F\RIWKH: DUS*DWH FRQQHFWLR QEHWZHHQ WKH-HULFK WKH&U R5HDFKD XVDGH·VIR QGWKH&DO UFHVGRQR L[LV6HFWRU WNQRZWKD PRVWRI WWKH\DUH ÀJKWLQJD ZDURQWK HP HRWKHUVL EDUNHGRQ GHRIWKHJ WKHLUYHVV DOD[\IURP HOV6HQLRU ZKHUHWK FRPPDQG H\ HUVQDYDO RIÀFHUVD QGRWKHUY VWDIIDUH LWDOPHPE RIFRXUVH HUVRIWKH DZDUHRI VHQLRU&U WKHWUXWK XVDGH DVDUHWKH PHPEHUVR IWKH$GH DGGLWL SWXV$VWDU RQWKHWUX WHVDQG$ WKLVNQRZ GHSWD6RUR QWRWKRV ULWDV,Q HIURPZK RPLWZRX OGEHLPSR JX VVLEOHWRK LGHWKH&UX LGHVXFKD VDGHÁHHWV VWKH1DY DQGWKH$ LJDWRUVZK VWURSDWKV R WKDWWUDQV PLWLWVPH VVDJHV
+To protect the secrecy of the Warp Gate connection between the Jericho Reach and the Calixis Sector, most of the Crusade’s forces do not know that they are fighting a war on the other side of the galaxy from where they embarked on their vessels. Senior commanders, naval officers and other vital members of the senior Crusade staff are, of course, aware of the truth, as are the members of the Adeptus Astartes and Adepta Sororitas. In addition, the truth is known to those from whom it would be impossible to hide, such as the Navigators who guide the Crusade fleets and the Astropaths that transmit its messages.
 
-7KHRYHUZ KHOPLQJP DMRULW\RI WKRVHZKR ÀJKWDQGG LHLQWKH- HULFKR5HD WKDWWK FKKRZHYH H\DUHXQG UGRVRLQ HUWKHOLJK FRPSOHWHL WRIVXQVV JQRUDQFH RGLVWDQW WKDWWKH\Z RXOGQRW $V EHYLVLEOH IDUDVWKH IURPWKHS \DUHDZDU ODFHVWKH\ HWKH\HP FDOOHGKRP EDUNHGRQ H DVKLSZKL FKPDGHS DVVDJHWKUR WKHZDU]R XJKWKH: QHWKDWWK DUSDQGE H\PXVWÀ URXJKWWK JKWLQ,I HPWR DQ\FRQVLG HUWKHSRV LWLRQRIWK VFKHPH HVRLOIRU RIWKLQJV ZKLFKWKH\ WKH\PRVW ÀJKWLQW OLNHO\WKLQ KHJUHDW NWKDWWKH \DUHÀJKW LQJZLWKLQ RI WKH+DOR WKH&DOL[LV 6WDUVRURQ 6HFWRU+ WKHXQWDP RZHYHUIH HGPDUJLQ ZHYHQZR V QGHUDERX WWKHQDWX UHRIWKHLU DQ,PSHUL SODFHLQWK DOYLUWXH HJDOD[\ IRULJQRUDQ FHLV
+The overwhelming majority of those who fight and die in the Jericho Reach, however, do so in complete ignorance that they are under the light of suns so distant that they would not be visible from the places they called home. As far as they are aware, they embarked on a ship which made passage through the Warp and brought them to the warzone that they must fight in. If any consider the position of the soil for which they fight in the great scheme of things, they most likely think that they are fighting within the Halo Stars or on the untamed margins of the Calixis Sector. However, few even wonder about the nature of their place in the galaxy, for ignorance is an Imperial virtue.
 
-7KHSULPD U\UHDVRQI RUWKLVVHFU HF\LVLQS DUWWRSUR WHFWWKHYL WDOVXSSO\ WKH-HU OLQHHQDEOH LFKR5HDF GE\WKH: KDQG+D DUS*DWH OR0DUJLQ EHWZHHQ V,WLVDV XSSO\OLQH ZLWKRXW SHU ZKLFKWKH KDSVQRP $FKLOXV& RUHWKDQD UXVDGHZ IHZPRQ RXOGGLHLQ WKVXQDEO HWRDUPRU IHHGLWVHO IOHWDORQH WRÀJKW7 VHFXUHIX KH:DUS UWKHUVROGL *DWHLWVHOI HUVZLWKZ LILQHQH KLFK P\KDQGV ZRXOGSR VHDWHUULE ,PSHUL OHWKUHDWW DOLQURDGV RWKH&DOL LQWRWKH. [LV6HFWRU RURQXV([ DQGWKH SDQVH7K XVVHFUHF\ LWVHOILVD VKLHOGDJDL QVWWKLVKD SSHQLQJ
+The primary reason for this secrecy is, in part, to protect the vital supply line enabled by the Warp Gate between the Jericho Reach and Halo Margins. It is a supply line without which the Achilus Crusade would die in, perhaps, no more than a few months, unable to arm or feed itself, let alone secure further soldiers with which to fight. The Warp Gate itself, if in enemy hands, would pose a terrible threat to the Calixis Sector and the Imperial inroads into the Koronus Expanse. Thus, secrecy itself is a shield against this happening.
 
-7KHUHLVDQ RWKHUUHDV RQIRUWKH GHFHSWLRQ RIQROHVV HULPSRUWD QFHLWDOOR WLWKHVW ZVWKH&UX RDQH[WHQ VDGHWRIH WWKDWLWFR HGRQWKH XOGQRWHD PLOLWDU\ VLO\RWKHUZ LVHGR: KLOHWKH&U NHH XVDGH·VPD SRQGHPD VWHUVPLJK QGLQJIRUF WVLPSO\G HVDQGDVV HPDQGDQ HWVDVLVWK G HLUULJKW VHFWRUSROL WLFVZRXOG DWEHVWFRP RWKHUZLVH SDUHGWR PDNHVXF WKUHDWVVR KDLGJUXG PXFKFORV JLQJ HUWRKRP H,WLVEHW WHUWKDWWK LJQRUDQ HZRUOGV WRIWKHID LQYROYHGL FWVRWKHUW QWKHWLWKH KDQWKDW UHPDLQ WKH\VHUYH WKH*RG( PSHURU·VZ VHH LOODQGWK WKHVWDUVR DWWKHVRO IKRPHDJD GLHUVZLOO LQ³DVLWX OLNHO\QHYH DWLRQIDU U IURPXQLT XHLQWKH, PSHULXP·V KLVWRU\
+There is another reason for the deception of no lesser importance: it allows the Crusade to feed on the military tithes to an extent that it could not easily otherwise do. While the Crusade’s masters might simply demand, and keep on demanding, forces and assets as is their right, sector politics would otherwise make such aid grudging at best compared to threats so much closer to home. It is better that the worlds involved in the tithe remain ignorant of the facts other than that they serve the God-Emperor’s will, and that the soldiers will likely never see the stars of home again—a situation far from unique in the Imperium’s history.
 
-$VDUHVXOW PRVWRIWK HUHJLPHQW VUDLVHGIU RPZRUOGV ZLWKLQWKH &DOL[LV6 EHOLHYHG FDUXVDQG, WREHIRU [DQLDG6H RWKHUZDUV FWRUVDUHFX DQGEDWWOH UUHQWO\ IURQWVFORV HUWRKRPH ³PRVWFR &UX PPRQO\WK VDGH³E\ HHQGOHVV DOOEXWDI VORZEXUQ HZYHU\V LQJ0DUJLQ HQLRUPHP EHUVRIWK H$GHSWD & 7KLVLVLQ RUYLQXV·& IDFWDOLH UXVDGHLQ IRUWKH+ WRWKH+DO LJK&RQIH RVWDUVZD VVRU VORVWDQG SUHVXPHG GHVWUR\HG XWWHUO\RYH UWZRGHFD GHVDJR
+As a result, most of the regiments raised from worlds within the Calixis, Scarus and Ixaniad Sectors are currently believed to be for other wars and battlefronts closer to home—most commonly the endless, slow-burning Margin Crusade—by all but a few, very senior members of the Adepta. This is, in fact, a lie, for the High Confessor Corvinus’ Crusade into the Halo stars was lost and presumed destroyed utterly over two decades ago.
 
-$VWKH $FKLOXV& UXVDGHKDV FRQWLQXHG WRFRQVXP HPHQDQ GPDWHULD KDV ODWDUDYH EHHQNHSW QRXVUDWH LQH[LVWHQ WKH0DUJ FHRQSDSH LQ&UXVDGH UDVDPHD QVWRMXVW LI\WKHKHD W Y\WLWKLQJ KDWOHDGV E\WKRVH WRWKH-HUL VHFWRUVFOR FKR5HDFK VHWRWKH 7KLVLVD JDWH IDFWWKDW RIFRXUVH WKHSODQHW HQWLUHO\ DU\DQGVX LJQRUDQWR EVHFWRUJ IOHVWWKH RYHUQRUVD \GLVUXSWW UHNHSW KHÁRZRI ÁHVKDQG LURQLQWRWK 0HD HNLOOLQJP QZKLOHWK DFKLQHRI H0LQLVWR WKH$FKLOX UXPSUHDFK V&UXVDGH HVIRUWKQ HZUHFUXLW VIURPWKH ' SXOSLWDQG HSDUWPHQ WKHVFULEH WR0XQLWR VDQGSURF UXPGLYHU XUDWRUVRI WWKHGLVSR WKH VLWLRQRI WHQVRIWKR XVDQGVRI UHVRXUFH ÀJKWLQJV VZLWKWKH ROGLHUVVX FROGÁLFN SSRUWYHVV RIDTXLOO HOVDQG
+As the Achilus Crusade has continued to consume men and material at a ravenous rate, the Margin Crusade has been kept in existence on paper as a means to justify the heavy tithing by those sectors close to the gate that leads to the Jericho Reach. This is a fact that, of course, the planetary and sub-sector governors are kept entirely ignorant of, lest they disrupt the flow of flesh and iron into the killing machine of the Achilus Crusade. Meanwhile, the Ministorum preaches forth new recruits from the pulpit, and the scribes and procurators of the Departmento Munitorum divert the disposition of tens of thousands of fighting soldiers, support vessels and resources with the cold flick of a quill.
 
 <!-- page 340 -->
 
@@ -10389,8 +10591,6 @@ Adeptus Titanicus—Legio Venator: 3 Battle Maniples, 2 Scout Maniples Centurio 
 
 #### Recorded Contingents of the Imperial Fleet
 
-+Vessels of Note %HOLDO²Emperor Class Battleship ([HFXWLRQ – Eternal Oberon Class Battleship 3URFODPDWLRQRI :UDWK – Vengeance Class Grand Cruiser [lost with all hands 786.M41] (WHUQDO5HTXLHP – Exorcist Class Grand Cruiser &DHOHVWLV'LFWDWLR – Mars Class Battlecruiser
-
 #### Recorded Contingents Departmento Munitorum
 
 Reclamation & Provender Army Inc.: 3 Pioneer Regiments 2 Field Enforcement Regiments 4 Labour Battalions 1 Administratum Assay Corps.
@@ -10398,6 +10598,18 @@ Reclamation & Provender Army Inc.: 3 Pioneer Regiments 2 Field Enforcement Regim
 #### Recorded Contingents Holy Ordos of the Inquisition Classified
 
 Recorded Contingents/Miscellaneous Forces The Vassals of Rogue Trader Kazandus Lan [5 ships of the line, equiv/3 Regiments Militant]
+
++Vessels of Note
+
+Belial—Emperor Class Battleship
+
+Execution – Eternal Oberon Class Battleship
+
+Proclamation of Wrath – Vengeance Class Grand Cruiser [lost with all hands 786.M41]
+
+Eternal Requiem – Exorcist Class Grand Cruiser
+
+Caelestis Dictatio – Mars Class Battlecruiser
 
 <!-- page 341 -->
 
@@ -10419,17 +10631,17 @@ The Orpheus Salient was launched a year after Solomon Tetrarchus ascended to the
 
 Command of the Orpheus Salient was given to General Curas, the youngest and most dynamic of Tetrarchus’ senior command, seen by many as his favoured protégée. Some privately doubted that the young Curas had the experience to drive the swift advance demanded by his commander. Their doubts proved to be in error, however, as the Orpheus Salient swiftly went forward, destroying the petty empires of secessionists and bringing loyal worlds back into the light of the Emperor. As Curas’ forces progressed, they maintained a steady stream of intelligence and assistance to the allied Space Marine and Deathwatch forces, identifying suitable targets for attack. In a decade and a half, the lead elements of the Orpheus Salient had penetrated further into the Jericho Reach than any of the Crusade’s other forces. The progress of the Orpheus salient was so successful that Lord Militant Tetrarchus began to peel elements away from it, increasing the stream of reinforcements to the cauldron of death around the Cellebos Warzone. Then on 999812.M41, Astropathic communications between the various worlds and battlegroups of the Orpheus Salient began to blink out, and what limited messages did get through were sporadic, sinister, and barely intelligible. Astropaths and other sanctioned psykers across the length of the salient awoke screaming from dreams filled with an endless darkness and a thousand rustling whispers. Some took their own lives and many others were reduced to babbling phrases about ‘the rising tide,’ the ‘hungering depths,’ or similarly doom laden ravings. Thanks to the communications blackout, no-one in high command knew the disposition or activity of forces along the salient, nor could they exert any cohesive control over them, while the Adeptus Astartes grew withdrawn, keeping their own grim council on the matter. Snatches of information that emerged over the coming months seemed to indicate that some elements had been lost, and that previously secure worlds had come under siege. It was as if a creeping shadow had enveloped the Salient, within
 
-## +LYH)OHHW'DJRQ
-
 which terrible events had begun to unfold. The doom of the Orpheus Salient—and perhaps the entire Achilus Crusade— was given a name only from a rare open communication from the mysterious Deathwatch. The Tyranids had come to the Jericho Reach.
 
-7KH7\UDQLGDWWDFNLQWRWKH-HULFKR5HDFKKDVOHIWWKHIRUFHVRIWKH,PSHULXPFRQIXVHGDQGGLVRUGHUHG ,QSDUWWKLVLVEHFDXVHWKH7\UDQLGVVSUHDGDVKDGRZLQIURQWRIWKHLUDGYDQFHZKLFKGLVUXSWVWKH $VWURSDWKLFFRPPXQLFDWLRQRQZKLFKWKH,PSHULXPUHOLHV$GGLWLRQDOO\WKH$FKLOXV&UXVDGHKDVQR PHDQVRINQRZLQJKRZPDQ\7\UDQLGVVZDUPLQWKHYRLGWRZDUGVWKHULP7KLVFRQIXVLRQKDVPHDQW WKDWQRDFFXUDWHYHULÀHGHVWLPDWLRQRIWKHVWUHQJWKRIWKH7\UDQLGIRUFHVKDVEHHQPDGHE\WKH+LJK &RPPDQGDQGERWKWKH6SDFH0DULQHVDQGPRUHLPSRUWDQWO\WKH'HDWKZDWFKKDYHQRWVKDUHGWKHLU ÀQGLQJVRSHQO\ZLWKWKH&UXVDGHIRUFHV
+#### Hive Fleet Dagon
 
-,QDQDWPRVSKHUHRIULVLQJSDQLFDQGOLWWOHLQIRUPDWLRQVRPHKDYHFODLPHGWKDWWKH7\UDQLGVPXVWKDYH YDVWQXPEHUVZKLOHRWKHUVMXGJHWKDWWKHUHLVQRHYLGHQFHWKDWVXSSRUWVDQ\WKLQJRWKHUWKDQDQDWWDFN E\DVPDOOVSOLQWHUÁHHWQXPEHULQJSHUKDSVDVFRUHRIELRVKLSV0RVWH[DPLQLQJWKHXQIROGLQJVLWXDWLRQ KRZHYHUDJUHHWKDWWKH\DUHIDFLQJDVSOLQWHURI+LYH)OHHW%HKHPRWKZKLFKEHFDPHGHWDFKHGEHIRUHRU GXULQJWKHEUHDNLQJRIWKHJUHDWKLYHÁHHWLQ0
+The Tyranid attack into the Jericho Reach has left the forces of the Imperium confused and disordered. In part, this is because the Tyranids spread a shadow in front of their advance which disrupts the Astropathic communication on which the Imperium relies. Additionally, the Achilus Crusade has no means of knowing how many Tyranids swarm in the void towards the rim. This confusion has meant that no accurate verified estimation of the strength of the Tyranid forces has been made by the High Command, and both the Space Marines (and more importantly, the Deathwatch) have not shared their findings openly with the Crusade forces.
 
-$OWKRXJKVRPHDPRQJVWWKH0DJRV%LRORJRV2UGRV;HQRVDQG$GPLQLVWUDWXPGLVSXWHGWKHFRUUHFWQHVV RIDWWDFKLQJDQHZGHVLJQDWLRQWRWKH7\UDQLGIRUFHVIDFLQJWKH-HULFKR5HDFKVXFKDGHVLJQDWLRQZDV JLYHQRQ0E\/RUG0LOLWDQW7HWUDUFKXV2QFHLWPD\KDYHEHJXQDVDVSOLQWHURIDJUHDWHU ÁHHWEXWLWZDVQRZDWKUHDWLQDQGRILWVHOI³DWKUHDWRIWKHSUHVHQWQRWWKHYLFWRULRXVSDVW$VVXFK LWZDVJLYHQDQDPHIURPDQFLHQWWLPHVWKDWVSRNHRIGRRPVDQGPRQVWHUVGUHDPHGRILQDQDUFKDLFDJH
+In an atmosphere of rising panic and little information, some have claimed that the Tyranids must have vast numbers, while others judge that there is no evidence that supports anything other than an attack by a small splinter fleet, numbering perhaps a score of bioships. Most examining the unfolding situation, however, agree that they are facing a splinter of Hive Fleet Behemoth which became detached before or during the breaking of the great hive fleet in 745.M41.
 
-7KDWQDPHLV+LYH)OHHW'DJRQ
+Although some amongst the Magos Biologos, Ordos Xenos and Administratum disputed the correctness of attaching a new designation to the Tyranid forces facing the Jericho Reach, such a designation was given on 989814.M41 by Lord Militant Tetrarchus. Once, it may have begun as a splinter of a greater fleet, but it was now a threat in and of itself—a threat of the present, not the victorious past. As such, it was given a name from ancient times that spoke of dooms and monsters dreamed of in an archaic age.
+
+That name is Hive Fleet Dagon.
 
 <!-- page 343 -->
 
@@ -10567,15 +10779,15 @@ Once known as the Mataras Sisters during the day of the lost Jericho Sector, thi
 
 abandoned human populations embraced barbarity and the false promises of the Dark Gods to save them from the brutal predations of off-world slavers and the obscene hungers of the alien. In 920.M37, Mataras IV was subject to the final sanction of Exterminatus. This sanction was carried out by the Deathwatch in order to prevent a parasite-colony of the horrific Hadrus Skin-Weaver xenoform from spreading to neighbouring worlds. As the populations of the Mataras Sisters slowly succumbed to the worship of Chaos, they strove to excel over each other in savagery and slaughter. The three surviving worlds of Mataras became known as the Blood Trinity, thriving on violence and fighting unceasingly amongst themselves for the favour for their gods, united only against anything foolish enough to attempt their conquest from without. The Deathwatch has long suspected that the warlike natives of the Blood Trinity were chosen as a harvesting ground for fresh recruits for certain warbands of the Traitor Legions, with the most vicious among their warriors selected for their ranks. When the Crusade forces first probed into the Cellebos war zone and stirred the servants of Chaos into response, the godclans and witch-covens of the Blood Trinity served as a ready base of manpower for the rising powers of damnation. Some of the most vicious shock-troops of the Stigmatus have been drawn from the worlds of the Blood Trinity. The heretic forces are well aware of the importance of the Blood Trinity to their cause. The system is now heavily patrolled by renegade warships which have, so far, defeated any attempt by Crusade forces to forge a beachhead into the system or
 
-## 7KH)DFHRIWKH(QHP\
+#### The Face of the Enemy
 
-7KHKHUHWLFDQG&KDRVIRUFHVFRQWHVWLQJWKH&UXVDGHLQWKH$FKHURV6DOLHQWDUHKLJKO\GLYHUVHEXWZHOO RUJDQLVHGJURXSV(QHP\IRUFHVUDQJHIURPQHDUPLQGOHVVPXWDQWDERPLQDWLRQVKDUYHVWHGIURPZRUOGVRQ WKHHGJHRIWKH&KDURQ6WDUVWR:DUSVSDZQHGGDHPRQVFRQMXUHGIRUWKE\KHOOLVKULWXDOVIURPVDYDJHIHUDO ZDUULRUVUHFUXLWHGIURPWKHZDUULQJWULEHVRIWKH%ORRG7ULQLW\WRYRLGERUQSLUDWHFODQVZKRKDYHVSHQW PLOOHQQLDEH\RQGWKHUHDFKRI,PSHULDOODZ
+The heretic and Chaos forces contesting the Crusade in the Acheros Salient are highly diverse, but well-organised groups. Enemy forces range from near-mindless mutant abominations harvested from worlds on the edge of the Charon Stars, to Warp-spawned daemons conjured forth by hellish rituals; from savage feral warriors recruited from the warring tribes of the Blood Trinity, to void-born pirate clans who have spent millennia beyond the reach of Imperial law.
 
-7KHWZRPRVWSRZHUIXOJURXSVWKH&UXVDGHPXVWFRQWHQGZLWKKRZHYHUDUHWKHELQGLQJIRUFHVZKLFK PDLQWDLQWKH&KDRVZDUHIIRUWDKHUHWLFDUP\NQRZQDVWKH6WLJPDUWXVDQGVHYHUDOHOLWHZDUEDQGVRIWKH 7UDLWRU/HJLRQVWKDWKDYHFRPHWRWKH5HDFKWRPDNHZDURQWKH,PSHULXP
+The two most powerful groups the Crusade must contend with, however, are the binding forces which maintain the Chaos war effort: a heretic army known as the Stigmartus, and several elite warbands of the Traitor Legions that have come to the Reach to make war on the Imperium.
 
-7KH6WLJPDUWXVDUHQDPHGIRUWKHULWXDOEUDQGLQJRIWKHLUÁHVKZLWKWKHVLJLORIWKHLUPDVWHUV$OWKRXJKWKH\ DUHEUXWDODQGIUHQ]LHGLQWKHH[WUHPHWKH\PDLQWDLQKDUVKGLVFLSOLQHDQGPLOLWDU\RUGHUIURPWKHLUFXOW RYHUVHHUV7KH6WLJPDUWXVDUHRUJDQLVHGYHU\FORVHO\DORQJOLQHVZKLFKSDURG\WKHVWUXFWXUHRIWKH,PSHULDO *XDUGLWVHOI7KHFRPPDQGLQJHFKHORQVRIWKH6WLJPDUWXVDUHEHOLHYHGWREHWKHUHPDLQGHURIWKHSUHYLRXV UXOHUVRI.KDU]DQWZKRÁHGZKHQGLVSODFHGE\/RUG0LOLWDQW$FKLOXV·FDPSDLJQ1RZWKH\DUHERXQGWR WKHFKDULVPDWLFOHDGHUVKLSRIDFXOWJHQHUDOFDOOHG(ODN6DUGDVDLGWREHVZRUQE\GDUNSDFWWRVRPHQDPHOHVV GDHPRQLFHQWLW\ZLWKLQWKH&KDURQ6WDUV
+The Stigmartus are named for the ritual branding of their flesh with the sigil of their masters. Although they are brutal and frenzied in the extreme, they maintain harsh discipline and military order from their cult-overseers. The Stigmartus are organised very closely along lines which parody the structure of the Imperial Guard itself. The commanding echelons of the Stigmartus are believed to be the remainder of the previous rulers of Kharzant, who fled when displaced by Lord Militant Achilus’ campaign. Now, they are bound to the charismatic leadership of a cult-general called Elak Sarda, said to be sworn by dark pact to some nameless daemonic entity within the Charon Stars.
 
-2QHRIWKHPRVWWHUULI\LQJDQGSRZHUIXOFRQWLQJHQWVZLWKLQWKH&KDRVIRUFHVDUHWKHZDUEDQGVDQGDUPLHV RIWKH&KDRV6SDFH0DULQHV7KHVHVXSHUKXPDQNLOOHUVDQGDUFKVHUYDQWVRIWKH'DUN*RGVKDYHDOUHDG\ DFFRXQWHGIRUPDVVLYHFDVXDOWLHVRQWKH&UXVDGHIRUFHV)DFWLRQVRIWKHLQIDPRXV$OSKD/HJLRQ:RUG %HDUHUV%HUVHUNHUVRI6NDWKHUD[DQG7KH3\UHKDYHDOOEHHQFRQÀUPHGSUHVHQWLQWKH&HOOHERVZDU]RQH 7KHUHKDYHEHHQXQFRQÀUPHGUHSRUWVRIGDHPRQKRUGHVWUDLWRU7LWDQ/HJLRQVDQGHYHQDQHQWLUH&KDRVVSDFH ÁHHWORFDWHGRQD'DHPRQZRUOGQHDUWKHKHDUWRIWKHDQRPDO\
+One of the most terrifying and powerful contingents within the Chaos forces are the warbands and armies of the Chaos Space Marines. These super-human killers and arch-servants of the Dark Gods have already accounted for massive casualties on the Crusade forces. Factions of the infamous Alpha Legion, Word Bearers, Berserkers of Skatherax, and The Pyre have all been confirmed present in the Cellebos warzone. There have been unconfirmed reports of daemon hordes, traitor Titan Legions, and even an entire Chaos space fleet located on a Daemon world near the heart of the anomaly.
 
 <!-- page 350 -->
 
@@ -10683,15 +10895,15 @@ Tsua’Malor is the capital world of the Velk’Han Sept and the headquarters of
 
 The world of Iphigenia is, in many ways, typical of the Velk’Han Sept. It is a human world with a population of around seven billion, living mostly in the polar cities spared the fierce heat of the planet’s nearby red sun. Its people are all born into one of several dozen tribes, each tribe having its own king in turn united under the High King. All laws are decided according to the tribe; transgressions in one tribe are often accepted in another, even though the populations of the various tribes live side by side in every city. Since Iphigenia was absorbed into the Sept, however, another power structure has come to exist alongside the tribal kings: the Grey Kings, the name given to the Tau emissaries who have entered into an agreement with the High King. In return for allowing the tribes to rule themselves, the Grey Kings require Iphigenia’s armed forces to fight for the Tau. In addition, the tribal kings are to hand over the most technically skilled of their people to the orbital stations on which the Grey Kings live.
 
-### /RUG&RPPDQGHU(ERQJUDYH
-
 Each station is a huge re-education facility. Many of the gue’la sent here are trained in Tau technology and sent to work elsewhere in the Sept under Earth Caste work teams or Air Caste starship crews. Others are sent back down to Iphigenia, radiant with their new purpose and eager to spread their understanding of the Greater Good among their tribemates. Iphigenia’s people are far from universally convinced about the Greater Good. The ‘enlightened ones’ who return from orbit, however, are quick to address such concerns with anyone who wishes to accompany them to the strange structures the Grey Kings are building in the southern wastes.
 
-6HELDVFRU (ERQJUDYH ZDV D FDSDEOH HYHQ KHURLF RIÆFHU ZKR GLVWLQJXLVKHGKLPVHOIDPRQJWKHFDYDOU\RIWKH'KNDVLQ+XVVDUV DQG EHFDPH D WUXVWHG DGYLVRU WR :DUPDVWHU 7HWUDUFKXV EHIRUH EHLQJ JLYHQ FRPPDQG RI WKH &DQLV 6DOLHQW (ERQJUDYH KDV QRW ERUQH KLV UROH ZHOO 7KLV RQFHGDVKLQJ FDYDOU\PDQ LV D ELWWHU JUH\LQJPDQZKRUDUHO\OHDYHVKLVIRUWLÆHGVLWXDWLRQURRPVLQWKH $FKLOLDQ %DVWLRQ +H KDV EHFRPH LQFUHDVLQJO\ SDUDQRLG DQG KDV RUGHUHGSXUJHVRIUHJLPHQWDOFRPPDQGHUVQDYDORIÆFHUFODVVHV DQG,PSHULDOJRYHUQRUVVRPHWLPHVDWWKHYDJXHVWVXJJHVWLRQRI 7DXV\PSDWKLHVRULGHRORJLFDOZHDNQHVV1RPDWWHUKRZLPSRVVLEOH WKHÆJKWDJDLQVWWKH7\UDQLGVEHFRPHVKHUHIXVHVWRFRXQWHQDQFH GLYHUWLQJWURRSVDQGVKLSVIURPÆJKWLQJWKH7DX6RPHEHOLHYHKH LVORVLQJKLVJULSRQUHDOLW\ZKLOHRWKHUVWKLQNKHVHHVUHDOLW\DOO WRRZHOODQGLVWKHRQO\PDQZKRDSSUHFLDWHVMXVWKRZGHYLRXVKLV [HQRVIRHVUHDOO\DUH
+#### LORD COMMANDER EBONGRAVE
 
-### 7KHWK0RUWUHVVDQ+LJKODQGHUV
+Sebiascor Ebongrave was a capable, even heroic officer who distinguished himself among the cavalry of the Dhkasin Hussars and became a trusted advisor to Warmaster Tetrarchus before being given command of the Canis Salient. Ebongrave has not borne his role well. This once-dashing cavalryman is a bitter, greying man who rarely leaves his fortified situation rooms in the Achilian Bastion. He has become increasingly paranoid and has ordered purges of regimental commanders, naval officer classes and Imperial governors, sometimes at the vaguest suggestion of Tau sympathies or ideological weakness. No matter how impossible the fight against the Tyranids becomes, he refuses to countenance diverting troops and ships from fighting the Tau. Some believe he is losing his grip on reality, while others think he sees reality all too well and is the only man who appreciates just how devious his xenos foes really are.
 
-:KHQ(ERQJUDYHQHHGVSHRSOHKHFDQWUXVWWRH[HFXWHWKHLUIHOORZ ,PSHULDOFLWL]HQVRUVROGLHUVKHFDOOVXSRQWKHWK0RUWUHVVDQ 5HFUXLWHG IURP WKH &DOL[LDQ 'HDWK ZRUOG RI 0RUWUHVVD WKHVH YHWHUDQVEHOLHYHWKDWOLIHLVPHDQLQJOHVVDQGWKDWRQO\WKHPDQQHU RI D PDQ½V GHDWK PDWWHUV 7KH\ KDYH QR FRPSXQFWLRQ RU JXLOW DERXWZKDWWKH\GRDSV\FKRORJLFDOIRLEOHWKDW(ERQJUDYHYDOXHV JUHDWO\0RUWUHVVDQVVHUYHLQWKH)LHOG3XUJDWLRQ3ODWRRQVZKR URRWRXWLGHRORJLFDOIDLOLQJVDPRQJ*XDUGUHJLPHQWVDQGLQWKH H[HFXWLRQ GHWDLOV LQ WKH %ODFN =RQH 7KH JXDUGVPDQ VWDQGLQJ ZDWFKRYHUDQLQWHUURJDWLRQFHOOLQ6HSXOFKUH6LJPDLVOLNHO\WR KDLOIURP0RUWUHVVD
+#### THE 14TH MORTRESSAN HIGHLANDERS
+
+When Ebongrave needs people he can trust to execute their fellow Imperial citizens or soldiers, he calls upon the 14th Mortressan. Recruited from the Calixian Death world of Mortressa, these veterans believe that life is meaningless and that only the manner of a man’s death matters. They have no compunction or guilt about what they do, a psychological foible that Ebongrave values greatly. Mortressans serve in the Field Purgation Platoons who root out ideological failings among Guard regiments, and in the execution details in the Black Zone. The guardsman standing watch over an interrogation cell in Sepulchre Sigma is likely to hail from Mortressa.
 
 <!-- page 355 -->
 
@@ -10719,30 +10931,6 @@ One of the two main battlezones where Imperial forces are concentrated, the Grey
 
 <!-- page 356 -->
 
-## 3ULRULW\7DUJHWV
-
-7KHPHPEHUVRIWKH0DO·FDRU6KLKLJKFRPPDQGFROOHFWLYHO\¶WKH7UDQVFHQGHQFH·DUHQDPHGKHUHLQE\WKHRUGHURI WKHVW,QWHOOLJHQFH&RKRUW%ODFN=RQH/LDLVRQ6HFWLRQ4XDOLW\RIVDLGLQWHOOLJHQFHZKLOHUHSUHVHQWLQJWKHVXP WRWDORIUHOHYDQWNQRZOHGJHDW,PSHULDOGLVSRVDOLVSURYLVLRQDODWEHVW,QDGGLWLRQWRWKHIROORZLQJLQWHOOLJHQFH SURMHFWLRQVVXJJHVWWZRWRIRXUORZHUUDQNHG(WKHUHDO&DVWHPHPEHUVWKXVIDUXQREVHUYHG
-
-### $XQ·(O%DVHO·N\WK
-
-6XVSHFWHGKHDGUHVHDUFKHUSKLORVRSKHU(WKHUHDO&DVWH(OLPLQDWLRQSURMHFWHGWRDIIHFWHQHP\PRUDOHRQO\3ULRULW\ WDUJHW3URMHFWHGORFDWLRQ%HOGDU$FDGHP\7VXD·0DORU
-
-### $XQ·27VXDODO
-
-&RQÀUPHGSUHVHQFH9HOHQEDWWOH]RQH*UH\KHOOIURQW6LJQLÀFDQW7DXVWUDWHJLVW(WKHUHDO&DVWH7UDQVODWHGFRPP JUDEVVXJJHVWRYHUDOOFRPPDQGRIIRUFHVRQ7VXD·0DORU3ULRULW\2PHJDWDUJHW3HUVRQDODUPRXUHGJUDYXQLW)LUH &DVWHERG\JXDUGVKLHOGJXQGURQHVZDUPSUHVHQWDWDOOFRQWDFWV
-
-### 6KDV·20·\HQ
-
-6HQLRU WDFWLFDO DGYLVRU ÀUH FDVWH 5HIHUUHG WR E\ V\PSDWKLVHUV DV ¶&RPPDQGHU 6FRUQIRH· 3URMHFWHG /RFDWLRQ 8QNQRZQ3ULRULW\2PHJDWDUJHW&ULVLVEDWWOHVXLWVXSSRUWZHDSRQVXLWPXOWLSOHJXQGURQHVÀUHFDVWHFRPPDQG VHFWLRQ
-
-### $XQ·8L.RO·GHQK
-
-6RFLDOHQJLQHHULQJDGYLVRU(WKHUHDO&DVWH0XOWLSOHFRQWDFWV:DU]RQH(SVLORQ$UPRXUHGDQWLJUDYXQLWOLIH VXSSRUW V\VWHP SRVVLEOH GHWHULRUDWLQJ KHDOWK 3URMHFWHG ORFDWLRQ 2UELWDO LQVWDOODWLRQ ,SKLJHQLD 'HIHQVLYH RIIHQVLYHFDSDELOLWLHVXQNQRZQ
-
-### .RU·29ROHVFXU
-
-6HQLRUDPEDVVDGRU:DWHU&DVWH3URMHFWHGORFDWLRQ2UELWDOGRFN\DUGV7VXD·0DORU3HUVRQDOFUDIWNQRZQDPRQJ V\PSDWKLVHUVDVWKH/LEHUDWLRQ6LJQLÀFDQWHYDVLYHRIIHQVLYHFDSDELOLWLHV)LUH&DVWHPDULQHERDUGLQJGHWDLO
-
 ## BARABAN
 
 Baraban’s endless temperate forests are home not only to huge Vespid and Kroot armies, but to spectral presences that prey on the sanity of the Guardsmen fighting there. The war on Baraban is a conventional one, with battle lines of trenches and fortifications, attacks and counter-attacks, as each side tries to push the other back. Time and again the Imperial Guard launch armoured spearheads that shatter the xenos lines and it seems that surely a crushing victory will at last be won. Then the ghosts of Baraban make themselves known, and the Guard forces fall apart in terror and madness. A whole army can suddenly be assailed by bizarre visions and sensations, and must fight to save themselves from crazed comrades as well as the xenos. The source of Baraban’s ghosts is unknown, but everyone who has been there and survived has his own explanation. They appear to each Guardsman differently: some as voices in the mind, others as visions of loved ones long dead or on distant worlds. Even the Deathwatch who have participated in the Battle for Baraban report witnessing their Primarch wading into battle, or feeling the agony of the Emperor as Horus dealt him his mortal wound. Many Guard commanders believe the Tau have a hand in Baraban’s ghosts, but others believe the Kroot and the Vespid have their own difficulties on the planet. The Kroot, in particular, develop into strange and apparently useless strains very easily, with dead-end strains like mindless cattle or uncontrollable predators resulting from the planet’s cruel influence.
@@ -10754,6 +10942,30 @@ Baraban’s endless temperate forests are home not only to huge Vespid and Kroot
 –Wide-channel voxcast, Bekrin
 
 Bekrin is a Cardinal world, religious capital of the diocese covering much of what is now the Canis Salient. Its clergy evacuated the world to escape the approaching Tyranids, and though the Tyranids were turned aside before they could reach Bekrin, the world has never been resettled. The Adeptus Ministorum often petitions Lord Commander Ebongrave to reclaim Bekrin and install a new Cardinal to serve as the spiritual leader of the Canis Salient. Ebongrave, for reasons unknown, has bluntly refused at every turn, and has even proclaimed Bekrin a Quarantined world. No one knows why, though there is no shortage of speculation about what horrible sights might be found among Bekrin’s fabled natural beauty and gilded temple-cities. To some, Bekrin is an example of Ebongrave’s paranoia, but others insist that there must be something terribly wrong with the planet. In any case, no official word on Bekrin has been forthcoming in more than forty years.
+
+#### Priority Targets
+
+The members of the Mal’caor Shi high command (collectively ‘the Transcendence’) are named herein, by the order of the 31st Intelligence Cohort (Black Zone Liaison Section). Quality of said intelligence, while representing the sum total of relevant knowledge at Imperial disposal, is provisional at best. In addition to the following, intelligence projections suggest two to four lower-ranked Ethereal Caste members, thus far unobserved.
+
+#### Aun’El Basel’kyth
+
+Suspected head researcher/philosopher, Ethereal Caste. Elimination projected to affect enemy morale only. Priority target. Projected location: Beldar Academy, Tsua’Malor.
+
+#### Aun’O Tsualal
+
+Confirmed presence Velen battlezone, Greyhell front. Significant Tau strategist, Ethereal Caste. Translated comm-grabs suggest overall command of forces on Tsua’Malor. Priority Omega target. Personal armoured grav-unit, Fire Caste bodyguard, shield/gun drone swarm present at all contacts.
+
+#### Shas’O M’yen
+
+Senior tactical advisor, fire caste. Referred to by sympathisers as ‘Commander Scornfoe’. Projected Location: Unknown. Priority Omega target. Crisis battlesuit/support weapon suit, multiple gun drones, fire caste command section.
+
+#### Aun’Ui Kol’denh
+
+Social engineering advisor, Ethereal Caste. Multiple contacts, Warzone Epsilon. Armoured anti-grav unit, life support system (possible deteriorating health). Projected location: Orbital installation, Iphigenia. Defensive/offensive capabilities unknown.
+
+#### Kor’O Volescur
+
+Senior ambassador, Water Caste. Projected location: Orbital dockyards, Tsua’Malor. Personal craft known among sympathisers as the Liberation. Significant evasive/offensive capabilities, Fire Caste marine/boarding detail.
 
 <!-- page 357 -->
 
@@ -10769,11 +10981,9 @@ Few assignments are less welcomed than a posting to Ravacene. The ash-choked for
 
 For reasons the Imperial forces cannot ascertain, the Tau are very interested in keeping the Imperium from conquering Veren. The planet, a world of glassy black mountains and shallow oceans teeming with corals and algal blooms, is of little obvious strategic value. Stable warp routes from the vicinity of Veren end at the Black Reef, so it would be no use for staging an attack on Tsua’Malor. Nevertheless, the expeditionary force sent to scout the world was immediately opposed by Tau Hunter cadres attacking in force. Ebongrave is convinced that something lies on Veren the Tau want to defend, and that sending so many Tau to defend it indicates its importance. Ebongrave has ordered for Veren to be captured and held, but the Tau seem to know the planet very well and use the air-filled coral tunnels beneath the shallow seas to move around Veren with impunity. The battles through Veren’s tunnels and in its mountain passes are vicious and at close-quarters, and the Tau suffer greater losses here than anywhere else in the Canis Salient. Some in Ebongrave’s command believe that Veren is a huge feint, intended to draw Imperial Guard regiments away from worlds that are truly important, and that the Tau will either leave and force the Imperial Guard to tie up men garrisoning the world, or draw in more and more Guard until they can wipe them out in some huge Tau-engineered cataclysm. Such views are nearheretical to Ebongrave’s ears, and the war on Veren continues.
 
-## WHUQV QG3DW HFLHVD 3URSK
+#### Prophecies and Patterns
 
-H H WKDW WK QRV EHOLHY H 2UGR ;H RQJVW WK 6RPH DP J IRUHWHOOLQ IDEL]DUUH HFHQWUHR HDFKLVWK -HULFKR5 W G SURSKH \ WKH EOLQ 0 E Q LQ ODLG GRZ Q 6DWDUULR
-
-G OLH GDPQH U·V UHDOP H (PSHUR HDVW RI WK ´7R WKH I GRPDLQV R DUV DQG RI FROG VW D UHDFK ZRUOGV G HEHQLJKWH OLJKWWKHV ZDUVKDOO KHÀUHVRI GHDWK7 G UVGHYRXUH DLWKRWKH WHGZLWKI VRPHLJQL SODQHWV W QGZLWKRX ZLWKLQD VWULNHIURP QHVV)RHV E\GDUN H WLQJWRDULV WHUQVZDL 'DUN3DW UDQWRIWKH DOOLJQR XW REOLYLRQ UHPDLQV E QRWKLQJ WUR\ XQWLO DQG GHV W WKVRIQLJK LQWKHGHS DQGZDWFK RVHZKRVW 2QO\WK FHµ WKHEDODQ PD\WLS
+Some amongst the Ordo Xenos believe that the Jericho Reach is the centre of a bizarre foretelling laid down in 744.M33 by the blind prophet Satarrion. “To the east of the Emperor’s realm lie damned worlds, a reach of cold stars and domains of death. The fires of war shall light these benighted planets, some ignited with faith, others devoured by darkness. Foes strike from within and without, all ignorant of the Dark Patterns waiting to arise and destroy until nothing remains but oblivion. Only those who stand watch in the depths of night may tip the balance.
 
 <!-- page 358 -->
 
@@ -11515,6 +11725,19 @@ The wreck of the shuttlecraft leaves little evidence save for the violence of it
 
 Any player character with the relevant Skills and Talents can attempt to physically track the progress of Vyakai and the other survivors from the crash site, although this is particularly difficult and by no means a guaranteed endeavour. Tracking is made difficult by the ground conditions underfoot, which vary between chemical-thick mud, broken rocks, and steel gridwork panels sunk into the surface to provide footing in the pathways between the various buildings. There is also a lack of visibility due to the poor light. • Tracking Vyakai’s party from the crash site and learning the general direction of their travel requires a Difficult (–10) Tracking Test. Succeeding on this test by two degrees or more (or by blind luck if the GM wishes), the Kill-team will find the site where the Magos was ambushed among the rocks after some twenty minutes walk. There they discover the still-sparking and juddering body of a bisected combat servitor, two dead naval crewmen, and a shattered servo skull. There are also the bodies of two dead Hormagaunts, one turned partly to fused ash by a melta-blast. There is no sign of the Magos. A few dripsplatters of blackish blood lead away from the fight, but soon stop. • Further Skill tests can be made to draw some conclusion from this scene. A Difficult (–10) Medicae Test determines that the blackish blood is indicative of someone using elite Mechanicus methods of blood augmentation and self-healing, and the blood loss, while indicating a serious wound, does not look in itself fatal. Conversely, if the semi-active combat servitor is examined closely, either a Hard (–20) Tech-Use Test or a Challenging (0) Forbidden Lore (Adeptus Mechanicus) Test can recover and download the last few images from the servitor’s visual cortex into a data-slate or auspex display. This shows a grainy green-tinted picture of a Hormagaunt’s flashing claws, and a brief, desperate fight viewed from ground level, showing the savage deaths of the two naval armsmen despite a valiant attempt at defence. Quickly coming into view, a looming figure in a quartered black and white cowled robe fights back in deadly combat with the lightning-quick monsters, flailing and striking with whirling mechanical limbs and unleashing searing blasts of energy at them. The figure
 
+Random Encounters
+
+<!-- table: ocr (image in the PDF; see data/ocr_tables) -->
+
+| Total Score | Encounter |
+|---|---|
+| 01–30 | No encounter |
+| 31–50 | 2d5 Termagants set up an ambush ahead of the Kill-team |
+| 51–70 | 1d5–2 Shrikes (minimum 1) attack from the sky (exterior) or 1d5+2 Hormagaunts attack from the shadows (interior) |
+| 71–110 | 1d5 Shrikes sweep down from the sky (exterior) or 2d5 Hormagaunts close in for the kill (interior) |
+| 111–130 | 2d5 Shrikes attack, surrounding the Kill-team and attacking from all sides |
+| 131+ | A major Tyranid splinter swarm descends upon the Kill-team’s current location. The Kill-team may make Routine (+10) Awareness tests to detect its approach minutes before it arrives. This swarm comprises of a Horde attack containing Termagants or Hormagaunts led by a brood of three Tyranid Warriors. If this attack occurs during the last hour of the countdown, or when the Kill-team is retreating towards the extraction point, the attacking force is led by a Hive Tyrant instead (see page 370). |
+
 <!-- page 387 -->
 
 is victorious, but a dark stain clearly and rapidly spreads across its cowl as its staggers out of the fallen servitor’s field of vision, which shortly thereafter breaks up in static before failing into darkness. • Tracking Vyakai after this point quickly becomes impossible thanks to the ground conditions, although a Hard (–20) Tracking Test will provide a reasonable idea of the general direction in which he went.
@@ -11697,101 +11920,811 @@ Shrikes are a common variation of the Tyranid Warrior genus—winged predators t
 
 A
 
-$EKRUWKH:LWFK7DOHQW $FWLRQV $GYDQFHG6NLOOV $JLOLW\ $LP $LURI$XWKRULW\7DOHQW $OO2XW$WWDFN $PELGH[WURXV7DOHQW $PPXQLWLRQ $UPLQJ0LVVLRQV $UPRXU $UPRXU&UDIWVPDQVKLS $UPRXU0RQJHU7DOHQW $VVDVVLQ6WULNH7DOHQW $VVLVWDQFH $VWDUWHV:HDSRQV $VWDUWHV:HDSRQ6SHFLDOLVDWLRQ7DOHQW $VWDUWHV:HDSRQ7UDLQLQJ7DOHQW $WWDFN $WWDFN3DWWHUQV $XWRVDQJXLQH7DOHQW
+Abhor the Witch (Talent), 113
+
+Actions, 234, 236
+
+Advanced Skills, 94
+
+Agility, 25
+
+Aim, 237
+
+Air of Authority (Talent), 113
+
+All Out Attack, 237
+
+Ambidextrous (Talent), 113
+
+Ammunition, 158
+
+Arming (Missions), 230
+
+Armour, 160
+
+Armour Craftsmanship, 165
+
+Armour-Monger (Talent), 113
+
+Assassin Strike (Talent), 113
+
+Assistance, 204
+
+Astartes Weapons, 142
+
+Astartes Weapon Specialisation (Talent), 113
+
+Astartes Weapon Training (Talent), 113
+
+Attack, 244
+
+Attack Patterns, 221
+
+Autosanguine (Talent), 113
 
 B
 
-D
+Ballistic Skill, 25
 
-%DOOLVWLF6NLOO %DVLF6NLOOV %DVLF:HDSRQ7UDLQLQJ7DOHQW %DVWLRQRI,URQ:LOO7DOHQW %DWWOH5DJH7DOHQW %HUVHUN&KDUJH7DOHQW %LQDU\&KDWWHU7DOHQW %ODGHPDVWHU7DOHQW %OLQG)LJKWLQJ7DOHQW %ORRG6RDNHG7LGH+RUGH7UDLW %ROWHU'ULOO7DOHQW %ROW:HDSRQV %UDFH+HDY\:HDSRQ %ULHILQJ0LVVLRQV %XOJLQJ%LFHSV7DOHQW %XUQLQJ)DWH
+Basic Skills, 92
+
+Basic Weapon Training (Talent), 113
+
+Bastion of Iron Will (Talent), 114
+
+Battle Rage (Talent), 114
+
+Berserk Charge (Talent), 114
+
+Binary Chatter (Talent), 114
+
+Blademaster (Talent), 114
+
+Blind Fighting (Talent), 114
+
+Blood Soaked Tide (Horde) (Trait), 130
+
+Bolter Drill (Talent), 114
+
+Bolt Weapons, 146
+
+Brace Heavy Weapon, 238
+
+Briefing (Missions), 227
+
+Bulging Biceps (Talent), 114
+
+Burning Fate, 205
 
 C
 
-&DOOHG6KRW &DOOWR9HQJHDQFH7DOHQW &DUU\LQJ/LIWLQJDQG3XVKLQJ2EMHFWV &DUU\LQJ:HLJKW &DWIDOO7DOHQW &KDLQ:HDSRQV &KDRV+HUHWLF &KDRV6SDFH0DULQH &KDSWHU$GYDQFHV &KDSWHU6TXDG0RGH$ELOLWLHV &KDUDFWHU$GYDQFHPHQWV &KDUDFWHULVWLF$GYDQFH &KDUDFWHULVWLF'DPDJH &KDUDFWHULVWLFV &KDUJH
+Called Shot, 238
 
-&KHP*HOG7DOHQW &OHDQVHDQG3XULI\7DOHQW &OLPELQJ &RGH[6TXDG0RGH$ELOLWLHV &RKHVLRQ &RPEDW &RPEDW)RUPDWLRQ7DOHQW &RPEDW0DVWHU7DOHQW &RPEDW6HQVH7DOHQW &RPPRQ/RUH &RQFHDOHG&DYLW\7DOHQW &RQGLWLRQVDQG6SHFLDO'DPDJH &RUUXSWLRQ &RXQWHU$WWDFN7DOHQW &RYHU &UDFN6KRW7DOHQW &UDIWLQJ6NLOOV &UDIWVPDQVKLS &ULSSOLQJ6WULNH7DOHQW &ULWLFDO'DPDJH &ULWLFDOO\'DPDJHG &UXVKLQJ%ORZ7DOHQW &\EHUQHWLFDQG%LRQLF5HSODFHPHQWV
+Call to Vengeance (Talent), 114
 
-'DPDJH 'DUNQHVV 'HDGH\H6KRW7DOHQW 'HDWK 'HDWK)URP$ERYH7DOHQW 'HDWKZDWFK$GYDQFHV 'HDWKZDWFK$SRWKHFDU\ 'HDWKZDWFK$VVDXOW0DULQH 'HDWKZDWFK'HYDVWDWRU0DULQH 'HDWKZDWFK+\SQRFRQGLWLRQLQJ 'HDWKZDWFK/LEUDULDQ 'HDWKZDWFK5HOLFV 'HDWKZDWFK7DFWLFDO0DULQH 'HDWKZDWFK7HFKPDULQH 'HDWKZDWFK7UDLQLQJ 'HDWKZDWFK7UDLQLQJ7DOHQW 'HFLGLQJ+RZWR$GYDQFH<RXU&KDUDFWHU 'HIHQVLYH6WDQFH 'HIHQVLYH6WDQFHV 'HIOHFW6KRW7DOHQW 'HJUHHVRI6XFFHVVDQG)DLOXUH 'HOD\ 'HPHDQRXUV 'LH+DUG7DOHQW 'LIILFXOW7HUUDLQ 'LVDUP7DOHQW 'LVHQJDJH 'LVWXUELQJ9RLFH7DOHQW 'LYLQDWLRQ'LVFLSOLQH 'LYLQDWLRQ3RZHUV 'RGJH 'RGJLQJ$XWR)LUHDQG$UHD(IIHFW$WWDFNV 'RXEOH7HDP7DOHQW
+Carrying, Lifting, and Pushing Objects, 208
+
+Carrying Weight, 208
+
+Catfall (Talent), 114
+
+Chain Weapons, 153
+
+Chaos Heretic, 364
+
+Chaos Space Marine, 363
+
+Chapter Advances, 66
+
+Chapter Squad Mode Abilities, 217
+
+Character Advancements, 57
+
+Characteristic Advance, 57
+
+Characteristic Damage, 251
+
+Characteristics, 25
+
+Charge, 238
+
+Chem Geld (Talent), 114
+
+Cleanse and Purify (Talent), 115
+
+Climbing, 206
+
+Codex Squad Mode Abilities, 216
+
+Cohesion, 211
+
+Combat, 234
+
+Combat Formation (Talent), 115
+
+Combat Master (Talent), 115
+
+Combat Sense (Talent), 115
+
+Common Lore, 100
+
+Concealed Cavity (Talent), 115
+
+Conditions and Special Damage, 260
+
+Corruption, 282
+
+Counter Attack (Talent), 115
+
+Cover, 246
+
+Crack Shot (Talent), 115
+
+Crafting Skills, 94
+
+Craftsmanship, 140
+
+Crippling Strike (Talent), 115
+
+Critical Damage, 250
+
+Critically Damaged, 262
+
+Crushing Blow (Talent), 115
+
+Cybernetic and Bionic Replacements, 262
+
+D
+
+Damage, 250
+
+Darkness, 247
+
+Deadeye Shot (Talent), 115
+
+Death, 262
+
+Death From Above (Talent), 115
+
+Deathwatch Advances, 64
+
+Deathwatch Apothecary, 68
+
+Deathwatch Assault Marine, 72
+
+Deathwatch Devastator Marine, 76
+
+Deathwatch Hypno-conditioning, 36
+
+Deathwatch Librarian, 80
+
+Deathwatch Relics, 168
+
+Deathwatch Tactical Marine, 84
+
+Deathwatch Techmarine, 88
+
+Deathwatch Training, 36
+
+Deathwatch Training (Talent), 115
+
+Deciding How to Advance Your Character, 58
+
+Defensive Stance, 238
+
+Defensive Stances, 223
+
+Deflect Shot (Talent), 115
+
+Degrees of Success and Failure, 203
+
+Delay, 238
+
+Demeanours, 32
+
+Die Hard (Talent), 116
+
+Difficult Terrain, 247
+
+Disarm (Talent), 116
+
+Disengage, 239
+
+Disturbing Voice (Talent), 116
+
+Divination Discipline, 189
+
+Divination Powers, 192
+
+Dodge, 238
+
+Dodging Auto-Fire and Area Effect Attacks, 238
+
+Double Team (Talent), 116
 
 <!-- page 395 -->
 
-'UXJVDQG&RQVXPDEOHV 'XDO6KRW7DOHQW 'XDO6WULNH7DOHQW 'XW\8QWR'HDWK7DOHQW
+Drugs and Consumables, 172
+
+Dual Shot (Talent), 116
+
+Dual Strike (Talent), 116
+
+Duty Unto Death (Talent), 116
 
 E
 
-(OHFWULFDO6XFFRXU7DOHQW (OHFWUR*UDIW8VH7DOHQW (OLWH$GYDQFHV (QHP\7DOHQW (QHUJ\&DFKH7DOHQW (QJDJHGLQ0HOHH (QKDQFHG%LRQLF)UDPH7DOHQW ([HPSODURI+RQRXU7DOHQW ([RWLF:HDSRQV ([RWLF:HDSRQ7UDLQLQJ7DOHQW ([SHULHQFH3RLQWV ([WHQGHG$FWLRQV ([WHQGHG7HVWV ([WUHPH5DQJH (\HRI9HQJHDQFH7DOHQW
+Electrical Succour (Talent), 116
+
+Electro Graft Use (Talent), 116
+
+Elite Advances, 59
+
+Enemy (Talent), 116
+
+Energy Cache (Talent), 117
+
+Engaged in Melee, 247
+
+Enhanced Bionic Frame (Talent), 117
+
+Exemplar of Honour (Talent), 118
+
+Exotic Weapons, 152
+
+INDEX Exotic Weapon Training (Talent), 117
+
+Experience Points, 269
+
+Extended Actions, 236
+
+Extended Tests, 203
+
+Extreme Range, 247
+
+Eye of Vengeance (Talent), 117
 
 F
 
-)DWH3RLQWV )DWLJXH )DWLJXHG )DYRXUHGE\WKH:DUS7DOHQW )HDU )HDUOHVV7DOHQW )HHGEDFN6FUHHFK7DOHQW )HLQW )HOORZVKLS )HUULF/XUH7DOHQW )HUULF6XPPRQV7DOHQW )ODPH:HDSRQV )ODPH:HDSRQ7UDLQLQJ7DOHQW )OHVK5HQGHU7DOHQW )O\LQJ )RFXV3RZHU )RFXV3RZHU7HVW )RJ0LVWRU6KDGRZ )RUELGGHQ/RUH )RUFHG0DUFKLQJ )RUFH)LHOGV )RUFH:HDSRQV )RUHVLJKW7DOHQW )UHH$FWLRQV )UHQ]\7DOHQW )XOO$FWLRQV )XOO$XWR%XUVW )XULRXV$VVDXOW7DOHQW
+Fate Points, 27,204
 
-G
+Fatigue, 251
 
-*DPH'LFH *DQJLQJ8S *HQHUDO6SDFH0DULQH$GYDQFHV *RRG5HSXWDWLRQ7DOHQW *UDSSOH
+Fatigued, 248
 
-*UDSSOLQJ *UDYLW\ *UHQDGHVDQG0LVVLOHV *XDUGHG$WWDFN *XQ%OHVVLQJ7DOHQW *XQVOLQJHU7DOHQW
+Favoured by the Warp (Talent), 118
+
+Fear, 277
+
+Fearless (Talent), 118
+
+Feedback Screech (Talent), 118
+
+Feint, 239
+
+Fellowship, 25
+
+Ferric Lure (Talent), 118
+
+Ferric Summons (Talent), 118
+
+Flame Weapons, 148
+
+Flame Weapon Training (Talent), 118
+
+Flesh Render (Talent), 118
+
+Flying, 210
+
+Focus Power, 239
+
+Focus Power Test, 185
+
+Fog, Mist or Shadow, 248
+
+Forbidden Lore, 100
+
+Forced Marching, 206
+
+Force Fields, 166
+
+Force Weapons, 155
+
+Foresight (Talent), 118
+
+Free Actions, 236
+
+Frenzy (Talent), 119
+
+Full Actions, 236
+
+Full Auto Burst, 239
+
+Furious Assault (Talent), 119
+
+Game Dice, 10
+
+Ganging Up, 248
+
+General Space Marine Advances, 60
+
+Good Reputation (Talent), 119
+
+Grapple, 240
+
+Grappling, 246
+
+Gravity, 210
+
+Grenades and Missiles, 150
+
+Guarded Attack, 241
+
+Gun Blessing (Talent), 119
+
+Gunslinger (Talent), 119
 
 H
 
-+DOI$FWLRQV +DPPHU%ORZ7DOHQW +DUG7DUJHW7DOHQW +DUG\7DOHQW +DUYHVWLQJ*HQH6HHGV +DWUHG7DOHQW +HDOLQJ +HDYLO\'DPDJHG +HDY\:HDSRQ7UDLQLQJ7DOHQW +HLJKWHQHG6HQVHV7DOHQW +HOSOHVV7DUJHWV +HURLF6DFULILFH +HURLF6DFULILFHDQG+DUYHVWLQJ*HQH6HHGV +LJKHU*URXQG +LS6KRRWLQJ7DOHQW +RUGHV +XQWHURI$OLHQV7DOHQW +XUU\LQJ
+Half Actions, 236
+
+Hammer Blow (Talent), 119
+
+Hard Target (Talent), 119
+
+Hardy (Talent), 119
+
+Harvesting Gene-Seeds, 271
+
+Hatred (Talent), 119
+
+Healing, 261
+
+Heavily Damaged, 262
+
+Heavy Weapon Training (Talent), 119
+
+Heightened Senses (Talent), 120
+
+Helpless Targets, 248
+
+Heroic Sacrifice, 262
+
+Heroic Sacrifice and Harvesting Gene-Seeds, 271
+
+Higher Ground, 248
+
+Hip Shooting (Talent), 120
+
+Hordes, 359
+
+Hunter of Aliens (Talent), 120
+
+Hurrying, 205
 
 I
 
-,PSURYHG:DUS6HQVH7DOHQW ,PSURYHPHQWV ,QGHSHQGHQW7DUJHWLQJ7DOHQW ,QIXVHG.QRZOHGJH7DOHQW ,QLWLDWLYH ,QLWLDWLYH2UGHU ,QMXU\ ,QVDQLW\ ,QVSLUH:UDWK7DOHQW ,QWHOOLJHQFH ,QWHUDFWLRQ ,QWHUDFWLRQ6NLOOV ,QWRWKH-DZVRI+HOO7DOHQW ,QYHVWLJDWLRQ6NLOOV ,URQ'LVFLSOLQH7DOHQW ,URQ-DZ7DOHQW
+Improved Warp Sense (Talent), 120
+
+Improvements, 33
+
+Independent Targeting (Talent), 120
+
+Infused Knowledge (Talent), 120
+
+Initiative, 234, 235
+
+Initiative Order, 234
+
+Injury, 250
+
+Insanity, 278
+
+Inspire Wrath (Talent), 120
+
+Intelligence, 25
+
+Interaction, 275
+
+Interaction Skills, 94,275
+
+Into the Jaws of Hell (Talent), 120
+
+Investigation Skills, 94
+
+Iron Discipline (Talent), 120
+
+Iron Jaw (Talent), 121
 
 J
 
--DGHG7DOHQW -DPV -RLQLQJ6XVWDLQHG6TXDG0RGH$ELOLWLHV -XPSLQJDQG/HDSLQJ -XPSRU/HDS
+Jaded (Talent), 121
+
+Jams, 249
+
+Joining Sustained Squad Mode Abilities, 220
+
+Jumping and Leaping, 207
+
+Jump or Leap, 241
 
 <!-- page 396 -->
 
 K
 
-N
+Killing Strike (Talent), 121
 
-.LOOLQJ6WULNH7DOHQW .LOO0DUNHUV .QRFN'RZQ
+Kill Markers, 273
+
+Knock-Down, 241
 
 L
 
-O
+Last Man Standing (Talent), 121
 
-/DVW0DQ6WDQGLQJ7DOHQW /DV:HDSRQV /DXQFKHUV /HDS8S7DOHQW /LIWLQJ:HLJKW /LJKWLQJ /LJKWO\'DPDJHG /LJKWQLQJ$WWDFN7DOHQW /LJKWQLQJ5HIOH[HV7DOHQW /LJKW6OHHSHU7DOHQW /LWDQ\RI+DWH7DOHQW /RJLV,PSODQW7DOHQW /RQJ5DQJH /XPLQHQ%ODVW7DOHQW /XPLQHQ&KDUJH7DOHQW /XPLQHQ6KRFN7DOHQW
+Las Weapons, 149
 
-P
+Launchers, 152
+
+Leap Up (Talent), 121
+
+Lifting Weight, 208
+
+Lighting, 209
+
+Lightly Damaged, 262
+
+Lightning Attack (Talent), 121
+
+Lightning Reflexes (Talent), 121
+
+Light Sleeper (Talent), 121
+
+Litany of Hate (Talent), 121
+
+Logis Implant (Talent), 121
+
+Long Range, 248
+
+Luminen Blast (Talent), 121
+
+Luminen Charge (Talent), 122
+
+Luminen Shock (Talent), 122
 
 M
 
-0DFKLQDWRU$UUD\7DOHQW 0DJOHY*UDFH7DOHQW 0DJOHY7UDQVFHQGHQFH7DOHQW 0DJQLWXGH 0DQRHXYUH 0DUNVPDQ7DOHQW 0DUNVRI&KDRV 0DVWHU&KLUXUJHRQ7DOHQW 0DVWHU(QJLQVHHU7DOHQW 0DVWHU2UDWRU7DOHQW 0HFKDGHQGULWH8VH7DOHQW 0HGLWDWLRQ7DOHQW 0HOHH:HDSRQV 0HOHH:HDSRQ7UDLQLQJ7DOHQW 0HOWD:HDSRQV 0HQWDO5DJH7DOHQW 0LJKW\6KRW7DOHQW 0LPLF7DOHQW 0LVVLQJ 0LVVLRQ&RPSOLFDWLRQV 0LVVLRQ2EMHFWLYHV 0LVVLRQV 0LVVLRQVDQG'HWDLOHG([SHULHQFH 0RYH 0RYHPHQW 0RYHPHQWDQG(QYLURQPHQW 0RYHPHQW6NLOOV 0XOWLSOH$WWDFNV
+Machinator Array (Talent), 122
+
+Maglev Grace (Talent), 122
+
+Maglev Transcendence (Talent), 122
+
+Magnitude, 359
+
+Manoeuvre, 241
+
+Marksman (Talent), 122
+
+Marks of Chaos, 363
+
+Master Chirurgeon (Talent), 122
+
+Master Enginseer (Talent), 123
+
+Master Orator (Talent), 123
+
+Mechadendrite Use (Talent), 123
+
+Meditation (Talent), 123
+
+Melee Weapons, 153
+
+Melee Weapon Training (Talent), 123
+
+Melta Weapons, 148
+
+Mental Rage (Talent), 123
+
+Mighty Shot (Talent), 123
+
+Mimic (Talent), 123
+
+Missing, 248
+
+Mission Complications, 231
+
+Mission Objectives, 230
+
+Missions, 226
+
+Missions and Detailed Experience, 270
+
+Move, 241
+
+Movement, 27,205
+
+Movement and Environment, 206
+
+Movement Skills, 94
+
+Multiple Attacks, 241
+
+N
+
+Narrative Movement and Terrain, 205
+
+Narrative Time, 234
+
+Nerves of Steel (Talent), 123
+
+O
+
+Oath-taking (Missions), 228
+
+Objectives, 272
+
+Operator Skills, 94
+
+Opposed Tests, 203
+
+Orthoproxy (Talent), 123
+
+Other Warhammer 40,000 Roleplay Characters and
+
+Deathwatch, 34
+
+Overwatch, 241
+
+P
+
+Parry, 242
+
+Perception, 25
+
+Perils of the Warp, 186, 188
+
+Pinning, 248
+
+Plasma Weapons, 147
+
+Point Blank Range, 249
+
+Pooling Requisition, 273
+
+Power Armour, 160
+
+Power Armour History, 28,161
+
+Power Level, 185
+
+Power Weapons, 154
+
+Preparation (Missions), 227
+
+Prone, 249
+
+Psychic Phenomena, 187
+
+Psychic Powers, 180, 184, 185, 189
+
+Psy Ratings, 184
+
+Pushing Weight, 208
 
 R
 
+Rapid Reaction (Talent), 124
+
+Rapid Reload (Talent), 125
+
+Reactions, 236
+
+Ready, 242
+
+Relics, 167
+
+Reload, 242
+
+Renown, 139,232
+
+Renown Rewards, 270
+
+Requisition, 138,273
+
+Requisition & Warhammer 40,000 Roleplay, 34
+
+Resistance (Talent), 125
+
+Rewards, 232
+
+Righteous Fury, 245
+
+Roleplaying as a Space Marine, 35
+
+Rounds, 234
+
+Run, 243
+
+Running and Narrative Time, 206
+
+Running Horizontal Leaps, 207
+
+Running Vertical Jumps, 207
+
 S
 
-1DUUDWLYH0RYHPHQWDQG7HUUDLQ 1DUUDWLYH7LPH 1HUYHVRI6WHHO7DOHQW
-
-2DWKWDNLQJ0LVVLRQV 2EMHFWLYHV 2SHUDWRU6NLOOV 2SSRVHG7HVWV 2UWKRSUR[\7DOHQW 2WKHU:DUKDPPHU5ROHSOD\&KDUDFWHUVDQG 'HDWKZDWFK 2YHUZDWFK
-
-6FDWWHULQJ
+Scattering, 248
 
 <!-- page 397 -->
 
-6FKRODVWLF/RUH 6HOHFWD/HDGHU0LVVLRQV 6HPL$XWR%XUVW 6HUYRKDUQHVV,QWHJUDWLRQ7DOHQW 6KRRWLQJLQWR0HOHH&RPEDW 6KRUW5DQJH 6LPSOH&OLPEV 6L]H 6NLOODQG7DOHQW$GYDQFHV 6NLOO'HVFULSWLRQV 6NLOO*URXSV 6NLOO0DVWHU\ 6NLOO7HVWV 6OD\HURI'DHPRQV7DOHQW 6ROLG3URMHFWLOH:HDSRQV 6ROR0RGH 6ROR0RGH$ELOLWLHV 6RXQG&RQVWLWXWLRQ7DOHQW 6SDFH0DULQH$ELOLWLHV 6SDFH0DULQH,PSODQWV*DPH5XOHV 6SHFLDO,VVXH$PPXQLWLRQ 6SHFLDOLWLHV 6SUD\DQG3UD\ 6TXDG$FWLRQV 6TXDG/HDGHU 6TXDG0RGH 6TXDG0RGH$ELOLWLHV 6WDOZDUW'HIHQFH7DOHQW 6WDQGDUG$WWDFN 6WDQGLQJ+RUL]RQWDO/HDSV 6WDQGLQJ9HUWLFDO-XPSV 6WDQG0RXQW 6WDUWLQJ(TXLSPHQW 6WDWXV&RQGLWLRQV 6WUHQJWK 6WUXFWXUHG7LPH 6WXQ 6WXQQHG7DUJHWV 6XSSRUW5DQJH 6XSSUHVVLQJ)LUH 6XUSULVH 6XVWDLQLQJ3V\FKLF3RZHUV 6XVWDLQLQJ6TXDG0RGH$ELOLWLHV 6ZLPPLQJ
+Scholastic Lore, 101
 
-#### SPECIAL THANKS TO OUR PLAYTESTERS
+Select a Leader (Missions), 228
+
+Semi-Auto Burst, 242
+
+Servo-harness Integration (Talent), 125
+
+Shooting into Melee Combat, 247
+
+Short Range, 249
+
+Simple Climbs, 206
+
+Size, 249
+
+Skill and Talent Advances, 58
+
+Skill Descriptions, 94
+
+Skill Groups, 94
+
+Skill Mastery, 92
+
+Skill Tests, 202
+
+Slayer of Daemons (Talent), 126
+
+Solid Projectile Weapons, 149
+
+Solo Mode, 213
+
+Solo Mode Abilities, 215
+
+Sound Constitution (Talent), 126
+
+Space Marine Abilities, 36
+
+Space Marine Implants Game Rules, 36
+
+Special Issue Ammunition, 159
+
+Specialities, 26
+
+Spray and Pray, 245
+
+Squad Actions, 219
+
+Squad Leader, 211
+
+Squad Mode, 213
+
+Squad Mode Abilities, 219
+
+Stalwart Defence (Talent), 126
+
+Standard Attack, 242
+
+Standing Horizontal Leaps, 207
+
+Standing Vertical Jumps, 207
+
+Stand/Mount, 243
+
+Starting Equipment, 28
+
+Status Conditions, 243
+
+Strength, 25
+
+Structured Time, 234
+
+Stun, 243
+
+Stunned Targets, 249
+
+Support Range, 213
+
+Suppressing Fire, 243
+
+Surprise, 234,235
+
+Sustaining Psychic Powers, 186
+
+Sustaining Squad Mode Abilities, 220
+
+Swimming, 207
 
 T
 
-7DFWLFDO$GYDQFH 7DOHQW'HVFULSWLRQV 7DOHQW*URXSV 7DOHQW3UHUHTXLVLWHV 7HOHSDWK\'LVFLSOLQH 7HOHSDWK\3RZHUV 7HVW'LIILFXOW\ 7HVWV 7KH6KRFN7DEOH 7KURZLQJ*UHQDGHV 7KURZLQJ2EMHFWV 7RROV 7RXJKQHVV 7UDGLWLRQDO:HDSRQV 7UDLWV 7ULJJHULQJD'HPHDQRXU 7UXH*ULW7DOHQW 7XUQV 7ZR:HDSRQ)LJKWLQJ
+Tactical Advance, 243
+
+Talent Descriptions, 112
+
+Talent Groups, 108
+
+Talent Prerequisites, 108
+
+Telepathy Discipline, 189
+
+Telepathy Powers, 190
+
+Test Difficulty, 203
+
+Tests, 202
+
+The Shock Table, 277
+
+Throwing Grenades, 151
+
+Throwing Objects, 209
+
+Tools, 173
+
+Toughness, 25
+
+Traditional Weapons, 156
+
+Traits, 130
+
+Triggering a Demeanour, 32
+
+True Grit (Talent), 128
+
+Turns, 234
+
+Two-Weapon Fighting, 246
 
 U
 
-8QDUPHG&RPEDW 8QDZDUH7DUJHWV 8QFRQVFLRXVQHVV 8VHD6NLOO 8VHOHVV/LPE
+Unarmed Combat, 245
+
+Unaware Targets, 249
+
+Unconsciousness, 261
+
+Use a Skill, 243
+
+Useless Limb, 261
 
 V
 
+Vacuum, 261
+
 W
 
-:DUJHDU :HDSRQ-DP :HDSRQ6NLOO :HDSRQ6SHFLDO4XDOLWLHV :HDSRQ8SJUDGHV :HDWKHUDQG8QQDWXUDO&RQGLWLRQV :KDW<RX1HHGWR3OD\'HDWKZDWFK :KLUOZLQGRI'HDWK7DOHQW :LOOSRZHU :RXQGV
+Wargear, 171
+
+Weapon Jam, 249
+
+Weapon Skill, 25
+
+Weapon Special Qualities, 142
+
+Weapon Upgrades, 156
+
+Weather and Unnatural Conditions, 249
+
+What You Need to Play Deathwatch, 10
+
+Whirlwind of Death (Talent), 129
+
+Willpower, 25
+
+Wounds, 27,250
+
+#### SPECIAL THANKS TO OUR PLAYTESTERS
 
 “The Bolter & Chainsword Playtest Group” Matthew Hunt with Andrew Binsack, Ruben DeJong, Richard Galvez, Austin W. Hoffman, Anders Lang, Scott Mallinson and Ryan Powell “Bring the Noise” James Savage with Davie Gallacher, Thomas S. Ryan, and Stewart Strong, “Curious Pastimes” Paul Tucker with Colin Brook, Ben Cawkwell, Sarah Cawkwell, Edd Duggan, Liam Eyers, Alexander Lampson and James Littlewood “No Guts, No Glory” Sean Connor with Mathieu Booth, Nick Hodge, Stephen Pitson, Mark Smith, and Michael Thompson “Sons of a Rogue Trader” Robin Everett-McGuirl with Chris Brandmeier, Adam Hargraves, Peter Larotta, Bob Leuzarder, Matthew Robenhymer, and Nate Taylor “Veterans of a Psychic War” Benn Williams with Robert Adducci, Derick Adkins, Chris Doyscher, Chris Lancaster, John Ross, Aric Wieder, Rebecca Williams, and Eric Young, David Schumpert with David Hudock, Martin Linde, Adam Schumpert, and Pierre Wagenseil, Craig Williams with Chenoa Crabb, Stefan Elliot, Leonard Goulds, David Thatcher and Danica Zuks, “FFG Special Ops,” Kevin Childress, Tim Flanders, Tod Gelle, J. R. Godwin, James Hata, Mack Martin, Thaadd Powell, and Sam Stewart, plus extra thanks to Bo Hasle Buur and Gav Thorpe
 

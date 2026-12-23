@@ -562,6 +562,20 @@ OCR of tables drawn as images in the PDF (scripts/ocr_image_pages.py, scripts/oc
 | Peer (any) | 500 | Talent | Fel 30 |
 | Talented (Command) | 500 | Talent | — |
 
+## p70 | Deathwatch Apothecary Characteristic Advances
+
+| Characteristic | Simple | Intermediate | Trained | Expert |
+|---|---|---|---|---|
+| Weapon Skill | 200 | 500 | 1,000 | 1,500 |
+| Ballistic Skill | 500 | 1,000 | 1,500 | 2,000 |
+| Strength | 500 | 1,000 | 1,500 | 2,000 |
+| Toughness | 500 | 1,000 | 1,500 | 2,000 |
+| Agility | 500 | 1,000 | 1,500 | 2,000 |
+| Intelligence | 200 | 500 | 1,000 | 1,500 |
+| Perception | 200 | 500 | 1,000 | 1,500 |
+| Willpower | 500 | 1,000 | 1,500 | 2,000 |
+| Fellowship | 500 | 1,000 | 1,500 | 2,000 |
+
 ## p71 | Rank 2 Deathwatch Apothecary Advances
 
 | Advance | Cost | Type | Prerequisites |
@@ -627,6 +641,20 @@ OCR of tables drawn as images in the PDF (scripts/ocr_image_pages.py, scripts/oc
 | Precise Blow | 500 | Talent | WS 40, Sure Strike |
 | Sound Constitution | 1,000 | Talent | — |
 
+## p74 | Deathwatch Assault Marine Characteristic Advances
+
+| Characteristic | Simple | Intermediate | Trained | Expert |
+|---|---|---|---|---|
+| Weapon Skill | 200 | 500 | 1,000 | 1,500 |
+| Ballistic Skill | 750 | 1,500 | 2,000 | 5,000 |
+| Strength | 200 | 500 | 1,000 | 1,500 |
+| Toughness | 500 | 1,000 | 1,500 | 2,000 |
+| Agility | 200 | 500 | 1,000 | 1,500 |
+| Intelligence | 750 | 1,500 | 2,000 | 5,000 |
+| Perception | 200 | 500 | 1,000 | 1,500 |
+| Willpower | 750 | 1,500 | 2,000 | 5,000 |
+| Fellowship | 500 | 1,000 | 1,500 | 2,000 |
+
 ## p75 | Rank 3 Deathwatch Assault Marine Advances
 
 | Advance | Cost | Type | Prerequisites |
@@ -683,6 +711,20 @@ OCR of tables drawn as images in the PDF (scripts/ocr_image_pages.py, scripts/oc
 | Preternatural Speed | 1,000 | Talent | WS 40, Ag 50 |
 | Whirlwind of Death | 1,000 | Talent | — |
 
+## p78 | Deathwatch Devastator Marine Characteristic Advances
+
+| Characteristic | Simple | Intermediate | Trained | Expert |
+|---|---|---|---|---|
+| Weapon Skill | 750 | 1,500 | 2,000 | 5,000 |
+| Ballistic Skill | 200 | 500 | 1,000 | 1,500 |
+| Strength | 200 | 500 | 1,000 | 1,500 |
+| Toughness | 500 | 1,000 | 1,500 | 2,000 |
+| Agility | 750 | 1,500 | 2,000 | 5,000 |
+| Intelligence | 750 | 1,500 | 2,000 | 5,000 |
+| Perception | 200 | 500 | 1,000 | 1,500 |
+| Willpower | 500 | 1,000 | 1,500 | 2,000 |
+| Fellowship | 500 | 1,000 | 1,500 | 2,000 |
+
 ## p79 | Rank 3 Deathwatch Devastator Marine Advances
 
 | Advance | Cost | Type | Prerequisites |
@@ -731,6 +773,20 @@ OCR of tables drawn as images in the PDF (scripts/ocr_image_pages.py, scripts/oc
 | Tech-Use +20 | 800 | Skill | Tech-Use +10 |
 | Sound Constitution | 800 | Talent | — |
 | Swift Attack | 700 | Talent | WS 35 |
+
+## p82 | Deathwatch Librarian Characteristic Advances
+
+| Characteristic | Simple | Intermediate | Trained | Expert |
+|---|---|---|---|---|
+| Weapon Skill | 200 | 500 | 1,000 | 1,500 |
+| Ballistic Skill | 750 | 1,500 | 2,000 | 5,000 |
+| Strength | 500 | 1,000 | 1,500 | 2,000 |
+| Toughness | 500 | 1,000 | 1,500 | 2,000 |
+| Agility | 750 | 1,500 | 2,000 | 5,000 |
+| Intelligence | 200 | 500 | 1,000 | 1,500 |
+| Perception | 200 | 500 | 1,000 | 1,500 |
+| Willpower | 200 | 500 | 1,000 | 1,500 |
+| Fellowship | 750 | 1,500 | 2,000 | 5,000 |
 
 ## p83 | Rank 2 Deathwatch Librarian Advances
 
@@ -828,6 +884,20 @@ OCR of tables drawn as images in the PDF (scripts/ocr_image_pages.py, scripts/oc
 
 *See Chapter 6: Psychic Powers
 
+## p86 | Deathwatch Tactical Marine Characteristic Advances
+
+| Characteristic | Simple | Intermediate | Trained | Expert |
+|---|---|---|---|---|
+| Weapon Skill | 500 | 1,000 | 1,500 | 2,000 |
+| Ballistic Skill | 500 | 1,000 | 1,500 | 2,000 |
+| Strength | 500 | 1,000 | 1,500 | 2,000 |
+| Toughness | 500 | 1,000 | 1,500 | 2,000 |
+| Agility | 500 | 1,000 | 1,500 | 2,000 |
+| Intelligence | 500 | 1,000 | 1,500 | 2,000 |
+| Perception | 500 | 1,000 | 1,500 | 2,000 |
+| Willpower | 200 | 500 | 1,000 | 1,500 |
+| Fellowship | 200 | 500 | 1,000 | 1,500 |
+
 ## p87 | Rank 3 Deathwatch Tactical Marine Advances
 
 | Advance | Cost | Type | Prerequisites |
@@ -879,6 +949,20 @@ OCR of tables drawn as images in the PDF (scripts/ocr_image_pages.py, scripts/oc
 | Eye of Vengeance | 1,000 | Talent | BS 50 |
 | Gunslinger | 1,000 | Talent | BS 40, Two-weapon Wielder (Ballistic) |
 | Stalwart Defence | 800 | Talent | — |
+
+## p90 | Deathwatch Techmarine Characteristic Advances
+
+| Characteristic | Simple | Intermediate | Trained | Expert |
+|---|---|---|---|---|
+| Weapon Skill | 500 | 1,000 | 1,500 | 2,000 |
+| Ballistic Skill | 500 | 1,000 | 1,500 | 2,000 |
+| Strength | 200 | 500 | 1,000 | 1,500 |
+| Toughness | 200 | 500 | 1,000 | 1,500 |
+| Agility | 750 | 1,500 | 2,000 | 5,000 |
+| Intelligence | 200 | 500 | 1,000 | 1,500 |
+| Perception | 500 | 1,000 | 1,500 | 2,000 |
+| Willpower | 750 | 1,500 | 2,000 | 5,000 |
+| Fellowship | 750 | 1,500 | 2,000 | 5,000 |
 
 ## p91 | Rank 3 Deathwatch Techmarine Advances
 
@@ -1209,6 +1293,16 @@ OCR of tables drawn as images in the PDF (scripts/ocr_image_pages.py, scripts/oc
 
 † Denotes talent group.
 
+## p123 | Luminen Charge Difficulty
+
+| Difficulty | Example |
+|---|---|
+| Ordinary (+10) | Simple Power Cell, Illuminator |
+| Challenging (+0) | Weapon Charge Pack, Data Slate, Bridge Terminal |
+| Difficult (–10) | Hotshot Charge Pack, Shuttle Electronics, Servo-Skull |
+| Hard (–20) | Lascannon Charge Pack, Servitor, Bridge Hololith |
+| Very Hard (–30) | Ship’s Cogitator Core, Reactor Machine Spirit, Xenos Tech |
+
 ## p127 | Table 4–2: Signature Wargear (Master)
 
 | Effect | Applies to |
@@ -1343,6 +1437,14 @@ OCR of tables drawn as images in the PDF (scripts/ocr_image_pages.py, scripts/oc
 | 9 | Bring Death from Afar: Borne into service amidst great sieges, this armour has become accustomed to the arduous duty of brandishing heavy weapons. Whether it is the continuous impacts that come with keeping a heavy bolter steadily firing on target, or the raw power required to withstand the ferocious effect of firing a plasma cannon, this armour never fails under stress. While wearing this armour, the wearer never suffers any penalties for moving and firing with a pistol-or basic-class weapon on semi-or fully automatic fire (see pages 239 and 242). Additionally, the wearer may count any heavy weapon he wields as a basic weapon for the purposes of moving and firing on semi-or fully-automatic fire. |
 | 10 | To forget is to forgive. Forget nothing: Each bearer of this armour has inscribed it with an oath of vengeance against those who have offended the Emperor in some way. Some inscriptions revile a single name, while some condemn entire races of Xenos or planetary populations. Each successive bearer considers it a matter of honour to exact the Emperor’s Vengeance upon the offender and considers it his solemn duty to put right as many of the wrongs as possible. Once the offender has been punished, his name is left as an example to others. Gain the Hatred (choose one) Talent. |
 
+## p164 | Table 5–13: Power Unit Critical Effects
+
+| Critical Damage | Result |
+|---|---|
+| 1–3 | Unaffected: The power unit continues functioning normally. |
+| 4–5 | Damaged: The power flow is diminished, causing system failures and difficulty moving. All benefits granted by the armour (except its inherent AP) are lost. All physical actions suffer a –10 penalty. Decrease Base Movement by 2. |
+| 6+ | Unpowered: The suit completely shuts down. All benefits granted by the armour including History (but not its inherent AP) are lost. The wearer must make an Arduous (—40) Strength Test to simply move. If he passes the test, his Base Movement is still reduced to 1, and all physical actions suffer a –30 penalty. |
+
 ## p179 | Table 5–21: Cybernetic Replacement Craftsmanship
 
 | Renown Rating | Craftsmanship |
@@ -1417,6 +1519,15 @@ OCR of tables drawn as images in the PDF (scripts/ocr_image_pages.py, scripts/oc
 | Mind Probe | 750 | Mind Scan |
 | Mind Scan | 500 | Long-range Telepathy |
 | Short-range Telepathy | 500 | — |
+
+## p191 | Astrotelepathy Range
+
+| Psy Rating | Result |
+|---|---|
+| Psy Rating 1–3 | The message can reach out to a recipient in the same system. |
+| Psy Rating 4–6 | The message can reach out to a recipient in the same sub-sector. |
+| Psy Rating 7–9 | The message can reach out to a recipient in the same sector. |
+| Psy Rating 10+ | The message can reach out to a recipient in an adjacent sector. |
 
 ## p192 | Table 6–4: Mind Probe
 
@@ -2257,3 +2368,14 @@ Roll a d100 and add +10 for every Degree of Failure.
 | Pulse Rifle | Basic | 150m | S/2/4 | 2d10+2 E | 4 | 36 | Half | Gyro-stabilised |
 | Pulse Carbine | Basic | 60m | S/-/3 | 2d10+2 E | 4 | 24 | Full | Gyro-stabilised |
 | Pulse Pistol | Pistol | 30m | S/2/- | 2d10+2 E | 4 | 16 | Half | — |
+
+## p386 | Random Encounters
+
+| Total Score | Encounter |
+|---|---|
+| 01–30 | No encounter |
+| 31–50 | 2d5 Termagants set up an ambush ahead of the Kill-team |
+| 51–70 | 1d5–2 Shrikes (minimum 1) attack from the sky (exterior) or 1d5+2 Hormagaunts attack from the shadows (interior) |
+| 71–110 | 1d5 Shrikes sweep down from the sky (exterior) or 2d5 Hormagaunts close in for the kill (interior) |
+| 111–130 | 2d5 Shrikes attack, surrounding the Kill-team and attacking from all sides |
+| 131+ | A major Tyranid splinter swarm descends upon the Kill-team’s current location. The Kill-team may make Routine (+10) Awareness tests to detect its approach minutes before it arrives. This swarm comprises of a Horde attack containing Termagants or Hormagaunts led by a brood of three Tyranid Warriors. If this attack occurs during the last hour of the countdown, or when the Kill-team is retreating towards the extraction point, the attacking force is led by a Hive Tyrant instead (see page 370). |

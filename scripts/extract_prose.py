@@ -660,6 +660,40 @@ def ocr_tables(slug: str) -> dict[int, list[str]]:
     return out
 
 
+def ocr_text(slug: str) -> dict[int, str]:
+    """{page: text} from data/ocr_text/SLUG.md (scripts/ocr_text.py)."""
+    f = Path(__file__).resolve().parent.parent / "data" / "ocr_text" / f"{slug}.md"
+    return {int(m[1]): m[2].strip()
+            for m in re.finditer(r"(?ms)^## p(\d+)\n(.*?)(?=^## p|\Z)", f.read_text() if f.exists() else "")}
+
+
+def drop_scrambled(text: str, right: str) -> str:
+    """Remove the paragraphs that are `right` in a font without a character map: letters shifted by a fixed amount.
+    A paragraph goes only when shifting it back gives text found in `right`."""
+    def grams(s):
+        s = re.sub(r"[^a-z]", "", s.lower())
+        return {s[i:i + 4] for i in range(len(s) - 3)}
+    have, keep = grams(right), []
+    # a title can have its pieces out of order as well: compare its letters only
+    titles = {"".join(sorted(re.sub(r"[^a-z]", "", t.lower()))) for t in re.findall(r"(?m)^#+ (.+)$", right)}
+    for q in text.split("\n\n"):
+        body = q.lstrip("# ")
+        hit = False
+        if re.search(r"[A-Z][$&'(*+,%][A-Z]{4}", body):        # only some of its words are scrambled
+            g = set()
+            for w in body.split():
+                g |= max(grams(w), grams("".join(chr(ord(c) + 29) if ord(c) < 98 else "" for c in w)), key=lambda s: len(s & have))
+            hit = len(g) >= 20 and len(g & have) / len(g) > 0.6
+        for n in (29, -2):
+            back = "".join(chr(ord(c) + n) if 32 < ord(c) + n < 127 else "" for c in body if not c.isspace())
+            g = grams(back)
+            hit |= "".join(sorted(re.sub(r"[^a-z]", "", back.lower()))) in titles
+            hit |= len(g) >= 4 and len(g & have) / len(g) > 0.6
+        if not hit:
+            keep.append(q)
+    return "\n\n".join(keep)
+
+
 def extract_book(job: dict) -> dict:
     import fitz
     src, out_md, rel = Path(job["src"]), Path(job["out_md"]), job["rel"]
@@ -741,6 +775,16 @@ def extract_book(job: dict) -> dict:
             ordered = [b for b in ordered if "table" in b or b.get("lines")]
             page_texts.append("\n\n".join(x for x in (render_block(b, body, body_font, page_tables) for b in ordered)
                                           if x))
+        for pno, right in ocr_text(job["slug"]).items():      # boxes whose text layer is scrambled or an image
+            if right.startswith("<!-- whole page -->"):
+                page_texts[pno - 1] = right.split("-->", 1)[1].strip()
+                continue
+            if right.startswith("<!-- before own text -->"):        # index entries, then the readable rest
+                right = right.split("-->", 1)[1].strip()
+                own = [q for q in drop_scrambled(page_texts[pno - 1], right).split("\n\n") if len(q.strip()) > 1]
+                page_texts[pno - 1] = "\n\n".join([right, *own])
+                continue
+            page_texts[pno - 1] = "\n\n".join(x for x in [drop_scrambled(page_texts[pno - 1], right), right] if x)
         for pno, tables in ocr_tables(job["slug"]).items():      # tables drawn as images: at the end of their page
             page_texts[pno - 1] = "\n\n".join(x for x in [page_texts[pno - 1], *tables] if x)
         totals["tables_rendered"] = sum(len(v) for v in tables_by_page.values())
