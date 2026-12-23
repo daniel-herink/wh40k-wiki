@@ -49,7 +49,17 @@ _Source: RT The Fringe is Yours, p. 42_
 
 ## Characteristic advances
 
-_The source gives no table of characteristic costs for this career._
+| Characteristic | Simple | Intermediate | Trained | Expert |
+|---|---|---|---|---|
+| Weapon Skill | 500 | 750 | 1,000 | 2,500 |
+| Ballistic Skill | 100 | 250 | 500 | 750 |
+| Strength | 500 | 750 | 1,000 | 2,500 |
+| Toughness | 250 | 500 | 750 | 1,000 |
+| Agility | 100 | 250 | 500 | 750 |
+| Intelligence | 250 | 500 | 750 | 1,000 |
+| Perception | 250 | 500 | 750 | 1,000 |
+| Willpower | 100 | 250 | 500 | 750 |
+| Fellowship | 250 | 500 | 750 | 1,000 |
 
 ## Ranks
 
@@ -150,7 +160,7 @@ Rank 4, 13,000–16,999 xp.
 | [Thrown Weapon Training (Universal)](../talents/thrown-weapon-training.md) | 500 | Talent | — |
 | [Exotic Weapon Training (Choose One)](../talents/exotic-weapon-training.md) | 500 | Talent | — |
 | [Tank Hunter](../talents/tank-hunter.md) | 500 | Talent | BS 40 |
-| Gravity Wave Projector | 500 | Talent | — |
+| [Gravity Wave Projector](../talents/gravity-wave-projection.md) | 500 | Talent | — |
 
 ### Rank 5
 

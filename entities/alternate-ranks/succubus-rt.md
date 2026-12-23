@@ -19,10 +19,6 @@ sources:
 
 Ruling elite of the Wych Cults, the Succubi are in charge of making their Wych cults the best in Commorragh. While the Archons and Dracons prefer the subtle twist of the political knife, the Succubi meet in duels and combat, finding a decapitating strike far more convenient. A Succubus must always be watchful, for she “shares” power with other Succubi, who are always ready to upstage their superior.
 
-On the battlefield, the Succubus is untouchable. In the cadence of melee combat, she is even more so. The Succubus gains an innate PR50 shield that cannot overload, which represents mad dodging skills. This does NOT count as an actual dodge / parry, and may be taken in addition to regular reactions. This increases to PR65 in close combat.
-
-By exploiting the weaknesses her enemies show, the Succubus proves she was the correct one in the argument. The Succubus adds her Perception bonus to Melee Weapon Penetration. This bonus is factored in AFTER any Razor Sharp or other penetration-altering effects.
-
 ## Requirements
 
 **Required Career:** Drukhari Wych
@@ -30,6 +26,8 @@ By exploiting the weaknesses her enemies show, the Succubus proves she was the c
 **Alternate Rank:** 6 (21,000xp or higher)
 
 Careers: [Wych](../careers/wych-rt.md).
+
+Talents and traits introduced here: [Quicksilver Dodge](../talents/quicksilver-dodge.md), [Penetrating Blade](../talents/penetrating-blade.md).
 
 ## Advances
 

@@ -48,7 +48,7 @@ Talents and traits introduced here: [Sicarius Tutoring](../talents/sicarius-tuto
 | [Hip Shooting](../talents/hip-shooting.md) | 200 | Talent | BS 40, Ag 40 |
 | [Minor Psychic Power (x2)](../talents/minor-psychic-power.md) | 200 | Talent | — |
 | [Resistance (Fear)](../talents/resistance.md) | 200 | Talent | — |
-| Sicarius Training | 200 | Talent | — |
+| [Sicarius Training](../talents/sicarius-tutoring.md) | 200 | Talent | — |
 | [Psy-Rating 1](../talents/psy-rating.md) | 300 | Talent | — |
 
 _Source: DH1 Daemon Hunter, p. 55, 56_

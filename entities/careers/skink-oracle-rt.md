@@ -49,7 +49,17 @@ _Source: RT The Fringe is Yours, p. 27_
 
 ## Characteristic advances
 
-_The source gives no table of characteristic costs for this career._
+| Characteristic | Simple | Intermediate | Trained | Expert |
+|---|---|---|---|---|
+| Weapon Skill | 500 | 750 | 1,000 | 2,500 |
+| Ballistic Skill | 500 | 750 | 1,000 | 2,500 |
+| Strength | 250 | 500 | 750 | 1,000 |
+| Toughness | 500 | 750 | 1,000 | 2,500 |
+| Agility | 250 | 500 | 750 | 1,000 |
+| Intelligence | 100 | 250 | 500 | 750 |
+| Perception | 250 | 500 | 750 | 1,000 |
+| Willpower | 100 | 250 | 500 | 750 |
+| Fellowship | 250 | 500 | 750 | 1,000 |
 
 ## Ranks
 
@@ -71,7 +81,7 @@ Rank 1, 5,000–6,999 xp.
 | [Psychic Technique](../talents/psychic-technique.md) | 300 | Talent | — |
 | [Resistance (Heat)](../talents/resistance.md) | 300 | Talent | — |
 | [Exotic Weapon Training ( Choose One )](../talents/exotic-weapon-training.md) | 500 | Talent | — |
-| Discipline of the Old Ones | 500 | Talent | — |
+| [Discipline of the Old Ones](../talents/disciplines-of-the-old-ones.md) | 500 | Talent | — |
 
 ### Rank 2
 
@@ -179,7 +189,7 @@ Rank 5, 17,000–20,999 xp.
 | [Infused Knowledge](../talents/infused-knowledge.md) | 500 | Talent | — |
 | [Basic Weapon Training (Primitive)](../talents/basic-weapon-training.md) | 500 | Talent | — |
 | [Psy Rating (6)](../talents/psy-rating.md) | 500 | Talent | — |
-| Discipline of the Old Ones | 500 | Talent | — |
+| [Discipline of the Old Ones](../talents/disciplines-of-the-old-ones.md) | 500 | Talent | — |
 
 ### Rank 6
 

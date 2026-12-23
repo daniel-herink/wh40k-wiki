@@ -27,9 +27,10 @@ CHAPTERS = {"Black Templars", "Blood Angels", "Dark Angels", "Space Wolves", "St
 CELLS = {"Hereticus Retinue", "Firebrands", "Iron Evangelists", "Sanction Wardens", "Deferred Executions", "Hive Gang",
          "Interdepartmental Co-operation", "Task Force", "Carta Extremis Hunters", "Reliquary Retrieval Strike Team",
          "Scholariate Fatestalkers", "Ordo Malleus Retinue"}
-ELITE = {"Verminspeaker", "Haarlock Legacy Survivor", "Red Redemptionist", "Nascent Psyker", "Cistron", "Sworn Radical",
+ELITE = {"Verminspeaker", "Red Redemptionist", "Nascent Psyker", "Cistron", "Sworn Radical",
          "Mark of the Phaenonite", "Agent of the Throne", "Glimpse From Beyond", "Cybork", "Archmagos", "Imperial Knight"}
 NAMES = {"Frateris Miliitia": "Frateris Militia", "Suffering marshal": "Suffering Marshal", "Codex": "Codex Chapters",
+         "Haarlock Legacy Survivor": "Survivor of the Red Cages",
          "Acuitor Mech Assassin": "Acuitor Mech-Assassin", "Agent of the Lords Dragon": "Agent of the Lords Dragon",
          "Colchite Servo Master": "Colchite Servo-Master", "Glimpse From Beyond": "Glimpse from Beyond"}
 # heading as printed (letters only) where it differs from the table's title
@@ -45,6 +46,31 @@ LABEL = r"(?:Required Careers?|Required Experience|Required Spent Experience|Alt
         r"Starting (?:Skills|Talents|Traits|Gear|Equipment|Wealth)|Monthly Income|Income|Equipment|Issued Gear|Note|" \
         r"Characteristic Advancements|Additional Requirements)"
 NEED = re.compile(r"(?:Required Careers?|Required Experience|Required Spent Experience|Restrictions?|Requirements?|Induction Cost|Advance Cost)\s*:")
+# packages without an advance table: book -> (name, first page, last page, heading where the entry ends)
+NO_TABLE = {
+    "dw-firstfounding": [("Librarian Dreadnought", 43, 43, None)],
+    "dw-honourthechapter": [("Emperor’s Champion", 14, 15, None)],
+    "dh1-the-inquisitor-s-handbook": [("Cybernetic Resurrection", 88, 88, None)],
+    "dh1-the-radical-s-handbook": [("Daemon Vessel", 67, 69, "daemonictalents")],
+    "dh1-the-lathe-worlds": [("Discordant", 55, 56, "ontherun")],
+    "rt-the-navis-primer": [("Hexicar", 84, 84, None), ("Void-Mad Prophet", 85, 85, None), ("Untouchable", 85, 86, None)],
+    "rt-intothestorm": [("Rite of Duplessence", 107, 108, None), ("Sanctioned Xenos", 108, 109, "9ogue")],
+    "rt-the-fringe-is-yours": [("C’tand Master", 78, 80, None)],
+}
+# entries that go on after the page of their table: (last page, heading where they end)
+LAST = {("dw-ritesofbattle", "Black Shield"): (104, None), ("dw-ritesofbattle", "Deathwatch Dreadnought"): (113, None),
+        ("dw-ritesofbattle", "Deathwatch Kill-Marine"): (126, None), ("dw-ritesofbattle", "Deathwatch Watch Captain"): (130, None),
+        ("dw-outerreach", "Dead Station Vigilant"): (31, None), ("dw-firstfounding", "Furioso Dreadnought"): (43, None),
+        ("dh1-the-lathe-worlds", "Calixian Malatek"): (39, None), ("rt-the-fringe-is-yours", "Magos Dominus"): (82, None),
+        ("rt-the-fringe-is-yours", "Archmagos"): (84, None), ("rt-the-fringe-is-yours", "Imperial Knight"): (105, None),
+        ("rt-the-fringe-is-yours", "Shas’o High Commander"): (56, None), ("rt-the-fringe-is-yours", "Kor’o Supreme Admiral"): (58, None)}
+# paragraphs the column layout tore apart: entry -> (start of the second half, start of the first half)
+JOINS = {"Arch Exorcist": ("the servants of the archenemy", "The senior members"), "Calixian Xeno-Arcanist": ("the Imperium’s ban", "from alien races"),
+         "Deathwing Terminator": ("stage of each mission", "The Dark Angels are known"), "Feral Warrior": ("regiments are quickly", "While the unnumbered"),
+         "Reclaimator": ("of breaker-ships", "In the Calixis Sector, Reclaimators"), "Xenographer": ("heart of an Ork", "Arch-Militant intends"),
+         "Dead Station Vigilant": ("and methods of such attacks", "Members of the Dead Cabal must"),
+         "Untouchable": ("other such august agencies", "A handful of extremely rare")}
+CAPITAL = {"t began with a single Missionary": "I", "n the treacherous Koronus Expanse": "I"}       # drop capital missing in the text layer
 # words of a "Required Career" line -> careers of that line
 ALSO = {"rt": {"Tau Fire Warrior": ["Fire Warrior"], "Any Dark Eldar": ["Kabalite Warrior", "Wych"], "Ork Freeboota": ["Ork Freebooter"],
                "Path of the Seer": ["Path of the Seer"]},
@@ -95,6 +121,8 @@ def collect(manifest, raw, on_career_pages):
                  else "elite-advance" if raw_name in ELITE else "advanced-speciality" if r["line"] == "dw" else "alternate-rank",
                  "chars": [c for c in tables if c["kind"] == "characteristics" and 0 <= t["page"] - c["page"] <= 1
                            and key(short)[:9] in key(c["title"])]}
+            if raw_name == "Haarlock Legacy Survivor":
+                e["kind"] = "campaign-package"
             if r["slug"] == "dw-ritesofbattle" and 41 <= t["page"] <= 43:
                 e["kind"] = "custom-chapter"
             if e["kind"] not in ("chapter-advances", "custom-chapter"):
@@ -113,17 +141,36 @@ def collect(manifest, raw, on_career_pages):
                     raise SystemExit(f"{r['slug']}: no heading for {raw_name!r} (table p{t['page']})")
                 e["at"] = hit[0]
             found.append(e)
+        for name, first, last, stop in NO_TABLE.get(r["slug"], []):
+            at = next((n for n, (p, x) in enumerate(paras) if first <= p <= last and x.startswith("#") and letters(x).removeprefix("the").removesuffix("s")
+                       == letters(name).removesuffix("s")), None)
+            if at is None:
+                raise SystemExit(f"{r['slug']}: no heading for {name!r}")
+            found.append({"name": name.replace("’", "'"), "key": name, "book": r, "table": None, "at": at, "chars": [], "last": (last, stop),
+                          "kind": "advanced-speciality" if r["line"] == "dw" else "elite-advance"})
         order = sorted(e["at"] for e in found if e["at"] is not None)
         for e in found:
             e["paras"] = []
             if e["at"] is not None:
                 nxt = next((n for n in order if n > e["at"]), len(paras))
-                last = e["table"]["page"]
+                last, stop_at = e.get("last") or LAST.get((r["slug"], e["key"])) or (e["table"]["page"], None)
                 mine = [(p, x) for p, x in paras[e["at"]:nxt] if p <= last]
                 if not any(NEED.search(x) for _, x in mine):         # the requirements stand on the page after the table
                     mine = [(p, x) for p, x in paras[e["at"]:nxt] if p <= last + 1]
                 stop = next((n for n, (_, x) in enumerate(mine) if re.match(r"(?i)#+ (additional rules|player handout)", x)), None)
+                if stop_at:
+                    stop = next((n for n, (_, x) in enumerate(mine) if n and x.startswith("#") and letters(x).startswith(stop_at)), None)
+                    if stop is None:
+                        raise SystemExit(f"{e['key']}: end {stop_at!r} not found")
                 e["paras"] = mine[:stop]
+                if e["key"] in JOINS:
+                    b, a = (next(n for n, (_, x) in enumerate(e["paras"]) if x.startswith(w)) for w in JOINS[e["key"]])
+                    e["paras"][a] = (e["paras"][a][0], e["paras"][a][1] + " " + e["paras"][b][1])
+                    del e["paras"][b]
+                e["paras"] = [(p, next((c + x for w, c in CAPITAL.items() if x.startswith(w)), x)) for p, x in e["paras"]]
+                if e["kind"] == "campaign-package":             # the rules for using such a package stand on the page before
+                    n = next(n for n, (_, x) in enumerate(paras) if x.startswith("#") and letters(x) == "usingelitecampaignpackages")
+                    e["paras"] += [(paras[n][0], "#### How the package is used"), paras[n + 1]]
         # the Ludmillan Dictates (Red Redemptionist) are printed at the foot of the page where Nascent Psyker begins
         red, psy = (next((e for e in found if e["key"] == k), None) for k in ("Red Redemptionist", "Nascent Psyker"))
         if red and psy:
@@ -132,7 +179,7 @@ def collect(manifest, raw, on_career_pages):
             red["paras"] = red["paras"] + psy["paras"][at:end]
             psy["paras"] = psy["paras"][:at] + psy["paras"][end:]
         for e in found:
-            e["pages"] = sorted({p for p, _ in e["paras"]} | {e["table"]["page"]} | {c["page"] for c in e["chars"]})
+            e["pages"] = sorted({p for p, _ in e["paras"]} | ({e["table"]["page"]} if e["table"] else set()) | {c["page"] for c in e["chars"]})
         out += found
     return out
 
@@ -193,6 +240,8 @@ def body_of(e, talents):
         if x.startswith(("<!--", "|")) or re.match(r"(Advance|Name) Cost\b|Characteristic Simple", x) \
                 or re.search(r"Advances?$|Advancement$", x) and len(x) < 80:
             continue
+        if re.fullmatch(r"[A-Z][A-Z ’'-]{5,40}", x) and key(x) in talents.at:       # a talent's name without a heading (The Fringe is Yours)
+            x = "#### " + x
         if x.startswith("#"):
             h = x.lstrip("# ")
             bare = re.sub(r"(?i)^(new )?(talent|trait)s?:\s*|\s*\((exarch )?(talent|trait)\)", "", h)
@@ -256,19 +305,21 @@ def main() -> int:
     talents, today = Talents(args.out), dt.date.today().isoformat()
     used, titles = career_tables(args.out)
     entries = collect(args.manifest, args.raw_dir, used)
-    taken = {f.stem for f in args.out.rglob("*.md") if f.parent.name != "alternate-ranks"}
+    taken = {f.stem for f in args.out.rglob("*.md") if f.parent.name not in ("alternate-ranks", "campaign-packages")}
     custom = [e for e in entries if e["kind"] == "custom-chapter"]
     entries = [e for e in entries if e["kind"] != "custom-chapter"]
     give_titles(entries, taken)
-    folder = args.out / "alternate-ranks"
-    previous = snapshot([folder])
-    shutil.rmtree(folder, ignore_errors=True)
+    previous = snapshot([args.out / "alternate-ranks", args.out / "campaign-packages"])
+    for d in ("alternate-ranks", "campaign-packages"):
+        shutil.rmtree(args.out / d, ignore_errors=True)
     review = []
 
     def write(title, slug, kind, r, pages, body):
         fan = r["authority"] == "fan"
         label = source_label({"slug": r["slug"], "line": r["line"]}, meta)
-        head = ["---", f"title: {json.dumps(title, ensure_ascii=False)}", f"slug: {slug}", "type: alternate-rank", f"created: {today}",
+        campaign = kind == "campaign-package"
+        folder = args.out / ("campaign-packages" if campaign else "alternate-ranks")
+        head = ["---", f"title: {json.dumps(title, ensure_ascii=False)}", f"slug: {slug}", f"type: {'campaign-package' if campaign else 'alternate-rank'}", f"created: {today}",
                 f"updated: {today}", f"lines: [{r['line']}]", f"tags: [{kind}, line-{r['line']}{', fan-made' if fan else ''}]"]
         head += (["authority: fan"] if fan else []) + ["sources:"] + [f'  - "{r["line"]}/{r["slug"]} p{p}"' for p in pages]
         head += ["---", "", f"# {title}", ""]
@@ -282,27 +333,45 @@ def main() -> int:
 
     for e in entries:
         r, body = e["book"], []
+        if e["kind"] == "campaign-package":
+            body += ["An Elite Campaign Package, tied to the adventure Tattered Fates (The Haarlock Legacy, part 1): open to Acolytes who survive it, at no xp cost, "
+                     "and to new characters who join the campaign after it.", ""]
         if e["kind"] == "chapter-advances":
             body += ["For Space Marines of this Chapter, whatever their Speciality. See also the "
                      "[Space Marine and Deathwatch advances](../careers/space-marine-advances-dw.md).", ""]
+            modes = f"{slugify(e['name'].removesuffix(' Chapters'))}-solo-and-squad-mode-abilities-dw.md"
+            if (args.out / "mode-abilities" / modes).exists():
+                body += [f"Solo and Squad Mode abilities: [{e['name']}](../mode-abilities/{modes}).", ""]
         desc, need, sections, links = body_of(e, talents)
         names = careers_of(e, titles)
         if desc:
             body += ["## Description", ""] + [z for x in description(desc, re.compile(r"$^")) for z in (x, "")]
-        if e["kind"] != "chapter-advances":
+        if e["kind"] not in ("chapter-advances", "campaign-package"):
             body += ["## Requirements", ""]
             body += [z for x in need for z in (x, "")] if need else ["_None found in the source text._", ""]
             if not need:
-                review.append(f"no requirements: {r['slug']} p{e['table']['page']} {e['name']}")
+                review.append(f"no requirements: {r['slug']} p{e['pages'][-1]} {e['name']}")
         if names:
             body += ["Careers: " + ", ".join(f"[{n}](../careers/{slugify(titles[r['line']][n])}.md)" for n in names) + ".", ""]
         if links:
             body += ["Talents and traits introduced here: " + ", ".join(f"[{n}]({to})" for n, to in links) + ".", ""]
         for h, xs in sections:
+            if re.match(r"(?i)ws bs s t ag int", h):           # characteristics row: "(14) * * 70 –– 35 * * * *" (Unnatural bonus above S)
+                v = re.sub(r"[()]", "", xs[0]).split()
+                bonus, v = v[0], v[1:]
+                v[2] = f"{v[2]} ({bonus})"
+                if len(v) != 9:
+                    raise SystemExit(f"{e['name']}: profile {xs[0]!r}")
+                body += ["## Profile", "", "| WS | BS | S | T | Ag | Int | Per | WP | Fel |", "|" + "---|" * 9,
+                         "| " + " | ".join(z.replace("*", "\\*").replace("––", "–") for z in v) + " |", "", "\\* Uses the pilot's own characteristics. The number in brackets is the Strength Bonus (Unnatural Strength).", ""]
+                continue
             body += [f"## {h}", ""] + [z for x in xs for z in (x, "")]
         for c in e["chars"]:
             body += ["## Characteristic advances", ""] + characteristic_table(c) + [""]
-        body += ["## Advances", ""] + advance_table(e["table"], talents, e["title"]) + [""]
+        if e["table"]:
+            body += ["## Advances", ""] + advance_table(e["table"], talents, e["title"]) + [""]
+        else:
+            body += ["_This package has no advance table of its own._", ""]
         write(e["title"], e["slug"], e["kind"], r, e["pages"], body)
     if custom:
         body = ["Advance tables for a Chapter of the players' own making (Rites of Battle, custom Chapter creation).", ""]

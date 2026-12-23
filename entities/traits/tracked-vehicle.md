@@ -3,7 +3,7 @@ title: "Tracked Vehicle"
 slug: tracked-vehicle
 type: trait
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [ow, dh2]
 tags: [trait, vehicle-trait, line-ow, line-dh2]
 sources:
@@ -24,7 +24,12 @@ Applies to: vehicles.
 
 ## Rules text
 
-The following rules apply to Tracked Vehicles: • Vehicles with the Tracked Vehicle Trait suffer a –10 penalty to all Tests involving Manoeuvrability. • Vehicles with the Tracked Vehicle Trait gain a +10 bonus to all Tests involving Difficult Terrain. • To represent their more robust nature, whenever a vehicle with the Tracked Vehicle Trait suffers Critical Damage to its Motive Systems that results in the vehicle being slowed, the result of the roll to determine how much Tactical Speed is lost is halved (rounded down). • The motive systems of vehicles with the Tracked Vehicle Trait are often far more complex than simple wheeled mechanisms, and therefore repairing Critical Damage to the vehicle’s Motive Systems, as well as any lasting Motive System damage (such as Motive Systems Damaged, Motive Systems Crippled, etc.) takes twice as long as normal (see Repairing Vehicles on page 281).
+The following rules apply to Tracked Vehicles:
+
+- Vehicles with the Tracked Vehicle Trait suffer a –10 penalty to all Tests involving Manoeuvrability.
+- Vehicles with the Tracked Vehicle Trait gain a +10 bonus to all Tests involving Difficult Terrain.
+- To represent their more robust nature, whenever a vehicle with the Tracked Vehicle Trait suffers Critical Damage to its Motive Systems that results in the vehicle being slowed, the result of the roll to determine how much Tactical Speed is lost is halved (rounded down).
+- The motive systems of vehicles with the Tracked Vehicle Trait are often far more complex than simple wheeled mechanisms, and therefore repairing Critical Damage to the vehicle’s Motive Systems, as well as any lasting Motive System damage (such as Motive Systems Damaged, Motive Systems Crippled, etc.) takes twice as long as normal (see Repairing Vehicles on page 281).
 
 _Source: OW Core Rulebook, p. 215_
 

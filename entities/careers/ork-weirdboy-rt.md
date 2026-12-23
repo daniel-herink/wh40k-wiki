@@ -111,7 +111,7 @@ Rank 3, 10,000–12,999 xp.
 | [Sound Constitution (x2)](../talents/sound-constitution.md) | 300 | Talent | — |
 | [Crushing Blow](../talents/crushing-blow.md) | 500 | Talent | S 40 |
 | [Throo Da Kosmos](../talents/throo-da-kosmos.md) | 500 | Talent | Ork, Power of Da Waaagh!, Psyniscience +10 |
-| Lotsa Powa! | 500 | Talent | Ork, Power of Da Waaagh!, Willpower 40 |
+| [Lotsa Powa!](../talents/lotsa-power.md) | 500 | Talent | Ork, Power of Da Waaagh!, Willpower 40 |
 | [Too ‘Ard Ta Care](../talents/too-ard-ta-care.md) | 500 | Talent | Ork, ‘Ard, T 50 |
 
 ### Rank 4
@@ -127,7 +127,7 @@ Rank 4, 13,000–16,999 xp.
 | Forbidden Lore (Xenos) +10 | 200 | Skill | Forbidden Lore (Xenos) |
 | Speak Language (Ork) +20 | 200 | Skill | Speak Language (Ork) +10 |
 | Command | 300 | Skill | — |
-| Annuva Powa | 300 | Talent | Ork, Da Power of Waaagh!, Da Nekst Best Fing |
+| [Annuva Powa](../talents/annuva-power.md) | 300 | Talent | Ork, Da Power of Waaagh!, Da Nekst Best Fing |
 | [Sound Constitution (x2)](../talents/sound-constitution.md) | 300 | Talent | — |
 | [Oh Zog!](../talents/oh-zog.md) | 400 | Talent | Ork, Da Power of Waaagh!, Runtz |
 | [Psychic Technique (x2)](../talents/psychic-technique.md) | 400 | Talent | — |
@@ -149,7 +149,7 @@ Rank 5, 17,000–20,999 xp.
 | [Resistance (Psychic Techniques)](../talents/resistance.md) | 200 | Talent | — |
 | [Runtz](../talents/runtz.md) | 300 | Talent | Ork |
 | [Sound Constitution (x2)](../talents/sound-constitution.md) | 300 | Talent | — |
-| Hulking | 300 | Trait | — |
+| [Hulking](../traits/size.md) | 300 | Trait | — |
 | [Glowy Stick](../talents/glowy-stick.md) | 500 | Talent | Ork, Da Power of Waaagh!, WS 45, WP 35 |
 | [Psy Rating 3](../talents/psy-rating.md) | 500 | Talent | Psy Rating 2 |
 | [Psychic Technique](../talents/psychic-technique.md) | 500 | Talent | — |

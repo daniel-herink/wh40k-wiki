@@ -226,6 +226,77 @@
    ]
   },
   {
+   "page": 11,
+   "kind": "characteristics",
+   "title": "Eldar Harlequin Characteristic Advances",
+   "image": true,
+   "rows": [
+    {
+     "Characteristic": "Weapon Skill",
+     "Simple": "250",
+     "Intermediate": "500",
+     "Trained": "750",
+     "Expert": "1,000"
+    },
+    {
+     "Characteristic": "Ballistic Skill",
+     "Simple": "250",
+     "Intermediate": "500",
+     "Trained": "750",
+     "Expert": "1,000"
+    },
+    {
+     "Characteristic": "Strength",
+     "Simple": "500",
+     "Intermediate": "750",
+     "Trained": "1,000",
+     "Expert": "2,500"
+    },
+    {
+     "Characteristic": "Toughness",
+     "Simple": "500",
+     "Intermediate": "750",
+     "Trained": "1,000",
+     "Expert": "2,500"
+    },
+    {
+     "Characteristic": "Agility",
+     "Simple": "100",
+     "Intermediate": "250",
+     "Trained": "500",
+     "Expert": "750"
+    },
+    {
+     "Characteristic": "Intelligence",
+     "Simple": "250",
+     "Intermediate": "500",
+     "Trained": "750",
+     "Expert": "1,000"
+    },
+    {
+     "Characteristic": "Perception",
+     "Simple": "250",
+     "Intermediate": "500",
+     "Trained": "750",
+     "Expert": "1,000"
+    },
+    {
+     "Characteristic": "Willpower",
+     "Simple": "100",
+     "Intermediate": "250",
+     "Trained": "500",
+     "Expert": "750"
+    },
+    {
+     "Characteristic": "Fellowship",
+     "Simple": "100",
+     "Intermediate": "250",
+     "Trained": "500",
+     "Expert": "750"
+    }
+   ]
+  },
+  {
    "page": 12,
    "kind": "advances",
    "title": "Rank 3 Harlequin Advances",
@@ -1182,6 +1253,77 @@
    ]
   },
   {
+   "page": 21,
+   "kind": "characteristics",
+   "title": "Saurus Scar Veteran Characteristic Advances",
+   "image": true,
+   "rows": [
+    {
+     "Characteristic": "Weapon Skill",
+     "Simple": "100",
+     "Intermediate": "250",
+     "Trained": "500",
+     "Expert": "750"
+    },
+    {
+     "Characteristic": "Ballistic Skill",
+     "Simple": "500",
+     "Intermediate": "750",
+     "Trained": "1,000",
+     "Expert": "2,500"
+    },
+    {
+     "Characteristic": "Strength",
+     "Simple": "100",
+     "Intermediate": "250",
+     "Trained": "500",
+     "Expert": "750"
+    },
+    {
+     "Characteristic": "Toughness",
+     "Simple": "100",
+     "Intermediate": "250",
+     "Trained": "500",
+     "Expert": "750"
+    },
+    {
+     "Characteristic": "Agility",
+     "Simple": "500",
+     "Intermediate": "750",
+     "Trained": "1,000",
+     "Expert": "2,500"
+    },
+    {
+     "Characteristic": "Intelligence",
+     "Simple": "250",
+     "Intermediate": "500",
+     "Trained": "750",
+     "Expert": "1,000"
+    },
+    {
+     "Characteristic": "Perception",
+     "Simple": "250",
+     "Intermediate": "500",
+     "Trained": "750",
+     "Expert": "1,000"
+    },
+    {
+     "Characteristic": "Willpower",
+     "Simple": "250",
+     "Intermediate": "500",
+     "Trained": "750",
+     "Expert": "1,000"
+    },
+    {
+     "Characteristic": "Fellowship",
+     "Simple": "500",
+     "Intermediate": "750",
+     "Trained": "1,000",
+     "Expert": "2,500"
+    }
+   ]
+  },
+  {
    "page": 22,
    "kind": "advances",
    "title": "Rank 3 Scar Veteran Advances",
@@ -2096,6 +2238,77 @@
    ]
   },
   {
+   "page": 28,
+   "kind": "characteristics",
+   "title": "Skink Oracle Characteristic Advances",
+   "image": true,
+   "rows": [
+    {
+     "Characteristic": "Weapon Skill",
+     "Simple": "500",
+     "Intermediate": "750",
+     "Trained": "1,000",
+     "Expert": "2,500"
+    },
+    {
+     "Characteristic": "Ballistic Skill",
+     "Simple": "500",
+     "Intermediate": "750",
+     "Trained": "1,000",
+     "Expert": "2,500"
+    },
+    {
+     "Characteristic": "Strength",
+     "Simple": "250",
+     "Intermediate": "500",
+     "Trained": "750",
+     "Expert": "1,000"
+    },
+    {
+     "Characteristic": "Toughness",
+     "Simple": "500",
+     "Intermediate": "750",
+     "Trained": "1,000",
+     "Expert": "2,500"
+    },
+    {
+     "Characteristic": "Agility",
+     "Simple": "250",
+     "Intermediate": "500",
+     "Trained": "750",
+     "Expert": "1,000"
+    },
+    {
+     "Characteristic": "Intelligence",
+     "Simple": "100",
+     "Intermediate": "250",
+     "Trained": "500",
+     "Expert": "750"
+    },
+    {
+     "Characteristic": "Perception",
+     "Simple": "250",
+     "Intermediate": "500",
+     "Trained": "750",
+     "Expert": "1,000"
+    },
+    {
+     "Characteristic": "Willpower",
+     "Simple": "100",
+     "Intermediate": "250",
+     "Trained": "500",
+     "Expert": "750"
+    },
+    {
+     "Characteristic": "Fellowship",
+     "Simple": "250",
+     "Intermediate": "500",
+     "Trained": "750",
+     "Expert": "1,000"
+    }
+   ]
+  },
+  {
    "page": 29,
    "kind": "advances",
    "title": "Rank 3 Skink Oracle Advances",
@@ -2998,6 +3211,77 @@
    ]
   },
   {
+   "page": 43,
+   "kind": "characteristics",
+   "title": "Air Caste Operator Characteristic Advances",
+   "image": true,
+   "rows": [
+    {
+     "Characteristic": "Weapon Skill",
+     "Simple": "500",
+     "Intermediate": "750",
+     "Trained": "1,000",
+     "Expert": "2,500"
+    },
+    {
+     "Characteristic": "Ballistic Skill",
+     "Simple": "100",
+     "Intermediate": "250",
+     "Trained": "500",
+     "Expert": "750"
+    },
+    {
+     "Characteristic": "Strength",
+     "Simple": "500",
+     "Intermediate": "750",
+     "Trained": "1,000",
+     "Expert": "2,500"
+    },
+    {
+     "Characteristic": "Toughness",
+     "Simple": "250",
+     "Intermediate": "500",
+     "Trained": "750",
+     "Expert": "1,000"
+    },
+    {
+     "Characteristic": "Agility",
+     "Simple": "100",
+     "Intermediate": "250",
+     "Trained": "500",
+     "Expert": "750"
+    },
+    {
+     "Characteristic": "Intelligence",
+     "Simple": "250",
+     "Intermediate": "500",
+     "Trained": "750",
+     "Expert": "1,000"
+    },
+    {
+     "Characteristic": "Perception",
+     "Simple": "250",
+     "Intermediate": "500",
+     "Trained": "750",
+     "Expert": "1,000"
+    },
+    {
+     "Characteristic": "Willpower",
+     "Simple": "100",
+     "Intermediate": "250",
+     "Trained": "500",
+     "Expert": "750"
+    },
+    {
+     "Characteristic": "Fellowship",
+     "Simple": "250",
+     "Intermediate": "500",
+     "Trained": "750",
+     "Expert": "1,000"
+    }
+   ]
+  },
+  {
    "page": 44,
    "kind": "advances",
    "title": "Rank 3 Air Caste Sky Captain Advances",
@@ -3896,6 +4180,77 @@
      "Cost": "500",
      "Type": "Talent",
      "Prerequisites": ""
+    }
+   ]
+  },
+  {
+   "page": 48,
+   "kind": "characteristics",
+   "title": "Water Caste Ambassador Characteristic Advances",
+   "image": true,
+   "rows": [
+    {
+     "Characteristic": "Weapon Skill",
+     "Simple": "500",
+     "Intermediate": "750",
+     "Trained": "1,000",
+     "Expert": "2,500"
+    },
+    {
+     "Characteristic": "Ballistic Skill",
+     "Simple": "250",
+     "Intermediate": "500",
+     "Trained": "750",
+     "Expert": "1,000"
+    },
+    {
+     "Characteristic": "Strength",
+     "Simple": "500",
+     "Intermediate": "750",
+     "Trained": "1,000",
+     "Expert": "2,500"
+    },
+    {
+     "Characteristic": "Toughness",
+     "Simple": "500",
+     "Intermediate": "750",
+     "Trained": "1,000",
+     "Expert": "2,500"
+    },
+    {
+     "Characteristic": "Agility",
+     "Simple": "250",
+     "Intermediate": "500",
+     "Trained": "750",
+     "Expert": "1,000"
+    },
+    {
+     "Characteristic": "Intelligence",
+     "Simple": "100",
+     "Intermediate": "250",
+     "Trained": "500",
+     "Expert": "750"
+    },
+    {
+     "Characteristic": "Perception",
+     "Simple": "100",
+     "Intermediate": "250",
+     "Trained": "500",
+     "Expert": "750"
+    },
+    {
+     "Characteristic": "Willpower",
+     "Simple": "250",
+     "Intermediate": "500",
+     "Trained": "750",
+     "Expert": "1,000"
+    },
+    {
+     "Characteristic": "Fellowship",
+     "Simple": "100",
+     "Intermediate": "250",
+     "Trained": "500",
+     "Expert": "750"
     }
    ]
   },

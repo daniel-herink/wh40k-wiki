@@ -44,14 +44,14 @@ Talents and traits introduced here: [Daemonym](../talents/daemonym.md).
 | Scholastic Lore (Legend) | 100 | Skill | — |
 | Scholastic Lore (Occult) | 100 | Skill | — |
 | Search | 100 | Skill | — |
-| Minor Daemonym | 100 | Talent | Forbidden Lore (Daemonology) |
+| [Minor Daemonym](../talents/daemonym.md) | 100 | Talent | Forbidden Lore (Daemonology) |
 | [Talented (Forbidden Lore (Daemonology))](../talents/talented.md) | 100 | Talent | Forbidden Lore (Daemonology) |
 | Scrutiny | 200 | Skill | Scrut iny |
 | Search +10 | 200 | Skill | Search |
 | [Basic Weapon Training (Bolt)](../talents/basic-weapon-training.md) | 200 | Talent | — |
 | [Deadeye Shot](../talents/deadeye-shot.md) | 200 | Talent | BS 30 |
 | [Die Hard](../talents/die-hard.md) | 200 | Talent | WP 40 |
-| Lesser Daemonym | 500 | Talent | Minor Daemonym |
-| Greater Daemonym | 500 | Talent | Lesser Daemonym |
+| [Lesser Daemonym](../talents/daemonym.md) | 500 | Talent | Minor Daemonym |
+| [Greater Daemonym](../talents/daemonym.md) | 500 | Talent | Lesser Daemonym |
 
 _Source: DH1 Daemon Hunter, p. 53, 54_

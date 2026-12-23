@@ -51,7 +51,17 @@ _Source: RT Fear and Loathing 1.5.2, p. 9_
 
 ## Characteristic advances
 
-_The source gives no table of characteristic costs for this career._
+| Characteristic | Simple | Intermediate | Trained | Expert |
+|---|---|---|---|---|
+| Weapon Skill | 250 | 500 | 750 | 1,000 |
+| Ballistic Skill | 100 | 250 | 500 | 750 |
+| Strength | 500 | 750 | 1,000 | 2,500 |
+| Toughness | 100 | 250 | 500 | 750 |
+| Agility | 250 | 500 | 750 | 1,000 |
+| Intelligence | 250 | 500 | 750 | 1,000 |
+| Perception | 500 | 750 | 1,000 | 2,500 |
+| Willpower | 250 | 500 | 750 | 1,000 |
+| Fellowship | 100 | 250 | 500 | 750 |
 
 ## Ranks
 
@@ -220,7 +230,7 @@ Rank 7, 25,000–29,999 xp.
 | Survival +10 | 200 | Skill | Survival |
 | Tech Use | 200 | Skill | — |
 | Trade (Armourer) | 200 | Skill | — |
-| Master and Commander | 200 | Talent | Int 35, Fel 35 |
+| [Master and Commander](../talents/master-commander.md) | 200 | Talent | Int 35, Fel 35 |
 | [Hard Target](../talents/hard-target.md) | 200 | Talent | Ag 40 |
 | [Sound Constitution x2](../talents/sound-constitution.md) | 200 | Talent | — |
 | [Combat Sense](../talents/combat-sense.md) | 500 | Talent | Per 40 |

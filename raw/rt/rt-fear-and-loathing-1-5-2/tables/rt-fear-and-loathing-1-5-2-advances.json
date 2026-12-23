@@ -214,6 +214,77 @@
    ]
   },
   {
+   "page": 10,
+   "kind": "characteristics",
+   "title": "Cadre Fireblade Characteristic Advances",
+   "image": true,
+   "rows": [
+    {
+     "Characteristic": "Weapon Skill",
+     "Simple": "250",
+     "Intermediate": "500",
+     "Trained": "750",
+     "Expert": "1,000"
+    },
+    {
+     "Characteristic": "Ballistic Skill",
+     "Simple": "100",
+     "Intermediate": "250",
+     "Trained": "500",
+     "Expert": "750"
+    },
+    {
+     "Characteristic": "Strength",
+     "Simple": "500",
+     "Intermediate": "750",
+     "Trained": "1,000",
+     "Expert": "2,500"
+    },
+    {
+     "Characteristic": "Toughness",
+     "Simple": "100",
+     "Intermediate": "250",
+     "Trained": "500",
+     "Expert": "750"
+    },
+    {
+     "Characteristic": "Agility",
+     "Simple": "250",
+     "Intermediate": "500",
+     "Trained": "750",
+     "Expert": "1,000"
+    },
+    {
+     "Characteristic": "Intelligence",
+     "Simple": "250",
+     "Intermediate": "500",
+     "Trained": "750",
+     "Expert": "1,000"
+    },
+    {
+     "Characteristic": "Perception",
+     "Simple": "500",
+     "Intermediate": "750",
+     "Trained": "1,000",
+     "Expert": "2,500"
+    },
+    {
+     "Characteristic": "Willpower",
+     "Simple": "250",
+     "Intermediate": "500",
+     "Trained": "750",
+     "Expert": "1,000"
+    },
+    {
+     "Characteristic": "Fellowship",
+     "Simple": "100",
+     "Intermediate": "250",
+     "Trained": "500",
+     "Expert": "750"
+    }
+   ]
+  },
+  {
    "page": 11,
    "kind": "advances",
    "title": "Rank 3 Cadre Fireblade Advances",
@@ -1062,6 +1133,77 @@
    ]
   },
   {
+   "page": 15,
+   "kind": "characteristics",
+   "title": "Pathfinder Characteristic Advances",
+   "image": true,
+   "rows": [
+    {
+     "Characteristic": "Weapon Skill",
+     "Simple": "500",
+     "Intermediate": "750",
+     "Trained": "1,000",
+     "Expert": "2,500"
+    },
+    {
+     "Characteristic": "Ballistic Skill",
+     "Simple": "250",
+     "Intermediate": "500",
+     "Trained": "750",
+     "Expert": "1,000"
+    },
+    {
+     "Characteristic": "Strength",
+     "Simple": "500",
+     "Intermediate": "750",
+     "Trained": "1,000",
+     "Expert": "2,500"
+    },
+    {
+     "Characteristic": "Toughness",
+     "Simple": "250",
+     "Intermediate": "500",
+     "Trained": "750",
+     "Expert": "1,000"
+    },
+    {
+     "Characteristic": "Agility",
+     "Simple": "100",
+     "Intermediate": "250",
+     "Trained": "500",
+     "Expert": "750"
+    },
+    {
+     "Characteristic": "Intelligence",
+     "Simple": "100",
+     "Intermediate": "250",
+     "Trained": "500",
+     "Expert": "750"
+    },
+    {
+     "Characteristic": "Perception",
+     "Simple": "100",
+     "Intermediate": "250",
+     "Trained": "500",
+     "Expert": "750"
+    },
+    {
+     "Characteristic": "Willpower",
+     "Simple": "250",
+     "Intermediate": "500",
+     "Trained": "750",
+     "Expert": "1,000"
+    },
+    {
+     "Characteristic": "Fellowship",
+     "Simple": "250",
+     "Intermediate": "500",
+     "Trained": "750",
+     "Expert": "1,000"
+    }
+   ]
+  },
+  {
    "page": 16,
    "kind": "advances",
    "title": "Rank 3 Pathfinder Advances",
@@ -1792,6 +1934,77 @@
      "Cost": "500",
      "Type": "Special",
      "Prerequisites": ""
+    }
+   ]
+  },
+  {
+   "page": 20,
+   "kind": "characteristics",
+   "title": "Combat Engineer Characteristic Advances",
+   "image": true,
+   "rows": [
+    {
+     "Characteristic": "Weapon Skill",
+     "Simple": "500",
+     "Intermediate": "750",
+     "Trained": "1,000",
+     "Expert": "2,500"
+    },
+    {
+     "Characteristic": "Ballistic Skill",
+     "Simple": "250",
+     "Intermediate": "500",
+     "Trained": "750",
+     "Expert": "1,000"
+    },
+    {
+     "Characteristic": "Strength",
+     "Simple": "100",
+     "Intermediate": "250",
+     "Trained": "500",
+     "Expert": "750"
+    },
+    {
+     "Characteristic": "Toughness",
+     "Simple": "100",
+     "Intermediate": "250",
+     "Trained": "500",
+     "Expert": "750"
+    },
+    {
+     "Characteristic": "Agility",
+     "Simple": "500",
+     "Intermediate": "750",
+     "Trained": "1,000",
+     "Expert": "2,500"
+    },
+    {
+     "Characteristic": "Intelligence",
+     "Simple": "100",
+     "Intermediate": "250",
+     "Trained": "500",
+     "Expert": "750"
+    },
+    {
+     "Characteristic": "Perception",
+     "Simple": "500",
+     "Intermediate": "750",
+     "Trained": "1,000",
+     "Expert": "2,500"
+    },
+    {
+     "Characteristic": "Willpower",
+     "Simple": "250",
+     "Intermediate": "500",
+     "Trained": "750",
+     "Expert": "1,000"
+    },
+    {
+     "Characteristic": "Fellowship",
+     "Simple": "250",
+     "Intermediate": "500",
+     "Trained": "750",
+     "Expert": "1,000"
     }
    ]
   },
@@ -2622,6 +2835,77 @@
      "Cost": "500",
      "Type": "Talent",
      "Prerequisites": ""
+    }
+   ]
+  },
+  {
+   "page": 29,
+   "kind": "characteristics",
+   "title": "Eldar Corsair Characteristic Advances",
+   "image": true,
+   "rows": [
+    {
+     "Characteristic": "Weapon Skill",
+     "Simple": "100",
+     "Intermediate": "250",
+     "Trained": "500",
+     "Expert": "750"
+    },
+    {
+     "Characteristic": "Ballistic Skill",
+     "Simple": "100",
+     "Intermediate": "250",
+     "Trained": "500",
+     "Expert": "750"
+    },
+    {
+     "Characteristic": "Strength",
+     "Simple": "250",
+     "Intermediate": "500",
+     "Trained": "750",
+     "Expert": "1,000"
+    },
+    {
+     "Characteristic": "Toughness",
+     "Simple": "500",
+     "Intermediate": "750",
+     "Trained": "1,000",
+     "Expert": "2,500"
+    },
+    {
+     "Characteristic": "Agility",
+     "Simple": "100",
+     "Intermediate": "250",
+     "Trained": "500",
+     "Expert": "750"
+    },
+    {
+     "Characteristic": "Intelligence",
+     "Simple": "500",
+     "Intermediate": "750",
+     "Trained": "1,000",
+     "Expert": "2,500"
+    },
+    {
+     "Characteristic": "Perception",
+     "Simple": "250",
+     "Intermediate": "500",
+     "Trained": "750",
+     "Expert": "1,000"
+    },
+    {
+     "Characteristic": "Willpower",
+     "Simple": "250",
+     "Intermediate": "500",
+     "Trained": "750",
+     "Expert": "1,000"
+    },
+    {
+     "Characteristic": "Fellowship",
+     "Simple": "250",
+     "Intermediate": "500",
+     "Trained": "750",
+     "Expert": "1,000"
     }
    ]
   },
@@ -3528,6 +3812,77 @@
    ]
   },
   {
+   "page": 39,
+   "kind": "characteristics",
+   "title": "Nemesor Characteristic Advances",
+   "image": true,
+   "rows": [
+    {
+     "Characteristic": "Weapon Skill",
+     "Simple": "200",
+     "Intermediate": "350",
+     "Trained": "600",
+     "Expert": "900"
+    },
+    {
+     "Characteristic": "Ballistic Skill",
+     "Simple": "600",
+     "Intermediate": "900",
+     "Trained": "1200",
+     "Expert": "2000"
+    },
+    {
+     "Characteristic": "Strength",
+     "Simple": "350",
+     "Intermediate": "600",
+     "Trained": "850",
+     "Expert": "1200"
+    },
+    {
+     "Characteristic": "Toughness",
+     "Simple": "350",
+     "Intermediate": "600",
+     "Trained": "850",
+     "Expert": "1200"
+    },
+    {
+     "Characteristic": "Agility",
+     "Simple": "600",
+     "Intermediate": "900",
+     "Trained": "1200",
+     "Expert": "2000"
+    },
+    {
+     "Characteristic": "Intelligence",
+     "Simple": "200",
+     "Intermediate": "350",
+     "Trained": "600",
+     "Expert": "900"
+    },
+    {
+     "Characteristic": "Perception",
+     "Simple": "600",
+     "Intermediate": "900",
+     "Trained": "1200",
+     "Expert": "2000"
+    },
+    {
+     "Characteristic": "Willpower",
+     "Simple": "350",
+     "Intermediate": "600",
+     "Trained": "850",
+     "Expert": "1200"
+    },
+    {
+     "Characteristic": "Fellowship",
+     "Simple": "200",
+     "Intermediate": "350",
+     "Trained": "600",
+     "Expert": "900"
+    }
+   ]
+  },
+  {
    "page": 40,
    "kind": "advances",
    "title": "Rank 3 Nemesor Advances",
@@ -4246,6 +4601,77 @@
      "Cost": "800",
      "Type": "Talent",
      "Prerequisites": ""
+    }
+   ]
+  },
+  {
+   "page": 43,
+   "kind": "characteristics",
+   "title": "Cryptek Characteristic Advances",
+   "image": true,
+   "rows": [
+    {
+     "Characteristic": "Weapon Skill",
+     "Simple": "350",
+     "Intermediate": "600",
+     "Trained": "850",
+     "Expert": "1200"
+    },
+    {
+     "Characteristic": "Ballistic Skill",
+     "Simple": "350",
+     "Intermediate": "600",
+     "Trained": "850",
+     "Expert": "1200"
+    },
+    {
+     "Characteristic": "Strength",
+     "Simple": "350",
+     "Intermediate": "600",
+     "Trained": "850",
+     "Expert": "1200"
+    },
+    {
+     "Characteristic": "Toughness",
+     "Simple": "350",
+     "Intermediate": "600",
+     "Trained": "850",
+     "Expert": "1200"
+    },
+    {
+     "Characteristic": "Agility",
+     "Simple": "600",
+     "Intermediate": "900",
+     "Trained": "1200",
+     "Expert": "2000"
+    },
+    {
+     "Characteristic": "Intelligence",
+     "Simple": "200",
+     "Intermediate": "350",
+     "Trained": "600",
+     "Expert": "900"
+    },
+    {
+     "Characteristic": "Perception",
+     "Simple": "600",
+     "Intermediate": "900",
+     "Trained": "1200",
+     "Expert": "2000"
+    },
+    {
+     "Characteristic": "Willpower",
+     "Simple": "200",
+     "Intermediate": "350",
+     "Trained": "600",
+     "Expert": "900"
+    },
+    {
+     "Characteristic": "Fellowship",
+     "Simple": "600",
+     "Intermediate": "900",
+     "Trained": "1200",
+     "Expert": "2000"
     }
    ]
   },
@@ -4972,6 +5398,77 @@
    ]
   },
   {
+   "page": 47,
+   "kind": "characteristics",
+   "title": "Deathmark Characteristic Advances",
+   "image": true,
+   "rows": [
+    {
+     "Characteristic": "Weapon Skill",
+     "Simple": "600",
+     "Intermediate": "900",
+     "Trained": "1200",
+     "Expert": "2000"
+    },
+    {
+     "Characteristic": "Ballistic Skill",
+     "Simple": "200",
+     "Intermediate": "350",
+     "Trained": "600",
+     "Expert": "900"
+    },
+    {
+     "Characteristic": "Strength",
+     "Simple": "350",
+     "Intermediate": "600",
+     "Trained": "850",
+     "Expert": "1200"
+    },
+    {
+     "Characteristic": "Toughness",
+     "Simple": "350",
+     "Intermediate": "600",
+     "Trained": "850",
+     "Expert": "1200"
+    },
+    {
+     "Characteristic": "Agility",
+     "Simple": "200",
+     "Intermediate": "350",
+     "Trained": "600",
+     "Expert": "900"
+    },
+    {
+     "Characteristic": "Intelligence",
+     "Simple": "600",
+     "Intermediate": "900",
+     "Trained": "1200",
+     "Expert": "2000"
+    },
+    {
+     "Characteristic": "Perception",
+     "Simple": "200",
+     "Intermediate": "350",
+     "Trained": "600",
+     "Expert": "900"
+    },
+    {
+     "Characteristic": "Willpower",
+     "Simple": "350",
+     "Intermediate": "600",
+     "Trained": "850",
+     "Expert": "1200"
+    },
+    {
+     "Characteristic": "Fellowship",
+     "Simple": "600",
+     "Intermediate": "900",
+     "Trained": "1200",
+     "Expert": "2000"
+    }
+   ]
+  },
+  {
    "page": 48,
    "kind": "advances",
    "title": "Rank 3 Deathmark Advances",
@@ -5690,6 +6187,77 @@
      "Cost": "600",
      "Type": "Trait",
      "Prerequisites": ""
+    }
+   ]
+  },
+  {
+   "page": 51,
+   "kind": "characteristics",
+   "title": "Vargard Characteristic Advances",
+   "image": true,
+   "rows": [
+    {
+     "Characteristic": "Weapon Skill",
+     "Simple": "200",
+     "Intermediate": "350",
+     "Trained": "600",
+     "Expert": "900"
+    },
+    {
+     "Characteristic": "Ballistic Skill",
+     "Simple": "600",
+     "Intermediate": "900",
+     "Trained": "1200",
+     "Expert": "2000"
+    },
+    {
+     "Characteristic": "Strength",
+     "Simple": "200",
+     "Intermediate": "350",
+     "Trained": "600",
+     "Expert": "900"
+    },
+    {
+     "Characteristic": "Toughness",
+     "Simple": "200",
+     "Intermediate": "350",
+     "Trained": "600",
+     "Expert": "900"
+    },
+    {
+     "Characteristic": "Agility",
+     "Simple": "350",
+     "Intermediate": "600",
+     "Trained": "850",
+     "Expert": "1200"
+    },
+    {
+     "Characteristic": "Intelligence",
+     "Simple": "600",
+     "Intermediate": "900",
+     "Trained": "1200",
+     "Expert": "2000"
+    },
+    {
+     "Characteristic": "Perception",
+     "Simple": "350",
+     "Intermediate": "600",
+     "Trained": "850",
+     "Expert": "1200"
+    },
+    {
+     "Characteristic": "Willpower",
+     "Simple": "350",
+     "Intermediate": "600",
+     "Trained": "850",
+     "Expert": "1200"
+    },
+    {
+     "Characteristic": "Fellowship",
+     "Simple": "600",
+     "Intermediate": "900",
+     "Trained": "1200",
+     "Expert": "2000"
     }
    ]
   },
@@ -6418,6 +6986,77 @@
      "Cost": "800",
      "Type": "Talent",
      "Prerequisites": ""
+    }
+   ]
+  },
+  {
+   "page": 55,
+   "kind": "characteristics",
+   "title": "Praetorian Characteristic Advances",
+   "image": true,
+   "rows": [
+    {
+     "Characteristic": "Weapon Skill",
+     "Simple": "350",
+     "Intermediate": "600",
+     "Trained": "850",
+     "Expert": "1200"
+    },
+    {
+     "Characteristic": "Ballistic Skill",
+     "Simple": "350",
+     "Intermediate": "600",
+     "Trained": "850",
+     "Expert": "1200"
+    },
+    {
+     "Characteristic": "Strength",
+     "Simple": "600",
+     "Intermediate": "900",
+     "Trained": "1200",
+     "Expert": "2000"
+    },
+    {
+     "Characteristic": "Toughness",
+     "Simple": "350",
+     "Intermediate": "600",
+     "Trained": "850",
+     "Expert": "1200"
+    },
+    {
+     "Characteristic": "Agility",
+     "Simple": "200",
+     "Intermediate": "350",
+     "Trained": "600",
+     "Expert": "900"
+    },
+    {
+     "Characteristic": "Intelligence",
+     "Simple": "200",
+     "Intermediate": "350",
+     "Trained": "600",
+     "Expert": "900"
+    },
+    {
+     "Characteristic": "Perception",
+     "Simple": "600",
+     "Intermediate": "900",
+     "Trained": "1200",
+     "Expert": "2000"
+    },
+    {
+     "Characteristic": "Willpower",
+     "Simple": "600",
+     "Intermediate": "900",
+     "Trained": "1200",
+     "Expert": "2000"
+    },
+    {
+     "Characteristic": "Fellowship",
+     "Simple": "200",
+     "Intermediate": "350",
+     "Trained": "600",
+     "Expert": "900"
     }
    ]
   },

@@ -28,7 +28,14 @@ The Phaenonites are one of the darkest and most malignant radical factions of th
 
 ## Effects
 
-The effects of the Phaenonite Mark are as follows: • Gain 1d5+1 Corruption Points and 1d5+1 Insanity Points. • The character reduces all further Corruption Points they incur (after the initial penalty for taking this advance) by –1 per incidence. • +10 to Tests to resist the effects of Fear, psychic probing of the mind, and interrogation. • The character may ‘trigger’ the electoo at will, displaying its glowing runes dancing across his flesh and augmetics, identifying himself and his ‘patron’ to fellow Phaenonites. • Geas: The character must pass a Difficult (–10) Willpower Test to resist a direct command from the one who gave him the mark. (The GM may alter this difficulty to provide a bonus to resist the effect of commands that are harmful to the character as appropriate.) Should the character ever successfully resist such a command by a margin of three degrees or more, this effect is permanently broken, although the mark’s other effects still apply. • Phaenonite Advances: A character with this mark has access to the Skills and Talents shown on Phaenonite Advances at the listed additional xp cost from this point on.
+The effects of the Phaenonite Mark are as follows:
+
+- Gain 1d5+1 Corruption Points and 1d5+1 Insanity Points.
+- The character reduces all further Corruption Points they incur (after the initial penalty for taking this advance) by –1 per incidence.
+- +10 to Tests to resist the effects of Fear, psychic probing of the mind, and interrogation.
+- The character may ‘trigger’ the electoo at will, displaying its glowing runes dancing across his flesh and augmetics, identifying himself and his ‘patron’ to fellow Phaenonites.
+- Geas: The character must pass a Difficult (–10) Willpower Test to resist a direct command from the one who gave him the mark. (The GM may alter this difficulty to provide a bonus to resist the effect of commands that are harmful to the character as appropriate.) Should the character ever successfully resist such a command by a margin of three degrees or more, this effect is permanently broken, although the mark’s other effects still apply.
+- Phaenonite Advances: A character with this mark has access to the Skills and Talents shown on Phaenonite Advances at the listed additional xp cost from this point on.
 
 ## Advances
 

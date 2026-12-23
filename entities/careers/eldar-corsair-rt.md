@@ -49,7 +49,17 @@ _Source: RT Fear and Loathing 1.5.2, p. 28_
 
 ## Characteristic advances
 
-_The source gives no table of characteristic costs for this career._
+| Characteristic | Simple | Intermediate | Trained | Expert |
+|---|---|---|---|---|
+| Weapon Skill | 100 | 250 | 500 | 750 |
+| Ballistic Skill | 100 | 250 | 500 | 750 |
+| Strength | 250 | 500 | 750 | 1,000 |
+| Toughness | 500 | 750 | 1,000 | 2,500 |
+| Agility | 100 | 250 | 500 | 750 |
+| Intelligence | 500 | 750 | 1,000 | 2,500 |
+| Perception | 250 | 500 | 750 | 1,000 |
+| Willpower | 250 | 500 | 750 | 1,000 |
+| Fellowship | 250 | 500 | 750 | 1,000 |
 
 ## Ranks
 

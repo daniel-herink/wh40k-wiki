@@ -1,0 +1,56 @@
+{
+ "_comment": "Run-in lists printed as one paragraph: page slug -> labels in order. page_io.tidy_lists() puts each on its own line.",
+ "sicarius-tutoring": [
+  "Adept",
+  "Arbitrator",
+  "Assassin",
+  "Battle Sister",
+  "Cleric",
+  "Guardsman",
+  "Imperial Psyker",
+  "Scum",
+  "Tech-Priest"
+ ],
+ "cult-briefing": [
+  "Political",
+  "Heretek",
+  "Pleasure",
+  "Infestation",
+  "Blood",
+  "Culture"
+ ],
+ "tyrannic-war-stratagem": [
+  "Bulwark",
+  "Cleansing Flame",
+  "Grenadier",
+  "Master of Venoms",
+  "Slaughter the Swarm",
+  "Withdraw"
+ ],
+ "furioso-dreadnought-dw": [
+  "Type",
+  "Tactical Speed",
+  "Cruising Speed",
+  "Manoeuvrability",
+  "Structural Integrity",
+  "Size",
+  "Armour",
+  "Carrying Capacity",
+  "Crew",
+  "Renown",
+  "Walker",
+  "Combat Walker",
+  "Reinforced Hull",
+  "Living Relic",
+  "Dreadnought"
+ ],
+ "survivor-of-the-red-cages-dh1": [
+  "Existing Characters",
+  "New players",
+  "Characteristics",
+  "Talents",
+  "Insanity Points",
+  "Corruption",
+  "Fate Points"
+ ]
+}

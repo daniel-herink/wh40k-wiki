@@ -1024,7 +1024,13 @@ _Source: BC Core Rulebook, p. 185 (described under “Demolition Kit”)_
 
 #### Dark Heresy (2nd ed.)
 
-Some investigations end with explosive results, and these kits are essential for such a conclusion. They contain the tools for a character to more easily set up sophisticated detonation devices and explosives. Each kit includes the following: • Five demolition charges: These detonate with the same profile as krak grenades (see page 157). • 100 metres of det-cord: This thin rope can be lit with any fire source or detonator, and burns at a rate of 10 seconds per metre, useful for setting a delay on an explosive or activating it at a distance. • Five pressure-release detonators: These can be used to light a det-cord line or trigger explosives directly. All of the materials in this kit can be refilled to these quantities without the use of a Requisition test as long as the character is in a location they would be available.
+Some investigations end with explosive results, and these kits are essential for such a conclusion. They contain the tools for a character to more easily set up sophisticated detonation devices and explosives. Each kit includes the following:
+
+- Five demolition charges: These detonate with the same profile as krak grenades (see page 157).
+- 100 metres of det-cord: This thin rope can be lit with any fire source or detonator, and burns at a rate of 10 seconds per metre, useful for setting a delay on an explosive or activating it at a distance.
+- Five pressure-release detonators: These can be used to light a det-cord line or trigger explosives directly.
+
+All of the materials in this kit can be refilled to these quantities without the use of a Requisition test as long as the character is in a location they would be available.
 
 _Source: DH2 Core Rulebook, p. 176_
 
@@ -1104,7 +1110,15 @@ _Source: BC Core Rulebook, p. 185_
 
 #### Dark Heresy (2nd ed.)
 
-Acolytes often conceal their true identity as part of their investigation, either to create new personas or impersonate others. These kits contain the following: • Basic makeup: Grants a +10 bonus to Deceive tests made to visually disguise the character. • Prosthetic appliances: Allow the character to impersonate individuals with different facial structures. • Skin dyes: Allow the character to impersonate individuals with different skin colours. • Vocal augmenter: Grants a +10 bonus to Deceive tests made to impersonate another voice. • Retina lenses: Allow the character to impersonate individuals with different eye colours. All of the materials in this kit can be refilled to these quantities without the use of a Requisition test as long as the character is in a location they would be available.
+Acolytes often conceal their true identity as part of their investigation, either to create new personas or impersonate others. These kits contain the following:
+
+- Basic makeup: Grants a +10 bonus to Deceive tests made to visually disguise the character.
+- Prosthetic appliances: Allow the character to impersonate individuals with different facial structures.
+- Skin dyes: Allow the character to impersonate individuals with different skin colours.
+- Vocal augmenter: Grants a +10 bonus to Deceive tests made to impersonate another voice.
+- Retina lenses: Allow the character to impersonate individuals with different eye colours.
+
+All of the materials in this kit can be refilled to these quantities without the use of a Requisition test as long as the character is in a location they would be available.
 
 _Source: DH2 Core Rulebook, p. 176_
 
@@ -1701,7 +1715,10 @@ _Source: OW Core Rulebook, p. 202_
 
 #### Dark Heresy (2nd ed.)
 
-The servo-skull incorporates a laud-hailer, which can play recorded speech or amplify its master’s speech as directed. • Medicae: The skull is fitted with a medicae scanner and tools. The character gains the benefits of a standard medi-kit as long as the servo-skull is within 2 metres and active. • Utility: The skull is equipped with probes, plugs, and tools to aid in technical tasks. The character gains the benefits of a combi-tool as long as the servo-skull is nearby and active.
+The servo-skull incorporates a laud-hailer, which can play recorded speech or amplify its master’s speech as directed.
+
+- Medicae: The skull is fitted with a medicae scanner and tools. The character gains the benefits of a standard medi-kit as long as the servo-skull is within 2 metres and active.
+- Utility: The skull is equipped with probes, plugs, and tools to aid in technical tasks. The character gains the benefits of a combi-tool as long as the servo-skull is nearby and active.
 
 _Source: DH2 Core Rulebook, p. 178_
 
@@ -1758,7 +1775,11 @@ _Source: DH1 Blood of Martyrs, p. 120_
 
 ### Description
 
-The corrupting songs of cults and the whispers of daemons are a constant threat to those carrying out the work of the Ordo Malleus. Many Inquisitors travel with a choir of Ministorum priests singing the litanies of the God-Emperor. Those desiring a more subtle approach while still gaining some protection from the aural assaults of heretics and blasphemous sorcerers often make use of a litany micro-bead. A blessed vox-caster within range (1 mile) broadcasts a constant stream of blessings, prayers and inspirational hymns. These signals cut out when the micro-beads are used to transmit, but while not transmitting, the wearers of these beads are considered deafened (see page 201 of the DARK HERESY rulebook). There are three liturgical channels which may be chosen for a litany micro-bead; changing the channels requires a half action to perform the proper rites: • The Catechism of Devotion and Sanctity grants the user the benefit of the Chem Geld Talent while listening. • The Prayers of St Drusus grants the user the benefit of the Jaded Talent while listening. • The Petitions of Redemption grant the user a +10 bonus to Willpower Tests made to resist mind control.
+The corrupting songs of cults and the whispers of daemons are a constant threat to those carrying out the work of the Ordo Malleus. Many Inquisitors travel with a choir of Ministorum priests singing the litanies of the God-Emperor. Those desiring a more subtle approach while still gaining some protection from the aural assaults of heretics and blasphemous sorcerers often make use of a litany micro-bead. A blessed vox-caster within range (1 mile) broadcasts a constant stream of blessings, prayers and inspirational hymns. These signals cut out when the micro-beads are used to transmit, but while not transmitting, the wearers of these beads are considered deafened (see page 201 of the DARK HERESY rulebook). There are three liturgical channels which may be chosen for a litany micro-bead; changing the channels requires a half action to perform the proper rites:
+
+- The Catechism of Devotion and Sanctity grants the user the benefit of the Chem Geld Talent while listening.
+- The Prayers of St Drusus grants the user the benefit of the Jaded Talent while listening.
+- The Petitions of Redemption grant the user a +10 bonus to Willpower Tests made to resist mind control.
 
 _Source: DH1 Daemon Hunter, p. 76 (described under “Litany Micro-beads & Vox Caster”)_
 
@@ -2010,7 +2031,10 @@ _Source: DH2 Core Rulebook, p. 178_
 
 ### Description
 
-Servo-skulls represent the honoured remains of valued Imperial servants and Tech-Priests who continue their service even after death. The skull is carefully cleansed and engraved, then fitted with a machine spirit to guide its actions, and tiny grav platings to sustain it in flight. Monotask models are dedicated to a single, basic function and are a common sight on many worlds. Each responds to basic verbal commands, and unless otherwise commanded, always hovers near its master. The types below represent only a fraction of the countless patterns found across the sector. • Augur: The skull carries a scanner and vox-data systems to relay its findings. The character gains the benefits of an auspex as long as the servo-skull is within 10 metres and active. • Illumination: The skull is fitted with a glow-globe or burning brazier to light an area 20 metres in radius.
+Servo-skulls represent the honoured remains of valued Imperial servants and Tech-Priests who continue their service even after death. The skull is carefully cleansed and engraved, then fitted with a machine spirit to guide its actions, and tiny grav platings to sustain it in flight. Monotask models are dedicated to a single, basic function and are a common sight on many worlds. Each responds to basic verbal commands, and unless otherwise commanded, always hovers near its master. The types below represent only a fraction of the countless patterns found across the sector.
+
+- Augur: The skull carries a scanner and vox-data systems to relay its findings. The character gains the benefits of an auspex as long as the servo-skull is within 10 metres and active.
+- Illumination: The skull is fitted with a glow-globe or burning brazier to light an area 20 metres in radius.
 
 _Source: DH2 Core Rulebook, p. 178_
 

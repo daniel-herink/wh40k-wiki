@@ -39,7 +39,10 @@ When you take up the path of the Crusader, you automatically gain the Shield Aga
 
 ### Shield Against Harm
 
-Part of a Crusader’s role is to protect his Inquisitor—with his life if need be. This can entail interposing himself between his master and danger or taking damage so that his lord may escape unscathed. During combat, a Crusader may perform the following abilities if he is no more than 4 metres from his Inquisitor’s side: • The Crusader may make a Parry test as a Reaction to block an attack made against the Inquisitor. • Sacrificing his next turn, the Crusader may take all of the damage from one hit just suffered by his Inquisitor.
+Part of a Crusader’s role is to protect his Inquisitor—with his life if need be. This can entail interposing himself between his master and danger or taking damage so that his lord may escape unscathed. During combat, a Crusader may perform the following abilities if he is no more than 4 metres from his Inquisitor’s side:
+
+- The Crusader may make a Parry test as a Reaction to block an attack made against the Inquisitor.
+- Sacrificing his next turn, the Crusader may take all of the damage from one hit just suffered by his Inquisitor.
 
 ### Choose One…
 

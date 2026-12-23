@@ -9,6 +9,7 @@ tags: [alternate-rank, line-dh1]
 sources:
   - "dh1/dh1-the-lathe-worlds p37"
   - "dh1/dh1-the-lathe-worlds p38"
+  - "dh1/dh1-the-lathe-worlds p39"
 ---
 
 # Calixian Malatek (DH1)
@@ -37,7 +38,7 @@ There is no set process for a Tech-Priest of the Lathes System or from the Lathe
 
 Careers: [Tech-Priest](../careers/tech-priest-dh1.md).
 
-Talents and traits introduced here: [Outside Looking in](../traits/outside-looking-in.md).
+Talents and traits introduced here: [Outside Looking in](../traits/outside-looking-in.md), [The Power Within](../talents/the-power-within.md), [The Power Without](../talents/the-power-without.md), [The Power Beyond](../talents/the-power-beyond.md).
 
 ## Advances
 
@@ -66,4 +67,4 @@ Talents and traits introduced here: [Outside Looking in](../traits/outside-looki
 
 †May be taken up to 3 times at this Rank.
 
-_Source: DH1 The Lathe Worlds, p. 37, 38_
+_Source: DH1 The Lathe Worlds, p. 37, 38, 39_

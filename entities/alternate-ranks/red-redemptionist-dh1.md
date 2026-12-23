@@ -30,7 +30,14 @@ Talents and traits introduced here: [True Believer](../traits/true-believer.md).
 ## The ludmillan dictates
 
 Archdeacon Ludmilla is the self-styled leader of the Redemption in the Calixis Sector, who has crushed those who oppose her with ruthless efficiency. To cement her spiritual rulership, Ludmilla released a number of dictates to which all those true and pure should adhere to:
- • Red is the colour of Redemption; it is the colour of fire and blood. • Do not consume narcotics, alcohol or other substances that give pleasure. They are sin given substance. • Do not suffer the witch to live; cast them to the fire. • Do not suffer the mutant to live; rend their flesh apart. • Do not suffer the heretic for they have heard the Emperor’s truth and have heeded it not. Force them to penance and then to death. • Should the Emperor’s service require you to appear as others, do so. The mask and red robes of Redemption must be donned when the time comes to set the sinner to their fate. • When you take up the weapons of the Emperor, do not show your face. You are the Emperor’s tool and not on your own business. • Pain is a gift: mortification is a duty that should be performed daily.
+- Red is the colour of Redemption; it is the colour of fire and blood.
+- Do not consume narcotics, alcohol or other substances that give pleasure. They are sin given substance.
+- Do not suffer the witch to live; cast them to the fire.
+- Do not suffer the mutant to live; rend their flesh apart.
+- Do not suffer the heretic for they have heard the Emperor’s truth and have heeded it not. Force them to penance and then to death.
+- Should the Emperor’s service require you to appear as others, do so. The mask and red robes of Redemption must be donned when the time comes to set the sinner to their fate.
+- When you take up the weapons of the Emperor, do not show your face. You are the Emperor’s tool and not on your own business.
+- Pain is a gift: mortification is a duty that should be performed daily.
 
 ## Advances
 

@@ -68,7 +68,7 @@ Upon successfully entering this career path, the character gains a Bloodsworn Ch
 | [Peer (Underworld)](../talents/peer.md) | 100 | Talent | Fel 30 |
 | [Pistol Training (Bolt)](../talents/pistol-training.md) | 100 | Talent | — |
 | [Rapid Reaction](../talents/rapid-reaction.md) | 100 | Talent | Ag 40 |
-| Street Fighter | 100 | Talent | — |
+| [Street Fighter](../talents/street-fighting.md) | 100 | Talent | — |
 | Barter | 200 | Skill | — |
 | Carouse | 200 | Skill | — |
 | Evaluate | 200 | Skill | — |

@@ -39,9 +39,15 @@ The Tech-Priests of Mars are masters of the secret and lost technical lore of th
 
 Note: The Forge Master may only choose one quality to unlock or suppress.
 
-The Forge Master may unlock the following qualities: •Melee Weapons—Balanced, Defensive, Razor Sharp, Shocking •Ranged Weapons—Accurate, Gyro-Stabilised, Reliable
+The Forge Master may unlock the following qualities:
 
-The Forge Master may suppress the following qualities: •Melee Weapons—Primitive, Unbalanced, Unwieldy •Ranged Weapons—Overheats, Recharge
+- Melee Weapons—Balanced, Defensive, Razor Sharp, Shocking
+- Ranged Weapons—Accurate, Gyro-Stabilised, Reliable
+
+The Forge Master may suppress the following qualities:
+
+- Melee Weapons—Primitive, Unbalanced, Unwieldy
+- Ranged Weapons—Overheats, Recharge
 
 Unlocking a Special Quality in a weapon which already possesses it has no additional effects. In cases where unlocking or suppressing a quality would contradict an existing quality of the item (such as making an Unwieldy melee weapon Defensive) it has no effect. In addition to this ability, Deathwatch Forge Masters are also adept at understanding xenos weaponry, coming into contact with it constantly during the course of their missions and studying it as part of their role within the Chapter. While no Space Marine would intentionally favour such cursed devices, this expertise does mean that a Forge Master does not suffer any unfamiliarity penalties when using such weapons, as if he had the appropriate weapon training talents. The GM may still of course rule that certain alien weapons are just too rare or unusual for a Forge Master to have come in contact with and so will not benefit from this special rule.
 

@@ -9,6 +9,7 @@ tags: [advanced-speciality, line-dw]
 sources:
   - "dw/dw-outerreach p29"
   - "dw/dw-outerreach p30"
+  - "dw/dw-outerreach p31"
 ---
 
 # Dead Station Vigilant (DW)
@@ -26,6 +27,22 @@ The carnage and chaos of war hides darker truths within the Jericho Reach, secre
 **Requirements:** Rank 4 or higher, Intelligence 40+
 
 **Cost:** 2000xp
+
+## Dead station vigilant special ability: sharpening the mind’s eye
+
+Members of the Dead Cabal must be adept at fighting enemies of which mankind as little or no understanding, retaining the tactical flexibility that makes the Adeptus Astartes so fearsome while tempering their combat training with the ability to learn and adapt and, most of all, know when chainswords and boltguns are not enough. Every member of the Dead Cabal is an exceptional warrior, and the combat skills that led to their secondment to the Deathwatch are the same skills which the Dead Cabal requires of those serving it. However, the Dead Cabal also looks for other traits in their Battle-Brothers, for instance a keen intelligence and a razor sharp mind with which to cut through the mysteries it investigates and unravel the plots of its enemies. Intelligence is also one of the key weapons the Dead Cabal has against the returning Necron race, a legion of ancient and unliving warriors whose technology and power, should it ever fully awaken, far outstrips that of the Imperium. Dead Station Vigilants are trained to use their understanding of the Dark Pattern and their exceptional intelligence to find alternative solutions to problems where even skilled Deathwatch Kill-teams might see only the application of force or impossible odds. Before a mission, a member of the Dead Cabal can turn his mind to a particular aspect of his training, depending on what kinds of opposition he will face in the field. The Battle-Brother chooses one of the following effects, which will remain in place until the end of the mission. This effect is chosen during the Arming and Oath-taking portion of the mission. Keen Marksmanship: The Dead Station Vigilant spends his time studying the weak points of his enemies and how his weapon functions against them, gaining insight into its use against a certain foe. The Battle-Brother chooses a single type of xenos (i.e. Necron, Tau, Tyranid, etc.) and, for the duration of the mission, may use his Intelligence characteristic instead of his Ballistic Skill when making ranged attacks against this chosen foe. In addition, the Battle-Brother adds his Intelligence Bonus to all ranged attack Damage against this type of xenos. Xenos Anatomy: Examining the vulnerable parts of an alien’s anatomy, the Dead Station Vigilant notes where his blows will inflict the most harm and where the easiest killing strikes can be landed. The Battle-Brother chooses a single type of xenos (i.e. Necron, Tau, Tyranid, etc.) and, for the duration of the mission, may use his Intelligence characteristic instead of his Weapon Skill when making melee attacks against this chosen foe. In addition the Battle-Brother adds his Intelligence Bonus to all melee attack Damage against this type of xenos. Battle Awareness: An understanding of the battlefield is as important as the battle itself, and the keen-minded can use this knowledge to their advantage. The Battle-Brother has a unique awareness of the terrain the mission takes place in, having turned his mind to its study before entering the fray, and can use it more effectively. For the duration of the mission the Battle-Brother may add his Intelligence Bonus to the Armour Points of any cover he uses (or the cover of his Kill-team while they remain within Support Range of him). Mental Fortress: While there is often little defence against the insidious nature and power of xenos psychic powers, the members of the Dead Cabal can steel their minds by understanding the signs and methods of such attacks. This allows the Battle-Brother to be better prepared to face psychic assault, and though it does not offer any kind of complete protection, it does increase his resistance. The Battle-Brother may use his Intelligence characteristic rather than his Willpower when defending against psychic powers. Heightened Knowledge: Secrets and lore are at the core of the Dead Cabal, and these are the very essence of understanding the Dark Pattern and combating the enemies which seek to use it against the Imperium. A Dead Station Vigilant must be as adept at using this kind of knowledge as he is with his boltgun or chainsword, and as ready to employ the former as he is the latter. The Battle-Brother has set his focus on the obscure secrets of the Dead Cabal and for the duration of the mission gains a +20 bonus to all Lore: Forbidden and Lore: Scholastic Skill Tests.
+
+## Advanced speciality abilities
+
+When a Battle-Brother takes an Advanced Speciality, he gains a special ability in the same way he gains a special ability at Rank 1 when he chooses his normal Speciality. This special ability works like a talent or trait and adds a new special rule to the character, reflecting specialised training or some other perk of taking the Advanced Specialities. Unlike standard Specialities, Advanced Specialities always provide the same special ability (rather than offering a choice), once again reflecting their specialised nature. Players do not pay a separate experience cost for these abilities as they are included in the cost of taking the Advanced Speciality itself.
+
+## New skill speciality: lore: forbidden (necrons)
+
+The Necrons are an ancient and implacable foe which has slept beneath the worlds of the Imperium for millions of years. Long before human life even crawled from the oceans of ancient Terra, the Necrons ruled the galaxy with an iron fist, crushing all who stood before them with technology far beyond anything mankind as ever mastered and rivalling even races such as the Eldar for mastery of the stars. Eventually, when their existence was threatened by hungry gods and vengeful foes, they chose to seal themselves in their tombs to outlast them, where they have slept away the many millennia… until now.
+
+## New skill special use: ancient knowledge
+
+Necrons and their ancient civilisation are among the least understood of all the Imperium’s foes; only small numbers of the Inquisition and Adeptus Mechanicus have even begun to unravel the secrets of this ancient race. In situations where he faces Necrons, the Battle-Brother can use his rare knowledge to help resist the attacks and even the maddening presence of these enemies, hardening his mind by understanding how it will be assaulted. Whenever the Battle-Brother must make a Fear Test, or a Willpower Test to resist the effects of a Necron power or ability, he may make a Challenging (+0) Lore: Forbidden (Necrons) Test. For each Degree of Success the Battle-Brother achieves on this Test, he gains a +2 bonus to his Willpower Test against the Necron’s effect.
 
 ## Advances
 
@@ -64,4 +81,4 @@ The carnage and chaos of war hides darker truths within the Jericho Reach, secre
 
 †New Skill speciality.
 
-_Source: DW outerreach, p. 29, 30_
+_Source: DW outerreach, p. 29, 30, 31_

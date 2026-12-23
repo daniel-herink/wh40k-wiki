@@ -109,6 +109,10 @@ MISSPELT = {"Good Repuatation (Ecclesiarchy)": "Good Reputation", "Heightened Se
             "Orothoproxy": "Orthoproxy", "Pistol Weapons Training": "Pistol Weapon Training",
             "Strong Mind": "Strong Minded", "Unparralled Proficiency": "Unparalleled Proficiency",
             "The Reaping New Talent, see sidebar.": "The Reaping",
+            "Annuva Powa": "Annuva Power", "Lotsa Powa!": "Lotsa Power", "Discipline of the Old Ones": "Disciplines of the Old Ones",
+            "Gravity Wave Projector": "Gravity Wave Projection", "Master and Commander": "Master & Commander", "Hulking": "Size",
+            "Minor Daemonym": "Daemonym", "Lesser Daemonym": "Daemonym", "Greater Daemonym": "Daemonym",
+            "Scourge Augmentations": "Scourge Augmentation", "Street Fighter": "Street Fighting", "Sicarius Training": "Sicarius Tutoring",
             "Exotic Weapon Proficiency": "Exotic Weapon Training", "Auto-Stabilized": "Auto-Stabilised"}
 TYPES = {"S": "Skill", "T": "Talent"}
 
@@ -536,7 +540,6 @@ def main() -> int:
     folder = args.out / "careers"
     taken = {f.stem for f in args.out.rglob("*.md") if f.parent.name != "careers"}
     previous = snapshot([folder])
-    shutil.rmtree(folder, ignore_errors=True)
     every = (dh1, rt, dw, *books.values())
     titles = {}
     for slug, text in made:
@@ -546,11 +549,12 @@ def main() -> int:
     Path("logs/career_tables.json").write_text(json.dumps({"used": sorted((b.slug, i) for b in every for i in b.used), "titles": titles}, indent=1, ensure_ascii=False) + "\n")
     from build_rank_pages import careers_of, collect, give_titles
     ranks_ = [e for e in collect(args.manifest, args.raw_dir, {(b.slug, i) for b in every for i in b.used}) if e["kind"] != "custom-chapter"]
-    give_titles(ranks_, {f.stem for f in args.out.rglob("*.md") if f.parent.name not in ("careers", "alternate-ranks")} | {m[0] for m in made})
+    give_titles(ranks_, {f.stem for f in args.out.rglob("*.md") if f.parent.name not in ("careers", "alternate-ranks", "campaign-packages")} | {m[0] for m in made})
+    shutil.rmtree(folder, ignore_errors=True)            # only now: a book that fails to load leaves the old pages alone
     back = {}
     for e in ranks_:
         for n in careers_of(e, titles):
-            back.setdefault(titles[e["book"]["line"]][n], []).append(f"[{e['name']}](../alternate-ranks/{e['slug']}.md)" + (" (fan)" if e["book"]["authority"] == "fan" else ""))
+            back.setdefault(titles[e["book"]["line"]][n], []).append(f"[{e['name']}](../{'campaign-packages' if e['kind'] == 'campaign-package' else 'alternate-ranks'}/{e['slug']}.md)" + (" (fan)" if e["book"]["authority"] == "fan" else ""))
     for slug, text in made:
         full = json.loads(re.search(r"(?m)^title: (.*)$", text)[1])
         if full in back:

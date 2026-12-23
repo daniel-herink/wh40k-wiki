@@ -9,6 +9,7 @@ tags: [alternate-rank, line-rt, fan-made]
 authority: fan
 sources:
   - "rt/rt-the-fringe-is-yours p55"
+  - "rt/rt-the-fringe-is-yours p56"
 ---
 
 # Shas’o High Commander (RT)
@@ -26,6 +27,8 @@ Shas’o High Commanders have reached the pinnacle of Fire Caste teachings, and 
 **Alternate Rank:** 8 (30,000 xp or higher)
 
 Careers: [Cadre Fireblade](../careers/cadre-fireblade-rt.md), [Fire Warrior](../careers/fire-warrior-rt.md).
+
+Talents and traits introduced here: [Grand Stratagem](../talents/grand-stratagem.md).
 
 ## Advances
 
@@ -49,4 +52,4 @@ Careers: [Cadre Fireblade](../careers/cadre-fireblade-rt.md), [Fire Warrior](../
 | [Void Tactician](../talents/void-tactician.md) | 500 | Talent | — |
 | Grand Stratagem x4 | 400 | Order | Int 35 |
 
-_Source: RT The Fringe is Yours, p. 55_
+_Source: RT The Fringe is Yours, p. 55, 56_

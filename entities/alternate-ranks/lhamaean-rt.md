@@ -19,8 +19,6 @@ sources:
 
 The Lhamaeans are highly desired advisors and courtesans in an Archon’s retinue. Also known as Sisters of Lhilitu, after the dark muse known as Consort of the Void, they are skilled poisoners who know no equal. They willingly share their poisons, though not their secrets, with their patrons, and the death spasms of their victims can bring great joy into their Archon’s hearts. There are few finer artisan of toxins than the Lhamaeans in the galaxy.
 
-Prerequisite: Disciple of Shiamesh A Lhamaean can kill with a single poisoned caress, resulting in a painful yet artistic death. The Lhamaean inflicts a penalty on Toughness tests from the Toxic quality equal to 5x the Lhamaean’s Intelligence Bonus. In addition, if the Lhamaean rolls a 10 on any d10 of damage from the Toxic quality, then the enemy must make a Challenging (+0) Toughness test or be slain instantly.
-
 ## Requirements
 
 **Required Career:** Drukhari Kabalite Warrior or Drukhari Wych
@@ -28,6 +26,8 @@ Prerequisite: Disciple of Shiamesh A Lhamaean can kill with a single poisoned ca
 **Alternate Rank:** 5 (17,000xp or higher)
 
 Careers: [Kabalite Warrior](../careers/kabalite-warrior-rt.md), [Wych](../careers/wych-rt.md).
+
+Talents and traits introduced here: [Artisan of Lhilitu](../talents/artisan-of-lhilitu.md).
 
 ## Advances
 

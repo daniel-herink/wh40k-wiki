@@ -5,6 +5,7 @@ page, so stamping today's date on each one turns every rebuild into a 1,000+ fil
 changes. write_page() keeps the existing page's `created`, and keeps its `updated` too unless the rest of the
 page actually changed.
 """
+import json
 import re
 from pathlib import Path
 
@@ -15,9 +16,47 @@ def _strip_dates(text: str) -> str:
     return DATE_RE.sub(r"\1: -", text)
 
 
+LABELS = json.loads((Path(__file__).resolve().parent.parent / "data/label_lists.json").read_text())
+AFTER_LIST = re.compile(r"(?<=[.!?]) (?=All of the materials in this kit )")      # text that follows a list, not its last entry
+
+
+def tidy_lists(text: str, slug: str) -> str:
+    """Lists the PDF text runs together ("...: • one • two", "Adept: ... Arbitrator: ...") -> markdown lists."""
+    out = []
+    labels = LABELS.get(slug, [])
+    label_re = re.compile(rf"(?:(?<=^)|(?<=[\w.!?:)–] ))({'|'.join(map(re.escape, sorted(labels, key=len, reverse=True)))}): ?(?=\S)") if labels else None
+    front = text.startswith("---")
+    for line in text.split("\n"):
+        if front or line.startswith(("|", "#", "_Source")):
+            front = front and not (line == "---" and out)
+            out.append(line)
+            continue
+        if re.search(r"(?:^|\s)[•●▪]", line):
+            head, *items = re.split(r"\s*(?:(?<=\s)|^)[•●▪]\s*", line)
+            pad = "  " if head.startswith("- ") else ""
+            tail = ""
+            if items and AFTER_LIST.search(items[-1]):
+                items[-1], tail = AFTER_LIST.split(items[-1], 1)
+            if head.strip():
+                out += [head.rstrip()] + ([] if pad else [""])
+            elif len(out) > 1 and out[-1] == "" and out[-2].startswith("- "):       # the list goes on in this paragraph
+                out.pop()
+            out += [f"{pad}- {i.strip()}" for i in items if i.strip()] + (["", tail] if tail else [])
+            continue
+        hits = list(label_re.finditer(line)) if label_re else []
+        if len(hits) >= 3:
+            if line[:hits[0].start()].strip():
+                out += [line[:hits[0].start()].strip(), ""]
+            out += [f"- **{m[1]}:** {line[m.end():n.start() if n else len(line)].strip()}" for m, n in zip(hits, hits[1:] + [None])]
+            continue
+        out.append(line)
+    return "\n".join(out)
+
+
 def write_page(path: Path, text: str, old: str | None = None) -> bool:
     """Write text to path, preserving dates from `old` (the page's previous content; read from path if None).
     Returns True if the content (ignoring dates) changed."""
+    text = tidy_lists(text, path.stem)
     if old is None and path.exists():
         old = path.read_text()
     if old:

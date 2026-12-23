@@ -9,6 +9,7 @@ tags: [alternate-rank, line-rt, fan-made]
 authority: fan
 sources:
   - "rt/rt-the-fringe-is-yours p57"
+  - "rt/rt-the-fringe-is-yours p58"
 ---
 
 # Kor’o Supreme Admiral (RT)
@@ -27,6 +28,8 @@ For every High Commander on the ground, there is a dedicated Supreme Admiral of 
 
 Careers: [Air Caste Sky Captain](../careers/air-caste-sky-captain-rt.md).
 
+Talents and traits introduced here: [Fleet Commands](../talents/fleet-commands.md).
+
 ## Advances
 
 | Advance | Cost | Type | Prerequisites |
@@ -44,9 +47,9 @@ Careers: [Air Caste Sky Captain](../careers/air-caste-sky-captain-rt.md).
 | [Talented (Pilot (Spacecraft))](../talents/talented.md) | 200 | Talent | — |
 | [Combat Formation](../talents/combat-formation.md) | 500 | Talent | Int 30 |
 | [Foresight](../talents/foresight.md) | 500 | Talent | Int 30 |
-| Master and Commander | 500 | Talent | Int 35, Fel 35 |
+| [Master and Commander](../talents/master-commander.md) | 500 | Talent | Int 35, Fel 35 |
 | [Voidship Hunter](../talents/voidship-hunter.md) | 500 | Talent | Void Tactician |
 | [Good Reputation (Underworld)](../talents/good-reputation.md) | 500 | Talent | Fel 45, Peer (Underworld) |
 | Fleet Commands x4 | 400 | Order | — |
 
-_Source: RT The Fringe is Yours, p. 57_
+_Source: RT The Fringe is Yours, p. 57, 58_

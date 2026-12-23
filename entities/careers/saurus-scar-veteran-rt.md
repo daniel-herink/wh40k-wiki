@@ -49,7 +49,17 @@ _Source: RT The Fringe is Yours, p. 20_
 
 ## Characteristic advances
 
-_The source gives no table of characteristic costs for this career._
+| Characteristic | Simple | Intermediate | Trained | Expert |
+|---|---|---|---|---|
+| Weapon Skill | 100 | 250 | 500 | 750 |
+| Ballistic Skill | 500 | 750 | 1,000 | 2,500 |
+| Strength | 100 | 250 | 500 | 750 |
+| Toughness | 100 | 250 | 500 | 750 |
+| Agility | 500 | 750 | 1,000 | 2,500 |
+| Intelligence | 250 | 500 | 750 | 1,000 |
+| Perception | 250 | 500 | 750 | 1,000 |
+| Willpower | 250 | 500 | 750 | 1,000 |
+| Fellowship | 500 | 750 | 1,000 | 2,500 |
 
 ## Ranks
 

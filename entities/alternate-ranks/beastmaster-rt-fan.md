@@ -19,10 +19,6 @@ sources:
 
 Nominally parts of the Wych Cults, the ranks of the Beastmasters practice older, darker shamanistic traditions over the blood combat of the cults proper. While looked down upon by the Hekatrices and Succubi, they nonetheless provide an important role in the gladiator pits – they alone can control the beasts and monsters that take to the arena. With but a hardened stare, they can tame even the saurians of far flung worlds, and with their ancient traditions push their flocks and packs to greater acts of slaughter.
 
-The Beastmaster fluidly controls his charges in the midst of battle. He may control up to three (3) creatures that he has personally tamed with the Wrangling Skill. Each creature may make its own Full Action, which may include Move Actions, Attack Actions, etc, with the limitation that if a Beastmaster has his creatures attack, he himself may perform no Attack actions. In addition, the Beastmaster enhances his creatures with new abilities or qualities. Below are listed the baseline creatures a Beastmaster is expected to tame, but GMs and players are encouraged to come up with new abilities!
-
-Razorwing Flock: Razorwing Flock Wing and Beak/Claw attacks are treated as having Pen 6. Clawed Fiend: For every 10 wounds a Clawed Fiend loses, he may make an extra Standard Attack in melee, or make an additional attack as per the Swift and Lightning Attack talents. Khymera: The Khymera gains a PR45 force field that does not overload naturally, and its attacks gain the Warp Weapon quality.
-
 ## Requirements
 
 **Required Career:** Drukhari Wych
@@ -30,6 +26,8 @@ Razorwing Flock: Razorwing Flock Wing and Beak/Claw attacks are treated as havin
 **Alternate Rank:** 4 (13,000xp or higher)
 
 Careers: [Wych](../careers/wych-rt.md).
+
+Talents and traits introduced here: [Shamanic Insights](../talents/shamanic-insights.md).
 
 ## Advances
 

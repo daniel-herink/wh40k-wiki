@@ -9,6 +9,7 @@ tags: [elite-advance, line-rt, fan-made]
 authority: fan
 sources:
   - "rt/rt-the-fringe-is-yours p104"
+  - "rt/rt-the-fringe-is-yours p105"
 ---
 
 # Imperial Knight (RT)
@@ -23,7 +24,15 @@ One does not simply “become” an Imperial Knight, but must be born into it. U
 
 ## Requirements
 
-**Restrictions:** Only Human, non-mutant, non-psykers can select this Elite Advance package. This must be selected at character generation (which may cause an XP deficit which must be paid off through play),
+**Restrictions:** Only Human, non-mutant, non-psykers can select this Elite Advance package. This must be selected at character generation (which may cause an XP deficit which must be paid off through play), unless the GM deems otherwise (for example, generating a Freeblade Knight character).
+
+**Advance Cost:** 1,000 xp
+
+**Effect:** Gain the Drive (Walker) skill, the Knight apparent trait, and the Peer (Your Knightly House Here) talent. In addition, the character may spend XP on the Imperial Knight Advance table. It should also stand to reason that your GM and you should discuss what type of Knight the character gets. After all, what is a Noble without his Knight?
+
+**Note:** Talents with Knight Questoris as a prerequisite only function when piloting a Knight, and not outside of one.
+
+Talents and traits introduced here: [Knight Apparent](../traits/knight-apparent.md), [Knight Questoris](../traits/knight-questoris.md), [Knight Seneschal](../traits/knight-seneschal.md), [Master of the Hunt](../talents/master-of-the-hunt.md), [Hell Rider](../talents/hell-rider.md), [Favored of Mars](../talents/favored-of-mars.md), [Indomitable](../talents/indomitable.md).
 
 ## Advances
 
@@ -57,4 +66,4 @@ One does not simply “become” an Imperial Knight, but must be born into it. U
 | [Knight Seneschal](../traits/knight-seneschal.md) | 800 | Trait | Knight Questoris, X |
 | [Indomitable](../talents/indomitable.md) | 800 | Talent | victories in a Knight Knight Seneschal |
 
-_Source: RT The Fringe is Yours, p. 104_
+_Source: RT The Fringe is Yours, p. 104, 105_

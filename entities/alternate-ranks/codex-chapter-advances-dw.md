@@ -14,6 +14,8 @@ sources:
 
 For Space Marines of this Chapter, whatever their Speciality. See also the [Space Marine and Deathwatch advances](../careers/space-marine-advances-dw.md).
 
+Solo and Squad Mode abilities: [Codex Chapters](../mode-abilities/codex-solo-and-squad-mode-abilities-dw.md).
+
 ## Advances
 
 | Advance | Cost | Type | Prerequisites |

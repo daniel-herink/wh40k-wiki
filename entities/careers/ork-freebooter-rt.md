@@ -185,7 +185,7 @@ Rank 5, 17,000–20,999 xp.
 | Command +10 | 300 | Skill | Command |
 | Common Lore (Imperial Guard) +10 | 300 | Skill | Common Lore (Imperial Guard) |
 | Pilot (Personal) | 300 | Skill | — |
-| Hulking | 300 | Talent | S 50, T 50 |
+| [Hulking](../traits/size.md) | 300 | Talent | S 50, T 50 |
 | [Berserk Charge](../talents/berserk-charge.md) | 500 | Talent | — |
 | [Give it Sum Dakka!](../talents/give-it-sum-dakka.md) | 500 | Talent | Ork, Bulging Biceps, Strength 50 |
 | [Frenzy](../talents/frenzy.md) | 800 | Talent | — |

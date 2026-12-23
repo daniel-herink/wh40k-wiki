@@ -3,7 +3,7 @@ title: "Mechadendrite Use"
 slug: mechadendrite-use
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [talent, talent-group, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -74,6 +74,9 @@ Same text in: OW Core Rulebook, p. 149.
 
 ### Dark Heresy (2nd ed.)
 
-The Acolyte is trained in the use of a particular kind of mechadendrite (see page 183) in much the same way as Weapon Training allows the use of weapons. Though there are many different types of mechadendrites, this talent divides them into two broad categories: • Weapon: Mechadendrites of this type end in either ranged or close combat weapons, and have the supplemental power supplies and mechanical support necessary for combat. • Utility: Including such varied types as Manipulator, Medicae, Utility, Optical, and countless others, these generally require less hardy mountings, but all function in a similar manner.
+The Acolyte is trained in the use of a particular kind of mechadendrite (see page 183) in much the same way as Weapon Training allows the use of weapons. Though there are many different types of mechadendrites, this talent divides them into two broad categories:
+
+- Weapon: Mechadendrites of this type end in either ranged or close combat weapons, and have the supplemental power supplies and mechanical support necessary for combat.
+- Utility: Including such varied types as Manipulator, Medicae, Utility, Optical, and countless others, these generally require less hardy mountings, but all function in a similar manner.
 
 _Source: DH2 Core Rulebook, p. 131_

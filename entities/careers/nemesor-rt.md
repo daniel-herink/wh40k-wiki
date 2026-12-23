@@ -46,7 +46,17 @@ _Source: RT Fear and Loathing 1.5.2, p. 38_
 
 ## Characteristic advances
 
-_The source gives no table of characteristic costs for this career._
+| Characteristic | Simple | Intermediate | Trained | Expert |
+|---|---|---|---|---|
+| Weapon Skill | 200 | 350 | 600 | 900 |
+| Ballistic Skill | 600 | 900 | 1200 | 2000 |
+| Strength | 350 | 600 | 850 | 1200 |
+| Toughness | 350 | 600 | 850 | 1200 |
+| Agility | 600 | 900 | 1200 | 2000 |
+| Intelligence | 200 | 350 | 600 | 900 |
+| Perception | 600 | 900 | 1200 | 2000 |
+| Willpower | 350 | 600 | 850 | 1200 |
+| Fellowship | 200 | 350 | 600 | 900 |
 
 ## Ranks
 
@@ -189,7 +199,7 @@ Rank 7, 25,000–29,999 xp.
 | Scholastic Lore (Legends) | 300 | Skill | — |
 | Pilot (Spacecraft) +10 | 300 | Skill | Pilot (Spacecraft) |
 | [Logis Implant](../talents/logis-implant.md) | 600 | Talent | — |
-| Master and Commander | 600 | Talent | Int 35, Fel 35 |
+| [Master and Commander](../talents/master-commander.md) | 600 | Talent | Int 35, Fel 35 |
 | [Crack Shot](../talents/crack-shot.md) | 600 | Talent | — |
 | [Exotic Weapon Training (Any Necron)](../talents/exotic-weapon-training.md) | 600 | Talent | — |
 | Mindshackle Scarabs Certification | 1000 | Talent | — |

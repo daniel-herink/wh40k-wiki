@@ -9,6 +9,7 @@ tags: [advanced-speciality, line-dw]
 sources:
   - "dw/dw-ritesofbattle p111"
   - "dw/dw-ritesofbattle p112"
+  - "dw/dw-ritesofbattle p113"
 ---
 
 # Deathwatch Dreadnought (DW)
@@ -25,11 +26,35 @@ Rare as it is for a Space Marine to be revered enough to become an Old One it is
 
 It is a rare and valued Kill-team that is accompanied by a Deathwatch Dreadnought into the field. Such a precious resource is only risked at times of greatest peril and on missions that would be doomed to failure without their unique capabilities. Most Deathwatch Dreadnoughts follow of the traditional weapon configurations handed down over uncounted centuries like the Deredo with its power claws and heavy flamers, or the Furibundus with its twin-linked lascannon and cyclone missile launcher. At times of special need, however, Forge Masters have created many of their own armament variants based on these sacred designs but more suited to exceptional environments and particular xenos foes. In ages past, Deathwatch Dreadnoughts have been equipped with siege hammers expressly for the purpose of overcoming Ork fortifications, outfitted with quad autocannon for bringing down Eldar raiders and mounted with additional flamer batteries for clearing Hrud warrens. Such egregious interference with the sacred form of the Dreadnought does little to assuage the concerns of more traditionally-minded Chapters about the practices of the Deathwatch in this field. A Kill-team blessed with Dreadnought support can face some unique challenges. A silent approach, for example, becomes almost impossible without extensive use of Stummers or other specialist equipment. The local terrain must also be capable of supporting the tremendous weight of the machine. In practice a Dreadnought is commonly kept in reserve, coordinating operations from an orbiting vessel. Once the enemy has been located the Dreadnought is normally inserted directly into combat via drop pod, Thunderhawk gunship or teleportarium.
 
+When a Battle-Brother is entombed in a dreadnought’s sarcophagus, he permanently changes and becomes both something more and less than he was. Because of this, the Deathwatch Dreadnought Advanced Specialisation is different from other kinds of Advanced Specialities and will irrevocably alter the character that takes it. Also, unlike the other kinds of Advanced Specialities, becoming a Dreadnought is not something which occurs lightly or as the result of a whim; only great heroes mortally wounded in battle are given the honour of becoming Dreadnoughts. This means that the choice to take this Specialisation must be made between both the GM and the player and usually only as the result of the player’s character being mortally wounded with little or no chance of recovery. The process is also long and involved and will likely remove the character from play for some time and change their relationship with the rest of the Kill-team. For this and several other reasons, players should consider carefully before they decide to turn their Battle-Brother into a Deathwatch Dreadnought. For guidelines and advice on including Dreadnought characters in games of DEATHWATCH and how they fit into the rest of the Kill-team see Role-playing Dreadnoughts on page 113.
+
 ## Requirements
 
 **Requirements:** 0 Fate Points, Renown 60+, Must have performed a great deed, may not be a Librarian
 
 **Cost:** 5000 xp
+
+Talents and traits introduced here: [Weight of Years](../traits/weight-of-years.md), [Engine of War](../traits/engine-of-war.md).
+
+## Cast off your mortal frame
+
+When a Battle-Brother becomes a Dreadnought, the following effects apply: The Space Marine is now entombed within a massive armoured shell, and he now follows all the game rules for vehicles found on page 164. The Space Marine’s Strength and Agility are adjusted to match that of the Dreadnought he is placed into (most often 70 Strength and 20 Agility). The character gains the Peer (Adeptus Astartes) Talent and the following Traits:
+
+- Auto-stabilised
+- Engine of War
+- Size (Enormous)
+- Sturdy
+- Weight of Years
+
+## Dreadnought armour and weapons
+
+Dreadnoughts cannot use normal armour and weapons like other Battle-Brothers. When a Dreadnought is created it is sealed in armour plates that take the place of his power armour and each of his arms becomes a hard point which may mount a weapon. A Dreadnought character may choose a single weapon system for each of his arms from the following: Right Arm: Assault Cannon, Heavy Bolter, Twin-linked Lascannon, Multi-melta, Plasma Cannon or Missile Launcher Left Arm: Dreadnought Close Combat Weapon (comes with an under-slung Storm Bolter, Melta Gun, or Heavy Flamer) or Missile Launcher.
+
+The GM may allow Dreadnought characters to mount different heavy or basic weapons and add additional armour plating in special circumstances or for special missions.
+
+## Dreadnoughts and advancements
+
+In addition to the Dreadnought-specific advance table above, Dreadnoughts can benefit from the Skills and Talents on Table 2–6. If a Dreadnought attempts to use a Skill (or Talent) that is not listed on Table 2–6, the Dreadnought automatically fails any associated Tests. The Dreadnought may purchase new Skills and Talents from the General Space Marine Advances (see pages 60–63 in the DEATHWATCH Rulebook) provided they are on Table 2–6. In addition, he may purchase Characteristic Advances. However, Advances in Strength, Toughness, and Agility may not be selected (at the GM’s discretion, these Characteristics may be eligible to be improved on a case-by-case basis).
 
 ## Advances
 
@@ -52,4 +77,4 @@ It is a rare and valued Kill-team that is accompanied by a Deathwatch Dreadnough
 | [Thunder Charge](../talents/thunder-charge.md) | 2000 | Talent | — |
 | [Whirlwind of Death](../talents/whirlwind-of-death.md) | 2000 | Talent | — |
 
-_Source: DW ritesofbattle, p. 111, 112_
+_Source: DW ritesofbattle, p. 111, 112, 113_

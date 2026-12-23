@@ -3,7 +3,7 @@ title: "Divine Ministration"
 slug: divine-ministration
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1, rt]
 tags: [talent, line-dh1, line-rt]
 sources:
@@ -26,7 +26,9 @@ sources:
 
 You are a vessel for the Emperor’s mercy and beneficence, your skill and faith in His divinity can heal where no mere skill can.
 
-• When Testing Medicae, you may spend a Fate Point to restore an amount of Damage equal to your Willpower Bonus instead of the normal amount. This amount is then added to and multiplied in the normal way depending on the type of care (see the Medicae skill description on page 104 of Dark Heresy). In the case of first aid to a Lightly Wounded character, you restore an amount of Damage equal to your Willpower Bonus plus your Intelligence Bonus. • You may spend a Fate Point to remove all Fatigue from a number of people equal to twice your Willpower Bonus. • You may burn a Fate Point to allow a character who has just died to become Critically Wounded instead. This power has its limits though, (bullet to the chest—yes, missing a head—no) and it’s subject to the GMs approval. If use of the Divine Ministration fails to work in this way, the Fate Point is not lost.
+- When Testing Medicae, you may spend a Fate Point to restore an amount of Damage equal to your Willpower Bonus instead of the normal amount. This amount is then added to and multiplied in the normal way depending on the type of care (see the Medicae skill description on page 104 of Dark Heresy). In the case of first aid to a Lightly Wounded character, you restore an amount of Damage equal to your Willpower Bonus plus your Intelligence Bonus.
+- You may spend a Fate Point to remove all Fatigue from a number of people equal to twice your Willpower Bonus.
+- You may burn a Fate Point to allow a character who has just died to become Critically Wounded instead. This power has its limits though, (bullet to the chest—yes, missing a head—no) and it’s subject to the GMs approval. If use of the Divine Ministration fails to work in this way, the Fate Point is not lost.
 
 _Source: DH1 The Inquisitor's Handbook, p. 52_
 

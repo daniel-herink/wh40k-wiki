@@ -3,7 +3,7 @@ title: "Swarm"
 slug: swarm
 type: trait
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [rt, bc]
 tags: [trait, creature-trait, line-rt, line-bc]
 sources:
@@ -24,7 +24,15 @@ sources:
 
 ## Rules text
 
-Some creatures move in ravenous, overwhelming swarms, washing over and devouring everything in their wake as an inexorable tide of countless tiny maws. A creature with the Swarm Trait is different from a normal creature in the following ways: • A mass of creatures with this Trait are treated as a single creature for all intents and purposes in combat. • A creature with the Swarm Trait reduces all Damage it would suffer from attacks without the Blast, Flame, or Scatter Quality by half. • A creature with the Swarm Trait cannot be Knocked Down, Grappled, or Pinned. • A creature with the Swarm Trait can “pour” through small openings its Size Trait would not normally allow at the Game Master’s discretion. • A creature with the Swarm Trait cannot Jump. • A creature with the Swarm Trait’s Size Trait varies based on its remaining Wounds as follows: an Average Size Swarm has 10 Wounds, and for every 20 full additional Wounds the Swarm creature has, its Size increases to the next category. • A creature with the Swarm Trait makes one additional melee attack as part of its Standard Attack Action for every 10 full Wounds it has remaining.
+Some creatures move in ravenous, overwhelming swarms, washing over and devouring everything in their wake as an inexorable tide of countless tiny maws. A creature with the Swarm Trait is different from a normal creature in the following ways:
+
+- A mass of creatures with this Trait are treated as a single creature for all intents and purposes in combat.
+- A creature with the Swarm Trait reduces all Damage it would suffer from attacks without the Blast, Flame, or Scatter Quality by half.
+- A creature with the Swarm Trait cannot be Knocked Down, Grappled, or Pinned.
+- A creature with the Swarm Trait can “pour” through small openings its Size Trait would not normally allow at the Game Master’s discretion.
+- A creature with the Swarm Trait cannot Jump.
+- A creature with the Swarm Trait’s Size Trait varies based on its remaining Wounds as follows: an Average Size Swarm has 10 Wounds, and for every 20 full additional Wounds the Swarm creature has, its Size increases to the next category.
+- A creature with the Swarm Trait makes one additional melee attack as part of its Standard Attack Action for every 10 full Wounds it has remaining.
 
 _Source: RT faithandcoin, p. 143_
 

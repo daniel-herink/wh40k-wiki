@@ -9,6 +9,7 @@ tags: [elite-advance, line-rt, fan-made]
 authority: fan
 sources:
   - "rt/rt-the-fringe-is-yours p83"
+  - "rt/rt-the-fringe-is-yours p84"
 ---
 
 # Archmagos (RT)
@@ -35,6 +36,8 @@ Forbidden Lore (Choose One) +10
 
 Careers: [Explorator](../careers/explorator-rt.md).
 
+Talents and traits introduced here: [High Techno-Arcana](../talents/high-techno-arcana.md).
+
 ## Advances
 
 | Advance | Cost | Type | Prerequisites |
@@ -51,4 +54,4 @@ Careers: [Explorator](../careers/explorator-rt.md).
 | [Good Reputation (Adeptus Mechanicus)](../talents/good-reputation.md) | 500 | Talent | Peer (Adeptus Mechanicus), Fel 50 |
 | [High Techno-Arcana](../talents/high-techno-arcana.md) | 1000 | Talent | — |
 
-_Source: RT The Fringe is Yours, p. 83_
+_Source: RT The Fringe is Yours, p. 83, 84_

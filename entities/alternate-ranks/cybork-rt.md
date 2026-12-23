@@ -21,12 +21,6 @@ Sometimes an ork gets so critically injured that only bionik reconstruction can 
 
 The Ork is beginning to come to grips with his new body. The Ork suffers a -30 penalty to Concealment and Silent Move tests as if he was wearing Armor with 7+ AP. “Delicate” tasks are at a -20. However, the Ork may be healed with Tech Use in the same method as Medicae, and the additional Toughness Bonus from relevant cybernetics to a location are improved by 1 (For example, a bionic arm that grants 2 additional Toughness Bonus now grants 3).
 
-The first thing an enterprising Cybork does with his new body is turn off all the power safeties, if there even were any to begin with. As a Half Action, the Cybork may spend a Fate Point and make a Challenging (+0) Tech-Use Test. If he succeeds, he gains either the Unnatural Strength or Unnatural Toughness Trait, or increases their current value by +1. These Traits persist for a number of Rounds equal to his Intelligence Bonus. The Cybork may end the effect at any time. At the end of each Round in which the character allows it to persist, he gains 1 level of Fatigue.
-
-Orks love a good upgrade just as anyone else. All of the Cybork’s cybernetics count as being one level of Craftsmanship higher than their base Craftsmanship (so for instance, a Poor Craftsmanship bionic arm would become Common Craftsmanship, or a Good Craftsmanship limb would become Best Craftsmanship).
-
-The Ork has become so used to his cybernetics that they are just as ‘ard as he is. Any location covered by a bionic replacement gains a PR35 “shield” that does not overload, representing hits deflecting from heavily armored surfaces and materials.
-
 ## Requirements
 
 **Required Career:** Ork Freeboota
@@ -38,6 +32,8 @@ The Ork has become so used to his cybernetics that they are just as ‘ard as he
 **Effect:** Gain the Tinboy Brute Trait, and access to the Cybork Advances.
 
 Careers: [Ork Freebooter](../careers/ork-freebooter-rt.md).
+
+Talents and traits introduced here: [Bionik Boost](../talents/bionik-boost.md), [Bionik Kalibrashuns](../talents/bionik-kalibrashuns.md), [Cybork Supremacy](../talents/cybork-supremacy.md).
 
 ## Advances
 

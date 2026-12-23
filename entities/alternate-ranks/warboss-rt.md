@@ -45,7 +45,7 @@ Talents and traits introduced here: [Prophet of the Waaagh!](../talents/prophet-
 | [Air of Authority](../talents/air-of-authority.md) | 500 | Talent | Fel 30 OR S 40 |
 | [Counter Attack](../talents/counter-attack.md) | 500 | Talent | WS 40 |
 | [Master Orator](../talents/master-orator.md) | 500 | Talent | Fel 30 OR S 40 |
-| Master and Commander | 500 | Talent | Int 35, Fel 35 OR S 45 |
+| [Master and Commander](../talents/master-commander.md) | 500 | Talent | Int 35, Fel 35 OR S 45 |
 | [WAAAGH!](../talents/waaagh.md) | 500 | Talent | WS40, Berserk Charge, Furious Assault |
 | [Prophet of the WAAAGH!](../talents/prophet-of-the-waaagh.md) | 500 | Talent | — |
 | [An’ Dey Know No Zoggin’ Fear](../talents/an-dey-know-no-zoggin-fear.md) | 500 | Talent | — |

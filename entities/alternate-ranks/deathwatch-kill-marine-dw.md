@@ -9,6 +9,7 @@ tags: [advanced-speciality, line-dw]
 sources:
   - "dw/dw-ritesofbattle p124"
   - "dw/dw-ritesofbattle p125"
+  - "dw/dw-ritesofbattle p126"
 ---
 
 # Deathwatch Kill-Marine (DW)
@@ -32,6 +33,20 @@ More cynical commentators have noted that the portrayal of the Kill-marine as so
 **Requirements:** Rank 1 or more, Fellowship 40+, cannot be a Techmarine or Apothecary
 
 **Cost:** 1000 xp
+
+Talents and traits introduced here: [Web of Peers](../talents/web-of-peers.md).
+
+## Kill-marine special ability: one man kill-team
+
+It is the life of the Kill-marine to seldom work alongside his own Battle-Brothers. Usually he works alone or in the company of powerful members of the Imperium such as Inquisitors, Rogue Traders or Tech Magos. As a result of their time away from the support of their Battle-Brothers, a Kill-marine learns to be more resourceful, develop his own combat techniques and fight as a one man Kill-team. This unique ability allows the Killmarine to enter Squad Mode (see page 219 in the DEATHWATCH Rulebook) without the support of another Battle-Brother. The Battle-Brother generates and uses his Cohesion as normal, though he receives no bonus Cohesion points for having the Command Skill—he simply need not be in support range of another Battle-Brother to enter or maintain Squad Mode. When in Squad Mode the Kill-marine can use the following (and only the following) Squad Mode Abilities: Bolter Assault, Dig in, Fire for Effect, Furious Charge and Regroup.
+
+## Kill-marines in dark heresy and rogue trader
+
+Kill-marine Battle-Brothers are ideally suited to working alongside either Inquisitors and their retinues or Rogue Traders and their crews. During the course of their travels it is even possible that a Kill-marine may spend extended periods in the company of such individuals and accompany them on many adventures, aiding them in whatever endeavours they might undertake. Kill-marines nevertheless stand apart from those around them (they are members of the Adeptus Astartes after all), and will usually be following their own agendas. GMs should also consider carefully before allowing a player to introduce a Kill-marine Battle-Brother into either a game of DARK HERESY or ROGUE TRADER as they are considerably more powerful (most notably in combat) that other characters from those games. However, under the right circumstances and with the right players it can make for an interesting and exciting campaign.
+
+## The saviour of bersitor
+
+Bersitor is located in what is now the Orpheus Salient. During the Crusade’s first contact with the planet, a lone Battle-Brother was dispatched to deal with an unknown xenos threat in the ruins of the planet’s primary hive. Recent speculation disagrees on whether the alien presence was in fact a vanguard of Hive Fleet Dagon, or some other un-documented xenoform. However, the deployed Kill-Marine was apparently able to single-handedly cleanse the hive ruins, as the Imperium began repopulation of the site only a few weeks after his departure.
 
 ## Advances
 
@@ -64,4 +79,4 @@ More cynical commentators have noted that the portrayal of the Kill-marine as so
 
 †New Talent
 
-_Source: DW ritesofbattle, p. 124, 125_
+_Source: DW ritesofbattle, p. 124, 125, 126_

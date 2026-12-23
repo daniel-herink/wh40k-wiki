@@ -194,7 +194,10 @@ _Source: OW Core Rulebook, p. 206_
 
 #### Dark Heresy (2nd ed.)
 
-These implanted devices duplicate the effects of sensor systems that go beyond normal human senses. In all cases, their use requires concentration and a Half Action. Common systems function identically to a standard hand-held auspex device (see page 175). • Poor systems possess only a single detection ability (heat, radiation, electromagnetics, or very rarely daemonic taint) and have the limited range of 20 metres. If the augur is set to detect daemonic taint, it has the possibility to be overwhelmed and malfunction should a Warp-denizen get too close. • Good systems function as a full auspex, but also allow the character to re-roll all Perception-based tests.
+These implanted devices duplicate the effects of sensor systems that go beyond normal human senses. In all cases, their use requires concentration and a Half Action. Common systems function identically to a standard hand-held auspex device (see page 175).
+
+- Poor systems possess only a single detection ability (heat, radiation, electromagnetics, or very rarely daemonic taint) and have the limited range of 20 metres. If the augur is set to detect daemonic taint, it has the possibility to be overwhelmed and malfunction should a Warp-denizen get too close.
+- Good systems function as a full auspex, but also allow the character to re-roll all Perception-based tests.
 
 _Source: DH2 Core Rulebook, p. 182_
 
@@ -318,13 +321,21 @@ _Source: BC Core Rulebook, p. 190_
 
 #### Only War
 
-One of the more common replacement limbs to be found, Common Craftsmanship versions ape a normal hand and arm exactly, retaining strength, dexterity and sense of touch. • Poor Craftsmanship versions are more cumbersome and visibly artificial; halve the owner’s Agility score where matters of fine dexterity are involved. In addition, Weapon Skill and Ballistic Skill Tests made when using the limb take a –5 penalty. • Good Craftsmanship bionic arms improve on natural design and provide a +10 bonus on Agility Tests requiring delicate manipulation. • Best Craftsmanship arms add a +10 bonus to Strength Tests using the arm and can be used to store small items such as pistol ammo clips inside concealed interior compartments.
+One of the more common replacement limbs to be found, Common Craftsmanship versions ape a normal hand and arm exactly, retaining strength, dexterity and sense of touch.
+
+- Poor Craftsmanship versions are more cumbersome and visibly artificial; halve the owner’s Agility score where matters of fine dexterity are involved. In addition, Weapon Skill and Ballistic Skill Tests made when using the limb take a –5 penalty.
+- Good Craftsmanship bionic arms improve on natural design and provide a +10 bonus on Agility Tests requiring delicate manipulation.
+- Best Craftsmanship arms add a +10 bonus to Strength Tests using the arm and can be used to store small items such as pistol ammo clips inside concealed interior compartments.
 
 _Source: OW Core Rulebook, p. 205_
 
 #### Dark Heresy (2nd ed.)
 
-Bionic arms are a common replacement, and Common models can mimic normal hand and arm functions, including dexterity and even sense of touch. • Poor craftsmanship versions are more cumbersome and visibly artificial; halve the owner’s Agility characteristic (rounded up) where matters of fine dexterity are involved. In addition, Weapon Skill and Ballistic Skill tests made when using the limb suffer a –5 penalty. • Good craftsmanship bionic arms improve on natural design and provide a +10 bonus on Agility tests requiring delicate manipulation. • Best craftsmanship bionic arms provide a +10 bonus on Agility tests requiring delicate manipulation and add a +10 bonus to Strength tests using the arm. They can be also used to store small items (such as pistol ammo clips) inside concealed interior compartments within the arm.
+Bionic arms are a common replacement, and Common models can mimic normal hand and arm functions, including dexterity and even sense of touch.
+
+- Poor craftsmanship versions are more cumbersome and visibly artificial; halve the owner’s Agility characteristic (rounded up) where matters of fine dexterity are involved. In addition, Weapon Skill and Ballistic Skill tests made when using the limb suffer a –5 penalty.
+- Good craftsmanship bionic arms improve on natural design and provide a +10 bonus on Agility tests requiring delicate manipulation.
+- Best craftsmanship bionic arms provide a +10 bonus on Agility tests requiring delicate manipulation and add a +10 bonus to Strength tests using the arm. They can be also used to store small items (such as pistol ammo clips) inside concealed interior compartments within the arm.
 
 _Source: DH2 Core Rulebook, p. 181_
 
@@ -360,13 +371,19 @@ _Source: DW Core Rulebook, p. 178_
 
 ### Description
 
-In the basic Common version, locomotion bionics are fully integrated into the hip with a spinal link and allow a Guardsman to walk, run, and climb at normal human levels. • Poor Craftsmanship models, however, are lumbering affairs that reduce a character’s movement rate by one, and when running the user must succeed on an Ordinary (+10) Agility Test or fall at the end of his movement. • Good Craftsmanship level artificial legs grant the owner the Sprint Talent and add a +20 bonus to Athletics Tests made to jump or leap.
+In the basic Common version, locomotion bionics are fully integrated into the hip with a spinal link and allow a Guardsman to walk, run, and climb at normal human levels.
+
+- Poor Craftsmanship models, however, are lumbering affairs that reduce a character’s movement rate by one, and when running the user must succeed on an Ordinary (+10) Agility Test or fall at the end of his movement.
+- Good Craftsmanship level artificial legs grant the owner the Sprint Talent and add a +20 bonus to Athletics Tests made to jump or leap.
 
 _Source: OW Core Rulebook, p. 206_
 
 #### Dark Heresy (2nd ed.)
 
-These bionics are fully integrated into the hip with a spinal link, and Common versions allow the user to walk, run, and climb at normal human levels. • Poor craftsmanship models are lumbering affairs that reduce a character’s Movement rate by 1, and when running, the user must succeed on an Ordinary (+10) Agility test or fall Prone at the end of his movement. • Good craftsmanship bionic legs grant the owner the Sprint talent, and add a +20 bonus to Agility tests that he makes when attempting to jump or leap.
+These bionics are fully integrated into the hip with a spinal link, and Common versions allow the user to walk, run, and climb at normal human levels.
+
+- Poor craftsmanship models are lumbering affairs that reduce a character’s Movement rate by 1, and when running, the user must succeed on an Ordinary (+10) Agility test or fall Prone at the end of his movement.
+- Good craftsmanship bionic legs grant the owner the Sprint talent, and add a +20 bonus to Agility tests that he makes when attempting to jump or leap.
 
 _Source: DH2 Core Rulebook, p. 182_
 
@@ -454,13 +471,19 @@ _Source: BC Core Rulebook, p. 190_
 
 #### Only War
 
-Common bionic lungs and implanted respiratory systems mimic the action of human lungs and keep the body supplied with oxygen. Such characters gain a +20 bonus to Toughness Tests made to resist airborne toxins and gas weapons. • Poor bionic lungs offer the same benefits as the Common system. However, they are raucously loud affairs and characters suffer a –20 penalty to Stealth Tests. A generally poor oxygen supply to the body means that the character suffers a –10 penalty on all Tests involving strenuous physical activity. • Good bionic lungs count as a full life support system— thus if for any reason the user’s own respiratory system fails, his bionic lungs keep his blood oxygenated— and their presence can be unnoticeable if designed to be so.
+Common bionic lungs and implanted respiratory systems mimic the action of human lungs and keep the body supplied with oxygen. Such characters gain a +20 bonus to Toughness Tests made to resist airborne toxins and gas weapons.
+
+- Poor bionic lungs offer the same benefits as the Common system. However, they are raucously loud affairs and characters suffer a –20 penalty to Stealth Tests. A generally poor oxygen supply to the body means that the character suffers a –10 penalty on all Tests involving strenuous physical activity.
+- Good bionic lungs count as a full life support system— thus if for any reason the user’s own respiratory system fails, his bionic lungs keep his blood oxygenated— and their presence can be unnoticeable if designed to be so.
 
 _Source: OW Core Rulebook, p. 206_
 
 #### Dark Heresy (2nd ed.)
 
-Common bionic lungs and implanted respiratory systems mimic the action of human lungs and keep the body supplied with oxygen. Such characters gain a +20 bonus to Toughness tests made to resist airborne toxins and gas weapons. • Poor bionic lungs offer the same benefits as the Common system, but are raucously loud affairs and characters suffer a –20 penalty to Stealth tests. Their generally poor oxygen supply to the body means that the character suffers a –10 penalty on all tests involving strenuous physical activity. • Good bionic lungs count as a full life support system—if for any reason the user’s own respiratory system fails, his bionic lungs keep his blood oxygenated—and can be designed to be unnoticeable if desired.
+Common bionic lungs and implanted respiratory systems mimic the action of human lungs and keep the body supplied with oxygen. Such characters gain a +20 bonus to Toughness tests made to resist airborne toxins and gas weapons.
+
+- Poor bionic lungs offer the same benefits as the Common system, but are raucously loud affairs and characters suffer a –20 penalty to Stealth tests. Their generally poor oxygen supply to the body means that the character suffers a –10 penalty on all tests involving strenuous physical activity.
+- Good bionic lungs count as a full life support system—if for any reason the user’s own respiratory system fails, his bionic lungs keep his blood oxygenated—and can be designed to be unnoticeable if desired.
 
 _Source: DH2 Core Rulebook, p. 182_
 
@@ -472,7 +495,10 @@ _Source: DH2 Core Rulebook, p. 182_
 
 ### Description
 
-Eyes, ears, and even noses are often lost through combat or accident, and replacement versions use cranial interfaces to allow a very close approximation to natural senses. Bionic eyes in particular are frequently seen amongst senior Imperial Guard officers, Rogue Traders, and other powerful individuals. Common systems, while usually clearly artificial and often oversized, manage to more or less duplicate the approximate human range of senses adequately and have no further game effects. • Poor quality cybernetic senses are problem-ridden imitations of the real thing. Hearing might be troubled by static, for example, or vision rendered in low-resolution monochrome. A character with this system suffers a –20 penalty to tests made involving the cybernetic sense. • Good cybernetic senses grant a +10 bonus to tests using that particular sense, and a +20 bonus to tests made to resist attacks on the sense itself, such as deafening noises and blinding flashes. Advanced cybernetic eyes can also incorporate magnifying lenses, a full photo-visor, or a system granting the Dark-sight trait (see page 135). Advanced cybernetic ears can also include an internal micro-bead system. Each additional upgrade requires a separate Requisition test to be fitted into existing cybernetic senses.
+Eyes, ears, and even noses are often lost through combat or accident, and replacement versions use cranial interfaces to allow a very close approximation to natural senses. Bionic eyes in particular are frequently seen amongst senior Imperial Guard officers, Rogue Traders, and other powerful individuals. Common systems, while usually clearly artificial and often oversized, manage to more or less duplicate the approximate human range of senses adequately and have no further game effects.
+
+- Poor quality cybernetic senses are problem-ridden imitations of the real thing. Hearing might be troubled by static, for example, or vision rendered in low-resolution monochrome. A character with this system suffers a –20 penalty to tests made involving the cybernetic sense.
+- Good cybernetic senses grant a +10 bonus to tests using that particular sense, and a +20 bonus to tests made to resist attacks on the sense itself, such as deafening noises and blinding flashes. Advanced cybernetic eyes can also incorporate magnifying lenses, a full photo-visor, or a system granting the Dark-sight trait (see page 135). Advanced cybernetic ears can also include an internal micro-bead system. Each additional upgrade requires a separate Requisition test to be fitted into existing cybernetic senses.
 
 _Source: DH2 Core Rulebook, p. 182_
 
@@ -550,7 +576,10 @@ _Source: OW Core Rulebook, p. 207_
 
 #### Dark Heresy (2nd ed.)
 
-Commonly used to repair a severely damaged brain or (hopefully) augment its abilities, these often-risky implant systems represent a major step from simply replacing a limb to altering a character from human to mechanism. Common-level implants can restore paralysed and brain-damaged users to a semblance of normality, but with a permanent loss of 1d10 points from the character’s Weapon Skill, Ballistic Skill, Agility, Intelligence, and Fellowship characteristics. • Poor versions restore brain function, but destroy the subject’s personality and memories, rendering them no better than a servitor, and as such are unsuitable for PCs. • Good cerebral implants are very rare even among high ranking Imperial officials, and are exceedingly difficult to acquire, becoming Near Unique in Availability. These grant the user the Unnatural Intelligence (2) trait (see page 139) and a +20 bonus to Logic and Lore tests, thanks to the superior mental capabilities he now enjoys.
+Commonly used to repair a severely damaged brain or (hopefully) augment its abilities, these often-risky implant systems represent a major step from simply replacing a limb to altering a character from human to mechanism. Common-level implants can restore paralysed and brain-damaged users to a semblance of normality, but with a permanent loss of 1d10 points from the character’s Weapon Skill, Ballistic Skill, Agility, Intelligence, and Fellowship characteristics.
+
+- Poor versions restore brain function, but destroy the subject’s personality and memories, rendering them no better than a servitor, and as such are unsuitable for PCs.
+- Good cerebral implants are very rare even among high ranking Imperial officials, and are exceedingly difficult to acquire, becoming Near Unique in Availability. These grant the user the Unnatural Intelligence (2) trait (see page 139) and a +20 bonus to Logic and Lore tests, thanks to the superior mental capabilities he now enjoys.
 
 _Source: DH2 Core Rulebook, p. 183_
 
@@ -983,13 +1012,25 @@ _Source: BC Core Rulebook, p. 192_
 
 #### Only War
 
-The Guardsman’s internal energies, either through biological or artificial sources, are channeled into capacitors buried in the flesh, where they can be tapped to recharge items or even released in devastating attacks. With a successful Toughness Test, the character may recharge or power machinery. This requires one minute of mental focus and meditation. The difficulty of the Toughness Test varies depending on the nature of the powered system. • Ordinary (+10): Simple Power Cell, Illuminator • Challenging (+0): Weapon Charge Pack, Data-Slate, Bridge Terminal • Difficult (–10): Shuttle electronics, Servo-Skull • Hard (–20): Lascannon Charge Pack, Servitor, Bridge Hololith • Very Hard (–30): Cogitator Core, Reactor Machine Spirit, Xenos Technology The device can also be used offensively, however it requires Talents to use properly (see page 136). Only a Player Character with Mechanicus Implants Trait (see page 156) may use this device. Poor Craftsmanship variants impose a –10 penalty to all Toughness Tests made to use them. Good Craftsmanship variants grant a +10 bonus to all Toughness Tests made to use them.
+The Guardsman’s internal energies, either through biological or artificial sources, are channeled into capacitors buried in the flesh, where they can be tapped to recharge items or even released in devastating attacks. With a successful Toughness Test, the character may recharge or power machinery. This requires one minute of mental focus and meditation. The difficulty of the Toughness Test varies depending on the nature of the powered system.
+
+- Ordinary (+10): Simple Power Cell, Illuminator
+- Challenging (+0): Weapon Charge Pack, Data-Slate, Bridge Terminal
+- Difficult (–10): Shuttle electronics, Servo-Skull
+- Hard (–20): Lascannon Charge Pack, Servitor, Bridge Hololith
+- Very Hard (–30): Cogitator Core, Reactor Machine Spirit, Xenos Technology The device can also be used offensively, however it requires Talents to use properly (see page 136). Only a Player Character with Mechanicus Implants Trait (see page 156) may use this device. Poor Craftsmanship variants impose a –10 penalty to all Toughness Tests made to use them. Good Craftsmanship variants grant a +10 bonus to all Toughness Tests made to use them.
 
 _Source: OW Core Rulebook, p. 208_
 
 #### Dark Heresy (2nd ed.)
 
-This implanted energy source charges internal capacitors, allowing the character to recharge devices or even unleash powerful energy blasts. With a successful Toughness test, the character recharges or powers machinery. This requires one minute of mental focus and meditation. The difficulty of the Toughness test varies depending on the nature of the powered system. • Ordinary (+10): Simple power cell, glow-globe • Challenging (+0): Lasgun charge pack, dataslate • Difficult (–10): Shuttle launch systems, servo-skull • Hard (–20): Lascannon charge pack, servitor • Very Hard (–30): Cogitator core, xenos technology The device can also be used offensively, but requires talents to use properly as described in Chapter IV: Talents & Traits. Only an Acolyte with the Mechanicus Implants trait (see page 137) may use this device. Poor craftsmanship variants impose a –10 penalty to all Toughness tests made to use them. Good craftsmanship variants grant a +10 bonus to all Toughness tests made to use them.
+This implanted energy source charges internal capacitors, allowing the character to recharge devices or even unleash powerful energy blasts. With a successful Toughness test, the character recharges or powers machinery. This requires one minute of mental focus and meditation. The difficulty of the Toughness test varies depending on the nature of the powered system.
+
+- Ordinary (+10): Simple power cell, glow-globe
+- Challenging (+0): Lasgun charge pack, dataslate
+- Difficult (–10): Shuttle launch systems, servo-skull
+- Hard (–20): Lascannon charge pack, servitor
+- Very Hard (–30): Cogitator core, xenos technology The device can also be used offensively, but requires talents to use properly as described in Chapter IV: Talents & Traits. Only an Acolyte with the Mechanicus Implants trait (see page 137) may use this device. Poor craftsmanship variants impose a –10 penalty to all Toughness tests made to use them. Good craftsmanship variants grant a +10 bonus to all Toughness tests made to use them.
 
 _Source: DH2 Core Rulebook, p. 184_
 
@@ -1177,7 +1218,10 @@ _Source: OW Core Rulebook, p. 209_
 
 #### Dark Heresy (2nd ed.)
 
-These devices, also known as sense-links, allow the owner to interface directly with a machine or technological device. MIUs see widespread use among the Adeptus Mechanicus, who regard them as objects of divine communion. A basic model involves a single spinal or cortex connector, while advanced variants include wrist connector probes—and possibly mechadendrite connectors—in addition to the spinal plug. Common models impose no modifiers to machine spirit communication, and add a +10 bonus to Tech-Use or Operate tests used in conjunction with devices capable of MIU linking. • Poor MIU systems require a Challenging (+0) Willpower test to use and impose a –10 penalty when attempting to interface with a device. • Good models grant a +10 bonus to commune with machine spirits and for Tech-Use, Operate, Logic, Inquiry, and Ballistic Skill tests made as part of interfacing with the MIU systems.
+These devices, also known as sense-links, allow the owner to interface directly with a machine or technological device. MIUs see widespread use among the Adeptus Mechanicus, who regard them as objects of divine communion. A basic model involves a single spinal or cortex connector, while advanced variants include wrist connector probes—and possibly mechadendrite connectors—in addition to the spinal plug. Common models impose no modifiers to machine spirit communication, and add a +10 bonus to Tech-Use or Operate tests used in conjunction with devices capable of MIU linking.
+
+- Poor MIU systems require a Challenging (+0) Willpower test to use and impose a –10 penalty when attempting to interface with a device.
+- Good models grant a +10 bonus to commune with machine spirits and for Tech-Use, Operate, Logic, Inquiry, and Ballistic Skill tests made as part of interfacing with the MIU systems.
 
 _Source: DH2 Core Rulebook, p. 185_
 
