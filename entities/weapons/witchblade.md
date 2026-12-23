@@ -25,7 +25,7 @@ class: ["Melee"]
 
 ## Description
 
-Witchblades are psychically attuned weapons that Eldar walking the Path of the Seer often carry to battle. These blades resonate with their users, enhancing their strength to terrifying levels; Farseers have been known to slash through the heaviest of power armour or cleave battle tanks clean in half with devastating blows from these weapons. "#$
+Witchblades are psychically attuned weapons that Eldar walking the Path of the Seer often carry to battle. These blades resonate with their users, enhancing their strength to terrifying levels; Farseers have been known to slash through the heaviest of power armour or cleave battle tanks clean in half with devastating blows from these weapons.
 
 _Source: RT The Navis Primer, p. 124_
 

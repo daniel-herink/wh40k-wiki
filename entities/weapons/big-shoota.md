@@ -7,6 +7,7 @@ updated: 2026-12-23
 lines: [rt, dh2]
 tags: [weapon, line-rt, line-dh2]
 sources:
+  - "rt/rt-thekoronusbestiary p71"
   - "rt/rt-intothestorm p144"
   - "dh2/dh2-enemies-without p49"
 class: ["Basic"]
@@ -18,10 +19,17 @@ class: ["Basic"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT thekoronusbestiary | 71 | official | Basic | 80m | S/3/10 | 1d10+6 I | 1 | 40 | 1 Full | Inaccurate, Unreliable | 6 kg | Rare |
 | RT intothestorm | 144 | official | Basic | 80m | S/3/10 | 1d10+6 I | 1 | 40 | 1 Full | Inaccurate, Unreliable | 6 kg | Rare/Average |
 | DH2 Enemies Without | 49 | official | Basic | 120m | –/–/10 | 1d10+6 I | 2 | 60 | 2 Full | Inaccurate, Unreliable† | 6 kg | Very Rare |
 
 ## Description
+
+A larger version of the basic Shoota, this weapon is clearly superior in the Ork mind as it is bigger and thus better. The longer range and heavier firepower make it a popular weapon for Da Boyz.
+
+_Source: RT thekoronusbestiary, p. 69_
+
+### Rogue Trader
 
 To the Ork mind, bigger is always better, and as the name suggests, a big shoota is a larger and more destructive version of the standard Ork shoota, though the word “standard” can only be used in the loosest possible sense when applied to Ork technology.
 

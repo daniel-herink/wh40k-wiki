@@ -1,8 +1,8 @@
 {
  "slug": "dw-corerulebook",
  "pages": 401,
- "chars": 1725652,
- "avg_chars": 4303,
+ "chars": 1730155,
+ "avg_chars": 4314,
  "empty_pages": [
   1,
   146
@@ -17,6 +17,6 @@
  "tables_rendered": 0,
  "lig_joins": 4,
  "dup_ratio": 0.0,
- "seconds": 76.0,
+ "seconds": 90.4,
  "error": null
 }

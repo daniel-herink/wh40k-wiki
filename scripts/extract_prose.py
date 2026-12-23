@@ -737,9 +737,11 @@ def fix_drop_caps(ordered: list[dict], body_size: float, vocab: set[str] | None 
 
 def ocr_tables(slug: str) -> dict[int, list[str]]:
     """{page: [markdown table, ...]} from data/ocr_tables/SLUG.md (scripts/ocr_tables.py)."""
-    f = Path(__file__).resolve().parent.parent / "data" / "ocr_tables" / f"{slug}.md"
+    folder = Path(__file__).resolve().parent.parent / "data" / "ocr_tables"
+    files = [folder / f"{slug}.md", folder / f"{slug}-extra.md"]          # -extra: hand-checked, not generated
+    text = "\n".join(f.read_text() for f in files if f.exists())
     out: dict[int, list[str]] = {}
-    for m in re.finditer(r"(?ms)^## p(\d+) \| ([^\n]+)\n+(.*?)(?=^## p|\Z)", f.read_text() if f.exists() else ""):
+    for m in re.finditer(r"(?ms)^## p(\d+) \| ([^\n]+)\n+(.*?)(?=^## p|^# |\Z)", text):
         out.setdefault(int(m[1]), []).append(f"{m[2]}\n\n<!-- table: ocr (image in the PDF; see data/ocr_tables) -->\n\n{m[3].strip()}")
     return out
 
@@ -749,6 +751,15 @@ def ocr_text(slug: str) -> dict[int, str]:
     f = Path(__file__).resolve().parent.parent / "data" / "ocr_text" / f"{slug}.md"
     return {int(m[1]): m[2].strip()
             for m in re.finditer(r"(?ms)^## p(\d+)\n(.*?)(?=^## p|\Z)", f.read_text() if f.exists() else "")}
+
+
+def drop_coded_folio(text: str, pno: int) -> str:
+    """Remove a page number set in a font without a character map: "!" is 0, "*" is 9, so '"#(' is 127.
+    Only a paragraph that decodes to this page's own number (the PDF page or up to 2 less) goes."""
+    def folio(q):
+        q = q.strip()
+        return bool(q) and all("!" <= c <= "*" for c in q) and 0 <= pno - int("".join(str(ord(c) - 33) for c in q)) <= 2
+    return "\n\n".join(q for q in text.split("\n\n") if not folio(q))
 
 
 def drop_scrambled(text: str, right: str) -> str:
@@ -862,6 +873,7 @@ def extract_book(job: dict) -> dict:
             ordered = [b for b in ordered if "table" in b or b.get("lines")]
             page_texts.append("\n\n".join(x for x in (render_block(b, body, body_font, page_tables) for b in ordered)
                                           if x))
+        page_texts = [drop_coded_folio(x, i) for i, x in enumerate(page_texts, 1)]
         for pno, right in ocr_text(job["slug"]).items():      # boxes whose text layer is scrambled or an image
             if right.startswith("<!-- whole page -->"):
                 page_texts[pno - 1] = right.split("-->", 1)[1].strip()

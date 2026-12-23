@@ -780,5 +780,21 @@
         }
       ]
     }
+  },
+  "rt-thekoronusbestiary": {
+    "88": {
+      "Howler Rifle": [
+        {
+          "name": "Howler Rifle",
+          "desc": {
+            "page": 89,
+            "between": [
+              "Rak’Gol wielding Howler Rifles",
+              " #### Rad-beam Cannon"
+            ]
+          }
+        }
+      ]
+    }
   }
 }

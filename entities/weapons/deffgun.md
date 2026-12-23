@@ -7,6 +7,7 @@ updated: 2026-12-23
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
+  - "rt/rt-thekoronusbestiary p71"
   - "rt/rt-intothestorm p144"
 class: ["Heavy"]
 ---
@@ -17,9 +18,16 @@ class: ["Heavy"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT thekoronusbestiary | 71 | official | Heavy | 90m | S/4/8 | 1d10+10 I | 2 | 50 | 2 Full | Inaccurate, Unreliable, Unwieldy, Storm | 45 kg | Extremely Rare |
 | RT intothestorm | 144 | official | Heavy | 90m | S/4/8 | 1d10+10 I | 2 | 50 | 2 Full | Inaccurate, Unreliable, Unwieldy, Storm | 45 kg | Extremely Rare/ Rare |
 
 ## Description
+
+Deffguns are cobbled-together shoulder-mounted weapons favoured by Ork Lootas, who pillage battlefields for as many different guns, ammo sources, and other weaponry as they can find, mashing them together indiscriminately to create these dangerous long-range guns.
+
+_Source: RT thekoronusbestiary, p. 69_
+
+### Rogue Trader
 
 The favoured armaments of Lootas, deffguns are heavy weapons of exceptional size and potency. A deffgun is so large it must be mounted on a special firing rig strapped to an Ork’s broad shoulders. This cumbersome rig is needed to absorb bone-breaking recoil each time the deffgun is fired. It is impossible for a human to fit into a deffgun rig without heavy augmentics or thick slabs of vat-grown muscle.
 

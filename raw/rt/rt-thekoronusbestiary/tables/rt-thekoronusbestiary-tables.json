@@ -2,5 +2,325 @@
  "source_path": "Rogue Trader/roguetrader_thekoronusbestiary.pdf",
  "slug": "rt-thekoronusbestiary",
  "line": "rt",
- "tables": []
+ "tables": [
+  {
+   "page": 71,
+   "kind": "weapon-ranged",
+   "title": "Table 3–2: Ork Weapons – Ranged Weapons",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special",
+    "Wt",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Big Shoota",
+      "Class": "Basic",
+      "Range": "80m",
+      "RoF": "S/3/10",
+      "Dam": "1d10+6 I",
+      "Pen": "1",
+      "Clip": "40",
+      "Rld": "1 Full",
+      "Special": "Inaccurate, Unreliable",
+      "Wt": "6 kg",
+      "Availability": "Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Deffgun",
+      "Class": "Heavy",
+      "Range": "90m",
+      "RoF": "S/4/8",
+      "Dam": "1d10+10 I",
+      "Pen": "2",
+      "Clip": "50",
+      "Rld": "2 Full",
+      "Special": "Inaccurate, Unreliable, Unwieldy, Storm",
+      "Wt": "45 kg",
+      "Availability": "Extremely Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Grot Blasta",
+      "Class": "Basic",
+      "Range": "30m",
+      "RoF": "S/–/–",
+      "Dam": "1d10+3 I",
+      "Pen": "0",
+      "Clip": "5",
+      "Rld": "2 Full",
+      "Special": "Inaccurate, Unreliable",
+      "Wt": "7 kg",
+      "Availability": "Common"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Rokkit Launcha",
+      "Class": "Basic",
+      "Range": "120m",
+      "RoF": "S/–/–",
+      "Dam": "3d10+5 X",
+      "Pen": "6",
+      "Clip": "1",
+      "Rld": "Half",
+      "Special": "Inaccurate, Unreliable",
+      "Wt": "15 kg",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Scorcha†",
+      "Class": "Basic",
+      "Range": "20m",
+      "RoF": "S/–/–",
+      "Dam": "1d10+4 E",
+      "Pen": "2",
+      "Clip": "6",
+      "Rld": "Full",
+      "Special": "Flame, Unreliable",
+      "Wt": "8 kg",
+      "Availability": "Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Shokk Attack Gun",
+      "Class": "Heavy",
+      "Range": "200m",
+      "RoF": "S/–/–",
+      "Dam": "3d10†† X",
+      "Pen": "1d10",
+      "Clip": "8",
+      "Rld": "2 Full",
+      "Special": "Blast (3), Inaccurate, Overheat, Unreliable, Unstable",
+      "Wt": "40 kg",
+      "Availability": "Near Unique"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Snazzgun",
+      "Class": "Basic",
+      "Range": "100m",
+      "RoF": "S/2/–",
+      "Dam": "2d10 I or E",
+      "Pen": "1d10",
+      "Clip": "20",
+      "Rld": "2 Full",
+      "Special": "Inaccurate, Overheats, Unreliable",
+      "Wt": "7 kg",
+      "Availability": "Rare"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": [
+    "† Scorchas can also be used as a Melee weapon (1d10+5 E; Pen 5, Unwieldy).",
+    "†† If triples are rolled for Damage, the Shokk Attack Gun has misfired! See weapon entry for results."
+   ]
+  },
+  {
+   "page": 71,
+   "kind": "weapon-melee",
+   "title": "Table 3–2: Ork Weapons – Melee Weapons",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Class",
+    "Dam",
+    "Pen",
+    "Special",
+    "Wt",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Big Choppa",
+      "Class": "Melee",
+      "Dam": "2d10 R",
+      "Pen": "2",
+      "Special": "Tearing, Unbalanced",
+      "Wt": "10 kg",
+      "Availability": "Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Grot Prod",
+      "Class": "Melee",
+      "Dam": "1d5+3 I",
+      "Pen": "0",
+      "Special": "Shocking",
+      "Wt": "2 kg",
+      "Availability": "Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Power Klaw",
+      "Class": "Melee",
+      "Dam": "2d10††† E",
+      "Pen": "10",
+      "Special": "Power Field, Tearing, Unwieldy",
+      "Wt": "17 kg",
+      "Availability": "Near Unique"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Tankhammer",
+      "Class": "Melee",
+      "Dam": "2d10+3 X",
+      "Pen": "7",
+      "Special": "Unbalanced, Blast (1d5-3)",
+      "Wt": "10 kg",
+      "Availability": "Rare"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": [
+    "††† Power Klaws add the users SBx2 to the Damage roll."
+   ]
+  },
+  {
+   "page": 88,
+   "kind": "weapon-ranged",
+   "title": "Table 3–5: Rak’Gol Weapons – Ranged Weapons",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special",
+    "Wt",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Rak’Gol Razor Gun",
+      "Class": "Basic",
+      "Range": "40m",
+      "RoF": "S/–/–",
+      "Dam": "1d10+5 R",
+      "Pen": "0",
+      "Clip": "10",
+      "Rld": "Full",
+      "Special": "†",
+      "Wt": "4 kg",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Howler Rifle",
+      "Class": "Basic",
+      "Range": "30m",
+      "RoF": "–/–/12",
+      "Dam": "1d10+3 I",
+      "Pen": "4",
+      "Clip": "600",
+      "Rld": "2 Full",
+      "Special": "Storm",
+      "Wt": "35 kg",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Rad-beam Cannon",
+      "Class": "Heavy",
+      "Range": "150m",
+      "RoF": "S/–/–",
+      "Dam": "4d10+5 E",
+      "Pen": "8",
+      "Clip": "10",
+      "Rld": "2 Full",
+      "Special": "—",
+      "Wt": "90 kg",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": [
+    "† Razor guns fire barbed slugs that augur their way through flesh and other soft tissue, leaving horrid wounds. Those taking five or more Damage from this weapon after Armour and Toughness suffer the Blood Loss Critical effect."
+   ]
+  },
+  {
+   "page": 88,
+   "kind": "weapon-melee",
+   "title": "Table 3–5: Rak’Gol Weapons – Melee Weapons",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Class",
+    "Dam",
+    "Pen",
+    "Special",
+    "Wt",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Rak’Gol Rad Axe",
+      "Class": "Melee",
+      "Dam": "1d10+8 E",
+      "Pen": "7",
+      "Special": "Power Field, Toxic, Unbalanced",
+      "Wt": "15 kg",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Rak’Gol Intimidator",
+      "Class": "Melee",
+      "Dam": "1d10+4 E",
+      "Pen": "2",
+      "Special": "Shocking",
+      "Wt": "5 kg",
+      "Availability": "Extremely Rare"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": []
+  }
+ ]
 }

@@ -1,8 +1,8 @@
 {
  "slug": "rt-thekoronusbestiary",
  "pages": 147,
- "chars": 638321,
- "avg_chars": 4342,
+ "chars": 643185,
+ "avg_chars": 4375,
  "empty_pages": [
   146
  ],
@@ -16,6 +16,6 @@
  "tables_rendered": 0,
  "lig_joins": 1,
  "dup_ratio": 0.0,
- "seconds": 27.0,
+ "seconds": 29.6,
  "error": null
 }

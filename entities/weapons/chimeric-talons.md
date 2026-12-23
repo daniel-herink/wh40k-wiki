@@ -21,7 +21,7 @@ class: ["Melee"]
 
 ## Description
 
-This set of lightning claws is as old as the Astral Claws Chapter itself, a work of forgotten forge-craft beyond the reach of more recent artisans. The power fields incorporate a unique phase disruption envelope designed to tear apart protective fields, making a mockery of even the most advanced defences. It is told how neither psychic fields, relics of technology, or even the unnatural flesh of daemons can resist the Chimeric Talons. The Chimeric Talons are a pair of Astartes lightning claws, and are always requisitioned as a single item. The Protection Rating of any Force Field used against them is decreased by 10, and the range of the Overload Roll (if the Field has one) increases by 5. "#'
+This set of lightning claws is as old as the Astral Claws Chapter itself, a work of forgotten forge-craft beyond the reach of more recent artisans. The power fields incorporate a unique phase disruption envelope designed to tear apart protective fields, making a mockery of even the most advanced defences. It is told how neither psychic fields, relics of technology, or even the unnatural flesh of daemons can resist the Chimeric Talons. The Chimeric Talons are a pair of Astartes lightning claws, and are always requisitioned as a single item. The Protection Rating of any Force Field used against them is decreased by 10, and the range of the Overload Roll (if the Field has one) increases by 5.
 
 _Source: DW honourthechapter, p. 127 (described under “Chimeric Talons (Astral Claws)”)_
 
