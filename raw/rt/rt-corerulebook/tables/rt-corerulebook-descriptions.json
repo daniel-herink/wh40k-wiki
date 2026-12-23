@@ -2340,9 +2340,13 @@
    "kind": "gear",
    "table_page": 134,
    "section": null,
-   "match": null,
+   "match": "linked",
    "chapter": 5,
-   "categories": []
+   "categories": [],
+   "page": 135,
+   "heading": "Photo Sight",
+   "text": "This is a weapon sight that enhances ambient light levels, improving the user’s vision and ability to see in the dark. A character using a Photo Sight suffers no penalties due to darkness. Upgrades: Any Basic ranged Las, Solid Projectile, Bolt, Primitive or Plasma weapon. A photo sight counts as a sight and a gun may only have one sight.",
+   "chars": 339
   },
   {
    "table": 15,
@@ -2351,9 +2355,13 @@
    "kind": "gear",
    "table_page": 134,
    "section": null,
-   "match": null,
+   "match": "linked",
    "chapter": 5,
-   "categories": []
+   "categories": [],
+   "page": 135,
+   "heading": "Preysense Sight",
+   "text": "This is a weapon sight that shows thermal images and reveals the hiding places of enemies who lurk in the darkness. A character using a Preysense sight suffers no penalties due to darkness and gains a +20 bonus to vision-based Perception Tests at night. Upgrades: Any Basic ranged Las, Solid Projectile, Bolt, Primitive or Plasma weapon. A preysense sight counts as a sight and a gun may only have one sight.",
+   "chars": 408
   },
   {
    "table": 15,

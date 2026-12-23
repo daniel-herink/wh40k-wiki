@@ -3,9 +3,9 @@ title: "Burst"
 slug: burst
 type: weapon
 created: 2026-12-18
-updated: 2026-12-21
+updated: 2026-12-22
 lines: [dh1]
-tags: [weapon, line-dh1, no-description]
+tags: [weapon, line-dh1]
 sources:
   - "dh1/dh1-the-inquisitor-s-handbook p162"
 class: ["Basic"]
@@ -21,4 +21,8 @@ class: ["Basic"]
 
 ## Description
 
-_No description in source._
+**Class:** Basic (Flame)
+
+Also known (very informally) as “Hax’s Breath”, this flamer variant weapon shoots a quick pulse of fire designed more to frighten and repel than seriously injure. Unlike regular flame weapons, they do not spray a promethium stream so the targets are not smothered with flammable liquid. Unless hit at point-blank range, targets instead receive a burst of heat that may singe eyebrows or ignite loose clothing, but do not suffer any significant burns.
+
+_Source: DH1 The Inquisitor's Handbook, p. 161 (described under “Anoxis Burst Pattern Flamer”)_

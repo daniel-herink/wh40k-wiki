@@ -63,7 +63,7 @@ sources:
 | [Grapnel Mounting](#grapnel-mounting) | OW |
 | [Gun Carriage](#gun-carriage) | OW |
 | [Gun Shield](#gun-shield) | OW |
-| [Hellgun Capacitor 50/full clip](#hellgun-capacitor-50-full-clip) | DH1 |
+| [Hellgun Capacitor](#hellgun-capacitor) | DH1 |
 | [Homemade Rounds](#homemade-rounds) | BC |
 | [Loyalty Spirit (Arcane)](#loyalty-spirit-arcane) | RT |
 | [Loyalty Spirit (Dermprint)](#loyalty-spirit-dermprint) | RT |
@@ -417,7 +417,9 @@ _Source: BC Core Rulebook, p. 170_
 
 ### Description
 
-_No description in source._
+Double-ended ammunition clips designed to shorten reloading time. Users simply flip the clip over when one side is exhausted. The clip is effectively two clips attached to each other and requires two clips worth of ammo to fill. A weapon with these special clips reduces their loading time by half (thus a weapon that takes two Full Actions to reload becomes a single Full Action). Normally only utilised by officers—troopers finding tape just as effective to holding to clips together, and a lot cheaper! Upgrades: Any Basic, Pistol, Solid Projectile or Las weapon with a removable clip.
+
+_Source: DH1 The Inquisitor's Handbook, p. 179 (described under “Duplus Ammo Clips”)_
 
 ## Extended Magazine
 
@@ -642,11 +644,11 @@ Heavy weapons teams are often integral to a commander’s battle plans, as outsi
 
 _Source: OW Hammer of The Emperor, p. 122_
 
-## Hellgun Capacitor 50/full clip
+## Hellgun Capacitor
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 180 | — | Rare |
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 180 | — | 50/full clip | Rare |
 
 ### Description
 
@@ -977,7 +979,9 @@ _Source: DH2 Core Rulebook, p. 164_
 
 ### Description
 
-_No description in source._
+This is a weapon sight that enhances ambient light levels, improving the user’s vision and ability to see in the dark. A character using a Photo Sight suffers no penalties due to darkness. Upgrades: Any Basic ranged Las, Solid Projectile, Bolt, Primitive or Plasma weapon. A photo sight counts as a sight and a gun may only have one sight.
+
+_Source: RT Core Rulebook, p. 135 (described under “Photo Sight”)_
 
 ## Pistol Grip
 
@@ -1039,7 +1043,9 @@ _Source: DH2 Core Rulebook, p. 165_
 
 ### Description
 
-_No description in source._
+This is a weapon sight that shows thermal images and reveals the hiding places of enemies who lurk in the darkness. A character using a Preysense sight suffers no penalties due to darkness and gains a +20 bonus to vision-based Perception Tests at night. Upgrades: Any Basic ranged Las, Solid Projectile, Bolt, Primitive or Plasma weapon. A preysense sight counts as a sight and a gun may only have one sight.
+
+_Source: RT Core Rulebook, p. 135 (described under “Preysense Sight”)_
 
 ## Pyre-lance Nozzle
 
@@ -1341,7 +1347,7 @@ _Source: OW Hammer of The Emperor, p. 123_
 
 | Source | Page | Wt | Cost | Availability |
 |---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 180 | — | 2,250 +1.5kg | Rare |
+| DH1 The Inquisitor's Handbook | 180 | +1.5kg | 2,250 | Rare |
 | OW Core Rulebook | 189 | +1.5kg | — | Rare |
 | DH2 Core Rulebook | 165 | +1.5kg | — | Rare |
 

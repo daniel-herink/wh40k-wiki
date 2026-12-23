@@ -21,7 +21,7 @@ class: ["Heavy"]
 
 ## Description
 
-These semi-autonomous weapons are normally mounted on fixed emplacements, defensive barricades, or vehicles. Each pre-loade d canister contains either three pairs of Frag or Smoke grenades, and can be triggered remotely from nearby crew or set to activate based on detected movement or sound. When fired they shoot out a pair of grenades in a 45 degree arc from the front, designed to either disrupt or disorient nearby infantry.
+These semi-autonomous weapons are normally mounted on fixed emplacements, defensive barricades, or vehicles. Each pre-loaded canister contains either three pairs of Frag or Smoke grenades, and can be triggered remotely from nearby crew or set to activate based on detected movement or sound. When fired they shoot out a pair of grenades in a 45 degree arc from the front, designed to either disrupt or disorient nearby infantry.
 
 _Source: RT intothestorm, p. 116_
 

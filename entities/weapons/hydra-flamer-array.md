@@ -21,6 +21,6 @@ class: ["Basic"]
 
 ## Description
 
-The Magnus-Pattern Flamer Array is not a single weapon, but in fact several flamers strapped to each forearm with tubes leading to a high-pressure fuel canister. Usually worn under heavy robes, the Hydra allows its user to wave his arms back and forth spewing an unrelenting torrent of ire. The effect is nothing short of terrifying, and the Hydra has a prized reputation for breaking up crowds of cultists, seditionists, and other would-be heretics. When a character ires a Hydra Flamer Array, he gains the Fear (1) trait until the end of the encounter. The Hydra’s Spray quality affects a 90° cone, rather than the usual 30° arc for weapons with this quality Its weight includes the backpack fuel supply.
+The Magnus-Pattern Flamer Array is not a single weapon, but in fact several flamers strapped to each forearm with tubes leading to a high-pressure fuel canister. Usually worn under heavy robes, the Hydra allows its user to wave his arms back and forth spewing an unrelenting torrent of ire. The effect is nothing short of terrifying, and the Hydra has a prized reputation for breaking up crowds of cultists, seditionists, and other would-be heretics. When a character fires a Hydra Flamer Array, he gains the Fear (1) trait until the end of the encounter. The Hydra’s Spray quality affects a 90° cone, rather than the usual 30° arc for weapons with this quality Its weight includes the backpack fuel supply.
 
 _Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 43 (described under “Magnus-pattern “Hydra” Flamer Array”)_

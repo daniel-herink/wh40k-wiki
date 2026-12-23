@@ -3063,7 +3063,7 @@ Deep Scout 20 Respected Group
 
 Experimental 15 Respected Ammunition
 
-Forward Assault 25 Dis tinguis he d Group
+Forward Assault 25 Distinguished Group
 
 detailed below and has a set Requisition cost and a Renown requirement. For more details on Requisition and Renown, see page 138-139 of the DeAThwATch rulebook.
 

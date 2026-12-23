@@ -5,7 +5,7 @@ type: weapon
 created: 2026-12-22
 updated: 2026-12-22
 lines: [dh1]
-tags: [weapon, line-dh1, no-description]
+tags: [weapon, line-dh1]
 sources:
   - "dh1/dh1-ascension p211"
 aliases: ["Necrotic Lance (Melee)", "Necrotic Lance (Ranged)"]
@@ -22,4 +22,6 @@ aliases: ["Necrotic Lance (Melee)", "Necrotic Lance (Ranged)"]
 
 ## Description
 
-_No description in source._
+The weapon of a Slaugth Intendent, this weapon appears to be a long-bladed spear made entirely of swirling strands of bilious green energy. At the wielder’s command, it can project its energy into a searing beam capable of blowing apart battle-tanks. The lance has a profile as a melee weapon and ranged weapon, and may be used as either. It may only be used in one manner each turn, however. Disintegrate: Any victim suffering Critical Damage from this weapon is blasted into a cloud of dust and vapour and completely destroyed.
+
+_Source: DH1 Ascension, p. 210_

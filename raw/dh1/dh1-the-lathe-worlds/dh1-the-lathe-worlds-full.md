@@ -687,7 +687,7 @@ $"
 
 2TfZe`c>VTY2ddRddZ_ 2UgR_TVd
 
-Advance Cost Type Prerequisites Concealment 100 Skill — Contortionist 100 Skill — Deceive 100 Skill — Demolition 100 Skill — Security 100 Skill — Silent Move 100 Skill — Sleight of Hand 100 Skill — Shadowing 100 Skill — Tracking 100 Skill — Arms Master 100 Talent BS 30, Basic Weapon Tr aining (any two) Blind Fighting 100 Talent Per 30 Deadeye Sh ot 100 Talent BS 30 Marksman 100 Talent BS 35 Mimic 100 Talent — Orthopro xy 10 0 Talent — Paranoia 10 0 Ta le nt — Quick Dr aw 100 Talent — Sure Strike 100 Talent WS 30 Silent Move +10 100 Skill Si le nt Move Tech-Use +10 100 Skill Tech-Use Battle Rage 100 Talent Frenzy Exotic Wea pon Traini ng (Any One) 10 0 Talent — Frenzy 200 Ta lent — Whispe r of Samadhi 300 Talent Int 35, Mimi c, Dec ei ve
+Advance Cost Type Prerequisites Concealment 100 Skill — Contortionist 100 Skill — Deceive 100 Skill — Demolition 100 Skill — Security 100 Skill — Silent Move 100 Skill — Sleight of Hand 100 Skill — Shadowing 100 Skill — Tracking 100 Skill — Arms Master 100 Talent BS 30, Basic Weapon Training (any two) Blind Fighting 100 Talent Per 30 Deadeye Shot 100 Talent BS 30 Marksman 100 Talent BS 35 Mimic 100 Talent — Orthopro xy 10 0 Talent — Paranoia 10 0 Talent — Quick Draw 100 Talent — Sure Strike 100 Talent WS 30 Silent Move +10 100 Skill Silent Move Tech-Use +10 100 Skill Tech-Use Battle Rage 100 Talent Frenzy Exotic Weapon Training (Any One) 10 0 Talent — Frenzy 200 Talent — Whisper of Samadhi 300 Talent Int 35, Mimic, Deceive
 
 $#
 
@@ -727,7 +727,7 @@ Like the Inquisition, the Lords Dragon are quite cautious when it comes to whom 
 
 #### 2XV_e`WeYV=`cUd 5cRX`_2UgR_TVd
 
-Advance Cost Type Prerequisites Common Lore (Machi ne Cul t) 100 Skil l — Common Lore (Machine Cult) +10 10 0 Sk ill Common Lore (Machine Cul t) Common Lore (Tech) 100 Skill — Common Lore (Tech) +10 100 Sk ill Comm on Lore (Tech) Deceive 100 Skill — Inquiry 100 Skill — Interrogation 100 Skill — Scruti ny 100 Skill — Search 100 Skill — Shadowing 100 Skill — Silent Move 10 0 Skill — Tech-Use 100 Skill — Hatred (Tech-Heretics) 100 Talent — Resistance (Fear) 100 Talent — Resistance (Psychic Powers) 100 Talent — Strong-Minded 100 Talent Willpower 30, Resistance (Psyc hic Powers) Deceiv e +10 200 Skill De ceive Forbidden Lore (Adeptus Mechanicus) 200 Skil l — Fo rbidden Lore (Ad eptus Mechanicus ) +10 200 Skill Forbidden Lore (Adeptus Mechanicus) Forbidden Lore (Heresy) 200 Skill — Forbidden Lore (Inqu isition) 200 Skill — Inquiry +10 200 Skill Inquiry Interrogation +10 200 Sk ill Interrogation Scrutiny +10 200 Skill Scrutiny Se arch +10 200 Skill Search Shadow ing +10 200 Skill Shadowing Silent Move +10 20 0 Skill Silent Mov e Tech-Use +10 200 Skill Tech-Use All- Seeing Eye 200 Talent Willpower 40, Tech-Use Mental Fortress 200 Talent Willpo wer 50, St rong-Minded Metal Fatigue 200 Ta le nt Interrogation Peer (Adeptus Me chanicus) 200 Talent Fellowship 30
+Advance Cost Type Prerequisites Common Lore (Machine Cult) 100 Skill — Common Lore (Machine Cult) +10 10 0 Skill Common Lore (Machine Cult) Common Lore (Tech) 100 Skill — Common Lore (Tech) +10 100 Skill Common Lore (Tech) Deceive 100 Skill — Inquiry 100 Skill — Interrogation 100 Skill — Scrutiny 100 Skill — Search 100 Skill — Shadowing 100 Skill — Silent Move 10 0 Skill — Tech-Use 100 Skill — Hatred (Tech-Heretics) 100 Talent — Resistance (Fear) 100 Talent — Resistance (Psychic Powers) 100 Talent — Strong-Minded 100 Talent Willpower 30, Resistance (Psychic Powers) Deceive +10 200 Skill Deceive Forbidden Lore (Adeptus Mechanicus) 200 Skill — Forbidden Lore (Adeptus Mechanicus ) +10 200 Skill Forbidden Lore (Adeptus Mechanicus) Forbidden Lore (Heresy) 200 Skill — Forbidden Lore (Inquisition) 200 Skill — Inquiry +10 200 Skill Inquiry Interrogation +10 200 Skill Interrogation Scrutiny +10 200 Skill Scrutiny Search +10 200 Skill Search Shadowing +10 200 Skill Shadowing Silent Move +10 20 0 Skill Silent Move Tech-Use +10 200 Skill Tech-Use All- Seeing Eye 200 Talent Willpower 40, Tech-Use Mental Fortress 200 Talent Willpower 50, Strong-Minded Metal Fatigue 200 Talent Interrogation Peer (Adeptus Mechanicus) 200 Talent Fellowship 30
 
 Required Career: Adept, Arbitrator, Assassin, Tech-Priest Alternate Rank: Rank 4 or higher (2,000 xp) Monthly Income: The Acolyte changes to Mechanicus Class for income. Other Requirements: Cannot have Peer (Ecclesiarchy) or Good Reputation (Ecclesiarchy).
 
@@ -761,13 +761,13 @@ There is no set process for a Tech-Priest of the Lathes System or from the Lathe
 
 Advance Cost Type Prerequisites Deceive 100 Skill —
 
-Forbidden Lore (Pi ck One) † 100 Skill —
+Forbidden Lore (Pick One) † 100 Skill —
 
-Inquiry 100 Sk ill —
+Inquiry 100 Skill —
 
-Scholastic Lore (Pick One) † 10 0 Sk ill —
+Scholastic Lore (Pick One) † 10 0 Skill —
 
-Scrutiny 100 Sk ill —
+Scrutiny 100 Skill —
 
 Armour of Contempt 100 Talent Willpower 40
 
@@ -775,7 +775,7 @@ Exotic Weapon Training (Pick One ) † 100 Talent —
 
 Paranoia 100 Talent —
 
-Peer (Ac ademics) 100 Talent Fellow ship 10
+Peer (Ac ademics) 100 Talent Fellowship 10
 
 Peer (Astropaths) 100 Talent Fellowship 20
 
@@ -787,19 +787,19 @@ Forbidden Lore +10 200 Skill The same Forbidden Lore Skill
 
 Forbidden Lore +20 200 Skill The same Forbidden Lore +10 Skill
 
-Sear ch 200 Skil l —
+Search 200 Skill —
 
-Armour of Contempt, Forbidden Lore (Psykers) The Po wer Within †† 200 Talent and/or Forbidden Lore (Warp)
+Armour of Contempt, Forbidden Lore (Psykers) The Power Within †† 200 Talent and/or Forbidden Lore (Warp)
 
 Armour of Contempt, Forbidden Lore (Archeotech) The Power Without †† 200 Talent and/or Forbidden Lore (Xenos)
 
 Armour of Contempt, Forbidden Lore The Power Beyond †† 200 Talent (Daemonology ) and/ or Scholastic Lore (Occult)
 
-Schola stic Lore +10 30 0 Skill The same Scholastic Lore Skill
+Scholastic Lore +10 30 0 Skill The same Scholastic Lore Skill
 
 Scholastic Lore +20 300 Skill The same Scholastic Lore +10 Skill
 
-†Ma y be taken up to 3 times at this Rank. ††Can only select one of these.
+†May be taken up to 3 times at this Rank. ††Can only select one of these.
 
 #### TRAIT: OUTSIDE LOOKING IN
 
@@ -861,9 +861,9 @@ It is likely that as the Acolyte spends experience on this Alternative Career, h
 
 The Venatorii differ from the Imperial Guard in virtually every way, and as a result the skill sets and personality traits that they bring into combat are quite removed from the norm. Crimson Guard do not use Table 2–6 Guardsman Characteristic Advances from page 69 of the DARK HERESY Core Rulebook, but instead use Table 2-1: Crimson Guard Characteristic Advances below.
 
-#### ERS]V # "+ 4cZ^d`_ 8fR cU 4YRcR TeVcZdeZT 2UgR_TVd
+#### ERS]V # "+ 4cZ^d`_ 8fRcU 4YRcRTeVcZdeZT 2UgR_TVd
 
-Characteristic Si mple Intermedia te Trained Expert Weapon Skill 100 250 500 750 Ballistic Skill 100 250 500 750 Strength 250 500 750 1,000 Toughness 100 250 50 0 750 Agility 50 0 750 1,000 2,500 Intelligence 10 0 250 500 750 Perception 500 750 1,000 2,500 Willpower 250 500 750 1,000 Fellowship N/A N/A N/A N/A
+Characteristic Simple Intermediate Trained Expert Weapon Skill 100 250 500 750 Ballistic Skill 100 250 500 750 Strength 250 500 750 1,000 Toughness 100 250 50 0 750 Agility 50 0 750 1,000 2,500 Intelligence 10 0 250 500 750 Perception 500 750 1,000 2,500 Willpower 250 500 750 1,000 Fellowship N/A N/A N/A N/A
 
 %!
 
@@ -871,9 +871,9 @@ Characteristic Si mple Intermedia te Trained Expert Weapon Skill 100 250 500 750
 
 4cZ^d`_8fRcU2UgR_TVd Advance Cost Type Prerequisites
 
-Awareness 100 Sk il l —
+Awareness 100 Skill —
 
-Drive (Ground Vehicle) 10 0 Sk ill —
+Drive (Ground Vehicle) 10 0 Skill —
 
 Secret Tongue (Tech) 100 Skill —
 
@@ -887,9 +887,9 @@ Electro-Graft Use 100 Talent —
 
 Exotic Weapon Training (Pick One) † 100 Talent —
 
-Luminen Charge 100 Tale nt Mechanicus Implants
+Luminen Charge 100 Talent Mechanicus Implants
 
-Melee Weapon Training (C hain) 100 Talent —
+Melee Weapon Training (Chain) 100 Talent —
 
 Pistol Training (Las) 10 0 Talent —
 
@@ -897,25 +897,25 @@ Pistol Training (Plasma) 100 Talent —
 
 Sound Constitution † 100 Talent —
 
-Technical Kn ock 100 Talent Intelligence 30
+Technical Knock 100 Talent Intelligence 30
 
 Common Lore (Machine Cult) +10 200 Skill Common Lore (Machine Cult)
 
-Common Lore (Tech) +10 200 Skil l Common Lor e (Tech)
+Common Lore (Tech) +10 200 Skill Common Lore (Tech)
 
-Dr iv e (Hover Veh icle) 200 Skill —
+Drive (Hover Vehicle) 200 Skill —
 
 Forbidden Lore (Adeptus Mechanicus) 200 Skill —
 
-Logic 20 0 Sk ill —
+Logic 20 0 Skill —
 
-Pilot (Alatus Jump Pac k) 200 Skill Mechanicus Implants
+Pilot (Alatus Jump Pack) 200 Skill Mechanicus Implants
 
 Security 200 Skill —
 
-Bi nary Chatter 200 Talent —
+Binary Chatter 200 Talent —
 
-Disturbi ng Voice 200 Talent —
+Disturbing Voice 200 Talent —
 
 Electrical Succour 20 0 Talent Mechanicus Implants
 
@@ -923,19 +923,19 @@ Ferric Lure 200 Talent Mechanicus Implants
 
 Luminen Blast 200 Talent Mechanicus Implants
 
-Lumine n Shock 200 Ta lent Mechanicus Implants
+Luminen Shock 200 Talent Mechanicus Implants
 
 Maglev Grace 200 Talent Mechanicus Implants
 
-Mechadendrite Use (Pic k One) 200 Talent Mechanicus Implants
+Mechadendrite Use (Pick One) 200 Talent Mechanicus Implants
 
-Melee Weapon Training (Power) 200 Tale nt —
+Melee Weapon Training (Power) 200 Talent —
 
 The Flesh is Weak † 200 Talent Mechanicus Implants
 
-Forbidden Lore (Archeote ch) 300 Skill —
+Forbidden Lore (Archeotech) 300 Skill —
 
-Pilot (Alatus Jump Pack) +10 300 Skill Pi lot (Alatus-Pattern Jump Pack)
+Pilot (Alatus Jump Pack) +10 300 Skill Pilot (Alatus-Pattern Jump Pack)
 
 Secret Tongue (Tech) +10 300 Skill Secret Tongue (Tech)
 
@@ -943,7 +943,7 @@ Tech-Use +10 300 Skill Tech-Use
 
 Tech-Use +20 300 Skill Tech-Use +10
 
-Energy Cache 300 Talent Mechan icus Imp lants
+Energy Cache 300 Talent Mechanicus Implants
 
 Ferric Summons 300 Talent Ferric Lure, Mechanicus Implants
 
@@ -951,11 +951,11 @@ Luminen Shield 300 Talent Mechanicus Implants
 
 Peer (Adeptus Mechanicus) 300 Talent Fel 30
 
-Luminen Barrier 400 Talent Luminen Shield, Mechanicus Implant s
+Luminen Barrier 400 Talent Luminen Shield, Mechanicus Implants
 
 Luminen Flare 400 Talent Luminen Blast, Mechanicus Implants
 
-Luminen Surge 400 Talent Luminen Shock, Mechani cus Implants
+Luminen Surge 400 Talent Luminen Shock, Mechanicus Implants
 
 Maglev Transcendence 400 Talent Maglev Grace, Mechanicus Implants
 
@@ -1001,7 +1001,7 @@ public face of the cult, the Reformed are a large, sector-spanning network. They
 
 4f]e`WeYVAfcV7`c^ 2UgR_TVd
 
-Advance Cost Type Prerequisites Blather 100 Skill — Charm 100 Skill — Ciphers (Cult of the Pure Form) 100 Skill — Common Lor e (Ecclesiarchy) 10 0 Skill — Common Lore (Imperial Creed) 100 Skill — Basic Weapon Training (Primitive) 10 0 Talent — Flagellant 100 Talent — Hatred (Adeptus Mechanicus) 100 Talent — Peer (Ecclesiarchy) 100 Talent Fell owship 30 Pistol Training (Primitive) 100 Talent — Command 200 Sk ill — Common Lor e (Machine Cult) 200 Skill — Deceive 200 Skill — Intimidate 200 Skill — Basic Weapon Training (Melta) 200 Talent — Air of Authority 200 Talent Fellowship 30 Iron Discipline 200 Talent Willpower 30, Command Pistol Training (Melta) 200 Ta lent — Medicae 30 0 Skill — Litany of Hate 300 Talent Hatred Peer (Inquisition) 300 Talent Fellowship 30 Gift of Purity † Fr ee Talent — Purity of Flesh † Free Talent — Reformed Skin † Special Talent Gift of Purity or Puri ty of Flesh †Can only be taken under specific circumstances. See page 43 for details.
+Advance Cost Type Prerequisites Blather 100 Skill — Charm 100 Skill — Ciphers (Cult of the Pure Form) 100 Skill — Common Lore (Ecclesiarchy) 10 0 Skill — Common Lore (Imperial Creed) 100 Skill — Basic Weapon Training (Primitive) 10 0 Talent — Flagellant 100 Talent — Hatred (Adeptus Mechanicus) 100 Talent — Peer (Ecclesiarchy) 100 Talent Fellowship 30 Pistol Training (Primitive) 100 Talent — Command 200 Skill — Common Lore (Machine Cult) 200 Skill — Deceive 200 Skill — Intimidate 200 Skill — Basic Weapon Training (Melta) 200 Talent — Air of Authority 200 Talent Fellowship 30 Iron Discipline 200 Talent Willpower 30, Command Pistol Training (Melta) 200 Talent — Medicae 30 0 Skill — Litany of Hate 300 Talent Hatred Peer (Inquisition) 300 Talent Fellowship 30 Gift of Purity † Free Talent — Purity of Flesh † Free Talent — Reformed Skin † Special Talent Gift of Purity or Purity of Flesh †Can only be taken under specific circumstances. See page 43 for details.
 
 #### BECOMING A CULTIST OF THE PURE FORM
 
@@ -1035,7 +1035,7 @@ Lathes instead trains a small portion of its initiates to read the muddy and ins
 
 Advance Cost Type Prerequisites
 
-Blather 100 Skill — Blather +10 100 Skill Blather Carouse 100 Skill — Charm 100 Skill — Deceive 100 Skill — Diplomacy 10 0 Skill Fel 30 Disguise 100 Skill — Inquir y 100 Skill — Inquiry +10 100 Skill In quiry Logic 100 Skill — Scho lastic Lore (Bureaucracy) 100 Skill — Scholastic Lore (Heraldry) 100 Skill — Scholastic Lore (Imperial Creed) 100 Skill — Mimic 100 Tale nt — Peer (Admini stratum) 100 Talent — Peer (Gove rnment) 100 Talent — Peer (Military) 10 0 Talent — Peer (Nobility) 100 Ta lent — Charm +10 20 0 Skill Char m Dece ive +10 200 Skill Deceive Diplomacy +10 200 Skill Diplomacy Scrutiny 200 Skill — Master Orator 300 Ta le nt Fel 30 Talented (Diplomacy) 400 Talent Diplomacy +10
+Blather 100 Skill — Blather +10 100 Skill Blather Carouse 100 Skill — Charm 100 Skill — Deceive 100 Skill — Diplomacy 10 0 Skill Fel 30 Disguise 100 Skill — Inquiry 100 Skill — Inquiry +10 100 Skill Inquiry Logic 100 Skill — Scholastic Lore (Bureaucracy) 100 Skill — Scholastic Lore (Heraldry) 100 Skill — Scholastic Lore (Imperial Creed) 100 Skill — Mimic 100 Talent — Peer (Administratum) 100 Talent — Peer (Gove rnment) 100 Talent — Peer (Military) 10 0 Talent — Peer (Nobility) 100 Talent — Charm +10 20 0 Skill Charm Deceive +10 200 Skill Deceive Diplomacy +10 200 Skill Diplomacy Scrutiny 200 Skill — Master Orator 300 Talent Fel 30 Talented (Diplomacy) 400 Talent Diplomacy +10
 
 no overt signs of its true nature. While their apparent lack of augmentation is usually used to put others at ease, several Factors have become embroiled in political and even military conflicts, catching foes unawares thanks to their appearance. As they are not immediately recognisable as Priests of the Machine Cult, Factors of the Lathes often signify their office via their garb or other ornamentation. They usually wear heavily adorned Mechanicum robes, and sometimes even have shifting electoos embedded in their skin, emblazoned with the sign of the Cogwheel, visible when they wish to state their allegiance but vanishing if they need to act more covertly.
 
@@ -1101,9 +1101,9 @@ Lathesmasters are naturally strong and quite sturdy, and tend to get stronger as
 
 <!-- page 51 -->
 
-#### ERS]V##+=ReYV d^ RdeVc4YRcRTeVcZdeZT 2UgR_TVd
+#### ERS]V##+=ReYVd^ RdeVc4YRcRTeVcZdeZT 2UgR_TVd
 
-Characteristic Simp le Intermediate Trained Expert Weapon Skill 250 500 750 1,000
+Characteristic Simple Intermediate Trained Expert Weapon Skill 250 500 750 1,000
 
 Ballistic Skill 250 500 750 1,000
 
@@ -1117,15 +1117,15 @@ Intelligence 100 25 0 500 750
 
 Perception 250 500 750 1, 000
 
-Wi llpowe r 250 500 750 1,000
+Willpower 250 500 750 1,000
 
 Fellowship 500 750 1,000 2,500
 
-=ReYVd^R deVc 2UgR_TV d Advance Cost Type Prerequisites In timidate Skill 100 —
+=ReYVd^RdeVc 2UgR_TVd Advance Cost Type Prerequisites Intimidate Skill 100 —
 
 Survival +10 Skill 100 Survival
 
-Tech-Use +10 Sk ill 100 Tech-Use
+Tech-Use +10 Skill 100 Tech-Use
 
 Tech-Use +20 Skill 100 Tech-Use +10
 
@@ -1133,31 +1133,31 @@ Trade (Any One) † Skill 100 —
 
 Trade (Any One) +10 † Skill 100 The same Trade Skill
 
-Basic Weapon Trainin g (L as) Talent 100 —
+Basic Weapon Training (Las) Talent 100 —
 
 Blind Fighting Talent 100 Perception 30
 
-Bulging Biceps Talent 100 St rength 45
+Bulging Biceps Talent 100 Strength 45
 
-Die Ha rd Talent 100 Willpower 40
+Die Hard Talent 100 Willpower 40
 
 Hardy Talent 100 Toughness 40
 
-Pistol Training (L as) Talent 10 0 —
+Pistol Training (Las) Talent 10 0 —
 
-Resistan ce (Cold) Talent 100 —
+Resistance (Cold) Talent 100 —
 
 Resistance (He at) Talent 100 —
 
-Resistan ce (Po is on) Ta lent 100 —
+Resistance (Po is on) Talent 100 —
 
 Rite of Ignition Talent 100 —
 
-Sound Cons titution †† Talent 100 —
+Sound Constitution †† Talent 100 —
 
-Stre ngth of the Lathes Ta lent 100 —
+Strength of the Lathes Talent 100 —
 
-Talented (Trad e) (An y One) † Ta lent 100 The same Tra de Skill
+Talented (Trade) (Any One) † Talent 100 The same Trade Skill
 
 True Grit Talent 100 Toughness 40
 
@@ -1219,9 +1219,9 @@ Cistrons are the hidden Mechanicum agents who are rumoured to be seeded all thro
 
 <!-- page 54 -->
 
-#### ERS]V#¶$+4Zdec`_2Ug R_TVd
+#### ERS]V#¶$+4Zdec`_2UgR_TVd
 
-Advance Cost Type Concealment 100 Skill Contortionist 100 Skill Deceive 100 Skill Disguise 100 Skill Inquiry 100 Sk ill Logic 100 Skill Search 100 Skil l Shadowing 100 Skill Silent Move 100 Skill Tech–Use 100 Skill Basic Weapon Training (choose one) 100 Talent Melee Weapon Training (choose one) 100 Talent Pistol Weapon Training (choose one) 100 Talent
+Advance Cost Type Concealment 100 Skill Contortionist 100 Skill Deceive 100 Skill Disguise 100 Skill Inquiry 100 Skill Logic 100 Skill Search 100 Skill Shadowing 100 Skill Silent Move 100 Skill Tech–Use 100 Skill Basic Weapon Training (choose one) 100 Talent Melee Weapon Training (choose one) 100 Talent Pistol Weapon Training (choose one) 100 Talent
 
 While this shadowy world of intrigue and espionage is dangerous, there are things in the Cistron’s own psyche that are even more frightening. While the technotic conditioning and other engram implants are usually foolproof, occasionally one of these extremely well trained and talented individuals finds their true self fighting against their false past to gain dominance again. A Cistron’s Minder is drilled to recognise the signs of an unplanned awakening and to bring the agent in for retraining, or neutralise the agent outright. Occasionally though, a Minder misses the signs, or the Cistron has lost his Minder, and the agent is now awakening without knowledge of what is true about the Cistron’s past, or what the Cistron should do next. Once the awakening has begun, the Cistron is now fighting a war on two fronts. The Cistron’s very identity is being torn in different directions, and only time will tell which persona will prove dominant. Another worry to those who may be in the vicinity of a rogue Cistron is that some agents were conditioned against their will. Now this trained and conditioned operative, who may or may not believe in the path that was laid out in the his indoctrination, is looking for closure, or maybe revenge.
 
@@ -1267,9 +1267,9 @@ Denormal Fault: A Discordant suffers a –10 Penalty to all Fellowship Tests inv
 
 Machine Spirit Level Slight (simple bionics, lasgun, chainsword) 13 Common (simple cogitators, auspex, power 12 armour, explosive co llar)
 
-Advanced (cortex impla nts, other large 11 cogitators, MIU, cybernetic senses)
+Advanced (cortex implants, other large 11 cogitators, MIU, cybernetic senses)
 
-Elite (Land Raider, manufactor um 9 cogitators, advanced automaton uni ts)
+Elite (Land Raider, manufactorum 9 cogitators, advanced automaton units)
 
 Sysop Failure: The character may never have any kind of Bionics or implanted machinery, as they will instantly fail in a spectacular fashion. Mechanical Disruption: A Discordant cannot be tracked, targeted, or in any way viewed by any kind of machinery. This means that auspex, auger arrays, and imaging cogitators of all kinds do not “see” the Discordant, and instead merely show empty space where the Discordant is, or the cogitator screen becomes covered in interference, or some other malfunction the GM wishes to impose. Targeters cannot focus on the Discordant. Characters using cybernetic senses such as sight or hearing do not register the Discordant. Medicae cogitators cannot diagnose or treat a Discordant, and the character must rely on others with medical knowledge to treat any wounds. This does not mean that a Discordant can not be shot, but it does mean that the character shooting the Discordant cannot use a targeter or sight to gain a bonus to hit the Discordant. While it is up to the discretion of the GM what does and does not affect the character, this should offer a solid basis for comparison. Discordia: This is the ability to allow a Discordant to use his will to reach out and quiet a machine-spirit located within a piece of technology, effectively shutting it down for a certain length of time. To do this, a Discordant must be within touching distance of the machinery he wants to affect, and make Discordant Test as a Full Action. To do this, he makes a Discordant Roll by rolling 2d10 and adding his Willpower Bonus. Compare that to the level number relating to the device’s machine spirit as listed on Table 2–4: Machine Spirit Discordia. The numbers assigned in this table are to be used as suggested baseline values, and the GM should feel free to adjust them as needed for the individual item to be affected and the nature of the adventure setting.
 
@@ -1309,15 +1309,15 @@ Prerequisites: Luminen Shield, Electoo Inductors, Potentia Coil. Much like the c
 
 ERS]V#¶&+=`XZdAc` aYVdjdZ_X6iR^a]Vd Test Difficulty Example
 
-De termining the location of a Servit or drone on the following day after studyi ng its schedule for several Easy (+30) weeks; picking the system a transport vi sits next based on reviewing passenger manifes ts of the last year.
+Determining the location of a Servitor drone on the following day after studying its schedule for several Easy (+30) weeks; picking the system a transport vi sits next based on reviewing passenger manifests of the last year.
 
-Discerning the whe reabou ts of a labourer after reviewing the last several days of his work schedule; Ordinary (+10) de termining the details of a hive noble’ s meal nex t we ek based on his dining habits of the las t month.
+Discerning the whe reabou ts of a labourer after reviewing the last several days of his work schedule; Ordinary (+10) determining the details of a hive noble’ s meal next we ek based on his dining habits of the last month.
 
-Predicting the tavern a loca l me rcha nt will go for his drinks three ni ghts hence after examining the last several days of store recei pts; foretelling the weapon a he retic us es in his ne xt combat through analys is of what gambling dens he frequents.
+Predicting the tavern a local me rcha nt will go for his drinks three nights hence after examining the last several days of store recei pts; foretelling the weapon a heretic uses in his next combat through analysis of what gambling dens he frequents.
 
 Difficult (–10)
 
-Anticipati ng a Spo ok-add led sc um ’s next supplier with only fragmented vid-captures of his dress Very Hard (–30) style; predi cting a cult’s new meeting location based on waste debris patterns along hab walkways.
+Anticipati ng a Spo ok-add led scum ’s next supplier with only fragmented vid-captures of his dress Very Hard (–30) style; predicting a cult’s new meeting location based on waste debris patterns along hab walkways.
 
 #### LUMINEN FLARE
 
@@ -1499,7 +1499,7 @@ A twin-linked weapon represents two identical weapons connected together and lin
 
 †The User does not add his Strength Bonus to this weapon’s Damage.
 
-†The User does not add his Strength Bonus to this wea pon’s Damage.
+†The User does not add his Strength Bonus to this weapon’s Damage.
 
 #### Graviton Pulse Launcher
 
@@ -1541,7 +1541,7 @@ Weapon Emplacements are stationary platforms that act as small-scale artillery p
 
 50kg
 
-†The weapon or ammunition type being us ed determines Ra nge, RoF, Damage, Pe netr ation, Clip Size and additional Special Rules. ††Plus the weight of both weapons.
+†The weapon or ammunition type being used determines Range, RoF, Damage, Penetration, Clip Size and additional Special Rules. ††Plus the weight of both weapons.
 
 Action, and then a Half-Action to make the Standard Attack Action needed to fire their Weapon Emplacement). As always, Actions cannot be repeated, so a character controlling a Weapon Emplacement cannot fire a ranged weapon and a Weapon Emplacement’s weapon in the same turn.
 
@@ -1580,7 +1580,7 @@ Never intended for combat, the Navitus-Pattern Percussion Mallet was designed to
 
 ††This weapon can also be used as a Phased Plasma Riﬂe in Ranged combat.
 
-†See item entry for additiona l rules. ††This weapon can al so be used as a Phased Plasma Rifle in Ranged comba t.
+†See item entry for additional rules. ††This weapon can also be used as a Phased Plasma Rifle in Ranged combat.
 
 #### Omnissian Rod
 
@@ -1822,7 +1822,7 @@ The forge world of Midath is a lingering enigma for the Calixian Mechanicus. Som
 
 †See item entry for additional rules.
 
-†See item entry for additiona l ru les.
+†See item entry for additional rules.
 
 #### Psybernetics
 
@@ -1888,11 +1888,11 @@ The Lathes System is subject to a unique array of stresses and stellar phenomena
 
 Due in large part to the crushing and indiscriminate gravitic shears that buffet all three of the primary worlds, as well as the rest of the entire system, adepts and menials alike descended from the original colonial stock have generally low, powerful bodies. Most Magos Biologis theorise that these alterations make these deviations, dubbed Lathesmasters, the ideal workers for this harsh, chaotic environment. A second, less well known, genetic offshoot, however, caused a branch of inhabitants that are massive in stature, often more so than Ogryns. These giants, unfortunately, cannot leave the system or their bodies soon collapse. Whether it is the gravitic anomalies, some sort of mineral dependency, or perhaps even a strange symbiosis with the system’s sun, these huge creatures die within days of leaving their home system. There are many whispers within the Calixis Sector concerning the daunting size of this secondary branch. Rumours abound concerning their dimensions and strength, and the possible causes of such deviation from the genetic norms. It is when outsiders witness these large specimens that fresh rumours of mutation or genetic experimentation once again arise. A constant struggle is waged between the Lexmechanic Canonicus of the Lathe-Covenant and the Calixian Conclave, who seem determined to categorise the larger genotype of the Lathe World as Abhuman. Because of this altered but stable genotype, Tech-Priests, Skitarii, and menials alike originating from the Lathes are shorter than average, but stronger and more durable. In fact, most standard humans would require some form of augmetic enhancement or gravitic support to survive for long in the Lathes System. However, there are many out-system humans that call the Lathes home as well, called to the system from all over the Imperium. Because of this diversity, there are even more factions within the structure of the system than would usually be expected, even among the fractious, individualist adepts of the Adeptus Mechanicus. At the very top of the feudal hierarchy of the Lathes and their vassal territories are those adepts belonging to the Lathe-Covenant. Following the original documents of confederation—called the Pact of Blood and Oil—and these adepts control the web of relationships, obligations, and enmity that define the position of the Adeptus Mechanicus within the enormous power structure of the greater Sector. Power within the Covenant is slow to shift, but when there is an adjustment it often involves varying translations of the responsibilities, duties, and claims contained within the Pact and their relationship to the governors of the Calixis Sector. The two most obvious factions vying for control of the system and its far-flung holdings are the Disciples of Thule and the Followers of the Divine Light of Sollex. Devoted to the teachings and example of Explorator Arch-Magos Paracelsus Thule, his Disciples are utterly focused on the search for ancient technologies from ages past, often to the exclusion of all else. Those adepts who follow the Divine Light of Sollex, on the other hand, are weaponsmiths without compare, devoting all of their time and energy to the development and production of the most destructive technologies imaginable. These adepts are truly ruthless in their pursuits, and are suspected of several incidents of genocide, as well as the sudden and complete deaths of entire biospheres in more remote corners of the Calixis Sector.
 
-Serving as the native defence force, and the armed wing of the Adeptus Mechanicus within the Sector, is the Crimso n
+Serving as the native defence force, and the armed wing of the Adeptus Mechanicus within the Sector, is the Crimson
 
-Gu ard. A massive weapon, forged from the ranks of loyal Skitarii , combat servitors such as the famed Spatha-pattern creation, and skilled Secutor warriors, the Crimson Guard is scattered acros s the Sector. They are deployed in units that range in size from individual squads guarding outlying stations to regimental combat units stationed on major bases and fortre ss worlds wa tching over the most sensitive and important assets of the Mechanicus. Under the auspices of the Crimson Guar d within the Lathes System itself are units th at have not actually been cont ained within the standard chain of command for centuries, including the Brazen Guard Praetorii. Ostensibly, the Crimson Guard serves the Lathe- Covena nt first and foremost, but th e reality is much more co mplex th an this, with various commanders and Arch- Ma gi commanding the fealty of various units and divisions, including the Grandmaster of the Leg io Venator and the Forge Masters of the Lathes. Within the ranks of the adepts are whi spered even darker schisms, factions wh ose existence sits on the shadowy border between hearsay an d lege nd. The implacable Lords Dragon are said to st alk hereteks throughout the Sector, while the fabled mech -assassin cults haunt the darkest fears of the most faithful servants of the Omnissiah. The adepts of the Ordo Reductor, in their blood-red rob es, th reaten destruction to any who stand against the Co venant , whil e the adepts of the Hippocrasian Sect are said to study life to the ver y edge of de ath and beyond. Many other cabals, more sini st er or mysterious , lurk around the edges of rumour and innuendo, shaping the relationships and patterns of fealty withi n the Lathes System like the violent and incomprehensible shears of local gra vity. The curren t balance of power within the Lathes System is difficult to decipher, even to those adepts who must daily contend with it. Nominally standing atop the furiously burning forges of the Ad eptus Mechanicus in the Calixis Sector is High F abri cato r Cast ellar, ruling from the forgetemples of Lathe-Het and leading the adepts of the Lathe- Covenant as the first amo ng equals, for the greater glory of the Omnissiah. Ho wever, tensions abound between the
+Guard. A massive weapon, forged from the ranks of loyal Skitarii , combat servitors such as the famed Spatha-pattern creation, and skilled Secutor warriors, the Crimson Guard is scattered across the Sector. They are deployed in units that range in size from individual squads guarding outlying stations to regimental combat units stationed on major bases and fortress worlds watching over the most sensitive and important assets of the Mechanicus. Under the auspices of the Crimson Guard within the Lathes System itself are units that have not actually been contained within the standard chain of command for centuries, including the Brazen Guard Praetorii. Ostensibly, the Crimson Guard serves the Lathe- Covenant first and foremost, but the reality is much more complex than this, with various commanders and Arch- Ma gi commanding the fealty of various units and divisions, including the Grandmaster of the Legio Venator and the Forge Masters of the Lathes. Within the ranks of the adepts are whispered even darker schisms, factions whose existence sits on the shadowy border between hearsay and legend. The implacable Lords Dragon are said to stalk hereteks throughout the Sector, while the fabled mech -assassin cults haunt the darkest fears of the most faithful servants of the Omnissiah. The adepts of the Ordo Reductor, in their blood-red robes, threaten destruction to any who stand against the Covenant , while the adepts of the Hippocrasian Sect are said to study life to the very edge of death and beyond. Many other cabals, more sinister or mysterious , lurk around the edges of rumour and innuendo, shaping the relationships and patterns of fealty within the Lathes System like the violent and incomprehensible shears of local gravity. The current balance of power within the Lathes System is difficult to decipher, even to those adepts who must daily contend with it. Nominally standing atop the furiously burning forges of the Adeptus Mechanicus in the Calixis Sector is High Fabricator Castellar, ruling from the forgetemples of Lathe-Het and leading the adepts of the Lathe- Covenant as the first among equals, for the greater glory of the Omnissiah. However, tensions abound between the
 
-Fabricator Gen eral and his deputy, Arch-Magos Ralwure. Wh il e the bureaucr acy of the Covenan t grows and grasps for power in pur suit of the quotas and production levels of their pa st, Forge Ma ster Janden Samekh Alpha of Lathe-Hesh also burns withindignation at this bet rayal of the foundational ethics of the Mechanicus. And over all, lies the eerie stillness of Lat he-Hadd, the Silent Forg e, where political conflict has forced nea rly every factory and workshop on the planet to fall still, waiting for a revelation that refuses to arrive.
+Fabricator General and his deputy, Arch-Magos Ralwure. While the bureaucracy of the Covenant grows and grasps for power in pursuit of the quotas and production levels of their past, Forge Master Janden Samekh Alpha of Lathe-Hesh also burns withindignation at this betrayal of the foundational ethics of the Mechanicus. And over all, lies the eerie stillness of Lathe-Hadd, the Silent Forge, where political conflict has forced nearly every factory and workshop on the planet to fall still, waiting for a revelation that refuses to arrive.
 
 (&
 
@@ -3000,23 +3000,23 @@ While there is no reason the crew of the Acolyte’s gun cutter could not be ent
 
 ERS]V %¶"+ 7RZ ]VU 5VeV TeZ`_
 
-Degree Consequenc e of Failure
+Degree Consequence of Failure
 
-A faint trace is det ected, but not one 1 likely to yield any results.
+A faint trace is detected, but not one 1 likely to yield any results.
 
-The character detects some th ing tangible, but upon investigation it does not coalesce into proof. Add one level of Di fficulty to the next Test.
+The character detects something tangible, but upon investigation it does not coalesce into proof. Add one level of Difficulty to the next Test.
 
 2
 
-The Ac olyte’s botche d attemp ts just make things worse. Add one level of Difficulty to all fut ure attempts to use it.
+The Acolyte’s botched attempts just make things worse. Add one level of Difficulty to all future attempts to use it.
 
 3
 
-The character inadvertently compromises the cutter’s stealth. The Brotherhood of Stee l’s Vigila nce Level (see Part 2 on pag e 136) is increased by one level as a result.
+The character inadvertently compromises the cutter’s stealth. The Brotherhood of Steel’s Vigilance Level (see Part 2 on page 136) is increased by one level as a result.
 
 4
 
-The character gives the cutter’s presence away so badly that the Brotherhood of Steel becomes highly sus pi cious that an attack is about to be launche d against them. The Vigilanc e Level is increased by two levels.
+The character gives the cutter’s presence away so badly that the Brotherhood of Steel becomes highly suspicious that an attack is about to be launched against them. The Vigilance Level is increased by two levels.
 
 5 or more
 
@@ -3128,7 +3128,7 @@ Ballis Aleene provides the Game Master with a useful means of making the players
 
 ERS] V%¶#+ ?RgZXRe`c:_eVcRTeZ `_
 
-Degree Conseque nce of Suc cess
+Degree Consequence of Success
 
 #### ARMOURY
 
@@ -3136,25 +3136,25 @@ Hundreds of guardians and sentries of all types are tasked with protecting Ø-77
 
 "$%
 
-The Naviga tor gets one level easier to 1 Interact wit h. Test again.
+The Navigator gets one level easier to 1 Interact with. Test again.
 
-Aleene ran ts and raves about the Hereteks de lving into things Mankind should leave well alone, but is no more speci fic than that.
+Aleene ran ts and raves about the Hereteks delving into things Mankind should leave well alone, but is no more speci fic than that.
 
 2
 
-The Navi gator fixes the Acolytes with a wi ld stare , and warns them that the Warp is soon to be torn wide open.
+The Navigator fixes the Acolytes with a wild stare , and warns them that the Warp is soon to be torn wide open.
 
 3
 
-Ov erco me with insane clarity, th e Navi gator explains the Hereteks are attempting to create their own version of the
+Overcome with insane clarity, the Navigator explains the Hereteks are attempting to create their own version of the
 
-in great de pths tha t
+in great depths that
 
 4
 
-Light of the Em peror.
+Light of the Emperor.
 
-Aleene sees with utter certainty that the Brotherhoo d of Steel is being manipulated by the Ruinous Powers, and must be stopped lest their actions endanger countless millions of souls across the Lathes System.
+Aleene sees with utter certainty that the Brotherhood of Steel is being manipulated by the Ruinous Powers, and must be stopped lest their actions endanger countless millions of souls across the Lathes System.
 
 5 or more
 

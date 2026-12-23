@@ -3,9 +3,9 @@ title: "Sanctus Hammer"
 slug: sanctus-hammer
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-22
 lines: [dh2]
-tags: [weapon, line-dh2, no-description]
+tags: [weapon, line-dh2]
 sources:
   - "dh2/dh2-enemies-beyond p43"
 class: ["Melee"]
@@ -21,7 +21,9 @@ class: ["Melee"]
 
 ## Description
 
-_No description in source._
+Sanctus Inquisitor Augustine commissioned Sanctus to amplify her and her followers’ considerable martial skills. Crafted from unusually lightweight materials, each long-handled hammer still packs the same punch as its heavier cousins. Beyond its use in melee, each Sanctus hammer holds a secret within: a small chamber loaded with purified promethium that gives the hammer a hidden burst of explosive might. A Sanctus hammer is a two-handed weapon. It also includes an exterminator cartridge (see page 163 of the Dark Heresy Core Rulebook) loaded with Incinerator ammunition (see page 40).
+
+_Source: DH2 Enemies Beyond, p. 44_
 
 ## Table notes
 

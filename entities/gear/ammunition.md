@@ -123,6 +123,7 @@ sources:
 | [Stalker Rounds](#stalker-rounds) | DW |
 | [Storm Eagle Rocket](#storm-eagle-rocket) | OW |
 | [Stun Shells](#stun-shells) | RT |
+| [Tempest Bolt Shell](#tempest-bolt-shell) | DH2, RT, OW |
 | [Theta-Pattern Concussion Bolts](#theta-pattern-concussion-bolts) | DH2 |
 | [Theta-Pattern Shock Bolts](#theta-pattern-shock-bolts) | DH2 |
 | [Toxic Shot](#toxic-shot) | RT |
@@ -1257,7 +1258,9 @@ _Source: BC Tome of Fate, p. 41_
 
 ### Description
 
-_No description in source._
+Razor webs originated in the Calixis Sector, and have made their way into Jericho Reach arsenals during the Crusade. Rather than using the typical sticky bonding agents that form normal webber ammunition, a razor-web is composed of the rare alloys produced in the unique astronomical and gravitic alignment of the Lathe forge worlds. This metal can be used to create super-thin threads that are adamantine-strong and singularly sharp. This deadly mesh is so fine that it is difficult to even see, but the victim’s slightest movements risk shredding him to ribbons. Effects: A webber loaded with razor-webs inflicts an additional –20 penalty on all attempts to escape it. Furthermore, each escape attempt, whether successful or not, deals 2d10 rending damage with a Penetration of 8. Used With: Webbers
+
+_Source: DW ritesofbattle, p. 141 (described under “Razor-web”)_
 
 ## Sanctified Ammunition
 
@@ -1488,6 +1491,28 @@ Used by some enforcers, Arbitrators, bounty hunters and game hunters to subdue t
 
 _Source: RT hostileacquisitions, p. 62_
 
+## Tempest Bolt Shell
+
+| Source | Page | Availability |
+|---|---|---|
+| RT Core Rulebook (as “Tempest Bolt Shells”) | 136 | Near Unique |
+| OW Core Rulebook | 194 | Near Unique |
+| DH2 Core Rulebook (as “Tempest Bolt Shells”) | 167 | Near Unique |
+
+### Description
+
+The mass-reactive explosive bolt shell is among the deadliest kind of round in the Imperial arsenal. Tempest bolt shells are perhaps the rarest variety, manufactured only in the temples of Mars. They contain a powerful miniaturised plasma-shock generator that releases a pulse of electromagnetic and thermal energy as the shell detonates. They are particularly effective against machine targets, but obtaining them from the Machine Cult is a nigh-impossible task. Effect: Change the weapon’s damage class to Energy and the weapon gains the Shock quality. The weapon adds 3 Damage when used against a target with the Machine Trait. Used With: Bolt pistols, bolters, and heavy bolters.
+
+_Source: RT Core Rulebook, p. 138_
+
+Same text in: OW Core Rulebook p. 195.
+
+#### Dark Heresy (2nd ed.)
+
+Tempest bolt shells are perhaps the rarest variety of bolt round, manufactured only in the temples of Mars. Each contains a powerful miniaturised plasma-shock generator that releases a pulse of electromagnetic and thermal energy as the shell detonates. They are particularly effective against machine targets, but obtaining them from the Machine Cult is a nigh-impossible task. Effect: Tempest bolt shells change the weapon’s damage type to Energy and grant it the Shocking quality. They also add 3 to the weapon’s damage against targets with the Machine trait. Used With: Bolt pistols, boltguns, and heavy bolters.
+
+_Source: DH2 Core Rulebook, p. 167_
+
 ## Theta-Pattern Concussion Bolts
 
 | Source | Page | Availability |
@@ -1520,7 +1545,7 @@ _Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 48_
 
 ### Description
 
-Some feudal cultures have the unpleasant habit of preparing sho t with vermin poison, de adly spores, or worse. Many travellers in the Expanse adopt this practice with more modern weaponry, with horrifying results. Of course, utilising such dangerous substances can be just as risky to the wielder. Effects: The weapon gains the Toxic special quality. If the weapon ever jams, the wielder takes 1d5 damage, ignoring Armour and Toughness. Used With: Any Solid Projectile and Flame Weapons.
+Some feudal cultures have the unpleasant habit of preparing shot with vermin poison, deadly spores, or worse. Many travellers in the Expanse adopt this practice with more modern weaponry, with horrifying results. Of course, utilising such dangerous substances can be just as risky to the wielder. Effects: The weapon gains the Toxic special quality. If the weapon ever jams, the wielder takes 1d5 damage, ignoring Armour and Toughness. Used With: Any Solid Projectile and Flame Weapons.
 
 _Source: RT intothestorm, p. 129_
 

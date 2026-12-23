@@ -3,9 +3,9 @@ title: "Baptismal Hammer/Mace"
 slug: baptismal-hammer-mace
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-22
 lines: [dh1]
-tags: [weapon, line-dh1, no-description]
+tags: [weapon, line-dh1]
 sources:
   - "dh1/dh1-blood-of-martyrs p117"
 class: ["Melee"]
@@ -21,4 +21,6 @@ class: ["Melee"]
 
 ## Description
 
-_No description in source._
+Known by a number of colloquial names (such the “Hammer of Anointing”), Baptismal Maces combine a heavy bone-crushing head with a integral tank of caustic fluids in the haft. When the weapon impacts a target, the fluid is released, eating away at already bruised and battered flesh. For some in the Calixian Ministorum, they are a favoured symbol of authority, and come in a variety of styles, including hammers, maces, and morning stars, in both one and two-handed models. The Baptismal Mace has the Toxic Quality. Alternatively the weapons tank can be filled with promethium and an igniter is added to the haft. Targets struck by these weapons must make an Agility Test to avoid catching on fire (see page 210 in the Dark Heresy rulebook).
+
+_Source: DH1 Blood of Martyrs, p. 116 (described under “Baptismal Mace”)_

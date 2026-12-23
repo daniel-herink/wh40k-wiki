@@ -40,8 +40,8 @@
    ],
    "page": 111,
    "heading": "MARK IV “DERVISH” LASPISTOL",
-   "text": "The Dervis h laspistol was orig inally created by the Hox Conglomerate in the Calixis Sector as viable las-weapon alternative to the cheap and reliable slug-weapons produced in Gunmetal City on Scintilla. Although the weapon never truly caught on amongst the criminal underclasses, it did find a market amongst those travelling to Frontier worlds or unexplored locations. The Dervish offers them a combination of reliability and power that is appealing to those who do not have access to a steady supply of bullets.",
-   "chars": 515,
+   "text": "The Dervish laspistol was originally created by the Hox Conglomerate in the Calixis Sector as viable las-weapon alternative to the cheap and reliable slug-weapons produced in Gunmetal City on Scintilla. Although the weapon never truly caught on amongst the criminal underclasses, it did find a market amongst those travelling to Frontier worlds or unexplored locations. The Dervish offers them a combination of reliability and power that is appealing to those who do not have access to a steady supply of bullets.",
+   "chars": 513,
    "category_heading": "LAS WEAPONS",
    "category_page": 111,
    "category_text": "Las weapons are common within the Imperium, due to their simple, reliable mechanisms, and the ease with which they can be supplied with ammunition. Many las weapons can be recharged from almost any power source, some even from the sun’s light or fire’s warmth."
@@ -53,10 +53,10 @@
    "kind": "weapon-ranged",
    "table_page": 114,
    "section": "Las Weapons",
-   "match": "contained",
+   "match": "exact",
    "chapter": 3,
    "page": 112,
-   "heading": "MEZOA-PATTE RN LASCUTTE R",
+   "heading": "MEZOA-PATTERN LASCUTTER",
    "text": "Used mostly for cutting through bulkheads and sealed doorways, lascutters emit high powered daggers of energy which can allow Imperial forces to bypass barricades or rip through vehicles and bunkers. While not as powerful as a plasma cutter or meltagun, many prefer them as they require less training and are less dangerous to operate. However, Mezoa-pattern lascutters are one of the few versions small enough to be considered “man-portable.” A lascutter can also be used to cut through plates of hullmetal or adamantium up to 5 cm thick at a rate of 25 cm per round. Each round doing so uses one charge in the weapon’s clip. This weapon may not be equipped with any unusual ammo.",
    "chars": 681,
    "categories": [
@@ -80,7 +80,7 @@
    "match": "contained",
    "chapter": 3,
    "page": 112,
-   "heading": "ECHON PATTE RN MARK III ASSAULT STUBBER",
+   "heading": "ECHON PATTERN MARK III ASSAULT STUBBER",
    "text": "A more specialised and advanced variant of the heavy stubber, this weapon has two barrels that spew out stub ammunition to lay down a dense barrage of shells. It is often used by special operations forces in quelling armed uprisings. The Echon is designed to be used with a backpack ammo pack (see ROGUE TRADER page 135), weighing 25 kg and carrying 200 rounds of ammunition. This weapon may be equipped with any heavy stubber ammo.",
    "chars": 432,
    "categories": [
@@ -173,8 +173,12 @@
    "kind": "weapon-ranged",
    "table_page": 114,
    "section": "Solid Projectile Weapons",
-   "match": null,
+   "match": "contained",
    "chapter": 3,
+   "page": 112,
+   "heading": "“A BSOLUTION” SNIPER RIFLE",
+   "text": "Less advanced than the standard military needle sniper rifle, this solid projectile weapon is more easily obtainable and very effective against lightly armoured targets. Complete with a tripod brace, silencer, and telescopic sight, in the hands of a skilled marksman it can quickly crush insurrections, put down rebellious natives, or quash labour revolts. The integral noise baffles built into the rifle make it very quiet. Any attempts to detect the sound of a shot fired by this weapon require a Hard (–20) Awareness Check. This weapon may be equipped with any autogun ammo.",
+   "chars": 577,
    "categories": [
     {
      "heading": "SOLID PROJECTILE WEAPONS",
@@ -217,8 +221,12 @@
    "kind": "weapon-ranged",
    "table_page": 114,
    "section": "Bolt Weapons",
-   "match": null,
+   "match": "contained",
    "chapter": 3,
+   "page": 113,
+   "heading": "CONCEALED BOLTER-CANE",
+   "text": "While many Rogue Traders favour a brusque, overwhelming appearance, festooned with bandoliers of pistols and power weapons, some attempt a more subtle (but no less deadly) style, favouring concealed weapons. These are also useful when local customs dictate leaving one’s weapons behind, or in dire emergencies where one last shot is needed. For such Explorers, these ostentatious canes (also fashioned as staffs and batons) come into play. Each can store one bolter round in the upper end, specially modified with a penetrator tip to pierce the false bottom of the cane. While it can be reloaded, bolter-canes are primarily designed for one single shot, to be refitted and re-disguised after the battle is done and the Amasec can be poured. This weapon may be equipped with any bolt pistol ammo.",
+   "chars": 795,
    "categories": [
     {
      "heading": "BOLT WEAPONS",
@@ -257,8 +265,12 @@
    "kind": "weapon-ranged",
    "table_page": 114,
    "section": "Melta Weapons",
-   "match": null,
+   "match": "contained",
    "chapter": 3,
+   "page": 115,
+   "heading": "ZEPHERUSMARK I “BEAMER” MELTAGUN",
+   "text": "The Beamer style of meltagun was an attempt to create a longer-range melta-weapon that was still light enough to be easily carried into combat. Using fragments of decaying scrolls describing several ancient design patterns (and after much divination and prayer) the Zepherus pattern was developed. Though it still uses specialized gases melded and ignited into a sub-molecular thermal state, this weapon features a longer barrel with a radiation beam surrounding the gaseous discharge. This low-level radiations acts as a harmonic wavefront for the super-hot release, allowing it to strike at longer distances. The necessary tuning for the beam to match the discharge proved impractical in the field, however, and only those willing (or able) to spend many hours of difficult correction after prolonged use still stand by the weapon. Almost no fighting units still utilise them despite the superior range, and their manufacture ceased after the first production run. Now prized as trophy weapons, some still see use as part of elite mercenary groups or Inquisitorial Kill-teams. This weapon may be equipped with any meltagun ammo.",
+   "chars": 1130,
    "categories": [
     {
      "heading": "MELTA WEAPONS",
@@ -312,8 +324,8 @@
    ],
    "page": 115,
    "heading": "Ryza-pattern “Wrath” Plasma Pistol",
-   "text": "The Wrath is a duellist’s plasma pistol, made in limited numbers in the Calixis Sector and popular amongst the nobility there. Finely crafted (and correspondingl y rare) these weapons are longer-ranged and higher-powered than Ryza’s typical plasma pistols. The lack of a semi-automatic fire setting is regarded as unimportant—a proper duellist is expected to drop his target with his first shot. This weapon may be equipped with any plasma pistol ammo.",
-   "chars": 452,
+   "text": "The Wrath is a duellist’s plasma pistol, made in limited numbers in the Calixis Sector and popular amongst the nobility there. Finely crafted (and correspondingly rare) these weapons are longer-ranged and higher-powered than Ryza’s typical plasma pistols. The lack of a semi-automatic fire setting is regarded as unimportant—a proper duellist is expected to drop his target with his first shot. This weapon may be equipped with any plasma pistol ammo.",
+   "chars": 451,
    "category_heading": "PLASMA WEAPONS",
    "category_page": 115,
    "category_text": "Superheated bolts of starstuff make for an extremely dangerous weapon, for both the target and the wielder."
@@ -396,7 +408,7 @@
    "match": "exact",
    "chapter": 3,
    "page": 116,
-   "heading": "JA V ELIN",
+   "heading": "JAV ELIN",
    "text": "These small spears are designed only to be thrown (as opposed to a regular spear, which can also be used in melee combat). Most are lighter in weight as well, though some have a heavy metal tip for greater penetration on contact. Advanced versions may feature some degree of fletching for stability and accuracy. These weapons can receive the Mono Upgrade.",
    "chars": 356,
    "categories": [
@@ -421,8 +433,8 @@
    "chapter": 3,
    "page": 116,
    "heading": "AUTO LAUNCHER",
-   "text": "These semi-autonomous weapons are normally mounted on fixed emplacements, defensive barricades, or vehicles. Each pre-loade d canister contains either three pairs of Frag or Smoke grenades, and can be triggered remotely from nearby crew or set to activate based on detected movement or sound. When fired they shoot out a pair of grenades in a 45 degree arc from the front, designed to either disrupt or disorient nearby infantry.",
-   "chars": 429,
+   "text": "These semi-autonomous weapons are normally mounted on fixed emplacements, defensive barricades, or vehicles. Each pre-loaded canister contains either three pairs of Frag or Smoke grenades, and can be triggered remotely from nearby crew or set to activate based on detected movement or sound. When fired they shoot out a pair of grenades in a 45 degree arc from the front, designed to either disrupt or disorient nearby infantry.",
+   "chars": 428,
    "categories": [
     {
      "heading": "LAUNCHERS",
@@ -492,7 +504,7 @@
    "match": "exact",
    "chapter": 3,
    "page": 116,
-   "heading": "HUNTE R-KILLER MISSILE",
+   "heading": "HUNTER-KILLER MISSILE",
    "text": "This specialty missile launcher is often mounted on vehicles, and fires an advanced krak missile. Fitted with advanced guidance systems and fuel, it has longer range and better accuracy than standard launchers, as the internal cogitator’s sensorum suite guides it to the target. Each comes in a complete launching package, good for one shot only. A Hunter-Killer Missile grants a +20 to Ballistic Skill Tests made to fire it. Hunter-Killer Missiles may not be loaded with unusual ammo.",
    "chars": 485,
    "categories": [
@@ -516,7 +528,7 @@
    "match": "exact",
    "chapter": 3,
    "page": 116,
-   "heading": "MOLE MORTA R",
+   "heading": "MOLE MORTAR",
    "text": "Mole Mortars are odd devices that look much like regular Imperial Mortars, but they fire their shells under the ground rather than through the air via special tunneling torpedo rounds. The rounds penetrate the earth then arc back up in almost a reverse of a normal mortar round, timed to explode just underneath the surface. While not particularly accurate, they can often catch the enemy unprepared, and the resulting underground explosion can be devastating, since those enemies not killed or injured outright are typically knocked off their feet. The profile for the Mole Mortar lists the damage and blast radius for frag rounds. Mole Mortars fire specially designed ammo and may not fire any unusual ammo that is not specifically designed to be used with a Mole Mortar.",
    "chars": 773,
    "categories": [
@@ -540,7 +552,7 @@
    "match": "pattern-base",
    "chapter": 3,
    "page": 116,
-   "heading": "MORTA R",
+   "heading": "MORTAR",
    "text": "While relatively simple in construction, this weapon provides a medium-range attack capability, particularly against targets behind cover or out of sight, as it fires its explosive rounds in a high, indirect arc. Unlike basic versions such as the Voss pattern, the Locke model incorporates a drum magazine of 6 rounds and can be fired via remote control. Mortar shells",
    "chars": 368,
    "categories": [
@@ -564,7 +576,7 @@
    "match": "pattern-base",
    "chapter": 3,
    "page": 116,
-   "heading": "MORTA R",
+   "heading": "MORTAR",
    "text": "While relatively simple in construction, this weapon provides a medium-range attack capability, particularly against targets behind cover or out of sight, as it fires its explosive rounds in a high, indirect arc. Unlike basic versions such as the Voss pattern, the Locke model incorporates a drum magazine of 6 rounds and can be fired via remote control. Mortar shells",
    "chars": 368,
    "categories": [
@@ -690,9 +702,13 @@
    "kind": "weapon-ranged",
    "table_page": 118,
    "section": null,
-   "match": null,
+   "match": "linked",
    "chapter": 3,
-   "categories": []
+   "categories": [],
+   "page": 117,
+   "heading": "Starflare Round",
+   "text": "These are fired high into the air via missile launcher or grenade launcher, where they burst into a multitude of small flares. As the flares burn out and drift to the ground, they fully illuminate the underlying area for almost a minute. They can also dazzle the vision of anyone not wearing protective lenses, and in an emergency can even be used as an offensive weapon when fired directly into a foe. These rounds can only be used in mortar or grenade launchers (not missile launchers) and cannot be thrown.",
+   "chars": 509
   },
   {
    "table": 8,
@@ -704,7 +720,7 @@
    "match": "exact",
    "chapter": 3,
    "page": 117,
-   "heading": "SCATTE R ROUND",
+   "heading": "SCATTER ROUND",
    "text": "Scatter Rounds combine much smaller and less-powerful frag grenades type into a single missile launcher round. These are generally fired in a high arc and disperse into separate microexplosives, spreading the explosive effect over a huge radius. These rounds can only be used in either mortar or missile launchers (not grenade launchers) and cannot be thrown.",
    "chars": 359,
    "categories": []
@@ -761,9 +777,13 @@
    "kind": "weapon-ranged",
    "table_page": 121,
    "section": "Imperial Exotic Ranged Weapons",
-   "match": null,
+   "match": "exact",
    "chapter": 3,
-   "categories": []
+   "categories": [],
+   "page": 118,
+   "heading": "Meritech Scatter-Cannon",
+   "text": "Created reportedly by the persecuted Meritech Clans, renegade humans who warred against the Calixis Sector centuries ago, this weapon fires tiny marble-like devices that explode with a blast similar to a krak missile round. Sometimes this weapon is built into specialised bracers, but it is far more often encountered as a thin tube studded with black crystalline controls.",
+   "chars": 373
   },
   {
    "table": 9,
@@ -775,7 +795,7 @@
    "match": "exact",
    "chapter": 3,
    "page": 119,
-   "heading": "RAZORWE B LAUNCHER",
+   "heading": "RAZORWEB LAUNCHER",
    "text": "This weapon fits onto the user’s forearm, with a wide thin barrel projecting beyond the fingers. Cylindrical canisters provide the ammunition, kilometers of hyper-condensed monofilament lengths held in a power field. When triggered, the filaments emerge in what appears to be gouts of smoke. Users attempting to pull away from the strands are cut into ribbons by the impossibly sharp threads. While the weapon itself is thought to be of human manufacture (though reminiscent of some alien devices), the filaments are believed to be of xenos origin and thus no reputable manufacturer will take credit for the gun’s production. Despite this, they are bought and traded throughout the Expanse and in the Port Wander system.",
    "chars": 720,
    "categories": []
@@ -802,8 +822,12 @@
    "kind": "weapon-ranged",
    "table_page": 121,
    "section": "Imperial Exotic Ranged Weapons",
-   "match": null,
+   "match": "contained",
    "chapter": 3,
+   "page": 119,
+   "heading": "DEMERITE PATTERN “SCREAMER” SONIC RIFLE",
+   "text": "Most sonic weapons require a huge weapons-support platform in order to generate enough power to be effective. In the tight spaces on board ships, however, rifle-sized weapons can generate enough power to rupture eardrums and cause severe, disorienting pain. The Screamer is used aboard some of the warships of Battlefleet Calixis, and has gained a solid reputation for stopping attempted mutinies with little or no collateral damage to the ship.",
+   "chars": 445,
    "categories": []
   },
   {
@@ -824,9 +848,13 @@
    "kind": "weapon-ranged",
    "table_page": 121,
    "section": "Imperial Exotic Ranged Weapons",
-   "match": null,
+   "match": "linked",
    "chapter": 3,
-   "categories": []
+   "categories": [],
+   "page": 118,
+   "heading": "Web Pistol, Webber/Web Gun, Heavy Webber",
+   "text": "Webber or Strangler weapons are commonly used by the Adeptus Arbites as well as the multitude of planetary agencies assigned to uphold the Emperor’s Law. As they are rarely lethal, these devices are also ideal for bounty hunters. Many Explorers use them a way to capture exotic and profitable xenos creatures, as part of the lucrative beast trade between the Expanse and the ever-demanding fighting-pit networks across the sector. These weapons fire masses of filaments, which expand in the air to form a web of sticky, near-unbreakable material. Targets are quickly entangled in a painful embrace; if they attempt to struggle the filaments constrict even more, further entrapping them. Even the most ferocious rock-devil or thornsnake can usually be safely secured and made ready for transport, with little or no damage to the creature. They work very well against a wide variety of beings, and many Imperial organizations pay handsomely for live specimens of many of the hostile aliens to be found roaming the Expanse.",
+   "chars": 1020
   },
   {
    "table": 9,
@@ -835,9 +863,13 @@
    "kind": "weapon-ranged",
    "table_page": 121,
    "section": "Imperial Exotic Ranged Weapons",
-   "match": null,
+   "match": "linked",
    "chapter": 3,
-   "categories": []
+   "categories": [],
+   "page": 118,
+   "heading": "Web Pistol, Webber/Web Gun, Heavy Webber",
+   "text": "Webber or Strangler weapons are commonly used by the Adeptus Arbites as well as the multitude of planetary agencies assigned to uphold the Emperor’s Law. As they are rarely lethal, these devices are also ideal for bounty hunters. Many Explorers use them a way to capture exotic and profitable xenos creatures, as part of the lucrative beast trade between the Expanse and the ever-demanding fighting-pit networks across the sector. These weapons fire masses of filaments, which expand in the air to form a web of sticky, near-unbreakable material. Targets are quickly entangled in a painful embrace; if they attempt to struggle the filaments constrict even more, further entrapping them. Even the most ferocious rock-devil or thornsnake can usually be safely secured and made ready for transport, with little or no damage to the creature. They work very well against a wide variety of beings, and many Imperial organizations pay handsomely for live specimens of many of the hostile aliens to be found roaming the Expanse.",
+   "chars": 1020
   },
   {
    "table": 10,
@@ -864,7 +896,7 @@
    "match": "exact",
    "chapter": 3,
    "page": 119,
-   "heading": "ENTROPIC ACCELERA T O R",
+   "heading": "ENTROPIC ACCELERAT OR",
    "text": "These unremarkable-looking weapons consist of a simple hollow barrel with a rectangular stock, revealing no sign of their true age or origin. They are assumed to be of human origin, if only because the weapon conforms to standard human physiology. Also known as Dustmaker or Heat Death, these weapons are known for the horrific effects they cause. When used, each emits a slight humming sound, belying the impossible effect it is having on its target. Victims struck by the invisible beams find their metabolisms shutting down as chemical reactions fail or flow too quickly, causing organ shutdown and higher cerebral functions to collapse. Complex molecules such as plastics or fabrics begin to deteriorate, and the entire target deforms as the component substances of flesh, bone, and metals become a horrific, melded mass. While the weapon seems to require no actual ammunition, perhaps drawing on the raw spatial tension between the Materium and the Immaterium to fuel its baleful energies, it does require time between uses to properly recharge.",
    "chars": 1050,
    "categories": []
@@ -894,7 +926,7 @@
    "match": "exact",
    "chapter": 3,
    "page": 120,
-   "heading": "QUILLBLASTE R",
+   "heading": "QUILLBLASTER",
    "text": "Unlike most other solid projectile weapons, this archeotech device fires thin needles of liquefied metal. It can operate with almost any raw material; the user simply feeds metallic chunks or pellets into a large hopper at the rear of the gun, and its internal batteries melt them into an ammunition reservoir. When discharged, the weapon accelerates a thin beam along the barrel, firing short lances of super-hot, super-sharp metal in bursts of 4-6 spines.",
    "chars": 457,
    "categories": []
@@ -921,8 +953,12 @@
    "kind": "weapon-ranged",
    "table_page": 121,
    "section": "Xenostech Exotic Range Weapons",
-   "match": null,
+   "match": "contained",
    "chapter": 3,
+   "page": 120,
+   "heading": "DRAGON’S BREATH FLAMER",
+   "text": "As elegant and deceptively fragile-looking as all Eldar devices, the Dragon’s Breath is more sophisticated and efficient than bulkier Imperial flame weapons. It utilises a trio of rare, highly-compressed chemicals designed to ignite when mixed, forming liquid gouts of flame that arc outward in a deadly spray. The chemicals do not need air for combustion, and the heavy spray adheres to most surfaces, making extinguishing the flames difficult. The Dragon’s Breath flamer must be used in an atmosphere, but that atmosphere does not have to be the standard oxygennitrogen mix.",
+   "chars": 576,
    "categories": []
   },
   {
@@ -935,7 +971,7 @@
    "match": "exact",
    "chapter": 3,
    "page": 120,
-   "heading": "ELDAR BLASTE R",
+   "heading": "ELDAR BLASTER",
    "text": "Some Eldar corsairs favour this small, pistol-like weapon for devastating short range attacks against armoured targets. It fires a stream of mysterious dark energy, still under investigation by the Adeptus Mechanicus and the Ordo Xenos. This energy is similar to laser emissions in some respects, but rather than punching holes through armor and flesh it instead rips apart targets in explosive blasts—leading to its common Imperial designation as a “Blaster.” Such is the potency of this energy that even the thickest armour can be compromised with ease.",
    "chars": 555,
    "categories": []
@@ -950,7 +986,7 @@
    "match": "exact",
    "chapter": 3,
    "page": 120,
-   "heading": "ELDAR DEAT HSPINNER",
+   "heading": "ELDAR DEATHSPINNER",
    "text": "A weapon favoured by Eldar Aspect Cults, the Deathspinner fires a shroud of monofilament thread in a deadly gossamer shroud. Able to fire more quickly and lethally than any Imperial version, they can also entangle small groups, as its wide arc is capable of blanketing several foes with a single shot.",
    "chars": 301,
    "categories": []
@@ -965,7 +1001,7 @@
    "match": "exact",
    "chapter": 3,
    "page": 120,
-   "heading": "ELDAR LASBLASTE R",
+   "heading": "ELDAR LASBLASTER",
    "text": "The Eldar are masters of laser weapons, and use a variety of elegant and lethal light-based devices. Their Lasblasters can release a fury of laser strikes at medium ranges, easily outperforming even the most advanced Imperial las weapons. Eldar take particular pride in their ability to use these powerful laser devices, signifying to all their control over light itself.",
    "chars": 371,
    "categories": []
@@ -1055,7 +1091,7 @@
    "match": "exact",
    "chapter": 3,
    "page": 121,
-   "heading": "LARN CUTTE RS",
+   "heading": "LARN CUTTERS",
    "text": "This alien cutting-beam weapon is thought to have been discovered in the Expanse by an unknown Rogue Trader. “Larn” may have been his or her name, or a ship, or the crewman who sold them first—no one knows the truth, though the Ordo Xenos is still investigating. It is thought that the Stryxis traders who sometimes deal in these devices know more than they are telling. These rifles emit an ionisation beam which slices through most matter; despite their weight and recoil they are fearsome weapons for boarding parties to use against hulls or bulkheads.",
    "chars": 555,
    "categories": []
@@ -1069,7 +1105,16 @@
    "section": "Xenostech Exotic Range Weapons",
    "match": null,
    "chapter": 3,
-   "categories": []
+   "categories": [
+    {
+     "heading": "SPLINTER WEAPONS",
+     "page": 122,
+     "text": "These cruel weapons used by Eldar pirates and raiders are a fearsome sight to many a merchant vessel’s crew. The crystalline ammunition is broken into tiny splinters in the firing process, emerging from the weapon as a high-speed cloud of deadly projectiles. The crystals often contain virulent toxins, such that even the tiniest cut can cause festering wounds of intense pain. The weapons themselves carry a wide variety of cutting blades and combat attachments, making them doubly useful in closequarters fighting. Like all Eldar weaponry, they are surprisingly lightweight and deceptively fragile in appearances. In Melee combat, a Splinter Pistol counts as a Mono-Knife; a Splinter Rifle counts as a Mono-Spear."
+    }
+   ],
+   "category_heading": "SPLINTER WEAPONS",
+   "category_page": 122,
+   "category_text": "These cruel weapons used by Eldar pirates and raiders are a fearsome sight to many a merchant vessel’s crew. The crystalline ammunition is broken into tiny splinters in the firing process, emerging from the weapon as a high-speed cloud of deadly projectiles. The crystals often contain virulent toxins, such that even the tiniest cut can cause festering wounds of intense pain. The weapons themselves carry a wide variety of cutting blades and combat attachments, making them doubly useful in closequarters fighting. Like all Eldar weaponry, they are surprisingly lightweight and deceptively fragile in appearances. In Melee combat, a Splinter Pistol counts as a Mono-Knife; a Splinter Rifle counts as a Mono-Spear."
   },
   {
    "table": 11,
@@ -1080,7 +1125,16 @@
    "section": "Xenostech Exotic Range Weapons",
    "match": null,
    "chapter": 3,
-   "categories": []
+   "categories": [
+    {
+     "heading": "SPLINTER WEAPONS",
+     "page": 122,
+     "text": "These cruel weapons used by Eldar pirates and raiders are a fearsome sight to many a merchant vessel’s crew. The crystalline ammunition is broken into tiny splinters in the firing process, emerging from the weapon as a high-speed cloud of deadly projectiles. The crystals often contain virulent toxins, such that even the tiniest cut can cause festering wounds of intense pain. The weapons themselves carry a wide variety of cutting blades and combat attachments, making them doubly useful in closequarters fighting. Like all Eldar weaponry, they are surprisingly lightweight and deceptively fragile in appearances. In Melee combat, a Splinter Pistol counts as a Mono-Knife; a Splinter Rifle counts as a Mono-Spear."
+    }
+   ],
+   "category_heading": "SPLINTER WEAPONS",
+   "category_page": 122,
+   "category_text": "These cruel weapons used by Eldar pirates and raiders are a fearsome sight to many a merchant vessel’s crew. The crystalline ammunition is broken into tiny splinters in the firing process, emerging from the weapon as a high-speed cloud of deadly projectiles. The crystals often contain virulent toxins, such that even the tiniest cut can cause festering wounds of intense pain. The weapons themselves carry a wide variety of cutting blades and combat attachments, making them doubly useful in closequarters fighting. Like all Eldar weaponry, they are surprisingly lightweight and deceptively fragile in appearances. In Melee combat, a Splinter Pistol counts as a Mono-Knife; a Splinter Rifle counts as a Mono-Spear."
   },
   {
    "table": 11,
@@ -1092,7 +1146,7 @@
    "match": "exact",
    "chapter": 3,
    "page": 122,
-   "heading": "XENOS FLECHETTE BLASTE R",
+   "heading": "XENOS FLECHETTE BLASTER",
    "text": "Flechette Blasters are terrifyingly effective xenos weapons of uncertain origin that can be found in the Koronus Expanse in the hands of those with a taste for carnage. They fire bursts containing millions of razor-sharp strands that tear flesh into a pulpy mass. Though short-ranged and slow to reload, the power of this indiscriminate weapon to cause terror is prized by many.",
    "chars": 378,
    "categories": []
@@ -1271,7 +1325,7 @@
    "match": "contained",
    "chapter": 3,
    "page": 123,
-   "heading": "LOCKE-PATTE RN DOUBLE-EDGED “MERCY” CHAINSWO RD",
+   "heading": "LOCKE-PATTERN DOUBLE-EDGED “MERCY” CHAINSWORD",
    "text": "Some of the more maniacal wielders of chainswords use customised models with two ripping edges, created by removing the protective carapace surrounding the near side of the weapon. This modification (also available as a finished product due to demand) makes the weapon dangerous to the user as well, but this is not generally a concern, and wielders proudly wear the numerous self-inflicted scars that using one often entails. Mercy chainswords typically come with a longer haft, so that they can be swung using two hands for deeper strikes.",
    "chars": 541,
    "categories": [
@@ -1295,7 +1349,7 @@
    "match": "contained",
    "chapter": 3,
    "page": 123,
-   "heading": "DRUSIAN“CRUSADER” CHAINSWO RD",
+   "heading": "DRUSIAN“CRUSADER” CHAINSWORD",
    "text": "Manufactured by a variety of forge worlds, these popular weapons are a familiar sight throughout the edges of the sector where memories of Saint Drusus burn brightly. On Drusus Day, many shrines are crowded with multitudes of followers, raising their chainswords (or mock replicas for the poor or young) in the air in honour of his works and sacrifice. For those who seek to continue the crusade in the Expanse, the common weapon pattern uses a curved cutlass-like blade. Most are a holy silver in colour, and favour a large spiked basket-guard to better smite the unclean xenos.",
    "chars": 579,
    "categories": [
@@ -1319,7 +1373,7 @@
    "match": "contained",
    "chapter": 3,
    "page": 125,
-   "heading": "LOI-PATTE RN BURNING BLADE",
+   "heading": "LOI-PATTERN BURNING BLADE",
    "text": "What started as a series of malfunctioning power swords from the disreputable Clovis Munitorum became a new weapon type after users discovered the faulty field conduits raised the temperature of the blade to over 600 degrees. Loi Metalworks investigated and created what are now known as burning blades, power swords that deliberately create intense heat along their blade so as to burn flesh to the bone with each strike. Heavily insulated so that the user feels little of the inferno raging inches from their palm, these swords are nevertheless extremely dangerous to the wielder as well as their opponents. On a successful hit, the target must pass a Challenging (+0) Agility Test or be set on fire.",
    "chars": 702,
    "categories": [
@@ -1342,6 +1396,10 @@
    "section": "Power Weapons",
    "match": "linked",
    "chapter": 3,
+   "page": 125,
+   "heading": "Loi-pattern Power Axe",
+   "text": "Unlike the more common Mezoa power axe with its broad blade, the Loi model sacrifices some cutting edge length for a longer haft, thus keeping the weight roughly the same. As it can be swung in a longer arc, it can strike with greater penetration. Each is almost a 1.5 meters in length, and some users modify the top of the axe in order to fashion a very intimidating walking stick. This weapon requires two hands to use.",
+   "chars": 421,
    "categories": [
     {
      "heading": "POWER WEAPONS",
@@ -1349,10 +1407,6 @@
      "text": "Power weapons surround their blades in a disruptive field of crackling energy, amplifying their destructive force far beyond what a simple melee weapon can do. To use power weapons the character must have the Melee Weapon Training (Power) Talent, or the Thrown Weapon Training (Power) Talent, depending on the weapon."
     }
    ],
-   "page": 125,
-   "heading": "Loi-pattern Power Axe",
-   "text": "Unlike the more common Mezoa power axe with its broad blade, the Loi model sacrifices some cutting edge length for a longer haft, thus keeping the weight roughly the same. As it can be swung in a longer arc, it can strike with greater penetration. Each is almost a 1.5 meters in length, and some users modify the top of the axe in order to fashion a very intimidating walking stick. This weapon requires two hands to use.",
-   "chars": 421,
    "category_heading": "POWER WEAPONS",
    "category_page": 125,
    "category_text": "Power weapons surround their blades in a disruptive field of crackling energy, amplifying their destructive force far beyond what a simple melee weapon can do. To use power weapons the character must have the Melee Weapon Training (Power) Talent, or the Thrown Weapon Training (Power) Talent, depending on the weapon."
@@ -1367,7 +1421,7 @@
    "match": "exact",
    "chapter": 3,
    "page": 125,
-   "heading": "POWE R DISCUS",
+   "heading": "POWER DISCUS",
    "text": "The simplicity and elegance of this archeotech weapon has lead more than one Imperial researcher to suggest it may have origins amongst a xenos species of the Koronus Expanse. Each of the discovered weapons seems to be a seamless silvery disc no more than 30 centimetres across, roughly five centimetres in thickness but tapering to whisper thin edges. Each also feels lighter than it should, given the metallic nature. Most users wear a thick pair of plas or chain gloves to throw the device, as its edges are razor sharp and do not seem to dull under use. Once it is in flight, the device reacts to the airborne spin and activates a power field surrounding the entire disc. The power field allows it to slice through almost any material, and skilled practitioners delight in using it to decapitate their foes. The field only lasts for several seconds, allowing it to be recovered after it is thrown.",
    "chars": 901,
    "categories": [
@@ -1391,7 +1445,7 @@
    "match": "contained",
    "chapter": 3,
    "page": 125,
-   "heading": "MEZOA-PATTE RN THUNDER HAMMER",
+   "heading": "MEZOA-PATTERN THUNDER HAMMER",
    "text": "Huge hammers featuring oversized heads, these weapons store energy and then release it in a violent explosion upon impact. The tremendous concussive force released is equivalent to a concentrated grenade explosion, strong enough to punch holes in vehicles and knock those nearby to the ground. Though extremely cumbersome to wield, they are often used by Ministorum priests to both smite the wicked and invigorate the faithful. Mezoa patterns are lighter than most Imperial versions, designed for use by unaugmented humans. They also have only a single concussive front.",
    "chars": 570,
    "categories": [
@@ -1463,7 +1517,7 @@
    "match": "exact",
    "chapter": 3,
    "page": 124,
-   "heading": "SHOCK STA RS",
+   "heading": "SHOCK STARS",
    "text": "These tiny metal throwing discs contain small power cells as well as the usual sharpened blades, imbuing each with a powerful electrical charge. The damage they do from the lacerating strike is compounded by the incapacitating shock administered on contact.",
    "chars": 257,
    "categories": [
@@ -1555,7 +1609,7 @@
    "match": "exact",
    "chapter": 3,
    "page": 125,
-   "heading": "ELDAR POWE RSWO RD",
+   "heading": "ELDAR POWERSWORD",
    "text": "There is perhaps nothing so dangerous as a skilled swordsman wielding one of these deadly blades. Impossibly slender yet strong, shimmering with field energies, and studded with mysterious glowing gems, an Eldar Powersword is a premier status symbol for any explorer. It is unheard of for these xenos to sell such a weapon and they reclaim them by force, adding even more of delightfully forbidden air to ownership. An Eldar Powersword adds +10 to any Parry attempts made by the bearer (with Balanced, this becomes +20 total).",
    "chars": 526,
    "categories": [
@@ -1584,7 +1638,7 @@
    "match": "exact",
    "chapter": 3,
    "page": 126,
-   "heading": "FOREARM POWE RBLADE",
+   "heading": "FOREARM POWERBLADE",
    "text": "A defensive weapon, powerblades are short, wide blades attached to the forearm and designed primarily for parrying. Often of xenos manufacture, their energy field allows them to parry almost any attack, but offers less in the way of offensive capability. Some wielders pair them with compact pistol weapons, while others wear a single powerblade while carrying a larger ranged weapon in both hands. A forearm powerblade is mounted on the arm, and does not need to be held in a hand (allowing the wearer to carry something else in that hand or use a two-handed weapon). It is usually deactivated, and while deactivated cannot be used as a weapon. Activating is a Free Action, and the trigger is usually placed in the palm or wrist for easy access.",
    "chars": 746,
    "categories": [
@@ -1613,7 +1667,7 @@
    "match": "plural",
    "chapter": 3,
    "page": 126,
-   "heading": "GALT HITE LACERA T O RS",
+   "heading": "GALTHITE LACERAT O RS",
    "text": "These alien weapons are worn over the hand, each covered with a multitude of razor-sharp short blades. Each strike from a lacerator can slice open several deep ribbons of flesh as the blades cut into their target. As they are not designed for a human hand, the interior of each gauntlet is modified so that it can be worn more comfortably. True Galthite weapons can be discerned from counterfeits as the blades tarnish with a myriad of blue-green patterns when exposed to blood.",
    "chars": 478,
    "categories": [
@@ -1685,7 +1739,7 @@
    "match": "contained",
    "chapter": 3,
    "page": 126,
-   "heading": "GRYPHONNE-PATTE RN NULL ROD",
+   "heading": "GRYPHONNE-PATTERN NULL ROD",
    "text": "For those who must face psykers without any psychic ability of their own, a null rod is extremely useful. These strange devices force any psykers within 10 meters to take all tests to use any psychic powers at a -30 Penalty. They also offer personal protection from psychic attacks by granting a +30 bonus to resist any psychic power that directly affects the bearer. Writhing with energies baneful to those who channel powers from the Warp, a null rod contains such furious force that it acts as a power weapon when used as a club or truncheon.",
    "chars": 545,
    "categories": [
@@ -1709,7 +1763,7 @@
    "match": "exact",
    "chapter": 3,
    "page": 126,
-   "heading": "SOFT SWO RD",
+   "heading": "SOFT SWORD",
    "text": "Also known as an assassin’s belt, these weapons are formed from a polymorphic material discovered on several planets near the Heathen Stars. Normally flexible like thick cloth, when stimulated by an electrical current the material will stiffen to the consistency of strong metal. Explorers who desire a more unassuming appearance (or a hidden weapon should all their obvious ones be removed) wear belts, sashes, bandoliers or other lengths of the material along with an activation grip. Once readied, the weapon can act as a staff or a short sword (if the material is honed to a sharpened edge). While it does offer the element of surprise, should the power cell in the haft fail, surprise quickly turns the other way.",
    "chars": 718,
    "categories": [
@@ -1781,7 +1835,7 @@
    "match": "exact",
    "chapter": 3,
    "page": 128,
-   "heading": "EXT E RMINAT O R CARTRIDGE",
+   "heading": "EXTERMINATOR CARTRIDGE",
    "text": "Many of the more zealous religious warriors of the Imperium use an Exterminator Cartridge affixed to their regular weapons. This small device contains a small one-shot flamer weapon. It functions in much the same manner as a Combi-Weapon,",
    "chars": 238,
    "categories": []
@@ -1826,7 +1880,7 @@
    "match": "exact",
    "chapter": 3,
    "page": 129,
-   "heading": "AIRTO RCH CANISTE R",
+   "heading": "AIRTORCH CANISTER",
    "text": "Whilst regular melta weapons are known for the tight focus of the superheated blasts they generate, Airtorch ammunition allows them to burn even hotter in a barely-controlled reaction that can almost set the air itself on fire. Indeed, the heat is so intense that it generally overwhelms the barrel allowing the blast to escape in a wide swath. Effects: Airtorch canisters fire in a wide swath and gain the Scatter quality, but cause the weapon to suffer from the Overheating quality, as the heat is more than most melta weapons can withstand safely. The more rapid dispersal halves the weapon’s Range as well. Used With: Inferno pistols and meltaguns.",
    "chars": 652,
    "categories": []
@@ -1902,8 +1956,8 @@
    "chapter": 3,
    "page": 129,
    "heading": "TOXIC SHOT",
-   "text": "Some feudal cultures have the unpleasant habit of preparing sho t with vermin poison, de adly spores, or worse. Many travellers in the Expanse adopt this practice with more modern weaponry, with horrifying results. Of course, utilising such dangerous substances can be just as risky to the wielder. Effects: The weapon gains the Toxic special quality. If the weapon ever jams, the wielder takes 1d5 damage, ignoring Armour and Toughness. Used With: Any Solid Projectile and Flame Weapons.",
-   "chars": 488,
+   "text": "Some feudal cultures have the unpleasant habit of preparing shot with vermin poison, deadly spores, or worse. Many travellers in the Expanse adopt this practice with more modern weaponry, with horrifying results. Of course, utilising such dangerous substances can be just as risky to the wielder. Effects: The weapon gains the Toxic special quality. If the weapon ever jams, the wielder takes 1d5 damage, ignoring Armour and Toughness. Used With: Any Solid Projectile and Flame Weapons.",
+   "chars": 486,
    "categories": []
   },
   {
@@ -2032,7 +2086,7 @@
    "match": "contained",
    "chapter": 3,
    "page": 132,
-   "heading": "DISPLACER FIELD (MARS-PATTE RN )",
+   "heading": "DISPLACER FIELD (MARS-PATTERN )",
    "text": "Unlike most force fields which absorb and defect attacks, archeotech displacer field devices work by moving the wearer out of harm’s way. The wearer can activate the field manually, but the device also somehow detects incoming attacks and automatically activates a miniature warp-jump engine. This flicks the wearer out of the Materium to avoid the attack, restoring him to the Materium some distance away an instant later. These devices are considered hallowed artefacts by the Calixian Machine Cult, and few are known. Almost all of those are enshrined in forge world temples to the Omnissiah’s glory. If the field blocks an attack, roll for a random direction, then then roll 2d10 for the number of metres travelled—the wearer will always emerge on solid footing and in a suitable empty space. If all three dice come up with the same number (e.g. three sevens), then the user does not re-emerge for 1d5 Rounds and gains 1 Corruption point from exposure to strange energies. If the wearer was Surprised, he must forfeit his next Turn due to the shock. Protection Rating: 55",
    "chars": 1075,
    "categories": []
@@ -2107,7 +2161,7 @@
    "match": "exact",
    "chapter": 3,
    "page": 132,
-   "heading": "SALV A T ION SHIELD",
+   "heading": "SALVATION SHIELD",
    "text": "Reportedly created by the mysterious Jokaero, although other reports claim they are relics of human technology from the Dark Age, these tiny devices resemble a button or small broach. When activated by a coded series of touches, a button shield generates a silent, invisible field of roughly one square metre projecting outward half a metre. The field is strong, on the scale of a power field, but can only last a few minutes before the charge dissipates; once used it requires several hours to recharge itself. These are worn singly on the chest, but for the few individuals with access to several button shields, they can be worn in a pattern to protect more of the body. The more daring wear them as rings, so as to provide the most dramatic usage to unsuspecting foes. Protection Rating: 70",
    "chars": 794,
    "categories": []
@@ -2167,7 +2221,7 @@
    "match": "exact",
    "chapter": 3,
    "page": 134,
-   "heading": "TA RGETING MONOCLE",
+   "heading": "TARGETING MONOCLE",
    "text": "For a Rogue Trader, image is everything, both in terms of what it projects and what it conceals. A Targeting Monocle does both—it gives the impression of someone more willing to wear a cumbersome affectation than receive normal ocular augmentics, while secretly providing a dazzling display of information to the user via translucent projections directly to the eye. Distances, wind velocity, infra-red detections, target movement, and more are visible overlaying the normal visual image. Advanced models can link into specially upgraded guns to also include precise firing solutions, ammunition count, and weapon status. A targeting monocle can either be a Motion Predictor, Photo Sight, Preysense Sight, or Telescopic Sight (this is determined when the monocle is acquired). However, it requires a Very Hard (–30) Scrutiny Test to determine this is anything but a Monocle. The Monocle must be linked (usually via a low-power vox connection) with a weapon, and counts as a weapon’s sight.",
    "chars": 989,
    "categories": []
@@ -2347,7 +2401,7 @@
    "match": "exact",
    "chapter": 3,
    "page": 136,
-   "heading": "CONCEALED HOLSTE R",
+   "heading": "CONCEALED HOLSTER",
    "text": "It is a fact that very little can move faster than a deal gone bad, so many traders incorporate hidden holsters with fast-action draws to aid in the expeditious and favourable settlement of such negotiations. Basic models attach simply to the small of the back, ankle, or under robes or coat. Fancier models include mechanical rapid-access devices to quickly slam a pistol into the hand from a forearm or bicep mounting, granting a lightning-quick response to the situation. Such holsters can only be used with compact pistol weapons. A Common or Good Craftsmanship concealed holster imposes a –20 to all tests (Awareness, Scrutiny, or Search) to discover the weapon on the person. A Best Craftsmanship version also allows the wielder to draw the weapon in the holster as a Free Action.",
    "chars": 786,
    "categories": []
@@ -2407,7 +2461,7 @@
    "match": "exact",
    "chapter": 3,
    "page": 137,
-   "heading": "FIRE WA T E R",
+   "heading": "FIREWATER",
    "text": "Found primarily in the gas giants in systems near the Cauldron, this oily blue-green liquid is rather unremarkable except that it spontaneously bursts into a dark blue flame when exposed to oxygen. Rebel and recidivist strike forces sometimes use it in booby traps, or simply throw glass bottles of the liquid at their enemy. Firewater explosions inflict 1d10 E Damage per kilogram used, and a blast radius of two meters per the weight in kilograms. Those caught in the blast area must make an Agility Test or catch on fire. There is no Good or Best Craftsmanship version of this item.",
    "chars": 585,
    "categories": []
@@ -2482,7 +2536,7 @@
    "match": "exact",
    "chapter": 3,
    "page": 137,
-   "heading": "GRA V ITY GENERA T O R",
+   "heading": "GRAVITY GENERATOR",
    "text": "Bulk versions of the standard grav plating found on all Imperial voidships and stations, gravity generators are huge squares of metal which can be laid out on the surface to replicate the feeling of Blessed Terra either by increasing or reducing the local gravity field. They are useful when operating in areas of much greater or lesser gravity than is the norm, for meeting with natives, negotiating trade accords, securing cargo, or other short-term dealings. They can also be used as portable restraining cells, keeping prisoners secure under very high gravitational restraint.",
    "chars": 580,
    "categories": []
@@ -2497,7 +2551,7 @@
    "match": "contained",
    "chapter": 3,
    "page": 137,
-   "heading": "JOVIAN-PATTE RN MODULAR HAB BASE",
+   "heading": "JOVIAN-PATTERN MODULAR HAB BASE",
    "text": "Designed for speed of deployment and ease of assembly, these pre-fabricated units can be set into place by landing craft or even drop pods. Once in the desired location, rocket pinions anchor each unit into place, then each is connected into the larger overall base via enclosed corridors. Modular habs such as these (or the Phaeton pattern) can be used in a variety of environments including inhospitable or even toxic atmospheres. A Common Craftsmanship Modular Hab Base includes: one barracks for up to 40 people, commissary, medicae facility, command and communications hub (complete with vox and auspex arrays), two storage sheds, a small genatorium, and a prefab landing pad. Good Craftsmanship bases include a prefabricated bulwark, capable of surrounding the base, and two Sabre defence platforms armed with two twin-linked heavy stubbers. Best Craftsmanship versions also include a laboratory facility.",
    "chars": 911,
    "categories": []
@@ -2512,7 +2566,7 @@
    "match": "exact",
    "chapter": 3,
    "page": 137,
-   "heading": "LINGUA-VOX SERVITO R",
+   "heading": "LINGUA-VOX SERVITOR",
    "text": "Useful to diplomats and explorers, a Lingua-Vox Servitor is a specially designed servo-skull equipped with an advanced linguistic cogitation engine. The Lingua-Vox hovers just over the shoulder of its master, aiding him in translating and understanding unfamiliar tongues. An Explorer with an active Lingui-Vox Servitor treats all Speak Language Skills as Basic Skills. Best Craftsmanship Linqua-Vox drones are capable of deciphering Secret Tongues.",
    "chars": 449,
    "categories": []
@@ -2527,7 +2581,7 @@
    "match": "contained",
    "chapter": 3,
    "page": 137,
-   "heading": "LOCKE-PATTE RN LONG- RANGE AUSPEX",
+   "heading": "LOCKE-PATTERN LONG- RANGE AUSPEX",
    "text": "This is a larger and more powerful version of the hand-held auspex devices used by Imperial agents, usually mounted on a large, transportable chassis for added stability. Though bulky, it can scan huge areas of terrain as well as the sky above and the ground below to detect movement patterns, vox signals, seismic disturbances, and other programmed criteria. Its onboard cogitators analyse and display detected information. The Long-range Auspex counts as an Auspex in all respects, save its range is 5 kilometres and it can penetrate walls up to a metre thick. Good Craftsmanship versions increase the range to 10 kilometres, and Best versions grant a +30 to Awareness Tests made with the device, instead of a +20.",
    "chars": 716,
    "categories": []
@@ -2568,7 +2622,7 @@
    "match": "exact",
    "chapter": 3,
    "page": 138,
-   "heading": "PLAGUEWO RT VENOM",
+   "heading": "PLAGUEWORT VENOM",
    "text": "This deadly poison is extracted from the neurotoxic sap of the widespread Calixian plaguewort plant’s crushed leaves. Skin contact causes numbing, and if introduced into the bloodstream (for example by coating a bladed weapon or spear with the sweet smelling liquid) it can lead to paralysis and death. Any weapon coated with this venom gains the Toxic quality for 1d5 Rounds of combat. In addition to the Toxic damage, if the target fails its Toughness Test, it suffers 1d10 Agility damage. There is no Good or Best Craftsmanship version of this item.",
    "chars": 552,
    "categories": []
@@ -2583,7 +2637,7 @@
    "match": "exact",
    "chapter": 3,
    "page": 138,
-   "heading": "POWE R BOARD",
+   "heading": "POWER BOARD",
    "text": "Many still refuse to believe these featureless flat planks exist. Power Boards are very much real, most older than many a starship but still gleaming and unmarked. Each allows the user to glide through the air, using anti-grav engines of unknown design. Internal power cells recharge slowly after use, but each charge can last hours depending on the speed and distance desired. Users operate a board with their own body orientation, and most affix footholds to prevent falls. Most users also decorate their boards with bold and colourful patterns and sayings, the better to advertise their reckless nature, as riding a board well is truly the mark of a skilful individual. A Power Board grants the user the Flyer (15) Trait, but any user must have the Pilot (Personal) Skill to use one.",
    "chars": 786,
    "categories": []
@@ -2640,9 +2694,13 @@
    "kind": "gear",
    "table_page": 139,
    "section": null,
-   "match": null,
+   "match": "linked",
    "chapter": 3,
-   "categories": []
+   "categories": [],
+   "page": 138,
+   "heading": "Locke-pattern Stasis Pod",
+   "text": "While fabulously rare, the stasis pods produced by the forge world of Locke are exceedingly well crafted. Each will preserve one humanoid-sized item in a state of unchanging time for as long as power can be maintained. Though used infrequently given the more widely-available nature of saviour systems, stasis pods are ideal for containing dangerous xenos or animal life during transport without the risk of escape or damage. Rogue Traders who specialise in beast hunts may have many dozens of pods lining their cargo holds, containing everything from the nightmare creatures of Burnscour to savage Genestealers stolen from drifting space hulks.",
+   "chars": 645
   },
   {
    "table": 24,
@@ -2651,9 +2709,13 @@
    "kind": "gear",
    "table_page": 139,
    "section": null,
-   "match": null,
+   "match": "linked",
    "chapter": 3,
-   "categories": []
+   "categories": [],
+   "page": 139,
+   "heading": "Ryboth Travel Survival Kit",
+   "text": "A staple for many air and ground transports, the Ryboth kit is relatively lightweight and transportable (as many crashed pilots will need to quickly remove themselves from their wreckage to safety before enemy troops arrive). Typical kits contain basics such as fishing gear and animal snares, firestarter tabs, flares, compass and signal mirror, water purification tabs, antibiotic and detox pills, insect repellent, sunscreen gel, flextent shelter, limited med kit, exposure cloth depending on the projected travel locations, multitool, disposable handgun, a booklet on survival tips, prayer scrolls, vox hailer, combat blade, and more. Rations included are basic in the extreme but will keep body and soul in the Emperor’s Embrace until rescue can arrive. Ryboth kits grant a +10 bonus to Survival Tests, providing the tools (but not the knowledge) to aid the user in staying alive longer than he would otherwise. Good and Best Craftsmanship versions grant a +20 instead.",
+   "chars": 974
   },
   {
    "table": 24,
@@ -2695,7 +2757,7 @@
    "match": "exact",
    "chapter": 3,
    "page": 140,
-   "heading": "BLACKLIGHT PROJECTO R",
+   "heading": "BLACKLIGHT PROJECTOR",
    "text": "The dead world of Foulstone first produced these small angular machines (sometimes known as Shadowcasters), when Questors of the Adeptus Mechanicus discovered a cache buried in what was thought to be a mausoleum. Testing displayed their most obvious value—when one end was depressed, the other would emit a beam of purest midnight, deep enough to cloak any visible light and submerge anyone within the area in an instant nightfall. That it only blankets the wavelengths humans associate with vision is a troubling matter for of the Ordo Xenos; it is still unknown if they were designed deliberately as a weapon against humans who may have ventured into the Expanse long ago or if this is simply the byproduct of a lessnoticeable effect. Anyone under the area effect of a Blacklight suffers -40 to all Perception based tests involving vision",
    "chars": 840,
    "categories": []
@@ -2793,9 +2855,13 @@
    "kind": "gear",
    "table_page": 141,
    "section": null,
-   "match": null,
+   "match": "linked",
    "chapter": 3,
-   "categories": []
+   "categories": [],
+   "page": 141,
+   "heading": "Teleportation Pack",
+   "text": "Rogue Traders are known for the extreme nature of their lives, from risky smuggling runs to facing down alien warfleets to closed-room deals for the fate of entire star systems, but even they would cringe from using these archeotech mechanisms. Warp Jump Packs come under a variety of names and in a multitude of shapes, but are usually worn as a backpack under heavy clothing or a cloak. No sane person would deliberately use one unless it was an emergency of the direst sort, for these packs allow the user to make short teleports (usually no more than several hundred meters) through the Warp, unprotected",
+   "chars": 608
   },
   {
    "table": 26,
@@ -2852,7 +2918,7 @@
    "match": "exact",
    "chapter": 3,
    "page": 142,
-   "heading": "INTE RNALPOWE R CELL",
+   "heading": "INTE RNALPOWER CELL",
    "text": "These implanted power cells use body heat and movement to recharge, requiring a day to gain a charge roughly equivalent to a lasgun power pack. Unlike a Potentia Coil implant, this does not generate enough power to operate complex machinery but is smaller, more easily concealed, and still useful in an emergency. Wiring leads to ports in the skin that accept most standard power conduits. The Power Cell can act as an ammo charge pack for a standard Lasgun or Hellgun and will take a full day to recharge after use.",
    "chars": 516,
    "categories": []
@@ -2867,7 +2933,7 @@
    "match": "exact",
    "chapter": 3,
    "page": 142,
-   "heading": "PAIN WA RD",
+   "heading": "PAIN WARD",
    "text": "The pain ward implant redirects incapacitating levels of pain to other regions of the brain, causing the sufferer to experience that pain as colours, hallucinations, or tastes. The implanted character can ignore Stun effects and involuntary actions or penalties resulting from the pain of critical damage, being on fire, drowning, and so on. Involuntary actions and restrictions caused by the mechanics of a particular injury still occur as normal.",
    "chars": 448,
    "categories": []
@@ -3032,7 +3098,7 @@
    "match": "exact",
    "chapter": 3,
    "page": 145,
-   "heading": "GRA BBA STIKK",
+   "heading": "GRABBA STIKK",
    "text": "Ork slavers known as Runtherdz commonly use grabba stikks. Consisting of a sturdy metal pole, a deceptively simple pulley system, and an articulated barbed claw, grabba stikks are used to capture and restrain potential slaves.",
    "chars": 226,
    "categories": []
@@ -3062,7 +3128,7 @@
    "match": "exact",
    "chapter": 3,
    "page": 145,
-   "heading": "POWE R KLAW",
+   "heading": "POWER KLAW",
    "text": "This brutal mechanical gauntlet is a favoured weapon of Ork Warbosses. Strapped to an Ork’s arm, the power klaw ends in two or more snapping blades that can cut through nearly anything. Within Ork society, a power klaw is a symbol of status as much as a weapon. Orks often amputate their own arms and graft a power klaw to the stump, taking the weapon as an augmentic implant. Power Klaws double the wearer’s Strength Bonus with that weapon, as if they had the Unnatural Strength Trait. If they do have the Unnatural Strength Trait, they add +1 to that Trait (x2 would go to x3, for example).",
    "chars": 592,
    "categories": [
@@ -3131,7 +3197,7 @@
    "match": "exact",
    "chapter": 3,
    "page": 145,
-   "heading": "KUSTO M JOB",
+   "heading": "KUSTOM JOB",
    "text": "The weapon is retooled to the user’s specifications or broken in by years of use. The weapon is granted the Customised Quality. Upgrades: Any ranged weapon.",
    "chars": 156,
    "categories": []
@@ -3221,7 +3287,7 @@
    "match": "exact",
    "chapter": 3,
    "page": 146,
-   "heading": "‘A RD HAT",
+   "heading": "‘ARD HAT",
    "text": "Made from a slab of metal beaten into a rough bowl shape and embellished with rivets, an ‘ard hat complements the protection offered by the Ork’s legendarily thick skull.",
    "chars": 170,
    "categories": []
@@ -3248,9 +3314,13 @@
    "kind": "armour",
    "table_page": 146,
    "section": "Locations",
-   "match": null,
+   "match": "linked",
    "chapter": 3,
-   "categories": []
+   "categories": [],
+   "page": 146,
+   "heading": "‘Eavy Armour",
+   "text": "Consisting of thick metal plates that have been strapped, bolted, and welded together, ‘eavy armour is a robust alternative to squighide, and the favoured armour of ‘Ard Boyz. ‘Eavy armour has a ramshackle, improvised appearance. Often assembled from scrap metal scavenged from the battlefield, ‘eavy armour offers far more protection than its humble origin would suggest.",
+   "chars": 372
   },
   {
    "table": 31,
@@ -3307,7 +3377,7 @@
    "match": "exact",
    "chapter": 3,
    "page": 147,
-   "heading": "KROOT LEAT HERS",
+   "heading": "KROOT LEATHERS",
    "text": "The Kroot hunt a bewildering variety of creatures on hundreds of worlds, and many Kindreds use as much of their slain prey as possible. The prey’s meat becomes a meal for the Kindred, whilst its bones, fangs, or claws become adornment or are crafted into charms (or, occasionally, weapons). The flesh is tanned and worked into leathers. Some creatures that possess a particularly durable hide create a crude form of armour that is nevertheless undeniably effective.",
    "chars": 465,
    "categories": []
@@ -3352,7 +3422,7 @@
    "match": "exact",
    "chapter": 3,
    "page": 147,
-   "heading": "KROOT HUNTING RI FLE",
+   "heading": "KROOT HUNTING RIFLE",
    "text": "A variant on the normal Kroot rifle, this weapon lacks the normal close combat attachments and is a single-shot breechloader. The Kroot hunting rifle uses the same charged pulse ammunition as the Kroot rifle, but it is far more accurate and performs admirably when sniping at long range.",
    "chars": 287,
    "categories": []

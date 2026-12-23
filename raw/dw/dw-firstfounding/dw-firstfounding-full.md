@@ -563,7 +563,7 @@ Action: Free Action Cost: 3 Sustained: No Effects: The Salamanders are relentles
 
 Table 1–11: Salamanders Advances
 
-Advance Cost Type Prerequi sites Lore: Common (Tech) 200 Skill – Lore: Common (Tech) +10 200 Skill Lore: Common (Tech) Lore: Common (Tech) +20 200 Skill Lore: Common (Tech) +10 Tech-Use 600 Skill – Tech-Use +10 800 Skill Tech-Use Tech-Use +20 800 Skill Tech-Use +10 Cleanse and Purify 400 Talent – Duty Unto Death 800 Talent WP 45 Good Reputation (any) 800 Talent Fel 50, Peer (same group) Hammer Blow 500 Talent – Hatred (Dark Eldar) 500 Talent – Artificer (x3) 800 Talent Trade (Armourer) +10 Peer (any) 500 Talent Fel 30 Signature Wargear 500 Talent – Talented (Intimidate) 500 Talent – Talented (Trade [Armourer]) 500 Talent –
+Advance Cost Type Prerequisites Lore: Common (Tech) 200 Skill – Lore: Common (Tech) +10 200 Skill Lore: Common (Tech) Lore: Common (Tech) +20 200 Skill Lore: Common (Tech) +10 Tech-Use 600 Skill – Tech-Use +10 800 Skill Tech-Use Tech-Use +20 800 Skill Tech-Use +10 Cleanse and Purify 400 Talent – Duty Unto Death 800 Talent WP 45 Good Reputation (any) 800 Talent Fel 50, Peer (same group) Hammer Blow 500 Talent – Hatred (Dark Eldar) 500 Talent – Artificer (x3) 800 Talent Trade (Armourer) +10 Peer (any) 500 Talent Fel 30 Signature Wargear 500 Talent – Talented (Intimidate) 500 Talent – Talented (Trade [Armourer]) 500 Talent –
 
 #### salamanders defensIve stance: unto tHe anvIl of War
 
@@ -1250,7 +1250,7 @@ A Dish Best Served Cold: Many years ago, long before you took the Apocryphon Oat
 
 3
 
-Search for the Lost: You came to the Jericho Reach on detachment from your Chapter, tasked with accompanying the Angels of Absolution, a fellow Unforgiven Chapter in its mission to the Slinnar Drift. Somewhere deep within the roiling clouds and barren worlds of that cluster is a force from the Consecrators Chapter, another Dark Angels Successor Chapter, lost to an Ork Kill Kroozer ambush but thought to remain operational. Your search has seen you face numerous barbaric greenskins in the lawless Outer Reach, and ultimately led you to Watch Station Erioch, where you have taken the Apocryphon Oath so that you may fig ht them all the better. But the search for your lost Battle -Brothers is not at an end, and you will never entirely rest until they are found.
+Search for the Lost: You came to the Jericho Reach on detachment from your Chapter, tasked with accompanying the Angels of Absolution, a fellow Unforgiven Chapter in its mission to the Slinnar Drift. Somewhere deep within the roiling clouds and barren worlds of that cluster is a force from the Consecrators Chapter, another Dark Angels Successor Chapter, lost to an Ork Kill Kroozer ambush but thought to remain operational. Your search has seen you face numerous barbaric greenskins in the lawless Outer Reach, and ultimately led you to Watch Station Erioch, where you have taken the Apocryphon Oath so that you may fight them all the better. But the search for your lost Battle -Brothers is not at an end, and you will never entirely rest until they are found.
 
 4
 

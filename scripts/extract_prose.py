@@ -45,11 +45,13 @@ DUP_TOL = 0.5          # points; ghost layers are drawn at the identical positio
 SPACE_GAP = 0.18       # fraction of font size; a gap wider than this between glyphs is a space
 TAB_GAP = 0.6          # on lines that have real space glyphs, only gaps this wide (table cells) add a space
 LIGATURES = {"ﬁ": "fi", "ﬂ": "fl", "ﬀ": "ff", "ﬃ": "ffi", "ﬄ": "ffl", "ﬅ": "st", "ﬆ": "st"}
-LIG_SPACE_RE = re.compile(r"(ﬁ|ﬂ|ﬀ|ﬃ|ﬄ|ﬅ|ﬆ) (?=[a-z])")
+LIG_SPACE_RE = re.compile(r"(?<!\bMal)(ﬁ|ﬂ|ﬀ|ﬃ|ﬄ|ﬅ|ﬆ) (?=[a-z])")
 # Fonts whose ToUnicode maps the ligature glyph to plain "fi"/"fl" still leave the phantom gap after it
 # ("fi led", "defl ects"). English words don't end in fi/fl, so join when a lowercase word follows.
 # (Deliberately not "ff": "off the", "staff of" are real.)
-LIG_PLAIN_SPACE_RE = re.compile(r"\b(\w*(?:fi|fl)) (?=[a-z])")
+LIG_PLAIN_SPACE_RE = re.compile(r"\b(?!Malfi )(\w*(?:fi|fl)) (?=[a-z])")
+# ... except the planet Malfi ("on Malfi with"); "Malfi an" is still "Malfian"
+MALFI_RE = re.compile(r"\b(Mal(?:fi|ﬁ)) (?=ans?\b)")
 # Same phantom gap where the font split the ligature itself: "f leet", "eff icient", "Battlef leet".
 # Can't be fixed by rule ("Wolf lord" is real), so fix_split_ligatures() joins a pair only when the joined
 # word occurs as a whole word elsewhere in the same book.
@@ -83,6 +85,35 @@ class GlyphDeduper:
         return False
 
 
+TIGHT = "\u200b"    # stands for a space glyph that has no width on the page
+
+
+def resolve_tight_spaces(blocks: list[dict], vocab: dict[str, int]) -> None:
+    """Drop a TIGHT mark when the joined word is one the book uses ("horrifi|c") or a piece is a lone letter ("f|idgets");
+    otherwise it was a real space ("Lament|will", "void|ships")."""
+    def fix(m):
+        parts = m[0].split(TIGHT)
+        out = parts[0]
+        i = 1
+        while i < len(parts):
+            # longest join first: "Ta|le|nt" is one word although "Ta|le" isn't
+            for j in range(len(parts), i, -1):
+                ws = [re.search(r"[A-Za-z]+$", out)[0]] + parts[i:j]
+                n = vocab.get("".join(ws).lower(), 0)
+                lone = any(len(w) == 1 and w not in "aAIO" for w in ws)
+                if n and (lone or n >= min(vocab.get(w.lower(), 0) for w in ws)) or lone and j == i + 1:
+                    out += "".join(parts[i:j])
+                    i = j
+                    break
+            else:
+                out += " " + parts[i]
+                i += 1
+        return out
+    for b in blocks:
+        if "lines" in b:
+            b["lines"] = [re.sub(rf"[A-Za-z]+(?:{TIGHT}[A-Za-z]+)+", fix, ln).replace(TIGHT, " ") for ln in b["lines"]]
+
+
 def line_text(chars: list[dict]) -> str:
     """Rebuild a line's text from glyphs.
 
@@ -92,9 +123,15 @@ def line_text(chars: list[dict]) -> str:
     """
     has_spaces = any(ch["c"] == " " for ch in chars)
     out, last = [], None
-    for ch in chars:
+    for i, ch in enumerate(chars):
         c = ch["c"]
         x0, x1 = ch["bbox"][0], ch["bbox"][2]
+        # a space glyph with no room for it ("horrifi c", "f inely"): the next letter touches the previous one. Tightly
+        # set text has real spaces like that too, so it is only marked here; resolve_tight_spaces() decides.
+        if c == " " and last is not None and i + 1 < len(chars) and chars[i + 1]["c"].isalpha() and out[-1].isalpha() \
+                and -1.0 < chars[i + 1]["bbox"][0] - last < 0.06 * ch["size"]:
+            out.append(TIGHT)
+            continue
         if last is not None and c != " " and out and out[-1] != " ":
             gap = x0 - last
             if gap > (TAB_GAP if has_spaces else SPACE_GAP) * ch["size"]:
@@ -348,6 +385,7 @@ def clean(text: str) -> str:
     # NUL/control chars: DH1 core draws a soft hyphen as \x00 ("oppres\x00 sors"); treat as a hyphen break
     text = re.sub(r"([a-z])\x00 ?([a-z])", r"\1\2", text)
     text = re.sub(r"[\x00-\x08\x0b-\x1f]", "", text)
+    text = MALFI_RE.sub(r"\1", text)
     text = LIG_SPACE_RE.sub(lambda m: m.group(1), text)
     for k, v in LIGATURES.items():
         text = text.replace(k, v)
@@ -645,6 +683,13 @@ def extract_book(job: dict) -> dict:
             for k in totals:
                 totals[k] += st[k]
             all_blocks.append((p, blocks, page_tables))
+        clean_words: dict[str, int] = {}
+        for _, blocks, _ in all_blocks:
+            for b in blocks:
+                for w in re.findall(rf"(?<![A-Za-z{TIGHT}])[A-Za-z]+(?![A-Za-z{TIGHT}])", " ".join(b.get("lines", []))):
+                    clean_words[w.lower()] = clean_words.get(w.lower(), 0) + 1
+        for _, blocks, _ in all_blocks:
+            resolve_tight_spaces(blocks, clean_words)
         seen: dict[str, int] = {}
         for _, blocks, _ in all_blocks:
             for b in blocks:
@@ -655,6 +700,7 @@ def extract_book(job: dict) -> dict:
             best = broken_text(blocks, known)
             for join in ("abut", "overlap"):
                 alt, st = extract_page(p, [t["zone"] for t in page_tables], join)
+                resolve_tight_spaces(alt, clean_words)
                 if st["joined"] and (score := broken_text(alt, known)) < best:
                     best = score
                     all_blocks[i] = (p, alt, page_tables)

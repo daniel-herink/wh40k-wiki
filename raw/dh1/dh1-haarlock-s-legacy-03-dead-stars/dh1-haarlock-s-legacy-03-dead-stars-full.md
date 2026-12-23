@@ -903,23 +903,23 @@ The Acolytes begin to hear the sound of weeping echo down passages, and no matte
 
 Table 2– 1: The Clockwork Auger
 
-De gr ee of Succ es s Re sult
+Degree of Success Result
 
-The ma chiner y seems to register wa rp activity in the area, and sho ws a steadil y increasi ng ser ies of ‘spikes’ over the last few hours, with seve ral pushing the li mits of it s scale. The dev ice’s abil ity and so phisti cation app ears far in advance of Imperia l technology.
+The machinery seems to register warp activity in the area, and shows a steadily increasing series of ‘spikes’ over the last few hours, with several pushing the limits of its scale. The device’s ability and so phisti cation appears far in advance of Imperial technology.
 
 One
 
-Dire ctional controls, in what appear to be four dimensions , show ind ividual he av y ar eas of war p acti vi ty all around, as well as se ve ral ar eas of cal m, and one spira llin g ‘void’ with no activ ity at all. These areas are not far off in spat ia l terms, but seem very har d to define exactly where they are. (GM: Note this is the shadow of the Door to Darkness, the entrance of the Blind Tes seract. If the character s are fo llowing the pattern themselves, they are struck with a sud de n in sight of its location and how to get there, and if mentioned to Nostromo, he can do the same)
+Dire ctional controls, in what appear to be four dimensions , show individual heavy areas of warp activity all around, as well as several areas of calm, and one spiralling ‘void’ with no activity at all. These areas are not far off in spat ial terms, but seem very hard to define exactly where they are. (GM: Note this is the shadow of the Door to Darkness, the entrance of the Blind Tesseract. If the characters are following the pattern themselves, they are struck with a sudden in sight of its location and how to get there, and if mentioned to Nostromo, he can do the same)
 
-Two- Th ree
+Two- Three
 
 Four
 
-Some of the data flows and scanning parameters have been set up in regards to very long range co-ordinates in other star systems far beyond Mara. More detail can be revealed with an an Or di nary (+10) Navigation (Stellar) Test or a Hard (–20) Intelligence Test , wh ich te nt atively identifies these locations as including Solomon, Dusk, Quaddis and other s, som e appearin g to be in the Halo Stars beyond the Calixis Sector (the Koron us Expanse).
+Some of the data flows and scanning parameters have been set up in regards to very long range co-ordinates in other star systems far beyond Mara. More detail can be revealed with an an Ordinary (+10) Navigation (Stellar) Test or a Hard (–20) Intelligence Test , which tentatively identifies these locations as including Solomon, Dusk, Quaddis and others, some appearing to be in the Halo Stars beyond the Calixis Sector (the Koron us Expanse).
 
-Sudden insig ht into the machine reveals that it has no discernible means of obtaining the information it conveys, nor any power source, and is in fact a jumble of connected parts that ha s no logica l right to function or exist. A sudden vision enters the Acolyte’s mind of a dark lean figure of terri fying presence forging cogs and gears, quenching them in the blood of still living xenos crea tures, and fitting them together in intricate and insane patterns whilst caged daemo ns screa m in outrage. The character must take a Fear (2) Warp Shock Test. Should he remain lucid, the Acol yte gains all the previous information listed on this table and the certain conviction tha t this device was built and modified by Erasmus Haarlock to chart his course through this place.
+Sudden insight into the machine reveals that it has no discernible means of obtaining the information it conveys, nor any power source, and is in fact a jumble of connected parts that has no logical right to function or exist. A sudden vision enters the Acolyte’s mind of a dark lean figure of terrifying presence forging cogs and gears, quenching them in the blood of still living xenos creatures, and fitting them together in intricate and insane patterns whilst caged daemons scream in outrage. The character must take a Fear (2) Warp Shock Test. Should he remain lucid, the Acolyte gains all the previous information listed on this table and the certain conviction that this device was built and modified by Erasmus Haarlock to chart his course through this place.
 
-Fi ve or mo re
+Fi ve or more
 
 round and round…the messengers of the Traveller approach,” can be discerned. As the Acolytes approach the figure suddenly turns around and reveals that it has no face, only a deep red and wet void in the hollow skull of its head. An unnatural scream fills the room, and from the thing’s yawning maw, it vomits a mass of thick black vapour that separates and curdles into dark figures that resemble distorted shadows of congealed blood and darkness. The figure in rags is a Dispayre (see page 352 of the DARK HERESY Rulebook) and the shadow-like figures are a trio of Splinter Shades (see page 66) and an Astral Spectre (see page 350 of the DARK HERESY Rulebook). The Splinter Shades attack bodily while the Dispayre and Astral Spectre unleash psychic powers against the Acolytes and scream in guttural voices, “He shall not return!” After a round of combat, the Astral Spectre attempts to possess a member of the Acolytes’ party (see the Possession rules on page 331 of the DARK HERESY Rulebook, not forgetting that the –10 to Willpower tests caused by the entity’s Daemonic Presence apply to the attempt to resist possession).
 
@@ -1129,23 +1129,23 @@ At this point, Constantine’s jaw opens impossibly wide and he lets out an inhu
 
 Table 3– 1 Stiles’ Tale
 
-Degree of Su ccess Result
+Degree of Success Result
 
-“Cam e in on a refu gee sh ip from Baras pine. Fallen int o heresy, damn ed all of them, damn ed apo st ates , turned their backs on the God Emperor and whis peri ng to shadows, whole world gone over now . Star ted slow, war, rumour of wars , stars dying, lights goi ng out.”
+“Came in on a refu gee ship from Baraspine. Fallen into heresy, damned all of them, damned apo states , turned their backs on the God Emperor and whis peri ng to shadows, whole world gone over now . Started slow, war, rumour of wars , stars dying, lights going out.”
 
 One
 
-“The fools have struck a ba rgain with the servants of the dark , sold their sou ls for empty lies, the Quorum was first and the rest followed, an d no w we die every night , slow, crawling death, no more tha n we all deserve!”
+“The fools have struck a bargain with the servants of the dark , sold their souls for empty lies, the Quorum was first and the rest followed, and now we die every night , slow, crawling death, no more than we all deserve!”
 
 Two
 
-“They beat me, tortured me and showed me their true faces, but I would n’t fo rsake my faith; they couldn’ t make me a traito r. Branded me wit h their mark but I burned it away. I shall not die ap osta te! The Em peror pr otects !”
+“They beat me, tortured me and showed me their true faces, but I wouldn’t fo rsake my faith; they couldn’ t make me a traitor. Branded me with their mark but I burned it away. I shall not die ap osta te! The Emperor protects !”
 
 Three
 
-“Afraid, all afraid, thr one agents fough t them off on Malfithey say but went no fu rthe r. Eve n thrice -cur sed Haarlock won’t save us , no t li ke he st oppe d th em on Solomon. Yea rs ago they to re down his tow er you see , and now he won ’t help us, no ne of the m will, pu ni sh me nt for ou r pr id e an d ou r sins.”
+“Afraid, all afraid, throne agents fought them off on Malfi they say but went no further. Even thrice -cursed Haarlock won’t save us , not like he stopped them on Solomon. Years ago they to re down his tower you see , and now he won ’t help us, none of them will, punish me nt for our pride and our sins.”
 
-Fo ur or More
+Four or More
 
 <!-- page 54 -->
 

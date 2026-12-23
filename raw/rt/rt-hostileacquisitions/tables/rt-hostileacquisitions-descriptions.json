@@ -384,9 +384,13 @@
    "kind": "weapon-ranged",
    "table_page": 53,
    "section": null,
-   "match": null,
+   "match": "manual",
    "chapter": 2,
-   "categories": []
+   "categories": [],
+   "page": 52,
+   "heading": null,
+   "text": "A wonder of ages past, and still produced in tiny quantities in certain remote corners of the Calixis Sector, microgrenades are tiny, marble-like devices that detonate almost as fiercely as full-size grenades. They are normally stored in a tube-like container that dispenses and primes a handful of grenades simultaneously, allowing them to be thrown immediately. A number of microgrenades may be thrown at once, in a manner similar to firing a gun on semi-auto mode. When rolling to hit—with the normal bonus for firing on semi-automatic— the number of successful hits caused by the weapon (determined by your degrees of success as normal) is the number of grenades that successfully hit their target. Any grenades thrown that do not hit in this manner scatter as normal, but all the grenades detonate whether they hit or not. Each dispenser contains 12 microgrenades, and the listed weight is for a single dispenser.",
+   "chars": 918
   },
   {
    "table": 5,
@@ -395,9 +399,13 @@
    "kind": "weapon-ranged",
    "table_page": 53,
    "section": null,
-   "match": null,
+   "match": "manual",
    "chapter": 2,
-   "categories": []
+   "categories": [],
+   "page": 52,
+   "heading": null,
+   "text": "A wonder of ages past, and still produced in tiny quantities in certain remote corners of the Calixis Sector, microgrenades are tiny, marble-like devices that detonate almost as fiercely as full-size grenades. They are normally stored in a tube-like container that dispenses and primes a handful of grenades simultaneously, allowing them to be thrown immediately. A number of microgrenades may be thrown at once, in a manner similar to firing a gun on semi-auto mode. When rolling to hit—with the normal bonus for firing on semi-automatic— the number of successful hits caused by the weapon (determined by your degrees of success as normal) is the number of grenades that successfully hit their target. Any grenades thrown that do not hit in this manner scatter as normal, but all the grenades detonate whether they hit or not. Each dispenser contains 12 microgrenades, and the listed weight is for a single dispenser.",
+   "chars": 918
   },
   {
    "table": 5,

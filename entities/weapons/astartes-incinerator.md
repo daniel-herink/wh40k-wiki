@@ -21,7 +21,7 @@ class: ["Basic"]
 
 ## Description
 
-Incinerators are Heavy Flamers that use a psychically impregnated promethium so that they might burn with hotter and more f ierce flames. An Incinerator ignores any protective benefits granted by Psychic Abilities or Sorcery. Its damage counts as Sanctified and targets in the its area of affect suffer a –5 penalty to the Agility Test to avoid the blast for every point of the wielder’s Psy Rating
+Incinerators are Heavy Flamers that use a psychically impregnated promethium so that they might burn with hotter and more fierce flames. An Incinerator ignores any protective benefits granted by Psychic Abilities or Sorcery. Its damage counts as Sanctified and targets in the its area of affect suffer a –5 penalty to the Agility Test to avoid the blast for every point of the wielder’s Psy Rating
 
 _Source: DH1 Daemon Hunter, p. 133_
 

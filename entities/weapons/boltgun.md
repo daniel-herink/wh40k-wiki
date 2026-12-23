@@ -106,7 +106,7 @@ _Source: RT Core Rulebook, p. 123_
 
 ### Description
 
-Designed specif ically for the Adepta Sororitas, and blessed by the Canonesses of the Orders, these venerated weapons are presented to an Adepta Sororitas upon becoming a Battle Sister. The Sisterhood considers the venerated Godwyn-De’az bolt weapons heirlooms; each one carefully maintained by highly specialized servitors and trusted servants. This pattern bolter has great signif icance to the Adepta Sororitas, not only as a powerful weapon against the enemies of mankind, but also as a symbol of the Emperor’s judgement and of the sisters personal connection to her faith.
+Designed specifically for the Adepta Sororitas, and blessed by the Canonesses of the Orders, these venerated weapons are presented to an Adepta Sororitas upon becoming a Battle Sister. The Sisterhood considers the venerated Godwyn-De’az bolt weapons heirlooms; each one carefully maintained by highly specialized servitors and trusted servants. This pattern bolter has great signif icance to the Adepta Sororitas, not only as a powerful weapon against the enemies of mankind, but also as a symbol of the Emperor’s judgement and of the sisters personal connection to her faith.
 
 _Source: DH1 Blood of Martyrs, p. 115_
 

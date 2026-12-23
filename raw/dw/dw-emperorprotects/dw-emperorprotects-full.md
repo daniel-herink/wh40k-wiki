@@ -1335,7 +1335,7 @@ Adrielle,
 
 #### nihl zee
 
-The Vindicare Temple is a sanctioned sect of the Officio Assassinorum. Their agents specialise in stealth and sniping. Nihl left Hive Malfifor the training temples on Terra at so young an age that he remembers nothing else. He is a lithe, quiet man who speaks to everyone—serf, Space Marine, and Inquisitor—with eloquent but brief honesty. He does not seem particularly pleased to have been tithed to the Ordo Xenos, but speaks no ill of the Inquisitor or her cadre.
+The Vindicare Temple is a sanctioned sect of the Officio Assassinorum. Their agents specialise in stealth and sniping. Nihl left Hive Malfi for the training temples on Terra at so young an age that he remembers nothing else. He is a lithe, quiet man who speaks to everyone—serf, Space Marine, and Inquisitor—with eloquent but brief honesty. He does not seem particularly pleased to have been tithed to the Ordo Xenos, but speaks no ill of the Inquisitor or her cadre.
 
 #### the aBSent pilot
 
@@ -2547,7 +2547,7 @@ Forge Master Greyweaver recommends protecting the Kill-team’s gear in a simila
 
 The Battle-Brothers’ equipment is safe from the rust decapods’ Highly Acidic Trait.
 
-Dahzak is completely unaware that the Deathwatch is coming to Samech. This affects certain events inside the Irradial Fo rge.
+Dahzak is completely unaware that the Deathwatch is coming to Samech. This affects certain events inside the Irradial Forge.
 
 The Emperor’s blessing masks the Battle-Brothers from
 
@@ -2617,7 +2617,7 @@ A Battle-Brother spends time between
 
 Missions deciphering the schematic found on Aurum
 
-At least one forge on Samech is purchasing large N/A or an original mission quantities of antisonate pla ting.
+At least one forge on Samech is purchasing large N/A or an original mission quantities of antisonate plating.
 
 Known by Forge Master Greyweaver
 

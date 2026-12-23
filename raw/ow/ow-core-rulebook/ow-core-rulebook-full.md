@@ -3253,7 +3253,7 @@ Talents represent a myriad of special abilities for characters, reflecting their
 
 Table 5–1: Tier 1 Talents
 
-Talent Prerequisites Aptitude 1 Aptitude 2 Benefit Air of A uthority F el 30 F ellowship Leadership Affect more targets wi th Command.
+Talent Prerequisites Aptitude 1 Aptitude 2 Benefit Air of Authority Fel 30 Fellowship Leadership Affect more targets with Command.
 
 Use either hand equally well—reduce penalties for using Ambidextrous Ag 30 Weapon Skill Ballistic Skill
 
@@ -7188,7 +7188,7 @@ Type: Half or Full Action Subtype: Attack, Melee This Action is only used when a
 
 Table 8-2: Multiple Hits
 
-First Hit Second Hit Third Hit Fourth Hit Fifth Hit Each Additional Hit Head Head Arm B ody Arm B ody Arm Arm Body Head Body Arm Body Body Arm Head Arm Body Leg Leg Body Arm Head Body
+First Hit Second Hit Third Hit Fourth Hit Fifth Hit Each Additional Hit Head Head Arm Body Arm Body Arm Arm Body Head Body Arm Body Body Arm Head Arm Body Leg Leg Body Arm Head Body
 
 until the Prone opponent manages to stand (assuming they are able to). This bonus is in addition to the standard +10 gained when attacking Prone opponents. • Push Opponent: The controller of the Grapple can attempt to force his Grappled opponent to move. This is resolved with an Opposed Strength Test, which can benefit from Assistance. If the active character succeeds, he pushes his opponent one metre in a direction of his choice, plus one additional metre for each Degree of Success. This pushed distance cannot exceed the active character’s Half Move distance. The active character must move with his Grappled opponent in order to maintain the Grapple, or he can choose to let go of his opponent as a Free Action, which ends the Grapple, but allows the active character to keep his ground. • Ready: The controller of the Grapple can ready one of his own items. Or if the GM allows, he can use the Ready Action to grab an item belonging to his Grappled opponent. • Stand: If both Grappling participants are on the ground, the controller of the Grapple can regain his feet with this Action. He can also attempt to drag his Grappled opponent up with him by making an Opposed Strength Test. This Test can benefit from Assistance. If the controller of the Grapple wins, both participants stand. • Use Item: The controller of the Grapple can use a readied item.
 
@@ -7958,7 +7958,7 @@ As above, but such is the agony of the target’s death that his piteous screams
 
 Table 8-19: Rending Critical Effects – Arm
 
-Critical Damage Critical Effect 1 The slashing attack tears free anything that was held in this arm. 2 Deep cuts cause the target to drop whatever was h eld and i nflicts 1 level of F atigue.
+Critical Damage Critical Effect 1 The slashing attack tears free anything that was held in this arm. 2 Deep cuts cause the target to drop whatever was held and inflicts 1 level of Fatigue.
 
 The attack shreds the target’s arm into ribbons, causing the target to scream in pain. The target drops whatever 3 was held in that hand and must make a successful Challenging (+0) Toughness Test or suffer Blood Loss.
 

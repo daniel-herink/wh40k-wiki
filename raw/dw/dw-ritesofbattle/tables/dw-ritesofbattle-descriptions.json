@@ -54,9 +54,13 @@
    "kind": "gear",
    "table_page": 141,
    "section": null,
-   "match": null,
+   "match": "linked",
    "chapter": 3,
-   "categories": []
+   "categories": [],
+   "page": 141,
+   "heading": "Razor-web",
+   "text": "Razor webs originated in the Calixis Sector, and have made their way into Jericho Reach arsenals during the Crusade. Rather than using the typical sticky bonding agents that form normal webber ammunition, a razor-web is composed of the rare alloys produced in the unique astronomical and gravitic alignment of the Lathe forge worlds. This metal can be used to create super-thin threads that are adamantine-strong and singularly sharp. This deadly mesh is so fine that it is difficult to even see, but the victim’s slightest movements risk shredding him to ribbons. Effects: A webber loaded with razor-webs inflicts an additional –20 penalty on all attempts to escape it. Furthermore, each escape attempt, whether successful or not, deals 2d10 rending damage with a Penetration of 8. Used With: Webbers",
+   "chars": 801
   },
   {
    "table": 0,
@@ -335,9 +339,13 @@
    "kind": "weapon-ranged",
    "table_page": 142,
    "section": "Launchers",
-   "match": null,
+   "match": "linked",
    "chapter": 3,
-   "categories": []
+   "categories": [],
+   "page": 138,
+   "heading": "“Armourbane” Missile Launcher",
+   "text": "The armourbane missile launcher (unique to the Jericho Reach Deathwatch) is a squat, wide-barrelled launcher half as tall as a Space Marine. That’s where the similarities end however, for whereas the anti-aircraft missile launcher is built to take down airborne targets, the armourbane specialises in dealing with heavily-armoured ground units. This launcher is typically loaded with hunter-killer krak missiles, and is fitted with an array of augurs and special cogitators to guide its missiles smoothly to their targets. Armourbane launchers give a Killteam extra protection against armoured vehicles and large xenos beasts over and above that of a standard Soundstrike missile launcher. The special augur array mounted to the armourbane combines the benefits of a preysense sight and a red-dot laser sight. These powerful augurs, along with the special ground following cogitators, grants a +20 bonus to Ballistic Skill Tests when attacking ground-based targets. The armourbane launcher can be used against flying enemies in an emergency, but isn’t well suited for it and loses the +20 bonus to Ballistic Skill Tests when doing so.",
+   "chars": 1134
   },
   {
    "table": 1,
@@ -947,9 +955,13 @@
    "kind": "weapon-ranged",
    "table_page": 148,
    "section": "Table 3–5: Mines, Grenades, and Missiles",
-   "match": null,
+   "match": "linked",
    "chapter": 3,
-   "categories": []
+   "categories": [],
+   "page": 137,
+   "heading": "Leaper Mine",
+   "text": "Leaper mines are a vicious anti-personnel mine unique to the Jericho Reach Deathwatch typically deployed against hordes of massed enemies like Orks and Tyranids. Appearing as little more than a discarded heavy bolter shell, when their proximity sensors detect bio-signs within 5 metres these mines leap up rougly two metres and spray an area ten metres across with vicious clouds of shrapnel. A handful of well placed leaper mines can eradicate large groups of enemies before they can even react. Leaper mines have no timer, instead they are triggered by close proximity to a living being.",
+   "chars": 589
   },
   {
    "table": 4,

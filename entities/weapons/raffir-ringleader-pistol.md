@@ -3,7 +3,7 @@ title: "Raffir Ringleader Pistol"
 slug: raffir-ringleader-pistol
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-22
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -21,6 +21,6 @@ class: ["Pistol"]
 
 ## Description
 
-Gifted to the Arbites as part of the planetary tithe by the Raffir clan manufactory smithmasters of Hive Subrique, these beautiful weapons are produced under licence using ancient Adeptus Mechanicus archprints. The pistols produced are huge, intimidating shock-and-terror weapons, designed for the execution of high profile targets at the height of anti- Imperial riots. These weapons are issued to senior Arbites officers, not so much for their accuracy or utility in a f ire fight, but for the damage they inf lict on both the person of rabble rousers and on the morale of their followers.
+Gifted to the Arbites as part of the planetary tithe by the Raffir clan manufactory smithmasters of Hive Subrique, these beautiful weapons are produced under licence using ancient Adeptus Mechanicus archprints. The pistols produced are huge, intimidating shock-and-terror weapons, designed for the execution of high profile targets at the height of anti- Imperial riots. These weapons are issued to senior Arbites officers, not so much for their accuracy or utility in a fire fight, but for the damage they inf lict on both the person of rabble rousers and on the morale of their followers.
 
 _Source: DH1 Book of Judgement, p. 64_

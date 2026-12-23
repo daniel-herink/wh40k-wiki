@@ -1,7 +1,7 @@
 {
  "slug": "dw-emperorprotects",
  "pages": 145,
- "chars": 635586,
+ "chars": 635585,
  "avg_chars": 4383,
  "empty_pages": [
   32,
@@ -17,6 +17,6 @@
  "tables_rendered": 3,
  "lig_joins": 0,
  "dup_ratio": 0.002,
- "seconds": 21.8,
+ "seconds": 27.0,
  "error": null
 }

@@ -21,6 +21,6 @@ class: ["Heavy"]
 
 ## Description
 
-This primitive rocket ires a thin-shelled warhead, and is named for the Rogue Trader who scoffed at its outlandish appearance. The direct damage is minimal, but as Drake discovered, the payload breaks into viciously lethal splinters that are horrific to remove. This rocket is a single use item and cannot be reloaded.
+This primitive rocket fires a thin-shelled warhead, and is named for the Rogue Trader who scoffed at its outlandish appearance. The direct damage is minimal, but as Drake discovered, the payload breaks into viciously lethal splinters that are horrific to remove. This rocket is a single use item and cannot be reloaded.
 
 _Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 43 (described under ““Drake’s Claw” Launcher”)_

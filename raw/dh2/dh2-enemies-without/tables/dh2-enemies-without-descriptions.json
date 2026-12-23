@@ -144,9 +144,13 @@
    "kind": "weapon-ranged",
    "table_page": 46,
    "section": null,
-   "match": null,
+   "match": "linked",
    "chapter": 2,
-   "categories": []
+   "categories": [],
+   "page": 45,
+   "heading": "Integration Cannon (Theta-Pattern)",
+   "text": "Another of Core Theta’s eccentric designs, the cannon uses the principals of graviton weaponry, but with a wildly different effect. It projects a pulsing orb of gravitic energy that shatters on contact. A second later, the rapid mass increase draws anything nearby towards the centre, crushing it in a gruesome manner. After being fired, the cannon creates a gravitic anomaly within the area of its Blast quality that persists for 1d5 rounds. Whenever a character begins his turn in this area, he must make a Hard (–20) Dodge (Strength) test. If he fails, he is Immobilized until the end of his turn and suffers a single automatic hit to a randomly determined location for 4d10+4 Impact damage with penetration 8.",
+   "chars": 713
   },
   {
    "table": 0,

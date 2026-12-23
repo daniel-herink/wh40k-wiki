@@ -3,7 +3,7 @@ title: "Electropick"
 slug: electropick
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-22
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -21,6 +21,6 @@ class: ["Melee"]
 
 ## Description
 
-Criminals who routinely encounter heavily armoured Arbitrators or enforcers often seek ways to penetrate their defences. These efforts range from the pathetic to the surprisingly lethal. A f ine example of the latter comes from the 812.M41 Ghul Mine uprising on Sepheris Secundus, when mutant gangs successfully isolated and hacked to death a small Arbites patrol using tools equipped with heavily modified disruptor f ields from mining rigs. Few samples of these weapons now exist, as the Arbites infamously purged the rebellious Ghul Mine with nerve gas, but the examples that did survive now command a f ine price on the Calixian black market.
+Criminals who routinely encounter heavily armoured Arbitrators or enforcers often seek ways to penetrate their defences. These efforts range from the pathetic to the surprisingly lethal. A fine example of the latter comes from the 812.M41 Ghul Mine uprising on Sepheris Secundus, when mutant gangs successfully isolated and hacked to death a small Arbites patrol using tools equipped with heavily modified disruptor fields from mining rigs. Few samples of these weapons now exist, as the Arbites infamously purged the rebellious Ghul Mine with nerve gas, but the examples that did survive now command a fine price on the Calixian black market.
 
 _Source: DH1 Book of Judgement, p. 63_

@@ -97,6 +97,18 @@
             "heading": "Praetorian Battle-Servitor"
           }
         }
+      ],
+      "Per Machine (+1)": [
+        {
+          "name": "Cyber-Creature Upgrade (Machine +1)",
+          "printed": "Per Machine (+1)"
+        }
+      ],
+      "Fearless": [
+        {
+          "name": "Cyber-Creature Upgrade (Fearless)",
+          "printed": "Fearless"
+        }
       ]
     },
     "155": {
@@ -153,6 +165,102 @@
             "Wt": "4kg case",
             "Availability": "Very Rare"
           }
+        }
+      ]
+    },
+    "149": {
+      "Emplaced 4,000+ 100kg+ Personal": [
+        {
+          "name": "Cogitator (Emplaced)",
+          "cells": {
+            "Cost": "4,000+",
+            "Wt": "100kg+",
+            "Availability": "Average"
+          },
+          "printed": "Emplaced",
+          "desc": {
+            "page": 147,
+            "heading": "Emplaced"
+          }
+        },
+        {
+          "name": "Cogitator (Personal)",
+          "cells": {
+            "Cost": "750",
+            "Wt": "1.5kg",
+            "Availability": "Average"
+          },
+          "printed": "Personal",
+          "desc": {
+            "page": 147,
+            "heading": "Personal"
+          }
+        }
+      ],
+      "Opus Machina": [
+        {
+          "name": "Opus Machina",
+          "cells": {
+            "Cost": "1,500",
+            "Wt": "0.5kg",
+            "Availability": "Tech-Priest Only"
+          }
+        }
+      ],
+      "Greater": [
+        {
+          "name": "Opus Machina (Greater)",
+          "printed": "Greater",
+          "cells": {
+            "Cost": "12,000",
+            "Wt": "0.5kg",
+            "Availability": "Tech-Priest Only"
+          },
+          "desc": {
+            "page": 149,
+            "heading": "Greater Icon of Passage"
+          }
+        }
+      ],
+      "Tempest Bolt Shells": [
+        {
+          "name": "Tempest Bolt Shells",
+          "cells": {
+            "Cost": "250ea",
+            "Wt": "—",
+            "Availability": "Very Rare"
+          }
+        }
+      ]
+    },
+    "180": {
+      "Hellgun Capacitor 50/full clip": [
+        {
+          "name": "Hellgun Capacitor",
+          "printed": "Hellgun Capacitor",
+          "cells": {
+            "Cost": "50/full clip",
+            "Wt": "—",
+            "Availability": "Rare"
+          }
+        }
+      ],
+      "Targeter": [
+        {
+          "name": "Targeter",
+          "cells": {
+            "Cost": "2,250",
+            "Wt": "+1.5kg",
+            "Availability": "Rare"
+          }
+        }
+      ]
+    },
+    "166": {
+      "with Impellor": [
+        {
+          "name": "Selenite Void Suit (with Impellor)",
+          "printed": "with Impellor"
         }
       ]
     }
@@ -278,6 +386,94 @@
         {
           "name": "Sonic Shrieker",
           "category": "armour-upgrades"
+        }
+      ]
+    }
+  },
+  "rt-intothestorm": {
+    "141": {
+      "Holo-Suit Stryxian Compact": [
+        {
+          "name": "Holo-Suit",
+          "cells": {
+            "Wt": "2 kg",
+            "Availability": "Extremely Rare"
+          },
+          "printed": "Holo-Suit",
+          "desc": {
+            "page": 141,
+            "heading": "HOLO-SUIT"
+          }
+        },
+        {
+          "name": "Stryxian Compact",
+          "cells": {
+            "Wt": "—",
+            "Availability": "Extremely Rare"
+          },
+          "printed": "Stryxian Compact",
+          "desc": {
+            "page": 141,
+            "heading": "STRYXIAN COMPACT"
+          }
+        }
+      ]
+    },
+    "139": {
+      "Nephitic Acid Perimeter System": [
+        {
+          "name": "Nephitic Acid",
+          "cells": {
+            "Wt": "—",
+            "Availability": "Very Rare"
+          },
+          "printed": "Nephitic Acid",
+          "desc": {
+            "page": 138,
+            "heading": "NEPHITIC ACID"
+          }
+        },
+        {
+          "name": "Perimeter System",
+          "cells": {
+            "Wt": "175 kg per pylon",
+            "Availability": "Very Rare"
+          },
+          "printed": "Perimeter System",
+          "desc": {
+            "page": 138,
+            "heading": "PERIMETER DEFENCE SYSTEM"
+          }
+        }
+      ]
+    }
+  },
+  "dh1-blood-of-martyrs": {
+    "125": {
+      "Calligraphus Servitor Ministorum Choir Drone 1,000": [
+        {
+          "name": "Calligraphus Servitor",
+          "cells": {
+            "Cost": "2,500",
+            "Availability": "Rare"
+          },
+          "printed": "Calligraphus Servitor",
+          "desc": {
+            "page": 124,
+            "heading": "cAllIGrAPhuS SerVItor"
+          }
+        },
+        {
+          "name": "Ministorum Choir Drone",
+          "cells": {
+            "Cost": "1,000",
+            "Availability": "Rare"
+          },
+          "printed": "Ministorum Choir Drone",
+          "desc": {
+            "page": 124,
+            "heading": "mInIStorum choIr drone"
+          }
         }
       ]
     }

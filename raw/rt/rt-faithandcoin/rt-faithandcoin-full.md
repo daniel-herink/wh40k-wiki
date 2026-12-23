@@ -2523,7 +2523,7 @@ The deck gives way with disastrous effect, pitching the character into a large, 
 
 7
 
-With a sudden tremor, the entire st ret ch of d eck gives way. Th e i niti al Explorer plummet s in, as does any other within 5 metres who fails a Hard (–20) Agility Test. These characters falls 2d10 metres into the space below, the nature of which the GM can choose or randomly determine by rolling on Table 4–10: New Location (see page 135).
+With a sudden tremor, the entire st ret ch of deck gives way. The initial Explorer plummets in, as does any other within 5 metres who fails a Hard (–20) Agility Test. These characters falls 2d10 metres into the space below, the nature of which the GM can choose or randomly determine by rolling on Table 4–10: New Location (see page 135).
 
 8–10
 

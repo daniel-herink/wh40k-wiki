@@ -9,9 +9,13 @@
    "kind": "gear",
    "table_page": 59,
    "section": ">VTYR_ZTf^\u0011 ERS]V\u0011# '+ HVRa`_\u0011FaXcRUVd",
-   "match": null,
+   "match": "linked",
    "chapter": 2,
-   "categories": []
+   "categories": [],
+   "page": 59,
+   "heading": "Integrated Weapons",
+   "text": "Part weapon system and part bionic, the integrated weapons of the Crimson Guard give them a clear advantage over most conventional forces. Each one is linked directly to a Potentia Coil, giving them a near-endless amount of energy to draw from, and allowing these ancient weapons to deliver punishing volleys of fire without pause. Thanks to this type of weapon, the Crimson Guard rarely have to worry about logistical trains or the vagaries of ammunition quality, but as a downside, the weapons are virtually useless when separated from a constant power supply. This means that there is little chance of fallen Venatorius’ weapon being taken and turned against the servants of the Machine God. To use Integrated Weapons the character must have Exotic Weapon Training (Integrated Ranged Weapon) and/or Exotic Weapon Training (Integrated Melee Weapon).",
+   "chars": 851
   },
   {
    "table": 1,
@@ -122,9 +126,13 @@
    "kind": "weapon-ranged",
    "table_page": 61,
    "section": "ERS]V\u0011# (+\u0011:_eVXcReVU\u0011CR_XVU HVRa`_d",
-   "match": null,
+   "match": "linked",
    "chapter": 2,
-   "categories": []
+   "categories": [],
+   "page": 61,
+   "heading": "Catalytic Mass Driver Weapons",
+   "text": "Despite a strange and unexplained aversion to melta-weaponry, the Crimson Guard are not bereft of armour-cracking firepower. Catalytic Mass Drivers are one of the strongest weapons in service to the Venatorii, and one of the few known integrated ballistic weapons. The gun uses energy from the Potentia Coil to propel tiny shards of metal at alarmingly high velocities, enough to rip through most known types of personal armour. The basic Catalytic Mass Driver is also one of the few integrated weapons that is known to run out of ammunition, yet the projectiles it fires are so tiny that the drum-sized magazines can last for many hours of constant use. The Heavy Catalytic Mass Driver is a larger version of the standard rifle-sized weapon. It does only slightly more damage than the regular weapon, but its rate of fire is considerably higher.",
+   "chars": 846
   },
   {
    "table": 1,
@@ -457,9 +465,13 @@
    "kind": "gear",
    "table_page": 69,
    "section": null,
-   "match": null,
+   "match": "linked",
    "chapter": 2,
-   "categories": []
+   "categories": [],
+   "page": 69,
+   "heading": "C.A.T. (Cyber Altered Task) Unit",
+   "text": "A wondrous invention that stretches back into the earliest days of Mankind’s exploration of space, the Cyber Altered Task unit is purpose built to infiltrate derelict space ships, enemy installations, and space hulks. C.A.T.s generate complete layouts of the areas they have been sent into, ascertain the presence of hostiles and other life forms, and then, most ingenious of all, tap into any local computer or cogitator system in order to download every single shred of data before recovery. Small and unassuming, they are often ignored by enemy forces, able to skulk about gathering data without alerting anyone to its presence. Many areas of the Imperium utilise these rugged machines, from Chartist Captains and Explorator Fleets, to Adeptus Astartes.",
+   "chars": 756
   },
   {
    "table": 10,

@@ -234,9 +234,13 @@
    "kind": "weapon-melee",
    "table_page": 71,
    "section": "Primitive",
-   "match": null,
+   "match": "linked",
    "chapter": 3,
-   "categories": []
+   "categories": [],
+   "page": 70,
+   "heading": "Reliquary Sword",
+   "text": "Reliquary Swords are buried with the bodies of saints and seers, laid across their breasts and swaddled in holy grave-shrouds. In times of dire need, these swords are retrieved from the crypts and catacombs where they have rested for centuries and pressed into service once again. Reliquary Swords are always Best Craftsmanship swords with the Sanctified quality.",
+   "chars": 363
   },
   {
    "table": 1,
@@ -657,9 +661,13 @@
    "kind": "weapon-melee",
    "table_page": 103,
    "section": null,
-   "match": null,
+   "match": "manual",
    "chapter": 4,
-   "categories": []
+   "categories": [],
+   "page": 103,
+   "heading": null,
+   "text": "The axes and swords carried by the servants of Khorne are terrible and viscious versions of their mundane counterparts. The hellish weapon gifted to his daemons by the Blood God are even more terrifying. The Hellblade and Hellaxe are blackened brass weapons covered in chains, skulls, and leather straps harvested from victims. The blades are honed to such a razor sharp edge and the wielder may add his Strength Bonus to the Penetration of the weapon.",
+   "chars": 452
   },
   {
    "table": 5,
@@ -726,8 +734,8 @@
    "chapter": 5,
    "page": 132,
    "heading": "nemesis fOrCe halberDs",
-   "text": "As ancient in design and purpose as the Grey Knights themselves, Nemesis Force Halberds are f inely crafted polearms with long, curved blades and sturdy hafts. A Grey Knight can easily use such a weapon onehanded in short deadly chops. However the weapon becomes even more dangerous should he wield it two-handed. As a Free Action a Grey Knight may change his grip on a Force Halberd to two-handed (provided his other hand is free). When wielded twohanded, a Force Halberd gains the Tearing Quality.",
-   "chars": 499,
+   "text": "As ancient in design and purpose as the Grey Knights themselves, Nemesis Force Halberds are finely crafted polearms with long, curved blades and sturdy hafts. A Grey Knight can easily use such a weapon onehanded in short deadly chops. However the weapon becomes even more dangerous should he wield it two-handed. As a Free Action a Grey Knight may change his grip on a Force Halberd to two-handed (provided his other hand is free). When wielded twohanded, a Force Halberd gains the Tearing Quality.",
+   "chars": 498,
    "categories": [
     {
      "heading": "neMeSiS FOrce WeapOnS",
@@ -840,8 +848,8 @@
    "chapter": 5,
    "page": 133,
    "heading": "astartes inCineratOr",
-   "text": "Incinerators are Heavy Flamers that use a psychically impregnated promethium so that they might burn with hotter and more f ierce flames. An Incinerator ignores any protective benefits granted by Psychic Abilities or Sorcery. Its damage counts as Sanctified and targets in the its area of affect suffer a –5 penalty to the Agility Test to avoid the blast for every point of the wielder’s Psy Rating",
-   "chars": 398,
+   "text": "Incinerators are Heavy Flamers that use a psychically impregnated promethium so that they might burn with hotter and more fierce flames. An Incinerator ignores any protective benefits granted by Psychic Abilities or Sorcery. Its damage counts as Sanctified and targets in the its area of affect suffer a –5 penalty to the Agility Test to avoid the blast for every point of the wielder’s Psy Rating",
+   "chars": 397,
    "categories": []
   },
   {
@@ -885,8 +893,8 @@
    "chapter": 5,
    "page": 134,
    "heading": "grey Knight pOwer armOur",
-   "text": "The iconic symbol of the Space Marine, power armour is among the finest protection a warrior of the Imperium can ever hope to wear. The armour’s ceramite plating provides AP 10 to the Body and AP 8 to all other Locations. In addition to this ample protection power armour also grants the wearer the following effects: Enhanced Strength: Increase his Strength by +20. The effect on SB is calculated after the Unnatural Strength multiplier. Auto-senses: The Space Marine gains the Dark Sight Trait, and Heightened Senses (+10 to relevant Tests) for Sight and Sound. Input f iltering provides immunity to photon, flash, and stun grenades. Note that these benefits only apply whilst the Space Marine is wearing his helmet, and the benefits from the Auto-senses stack with the benefits of the Space Marine’s Lyman’s Ear and Occulobe implants (meaning that Space Marines have a +20 to Sight- and Sound-based Awareness Tests). Additionally, the Auto-Senses make the Called Shot Action (see Dark Heresy page 198) into a Half Action. Osmotic Gill Life Sustainer: With the helmet on, the armour is environmentally sealed and can maintain an adequate oxygen supply as long as the unit is powered. Bio-monitor and Injectors: If the internal cogitator detects a problem with the wearer’s bio-signs, it can administer pain suppressors, combat stimms, and anti-toxins. This provides the following benefits: • +10 to Tests resisting the Toxic Quality and similar poison effects. • The pain suppressor reservoir has a total of 6 doses, each of which can be used to ignore Critical Effects for 1d10 rounds. The doses may be used in succession or staggered. • If the wearer is Stunned, the effect lasts a maximum of one Round before the bio-monitor detects and negates it. Vox Link: Serves as a standard vox and a channel for any more sophisticated data transmissions the suit or its wearer can access. The bio-monitor feed also transmits through this link, allowing properly equipped allies to view each others’ vitals. Magnetized Boot Soles: Can be activated to provide the equivalent of Magboots. Nutrient Recycling: Filters in the armour capture and purify body waste, re-constituting it into a nutrient solution that is intravenously returned to the body. This can sustain a Space Marine for long periods of time, but not indef initely. For every two weeks that no other source of nutrition is ingested, make a Toughness Test or suffer one level of Fatigue until nutrition is consumed. The Diff iculty of this Test increases one step for every two weeks without food or Preomnor-derived sustenance. Wrist Mount: This specially designed wrist mount allows a storm bolter to be mounted on the wrist and fired empty handed. The Grey Knight may therefore wield a Nemesis Force Staff, Nemesis Force Halberd or a pair of Nemesis Falchions without giving up ranged capabilities. The wrist mount is integrated into the armour and does not hamper the range of the weapon. Giant Among Men: A Space Marine in power armour is Hulking. This increases his Base Movement by 1; however, the grace afforded by his Black Carapace negates the modifier enemies would otherwise have to attack him. He still suffers the usual penalties to Concealment and Silent Move for being heavily armoured. Poor Manual Dexterity: While protective, armoured gloves are not ideal for f ine manipulation. Delicate tasks suffer a –10 penalty unless using equipment designed for Space Marines. The Aegis: Aegis warding within the armour protects the wearer from psychic attack using the wearer’s own psychic power. Increase the Threshold of any hostile psychic powers targeting the wearer (or that include the wearer in their area of effect) by 5. This effect is not cumulative with other Aegis effects. Donning power armour is a sacred ritual, honouring the machine spirit’s history of valiant deeds and praying for its boons in the battles to come. It takes 20 minutes to remove or don power armour un-aided, but never less than 5 minutes no matter the amount of assistance, as the proper rites must be observed.",
-   "chars": 4061,
+   "text": "The iconic symbol of the Space Marine, power armour is among the finest protection a warrior of the Imperium can ever hope to wear. The armour’s ceramite plating provides AP 10 to the Body and AP 8 to all other Locations. In addition to this ample protection power armour also grants the wearer the following effects: Enhanced Strength: Increase his Strength by +20. The effect on SB is calculated after the Unnatural Strength multiplier. Auto-senses: The Space Marine gains the Dark Sight Trait, and Heightened Senses (+10 to relevant Tests) for Sight and Sound. Input filtering provides immunity to photon, flash, and stun grenades. Note that these benefits only apply whilst the Space Marine is wearing his helmet, and the benefits from the Auto-senses stack with the benefits of the Space Marine’s Lyman’s Ear and Occulobe implants (meaning that Space Marines have a +20 to Sight- and Sound-based Awareness Tests). Additionally, the Auto-Senses make the Called Shot Action (see Dark Heresy page 198) into a Half Action. Osmotic Gill Life Sustainer: With the helmet on, the armour is environmentally sealed and can maintain an adequate oxygen supply as long as the unit is powered. Bio-monitor and Injectors: If the internal cogitator detects a problem with the wearer’s bio-signs, it can administer pain suppressors, combat stimms, and anti-toxins. This provides the following benefits: • +10 to Tests resisting the Toxic Quality and similar poison effects. • The pain suppressor reservoir has a total of 6 doses, each of which can be used to ignore Critical Effects for 1d10 rounds. The doses may be used in succession or staggered. • If the wearer is Stunned, the effect lasts a maximum of one Round before the bio-monitor detects and negates it. Vox Link: Serves as a standard vox and a channel for any more sophisticated data transmissions the suit or its wearer can access. The bio-monitor feed also transmits through this link, allowing properly equipped allies to view each others’ vitals. Magnetized Boot Soles: Can be activated to provide the equivalent of Magboots. Nutrient Recycling: Filters in the armour capture and purify body waste, re-constituting it into a nutrient solution that is intravenously returned to the body. This can sustain a Space Marine for long periods of time, but not indef initely. For every two weeks that no other source of nutrition is ingested, make a Toughness Test or suffer one level of Fatigue until nutrition is consumed. The Diff iculty of this Test increases one step for every two weeks without food or Preomnor-derived sustenance. Wrist Mount: This specially designed wrist mount allows a storm bolter to be mounted on the wrist and fired empty handed. The Grey Knight may therefore wield a Nemesis Force Staff, Nemesis Force Halberd or a pair of Nemesis Falchions without giving up ranged capabilities. The wrist mount is integrated into the armour and does not hamper the range of the weapon. Giant Among Men: A Space Marine in power armour is Hulking. This increases his Base Movement by 1; however, the grace afforded by his Black Carapace negates the modifier enemies would otherwise have to attack him. He still suffers the usual penalties to Concealment and Silent Move for being heavily armoured. Poor Manual Dexterity: While protective, armoured gloves are not ideal for fine manipulation. Delicate tasks suffer a –10 penalty unless using equipment designed for Space Marines. The Aegis: Aegis warding within the armour protects the wearer from psychic attack using the wearer’s own psychic power. Increase the Threshold of any hostile psychic powers targeting the wearer (or that include the wearer in their area of effect) by 5. This effect is not cumulative with other Aegis effects. Donning power armour is a sacred ritual, honouring the machine spirit’s history of valiant deeds and praying for its boons in the battles to come. It takes 20 minutes to remove or don power armour un-aided, but never less than 5 minutes no matter the amount of assistance, as the proper rites must be observed.",
+   "chars": 4059,
    "issues": [
     "very long description: may have run into following text"
    ],
@@ -929,9 +937,13 @@
    "kind": "weapon-ranged",
    "table_page": 135,
    "section": null,
-   "match": null,
+   "match": "exact",
    "chapter": 5,
-   "categories": []
+   "categories": [],
+   "page": 135,
+   "heading": null,
+   "text": "The Dreadknight may mount two additional ranged weapons: a Gatling Psilencer, Heavy Incinerator, or Heavy Psycannon. It may only mount each weapon once. These are identical to the Incinerator, Psycannon, and Psilencer, but with the augmented attributes found in Table 5-6.",
+   "chars": 272
   },
   {
    "table": 9,
@@ -940,9 +952,13 @@
    "kind": "weapon-ranged",
    "table_page": 135,
    "section": null,
-   "match": null,
+   "match": "exact",
    "chapter": 5,
-   "categories": []
+   "categories": [],
+   "page": 135,
+   "heading": null,
+   "text": "The Dreadknight may mount two additional ranged weapons: a Gatling Psilencer, Heavy Incinerator, or Heavy Psycannon. It may only mount each weapon once. These are identical to the Incinerator, Psycannon, and Psilencer, but with the augmented attributes found in Table 5-6.",
+   "chars": 272
   },
   {
    "table": 9,
@@ -951,9 +967,13 @@
    "kind": "weapon-ranged",
    "table_page": 135,
    "section": null,
-   "match": null,
+   "match": "exact",
    "chapter": 5,
-   "categories": []
+   "categories": [],
+   "page": 135,
+   "heading": null,
+   "text": "The Dreadknight may mount two additional ranged weapons: a Gatling Psilencer, Heavy Incinerator, or Heavy Psycannon. It may only mount each weapon once. These are identical to the Incinerator, Psycannon, and Psilencer, but with the augmented attributes found in Table 5-6.",
+   "chars": 272
   }
  ]
 }

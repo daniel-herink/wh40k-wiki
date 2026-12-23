@@ -1,7 +1,7 @@
 {
  "slug": "dw-emperorschosen",
  "pages": 143,
- "chars": 648982,
+ "chars": 648967,
  "avg_chars": 4538,
  "empty_pages": [],
  "body_font_size": 10.0,
@@ -14,6 +14,6 @@
  "tables_rendered": 17,
  "lig_joins": 1,
  "dup_ratio": 0.1624,
- "seconds": 36.0,
+ "seconds": 44.3,
  "error": null
 }

@@ -539,7 +539,7 @@ The Heretics’ most immediate concern is probably leaving Sacgrave. If the tran
 
 The following are the NPCs in the adventure. Any of the NPCs here are considered to have the necessary Weapon Training Talents to use the weapons they are equipped with, without those Talents being listed.
 
-beylix ireshOr This exiled Dark Eldar noble wanders the Weepi ng Halls.
+beylix ireshOr This exiled Dark Eldar noble wanders the Weeping Halls.
 
 #### Beylix ireshor (elite)
 
@@ -551,7 +551,7 @@ Movement: 9/18/27/56 Wounds: 15 Armour: Arms, Body, Legs, Arms 3 Total TB: 5 Inf
 
 Skills: Acrobatics (Ag), Awareness (Per) +10, Command (Fel) +10, Deceive (Fel), Dodge (Ag) +10, Interrogation +10 (WP), Intimidate (S), Linguistics (Eldar, Low Gothic) (Int), Parry (WS) +10, Scrutiny (Per), Sleight of Hand (Ag), Stealth (Ag), Survival (Int). Talents: Catfall, Cold Hearted, Combat Master, Hard Target, Leap Up, Lightning Attack, Lightning Reflexes, Pity the Weak, Sprint, Swift Attack, Step Aside. Traits: Unnatural Agility (+3). Armour Xenos Mesh (Body, Legs, Arms 3). Weapons: Agonizer (1d10+8 E; Pen 5; Felling (8), Power Field), Splinter Pistol (30m; S/5/10; 1d10 R; Pen 2; Clip 40; Reload 2 Full; Reliable, Toxic). Gear: None.
 
-liege vyCrAFt This cunning “Shadow Liege” rules the Weepi ng Halls.
+liege vyCrAFt This cunning “Shadow Liege” rules the Weeping Halls.
 
 #### vycraft (Master)
 
@@ -563,7 +563,7 @@ Movement: 3/6/9/18 Wounds: 15 Armour: Arms, Body, Legs 3 Total TB: 5 Infamy Poin
 
 #### seiyr’s Agent: CyriOn tAAl
 
-Arrogant and haughty, Cyrion is tolerated by his companions due to his potent ps ychic powers.
+Arrogant and haughty, Cyrion is tolerated by his companions due to his potent psychic powers.
 
 #### Cyrion Taal (elite)
 

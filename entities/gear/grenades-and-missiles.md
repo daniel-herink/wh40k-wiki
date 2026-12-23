@@ -556,7 +556,9 @@ _Source: RT intothestorm, p. 144_
 
 ### Description
 
-_No description in source._
+A buzza bomb is a simple jar of fragile clay into which brave Orks stuff swarms of Buzza Squigs, highly aggressive hornetlike biting insects about the size of an Ork’s thumb. When used in battle, an Ork first shakes the jar to anger the Buzza Squigs, thus priming the bomb, then hurls it into a thickly packed group of enemies. The jar shatters, releasing a horde of angry Squigs capable of shredding enemies in seconds. The swarms soon disperse, but there are always plenty more Buzza Squigs for an enterprising Orks to gather.
+
+_Source: BC Tome of Blood, p. 82_
 
 ### Table notes
 
@@ -1014,7 +1016,9 @@ _Source: DH2 Core Rulebook, p. 158_
 
 ### Description
 
-_No description in source._
+Leaper mines are a vicious anti-personnel mine unique to the Jericho Reach Deathwatch typically deployed against hordes of massed enemies like Orks and Tyranids. Appearing as little more than a discarded heavy bolter shell, when their proximity sensors detect bio-signs within 5 metres these mines leap up rougly two metres and spray an area ten metres across with vicious clouds of shrapnel. A handful of well placed leaper mines can eradicate large groups of enemies before they can even react. Leaper mines have no timer, instead they are triggered by close proximity to a living being.
+
+_Source: DW ritesofbattle, p. 137 (described under “Leaper Mine”)_
 
 ## Howler
 
@@ -1244,7 +1248,9 @@ _Source: OW Hammer of The Emperor, p. 116_
 
 ### Description
 
-_No description in source._
+A wonder of ages past, and still produced in tiny quantities in certain remote corners of the Calixis Sector, microgrenades are tiny, marble-like devices that detonate almost as fiercely as full-size grenades. They are normally stored in a tube-like container that dispenses and primes a handful of grenades simultaneously, allowing them to be thrown immediately. A number of microgrenades may be thrown at once, in a manner similar to firing a gun on semi-auto mode. When rolling to hit—with the normal bonus for firing on semi-automatic— the number of successful hits caused by the weapon (determined by your degrees of success as normal) is the number of grenades that successfully hit their target. Any grenades thrown that do not hit in this manner scatter as normal, but all the grenades detonate whether they hit or not. Each dispenser contains 12 microgrenades, and the listed weight is for a single dispenser.
+
+_Source: RT hostileacquisitions, p. 52 (from the surrounding text; the book gives this item no description of its own)_
 
 ## Microgrenade (Krak)
 
@@ -1254,7 +1260,9 @@ _No description in source._
 
 ### Description
 
-_No description in source._
+A wonder of ages past, and still produced in tiny quantities in certain remote corners of the Calixis Sector, microgrenades are tiny, marble-like devices that detonate almost as fiercely as full-size grenades. They are normally stored in a tube-like container that dispenses and primes a handful of grenades simultaneously, allowing them to be thrown immediately. A number of microgrenades may be thrown at once, in a manner similar to firing a gun on semi-auto mode. When rolling to hit—with the normal bonus for firing on semi-automatic— the number of successful hits caused by the weapon (determined by your degrees of success as normal) is the number of grenades that successfully hit their target. Any grenades thrown that do not hit in this manner scatter as normal, but all the grenades detonate whether they hit or not. Each dispenser contains 12 microgrenades, and the listed weight is for a single dispenser.
+
+_Source: RT hostileacquisitions, p. 52 (from the surrounding text; the book gives this item no description of its own)_
 
 ## Minefield Missile
 
@@ -1311,7 +1319,9 @@ _Source: DW ritesofbattle, p. 138_
 
 ### Description
 
-_No description in source._
+The confines and dense crowds of a hive make weapons such as frag grenades perfectly suited to sowing terror and destruction there. For this reason anti-personnel devices are usually heavily proscribed, but that doesn’t stop the more inventive criminal scum from fashioning their own. The nail bomb presented here is an explosive charge packed around with rusted nails, metal spoil, crushed glass and other assorted nastiness, all packed into a convenient length of pipe or an old food canister and fitted with a home-made fuse that hopefully is reliable enough not to kill the user. That any civilisation is “three missed meals away from anarchy” is an adage that has held true since long before the Imperium and applies doubly in the case of a hive world. In any given hive, millions must live together in jostling proximity, utterly dependant on a complex and gargantuan infrastructure for the mere basics of daily life such as food, power, light and even clean air. If widespread rioting, unrest or serious disorder is allowed to ferment it is possible that the threads binding the hive together may be broken—and millions may suffer as a result. It is said by some that this is one reason why the phenomena of the “underhive” is allowed to exist in some form or another on most hive worlds, as
+
+_Source: DH1 The Inquisitor's Handbook, p. 123 (described under “Nail Bomb”)_
 
 ## Photon Flash Grenade
 
@@ -1691,7 +1701,9 @@ _Source: DH1 The Lost Dataslate (The Lathe Worlds Companion), p. 10_
 
 ### Description
 
-_No description in source._
+These are fired high into the air via missile launcher or grenade launcher, where they burst into a multitude of small flares. As the flares burn out and drift to the ground, they fully illuminate the underlying area for almost a minute. They can also dazzle the vision of anyone not wearing protective lenses, and in an emergency can even be used as an offensive weapon when fired directly into a foe. These rounds can only be used in mortar or grenade launchers (not missile launchers) and cannot be thrown.
+
+_Source: RT intothestorm, p. 117 (described under “Starflare Round”)_
 
 ### Table notes
 

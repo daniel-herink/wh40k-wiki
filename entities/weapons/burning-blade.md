@@ -23,7 +23,7 @@ class: ["Melee"]
 
 What started as a series of malfunctioning power swords from the disreputable Clovis Munitorum became a new weapon type after users discovered the faulty field conduits raised the temperature of the blade to over 600 degrees. Loi Metalworks investigated and created what are now known as burning blades, power swords that deliberately create intense heat along their blade so as to burn flesh to the bone with each strike. Heavily insulated so that the user feels little of the inferno raging inches from their palm, these swords are nevertheless extremely dangerous to the wielder as well as their opponents. On a successful hit, the target must pass a Challenging (+0) Agility Test or be set on fire.
 
-_Source: RT intothestorm, p. 125 (described under “Loi-patte Rn Burning Blade”)_
+_Source: RT intothestorm, p. 125 (described under “Loi-pattern Burning Blade”)_
 
 ## Category notes
 

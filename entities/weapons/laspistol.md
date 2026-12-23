@@ -106,7 +106,7 @@ _Source: OW Hammer of The Emperor, p. 112 (described under “Accatran-pattern M
 
 ### Description
 
-The Dervis h laspistol was orig inally created by the Hox Conglomerate in the Calixis Sector as viable las-weapon alternative to the cheap and reliable slug-weapons produced in Gunmetal City on Scintilla. Although the weapon never truly caught on amongst the criminal underclasses, it did find a market amongst those travelling to Frontier worlds or unexplored locations. The Dervish offers them a combination of reliability and power that is appealing to those who do not have access to a steady supply of bullets.
+The Dervish laspistol was originally created by the Hox Conglomerate in the Calixis Sector as viable las-weapon alternative to the cheap and reliable slug-weapons produced in Gunmetal City on Scintilla. Although the weapon never truly caught on amongst the criminal underclasses, it did find a market amongst those travelling to Frontier worlds or unexplored locations. The Dervish offers them a combination of reliability and power that is appealing to those who do not have access to a steady supply of bullets.
 
 _Source: RT intothestorm, p. 111 (described under “Mark Iv “Dervish” Laspistol”)_
 

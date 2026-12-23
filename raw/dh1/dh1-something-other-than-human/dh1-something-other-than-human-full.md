@@ -115,7 +115,7 @@ II
 
 ### Something Other Than Human
 
-“Little Thieves! Thieves and vagabonds, the lot of them. They’re petty-minded, larcenous little subhuman scum to the last. Everyone overlooks it because they can shoot straight and can cook a decent meal. You can’t trust them... any of them. They’ll steal your chrono if you shake hands with them, and as likely to pick your pocket as praise the Emperor’s name...”
+“Little Thieves! Thieves and vagabonds, the lot of them. They’re petty-minded, larcenous little subhuman scum to the last. Everyone overlooks it because they can shoot straight and can cook a decent meal. You can’ttrust them... any of them. They’ll steal your chrono if you shake hands with them, and as likely to pick your pocket as praise the Emperor’sname...”
 
 #### Ratling Careers
 

@@ -261,25 +261,25 @@ Often it’s useful to know how well a character succeeded in a Test (or how bad
 
 <!-- page 16 -->
 
-Table 2- 1: Inquiries in Cosc arla
+Table 2- 1: Inquiries in Coscarla
 
-#### Te st Res ult Information
+#### Test Result Information
 
-“Sin ce the Combi ne sol d off so man y inde ntures and the blackout fires, the whole district’s gon e to ruin! Now I can barely ke ep clothes on my back an d food in my childr en’s mou ths! I don ’t know where we ’d be without the Alms House some weeks.” Or “This used to be a good place, but now, it ’s as if the Emperor has for go tten us. I don’t know, perhaps we sinne d and are being pu nished.” Or “Th is place is dying an d the carrion rats have come to feed on the carc ass. The narcogangs, the scum at th e Wo rker’s Union, the dregs, scavs and reclai mators too… no insult intended. It’s the wa y of the hive I know, but I wished I hadn ’t been here to see it.”
+“Since the Combine sold off so many indentures and the blackout fires, the whole district’s gone to ruin! Now I can barely keep clothes on my back and food in my childr en’s mou ths! I don ’t know where we ’d be without the Alms House some weeks.” Or “This used to be a good place, but now, it ’s as if the Emperor has forgotten us. I don’t know, perhaps we sinned and are being pu nished.” Or “This place is dying and the carrion rats have come to feed on the carcass. The narcogangs, the scum at the Worker’s Union, the dregs, scavs and reclaimators too… no insult intended. It’s the way of the hive I know, but I wished I hadn ’t been here to see it.”
 
-Standard Su ccess
+Standard Success
 
-“I don’t know anything, make it my business to kee p my head down and my door locked at nig ht. But if your looking for answers, go talk to that reclaimator, Sikes. Out by the burned out technomat. He’s the curious sort, seems to know too much of everyone’s business.” Or“It’s that black pit that wo rries me, cavedin during the big fires a year or so, way up at the north end of the Division. Empty up there now. Leads right down into the underhive—all the wa y down. That’s where it’s all coming fr om, the dregs, the vermin and the bad luck. All from that black pit like the breath of hell!”
+“I don’t know anything, make it my business to keep my head down and my door locked at night. But if your looking for answers, go talk to that reclaimator, Sikes. Out by the burned out technomat. He’s the curious sort, seems to know too much of everyone’s business.” Or“It’s that black pit that wo rries me, cavedin during the big fires a year or so, way up at the north end of the Division. Empty up there now. Leads right down into the underhive—all the way down. That’s where it’s all coming from, the dregs, the vermin and the bad luck. All from that black pit like the breath of hell!”
 
 One Success
 
-“Don’t get caught outdoors in the night cycle my friend. You think it’s dark now… When the power level drops what light is left will go with it and… well… Throne help you if you’re caught out in the black, that’s all I’m saying.” Or“All those dead, burned alive in their habs in the blackouts. So uls burning still… can’t rest easy I say. A friend of mine swore she saw wraiths lurking the other night as she was hurrying home late fr om the railhead. Where? Oh, out long passed the square. Their eyes burning re d in the dark. Coscarla’s a cursed place now.”
+“Don’t get caught outdoors in the night cycle my friend. You think it’s dark now… When the power level drops what light is left will go with it and… well… Throne help you if you’re caught out in the black, that’s all I’m saying.” Or“All those dead, burned alive in their habs in the blackouts. Souls burning still… can’t rest easy I say. A friend of mine swore she saw wraiths lurking the other night as she was hurrying home late from the railhead. Where? Oh, out long passed the square. Their eyes burning red in the dark. Coscarla’s a cursed place now.”
 
-Two Succ es ses
+Two Successes
 
-“The re hav e be en disappe aran ces… vanishings, you know. People won’t talk about it, not right out, but everyone knows its happening. At first people said it was just des er ti on , but pe op le don’t just up and le ave what littl e they own beh in d… do they? Some whisper it’s the those dregs yo u se e in the abandon ed stacks or maybe t hat blad e sc um hanging rou nd the Wor ker’s Un ion, but you don’t see them too eage r to ru n around in the dark either, eh?”
+“There have been disappearances… vanishings, you know. People won’t talk about it, not right out, but everyone knows its happening. At first people said it was just des er ti on , but people don’t just up and leave what little they own behind… do they? Some whisper it’s the those dregs you see in the abandoned stacks or maybe that blade scum hanging round the Worker’s Union, but you don’t see them too eager to run around in the dark either, eh?”
 
-Th ree or more Su ccesse s
+Three or more Successes
 
 example, an Inquiry Test made after an hour or so of picking up stories in the market area, or by using the Charm skill to converse freely with a particular individual and overcome their natural wariness of armed strangers! Getting information from the citizens of the Coscarla has a Difficulty of Ordinary (+10), although this may vary depending on what questions are being asked and how the approach is made. The Inquiries in Coscarla table (following) shows a spread of rumours and information that might be gleaned from the common citizenry—rumours, reports and opinions both true and false (although believed by the speaker), and the GM is encouraged to add to these as they see fit. The better the Acolytes’ do, the more that people are likely to open up to them and express their fears, and in doing so let important nuggets of information slip out.
 
@@ -439,11 +439,11 @@ The Workers’ Union hall is a bar and venue that was provided by the Tantalus C
 
 Sikes is a reclaimator from out of the district (from the deep underhive if truth be told) and he, his two “apprentices” and their crudely augmented vermin hound have set up a stall filled with all manner of refuse, buddle rags, scavenged tech and megre goods in a burned out technomat’s shop, just off from the trade market. Sikes is a wily, mercenary character and has lived this long by keeping his eyes and ears open. He
 
-Table 2-2: Sikes’ Inform at ion
+Table 2-2: Sikes’ Information
 
-#### Test Result Informat ion
+#### Test Result Information
 
-“It doesn’t take a savant to see the re ’s someth ing awry here, honest citizens going missing, enfor cer’s do ing nothing about it and a narcoboss sitting scared in th at bar yonder with his hand out eh?” Or “Alms House eh? Well I’ll have none of it, any man that offers you something for nothing, well, that just means what he wa nts ain’t so obvious, nor as clean as coin—so the y say in my trade.”
+“It doesn’t take a savant to see there ’s something awry here, honest citizens going missing, enforcer’s doing nothing about it and a narcoboss sitting scared in that bar yonder with his hand out eh?” Or “Alms House eh? Well I’ll have none of it, any man that offers you something for nothing, well, that just means what he wants ain’t so obvious, nor as clean as coin—so they say in my trade.”
 
 #### S t a n d a rd Success
 
@@ -451,11 +451,11 @@ Table 2-2: Sikes’ Inform at ion
 
 One Success
 
-“Oh I’ve seen ‘em and they are n’t ghosts either, the ‘red eyes’, they’re as sol id as this scattergun. Stalking about here and there in the night, dragging off honest proles. Odd that, when you think of it, isn’t it? No sudden dr op in the dreg numbers, nor are me and my kind bothered, almost lik e some one tho ught we wasn’t good enough eh?”
+“Oh I’ve seen ‘em and they aren’t ghosts either, the ‘red eyes’, they’re as solid as this scattergun. Stalking about here and there in the night, dragging off honest proles. Odd that, when you think of it, isn’t it? No sudden drop in the dreg numbers, nor are me and my kind bothered, almost like some one thought we wasn’t good enough eh?”
 
 Two Successes
 
-“The re it st ands, the Al ms House. Th ey all go dru dgin g in and out, me ek as cattle . Ever see s it onc e the black comes? Pal e lights burning in the dark up high and I’ve seen the long shadows them insid e cast . A down hive r like me learns to read sha dows as good as an adept re ad s script , se es what’ s coming round the cor ne r by it. No, I’ll have spe nt my last round before any o’ ‘em dr ags me to that place.”
+“There it stands, the Alms House. They all go dru dging in and out, me ek as cattle . Ever sees it once the black comes? Pale lights burning in the dark up high and I’ve seen the long shadows them inside cast . A downhiver like me learns to read shadows as good as an adept reads script , sees what’ s coming round the corner by it. No, I’ll have spent my last round before any o’ ‘em dr ags me to that place.”
 
 Three or more Successes
 
@@ -645,7 +645,7 @@ The game also uses dice for other variables such as weapon Damage, in this case 
 
 #### EXAMPLE
 
-Exam pl e: A laspistol might inflict 1d10+2 Damage, so when shooting something you would roll one die and add +2 to the
+Example: A laspistol might inflict 1d10+2 Damage, so when shooting something you would roll one die and add +2 to the
 
 Sometimes you will be asked to roll a d5, if you don’t have one handy (yes such things do exist!) roll a d10 instead and half the result (rounding up).
 
@@ -661,35 +661,35 @@ Each Acolyte (not to mention all the game’s opponents and supporting cast of c
 
 Table 4-1: Characteristics
 
-#### Name and Abbriviation Descript ion
+#### Name and Abbriviation Description
 
 Weapon Skill (WS)
 
-A measure of ski ll at hand to hand fighting.
+A measure of skill at hand to hand fighting.
 
 Ballistic Skill (BS)
 
-A measure of skill wit h ra nged weaponry (gu ns etc .)
+A measure of skill with ra nged weaponry (guns etc .)
 
-A measure of how physicall y Strength (S) powerful a cha racter is.
+A measure of how physically Strength (S) powerful a character is.
 
-A meas ure of stamina and resistanc e Toughness (T) to injury.
+A measure of stamina and resistance Toughness (T) to injury.
 
-A measur e of physical spee d and Agility (Ag) coordination.
+A measure of physical speed and Agility (Ag) coordination.
 
 Intelligence (Int)
 
-A measure of general intelli genc e, reas on ing and erud ition.
+A measure of general intelligence, reason ing and erud ition.
 
 P e r c e p t i o n (Per)
 
-A measure of sensory awa reness and perceptiveness.
+A measure of sensory awareness and perceptiveness.
 
 W i l l p o w e r (WP)
 
 A measure of mental and spir itual fortitude.
 
-Fellowship (Fel) A measur e of social ability.
+Fellowship (Fel) A measure of social ability.
 
 You will also notice that your Acolyte has a number of Wounds, this indicates the maximum amount of Damage that your Acolyte can take before going out of action or dying.
 
@@ -719,7 +719,7 @@ Your Acolyte has a set of Skills, each representing a particular field of traini
 
 #### EXAMPLE
 
-Jarres wants to sw im acros s the cana l. The Swim skill is based upon the Str ength Ch aracteristic, Jarres has 32 St rength, so he must roll equal to or le ss than 32 to pa ss the Test.
+Jarres wants to swim across the canal. The Swim skill is based upon the Strength Characteristic, Jarres has 32 Strength, so he must roll equal to or less than 32 to pass the Test.
 
 Some Skills everybody can do (or greater or lesser degrees), even if they aren’t trained in them. These are called Basic Skills and have the word “Basic” written next to them. When testing a Basic Skill, you simply halve the Characteristic score you are Testing.
 
@@ -759,33 +759,33 @@ In addition to their action in a given turn, a character can react once per turn
 
 The following are all Actions you can take in combat turn:
 
-Ta ble 4-2: Actions
+Table 4-2: Actions
 
-#### Name of Action De script ion
+#### Name of Action Description
 
-Aim: By spending an Action aiming a gun, or sizing up your op po nent in fight, you gain a +10 bo nus on your next attack Action against them.
+Aim: By spending an Action aiming a gun, or sizing up your opponent in fight, you gain a +10 bonus on your next attack Action against them.
 
 Aim
 
-Ch arge: You can run directly at an opponent moving at your charge move rate and attack them in close combat, gaining a +10 bonus as long as you have moved at least 4 metres to do so.
+Charge: You can run directly at an opponent moving at your charge move rate and attack them in close combat, gaining a +10 bonus as long as you have moved at least 4 metres to do so.
 
-Ch arge
+Charge
 
-Ru n/ Evad e: You can run at your full running speed (but take no ot her Actions). Until your next turn, ra nged attacks against you suffer a –20 penalty.
+Run/ Evade: You can run at your full running speed (but take no other Actions). Until your next turn, ra nged attacks against you suffer a –20 penalty.
 
 Run/ Evade
 
-Re lo ad: You can reload a weapon (s ome weap ons ar e cumbersome and you mi ght ta ke sev eral rounds to reload them—this is noted in their description) .
+Reload: You can reload a weapon (some weapons are cumbersome and you might take several rounds to reload them—this is noted in their description) .
 
-Re load
+Reload
 
-You ca n get on or off your feet or dive into cover and move your standa rd move rate in metres in an actio n.
+You can get on or off your feet or dive into cover and move your standard move rate in metres in an action.
 
-St and up /G et in to cover ect.
+Stand up /Get in to cover ect.
 
-Ot her Action s: You may att empt to mak e an y othe r Actions yo ur GM all ow s you in a combat turn, be aring in mind this repre sent s only a few sec on ds of “real” time, co mplex ac tions ma y take sever al turns to per form.
+Other Actions: You may attempt to make any other Actions your GM allows you in a combat turn, be aring in mind this represents only a few sec on ds of “real” time, co mplex actions may take several turns to perform.
 
-Ot her Acti ons
+Other Actions
 
 #### Some Additional Rules for Gunplay
 
@@ -793,21 +793,21 @@ A weapon’s different rates of fire (RoF) will be noted in their description as
 
 Table 4-3: Gunplay
 
-#### Term Descript ion
+#### Term Description
 
-Shooting a weapon against a target that is less than half the weapo n’ s listed range away adds a +10 bonus to hit.
+Shooting a weapon against a target that is less than half the weapon’ s listed range away adds a +10 bonus to hit.
 
 Short Range
 
-Shooting a weapon at targe ts that is over the range of the wea po n and up to twice that dista nc e suffers a –10 penalty to hit.
+Shooting a weapon at targets that is over the range of the weapon and up to twice that distance suffers a –10 penalty to hit.
 
 Long Range
 
-Shooting a weapon at a target up to three metres awa y (unless th ey are in close comba t with the sho oter) adds a +30 bonus to hit.
+Shooting a weapon at a target up to three metres away (unless they are in close combat with the shooter) adds a +30 bonus to hit.
 
 Point Blank
 
-Some weapons are capable of firi ng several shot s in rapid successio n or a burst of fire as their attack Action if the shooter wishes (this must be declared before firing the gun).
+Some weapons are capable of firi ng several shots in rapid succession or a burst of fire as their attack Action if the shooter wishes (this must be declared before firing the gun).
 
 Semi-Automatic and Full Auto Weapons
 

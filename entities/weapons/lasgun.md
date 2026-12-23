@@ -112,7 +112,7 @@ _Source: OW Hammer of The Emperor, p. 112 (described under “Lucius-pattern No.
 
 **Class:** Basic (Las)
 
-Standard issue for many Imperial Guard regiments across the Imperium since M.36, the blocky MK III lasgun is a remarkably robust and easy to use weapon. Legendarily able to stand up to any amount of abuse and keep firing, the “Guardsman’s Friend” as the Uplifting Primer calls it, is respected over more powerful shoulder arms for its practicality and extreme reliability in almost any condition. The Mars pattern is produced in great numbers on Scintilla and Malfiand is the standard armament of most Calixian Guard regiments.
+Standard issue for many Imperial Guard regiments across the Imperium since M.36, the blocky MK III lasgun is a remarkably robust and easy to use weapon. Legendarily able to stand up to any amount of abuse and keep firing, the “Guardsman’s Friend” as the Uplifting Primer calls it, is respected over more powerful shoulder arms for its practicality and extreme reliability in almost any condition. The Mars pattern is produced in great numbers on Scintilla and Malfi and is the standard armament of most Calixian Guard regiments.
 
 _Source: DH1 The Inquisitor's Handbook, p. 174 (described under “Mars Pattern Mark III Short Lasgun”)_
 

@@ -585,7 +585,7 @@ Rocky Planets 1d10 Roll Gravity Orbital Features
 
 2 or lower
 
-Low Gravity: Apply –10 to any roll on Table 1–8: Orbital Features. Apply –2 to any roll on Table 1–9: Atmospheric Presence. It follows all the rules for Low Gravity Worlds (see page 269 of the ROGUE TRA DER Core Rulebook).
+Low Gravity: Apply –10 to any roll on Table 1–8: Orbital Features. Apply –2 to any roll on Table 1–9: Atmospheric Presence. It follows all the rules for Low Gravity Worlds (see page 269 of the ROGUE TRADER Core Rulebook).
 
 1d5–3 (Minimum 1)
 
@@ -627,7 +627,7 @@ Moon: A true moon is generated as a Planet, using the rules for Planet Creation 
 
 91 or more
 
-Planetary Rings (Debris): A narrow band of asteroids or chunks of ice extends out around the Gas Giant. While the limited spread means that avoiding the field requires a detour, a vessel with cause to pass directly through the ring must make a Challenging (+0) Pilot (Space Craft)+Manoeuvrability Test as if passing through an Asteroid Field, as described on pages 226–227 of the ROGUE TRA DER Core Rulebook. Multiple instances of this Orbital Feature increase the size of the rings. Tests to pass through safely suffer a –10 penalty for each additional instance of this Orbital Feature.
+Planetary Rings (Debris): A narrow band of asteroids or chunks of ice extends out around the Gas Giant. While the limited spread means that avoiding the field requires a detour, a vessel with cause to pass directly through the ring must make a Challenging (+0) Pilot (Space Craft)+Manoeuvrability Test as if passing through an Asteroid Field, as described on pages 226–227 of the ROGUE TRADER Core Rulebook. Multiple instances of this Orbital Feature increase the size of the rings. Tests to pass through safely suffer a –10 penalty for each additional instance of this Orbital Feature.
 
 21–35
 
@@ -685,7 +685,7 @@ Deadly: An atmosphere of this sort is little more than a vast acid bath. Anyone 
 
 1
 
-Corrosive: This atmosphere is both poisonous to breathe and deadly on any sort of contact. Anyone not protected by a full environmental seal must make a Difficult (–10) Toughness Test each Round, or suffer 1d5 Damage that ignores Armour and Toughness Bonus. Continued exposure results in suffocation, as per page 261 of the ROGUE TRA DER Core Rulebook.
+Corrosive: This atmosphere is both poisonous to breathe and deadly on any sort of contact. Anyone not protected by a full environmental seal must make a Difficult (–10) Toughness Test each Round, or suffer 1d5 Damage that ignores Armour and Toughness Bonus. Continued exposure results in suffocation, as per page 261 of the ROGUE TRADER Core Rulebook.
 
 2
 
@@ -1711,11 +1711,11 @@ Automated Defences: The interior of the derelict vessel is still outfitted with 
 
 1
 
-Vicious Residents: The ship was brought down by alien infestation or Daemonic taint, and this peril might remain, such as Genestealer broods or Warp spawn hiding within its depths. Alternatively, the former occupants of the vessel might still reside within, twisted by the influence of the Warp and generations of neglect. The party is assailed by one of the following: A pack of Genestealers equal in number to the Explorers (plus a Broodlord, if the GM deems it appropriate) (see page 79), a group of three terrifying Ebon Geists (see page 378 of the ROGUE TRA DER Core Rulebook), or a cadre of twisted Mutant Outcasts twice the number of the Explorers, led by a Mutant Abomination (see page 371 of the ROGUE TRA DER Core Rulebook).
+Vicious Residents: The ship was brought down by alien infestation or Daemonic taint, and this peril might remain, such as Genestealer broods or Warp spawn hiding within its depths. Alternatively, the former occupants of the vessel might still reside within, twisted by the influence of the Warp and generations of neglect. The party is assailed by one of the following: A pack of Genestealers equal in number to the Explorers (plus a Broodlord, if the GM deems it appropriate) (see page 79), a group of three terrifying Ebon Geists (see page 378 of the ROGUE TRADER Core Rulebook), or a cadre of twisted Mutant Outcasts twice the number of the Explorers, led by a Mutant Abomination (see page 371 of the ROGUE TRADER Core Rulebook).
 
 2
 
-Structural Decay: The combination of crashing into a world from space and the passage of time often means that the ship itself is in a decaying state, making its twisted corridors unstable, power conduits volatile, and some areas simply impassable, forcing long or dangerous detours. This portion of the vessel collapses when the Explorers enter it, dropping any unfortunate who fails a Challenging (+0) Agility Test into the unseen depths. At the very least, this means that he suffers an appropriate amount of Damage from falling (see page 261 of the ROGUE TRA DER Core Rulebook).
+Structural Decay: The combination of crashing into a world from space and the passage of time often means that the ship itself is in a decaying state, making its twisted corridors unstable, power conduits volatile, and some areas simply impassable, forcing long or dangerous detours. This portion of the vessel collapses when the Explorers enter it, dropping any unfortunate who fails a Challenging (+0) Agility Test into the unseen depths. At the very least, this means that he suffers an appropriate amount of Damage from falling (see page 261 of the ROGUE TRADER Core Rulebook).
 
 3
 
@@ -1791,7 +1791,7 @@ Hostile Inhabitants: Lost but not abandoned, this city still has guardians who w
 
 all costs. The Explorers are ambushed by a cadre of defenders equal in number to their group. The specifics of these
 
-defenders depend on who is currently inhabiting the city—they might be native Orks (see page 76), long-lost human colonists (see page 376 of the ROGUE TRADER Core Rulebook), or some other enemy entirely, such as the Yu’Vath horrors found in other volumes like THE KORO NUS BESTIARY .
+defenders depend on who is currently inhabiting the city—they might be native Orks (see page 76), long-lost human colonists (see page 376 of the ROGUE TRADER Core Rulebook), or some other enemy entirely, such as the Yu’Vath horrors found in other volumes like THE KORONUS BESTIARY .
 
 1
 
@@ -1991,7 +1991,7 @@ Cave-in!: The tunnels groan ominously, and sand falls from the ceiling as the ca
 
 1
 
-Dwellers Within: There are others under the ground, ready to defend or preserve the caverns from intruders. These might be near-feral primitives, huge-eyed and pale from life in the dark, or advanced xenos still thriving in cities that sank below the rock long ago, but no matter their level, the Explorers must defend themselves from those that resent any disturbances. These natives use the rules for Mutant Outcasts (see pages 371–372 of the ROGUE TRA DER Core Rulebook) and should number three times the number of Explorers in all, with one in four of the Outcasts as Mutant Abominations.
+Dwellers Within: There are others under the ground, ready to defend or preserve the caverns from intruders. These might be near-feral primitives, huge-eyed and pale from life in the dark, or advanced xenos still thriving in cities that sank below the rock long ago, but no matter their level, the Explorers must defend themselves from those that resent any disturbances. These natives use the rules for Mutant Outcasts (see pages 371–372 of the ROGUE TRADER Core Rulebook) and should number three times the number of Explorers in all, with one in four of the Outcasts as Mutant Abominations.
 
 2
 
@@ -2079,7 +2079,7 @@ Corrosive Air: The effects of Chaos infect the air, and each wheezing breath bec
 
 4
 
-Mutant Attack: The area is infested with foul mutants, deviant humans fallen to the corruption of Chaos. These primitives use the rules for Mutant Outcasts (see pages 371–372 of the ROGUE TRA DER Core Rulebook) and should number three times the number of Explorers in all, with one in four of the Outcasts as Mutant Abominations.
+Mutant Attack: The area is infested with foul mutants, deviant humans fallen to the corruption of Chaos. These primitives use the rules for Mutant Outcasts (see pages 371–372 of the ROGUE TRADER Core Rulebook) and should number three times the number of Explorers in all, with one in four of the Outcasts as Mutant Abominations.
 
 5
 
@@ -2563,7 +2563,7 @@ Table 2–27: Armour
 
 Table 2–28: Gear and Tools
 
-1d10 Roll Gear or Tool 1 Auspex/Scanner (Base Profile: See page 143 of the ROGUE TRADER Core Rulebook) 2 Combi-tool (Base Profile: See page 144 of the ROGUE TRADER Core Rulebook) 3 Cybernetic Attachment of the GM’s choice (Base Profiles: See page 147–152 of the ROGUE TRA DERCore Rulebook) 4 Multicompass (Base Profile: See page 146 of the ROGUE TRADER Core Rulebook) 5 Multikey (Base Profile: See page 145 of the ROGUE TRADER Core Rulebook) 6 Navis Prima (Base Profile: See page 146 of the ROGUE TRADER Core Rulebook) 7 Preysense Goggles (Base Profile: See page 140 of the ROGUE TRADER Core Rulebook) 8 Chameleoline Cloak (Base Profile: See page 139 of the ROGUE TRADER Core Rulebook) 9 Jump Pack (Base Profile: See page 144 of the ROGUE TRADER Core Rulebook) 10 Void Suit (Base Profile: See page 140 of the ROGUE TRADER Core Rulebook)
+1d10 Roll Gear or Tool 1 Auspex/Scanner (Base Profile: See page 143 of the ROGUE TRADER Core Rulebook) 2 Combi-tool (Base Profile: See page 144 of the ROGUE TRADER Core Rulebook) 3 Cybernetic Attachment of the GM’s choice (Base Profiles: See page 147–152 of the ROGUE TRADERCore Rulebook) 4 Multicompass (Base Profile: See page 146 of the ROGUE TRADER Core Rulebook) 5 Multikey (Base Profile: See page 145 of the ROGUE TRADER Core Rulebook) 6 Navis Prima (Base Profile: See page 146 of the ROGUE TRADER Core Rulebook) 7 Preysense Goggles (Base Profile: See page 140 of the ROGUE TRADER Core Rulebook) 8 Chameleoline Cloak (Base Profile: See page 139 of the ROGUE TRADER Core Rulebook) 9 Jump Pack (Base Profile: See page 144 of the ROGUE TRADER Core Rulebook) 10 Void Suit (Base Profile: See page 140 of the ROGUE TRADER Core Rulebook)
 
 #### GEAR AND TOOLS
 
@@ -3005,7 +3005,7 @@ Thanks to their vast resources, and the immense power granted by their Warrants 
 
 Table 3–1: Colony Creation Costs
 
-Colony Type Creation Cost Research Mi ssion 1d5+2 P rofit Factor Mining and Industry 1d5+5 Profit Factor Ecclesiastical 1d5+3 Profit Factor Agricultural 1d5+4 Profit Factor
+Colony Type Creation Cost Research Mission 1d5+2 Profit Factor Mining and Industry 1d5+5 Profit Factor Ecclesiastical 1d5+3 Profit Factor Agricultural 1d5+4 Profit Factor
 
 In game terms, a Colony founded by contract is founded largely like any other Colony. While the work of drafting the colonial charter and setting the Objectives of the Colonial Endeavour is done by the backers, the heavy lifting of Mustering Resources and Founding the Colony still falls to the Explorers. Colonies founded by contract still cost the Rogue Trader a portion of his Profit Factor, as he is required to put some of his own resources at risk, to ensure that the Colony succeeds, but the Profit Factor cost is reduced by half. Of course, with the reduced risks of a Colony by contract come reduced rewards, and the Rogue Trader only receives one quarter (rounded up) of the total Profit Factor Value of the Colony. During the life of the Colony, the Rogue Trader can attempt to renegotiate the terms of the profitsharing arrangement with the backers, by entering into contract negotiations with them. This requires, at the very least, a Hard (–20) Commerce Test, and some good roleplaying. Success on the Commerce Test grants the Rogue Trader an additional point of the Profit Factor generated by the Colony, and an additional point for every Degree of Success, up to a maximum of half of the total Profit Factor Value of the Colony (rounded up).
 
@@ -3197,7 +3197,7 @@ Table 3–6: Representative Personalities
 
 Beloved: The Representative is a well-liked figure, and the colonists are less likely to rebel against a leader they like so 01–05 much. The Colony gains +1 Complacency while administrated by this individual.
 
-Military-Mi nd ed: Th e Representative i s focused on marti al matters, and has organi sed d efence plans and mili tia rotations 06–10 accordingly, with an emphasis on precision and logistics. The Colony gains +1 Order while administrated by this individual.
+Military-Minded: The Representative is focused on martial matters, and has organised defence plans and militia rotations 06–10 accordingly, with an emphasis on precision and logistics. The Colony gains +1 Order while administrated by this individual.
 
 Corrupt: The Colony seems to be profitable, but some of it what it makes ‘mysteriously’ keeps going missing. The Representative has reassuringly launched a thorough investigation—or so he says. The Colony gains +2 Productivity but suffers –1 Order while administrated by this individual.
 
@@ -3243,7 +3243,7 @@ Paranoid: The level of paranoia experienced by the Representative means that he 
 
 66–70
 
-Mad:Holding leng thy conversations with servo-skulls, wandering about in robes entirely unsuited to his station, or nominating his pet grox to his war-council, the Representative doesn’t always seem to be entirely right in the head. The Colony gains +1 Complacency, Piety, and Productivity and suffers –1d5 Order.
+Mad:Holding lengthy conversations with servo-skulls, wandering about in robes entirely unsuited to his station, or nominating his pet grox to his war-council, the Representative doesn’t always seem to be entirely right in the head. The Colony gains +1 Complacency, Piety, and Productivity and suffers –1d5 Order.
 
 71–75
 

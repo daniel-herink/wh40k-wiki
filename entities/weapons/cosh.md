@@ -3,7 +3,7 @@ title: "Cosh"
 slug: cosh
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-22
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -21,6 +21,6 @@ class: ["Melee"]
 
 ## Description
 
-This weapon consists of a short handle attached to a f lexible, weighted head that is usually wrapped in soft f ibre of some kind. This weapon (also known as a blackjack, smacker, sap, or any one of a thousand other colourful local terms) can be dramatically effective in knocking out a suspect if used correctly. Some planetary enforcers use these weapons, but they are more common amongst the kidnappers who feed the slave and vivisectionist trades on the major hive worlds. If this weapon is used in melee against an opponent who is Surprised (see page 187 of the Dark Heresy Core Rulebook), this weapon deals Fatigue instead of Wounds (reduced by Armour and Toughness).
+This weapon consists of a short handle attached to a flexible, weighted head that is usually wrapped in soft fibre of some kind. This weapon (also known as a blackjack, smacker, sap, or any one of a thousand other colourful local terms) can be dramatically effective in knocking out a suspect if used correctly. Some planetary enforcers use these weapons, but they are more common amongst the kidnappers who feed the slave and vivisectionist trades on the major hive worlds. If this weapon is used in melee against an opponent who is Surprised (see page 187 of the Dark Heresy Core Rulebook), this weapon deals Fatigue instead of Wounds (reduced by Armour and Toughness).
 
 _Source: DH1 Book of Judgement, p. 62_

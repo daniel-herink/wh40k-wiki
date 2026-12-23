@@ -752,5 +752,483 @@
   "page": 104,
   "heading": "the MagniR Runes (spaCe Wolves)",
   "display": "The Magnir Runes (Space Wolves)"
+ },
+ {
+  "slug": "dh1-the-inquisitor-s-handbook",
+  "name": "Sacristan Bolter",
+  "page": 188,
+  "heading": "Sacristan Bolt Pistol"
+ },
+ {
+  "slug": "dh1-the-inquisitor-s-handbook",
+  "name": "Aux GL",
+  "page": 175,
+  "heading": "Auxiliary Grenade Launcher"
+ },
+ {
+  "slug": "dh1-the-inquisitor-s-handbook",
+  "name": "Disposable ML",
+  "page": 175,
+  "heading": "Disposable Launcher"
+ },
+ {
+  "slug": "dh1-the-inquisitor-s-handbook",
+  "name": "Burst",
+  "page": 161,
+  "heading": "Anoxis Burst Pattern Flamer"
+ },
+ {
+  "slug": "dh1-the-inquisitor-s-handbook",
+  "name": "Heavy Crossbow",
+  "page": 94,
+  "heading": "Heavy Crossbow"
+ },
+ {
+  "slug": "dh1-the-inquisitor-s-handbook",
+  "name": "Iocanthos Blunderbuss",
+  "page": 94,
+  "heading": "Iocanthos Blunderbuss"
+ },
+ {
+  "slug": "dh1-the-inquisitor-s-handbook",
+  "name": "Nail Bomb",
+  "page": 123,
+  "heading": "Nail Bomb"
+ },
+ {
+  "slug": "dh1-the-inquisitor-s-handbook",
+  "name": "Duplus Ammo Clips",
+  "page": 179,
+  "heading": "Duplus Ammo Clips"
+ },
+ {
+  "slug": "dh1-the-inquisitor-s-handbook",
+  "name": "Civilian Relief Rations",
+  "page": 184,
+  "heading": "Civilian Relief Rations"
+ },
+ {
+  "slug": "dh1-the-inquisitor-s-handbook",
+  "name": "Counterseptic Drugs",
+  "page": 185,
+  "heading": "Counterseptics"
+ },
+ {
+  "slug": "dh1-the-inquisitor-s-handbook",
+  "name": "Cyber-Creature Upgrade",
+  "page": 143,
+  "heading": "Cyber-Creatures"
+ },
+ {
+  "slug": "dh1-the-inquisitor-s-handbook",
+  "name": "Psyber-Creature Upgrade",
+  "page": 144,
+  "heading": "Psy-Bonded Familiar"
+ },
+ {
+  "slug": "dh1-the-inquisitor-s-handbook",
+  "name": "Psyber-Lure (Implant)",
+  "page": 144,
+  "heading": "Psy-Bonded Familiar"
+ },
+ {
+  "slug": "rt-intothestorm",
+  "name": "Web Gun",
+  "page": 118,
+  "heading": "WEB PISTOL, WEBBER/WEB GUN, HEAVY WEBBER",
+  "display": "Web Pistol, Webber/Web Gun, Heavy Webber"
+ },
+ {
+  "slug": "rt-intothestorm",
+  "name": "Heavy Webber",
+  "page": 118,
+  "heading": "WEB PISTOL, WEBBER/WEB GUN, HEAVY WEBBER",
+  "display": "Web Pistol, Webber/Web Gun, Heavy Webber"
+ },
+ {
+  "slug": "rt-intothestorm",
+  "name": "Stasis Pod",
+  "page": 138,
+  "heading": "LOCKE-PATTERN STASISPOD",
+  "display": "Locke-pattern Stasis Pod"
+ },
+ {
+  "slug": "rt-intothestorm",
+  "name": "Travel Survival Kit",
+  "page": 139,
+  "heading": "RYBOTH TRAVELSURVIVALKIT",
+  "display": "Ryboth Travel Survival Kit"
+ },
+ {
+  "slug": "rt-intothestorm",
+  "name": "Warp Jump Pack",
+  "page": 141,
+  "heading": "TELEPORTATION PACK",
+  "display": "Teleportation Pack"
+ },
+ {
+  "slug": "rt-intothestorm",
+  "name": "‘Eavy Armor",
+  "page": 146,
+  "heading": "‘EAVY ARMOUR",
+  "display": "‘Eavy Armour"
+ },
+ {
+  "slug": "dh1-blood-of-martyrs",
+  "name": "Baptismal Hammer/Mace",
+  "page": 116,
+  "heading": "BAPtISmAl mAce",
+  "display": "Baptismal Mace"
+ },
+ {
+  "slug": "dh1-daemon-hunter",
+  "name": "Reliquary Blade",
+  "page": 70,
+  "heading": "ReliQuaRY sWoRd",
+  "display": "Reliquary Sword"
+ },
+ {
+  "slug": "dh1-the-radical-s-handbook",
+  "name": "Gil Filter",
+  "page": 157,
+  "heading": "Gill Filter"
+ },
+ {
+  "slug": "dh1-the-lathe-worlds",
+  "name": "Heavy Catalytic Mass Driver",
+  "page": 61,
+  "heading": "Catalytic Mass Driver Weapons"
+ },
+ {
+  "slug": "dh1-the-lathe-worlds",
+  "name": "C.A.T.",
+  "page": 69,
+  "heading": "C.A.T. (Cyber Altered Task) Unit"
+ },
+ {
+  "slug": "dh1-the-lathe-worlds",
+  "name": "Integrated Weapon Components",
+  "page": 59,
+  "heading": "INTEGRATED WEAPONS",
+  "display": "Integrated Weapons"
+ },
+ {
+  "slug": "dh1-apostasy-gambit-1-the-black-sepulchre",
+  "name": "Boneslivers",
+  "page": 15,
+  "heading": "Using the Dei-Phage’s Hand"
+ },
+ {
+  "slug": "dh1-apostasy-gambit-1-the-black-sepulchre",
+  "name": "Claw",
+  "page": 15,
+  "heading": "Using the Dei-Phage’s Hand"
+ },
+ {
+  "slug": "dh1-ascension",
+  "name": "Diresword",
+  "page": 208,
+  "between": [
+   "The diresword is both a weapon",
+   " Shimmershield The"
+  ]
+ },
+ {
+  "slug": "dh1-ascension",
+  "name": "Ripper Autopistol",
+  "page": 204,
+  "heading": "Ripper Autopistol"
+ },
+ {
+  "slug": "dh1-ascension",
+  "name": "Necrotic Beam",
+  "page": 210,
+  "between": [
+   "Little is known about this brutal weapon",
+   " Necrotic Lance The weapon"
+  ]
+ },
+ {
+  "slug": "dh2-enemies-without",
+  "name": "Integration Cannon",
+  "page": 45,
+  "heading": "(Theta-Pattern)",
+  "display": "Integration Cannon (Theta-Pattern)"
+ },
+ {
+  "slug": "rt-the-soul-reaver",
+  "name": "Agoniser Lash",
+  "page": 113,
+  "heading": "AGONISER",
+  "display": "Agoniser"
+ },
+ {
+  "slug": "rt-the-soul-reaver",
+  "name": "Agoniser Talon",
+  "page": 113,
+  "heading": "AGONISER",
+  "display": "Agoniser"
+ },
+ {
+  "slug": "rt-the-soul-reaver",
+  "name": "Xenohide Cloak",
+  "page": 115,
+  "heading": "XENOHIDE CLOTHING",
+  "display": "Xenohide Clothing"
+ },
+ {
+  "slug": "rt-the-soul-reaver",
+  "name": "Xenohide Tunic",
+  "page": 115,
+  "heading": "XENOHIDE CLOTHING",
+  "display": "Xenohide Clothing"
+ },
+ {
+  "slug": "ow-core-rulebook",
+  "name": "Calixian Infantryman's PCTD",
+  "page": 201,
+  "heading": "CALIXIAN INFANTRYMAN’S PORTABLE COMMUNICATIONS TRANSCRIPTION DEVICE",
+  "display": "Calixian Infantryman’s Portable Communications Transcription Device"
+ },
+ {
+  "slug": "rt-corerulebook",
+  "name": "Photo-scope",
+  "page": 135,
+  "heading": "Photo sIght",
+  "display": "Photo Sight"
+ },
+ {
+  "slug": "rt-corerulebook",
+  "name": "Preysense-scope",
+  "page": 135,
+  "heading": "PReYseNse sIght",
+  "display": "Preysense Sight"
+ },
+ {
+  "slug": "bc-core-rulebook",
+  "name": "Krz'at'tchal the Soulburner",
+  "page": 203,
+  "heading": "KRZ’AT’TCHAL",
+  "display": "Krz’at’tchal"
+ },
+ {
+  "slug": "dw-ritesofbattle",
+  "name": "Astartes Armoursbane Missile-Launcher",
+  "page": 138,
+  "heading": "“ARMOURBANE” MISSILE LAUNCHER",
+  "display": "“Armourbane” Missile Launcher"
+ },
+ {
+  "slug": "dh1-the-inquisitor-s-handbook",
+  "name": "Thurible",
+  "page": 194,
+  "starts_with": "Said to be rendered from a proscription"
+ },
+ {
+  "slug": "dh1-daemon-hunter",
+  "name": "Hellaxe",
+  "page": 103,
+  "starts_with": "The axes and swords carried by the servants of Khorne"
+ },
+ {
+  "slug": "rt-hostileacquisitions",
+  "name": "Microgrenade (Frag)",
+  "page": 52,
+  "starts_with": "A wonder of ages past, and still produced"
+ },
+ {
+  "slug": "rt-hostileacquisitions",
+  "name": "Microgrenade (Krak)",
+  "page": 52,
+  "starts_with": "A wonder of ages past, and still produced"
+ },
+ {
+  "slug": "rt-lure-of-the-expanse",
+  "name": "Wraithcannon",
+  "page": 133,
+  "starts_with": "Of all the weapons employed by the Eldar, the wraithcannon"
+ },
+ {
+  "slug": "dh2-enemies-beyond",
+  "name": "Animus Hammer",
+  "page": 43,
+  "between": [
+   "Animus Small of stature",
+   " Ebenus Also known"
+  ]
+ },
+ {
+  "slug": "dh2-enemies-beyond",
+  "name": "Sanctus Hammer",
+  "page": 44,
+  "between": [
+   "Sanctus Inquisitor Augustine",
+   " Tempus Completed"
+  ]
+ },
+ {
+  "slug": "dh2-enemies-beyond",
+  "name": "Tempus Hammer",
+  "page": 44,
+  "between": [
+   "Tempus Completed years",
+   " #### Nemesis Daemon Hammer"
+  ]
+ },
+ {
+  "slug": "dh2-enemies-beyond",
+  "name": "Ebenus Hammer",
+  "page": 43,
+  "between": [
+   "Ebenus Also known as",
+   " <!-- table"
+  ],
+  "also": [
+   [
+    44,
+    "As the only living member of the original assembly"
+   ],
+   [
+    44,
+    "An Ebenus hammer acts as a null rod"
+   ]
+  ]
+ },
+ {
+  "slug": "bc-tome-of-blood",
+  "name": "Buzza Bomb",
+  "page": 82,
+  "between": [
+   "A buzza bomb is a simple jar",
+   " Equally simple and effective"
+  ]
+ },
+ {
+  "slug": "bc-tome-of-blood",
+  "name": "Snappa Gun",
+  "page": 82,
+  "between": [
+   "Equally simple and effective is the snappa gun",
+   " #### Berin Ork Boy"
+  ]
+ },
+ {
+  "slug": "dh1-daemon-hunter",
+  "name": "Gatling Psilencer",
+  "page": 135,
+  "between": [
+   "The Dreadknight may mount two additional",
+   " • The Dreadknight may have a personal"
+  ]
+ },
+ {
+  "slug": "dh1-daemon-hunter",
+  "name": "Heavy Incinerator",
+  "page": 135,
+  "between": [
+   "The Dreadknight may mount two additional",
+   " • The Dreadknight may have a personal"
+  ]
+ },
+ {
+  "slug": "dh1-daemon-hunter",
+  "name": "Heavy Psycannon",
+  "page": 135,
+  "between": [
+   "The Dreadknight may mount two additional",
+   " • The Dreadknight may have a personal"
+  ]
+ },
+ {
+  "slug": "dw-markofthexenos",
+  "name": "Seeker Missile",
+  "page": 11,
+  "between": [
+   "Seeker missiles carried by Tau armoured vehicles",
+   " Because Pathfinders are adept"
+  ]
+ },
+ {
+  "slug": "dw-markofthexenos",
+  "name": "Kroot Bolt Thrower",
+  "page": 27,
+  "between": [
+   "More easily controlled Great Knarlocs",
+   " Imperial forces facing Great Knarlocs"
+  ]
+ },
+ {
+  "slug": "rt-intothestorm",
+  "name": "Meritech cannon",
+  "page": 118,
+  "between": [
+   "Created reportedly by",
+   " #### WEB PISTOL"
+  ],
+  "display": "Meritech Scatter-Cannon"
+ },
+ {
+  "slug": "rt-intothestorm",
+  "name": "Starflare",
+  "page": 117,
+  "heading": "STARFLARE ROUND",
+  "display": "Starflare Round"
+ },
+ {
+  "slug": "dh1-apostasy-gambit-1-the-black-sepulchre",
+  "name": "Scapula IV",
+  "page": 33,
+  "starts_with": "The Scapula IV Highlander Penetrator Excel"
+ },
+ {
+  "slug": "dh1-the-inquisitor-s-handbook",
+  "name": "with Impellor",
+  "page": 166,
+  "between": [
+   "Some Selenite suits are fitted",
+   " #### Void Rounds"
+  ]
+ },
+ {
+  "slug": "dw-ritesofbattle",
+  "name": "Razorweb Ammo",
+  "page": 141,
+  "heading": "RAZOR-WEB",
+  "display": "Razor-web"
+ },
+ {
+  "slug": "dw-markofthexenos",
+  "name": "Broadside Railgun",
+  "page": 12,
+  "between": [
+   "The primary weapon system carried by the Broadside",
+   " In addition to the twin railguns"
+  ]
+ },
+ {
+  "slug": "dh1-ascension",
+  "name": "Necrotic Lance (Ranged)",
+  "page": 210,
+  "between": [
+   "The weapon of a Slaugth Intendent",
+   " Shroud Armour"
+  ]
+ },
+ {
+  "slug": "dh1-ascension",
+  "name": "Necrotic Lance (Melee)",
+  "page": 210,
+  "between": [
+   "The weapon of a Slaugth Intendent",
+   " Shroud Armour"
+  ]
+ },
+ {
+  "slug": "dw-ritesofbattle",
+  "name": "Hopper Mine",
+  "page": 137,
+  "heading": "LEAPER MINE",
+  "display": "Leaper Mine",
+  "note": "by inference: the p148 table has a Hopper Mine and no Leaper Mine; the text has a Leaper Mine and no Hopper Mine"
  }
 ]

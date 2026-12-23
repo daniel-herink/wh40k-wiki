@@ -2294,7 +2294,7 @@ The following characters make up the primary cast of Twilight Crusade. These men
 
 #### Inquisitor Silberthorne
 
-Born on Malfiin the Calixis Sector, the man who would one day become Inquisitor Uriah Silberthorne began life as little more than a street thug. Running with the gang-clans of Malfi’s underhive—at the time, bearing the name Nihilus Wolfe—the future Inquisitor was just another stubjack in a sea of killers, racketeers, and would-be kingpins. The complex and labyrinthine political system of the sub-sector capital meant very little to him in his early years, but it was to become the crucible of his rebirth.
+Born on Malfi in the Calixis Sector, the man who would one day become Inquisitor Uriah Silberthorne began life as little more than a street thug. Running with the gang-clans of Malfi’s underhive—at the time, bearing the name Nihilus Wolfe—the future Inquisitor was just another stubjack in a sea of killers, racketeers, and would-be kingpins. The complex and labyrinthine political system of the sub-sector capital meant very little to him in his early years, but it was to become the crucible of his rebirth.
 
 During a botched raid against a rival gang-clan, Silberthorne was abandoned by his fellows and left to his fate. What the gang did not realise was the vault they had been attempting to penetrate belonged to the Karskt family, one of Malfi’s most sinister and vicious noble houses. The rival gang-clan had been employed to provide security while House Karskt moved some sensitive materials down hive and away from the prying eyes and greedy fingers of its fellow noble houses.
 

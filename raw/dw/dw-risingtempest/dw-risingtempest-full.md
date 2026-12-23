@@ -705,27 +705,27 @@ The results of the conflict are grim if the Battle-Brothers do not intervene. Ho
 
 <!-- page 34 -->
 
-Ta ble 1–2: Kil l- te am’s Effec t on the Uprising
+Table 1–2: Kill- team’s Effect on the Uprising
 
-Turn ing Points Won Ba ttle -Brother s Suppor t Straine’s Me n Battle -Brothers Support th e Bl ack Zone
+Turning Points Won Battle -Brothers Support Straine’s Men Battle -Brothers Support the Black Zone
 
-The de serter s are cut down by the Impe rial Guar d. Those who don’t die in battle are ex ecut ed as tr aitors.
+The deserters are cut down by the Imperial Guard. Those who don’t die in battle are executed as traitors.
 
 0
 
-The Imperial Guard are overwhelmed by the rebe llio us ho rde. The Black Zone’s troops suffer mass ive casual ties an d the mutineers gain control of the Achi lian Bas ti on.
+The Imperial Guard are overwhelmed by the rebe llio us horde. The Black Zone’s troops suffer massive casualties and the mutineers gain control of the Achilian Bastion.
 
-The Imperial Guard repel the refugees, but the cost in 1 Sa me as above. lives is high. The Black Zone’s troops are vas tl y deplet ed.
+The Imperial Guard repel the refugees, but the cost in 1 Same as above. lives is high. The Black Zone’s troops are vastly depleted.
 
-The refugees manage to overcome the Black Zone’s defences, but the cost in lives is high on both sides. Only one in four deserters survives, and the Bl ack Zone ’s troops are vastly depleted.
+The refugees manage to overcome the Black Zone’s defences, but the cost in lives is high on both sides. Only one in four deserters survives, and the Black Zone ’s troops are vastly depleted.
 
 2
 
-De spite al l odds, the mu ti neers’ victory is swift an d de cisi ve . The majority of them survive an d many Imperial Guards me n are taken prisoner.
+De spite all odds, the mutineers’ victory is swift and decisive . The majority of them survive and many Imperial Guardsmen are taken prisoner.
 
 3
 
-Se ei ng the Angels of Death suppo rt the deserters sh akes the Imper ial Gu ar ds men’s resolve too badl y fo r even the Com missars to sp ur the m on. They surrend er to the Adeptus Astartes aft er onl y a short batt le .
+Seeing the Angels of Death support the deserters shakes the Imperial Guardsmen’s resolve too badly for even the Commissars to spur them on. They surrender to the Adeptus Astartes after only a short battle .
 
 4+
 
@@ -737,11 +737,11 @@ If the Battle-Brothers participate in the combat, the outcome is no longer certa
 
 The Black Zone’s autocannons have a devastating effect on the un-armoured army of deserters, and they quickly try to take control of these large guns. There are three gun emplacements facing the direction of the siege. They are in a line along the top of the wall, with one emplacement every 40 metres. At each emplacement there is one autocannon manned by 2 Imperial Guardsmen, facing 1 Magnitude 30 Horde of Deserter Guardsmen. If opposed by the Kill-team, the gunners split their shots between
 
-The deserters are cut down by the Imperial Gua rd. The rebels’ corpses litter the ramparts of the Black Zon e.
+The deserters are cut down by the Imperial Guard. The rebels’ corpses litter the ramparts of the Black Zone.
 
-The Black Zone’s defences are almost perfect. Fe w Gu ar dsme n are lost and Straine’s men quickly retreat ba ck to Four Pillars. (However, Ebongr ave intend s to ex ec ute the surviv ing mutine ers as trait ors. )
+The Black Zone’s defences are almost perfect. Few Guardsmen are lost and Straine’s men quickly retreat back to Four Pillars. (However, Ebongrave intends to execute the surviving mutineers as traitors. )
 
-Same as above, except Ebongr ave is so impressed by the Kill-team’ s interventi on that he asks them to decide the fate of the deserters.
+Same as above, except Ebongrave is so impressed by the Kill-team’ s intervention that he asks them to decide the fate of the deserters.
 
 one Battle-Brother and the Horde each Round (the Horde attacks all adjacent enemies as normal). The victor is the side that survives. The autocannons have the following profile: (120m; –/–/10; 3d10+5 I; Pen 5; Clip: 200; Rld: 2 Full; Tearing, Unreliable)
 
@@ -791,15 +791,15 @@ The Tau still need access to the Javar Ward, which means they still need to capt
 
 Regardless of the outcome, the New Attempt encounter serves as a story transition leading the Battle-Brothers to the Javar Ward. This allows the GM a great deal of control over the Mission’s pacing. Some players may enjoy turning over every stone and experiencing every encounter before the climax on Spite—in which case the GM can reserve A New Attempt for if they get stuck. Other groups may not be interested in politics and extensive investigations; in this case the GM can launch the A New Attempt much sooner. It is entirely possible for the Battle-Brothers to find the Tau at the Javar Ward through their own investigations. In this case, the abduction attempt becomes unnecessary to the flow of the story—but not to the Tau. The GM can then use it as an optional encounter if he wants to add more combat.
 
-Ta bl e 1– 3: Action and Reacti on
+Table 1– 3: Action and Reaction
 
-Prer equi site Event Encoun ter Triggered Lear ni ng the location of the Ta u Sympathi sers (an d ch oosing to purs ue them)
+Prerequisite Event Encounter Triggered Learning the location of the Tau Sympathisers (and choosing to pursue them)
 
-Cold ma nn ’s Con duit
+Coldmann ’s Conduit
 
-Breaching the Arrest of Captain Essiter Se pulchre A New At tempt, supporting Vann in the
+Breaching the Arrest of Captain Essiter Sepulchre A New Attempt, supporting Vann in the
 
-Op erat ion Ae gis
+Operation Aegis
 
 Politics of Succession or in Four Pillars Uprising
 
@@ -825,41 +825,41 @@ you I send for or Jorge. , Confess rotect you mperor p God-E May the ths in the 
 
 <!-- page 38 -->
 
-Table 1-4: Through the Und erground
+Table 1-4: Through the Underground
 
-Roll Resu lt
+Roll Result
 
-Fa ctorum Floor: The tunne l opens into a manufactorum floo r. The shriek of cutting blades and the hiss of metal presses fill s the air. Make Ch allenging (+0) Tough ness Tests to avoid bein g slow ed by the intens e nois e and heat in the environment.
+Fa ctorum Floor: The tunnel opens into a manufactorum floor. The shriek of cutting blades and the hiss of metal presses fills the air. Make Challenging (+0) Toughness Tests to avoid being slow ed by the intense noise and heat in the environment.
 
 1
 
-Merchant Res id en ce: Th e Sympathiser climbs out of a grat e into the large subterranean residence of a Javar Prim e merchant. The opulent ap artments are a maze of wel l-de co rated chambers and the chase is ce rt ai n to st artl e severa l liveri ed servants. Mak e Op posed Ch allenging (+0) Perception Tests as the Symp at hiser trie s to locate an exit point fr om the house.
+Merchant Residence: The Sympathiser climbs out of a grate into the large subterranean residence of a Javar Prime merchant. The opulent apartments are a maze of well-decorated chambers and the chase is certain to st artle several liveri ed servants. Make Opposed Challenging (+0) Perception Tests as the Sympathiser tries to locate an exit point from the house.
 
 2
 
-Worker Res iden ce: The tunnel connects to matrixed apartments where the working cl ass live. The hab has grids of hal lway s wi th small, identi cal rooms attached. The Sympathiser tries to convince the resident s to hide hi m. Make Opposed Challenging (+0) Awareness vs. Charm Tests.
+Worker Residence: The tunnel connects to matrixed apartments where the working class live. The hab has grids of hallways with small, identical rooms attached. The Sympathiser tries to convince the residents to hide him. Make Opposed Challenging (+0) Awareness vs. Charm Tests.
 
 3
 
-Wa rehouse: The refugee dashes through a large warehouse. As he goes, he knocks over large stacks of heavy cr ates and topp les precar io usly -b alanced palettes. The Battle-Brother makes a Very Hard (–30) Strength Test to quickl y mo ve the obs tacles aside . Ad d his Degrees of Success to, or subtract his Degrees of Failure from, his pursui t total.
+Warehouse: The refugee dashes through a large warehouse. As he goes, he knocks over large stacks of heavy crates and topp les precariously -balanced palettes. The Battle-Brother makes a Very Hard (–30) Strength Test to quickly move the obstacles aside . Add his Degrees of Success to, or subtract his Degrees of Failure from, his pursuit total.
 
 4
 
-Flea Marke t: The passage opens into cluttered rows of tables covered in questionable food and low- quality go ods. Make 5 an Op posed Chal leng in g (+ 0) Awareness vs. Shadowing Test as the Sympathiser attempts to get lost in the cr owd.
+Flea Market: The passage opens into cluttered rows of tables covered in questionable food and low- quality goods. Make 5 an Opposed Challenging (+ 0) Awareness vs. Shadowing Test as the Sympathiser attempts to get lost in the crowd.
 
-Shanty Tow n: The pipe emerges in the middl e of sever al dilapidated, ma ke shift dwellings. Make Opposed 6 Chal lenging (+0) Awareness vs. Silent Moves Tests.
+Shanty Town: The pipe emerges in the middle of several dilapidated, makeshift dwellings. Make Opposed 6 Challenging (+0) Awareness vs. Silent Moves Tests.
 
-Crumbling Pi pes: The ch ase ente rs a str et ch of pipes th at are loose and rusty. Footing is treacherous and both the re fugee an d the Battle-Broth er have to mov e carefully or fall. Make Oppo sed Challenging (+0) A gility or Acro batics Tests .
+Crumbling Pipes: The chase enters a stretch of pipes that are loose and rusty. Footing is treacherous and both the refugee and the Battle-Brother have to move carefully or fall. Make Opposed Challenging (+0) Agility or Acrobatics Tests .
 
 7
 
-St ra ight away: The pipe continues in a straight line without any side passages. With his supe rior speed, the 8 Batt le-Brother is able to ga in on the Sympat hiser. Add one Degree of Success to the Battle-Brother’s tot al.
+Straight away: The pipe continues in a straight line without any side passages. With his superior speed, the 8 Battle-Brother is able to gain on the Sympathiser. Add one Degree of Success to the Battle-Brother’s total.
 
-Machin er y In terior: The Battle-Br other dr ops after the Sympathiser into the spi nn ing co gs and zigzagg ing platforms of a gia nt machine. Ma ke Challenging (+0) Intelligence Tests to find an expedient wa y through th e ma chine’ s metal heart.
+Machinery Interior: The Battle-Brother drops after the Sympathiser into the spinning cogs and zigzagg ing platforms of a giant machine. Make Challenging (+0) Intelligence Tests to find an expedient way through the machine’ s metal heart.
 
 9
 
-Vermin Nest: The Sympat hi se r’ s flig ht hits an abrupt dead end, but aggressi ve car rion vermi n have made a la rge ne st her e. If the Battle-Broth er chooses to fight the Magnit ud e 20 Horde of Carrion Fe eders, he can captur e hi s quarry alive . Otherwise the hung ry vermin devour the Sympathis er . (They have no interest in the Space Mari ne as lo ng as he is in sea led armour.)
+Vermin Nest: The Sympathiser’ s flig ht hits an abrupt dead end, but aggressive carrion vermin have made a large nest here. If the Battle-Brother chooses to fight the Magnitude 20 Horde of Carrion Fe eders, he can capture his quarry alive . Otherwise the hung ry vermin devour the Sympathiser . (They have no interest in the Space Marine as long as he is in sealed armour.)
 
 0
 
@@ -909,35 +909,35 @@ Both above and below, the city is out of control. If the Battle-Brothers enter i
 
 <!-- page 40 -->
 
-Opti on Action Type Ef fe ct
+Option Action Type Effect
 
-Le ap from Wa ll Fr ee Act io n†
+Leap from Wall Free Action†
 
 Abseil Down Full Move
 
-Any charac ter wh o begi ns against the wall face can mov e hi s Full Move in any
+Any character who begins against the wall face can move his Full Move in any
 
-horizont al direction as a Free Action by pushing off the wall. However, he
+horizontal direction as a Free Action by pushing off the wall. However, he
 
-auto matically swings back against the wall at the be ginning of his Tur n. If he
+automatically swings back against the wall at the beginning of his Turn. If he
 
-is engaged in me lee at the time, this co unts as a Disengage action (but it is still a Fr ee Actio n). He must make an Ordina ry (+1 0) Agi lity Tes tor only be able to take a Half Action that Turn from the impact.
+is engaged in melee at the time, this counts as a Disengage action (but it is still a Free Action). He must make an Ordinary (+1 0) Agility Tes tor only be able to take a Half Action that Turn from the impact.
 
-Move 5 met res down per Round; 10 with a succes sful Chal le nging (+0) Agility Test(see abseiling rules on page 20 6 of theDE ATHWATCH Co re Rulebook).
+Move 5 metres down per Round; 10 with a successful Challenging (+0) Agility Test(see abseiling rules on page 20 6 of theDE ATHWATCH Core Rulebook).
 
-A character can use his climbing gear to raise his vertical height by up to his As ce nd Up Full Move Full Move distance as a Full Action.
+A character can use his climbing gear to raise his vertical height by up to his Ascend Up Full Move Full Move distance as a Full Action.
 
-A char acter can move horizontally up to his Full Move distance by Si dle Full Move hu gging the cavern wall.
+A character can move horizontally up to his Full Move distance by Si dle Full Move hu gging the cavern wall.
 
-Leap ing Charge Fu ll Move
+Leap ing Charge Full Move
 
-A character ca n use a combination of the above methods to Charge an
+A character can use a combination of the above methods to Charge an
 
-opponent who se total distance (add vertical and horizontal distance together )
+opponent whose total distance (add vertical and horizontal distance together )
 
 is within his Charge range. He gains the normal bonuses for Charging.
 
-†Lea p fr om Wall can be combi ned with Abs eiling Down or Ascending Up, but not with the other Movement Options while Su spen ded.
+†Leap from Wall can be combined with Abseiling Down or Ascending Up, but not with the other Movement Options while Suspended.
 
 The walkway in front of the Bronze Forest has become slick with blood. Its namesake forest is no more. In its place, creaking amalgams of the metal statues wade through the carnage like angry giants. Their razor-sharp appendages flash with reflections of the unholy light as they reap through the frantic crowd.
 
@@ -959,13 +959,13 @@ The alien ruins lie on the northwest side of the forbidden caverns. The gaping e
 
 Table 1- 6: Tau Progress at the Seal
 
-St ate of Progr ess When th e Ba ttle-Brothers Arrive Sounds of Excavati on Th e Ta u try and fail to ab duct an officer, or th e Ba ttle-B roth er s wa it for other s to locat e the Javar Ward . In eit he r ca se , the Vengeance Sept must be ab le to re ach Bl ount or En gins eer Aesoph.
+State of Progress When the Battle-Brothers Arrive Sounds of Excavation The Tau try and fail to abduct an officer, or the Battle-Brothers wait for others to locate the Javar Ward . In either case , the Vengeance Sept must be able to reach Blount or Enginseer Aesoph.
 
-Dete rmining Factor
+Determining Factor
 
-The Kill-team captures a Vengeance Sept me mb er before an ab duct ion can be att em pted, or the Killte am removes all possi bl e avenue s fo r opening the Se al (thwart abduc tion, remo ve Blo unt and Magos Aeso ph’s sch ematic s from the Vengeance Sept’s reach).
+The Kill-team captures a Vengeance Sept member before an abduction can be attempted, or the Killteam removes all possible avenues for opening the Seal (thwart abduction, remove Blount and Magos Aesoph’s schematics from the Vengeance Sept’s reach).
 
-Th e Ta u succes sf ully abduct an officer.
+The Tau successfully abduct an officer.
 
 You stand in a titan-sized corridor hewn from foreign stone. The smooth walls are cut from a glossy obsidian. Dark reflections dance on the stone’s surface, but they bear no resemblance to the shapes or light in the cavern. At seemingly random heights and intervals, twining extrusions jut from the walls. Each one resembles a shape that the mind cannot quite complete.
 
@@ -979,17 +979,17 @@ A large disc is set back at the end of the tunnel, with a retracted set of locks
 
 Unless the Battle-Brothers hide and wait for this process to complete—in which case, see the details of the open Javar Gate on page 41—their arrival triggers a massive combat. The remaining
 
-Java r Ward opened; in th e proc ess of opening Jav ar Gate.
+Javar Ward opened; in the process of opening Javar Gate.
 
-Cease around the time the Battle- Brothe rs fac e the Stealth suits.
+Cease around the time the Battle- Brothers face the Stealth suits.
 
 Javar Ward and Gate still closed.
 
-Cease ar ound the time the Ba ttle - Brothers face the Stealth suits.
+Cease around the time the Battle - Brothers face the Stealth suits.
 
-Javar Ward and Gate opened before the Battle- Brothers arrive (The Opened Ward enc ounter).
+Javar Ward and Gate opened before the Battle- Brothers arrive (The Opened Ward encounter).
 
-Have ceased by the time the Killteam reaches Platform 18-Del ta.
+Have ceased by the time the Killteam reaches Platform 18-Delta.
 
 Fire Warriors form a Horde of Magnitude 25. Command has been left with a Shas’Ui, or Fire Warrior veteran. If the Kill-team is large or advanced in Rank, the GM may wish to equip the Shas’Ui with a Crisis Battlesuit to create more of a challenge. This uses the profile for a Tau Commander on page 365 of the DEATHWATCH Core Rulebook, but with WS 30, BS 40, and none of the Commander’s special rules. Otherwise the Shas’Ui fights as part of the Horde. Additionally, there are the two Great Knarlocs with which the Battle-Brothers must contend. As the fight rages on, the warp junction continues to grow thinner and more translucent. A dark silhouette takes shape on the other side. Towards the end of the battle (or sooner if one of the characters explicitly targets the junction), a stray shot (from the Tau or the Battle-Brothers—GM’s option) shatters the fragile barrier. Read or paraphrase the following:
 
@@ -1225,19 +1225,19 @@ Table 2–1: Intel About Eleusis
 
 D eg re es of Success Information
 
-Eleusis is the primary seat of Ecclesiar chy powe r in the Jericho Reach, dr iven by th e Ad eptu s Mi nistorum of fici als wh o came with the Cr usade. It is also right in Hive Fl eet Dagon’ s path, al th ough the Tyr anid s have yet to assault it. The Deathw at ch has been concer ned about the abilit y of Eleusis to defe nd its el f should Hiv e Fl ee t Dagon de scend upon it. There is no love lost between the Adeptus Ministo rum and the Spac e Marine s, but the Death wa tch re co gnises tha t the fa ll of such a culturally important worl d wo uld not be good for Im pe rial morale.
+Eleusis is the primary seat of Ecclesiarchy power in the Jericho Reach, driven by the Adeptus Ministorum of fici als who came with the Crusade. It is also right in Hive Fleet Dagon’ s path, although the Tyranids have yet to assault it. The Deathwatch has been concerned about the ability of Eleusis to defend itself should Hive Fleet Dagon descend upon it. There is no love lost between the Adeptus Ministorum and the Space Marines, but the Deathwatch recognises that the fall of such a culturally important world would not be good for Imperial morale.
 
 0
 
-As abo ve, and: While Eleusis has been a shrine world since the days of the Jer icho Sector, it wa s co mpletely over run wi th followe rs of the Dark Gods. The Crusade pur ged the planet in 805. M41, and still have much recons truction to do. The most powerful figure on the planet is Cardinal Llorus.
+As above, and: While Eleusis has been a shrine world since the days of the Jericho Sector, it was completely over run with followers of the Dark Gods. The Crusade purged the planet in 805. M41, and still have much reconstruction to do. The most powerful figure on the planet is Cardinal Llorus.
 
 1
 
-As above, and: Several religious factions are vying to shape the future of Eleus is, mainly by controllin g how the planet’s cities are reconstructed. One of the Cardinal’s riv als is an Abbey of Adept a So rorita s that has be en on the planet since before it was cleansed.
+As above, and: Several religious factions are vying to shape the future of Eleusis, mainly by controlling how the planet’s cities are reconstructed. One of the Cardinal’s rivals is an Abbey of Adepta Sororitas that has been on the planet since before it was cleansed.
 
 2
 
-As above, and: Cardinal Llorus is at odds with the Adepta Sororitas on the planet over hi s desire to pr ov e the might of the God-Emperor’s righteousness by cleansing and reclaiming the corrupted survivors of th e previous purge. Many in the Deathwatch believed that the planet displayed signs of a va nguard organ ism infestation close to two years ago. However, this information is now in doub t, as the Ty ra nid pr esence seem to have diminished in the intervening time.
+As above, and: Cardinal Llorus is at odds with the Adepta Sororitas on the planet over his desire to prove the might of the God-Emperor’s righteousness by cleansing and reclaiming the corrupted survivors of the previous purge. Many in the Deathwatch believed that the planet displayed signs of a vanguard organism infestation close to two years ago. However, this information is now in doubt, as the Tyranid presence seem to have diminished in the intervening time.
 
 3
 
@@ -1455,7 +1455,7 @@ The Battle-Brothers are left a total of 4 stealth suits in active stealth mode. 
 
 Resolves in Strategic Phase 1. Fire Warriors and Kroot scale the wall near the Athenaeum, and move into the building. Only a handful of Battle Sister holds this location, and without intervention the xenos quickly overrun it. In the brief fight inside, the pulse weapons start several fires that consume a great many of the ancient texts, tomes that could have helped the Battle-Brothers learn more about the Ghanathaar. If the Battle-Brothers are present to win the Turning Point: Deflect the Horde. below, they can stop the aliens from ever getting inside.
 
-#### Turning Point: Def lect the Horde
+#### Turning Point: Deflect the Horde
 
 If the Battle-Brothers are present they can intercept the attackers: a Magnitude 40 Horde of Fire Warriors and a Magnitude 30 Horde of Kroot. To save the building, all the Kill-team needs to do is Break the Hordes. The remaining individuals move in towards the Wall of the Restless Dead either once they are broken, or once they secure the Athenaeum.
 
@@ -1483,13 +1483,13 @@ Resolves in Strategic Phase 4. This pivotal location is a choke point that the v
 
 <!-- page 68 -->
 
-Table 2– 2: Add itions to the Dive rged Lake
+Table 2– 2: Additions to the Diverged Lake
 
-Batt le Sit e If Sis te rs Won If Tau Won
+Battle Site If Sisters Won If Tau Won
 
-Loya l Fa lls 2 Se raphim (Attack Value 8 total) 2 Magnit ude 30 Kroot Horde s (Att ack Value 8 tota l)
+Loyal Falls 2 Seraphim (Attack Value 8 total) 2 Magnitude 30 Kroot Hordes (Attack Value 8 total)
 
-2 Magnitude 30 Fir e Warrior Hordes (At tack Wall of Rest le ss Dead 2 Retrib utors (Attack Value 8 total) Value 12 total)
+2 Magnitude 30 Fire Warrior Hordes (Attack Wall of Restless Dead 2 Retributors (Attack Value 8 total) Value 12 total)
 
 sides is 5 or less, there is a stalemate and neither side makes progress. If one side exceeds the other’s total by 6 or more, that side is the victor and their forces move up to Javar’s Watch.
 
@@ -1613,11 +1613,11 @@ At this point, the Game Master should have the members of the Kill-team make a n
 
 <!-- page 74 -->
 
-Table 3–1: Training En coun ters
+Table 3–1: Training Encounters
 
-Roll Encoun te r 1 Nothing.
+Roll Encounter 1 Nothing.
 
-Two Kr oo t Ca rnivor es lea di ng a pack of Kroot Hounds. The Kroot Hound s ar e cons ider ed a magnitude 10 2 Horde. 3 A hu nting pa rty of 1d1 0 Kroot Carnivores accompani ed by 1d5 Kroot Hounds . 4 A Ma gn itud e 10 Horde of Kroot Carnivores led by a Kr oot Sh aper . 5 A Magn itude 20 Hor de of Kroot Carnivores led by a Kroot Shaper and accompanied by 1d 10 Kroot Hound s
+Two Kroot Carnivores leading a pack of Kroot Hounds. The Kroot Hounds are considered a magnitude 10 2 Horde. 3 A hunting party of 1d1 0 Kroot Carnivores accompanied by 1d5 Kroot Hounds . 4 A Magnitude 10 Horde of Kroot Carnivores led by a Kroot Shaper . 5 A Magnitude 20 Horde of Kroot Carnivores led by a Kroot Shaper and accompanied by 1d 10 Kroot Hounds
 
 constant chatter of unseen animals, the screech of birds, and the incessant buzzing of insects. Occasional violent rainstorms lash through the jungle canopy, soaking the Kill-team and reducing visibility to mere metres. While much of the actual flora and fauna of the training area appears to be relatively benign, at least to the Battle-Brothers themselves, constant harassment by the Kroot make for a challenging and quite dangerous training simulation indeed. While in the jungle, the Kill-team suffers the effects of moving alternately through mud, dense underbrush, shallow water, and darkness, with all the inherent penalties that come with those hazards as outlined on page 206 of the DEATHWATCH Core Rulebook. After an appropriate amount of time in the Hunting Grounds, the Game Master should read the following passage aloud to the Kill-team:
 
@@ -1665,17 +1665,17 @@ Once they finish their conversation with the Master of the Vigil, the Kill-team 
 
 <!-- page 77 -->
 
-Table 3–2: Mechani cu s Da ta
+Table 3–2: Mechanicus Da ta
 
-Degr ee s of Succ es s Data Rev ea le d 1 Th e re port dea ls wit h the study of some manner of archeotech item discover ed by the Mechanicus on Imbru.
+Degrees of Success Data Revealed 1 The report deals with the study of some manner of archeotech item discovered by the Mechanicus on Imbru.
 
-The ar tefact appea rs to either control or mani pu late the Warp in some fashio n, likely locali sed tr avel or 2 commun icat ion.
+The artefact appears to either control or manipulate the Warp in some fashion, likely locali sed travel or 2 communication.
 
-The tone of the re port and many of the notes conta ined within gi ve the impre ssio n that the research bei ng don e on the artefact is both dang erous and unsanction ed by the Me ch anicus leadership on Imbru.
+The tone of the report and many of the notes contained within give the impression that the research being done on the artefact is both dangerous and unsanction ed by the Mechanicus leadership on Imbru.
 
 3
 
-Whoe ver wrote the report contained in the data packet was experiment ing on one of the de adly Jav ar Gates scattered thro ug ho ut the Jericho Reach. The resear ch was incre dibly risky, fol lo wi ng none of th e pres crib ed rituals set down by the Priesthood of Mars, and was kept secret from all bu t a fe w coconspirators. The Javar Gate upon which the experiments were run is hidd en deep in the bowels of the Me chanicus Forge on the lost world of Imbru. See page 77.
+Whoe ver wrote the report contained in the data packet was experiment ing on one of the deadly Javar Gates scattered throughout the Jericho Reach. The research was incredibly risky, following none of the pres crib ed rituals set down by the Priesthood of Mars, and was kept secret from all but a few coconspirators. The Javar Gate upon which the experiments were run is hidden deep in the bowels of the Mechanicus Forge on the lost world of Imbru. See page 77.
 
 4 or more
 
@@ -1765,45 +1765,45 @@ At this point, the situation has become dire indeed, and the Kill-team is called
 
 <!-- page 84 -->
 
-Ta bl e 3–3: Shi p Encounters
+Table 3–3: Ship Encounters
 
-Roll En coun ter
+Roll Encounter
 
-A numb er of arme d chap ter serfs going about the bu sine ss of sw eeping a porti on of th e ship. Th ey constitute a 1- 3
+A number of armed chapter serfs going about the business of sweeping a portion of the ship. They constitute a 1- 3
 
-Ma gnitud e 10 Horde , an d use the Security Team Me mber profile as foun d in the NPC Index.
+Magnitude 10 Horde , and use the Security Team Member profile as found in the NPC Index.
 
-The Kill-team encounte rs a sin gle Plaguebe arer, bl oody to the wais t, standing among the mutilated remains of 4 a gr oup of chapter serfs .
+The Kill-team encounters a single Plaguebearer, bloody to the waist, standing among the mutilated remains of 4 a group of chapter serfs .
 
-The Ki ll-tea m ente rs a large darkened compartmen t. As they ent er, the lights come on automatic ally, re vealing
+The Kill-team enters a large darkened compartment. As they enter, the lights come on automatically, revealing
 
-a Ma gnitude 30 Hor de of Nurgling s, who all tur n simultaneously toward the Kill-team and scream with eerie joy before the y swar m.
+a Magnitude 30 Horde of Nurglings, who all turn simultaneously toward the Kill-team and scream with eerie joy before they swarm.
 
 5
 
-The rema in s of a number of armed chapter serfs are strewn about the passage. The bodies have been hacked to
+The remains of a number of armed chapter serfs are strewn about the passage. The bodies have been hacked to
 
-pi eces , their in testines draped fr om ove rhead pipes and cables, and the walls and floor painted with their blood
+pieces , their in testines draped from overhead pipes and cables, and the walls and floor painted with their blood
 
 6
 
-an d bi le. Three sets of bloody footprints lead away from the carnage in the direction in which the Kil l-team is travelling. The scene has a Fear Rating of 1.
+and bi le. Three sets of bloody footprints lead away from the carnage in the direction in which the Kill-team is travelling. The scene has a Fear Rating of 1.
 
-The sound of gunfire draws the attention of the Kill-team. Investigating, they find a Magnitude 10 Hor de of
+The sound of gunfire draws the attention of the Kill-team. Investigating, they find a Magnitude 10 Horde of
 
-ar med chapter serfs figh ting a Magnitude 30 Horde of Nurglings in a passage. It is immediately clear that the se curity tea m is about to be overrun by the daemons.
+armed chapter serfs figh ting a Magnitude 30 Horde of Nurglings in a passage. It is immediately clear that the security team is about to be overrun by the daemons.
 
 7
 
-A lone Dea thwatch Battle-Brother of the Ultramarines in mangled power armour, one of Brother Aleksandr’s
+A lone Deathwatch Battle-Brother of the Ultramarines in mangled power armour, one of Brother Aleksandr’s
 
-As tartes secur ity forces , hang s impaled on an iron beam. On the brink of death, he gives the Kill-te am an
+Astartes security forces , hangs impaled on an iron beam. On the brink of death, he gives the Kill-team an
 
-ac coun t of his kil ler, a creature th at mat ch es the description of neither a Nurgling nor a Plaguebearer, then passes awa y. A Ch allenging (+0) Per cept ion Test reveals an unnameable stench lingering around the Battle- Br other and the comp ar tment in which he was foun d. 9 The Ki ll-team comes upon a group of fo ur Plaguebearers, who immediately attack.
+account of his killer, a creature that matches the description of neither a Nurgling nor a Plaguebearer, then passes away. A Challenging (+0) Perception Test reveals an unnameable stench lingering around the Battle- Brother and the compartment in which he was found. 9 The Kill-team comes upon a group of four Plaguebearers, who immediately attack.
 
 8
 
-The Ki ll-tea m crosses a catwalk above a ma ssive cargo hold. Beneath them, a Magnitude 55 Horde of 10 Nurglings gibber and scream for thei r blood.
+The Kill-team crosses a catwalk above a massive cargo hold. Beneath them, a Magnitude 55 Horde of 10 Nurglings gibber and scream for their blood.
 
 at least one encounter with the daemonic intruders to get a taste of things to come. For each deck crossed, roll on Table 3–3: Ship Encounters to determine the nature of the encounter. Once the Kill-team reaches the security centre to which they were summoned, read the following section aloud:
 
@@ -1895,67 +1895,67 @@ The Iron Warriors of Warsmith Zhorisch’s retinue patrol here as well, corrupt 
 
 <!-- page 90 -->
 
-Ta ble 3–4: Encounters in the Maz e
+Table 3–4: Encounters in the Maze
 
-Roll En co unter
+Roll Encounter
 
-Dead End : The Ki ll -tea m’ s pr og ress is bl ocke d by a blind alley, plas teel gate , disab led ve hicle, or some other 1-2
+Dead End : The Kill -team’ s progress is blocked by a blind alley, plasteel gate , disab led vehicle, or some other 1-2
 
-impass ab le obs ta cl e. They must retrace their steps and roll on ce more on this tabl e.
+impassable obstacle. They must retrace their steps and roll once more on this table.
 
-Killin g Field:The Kill-te am exits a mea ndering passage stra ight into the field of fire of a hea vy weapons
+Killing Field:The Kill-team exits a mea ndering passage straight into the field of fire of a heavy weapons
 
-em pl acement, whi ch immed ia tely opens up on them. The type of weapon is left to the Game Master ’s discr etion.
+emplacement, which immediately opens up on them. The type of weapon is left to the Game Master ’s discretion.
 
-If one of the Battle-Brothers was sc outi ng ahe ad, or any member of the Kill-team can successfully make a Chal lenging (+0) Aware ness Test, they are not caugh t by surpris e and can deal with the gun emplacem ent at thei r le isure fr om any available cover .
+If one of the Battle-Brothers was scouting ahead, or any member of the Kill-team can successfully make a Challenging (+0) Awareness Test, they are not caught by surprise and can deal with the gun emplacement at their le isure from any available cover .
 
 3
 
-Tr ap:The Kill-team runs afo ul of one of the many traps strewn about the Maze. The nat ure of the tra p is left to 4 th e Ga me Maste r’ s discre tion.
+Trap:The Kill-team runs afoul of one of the many traps strewn about the Maze. The nature of the trap is left to 4 the Game Master’ s discretion.
 
-Daemon :The Kill- team ent ers a small circular plaza to find a Flame r of Tzeentch thrashing abou t the area,
+Daemon :The Kill- team enters a small circular plaza to find a Flamer of Tzeentch thrashing about the area,
 
-sprayi ng scintil lating gou ts of warpfire and causing havoc throughout. The Daemon attacks immediately and
+spraying scintil lating gou ts of warpfire and causing havoc throughout. The Daemon attacks immediately and
 
 5
 
-figh ts to th e death. The profile for the Flamer of Tzeentch is found on page 137.
+figh ts to the death. The profile for the Flamer of Tzeentch is found on page 137.
 
-Chaos Space Ma ri nes:The Kill-team encounters a patrol of four members of the Iron Warri ors Traitor Le gion .
+Chaos Space Marines:The Kill-team encounters a patrol of four members of the Iron Warriors Traitor Legion .
 
-Th e exact type and dispositi on of the Chaos Marines is left to the Game Master’s discret ion. Profiles fo r the Ir on Wa rrio rs are found on pa ge 136.
+The exact type and disposition of the Chaos Marines is left to the Game Master’s discretion. Profiles for the Iron Warriors are found on page 136.
 
 6
 
 Thronging Masses : The Kill-team is set upon by a Magnitude 20 Horde of Horrors of Tzeentch that boil into
 
-a passageway the y’ re travelling through via an underground trench. The Horrors spend a few turns attacking
+a passageway they’ re travelling through via an underground trench. The Horrors spend a few turns attacking
 
 7
 
-the Battle-Bro thers, but will flee when they lose half of their Magnitude. The profile for Horrors of Tz eentch is fo und on page 137.
+the Battle-Brothers, but will flee when they lose half of their Magnitude. The profile for Horrors of Tzeentch is found on page 137.
 
-Air Stri ke: A gr oup of Iron Warriors Raptors drops out of the sky on to the Kill-team. There is one Chao s
+Air Strike: A group of Iron Warriors Raptors drops out of the sky on to the Kill-team. There is one Chaos
 
-Space Marine for each member of the Kill-team, plus two more if Brother Szobczak is present. Profile s for the Ir on Warri or s ar e found on page 136.
+Space Marine for each member of the Kill-team, plus two more if Brother Szobczak is present. Profiles for the Iron Warriors are found on page 136.
 
 8
 
-Surprise:The Kill-t eam scares a group of six Flesh Hounds of Khorne from beneath an overhang. The daemons
+Surprise:The Kill-team scares a group of six Flesh Hounds of Khorne from beneath an overhang. The daemons
 
-at tack the Bat tle- Brot hers for 1d5 Rou nds, then flee into the sky. The profile for Flesh Hounds of Khorne is found on page 13 6.
+attack the Battle- Brothers for 1d5 Rounds, then flee into the sky. The profile for Flesh Hounds of Khorne is found on page 13 6.
 
 9
 
-Herete ks :The Kill-team comes upo n a Magnitude 15 Horde of Corrupt Skitarii running a sweep
+Hereteks :The Kill-team comes upon a Magnitude 15 Horde of Corrupt Skitarii running a sweep
 
-through th e Maze in search of a gr ou p of slaves. These NPCs engage the Battle-Brothers with amazing
+through the Maze in search of a group of slaves. These NPCs engage the Battle-Brothers with amazing
 
-zeal and fight to the death. If the Ho rde is not destroyed in five Rounds, they call for reinforcement s an d
+zeal and fight to the death. If the Horde is not destroyed in five Rounds, they call for reinforcements and
 
 0
 
-a squad of eight Chaos Spa ce Marin es appears in 1d5 Rounds. Profiles for the Hereteks are found on pa ge 138.
+a squad of eight Chaos Space Marines appears in 1d5 Rounds. Profiles for the Hereteks are found on page 138.
 
 #### NAVIGATING THE MAZE
 
@@ -2039,7 +2039,7 @@ Table 3–5: Antechamber Finds
 
 Roll Item
 
-A ma lfunctioning han d-held auspex. An Ordinary (+10) Tec h-Use Test is requ ir ed to get it worki ng again 1 (DEAT HWATCH Cor e Ru lebook page 174). 2 An unu sed medi-kit that pr ovides a +5 bo nus to treat any min or wounds. 3 On e St ummer (DEATHWATCH Core Rulebo ok page 176). 4 A Mult ik ey (DE AT HWAT CH Core Rulebook page 175) . 5 Fo ur appli cations of Repai r Cement (DE AT HWATCHCore Rulebook page 173).
+A malfunctioning hand-held auspex. An Ordinary (+10) Tech-Use Test is required to get it working again 1 (DEATHWATCH Core Rulebook page 174). 2 An unused medi-kit that provides a +5 bonus to treat any minor wounds. 3 One St ummer (DEATHWATCH Core Rulebook page 176). 4 A Mult ik ey (DEATHWATCH Core Rulebook page 175) . 5 Four appli cations of Repair Cement (DE AT HWATCHCore Rulebook page 173).
 
 A cursory search of the room reveals little of value and gives few clues to what awaits the Kill-team deeper in the Forge. There are three closed and locked doors in the wall opposite the main doors, which presumably lead to other areas of the Forge. Each door is a thick slab of adamantine defaced with blasphemous iconography and slogans, and sealed with a cunning techno-arcane lock that seems impossible to bypass. A more thorough search of the antechamber and a successful Challenging (+0) Search Test reveals a few items of interest in the rubble. For every Degree of Success on the Search Test, the Kill-team may roll on Table 3–5: Antechamber Finds, to see what they’ve discovered. The Game Master can also allow the Kill-team to find anything else he thinks they would need should he so choose. Along with any trinkets found in the rubble, a successful Search Test also turns up a functional cogitator interface terminal equipped with an MIU port buried beneath a fallen kinetic statue. If there are any Techmarines in the Kill-team, or any other Battle-Brothers with an MIU, the Tech-Use Skill trained, and an excess of courage, they can directly access the terminal. Once connected, the Battle-Brother must make a Challenging (+0) Tech-Use Test to actually use the terminal. The terminal possesses basic information about the Forge that appears to date to before the appearance of the Hadex Anomaly. Devotional schedules, lists of holy days, and a basic map of the public spaces within the Forge are all accessible with the basic Tech-Use Test. Multiple Degrees of Success do nothing other than reveal sections of the terminal which are off-limits to casual observers and require security clearance to access. To access the encrypted data, the connected Battle-Brother needs to make a Difficult (–10) Tech-Use Test to convince the terminal that he is actually cleared to access the data. If the Battle-Brother has the Scholastic Lore (Cryptology) Skill, he enjoys a +10 Bonus to his Tech-Use Test. If the Battle- Brother is successful in breaking through the terminal’s encryption, he is treated to a treasure trove of information, the most useful of which is a detailed, annotated map of the Forge as it was before the fall. He is also granted security clearance to open the three doors that lead deeper into the Forge, labelled in the terminal “Cloisters,” “Cogitator,” and ‘“Forge.” The Game Master can and should dole out any other information he sees fit via this terminal. Failing the Tech-Use Test to break through the terminal’s encryption angers the machine spirits within, and has unforeseen and potentially dire consequences. If the Test is failed, the Battle-Brother is immediately set upon by angry machine spirits who attack his mind via his MIU, and he must make a Challenging (+0) Toughness
 
@@ -2113,87 +2113,87 @@ Table 3–6: Storage Finds
 
 Roll Item
 
-A bl asph emou s icon dedicated to th e wo rship of Chaos . It is a hideous construc t of thi n, paper y pr es er ve d skin stret ched over a lattice of brass and bone with a clockwork heart. Its pu rpose is a mystery to th e Battle- Brothers , an d should likely be cle an sed with fire immedi atel y. If a Ba ttle-Broth er cho os es to keep this item, he gains 1d5 Co rrup tion.
+A blasphemous icon dedicated to the worship of Chaos . It is a hideous construct of thin, papery preserved skin stretched over a lattice of brass and bone with a clockwork heart. Its purpose is a mystery to the Battle- Brothers , and should likely be cleansed with fire immediately. If a Battle-Brother chooses to keep this item, he gains 1d5 Corruption.
 
 1
 
-A Seismi c Es ca lation Detonator in a locked cas e embossed with the symbol of the Im perial Fists. Th is ite m is both a too l and a we apon and is ideal for demolitions and siege work. The unit consist s of a powerful so un d emit ter ro ughly the si ze of a man that is planted in solid ground or the walls of a fort ificat ion by way of a large spike. Once in place, it broadcasts ultra-low frequency sounds that set up sympa th etic vibrations in groun d and stru ctures. These units are powe red by rechargeable powe r packs that are goo d for abou t one ho ur of cons tant operat ion. The longer the unit operates, its tremors grow more powerful and it causes more and more dama ge to surroundin g terrain and structures. For every ten rounds of use, increase the generator’s da ma ge by 1d10. An yone attempti ng to approach an operating seismic wave generator must make a Very Har d (– 30 ) Agility Te st or be imme di ately knocked down and dealt half the current damage the unit is producing. (100m; S/–/– ; 4d10+1 0 I per Round; Pen 0; Clip Special; Rld 3 Full; Blast (10)). 3 1d5 doses of Deadlock with an Injector (see page 172-173 of the DEATHWATCH Core Rulebo ok).
+A Seismic Es ca lation Detonator in a locked case embossed with the symbol of the Imperial Fists. This item is both a tool and a weapon and is ideal for demolitions and siege work. The unit consists of a powerful sound emit ter roughly the size of a man that is planted in solid ground or the walls of a fortificat ion by way of a large spike. Once in place, it broadcasts ultra-low frequency sounds that set up sympathetic vibrations in ground and structures. These units are powered by rechargeable power packs that are good for about one hour of constant operation. The longer the unit operates, its tremors grow more powerful and it causes more and more damage to surrounding terrain and structures. For every ten rounds of use, increase the generator’s damage by 1d10. Anyone attempting to approach an operating seismic wave generator must make a Very Hard (– 30 ) Agility Test or be immediately knocked down and dealt half the current damage the unit is producing. (100m; S/–/– ; 4d10+1 0 I per Round; Pen 0; Clip Special; Rld 3 Full; Blast (10)). 3 1d5 doses of Deadlock with an Injector (see page 172-173 of the DEATHWATCH Core Rulebook).
 
 2
 
-A crate containing a dozen data-slates with full colour pict and vox outputs. Each data- slat e bears the cog and skull of the Mechanicus embossed on the cover, and contains one of a twelve volume set of the hist ory of the Mechanicus mission in the Jericho Sector. The information contained within these data- sl ates grants a +10 bonu s to any Common Lore (Adeptus Mechanicus) or Forbidden Lore (Adeptus Mechanicus) Tes ts made rega rding info rmation related to the Adeptus Mechanicus in the Jericho Sector.
+A crate containing a dozen data-slates with full colour pict and vox outputs. Each data- slate bears the cog and skull of the Mechanicus embossed on the cover, and contains one of a twelve volume set of the history of the Mechanicus mission in the Jericho Sector. The information contained within these data- slates grants a +10 bonus to any Common Lore (Adeptus Mechanicus) or Forbidden Lore (Adeptus Mechanicus) Tests made regarding information related to the Adeptus Mechanicus in the Jericho Sector.
 
 4
 
-Six doses of Sacred Unguents in vials set in a small, baize-lined metal box stamped with the skull and cog of the Mechanicus. Unfortunately, due to their age and exposure to powers of Chaos, these Sacred Ungue nts are utterly corrupt and have the opposite effect on machines than they were designed for. When applied to a weapon, the first Ballistic Skill Test that results in a Jam for that weapon does some lasting harm to it. Ins tead of a simple Ballistic Skill Test to clear the Jam, the weapon needs to be stripped and repaired, which requi res a Di fficult (–10) Tech-Use Test. 6 One Na rthecium with ten doses of Resuscitex (see page 173 of the DEATHWATCH Core Rulebook).
+Six doses of Sacred Unguents in vials set in a small, baize-lined metal box stamped with the skull and cog of the Mechanicus. Unfortunately, due to their age and exposure to powers of Chaos, these Sacred Unguents are utterly corrupt and have the opposite effect on machines than they were designed for. When applied to a weapon, the first Ballistic Skill Test that results in a Jam for that weapon does some lasting harm to it. Instead of a simple Ballistic Skill Test to clear the Jam, the weapon needs to be stripped and repaired, which requires a Difficult (–10) Tech-Use Test. 6 One Narthecium with ten doses of Resuscitex (see page 173 of the DEATHWATCH Core Rulebook).
 
 5
 
-A malfunctioning Breaching Augur that requires a Challenging (+0) Tech-Use Test to re pair. A brea ch in g augur is made of super-dense adamantine alloys and fitted with a matter-wave gen erator that ca us es it to vibrate millions of times per second. It can be used to great effect breaching walls and bulkheads an d destroying fortifications and vehicles. The augur can also be used against ind ividual enemies wi th grue some effect, rending flesh and drilling holes through armour and carapace alike. Heavy and awkwa rd, a br eaching augur comes with a harness mount for ease of use, but can also be fitted to a Te chmari ne’s servoharn ess for extra flexibility. Breaching augurs can also be grafted onto servitors , and ev en implant ed as a cybe rn et ic limb on a wounded Battle-Brother. Along with its regular damage, any at ta ck with a breachin g augur that results in Righteous Fury (see page 245 in the DEATHWATCH Core Rulebook) sees the dam age doubled on the Righteous Fury damage roll.
+A malfunctioning Breaching Augur that requires a Challenging (+0) Tech-Use Test to repair. A breaching augur is made of super-dense adamantine alloys and fitted with a matter-wave generator that causes it to vibrate millions of times per second. It can be used to great effect breaching walls and bulkheads and destroying fortifications and vehicles. The augur can also be used against individual enemies with grue some effect, rending flesh and drilling holes through armour and carapace alike. Heavy and awkward, a breaching augur comes with a harness mount for ease of use, but can also be fitted to a Techmarine’s servoharness for extra flexibility. Breaching augurs can also be grafted onto servitors , and even implanted as a cybernetic limb on a wounded Battle-Brother. Along with its regular damage, any attack with a breaching augur that results in Righteous Fury (see page 245 in the DEATHWATCH Core Rulebook) sees the damage doubled on the Righteous Fury damage roll.
 
 7
 
-A un ique Combi Tool designed for repair and maintenance of cybernetic and bionic sys tems . It grants a +1 5 bonus to Tech-Use Tests made on cybernetics and bionics, but only a +5 Bonus for gen eral Tech- Use Te sts due to its spe ci al ized tools.
+A unique Combi Tool designed for repair and maintenance of cybernetic and bionic systems . It grants a +1 5 bonus to Tech-Use Tests made on cybernetics and bionics, but only a +5 Bonus for general Tech- Use Tests due to its specialized tools.
 
 8
 
-A brass and iron lock box bearing an unknown sigil on the lid. The lock itself is a fiendish ly complex mechanism th at requires a Hard (–20) Security Test to bypass. Once open, the Battle-Brothers dis cover a number of cybernet ic implant s set in thick red baize. There are four eyes of various colour and nu mero us d el icate looking neural implants. Even to an untrained eye, the sleek design of the augmeti cs and their obvious quality spe ak of an ci ent technologi es. The exact nature of these implants and what, if any, bonuses they may gr ant or fea tu re s they may have is left to the Game Master’s discr etion. 0 A malfunctioning elucidator that is, unb ekno wnst to the Battle-Brothers, deeply corrupted by its exposure to the wa rp energie s that washe d over Imbru in the distant past. A Chal le nging (+0) Tech- us e Te st is re quired to restore the corrup t el ucidator to working or der. Unfortunately, whenev er it is used to dec iphe r al ien or unknown langua ges, it give s su btly ina ccur at e translations whi ch may lead to uncomfortable or da ngerou s situations. In add it ion, con tinued use of th e corrupt eluc id ator begins to corrupt the mind of its user as it sl ip s he reti cal and bl asph em ou s info rmation subl iminal ly into its st range tran slat ions. After te n uses , the user must make a Challe nging (+ 0) Wil lpower Test or ga in 1d5 points of Corru ption. Onc e the initia l Corruption is ga ined, th e user gains an additional point of Corruption eve ry time th e corrup t elucidat or is us ed.
+A brass and iron lock box bearing an unknown sigil on the lid. The lock itself is a fiendish ly complex mechanism that requires a Hard (–20) Security Test to bypass. Once open, the Battle-Brothers discover a number of cybernetic implants set in thick red baize. There are four eyes of various colour and numerous delicate looking neural implants. Even to an untrained eye, the sleek design of the augmeti cs and their obvious quality speak of ancient technologies. The exact nature of these implants and what, if any, bonuses they may grant or features they may have is left to the Game Master’s discretion. 0 A malfunctioning elucidator that is, unbeknownst to the Battle-Brothers, deeply corrupted by its exposure to the warp energies that washed over Imbru in the distant past. A Challenging (+0) Tech- use Test is required to restore the corrupt elucidator to working order. Unfortunately, whenever it is used to decipher alien or unknown languages, it gives subtly ina ccur ate translations which may lead to uncomfortable or dangerous situations. In addition, continued use of the corrupt elucidator begins to corrupt the mind of its user as it slips heretical and blasphemous information subl iminal ly into its strange translations. After ten uses , the user must make a Challenging (+ 0) Willpower Test or gain 1d5 points of Corruption. Once the initial Corruption is gained, the user gains an additional point of Corruption every time the corrupt elucidator is used.
 
 9
 
 <!-- page 102 -->
 
-Tabl e 3–7: Spoil s of the Armoury
+Table 3–7: Spoils of the Armoury
 
 Roll Item Found
 
-An unknown pattern bolter of extreme ly high qual ity with an impressive array of inte gr al acc essories is mixed
+An unknown pattern bolter of extremely high quality with an impressive array of inte gr al acc essories is mixed
 
-in with a nu mber of Chaos Space Ma rine bolters (50m; S/2/4; 2d 10+5 X; Pen 5; Clip 28 ; Rld Full ; Tear in g, Accu rate, Re liable , In tegr al Folding Stock, Motion Predictor, and Preysense Sigh t).
+in with a number of Chaos Space Marine bolters (50m; S/2/4; 2d 10+5 X; Pen 5; Clip 28 ; Rld Full ; Tearing, Accurate, Reliable , In tegr al Folding Stock, Motion Predictor, and Preysense Sight).
 
 1
 
-A large, long barrelled bolt weapon wi th no marks of provenance, built to Space Marine spe ci ficati ons, lyi ng in
+A large, long barrelled bolt weapon with no marks of provenance, built to Space Marine speci ficati ons, lying in
 
-a stee l gr ey armaplas rifle case. This gun is a bolt action, singl e shot preci si on weapon chambe re d for As tartes
+a steel grey armaplas rifle case. This gun is a bolt action, single shot precision weapon chambe red for Astartes
 
-bo lt round s and fitted with li ght abso rbing polymer furniture. Obvio usly built to hunt powerful, thick-ski nned
+bolt rounds and fitted with light abso rbing polymer furniture. Obviously built to hunt powerful, thick-ski nned
 
-xe nos, it is a deadly and elegant we apon. Also in the case is a silencer, a rare and val uabl e Omni-Scope (comb ines
+xenos, it is a deadly and elegant weapon. Also in the case is a silencer, a rare and valuable Omni-Scope (comb ines
 
 2
 
-the effects of a red-dot laser sig ht, a telescopic sight, negates penalties due to shooting in dar kness, grants the
+the effects of a red-dot laser sight, a telescopic sight, negates penalties due to shooting in darkness, grants the
 
-sh oote r +2 0 to visio n-ba sed Percepti on Tes ts in darkness if using the scope, and can be connecte d to a MIU or
+sh ooter +2 0 to vision-based Perception Tests in darkness if using the scope, and can be connected to a MIU or
 
-othe r cybe rnetic weapo n interface), an d one dozen Kraken Rounds. (250m; S/–/–; 2d10+5 X Pen 8; Clip 4; Rld Fu ll; Accura te, Reliable, Tearing). 3 A bo x of six Astartes EMP grenad es.
+other cybernetic weapon interface), and one dozen Kraken Rounds. (250m; S/–/–; 2d10+5 X Pen 8; Clip 4; Rld Full; Accurate, Reliable, Tearing). 3 A box of six Astartes EMP grenades.
 
-Th e helm from a suit of Mk. VI Cor vus powe r armour , painted red and bearing the Mechanicus’ skull and cog
+The helm from a suit of Mk. VI Cor vus power armour , painted red and bearing the Mechanicus’ skull and cog
 
-on the for ehea d. Obv iously owned by a Techma rine at some point in the past, aside from its adornment s, the
+on the for ehead. Obviously owned by a Techmarine at some point in the past, aside from its adornments, the
 
-he lm gives no indi ca tion of its former own er . If worn, the Battle-Brother who wears it dis covers that there ar e
+helm gives no indication of its former owner . If worn, the Battle-Brother who wears it discovers that there are
 
 4
 
-nu me rous syste ms bui lt into the helm tha t are not standard issue. This helm grants a +15 bonus to Awareness
+numerous systems built into the helm that are not standard issue. This helm grants a +15 bonus to Awareness
 
-Tests due to the sophisticat ion of its aut o- senses , and grants a +10 bonus to any Tech-Use Tests made while we aring it due to built-in machine diagnostors.
+Tests due to the sophistication of its auto- senses , and grants a +10 bonus to any Tech-Use Tests made while wearing it due to built-in machine diagnostors.
 
-Thre e cl ips of Implo si on She lls, three clips of Metal Storm Roun ds, and three clips of Dragonfire Shells in an 5 armoured, lo ck ed ammunition crate.
+Three clips of Implosion Shells, three clips of Metal Storm Rounds, and three clips of Dragonfire Shells in an 5 armoured, locked ammunition crate.
 
-On e anti-armour miss ile launcher of an unknown pattern and six plasma missiles. This missile launcher appears to
+One anti-armour missile launcher of an unknown pattern and six plasma missiles. This missile launcher appears to
 
-be specifica lly designed to destroy ar mour ed vehicles and heavily armoured xenos. It is fitted with a powerful augur
+be specifica lly designed to destroy armoured vehicles and heavily armoured xenos. It is fitted with a powerful augur
 
 6
 
-array that combi nes the effect s of a red-dot laser sight and a preysense sight. This weapon grants a +20 bonus to
+array that combi nes the effects of a red-dot laser sight and a preysense sight. This weapon grants a +20 bonus to
 
-Ballistic Skill Te sts to hit ground- based targ ets. (20 0m; S/–/–; by missile; Pen by missile; Clip 1; Rld 2 Full).
+Ballistic Skill Tests to hit ground- based targets. (20 0m; S/–/–; by missile; Pen by missile; Clip 1; Rld 2 Full).
 
-A de adly loo ki ng two -handed ch ainsword, every inch of which is engraved with prayers to the Emperor. It is a 7 standard chain sword save for a +2 bonu s to damage and the Sanctified Trait. 8 A ma tc he d pa ir of Master Crafted Ast arte s Lightnin g Cl aw s, each with a purity seal. 9 One vo rtex grenade . 0 An Astar tes Conv ersion Beamer.
+A deadly looking two -handed chainsword, every inch of which is engraved with prayers to the Emperor. It is a 7 standard chain sword save for a +2 bonus to damage and the Sanctified Trait. 8 A matched pair of Master Crafted Astartes Lightning Claws, each with a purity seal. 9 One vortex grenade . 0 An Astartes Conversion Beamer.
 
 Each armoury is an echoing, hangar-like chamber two hundred metres long, one hundred metres across, and at least fifty metres high. They are packed floor to ceiling with containers of weapons, ordnance, and assorted wargear stacked on rank upon rank of specialised steel racks accessible by rolling ladders and piloted loadlifters that resemble primitive, unarmed Imperial Guard Sentinels. Armouries have but one entrance, a huge reinforced adamantine hangar door with a smaller, man-sized door set in it, locked with a cunning electronic security system that requires a Difficult (–10) Tech-Use Test to bypass. A Battle-Brother needs simply to succeed at this Test to bypass the security and gain entrance to the armoury, and no further Degrees of Success are required. If the Battle-Brother fails the Test, the security system goes into lockdown, increasing the difficulty of any further attempts by one step. If the Battle-Brother attempting to bypass the security system rolls a 99 or 100, the security system goes into panic mode, which raises an alarm and draws the attention of a Magnitude 15 Horde of Corrupt Skitarii. Armouries are also guarded day and night by mixed teams of gun servitors and Corrupt Skitarii overseen by members of the Iron Warriors Legion. Each armoury contains either a Magnitude 10 Horde of servitors or a Magnitude 15 Horde of Corrupt Skitarii and 1d5–1 Chaos Space Marines. These guards are not incredibly alert, having quite possibly the dullest duty in the Forge, many are assigned here by way of punishment and
 
@@ -2361,31 +2361,31 @@ him the health of the ancient station and its subordinate systems, and the gener
 
 <!-- page 113 -->
 
-Table 3– 8: Watch Sta tion Belar ius Encounters
+Table 3– 8: Watch Sta tion Belarius Encounters
 
-Roll En counte r 1-4 Nothing.
+Roll Encounter 1-4 Nothing.
 
-A pa ck of four dro ne s: two Gun Drones, one Shield Drone, and one Marke r Drone. The Battle-Br ot he rs en co unter th ese adversar ies patrolling a cor ridor. The corridor has litt le in the way of cover or co ncealment be yo nd the rib bed inne r bu ttresses of the struct ure the Kill -team is inv estigating.
+A pack of four drones: two Gun Drones, one Shield Drone, and one Marker Drone. The Battle-Brothers encounter these adversaries patrolling a corridor. The corridor has little in the way of cover or concealment beyond the ribbed inner buttresses of the structure the Kill -team is investigating.
 
 5
 
-Two Tau Fi re War riors accomp an ied by two Gun Drone s. The Kill-team comes upon these xenos st andi ng guard at a locked hatch. If the Batt le-Brothers are attempti ng to remain uns een, they may ma ke an Oppo sed Ch allengin g (+0) Con cealment or Sile nt Move Test vs. the Fire Warriors’ Chal le nging (+ 0) Awa reness Te st. The ha tc h is in a corridor similar to the one described abov e.
+Two Tau Fire Warriors accompanied by two Gun Drones. The Kill-team comes upon these xenos standing guard at a locked hatch. If the Battle-Brothers are attempting to remain unseen, they may make an Opposed Challenging (+0) Concealment or Silent Move Test vs. the Fire Warriors’ Challenging (+ 0) Awareness Test. The hatch is in a corridor similar to the one described above.
 
 6
 
-Two Crisis Battl esui ts accompanied by a Ghanatha ar . These xenos are performing some un known task in a side chamber, replete with power converters, atmosphe re scrubbers and other miscellaneo us tec h. The cha mber is dense wi th cover, though much of it appears to be delicate machine ry.
+Two Crisis Battlesuits accompanied by a Ghanathaar . These xenos are performing some unknown task in a side chamber, replete with power converters, atmosphere scrubbers and other miscellaneo us tech. The chamber is dense with cover, though much of it appears to be delicate machinery.
 
 7
 
-A squa d of eight Fire Warriors accompanied by two Shield Drones. This squad of Tau app ears to be on the hu nt for the Kill-team. The Battle-Brother s must make an Opposed Hard (–20) Aware ness Tes t vs. the Fire Warriors’ Silent Move Test. Should the Battle- Brothe rs fail this test, they suffer the penalties of being surpri sed duri ng the encou nt er.
+A squad of eight Fire Warriors accompanied by two Shield Drones. This squad of Tau appears to be on the hunt for the Kill-team. The Battle-Brothers must make an Opposed Hard (–20) Awareness Test vs. the Fire Warriors’ Silent Move Test. Should the Battle- Brothers fail this test, they suffer the penalties of being surprised during the encounter.
 
 8
 
-Fo ur Cri sis battlesuits accomp anie d by four Fire Warriors. These warrior s ha ve set up an ambus h for the Ki llte am in a hold filled with cargo containers and lift equ ipment. The Fire Warriors have taken up po siti ons behi nd cover on gantr ies 10 metre s above the hatch through which the Battle-Brothers enter. The Crisis Battlesuit s are sc attered thro ughout the hold and use thei r manoeuvrability to their advantage among st the car go conta iners.
+Four Crisis battlesuits accompanied by four Fire Warriors. These warriors have set up an ambush for the Killteam in a hold filled with cargo containers and lift equipment. The Fire Warriors have taken up positions behind cover on gantries 10 metres above the hatch through which the Battle-Brothers enter. The Crisis Battlesuits are scattered throughout the hold and use their manoeuvrability to their advantage amongst the cargo containers.
 
 9
 
-A Tau Commander ac comp anied by eight Fire Warriors, a Shield Drone, four Gun Drones, and two Hor de s of Kroot, eac h with a Magni tu de of 20. This is the Personal retinue of the Si mu lacr a Tau Comm ander. The Fire Warr io rs and Drone s take up defe nsive positions around their Commander whi le the Kroot adv an ce to en ga ge the Kill-team. The se comba tants ar e highly co-ordinated. This encounter take s place wi thin a massive audience chamber in the simulated env ironment, dominated by ornate pillars, vaulted ceili ngs, and raised platforms.
+A Tau Commander accompanied by eight Fire Warriors, a Shield Drone, four Gun Drones, and two Hordes of Kroot, each with a Magnitude of 20. This is the Personal retinue of the Simulacra Tau Commander. The Fire Warriors and Drones take up defensive positions around their Commander while the Kroot advance to engage the Kill-team. These combatants are highly co-ordinated. This encounter takes place within a massive audience chamber in the simulated environment, dominated by ornate pillars, vaulted ceili ngs, and raised platforms.
 
 0
 
@@ -2429,21 +2429,21 @@ At this, similarly armed and armoured Tau appear on catwalks above the Kill-team
 
 <!-- page 116 -->
 
-Ta ble 3–9: Warp-Time Effects
+Table 3–9: Warp-Time Effects
 
 Roll Effect
 
-Th e Battle-Brother has become engulfed in an eddy of decreased time. The Bat tle-Br other rece iv es only a sing le 1 ha lf-action this rou nd.
+The Battle-Brother has become engulfed in an eddy of decreased time. The Battle-Brother receives only a single 1 half-action this round.
 
-The Battle-Brother has become caught in the wa ke of a passing pocket of de creased ti me . The Battle-Brother ac ts nor ma lly th is round; on the following comba t round and in subsequent rounds, he is moved down the Initiati ve order by three points (i.e. a Battle-Br other wi th an Initia tive rol l of 12 has it reduced to 9 and is ch an ged in the Initi ative order accordingly). 3 Th e Ba ttle -Bro ther has successfully avoided any warp-time phenomenon. The Battle-Brother acts normally this roun d.
+The Battle-Brother has become caught in the wake of a passing pocket of decreased time . The Battle-Brother acts normally this round; on the following combat round and in subsequent rounds, he is moved down the Initiative order by three points (i.e. a Battle-Brother with an Initiative roll of 12 has it reduced to 9 and is changed in the Initiative order accordingly). 3 The Battle -Brother has successfully avoided any warp-time phenomenon. The Battle-Brother acts normally this round.
 
 2
 
-Th e Battle-Brother has bec ome caught in the wake of a passing pocket of increased time . Th e Battle-Broth er acts normall y this round; on the follo wing combat round and in subsequent rounds, he is moved up the Ini ti ative order by three points (i .e. a Ba ttle-Brother with an Initiative roll of 12 has it increased to 15 and is changed in the Initiative order accor di ng ly).
+The Battle-Brother has become caught in the wake of a passing pocket of increased time . The Battle-Brother acts normally this round; on the following combat round and in subsequent rounds, he is moved up the Initiative order by three points (i .e. a Battle-Brother with an Initiative roll of 12 has it increased to 15 and is changed in the Initiative order accordingly).
 
 4
 
-The Battle -Brother has become engu lf ed in an edd y of inc reased time. The Battle-Brother receives an extr a ha lf- 5 ac ti on this ro un d.
+The Battle -Brother has become engulfed in an eddy of increased time. The Battle-Brother receives an extra half- 5 action this round.
 
 “They are here to ensure that the good of all is not hindered by the misguided zealotry of your Imperium. What happens this day shall be remembered throughout history; today the might of the Ghanathaar is joined to the wisdom of the Greater Good. I cannot let you proceed for our cause is just. Stand down, Sons of the Emperor.”
 

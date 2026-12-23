@@ -3,9 +3,9 @@ title: "Dragon's Breath"
 slug: dragons-breath
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-22
 lines: [rt]
-tags: [weapon, line-rt, no-description]
+tags: [weapon, line-rt]
 sources:
   - "rt/rt-intothestorm p121"
 class: ["Basic"]
@@ -21,4 +21,6 @@ class: ["Basic"]
 
 ## Description
 
-_No description in source._
+As elegant and deceptively fragile-looking as all Eldar devices, the Dragon’s Breath is more sophisticated and efficient than bulkier Imperial flame weapons. It utilises a trio of rare, highly-compressed chemicals designed to ignite when mixed, forming liquid gouts of flame that arc outward in a deadly spray. The chemicals do not need air for combustion, and the heavy spray adheres to most surfaces, making extinguishing the flames difficult. The Dragon’s Breath flamer must be used in an atmosphere, but that atmosphere does not have to be the standard oxygennitrogen mix.
+
+_Source: RT intothestorm, p. 120 (described under “Dragon’s Breath Flamer”)_

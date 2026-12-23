@@ -408,7 +408,9 @@ _Source: RT The Soul Reaver, p. 117_
 
 ### Description
 
-_No description in source._
+These include a broad range of antiseptics and analgesics to fight off infections, either injected via a pre-packaged needle or ingested in tab form. When taken, a counterseptic drug gives a +20 bonus on any Tests made to resist disease or infections for six hours.
+
+_Source: DH1 The Inquisitor's Handbook, p. 185 (described under “Counterseptics”)_
 
 ### Table notes
 
@@ -794,7 +796,7 @@ _Source: RT Core Rulebook, p. 143_
 
 ### Description
 
-This drug is smuggled in from Elros, despite the dangers of operating on the feudal planet. It goes by many names, such as Puremind in the hives of Samson IV, but no matter the name any user will recognise the greasy feel of the bluish liquid. When injected, it f lows into the neural byways and makes the mind rigid, causing users to be stubborn. Any neurological drugs are at -30 to their normal effects for 2d5 hours but the user will also suffer -20 to all Willpower based tests fore that duration.
+This drug is smuggled in from Elros, despite the dangers of operating on the feudal planet. It goes by many names, such as Puremind in the hives of Samson IV, but no matter the name any user will recognise the greasy feel of the bluish liquid. When injected, it flows into the neural byways and makes the mind rigid, causing users to be stubborn. Any neurological drugs are at -30 to their normal effects for 2d5 hours but the user will also suffer -20 to all Willpower based tests fore that duration.
 
 _Source: DH1 Book of Judgement, p. 71_
 
@@ -1019,7 +1021,7 @@ _Source: OW Hammer of The Emperor, p. 126_
 
 ### Description
 
-The predatory Nightwings of Dusk produce a potent narcotic dust that they use to subdue their victims, lulling them into a nightmarish stupor, while the haemovoric Nightwing quickly sucks them dry. This substance, harvested from captured or slain creatures and rendered down into a concentrated form, is a powerful and prohibited drug. Usually burned as incense or, for a more powerful effect, dissolved in amasec, the dream-racked stupor that night dust induces can last for days, and the term “dusk dream” has long since become local parlance on Malfifor an unexpected disappearance or bout of madness. A single dose imposes a –20 penalty on all Tests, while the imbiber experiences mild hallucinations and becomes disassociated from their emotions. After 2d10 minutes, the afflicted character slips into a deep feverish slumber filled with vivid and often violent dreams reflecting the darkest facets of their own mind. This state lasts for 1d10 hours and upon wakening the character must succeed on an Ordinary (+10) Willpower Test or gain 1d5 Insanity Points from the experience. Drinking the dust is far more potent and dangerous: the effects last 41d0 hours and the Willpower Test to avoid Insanity Points is Difficult (–10).
+The predatory Nightwings of Dusk produce a potent narcotic dust that they use to subdue their victims, lulling them into a nightmarish stupor, while the haemovoric Nightwing quickly sucks them dry. This substance, harvested from captured or slain creatures and rendered down into a concentrated form, is a powerful and prohibited drug. Usually burned as incense or, for a more powerful effect, dissolved in amasec, the dream-racked stupor that night dust induces can last for days, and the term “dusk dream” has long since become local parlance on Malfi for an unexpected disappearance or bout of madness. A single dose imposes a –20 penalty on all Tests, while the imbiber experiences mild hallucinations and becomes disassociated from their emotions. After 2d10 minutes, the afflicted character slips into a deep feverish slumber filled with vivid and often violent dreams reflecting the darkest facets of their own mind. This state lasts for 1d10 hours and upon wakening the character must succeed on an Ordinary (+10) Willpower Test or gain 1d5 Insanity Points from the experience. Drinking the dust is far more potent and dangerous: the effects last 41d0 hours and the Willpower Test to avoid Insanity Points is Difficult (–10).
 
 _Source: DH1 The Inquisitor's Handbook, p. 130 (described under “Night Dust”)_
 

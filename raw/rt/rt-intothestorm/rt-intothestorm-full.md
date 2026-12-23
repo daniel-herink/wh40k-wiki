@@ -217,7 +217,7 @@ aso tat many ote taents grante y te Home Wor s to the characters have prerequisi
 
 “Frontier worlds are lawless planets that sit on the edge of the Imperium. Savage and brutal, your world has always been home to a small number of settlers that are descended from the original colonists. You are tenacious and hardy, and have learned that the only justice in the galaxy is that which you hand out yourself.”
 
-There are numerous frontier worlds scattered across the borders of the Imperium, particularly within the Calixis Sector and Koronus Expanse. A frontier world is more than simpl y a world or system that sits upon the edge of the map; it is far away from centres of power, the protection of the military, and the influence of the Ecclesiarchy. Many of these worlds consist of a small number of population centres, and often times their environment is every bit as deadly as any death world. Some planets are barely habitable; others are hardly explored. These are rough-and-tumble places with few luxuries and fewer defences. Because of this, many are left open to the predations of xenos invaders and pirates. Frontier worlds are also havens for those who are seeking to escape Imperial justice.
+There are numerous frontier worlds scattered across the borders of the Imperium, particularly within the Calixis Sector and Koronus Expanse. A frontier world is more than simply a world or system that sits upon the edge of the map; it is far away from centres of power, the protection of the military, and the influence of the Ecclesiarchy. Many of these worlds consist of a small number of population centres, and often times their environment is every bit as deadly as any death world. Some planets are barely habitable; others are hardly explored. These are rough-and-tumble places with few luxuries and fewer defences. Because of this, many are left open to the predations of xenos invaders and pirates. Frontier worlds are also havens for those who are seeking to escape Imperial justice.
 
 Due to their unique position on the frontier, it’s not unusual for the populace to have extensive dealings with xenos and abhuman species. In fact, some settlements can only get by because of the trade they conduct with outsiders.
 
@@ -465,21 +465,21 @@ to make use of these resources (providing the GM rules they are available) to ma
 
 ## iel
 
-Malez m. On this bleak and Real Winterscale’s xpanse called he Koronus E the area of t leziel exists in world of Ma The penal ly puts out any light, bare nd dyi ng sun net’ s ancient a e, and the pla s the landscap ds howl acros orld harsh win desolate w y-habitable state. The eratel lanet in a mod ar keeps the p t out by the st h radiation pu ilig ht . The hig l in eternal tw casting al
+Malez m. On this bleak and Real Winterscale’s xpanse called he Koronus E the area of t leziel exists in world of Ma The penal ly puts out any light, bare nd dying sun net’ s ancient a e, and the pla s the landscap ds howl acros orld harsh win desolate w y-habitable state. The eratel lanet in a mod ar keeps the p t out by the st h radiation pu ilig ht . The hig l in eternal tw casting al
 
-has a single ains and rock ld of scrub pl tery. This wor ewhat of a mys remains som a prison wo rld tablis hment as planet’s es
+has a single ains and rock ld of scrub pl tery. This wor ewhat of a mys remains som a prison world tablis hment as planet’s es
 
 iel, a prison of the Malez is the remains s centre. This starship at it crash- landed e, rusting, and with a massiv settlement
 
-ost of the me in M32. M -storm someti a furious warp off course in eing blown far surface after b rashed on the ship that c tes, and crew. Aside inma 0,000 guards, ginally some 1 survivors, ori s of the ship’s are descendant ’s inhabitants settlement ssive reddish-browng ma h it resemblin d blows throug ns as the win reaks and moa tructure that c usting supers from the r ago. The figurehead ages ived the crash all that surv figurehead is re, the vessel’s g-de ad creatu bs of some lon coloured ri
+ost of the me in M32. M -storm someti a furious warp off course in eing blown far surface after b rashed on the ship that c tes, and crew. Aside inma 0,000 guards, ginally some 1 survivors, ori s of the ship’s are descendant ’s inhabitants settlement ssive reddish-browng ma h it resemblin d blows throug ns as the win reaks and moa tructure that c usting supers from the r ago. The figurehead ages ived the crash all that surv figurehead is re, the vessel’s g-dead creatu bs of some lon coloured ri
 
-culation and of much spe , is the source n supplication the heavens i gel looking to ble a male an lpted to resem itself, scu t no one really knows ie, bu is about to d enever a world rehead weep wh es of the figu er that the ey n. Some whisp superstitio . erious activity for this myst the reason of scrub and stunted a flat plain and sits upon ound its hulk s grown up ar or the ship, ha also named f A settlement, over the inmates rder o ught to ke ep o ds and crew s urviving guar here that the s eaks. It was ed by craggy p trees surround e impractical and ecam but this soon b s of the hulk, hin the remain new prison wit esta blis hed a he crash. They who survived t
+culation and of much spe , is the source n supplication the heavens i gel looking to ble a male an lpted to resem itself, scu t no one really knows ie, bu is about to d enever a world rehead weep wh es of the figu er that the ey n. Some whisp superstitio . erious activity for this myst the reason of scrub and stunted a flat plain and sits upon ound its hulk s grown up ar or the ship, ha also named f A settlement, over the inmates rder ought to keep o ds and crew s urviving guar here that the s eaks. It was ed by craggy p trees surround e impractical and ecam but this soon b s of the hulk, hin the remain new prison wit established a he crash. They who survived t
 
 t on the As time wen lies or rescue. le hope of supp world with litt on a strange were stranded ised that they both sides real h is on the verge whic l thieves’ den, ent is a virtua ay, the settlem ook shape. Tod range culture t ised and a st groups homogen
 
 nforcerewmen to the e r criminal) cr undesirable (o and over their here to either h requently stop gue Traders f of collapse. Ro
 
-flux of ng a steady in r; thus ensuri ith che ap labou their holds w or to replenish nt’s workforce, to the settleme cadres to add re the only means els a e Trader vess a doubt, Rogu alive. Without ing this place nly things keep ,” one of the o new “residents
+flux of ng a steady in r; thus ensuri ith cheap labou their holds w or to replenish nt’s workforce, to the settleme cadres to add re the only means els a e Trader vess a doubt, Rogu alive. Without ing this place nly things keep ,” one of the o new “residents
 
 mineral ding whatever crew, or by tra in able-bodied se shipments el pays for the had; Malezi upplies can be by which new s nd quarries. arious mines a up from the v wealth is dug
 
@@ -683,7 +683,7 @@ hierarchy of the Imperium, nor cast out beyond the fringes of society, you seeme
 
 The void calls out to a select few. Those who answer the call find a life of excitement and horror, for in darkest depths of the blackness of space, “Here be monsters!” The new Lure of the Void options presented in this section can be substituted for the existing ones presented in the ROGUE TRADER Core Rulebook, as presented on the Origin Path table. Like those selections, each of these presents three options for the player to choose from. However, unlike those presented in the core rulebook, the options presented here do not give players the standard 3 choices per option. Instead, these options are more detailed and more powerful. As such, they have an associated Experience Point (xp) cost. Like the new Birthright options above, when selecting these new options, choose one of the three choices presented, pay the xp cost associated with it, and apply the listed effects to your Explorer.
 
-#### CRU SADE
+#### CRUSADE
 
 A character may select Crusade instead of the Criminal or Renegade entries on the standard Origin Path table. The Imperium is in a near-total state of war, and the need for those willing to fight in the Emperor’s name is great. In
 
@@ -999,7 +999,7 @@ Though I ha ve no doubt that your stu dies have give n you a thor ough knowled g
 
 You are the latest in a long line to take up this profession, an heir to a proud and prestigious lineage. The pressure of expectation and the weight of responsibility have always been your companions and your burden, and while you may have acted out against them as a callow youth, you are now the head of the household, the one whose name is synonymous with that of your line and your profession. For better or
 
-worse, th e pr estige of your lineage i s now your s to carry. Select one of the following options:
+worse, the prestige of your lineage is now yours to carry. Select one of the following options:
 
 #### Heir Apparent
 
@@ -1027,7 +1027,7 @@ revelry has taken.
 
 #### ACCURSED BE THY NAME
 
-Your line is tainted, corrupted by some unspeakable foulness that has attracted the scorn and wrath of Inquisitors and Confessors and all manner of others over the generations. Like the Haarlock line of Rogue Traders (thought cursed by many) or the scions of the tainted houses of Malfi, many of your ancestors and predecessors were vile heretics, unrepentant blasphemers and twisted schemers whose evil is legendary, and m or e th an a few of th em b urn ed for th eir sin s. Now th e b urd en of their infamy is yours to bear, and whether you choose to continue their legacy or strive to overcome remains to be seen. Select one of the following options:
+Your line is tainted, corrupted by some unspeakable foulness that has attracted the scorn and wrath of Inquisitors and Confessors and all manner of others over the generations. Like the Haarlock line of Rogue Traders (thought cursed by many) or the scions of the tainted houses of Malfi, many of your ancestors and predecessors were vile heretics, unrepentant blasphemers and twisted schemers whose evil is legendary, and more than a few of them burned for their sins. Now the burden of their infamy is yours to bear, and whether you choose to continue their legacy or strive to overcome remains to be seen. Select one of the following options:
 
 #### Outraged Scion
 
@@ -1237,7 +1237,7 @@ A House that has fallen from grace might retain scant resources—perhaps just a
 
 Having fallen from grace does not imply permanent misfortune, however. Perhaps a very powerful Dynasty has suffered a reversal in political status, finding formally staunch allies turning their backs and fractious competitors aligning themselves against it. And so the Rogue Trader’s fortunes might turn full circle, the rising star falling from grace in the blink of an eye. Ship Points: 4 Profit Factor: 2
 
-#### STRU GGLING
+#### STRUGGLING
 
 A Rogue Trader dynasty might fall upon hard times for a wide range of reasons, from disaster to incompetence, and the transition from stable to struggling might be sudden and unanticipated if it is due to external factors. Perhaps the most common reason for a dynasty to find itself in such straits is through the activities of its rivals, particularly if these have found common cause and determined to ruin the fortunes of their enemy.
 
@@ -1303,7 +1303,7 @@ A Trade Mandate is an example of one of countless numbers of administrative inst
 
 The Trade Mandate is a product of this system. In such a case, the cogitations have determined that at such and such a date, in such and such a region, the efforts and services of a Rogue Trader House will be required in order to steer the region’s fortunes or to expand it borders in response to a particular threat. The date at which the Mandate is to be granted might be many centuries in the future, and so entire armies of scribes will spend their whole lives selecting the eventual recipient of the Mandate, even to the extent of determining that an Imperial Servant not yet even born is to receive it. Ship Points: 10 Profit Factor: 4
 
-#### MINISTORU M BEQU EST
+#### MINISTORUM BEQU EST
 
 The Ecclesiarchy does not hold the power to grant a Warrant of Trade, for that privilege ultimately lies with the Adeptus Terra and the High Lords, but, in common with many of the Imperium’s highest institutions, it does have great influence in the matter. Many of the crusades launched by the Imperium against recidivist systems or vile aliens are thanks to the fiery oratory of the Ecclesiarchy’s Confessors and Redemptory Priests. Such individuals preach war and redemption across dozens of worlds, igniting the zealous passions of the Imperium’s subjects until vast rallies are held where millions of would-be martyrs call for the preacher’s demands to be granted and war to be taken to the enemy.
 
@@ -1399,7 +1399,7 @@ Ship Points: 12
 
 Profit Factor: 2
 
-#### ANGEVIN CRU SADE
+#### ANGEVIN CRUSADE
 
 The Calixis Sector was founded in the fourth century of the 39th Millennium, by the celebrated Golgenna Angevin, a
 
@@ -1419,11 +1419,11 @@ Many of these Houses were newly raised, their Warrants of Trade granted thanks t
 
 The ensuing conflict raged for seventeen years, and saw the complete eradication of all life from the worlds of the Merates Cluster. The Meritech Clans fielded all manner of heretical technology, later found to have been supplied to them by a heretical tech-cult known as the Logicians. The Rogue Traders were at the forefront of much of the fighting, and although a great many of them were never to emerge from the wars, many others established the fortunes of future generations, acting as ruthless and highly dependable mercenaries for the Governess. Such dynasties are opportunist in nature, highly mercenary and able to bring to bear formidable military force in the pursuance of their fortunes. Ship Points: 8 Profit Factor: 6
 
-#### FALL OF THE TELLU RIAN COMBINE
+#### FALL OF THE TELLURIAN COMBINE
 
 For decades preceding 428.M41, the economy of the entire
 
-Calixis Sector came to b e dominated by a mighty commercial interest known as the Tellurian Combine. The fortunes of dozens of Rogue Trader Dynasties became entwined with those of the Combine, which had interests on almost every world in the sector and many beyond. The Combine supported the activities of many Rogue Trader Houses based in the Calixis Sector, and backed scores of exploratory missions into the Koronus Expanse and beyond.
+Calixis Sector came to be dominated by a mighty commercial interest known as the Tellurian Combine. The fortunes of dozens of Rogue Trader Dynasties became entwined with those of the Combine, which had interests on almost every world in the sector and many beyond. The Combine supported the activities of many Rogue Trader Houses based in the Calixis Sector, and backed scores of exploratory missions into the Koronus Expanse and beyond.
 
 It was a great shock then, when the Inquisition discovered that the Tellurian Combine was in fact a front for a malefic cult, the influence of which had spread to the very highest levels within the government of the sector, including the corruption of a number of very highly placed individuals within the Lucid Court upon Scintilla, the ruling body of the Calixis Sector. This cult was called the Brotherhood of the Horned Darkness, and its followers were entirely in the thrall of a terrible warp-spawned entity known as Balphomael.
 
@@ -1437,7 +1437,7 @@ Artefacts of alien manufacture are proscribed the length and breadth of the Impe
 
 Halo Artefacts are a particular class of xenos item. None know for sure who or what created them, and they are far more dangerous than the exotic curios most collectors covet. Halo Artefacts are arcane devices, invested by the power of long lost alien civilizations, and able to grant an owner powers undreamed of. Yet, such powers come at a terrible price, condemning the body and soul of the user. The grim fate and dangerous power of these artefacts means they have been placed under the highest prohibitions in the Calixis Sector by the Calixian Conclave of the Inquisition.
 
-There are those Rogue Trader Dynasties that are b uilt entirely upon the acquisition of such artefacts, who go out into the dark regions specifically to track them down and smuggle them back to the Imperium. They are incredibly rare, so much so that a Rogue Trader would be fortunate indeed to discover more than a handful over an entire lifetime, and even then he would have devoted his every waking moment to doing so. The fortunes of these dynasties are built upon the discovery of such artefacts. Even if only one or two are discovered in a single generation, the profits are potentially so vast that the Rogue Trader can fund a life of luxury, outfitting his vessels to the highest standard and engage in any pastime he can imagine.
+There are those Rogue Trader Dynasties that are built entirely upon the acquisition of such artefacts, who go out into the dark regions specifically to track them down and smuggle them back to the Imperium. They are incredibly rare, so much so that a Rogue Trader would be fortunate indeed to discover more than a handful over an entire lifetime, and even then he would have devoted his every waking moment to doing so. The fortunes of these dynasties are built upon the discovery of such artefacts. Even if only one or two are discovered in a single generation, the profits are potentially so vast that the Rogue Trader can fund a life of luxury, outfitting his vessels to the highest standard and engage in any pastime he can imagine.
 
 Of course, the risks are as great as the rewards. Though Rogue Traders exist outside of the mainstream of the Imperium’s laws, they can nonetheless make powerful enemies in the Inquisition and other bodies should their activities be discovered. Many such Rogue Traders have met with an unpleasant end at the hands of an Inquisition kill team, far beyond any hope of aid, while others lead a life of paranoia and distrust, looking over their shoulder whenever they return to the domains of the Imperium. Ship Points: 4 Profit Factor: 10 One Xenostech Component may be purchased.
 
@@ -1937,7 +1937,7 @@ Orks are, physiologically, not entirely animal. In fact, they’re actually two 
 
 More significant still is that this algal component of their physiology serves as their reproductive system as well. Orks shed spores as they move, and unleash a great number of these spores upon death. Given the right conditions, these spores mature into other Greenskins—Squigs, Snotlings, Gretchin, and eventually other Orks. Consequently, battlegrounds where Orks have been encountered must be thoroughly cleansed in order to minimise the risk of re-infestation at a later date. This is seldom entirely successful, and many worlds which have never had any recorded Ork invasion are known to have periodic Ork infestations, perhaps resulting from conflicts predating the Imperium.
 
-This reproductive system gives rise to another notable Ork trait: genetic knowledge. The ability to fight, to speak, and in the cases of the specialist or “Oddboy” castes, an understanding of science, technology, medicine or any of a number of other complex skills, are all hard-wired into an Or k’s genetics, as natural and instinctive as breathing. Or ks emerge from the ground almost entirely mature, with most of the skills they will ever require already present.
+This reproductive system gives rise to another notable Ork trait: genetic knowledge. The ability to fight, to speak, and in the cases of the specialist or “Oddboy” castes, an understanding of science, technology, medicine or any of a number of other complex skills, are all hard-wired into an Ork’s genetics, as natural and instinctive as breathing. Orks emerge from the ground almost entirely mature, with most of the skills they will ever require already present.
 
 Another disquieting side-effect of their reproductive system is the effect that the prolonged presence of Orks on a planet can have. In sufficient quantities, and if left to their own devices for long enough, Orkoid creatures (the collective term for Orks, Gretchin, Snotlings and all manner of Squigs) and assorted species of fungus tend to spread across a planet’s surface, usurping and overwhelming native flora and fauna in many cases, and gradually “Orkiforming” a world. Thankfully, the process has only been observed on worlds dominated by Orks for long periods of time, but the threat of such contamination is not to be taken lightly.
 
@@ -2029,7 +2029,7 @@ Lore (Orks) (Int), Intimidate (S), and Speak
 
 Language (Ork) (Int) as Trained Basic Skills.
 
-#### ‘A rd
+#### ‘Ard
 
 Orks are extremely resilient, their bodies capable of withstanding and surviving injury that would kill humans, and recovering swiftly enough from even the most grievous wounds to get back into the fight within days. Orks gain the Unnatural Toughness (x2) and Sturdy Traits, and the Iron Jaw and True Grit Talents. Additionally, all Medicae tests to treat the injuries of an Ork gain a +20 bonus, due to the Ork’s robust physiology.
 
@@ -2159,7 +2159,7 @@ The following new skill groups are intended for use with Ork characters.
 
 #### Common Lore (Advanced, Investigation)
 
-Intelligence, Skill Group: Orks The Common Lore Skill allows the Explorer to recall general in formation, procedures, div is ions, tradit ions, famed individuals, and superstitions of a particular world, group, organisation, or race. The following additional skill group has been added to those available. The manner in which this skill functions is unchanged. Ork: Knowledge of Greenskin “Kultur,” covering their caste system, their approach to law, and the basic nature of their Klans, along with an understanding of nature of the Greenskins themselves.
+Intelligence, Skill Group: Orks The Common Lore Skill allows the Explorer to recall general information, procedures, divisions, traditions, famed individuals, and superstitions of a particular world, group, organisation, or race. The following additional skill group has been added to those available. The manner in which this skill functions is unchanged. Ork: Knowledge of Greenskin “Kultur,” covering their caste system, their approach to law, and the basic nature of their Klans, along with an understanding of nature of the Greenskins themselves.
 
 #### ORK LANGUAGE
 
@@ -2209,7 +2209,7 @@ There are countless sub-species of Squigs in the greenskin ecosystem, although m
 
 Move: 3/6/9/18 Wounds: 10 Skills: Awareness +10 (Per), Tracking +20 (Int) Talents: Furious Assault †† Traits: Bestial, Improved Natural Weapons (Bite) , Unnatural Toughness (x2) † Weapons: Grossly oversized maw (1d10+6, R, Tearing) †Includes Strength Bonus ††Improved Natural Weapons are not Primitive.
 
-#### Ded ‘A rd
+#### Ded ‘Ard
 
 Prerequisites: Ork, ‘Ard, Toughness 50 The Ork is extremely resilient, to the point where even normally
 
@@ -2259,7 +2259,7 @@ Groups listed above. References in the advance scheme to “Own Klan” require 
 
 Prerequisite: Ork The Ork is constantly followed by slaves and pets, some of which may even have been spawned from the spores he sheds. The Ork has a number of Runts in his impromptu entourage equal to the number of times he has taken this talent. These may be Attack Squigs, Gretchin, or Snotlings, in any combination. Snotlings, due to their lack of size and general uselessness, count as half a Runt for the purposes of this talent. Should any of the Ork’s Runts die due to battle or simple mistreatment (more than a few Gretchin have died due to being accidentally sat on by their masters, or from injuries suffered when kicked a little too hard), a new one will take its place, at the next opportunity the GM deems appropriate (such as the next time you’re on a planet’s surface for more than a few hours). An Ork’s Runts will follow its commands, often under the threat of being kicked by the Ork, and as Greenskins are subject to the Might Makes Right rule.
 
-#### Too ‘A rd Ta Care
+#### Too ‘Ard Ta Care
 
 Prerequisites: Ork, ‘Ard, Toughness 50 The Ork is simply unconcerned with trivial matters like extreme temperatures, hard vacuum, poison, disease or breathing. The character gains a +20 bonus on all Toughness Tests to resist the effects of heat, cold, vacuum, suffocation, disease, poison and any other adverse environmental conditions which require a Toughness Test to resist.
 
@@ -2295,7 +2295,7 @@ armour plates that Orks typically wear. Their melee weapons tend to skew towards
 
 The lifespan of Orks is unknown, and it has been speculated that they simply continue living until they die in battle,
 
-growing ever larger and more b attle-scarred as years, decades
+growing ever larger and more battle-scarred as years, decades
 
 or even centuries of warfare
 
@@ -2389,7 +2389,7 @@ Alternate Career Ranks represent diversions and differing branches to a characte
 
 Alternate Careers can let a player differentiate and personalise his character, especially in situations where several players have chosen the same career. Based on the new directions a player wishes his character to follow, he may find his character evolving into paths the player had not envisioned when creating him. Alternate Careers also allow a character to become even more firmly rooted into the setting of ROGUE TRADER, the Calixis Sector, and the Koronus Expanse. Each of these new paths offers a character new and exciting ways to interact with the rest their surroundings (such as looting them), and their surroundings (usually heavily armed) to interact with them.
 
-## TA KING AN ALTERNATE CAREER RANK
+## TAKING AN ALTERNATE CAREER RANK
 
 Alternate Ranks may look very appealing, and not just because they represent something new from the standard career path. With access to new powers, Skills, and Talents, a character can stand out from others and, ideally, better aid their fellow explorers in their Endeavours. However, some Alternate Careers may complicate the campaign a character is taking part in, and the player should ideally check with his GM before having his character take an Alternative Career Rank.
 
@@ -2483,7 +2483,7 @@ these matters personally. Better the
 
 Acquisitionist bloody his hands with
 
-t he grim necess it ies o f cut -throat dealings
+the grim necess it ies of cut -throat dealings
 
 than his master’s reputation become stained. What an Arch- Militant cannot accomplish with an army, an Acquisitionist can accomplish with a small party of heavies or a single killing strike from the shadows.
 
@@ -2583,7 +2583,7 @@ Prerequisites: Augmenticist Alternate Career Similar to the Explorator Talent Th
 
 recognising the limitations of the flesh and for taking steps towards the “true flesh” of the Machine God. Unfortunately, as an Augmenticist is implanted with increasingly complex devices for ever-more-selfish reasons, the Adeptus Mechanicus comes to regard him as a fetishistic dabbler, an abuser of both his body and the sacred technology that infuses it. It takes an Augmenticist of exceptional comportment and devotion to maintain the respect of the Cult Mechanicus. For their part, Augmenticists tend to view tech-priests as hidebound dogmatists weighted down with ugly cybernetics.
 
-Despite their differing opinions, many alliances have been struck between individual Augmenticists and the servants of the Machine G od . Augmenticist Rogue Traders have been known to escort
+Despite their differing opinions, many alliances have been struck between individual Augmenticists and the servants of the Machine God . Augmenticist Rogue Traders have been known to escort
 
 Explorator contingents deep into wilderness space in the hopes
 
@@ -2753,9 +2753,9 @@ becoming a Calixian Privateer.
 
 Calixian Privateer Advances
 
-Advance Cost Type Prerequisite Scholastic Lore (Imperial Warrants) 100 Skill Carouse 200 Skill Ciphers (Underworld) 200 Skill Deceive 200 Skill Deceive +10 200 Skil Forbidden Lore (Pirates) 200 Skill Forbidden Lore (Pirates) +10 200 Skill Forbidden Lore (Pirates) Gamble 200 Skill Intimidate 200 Skill Pilot (Space Craft) +10 200 Skill Pilot (Space Craft) Scholastic Lore (Judgement) 200 Skill Charm +10 300 Skill Charm Command +10 400 Skill Command Secret Tongue (Underdecks) 300 Skill Peer (Nobility) 100 Talent Fel 30 Peer (Underworld) 100 Talent Fel 30 Hatred (Rogue Trader) 200 Talent Two Weapon Wielder (Melee) 200 Talent WS 35, Ag 35 Two Weapon Wie lder (Ba llis tic ) 200 Ta lent BS 35, Ag 35 d 300 T alent T 30
+Advance Cost Type Prerequisite Scholastic Lore (Imperial Warrants) 100 Skill Carouse 200 Skill Ciphers (Underworld) 200 Skill Deceive 200 Skill Deceive +10 200 Skil Forbidden Lore (Pirates) 200 Skill Forbidden Lore (Pirates) +10 200 Skill Forbidden Lore (Pirates) Gamble 200 Skill Intimidate 200 Skill Pilot (Space Craft) +10 200 Skill Pilot (Space Craft) Scholastic Lore (Judgement) 200 Skill Charm +10 300 Skill Charm Command +10 400 Skill Command Secret Tongue (Underdecks) 300 Skill Peer (Nobility) 100 Talent Fel 30 Peer (Underworld) 100 Talent Fel 30 Hatred (Rogue Trader) 200 Talent Two Weapon Wielder (Melee) 200 Talent WS 35, Ag 35 Two Weapon Wielder (Ballistic ) 200 Talent BS 35, Ag 35 d 300 Talent T 30
 
-Deca ence Nerves of Steel 300 Talent Bloodtracker 500 Talent H d B 500 T alent
+Deca ence Nerves of Steel 300 Talent Bloodtracker 500 Talent H d B 500 Talent
 
 ar argain Whispers 500 Talent Int 40, Fel 30
 
@@ -2829,7 +2829,7 @@ cleansing them with bolter and
 
 chainsword as Drusus did in his day.
 
-#### BECOMING A DRU SIAN ADHERENT
+#### BECOMING A DRUSIAN ADHERENT
 
 For men of faith, becoming a Drusian Adherent
 
@@ -3247,7 +3247,7 @@ greatness is woefully inadequate. Immortality alone, whether figurative or liter
 
 Legend of the Expanse Advances
 
-Advance Cost Type Prerequisites Paranoia 100 Talent Charm +20 200 Skill Charm +10 Command +20 200 Skill Command +10 Commerce +20 200 Skill Commerce +10 Intimidate +20 200 Skill Intimidate +10 Invocation +20 200 Skill Invocation +10 Pilot (Choose One) +20 (x2) 200 Skill Pilot (Choose One) +10 Psyniscience +20 200 Skill Psyniscience +10 Tech-Use +20 200 Sk ill Tech-Use +10 Air of Authority 200 Talent Fellowship 30 Light Sleeper 200 Talent Perception 30 Lightning Reflexes 200 Talent Peer (x3) 300 Talent Fellowship 30 Rapid Reaction 300 Talent Agility 40 Talented (Choose One) (x3) 300 Talent Good Reputation (x3) 500 Talent Fellowship 50, Peer Renowned Warrant 500 Talent Watchful For Betrayal 500 Talent Awareness, Light Sleeper, Paranoia, Perception 40 Legendary 1000 Talent
+Advance Cost Type Prerequisites Paranoia 100 Talent Charm +20 200 Skill Charm +10 Command +20 200 Skill Command +10 Commerce +20 200 Skill Commerce +10 Intimidate +20 200 Skill Intimidate +10 Invocation +20 200 Skill Invocation +10 Pilot (Choose One) +20 (x2) 200 Skill Pilot (Choose One) +10 Psyniscience +20 200 Skill Psyniscience +10 Tech-Use +20 200 Skill Tech-Use +10 Air of Authority 200 Talent Fellowship 30 Light Sleeper 200 Talent Perception 30 Lightning Reflexes 200 Talent Peer (x3) 300 Talent Fellowship 30 Rapid Reaction 300 Talent Agility 40 Talented (Choose One) (x3) 300 Talent Good Reputation (x3) 500 Talent Fellowship 50, Peer Renowned Warrant 500 Talent Watchful For Betrayal 500 Talent Awareness, Light Sleeper, Paranoia, Perception 40 Legendary 1000 Talent
 
 #### BECOMING A LEGEND OF THE EXPANSE
 
@@ -3295,7 +3295,7 @@ negotiation. Likewise, the enemies of the Nobilite must be careful to hold their
 
 The extensive education and political experience of Navis Scions make them valuable companions. In the course of their duties, many Scions become advisors to Rogue Traders, Admirals, and other high-ranking officials who respect their expertise and pedigree. Many a noble has turned to a Scion for advice in matters of politics, trade, and even personal matters. Though the rumour that a Navigator’s third eye can glimpse the future is only partly true, that does not stop most Scions from acting as psychic advisors, knowing full well that the right prophesy muttered in the right ear is capable of fulfilling itself.
 
-One cannot simply choose to serve his House as a Scion. Scions must be groomed from an early age, entering courtly life before the mutations that are their heritage manifest. As a result, the highly public lives and exotic inhuman beauty of most Scions lead many to believe the stories of monstrously deformed Navigators to be no more than fables the Houses use to intimidate rivals. A Navigator cannot escape the betrayal of his own body, and as a consequence, most Scions have short public careers. However, the alliances brokered and social doorways opened in this time can serve a Navigator throughout his prolonged existence, and may even be refined and enhanced through clever manoeuvring later in life. Still, many Scions become so enamoured with the dance of courtly intrigue that they cannot bear to leave it behind when the time comes. More than a few Scions have resorted to extensive reconstructive surge ry and invasive bionic augmentation to
+One cannot simply choose to serve his House as a Scion. Scions must be groomed from an early age, entering courtly life before the mutations that are their heritage manifest. As a result, the highly public lives and exotic inhuman beauty of most Scions lead many to believe the stories of monstrously deformed Navigators to be no more than fables the Houses use to intimidate rivals. A Navigator cannot escape the betrayal of his own body, and as a consequence, most Scions have short public careers. However, the alliances brokered and social doorways opened in this time can serve a Navigator throughout his prolonged existence, and may even be refined and enhanced through clever manoeuvring later in life. Still, many Scions become so enamoured with the dance of courtly intrigue that they cannot bear to leave it behind when the time comes. More than a few Scions have resorted to extensive reconstructive surgery and invasive bionic augmentation to
 
 maintain the almost-human features that once made them
 
@@ -3677,7 +3677,7 @@ and find renewed energy in their blessed endeavours.
 
 Their existence is a simple one, attractive to those wishing
 
-to be spared the subt le and vicous polit ics that
+to be spared the subtle and vicous politics that
 
 permeating the Ministorum hierarchies. And yet
 
@@ -4171,7 +4171,7 @@ You have been vouched for and deemed sufficiently valuable to the works and caus
 
 ### RANGED WEAPONS • MELEE WEAPONS • ARMOUR • FORCE FIELDS • GEAR • THE EXOTIC AND
 
-### THE ALIEN • BIONICS AND IMPLANT SYSTE MS • ORK ARMOURY • KROOT ARMOURY
+### THE ALIEN • BIONICS AND IMPLANT SYSTEMS • ORK ARMOURY • KROOT ARMOURY
 
 <!-- page 111 -->
 
@@ -4189,7 +4189,7 @@ departure of Eternal Righteousness into the Expanse
 
 The Expanse offers a great many opportunities for profit and glory for a Rogue Trader and his crew. It is also a place where archeotech devices buried for uncounted millennia wait to be discovered, where xenos items can be acquired with little or no Inquisitorial scrutiny, and strange and esoteric weapons and devices can be used far from the prying eyes of the Departmento Munitorum.
 
-This chapter covers just a few of the myriad weapons, armour, gear, and other devices available for a Rogue Trader and his crew. A great many of them are strange and exotic weapons, far beyond the reach of an average Imperial citizen. However, Rogue Traders are certainly no average citizens, and an enterpris ing Rogue Tr ader and his cadre may well find themselves with some of the items on these pages.
+This chapter covers just a few of the myriad weapons, armour, gear, and other devices available for a Rogue Trader and his crew. A great many of them are strange and exotic weapons, far beyond the reach of an average Imperial citizen. However, Rogue Traders are certainly no average citizens, and an enterprising Rogue Trader and his cadre may well find themselves with some of the items on these pages.
 
 11 0
 
@@ -4207,7 +4207,7 @@ Las weapons are common within the Imperium, due to their simple, reliable mechan
 
 #### MARK IV “DERVISH” LASPISTOL
 
-The Dervis h laspistol was orig inally created by the Hox Conglomerate in the Calixis Sector as viable las-weapon
+The Dervish laspistol was originally created by the Hox Conglomerate in the Calixis Sector as viable las-weapon
 
 <!-- page 112 -->
 
@@ -4219,7 +4219,7 @@ Designed purely for close range assaults, this gun is heavily reinforced and has
 
 Each Merovech Assault Lasgun may be used as a spear with the Mono upgrade in melee combat (see ROGUE TRADER page 131). This weapon may be equipped with any lasgun ammo.
 
-#### MEZOA-PATTE RN LASCUTTE R
+#### MEZOA-PATTERN LASCUTTER
 
 Used mostly for cutting through bulkheads and sealed doorways, lascutters emit high powered daggers of energy which can allow Imperial forces to bypass barricades or rip through vehicles and bunkers. While not as powerful as a plasma cutter or meltagun, many prefer them as they require less training and are less dangerous to operate. However, Mezoa-pattern lascutters are one of the few versions small enough to be considered “man-portable.”
 
@@ -4229,7 +4229,7 @@ A lascutter can also be used to cut through plates of hullmetal or adamantium up
 
 The technology for solid projectile weapons dates back to the earliest history of ancient Terra and beyond.
 
-#### “A BSOLUTION” SNIPER RI FLE
+#### “A BSOLUTION” SNIPER RIFLE
 
 Less advanced than the standard military needle sniper rifle, this solid projectile weapon is more easily obtainable and very effective against lightly armoured targets. Complete with a tripod brace, silencer, and telescopic sight, in the hands of a skilled marksman it can quickly crush insurrections, put down rebellious natives, or quash labour revolts.
 
@@ -4265,7 +4265,7 @@ shoddy craftsmanship and poor performance. Though not
 
 technically disposible, seasoned warriors joke that when the clip runs out, someone is better off throwing the gun at an opponent than trying to reload. However, many of the destitute cannot afford a better weapon. This weapon may not be equipped with any unusual ammo.
 
-#### ECHON PATTE RN MARK III ASSAULT STUBBER
+#### ECHON PATTERN MARK III ASSAULT STUBBER
 
 A more specialised and advanced variant of the heavy stubber, this weapon has two barrels that spew out stub ammunition to lay down a dense barrage of shells. It is often used by special operations forces in quelling armed uprisings. The Echon is designed to be used with a backpack ammo pack (see ROGUE TRADER page 135), weighing 25 kg and carrying 200 rounds of ammunition. This weapon may be equipped
 
@@ -4293,11 +4293,11 @@ that penetrates a target before exploding, destroying
 
 the opposition with lethal (and messy) results.
 
-#### CONCEALED BOLT E R-CANE
+#### CONCEALED BOLTER-CANE
 
 While many Rogue Traders favour a brusque, overwhelming appearance, festooned with bandoliers of pistols and power weapons, some attempt a more subtle (but no less deadly) style, favouring concealed weapons. These are also useful when local customs dictate leaving one’s weapons behind, or in dire emergencies where one last shot is needed. For such Explorers, these ostentatious canes (also fashioned as staffs and batons) come into play. Each can store one bolter round in the upper end, specially modified with a penetrator tip to pierce the false bottom of the cane. While it can be reloaded, bolter-canes are primarily designed for one single shot, to be refitted and re-disguised after the battle is done and the Amasec can be poured. This weapon may be equipped with any bolt pistol ammo.
 
-#### PERINETUS-PATTE RN “SOLO” MARK II BOLT GUN
+#### PERINETUS-PATTERN “SOLO” MARK II BOLT GUN
 
 The “Solo” is a bolter variant looked down on as heretical by some elements of the Adeptus Mechanicus, with much less sophisticated workings. It can only be fired in single-shot mode, trading automatic fire for a slightly longer range and more reliable mechanism, making it popular for PDF forces and insurrectionists alike. The weapon’s simple mechanism also has the added advantage of making it more accurate. This weapon may be equipped with any bolter ammo.
 
@@ -4388,7 +4388,7 @@ Table 3–1: Ranged Weapons
 
 Meltaguns fire a super-hot beam of gases ignited into a submolecular state and able to cut through adamantium, making them useful anti-armour weapons.
 
-#### ZEPHERUSMARK I “BEAMER” MELT AGUN
+#### ZEPHERUSMARK I “BEAMER” MELTAGUN
 
 The Beamer style of meltagun was an attempt to create a longer-range melta-weapon that was still light enough to be easily carried into combat. Using fragments of decaying scrolls describing several ancient design patterns (and after much divination and prayer) the Zepherus pattern was developed. Though it still uses specialized gases melded and ignited into a sub-molecular thermal state, this weapon features a longer barrel with a radiation beam surrounding the gaseous discharge. This low-level radiations acts as a harmonic wavefront for the super-hot release, allowing it to strike at longer distances. The necessary tuning for the beam to match the discharge proved impractical in the field, however, and only those willing (or able) to spend many hours of difficult correction after prolonged use still stand by the weapon. Almost no fighting units still utilise them despite the superior range, and their manufacture ceased after the first production run. Now prized as trophy weapons, some still see use as part of elite mercenary groups or Inquisitorial Kill-teams. This weapon may be equipped with any meltagun ammo.
 
@@ -4402,9 +4402,9 @@ While the Clovis Munitorum is deservedly known for its shoddy and low-quality ma
 
 This weapon may be fired on Maximal Setting, but not while on fully automatic—single shot and semi-automatic only. This weapon may be equipped with any plasma gun ammo.
 
-#### RYZA-PATTE RN “WR A T H” PLASMA PISTOL
+#### RYZA-PATTERN “WRATH” PLASMA PISTOL
 
-The Wrath is a duellist’s plasma pistol, made in limited numbers in the Calixis Sector and popular amongst the nobility there. Finely crafted (and correspondingl y rare) these weapons are longer-ranged and higher-powered than Ryza’s typical plasma pistols. The lack of a semi-automatic fire setting is regarded as unimportant—a proper duellist is expected to drop his target with his first shot. This weapon may be equipped with any plasma pistol ammo.
+The Wrath is a duellist’s plasma pistol, made in limited numbers in the Calixis Sector and popular amongst the nobility there. Finely crafted (and correspondingly rare) these weapons are longer-ranged and higher-powered than Ryza’s typical plasma pistols. The lack of a semi-automatic fire setting is regarded as unimportant—a proper duellist is expected to drop his target with his first shot. This weapon may be equipped with any plasma pistol ammo.
 
 ## FLAME WEAPONS
 
@@ -4428,7 +4428,7 @@ This makeshift weapon is most commonly used by hive scum or even lowly xenos bre
 
 Though essentially simple discs or rings of metal roughly 15 centemetres in width, these primitive weapons are deadly when hurled by a skilled user. They are silent and difficult to see when in flight, making them a favoured weapon for some assassin cults. Warrior tribes may use especially lethal variants with edges honed to razor sharpness or covered with jagged barbs. These weapons can receive the Mono Upgrade.
 
-#### JA V ELIN
+#### JAV ELIN
 
 These small spears are designed only to be thrown (as opposed to a regular spear, which can also be used in melee combat). Most are lighter in weight as well, though some have a heavy metal tip for greater penetration on contact. Advanced versions may feature some degree of fletching for stability and accuracy. These weapons can receive the Mono Upgrade.
 
@@ -4440,7 +4440,7 @@ Launchers are a very broad category of weapons designed to fire a wide variety o
 
 Bola Launchers fire a whirling set of weighted balls and cord, usually much father and more accurately than a skilled bola wielder could manage. They also have the advantage of storing the projectiles in small magazines so that several rounds can be quickly fired before reloading is needed. Bola launchers may not fire unusual ammo.
 
-#### MORTA R
+#### MORTAR
 
 While relatively simple in construction, this weapon provides a medium-range attack capability, particularly against targets behind cover or out of sight, as it fires its explosive rounds in a high, indirect arc. Unlike basic versions such as the Voss pattern, the Locke model incorporates a drum magazine of 6 rounds and can be fired via remote control. Mortar shells
 
@@ -4452,13 +4452,13 @@ explode with a strong blast effect and also suppress enemy fire as the targets a
 
 The profile for both Mortars lists the damage and blast radius for frag rounds. Mortars can fire other types of rounds, however. These include Minefield Rounds, Scatter Rounds, Starflare Rounds, Blind Rounds, Smoke Rounds, and Anti- Plant Rounds (the last three are found in the ROGUE TRADER Core Rulebook). The range for these rounds is the same as for the frag rounds. Mortars may fire any other unusual ammo designed to be used with mortars.
 
-#### MOLE MORTA R
+#### MOLE MORTAR
 
 Mole Mortars are odd devices that look much like regular Imperial Mortars, but they fire their shells under the ground rather than through the air via special tunneling torpedo rounds. The rounds penetrate the earth then arc back up in almost a reverse of a normal mortar round, timed to explode just underneath the surface. While not particularly accurate, they can often catch the enemy unprepared, and the resulting underground explosion can be devastating, since those enemies not killed or injured outright are typically knocked off their feet.
 
 The profile for the Mole Mortar lists the damage and blast radius for frag rounds. Mole Mortars fire specially designed ammo and may not fire any unusual ammo that is not specifically designed to be used with a Mole Mortar.
 
-#### HUNTE R-KILLER MISSILE
+#### HUNTER-KILLER MISSILE
 
 This specialty missile launcher is often mounted on vehicles, and fires an advanced krak missile. Fitted with advanced guidance systems and fuel, it has longer range and better accuracy than standard launchers, as the internal cogitator’s sensorum suite guides it to the target. Each comes in a complete launching package, good for one shot only.
 
@@ -4470,7 +4470,7 @@ A one-shot version of the standard rocket auncher pre-loaded with a single Super
 
 #### AUTO LAUNCHER
 
-These semi-autonomous weapons are normally mounted on fixed emplacements, defensive barricades, or vehicles. Each pre-loade d canister contains either three pairs of Frag or Smoke grenades, and can be triggered remotely from nearby crew or set to activate based on detected movement or sound. When fired they shoot out a pair of grenades in a 45 degree arc from the front, designed to either disrupt or disorient nearby infantry.
+These semi-autonomous weapons are normally mounted on fixed emplacements, defensive barricades, or vehicles. Each pre-loaded canister contains either three pairs of Frag or Smoke grenades, and can be triggered remotely from nearby crew or set to activate based on detected movement or sound. When fired they shoot out a pair of grenades in a 45 degree arc from the front, designed to either disrupt or disorient nearby infantry.
 
 <!-- page 117 -->
 
@@ -4520,7 +4520,7 @@ An example of lost miniaturised repulsor technology, a Kinetic Grenade releases 
 
 These shells are designed to splinter open at the highest arc of their trajectory, releasing a plethora of sub-munitions with two impact triggers. Once the first is sprung upon contact with the ground, the second trigger deploys—awaiting only a single, unlucky step to unleash its powerful explosives. Easy to use and safe from a distance, minefield rounds are an effective way to lay down a protective cordon around a bunker or other defensive location. These rounds can only be used in either mortar or missile launchers (not grenade launchers) and cannot be thrown.
 
-#### SCATTE R ROUND
+#### SCATTER ROUND
 
 Scatter Rounds combine much smaller and less-powerful frag grenades type into a single missile launcher round. These are generally fired in a high arc and disperse into separate microexplosives, spreading the explosive effect over a huge radius. These rounds can only be used in either mortar or missile launchers (not grenade launchers) and cannot be thrown.
 
@@ -4581,15 +4581,15 @@ Exotic Weapons use highly-specialised ammunition, and may
 
 not be equipped with any unusual ammo.
 
-#### MERITECHSCA TTE R-CANNON
+#### MERITECHSCA TTER-CANNON
 
 Created reportedly by the persecuted Meritech Clans,
 
 renegade humans who warred against the Calixis Sector
 
-centuries ago, this weapon fires tiny marble-like devices that explo de wit h a blast similar to a krak missile round. Sometimes this weapon is built into specialised bracers, but it is far more often encountered as a thin tube studded with black crystalline controls.
+centuries ago, this weapon fires tiny marble-like devices that explode with a blast similar to a krak missile round. Sometimes this weapon is built into specialised bracers, but it is far more often encountered as a thin tube studded with black crystalline controls.
 
-#### WE B PISTOL, WE BBER/WE B GUN, HEAV Y WE BBER
+#### WEB PISTOL, WEBBER/WEB GUN, HEAVY WEBBER
 
 Webber or Strangler weapons are commonly used by the Adeptus Arbites as well as the multitude of planetary agencies assigned to uphold the Emperor’s Law. As they are rarely lethal, these devices are also ideal for bounty hunters. Many Explorers use them a way to capture exotic and profitable xenos creatures, as part of the lucrative beast trade between the Expanse and the ever-demanding fighting-pit networks across the sector. These weapons fire masses of filaments, which expand in the air to form a web of sticky, near-unbreakable material. Targets are quickly entangled in a painful embrace; if they attempt to struggle the filaments constrict even more, further entrapping them. Even the most ferocious rock-devil or thornsnake can usually be safely secured and made ready for transport, with little or no damage to the creature. They work very well against a wide variety of beings, and many Imperial organizations pay handsomely for live specimens of many of the hostile aliens to be found roaming the Expanse.
 
@@ -4599,11 +4599,11 @@ Webber or Strangler weapons are commonly used by the Adeptus Arbites as well as 
 
 Possibly a precursor to bolt gun technology, the rocketfire launches large-bore rocket-propelled shells which ignite in the barrel, moving slowly at first then gaining velocity quickly as the shell’s solid fuel burns. The shell spins as it travels thanks to small, angled exhaust vents, providing some measure of accuracy. Unlike bolter shells, the actual round carried is small and only explodes on impact with little of the dramatic carnage of a true bolt gun. Rocketfire guns have little recoil and are relatively silent, but are not as accurate or powerful as most other imperial weapons. Ammunition is also specialised and expensive, and consequentially are used primarily by aficionados or collectors of exotic weaponry.
 
-#### DEMERITE PATTE RN “SCREAMER” SONIC RI FLE
+#### DEMERITE PATTERN “SCREAMER” SONIC RIFLE
 
 Most sonic weapons require a huge weapons-support platform in order to generate enough power to be effective. In the tight spaces on board ships, however, rifle-sized weapons can generate enough power to rupture eardrums and cause severe, disorienting pain. The Screamer is used aboard some of the warships of Battlefleet Calixis, and has gained a solid reputation for stopping attempted mutinies with little or no collateral damage to the ship.
 
-#### RAZORWE B LAUNCHER
+#### RAZORWEB LAUNCHER
 
 This weapon fits onto the user’s forearm, with a wide thin barrel projecting beyond the fingers. Cylindrical canisters provide the ammunition, kilometers of hyper-condensed monofilament lengths held in a power field. When triggered, the filaments emerge in what appears to be gouts of smoke. Users attempting to pull away from the strands are cut into ribbons by the impossibly sharp threads. While the weapon itself is thought to be of human manufacture (though reminiscent of some alien devices), the filaments are believed to be of xenos origin and thus no reputable manufacturer will take credit for the gun’s production. Despite this, they are bought and traded throughout the Expanse and in the Port Wander system.
 
@@ -4615,7 +4615,7 @@ Archeotech ranged weapons are from humanity’s far past. All weapons in this se
 
 Worn as an oversized glove (and often used in pairs), this weapon is covered with rows of discharge tubes across the back of the hand. Each tube can fire a solid metal bolt, pre-loaded before combat, to be used as the wearer closes with his enemy. Once in melee, the gauntlet’s heavy armour plating can be used as a weapon in its own right. This weapon may be used in melee as a one-handed melee weapon, dealing 1d10 I damage.
 
-#### ENTROPIC ACCELERA T O R
+#### ENTROPIC ACCELERAT OR
 
 These unremarkable-looking weapons consist of a simple hollow barrel with a rectangular stock, revealing no sign of their true age or origin. They are assumed to be of human origin, if only because the weapon conforms to standard human physiology. Also known as Dustmaker or Heat Death, these weapons are known for the horrific effects they cause. When used, each emits a slight humming sound, belying the impossible effect it is having on its target. Victims struck by the invisible beams find their metabolisms shutting down as chemical reactions fail or flow too quickly, causing organ shutdown and higher cerebral functions to collapse. Complex molecules such as plastics or fabrics begin to deteriorate, and the entire target deforms as the component substances of flesh, bone, and metals become a horrific, melded mass. While the weapon seems to require no actual ammunition, perhaps drawing on the raw spatial tension between the Materium and the Immaterium to fuel its baleful energies, it does require time between uses to properly recharge.
 
@@ -4631,7 +4631,7 @@ These weapons are believed to be of ancient human design, discovered in the deep
 
 Add +2 Damage and +2 Pen for a every Half Action spent aiming the weapon before it was fired (to a maximum of +4 Damage and +4 Pen). Note: this still grants the aiming bonus as well.
 
-#### QUILLBLASTE R
+#### QUILLBLASTER
 
 Unlike most other solid projectile weapons, this archeotech device fires thin needles of liquefied metal. It can operate with almost any raw material; the user simply feeds metallic chunks or pellets into a large hopper at the rear of the gun, and its internal batteries melt them into an ammunition reservoir. When discharged, the weapon accelerates a thin beam along the barrel, firing short lances of super-hot, super-sharp metal in bursts of 4-6 spines.
 
@@ -4649,7 +4649,7 @@ Whistlers normally feature a handgrip created to standardise a
 
 user’s grip to fit desired pressure patterns on the rod, making firing much easier for novices.
 
-#### DRAGON’S BREAT H FLAMER
+#### DRAGON’S BREATH FLAMER
 
 As elegant and deceptively fragile-looking as all Eldar devices,
 
@@ -4669,7 +4669,7 @@ The Dragon’s Breath flamer must be used in an atmosphere,
 
 but that atmosphere does not have to be the standard oxygennitrogen mix.
 
-#### ELDAR BLASTE R
+#### ELDAR BLASTER
 
 Some Eldar corsairs favour this small, pistol-like weapon
 
@@ -4689,11 +4689,11 @@ to its common Imperial designation as a “Blaster.” Such is
 
 the potency of this energy that even the thickest armour can be compromised with ease.
 
-#### ELDAR DEAT HSPINNER
+#### ELDAR DEATHSPINNER
 
 A weapon favoured by Eldar Aspect Cults, the Deathspinner fires a shroud of monofilament thread in a deadly gossamer shroud. Able to fire more quickly and lethally than any Imperial version, they can also entangle small groups, as its wide arc is capable of blanketing several foes with a single shot.
 
-#### ELDAR LASBLASTE R
+#### ELDAR LASBLASTER
 
 The Eldar are masters of laser weapons, and use a variety of elegant and lethal light-based devices. Their Lasblasters can release a fury of laser strikes at medium ranges, easily outperforming even the most advanced Imperial las weapons. Eldar take particular pride in their ability to use these powerful laser devices, signifying to all their control over light itself.
 
@@ -4763,7 +4763,7 @@ although there are versions only designed to
 
 fire photon grenades.
 
-#### LARN CUTTE RS
+#### LARN CUTTERS
 
 This alien cutting-beam weapon is thought to have been discovered in the Expanse by an unknown Rogue Trader. “Larn” may have been his or her name, or a ship, or the crewman who sold them first—no one knows the truth, though the Ordo Xenos is still investigating. It is thought that the Stryxis traders who sometimes deal in these devices know more than they are telling. These rifles emit an ionisation beam which slices through most matter; despite their weight and recoil they are fearsome weapons for boarding parties to use against hulls or bulkheads.
 
@@ -4773,11 +4773,11 @@ This alien cutting-beam weapon is thought to have been discovered in the Expanse
 
 The weapon has a small auto-stabilisation unit that is typically built towards the end of the barrel. While not as powerful as a suspensor, the gyro-stabiliser helps keep the weapon levelled at the optimal angle for firing. A Gyro-Stabilised weapon never counts its target as being further than Long Range (normal maximum range still applies). Heavy weapons with this Quality reduce the penalty for firing without Bracing to –20.
 
-#### SPLINTE R WEAPONS
+#### SPLINTER WEAPONS
 
 These cruel weapons used by Eldar pirates and raiders are a fearsome sight to many a merchant vessel’s crew. The crystalline ammunition is broken into tiny splinters in the firing process, emerging from the weapon as a high-speed cloud of deadly projectiles. The crystals often contain virulent toxins, such that even the tiniest cut can cause festering wounds of intense pain. The weapons themselves carry a wide variety of cutting blades and combat attachments, making them doubly useful in closequarters fighting. Like all Eldar weaponry, they are surprisingly lightweight and deceptively fragile in appearances. In Melee combat, a Splinter Pistol counts as a Mono-Knife; a Splinter Rifle counts as a Mono-Spear.
 
-#### XENOS FLECHETTE BLASTE R
+#### XENOS FLECHETTE BLASTER
 
 Flechette Blasters are terrifyingly effective xenos weapons of uncertain origin that can be found in the Koronus Expanse in the hands of those with a taste for carnage. They fire bursts containing millions of razor-sharp strands that tear flesh into a pulpy mass. Though short-ranged and slow to reload, the power of this indiscriminate weapon to cause terror is prized by many.
 
@@ -4831,11 +4831,11 @@ It is heavy but when activated, micro-gravlifts negate most of the weight so tha
 
 central grip for a spinning throw with great range. The rotating action signals the internal motor to roar into life and fire the chained teeth into rapid rotation, tearing apart flesh and bone on contact in a spray of blood and viscera. Such is the brutality of the weapon, that it is one of the few human weapons that Orks will claim after defeating human forces.
 
-#### DRUSIAN“CRUSADER” CHAINSWO RD
+#### DRUSIAN“CRUSADER” CHAINSWORD
 
 Manufactured by a variety of forge worlds, these popular weapons are a familiar sight throughout the edges of the sector where memories of Saint Drusus burn brightly. On Drusus Day, many shrines are crowded with multitudes of followers, raising their chainswords (or mock replicas for the poor or young) in the air in honour of his works and sacrifice. For those who seek to continue the crusade in the Expanse, the common weapon pattern uses a curved cutlass-like blade. Most are a holy silver in colour, and favour a large spiked basket-guard to better smite the unclean xenos.
 
-#### LOCKE-PATTE RN DOUBLE-EDGED “MERCY” CHAINSWO RD
+#### LOCKE-PATTERN DOUBLE-EDGED “MERCY” CHAINSWORD
 
 Some of the more maniacal wielders of chainswords use customised models with two ripping edges, created by removing the protective carapace surrounding the near side of the weapon. This modification (also available as a finished product due to demand) makes the weapon dangerous to the user as well, but this is not generally a concern, and wielders proudly wear the numerous self-inflicted scars that using one often entails. Mercy chainswords typically come with a longer haft, so that they can be swung using two hands for deeper strikes.
 
@@ -4911,11 +4911,11 @@ Table 3—4: Melee Weapons
 | Null Rod | Melee | — | 1d10+5 E | 4 | Power Field | 3 kg | Near Unique |
 | Soft Sword | Melee | — | 1d10 R | 2 | Balanced | 1.5 kg | Rare |
 
-#### SHOCK STA RS
+#### SHOCK STARS
 
 These tiny metal throwing discs contain small power cells as well as the usual sharpened blades, imbuing each with a powerful electrical charge. The damage they do from the lacerating strike is compounded by the incapacitating shock administered on contact.
 
-#### TA RSUS-PATTE RN SUPPRESSIONSHIELD
+#### TARSUS-PATTERN SUPPRESSIONSHIELD
 
 Suppression shields are common equipment for the Adeptus Arbites, though such is their effectiveness that a host of other organisations and individuals use them as well. The suppression shield is both a bulwark and a weapon, a heavy slab of ceramite large enough for the wielder to take cover
 
@@ -4931,19 +4931,19 @@ Tarsus-pattern suppression shields are also designed with lock-grips on the uppe
 
 Power weapons surround their blades in a disruptive field of crackling energy, amplifying their destructive force far beyond what a simple melee weapon can do. To use power weapons the character must have the Melee Weapon Training (Power) Talent, or the Thrown Weapon Training (Power) Talent, depending on the weapon.
 
-#### POWE R DISCUS
+#### POWER DISCUS
 
 The simplicity and elegance of this archeotech weapon has lead more than one Imperial researcher to suggest it may have origins amongst a xenos species of the Koronus Expanse. Each of the discovered weapons seems to be a seamless silvery disc no more than 30 centimetres across, roughly five centimetres in thickness but tapering to whisper thin edges. Each also feels lighter than it should, given the metallic nature. Most users wear a thick pair of plas or chain gloves to throw the device, as its edges are razor sharp and do not seem to dull under use. Once it is in flight, the device reacts to the airborne spin and activates a power field surrounding the entire disc. The power field allows it to slice through almost any material, and skilled practitioners delight in using it to decapitate their foes. The field only lasts for several seconds, allowing it to be recovered after it is thrown.
 
-#### LOI-PATTE RN BURNING BLADE
+#### LOI-PATTERN BURNING BLADE
 
 What started as a series of malfunctioning power swords from the disreputable Clovis Munitorum became a new weapon type after users discovered the faulty field conduits raised the temperature of the blade to over 600 degrees. Loi Metalworks investigated and created what are now known as burning blades, power swords that deliberately create intense heat along their blade so as to burn flesh to the bone with each strike. Heavily insulated so that the user feels little of the inferno raging inches from their palm, these swords are nevertheless extremely dangerous to the wielder as well as their opponents. On a successful hit, the target must pass a Challenging (+0) Agility Test or be set on fire.
 
-#### LOI-PATTE RN POWE R AXE
+#### LOI-PATTERN POWER AXE
 
 Unlike the more common Mezoa power axe with its broad blade, the Loi model sacrifices some cutting edge length for a longer haft, thus keeping the weight roughly the same. As it can be swung in a longer arc, it can strike with greater penetration. Each is almost a 1.5 meters in length, and some users modify the top of the axe in order to fashion a very intimidating walking stick. This weapon requires two hands to use.
 
-#### MEZOA-PATTE RN THUNDER HAMMER
+#### MEZOA-PATTERN THUNDER HAMMER
 
 Huge hammers featuring oversized heads, these weapons
 
@@ -4969,7 +4969,7 @@ All manner of strange an exotic weapons can be found in the far reaches of the K
 
 One of the favoured melee weapons of the vicious Eldar pirates is the Agonizer, a deliberately cruel device often worn as a gauntlet or used as a whip. It acts similarly to a shock weapon, but the energy inflicted on the enemy can bleed through armour easily, causing even more intense pain and physical trauma. Even the mightiest of warriors can be brought low when in the grip of such a weapon.
 
-#### ELDAR POWE RSWO RD
+#### ELDAR POWERSWORD
 
 There is perhaps nothing so dangerous as a skilled swordsman wielding one of these deadly blades. Impossibly slender yet strong, shimmering with field energies, and studded with mysterious glowing gems, an Eldar Powersword is a premier status symbol for any explorer. It is unheard of for these xenos to sell such a weapon and they reclaim them by force, adding even more of delightfully forbidden air to ownership.
 
@@ -4983,17 +4983,17 @@ Another relic of the dead planets of the Egerian Domain, these appeared to Explo
 
 Removing the shards can take hours of work and many doses of pain-blocking medication (along with Wobble or other stiff drink). Careful examination and collection of the shards reveals that, like Egerian geode grenades, the mass of shards and the remaining crystal is greater than before the shattering, something the Adeptus Mechanicus still refuses to validate.
 
-#### FOREARM POWE RBLADE
+#### FOREARM POWERBLADE
 
 A defensive weapon, powerblades are short, wide blades attached to the forearm and designed primarily for parrying. Often of xenos manufacture, their energy field allows them to parry almost any attack, but offers less in the way of offensive capability. Some wielders pair them with compact pistol weapons, while others wear a single powerblade while carrying a larger ranged weapon in both hands.
 
 A forearm powerblade is mounted on the arm, and does not need to be held in a hand (allowing the wearer to carry something else in that hand or use a two-handed weapon). It is usually deactivated, and while deactivated cannot be used as a weapon. Activating is a Free Action, and the trigger is usually placed in the palm or wrist for easy access.
 
-#### GALT HITE LACERA T O RS
+#### GALTHITE LACERAT O RS
 
 These alien weapons are worn over the hand, each covered with a multitude of razor-sharp short blades. Each strike from a lacerator can slice open several deep ribbons of flesh as the blades cut into their target. As they are not designed for a human hand, the interior of each gauntlet is modified so that it can be worn more comfortably. True Galthite weapons can be discerned from counterfeits as the blades tarnish with a myriad of blue-green patterns when exposed to blood.
 
-#### GRYPHONNE-PATTE RN NULL ROD
+#### GRYPHONNE-PATTERN NULL ROD
 
 For those who must face psykers without any psychic ability of their own, a null rod is extremely useful. These strange devices force any psykers within 10 meters to take all tests to use any psychic powers at a -30 Penalty. They also offer personal protection from psychic attacks by granting a +30 bonus to resist any psychic power that directly affects the bearer. Writhing with energies baneful to those who channel powers from the Warp, a null rod contains such furious force that it acts as a power weapon when used as a club or truncheon.
 
@@ -5039,7 +5039,7 @@ would stand before the righteous might of the Imperium and
 
 the Machine God. This weapon requires two hands to use.
 
-#### SOFT SWO RD
+#### SOFT SWORD
 
 Also known as an assassin’s belt, these weapons are formed
 
@@ -5087,11 +5087,11 @@ Tech-Priest Explorator teams sifting through the archeotech ruins of Naduesh hav
 
 Favoured by the more robust and physical psykers, Force Axes offer tremendous sheer power but little in the way of finesse or subtlety. For those that use them, these weapons aptly indicate their mode of attack, and often their lifestyle as well.
 
-#### NADUESH FORCE STA FF
+#### NADUESH FORCE STAFF
 
 Longer-length force weapons typically take the form of a staff, and they can be used as a weapon in regular combat. Some are fashioned to appear as a simple walking staff, only giving away their real function as psychic powers are channelled through them. Force Staffs also act as a Psy-Focus (see the ROGUE TRADER Core Rulebook, page 146).
 
-#### NADUESH FORCE SWO RD
+#### NADUESH FORCE SWORD
 
 On the surface, force swords look just like any regular sword, albeit of unusual coloration. It is only upon closer inspection that the tiny but elaborate runes appear, giving away their arcane nature. Most psykers are not skilled fighters, but for those who are, a force sword is the perfect weapon as it allows them to fully use both their psychic as well as martial abilities.
 
@@ -5123,7 +5123,7 @@ One attempt to compensate for the dangers of plasma weaponry (or other weapons t
 
 If a weapon with a Calamity Vent overheats and the bearer chooses not to drop it, roll 1d10. On a 4 or higher, the vent operates as designed. The bearer takes no damage, and the weapon does not need to spend a round cooling. On a 3 or lower, however, the bearer counts as being hit with a shot from the weapon in his body, as the vent misdirects the backblast. Unlike regular overheating, this hit has a Pen equal to the Pen of the weapon, not 0. The weapon still does not need to spend a round cooling. This may be equipped to any weapon with the Overheat Quality.
 
-#### EXT E RMINAT O R CARTRIDGE
+#### EXTERMINATOR CARTRIDGE
 
 Many of the more zealous religious warriors of the Imperium use an Exterminator Cartridge affixed to their regular weapons. This small device contains a small one-shot flamer weapon. It functions in much the same manner as a Combi-Weapon,
 
@@ -5157,7 +5157,7 @@ These are some additional unusual ammunitions found in the Koronus Expanse and C
 
 As the name suggests, these specialised shells contain vials of powerful acids, strong enough to eat through almost any material. Against armours they can dissolve deep into casings, greatly reducing any protection they might provide. Against exposed flesh they can melt tissue down to the bone in moments. Only extremely large-bore weapons can use these shells. Effects: Acid Shells cause 2d10 E Damage, 0 Penetration. If the target takes damage it suffers the same effects as being set on Fire. Each hit against an armoured target will reduce its AP value by 1 (down to a minimum of 0); any armour damaged in this way must be repaired to regain its effectiveness. Used With: Shotguns, pump-action shotguns, shotgun pistols, shotcannons, bolt pistols, and bolters.
 
-#### AIRTO RCH CANISTE R
+#### AIRTORCH CANISTER
 
 Whilst regular melta weapons are known for the tight focus of the superheated blasts they generate, Airtorch ammunition allows them to burn even hotter in a barely-controlled reaction that can almost set the air itself on fire. Indeed, the heat is so intense that it generally overwhelms the barrel allowing the blast to escape in a wide swath. Effects: Airtorch canisters fire in a wide swath and gain the Scatter quality, but cause the weapon to suffer from the Overheating quality, as the heat is more than most melta weapons can withstand safely. The more rapid dispersal halves the weapon’s Range as well. Used With: Inferno pistols and meltaguns.
 
@@ -5203,7 +5203,7 @@ These shells contain a fluid similar to that used in webber weapons, and on impa
 
 #### TOXIC SHOT
 
-Some feudal cultures have the unpleasant habit of preparing sho t with vermin poison, de adly spores, or worse. Many travellers in the Expanse adopt this practice with more modern
+Some feudal cultures have the unpleasant habit of preparing shot with vermin poison, deadly spores, or worse. Many travellers in the Expanse adopt this practice with more modern
 
 <!-- page 130 -->
 
@@ -5225,7 +5225,7 @@ As most solid projectile weapons rely on a chemical detonation to provide thrust
 
 As long as there have been weapons, there have been ways to protect against them. Body armour in the Imperium ranges from the simple and flexible armoured bodygloves used by scouts and assassins, to the massive adamantine and ceramite plates of power armour.
 
-#### DELPHIS MARK II “IRONCLAD” HEAV Y POWE R ARMOUR
+#### DELPHIS MARK II “IRONCLAD” HEAVY POWER ARMOUR
 
 The Delphis Mark II is a variant of standard power armour that features increased personal protection at the cost of agility, with huge plates of plasteel covering the flatter areas of the body. Exposed servo-mechanisms run along the legs and arms, and elaborate bracing runs across the spine. The helmet is small in comparison, with the high metal gorget rising from the neck almost to the cheeks. The armoured gloves are unwieldy—though a person can wield a weapon, tasks requiring manual dexterity are impossible. The power cell system in the rear has several thermal fins protruding to shed away excess heat. As each is a personal heirloom item, colourful paintwork and elaborate scrolls delineating the history of the various users cover the surface; some users have also added additional ornamental shields to indicate their personal heraldry. The more ostentatious suits include large retractable poles for flying more elaborate personal banners and their vessel’s blazons.
 
@@ -5293,7 +5293,7 @@ worn on the forearm, and when struck by energy weapons can absorb and redirect t
 
 <!-- page 132 -->
 
-#### CONVE RSION FIELD (LOCKE-PATTE RN )
+#### CONVERSION FIELD (LOCKE-PATTERN )
 
 Conversion fields steal the force of an attack, rendering it less
 
@@ -5315,7 +5315,7 @@ a photon flash grenade burst centred on the wearer (ROGUE TRADER, page 126). The
 
 field is unaffected by this burst of light. Protection Rating: 50
 
-#### DISPLACER FIELD (MARS-PATTE RN )
+#### DISPLACER FIELD (MARS-PATTERN )
 
 Unlike most force fields which absorb and defect attacks,
 
@@ -5353,7 +5353,7 @@ Corruption point from exposure to strange energies. If the wearer was Surprised,
 
 Rather than relying on cumbersome (by their standards) physical armour, many of the higher-ranking Eldar leaders instead turn to field protective devices. Forceshields are one such item, often worn on the arm or belt. These provide protection on par with the more powerful Imperial fields, but without the bulk or weight—indeed many resemble the ovoid jewels or other alien ornamentation favoured by this decadent race. Protection Rating: 75
 
-#### POWE R FIELD (RYZA-PATTE RN )
+#### POWER FIELD (RYZA-PATTERN )
 
 While most personal force fields are small and unobtrusive, power fields are heavy, cumbersome devices ranging from backpacksized generators for personal use to large field emplacements for protecting important installations or vehicles. They all work by projecting a force wall to deflect away incoming kinetic and energy-based attacks. This wall can be varied in strength and size, but drains power at a prodigious rate—a personal unit can only be active for an hour before burning out its generator. So cumbersome are Power Field generators that any personal unit automatically encumbers the wearer.
 
@@ -5363,11 +5363,11 @@ Field Craftsmanship Overload Roll Poor 01-20 Common 01-10 Good 01-05 Best 1
 
 A power field causes the air to visibly ripple and crackle with static discharge. This imposes a –40 penalty on all Tests requiring stealth to succeed. The Power Field does not function against ranged attacks made within 3 metres, or melee attacks. Protection Rating: 80
 
-#### RE FRACTO R FIELD (MARS-PATTE RN )
+#### REFRACTOR FIELD (MARS-PATTERN )
 
 Refractor field devices see service with highly ranked and trusted Imperial agents of all kinds. No smaller than a pistol ammunition clip, they disperse the energy of an attack throughout the total area of the field effect. They are noticeable when activated as they surround the user with a hazy glow of light, making them easily detectible in low lighting or at night. Many are fashioned in the shape of a gorget and worn around the neck. Protection Rating: 30
 
-#### SALV A T ION SHIELD
+#### SALVATION SHIELD
 
 Reportedly created by the mysterious Jokaero, although other reports claim they are relics of human technology from the Dark Age, these tiny devices resemble a button or small broach. When activated by a coded series of touches, a button shield generates a silent, invisible field of roughly one square metre projecting outward half a metre. The field is strong, on the scale of a power field, but can only last a few minutes before the charge dissipates; once used it requires several hours to recharge itself. These are worn singly on the chest, but for the few individuals with access to several button shields, they can be worn in a pattern to protect more of the body. The more daring wear them as rings, so as to provide the most dramatic usage to unsuspecting foes. Protection Rating: 70
 
@@ -5419,7 +5419,7 @@ For a Rogue Trader, opulence and impressive appearances are often as important (
 
 Simple in design but essential in many situations, blast goggles serve two main purposes. The first is eye protection, essential in many close quarters fire-fights when small shrapnel may be flying in all directions. The glassteel lenses can withstand fragments that would puncture many armours and keeps the user from falling prey to threats to his vision. The other main purpose is in diminishing the effects of high intensity bursts of light, such as close range lasgun fire or even photon flash grenade blasts. Overall blast goggles are part of many the gear for both boarding raiders or defending armsmen.
 
-#### LA T HE-PATTE RN “ROCKHOUND” VOIDSUIT
+#### LA THE-PATTERN “ROCKHOUND” VOIDSUIT
 
 Void suits are protective suits worn by the workers who make their livelihoods mining asteroids, carving comets for ice, cold ship repair work, or any of the other dangerous but lucrative professions to be found in the void. Unlike most heavy void suits, the “Rockhound” is lighter and allows more user dexterity, an essential trait given the nature of their work. The models feature a solid torso carapace over layers of thin but tough voidproof fabrics with extra padding on the knees and elbows. The helmet is large, and completely clear. It sports a backpack to provide a re-breather and power supply. The main feature of the suit is the cold-gas micro-jets which surround the torso carapace, to be used for locomotion in limited or absent gravity. Each suit also has a variety of storage pouches, attachment points, and belts for carrying any and all of the tools and supplies a void worker might need. Most users customise their suits in a variety of eye-catching
 
@@ -5442,7 +5442,7 @@ Each suit can sustain the user in the void for 15 hours of operations, and inclu
 
 Made of a leathery, faded yellow material of unknown origin, and sometimes found for trade on Footfall, slip suits have a greasy texture and are nearly frictionless to the touch. They are rare but sought after by many thieves and some bloodsport pit fighters for the benefits they provide in melee combats. The tough fabric is most often stitched into capes or vests. This item gives a +10 bonus to any attempts to break free from a Grapple action, and opponents Grappling the wearer suffer a –10 penalty.
 
-#### TA RGETING MONOCLE
+#### TARGETING MONOCLE
 
 For a Rogue Trader, image is everything, both in terms of what it projects and what it conceals. A Targeting Monocle does both—it gives the impression of someone more willing to wear a cumbersome affectation than receive normal ocular augmentics, while secretly providing a dazzling display of information to the user via translucent projections directly to the eye. Distances, wind velocity, infra-red detections, target movement, and more are visible overlaying the normal visual image. Advanced models can link into specially upgraded guns to also include precise firing solutions, ammunition count, and weapon status. A targeting monocle can either be a Motion Predictor, Photo Sight, Preysense Sight, or Telescopic Sight (this is determined when the monocle is acquired). However, it requires a Very Hard (–30) Scrutiny Test to determine this is anything but a Monocle. The Monocle must be linked (usually via a low-power vox connection) with a weapon, and counts as a weapon’s sight.
 
@@ -5525,7 +5525,7 @@ Rogue Traders by their very nature deal with the extremely valuable and impossib
 
 Also known as Dry Death, this concoction of several liquids can be sprayed as an aerosol or even simply poured directly onto almost any surface. As long as it stays liquid it is safe, but once dry it will react to any sudden impact (such as a bullet strike or even a thrown rock) with a violent detonation. While not as powerful as regular manufactured explosives, it is very useful for setting surprise attacks or ambushes, or sabotaging a vehicle. Bomb Spray explosives inflict 1d5+3 X Damage per kilogram used, and a blast radius of two metres per their weight in kilograms.
 
-#### CONCEALED HOLSTE R
+#### CONCEALED HOLSTER
 
 It is a fact that very little can move faster than a deal gone bad, so many traders incorporate hidden holsters with fast-action draws to aid in the expeditious and favourable settlement of such negotiations. Basic models attach simply to the small of the back, ankle, or under robes or coat. Fancier models include mechanical rapid-access devices to quickly slam a pistol into the hand from a forearm or bicep mounting, granting a lightning-quick response to the situation. Such holsters can only be used with compact pistol weapons.
 
@@ -5559,7 +5559,7 @@ This thin fabric turns utterly rigid when a small electrostatic charge is applie
 
 Anti-grav Flip-belts are used by the decadent Eldar of the socalled Harlequin cult, in a sheer affront to the laws of physics. They allow the user to partially negate the effects of gravity; the impossibly acrobatic movements allowed by the belt along with the wearer’s natural agility and skill make the taunting xenos extremely difficult targets to hit despite their outlandish costumes and coloration. A flip-belt grants the Hover trait (6) and +20 on all Agility-based Tests, and requires the Pilot (Personal) Skill to use. All Flip-belts are at least Good Craftsmanship.
 
-#### FIRE WA T E R
+#### FIREWATER
 
 Found primarily in the gas giants in systems near the Cauldron, this oily blue-green liquid is rather unremarkable except that it spontaneously bursts into a dark blue flame when exposed to oxygen. Rebel and recidivist strike forces sometimes use it in booby traps, or simply throw glass bottles of the liquid at their enemy. Firewater explosions inflict 1d10 E Damage per kilogram used, and a blast radius of two meters per the weight in kilograms. Those caught in the blast area must make an Agility Test or catch on fire. There is no Good or Best Craftsmanship version of this item.
 
@@ -5579,21 +5579,21 @@ Best Craftsmanship Glidewings grant a +10
 
 bonus to Skill Tests to use them.
 
-#### GRA V ITY GENERA T O R
+#### GRAVITY GENERATOR
 
 Bulk versions of the standard grav plating found on all Imperial voidships and stations, gravity generators are huge squares of metal which can be laid out on the surface to replicate the feeling of Blessed Terra either by increasing or reducing the local gravity field. They are useful when operating in areas of much greater or lesser gravity than is the norm, for meeting with natives, negotiating trade accords, securing cargo, or other short-term dealings. They can also be used as portable restraining cells, keeping prisoners secure under very high gravitational restraint.
 
-#### JOVIAN-PATTE RN MODULAR HAB BASE
+#### JOVIAN-PATTERN MODULAR HAB BASE
 
 Designed for speed of deployment and ease of assembly, these pre-fabricated units can be set into place by landing craft or even drop pods. Once in the desired location, rocket pinions anchor each unit into place, then each is connected into the larger overall base via enclosed corridors. Modular habs such as these (or the Phaeton pattern) can be used in a variety of environments including inhospitable or even toxic atmospheres.
 
 A Common Craftsmanship Modular Hab Base includes: one barracks for up to 40 people, commissary, medicae facility, command and communications hub (complete with vox and auspex arrays), two storage sheds, a small genatorium, and a prefab landing pad. Good Craftsmanship bases include a prefabricated bulwark, capable of surrounding the base, and two Sabre defence platforms armed with two twin-linked heavy stubbers. Best Craftsmanship versions also include a laboratory facility.
 
-#### LINGUA-VOX SERVITO R
+#### LINGUA-VOX SERVITOR
 
 Useful to diplomats and explorers, a Lingua-Vox Servitor is a specially designed servo-skull equipped with an advanced linguistic cogitation engine. The Lingua-Vox hovers just over the shoulder of its master, aiding him in translating and understanding unfamiliar tongues. An Explorer with an active Lingui-Vox Servitor treats all Speak Language Skills as Basic Skills. Best Craftsmanship Linqua-Vox drones are capable of deciphering Secret Tongues.
 
-#### LOCKE-PATTE RN LONG- RANGE AUSPEX
+#### LOCKE-PATTERN LONG- RANGE AUSPEX
 
 This is a larger and more powerful version of the hand-held auspex devices used by Imperial agents, usually mounted on a large, transportable chassis for added stability. Though bulky, it can scan huge areas of terrain as well as the sky above and the ground below to detect movement patterns, vox signals, seismic disturbances, and other programmed criteria. Its onboard cogitators analyse and
 
@@ -5601,7 +5601,7 @@ This is a larger and more powerful version of the hand-held auspex devices used 
 
 display detected information. The Long-range Auspex counts as an Auspex in all respects, save its range is 5 kilometres and it can penetrate walls up to a metre thick. Good Craftsmanship versions increase the range to 10 kilometres, and Best versions grant a +30 to Awareness Tests made with the device, instead of a +20.
 
-#### LOCKE-PATTE RN STASISPOD
+#### LOCKE-PATTERN STASISPOD
 
 While fabulously rare, the stasis pods produced by the forge world of Locke are exceedingly well crafted. Each will preserve one humanoid-sized item in a state of unchanging time for as long as power can be maintained. Though used infrequently given the more widely-available nature of saviour systems, stasis pods are ideal for containing dangerous xenos or animal life during transport without the risk of escape or damage. Rogue Traders who specialise in beast hunts may have many dozens of pods lining their cargo holds, containing everything from the nightmare creatures of Burnscour to savage Genestealers stolen from drifting space hulks.
 
@@ -5609,7 +5609,7 @@ While fabulously rare, the stasis pods produced by the forge world of Locke are 
 
 The origin of Nephitic Acid is one of the many secrets of the Adeptus Mechanicus. It is unknown whether this grey-green liquid was derived from a xenos breed or devised through the aid of ancient STC datavaults. It quickly dissolves most materials in seconds and then fades into an inert grey paste. Only pure silicate glass can hold it effectively and even the most airtight of bottles still emits the acid’s strong bitter odour. When applied to other materials, it deals 2d10+10 E Damage before becoming inert (the damage is applied once during a single Round). A single dose can eat through the equivalent of five centimetre thick square metre of adamantium in that time.
 
-#### PERIMETE R DEFENCE SYSTE M
+#### PERIMETER DEFENCE SYSTEM
 
 Used frequently on many newly-colonised planets, these systems are formed from dozens of large pylons bristling with power relay nodes, all linked together in line to form an invisible protective barrier around important installations or structures. They draw a great deal of power and can easily keep most native animals or civilians at bay, but will normally falter against aggressive attacks from armed forces or monstrous creatures. The field causes 2d10+6 E Damage with the Shocking quality. Good and Best Craftsmanship versions do an additional 1d10 damage.
 
@@ -5617,7 +5617,7 @@ Used frequently on many newly-colonised planets, these systems are formed from d
 
 Though indeed primitive, in skilled hands it can operate as effectively as any advanced medikit. Filled with basics such as needles, scalpels, bandages, antiseptics, gauze, pain-killers, synthetic flesh spray, wound glue, and more, it is ideal for most minor wounds suffered in combat. A Physik Kit grants +10 when using the Medicae skill for first-aid treatment. Best Craftsmanship versions grant +20 instead.
 
-#### PLAGUEWO RT VENOM
+#### PLAGUEWORT VENOM
 
 This deadly poison is extracted from the neurotoxic sap of the
 
@@ -5637,7 +5637,7 @@ target fails its Toughness Test, it suffers 1d10 Agility damage.
 
 There is no Good or Best Craftsmanship version of this item.
 
-#### POWE R BOARD
+#### POWER BOARD
 
 Many still refuse to believe these featureless flat planks exist.
 
@@ -5707,7 +5707,7 @@ best when used by non-psykers, paradoxically enough, giving off false indication
 
 <!-- page 139 -->
 
-#### RY BOTH TRA V ELSURVIVALKIT
+#### RYBOTH TRAV ELSURVIVALKIT
 
 A staple for many air and ground transports, the Ryboth kit is relatively lightweight and transportable (as many crashed pilots will need to quickly remove themselves from their wreckage to safety before enemy troops arrive). Typical kits contain basics such as fishing gear and animal snares, firestarter tabs, flares, compass and signal mirror, water purification tabs, antibiotic and detox pills, insect repellent, sunscreen gel, flextent shelter, limited med kit, exposure cloth depending on the projected travel locations, multitool, disposable handgun, a booklet on survival tips, prayer scrolls, vox hailer, combat blade, and more. Rations included are basic in the extreme but will keep body and soul in the Emperor’s Embrace until rescue can arrive. Ryboth kits grant a +10 bonus to Survival Tests, providing the tools (but not the knowledge) to aid the user in staying alive longer than he would otherwise. Good and Best Craftsmanship versions grant a +20 instead.
 
@@ -5783,7 +5783,7 @@ Rather than actually providing physical protection, a blurshield creates a fuzzy
 
 is not clear exactly where the target is. While useful against most ranged weapons and even melee attacks, it offers little help against flame or blast weapons that rely more on the area of effect than precision targeting. Blurshields impose a -20 penalty on all Ballistic Skill Tests made to attack the wearer.
 
-#### BLACKLIGHT PROJECTO R
+#### BLACKLIGHT PROJECTOR
 
 The dead world of Foulstone first produced these small angular machines (sometimes known as Shadowcasters), when Questors of the Adeptus Mechanicus discovered a cache buried in what was thought to be a mausoleum. Testing displayed their most obvious value—when one end was depressed, the other would emit a beam of purest midnight, deep enough to cloak any visible light and submerge anyone within the area in an instant nightfall. That it only blankets the wavelengths humans associate with vision is a troubling matter for of the Ordo Xenos; it is still unknown if they were designed deliberately as a weapon against humans who may have ventured into the Expanse long ago or if this is simply the byproduct of a lessnoticeable effect. Anyone under the area effect of a Blacklight suffers -40 to all Perception based tests involving vision
 
@@ -5826,7 +5826,7 @@ The so-called “Harlequin” Eldar use a variety of items to disorientate their
 
 This elaborate document, written in alien characters upon unidentifiable xenohide vellum, is a trade agreement signifying the bearer as a (somewhat) trusted trading partner of the nomadic Stryxis. Normally found in the possession of only the most unscrupulous Rogue Traders, the bearer of a Styxian Compact receives a +20 Bonus on all Interaction Skill Tests when dealing with the Stryxis. Though each Compact is supposedly issued only to specific humans who have earned the trust of the race, the Stryxis care little about the identity of the bearer, respecting the terms of the Compact regardless of who presents it.
 
-#### TELEPORTA T ION PACK
+#### TELEPORTATION PACK
 
 Rogue Traders are known for the extreme nature of their lives, from risky smuggling runs to facing down alien warfleets to closed-room deals for the fate of entire star systems, but even they would cringe from using these archeotech mechanisms. Warp Jump Packs come under a variety of names and in a multitude of shapes, but are usually worn as a backpack under heavy clothing or a cloak. No sane person would deliberately use one unless it was an emergency of the direst sort, for these packs allow the user to make short teleports (usually no more than several hundred meters) through the Warp, unprotected
 
@@ -5886,11 +5886,11 @@ Table 3—15: Cybernetics
 | Pain Ward | Rare |
 | Vitae Supplement | Rare |
 
-#### INTE RNALPOWE R CELL
+#### INTE RNALPOWER CELL
 
 These implanted power cells use body heat and movement to recharge, requiring a day to gain a charge roughly equivalent to a lasgun power pack. Unlike a Potentia Coil implant, this does not generate enough power to operate complex machinery but is smaller, more easily concealed, and still useful in an emergency. Wiring leads to ports in the skin that accept most standard power conduits. The Power Cell can act as an ammo charge pack for a standard Lasgun or Hellgun and will take a full day to recharge after use.
 
-#### PAIN WA RD
+#### PAIN WARD
 
 The pain ward implant redirects incapacitating levels of pain to other regions of the brain, causing the sufferer to experience that pain as colours, hallucinations, or tastes. The implanted character can ignore Stun effects and involuntary actions or penalties resulting from the pain of critical damage, being on fire, drowning, and so on. Involuntary actions and restrictions caused by the mechanics of a particular injury still occur as normal.
 
@@ -5997,7 +5997,7 @@ Ork melee weapons operate on a simple principle—the bigger, sharper, pointier,
 
 Larger and fiercer looking than the common Choppa, Big Choppas are brutal two-handed weapons.
 
-#### GRA BBA STIKK
+#### GRABBA STIKK
 
 Ork slavers known as Runtherdz commonly use grabba stikks. Consisting of a sturdy metal pole, a deceptively simple pulley system, and an articulated barbed claw, grabba stikks are used to capture and restrain potential slaves.
 
@@ -6005,7 +6005,7 @@ Ork slavers known as Runtherdz commonly use grabba stikks. Consisting of a sturd
 
 Like all Ork weapons, the Grotwhip is larger and more brutal than its human counterpart, the Groxwhip. Used to keep Grotz in line, the Grotwhip is a barbed lash several metres long.
 
-#### POWE R KLAW
+#### POWER KLAW
 
 This brutal mechanical gauntlet is a favoured weapon of Ork Warbosses. Strapped to an Ork’s arm, the power klaw ends in two or more snapping blades that can cut through nearly anything. Within Ork society, a power klaw is a symbol of status as much as a weapon. Orks often amputate their own arms and graft a power klaw to the stump, taking the weapon as an augmentic implant. Power Klaws double the wearer’s Strength Bonus with that weapon, as if they had the Unnatural Strength Trait. If they do have the Unnatural Strength Trait, they add +1 to that Trait (x2 would go to x3, for example).
 
@@ -6029,7 +6029,7 @@ Somehow, room for additional ammunition has been added to the weapon, often in t
 
 This is not so much an upgrade as two weapons welded together. Unlike human weapons, Twin-linked Ork weapons need not be identical. When a weapon receives this upgrade, it may be combined with any other ranged weapon possessed by the Ork. If the two combined weapons are the same, this weapon receives the Twin-Linked Quality. If they are different, this follows the rules for making Combi-weapons found on page 112. Upgrades: Any ranged weapon.
 
-#### KUSTO M JOB
+#### KUSTOM JOB
 
 The weapon is retooled to the user’s specifications or broken in by years of use. The weapon is granted the Customised Quality. Upgrades: Any ranged weapon.
 
@@ -6072,7 +6072,7 @@ The weapon is covered in spikes, sharp protrusions, and additional blades. A ran
 
 Ork Armour usually consists of massive plates of metal or sheets of tough squig-hide leather draped over the Ork’s frame. In general, Orks cannot wear human armour, as it is far too small, and humans cannot wear Ork armour, as it is far too heavy.
 
-#### ‘A RD HAT
+#### ‘ARD HAT
 
 Made from a slab of metal beaten into a rough bowl shape and embellished with rivets, an ‘ard hat complements the protection offered by the Ork’s legendarily thick skull.
 
@@ -6096,7 +6096,7 @@ Table 3—19: Kustom Bitz
 
 Many nobz and warbosses wear a big pole strapped to their back adorned with skulls, sharp bits, and metal Ork glyphs, to show other Orks they’re not to be messed with. Boss poles grant a +10 Bonus to all Command Tests made when interacting with other Orks.
 
-#### ‘EAV Y ARMOUR
+#### ‘EAVY ARMOUR
 
 Consisting of thick metal plates that have been strapped, bolted, and welded together, ‘eavy armour is a robust alternative to squighide, and the favoured armour of ‘Ard Boyz. ‘Eavy armour has a ramshackle, improvised appearance. Often assembled from scrap metal scavenged from the battlefield, ‘eavy armour offers far more protection than its humble origin would suggest.
 
@@ -6137,7 +6137,7 @@ Throughout this armoury, most items have two different Availabilities listed. Th
 
 The Krootbow is an unusual weapon only rarely seen in Kindreds visiting the Koronus Expanse. At first glance, it appears to be nothing more than an unusual, if primitive, crossbow. Closer inspection reveals that considerable upgrades have been applied to this weapon, utilising unusual advanced magnetic technology of alien origin. It is suspected that some Tau artisan was involved in their construction, but whatever the truth, Krootbows possess a rotary firing system that allows the weapon to fire a flurry of quarrels with a single pull of the trigger. The quarrels possess mono-edged metallic heads and are often poisoned by the Kroot with various toxins.
 
-#### KROOT HUNTING RI FLE
+#### KROOT HUNTING RIFLE
 
 A variant on the normal Kroot rifle, this weapon lacks the normal close combat attachments and is a single-shot breechloader. The Kroot hunting rifle uses the same charged pulse ammunition as the Kroot rifle, but it is far more accurate and performs admirably when sniping at long range.
 
@@ -6162,11 +6162,11 @@ Although Kroot make use of gear from many different races, they do have their ow
 
 Kroot Shapers often carry totems, medallions, circlets, or other adornments that possess great sacred significance to his Kindred. Although it may take many forms, most of them are a collections of such items stored in a crudely-stitched leather sack known as a fetish pouch. The materials of the fetish pouch are used in the various shamanic rituals that the Shaper has learned. Amongst most Kindreds, the theft of a fetish pouch is punishable by death.
 
-#### KROOT LEAT HERS
+#### KROOT LEATHERS
 
 The Kroot hunt a bewildering variety of creatures on hundreds of worlds, and many Kindreds use as much of their slain prey as possible. The prey’s meat becomes a meal for the Kindred, whilst its bones, fangs, or claws become adornment or are crafted into charms (or, occasionally, weapons). The flesh is tanned and worked into leathers. Some creatures that possess a particularly durable hide create a crude form of armour that is nevertheless undeniably effective.
 
-#### KROOTHAWK TOTE M
+#### KROOTHAWK TOTEM
 
 The kroothawk is a revered creature for the Kroot of Pech, and its image is often worked into items of great cultural or spiritual significance. Many Kroot Shapers carry unique totems into battle, believing that they carry a special blessing that invokes the kroothawk’s protection. A Shaper who carries a Kroothawk Totem gains the benefits of an additional Fate Point. However, this bonus Fate Point may only be spent, it may not be burnt for any reason.
 
@@ -6176,7 +6176,7 @@ Kroot Ranged Weapons Name Class Range RoF Dam Pen Clip Rld Special Wt Availabili
 
 <!-- page 148 -->
 
-SERVING ABOA RD A STA RSHIP • NEW STA RSHIP HULLS • SHIP BACKGROUND PA CKA GES • ADDITIONAL COMPONENTS • SHIP UPGRA DES • EXA MPLE ROGUE TRA DER VE SSELS
+SERVING ABOARD A STARSHIP • NEW STARSHIP HULLS • SHIP BACKGROUND PACKAGES • ADDITIONAL COMPONENTS • SHIP UPGRADES • EXAMPLE ROGUE TRADER VESSELS
 
 <!-- page 149 -->
 
@@ -6220,7 +6220,7 @@ It helps that most captains afford their trained crew a certain latitude not gra
 
 The primary advantage to these dynasties, of course, is that the ship’s crew essentially trains itself in many matters. Invaluable knowledge is passed down through
 
-generations, carefully preserved so that the families in turn may preserve their privileges and pride amongst the crew. That being said, there are certain risks as well. To protect their valued positions, these crew dynasties often make sure that the ir knowle dge of how to operate the ir systems
+generations, carefully preserved so that the families in turn may preserve their privileges and pride amongst the crew. That being said, there are certain risks as well. To protect their valued positions, these crew dynasties often make sure that their knowledge of how to operate their systems
 
 Entrusted aboard Naval +estroyer SXuadron! /unter, on patrol from Port Wander, 284.80.M41.
 
@@ -6272,7 +6272,7 @@ Many captains choose to ignore such activities unless they interfere with the pe
 
 There are thousands (if not more) of different hull types in the Imperium alone, and many are used in some form or another by Rogue Traders. These hulls are all provided as additional options for players when they are building their starships. Most are the stripped down hulls of the Rogue Trader example starships found on page 211 of ROGUE TRADER and pages 165-168 of this book. This allows players to build variations of these famous vessels.
 
-#### TRA NSPORTS
+#### TRANSPORTS
 
 There are many types of transports, from unwieldy bulk freighters to fast clippers.
 
@@ -6284,7 +6284,7 @@ Q-ships offer the Imperium a way to turn the predators into the prey. Disguised 
 
 Hidden Predator: This ship automatically gains the Wolf in Sheep’s Clothing Past History (players using this ship do not roll for Past Histories.)
 
-#### ORION-CLASS STA R CLIPPER
+#### ORION-CLASS STAR CLIPPER
 
 Dimensions: 3 km long, .4 km abeam at fins approx Mass: 8 megatons Crew: 14000 crew, approx. Accel: 5.4 gravities max. sustainable acceleration The Orions are something of a rarity amongst the Imperium’s starships—a fast transport or star-clipper. Though they are designed for cargo, their lean forms, raked bows, and powerful drive tubes are less optimised for cargo hauling and more designed for travelling at speed.
 
@@ -6292,7 +6292,7 @@ Orion-class starships are constructed to transport smaller, high-value cargoes t
 
 <!-- page 153 -->
 
-#### RA IDERS
+#### RAIDERS
 
 These fast, light vessels are often used for piracy. However, navies often use packs of raiders (often referred to as “destroyers”) for hit and fade attacks on opposing fleets.
 
@@ -6300,7 +6300,7 @@ These fast, light vessels are often used for piracy. However, navies often use p
 
 Dimensions: 1.5 km long, .3 km abeam at fins Mass: 5.7 megatons Crew: 15000 crew, approx. Accel: 7.6 gravities max. sustainable acceleration The Cobra-class destroyer is one of the smallest warp-capable ships in the Imperial fleet, and also one of the fastest. It fills two roles in the Imperial Navy. The first, and most common, is a torpedo vessel. Armed with massive anti-warship torpedoes, squadrons of Cobras are agile enough to dart into fleet engagements, launch spreads of ordinance, then flee—hopefully before their larger adversaries can hit them with a massed broadside. Although no ship could be said to be mass-produced in the Imperium, the Cobra is one of the simplest to build, with a well-equipped shipyard able to construct one in only several years. This makes them popular with Rogue Traders who are— relatively—destitute. A Cobra can be far easier to procure than a cruiser, and still possesses a warp drive. Many Rogue Traders who do so retrofit a Cobra to remove the massive torpedo bays, however, to create space for cargo or other weapons. Speed: 10 Manoeuvrability: +30 Detection: +10 Hull Integrity: 30 Armour: 15 Turret Rating: 1 Space: 35 SP: 30 Weapon Capacity: Dorsal 1, Prow 1
 
-#### FRIGA TES
+#### FRIGATES
 
 The frigate’s chief benefit (to navies and Rogue Traders alike) is its versatility.
 
@@ -6378,7 +6378,7 @@ The task of the Explorator branch of the Adeptus Mechanicus is to search through
 
 sect of the Mechanicus cult. However, their vessels can still be found throughout the Koronus Expanse, waiting to be salvaged and repurposed. Cost: 1 Ship Point. Frigates, light cruisers, and cruisers may take this. Explorator Augury: The vessels the Mechanicus supplies to its Explorators are invariably equipped with boosted auspexes and augur arrays to better aid them in their mission. Add +10 to the ship’s Detection, and when working towards an Exploration objective, the players earn an additional 50 Achievement Points. Wealth of Ancient Tech-vaults: The Mechanicus has access to some of the Imperium’s oldest and most advanced technologies. This ship has access to—and must be equipped with—one Archaeotech Component. Rerouted Power: Explorator vessels do require vast amounts of power to be rerouted to their boosted augur systems. Reduce the ship’s Speed value by 1 and its Manoeuvrability by -5.
 
-#### RE AVEROF THE UNBEHOLDEN RE ACHES
+#### RE AVEROF THE UNBEHOLDEN REACHES
 
 There are numerous pirates and rogues preying on whomever is unfortunate enough to cross their paths in the Expanse. However, there are few worse than the reavers found in the Unbeholden Reaches. Within the Reaches is a realm of space full of sputtering stars, blasted planets, and asteroid belts full of the shards of shattered worlds. The center of this space is the feared Undred-Undred Teef, the home of the infamous Ork Freebooterz. Needless to say, the danger of living in close proximity to such creatures means that those who do so are the most ruthless and most savage of pirates—dangerous enough that even an Ork will treat them carefully.
 
@@ -6386,7 +6386,7 @@ Certain reaver clans have been pirates for generations, spending their entire li
 
 These reavers launch raids out of the Unbeholden Reaches from time to time, striking deep into Winterscale’s Realm and other regions of the Expanse. Sometimes these attacks are successful; sometimes they are defeated and destroyed. And once in a very great while, their ships are boarded and taken. Cost: 2 Ship Points. Transports, raiders, and frigates may take this. Self-reliant: Ships of the reaver clans seldom have dockyards they can flee to when they are damaged. Therefore, they must fend for themselves, and the vessels are equipped to do just that. When this vessel affects long-term repairs, they may repair 1d10+5 points of Hull Integrity instead of 1d5. Strike and Fade: The reaver clans have long practised the art of stealth attacks, a must for a successful buccaneer. Their ships have been modified for the task, with masked drive tubes and baffles to diffuse their signature. All Silent Running manoeuvres the ship performs gain a +10 bonus. Pirate Vessel: Ships of the reaver clans are known—and feared—throughout the Expanse. Anyone from the vessel suffers a -10 to all Social Interaction Tests, provided the targets know what vessel they hail from.
 
-#### VETERA N OF THE ANGEVIN CRUSADE
+#### VETERAN OF THE ANGEVIN CRUSADE
 
 The Crusade to conquer the Calixis Sector took hundreds of years, and thousands of vessels. Ships of the line, cruisers, and escorts of all stripes formed the ranks of the crusade fleet. In addition, the fleet was supported by an even vaster fleet of transports, each a veteran of the Crusade as well.
 
@@ -6396,7 +6396,7 @@ A millennia later, vessels that served in the Crusade are scarce. Many have scat
 
 Such ships are prized for their rich history, nonetheless. A ship of the Angevin Crusade is infused with martial vigour, and displays an almost living desire to continue persecuting Drusus’s war beyond the Calixis Sector, and into the Expanse beyond. Cost: 3 Ship Points. All ships may take this. Emperor’s Crusader: The ships of the Angevin Crusade are built for—and tempered by—centuries of warfare. All Ballistic Skill Tests made to fire the ship’s weapons gain a +10 bonus. Righteous Arrogance: A Crusade ship is not known for such low tactics as sneaking and skulduggery. This ship makes all Silent Running attempts at a –40 penalty. Glorious Deeds: One of the traditions said to have been established by Angevin and carried on by his lieutenants is the inscribing of a vessel’s deeds on the outer hall, shielded by powerful localised stasis fields to preserve them against the ravages of time and war. All crew from this ship gain a +10 to Charm and Intimidate Tests, provided their targets know which ship they come from (and are in a position to understand the inscribing—many xenos cultures may not understand or care about the glorious deeds of a human vessel).
 
-#### VE SSEL OF THE FLEET
+#### VESSEL OF THE FLEET
 
 Many of the vessels under a Rogue Trader’s command could be considered warships, but few can truly compare to a true military vessel. Any Naval officer in the sector feels a ship is not a “warship” until it has spent a decade amongst the ranks of the Battlefleet. A proper Battlefleet warship is measured by far more than the strength of its guns. Though accuracy is appreciated in the Imperial Navy, obedience, discipline, and honour are watchwords prized above all else. The Imperial Navy perseveres and triumphs over its enemies through its adherence to duty and tradition, and this ethos is said to be absorbed by the very fibre of the ships they serve aboard.
 
@@ -6444,7 +6444,7 @@ The Lathes have long advocated increasing the size and power of a drive in excha
 
 The success of the “Sprint Trader” Drive has resulted in similar modifications to the drives of military vessels. Oversized Engines: Increase the starship’s Manoeuvrability by +3, and Speed by +1.
 
-#### WA RP ENGINES
+#### WARP ENGINES
 
 Warp drives are essential for any vessel that wants to travel beyond the bounds of a single star system.
 
@@ -6520,7 +6520,7 @@ A bridge favoured by the Explorators of the Mechanicus, its cogitation circuitry
 
 Light Cruisers, Cruisers 4 5 +1
 
-#### CREW QU A RTERS
+#### CREW QUARTERS
 
 Bunks, mess-halls, and other living arrangements for the
 
@@ -6622,7 +6622,7 @@ Lances Sunhammer Lance All Ships 9 4 2 1 1d10+3 3 9
 
 Sunhammer Lance Battery All Ships 13 6 2 2 1d10+3 3 9
 
-#### CARGO AND PASSENGER COMPA RTMENTS
+#### CARGO AND PASSENGER COMPARTMENTS
 
 Such components are vital for any Rogue Trader who wishes to earn wealth through trade or criminal enterprise.
 
@@ -6896,7 +6896,7 @@ Craftsmanship Crew Improvements also grant a +5 to the
 
 ship’s Crew Rating.
 
-#### OSTENTATIOUS DISPLAYS OF WE ALTH
+#### OSTENTATIOUS DISPLAYS OF WEALTH
 
 Even a Rogue Trader who prefers a more modest and
 
@@ -6976,13 +6976,13 @@ Turbo-weapon Batteries Very Rare
 
 Vaulted Ceilings Rare
 
-Having a servitor crew imposes a -10 to any Ballistic Sk ill Tests to fire the ship’s weapons, as well as a -10 to all Command Tests made aboard the ship. In addition, the ship may not initiate boarding actions. Finally, the ship’s Crew Population can only be replenished by forge or hive worlds, and cannot be replenished through pressgangs or emptying a world’s prisons.
+Having a servitor crew imposes a -10 to any Ballistic Skill Tests to fire the ship’s weapons, as well as a -10 to all Command Tests made aboard the ship. In addition, the ship may not initiate boarding actions. Finally, the ship’s Crew Population can only be replenished by forge or hive worlds, and cannot be replenished through pressgangs or emptying a world’s prisons.
 
 In exchange, however, the ship always counts Morale as 100 as long as it has a Servitor Crew, and all Crew Population losses are reduced by half (to a minimum of 1). An Explorer must also make a Tech Use Test (as opposed to a Medicae Test) when performing a Triage action. A servitor crew has a Skill Characteristic rating of 30.
 
 Poor Craftsmanship Servitor Crews have a Skill Characteristic rating of 20. Good and Best Craftsmanship Servitor Crews have a Skill Characteristic rating of 35 and 40, respectively. At the GM’s discretion, certain Components such as a Temple-shrine or Clan-kin Quarters may no longer provide their benefits to a Servitor Crew, while other Components—such as a Servitor Reclaimation Bay—may not impose their usual penalties.
 
-#### STA RCHART COLLECTION
+#### STARCHART COLLECTION
 
 It is a very lucky ship’s captain that has access to a collection of starcharts, and even more so if those starcharts are actually accurate. Such starcharts are full of information about the Koronus Expanse—stable warp routes, lost words, and safe havens to replenish crew and supplies. Often, this information is hard won, costing countless ships, and the lives of their crew.
 
@@ -6990,7 +6990,7 @@ A starchart collection allows a ship’s Navigator to reduce warp travel times b
 
 A Poor Craftsmanship Starchart Collection imposes a –10 penalty when rolling on the Warp Travel Encounters Table. Good charts reduce travel times by 1d5+5 days (to a minimum of one), while Best charts also grant a 50 Achievement Point Bonus, instead of 25.
 
-#### STORM TROOPER DETA CHMENT
+#### STORM TROOPER DETACHMENT
 
 It is not common for a civilian vessel to have
 
@@ -7004,7 +7004,7 @@ Shipboard Storm Troopers are specially trained in boarding activities and ship s
 
 A Storm Troopers detachment has too few numbers to launch full-scale boarding actions against other ships. However, when it comes to hit and run raids, Storm Troopers are deadly efficient, and when put in charge of defending against boarders, they are likewise skilled and ruthless.
 
-When a ship with a Storm Troopers detachment conducts a hit and run raid, the raid doubles the amount of Hull Integrity damage d ealt. When a ship with a Storm Troopers detachment wins an opposed Command Test while defending in a boarding action, it adds 1d5 to the damage inflicted to Crew Population.
+When a ship with a Storm Troopers detachment conducts a hit and run raid, the raid doubles the amount of Hull Integrity damage dealt. When a ship with a Storm Troopers detachment wins an opposed Command Test while defending in a boarding action, it adds 1d5 to the damage inflicted to Crew Population.
 
 There are no Poor Craftsmanship Storm Troopers; a Storm Trooper is by nature extremely well-trained. Good and Best Craftsmanship detachments have even better training in shipboard and zero-gee tactics, and grant a +5 and +10 bonus to opposed Command Tests, respectively.
 
@@ -7224,7 +7224,7 @@ A Land Speeder or motorbike only needs one driver, a shuttle requires a pilot an
 
 numbers should be considered ‘rough’ estimates, and the GM should determine whether players may cram one more person in their double-seat skimmer, or how many barrels of promethium will fit in the passenger compartment of their shuttle.
 
-#### MANOEUV RABILITY
+#### MANOEUVRABILITY
 
 A land speeder is extremely fast and agile, able to perform complex manoeuvres and respond to the pilot’s every command. A Vindicator Tank, however, is slow and unwieldy—more likely to go through a building than around it. Although much of a vehicle’s manoeuvring depends on the skill of the driver, some vehicles are innately more manoeuvrable than others. This is represented by the vehicle’s Manoeuvrability, which provides a modifier (either positive or negative) to the driver’s Drive or Pilot Skill while operating said vehicle. This modifier is applied whenever a Drive or Pilot Test is made using the vehicle.
 
@@ -7878,7 +7878,7 @@ encountering xenos parties. An Astropath can
 
 utilise empathic powers to determine what
 
-another being is feeling or th inking, useful when bartering or for locating a hidden foe. They can also act in a combative role, providing both offensive and defensive psychic abilities. Astropaths can dominate a foe, or read the mysterious currents of the past, present, and future; and can also manifest their awesome psychic powers physically, throwing objects and creating energy bolts to hurl across physical space with the power of their minds. Though by no means as powerful as a Sanctioned Psyker, Astropaths can assist with ship combat by providing much-needed support and directing their abilities in strange and awesome ways that can sometimes mean the difference between victory and defeat.
+another being is feeling or thinking, useful when bartering or for locating a hidden foe. They can also act in a combative role, providing both offensive and defensive psychic abilities. Astropaths can dominate a foe, or read the mysterious currents of the past, present, and future; and can also manifest their awesome psychic powers physically, throwing objects and creating energy bolts to hurl across physical space with the power of their minds. Though by no means as powerful as a Sanctioned Psyker, Astropaths can assist with ship combat by providing much-needed support and directing their abilities in strange and awesome ways that can sometimes mean the difference between victory and defeat.
 
 While one Astropath can be powerful, two or more acting in concert can be downright formidable! Called Astropathic Choirs, these psychically-tuned groups of Astropaths are often directed by the ship’s Mind-Speaker (an Astropath who has been specially trained for the task). This specialised Astropath can find the calm within the maelstrom of the Choir’s minds to receive and direct messages across the cosmos—far more than a lone Astropath ever could. With the aid of the Astropathic Relays, the Astropath can connect to the network of telepathic ducts scattered about the Imperium and can send and receive messages far faster than any other method. Additionally, within the gestalt mind of the choir, an Astropath’s powers can be magnified ten-fold.
 
@@ -8152,7 +8152,7 @@ him. At Psy Rating 7+, the psyker is able to pin–point the
 
 source of the disturbances with accuracy. Technique Trees:Warp Manipulation
 
-#### BASIC TE CHNIQUE : DETECT WARP BREACH
+#### BASIC TECHNIQUE : DETECT WARP BREACH
 
 Theosophamers are able to detect the small and fragile cracks
 
@@ -8218,7 +8218,7 @@ and other psykers of the Imperium.
 
 <!-- page 199 -->
 
-#### WARP MANIPULATION TE CHNIQUES
+#### WARP MANIPULATION TECHNIQUES
 
 Masters of Theosophamy are relatively common in the Koronus Expanse. The Astropaths referred to as Transubstantial Initiates are particularly drawn to Theosophamy.
 
@@ -8304,7 +8304,7 @@ By using his telepathic powers, the Astropath is able to link together the minds
 
 #### Telepathic Jamming
 
-Opening himself up to the Immaterium, an Astropath is able to generate a type of ‘white-noise’ that serves to block out all astropathic communications. Should an enemy vessel have an Astropath (or similar type psyker) on board, this action serves to impede their ability to send or receive messages via telepathy. To do this, the Astropath makes a Challenging (+0) Psyniscience Focus Power Test. For every degree of success, the Astropath generates interference in a radius of 1 Vo id Un it (VU). Should any psyker wis h to send or receive astro-telepathic signals, they will need to make an Opposed Willpower Test against the jamming Astropath.
+Opening himself up to the Immaterium, an Astropath is able to generate a type of ‘white-noise’ that serves to block out all astropathic communications. Should an enemy vessel have an Astropath (or similar type psyker) on board, this action serves to impede their ability to send or receive messages via telepathy. To do this, the Astropath makes a Challenging (+0) Psyniscience Focus Power Test. For every degree of success, the Astropath generates interference in a radius of 1 Void Un it (VU). Should any psyker wish to send or receive astro-telepathic signals, they will need to make an Opposed Willpower Test against the jamming Astropath.
 
 <!-- page 202 -->
 
@@ -8318,7 +8318,7 @@ By utilising their powers of foresight, an Astropath can see into the near futur
 
 #### Inspiring Presence
 
-Astropaths who possess the power Inspire can use this power and the ir natural abilit ies to assist wit h boarding actions. To do this, the Astropath must be with the boarding characters prior to their Hit and Run action. He does not need to accompany
+Astropaths who possess the power Inspire can use this power and their natural abilities to assist with boarding actions. To do this, the Astropath must be with the boarding characters prior to their Hit and Run action. He does not need to accompany
 
 the raid, just be present prior to its initiation. The Astropath makes a Challenging (+0) Psyniscience Focus Power Test. If he succeeds, then he may impart a +10 Bonus per degree of success for either the Pilot (Space Craft) Test or the Command Test portion of the Hit and Run Extended Action (see page 218 of ROGUE TRADER for details).
 
@@ -8628,7 +8628,7 @@ At its heart, the decision to make a Common Endeavour into a Background Endeavou
 
 Once the decision has been made to involve NPCs and make a Common Endeavour into a Background Endeavour, steps need to be taken by the Explorers to ensure that the thing gets done correctly.
 
-#### MARSHALLING RE SOURCES
+#### MARSHALLING RESOURCES
 
 Now that the decision has been made to make a Common Endeavour into Background Endeavour, the first step toward executing the order is a marshalling of resources. During this phase, the Explorers take stock of what they need to complete the Endeavour and what men and materiel they have at hand to commit to it. Chances are that the Explorers will have everything that they need, as they should have already planned to complete this as a Common Endeavour
 
@@ -8836,9 +8836,9 @@ Themes: Military With their mothership gone and their organisation shattered, th
 
 as well. These remaining pirates should be very dogged and savage fighters, proving over and over again that there truly is nothing more dangerous than a man with nothing to lose.
 
-#### SURVEY ASTEROID FIELDS, GA S CLOUDS
+#### SURVEY ASTEROID FIELDS, GAS CLOUDS
 
-#### AND OTHER NATURAL RE SOURCES
+#### AND OTHER NATURAL RESOURCES
 
 Greater Endeavour, +3 Profit Factor, 1,200 Achievement Points Before any serious trading can begin, the Explorers must first know what they’ve got to deal with. Earlier, the Explorers charted possible deposits of natural resources during their initial investigation of the cluster. Now is the time to see if any of these potential mother lodes will bear fruit.
 
@@ -8964,7 +8964,7 @@ While it’s true that one has to spend money to make money, and that all influe
 
 The following rules for Acquisitions and Profit Factor do change and elaborate the Acquisition Rules. The GM should make it clear to the players that he intends to use these rules before a game begins.
 
-## MAKING MULTIPLE ACQU ISITION TESTS
+## MAKING MULTIPLE ACQUISITION TESTS
 
 The most common way that young or imprudent Rogue Traders abuse their wealth is by spending it wildly and without regard to the consequences. While it is true that keeping up appearances—looking and acting the part of a dashing, well-heeled intergalactic tradesman in charge of a powerful shipping concern—is an important part of being that dashing, well-heeled intergalactic tradesman, keeping things in perspective is also important. Not every trading ship needs gold-plated macrobatteries, and not every retinue needs to be dressed in the finest fabrics and rarest armour.
 
@@ -9658,7 +9658,7 @@ any items
 
 artefacts brought from the depths of the Expanse,
 
-Yes, of course I have visited Port Wander; one can hardly venture to the Expanse without doing so. From approach it seems more like a child dashed together whatever parts were available with no discernible plan; unlike the orbital stations of Scintilla or Malfi. It resembles one of Scintilla’s hives in scope and bustle, if not scale, and in many places is as dangerous as the darkest depths of an underhive. I would add, however, that returning from a long voyage in the Expanse can lead one to see the port in an entirely different light. Where the Expanse has no law, no order, no rule other than what you force on it, the station is still under Imperial control, and rule d with Imperial justice. In the wilds beyond our sector you must constantly watch for attack or ambush, but here one may settle somewhat and take one’s ease. That is not to say there are no dangers, but here they are of a more a subtle nature. The overt threat gives way to the watchful look of many spies and informants. Where outside you are free to act as you please, here you must remember there are many envious eyes and those eager to pounce on any imagined heresy or infraction.
+Yes, of course I have visited Port Wander; one can hardly venture to the Expanse without doing so. From approach it seems more like a child dashed together whatever parts were available with no discernible plan; unlike the orbital stations of Scintilla or Malfi. It resembles one of Scintilla’s hives in scope and bustle, if not scale, and in many places is as dangerous as the darkest depths of an underhive. I would add, however, that returning from a long voyage in the Expanse can lead one to see the port in an entirely different light. Where the Expanse has no law, no order, no rule other than what you force on it, the station is still under Imperial control, and ruled with Imperial justice. In the wilds beyond our sector you must constantly watch for attack or ambush, but here one may settle somewhat and take one’s ease. That is not to say there are no dangers, but here they are of a more a subtle nature. The overt threat gives way to the watchful look of many spies and informants. Where outside you are free to act as you please, here you must remember there are many envious eyes and those eager to pounce on any imagined heresy or infraction.
 
 Your mother, Lord-Captain Aoife Armengarde Bearer of the Armengarde Warrant and master of the cruiser Bansidhe
 
@@ -9792,7 +9792,7 @@ tunnels when pursued. As the station builds more and more layers, older sections
 
 At the bottom of the Central Bastion, separated by Arbitratormanned blast doors, the Adeptus Arbites watch and judge those who govern Port Wander. Here is where the servants of the Emperor’s Law reside and His Law is faithfully adjudicated. Heavily fortified like all Arbites precincts, it can withstand almost any assault if needed and will stand as the last bastion of the Imperium should the rest of the station fall. There is rumour that the Arbites also maintain a hidden asteroid precinct-fortress as well, which they will neither confirm nor deny.
 
-#### CIVILIAN QUART ERS
+#### CIVILIAN QUARTERS
 
 Port Wander has a population of roughly five million, and the majority of these are civilians, all of whom must be housed within the port. From elaborate state rooms, simple berths, bunked quarters, or doss spaces near the outer hull all are available and all cost. For those not choosing to live in the station there are of course their own ships, if they are moored within a short distance and accessible by shuttle.
 
@@ -9900,7 +9900,7 @@ mined and developed since Port Wander’s founding. Some of the larger asteroids
 
 • S/914 R IX: This asteroid-turned-repair yard and its attending hab-stations are largely left unbothered by Imperial Authority. Led by Foremistress Rhaelee Mahvorn III (see page 246), the yard has a reputation for reliable and fast repairs with no questions. However, the yard does not suffer those who cannot (or will not) pay their debts, and are rumoured to have contacts among some of the pirate vessels that drift outsystem. • B/017 C III: The largest shipyard in the system, B/017 is a gigantic gothic-tiered scaffolding almost twelve kilometres long, designed to house all but the very largest Imperial warships and mass conveyors. It is controlled jointly by the Imperial Navy and House Krin, and its clients are a mix of military and civilian vessels. Although there is little new ship construction in the Port Wander system, B/017 does turn out a new heavy transport every half-century or so. • Hab 21: Amongst the numerous drifting hab stations around the port, Hab 21 is far more infamous than its modest 500-metre size would suggest. The small station is a critical node in one of the Cold Trade smuggling operations, and a steady stream of unregistered shuttles constantly enter and depart its docking bays. • The Bounty Ring: A chain of mined-out asteroids turned low-gee farms, the Bounty Ring provides half the foodstuffs for Port Wander and the surrounding space. All aboard the station recognise just how important the Bounty Ring is to Port Wander’s existence, and the Navy keeps an intersystem defence monitor and two orbital weapons platforms on station at all times.
 
-#### STA T ION DEFENCES
+#### STATION DEFENCES
 
 As it is a fairly isolated station on the edge of the Calixis Sector, Port Wander must be able to defend itself. In this regard, the station is quite capable. Batteries of macrocannon dot the outer edges of the station. Interspaced between them are multi-laser, autocannon, and Vulcan mega-bolter turrets for point defence and ordinance suppression. The station’s main offensive weapons are the dorsal and keel long-range lance batteries in the central bastion. In addition, the station has a dozen orbital weapons platforms in close attendance. Together, Port Wander’s defences rival a Naval cruiser squadron.
 
@@ -9912,7 +9912,7 @@ For offensive operations in the Rubycon II system, Port Wander maintains five de
 
 In many ways Port Wander operates like its own city, and over the many years of existence has adopted its own unique holidays to accompany the standard Imperial and Calixian dates. These include: • Feast of the Alignment—This marks the date the Navy regained control of the station. It is a grand holiday for Naval personnel, with double rations and amasec for the ratings as well as a huge feast for the officers. Unsurprisingly, the civilian population does not celebrate it with the same fervour. • Salvation Day—A celebration to mark the end of the siege from Waaagh! Gulgrog, who surrounded the port with a huge fleet in 422.M41. Unlike many of the other festival days, it is marked with some degree of acrimony as many of the Rogue Trader fleets refused to come to the port’s aid in these dark times, finding it more profitable to stay out of the conflict or request impossible fees for their efforts. The vile greenskins had almost brought the station to collapse with constant bombardment and fighter attacks until the valiant Imperial Navy came to the rescue. It is common for many a toast to be raised to Battlefleet Calixis on this day, and for many a drink to be poured on the floor at the mention of any of the Rogue Traders who demonstrated their true colours during the conflict. • Discovery Day—A somewhat fanciful holiday “honouring” Rogue Trader Vivaldi Jontur’s “discovery” of the Rubycon system. It is celebrated in a humorous fashion mostly by the station’s civilians, who spend the day searching for lost items or cleverly hiding things from their friends. On occasion, however, this has been used as a cover to steal valuables with the thieves claiming they “were only celebrating” should they be caught. • Comet Fall—This happens whenever a comet comes near the station. Though it is probably stripped of most of its ice by that time, there is still plenty to be harvested if it is large enough. Most of the comet miners gather at the port for a collective effort, and indulge in friendly rivalries to see which clans can mine the most water before the remains drift too far from the station. Days of hard work take place, with much feasting and camaraderie to follow, and additional water rations are available throughout the port in the weeks thereafter. • Opening of the Maw—This day of feasting celebrates the successful return of Purity Lathimon from the Expanse, opening the way for reliable passage through the Maw. This is often celebrated by feasting, though other, more sinister excesses are also prevalent. It has become a matter of honour for some nobility to provide the most exotic delicacies or darkest indulgences from the distant corners of the Expanse, resulting in a influx of smuggling in the weeks before.
 
-## THE RULING FA CTIONS
+## THE RULING FACTIONS
 
 Port Wander is a domain of the Imperium of Mankind ruled
 
@@ -10024,7 +10024,7 @@ To the people of Port Wander, Morthus has become as constant as the thrum of the
 
 Servitors are a necessity on a station like Port Wander, their presence overlooked by most. Through the constant, unflagging labour of a mindless horde of thousands Port Wander is kept operational. Overseeing these labourers is Constructor Acholus, the master architect of Port Wander. Acholus was installed on the Port nearly two centuries ago by the Priesthood of Mars, to serve Magos Toronos by both managing the servitors and organising the slow, but constant expansion of the station. A rigidly orthodox servant of the Machine God, Constructor Acholus attends his duties with the pragmatic efficiency so prized by his cult, a swarm of servo-skulls continually darting to and fro about him, relaying messages to his servitor charges throughout the station.
 
-As his servants carry out their ceaseless labours, practically unseen by the Port’s inhabitants, they watch and record, and utilising his superhuman ability to process in formation, Acholus takes note of what they see. The majority of this information is mere trivium, useful only for predicting possible future expansions. However it was through this host of mindless agents that the Constructor became aware of troubling rumours, that his superior, Magos Toronos, may be engaged in uncovering proscribed tech artifacts. Now the Constructor finds himself burdened by a crisis of loyalty. While the orthodox Martian priest bristles at the possibility of Toronos’ profanity, his pragmatic sense of duty requires more than just rumours to level an accusation of tech-heresy against a Magos of such accomplishment. In order to illuminate his suspicions with facts, Constructor Acholus has instructed his countless charges to keep a passing watch on Toronos and those visitors to the Port she deals with personally.
+As his servants carry out their ceaseless labours, practically unseen by the Port’s inhabitants, they watch and record, and utilising his superhuman ability to process information, Acholus takes note of what they see. The majority of this information is mere trivium, useful only for predicting possible future expansions. However it was through this host of mindless agents that the Constructor became aware of troubling rumours, that his superior, Magos Toronos, may be engaged in uncovering proscribed tech artifacts. Now the Constructor finds himself burdened by a crisis of loyalty. While the orthodox Martian priest bristles at the possibility of Toronos’ profanity, his pragmatic sense of duty requires more than just rumours to level an accusation of tech-heresy against a Magos of such accomplishment. In order to illuminate his suspicions with facts, Constructor Acholus has instructed his countless charges to keep a passing watch on Toronos and those visitors to the Port she deals with personally.
 
 #### MAGOS TORONOS
 
@@ -10048,7 +10048,7 @@ Regardless, her followers strongly outnumber her detractors and she exercises a 
 
 #### MARSHAL DHORIN
 
-Port Wander is a troublesome place for those in authority. It provides a great deal of power and influence, positioned as it is on the one safe path to the Koronus Expanse. However, this location makes it a perfect stepping off point for those recalcitrant elements of Imperial society wishing to make their escape into unpatrolled space. It was the latter that first drew the vigilant Marshal Dhorin to the Port. As a Judge of the Adeptus Arbites, Dhorin was responsible for tracking down and apprehending fugit ives of the Imperia l Law, crim inals responsible for he inous crimes beyond the scope of planetary enforcers.
+Port Wander is a troublesome place for those in authority. It provides a great deal of power and influence, positioned as it is on the one safe path to the Koronus Expanse. However, this location makes it a perfect stepping off point for those recalcitrant elements of Imperial society wishing to make their escape into unpatrolled space. It was the latter that first drew the vigilant Marshal Dhorin to the Port. As a Judge of the Adeptus Arbites, Dhorin was responsible for tracking down and apprehending fugitives of the Imperial Law, criminals responsible for he inous crimes beyond the scope of planetary enforcers.
 
 One such criminal, Chiros Artaemos, whose crimes included over a dozen murders of Imperial officers and officials through three systems, had eluded Dhorin for three years. In the final weeks of the man hunt, Dhorin tracked Artaemos to Port Wander before he escaped further into the Expanse. While on station, the Arbites Judge was foiled time and again by what he perceived as the mismanagement of the Arbitrators assigned to the port. After a wearisome investigation and a desperate confrontation Dhorin cornered and eventually executed the assassin. His duty done, the Arbites agent turned his attention to the Proctors managing the station’s precinct. In a ruthless move he had the leading arbitrators demoted and reassigned throughout the system, and assumed control of the precinct himself.
 
@@ -10124,7 +10124,7 @@ however, preferring the company of the station’s most indolent rogues as a mat
 
 Rumour-trading and word of ships and cargo at dock will hold his attention for a time, and though his rumours are as cheap as the hat on his head, he dispenses the occasional gem. When one has nothing to go on, he seeks out Thran Finn. If he leaves with nothing else, he will at least have had a laugh. For reliable informants willing to take the time and effort to temper a long-lasting relationship, Thran will gladly return the favour. Such a rapport is rare, however, given that the longer one works with Thran, the more likely it is that misfortune will befall him...though Thran makes sure to keep his own mechanical hands as clean of violence as possible, preferring to leave the dirty work up to others.
 
-#### HONOURABLE RE PRESENTA T IVE PULT ARCHNORN
+#### HONOURABLE REPRESENTATIVE PULT ARCHNORN
 
 Port Wander hosts the Honourable Representative Pultarch Norn, representing House Krin, the pre-eminent supplier of loans, bonds of credit and surety of funds across the Calixis Sector. As the envoy of the most powerful financiers in the sector, he is one of the most influential individuals in residence, and his power carries far beyond the confines of the station. Though he is not a blood member of House Krin, he is one of their most trusted and senior servants, and has power to broker terms on vast sums of Throne Gelt. Gaunt and angular, he favours heavy black and gold robes with fingers sheathed in rings of authority and rank. He is spoken of by many as the “Gilded Crow,” though he is never addressed as such to his face. He is rarely seen outside of his rooms in the Chambers of Gold where he meets with those who have procured the proper type of introduction. The sole concern of this trusted servant is a good return on an investment or loan, and if that return is not met, his second concern is that a debt be paid in full. Should matters proceed beyond that, there are many employees who can deal with the necessary collections and deliver sharp lessons in correct payment practices.
 

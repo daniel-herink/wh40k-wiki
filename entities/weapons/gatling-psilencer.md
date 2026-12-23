@@ -5,7 +5,7 @@ type: weapon
 created: 2026-12-22
 updated: 2026-12-22
 lines: [dh1]
-tags: [weapon, line-dh1, no-description]
+tags: [weapon, line-dh1]
 sources:
   - "dh1/dh1-daemon-hunter p135"
 class: ["Heavy"]
@@ -21,7 +21,9 @@ class: ["Heavy"]
 
 ## Description
 
-_No description in source._
+The Dreadknight may mount two additional ranged weapons: a Gatling Psilencer, Heavy Incinerator, or Heavy Psycannon. It may only mount each weapon once. These are identical to the Incinerator, Psycannon, and Psilencer, but with the augmented attributes found in Table 5-6.
+
+_Source: DH1 Daemon Hunter, p. 135_
 
 ## Man's Reach Exceeds His Grasp
 

@@ -269,9 +269,13 @@
    "kind": "weapon-thrown-or-grenade",
    "table_page": 113,
    "section": null,
-   "match": null,
+   "match": "linked",
    "chapter": 4,
-   "categories": []
+   "categories": [],
+   "page": 113,
+   "heading": "Agoniser",
+   "text": "These exceptionally sophisticated close combat weapons overwhelm a target’s senses and can even cause long-term damage to the central nervous system through intense pain. Agonisers come in a variety of forms, with the most common being whips and barbed flails, though talonfingered gauntlets are also favoured. Best Craftsmanship agonisers also cause 1d5 permanent Perception Damage in addition to their other effects whenever they inflict Critical Damage on a living creature.",
+   "chars": 477
   },
   {
    "table": 4,
@@ -280,9 +284,13 @@
    "kind": "weapon-thrown-or-grenade",
    "table_page": 113,
    "section": null,
-   "match": null,
+   "match": "linked",
    "chapter": 4,
-   "categories": []
+   "categories": [],
+   "page": 113,
+   "heading": "Agoniser",
+   "text": "These exceptionally sophisticated close combat weapons overwhelm a target’s senses and can even cause long-term damage to the central nervous system through intense pain. Agonisers come in a variety of forms, with the most common being whips and barbed flails, though talonfingered gauntlets are also favoured. Best Craftsmanship agonisers also cause 1d5 permanent Perception Damage in addition to their other effects whenever they inflict Critical Damage on a living creature.",
+   "chars": 477
   },
   {
    "table": 4,
@@ -471,9 +479,13 @@
    "kind": "armour",
    "table_page": 116,
    "section": null,
-   "match": null,
+   "match": "linked",
    "chapter": 4,
-   "categories": []
+   "categories": [],
+   "page": 115,
+   "heading": "Xenohide Clothing",
+   "text": "Crafted from the flayed hides of arena beasts or slaves (living or dead), these garments are common clothing amongst the Dark Eldar of the Nexus of Shadows. The toughened nature of the material helps ward off would-be murderers and other common hazards of the Bonespires and the Shadow Arteries alike.",
+   "chars": 301
   },
   {
    "table": 5,
@@ -482,9 +494,13 @@
    "kind": "armour",
    "table_page": 116,
    "section": null,
-   "match": null,
+   "match": "linked",
    "chapter": 4,
-   "categories": []
+   "categories": [],
+   "page": 115,
+   "heading": "Xenohide Clothing",
+   "text": "Crafted from the flayed hides of arena beasts or slaves (living or dead), these garments are common clothing amongst the Dark Eldar of the Nexus of Shadows. The toughened nature of the material helps ward off would-be murderers and other common hazards of the Bonespires and the Shadow Arteries alike.",
+   "chars": 301
   },
   {
    "table": 5,

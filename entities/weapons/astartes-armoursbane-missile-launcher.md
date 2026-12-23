@@ -5,7 +5,7 @@ type: weapon
 created: 2026-12-18
 updated: 2026-12-22
 lines: [dw]
-tags: [weapon, line-dw, no-description]
+tags: [weapon, line-dw]
 sources:
   - "dw/dw-ritesofbattle p142"
 class: ["Heavy"]
@@ -23,7 +23,9 @@ _※ DW ritesofbattle p. 142: Range printed as “200”, corrected to “200m�
 
 ## Description
 
-_No description in source._
+The armourbane missile launcher (unique to the Jericho Reach Deathwatch) is a squat, wide-barrelled launcher half as tall as a Space Marine. That’s where the similarities end however, for whereas the anti-aircraft missile launcher is built to take down airborne targets, the armourbane specialises in dealing with heavily-armoured ground units. This launcher is typically loaded with hunter-killer krak missiles, and is fitted with an array of augurs and special cogitators to guide its missiles smoothly to their targets. Armourbane launchers give a Killteam extra protection against armoured vehicles and large xenos beasts over and above that of a standard Soundstrike missile launcher. The special augur array mounted to the armourbane combines the benefits of a preysense sight and a red-dot laser sight. These powerful augurs, along with the special ground following cogitators, grants a +20 bonus to Ballistic Skill Tests when attacking ground-based targets. The armourbane launcher can be used against flying enemies in an emergency, but isn’t well suited for it and loses the +20 bonus to Ballistic Skill Tests when doing so.
+
+_Source: DW ritesofbattle, p. 138 (described under ““Armourbane” Missile Launcher”)_
 
 ## Man's Reach Exceeds His Grasp
 

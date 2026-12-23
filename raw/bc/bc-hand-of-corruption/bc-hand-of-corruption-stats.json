@@ -1,7 +1,7 @@
 {
  "slug": "bc-hand-of-corruption",
  "pages": 142,
- "chars": 681664,
+ "chars": 681665,
  "avg_chars": 4800,
  "empty_pages": [
   1,
@@ -18,8 +18,8 @@
  "running_dropped": 137,
  "drop_caps": 25,
  "tables_rendered": 0,
- "lig_joins": 6,
+ "lig_joins": 5,
  "dup_ratio": 0.0,
- "seconds": 24.6,
+ "seconds": 27.6,
  "error": null
 }

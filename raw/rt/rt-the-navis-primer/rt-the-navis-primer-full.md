@@ -273,15 +273,15 @@ ERS]V"¶"+5VSedR_U3VecRjR]d
 
 1d10 Roll Effect
 
-Hous e Visscher has betrayed this organisation in the past and the representati ve remembers the ir duplicity. The Navigator, and any Explorer s who openly support him or House Visscher, suffers a –10 penalty to all Intera ction Tests with thi s individual and his cohorts.
+House Visscher has betrayed this organisation in the past and the representative remembers their duplicity. The Navigator, and any Explorers who openly support him or House Visscher, suffers a –10 penalty to all Interaction Tests with this individual and his cohorts.
 
 1–2
 
-House Visscher long ago performed a great service for this organisation, and the representative thinks of House Visscher favourabl y. The Navigator, or any one oth er Exp lorer obviously associat ed with him, gains a +10 bonus to his first Interaction Test with this individual and his cohorts.
+House Visscher long ago performed a great service for this organisation, and the representative thinks of House Visscher favourably. The Navigator, or any one other Explorer obviously associated with him, gains a +10 bonus to his first Interaction Test with this individual and his cohorts.
 
 3–9
 
-House Visscher recently performed a trul y grand favour for this organisation and the representative has not forgotten this magnanimous gesture. The Navigator and his allies gain a +10 bonus to all Interaction Tests with this individual and his cohorts.
+House Visscher recently performed a truly grand favour for this organisation and the representative has not forgotten this magnanimous gesture. The Navigator and his allies gain a +10 bonus to all Interaction Tests with this individual and his cohorts.
 
 10
 
@@ -503,11 +503,11 @@ Charts plotting routes through the Immaterium are not at all like conventional c
 
 ERS]V#¶"+C`feVDeRSZ]ZejR_UCZd\d
 
-1d10 Roll Effect 1–3 Stable Route: The Navigator gains a +10 bonus on any Tests to chart this route for future use (see page 34). 4–5 Indi rect Path: Do uble the GM’s Calculation of Duration.
+1d10 Roll Effect 1–3 Stable Route: The Navigator gains a +10 bonus on any Tests to chart this route for future use (see page 34). 4–5 Indirect Path: Double the GM’s Calculation of Duration.
 
-Haunted Passag e: Dou ble the GM’s Calculation of Duration and add +10 to any rolls made on Ta ble 2–5: Warp 6 Travel Hallucination s (see page 31).
+Haunted Passage: Double the GM’s Calculation of Duration and add +10 to any rolls made on Table 2–5: Warp 6 Travel Hallucinations (see page 31).
 
-Surly Route: Double the GM’s Calculation of Duration and the Nav igator suffers a –10 penalty on hi s Psyniscience 7 Test in Divining the Auguries (see page 28). 8 Untraceabl e Trail: Double the GM’s Calculation of Duration and the route cannot be charted (see page 34 ). 9 Lightless Path: Double the GM’s Calculation of Duration and the Astronomi can is obscured for the trip. 10 Byza ntine Route: Triple the GM’ s Calculation of Duration.
+Surly Route: Double the GM’s Calculation of Duration and the Navigator suffers a –10 penalty on his Psyniscience 7 Test in Divining the Auguries (see page 28). 8 Untraceable Trail: Double the GM’s Calculation of Duration and the route cannot be charted (see page 34 ). 9 Lightless Path: Double the GM’s Calculation of Duration and the Astronomican is obscured for the trip. 10 Byza ntine Route: Triple the GM’ s Calculation of Duration.
 
 ## GM’S VOYAGE CALCULATION
 
@@ -515,7 +515,7 @@ As soon as the captain declares his intention to travel the Warp, the GM secretl
 
 ERS]V#¶#+8>»d4R]Tf]ReZ`_`W5fcReZ`_
 
-1d10 Roll GM’s Calculation of Journey Durati on 1–2 1d5 days 3– 4 1d5 +5 days 5–6 2d10+10 days 7–8 3d10+50 days 9 4d10+150 days 10 5d10+250 days
+1d10 Roll GM’s Calculation of Journey Duration 1–2 1d5 days 3– 4 1d5 +5 days 5–6 2d10+10 days 7–8 3d10+50 days 9 4d10+150 days 10 5d10+250 days
 
 #### STABILITY
 
@@ -545,15 +545,15 @@ When attempting to determine the status of a Warp route, as described in Divinin
 
 sThe Navigator casts human bones inscribed with runes and interprets the pattern of their fall. sThe Navigator enters a self-induced trance, during which he screams out prophecies of the ship’s fate in a guttural tongue that can only be translated by a specially adapted servitor. sThe Navigator dissects an avian, hurling its entrails at the wall before reading the trails of blood that slide down the surface.
 
-1d5 Roll Navi gator’s Duration Estimate Navigator’s Portent of Astronomican
+1d5 Roll Navigator’s Duration Estimate Navigator’s Portent of Astronomican
 
 1 x GM’s Calculation of Duration (including modifications from 1 Table 2–1: Route Stability and Risks)
 
-1/2 x GM’s Calcula tion of Duration (including modifications from 2 Table 2–1: Route Stabi lity and Risks)
+1/2 x GM’s Calculation of Duration (including modifications from 2 Table 2–1: Route Stability and Risks)
 
-2 x GM’s Calcu lation of Durati on (including modifications from 3 Table 2–1: Route Sta bility and Risks)
+2 x GM’s Calculation of Duration (including modifications from 3 Table 2–1: Route Stability and Risks)
 
-3 x GM’s Calculation of Du ration (includin g modifications from 4 Table 2–1: Route Stability and Risks)
+3 x GM’s Calculation of Duration (including modifications from 4 Table 2–1: Route Stability and Risks)
 
 3 x GM’s Calculation of Duration (including modifications from 5 Table 2–1: Route Stability and Risks)
 
@@ -561,7 +561,7 @@ sThe Navigator casts human bones inscribed with runes and interprets the pattern
 
 The Navigator is unsure of the clarity of the Astronomican for this route.
 
-The Na vigator is unsure of the clarity of the Astronomican for this route.
+The Navigator is unsure of the clarity of the Astronomican for this route.
 
 The Navigator is unsure of the clarity of the Astronomican for this route.
 
@@ -603,9 +603,9 @@ All characters must make a Willpower Test as soon as their ship translates to th
 
 <!-- page 31 -->
 
-ERS]V#¶%+G`jRXV5f cReZ `_
+ERS]V#¶%+G`jRXV5fcReZ `_
 
-Result of Test Actual Duratio n of Passage 3+ Degrees of Success 1/4 x GM’s Calculation of Duration (including changes from Table 2–1: Route Stability and Risks) 2 Degrees of Success 1/2 x GM’s Calculation of Duration (including changes from Table 2– 1: Route Stability and Risks) 1 Degree of Success 3/4 x GM’s Calculation of Duration (including changes from Table 2–1: Rou te Stability and Risks) Success GM’s Calculation of Duration (includ ing changes from Table 2–1: Route Stabi lity and Risks) Failure 2 x GM’s Calculation of Duration (including changes from Table 2–1: Route Stability and Risks) 1 Degree of Failure 3 x GM’s Calculation of Duration (including changes from Table 2–1: Route Stability and Risks) 2+ Degree of Failure 4 x GM’s Calculation of Duration (in cluding changes from Table 2–1: Route Sta bility and Risks)
+Result of Test Actual Duration of Passage 3+ Degrees of Success 1/4 x GM’s Calculation of Duration (including changes from Table 2–1: Route Stability and Risks) 2 Degrees of Success 1/2 x GM’s Calculation of Duration (including changes from Table 2– 1: Route Stability and Risks) 1 Degree of Success 3/4 x GM’s Calculation of Duration (including changes from Table 2–1: Route Stability and Risks) Success GM’s Calculation of Duration (including changes from Table 2–1: Route Stability and Risks) Failure 2 x GM’s Calculation of Duration (including changes from Table 2–1: Route Stability and Risks) 1 Degree of Failure 3 x GM’s Calculation of Duration (including changes from Table 2–1: Route Stability and Risks) 2+ Degree of Failure 4 x GM’s Calculation of Duration (including changes from Table 2–1: Route Stability and Risks)
 
 ## 3 STAGE : LOCATING THE ASTRONOMICAN
 
@@ -635,59 +635,59 @@ ERS]V#¶&+HRcaEcRgV]9R]]fTZ _ReZ`_d
 
 Roll Result
 
-Phobia: The character suffers from a sev ere Phobia (see page 297 of the ROGUE TR ADER Core Rulebook) and whenever 01–40 he scores a 9 on any die he rolls, he believes that he sees the object of his Phobia unt il the vessel leaves the Warp.
+Phobia: The character suffers from a severe Phobia (see page 297 of the ROGUE TRADER Core Rulebook) and whenever 01–40 he scores a 9 on any die he rolls, he believes that he sees the object of his Phobia until the vessel leaves the Warp.
 
-Malignancy: The character’s tormented psyche bubbles to the surface as a physical effect. He rolls on Table 10–8: 41–70 Malignancies (see page 300 of the ROGUE TR ADER Core Rulebook). This Malignancy disappears once the ship exits the Warp.
+Malignancy: The character’s tormented psyche bubbles to the surface as a physical effect. He rolls on Table 10–8: 41–70 Malignancies (see page 300 of the ROGUE TRADER Core Rulebook). This Malignancy disappears once the ship exits the Warp.
 
-The Horror! The Ho rror!: The character experiences visions that reveal the true horror of reality. This creeps up on 71–90 him gradually; he gains 2 Insanity Points immediately, plus 1 Insa ni ty Point per 30 days in the Warp thi s journey.
+The Horror! The Horror!: The character experiences visions that reveal the true horror of reality. This creeps up on 71–90 him gradually; he gains 2 Insanity Points immediately, plus 1 Insanity Point per 30 days in the Warp this journey.
 
-The Flesh is Weak: At the end of any Warp encounter, the cha racter sees the Warp’s mark on his flesh and must make a Challenging (+0) Willpower Test. If he fail s, he believes he is mutatin g, and tries to cut away the corrupt ion, dealing 1d10 Rending Damage to himself, plus an extra 2 Dama ge for every Degree of Failure on his Willpower Te st .
+The Flesh is Weak: At the end of any Warp encounter, the character sees the Warp’s mark on his flesh and must make a Challenging (+0) Willpower Test. If he fails, he believes he is mutating, and tries to cut away the corruption, dealing 1d10 Rending Damage to himself, plus an extra 2 Damage for every Degree of Failure on his Willpower Test .
 
 91–110
 
-Mutants, Mutants Everywhere! : The character must make a Perception Test every time he interacts with an other friendly character, unless he has already made such a Test for that character. If he passes the Test, and at least one of the dice he rolls results in a 9, he becomes convinced that the character is hiding a mutation acquired during translati on and must react to him accordingly. Otherwise, he finds no “evidence” of the character’s mutation—for now!
+Mutants, Mutants Everywhere! : The character must make a Perception Test every time he interacts with an other friendly character, unless he has already made such a Test for that character. If he passes the Test, and at least one of the dice he rolls results in a 9, he becomes convinced that the character is hiding a mutation acquired during translation and must react to him accordingly. Otherwise, he finds no “evidence” of the character’s mutation—for now!
 
 111–130
 
-Dreams of Corruption: Whispered dreams beguile the character during the journey, tempting him to serve the dark gods into whose realm he has trespassed. These dreams chip away at his soul as he progresses thr ough the Warp; he gains 1d5 Co rruption Points immediatel y, plu s 1 Corruption Point per 60 days he spends in the Wa rp this journey.
+Dreams of Corruption: Whispered dreams beguile the character during the journey, tempting him to serve the dark gods into whose realm he has trespassed. These dreams chip away at his soul as he progresses through the Warp; he gains 1d5 Corruption Points immediately, plus 1 Corruption Point per 60 days he spends in the Warp this journey.
 
 131–150
 
-Doom and Despair: The character is overwhelmed by the utter despair of his situation. Knowing that the entire vessel is doomed, he seeks to end his life by his own hand rather than be torn apart by Daemons. The character becomes morose and fearful, and at the start of any Warp travel encounter, the character must make a Ch al lenging (+0) Wi llpower Test. If he pa sses, he musters enough will to carry on, but if he fails, he must attempt to commit suicide at some poi nt during the enco unter. His attempt might endanger other crewmen or even the enti re ship if he tries to blow up the Warp engines or open an airlock! The GM should give other PCs plenty of opportunities to restrain the character. Hi s self-destructive tendencies evaporate at the end of the Warp travel encounter that triggers them .
+Doom and Despair: The character is overwhelmed by the utter despair of his situation. Knowing that the entire vessel is doomed, he seeks to end his life by his own hand rather than be torn apart by Daemons. The character becomes morose and fearful, and at the start of any Warp travel encounter, the character must make a Challenging (+0) Willpower Test. If he passes, he musters enough will to carry on, but if he fails, he must attempt to commit suicide at some point during the encounter. His attempt might endanger other crewmen or even the entire ship if he tries to blow up the Warp engines or open an airlock! The GM should give other PCs plenty of opportunities to restrain the character. His self-destructive tendencies evaporate at the end of the Warp travel encounter that triggers them .
 
 151–170
 
-Infernal Delus ion: The character believes he has become possessed by a Daemon and acts as thou gh he is now a puppet of one of the Ruino us Ones (chosen by the GM). His actions to serve Chaos should be subtle enough to escape detection if he is careful, ev en if th e GM decides he thinks he has become a minion of Khorne (he achieves his aims through selected assassination, for example). Exorcism should cure him of the delusion, just as if he was really possessed, except that in this case the character does not gain any Corruption as he was never truly under the sway of a Daemon .
+Infernal Delusion: The character believes he has become possessed by a Daemon and acts as though he is now a puppet of one of the Ruinous Ones (chosen by the GM). His actions to serve Chaos should be subtle enough to escape detection if he is careful, even if the GM decides he thinks he has become a minion of Khorne (he achieves his aims through selected assassination, for example). Exorcism should cure him of the delusion, just as if he was really possessed, except that in this case the character does not gain any Corruption as he was never truly under the sway of a Daemon .
 
 171+
 
-ERS]V #¶'+HRca Ec RgV]6_T`f_eVcd
+ERS]V #¶'+HRca EcRgV]6_T`f_eVcd
 
 1d100 Encounter Type
 
-All’s Well (No Encounter): The Navigator can make a Psyniscience Test to locat e the Astr onomican again (see page 30). 01–20 Any characters suffering from a Warp travel hallucination can try to shake off the effects (see page 29).
+All’s Well (No Encounter): The Navigator can make a Psyniscience Test to locate the Astronomican again (see page 30). 01–20 Any characters suffering from a Warp travel hallucination can try to shake off the effects (see page 29).
 
-Delusion Mirage (Psychic Encounter): If this encounter manifests aboard a vessel, each Explo rer and relevant NPC must make a Chal lenging (+0) Willpower Test or be afflicted with a Warp Hallucination (as during Translation, on page 29). If the Gellar Field is fully operational, each character gets a +30 bonus to his Test; if it is offline, each character suffers a –30 penalty to his Test.
+Delusion Mirage (Psychic Encounter): If this encounter manifests aboard a vessel, each Explorer and relevant NPC must make a Challenging (+0) Willpower Test or be afflicted with a Warp Hallucination (as during Translation, on page 29). If the Gellar Field is fully operational, each character gets a +30 bonus to his Test; if it is offline, each character suffers a –30 penalty to his Test.
 
 21–30
 
-Psychic Predators (Psychic Encounter): If this encounters manifests aboard a ship, roll once on Table 2–8: Warp Incurs ions (see page 33) and apply the effect. Reduce the result of the roll by –30 if the ship’ s Gellar Field is fully functional (to a minimum of 01). Add +30 to the result of the ro ll if the ship’s Gella r Field is offline.
+Psychic Predators (Psychic Encounter): If this encounters manifests aboard a ship, roll once on Table 2–8: Warp Incursions (see page 33) and apply the effect. Reduce the result of the roll by –30 if the ship’ s Gellar Field is fully functional (to a minimum of 01). Add +30 to the result of the roll if the ship’s Gellar Field is offline.
 
 31–40
 
-Stasis (Phys ical Encounter): If the Na vigator cannot guide the ship to evade this en counter, the ship becomes stuck in a 41–50 Warp rift before drifting free, adding 1d5 days to the journey’s duration.
+Stasis (Physical Encounter): If the Navigator cannot guide the ship to evade this encounter, the ship becomes stuck in a 41–50 Warp rift before drifting free, adding 1d5 days to the journey’s duration.
 
-Spontaneous Inhuman Combus tion: The GM chooses one component if this encounter manifests aboard a vessel. That 51–60 component is sudde nly and inexplicably s et on fire (see pag e 223 of the ROGUE TRADER Core Rulebook).
+Spontaneous Inhuman Combus tion: The GM chooses one component if this encounter manifests aboard a vessel. That 51–60 component is suddenly and inexplicably set on fire (see page 223 of the ROGUE TRADER Core Rulebook).
 
-Warp Storm (Physical Encounter): If the Navigator does not avoid this encounter, the ves se l is pounded by a Warp storm. If the ship’s Gellar Field is fully operation al, the GM rolls 1d10 twice on Table 8–12: Critical Hits (see ROGUE TRADER Core Rule book, page 222) and chooses the lowest result. If the Gellar Field is damaged, he rolls 1d10 once on the table. If it is not operational, he rolls 1d10 once on the table and adds +2 to the result.
+Warp Storm (Physical Encounter): If the Navigator does not avoid this encounter, the vessel is pounded by a Warp storm. If the ship’s Gellar Field is fully operational, the GM rolls 1d10 twice on Table 8–12: Critical Hits (see ROGUE TRADER Core Rulebook, page 222) and chooses the lowest result. If the Gellar Field is damaged, he rolls 1d10 once on the table. If it is not operational, he rolls 1d10 once on the table and adds +2 to the result.
 
 61–70
 
-Ætheric Reef (Physical Encounter): If the Navigator cannot prevent thi s encounter, the vessel’s hull screeches against a jagged fragment of false reality, and takes 1d10+2 Damage, ignoring void shields. If the Gellar Field is dam aged, the ship suffers 2d10+3 Damage. If the Gellar Field is not operational, the ship suffers 4d10+5 Damage.
+Ætheric Reef (Physical Encounter): If the Navigator cannot prevent this encounter, the vessel’s hull screeches against a jagged fragment of false reality, and takes 1d10+2 Damage, ignoring void shields. If the Gellar Field is damaged, the ship suffers 2d10+3 Damage. If the Gellar Field is not operational, the ship suffers 4d10+5 Damage.
 
 71–80
 
-Warp Rift (Physical Encoun ter): If the Navigator does not circumvent this encounter , the vessel slews into a nebula of unreality 81–90 for 1d10 days. Each day the ship is within this nebula, the GM rolls on Table 2–8: Warp Incursions (see page 33).
+Warp Rift (Physical Encounter): If the Navigator does not circumvent this encounter , the vessel slews into a nebula of unreality 81–90 for 1d10 days. Each day the ship is within this nebula, the GM rolls on Table 2–8: Warp Incursions (see page 33).
 
 Temporal Hole (Physical Encounter): If the Navigator cannot lead the vessel away from this encounter, the vessel is sucked from the Warp and translated back into reality. Refer to Leaving the Warp on page 34. The duration of passage is the length of the journey through the Warp so far. The vessel counts as being Severely Off Course.
 
@@ -711,9 +711,9 @@ When a Navigator faces a psychic encounter, the GM rolls on Table 2–7: Trials 
 
 $#
 
-ERS]V #¶(+EcZ R]d`WeYVD`f]
+ERS]V #¶(+EcZR]d`WeYVD`f]
 
-1d100 Ro ll Trial 01–25 Temptation 26–50 Contest of Strength 51–75 Trial of Endurance 76–100 Conund rum
+1d100 Roll Trial 01–25 Temptation 26–50 Contest of Strength 51–75 Trial of Endurance 76–100 Conundrum
 
 other PCs act within this vision world as normal, but are only figments of the Navigator’s imagination. Any injuries, insanities, and other maladies, that anyone sustains during this vision vanish once the encounter is over unless otherwise noted. When the Navigator acts in this vision-world, his actions are rationalised representations of the way his psyche is manipulating and evading the Immaterium to make the ship avoid the potential hazard. As such, he uses his Navigation (Warp) Skill for all Skill Tests he makes (even if the other Skill is higher).
 
@@ -735,27 +735,27 @@ ERS]V#¶)+HRca:_TfcdZ`_d
 
 1d100 Roll Incursion
 
-Swarming Malice: The ship is plagued by a swarm of vicious Warp manifestations that wreak havoc on the structure of the ship, hurling objects to and fro, but scuttling into the shadows when confr onted. The GM chooses one component to infest. This component is rendered inoperable until the presence is eliminate d, by faith or by fire. If the Gell ar Field is damaged, these malicious shadows infest one extra component. If the ship has no Gellar Field, they run rampant through an extra 1d5 components. The ship’s Morale decreases by 5 fo r each infested co mponent until the crew or Explorers banish the vile manifestations. The shadows can be banished with an exorcism (su ch as with the Purg e the Unclean Talent), by bathing an affected Component in fire, or by some other appropr iate means.
+Swarming Malice: The ship is plagued by a swarm of vicious Warp manifestations that wreak havoc on the structure of the ship, hurling objects to and fro, but scuttling into the shadows when confronted. The GM chooses one component to infest. This component is rendered inoperable until the presence is eliminated, by faith or by fire. If the Gellar Field is damaged, these malicious shadows infest one extra component. If the ship has no Gellar Field, they run rampant through an extra 1d5 components. The ship’s Morale decreases by 5 for each infested component until the crew or Explorers banish the vile manifestations. The shadows can be banished with an exorcism (such as with the Purge the Unclean Talent), by bathing an affected Component in fire, or by some other appropriate means.
 
 01–20
 
-Possession: Each Explorer and major NPC on board the ship must ma ke a Willpower Test. Characters with the Pure Faith Talent automatically pass this Test. The Test is an Easy (+30) Willpower Test if the Gellar Field is fully operationa l, Challenging (+ 0) if it is damaged, or Ve ry Hard (–30 ) if it is not functioning. The character who fails his Test by the most Degrees of Fa ilure is posse ssed by a Daemon (in the cas e of a tie, the GM decides). If all characters pass the Test, the crew resists the Daemon’s effo rts and it melts back into the Warp harmlessly. A possessed character must carry out a secret mission to destroy the ship or fulfil some other logical goal before it re-enters real space. Assuming the Explorers realize that a character is poss essed, they may perform an exorcism (such as with the Purge the Unclean Talent) to expunge the evil from their co mrade’s heart.
+Possession: Each Explorer and major NPC on board the ship must make a Willpower Test. Characters with the Pure Faith Talent automatically pass this Test. The Test is an Easy (+30) Willpower Test if the Gellar Field is fully operational, Challenging (+ 0) if it is damaged, or Very Hard (–30 ) if it is not functioning. The character who fails his Test by the most Degrees of Failure is possessed by a Daemon (in the case of a tie, the GM decides). If all characters pass the Test, the crew resists the Daemon’s efforts and it melts back into the Warp harmlessly. A possessed character must carry out a secret mission to destroy the ship or fulfil some other logical goal before it re-enters real space. Assuming the Explorers realize that a character is possessed, they may perform an exorcism (such as with the Purge the Unclean Talent) to expunge the evil from their co mrade’s heart.
 
 21–40
 
-Pl ague of Madness: Insan ity spreads through the ship. It begins with the weak-minded first, but gradually consumes the entire vessel, over a period of 1d5 days. Until the madness ceases, every minor NPC the Explorers interact with aboard the ship count as having a mental disorder chosen by the GM from the list on page s 297-298 of the ROGUE TRADER Core Rulebook. Explorers and major NPCs must make aChallenging (+0) Willpower Test to avoid the effects of the plague. If they fail this Test, they are likewise afflicted with a mental disorder. Any orders issued by the office rs require a Hard (–20) Command Test before the insane crew carries it out. If any officer fails a Command Test by more than three Degrees of Failure during this time, the crewmen he was addressing rise up in violent rebellion—whether this is a few mad voidsmen or the entire crew depends on the scale of the order and the disc re tion of the GM. The madness lasts for 1d10 days. If the Gellar Field is damaged, it lasts for 2d10 days. If the Gellar Field is offline, the madness lasts for 4d10 days.
+Plague of Madness: Insanity spreads through the ship. It begins with the weak-minded first, but gradually consumes the entire vessel, over a period of 1d5 days. Until the madness ceases, every minor NPC the Explorers interact with aboard the ship count as having a mental disorder chosen by the GM from the list on pages 297-298 of the ROGUE TRADER Core Rulebook. Explorers and major NPCs must make aChallenging (+0) Willpower Test to avoid the effects of the plague. If they fail this Test, they are likewise afflicted with a mental disorder. Any orders issued by the officers require a Hard (–20) Command Test before the insane crew carries it out. If any officer fails a Command Test by more than three Degrees of Failure during this time, the crewmen he was addressing rise up in violent rebellion—whether this is a few mad voidsmen or the entire crew depends on the scale of the order and the discretion of the GM. The madness lasts for 1d10 days. If the Gellar Field is damaged, it lasts for 2d10 days. If the Gellar Field is offline, the madness lasts for 4d10 days.
 
 41–60
 
-Daemonic Incursion : Warp pr edators materialise within the ship, intent on preying upon the vulnerable crew. These creatures use the profile for the Ebon Geist, found on page 378 of the ROGUE TRADER Core Rulebook. So long as the Gellar Field is active, only 1d5 Daemons slip through; if the Gellar Field is damaged, 2d5 Daemo ns slip through, and if it is completely offline, then 2d10 of these creatures invade the vessel. Each Daemon immediately begins slaughtering the crew, prefer ring to ambush vulnerable voidsmen instead of attacking large groups. The vessel loses 1 Population and 1 Morale per day per Daemon, so long as the invaders are not expunged by exorcism or the blade of the righteous.
+Daemonic Incursion : Warp predators materialise within the ship, intent on preying upon the vulnerable crew. These creatures use the profile for the Ebon Geist, found on page 378 of the ROGUE TRADER Core Rulebook. So long as the Gellar Field is active, only 1d5 Daemons slip through; if the Gellar Field is damaged, 2d5 Daemons slip through, and if it is completely offline, then 2d10 of these creatures invade the vessel. Each Daemon immediately begins slaughtering the crew, preferring to ambush vulnerable voidsmen instead of attacking large groups. The vessel loses 1 Population and 1 Morale per day per Daemon, so long as the invaders are not expunged by exorcism or the blade of the righteous.
 
 61–80
 
-Warp Sickness: Disease spreads through the ship, starting among the lowest and dirtiest crew members spreading to the bridge rapidly. This disease can manifest with whatever bizarre symptoms the GM decides, the stranger the better. Each day, the GM rolls 1d10. On a 1–5, reduce the ship’s Crew Population and Morale by that amount. On a 6–10, the disease has no effect that day. If the Gellar Field is damaged, the disease causes double Dama ge to Population and Morale. If the Gel la r Field is offline, it causes quadruple Damage. The Explorers can seek a cure to the vicious malady; this requires researching the disease, an d then making an Arduous (–40) Medicae Test. Each Explorer may not make more than one such Test per day.
+Warp Sickness: Disease spreads through the ship, starting among the lowest and dirtiest crew members spreading to the bridge rapidly. This disease can manifest with whatever bizarre symptoms the GM decides, the stranger the better. Each day, the GM rolls 1d10. On a 1–5, reduce the ship’s Crew Population and Morale by that amount. On a 6–10, the disease has no effect that day. If the Gellar Field is damaged, the disease causes double Damage to Population and Morale. If the Gellar Field is offline, it causes quadruple Damage. The Explorers can seek a cure to the vicious malady; this requires researching the disease, and then making an Arduous (–40) Medicae Test. Each Explorer may not make more than one such Test per day.
 
 81–90
 
-Wa rp Monster: The fury of the Warp manifests as a monstrous, tentacled thing that wraps itself around the ship an d tries to tea r the hull apart. The crew train all available guns against the creature to try and blow it away before it consumes the vessel. The monster attacks each turn with an automatic hit at Strength 3, causing 1d10+ 2 Da mage, and with a Critical Rating of 5. Its attacks ignore void shields. It counts as having Armour of 12 and a Hull Integrity of 50. If the Gellar Field is damaged, the creature has Strength 4, causes 1d10+4 Damage, has a Crit ical Rating of 4, Armour 14, and a Hull Integri ty of 60. If the Gellar Field is not functioning, the creature has Strength 6, causes 1d10 +8 Damage, has a Critical Ra ting of 3, Armour 16, and a Hull Integrity of 80.
+Warp Monster: The fury of the Warp manifests as a monstrous, tentacled thing that wraps itself around the ship and tries to tear the hull apart. The crew train all available guns against the creature to try and blow it away before it consumes the vessel. The monster attacks each turn with an automatic hit at Strength 3, causing 1d10+ 2 Damage, and with a Critical Rating of 5. Its attacks ignore void shields. It counts as having Armour of 12 and a Hull Integrity of 50. If the Gellar Field is damaged, the creature has Strength 4, causes 1d10+4 Damage, has a Critical Rating of 4, Armour 14, and a Hull Integrity of 60. If the Gellar Field is not functioning, the creature has Strength 6, causes 1d10 +8 Damage, has a Critical Rating of 3, Armour 16, and a Hull Integrity of 80.
 
 91–100
 
@@ -787,9 +787,9 @@ If the Navigator’s estimate is equal to the actual duration of passage, then t
 
 If the Navigator’s estimate is more than half and less than double the actual duration of passage, the Navigator has veered slightly off course. If he can perceive the Astronomican, it can guide him to his desired destination; he needs to make a Hard (–20) Navigation (Warp) Test and, if he passes, he counts as being on target, arriving as described above. If he fails the Test, or cannot perceive the Astronomican, the GM should roll on Table 2–9: Inaccurate Re-entry to determine the exact location and time of arrival of the vessel.
 
-ERS]V#¶*+:_R TTfcReVCV6_e cj
+ERS]V#¶*+:_RTTfcReVCV6_ecj
 
-Roll Final Point of Arrival 01–25 1d5 days of realspace travel from destination. 26–50 1d10 days of realspace travel from destination. 51–75 Nearest significant location neighbouring the destination. 76–100 Randomly deter mined location within the same region. 101–120 Randomly determined location in a randomly determined neigh bour ing region.
+Roll Final Point of Arrival 01–25 1d5 days of realspace travel from destination. 26–50 1d10 days of realspace travel from destination. 51–75 Nearest significant location neighbouring the destination. 76–100 Randomly determined location within the same region. 101–120 Randomly determined location in a randomly determined neighbouring region.
 
 #### Severely Off-Course
 
@@ -805,7 +805,7 @@ A Navigator who successfully plies an uncharted Warp route can attempt to chart 
 
 Randomly determined location in a randomly determined region in the same sector and 1d5 years before or after 121–140 it originally departed.
 
-The vessel is lost to the Warp! The easiest option is for the GM to state that it is never seen again. However, if he is feeling up to the task, he can say that it re-appears in a completely different part of the galaxy, perhaps sever al hundred or even thousand years in the past or future—although this could severely derail his campaign!
+The vessel is lost to the Warp! The easiest option is for the GM to state that it is never seen again. However, if he is feeling up to the task, he can say that it re-appears in a completely different part of the galaxy, perhaps several hundred or even thousand years in the past or future—although this could severely derail his campaign!
 
 141+
 
@@ -855,7 +855,7 @@ own highly accurate charts of the Koronus Passage. These charts are Rare if for 
 
 There are numerous charted Warp routes into Winterscale’s Realm, many of them attributed to the legendary Sebastian Winterscale himself. Of course, the veracity of these charts is dubious, at best, and this is a realm where fortunes are made and lost in the blink of an eye. See pages 343-345 of the ROGUE TRADER Core Rulebook for more information on Winterscale’s Realm. Entry Points: Footfall; Burnscour; The Egarian Dominion; Jerazol. Stability: All main Warp routes are Stable (see Table 2–1: Route Stability and Risks on page 27). Astronomican: The Astronomican is normally visible in this region unless obscured by the caprices of the Warp. Charts: Various Navigator Houses own charts of questionable accuracy, which often conflict with those of other clans. Charts to this region are Rare, but whenever a Navigator uses a chart to travel a new route in this region, roll 1d10; on a roll of 7 or higher, the information pertaining to that route has been falsified and the Navigator treats the route as being Uncharted.
 
-Starting Location: To Footfall To Burnsc our To Th e Egarian Dominion To Jerazol Footfall – 3 days 9 days 30 days Burnscour 6 days – 6 days 10 days The Egarian Dominion 10 days 8 days – 7 days Jerazol 30 days 1 day 9 days –
+Starting Location: To Footfall To Burnscour To The Egarian Dominion To Jerazol Footfall – 3 days 9 days 30 days Burnscour 6 days – 6 days 10 days The Egarian Dominion 10 days 8 days – 7 days Jerazol 30 days 1 day 9 days –
 
 $)
 
@@ -863,7 +863,7 @@ $)
 
 ERS]V#¶""+7`f_U]Z_XH`c]UdC`feVd
 
-Starting Location To Footfall To Grace To Rain To Iniquity To Damaris Footfall — 90 days 60 days 90 days 150 days Grace 60 day s — 8 days 4 days 40 days Rain 120 days 5 days — 50 days 75 days Iniquity 90 days 40 days 2 days — 60 days Damaris 200 days 25 days No Route 3 days —
+Starting Location To Footfall To Grace To Rain To Iniquity To Damaris Footfall — 90 days 60 days 90 days 150 days Grace 60 days — 8 days 4 days 40 days Rain 120 days 5 days — 50 days 75 days Iniquity 90 days 40 days 2 days — 60 days Damaris 200 days 25 days No Route 3 days —
 
 ## NAVIGATING THE FOUNDLING WORLDS
 
@@ -875,7 +875,7 @@ ERS]V#¶"#+2TTfcdVU5V^Vd_VC`feVd
 
 A voyage into the Accursed Demesne is a true voyage into the unknown. Home to inexplicable catastrophes, ghost-ships, and the countless Orks of the Undred-Undred Teef, the Accursed Demesne brims with danger for even the most experienced of Explorers. See pages 347-349 of the ROGUE TRADER Core Rulebook for more information on the Accursed Demesne. Entry Points: Footfall; Lathimon’s Death; Dolorium; Processional of the Damned. Stability: The known routes into this region are Stable (see Table 2–1: Route Stability and Risks on page 27). Astronomican: The Astronomican is normally visible in this region unless obscured by the caprices of the Warp. Charts: Charts to the Accursed Demesne are Extremely Rare, but Navigators of certain disgraced lineages, such as House Typhon and House Dakkar, already possess charts to these regions thanks to various unsavoury activities their ancestors undertook here. Navigators without these charts count all routes in this region as uncharted. Evil Reputation: A journey into this region always inspires bad omens among the crew, and any Command or Charm Tests made to negate Omens (see page 29) suffer a –20 penalty. Tusk: The Ork world of Tusk sits somewhere in the Undred- Undred Teef, brimming with Orks and surrounded by the carnage of aeons of conflict. Orks feel a natural pull towards this realm of violence and, while few imaginable Rogue Trader crews would choose to go to this world, Ork Weirdboyz always count as having a mental equivalent of a chart of the route to this particular world and always treat the route to Tusk as an Indirect Path (see Table 2–1: Route Stability and Risks on page 27). It takes 1d10 + 40 days to reach this world from anywhere in the region with a Weirdboy’s “guidance.”
 
-Starting Location To Footfa ll To Lathimo n’s Death To Dolorium To Processional of the Damned Footfall – 10 days 6 days 8 days Lathimon’s Death 150 days – 9 days 10 days Dolorium 90 days 60 days – 10 days Proces sional of the 10 days 7 days 50 days – Damned
+Starting Location To Footfall To Lathimon’s Death To Dolorium To Processional of the Damned Footfall – 10 days 6 days 8 days Lathimon’s Death 150 days – 9 days 10 days Dolorium 90 days 60 days – 10 days Processional of the 10 days 7 days 50 days – Damned
 
 $*
 
@@ -883,7 +883,7 @@ $*
 
 ERS]V#¶"$+9VReYV_DeRcd C`feVd
 
-Starting Location To Je razol To Agusia To Naduesh To Zayth To Raakta To Vaporius Jerazol – No Route 120 days 120 days No Route No Route Agusia No Route – 10 days 5 days 6 days 10 days Naduesh 90 days 4 days – 2 days 2 days 30 days Zayth 60 days 6 days 40 days – 50 days 20 days Raakta No Route 4 days 2 days 3 days – 10 days Vaporius No Route 8 days 3 days 3 days 20 days –
+Starting Location To Jerazol To Agusia To Naduesh To Zayth To Raakta To Vaporius Jerazol – No Route 120 days 120 days No Route No Route Agusia No Route – 10 days 5 days 6 days 10 days Naduesh 90 days 4 days – 2 days 2 days 30 days Zayth 60 days 6 days 40 days – 50 days 20 days Raakta No Route 4 days 2 days 3 days – 10 days Vaporius No Route 8 days 3 days 3 days 20 days –
 
 ## NAVIGATING THE HEATHEN STARS
 
@@ -941,9 +941,9 @@ Ideally, the Astropath should remove himself to a quiet retreat to prepare for t
 
 <!-- page 44 -->
 
-ERS]V#¶"&+2dec`aReYZT DZ X_R]d R_U3c`RUTRded
+ERS]V#¶"&+2dec`aReYZT DZX_R]d R_U3c`RUTRded
 
-Time Distance to Recipient Requi red PR Base Difficulty (Focused) Base Difficulty (Broadcast) Instant Orbit 2 Routine (+20) Ch allenging (+0) 1d5 Rounds Nearby Solar 2 Ordinary (+10) Difficult (–10) 1d10 Rounds Distant Solar 3 Challenging (+0) Hard (–20) 1d10 Minutes Nearby System 6 Difficult (–10) Very Hard (–30) 1d5 Hours Sub Sector 10 Hard (–20) Arduous (–40) 1d5 Weeks Sector 15 Very Hard (–30) Punishing (–50) 1d5 Months Segm entum 18 Arduous (– 40) Hellish (–60)
+Time Distance to Recipient Required PR Base Difficulty (Focused) Base Difficulty (Broadcast) Instant Orbit 2 Routine (+20) Challenging (+0) 1d5 Rounds Nearby Solar 2 Ordinary (+10) Difficult (–10) 1d10 Rounds Distant Solar 3 Challenging (+0) Hard (–20) 1d10 Minutes Nearby System 6 Difficult (–10) Very Hard (–30) 1d5 Hours Sub Sector 10 Hard (–20) Arduous (–40) 1d5 Weeks Sector 15 Very Hard (–30) Punishing (–50) 1d5 Months Segmentum 18 Arduous (– 40) Hellish (–60)
 
 #### Achieving Contemplation
 
@@ -991,41 +991,41 @@ ERS]V#¶"'+HRca6WWVTed
 
 When he opens his mind to the Warp, an Astropath endangers his physical body as well. The deluge of swirling energies assaulting his psyche can manifest as bizarre and disturbing effects on his recumbent form. An Astropath has little control over this, and when he enters the first stage of projection, the GM should roll on the Table 2–16: Warp Effects.
 
-The Astropath remains in calm repose except for the odd twitching finge r, a nervous tick above the eye, or 01–07 drip of spit tle fr om his slack mouth.
+The Astropath remains in calm repose except for the odd twitching finger, a nervous tick above the eye, or 01–07 drip of spit tle from his slack mouth.
 
-The Astropath sweats an un usual substance: blood, honey, stink ing pus, fra gran t oil, sour milk, or some 08–14 other un expected secretion.
+The Astropath sweats an unusual substance: blood, honey, stink ing pus, fragrant oil, sour milk, or some 08–14 other unexpected secretion.
 
-The Astropath vomits a torrent of anomalous objects from his screaming mouth : for example, a swa rm of tiny insects or maggots, a clatter of metal objects such as pins or razors, a flood of gore (not his own), or a seemingl y endl es s flow of long human hair. Anyone else who witnes ses this bizarre occurrence must make a Routine (+20) Willpower Test or gain 1 Insanity Point.
+The Astropath vomits a torrent of anomalous objects from his screaming mouth : for example, a swarm of tiny insects or maggots, a clatter of metal objects such as pins or razors, a flood of gore (not his own), or a seemingly endless flow of long human hair. Anyone else who witnesses this bizarre occurrence must make a Routine (+20) Willpower Test or gain 1 Insanity Point.
 
 15–21
 
 The Astropath’s body lifts itself up and begins dancing liked a crazed marionette. Unless he is secured by 22–28 others, he suffers 1d5–2 Fatigue (to a minimum of 0) as soon as he emerges from his trance.
 
-The Astropath claws at his own flesh, screams blasphemous invective, and gnashe s his teeth wildly. Unless he is stopped, he suffers 1d5 Rending Damage that is not reduced by Armour or Toughness Bonus by the time he emerges from his trance.
+The Astropath claws at his own flesh, screams blasphemous invective, and gnashes his teeth wildly. Unless he is stopped, he suffers 1d5 Rending Damage that is not reduced by Armour or Toughness Bonus by the time he emerges from his trance.
 
 29 –35
 
-The Astr opath’s flesh erupts in pustules and boils and his body writhes as th ough in agony. When he emerges from his trance, he suffers a –10 penalty to all Toughness Tests he makes for the next 1d10 da ys , representing the effects of this mysterious illness.
+The Astropath’s flesh erupts in pustules and boils and his body writhes as though in agony. When he emerges from his trance, he suffers a –10 penalty to all Toughness Tests he makes for the next 1d10 days , representing the effects of this mysterious illness.
 
 36–42
 
-The As tropath’s body jerks to its feet and begins flinging itself at wall s, smashing into nearby objects as though to dash itself to pieces. Unless restrained, the Astropath suffers 1d10 Impact Damage tha t is not reduced by Armour or Toughness Bonus by the time he emerges from his tra nce.
+The Astropath’s body jerks to its feet and begins flinging itself at walls, smashing into nearby objects as though to dash itself to pieces. Unless restrained, the Astropath suffers 1d10 Impact Damage that is not reduced by Armour or Toughness Bonus by the time he emerges from his trance.
 
 43–49
 
-The As tropath yells out a stream of gibberish in an unknown tongue. Any character listening to the entire diatribe can attempt an Arduous (–40) Logic Test to try to work out the general meaning of the words, but the effort might take a toll on his sanity and he must also take a Fear Test against a Fear Rating of 0 (Disturbing). The GM shoul d decide the meaning, but the words are usually some sort of pro phecy that might help or hinder the Explorers as he sees fit.
+The Astropath yells out a stream of gibberish in an unknown tongue. Any character listening to the entire diatribe can attempt an Arduous (–40) Logic Test to try to work out the general meaning of the words, but the effort might take a toll on his sanity and he must also take a Fear Test against a Fear Rating of 0 (Disturbing). The GM should decide the meaning, but the words are usually some sort of pro phecy that might help or hinder the Explorers as he sees fit.
 
 50–56
 
-The Astropath’ s feat ures seem to melt into a horrific parody of a hum an face. Anyone witnessing this event mu st make a Fear Tes t against a Fear Rating of 2 (Horrifying). The Astropath’s features return to normal as soon as he emerges from his medi tation.
+The Astropath’ s features seem to melt into a horrific parody of a human face. Anyone witnessing this event must make a Fear Test against a Fear Rating of 2 (Horrifying). The Astropath’s features return to normal as soon as he emerges from his meditation.
 
 57–63
 
-The Astropath’ s muscles contort in weird angle s. His head might slowly swivel 360 degrees, his arms or legs might twist as though he had no bones, his torso might arch until he is literally bent double. Anyone else witnessing these supernatu ral contortions must take a Fear Test against a Fear Rating of 0 (Disturbing). The Astrop ath suffers 1d5 Rending Damage that is not reduc ed by Armour or Toughness Bonus and 1d5 Fa tigu e as soon as he emerges from his meditation.
+The Astropath’ s muscles contort in weird angles. His head might slowly swivel 360 degrees, his arms or legs might twist as though he had no bones, his torso might arch until he is literally bent double. Anyone else witnessing these supernatural contortions must take a Fear Test against a Fear Rating of 0 (Disturbing). The Astropath suffers 1d5 Rending Damage that is not reduced by Armour or Toughness Bonus and 1d5 Fatigue as soon as he emerges from his meditation.
 
 64–75
 
-The Astropath’s body begins to rise and levitates on the spot, lifting 1d5 metres off the ground as Warp energy pours from his blind eyes and screami ng mouth. The As tropath drops when he emerges from his trance, and ma y suffer falling Damag e unless lower ed gently to the floor by others (see page 261 of the ROGUE TRADER Core Ruleboo k), but anyone who touches the Astropath while he is in this state must make a Hard (–20) Willpower Test or gain 1d5 Insanity Points.
+The Astropath’s body begins to rise and levitates on the spot, lifting 1d5 metres off the ground as Warp energy pours from his blind eyes and screaming mouth. The Astropath drops when he emerges from his trance, and may suffer falling Damage unless lower ed gently to the floor by others (see page 261 of the ROGUE TRADER Core Rulebook), but anyone who touches the Astropath while he is in this state must make a Hard (–20) Willpower Test or gain 1d5 Insanity Points.
 
 76–00
 
@@ -1041,13 +1041,13 @@ The message is crystal clear. The recipient Astropath gains a +1 0 bonus to his 
 
 The message is understandable, but a few concepts might be slightly confusing. The recipient Astropath Success suffers a –5 penalty to his Test to decipher the message.
 
-Th e message can be understood only by care ful analysis. The reci pient Astropath suffers a –10 penalty to Failure
+The message can be understood only by careful analysis. The recipient Astropath suffers a –10 penalty to Failure
 
-his Te st to decipher the message and adds 1d5 hours to the time he must spend to decipher it. 1 Degree of Failure
+his Test to decipher the message and adds 1d5 hours to the time he must spend to decipher it. 1 Degree of Failure
 
-The message is garbled and very difficult to interpret. The rec ipient Astropath suffers a –20 penalty to
+The message is garbled and very difficult to interpret. The recipient Astropath suffers a –20 penalty to
 
-his Test to decipher the message and adds 1d5 ho urs to the time he must spend to decipher it.
+his Test to decipher the message and adds 1d5 hours to the time he must spend to decipher it.
 
 The message is almost impossible to understand and requires great effort to unpick the conflicting
 
@@ -1067,27 +1067,27 @@ The Astropath manifests psychic phenomena as normal (Table 6–2: Psychic Phenom
 
 There is a chance that the message might be intercepted by malign forces. Frequently, these are Warp entities, but sometimes mortal agents such as sorcerous renegade psykers or even other Astropaths might attempt to intercept a message. If the Astropath shrouds his message and he fails his Focus
 
-ERS]V#¶")+>V ddRXV:_eVcTVaeZ `_
+ERS]V#¶")+>VddRXV:_eVcTVaeZ `_
 
-Results of Opposed Test Effec t on Message Interceptor wins by 2+ Degrees of Suc cess
+Results of Opposed Test Effect on Message Interceptor wins by 2+ Degrees of Success
 
 Power Test for Astral Telepathy, a malicious entity intercepts the message on any roll of a double on the Focus Power Test. However, if he does not shroud his message, an unfriendly presence intercepts the message on any roll of a double, even if the Astropath passes the Focus Power Test. The GM must decide what sort of hostile entity has intercepted the message. Whatever has intercepted the message must make a Challenging (+0) Opposed Intelligence Test against the Astropath who sent the message (this represents the interceptor attempting to grasp the meaning of the message encoded by the Astropath). The GM can assume that the interceptor has an Intelligence of 5d10+5 unless he has a specific enemy in mind. If the message was shrouded, the interceptor suffers a –20 penalty on this Test. If the message was broadcast, the interceptor adds a +10 bonus on this Test, representing the comparative ease of intercepting a broadcast message. If the interceptor beats the Astropath on the Opposed Test, the GM refers Table 2–18: Message Interception. The GM should not reveal the result of the Opposed Test to the players unless the Interceptor loses by 2 or more Degrees of Failure.
 
 The interceptor decodes the message and understands it completely. He (or she, or it) either
 
-simply destroys the message or corrupts it, changing as much of the cont ents as he sees fit. Interceptor wins by 1 Degree of Success
+simply destroys the message or corrupts it, changing as much of the contents as he sees fit. Interceptor wins by 1 Degree of Success
 
-The interceptor only partially understa nds the message, and either ensures that it never
+The interceptor only partially understands the message, and either ensures that it never
 
-reaches the intended recipient or changes part of the me ssage as he sees fit.
+reaches the intended recipient or changes part of the message as he sees fit.
 
-Th e interceptor does not u nderst and the me ss age, but still ensures that the intended Interceptor wins recipient never receives it. Interceptor loses No effect. Interceptor loses by 2-3 Degrees of Failure
+The interceptor does not understand the message, but still ensures that the intended Interceptor wins recipient never receives it. Interceptor loses No effect. Interceptor loses by 2-3 Degrees of Failure
 
 Interceptor loses by 4+ Degrees of Failure
 
 The sender is aler ted to the interceptor’s presence, and may make aChallenging (+0) Perception Test to learn something about the would- be interceptor ’s identity.
 
-The se nder becomes aware of the interceptor, and may make aRoutine (+20) Perception Test to lear n something about the wo uld-be interceptor’s identity and his general position (if he is in the Ma terium) or make anOpposed Willpower Test against the interceptor. If the sender wins the Opposed Te st, he inflicts 1d5 + Willpower Bonus
+The sender becomes aware of the interceptor, and may make aRoutine (+20) Perception Test to learn something about the would-be interceptor’s identity and his general position (if he is in the Materium) or make anOpposed Willpower Test against the interceptor. If the sender wins the Opposed Test, he inflicts 1d5 + Willpower Bonus
 
 Energy Damage on the interceptor, ignoring Armour and Toughness Bonus..
 
@@ -1107,21 +1107,21 @@ If a focused message gets through to the intended recipient (after an amount of 
 
 In contrast to a focused message, a broadcast message is sent to every possible recipient within the range of the signal’s strength. Unless a recipient is specifically awaiting a broadcast signal, he has only one chance to receive it and must pass a Challenging (+0) Psyniscience Test to sense the pattern of the message in the randomness of the Immaterium (see Table 2–15: Astropathic Signals and Broadcasts on page 43). If he fails this Test, he simply never recognises the message as such, dismissing it as more meaningless static bubbling up from the depths of the Warp. If he is expecting a broadcast message of some sort from a particular individual or place, he may repeat his search once per day, as with focused messages, until he either receives the signal or fails the Test by 3 or more Degrees of Failure and the signal dissipates. If the recipient is in a meditative state when he attempts this Test, the recipient receives a +20 bonus. If he personally knows the sender, he receives an additional +10 bonus. In contrast, if
 
-ERS]V#¶"*+5VTZaYVcZ_XEY V>VddRXV
+ERS]V#¶"*+5VTZaYVcZ_XEYV>VddRXV
 
-Test Results Time Requi red/Ot her Effects
+Test Results Time Required/Other Effects
 
-2+ Degrees 1d5 hours; the mes sage is clear of Success
+2+ Degrees 1d5 hours; the message is clear of Success
 
 1 Degree 1d10 hours; the message is clear of Success
 
 2d10 hours; the message is mostly clear Success with only a few pieces lost
 
-2d10 hours; the re ceiver only Failure understands 1/ 2 of the mes sage
+2d10 hours; the receiver only Failure understands 1/ 2 of the message
 
 1 Degree of Failure
 
-2d10 hou rs; the receiver only understands 1/4 of the mes sage
+2d10 hours; the receiver only understands 1/4 of the message
 
 2+ Degrees of Failure
 
@@ -1133,9 +1133,9 @@ Test Results Time Requi red/Ot her Effects
 
 The Explorers might send a broadcast message— especially an urgent call for help—in regions unknown to both the players and the GM. If an Astropath Explorer attempts to broadcast a signal but the GM has no idea how far it is to the nearest recipient or even who that might be, he can roll on Table 2–20: First Responders, adding the Psy Rating used by the Astropath for his Focus Power Test (and an additional +20 bonus if the Explorers are within a populated area) to decide if anyone is within range. If the potential recipient is farther away than the signal strength allows, then the message simply fades in the lonely void. Whether the responder is friendly—or hungry—is up to the GM.
 
-ERS]V#¶#!+ 7Z cd eCVda`_UVcd
+ERS]V#¶#!+ 7ZcdeCVda`_UVcd
 
-1d100 Roll Ti me Elapsed Recipi ent is... 01-10 1d5 months ...in a nearby segmentum 11-25 1d5 weeks ...in a nearby sector 26-40 1d5 hours ...in a nearby sub -sector 41-60 1d10 minutes ...in a nearby sy stem 61-80 1d10 Rounds ...in a distant solar system 81-100 1d5 Rounds ...in a nearby solar system 101+ Instant ...in the same orbit
+1d100 Roll Time Elapsed Recipient is... 01-10 1d5 months ...in a nearby segmentum 11-25 1d5 weeks ...in a nearby sector 26-40 1d5 hours ...in a nearby sub -sector 41-60 1d10 minutes ...in a nearby system 61-80 1d10 Rounds ...in a distant solar system 81-100 1d5 Rounds ...in a nearby solar system 101+ Instant ...in the same orbit
 
 he is in a dire situation where he cannot focus on the signal, he suffers a –20 penalty. If the recipient is further away than the message’s signal strength, he suffers a further –30 penalty to his Psyniscience Test for each additional range bracket.
 
@@ -1223,9 +1223,9 @@ Orks are strong, resilient, enthusiastic, and aggressive. They are alien creatur
 
 As with human characters, characteristics are generated one at a time for Orks. However, where human characteristics are all generated in the same way, by rolling 2d10 and adding 25 to the total, Orks have different basic values for each characteristic. These are detailed in Table 3–1: Ork Characteristics.
 
-ERS]V$¶"+@c\4YRcRTe Vc ZdeZTd
+ERS]V$¶"+@c\4YRcRTeVcZdeZTd
 
-Characteristic 2d10+ Weapon Skill 25 Ballistic Skill 10 Strength 30 Toughness 30 Agility 20 Intelligence 15 Perc eption 20 Willpower 20 Fellowship 15
+Characteristic 2d10+ Weapon Skill 25 Ballistic Skill 10 Strength 30 Toughness 30 Agility 20 Intelligence 15 Perception 20 Willpower 20 Fellowship 15
 
 Starting Wounds: Ork characters roll 1d5+1 and add twice their starting Toughness Bonus to the result to determine their starting number of Wounds. They do not take the effects of Unnatural Toughness into account for this purpose. Starting Fate Points: Roll 1d10 to determine an Ork character’s starting Fate Points. On a 1-5, he begins with 1 Fate Point. On a 6-10, he begins with 2 Fate Points.
 
@@ -1471,33 +1471,33 @@ he powers of Weirdboyz are unpredictable at best, and commonly produce bizarre s
 
 ERS]V$¶#+HVZcU 7Z_Xd
 
-Roll Effe ct 01 -05 Oo-er…: The Weirdbo y has a really, really bad feeling about something.
+Roll Effect 01 -05 Oo-er…: The Weirdboy has a really, really bad feeling about something.
 
 accumulated power can find no other means of expressing itself and simply forces itself out of the Weirdboy’s head in the fastest and most violent way possible. This can cause anything from crippling headaches to bouts of vomiting green flame to the head of the Weirdboy (and often other nearby Orks) detonating.
 
-Funny Noises : For a few secon ds, strangely- echoing sounds fill the air wit hin 1d100 metres of the 06-10 Weirdboy. The sounds are decidedly unnatural and seem unmistakab ly to em anate from the Weirdboy.
+Funny Noises : For a few seconds, strangely- echoing sounds fill the air within 1d100 metres of the 06-10 Weirdboy. The sounds are decidedly unnatural and seem unmistakab ly to em anate from the Weirdboy.
 
-Movin’ Stuff: Within 1d100 metres of the Weirdboy, all loose objects weighing 1kg or less variously float 11-15 or are flung 1d10 metres in a random direction. This storm of detritus is too lig ht to cause harm.
+Movin’ Stuff: Within 1d100 metres of the Weirdboy, all loose objects weighing 1kg or less variously float 11-15 or are flung 1d10 metres in a random direction. This storm of detritus is too light to cause harm.
 
-Bizarre Grow th: 1d5+2 clusters of luridly-coloured mushrooms, each a metre across and a metre tall, suddenly burst out of the ground within 25m of the Weirdboy. These mushr ooms provide 1 AP to anyone taking cover behind them. All of the mushrooms have the Weirdboy’s face.
+Bizarre Grow th: 1d5+2 clusters of luridly-coloured mushrooms, each a metre across and a metre tall, suddenly burst out of the ground within 25m of the Weirdboy. These mushrooms provide 1 AP to anyone taking cover behind them. All of the mushrooms have the Weirdboy’s face.
 
 16-20
 
-Ded Smelly: Acrid green smoke pours from the Weirdboy’s ears, nose, and other orifices, preventing him from speaking for the next Round. The smoke imposes a –20 penalty on Awareness Tests based on si ght or smell, as it sti ngs th e eyes and fills the nostrils with the smell of rotting squ ig-meat.
+Ded Smelly: Acrid green smoke pours from the Weirdboy’s ears, nose, and other orifices, preventing him from speaking for the next Round. The smoke imposes a –20 penalty on Awareness Tests based on sight or smell, as it sti ngs the eyes and fills the nostrils with the smell of rotting squig-meat.
 
 21-25
 
-An Odd Feeling: Hundreds of conflicting emotions and sensations, none of whi ch are familiar to the 26-30 Weirdboy, rush into his mind. The resulting confusion causes the Weirdboy to gain 1d5 Insanity Poi nts.
+An Odd Feeling: Hundreds of conflicting emotions and sensations, none of which are familiar to the 26-30 Weirdboy, rush into his mind. The resulting confusion causes the Weirdboy to gain 1d5 Insanity Points.
 
-Sparkly and Glowy: Bizarre flashing lights fill the air around the Weirdboy, imposing a penalty eq ual to 31-35 twice the Weirdboy’s Psy Rating on all Weapon Skill and Ballistic Skill Tests made within 10 metres.
+Sparkly and Glowy: Bizarre flashing lights fill the air around the Weirdboy, imposing a penalty equal to 31-35 twice the Weirdboy’s Psy Rating on all Weapon Skill and Ballistic Skill Tests made within 10 metres.
 
-Sleepy… so sleepy: The Weirdboy suddenly feels very, very tired and gains 1d5 + Psy Rating level s of Fatigue. If the Weirdboy is rendered unconscious, the bizarre dreams he experiences cause him to gain 1d5 Insanity Points.
+Sleepy… so sleepy: The Weirdboy suddenly feels very, very tired and gains 1d5 + Psy Rating levels of Fatigue. If the Weirdboy is rendered unconscious, the bizarre dreams he experiences cause him to gain 1d5 Insanity Points.
 
 36-40
 
 All Gone Dark: For the remainder of the Round, the area within 3d10m of the Weirdboy is plunged into 41 -45 absolute and impossible darkness.
 
-Angry and Lo ud: A sudden surge of Waaagh! energy fills the air, inspir ing nearby creatures to violence. All living cre atures within 30m are immediately subject to the effects of the Frenzy Talent. Non-Orks within that di st ance may attempt a Challenging (+0) Willpower Test to resist this effect. The We irdboy instead gain s 1d5 Insanity Points.
+Angry and Loud: A sudden surge of Waaagh! energy fills the air, inspiring nearby creatures to violence. All living creatures within 30m are immediately subject to the effects of the Frenzy Talent. Non-Orks within that distance may attempt a Challenging (+0) Willpower Test to resist this effect. The Weirdboy instead gains 1d5 Insanity Points.
 
 46-50
 
@@ -1505,19 +1505,19 @@ Dizzy and Bewi ldered: The Weirdboy is suddenly unsure of which direction is whi
 
 51-55
 
-Gork’s Shout: Th e ai r is filled with a thunderous, monstrous no ise, the sound of some titan ic beast be llowing an inhuman war cry . All living creatures in the area must make a Challenging (+0) Toughness Test or be deafened for 1d10 Round s. Orks that pass this Test jo in in the shout, immediately recovering fr om the effects of Fear or Pinning.
+Gork’s Shout: The air is filled with a thunderous, monstrous noise, the sound of some titan ic beast be llowing an inhuman war cry . All living creatures in the area must make a Challenging (+0) Toughness Test or be deafened for 1d10 Rounds. Orks that pass this Test join in the shout, immediately recovering from the effects of Fear or Pinning.
 
 56-60
 
-Mork’s Cunnin’: A barrage of ideas and im ages fills the Weirdboy’s mind, but so swift and violent is this mental onslaught that little remains of use. The Weirdboy gains a number of Insanity Points equal to 1d10 minus his Inte lligence Bonus, but may re-roll a single failed Intelligence Test in the next 24 hours.
+Mork’s Cunnin’: A barrage of ideas and im ages fills the Weirdboy’s mind, but so swift and violent is this mental onslaught that little remains of use. The Weirdboy gains a number of Insanity Points equal to 1d10 minus his Intelligence Bonus, but may re-roll a single failed Intelligence Test in the next 24 hours.
 
 61-65
 
-Fire and Thunder: Green embers fill the air, bursting into emerald flame s upon all they touch and issuing forth a thunderous roar. All flam mable objects within 30m immediately catch fire, and all creatures within that distance must pass a Difficult (–10) Agility Test or catch aflame as well.
+Fire and Thunder: Green embers fill the air, bursting into emerald flames upon all they touch and issuing forth a thunderous roar. All flam mable objects within 30m immediately catch fire, and all creatures within that distance must pass a Difficult (–10) Agility Test or catch aflame as well.
 
 66-70
 
-Manifest Violence: Insubst antial green hands drift around, shoving and grabbing and hitting everyone within reach. Within 50m, all creatures suffer 1d10+4 Impact Damage, though they may attempt to Dodge or Parry this damage as if it were a normal melee attack. 76+ ‘Eadbang!: The Weirdboy’s power goes out of control. Immediately roll on Table 3–3: ‘Eadbang!
+Manifest Violence: Insubstantial green hands drift around, shoving and grabbing and hitting everyone within reach. Within 50m, all creatures suffer 1d10+4 Impact Damage, though they may attempt to Dodge or Parry this damage as if it were a normal melee attack. 76+ ‘Eadbang!: The Weirdboy’s power goes out of control. Immediately roll on Table 3–3: ‘Eadbang!
 
 71-75
 
@@ -1529,65 +1529,65 @@ ERS]V$¶$+º6RUSR_X
 
 Roll Effect
 
-What?!: The Weirdboy’s power misfires and is shu nted off into the Warp, only to bu rst forth moment s later. The power takes effect 01-10 as normal, but 1d5 Rounds later. At the end of the last Round of this delay, the power resolves exactly as if it had just been used.
+What?!: The Weirdboy’s power misfires and is shu nted off into the Warp, only to burst forth moments later. The power takes effect 01-10 as normal, but 1d5 Rounds later. At the end of the last Round of this delay, the power resolves exactly as if it had just been used.
 
-Vessel of Da Waaagh!: Overcome with accumulated Waaagh! energy, the Weirdboy’s body is wracked with green lightning that crawls from his eyes. The Weirdboy must make a Challenging (+0) Toughness Test or take 1d5 Ene rgy Dama ge , ignoring armour and Toughness Bonus. Additionally, for the next 1d5 hours, add +10 to all rolls he mu st make on Table 3–2: Weird Fings.
+Vessel of Da Waaagh!: Overcome with accumulated Waaagh! energy, the Weirdboy’s body is wracked with green lightning that crawls from his eyes. The Weirdboy must make a Challenging (+0) Toughness Test or take 1d5 Energy Damage , ignoring armour and Toughness Bonus. Additionally, for the next 1d5 hours, add +10 to all rolls he must make on Table 3–2: Weird Fings.
 
 11-20
 
-Seein’ Green: A be wildering mist fills the ba ttlefield, preventing anyon e from being able to tell friend fro m foe. All creatures within 100 metres must pass a Hard (–20) Willpower Te st or lose the ability to tell enemies and allies apart for 1d5 Rounds. Fail ure means that a creature must att ack the ne ares t creature, percei ving it as a threat.
+Seein’ Green: A bewildering mist fills the battlefield, preventing anyone from being able to tell friend from foe. All creatures within 100 metres must pass a Hard (–20) Willpower Test or lose the ability to tell enemies and allies apart for 1d5 Rounds. Failure means that a creature must attack the nearest creature, percei ving it as a threat.
 
 21-25
 
-Err… I forgot: The Weirdboy’s memory of the power he has just unleashed leaves its mind along with the energy fuelling it. 26-30 For the next 24 ho urs, the Weirdboy cannot attempt to use that power and gai ns 1d1 0 Insanity Points from his confusion.
+Err… I forgot: The Weirdboy’s memory of the power he has just unleashed leaves its mind along with the energy fuelling it. 26-30 For the next 24 hours, the Weirdboy cannot attempt to use that power and gains 1d1 0 Insanity Points from his confusion.
 
-WAA–: Th e Weirdbo y vanishes wi th a flash of green li ght and a cloud of vile-smelling smoke. 1d5 Round s l ater, the We irdboy reappears, 1d10 metres in a random horizontal direction from his original position. He gains 1d5 Insani ty Points as a result of this strange disappearance, and refuses to discuss the experience.
+WAA–: The Weirdboy vanishes with a flash of green light and a cloud of vile-smelling smoke. 1d5 Rounds later, the Weirdboy reappears, 1d10 metres in a random horizontal direction from his original position. He gains 1d5 Insanity Points as a result of this strange disappearance, and refuses to discuss the experience.
 
 31-35
 
-What Wuz I Doin’ Again?: The Weirdboy suddenly has no memory of where he is and what he’ s doing, and even lose s track of what power he was attempting to use. Inst ead of the pow er’s normal effects, roll onTable 4–5: Powa’ Burst Effects to determine which power is used instead, and determine the target (if any) rando mly from amongst those in range.
+What Wuz I Doin’ Again?: The Weirdboy suddenly has no memory of where he is and what he’ s doing, and even loses track of what power he was attempting to use. Instead of the power’s normal effects, roll onTable 4–5: Powa’ Burst Effects to determine which power is used instead, and determine the target (if any) randomly from amongst those in range.
 
 36-40
 
-Dis iz Gunna Hurt!: Whether through enthusiasm or panic, the Weirdboy loses control over the power, causing it to surge wildly at every target within range. The power works, but instead of affecting its normal targ et, it is resolved against the Weirdboy, as well as on ever y other creature within the power’s range. If the power’s effects are be neficial, it deals 1d10 Energy Damage to all recipients in add ition to its normal effects.
+Dis iz Gunna Hurt!: Whether through enthusiasm or panic, the Weirdboy loses control over the power, causing it to surge wildly at every target within range. The power works, but instead of affecting its normal target, it is resolved against the Weirdboy, as well as on every other creature within the power’s range. If the power’s effects are beneficial, it deals 1d10 Energy Damage to all recipients in addition to its normal effects.
 
 41-45
 
-Hot-hot-ho t-hot!: The Weirdboy’s head suddenly and inexplicably catches fire. The Weirdboy counts as being on fire (see 46-50 page 260 of the ROGUE TRADER Core Rulebook), suffering any Damage from being aflame to his Head.
+Hot-hot-hot-hot!: The Weirdboy’s head suddenly and inexplicably catches fire. The Weirdboy counts as being on fire (see 46-50 page 260 of the ROGUE TRADER Core Rulebook), suffering any Damage from being aflame to his Head.
 
-–AAGH!: An exact duplicate of the Weirdboy appears 1d10 metres away in a random direction, and after a moment of diso rientation, begins attacking the Weirdboy. This is a hostile creature with rules and capabilities identical to that of the Weirdboy that devotes all of its Actions to the destruc tion of the original. The copy, and anything broug ht with it, vanishes after 1d5 Rounds or whe n it is slain. The We irdboy ga ins 1d10 Insanity Points from the bizarre occurrence and a nagging sense of déjà vu.
+–AAGH!: An exact duplicate of the Weirdboy appears 1d10 metres away in a random direction, and after a moment of diso rientation, begins attacking the Weirdboy. This is a hostile creature with rules and capabilities identical to that of the Weirdboy that devotes all of its Actions to the destruction of the original. The copy, and anything brought with it, vanishes after 1d5 Rounds or when it is slain. The Weirdboy gains 1d10 Insanity Points from the bizarre occurrence and a nagging sense of déjà vu.
 
 51-55
 
-Crazy Spores: A pale green fog erupts from the Weirdboy’s flesh, launching countless billions of spores. The Weirdboy and any other creature within 10 metres must pass a Difficult (–10) Toughness Test or roll onTable 5–5: Hallucinogen Effectson page 126 of the ROGUE TRADERCore Rulebook. Anyone who fails this Test, including the Weirdboy, gains 1d5 Ins anity Points.
+Crazy Spores: A pale green fog erupts from the Weirdboy’s flesh, launching countless billions of spores. The Weirdboy and any other creature within 10 metres must pass a Difficult (–10) Toughness Test or roll onTable 5–5: Hallucinogen Effectson page 126 of the ROGUE TRADERCore Rulebook. Anyone who fails this Test, including the Weirdboy, gains 1d5 Insanity Points.
 
 56-60
 
-‘Ead swap!: The Weirdbo y stretches his consciousness a bit too far and accidentally launches it into another creature. The Weirdboy and one random being (excluding Daemons, untouchables, machines, and other “soulless” creatur es) targeted by the power that triggered this effect swap consciousnesses for 1d10 Rounds. This may include allies or even enemy combatants. Each creature retains its Weapon Skill, Ballistic Skill, Intelligence, Perception, Willpower, and Fellowship during the swap, bu t all other Characteristic s are those of the host body. If either body is slain, the effect ends immediately, and th e survivor suffers 1d10 Insanit y Poin ts. If bot h survive the effect, both creatures suffer 1d5 Insani ty Point s from the experience. If the power had no eligible creatures as among its targets, the Weirdboy merel y falls prey to the delusion that it has become a si ngle creature or object in its line of sight for 1d5 Rounds, and spends that time behaving accordingly, gaining 2d10 In sanity Points.
+‘Ead swap!: The Weirdboy stretches his consciousness a bit too far and accidentally launches it into another creature. The Weirdboy and one random being (excluding Daemons, untouchables, machines, and other “soulless” creatures) targeted by the power that triggered this effect swap consciousnesses for 1d10 Rounds. This may include allies or even enemy combatants. Each creature retains its Weapon Skill, Ballistic Skill, Intelligence, Perception, Willpower, and Fellowship during the swap, but all other Characteristics are those of the host body. If either body is slain, the effect ends immediately, and the survivor suffers 1d10 Insanity Points. If both survive the effect, both creatures suffer 1d5 Insanity Points from the experience. If the power had no eligible creatures as among its targets, the Weirdboy merely falls prey to the delusion that it has become a single creature or object in its line of sight for 1d5 Rounds, and spends that time behaving accordingly, gaining 2d10 Insanity Points.
 
 61-65
 
-Ps ychic Vomit: The Weirdboy feels the pow er build up within his brain, and expels it the only way he can think of—quickly. The 66-70 wild tor rent kno ck s the Weirdboy prone, while casting the Deff Wave Psychic Technique (see page 107) in a random direction.
+Psychic Vomit: The Weirdboy feels the power build up within his brain, and expels it the only way he can think of—quickly. The 66-70 wild torrent knocks the Weirdboy prone, while casting the Deff Wave Psychic Technique (see page 107) in a random direction.
 
-Gork Smash!: The area around the Weirdboy is smashed flat as if the fist of Gork (or possibly Mork) had descended fro m th e sky to met e out the god’s brutal cunning (or cunning brutality). Anyone within 4d10 metres of the Weirdboy (and the Weirdboy himself) must make a Challenging (+0) Agility Test to drop prone or take 1d10+5 Impact Damage with the Shocking Quality.
+Gork Smash!: The area around the Weirdboy is smashed flat as if the fist of Gork (or possibly Mork) had descended from the sky to mete out the god’s brutal cunning (or cunning brutality). Anyone within 4d10 metres of the Weirdboy (and the Weirdboy himself) must make a Challenging (+0) Agility Test to drop prone or take 1d10+5 Impact Damage with the Shocking Quality.
 
 71-75
 
-Waaagh!-valanche: A surge of green power erupts from the Weirdboy. The wav e of energy travels 5d10m in all directions and any crea ture within that distance must pass a Hard (–20) Strength Test or be knocked pr one and be Stunned for 1d5 Roun ds . The Weirdboy, caught at the epicentre, suffers 2d10+5 Impact Damage and is Stunn ed for 1d5+2 Rounds.
+Waaagh!-valanche: A surge of green power erupts from the Weirdboy. The wave of energy travels 5d10m in all directions and any creature within that distance must pass a Hard (–20) Strength Test or be knocked prone and be Stunned for 1d5 Rounds . The Weirdboy, caught at the epicentre, suffers 2d10+5 Impact Damage and is Stunned for 1d5+2 Rounds.
 
 76-80
 
-Where’d Da Git Go?: With a crack of thu nder and a small mushroom cloud of green smoke, the Weirdboy is thrown 3d10 81-85 meters into the air, falling to the ground momen ts later (see page 261 of the ROGUE TRADERCore Rulebook for Falling Damage).
+Where’d Da Git Go?: With a crack of thunder and a small mushroom cloud of green smoke, the Weirdboy is thrown 3d10 81-85 meters into the air, falling to the ground moments later (see page 261 of the ROGUE TRADERCore Rulebook for Falling Damage).
 
-Squigs! Squigs Everywhere!: Clusters of tiny Squigs worm their way out of the ground, growing larger in moments. 2d10 86-90 Squigs (see page 57) immediately appear within 30m of the Weir dboy, ea ch rabid beast attacking the nearest creature.
+Squigs! Squigs Everywhere!: Clusters of tiny Squigs worm their way out of the ground, growing larger in moments. 2d10 86-90 Squigs (see page 57) immediately appear within 30m of the Weirdboy, each rabid beast attacking the nearest creature.
 
-Waaagh!-ruption!: The Weirdboy’s brain overloads on Waaagh! energy and bolts of green lightning arc out at those nearby. Anyone within 1d10 metres (includi ng the Weirdboy) takes 2d10 Energy Damage with a Penetra ti on value equal to his Psy Rating. The Weirdboy may not Dodge thi s effect or avoid it in any other way. In addi tion, all of the Wei rdboy’ s clothing and gear is destroyed, leaving hi m na ked on the ground wi th green smoke pouring from his ears and mouth. He gai ns 3d10 Insanity Points.
+Waaagh!-ruption!: The Weirdboy’s brain overloads on Waaagh! energy and bolts of green lightning arc out at those nearby. Anyone within 1d10 metres (including the Weirdboy) takes 2d10 Energy Damage with a Penetration value equal to his Psy Rating. The Weirdboy may not Dodge this effect or avoid it in any other way. In addition, all of the Weirdboy’ s clothing and gear is destroyed, leaving him na ked on the ground with green smoke pouring from his ears and mouth. He gains 3d10 Insanity Points.
 
 91-95
 
-Kaboom!: The Weirdboy’s head detonates with a lo ud boo m and a small gr een mushroom cloud, ki lling him outright. His body 96-99 responds slowly to this development and continues to run around the battlefield, flailing about at rando m, for 1d5 Rounds.
+Kaboom!: The Weirdboy’s head detonates with a loud boom and a small green mushroom cloud, killing him outright. His body 96-99 responds slowly to this development and continues to run around the battlefield, flailing about at random, for 1d5 Rounds.
 
-‘Ead A’splode!: The Weirdboy’s head explodes wi th the force of the ps ychic energy surging within his skull. The Weirdboy is slain instantly and all other Greenskins within 10m must immediately pass a Challenging (+0) Toughness Test or suffer the same fate. The Weirdboy’s headless corpse (and any other Ork corpses) continue to mill around at random for 1d5 Rounds.
+‘Ead A’splode!: The Weirdboy’s head explodes with the force of the psychic energy surging within his skull. The Weirdboy is slain instantly and all other Greenskins within 10m must immediately pass a Challenging (+0) Toughness Test or suffer the same fate. The Weirdboy’s headless corpse (and any other Ork corpses) continue to mill around at random for 1d5 Rounds.
 
 &*
 
@@ -1613,15 +1613,15 @@ either Orks nor psykers are known for their predictability, and Ork Weirdboyz co
 
 @c\HVZcUS`j4YRcRTeVcZd eZT2UgR_TVd
 
-Characteristic Simple Intermediate Traine d Expert Weapon Skill 250 500 750 1,000 Ballistic Skill 500 750 1,000 2,500 Strength 100 250 500 750 Toughness 100 250 500 75 0 Agility 500 750 1,000 2,500 Intelligence 250 500 750 1,00 0 Perception 250 500 750 1,00 0 Willpower 100 250 500 750 Fellowship 500 750 1,000 2,500
+Characteristic Simple Intermediate Trained Expert Weapon Skill 250 500 750 1,000 Ballistic Skill 500 750 1,000 2,500 Strength 100 250 500 750 Toughness 100 250 500 75 0 Agility 500 750 1,000 2,500 Intelligence 250 500 750 1,00 0 Perception 250 500 750 1,00 0 Willpower 100 250 500 750 Fellowship 500 750 1,000 2,500
 
 CR_\"@c\HVZcUS`j2UgR_TVd
 
-Advance Cost Type Prerequisites Peer (Any Ork) 10 0 Skill Common Lore (Koronus Expanse) 200 Skill Psynisci ence 200 Skill Heightened Senses (Smell) 200 Talent Psychic Techniques (x2) 200 Talent Resistance (Cold) 200 Talent Resistance (Heat) 200 Talent Re sistance (Poison) 200 Talent Runtz 200 Talent Ork Make It Stop 500 Talent Ork, Da Power of Waaagh! Melee Weapon Training (Universal) 500 Talent Minderz (x2) 500 Talent Ork, Da Power of Waaagh!
+Advance Cost Type Prerequisites Peer (Any Ork) 10 0 Skill Common Lore (Koronus Expanse) 200 Skill Psyniscience 200 Skill Heightened Senses (Smell) 200 Talent Psychic Techniques (x2) 200 Talent Resistance (Cold) 200 Talent Resistance (Heat) 200 Talent Resistance (Poison) 200 Talent Runtz 200 Talent Ork Make It Stop 500 Talent Ork, Da Power of Waaagh! Melee Weapon Training (Universal) 500 Talent Minderz (x2) 500 Talent Ork, Da Power of Waaagh!
 
 CR_\#@c\HVZcUS`j2UgR_TVd
 
-Advance Cost Type Pr erequisites Carouse 100 Skill Speak Language (Ork) +10 100 Skill Speak Language (Ork) Common Lore (Imperium) 200 Skill Dodge 200 Skill Drive (Ground Vehicle) 20 0 Skill Forbidden Lore (Xe nos) 200 Skill Psyniscience +10 200 Skill Psyniscience Exotic Weapon Training (Any One Ork) 200 Talent Sound Constitution (x2) 200 Talent Disturbing Voice 300 Talent Nerves of Steel 300 Talen t Psychic Technique (x2) 300 Talent Quick Draw 300 Talent Sparky Squigs 400 Talent Ork, Da Power of Waaagh!, Runtz Brutal Charge 500 Trait
+Advance Cost Type Prerequisites Carouse 100 Skill Speak Language (Ork) +10 100 Skill Speak Language (Ork) Common Lore (Imperium) 200 Skill Dodge 200 Skill Drive (Ground Vehicle) 20 0 Skill Forbidden Lore (Xenos) 200 Skill Psyniscience +10 200 Skill Psyniscience Exotic Weapon Training (Any One Ork) 200 Talent Sound Constitution (x2) 200 Talent Disturbing Voice 300 Talent Nerves of Steel 300 Talent Psychic Technique (x2) 300 Talent Quick Draw 300 Talent Sparky Squigs 400 Talent Ork, Da Power of Waaagh!, Runtz Brutal Charge 500 Trait
 
 '"
 
@@ -1629,15 +1629,15 @@ Advance Cost Type Pr erequisites Carouse 100 Skill Speak Language (Ork) +10 100 
 
 CR_\$@c\HVZcUS`j2UgR_TVd
 
-Advance Cost Type Prerequi sites Awareness +10 100 Skill Awarenes s Common Lore (Ork) +10 100 Skill Common Lore (Ork) Common Lor e (War) +10 100 Ski ll Common Lore (War) Intimidate +10 200 Skill Intimidate Psyniscience +20 200 Skill Psyniscience +10 Die Hard 200 Talent WP 40 Ha rdy 200 Talen t T 40 Psy Rating 2 200 Talent Psy Rating 1 Da Nekst Best Fing 300 Talent Ork, Mo b Rule Psychic Technique 300 Talent Resistance (Fear) 300 Talent Runtz 300 Tal ent Ork So und Constitution (x2) 300 Talent Crushing Blow 500 Talent S 40 Throo Da Kosmos 500 Talent Ork, Power of Da Waaagh!, Psyniscience +10 Lotsa Po wa! 500 Talent Ork, Power of Da Waaagh!, Willpower 40 Too ‘Ard Ta Care 500 Talent Ork, ‘Ard, T 50
+Advance Cost Type Prerequisites Awareness +10 100 Skill Awareness Common Lore (Ork) +10 100 Skill Common Lore (Ork) Common Lore (War) +10 100 Skill Common Lore (War) Intimidate +10 200 Skill Intimidate Psyniscience +20 200 Skill Psyniscience +10 Die Hard 200 Talent WP 40 Hardy 200 Talent T 40 Psy Rating 2 200 Talent Psy Rating 1 Da Nekst Best Fing 300 Talent Ork, Mob Rule Psychic Technique 300 Talent Resistance (Fear) 300 Talent Runtz 300 Talent Ork Sound Constitution (x2) 300 Talent Crushing Blow 500 Talent S 40 Throo Da Kosmos 500 Talent Ork, Power of Da Waaagh!, Psyniscience +10 Lotsa Powa! 500 Talent Ork, Power of Da Waaagh!, Willpower 40 Too ‘Ard Ta Care 500 Talent Ork, ‘Ard, T 50
 
 CR_\%@c\HVZcUS`j2UgR_TVd
 
-Ad vance Cost Type Prereq uisi tes Co mmon Lore (Orks) +20 200 Skill Common Lore (Orks) +10 Common Lore (War) +20 200 Skill Common Lore (War) +1 0 Fo rbidden Lore (Psyk ers) 200 Skill Forbidden Lore (Warp) 200 Skill Fo rbidden Lore (Xenos) +10 200 Skill Forbidden Lore (Xenos) Speak Language (Ork) +20 200 Skill Speak Language (Ork) +10 Command 300 Skill Annuva Powa 300 Talent Ork, Da Power of Waaagh!, Da Nekst Best Fing Sound Constitution (x2) 300 Talent Oh Zog! 400 Talent Ork, Da Power of Waaagh!, Runtz Psyc hic Technique (x2) 400 Talent Da Big Shout 500 Talent Ork, Da Power of Waaagh!, Psy Rating 2, WP 35 Ded ‘Ard 500 Talent Ork, ‘Ard, T 50 Minderz (x2) 500 Talent Ork, The Power of Da Waaagh!
+Advance Cost Type Prerequisites Common Lore (Orks) +20 200 Skill Common Lore (Orks) +10 Common Lore (War) +20 200 Skill Common Lore (War) +1 0 Forbidden Lore (Psykers) 200 Skill Forbidden Lore (Warp) 200 Skill Forbidden Lore (Xenos) +10 200 Skill Forbidden Lore (Xenos) Speak Language (Ork) +20 200 Skill Speak Language (Ork) +10 Command 300 Skill Annuva Powa 300 Talent Ork, Da Power of Waaagh!, Da Nekst Best Fing Sound Constitution (x2) 300 Talent Oh Zog! 400 Talent Ork, Da Power of Waaagh!, Runtz Psychic Technique (x2) 400 Talent Da Big Shout 500 Talent Ork, Da Power of Waaagh!, Psy Rating 2, WP 35 Ded ‘Ard 500 Talent Ork, ‘Ard, T 50 Minderz (x2) 500 Talent Ork, The Power of Da Waaagh!
 
 CR_\& @c\HVZcUS`j 2UgR_TVd
 
-Advance Cost Type Prerequisites Awareness +20 200 Skill Awar eness +10 Dodge +10 200 Skill Do dge Drive (Groun d Vehi cles) +10 200 Skill Drive (Ground Vehicles) Intimidate +20 200 Skill Intimidate +10 Speak Language (Low Gothic) +10 200 Skill Speak Lan guage (Low Gothic) Resistance (Psychi c Techniques) 200 Talent Runtz 300 Talent Ork Sound Constitution (x2) 300 Talent Hulking 300 Trait Glowy Stick 500 Talent Ork, Da Power of Waaagh!, WS 45, WP 35 Psy Rating 3 500 Talent Psy Rating 2 Psychic Technique 500 Talent
+Advance Cost Type Prerequisites Awareness +20 200 Skill Awareness +10 Dodge +10 200 Skill Dodge Drive (Ground Vehicles) +10 200 Skill Drive (Ground Vehicles) Intimidate +20 200 Skill Intimidate +10 Speak Language (Low Gothic) +10 200 Skill Speak Language (Low Gothic) Resistance (Psychic Techniques) 200 Talent Runtz 300 Talent Ork Sound Constitution (x2) 300 Talent Hulking 300 Trait Glowy Stick 500 Talent Ork, Da Power of Waaagh!, WS 45, WP 35 Psy Rating 3 500 Talent Psy Rating 2 Psychic Technique 500 Talent
 
 '#
 
@@ -1645,15 +1645,15 @@ Advance Cost Type Prerequisites Awareness +20 200 Skill Awar eness +10 Dodge +10
 
 CR_\'@c\HVZcUS`j2UgR_TVd
 
-Advance Cost Type Prerequisites Climb 100 Skill Common Lore (Imper ium) +10 200 Skill Forbidden Lore (Xenos) +20 200 Skill Jaded 200 Talent WP 30 Sound Constitution (x2) 200 Talent Talented (Psyniscien ce) 200 Talent Peer (Any Ork) 300 Skill Wa rp Sense 300 Talent Psy Rating, Psyniscience, Per 30 Bastion of Iron Wi ll 500 Talent Psy Rating, Strong Minded, WP 40 Berserk Charge 500 Talent Glowy Bubble 500 Talent Ork, The Power of Da Waaagh!, WP 40 Iron Discipline 500 Talent WP 30, Command Psychic Techni que (x2) 500 Talent Strong Minded 500 Talent WP 30, Resistance (Psyc hic Techniques) Unnatural Strength x2 800 Trait Hulking
+Advance Cost Type Prerequisites Climb 100 Skill Common Lore (Imperium) +10 200 Skill Forbidden Lore (Xenos) +20 200 Skill Jaded 200 Talent WP 30 Sound Constitution (x2) 200 Talent Talented (Psyniscience) 200 Talent Peer (Any Ork) 300 Skill Warp Sense 300 Talent Psy Rating, Psyniscience, Per 30 Bastion of Iron Will 500 Talent Psy Rating, Strong Minded, WP 40 Berserk Charge 500 Talent Glowy Bubble 500 Talent Ork, The Power of Da Waaagh!, WP 40 Iron Discipline 500 Talent WP 30, Command Psychic Technique (x2) 500 Talent Strong Minded 500 Talent WP 30, Resistance (Psychic Techniques) Unnatural Strength x2 800 Trait Hulking
 
-CR_\(@c\HVZcUS`j 2U gR_TVd
+CR_\(@c\HVZcUS`j 2UgR_TVd
 
-Advance Cost Type Prerequisites Swim 100 Skill Peer (Any Ork) 20 0 Talent Peer (The Insane) 200 Talent Command +10 300 Skill Command Comb at Sense 300 Talent Per 40 Cr ippling St rike 500 Talent WS 50 Improved Warp Sense 500 Talent Warp Sense Lightning Reflexes 500 Talent Psy Ra ting 4 500 Talent Psy Rating 3 Psychic Tech nique 500 Talent Runtz 500 Talent Ork Sound Cons titution (x2) 500 Talent Swift Attack 500 Talent Fear (1) 1000 Trait Hulking, Unnatural Strength, Intimidate +10
+Advance Cost Type Prerequisites Swim 100 Skill Peer (Any Ork) 20 0 Talent Peer (The Insane) 200 Talent Command +10 300 Skill Command Combat Sense 300 Talent Per 40 Crippling Strike 500 Talent WS 50 Improved Warp Sense 500 Talent Warp Sense Lightning Reflexes 500 Talent Psy Rating 4 500 Talent Psy Rating 3 Psychic Technique 500 Talent Runtz 500 Talent Ork Sound Constitution (x2) 500 Talent Swift Attack 500 Talent Fear (1) 1000 Trait Hulking, Unnatural Strength, Intimidate +10
 
 CR_\)@c\HVZcUS`j2UgR_TVd
 
-Advance Co st Type Prereq uisite s Climb +10 200 Skill Climb Command +20 200 Skill Command +10 Swim +10 200 Skill Sw im Sprint 200 T alent Blather 300 Skill Common Lore (Imperium) +20 300 Skill Common Lore (Imperium) +10 Counter Attack 500 Talent WS 40 Into the Jaws of Hell 500 Talent Iron Discipline Lightning Attack 500 Talent Swift Attack Psychic Technique (x2) 500 Talent Runtz 500 Talent Sound Constitution (x2) 500 Talent Unarme d Master 500 Talent WS 45, Ag 40, Unarmed Warrior Warphead 1000 Talent Ork, Da Power of Waaagh!, Psy Rating 4, 20+ Insanity Points
+Advance Cost Type Prerequisites Climb +10 200 Skill Climb Command +20 200 Skill Command +10 Swim +10 200 Skill Swim Sprint 200 Talent Blather 300 Skill Common Lore (Imperium) +20 300 Skill Common Lore (Imperium) +10 Counter Attack 500 Talent WS 40 Into the Jaws of Hell 500 Talent Iron Discipline Lightning Attack 500 Talent Swift Attack Psychic Technique (x2) 500 Talent Runtz 500 Talent Sound Constitution (x2) 500 Talent Unarmed Master 500 Talent WS 45, Ag 40, Unarmed Warrior Warphead 1000 Talent Ork, Da Power of Waaagh!, Psy Rating 4, 20+ Insanity Points
 
 '$
 
@@ -1713,7 +1713,7 @@ Force weapons are unique in that they only function properly when wielded by a t
 
 2T`]jeV`W2ScRiRd2UgR_TVd
 
-Advance Cost Type Prerequisi tes Scholastic Lore (Occult) 100 Skill Trade (Archaeologi st) 100 Skill Common Lore (Koronus Expanse) 200 Skill Common Lore (Koronus Expanse) +10 200 Skill Common Lore (Koronus Exp anse) Common Lore (Tech) +20 200 Skill Common Lore (Tech) +10 Forbidden Lore (Adeptus Mechanicus) +20 200 Skill Forbidden Lore (Adeptus Me chanicus) Forbidden Lore (Archeotech) +20 200 Skill Fo rb idden Lore (Archeotech) +10 Forbidden Lore (Xenos) 200 Skill Forbidden Lore (Xenos) +10 200 Ski ll Forb idden Lore (Xenos) Scholastic Lore (Legend) 200 Skill Trade (Archaeologist) +10 200 Skill Trade (Archaeologist) Trade (Archaeologist) +20 200 Skill Trade (Archaeologist) +10 Dark Soul 30 0 Talent Infused Knowledg e 300 Talent Int 40 Resistance (Psychic Techniques) 400 Talent Strong Minded 400 Talent WP 30, Resistance (Psychic Tec hniques) Corrupted Charge 500 Talent Int 45, 2+ Xenos Artefacts Unhall owed Discovery (x3) 500 Talent Int 40, Xenos Ar tefact Warp Conduit 500 Talent Psy Rating, Stro ng Minded, WP 50 Maglev Transcendence 600 Talent Maglev Grace, Mechan icus Implants
+Advance Cost Type Prerequisites Scholastic Lore (Occult) 100 Skill Trade (Archaeologist) 100 Skill Common Lore (Koronus Expanse) 200 Skill Common Lore (Koronus Expanse) +10 200 Skill Common Lore (Koronus Expanse) Common Lore (Tech) +20 200 Skill Common Lore (Tech) +10 Forbidden Lore (Adeptus Mechanicus) +20 200 Skill Forbidden Lore (Adeptus Mechanicus) Forbidden Lore (Archeotech) +20 200 Skill Forbidden Lore (Archeotech) +10 Forbidden Lore (Xenos) 200 Skill Forbidden Lore (Xenos) +10 200 Skill Forbidden Lore (Xenos) Scholastic Lore (Legend) 200 Skill Trade (Archaeologist) +10 200 Skill Trade (Archaeologist) Trade (Archaeologist) +20 200 Skill Trade (Archaeologist) +10 Dark Soul 30 0 Talent Infused Knowledge 300 Talent Int 40 Resistance (Psychic Techniques) 400 Talent Strong Minded 400 Talent WP 30, Resistance (Psychic Techniques) Corrupted Charge 500 Talent Int 45, 2+ Xenos Artefacts Unhallowed Discovery (x3) 500 Talent Int 40, Xenos Artefact Warp Conduit 500 Talent Psy Rating, Strong Minded, WP 50 Maglev Transcendence 600 Talent Maglev Grace, Mechanicus Implants
 
 Required Career: Explorator Alternate Rank: 3 or higher (10,000 xp) Requirements: Willpower 35, Forbidden Lore (Adeptus Mechanicus) +10 Skill, Forbidden Lore (Archeotech) +10 Skill. Other Requirements: The Explorer may not possess the Untouchable Trait and must have uncovered at least one psychically active artefact that has lead him to his morbid fascination with such devices before selecting this Alternate Career Rank. Special: The Explorer receives the Enemy (Adeptus Mechanicus) and Rival (Adeptus Mechanicus) Talents when taking this Alternate Career Rank.
 
@@ -1745,7 +1745,7 @@ Of course, any loyal citizen of the Imperium, even one settling a world in a reg
 
 2hR\V_VUAdj\Vc2UgR_TVd
 
-Advance Cost Type Prerequi site s Awareness 100 Skill Concealment 100 Skill Forbidden Lore (Psyker s) 100 Skill Psyniscience 100 Skill Charm 200 Skill Concealment +10 200 Skill Concealment Deceive 200 Skil l Forbidden Lore (Heresy) 200 Skill Forbidden Lore (The Warp) 200 Skill Psyniscience +10 200 Skill Psynisc ience Blind Fighting 200 Talent Per 30 Dark Soul 200 Talent Light Sleeper 20 0 Talent Per 30 Paranoia 200 Talent Disturbing Voice 300 Talent Jaded 300 Talent WP 30 Height ened Senses (Choose One) 400 Talent Sprint 400 Talent Polyglot 500 Talent Int 40, Fel 30 Psychic Technique (x4) 500 Talent Warp Affinity 500 Talent Psyniscience Warp Sense 500 Talent Psy Ra ting, Psyniscience Skill, Per 30
+Advance Cost Type Prerequisites Awareness 100 Skill Concealment 100 Skill Forbidden Lore (Psykers) 100 Skill Psyniscience 100 Skill Charm 200 Skill Concealment +10 200 Skill Concealment Deceive 200 Skill Forbidden Lore (Heresy) 200 Skill Forbidden Lore (The Warp) 200 Skill Psyniscience +10 200 Skill Psyniscience Blind Fighting 200 Talent Per 30 Dark Soul 200 Talent Light Sleeper 20 0 Talent Per 30 Paranoia 200 Talent Disturbing Voice 300 Talent Jaded 300 Talent WP 30 Heightened Senses (Choose One) 400 Talent Sprint 400 Talent Polyglot 500 Talent Int 40, Fel 30 Psychic Technique (x4) 500 Talent Warp Affinity 500 Talent Psyniscience Warp Sense 500 Talent Psy Rating, Psyniscience Skill, Per 30
 
 #### PSYCHIC AWAKENING (TALENT)
 
@@ -1777,15 +1777,15 @@ the competition to gain an edge because of it. As a result, the price of psychic
 
 3`_VecRUVc2UgR_TVd
 
-Advance Cost Type Prerequisites Awareness 100 Skill Blather 100 Skill Ciphers (Underworl d) 100 Skill Concealment 200 Skill Deceive 200 Skill Dodge 200 Skill Evaluate 200 Skill
+Advance Cost Type Prerequisites Awareness 100 Skill Blather 100 Skill Ciphers (Underworld) 100 Skill Concealment 200 Skill Deceive 200 Skill Dodge 200 Skill Evaluate 200 Skill
 
 Forbidden Lore (Psykers) 200 Skill
 
-Forbidden Lore (Psyk ers) +10 200 Skill Fo rbidden Lore (Psykers) Silent Move 200 Skill Trade (Archaeologist) 200 Skill
+Forbidden Lore (Psykers) +10 200 Skill Forbidden Lore (Psykers) Silent Move 200 Skill Trade (Archaeologist) 200 Skill
 
-Resistance (Psyc hic Techniques) 200 Talent Sprint 200 Talent Forbidden Lore (Xenos) 300 Ski ll
+Resistance (Psychic Techniques) 200 Talent Sprint 200 Talent Forbidden Lore (Xenos) 300 Skill
 
-Forbidden Lore (Xenos) +10 300 Skill Forbidden Lore (Xenos) Hard Target 300 Talent Ag 40 Strong Minded 30 0 Talent WP 30, Resistance (Psychic Techniques) Jaded 300 Talen t WP 30 Unrema rkab le 300 Talent Rapid Reac tion 400 Talent Ag 40 Mindtrap Maze 500 Talent WP 40, Int 40 Whispers 500 Talent Int 40, Fel 30
+Forbidden Lore (Xenos) +10 300 Skill Forbidden Lore (Xenos) Hard Target 300 Talent Ag 40 Strong Minded 30 0 Talent WP 30, Resistance (Psychic Techniques) Jaded 300 Talent WP 30 Unremarkable 300 Talent Rapid Reaction 400 Talent Ag 40 Mindtrap Maze 500 Talent WP 40, Int 40 Whispers 500 Talent Int 40, Fel 30
 
 ## BECOMING A BONETRADER
 
@@ -1821,7 +1821,7 @@ t the frontier of Mankind’s vast dominion, life is cheap but labour is valued 
 
 4`]TYZeVDVcg`>RdeVc2UgR_TVd
 
-Advance Cost Type Prerequisites Awareness 100 Skill Ciphers (Underworld) 100 Skill Speak Language (Te chna Lingu a) 100 Skill Concealment 200 Skill Deceive 200 Skill Dodge 200 Skill Forbidden Lore (Xeno s) 200 Skill Intimida te 200 Skill Shadowing 200 Skill Binary Chatter 200 Talent Sprint 200 Talent Tech-Use 300 Skill Double Team 300 Talent Hard Target 300 Talent Ag 40 Jaded 300 Talent WP 30 Unremarkable 300 Talent Technical Knock 40 0 Talent Int 30 Combat Formation 500 Talen t Int 40 Mastermind (x5) 500 Talent Int 30, WP 30, Implanted Colchite Device Step Aside 500 Talent Ag 40, Dodge Whispers 500 Talent Int 40, Fel 30
+Advance Cost Type Prerequisites Awareness 100 Skill Ciphers (Underworld) 100 Skill Speak Language (Te chna Lingu a) 100 Skill Concealment 200 Skill Deceive 200 Skill Dodge 200 Skill Forbidden Lore (Xenos) 200 Skill Intimidate 200 Skill Shadowing 200 Skill Binary Chatter 200 Talent Sprint 200 Talent Tech-Use 300 Skill Double Team 300 Talent Hard Target 300 Talent Ag 40 Jaded 300 Talent WP 30 Unremarkable 300 Talent Technical Knock 40 0 Talent Int 30 Combat Formation 500 Talent Int 40 Mastermind (x5) 500 Talent Int 30, WP 30, Implanted Colchite Device Step Aside 500 Talent Ag 40, Dodge Whispers 500 Talent Int 40, Fel 30
 
 #### MASTERMIND (TRAIT)
 
@@ -1851,7 +1851,7 @@ Lex is long dead, but his legacy lives on. Each member of the Vigil is known as 
 
 5VWV_UVc`WeYV 7`fceY4ZaYVc2UgR_TVd
 
-Advance Cost Type Pr erequisi te Awareness +20 200 Skill Awareness +10 Climb 200 Skill Common Lore (Imperium) 200 Skill Common Lore (Imp erium) +10 200 Skill Common Lore (Imper ium) Common Lore (Mercenaries) 200 Skill Forbidden Lore (Psykers) 200 Ski ll Forbidden Lore (Ps ykers) +20 200 Ski ll Forbidde n Lore (Psykers) Intimidate 200 Ski ll Intimidate +10 200 Skill Intimidate Tracking 200 Skill Tracking +10 200 Skill Tracking Light Sleeper 200 Talent Per 30 Parano ia 200 Talent Quick Draw 200 Talent Rapid Reaction 200 Talent Deadeye Shot 300 Talent BS 30 Resist ance (Psychic Techniques) 300 Talent Unarme d Warrio r 300 Talent Duty Unto Death 500 Talent WP 45 Eternal Vigilance 500 Talent Per 35, Paranoia Strong Minded 500 Talent WP 30, Resistance (Psyc hic Techniques) Crack Shot 60 0 Talent BS 40 Sure Strike 600 Talent WS 30 Pure Faith 700 Talent
+Advance Cost Type Prerequisite Awareness +20 200 Skill Awareness +10 Climb 200 Skill Common Lore (Imperium) 200 Skill Common Lore (Imperium) +10 200 Skill Common Lore (Imperium) Common Lore (Mercenaries) 200 Skill Forbidden Lore (Psykers) 200 Skill Forbidden Lore (Psykers) +20 200 Skill Forbidden Lore (Psykers) Intimidate 200 Skill Intimidate +10 200 Skill Intimidate Tracking 200 Skill Tracking +10 200 Skill Tracking Light Sleeper 200 Talent Per 30 Paranoia 200 Talent Quick Draw 200 Talent Rapid Reaction 200 Talent Deadeye Shot 300 Talent BS 30 Resistance (Psychic Techniques) 300 Talent Unarmed Warrior 300 Talent Duty Unto Death 500 Talent WP 45 Eternal Vigilance 500 Talent Per 35, Paranoia Strong Minded 500 Talent WP 30, Resistance (Psychic Techniques) Crack Shot 60 0 Talent BS 40 Sure Strike 600 Talent WS 30 Pure Faith 700 Talent
 
 ## BECOMING A DEFENDER OF THE FOURTH CIPHER
 
@@ -1885,7 +1885,7 @@ came to view psykers as a threat to the future they seek for humanity, their res
 
 6]fecZR_5Vg`eVV2UgR_TVd
 
-Advance Cost Type Prerequisites Awareness 100 Skill Forbidden Lore (Na vi gators) +10 100 Skill Forbidden Lore (Naviga tors) Forbidden Lore (Psyker s) 100 Skill Forbidden Lore (Th e Warp) +10 100 Skill Forbidden Lore (The Warp) Scholastic Lore (Navis Nobilite) 100 Skill Hatred (Daemon s) 100 Talent Hatred (Psykers) 100 Talent Awareness +10 200 Skill Awareness Deceive 200 Skill Psyniscience +10 200 Skill Psyniscience Psyniscience +20 200 Skill Psyniscience +10 Scrutiny 200 Skill Height ened Senses (C hoose One) 200 Talent Paranoia 200 Talent Dark Soul 300 Talent Jaded 300 Talent WP 30 Litany of Ha te 30 0 Talent Hatred Resistan ce (Psychic Techniques) 300 Talent Strong Minde d 400 Talent WP 30, Resistance (P sychic Techniques) Warp Sense 400 Talent Navigator, Psyniscience Skill, Per 30 Improved Warp Sense 600 Talent Warp Sense
+Advance Cost Type Prerequisites Awareness 100 Skill Forbidden Lore (Navigators) +10 100 Skill Forbidden Lore (Navigators) Forbidden Lore (Psykers) 100 Skill Forbidden Lore (The Warp) +10 100 Skill Forbidden Lore (The Warp) Scholastic Lore (Navis Nobilite) 100 Skill Hatred (Daemons) 100 Talent Hatred (Psykers) 100 Talent Awareness +10 200 Skill Awareness Deceive 200 Skill Psyniscience +10 200 Skill Psyniscience Psyniscience +20 200 Skill Psyniscience +10 Scrutiny 200 Skill Heightened Senses (Choose One) 200 Talent Paranoia 200 Talent Dark Soul 300 Talent Jaded 300 Talent WP 30 Litany of Hate 30 0 Talent Hatred Resistance (Psychic Techniques) 300 Talent Strong Minded 400 Talent WP 30, Resistance (Psychic Techniques) Warp Sense 400 Talent Navigator, Psyniscience Skill, Per 30 Improved Warp Sense 600 Talent Warp Sense
 
 ## BECOMING AN ELUTRIAN DEVOTEE
 
@@ -1919,9 +1919,9 @@ While the training and conditioning of potential Warders is long and arduous, an
 
 <!-- page 80 -->
 
-Adj]R\ZdHRcUVc2U gR_TVd
+Adj]R\ZdHRcUVc2UgR_TVd
 
-Advance Cost Type Prerequisites Awareness 100 Skill Awareness +10 200 Skill Awareness Medicae 200 Skill Silent Move 200 Skill Scrutiny 200 Skill Scrutiny +10 200 Skill Scrutiny Search +10 200 Skill Se arch Blind Fighting 200 Talent Per 30 Combat Sense 200 Talent Per 40 Heightened Senses (Choose One) 200 Talent Light Sleeper 200 Talent Per 30 Paranoia 200 Talent Security 300 Skill Shadowing 300 Skill Disarm 300 Talent Ag 30 Leap Up 300 Talent Ag 30 Takedo wn 30 0 Talent Combat Master 400 Talent WS 30 Duty Unto Death 400 Talent WP 45 Guardian 500 Talent Ag 40 Lightning Reflexes 500 Talent Rapid Reaction 500 Talent Ag 40
+Advance Cost Type Prerequisites Awareness 100 Skill Awareness +10 200 Skill Awareness Medicae 200 Skill Silent Move 200 Skill Scrutiny 200 Skill Scrutiny +10 200 Skill Scrutiny Search +10 200 Skill Search Blind Fighting 200 Talent Per 30 Combat Sense 200 Talent Per 40 Heightened Senses (Choose One) 200 Talent Light Sleeper 200 Talent Per 30 Paranoia 200 Talent Security 300 Skill Shadowing 300 Skill Disarm 300 Talent Ag 30 Leap Up 300 Talent Ag 30 Takedown 30 0 Talent Combat Master 400 Talent WS 30 Duty Unto Death 400 Talent WP 45 Guardian 500 Talent Ag 40 Lightning Reflexes 500 Talent Rapid Reaction 500 Talent Ag 40
 
 #### MINDLINKED (TRAIT)
 
@@ -1951,7 +1951,7 @@ The Dusk Witnesses, also sometimes called Obscuriate Watchers, are a group of As
 
 HZe_Vdd`W5fd\2UgR_TVd
 
-Advance Cost Type Prerequisites Common Lore (Rogue Traders) 100 Skill Forbidden Lore (Warp) 100 Skill Forbidden Lore (Psyker s) 100 Skill Forbidden Lore (He resy) 100 Skill Intimidate 100 Skill Literacy 100 Skill Scholastic Lore (Occult) 100 Skil l Secret Tongue (Rogue Trader) 100 Skill Combat Sense 10 0 Ta lent Foresight 10 0 Talent Common Lore (R ogue Traders) +10 200 Skill Com mon Lore (Rogue Trader s) Forbidden Lore (Heresy) +10 200 Skill Forbidd en Lore (Heresy) Intimidate +10 200 Skill Intimidate Melee Weapon Training (Primitive) 200 Tale nt Common Lore (R ogue Traders) +2 0 300 Skill Common Lore (Rogue Trader s) +10 Dodge 300 Skill Intimidate +20 300 Skill Intimidate +10 Forbidden Lore (Heresy) +20 300 Skill Forbidden Lore (Heresy) +10 Melee Weapon Training (Universal) 300 Talent Unnatural Senses (30m) Trait 750 Trait Unnatural Pe rception x2 Trait 750 Trait
+Advance Cost Type Prerequisites Common Lore (Rogue Traders) 100 Skill Forbidden Lore (Warp) 100 Skill Forbidden Lore (Psykers) 100 Skill Forbidden Lore (Heresy) 100 Skill Intimidate 100 Skill Literacy 100 Skill Scholastic Lore (Occult) 100 Skill Secret Tongue (Rogue Trader) 100 Skill Combat Sense 10 0 Talent Foresight 10 0 Talent Common Lore (Rogue Traders) +10 200 Skill Common Lore (Rogue Traders) Forbidden Lore (Heresy) +10 200 Skill Forbidden Lore (Heresy) Intimidate +10 200 Skill Intimidate Melee Weapon Training (Primitive) 200 Talent Common Lore (Rogue Traders) +2 0 300 Skill Common Lore (Rogue Traders) +10 Dodge 300 Skill Intimidate +20 300 Skill Intimidate +10 Forbidden Lore (Heresy) +20 300 Skill Forbidden Lore (Heresy) +10 Melee Weapon Training (Universal) 300 Talent Unnatural Senses (30m) Trait 750 Trait Unnatural Perception x2 Trait 750 Trait
 
 In appearance, Witnesses of Dusk are little different from any other Astropath—with one obvious exception. Obscuriate Watchers conceal their empty eye sockets (and occasionally, even their entire face) with ornate metal plates gene-bonded to their flesh. These plates are often carved with the Aquila and the emblem of the Rogue Trader (or other patron, including, some say, certain Inquisitors) that they serve. However, despite an unremarkable appearance, a Witness of Dusk often stands out, even from other Astropaths. Simply being in the presence of a Witness of Dusk can be unsettling to those who understand the ramifications of their outcast status. For this reason alone, some Rogue Traders add them to their entourage as an example of their ability to flaunt their own authority beyond the Imperium’s borders, while others scrupulously avoid these ill-fated individuals.
 
@@ -2191,7 +2191,7 @@ Activation Time: Full Action Maintainable: Yes Range: 10m x Psy Rating Focus Pow
 
 As psykers begin to embrace the ways of the Void, they must first grasp the necessities for unprotected survival amidst the very environment that they seek to master. The most crucial first step to this is learning to overcome the risks inherent in survival without a pressurised atmosphere and without the warmth necessary for life. Establishing the necessary techniques for calling forth a survivable environment from the depths of the Warp is a rite of passage for those who seek to master the Voidfrost Discipline. For some psykers, this first step is simply an intuitive reaction— their understanding of the void naturally compels them to create a liveable environment. However, some psykers inadvertently exhibit this ability under life and death conditions—such as being involuntarily expelled from their vessel.
 
-Name Focus Time Sustain xp Value Focus Power Test Embrace of Emptiness Half Actio n No 100 Willpower Quest for Warmth Half Action No 200 Psyniscience The Void’s Touch Half Action No 200 Willpower Breathstealing Barrage Fu ll Action No 300 Willpower Black Sleep Full Action No 300 Opposed Willpower Void Substantiation Half Action Yes 400 Willpower Freeze the Soul Full Action No 400 Willpower
+Name Focus Time Sustain xp Value Focus Power Test Embrace of Emptiness Half Action No 100 Willpower Quest for Warmth Half Action No 200 Psyniscience The Void’s Touch Half Action No 200 Willpower Breathstealing Barrage Full Action No 300 Willpower Black Sleep Full Action No 300 Opposed Willpower Void Substantiation Half Action Yes 400 Willpower Freeze the Soul Full Action No 400 Willpower
 
 *#
 
@@ -2219,11 +2219,11 @@ Success
 
 direction and approximate
 
-di stance to the living minds.
+distance to the living minds.
 
-The ps yk er detects the rough
+The psyker detects the rough
 
-numb er of living minds within
+number of living minds within
 
 2
 
@@ -2231,7 +2231,7 @@ a reasonable margin of error,
 
 but no specifics about their species.
 
-The psyker is able to identi fy
+The psyker is able to identify
 
 the species of the minds he
 
@@ -2301,9 +2301,9 @@ Psykers who learn the Soul Ward Discipline expect to rally their allies so that 
 
 Value: 100 xp Prerequisites: None Focus Power Time: Full Action Focus Power Test: Opposed Willpower Range: 10m x Psy Rating Sustained: No Through the majesty of the God-Emperor, the psyker comes to understand his place in the galaxy, particularly with reference to the majesty of the God-Emperor and the terrors of the Warp. This understanding represents a reassurance for a psyker who has come to grips with it, but to the uninitiated, the perspective may be terrifying. The psyker activates this power with an Opposed Willpower Test against a living creature with an Intelligence Characteristic of at least 15 within range. If the psyker succeeds, the target is Stunned for one Round, plus one additional Round for every three Degrees of Success by which the psyker won the Opposed Test, and the creature treats the psyker as if he has a Fear Rating of 2 for the remainder of the Encounter, seeing him as a living conduit of the God Emperor’s scorn for His foes. This Technique may only be used once per encounter on any given foe.
 
-Name Focus Ti me Sustain xp Value Focus Power Test Know Thy Pla ce Full Action No 100 Opposed Willpower Heresy’s Price Full Action Yes 100 Opposed Willpower Bastion of the Half Action Yes 200 Willpower Imperium
+Name Focus Time Sustain xp Value Focus Power Test Know Thy Place Full Action No 100 Opposed Willpower Heresy’s Price Full Action Yes 100 Opposed Willpower Bastion of the Half Action Yes 200 Willpower Imperium
 
-Chorus of the Ha lf Actio n Yes 200 Willpower Righteous
+Chorus of the Half Action Yes 200 Willpower Righteous
 
 Strength of Truth Half Action Yes 300 Willpower Enduring Faith Full Action No 300 Willpower Reward of the Reaction Yes 300 Opposed Willpower Renegade
 
@@ -2429,9 +2429,9 @@ Value: 100 xp Prerequisites: None Focus Power Time: Half Action Focus Power Test
 
 ERS]V%¶%+CV_VXRUV Adj\VcEVTY_ZbfVd
 
-Name Focus Time Sustain xp Val ue Focus Power Test Mental Force Half Action No 100 Willpower Defraud Half Action No 100 Oppo sed Willpower Mind’s Shadow Half Ac tion Yes 100 Wi llpower Alter Memories Full Action No 200 Opposed Willpower Ætheric Appendage Half Action Yes 20 0 Willpowe r Desperate Full Action No 200 Wi llpowe r Transmogrification
+Name Focus Time Sustain xp Value Focus Power Test Mental Force Half Action No 100 Willpower Defraud Half Action No 100 Opposed Willpower Mind’s Shadow Half Action Yes 100 Willpower Alter Memories Full Action No 200 Opposed Willpower Ætheric Appendage Half Action Yes 20 0 Willpower Desperate Full Action No 200 Willpower Transmogrification
 
-Incite Rage Half Action No 300 Opposed Willpower Shifting Lines of Fate Reaction No 30 0 Psyniscience Warp Lens Full Action Yes 300 Psynisci en ce Common Thoughts Half Action Yes 400 Psyniscience Shielded by the Warp Half Action Yes 400 Willpower Spiteshards Full Action No 400 Willpower Warp Spasm Full Action Yes 400 Willpower
+Incite Rage Half Action No 300 Opposed Willpower Shifting Lines of Fate Reaction No 30 0 Psyniscience Warp Lens Full Action Yes 300 Psyniscience Common Thoughts Half Action Yes 400 Psyniscience Shielded by the Warp Half Action Yes 400 Willpower Spiteshards Full Action No 400 Willpower Warp Spasm Full Action Yes 400 Willpower
 
 #### Mind’s Shadow
 
@@ -2527,7 +2527,7 @@ Waaagh! Overload! Choose any other result from this table and roll once on Table
 
 <!-- page 106 -->
 
-Name Focus Time Sustain xp Value Focus Power Test Frazzle Half Action No 100 Willpower Up an’ at ‘Em! Ha lf Action Yes 100 Willpower Warpath Full Action Yes 200 Willpower Dis is Takin’ To o Long! Full Action No 200 Willpower Smash da Gitz Half Action Yes 200 Willpowe r We’z Gotta be Lucky Full Action Yes 300 Willpowe r Zzap Half Action No 300 Willpower ‘Ere We Go Full Action No 400 Willpower Deff Wave Full Act ion No 400 Willpower Krump ‘Em All Full Action No 400 Willpower ‘Ead to ‘Ead Half Action No 500 Opposed Willpower I’z Gunna Squi g Ya! Full Action No 500 Opposed Willpowe r
+Name Focus Time Sustain xp Value Focus Power Test Frazzle Half Action No 100 Willpower Up an’ at ‘Em! Half Action Yes 100 Willpower Warpath Full Action Yes 200 Willpower Dis is Takin’ Too Long! Full Action No 200 Willpower Smash da Gitz Half Action Yes 200 Willpower We’z Gotta be Lucky Full Action Yes 300 Willpower Zzap Half Action No 300 Willpower ‘Ere We Go Full Action No 400 Willpower Deff Wave Full Action No 400 Willpower Krump ‘Em All Full Action No 400 Willpower ‘Ead to ‘Ead Half Action No 500 Opposed Willpower I’z Gunna Squig Ya! Full Action No 500 Opposed Willpower
 
 #### Frazzle
 
@@ -2681,15 +2681,15 @@ When it comes to the availability of Familiars, the better the quality, the more
 
 ERS]V%¶(+7R^Z]ZRc2gRZ]RSZ]Zej
 
-Qualit y Capability Overview Availability
+Quality Capability Overview Availability
 
-2 Temperam ents, 1 Distinctive Feature, 1 Ps ychic Feature
+2 Temperaments, 1 Distinctive Feature, 1 Psychic Feature
 
 Poor
 
 Scarce
 
-2 Temperaments, 1 Distinctive Feature, 1 Psyc hi c Fe ature
+2 Temperaments, 1 Distinctive Feature, 1 Psychic Feature
 
 Common
 
@@ -2701,11 +2701,11 @@ Good
 
 Very Rare
 
-2 Te mperaments, 2 Distinctive Features, 2 Psychic Features
+2 Temperaments, 2 Distinctive Features, 2 Psychic Features
 
 Extremely Rare
 
-Be st
+Best
 
 ERS]V%¶)+EV^ aVcR^V_e
 
@@ -2715,19 +2715,19 @@ ERS]V%¶)+EV^ aVcR^V_e
 
 While a Familiar may be most useful because of its psychic traits and most visually distinct because of its physical characteristics, it is undoubtably most memorable because of its temperament. Temperament covers a Familiar’s personality, quirks, and general nature and, for better or for worse, defines its relationship with its master. The Craftsmanship level of a Familiar plays a part in determining its temperament; this reflects the quality of its training or construction (or both) and the skill with which it has been shaped into a companion. Poor Craftsmanship: Roll three times and apply two results of the GM’s choice. Common Craftsmanship: Roll twice and apply both results. Good Craftsmanship: Roll twice and apply both results. Best Craftsmanship: Roll once and choose once, applying both results.
 
-Wanderer: This Familiar often ventures far abroad (sometimes without warning), and may operate wi thin WP x 01-10 5km of its master instead of at the usual range.
+Wanderer: This Familiar often ventures far abroad (sometimes without warning), and may operate within WP x 01-10 5km of its master instead of at the usual range.
 
-Independent: This Familiar is resistant to following orders that do not interest it, and its master must pass an Easy (+30) Fellowship Test to coax it into action besides providing its passive benefits. However, at the GM’s discretion, it som etimes takes actions (usually to the benefit of its master) on its own initiative.
+Independent: This Familiar is resistant to following orders that do not interest it, and its master must pass an Easy (+30) Fellowship Test to coax it into action besides providing its passive benefits. However, at the GM’s discretion, it sometimes takes actions (usually to the benefit of its master) on its own initiative.
 
 11- 20
 
-Cowardly: The Famil iar is scared of fighting and will not actively engag e in combat unless it passes a Routine 21-30 (+20) Willpower Test. The creature also gains Concealment as a Trained Skill, owing to its proficiency at hiding. 31-40 Intelligent: This creature is smarter than the average Familiar. Increase its Intelligence Char acteristic by 1d5+5.
+Cowardly: The Familiar is scared of fighting and will not actively engage in combat unless it passes a Routine 21-30 (+20) Willpower Test. The creature also gains Concealment as a Trained Skill, owing to its proficiency at hiding. 31-40 Intelligent: This creature is smarter than the average Familiar. Increase its Intelligence Characteristic by 1d5+5.
 
-Inquisitive: The cre ature is always investigating things, wh ich sometimes gets it into trouble. The Familiar gains 41-50 Search as a Trained Skill.
+Inquisitive: The creature is always investigating things, which sometimes gets it into trouble. The Familiar gains 41-50 Search as a Trained Skill.
 
-Aggressive: The Familiar is a pent-up ball of aggression, just waiting to attack something. It gains the Berserk 51-60 Charge Talent and the Brutal Cha rge Trait. 61-70 Stubborn: The Familiar is made from stern stuff. Increase its Toughness Characteristic by 1d5+5.
+Aggressive: The Familiar is a pent-up ball of aggression, just waiting to attack something. It gains the Berserk 51-60 Charge Talent and the Brutal Charge Trait. 61-70 Stubborn: The Familiar is made from stern stuff. Increase its Toughness Characteristic by 1d5+5.
 
-Unsound Mi nd : Th e Familiar acts strangely, hiding bi ts of equipment, treating servitors as potential mates, or howli ng/chitterin g/squawking whenever priests are near. The creature ha s a “quirky” personality, and thus lo ses 1d5 from its Intellige nc e characteristic (minimum 1) and gains one Minor Mental Disorder (most likely Kleptomania or another Obsession/Compu lsio n). However, it tends to notice details missed by others; increase its Perception Characteristic by 1d5 +5.
+Unsound Mind : The Familiar acts strangely, hiding bits of equipment, treating servitors as potential mates, or howling/chittering/squawking whenever priests are near. The creature has a “quirky” personality, and thus loses 1d5 from its Intelligence characteristic (minimum 1) and gains one Minor Mental Disorder (most likely Kleptomania or another Obsession/Compulsion). However, it tends to notice details missed by others; increase its Perception Characteristic by 1d5 +5.
 
 71-80
 
@@ -2741,31 +2741,31 @@ ERS]V%¶*+5ZdeZ_TeZgV7VRefcVd
 
 1d100 Roll Feature
 
-Disturbing Appearance: The Fa miliar may be especially ugly, wear a disconcerting mask, or have had surgery 01-05 performed upon it to appear mo re horrifying. The Familiar gains the Fear (1) Trait.
+Disturbing Appearance: The Familiar may be especially ugly, wear a disconcerting mask, or have had surgery 01-05 performed upon it to appear more horrifying. The Familiar gains the Fear (1) Trait.
 
-Additional Head: Two heads are supposedly better than one, and this Familiar exempl ifies that. The Familiar 06-10 gains +10 to its Perception and the Furious Assault Talent.
+Additional Head: Two heads are supposedly better than one, and this Familiar exemplifies that. The Familiar 06-10 gains +10 to its Perception and the Furious Assault Talent.
 
-Wi ngs: Leathe ry, feathery, gossamer, or ethereal—the Fami liar has wings and can flap about on currents of air. 11-15 The Fami liar gains the Flyer (6) Trait. If the Familiar can al ready fly, it gains +2 to its Flyer Trait .
+Wings: Leathe ry, feathery, gossamer, or ethereal—the Familiar has wings and can flap about on currents of air. 11-15 The Familiar gains the Flyer (6) Trait. If the Familiar can already fly, it gains +2 to its Flyer Trait .
 
-Additional Limbs: The Familiar has more limbs than it should. It gains +10 to Climb and Swim Test s as well as 16-20 Grapple attacks.
+Additional Limbs: The Familiar has more limbs than it should. It gains +10 to Climb and Swim Tests as well as 16-20 Grapple attacks.
 
 Unnatural Senses: Either technolo gically implanted or due to an advantageous quirk, the Familiar has the 21-25 Unnatural Senses (30m) Trait.
 
-Mutant: The Familia r is truly unusual in some respect—roll once on Table 14–3: Mutations on page 369 of 26-30 the ROGUE TRADER Core Rulebook and apply the result.
+Mutant: The Familiar is truly unusual in some respect—roll once on Table 14–3: Mutations on page 369 of 26-30 the ROGUE TRADER Core Rulebook and apply the result.
 
-Slimy: An unpleasant ooz e seeps from the Familiar, making it difficult to get a firm grip on and able to slip 31-35 through tight spaces. The Familiar gains the Contortionist Skill (and tends to ruin carpets).
+Slimy: An unpleasant ooze seeps from the Familiar, making it difficult to get a firm grip on and able to slip 31-35 through tight spaces. The Familiar gains the Contortionist Skill (and tends to ruin carpets).
 
-Venomous: Deadly toxin sa cs make the Familiar’s attacks far nastier than might otherwise be expected. The 36-40 Familiar gains the Tox ic Trait, or the Resistance (Poisons) Talent if it already has the Tox ic Trait.
+Venomous: Deadly toxin sa cs make the Familiar’s attacks far nastier than might otherwise be expected. The 36-40 Familiar gains the Toxic Trait, or the Resistance (Poisons) Talent if it already has the Toxic Trait.
 
-Toxic Blood: Whenever the Familiar is wounded, it splashes toxic blood across those too close to it. Anyon e in 41-45 combat wit h the Familiar when it suffers a Wound must make an Agility Test or take 1d1 0 E damage. 46-50 Mechanic al: Thi s Fami liar is partly or entirely mechanical and gains the Machine (3) Trai t.
+Toxic Blood: Whenever the Familiar is wounded, it splashes toxic blood across those too close to it. Anyone in 41-45 combat with the Familiar when it suffers a Wound must make an Agility Test or take 1d1 0 E damage. 46-50 Mechanical: This Familiar is partly or entirely mechanical and gains the Machine (3) Trait.
 
 Fine Specimen: A pedigree example of its type or species, this Familiar is superior to most others. Increase three 51-55 different Characteristics by 1d10. 56-60 Agile: The Familiar is able to dart around at some speed. It gains +10 Agility.
 
-Heightened Senses: With its senses heightened, the Familiar can detect things that would be otherwise 61-65 imperceptible. The Familiar gains one Heightened Senses Talent of the player’s choosing. 66-70 Strong: Thi s Familiar is unusually strong for its size. It gains +10 Strength. 71-75 Tough: The Familiar is tougher than it looks. It gains +10 Toughness.
+Heightened Senses: With its senses heightened, the Familiar can detect things that would be otherwise 61-65 imperceptible. The Familiar gains one Heightened Senses Talent of the player’s choosing. 66-70 Strong: This Familiar is unusually strong for its size. It gains +10 Strength. 71-75 Tough: The Familiar is tougher than it looks. It gains +10 Toughness.
 
-Big Teeth: The likes of these are sported by the Leporids of Woe. The Familiar’s Natural Weapons lose the 76-80 Primitive Qu ality and gain the Tearing Quality.
+Big Teeth: The likes of these are sported by the Leporids of Woe. The Familiar’s Natural Weapons lose the 76-80 Primitive Quality and gain the Tearing Quality.
 
-Rugged Hide: Toughened by intent or by nature, the skin of the Familiar is hardened and can turn aside blow s. 81-85 It gains the Natural Armour (3) Trait. If the creature already has Natural Armour, it increase s the value by one.
+Rugged Hide: Toughened by intent or by nature, the skin of the Familiar is hardened and can turn aside blows. 81-85 It gains the Natural Armour (3) Trait. If the creature already has Natural Armour, it increases the value by one.
 
 Grossly Fat: The Familiar is almost comically fat. It gains +3 Wounds, the Sturdy Trait, and may no longer 86-90 Sprint or Run. If the Familiar can fly, it halves its Flying Movement Rate (rounding up).
 
@@ -2785,15 +2785,15 @@ Psychic features are an important part of a Familiar, and are what ultimately di
 
 <!-- page 113 -->
 
-ERS]V%¶"!+AdjTYZT7V RefcVd
+ERS]V%¶"!+AdjTYZT7VRefcVd
 
 1d100 Roll Feature
 
-Lightning Rod: Th e Familiar is designed to attract malignant Warp effects awa y from its master. As long as the Familiar is wi thin its master’s Willpower Bonus in metres, any Psychic Phenomena or Perils of the Warp generated by the master affect the Familiar instead (see Table 6–2: Psychic Phenomena and 6–3: Perils of the Warp on page 160-161 of the ROGUE TRADER Core Rulebook).
+Lightning Rod: The Familiar is designed to attract malignant Warp effects away from its master. As long as the Familiar is within its master’s Willpower Bonus in metres, any Psychic Phenomena or Perils of the Warp generated by the master affect the Familiar instead (see Table 6–2: Psychic Phenomena and 6–3: Perils of the Warp on page 160-161 of the ROGUE TRADER Core Rulebook).
 
 01-10
 
-Empathic: The Familiar is attuned to the feelings of others. If its master has a Psy Rating, he ma y use the Aura Reading 11-20 Divina tion Basic Technique so long as he is in contact with it (see page 168 of the ROGUE TRADER Core Rulebook).
+Empathic: The Familiar is attuned to the feelings of others. If its master has a Psy Rating, he may use the Aura Reading 11-20 Divination Basic Technique so long as he is in contact with it (see page 168 of the ROGUE TRADER Core Rulebook).
 
 Telepathic Relay: This Familiar is able to act as a miniature astrotelepathic amplifier owing to xenos technology
 
@@ -2801,39 +2801,39 @@ or ancient psionic rites performed by cunning Adeptus Mechanicus artisans. This 
 
 21-30
 
-bonus to all Focus Power Tests for Psy chic Techn iques from the Telepathy Discipline (see page 162 of the ROGUE TRADERCore Rulebook) so long as it is within a number of metres equal to its master’s Willpower Bonus.
+bonus to all Focus Power Tests for Psychic Techniques from the Telepathy Discipline (see page 162 of the ROGUE TRADERCore Rulebook) so long as it is within a number of metres equal to its master’s Willpower Bonus.
 
 Sin-Eater: This Familiar can absorb uncontrolled Warp energy that might harm its master. As long as this Familiar is within
 
-a numb er of metres equal to its master’s Willpower Bonus, every time its master gains Corruption points, reduce the number
+a number of metres equal to its master’s Willpower Bonus, every time its master gains Corruption points, reduce the number
 
 31-40
 
 of Corruption points he would gain by up to 1 (to a minimum of 0). The Familiar gains that Corruption Point instead.
 
-Boosted Psy- Focus: Complicated crystalline psy- matrices run throughout th e Familiar’s body. Not only does it count as a 41-50
+Boosted Psy- Focus: Complicated crystalline psy- matrices run throughout the Familiar’s body. Not only does it count as a 41-50
 
-psy-focus, but it grants an addi tional +10 bonus to all Invoca tion Tests that its master makes while using it as a psy-focus.
+psy-focus, but it grants an additional +10 bonus to all Invocation Tests that its master makes while using it as a psy-focus.
 
-Warded: The Familiar is warded against the Warp. It ignores the Daemonic Pr esence Trait and gains a +20 Bonus 51-60 to any roll to resist the effects of Psychic Powers.
+Warded: The Familiar is warded against the Warp. It ignores the Daemonic Presence Trait and gains a +20 Bonus 51-60 to any roll to resist the effects of Psychic Powers.
 
-Psychic Reservoir: The life force of the Familiar may be given to power its mast er’s powers. The psyker may
+Psychic Reservoir: The life force of the Familiar may be given to power its master’s powers. The psyker may
 
-sustain up to two powers without suffering a penalty to the effective psy rating of those powers (he still suffers the normal penalties as descri bed on page 158 of the ROGUE TRADERCore Rulebook for sustaining 3 or mo re powers).
+sustain up to two powers without suffering a penalty to the effective psy rating of those powers (he still suffers the normal penalties as described on page 158 of the ROGUE TRADERCore Rulebook for sustaining 3 or more powers).
 
 61-70
 
-Psy-Detector: This Familiar can sense psychic disturbances. It gains the Psyniscien ce Skill and adds an additional 71-80
+Psy-Detector: This Familiar can sense psychic disturbances. It gains the Psyniscience Skill and adds an additional 71-80
 
 Degree of Success to successful Psyniscience Tests when providing assistance to its master on these Tests.
 
-Psy-Capable: It would appear that the Familiar is itself capable of independent ps yc hic feats. It gains a Ps y Rating 81-90
+Psy-Capable: It would appear that the Familiar is itself capable of independent psychic feats. It gains a Psy Rating 81-90
 
 of 2 and any two Psychic Techniques from a single appropriate Discipline (as determined by the GM).
 
-Attune d: The Familiar, due to some oddity, is aligned to one particular form of psyc hic energy. Choo se a Psychic
+Attuned: The Familiar, due to some oddity, is aligned to one particular form of psychic energy. Choose a Psychic
 
-Discip line; the Familiar increases its master’s Psy Rating by 1 for all Techniques from this Discipline so lon g as it is within a number of metres equal to its master’s Willpower Bonus.
+Discipline; the Familiar increases its master’s Psy Rating by 1 for all Techniques from this Discipline so long as it is within a number of metres equal to its master’s Willpower Bonus.
 
 91-100
 
@@ -2931,7 +2931,7 @@ Movement: 3/6/9/18 Wounds: 50† Armour: Heavy Clothes (All 2). Total TB: 3 Skil
 
 Wounds Remaining Size Extra Attacks Characteristic Bonuses Talents and Traits
 
-Fear (2), Nerves of Steel, 50+ Massive 7 +20 Willpower Unshakable Faith 40-49 Massive 6 +15 Wi llpower Fear (1), Nerves of Steel 30-39 Enormous 5 +10 Willpower Fear (1) 20-29 Enormous 4 +5 Willpower Fear (1) 10-19 Enormous 3 – – 2-9 Hulking 2 – –
+Fear (2), Nerves of Steel, 50+ Massive 7 +20 Willpower Unshakable Faith 40-49 Massive 6 +15 Willpower Fear (1), Nerves of Steel 30-39 Enormous 5 +10 Willpower Fear (1) 20-29 Enormous 4 +5 Willpower Fear (1) 10-19 Enormous 3 – – 2-9 Hulking 2 – –
 
 ""&
 
@@ -3069,7 +3069,7 @@ Movement: 5/10/15/30 Wounds: 14 Armour: Eldar Rune Armour (All 6). Total TB: 3 S
 
 ERS]V&¶#+6]URcHRc]`T\EVTY_ZbfVd
 
-Name Focus Time Sustain Focus Power Test Destructor Half Action No Willpower bolden Half Action Yes Wi llpower eal Half Action Yes Psyniscience e Ha lf Action Yes Willpower er Full Action Yes Will power
+Name Focus Time Sustain Focus Power Test Destructor Half Action No Willpower bolden Half Action Yes Willpower eal Half Action Yes Psyniscience e Half Action Yes Willpower er Full Action Yes Willpower
 
 Em Conc Enhanc Execution
 
@@ -3172,7 +3172,7 @@ Witchblades are psychically attuned weapons that Eldar walking the Path of the S
 
 †This armour has additional rules included in its full entry.
 
-†This armour has additiona l rules included in its full entry.
+†This armour has additional rules included in its full entry.
 
 #### ELDAR RUNE ARMOUR
 
@@ -3236,7 +3236,7 @@ Movement: 5/10/15/30 Wounds: 30 Armour: Rune Armour, Ghosthelm (All 6). Total TB
 
 ERS]V&¶'+6]URc7RcdVVcEVTY_ZbfVd
 
-Name Focus Time Su stain Focus Power Test Fortune Half Action Yes Psyniscience Battle Fate Half Action Yes Psyniscience Force of Asuryan Full Action Yes Psyniscience Crystal Seer Full Action No Psynis cience Eldritch Storm Half Action No Willpower Phoenix Spirit Full Action No Willpower Temporal Exile Full Action No Psyniscience Do om Half Act ion Yes Oppo sed Willpower
+Name Focus Time Sustain Focus Power Test Fortune Half Action Yes Psyniscience Battle Fate Half Action Yes Psyniscience Force of Asuryan Full Action Yes Psyniscience Crystal Seer Full Action No Psyniscience Eldritch Storm Half Action No Willpower Phoenix Spirit Full Action No Willpower Temporal Exile Full Action No Psyniscience Doom Half Action Yes Opposed Willpower
 
 #### ELDAR FARSEER DISCIPLINE
 
@@ -3338,7 +3338,7 @@ Focus Power Time: Full Action Focus Power Test: Psyniscience Range: 10 VU x Psy 
 
 Focus Power Time: Half Action Focus Power: Willpower Range: Self Sustained: Yes Drawing forth the very stuff of the Warp, the Void Dreamer forms a deadly spear made of pure amber energy. This spear is a deadly weapon when hurled at a foe, but on top of its impossibly sharp edge, it also withers those it strikes with the fury of time itself, inflicting ravages of years in the instant the strike lands. If the psyker succeeds on the Focus Power Test, he calls a weapon with the following profile into being: Brilliant Withering Spear (Melee; 1d10 + X E, Pen X; Balanced) or (Thrown; X x 10 metres; 1d10 + X E; Pen X; Accurate), where X equals the psyker’s Psy Rating when he calls it forth. Further, when a target suffers Damage (after reductions from Armour and Toughness Bonus) from an attack with this weapon, it must immediately make a Difficult (–10) Toughness Test. If it succeeds, it gains one level of Fatigue. If it fails, it gains one level of Fatigue and suffers 1d10 Characteristic Damage to a randomly chosen Characteristic. This Characteristic Damage does not begin to heal while the psyker who inflicted it draws breath. Only the psyker may wield this weapon and it vanishes moments after he stops sustaining the Technique or after it strikes (or misses) when thrown.
 
-Name Focus Ti me Sustain Focus Po wer Test Empyrean Hunter Full Action Yes Psynis cience Shearing Light Ha lf Action Yes Willpower Soul Scry Full Action Ye s Psyniscience Spirit Shield Half Action Yes Willpower Void Watcher Full Action No Psyniscience Withering Radiance Half Action Yes Willpower
+Name Focus Time Sustain Focus Power Test Empyrean Hunter Full Action Yes Psyniscience Shearing Light Half Action Yes Willpower Soul Scry Full Action Yes Psyniscience Spirit Shield Half Action Yes Willpower Void Watcher Full Action No Psyniscience Withering Radiance Half Action Yes Willpower
 
 "#*
 
@@ -3494,7 +3494,7 @@ Focus Power Time: Half Action Focus Power Test: Willpower Range: 3m x Psy Rating
 
 ERS]V&¶*+EVTY_`DYR^R_EVTY_ZbfVd
 
-Name Focus Time Sustain Focus Power Test Seize the Machine Full Action Yes Willpower Telekinetic Sledge Half Action No Willpower Distort Function Full Action Yes Wi llpower Reap the Flesh Half Action No Willpower Reweave Full Action No Willpower Open the Mind’ s Eye Full Action No Opposed Wi llpo wer Flay Reality Full Action No Opposed Willpower
+Name Focus Time Sustain Focus Power Test Seize the Machine Full Action Yes Willpower Telekinetic Sledge Half Action No Willpower Distort Function Full Action Yes Willpower Reap the Flesh Half Action No Willpower Reweave Full Action No Willpower Open the Mind’ s Eye Full Action No Opposed Willpower Flay Reality Full Action No Opposed Willpower
 
 #### Reweave
 
@@ -3622,7 +3622,7 @@ Prerequisites: Daemonic Trait Focus Power Time: Full Action Focus Power Test: Op
 
 ERS]V&¶"!+5RV^`_ZTEVTY_ZbfVd
 
-Name Focus Time Sustain Focus Power Test Siren’s Whisper Half Act ion Yes Opposed Willpower Call to Ecstasy Fu ll Action Yes Oppo sed Willpower Realm of Decay Half Action Yes Willpower Breath of the Plaguelord Full Action No Willpower Sorcerer’s Tribute Half Action No Wi llpower Fires of Revelation Full Action Yes Opposed Will power
+Name Focus Time Sustain Focus Power Test Siren’s Whisper Half Action Yes Opposed Willpower Call to Ecstasy Full Action Yes Opposed Willpower Realm of Decay Half Action Yes Willpower Breath of the Plaguelord Full Action No Willpower Sorcerer’s Tribute Half Action No Willpower Fires of Revelation Full Action Yes Opposed Willpower
 
 by which the Daemon won the Opposed Test. If the target succeeds, the target escapes the Daemon’s grip, but if it fails, it suffers 1 level of Fatigue from the mental effort it expends to try to rip free. The target does not benefit from extra Armour Points granted by cover that does not fully block line of sight while under the effects of this power.
 
@@ -3658,9 +3658,9 @@ feeble state prior to their complete defeat. Nurgle’s Embrace is a wasting dis
 
 Prerequisites: Daemonic Trait Focus Power Time: Half Action Focus Power Test: Willpower Range: 20m x Psy Rating Sustained: No Some Daemons are capable of inflicting the twisting nature of the Warp directly upon their material targets. Those subjected to such attacks may become dramatically transformed by the Warp energy that wreathes them. Often, such an attack may appear as a searing blast of Warp-flame, symbolic of the many-coloured fires of Tzeentch. The Daemon activates this Technique by selecting a target within range and making a Focus Power Test. The attack deals 1d10 Energy Damage with a Pen of 5, plus an additional 1d10 Energy Damage per two Degrees of Success on the Focus Power Test. Any living creature affected by the Technique must immediately make a Challenging (+0)
 
-ERS]V&¶""+7ZcVd`WCVgV] Re Z`_EcR_dW`c^ReZ`_d
+ERS]V&¶""+7ZcVd`WCVgV] ReZ`_EcR_dW`c^ReZ`_d
 
-Psy Rating Extent of Mental Change 1–2 Mi nor preference, e.g. eat in g habit, common stylistic choice. 3–4 St rong preference, e.g. attitude s towards others , philosophical outlook. 5–6 Priority, e.g. goals, plans, vis ceral reactions. 7–8 Deep seated value, e.g. allegiance, ingrained cultural nature. 9+ Core Belief, e.g. faith, dreams, desires.
+Psy Rating Extent of Mental Change 1–2 Minor preference, e.g. eat ing habit, common stylistic choice. 3–4 Strong preference, e.g. attitudes towards others , philosophical outlook. 5–6 Priority, e.g. goals, plans, vis ceral reactions. 7–8 Deep seated value, e.g. allegiance, ingrained cultural nature. 9+ Core Belief, e.g. faith, dreams, desires.
 
 "%#
 

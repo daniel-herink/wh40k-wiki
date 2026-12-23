@@ -3,9 +3,9 @@ title: "Krz'at'tchal the Soulburner"
 slug: krzattchal-the-soulburner
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-22
 lines: [bc]
-tags: [weapon, line-bc, no-description]
+tags: [weapon, line-bc]
 sources:
   - "bc/bc-core-rulebook p203"
 class: ["Basic"]
@@ -21,4 +21,6 @@ class: ["Basic"]
 
 ## Description
 
-_No description in source._
+Once a weapon proudly serving the Imperial Guard many thousands of years ago, the flamer now known as Krz’at’tchal has been a daemon weapon for so long that it barely remembers existence beyond the bizarre flesh and steel of its prison. Once a Flamer of Tzeentch, the daemon now projects its many-coloured flames through the mutated nozzle of the flamer it calls home. Krz’at’tchal is a Flamer with a Willpower of 40, a Binding Strength of 2, and the Mutating and Warp Fire attributes, granting the weapon the Reliable and Warp Weapon qualities, and forcing all creatures wounded by the weapon to make a Challenging (+0) Toughness Test or begin to mutate.
+
+_Source: BC Core Rulebook, p. 203 (described under “Krz’at’tchal”)_

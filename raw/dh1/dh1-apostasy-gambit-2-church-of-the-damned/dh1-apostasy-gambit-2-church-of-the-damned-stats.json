@@ -1,8 +1,8 @@
 {
  "slug": "dh1-apostasy-gambit-2-church-of-the-damned",
  "pages": 71,
- "chars": 286632,
- "avg_chars": 4037,
+ "chars": 286515,
+ "avg_chars": 4035,
  "empty_pages": [
   11,
   31
@@ -15,8 +15,8 @@
  "running_dropped": 65,
  "drop_caps": 7,
  "tables_rendered": 0,
- "lig_joins": 213,
+ "lig_joins": 2,
  "dup_ratio": 0.016,
- "seconds": 11.4,
+ "seconds": 13.5,
  "error": null
 }

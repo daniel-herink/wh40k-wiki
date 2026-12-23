@@ -129,9 +129,13 @@
    "kind": "weapon-thrown-or-grenade",
    "table_page": 43,
    "section": "Force Weapons",
-   "match": null,
+   "match": "exact",
    "chapter": 2,
-   "categories": []
+   "categories": [],
+   "page": 43,
+   "heading": null,
+   "text": "Animus Small of stature, Inquisitor Rufinius acted as the conclave’s only psyker. Cursed with a wide range of psychic abilities, his commissioned hammer incorporated a crystalline matrix that helped to calm and centre his power. A potent force weapon in its own right, Animus is the most powerful type of Illyricum hammer. An Animus hammer acts as a psy-focus (see page 177 of the Dark Heresy Core Rulebook). If the wielder possesses the Psyker trait, the weapon adds +1 to his psy rating.",
+   "chars": 489
   },
   {
    "table": 1,
@@ -170,9 +174,13 @@
    "kind": "weapon-thrown-or-grenade",
    "table_page": 43,
    "section": "Force Weapons",
-   "match": null,
+   "match": "exact",
    "chapter": 2,
-   "categories": []
+   "categories": [],
+   "page": 44,
+   "heading": null,
+   "text": "Sanctus Inquisitor Augustine commissioned Sanctus to amplify her and her followers’ considerable martial skills. Crafted from unusually lightweight materials, each long-handled hammer still packs the same punch as its heavier cousins. Beyond its use in melee, each Sanctus hammer holds a secret within: a small chamber loaded with purified promethium that gives the hammer a hidden burst of explosive might. A Sanctus hammer is a two-handed weapon. It also includes an exterminator cartridge (see page 163 of the Dark Heresy Core Rulebook) loaded with Incinerator ammunition (see page 40).",
+   "chars": 589
   },
   {
    "table": 1,
@@ -181,9 +189,13 @@
    "kind": "weapon-thrown-or-grenade",
    "table_page": 43,
    "section": "Force Weapons",
-   "match": null,
+   "match": "exact",
    "chapter": 2,
-   "categories": []
+   "categories": [],
+   "page": 44,
+   "heading": null,
+   "text": "Tempus Completed years after its owner’s death under a cloud of suspicions concerning its desired purpose, Tempus contains a rare stasis device that generates pulsing waves of anti-chronal energy. The Core Thetan Magi that created the pattern consider it so dangerous that there is a large bounty for the return of any working example, yet so few exist and there have been no sightings in decades. Some within the conclave fear that the Tempus weapons have followed the first Illyricum hammer into the hands of the Ruinous Powers. Once per game session, as a Full Action, a character wielding Tempus may smite the ground, causing a blast with a radius of 2d10 metres. Each other character in this area must make a Hard (–20) Agility test or lose a Half Action during his next turn; if a character fails with two or more degrees of failure, he loses his Full Action instead. This is a two-handed weapon.",
+   "chars": 902
   },
   {
    "table": 1,
@@ -237,9 +249,13 @@
    "kind": "weapon-thrown-or-grenade",
    "table_page": 43,
    "section": "Power Weapons",
-   "match": null,
+   "match": "exact",
    "chapter": 2,
-   "categories": []
+   "categories": [],
+   "page": 43,
+   "heading": null,
+   "text": "Ebenus Also known as the Black Maul, this peculiar weapon has a roughhewn haft of reinforced obsidian and a squarish head made from a rare, light-absorbing metal. Originally wielded by Inquisitor Actius, the youngest of the conclave and a man with little patience for psykers, Ebenus drains nearby Warp energy giving its wielder a significant advantage against psychic foes and the daemonic. As the only living member of the original assembly, Actius is now too old to use his weapon, so he often loans it and its reproductions to trusted servants acting in the conclave’s interests. An Ebenus hammer acts as a null rod (see page 177 of the Dark Heresy Core Rulebook) and grants the wielder the Deny the Witch talent.",
+   "chars": 717
   },
   {
    "table": 1,

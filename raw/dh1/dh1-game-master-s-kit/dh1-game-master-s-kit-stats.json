@@ -1,7 +1,7 @@
 {
  "slug": "dh1-game-master-s-kit",
  "pages": 41,
- "chars": 109815,
+ "chars": 109809,
  "avg_chars": 2678,
  "empty_pages": [
   1,
@@ -22,6 +22,6 @@
  "tables_rendered": 3,
  "lig_joins": 0,
  "dup_ratio": 0.0068,
- "seconds": 4.2,
+ "seconds": 5.2,
  "error": null
 }

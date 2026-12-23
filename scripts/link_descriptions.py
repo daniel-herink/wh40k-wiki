@@ -526,7 +526,9 @@ def page_text(md: Path, page: int) -> str:
 def text_under(md: Path, page: int, heading: str) -> str:
     """Prose under an exact heading line (with or without #), up to the next heading, table or other caption."""
     blocks = [b.strip() for b in re.split(r"\n\s*\n", page_text(md, page)) if b.strip()]
-    same = lambda b: " ".join(b.lstrip("# ").split()).lower() == heading.lower()
+    # spaces don't count: small caps extract with stray ones ("POWE R FIELD"), and extractor fixes move them
+    tight = lambda s: "".join(s.lstrip("# ").split()).lower()
+    same = lambda b: tight(b) == tight(heading)
     for i in range(len(blocks)):
         out = []
         if same(blocks[i]):

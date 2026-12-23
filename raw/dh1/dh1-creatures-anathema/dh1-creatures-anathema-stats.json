@@ -1,7 +1,7 @@
 {
  "slug": "dh1-creatures-anathema",
  "pages": 145,
- "chars": 459104,
+ "chars": 459105,
  "avg_chars": 3166,
  "empty_pages": [
   1,
@@ -22,6 +22,6 @@
  "tables_rendered": 3,
  "lig_joins": 19,
  "dup_ratio": 0.0,
- "seconds": 16.2,
+ "seconds": 21.1,
  "error": null
 }

@@ -3,9 +3,9 @@ title: "Meritech cannon"
 slug: meritech-cannon
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-22
 lines: [rt]
-tags: [weapon, line-rt, no-description]
+tags: [weapon, line-rt]
 sources:
   - "rt/rt-intothestorm p121"
 class: ["Pistol"]
@@ -21,4 +21,6 @@ class: ["Pistol"]
 
 ## Description
 
-_No description in source._
+Created reportedly by the persecuted Meritech Clans, renegade humans who warred against the Calixis Sector centuries ago, this weapon fires tiny marble-like devices that explode with a blast similar to a krak missile round. Sometimes this weapon is built into specialised bracers, but it is far more often encountered as a thin tube studded with black crystalline controls.
+
+_Source: RT intothestorm, p. 118_

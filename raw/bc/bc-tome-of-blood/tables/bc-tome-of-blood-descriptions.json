@@ -757,9 +757,13 @@
    "kind": "weapon-ranged",
    "table_page": 84,
    "section": null,
-   "match": null,
+   "match": "exact",
    "chapter": 3,
-   "categories": []
+   "categories": [],
+   "page": 82,
+   "heading": null,
+   "text": "Equally simple and effective is the snappa gun. The Snappa Squig is a large ferocious breed notable for its massive, tooth-filled maw. Ork Boyz trap these creatures and chain them inside heavy cages with hinged doors and a quick release mechanism, which releases the Squig on activation. The enraged beast leaps out, quickly attacking anything in front of him in a burst of jagged teeth, leaving nothing but shreds of flesh behind before being dragged back into the cage to attack again.",
+   "chars": 487
   },
   {
    "table": 7,
@@ -768,9 +772,13 @@
    "kind": "weapon-ranged",
    "table_page": 84,
    "section": null,
-   "match": null,
+   "match": "exact",
    "chapter": 3,
-   "categories": []
+   "categories": [],
+   "page": 82,
+   "heading": null,
+   "text": "A buzza bomb is a simple jar of fragile clay into which brave Orks stuff swarms of Buzza Squigs, highly aggressive hornetlike biting insects about the size of an Ork’s thumb. When used in battle, an Ork first shakes the jar to anger the Buzza Squigs, thus priming the bomb, then hurls it into a thickly packed group of enemies. The jar shatters, releasing a horde of angry Squigs capable of shredding enemies in seconds. The swarms soon disperse, but there are always plenty more Buzza Squigs for an enterprising Orks to gather.",
+   "chars": 528
   },
   {
    "table": 7,

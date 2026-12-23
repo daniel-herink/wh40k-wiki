@@ -219,9 +219,13 @@
    "kind": "gear",
    "table_page": 159,
    "section": null,
-   "match": null,
+   "match": "linked",
    "chapter": 4,
-   "categories": []
+   "categories": [],
+   "page": 157,
+   "heading": "Gill Filter",
+   "text": "Magi of the Mechanicus Biologis working on the water world of Spectoris developed these breathing masks for work in its subsurface processing facilities. They allow the user to filter oxygen from the water, using a synthetic gill system. These filters are somewhat delicate, and require constant immersion lest they dry out and degenerate.",
+   "chars": 339
   },
   {
    "table": 4,

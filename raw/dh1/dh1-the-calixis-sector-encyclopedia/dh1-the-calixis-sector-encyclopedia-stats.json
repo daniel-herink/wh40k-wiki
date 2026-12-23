@@ -1,8 +1,8 @@
 {
  "slug": "dh1-the-calixis-sector-encyclopedia",
  "pages": 40,
- "chars": 165558,
- "avg_chars": 4138,
+ "chars": 165569,
+ "avg_chars": 4139,
  "empty_pages": [
   1
  ],
@@ -16,6 +16,6 @@
  "tables_rendered": 0,
  "lig_joins": 0,
  "dup_ratio": 0.0,
- "seconds": 6.3,
+ "seconds": 7.4,
  "error": null
 }

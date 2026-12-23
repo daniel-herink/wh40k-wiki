@@ -3,9 +3,9 @@ title: "Ripper Autopistol"
 slug: ripper-autopistol
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-22
 lines: [dh1]
-tags: [weapon, line-dh1, no-description]
+tags: [weapon, line-dh1]
 sources:
   - "dh1/dh1-ascension p211"
 ---
@@ -20,4 +20,6 @@ sources:
 
 ## Description
 
-_No description in source._
+The Ripper is a weapon outlawed by Arbities edict on several worlds, in spite of (or more likely because of) its popularity with the criminal underclass. Also known as the ‘poor-man’s storm bolter,’ it is actually two autopistol’s attached to the wearer’s wrist, belt-fed to a small ammo pack worn on the hip or back. The rounds for a Ripper Autopistol are specially designed to ape the shells of the holy bolter. Each has an armour-piercing tip, frangiable body, and core of toxic gel. They are hard to purchase, but the agonizing deaths they cause make them popular amongst criminal figures. Wrist-mounted: A person wielding a Ripper Autopistol still has both hands free.
+
+_Source: DH1 Ascension, p. 204 (described under “Ripper Autopistol”)_

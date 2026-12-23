@@ -2209,7 +2209,7 @@ Skills Characteristic Alignment Descriptors Acrobatics Agility Slaanesh Movement
 
 †† Operate (Voidship) Intelligence unaligned — Parry Weapon Skill Khorne Combat Psyniscience Perception Tzeentch — † Scholastic Lore Intelligence unaligned Interaction, Investigation Scrutiny Perception Tzeentch Interaction, Investigation Security Intelligence unaligned — Slight of Hand Agility unaligned — Stealth Agility unaligned Movement Survival Perception Nurgle Crafting, Movement Tech-Use Intelligence unaligned Crafting, Investigation † Trade Intelligence unaligned Crafting, Interaction
 
-†Denotes a Specialist Skill ††Denotes a Ski ll that cannot be used untrained.
+†Denotes a Specialist Skill ††Denotes a Skill that cannot be used untrained.
 
 Character learns new Skills and improves existing ones, getting steadily better and unlocking new options during play and new ways of overcoming challenges. Skills like other kinds of advances are bought, either during character creation or during play, by spending experience points. The amount of experience points a Skill costs depends its Rank and a character’s affiliation to the gods as detailed in Chapter II: Character Creation.
 
@@ -3009,7 +3009,7 @@ Psy Rating, Psyniscience, Per Warp Sense Allows Psyniscience Test as Free Action
 
 Weapon-Tech Tech Use +10, Int 40 Increase potency of advanced weaponry. † Weapon Training — Use Weapon Group without penalty.
 
-†Denotes Spe cialis t Tale nt.
+†Denotes Specialist Talent.
 
 <!-- page 117 -->
 
@@ -9557,7 +9557,7 @@ to a group of Heretics both because of their personal prowess and because of the
 
 #### TRANSFERRING CHARACTERS
 
-of murder and corruption, largely untouched by open war but ripe for infiltration by those who would undermine the Imperium. Indeed, cults and conspiracies are numerous within the Sector, which may pose a problem from those who seek to infiltrate it, unwilling to see rival heretics claim glory which is rightfully theirs. Being a realm of intrigue and conspiracy, most Traitor Legionnaires are often unsuitable, lacking the necessary subtlety to move amongst the masses of mankind, and far better suited to open warfare. However, some exceptional individual Traitor Legionnaires may be able to play the game of infiltration and deception. Here are a few adventure seeds for BLACK CRUSADE groups adventuring within the Calixis Sector: • The world of Tranch has long been at war, with mutant rebels still opposing the Imperium long after their leaders escaped or were captured or slain. The rebels are ripe for further corruption, requiring guidance from those enlightened to the glory of Chaos to turn Tranch into a corpse-choked monument to desecration and wanton bloodshed. • Inquisitor Orten Hezail, a known Radical, has absconded from a cult purge on Malfiwith a powerful artefact blessed by the Ruinous Powers. He must be found and shown the error of his ways – whether corrupted or slain, the Inquisitor cannot be permitted to keep the artefact.
+of murder and corruption, largely untouched by open war but ripe for infiltration by those who would undermine the Imperium. Indeed, cults and conspiracies are numerous within the Sector, which may pose a problem from those who seek to infiltrate it, unwilling to see rival heretics claim glory which is rightfully theirs. Being a realm of intrigue and conspiracy, most Traitor Legionnaires are often unsuitable, lacking the necessary subtlety to move amongst the masses of mankind, and far better suited to open warfare. However, some exceptional individual Traitor Legionnaires may be able to play the game of infiltration and deception. Here are a few adventure seeds for BLACK CRUSADE groups adventuring within the Calixis Sector: • The world of Tranch has long been at war, with mutant rebels still opposing the Imperium long after their leaders escaped or were captured or slain. The rebels are ripe for further corruption, requiring guidance from those enlightened to the glory of Chaos to turn Tranch into a corpse-choked monument to desecration and wanton bloodshed. • Inquisitor Orten Hezail, a known Radical, has absconded from a cult purge on Malfi with a powerful artefact blessed by the Ruinous Powers. He must be found and shown the error of his ways – whether corrupted or slain, the Inquisitor cannot be permitted to keep the artefact.
 
 ## BRINGING BLACK CRUSADE INTO DARK HERESY
 
@@ -11343,7 +11343,7 @@ Movement: 4/8/12/24 Wounds: 22 Armour: None Total TB: 8 Skills: Athletics (S), A
 
 #### BRAZEN MYRMIDON
 
-The martial legions of the Blood God struggle eternally, slaves to their own violent natures, revelling in slaughter, whether it be of mortal beings or of their own brethren. Of these warp-born soldiers, Bloodletters are the most well known, their discipline and ferocity legendary. Bloodletters compete with each other to garner the favour of their god; they possess a twisted code of honour among their own. This honour is based solely on personal prowess; those who display extraordinary martial ability are awarded the greatest glory. When one of these champions of slaughter is felled and their daemonic essence banished back into the warp, it is a great loss for the legions of Khorne. On the Hollows, a planet-wide war has raged for centuries. In their drive to invent new and horrific ways to deal death, the smiths of Forge Castir have found a way to permanently steal a feared warrior from the ranks of the Blood God’s armies. By forging a daemonic body out of brass and inscribing it with vile runes of power, the artificers are able to bind the wayward essence of a slain daemon to a new and terrible form. Brazen myrmidons are rare, as it is incredibly difficult to create these creatures, but those that are formed are renowned and feared in equal measure. The myrmidons appear as brass suits of hellish, baroque armour, capped with the elongated, horned skull of a powerful Bloodletter. The thick plates of the armour are etched with runes in the tongue of Chaos and the joints weep unnaturally with the blood of the bound daemon’s victims. Prior to the binding process, the smiths seek to recover the Herald’s massive Hellblade from the site of the daemon’s destruction, that the myrmidon may carry their own sword. Should they be unable to obtain the blade, they instead equip the myrmidon with twin blades forged of warp-infused steel and wreathed in infernal flames. These Myrmidons are bound within their warp-forged armour, turning them into utterly loyal and unquestioning followers of the Exospectre. Newly provided with their powerful, armoured forms, Brazen Myrmidons wade among the foul creations of Forge Castir, bringi ng death with every stroke.
+The martial legions of the Blood God struggle eternally, slaves to their own violent natures, revelling in slaughter, whether it be of mortal beings or of their own brethren. Of these warp-born soldiers, Bloodletters are the most well known, their discipline and ferocity legendary. Bloodletters compete with each other to garner the favour of their god; they possess a twisted code of honour among their own. This honour is based solely on personal prowess; those who display extraordinary martial ability are awarded the greatest glory. When one of these champions of slaughter is felled and their daemonic essence banished back into the warp, it is a great loss for the legions of Khorne. On the Hollows, a planet-wide war has raged for centuries. In their drive to invent new and horrific ways to deal death, the smiths of Forge Castir have found a way to permanently steal a feared warrior from the ranks of the Blood God’s armies. By forging a daemonic body out of brass and inscribing it with vile runes of power, the artificers are able to bind the wayward essence of a slain daemon to a new and terrible form. Brazen myrmidons are rare, as it is incredibly difficult to create these creatures, but those that are formed are renowned and feared in equal measure. The myrmidons appear as brass suits of hellish, baroque armour, capped with the elongated, horned skull of a powerful Bloodletter. The thick plates of the armour are etched with runes in the tongue of Chaos and the joints weep unnaturally with the blood of the bound daemon’s victims. Prior to the binding process, the smiths seek to recover the Herald’s massive Hellblade from the site of the daemon’s destruction, that the myrmidon may carry their own sword. Should they be unable to obtain the blade, they instead equip the myrmidon with twin blades forged of warp-infused steel and wreathed in infernal flames. These Myrmidons are bound within their warp-forged armour, turning them into utterly loyal and unquestioning followers of the Exospectre. Newly provided with their powerful, armoured forms, Brazen Myrmidons wade among the foul creations of Forge Castir, bringing death with every stroke.
 
 #### Brazen Myrmidon (Elite)
 
@@ -11465,7 +11465,7 @@ Constant change, mutation, and evolution are the physical hallmarks of the serva
 
 <!-- page 359 -->
 
-servants of Tzeentch carry themselves with a regal grace, though when driven to action their savagery is remarkable. Few beings in the galaxy can claim to possess greater stores of knowledge than a Lord of Change, and this holds true on the battlefield as well. The greater daemons of Tzeentch craft strategies and tactics as though battles were game-boards and their forces were merely pieces. They utilise their great magic to steer the flow of battle and bolster their own forces as well as to annihilate their enemies. The battle plans of these beings of supernatural genius seem to script the engagements as much as anticipate possible events. Should a Lord of Change be confronted with a being with psychic powers comparable to its own, it is not unheard of for the greater daemons of Tzeentch to wade into close-quarters combat. Their incredible reach and sharp talons are the match of most mortals should these powerful ps ykers ever resort to such a confrontation.
+servants of Tzeentch carry themselves with a regal grace, though when driven to action their savagery is remarkable. Few beings in the galaxy can claim to possess greater stores of knowledge than a Lord of Change, and this holds true on the battlefield as well. The greater daemons of Tzeentch craft strategies and tactics as though battles were game-boards and their forces were merely pieces. They utilise their great magic to steer the flow of battle and bolster their own forces as well as to annihilate their enemies. The battle plans of these beings of supernatural genius seem to script the engagements as much as anticipate possible events. Should a Lord of Change be confronted with a being with psychic powers comparable to its own, it is not unheard of for the greater daemons of Tzeentch to wade into close-quarters combat. Their incredible reach and sharp talons are the match of most mortals should these powerful psykers ever resort to such a confrontation.
 
 #### Great Unclean One (Master)
 
@@ -11533,7 +11533,7 @@ The gods of Chaos are unpredictable with their gifts, and while some may seem th
 
 <!-- page 362 -->
 
-In addition to their foresight, being so blessedly open a vessel to the powers of Chaos grants these oracles impressive psychic abilities. In the rare case that an oracle masters his visions without being driven mad, they are a truly fearsome force, utilising their ps ychic powers to direct the course of entire empires.
+In addition to their foresight, being so blessedly open a vessel to the powers of Chaos grants these oracles impressive psychic abilities. In the rare case that an oracle masters his visions without being driven mad, they are a truly fearsome force, utilising their psychic powers to direct the course of entire empires.
 
 #### Cursed Oracle (Elite)
 
@@ -12179,7 +12179,7 @@ Talents: Berserk Charge, Blademaster, Fearless, Rapid Reaction, Swift Attack, We
 
 #### FERAL MUTATED CHERUB
 
-Twisted little terrors, these are the mutated descendents of the Light of Ascension’s cherub po pulation.
+Twisted little terrors, these are the mutated descendents of the Light of Ascension’s cherub population.
 
 #### Feral Mutated Cherub (Troop)
 

@@ -1049,7 +1049,7 @@ Advance Cost Type Prerequisites Awareness 100 Skill Command 100 Skill Commerce 1
 
 Rank 2 Rogue Trader Advances
 
-Advance Cost Type Prerequisites Barter 200 Skill Blather 200 Skill Carouse 200 Skill Charm +10 200 Skill Charm Command +10 200 Skill Command Common Lore (Koronus Expanse) 200 Skill Deceive 200 Skill Forbidden Lore (Xenos) 200 Skill Gamble 200 Skill Intimidate 200 Skill Performer (Choose One) 200 Skill Pilot (F lyers) 200 Skill Scholastic Lore (Imperial Warrants) 200 Skill Iron Discipline 200 Talent WP 30, Command Jaded 200 Talent WP 30 Leap Up 200 Talent Ag 30 Quick Draw 200 Talent Sound Constitution (x2) 200 Talent Two-Weapon Wielder (Melee) 300 Talent WS 35, Ag 35 Exotic Weapon Training (Choose One) 500 Talent Two Weapon Wielder (Ballistic) 500 Talent BS 35, Ag 35
+Advance Cost Type Prerequisites Barter 200 Skill Blather 200 Skill Carouse 200 Skill Charm +10 200 Skill Charm Command +10 200 Skill Command Common Lore (Koronus Expanse) 200 Skill Deceive 200 Skill Forbidden Lore (Xenos) 200 Skill Gamble 200 Skill Intimidate 200 Skill Performer (Choose One) 200 Skill Pilot (Flyers) 200 Skill Scholastic Lore (Imperial Warrants) 200 Skill Iron Discipline 200 Talent WP 30, Command Jaded 200 Talent WP 30 Leap Up 200 Talent Ag 30 Quick Draw 200 Talent Sound Constitution (x2) 200 Talent Two-Weapon Wielder (Melee) 300 Talent WS 35, Ag 35 Exotic Weapon Training (Choose One) 500 Talent Two Weapon Wielder (Ballistic) 500 Talent BS 35, Ag 35
 
 <!-- page 43 -->
 
@@ -1077,7 +1077,7 @@ Advance Cost Type Prerequisites Acrobatics +10 200 Skill Acrobatics Climb +10 20
 
 Rank 8 Rogue Trader Advances
 
-Advance Cost Type Prerequisites Acrobatics +20 200 Skill Acrobatics +10 Climb +20 200 Skill Climb +10 Scholastic Lore (Legend) +20 200 Skill Scholastic Lore (Legend) +10 Scrutiny +20 200 Skill Scrutiny +10 Search +20 200 Skill Search +10 Sleight of Hand +20 200 Skill Sleight of Hand +10 Swim +10 200 Skill Swim Trade (Voidfarer ) +20 200 Skill Trade (Voidfarer) +10 Resistance (Psychic Powers) 200 Talent Sound Constitution (x2) 200 Talent Talented (Choose One) 200 Talent Assassin Strike 500 Talent Ag 40, Acrobatic Deadeye Shot 500 Talent BS 30 Dual Shot 500 Talent Ag 40, Two-Weapon Wielder (Ballistic) Exotic Weapon Training (Choose One) 500 Talent Independent Targeting 500 Talent BS 40 Mig hty Shot 500 Talent BS 40 Lightning lReflexes 500 Talent Thrown Weapon Training (Universal) 500 Talent Void Tactician 500 Talent Int 35
+Advance Cost Type Prerequisites Acrobatics +20 200 Skill Acrobatics +10 Climb +20 200 Skill Climb +10 Scholastic Lore (Legend) +20 200 Skill Scholastic Lore (Legend) +10 Scrutiny +20 200 Skill Scrutiny +10 Search +20 200 Skill Search +10 Sleight of Hand +20 200 Skill Sleight of Hand +10 Swim +10 200 Skill Swim Trade (Voidfarer ) +20 200 Skill Trade (Voidfarer) +10 Resistance (Psychic Powers) 200 Talent Sound Constitution (x2) 200 Talent Talented (Choose One) 200 Talent Assassin Strike 500 Talent Ag 40, Acrobatic Deadeye Shot 500 Talent BS 30 Dual Shot 500 Talent Ag 40, Two-Weapon Wielder (Ballistic) Exotic Weapon Training (Choose One) 500 Talent Independent Targeting 500 Talent BS 40 Mighty Shot 500 Talent BS 40 Lightning lReflexes 500 Talent Thrown Weapon Training (Universal) 500 Talent Void Tactician 500 Talent Int 35
 
 <!-- page 45 -->
 
@@ -1115,17 +1115,17 @@ Advance Cost Type Prerequisites Acrobatics +10 200 Skill Acrobatics Awareness +2
 
 Rank 4 Arch-militant Advances
 
-Advance Cost Type Prerequisites Acrobatics +20 200 Skill Acrobatics +10 Carouse 200 Skill Ciphers (Mercenary Cant) 200 Skill Command +10 200 Skill Command Common Lore (Imperial Guard) +10 200 Skill Common Lore (Imperial Guard) Concealment 200 Skill Demolition 200 Skill Drive (Ground Vehicles) +10 300 Skill Drive (Ground Vehicles) Interrogation +10 200 Skill Intrerrogation Security 200 Skill Blind Fighting 200 Talent Per 30 Deadeye Shot 200 Talent BS 30 Exotic Weapon Training (Choose One) 200 Talent Heavy Weapon Training (Choose One) (x2) 200 Talent Hip Shooting 200 Talent BS 40, Ag 40 Light Sleeper 200 Talent Per 30 Sound Constitution (x2) 200 Talent Battle Rage 500 Talent Frenzy Bulg ing Biceps 500 Talent S 45 Dual Shot 500 Talent Ag 40, Two-Weapon Wielder (Ballistic)
+Advance Cost Type Prerequisites Acrobatics +20 200 Skill Acrobatics +10 Carouse 200 Skill Ciphers (Mercenary Cant) 200 Skill Command +10 200 Skill Command Common Lore (Imperial Guard) +10 200 Skill Common Lore (Imperial Guard) Concealment 200 Skill Demolition 200 Skill Drive (Ground Vehicles) +10 300 Skill Drive (Ground Vehicles) Interrogation +10 200 Skill Intrerrogation Security 200 Skill Blind Fighting 200 Talent Per 30 Deadeye Shot 200 Talent BS 30 Exotic Weapon Training (Choose One) 200 Talent Heavy Weapon Training (Choose One) (x2) 200 Talent Hip Shooting 200 Talent BS 40, Ag 40 Light Sleeper 200 Talent Per 30 Sound Constitution (x2) 200 Talent Battle Rage 500 Talent Frenzy Bulging Biceps 500 Talent S 45 Dual Shot 500 Talent Ag 40, Two-Weapon Wielder (Ballistic)
 
 Rank 5 Arch-militant Advances
 
-Advance Cost Type Prerequisites Carouse +10 200 Skill Carouse Climb 200 Skill Command +20 200 Skill Command +10 Concealment +10 200 Skill Concealment Demolition +10 200 Skill Demolition Drive (Ground Vehicles) +20 200 Skill Drive (Ground Vehicles) +10 Interrogation +20 200 Skill Interrogation +10 Shadowing 200 Skill Nerves of Steel 200 Talent Paranoia 200 Talent Resistance (Fear) 200 Talent Berserk Charge 500 Talent Combat Master 500 Talent WS 30 Gunslinger 500 Talent BS 40, Two-Weapon Wielder (Ballistic) Hardy 200 Talent T 40 Independent Targeting 500 Talent BS 40 Jaded 500 Talent WP 30 Marksman 500 Talent BS 35 Mig hty Shot 500 Talent BS 40 Unarmed Warrior 500 Talent WS 35, Ag 35
+Advance Cost Type Prerequisites Carouse +10 200 Skill Carouse Climb 200 Skill Command +20 200 Skill Command +10 Concealment +10 200 Skill Concealment Demolition +10 200 Skill Demolition Drive (Ground Vehicles) +20 200 Skill Drive (Ground Vehicles) +10 Interrogation +20 200 Skill Interrogation +10 Shadowing 200 Skill Nerves of Steel 200 Talent Paranoia 200 Talent Resistance (Fear) 200 Talent Berserk Charge 500 Talent Combat Master 500 Talent WS 30 Gunslinger 500 Talent BS 40, Two-Weapon Wielder (Ballistic) Hardy 200 Talent T 40 Independent Targeting 500 Talent BS 40 Jaded 500 Talent WP 30 Marksman 500 Talent BS 35 Mighty Shot 500 Talent BS 40 Unarmed Warrior 500 Talent WS 35, Ag 35
 
 <!-- page 48 -->
 
 Rank 6 Arch-militant Advances
 
-Advance Cost Type Prerequisites Concealment +20 200 Skill Concealment +10 Contortionist 200 Skill Climb +10 200 Skill Climb Demolition +20 200 Skill Demolition +10 Forbidden Lore (Pirates) +10 200 Skill Forbidden Lore (Pirates) Search 200 Skill Shadowing +10 200 Skill Shadowing Silent Move 200 Skill Survival 200 Skill Wrangling 200 Skill Air of Authority 200 Talent Fel 30 Concealed Cavity 200 Talent Sound Constitution (x2) 200 Talent Talented (Choose One) 200 Talent Cleanse and Purify 500 Talent Flame Weapons Training (Universal) Duty Unto Death 500 Talent WP 45 Heightened Senses ( Sig ht) 500 Talent Iron Jaw 500 Talent T 40 Sharpshooter 500 Talent BS 40, Deadeye Shot Sprint 500 Talent
+Advance Cost Type Prerequisites Concealment +20 200 Skill Concealment +10 Contortionist 200 Skill Climb +10 200 Skill Climb Demolition +20 200 Skill Demolition +10 Forbidden Lore (Pirates) +10 200 Skill Forbidden Lore (Pirates) Search 200 Skill Shadowing +10 200 Skill Shadowing Silent Move 200 Skill Survival 200 Skill Wrangling 200 Skill Air of Authority 200 Talent Fel 30 Concealed Cavity 200 Talent Sound Constitution (x2) 200 Talent Talented (Choose One) 200 Talent Cleanse and Purify 500 Talent Flame Weapons Training (Universal) Duty Unto Death 500 Talent WP 45 Heightened Senses ( Sight) 500 Talent Iron Jaw 500 Talent T 40 Sharpshooter 500 Talent BS 40, Deadeye Shot Sprint 500 Talent
 
 Rank 7 Arch-militant Advances
 
@@ -1189,7 +1189,7 @@ Advance Cost Type Prerequisites Charm +10 200 Skill Charm Command 200 Skill Comm
 
 Rank 7 Astropath Transcendent Advances
 
-Advance Cost Type Prerequisites Blather +10 200 Skill Blather Charm +20 200 Skill Charm +10 Chem-Use 200 Skill Command +10 200 Skill Command Evaluate +10 200 Skill Evaluate Intimidate +10 200 Skill Intimidate Logic +20 200 Skill Logic +10 Scholastic Lore (Legend) 200 Skill Air of Authority 200 Talent Fel 30 Quick Draw 200 Talent Rapid Reaction 200 Talent Ag 40 Sound Constitution (x2) 200 Talent Talented (Choose One) 200 Talent Psychic Technique (x2) 500 Talent Infused Knowledge 500 Talent Int 40 Migh ty Shot 500 Talent BS 40 Polyglot 500 Talent Int 30, Fel 30 Psy Rating 7 500 Talent Psy Rating 6 Deadeye Shot 500 Talent BS 30 Warp Conduit 500 Talent Psy Rating, Strong Minded, WP 50
+Advance Cost Type Prerequisites Blather +10 200 Skill Blather Charm +20 200 Skill Charm +10 Chem-Use 200 Skill Command +10 200 Skill Command Evaluate +10 200 Skill Evaluate Intimidate +10 200 Skill Intimidate Logic +20 200 Skill Logic +10 Scholastic Lore (Legend) 200 Skill Air of Authority 200 Talent Fel 30 Quick Draw 200 Talent Rapid Reaction 200 Talent Ag 40 Sound Constitution (x2) 200 Talent Talented (Choose One) 200 Talent Psychic Technique (x2) 500 Talent Infused Knowledge 500 Talent Int 40 Mighty Shot 500 Talent BS 40 Polyglot 500 Talent Int 30, Fel 30 Psy Rating 7 500 Talent Psy Rating 6 Deadeye Shot 500 Talent BS 30 Warp Conduit 500 Talent Psy Rating, Strong Minded, WP 50
 
 Rank 8 Astropath Transcendent Advances
 
@@ -1217,7 +1217,7 @@ Characteristic Simple Intermediate Trained Expert Weapon Skill 250 500 750 1,000
 
 Rank 1 Explorator Advances
 
-Advance Cost Type Prerequisites Awareness 100 Skill Common Lore (Machine Cult) 100 Skill Common Lore (Tech) 100 Skill Drive (Ground Vehicle) 100 Skill Forbidden Lore (Archeotech) 100 Skill Forbidden Lore (Adeptus Mechanicus) 100 Skill Literacy 100 Skill Logic 100 Skill Scholastic Lore (Astromancy) 100 Skill Secret Tongue (Rogue Trader) 100 Skill Secret Tongue (Tech) 100 Skill Tech-Use 100 Skill Trade (Armourer) 100 Skill Trade (Technomat) 100 Skill Autosang uine 200 Talent Logis Implant 200 Talent Sound Constitution (x2) 200 Talent Mechadendrite Use (Utility) 500 Talent Mechanicus Implants Basic Weapon Training (Universal) 500 Talent Melee Weapon Training (Universal) 500 Talent
+Advance Cost Type Prerequisites Awareness 100 Skill Common Lore (Machine Cult) 100 Skill Common Lore (Tech) 100 Skill Drive (Ground Vehicle) 100 Skill Forbidden Lore (Archeotech) 100 Skill Forbidden Lore (Adeptus Mechanicus) 100 Skill Literacy 100 Skill Logic 100 Skill Scholastic Lore (Astromancy) 100 Skill Secret Tongue (Rogue Trader) 100 Skill Secret Tongue (Tech) 100 Skill Tech-Use 100 Skill Trade (Armourer) 100 Skill Trade (Technomat) 100 Skill Autosanguine 200 Talent Logis Implant 200 Talent Sound Constitution (x2) 200 Talent Mechadendrite Use (Utility) 500 Talent Mechanicus Implants Basic Weapon Training (Universal) 500 Talent Melee Weapon Training (Universal) 500 Talent
 
 Rank 2 Explorator Advances
 
@@ -1241,15 +1241,15 @@ Advance Cost Type Prerequisites Chem-Use +20 200 Skill Chem-Use +10 Common Lore 
 
 Rank 6 Explorator Advances
 
-Advance Cost Type Prerequisites Common Lore (Imperial Guard) +20 200 Skill Common Lore (Imperial Guard) +10 Common Lore (Imperial Navy) +10 200 Skill Common Lore (Imperial Navy) Navigation (Surface) +20 200 Skill Navigation (Surface) +10 Pilot (F lyers) +10 200 Skill Pilot (F lyers) Pilot ( Space Craft) 200 Skill Scholastic Lore (Chymistry) +20 200 Skill Scholastic Lore (Chymistry) +10 Scholastic Lore (Tactica Imperialis) +10 200 Skill Scholastic Lore (Tactica Imperialis) Trade (Archaeologist) +10 200 Skill Trade (Archaeologist) Trade (Explorator) +20 200 Skill Trade (Explorator) +10 Trade (Shipwrigh t) 200 Skill Trade (Voidfarer) +20 200 Skill Trade (Voidfarer) +10 Counter Attack 200 Talent WS 40 Iron Jaw 200 Talent T 40 Sound Constitution 200 Talent Blademaster 500 Talent WS 30, Melee Weapon Training (any) Deadeye Shot 500 Talent BS 30 Energy Cache 500 Talent Mechanicus Implants Furious Assault 500 Talent WS 35 The Flesh is Weak 4 500 Talent The Flesh is Weak 3 Rite of Pure Thought 500 Talent Mechanicus Implants
+Advance Cost Type Prerequisites Common Lore (Imperial Guard) +20 200 Skill Common Lore (Imperial Guard) +10 Common Lore (Imperial Navy) +10 200 Skill Common Lore (Imperial Navy) Navigation (Surface) +20 200 Skill Navigation (Surface) +10 Pilot (Flyers) +10 200 Skill Pilot (Flyers) Pilot ( Space Craft) 200 Skill Scholastic Lore (Chymistry) +20 200 Skill Scholastic Lore (Chymistry) +10 Scholastic Lore (Tactica Imperialis) +10 200 Skill Scholastic Lore (Tactica Imperialis) Trade (Archaeologist) +10 200 Skill Trade (Archaeologist) Trade (Explorator) +20 200 Skill Trade (Explorator) +10 Trade (Shipwright) 200 Skill Trade (Voidfarer) +20 200 Skill Trade (Voidfarer) +10 Counter Attack 200 Talent WS 40 Iron Jaw 200 Talent T 40 Sound Constitution 200 Talent Blademaster 500 Talent WS 30, Melee Weapon Training (any) Deadeye Shot 500 Talent BS 30 Energy Cache 500 Talent Mechanicus Implants Furious Assault 500 Talent WS 35 The Flesh is Weak 4 500 Talent The Flesh is Weak 3 Rite of Pure Thought 500 Talent Mechanicus Implants
 
 Rank 7 Explorator Advances
 
-Advance Cost Type Prerequisites Awareness +20 200 Skill Awareness +10 Command 200 Skill Common Lore (Rogue Traders) 200 Skill Dodge +20 200 Skill Dodge +10 Drive (Walker) 200 Skill Evaluate 200 Skill Intimidate 200 Skill Navigation (Stellar) 200 Skill Scholastic Lore (Numerology) 200 Skill Ambidextrous 200 Talent Ag 30 Crushing Blow 200 Talent S 40 Good Reputation (Adeptus Mechanicus) 200 Talent Fel 50, Peer (Adeptus Mechanicus) Heightened Senses (Choose One) 200 Talent Sound Constitution (x2) 200 Talent Flame Weapon Training (Universal) 500 Talent Heavy Weapon Training (Choose One) 500 Talent Master Chirurgeon 500 Talent Medicae +10 Migh ty Shot 500 Talent BS 40 Swift Attack 500 Talent WS 35 Wall of Steel 500 Talent Ag 35
+Advance Cost Type Prerequisites Awareness +20 200 Skill Awareness +10 Command 200 Skill Common Lore (Rogue Traders) 200 Skill Dodge +20 200 Skill Dodge +10 Drive (Walker) 200 Skill Evaluate 200 Skill Intimidate 200 Skill Navigation (Stellar) 200 Skill Scholastic Lore (Numerology) 200 Skill Ambidextrous 200 Talent Ag 30 Crushing Blow 200 Talent S 40 Good Reputation (Adeptus Mechanicus) 200 Talent Fel 50, Peer (Adeptus Mechanicus) Heightened Senses (Choose One) 200 Talent Sound Constitution (x2) 200 Talent Flame Weapon Training (Universal) 500 Talent Heavy Weapon Training (Choose One) 500 Talent Master Chirurgeon 500 Talent Medicae +10 Mighty Shot 500 Talent BS 40 Swift Attack 500 Talent WS 35 Wall of Steel 500 Talent Ag 35
 
 Rank 8 Explorator Advances
 
-Advance Cost Type Prerequisites Command +10 200 Skill Command Common Lore (Rogue Traders) +10 200 Skill Common Lore (Rogue Traders) Drive (Walker) +10 200 Skill Drive (Walker) Ev aluate +10 200 Skill Ev aluate Intimidate +10 200 Skill Intimidate Navigation (Stellar) +10 200 Skill Navigation (Stellar) Scholastic Lore (Numerology) +10 200 Skill Scholastic Lore (Numerology) Heightened Senses (Choose One) 200 Skill Iron Discipline 200 Talent WP 30, Command Sound Constitution (x2) 200 Talent Enhanced Bionic Frame 500 Talent Machinator Array Exotic Weapon Training (Choose One) 500 Talent Hip Shooting 500 Talent BS 40, Ag 40 Independent Targeting 500 Talent BS 40 Lightning Attack 500 Talent Swift Attack Marksman 500 Talent BS 35 Step Aside 500 Talent Ag 40, Dodge Thrown Weapon Training (Universal) 500 Talent Two-Weapon Wielder (Ballistic) 500 Talent BS 35, Ag 35 Void Tactician 500 Talent Int 35
+Advance Cost Type Prerequisites Command +10 200 Skill Command Common Lore (Rogue Traders) +10 200 Skill Common Lore (Rogue Traders) Drive (Walker) +10 200 Skill Drive (Walker) Evaluate +10 200 Skill Evaluate Intimidate +10 200 Skill Intimidate Navigation (Stellar) +10 200 Skill Navigation (Stellar) Scholastic Lore (Numerology) +10 200 Skill Scholastic Lore (Numerology) Heightened Senses (Choose One) 200 Skill Iron Discipline 200 Talent WP 30, Command Sound Constitution (x2) 200 Talent Enhanced Bionic Frame 500 Talent Machinator Array Exotic Weapon Training (Choose One) 500 Talent Hip Shooting 500 Talent BS 40, Ag 40 Independent Targeting 500 Talent BS 40 Lightning Attack 500 Talent Swift Attack Marksman 500 Talent BS 35 Step Aside 500 Talent Ag 40, Dodge Thrown Weapon Training (Universal) 500 Talent Two-Weapon Wielder (Ballistic) 500 Talent BS 35, Ag 35 Void Tactician 500 Talent Int 35
 
 <!-- page 57 -->
 
@@ -1291,19 +1291,19 @@ Advance Cost Type Prerequisites Blather +20 200 Skill Blather +10 Climb +10 200 
 
 Rank 5 Missionary Advances
 
-Advance Cost Type Prerequisites Chem-Use 200 Skill Climb +20 200 Skill Climb +10 Common Lore (Eccelsiarchy) +10 200 Skill Common Lore (Ecclesiarchy) Contortionist +10 200 Skill Contortionist Forbidden Lore (Daemonology) 200 Skill Forbidden Lore (The Inquisition) +20 200 Skill Forbidden Lore (The Inquisition) +10 Forbidden Lore (Mutants) +10 200 Skill Forbidden Lore (Mutants) Inquiry +10 200 Skill Inquiry Intimidate +20 200 Skill Intimidate +10 Secret Tongue (Underdecks) 200 Skill Scholastic Lore (Philosop hy) 200 Skill Scrutiny 200 Skill Die Hard 200 Talent WP 40 Hardy 200 Talent T 40 Hatred (Mutants) 200 Talent Blademaster 500 Talent WS 30, Melee Weapon Training (any) Strong Minded 500 Talent WP 30, Resistance (Psychic Techniques) Last Man Standing 500 Talent Nerves of Steel Master Orator 500 Talent Fel 30 Wrath of the Righteous 500 Talent Pure Faith
+Advance Cost Type Prerequisites Chem-Use 200 Skill Climb +20 200 Skill Climb +10 Common Lore (Eccelsiarchy) +10 200 Skill Common Lore (Ecclesiarchy) Contortionist +10 200 Skill Contortionist Forbidden Lore (Daemonology) 200 Skill Forbidden Lore (The Inquisition) +20 200 Skill Forbidden Lore (The Inquisition) +10 Forbidden Lore (Mutants) +10 200 Skill Forbidden Lore (Mutants) Inquiry +10 200 Skill Inquiry Intimidate +20 200 Skill Intimidate +10 Secret Tongue (Underdecks) 200 Skill Scholastic Lore (Philosophy) 200 Skill Scrutiny 200 Skill Die Hard 200 Talent WP 40 Hardy 200 Talent T 40 Hatred (Mutants) 200 Talent Blademaster 500 Talent WS 30, Melee Weapon Training (any) Strong Minded 500 Talent WP 30, Resistance (Psychic Techniques) Last Man Standing 500 Talent Nerves of Steel Master Orator 500 Talent Fel 30 Wrath of the Righteous 500 Talent Pure Faith
 
 <!-- page 60 -->
 
 Rank 6 Missionary Advances
 
-Advance Cost Type Prerequisites Chem-Use +10 200 Skill Chem-Use Common Lore (Ecclesiarchy) +20 200 Skill Common Lore (Ecclesiarchy) +10 Command 200 Skill Forbidden Lore (Mutants) +20 200 Skill Forbidden Lore (Mutants) +10 Scholastic Lore (Philosop hy) +10 200 Skill Scholastic Lore (Philosop hy) Scrutiny +10 200 Skill Scrutiny Search 200 Skill Swim 200 Skill Berserk Charge 200 Talent Counter Attack 200 Talent WS 40 Double Team 200 Talent Quick Draw 200 Talent Hatred (Criminals) 200 Talent Peer (Ecclesiarchy) 200 Talent Fel 30 Sound Constitution (x2) 200 Talent
+Advance Cost Type Prerequisites Chem-Use +10 200 Skill Chem-Use Common Lore (Ecclesiarchy) +20 200 Skill Common Lore (Ecclesiarchy) +10 Command 200 Skill Forbidden Lore (Mutants) +20 200 Skill Forbidden Lore (Mutants) +10 Scholastic Lore (Philosophy) +10 200 Skill Scholastic Lore (Philosophy) Scrutiny +10 200 Skill Scrutiny Search 200 Skill Swim 200 Skill Berserk Charge 200 Talent Counter Attack 200 Talent WS 40 Double Team 200 Talent Quick Draw 200 Talent Hatred (Criminals) 200 Talent Peer (Ecclesiarchy) 200 Talent Fel 30 Sound Constitution (x2) 200 Talent
 
 Pure Faith, Divine Ministration, The Emperor Blessed Radiance 500 Talent Protects, or Wrath of the Righteous Fearless 500 Talent Master Chirurgeon 500 Talent Medicae +10
 
 Rank 7 Missionary Advances
 
-Advance Cost Type Prerequisites Chem-Use +20 200 Skill Chem-Use +10 Command +10 200 Skill Command Contortionist +20 200 Skill Contortionist +10 Drive (Ground Vehicle) 200 Skill Inquiry +20 200 Skill Inquiry +10 Pilot (F lyers) 200 Skill Scholastic Lore (Philosop hy) +20 200 Skill Scholastic Lore (Philosop hy) +10 Scrutiny +20 200 Skill Scrutiny +10 Search +10 200 Skill Search Swim +10 200 Skill Swim Wrangling 200 Skill Air of Authority 200 Talent Fel 30 Ambidextrous 200 Talent Ag 30 Bulgi ng Biceps 200 Talent S 45 Good Repuatation (Ecclesiarchy) 200 Talent Iron Discipline 200 Talent WP 30, Command Sound Constitution (x2) 200 Talent Exotic Weapon Training (Choose One) 500 Talent Iron Jaw 500 Talent T 40
+Advance Cost Type Prerequisites Chem-Use +20 200 Skill Chem-Use +10 Command +10 200 Skill Command Contortionist +20 200 Skill Contortionist +10 Drive (Ground Vehicle) 200 Skill Inquiry +20 200 Skill Inquiry +10 Pilot (Flyers) 200 Skill Scholastic Lore (Philosophy) +20 200 Skill Scholastic Lore (Philosophy) +10 Scrutiny +20 200 Skill Scrutiny +10 Search +10 200 Skill Search Swim +10 200 Skill Swim Wrangling 200 Skill Air of Authority 200 Talent Fel 30 Ambidextrous 200 Talent Ag 30 Bulging Biceps 200 Talent S 45 Good Repuatation (Ecclesiarchy) 200 Talent Iron Discipline 200 Talent WP 30, Command Sound Constitution (x2) 200 Talent Exotic Weapon Training (Choose One) 500 Talent Iron Jaw 500 Talent T 40
 
 Rank 8 Missionary Advances
 
@@ -1331,7 +1331,7 @@ Characteristic Simple Intermediate Trained Expert Weapon Skill 500 750 1,000 2,5
 
 Rank 1 Navigator Advances
 
-Advance Cost Type Prerequisites Awareness 100 Skill Ciphers (Nobilite Family) 100 Skill Common Lore (Navis Nobilite) 100 Skill Common Lore (Imperial Navy) 100 Skill Forbidden Lore (Navigators) 100 Skill Forbidden Lore (Warp) 100 Skill Intimidate 100 Skill Literacy 100 Skill Navigation (Stellar) 100 Skill Navigation (Warp) 100 Skill Psyniscience 100 Skill Scholastic Lore (Astromancy) 100 Skill Secret Tongue (Rogue Trader) 100 Skill Secret Tongue (Navigator) 100 Skill Fel 30 Trade (Astrog rapher) 100 Skill Melee Weapon Training (Primitive) 100 Talent Resistance (Fear) 200 Talent Sound Constitution 200 Talent Navigator 500 Talent Pistol Weapon Training (Universal) 500 Talent
+Advance Cost Type Prerequisites Awareness 100 Skill Ciphers (Nobilite Family) 100 Skill Common Lore (Navis Nobilite) 100 Skill Common Lore (Imperial Navy) 100 Skill Forbidden Lore (Navigators) 100 Skill Forbidden Lore (Warp) 100 Skill Intimidate 100 Skill Literacy 100 Skill Navigation (Stellar) 100 Skill Navigation (Warp) 100 Skill Psyniscience 100 Skill Scholastic Lore (Astromancy) 100 Skill Secret Tongue (Rogue Trader) 100 Skill Secret Tongue (Navigator) 100 Skill Fel 30 Trade (Astrographer) 100 Skill Melee Weapon Training (Primitive) 100 Talent Resistance (Fear) 200 Talent Sound Constitution 200 Talent Navigator 500 Talent Pistol Weapon Training (Universal) 500 Talent
 
 Rank 2 Navigator Advances
 
@@ -1341,11 +1341,11 @@ Advance Cost Type Prerequisites Awareness +10 200 Skill Awareness Common Lore (N
 
 Rank 3 Navigator Advances
 
-Advance Cost Type Prerequisites Awareness +20 200 Skill Awareness +10 Common Lore (Navis Nobilite) +20 200 Skill Common Lore (Navis Nobilite) +10 Common Lore (Imperial Navy) +20 200 Skill Common Lore (Imperial Navy) +10 Forbidden Lore (Mutants) 200 Skill Forbidden Lore (Navigators) +20 200 Skill Forbidden Lore (Navigators) +10 Forbidden Lore (Warp) +20 200 Skill Forbidden Lore (Warp) +10 Intimidate +20 200 Skill Intimidate +10 Psyniscience +20 200 Skill Psyniscience +10 Scholastic Lore (Astromancy) +10 200 Skill Scholastic Lore (Astromancy) Secret Tongue (Underdeck) 200 Skill Trade (Astrog rapher) +10 200 Skill Trade (Astrog rapher) Dark Soul 200 Talent Decadence 200 Talent T 30 Foresight 200 Talent Int 30 Hardy 200 Talent T 40 Hatred (Daemons) 200 Talent Navigator Power 200 Talent Paranoia 200 Talent Sound Constitution (x2) 200 Talent Melee Weapon Training (Universal) 500 Talent
+Advance Cost Type Prerequisites Awareness +20 200 Skill Awareness +10 Common Lore (Navis Nobilite) +20 200 Skill Common Lore (Navis Nobilite) +10 Common Lore (Imperial Navy) +20 200 Skill Common Lore (Imperial Navy) +10 Forbidden Lore (Mutants) 200 Skill Forbidden Lore (Navigators) +20 200 Skill Forbidden Lore (Navigators) +10 Forbidden Lore (Warp) +20 200 Skill Forbidden Lore (Warp) +10 Intimidate +20 200 Skill Intimidate +10 Psyniscience +20 200 Skill Psyniscience +10 Scholastic Lore (Astromancy) +10 200 Skill Scholastic Lore (Astromancy) Secret Tongue (Underdeck) 200 Skill Trade (Astrographer) +10 200 Skill Trade (Astrographer) Dark Soul 200 Talent Decadence 200 Talent T 30 Foresight 200 Talent Int 30 Hardy 200 Talent T 40 Hatred (Daemons) 200 Talent Navigator Power 200 Talent Paranoia 200 Talent Sound Constitution (x2) 200 Talent Melee Weapon Training (Universal) 500 Talent
 
 #### Rank 4 Navigator Advances
 
-Advance Cost Type Prerequisites Command 200 Skill Contortionist +10 200 Skill Contortionist Deceive +10 200 Skill Deceive Dodge +10 200 Skill Dodge Evaluate 200 Skill Forbidden Lore (Mutants) +10 200 Skill Forbidden Lore (Mutants) Forbidden Lore (Pirates) 200 Skill Interrogation 200 Skill Navigation (Surface) 200 Skill Scholastic Lore (Astromancy) +20 200 Skill Scholastic Lore (Astromancy) +10 Trade (Astrog rapher) +20 200 Skill Trade (Astrog rapher) +10 Trade (Scrimshawer) 200 Skill Light Sleeper 200 Talent Per 30 Navigator Power 200 Talent Peer (Nobility) 200 Talent Fel 30 Resistance (Cold) 200 Talent Sound Constitution 200 Talent Talented (Psyniscience) 200 Talent Exotic Weapon Training (Choose One) 500 Talent Improved Warp Sense 500 Talent Warp Sense
+Advance Cost Type Prerequisites Command 200 Skill Contortionist +10 200 Skill Contortionist Deceive +10 200 Skill Deceive Dodge +10 200 Skill Dodge Evaluate 200 Skill Forbidden Lore (Mutants) +10 200 Skill Forbidden Lore (Mutants) Forbidden Lore (Pirates) 200 Skill Interrogation 200 Skill Navigation (Surface) 200 Skill Scholastic Lore (Astromancy) +20 200 Skill Scholastic Lore (Astromancy) +10 Trade (Astrographer) +20 200 Skill Trade (Astrographer) +10 Trade (Scrimshawer) 200 Skill Light Sleeper 200 Talent Per 30 Navigator Power 200 Talent Peer (Nobility) 200 Talent Fel 30 Resistance (Cold) 200 Talent Sound Constitution 200 Talent Talented (Psyniscience) 200 Talent Exotic Weapon Training (Choose One) 500 Talent Improved Warp Sense 500 Talent Warp Sense
 
 #### Rank 5 Navigator Advances
 
@@ -1363,7 +1363,7 @@ Advance Cost Type Prerequisites Common Lore (Imperium) +10 200 Skill Common Lore
 
 Rank 8 Navigator Advances
 
-Advance Cost Type Prerequisites Common Lore (Imperium) +20 200 Skill Common Lore (Imperium) +10 Pilot (S pace Craft) +20 200 Skill Pilot (S pace Craft) +10 Scholastic Lore (Occult) +20 200 Skill Scholastic Lore (Occult) +10 Scrutiny +20 200 Skill Scrutiny +10 Sleight of Hand +20 200 Skill Sleight of Hand +10 Survival +10 200 Skill Survival Swim +20 200 Skill Swim +10 Navigator Power 200 Talent Heightened Senses ( Sight) 200 Talent Marksman 200 Talent BS 35 Sound Constitution (x2) 200 Talent Blademaster 500 Talent WS 30, Melee Weapon Training (any) Crack Shot 500 Talent BS 40 Deadeye Shot 500 Talent BS 30 Good Reputation (Nobility) 500 Talent Fel 50, Peer (Nobility) Hip Shooting 500 Talent BS 40, Ag 40 Into the Jaws of Hell 500 Talent Iron Discipline Polyglot 500 Talent Int 30, Fel 30 Swift Attack 500 Talent WS 35 Thrown Weapon Training (Universal) 500 Talent
+Advance Cost Type Prerequisites Common Lore (Imperium) +20 200 Skill Common Lore (Imperium) +10 Pilot (Space Craft) +20 200 Skill Pilot (Space Craft) +10 Scholastic Lore (Occult) +20 200 Skill Scholastic Lore (Occult) +10 Scrutiny +20 200 Skill Scrutiny +10 Sleight of Hand +20 200 Skill Sleight of Hand +10 Survival +10 200 Skill Survival Swim +20 200 Skill Swim +10 Navigator Power 200 Talent Heightened Senses ( Sight) 200 Talent Marksman 200 Talent BS 35 Sound Constitution (x2) 200 Talent Blademaster 500 Talent WS 30, Melee Weapon Training (any) Crack Shot 500 Talent BS 40 Deadeye Shot 500 Talent BS 30 Good Reputation (Nobility) 500 Talent Fel 50, Peer (Nobility) Hip Shooting 500 Talent BS 40, Ag 40 Into the Jaws of Hell 500 Talent Iron Discipline Polyglot 500 Talent Int 30, Fel 30 Swift Attack 500 Talent WS 35 Thrown Weapon Training (Universal) 500 Talent
 
 <!-- page 65 -->
 
@@ -1387,17 +1387,17 @@ Characteristic Simple Intermediate Trained Expert Weapon Skill 250 500 750 1,000
 
 Rank 1 Seneschal Advances
 
-Advance Cost Type Prerequisites Awareness 100 Skill Barter 100 Skill Commerce 100 Skill Common Lore (Underworld) 100 Sk ill Charm 100 Skill Deceive 100 Skill Disguise 100 Skill Dodge 100 Skill Evaluate 100 Skill Forbidden Lore (Archeotech) 100 Skill Inquiry 100 Skill Literacy 100 Skill Performer (Choose One) 100 Skill Secret Tongue (Rogue Traders) 100 Skill Security 100 Skill Silent Move 100 Skill Sound Constitution (x2) 200 Talent Unremarkable 200 Talent Basic Weapon Training (Universal) 500 Talent Pistol Weapon Training (Universal) 500 Talent
+Advance Cost Type Prerequisites Awareness 100 Skill Barter 100 Skill Commerce 100 Skill Common Lore (Underworld) 100 Skill Charm 100 Skill Deceive 100 Skill Disguise 100 Skill Dodge 100 Skill Evaluate 100 Skill Forbidden Lore (Archeotech) 100 Skill Inquiry 100 Skill Literacy 100 Skill Performer (Choose One) 100 Skill Secret Tongue (Rogue Traders) 100 Skill Security 100 Skill Silent Move 100 Skill Sound Constitution (x2) 200 Talent Unremarkable 200 Talent Basic Weapon Training (Universal) 500 Talent Pistol Weapon Training (Universal) 500 Talent
 
 Rank 2 Seneschal Advances
 
-Advance Cost Type Prerequisites Acrobatics 200 Skill Barter +10 200 Skill Barter Climb 100 Skill Commerce +10 200 Skill Commerce Common Lore (Administratum) 200 Skill Common Lore (Koronus Expanse) 200 Skill Concealment 200 Skill Forbidden Lore (Xenos) 200 Skill Gamble 200 Skill Scholastic Lore (Archaic) 200 Skill Scholastic Lore (Bureaucracy) 200 Skill Scholastic Lore (Legend) 200 Skill Scrutiny 200 Skill Secret Tongue (Administratum) 200 Skill Shadowing 200 Skill Sleight of Hand 200 Skill Speak Languag e (High Gothic) 200 Skill Tech-Use 200 Skill Trade (Archaeologist) 200 Skill Melee Weapon Training (Primitive) 100 Talent
+Advance Cost Type Prerequisites Acrobatics 200 Skill Barter +10 200 Skill Barter Climb 100 Skill Commerce +10 200 Skill Commerce Common Lore (Administratum) 200 Skill Common Lore (Koronus Expanse) 200 Skill Concealment 200 Skill Forbidden Lore (Xenos) 200 Skill Gamble 200 Skill Scholastic Lore (Archaic) 200 Skill Scholastic Lore (Bureaucracy) 200 Skill Scholastic Lore (Legend) 200 Skill Scrutiny 200 Skill Secret Tongue (Administratum) 200 Skill Shadowing 200 Skill Sleight of Hand 200 Skill Speak Language (High Gothic) 200 Skill Tech-Use 200 Skill Trade (Archaeologist) 200 Skill Melee Weapon Training (Primitive) 100 Talent
 
 <!-- page 67 -->
 
 Rank 3 Seneschal Advances
 
-Advance Cost Type Prerequisites Awareness +10 200 Skill Awareness Barter +20 200 Skill Barter +10 Blather 200 Skill Carouse 200 Skill Commerce +20 200 Skill Commerce +10 Common Lore (Adeptus Mechanicus) 200 Skill Common Lore (Imperium) 200 Skill Contortionist 200 Skill Forbidden Lore (Pirates) 200 Skill Interrogation 200 Skill Scholastic Lore (Astromancy) 200 Skill Scholastic Lore (Heraldry) 200 Skill Search 200 Skill Secret Tongue (Underdeck) 200 Skill Speak Languag e (Eldar) 200 Skill Tracking 200 Skill Trade (Astrog rapher) 200 Skill Quick Draw 200 Talent Sound Constitution (x2) 200 Talent Exotic Weapon Training (Choose One) 500 Talent
+Advance Cost Type Prerequisites Awareness +10 200 Skill Awareness Barter +20 200 Skill Barter +10 Blather 200 Skill Carouse 200 Skill Commerce +20 200 Skill Commerce +10 Common Lore (Adeptus Mechanicus) 200 Skill Common Lore (Imperium) 200 Skill Contortionist 200 Skill Forbidden Lore (Pirates) 200 Skill Interrogation 200 Skill Scholastic Lore (Astromancy) 200 Skill Scholastic Lore (Heraldry) 200 Skill Search 200 Skill Secret Tongue (Underdeck) 200 Skill Speak Language (Eldar) 200 Skill Tracking 200 Skill Trade (Astrographer) 200 Skill Quick Draw 200 Talent Sound Constitution (x2) 200 Talent Exotic Weapon Training (Choose One) 500 Talent
 
 Rank 4 Seneschal Advances
 
@@ -1411,11 +1411,11 @@ Advance Cost Type Prerequisites Ciphers (Mercenary Cant) 200 Skill Common Lore (
 
 Rank 6 Seneschal Advances
 
-Advance Cost Type Prerequisites Common Lore (Adeptus Arbites) 200 Skill Concealment +20 200 Skill Concealment +10 Deceive +20 200 Skill Deceive +10 Demolition 200 Skill Forbidden Lore (Daemonology) 200 Skill Pilot (F lyers) 200 Skill Scholastic Lore (Judgement) 200 Skill Security +20 200 Skill Security +10 Leap Up 200 Talent Ag 30 Light Sleeper 200 Talent Per 30 Jaded 200 Talent WP 30 Mimic 200 Talent Ambidextrous 200 Talent Ag 30 Assassin Strike 200 Talent Ag 40, Acrobatic Nerves of Steel 200 Talent Talented (Choose One) 200 Talent Logis Implant 500 Talent Polyglot 500 Talent Int 30, Fel 30 Sharpshooter 500 Talent BS 40, Deadeye Shot Step Aside 500 Talent Ag 40, Dodge
+Advance Cost Type Prerequisites Common Lore (Adeptus Arbites) 200 Skill Concealment +20 200 Skill Concealment +10 Deceive +20 200 Skill Deceive +10 Demolition 200 Skill Forbidden Lore (Daemonology) 200 Skill Pilot (Flyers) 200 Skill Scholastic Lore (Judgement) 200 Skill Security +20 200 Skill Security +10 Leap Up 200 Talent Ag 30 Light Sleeper 200 Talent Per 30 Jaded 200 Talent WP 30 Mimic 200 Talent Ambidextrous 200 Talent Ag 30 Assassin Strike 200 Talent Ag 40, Acrobatic Nerves of Steel 200 Talent Talented (Choose One) 200 Talent Logis Implant 500 Talent Polyglot 500 Talent Int 30, Fel 30 Sharpshooter 500 Talent BS 40, Deadeye Shot Step Aside 500 Talent Ag 40, Dodge
 
 Rank 7 Seneschal Advances
 
-Advance Cost Type Prerequisites Acrobatics +10 200 Skill Acrobatics Blather +10 200 Skill Blather Common Lore (Koronus Expanse) +10 200 Skill Common Lore (Koronus Expanse) Forbidden Lore (Archeotech) +10 200 Skill Forbidden Lore (Archeotech) Forbidden Lore (Xenos) +10 200 Skill Forbidden Lore (Xenos) Inquiry +10 200 Skill Inquiry Logic +10 200 Skill Logic Scrutiny +10 200 Skill Scrutiny Search +10 200 Skill Search Shadowing +10 200 Skill Shadowing Silent Move +20 200 Skill Silent Move +10 Sleight of Hand +10 200 Skill Sleight of Hand Wrangling 200 Skill Double Team 200 Talent Sound Constitution (x2) 200 Talent Peer (Choose One) 200 Talent Fel 30 Talented (Choose One) 200 Talent Migh ty Shot 500 Talent BS 40 Two-Weapon Wielder (Ballistic) 500 Talent BS 35, Ag 35 Whispers 500 Talent Int 40, Fel 30
+Advance Cost Type Prerequisites Acrobatics +10 200 Skill Acrobatics Blather +10 200 Skill Blather Common Lore (Koronus Expanse) +10 200 Skill Common Lore (Koronus Expanse) Forbidden Lore (Archeotech) +10 200 Skill Forbidden Lore (Archeotech) Forbidden Lore (Xenos) +10 200 Skill Forbidden Lore (Xenos) Inquiry +10 200 Skill Inquiry Logic +10 200 Skill Logic Scrutiny +10 200 Skill Scrutiny Search +10 200 Skill Search Shadowing +10 200 Skill Shadowing Silent Move +20 200 Skill Silent Move +10 Sleight of Hand +10 200 Skill Sleight of Hand Wrangling 200 Skill Double Team 200 Talent Sound Constitution (x2) 200 Talent Peer (Choose One) 200 Talent Fel 30 Talented (Choose One) 200 Talent Mighty Shot 500 Talent BS 40 Two-Weapon Wielder (Ballistic) 500 Talent BS 35, Ag 35 Whispers 500 Talent Int 40, Fel 30
 
 Rank 8 Seneschal Advances
 
@@ -1443,21 +1443,21 @@ Characteristic Simple Intermediate Trained Expert Weapon Skill 250 500 750 1,000
 
 Rank 1 Void-master Advances
 
-Advance Cost Type Prerequisites Awareness 100 Skill Common Lore (Imperial Navy) 100 Skill Common Lore (War) 100 Skill Dodge 100 Skill Drive (Ground Vehicle) 100 Skill Forbidden Lore (Xenos) 100 Skill Gamble 100 Skill Literacy 100 Skill Navigation (Stellar) 100 Skill Pilot (F lyers) 100 Skill Pilot ( Space Craft) 100 Skill Scholastic Lore (Astromancy) 100 Skill Scrutiny 100 Skill Secret Tongue (Rogue Trader) 100 Skill Trade (Voidfarer) 100 Skill Melee Weapon Training (Primitive) 100 Talent Nerves of Steel 100 Talent Sound Constitution (x2) 200 Talent Pistol Weapon Training (Universal) 500 Talent Melee Weapon Training (Universal) 500 Talent
+Advance Cost Type Prerequisites Awareness 100 Skill Common Lore (Imperial Navy) 100 Skill Common Lore (War) 100 Skill Dodge 100 Skill Drive (Ground Vehicle) 100 Skill Forbidden Lore (Xenos) 100 Skill Gamble 100 Skill Literacy 100 Skill Navigation (Stellar) 100 Skill Pilot (Flyers) 100 Skill Pilot ( Space Craft) 100 Skill Scholastic Lore (Astromancy) 100 Skill Scrutiny 100 Skill Secret Tongue (Rogue Trader) 100 Skill Trade (Voidfarer) 100 Skill Melee Weapon Training (Primitive) 100 Talent Nerves of Steel 100 Talent Sound Constitution (x2) 200 Talent Pistol Weapon Training (Universal) 500 Talent Melee Weapon Training (Universal) 500 Talent
 
 Rank 2 Void-master Advances
 
-Advance Cost Type Prerequisites Command 200 Skill Common Lore (Koronus Expanse) 200 Skill Common Lore (Tech) 200 Skill Dodge +10 200 Skill Dodge Drive (Skimmer/Hover) 100 Skill Forbidden Lore (Pirates) 200 Skill Intimidate 100 Skill Pilot (F lyers) +10 200 Skill Pilot (F lyers) Pilot ( Space Craft) +10 200 Skill Pilot ( Space Craft) Scrutiny +10 200 Skill Scrutiny Secret Tongue (Military) 200 Skill Secret Tongue (Underdeck) 200 Skill Tech-Use 200 Skill Die Hard 200 Talent WP 40 Hatred (Pirates) 200 Talent Paranoia 200 Talent Quick Draw 200 Talent Sound Constitution 200 Talent Takedown 200 Talent True Grit 200 Talent T 40
+Advance Cost Type Prerequisites Command 200 Skill Common Lore (Koronus Expanse) 200 Skill Common Lore (Tech) 200 Skill Dodge +10 200 Skill Dodge Drive (Skimmer/Hover) 100 Skill Forbidden Lore (Pirates) 200 Skill Intimidate 100 Skill Pilot (Flyers) +10 200 Skill Pilot (Flyers) Pilot ( Space Craft) +10 200 Skill Pilot ( Space Craft) Scrutiny +10 200 Skill Scrutiny Secret Tongue (Military) 200 Skill Secret Tongue (Underdeck) 200 Skill Tech-Use 200 Skill Die Hard 200 Talent WP 40 Hatred (Pirates) 200 Talent Paranoia 200 Talent Quick Draw 200 Talent Sound Constitution 200 Talent Takedown 200 Talent True Grit 200 Talent T 40
 
 <!-- page 71 -->
 
 Rank 3 Void-master Advances
 
-Advance Cost Type Prerequisites Awareness +10 200 Skill Awareness Charm 200 Skill Ciphers (Mercenary Cant) 200 Skill Command +10 200 Skill Command Common Lore (Adeptus Arbites) 200 Skill Common Lore (Imperial Guard) 200 Skill Decieve 200 Skill Navigation (Stellar) +10 200 Skill Navigation (Stellar) Pilot ( Flyers) +20 200 Skill Pilot ( Flyers) +10 Pilot (Personal) 200 Skill Pilot ( Space Craft) +20 200 Skill Pilot ( Space Craft) +10 Speak Language (High Gothic) 200 Skill Survival 200 Skill Air of Authority 200 Talent Fel 30 Bulg ing Biceps 200 Talent S 45 Double Team 200 Talent Hardy 200 Talent T 40 Rapid Reload 200 Talent Sound Constitution (x2) 200 Talent Basic Weapon Training (Universal) 500 Talent
+Advance Cost Type Prerequisites Awareness +10 200 Skill Awareness Charm 200 Skill Ciphers (Mercenary Cant) 200 Skill Command +10 200 Skill Command Common Lore (Adeptus Arbites) 200 Skill Common Lore (Imperial Guard) 200 Skill Decieve 200 Skill Navigation (Stellar) +10 200 Skill Navigation (Stellar) Pilot ( Flyers) +20 200 Skill Pilot ( Flyers) +10 Pilot (Personal) 200 Skill Pilot ( Space Craft) +20 200 Skill Pilot ( Space Craft) +10 Speak Language (High Gothic) 200 Skill Survival 200 Skill Air of Authority 200 Talent Fel 30 Bulging Biceps 200 Talent S 45 Double Team 200 Talent Hardy 200 Talent T 40 Rapid Reload 200 Talent Sound Constitution (x2) 200 Talent Basic Weapon Training (Universal) 500 Talent
 
 #### Rank 4 Void-master Advances
 
-Advance Cost Type Prerequisites Climb 200 Skill Command +20 200 Skill Command +10 Common Lore (Imperium) 200 Skill Dodge +20 200 Skill Dodge +10 Pilot (Personal) +10 200 Skill Pilot (Personal) Scholastic Lore (Judgement) 200 Skill Trade (Armourer) 200 Skill Trade (Shipwrigh t) 200 Skill Iron Discipline 200 Talent WP 30, Command Jaded 200 Talent WP 30 Peer (Imperial Navy) 200 Talent Fel 30 Resistance (Fear) 200 Talent Sound Constitution (x2) 200 Talent Talented (Choose One) 200 Talent Unarmed Warrior 200 Talent WS 35, Ag 35 Hotshot Pilot 500 Talent Pilot Skill, Ag 40 Heavy Weapon Training (Choose One) 500 Talent Hip Shooting 500 Talent BS 40, Ag 40 Iron Jaw 500 Talent T 40 Thrown Weapon Training (Universal) 500 Talent
+Advance Cost Type Prerequisites Climb 200 Skill Command +20 200 Skill Command +10 Common Lore (Imperium) 200 Skill Dodge +20 200 Skill Dodge +10 Pilot (Personal) +10 200 Skill Pilot (Personal) Scholastic Lore (Judgement) 200 Skill Trade (Armourer) 200 Skill Trade (Shipwright) 200 Skill Iron Discipline 200 Talent WP 30, Command Jaded 200 Talent WP 30 Peer (Imperial Navy) 200 Talent Fel 30 Resistance (Fear) 200 Talent Sound Constitution (x2) 200 Talent Talented (Choose One) 200 Talent Unarmed Warrior 200 Talent WS 35, Ag 35 Hotshot Pilot 500 Talent Pilot Skill, Ag 40 Heavy Weapon Training (Choose One) 500 Talent Hip Shooting 500 Talent BS 40, Ag 40 Iron Jaw 500 Talent T 40 Thrown Weapon Training (Universal) 500 Talent
 
 #### Rank 5 Void-master Advances
 
@@ -1471,11 +1471,11 @@ Advance Cost Type Prerequisites Common Lore (Imperial Navy) +20 200 Skill Common
 
 Rank 7 Void-master Advances
 
-Advance Cost Type Prerequisites Charm +10 200 Skill Charm Common Lore (Adeptus Arbites) +10 200 Skill Common Lore (Adeptus Arbites) Common Lore (Imperium) +10 200 Skill Common Lore (Imperium) Common Lore (Imperial Guard) +10 200 Skill Common Lore (Imperial Guard) Decieve +10 200 Skill Decieve Forbidden Lore (Pirates) +20 200 Skill Forbidden Lore (Pirates) +10 Intimidate +20 200 Skill Intimidate +10 Navigation (Stellar) +20 200 Skill Navigation (Stellar) +10 Navigation (Surface) 200 Skill Pilot (Personal) +20 200 Skill Pilot (Personal) +10 Scholastic Lore (Astromancy) +20 200 Skill Scholastic Lore (Astromancy) +10 Scholastic Lore (Tactica Imperialis) +10 200 Skill Scholastic Lore (Tactica Imperialis) Trade (Shipwrig ht) +10 200 Skill Trade (Shipwrig ht) Trade (Voidfarer) +20 200 Skill Trade (Voidfarer) +10 Sound Constitution (x2) 200 Talent Berserk Charge 500 Talent Fearless 500 Talent Frenzy 500 Talent Last Man Standing 500 Talent Nerves of Steel Swift Attack 500 Talent WS 35
+Advance Cost Type Prerequisites Charm +10 200 Skill Charm Common Lore (Adeptus Arbites) +10 200 Skill Common Lore (Adeptus Arbites) Common Lore (Imperium) +10 200 Skill Common Lore (Imperium) Common Lore (Imperial Guard) +10 200 Skill Common Lore (Imperial Guard) Decieve +10 200 Skill Decieve Forbidden Lore (Pirates) +20 200 Skill Forbidden Lore (Pirates) +10 Intimidate +20 200 Skill Intimidate +10 Navigation (Stellar) +20 200 Skill Navigation (Stellar) +10 Navigation (Surface) 200 Skill Pilot (Personal) +20 200 Skill Pilot (Personal) +10 Scholastic Lore (Astromancy) +20 200 Skill Scholastic Lore (Astromancy) +10 Scholastic Lore (Tactica Imperialis) +10 200 Skill Scholastic Lore (Tactica Imperialis) Trade (Shipwright) +10 200 Skill Trade (Shipwright) Trade (Voidfarer) +20 200 Skill Trade (Voidfarer) +10 Sound Constitution (x2) 200 Talent Berserk Charge 500 Talent Fearless 500 Talent Frenzy 500 Talent Last Man Standing 500 Talent Nerves of Steel Swift Attack 500 Talent WS 35
 
 Rank 8 Void-master Advances
 
-Advance Cost Type Prerequisites Charm +20 200 Skill Charm +10 Common Lore (Adeptus Arbites) +20 200 Skill Common Lore (Adeptus Arbites) +10 Common Lore (Imperium) +20 200 Skill Common Lore (Imperium) +10 Common Lore (Imperial Guard) +20 200 Skill Common Lore (Imperial Guard) +10 Common Lore (Tech) +10 200 Skill Common Lore (Tech) Decieve +20 200 Skill Decieve +10 Forbidden Lore (Xenos) +10 200 Skill Forbidden Lore (Xenos) Scholastic Lore (Judgement) +10 200 Skill Scholastic Lore (Judgement) Scholastic Lore (Tactica Imperialis) +20 200 Skill Scholastic Lore (Tactica Imperialis) +10 Survival +10 200 Skill Survival Tech-Use +10 200 Skill Tech-Use Trade (Shipwrigh t) +20 200 Skill Trade (Shipwrigh t) +10 Wrangling +10 200 Skill Wrangling Sound Constitution 200 Talent Battle Rage 500 Talent Frenzy Blademaster 500 Talent WS 30, Melee Weapon Training (any) Independent Targeting 500 Talent BS 40 Lightning Attack 500 Talent Swift Attack Mig hty Shot 500 Talent BS 40 Unarmed Master 500 Talent WS 45, Ag 40 Unarmed Warrior
+Advance Cost Type Prerequisites Charm +20 200 Skill Charm +10 Common Lore (Adeptus Arbites) +20 200 Skill Common Lore (Adeptus Arbites) +10 Common Lore (Imperium) +20 200 Skill Common Lore (Imperium) +10 Common Lore (Imperial Guard) +20 200 Skill Common Lore (Imperial Guard) +10 Common Lore (Tech) +10 200 Skill Common Lore (Tech) Decieve +20 200 Skill Decieve +10 Forbidden Lore (Xenos) +10 200 Skill Forbidden Lore (Xenos) Scholastic Lore (Judgement) +10 200 Skill Scholastic Lore (Judgement) Scholastic Lore (Tactica Imperialis) +20 200 Skill Scholastic Lore (Tactica Imperialis) +10 Survival +10 200 Skill Survival Tech-Use +10 200 Skill Tech-Use Trade (Shipwright) +20 200 Skill Trade (Shipwright) +10 Wrangling +10 200 Skill Wrangling Sound Constitution 200 Talent Battle Rage 500 Talent Frenzy Blademaster 500 Talent WS 30, Melee Weapon Training (any) Independent Targeting 500 Talent BS 40 Lightning Attack 500 Talent Swift Attack Mighty Shot 500 Talent BS 40 Unarmed Master 500 Talent WS 45, Ag 40 Unarmed Warrior
 
 <!-- page 73 -->
 
@@ -1565,7 +1565,7 @@ Sometimes an Explorer has the opportunity to treat an Advanced Skill as a Basic 
 
 Table 3–1: Skills
 
-Skill Name Type Characteristic Descriptor Acrobatics Advanced Agility Movement Awareness Basic Perception Exploration Barter Basic Fellowship Interaction Blather Advanced Fellowship Interaction Carouse Basic Toughness — Charm Basic Fellowship Interaction Chem -Use Advanced Intelligence Crafting , Investigation † Ciphers Advanced Intelligence — Climb Basic Strength Movement Commerce Advanced Fellowship — Command Basic Fellowship Interaction † Common Lore Advanced Intelligence Investigation Concealment Basic Agility — Contortionist Basic Agility Movement Deceive Basic Fellowship Interaction Demolition Advanced Intelligence Crafting Disguise Basic Fellowship — Dodge Basic Agility — † Drive Advanced Agility Operator Evaluate Basic Intelligence Investigation † Forbidden Lore Advanced Intelligence Investigation Gamble Basic Intelligence — Inquiry Basic Fellowship Investigation Interrogation Advanced Willpower Investigation Intimidate Basic Strength Interaction Invocation Advanced Willpower — Literacy Advanced Intelligence — Logic Basic Intelligence Investigation Medicae Advanced Intelligence — † Navigation Advanced Intelligence Exploration † Performer Advanced Fellowship — † Pilot Advanced Agility Operator Psyniscience Advanced Perception — † Scholastic Lore Advanced Intelligence Investigation Scrutiny Basic Perception — Search Basic Perception Exploration † Secret Tongue Advanced Intelligence — Security Advanced Agility Exploration Shadowing Advanced Agility — S ile nt Move Bas ic Ag ility Move me nt Sleight of Hand Advanced Agility — † Speak Language Advanced Intelligence — Survival Advanced Intelligence Exploration Swim Basic Strength Movement † Tech-Use Advanced Intelligence Exploration Tracking Advanced Intelligence Exploration † Trade Advanced Intelligence Crafting, Exploration Wrangling Advanced Intelligence —
+Skill Name Type Characteristic Descriptor Acrobatics Advanced Agility Movement Awareness Basic Perception Exploration Barter Basic Fellowship Interaction Blather Advanced Fellowship Interaction Carouse Basic Toughness — Charm Basic Fellowship Interaction Chem -Use Advanced Intelligence Crafting , Investigation † Ciphers Advanced Intelligence — Climb Basic Strength Movement Commerce Advanced Fellowship — Command Basic Fellowship Interaction † Common Lore Advanced Intelligence Investigation Concealment Basic Agility — Contortionist Basic Agility Movement Deceive Basic Fellowship Interaction Demolition Advanced Intelligence Crafting Disguise Basic Fellowship — Dodge Basic Agility — † Drive Advanced Agility Operator Evaluate Basic Intelligence Investigation † Forbidden Lore Advanced Intelligence Investigation Gamble Basic Intelligence — Inquiry Basic Fellowship Investigation Interrogation Advanced Willpower Investigation Intimidate Basic Strength Interaction Invocation Advanced Willpower — Literacy Advanced Intelligence — Logic Basic Intelligence Investigation Medicae Advanced Intelligence — † Navigation Advanced Intelligence Exploration † Performer Advanced Fellowship — † Pilot Advanced Agility Operator Psyniscience Advanced Perception — † Scholastic Lore Advanced Intelligence Investigation Scrutiny Basic Perception — Search Basic Perception Exploration † Secret Tongue Advanced Intelligence — Security Advanced Agility Exploration Shadowing Advanced Agility — Silent Move Basic Agility Movement Sleight of Hand Advanced Agility — † Speak Language Advanced Intelligence — Survival Advanced Intelligence Exploration Swim Basic Strength Movement † Tech-Use Advanced Intelligence Exploration Tracking Advanced Intelligence Exploration † Trade Advanced Intelligence Crafting, Exploration Wrangling Advanced Intelligence —
 
 † Denotes a skill group.
 
@@ -8608,7 +8608,7 @@ In a single bloody hack the leg is lopped off the target, spurting its vital flu
 
 With a meaty chop, the leg comes away at the hip. The target pitches to the ground howling in agony, before dying 9 moments later.
 
-As above, except that the tide of blood is so intense that, for the remain der of the battle, anyone making a Run or 10+ Charge Action within six metres of the target this Turn must make a Challenging (+0) Agility Test or fall over.
+As above, except that the tide of blood is so intense that, for the remainder of the battle, anyone making a Run or 10+ Charge Action within six metres of the target this Turn must make a Challenging (+0) Agility Test or fall over.
 
 <!-- page 261 -->
 
@@ -9058,7 +9058,7 @@ When a player creates a new character, he may make a single “free” acquisiti
 
 Acquisition Modifiers assume that the merchant or trader that the Explorers are dealing with is giving them a fair price based on the item’s true value. This is not always the case, and in some instances a trader may pass on goods at greatly increased—or in some rare cases reduced—prices. The GM can represent this by changing the total Acquisition Modifier by between –30 to +30 points to give a final altered modifier. For their part, Explorers can use the Evaluate Skill (see page 81) to gauge an item’s true Acquisition Modifier.
 
-Table 9- 35: Acqu isition Mod ifie rs
+Table 9- 35: Acquisition Modifiers
 
 Availability Modifier Example Ubiquitous +70 Ration Pack Abundant +50 Knife Plentiful +30 Void Suit Common +20 Lasgun Average +10 Micro-bead Scarce +0 Demolition Charge Rare –10 Krak Grenade Very Rare –20 Heavy Bolter Extremely Rare –30 Digital Weapon Near Unique –50 Tempest Bolt Shells Unique –70 Archeotech Power Armour Scale Modifier Example Negligible +30 Single Man Trivial +20 Squad (3–5) Minor +10 Platoon (10–30) Standard +0 Company (50–100)
 
@@ -9144,7 +9144,7 @@ Chapter V: Armoury covers the Availability and Craftsmanship of equipment and re
 
 Ill-functioning devices of limited use, ugly and broken materials, fit only for lesser Imperial citizens or the junk- Poor heap, lazy, irresponsible, or disloyal retainers who have little pride in the outcome of their toil.
 
-Functioning, well-main ta ined equipment, adequate artis try, professional, skille d, and responsible la bour—the Common very least an Imperial noble is prepared to accept.
+Functioning, well-maintained equipment, adequate artistry, professional, skilled, and responsible labour—the Common very least an Imperial noble is prepared to accept.
 
 Excellent craftsmanship, equipment kept in superb shape, superior performance, highly professional and Good conscientious workers, the best in a city, the elite of a local military force.
 
@@ -9692,7 +9692,7 @@ The most common rewards are experience points (xp). More than anything else, xp 
 
 Table 10–1: Encounter Difficulty
 
-Difficultyi XP Award Easy 50 Routine 70 Ordinary 100 Average 130 Challeng ing 170 Hard 200 Very Hard 250
+Difficultyi XP Award Easy 50 Routine 70 Ordinary 100 Average 130 Challenging 170 Hard 200 Very Hard 250
 
 #### Abstract Method
 
@@ -10906,7 +10906,7 @@ Seven Dooms
 
 Agusia
 
-zay th
+zayth
 
 Solace Encarmine
 
@@ -11014,7 +11014,7 @@ od-Emperor’s Scourge
 
 False Hope
 
-Ra in Grace
+Rain Grace
 
 Magoros
 
@@ -11750,7 +11750,7 @@ Table 14–1: Traits
 
 Trait Description Auto-stabilised Always counts as braced. Bestial No need to make Survival Tests in natural habitat, test Willpolwer to avoid flight. Blind Cannot see. Brutal Charge +3 damage on a charge. Burrower Moves by digg ing. Crawler Calculate Movement by half Agility Bonus. No penalties for moving iover difficult terrain. Daemonic Double TB against normal weapons, immune to disease and poison. Dark-sight See in darkness. Incorporeal Insubstantial and weightless, cannot be affected by mundane weaponry. Fear Forces others to make Fear Tests to avoid Shock and Madness. Flyerl Can fyl and enter any altitude. From Beyond Immune to Fear, Pinning, Insanity Points, and mind-affecting powers. Machine Creature gains immunities and resistances.
 
-Creature gains extra attack with multiple attack action, +10 T, +10 to Strength Tests involving Multiple Arms movement. Natural Armour Gain one or more Armour Points to all locations. Natural Weapons Unarmed attacks deal 1d10+SB damage. Phase Switch between incorporeal and corporeal as a half action. Quadruped Movement equals AB×2. Regeneration Test Toughness to remove 1 damage. Size Determines creature size and benefits. Sonar Sense Perceive surroundingls flawlessly within 30 metres. Soul-bound Bound to a particular group or creatures in exchangei for certain benefits. Strange Physiology Death when damage equals Wounds. Stuff of Nightmares Gain appalling list of immunities. Sturdy +20 bonus to resist g rapple and takedown. Toxic Gain a poisonous attack. Unnatural Characteristic Increases one Characteristic Bonus. Unnatural Senses Perceive surroundings by uncanny means. Unnatural Speed Double Agility Bonus for p urpose of determining movement. Warp Instability Creature must deal damage if damaged, or be cast back into the Warp. Warp Weapons Creature’s attacks ignore armour.
+Creature gains extra attack with multiple attack action, +10 T, +10 to Strength Tests involving Multiple Arms movement. Natural Armour Gain one or more Armour Points to all locations. Natural Weapons Unarmed attacks deal 1d10+SB damage. Phase Switch between incorporeal and corporeal as a half action. Quadruped Movement equals AB×2. Regeneration Test Toughness to remove 1 damage. Size Determines creature size and benefits. Sonar Sense Perceive surroundingls flawlessly within 30 metres. Soul-bound Bound to a particular group or creatures in exchangei for certain benefits. Strange Physiology Death when damage equals Wounds. Stuff of Nightmares Gain appalling list of immunities. Sturdy +20 bonus to resist grapple and takedown. Toxic Gain a poisonous attack. Unnatural Characteristic Increases one Characteristic Bonus. Unnatural Senses Perceive surroundings by uncanny means. Unnatural Speed Double Agility Bonus for purpose of determining movement. Warp Instability Creature must deal damage if damaged, or be cast back into the Warp. Warp Weapons Creature’s attacks ignore armour.
 
 when hiding inside something. They may also automatically pass any Silent Move Tests they are required to make. An incorporeal creature is also immune to normal weapons— they simply pass through its body as if it wasn’t there. Daemons, psychic powers, Warp creatures, other creatures with the Incorporeal Trait, and opponents armed with force weapons may all injure an incorporeal creature normally. An incorporeal creature can’t normally affect the mortal world, and thus can’t damage non-incorporeal opponents unless noted otherwise. Incorporeal creatures cannot pass through certain devices or barriers, such as a wall with hexagramic wards, or a starship’s Geller Field.
 
@@ -11758,7 +11758,7 @@ when hiding inside something. They may also automatically pass any Silent Move T
 
 A creature with this Trait has an unnerving appearance. The fear of it always has an associated rating (1–4) to reflect just how awful the creature is to behold. The higher the Fear Rating the harder it is for others to resist going insane from the encounter, as shown on the following chart.
 
-Fear Rating Description Penalty 1 Disturbing –0 2 Frightening –10 3 Horrify ing –20 4 Terrifying –30
+Fear Rating Description Penalty 1 Disturbing –0 2 Frightening –10 3 Horrifying –20 4 Terrifying –30
 
 When a character encounters a creature with this Trait, they must make a Willpower Test, modified by the severity of the
 
@@ -11910,7 +11910,7 @@ Characteristics by 10 each.
 
 Nightsider: The mutant gains keen eyesight, allowing it to see clearly in areas of low lighting. It gains the Dark Sight 26–30
 
-Trait, but takes a –10 penalty to all tests when in the area of bright ligh t, unless its eyes are shielded and skin covered.
+Trait, but takes a –10 penalty to all tests when in the area of bright light, unless its eyes are shielded and skin covered.
 
 Mental Regressive: The mutant has regressed mentally. Roll 1d10 for Intelligence, Perception, Willpower, and Fellowship
 
@@ -11922,7 +11922,7 @@ on a 10, reduce the Characteristic to 5. The mutant also gains 1d10 Insanity Poi
 
 Malformed Hands: The mutant’s hands fuse into slab-like appendages. Reduce its Weapon Skill and Ballistic Skill by 10. 36–40
 
-Furthermore, the mutant takes a –20 penalty to any test requiring ifine ph ysical manipulation.
+Furthermore, the mutant takes a –20 penalty to any test requiring ifine physical manipulation.
 
 Tox Blood: The mutant’s system is saturated with toxic pollutants and poisonous chemicals. It gains a +20 bonus to
 
@@ -11944,7 +11944,7 @@ Wyrdling: The mutant has minor psychic powers that it has so far been able to co
 
 51–55
 
-Psychic Techniq ues of his choice from the discipline of his choice.
+Psychic Techniques of his choice from the discipline of his choice.
 
 Vile Deformity: The mutant is marked by some terrible deformity that shows the touch of the Warp and should not exist
 
@@ -12002,7 +12002,7 @@ Agility by 10. It gains a +20 bonus on Climb Tests and grappling attacks. Also, 
 
 95
 
-quarter its usual bod y dimensions.
+quarter its usual body dimensions.
 
 Winged: The mutant’s body has warped to accommodate a pair of leathery wings or the like. It gains the Flyer Trait at a 96
 
@@ -12014,7 +12014,7 @@ take the Run action.
 
 Shadow Kin: The mutant has only a tenuous grip on our reality and, though wasted and gaunt, it can slip partly into the 98
 
-Warp at will. It g ains the Phase Trait and decreases its Strength and Toughness Characteristics by 10.
+Warp at will. It gains the Phase Trait and decreases its Strength and Toughness Characteristics by 10.
 
 Corrosive Bile: The mutant may vomit burning bile, flesh-eating grubs, or some other horrific substance instead of attacking normally in close combat. The mutant must test Ballistic Skill to use this mutation. Using it is a full action. It can be dodged, but not parried. On a successful test, the attack deals 1d10+2 R (or E) Tearing Damage.
 

@@ -568,7 +568,7 @@ The relic that hailed the mission to Sovereign, the Broken Spear remains an enig
 
 <!-- page 42 -->
 
-Tabl e 2–3: Weapons of Sovereign-Sigma
+Table 2–3: Weapons of Sovereign-Sigma
 
 <!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
@@ -803,7 +803,7 @@ OF BATTLE). While a Battle-Brother is in possession of the Death Oath of the Fif
 
 <!-- page 57 -->
 
-Tabl e 2–7: ForceField s of the Fifteen of Midael
+Table 2–7: ForceFields of the Fifteen of Midael
 
 <!-- table: force-field (structured; see tables/*-tables.json) -->
 
@@ -829,7 +829,7 @@ The selfless deeds of the Apothecary Borro are well known, but there exists a ph
 
 <!-- page 58 -->
 
-Tabl e 2–9: Relics of the Fifteen of Midael
+Table 2–9: Relics of the Fifteen of Midael
 
 <!-- table: gear (structured; see tables/*-tables.json) -->
 
@@ -936,7 +936,7 @@ It is said of Brother Vass that the only time he set aside his beloved plasma ca
 
 <!-- page 65 -->
 
-Tabl e 2–10 : Armour of the Martyred Hunters
+Table 2–10 : Armour of the Martyred Hunters
 
 <!-- table: armour (structured; see tables/*-tables.json) -->
 
@@ -960,7 +960,7 @@ Like his twin, Brother Kato was well known for favouring one particular weapon o
 
 <!-- page 66 -->
 
-Tabl e 2–12: Relics of the Martyred Hunters
+Table 2–12: Relics of the Martyred Hunters
 
 <!-- table: gear (structured; see tables/*-tables.json) -->
 
@@ -2471,7 +2471,7 @@ The laboratory’s walls are covered in shelving, extending from the floor to fo
 
 Table 4–1 Ritual Stages
 
-Status Days Co ns equence
+Status Days Consequence
 
 +10 to any Psyniscience or Willpower Tests regarding the ritual.
 
@@ -2481,15 +2481,15 @@ Progressing 8–14 No bonuses or penalties.
 
 –10 to any Psyniscience or Willpower Tests regarding the ritual.
 
-En ding 15–18
+Ending 15–18
 
-Co mple ted 19+ Trav el Calculation Days Transi t from 4 system’s edge
+Completed 19+ Travel Calculation Days Transit from 4 system’s edge
 
 Meeting with +1 Brashnir
 
-Travel to Torc h +1–3
+Travel to Torch +1–3
 
-Tr avel to Crucible +1–3
+Travel to Crucible +1–3
 
 #### RITUAL PROGRESS
 

@@ -101,7 +101,7 @@ sources:
 | [Bypass Spike](#bypass-spike) | RT |
 | [C.A.T.](#c-a-t) | DH1 |
 | [Caged Songbird](#caged-songbird) | RT |
-| [Calligraphus Servitor Ministorum Choir Drone 1,000](#calligraphus-servitor-ministorum-choir-drone-1-000) | DH1 |
+| [Calligraphus Servitor](#calligraphus-servitor) | DH1 |
 | [Caltrop](#caltrop) | DH1 |
 | [Capsican Trap](#capsican-trap) | DH1 |
 | [Carnelian Sievestone](#carnelian-sievestone) | RT |
@@ -120,6 +120,8 @@ sources:
 | [Clothing and Adornment (Merchant Guilder)](#clothing-and-adornment-merchant-guilder) | RT |
 | [Clothing and Adornment (Noble)](#clothing-and-adornment-noble) | RT |
 | [Codex of Peratos](#codex-of-peratos) | DW |
+| [Cogitator (Emplaced)](#cogitator-emplaced) | DH1 |
+| [Cogitator (Personal)](#cogitator-personal) | DH1 |
 | [Collar of Khorne](#collar-of-khorne) | BC |
 | [Combat Ration Pack](#combat-ration-pack) | DH1 |
 | [Combat Webbing Harness](#combat-webbing-harness) | BC |
@@ -136,6 +138,8 @@ sources:
 | [Crown of Prospero](#crown-of-prospero) | BC |
 | [Crystal Stack Treatise ZX-129](#crystal-stack-treatise-zx-129) | DW |
 | [Cyber-Creature Upgrade](#cyber-creature-upgrade) | DH1 |
+| [Cyber-Creature Upgrade (Fearless)](#cyber-creature-upgrade-fearless) | DH1 |
+| [Cyber-Creature Upgrade (Machine +1)](#cyber-creature-upgrade-machine-1) | DH1 |
 | [Daily Prayers](#daily-prayers) | DH1 |
 | [Death Mask](#death-mask) | DW |
 | [Death Oath of the Fifteen](#death-oath-of-the-fifteen) | DW |
@@ -158,7 +162,6 @@ sources:
 | [Ecclesiarchy Overlay](#ecclesiarchy-overlay) | DH1 |
 | [Emergency Kit](#emergency-kit) | DH1 |
 | [Emergency Rations](#emergency-rations) | DH1 |
-| [Emplaced 4,000+ 100kg+ Personal](#emplaced-4-000-100kg-personal) | DH1 |
 | [Empyrean Brain Mine](#empyrean-brain-mine) | DH2 |
 | [Enfeeble](#enfeeble) | BC |
 | [Enhanced Potentia Coil](#enhanced-potentia-coil) | DH1 |
@@ -167,7 +170,6 @@ sources:
 | [Exploration Mechadendrite](#exploration-mechadendrite) | RT |
 | [Explosive Arrows](#explosive-arrows) | BC |
 | [Exsanguinator](#exsanguinator) | DW |
-| [Fearless](#fearless) | DH1 |
 | [Feral Healer's Kit](#feral-healers-kit) | DH1 |
 | [Festering Shroud](#festering-shroud) | BC |
 | [Fetish Pouch](#fetish-pouch) | RT |
@@ -199,7 +201,7 @@ sources:
 | [Holo Visor](#holo-visor) | DH1 |
 | [Holo-Clone](#holo-clone) | DH1 |
 | [Holo-Projector](#holo-projector) | DH1 |
-| [Holo-Suit Stryxian Compact](#holo-suit-stryxian-compact) | RT |
+| [Holo-Suit](#holo-suit) | RT |
 | [Horn of Chaos](#horn-of-chaos) | BC |
 | [Hostile Weather Gear](#hostile-weather-gear) | DH1 |
 | [Hot-shot Charge Pack](#hot-shot-charge-pack) | DH2, RT, BC, OW |
@@ -258,6 +260,7 @@ sources:
 | [Mess Kit](#mess-kit) | DH1 |
 | [Metal Storm Rounds](#metal-storm-rounds) | DW, BC |
 | [Mezoa-pattern Long-Distance Extendable Retraction Rod](#mezoa-pattern-long-distance-extendable-retraction-rod) | RT |
+| [Ministorum Choir Drone](#ministorum-choir-drone) | DH1 |
 | [More Shooty](#more-shooty) | RT |
 | [Navis Prima](#navis-prima) | DH1, RT |
 | [Night Cloak](#night-cloak) | RT |
@@ -265,13 +268,13 @@ sources:
 | [Notarikon of the Seven](#notarikon-of-the-seven) | RT |
 | [Nurgle's Breath](#nurgles-breath) | BC |
 | [Opus Machina](#opus-machina) | DH1 |
+| [Opus Machina (Greater)](#opus-machina-greater) | DH1 |
 | [Orphean Key](#orphean-key) | DW |
 | [Pain Glove](#pain-glove) | DW |
 | [Parasite Doll](#parasite-doll) | DH1 |
 | [Parasite Removal](#parasite-removal) | DH1 |
 | [Pendant of Slaanesh](#pendant-of-slaanesh) | BC |
 | [Penitent Engine](#penitent-engine) | DH1 |
-| [Per Machine (+1)](#per-machine-1) | DH1 |
 | [Perinetus-Pattern Servo-Harness](#perinetus-pattern-servo-harness) | DH1 |
 | [Personal Grooming Kit](#personal-grooming-kit) | DH1 |
 | [Pict Fly](#pict-fly) | DH1 |
@@ -313,6 +316,7 @@ sources:
 | [Scroll of Unutterable Names](#scroll-of-unutterable-names) | BC |
 | [Seal of Achilus](#seal-of-achilus) | DW |
 | [Selenite Void Suit](#selenite-void-suit) | DH1 |
+| [Selenite Void Suit (with Impellor)](#selenite-void-suit-with-impellor) | DH1 |
 | [Self-Flagellants](#self-flagellants) | DH1 |
 | [Sentinel Array](#sentinel-array) | DH1 |
 | [Servitor (Battle)](#servitor-battle) | DW |
@@ -355,6 +359,7 @@ sources:
 | [Stone God of Rheelas](#stone-god-of-rheelas) | DW |
 | [Strait Cape](#strait-cape) | DH1, RT |
 | [Strikers of Allerox](#strikers-of-allerox) | DW |
+| [Stryxian Compact](#stryxian-compact) | RT |
 | [Subrique-Pattern Grapplehawk](#subrique-pattern-grapplehawk) | DH1 |
 | [Subrique-Pattern “Bloodhound” Cyber-mastiff](#subrique-pattern-bloodhound-cyber-mastiff) | DH1 |
 | [Subrique-Pattern “Bullpup” Cyber-mastiff](#subrique-pattern-bullpup-cyber-mastiff) | DH1 |
@@ -367,7 +372,7 @@ sources:
 | [Talisman of Tzeentch](#talisman-of-tzeentch) | BC |
 | [Target Lock](#target-lock) | RT |
 | [Tarnor Mimic-Mask](#tarnor-mimic-mask) | BC |
-| [Tempest Bolt Shell](#tempest-bolt-shell) | DH1, DH2, RT, OW |
+| [Tempest Bolt Shells](#tempest-bolt-shells) | DH1 |
 | [Tent](#tent) | DH1 |
 | [Tenvis-pattern Hydromotion Boots](#tenvis-pattern-hydromotion-boots) | RT |
 | [The Banner of Wrath](#the-banner-of-wrath) | RT |
@@ -424,7 +429,6 @@ sources:
 | [Wings of Saronath](#wings-of-saronath) | DW |
 | [Wings of the Raven](#wings-of-the-raven) | DW |
 | [Wings of Tyrannus](#wings-of-tyrannus) | DW |
-| [with Impellor](#with-impellor) | DH1 |
 | [Zamarkand Rose](#zamarkand-rose) | DH1 |
 
 ## 9-70 Entrenching Tool
@@ -578,7 +582,7 @@ _Source: OW Core Rulebook, p. 195_
 
 ### Description
 
-For those heretics found guilty of heresies of insuff icient severity to warrant immediate execution, there is another fate in store: arco-f lagellation. An arco-flagellant undergoes an extended program of surgical modif ication, including muscle grafts, combat drug injections, and cyberneticallyimplanted weaponry. At the same time, the subject’s mind is reconditioned to turn him into a berserk killing machine who seeks only to destroy enemies of the Emperor. Normally, an arco-flagellant is kept calm through the use of a sealed pacif ier helmet. The helmet f loods the arcof lagellant’s senses with sacred images and songs, which renders the arco-flagellant virtually unresponsive to outside stimuli. However, once the proper activation word is given, the sensory input stops and a cocktail of combat drugs and stimulants are pumped in the arco-flagellant’s body, turning the once-passive cyborg into a frightening and fearless combatant that exists only to destroy everything it sees. The use of a deactivation word will cause the arco-flagellant to shut down and resume its passive state. The arco-flagellant prof ile presents both the passive and active modes. Wounds suffered in one mode are carried over to the other. Thus, it’s possible for an arco-flagellant in active mode to suffer suff icient wounds to cause it to collapse once it reverts to passive mode.
+For those heretics found guilty of heresies of insuff icient severity to warrant immediate execution, there is another fate in store: arco-flagellation. An arco-flagellant undergoes an extended program of surgical modif ication, including muscle grafts, combat drug injections, and cyberneticallyimplanted weaponry. At the same time, the subject’s mind is reconditioned to turn him into a berserk killing machine who seeks only to destroy enemies of the Emperor. Normally, an arco-flagellant is kept calm through the use of a sealed pacif ier helmet. The helmet floods the arcoflagellant’s senses with sacred images and songs, which renders the arco-flagellant virtually unresponsive to outside stimuli. However, once the proper activation word is given, the sensory input stops and a cocktail of combat drugs and stimulants are pumped in the arco-flagellant’s body, turning the once-passive cyborg into a frightening and fearless combatant that exists only to destroy everything it sees. The use of a deactivation word will cause the arco-flagellant to shut down and resume its passive state. The arco-flagellant prof ile presents both the passive and active modes. Wounds suffered in one mode are carried over to the other. Thus, it’s possible for an arco-flagellant in active mode to suffer suff icient wounds to cause it to collapse once it reverts to passive mode.
 
 _Source: DH1 Blood of Martyrs, p. 123_
 
@@ -1076,7 +1080,7 @@ _Source: RT faithandcoin, p. 98_
 
 ### Description
 
-The selfless deeds of the Apothecary Borro are well known, but there exists a physical reminder of his final sacrifice for the sake of his Battle-Brothers. At some point in the final moments before he and Void-Master Cuiris trapped themselves in the ward-vault with the Daemon-spawn, Brother Borro made certain that the progenoid glands he had gathered from his fallen comrades were saved from the ravages of the Chaos Space Marines. Without hesitation, knowing he had only a moment to act, the dutiful Apothecary turned his chainsword on his own flesh, removing his gauntlet, vambrace, and reductor with his arm yet inside. This he deposited in a stasis crypt that lay outside the soul-warded shrine. Though he faced inevitable doom at the hands of the Chaos-fiend, the gene-seed of his slain Brothers could be recovered and returned to their respective Chapters. This grisly relic survived the ravages of the Traitor Space Marines and the destruction wrought upon the Watch Station by the daemon-spawn and was recovered later on. The progenoid reservoir phial is now a potent relic and a constant reminder to all that see it of the sacrifice a Battle- Brother will make for his fellow Space Marines. It holds special significance to the Apothecaries of the Jericho Reach Deathwatch. But the phial is an awful lot more than a symbol, for many Apothecaries hold that primitive machine spirits of their conventional medicae equipment seem bolstered by the presence of this most revered relic. Only the most senior of Apothecaries are ever allowed to carry the phial to battle, and because none can be certain how long its seemingly miraculous properties might endure, it is only rarely utilised. This relic replaces the usual progenoid reservoir contained in any narthecium. As such, it can only be requisitioned by a Deathwatch Apothecary. During any mission in which the Apothecary has successfully recovered the gene-seed of any fallen Battle-Brothers, each surviving member of the Killteam receives one Temporary Fate Point until the conclusion of their next mission. This Temporary Fate Point can be spent like any other Fate Point, but it cannot be burnt, nor, if spent, does it replenish at the beginning of a new game session. If unspent, this temporary Fate Point is lost at the conclusion of the Kill-team’s next mission. In addition, while the Apothecary bearing Borro’s Final Sacrifice is filling a Defensive Role in an active Heroic Legacy, the Squad Leader receives a +20 bonus to the Willpower Test to resist the effects of Fear on a Kill-team’s Cohesion. Tabl e 2–9: Relics of the Fifteen of Midael
+The selfless deeds of the Apothecary Borro are well known, but there exists a physical reminder of his final sacrifice for the sake of his Battle-Brothers. At some point in the final moments before he and Void-Master Cuiris trapped themselves in the ward-vault with the Daemon-spawn, Brother Borro made certain that the progenoid glands he had gathered from his fallen comrades were saved from the ravages of the Chaos Space Marines. Without hesitation, knowing he had only a moment to act, the dutiful Apothecary turned his chainsword on his own flesh, removing his gauntlet, vambrace, and reductor with his arm yet inside. This he deposited in a stasis crypt that lay outside the soul-warded shrine. Though he faced inevitable doom at the hands of the Chaos-fiend, the gene-seed of his slain Brothers could be recovered and returned to their respective Chapters. This grisly relic survived the ravages of the Traitor Space Marines and the destruction wrought upon the Watch Station by the daemon-spawn and was recovered later on. The progenoid reservoir phial is now a potent relic and a constant reminder to all that see it of the sacrifice a Battle- Brother will make for his fellow Space Marines. It holds special significance to the Apothecaries of the Jericho Reach Deathwatch. But the phial is an awful lot more than a symbol, for many Apothecaries hold that primitive machine spirits of their conventional medicae equipment seem bolstered by the presence of this most revered relic. Only the most senior of Apothecaries are ever allowed to carry the phial to battle, and because none can be certain how long its seemingly miraculous properties might endure, it is only rarely utilised. This relic replaces the usual progenoid reservoir contained in any narthecium. As such, it can only be requisitioned by a Deathwatch Apothecary. During any mission in which the Apothecary has successfully recovered the gene-seed of any fallen Battle-Brothers, each surviving member of the Killteam receives one Temporary Fate Point until the conclusion of their next mission. This Temporary Fate Point can be spent like any other Fate Point, but it cannot be burnt, nor, if spent, does it replenish at the beginning of a new game session. If unspent, this temporary Fate Point is lost at the conclusion of the Kill-team’s next mission. In addition, while the Apothecary bearing Borro’s Final Sacrifice is filling a Defensive Role in an active Heroic Legacy, the Squad Leader receives a +20 bonus to the Willpower Test to resist the effects of Fear on a Kill-team’s Cohesion.
 
 _Source: DW emperorschosen, p. 57_
 
@@ -1112,7 +1116,9 @@ _Source: RT faithandcoin, p. 98_
 
 ### Description
 
-_No description in source._
+A wondrous invention that stretches back into the earliest days of Mankind’s exploration of space, the Cyber Altered Task unit is purpose built to infiltrate derelict space ships, enemy installations, and space hulks. C.A.T.s generate complete layouts of the areas they have been sent into, ascertain the presence of hostiles and other life forms, and then, most ingenious of all, tap into any local computer or cogitator system in order to download every single shred of data before recovery. Small and unassuming, they are often ignored by enemy forces, able to skulk about gathering data without alerting anyone to its presence. Many areas of the Imperium utilise these rugged machines, from Chartist Captains and Explorator Fleets, to Adeptus Astartes.
+
+_Source: DH1 The Lathe Worlds, p. 69 (described under “C.A.T. (Cyber Altered Task) Unit”)_
 
 ## Caged Songbird
 
@@ -1126,15 +1132,17 @@ These tiny, winged mechanical birds were originally thought of as simple baubles
 
 _Source: RT intothestorm, p. 140_
 
-## Calligraphus Servitor Ministorum Choir Drone 1,000
+## Calligraphus Servitor
 
 | Source | Page | Cost | Availability |
 |---|---|---|---|
-| DH1 Blood of Martyrs | 125 | 2,500 | Rare Rare |
+| DH1 Blood of Martyrs | 125 | 2,500 | Rare |
 
 ### Description
 
-_No description in source._
+Outfitted with a cluster of manipulator arms, each tipped with various writing instruments, a calligraphus servitor is capable of copying practically any document they are given. They can also transcribe spoken words, and are often used to preserve sermons and speeches as well as taking dictation for letters, orders, and regulations. Many high-ranking members of the Holy Ordos have at least one calligraphus servitor on hand, while large monasteries and abbeys may have hundreds, usually engaged in replicating and preserving ancient texts.
+
+_Source: DH1 Blood of Martyrs, p. 124 (described under “Calligraphus Servitor”)_
 
 ## Caltrop
 
@@ -1276,7 +1284,9 @@ _Source: RT intothestorm, p. 140_
 
 ### Description
 
-_No description in source._
+Ration bricks made from recycled food waste or any other organic materials, used for civilian relief in areas of intense fighting. Also known as “Emperor’s Mercy” bars, each can just barely keep a person alive for a day. The less said about their taste the better.
+
+_Source: DH1 The Inquisitor's Handbook, p. 184 (described under “Civilian Relief Rations”)_
 
 ## Clip Harness/Drop Harness
 
@@ -1361,6 +1371,30 @@ This ancient volume of the Codex Astartes belonged to Watch Captain Peratos, and
 
 _Source: DW emperorschosen, p. 64 (described under “the Codex of Peratos”)_
 
+## Cogitator (Emplaced)
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook (as “Emplaced”) | 149 | 100kg+ | 4,000+ | Average |
+
+### Description
+
+These cogitator systems analyse and process vast quantities of data (planetary tithe records, genotype reconstructions, and so on). Most also feature auto-quills to print data-scrolls, machine-spirit shrines and symbiotic operations-savants or holo-projectors incorporated into their structure. They grant a +20 bonus on relevant Tests. Proper rites and rituals must be observed during cogitator operations on this scale or they will become subject to severe inaccuracies and glitches, perhaps even possession by malign spirits.
+
+_Source: DH1 The Inquisitor's Handbook, p. 147 (described under “Emplaced”)_
+
+## Cogitator (Personal)
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook (as “Personal”) | 149 | 1.5 kg | 750 | Average |
+
+### Description
+
+These portable units are capable of analysing the information from data-slates and similar sources, and provide a +10 bonus on relevant Tests.
+
+_Source: DH1 The Inquisitor's Handbook, p. 147 (described under “Personal”)_
+
 ## Collar of Khorne
 
 | Source | Page | Wt | Availability |
@@ -1417,7 +1451,7 @@ _Source: DH1 The Inquisitor's Handbook, p. 183_
 
 ### Description
 
-The character spends time with a Ministorum clergy, divulging his sins (both real and imagined) in a private conference. The clergy will then assign a proper penance (such as monetary f ines, recitations of prayers, public services, or even corporal mortification). Once this is complete, the character has reaff irmed his faith in the God-Emperor, allowing him to reduce his next gain of Insanity Points by 1.
+The character spends time with a Ministorum clergy, divulging his sins (both real and imagined) in a private conference. The clergy will then assign a proper penance (such as monetary fines, recitations of prayers, public services, or even corporal mortification). Once this is complete, the character has reaff irmed his faith in the God-Emperor, allowing him to reduce his next gain of Insanity Points by 1.
 
 _Source: DH1 Blood of Martyrs, p. 127_
 
@@ -1441,7 +1475,7 @@ _Source: RT faithandcoin, p. 99_
 
 ### Description
 
-The Contego-Pattern servitor is optimised for the analysis and defusing of suspect explosive devices. The underhive of Gunmetal city is notoriously unstable, and explosive devices can cripple production for months or years. The Adeptus Mechanicus within the manufactorums originally crafted this servitor to dispose of volatile substances (which are common in f irearms manufacturing). These designs are regarded as relatively disposable, and are usually based around the lobotomised bodies of former arsonists and bomb makers. An up-armoured general purpose servitor chassis is f itted with a small limb-mounted shotgun pistol (for destroying explosive devices at close range), a combi-tool, and a pict-recorder. The local Precinct Fortresses have re-purposed the servitor for explosive disposal. When f itted for this purpose the servitor is issued a demolition charge for controlled explosions. While used in the notorious ‘Falls Incident’ which halted laspack production on Synford for nearly a year, the servitor has not fallen out of favour with Calixian Adeptus Arbites. The Contego servitor is slaved to a specialised data-slate with a 200-metre range, which enables the servitor’s controller to use his or her own Tech-Use or Demolition Skills at a distance when attempting to disable explosive devices. There is, however, a -10 penalty to the Skill Test to represent the slightly awkward nature of the controls.
+The Contego-Pattern servitor is optimised for the analysis and defusing of suspect explosive devices. The underhive of Gunmetal city is notoriously unstable, and explosive devices can cripple production for months or years. The Adeptus Mechanicus within the manufactorums originally crafted this servitor to dispose of volatile substances (which are common in firearms manufacturing). These designs are regarded as relatively disposable, and are usually based around the lobotomised bodies of former arsonists and bomb makers. An up-armoured general purpose servitor chassis is fitted with a small limb-mounted shotgun pistol (for destroying explosive devices at close range), a combi-tool, and a pict-recorder. The local Precinct Fortresses have re-purposed the servitor for explosive disposal. When fitted for this purpose the servitor is issued a demolition charge for controlled explosions. While used in the notorious ‘Falls Incident’ which halted laspack production on Synford for nearly a year, the servitor has not fallen out of favour with Calixian Adeptus Arbites. The Contego servitor is slaved to a specialised data-slate with a 200-metre range, which enables the servitor’s controller to use his or her own Tech-Use or Demolition Skills at a distance when attempting to disable explosive devices. There is, however, a -10 penalty to the Skill Test to represent the slightly awkward nature of the controls.
 
 _Source: DH1 Book of Judgement, p. 76_
 
@@ -1555,11 +1589,33 @@ _Source: DW emperorschosen, p. 72_
 
 ### Description
 
-_No description in source._
+Cyber-familiars are semi-intelligent machine versions or cybernetic adaptations of living creatures controlled by a master, loyalty to whom is hardwired in the creature’s brain. Some cyber familiars are created as assistants to serve prominent adepts and the Mechanicus, or merely as amusements for the wealthy, while others are fitted for war with implanted weapon systems and all manner of crude but effective augmetics. Modifications: Any bestial creature of Scrawny Size or less may be upgraded into a cyber-familiar and is subject to the following changes: • The creature gains the Machine (2) trait and +2 Wounds. • The creature’s natural attacks no longer count as Primitive. • Increase the creature’s Strength and Toughness Characteristics each by +5 and decrease Agility by –5. • Very heavily augmented cyber-creatures intended for combat (or with little or no living tissue left), increase their Machine trait to (3 to 5) and gain the Fearless talent. In addition, if their creator wishes, they also lose the Bestial trait. The cyber-creature may also have numerous items of equipment or weaponry implanted within their bodies just as a human can, such as a respirator, auspex or gun (see Cybernetics on page 153 in Dark Heresy). Specific programming or systems that duplicate the effects of pertinent Talents, Skills or Traits to use such devices can be included by means of cortical implantation. If a cyber-familiar ever suffers from a failure of four or more degrees on a Willpower Test or suffers a Critical Hit to the head, there is a 50% chance for its programming to break down catastrophically and a debased form of its organic mind will take over. It then goes mad, savagely and randomly attacking everybody and everything in its path until it is destroyed.
+
+_Source: DH1 The Inquisitor's Handbook, p. 143 (described under “Cyber-Creatures”)_
 
 ### Table notes
 
 - † These costs are in addition to procuring the creature and any extra (DH1 The Inquisitor's Handbook, p. 146)
+
+## Cyber-Creature Upgrade (Fearless)
+
+| Source | Page | Cost | Availability |
+|---|---|---|---|
+| DH1 The Inquisitor's Handbook (as “Fearless”) | 146 | 250 | — |
+
+### Description
+
+_No description in source._
+
+## Cyber-Creature Upgrade (Machine +1)
+
+| Source | Page | Cost | Availability |
+|---|---|---|---|
+| DH1 The Inquisitor's Handbook (as “Per Machine (+1)”) | 146 | 500 | — |
+
+### Description
+
+_No description in source._
 
 ## Daily Prayers
 
@@ -1860,16 +1916,6 @@ Just a step above relief rations, these are generally stowed in tanks or aircraf
 
 _Source: DH1 The Inquisitor's Handbook, p. 184_
 
-## Emplaced 4,000+ 100kg+ Personal
-
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 149 | 1.5 kg | 750 | Average Average |
-
-### Description
-
-_No description in source._
-
 ## Empyrean Brain Mine
 
 | Source | Page | Wt | Availability |
@@ -1972,16 +2018,6 @@ _Source: BC Core Rulebook, p. 173_
 Used by Sanguinary Priests to harvest the gene-seed of fallen comrades, the Exsanguinator is both a sophisticated medical device and close quarters weapon. When a Battle-Brother falls in combat, it is the duty of the Sanguinary Priests to either restore him or safeguard his genetic heritage for future Battle-Brothers, storing it away in the Exsanguinator. An Exsanguinator counts as a Narthecium (see Deathwatch page 173) in all respects. Additionally, in any Mission in which it is used to harvest the gene-seed of a fallen Blood Angel, the Battle-Brother receives bonus +5 Renown. Exsanguinators also count as Astartes combat knives in combat.
 
 _Source: DW firstfounding, p. 103 (described under “Exsanguinator (Blood Angels)”)_
-
-## Fearless
-
-| Source | Page | Cost | Availability |
-|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 146 | 250 | — |
-
-### Description
-
-_No description in source._
 
 ## Feral Healer's Kit
 
@@ -2087,7 +2123,7 @@ _Source: DW emperorschosen, p. 51_
 
 ### Description
 
-This compact piece of apparatus can be worn as a backpack, and will provide (with reasonable accuracy) conf irmation as to whether two pieces of biological residue come from the same person. They are used by the Arbites Verispex teams to prove guilt based upon gene-spoor (hair follicles, skin, etc.) left at crime scenes. While many would-be criminals decry this “evidence” as suspicious at best, Lord Marshal Goreman asserts that the devices are serviced regularly by trained Adeptus Mechanicus personnel. Gene printers are relatively simple devices, and lack the nuanced power of the larger, holy Omnissian constructs stored within the great altar-templums of the Mechanicus. These legendary devices are said to be able to unspool a supplicant’s genome all the way back to ancient Terra, providing a wealth of genetic information about him and his entire line. The gene-printer requires an Ordinary (+20) Tech-Use Test to perform the proper rituals of tek-obeisance. A success will conf irm whether or not two gene-spoor samples placed within the device come from the same person. The machine-spirits of gene-printers are relatively simple, however, and at the GM’s discretion, complex genetic factors (genetic manipulation, twins, xenos tampering, etc.) may interfere with the result.
+This compact piece of apparatus can be worn as a backpack, and will provide (with reasonable accuracy) conf irmation as to whether two pieces of biological residue come from the same person. They are used by the Arbites Verispex teams to prove guilt based upon gene-spoor (hair follicles, skin, etc.) left at crime scenes. While many would-be criminals decry this “evidence” as suspicious at best, Lord Marshal Goreman asserts that the devices are serviced regularly by trained Adeptus Mechanicus personnel. Gene printers are relatively simple devices, and lack the nuanced power of the larger, holy Omnissian constructs stored within the great altar-templums of the Mechanicus. These legendary devices are said to be able to unspool a supplicant’s genome all the way back to ancient Terra, providing a wealth of genetic information about him and his entire line. The gene-printer requires an Ordinary (+20) Tech-Use Test to perform the proper rituals of tek-obeisance. A success will confirm whether or not two gene-spoor samples placed within the device come from the same person. The machine-spirits of gene-printers are relatively simple, however, and at the GM’s discretion, complex genetic factors (genetic manipulation, twins, xenos tampering, etc.) may interfere with the result.
 
 _Source: DH1 Book of Judgement, p. 68_
 
@@ -2099,7 +2135,9 @@ _Source: DH1 Book of Judgement, p. 68_
 
 ### Description
 
-_No description in source._
+Magi of the Mechanicus Biologis working on the water world of Spectoris developed these breathing masks for work in its subsurface processing facilities. They allow the user to filter oxygen from the water, using a synthetic gill system. These filters are somewhat delicate, and require constant immersion lest they dry out and degenerate.
+
+_Source: DH1 The Radical's Handbook, p. 157 (described under “Gill Filter”)_
 
 ## Glimmerstone
 
@@ -2217,10 +2255,9 @@ _Source: RT taucharacterguide, p. 27_
 
 ## Greater
 
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 Disciples of The Dark Gods | 120 | — | 10,000+ | Very Rare |
-| DH1 The Inquisitor's Handbook | 149 | Only 0.5kg | 12,000 | Tech-Priest |
+| Source | Page | Cost | Availability |
+|---|---|---|---|
+| DH1 Disciples of The Dark Gods | 120 | 10,000+ | Very Rare |
 
 ### Description
 
@@ -2390,15 +2427,17 @@ Cased in brass, crawling with chrome-sheathed cables and hissing steam, a holo-p
 
 _Source: DH1 The Inquisitor's Handbook, p. 148_
 
-## Holo-Suit Stryxian Compact
+## Holo-Suit
 
 | Source | Page | Wt | Availability |
 |---|---|---|---|
-| RT intothestorm | 141 | 2 kg | Extremely Rare Extremely Rare |
+| RT intothestorm | 141 | 2 kg | Extremely Rare |
 
 ### Description
 
-_No description in source._
+The so-called “Harlequin” Eldar use a variety of items to disorientate their opponents before bringing about their excruciating deaths. They wear little or no physical armour, instead relying on cowardly Holo-suits to project dozens of distorted illusions of their mocking image as they move. When they fall still, the suits rapidly activate mimicry cells so that the user appears to fade into the surrounding terrain. Holo-suits apply a -20 to all Ballistic and Weapon Skill Tests targeting the user. The user also gains +30 to Concealment Tests if they are stationary, and attempts to target them with Ranged Weapons suffer an additional -20 penalty.
+
+_Source: RT intothestorm, p. 141 (described under “Holo-suit”)_
 
 ## Horn of Chaos
 
@@ -2622,7 +2661,9 @@ _Source: OW Core Rulebook, p. 195_
 
 ### Description
 
-_No description in source._
+Part weapon system and part bionic, the integrated weapons of the Crimson Guard give them a clear advantage over most conventional forces. Each one is linked directly to a Potentia Coil, giving them a near-endless amount of energy to draw from, and allowing these ancient weapons to deliver punishing volleys of fire without pause. Thanks to this type of weapon, the Crimson Guard rarely have to worry about logistical trains or the vagaries of ammunition quality, but as a downside, the weapons are virtually useless when separated from a constant power supply. This means that there is little chance of fallen Venatorius’ weapon being taken and turned against the servants of the Machine God. To use Integrated Weapons the character must have Exotic Weapon Training (Integrated Ranged Weapon) and/or Exotic Weapon Training (Integrated Melee Weapon).
+
+_Source: DH1 The Lathe Worlds, p. 59 (described under “Integrated Weapons”)_
 
 ## Intrusion Spirit
 
@@ -2888,7 +2929,7 @@ _Source: DW honourthechapter, p. 130 (described under “the Lion’s Mane (Disc
 
 ### Description
 
-A simple two-handed cylinder with a salvaged grav-plate generator built in, the lock-punch is designed to quickly disable door locks. The user presses the cylinder against the lock and triggers the plate, which generates a localized maelstrom of gravitic energies that tear the lock (or occasionally the entire door) apart. The user must be wary, however, as the temperamental mechanism may backf ire and throw the user across a room—or into the ceiling. The most common form of the lock-punch is crafted from stolen grav-plating found in long forgotten corridors of Hive Subrique. It is rumoured that the entire Hive was built on the remnants of a Rogue Trader’s vessel, but more level heads point to deep sea pressures as a reason to install grav-plates deep within the Hive’s infrastructure. Using the lock-punch is a Full Round Action. The user must press the device’s barrel against the lock and make a Challenging (+0) Tech-Use Test. Success destroys a lock on a standard door of AP 16 or less (this usually includes thin rockcrete, iron, and steel). Particularly f limsy doors, such as wooden ones, are blown apart in their entirity. Tough doors such as adamantium hatches or ceramite vault doors cannot be affected by the lock-punch. If the user rolls 4 or more Degrees of Failure, the device misf ires and it throws him 2d10 metres away. This deals damage as if he had fallen from the same height, and may have other adverse environmental effects as well (such as if the user is standing on a ledge!). Good and Best Craftsmanship versions throw the user on 5 and 6 Degrees of Failure, respectively. Poor Craftsmanship versions impose a –10 on Tech-Use Tests.
+A simple two-handed cylinder with a salvaged grav-plate generator built in, the lock-punch is designed to quickly disable door locks. The user presses the cylinder against the lock and triggers the plate, which generates a localized maelstrom of gravitic energies that tear the lock (or occasionally the entire door) apart. The user must be wary, however, as the temperamental mechanism may backf ire and throw the user across a room—or into the ceiling. The most common form of the lock-punch is crafted from stolen grav-plating found in long forgotten corridors of Hive Subrique. It is rumoured that the entire Hive was built on the remnants of a Rogue Trader’s vessel, but more level heads point to deep sea pressures as a reason to install grav-plates deep within the Hive’s infrastructure. Using the lock-punch is a Full Round Action. The user must press the device’s barrel against the lock and make a Challenging (+0) Tech-Use Test. Success destroys a lock on a standard door of AP 16 or less (this usually includes thin rockcrete, iron, and steel). Particularly flimsy doors, such as wooden ones, are blown apart in their entirity. Tough doors such as adamantium hatches or ceramite vault doors cannot be affected by the lock-punch. If the user rolls 4 or more Degrees of Failure, the device misf ires and it throws him 2d10 metres away. This deals damage as if he had fallen from the same height, and may have other adverse environmental effects as well (such as if the user is standing on a ledge!). Good and Best Craftsmanship versions throw the user on 5 and 6 Degrees of Failure, respectively. Poor Craftsmanship versions impose a –10 on Tech-Use Tests.
 
 _Source: DH1 Book of Judgement, p. 68_
 
@@ -2912,7 +2953,7 @@ _Source: DH1 The Inquisitor's Handbook, p. 184_
 
 ### Description
 
-These are bounties placed on the head of notorious criminals by Lord Marshal Goreman himself. Although such documents are unpopular with the Arbites, they recognise that even they, from time to time, need assistance in tracking down particularly elusive criminals. The introduction of these cartas has created a vast class of interplanetary bounty hunters, who travel from world to world in search of the Imperium’s foes. These warrants can be a Calixian Judge’s nightmare, so complex are the conf licting jurisdictions involved. However, on rugged frontier worlds, they are the readiest form of justice available. The right to pursue Calixan Cartas Sanguine can be purchased on certain worlds. The bearer of such a carta is permitted under Imperial law to travel from world to world in pursuit of the individual named in the document, and to carry such weapons as are locally permitted on any Imperial world to facilitate his capture. The precise cost, terms, and effect of each carta, together with the details of the issuing authority, should be determined by the GM. Cartas Sanguine have an availability of Rare on most worlds, and should cost at least 100 Thrones, even for a simple bounty. Once the terms of the Calixian Carta are met, however, the hunter is entitled to redeem the carta for ten times its original value. The Lord Marshal’s Carta Sanguine serve as a “Calixian Most Wanted” for many bounty hunters. The list (and attendant crimes) fills nearly four thousand pages of carefully illuminated text. These books are available for reference on many worlds, but the distribution of such is left to the local authorities.
+These are bounties placed on the head of notorious criminals by Lord Marshal Goreman himself. Although such documents are unpopular with the Arbites, they recognise that even they, from time to time, need assistance in tracking down particularly elusive criminals. The introduction of these cartas has created a vast class of interplanetary bounty hunters, who travel from world to world in search of the Imperium’s foes. These warrants can be a Calixian Judge’s nightmare, so complex are the conflicting jurisdictions involved. However, on rugged frontier worlds, they are the readiest form of justice available. The right to pursue Calixan Cartas Sanguine can be purchased on certain worlds. The bearer of such a carta is permitted under Imperial law to travel from world to world in pursuit of the individual named in the document, and to carry such weapons as are locally permitted on any Imperial world to facilitate his capture. The precise cost, terms, and effect of each carta, together with the details of the issuing authority, should be determined by the GM. Cartas Sanguine have an availability of Rare on most worlds, and should cost at least 100 Thrones, even for a simple bounty. Once the terms of the Calixian Carta are met, however, the hunter is entitled to redeem the carta for ten times its original value. The Lord Marshal’s Carta Sanguine serve as a “Calixian Most Wanted” for many bounty hunters. The list (and attendant crimes) fills nearly four thousand pages of carefully illuminated text. These books are available for reference on many worlds, but the distribution of such is left to the local authorities.
 
 _Source: DH1 Book of Judgement, p. 68_
 
@@ -2993,7 +3034,7 @@ _Source: DH1 Book of Judgement, p. 68_
 
 ### Description
 
-The Magnetic Harness f inds use on many Calixian worlds where Hive structures and readily abundant metal surfaces are not common occurances, or where an Arbitrator must operate alone. The multiple magnets can either be used as simple surfaces, or as magnetic field generators of their own. The first of their type were simple metal plates, strapped to the arms, legs, and torso of the Arbitrators of Iocanthos, but the system has long since been refined by Calixian Tech-Adepts. Each magnetic plate can be activated and de-activated individually, holding a weapon, piece of equipment, or even a suspect to the plate. Simple taps on the center of the plate set the device to release when pressure is applied, or to hold until the Arbitrator inputs a command sequence. An Arbitrator with a magnetic harness is treated as having the Quick Draw Talent, usable on any object stored on his magnetic harness. In addition, if an Arbitrator has the Quick Draw Talent he may also stow equipment weapons as a Free Action.
+The Magnetic Harness finds use on many Calixian worlds where Hive structures and readily abundant metal surfaces are not common occurances, or where an Arbitrator must operate alone. The multiple magnets can either be used as simple surfaces, or as magnetic field generators of their own. The first of their type were simple metal plates, strapped to the arms, legs, and torso of the Arbitrators of Iocanthos, but the system has long since been refined by Calixian Tech-Adepts. Each magnetic plate can be activated and de-activated individually, holding a weapon, piece of equipment, or even a suspect to the plate. Simple taps on the center of the plate set the device to release when pressure is applied, or to hold until the Arbitrator inputs a command sequence. An Arbitrator with a magnetic harness is treated as having the Quick Draw Talent, usable on any object stored on his magnetic harness. In addition, if an Arbitrator has the Quick Draw Talent he may also stow equipment weapons as a Free Action.
 
 _Source: DH1 Book of Judgement, p. 69_
 
@@ -3268,6 +3309,18 @@ Amongst those who regularly wander into ancient ruins, time-lost cities, and oth
 
 _Source: RT Stars of Inequity, p. 95_
 
+## Ministorum Choir Drone
+
+| Source | Page | Cost | Availability |
+|---|---|---|---|
+| DH1 Blood of Martyrs | 125 | 1,000 | Rare |
+
+### Description
+
+A light-weight form of servitor drone, choir drones are found in cathedrals and Shrine Worlds across the Imperium. Most are conf igured to sing (in some extreme cases only a single note) and then gathered into choirs numbering anywhere from a few dozen to a thousand or more. Other Ministorum drones may be set to repeat a sacred chant or prayer over and over, swing incense censers, turn prayer wheels, wave prayer flags, or play an instrument (such as blowing a sacred horn or beating on a drum).
+
+_Source: DH1 Blood of Martyrs, p. 124 (described under “Ministorum Choir Drone”)_
+
 ## More Shooty
 
 | Source | Page | Wt | Availability |
@@ -3345,13 +3398,25 @@ _Source: BC Tome of Decay, p. 48_
 
 | Source | Page | Wt | Cost | Availability |
 |---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 149 | 0.5 kg | 1,500 | Tech-Priest |
+| DH1 The Inquisitor's Handbook | 149 | 0.5 kg | 1,500 | Tech-Priest Only |
 
 ### Description
 
 One of the ancient names given to the skull and cog wheel symbol of the Adeptus Mechanicus, the Opus Machina is known throughout the Imperium and is as sacred to the servants of the Omnissiah as is the Aquila is to the Ecclesiarchy. The versions presented here are no simple symbols, but contain broadcasted code-ciphers and data-djinn to proclaim their master’s worth to those that are pure enough to hear. As long as the character knows how to employ it properly— that is, has the Common Lore (Machine Cult) skill—the bearer of this symbol gains a +10 bonus on all Fellowship Tests concerning tech-priests and followers of the Machine God.
 
 _Source: DH1 The Inquisitor's Handbook, p. 149_
+
+## Opus Machina (Greater)
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook (as “Greater”) | 149 | 0.5 kg | 12,000 | Tech-Priest Only |
+
+### Description
+
+This devices functions as a standard Opus Machina, but it also carries numerous code ciphers, over-ride decrypts, and effector fields, making it the equivalent of a set of multikeys (see page 151 of Dark Heresy), granting a +10 bonus on Security Tests made to disable alarms and commune with machine-spirits.
+
+_Source: DH1 The Inquisitor's Handbook, p. 149 (described under “Greater Icon of Passage”)_
 
 ## Orphean Key
 
@@ -3425,16 +3490,6 @@ Although most heretics are executed out of hand, and some are made into arco-fla
 
 _Source: DH1 Blood of Martyrs, p. 125_
 
-## Per Machine (+1)
-
-| Source | Page | Cost | Availability |
-|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 146 | 500 | — |
-
-### Description
-
-_No description in source._
-
 ## Perinetus-Pattern Servo-Harness
 
 | Source | Page | Cost | Availability |
@@ -3479,7 +3534,7 @@ _Source: DH1 The Radical's Handbook, p. 158_
 
 ### Description
 
-Scintilla’s Arbites make extensive use of magnetic latches and holsters to carry their gear and secure prisoners. To help foil their operations, certain factions of the Kasballica have invested in devices called pinners. These coil-generators emit a charged f luctuating mag-field. Though it does not magnetically charge items itself, it greatly amplif ies the power of existing magnets. Once activated, the device affects all magnetic devices within 30 metres for 2d10 Rounds, supercharging them. Any attempt to separate the magnet from the surface they are attached to requires a Hellish (–60) Strength Test. Good and Best Craftsmanship versions increase the radius by 5 metres and 10 metres, respectively. Poor Craftsmanship versions decrease the radius by 10 metres.
+Scintilla’s Arbites make extensive use of magnetic latches and holsters to carry their gear and secure prisoners. To help foil their operations, certain factions of the Kasballica have invested in devices called pinners. These coil-generators emit a charged fluctuating mag-field. Though it does not magnetically charge items itself, it greatly amplif ies the power of existing magnets. Once activated, the device affects all magnetic devices within 30 metres for 2d10 Rounds, supercharging them. Any attempt to separate the magnet from the surface they are attached to requires a Hellish (–60) Strength Test. Good and Best Craftsmanship versions increase the radius by 5 metres and 10 metres, respectively. Poor Craftsmanship versions decrease the radius by 10 metres.
 
 _Source: DH1 Book of Judgement, p. 69_
 
@@ -3636,7 +3691,9 @@ _No description in source._
 
 ### Description
 
-_No description in source._
+A psy-bonded (or psyber) familiar is a living creature bonded to its master by arcane technology. Interface circuitry in both familiar and master (called a psyber-lure) allows the creature to be directly and precisely controlled, with the master having access to the sensory experiences of the creature and able to give it instantaneous commands at great distance. Owing to the idiosyncrasies of the little understood technology, usually only small non-sapient creatures can become psy-bonded. The creature must begin with both the Bestial trait and a size of Scrawny or less. The range at which a character can influence a psy-bonded creature is equal to their Willpower Bonus in kilometres, although local conditions might limit this drastically. A creature may be given both the Cyber and Psy-Boned upgrades. The cost of this implant is included in the cost of the familiar but note that the character will need to follow the rules for attaching implants (see page 153 of Dark Heresy). Modifications: Increase the psy-bonded creature’s Intelligence and Willpower Characteristics each by +5. Also, the familiar gains +1 Wound. Special: A character with a Psy Rating of 2 or more treats their Psyber-familiar as a Psy-Focus and can extend the effects of their relevant psychic abilities to affect their psyber-familiars by increasing the target number of the power in question by +2.
+
+_Source: DH1 The Inquisitor's Handbook, p. 144 (described under “Psy-Bonded Familiar”)_
 
 ### Table notes
 
@@ -3650,7 +3707,9 @@ _No description in source._
 
 ### Description
 
-_No description in source._
+A psy-bonded (or psyber) familiar is a living creature bonded to its master by arcane technology. Interface circuitry in both familiar and master (called a psyber-lure) allows the creature to be directly and precisely controlled, with the master having access to the sensory experiences of the creature and able to give it instantaneous commands at great distance. Owing to the idiosyncrasies of the little understood technology, usually only small non-sapient creatures can become psy-bonded. The creature must begin with both the Bestial trait and a size of Scrawny or less. The range at which a character can influence a psy-bonded creature is equal to their Willpower Bonus in kilometres, although local conditions might limit this drastically. A creature may be given both the Cyber and Psy-Boned upgrades. The cost of this implant is included in the cost of the familiar but note that the character will need to follow the rules for attaching implants (see page 153 of Dark Heresy). Modifications: Increase the psy-bonded creature’s Intelligence and Willpower Characteristics each by +5. Also, the familiar gains +1 Wound. Special: A character with a Psy Rating of 2 or more treats their Psyber-familiar as a Psy-Focus and can extend the effects of their relevant psychic abilities to affect their psyber-familiars by increasing the target number of the power in question by +2.
+
+_Source: DH1 The Inquisitor's Handbook, p. 144 (described under “Psy-Bonded Familiar”)_
 
 ## Psybernetics
 
@@ -3951,6 +4010,18 @@ A truly ancient design and a relic of the sacred STC, the Selenite pattern is pe
 
 _Source: DH1 The Inquisitor's Handbook, p. 166 (described under “Selenite Pattern Heavy Duty Void Suit”)_
 
+## Selenite Void Suit (with Impellor)
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook (as “with Impellor”) | 166 | +5kg | +200 | Scarce |
+
+### Description
+
+Some Selenite suits are fitted with impellor units, allowing the wearer to propel themselves through open space in zero or reduced gravity conditions with a Movement of 6 (they are not powerful enough to use in a normal gravity environment, however).
+
+_Source: DH1 The Inquisitor's Handbook, p. 166_
+
 ## Self-Flagellants
 
 | Source | Page | Cost | Availability |
@@ -4026,7 +4097,7 @@ _Source: OW Shield of Humanity, p. 132_
 
 ### Description
 
-Not all Enforcer cadres have access to the meticulouslyengineered Cyber-mastiffs or grapplehawks of the Arbites. Less well-funded law enforcement agencies will often utilise more shoddily constructed cyber-familiars to carry out similar duties. Servohunter’s are classic examples: these small, comparatively simplistic familiars are an inferior local variant upon a servo-skull, tasked with the exploration of a f ixed location, and the identif ication of any potential targets within. Popular amongst the Enforcers of the worlds of the Malfi sub-sector, servo-hunters are traditionally encased within the skulls of faithful hunting hounds, as the deceased animal’s spirit is said to ensure that the drone’s rudimentary logicengine remains loyal and f ierce. A servo-hunter, when activated and released, will f loat silently on tiny lift-motor suspensors and begin to search a nominated area for any targets which match preset parameters (usually human-sized heat sources). When these are located, it will usually provide its handler with some audible alarm, and will remain alongside the target, sounding the alarm, until deactivated. The servo-hunter can also be used to patrol an area for intruders, or simply alert the controller if anyone approaches. A servo-hunter is a primitive servo-skull used by enforcers and bounty hunters. It only has a single function, and that is to search a given location until it f inds a target; at this point it will signal its master. It will continue to hover alongside the located target, signalling, until ordered to stop.
+Not all Enforcer cadres have access to the meticulouslyengineered Cyber-mastiffs or grapplehawks of the Arbites. Less well-funded law enforcement agencies will often utilise more shoddily constructed cyber-familiars to carry out similar duties. Servohunter’s are classic examples: these small, comparatively simplistic familiars are an inferior local variant upon a servo-skull, tasked with the exploration of a fixed location, and the identif ication of any potential targets within. Popular amongst the Enforcers of the worlds of the Malfi sub-sector, servo-hunters are traditionally encased within the skulls of faithful hunting hounds, as the deceased animal’s spirit is said to ensure that the drone’s rudimentary logicengine remains loyal and fierce. A servo-hunter, when activated and released, will float silently on tiny lift-motor suspensors and begin to search a nominated area for any targets which match preset parameters (usually human-sized heat sources). When these are located, it will usually provide its handler with some audible alarm, and will remain alongside the target, sounding the alarm, until deactivated. The servo-hunter can also be used to patrol an area for intruders, or simply alert the controller if anyone approaches. A servo-hunter is a primitive servo-skull used by enforcers and bounty hunters. It only has a single function, and that is to search a given location until it finds a target; at this point it will signal its master. It will continue to hover alongside the located target, signalling, until ordered to stop.
 
 _Source: DH1 Book of Judgement, p. 77_
 
@@ -4488,6 +4559,18 @@ These heavy gauntlets were worn by Captain Allerox in the purging of Hive Greyre
 
 _Source: DW ritesofbattle, p. 158 (described under “Strikers of Allerox (Imperial Fists)”)_
 
+## Stryxian Compact
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT intothestorm | 141 | — | Extremely Rare |
+
+### Description
+
+This elaborate document, written in alien characters upon unidentifiable xenohide vellum, is a trade agreement signifying the bearer as a (somewhat) trusted trading partner of the nomadic Stryxis. Normally found in the possession of only the most unscrupulous Rogue Traders, the bearer of a Styxian Compact receives a +20 Bonus on all Interaction Skill Tests when dealing with the Stryxis. Though each Compact is supposedly issued only to specific humans who have earned the trust of the race, the Stryxis care little about the identity of the bearer, respecting the terms of the Compact regardless of who presents it.
+
+_Source: RT intothestorm, p. 141 (described under “Stryxian Compact”)_
+
 ## Subrique-Pattern Grapplehawk
 
 | Source | Page | Cost | Availability |
@@ -4496,7 +4579,7 @@ _Source: DW ritesofbattle, p. 158 (described under “Strikers of Allerox (Imper
 
 ### Description
 
-Rarely used outside the Arbites, these exotic cyber-familiars take the form of elegant shining steel hawks. Their glittering crania contain the transplanted instincts of avians trained to seize moving targets without damaging them. These instincts, transferred to mechanical constructs f itted with powerful suspensors and talons capable of tearing through cast-iron, enable Arbites handlers to arrest suspects quickly (if brutally) on the streets of the Calixian Hives. Designed to be carried on the hip, or to perch elsewhere on the handler’s armour, the Subrique-pattern Grapplehawk can be deployed quickly in pursuit of a criminal. This well constructed Calixian variant of the arch-design is known to be somewhat lighter than many other types, and the built-in shock talons make use of speed rather than brute carrying strength.
+Rarely used outside the Arbites, these exotic cyber-familiars take the form of elegant shining steel hawks. Their glittering crania contain the transplanted instincts of avians trained to seize moving targets without damaging them. These instincts, transferred to mechanical constructs fitted with powerful suspensors and talons capable of tearing through cast-iron, enable Arbites handlers to arrest suspects quickly (if brutally) on the streets of the Calixian Hives. Designed to be carried on the hip, or to perch elsewhere on the handler’s armour, the Subrique-pattern Grapplehawk can be deployed quickly in pursuit of a criminal. This well constructed Calixian variant of the arch-design is known to be somewhat lighter than many other types, and the built-in shock talons make use of speed rather than brute carrying strength.
 
 _Source: DH1 Book of Judgement, p. 74_
 
@@ -4508,7 +4591,7 @@ _Source: DH1 Book of Judgement, p. 74_
 
 ### Description
 
-This variant of the Cyber-mastiffs crafted in the bowels of Hive Subrique makes use of the rare chemicals contained in Landunders oceans. Used to translate airborne particles into quantif iable data, the chemical ‘sniffers’ make the Bloodhound optimised for scent-based tracking roles. While many Cybermastiffs have some tracking ability, the programming and routines implanted within the Bloodhounds are trained by some of the f inest handlers available in the sector. Once implanted in a light Cyber-mastiff chassis, the animal instinct and repetitive training is linked to some of the most sophisticated olfactory sensors available in the sector (and some claim the Imperium). This formidable equipment suite is combined with an insidiously effective training regimen, which electrically stimulates the cogitator’s cortical centres upon completion of a successful ‘find.’ This practice causes the Bloodhound to become obsessive and tireless in its duties; the creatures have been rumoured to track targets for hundreds of miles without sleep or rest, although this may be a tall tale used to intimidate criminals into submission.
+This variant of the Cyber-mastiffs crafted in the bowels of Hive Subrique makes use of the rare chemicals contained in Landunders oceans. Used to translate airborne particles into quantif iable data, the chemical ‘sniffers’ make the Bloodhound optimised for scent-based tracking roles. While many Cybermastiffs have some tracking ability, the programming and routines implanted within the Bloodhounds are trained by some of the finest handlers available in the sector. Once implanted in a light Cyber-mastiff chassis, the animal instinct and repetitive training is linked to some of the most sophisticated olfactory sensors available in the sector (and some claim the Imperium). This formidable equipment suite is combined with an insidiously effective training regimen, which electrically stimulates the cogitator’s cortical centres upon completion of a successful ‘find.’ This practice causes the Bloodhound to become obsessive and tireless in its duties; the creatures have been rumoured to track targets for hundreds of miles without sleep or rest, although this may be a tall tale used to intimidate criminals into submission.
 
 _Source: DH1 Book of Judgement, p. 75_
 
@@ -4520,7 +4603,7 @@ _Source: DH1 Book of Judgement, p. 75_
 
 ### Description
 
-This heavy duty Cyber-mastiff is most often employed by the Calixian Arbites, custom designed at the commission of Lord Marshal Goreman’s predecessors by the Adeptus Mechanicus within Hive Subrique. The beast is carefully crafted as a true terror weapon, a massively built and heavily-armoured steel construct of considerable bulk. Equipped with sub-sonic voxhailers that continually emit a selection of low frequency vocalisations designed to trigger fear in the local population where they are deployed, this model f inds frequent use during intense riots. Capable of shrugging off most small arms f ire, and of bringing down even large groups of well-armed opponents, the Bullpups tend to be used as a final weapon to launch at their foes preventing a civil uprising from turning into a civil war. Bullpups are equipped with shock jaws which can also double as chainblade weapons. The construct also has magnetic locking feet and jaws which enable the creature to lock on to a target and hold it in place.
+This heavy duty Cyber-mastiff is most often employed by the Calixian Arbites, custom designed at the commission of Lord Marshal Goreman’s predecessors by the Adeptus Mechanicus within Hive Subrique. The beast is carefully crafted as a true terror weapon, a massively built and heavily-armoured steel construct of considerable bulk. Equipped with sub-sonic voxhailers that continually emit a selection of low frequency vocalisations designed to trigger fear in the local population where they are deployed, this model finds frequent use during intense riots. Capable of shrugging off most small arms fire, and of bringing down even large groups of well-armed opponents, the Bullpups tend to be used as a final weapon to launch at their foes preventing a civil uprising from turning into a civil war. Bullpups are equipped with shock jaws which can also double as chainblade weapons. The construct also has magnetic locking feet and jaws which enable the creature to lock on to a target and hold it in place.
 
 _Source: DH1 Book of Judgement, p. 74_
 
@@ -4632,38 +4715,17 @@ The sorcerers of Tarnor dare not speak and shield their faces, as well as their 
 
 _Source: BC Tome of Fate, p. 43_
 
-## Tempest Bolt Shell
+## Tempest Bolt Shells
 
 | Source | Page | Wt | Cost | Availability |
 |---|---|---|---|---|
-| DH1 The Inquisitor's Handbook (as “Tempest Bolt Shells”) | 149 | Only — | 250ea | Very Rare |
-| RT Core Rulebook (as “Tempest Bolt Shells”) | 136 | — | — | Near Unique |
-| OW Core Rulebook | 194 | — | — | Near Unique |
-| DH2 Core Rulebook (as “Tempest Bolt Shells”) | 167 | — | — | Near Unique |
+| DH1 The Inquisitor's Handbook | 149 | — | 250ea | Very Rare |
 
 ### Description
 
 Tempest bolts shells are manufactured in one place only, Mars, the only world capable of exploiting the rare and potent technology needed to produce such arms. Tempest shells contain a powerful miniaturised plasma-shock generator that releases a pulse of electromagnetic and thermal energy as the shell detonates. Quantities of Tempest shells are held in the armouries of the Magos Militant of the Lathes and used to equip the tech-priest Destructor Covenants sent out to destroy hereteks and other rogue elements, as they are particularly effective at destroying corrupted or abominable machines. Effects: Change the weapon’s Damage class from X to E. The weapon also gains the Shock quality. Weapons: Bolt pistols, boltguns and heavy bolters.
 
 _Source: DH1 The Inquisitor's Handbook, p. 149 (described under “Tempest Bolt Shells (Ammo)”)_
-
-#### Rogue Trader
-
-The mass-reactive explosive bolt shell is among the deadliest kind of round in the Imperial arsenal. Tempest bolt shells are perhaps the rarest variety, manufactured only in the temples of Mars. They contain a powerful miniaturised plasma-shock generator that releases a pulse of electromagnetic and thermal energy as the shell detonates. They are particularly effective against machine targets, but obtaining them from the Machine Cult is a nigh-impossible task. Effect: Change the weapon’s damage class to Energy and the weapon gains the Shock quality. The weapon adds 3 Damage when used against a target with the Machine Trait. Used With: Bolt pistols, bolters, and heavy bolters.
-
-_Source: RT Core Rulebook, p. 138_
-
-#### Only War
-
-Tempest bolt shells are perhaps the rarest variety, manufactured only in the temples of Mars. They contain a powerful miniaturised plasma-shock generator that releases a pulse of electromagnetic and thermal energy as the shell detonates. They are particularly effective against machine targets, but obtaining them from the Machine Cult is a nigh-impossible task. Effect: Change the weapon’s Damage class to Energy and the weapon gains the Shock Quality. The weapon adds 3 Damage when used against a target with the Machine Trait. Used With: Bolt pistols, boltguns, and heavy bolters.
-
-_Source: OW Core Rulebook, p. 195_
-
-#### Dark Heresy (2nd ed.)
-
-Tempest bolt shells are perhaps the rarest variety of bolt round, manufactured only in the temples of Mars. Each contains a powerful miniaturised plasma-shock generator that releases a pulse of electromagnetic and thermal energy as the shell detonates. They are particularly effective against machine targets, but obtaining them from the Machine Cult is a nigh-impossible task. Effect: Tempest bolt shells change the weapon’s damage type to Energy and grant it the Shocking quality. They also add 3 to the weapon’s damage against targets with the Machine trait. Used With: Bolt pistols, boltguns, and heavy bolters.
-
-_Source: DH2 Core Rulebook, p. 167_
 
 ## Tent
 
@@ -4865,7 +4927,9 @@ _Source: RT faithandcoin, p. 102_
 
 ### Description
 
-_No description in source._
+Said to be rendered from a proscription laid down by the warrior-saint Drusus himself during the war-torn days of the Angevin Crusade, this incense—a mixture of myrrh, camphor, verdigris and the crushed blossoms of the rare Iocathine rose—is prepared ritually in the vaults of the Cathedral of Illumination in Hive Tarsus and is renowned for its powerful purifying effect. Highly valued by the faithful, Drusine incense is used in high masses and ceremonies of import across the Calixis Sector, and the Holy Ordos know that folk tales of the incense’s ability to ward-off evil hold more than a grain of truth. Drusine incense is a coarse reddish-gold crystalline powder burned in a self-heating metal censer suspended on chains called a thurible. The incense burned and dispersed in this creates a cloud up to three metres across. Within this cloud, characters with 10 or less Corruption Points are immune to the effects of the Daemonic Presence special rule. A single portion of incense burns for 1d10+20 minutes.
+
+_Source: DH1 The Inquisitor's Handbook, p. 194 (from the surrounding text; the book gives this item no description of its own)_
 
 ## Tool Kit
 
@@ -5052,7 +5116,7 @@ _Source: BC Tome of Blood, p. 46_
 
 ### Description
 
-The outer walls of hive cities are often nightmarish drops that can see an unfortunate buffeted by howling winds and toxic gas emissions before falling for kilometres and smashing to death on their armoured f lanks. However, the very inhospitable nature of this environment can prove appealing, as it can often provide an unexpected means of access to restricted areas. The need to operate on a hive’s outer shell gave rise to the invention of the spindle-set. Originally said to have been invented by menial tech-wights of the Vertical Hives of far-distant Hilraxis, the design travelled to the Calixis Sector with a succession of Chartist Captains. Currently, tech-wight menials and Reclaimators produce varying versions of spindle sets in several different hives. These devices have proven particularly popular on Ambulon (given that the entire hive exists on a mobile shell hundreds of metres above the ground) and Sibellus. They have not caught on in Hive Tarsus, on the other hand, as the burning desert sun heats the outer shell of the hive to unbearable levels. Spindle sets consist of heavy, reinforced gloves and boots, connected with feed-lines and power leads to a central unit worn on the user’s back. The gloves and boot toes have blunt plates attached to them—powerful electro-magnets, activating when pressed against metal surfaces and deactivating when pulled from the attached surface in a specific fashion. In addition, the plates can detach from the spindle set, allowing the wearer to lower himself on adamantium-weave monoline. Anywhere from one to all four of the plates (both hands and feet) can detach in this manner. This device allows the user to climb any ferromagnetic surfaces (such as most iron alloys) without using the Climb Skill at 25 percent of their standard speed, even upside down. Unfortunately, the clanking of metal on metal, however soft, does impose a –5 penalty to any Silent Move Tests. By detaching from the magnetic plates, the user can also lower himself up to 50 metres. Good Craftsmanship versions of spindle sets have inbuilt compressor launchers that allow the user to f ire the magnetic plates at distant surfaces and pull himself in. This is a Half Action requiring a Challenging (+0) Ballistic Skill Test, although in the case of particularly large targets (such as a wall) the GM can grant a size modif ier or waive the Test entirely. Best Craftsmanship versions use monof ibre hairs on the plates that burrow into surfaces, allowing the user to climb any surface. Poor Craftsmanship versions do not have detachable plates or monoline at all.
+The outer walls of hive cities are often nightmarish drops that can see an unfortunate buffeted by howling winds and toxic gas emissions before falling for kilometres and smashing to death on their armoured flanks. However, the very inhospitable nature of this environment can prove appealing, as it can often provide an unexpected means of access to restricted areas. The need to operate on a hive’s outer shell gave rise to the invention of the spindle-set. Originally said to have been invented by menial tech-wights of the Vertical Hives of far-distant Hilraxis, the design travelled to the Calixis Sector with a succession of Chartist Captains. Currently, tech-wight menials and Reclaimators produce varying versions of spindle sets in several different hives. These devices have proven particularly popular on Ambulon (given that the entire hive exists on a mobile shell hundreds of metres above the ground) and Sibellus. They have not caught on in Hive Tarsus, on the other hand, as the burning desert sun heats the outer shell of the hive to unbearable levels. Spindle sets consist of heavy, reinforced gloves and boots, connected with feed-lines and power leads to a central unit worn on the user’s back. The gloves and boot toes have blunt plates attached to them—powerful electro-magnets, activating when pressed against metal surfaces and deactivating when pulled from the attached surface in a specific fashion. In addition, the plates can detach from the spindle set, allowing the wearer to lower himself on adamantium-weave monoline. Anywhere from one to all four of the plates (both hands and feet) can detach in this manner. This device allows the user to climb any ferromagnetic surfaces (such as most iron alloys) without using the Climb Skill at 25 percent of their standard speed, even upside down. Unfortunately, the clanking of metal on metal, however soft, does impose a –5 penalty to any Silent Move Tests. By detaching from the magnetic plates, the user can also lower himself up to 50 metres. Good Craftsmanship versions of spindle sets have inbuilt compressor launchers that allow the user to fire the magnetic plates at distant surfaces and pull himself in. This is a Half Action requiring a Challenging (+0) Ballistic Skill Test, although in the case of particularly large targets (such as a wall) the GM can grant a size modif ier or waive the Test entirely. Best Craftsmanship versions use monof ibre hairs on the plates that burrow into surfaces, allowing the user to climb any surface. Poor Craftsmanship versions do not have detachable plates or monoline at all.
 
 _Source: DH1 Book of Judgement, p. 69_
 
@@ -5199,7 +5263,7 @@ _Source: DH1 The Radical's Handbook, p. 159_
 
 ### Description
 
-Much in demand amongst the secretive Kasballica crime lords, these energy f ields create a shimmering dome of force which sound and light do not penetrate. These f ields are used to obfuscate their users from the prying eyes of Arbites and Enforcers alike, the better to smoothly affect the lucrative transactions these underworld lords and ladies thrive upon. A privacy field generates a dome off lickering blue light with a ten-foot radius that cannot be seen through or eavesdropped upon. The field offers no physical protection whatsoever, other than visual cover. Each is unique, usually mounted in a small handled case or on a Servo-Skull.
+Much in demand amongst the secretive Kasballica crime lords, these energy fields create a shimmering dome of force which sound and light do not penetrate. These fields are used to obfuscate their users from the prying eyes of Arbites and Enforcers alike, the better to smoothly affect the lucrative transactions these underworld lords and ladies thrive upon. A privacy field generates a dome of flickering blue light with a ten-foot radius that cannot be seen through or eavesdropped upon. The field offers no physical protection whatsoever, other than visual cover. Each is unique, usually mounted in a small handled case or on a Servo-Skull.
 
 _Source: DH1 Book of Judgement, p. 70_
 
@@ -5259,7 +5323,9 @@ _Source: DH1 Disciples of The Dark Gods, p. 120_
 
 ### Description
 
-_No description in source._
+Rogue Traders are known for the extreme nature of their lives, from risky smuggling runs to facing down alien warfleets to closed-room deals for the fate of entire star systems, but even they would cringe from using these archeotech mechanisms. Warp Jump Packs come under a variety of names and in a multitude of shapes, but are usually worn as a backpack under heavy clothing or a cloak. No sane person would deliberately use one unless it was an emergency of the direst sort, for these packs allow the user to make short teleports (usually no more than several hundred meters) through the Warp, unprotected
+
+_Source: RT intothestorm, p. 141 (described under “Teleportation Pack”)_
 
 ## Weapon Charm
 
@@ -5356,16 +5422,6 @@ _Source: DW firstfounding, p. 105 (described under “Wings of the Raven (Raven 
 This set of stylised black pinions was worn by Librarian Tyrannus, one mounted upon each shoulder pauldron. The exact relevance of the wings remains a mystery, for the Knights of the Raven are a notoriously secretive Chapter, but some in the Deathwatch hold them to relate to the culture from which the Chapter recruits. Regardless of the truth, the wings afforded the Librarian a dark and sinister aspect, which was often made all the more intense when his prodigious psychic powers were called into play. There are several accounts of Librarian Tyrannus facing large numbers of primitive warriors upon the benighted worlds of the Jericho Reach and reducing them to gibbering wrecks, his form exaggerated by his powers so that he came to resemble, even to nearby Battle-Brothers, some dark and terrible being from pre-history. At the time of the infiltration of Watch Fortress Erioch, Librarian Tyrannus was engaged upon a training mission within the Hunting Grounds, the vast training decks of the facility, and not wearing his distinctive wings. It was only much later that they were recovered from his sleeping cell along with the remainder of his few personal effects. The Knights of the Raven were informed of the loss of the Librarian, but as yet no reply has been forthcoming. Until such time as the Knights of the Raven request the return of the Wings of Tyrannus, they remain at Watch Fortress Erioch, a powerful relic often borne into battle by those Librarians of a similarly fearsome nature as Brother Tyrannus. When performing a Charge with this Astartes Jump Pack, all attacks made by the Battle-Brother gain the Concussive Quality. In addition, when performing a Charge using the Wings of Tyrannus, a Battle-Brother filling an Offensive Role in an active Heroic Legacy gains the Fear trait with a rating equal to the Degrees of Success attained on the Pilot (Personal) Test.
 
 _Source: DW emperorschosen, p. 64_
-
-## with Impellor
-
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 166 | +5kg | +200 | Scarce |
-
-### Description
-
-_No description in source._
 
 ## Zamarkand Rose
 

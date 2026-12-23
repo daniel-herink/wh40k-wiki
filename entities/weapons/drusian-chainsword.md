@@ -23,7 +23,7 @@ class: ["Melee"]
 
 Manufactured by a variety of forge worlds, these popular weapons are a familiar sight throughout the edges of the sector where memories of Saint Drusus burn brightly. On Drusus Day, many shrines are crowded with multitudes of followers, raising their chainswords (or mock replicas for the poor or young) in the air in honour of his works and sacrifice. For those who seek to continue the crusade in the Expanse, the common weapon pattern uses a curved cutlass-like blade. Most are a holy silver in colour, and favour a large spiked basket-guard to better smite the unclean xenos.
 
-_Source: RT intothestorm, p. 123 (described under “Drusian“crusader” Chainswo Rd”)_
+_Source: RT intothestorm, p. 123 (described under “Drusian“crusader” Chainsword”)_
 
 ## Category notes
 

@@ -3,9 +3,9 @@ title: "Aux GL"
 slug: aux-gl
 type: weapon
 created: 2026-12-18
-updated: 2026-12-21
+updated: 2026-12-22
 lines: [dh1]
-tags: [weapon, line-dh1, no-description]
+tags: [weapon, line-dh1]
 sources:
   - "dh1/dh1-the-inquisitor-s-handbook p178"
 class: ["Basic"]
@@ -21,7 +21,11 @@ class: ["Basic"]
 
 ## Description
 
-_No description in source._
+**Class:** Basic (Launcher)
+
+A small single-shot version of the regular grenade launcher fitted onto another ranged weapon such as a lasgun, allowing the user to either fire a single grenade instead of firing as normal. The added weight and cumbersome nature means that most users rarely bother to reload the launcher once it is expended. An auxiliary grenade launcher can be fitted to any basic weapon adding the weight as listed in its profile. A character using a weapon with an auxiliary grenade launcher can choose to either fire the launcher or the weapon it is attached to in their Turn but not both at once.
+
+_Source: DH1 The Inquisitor's Handbook, p. 175 (described under “Auxiliary Grenade Launcher”)_
 
 ## Table notes
 

@@ -1,7 +1,7 @@
 {
  "slug": "dh1-heed-the-higher-call-ascension-companion",
  "pages": 18,
- "chars": 54401,
+ "chars": 54400,
  "avg_chars": 3022,
  "empty_pages": [
   1,
@@ -16,8 +16,8 @@
  "running_dropped": 17,
  "drop_caps": 1,
  "tables_rendered": 0,
- "lig_joins": 10,
+ "lig_joins": 2,
  "dup_ratio": 0.2869,
- "seconds": 2.9,
+ "seconds": 3.5,
  "error": null
 }

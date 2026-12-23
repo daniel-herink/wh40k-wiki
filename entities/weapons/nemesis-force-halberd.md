@@ -21,7 +21,7 @@ class: ["Melee"]
 
 ## Description
 
-As ancient in design and purpose as the Grey Knights themselves, Nemesis Force Halberds are f inely crafted polearms with long, curved blades and sturdy hafts. A Grey Knight can easily use such a weapon onehanded in short deadly chops. However the weapon becomes even more dangerous should he wield it two-handed. As a Free Action a Grey Knight may change his grip on a Force Halberd to two-handed (provided his other hand is free). When wielded twohanded, a Force Halberd gains the Tearing Quality.
+As ancient in design and purpose as the Grey Knights themselves, Nemesis Force Halberds are finely crafted polearms with long, curved blades and sturdy hafts. A Grey Knight can easily use such a weapon onehanded in short deadly chops. However the weapon becomes even more dangerous should he wield it two-handed. As a Free Action a Grey Knight may change his grip on a Force Halberd to two-handed (provided his other hand is free). When wielded twohanded, a Force Halberd gains the Tearing Quality.
 
 _Source: DH1 Daemon Hunter, p. 132_
 

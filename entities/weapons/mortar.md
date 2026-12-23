@@ -45,7 +45,7 @@ _Source: OW Core Rulebook, p. 183_
 
 While relatively simple in construction, this weapon provides a medium-range attack capability, particularly against targets behind cover or out of sight, as it fires its explosive rounds in a high, indirect arc. Unlike basic versions such as the Voss pattern, the Locke model incorporates a drum magazine of 6 rounds and can be fired via remote control. Mortar shells
 
-_Source: RT intothestorm, p. 116 (described under “Morta R”)_
+_Source: RT intothestorm, p. 116 (described under “Mortar”)_
 
 ## Mortar (Voss)
 

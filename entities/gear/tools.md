@@ -149,13 +149,14 @@ sources:
 | [Multikey](#multikey) | DH1, DH2, RT, DW, BC, OW |
 | [Munitorum Manual](#munitorum-manual) | OW |
 | [Murder-Cogitator](#murder-cogitator) | DH1 |
-| [Nephitic Acid Perimeter System](#nephitic-acid-perimeter-system) | RT |
+| [Nephitic Acid](#nephitic-acid) | RT |
 | [Nephium (1 month supply)](#nephium-1-month-supply) | DH1 |
 | [Neural Scourge](#neural-scourge) | DH1 |
 | [Null Box](#null-box) | DH1 |
 | [Null Rod](#null-rod) | DH2, BC |
 | [Occlusive Vault](#occlusive-vault) | RT |
 | [Ork Pulsa-Mine](#ork-pulsa-mine) | DH1 |
+| [Perimeter System](#perimeter-system) | RT |
 | [Physik Kit](#physik-kit) | RT |
 | [Pict Recorder](#pict-recorder) | DH1, DH2, RT, DW, BC, OW |
 | [Pilgrim's Travel Staff](#pilgrims-travel-staff) | DH1 |
@@ -674,7 +675,9 @@ _Source: RT Core Rulebook, p. 145_
 
 ### Description
 
-_No description in source._
+While the construction of the Calixian Infantryman’s Portable Communications Transcription Device varies greatly from planet to planet, its function is vital. Every Guardsman tithed from a world within the Calixis Sector is expected to have a rudimentary understanding of its operating procedures so that he may communicate when Vox-operators are not available. Typically a gripped cylinder with a reservoir or staining liquid, the device has also been manufactured successfully on primitive worlds such as Iocanthos using soft breaking metal or fissionable residue encased in a strain resistant substance, usually milled on site. When a staining liquid is used, it can be manufactured from a variety of substances found throughout the Calixis Sector including, but not limited to, flora/fauna compression, animal excretion harvesting, or synthetic means. This source can often affect the hue of the staining liquid. The “por-com,” as many Scintillan regiments have come to call it, is typically issued with locally rendered Calixian Infantryman’s Portable Communications Notation Devices. These can be harvested from fauna rendering processes or created synthetically. A Poor Craftsmanship Calixian Infantryman’s Portable Communications Transcription Device is unreliable. Whenever a Guardsman wishes to make use of one, he must roll 1d10,; on a 1 or 2, the device fails to function. An Ordinary (+10) Tech-Use Test will allow the Guardsman to perform the Drusian Litany of Gesticulation, calling on the power Saint Drusus to restore the device to working order. A Best Craftsmanship Calixian Infantryman’s Portable Communications Transcription Device functions even in locations without gravity and has multiple reservoirs that hold different pigments of staining liquid.
+
+_Source: OW Core Rulebook, p. 201 (described under “Calixian Infantryman’s Portable Communications Transcription Device”)_
 
 ## Calixis Survival Kit
 
@@ -1490,7 +1493,7 @@ _Source: DH1 The Inquisitor's Handbook, p. 145_
 
 Designed for speed of deployment and ease of assembly, these pre-fabricated units can be set into place by landing craft or even drop pods. Once in the desired location, rocket pinions anchor each unit into place, then each is connected into the larger overall base via enclosed corridors. Modular habs such as these (or the Phaeton pattern) can be used in a variety of environments including inhospitable or even toxic atmospheres. A Common Craftsmanship Modular Hab Base includes: one barracks for up to 40 people, commissary, medicae facility, command and communications hub (complete with vox and auspex arrays), two storage sheds, a small genatorium, and a prefab landing pad. Good Craftsmanship bases include a prefabricated bulwark, capable of surrounding the base, and two Sabre defence platforms armed with two twin-linked heavy stubbers. Best Craftsmanship versions also include a laboratory facility.
 
-_Source: RT intothestorm, p. 137 (described under “Jovian-patte Rn Modular Hab Base”)_
+_Source: RT intothestorm, p. 137 (described under “Jovian-pattern Modular Hab Base”)_
 
 ## Hand-Held Targeter
 
@@ -1774,7 +1777,7 @@ _Source: DW Core Rulebook, p. 176_
 
 This is a larger and more powerful version of the hand-held auspex devices used by Imperial agents, usually mounted on a large, transportable chassis for added stability. Though bulky, it can scan huge areas of terrain as well as the sky above and the ground below to detect movement patterns, vox signals, seismic disturbances, and other programmed criteria. Its onboard cogitators analyse and display detected information. The Long-range Auspex counts as an Auspex in all respects, save its range is 5 kilometres and it can penetrate walls up to a metre thick. Good Craftsmanship versions increase the range to 10 kilometres, and Best versions grant a +30 to Awareness Tests made with the device, instead of a +20.
 
-_Source: RT intothestorm, p. 137 (described under “Locke-patte Rn Long- Range Auspex”)_
+_Source: RT intothestorm, p. 137 (described under “Locke-pattern Long- Range Auspex”)_
 
 ## Lord-Captain's Baton
 
@@ -2159,15 +2162,17 @@ A dark lore of data-violation and ravishment of cogitator machine spirits has lo
 
 _Source: DH1 The Radical's Handbook, p. 194_
 
-## Nephitic Acid Perimeter System
+## Nephitic Acid
 
 | Source | Page | Wt | Availability |
 |---|---|---|---|
-| RT intothestorm | 139 | — 175 kg per pylon Very Rare | Very Rare |
+| RT intothestorm | 139 | — | Very Rare |
 
 ### Description
 
-_No description in source._
+The origin of Nephitic Acid is one of the many secrets of the Adeptus Mechanicus. It is unknown whether this grey-green liquid was derived from a xenos breed or devised through the aid of ancient STC datavaults. It quickly dissolves most materials in seconds and then fades into an inert grey paste. Only pure silicate glass can hold it effectively and even the most airtight of bottles still emits the acid’s strong bitter odour. When applied to other materials, it deals 2d10+10 E Damage before becoming inert (the damage is applied once during a single Round). A single dose can eat through the equivalent of five centimetre thick square metre of adamantium in that time.
+
+_Source: RT intothestorm, p. 138 (described under “Nephitic Acid”)_
 
 ## Nephium (1 month supply)
 
@@ -2245,6 +2250,18 @@ _Source: RT hostileacquisitions, p. 67_
 A pulsa-mine is a large, bulky device that the Orks consider ‘kunning’, using it to disrupt enemy movements long enough for them to spring their ambush. The spherical device looks something like a primitive naval mine, complete with spiky protrusions. Rather than acting as triggers for the device, these protrusions are transmitter arrays for the powerful force field emitter of unfathomable design nestled within. When triggered, the field activates, sending pulses of force radiating erratically out from the mine, knocking down personnel and unsecured objects and overturning vehicles. When triggered, a pulsa-mine initially detonates much like a grenade, affecting anyone within the blast radius as its force bubble expands outwards. However, unlike a grenade the pulsa-mine does not stop there, continuing to pulse every d10 Rounds as though triggered afresh each time. The detonation of a Pulsa-Mine inflicts 1d10 Energy Damage with the Blast (10) and Unstable Qualities. Each time it pulses, roll d100—on a 91 or more, the pulsa-mine stops abruptly. Each time Damage is rolled, roll for the unstable property as normal—should a 1 be rolled, the Damage of the pulsa-mine is permanently reduced by half, as it gradually loses power. A second roll of a 1 indicates that the mine has lost power and ceases to function. Anybody caught within the blast radius must make an Agility Test or be knocked to the ground. Drivers or pilots of vehicles within the radius must make a Drive or Pilot Test or lose control of their vehicle.
 
 _Source: DH1 The Radical's Handbook, p. 203_
+
+## Perimeter System
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT intothestorm | 139 | 175 kg per pylon | Very Rare |
+
+### Description
+
+Used frequently on many newly-colonised planets, these systems are formed from dozens of large pylons bristling with power relay nodes, all linked together in line to form an invisible protective barrier around important installations or structures. They draw a great deal of power and can easily keep most native animals or civilians at bay, but will normally falter against aggressive attacks from armed forces or monstrous creatures. The field causes 2d10+6 E Damage with the Shocking quality. Good and Best Craftsmanship versions do an additional 1d10 damage.
+
+_Source: RT intothestorm, p. 138 (described under “Perimeter Defence System”)_
 
 ## Physik Kit
 
@@ -2927,7 +2944,7 @@ _Source: DH2 Core Rulebook, p. 179_
 
 ### Description
 
-Some of the most precious artefacts in the possession of the Holy Ordos, Simulacrum Imperialis are holy symbols of the Ecclesiarchy that were once borne by a Saint of the Imperium, or have been fashioned from the bones of a Saint. Brought out only rarely, usually when the forces of heresy and the warp are at their worst, a Simulacrum Imperialis is often carried at the forefront of an Adepta Sororitas battle group. Considered one of the purest symbols of the Ecclesiarchy and the might of faith in the God-Emperor, the mere sight of Simulacrum Imperialis is often suff icient to raise the spirit and fighting zeal of any nearby allies. Whenever a character spends a Fate Point within 20 metres of a Simulacrum Imperialis he will immediately recover it on a dice roll of 8, 9 or 10. Characters with more than 20 Corruption Points cannot benef it from this effect.
+Some of the most precious artefacts in the possession of the Holy Ordos, Simulacrum Imperialis are holy symbols of the Ecclesiarchy that were once borne by a Saint of the Imperium, or have been fashioned from the bones of a Saint. Brought out only rarely, usually when the forces of heresy and the warp are at their worst, a Simulacrum Imperialis is often carried at the forefront of an Adepta Sororitas battle group. Considered one of the purest symbols of the Ecclesiarchy and the might of faith in the God-Emperor, the mere sight of Simulacrum Imperialis is often suff icient to raise the spirit and fighting zeal of any nearby allies. Whenever a character spends a Fate Point within 20 metres of a Simulacrum Imperialis he will immediately recover it on a dice roll of 8, 9 or 10. Characters with more than 20 Corruption Points cannot benefit from this effect.
 
 _Source: DH1 Blood of Martyrs, p. 122_
 
@@ -3011,7 +3028,9 @@ _Source: DW ritesofbattle, p. 147_
 
 ### Description
 
-_No description in source._
+While fabulously rare, the stasis pods produced by the forge world of Locke are exceedingly well crafted. Each will preserve one humanoid-sized item in a state of unchanging time for as long as power can be maintained. Though used infrequently given the more widely-available nature of saviour systems, stasis pods are ideal for containing dangerous xenos or animal life during transport without the risk of escape or damage. Rogue Traders who specialise in beast hunts may have many dozens of pods lining their cargo holds, containing everything from the nightmare creatures of Burnscour to savage Genestealers stolen from drifting space hulks.
+
+_Source: RT intothestorm, p. 138 (described under “Locke-pattern Stasis Pod”)_
 
 ## Static Generator
 
@@ -3122,7 +3141,9 @@ _Source: DH1 The Radical's Handbook, p. 204_
 
 ### Description
 
-_No description in source._
+A staple for many air and ground transports, the Ryboth kit is relatively lightweight and transportable (as many crashed pilots will need to quickly remove themselves from their wreckage to safety before enemy troops arrive). Typical kits contain basics such as fishing gear and animal snares, firestarter tabs, flares, compass and signal mirror, water purification tabs, antibiotic and detox pills, insect repellent, sunscreen gel, flextent shelter, limited med kit, exposure cloth depending on the projected travel locations, multitool, disposable handgun, a booklet on survival tips, prayer scrolls, vox hailer, combat blade, and more. Rations included are basic in the extreme but will keep body and soul in the Emperor’s Embrace until rescue can arrive. Ryboth kits grant a +10 bonus to Survival Tests, providing the tools (but not the knowledge) to aid the user in staying alive longer than he would otherwise. Good and Best Craftsmanship versions grant a +20 instead.
+
+_Source: RT intothestorm, p. 139 (described under “Ryboth Travel Survival Kit”)_
 
 ## Tripod
 

@@ -68,7 +68,7 @@ Same text as [Storm Bolter](#storm-bolter).
 
 ### Description
 
-The Storm Bolter used by servants of the Ecclesiarchy are not drastically unlike those used by throne agents. Firing bolt rounds at a greatly increased rate off ire, this weapon requires two hands to operate and is essentially two bolters firing in synchronised bursts. Its high rate of ammunition consumption makes the weapon impractical in many situations but few would argue with the results that such a powerful symbol of faith can have.
+The Storm Bolter used by servants of the Ecclesiarchy are not drastically unlike those used by throne agents. Firing bolt rounds at a greatly increased rate of fire, this weapon requires two hands to operate and is essentially two bolters firing in synchronised bursts. Its high rate of ammunition consumption makes the weapon impractical in many situations but few would argue with the results that such a powerful symbol of faith can have.
 
 _Source: DH1 Blood of Martyrs, p. 115_
 

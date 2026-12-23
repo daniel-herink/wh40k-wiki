@@ -259,7 +259,7 @@ What’s really going on? It’s real simple: the planetary governor can’t con
 
 With that, Raynard stomps off toward the headquarters. If the acolytes follow after him, proceed with The Commissar.
 
-### The Man Who’s Seen Too Much
+### The Man Who’sSeen Too Much
 
 The sounds of laughter the PCs heard emanates from Corporal Schmendt, a shell-shocked Guardsman who saw more than he should. After the encounter in the mines, he went crazy and screamed the whole way out. Once on the surface, the medics treated him with sedative poultices and stuck him in his tent. Any character that pokes his head inside sees a wild-eyed young man with greasy brown hair, wild eyes, and wearing a straightjacket that’s tethered to a post hammered into the ground. A character that succeeds on a Perception Test (with a +20 bonus to the Characteristic) sees the man’s name on a crumpled jacket lying on the ground.
 

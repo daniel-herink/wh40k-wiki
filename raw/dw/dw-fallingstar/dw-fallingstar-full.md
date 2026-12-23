@@ -1173,19 +1173,13 @@ TM
 
 <!-- page 24 -->
 
-Character Name: Rank: Player Name:
-
-Brother Elyas
-
-2
+Character Name: Brother Elyas Rank: 2 Player Name:
 
 Chapter:
 
 Dark Angels
 
-Chapter Ability Name:
-
-Stoic Defence
+Chapter Ability Name: Stoic Defence
 
 Required Rank:
 
@@ -1195,13 +1189,11 @@ Bonus Wounds if you don’t move, see page 217.
 
 Effects:
 
-Burst of Speed
-
 ## SOLO MODE
 
 Feat of Strength
 
-Solo Ability Name: Solo Ability Name:
+Solo Ability Name: Burst of Speed Solo Ability Name:
 
 Required Rank: Required Rank:
 
@@ -2089,17 +2081,13 @@ TM
 
 Brother Sepheran
 
-Character Name: Rank: Player Name:
-
-2
+Character Name: Rank: 2 Player Name:
 
 Chapter:
 
 Blood Angels
 
-Chapter Ability Name:
-
-Blood Frenzy
+Chapter Ability Name: Blood Frenzy
 
 Required Rank:
 

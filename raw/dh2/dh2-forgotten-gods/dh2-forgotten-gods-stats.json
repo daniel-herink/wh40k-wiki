@@ -17,8 +17,8 @@
  "running_dropped": 138,
  "drop_caps": 27,
  "tables_rendered": 0,
- "lig_joins": 4,
+ "lig_joins": 0,
  "dup_ratio": 0.0,
- "seconds": 22.0,
+ "seconds": 29.7,
  "error": null
 }

@@ -3,9 +3,9 @@ title: "Reliquary Blade"
 slug: reliquary-blade
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-22
 lines: [dh1]
-tags: [weapon, line-dh1, no-description]
+tags: [weapon, line-dh1]
 sources:
   - "dh1/dh1-daemon-hunter p71"
 class: ["Melee"]
@@ -21,4 +21,6 @@ class: ["Melee"]
 
 ## Description
 
-_No description in source._
+Reliquary Swords are buried with the bodies of saints and seers, laid across their breasts and swaddled in holy grave-shrouds. In times of dire need, these swords are retrieved from the crypts and catacombs where they have rested for centuries and pressed into service once again. Reliquary Swords are always Best Craftsmanship swords with the Sanctified quality.
+
+_Source: DH1 Daemon Hunter, p. 70 (described under “Reliquary Sword”)_

@@ -223,9 +223,9 @@ Sword Brothers are veterans of many battles, with the proven ability and accumul
 
 <!-- page 13 -->
 
-ER S]V "¶"+ Dh`cU 3c`eYVc 2UgR_TVd
+ERS]V "¶"+ Dh`cU 3c`eYVc 2UgR_TVd
 
-Advance Cost Type Pr erequisites Comm and 400 Skill – Command +10 50 0 Skill Command Dodge +10 400 Skill Do dge Intimidate +10 400 Skill Intimidate Intimidate +20 40 0 Skill Intimidate +10 Lore: Comm on (any) 200 Skill – Survival 200 Skill – Survival +10 300 Skill Su rvival Ta ctics (any) 400 Skill – Berserk Char ge 600 Talent – Bo lter Drill 1,000 Talent – Counter Attack 600 Talent WS 40 Detestatio n 1,500 Talent Hatred (an y) Furious Assault 600 Talent WS 35 Hatred (any) 500 Talent – Hi p Shooting 600 Talent BS 40, Ag 40 Si gnature Wa rgear 600 Talent – So und Constitution 1,000 Talent –
+Advance Cost Type Prerequisites Command 400 Skill – Command +10 50 0 Skill Command Dodge +10 400 Skill Dodge Intimidate +10 400 Skill Intimidate Intimidate +20 40 0 Skill Intimidate +10 Lore: Common (any) 200 Skill – Survival 200 Skill – Survival +10 300 Skill Survival Tactics (any) 400 Skill – Berserk Charge 600 Talent – Bolter Drill 1,000 Talent – Counter Attack 600 Talent WS 40 Detestation 1,500 Talent Hatred (any) Furious Assault 600 Talent WS 35 Hatred (any) 500 Talent – Hip Shooting 600 Talent BS 40, Ag 40 Signature Wargear 600 Talent – Sound Constitution 1,000 Talent –
 
 personal drive to keep striving for martial perfection, unwilling to cease their personal quest to attain victory and glory for themselves, their Chapter, and the Emperor. To reflect this combat experience, Sword Brethren may choose one of the following special abilities during the Preparation phase of each Mission. These abilities represent the skills and experience gained through their years of endless warfare. Once chosen, the special ability cannot be changed until the Mission is completed and the Battle-Brother takes part in another Preparation phase. sRighteous Rage: The Sword Brother’s hearts burn with the fury of one who has seen many of the horrors of the galaxy and learned only to detest them. His passion for the extinction of all that is not human knows no bounds and is only barely restrained by the stoic determination typical of those who descend from Rogal Dorn. The Sword Brother gains the Frenzy Talent and, while in a frenzied state, increases the bonus gained from the Hatred Talent (including any temporarily conferred onto the Sword Brother by the Litany of Hate Talent) to +20. sEternal Crusader: The Sword Brother has endured much and triumphed in spite of it, and possesses a deep understanding for the necessity and righteousness of the Black Templars’ Crusade. While he still draws
 
@@ -271,65 +271,65 @@ The duty of the Emperor’s Champion is not only to inspire through fervent pray
 
 <!-- page 16 -->
 
-ERS]V "¶#+ 3]R T\ EV^a]Rcd 2UUZ eZ `_R]ARded
+ERS]V "¶#+ 3]RT\ EV^a]Rcd 2UUZ eZ `_R]ARded
 
 1d5 Result Past Experience
 
-Harbinger of Honour:You took part in the opening ba ttle s of the Acher os Salient and were, in fact, one of the
+Harbinger of Honour:You took part in the opening battles of the Acheros Salient and were, in fact, one of the
 
-first Space Marines in the entire crusade army to face the enemy in the regions surro unding the Hadex Anomaly.
+first Space Marines in the entire crusade army to face the enemy in the regions surrounding the Hadex Anomaly.
 
 You trod ground not trodden by the forces ofthe Imperium in many thousands of years, soaking it with the blood
 
 1
 
-of your fo es. Th e greatest of de eds were performed in those opening weeks of the advance when it seemed that
+of your foes. The greatest of deeds were performed in those opening weeks of the advance when it seemed that
 
-no force in the gala xy could sta nd before the armies pouring from the We ll of Ni ght. Sadly, thos e da ys are long
+no force in the galaxy could stand before the armies pouring from the Well of Night. Sadly, those days are long
 
 gone, but they live on in your heart, and you have vowed to bring them back, no matter the cost.
 
-Pe nitent Vig il:You stoo d be side Brother Captain Raimer on the bridge of the space hulk Scion of Desecration, aidi ng the Techmarin es in keeping the tiller straight as the huge conglomerate vessel plummeted towards the
+Penitent Vigil:You stood be side Brother Captain Raimer on the bridge of the space hulk Scion of Desecration, aiding the Techmarines in keeping the tiller straight as the huge conglomerate vessel plummeted towards the
 
-pl anet held by the forces of the Ruinous Powers. When Raimer ordered the bridge evacuated as the pla net filled
+planet held by the forces of the Ruinous Powers. When Raimer ordered the bridge evacuated as the planet filled
 
-the fo rward view port, you realised someone would have to hold the controls on course and you disobeyed his
+the forward view port, you realised someone would have to hold the controls on course and you disobeyed his
 
 2
 
-or ders , insist ing that your brothers leave you behind. Your last wish was honoured, but turned out not to be your
+orders , insisting that your brothers leave you behind. Your last wish was honoured, but turned out not to be your
 
-last at all, as the Techmarines teleported you out at the last possible moment. Later, you were trie d by a cou rt of
+last at all, as the Techmarines teleported you out at the last possible moment. Later, you were tried by a court of
 
-your peers and found guilty of disobeying your Captain’s direct order, though no dishonour was levelled agains t
+your peers and found guilty of disobeying your Captain’s direct order, though no dishonour was levelled against
 
 you. The court ruled that you undertake a penitent Vigil in the Deathwatch, which you serve to this day.
 
-The Bonds of Duty: When the Achilus Crusade recoiled in the face of unanticipated resistance, yo ur
+The Bonds of Duty: When the Achilus Crusade recoiled in the face of unanticipated resistance, your
 
-squad wa s cut off and thought lost. You were captured and endured long months of torture at the
+squad was cut off and thought lost. You were captured and endured long months of torture at the
 
-hand s of the servants of the Ruinous Powers, but through the strength of your will you resisted, broke
+hands of the servants of the Ruinous Powers, but through the strength of your will you resisted, broke
 
 3
 
 your bonds, killed your captors, and eventually returned to the Crusade. Finding that Marshal Raimer ’s
 
-Fi ghting Company had departed, you took the Apocryphon Oath that you might rekindle the crusade
+Fighting Company had departed, you took the Apocryphon Oath that you might rekindle the crusade
 
 and in so doing cause your brothers’ to return to the Reach once more.
 
-Oath of Detestation: A veteran of the war on Khazant, you took the Apocryphon Oath after faci ng a
+Oath of Detestation: A veteran of the war on Khazant, you took the Apocryphon Oath after facing a
 
 force of alien mercenaries none had ever encountered before. These fighters were so blasphemous of form
 
-an d vile in their fighting methods that your heart was filled with disgust and you vowed to slay every
+and vile in their fighting methods that your heart was filled with disgust and you vowed to slay every
 
 4
 
 last one of their species. Though you haveyet to encounter any more of these vile foe, numerous enemies
 
-ha ve fallen to your chainsword, and more shall do so before your oath is fulfilled.
+have fallen to your chainsword, and more shall do so before your oath is fulfilled.
 
 Exemplar of Faith: You are new to the Jericho Reach, but have been volunteered for service in its
 
@@ -479,11 +479,11 @@ own skill at parrying or avoiding enemy attacks, some becoming adept at utilisin
 
 <!-- page 25 -->
 
-ER S]V "¶$+ EV^aVde 3]RUV2UgR_ TVd
+ERS]V "¶$+ EV^aVde 3]RUV2UgR_ TVd
 
-Advanc e Co st Type Prereq ui sites
+Advance Cost Type Prerequisites
 
-Dodge +10 400 Skil l Dodge Dodge +20 400 Skill Dodge +10 Lore: Schola stic (Archaic) 400 Skill – Lore: Schola stic (Archaic) +10 400 Skill Lo re: Scholastic (Archai c) Swift Attack 500 Talent Swift Attack Crushing Blow 600 Talent Str 40 Duty Unto Death 600 Talent WP 45 Fe arless 800 Talent – Signat ur e Wargear (Hero) (Weapon) 800 Talent – So und Cons ti tution (x3) 800 Talent – Counter Attack 1,000 Talent WS 40 Li ghtning Attack 1,000 Talent WS 35 Pr ecise Blow 1,000 Talent WS 40 Signature Wargear (H ero) (Ar tificer Armour) 1,000 Talent – Su re Strike 1,000 Talent WS 30 Tw o-Hand ed Weapon Expertise (x2) 1,000 Talent WS 50, Str 50 Bl ad emaster 1,500 Tale nt WS 40 Crippling Strike 1,500 Talent WS 50 Step Aside 2,000 Talent Ag 40, Dodge Wall of Steel 2,000 Talent Ag 35
+Dodge +10 400 Skill Dodge Dodge +20 400 Skill Dodge +10 Lore: Scholastic (Archaic) 400 Skill – Lore: Scholastic (Archaic) +10 400 Skill Lore: Scholastic (Archaic) Swift Attack 500 Talent Swift Attack Crushing Blow 600 Talent Str 40 Duty Unto Death 600 Talent WP 45 Fearless 800 Talent – Signature Wargear (Hero) (Weapon) 800 Talent – Sound Constitution (x3) 800 Talent – Counter Attack 1,000 Talent WS 40 Lightning Attack 1,000 Talent WS 35 Precise Blow 1,000 Talent WS 40 Signature Wargear (Hero) (Artificer Armour) 1,000 Talent – Sure Strike 1,000 Talent WS 30 Two-Hand ed Weapon Expertise (x2) 1,000 Talent WS 50, Str 50 Bl ad emaster 1,500 Talent WS 40 Crippling Strike 1,500 Talent WS 50 Step Aside 2,000 Talent Ag 40, Dodge Wall of Steel 2,000 Talent Ag 35
 
 #### PLAYING A TEMPEST BLADE
 
@@ -509,27 +509,27 @@ The Storm Wardens have fought many wars over their long and occluded history, an
 
 <!-- page 26 -->
 
-ERS]V"¶%+ De`c^ HRc UV_d2UU ZeZ`_R]AR ded
+ERS]V"¶%+ De`c^ HRcUV_d2UU ZeZ`_R]ARded
 
-1d5 Re sult Pa st Experience
+1d5 Result Past Experience
 
-Lo ng in the Reach: You have served in the Achilus Crusade since its earliest days, when as a Neophyte you took part in Operation Hammerfall. Since those now dis tant battles, you ha ve fac ed every foe the Reach can throw at you, an d risen throug h the ranks to become an Initiate. Now, yo u ha ve taken the Apocryphon Oath, swear in g that throughout your Vigil you will guard against and turn away whatever vile xenos thr eatens the Imperium of Man in the region.
+Long in the Reach: You have served in the Achilus Crusade since its earliest days, when as a Neophyte you took part in Operation Hammerfall. Since those now distant battles, you have faced every foe the Reach can throw at you, and risen through the ranks to become an Initiate. Now, you have taken the Apocryphon Oath, swearing that throughout your Vigil you will guard against and turn away whatever vile xenos thr eatens the Imperium of Man in the region.
 
 1
 
-Or phan of the Warchilde: You were there when the Warchilde went down , enduri ng the last tran smissions of you r Battle-Brothers but too distant too intervene or even know exactly what befe ll them. Their last words have haunted you since, and no amount of confess ion or psychoconditioninghas pur ged them from your soul. You might have submitted for the rites of mindcleansing, but instead heard of the Apocryphon Oath. Assuming the Long Watch, you fight the enemies of the Emperor in the cold, uncharted void, ever hopeful that one day, the echoes of your brot hers’ dying cries will fade away.
+Or phan of the Warchilde: You were there when the Warchilde went down , enduring the last tran smissions of your Battle-Brothers but too distant too intervene or even know exactly what befe ll them. Their last words have haunted you since, and no amount of confession or psychoconditioninghas purged them from your soul. You might have submitted for the rites of mindcleansing, but instead heard of the Apocryphon Oath. Assuming the Long Watch, you fight the enemies of the Emperor in the cold, uncharted void, ever hopeful that one day, the echoes of your brothers’ dying cries will fade away.
 
 2
 
-Oath to the Dying: Long ago, wh en first you were ini tiated into th e ranks of the Storm Warde ns, yo u heard the confession of a dying Tempest Blade. This fallen hero bi d you hear his last words and co mple te the duty he himself had taken up from his predecessor. He bid that you hone your skills so th at one day you may face an d defeat an Enslaver and in so doing avenge some long-forgotten de ed inflicted upon the Cha pt er. It was on ly many years later when you took the Apocryphon Oath that you learned what such a xenos beast was, and ye t that oath remains.
+Oath to the Dying: Long ago, when first you were initiated into the ranks of the Storm Wardens, you heard the confession of a dying Tempest Blade. This fallen hero bid you hear his last words and complete the duty he himself had taken up from his predecessor. He bid that you hone your skills so that one day you may face and defeat an Enslaver and in so doing avenge some long-forgotten de ed inflicted upon the Chapter. It was only many years later when you took the Apocryphon Oath that you learned what such a xenos beast was, and yet that oath remains.
 
 3
 
-Last Broth er: You have rece ntly returne d fr om dut y far be hind enemy lines in the co ld void cl aime d by the tendrils of Hive Fleet Dagon. Out there, your Kill-team boarded a vast, living biosh ip, overcoming endless tides of Tyranids to plant an experimental virus into its flesh. Though succ essful, your Kill-team was overrun at the very last, your Battle-Brothers giving their lives that you alone might escape to report on the new we apon’s effects. Now, you have been ass ig ned to a ne w Kill-team unde r a new Watch Captain, though you have yet to fully ho nour the sac ri fice your br others made on your behalf.
+Last Brother: You have recently returned from duty far behind enemy lines in the cold void claimed by the tendrils of Hive Fleet Dagon. Out there, your Kill-team boarded a vast, living bioship, overcoming endless tides of Tyranids to plant an experimental virus into its flesh. Though successful, your Kill-team was overrun at the very last, your Battle-Brothers giving their lives that you alone might escape to report on the new weapon’s effects. Now, you have been assigned to a new Kill-team under a new Watch Captain, though you have yet to fully honour the sacri fice your brothers made on your behalf.
 
 4
 
-Ba ck from the Dead: Your last battle before taking the Apocryphon Oath was against a mighty ch ampion of the Ruinou s Powers and you believed you had defeated him in what for you was an honour able close quarters batt le. Only later, after you had taken up your Vigil, did you learn that so mehow the en em y yet lives. Perhaps some vile gift of the Warp has re-knit his form or animated its de ad fles h, but whatever the details, your honour is slighted while it lives on.
+Back from the Dead: Your last battle before taking the Apocryphon Oath was against a mighty champion of the Ruinous Powers and you believed you had defeated him in what for you was an honour able close quarters battle. Only later, after you had taken up your Vigil, did you learn that somehow the enemy yet lives. Perhaps some vile gift of the Warp has re-knit his form or animated its dead flesh, but whatever the details, your honour is slighted while it lives on.
 
 5
 
@@ -617,27 +617,27 @@ information thoroughly analysed. The analysis process may take days or even week
 
 <!-- page 31 -->
 
-ER S]V "¶&+ 3]``U CRgV_d ARde d
+ERS]V "¶&+ 3]``U CRgV_d ARded
 
-1d5 Resu lt Past Exper ience
+1d5 Result Past Experience
 
-th Fated: The Blood Ravens 5 Compa ny is known as the Fated, and carry a heav y burden of penitence and redemption for the trans gressions of their predecessor s. You are or have been a me mber of the th Bloo d Rave ns 5 Com pany and in th e ey es of the Chapter must constantly strive to shake off the gu ilt your company bears.
+th Fated: The Blood Ravens 5 Company is known as the Fated, and carry a heavy burden of penitence and redemption for the transgressions of their predecessors. You are or have been a member of the th Blood Ravens 5 Company and in the eyes of the Chapter must constantly strive to shake off the guilt your company bears.
 
 1
 
-Piece of the Puzzle: Blood Ravens endlessly seek out knowledge on the origins of thei r Chapter and in the pro ce ss uncover many other secrets; some best left well alone. Yo u are privy to some piece of knowle dge gathered by the Chapter in its quest for its past, a knowl edge which is known only to a few, and while of no great use to the Chapter, it could be very imp ortant to others.
+Piece of the Puzzle: Blood Ravens endlessly seek out knowledge on the origins of their Chapter and in the process uncover many other secrets; some best left well alone. You are privy to some piece of knowledge gathered by the Chapter in its quest for its past, a knowledge which is known only to a few, and while of no great use to the Chapter, it could be very important to others.
 
 2
 
-Servan t of the Librarium: Many Librarians fill the ranks of the Blood Ravens, and its Librariums are suitably larger than most Chapters as a re sult. You have served in one of the Ch apter’s Li br ariums and come in to contact with its Librarians and lore keepers, giving you access to an extensi ve ran ge of knowledge.
+Servant of the Librarium: Many Librarians fill the ranks of the Blood Ravens, and its Librariums are suitably larger than most Chapters as a result. You have served in one of the Chapter’s Librariums and come in to contact with its Librarians and lore keepers, giving you access to an extensive range of knowledge.
 
 3
 
-Favoured of the Secret Masters: Th e true commanders of the Blood Ravens are known as the Secre t Masters and they guide the Chapter largely from the shadows, their true identities mos tly unkn own. You were favoured by one of these Secret Masters for some reason, perhaps you had a role to play in one of his plots or possessed some knowledge that he required.
+Favoured of the Secret Masters: The true commanders of the Blood Ravens are known as the Secret Masters and they guide the Chapter largely from the shadows, their true identities mostly unknown. You were favoured by one of these Secret Masters for some reason, perhaps you had a role to play in one of his plots or possessed some knowledge that he required.
 
 4
 
-Marked by the Inquisition: No one can hunt forbidden knowledge without event ually dr awing the attention of the Inquisition. You were involved in a mission or an incident which peak ed the interest of one of the Holy Ordos and set their gaze upon the Blood Ravens, yourself and those who have served be side you.
+Marked by the Inquisition: No one can hunt forbidden knowledge without eventually drawing the attention of the Inquisition. You were involved in a mission or an incident which peak ed the interest of one of the Holy Ordos and set their gaze upon the Blood Ravens, yourself and those who have served be side you.
 
 5
 
@@ -645,7 +645,7 @@ At times, the Blood Ravens willingly make concessions from standard Codex direct
 
 ERS]V" ¶'+ 3] `` UCRgV_?R^Vd
 
-1d10 Result Name 1 Thra nis 2 Or ania n 3 Pala n 4 Hyrion 5 Apollis 6 Tyhous 7 Gaelan 8 Polyos 9 Ta rcai n 10 Al onious
+1d10 Result Name 1 Thra nis 2 Or anian 3 Palan 4 Hyrion 5 Apollis 6 Tyhous 7 Gaelan 8 Polyos 9 Ta rcain 10 Al onious
 
 $!
 
@@ -661,7 +661,7 @@ The Blood Ravens do not know the name or the lineage of their Primarch and so fa
 
 ERS]V"¶(+ 3]``U CRgV_d 4YRaeVc 2UgR_TV^ V_e
 
-Advance Cost T ype Pr er equi site s Lore: Common (any two) 100 Skill – Lore: Common (any two) +10 200 Skill Lore: Common (an y two)† Lore : Common (any two) +20 300 Skill Lore: Common (any two) +10 † Lore: Forbidden (any two) 100 Skill – Lore : Forb idden (any two) +10 20 0 Skill Lo re: Forbidde n (any two )† Lore: Fo rbidden (any two) +2 0 300 Skill Lore: Forbidden (a ny two) +1 0† Lore: Scholastic (any two) 100 Skill – Lore: Scholastic (any two) +10 200 Skill Lore: Sc hola stic (any two)† Lo re: Sc holastic (any two) +20 300 Skill Lo re: Scholastic (any two) +10† Foresight 400 Talent Int 30 Polyglot 400 Talent Int 30, Fel 30 Wi sdom of the Anci ents 600 Talent Int 40 †mu st be of the same kind as previo usly purch ased.
+Advance Cost Type Prerequisites Lore: Common (any two) 100 Skill – Lore: Common (any two) +10 200 Skill Lore: Common (any two)† Lore : Common (any two) +20 300 Skill Lore: Common (any two) +10 † Lore: Forbidden (any two) 100 Skill – Lore : Forbidden (any two) +10 20 0 Skill Lore: Forbidden (any two )† Lore: Forbidden (any two) +2 0 300 Skill Lore: Forbidden (any two) +1 0† Lore: Scholastic (any two) 100 Skill – Lore: Scholastic (any two) +10 200 Skill Lore: Scholastic (any two)† Lore: Scholastic (any two) +20 300 Skill Lore: Scholastic (any two) +10† Foresight 400 Talent Int 30 Polyglot 400 Talent Int 30, Fel 30 Wisdom of the Ancients 600 Talent Int 40 †must be of the same kind as previously purchased.
 
 continued survival given him a false sense of security and the drive to press on. Whenever the Battle-Brother is presented with the chance to learn a secret or uncover some knowledge either of importance to the Blood Ravens or pertaining to the Adeptus Astartes, he must make a Challenging (+0) Willpower Test to not pursue it. If there is excessive danger involved, the GM can grant the Player Character a +10 to +30 bonus to this Test depending on the level of the danger. If the Test is failed, the GM may also allow the Player Character to Test again to resist after at least one attempt has been made to get the secret or a certain amount of time has passed. Level 2 (Knowledgeable Obsessions): As a Blood Raven learns more forbidden lore, they can become obsessed with a particular subject, an aspect of the whole which they come to believe is linked directly to the secrets of their Chapter or some other great and important part of the Imperium’s struggle against its enemies. When the Battle-Brother gains this level, the GM chooses one of his Lore Skills, favouring those with the highest level of mastery first (i.e. if the Battle-Brother had Scholastic Lore: Ministorum +10 and Forbidden Lore: Xenos, then Scholastic Lore: Ministorum would be the first choice). Whenever the Battle-Brother is presented with a chance to learn more about this obsessive knowledge he must do so. Only if it would put his own life or the lives of his squad in danger can he resist and even then only with a Challenging (+0) Willpower Test. Level 3 (Unholy Enlightenment): After a time a Blood Raven will learn many secrets from his Chapter and may even spend time in its Librariums coming into contact with great volumes of forbidden lore. All of these secrets can taint a man, burdening his mind and granting him both a great understanding of the universe but also a touch of madness as he tries to contain and understand it in his mind. Whenever the Battle-Brother fails a Lore Skill Test of any kind, he must immediately Test again against the same Skill, with all the same modifiers as the first roll. If he fails again, then nothing has happened and he has simply failed the Test. If he passes it counts as if he had passed the Test (with whatever benefits would have been gained should he have passed the test the first time), however, he is overwhelmed for a moment, costing him one Round of action and earning him either 1 Insanity Point or 1 Corruption point as chosen by the player.
 
@@ -693,9 +693,9 @@ Tyros, a Blood Ravens Tactical Marine, has activated the Psychic Conclave abilit
 
 $#
 
-ERS]V"¶ )+ 3]` `U CRgV_d AdjTYZT A`hV cd
+ERS]V"¶ )+ 3]` `U CRgV_d AdjTYZT A`hVcd
 
-Power XP Cost Prerequisi tes Battle Sight 1500 Int 40 Truth Seeker 1000 – Warp Whi spers 10 00 WP 40
+Power XP Cost Prerequisites Battle Sight 1500 Int 40 Truth Seeker 1000 – Warp Whispers 10 00 WP 40
 
 #### BLOOD RAVENS DEFENSIVE STANCE: BATTLE KNOWLEDGE
 
@@ -807,19 +807,19 @@ $(
 
 <!-- page 39 -->
 
-1d5 Resu lt Past Experience
+1d5 Result Past Experience
 
-Touched by Taint: At some po int in the past you were suspe cted of ta in t or gen etic impurit y by your Battle -Brothers. It wa s only the merest suspicion and groundless (otherwise you would not be here), bu t it has left a mark on your name and even now command ers and fe llow Space Mar ines look at you differently than your pe ers.
+Touched by Taint: At some point in the past you were suspected of taint or genetic impurity by your Battle -Brothers. It was only the merest suspicion and groundless (otherwise you would not be here), but it has left a mark on your name and even now command ers and fellow Space Marines look at you differently than your peers.
 
 1
 
-ApothecarionService: The Red Scorpions ha ve a large num be r of Apothecaries servin g the ne eds of the Chapter , en suring its genetic purity and testing all its new recruits. You have served in the Apthec arion for a time, even though you might not be an Ap otheca ry, helping to determine the purity of your Battle-Brothers and those that might one day call themselves Red Scorp ions.
+ApothecarionService: The Red Scorpions have a large number of Apothecaries serving the needs of the Chapter , ensuring its genetic purity and testing all its new recruits. You have served in the Apthec arion for a time, even though you might not be an Apothecary, helping to determine the purity of your Battle-Brothers and those that might one day call themselves Red Scorpions.
 
 2
 
-Saint Leonis Gate Veteran: You are a veteran of the battles of Vrak s, and notably fought at Saint Leo nis 3 Ga te. It is a great honour you still carry with you and has elevated you in th e eyes of your Battle-Brothe rs.
+Saint Leonis Gate Veteran: You are a veteran of the battles of Vraks, and notably fought at Saint Leonis 3 Gate. It is a great honour you still carry with you and has elevated you in the eyes of your Battle-Brothers.
 
-Purge of the Unclean: You have been responsible for purging unclean elements from the Imperium such as tainted Imperial Guard units or other allies which have been touched by the War p or mutation. It is a hard task to kill men while they still profess loyalty to the God-Emperor, but one you did willing ly.
+Purge of the Unclean: You have been responsible for purging unclean elements from the Imperium such as tainted Imperial Guard units or other allies which have been touched by the Warp or mutation. It is a hard task to kill men while they still profess loyalty to the God-Emperor, but one you did willingly.
 
 4
 
@@ -839,15 +839,15 @@ $)
 
 The Red Scorpions hold themselves to the highest of standards and consider their loyalty second to none when compared to other servants of the God-Emperor and soldiers of the Imperium. Part of this pride and their unswerving adherence to the Codex and its teachings is justified in the purity of their gene-seed and the glorious record of wars and battles won in the Emperor’s name, though more cynical minds might wonder if the mysteries of the Red Scorpions past and their origins might also have something to do with their fanatical desire to prove their loyalty and that they are beyond the reproach of their peers. Whatever the cause, the end result is a strong distrust in allies fostered by many Red Scorpions which can become more acute over time until many of the Chapter come to believe that none among the followers or children of the Emperor share their own purity and strength of loyalty, and can never be fully trusted. Level 1 (Only the Pure): The Battle-Brother has come to question the purity of all the servants of the God-Emperor and
 
-ERS]V "¶"!+ CV U DT`caZ`_d ?R^Vd
+ERS]V "¶"!+ CVU DT`caZ`_d ?R^Vd
 
 1d10 Result Name 1 Creon 2 To ln 3 Aneon 4 Reyate 5 Oyron 6 Verins 7 Cular 8 Da enas 9 Ur yson 10 He reon
 
 <!-- page 40 -->
 
-ERS]V"¶"" + CVU DT`caZ `_ d 4YRaeVc2U gR _TV^V_e
+ERS]V"¶"" + CVU DT`caZ `_ d 4YRaeVc2UgR _TV^V_e
 
-Advance Cost Type Prereq uisites Ta ctic s (Armou re d Tact ics) 100 Skil l – Tactics (A rmoured Tact ics) +10 200 Skil l Tactics (Arm oured Tactics) Tact ics (Armoured Ta ct ic s) +20 300 Skill Tactics (Armoured Tactics) +10 Tactics (Assault Doctrin e) 10 0 Skill – Tactic s (A ssault Doctrine) +10 20 0 Skill Tact ic s (Assault Doctrine) Tactics (Assault Doctrine) +20 300 Skill Tactics (Assault Doctrine) +10 Tact ics (Defensive Doctrine) 100 Skill – Tactics (Defensi ve Doctrine) +10 200 Skill Tactics (Defen sive Doctrine) Ta ctic s (Defensive Doctrine) +20 300 Skill Tactics (Defensive Doctrine) +10 Ab ho r the Wi tch 600 Talent – Scourge of Heretics 500 Talent – Slayer of Da emons 500 Talent –
+Advance Cost Type Prerequisites Tactics (Armoured Tactics) 100 Skill – Tactics (Armoured Tactics) +10 200 Skill Tactics (Armoured Tactics) Tactics (Armoured Tactics) +20 300 Skill Tactics (Armoured Tactics) +10 Tactics (Assault Doctrine) 10 0 Skill – Tactics (Assault Doctrine) +10 20 0 Skill Tactics (Assault Doctrine) Tactics (Assault Doctrine) +20 300 Skill Tactics (Assault Doctrine) +10 Tactics (Defensive Doctrine) 100 Skill – Tactics (Defensive Doctrine) +10 200 Skill Tactics (Defensive Doctrine) Tactics (Defensive Doctrine) +20 300 Skill Tactics (Defensive Doctrine) +10 Abhor the Witch 600 Talent – Scourge of Heretics 500 Talent – Slayer of Daemons 500 Talent –
 
 cannot believe that they are somehow without fault or flaw. This is especially true of obviously tainted allies, despite any kind of sanctioning, such as psykers, abhumans, and navigators. When the Battle-Brother must deal with anyone with a psychic gift (not including Librarians of his own Chapter), or a mutation (no matter how benign or beneficial) he suffers a –10 to Fellowship Tests. Such a cold reception is almost always reciprocated and such individuals often feel intensely uncomfortable in the presence of the Battle-Brother, aware of the hulking warrior’s scorn, and worsen their Disposition (see page 276 of the DEATHWATCH Core Rulebook) by one step when in the Battle-Brothers presence. Level 2 (True Sons of the Emperor): While it has always been held that the Adeptus Astartes stand above all other warriors of the God-Emperor, many of the Chapters consider themselves equals and there is usually a degree of respect afforded between Battle-Brothers no matter their origins. Red Scorpions can come to believe that this is a falsehood, and that no other Chapter can hope to match their loyalty, seeing other Space Marines are lesser copies of themselves and ultimately not as worthy of their position in the armies of the Emperor. The effects of Only the Pure (see above) now apply to Space Marines as well (with the exception of other Red Scorpions). In addition, if the Battle- Brother is squad leader he must reduce the amount of Cohesion he contributes to the Kill-team by 2, or 1 if there is at least one other Red Scorpion as part of the Kill-team. Level 3 (None but Us): In time, a Red Scorpions Battle- Brother can come to believe that only his Chapter alone can be trusted and those around him, despite their outward claims and displays of loyalty, are in fact unreliable; traitors waiting to turn their cloaks. Though the Battle-Brother would not move against such men without just cause, as such rash actions would shame his Chapter and go against the Codex Astartes which he holds in such high regard, he will be careful not to give them too much power over him or expose his back unless he has to. The Battle-Brother will not work well in a Kill-team with members of other Chapters. All Squad Mode abilities cost 1 additional Cohesion point if they include the Battle-Brother and the Battle- Brother cannot benefit at all from the Squad Mode abilities of other Chapters (though they may still be active and used by the other members of the Kill-team as normal).
 
@@ -895,7 +895,7 @@ Action: Half Action Opposed: Yes Range: 20m x Psy Rating Sustained: No Descripti
 
 ERS]V "¶"#+ CVUDT`caZ`_d AdjTYZT A`hVcd
 
-Power XP Cost Prerequi si tes Bone Breaker 1000 Str 45+ Tormented Flesh 10 00 WP 40+ Word of the Code x Astartes 1500 Fel 40+
+Power XP Cost Prerequisites Bone Breaker 1000 Str 45+ Tormented Flesh 10 00 WP 40+ Word of the Codex Astartes 1500 Fel 40+
 
 #### WORD OF THE CODEX ASTARTES
 
@@ -1005,35 +1005,35 @@ As a proud Successor to the Ultramarines Legion, the Marines Errant Chapter foll
 
 <!-- page 47 -->
 
-ER S]V "¶"$ + >RcZ_Vd 6ccR_e ARded
+ERS]V "¶"$ + >RcZ_Vd 6ccR_e ARded
 
-1d5 Resu lt Past Experience
+1d5 Result Past Experience
 
-Xenos Tech: The Marine s Errant are often desperately short of supp lies just as they are of Battle- Brothers. This could be a result of only a small portion of the fleet being on hand or pa rt of the heavy losses time has delive red to the Chapter. To win a battle or ser ve your Chapte r you have mad e use of xenos tech when arms and armou r of the Chapter were not avai labl e, and while your commanders have accepted this nece ssity, oth ers may not be so forgiv ing if they learn the tr an sgression.
+Xenos Tech: The Marines Errant are often desperately short of supplies just as they are of Battle- Brothers. This could be a result of only a small portion of the fleet being on hand or part of the heavy losses time has delivered to the Chapter. To win a battle or serve your Chapter you have made use of xenos tech when arms and armour of the Chapter were not available, and while your commanders have accepted this necessity, others may not be so forgiv ing if they learn the transgression.
 
 1
 
-Deck Officer: Many Marines Errant also serv e as officers and crew aboard the ir vessels and learn much about the ways of naval warfare. You have spent time as a deck officer aboard one of the Chapter’ s stri ke cruisers or battle-barges and understand how such warships function in ba ttle.
+Deck Officer: Many Marines Errant also serve as officers and crew aboard their vessels and learn much about the ways of naval warfare. You have spent time as a deck officer aboard one of the Chapter’ s strike cruisers or battle-barges and understand how such warships function in battle.
 
 2
 
-Cr us ad er: The Marines Errant Chapter participates in numerous crusades ac ross the galaxy, elements of it s Chapter fighting to free new sectors of space and reclaim those once belonging to the Imperium. You are a veteran of one such crusade and have earned crusade medallions and honour du ring your service.
+Crusader: The Marines Errant Chapter participates in numerous crusades across the galaxy, elements of its Chapter fighting to free new sectors of space and reclaim those once belonging to the Imperium. You are a veteran of one such crusade and have earned crusade medallions and honour during your service.
 
 3
 
-Hit and Run: Boarding actions are a bloody business and while raiding enemy ves sels with assault craft in the midst of battle is common, few return to claim glory for their actions. You are a sur vivo r of a daring hit and run boarding action against an enemy ship and have earned honour in the eyes of your peers as well as scars to prove your bravery.
+Hit and Run: Boarding actions are a bloody business and while raiding enemy vessels with assault craft in the midst of battle is common, few return to claim glory for their actions. You are a survivor of a daring hit and run boarding action against an enemy ship and have earned honour in the eyes of your peers as well as scars to prove your bravery.
 
 4
 
-Ship Gunner: Just as many Marines Errant serve as officers, others also learn the wor kings of their vessels from the lower decks. You have served on the gun decks of a battle-barge or st ri ke cruiser and have learnt about the workings of the massive macro cannon and lance batteri es suc h vessels use as well as how to direct the huge gangs of Chapter serfs and servitors which keep them running.
+Ship Gunner: Just as many Marines Errant serve as officers, others also learn the workings of their vessels from the lower decks. You have served on the gun decks of a battle-barge or strike cruiser and have learnt about the workings of the massive macro cannon and lance batteries such vessels use as well as how to direct the huge gangs of Chapter serfs and servitors which keep them running.
 
 5
 
 would dare to battle the Imperium of Man. This approach does leave the Chapter less capable against some foes than members of a Chapter that had focused tightly on learning the most effective means to overcome a particular target. However, it offers the advantage that they are less expectant of a particular enemy strategy or predisposed to use a specific—and potentially predictable—strategy of their own. Due to the losses that the Marines Errant Chapter has sustained, they are often conservative of their equipment. Heavy tanks, Dreadnoughts, and the rarest wargear items are only used when absolutely required by a given situation. The Chapter has sustained significant losses through the course of its many crusades and can ill-afford to sustain additional ones. In some cases, this may leave the Space Marines in the field less well-equipped than would be ideal for a given circumstance. However, through their devotion and understanding of the Codex Astartes, the Marines Errant are confident in their abilities to overcome any opponent. It is clear that the Marines Errant go to extreme measures to repair any equipment that suffers Damage in the field, due to the expertise of their Techmarines. A few fortunate discoveries
 
-ERS]V "¶"%+ >R cZ_Vd6ccR_e?R^Vd
+ERS]V "¶"%+ >RcZ_Vd6ccR_e?R^Vd
 
-1d10 Result Na me 1 Tu lius 2 Fali nae 3 Eurani us 4 Clad us 5 Nacran 6 Ludnae 7 Pers nu s 8 Ha er on 9 Odye rus 10 Ferrae
+1d10 Result Name 1 Tulius 2 Fali nae 3 Eurani us 4 Clad us 5 Nacran 6 Ludnae 7 Pers nus 8 Haeron 9 Odye rus 10 Ferrae
 
 %'
 
@@ -1049,9 +1049,9 @@ The Marines Errant are devoted servants of the Emperor and never refuse the call
 
 <!-- page 48 -->
 
-ERS]V"¶"&+ >RcZ_Vd6c cR _e 4YR aeVc 2Ug R_TV^V_e
+ERS]V"¶"&+ >RcZ_Vd6ccR _e 4YRaeVc 2UgR_TV^V_e
 
-Advance Cost Type Pr er equisites Co mmand 100 Sk ill — Command +10 200 Skil l Command Comm and +20 300 Skill Comm an d +10 Navigati on (Stel lar) 100 Skill — Navi gati on (Stel lar) +10 200 Skill Navigation (Stel lar) Navigation (Stel lar) +20 300 Skill Navigation (Stellar) +10 Pilot (Spa ce Craft) 100 Skill — Pilot (Space Craft) +10 200 Skill Pilot (Spa ce Craft) Pilot (S pace Craft) +20 300 Skill Pilot (Space Craft) +1 0 Good Reput ation (Imperial Navy) 300 Talent Fel 50, Peer (Imperial Navy) Peer (Imperial Navy) 300 Talent Fel 30 Talented (Pi lot) 500 Talent —
+Advance Cost Type Prerequisites Command 100 Skill — Command +10 200 Skill Command Command +20 300 Skill Command +10 Navigation (Stellar) 100 Skill — Navigation (Stellar) +10 200 Skill Navigation (Stellar) Navigation (Stellar) +20 300 Skill Navigation (Stellar) +10 Pilot (Space Craft) 100 Skill — Pilot (Space Craft) +10 200 Skill Pilot (Space Craft) Pilot (Space Craft) +20 300 Skill Pilot (Space Craft) +1 0 Good Reputation (Imperial Navy) 300 Talent Fel 50, Peer (Imperial Navy) Peer (Imperial Navy) 300 Talent Fel 30 Talented (Pilot) 500 Talent —
 
 Though it means the Chapter is scattered across the stars, no member of the Marines Errant would ever refuse such a call to duty and takes it as a mark of honour and pride that their Chapter has such a valourous history. Level 1 (Unending Valour): The Battle-Brother has become filled with pride in the history of his Chapter’s bravery and devotion and sees his own existence as a vital part of continuing its traditions. When his Kill-team is required to do their duty he will make sure that it is carried out, squashing any doubt his fellow Battle-Brothers might have or any weakness they might show in the face of honour. When facing a foe with a Fear Rating for the first time (see page 277 of the DEATHWATCH Core Rulebook) the Battle-Brother must make a Challenging (+0) Willpower Test. If they fail, they gain the Frenzy Talent for the encounter and must strive to destroy the Fear causing foe. During this time they cannot initiate or benefit from any Squad Mode abilities. Level 2 (Duty through Sacrifice): True duty can only be proven in death or an equally potent sacrifice, a fact which is known to all true servants of the God-Emperor. The Battle- Brother knows that to prove himself he must be the one to stand in the way of the blade or shield his comrades from the blast, so that there can be no doubt about his devotion or his loyalty to the Emperor. When using Squad Mode abilities (see page 219 of the DEATHWATCH Core Rulebook) where the Battle-Brother has the option to take Damage or hits for his companions or give them his Reaction (such as the Soak Fire or Tactical Spacing abilities) he must do so if at all possible. Level 3 (Lead the Charge): In boarding actions, the greatest honour goes to those first through the breech and first to face the foe. The Battle-Brother accepts that he must take this role as his honour demands it, and it is just another way to prove his courage and loyalty in the eyes of his peers. If there is a choice or a chance to lead a charge or be the first to face the enemy, the Battle-Brother must take it. Furthermore he will seek out such opportunities, volunteering for dangerous duties if they mean he will get to lead others into the fray. In combat, the Battle-Brother will also seek out the most dangerous or powerful looking foes, even at the cost of ignoring closer or more pressing enemies.
 
@@ -1087,9 +1087,9 @@ would affect both the Battle-Brother and the squad member he is trying to protec
 
 The following section presents a set of Psychic Powers unique to the Librarians of the Marines Errant Chapter. Details of how to use Psychic Powers may be found on page 189 of the DEATHWATCH Core Rulebook. Only Marines Errant Librarians have access to Marines Errant Psychic Powers. These powers may be purchased with Experience Points, provided the Librarian meets the power’s Prerequisites and XP Cost as detailed on Table 1–16: Marines Errant Psychic Powers.
 
-ERS]V "¶"'+>RcZ_Vd 6c cR _e AdjTYZT A`hVcd
+ERS]V "¶"'+>RcZ_Vd 6ccR _e AdjTYZT A`hVcd
 
-Po wer XP Cost Prerequi sites Darkness Gate 1500 Per 40+ Shad ow s in the Stars 1000 — Void Hammer 2000 WP 40+
+Power XP Cost Prerequisites Darkness Gate 1500 Per 40+ Shadows in the Stars 1000 — Void Hammer 2000 WP 40+
 
 <!-- page 50 -->
 
@@ -1193,35 +1193,35 @@ behind, as many sergeants are reluctant to hold their units at range long enough
 
 <!-- page 55 -->
 
-ER S]V "¶"( + 7]VdY EVRcVcdARded
+ERS]V "¶"( + 7]VdY EVRcVcdARded
 
-1d5 Resu lt Past Exper ience
+1d5 Result Past Experience
 
-Atroci ty : The Flesh Teare rs have be en part of numerous atrocities during their time, including the destruction of allies an d the ki lling of civilian populations. You have been part of such an atrocity; alon gside your brothers yo u succumbed to the Red Thirst an d fell upon bystanders or those you were me ant to protect, cutt ing them down with out mercy or thought.
+Atrocity : The Flesh Tearers have been part of numerous atrocities during their time, including the destruction of allies and the killing of civilian populations. You have been part of such an atrocity; alongside your brothers you succumbed to the Red Thirst and fell upon bystanders or those you were meant to protect, cutt ing them down with out mercy or thought.
 
 1
 
-Kin Slayer: In rare instances and in the depths of rage, a Flesh Tearer may cut down a brother, either of his own Cha pter or from another. You have committed suc h a crime, and sho uld it come to light ther e ma y be a price to pay for your transgression either from your own Chapter Master or from the Deat hwatch itself which has no tolerance for such sins.
+Kin Slayer: In rare instances and in the depths of rage, a Flesh Tearer may cut down a brother, either of his own Chapter or from another. You have committed such a crime, and should it come to light there may be a price to pay for your transgression either from your own Chapter Master or from the Deathwatch itself which has no tolerance for such sins.
 
 2
 
-Vangua rd of the Chapter: In recent years the Flesh Tearers have th rown themsel ves into the vanguard of the Emperor’s crusades and wars in the hopes of mending their reputatio n and winning glor y. You have served in the Cha pter’s vanguard and su rvived one of these hi gh risk mi ssions gaining hon our within your own Chapter and respect from tho se privy to your dee ds .
+Vanguard of the Chapter: In recent years the Flesh Tearers have thrown themselves into the vanguard of the Emperor’s crusades and wars in the hopes of mending their reputation and winning glory. You have served in the Chapter’s vanguard and survived one of these high risk missions gaining honour within your own Chapter and respect from those privy to your deeds .
 
 3
 
-Head Hunter: A Fles h Tearer Battle- Br ot her ma y focus hi s rage if he is ab le and use it to take down powerful foes. You have achieved such a feat, and in the throes of the Black Rage have slain a powerful enemy. Those who understand the Black Rage see this as a measure of personal cont rol to be commende d while those that do not simply honour your victory.
+Head Hunter: A Flesh Tearer Battle- Brother may focus his rage if he is able and use it to take down powerful foes. You have achieved such a feat, and in the throes of the Black Rage have slain a powerful enemy. Those who understand the Black Rage see this as a measure of personal control to be commended while those that do not simply honour your victory.
 
 4
 
-Shadow of Hope: Some Flesh Tearers cope with the curse of their Primarch better than other s, espe cially new recruits which are not so consumed by its madness. You are such a recruit and for whatev er reason have displayed som e control over the Black Rage giving the Chapter hope that you and Battle-Bro thers like you might mean its continued existence, once they und erstand why you are resi stant.
+Shadow of Hope: Some Flesh Tearers cope with the curse of their Primarch better than others, especially new recruits which are not so consumed by its madness. You are such a recruit and for whatever reason have displayed some control over the Black Rage giving the Chapter hope that you and Battle-Brothers like you might mean its continued existence, once they understand why you are resistant.
 
 5
 
 eliminate any foes that stand before them. Tragically, this results in an unacceptably high incidence of death among the pilots of these machines, but this does have the benefit of freeing sarcophagi for the use of other Battle-Brothers that fall prey to the Black Rage. As the Flesh Tearers often charge into battle, they have taken a number of specialised measures to assist them as they charge. The Flesh Tearers also have an unique battle cry that they let loose as they attack their foes. While the cry is created by the Space Marines’ vocal cords, it is enhanced and amplified by their power armour’s vox-systems. First hand reports confirm that opponents are often stunned into immediate submission when they hear the terrible sound as defenders come face to face with the savagery of these Battle-Brothers.
 
-ER S]V "¶ ")+7]VdYEVRcVcd?R^Vd
+ERS]V "¶ ")+7]VdYEVRcVcd?R^Vd
 
-1d10 Result Name 1 Calesh 2 Torox 3 Terath 4 De lath 5 Pa rin 6 Celedan 7 Aaerin 8 Gorlin 9 Tanr im 10 Fl ae n
+1d10 Result Name 1 Calesh 2 Torox 3 Terath 4 De lath 5 Pa rin 6 Celedan 7 Aaerin 8 Gorlin 9 Tanr im 10 Fl aen
 
 &%
 
@@ -1235,9 +1235,9 @@ Like the Blood Angels and many of their other successor Chapters, the Flesh Tear
 
 <!-- page 56 -->
 
-ERS]V"¶"*+ 7]VdY EVRc Vcd 4YRaeVc 2U gR_TV^ V_e
+ERS]V"¶"*+ 7]VdY EVRcVcd 4YRaeVc 2UgR_TV^ V_e
 
-Advance Co st Type Prerequisites Frenzy 400 Tale nt – Bers erk Charge 600 Ta lent – Fearless 500 Talent – Ba ttle Rage 500 Talent Frenzy Furious Assault 600 Talent WS 35 Me ntal Rage 60 0 Talent Fr enzy Whirlwind of Death 1000 Talent –
+Advance Cost Type Prerequisites Frenzy 400 Talent – Berserk Charge 600 Talent – Fearless 500 Talent – Battle Rage 500 Talent Frenzy Furious Assault 600 Talent WS 35 Mental Rage 60 0 Talent Frenzy Whirlwind of Death 1000 Talent –
 
 Tearer Battle-Brother knows that for them suffering the Black Rage is not a question of if, but when, and then how long they can last until they completely lose their ability to tell friend from foe. Level 1 (Extreme Frenzy): The Battle-Brother completely loses control when he frenzies and finds it almost impossible to claw his way back to reason as long as there are foes to fight and blades drawn. Even when foes are not near, the madness of Frenzy grips him and he rages endlessly for battle and blood, howling out his anger and striking the ground with his blade. If the Battle- Brother has the Frenzy Talent, then he could lose control at any moment. Any time the Battle-Brother takes damage, is confronted with a clear threat, or is put in a position of great stress (as determined by the GM), the Battle-Brother must make a Difficult (–10) Willpower Test as a Free Action to avoid becoming Frenzied. If he passes, he is able to contain his fury for the duration of the encounter or until he is forced to make another test. If the he fails the Test, he immediately becomes Frenzied. Level 2 (Blood Madness): The Flesh Tearers thirst for the blood of their foes when in the grips of the Red Thirst and long to see it spilled across the ground in great arcs and gouts. They also crave the feeling of hot blood on their skin and splattering across their armour staining the dark red a darker shade still. The Battle-Brother must engage foes in close combat if possible, either making melee attacks against them or shooting point black with pistols so that their blood spills at his feet. When he downs a foe, he must make a Hard (–20) Willpower Test to resist the urge to spend his next turn hacking or blasting the foe’s corpse apart. If the Battle- Brother is hit by an attack (though not if he is attacked and missed) while hacking at a foe, he will turn his attention to his new attacker instead. Level 3 (Animal Within): Near the end, a Flesh Tearer is little more than an animal filled with fury and madness striking out at all those around him. While he may still have lucid moments where he remembers the warrior he once was, these are fleeting and quickly gone to be replaced with only the thought of killing and the thirst for blood. The Battle- Brother suffers a –30 to any Characteristic or Skill Test when not in combat. The Battle-Brother may not use any Skill which is based on Intelligence, Willpower or Fellowship. In combat, he must make a Hard (–20) Willpower Test to choose his target, otherwise he will attack the nearest target (friend or foe) determined randomly if there is more than one to choose from.
 
@@ -1263,9 +1263,9 @@ Action: Free Action Cost: 2 Sustained: Yes Effects: The Flesh Tearers are well k
 
 well schooled in such vicious attacks, which often disregard the more prudent and considered assaults as laid out by the Codex Astartes. When the Battle-Brother and other members of his Kill-team within Support Range make a Charge Action they may choose for it to be a Reckless Assault. A Reckless Assault follows all the normal rules for Charging (as described on page 238 of the DEATHWATCH Core Rulebook), however, if he managed to kill his foe with his Charge attack he may immediately make another Charge Action as a Free Action provided there is another foe within charge range. A Battle- Brother may only make one additional charge as part of a Reckless Assault even if he manages to also slay his second foe with his attack. The drawback of making a Reckless Assault is that the Battle-Brother completely ignores any kind of defence against his foes and as a result loses his Reaction for that turn. Improvement: At Rank 4 the Battle-Brother increases his chance to hit when Charging by +10, this is in addition to the normal bonus to Weapon Skill for charging. At Rank 7 the Battle-Brother adds an additional 1d10 to Damage for the first attack made during a charge.
 
-YZT A` hV cd
+YZT A` hVcd
 
-Powe r XP Cos t Prer eq uisites Depths of Rage 500 – Flensing 1000 – Razor Blades 1500 WP35+
+Power XP Cost Prerequisites Depths of Rage 500 – Flensing 1000 – Razor Blades 1500 WP35+
 
 &'
 
@@ -1385,27 +1385,27 @@ Their millennia of active crusading also necessitated that the Crimson Fists wou
 
 <!-- page 63 -->
 
-ER S]V "¶ #" + 4cZ^d`_ 7Zded AR ded
+ERS]V "¶ #" + 4cZ^d`_ 7Zded ARded
 
-1d5 Resu lt Past Experience
+1d5 Result Past Experience
 
-Ork Killer: All Crimson Fi sts ar e trained to deal with Orks, and most have faced the m in bat tle in the co untless wars the Chapt er has fought against the greenskins. Du ring your early years as a Battle- Br other you pers onal ly slew a mi ghty Nob, a favourable sig n in the eye s of the Chapter and a deed you mu st always try to live up to.
+Ork Killer: All Crimson Fists are trained to deal with Orks, and most have faced them in battle in the countless wars the Chapter has fought against the greenskins. During your early years as a Battle- Brother you personally slew a mighty Nob, a favourable sign in the eyes of the Chapter and a deed you must always try to live up to.
 
 1
 
-Glorious Anc estors: The Cr imson Fists bo as t many heroes in their long and glorious history, men honoured by the Emperor for their deeds. You are of th e blood of such he rores, and since your induct ion into the Chapter you have always been reminded of this fact an d the great glory which is expect ed of you.
+Glorious Ancestors: The Crimson Fists bo ast many heroes in their long and glorious history, men honoured by the Emperor for their deeds. You are of the blood of such he rores, and since your induct ion into the Chapter you have always been reminded of this fact and the great glory which is expected of you.
 
 2
 
-Volt igern Veteran: Until recently, the Crimson Fists were a fleet-bo rn Cha pter without a constant ho me world, though all that changed after the Voltigern crusade when the y were awarded Rynn’s World. You were there when the Chapter was victorious and are among the favo ured few to be abl e to recount the tale for your Battle-Brothers.
+Voltigern Veteran: Until recently, the Crimson Fists were a fleet-born Chapter without a constant home world, though all that changed after the Voltigern crusade when they were awarded Rynn’s World. You were there when the Chapter was victorious and are among the favoured few to be able to recount the tale for your Battle-Brothers.
 
 3
 
-Rynn’s World Native: Rynn’s World is a peaceful and civilised world from which the Chap ter does not usually recruit (favouring nearby feral worlds instead). You are a rare exception and ha ve prove n yourself worthy of the Chapter, but must constantly show your brothers you are just as adept in combat despi te your heritage .
+Rynn’s World Native: Rynn’s World is a peaceful and civilised world from which the Chapter does not usually recruit (favouring nearby feral worlds instead). You are a rare exception and have proven yourself worthy of the Chapter, but must constantly show your brothers you are just as adept in combat despite your heritage .
 
 4
 
-Divided Loyalties: Most Crimson Fists embrace the ir new masters in the Deat hwatch and the glory their service promises. You have not adjusted as your brothers have, and find loyalty to the Kill-team abov e loya lty to your Chapter hard. While yo u wear the black of the De athwatch and follow the orders of the Watch-Capta in, you cannot fully accept those around you are true eq uals.
+Divided Loyalties: Most Crimson Fists embrace their new masters in the Deathwatch and the glory their service promises. You have not adjusted as your brothers have, and find loyalty to the Kill-team above loyalty to your Chapter hard. While you wear the black of the Deathwatch and follow the orders of the Watch-Captain, you cannot fully accept those around you are true equals.
 
 5
 
@@ -1423,13 +1423,13 @@ this can come too late. When the Battle-Brother wishes to retreat from a combat 
 
 ERS]V"¶##+ 4cZ^d`_7Zde ?R^Vd
 
-1d10 Result Name 1 Alrovez 2 Calremus 3 Aaerov 4 Ganicus 5 Palan 6 Ashmau s 7 Morraus 8 Sanche v 9 Oranis 10 Drak au s
+1d10 Result Name 1 Alrovez 2 Calremus 3 Aaerov 4 Ganicus 5 Palan 6 Ashmaus 7 Morraus 8 Sanchev 9 Oranis 10 Drak aus
 
 <!-- page 64 -->
 
-ER S]V "¶ #$+ 4c Z^d`_ 7Zded 4YRaeVc 2U gR_TV^ V_e
+ERS]V "¶ #$+ 4cZ^d`_ 7Zded 4YRaeVc 2UgR_TV^ V_e
 
-Advance Co st Ty pe Prerequisites Lore: Forbidden (Xenos) 10 0 Skill – Lore : Forbidden (Xenos ) +1 0 200 Skill Lore: Forbid den (Xenos) Lore: Forbidden (Xenos ) +20 300 Skill Lore: Forbid den (Xenos) +10 Ca ll to Vengeanc e 60 0 Ta lent Fe l 30 Die Hard 60 0 Talent WP 40 Du ty Unto Death 60 0 Talent WP45 Hatr ed (Orks) 40 0 Talent – Hu nter of Aliens 500 Talent – Tr ue Grit 600 Talent T 40
+Advance Cost Type Prerequisites Lore: Forbidden (Xenos) 10 0 Skill – Lore : Forbidden (Xenos ) +1 0 200 Skill Lore: Forbidden (Xenos) Lore: Forbidden (Xenos ) +20 300 Skill Lore: Forbidden (Xenos) +10 Call to Vengeance 60 0 Talent Fel 30 Die Hard 60 0 Talent WP 40 Duty Unto Death 60 0 Talent WP45 Hatred (Orks) 40 0 Talent – Hunter of Aliens 500 Talent – True Grit 600 Talent T 40
 
 Level 3 (Unto Death): The Battle-Brother has come to accept that perhaps only the cost of his own life will be enough to secure victory and is gladly willing to give it up. This can have dire consequences should the circumstances present him with a chance to martyr himself for the Emperor and bring ruin to the enemies of the Imperium. Once the Battle-Brother suffers Critical Damage, he gains a fatalistic desire to sell his life for the cause and will choose to expend his own life for a chance at victory or the safety of his brothers. This means he will fight on regardless of his wounds and continue to attack or place himself in the path of attacks even though the next blow could mean his end. He will also gladly accept suicidal or near suicidal tasks (such as disarming unstable warheads, leading a forlorn hope or holding a breach to buy time for his companions) without complaint. Should the Battle-Brother die fulfilling such tasks, he may still expend a Fate Point as normal to somehow survive.
 
@@ -1485,9 +1485,9 @@ Crimson Fists Librarian Aeron uses the Bloody Fist power against an Ork, hitting
 
 Action: Free Action Opposed: No Range: 5m x Psy Rating Sustained: Yes Description: Duty is paramount to a Crimson Fists Space Marine and even when the shadow of death falls upon him or his companions he will continue to fight on to the end. The Librarian steels his own spirit or that of one of his companions to fight on to the end, even when the body should have given up and all hope is gone. Either the Librarian or a single ally within range can be the target of enduring duty. While the power is maintained, the target can fight on for a number of turns equal to Psy Rating after he suffers a critical result which will kill him and ignores any levels of Fatigue gained as a result of Critical Damage. At the end of this time he dies as normal (though he
 
-ERS]V "¶#%+4cZ^d` _ 7ZdedAdjT YZT A`hVcd
+ERS]V "¶#%+4cZ^d` _ 7ZdedAdjTYZT A`hVcd
 
-Power XP Cos t Prerequisi te s Bloo dy Fist 1500 WP45+ Enduring Dut y 1000 – Ha mmer of Man 1500 WP35+
+Power XP Cost Prerequisites Bloody Fist 1500 WP45+ Enduring Duty 1000 – Hammer of Man 1500 WP35+
 
 may still burn a Fate Point to survive as normal). He still retains the effects of any Damage accrued from Critical Damage (such as missing limbs or lost eyes) and should he suffer further Critical Damage rolls a 1d10 on the appropriate critical effects table to see if he suffers further crippling injuries ignoring any result of death or levels of Fatigue. Even with the psychic will of the Librarian sustaining him, the Battle-Brother can still be destroyed (and killed) if he suffers twice his total starting number of wounds (after reduction for armour and Toughness Bonus) in a single hit. A Battle-Brother who is under the effects of this Power cannot regain lost Wounds or repair effects accrued as a result of Critical Damage. Any abilities or actions that would do so simply do not work on the Battle-Brother.
 
@@ -1587,27 +1587,27 @@ When preparing for an engagement, the Howling Griffons adhere strictly to the te
 
 <!-- page 71 -->
 
-ER S]V "¶#& + 9`h]Z_X 8c ZWW`_dARded
+ERS]V "¶#& + 9`h]Z_X 8cZWW`_dARded
 
-1d5 Resu lt Past Experience
+1d5 Result Past Experience
 
-Ancien t Oa th: The Ho wling Gr if fons take their oaths to the Emperor very seriousl y, and frequently make oaths upon embarking on an impo rtant mission or crusade. You have taken one of these oaths be fore your secondme nt to the Deathwatch and its complet ion still hangs over your head reminding yo u that if you get th e chance it must be completed.
+Ancient Oath: The Howling Griffons take their oaths to the Emperor very seriously, and frequently make oaths upon embarking on an important mission or crusade. You have taken one of these oaths before your secondment to the Deathwatch and its completion still hangs over your head reminding you that if you get the chance it must be completed.
 
 1
 
-Silencing the Wo rd: The Wo rd Bearers are the Howling Griffon’s most ha ted foes and it is the Chapters on- goin g mission to destroy them. You have faced the Word Bearers in battle and been touche d strongly by this bitterness, so much so that you now under stand why they must al l be destroyed, no matter the cost.
+Silencing the Word: The Word Bearers are the Howling Griffon’s most hated foes and it is the Chapters on- going mission to destroy them. You have faced the Word Bearers in battle and been touched strongly by this bitterness, so much so that you now under stand why they must all be destroyed, no matter the cost.
 
 2
 
-Past Failures: A failure, and the duty to correct it, can be part of being a Ba ttle-Brother of the Ho wling Griffons; such are the high standards the Chapter holds to all its members. You have suffered such a failure and are haunted by the need to clear it from your record, either through somehow completing an old goal or gaining new glory to eclipse your own past.
+Past Failures: A failure, and the duty to correct it, can be part of being a Battle-Brother of the Howling Griffons; such are the high standards the Chapter holds to all its members. You have suffered such a failure and are haunted by the need to clear it from your record, either through somehow completing an old goal or gaining new glory to eclipse your own past.
 
 3
 
-Mancora Native: The Howling Griffons recruit from the war world of Man cora, a planet scarred by endless wars and conflict. You have come from this world, a soldier since you wer e old enough to hold a gun andyou have only ever known fighting a war and the sounds of explosions in your ears.
+Mancora Native: The Howling Griffons recruit from the war world of Mancora, a planet scarred by endless wars and conflict. You have come from this world, a soldier since you were old enough to hold a gun andyou have only ever known fighting a war and the sounds of explosions in your ears.
 
 4
 
-Broken Vow: Not every oath taken by the Howling Griffons has been or can be completed, and som e are broken by circumstances beyond the control of even the strongest wille d Battle-Brothers. You have suffered such a broken oat h, una ble to complete your vow because of events beyond your control. This failure still haunts you and you constantly strive to make up for it.
+Broken Vow: Not every oath taken by the Howling Griffons has been or can be completed, and some are broken by circumstances beyond the control of even the strongest willed Battle-Brothers. You have suffered such a broken oath, unable to complete your vow because of events beyond your control. This failure still haunts you and you constantly strive to make up for it.
 
 5
 
@@ -1625,15 +1625,15 @@ In the year 220.M38 the Howling Griffons Chapter suffered its darkest day at the
 
 Chapter Master Orlando Furioso and the Chapter’s first company were ambushed in the void by Lord Periclitor and his Word Bearers. In the bitter struggle that followed, the first company and Orlando were slain, the Howling Griffon’s Chapter Master lashed to his own Thunderhawk and left to drift in orbit as a final insult to the Howling Griffons. Since that day, the Chapter has fostered and nurtured a deep and unrelenting hatred of the Word Bearers, and a vow to seek retribution against them and their lord Periclitor no matter the cost. It is a hatred which simmers in the heart of every Howling Griffon Battle- Brother but one which can spill over in times of madness and consume them and their every thought. Level 1 (The Price of Treachery): The Battle- Brother has become increasing obsessed with the Word Bearers treachery and relives their fateful ambush in his mind over and over again. While this spurs him on to
 
-ERS]V"¶#'+9`h]Z_X 8c ZWW` _d ?R^Vd
+ERS]V"¶#'+9`h]Z_X 8cZWW` _d ?R^Vd
 
 1d10 Result Name 1 Torl eno 2 Ho lmand 3 Lucena 4 Tibero 5 Jilantis 6 Armanos 7 Rege nus 8 Tenparo 9 Darianus 10 Pa latis
 
 <!-- page 72 -->
 
-ERS]V"¶#(+ 9`h]Z_X 8cZWW`_d 4YR aeVc 2UgR_TV^V _e
+ERS]V"¶#(+ 9`h]Z_X 8cZWW`_d 4YRaeVc 2UgR_TV^V _e
 
-Advance Cost Ty pe Prer equisite s Lo re: Schola stic (Codex Astartes ) +10 200 Skill – Lore : Scholastic (Codex Astartes) +20 300 Skill Lore: Scholastic (Co dex Astartes) +10 Tactics (any one) 200 Sk ill – Bl adem aster 600 Ta lent WS 30, Melee Weapon Trai ni ng (any) Bolter Drill 500 Talent – Co mbat Master 600 Talent WS 30 Iron Discipl ine 400 Talent WP 30, Command Into the Jaws of Hel l 500 Talent Iron Discipline Wa ll of Steel 800 Talent Ag 35
+Advance Cost Type Prerequisites Lore: Scholastic (Codex Astartes ) +10 200 Skill – Lore : Scholastic (Codex Astartes) +20 300 Skill Lore: Scholastic (Codex Astartes) +10 Tactics (any one) 200 Skill – Bl adem aster 600 Talent WS 30, Melee Weapon Training (any) Bolter Drill 500 Talent – Combat Master 600 Talent WS 30 Iron Discipline 400 Talent WP 30, Command Into the Jaws of Hell 500 Talent Iron Discipline Wall of Steel 800 Talent Ag 35
 
 seek out the hated Word Bearers, it also leads him to see treachery in other places, comparing the great crime perpetrated against his Chapter with other events as they unfold. The merest hint of treachery is enough to prompt a strong and violent response from the Battle-Brother, one which he may not be able to control. If the Battle- Brother comes into contact with a suspected traitor (to the Imperium, the Deathwatch, or his Chapter) he must make a Routine (+20) Willpower Test. If he passes, he can restrain himself but will be very unpleasant to the known or suspected traitor, while if he fails he will see it as his place to punish them, perhaps even with summary execution if their crime is great enough. Level 2 (Trail of the Traitors): As the Battle- Brothers hatred of traitors grows and his obsession with finding and exterminating the Word Bearers heightens, he will be loath to give up any mission or lead which could lead to them. On a mission, this could mean going out of his way to seek out known or suspected traitors or even changing the mission objectives to include their capture or destruction. In other settings, it can mean an obsessive thirst for knowledge and seeing out dangerous or forbidden texts if it means gaining a clue to the location and crimes of a traitor. In both instances, if the subverting of a mission or the seeking of knowledge would place the Battle-Brother or his squad in extreme danger, the GM may allow a Routine (+20) Willpower Test to resist, unless the action pertains directly to the Word Bearers and then no Test should be allowed. Level 3 (In the Eye of Terror and Beyond): The Battle-Brothers hunger to eradicate the Word Bearers and repay them for their crimes against the Chapter culminates in doing whatever it takes to see them destroyed. The Battle-Brother will always seek out Chaos Space Marines in any combat situation or mission, and if it falls within their power they will see their squad face off against Chaos Space Marines as often as possible, trying to ensure their deployment to warzones and campaigns where they might come face to face with them. When these hated foes are encountered, the Battle-Brother will do everything in his power to destroy them and see they do not escape, even if it means leaving others behind to chase them down wherever they might run.
 
@@ -1685,9 +1685,9 @@ Action: Full Action Opposed: No Range: Self Sustained: No Description: Librarian
 
 Action: Half Action Opposed: No Range: 10m x Psy Rating Radius Sustained: No Description: The Librarian calls to the Warp and draws forth a mighty cry like a diving bird of prey to cow his foes with fear and shatter their resolve. This cry is also a potent weapon against Warp spawn and can shake the ties which bind them to the material plane sending them back from whence they came. When this power is manifested, a number of targets up to the
 
-ERS]V "¶ #)+ 9` h] Z_X 8c ZWW`_d AdjTYZTA`hVcd
+ERS]V "¶ #)+ 9` h] Z_X 8cZWW`_d AdjTYZTA`hVcd
 
-Power XP Cost Prerequisites Blood Oa th 500 – Griffon’ s Ho wl 1500 – Pericl itor’s Ban e 15 00 WP40+
+Power XP Cost Prerequisites Blood Oath 500 – Griffon’ s Howl 1500 – Periclitor’s Bane 15 00 WP40+
 
 Librarian’s Psy Rating within its range count the Librarian as having the Fear (2) Trait for this turn and must make a Fear Test if they can draw line of sight to him or hear his cry (unless they would otherwise be immune to the effects of Fear). In addition, any creatures with the Warp Instability Trait must make an Instability Test (see page 136 of the DEATHWATCH Core Rulebook) with a penalty to their Willpower equal to 2 x Psy Rating. If there is a choice of targets within range and some have the Daemonic Trait, the Librarian must choose these targets first before those without the trait.
 
@@ -1795,27 +1795,27 @@ The Novamarines Chapter stays extremely focused on maintaining the letter and in
 
 <!-- page 79 -->
 
-ER S]V "¶#* + ?`gR^RcZ_Vd ARded
+ERS]V "¶#* + ?`gR^RcZ_Vd ARded
 
-1d5 Resu lt Past Experience
+1d5 Result Past Experience
 
-Tau Hu nt er : The Novamarines in the Jericho Reach have been pit ted against the Tau more than once and learned bitter les sons in these comb ats. You are a veteran of some of these battles against th e Tau and faced the blue-ski nn ed alien s many tim es, learning muc h ab out their ways and gaining either a deep hatred or grudg ing respect for them dependi ng on the nature of your encounters.
+Tau Hunter : The Novamarines in the Jericho Reach have been pit ted against the Tau more than once and learned bitter les sons in these combats. You are a veteran of some of these battles against the Tau and faced the blue-ski nn ed aliens many times, learning much about their ways and gaining either a deep hatred or grudg ing respect for them depending on the nature of your encounters.
 
 1
 
-Ancient Enemies of Man: In the wilds of the Ha lo Stars and the far rea ches of the Ul tima Segmentu m th ere are countless lost worlds and ancient empi res, separated from civilisation by gr eat distances and forgotten by time. You have walked on one of the se worlds and fought the dark thin gs that dwell there, spawned from ancient ruins and deep tombs.
+Ancient Enemies of Man: In the wilds of the Halo Stars and the far reaches of the Ultima Segmentum there are countless lost worlds and ancient empires, separated from civilisation by great distances and forgotten by time. You have walked on one of these worlds and fought the dark things that dwell there, spawned from ancient ruins and deep tombs.
 
 2
 
-Void -f airer: Part of operating in such a vast area is constantly be in g ferrie d from one world to another across great distances in the void. You have spent many years on ships, no t just waiting for battle in cargo holds and crew quarters but exploring and understanding ho w th e vessel operates. This knowledge means you are familiar with many of the ships of the Imperium and can find your way around even the most vast or labyrinthine-like decks and holds.
+Void -fairer: Part of operating in such a vast area is constantly being ferried from one world to another across great distances in the void. You have spent many years on ships, not just waiting for battle in cargo holds and crew quarters but exploring and understanding how the vessel operates. This knowledge means you are familiar with many of the ships of the Imperium and can find your way around even the most vast or labyrinthine-like decks and holds.
 
 3
 
-Crossed the Black Reef: A deep stain upon the Jericho Reach, the BlackReef is a dangerous place of unpredictable tides and rogue worlds which can smash a ship to du st in moments. You ar e one of the few to have crossed the Stygian Break and entered the Black Reef return ing wi th you r life. It is both a mark of pride and a stirring tale to tell whi ch marks you out as both skille d an d lucky.
+Crossed the Black Reef: A deep stain upon the Jericho Reach, the BlackReef is a dangerous place of unpredictable tides and rogue worlds which can smash a ship to dust in moments. You are one of the few to have crossed the Stygian Break and entered the Black Reef returning with your life. It is both a mark of pride and a stirring tale to tell which marks you out as both skilled and lucky.
 
 4
 
-Brot he rs of Ultr amar: Novamarines main tain close ties with their founding Chap ter, the Ul tram arines, and fight beside them whenever they can. You have served extensivel y with the Ul tram arines, either in the Jericho Reach or in another battle somewhere in the Ul tima Segment um. As a result, you are as close to the Battle-Brothers of the Ultramarines Chapter as you are your own brothers and gladl y fight beside them.
+Brothers of Ultramar: Novamarines maintain close ties with their founding Chapter, the Ultramarines, and fight beside them whenever they can. You have served extensively with the Ultramarines, either in the Jericho Reach or in another battle somewhere in the Ultima Segmentum. As a result, you are as close to the Battle-Brothers of the Ultramarines Chapter as you are your own brothers and gladly fight beside them.
 
 5
 
@@ -1823,7 +1823,7 @@ In spite of their extensive history of engagements, the Novamarines Chapter has 
 
 ERS]V "¶$!+ ?` gR^RcZ_Vd?R^Vd
 
-1d10 Result Na me 1 Tarlock 2 Ba eror 3 Ha da rr 4 Karnek 5 Ulroar 6 Wa enor 7 Kaidan 8 Dranar 9 Ka broc 10 Besner
+1d10 Result Name 1 Tarlock 2 Ba eror 3 Ha da rr 4 Karnek 5 Ulroar 6 Wa enor 7 Kaidan 8 Dranar 9 Ka broc 10 Besner
 
 ()
 
@@ -1837,7 +1837,7 @@ The Novamarines Chapter background provides a solid basis for defining your char
 
 ERS]V "¶$" + ?`gR^RcZ _Vd 4YRaeVc 2UgR_TV^ V_e
 
-Advance Cost Type Prer equisites Lore: Common (any two) 100 Skill – Lore: Co mmon (any two) +10 100 Skill Lore: Comm on (any two) Lore : Co mm on (any two) +20 100 Sk ill Lore: Common (any two) +10 Infused Knowledg e (any) 600 Talent Int 40 Talented (any) 600 Talent –
+Advance Cost Type Prerequisites Lore: Common (any two) 100 Skill – Lore: Common (any two) +10 100 Skill Lore: Common (any two) Lore : Common (any two) +20 100 Skill Lore: Common (any two) +10 Infused Knowledge (any) 600 Talent Int 40 Talented (any) 600 Talent –
 
 ## NOVAMARINES PRIMARCH’S CURSE: REVILE THE XENOS
 
@@ -1885,9 +1885,9 @@ Action: Full Action Opposed: No Range: Self Sustained: Yes Description: Drawing 
 
 Action: Half Action Opposed: No Range: 200m x Psy Rating Radius Sustained: Yes Description: The Novamarine Librarian lifts in consciousness and gazes down upon a battlefield from on high picking out details on the ground that even the most sophisticated of sensors might miss. However, while he is gazing at the battlefield, his mind is elsewhere and he is vulnerable to attack and unable to adequately defend himself. While this power is active, the Librarian may use a Full Action to shift his perspective to a vantage point up to 100m times his Psy Rating above or below his current position anywhere within range. For the purpose of all his senses (sight, sounds, smell, etc.) he is considered to be standing in the new location though his body does not move. His senses are also enhanced by this power and while using Sky-Sight to transfer his consciousness to a new location he
 
-ERS]V"¶$#+ ?`gR ^R cZ _V d AdjTYZTA`hV cd
+ERS]V"¶$#+ ?`gR ^RcZ _Vd AdjTYZTA`hVcd
 
-Powe r XP Cost Prerequisites Ancestral Strength 1500 WP 40+ Sky- sight 10 00 – Vulnerability 15 00 WP 40+
+Power XP Cost Prerequisites Ancestral Strength 1500 WP 40+ Sky- sight 10 00 – Vulnerability 15 00 WP 40+
 
 gains a +30 on all Perception and Perception based Skill Tests. While using Sky-Sight, the Librarian enters a trance-like state he is unaware of what is transpiring around his body and cannot defend himself or react to danger until the start of his next turn. At the start of each of his turns while the power is active, the Librarian can choose to use Sky-Sight or not, or change the location of his senses from one place within range to another.
 
@@ -1975,21 +1975,21 @@ Flexibility and willingness to adapt to their situation represents the core of t
 
 ERS]V"¶$$+ CRae`cd ARded
 
-1d5 Result Past Experie nce
+1d5 Result Past Experience
 
-Sole Survivor: The Raptors have survived numerous br utal engagements and see n en tire companies decimat ed 1 by enemy action. You are the sole surv ivor of such a battle, having lost your Battle- B ro th ers in a vicious combat.
+Sole Survivor: The Raptors have survived numerous brutal engagements and seen entire companies decimated 1 by enemy action. You are the sole survivor of such a battle, having lost your Battle- Brothers in a vicious combat.
 
-Veteran Sc out: Ra ptors ma ke exten sive use of Scou ts in their combat doctrine, muc h like their founders 2 the Raven Guard. You are a Battl e-Brot her and have undertaken many missions with the Raptors scouts.
+Veteran Scout: Raptors make extensive use of Scouts in their combat doctrine, much like their founders 2 the Raven Guard. You are a Battle-Brother and have undertaken many missions with the Raptors scouts.
 
-Sniper: The ma rksman’s dis cipl ine is favoured highly by the Rapt ors an d skill wi th killing at rang e considered far more important to prowess in close combat. You have earned honour as a marksman, either thr ou gh ski ll or luck you have made some impressive kills at extr em e ranges.
+Sniper: The marksman’s discipline is favoured highly by the Raptors and skill with killing at range considered far more important to prowess in close combat. You have earned honour as a marksman, either through skill or luck you have made some impressive kills at extreme ranges.
 
 3
 
-Sulsal id Veteran: The Raptors were part of the bl oody civil war to put down the Fourth Quadrant Rebellion, whe re seditious worlds had ch osen to reject the Imperium in favour of their own ele cted officials and freedoms for their peoples. You were part of the force which put them down and have seen first-hand the horrors democr acy can work on a world.
+Sulsal id Veteran: The Raptors were part of the bloody civil war to put down the Fourth Quadrant Rebellion, where seditious worlds had chosen to reject the Imperium in favour of their own elected officials and freedoms for their peoples. You were part of the force which put them down and have seen first-hand the horrors democr acy can work on a world.
 
 4
 
-Recent Replacement: With such a hi gh turnover of recruits, many Raptors seconded to th e Deathwatch have only recently earned their place within the Chapter. You are one of thes e ne wly minted bro thers, still new to comb at but eager to do your part for the Raptors and the Deathwatch.
+Recent Replacement: With such a high turnover of recruits, many Raptors seconded to the Deathwatch have only recently earned their place within the Chapter. You are one of these newly minted brothers, still new to combat but eager to do your part for the Raptors and the Deathwatch.
 
 5
 
@@ -2003,7 +2003,7 @@ The Raptors Chapter background provides a solid basis for defining your characte
 
 Raptors are as intensely loyal as any of the Chapters of the Adeptus Astartes and do not take their duty lightly nor the oaths they take to the Emperor or the Deathwatch. Regardless, however, they retain a fatalism which can cling to them even in their most triumphant moments. Unlike the stubborn adherence to duty that other Chapters might possess, which would see a battle-brother fight on until claimed by death, the Raptors have instead a grim determination to do their duty. This is not so much a desire to die
 
-ER S]V"¶$%+ CRae`c d?R^Vd
+ERS]V"¶$%+ CRae`cd?R^Vd
 
 1d 10 Result Name 1 Alisan 2 Losis 3 Yilani 4 Eiar an 5 Asani 6 Serlar 7 Hein 8 Corlis 9 Soluni 10 Phesan
 
@@ -2039,9 +2039,9 @@ Action: Reaction Cost: 3 Sustained: No Effect: Like the Raven Guard, the Raptors
 
 <!-- page 88 -->
 
-ERS]V"¶$&+ CRae`cd 4Y RaeVc 2U gR_TV^V_e
+ERS]V"¶$&+ CRae`cd 4YRaeVc 2UgR_TV^V_e
 
-Advance Cost Ty pe Prer equi sites Acroba tics 100 Skill – Concea lment 100 Skill – Conc ealment +10 200 Sk ill Concealment Co ncealm ent +2 0 300 Sk ill Concealmen t +10 Silent Mov e 100 Skill – Si lent Move +10 20 0 Skill Silent Move Silent Move +20 300 Skill Silent Move +10 Tactics (Recon and Stealth) 100 Skill – Ta ctic s (Recon and Stealth) +1 0 20 0 Skill Tactics (Recon and Steal th) Tactics (Recon and Stealth) +20 300 Skill Tactics (Recon and Stealth ) +10 As sassin Strike 400 Talent Ag 40, Acrobat ic s Death from Above 400 Talent Pilot (Personal) Marksman 60 0 Talent BS 35
+Advance Cost Type Prerequisites Acroba tics 100 Skill – Concealment 100 Skill – Concealment +10 200 Skill Concealment Concealment +2 0 300 Skill Concealment +10 Silent Move 100 Skill – Silent Move +10 20 0 Skill Silent Move Silent Move +20 300 Skill Silent Move +10 Tactics (Recon and Stealth) 100 Skill – Tactics (Recon and Stealth) +1 0 20 0 Skill Tactics (Recon and Stealth) Tactics (Recon and Stealth) +20 300 Skill Tactics (Recon and Stealth ) +10 As sassin Strike 400 Talent Ag 40, Acrobat ics Death from Above 400 Talent Pilot (Personal) Marksman 60 0 Talent BS 35
 
 chooses to make a swift withdrawal, combat immediately ends and the squad makes a retreat. The GM should use his discretion to decide whether retreat would be possible and where the squad would be able to retreat to. However, unless they would absolutely not be able to withdraw from their foes or there is nowhere to run, the GM should allow the squad to disengage from combat without further attacks made against them. Improvement: At Rank 5 the Battle-Brothers can each take a Half Action before making their retreat, which can be an attack against their foes.
 
@@ -2053,9 +2053,9 @@ The following section presents a set of Psychic Powers unique to the Librarians 
 
 Action: Half Action Opposed: No Range: Self Sustained: Yes The Librarian calls upon his psychic gifts to enhance his vision and grant himself a hunter’s gaze which can use to sweep across the battlefield to find targets. This keen sight not only
 
-ERS]V "¶$' + CRae`c d Ad jTYZT A` hVcd
+ERS]V "¶$' + CRae`cd AdjTYZT A` hVcd
 
-Power XPCost Prerequisi tes Libraria n’s Farsight 10 00 – Ra ptor’s Wings 2000 WP40+ Screamin g Eagles 15 00 WP 35+
+Power XPCost Prerequisites Librarian’s Farsight 10 00 – Raptor’s Wings 2000 WP40+ Screaming Eagles 15 00 WP 35+
 
 allows the Librarian to pick out targets at extreme ranges but also thwart their attempts to hide, differentiating shapes from within shadow to see those that are trying to hide from him. While this power is active, the Librarian gains a bonus to all Perception Tests and Perception-based Skill Tests equal to three times his Psy Rating. He can also re-roll any failed attempts when making Opposed Tests against foes using Concealment to hide from him. In addition, his sight allows him to see things much closer than they would normally appear and reduces the range to a target when using a ranged weapon by 10m times his Psy Rating for determining any penalties or bonuses to hit. This ability can also be used to see fine detail from the same distance which normal sight might not be able to see. This power only works when the Librarian is using his own vision and does not function in conjunction with scopes or lenses which would enhance ranged vision.
 
@@ -2179,35 +2179,35 @@ Those few who observe a Carcharodon assault and live would be forgiven for assum
 
 <!-- page 95 -->
 
-ER S]V "¶$( + 4RcTYRc`U`_d ARded
+ERS]V "¶$( + 4RcTYRc`U`_d ARded
 
-1d5 Resu lt Past Experience
+1d5 Result Past Experience
 
-Chooser of the Stron g: The ch aracter was given the grim task of recruiting new member s of the chapter. The Carchar odons often cull their new recruits fr om amongst the defeated popu laces of plane ts they defeat in the cou rse of their duties. These recruits are put th rough bloody trials and gladiatorial combat; only the strongest emerging to be hypno- in doctrinated into the Chapter. To perform suc h duties requires an even mo re merciless demeano r th an mos t.
+Chooser of the Strong: The character was given the grim task of recruiting new members of the chapter. The Carcharodons often cull their new recruits from amongst the defeated popu laces of planets they defeat in the course of their duties. These recruits are put through bloody trials and gladiatorial combat; only the strongest emerging to be hypno- indoctrinated into the Chapter. To perform such duties requires an even more merciless demeanor than most.
 
 1
 
-Me mber of the Red Brethren: At some point in his past, the Battle-Brot her served in the bodygu ard of Tyb ros or another Carcharodons leader. Within this elit e vangua rd force, th e Battle-Brother wou ld lear n a great deal about bloody close-quarters combat and more. Hi s skills as a leader and tactici an may we ll have been honed by the close proximity to a talented commander.
+Member of the Red Brethren: At some point in his past, the Battle-Brother served in the bodyguard of Tyb ros or another Carcharodons leader. Within this elite vanguard force, the Battle-Brother would learn a great deal about bloody close-quarters combat and more. His skills as a leader and tactici an may well have been honed by the close proximity to a talented commander.
 
 2
 
-Me mber of the Nomad Fleet: The Battle-Brother spent years serving as part of the crew aboard one of the Carcharodons’ starships. Unlike many of his brethren, he grew accusto med to fighti ng his battles across tens of thousands of kilometers of hard vacuum, rather than face to face. His patienc e is legenda ry even amongst his brethren, and he may be apt to think on a much larger strategic scale than his fellows.
+Member of the Nomad Fleet: The Battle-Brother spent years serving as part of the crew aboard one of the Carcharodons’ starships. Unlike many of his brethren, he grew accustomed to fighting his battles across tens of thousands of kilometers of hard vacuum, rather than face to face. His patience is legendary even amongst his brethren, and he may be apt to think on a much larger strategic scale than his fellows.
 
 3
 
-Vanguard against the Ork: The Battle-Brother served in the vanguard of sev eral ass aults on Ork warfleets, taking the fight to the greenskin Freebooterz by boarding them and ro oting them out on their very vessels. Having experienced the bloodiest, most brutal close-combat fighti ng imaginable, the Battle-Brother may exemplify the Chapter’s reputation for brutal close-quarters combat .
+Vanguard against the Ork: The Battle-Brother served in the vanguard of several assaults on Ork warfleets, taking the fight to the greenskin Freebooterz by boarding them and ro oting them out on their very vessels. Having experienced the bloodiest, most brutal close-combat fighting imaginable, the Battle-Brother may exemplify the Chapter’s reputation for brutal close-quarters combat .
 
 4
 
-Stalker of Foe s: Whil e he ser ved his chapter as a Scout Initiate, the Carcharodon proved a pr odigy when it came to stalking his foes and finding their weaknesses. The Battle-Brother may possess an almost clinical attitude towards those he encounters, sizing them up to determine the most effici ent way to slaughter them.
+Stalker of Foes: While he served his chapter as a Scout Initiate, the Carcharodon proved a pr odigy when it came to stalking his foes and finding their weaknesses. The Battle-Brother may possess an almost clinical attitude towards those he encounters, sizing them up to determine the most efficient way to slaughter them.
 
 5
 
 Carcharodon forces hit these points with overwhelming attacks, eschewing preparatory bombardments or armoured spearheads in favour of complete and overwhelming surprise. They may use drop pods, thunderhawks, or massed teleportation to make these attacks, and the assaulting forces are often a mix of Tactical and Assault Marines, as well as Terminator veterans. Depending on the success of these assaults, the Carcharodons usually follow two responses. If the targeted positions prove well defended, the Carcharodons withdraw. These withdrawals happen almost as quickly as the prior assault, the Carcharodons fading from the battlefield like ghosts. They patiently re-evaluate the enemy positions, then launch another lightning assault at a different point. Eventually, one of these assaults succeeds, and then the Carcharodons press the attack to the hilt. Once they commit fully, they dig deep into the enemy’s vitals, endeavouring to do as much damage as possible (especially to vulnerable rear areas) as quickly as possible. At this point, the full fury of the Carcharodons is all too apparent, and little survives this stage
 
-ERS]V "¶$)+ 4R cTYRc`U`_d?R^Vd
+ERS]V "¶$)+ 4RcTYRc`U`_d?R^Vd
 
-1d10 Result Name 1 Ascylos 2 Arsyno s 3 Erakle ides 4 Hyrodion 5 Ky ros 6 Lykurgon 7 Nykanor 8 Phokas 9 Ph yros 10 Tychon
+1d10 Result Name 1 Ascylos 2 Arsynos 3 Erakle ides 4 Hyrodion 5 Ky ros 6 Lykurgon 7 Nykanor 8 Phokas 9 Ph yros 10 Tychon
 
 *%
 
@@ -2225,7 +2225,7 @@ The Carcharodons are an insular and taciturn bunch, and this only becomes more p
 
 ERS]V"¶$*+ 4RcTYRc`U`_d2UgR_TVd
 
-Advance Cost Type Pr er eq uisites Swim 100 Skill – Concea lment 200 Sk ill – Lore: Common (Imperial Cre ed) 200 Skill – Lo re: Scholastic (Imperial Cre ed) 200 Skill – Silent Move 200 Skill – Speak Language (High Gothic) +10 200 Skill Sp eak Langauge (Hi gh Gothic) Conc ealmen t+10 500 Skill Concealment Silent Move+10 500 Skill Silent Move Fl esh Render 250 Talent – Frenzy 250 Talent – Me ntal Rage 500 Talent –
+Advance Cost Type Prerequisites Swim 100 Skill – Concealment 200 Skill – Lore: Common (Imperial Creed) 200 Skill – Lore: Scholastic (Imperial Creed) 200 Skill – Silent Move 200 Skill – Speak Language (High Gothic) +10 200 Skill Speak Langauge (High Gothic) Concealment+10 500 Skill Concealment Silent Move+10 500 Skill Silent Move Flesh Render 250 Talent – Frenzy 250 Talent – Mental Rage 500 Talent –
 
 addition, the Battle-Brother tends to speak almost entirely in High Gothic when addressing a non-Carcharodon, although they can—grudgingly—speak in Low Gothic if need be. Level 2 (Merciless): The Battle-Brother does not tolerate any enemy, whether xenos, heretic, or even fellow humans who may have been misled into rebellion against the Imperium’s rightful rule. The Battle-Brother grimly executes any opponent he encounters, even if they have surrendered, possess valuable intelligence, or are not front-line combatants. To resist this, the Battle-Brother must make a Difficult (–10) Willpower Test, or another Battle-Brother can restrain him with an Opposed Challenging (+0) Charm, Intimidate, or Command Test versus a Difficult (–10) Willpower Test. Level 3 (Silent as the Depths): The Battle-Brother withdraws almost entirely from interacting with others. He cannot lead a Squad, and always counts as being in Solo Mode. He also may not contribute Cohesion to his Squad by any means.
 
@@ -2271,11 +2271,11 @@ Action: Full Action Opposed: No Range: 10 metres x PR Sustained: No Description:
 
 *'
 
-ER S]V"¶%!+4RcTYRc`U`_d AdjTYZT A`hVc d
+ERS]V"¶%!+4RcTYRc`U`_d AdjTYZT A`hVcd
 
-Po we r XP Cost Prerequisites
+Power XP Cost Prerequisites
 
-Concealment +10, From the Depths 750 Silent Move +10 Re nd ing Maw 1000 WP 50
+Concealment +10, From the Depths 750 Silent Move +10 Rending Maw 1000 WP 50
 
 within the power’s range. All within the area of effect must make a Challenging (+0) Agility Test to scramble clear. Anyone who does not clear the area of effect takes PRd10 Rending Damage with no Penetration. In the following Round, any survivors may make an Ordinary (+10) Agility Test on their turn to again scramble clear of the area of effect. If they fail, they take the same Damage result in Impact Damage as they are dragged below with the retreating maw (if they survive, they can spend a Full Action clawing their way back to the surface in subsequent turns).
 
@@ -2295,7 +2295,7 @@ CODEX CHARACTER CREATION RULES s BLOOD ANGELS SUCCESSORS s DARK ANGELS SUCCESSOR
 
 ## 4YRaeVc::+ =VXRTj`W 8]`cj
 
-of the Macharian Crusade, where scores of Space Marine Masters swore their duty to what turned out to be one of the most successful crusades in the Imperium’s history, over a thousand worlds being taken in around seven years. When Chapter Masters gather, it is not unusual for Chapters thought long since lost or destroyed to appear unheralded, or for others never before recorded to come before their peers. Equally, there are Chapters not represented at gatherings for thousands of years, no clue as their fate to be found, while others, known to be highly active, eschew the company of their peers. The names of some Chapters, especially the very oldest, are known the length and breadth of the Imperium, while the very existence of others is all but unknown. The deeds and nature of the First Founding Chapters are, in the main, well known, though most of the tales told of them take the form of myths and legends. Those created during the Second Founding are generally less well known, some having vanished from the annals of the Imperium entirely. Many Chapters created in the Second and subsequent Foundings exist in the shadows of their progenitors and must fight all the harder to carve their place in the Imperium’s rolls of honour. The Chapters of the Adeptus Astartes can display a high degree of variety, despite all using the same range of arms, armour and equipment. In many cases the differences are largely superficial, especially in the case of Chapter heraldry. The most divergent of Chapters are often those that draw heavily on the culture of the world or worlds they recruit from, inheriting a broad range of highly idiosyncratic traditions and practices. Given that the Imperium’s peoples range from barbaric primitives living in huts made from the skin and bones of their defeated enemies, to effete nobles existing in undreamed-of luxury high atop glittering hive spires, this varia tion is pe rhaps inevitable.
+of the Macharian Crusade, where scores of Space Marine Masters swore their duty to what turned out to be one of the most successful crusades in the Imperium’s history, over a thousand worlds being taken in around seven years. When Chapter Masters gather, it is not unusual for Chapters thought long since lost or destroyed to appear unheralded, or for others never before recorded to come before their peers. Equally, there are Chapters not represented at gatherings for thousands of years, no clue as their fate to be found, while others, known to be highly active, eschew the company of their peers. The names of some Chapters, especially the very oldest, are known the length and breadth of the Imperium, while the very existence of others is all but unknown. The deeds and nature of the First Founding Chapters are, in the main, well known, though most of the tales told of them take the form of myths and legends. Those created during the Second Founding are generally less well known, some having vanished from the annals of the Imperium entirely. Many Chapters created in the Second and subsequent Foundings exist in the shadows of their progenitors and must fight all the harder to carve their place in the Imperium’s rolls of honour. The Chapters of the Adeptus Astartes can display a high degree of variety, despite all using the same range of arms, armour and equipment. In many cases the differences are largely superficial, especially in the case of Chapter heraldry. The most divergent of Chapters are often those that draw heavily on the culture of the world or worlds they recruit from, inheriting a broad range of highly idiosyncratic traditions and practices. Given that the Imperium’s peoples range from barbaric primitives living in huts made from the skin and bones of their defeated enemies, to effete nobles existing in undreamed-of luxury high atop glittering hive spires, this variation is perhaps inevitable.
 
 “They shall be pure of heart and strong of body, untainted by doubt and unsullied by vainglory. They will be bright stars in the firmament of battle. Angels of Death whose shining wings bring swift annihilation to the enemies of Man. So shall it be for a thousand times a thousand years, unto the very end of eternity and the extinction of mortal flesh.”
 
@@ -2347,45 +2347,45 @@ Needless to say, Stage 7 remains as presented in the Core Rulebook. However, the
 
 <!-- page 101 -->
 
-ER S]V #¶"+ 4`UVi 4YRaeVcARd ed
+ERS]V #¶"+ 4`UVi 4YRaeVcARd ed
 
 1 d 1 0 Result Past Experience
 
-Cleansed a Space Hulk: You were part of a force that boa rded a massive space hulk that had materialised on the verges of a heavily pop ul ated sys tem. Tho ugh ma ny of your brothers fell, than ks to yo ur actions the system was saved from the horrors of xenos infes tation that would undo ubte dly have followed had th e countl ess thousands of Genestealers lurking on board reach ed its wor lds.
+Cleansed a Space Hulk: You were part of a force that boarded a massive space hulk that had materialised on the verges of a heavily pop ul ated system. Though many of your brothers fell, thanks to your actions the system was saved from the horrors of xenos infestation that would undoubtedly have followed had the countless thousands of Genestealers lurking on board reach ed its worlds.
 
 1
 
-Pl anetstri ke: De scen ding in drop pod upon contrail s of nucleonic fire, you have exp erie nced the hell-dive of 2 a plan etary assault. Having assaulted the bastions of numerous foe s, no challenge is bey ond you.
+Pl anetstri ke: Descending in drop pod upon contrails of nucleonic fire, you have experienced the hell-dive of 2 a planetary assault. Having assaulted the bastions of numerous foes, no challenge is beyond you.
 
-st Into the Cities of Death: The urban war zones of the 41 Millennium ar e amongst th e most gruelling en vi ronments in which to make war. You have fought a campaign in such a place and emerged battered and bloody, but victorious; a better warrior, more able to face the numerous foes of Mankind.
+st Into the Cities of Death: The urban war zones of the 41 Millennium are amongst the most gruelling environments in which to make war. You have fought a campaign in such a place and emerged battered and bloody, but victorious; a better warrior, more able to face the numerous foes of Mankind.
 
 3
 
-The Green Hells: You have fought upon one of the galaxy’s most infamous Death Wo rlds, perhaps Luther Mc inty re, Kanak, Miral, or even Catachan itself. You have faced an enemy on a planetary scal e, whe re every last cell on the alien world appears allied against you, and you have not only survived, but conquered.
+The Green Hells: You have fought upon one of the galaxy’s most infamous Death Worlds, perhaps Luther Mc inty re, Kanak, Miral, or even Catachan itself. You have faced an enemy on a planetary scale, where every last cell on the alien world appears allied against you, and you have not only survived, but conquered.
 
 4
 
-Rogue Trader’s Retinue: On rare occasions, a Chapter Master of the Adeptus Astarte s may grant a Rogue Trader’s request for a force of Battle-Brothers to accompany him into the unexplored voids bey ond the Imperium’s borders. Your squad was assigned such duties, and you have seen sights beyo nd the ken of even the ol dest, Dreadnought-interred brethren of your Chapter.
+Rogue Trader’s Retinue: On rare occasions, a Chapter Master of the Adeptus Astartes may grant a Rogue Trader’s request for a force of Battle-Brothers to accompany him into the unexplored voids beyond the Imperium’s borders. Your squad was assigned such duties, and you have seen sights beyond the ken of even the oldest, Dreadnought-interred brethren of your Chapter.
 
 5
 
-Seconded to th e Inquisition: You fought alongside a cell of Inquisitorial Acolytes whose master reques ted your Chapter’s aid to de stroy a particularly pernicious threat he ha d uncovered. Thr ough your deeds, the cell was successful in its mission and an entire world was saved from damna tion.
+Seconded to the Inquisition: You fought alongside a cell of Inquisitorial Acolytes whose master requested your Chapter’s aid to destroy a particularly pernicious threat he had uncovered. Through your deeds, the cell was successful in its mission and an entire world was saved from damna tion.
 
 6
 
-After th e Ap ocalypse: You have taken part in one of the largest battles you r Chapter has ever been involved in, standing side- by -side not just with the assembled companies of your own, but of several other Chapters. This force spe arheaded an as sault of a million Imperial Guardsmen supported with dozens of god-machines of the Adept us Titanicus. The armies of the Imperium stretched from one ho rizon to the other that day, and the skies th em selves burned as the enemies of the Emperor were crushed to dust.
+After the Ap ocalypse: You have taken part in one of the largest battles your Chapter has ever been involved in, standing side- by -side not just with the assembled companies of your own, but of several other Chapters. This force spe arheaded an assault of a million Imperial Guardsmen supported with dozens of god-machines of the Adeptus Titanicus. The armies of the Imperium stretched from one ho rizon to the other that day, and the skies themselves burned as the enemies of the Emperor were crushed to dust.
 
 7
 
-Last Stand: A Space Marine never throws his life away, for he knows he represe nt s the culmination of the Empero r’s greatest work. Nonetheless, no Bat tle-Brother is afraid of making the ul timate sac rifice in war. During one of your most hard fought battles, you and your squad were overwhelmed by slaveri ng aliens or waves upon waves of heretics and all swore to make a glorious last stand and slay as ma ny of the fo es as po ssib le before falling. Somehow, you survived, awakening in your Chapter’s Apothecarium week s later, having been heale d of your nigh mortal wounds. Memorie s of that day haunt you still, and you have sworn to avenge the loss of your brethren.
+Last Stand: A Space Marine never throws his life away, for he knows he represents the culmination of the Emperor’s greatest work. Nonetheless, no Battle-Brother is afraid of making the ultimate sacrifice in war. During one of your most hard fought battles, you and your squad were overwhelmed by slaveri ng aliens or waves upon waves of heretics and all swore to make a glorious last stand and slay as many of the foes as possible before falling. Somehow, you survived, awakening in your Chapter’s Apothecarium weeks later, having been healed of your nigh mortal wounds. Memories of that day haunt you still, and you have sworn to avenge the loss of your brethren.
 
 8
 
-Honour Guard: The greatest moment of your long service was when you were selec ted to bear the Chapter’s Sa cred Standard into battle at the side of the Chapter Master himself. In so doing you earned a purity seal, its text inscribed by your commander, and you wear it with pride even though you now bear the black and silver of the Deathwatch.
+Honour Guard: The greatest moment of your long service was when you were selected to bear the Chapter’s Sacred Standard into battle at the side of the Chapter Master himself. In so doing you earned a purity seal, its text inscribed by your commander, and you wear it with pride even though you now bear the black and silver of the Deathwatch.
 
 9
 
-++ +ARCHIVE DELETED+++: You have fac ed the denizens of the War p made corporeal, and though all 10 memories of the battle were scoured from your mind, the scars you still bear pay homage to the glori es you achieve d.
+++ +ARCHIVE DELETED+++: You have faced the denizens of the Warp made corporeal, and though all 10 memories of the battle were scoured from your mind, the scars you still bear pay homage to the glori es you achieved.
 
 ## DEMEANOURS
 
@@ -2411,9 +2411,9 @@ The Chapter places great value on the deeds of past heroes, whether those from i
 
 <!-- page 102 -->
 
-ERS]V#¶#+ 4`UVi 2UgR_TV d
+ERS]V#¶#+ 4`UVi 2UgR_TVd
 
-Advance Cost Type Prerequi site s Awarenes s 200 Skil l – Awareness +10 400 Skil l Awareness Awar eness +20 60 0 Skill Awareness +10 Co mmand 200 Skill – Comman d +1 0 40 0 Skill Command Co mman d +20 600 Skill Command +10 Dodg e 200 Skill – Do dge +10 400 Skill Dodge Do dge +20 800 Skill Dodge +10 Lore: Forbidden (Adeptus Astartes) 200 Skill – Lore: Forbidden (A dept us Astartes) +10 400 Skill Lore: Forbidden (Adept us Astartes) Lore: Forbidden (Adeptus Astartes) +20 600 Skill Lore: Forbidden (Adeptus Astar tes) +10 Tact ics (any) 200 Skill – Ta ctics (any) +10 400 Skill Tactics (any) Tactics (any) +20 600 Skill Tactics (any) +10 Batt le Rage 800 Talent – Bolter D rill 10 00 Talent Adeptus As tartes Weapon Tr aining Fearless 1000 Talent – Combat Master 75 0 Talent WS 30 Good Reputation (any ) 1000 Talent Fel 50, Peer (same group) Hatred (any) 750 Talent – Peer (any) 750 Talent – Talented (Command) 750 Talent –
+Advance Cost Type Prerequisites Awareness 200 Skill – Awareness +10 400 Skill Awareness Awareness +20 60 0 Skill Awareness +10 Command 200 Skill – Command +1 0 40 0 Skill Command Command +20 600 Skill Command +10 Dodge 200 Skill – Dodge +10 400 Skill Dodge Dodge +20 800 Skill Dodge +10 Lore: Forbidden (Adeptus Astartes) 200 Skill – Lore: Forbidden (Adeptus Astartes) +10 400 Skill Lore: Forbidden (Adeptus Astartes) Lore: Forbidden (Adeptus Astartes) +20 600 Skill Lore: Forbidden (Adeptus Astartes) +10 Tactics (any) 200 Skill – Tactics (any) +10 400 Skill Tactics (any) Tactics (any) +20 600 Skill Tactics (any) +10 Battle Rage 800 Talent – Bolter Drill 10 00 Talent Adeptus Astartes Weapon Training Fearless 1000 Talent – Combat Master 75 0 Talent WS 30 Good Reputation (any ) 1000 Talent Fel 50, Peer (same group) Hatred (any) 750 Talent – Peer (any) 750 Talent – Talented (Command) 750 Talent –
 
 ## CODEX CHAPTER ADVANCES
 
@@ -2433,9 +2433,9 @@ stretch even the prodigious mental and spiritual strength of a Space Marine, tho
 
 <!-- page 103 -->
 
-ER S]V #¶$+ 4`UVi AdjTYZT A`hVcd
+ERS]V #¶$+ 4`UVi AdjTYZT A`hVcd
 
-Power XP Cos t Prerequisites The Quickening 1000 – Storm of the 1000 – Emperor’s Wrat h
+Power XP Cost Prerequisites The Quickening 1000 – Storm of the 1000 – Emperor’s Wrath
 
 Null Zone 1000 –
 
@@ -3060,7 +3060,7 @@ Among the histories of Erioch is a curious tale regarding the blade cryptically 
 
 †† See relic description
 
-† Gate Maker is a single weapon which can be fire d in two different mod es. It is Requisitione d and carried as a singl e item †† Se e reli c de scription
+† Gate Maker is a single weapon which can be fired in two different mod es. It is Requisitioned and carried as a single item †† See relic description
 
 #### REFUGE IN DEFIANCE (BRAZEN CLAWS)
 
@@ -3138,7 +3138,7 @@ The origin and pattern of this highly advanced signum array is unknown, but reco
 
 †† See relic description
 
-† Chai nfists and power fists double the wielder’s Strength bonus when adding to melee damage †† Se e relic descri ption
+† Chainfists and power fists double the wielder’s Strength bonus when adding to melee damage †† See relic description
 
 "$%
 
@@ -3179,7 +3179,7 @@ In many Chapters, the mighty chainfist is a weapon that sees use only in the dir
 
 This storm shield is of great antiquity, and is said to contain fragments of the original storm shield wielded by the hero Orar in the Great Crusade. Those who have held it claim they felt their Chapter’s spiritual patriarch watching and guiding them from afar. Some scoff at this legend, but none doubt that anyone bearing the shield is able to achieve great deeds. Valiant Legacy is an Astartes storm shield with a Protection Rating of 55 and an Overload Roll of 01. Its inspirational effects allow the wielder to benefit from triggering a Demeanour an additional time each session. This may include Improvements when appropriate.
 
-ER S] V$¶%+CV]ZT7`cTV7ZV]UdR_UHRcXVRc
+ERS] V$¶%+CV]ZT7`cTV7ZV]UdR_UHRcXVRc
 
 #### VICTORY’S PRICE (LAMENTERS)
 
