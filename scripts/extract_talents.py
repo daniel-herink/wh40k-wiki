@@ -33,7 +33,7 @@ RANGES = {      # slug: [(first page, last page, "all" | "label")]
     "rt-twilight-crusade": [(113, 113, "label")],
     "dw-corerulebook": [(114, 130, "all")],
     "bc-core-rulebook": [(119, 135, "all")],
-    "rt-eldar-character-guide": [(42, 43, "label")],
+    "rt-eldar-character-guide": [(42, 44, "label")],
     "bc-tome-of-excess": [(53, 53, "label"), (64, 66, "label")],
     "ow-core-rulebook": [(141, 154, "all")],
     "ow-hammer-of-the-emperor": [(97, 106, "label")],
@@ -48,7 +48,7 @@ SKIP = {"talent descriptions", "specialist talents", "powers within and without"
         "inquisitor", "becoming an inquisitor", "inquisitor talents", "inquisitor special rules"}
 # A talent outside RANGES is a box on a career page; only its first paragraph is rules text, the next ones are the
 # page's own text. Boxes with more: which paragraphs to keep.
-KEEP = {("dh2-core-rulebook", "warp disruption"): [0, 1],
+KEEP = {("dh2-core-rulebook", "warp disruption"): [0, 1], ("rt-eldar-character-guide", "wraithbone manipulation"): [0],
         ("dh1-ascension", "touched by the fates"): [0], ("dh1-humanity-s-shield-5-6-17", "radiant presence"): [0],
         ("dh1-the-radical-s-handbook", "anima aura"): [1], ("dh1-the-radical-s-handbook", "aetheric resonator"): [0],
         ("dh1-the-radical-s-handbook", "visons of the abyss"): [0], ("dh1-the-radical-s-handbook", "warped psyker"): [0],

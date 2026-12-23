@@ -1,8 +1,8 @@
 {
  "slug": "rt-eldar-character-guide",
  "pages": 88,
- "chars": 213336,
- "avg_chars": 2424,
+ "chars": 215216,
+ "avg_chars": 2445,
  "empty_pages": [
   30,
   31,
@@ -12,7 +12,6 @@
   38,
   39,
   40,
-  45,
   54,
   85,
   87
@@ -27,6 +26,6 @@
  "tables_rendered": 0,
  "lig_joins": 0,
  "dup_ratio": 0.0,
- "seconds": 7.8,
+ "seconds": 15.8,
  "error": null
 }

@@ -64,7 +64,7 @@ PIECES = {
     ("rt-the-navis-primer", "eldritch mastery"): ["The Eldar are a race with immense"]}
 DROP = {("dw-corerulebook", "mechanicus implants"): "or outnumbers them", ("rt-corerulebook", "mechanicus implants"): "breathe, are immune",
         ("rt-corerulebook", "soul-bound"): "Size Modifier"}
-KEEP = {("bc-core-rulebook", "warp weapons"): 1, ("ow-core-rulebook", "warp weapons"): 1, ("dw-corerulebook", "warp weapon"): 1,
+KEEP = {("rt-eldar-character-guide", "eldritch mastery"): 5, ("bc-core-rulebook", "warp weapons"): 1, ("ow-core-rulebook", "warp weapons"): 1, ("dw-corerulebook", "warp weapon"): 1,
         ("dh2-core-rulebook", "stuff of nightmares"): 1, ("dh2-core-rulebook", "daemonic (x)"): 1,
         ("dh1-haarlock-s-legacy-01-tattered-fates", "improved natural weapons"): 1,
         ("dh1-humanity-s-shield-5-6-17", "not quite human"): 2, ("dh1-humanity-s-shield-5-6-17", "clumsy"): 1,
@@ -131,6 +131,8 @@ def tidy(rec: dict, slug: str, ps) -> dict:
         if t:
             rec["text"].append(t)
     rec["text"] = [q.replace("come in one often different", "come in one of ten different") for q in rec["text"]]
+    # RT Navis Primer: the bullet glyph comes out as "s" ("... for the Test: sFettered: The psyker")
+    rec["text"] = [x for q in rec["text"] for x in re.sub(r"(?<=[.:)]) s(?=[A-Z][a-z]+: )", "\0- ", q).split("\0")]
     m = re.match(r"(.*?Career) (Allows access.*)", rec.get("prerequisites", ""))       # RT Fear and Loathing p69
     if m:
         rec["prerequisites"], rec["text"] = m[1], [m[2]] + rec["text"]

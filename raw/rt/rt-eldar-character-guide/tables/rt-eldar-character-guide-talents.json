@@ -114,6 +114,36 @@
     "Eldar are incredibly long lived, and embark upon many different paths in their life. Choose another Path from the “Paths of Ages Past” Section, you gain that benefit in addition to the one selected at Character Creation. This talent may be purchased a maximum of two times."
    ],
    "prerequisites": "Eldar."
+  },
+  {
+   "name": "Wanderer's Familiarity",
+   "page": 44,
+   "text": [
+    "Through hard won practice and exposure to the warp, the Explorer has become more resistant to the perilous eddies of the warp. Choose one result on the Psychic Phenomena chart on page 160 of the Rogue Trader Core Rulebook (Other than Perils of the Warp). When rolling for Psychic Phenomena, the Explorer may substitute his trademark result for the effect rolled on the table, so long as he does not roll Perils of the Warp"
+   ],
+   "prerequisites": "Eldar, Psy Rating, The Path of the Seer Career Path"
+  },
+  {
+   "name": "Weapons of a Dying Age",
+   "page": 44,
+   "text": [
+    "Variety and preparation help survive this warstruck time, and the Outcast has begun to embrace this. The vast array of Eldar weaponry has become much less confusing through exposure and training. The Outcast reduces the penalty for using Exotic Eldar Weapons with which he is not proficient by half."
+   ],
+   "prerequisites": "Eldar, Any Three Exotic Weapon Proficiency (Eldar) Talents"
+  },
+  {
+   "name": "Wraithbone Calling",
+   "page": 83,
+   "text": [
+    "This talent allows the Bonesinger to call forth Wraithbone from the Warp, then shape it into the various arms and armaments utilized by the Eldar. An appropriate Trade skill test is still required, and the appropriate amount of time must be taken as per the crafting rules."
+   ]
+  },
+  {
+   "name": "Wraithbone Manipulation",
+   "page": 83,
+   "text": [
+    "This talent allows the Bonesinger to manipulate the very fabric of Wrathbone to repair it almost as quickly as it is destroyed. Once per combat as a free action, the Bonesinger may make a Challenging (+0) Tech-Use Test to focus on the Wraithbone and partially restore damage. On a success, they successfully restore 2x their Intelligence Bonus in Hull Points to the vehicle or 1x their Intelligence bonus to the Structural Integrity of the Starship that was focused on, +1 for every degree of success."
+   ]
   }
  ]
 }
