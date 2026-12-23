@@ -1,0 +1,102 @@
+{
+ "book": "dh1-creatures-anathema",
+ "tables": [
+  {
+   "page": 71,
+   "kind": "advances",
+   "title": "Verminspeaker",
+   "rows": [
+    {
+     "Advance": "Common Lore (Underworld)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Disturbing Voice",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Heightened Senses",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Minor Psychic Power (Verminspeaking)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Survival +10",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Tracking",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Dark Soul",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Deceive",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Hardy",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Iron Jaw",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Jaded",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Major Psychic Power (Bestial Ally)",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Melee Weapon Training (Chain)",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Peer (The Insane)",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    }
+   ]
+  }
+ ]
+}

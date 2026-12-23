@@ -1,0 +1,90 @@
+{
+ "book": "dh1-haarlock-s-legacy-01-tattered-fates",
+ "tables": [
+  {
+   "page": 68,
+   "kind": "advances",
+   "title": "Haarlock Legacy Survivor",
+   "rows": [
+    {
+     "Advance": "Awareness",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Awareness +10",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Awareness"
+    },
+    {
+     "Advance": "Awareness +20",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Awareness +10"
+    },
+    {
+     "Advance": "Concealment",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Concealment +10",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Concealment"
+    },
+    {
+     "Advance": "Concealment +20",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Concealment +10"
+    },
+    {
+     "Advance": "Dark Soul",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Flagellant",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Jaded",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Street Fighting",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Resistance (Cold)",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Resistance (Fear)",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "True Grit",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "T 40"
+    }
+   ]
+  }
+ ]
+}

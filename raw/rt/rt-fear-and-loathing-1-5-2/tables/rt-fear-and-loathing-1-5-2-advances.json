@@ -1,0 +1,7873 @@
+{
+ "book": "rt-fear-and-loathing-1-5-2",
+ "tables": [
+  {
+   "page": 10,
+   "kind": "advances",
+   "title": "Rank 1 Cadre Fireblade Advances",
+   "rows": [
+    {
+     "Advance": "Awareness",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Common Lore (Imperial Guard)",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Forbidden Lore (Pirates)",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Literacy",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Medicae",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Scholastic Lore (Tactica Imperialis)",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Secret Tongue (Rogue Trader)",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Ambidextrous",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "Ag 30"
+    },
+    {
+     "Advance": "Quick Draw",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Bloodtracker",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Guardian",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Ag 40"
+    },
+    {
+     "Advance": "Peer (Underworld)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Melee Weapon Training (Primitive)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Bonding Knife Ritual",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "New Order",
+     "Cost": "200",
+     "Type": "Special",
+     "Prerequisites": ""
+    }
+   ]
+  },
+  {
+   "page": 10,
+   "kind": "advances",
+   "title": "Rank 2 Cadre Fireblade Advances",
+   "rows": [
+    {
+     "Advance": "Acrobatics",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Awareness +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Awareness"
+    },
+    {
+     "Advance": "Command +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Command"
+    },
+    {
+     "Advance": "Common Lore (War) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Common"
+    },
+    {
+     "Advance": "Dodge +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Lore (War) Dodge"
+    },
+    {
+     "Advance": "Intimidate +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Intimidate"
+    },
+    {
+     "Advance": "Tracking",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Catfall",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "Ag 30"
+    },
+    {
+     "Advance": "Leap Up",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "Ag 30"
+    },
+    {
+     "Advance": "Rapid Reload",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Sound Constitution x3",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Mighty Shot",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "BS40"
+    },
+    {
+     "Advance": "Two Weapon Wielder (Ballistic)",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "BS 35, Ag 35"
+    },
+    {
+     "Advance": "True Grit",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "T 40"
+    },
+    {
+     "Advance": "Combat Formation",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Int 40"
+    },
+    {
+     "Advance": "Vigilant",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Per 35"
+    },
+    {
+     "Advance": "Flame Weapon Training (Universal)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "New Order",
+     "Cost": "200",
+     "Type": "Special",
+     "Prerequisites": ""
+    }
+   ]
+  },
+  {
+   "page": 11,
+   "kind": "advances",
+   "title": "Rank 3 Cadre Fireblade Advances",
+   "rows": [
+    {
+     "Advance": "Acrobatics +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Acrobatics"
+    },
+    {
+     "Advance": "Awareness +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Awareness +10"
+    },
+    {
+     "Advance": "Command +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Command +10"
+    },
+    {
+     "Advance": "Common Lore (Imperial Navy)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Common Lore (War) +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Common Lore (War) +20"
+    },
+    {
+     "Advance": "Dodge +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Dodge +10"
+    },
+    {
+     "Advance": "Drive (Skimmer)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Intimidate +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Intimidate +10"
+    },
+    {
+     "Advance": "Scholastic Lore (Tactica Imperialis) +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Scholastic Lore (Tactica Imperialis)"
+    },
+    {
+     "Advance": "Scholastic Lore (Code of Fire) +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Scholastic Lore (Code of Fire)"
+    },
+    {
+     "Advance": "Tracking +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Tracking"
+    },
+    {
+     "Advance": "Die Hard",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "WP 40"
+    },
+    {
+     "Advance": "Rapid Reaction",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Sound Constitution x3",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Crack Shot",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "BS40"
+    },
+    {
+     "Advance": "Dual Shot",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Ag 40, Two Weapon Wielder"
+    },
+    {
+     "Advance": "Iron Discipline",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WP30, Command"
+    },
+    {
+     "Advance": "Master Orator",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Lock On",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Per 40, Vigilant"
+    },
+    {
+     "Advance": "New Order",
+     "Cost": "200",
+     "Type": "Special",
+     "Prerequisites": ""
+    }
+   ]
+  },
+  {
+   "page": 11,
+   "kind": "advances",
+   "title": "Rank 4 Cadre Fireblade Advances",
+   "rows": [
+    {
+     "Advance": "Acrobatics +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Acrobatics +10"
+    },
+    {
+     "Advance": "Carouse",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Ciphers (Mercenary Cant)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Common Lore (Imperial Guard) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Common Lore (Imperial Guard)"
+    },
+    {
+     "Advance": "Concealment",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Demolition",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Interrogate +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Interrogate"
+    },
+    {
+     "Advance": "Security",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Blind Fighting",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "Per 30"
+    },
+    {
+     "Advance": "Deadeye Shot",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "BS 30"
+    },
+    {
+     "Advance": "Exotic Weapon Training (Choose One)",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Heavy Weapon Training (Choose One) x2",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Sound Constitution x2",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Hip Shooting",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "BS 40, Ag 40"
+    },
+    {
+     "Advance": "Light Sleeper",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "Per 30"
+    },
+    {
+     "Advance": "Bulging Biceps",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "S 45"
+    },
+    {
+     "Advance": "Air of Authority",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Into the Jaws of Hell",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Iron Discipline"
+    }
+   ]
+  },
+  {
+   "page": 12,
+   "kind": "advances",
+   "title": "Rank 5 Cadre Fireblade Advances",
+   "rows": [
+    {
+     "Advance": "Carouse +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Carouse"
+    },
+    {
+     "Advance": "Climb",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Concealment +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Concealment"
+    },
+    {
+     "Advance": "Demolition",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Drive (Skimmer) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Drive (Skimmer)"
+    },
+    {
+     "Advance": "Interrogate +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Interrogate +10"
+    },
+    {
+     "Advance": "Scholastic Lore (Tactica Imperialis) +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Scholastic Lore (Tactica Imperialis)"
+    },
+    {
+     "Advance": "Scholastic Lore (Code of Fire) +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "+10 Scholastic Lore (Code of Fire) +10"
+    },
+    {
+     "Advance": "Shadowing",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Nerves of Steel",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Paranoia",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Combat Master",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WS 30"
+    },
+    {
+     "Advance": "Gunslinger",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "BS 40, Two Weapon Wielder"
+    },
+    {
+     "Advance": "Hardy",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "T 40"
+    },
+    {
+     "Advance": "Independent Targeting",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "BS 40"
+    },
+    {
+     "Advance": "Jaded",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WP 30"
+    },
+    {
+     "Advance": "Marksman",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "BS 35"
+    },
+    {
+     "Advance": "Command Link Drone Certification, Drone Slot (1)",
+     "Cost": "500",
+     "Type": "Special",
+     "Prerequisites": ""
+    }
+   ]
+  },
+  {
+   "page": 12,
+   "kind": "advances",
+   "title": "Rank 6 Cadre Fireblade Advances",
+   "rows": [
+    {
+     "Advance": "Concealment +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Concealment +10"
+    },
+    {
+     "Advance": "Contortionist",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Climb +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Climb"
+    },
+    {
+     "Advance": "Demolition +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Demolition +10"
+    },
+    {
+     "Advance": "Forbidden Lore (Pirates) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Forbidden Lore (Pirates)"
+    },
+    {
+     "Advance": "Search",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Shadowing +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Shadowing"
+    },
+    {
+     "Advance": "Survival",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Wrangling",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Concealed Cavity",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Fearless",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Sound Constitution x2",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Talented (Choose One)",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Cleanse and Purify",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Flame Weapon Training (Univ.)"
+    },
+    {
+     "Advance": "Duty Unto Death",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WP 45"
+    },
+    {
+     "Advance": "Heightened Senses (Sight)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Iron Jaw",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "T40"
+    },
+    {
+     "Advance": "Sharpshooter",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "BS40, Deadeye Shot"
+    },
+    {
+     "Advance": "Sprint",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "XV-22 Certification",
+     "Cost": "750",
+     "Type": "Special",
+     "Prerequisites": ""
+    }
+   ]
+  },
+  {
+   "page": 13,
+   "kind": "advances",
+   "title": "Rank 7 Cadre Fireblade Advances",
+   "rows": [
+    {
+     "Advance": "Contortionist +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Contortionist"
+    },
+    {
+     "Advance": "Forbidden Lore (Pirates) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Forbidden Lore (Pirates) +10"
+    },
+    {
+     "Advance": "Search +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Search"
+    },
+    {
+     "Advance": "Shadowing +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Shadowing +10"
+    },
+    {
+     "Advance": "Silent Move +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Silent Move"
+    },
+    {
+     "Advance": "Survival +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Survival"
+    },
+    {
+     "Advance": "Tech Use",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Trade (Armourer)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Master and Commander",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "Int 35, Fel 35"
+    },
+    {
+     "Advance": "Hard Target",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "Ag 40"
+    },
+    {
+     "Advance": "Sound Constitution x2",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Combat Sense",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Per 40"
+    },
+    {
+     "Advance": "Last Man Standing",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": "Nerves of Steel"
+    },
+    {
+     "Advance": "Lightning Reflexes",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Logis Implant",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Step Aside",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Ag 40, Dodge"
+    }
+   ]
+  },
+  {
+   "page": 13,
+   "kind": "advances",
+   "title": "Rank 8 Cadre Fireblade Advances",
+   "rows": [
+    {
+     "Advance": "Contortionist +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Contortionist +10"
+    },
+    {
+     "Advance": "Search +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Search +10"
+    },
+    {
+     "Advance": "Silent Move +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Silent Move +10"
+    },
+    {
+     "Advance": "Wrangling +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Wrangling"
+    },
+    {
+     "Advance": "Exotic Weapon Training (Choose One)",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Orthoproxy",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Sound Constitution x2",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Talented (Choose One)",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Dark Soul",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Good Reputation (Underworld)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Peer (Underworld), Fel 45"
+    },
+    {
+     "Advance": "Swift Attack",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WS 35"
+    },
+    {
+     "Advance": "Void Tactician",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Int 35"
+    },
+    {
+     "Advance": "Versatile Shooter",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Sharpshooter"
+    }
+   ]
+  },
+  {
+   "page": 15,
+   "kind": "advances",
+   "title": "Rank 1 Pathfinder Advances",
+   "rows": [
+    {
+     "Advance": "Awareness",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Climb",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Common Lore (War)",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Concealment",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Dodge",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Intimidate",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Silent Move",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Tracking",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Survival",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Wrangling",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Forbidden Lore (Xenos)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Peer (Underworld)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Polyglot",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    }
+   ]
+  },
+  {
+   "page": 15,
+   "kind": "advances",
+   "title": "Rank 2 Pathfinder Advances",
+   "rows": [
+    {
+     "Advance": "Acrobatics",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Barter",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Climb +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Climb"
+    },
+    {
+     "Advance": "Concealment +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Concealment"
+    },
+    {
+     "Advance": "Dodge +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Navigate (Surface) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Navigate (Surface)"
+    },
+    {
+     "Advance": "Scrutiny",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Search",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Silent Move +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Silent Move"
+    },
+    {
+     "Advance": "Survival +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Survival"
+    },
+    {
+     "Advance": "Swim",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Exotic Weapon Training (Choose One) x3",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Sound Constitution x3",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Marksman",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "BS 35"
+    }
+   ]
+  },
+  {
+   "page": 16,
+   "kind": "advances",
+   "title": "Rank 3 Pathfinder Advances",
+   "rows": [
+    {
+     "Advance": "Acrobatics +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Acrobatics"
+    },
+    {
+     "Advance": "Awareness +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Awareness"
+    },
+    {
+     "Advance": "Barter+10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Barter"
+    },
+    {
+     "Advance": "Climb +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Climb +10"
+    },
+    {
+     "Advance": "Concealment +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Concealment +10"
+    },
+    {
+     "Advance": "Dodge +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Dodge +10"
+    },
+    {
+     "Advance": "Drive (Skimmer)",
+     "Cost": "—",
+     "Type": "—",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Intimidate +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Intimidate"
+    },
+    {
+     "Advance": "Navigate (Surface) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Navigate (Surface) +10"
+    },
+    {
+     "Advance": "Scrutiny +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Scrutiny"
+    },
+    {
+     "Advance": "Search +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Search"
+    },
+    {
+     "Advance": "Silent Move +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Silent Move +10"
+    },
+    {
+     "Advance": "Survival +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Survival +10"
+    },
+    {
+     "Advance": "Swim +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Swim"
+    },
+    {
+     "Advance": "Deadeye Shot",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "BS 30"
+    },
+    {
+     "Advance": "Sprint",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Pulse Accelerator Drone Certification, Drone Slot (1)",
+     "Cost": "500",
+     "Type": "Special",
+     "Prerequisites": ""
+    }
+   ]
+  },
+  {
+   "page": 16,
+   "kind": "advances",
+   "title": "Rank 4 Pathfinder Advances",
+   "rows": [
+    {
+     "Advance": "Acrobatics +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Acrobatics +10"
+    },
+    {
+     "Advance": "Awareness +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Awareness +10"
+    },
+    {
+     "Advance": "Barter+20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Barter +10"
+    },
+    {
+     "Advance": "Common Lore (War) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Common Lore"
+    },
+    {
+     "Advance": "Contortionist +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "(War) Contortionist +10"
+    },
+    {
+     "Advance": "Forbidden Lore (Xenos) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Forbidden Lore (Xenos)"
+    },
+    {
+     "Advance": "Gamble",
+     "Cost": "—",
+     "Type": "—",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Scrutiny +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Scrutiny +10"
+    },
+    {
+     "Advance": "Search +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Search +10"
+    },
+    {
+     "Advance": "Bloodtracker",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Catfall",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "Ag 30"
+    },
+    {
+     "Advance": "Combat Sense",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Per 40"
+    },
+    {
+     "Advance": "Fieldcraft",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Sharpshooter",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "BS 40, Deadeye"
+    },
+    {
+     "Advance": "Stealth Sniper",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Shot"
+    },
+    {
+     "Advance": "Grav Inhibitor Drone Certification",
+     "Cost": "500",
+     "Type": "Special",
+     "Prerequisites": ""
+    }
+   ]
+  },
+  {
+   "page": 17,
+   "kind": "advances",
+   "title": "Rank 5 Pathfinder Advances",
+   "rows": [
+    {
+     "Advance": "Ciphers (Mercenary Cant)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Acrobatics +10"
+    },
+    {
+     "Advance": "Common Lore (War) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Common Lore"
+    },
+    {
+     "Advance": "Drive (Skimmer) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "(War) +10 Drive (Skimmer)"
+    },
+    {
+     "Advance": "Forbidden Lore (Xenos) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Forbidden Lore (Xenos)"
+    },
+    {
+     "Advance": "Wrangling +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Wrangling"
+    },
+    {
+     "Advance": "Exotic Weapon Training (Choose One)",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Hard Target",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "Ag 40"
+    },
+    {
+     "Advance": "Hardy",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "T 40"
+    },
+    {
+     "Advance": "Light Sleeper",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "Per 30"
+    },
+    {
+     "Advance": "Ambush",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Mighty Shot",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "BS 40"
+    },
+    {
+     "Advance": "XV-15 Stealth Suit Certification",
+     "Cost": "500",
+     "Type": "Special",
+     "Prerequisites": ""
+    }
+   ]
+  },
+  {
+   "page": 17,
+   "kind": "advances",
+   "title": "Rank 6 Pathfinder Advances",
+   "rows": [
+    {
+     "Advance": "Deceive",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Intimidate +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Intimidate +10"
+    },
+    {
+     "Advance": "Drive (Skimmer) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Drive (Skimmer)"
+    },
+    {
+     "Advance": "Quick Draw",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "+10"
+    },
+    {
+     "Advance": "Resistance (Fear)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Talented (Dodge)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Talented (Silent Move)",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Talented (Concealment)",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Step Aside",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "T 40"
+    },
+    {
+     "Advance": "Heightened Senses (Sight)",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Heightened Senses (Hearing)",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Hip Shooting",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "BS 40 Ag 40"
+    },
+    {
+     "Advance": "Leap Up",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "Ag 30"
+    },
+    {
+     "Advance": "Recon Drone Certification",
+     "Cost": "600",
+     "Type": "Special",
+     "Prerequisites": ""
+    }
+   ]
+  },
+  {
+   "page": 18,
+   "kind": "advances",
+   "title": "Rank 7 Pathfinder Advances",
+   "rows": [
+    {
+     "Advance": "Carouse",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Ciphers (Mercenary Cant) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Ciphers (Mercenary Cant)"
+    },
+    {
+     "Advance": "Deceive +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Deceive"
+    },
+    {
+     "Advance": "Gamble +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Gamble"
+    },
+    {
+     "Advance": "Wrangling +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Wrangling +10"
+    },
+    {
+     "Advance": "Sound Constitution x3",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Peer (Mercenaries)",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Flame Weapon Training (Universal)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Pistol Weapon Training (Universal)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Exotic Weapon Training (Universal) x2",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    }
+   ]
+  },
+  {
+   "page": 18,
+   "kind": "advances",
+   "title": "Rank 8 Pathfinder Advances",
+   "rows": [
+    {
+     "Advance": "Carouse +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Carouse"
+    },
+    {
+     "Advance": "Ciphers (Mercenary Cant) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Ciphers (Mercenary Cant)"
+    },
+    {
+     "Advance": "Deceive +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "+10 Deceive +10"
+    },
+    {
+     "Advance": "Gamble +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Gamble +10"
+    },
+    {
+     "Advance": "Swim +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Swim +10"
+    },
+    {
+     "Advance": "Die Hard",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "WP 40"
+    },
+    {
+     "Advance": "Duty Unto Death",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WP 45"
+    },
+    {
+     "Advance": "Good Reputation (Mercenaries)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Peer (Mercenaries), Fel 45"
+    },
+    {
+     "Advance": "Good Reputation (Underworld)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Peer (Underworld), Fel 45"
+    },
+    {
+     "Advance": "Versatile Shooter",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Sharpshooter"
+    },
+    {
+     "Advance": "Unnatural Perception x2",
+     "Cost": "800",
+     "Type": "Talent",
+     "Prerequisites": ""
+    }
+   ]
+  },
+  {
+   "page": 20,
+   "kind": "advances",
+   "title": "Rank 1 Combat Engineer Advances",
+   "rows": [
+    {
+     "Advance": "Awareness",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Common Lore (Tech)",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Drive (Ground Vehicle)",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Forbidden Lore (Archeotech)",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Literacy",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Logic",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Scholastic Lore (Astromancy)",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Secret Tongue (Tech)",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Trade (Armourer)",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Autosanguine",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Logis Implant",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Sound Constitution x2",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "Ag 40"
+    },
+    {
+     "Advance": "Peer (Underworld)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Gun Drone Certification",
+     "Cost": "500",
+     "Type": "Special",
+     "Prerequisites": ""
+    }
+   ]
+  },
+  {
+   "page": 20,
+   "kind": "advances",
+   "title": "Rank 2 Combat Engineer Advances",
+   "rows": [
+    {
+     "Advance": "Awareness +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Awareness"
+    },
+    {
+     "Advance": "Common Lore (Tech) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Common Lore (Tech)"
+    },
+    {
+     "Advance": "Forbidden Lore (Archeotech)+10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Forbidden Lore (Archeotech)"
+    },
+    {
+     "Advance": "Dodge",
+     "Cost": "—",
+     "Type": "—",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Logic +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Logic"
+    },
+    {
+     "Advance": "Medicae",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Scholastic Lore (Astromancy) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Scholastic Lore (Astromancy)"
+    },
+    {
+     "Advance": "Tech Use +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Tech Use"
+    },
+    {
+     "Advance": "Binary Chatter",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Electro Graft Use",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Ferric Lure",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "E.C. Implants"
+    },
+    {
+     "Advance": "Luminen Charge",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "E.C. Implants"
+    },
+    {
+     "Advance": "Prosanguine",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Sound Constitution x2",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Technical Knock",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Total Recall",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Maglev Grace",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Pistol Weapon Training (Universal)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Marker Drone Certification",
+     "Cost": "500",
+     "Type": "Special",
+     "Prerequisites": ""
+    }
+   ]
+  },
+  {
+   "page": 21,
+   "kind": "advances",
+   "title": "Rank 3 Combat Engineer Advances",
+   "rows": [
+    {
+     "Advance": "Chem Use",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Common Lore (Your Sector Here)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Common Lore (Tech) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Common Lore (Tech) +10"
+    },
+    {
+     "Advance": "Dodge +10",
+     "Cost": "—",
+     "Type": "—",
+     "Prerequisites": "Dodge"
+    },
+    {
+     "Advance": "Forbidden Lore (Archeotech) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Forbidden Lore (Archeotech) +10"
+    },
+    {
+     "Advance": "Medicae +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Medicae"
+    },
+    {
+     "Advance": "Navigate (Surface)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Tech Use +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Tech Use +10"
+    },
+    {
+     "Advance": "Feedback Screech",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "E.C. Implants"
+    },
+    {
+     "Advance": "Luminen Shock",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "E.C. Implants"
+    },
+    {
+     "Advance": "Nerves of Steel",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Gun Blessing",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "E.C. Implants"
+    },
+    {
+     "Advance": "The Flesh is Weak 1",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "E.C. Implants"
+    },
+    {
+     "Advance": "Maglev Transcendence",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Shield Drone Certification, Drone Slot (2)",
+     "Cost": "500",
+     "Type": "Special",
+     "Prerequisites": ""
+    }
+   ]
+  },
+  {
+   "page": 21,
+   "kind": "advances",
+   "title": "Rank 4 Combat Engineer Advances",
+   "rows": [
+    {
+     "Advance": "Chem Use +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Chem Use"
+    },
+    {
+     "Advance": "Common Lore (Your Sector Here) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Common Lore (Your Sector Here)"
+    },
+    {
+     "Advance": "Common Lore (War) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Common Lore (War)"
+    },
+    {
+     "Advance": "Drive (Skimmer)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Vehicle)"
+    },
+    {
+     "Advance": "Medicae +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Medicae +10"
+    },
+    {
+     "Advance": "Scholastic Lore (Astromancy) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Scholastic Lore (Astromancy)"
+    },
+    {
+     "Advance": "Scholastic Lore (Chemistry)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Concealed Cavity",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Luminen Blast",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "E.C. Implants"
+    },
+    {
+     "Advance": "Sound Constitution x2",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Talented (Tech Use)",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Exotic Weapon Training (Choose One)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Ferric Summons",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "E.C. Implants, Ferric Lure"
+    },
+    {
+     "Advance": "The Flesh is Weak 2",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "The Flesh is Weak 1"
+    },
+    {
+     "Advance": "Machinator Array",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "E.C. Implants"
+    },
+    {
+     "Advance": "Rite of Awe",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "E.C. Implants"
+    }
+   ]
+  },
+  {
+   "page": 22,
+   "kind": "advances",
+   "title": "Rank 5 Combat Engineer Advances",
+   "rows": [
+    {
+     "Advance": "Chem Use +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Chem Use +10"
+    },
+    {
+     "Advance": "Common Lore (Imperial Navy)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Navigate (Surface) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Navigate (Surface)"
+    },
+    {
+     "Advance": "Pilot (Flyer)",
+     "Cost": "—",
+     "Type": "—",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Scholastic Lore (Astromancy) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Scholastic Lore (Astromancy) +10"
+    },
+    {
+     "Advance": "Scholastic Lore (Chemistry) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Scholastic Lore"
+    },
+    {
+     "Advance": "Scholastic Lore (Code of Fire)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "(Chemistry) Scholastic Lore ( Code of Fire )"
+    },
+    {
+     "Advance": "Trade (Archaeologist)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Electrical Succour",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Rapid Reload",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Sound Constitution x2",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "The Flesh is Weak 3",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "The Flesh is Weak 2"
+    },
+    {
+     "Advance": "Heavy Weapons Training (Choose One)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Infused Knowledge",
+     "Cost": "—",
+     "Type": "—",
+     "Prerequisites": "Int 40"
+    },
+    {
+     "Advance": "Master Enginseer",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Tech Use +10, E.C."
+    },
+    {
+     "Advance": "Rite of Fear",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Implants E.C. Implants"
+    },
+    {
+     "Advance": "Missile Drone Certification, Drone Slot (3)",
+     "Cost": "600",
+     "Type": "Special",
+     "Prerequisites": ""
+    }
+   ]
+  },
+  {
+   "page": 22,
+   "kind": "advances",
+   "title": "Rank 6 Combat Engineer Advances",
+   "rows": [
+    {
+     "Advance": "Common Lore (Imperial Navy) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Common Lore (Imperial Navy)"
+    },
+    {
+     "Advance": "Navigate (Surface) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Navigate (Surface) +10"
+    },
+    {
+     "Advance": "Pilot (Flyer) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Pilot (Flyer)"
+    },
+    {
+     "Advance": "Pilot (Spacecraft)",
+     "Cost": "—",
+     "Type": "—",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Scholastic Lore (Chemistry) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Scholastic Lore (Chemistry) +10"
+    },
+    {
+     "Advance": "Scholastic Lore (Code of Fire) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Scholastic Lore ( Code of Fire )"
+    },
+    {
+     "Advance": "Trade (Archaeologist) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Trade (Archaeologist)"
+    },
+    {
+     "Advance": "Trade (Armourer) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Trade (Armourer)"
+    },
+    {
+     "Advance": "Trade (Shipwright)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Iron Jaw",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "T40"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "The Flesh is Weak 4",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "The Flesh is Weak3"
+    },
+    {
+     "Advance": "Deadeye Shot",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "BS 30"
+    },
+    {
+     "Advance": "Energy Cache",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "E.C. Implants"
+    },
+    {
+     "Advance": "XV-16-2 Technical Armor Certification",
+     "Cost": "500",
+     "Type": "Special",
+     "Prerequisites": ""
+    }
+   ]
+  },
+  {
+   "page": 23,
+   "kind": "advances",
+   "title": "Rank 7 Combat Engineer Advances",
+   "rows": [
+    {
+     "Advance": "Awareness +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Awareness +10"
+    },
+    {
+     "Advance": "Command",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Common Lore (Your Sector Here) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Common Lore (Your Sector Here) +10"
+    },
+    {
+     "Advance": "Dodge +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Dodge +10"
+    },
+    {
+     "Advance": "Drive (Skimmer) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Drive (Skimmer)"
+    },
+    {
+     "Advance": "Evaluate",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Navigate (Stellar)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Scholastic Lore (Numerology)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Ambidextrous",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "Ag 30"
+    },
+    {
+     "Advance": "Sound Constitution x2",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Heightened Senses (Choose One)",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Flame Weapon Training (Universal)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Mighty Shot",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "BS 40"
+    },
+    {
+     "Advance": "Master Chirurgeon",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Medicae +10"
+    },
+    {
+     "Advance": "Step Aside",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Ag 40, Dodge"
+    }
+   ]
+  },
+  {
+   "page": 23,
+   "kind": "advances",
+   "title": "Rank 8 Combat Engineer Advances",
+   "rows": [
+    {
+     "Advance": "Command +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Command"
+    },
+    {
+     "Advance": "Drive (Skimmer) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Drive (Skimmer) +10"
+    },
+    {
+     "Advance": "Evaluate +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Evaluate"
+    },
+    {
+     "Advance": "Navigate (Stellar) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Navigate (Stellar)"
+    },
+    {
+     "Advance": "Scholastic Lore (Numerology) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Scholastic Lore (Numerology)"
+    },
+    {
+     "Advance": "Heightened Senses (Choose One)",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Iron Discipline",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "WP 30, Command"
+    },
+    {
+     "Advance": "Sound Constitution x2",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Enhanced Bionic Frame",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Machinator Array"
+    },
+    {
+     "Advance": "Exotic Weapon Training (Choose One)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Hip Shooting",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "BS 40, Ag 40"
+    },
+    {
+     "Advance": "Independent Targeting",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "BS 40"
+    },
+    {
+     "Advance": "Marksman",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "BS 35"
+    },
+    {
+     "Advance": "Thrown Weapon Training (Universal)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Two Weapon Wielder (Ballistic)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "BS 35, Ag 35"
+    },
+    {
+     "Advance": "Void Tactician",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Int 35"
+    },
+    {
+     "Advance": "Good Reputation (Underworld)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Peer (Underworld), Fel 45"
+    }
+   ]
+  },
+  {
+   "page": 29,
+   "kind": "advances",
+   "title": "Rank 1 Corsair Advances",
+   "rows": [
+    {
+     "Advance": "Common Lore (Your Sector Here)",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Forbidden Lore (Pirates)",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Literacy",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Intimidate",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Forbidden Lore (Xenos)",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Trade (Voidfarer)",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Ambidextrous",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Nerves of Steel",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Leap Up",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "Ag 30"
+    },
+    {
+     "Advance": "Quick Draw",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Thrown Weapon Training (Universal)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Pistol Weapon Training (Universal)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Exotic Weapon Training (Choose One)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Bladestorm",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    }
+   ]
+  },
+  {
+   "page": 29,
+   "kind": "advances",
+   "title": "Rank 2 Corsair Advances",
+   "rows": [
+    {
+     "Advance": "Common Lore (War) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Common Lore (War)"
+    },
+    {
+     "Advance": "Forbidden Lore (Pirates) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Forbidden Lore (Pirates)"
+    },
+    {
+     "Advance": "Intimidate +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Intimidate"
+    },
+    {
+     "Advance": "Pilot (Personal) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Pilot (Personal)"
+    },
+    {
+     "Advance": "Awareness +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Awareness"
+    },
+    {
+     "Advance": "Acrobatics +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Acrobatics"
+    },
+    {
+     "Advance": "Dodge +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Dodge"
+    },
+    {
+     "Advance": "Carouse",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Gamble",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Deceive",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Navigate (Surface)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Tracking",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Rapid Reaction",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "Ag 40"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Deadeye Shot",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "BS 30"
+    },
+    {
+     "Advance": "Two Weapon Wielder (Ballistic)",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "BS 35, Ag 35"
+    },
+    {
+     "Advance": "Lightning Reflexes",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Basic Weapon Training (Universal)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Battle Focus",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    }
+   ]
+  },
+  {
+   "page": 30,
+   "kind": "advances",
+   "title": "Rank 3 Corsair Advances",
+   "rows": [
+    {
+     "Advance": "Forbidden Lore (Pirates) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Forbidden Lore (Pirates) +10"
+    },
+    {
+     "Advance": "Intimidate +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Intimidate +10"
+    },
+    {
+     "Advance": "Pilot (Personal) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Pilot (Personal) +10"
+    },
+    {
+     "Advance": "Forbidden Lore (Xenos) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Forbidden Lore (Xenos)"
+    },
+    {
+     "Advance": "Gamble +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Gamble"
+    },
+    {
+     "Advance": "Deceive +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Deceive"
+    },
+    {
+     "Advance": "Navigate (Surface) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Navigate (Surface)"
+    },
+    {
+     "Advance": "Common Lore (Your Sector Here) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Common Lore (Your Sector Here)"
+    },
+    {
+     "Advance": "Drive (Walker)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Medicae",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Sleight of Hand",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Marksman",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "BS 35"
+    },
+    {
+     "Advance": "Jaded",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Dual Strike",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "Ag 40, Two Weapon Wielder"
+    },
+    {
+     "Advance": "Combat Master",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "WS 30"
+    },
+    {
+     "Advance": "Two Weapon Wielder (Melee)",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Rapid Reload",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Crushing Blow",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "S 40"
+    },
+    {
+     "Advance": "Swift Attack",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Exotic Weapon Training (Choose One)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Ambush of Blades",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    }
+   ]
+  },
+  {
+   "page": 30,
+   "kind": "advances",
+   "title": "Rank 4 Corsair Advances",
+   "rows": [
+    {
+     "Advance": "Awareness +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Awareness +10"
+    },
+    {
+     "Advance": "Acrobatics +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Acrobatics +10"
+    },
+    {
+     "Advance": "Dodge +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Dodge +10"
+    },
+    {
+     "Advance": "Navigate (Surface) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Navigate (Surface) +10"
+    },
+    {
+     "Advance": "Medicae +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Medicae"
+    },
+    {
+     "Advance": "Sleight of Hand +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Sleight of Hand"
+    },
+    {
+     "Advance": "Drive (Walker) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Drive (Walker)"
+    },
+    {
+     "Advance": "Contortionist",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Forbidden Lore (Webway)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Common Lore (Imperium)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Drive (Skimmer)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Takedown",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Sure Strike",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "WS 30"
+    },
+    {
+     "Advance": "Light Sleeper",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Dual Shot",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "Ag 40, Two Weapon Wielder"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Mighty Shot",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "BS 40"
+    },
+    {
+     "Advance": "Gunslinger",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "BS 40, Two Weapon Wielder"
+    },
+    {
+     "Advance": "Peer (Pirates)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Corsair Jetpack Expertise",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Pilot (Personal) +20"
+    }
+   ]
+  },
+  {
+   "page": 31,
+   "kind": "advances",
+   "title": "Rank 5 Corsair Advances",
+   "rows": [
+    {
+     "Advance": "Medicae +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Medicae +10"
+    },
+    {
+     "Advance": "Sleight of Hand +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Sleight of Hand +10"
+    },
+    {
+     "Advance": "Drive (Walker) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Drive (Walker) +10"
+    },
+    {
+     "Advance": "Common Lore (Your Sector Here) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Common Lore (Your Sector Here) +10"
+    },
+    {
+     "Advance": "Common Lore (War) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Common Lore (War) +10"
+    },
+    {
+     "Advance": "Carouse +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Carouse"
+    },
+    {
+     "Advance": "Forbidden Lore (Webway) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Forbidden Lore (Webway)"
+    },
+    {
+     "Advance": "Drive (Skimmer) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Drive (Skimmer)"
+    },
+    {
+     "Advance": "Pilot (Spacecraft)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Navigation (Stellar)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Scholastic Lore (Beasts)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Charm",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Command",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Hard Target",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "Ag 40"
+    },
+    {
+     "Advance": "Blademaster",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": "WS 30, Melee Training (Any)"
+    },
+    {
+     "Advance": "Sidearm",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WS 40, BS 40, Two Weapon Wielder"
+    },
+    {
+     "Advance": "Counter Attack",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "(Melee, Ballistic) WS 40"
+    },
+    {
+     "Advance": "Step Aside",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Ag 40, Dodge"
+    },
+    {
+     "Advance": "Bloodtracker",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Exotic Weapon Training (Choose One)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Gyrinx Bond",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    }
+   ]
+  },
+  {
+   "page": 31,
+   "kind": "advances",
+   "title": "Rank 6 Corsair Advances",
+   "rows": [
+    {
+     "Advance": "Forbidden Lore (Webway) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Forbidden Lore (Webway) +10"
+    },
+    {
+     "Advance": "Drive (Skimmer) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Drive (Skimmer) +10"
+    },
+    {
+     "Advance": "Forbidden Lore (Xenos) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Forbidden Lore (Xenos) +10"
+    },
+    {
+     "Advance": "Pilot (Spacecraft) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Pilot (Spacecraft)"
+    },
+    {
+     "Advance": "Navigation (Stellar) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Navigation (Stellar)"
+    },
+    {
+     "Advance": "Charm +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Charm"
+    },
+    {
+     "Advance": "Command +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Command"
+    },
+    {
+     "Advance": "Contortionist +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Contortionist"
+    },
+    {
+     "Advance": "Interrogate",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Pilot (Flyer)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Armour of Contempt",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "WP 40"
+    },
+    {
+     "Advance": "Resistance (Psychic Powers)",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Furious Assault",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WS 35"
+    },
+    {
+     "Advance": "True Grit",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "T 40"
+    },
+    {
+     "Advance": "Hip Shooting",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "BS 40, Ag 40"
+    },
+    {
+     "Advance": "Crack Shot",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "BS 50"
+    },
+    {
+     "Advance": "Hotshot Pilot",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Pilot, Ag 40"
+    },
+    {
+     "Advance": "Felarch",
+     "Cost": "800",
+     "Type": "Talent",
+     "Prerequisites": ""
+    }
+   ]
+  },
+  {
+   "page": 32,
+   "kind": "advances",
+   "title": "Rank 7 Corsair Advances",
+   "rows": [
+    {
+     "Advance": "Navigation (Stellar) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Navigation (Stellar) +10"
+    },
+    {
+     "Advance": "Pilot (Spacecraft) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Pilot (Spacecraft) +10"
+    },
+    {
+     "Advance": "Contortionist +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Contortionist +10"
+    },
+    {
+     "Advance": "Gamble +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Gamble +10"
+    },
+    {
+     "Advance": "Carouse +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Carouse +10"
+    },
+    {
+     "Advance": "Scholastic Lore (Beasts) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Scholastic Lore (Beasts)"
+    },
+    {
+     "Advance": "Interrogate +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Interrogate"
+    },
+    {
+     "Advance": "Pilot (Flyer) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Pilot (Flyer)"
+    },
+    {
+     "Advance": "Forbidden Lore (Black Library)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Concealment",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Psyniscience",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Talented (Acrobatics)",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Talented (Any One)",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Crippling Strike",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WS 50"
+    },
+    {
+     "Advance": "Lightning Attack",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Swift Attack"
+    },
+    {
+     "Advance": "Exotic Weapon Training (Choose One)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Unarmed Warrior",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WS35, Ag 35"
+    }
+   ]
+  },
+  {
+   "page": 32,
+   "kind": "advances",
+   "title": "Rank 8 Corsair Advances",
+   "rows": [
+    {
+     "Advance": "Scholastic Lore (Beasts) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Scholastic Lore (Beasts)"
+    },
+    {
+     "Advance": "Interrogate +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Interrogate +10"
+    },
+    {
+     "Advance": "Pilot (Flyer) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Pilot (Flyer) +10"
+    },
+    {
+     "Advance": "Charm +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Charm +10"
+    },
+    {
+     "Advance": "Command +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Command +10"
+    },
+    {
+     "Advance": "Interrogate +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Interrogate +10"
+    },
+    {
+     "Advance": "Forbidden Lore (Black Library) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Forbidden Lore (Black Library)"
+    },
+    {
+     "Advance": "Navigate (Webway)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Good Reputation (Pirates)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Peer (Pirates), Fel 45"
+    },
+    {
+     "Advance": "Wall of Steel",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Ag 35"
+    },
+    {
+     "Advance": "Unarmed Master",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WS 45, Ag 40, Unarmed Warrior"
+    },
+    {
+     "Advance": "Strong Minded",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WP 30, Resistance (Psychic Powers)"
+    },
+    {
+     "Advance": "Corsair Jetpack Mastery",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Corsair Jetpack Expertise"
+    },
+    {
+     "Advance": "Unnatural Agility x3",
+     "Cost": "1000",
+     "Type": "Talent",
+     "Prerequisites": "Unnatural Agility x2"
+    }
+   ]
+  },
+  {
+   "page": 39,
+   "kind": "advances",
+   "title": "Rank 1 Nemesor Advances",
+   "rows": [
+    {
+     "Advance": "Intimidate",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Logic",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Literacy",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Tactics (Air Doctrine)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Tactics (Assault Doctrine)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Tactics (Defense Doctrine)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Hatred (Craftworld Eldar)",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Ambidextrous",
+     "Cost": "400",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Disturbing Voice",
+     "Cost": "400",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Double Team",
+     "Cost": "400",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Sound Constitution x2",
+     "Cost": "400",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Exotic Weapon Training (Any Necron)",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Exotic Weapon Training (Any)",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": ""
+    }
+   ]
+  },
+  {
+   "page": 39,
+   "kind": "advances",
+   "title": "Rank 2 Nemesor Advances",
+   "rows": [
+    {
+     "Advance": "Tech Use",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Charm",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Deceive",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Awareness +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Command +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Command"
+    },
+    {
+     "Advance": "Intimidate +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Intimidate"
+    },
+    {
+     "Advance": "Logic +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Logic"
+    },
+    {
+     "Advance": "Tactics (Any Doctrine) +10 x2",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Tactics (Any"
+    },
+    {
+     "Advance": "Air of Authority",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "Doctrine)"
+    },
+    {
+     "Advance": "Iron Discipline",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "WP 30, Command"
+    },
+    {
+     "Advance": "Autosanguine",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Jaded",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "WP 30"
+    },
+    {
+     "Advance": "Sound Constitution x2",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Exotic Weapon Training (Any)",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Hyperlogical Strategy",
+     "Cost": "800",
+     "Type": "Talent",
+     "Prerequisites": ""
+    }
+   ]
+  },
+  {
+   "page": 40,
+   "kind": "advances",
+   "title": "Rank 3 Nemesor Advances",
+   "rows": [
+    {
+     "Advance": "Blather",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Tech Use +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Tech Use"
+    },
+    {
+     "Advance": "Pilot (Skimmer)",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Charm +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Charm"
+    },
+    {
+     "Advance": "Deceive +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Deceive"
+    },
+    {
+     "Advance": "Tactics (Any Doctrine) +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Tactics (Any Doctrine)"
+    },
+    {
+     "Advance": "Awareness +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Awareness +10"
+    },
+    {
+     "Advance": "Command+20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Command +10"
+    },
+    {
+     "Advance": "Intimidate +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Intimidate +10"
+    },
+    {
+     "Advance": "Logic +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Logic +20"
+    },
+    {
+     "Advance": "Combat Master",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Combat Sense",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Paranoia",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Iron Jaw",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "T 40"
+    },
+    {
+     "Advance": "Exotic Weapon Training (Any Necron)",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Mind in the Machine",
+     "Cost": "800",
+     "Type": "Talent",
+     "Prerequisites": ""
+    }
+   ]
+  },
+  {
+   "page": 40,
+   "kind": "advances",
+   "title": "Rank 4 Nemesor Advances",
+   "rows": [
+    {
+     "Advance": "Common Lore (Your Sector Here)",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Forbidden Lore (Xenos)",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Scrutiny",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Search",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Blather +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Blather"
+    },
+    {
+     "Advance": "Pilot (Skimmer)+10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Pilot (Skimmer)"
+    },
+    {
+     "Advance": "Charm +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Charm +10"
+    },
+    {
+     "Advance": "Deceive +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Deceive +10"
+    },
+    {
+     "Advance": "Into the Jaws of Hell",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "Iron Discipline"
+    },
+    {
+     "Advance": "Master Orator",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Combat Formation",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "Int 40"
+    },
+    {
+     "Advance": "Swift Attack",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "WS 35"
+    },
+    {
+     "Advance": "Sure Strike",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "WS 30"
+    },
+    {
+     "Advance": "Adaptive Tactics",
+     "Cost": "800",
+     "Type": "Talent",
+     "Prerequisites": ""
+    }
+   ]
+  },
+  {
+   "page": 40,
+   "kind": "advances",
+   "title": "Rank 5 Nemesor Advances",
+   "rows": [
+    {
+     "Advance": "Common Lore (Your Sector Here) +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "CL (YSH)"
+    },
+    {
+     "Advance": "Forbidden Lore (Xenos) +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "FL (Xenos)"
+    },
+    {
+     "Advance": "Scrutiny +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Search +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Blather +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Blather +10"
+    },
+    {
+     "Advance": "Pilot (Skimmer) +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Pilot (Skimmer) +10"
+    },
+    {
+     "Advance": "Peer (Your Dynasty Here)",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Talented (Command)",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Crushing Blow",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Nerves of Steel",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Void Tactician",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "Int 35"
+    },
+    {
+     "Advance": "Ever Living",
+     "Cost": "800",
+     "Type": "Talent",
+     "Prerequisites": ""
+    }
+   ]
+  },
+  {
+   "page": 41,
+   "kind": "advances",
+   "title": "Rank 6 Nemesor Advances",
+   "rows": [
+    {
+     "Advance": "Pilot (Spacecraft)",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Forbidden Lore (Xenos) +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "FL (Xenos) +10"
+    },
+    {
+     "Advance": "Common Lore (Your Sector Here) +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "CL (YSH) +10"
+    },
+    {
+     "Advance": "Scrutiny +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Scrutiny +10"
+    },
+    {
+     "Advance": "Search +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Search +10"
+    },
+    {
+     "Advance": "Tactics (Any Doctrine) +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Tactics (Any Doctrine) +10"
+    },
+    {
+     "Advance": "Tech Use +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Tech Use +10"
+    },
+    {
+     "Advance": "Blademaster",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "WS 30"
+    },
+    {
+     "Advance": "Counter Attack",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "WS 40"
+    },
+    {
+     "Advance": "Last Man Standing",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "Nerves of Steel"
+    },
+    {
+     "Advance": "Lightning Attack",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "Swift Attack"
+    },
+    {
+     "Advance": "Precise Blow",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "WS 40, Sure Strike"
+    },
+    {
+     "Advance": "Sound Constitution x2",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Wall of Steel",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Requiem of the Storm",
+     "Cost": "1000",
+     "Type": "Talent",
+     "Prerequisites": ""
+    }
+   ]
+  },
+  {
+   "page": 41,
+   "kind": "advances",
+   "title": "Rank 7 Nemesor Advances",
+   "rows": [
+    {
+     "Advance": "Climb",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Inquiry",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Navigate (Stellar)",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Scholastic Lore (Legends)",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Pilot (Spacecraft) +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Pilot (Spacecraft)"
+    },
+    {
+     "Advance": "Logis Implant",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Master and Commander",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "Int 35, Fel 35"
+    },
+    {
+     "Advance": "Crack Shot",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Exotic Weapon Training (Any Necron)",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Mindshackle Scarabs Certification",
+     "Cost": "1000",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Unnatural Fellowship x2",
+     "Cost": "1000",
+     "Type": "Trait",
+     "Prerequisites": ""
+    }
+   ]
+  },
+  {
+   "page": 41,
+   "kind": "advances",
+   "title": "Rank 8 Nemesor Advances",
+   "rows": [
+    {
+     "Advance": "Climb +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Inquiry +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Navigate (Stellar) +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Scholastic Lore (Legends) +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Pilot (Spacecraft) +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Pilot (Spacecraft) +10"
+    },
+    {
+     "Advance": "Foresight",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Resistance (Psychic Powers)",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Sound Constitution x2",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Talented (Tactics (Any Doctrine))",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Lightning Reflexes",
+     "Cost": "800",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Catacomb Command Barge Certification",
+     "Cost": "1500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    }
+   ]
+  },
+  {
+   "page": 43,
+   "kind": "advances",
+   "title": "Rank 1 Cryptek Advances",
+   "rows": [
+    {
+     "Advance": "Logic",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Tech Use",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Chem Use",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Common Lore (Any)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Scholastic Lore (Any)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Hatred (Craftworld Eldar)",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Polyglot",
+     "Cost": "400",
+     "Type": "Talent",
+     "Prerequisites": "Int 40, Fel 30"
+    },
+    {
+     "Advance": "Autosanguine",
+     "Cost": "400",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Concealed Cavity",
+     "Cost": "400",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Mimic",
+     "Cost": "400",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Logis Implant",
+     "Cost": "400",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Exotic Weapon Training (Any)",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Conclave Wargear Certification (Discipline 1)",
+     "Cost": "800",
+     "Type": "Talent",
+     "Prerequisites": ""
+    }
+   ]
+  },
+  {
+   "page": 43,
+   "kind": "advances",
+   "title": "Rank 2 Cryptek Advances",
+   "rows": [
+    {
+     "Advance": "Chem Use",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Pilot (Skimmer)",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Medicae",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Navigate (Stellar)",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Literacy",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Common Lore (Any) x2",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Awareness +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Awareness"
+    },
+    {
+     "Advance": "Common Lore (Any) +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "CL (Any)"
+    },
+    {
+     "Advance": "Scholastic Lore (Any) +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "SL (Any)"
+    },
+    {
+     "Advance": "Logic +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Logic"
+    },
+    {
+     "Advance": "Tech Use +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Tech Use"
+    },
+    {
+     "Advance": "Electro Graft Use",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Ferric Lure",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Luminen Charge",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Prosanguine",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Total Recall",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "Int 30"
+    },
+    {
+     "Advance": "Exotic Weapon Training (Any)",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Conclave Wargear Certification (Discipline 1)",
+     "Cost": "800",
+     "Type": "Talent",
+     "Prerequisites": ""
+    }
+   ]
+  },
+  {
+   "page": 44,
+   "kind": "advances",
+   "title": "Rank 3 Cryptek Advances",
+   "rows": [
+    {
+     "Advance": "Demolition",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Dodge",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Scrutiny",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Scholastic Lore (Any) x2",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Literacy +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Common Lore (Any) +10 x2",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "CL (Any)"
+    },
+    {
+     "Advance": "Scholastic Lore (Any) +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "SL (Any)"
+    },
+    {
+     "Advance": "Common Lore (Any) +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "CL (Any)"
+    },
+    {
+     "Advance": "Scholastic Lore (Any) +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "SL (Any) +10"
+    },
+    {
+     "Advance": "Logic +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Logic +10"
+    },
+    {
+     "Advance": "Tech Use +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Tech Use +10"
+    },
+    {
+     "Advance": "Luminen Shock",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Maglev Grace",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Nerves of Steel",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Sound Constitution x2",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Exotic Weapon Training (Any)",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Peer (Your Conclave Here)",
+     "Cost": "800",
+     "Type": "Talent",
+     "Prerequisites": "Fel 30"
+    }
+   ]
+  },
+  {
+   "page": 44,
+   "kind": "advances",
+   "title": "Rank 4 Cryptek Advances",
+   "rows": [
+    {
+     "Advance": "Forbidden Lore (Any) x2",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Pilot (Skimmer) +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Pilot (Skimmer)"
+    },
+    {
+     "Advance": "Chem Use +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Chem Use"
+    },
+    {
+     "Advance": "Demolition +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Demolition"
+    },
+    {
+     "Advance": "Medicae +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Medicae"
+    },
+    {
+     "Advance": "Scholastic Lore (Any) +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "SL (Any)"
+    },
+    {
+     "Advance": "Common Lore (Any) +20 x2",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "CL (Any) +10"
+    },
+    {
+     "Advance": "Scholastic Lore (Any) +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "SL (Any) +10"
+    },
+    {
+     "Advance": "Ferric Summons",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Luminen Blast",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Total Recall",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "Int 30"
+    },
+    {
+     "Advance": "Talented (Tech Use)",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Resistance (Psychic Powers)",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Conclave Wargear Certification (Discipline 1)",
+     "Cost": "800",
+     "Type": "Talent",
+     "Prerequisites": ""
+    }
+   ]
+  },
+  {
+   "page": 44,
+   "kind": "advances",
+   "title": "Rank 5 Cryptek Advances",
+   "rows": [
+    {
+     "Advance": "Dodge +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Dodge"
+    },
+    {
+     "Advance": "Navigate (Stellar) +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Navigate (Stellar)"
+    },
+    {
+     "Advance": "Forbidden Lore (Any) +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "FL (Any)"
+    },
+    {
+     "Advance": "Chem Use +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Chem Use +10"
+    },
+    {
+     "Advance": "Medicae +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Medicae +10"
+    },
+    {
+     "Advance": "Scholastic Lore (Any) +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "SL (Any) +10"
+    },
+    {
+     "Advance": "Infused Knowledge",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Maglev Transcendence",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Paranoia",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Swift Attack",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "WS35"
+    },
+    {
+     "Advance": "Ever Living",
+     "Cost": "800",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Unnatural Intelligence x2",
+     "Cost": "800",
+     "Type": "Talent",
+     "Prerequisites": ""
+    }
+   ]
+  },
+  {
+   "page": 45,
+   "kind": "advances",
+   "title": "Rank 6 Cryptek Advances",
+   "rows": [
+    {
+     "Advance": "Pilot (Flyer)",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Deceive",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Forbidden Lore (Any) +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "FL (Any)"
+    },
+    {
+     "Advance": "Scrutiny +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Scrutiny"
+    },
+    {
+     "Advance": "Pilot (Skimmer) +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Pilot (Skimmer) +10"
+    },
+    {
+     "Advance": "Forbidden Lore (Any) +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "FL (Any) +10"
+    },
+    {
+     "Advance": "Demolition +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Demolition +10"
+    },
+    {
+     "Advance": "Scrutiny +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Scrutiny +10"
+    },
+    {
+     "Advance": "Iron Jaw",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "T40"
+    },
+    {
+     "Advance": "Talented (Logic)",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Master Chirurgeon",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "Medicae +10"
+    },
+    {
+     "Advance": "Energy Cache",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Conclave Discipline 2 Unlock",
+     "Cost": "1000",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Conclave Wargear Certification (Discipline 2)",
+     "Cost": "900",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Phase Walk",
+     "Cost": "1000",
+     "Type": "Talent",
+     "Prerequisites": ""
+    }
+   ]
+  },
+  {
+   "page": 45,
+   "kind": "advances",
+   "title": "Rank 7 Cryptek Advances",
+   "rows": [
+    {
+     "Advance": "Evaluate",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Navigate (Webway)",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Deceive +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Deceive"
+    },
+    {
+     "Advance": "Pilot (Flyer) +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Pilot (Flyer)"
+    },
+    {
+     "Advance": "Dodge +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Dodge (+10)"
+    },
+    {
+     "Advance": "Navigate (Stellar) +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Navigate (Stellar) +10"
+    },
+    {
+     "Advance": "Forbidden Lore (Any) +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "FL (Any) +10"
+    },
+    {
+     "Advance": "Literacy +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Literacy +10"
+    },
+    {
+     "Advance": "Machinator Array",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Blademaster",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "WS30, MWT(Any)"
+    },
+    {
+     "Advance": "Sound Constitution x2",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Heightened Senses (Choose One)",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Conclave Wargear Certification (Discipline 2)",
+     "Cost": "900",
+     "Type": "Trait",
+     "Prerequisites": ""
+    }
+   ]
+  },
+  {
+   "page": 45,
+   "kind": "advances",
+   "title": "Rank 8 Cryptek Advances",
+   "rows": [
+    {
+     "Advance": "Evaluate +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Evaluate"
+    },
+    {
+     "Advance": "Navigate (Webway) +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Navigate (Webway)"
+    },
+    {
+     "Advance": "Awareness +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Awareness +10"
+    },
+    {
+     "Advance": "Deceive +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Deceive (+10)"
+    },
+    {
+     "Advance": "Pilot (Flyer) +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Pilot (Flyer) +10"
+    },
+    {
+     "Advance": "Step Aside",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "Ag 40, Dodge"
+    },
+    {
+     "Advance": "Hotshot Pilot",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "Ag 40, Pilot (Any)"
+    },
+    {
+     "Advance": "Marksman",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "BS 35"
+    },
+    {
+     "Advance": "Void Tactician",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "Int 35"
+    },
+    {
+     "Advance": "Enhanced Bionic Frame",
+     "Cost": "800",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Mindshackle Scarabs Certification",
+     "Cost": "800",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Unnatural Intelligence x3",
+     "Cost": "1000",
+     "Type": "Talent",
+     "Prerequisites": ""
+    }
+   ]
+  },
+  {
+   "page": 47,
+   "kind": "advances",
+   "title": "Rank 1 Deathmark Advances",
+   "rows": [
+    {
+     "Advance": "Acrobatics",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Intimidate",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Dodge",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Navigate (Surface)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Scrutiny",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Hatred (Craftworld Eldar)",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Bloodtracker",
+     "Cost": "400",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Catfall",
+     "Cost": "400",
+     "Type": "Talent",
+     "Prerequisites": "Ag 30"
+    },
+    {
+     "Advance": "Leap Up",
+     "Cost": "400",
+     "Type": "Talent",
+     "Prerequisites": "Ag 30"
+    },
+    {
+     "Advance": "Quick Draw",
+     "Cost": "400",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Marksman",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Basic Weapon Training (Universal)",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": ""
+    }
+   ]
+  },
+  {
+   "page": 47,
+   "kind": "advances",
+   "title": "Rank 2 Deathmark Advances",
+   "rows": [
+    {
+     "Advance": "Tracking",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Security",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Shadowing",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Awareness +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Awareness"
+    },
+    {
+     "Advance": "Concealment +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Concealment"
+    },
+    {
+     "Advance": "Dodge +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Logic"
+    },
+    {
+     "Advance": "Silent Move +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Silent Move"
+    },
+    {
+     "Advance": "Scrutiny +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Ambush",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Blind Fighting",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "Per 30"
+    },
+    {
+     "Advance": "Deadeye Shot",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "BS 30"
+    },
+    {
+     "Advance": "Mighty Shot",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Sound Constitution x2",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Exotic Weapon Training (Any Necron)",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Synaptic Flaying",
+     "Cost": "800",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Dark Sight",
+     "Cost": "600",
+     "Type": "Trait",
+     "Prerequisites": ""
+    }
+   ]
+  },
+  {
+   "page": 48,
+   "kind": "advances",
+   "title": "Rank 3 Deathmark Advances",
+   "rows": [
+    {
+     "Advance": "Pilot (Skimmer)",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Pilot (Spacecraft)",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Navigate (Webway)",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Navigate (Surface) +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Navigate (Surface)"
+    },
+    {
+     "Advance": "Tracking +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Tracking"
+    },
+    {
+     "Advance": "Security +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Security"
+    },
+    {
+     "Advance": "Shadowing +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Shadowing"
+    },
+    {
+     "Advance": "Awareness+20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Awareness"
+    },
+    {
+     "Advance": "Concealment +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Concealment"
+    },
+    {
+     "Advance": "Silent Move +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Silent Move"
+    },
+    {
+     "Advance": "Combat Sense",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "Per 40"
+    },
+    {
+     "Advance": "Crack Shot",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "BS 40"
+    },
+    {
+     "Advance": "Heightened Senses (Sight)",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Hotshot Pilot",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "Ag 40"
+    },
+    {
+     "Advance": "Sprint",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "The Fear",
+     "Cost": "800",
+     "Type": "Talent",
+     "Prerequisites": ""
+    }
+   ]
+  },
+  {
+   "page": 48,
+   "kind": "advances",
+   "title": "Rank 4 Deathmark Advances",
+   "rows": [
+    {
+     "Advance": "Climb",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Pilot (Skimmer) +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Pilot (Skimmer)"
+    },
+    {
+     "Advance": "Pilot (Spacecraft) +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Pilot (Spacecraft)"
+    },
+    {
+     "Advance": "Acrobatics +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Acrobatics"
+    },
+    {
+     "Advance": "Scrutiny+20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Scrutiny +10"
+    },
+    {
+     "Advance": "Tracking +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Tracking +10"
+    },
+    {
+     "Advance": "Shadowing +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Shadowing +10"
+    },
+    {
+     "Advance": "Dodge +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Logic +10"
+    },
+    {
+     "Advance": "Iron Jaw",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Nerves of Steel",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Logis Implant",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Unremarkable",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Sound Constitution x2",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Dimensional Oubliette",
+     "Cost": "800",
+     "Type": "Talent",
+     "Prerequisites": ""
+    }
+   ]
+  },
+  {
+   "page": 48,
+   "kind": "advances",
+   "title": "Rank 5 Deathmark Advances",
+   "rows": [
+    {
+     "Advance": "Survival",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Climb"
+    },
+    {
+     "Advance": "Intimidate +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Intimidate"
+    },
+    {
+     "Advance": "Acrobatics +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Acrobatics +10"
+    },
+    {
+     "Advance": "Pilot (Skimmer) +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Pilot (Skimmer) +10"
+    },
+    {
+     "Advance": "Pilot (Spacecraft) +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Pilot (Spacecraft) +10"
+    },
+    {
+     "Advance": "Navigate (Surface) +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Navigate (Surface) +10"
+    },
+    {
+     "Advance": "Last Man Standing",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "Nerves of Steel"
+    },
+    {
+     "Advance": "Autosanguine",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Talented (Concealment)",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Talented (Silent Move)",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Stealth Sniper",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Ever Living",
+     "Cost": "800",
+     "Type": "Talent",
+     "Prerequisites": ""
+    }
+   ]
+  },
+  {
+   "page": 49,
+   "kind": "advances",
+   "title": "Rank 6 Deathmark Advances",
+   "rows": [
+    {
+     "Advance": "Deceive",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Logic",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Sleight of Hand",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Climb +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Intimidate +10"
+    },
+    {
+     "Advance": "Survival +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Survival"
+    },
+    {
+     "Advance": "Navigate (Webway) +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Navigate (Webway)"
+    },
+    {
+     "Advance": "Intimidate +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Intimidate +10"
+    },
+    {
+     "Advance": "Concealed Cavity",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Hard Target",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "Ag 40"
+    },
+    {
+     "Advance": "Hip Shooting",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "BS 40, Ag 40"
+    },
+    {
+     "Advance": "Sharpshooter",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "BS 40, Deadeye Shot"
+    },
+    {
+     "Advance": "Rapid Reaction",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "Ag 40"
+    },
+    {
+     "Advance": "Vigilant",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "Per 35"
+    },
+    {
+     "Advance": "Exotic Weapon Training (Any Necron)",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Hunter from Hyperspace",
+     "Cost": "1000",
+     "Type": "Talent",
+     "Prerequisites": ""
+    }
+   ]
+  },
+  {
+   "page": 49,
+   "kind": "advances",
+   "title": "Rank 7 Deathmark Advances",
+   "rows": [
+    {
+     "Advance": "Tech Use",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Deceive +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Logic +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Sleight of Hand +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Survival +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Assassin Strike",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "Ag 40, Acrobatics"
+    },
+    {
+     "Advance": "Ambidextrous",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Lock On",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "Per 40, Vigilant"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Exotic Weapon Training (Any)",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Phase",
+     "Cost": "1000",
+     "Type": "Trait",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Unnatural Perception x2",
+     "Cost": "1000",
+     "Type": "Trait",
+     "Prerequisites": ""
+    }
+   ]
+  },
+  {
+   "page": 49,
+   "kind": "advances",
+   "title": "Rank 8 Deathmark Advances",
+   "rows": [
+    {
+     "Advance": "Tech Use +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Climb +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Deceive +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Logic +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Navigate (Webway) +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Disarm",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "Ag 30"
+    },
+    {
+     "Advance": "Combat Master",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "WS 30"
+    },
+    {
+     "Advance": "Lightning Reflexes",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Step Aside",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "Ag 40, Dodge"
+    },
+    {
+     "Advance": "Swift Attack",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "WS 35"
+    },
+    {
+     "Advance": "Two Weapon Wielder (Ranged)",
+     "Cost": "800",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Unnatural Agility x2",
+     "Cost": "1000",
+     "Type": "Talent",
+     "Prerequisites": ""
+    }
+   ]
+  },
+  {
+   "page": 51,
+   "kind": "advances",
+   "title": "Rank 1 Vargard Advances",
+   "rows": [
+    {
+     "Advance": "Common Lore (War)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Dodge",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Intimidate",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Logic",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Literacy",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Hatred (Craftworld Eldar)",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Ambidextrous",
+     "Cost": "400",
+     "Type": "Talent",
+     "Prerequisites": "Ag 30"
+    },
+    {
+     "Advance": "Guardian",
+     "Cost": "400",
+     "Type": "Talent",
+     "Prerequisites": "Ag 40"
+    },
+    {
+     "Advance": "Takedown",
+     "Cost": "400",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Sound Constitution x2",
+     "Cost": "400",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Exotic Weapon Training (Any Necron)",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Melee Weapon Training (Universal)",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": ""
+    }
+   ]
+  },
+  {
+   "page": 51,
+   "kind": "advances",
+   "title": "Rank 2 Vargard Advances",
+   "rows": [
+    {
+     "Advance": "Command",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Search",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Survival",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Tactics (Any Doctrine)",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Awareness +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Awareness"
+    },
+    {
+     "Advance": "Common Lore (War) +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "CL (War)"
+    },
+    {
+     "Advance": "Dodge +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Dodge"
+    },
+    {
+     "Advance": "Intimidate +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Intimidate"
+    },
+    {
+     "Advance": "Parry +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Parry"
+    },
+    {
+     "Advance": "Autosanguine",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Disarm",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "Ag 30"
+    },
+    {
+     "Advance": "Double Team",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Furious Assault",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "WS 35"
+    },
+    {
+     "Advance": "Iron Jaw",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "T 40"
+    },
+    {
+     "Advance": "Sound Constitution x2",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Two Weapon Wielder (Melee)",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Hemorrhage",
+     "Cost": "800",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Sturdy",
+     "Cost": "600",
+     "Type": "Trait",
+     "Prerequisites": ""
+    }
+   ]
+  },
+  {
+   "page": 52,
+   "kind": "advances",
+   "title": "Rank 3 Vargard Advances",
+   "rows": [
+    {
+     "Advance": "Acrobatics",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Interrogate",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Scrutiny",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Dodge +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Dodge"
+    },
+    {
+     "Advance": "Tactics (Any Doctrine) +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Tactics (Any Doctrine)"
+    },
+    {
+     "Advance": "Survival +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Survival"
+    },
+    {
+     "Advance": "Logic +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Logic"
+    },
+    {
+     "Advance": "Common Lore (War) +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "CL (War) +10"
+    },
+    {
+     "Advance": "Awareness +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Awareness +10"
+    },
+    {
+     "Advance": "Parry +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Parry +10"
+    },
+    {
+     "Advance": "Combat Master",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "WS 30"
+    },
+    {
+     "Advance": "Crushing Blow",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "S40"
+    },
+    {
+     "Advance": "Swift Attack",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "WS 35"
+    },
+    {
+     "Advance": "Sure Strike",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "WS 30"
+    },
+    {
+     "Advance": "Sound Constitution x2",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Phase Blade",
+     "Cost": "800",
+     "Type": "Talent",
+     "Prerequisites": ""
+    }
+   ]
+  },
+  {
+   "page": 52,
+   "kind": "advances",
+   "title": "Rank 4 Vargard Advances",
+   "rows": [
+    {
+     "Advance": "Tech Use",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Inquiry",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Shadowing",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Acrobatics +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Acrobatics"
+    },
+    {
+     "Advance": "Search +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Search"
+    },
+    {
+     "Advance": "Interrogate +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Interrogate"
+    },
+    {
+     "Advance": "Logic +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Logic +10"
+    },
+    {
+     "Advance": "Survival +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Survival +10"
+    },
+    {
+     "Advance": "Assassin Strike",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "Ag 40, Acrobatics"
+    },
+    {
+     "Advance": "Blademaster",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "WS30"
+    },
+    {
+     "Advance": "Combat Sense",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Unarmed Warrior",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "WS 35, Ag 35"
+    },
+    {
+     "Advance": "Exotic Weapon Training (Any Necron)",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Perfect Sweep",
+     "Cost": "800",
+     "Type": "Talent",
+     "Prerequisites": ""
+    }
+   ]
+  },
+  {
+   "page": 52,
+   "kind": "advances",
+   "title": "Rank 5 Vargard Advances",
+   "rows": [
+    {
+     "Advance": "Tech Use +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Tech Use"
+    },
+    {
+     "Advance": "Scrutiny +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Scrutiny"
+    },
+    {
+     "Advance": "Command +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Command"
+    },
+    {
+     "Advance": "Intimidate +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Intimidate +10"
+    },
+    {
+     "Advance": "Dodge +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Dodge +10"
+    },
+    {
+     "Advance": "Interrogate +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Interrogate +10"
+    },
+    {
+     "Advance": "Search +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Search +10"
+    },
+    {
+     "Advance": "Berserk Charge",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Counter Attack",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "WS 40"
+    },
+    {
+     "Advance": "Lightning Attack",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "Swift Attack"
+    },
+    {
+     "Advance": "Sound Constitution x2",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Brutal Charge",
+     "Cost": "800",
+     "Type": "Trait",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Ever Living",
+     "Cost": "800",
+     "Type": "Talent",
+     "Prerequisites": ""
+    }
+   ]
+  },
+  {
+   "page": 53,
+   "kind": "advances",
+   "title": "Rank 6 Vargard Advances",
+   "rows": [
+    {
+     "Advance": "Tactics (Any Doctrine)",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Inquiry +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Inquiry"
+    },
+    {
+     "Advance": "Shadowing +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Shadowing"
+    },
+    {
+     "Advance": "Command +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Command"
+    },
+    {
+     "Advance": "Tech Use +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Tech Use +10"
+    },
+    {
+     "Advance": "Tactics (Any Doctrine) +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Tactics (Any Doctrine) +10"
+    },
+    {
+     "Advance": "Wall of Steel",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "Ag 35"
+    },
+    {
+     "Advance": "Precise Blow",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "WS 40, Sure Strike"
+    },
+    {
+     "Advance": "Sprint",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Talented (Parry)",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Hatred (Any One)",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Exotic Weapon Training (Any)",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Sound Constitution x2",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Ritual of Execration",
+     "Cost": "1000",
+     "Type": "Talent",
+     "Prerequisites": ""
+    }
+   ]
+  },
+  {
+   "page": 53,
+   "kind": "advances",
+   "title": "Rank 7 Vargard Advances",
+   "rows": [
+    {
+     "Advance": "Security",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Tactics (Any Doctrine) +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Tactics (Any Doctrine)"
+    },
+    {
+     "Advance": "Acrobatics +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Acrobatics +10"
+    },
+    {
+     "Advance": "Shadowing +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Shadowing +10"
+    },
+    {
+     "Advance": "Scrutiny +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Scrutiny +10"
+    },
+    {
+     "Advance": "Blind Fighting",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "Per 30"
+    },
+    {
+     "Advance": "Resistance (Psychic Powers)",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Lightning Reflexes",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Rapid Reaction",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "Ag 40"
+    },
+    {
+     "Advance": "Unarmed Master",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "WS 45, Ag 40, Unarmed Warrior"
+    },
+    {
+     "Advance": "Sound Constitution x2",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Flensing Scarabs Certification",
+     "Cost": "1000",
+     "Type": "Talent",
+     "Prerequisites": ""
+    }
+   ]
+  },
+  {
+   "page": 53,
+   "kind": "advances",
+   "title": "Rank 8 Vargard Advances",
+   "rows": [
+    {
+     "Advance": "Charm",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Tactics (Any Doctrine)",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Tactics (Any Doctrine) +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Tactics (Any Doctrine)"
+    },
+    {
+     "Advance": "Inquiry +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Inquiry +10"
+    },
+    {
+     "Advance": "Command +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Command +10"
+    },
+    {
+     "Advance": "Air of Authority",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Crippling Strike",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "WS 50"
+    },
+    {
+     "Advance": "Hard Target",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "Ag 40"
+    },
+    {
+     "Advance": "Peer (Your Dynasty Here)",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Step Aside",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "Ag 40, Dodge"
+    },
+    {
+     "Advance": "Logis Implant",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Regeneration (TB)",
+     "Cost": "1000",
+     "Type": "Trait",
+     "Prerequisites": ""
+    }
+   ]
+  },
+  {
+   "page": 55,
+   "kind": "advances",
+   "title": "Rank 1 Praetorian Advances",
+   "rows": [
+    {
+     "Advance": "Charm",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Command",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Deceive",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Dodge",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Logic",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Literacy",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Inquiry",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Hatred (Craftworld Eldar)",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": "Ag 30"
+    },
+    {
+     "Advance": "Ambidextrous",
+     "Cost": "400",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Autosanguine",
+     "Cost": "400",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Resistance (Psychic Powers)",
+     "Cost": "400",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Polyglot",
+     "Cost": "400",
+     "Type": "Talent",
+     "Prerequisites": "Int 30, Fel 30"
+    },
+    {
+     "Advance": "Quick Draw",
+     "Cost": "400",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Exotic Weapon Training (Any Necron)",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Melee Weapon Training (Universal)",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": ""
+    }
+   ]
+  },
+  {
+   "page": 55,
+   "kind": "advances",
+   "title": "Rank 2 Praetorian Advances",
+   "rows": [
+    {
+     "Advance": "Blather",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Common Lore (War)",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Commerce",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Ciphers (Triarch)",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Scholastic Lore (Judgment)",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Charm +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Charm"
+    },
+    {
+     "Advance": "Logic +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Logic"
+    },
+    {
+     "Advance": "Inquiry +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Inquiry"
+    },
+    {
+     "Advance": "Pilot Personal +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Pilot Personal"
+    },
+    {
+     "Advance": "Scholastic Lore (Ancient Codes) +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Scholastic Lore (Ancient Codes)"
+    },
+    {
+     "Advance": "Two Weapon Wielder (Melee)",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "WS 35, Ag 35"
+    },
+    {
+     "Advance": "Two Weapon Wielder (Ranged)",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "BS 35, Ag 35"
+    },
+    {
+     "Advance": "Whispers",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "Int 40, Fel 30"
+    },
+    {
+     "Advance": "Sound Constitution x2",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Pistol Weapon Training (Universal)",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Entropic Scarabs",
+     "Cost": "800",
+     "Type": "Talent",
+     "Prerequisites": ""
+    }
+   ]
+  },
+  {
+   "page": 56,
+   "kind": "advances",
+   "title": "Rank 3 Praetorian Advances",
+   "rows": [
+    {
+     "Advance": "Drive (Walker)",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Evaluate",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Scrutiny",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Interrogate",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Command +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Command"
+    },
+    {
+     "Advance": "Deceive +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Deceive"
+    },
+    {
+     "Advance": "Dodge +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Dodge"
+    },
+    {
+     "Advance": "Logic +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Logic"
+    },
+    {
+     "Advance": "Inquiry +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Inquiry +10"
+    },
+    {
+     "Advance": "Pilot Personal +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Pilot Personal +10"
+    },
+    {
+     "Advance": "Scholastic Lore (Ancient Codes) +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Scholastic Lore (Ancient Codes) +10"
+    },
+    {
+     "Advance": "Double Team",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Crushing Blow",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "S 40"
+    },
+    {
+     "Advance": "Hard Target",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "Ag 40"
+    },
+    {
+     "Advance": "Hip Shooting",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "BS 40, Ag 40"
+    },
+    {
+     "Advance": "Sure Strike",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "WS 30"
+    },
+    {
+     "Advance": "Voice of the Triarch",
+     "Cost": "800",
+     "Type": "Talent",
+     "Prerequisites": ""
+    }
+   ]
+  },
+  {
+   "page": 56,
+   "kind": "advances",
+   "title": "Rank 4 Praetorian Advances",
+   "rows": [
+    {
+     "Advance": "Forbidden Lore (War in Heaven)",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Tech Use",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Blather +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Blather"
+    },
+    {
+     "Advance": "Ciphers (Triarch) +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Ciphers (Triarch)"
+    },
+    {
+     "Advance": "Common Lore (War) +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "CL (War)"
+    },
+    {
+     "Advance": "Scholastic Lore (Judgment) +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Scholastic Lore (Judgment)"
+    },
+    {
+     "Advance": "Charm +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Charm +10"
+    },
+    {
+     "Advance": "Deceive +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Deceive +10"
+    },
+    {
+     "Advance": "Dodge +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Dodge +10"
+    },
+    {
+     "Advance": "Dual Shot",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "Ag 40, TWW"
+    },
+    {
+     "Advance": "Dual Strike",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "Ag 40, TWW"
+    },
+    {
+     "Advance": "Swift Attack",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "WS 35"
+    },
+    {
+     "Advance": "Exotic Weapon Training (Any Necron)",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Sound Constitution x2",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Power Spike",
+     "Cost": "800",
+     "Type": "Talent",
+     "Prerequisites": ""
+    }
+   ]
+  },
+  {
+   "page": 56,
+   "kind": "advances",
+   "title": "Rank 5 Praetorian Advances",
+   "rows": [
+    {
+     "Advance": "Commerce +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Commerce"
+    },
+    {
+     "Advance": "Evaluate +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Evaluate"
+    },
+    {
+     "Advance": "Interrogate +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Interrogate"
+    },
+    {
+     "Advance": "Pilot (Walker) +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Pilot (Walker)"
+    },
+    {
+     "Advance": "Blather +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Blather +10"
+    },
+    {
+     "Advance": "Scholastic Lore (Judgment) +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Scholastic Lore (Judgment) +10"
+    },
+    {
+     "Advance": "Takedown",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Mighty Shot",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "BS 40"
+    },
+    {
+     "Advance": "Peer (Triarch Praetorians)",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Rapid Reaction",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "Ag 40"
+    },
+    {
+     "Advance": "Talented (Pilot (Personal))",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Ever Living",
+     "Cost": "800",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Auto-Stabilized",
+     "Cost": "800",
+     "Type": "Trait",
+     "Prerequisites": ""
+    }
+   ]
+  },
+  {
+   "page": 57,
+   "kind": "advances",
+   "title": "Rank 6 Praetorian Advances",
+   "rows": [
+    {
+     "Advance": "Acrobatics",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Tech Use +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Tech Use"
+    },
+    {
+     "Advance": "Forbidden Lore (War in Heaven) +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Forbidden Lore (War in Heaven)"
+    },
+    {
+     "Advance": "Common Lore (War) +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Common Lore (War) +10"
+    },
+    {
+     "Advance": "Interrogate +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Interrogate +10"
+    },
+    {
+     "Advance": "Command +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Command +10"
+    },
+    {
+     "Advance": "Air of Authority",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Combat Master",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "WS 30"
+    },
+    {
+     "Advance": "Combat Sense",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "Per 40"
+    },
+    {
+     "Advance": "Gunslinger",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "BS 40, TWW"
+    },
+    {
+     "Advance": "Sidearm",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "WS 40, BS 40, TWW (Melee, Ballistic)"
+    },
+    {
+     "Advance": "Exotic Weapon Training (Any Necron)",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Sound Constitution x2",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Wrath of the Triarch",
+     "Cost": "1000",
+     "Type": "Talent",
+     "Prerequisites": ""
+    }
+   ]
+  },
+  {
+   "page": 57,
+   "kind": "advances",
+   "title": "Rank 7 Praetorian Advances",
+   "rows": [
+    {
+     "Advance": "Scrutiny +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Scrutiny"
+    },
+    {
+     "Advance": "Acrobatics +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Acrobatics"
+    },
+    {
+     "Advance": "Forbidden Lore (War in Heaven) +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "FL (War in Heaven) +10"
+    },
+    {
+     "Advance": "Evaluate +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Evaluate +10"
+    },
+    {
+     "Advance": "Pilot (Walker) +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Pilot (Walker) +10"
+    },
+    {
+     "Advance": "Assassin Strike",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "Ag 40, Acrobatics"
+    },
+    {
+     "Advance": "Foresight",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "Int 30"
+    },
+    {
+     "Advance": "Iron Discipline",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "WP 30, Command"
+    },
+    {
+     "Advance": "Lightning Attack",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "Swift Attack"
+    },
+    {
+     "Advance": "Lightning Reflexes",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Marksman",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "BS 35"
+    },
+    {
+     "Advance": "Mindshackle Scarabs Certification",
+     "Cost": "1000",
+     "Type": "Talent",
+     "Prerequisites": ""
+    }
+   ]
+  },
+  {
+   "page": 57,
+   "kind": "advances",
+   "title": "Rank 8 Praetorian Advances",
+   "rows": [
+    {
+     "Advance": "Ciphers (Triarch) +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Ciphers (Triarch) +10"
+    },
+    {
+     "Advance": "Commerce +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Commerce +10"
+    },
+    {
+     "Advance": "Tech Use +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Tech Use +10"
+    },
+    {
+     "Advance": "Scrutiny +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Scrutiny +10"
+    },
+    {
+     "Advance": "Acrobatics +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Acrobatics +10"
+    },
+    {
+     "Advance": "Deadeye Shot",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "BS 30"
+    },
+    {
+     "Advance": "Crippling Strike",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "WS 50"
+    },
+    {
+     "Advance": "Crack Shot",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "BS 40"
+    },
+    {
+     "Advance": "Logis Implant",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Step Aside",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "Ag 40, Dodge"
+    },
+    {
+     "Advance": "Sound Constitution x2",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Triarch Stalker Certification",
+     "Cost": "1500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    }
+   ]
+  },
+  {
+   "page": 62,
+   "kind": "advances",
+   "title": "Dark Reaper Advances",
+   "rows": [
+    {
+     "Advance": "Intimidate",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Intimidate +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Intimidate"
+    },
+    {
+     "Advance": "Intimidate +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Intimidate +10"
+    },
+    {
+     "Advance": "Scrutiny",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Scrutiny +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Scrutiny"
+    },
+    {
+     "Advance": "Scrutiny +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Scrutiny +10"
+    },
+    {
+     "Advance": "Climb",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Climb +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Climb"
+    },
+    {
+     "Advance": "Concealment",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Marksman",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "BS 35"
+    },
+    {
+     "Advance": "Mighty Shot",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "BS 40"
+    },
+    {
+     "Advance": "Rapid Reload",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Ag 40"
+    },
+    {
+     "Advance": "Deadeye Shot",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "BS 30"
+    },
+    {
+     "Advance": "Sharpshooter",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "BS 40, Deadeye Shot"
+    },
+    {
+     "Advance": "Sturdy",
+     "Cost": "500",
+     "Type": "Trait",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Auto-Stabilized",
+     "Cost": "500",
+     "Type": "Trait",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Fast Shot",
+     "Cost": "600",
+     "Type": "Exarch Talent",
+     "Prerequisites": ""
+    }
+   ]
+  },
+  {
+   "page": 63,
+   "kind": "advances",
+   "title": "Fire Dragon Advances",
+   "rows": [
+    {
+     "Advance": "Demolition",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Demolition +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Demolition"
+    },
+    {
+     "Advance": "Demolition +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Demolition +10"
+    },
+    {
+     "Advance": "Chem Use",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Chem Use +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Chem Use"
+    },
+    {
+     "Advance": "Climb",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Climb +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Climb"
+    },
+    {
+     "Advance": "Tech Use",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Tech Use +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Tech Use"
+    },
+    {
+     "Advance": "Hip Shooting",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "BS 40, Ag 40"
+    },
+    {
+     "Advance": "Mighty Shot",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "BS 40"
+    },
+    {
+     "Advance": "Technical Knock",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Ag 40"
+    },
+    {
+     "Advance": "Deadeye Shot",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "BS 30"
+    },
+    {
+     "Advance": "Nerves of Steel",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Last Man Standing",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Nerves of Steel"
+    },
+    {
+     "Advance": "Melta Weapon Expertise",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Melta Weapon Mastery",
+     "Cost": "600",
+     "Type": "Exarch Talent",
+     "Prerequisites": ""
+    }
+   ]
+  },
+  {
+   "page": 64,
+   "kind": "advances",
+   "title": "Howling Banshee Advances",
+   "rows": [
+    {
+     "Advance": "Acrobatics",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Acrobatics +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Acrobatics"
+    },
+    {
+     "Advance": "Acrobatics +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Acrobatics +10"
+    },
+    {
+     "Advance": "Intimidate",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Intimidate +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Intimidate"
+    },
+    {
+     "Advance": "Intimidate +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Intimidate +10"
+    },
+    {
+     "Advance": "Dodge +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Dodge"
+    },
+    {
+     "Advance": "Contortionist",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Charm",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Ambidextrous",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Ag 30"
+    },
+    {
+     "Advance": "Assassin Strike",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Ag 40, Acrobatics"
+    },
+    {
+     "Advance": "Berserk Charge",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Blademaster",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WS 30"
+    },
+    {
+     "Advance": "Counter Attack",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WS 40"
+    },
+    {
+     "Advance": "Lightning Attack",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Swift Attack"
+    },
+    {
+     "Advance": "Swift Attack",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WS 35"
+    },
+    {
+     "Advance": "Two Weapon Wielder (Melee, Ranged)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WS/BS 35, Ag 35"
+    },
+    {
+     "Advance": "Shield of Grace",
+     "Cost": "600",
+     "Type": "Exarch Talent",
+     "Prerequisites": ""
+    }
+   ]
+  },
+  {
+   "page": 65,
+   "kind": "advances",
+   "title": "Striking Scorpion Advances",
+   "rows": [
+    {
+     "Advance": "Concealment",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Concealment +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Concealment"
+    },
+    {
+     "Advance": "Concealment +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Concealment +10"
+    },
+    {
+     "Advance": "Silent Move",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Silent Move +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Silent Move"
+    },
+    {
+     "Advance": "Silent Move +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Silent Move +10"
+    },
+    {
+     "Advance": "Tracking",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Tracking +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Tracking"
+    },
+    {
+     "Advance": "Shadowing",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Ambidextrous",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Ag 30"
+    },
+    {
+     "Advance": "Ambush",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Blademaster",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WS 30"
+    },
+    {
+     "Advance": "Crushing Blow",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "S 40"
+    },
+    {
+     "Advance": "Combat Master",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WS 30"
+    },
+    {
+     "Advance": "Lightning Attack",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Swift Attack"
+    },
+    {
+     "Advance": "Swift Attack",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WS 35"
+    },
+    {
+     "Advance": "Two Weapon Wielder (Melee, Ranged)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WS/BS 35, Ag 35"
+    },
+    {
+     "Advance": "Stalker",
+     "Cost": "600",
+     "Type": "Exarch Talent",
+     "Prerequisites": ""
+    }
+   ]
+  },
+  {
+   "page": 66,
+   "kind": "advances",
+   "title": "Shadow Spectre Advances",
+   "rows": [
+    {
+     "Advance": "Shadowing",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Shadowing +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Shadowing"
+    },
+    {
+     "Advance": "Shadowing +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Shadowing +10"
+    },
+    {
+     "Advance": "Silent Move",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Silent Move +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Silent Move"
+    },
+    {
+     "Advance": "Silent Move +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Silent Move +10"
+    },
+    {
+     "Advance": "Scrutiny",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Scrutiny +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Scrutiny"
+    },
+    {
+     "Advance": "Concealment",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Crack Shot",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "BS 40"
+    },
+    {
+     "Advance": "Fearless",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Hard Target",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Ag 40"
+    },
+    {
+     "Advance": "Mighty Shot",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "BS 40"
+    },
+    {
+     "Advance": "Sharpshooter",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "BS 40, Deadeye Shot"
+    },
+    {
+     "Advance": "Step Aside",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Ag 40, Dodge"
+    },
+    {
+     "Advance": "Talented (Pilot (Personal))",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Auto-Stabilized",
+     "Cost": "500",
+     "Type": "Trait",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Cynosure",
+     "Cost": "600",
+     "Type": "Exarch Talent",
+     "Prerequisites": ""
+    }
+   ]
+  },
+  {
+   "page": 67,
+   "kind": "advances",
+   "title": "Swooping Hawk Advances",
+   "rows": [
+    {
+     "Advance": "Navigate (Surface)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Navigate (Surface) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Navigate (Surface)"
+    },
+    {
+     "Advance": "Navigate (Surface) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Navigate (Surface) +10"
+    },
+    {
+     "Advance": "Search",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Search +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Search"
+    },
+    {
+     "Advance": "Search +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Search +10"
+    },
+    {
+     "Advance": "Climb",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Climb +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Climb"
+    },
+    {
+     "Advance": "Silent Move",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Crack Shot",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "BS 40"
+    },
+    {
+     "Advance": "Hard Target",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Ag 40"
+    },
+    {
+     "Advance": "Hip Shooting",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Bs 40, Ag 40"
+    },
+    {
+     "Advance": "Las Weapon Expertise",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Mighty Shot",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "BS 40"
+    },
+    {
+     "Advance": "Sharpshooter",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "BS 40, Deadeye Shot"
+    },
+    {
+     "Advance": "Talented (Pilot (Personal))",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Auto-Stabilized",
+     "Cost": "500",
+     "Type": "Trait",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Las Weapon Mastery",
+     "Cost": "600",
+     "Type": "Exarch Talent",
+     "Prerequisites": ""
+    }
+   ]
+  },
+  {
+   "page": 68,
+   "kind": "advances",
+   "title": "Void Dreamer Advances",
+   "rows": [
+    {
+     "Advance": "Navigate (Webway)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Navigate (Webway) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Navigate (Webway)"
+    },
+    {
+     "Advance": "Navigate (Webway) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Navigate (Webway) +10"
+    },
+    {
+     "Advance": "Psyniscience",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Psyniscience +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Psyniscience"
+    },
+    {
+     "Advance": "Psyniscience +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Psyniscience +10"
+    },
+    {
+     "Advance": "Tracking",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Tracking +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Tracking"
+    },
+    {
+     "Advance": "Invocation",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Psy Rating +1 x8",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Favoured by the Warp",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WP 35"
+    },
+    {
+     "Advance": "Improved Warp Sense",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Warp Sense"
+    },
+    {
+     "Advance": "Warp Sense",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Psy, Psyniscience, Per 30"
+    },
+    {
+     "Advance": "Warp Conduit",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Void Dreamer Psychic Power x4",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Secrets of the Seers",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Eldritch Mastery",
+     "Cost": "600",
+     "Type": "Trait",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Unnatural Willpower x2",
+     "Cost": "800",
+     "Type": "Trait",
+     "Prerequisites": ""
+    }
+   ]
+  },
+  {
+   "page": 69,
+   "kind": "advances",
+   "title": "Warlock Advances",
+   "rows": [
+    {
+     "Advance": "Intimidate",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Intimidate +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Intimidate"
+    },
+    {
+     "Advance": "Intimidate +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Intimidate +10"
+    },
+    {
+     "Advance": "Psyniscience",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Psyniscience +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Psyniscience"
+    },
+    {
+     "Advance": "Psyniscience +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Psyniscience +10"
+    },
+    {
+     "Advance": "Command",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Command +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Tracking"
+    },
+    {
+     "Advance": "Scrutiny",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Psy Rating +1 x6",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Duty Unto Death",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WP 45"
+    },
+    {
+     "Advance": "Improved Warp Sense",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Warp Sense"
+    },
+    {
+     "Advance": "Warp Sense",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Psy, Psyniscience, Per 30"
+    },
+    {
+     "Advance": "Wall of Steel",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Ag 35"
+    },
+    {
+     "Advance": "Warlock Psychic Power x3",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Secrets of the Seers",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Eldritch Mastery",
+     "Cost": "600",
+     "Type": "Trait",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Eldar Jetbike Certification",
+     "Cost": "800",
+     "Type": "Talent",
+     "Prerequisites": ""
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,193 @@
+{
+ "book": "dw-outerreach",
+ "tables": [
+  {
+   "page": 30,
+   "kind": "advances",
+   "title": "Table 1–1: Dead Station Vigilant Advances",
+   "rows": [
+    {
+     "Advance": "Concealment",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "–"
+    },
+    {
+     "Advance": "Cyphers (any)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "–"
+    },
+    {
+     "Advance": "Cyphers (any) +10",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Cyphers (any of the same group)"
+    },
+    {
+     "Advance": "Evaluate",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "–"
+    },
+    {
+     "Advance": "Evaluate +10",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Evaluate"
+    },
+    {
+     "Advance": "Inquiry",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "–"
+    },
+    {
+     "Advance": "Inquiry +10",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Inquiry"
+    },
+    {
+     "Advance": "Logic",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "–"
+    },
+    {
+     "Advance": "Logic +10",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Logic"
+    },
+    {
+     "Advance": "Silent Move",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "–"
+    },
+    {
+     "Advance": "Lore: Forbidden (Archeotech)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "–"
+    },
+    {
+     "Advance": "Lore: Forbidden (Archeotech) +10",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Lore: Forbidden (Archeotech)"
+    },
+    {
+     "Advance": "Lore: Forbidden (Archeotech) +20",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Lore: Forbidden (Archeotech) +10"
+    },
+    {
+     "Advance": "Lore: Forbidden (Inquisition)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "–"
+    },
+    {
+     "Advance": "Lore: Forbidden (Inquisition) +10",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Lore: Forbidden (Inquisition)"
+    },
+    {
+     "Advance": "Lore: Forbidden (Inquisition) +20",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Lore: Forbidden (Inquisition) +10"
+    },
+    {
+     "Advance": "Lore: Forbidden (Necrons)†",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "–"
+    },
+    {
+     "Advance": "Lore: Forbidden (Necrons) +10†",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Lore: Forbidden (Necrons)†"
+    },
+    {
+     "Advance": "Lore: Forbidden (Necrons) +20†",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Lore: Forbidden (Necrons) +10†"
+    },
+    {
+     "Advance": "Lore: Forbidden (Xenos)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "–"
+    },
+    {
+     "Advance": "Lore: Forbidden (Xenos) +10",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Lore: Forbidden (Xenos)"
+    },
+    {
+     "Advance": "Lore: Forbidden (Xenos) +20",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Lore: Forbidden (Xenos) +10"
+    },
+    {
+     "Advance": "Lore: Forbidden (Legends)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "–"
+    },
+    {
+     "Advance": "Lore: Forbidden (Legends) +10",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Lore: Forbidden (Legends)"
+    },
+    {
+     "Advance": "Survival",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "–"
+    },
+    {
+     "Advance": "Combat Formation",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "Int 40"
+    },
+    {
+     "Advance": "Infused Knowledge",
+     "Cost": "1000",
+     "Type": "Talent",
+     "Prerequisites": "Int 40"
+    },
+    {
+     "Advance": "Total Recall",
+     "Cost": "800",
+     "Type": "Talent",
+     "Prerequisites": "Int 30"
+    },
+    {
+     "Advance": "Peer (Ordo Xenos)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Wisdom of the Ancients",
+     "Cost": "2000",
+     "Type": "Talent",
+     "Prerequisites": "Int 40"
+    }
+   ],
+   "note": "†New Skill speciality."
+  }
+ ]
+}

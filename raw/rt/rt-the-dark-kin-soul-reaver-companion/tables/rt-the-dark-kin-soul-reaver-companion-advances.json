@@ -1,0 +1,1593 @@
+{
+ "book": "rt-the-dark-kin-soul-reaver-companion",
+ "tables": [
+  {
+   "page": 4,
+   "kind": "characteristics",
+   "title": "Rank 1 Wych Characteristic Advances",
+   "rows": [
+    {
+     "Characteristic": "Weapon Skill",
+     "Simple": "100",
+     "Intermediate": "250",
+     "Trained": "500",
+     "Expert": "750"
+    },
+    {
+     "Characteristic": "Ballistic Skill",
+     "Simple": "250",
+     "Intermediate": "500",
+     "Trained": "750",
+     "Expert": "1000"
+    },
+    {
+     "Characteristic": "Strength",
+     "Simple": "250",
+     "Intermediate": "500",
+     "Trained": "750",
+     "Expert": "1,000"
+    },
+    {
+     "Characteristic": "Toughness",
+     "Simple": "500",
+     "Intermediate": "750",
+     "Trained": "1,000",
+     "Expert": "2,500"
+    },
+    {
+     "Characteristic": "Agility",
+     "Simple": "100",
+     "Intermediate": "250",
+     "Trained": "500",
+     "Expert": "750"
+    },
+    {
+     "Characteristic": "Intelligence",
+     "Simple": "250",
+     "Intermediate": "500",
+     "Trained": "750",
+     "Expert": "1,000"
+    },
+    {
+     "Characteristic": "Perception",
+     "Simple": "100",
+     "Intermediate": "250",
+     "Trained": "500",
+     "Expert": "750"
+    },
+    {
+     "Characteristic": "Willpower",
+     "Simple": "500",
+     "Intermediate": "750",
+     "Trained": "1,000",
+     "Expert": "2,500"
+    },
+    {
+     "Characteristic": "Fellowship",
+     "Simple": "250",
+     "Intermediate": "500",
+     "Trained": "750",
+     "Expert": "1,000"
+    }
+   ]
+  },
+  {
+   "page": 4,
+   "kind": "advances",
+   "title": "Rank 1 Wych Advances",
+   "rows": [
+    {
+     "Advance": "Carouse",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Climb",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Common Lore (War)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Deceive",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Pilot (Personal)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Performer (Any One)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Speak Language (High Gothic)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Speak Language (Low Gothic)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Tracking",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Ambidextrous",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "Ag 30"
+    },
+    {
+     "Advance": "Quick Draw",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Resistance (Fear)",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Takedown",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Exotic Weapon Training (Any Dark Eldar) x2",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Kabalite Weapon Training",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": "Dark Eldar"
+    }
+   ]
+  },
+  {
+   "page": 4,
+   "kind": "advances",
+   "title": "Rank 2 Wych Advances",
+   "rows": [
+    {
+     "Advance": "Awareness +10",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "Awareness"
+    },
+    {
+     "Advance": "Trade (Voidfarer)",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Acrobatics +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Acrobatics"
+    },
+    {
+     "Advance": "Concealment",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Contortionist",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Deceive +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Deceive"
+    },
+    {
+     "Advance": "Dodge +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Dodge"
+    },
+    {
+     "Advance": "Interrogation",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Intimidate +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Intimidate"
+    },
+    {
+     "Advance": "Pilot (Personal) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Pilot (Personal)"
+    },
+    {
+     "Advance": "Wrangling",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Leap Up",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "Ag 30"
+    },
+    {
+     "Advance": "Nerves of Steel",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Rapid Reaction",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "Ag 40"
+    },
+    {
+     "Advance": "Combat Master",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "WS 30"
+    },
+    {
+     "Advance": "Sure Strike",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "WS 30"
+    },
+    {
+     "Advance": "Exotic Weapon Training (Any Dark Eldar)",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Two-Weapon Wielder (Melee)",
+     "Cost": "400",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Tormentor’s Fury",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Power Through Pain"
+    }
+   ]
+  },
+  {
+   "page": 5,
+   "kind": "advances",
+   "title": "Rank 3 Wych Advances",
+   "rows": [
+    {
+     "Advance": "Carouse +10",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "Carouse"
+    },
+    {
+     "Advance": "Acrobatics +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Acrobatics"
+    },
+    {
+     "Advance": "Awareness +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Awareness +10"
+    },
+    {
+     "Advance": "Charm",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Chem-Use +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Chem-Use"
+    },
+    {
+     "Advance": "Contortionist +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Contortionist"
+    },
+    {
+     "Advance": "Forbidden Lore (Xenos)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Interrogation +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Interrogation"
+    },
+    {
+     "Advance": "Intimidate +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Intimidate +10"
+    },
+    {
+     "Advance": "Silent Move +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Silent Move"
+    },
+    {
+     "Advance": "Trade (Chymist)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Disarm",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "Ag 30"
+    },
+    {
+     "Advance": "Pity the Weak",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "S 35, WP 35"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Dodge +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Dodge +10"
+    },
+    {
+     "Advance": "Medicae",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Scholastic Lore (Chymistry)",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Furious Assault",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": "WS 35"
+    },
+    {
+     "Advance": "Precise Blow",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": "WS 40, Sure Strike"
+    },
+    {
+     "Advance": "Unarmed Warrior",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": "WS 35, Ag 35"
+    },
+    {
+     "Advance": "Blademaster",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": "WS 30, Melee Weapon Training"
+    },
+    {
+     "Advance": "Assassin Strike",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Ag 40, Acrobatics"
+    },
+    {
+     "Advance": "Tormentor’s Will",
+     "Cost": "700",
+     "Type": "Talent",
+     "Prerequisites": "Power Through Pain"
+    }
+   ]
+  },
+  {
+   "page": 5,
+   "kind": "advances",
+   "title": "Rank 4 Wych Advances",
+   "rows": [
+    {
+     "Advance": "Carouse +20",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "Carouse +10"
+    },
+    {
+     "Advance": "Common Lore (Dark Eldar) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Common Lore (War)"
+    },
+    {
+     "Advance": "Common Lore (Koronus Expanse)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Common Lore (Imperium)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Inquiry",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Command",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Command"
+    },
+    {
+     "Advance": "Navigation (Surface)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Performer (Any One) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Performer (Any One)"
+    },
+    {
+     "Advance": "Double Team",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Resistance (Psychic Techniques)",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Charm +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Charm"
+    },
+    {
+     "Advance": "Survival",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Cruelty",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": "Pity the Weak, WS 40"
+    },
+    {
+     "Advance": "Exotic Weapon Training (Any) x2",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Bloodtracker",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Two-Weapon Wielder (Ballistic)",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Lightning Reflexes",
+     "Cost": "400",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Step Aside",
+     "Cost": "400",
+     "Type": "Talent",
+     "Prerequisites": "Ag 40, Dodge"
+    },
+    {
+     "Advance": "Hip Shooting",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "BS 40, Ag 40"
+    },
+    {
+     "Advance": "Swift Attack",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WS 35"
+    },
+    {
+     "Advance": "Tormentor’s Might",
+     "Cost": "750",
+     "Type": "Talent",
+     "Prerequisites": "Power Through Pain"
+    }
+   ]
+  },
+  {
+   "page": 6,
+   "kind": "advances",
+   "title": "Rank 5 Wych Advances",
+   "rows": [
+    {
+     "Advance": "Climb +10",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "Climb"
+    },
+    {
+     "Advance": "Trade (Chymist) +10",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "Trade (Chymist)"
+    },
+    {
+     "Advance": "Trade (Voidfarer) +10",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "Trade (Voidfarer)"
+    },
+    {
+     "Advance": "Charm +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Charm +10"
+    },
+    {
+     "Advance": "Common Lore (Dark Eldar) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Common Lore (Dark Eldar) +10"
+    },
+    {
+     "Advance": "Concealment +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Concealment"
+    },
+    {
+     "Advance": "Literacy",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Tracking +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Tracking"
+    },
+    {
+     "Advance": "Forbidden Lore (Webway)",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Forbidden Lore (Webway)"
+    },
+    {
+     "Advance": "Interrogate +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Interrogate"
+    },
+    {
+     "Advance": "Medicae +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Medicae"
+    },
+    {
+     "Advance": "Navigation (Webway)",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Resistance (Psychic Techniques)",
+     "Cost": "400",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Crippling Strike",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WS 50"
+    },
+    {
+     "Advance": "Dual Strike",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Ag 40, Two Weapon Wielder (Melee)"
+    },
+    {
+     "Advance": "Exotic Weapon Training (Any)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Deadeye Shot",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "BS 35"
+    },
+    {
+     "Advance": "Surgical Precision",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Medicae, Int 30"
+    },
+    {
+     "Advance": "Unarmed Master",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WS 45, Ag 40, Unarmed Warrior"
+    },
+    {
+     "Advance": "Lightning Attack",
+     "Cost": "1000",
+     "Type": "Talent",
+     "Prerequisites": "Swift Attack"
+    }
+   ]
+  },
+  {
+   "page": 6,
+   "kind": "advances",
+   "title": "Rank 6 Wych Advances",
+   "rows": [
+    {
+     "Advance": "Common Lore (Koronus Expanse) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Common Lore (Koronus Expanse)"
+    },
+    {
+     "Advance": "Common Lore (Imperium) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Common Lore (Imperium)"
+    },
+    {
+     "Advance": "Forbidden Lore (Webway) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Forbidden Lore (The Warp)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Forbidden Lore (Xenos) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Forbidden Lore (Xenos)"
+    },
+    {
+     "Advance": "Navigation (Surface) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Navigation (Surface)"
+    },
+    {
+     "Advance": "Drive (Skimmer)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Scholastic Lore (Beasts)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Scholastic Lore (Beasts)"
+    },
+    {
+     "Advance": "Scholastic Lore (Chymistry) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Scholastic Lore (Chymistry)"
+    },
+    {
+     "Advance": "Tech-Use",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Inquiry +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Inquiry"
+    },
+    {
+     "Advance": "Interrogate +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Interrogate +10"
+    },
+    {
+     "Advance": "Medicae +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Medicae +10"
+    },
+    {
+     "Advance": "Counter-Attack",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": "WS 40"
+    },
+    {
+     "Advance": "Crushing Blow",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "S 40"
+    },
+    {
+     "Advance": "Delicate Lethality†",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WS 40, Unarmed Warrior"
+    },
+    {
+     "Advance": "Exotic Weapon Training (Any)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Iron Discipline",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WP 30, Command"
+    },
+    {
+     "Advance": "Sharpshooter",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "BS 40, Deadeye Shot"
+    },
+    {
+     "Advance": "Siphon Pain",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Power Through Pain, Corruption 10+"
+    },
+    {
+     "Advance": "Wall of Steel",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "Ag 35"
+    },
+    {
+     "Advance": "Tormentor’s Majesty",
+     "Cost": "750",
+     "Type": "Talent",
+     "Prerequisites": "Power Through Pain"
+    }
+   ],
+   "note": "†This Talent, usually reserved for NPCs, is described on page 124 of The Soul Reaver."
+  },
+  {
+   "page": 7,
+   "kind": "advances",
+   "title": "Rank 7 Wych Advances",
+   "rows": [
+    {
+     "Advance": "Carouse +20",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "Carouse +10"
+    },
+    {
+     "Advance": "Climb +20",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "Climb +10"
+    },
+    {
+     "Advance": "Acrobatics +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Acrobatics +10"
+    },
+    {
+     "Advance": "Command +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Command +10"
+    },
+    {
+     "Advance": "Common Lore (War) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Common Lore (War) +10"
+    },
+    {
+     "Advance": "Drive (Skimmer) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Drive (Skimmer)"
+    },
+    {
+     "Advance": "Literacy +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Literacy +10"
+    },
+    {
+     "Advance": "Navigation (Surface) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Navigation (Surface) +10"
+    },
+    {
+     "Advance": "Silent Move +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Silent Move +10"
+    },
+    {
+     "Advance": "Talented (Acrobatics)",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Concealment +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Concealment +10"
+    },
+    {
+     "Advance": "Navigation (Webway) +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Navigation (Webway)"
+    },
+    {
+     "Advance": "Pilot (Personal) +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Pilot (Personal) +10"
+    },
+    {
+     "Advance": "Psyniscience",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Scholastic Lore (Chymistry) +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Scholastic Lore (Chymistry) +10"
+    },
+    {
+     "Advance": "Resistance (Heat)",
+     "Cost": "400",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Resistance (Cold)",
+     "Cost": "400",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Dual Shot",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Ag 40, Two-Weapon Wielder (Ballistic)"
+    },
+    {
+     "Advance": "Exotic Weapon Training (Any)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Gunslinger",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "BS 40, Two Weapon Wielder (Ballistic)"
+    },
+    {
+     "Advance": "Tormentor’s Vigour",
+     "Cost": "1000",
+     "Type": "Talent",
+     "Prerequisites": "Power Through Pain"
+    },
+    {
+     "Advance": "Unnatural Agility (x3)",
+     "Cost": "1000",
+     "Type": "Trait",
+     "Prerequisites": "WS 45, Ag 40, Unarmed Warrior"
+    }
+   ]
+  },
+  {
+   "page": 7,
+   "kind": "advances",
+   "title": "Rank 8 Wych Advances",
+   "rows": [
+    {
+     "Advance": "Trade (Chymist) +20",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "Trade (Chymist) +10"
+    },
+    {
+     "Advance": "Trade (Voidfarer) +20",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "Trade (Voidfarer) +10"
+    },
+    {
+     "Advance": "Common Lore (Imperium) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Common Lore (Imperium) +10"
+    },
+    {
+     "Advance": "Common Lore (Koronus Expanse) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Common Lore (Koronus Expanse) +10"
+    },
+    {
+     "Advance": "Drive (Skimmer) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Drive (Skimmer) +10"
+    },
+    {
+     "Advance": "Forbidden Lore (Psykers) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Forbidden Lore (Psykers)"
+    },
+    {
+     "Advance": "Forbidden Lore (Psykers) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Forbidden Lore (Psykers)"
+    },
+    {
+     "Advance": "Forbidden Lore (The Warp) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Forbidden Lore (The Warp)"
+    },
+    {
+     "Advance": "Forbidden Lore (The Warp) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Forbidden Lore (The Warp) +10"
+    },
+    {
+     "Advance": "Scholastic Lore (Beasts) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Scholastic Lore (Beasts)"
+    },
+    {
+     "Advance": "Survival +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Survival"
+    },
+    {
+     "Advance": "Wrangling +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Wrangling"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Security",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Tech-Use +10",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Tech-Use"
+    },
+    {
+     "Advance": "Talented (Dodge)",
+     "Cost": "400",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Agony From Afar",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Deadeye Shot, Per 45, Power Through Pain"
+    },
+    {
+     "Advance": "Exotic Weapon Training (Any) x2",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Into the Jaws of Hell",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Iron Discipline"
+    },
+    {
+     "Advance": "Whispers",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Int 45, Fel 35"
+    },
+    {
+     "Advance": "Disciple of Shaimesh",
+     "Cost": "750",
+     "Type": "Talent",
+     "Prerequisites": "Chem-Use +20, Scholastic Lore (Chymistry) +20"
+    },
+    {
+     "Advance": "Strong Minded",
+     "Cost": "750",
+     "Type": "Talent",
+     "Prerequisites": "WP 30, Resistance (Psychic Techniques)"
+    },
+    {
+     "Advance": "Tormentor’s Supremacy",
+     "Cost": "1000",
+     "Type": "Talent",
+     "Prerequisites": "Power Through Pain, Tormentor’s Vigour"
+    }
+   ]
+  },
+  {
+   "page": 9,
+   "kind": "advances",
+   "title": "Skyterror Advances",
+   "rows": [
+    {
+     "Advance": "Trade (Voidfarer)",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Common Lore (Dark Eldar) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Common Lore (Dark Eldar)"
+    },
+    {
+     "Advance": "Deceive +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Deceive"
+    },
+    {
+     "Advance": "Dodge +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Dodge"
+    },
+    {
+     "Advance": "Drive (Skimmer)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Intimidate +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Intimidate"
+    },
+    {
+     "Advance": "Pilot (Flyers)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Pilot (Personal) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Pilot (Personal)"
+    },
+    {
+     "Advance": "Pilot (Spacecraft)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Leap Up",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "Ag 30"
+    },
+    {
+     "Advance": "Nerves of Steel",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Peer (Underworld)",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Rapid Reaction",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "Ag 40"
+    },
+    {
+     "Advance": "Exotic Weapon Training (Any Dark Eldar)",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Drive (Skimmer) +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Pilot (Personal) +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Pilot (Personal) +10"
+    },
+    {
+     "Advance": "Passing Slash",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": "WS 35, Pilot (Any One)"
+    },
+    {
+     "Advance": "Sure Strike",
+     "Cost": "400",
+     "Type": "Talent",
+     "Prerequisites": "WS 30"
+    },
+    {
+     "Advance": "Arterial Strike",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WS 40, Passing Slash"
+    },
+    {
+     "Advance": "Combat Master",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WS 30"
+    },
+    {
+     "Advance": "Talented (Pilot (Any One))",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Talented (Drive (Skimmer))",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Hotshot Pilot",
+     "Cost": "750",
+     "Type": "Talent",
+     "Prerequisites": "Pilot Skill (Any One), Ag 40"
+    }
+   ]
+  },
+  {
+   "page": 11,
+   "kind": "advances",
+   "title": "Fleshcrafter Disciple Advances",
+   "rows": [
+    {
+     "Advance": "Tech-Use",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Trade (Armourer)",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Trade (Armourer) +10",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "Trade (Armourer)"
+    },
+    {
+     "Advance": "Trade (Chymist) +10",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "Trade (Chymist)"
+    },
+    {
+     "Advance": "Trade (Chymist) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Trade (Chymist) +10"
+    },
+    {
+     "Advance": "Intimidate +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Intimidate +10"
+    },
+    {
+     "Advance": "Medicae +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Medicae"
+    },
+    {
+     "Advance": "Medicae +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Medicae +10"
+    },
+    {
+     "Advance": "Orthoproxy",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Pity the Weak",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "S 35, WP 35"
+    },
+    {
+     "Advance": "Resistance (Psychic Techniques)",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Siphon Pain",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "Power Through Pain, Corruption 10+"
+    },
+    {
+     "Advance": "Forbidden Lore (Webway)",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Tech-Use +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Tech-Use"
+    },
+    {
+     "Advance": "Tech-Use +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Tech-Use +10"
+    },
+    {
+     "Advance": "Exotic Weapon Training (Any Dark Eldar)",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Sound Constitution x4",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Surgical Precision",
+     "Cost": "400",
+     "Type": "Talent",
+     "Prerequisites": "Int 40, Medicae"
+    },
+    {
+     "Advance": "Crushing Blow",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "S 40"
+    },
+    {
+     "Advance": "Duty Unto Death",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WP 40"
+    },
+    {
+     "Advance": "Infused Knowledge",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Int 40"
+    },
+    {
+     "Advance": "Master Chirurgeon",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Medicae +10"
+    },
+    {
+     "Advance": "Tormentor’s Inspiration",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Power Through Pain, Surgical Precision"
+    },
+    {
+     "Advance": "Two-Weapon Wielder (Melee)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WS 35, Ag 35"
+    },
+    {
+     "Advance": "Tormented Physique",
+     "Cost": "900",
+     "Type": "Trait",
+     "Prerequisites": "Power Through Pain, Corruption 30+"
+    },
+    {
+     "Advance": "Multiple Arms",
+     "Cost": "1000",
+     "Type": "Trait",
+     "Prerequisites": "Tormented Physique, Corruption 35+"
+    }
+   ]
+  },
+  {
+   "page": 13,
+   "kind": "advances",
+   "title": "Incubus Initiate Advances",
+   "rows": [
+    {
+     "Advance": "Common Lore (War) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Common Lore (War)"
+    },
+    {
+     "Advance": "Common Lore (War) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Common Lore (War) +10"
+    },
+    {
+     "Advance": "Blind Fighting",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "Per 30"
+    },
+    {
+     "Advance": "Chem Geld",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Counter-Attack",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "WS 40"
+    },
+    {
+     "Advance": "Furious Assault",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "WS 35"
+    },
+    {
+     "Advance": "Berserk Charge",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Blademaster",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": "WS 30, Melee Weapon Training"
+    },
+    {
+     "Advance": "Crushing Blow",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": "S 40"
+    },
+    {
+     "Advance": "Dual Strike",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": "Ag 40, Two-Weapon Wielder (Melee)"
+    },
+    {
+     "Advance": "Frenzy",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Battle Rage",
+     "Cost": "400",
+     "Type": "Talent",
+     "Prerequisites": "Frenzy"
+    },
+    {
+     "Advance": "Wall of Steel",
+     "Cost": "400",
+     "Type": "Talent",
+     "Prerequisites": "Ag 35"
+    },
+    {
+     "Advance": "Exotic Weapon Training (Klaive)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WS 50"
+    },
+    {
+     "Advance": "Iron Jaw",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "T 40"
+    },
+    {
+     "Advance": "Master Duellist",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WS 40, Wall of Steel"
+    },
+    {
+     "Advance": "Siphon Pain",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Power Through Pain, Corruption 10+"
+    },
+    {
+     "Advance": "True Grit",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "T 40"
+    },
+    {
+     "Advance": "Exotic Weapon Training (Bloodstone)",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "WP 40"
+    },
+    {
+     "Advance": "Exotic Weapon Training (Demiklaives)",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "WS 55"
+    },
+    {
+     "Advance": "Lightning Attack",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "Swift Attack"
+    },
+    {
+     "Advance": "Tormentor’s Majesty",
+     "Cost": "750",
+     "Type": "Talent",
+     "Prerequisites": "Power Through Pain"
+    },
+    {
+     "Advance": "Murderous Onslaught",
+     "Cost": "1000",
+     "Type": "Talent",
+     "Prerequisites": "WS 50, Battle Rage, Blademaster, Frenzy"
+    }
+   ]
+  }
+ ]
+}

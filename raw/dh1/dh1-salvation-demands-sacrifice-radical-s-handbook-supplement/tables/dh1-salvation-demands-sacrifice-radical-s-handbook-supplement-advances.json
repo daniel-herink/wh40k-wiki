@@ -1,0 +1,308 @@
+{
+ "book": "dh1-salvation-demands-sacrifice-radical-s-handbook-supplement",
+ "tables": [
+  {
+   "page": 5,
+   "kind": "advances",
+   "title": "Demagogue Advances",
+   "rows": [
+    {
+     "Advance": "Charm",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Charm +10",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Charm"
+    },
+    {
+     "Advance": "Command",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Command +10",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Command"
+    },
+    {
+     "Advance": "Command +20",
+     "Cost": "300",
+     "Type": "S",
+     "Prerequisites": "Command +10"
+    },
+    {
+     "Advance": "Deceive",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Deceive +10",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Deceive"
+    },
+    {
+     "Advance": "Deceive +20",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Deceive +10"
+    },
+    {
+     "Advance": "Disguise",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Disguise +10",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Disguise"
+    },
+    {
+     "Advance": "Unremarkable",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Air of Authority",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Master Orator",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Inspire Wrath",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "Fel 30"
+    }
+   ]
+  },
+  {
+   "page": 7,
+   "kind": "advances",
+   "title": "Infil-traitor Advances",
+   "rows": [
+    {
+     "Advance": "Common Lore (Tech)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Deceive",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Deceive +10",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Deceive"
+    },
+    {
+     "Advance": "Disarm",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "Ag 30"
+    },
+    {
+     "Advance": "Intimidate",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Intimidate +10",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Intimidate"
+    },
+    {
+     "Advance": "Survival",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Unremarkable",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Arms Master",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "BS 30, Basic Weapon Training (any two)"
+    },
+    {
+     "Advance": "Combat Master",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "WS 30"
+    },
+    {
+     "Advance": "Concealed Cavity",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Sprint",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Lightening Reflexes",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Logis Implant",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Quick Draw",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Swift Attack",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "WS 35"
+    }
+   ]
+  },
+  {
+   "page": 8,
+   "kind": "advances",
+   "title": "Saboteur Advance",
+   "rows": [
+    {
+     "Advance": "Chem-Use",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Chem-Use +10",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Chem-Use"
+    },
+    {
+     "Advance": "Chem-Use +20",
+     "Cost": "300",
+     "Type": "S",
+     "Prerequisites": "Chem-Use +10"
+    },
+    {
+     "Advance": "Concealment",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Concealment +10",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Concealment"
+    },
+    {
+     "Advance": "Concealment +20",
+     "Cost": "300",
+     "Type": "S",
+     "Prerequisites": "Concealment +10"
+    },
+    {
+     "Advance": "Demolition",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Demolition +10",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Demolition"
+    },
+    {
+     "Advance": "Demolition +20",
+     "Cost": "300",
+     "Type": "S",
+     "Prerequisites": "Demolition +10"
+    },
+    {
+     "Advance": "Disguise",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Disguise +10",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Disguise"
+    },
+    {
+     "Advance": "Security",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Security +10",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Security"
+    },
+    {
+     "Advance": "Security +20",
+     "Cost": "300",
+     "Type": "S",
+     "Prerequisites": "Security +10"
+    },
+    {
+     "Advance": "Tech-Use",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Unremarkable",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Concealed Cavity",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,7750 @@
+{
+ "book": "dh1-ascension",
+ "tables": [
+  {
+   "page": 52,
+   "kind": "advances",
+   "title": "Rank 9 Crusader Advances",
+   "rows": [
+    {
+     "Advance": "Basic Weapons Expertise",
+     "Cost": "500",
+     "Type": "Paragon Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Peer (Workers)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Rival (Death Cults)",
+     "Cost": "–100",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Melee Weapon Expertise",
+     "Cost": "500",
+     "Type": "Paragon Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Observation Mastery",
+     "Cost": "500",
+     "Type": "Mastered Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Exotic Weapon Training (Choose One)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Sound Constitution (x3)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Guardian",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Ag 40"
+    },
+    {
+     "Advance": "Unarmed Warrior",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Ag 40"
+    },
+    {
+     "Advance": "Secret Tongue (Throne Agent)",
+     "Cost": "500",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Peer (Ecclesiarchy)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Feral Worlders)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Inquisition)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Hivers)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    }
+   ]
+  },
+  {
+   "page": 53,
+   "kind": "advances",
+   "title": "Rank 10 Crusader Advances",
+   "rows": [
+    {
+     "Advance": "Death Blow",
+     "Cost": "500",
+     "Type": "Paragon Talent",
+     "Prerequisites": "WP 50, St 40"
+    },
+    {
+     "Advance": "Mental Aegis",
+     "Cost": "500",
+     "Type": "Paragon Talent",
+     "Prerequisites": "WP50"
+    },
+    {
+     "Advance": "Fieldcraft Mastery",
+     "Cost": "500",
+     "Type": "Mastered Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Peer (Enforcers)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Imperial Guard)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Imperial Navy)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Middle Class)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Pilgrims)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Favoured by Fate",
+     "Cost": "1000",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Sturdy",
+     "Cost": "1000",
+     "Type": "Trait",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 53,
+   "kind": "advances",
+   "title": "Rank 11 Crusader Advances",
+   "rows": [
+    {
+     "Advance": "Athletic Mastery",
+     "Cost": "500",
+     "Type": "Mastered Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Driving Mastery",
+     "Cost": "700",
+     "Type": "Mastered Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Storm of Blows",
+     "Cost": "500",
+     "Type": "Paragon Talent",
+     "Prerequisites": "WS 35, Ag 40"
+    },
+    {
+     "Advance": "Peer (Adeptus Arbites)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Nobility)",
+     "Cost": "800",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (PDF)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Planet (specific))",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Rival (Underworld)",
+     "Cost": "–200",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Good Reputation (Workers)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Workers)"
+    },
+    {
+     "Advance": "Enemy (Death Cults)",
+     "Cost": "–200",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 53,
+   "kind": "advances",
+   "title": "Rank 12 Crusader Advances",
+   "rows": [
+    {
+     "Advance": "Blade Dancer",
+     "Cost": "500",
+     "Type": "Paragon Talent",
+     "Prerequisites": "Ag 40, Acrobatics skill, WP40, Melee Weapon Training"
+    },
+    {
+     "Advance": "Favoured by Fate",
+     "Cost": "700",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Peer (Academics)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Death Worlders)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Government)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Rival (Officio Assassinorum)",
+     "Cost": "–300",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Good Reputation (Enforcers)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Enforcers)"
+    },
+    {
+     "Advance": "Good Reputation (Military)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Military)"
+    },
+    {
+     "Advance": "Good Reputation (Middle Class)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Middle Class)"
+    },
+    {
+     "Advance": "Good Reputation (Pilgrims)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Pilgrims)"
+    },
+    {
+     "Advance": "Unarmed Mastery",
+     "Cost": "700",
+     "Type": "Talent",
+     "Prerequisites": "WS 45, Ag 45, Unarmed Warrior"
+    }
+   ]
+  },
+  {
+   "page": 53,
+   "kind": "advances",
+   "title": "Rank 13 Crusader Advances",
+   "rows": [
+    {
+     "Advance": "Heightened Reactions",
+     "Cost": "500",
+     "Type": "Paragon Talent",
+     "Prerequisites": "Ag 40, Per 40"
+    },
+    {
+     "Advance": "Peer (Adeptus Astartes)",
+     "Cost": "800",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Administratum)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Good Reputation (Ecclesiarchy)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Ecclesiarchy)"
+    },
+    {
+     "Advance": "Good Reputation (Feral Worlders)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Feral Worlders)"
+    },
+    {
+     "Advance": "Good Reputation (Inquisition)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Inquisition)"
+    },
+    {
+     "Advance": "Good Reputation (Nobility)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Nobility)"
+    },
+    {
+     "Advance": "Good Reputation (PDF)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (PDF)"
+    },
+    {
+     "Advance": "Good Reputation (Planet (specific))",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Planet (specific))"
+    },
+    {
+     "Advance": "Enemy (Underworld)",
+     "Cost": "–200",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 54,
+   "kind": "advances",
+   "title": "Rank 14 Crusader Advances",
+   "rows": [
+    {
+     "Advance": "Pure Faith",
+     "Cost": "700",
+     "Type": "Faith Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Berzerker",
+     "Cost": "500",
+     "Type": "Paragon Talent",
+     "Prerequisites": "WP 50, St 40"
+    },
+    {
+     "Advance": "Unassailable Grace",
+     "Cost": "500",
+     "Type": "Paragon Talent",
+     "Prerequisites": "Agility 50, Dodge"
+    },
+    {
+     "Advance": "Peer (Adeptus Mechanicus)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Astropaths)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Navigators)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Void Born)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Good Reputation (Academics)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Academics)"
+    },
+    {
+     "Advance": "Good Reputation (Adeptus Arbites)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Adeptus Arbites)"
+    },
+    {
+     "Advance": "Good Reputation (Death Worlders)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Death Worlders)"
+    },
+    {
+     "Advance": "Good Reputation (Government)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Government)"
+    },
+    {
+     "Advance": "Good Reputation (Hivers)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Hivers)"
+    },
+    {
+     "Advance": "Good Reputation (Imperial Guard)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Imperial Guard)"
+    },
+    {
+     "Advance": "Good Reputation (Imperial Navy)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Imperial Navy)"
+    },
+    {
+     "Advance": "Enemy (Officio Assassinorum)",
+     "Cost": "–300",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 54,
+   "kind": "advances",
+   "title": "Rank 15 Crusader Advances",
+   "rows": [
+    {
+     "Advance": "The Emperor Protects",
+     "Cost": "700",
+     "Type": "Faith Talent",
+     "Prerequisites": "Pure Faith"
+    },
+    {
+     "Advance": "Peer (Adepta Sororitas)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Good Reputation (Adeptus Astartes)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Adeptus Astartes)"
+    },
+    {
+     "Advance": "Good Reputation (Administratum)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Administratum)"
+    },
+    {
+     "Advance": "Forbidden Lore Mastery",
+     "Cost": "800",
+     "Type": "Mastered Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Blessed Radiance",
+     "Cost": "700",
+     "Type": "Faith Talent",
+     "Prerequisites": "Pure Faith"
+    },
+    {
+     "Advance": "Sound Constitution (x3)",
+     "Cost": "700",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Unarmed Ascendant Mastery",
+     "Cost": "700",
+     "Type": "Paragon Talent",
+     "Prerequisites": "WS 45, Ag 45"
+    },
+    {
+     "Advance": "Favoured by Fate",
+     "Cost": "1000",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 54,
+   "kind": "advances",
+   "title": "Rank 16 Crusader Advances",
+   "rows": [
+    {
+     "Advance": "Rite of Protection",
+     "Cost": "800",
+     "Type": "Other Talent",
+     "Prerequisites": "WP 40"
+    },
+    {
+     "Advance": "Watched From On High",
+     "Cost": "800",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Member of the Tyrantine Cabal",
+     "Cost": "800",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Peer (Chartist Captains)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Good Reputation (Adeptus Mechanicus)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Adeptus Mechanicus)"
+    },
+    {
+     "Advance": "Good Reputation (Astropaths)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Astropaths)"
+    },
+    {
+     "Advance": "Good Reputation (Navigators)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Navigators)"
+    },
+    {
+     "Advance": "Good Reputation (Void Born)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Void Born)"
+    },
+    {
+     "Advance": "Wrath of the Righteous",
+     "Cost": "700",
+     "Type": "Faith Talent",
+     "Prerequisites": "Pure Faith"
+    }
+   ]
+  },
+  {
+   "page": 56,
+   "kind": "advances",
+   "title": "Rank 9 Death Cult Assassin Advances",
+   "rows": [
+    {
+     "Advance": "Basic Weapons Expertise",
+     "Cost": "500",
+     "Type": "Paragon Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Melee Weapon Expertise",
+     "Cost": "500",
+     "Type": "Paragon Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Storm of Blows",
+     "Cost": "500",
+     "Type": "Paragon Talent",
+     "Prerequisites": "WS 35, Ag 40"
+    },
+    {
+     "Advance": "Fieldcraft Mastery",
+     "Cost": "500",
+     "Type": "Mastered Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Stealth Mastery",
+     "Cost": "500",
+     "Type": "Mastered Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Peer (Feral Worlders)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Cult (specific))",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Death Worlders)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Pilgrims)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Unnatural Agility (x2)",
+     "Cost": "1000",
+     "Type": "Trait",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Exotic Weapon Training (Choose One)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Guardian",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Ag 40"
+    },
+    {
+     "Advance": "Secret Tongue (Throne Agent)",
+     "Cost": "500",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 57,
+   "kind": "advances",
+   "title": "Rank 10 Death Cult Assassin Advances",
+   "rows": [
+    {
+     "Advance": "Blade Dancer",
+     "Cost": "500",
+     "Type": "Paragon Talent",
+     "Prerequisites": "Ag 40, Acrobatics skill, WP40, Melee Weapon Training"
+    },
+    {
+     "Advance": "Athletic Mastery",
+     "Cost": "500",
+     "Type": "Mastered Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Forbidden Lore Mastery",
+     "Cost": "500",
+     "Type": "Mastered Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Shadow Craft Mastery",
+     "Cost": "500",
+     "Type": "Mastered Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Peer (Underworld)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Ecclesiarchy)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Enforcers)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Military)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Rival (Enforcers)",
+     "Cost": "–200",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Combat Sense",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Per 40"
+    },
+    {
+     "Advance": "Thrown Weapon Expertise",
+     "Cost": "500",
+     "Type": "Paragon Talent",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 57,
+   "kind": "advances",
+   "title": "Rank 11 Death Cult Assassin Advances",
+   "rows": [
+    {
+     "Advance": "Heightened Reactions",
+     "Cost": "500",
+     "Type": "Paragin Talent",
+     "Prerequisites": "Ag 40, Per 40"
+    },
+    {
+     "Advance": "Driving Mastery",
+     "Cost": "500",
+     "Type": "Mastered Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Observation Mastery",
+     "Cost": "500",
+     "Type": "Mastered Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Hidden Cultist",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Favoured by Fate",
+     "Cost": "700",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Peer (Planet (specific))",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Recidivist Organisation (specific))",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Adeptus Arbites)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Hivers)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (PDF)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Rival (Adeptus Arbites)",
+     "Cost": "–200",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Good Reputation (Feral Worlders)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Feral Worlders)"
+    },
+    {
+     "Advance": "Unarmed Warrior",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WS 35, Ag 35"
+    }
+   ]
+  },
+  {
+   "page": 57,
+   "kind": "advances",
+   "title": "Rank 12 Death Cult Assassin Advances",
+   "rows": [
+    {
+     "Advance": "Mental Aegis",
+     "Cost": "500",
+     "Type": "Paragon Talent",
+     "Prerequisites": "WP50"
+    },
+    {
+     "Advance": "Unassailable Grace",
+     "Cost": "500",
+     "Type": "Paragon Talent",
+     "Prerequisites": "Agility 50, Dodge"
+    },
+    {
+     "Advance": "Crimelord",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Peer (Academics)",
+     "Cost": "800",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Government)",
+     "Cost": "800",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Imperial Guard)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Imperial Navy)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Inquisition)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Middle Class)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Rival (Cult (specific))",
+     "Cost": "–200",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Good Reputation (Cult (specific))",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Cult (specific))"
+    },
+    {
+     "Advance": "Good Reputation (Death Worlders)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Death Worlders)"
+    },
+    {
+     "Advance": "Good Reputation (Pilgrims)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Pilgrims)"
+    },
+    {
+     "Advance": "Good Reputation (Underworld)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Underworld)"
+    },
+    {
+     "Advance": "Peer (Enforcers)",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Enemy (Enforcers)",
+     "Cost": "–200",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 58,
+   "kind": "advances",
+   "title": "Rank 13 Death Cult Assassin Advances",
+   "rows": [
+    {
+     "Advance": "Exotic Weapon Training (Choose One)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Rival (Ecclesiarchy)",
+     "Cost": "–100",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Good Reputation (Ecclesiarchy)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Ecclesiarchy)"
+    },
+    {
+     "Advance": "Good Reputation (Enforcers)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Enforcers)"
+    },
+    {
+     "Advance": "Good Reputation (Military)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Military)"
+    },
+    {
+     "Advance": "Good Reputation (Planet (specific))",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Planet (specific))"
+    },
+    {
+     "Advance": "Good Reputation (Recidivist Organisation (specific))",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50 Peer (Recidivist Organisation (specific))"
+    },
+    {
+     "Advance": "Enemy (Adeptus Arbites)",
+     "Cost": "–200",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Unarmed Master",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WS 45, Ag 40"
+    }
+   ]
+  },
+  {
+   "page": 58,
+   "kind": "advances",
+   "title": "Rank 14 Death Cult Assassin Advances",
+   "rows": [
+    {
+     "Advance": "Pure Faith",
+     "Cost": "500",
+     "Type": "Faith Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Peer (Adeptus Astartes)",
+     "Cost": "800",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Adminstratum)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Nobility)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Good Reputation (Adeptus Arbites)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Adeptus Arbites)"
+    },
+    {
+     "Advance": "Good Reputation (Hivers)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Hivers)"
+    },
+    {
+     "Advance": "Good Reputation (PDF)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (PDF)"
+    },
+    {
+     "Advance": "Enemy (Cult (specific))",
+     "Cost": "–200",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Fear (1) Disturbing",
+     "Cost": "1000",
+     "Type": "Trait",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Unarmed Ascendent Mastery",
+     "Cost": "1000",
+     "Type": "Paragon Talent",
+     "Prerequisites": "WS 45, Ag 40"
+    }
+   ]
+  },
+  {
+   "page": 58,
+   "kind": "advances",
+   "title": "Rank 15 Death Cult Assassin Advances",
+   "rows": [
+    {
+     "Advance": "Wrath of the Righteous",
+     "Cost": "700",
+     "Type": "Faith Talent",
+     "Prerequisites": "Pure Faith"
+    },
+    {
+     "Advance": "Worthy of the Calixian Elite",
+     "Cost": "800",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Member of the Tyrantine Cabal",
+     "Cost": "800",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Peer (Adeptus Mechanicus)",
+     "Cost": "800",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Astropaths)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Navigators)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Good Reputation (Academics)",
+     "Cost": "800",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Academics)"
+    },
+    {
+     "Advance": "Good Reputation (Government)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Government)"
+    },
+    {
+     "Advance": "Good Reputation (Imperial Guard)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Imperial Guard)"
+    },
+    {
+     "Advance": "Good Reputation (Imperial Navy)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Imperial Navy)"
+    },
+    {
+     "Advance": "Good Reputation (Inquisition)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Inquisition)"
+    },
+    {
+     "Advance": "Good Reputation (Middle Class)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Middle Class)"
+    },
+    {
+     "Advance": "Enemy (Ecclesiarchy)",
+     "Cost": "–300",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Unnatural Agility (x3)",
+     "Cost": "1000",
+     "Type": "Trait",
+     "Prerequisites": "Unnatural Agility (x2)"
+    }
+   ]
+  },
+  {
+   "page": 58,
+   "kind": "advances",
+   "title": "Rank 16 Death Cult Assassin Advances",
+   "rows": [
+    {
+     "Advance": "Rite of Protection",
+     "Cost": "700",
+     "Type": "Other Talent",
+     "Prerequisites": "WP 40"
+    },
+    {
+     "Advance": "Watched From On High",
+     "Cost": "800",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Peer (Adepta Sororitas)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Chartist Captains)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Officio Assassinorum)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Good Reputation (Adeptus Astartes)",
+     "Cost": "800",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Adeptus Astartes)"
+    },
+    {
+     "Advance": "Good Reputation (Adminstratum)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Adminstratum)"
+    },
+    {
+     "Advance": "Good Reputation (Nobility)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Nobility)"
+    },
+    {
+     "Advance": "Unnatural Agility (x4)",
+     "Cost": "800",
+     "Type": "Trait",
+     "Prerequisites": "Unnatural Agility (x3)"
+    }
+   ]
+  },
+  {
+   "page": 60,
+   "kind": "advances",
+   "title": "Rank 9 Desperado Advances",
+   "rows": [
+    {
+     "Advance": "Inquiry +20",
+     "Cost": "500",
+     "Type": "Skill",
+     "Prerequisites": "Inquiry +10"
+    },
+    {
+     "Advance": "Intimidate +20",
+     "Cost": "500",
+     "Type": "Skill",
+     "Prerequisites": "Intimidate +10"
+    },
+    {
+     "Advance": "Shadow Craft Mastery",
+     "Cost": "700",
+     "Type": "Mastered Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Combat Master",
+     "Cost": "700",
+     "Type": "Talent",
+     "Prerequisites": "WS 30"
+    },
+    {
+     "Advance": "Lightning Reflexes",
+     "Cost": "700",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Pistol Expertise",
+     "Cost": "500",
+     "Type": "Paragon Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Peer (Chartist Captains)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Cult (Specific))",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Hivers)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Recidivist Organisation (specific))",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Rogue Trader)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Underworld)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Workers)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Middle Class)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Government)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Decadent Mastery",
+     "Cost": "500",
+     "Type": "Mastered Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Rival (Enforcers)",
+     "Cost": "–100",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Secret Tongue (Throne Agent)",
+     "Cost": "500",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "700",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 61,
+   "kind": "advances",
+   "title": "Rank 10 Desperado Advances",
+   "rows": [
+    {
+     "Advance": "Athletic Mastery",
+     "Cost": "500",
+     "Type": "Mastered Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Stealth Mastery",
+     "Cost": "500",
+     "Type": "Mastered Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Heightened Reactions",
+     "Cost": "500",
+     "Type": "Paragon Talent",
+     "Prerequisites": "Ag 40, Per 40"
+    },
+    {
+     "Advance": "Basic Weapons Expertise",
+     "Cost": "600",
+     "Type": "Paragon Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Melee Weapon Expertise",
+     "Cost": "600",
+     "Type": "Paragon Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Crimelord",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Recidivist Organisation (specific))",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Rival (Recidivist Organisation (specific))",
+     "Cost": "–200",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Rival (Adeptus Arbites)",
+     "Cost": "–200",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Good Reputation (Underworld)",
+     "Cost": "1000",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Underworld)"
+    }
+   ]
+  },
+  {
+   "page": 61,
+   "kind": "advances",
+   "title": "Rank 11 Desperado Advances",
+   "rows": [
+    {
+     "Advance": "Commerce Mastery",
+     "Cost": "500",
+     "Type": "Mastered Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Observation Mastery",
+     "Cost": "500",
+     "Type": "Mastered Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Tech-Lore Mastery",
+     "Cost": "500",
+     "Type": "Mastered Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Gunfighter Saint",
+     "Cost": "500",
+     "Type": "Paragon Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Peerless Marksman",
+     "Cost": "600",
+     "Type": "Paragon Talent",
+     "Prerequisites": "BS 40"
+    },
+    {
+     "Advance": "Peer (Administratum)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Ecclesiarchy)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Inquisition)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Planet (Specific))",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Recidivist Organisation (specific))",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Good Reputation (Workers)",
+     "Cost": "1000",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Workers)"
+    },
+    {
+     "Advance": "Good Reputation (Recidivist Organisation (specific))",
+     "Cost": "1000",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Recidivist Organisation (specific))"
+    },
+    {
+     "Advance": "Rival (Government)",
+     "Cost": "–200",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Rival (Nobility)",
+     "Cost": "–200",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Unarmed Warrior",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WS 35, Ag 35"
+    }
+   ]
+  },
+  {
+   "page": 61,
+   "kind": "advances",
+   "title": "Rank 12 Desperado Advances",
+   "rows": [
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "700",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Charismatic Mastery",
+     "Cost": "500",
+     "Type": "Mastered Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Fieldcraft Mastery",
+     "Cost": "500",
+     "Type": "Mastered Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Piloting Mastery",
+     "Cost": "500",
+     "Type": "Mastered Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Thrown Weapon Expertise",
+     "Cost": "500",
+     "Type": "Paragon Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Unarmed Ascendant Mastery",
+     "Cost": "500",
+     "Type": "Paragon Talent",
+     "Prerequisites": "WS 45, Ag 45"
+    },
+    {
+     "Advance": "Unassailable Grace",
+     "Cost": "500",
+     "Type": "Paragon Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Storm of Blows",
+     "Cost": "600",
+     "Type": "Paragon Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Peer (Cult (Specific))",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Enforcers)",
+     "Cost": "1000",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (PDF)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Nobility)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Planet (Specific)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30",
+     "check": true
+    },
+    {
+     "Advance": "Peer (Recidivist Organisation (specific))",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Shadow Lord",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Good Reputation (Hivers)",
+     "Cost": "1000",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Hivers)"
+    },
+    {
+     "Advance": "Good Reputation (Middle Class)",
+     "Cost": "1000",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Middle Class)"
+    },
+    {
+     "Advance": "Good Reputation (Rogue Trader)",
+     "Cost": "1000",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Rogue Trader)"
+    },
+    {
+     "Advance": "Favoured by Fate",
+     "Cost": "1000",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Rival (Cult (Specific))",
+     "Cost": "–200",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Combat Sense",
+     "Cost": "800",
+     "Type": "Talent",
+     "Prerequisites": "Per 40"
+    }
+   ]
+  },
+  {
+   "page": 62,
+   "kind": "advances",
+   "title": "Rank 13 Desperado Advances",
+   "rows": [
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "700",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Common Lore Mastery",
+     "Cost": "500",
+     "Type": "Mastered Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Investigation Mastery",
+     "Cost": "500",
+     "Type": "Mastered Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Indomitable Fortitude",
+     "Cost": "500",
+     "Type": "Paragon Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Sleeper Agent",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Voice of the Masses",
+     "Cost": "800",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Good Reputation (Nobility)",
+     "Cost": "1000",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Workers)"
+    },
+    {
+     "Advance": "Good Reputation (Recidivist Organisation (specific))",
+     "Cost": "1000",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Recidivist Organisation (specific))"
+    },
+    {
+     "Advance": "Enemy (Enforcers)",
+     "Cost": "–300",
+     "Type": "Influence Talent",
+     "Prerequisites": "Rival (Enforcers)"
+    },
+    {
+     "Advance": "Unarmed Master",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WS 45, Ag 45, Unarmed Warrior"
+    }
+   ]
+  },
+  {
+   "page": 62,
+   "kind": "advances",
+   "title": "Rank 14 Desperado Advances",
+   "rows": [
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "800",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Linguistic Mastery",
+     "Cost": "500",
+     "Type": "Mastered Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Death Blow",
+     "Cost": "500",
+     "Type": "Paragon Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Peer (Recidivist Organisation (specific))",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Sleeper Agent",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Good Reputation (PDF)",
+     "Cost": "1000",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (PDF)"
+    },
+    {
+     "Advance": "Good Reputation (Planet (Specific))",
+     "Cost": "1000",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Planet (Specific))"
+    },
+    {
+     "Advance": "Member of the Tyrantine Cabal",
+     "Cost": "800",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Rival (Rogue Trader)",
+     "Cost": "–200",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Rival (Nobility)",
+     "Cost": "–200",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Enemy (Adeptus Arbites )",
+     "Cost": "–300",
+     "Type": "Influence Talent",
+     "Prerequisites": "Rival (Adeptus Arbites)"
+    },
+    {
+     "Advance": "Enemy (Recidivist Organisation (specific))",
+     "Cost": "–300",
+     "Type": "Influence Talent",
+     "Prerequisites": "Rival (Recidivist Organisation (specific))"
+    },
+    {
+     "Advance": "Target Selection",
+     "Cost": "800",
+     "Type": "Talent",
+     "Prerequisites": "BS 40"
+    }
+   ]
+  },
+  {
+   "page": 62,
+   "kind": "advances",
+   "title": "Rank 15 Desperado Advances",
+   "rows": [
+    {
+     "Advance": "Hidden Cultist",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Peer (Cult (Specific))",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Death Worlders)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Good Reputation (Recidivist Organisation (specific))",
+     "Cost": "1000",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Recidivist Organisation (specific))"
+    },
+    {
+     "Advance": "Watched from On High",
+     "Cost": "1000",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Rival (Chartist Captain)",
+     "Cost": "–200",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Rival (Ecclesiarchy)",
+     "Cost": "–200",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Enemy (Cult (Specific)",
+     "Cost": "–300",
+     "Type": "Influence Talent",
+     "Prerequisites": "Rival (Cult (Specific))",
+     "check": true
+    },
+    {
+     "Advance": "Soul of Stone",
+     "Cost": "600",
+     "Type": "Paragon Talent",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 62,
+   "kind": "advances",
+   "title": "Rank 16 Desperado Advances",
+   "rows": [
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "800",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Blade Dancer",
+     "Cost": "700",
+     "Type": "Paragon Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Peer (Officio Assassinorum)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Sleeper Agent",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Good Reputation (Government)",
+     "Cost": "1000",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Government)"
+    },
+    {
+     "Advance": "Enemy (Chartist Captain)",
+     "Cost": "–200",
+     "Type": "Influence Talent",
+     "Prerequisites": "Rival (Chartist Captain)"
+    },
+    {
+     "Advance": "Enemy (Government)",
+     "Cost": "–400",
+     "Type": "Influence Talent",
+     "Prerequisites": "Rival (Government)"
+    },
+    {
+     "Advance": "Enemy (Rogue Trader)",
+     "Cost": "–400",
+     "Type": "Influence Talent",
+     "Prerequisites": "Rival (Rogue Trader)"
+    },
+    {
+     "Advance": "Lord of Domains",
+     "Cost": "1000",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 64,
+   "kind": "advances",
+   "title": "Rank 9 Hierophant Advances",
+   "rows": [
+    {
+     "Advance": "Basic Weapons Expertise",
+     "Cost": "500",
+     "Type": "Paragon Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Soul of Stone",
+     "Cost": "500",
+     "Type": "Paragon Talent",
+     "Prerequisites": "WP 40"
+    },
+    {
+     "Advance": "Pious Observation",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Peer (Adepta Sororitas)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Ecclessiarchy)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (PDF)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Pilgrims)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Workers)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Polyglot",
+     "Cost": "1000",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Secret Tongue (Throne Agent)",
+     "Cost": "500",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 65,
+   "kind": "advances",
+   "title": "Rank 10 Hierophant Advances",
+   "rows": [
+    {
+     "Advance": "Pure Faith",
+     "Cost": "500",
+     "Type": "Faith Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Mental Aegis",
+     "Cost": "500",
+     "Type": "Paragon Talent",
+     "Prerequisites": "WP50"
+    },
+    {
+     "Advance": "Charismatic Mastery",
+     "Cost": "500",
+     "Type": "Mastered Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Peer (Academics)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Administratum)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Feral Worlders)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Enforcers)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Government)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Hivers)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Military)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Planet (specific))",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Rival (Recidivist Organisation (specific))",
+     "Cost": "–300",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 65,
+   "kind": "advances",
+   "title": "Rank 11 Hierophant Advances",
+   "rows": [
+    {
+     "Advance": "Purge the Unclean",
+     "Cost": "500",
+     "Type": "Faith Talent",
+     "Prerequisites": "Pure Faith"
+    },
+    {
+     "Advance": "Melee Weapon Expertise",
+     "Cost": "500",
+     "Type": "Paragon Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Transendent Hate",
+     "Cost": "500",
+     "Type": "Paragon Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Driving Mastery",
+     "Cost": "500",
+     "Type": "Mastered Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Wide Correspondence",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Peer (Adeptus Arbites)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Death Worlders)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Imperial Guard)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Imperial Navy)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Middle Class)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Rival (Cult (specific))",
+     "Cost": "–200",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Good Reputation (Adepta Sororitas)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Adepta Sororitas)"
+    },
+    {
+     "Advance": "Good Reputation (Ecclessiarchy)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Cult (specific))"
+    },
+    {
+     "Advance": "Good Reputation (PDF)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (PDF)"
+    },
+    {
+     "Advance": "Good Reputation (Pilgrims)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Pilgrims)"
+    },
+    {
+     "Advance": "Good Reputation (Workers)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Workers)"
+    }
+   ]
+  },
+  {
+   "page": 65,
+   "kind": "advances",
+   "title": "Rank 12 Hierophant Advances",
+   "rows": [
+    {
+     "Advance": "Divine Ministration",
+     "Cost": "500",
+     "Type": "Faith Talent",
+     "Prerequisites": "Pure Faith"
+    },
+    {
+     "Advance": "Berzerker",
+     "Cost": "500",
+     "Type": "Paragon Talent",
+     "Prerequisites": "WS 50, St 40"
+    },
+    {
+     "Advance": "Voice of the Masses",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Peer (Adeptus Astartes)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Astropaths)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Inquisition)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Nobility)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Rival (Adeptus Mechanicus)",
+     "Cost": "800",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Rival (Underworld)",
+     "Cost": "800",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Good Reputation (Academics)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Academics)"
+    },
+    {
+     "Advance": "Good Reputation (Administratum)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Administratum)"
+    },
+    {
+     "Advance": "Good Reputation (Feral Worlders)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Feral Worlders)"
+    },
+    {
+     "Advance": "Good Reputation (Enforcers)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Enforcers)"
+    },
+    {
+     "Advance": "Good Reputation (Government)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Government)"
+    },
+    {
+     "Advance": "Good Reputation (Hivers)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Hivers)"
+    },
+    {
+     "Advance": "Good Reputation (Military)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Military)"
+    },
+    {
+     "Advance": "Good Reputation (Planet (specific))",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Planet (specific))"
+    },
+    {
+     "Advance": "Enemy (Recidivist Organisation (specific))",
+     "Cost": "–300",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Warmonger",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 66,
+   "kind": "advances",
+   "title": "Rank 13 Hierophant Advances",
+   "rows": [
+    {
+     "Advance": "Wrath of the Righteous",
+     "Cost": "500",
+     "Type": "Faith Talent",
+     "Prerequisites": "Pure Faith"
+    },
+    {
+     "Advance": "Death Blow",
+     "Cost": "500",
+     "Type": "Paragon Talent",
+     "Prerequisites": "WP 50, St 40"
+    },
+    {
+     "Advance": "Observation Mastery",
+     "Cost": "700",
+     "Type": "Mastered Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Ally of the Departmento Munitorum",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Lord of Domains",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Conciliator",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Rival (Astropaths)",
+     "Cost": "–100",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Good Reputation (Adeptus Arbites)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Adeptus Arbites)"
+    },
+    {
+     "Advance": "Good Reputation (Death Worlders)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Death Worlders)"
+    },
+    {
+     "Advance": "Good Reputation (Imperial Guard)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Imperial Guard)"
+    },
+    {
+     "Advance": "Good Reputation (Imperial Navy)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Imperial Navy)"
+    },
+    {
+     "Advance": "Good Reputation (Middle Class)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Middle Class)"
+    },
+    {
+     "Advance": "Enemy (Cult (specific))",
+     "Cost": "–200",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 66,
+   "kind": "advances",
+   "title": "Rank 14 Hierophant Advances",
+   "rows": [
+    {
+     "Advance": "The Emperor Protects",
+     "Cost": "500",
+     "Type": "Faith Talent",
+     "Prerequisites": "Pure Faith"
+    },
+    {
+     "Advance": "Indomitable Fortitude",
+     "Cost": "500",
+     "Type": "Paragon Talent",
+     "Prerequisites": "T 40, WP 40"
+    },
+    {
+     "Advance": "Storm of Blows",
+     "Cost": "500",
+     "Type": "Paragon Talent",
+     "Prerequisites": "WS 35, Ag 40"
+    },
+    {
+     "Advance": "Worthy of the Calixian Elite",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Hidden Cultist",
+     "Cost": "800",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Peer (Navigators)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Good Reputation (Adeptus Astartes)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Adeptus Astartes)"
+    },
+    {
+     "Advance": "Good Reputation (Astropaths)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Astropaths)"
+    },
+    {
+     "Advance": "Good Reputation (Inquisition)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Inquisition)"
+    },
+    {
+     "Advance": "Good Reputation (Nobility)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Nobility)"
+    },
+    {
+     "Advance": "Enemy (Adeptus Mechanicus)",
+     "Cost": "–300",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Enemy (Underworld)",
+     "Cost": "–200",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Unarmed Warrior",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Ws 35, Ag 40"
+    }
+   ]
+  },
+  {
+   "page": 66,
+   "kind": "advances",
+   "title": "Rank 15 Hierophant Advances",
+   "rows": [
+    {
+     "Advance": "Blessed Radiance",
+     "Cost": "500",
+     "Type": "Faith Talent",
+     "Prerequisites": "Purge the Unclean, Divine Manifestation, The Emperor Protects"
+    },
+    {
+     "Advance": "Common Lore Mastery",
+     "Cost": "500",
+     "Type": "Mastered Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "The Ear of the Lord Sector",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Rival (Specific Inquisitor)",
+     "Cost": "–200",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Peer (Chartist Captains)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Rival (Specific Noble)",
+     "Cost": "–200",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Enemy (Astropaths)",
+     "Cost": "–100",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Unarmed Master",
+     "Cost": "700",
+     "Type": "Talent",
+     "Prerequisites": "WS 45, Ag 45, Unarmed Warrior"
+    }
+   ]
+  },
+  {
+   "page": 66,
+   "kind": "advances",
+   "title": "Rank 16 Hierophant Advances",
+   "rows": [
+    {
+     "Advance": "Forbidden Lore Mastery",
+     "Cost": "700",
+     "Type": "Mastered Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Watched From On High",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Revolutionary",
+     "Cost": "800",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Good Reputation (Navigators)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Navigators)"
+    },
+    {
+     "Advance": "Favoured by Fate",
+     "Cost": "1000",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Unarmed Ascendant Mastery",
+     "Cost": "1000",
+     "Type": "Paragon Talent",
+     "Prerequisites": "WS 45, Ag 45"
+    },
+    {
+     "Advance": "Sound Constitution (x3)",
+     "Cost": "700",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Member of the Tyrantine Cabal",
+     "Cost": "800",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 68,
+   "kind": "advances",
+   "title": "Rank 9 Interrogator Advances",
+   "rows": [
+    {
+     "Advance": "Basic Weapons Expertise",
+     "Cost": "500",
+     "Type": "Paragon Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Pistol Expertise",
+     "Cost": "500",
+     "Type": "Paragon Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Peer (Academics)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Inquisition)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Workers)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Skill (Any)",
+     "Cost": "700",
+     "Type": "",
+     "Prerequisites": "—",
+     "check": true
+    },
+    {
+     "Advance": "Skill (Any)",
+     "Cost": "700",
+     "Type": "",
+     "Prerequisites": "—",
+     "check": true
+    },
+    {
+     "Advance": "Skill (Any)",
+     "Cost": "700",
+     "Type": "",
+     "Prerequisites": "—",
+     "check": true
+    },
+    {
+     "Advance": "Talent (Any)",
+     "Cost": "700",
+     "Type": "",
+     "Prerequisites": "Prerequisites must be meet as normal",
+     "check": true
+    },
+    {
+     "Advance": "Talent (Any)",
+     "Cost": "700",
+     "Type": "",
+     "Prerequisites": "Prerequisites must be meet as normal",
+     "check": true
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "700",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Exotic Weapon Proficiency (Choose one)",
+     "Cost": "700",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Secret Tongue (Throne Agent)",
+     "Cost": "500",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 69,
+   "kind": "advances",
+   "title": "Rank 10 Interrogator Advances",
+   "rows": [
+    {
+     "Advance": "Gunfighter Saint",
+     "Cost": "700",
+     "Type": "Paragon Talent",
+     "Prerequisites": "BS40, Ag 40, Pistol Weapon Training (any)"
+    },
+    {
+     "Advance": "Driving Mastery",
+     "Cost": "700",
+     "Type": "Mastered Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Peer (Government)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Middle Class)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Military)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Administratum)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Imperial Guard)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Imperial Navy)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Underworld)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Void Born)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Skill (Any) +10",
+     "Cost": "700",
+     "Type": "Skill",
+     "Prerequisites": "Skill (Any)"
+    },
+    {
+     "Advance": "Skill (Any) +10",
+     "Cost": "700",
+     "Type": "Skill",
+     "Prerequisites": "Skill (Any)"
+    },
+    {
+     "Advance": "Talent (Any)",
+     "Cost": "700",
+     "Type": "Talent",
+     "Prerequisites": "Prerequisites must be meet as normal"
+    },
+    {
+     "Advance": "Talent (Any)",
+     "Cost": "700",
+     "Type": "Talent",
+     "Prerequisites": "Prerequisites must be meet as normal"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "700",
+     "Type": "Talent",
+     "Prerequisites": ""
+    }
+   ]
+  },
+  {
+   "page": 69,
+   "kind": "advances",
+   "title": "Rank 11 Interrogator Advances",
+   "rows": [
+    {
+     "Advance": "Peerless Marksman",
+     "Cost": "700",
+     "Type": "Paragon Talent",
+     "Prerequisites": "BS 40"
+    },
+    {
+     "Advance": "Fieldcraft Mastery",
+     "Cost": "700",
+     "Type": "Mastered Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Linguistic Mastery",
+     "Cost": "700",
+     "Type": "Mastered Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Favoured by Fate",
+     "Cost": "700",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Peer (Enforcers)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Feral Worlders)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Ecclesiarchy)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Hivers)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Pilgrims)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Planet (specific))",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Adeptus Mechanicus)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Astropaths)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Good Reputation (Workers)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Workers)"
+    }
+   ]
+  },
+  {
+   "page": 69,
+   "kind": "advances",
+   "title": "Rank 12 Interrogator Advances",
+   "rows": [
+    {
+     "Advance": "Heightened Reactions",
+     "Cost": "700",
+     "Type": "Paragon Talent",
+     "Prerequisites": "Ag 40, Per 40"
+    },
+    {
+     "Advance": "Mental Aegis",
+     "Cost": "700",
+     "Type": "Paragon Talent",
+     "Prerequisites": "WP50"
+    },
+    {
+     "Advance": "Charismatic Mastery",
+     "Cost": "700",
+     "Type": "Mastered Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Forbidden Lore Mastery",
+     "Cost": "800",
+     "Type": "Mastered Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Investigation Mastery",
+     "Cost": "800",
+     "Type": "Mastered Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Observation Mastery",
+     "Cost": "800",
+     "Type": "Mastered Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Pious Observation",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Lord of Domains",
+     "Cost": "800",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Peer (Adeptus Arbites)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Death Worlders)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Navigators)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Nobility)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (PDF)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Good Reputation (Inquisition)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Inquisition)"
+    },
+    {
+     "Advance": "Good Reputation (Academics)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Academics)"
+    },
+    {
+     "Advance": "Good Reputation (Government)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Government)"
+    },
+    {
+     "Advance": "Good Reputation (Middle Class)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Middle Class)"
+    },
+    {
+     "Advance": "Good Reputation (Military)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Military)"
+    }
+   ]
+  },
+  {
+   "page": 70,
+   "kind": "advances",
+   "title": "Rank 13 Interrogator Advances",
+   "rows": [
+    {
+     "Advance": "Melee Weapon Expertise",
+     "Cost": "500",
+     "Type": "Paragon Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Common Lore Mastery",
+     "Cost": "500",
+     "Type": "Mastered Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Scholastic Mastery",
+     "Cost": "500",
+     "Type": "Mastered Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Stealth Mastery",
+     "Cost": "700",
+     "Type": "Mastered Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Renowned Warrior",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Rival (Recidivist Organisation (specific))",
+     "Cost": "–100",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Good Reputation (Enforcers)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Enforcers)"
+    },
+    {
+     "Advance": "Good Reputation (Feral Worlders)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Feral Worlders)"
+    },
+    {
+     "Advance": "Good Reputation (Ecclesiarchy)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Ecclesiarchy)"
+    },
+    {
+     "Advance": "Good Reputation (Hivers)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Hivers)"
+    },
+    {
+     "Advance": "Good Reputation (Pilgrims)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Pilgrims)"
+    },
+    {
+     "Advance": "Good Reputation (Planet (specific))",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Planet (specific))"
+    }
+   ]
+  },
+  {
+   "page": 70,
+   "kind": "advances",
+   "title": "Rank 14 Interrogator Advances",
+   "rows": [
+    {
+     "Advance": "Storm of Blows",
+     "Cost": "700",
+     "Type": "Paragon Talent",
+     "Prerequisites": "WS 35, Ag 40"
+    },
+    {
+     "Advance": "Shadow Craft Mastery",
+     "Cost": "700",
+     "Type": "Mastered Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Tech Lore Mastery",
+     "Cost": "700",
+     "Type": "Mastered Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Worthy of the Calixian Elite",
+     "Cost": "800",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Hidden Cultist",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Peer (Adeptus Astartes)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Rival (Cult (specific))",
+     "Cost": "–100",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Good Reputation (Adeptus Arbites)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Adeptus Arbites)"
+    },
+    {
+     "Advance": "Good Reputation (Death Worlders)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Death Worlders)"
+    },
+    {
+     "Advance": "Good Reputation (Navigators)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Navigators)"
+    },
+    {
+     "Advance": "Good Reputation (Nobility)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Nobility)"
+    },
+    {
+     "Advance": "Good Reputation (PDF)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (PDF)"
+    }
+   ]
+  },
+  {
+   "page": 70,
+   "kind": "advances",
+   "title": "Rank 15 Interrogator Advances",
+   "rows": [
+    {
+     "Advance": "Sleeper Agent",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Member of the Tyrantine Cabal",
+     "Cost": "800",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Rival (Underworld)",
+     "Cost": "–100",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Good Reputation (Administratum)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Administratum)"
+    },
+    {
+     "Advance": "Good Reputation (Imperial Guard)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Imperial Guard)"
+    },
+    {
+     "Advance": "Good Reputation (Imperial Navy)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Imperial Navy)"
+    },
+    {
+     "Advance": "Good Reputation (Underworld)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Underworld)"
+    },
+    {
+     "Advance": "Good Reputation (Void Born)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Void Born)"
+    },
+    {
+     "Advance": "Enemy (Recidivist Organisation (specific))",
+     "Cost": "–100",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 70,
+   "kind": "advances",
+   "title": "Rank 16 Interrogator Advances",
+   "rows": [
+    {
+     "Advance": "Warp Lore Mastery",
+     "Cost": "800",
+     "Type": "Mastered Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Cryptological Mastery",
+     "Cost": "700",
+     "Type": "Mastered Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Revolutionary",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Peer (Chartist Captains)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Cult (specific))",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Recidivist Organisation (specific))",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Good Reputation (Adeptus Astartes)",
+     "Cost": "800",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Adeptus Astartes)"
+    },
+    {
+     "Advance": "Good Reputation (Adeptus Mechanicus)",
+     "Cost": "800",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Adeptus Mechanicus)"
+    },
+    {
+     "Advance": "Good Reputation (Astropaths)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Astropaths)"
+    },
+    {
+     "Advance": "Enemy (Cult (specific))",
+     "Cost": "–100",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 72,
+   "kind": "advances",
+   "title": "Rank 9 Judge Advances",
+   "rows": [
+    {
+     "Advance": "Command +20",
+     "Cost": "700",
+     "Type": "Skill",
+     "Prerequisites": "Command+10"
+    },
+    {
+     "Advance": "Search +20",
+     "Cost": "700",
+     "Type": "Skill",
+     "Prerequisites": "Search +10"
+    },
+    {
+     "Advance": "Talented (Interrogation)",
+     "Cost": "700",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Basic Weapons Expertise",
+     "Cost": "400",
+     "Type": "Paragon Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Pistol Expertise",
+     "Cost": "400",
+     "Type": "Paragon Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Peer (Adeptus Arbites)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Enforcers)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Hivers)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Workers)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Good Reputation (Adeptus Arbites)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50 Peer (Adeptus Arbites)"
+    },
+    {
+     "Advance": "Good Reputation (Enforcers)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50 Peer (Enforcers)"
+    },
+    {
+     "Advance": "Rival (Underworld)",
+     "Cost": "–100",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Secret Tongue (Throne Agent)",
+     "Cost": "500",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 73,
+   "kind": "advances",
+   "title": "Rank 10 Judge Advances",
+   "rows": [
+    {
+     "Advance": "Dodge +20",
+     "Cost": "700",
+     "Type": "Skill",
+     "Prerequisites": "Dodge +10"
+    },
+    {
+     "Advance": "Talented (Command)",
+     "Cost": "700",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Talented (Intimidation)",
+     "Cost": "700",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Talented (Scrutiny)",
+     "Cost": "700",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Charismatic Mastery",
+     "Cost": "400",
+     "Type": "Mastered Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Driving Mastery",
+     "Cost": "500",
+     "Type": "Mastered Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Investigation Mastery",
+     "Cost": "400",
+     "Type": "Mastered Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Observation Mastery",
+     "Cost": "400",
+     "Type": "Mastered Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Indomitable Fortitude",
+     "Cost": "400",
+     "Type": "Paragon Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Melee Weapons Expertise",
+     "Cost": "500",
+     "Type": "Paragon Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Peer (Government)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Middle Class)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Inquisition)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Good Reputation (Hivers)",
+     "Cost": "400",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50 Peer (Hivers)"
+    },
+    {
+     "Advance": "Outspoken Monodominant",
+     "Cost": "400",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Rival (Recidivist Organisation (Specific))",
+     "Cost": "–100",
+     "Type": "Influence Talent",
+     "Prerequisites": ""
+    }
+   ]
+  },
+  {
+   "page": 73,
+   "kind": "advances",
+   "title": "Rank 11 Judge Advances",
+   "rows": [
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "700",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Talented (Search)",
+     "Cost": "700",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Common Lore Mastery",
+     "Cost": "400",
+     "Type": "Mastered Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Athletic Mastery",
+     "Cost": "500",
+     "Type": "Mastered Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Heroic Leadership",
+     "Cost": "400",
+     "Type": "Paragon Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Gunfighter Saint",
+     "Cost": "500",
+     "Type": "Paragon Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Peer (Nobility)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Underworld)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Administratum)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Planet (Specific))",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Good Reputation (Middle Class)",
+     "Cost": "800",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50 Peer (Middle Class)"
+    },
+    {
+     "Advance": "Good Reputation (Government)",
+     "Cost": "800",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50 Peer (Government)"
+    },
+    {
+     "Advance": "Good Reputation (Inquisition)",
+     "Cost": "800",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50 Peer (Inquisition)"
+    },
+    {
+     "Advance": "Revolutionary",
+     "Cost": "400",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Pious Observation",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Rival (Cult (Specific))",
+     "Cost": "–100",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 73,
+   "kind": "advances",
+   "title": "Rank 12 Judge Advances",
+   "rows": [
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "700",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Stealth Mastery",
+     "Cost": "500",
+     "Type": "Mastered Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Peerless Marksman",
+     "Cost": "400",
+     "Type": "Paragon Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Storm of Blows",
+     "Cost": "400",
+     "Type": "Paragon Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Conditioned Intellect",
+     "Cost": "500",
+     "Type": "Paragon Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Peer (Ecclesiarchy)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (PDF)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Cult (Specific))",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Good Reputation (Nobility)",
+     "Cost": "400",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50 Peer (Nobility)"
+    },
+    {
+     "Advance": "Watched from on High",
+     "Cost": "400",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Rival (Recidivist Organisation (Specific))",
+     "Cost": "–100",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Enemy (Recidivist Organisation (Specific))",
+     "Cost": "–200",
+     "Type": "Influence Talent",
+     "Prerequisites": "Rival (Recidivist Organisation (Specific))"
+    },
+    {
+     "Advance": "Enemy (Underworld)",
+     "Cost": "–200",
+     "Type": "Influence Talent",
+     "Prerequisites": "Rival (Underworld)"
+    },
+    {
+     "Advance": "Unarmed Warrior",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WS 35, Ag 35"
+    }
+   ]
+  },
+  {
+   "page": 74,
+   "kind": "advances",
+   "title": "Rank 13 Judge Advances",
+   "rows": [
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "700",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Shadow Craft Mastery",
+     "Cost": "500",
+     "Type": "Mastered Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Unarmed Master",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WS 45, Ag 45, Unarmed Warrior"
+    },
+    {
+     "Advance": "Soul of Stone",
+     "Cost": "400",
+     "Type": "Paragon Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Peer (Academics)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Military)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Imperial Guard)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Good Reputation (Planet (Specific))",
+     "Cost": "400",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50 Peer (Planet (Specific))"
+    },
+    {
+     "Advance": "Good Reputation (PDF)",
+     "Cost": "400",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50 Peer (PDF)"
+    },
+    {
+     "Advance": "Conciliator",
+     "Cost": "400",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Warmonger",
+     "Cost": "400",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Rival (Nobility)",
+     "Cost": "–200",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 74,
+   "kind": "advances",
+   "title": "Rank 14 Judge Advances",
+   "rows": [
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "700",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Scholastic Mastery",
+     "Cost": "500",
+     "Type": "Mastered Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Cryptological Mastery",
+     "Cost": "600",
+     "Type": "Mastered Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Heightened Reactions",
+     "Cost": "500",
+     "Type": "Paragon Talent",
+     "Prerequisites": "Ag 40, Per 40"
+    },
+    {
+     "Advance": "Heavy Weapons Expertise",
+     "Cost": "500",
+     "Type": "Paragon Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Blade Dancer",
+     "Cost": "600",
+     "Type": "Paragon Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Peer (Chartist Captains)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Good Reputation (Academics)",
+     "Cost": "400",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50 Peer (Academics)"
+    },
+    {
+     "Advance": "Member of the Tyrantine Cabal",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Rival (Chartist Captains)",
+     "Cost": "–200",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Unarmed Ascendant Mastery",
+     "Cost": "500",
+     "Type": "Paragon Talent",
+     "Prerequisites": "WS 45, Ag 45"
+    }
+   ]
+  },
+  {
+   "page": 74,
+   "kind": "advances",
+   "title": "Rank 15 Judge Advances",
+   "rows": [
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "700",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Peer (Adepta Sororitas)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Good Reputation (Chartist Captains)",
+     "Cost": "400",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50 Peer (Chartist Captains)"
+    },
+    {
+     "Advance": "Shadow Lord",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Worthy of the Calixian Elite",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Rival (Recidivist Organisation (Specific))",
+     "Cost": "–100",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Rival (Cult (Specific))",
+     "Cost": "–100",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Enemy (Recidivist Organisation (Specific))",
+     "Cost": "–200",
+     "Type": "Influence Talent",
+     "Prerequisites": "Rival (Recidivist Organisation (Specific))"
+    },
+    {
+     "Advance": "Enemy (Cult (Specific))",
+     "Cost": "–200",
+     "Type": "Influence Talent",
+     "Prerequisites": "Rival (Cult (specific))"
+    },
+    {
+     "Advance": "Enemy (Nobility)",
+     "Cost": "–400",
+     "Type": "Influence Talent",
+     "Prerequisites": "Rival (Nobility)"
+    },
+    {
+     "Advance": "Combat Sense",
+     "Cost": "700",
+     "Type": "Talent",
+     "Prerequisites": "Per 40"
+    }
+   ]
+  },
+  {
+   "page": 74,
+   "kind": "advances",
+   "title": "Rank 16 Judge Advances",
+   "rows": [
+    {
+     "Advance": "Forbidden Lore Mastery",
+     "Cost": "700",
+     "Type": "Mastered Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Peer (Planet (Specific))",
+     "Cost": "400",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Good Reputation (Adepta Sororitas)",
+     "Cost": "400",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50 Peer (Adepta Sororitas)"
+    },
+    {
+     "Advance": "Ear of the Lord Sector",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Rival (Recidivist Organisation (Specific))",
+     "Cost": "–100",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Rival (Rogue Trader)",
+     "Cost": "–200",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Enemy (Recidivist Organisation (Specific))",
+     "Cost": "–200",
+     "Type": "Influence Talent",
+     "Prerequisites": "Rival (Recidivist Organisation (Specific))"
+    },
+    {
+     "Advance": "Enemy (Chartist Captains)",
+     "Cost": "–200",
+     "Type": "Influence Talent",
+     "Prerequisites": "Rival (Chartist Captains)"
+    }
+   ]
+  },
+  {
+   "page": 76,
+   "kind": "advances",
+   "title": "Rank 9 Magos Advances",
+   "rows": [
+    {
+     "Advance": "Call of Iron",
+     "Cost": "500",
+     "Type": "Paragon Talent",
+     "Prerequisites": "Mechanicus Implants"
+    },
+    {
+     "Advance": "Driving Mastery",
+     "Cost": "500",
+     "Type": "Mastered Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Tech Lore Mastery",
+     "Cost": "500",
+     "Type": "Mastered Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Peer (Adeptus Mechanicus)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Rival (Cult (specific))",
+     "Cost": "–100",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "The Flesh Is Weak 1",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Exotic Weapon Training (Choose One)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Sound Constitution (x3)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Trade (Any) +10",
+     "Cost": "500",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Secret Tongue (Throne Agent)",
+     "Cost": "500",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 77,
+   "kind": "advances",
+   "title": "Rank 10 Magos Advances",
+   "rows": [
+    {
+     "Advance": "Basic Weapons Expertise",
+     "Cost": "500",
+     "Type": "Paragon Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Machine Spirit Empathy",
+     "Cost": "500",
+     "Type": "Paragon Talent",
+     "Prerequisites": "Int 30, Fel 30, Mechanicus Implants"
+    },
+    {
+     "Advance": "Peer (Academics)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Workers)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Planet (specific))",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Good Reputation (Adeptus Mechanicus)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Military)"
+    },
+    {
+     "Advance": "Rival (Ecclesiarchy)",
+     "Cost": "–300",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "The Flesh Is Weak 2",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "The Flesh Is Weak I"
+    },
+    {
+     "Advance": "Heavy Weapon Training (Choose One)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Sound Constitution (x3)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Trade (Any) +20",
+     "Cost": "500",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Machinator Array",
+     "Cost": "1000",
+     "Type": "Talent",
+     "Prerequisites": ""
+    }
+   ]
+  },
+  {
+   "page": 77,
+   "kind": "advances",
+   "title": "Rank 11 Magos Advances",
+   "rows": [
+    {
+     "Advance": "Electro Illumination",
+     "Cost": "500",
+     "Type": "Paragon Talent",
+     "Prerequisites": "Mechanicus Implants"
+    },
+    {
+     "Advance": "Voice of the Omnissiah",
+     "Cost": "500",
+     "Type": "Paragon Talent",
+     "Prerequisites": "Mechanicus Implants"
+    },
+    {
+     "Advance": "Observation Mastery",
+     "Cost": "700",
+     "Type": "Mastered Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Ally of the Departmento Munitorum",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Conciliator",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Peer (Enforcers)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Hivers)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Government)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Imperial Navy)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (PDF)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Rival (Adepta Sororitas)",
+     "Cost": "–300",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Enemy (Cult (specific))",
+     "Cost": "–200",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "The Flesh Is Weak 3",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "The Flesh Is Weak 2"
+    }
+   ]
+  },
+  {
+   "page": 77,
+   "kind": "advances",
+   "title": "Rank 12 Magos Advances",
+   "rows": [
+    {
+     "Advance": "Conditioned Intellect",
+     "Cost": "500",
+     "Type": "Paragon Talent",
+     "Prerequisites": "Int 40"
+    },
+    {
+     "Advance": "Mental Aegis",
+     "Cost": "500",
+     "Type": "Paragon Talent",
+     "Prerequisites": "WP 50"
+    },
+    {
+     "Advance": "Soul of Stone",
+     "Cost": "500",
+     "Type": "Paragin Talent",
+     "Prerequisites": "WP 40"
+    },
+    {
+     "Advance": "Forbidden Lore Mastery",
+     "Cost": "500",
+     "Type": "Mastered Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Warmonger",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Favoured by Fate",
+     "Cost": "700",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Peer (Adeptus Arbites)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Adeptus Titanicus)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Administratum)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Imperial Guard)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Recidivist Organisation (specific))",
+     "Cost": "800",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Good Reputation (Enforcers)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Enforcers)"
+    },
+    {
+     "Advance": "Good Reputation (Hivers)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Hivers)"
+    },
+    {
+     "Advance": "Good Reputation (Academics)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Academics)"
+    },
+    {
+     "Advance": "Good Reputation (Workers)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Workers)"
+    },
+    {
+     "Advance": "Good Reputation (Planet (specific))",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Planet (specific))"
+    },
+    {
+     "Advance": "Enemy (Ecclesiarchy)",
+     "Cost": "–300",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Enhanced Bionic Frame",
+     "Cost": "1000",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "The Flesh Is Weak 4",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "The Flesh Is Weak 3"
+    }
+   ]
+  },
+  {
+   "page": 78,
+   "kind": "advances",
+   "title": "Rank 13 Magos Advances",
+   "rows": [
+    {
+     "Advance": "Exemplar of Metal",
+     "Cost": "1000",
+     "Type": "Paragon Talent",
+     "Prerequisites": "Mechanicus Implants"
+    },
+    {
+     "Advance": "Melee Weapon Expertise",
+     "Cost": "500",
+     "Type": "Paragon Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Piloting Mastery",
+     "Cost": "500",
+     "Type": "Mastered Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Peer (Astropaths)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Adeptus Astartes)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Good Reputation (Government)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Government)"
+    },
+    {
+     "Advance": "Good Reputation (Imperial Navy)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Imperial Navy)"
+    },
+    {
+     "Advance": "Good Reputation (PDF)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (PDF)"
+    },
+    {
+     "Advance": "Enemy (Adepta Sororitas)",
+     "Cost": "–300",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 78,
+   "kind": "advances",
+   "title": "Rank 14 Magos Advances",
+   "rows": [
+    {
+     "Advance": "Gravitic Levitation",
+     "Cost": "500",
+     "Type": "Paragon Talent",
+     "Prerequisites": "Mechanicus Implants"
+    },
+    {
+     "Advance": "Revolutionary",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Peer (Cult (specific))",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Inquisition)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Navigators)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Void Born)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Good Reputation (Adeptus Arbites)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Adeptus Arbites)"
+    },
+    {
+     "Advance": "Good Reputation (Adeptus Titanicus)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Adeptus Titanicus)"
+    },
+    {
+     "Advance": "Good Reputation (Administratum)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Administratum)"
+    },
+    {
+     "Advance": "Good Reputation (Imperial Guard)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Imperial Guard)"
+    },
+    {
+     "Advance": "Sturdy",
+     "Cost": "1000",
+     "Type": "Trait",
+     "Prerequisites": "Exemplar of Metal"
+    },
+    {
+     "Advance": "Heavy Weapons Expertise",
+     "Cost": "1000",
+     "Type": "Paragon Talent",
+     "Prerequisites": ""
+    }
+   ]
+  },
+  {
+   "page": 78,
+   "kind": "advances",
+   "title": "Rank 15 Magos Advances",
+   "rows": [
+    {
+     "Advance": "Purity of the Machine",
+     "Cost": "500",
+     "Type": "Paragon Talent",
+     "Prerequisites": "Mechanicus Implant"
+    },
+    {
+     "Advance": "Cryptological Mastery",
+     "Cost": "500",
+     "Type": "Mastered Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Member of the Tyrantine Cabal",
+     "Cost": "800",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Peer (Chartist Captains)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Good Reputation (Astropaths)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Astropaths)"
+    },
+    {
+     "Advance": "Good Reputation (Adeptus Astartes)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Adeptus Astartes)"
+    },
+    {
+     "Advance": "Good Reputation (Recidivist Organisation (specific))",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Recidivist Organisation (specific))"
+    },
+    {
+     "Advance": "Armour Plating",
+     "Cost": "1000",
+     "Type": "Trait",
+     "Prerequisites": "Machine Trait"
+    },
+    {
+     "Advance": "Unnatural Toughness (x2)",
+     "Cost": "2000",
+     "Type": "Trait",
+     "Prerequisites": "Exemplar of Metal"
+    },
+    {
+     "Advance": "Unnatural Intelligence (x2)",
+     "Cost": "1000",
+     "Type": "Trait",
+     "Prerequisites": ""
+    }
+   ]
+  },
+  {
+   "page": 78,
+   "kind": "advances",
+   "title": "Rank 16 Magos Advances",
+   "rows": [
+    {
+     "Advance": "Indomitable Fortitude",
+     "Cost": "500",
+     "Type": "Paragon Talent",
+     "Prerequisites": "T 40, WP 40"
+    },
+    {
+     "Advance": "Mnemonic Purging",
+     "Cost": "500",
+     "Type": "Other Talent",
+     "Prerequisites": "Int 45, WP 45"
+    },
+    {
+     "Advance": "Watched From On High",
+     "Cost": "800",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Oath Bonded to the Angels of Death",
+     "Cost": "800",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Peer (Rogue Trader)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Good Reputation (Cult (specific))",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Cult (specific))"
+    },
+    {
+     "Advance": "Good Reputation (Inquisition)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Inquisition)"
+    },
+    {
+     "Advance": "Good Reputation (Navigators)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Navigators)"
+    },
+    {
+     "Advance": "Good Reputation (Void Born)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Void Born)"
+    },
+    {
+     "Advance": "Hoverer (6)",
+     "Cost": "2000",
+     "Type": "Trait",
+     "Prerequisites": "Gravitic Levitation"
+    },
+    {
+     "Advance": "Unnatural Strength (x2)",
+     "Cost": "2000",
+     "Type": "Trait",
+     "Prerequisites": "Exemplar of Metal"
+    }
+   ]
+  },
+  {
+   "page": 80,
+   "kind": "advances",
+   "title": "Rank 9 Primaris Psyker Advances",
+   "rows": [
+    {
+     "Advance": "Dodge +20",
+     "Cost": "700",
+     "Type": "Skill",
+     "Prerequisites": "Dodge +10"
+    },
+    {
+     "Advance": "Ascended Psychic Power",
+     "Cost": "1,000",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Warp Lore Mastery",
+     "Cost": "400",
+     "Type": "Mastered Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Melee Weapon Expertise",
+     "Cost": "400",
+     "Type": "Paragon Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Peer (Astropaths)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Inquisition)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Revolutionary",
+     "Cost": "800",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Rival (Ecclesiarchy)",
+     "Cost": "–200",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Rival (Adepta Sororitas)",
+     "Cost": "–200",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Exotic Weapon Training (Choose One)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Secret Tongue (Throne Agent)",
+     "Cost": "500",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 81,
+   "kind": "advances",
+   "title": "Rank 10 Primaris Psyker Advances",
+   "rows": [
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "700",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Psy Rating +1",
+     "Cost": "800",
+     "Type": "Talent",
+     "Prerequisites": "Psy Rating 1+"
+    },
+    {
+     "Advance": "Forbidden Lore Mastery",
+     "Cost": "400",
+     "Type": "Mastered Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Pistol Expertise",
+     "Cost": "400",
+     "Type": "Paragon Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Conditioned Intellect",
+     "Cost": "500",
+     "Type": "Paragon Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Peer (Navigators)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Administratum)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Good Reputation (Astropaths)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50 Peer (Astropaths)"
+    },
+    {
+     "Advance": "Sleeper Agent",
+     "Cost": "800",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Good Reputation (Inquisition)",
+     "Cost": "400",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50 Peer (Inquisition)"
+    },
+    {
+     "Advance": "Rival (Cult (Specific))",
+     "Cost": "–200",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Enemy (Adepta Sororitas)",
+     "Cost": "–400",
+     "Type": "Influence Talent",
+     "Prerequisites": "Rival (Adepta Sororitas)"
+    }
+   ]
+  },
+  {
+   "page": 81,
+   "kind": "advances",
+   "title": "Rank 11 Primaris Psyker Advances",
+   "rows": [
+    {
+     "Advance": "Ascended Psychic Power",
+     "Cost": "1,000",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Observation Mastery",
+     "Cost": "400",
+     "Type": "Mastered Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Soul of Stone",
+     "Cost": "400",
+     "Type": "Paragon Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Peer (Cults (Specific))",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Academics)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Good Reputation (Navigators)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50 Peer (Navigators)"
+    },
+    {
+     "Advance": "Good Reputation (Administratum)",
+     "Cost": "400",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50 Peer (Administratum)"
+    },
+    {
+     "Advance": "Member of the Tyrantine Cabal",
+     "Cost": "400",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Rival (Recidivist Organisation (Specific))",
+     "Cost": "–200",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Rival (Underworld)",
+     "Cost": "–200",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Enemy (Ecclesiarchy)",
+     "Cost": "–400",
+     "Type": "Influence Talent",
+     "Prerequisites": "Rival (Ecclesiarchy)"
+    }
+   ]
+  },
+  {
+   "page": 81,
+   "kind": "advances",
+   "title": "Rank 12 Primaris Psyker Advances",
+   "rows": [
+    {
+     "Advance": "Psy Rating +1",
+     "Cost": "800",
+     "Type": "Talent",
+     "Prerequisites": "Psy Rating 1+"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "800",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Investigation Mastery",
+     "Cost": "500",
+     "Type": "Mastered Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Decadent Mastery",
+     "Cost": "500",
+     "Type": "Mastered Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Hidden Cultist",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Hidden Cultist",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Peer (Void Born)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Middle Class)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Government)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Imperial Guard)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Military)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Nobility)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Sleeper Agent",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Pious Observation",
+     "Cost": "800",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Good Reputation (Academics)",
+     "Cost": "400",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50 Peer (Academics)"
+    },
+    {
+     "Advance": "Rival (Middle Class)",
+     "Cost": "–200",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Enemy (Cult (Specific))",
+     "Cost": "–300",
+     "Type": "Influence Talent",
+     "Prerequisites": "Rival (Cult (Specific))"
+    }
+   ]
+  },
+  {
+   "page": 82,
+   "kind": "advances",
+   "title": "Rank 13 Primaris Psyker Advances",
+   "rows": [
+    {
+     "Advance": "Ascended Psychic Power",
+     "Cost": "1,500",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Scholastic Mastery",
+     "Cost": "500",
+     "Type": "Mastered Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Heightened Reactions",
+     "Cost": "500",
+     "Type": "Paragon Talent",
+     "Prerequisites": "Ag 40, Per 40"
+    },
+    {
+     "Advance": "Good Reputation (Military)",
+     "Cost": "800",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50 Peer (Academics)"
+    },
+    {
+     "Advance": "Good Reputation (Nobility)",
+     "Cost": "800",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50 Peer (Nobility)"
+    },
+    {
+     "Advance": "Ally of the Departmento Munitorum",
+     "Cost": "400",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Rival (Cult (Specific))",
+     "Cost": "–200",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Enemy (Recidivist Organisation (Specific))",
+     "Cost": "–300",
+     "Type": "Influence Talent",
+     "Prerequisites": "Rival (Recidivist Organisation (Specific))"
+    }
+   ]
+  },
+  {
+   "page": 82,
+   "kind": "advances",
+   "title": "Rank 14 Primaris Psyker Advances",
+   "rows": [
+    {
+     "Advance": "Psy Rating +1",
+     "Cost": "800",
+     "Type": "Talent",
+     "Prerequisites": "Psy Rating 1+"
+    },
+    {
+     "Advance": "Storm of Blows",
+     "Cost": "400",
+     "Type": "Paragon Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Peer (Adeptus Arbites)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Cults (Specific))",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Imperial Navy)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Sleeper Agent",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Good Reputation (Government)",
+     "Cost": "400",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50 Peer (Government)"
+    },
+    {
+     "Advance": "Good Reputation (Void Born)",
+     "Cost": "400",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50 Peer (Void Born)"
+    },
+    {
+     "Advance": "Lord of Domains",
+     "Cost": "400",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Enemy (Adeptus Arbites)",
+     "Cost": "–300",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Enemy (Enforcers)",
+     "Cost": "–300",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Unnatural Willpower (x2)",
+     "Cost": "1000",
+     "Type": "Trait",
+     "Prerequisites": ""
+    }
+   ]
+  },
+  {
+   "page": 82,
+   "kind": "advances",
+   "title": "Rank 15 Primaris Psyker Advances",
+   "rows": [
+    {
+     "Advance": "Ascended Psychic Power",
+     "Cost": "1,500",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Blade Dancer",
+     "Cost": "500",
+     "Type": "Paragon Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Hidden Cultist",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Peer (Chartist Captains)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (PDF)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Rogue Trader)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Good Reputation (Imperial Navy)",
+     "Cost": "400",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50 Peer (Imperial Navy)"
+    },
+    {
+     "Advance": "Worthy of the Calixian Elite",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Rival (Cult (Specific))",
+     "Cost": "–200",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Enemy (Government)",
+     "Cost": "–300",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 82,
+   "kind": "advances",
+   "title": "Rank 16 Primaris Psyker Advances",
+   "rows": [
+    {
+     "Advance": "Psy Rating +1",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Psy Rating 1+"
+    },
+    {
+     "Advance": "Heroic Leader",
+     "Cost": "500",
+     "Type": "Paragon Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Indomitable Fortitude",
+     "Cost": "600",
+     "Type": "Paragon Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Sleeper Agent",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Good Reputation (PDF)",
+     "Cost": "400",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50 Peer (PDF)"
+    },
+    {
+     "Advance": "Good Reputation (Chartist Captains)",
+     "Cost": "400",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50 Peer (Chartist Captains)"
+    },
+    {
+     "Advance": "Good Reputation (Rogue Trader)",
+     "Cost": "400",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50 Peer (Rogue Trader)"
+    },
+    {
+     "Advance": "Rival (Recidivist Organisation (Specific))",
+     "Cost": "–200",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Enemy (Cult (Specific))",
+     "Cost": "–300",
+     "Type": "Influence Talent",
+     "Prerequisites": "Rival (Cult (Specific))"
+    },
+    {
+     "Advance": "Enemy (Adeptus Astartes)",
+     "Cost": "–500",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Enemy (Officio Assassinorum)",
+     "Cost": "–500",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Unnatural Willpower (x3)",
+     "Cost": "2000",
+     "Type": "Trait",
+     "Prerequisites": ""
+    }
+   ]
+  },
+  {
+   "page": 84,
+   "kind": "advances",
+   "title": "Rank 9 Sage Advances",
+   "rows": [
+    {
+     "Advance": "Conditioned Intellect",
+     "Cost": "500",
+     "Type": "Paragon Talent",
+     "Prerequisites": "Int 40"
+    },
+    {
+     "Advance": "Common Lore Mastery",
+     "Cost": "500",
+     "Type": "Mastered Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Linguistic Mastery",
+     "Cost": "500",
+     "Type": "Mastered Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Wide Correspondence",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Peer (Government)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Unnatural Intelligence (x2)",
+     "Cost": "1000",
+     "Type": "Trait",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Exotic Weapon Training (Choose One)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Combat Formation",
+     "Cost": "800",
+     "Type": "Talent",
+     "Prerequisites": "Int 40"
+    },
+    {
+     "Advance": "Polyglot",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Secret Tongue (Throne Agent)",
+     "Cost": "500",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 85,
+   "kind": "advances",
+   "title": "Rank 10 Sage Advances",
+   "rows": [
+    {
+     "Advance": "Commerce Mastery",
+     "Cost": "500",
+     "Type": "Mastered Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Forbidden Lore Mastery",
+     "Cost": "500",
+     "Type": "Mastered Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Scholastic Mastery",
+     "Cost": "500",
+     "Type": "Mastered Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Peer (Military)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Administratum)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Pistol Expertise",
+     "Cost": "500",
+     "Type": "Paragon Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Mental Aegis",
+     "Cost": "1000",
+     "Type": "Paragon Talent",
+     "Prerequisites": "WP 50"
+    },
+    {
+     "Advance": "Infused Knowledge",
+     "Cost": "700",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Favoured by Fate",
+     "Cost": "1000",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 85,
+   "kind": "advances",
+   "title": "Rank 11 Sage Advances",
+   "rows": [
+    {
+     "Advance": "Cryptological Mastery",
+     "Cost": "500",
+     "Type": "Mastered Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Driving Mastery",
+     "Cost": "700",
+     "Type": "Mastered Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Pious Observation",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Peer (Enforcers)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (PDF)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Adeptus Mechanicus)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Planet (specific))",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Good Reputation (Government)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Government)"
+    },
+    {
+     "Advance": "Soul of Stone",
+     "Cost": "1000",
+     "Type": "Paragon Talent",
+     "Prerequisites": "WP 40"
+    },
+    {
+     "Advance": "Favoured by Fate",
+     "Cost": "1000",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 85,
+   "kind": "advances",
+   "title": "Rank 12 Sage Advances",
+   "rows": [
+    {
+     "Advance": "Basic Weapons Expertise",
+     "Cost": "800",
+     "Type": "Paragon Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Tech Lore Mastery",
+     "Cost": "500",
+     "Type": "Mastered Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Mnemonic Purging",
+     "Cost": "500",
+     "Type": "Other Talent",
+     "Prerequisites": "Int 45, WP 45"
+    },
+    {
+     "Advance": "Peer (Adeptus Arbites)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Imperial Guard)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Imperial Navy)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Astropaths)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Good Reputation (Military)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Military)"
+    },
+    {
+     "Advance": "Good Reputation (Administratum)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Administratum)"
+    },
+    {
+     "Advance": "Favoured by Fate",
+     "Cost": "1000",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 85,
+   "kind": "advances",
+   "title": "Rank 13 Sage Advances",
+   "rows": [
+    {
+     "Advance": "Shadow Lord",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Lord of Domains",
+     "Cost": "800",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Peer (Adeptus Astartes)",
+     "Cost": "800",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Ecclesiarchy)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Inquisition)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Good Reputation (Middle Class)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Middle Class)"
+    },
+    {
+     "Advance": "Good Reputation (Enforcers)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Enforcers)"
+    },
+    {
+     "Advance": "Good Reputation (PDF)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (PDF)"
+    },
+    {
+     "Advance": "Good Reputation (Adeptus Mechanicus)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Adeptus Mechanicus)"
+    },
+    {
+     "Advance": "Good Reputation (Planet (specific))",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Planet (specific))"
+    }
+   ]
+  },
+  {
+   "page": 86,
+   "kind": "advances",
+   "title": "Rank 14 Sage Advances",
+   "rows": [
+    {
+     "Advance": "Revolutionary",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Ally of the Departmento Munitorum",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Favoured by Fate",
+     "Cost": "700",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Peer (Adepta Sororitas)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Nobility)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Void Born)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Rival (Ecclesiarchy)",
+     "Cost": "–200",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Good Reputation (Adeptus Arbites)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Adeptus Arbites)"
+    },
+    {
+     "Advance": "Good Reputation (Imperial Guard)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Imperial Guard)"
+    },
+    {
+     "Advance": "Good Reputation (Imperial Navy)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Imperial Navy)"
+    },
+    {
+     "Advance": "Good Reputation (Astropaths)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Astropaths)"
+    }
+   ]
+  },
+  {
+   "page": 86,
+   "kind": "advances",
+   "title": "Rank 15 Sage Advances",
+   "rows": [
+    {
+     "Advance": "Observation Mastery",
+     "Cost": "500",
+     "Type": "Mastered Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Worthy of the Calixian Elite",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Member of the Tyrantine Cabal",
+     "Cost": "800",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Peer (Chartist Captains)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Cult (specific))",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Navigators)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Rival (Administratum)",
+     "Cost": "–100",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Good Reputation (Adeptus Astartes)",
+     "Cost": "800",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Adeptus Astartes)"
+    },
+    {
+     "Advance": "Good Reputation (Ecclesiarchy)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Ecclesiarchy)"
+    },
+    {
+     "Advance": "Good Reputation (Inquisition)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Inquisition)"
+    },
+    {
+     "Advance": "Unnatural Intelligence (x3)",
+     "Cost": "2000",
+     "Type": "Trait",
+     "Prerequisites": "Unnatural Intelligence (x2)"
+    }
+   ]
+  },
+  {
+   "page": 86,
+   "kind": "advances",
+   "title": "Rank 16 Sage Advances",
+   "rows": [
+    {
+     "Advance": "The Ear of the Lord Sector",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Watched From On High",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Peer (Adeptus Titanicus)",
+     "Cost": "800",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Rival (Academics)",
+     "Cost": "–100",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Rival (Inquisition)",
+     "Cost": "–200",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Good Reputation (Adepta Sororitas)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Adepta Sororitas)"
+    },
+    {
+     "Advance": "Good Reputation (Nobility)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Nobility)"
+    },
+    {
+     "Advance": "Good Reputation (Void Born)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Void Born)"
+    },
+    {
+     "Advance": "Enemy (Ecclesiarchy)",
+     "Cost": "–200",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Unnatural Intelligence (x4)",
+     "Cost": "3000",
+     "Type": "Trait",
+     "Prerequisites": "Unnatural Intelligence (x3)"
+    },
+    {
+     "Advance": "Favoured by Fate",
+     "Cost": "1000",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 88,
+   "kind": "advances",
+   "title": "Rank 9 Storm Trooper Advances",
+   "rows": [
+    {
+     "Advance": "Awareness +10",
+     "Cost": "700",
+     "Type": "Skill",
+     "Prerequisites": "Awareness"
+    },
+    {
+     "Advance": "Chem Use +10",
+     "Cost": "700",
+     "Type": "Skill",
+     "Prerequisites": "Chem Use"
+    },
+    {
+     "Advance": "Command +10",
+     "Cost": "700",
+     "Type": "Skill",
+     "Prerequisites": "Command"
+    },
+    {
+     "Advance": "Concealment +10",
+     "Cost": "700",
+     "Type": "Skill",
+     "Prerequisites": "Concealment"
+    },
+    {
+     "Advance": "Interrogation +10",
+     "Cost": "700",
+     "Type": "Skill",
+     "Prerequisites": "Interrogation"
+    },
+    {
+     "Advance": "Intimidation +10",
+     "Cost": "700",
+     "Type": "Skill",
+     "Prerequisites": "Intimidation"
+    },
+    {
+     "Advance": "Silent Move +10",
+     "Cost": "700",
+     "Type": "Skill",
+     "Prerequisites": "Silent Move"
+    },
+    {
+     "Advance": "Swift Attack",
+     "Cost": "700",
+     "Type": "Talent",
+     "Prerequisites": "WS 35"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "700",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Athletic Mastery",
+     "Cost": "500",
+     "Type": "Mastered Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Fieldcraft Mastery",
+     "Cost": "500",
+     "Type": "Mastered Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Pistol Expertise",
+     "Cost": "500",
+     "Type": "Paragon Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Basic Weapon Expertise",
+     "Cost": "500",
+     "Type": "Paragon Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Peer (Imperial Guard)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Exotic Weapon Training (Choose One)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Strong Minded",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WP 30, Resistance (Psychic Powers)"
+    },
+    {
+     "Advance": "Secret Tongue (Throne Agent)",
+     "Cost": "500",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 89,
+   "kind": "advances",
+   "title": "Rank 10 Storm Trooper Advances",
+   "rows": [
+    {
+     "Advance": "Awareness +20",
+     "Cost": "700",
+     "Type": "Skill",
+     "Prerequisites": "Awareness +10"
+    },
+    {
+     "Advance": "Chem Use +20",
+     "Cost": "700",
+     "Type": "Skill",
+     "Prerequisites": "Chem Use +10"
+    },
+    {
+     "Advance": "Command +20",
+     "Cost": "700",
+     "Type": "Skill",
+     "Prerequisites": "Command +10"
+    },
+    {
+     "Advance": "Concealment +20",
+     "Cost": "700",
+     "Type": "Skill",
+     "Prerequisites": "Concealment +10"
+    },
+    {
+     "Advance": "Interrogation +20",
+     "Cost": "700",
+     "Type": "Skill",
+     "Prerequisites": "Interrogation +10"
+    },
+    {
+     "Advance": "Intimidation +20",
+     "Cost": "700",
+     "Type": "Skill",
+     "Prerequisites": "Intimidation +10"
+    },
+    {
+     "Advance": "Silent Move +20",
+     "Cost": "700",
+     "Type": "Skill",
+     "Prerequisites": "Silent Move +10"
+    },
+    {
+     "Advance": "Lightning Attack",
+     "Cost": "700",
+     "Type": "Talent",
+     "Prerequisites": "Swift Attack"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "700",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Driving Mastery",
+     "Cost": "400",
+     "Type": "Mastered Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Heavy Weapon Expertise",
+     "Cost": "700",
+     "Type": "Paragon Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Melee Weapon Expertise",
+     "Cost": "700",
+     "Type": "Paragon Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Peerless Marksman",
+     "Cost": "700",
+     "Type": "Paragon Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Good Reputation (Imperial Guard)",
+     "Cost": "400",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50 Peer (Imperial Guard)"
+    }
+   ]
+  },
+  {
+   "page": 89,
+   "kind": "advances",
+   "title": "Rank 11 Storm Trooper Advances",
+   "rows": [
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "700",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Talented (Command)",
+     "Cost": "700",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Talented (Intimidate)",
+     "Cost": "700",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Stealth Mastery",
+     "Cost": "400",
+     "Type": "Mastered Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Tech Lore Mastery",
+     "Cost": "700",
+     "Type": "Mastered Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Berserker",
+     "Cost": "700",
+     "Type": "Paragon Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Indomitable Fortitude",
+     "Cost": "700",
+     "Type": "Paragon Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Peer (Death Worlders)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Feral Worlders)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (PDF)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Rival (Enforcers)",
+     "Cost": "–200",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 89,
+   "kind": "advances",
+   "title": "Rank 12 Storm Trooper Advances",
+   "rows": [
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "700",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Observation Mastery",
+     "Cost": "400",
+     "Type": "Mastered Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Piloting Mastery",
+     "Cost": "400",
+     "Type": "Mastered Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Death Blow",
+     "Cost": "500",
+     "Type": "Paragon Talent",
+     "Prerequisites": "WS 50, S 40"
+    },
+    {
+     "Advance": "Storm of Blows",
+     "Cost": "500",
+     "Type": "Paragon Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Soul of Stone",
+     "Cost": "600",
+     "Type": "Paragon Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Peer (Imperial Navy)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Military)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Void Born)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Good Reputation (PDF)",
+     "Cost": "400",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50 Peer (PDF)"
+    },
+    {
+     "Advance": "Good Reputation (Death Worlders)",
+     "Cost": "400",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50 Peer (Death Worlders)"
+    },
+    {
+     "Advance": "Unarmed Warrior",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WS 35, Ag 35"
+    }
+   ]
+  },
+  {
+   "page": 90,
+   "kind": "advances",
+   "title": "Rank 13 Storm Trooper Advances",
+   "rows": [
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "700",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Decadent Mastery",
+     "Cost": "500",
+     "Type": "Mastered Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Heroic Leadership",
+     "Cost": "600",
+     "Type": "Paragon Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Peer (Inquisition)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Planet (Specific))",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Good Reputation (Feral Worlders)",
+     "Cost": "400",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50 Peer (Feral Worlders)"
+    },
+    {
+     "Advance": "Good Reputation (Military)",
+     "Cost": "400",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50 Peer (Imperial Guard)"
+    },
+    {
+     "Advance": "Renowned Warrior",
+     "Cost": "1000",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Rival (Recidivist Organisation (Specific))",
+     "Cost": "–200",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Rival (Cult (Specific))",
+     "Cost": "–200",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Rival (Planet (Specific))",
+     "Cost": "–300",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Combat Formation",
+     "Cost": "700",
+     "Type": "Talent",
+     "Prerequisites": "Int 40"
+    },
+    {
+     "Advance": "Guardian",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Ag 40"
+    },
+    {
+     "Advance": "Target Selection",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "BS 40"
+    }
+   ]
+  },
+  {
+   "page": 90,
+   "kind": "advances",
+   "title": "Rank 14 Storm Trooper Advances",
+   "rows": [
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "700",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Common Lore Mastery",
+     "Cost": "500",
+     "Type": "Mastered Skills",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Gunfighter Saint",
+     "Cost": "500",
+     "Type": "Paragon Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Peer (Adeptus Mechanicus)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Adeptus Arbites)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Good Reputation (Imperial Navy)",
+     "Cost": "400",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50 Peer (Imperial Navy)"
+    },
+    {
+     "Advance": "Good Reputation (Void Born)",
+     "Cost": "400",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50 Peer (Void Born)"
+    },
+    {
+     "Advance": "Good Reputation (Inquisition)",
+     "Cost": "400",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50 Peer (Inquisition)"
+    },
+    {
+     "Advance": "Enemy (Recidivist Organisation (Specific))",
+     "Cost": "–300",
+     "Type": "Influence Talent",
+     "Prerequisites": "Rival (Recidivist (Specific))"
+    },
+    {
+     "Advance": "Unarmed Master",
+     "Cost": "700",
+     "Type": "Talent",
+     "Prerequisites": "WS 45, Ag 45, Unarmed Warrior"
+    }
+   ]
+  },
+  {
+   "page": 90,
+   "kind": "advances",
+   "title": "Rank 15 Storm Trooper Advances",
+   "rows": [
+    {
+     "Advance": "Investigation Mastery",
+     "Cost": "600",
+     "Type": "Mastered Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Transcendent Hate",
+     "Cost": "600",
+     "Type": "Paragon Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Peer (Adepta Sororitas)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Rival (Cult (Specific))",
+     "Cost": "–200",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Enemy (Cult (Specific))",
+     "Cost": "–400",
+     "Type": "Influence Talent",
+     "Prerequisites": "Rival (Cult (Specific)"
+    },
+    {
+     "Advance": "Enemy (Planet (Specific))",
+     "Cost": "–500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Rival (Planet (Specific)"
+    },
+    {
+     "Advance": "Member of the Tyrantine Cabal",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Sound Constitution (x3)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Exotic Weapon Training (Choose One)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Unarmed Ascendant Mastery",
+     "Cost": "600",
+     "Type": "Paragon Talent",
+     "Prerequisites": "WS 45, Ag 45"
+    }
+   ]
+  },
+  {
+   "page": 90,
+   "kind": "advances",
+   "title": "Rank 16 Storm Trooper Advances",
+   "rows": [
+    {
+     "Advance": "Peer (Adeptus Titanicus)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Adeptus Astartes)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Good Reputation (Adepta Sororitas)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50 Peer (Adepta Sororitas)"
+    },
+    {
+     "Advance": "Good Reputation (Adeptus Arbites)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50 Peer (Adeptus Arbites)"
+    },
+    {
+     "Advance": "Watched from On High",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Rival (Recidivist Organisation (Specific))",
+     "Cost": "–200",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Enemy (Cult (Specific))",
+     "Cost": "–400",
+     "Type": "Influence Talent",
+     "Prerequisites": "Rival (Cult (Specific)"
+    },
+    {
+     "Advance": "Favoured by Fate",
+     "Cost": "1000",
+     "Type": "Talent",
+     "Prerequisites": ""
+    }
+   ]
+  },
+  {
+   "page": 93,
+   "kind": "advances",
+   "title": "Rank 9 Vindicare Assassin Advances",
+   "rows": [
+    {
+     "Advance": "Forbidden Lore (Inquisition)",
+     "Cost": "500",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Forbidden Lore (Officio Assassinorum)",
+     "Cost": "500",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Secret Tongue (Throne Agent)",
+     "Cost": "500",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Scholastic Lore (Tactica Imperialis)",
+     "Cost": "500",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Speak Language (High Gothic)",
+     "Cost": "500",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Athletic Mastery",
+     "Cost": "800",
+     "Type": "Mastered Skills",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Fearless",
+     "Cost": "700",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "700",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Basic Weapons Expertise",
+     "Cost": "800",
+     "Type": "Paragon Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Pistol Expertise",
+     "Cost": "800",
+     "Type": "Paragon Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Peerless Marksman",
+     "Cost": "800",
+     "Type": "Paragon Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Unnatural Agility (x2)",
+     "Cost": "1000",
+     "Type": "Trait",
+     "Prerequisites": ""
+    }
+   ]
+  },
+  {
+   "page": 93,
+   "kind": "advances",
+   "title": "Rank 10 Vindicare Assassin Advances",
+   "rows": [
+    {
+     "Advance": "Ciphers (Throne Agent)",
+     "Cost": "500",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Scholastic Lore (Chymistry) +10",
+     "Cost": "700",
+     "Type": "Skill",
+     "Prerequisites": "Scholastic Lore (Chymistry)"
+    },
+    {
+     "Advance": "Scholastic Lore (Judgement)",
+     "Cost": "700",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Scholastic Lore (Tactica Imperialis) +10",
+     "Cost": "700",
+     "Type": "Skill",
+     "Prerequisites": "Scholastic Lore (Tactica Imperialis)"
+    },
+    {
+     "Advance": "Stealth Mastery",
+     "Cost": "800",
+     "Type": "Mastered Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Unarmed Warrior",
+     "Cost": "800",
+     "Type": "Talent",
+     "Prerequisites": "WS 35, Ag 35"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "700",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Target Selection",
+     "Cost": "400",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Heightened Reactions",
+     "Cost": "800",
+     "Type": "Paragon Talent",
+     "Prerequisites": "Ag 40, Per 40"
+    },
+    {
+     "Advance": "Mnemonic Purging",
+     "Cost": "400",
+     "Type": "Special Talent",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 93,
+   "kind": "advances",
+   "title": "Rank 11 Vindicare Assassin Advances",
+   "rows": [
+    {
+     "Advance": "Scholastic Lore (Judgement) +10",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Scholastic Lore (Judgement)"
+    },
+    {
+     "Advance": "Scholastic Lore (Tactica Imperialis) +20",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Scholastic Lore (Tactica Imperialis) +10"
+    },
+    {
+     "Advance": "Sleight of Hand +20",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Sleight of Hand +10"
+    },
+    {
+     "Advance": "Perfect Shot",
+     "Cost": "400",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "700",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Talented (Concealment)",
+     "Cost": "700",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Talented (Tracking)",
+     "Cost": "700",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Unnatural Toughness (x2)",
+     "Cost": "2000",
+     "Type": "Trait",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 93,
+   "kind": "advances",
+   "title": "Rank 12 Vindicare Assassin Advances",
+   "rows": [
+    {
+     "Advance": "Forbidden Lore (Officio Assassinorum) +10",
+     "Cost": "800",
+     "Type": "Skill",
+     "Prerequisites": "Forbidden Lore (Officio Assassinorum)"
+    },
+    {
+     "Advance": "Scholastic Lore (Imperial Creed)",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Observation Mastery",
+     "Cost": "500",
+     "Type": "Mastered Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Autosanguine",
+     "Cost": "700",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Exotic Weapon Training (Choose One)",
+     "Cost": "700",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Resistance (Psychic Powers)",
+     "Cost": "700",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "700",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Talented (Acrobatics)",
+     "Cost": "700",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Unnatural Strength (x2)",
+     "Cost": "1000",
+     "Type": "Trait",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 94,
+   "kind": "advances",
+   "title": "Rank 13 Vindicare Assassin Advances",
+   "rows": [
+    {
+     "Advance": "Forbidden Lore (Inquisition) +10",
+     "Cost": "500",
+     "Type": "Skill",
+     "Prerequisites": "Forbidden Lore (Inquisition)"
+    },
+    {
+     "Advance": "Pilot (Military Craft) +20",
+     "Cost": "700",
+     "Type": "Skill",
+     "Prerequisites": "Pilot (Military Craft) +10"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "700",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Talented (Silent Move)",
+     "Cost": "700",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Unarmed Master",
+     "Cost": "800",
+     "Type": "Talent",
+     "Prerequisites": "WS 45, Ag 40, Unarmed Warrior"
+    },
+    {
+     "Advance": "Unassailable Grace",
+     "Cost": "800",
+     "Type": "Paragon Talent",
+     "Prerequisites": "Agility 50, Dodge"
+    },
+    {
+     "Advance": "Combat Formation",
+     "Cost": "1000",
+     "Type": "Talent",
+     "Prerequisites": "Int 40"
+    },
+    {
+     "Advance": "Infused Knowledge",
+     "Cost": "1000",
+     "Type": "Talent",
+     "Prerequisites": "Int 40"
+    }
+   ]
+  },
+  {
+   "page": 94,
+   "kind": "advances",
+   "title": "Rank 14 Vindicare Assassin Advances",
+   "rows": [
+    {
+     "Advance": "Forbidden Lore (Inquisition) +20",
+     "Cost": "700",
+     "Type": "Skill",
+     "Prerequisites": "Forbidden Lore (Inquisition) +10"
+    },
+    {
+     "Advance": "Scholastic Lore (Chymistry) +20",
+     "Cost": "700",
+     "Type": "Skill",
+     "Prerequisites": "Scholastic Lore (Chymistry) +10"
+    },
+    {
+     "Advance": "Scholastic Lore (Imperial Creed) +10",
+     "Cost": "700",
+     "Type": "Skill",
+     "Prerequisites": "Scholastic Lore (Imperial Creed)"
+    },
+    {
+     "Advance": "Scholastic Lore (Imperial Creed) +20",
+     "Cost": "700",
+     "Type": "Skill",
+     "Prerequisites": "Scholastic Lore (Imperial Creed) +10"
+    },
+    {
+     "Advance": "Exotic Weapon Training (Choose One)",
+     "Cost": "700",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Peer (Inquisition)",
+     "Cost": "700",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "700",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Unarmed Ascendant Mastery",
+     "Cost": "800",
+     "Type": "Paragon Talent",
+     "Prerequisites": "WS 45, Ag 45"
+    }
+   ]
+  },
+  {
+   "page": 94,
+   "kind": "advances",
+   "title": "Rank 15 Vindicare Assassin Advances",
+   "rows": [
+    {
+     "Advance": "Ciphers (Throne Agent) +10",
+     "Cost": "700",
+     "Type": "Skill",
+     "Prerequisites": "Ciphers (Throne Agent)"
+    },
+    {
+     "Advance": "Forbidden Lore (Officio Assassinorum) +20",
+     "Cost": "700",
+     "Type": "Skill",
+     "Prerequisites": "Forbidden Lore (Officio Assassinorum) +10"
+    },
+    {
+     "Advance": "Secret Tongue (Throne Agent) +10",
+     "Cost": "700",
+     "Type": "Skill",
+     "Prerequisites": "Secret Tongue (Throne Agent)"
+    },
+    {
+     "Advance": "Scholastic Lore (Judgement) +20",
+     "Cost": "700",
+     "Type": "Skill",
+     "Prerequisites": "Scholastic Lore (Judgement) +10"
+    },
+    {
+     "Advance": "Speak Language (High Gothic) +10",
+     "Cost": "700",
+     "Type": "Skill",
+     "Prerequisites": "Speak Language (High Gothic)"
+    },
+    {
+     "Advance": "Exotic Weapon Training (Choose One)",
+     "Cost": "700",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "700",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 94,
+   "kind": "advances",
+   "title": "Rank 16 Vindicare Assassin Advances",
+   "rows": [
+    {
+     "Advance": "Ciphers (Throne Agent) +20",
+     "Cost": "700",
+     "Type": "Skill",
+     "Prerequisites": "Ciphers (Throne Agent) +10"
+    },
+    {
+     "Advance": "Secret Tongue (Throne Agent) +20",
+     "Cost": "700",
+     "Type": "Skill",
+     "Prerequisites": "Secret Tongue (Throne Agent) +10"
+    },
+    {
+     "Advance": "Speak Language (High Gothic) +20",
+     "Cost": "700",
+     "Type": "Skill",
+     "Prerequisites": "Speak Language (High Gothic) +10"
+    },
+    {
+     "Advance": "Good Reputation (Inquisition)",
+     "Cost": "700",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Exotic Weapon Training (Choose One)",
+     "Cost": "700",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "700",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Indomitable Fortitude",
+     "Cost": "800",
+     "Type": "Talent",
+     "Prerequisites": "Toughness 40, Willpower 40"
+    },
+    {
+     "Advance": "Unnatural Speed (x2)",
+     "Cost": "600",
+     "Type": "Trait",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 96,
+   "kind": "advances",
+   "title": "Rank 9 Inquisitor Advances (Continued on Next Page)",
+   "rows": [
+    {
+     "Advance": "Basic Weapons Expertise",
+     "Cost": "500",
+     "Type": "Paragon Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Charismatic Mastery",
+     "Cost": "700",
+     "Type": "Mastered Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Driving Mastery",
+     "Cost": "500",
+     "Type": "Mastered Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Forbidden Lore Mastery",
+     "Cost": "700",
+     "Type": "Mastered Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Investigation Mastery",
+     "Cost": "700",
+     "Type": "Mastered Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Favoured by Fate",
+     "Cost": "700",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 97,
+   "kind": "advances",
+   "title": "Rank 9 Inquisitor Advances, Continued",
+   "rows": [
+    {
+     "Advance": "Peer (Feral Worlders)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Government)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Hivers)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (PDF)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Military)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Rival (Recidivist Organisation (specific)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "—",
+     "check": true
+    },
+    {
+     "Advance": "Peer (Chartist Captains)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Inquisition)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel"
+    },
+    {
+     "Advance": "Peer (Navigators)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Nobility)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Underworld)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Acolyte Network",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Unnatural Willpower (x2)",
+     "Cost": "1000",
+     "Type": "Trait",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Secret Tongue (Throne Agent)",
+     "Cost": "500",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 97,
+   "kind": "advances",
+   "title": "Rank 10 Inquisitor Advances",
+   "rows": [
+    {
+     "Advance": "Heroic Leadership",
+     "Cost": "700",
+     "Type": "Paragon Talent",
+     "Prerequisites": "Fel 30, WP 30, Command"
+    },
+    {
+     "Advance": "Mental Aegis",
+     "Cost": "700",
+     "Type": "Paragon Talent",
+     "Prerequisites": "WP50"
+    },
+    {
+     "Advance": "Pistol Expertise",
+     "Cost": "500",
+     "Type": "Paragon Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Linguistic Mastery",
+     "Cost": "700",
+     "Type": "Mastered Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Wide Correspondence",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Peer (Academics)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Administratum)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Ecclesiarchy)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Enforcers)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Imperial Guard)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Imperial Navy)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Middle Class)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Planet (specific))",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Workers)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Rival (Cult (specific))",
+     "Cost": "–200",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Rival (Underworld)",
+     "Cost": "–200",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Enemy (Recidivist Organisation (specific)",
+     "Cost": "–200",
+     "Type": "Influence Talent",
+     "Prerequisites": "—",
+     "check": true
+    },
+    {
+     "Advance": "Common Lore Mastery",
+     "Cost": "500",
+     "Type": "Mastered Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Observation Mastery",
+     "Cost": "700",
+     "Type": "Mastered Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Stealth Mastery",
+     "Cost": "700",
+     "Type": "Mastered Skill",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 97,
+   "kind": "advances",
+   "title": "Rank 11 Inquisitor Advances",
+   "rows": [
+    {
+     "Advance": "Indomitable Fortitude",
+     "Cost": "700",
+     "Type": "Paragon Talent",
+     "Prerequisites": "T 40, WP 40"
+    },
+    {
+     "Advance": "Scholastic Mastery",
+     "Cost": "700",
+     "Type": "Mastered Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Shadow Craft Mastery",
+     "Cost": "700",
+     "Type": "Mastered Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Shadow Lord",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Pious Observation",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Lord of Domains",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Peer (Adeptus Arbites)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Astropaths)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Death Worlders)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Pilgrims)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Void Born)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Rival (Ecclesiarchy)",
+     "Cost": "–100",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 98,
+   "kind": "advances",
+   "title": "Rank 11 Inquisitor Advances, Continued",
+   "rows": [
+    {
+     "Advance": "Good Reputation (Feral Worlders)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Feral Worlders)"
+    },
+    {
+     "Advance": "Good Reputation (Government)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Government)"
+    },
+    {
+     "Advance": "Good Reputation (Hivers)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Hivers)"
+    },
+    {
+     "Advance": "Good Reputation (PDF)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (PDF)"
+    },
+    {
+     "Advance": "Good Reputation (Military)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, (Military)"
+    },
+    {
+     "Advance": "Melee Weapon Expertise",
+     "Cost": "500",
+     "Type": "Paragon Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Peerless Marksman",
+     "Cost": "500",
+     "Type": "Paragon Talent",
+     "Prerequisites": "BS 40"
+    }
+   ]
+  },
+  {
+   "page": 98,
+   "kind": "advances",
+   "title": "Rank 12 Inquisitor Advances",
+   "rows": [
+    {
+     "Advance": "Cryptological Mastery",
+     "Cost": "700",
+     "Type": "Mastered Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Fieldcraft Mastery",
+     "Cost": "700",
+     "Type": "Mastered Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Renowned Warrior",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Revolutionary",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Sleeper Agent",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Conciliator",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Rival (Enforcers)",
+     "Cost": "–100",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Good Reputation (Inquisition)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Inquisition)"
+    },
+    {
+     "Advance": "Good Reputation (Academics)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Academics)"
+    },
+    {
+     "Advance": "Good Reputation (Administratum)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Administratum)"
+    },
+    {
+     "Advance": "Good Reputation (Ecclesiarchy)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Ecclesiarchy)"
+    },
+    {
+     "Advance": "Good Reputation (Enforcers)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Enforcers)"
+    },
+    {
+     "Advance": "Good Reputation (Imperial Guard)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Imperial Guard)"
+    },
+    {
+     "Advance": "Good Reputation (Imperial Navy)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Imperial Navy)"
+    },
+    {
+     "Advance": "Good Reputation (Middle Class)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Middle Class)"
+    },
+    {
+     "Advance": "Good Reputation (Planet (specific))",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Planet (specific))"
+    },
+    {
+     "Advance": "Good Reputation (Workers)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Workers)"
+    },
+    {
+     "Advance": "Rival (Specific Inquisitional Faction)",
+     "Cost": "–300",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Rival (Specific Inquisitor)",
+     "Cost": "–300",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 98,
+   "kind": "advances",
+   "title": "Rank 13 Inquisitor Advances",
+   "rows": [
+    {
+     "Advance": "Exotic Weapon Training (Choose One)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Worthy of the Calixian Elite",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Warmonger",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Member of the Tyrantine Cabal",
+     "Cost": "800",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Hidden Cultist",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Peer (Adeptus Astartes)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Adeptus Mechanicus)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Cult (specific))",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Rival (Adeptus Arbites)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Rival (Administratum)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Good Reputation (Adeptus Arbites)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Adeptus Arbites)"
+    },
+    {
+     "Advance": "Good Reputation (Astropaths)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Astropaths)"
+    },
+    {
+     "Advance": "Good Reputation (Death Worlders)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Death Worlders)"
+    },
+    {
+     "Advance": "Good Reputation (Pilgrims)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Pilgrims)"
+    },
+    {
+     "Advance": "Good Reputation (Void Born)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Void Born)"
+    },
+    {
+     "Advance": "Enemy (Ecclesiarchy)",
+     "Cost": "–200",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Enemy (Specific Inquisitional Faction)",
+     "Cost": "–300",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Enemy (Specific Inquisitor)",
+     "Cost": "–300",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Tech Lore Mastery",
+     "Cost": "800",
+     "Type": "Mastered Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Warp Lore Mastery",
+     "Cost": "800",
+     "Type": "Mastered Skill",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 99,
+   "kind": "advances",
+   "title": "Rank 14 Inquisitor Advances",
+   "rows": [
+    {
+     "Advance": "Soul of Stone",
+     "Cost": "700",
+     "Type": "Paragon Talent",
+     "Prerequisites": "WP 40"
+    },
+    {
+     "Advance": "Conditioned Intellect",
+     "Cost": "700",
+     "Type": "Paragon Talent",
+     "Prerequisites": "Int 40"
+    },
+    {
+     "Advance": "Rite of Protection",
+     "Cost": "800",
+     "Type": "Other Talent",
+     "Prerequisites": "WP 40"
+    },
+    {
+     "Advance": "The Ear of the Lord Sector",
+     "Cost": "800",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Committed Xanthite",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Denouncer",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Peer (Adepta Sororitas)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Recidivist Organisation (specific))",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Rogue Trader)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Rival (Adeptus Astartes)",
+     "Cost": "–300",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Rival (Adepta Sororitas)",
+     "Cost": "–200",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Rival (Astropaths)",
+     "Cost": "–100",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Rival (Navigators)",
+     "Cost": "–100",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Good Reputation (Chartist Captains)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Chartist Captains)"
+    },
+    {
+     "Advance": "Good Reputation (Navigators)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Navigators)"
+    },
+    {
+     "Advance": "Good Reputation (Nobility)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Nobility)"
+    },
+    {
+     "Advance": "Good Reputation (Underworld)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Underworld)"
+    },
+    {
+     "Advance": "Enemy (Enforcers)",
+     "Cost": "–100",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 99,
+   "kind": "advances",
+   "title": "Rank 15 Inquisitor Advances",
+   "rows": [
+    {
+     "Advance": "Pure Faith",
+     "Cost": "700",
+     "Type": "Faith Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Transcendent Hate",
+     "Cost": "700",
+     "Type": "Paragon Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Outspoken Monodominant",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Oath Bonded to the Angels of Death",
+     "Cost": "800",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Peer (Officio Assassinorum)",
+     "Cost": "800",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Rival (Adeptus Mechanicus)",
+     "Cost": "–200",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Rival (Chartist Captains)",
+     "Cost": "–100",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Enemy (Navigators)",
+     "Cost": "–100",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Good Reputation (Adeptus Astartes)",
+     "Cost": "800",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Adeptus Astartes)"
+    },
+    {
+     "Advance": "Good Reputation (Adeptus Mechanicus)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer, (Adeptus Mechanicus)"
+    },
+    {
+     "Advance": "Good Reputation (Cult (specific))",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Cult (specific))"
+    },
+    {
+     "Advance": "Enemy (Adeptus Arbites)",
+     "Cost": "–200",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Enemy (Administratum)",
+     "Cost": "–200",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 99,
+   "kind": "advances",
+   "title": "Rank 16 Inquisitor Advances",
+   "rows": [
+    {
+     "Advance": "Purge the Unclean",
+     "Cost": "700",
+     "Type": "Faith Talent",
+     "Prerequisites": "Pure Faith"
+    },
+    {
+     "Advance": "Storm of Blows",
+     "Cost": "800",
+     "Type": "Paragon Talent",
+     "Prerequisites": "WS 35, Ag 40"
+    },
+    {
+     "Advance": "Mnemonic Purging",
+     "Cost": "800",
+     "Type": "Other Talent",
+     "Prerequisites": "Int 45, WP 45"
+    },
+    {
+     "Advance": "Watched From On High",
+     "Cost": "800",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Rival (Rogue Trader)",
+     "Cost": "–200",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Rival (Inquisition)",
+     "Cost": "–200",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Rival (Officio Assassinorum)",
+     "Cost": "–200",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Good Reputation (Adepta Sororitas)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, Peer (Adepta Sororitas)"
+    },
+    {
+     "Advance": "Good Reputation (Recidivist Organisation (specific))",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, (Recidivist Organisation (specific))"
+    },
+    {
+     "Advance": "Good Reputation (Rogue Trader)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fel 50, (Rogue Trader)"
+    },
+    {
+     "Advance": "Enemy (Adeptus Astartes)",
+     "Cost": "–300",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Enemy (Adepta Sororitas)",
+     "Cost": "–200",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Enemy (Astropaths)",
+     "Cost": "–100",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Enemy (Navigators)",
+     "Cost": "–100",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Unnatural Willpower (x3)",
+     "Cost": "2000",
+     "Type": "Trait",
+     "Prerequisites": "Unnatural Willpower (x3)"
+    }
+   ]
+  }
+ ]
+}

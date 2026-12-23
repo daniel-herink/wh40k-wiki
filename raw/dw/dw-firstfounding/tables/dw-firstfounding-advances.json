@@ -1,0 +1,1379 @@
+{
+ "book": "dw-firstfounding",
+ "tables": [
+  {
+   "page": 13,
+   "kind": "advances",
+   "title": "Table 1–3: Iron Hands Chapter Advances",
+   "rows": [
+    {
+     "Advance": "Forbidden Lore (Adeptus Mechanicus)",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Forbidden Lore (Adeptus Mechanicus) +10",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Forbidden Lore (Adeptus Mechanicus)"
+    },
+    {
+     "Advance": "Forbidden Lore (Adeptus Mechanicus) +20",
+     "Cost": "500",
+     "Type": "Skill",
+     "Prerequisites": "Forbidden Lore (Adeptus Mechanicus) +10"
+    },
+    {
+     "Advance": "Tech-Use",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Tech-Use +10",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Tech-Use"
+    },
+    {
+     "Advance": "Tech-Use +20",
+     "Cost": "500",
+     "Type": "Skill",
+     "Prerequisites": "Tech-Use +10"
+    },
+    {
+     "Advance": "Hatred (any)",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Peer (Adeptus Mechanicus)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Good Reputation (Adeptus Mechanicus)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Fel 50, Peer (Adeptus Mechanicus)"
+    },
+    {
+     "Advance": "The Flesh is Weak 1",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Mechanicus Implants"
+    },
+    {
+     "Advance": "The Flesh is Weak 2",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Mechanicus Implants, The Flesh is Weak 1"
+    },
+    {
+     "Advance": "The Flesh is Weak 3",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Mechanicus Implants, The Flesh is Weak 2"
+    }
+   ]
+  },
+  {
+   "page": 19,
+   "kind": "advances",
+   "title": "Table 1–7: Raven Guard Chapter Advances",
+   "rows": [
+    {
+     "Advance": "Concealment",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Concealment +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Concealment"
+    },
+    {
+     "Advance": "Concealment +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Concealment +10"
+    },
+    {
+     "Advance": "Silent Move",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Silent Move +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Silent Move"
+    },
+    {
+     "Advance": "Silent Move +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Silent Move +10"
+    },
+    {
+     "Advance": "Tactics (Recon and Stealth)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Tactics (Recon and Stealth) +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Tactics (Recon and Stealth)"
+    },
+    {
+     "Advance": "Tactics (Recon and Stealth) +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Tactics (Recon and Stealth) +10"
+    },
+    {
+     "Advance": "Guerilla Training",
+     "Cost": "400",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Hatred (Traitor Legions)",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Hard Target",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "AG 40"
+    },
+    {
+     "Advance": "Sure Strike",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WS 30"
+    }
+   ]
+  },
+  {
+   "page": 26,
+   "kind": "advances",
+   "title": "Table 1–11: Salamanders Advances",
+   "rows": [
+    {
+     "Advance": "Lore: Common (Tech)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "–"
+    },
+    {
+     "Advance": "Lore: Common (Tech) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Lore: Common (Tech)"
+    },
+    {
+     "Advance": "Lore: Common (Tech) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Lore: Common (Tech) +10"
+    },
+    {
+     "Advance": "Tech-Use",
+     "Cost": "600",
+     "Type": "Skill",
+     "Prerequisites": "–"
+    },
+    {
+     "Advance": "Tech-Use +10",
+     "Cost": "800",
+     "Type": "Skill",
+     "Prerequisites": "Tech-Use"
+    },
+    {
+     "Advance": "Tech-Use +20",
+     "Cost": "800",
+     "Type": "Skill",
+     "Prerequisites": "Tech-Use +10"
+    },
+    {
+     "Advance": "Cleanse and Purify",
+     "Cost": "400",
+     "Type": "Talent",
+     "Prerequisites": "–"
+    },
+    {
+     "Advance": "Duty Unto Death",
+     "Cost": "800",
+     "Type": "Talent",
+     "Prerequisites": "WP 45"
+    },
+    {
+     "Advance": "Good Reputation (any)",
+     "Cost": "800",
+     "Type": "Talent",
+     "Prerequisites": "Fel 50, Peer (same group)"
+    },
+    {
+     "Advance": "Hammer Blow",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "–"
+    },
+    {
+     "Advance": "Hatred (Dark Eldar)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "–"
+    },
+    {
+     "Advance": "Artificer (x3)",
+     "Cost": "800",
+     "Type": "Talent",
+     "Prerequisites": "Trade (Armourer) +10"
+    },
+    {
+     "Advance": "Peer (any)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Signature Wargear",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "–"
+    },
+    {
+     "Advance": "Talented (Intimidate)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "–"
+    },
+    {
+     "Advance": "Talented (Trade [Armourer])",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "–"
+    }
+   ]
+  },
+  {
+   "page": 33,
+   "kind": "advances",
+   "title": "Table 1–15: White Scars Advances",
+   "rows": [
+    {
+     "Advance": "Navigation (Surface)",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Navigation (Surface) +10",
+     "Cost": "500",
+     "Type": "Skill",
+     "Prerequisites": "Navigation (Surface)"
+    },
+    {
+     "Advance": "Navigation (Surface) +20",
+     "Cost": "500",
+     "Type": "Skill",
+     "Prerequisites": "Navigation (Surface) +10"
+    },
+    {
+     "Advance": "Survival",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "–"
+    },
+    {
+     "Advance": "Survival +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Survival"
+    },
+    {
+     "Advance": "Survival +20",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Survival +10"
+    },
+    {
+     "Advance": "Tactics (Assault Doctrine)",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "–"
+    },
+    {
+     "Advance": "Tactics (Assault Doctrine) +10",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Tactics (Assault Doctrine)"
+    },
+    {
+     "Advance": "Tactics (Assault Doctrine) +20",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Tactics (Assault Doctrine) +10"
+    },
+    {
+     "Advance": "Berserk Charge",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "–"
+    },
+    {
+     "Advance": "Born in the Saddle",
+     "Cost": "1000",
+     "Type": "Talent",
+     "Prerequisites": "–"
+    },
+    {
+     "Advance": "Foresight",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Int 30"
+    },
+    {
+     "Advance": "Hatred (Dark Eldar)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "–"
+    },
+    {
+     "Advance": "Hipshooting",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Ag 40, BS 40"
+    },
+    {
+     "Advance": "Sprint",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "–"
+    },
+    {
+     "Advance": "Talented (Drive [Ground Vehicle])",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "–"
+    },
+    {
+     "Advance": "Wisdom of the Ancients",
+     "Cost": "1500",
+     "Type": "Talent",
+     "Prerequisites": "Int 40"
+    }
+   ]
+  },
+  {
+   "page": 42,
+   "kind": "advances",
+   "title": "Table 2–1: Furioso Dreadnought Advances",
+   "rows": [
+    {
+     "Advance": "Lore: Common (any)",
+     "Cost": "600",
+     "Type": "Skill",
+     "Prerequisites": "–"
+    },
+    {
+     "Advance": "Lore: Forbidden (any)",
+     "Cost": "600",
+     "Type": "Skill",
+     "Prerequisites": "–"
+    },
+    {
+     "Advance": "Lore: Scholastic (any)",
+     "Cost": "600",
+     "Type": "Skill",
+     "Prerequisites": "–"
+    },
+    {
+     "Advance": "Tactics (any)",
+     "Cost": "600",
+     "Type": "Skill",
+     "Prerequisites": "–"
+    },
+    {
+     "Advance": "Berserk Charge",
+     "Cost": "1,000",
+     "Type": "Talent",
+     "Prerequisites": "–"
+    },
+    {
+     "Advance": "Cleanse and Purify",
+     "Cost": "1,000",
+     "Type": "Talent",
+     "Prerequisites": "–"
+    },
+    {
+     "Advance": "Crushing Blow",
+     "Cost": "1,000",
+     "Type": "Talent",
+     "Prerequisites": "–"
+    },
+    {
+     "Advance": "Disturbing Voice",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "–"
+    },
+    {
+     "Advance": "Ferocious Assault",
+     "Cost": "1,500",
+     "Type": "Talent",
+     "Prerequisites": "–"
+    },
+    {
+     "Advance": "Good Reputation (Adeptus Astartes)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Peer (Adeptus Astartes)"
+    },
+    {
+     "Advance": "Hatred (any)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "–"
+    },
+    {
+     "Advance": "Swift Attack",
+     "Cost": "1,500",
+     "Type": "Talent",
+     "Prerequisites": "–"
+    },
+    {
+     "Advance": "Lightning Attack",
+     "Cost": "1,500",
+     "Type": "Talent",
+     "Prerequisites": "Swift Attack"
+    },
+    {
+     "Advance": "Thunder Charge",
+     "Cost": "2,000",
+     "Type": "Talent",
+     "Prerequisites": "–"
+    },
+    {
+     "Advance": "Whirlwind of Death",
+     "Cost": "2,000",
+     "Type": "Talent",
+     "Prerequisites": "–"
+    },
+    {
+     "Advance": "Flesh Render",
+     "Cost": "1,000",
+     "Type": "Talent",
+     "Prerequisites": "–"
+    },
+    {
+     "Advance": "Two-Weapon Wielder (Melee)",
+     "Cost": "1,000",
+     "Type": "Talent",
+     "Prerequisites": "–"
+    },
+    {
+     "Advance": "Two-Weapon Wielder (Ballistic)",
+     "Cost": "1,000",
+     "Type": "Talent",
+     "Prerequisites": "–"
+    },
+    {
+     "Advance": "Fearless",
+     "Cost": "1,000",
+     "Type": "Talent",
+     "Prerequisites": "–"
+    },
+    {
+     "Advance": "Frenzy",
+     "Cost": "1,000",
+     "Type": "Talent",
+     "Prerequisites": "–"
+    }
+   ]
+  },
+  {
+   "page": 44,
+   "kind": "advances",
+   "title": "Table 2–3: Sanguinary Priest Advances",
+   "rows": [
+    {
+     "Advance": "Charm",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "–"
+    },
+    {
+     "Advance": "Command",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "–"
+    },
+    {
+     "Advance": "Lore: Forbidden (Adeptus Astartes)",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "–"
+    },
+    {
+     "Advance": "Lore: Forbidden (Mutants)",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "–"
+    },
+    {
+     "Advance": "Lore: Scholastic (Legend)",
+     "Cost": "500",
+     "Type": "Skill",
+     "Prerequisites": "–"
+    },
+    {
+     "Advance": "Scrutiny",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "–"
+    },
+    {
+     "Advance": "Duty Unto Death",
+     "Cost": "800",
+     "Type": "Talent",
+     "Prerequisites": "WP 45"
+    },
+    {
+     "Advance": "Exemplar of Honour",
+     "Cost": "800",
+     "Type": "Talent",
+     "Prerequisites": "–"
+    }
+   ]
+  },
+  {
+   "page": 49,
+   "kind": "advances",
+   "title": "Table 2–5: Ravenwing Veteran Advances",
+   "rows": [
+    {
+     "Advance": "Awareness +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Awareness"
+    },
+    {
+     "Advance": "Awareness +20",
+     "Cost": "500",
+     "Type": "Skill",
+     "Prerequisites": "Awareness +10"
+    },
+    {
+     "Advance": "Drive (Ground Vehicle) +10",
+     "Cost": "500",
+     "Type": "Skill",
+     "Prerequisites": "Drive (Ground Vehicle)"
+    },
+    {
+     "Advance": "Drive (Ground Vehicle) +20",
+     "Cost": "500",
+     "Type": "Skill",
+     "Prerequisites": "Drive (Ground Vehicle) +10"
+    },
+    {
+     "Advance": "Drive (Skimmer)",
+     "Cost": "500",
+     "Type": "Skill",
+     "Prerequisites": "–"
+    },
+    {
+     "Advance": "Drive (Skimmer) +10",
+     "Cost": "500",
+     "Type": "Skill",
+     "Prerequisites": "Drive (Skimmer)"
+    },
+    {
+     "Advance": "Drive (Skimmer) +20",
+     "Cost": "500",
+     "Type": "Skill",
+     "Prerequisites": "Drive (Skimmer) +10"
+    },
+    {
+     "Advance": "Tactics (Recon and Stealth)",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "–"
+    },
+    {
+     "Advance": "Tactics (Recon and Stealth) +10",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Tactics (Recon and Stealth)"
+    },
+    {
+     "Advance": "Tactics (Recon and Stealth) +20",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Tactics (Recon and Stealth) +10"
+    },
+    {
+     "Advance": "Mental Fortitude",
+     "Cost": "800",
+     "Type": "Talent",
+     "Prerequisites": "–"
+    },
+    {
+     "Advance": "Lightning Reflexes",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "–"
+    },
+    {
+     "Advance": "Talented (Drive (Skimmer))",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "–"
+    },
+    {
+     "Advance": "Orthoproxy",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "–"
+    }
+   ]
+  },
+  {
+   "page": 52,
+   "kind": "advances",
+   "title": "Table 2–6: Deathwing Terminator Advances",
+   "rows": [
+    {
+     "Advance": "Command",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "–"
+    },
+    {
+     "Advance": "Command +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Command"
+    },
+    {
+     "Advance": "Command +20",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Command +10"
+    },
+    {
+     "Advance": "Lore: Forbidden (Astartes)",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "–"
+    },
+    {
+     "Advance": "Lore: Forbidden (Chapter Secrets)",
+     "Cost": "500",
+     "Type": "Skill",
+     "Prerequisites": "–"
+    },
+    {
+     "Advance": "Lore: Scholastic (Legend)",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "–"
+    },
+    {
+     "Advance": "Lore: Scholastic (Archaic)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "–"
+    },
+    {
+     "Advance": "Survival",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "–"
+    },
+    {
+     "Advance": "Survival +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Survival"
+    },
+    {
+     "Advance": "Tactics (any)",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "–"
+    },
+    {
+     "Advance": "Tactics (any) +10",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Tactics (any)"
+    },
+    {
+     "Advance": "Combat Formation",
+     "Cost": "1,000",
+     "Type": "Talent",
+     "Prerequisites": "Int 40"
+    },
+    {
+     "Advance": "Foresight",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "Int 30"
+    },
+    {
+     "Advance": "Sound Constitution (x2)",
+     "Cost": "1,000",
+     "Type": "Talent",
+     "Prerequisites": "–"
+    },
+    {
+     "Advance": "Bolter Drill",
+     "Cost": "1200",
+     "Type": "Talent",
+     "Prerequisites": "–"
+    },
+    {
+     "Advance": "Scourge of Heretics",
+     "Cost": "1,500",
+     "Type": "Talent",
+     "Prerequisites": "–"
+    },
+    {
+     "Advance": "Strong-Minded",
+     "Cost": "1,500",
+     "Type": "Talent",
+     "Prerequisites": "WP 30, Resistance (Psychic Powers)"
+    },
+    {
+     "Advance": "Deathwing Assault",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "–"
+    },
+    {
+     "Advance": "Call to Vengeance",
+     "Cost": "1,000",
+     "Type": "Talent",
+     "Prerequisites": "Fel 40"
+    }
+   ]
+  },
+  {
+   "page": 62,
+   "kind": "advances",
+   "title": "Table 2–9: Wolf Scout Advances",
+   "rows": [
+    {
+     "Advance": "Survival",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "–"
+    },
+    {
+     "Advance": "Survival +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Survival"
+    },
+    {
+     "Advance": "Demolition",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "–"
+    },
+    {
+     "Advance": "Tactics (Recon and Stealth)",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "–"
+    },
+    {
+     "Advance": "Tactics (Recon and Stealth) +10",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Tactics (Recon and Stealth)"
+    },
+    {
+     "Advance": "Tactics (Recon and Stealth) +20",
+     "Cost": "600",
+     "Type": "Skill",
+     "Prerequisites": "Tactics (Recon and Stealth) +10"
+    },
+    {
+     "Advance": "Tracking +10",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Tracking"
+    },
+    {
+     "Advance": "Tracking +20",
+     "Cost": "500",
+     "Type": "Skill",
+     "Prerequisites": "Tracking +10"
+    },
+    {
+     "Advance": "Demolition +10",
+     "Cost": "500",
+     "Type": "Skill",
+     "Prerequisites": "Demolition"
+    },
+    {
+     "Advance": "Shadowing",
+     "Cost": "500",
+     "Type": "Skill",
+     "Prerequisites": "–"
+    },
+    {
+     "Advance": "Concealment +10",
+     "Cost": "800",
+     "Type": "Skill",
+     "Prerequisites": "Concealment"
+    },
+    {
+     "Advance": "Shadowing +10",
+     "Cost": "800",
+     "Type": "Skill",
+     "Prerequisites": "Shadowing"
+    },
+    {
+     "Advance": "Silent Move +10",
+     "Cost": "800",
+     "Type": "Skill",
+     "Prerequisites": "Silent Move"
+    },
+    {
+     "Advance": "Concealment +20",
+     "Cost": "1,000",
+     "Type": "Skill",
+     "Prerequisites": "Concealment +10"
+    },
+    {
+     "Advance": "Shadowing +20",
+     "Cost": "1,000",
+     "Type": "Skill",
+     "Prerequisites": "Shadowing +10"
+    },
+    {
+     "Advance": "Silent Move +20",
+     "Cost": "1,000",
+     "Type": "Skill",
+     "Prerequisites": "Silent Move +10"
+    },
+    {
+     "Advance": "Sure Strike",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WS 30"
+    },
+    {
+     "Advance": "Swift Attack",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WS 35"
+    },
+    {
+     "Advance": "Crippling Strike",
+     "Cost": "800",
+     "Type": "Talent",
+     "Prerequisites": "WS 50"
+    },
+    {
+     "Advance": "Precise Blow",
+     "Cost": "800",
+     "Type": "Talent",
+     "Prerequisites": "WS 40, Sure Strike"
+    },
+    {
+     "Advance": "Sprint",
+     "Cost": "800",
+     "Type": "Talent",
+     "Prerequisites": "–"
+    },
+    {
+     "Advance": "Lightning Attack",
+     "Cost": "1,000",
+     "Type": "Talent",
+     "Prerequisites": "Swift Attack"
+    },
+    {
+     "Advance": "Patient Hunter",
+     "Cost": "1,000",
+     "Type": "Talent",
+     "Prerequisites": "–"
+    },
+    {
+     "Advance": "Sudden Attack",
+     "Cost": "1,500",
+     "Type": "Talent",
+     "Prerequisites": "–"
+    }
+   ]
+  },
+  {
+   "page": 64,
+   "kind": "advances",
+   "title": "Table 2–10: Wolf Priest Advances",
+   "rows": [
+    {
+     "Advance": "Command",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "–"
+    },
+    {
+     "Advance": "Command +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Command"
+    },
+    {
+     "Advance": "Deceive",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "–"
+    },
+    {
+     "Advance": "Intimidate",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "–"
+    },
+    {
+     "Advance": "Intimidate +10",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Intimidate"
+    },
+    {
+     "Advance": "Intimidate +20",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Intimidate +10"
+    },
+    {
+     "Advance": "Lore: Common (Adeptus Astartes)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "–"
+    },
+    {
+     "Advance": "Lore: Forbidden (Adeptus Astartes)",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "–"
+    },
+    {
+     "Advance": "Lore: Forbidden (Adeptus Astartes) +10",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Lore: Forbidden (Adeptus Astartes)"
+    },
+    {
+     "Advance": "Lore: Forbidden (Adeptus Astartes) +20",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Lore: Forbidden (Adeptus Astartes) +10"
+    },
+    {
+     "Advance": "Lore: Forbidden (Mutants)",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "–"
+    },
+    {
+     "Advance": "Lore: Forbidden (Mutants) +10",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Lore: Forbidden (Mutants)"
+    },
+    {
+     "Advance": "Lore: Forbidden (The Primarchs)",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "–"
+    },
+    {
+     "Advance": "Lore: Forbidden (The Primarchs) +10",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Lore: Forbidden (The Primarchs)"
+    },
+    {
+     "Advance": "Lore: Forbidden (The Primarchs) +20",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Lore: Forbidden (The Primarchs) +10"
+    },
+    {
+     "Advance": "Lore: Scholastic (Beasts)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "–"
+    },
+    {
+     "Advance": "Lore: Scholastic (Beasts) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Lore: Scholastic (Beasts)"
+    },
+    {
+     "Advance": "Medicae",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "–"
+    },
+    {
+     "Advance": "Medicae +10",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Medicae"
+    },
+    {
+     "Advance": "Medicae +20",
+     "Cost": "600",
+     "Type": "Skill",
+     "Prerequisites": "Medicae +10"
+    },
+    {
+     "Advance": "Scrutiny",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "–"
+    },
+    {
+     "Advance": "Scrutiny +10",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Scrutiny"
+    },
+    {
+     "Advance": "Scrutiny +20",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Scrutiny +10"
+    },
+    {
+     "Advance": "Air of Authority",
+     "Cost": "800",
+     "Type": "Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Call to Vengeance",
+     "Cost": "800",
+     "Type": "Talent",
+     "Prerequisites": "Fel 40"
+    },
+    {
+     "Advance": "Crippling Strike",
+     "Cost": "1,000",
+     "Type": "Talent",
+     "Prerequisites": "WS 50"
+    },
+    {
+     "Advance": "Crushing Blow",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "S 40"
+    },
+    {
+     "Advance": "Good Reputation (Adeptus Astartes)",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "Fel 50, Peer (Adeptus Astartes)"
+    },
+    {
+     "Advance": "Hatred (any)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "–"
+    },
+    {
+     "Advance": "Lightning Attack",
+     "Cost": "1,000",
+     "Type": "Talent",
+     "Prerequisites": "Swift Attack"
+    },
+    {
+     "Advance": "Mentor",
+     "Cost": "1,000",
+     "Type": "Talent",
+     "Prerequisites": "–"
+    },
+    {
+     "Advance": "Peer (Adeptus Astartes)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Scourge of Heretics",
+     "Cost": "1,500",
+     "Type": "Talent",
+     "Prerequisites": "–"
+    },
+    {
+     "Advance": "Swift Attack",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WS 35"
+    }
+   ]
+  },
+  {
+   "page": 71,
+   "kind": "advances",
+   "title": "Table 2–12: Tyrannic War Veteran Advances",
+   "rows": [
+    {
+     "Advance": "Acrobatics",
+     "Cost": "500",
+     "Type": "Skill",
+     "Prerequisites": "–"
+    },
+    {
+     "Advance": "Awareness +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Awareness"
+    },
+    {
+     "Advance": "Chem-Use",
+     "Cost": "500",
+     "Type": "Skill",
+     "Prerequisites": "–"
+    },
+    {
+     "Advance": "Command",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "–"
+    },
+    {
+     "Advance": "Dodge +10",
+     "Cost": "600",
+     "Type": "Skill",
+     "Prerequisites": "Dodge"
+    },
+    {
+     "Advance": "Forbidden Lore (Xenos)",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "–"
+    },
+    {
+     "Advance": "Forbidden Lore (Xenos) +10",
+     "Cost": "600",
+     "Type": "Skill",
+     "Prerequisites": "Forbidden Lore (Xenos)"
+    },
+    {
+     "Advance": "Medicae",
+     "Cost": "1,000",
+     "Type": "Skill",
+     "Prerequisites": "–"
+    },
+    {
+     "Advance": "Fearless",
+     "Cost": "1,000",
+     "Type": "Talent",
+     "Prerequisites": "–"
+    },
+    {
+     "Advance": "Hunter of Aliens",
+     "Cost": "800",
+     "Type": "Talent",
+     "Prerequisites": "–"
+    },
+    {
+     "Advance": "Rapid Reaction",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "Ag 40"
+    },
+    {
+     "Advance": "Resistance (Poisons)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "–"
+    },
+    {
+     "Advance": "Strong Minded",
+     "Cost": "2,000",
+     "Type": "Talent",
+     "Prerequisites": "WP 30, Resistance (Psychic Powers)"
+    },
+    {
+     "Advance": "Tyrannic War Stratagem (x3)",
+     "Cost": "1,000",
+     "Type": "Talent",
+     "Prerequisites": "–"
+    }
+   ]
+  },
+  {
+   "page": 73,
+   "kind": "advances",
+   "title": "Table 2–13: Honour Guard Advances",
+   "rows": [
+    {
+     "Advance": "Lore: Forbidden (Adeptus Astartes)",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "–"
+    },
+    {
+     "Advance": "Lore: Forbidden (Adeptus Astartes) +10",
+     "Cost": "500",
+     "Type": "Skill",
+     "Prerequisites": "Lore: Forbidden (Adeptus Astartes)"
+    },
+    {
+     "Advance": "Lore: Forbidden (Adeptus Astartes) +20",
+     "Cost": "500",
+     "Type": "Skill",
+     "Prerequisites": "Lore: Forbidden (Adeptus Astartes) +10"
+    },
+    {
+     "Advance": "Lore: Scholastic (any) (x2)",
+     "Cost": "500",
+     "Type": "Skill",
+     "Prerequisites": "–"
+    },
+    {
+     "Advance": "Lore: Scholastic (Codex Astartes) +10",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Lore: Scholastic (Codex Astartes)"
+    },
+    {
+     "Advance": "Lore: Scholastic (Codex Astartes) +20",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Lore: Scholastic (Codex Astartes) +10"
+    },
+    {
+     "Advance": "Tactics (any)",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "–"
+    },
+    {
+     "Advance": "Tactics (any) +10",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Tactics (any)"
+    },
+    {
+     "Advance": "Tactics (any) +20",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Tactics (any) +10"
+    },
+    {
+     "Advance": "Air of Authority",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Combat Master",
+     "Cost": "1,000",
+     "Type": "Talent",
+     "Prerequisites": "WS 30"
+    },
+    {
+     "Advance": "Counter Attack",
+     "Cost": "800",
+     "Type": "Talent",
+     "Prerequisites": "WS 40"
+    },
+    {
+     "Advance": "Crushing Blow",
+     "Cost": "800",
+     "Type": "Talent",
+     "Prerequisites": "S 40"
+    },
+    {
+     "Advance": "Fearless",
+     "Cost": "1,000",
+     "Type": "Talent",
+     "Prerequisites": "–"
+    },
+    {
+     "Advance": "Good Reputation (any)",
+     "Cost": "800",
+     "Type": "Talent",
+     "Prerequisites": "Peer (chosen organisation), Fel 50"
+    },
+    {
+     "Advance": "Honour or Death",
+     "Cost": "1,500",
+     "Type": "Talent",
+     "Prerequisites": "–"
+    },
+    {
+     "Advance": "Lightning Attack",
+     "Cost": "800",
+     "Type": "Talent",
+     "Prerequisites": "Swift Attack"
+    },
+    {
+     "Advance": "Peer (any)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Signature Wargear (Hero) (any)",
+     "Cost": "2,000",
+     "Type": "Talent",
+     "Prerequisites": "–"
+    },
+    {
+     "Advance": "Sound Constitution (x2)",
+     "Cost": "1,000",
+     "Type": "Talent",
+     "Prerequisites": "–"
+    },
+    {
+     "Advance": "Swift Attack",
+     "Cost": "800",
+     "Type": "Talent",
+     "Prerequisites": "WS 35"
+    },
+    {
+     "Advance": "Unbowed and Unbroken",
+     "Cost": "1200",
+     "Type": "Talent",
+     "Prerequisites": "Fel 40"
+    },
+    {
+     "Advance": "Wall of Steel",
+     "Cost": "800",
+     "Type": "Talent",
+     "Prerequisites": "Ag 35"
+    },
+    {
+     "Advance": "Wisdom of the Ancients",
+     "Cost": "800",
+     "Type": "Talent",
+     "Prerequisites": "Int 40"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,857 @@
+{
+ "book": "rt-faithandcoin",
+ "tables": [
+  {
+   "page": 70,
+   "kind": "advances",
+   "title": "Beastmaster Advances",
+   "rows": [
+    {
+     "Advance": "Dodge",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Awareness",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Scholastic Lore (Beasts)",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Wrangling",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Awareness +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Awareness"
+    },
+    {
+     "Advance": "Scholastic Lore (Beasts) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Scholastic Lore (Beasts)"
+    },
+    {
+     "Advance": "Tracking",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Wrangling +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Wrangling"
+    },
+    {
+     "Advance": "Catfall",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": "Ag 30"
+    },
+    {
+     "Advance": "Forbidden Lore (Xenos)",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Medicae",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Peer (Feral Worlders)",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Resistance (Any One)",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Scholastic Lore (Beasts) +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Scholastic Lore (Beasts) + 10"
+    },
+    {
+     "Advance": "Tracking +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Tracking"
+    },
+    {
+     "Advance": "Takedown",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Wrangling +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Wrangling +10"
+    },
+    {
+     "Advance": "Lightning Reflexes",
+     "Cost": "400",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Polyglot",
+     "Cost": "400",
+     "Type": "Talent",
+     "Prerequisites": "Int 40, Fel 30"
+    },
+    {
+     "Advance": "Talented (Wrangling)",
+     "Cost": "400",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Bestial Minion (x3)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Wrangling"
+    },
+    {
+     "Advance": "Coordinated Strike",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Wrangling +10, Bestial Minion"
+    }
+   ]
+  },
+  {
+   "page": 72,
+   "kind": "advances",
+   "title": "Witch Finder Advances",
+   "rows": [
+    {
+     "Advance": "Interrogation",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Scrutiny",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Takedown",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Disarm",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "Ag 30"
+    },
+    {
+     "Advance": "Psyniscience",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Sound Constitution (x2)",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Armour of Contempt",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": "WP 40"
+    },
+    {
+     "Advance": "Forbidden Lore (Psykers)",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Hatred (Psykers)",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Inquiry",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Interrogation +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Interrogation"
+    },
+    {
+     "Advance": "Melee Weapon Training (Shock)",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Paranoia",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Pure Faith",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Resistance (Psychic Powers)",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Scrutiny +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Scrutiny"
+    },
+    {
+     "Advance": "Disguise",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Exotic Weapon Training (Webber)",
+     "Cost": "400",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Exotic Weapon Training (Web Pistol)",
+     "Cost": "400",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Resistance (Fear)",
+     "Cost": "400",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Strong Minded",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WP 30, Resistance (Psychic Powers)"
+    },
+    {
+     "Advance": "Unshakeable Faith",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Mind Sight",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "Psyniscience"
+    },
+    {
+     "Advance": "Purge the Unclean",
+     "Cost": "1000",
+     "Type": "Talent",
+     "Prerequisites": "Pure Faith"
+    }
+   ]
+  },
+  {
+   "page": 74,
+   "kind": "advances",
+   "title": "Reliquarist Advances",
+   "rows": [
+    {
+     "Advance": "Common Lore (Ecclesiarchy)",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Common Lore (Imperial Creed)",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Evaluate",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Scholastic Lore (Archaic)",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Scholastic Lore (Cryptology)",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Scholastic Lore (Heraldry)",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Scholastic Lore (Imperial Creed)",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Scholastic Lore (Legend)",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Trade (Archaeologist)",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Evaluate +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Evaluate"
+    },
+    {
+     "Advance": "Search",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Scrutiny",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Scholastic Lore (Archaic) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Scholastic Lore (Archaic)"
+    },
+    {
+     "Advance": "Scholastic Lore (Cryptology) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Scholastic Lore (Cryptology)"
+    },
+    {
+     "Advance": "Scholastic Lore (Heraldry) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Scholastic Lore (Heraldry)"
+    },
+    {
+     "Advance": "Scholastic Lore (Imperial Creed) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Scholastic Lore (Imperial Creed)"
+    },
+    {
+     "Advance": "Scholastic Lore (Legend) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Scholastic Lore (Legend)"
+    },
+    {
+     "Advance": "Total Recall",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "Int 30"
+    },
+    {
+     "Advance": "Unremarkable",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Light Sleeper",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "Per 30"
+    },
+    {
+     "Advance": "Evaluate +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Evaluate + 10"
+    },
+    {
+     "Advance": "Peer (Ecclesiarchy)",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Underworld)",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Combat Sense",
+     "Cost": "400",
+     "Type": "Talent",
+     "Prerequisites": "Per 40"
+    },
+    {
+     "Advance": "Nerves of Steel",
+     "Cost": "400",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Discerning Eye",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Int 40, Evaluate +10"
+    }
+   ]
+  },
+  {
+   "page": 76,
+   "kind": "advances",
+   "title": "Adherent of Aleynikov Advances",
+   "rows": [
+    {
+     "Advance": "Medicae",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Navigation (Surface)",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Sound Constitution (x2)",
+     "Cost": "100",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Medicae +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Medicae"
+    },
+    {
+     "Advance": "Peer (Workers)",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Feral Worlders)",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Meditation",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Resistance (Heat)",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Resistance (Cold)",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Survival",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Sprint",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Tracking",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Chem-Use",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Medicae +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Medicae +10"
+    },
+    {
+     "Advance": "Scholastic Lore (Chymistry)",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Command",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Polyglot",
+     "Cost": "400",
+     "Type": "Talent",
+     "Prerequisites": "Int 40, Fel 30"
+    },
+    {
+     "Advance": "Air of Authority",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Divine Ministration",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Pure Faith"
+    },
+    {
+     "Advance": "Faith Healing",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "Medicae +10, Pure Faith"
+    }
+   ]
+  },
+  {
+   "page": 78,
+   "kind": "advances",
+   "title": "Red Consecrator Advances",
+   "rows": [
+    {
+     "Advance": "Command",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Intimidate",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Melee Weapon Training (Primitive)",
+     "Cost": "100",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Awareness",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Common Lore (Imperial Creed)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Common Lore (War)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Melee Weapon Training (Universal)",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Paranoia",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Scholastic Lore (Tactica Imperialis)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Literacy",
+     "Cost": "250",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Common Lore (War) +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Common Lore (War)"
+    },
+    {
+     "Advance": "Dodge",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Hatred (Mutants)",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Hatred (Psykers)",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Hatred (Criminals)",
+     "Cost": "400",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Hatred (Pirates)",
+     "Cost": "400",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Hatred (Xenos—Choose One Group) (x5)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Litany of Hate",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Hatred (Any One)"
+    },
+    {
+     "Advance": "Frenzy",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Rage of the Zealot",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "Hatred (Any One)"
+    },
+    {
+     "Advance": "Firebrand’s Call",
+     "Cost": "750",
+     "Type": "Talent",
+     "Prerequisites": "Litany of Hate, Rage of the Zealot"
+    }
+   ]
+  },
+  {
+   "page": 80,
+   "kind": "advances",
+   "title": "Order of the Hammer Initiate Advances",
+   "rows": [
+    {
+     "Advance": "Blather",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Common Lore (Any One) (x5)",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Literacy",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Scholastic Lore (Any One) (x5)",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Trade (Any One) (x3)",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Blather +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Blather"
+    },
+    {
+     "Advance": "Literacy +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Literacy"
+    },
+    {
+     "Advance": "Logic",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Polyglot",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "Int 40, Fel 30"
+    },
+    {
+     "Advance": "Unremarkable",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Performer (Storyteller)",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Scrutiny",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Sound Constitution (x4)",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Total Recall",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": "Int 30"
+    },
+    {
+     "Advance": "Melee Weapon Training (Primitive)",
+     "Cost": "400",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Melee Weapon Training (Universal)",
+     "Cost": "400",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Guardian",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Ag 40"
+    },
+    {
+     "Advance": "Hardy",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "T 40"
+    },
+    {
+     "Advance": "Infused Knowledge",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Int 40"
+    },
+    {
+     "Advance": "Pure Faith",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Convincing Rhetoric",
+     "Cost": "750",
+     "Type": "Talent",
+     "Prerequisites": "Common Lore (Any One), Scholastic Lore (Any One), Trade (Any One), Total Recall"
+    },
+    {
+     "Advance": "The Emperor Protects",
+     "Cost": "1000",
+     "Type": "Talent",
+     "Prerequisites": "Pure Faith"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1063 @@
+{
+ "book": "dh1-blood-of-martyrs",
+ "tables": [
+  {
+   "page": 62,
+   "kind": "advances",
+   "title": "Confessor Advances",
+   "rows": [
+    {
+     "Advance": "Awareness",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Chem-Use",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Interrogation",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Intimidate",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Lip Reading",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Medicae",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Scrutiny",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Disturbing Voice",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Pure Faith",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Air of Authority",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Faith Talent",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "Pure Faith"
+    }
+   ]
+  },
+  {
+   "page": 64,
+   "kind": "advances",
+   "title": "Frateris Miliitia Advances",
+   "rows": [
+    {
+     "Advance": "Awareness",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Common Lore (Ecclesiarchy)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Common Lore (Imperial Creed)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Common Lore (Imperium)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Common Lore (War)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Dodge",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Swim",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Basic Weapon Training (Primitive)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Basic Weapon Training (SP)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Melee Weapon Training (Primitive)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Pistol Training (Primitive)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Pistol Training (SP)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Frenzy",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Insanely Faithful",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 66,
+   "kind": "advances",
+   "title": "Redemptionist Advances",
+   "rows": [
+    {
+     "Advance": "Awareness",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Intimidate",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Basic Weapon Training (Primitive)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Basic Weapon Training (Flame)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Melee Weapon Training (Chain)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Melee Weapon Training (Primitive)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Thrown Weapon Training",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Frenzy",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Hatred (Any, Pick One)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Dodge",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Scrutiny",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Pure Faith",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Chain Weapon Expert",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "Melee Weapon Training (Chain)"
+    },
+    {
+     "Advance": "Flame Weapon Expert",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "Basic Weapon Training (Flame)"
+    },
+    {
+     "Advance": "Faith Talent",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "Pure Faith"
+    }
+   ]
+  },
+  {
+   "page": 68,
+   "kind": "advances",
+   "title": "Arch Exorcist",
+   "rows": [
+    {
+     "Advance": "Forbidden Lore (Daemonology)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Speak Language (High Gothic) +10",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Speak Language (High Gothic)"
+    },
+    {
+     "Advance": "Speak Language (High Gothic) +20",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Speak Language (High Gothic) +10"
+    },
+    {
+     "Advance": "Hatred (Daemons)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Command +20",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Forbidden Lore (Daemonology) +10",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Forbidden Lore (Daemonology)"
+    },
+    {
+     "Advance": "Scholastic Lore (Occult) +10",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Scholastic Lore (Occult)"
+    },
+    {
+     "Advance": "Armour of Contempt",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "WP 40"
+    },
+    {
+     "Advance": "Litany of Hate",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "Hatred"
+    },
+    {
+     "Advance": "Orthoproxy",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Pure Faith",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Resistance (Fear)",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Resistance (Psychic Powers)",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Strong Minded",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "WP30, Resistance (Psychic Powers)"
+    },
+    {
+     "Advance": "Forbidden Lore (Daemonology) +20",
+     "Cost": "300",
+     "Type": "S",
+     "Prerequisites": "Forbidden Lore (Daemonology) +10"
+    },
+    {
+     "Advance": "Scholastic Lore (Occult) +20",
+     "Cost": "300",
+     "Type": "S",
+     "Prerequisites": "Scholastic Lore (Occult) +10"
+    },
+    {
+     "Advance": "Faith Talent",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "Varies"
+    },
+    {
+     "Advance": "Fearless",
+     "Cost": "400",
+     "Type": "T",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 70,
+   "kind": "advances",
+   "title": "Drill Abbot Advances",
+   "rows": [
+    {
+     "Advance": "Command",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Common Lore (Imperial Creed)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Interrogation +10",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Interrogation"
+    },
+    {
+     "Advance": "Search",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Air of Authority",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Heightened senses (Hearing)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Iron Discipline",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "WP30 Command"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Unshakeable faith",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Drill Instruction",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Hatred (Heretics)",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Iron Jaw",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Peer (Ecclesiarchy)",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "True Grit",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "T 40"
+    }
+   ]
+  },
+  {
+   "page": 72,
+   "kind": "advances",
+   "title": "Calixian Witchfinder Advances",
+   "rows": [
+    {
+     "Advance": "Deceive +20",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Forbidden Lore (Psykers)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Forbidden Lore (Heresy) +10",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Forbidden Lore (Heresy)"
+    },
+    {
+     "Advance": "Inquiry +20",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Inquiry +10"
+    },
+    {
+     "Advance": "Intimidate",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Scrutiny +10",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Scrutiny"
+    },
+    {
+     "Advance": "Search",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Interrogation",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Air of Authority",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Disturbing Voice",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Frenzy",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Hatred (Heretics)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Litany of Hate",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "Hatred"
+    },
+    {
+     "Advance": "Paranoia",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Forbidden Lore (Daemonology)",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Forbidden Lore (Psykers) +10",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Forbidden Lore (Psykers)"
+    },
+    {
+     "Advance": "Forbidden Lore (Heresy) +20",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Forbidden Lore (Heresy) +10"
+    },
+    {
+     "Advance": "Interrogation +10",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Interrogation"
+    },
+    {
+     "Advance": "Intimidate +10",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Intimidate"
+    },
+    {
+     "Advance": "Intimidate +20",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Intimidate +10"
+    },
+    {
+     "Advance": "Armour of Contempt",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "WP 40"
+    },
+    {
+     "Advance": "Resistance (Psychic Powers)",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Talented (Scrutiny)",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Deadey Shot",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Interrogation +20",
+     "Cost": "300",
+     "Type": "S",
+     "Prerequisites": "Interrogation +10"
+    },
+    {
+     "Advance": "Mental Fortress",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "WP 50, Strong Minded"
+    },
+    {
+     "Advance": "Strong Minded",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "WP 30, Resistance (Psychic Powers)"
+    }
+   ]
+  },
+  {
+   "page": 74,
+   "kind": "advances",
+   "title": "Hereticus Retinue Advances",
+   "rows": [
+    {
+     "Advance": "Awareness",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Common Lore (Imperial Creed)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Dodge",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Inquiry",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Hatred (Heretics or Psykers)",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Paranoia",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Forbidden Lore (Cults)",
+     "Cost": "300",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Forbidden Lore (Heresy)",
+     "Cost": "300",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Forbidden Lore (Inquisition)",
+     "Cost": "300",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Forbidden Lore (Ordo Hereticus)",
+     "Cost": "300",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Forbidden Lore (Psykers)",
+     "Cost": "300",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Armour of Contempt",
+     "Cost": "500",
+     "Type": "T",
+     "Prerequisites": "Willpower 40"
+    }
+   ]
+  },
+  {
+   "page": 74,
+   "kind": "advances",
+   "title": "Firebrands Advances",
+   "rows": [
+    {
+     "Advance": "Common Lore (Imperial Creed)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Intimidate",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Secret Tongue (Ecclesiarchy)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Hatred (Heretics, Mutants or Psykers)",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Resistance (Fear)",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Resistance (Heat)",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Basic Weapon Training (Flame)",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Pistol Training (Flame)",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Cleanse and Purify",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "Basic Weapon Training (Flame)"
+    },
+    {
+     "Advance": "Hand of the Emperor",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "Pure Faith"
+    },
+    {
+     "Advance": "Wrath of the Righteous",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "Pure Faith"
+    },
+    {
+     "Advance": "Armor of Contempt",
+     "Cost": "500",
+     "Type": "T",
+     "Prerequisites": "Willpower 40"
+    },
+    {
+     "Advance": "Pure Faith",
+     "Cost": "500",
+     "Type": "T",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 75,
+   "kind": "advances",
+   "title": "Iron Evangelists Advances",
+   "rows": [
+    {
+     "Advance": "Speak Language (Hive Dialect)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Speak Language (Ship Dialect)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Resistance (Fear)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Blather",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Secret Tongue (Ecclesiarchy)",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Common Lore (Imperial Creed) +10",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Common Lore (Imperial Creed)"
+    },
+    {
+     "Advance": "Common Lore (Ecclesiarchy)",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Hatred (Heretics)",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Tech-Use",
+     "Cost": "300",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Unshakeable Faith",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Burden of Guilt",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "Pure Faith"
+    },
+    {
+     "Advance": "Soul Decay",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "Pure Faith, Burden of Guilt"
+    },
+    {
+     "Advance": "Pure Faith",
+     "Cost": "500",
+     "Type": "T",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 75,
+   "kind": "advances",
+   "title": "Sanction Wardens Advances",
+   "rows": [
+    {
+     "Advance": "Awareness",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Common Lore (Imperial Creed)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Intimidate",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Scholastic Lore (Imperial Creed)",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Double Team",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Exotic Weapon Training (Mancatcher)",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Hatred (Psykers)",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Heightened Senses (Sight)",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Paranoia",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Rapid Reaction",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Resistance (Psychic Powers)",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Strong Minded",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "Willpower 30, Resistance (Psychic Powers)"
+    },
+    {
+     "Advance": "Mental Fortress",
+     "Cost": "500",
+     "Type": "T",
+     "Prerequisites": "Willpower 50, Strong Minded"
+    }
+   ]
+  },
+  {
+   "page": 82,
+   "kind": "characteristics",
+   "title": "Battle Sister Characteristic Advances",
+   "rows": [
+    {
+     "Characteristic": "Weapon Skill",
+     "Simple": "250",
+     "Intermediate": "500",
+     "Trained": "750",
+     "Expert": "1000"
+    },
+    {
+     "Characteristic": "Ballistic Skill",
+     "Simple": "100",
+     "Intermediate": "250",
+     "Trained": "500",
+     "Expert": "750"
+    },
+    {
+     "Characteristic": "Strength",
+     "Simple": "250",
+     "Intermediate": "500",
+     "Trained": "750",
+     "Expert": "1000"
+    },
+    {
+     "Characteristic": "Toughness",
+     "Simple": "500",
+     "Intermediate": "750",
+     "Trained": "1000",
+     "Expert": "2500"
+    },
+    {
+     "Characteristic": "Agility",
+     "Simple": "250",
+     "Intermediate": "500",
+     "Trained": "750",
+     "Expert": "1000"
+    },
+    {
+     "Characteristic": "Intelligence",
+     "Simple": "500",
+     "Intermediate": "750",
+     "Trained": "1000",
+     "Expert": "2500"
+    },
+    {
+     "Characteristic": "Perception",
+     "Simple": "250",
+     "Intermediate": "500",
+     "Trained": "750",
+     "Expert": "1000"
+    },
+    {
+     "Characteristic": "Willpower",
+     "Simple": "100",
+     "Intermediate": "250",
+     "Trained": "500",
+     "Expert": "750"
+    },
+    {
+     "Characteristic": "Fellowship",
+     "Simple": "250",
+     "Intermediate": "500",
+     "Trained": "1000",
+     "Expert": "1000"
+    }
+   ]
+  }
+ ]
+}

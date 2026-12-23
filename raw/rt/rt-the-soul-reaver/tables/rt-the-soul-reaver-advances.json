@@ -1,0 +1,1121 @@
+{
+ "book": "rt-the-soul-reaver",
+ "tables": [
+  {
+   "page": 104,
+   "kind": "characteristics",
+   "title": "Rank 1 Kabalite Warrior Characteristic Advances",
+   "rows": [
+    {
+     "Characteristic": "Weapon Skill",
+     "Simple": "100",
+     "Intermediate": "250",
+     "Trained": "500",
+     "Expert": "750"
+    },
+    {
+     "Characteristic": "Ballistic Skill",
+     "Simple": "100",
+     "Intermediate": "250",
+     "Trained": "500",
+     "Expert": "750"
+    },
+    {
+     "Characteristic": "Strength",
+     "Simple": "250",
+     "Intermediate": "500",
+     "Trained": "750",
+     "Expert": "1,000"
+    },
+    {
+     "Characteristic": "Toughness",
+     "Simple": "500",
+     "Intermediate": "750",
+     "Trained": "1,000",
+     "Expert": "2,500"
+    },
+    {
+     "Characteristic": "Agility",
+     "Simple": "100",
+     "Intermediate": "250",
+     "Trained": "500",
+     "Expert": "750"
+    },
+    {
+     "Characteristic": "Intelligence",
+     "Simple": "250",
+     "Intermediate": "500",
+     "Trained": "750",
+     "Expert": "1,000"
+    },
+    {
+     "Characteristic": "Perception",
+     "Simple": "250",
+     "Intermediate": "500",
+     "Trained": "750",
+     "Expert": "1,000"
+    },
+    {
+     "Characteristic": "Willpower",
+     "Simple": "500",
+     "Intermediate": "750",
+     "Trained": "1,000",
+     "Expert": "2,500"
+    },
+    {
+     "Characteristic": "Fellowship",
+     "Simple": "500",
+     "Intermediate": "750",
+     "Trained": "1,000",
+     "Expert": "2,500"
+    }
+   ]
+  },
+  {
+   "page": 104,
+   "kind": "advances",
+   "title": "Rank 1 Kabalite Warrior Advances",
+   "rows": [
+    {
+     "Advance": "Carouse",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Concealment",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Deceive",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Forbidden Lore (Pirates)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Pilot (Personal)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Speak Language (High Gothic)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Speak Language (Low Gothic)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Ambidextrous",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "Ag 30"
+    },
+    {
+     "Advance": "Quick Draw",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Resistance (Cold)",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Takedown",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Pilot (Personal) +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Pilot (Personal)"
+    },
+    {
+     "Advance": "Tech-Use",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Trueborn",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Dark Eldar, Character Creation Only"
+    }
+   ]
+  },
+  {
+   "page": 104,
+   "kind": "advances",
+   "title": "Rank 2 Kabalite Warrior Advances",
+   "rows": [
+    {
+     "Advance": "Awareness +10",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "Awareness"
+    },
+    {
+     "Advance": "Climb",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Trade (Chymist)",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Trade (Voidfarer)",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Common Lore (Dark Eldar) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Common Lore (Dark Eldar)"
+    },
+    {
+     "Advance": "Deceive +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Deceive"
+    },
+    {
+     "Advance": "Command",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Drive (Skimmer)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Interrogation",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Intimidate +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Intimidate"
+    },
+    {
+     "Advance": "Literacy",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Deadeye Shot",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "BS 30"
+    },
+    {
+     "Advance": "Leap Up",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "Ag 30"
+    },
+    {
+     "Advance": "Nerves of Steel",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Rapid Reaction",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "Ag 40"
+    },
+    {
+     "Advance": "Resistance (Cold)",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Sure Strike",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "WS 30"
+    },
+    {
+     "Advance": "Exotic Weapon Training (Any Dark Eldar)",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Combat Master",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WS 30"
+    },
+    {
+     "Advance": "Hard Target",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Ag 40"
+    }
+   ]
+  },
+  {
+   "page": 105,
+   "kind": "advances",
+   "title": "Rank 3 Kabalite Warrior Advances",
+   "rows": [
+    {
+     "Advance": "Acrobatics +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Acrobatics"
+    },
+    {
+     "Advance": "Awareness +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Awareness +10"
+    },
+    {
+     "Advance": "Chem-Use +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Chem-Use"
+    },
+    {
+     "Advance": "Dodge +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Dodge"
+    },
+    {
+     "Advance": "Forbidden Lore (Pirates) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Forbidden Lore (Pirates)"
+    },
+    {
+     "Advance": "Forbidden Lore (Xenos)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Intimidate +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Intimidate +10"
+    },
+    {
+     "Advance": "Navigation (Surface)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Scholastic Lore (Beasts)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Scholastic Lore (Chymistry)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Silent Move +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Silent Move"
+    },
+    {
+     "Advance": "Rapid Reload",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Two-Weapon Wielder (Ballistic)",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Medicae",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Exotic Weapon Training (Any Dark Eldar)",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Hatred (Craftworld Eldar)",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Hip Shooting",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "BS 40, Ag 40"
+    },
+    {
+     "Advance": "Mighty Shot",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "BS 40"
+    },
+    {
+     "Advance": "Surgical Precision",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Int 40, Medicae"
+    },
+    {
+     "Advance": "Tormentor’s Fury",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Power Through Pain"
+    }
+   ]
+  },
+  {
+   "page": 105,
+   "kind": "advances",
+   "title": "Rank 4 Kabalite Warrior Advances",
+   "rows": [
+    {
+     "Advance": "Carouse +10",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "Carouse"
+    },
+    {
+     "Advance": "Common Lore (War) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Common Lore (War)"
+    },
+    {
+     "Advance": "Common Lore (Koronus Expanse)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Common Lore (Imperium)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Inquiry",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Deceive +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Deceive +10"
+    },
+    {
+     "Advance": "Drive (Skimmer) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Drive (Skimmer)"
+    },
+    {
+     "Advance": "Navigation (Stellar)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Pilot (Flyer)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Pilot (Spacecraft)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Disarm",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "Ag 30"
+    },
+    {
+     "Advance": "Pity the Weak",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "S 35, WP 35"
+    },
+    {
+     "Advance": "Resistance (Psychic Techniques)",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Two-Weapon Wielder (Melee)",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Charm",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Forbidden Lore (Webway)",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Exotic Weapon Training (Any Dark Eldar)",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Bloodtracker",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Crack Shot",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "BS 50"
+    },
+    {
+     "Advance": "Lightning Reflexes",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Tormentor’s Will",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Power Through Pain"
+    },
+    {
+     "Advance": "Siphon Pain",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Power Through Pain, Corruption 10+"
+    }
+   ]
+  },
+  {
+   "page": 106,
+   "kind": "advances",
+   "title": "Rank 5 Kabalite Warrior Advances",
+   "rows": [
+    {
+     "Advance": "Climb +10",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "Climb"
+    },
+    {
+     "Advance": "Trade (Chymist) +10",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "Trade (Chymist)"
+    },
+    {
+     "Advance": "Trade (Voidfarer) +10",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "Trade (Voidfarer)"
+    },
+    {
+     "Advance": "Command +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Command"
+    },
+    {
+     "Advance": "Common Lore (Dark Eldar) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Common Lore (Dark Eldar) +10"
+    },
+    {
+     "Advance": "Concealment +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Concealment"
+    },
+    {
+     "Advance": "Literacy +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Literacy"
+    },
+    {
+     "Advance": "Forbidden Lore (Webway) + 10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Forbidden Lore (Webway)"
+    },
+    {
+     "Advance": "Interrogate +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Interrogate"
+    },
+    {
+     "Advance": "Medicae +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Medicae"
+    },
+    {
+     "Advance": "Navigation (Webway)",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Pilot (Personal) +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Pilot (Personal) +10"
+    },
+    {
+     "Advance": "Cruelty",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": "Pity the Weak, Weapon Skill 40"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Assassin Strike",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Ag 40, Acrobatics"
+    },
+    {
+     "Advance": "Dual Shot",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Ag 40, Two Weapon Wielder (Ballistic)"
+    },
+    {
+     "Advance": "Exotic Weapon Training (Any Dark Eldar)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Marksman",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "BS 35"
+    },
+    {
+     "Advance": "Step Aside",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Ag 40, Dodge"
+    },
+    {
+     "Advance": "Swift Attack",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Tormentor’s Might",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Power Through Pain"
+    },
+    {
+     "Advance": "Unarmed Warrior",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WS 35, Ag 35"
+    }
+   ]
+  },
+  {
+   "page": 106,
+   "kind": "advances",
+   "title": "Rank 6 Kabalite Warrior Advances",
+   "rows": [
+    {
+     "Advance": "Common Lore (Koronus Expanse) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Common Lore (Koronus Expanse)"
+    },
+    {
+     "Advance": "Common Lore (Imperium) + 10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Common Lore (Imperium)"
+    },
+    {
+     "Advance": "Forbidden Lore (Pirates) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Forbidden Lore (Pirates) +10"
+    },
+    {
+     "Advance": "Forbidden Lore (Psykers)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Forbidden Lore (The Warp)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Forbidden Lore (Xenos) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Forbidden Lore (Xenos)"
+    },
+    {
+     "Advance": "Inquiry +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Inquiry"
+    },
+    {
+     "Advance": "Navigation (Surface) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Navigation (Surface)"
+    },
+    {
+     "Advance": "Pilot (Flyer) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Pilot (Flyer)"
+    },
+    {
+     "Advance": "Scholastic Lore (Beasts) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Scholastic Lore (Beasts)"
+    },
+    {
+     "Advance": "Scholastic Lore (Chymistry) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Scholastic Lore (Chymistry)"
+    },
+    {
+     "Advance": "Tech-Use +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Tech-Use"
+    },
+    {
+     "Advance": "Charm +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Charm"
+    },
+    {
+     "Advance": "Interrogate +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Interrogate +10"
+    },
+    {
+     "Advance": "Medicae +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Medicae +10"
+    },
+    {
+     "Advance": "Blademaster",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": "Weapon Skill 30, Melee Weapon Training"
+    },
+    {
+     "Advance": "Agony From Afar",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Deadeye Shot, Per 45, Power From Pain"
+    },
+    {
+     "Advance": "Counter-Attack",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WS 40"
+    },
+    {
+     "Advance": "Crushing Blow",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "S 40"
+    },
+    {
+     "Advance": "Exotic Weapon Training (Any Dark Eldar)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Furious Assault",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WS 35"
+    },
+    {
+     "Advance": "Independent Targeting",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "BS 40"
+    },
+    {
+     "Advance": "Tormentor’s Majesty",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Power Through Pain"
+    }
+   ]
+  },
+  {
+   "page": 107,
+   "kind": "advances",
+   "title": "Rank 7 Kabalite Warrior Advances",
+   "rows": [
+    {
+     "Advance": "Carouse +20",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "Carouse +10"
+    },
+    {
+     "Advance": "Climb +20",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "Climb +10"
+    },
+    {
+     "Advance": "Acrobatics +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Acrobatics +10"
+    },
+    {
+     "Advance": "Command +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Command +10"
+    },
+    {
+     "Advance": "Common Lore (War) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Common Lore (War) +10"
+    },
+    {
+     "Advance": "Dodge +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Dodge +10"
+    },
+    {
+     "Advance": "Drive (Skimmer) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Drive (Skimmer) +10"
+    },
+    {
+     "Advance": "Literacy +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Literacy +10"
+    },
+    {
+     "Advance": "Navigation (Surface) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Navigation (Surface) +10"
+    },
+    {
+     "Advance": "Pilot (Spacecraft) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Pilot (Spacecraft)"
+    },
+    {
+     "Advance": "Silent Move +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Silent Move +10"
+    },
+    {
+     "Advance": "Concealment +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Concealment +10"
+    },
+    {
+     "Advance": "Navigation (Webway) +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Navigation (Webway)"
+    },
+    {
+     "Advance": "Psyniscience",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Crippling Strike",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WS 50"
+    },
+    {
+     "Advance": "Dual Strike",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Ag 40, Two-Weapon Wielder (Melee)"
+    },
+    {
+     "Advance": "Exotic Weapon Training (Any Dark Eldar)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Gunslinger",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "BS 40, Two Weapon Wielder (Ballistic)"
+    },
+    {
+     "Advance": "Strong Minded",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WP 30, Resistance (Psychic Techniques)"
+    },
+    {
+     "Advance": "Tormentor’s Vigour",
+     "Cost": "1000",
+     "Type": "Talent",
+     "Prerequisites": "Power Through Pain"
+    }
+   ]
+  },
+  {
+   "page": 107,
+   "kind": "advances",
+   "title": "Rank 8 Kabalite Warrior Advances",
+   "rows": [
+    {
+     "Advance": "Trade (Chymist) +20",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "Trade (Chymist) +10"
+    },
+    {
+     "Advance": "Trade (Voidfarer) +20",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "Trade (Voidfarer) +10"
+    },
+    {
+     "Advance": "Common Lore (Imperium) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Common Lore (Imperium) +10"
+    },
+    {
+     "Advance": "Common Lore (Koronus Expanse) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Common Lore (Koronus Expanse) + 10"
+    },
+    {
+     "Advance": "Forbidden Lore (Psykers) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Forbidden Lore (Psykers)"
+    },
+    {
+     "Advance": "Forbidden Lore (The Warp) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Forbidden Lore (The Warp)"
+    },
+    {
+     "Advance": "Pilot (Flyer) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Pilot (Flyer) +10"
+    },
+    {
+     "Advance": "Pilot (Spacecraft) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Pilot (Spacecraft) +10"
+    },
+    {
+     "Advance": "Talented (Acrobatics)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Charm +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Charm +10"
+    },
+    {
+     "Advance": "Inquiry +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Inquiry +10"
+    },
+    {
+     "Advance": "Scholastic Lore (Chymistry) +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Scholastic Lore (Chymistry) +10"
+    },
+    {
+     "Advance": "Disciple of Shiamesh",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Chem-Use +20, Scholastic Lore (Ch ymistry) +20"
+    },
+    {
+     "Advance": "Exotic Weapon Training (Any Dark Eldar)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Hotshot Pilot",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Pilot Skill, Ag 40"
+    },
+    {
+     "Advance": "Unarmed Master",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WS 45, Ag 40, Unarmed Warrior"
+    },
+    {
+     "Advance": "Wall of Steel",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Ag 35"
+    },
+    {
+     "Advance": "Lightning Attack",
+     "Cost": "1000",
+     "Type": "Talent",
+     "Prerequisites": "Swift Attack"
+    },
+    {
+     "Advance": "Tormentor’s Supremacy",
+     "Cost": "1000",
+     "Type": "Talent",
+     "Prerequisites": "Power Through Pain, Tormentor’s Vigour"
+    },
+    {
+     "Advance": "Unnatural Agility (x3)",
+     "Cost": "1000",
+     "Type": "Trait",
+     "Prerequisites": "WS 45, Ag 40, Unarmed Warrior"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2945 @@
+{
+ "book": "rt-eldar-character-guide",
+ "tables": [
+  {
+   "page": 30,
+   "kind": "characteristics",
+   "title": "The Path of the Outcast Characteristic Advances",
+   "image": true,
+   "rows": [
+    {
+     "Characteristic": "Weapon Skill",
+     "Simple": "100",
+     "Intermediate": "250",
+     "Trained": "500",
+     "Expert": "750"
+    },
+    {
+     "Characteristic": "Ballistic Skill",
+     "Simple": "100",
+     "Intermediate": "250",
+     "Trained": "500",
+     "Expert": "750"
+    },
+    {
+     "Characteristic": "Strength",
+     "Simple": "500",
+     "Intermediate": "750",
+     "Trained": "1000",
+     "Expert": "2500"
+    },
+    {
+     "Characteristic": "Toughness",
+     "Simple": "500",
+     "Intermediate": "750",
+     "Trained": "1000",
+     "Expert": "2500"
+    },
+    {
+     "Characteristic": "Agility",
+     "Simple": "100",
+     "Intermediate": "250",
+     "Trained": "500",
+     "Expert": "750"
+    },
+    {
+     "Characteristic": "Intelligence",
+     "Simple": "250",
+     "Intermediate": "500",
+     "Trained": "750",
+     "Expert": "1000"
+    },
+    {
+     "Characteristic": "Perception",
+     "Simple": "250",
+     "Intermediate": "500",
+     "Trained": "750",
+     "Expert": "1000"
+    },
+    {
+     "Characteristic": "Willpower",
+     "Simple": "250",
+     "Intermediate": "500",
+     "Trained": "750",
+     "Expert": "1000"
+    },
+    {
+     "Characteristic": "Fellowship",
+     "Simple": "500",
+     "Intermediate": "750",
+     "Trained": "1000",
+     "Expert": "2500"
+    }
+   ]
+  },
+  {
+   "page": 30,
+   "kind": "advances",
+   "title": "The Path of the Outcast Rank 1",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Concealment",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Charm",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Chem-Use",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Command",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Common Lore (Koronus Expanse)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Forbidden Lore (Pirates)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Pilot (Spacecraft)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Pilot (Personal)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Speak Language (High Gothic)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Speak Language (Trader's Cant)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Survival",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Ambidextrous",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "Ag 30"
+    },
+    {
+     "Advance": "Blind Fighting",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "Per 30"
+    },
+    {
+     "Advance": "Quick Draw",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Resistance (Fear)",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Resistance (Psychic Techniques)",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Pilot (Spacecraft) +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Pilot (Spacecraft)"
+    },
+    {
+     "Advance": "Forbidden Lore (Webway)",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Leader of Outcasts",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Eldar, Character Creation Only"
+    }
+   ]
+  },
+  {
+   "page": 30,
+   "kind": "advances",
+   "title": "The Path of the Outcast Rank 2",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Awareness +10",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "Awareness"
+    },
+    {
+     "Advance": "Climb",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Trade (Any)",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Charm +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Charm"
+    },
+    {
+     "Advance": "Command +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Command"
+    },
+    {
+     "Advance": "Common Lore (Eldar) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Common Lore (Eldar)"
+    },
+    {
+     "Advance": "Common Lore (War)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Deceive +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Deceive"
+    },
+    {
+     "Advance": "Demolition",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Interrogation",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Forbidden Lore (Warp)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Literacy",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Navigation (Stellar)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Scrutiny",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Tracking",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Deadeye Shot",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "BS 30"
+    },
+    {
+     "Advance": "Iron Discipline",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "WP 30, Command"
+    },
+    {
+     "Advance": "Rapid Reaction",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "AG 40"
+    },
+    {
+     "Advance": "Sure Strike",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "WS 30"
+    },
+    {
+     "Advance": "Exotic Weapon Training (Any Eldar)",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Combat Master",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WS 30"
+    },
+    {
+     "Advance": "Hard Target",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "AG 40"
+    }
+   ]
+  },
+  {
+   "page": 31,
+   "kind": "advances",
+   "title": "The Path of the Outcast Rank 3",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Acrobatics +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Acrobatics"
+    },
+    {
+     "Advance": "Awareness +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Awareness +10"
+    },
+    {
+     "Advance": "Barter",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Blather",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Commerce",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Dodge +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Dodge"
+    },
+    {
+     "Advance": "Forbidden Lore (Xenos) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Forbidden Lore (Xenos)"
+    },
+    {
+     "Advance": "Navigation (Surface)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Search",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Shadowing",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Silent Move +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Silent Move"
+    },
+    {
+     "Advance": "Rapid Reload",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Technical Knock",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "Int 30"
+    },
+    {
+     "Advance": "Two-Weapon Wielder (Ballistic)",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "BS 35, AG 35"
+    },
+    {
+     "Advance": "Pilot (Spacecraft) +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Pilot (Spacecraft) +10"
+    },
+    {
+     "Advance": "Medicae",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Exotic Weapon Training (Any Eldar)",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Air of Authority",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Eldar Talent (x2)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Must Meet Talent Prerequisites"
+    },
+    {
+     "Advance": "Hip Shooting",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "BS 40, AG 40"
+    },
+    {
+     "Advance": "Mighty Shot",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "BS 40"
+    }
+   ]
+  },
+  {
+   "page": 31,
+   "kind": "advances",
+   "title": "The Path of the Outcast Rank 4",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Drive (Skimmer)",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Common Lore (Imperium)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Common Lore (Koronus Expanse) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Common Lore (Koronus Expanse)"
+    },
+    {
+     "Advance": "Demolition",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Disguise",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Evaluate",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Intimidate",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Inquiry",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Logic",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Pilot (Flyer)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Pilot (Personal) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Pilot (Personal)"
+    },
+    {
+     "Advance": "Survival",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Disarm",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "AG 30"
+    },
+    {
+     "Advance": "Two-Weapon Wielder (Melee)",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "AG 35, WS 35"
+    },
+    {
+     "Advance": "Forbidden Lore (Black Library)",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Navigation (Webway)",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Exotic Weapon Training (Any Eldar)",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Berserk Charge",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Crack Shot",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "BS 40"
+    },
+    {
+     "Advance": "Double Team",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Eldar Talent (x2)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Must Meet Talent Prerequisites"
+    },
+    {
+     "Advance": "Into the Jaws of Hell",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Iron Discipline"
+    },
+    {
+     "Advance": "Lightning Reflexes",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Total Recall",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Int 30"
+    }
+   ]
+  },
+  {
+   "page": 32,
+   "kind": "advances",
+   "title": "The Path of the Outcast Rank 5",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Common Lore (Eldar) +20",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "Common Lore (Eldar) +10"
+    },
+    {
+     "Advance": "Common Lore (Koronus Expanse) +20",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "Common Lore (Koronus Expanse) +10"
+    },
+    {
+     "Advance": "Trade (Any) +10",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "Trade (Any)"
+    },
+    {
+     "Advance": "Concealment +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Concealment"
+    },
+    {
+     "Advance": "Gamble",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Security",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Sleight of Hand",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Climb +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Climb"
+    },
+    {
+     "Advance": "Inquiry",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Scrutiny +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Scrutiny"
+    },
+    {
+     "Advance": "Tech Use",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Exotic Weapon Training (Any Eldar)",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Assassin Strike",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Eldar Talent",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Must Meet Talent Prerequisites"
+    },
+    {
+     "Advance": "Foresight",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Int 30"
+    },
+    {
+     "Advance": "Master & Commander",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Int 35, Fel 35"
+    },
+    {
+     "Advance": "Marksman",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "BS 35"
+    },
+    {
+     "Advance": "Precise Blow",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WS 40, Sure Strike"
+    },
+    {
+     "Advance": "Step Aside",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "AG 40, Dodge"
+    },
+    {
+     "Advance": "Swift Attack",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WS 35"
+    }
+   ]
+  },
+  {
+   "page": 32,
+   "kind": "advances",
+   "title": "The Path of the Outcast Rank 6",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Charm +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Charm +10"
+    },
+    {
+     "Advance": "Command +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Command +10"
+    },
+    {
+     "Advance": "Common Lore (War) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Common Lore (War)"
+    },
+    {
+     "Advance": "Deceive +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Deceive +10"
+    },
+    {
+     "Advance": "Demolition +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Demolition"
+    },
+    {
+     "Advance": "Drive (Skimmer) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Drive (Skimmer)"
+    },
+    {
+     "Advance": "Forbidden Lore (Xenos) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Forbidden Lore (Xenos) +10"
+    },
+    {
+     "Advance": "Intimidate +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Intimidate"
+    },
+    {
+     "Advance": "Inquiry +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Inquiry"
+    },
+    {
+     "Advance": "Pilot (Flyers) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Pilot (Flyers)"
+    },
+    {
+     "Advance": "Scrutiny +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Scrutiny +10"
+    },
+    {
+     "Advance": "Shadowing +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Shadowing"
+    },
+    {
+     "Advance": "Survival +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Survival"
+    },
+    {
+     "Advance": "Tracking +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Tracking"
+    },
+    {
+     "Advance": "Pilot (Personal) +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Pilot (Personal) +10"
+    },
+    {
+     "Advance": "Blademaster",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": "WS 30, Melee Weapon Training (Any)"
+    },
+    {
+     "Advance": "Counter Attack",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WS 40"
+    },
+    {
+     "Advance": "Eldar Talent (x2)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Must Meet Talent Prerequisites"
+    },
+    {
+     "Advance": "Exotic Weapon Training (Any Eldar)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Furious Assault",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WS 35"
+    },
+    {
+     "Advance": "Master Orator",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Sharpshooter",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "BS 40, Deadeye Shot"
+    },
+    {
+     "Advance": "Void Tactician",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Int 35"
+    }
+   ]
+  },
+  {
+   "page": 33,
+   "kind": "advances",
+   "title": "The Path of the Outcast Rank 7",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Climb +20",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "Climb +10"
+    },
+    {
+     "Advance": "Evaluate +10",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "Evaluate"
+    },
+    {
+     "Advance": "Acrobatics +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Acrobatics +10"
+    },
+    {
+     "Advance": "Common Lore (War) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Common Lore (War) +10"
+    },
+    {
+     "Advance": "Concealment +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Concealment +10"
+    },
+    {
+     "Advance": "Dodge +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Dodge +10"
+    },
+    {
+     "Advance": "Drive (Skimmer) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Drive (Skimmer) +10"
+    },
+    {
+     "Advance": "Logic +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Logic"
+    },
+    {
+     "Advance": "Navigation (Webway) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Navigation (Webway)"
+    },
+    {
+     "Advance": "Security +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Security"
+    },
+    {
+     "Advance": "Silent Move +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Silent Move +10"
+    },
+    {
+     "Advance": "Sleight of Hand +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Sleight of Hand"
+    },
+    {
+     "Advance": "Survival +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Survival +10"
+    },
+    {
+     "Advance": "Tracking +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Tracking +10"
+    },
+    {
+     "Advance": "Forbidden Lore (Black Library) +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Forbidden Lore (Black Library)"
+    },
+    {
+     "Advance": "Forbidden Lore (Warp) +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Forbidden Lore (Warp)"
+    },
+    {
+     "Advance": "Forbidden Lore (Webway) +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Forbidden Lore (Webway)"
+    },
+    {
+     "Advance": "Shadowing +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Shadowing +10"
+    },
+    {
+     "Advance": "Crippling Strike",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WS 50"
+    },
+    {
+     "Advance": "Dual Strike",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "AG 40, Two-Weapon Wielder (Melee)"
+    },
+    {
+     "Advance": "Exotic Weapon Training (Any Eldar)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Talented (Pilot (Any))",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Fearless",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Unarmed Warrior",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WS 35, AG 35"
+    },
+    {
+     "Advance": "Eldar Talent",
+     "Cost": "1000",
+     "Type": "Talent",
+     "Prerequisites": "Must Meet Talent Prerequisites"
+    }
+   ]
+  },
+  {
+   "page": 33,
+   "kind": "advances",
+   "title": "The Path of the Outcast Rank 8",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Ciphers (Underworld) +10",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "Ciphers (Underworld)"
+    },
+    {
+     "Advance": "Trade (Any) +20",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "Trade (Any) +10"
+    },
+    {
+     "Advance": "Blather +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Blather"
+    },
+    {
+     "Advance": "Commerce +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Commerce"
+    },
+    {
+     "Advance": "Demolition +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Demolition +10"
+    },
+    {
+     "Advance": "Interrogation +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Interrogation +10"
+    },
+    {
+     "Advance": "Intimidate +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Intimidate +10"
+    },
+    {
+     "Advance": "Inquiry +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Inquiry +10"
+    },
+    {
+     "Advance": "Logic +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Logic +10"
+    },
+    {
+     "Advance": "Navigation (Webway) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Navigation (Webway) +10"
+    },
+    {
+     "Advance": "Pilot (Flyers) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Pilot (Flyers) +10"
+    },
+    {
+     "Advance": "Security +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Security +10"
+    },
+    {
+     "Advance": "Sleight of Hand +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Sleight of Hand +10"
+    },
+    {
+     "Advance": "Forbidden Lore (Black Library) +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Forbidden Lore (Black Library) +10"
+    },
+    {
+     "Advance": "Forbidden Lore (Warp) +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Forbidden Lore (Warp) +10"
+    },
+    {
+     "Advance": "Forbidden Lore (Webway) +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Forbidden Lore (Webway) +10"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Crushing Blow",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "S 40"
+    },
+    {
+     "Advance": "Exotic Weapon Training (Any Eldar)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Infused Knowledge",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Int 40"
+    },
+    {
+     "Advance": "Hotshot Pilot",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Pilot (Any), Agility 40"
+    },
+    {
+     "Advance": "Unarmed Master",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WS 45, AG 40, Unarmed Warrior"
+    },
+    {
+     "Advance": "Wall of Steel",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "AG 35"
+    },
+    {
+     "Advance": "Eldar Talent (x2)",
+     "Cost": "1000",
+     "Type": "Talent",
+     "Prerequisites": "Must Meet Talent Prerequisites"
+    },
+    {
+     "Advance": "Lightning Attack",
+     "Cost": "1000",
+     "Type": "Talent",
+     "Prerequisites": "Swift Attack"
+    },
+    {
+     "Advance": "Unnatural Agility (x3)",
+     "Cost": "1000",
+     "Type": "Talent",
+     "Prerequisites": "Unnatural Agility (x2)"
+    }
+   ]
+  },
+  {
+   "page": 37,
+   "kind": "characteristics",
+   "title": "The Path of the Seer Characteristic Advances",
+   "image": true,
+   "rows": [
+    {
+     "Characteristic": "Weapon Skill",
+     "Simple": "100",
+     "Intermediate": "250",
+     "Trained": "500",
+     "Expert": "750"
+    },
+    {
+     "Characteristic": "Ballistic Skill",
+     "Simple": "250",
+     "Intermediate": "500",
+     "Trained": "750",
+     "Expert": "1000"
+    },
+    {
+     "Characteristic": "Strength",
+     "Simple": "500",
+     "Intermediate": "750",
+     "Trained": "1000",
+     "Expert": "2500"
+    },
+    {
+     "Characteristic": "Toughness",
+     "Simple": "500",
+     "Intermediate": "750",
+     "Trained": "1000",
+     "Expert": "2500"
+    },
+    {
+     "Characteristic": "Agility",
+     "Simple": "100",
+     "Intermediate": "250",
+     "Trained": "500",
+     "Expert": "750"
+    },
+    {
+     "Characteristic": "Intelligence",
+     "Simple": "250",
+     "Intermediate": "500",
+     "Trained": "750",
+     "Expert": "1000"
+    },
+    {
+     "Characteristic": "Perception",
+     "Simple": "250",
+     "Intermediate": "500",
+     "Trained": "750",
+     "Expert": "1000"
+    },
+    {
+     "Characteristic": "Willpower",
+     "Simple": "100",
+     "Intermediate": "250",
+     "Trained": "500",
+     "Expert": "750"
+    },
+    {
+     "Characteristic": "Fellowship",
+     "Simple": "500",
+     "Intermediate": "750",
+     "Trained": "1000",
+     "Expert": "2500"
+    }
+   ]
+  },
+  {
+   "page": 37,
+   "kind": "advances",
+   "title": "The Path of the Seer Rank 1",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Common Lore (Koronus Expanse)",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Concealment",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Forbidden Lore (Black Library)",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Forbidden Lore (Xenos)",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Invocation",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Literacy",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Navigate (Stellar)",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Navigate (Warp)",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Navigate (Webway)",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Search",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Silent Move",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Speak Langauge (High Gothic)",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Tracking",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Psychic Technique (x2)",
+     "Cost": "100",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Ambidextrous",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "Ag 30"
+    },
+    {
+     "Advance": "Guardian",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "Ag 40"
+    },
+    {
+     "Advance": "Jaded",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "WP 30"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Leader of Outcasts",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Eldar, Character Creation Only"
+    },
+    {
+     "Advance": "Secrets of the Seers",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Eldar, Psy Rating, The Path of the Seer Career Path"
+    },
+    {
+     "Advance": "Wanderer's Familiarity",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Eldar, Psy Rating, The Path of the Seer Career Path"
+    },
+    {
+     "Advance": "Warp Affinnity",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Psy Rating"
+    }
+   ]
+  },
+  {
+   "page": 37,
+   "kind": "advances",
+   "title": "The Path of the Seer Rank 2",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Acrobatics",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Awareness +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Awareness"
+    },
+    {
+     "Advance": "Climb",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Forbidden Lore (Psykers) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Forbidden Lore (Psykers)"
+    },
+    {
+     "Advance": "Forbidden Lore (Warp) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Forbidden Lore (Warp)"
+    },
+    {
+     "Advance": "Forbidden Lore (Webway) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Forbidden Lore (Webway)"
+    },
+    {
+     "Advance": "Navigation (Stellar) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Navigation (Stellar)"
+    },
+    {
+     "Advance": "Navigation (Warp) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Navigation (Warp)"
+    },
+    {
+     "Advance": "Navigation (Webway) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Navigation (Webway)"
+    },
+    {
+     "Advance": "Psyniscience +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Psyniscience"
+    },
+    {
+     "Advance": "Scrutiny",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Armour of Contempt",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "WP 40"
+    },
+    {
+     "Advance": "Foresight",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "Int 30"
+    },
+    {
+     "Advance": "Leap Up",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "Ag 30"
+    },
+    {
+     "Advance": "Psychic Technique (x2)",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Sure Strike",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "WS 30"
+    },
+    {
+     "Advance": "Takedown",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Total Recall",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "Int 30"
+    },
+    {
+     "Advance": "Exotic Weapon Training (Any Eldar)",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Psy Rating 3",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": "Psy Rating 2"
+    },
+    {
+     "Advance": "Resistance (Psychic Techniques)",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 38,
+   "kind": "advances",
+   "title": "The Path of the Seer Rank 3",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Awareness +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Awareness +10"
+    },
+    {
+     "Advance": "Deceive",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Dodge +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Dodge"
+    },
+    {
+     "Advance": "Forbidden Lore (Black Library) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Forbidden Lore (Black Library)"
+    },
+    {
+     "Advance": "Forbidden Lore (Psykers) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Forbidden Lore (Psykers) +10"
+    },
+    {
+     "Advance": "Forbidden Lore (Warp) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Forbidden Lore (Warp) +10"
+    },
+    {
+     "Advance": "Forbidden Lore (Webway) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Forbidden Lore (Webway) +10"
+    },
+    {
+     "Advance": "Forbidden Lore (Xenos) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Forbidden Lore (Xenos)"
+    },
+    {
+     "Advance": "Inquiry",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Navigation (Stellar) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Navigation (Stellar) +10"
+    },
+    {
+     "Advance": "Navigation (Warp) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Navigation (Warp) +10"
+    },
+    {
+     "Advance": "Navigation (Webway) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Navigation (Webway) +10"
+    },
+    {
+     "Advance": "Psyniscience +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Psyniscience +10"
+    },
+    {
+     "Advance": "Tracking +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Tracking"
+    },
+    {
+     "Advance": "Psy Rating 4",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "Psy Rating 3"
+    },
+    {
+     "Advance": "Psychic Technique (x2)",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Rapid Reload",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Exotic Weapon Training (Any Eldar)",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Eldar Talent (x2)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Must Meet Prerequisites"
+    },
+    {
+     "Advance": "Psychic Discipline (Any Non-Eldar)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Psy Rating"
+    },
+    {
+     "Advance": "Strong Minded",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WP 30, Resistance (Psychic Techniques)"
+    }
+   ]
+  },
+  {
+   "page": 38,
+   "kind": "advances",
+   "title": "The Path of the Seer Rank 4",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Concealment +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Concealment"
+    },
+    {
+     "Advance": "Forbidden Lore (Pirates)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Invocation +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Invocation"
+    },
+    {
+     "Advance": "Pilot (Spacecraft)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Scrutiny +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Scrutiny"
+    },
+    {
+     "Advance": "Search +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Search"
+    },
+    {
+     "Advance": "Silent Move +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Silent Move"
+    },
+    {
+     "Advance": "Survival",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Tracking +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Tracking +10"
+    },
+    {
+     "Advance": "Disarm",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "Ag 30"
+    },
+    {
+     "Advance": "Meditation",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Psy Rating 5",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "Psy Rating 4"
+    },
+    {
+     "Advance": "Psychic Technique (x2)",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Two-Weapon Wielder (Melee)",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Exotic Weapon Training (Any Eldar)",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Eldar Talent (x2)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Must Meet Prerequisites"
+    },
+    {
+     "Advance": "Eldar Psychic Technique",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Eldar, Psy Rating, The Path of the Seer Career Path"
+    },
+    {
+     "Advance": "Marksman",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "BS 35"
+    },
+    {
+     "Advance": "Psychic Discipline (Eldar)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Eldar, Psy Rating, The Path of the Seer Career Path"
+    }
+   ]
+  },
+  {
+   "page": 39,
+   "kind": "advances",
+   "title": "The Path of the Seer Rank 5",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Acrobatics +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Acrobatics"
+    },
+    {
+     "Advance": "Climb +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Climb"
+    },
+    {
+     "Advance": "Command",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Common Lore (Eldar) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Common Lore (Eldar)"
+    },
+    {
+     "Advance": "Deceive +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Deceive"
+    },
+    {
+     "Advance": "Forbidden Lore (Xenos) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Forbidden Lore (Xenos) +10"
+    },
+    {
+     "Advance": "Inquiry +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Inquiry"
+    },
+    {
+     "Advance": "Invocation +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Invocation +10"
+    },
+    {
+     "Advance": "Air of Authority",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Precise Blow",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "WS 40, Sure Strike"
+    },
+    {
+     "Advance": "Psy Rating 6",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "Psy Rating 5"
+    },
+    {
+     "Advance": "Two Weapon Wielder (Ballistic)",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "BS 35, Ag 35"
+    },
+    {
+     "Advance": "Exotic Weapon Training (Any Eldar)",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Psychic Technique (x2)",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Assassin Strike",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Ag 40, Acrobatics"
+    },
+    {
+     "Advance": "Eldar Talent",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Must Meet Prerequisites"
+    },
+    {
+     "Advance": "Eldar Psychic Technique",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Eldar, Psy Rating, The Path of the Seer Career Path"
+    },
+    {
+     "Advance": "Favored by the Warp",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WP 35"
+    },
+    {
+     "Advance": "Warp Sense",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Psy Rating, Psyniscience, Per 30+"
+    }
+   ]
+  },
+  {
+   "page": 39,
+   "kind": "advances",
+   "title": "The Path of the Seer Rank 6",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Acrobatics +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Acrobatics +10"
+    },
+    {
+     "Advance": "Concealment +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Concealment +10"
+    },
+    {
+     "Advance": "Forbidden Lore (Black Library) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Forbidden Lore (Black Library) +10"
+    },
+    {
+     "Advance": "Forbidden Lore (Pirates) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Forbidden Lore (Pirates)"
+    },
+    {
+     "Advance": "Pilot (Spacecraft) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Pilot (Spacecraft)"
+    },
+    {
+     "Advance": "Silent Move +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Silent Move +10"
+    },
+    {
+     "Advance": "Survival +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Survival"
+    },
+    {
+     "Advance": "Deadeye Shot",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "BS 30"
+    },
+    {
+     "Advance": "Swift Attack",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Blademaster",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": "WS 30, Melee Weapon Training (Any)"
+    },
+    {
+     "Advance": "Psychic Technique (x2)",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Bastion of Iron Will",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Psy Rating, Strong Minded, WP 40"
+    },
+    {
+     "Advance": "Counter-Attack",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WS 40"
+    },
+    {
+     "Advance": "Eldar Psychic Technique (x2)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Eldar, Psy Rating, The Path of the Seer Career Path"
+    },
+    {
+     "Advance": "Eldar Talent (x2)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Must Meet Prerequisites"
+    },
+    {
+     "Advance": "Exotic Weapon Training (Any Eldar)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Improved Warp Sense",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Warp Sense"
+    },
+    {
+     "Advance": "Psychic Discipline (Any Non-Eldar)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Psy Rating"
+    },
+    {
+     "Advance": "Talented (Any)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 40,
+   "kind": "advances",
+   "title": "The Path of the Seer Rank 7",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Charm",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Climb +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Climb +10"
+    },
+    {
+     "Advance": "Command +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Command"
+    },
+    {
+     "Advance": "Common Lore (Eldar) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Common Lore (Eldar) +10"
+    },
+    {
+     "Advance": "Deceive +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Deceive +10"
+    },
+    {
+     "Advance": "Dodge +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Dodge +10"
+    },
+    {
+     "Advance": "Inquiry +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Inquiry +10"
+    },
+    {
+     "Advance": "Survival +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Survival +10"
+    },
+    {
+     "Advance": "Into the Jaws of Hell",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "Iron Discipline"
+    },
+    {
+     "Advance": "Iron Discipline",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "WP 30, Command"
+    },
+    {
+     "Advance": "Quick Draw",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Rapid Reaction",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "Ag 40"
+    },
+    {
+     "Advance": "Crushing Blow",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "S 40"
+    },
+    {
+     "Advance": "Eldar Psychic Technique (X2)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Eldar, Psy Rating, The Path of the Seer Career Path"
+    },
+    {
+     "Advance": "Exotic Weapon Training (Any Eldar)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Psy Rating 7",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Psy Rating 6"
+    },
+    {
+     "Advance": "Psychic Technique (x2)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Step Aside",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Ag 40, Dodge"
+    },
+    {
+     "Advance": "Warp Conduit",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Psy Rating, Strong Minded, WP 50"
+    },
+    {
+     "Advance": "Eldar Talent",
+     "Cost": "1000",
+     "Type": "Talent",
+     "Prerequisites": "Must Meet Prerequisites"
+    }
+   ]
+  },
+  {
+   "page": 40,
+   "kind": "advances",
+   "title": "The Path of the Seer Rank 8",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Charm +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Charm"
+    },
+    {
+     "Advance": "Charm +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Charm +10"
+    },
+    {
+     "Advance": "Command +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Command +10"
+    },
+    {
+     "Advance": "Forbidden Lore (Pirates) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Forbidden Lore (Pirates) +10"
+    },
+    {
+     "Advance": "Pilot (Spacecraft) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Pilot (Spacecraft) +10"
+    },
+    {
+     "Advance": "Sharpshooter",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "BS 40, Deadeye Shot"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Blind Fighting",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Per 30"
+    },
+    {
+     "Advance": "Duty Unto Death",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WP 45"
+    },
+    {
+     "Advance": "Eldar Psychic Technique (x2)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Eldar, Psy Rating, The Path of the Seer Career Path"
+    },
+    {
+     "Advance": "Fearless",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Hard Target",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Ag 40"
+    },
+    {
+     "Advance": "Lightning Attack",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Swift Attack"
+    },
+    {
+     "Advance": "Lightning Reflexes",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Mighty Shot",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "BS 40, Deadeye Shot"
+    },
+    {
+     "Advance": "Psy Rating 8",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Psy Rating 7"
+    },
+    {
+     "Advance": "Psychic Technique (x2)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Wall of Steel",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Ag 35"
+    },
+    {
+     "Advance": "Eldar Talent (x2)",
+     "Cost": "1000",
+     "Type": "Talent",
+     "Prerequisites": "Must Meet Prerequisites"
+    },
+    {
+     "Advance": "Unnatural Willpower (x2)",
+     "Cost": "1000",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 83,
+   "kind": "advances",
+   "title": "Bonesinger",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Common Lore (Imperium)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Common Lore (Tech)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Common Lore (Tech) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Common Lore (Tech)"
+    },
+    {
+     "Advance": "Common Lore (Tech) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Common Lore (Tech) +10"
+    },
+    {
+     "Advance": "Demolition",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Evaluate",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Forbidden Lore (Archeotech)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Forbidden Lore (Archeotech) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Forbidden Lore (Archeotech)"
+    },
+    {
+     "Advance": "Forbidden Lore (Archeotech) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Forbidden Lore (Archeotech) +10"
+    },
+    {
+     "Advance": "Logic",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Medicae",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Medicae +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Medicae"
+    },
+    {
+     "Advance": "Medicae +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Medicae +10"
+    },
+    {
+     "Advance": "Scholastic Lore (Chymistry)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Tech-Use",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Tech-Use +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Tech-Use"
+    },
+    {
+     "Advance": "Tech-Use +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Tech-Use +10"
+    },
+    {
+     "Advance": "Trade (Armorer)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Trade (Armorer) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Trade (Armorer)"
+    },
+    {
+     "Advance": "Trade (Armorer) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Trade (Armorer) +10"
+    },
+    {
+     "Advance": "Trade (Shipwright)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Trade (Shipwright) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Trade (Shipwright)"
+    },
+    {
+     "Advance": "Trade (Shipwright) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Trade (Shipwright) +10"
+    },
+    {
+     "Advance": "Psy Rating 5",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "Psy Rating 4"
+    },
+    {
+     "Advance": "Psychic Technique (x2)",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Technical Knock",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "Int 30"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Total Recall",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Int 30"
+    },
+    {
+     "Advance": "Gun Blessing",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Does not have normal prerequisite"
+    },
+    {
+     "Advance": "Wraithbone Calling",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Bonesinger"
+    },
+    {
+     "Advance": "Wraithbone Manipulation",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Bonesinger"
+    }
+   ]
+  },
+  {
+   "page": 85,
+   "kind": "advances",
+   "title": "Corsair Prince",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Barter +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Barter"
+    },
+    {
+     "Advance": "Barter +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Barter +10"
+    },
+    {
+     "Advance": "Charm +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Charm +10"
+    },
+    {
+     "Advance": "Chem Use +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Chem Use"
+    },
+    {
+     "Advance": "Chem Use +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Chem Use +10"
+    },
+    {
+     "Advance": "Command +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Command +10"
+    },
+    {
+     "Advance": "Commerce +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Commerce +10"
+    },
+    {
+     "Advance": "Drive (Skimmer) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Drive (Skimmer)"
+    },
+    {
+     "Advance": "Forbidden Lore (Pirates) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Forbidden Lore (Pirates)"
+    },
+    {
+     "Advance": "Forbidden Lore (Pirates) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Forbidden Lore (Pirates) +10"
+    },
+    {
+     "Advance": "Gamble +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Gamble"
+    },
+    {
+     "Advance": "Gamble +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Gamble +10"
+    },
+    {
+     "Advance": "Medicae +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Medicae"
+    },
+    {
+     "Advance": "Medicae +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Medicae +10"
+    },
+    {
+     "Advance": "Navigation (Stellar) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Navigation (Stellar)"
+    },
+    {
+     "Advance": "Navigation (Stellar) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Navigation (Stellar +10"
+    },
+    {
+     "Advance": "Pilot (Flyers) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Pilot (Flyers)"
+    },
+    {
+     "Advance": "Pilot (Personal) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Pilot (Personal) +10"
+    },
+    {
+     "Advance": "Blademaster",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WS 30, Melee Weapon Training (Any)"
+    },
+    {
+     "Advance": "Blind Fighting",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Per 30"
+    },
+    {
+     "Advance": "Chem Geld",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Counter Attack",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WS 40"
+    },
+    {
+     "Advance": "Decadence",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "T 30"
+    },
+    {
+     "Advance": "Die Hard",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WP 40"
+    },
+    {
+     "Advance": "Guardian",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Ag 40"
+    },
+    {
+     "Advance": "Gunslinger",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "BS 40, Two Weapon Wielder (Ballistic)"
+    },
+    {
+     "Advance": "Hard Bargain",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Independent Targeting",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "BS 40"
+    },
+    {
+     "Advance": "Master Orator",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Paranoia",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Strong Minded",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WP 30, Resistance (Psychic Techniques)"
+    },
+    {
+     "Advance": "Void Tactician",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Int 35"
+    }
+   ]
+  },
+  {
+   "page": 87,
+   "kind": "advances",
+   "title": "Harlequin",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Acrobatics +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Acrobatics"
+    },
+    {
+     "Advance": "Acrobatics +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Acrobatics +10"
+    },
+    {
+     "Advance": "Awareness +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Awareness +10"
+    },
+    {
+     "Advance": "Common Lore (Any) (x2)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Common Lore (Any) +10 (x2)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Common Lore (Any)"
+    },
+    {
+     "Advance": "Common Lore (Any) +20 (x2)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Common Lore (Any) +10"
+    },
+    {
+     "Advance": "Contortionist",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Contortionist +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Contortionist"
+    },
+    {
+     "Advance": "Contortionist +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Contortionist +10"
+    },
+    {
+     "Advance": "Dodge +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Dodge"
+    },
+    {
+     "Advance": "Dodge +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Dodge +10"
+    },
+    {
+     "Advance": "Forbidden Lore (Any) (x2)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Forbidden Lore (Any) +10 (x2)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Forbidden Lore (Any)"
+    },
+    {
+     "Advance": "Forbidden Lore (Any) +20 (x2)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Forbidden Lore (Any) +10"
+    },
+    {
+     "Advance": "Perform (Any) (x3)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Perform (Any)+10 (x3)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Perform (Any)"
+    },
+    {
+     "Advance": "Perform (Any) +20 (x3)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Perform (Any) +10"
+    },
+    {
+     "Advance": "Scholastic Lore (Any) x2",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Scholastic Lore (Any) x2 +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Scholastic Lore (Any)"
+    },
+    {
+     "Advance": "Scholastic Lore (Any) x2 +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Scholastic Lore (Any) +10"
+    },
+    {
+     "Advance": "Trade (Remembrancer)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Trade (Remembrancer) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Trade (Remembrancer)"
+    },
+    {
+     "Advance": "Trade (Remembrancer) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Trade (Remembrancer) +10"
+    },
+    {
+     "Advance": "Two-Weapon Wielder (Ballistic)",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "BS 35, AG 35"
+    },
+    {
+     "Advance": "Two-Weapon Wielder (Melee)",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "WS 35, AG 35"
+    },
+    {
+     "Advance": "Crushing Blow",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "S 40"
+    },
+    {
+     "Advance": "Step Aside",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "AG 40, Dodge"
+    },
+    {
+     "Advance": "Swift Attack",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WS 35"
+    },
+    {
+     "Advance": "Talented (Acrobatics)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    }
+   ]
+  }
+ ]
+}

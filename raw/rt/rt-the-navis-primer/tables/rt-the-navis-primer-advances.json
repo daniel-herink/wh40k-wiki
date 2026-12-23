@@ -1,0 +1,1903 @@
+{
+ "book": "rt-the-navis-primer",
+ "tables": [
+  {
+   "page": 62,
+   "kind": "characteristics",
+   "title": "Ork Weirdboy Characteristic Advances",
+   "rows": [
+    {
+     "Characteristic": "Weapon Skill",
+     "Simple": "250",
+     "Intermediate": "500",
+     "Trained": "750",
+     "Expert": "1,000"
+    },
+    {
+     "Characteristic": "Ballistic Skill",
+     "Simple": "500",
+     "Intermediate": "750",
+     "Trained": "1,000",
+     "Expert": "2,500"
+    },
+    {
+     "Characteristic": "Strength",
+     "Simple": "100",
+     "Intermediate": "250",
+     "Trained": "500",
+     "Expert": "750"
+    },
+    {
+     "Characteristic": "Toughness",
+     "Simple": "100",
+     "Intermediate": "250",
+     "Trained": "500",
+     "Expert": "750"
+    },
+    {
+     "Characteristic": "Agility",
+     "Simple": "500",
+     "Intermediate": "750",
+     "Trained": "1,000",
+     "Expert": "2,500"
+    },
+    {
+     "Characteristic": "Intelligence",
+     "Simple": "250",
+     "Intermediate": "500",
+     "Trained": "750",
+     "Expert": "1,000"
+    },
+    {
+     "Characteristic": "Perception",
+     "Simple": "250",
+     "Intermediate": "500",
+     "Trained": "750",
+     "Expert": "1,000"
+    },
+    {
+     "Characteristic": "Willpower",
+     "Simple": "100",
+     "Intermediate": "250",
+     "Trained": "500",
+     "Expert": "750"
+    },
+    {
+     "Characteristic": "Fellowship",
+     "Simple": "500",
+     "Intermediate": "750",
+     "Trained": "1,000",
+     "Expert": "2,500"
+    }
+   ]
+  },
+  {
+   "page": 62,
+   "kind": "advances",
+   "title": "Rank 1 Ork Weirdboy Advances",
+   "rows": [
+    {
+     "Advance": "Peer (Any Ork)",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Common Lore (Koronus Expanse)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Psyniscience",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Heightened Senses (Smell)",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Psychic Techniques (x2)",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Resistance (Cold)",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Resistance (Heat)",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Resistance (Poison)",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Runtz",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "Ork"
+    },
+    {
+     "Advance": "Make It Stop",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Ork, Da Power of Waaagh!"
+    },
+    {
+     "Advance": "Melee Weapon Training (Universal)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Minderz (x2)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Ork, Da Power of Waaagh!"
+    }
+   ]
+  },
+  {
+   "page": 62,
+   "kind": "advances",
+   "title": "Rank 2 Ork Weirdboy Advances",
+   "rows": [
+    {
+     "Advance": "Carouse",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Speak Language (Ork) +10",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "Speak Language (Ork)"
+    },
+    {
+     "Advance": "Common Lore (Imperium)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Dodge",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Drive (Ground Vehicle)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Forbidden Lore (Xenos)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Psyniscience +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Psyniscience"
+    },
+    {
+     "Advance": "Exotic Weapon Training (Any One Ork)",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Sound Constitution (x2)",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Disturbing Voice",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Nerves of Steel",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Psychic Technique (x2)",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Quick Draw",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Sparky Squigs",
+     "Cost": "400",
+     "Type": "Talent",
+     "Prerequisites": "Ork, Da Power of Waaagh!, Runtz"
+    },
+    {
+     "Advance": "Brutal Charge",
+     "Cost": "500",
+     "Type": "Trait",
+     "Prerequisites": ""
+    }
+   ]
+  },
+  {
+   "page": 63,
+   "kind": "advances",
+   "title": "Rank 3 Ork Weirdboy Advances",
+   "rows": [
+    {
+     "Advance": "Awareness +10",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "Awareness"
+    },
+    {
+     "Advance": "Common Lore (Ork) +10",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "Common Lore (Ork)"
+    },
+    {
+     "Advance": "Common Lore (War) +10",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "Common Lore (War)"
+    },
+    {
+     "Advance": "Intimidate +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Intimidate"
+    },
+    {
+     "Advance": "Psyniscience +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Psyniscience +10"
+    },
+    {
+     "Advance": "Die Hard",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "WP 40"
+    },
+    {
+     "Advance": "Hardy",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "T 40"
+    },
+    {
+     "Advance": "Psy Rating 2",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "Psy Rating 1"
+    },
+    {
+     "Advance": "Da Nekst Best Fing",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": "Ork, Mob Rule"
+    },
+    {
+     "Advance": "Psychic Technique",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Resistance (Fear)",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Runtz",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": "Ork"
+    },
+    {
+     "Advance": "Sound Constitution (x2)",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Crushing Blow",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "S 40"
+    },
+    {
+     "Advance": "Throo Da Kosmos",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Ork, Power of Da Waaagh!, Psyniscience +10"
+    },
+    {
+     "Advance": "Lotsa Powa!",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Ork, Power of Da Waaagh!, Willpower 40"
+    },
+    {
+     "Advance": "Too ‘Ard Ta Care",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Ork, ‘Ard, T 50"
+    }
+   ]
+  },
+  {
+   "page": 63,
+   "kind": "advances",
+   "title": "Rank 4 Ork Weirdboy Advances",
+   "rows": [
+    {
+     "Advance": "Common Lore (Orks) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Common Lore (Orks) +10"
+    },
+    {
+     "Advance": "Common Lore (War) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Common Lore (War) +10"
+    },
+    {
+     "Advance": "Forbidden Lore (Psykers)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Forbidden Lore (Warp)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Forbidden Lore (Xenos) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Forbidden Lore (Xenos)"
+    },
+    {
+     "Advance": "Speak Language (Ork) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Speak Language (Ork) +10"
+    },
+    {
+     "Advance": "Command",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Annuva Powa",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": "Ork, Da Power of Waaagh!, Da Nekst Best Fing"
+    },
+    {
+     "Advance": "Sound Constitution (x2)",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Oh Zog!",
+     "Cost": "400",
+     "Type": "Talent",
+     "Prerequisites": "Ork, Da Power of Waaagh!, Runtz"
+    },
+    {
+     "Advance": "Psychic Technique (x2)",
+     "Cost": "400",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Da Big Shout",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Ork, Da Power of Waaagh!, Psy Rating 2, WP 35"
+    },
+    {
+     "Advance": "Ded ‘Ard",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Ork, ‘Ard, T 50"
+    },
+    {
+     "Advance": "Minderz (x2)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Ork, The Power of Da Waaagh!"
+    }
+   ]
+  },
+  {
+   "page": 63,
+   "kind": "advances",
+   "title": "Rank 5 Ork Weirdboy Advances",
+   "rows": [
+    {
+     "Advance": "Awareness +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Awareness +10"
+    },
+    {
+     "Advance": "Dodge +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Dodge"
+    },
+    {
+     "Advance": "Drive (Ground Vehicles) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Drive (Ground Vehicles)"
+    },
+    {
+     "Advance": "Intimidate +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Intimidate +10"
+    },
+    {
+     "Advance": "Speak Language (Low Gothic) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Speak Language (Low Gothic)"
+    },
+    {
+     "Advance": "Resistance (Psychic Techniques)",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Runtz",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": "Ork"
+    },
+    {
+     "Advance": "Sound Constitution (x2)",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Hulking",
+     "Cost": "300",
+     "Type": "Trait",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Glowy Stick",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Ork, Da Power of Waaagh!, WS 45, WP 35"
+    },
+    {
+     "Advance": "Psy Rating 3",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Psy Rating 2"
+    },
+    {
+     "Advance": "Psychic Technique",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    }
+   ]
+  },
+  {
+   "page": 64,
+   "kind": "advances",
+   "title": "Rank 6 Ork Weirdboy Advances",
+   "rows": [
+    {
+     "Advance": "Climb",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Common Lore (Imperium) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Forbidden Lore (Xenos) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Jaded",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "WP 30"
+    },
+    {
+     "Advance": "Sound Constitution (x2)",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Talented (Psyniscience)",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Peer (Any Ork)",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Warp Sense",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": "Psy Rating, Psyniscience, Per 30"
+    },
+    {
+     "Advance": "Bastion of Iron Will",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Psy Rating, Strong Minded, WP 40"
+    },
+    {
+     "Advance": "Berserk Charge",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Glowy Bubble",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Ork, The Power of Da Waaagh!, WP 40"
+    },
+    {
+     "Advance": "Iron Discipline",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WP 30, Command"
+    },
+    {
+     "Advance": "Psychic Technique (x2)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Strong Minded",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WP 30, Resistance (Psychic Techniques)"
+    },
+    {
+     "Advance": "Unnatural Strength x2",
+     "Cost": "800",
+     "Type": "Trait",
+     "Prerequisites": "Hulking"
+    }
+   ]
+  },
+  {
+   "page": 64,
+   "kind": "advances",
+   "title": "Rank 7 Ork Weirdboy Advances",
+   "rows": [
+    {
+     "Advance": "Swim",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Peer (Any Ork)",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Peer (The Insane)",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Command +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Command"
+    },
+    {
+     "Advance": "Combat Sense",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": "Per 40"
+    },
+    {
+     "Advance": "Crippling Strike",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WS 50"
+    },
+    {
+     "Advance": "Improved Warp Sense",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Warp Sense"
+    },
+    {
+     "Advance": "Lightning Reflexes",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Psy Rating 4",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Psy Rating 3"
+    },
+    {
+     "Advance": "Psychic Technique",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Runtz",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Ork"
+    },
+    {
+     "Advance": "Sound Constitution (x2)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Swift Attack",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Fear (1)",
+     "Cost": "1000",
+     "Type": "Trait",
+     "Prerequisites": "Hulking, Unnatural Strength, Intimidate +10"
+    }
+   ]
+  },
+  {
+   "page": 64,
+   "kind": "advances",
+   "title": "Rank 8 Ork Weirdboy Advances",
+   "rows": [
+    {
+     "Advance": "Climb +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Climb"
+    },
+    {
+     "Advance": "Command +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Command +10"
+    },
+    {
+     "Advance": "Swim +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Swim"
+    },
+    {
+     "Advance": "Sprint",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Blather",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Common Lore (Imperium) +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Common Lore (Imperium) +10"
+    },
+    {
+     "Advance": "Counter Attack",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WS 40"
+    },
+    {
+     "Advance": "Into the Jaws of Hell",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Iron Discipline"
+    },
+    {
+     "Advance": "Lightning Attack",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Swift Attack"
+    },
+    {
+     "Advance": "Psychic Technique (x2)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Runtz",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Sound Constitution (x2)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Unarmed Master",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WS 45, Ag 40, Unarmed Warrior"
+    },
+    {
+     "Advance": "Warphead",
+     "Cost": "1000",
+     "Type": "Talent",
+     "Prerequisites": "Ork, Da Power of Waaagh!, Psy Rating 4, 20+ Insanity Points"
+    }
+   ]
+  },
+  {
+   "page": 68,
+   "kind": "advances",
+   "title": "Acolyte of Abraxas Advances",
+   "rows": [
+    {
+     "Advance": "Scholastic Lore (Occult)",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Trade (Archaeologist)",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Common Lore (Koronus Expanse)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Common Lore (Koronus Expanse) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Common Lore (Koronus Expanse)"
+    },
+    {
+     "Advance": "Common Lore (Tech) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Common Lore (Tech) +10"
+    },
+    {
+     "Advance": "Forbidden Lore (Adeptus Mechanicus) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Forbidden Lore (Adeptus Mechanicus)"
+    },
+    {
+     "Advance": "Forbidden Lore (Archeotech) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Forbidden Lore (Archeotech) +10"
+    },
+    {
+     "Advance": "Forbidden Lore (Xenos)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Forbidden Lore (Xenos) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Forbidden Lore (Xenos)"
+    },
+    {
+     "Advance": "Scholastic Lore (Legend)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Trade (Archaeologist) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Trade (Archaeologist)"
+    },
+    {
+     "Advance": "Trade (Archaeologist) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Trade (Archaeologist) +10"
+    },
+    {
+     "Advance": "Dark Soul",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Infused Knowledge",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": "Int 40"
+    },
+    {
+     "Advance": "Resistance (Psychic Techniques)",
+     "Cost": "400",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Strong Minded",
+     "Cost": "400",
+     "Type": "Talent",
+     "Prerequisites": "WP 30, Resistance (Psychic Techniques)"
+    },
+    {
+     "Advance": "Corrupted Charge",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Int 45, 2+ Xenos Artefacts"
+    },
+    {
+     "Advance": "Unhallowed Discovery (x3)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Int 40, Xenos Artefact"
+    },
+    {
+     "Advance": "Warp Conduit",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Psy Rating, Strong Minded, WP 50"
+    },
+    {
+     "Advance": "Maglev Transcendence",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "Maglev Grace, Mechanicus Implants"
+    }
+   ]
+  },
+  {
+   "page": 70,
+   "kind": "advances",
+   "title": "Awakened Psyker Advances",
+   "rows": [
+    {
+     "Advance": "Awareness",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Concealment",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Forbidden Lore (Psykers)",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Psyniscience",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Charm",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Concealment +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Concealment"
+    },
+    {
+     "Advance": "Deceive",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Forbidden Lore (Heresy)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Forbidden Lore (The Warp)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Psyniscience + 10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Psyniscience"
+    },
+    {
+     "Advance": "Blind Fighting",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "Per 30"
+    },
+    {
+     "Advance": "Dark Soul",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Light Sleeper",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "Per 30"
+    },
+    {
+     "Advance": "Paranoia",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Disturbing Voice",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Jaded",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": "WP 30"
+    },
+    {
+     "Advance": "Heightened Senses (Choose One)",
+     "Cost": "400",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Sprint",
+     "Cost": "400",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Polyglot",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Int 40, Fel 30"
+    },
+    {
+     "Advance": "Psychic Technique (x4)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Warp Affinity",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Psyniscience"
+    },
+    {
+     "Advance": "Warp Sense",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Psy Rating, Psyniscience Skill, Per 30"
+    }
+   ]
+  },
+  {
+   "page": 72,
+   "kind": "advances",
+   "title": "Bonetrader Advances",
+   "rows": [
+    {
+     "Advance": "Awareness",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Blather",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Ciphers (Underworld)",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Concealment",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Deceive",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Dodge",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Evaluate",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Forbidden Lore (Psykers)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Forbidden Lore (Psykers) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Forbidden Lore (Psykers)"
+    },
+    {
+     "Advance": "Silent Move",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Trade (Archaeologist)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Resistance (Psychic Techniques)",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Sprint",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Forbidden Lore (Xenos)",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Forbidden Lore (Xenos) +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Forbidden Lore (Xenos)"
+    },
+    {
+     "Advance": "Hard Target",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": "Ag 40"
+    },
+    {
+     "Advance": "Strong Minded",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": "WP 30, Resistance (Psychic Techniques)"
+    },
+    {
+     "Advance": "Jaded",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": "WP 30"
+    },
+    {
+     "Advance": "Unremarkable",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Rapid Reaction",
+     "Cost": "400",
+     "Type": "Talent",
+     "Prerequisites": "Ag 40"
+    },
+    {
+     "Advance": "Mindtrap Maze",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WP 40, Int 40"
+    },
+    {
+     "Advance": "Whispers",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Int 40, Fel 30"
+    }
+   ]
+  },
+  {
+   "page": 74,
+   "kind": "advances",
+   "title": "Colchite ServoMaster Advances",
+   "rows": [
+    {
+     "Advance": "Awareness",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Ciphers (Underworld)",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Speak Language (Techna Lingua)",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Concealment",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Deceive",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Dodge",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Forbidden Lore (Xenos)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Intimidate",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Shadowing",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Binary Chatter",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Sprint",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Tech-Use",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Double Team",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Hard Target",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": "Ag 40"
+    },
+    {
+     "Advance": "Jaded",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": "WP 30"
+    },
+    {
+     "Advance": "Unremarkable",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Technical Knock",
+     "Cost": "400",
+     "Type": "Talent",
+     "Prerequisites": "Int 30"
+    },
+    {
+     "Advance": "Combat Formation",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Int 40"
+    },
+    {
+     "Advance": "Mastermind (x5)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Int 30, WP 30, Implanted Colchite Device"
+    },
+    {
+     "Advance": "Step Aside",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Ag 40, Dodge"
+    },
+    {
+     "Advance": "Whispers",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Int 40, Fel 30"
+    }
+   ]
+  },
+  {
+   "page": 76,
+   "kind": "advances",
+   "title": "Defender of the Fourth Cipher Advances",
+   "rows": [
+    {
+     "Advance": "Awareness +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Awareness +10"
+    },
+    {
+     "Advance": "Climb",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Common Lore (Imperium)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Common Lore (Imperium) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Common Lore (Imperium)"
+    },
+    {
+     "Advance": "Common Lore (Mercenaries)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Forbidden Lore (Psykers)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Forbidden Lore (Psykers) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Forbidden Lore (Psykers)"
+    },
+    {
+     "Advance": "Intimidate",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Intimidate +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Intimidate"
+    },
+    {
+     "Advance": "Tracking",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Tracking +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Tracking"
+    },
+    {
+     "Advance": "Light Sleeper",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "Per 30"
+    },
+    {
+     "Advance": "Paranoia",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Quick Draw",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Rapid Reaction",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Deadeye Shot",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": "BS 30"
+    },
+    {
+     "Advance": "Resistance (Psychic Techniques)",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Unarmed Warrior",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Duty Unto Death",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WP 45"
+    },
+    {
+     "Advance": "Eternal Vigilance",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Per 35, Paranoia"
+    },
+    {
+     "Advance": "Strong Minded",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WP 30, Resistance (Psychic Techniques)"
+    },
+    {
+     "Advance": "Crack Shot",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "BS 40"
+    },
+    {
+     "Advance": "Sure Strike",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "WS 30"
+    },
+    {
+     "Advance": "Pure Faith",
+     "Cost": "700",
+     "Type": "Talent",
+     "Prerequisites": ""
+    }
+   ]
+  },
+  {
+   "page": 78,
+   "kind": "advances",
+   "title": "Elutrian Devotee Advances",
+   "rows": [
+    {
+     "Advance": "Awareness",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Forbidden Lore (Navigators) +10",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "Forbidden Lore (Navigators)"
+    },
+    {
+     "Advance": "Forbidden Lore (Psykers)",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Forbidden Lore (The Warp) +10",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "Forbidden Lore (The Warp)"
+    },
+    {
+     "Advance": "Scholastic Lore (Navis Nobilite)",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Hatred (Daemon)s",
+     "Cost": "100",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Hatred (Psykers)",
+     "Cost": "100",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Awareness +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Awareness"
+    },
+    {
+     "Advance": "Deceive",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Psyniscience +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Psyniscience"
+    },
+    {
+     "Advance": "Psyniscience +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Psyniscience +10"
+    },
+    {
+     "Advance": "Scrutiny",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Heightened Senses (Choose One)",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Paranoia",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Dark Soul",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Jaded",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": "WP 30"
+    },
+    {
+     "Advance": "Litany of Hate",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": "Hatred"
+    },
+    {
+     "Advance": "Resistance (Psychic Techniques)",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Strong Minded",
+     "Cost": "400",
+     "Type": "Talent",
+     "Prerequisites": "WP 30, Resistance (Psychic Techniques)"
+    },
+    {
+     "Advance": "Warp Sense",
+     "Cost": "400",
+     "Type": "Talent",
+     "Prerequisites": "Navigator, Psyniscience Skill, Per 30"
+    },
+    {
+     "Advance": "Improved Warp Sense",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "Warp Sense"
+    }
+   ]
+  },
+  {
+   "page": 80,
+   "kind": "advances",
+   "title": "Psylakis Warder Advances",
+   "rows": [
+    {
+     "Advance": "Awareness",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Awareness +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Awareness"
+    },
+    {
+     "Advance": "Medicae",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Silent Move",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Scrutiny",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Scrutiny +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Scrutiny"
+    },
+    {
+     "Advance": "Search +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Search"
+    },
+    {
+     "Advance": "Blind Fighting",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "Per 30"
+    },
+    {
+     "Advance": "Combat Sense",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "Per 40"
+    },
+    {
+     "Advance": "Heightened Senses (Choose One)",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Light Sleeper",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "Per 30"
+    },
+    {
+     "Advance": "Paranoia",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Security",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Shadowing",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Disarm",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": "Ag 30"
+    },
+    {
+     "Advance": "Leap Up",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": "Ag 30"
+    },
+    {
+     "Advance": "Takedown",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Combat Master",
+     "Cost": "400",
+     "Type": "Talent",
+     "Prerequisites": "WS 30"
+    },
+    {
+     "Advance": "Duty Unto Death",
+     "Cost": "400",
+     "Type": "Talent",
+     "Prerequisites": "WP 45"
+    },
+    {
+     "Advance": "Guardian",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Ag 40"
+    },
+    {
+     "Advance": "Lightning Reflexes",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Rapid Reaction",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Ag 40"
+    }
+   ]
+  },
+  {
+   "page": 82,
+   "kind": "advances",
+   "title": "Witness of Dusk Advances",
+   "rows": [
+    {
+     "Advance": "Common Lore (Rogue Traders)",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Forbidden Lore (Warp)",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Forbidden Lore (Psykers)",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Forbidden Lore (Heresy)",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Intimidate",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Literacy",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Scholastic Lore (Occult)",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Secret Tongue (Rogue Trader)",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Combat Sense",
+     "Cost": "100",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Foresight",
+     "Cost": "100",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Common Lore (Rogue Traders) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Common Lore (Rogue Traders)"
+    },
+    {
+     "Advance": "Forbidden Lore (Heresy) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Forbidden Lore (Heresy)"
+    },
+    {
+     "Advance": "Intimidate +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Intimidate"
+    },
+    {
+     "Advance": "Melee Weapon Training (Primitive)",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Common Lore (Rogue Traders) +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Common Lore (Rogue Traders) +10"
+    },
+    {
+     "Advance": "Dodge",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Intimidate + 20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Intimidate +10"
+    },
+    {
+     "Advance": "Forbidden Lore (Heresy) +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Forbidden Lore (Heresy) +10"
+    },
+    {
+     "Advance": "Melee Weapon Training (Universal)",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Unnatural Senses (30m) Trait",
+     "Cost": "750",
+     "Type": "Trait",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Unnatural Perception x2 Trait",
+     "Cost": "750",
+     "Type": "Trait",
+     "Prerequisites": ""
+    }
+   ]
+  }
+ ]
+}

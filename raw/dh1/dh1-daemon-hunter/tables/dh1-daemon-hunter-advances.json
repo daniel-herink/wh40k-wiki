@@ -1,0 +1,1886 @@
+{
+ "book": "dh1-daemon-hunter",
+ "tables": [
+  {
+   "page": 114,
+   "kind": "characteristics",
+   "title": "Grey Knight Characteristic Advances",
+   "rows": [
+    {
+     "Characteristic": "Weapon Skill",
+     "Simple": "200",
+     "Intermediate": "500",
+     "Trained": "1000",
+     "Expert": "1500"
+    },
+    {
+     "Characteristic": "Ballistic Skill",
+     "Simple": "500",
+     "Intermediate": "1000",
+     "Trained": "1500",
+     "Expert": "2000"
+    },
+    {
+     "Characteristic": "Strength",
+     "Simple": "500",
+     "Intermediate": "1000",
+     "Trained": "1500",
+     "Expert": "2000"
+    },
+    {
+     "Characteristic": "Toughness",
+     "Simple": "500",
+     "Intermediate": "1000",
+     "Trained": "1500",
+     "Expert": "2000"
+    },
+    {
+     "Characteristic": "Agility",
+     "Simple": "750",
+     "Intermediate": "1500",
+     "Trained": "2000",
+     "Expert": "5000"
+    },
+    {
+     "Characteristic": "Intelligence",
+     "Simple": "500",
+     "Intermediate": "1000",
+     "Trained": "1500",
+     "Expert": "2000"
+    },
+    {
+     "Characteristic": "Perception",
+     "Simple": "200",
+     "Intermediate": "500",
+     "Trained": "1000",
+     "Expert": "1500"
+    },
+    {
+     "Characteristic": "Willpower",
+     "Simple": "200",
+     "Intermediate": "500",
+     "Trained": "1000",
+     "Expert": "1500"
+    },
+    {
+     "Characteristic": "Fellowship",
+     "Simple": "750",
+     "Intermediate": "1500",
+     "Trained": "2000",
+     "Expert": "5000"
+    }
+   ]
+  },
+  {
+   "page": 114,
+   "kind": "advances",
+   "title": "Rank 1 Grey Knight Career Advances",
+   "rows": [
+    {
+     "Advance": "Carouse",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Drive (any)",
+     "Cost": "500",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Search",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Silent Move",
+     "Cost": "800",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Speak Language (any)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "And They Shall Know No Fear...",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Crack Shot",
+     "Cost": "1000",
+     "Type": "Talent",
+     "Prerequisites": "BS 40"
+    },
+    {
+     "Advance": "Daemon Hunter",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Deflect Shot",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Ag 50"
+    },
+    {
+     "Advance": "Foresight",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Int 30"
+    },
+    {
+     "Advance": "Hammer Blow",
+     "Cost": "1000",
+     "Type": "Talent",
+     "Prerequisites": "S 40"
+    },
+    {
+     "Advance": "Sound Constitution (x2)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Step Aside",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Ag 40, Dodge"
+    },
+    {
+     "Advance": "Swift Attack",
+     "Cost": "1000",
+     "Type": "Talent",
+     "Prerequisites": "WS 35"
+    },
+    {
+     "Advance": "Wall of Steel",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Ag 35"
+    }
+   ]
+  },
+  {
+   "page": 115,
+   "kind": "advances",
+   "title": "Rank 2 Grey Knight Career Advances",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Awareness +10",
+     "Cost": "800",
+     "Type": "Skill",
+     "Prerequisites": "Awareness"
+    },
+    {
+     "Advance": "Carouse +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Carouse"
+    },
+    {
+     "Advance": "Charm",
+     "Cost": "800",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Climb +10",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Climb"
+    },
+    {
+     "Advance": "Command",
+     "Cost": "800",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Common Lore (Imperial Guard)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Common Lore (Imperial Navy)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Deceive",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Demolition",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Gamble",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Literacy +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Literacy"
+    },
+    {
+     "Advance": "Inquiry",
+     "Cost": "800",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Logic",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Scrutiny",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Speak Language (any) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Speak Language (same Skill group)"
+    },
+    {
+     "Advance": "Survival",
+     "Cost": "800",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Swim +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Swim"
+    },
+    {
+     "Advance": "Trade (any) +10",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Trade (same Skill group)"
+    },
+    {
+     "Advance": "Wrangling",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Air of Authority",
+     "Cost": "1000",
+     "Type": "Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Nerves of Steel",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Sound Constitution (x2)",
+     "Cost": "1000",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Total Recall",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Int 30"
+    }
+   ]
+  },
+  {
+   "page": 115,
+   "kind": "advances",
+   "title": "Rank 3 Grey Knight Career Advances",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Awareness +20",
+     "Cost": "800",
+     "Type": "Skill",
+     "Prerequisites": "Awareness +10"
+    },
+    {
+     "Advance": "Climb +20",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Climb +10"
+    },
+    {
+     "Advance": "Ciphers (Grey Knight) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Ciphers (Grey Knight)"
+    },
+    {
+     "Advance": "Common Lore (Adeptus Astartes) +10",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Common Lore (Adeptus Astartes)"
+    },
+    {
+     "Advance": "Common Lore (Ecclesiarchy)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Common Lore (Imperial Guard) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Common Lore (Imperial Guard)"
+    },
+    {
+     "Advance": "Common Lore (Imperial Navy) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Common Lore (Imperial Navy)"
+    },
+    {
+     "Advance": "Common Lore (Imperium) +10",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Common Lore (Imperium)"
+    },
+    {
+     "Advance": "Common Lore (Tech)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Common Lore (War) +10",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Common Lore (War)"
+    },
+    {
+     "Advance": "Concealment +10",
+     "Cost": "800",
+     "Type": "Skill",
+     "Prerequisites": "Concealment"
+    },
+    {
+     "Advance": "Contortionist",
+     "Cost": "800",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Drive (any) +10",
+     "Cost": "800",
+     "Type": "Skill",
+     "Prerequisites": "Drive (same Skill group)"
+    },
+    {
+     "Advance": "Forbidden Lore (Adeptus Astartes)",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Interrogation",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Intimidate +10",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Intimidate"
+    },
+    {
+     "Advance": "Literacy +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Literacy +10"
+    },
+    {
+     "Advance": "Pilot (any)",
+     "Cost": "800",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Search +10",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Search"
+    },
+    {
+     "Advance": "Security",
+     "Cost": "800",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Silent Move +10",
+     "Cost": "800",
+     "Type": "Skill",
+     "Prerequisites": "Silent Move"
+    },
+    {
+     "Advance": "Speak Language (any) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Speak Language (same Skill group) +10"
+    },
+    {
+     "Advance": "Survival +10",
+     "Cost": "800",
+     "Type": "Skill",
+     "Prerequisites": "Survival"
+    },
+    {
+     "Advance": "Swim +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Swim"
+    },
+    {
+     "Advance": "Rapid Reload",
+     "Cost": "1000",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Sound Constitution (x2)",
+     "Cost": "1000",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 116,
+   "kind": "advances",
+   "title": "Rank 4 Grey Knight Career Advances",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Carouse +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Carouse +10"
+    },
+    {
+     "Advance": "Charm +10",
+     "Cost": "800",
+     "Type": "Skill",
+     "Prerequisites": "Charm"
+    },
+    {
+     "Advance": "Command +10",
+     "Cost": "800",
+     "Type": "Skill",
+     "Prerequisites": "Command"
+    },
+    {
+     "Advance": "Common Lore (Ecclesiarchy) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Common Lore (Ecclesiarchy)"
+    },
+    {
+     "Advance": "Common Lore (Imperial Guard) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Common Lore (Imperial Guard) +10"
+    },
+    {
+     "Advance": "Common Lore (Imperial Navy) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Common Lore (Imperial Navy) +10"
+    },
+    {
+     "Advance": "Common Lore (Tech) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Common Lore (Tech)"
+    },
+    {
+     "Advance": "Deceive +10",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Deceive"
+    },
+    {
+     "Advance": "Demolition +10",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Demolition"
+    },
+    {
+     "Advance": "Evaluate",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Gamble +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Gamble"
+    },
+    {
+     "Advance": "Inquiry +10",
+     "Cost": "800",
+     "Type": "Skill",
+     "Prerequisites": "Inquiry"
+    },
+    {
+     "Advance": "Logic +10",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Logic"
+    },
+    {
+     "Advance": "Navigation (Surface)",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Performer (any)",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Scrutiny +10",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Scrutiny"
+    },
+    {
+     "Advance": "Survival +20",
+     "Cost": "800",
+     "Type": "Skill",
+     "Prerequisites": "Survival +10"
+    },
+    {
+     "Advance": "Tracking",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Trade (any) +20",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Trade (same type) +10"
+    },
+    {
+     "Advance": "Disarm",
+     "Cost": "1000",
+     "Type": "Talent",
+     "Prerequisites": "WS 30"
+    },
+    {
+     "Advance": "Iron Discipline",
+     "Cost": "1000",
+     "Type": "Talent",
+     "Prerequisites": "WP 30, Command"
+    },
+    {
+     "Advance": "Iron Jaw",
+     "Cost": "1000",
+     "Type": "Talent",
+     "Prerequisites": "T 40"
+    },
+    {
+     "Advance": "Lightning Attack",
+     "Cost": "1000",
+     "Type": "Talent",
+     "Prerequisites": "Swift Attack"
+    },
+    {
+     "Advance": "Sound Constitution (x2)",
+     "Cost": "1000",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Sprint",
+     "Cost": "1000",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 116,
+   "kind": "advances",
+   "title": "Rank 5 Grey Knight Career Advances",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Ciphers (Grey Knight) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Ciphers (Grey Knight) +10"
+    },
+    {
+     "Advance": "Common Lore (Adeptus Astartes) +20",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Common Lore (Adeptus Astartes) +10"
+    },
+    {
+     "Advance": "Common Lore (Ecclesiarchy) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Common Lore (Ecclesiarchy) +10"
+    },
+    {
+     "Advance": "Common Lore (Imperium) +20",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Common Lore (Imperium) +10"
+    },
+    {
+     "Advance": "Common Lore (Tech) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Common Lore (Tech) +10"
+    },
+    {
+     "Advance": "Common Lore (War) +20",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Common Lore (War) +10"
+    },
+    {
+     "Advance": "Concealment +20",
+     "Cost": "800",
+     "Type": "Skill",
+     "Prerequisites": "Concealment +10"
+    },
+    {
+     "Advance": "Dodge +10",
+     "Cost": "1000",
+     "Type": "Skill",
+     "Prerequisites": "Dodge"
+    },
+    {
+     "Advance": "Drive (any) +20",
+     "Cost": "800",
+     "Type": "Skill",
+     "Prerequisites": "Drive (same Skill group) +10"
+    },
+    {
+     "Advance": "Evaluate +10",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Evaluate"
+    },
+    {
+     "Advance": "Intimidate +20",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Intimidate +10"
+    },
+    {
+     "Advance": "Navigation (Stellar)",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Performer (any) +10",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Performer (same Skill group)"
+    },
+    {
+     "Advance": "Pilot (any) +10",
+     "Cost": "800",
+     "Type": "Skill",
+     "Prerequisites": "Pilot (same Skill group)"
+    },
+    {
+     "Advance": "Scholastic Lore (any)",
+     "Cost": "800",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Search +20",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Search +10"
+    },
+    {
+     "Advance": "Security +10",
+     "Cost": "800",
+     "Type": "Skill",
+     "Prerequisites": "Security"
+    },
+    {
+     "Advance": "Silent Move +20",
+     "Cost": "800",
+     "Type": "Skill",
+     "Prerequisites": "Silent Move +10"
+    },
+    {
+     "Advance": "Tracking +10",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Tracking"
+    },
+    {
+     "Advance": "Wrangling +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Wrangling"
+    },
+    {
+     "Advance": "Double Team",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Hardy",
+     "Cost": "1000",
+     "Type": "Talent",
+     "Prerequisites": "T 40"
+    },
+    {
+     "Advance": "Peer (Adeptus Astartes)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Sound Constitution (x2)",
+     "Cost": "1000",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 117,
+   "kind": "advances",
+   "title": "Rank 6 Grey Knight Career Advances",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Charm +20",
+     "Cost": "800",
+     "Type": "Skill",
+     "Prerequisites": "Charm +10"
+    },
+    {
+     "Advance": "Command +20",
+     "Cost": "800",
+     "Type": "Skill",
+     "Prerequisites": "Command +10"
+    },
+    {
+     "Advance": "Deceive +20",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Deceive +10"
+    },
+    {
+     "Advance": "Demolition +20",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Demolition +10"
+    },
+    {
+     "Advance": "Gamble +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Gamble +10"
+    },
+    {
+     "Advance": "Inquiry +20",
+     "Cost": "800",
+     "Type": "Skill",
+     "Prerequisites": "Inquiry +10"
+    },
+    {
+     "Advance": "Logic +20",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Logic +10"
+    },
+    {
+     "Advance": "Navigation (Surface) +10",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Navigation (Surface)"
+    },
+    {
+     "Advance": "Performer (any) +20",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Performer (same Skill group) +10"
+    },
+    {
+     "Advance": "Scrutiny +20",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Scrutiny +10"
+    },
+    {
+     "Advance": "Shadowing",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Duty Unto Death",
+     "Cost": "1000",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Exotic Weapon Training (Pick One)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Paranoia",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Sound Constitution (x2)",
+     "Cost": "1000",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Storm Bolter Specialization",
+     "Cost": "1500",
+     "Type": "Talent",
+     "Prerequisites": "Astartes Weapon Training"
+    }
+   ]
+  },
+  {
+   "page": 117,
+   "kind": "advances",
+   "title": "Rank 7 Grey Knight Career Advances",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Chem-Use",
+     "Cost": "800",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Evaluate +20",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Evaluate +10"
+    },
+    {
+     "Advance": "Interrogation +10",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Interrogation"
+    },
+    {
+     "Advance": "Forbidden Lore (Adeptus Astartes) +10",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Forbidden Lore (Adeptus Astartes)"
+    },
+    {
+     "Advance": "Navigation (Surface) +20",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Navigation (Surface) +10"
+    },
+    {
+     "Advance": "Pilot (any) +20",
+     "Cost": "800",
+     "Type": "Skill",
+     "Prerequisites": "Pilot (same Skill group) +10"
+    },
+    {
+     "Advance": "Security +20",
+     "Cost": "800",
+     "Type": "Skill",
+     "Prerequisites": "Security +10"
+    },
+    {
+     "Advance": "Tech-Use",
+     "Cost": "800",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Tracking +20",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Tracking +10"
+    },
+    {
+     "Advance": "Wrangling +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Wrangling +10"
+    },
+    {
+     "Advance": "Blind Fighting",
+     "Cost": "1500",
+     "Type": "Talent",
+     "Prerequisites": "Per 30"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "1000",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 117,
+   "kind": "advances",
+   "title": "Rank 8 Grey Knight Career Advances",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Dodge +20",
+     "Cost": "1000",
+     "Type": "Skill",
+     "Prerequisites": "Dodge +10"
+    },
+    {
+     "Advance": "Interrogation +20",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Interrogation +10"
+    },
+    {
+     "Advance": "Forbidden Lore (Adeptus Astartes) +20",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Forbidden Lore (Adeptus Astartes) +10"
+    },
+    {
+     "Advance": "Medicae",
+     "Cost": "800",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Into the Jaws of Hell",
+     "Cost": "1500",
+     "Type": "Talent",
+     "Prerequisites": "Iron Discipline"
+    },
+    {
+     "Advance": "Master Orator",
+     "Cost": "1000",
+     "Type": "Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "1000",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 120,
+   "kind": "advances",
+   "title": "Rank 1 Grey Knight Psychic Training Advances",
+   "rows": [
+    {
+     "Advance": "Brotherhood of Psykers",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Hatred (Psykers)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Power Well",
+     "Cost": "250",
+     "Type": "Talent",
+     "Prerequisites": "Psy Rating 2"
+    },
+    {
+     "Advance": "Warp Bane",
+     "Cost": "—",
+     "Type": "—",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 120,
+   "kind": "advances",
+   "title": "Rank 2 Grey Knight Psychic Training Advances",
+   "rows": [
+    {
+     "Advance": "Invocation",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Orthoproxy",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Psychic Power (Nemesis Hammerhand)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 120,
+   "kind": "advances",
+   "title": "Rank 3 Grey Knight Psychic Training Advances",
+   "rows": [
+    {
+     "Advance": "Forbidden Lore (Warp)",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Focus of the Justicar",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Brotherhood of Psykers"
+    },
+    {
+     "Advance": "Psyniscience +10",
+     "Cost": "1000",
+     "Type": "Talent",
+     "Prerequisites": "Psyniscience"
+    },
+    {
+     "Advance": "Psy-Weapon Attunement",
+     "Cost": "1000",
+     "Type": "Talent",
+     "Prerequisites": "Psy Rating 2"
+    },
+    {
+     "Advance": "Resistance (Psychic Powers)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 120,
+   "kind": "advances",
+   "title": "Rank 4 Grey Knight Psychic Training Advances",
+   "rows": [
+    {
+     "Advance": "Forbidden Lore (Daemonology) +10",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Forbidden Lore (Daemonology)"
+    },
+    {
+     "Advance": "Forbidden Lore (Psykers)",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Invocation +10",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Invocation"
+    },
+    {
+     "Advance": "Psy Rating 3",
+     "Cost": "1000",
+     "Type": "Talent",
+     "Prerequisites": "Psy Rating 2"
+    }
+   ]
+  },
+  {
+   "page": 121,
+   "kind": "advances",
+   "title": "Rank 5 Grey Knight Psychic Training Advances",
+   "rows": [
+    {
+     "Advance": "Favoured by the Warp",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WP 35"
+    },
+    {
+     "Advance": "Hatred (Psykers)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Power Well",
+     "Cost": "250",
+     "Type": "Talent",
+     "Prerequisites": "Psy Rating 2"
+    },
+    {
+     "Advance": "Psyniscience +20",
+     "Cost": "1000",
+     "Type": "Talent",
+     "Prerequisites": "Psyniscience +10"
+    }
+   ]
+  },
+  {
+   "page": 121,
+   "kind": "advances",
+   "title": "Rank 6 Grey Knight Psychic Training Advances",
+   "rows": [
+    {
+     "Advance": "Forbidden Lore (Psykers) +10",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Forbidden Lore (Psykers) +10"
+    },
+    {
+     "Advance": "Invocation +20",
+     "Cost": "1000",
+     "Type": "Skill",
+     "Prerequisites": "Invocation +10"
+    },
+    {
+     "Advance": "Favored by the Warp",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WP 35"
+    }
+   ]
+  },
+  {
+   "page": 121,
+   "kind": "advances",
+   "title": "Rank 7 Grey Knight Psychic Training Advances",
+   "rows": [
+    {
+     "Advance": "Forbidden Lore (Daemonology) +20",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Forbidden Lore (Daemonology) +10"
+    },
+    {
+     "Advance": "Forbidden Lore (Warp) +10",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Forbidden Lore (Warp)"
+    },
+    {
+     "Advance": "Two-Weapon Wielder (Melee)",
+     "Cost": "1000",
+     "Type": "Talent",
+     "Prerequisites": "WS 35, Ag 35"
+    },
+    {
+     "Advance": "Psy Rating 4",
+     "Cost": "1000",
+     "Type": "Talent",
+     "Prerequisites": "Psy Rating 3"
+    }
+   ]
+  },
+  {
+   "page": 121,
+   "kind": "advances",
+   "title": "Rank 8 Grey Knight Psychic Training Advances",
+   "rows": [
+    {
+     "Advance": "Feared by the Warp",
+     "Cost": "1500",
+     "Type": "Talent",
+     "Prerequisites": "Focus of the Justicar"
+    },
+    {
+     "Advance": "Fearless",
+     "Cost": "1000",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Psychic Power (Warp Quake)",
+     "Cost": "1500",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 124,
+   "kind": "advances",
+   "title": "Rank 1 Strike Squad Grey Knight Advances",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Pilot (Personal)",
+     "Cost": "500",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Double Team",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Takedown",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 124,
+   "kind": "advances",
+   "title": "Rank 2 Strike Squad Grey Knight Advances",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Crushing Blow",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "S 40"
+    },
+    {
+     "Advance": "Rapid Reaction",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Mighty Shot",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "BS 40"
+    }
+   ]
+  },
+  {
+   "page": 124,
+   "kind": "advances",
+   "title": "Rank 3 Strike Squad Grey Knight Advances",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Pilot (Personal) +10",
+     "Cost": "500",
+     "Type": "Skill",
+     "Prerequisites": "Pilot (Pesonal)"
+    },
+    {
+     "Advance": "Marksman",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "BS 35"
+    },
+    {
+     "Advance": "Sure Strike",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WS 30"
+    }
+   ]
+  },
+  {
+   "page": 124,
+   "kind": "advances",
+   "title": "Rank 4 Strike Squad Grey Knight Advances",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Combat Master",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WS 30"
+    },
+    {
+     "Advance": "Counter-Attack",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "WS 40"
+    },
+    {
+     "Advance": "Lightning Attack",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 124,
+   "kind": "advances",
+   "title": "Rank 5 Strike Squad Grey Knight Advances",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Deadeye Shot",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "BS 30"
+    },
+    {
+     "Advance": "Precise Blow",
+     "Cost": "700",
+     "Type": "Talent",
+     "Prerequisites": "WS 40, Sure Strike"
+    },
+    {
+     "Advance": "Two-Weapon Wielder (Melee)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WS 35, Ag 35"
+    }
+   ]
+  },
+  {
+   "page": 124,
+   "kind": "advances",
+   "title": "Rank 6 Grey Knight Space Marine Advances",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Pilot (Personal) +20",
+     "Cost": "500",
+     "Type": "Skill",
+     "Prerequisites": "Pilot (Personal) +10"
+    },
+    {
+     "Advance": "Berserk Charge",
+     "Cost": "700",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Sharpshooter",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "BS 40, Deadeye Shot"
+    }
+   ]
+  },
+  {
+   "page": 124,
+   "kind": "advances",
+   "title": "Rank 7 Strike Squad Grey Knight Advances",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Dual Strike",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "AG 40, Two-Weapon Wielder (Melee)"
+    },
+    {
+     "Advance": "Furious Assault",
+     "Cost": "1000",
+     "Type": "Talent",
+     "Prerequisites": "WS 35"
+    },
+    {
+     "Advance": "Litany of Hate",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Hatred (Any)"
+    }
+   ]
+  },
+  {
+   "page": 124,
+   "kind": "advances",
+   "title": "Rank 8 Strike Squad Grey Knight Advances",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Blademaster",
+     "Cost": "1000",
+     "Type": "Talent",
+     "Prerequisites": "WS 30"
+    },
+    {
+     "Advance": "Crippling Strike",
+     "Cost": "1500",
+     "Type": "Talent",
+     "Prerequisites": "WS 50"
+    },
+    {
+     "Advance": "Talented (Pilot [Personal])",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 126,
+   "kind": "advances",
+   "title": "Rank 1 Purgation Squad Grey Knight Advances",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Mighty Shot",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Iron Jaw",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "T 40"
+    },
+    {
+     "Advance": "Demolition",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 126,
+   "kind": "advances",
+   "title": "Rank 2 Purgation Squad Grey Knight Advances",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Deadeye Shot",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "BS 30"
+    },
+    {
+     "Advance": "Hard Target",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Ag 40"
+    },
+    {
+     "Advance": "Awareness +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Awareness"
+    }
+   ]
+  },
+  {
+   "page": 126,
+   "kind": "advances",
+   "title": "Rank 3 Purgation Squad Grey Knight Advances",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Crack Shot",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "BS 40"
+    },
+    {
+     "Advance": "Hip Shooting",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "BS 40, Ag 40"
+    },
+    {
+     "Advance": "Demolition +10",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Demolition"
+    }
+   ]
+  },
+  {
+   "page": 126,
+   "kind": "advances",
+   "title": "Rank 4 Purgation Squad Grey Knight Advances",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Cleanse and Purify",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Rapid Reload",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Awareness +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Awareness +10"
+    }
+   ]
+  },
+  {
+   "page": 126,
+   "kind": "advances",
+   "title": "Rank 5 Purgation Squad Grey Knight Advances",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Demolition +20",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "Demolition +10"
+    },
+    {
+     "Advance": "Marksman",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "BS 35"
+    },
+    {
+     "Advance": "Sharpshooter",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "BS 40, Deadeye Shot"
+    }
+   ]
+  },
+  {
+   "page": 126,
+   "kind": "advances",
+   "title": "Rank 6 Purgation Squad Grey Knight Advances",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Tech-Use",
+     "Cost": "500",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Rapid Reaction",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Ag 40"
+    },
+    {
+     "Advance": "Blindfighting",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 126,
+   "kind": "advances",
+   "title": "Rank 7 Purgation Squad Grey Knight Advances",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Tech-Use +10",
+     "Cost": "700",
+     "Type": "Skill",
+     "Prerequisites": "Tech-Use"
+    },
+    {
+     "Advance": "Autosanguine",
+     "Cost": "1000",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Unnatural Perception (x2)",
+     "Cost": "1000",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 126,
+   "kind": "advances",
+   "title": "Rank 8 Purgation Squad Grey Knight Advances",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Tech-Use +20",
+     "Cost": "800",
+     "Type": "Skill",
+     "Prerequisites": "Tech-Use +10"
+    },
+    {
+     "Advance": "Prosanguine",
+     "Cost": "100",
+     "Type": "Talent",
+     "Prerequisites": "Autosanguine"
+    },
+    {
+     "Advance": "Talented (Awareness)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 128,
+   "kind": "advances",
+   "title": "Rank 1 Grey Knight Purifier Advances",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Schoalastic Lore (Any) x3",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Forbidden Lore (Any) x3",
+     "Cost": "500",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Cleanse and Purify",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 128,
+   "kind": "advances",
+   "title": "Rank 2 Grey Knight Purifier Advances",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Interrogation",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Medicae",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Resistance (Psychic Powers)",
+     "Cost": "400",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 128,
+   "kind": "advances",
+   "title": "Rank 3 Grey Knight Purifier Advances",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Scholastic Lore (Any) +10 (x3)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Scholastic Lore (of the same type)"
+    },
+    {
+     "Advance": "Unshakeable Faith",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Strong Minded",
+     "Cost": "1000",
+     "Type": "Talent",
+     "Prerequisites": "WP 30, Resistance (Pyschic Powers)"
+    }
+   ]
+  },
+  {
+   "page": 128,
+   "kind": "advances",
+   "title": "Rank 4 Grey Knight Purifier Advances",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Forbidden Lore (Any) +10 (x3)",
+     "Cost": "500",
+     "Type": "Skill",
+     "Prerequisites": "Forbidden Lore (of the same type)"
+    },
+    {
+     "Advance": "Interrogation +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Interrogation"
+    },
+    {
+     "Advance": "Litany of Hate",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Hatred (Any)"
+    }
+   ]
+  },
+  {
+   "page": 128,
+   "kind": "advances",
+   "title": "Rank 5 Grey Knight Purifier Advances",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Scholastic Lore (Any) +20 (x3)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Scholastic Lore (of the same type) +10"
+    },
+    {
+     "Advance": "Fearless",
+     "Cost": "1000",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Resistance (Heat)",
+     "Cost": "400",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 128,
+   "kind": "advances",
+   "title": "Rank 6 Grey Knight Purifier Advances",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Medicae +10",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Medicae"
+    },
+    {
+     "Advance": "Master Orator",
+     "Cost": "700",
+     "Type": "Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Mental Fortress",
+     "Cost": "1000",
+     "Type": "Talent",
+     "Prerequisites": "WP 50, Strong Minded"
+    }
+   ]
+  },
+  {
+   "page": 128,
+   "kind": "advances",
+   "title": "Rank 7 Grey Knight Purifier Advances",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Peer (Grey Knights)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Interrogation +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Interrogation +20"
+    },
+    {
+     "Advance": "Forbidden Lore (Any) +20 (x3)",
+     "Cost": "500",
+     "Type": "Skill",
+     "Prerequisites": "Forbidden Lore (of the same type) +10"
+    }
+   ]
+  },
+  {
+   "page": 128,
+   "kind": "advances",
+   "title": "Rank 8 Grey Knight Purifier Advances",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Talented (Forbidden Lore [Any]) (x3)",
+     "Cost": "1000",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Good Reputation (Grey Knights)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Fel 30, Peer (Grey Knights)"
+    },
+    {
+     "Advance": "Medicae +20",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Medicae +10"
+    }
+   ]
+  }
+ ]
+}

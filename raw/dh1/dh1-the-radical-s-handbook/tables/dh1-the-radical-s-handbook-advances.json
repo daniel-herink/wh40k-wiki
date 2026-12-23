@@ -1,0 +1,1468 @@
+{
+ "book": "dh1-the-radical-s-handbook",
+ "tables": [
+  {
+   "page": 44,
+   "kind": "advances",
+   "title": "Forsaken Priest",
+   "rows": [
+    {
+     "Advance": "Armour of Contempt",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "Wp 40"
+    },
+    {
+     "Advance": "Dark Soul",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Forbidden Lore (Warp)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Forbidden Lore (Warp) +10",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Forbidden Lore (Warp)"
+    },
+    {
+     "Advance": "Forbidden Lore (Daemonology)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Forbidden Lore (Daemonology) +10",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Forbidden Lore (Daemonology)"
+    },
+    {
+     "Advance": "Hatred (Daemons)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Invocation",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Invocation +10",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Invocation"
+    },
+    {
+     "Advance": "Litany of Hate",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "Hatred (any)"
+    },
+    {
+     "Advance": "Psyniscience",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Psyniscience +10",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Psyniscience"
+    },
+    {
+     "Advance": "Scholastic Lore (Occult)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Scholastic Lore (Occult) +10",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Forbidden Lore (Occult)"
+    },
+    {
+     "Advance": "Scholastic Lore (Occult) +20",
+     "Cost": "300",
+     "Type": "S",
+     "Prerequisites": "Forbidden Lore (Occult) +10"
+    },
+    {
+     "Advance": "Sorcerer",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "Lore (Demonology or Warp) +10, Scholastic"
+    },
+    {
+     "Advance": "Minor Arcana",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "Sorcerer"
+    },
+    {
+     "Advance": "Minor Arcana",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "Sorcerer"
+    },
+    {
+     "Advance": "Minor Arcana",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "Sorcerer"
+    },
+    {
+     "Advance": "Major Arcana",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "Wp 45, Sorcerer"
+    },
+    {
+     "Advance": "Major Arcana",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "Wp 45, Sorcerer"
+    },
+    {
+     "Advance": "Major Arcana",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "Wp 45, Sorcerer"
+    },
+    {
+     "Advance": "Master Sorcerer",
+     "Cost": "600",
+     "Type": "T",
+     "Prerequisites": "Int 40, Wp 50, Sorcerer"
+    }
+   ]
+  },
+  {
+   "page": 46,
+   "kind": "advances",
+   "title": "Heretek Savant",
+   "rows": [
+    {
+     "Advance": "Forbidden Lore (Archeotech)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Forbidden Lore (Archeotech) +10",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Forbidden Lore (Archeotech)"
+    },
+    {
+     "Advance": "Forbidden Lore (Archeotech) +20",
+     "Cost": "300",
+     "Type": "S",
+     "Prerequisites": "Forbidden Lore (Archeotech) +10"
+    },
+    {
+     "Advance": "Forbidden Lore (Adeptus Mechanicus)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Forbidden Lore (Adeptus Mechanicus) +10",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Forbidden Lore (Adeptus Mechanicus)"
+    },
+    {
+     "Advance": "Forbidden Lore (Adeptus Mechanicus) +20",
+     "Cost": "300",
+     "Type": "S",
+     "Prerequisites": "Forbidden Lore (Adeptus Mechanicus) +10"
+    },
+    {
+     "Advance": "Forbidden Lore (Warp)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Exotic Weapon Training (choose one)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Exotic Weapon Training (choose one)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Exotic Weapon Training (choose one)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Forbidden Lore (Warp) +10",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Forbidden Lore (Warp)"
+    },
+    {
+     "Advance": "Forbidden Lore (Warp) +20",
+     "Cost": "300",
+     "Type": "S",
+     "Prerequisites": "Forbidden Lore (Warp) +10"
+    },
+    {
+     "Advance": "Forbidden Lore (Psykers)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Forbidden Lore (Psykers) +10",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Forbidden Lore (Psykers)"
+    },
+    {
+     "Advance": "Forbidden Lore (Psykers) +20",
+     "Cost": "300",
+     "Type": "S",
+     "Prerequisites": "Forbidden Lore (Psykers) +10"
+    },
+    {
+     "Advance": "Forbidden Lore (Xenos)",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Forbidden Lore (Xenos) +10",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Forbidden Lore (Xenos)"
+    },
+    {
+     "Advance": "Forbidden Lore (Xenos) +20",
+     "Cost": "300",
+     "Type": "S",
+     "Prerequisites": "Forbidden Lore (Xenos) +10"
+    },
+    {
+     "Advance": "Nightmare Field",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "Tech-Priest"
+    },
+    {
+     "Advance": "Anima Aura",
+     "Cost": "400",
+     "Type": "T",
+     "Prerequisites": "Tech-Priest"
+    },
+    {
+     "Advance": "Aetheric Resonator",
+     "Cost": "500",
+     "Type": "T",
+     "Prerequisites": "Tech-Priest"
+    }
+   ]
+  },
+  {
+   "page": 50,
+   "kind": "advances",
+   "title": "Imperial Diviner",
+   "rows": [
+    {
+     "Advance": "Ciphers (Occult)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Ciphers (Occult) +10",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Ciphers (Occult) +10"
+    },
+    {
+     "Advance": "Ciphers (Occult) +20",
+     "Cost": "300",
+     "Type": "S",
+     "Prerequisites": "Ciphers (Occult) +20"
+    },
+    {
+     "Advance": "Discipline Focus (Divination)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "Psy Rating 3"
+    },
+    {
+     "Advance": "Forbidden Lore (Warp)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Forbidden Lore (Warp) +10",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "Forbidden Lore (Warp)"
+    },
+    {
+     "Advance": "Forbidden Lore (Warp) +20",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "Forbidden Lore (Warp)+10"
+    },
+    {
+     "Advance": "Invocation +10",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Invocation"
+    },
+    {
+     "Advance": "Invocation +20",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Invocation +10"
+    },
+    {
+     "Advance": "Psychic Power",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Scholastic Lore (Numerology)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Scholastic Lore (Numerology) +10",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "Scholastic Lore (Numerology)"
+    },
+    {
+     "Advance": "Scholastic Lore (Numerology) +20",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "Scholastic Lore (Numerology) +10"
+    },
+    {
+     "Advance": "Scholastic Lore (Occult)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Scholastic Lore (Occult) +10",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "Scholastic Lore (Occult)"
+    },
+    {
+     "Advance": "Scholastic Lore (Occult) +20",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "Scholastic Lore (Occult) +10"
+    },
+    {
+     "Advance": "Trade (Soothsayer)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Trade (Soothsayer) +10",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "Trade (Soothsayer)"
+    },
+    {
+     "Advance": "Trade (Soothsayer) +20",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "Trade (Soothsayer) +10"
+    },
+    {
+     "Advance": "Minor Arcana",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "Sorcerer"
+    },
+    {
+     "Advance": "Minor Arcana",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "Sorcerer"
+    },
+    {
+     "Advance": "Psychic Power",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Psy Rating 3",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "Psy Rating 2"
+    },
+    {
+     "Advance": "Visions of the Abyss",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "Personal Augury Power"
+    },
+    {
+     "Advance": "Major Arcana",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "WP 45+, Sorcerer"
+    },
+    {
+     "Advance": "Sorcerer",
+     "Cost": "400",
+     "Type": "T",
+     "Prerequisites": "Int 35, Wp 35, Forbidden Lore"
+    },
+    {
+     "Advance": "Warped Psyker",
+     "Cost": "400",
+     "Type": "T",
+     "Prerequisites": "Psy Rating 2, Special"
+    }
+   ]
+  },
+  {
+   "page": 52,
+   "kind": "advances",
+   "title": "Malefic Scholar",
+   "rows": [
+    {
+     "Advance": "Ciphers (Occult)",
+     "Cost": "100",
+     "Type": "S"
+    },
+    {
+     "Advance": "Ciphers (Occult) +10",
+     "Cost": "200",
+     "Type": "S"
+    },
+    {
+     "Advance": "Ciphers (Occult) +20",
+     "Cost": "300",
+     "Type": "S"
+    },
+    {
+     "Advance": "Favoured by the Warp",
+     "Cost": "100",
+     "Type": "T"
+    },
+    {
+     "Advance": "Forbidden Lore (Warp)",
+     "Cost": "100",
+     "Type": "S"
+    },
+    {
+     "Advance": "Forbidden Lore (Warp) +10",
+     "Cost": "200",
+     "Type": "S"
+    },
+    {
+     "Advance": "Forbidden Lore (Warp) +20",
+     "Cost": "300",
+     "Type": "S"
+    },
+    {
+     "Advance": "Forbidden Lore (Daemonology)",
+     "Cost": "100",
+     "Type": "S"
+    },
+    {
+     "Advance": "Forbidden Lore (Daemonology) +10",
+     "Cost": "200",
+     "Type": "S"
+    },
+    {
+     "Advance": "Forbidden Lore (Daemonology) +20",
+     "Cost": "300",
+     "Type": "S"
+    },
+    {
+     "Advance": "Invocation",
+     "Cost": "100",
+     "Type": "S"
+    },
+    {
+     "Advance": "Invocation +10",
+     "Cost": "200",
+     "Type": "S"
+    },
+    {
+     "Advance": "Invocation +20",
+     "Cost": "300",
+     "Type": "S"
+    },
+    {
+     "Advance": "Minor Arcana",
+     "Cost": "100",
+     "Type": "T"
+    },
+    {
+     "Advance": "Minor Arcana",
+     "Cost": "100",
+     "Type": "T"
+    },
+    {
+     "Advance": "Minor Arcana",
+     "Cost": "100",
+     "Type": "T"
+    },
+    {
+     "Advance": "Minor Arcana",
+     "Cost": "100",
+     "Type": "T"
+    },
+    {
+     "Advance": "Minor Arcana",
+     "Cost": "100",
+     "Type": "T"
+    },
+    {
+     "Advance": "Psyniscience",
+     "Cost": "100",
+     "Type": "S"
+    },
+    {
+     "Advance": "Psyniscience +10",
+     "Cost": "200",
+     "Type": "S"
+    },
+    {
+     "Advance": "Psyniscience +20",
+     "Cost": "300",
+     "Type": "S"
+    },
+    {
+     "Advance": "Major Arcana",
+     "Cost": "200",
+     "Type": "T"
+    },
+    {
+     "Advance": "Major Arcana",
+     "Cost": "200",
+     "Type": "T"
+    },
+    {
+     "Advance": "Major Arcana",
+     "Cost": "200",
+     "Type": "T"
+    },
+    {
+     "Advance": "Major Arcana",
+     "Cost": "200",
+     "Type": "T"
+    },
+    {
+     "Advance": "Major Arcana",
+     "Cost": "200",
+     "Type": "T"
+    },
+    {
+     "Advance": "Scholastic Lore (Occult)",
+     "Cost": "100",
+     "Type": "S"
+    },
+    {
+     "Advance": "Scholastic Lore (Occult) +10",
+     "Cost": "200",
+     "Type": "S"
+    },
+    {
+     "Advance": "Scholastic Lore (Occult) +20",
+     "Cost": "300",
+     "Type": "S"
+    },
+    {
+     "Advance": "Sorcerer",
+     "Cost": "200",
+     "Type": "T"
+    },
+    {
+     "Advance": "Sublime Arts",
+     "Cost": "300",
+     "Type": "T"
+    },
+    {
+     "Advance": "Master Sorcerer",
+     "Cost": "400",
+     "Type": "T"
+    }
+   ]
+  },
+  {
+   "page": 54,
+   "kind": "advances",
+   "title": "Maletek Stalker",
+   "rows": [
+    {
+     "Advance": "Autosanguine",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Logis Implant",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Melee Weapon Training (Power)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Prosanguine",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "Autosanguine"
+    },
+    {
+     "Advance": "Orothoproxy",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Dark Soul",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Feedback Screech",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "Tech-Priest"
+    },
+    {
+     "Advance": "Luminen Blast",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "Tech-Priest"
+    },
+    {
+     "Advance": "Luminen Shock",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "Tech-Priest"
+    },
+    {
+     "Advance": "Maglev Grace",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "Tech-Priest"
+    },
+    {
+     "Advance": "Chain Knives Implantation* (The Inquisitor’s Handbook page 124)",
+     "Cost": "200",
+     "Type": "—",
+     "Prerequisites": "Special"
+    },
+    {
+     "Advance": "Rite of Awe",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "Tech-Priest"
+    },
+    {
+     "Advance": "Rite of Fear",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "Tech-Priest"
+    },
+    {
+     "Advance": "Energy Cache",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "Tech-Priest"
+    },
+    {
+     "Advance": "Power Blades Implantation* (Dark Heresy Rulebook page 139)",
+     "Cost": "400",
+     "Type": "—",
+     "Prerequisites": "Special"
+    }
+   ],
+   "note": "* These special Advances add one of the specified weapons to the concealed bionic weapons implanted in the"
+  },
+  {
+   "page": 56,
+   "kind": "advances",
+   "title": "Mortiurge",
+   "rows": [
+    {
+     "Advance": "Marksman",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "BS 35"
+    },
+    {
+     "Advance": "Shadowing",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Shadowing +10",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Shadowing"
+    },
+    {
+     "Advance": "Shadowing +20",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Shadowing +10"
+    },
+    {
+     "Advance": "Scholastic Lore (Judgment) +10",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Scholastic Lore (Judgement)"
+    },
+    {
+     "Advance": "Scholastic Lore (Judgment) +20",
+     "Cost": "300",
+     "Type": "S",
+     "Prerequisites": "Scholastic Lore (Judgement) +10"
+    },
+    {
+     "Advance": "Talented (Security)",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Talented (Shadowing)",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Crack Shot",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "BS 40"
+    },
+    {
+     "Advance": "Mighty Shot",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "BS 40"
+    },
+    {
+     "Advance": "Exotic Weapon Training (Needle Rifle)",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Exotic Weapon Training (Needle Pistol)",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Sharpshooter",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "BS 40, Deadeye Shot"
+    },
+    {
+     "Advance": "Last Killer Standing",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "Nerves of Steel"
+    }
+   ]
+  },
+  {
+   "page": 58,
+   "kind": "advances",
+   "title": "Penal Legionnaire",
+   "rows": [
+    {
+     "Advance": "Berserk Charge",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Deceive",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Deceive +10",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Deceive"
+    },
+    {
+     "Advance": "Hatred (pick any one)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Intimidate",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Intimidate +10",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Intimidate"
+    },
+    {
+     "Advance": "Intimidate +20",
+     "Cost": "300",
+     "Type": "S",
+     "Prerequisites": "Intimidate +10"
+    },
+    {
+     "Advance": "Jaded",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Light Sleeper",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "Per 30"
+    },
+    {
+     "Advance": "Nerves of Steel",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Paranoia",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Resistance (Fear)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Streetfighting",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Die Hard",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "Wp 40"
+    },
+    {
+     "Advance": "Hard Target",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "Ag 40"
+    },
+    {
+     "Advance": "Iron Jaw",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "T 40"
+    },
+    {
+     "Advance": "True Grit",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "T 40"
+    }
+   ]
+  },
+  {
+   "page": 60,
+   "kind": "advances",
+   "title": "Sin Eater",
+   "rows": [
+    {
+     "Advance": "Armour of Contempt",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "Wp 40"
+    },
+    {
+     "Advance": "Berserk Charge",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Combat Master",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "WS 30"
+    },
+    {
+     "Advance": "Crushing Blow",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "S 40"
+    },
+    {
+     "Advance": "Dark Soul",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Flagellant",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Hatred (Daemons)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Hatred (Heretics)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Hatred (Mutants)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Hatred (Psykers)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Jaded",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Mediation",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Melee Weapon Training (Power)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Orthoproxy",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Resistance (Psychic Powers)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Forbidden Lore (Warp)",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Forbidden Lore (Daemonology)",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Forbidden Lore (Psykers)",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Scholastic Lore (Occult)",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Strong Minded",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "Wp 30, Resistance (Psychic Powers)"
+    },
+    {
+     "Advance": "Fearless",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Mental Fortress",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "Wp 50, Strong Minded"
+    }
+   ]
+  },
+  {
+   "page": 62,
+   "kind": "advances",
+   "title": "Tainted Psyker",
+   "rows": [
+    {
+     "Advance": "Forbidden Lore (Warp)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Forbidden Lore (Warp) +10",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Forbidden Lore (Warp)"
+    },
+    {
+     "Advance": "Forbidden Lore (Daemonology)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Forbidden Lore (Daemonology) +10",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Forbidden Lore"
+    },
+    {
+     "Advance": "Forbidden Lore (Psykers)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Forbidden Lore (Psykers) +10",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Forbidden Lore (Warp)"
+    },
+    {
+     "Advance": "Scholastic Lore (Occult)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Scholastic Lore (Occult) +10",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Forbidden Lore (Occult)"
+    },
+    {
+     "Advance": "Psychic Spite",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "Psy Rating 4, Corpus Conversion."
+    },
+    {
+     "Advance": "Psychic Vampire",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "Corruption 1+, one or more Psychic Powers that can be used to directly"
+    },
+    {
+     "Advance": "Psychic Power",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Psychic Power",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Minor Arcana",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "Sorcerer"
+    },
+    {
+     "Advance": "Minor Arcana",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "Sorcerer"
+    },
+    {
+     "Advance": "Major Arcana",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "WP 45+, Sorcerer"
+    },
+    {
+     "Advance": "Major Arcana",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "WP 45+, Sorcerer"
+    },
+    {
+     "Advance": "Warped Psyker",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "Psy Rating 2, Special"
+    },
+    {
+     "Advance": "Sorcerer",
+     "Cost": "400",
+     "Type": "T",
+     "Prerequisites": "Lore (Demonology or Warp) +10, Scholastic"
+    },
+    {
+     "Advance": "Fuelled by Flesh",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "Sorcerer"
+    }
+   ]
+  },
+  {
+   "page": 64,
+   "kind": "advances",
+   "title": "Warp Dabbler",
+   "rows": [
+    {
+     "Advance": "Ciphers (Occult)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Forbidden Lore (Warp)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Forbidden Lore (Warp) +10",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Forbidden Lore (Warp)"
+    },
+    {
+     "Advance": "Forbidden Lore (Daemonology)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Forbidden Lore (Daemonology) +10",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Forbidden Lore"
+    },
+    {
+     "Advance": "Invocation",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Invocation +10",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Invocation"
+    },
+    {
+     "Advance": "Scholastic Lore (Occult)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Scholastic Lore (Occult) +10",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Forbidden Lore (Occult)"
+    },
+    {
+     "Advance": "Decadence",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "T 30"
+    },
+    {
+     "Advance": "Minor Arcana",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "Sorcerer"
+    },
+    {
+     "Advance": "Minor Arcana",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "Sorcerer"
+    },
+    {
+     "Advance": "Psyniscience",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Fuelled by Flesh",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "Sorcerer"
+    },
+    {
+     "Advance": "Major Arcana",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "Wp 45, Sorcerer"
+    },
+    {
+     "Advance": "Dark Soul",
+     "Cost": "400",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Favoured By the Warp",
+     "Cost": "400",
+     "Type": "T",
+     "Prerequisites": "Wp 35"
+    }
+   ]
+  },
+  {
+   "page": 66,
+   "kind": "advances",
+   "title": "Sworn Radical",
+   "rows": [
+    {
+     "Advance": "Ciphers (Faction)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Ciphers (Faction) +10",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Ciphers (Faction)"
+    },
+    {
+     "Advance": "Ciphers (Faction) +20",
+     "Cost": "300",
+     "Type": "S",
+     "Prerequisites": "Ciphers (Faction)"
+    },
+    {
+     "Advance": "Forbidden Lore (The Inquisition)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Forbidden Lore (Faction)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Forbidden Lore (Faction) +10",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Forbidden Lore (Faction)"
+    },
+    {
+     "Advance": "Forbidden Lore (Faction) +20",
+     "Cost": "300",
+     "Type": "S",
+     "Prerequisites": "Forbidden Lore (Faction) +10"
+    },
+    {
+     "Advance": "Paranoia",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Resistance (Interrogation/ Questioning)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Hatred (Faction Enemy)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Unshakable Faith",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 73,
+   "kind": "advances",
+   "title": "Mark of the Phaenonite",
+   "rows": [
+    {
+     "Advance": "Ciphers (Occult)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Forbidden Lore (Warp)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Secret Tongue (Phaenonite)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Secret Tongue (Phaenonite) +10",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Secret Tongue (Phaenonite)"
+    },
+    {
+     "Advance": "Secret Tongue (Phaenonite) +20",
+     "Cost": "300",
+     "Type": "S",
+     "Prerequisites": "Secret Tongue (Phaenonite) +10"
+    },
+    {
+     "Advance": "Forbidden Lore (Archeaotech)",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Tech-Use",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Binary Chatter",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Jaded",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Hatred (Inquisition)",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Hatred (Adeptus Mechanicus)",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    }
+   ]
+  }
+ ]
+}

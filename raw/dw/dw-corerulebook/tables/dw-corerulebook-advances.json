@@ -1,0 +1,4311 @@
+{
+ "book": "dw-corerulebook",
+ "tables": [
+  {
+   "page": 58,
+   "kind": "characteristics",
+   "title": "There are a number of Skills and Talents that are appropriate",
+   "rows": [
+    {
+     "Characteristic": "Willpower",
+     "Simple": "200 xp",
+     "Intermediate": "500 xp",
+     "Trained": "1,000 xp",
+     "Expert": "1,500 xp"
+    }
+   ]
+  },
+  {
+   "page": 61,
+   "kind": "advances",
+   "title": "Rank 1 General Space Marine Advances",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Awareness",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Carouse",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Ciphers (Chapter Runes)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Climb",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Concealment",
+     "Cost": "800",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Dodge",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Drive (any)",
+     "Cost": "600",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Intimidate",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Literacy",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Lore: Common (Adeptus Astartes)",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Lore: Common (Imperium)",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Lore: Common (War)",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Navigation (Surface)",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Search",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Silent Move",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Speak Language (any)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Survival",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Swim",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Tech-Use",
+     "Cost": "800",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Trade (any)",
+     "Cost": "600",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Astartes Weapon Specialisation",
+     "Cost": "1,500",
+     "Type": "Talent",
+     "Prerequisites": "Astartes Weapon Training"
+    },
+    {
+     "Advance": "Signature Wargear",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Sound Constitution (x2)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 61,
+   "kind": "advances",
+   "title": "Rank 2 General Space Marine Advances",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Awareness +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Awareness"
+    },
+    {
+     "Advance": "Carouse +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Carouse"
+    },
+    {
+     "Advance": "Charm",
+     "Cost": "800",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Climb +10",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Climb"
+    },
+    {
+     "Advance": "Command",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Deceive",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Demolition",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Gamble",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Inquiry",
+     "Cost": "800",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Literacy +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Literacy"
+    },
+    {
+     "Advance": "Logic",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Lore: Common (Imperial Guard)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Lore: Common (Imperial Navy)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Scrutiny",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Speak Language (any) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Speak Language (same Skill group)"
+    },
+    {
+     "Advance": "Survival +10",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Survival"
+    },
+    {
+     "Advance": "Swim +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Swim"
+    },
+    {
+     "Advance": "Tracking",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Trade (any) +10",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Trade (same Skill group)"
+    },
+    {
+     "Advance": "Wrangling",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Air of Authority",
+     "Cost": "1,000",
+     "Type": "Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Polyglot",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Int 40, Fel 30"
+    },
+    {
+     "Advance": "Resistance (Poisons)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Signature Wargear (Master)",
+     "Cost": "1,000",
+     "Type": "Talent",
+     "Prerequisites": "Signature Wargear (same item)"
+    },
+    {
+     "Advance": "Sound Constitution (x2)",
+     "Cost": "1,000",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Total Recall",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Int 30"
+    }
+   ]
+  },
+  {
+   "page": 62,
+   "kind": "advances",
+   "title": "Rank 3 General Space Marine Advances",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Awareness +20",
+     "Cost": "800",
+     "Type": "Skill",
+     "Prerequisites": "Awareness +10"
+    },
+    {
+     "Advance": "Carouse +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Carouse +10"
+    },
+    {
+     "Advance": "Ciphers (Chapter Runes) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Ciphers (Chapter Runes)"
+    },
+    {
+     "Advance": "Climb +20",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Climb +10"
+    },
+    {
+     "Advance": "Concealment +10",
+     "Cost": "800",
+     "Type": "Skill",
+     "Prerequisites": "Concealment"
+    },
+    {
+     "Advance": "Contortionist",
+     "Cost": "800",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Drive (any) +10",
+     "Cost": "800",
+     "Type": "Skill",
+     "Prerequisites": "Drive (same Skill group)"
+    },
+    {
+     "Advance": "Evaluate",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Interrogation",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Intimidate +10",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Intimidate"
+    },
+    {
+     "Advance": "Literacy +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Literacy +10"
+    },
+    {
+     "Advance": "Lore: Common (Adeptus Astartes) +10",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Lore: Common (Adeptus Astartes)"
+    },
+    {
+     "Advance": "Lore: Common (Ecclesiarchy)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Lore: Common (Imperial Guard) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Lore Common (Imperial Guard)"
+    },
+    {
+     "Advance": "Lore: Common (Imperial Navy) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Lore: Common (Imperial Navy)"
+    },
+    {
+     "Advance": "Lore: Common (Imperium) +10",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Lore: Common (Imperium)"
+    },
+    {
+     "Advance": "Lore: Common (Tech)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Lore: Common (War) +10",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Lore: Common (War)"
+    },
+    {
+     "Advance": "Lore: Forbidden (Adeptus Astartes)",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Performer (any)",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Pilot (any)",
+     "Cost": "800",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Search +10",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Search"
+    },
+    {
+     "Advance": "Security",
+     "Cost": "800",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Silent Move +10",
+     "Cost": "800",
+     "Type": "Skill",
+     "Prerequisites": "Silent Move"
+    },
+    {
+     "Advance": "Speak Language (any) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Speak Language (same Skill group) +10"
+    },
+    {
+     "Advance": "Swim +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Swim +10"
+    },
+    {
+     "Advance": "Tactics (any)",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Trade (any) +20",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Trade (same type) +10"
+    },
+    {
+     "Advance": "Orthoproxy",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Rapid Reaction",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Ag 40"
+    },
+    {
+     "Advance": "Rapid Reload",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 62,
+   "kind": "advances",
+   "title": "Rank 4 General Space Marine Advances",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Charm +10",
+     "Cost": "800",
+     "Type": "Skill",
+     "Prerequisites": "Charm"
+    },
+    {
+     "Advance": "Command +10",
+     "Cost": "500",
+     "Type": "Skill",
+     "Prerequisites": "Command"
+    },
+    {
+     "Advance": "Deceive +10",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Deceive"
+    },
+    {
+     "Advance": "Demolition +10",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Demolition"
+    },
+    {
+     "Advance": "Gamble +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Gamble"
+    },
+    {
+     "Advance": "Inquiry +10",
+     "Cost": "800",
+     "Type": "Skill",
+     "Prerequisites": "Inquiry"
+    },
+    {
+     "Advance": "Logic +10",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Logic"
+    },
+    {
+     "Advance": "Lore: Common (Ecclesiarchy) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Lore: Common (Ecclesiarchy)"
+    },
+    {
+     "Advance": "Lore: Common (Imperial Guard) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Lore Common (Imperial Guard) +10"
+    },
+    {
+     "Advance": "Lore: Common (Imperial Navy) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Lore: Common (Imperial Navy) +10"
+    },
+    {
+     "Advance": "Lore: Common (Tech) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Lore: Common (Tech)"
+    },
+    {
+     "Advance": "Performer (any) +10",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Performer (same Skill group)"
+    },
+    {
+     "Advance": "Scrutiny +10",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Scrutiny"
+    },
+    {
+     "Advance": "Shadowing",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Survival +20",
+     "Cost": "800",
+     "Type": "Skill",
+     "Prerequisites": "Survival +10"
+    },
+    {
+     "Advance": "Iron Discipline",
+     "Cost": "1,000",
+     "Type": "Talent",
+     "Prerequisites": "WP 30, Command"
+    },
+    {
+     "Advance": "Iron Jaw",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "T 40"
+    },
+    {
+     "Advance": "Sprint",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 63,
+   "kind": "advances",
+   "title": "Rank 5 General Space Marine Advances",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Concealment +20",
+     "Cost": "800",
+     "Type": "Skill",
+     "Prerequisites": "Concealment +10"
+    },
+    {
+     "Advance": "Ciphers (Chapter Runes) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Ciphers (Chapter Runes) +10"
+    },
+    {
+     "Advance": "Dodge +10",
+     "Cost": "500",
+     "Type": "Skill",
+     "Prerequisites": "Dodge"
+    },
+    {
+     "Advance": "Drive (any) +20",
+     "Cost": "800",
+     "Type": "Skill",
+     "Prerequisites": "Drive (same Skill group) +10"
+    },
+    {
+     "Advance": "Evaluate +10",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Evaluate"
+    },
+    {
+     "Advance": "Intimidate +20",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Intimidate +10"
+    },
+    {
+     "Advance": "Navigation (Stellar)",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Lore: Common (Adeptus Astartes) +20",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Lore: Common (Adeptus Astartes) +10"
+    },
+    {
+     "Advance": "Lore: Common (Ecclesiarchy) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Lore: Common (Ecclesiarchy) +10"
+    },
+    {
+     "Advance": "Lore: Common (Imperium) +20",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Lore: Common (Imperium) +10"
+    },
+    {
+     "Advance": "Lore: Common (Tech) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Lore: Common (Tech) +10"
+    },
+    {
+     "Advance": "Lore: Common (War) +20",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Lore: Common (War) +10"
+    },
+    {
+     "Advance": "Lore: Scholastic (any)",
+     "Cost": "800",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Performer (any) +20",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Performer (same Skill group) +10"
+    },
+    {
+     "Advance": "Pilot (any) +10",
+     "Cost": "800",
+     "Type": "Skill",
+     "Prerequisites": "Pilot (same Skill group)"
+    },
+    {
+     "Advance": "Search +20",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Search +10"
+    },
+    {
+     "Advance": "Security +10",
+     "Cost": "800",
+     "Type": "Skill",
+     "Prerequisites": "Security"
+    },
+    {
+     "Advance": "Silent Move +20",
+     "Cost": "800",
+     "Type": "Skill",
+     "Prerequisites": "Silent Move +10"
+    },
+    {
+     "Advance": "Tracking +10",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Tracking"
+    },
+    {
+     "Advance": "Wrangling +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Wrangling"
+    },
+    {
+     "Advance": "Call to Vengeance",
+     "Cost": "1,000",
+     "Type": "Talent",
+     "Prerequisites": "Fel 40"
+    },
+    {
+     "Advance": "Double Team",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Hardy",
+     "Cost": "1,000",
+     "Type": "Talent",
+     "Prerequisites": "T 40"
+    },
+    {
+     "Advance": "Mimic",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Peer (Adeptus Astartes)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Signature Wargear",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Sound Constitution (x2)",
+     "Cost": "1,000",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 63,
+   "kind": "advances",
+   "title": "Rank 6 General Space Marine Advances",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Charm +20",
+     "Cost": "800",
+     "Type": "Skill",
+     "Prerequisites": "Charm +10"
+    },
+    {
+     "Advance": "Command +20",
+     "Cost": "800",
+     "Type": "Skill",
+     "Prerequisites": "Command +10"
+    },
+    {
+     "Advance": "Deceive +20",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Deceive +10"
+    },
+    {
+     "Advance": "Demolition +20",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Demolition +10"
+    },
+    {
+     "Advance": "Gamble +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Gamble +10"
+    },
+    {
+     "Advance": "Inquiry +20",
+     "Cost": "800",
+     "Type": "Skill",
+     "Prerequisites": "Inquiry +10"
+    },
+    {
+     "Advance": "Logic +20",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Logic +10"
+    },
+    {
+     "Advance": "Navigation (Surface) +10",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Navigation (Surface)"
+    },
+    {
+     "Advance": "Scrutiny +20",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Scrutiny +10"
+    },
+    {
+     "Advance": "Good Reputation (Adeptus Astartes)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Fel 50, Peer (same Talent group)"
+    },
+    {
+     "Advance": "Hammer Blow",
+     "Cost": "1,000",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Last Man Standing",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Nerves of Steel"
+    },
+    {
+     "Advance": "Paranoia",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "1,000",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Unbowed and Unbroken",
+     "Cost": "1,500",
+     "Type": "Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Wisdom of the Ancients",
+     "Cost": "1,000",
+     "Type": "Talent",
+     "Prerequisites": "Int 40"
+    }
+   ]
+  },
+  {
+   "page": 64,
+   "kind": "advances",
+   "title": "Rank 7 General Space Marine Advances",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Chem-Use",
+     "Cost": "800",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Evaluate +20",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Evaluate +10"
+    },
+    {
+     "Advance": "Interrogation +10",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Interrogation"
+    },
+    {
+     "Advance": "Lore: Forbidden (Adeptus Astartes) +10",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Lore: Forbidden (Adeptus Astartes)"
+    },
+    {
+     "Advance": "Navigation (Surface) +20",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Navigation (Surface) +10"
+    },
+    {
+     "Advance": "Pilot (any) +20",
+     "Cost": "800",
+     "Type": "Skill",
+     "Prerequisites": "Pilot (same Skill group) +10"
+    },
+    {
+     "Advance": "Security +20",
+     "Cost": "800",
+     "Type": "Skill",
+     "Prerequisites": "Security +10"
+    },
+    {
+     "Advance": "Tactics (any) +10",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Tactics (same skill group)"
+    },
+    {
+     "Advance": "Tech-Use +10",
+     "Cost": "800",
+     "Type": "Skill",
+     "Prerequisites": "Tech-Use"
+    },
+    {
+     "Advance": "Tracking +20",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Tracking +10"
+    },
+    {
+     "Advance": "Wrangling +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Wrangling +10"
+    },
+    {
+     "Advance": "Blind Fighting",
+     "Cost": "800",
+     "Type": "Talent",
+     "Prerequisites": "Per 30"
+    },
+    {
+     "Advance": "Bolter Drill",
+     "Cost": "1,500",
+     "Type": "Talent",
+     "Prerequisites": "Astartes Weapon Training"
+    },
+    {
+     "Advance": "Fearless",
+     "Cost": "1,000",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Signature Wargear (Hero) (any)",
+     "Cost": "1,500",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "1,000",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 64,
+   "kind": "advances",
+   "title": "Rank 8 General Space Marine Advances",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Dodge +20",
+     "Cost": "600",
+     "Type": "Skill",
+     "Prerequisites": "Dodge +10"
+    },
+    {
+     "Advance": "Interrogation +20",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Interrogation +10"
+    },
+    {
+     "Advance": "Lore: Forbidden (Adeptus Astartes) +20",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Lore: Forbidden (Adeptus Astartes) +10"
+    },
+    {
+     "Advance": "Medicae",
+     "Cost": "800",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Tactics (any) +20",
+     "Cost": "800",
+     "Type": "Skill",
+     "Prerequisites": "Tactics (same skill group) +10"
+    },
+    {
+     "Advance": "Into the Jaws of Hell",
+     "Cost": "1,500",
+     "Type": "Talent",
+     "Prerequisites": "Iron Discipline"
+    },
+    {
+     "Advance": "Master Orator",
+     "Cost": "1,000",
+     "Type": "Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "1,000",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 65,
+   "kind": "advances",
+   "title": "Rank 1 Deathwatch Advances",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Ciphers (Xenos Markings)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Ciphers (Deathwatch)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Ciphers (Inquisition)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Lore: Common (Deathwatch)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Lore: Common (Jericho Reach)",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Lore: Forbidden (Xenos)",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Interrogation",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Sleight of Hand",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Hunter of Aliens",
+     "Cost": "1,000",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Resistance (Cold)",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Resistance (Heat)",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 65,
+   "kind": "advances",
+   "title": "Rank 2 Deathwatch Advances",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Ciphers (Xenos Markings) +10",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Ciphers (Xenos Markings)"
+    },
+    {
+     "Advance": "Ciphers (Deathwatch) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Ciphers (Deathwatch)"
+    },
+    {
+     "Advance": "Lore: Common (Deathwatch) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Lore: Common (Deathwatch)"
+    },
+    {
+     "Advance": "Lore: Common (Jericho Reach) +10",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Lore: Common (Jericho Reach)"
+    },
+    {
+     "Advance": "Interrogation +10",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Interrogation"
+    },
+    {
+     "Advance": "Sleight of Hand +10",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Sleight of Hand"
+    },
+    {
+     "Advance": "Hatred (Orks)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Hatred (Tyranids)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 65,
+   "kind": "advances",
+   "title": "Rank 3 Deathwatch Advances",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Ciphers (Xenos Markings) +20",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Ciphers (Xenos Markings) +10"
+    },
+    {
+     "Advance": "Ciphers (Deathwatch) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Ciphers (Deathwatch) +10"
+    },
+    {
+     "Advance": "Lore: Common (Deathwatch) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Lore: Common (Deathwatch) +10"
+    },
+    {
+     "Advance": "Lore: Common (Jericho Reach) +20",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Lore: Common (Jericho Reach) +10"
+    },
+    {
+     "Advance": "Interrogation +20",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Interrogation +10"
+    },
+    {
+     "Advance": "Sleight of Hand +20",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Sleight of Hand +10"
+    },
+    {
+     "Advance": "Exotic Weapon Training (any)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Hatred (Eldar)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Hatred (Tau)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 65,
+   "kind": "advances",
+   "title": "Rank 4 Deathwatch Advances",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Lore: Forbidden (Black Library)",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Lore: Forbidden (Inquisition)",
+     "Cost": "800",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Lore: Forbidden (Traitor Legions)",
+     "Cost": "800",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Lore: Forbidden (Warp)",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Scourge of Heretics",
+     "Cost": "1,000",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 65,
+   "kind": "advances",
+   "title": "Rank 5 Deathwatch Advances",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Lore: Forbidden (Inquisition) +10",
+     "Cost": "800",
+     "Type": "Skill",
+     "Prerequisites": "Lore: Forbidden (Inquisition)"
+    },
+    {
+     "Advance": "Lore: Forbidden (Warp) +10",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Lore: Forbidden (Warp)"
+    },
+    {
+     "Advance": "Lore: Forbidden (Xenos) +10",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Lore: Forbidden (Xenos)"
+    },
+    {
+     "Advance": "Peer (Inquisition)",
+     "Cost": "1,000",
+     "Type": "Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Slayer of Daemons",
+     "Cost": "1,000",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 66,
+   "kind": "advances",
+   "title": "Rank 6 Deathwatch Advances",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Lore: Forbidden (Black Library) +10",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Lore: Forbidden (Black Library)"
+    },
+    {
+     "Advance": "Lore: Forbidden (Inquisition) +20",
+     "Cost": "800",
+     "Type": "Skill",
+     "Prerequisites": "Lore: Forbidden (Inquisition) +10"
+    },
+    {
+     "Advance": "Lore: Forbidden (Traitor Legions) +10",
+     "Cost": "800",
+     "Type": "Skill",
+     "Prerequisites": "Lore: Forbidden (Traitor Legions)"
+    },
+    {
+     "Advance": "Lore: Forbidden (Warp) +20",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Lore: Forbidden (Warp) +10"
+    },
+    {
+     "Advance": "Lore: Forbidden (Xenos) +20",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Lore: Forbidden (Xenos) +10"
+    }
+   ]
+  },
+  {
+   "page": 66,
+   "kind": "advances",
+   "title": "Rank 7 Deathwatch Advances",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Lore: Forbidden (Traitor Legions) +20",
+     "Cost": "800",
+     "Type": "Skill",
+     "Prerequisites": "Lore: Forbidden (Traitor Legions) +10"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "1,000",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Strong Minded",
+     "Cost": "1,500",
+     "Type": "Talent",
+     "Prerequisites": "WP 30, Resistance (Psychic Powers)"
+    }
+   ]
+  },
+  {
+   "page": 66,
+   "kind": "advances",
+   "title": "Rank 8 Deathwatch Advances",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Lore: Forbidden (Black Library) +20",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Lore: Forbidden (Black Library) +10"
+    },
+    {
+     "Advance": "Good Reputation (Inquisition)",
+     "Cost": "1,500",
+     "Type": "Talent",
+     "Prerequisites": "Fel 50, Peer (Inquisition)"
+    },
+    {
+     "Advance": "Sound Constitution (x2)",
+     "Cost": "1,000",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 67,
+   "kind": "advances",
+   "title": "Black Templars Chapter Advances",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Interrogation",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Interrogation +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Interrogation"
+    },
+    {
+     "Advance": "Interrogation +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Interrogation +10"
+    },
+    {
+     "Advance": "Abhor the Witch",
+     "Cost": "800",
+     "Type": "Talent",
+     "Prerequisites": "Adeptus Astartes"
+    },
+    {
+     "Advance": "Fearless",
+     "Cost": "800",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Hatred (Heretics)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Hatred (Mutants)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Hatred (Psykers)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Inspire Wrath",
+     "Cost": "1,000",
+     "Type": "Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Litany of Hate",
+     "Cost": "1,000",
+     "Type": "Talent",
+     "Prerequisites": "Hatred (any)"
+    },
+    {
+     "Advance": "Orthoproxy",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Scourge of Heretics",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 67,
+   "kind": "advances",
+   "title": "Blood Angels Chapter Advances",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Acrobatics",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Acrobatics +10",
+     "Cost": "600",
+     "Type": "Skill",
+     "Prerequisites": "Acrobatics"
+    },
+    {
+     "Advance": "Acrobatics +20",
+     "Cost": "600",
+     "Type": "Skill",
+     "Prerequisites": "Acrobatics +10"
+    },
+    {
+     "Advance": "Assassin Strike",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Ag 40, Acrobatics"
+    },
+    {
+     "Advance": "Battle Rage",
+     "Cost": "400",
+     "Type": "Talent",
+     "Prerequisites": "Frenzy"
+    },
+    {
+     "Advance": "Berserk Charge",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Flesh Render",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Furious Assault",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "WS 35"
+    },
+    {
+     "Advance": "Frenzy",
+     "Cost": "400",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Hatred (Orks)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Mental Rage",
+     "Cost": "800",
+     "Type": "Talent",
+     "Prerequisites": "Frenzy"
+    },
+    {
+     "Advance": "Slayer of Daemons",
+     "Cost": "1,000",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Talented (Trade [Artisan])",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Talented (Pilot [Personal])",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 67,
+   "kind": "advances",
+   "title": "Dark Angels Chapter Advances",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Interrogation",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Interrogation +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Interrogation"
+    },
+    {
+     "Advance": "Interrogation +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Interrogation +10"
+    },
+    {
+     "Advance": "Lore: Forbidden (Adeptus Astartes)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Lore: Forbidden (Adeptus Astartes) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Lore: Forbidden (Adeptus Astartes)"
+    },
+    {
+     "Advance": "Lore: Forbidden (Adeptus Astartes) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Lore: Forbidden (Adeptus Astartes) +10"
+    },
+    {
+     "Advance": "Lore: Forbidden (Inquisition)",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Lore: Forbidden (Inquisition) +10",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Lore: Forbidden (Inquisition)"
+    },
+    {
+     "Advance": "Lore: Forbidden (Inquisition) +20",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Lore: Forbidden (Inquisition) +10"
+    },
+    {
+     "Advance": "Lore: Forbidden (Traitor Legions)",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Lore: Forbidden (Traitor Legions) +10",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Lore: Forbidden (Traitor Legions)"
+    },
+    {
+     "Advance": "Lore: Forbidden (Traitor Legions) +20",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Lore: Forbidden (Traitor Legions) +10"
+    },
+    {
+     "Advance": "Hatred (Chaos Space Marines)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Hatred (Mutants)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Paranoia",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Talented (Pilot)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Talented (Drive [Ground Vehicles])",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 68,
+   "kind": "advances",
+   "title": "Space Wolves Chapter Advances",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Carouse",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Carouse +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Carouse"
+    },
+    {
+     "Advance": "Carouse +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Carouse +10"
+    },
+    {
+     "Advance": "Performer (any)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Performer (any) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Performer (same skill group)"
+    },
+    {
+     "Advance": "Performer (any) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Performer (same skill group) +10"
+    },
+    {
+     "Advance": "Tracking",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Tracking +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Tracking"
+    },
+    {
+     "Advance": "Tracking +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Tracking +10"
+    },
+    {
+     "Advance": "Wrangling",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Wrangling +10",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "Wrangling"
+    },
+    {
+     "Advance": "Wrangling +20",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "Wrangling +10"
+    },
+    {
+     "Advance": "Hardy",
+     "Cost": "400",
+     "Type": "Talent",
+     "Prerequisites": "Toughness 40"
+    },
+    {
+     "Advance": "Hatred (Chaos Space Marines)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Heightened Senses (Taste)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Talented (Carouse)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Talented (Tracking)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Wisdom of the Ancients",
+     "Cost": "1,500",
+     "Type": "Talent",
+     "Prerequisites": "Int 40"
+    }
+   ]
+  },
+  {
+   "page": 68,
+   "kind": "advances",
+   "title": "Storm Wardens Chapter Advances",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Gamble",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Gamble +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Gamble"
+    },
+    {
+     "Advance": "Gamble +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Gamble +10"
+    },
+    {
+     "Advance": "Tracking",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Tracking +10",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Tracking"
+    },
+    {
+     "Advance": "Tracking +20",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Tracking +10"
+    },
+    {
+     "Advance": "Duty Unto Death",
+     "Cost": "800",
+     "Type": "Talent",
+     "Prerequisites": "WP 45"
+    },
+    {
+     "Advance": "Hammer Blow",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Stalwart Defence",
+     "Cost": "800",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Talented (Drive [Ground Vehicle])",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Thunder Charge",
+     "Cost": "1,000",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 68,
+   "kind": "advances",
+   "title": "Ultramarines Chapter Advances",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Charm",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Charm +10",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Charm"
+    },
+    {
+     "Advance": "Charm +20",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Charm +10"
+    },
+    {
+     "Advance": "Command",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Command +10",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Command"
+    },
+    {
+     "Advance": "Command +20",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Command +10"
+    },
+    {
+     "Advance": "Performer (any)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Performer (any) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Performer (same skill group)"
+    },
+    {
+     "Advance": "Tactics (any)",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Tactics (any) +10",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Tactics (same Skill group)"
+    },
+    {
+     "Advance": "Tactics (any) +20",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Tactics (same Skill group) +10"
+    },
+    {
+     "Advance": "Duty Unto Death",
+     "Cost": "800",
+     "Type": "Talent",
+     "Prerequisites": "WP 45"
+    },
+    {
+     "Advance": "Exemplar of Honour",
+     "Cost": "800",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Good Reputation (any)",
+     "Cost": "800",
+     "Type": "Talent",
+     "Prerequisites": "Fellowship 50, Peer (same Skill group)"
+    },
+    {
+     "Advance": "Hatred (Tyranids)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Peer (any)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Talented (Command)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 70,
+   "kind": "characteristics",
+   "title": "Deathwatch Apothecary Characteristic Advances",
+   "image": true,
+   "rows": [
+    {
+     "Characteristic": "Weapon Skill",
+     "Simple": "200",
+     "Intermediate": "500",
+     "Trained": "1,000",
+     "Expert": "1,500"
+    },
+    {
+     "Characteristic": "Ballistic Skill",
+     "Simple": "500",
+     "Intermediate": "1,000",
+     "Trained": "1,500",
+     "Expert": "2,000"
+    },
+    {
+     "Characteristic": "Strength",
+     "Simple": "500",
+     "Intermediate": "1,000",
+     "Trained": "1,500",
+     "Expert": "2,000"
+    },
+    {
+     "Characteristic": "Toughness",
+     "Simple": "500",
+     "Intermediate": "1,000",
+     "Trained": "1,500",
+     "Expert": "2,000"
+    },
+    {
+     "Characteristic": "Agility",
+     "Simple": "500",
+     "Intermediate": "1,000",
+     "Trained": "1,500",
+     "Expert": "2,000"
+    },
+    {
+     "Characteristic": "Intelligence",
+     "Simple": "200",
+     "Intermediate": "500",
+     "Trained": "1,000",
+     "Expert": "1,500"
+    },
+    {
+     "Characteristic": "Perception",
+     "Simple": "200",
+     "Intermediate": "500",
+     "Trained": "1,000",
+     "Expert": "1,500"
+    },
+    {
+     "Characteristic": "Willpower",
+     "Simple": "500",
+     "Intermediate": "1,000",
+     "Trained": "1,500",
+     "Expert": "2,000"
+    },
+    {
+     "Characteristic": "Fellowship",
+     "Simple": "500",
+     "Intermediate": "1,000",
+     "Trained": "1,500",
+     "Expert": "2,000"
+    }
+   ]
+  },
+  {
+   "page": 70,
+   "kind": "advances",
+   "title": "Rank 1 Deathwatch Apothecary Advances",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Chem-Use",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Interrogation",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Medicae",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Autosanguine",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Hardy",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "T 40"
+    },
+    {
+     "Advance": "Resistance (Cold)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Resistance (Heat)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Resistance (Poisons)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 71,
+   "kind": "advances",
+   "title": "Rank 2 Deathwatch Apothecary Advances",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Chem-Use +10",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Chem-Use"
+    },
+    {
+     "Advance": "Interrogation +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Interrogation"
+    },
+    {
+     "Advance": "Lore: Scholastic (Beasts)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Lore: Scholastic (Chymistry)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Medicae +10",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Medicae"
+    }
+   ]
+  },
+  {
+   "page": 71,
+   "kind": "advances",
+   "title": "Rank 3 Deathwatch Apothecary Advances",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Chem-Use +20",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Chem-Use +10"
+    },
+    {
+     "Advance": "Interrogation +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Interrogation +10"
+    },
+    {
+     "Advance": "Lore: Scholastic (Beasts) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Lore: Scholastic (Beasts)"
+    },
+    {
+     "Advance": "Lore: Scholastic (Chymistry) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Lore: Scholastic (Chymistry)"
+    },
+    {
+     "Advance": "Medicae +20",
+     "Cost": "600",
+     "Type": "Skill",
+     "Prerequisites": "Medicae +10"
+    },
+    {
+     "Advance": "Tech-Use",
+     "Cost": "500",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 71,
+   "kind": "advances",
+   "title": "Rank 4 Deathwatch Apothecary Advances",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Lore: Scholastic (Beasts) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Lore: Scholastic (Beasts) +10"
+    },
+    {
+     "Advance": "Lore: Scholastic (Chymistry) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Lore: Scholastic (Chymistry) +10"
+    },
+    {
+     "Advance": "Lore: Forbidden (Mutants)",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Sure Strike",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "WS 30"
+    }
+   ]
+  },
+  {
+   "page": 71,
+   "kind": "advances",
+   "title": "Rank 5 Deathwatch Apothecary Advances",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Lore: Forbidden (Mutants) +10",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Lore: Forbidden (Mutants)"
+    },
+    {
+     "Advance": "Disarm",
+     "Cost": "1,000",
+     "Type": "Talent",
+     "Prerequisites": "Ag 40"
+    },
+    {
+     "Advance": "Infused Knowledge",
+     "Cost": "1,000",
+     "Type": "Talent",
+     "Prerequisites": "Int 40"
+    },
+    {
+     "Advance": "Iron Jaw",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": "T 40"
+    }
+   ]
+  },
+  {
+   "page": 71,
+   "kind": "advances",
+   "title": "Rank 6 Deathwatch Apothecary Advances",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Lore: Forbidden (Mutants) +20",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Lore: Forbidden (Mutants) +10"
+    },
+    {
+     "Advance": "Crippling Strike",
+     "Cost": "400",
+     "Type": "Talent",
+     "Prerequisites": "WS 50"
+    },
+    {
+     "Advance": "Prosanguine",
+     "Cost": "800",
+     "Type": "Talent",
+     "Prerequisites": "Autosanguine"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Swift Attack",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WS 35"
+    }
+   ]
+  },
+  {
+   "page": 71,
+   "kind": "advances",
+   "title": "Rank 7 Deathwatch Apothecary Advances",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Master Chirurgeon",
+     "Cost": "800",
+     "Type": "Talent",
+     "Prerequisites": "Medicae +10"
+    },
+    {
+     "Advance": "Lightning Attack",
+     "Cost": "800",
+     "Type": "Talent",
+     "Prerequisites": "Swift Attack"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "1,000",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 71,
+   "kind": "advances",
+   "title": "Rank 8 Deathwatch Apothecary Advances",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Flesh Render",
+     "Cost": "800",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Precise Blow",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WS 40, Sure Strike"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "1,000",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 74,
+   "kind": "characteristics",
+   "title": "Deathwatch Assault Marine Characteristic Advances",
+   "image": true,
+   "rows": [
+    {
+     "Characteristic": "Weapon Skill",
+     "Simple": "200",
+     "Intermediate": "500",
+     "Trained": "1,000",
+     "Expert": "1,500"
+    },
+    {
+     "Characteristic": "Ballistic Skill",
+     "Simple": "750",
+     "Intermediate": "1,500",
+     "Trained": "2,000",
+     "Expert": "5,000"
+    },
+    {
+     "Characteristic": "Strength",
+     "Simple": "200",
+     "Intermediate": "500",
+     "Trained": "1,000",
+     "Expert": "1,500"
+    },
+    {
+     "Characteristic": "Toughness",
+     "Simple": "500",
+     "Intermediate": "1,000",
+     "Trained": "1,500",
+     "Expert": "2,000"
+    },
+    {
+     "Characteristic": "Agility",
+     "Simple": "200",
+     "Intermediate": "500",
+     "Trained": "1,000",
+     "Expert": "1,500"
+    },
+    {
+     "Characteristic": "Intelligence",
+     "Simple": "750",
+     "Intermediate": "1,500",
+     "Trained": "2,000",
+     "Expert": "5,000"
+    },
+    {
+     "Characteristic": "Perception",
+     "Simple": "200",
+     "Intermediate": "500",
+     "Trained": "1,000",
+     "Expert": "1,500"
+    },
+    {
+     "Characteristic": "Willpower",
+     "Simple": "750",
+     "Intermediate": "1,500",
+     "Trained": "2,000",
+     "Expert": "5,000"
+    },
+    {
+     "Characteristic": "Fellowship",
+     "Simple": "500",
+     "Intermediate": "1,000",
+     "Trained": "1,500",
+     "Expert": "2,000"
+    }
+   ]
+  },
+  {
+   "page": 74,
+   "kind": "advances",
+   "title": "Rank 1 Deathwatch Assault Marine Advances",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Catfall",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "Ag 30"
+    },
+    {
+     "Advance": "Double Team",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Takedown",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Two-weapon Wielder (Ballistic)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "BS 35, Ag 35"
+    },
+    {
+     "Advance": "Two-weapon Wielder (Melee)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WS 35, Ag 35"
+    }
+   ]
+  },
+  {
+   "page": 74,
+   "kind": "advances",
+   "title": "Rank 2 Deathwatch Assault Marine Advances",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Pilot (Personal) +10",
+     "Cost": "500",
+     "Type": "Skill",
+     "Prerequisites": "Pilot (Personal)"
+    },
+    {
+     "Advance": "Crushing Blow",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "S 40"
+    },
+    {
+     "Advance": "Lightning Reflexes",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Sure Strike",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WS 30"
+    },
+    {
+     "Advance": "Lightning Attack",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "Swift Attack"
+    }
+   ]
+  },
+  {
+   "page": 75,
+   "kind": "advances",
+   "title": "Rank 3 Deathwatch Assault Marine Advances",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Acrobatics",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Pilot (Personal) +20",
+     "Cost": "500",
+     "Type": "Skill",
+     "Prerequisites": "Pilot (Personal)"
+    },
+    {
+     "Advance": "Berserk Charge",
+     "Cost": "700",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Leap Up",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Ag 30"
+    },
+    {
+     "Advance": "Precise Blow",
+     "Cost": "700",
+     "Type": "Talent",
+     "Prerequisites": "WS 40, Sure Strike"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "1,000",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Wall of Steel",
+     "Cost": "700",
+     "Type": "Talent",
+     "Prerequisites": "Ag 35"
+    }
+   ]
+  },
+  {
+   "page": 75,
+   "kind": "advances",
+   "title": "Rank 4 Deathwatch Assault Marine Advances",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Counter-Attack",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "WS 40"
+    },
+    {
+     "Advance": "Dual Strike",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Ag 40, Two-weapon Wielder (Melee)"
+    },
+    {
+     "Advance": "Hammer Blow",
+     "Cost": "800",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 75,
+   "kind": "advances",
+   "title": "Rank 5 Deathwatch Assault Marine Advances",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Acrobatics +10",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Acrobatics"
+    },
+    {
+     "Advance": "Assassin Strike",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Ag 40, Acrobatics"
+    },
+    {
+     "Advance": "Death From Above",
+     "Cost": "900",
+     "Type": "Talent",
+     "Prerequisites": "Fly (Jump Pack)"
+    },
+    {
+     "Advance": "Disarm",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Ag 30"
+    },
+    {
+     "Advance": "Furious Assault",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WS 35"
+    }
+   ]
+  },
+  {
+   "page": 75,
+   "kind": "advances",
+   "title": "Rank 6 Deathwatch Assault Marine Advances",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Blademaster",
+     "Cost": "800",
+     "Type": "Talent",
+     "Prerequisites": "WS 30"
+    },
+    {
+     "Advance": "Hard Target",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "Ag 40"
+    },
+    {
+     "Advance": "Step Aside",
+     "Cost": "800",
+     "Type": "Talent",
+     "Prerequisites": "Ag 40, Dodge"
+    }
+   ]
+  },
+  {
+   "page": 75,
+   "kind": "advances",
+   "title": "Rank 7 Deathwatch Assault Marine Advances",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Acrobatics +20",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Acrobatics +10"
+    },
+    {
+     "Advance": "Crippling Strike",
+     "Cost": "400",
+     "Type": "Talent",
+     "Prerequisites": "WS 50"
+    },
+    {
+     "Advance": "Dual Shot",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "Ag 40, Two-weapon Wielder (Ballistic)"
+    },
+    {
+     "Advance": "Independent Targeting",
+     "Cost": "800",
+     "Type": "Talent",
+     "Prerequisites": "BS 40"
+    }
+   ]
+  },
+  {
+   "page": 75,
+   "kind": "advances",
+   "title": "Rank 8 Deathwatch Assault Marine Advances",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Combat Master",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WS 30"
+    },
+    {
+     "Advance": "Gunslinger",
+     "Cost": "700",
+     "Type": "Talent",
+     "Prerequisites": "BS 40, Two-weapon Wielder (Ballistic)"
+    },
+    {
+     "Advance": "Preternatural Speed",
+     "Cost": "1,000",
+     "Type": "Talent",
+     "Prerequisites": "WS 40, Ag 50"
+    },
+    {
+     "Advance": "Whirlwind of Death",
+     "Cost": "1,000",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 78,
+   "kind": "characteristics",
+   "title": "Deathwatch Devastator Marine Characteristic Advances",
+   "image": true,
+   "rows": [
+    {
+     "Characteristic": "Weapon Skill",
+     "Simple": "750",
+     "Intermediate": "1,500",
+     "Trained": "2,000",
+     "Expert": "5,000"
+    },
+    {
+     "Characteristic": "Ballistic Skill",
+     "Simple": "200",
+     "Intermediate": "500",
+     "Trained": "1,000",
+     "Expert": "1,500"
+    },
+    {
+     "Characteristic": "Strength",
+     "Simple": "200",
+     "Intermediate": "500",
+     "Trained": "1,000",
+     "Expert": "1,500"
+    },
+    {
+     "Characteristic": "Toughness",
+     "Simple": "500",
+     "Intermediate": "1,000",
+     "Trained": "1,500",
+     "Expert": "2,000"
+    },
+    {
+     "Characteristic": "Agility",
+     "Simple": "750",
+     "Intermediate": "1,500",
+     "Trained": "2,000",
+     "Expert": "5,000"
+    },
+    {
+     "Characteristic": "Intelligence",
+     "Simple": "750",
+     "Intermediate": "1,500",
+     "Trained": "2,000",
+     "Expert": "5,000"
+    },
+    {
+     "Characteristic": "Perception",
+     "Simple": "200",
+     "Intermediate": "500",
+     "Trained": "1,000",
+     "Expert": "1,500"
+    },
+    {
+     "Characteristic": "Willpower",
+     "Simple": "500",
+     "Intermediate": "1,000",
+     "Trained": "1,500",
+     "Expert": "2,000"
+    },
+    {
+     "Characteristic": "Fellowship",
+     "Simple": "500",
+     "Intermediate": "1,000",
+     "Trained": "1,500",
+     "Expert": "2,000"
+    }
+   ]
+  },
+  {
+   "page": 78,
+   "kind": "advances",
+   "title": "Rank 1 Deathwatch Devastator Marine Advances",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Cleanse and Purify",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Exotic Weapon Training (any)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Mighty Shot",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "BS 40"
+    },
+    {
+     "Advance": "Stalwart Defence",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 78,
+   "kind": "advances",
+   "title": "Rank 2 Deathwatch Devastator Marine Advances",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Combat Formation",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "Int 40"
+    },
+    {
+     "Advance": "Crack Shot",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "BS 40"
+    },
+    {
+     "Advance": "Deadeye Shot",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "BS 30"
+    },
+    {
+     "Advance": "Die Hard",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WP 40"
+    },
+    {
+     "Advance": "Iron Jaw",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "T 40"
+    }
+   ]
+  },
+  {
+   "page": 79,
+   "kind": "advances",
+   "title": "Rank 3 Deathwatch Devastator Marine Advances",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Bolter Drill",
+     "Cost": "800",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Hip Shooting",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "BS 40, Ag 40"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "1,000",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Target Selection",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "BS 50"
+    }
+   ]
+  },
+  {
+   "page": 79,
+   "kind": "advances",
+   "title": "Rank 4 Deathwatch Devastator Marine Advances",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Marksman",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "BS 35"
+    },
+    {
+     "Advance": "Rapid Reload",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Storm of Iron",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 79,
+   "kind": "advances",
+   "title": "Rank 5 Deathwatch Devastator Marine Advances",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Hardy",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "T 40"
+    },
+    {
+     "Advance": "Sharpshooter",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "BS 40, Deadeye Shot"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "1,000",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 79,
+   "kind": "advances",
+   "title": "Rank 6 Deathwatch Devastator Marine Advances",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Tech-Use",
+     "Cost": "500",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Rapid Reaction",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Ag 40"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "1,000",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 79,
+   "kind": "advances",
+   "title": "Rank 7 Deathwatch Devastator Marine Advances",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Tech-Use +10",
+     "Cost": "700",
+     "Type": "Skill",
+     "Prerequisites": "Tech-Use"
+    },
+    {
+     "Advance": "Eye of Vengeance",
+     "Cost": "1,000",
+     "Type": "Talent",
+     "Prerequisites": "BS 50"
+    },
+    {
+     "Advance": "Sound Constitution (x2)",
+     "Cost": "1,000",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 79,
+   "kind": "advances",
+   "title": "Rank 8 Deathwatch Devastator Marine Advances",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Tech-Use +20",
+     "Cost": "800",
+     "Type": "Skill",
+     "Prerequisites": "Tech-Use +10"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "800",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Swift Attack",
+     "Cost": "700",
+     "Type": "Talent",
+     "Prerequisites": "WS 35"
+    }
+   ]
+  },
+  {
+   "page": 82,
+   "kind": "characteristics",
+   "title": "Deathwatch Librarian Characteristic Advances",
+   "image": true,
+   "rows": [
+    {
+     "Characteristic": "Weapon Skill",
+     "Simple": "200",
+     "Intermediate": "500",
+     "Trained": "1,000",
+     "Expert": "1,500"
+    },
+    {
+     "Characteristic": "Ballistic Skill",
+     "Simple": "750",
+     "Intermediate": "1,500",
+     "Trained": "2,000",
+     "Expert": "5,000"
+    },
+    {
+     "Characteristic": "Strength",
+     "Simple": "500",
+     "Intermediate": "1,000",
+     "Trained": "1,500",
+     "Expert": "2,000"
+    },
+    {
+     "Characteristic": "Toughness",
+     "Simple": "500",
+     "Intermediate": "1,000",
+     "Trained": "1,500",
+     "Expert": "2,000"
+    },
+    {
+     "Characteristic": "Agility",
+     "Simple": "750",
+     "Intermediate": "1,500",
+     "Trained": "2,000",
+     "Expert": "5,000"
+    },
+    {
+     "Characteristic": "Intelligence",
+     "Simple": "200",
+     "Intermediate": "500",
+     "Trained": "1,000",
+     "Expert": "1,500"
+    },
+    {
+     "Characteristic": "Perception",
+     "Simple": "200",
+     "Intermediate": "500",
+     "Trained": "1,000",
+     "Expert": "1,500"
+    },
+    {
+     "Characteristic": "Willpower",
+     "Simple": "200",
+     "Intermediate": "500",
+     "Trained": "1,000",
+     "Expert": "1,500"
+    },
+    {
+     "Characteristic": "Fellowship",
+     "Simple": "750",
+     "Intermediate": "1,500",
+     "Trained": "2,000",
+     "Expert": "5,000"
+    }
+   ]
+  },
+  {
+   "page": 82,
+   "kind": "advances",
+   "title": "Rank 1 Deathwatch Librarian Advances",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Invocation",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Lore: Common (any)",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Lore: Forbidden (Adeptus Astartes)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Lore: Forbidden (Psykers)",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Lore: Forbidden (Warp)",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Lore: Scholastic (any)",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Psyniscience",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Foresight",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "Int 30"
+    },
+    {
+     "Advance": "Psychic Power (x2)",
+     "Cost": "Varies*",
+     "Type": "Talent",
+     "Prerequisites": "Varies*"
+    },
+    {
+     "Advance": "Rite of Sanctioning",
+     "Cost": "400",
+     "Type": "Talent",
+     "Prerequisites": "Psy Rating"
+    },
+    {
+     "Advance": "Warp Sense",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Psy Rating, Psyniscience, Per 30"
+    }
+   ]
+  },
+  {
+   "page": 83,
+   "kind": "advances",
+   "title": "Rank 2 Deathwatch Librarian Advances",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Invocation +10",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Invocation"
+    },
+    {
+     "Advance": "Lore: Forbidden (Adeptus Astartes) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Lore: Forbidden (Adeptus Astartes)"
+    },
+    {
+     "Advance": "Lore: Forbidden (Daemonology)",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Lore: Forbidden (Psykers) +10",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Lore: Forbidden (Psykers)"
+    },
+    {
+     "Advance": "Lore: Forbidden (Traitor Legions)",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Lore: Forbidden (Warp) +10",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Lore: Forbidden (Warp)"
+    },
+    {
+     "Advance": "Lore: Scholastic (any) +10",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Lore: Scholastic (same skill group)"
+    },
+    {
+     "Advance": "Psyniscience +10",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Psyniscience"
+    },
+    {
+     "Advance": "Psy Rating 4",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Psy Rating 3"
+    },
+    {
+     "Advance": "Psychic Power",
+     "Cost": "Varies*",
+     "Type": "Talent",
+     "Prerequisites": "Varies*"
+    }
+   ]
+  },
+  {
+   "page": 83,
+   "kind": "advances",
+   "title": "Rank 3 Deathwatch Librarian Advances",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Ciphers (any)",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Invocation +20",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Invocation +10"
+    },
+    {
+     "Advance": "Lore: Common (any) +10",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Lore: Common (same skill group)"
+    },
+    {
+     "Advance": "Lore: Forbidden (Adeptus Astartes) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Lore: Forbidden (Adeptus Astartes) +10"
+    },
+    {
+     "Advance": "Lore: Forbidden (Daemonology) +10",
+     "Cost": "800",
+     "Type": "Skill",
+     "Prerequisites": "Lore: Forbidden (Daemonology)"
+    },
+    {
+     "Advance": "Lore: Forbidden (Heresy)",
+     "Cost": "800",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Lore: Forbidden (Psykers) +20",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Lore: Forbidden (Psykers) +10"
+    },
+    {
+     "Advance": "Lore: Forbidden (Traitor Legions) +10",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Lore: Forbidden (Traitor Legions)"
+    },
+    {
+     "Advance": "Lore: Forbidden (Warp) +20",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Lore: Forbidden (Warp) +10"
+    },
+    {
+     "Advance": "Lore: Scholastic (any) +20",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Lore: Scholastic (same skill group) +10"
+    },
+    {
+     "Advance": "Psyniscience +20",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Psyniscience +10"
+    },
+    {
+     "Advance": "Meditation",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Psy Rating 5",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Psy Rating 4"
+    },
+    {
+     "Advance": "Swift Attack",
+     "Cost": "700",
+     "Type": "Talent",
+     "Prerequisites": "WS 35"
+    },
+    {
+     "Advance": "Warp Conduit",
+     "Cost": "800",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 83,
+   "kind": "advances",
+   "title": "Rank 4 Deathwatch Librarian Advances",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Lore: Forbidden (Daemonology) +20",
+     "Cost": "800",
+     "Type": "Skill",
+     "Prerequisites": "Lore: Forbidden (Daemonology) +10"
+    },
+    {
+     "Advance": "Lore: Forbidden (Heresy) +10",
+     "Cost": "800",
+     "Type": "Skill",
+     "Prerequisites": "Lore: Forbidden (Heresy)"
+    },
+    {
+     "Advance": "Lore: Forbidden (Traitor Legions) +20",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Lore: Forbidden (Traitor Legions) +10"
+    },
+    {
+     "Advance": "Combat Sense",
+     "Cost": "1,000",
+     "Type": "Talent",
+     "Prerequisites": "Per 40"
+    },
+    {
+     "Advance": "Improved Warp Sense",
+     "Cost": "1,500",
+     "Type": "Talent",
+     "Prerequisites": "Warp Sense"
+    },
+    {
+     "Advance": "Infused Knowledge",
+     "Cost": "1,000",
+     "Type": "Talent",
+     "Prerequisites": "Int 40"
+    },
+    {
+     "Advance": "Lightning Reflexes",
+     "Cost": "1,000",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Psy Rating 6",
+     "Cost": "1,000",
+     "Type": "Talent",
+     "Prerequisites": "Psy Rating 5"
+    },
+    {
+     "Advance": "Psychic Power",
+     "Cost": "Varies*",
+     "Type": "Talent",
+     "Prerequisites": "Varies*"
+    },
+    {
+     "Advance": "Strong Minded",
+     "Cost": "1,000",
+     "Type": "Talent",
+     "Prerequisites": "WP 30, Resistance (Psychic Powers)"
+    }
+   ]
+  },
+  {
+   "page": 83,
+   "kind": "advances",
+   "title": "Rank 5 Deathwatch Librarian Advances",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Ciphers (any) +10",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Ciphers (same skill group)"
+    },
+    {
+     "Advance": "Lore: Common (any) +20",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Lore: Common +10 (same skill group)"
+    },
+    {
+     "Advance": "Lore: Forbidden (Heresy) +20",
+     "Cost": "800",
+     "Type": "Skill",
+     "Prerequisites": "Lore: Forbidden (Heresy) +10"
+    },
+    {
+     "Advance": "Psy Rating 7",
+     "Cost": "1200",
+     "Type": "Talent",
+     "Prerequisites": "Psy Rating 6"
+    }
+   ]
+  },
+  {
+   "page": 84,
+   "kind": "advances",
+   "title": "Rank 6 Deathwatch Librarian Advances",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Bastion of Iron Will",
+     "Cost": "1,000",
+     "Type": "Talent",
+     "Prerequisites": "Psy Rating, Strong Minded, WP 40"
+    },
+    {
+     "Advance": "Disturbing Voice",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Psy Rating 8",
+     "Cost": "1,500",
+     "Type": "Talent",
+     "Prerequisites": "Psy Rating 7"
+    },
+    {
+     "Advance": "Psychic Power",
+     "Cost": "Varies*",
+     "Type": "Talent",
+     "Prerequisites": "Varies*"
+    },
+    {
+     "Advance": "Step Aside",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Ag 40, Dodge"
+    }
+   ]
+  },
+  {
+   "page": 84,
+   "kind": "advances",
+   "title": "Rank 7 Deathwatch Librarian Advances",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Ciphers (any) +20",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Ciphers (same skill group) +10"
+    },
+    {
+     "Advance": "Crushing Blow",
+     "Cost": "800",
+     "Type": "Talent",
+     "Prerequisites": "S 40"
+    },
+    {
+     "Advance": "Favoured by the Warp",
+     "Cost": "800",
+     "Type": "Talent",
+     "Prerequisites": "WP 35"
+    },
+    {
+     "Advance": "Lightning Attack",
+     "Cost": "800",
+     "Type": "Talent",
+     "Prerequisites": "Swift Attack"
+    },
+    {
+     "Advance": "Psy Rating 9",
+     "Cost": "2,000",
+     "Type": "Talent",
+     "Prerequisites": "Psy Rating 8"
+    }
+   ]
+  },
+  {
+   "page": 84,
+   "kind": "advances",
+   "title": "Rank 8 Deathwatch Librarian Advances",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Furious Assault",
+     "Cost": "800",
+     "Type": "Talent",
+     "Prerequisites": "WS 35"
+    },
+    {
+     "Advance": "Preternatural Speed",
+     "Cost": "2,000",
+     "Type": "Talent",
+     "Prerequisites": "WS 40, Ag 50"
+    },
+    {
+     "Advance": "Psy Rating 10",
+     "Cost": "2500",
+     "Type": "Talent",
+     "Prerequisites": "Psy Rating 9"
+    },
+    {
+     "Advance": "Psychic Power",
+     "Cost": "Varies*",
+     "Type": "Talent",
+     "Prerequisites": "Varies*"
+    }
+   ]
+  },
+  {
+   "page": 86,
+   "kind": "characteristics",
+   "title": "Deathwatch Tactical Marine Characteristic Advances",
+   "image": true,
+   "rows": [
+    {
+     "Characteristic": "Weapon Skill",
+     "Simple": "500",
+     "Intermediate": "1,000",
+     "Trained": "1,500",
+     "Expert": "2,000"
+    },
+    {
+     "Characteristic": "Ballistic Skill",
+     "Simple": "500",
+     "Intermediate": "1,000",
+     "Trained": "1,500",
+     "Expert": "2,000"
+    },
+    {
+     "Characteristic": "Strength",
+     "Simple": "500",
+     "Intermediate": "1,000",
+     "Trained": "1,500",
+     "Expert": "2,000"
+    },
+    {
+     "Characteristic": "Toughness",
+     "Simple": "500",
+     "Intermediate": "1,000",
+     "Trained": "1,500",
+     "Expert": "2,000"
+    },
+    {
+     "Characteristic": "Agility",
+     "Simple": "500",
+     "Intermediate": "1,000",
+     "Trained": "1,500",
+     "Expert": "2,000"
+    },
+    {
+     "Characteristic": "Intelligence",
+     "Simple": "500",
+     "Intermediate": "1,000",
+     "Trained": "1,500",
+     "Expert": "2,000"
+    },
+    {
+     "Characteristic": "Perception",
+     "Simple": "500",
+     "Intermediate": "1,000",
+     "Trained": "1,500",
+     "Expert": "2,000"
+    },
+    {
+     "Characteristic": "Willpower",
+     "Simple": "200",
+     "Intermediate": "500",
+     "Trained": "1,000",
+     "Expert": "1,500"
+    },
+    {
+     "Characteristic": "Fellowship",
+     "Simple": "200",
+     "Intermediate": "500",
+     "Trained": "1,000",
+     "Expert": "1,500"
+    }
+   ]
+  },
+  {
+   "page": 86,
+   "kind": "advances",
+   "title": "Rank 1 Deathwatch Tactical Marine Advances",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Air of Authority",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Astartes Weapon Specialisation",
+     "Cost": "1,000",
+     "Type": "Talent",
+     "Prerequisites": "Astartes Weapon Training"
+    },
+    {
+     "Advance": "Double Team",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Rapid Reload",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 86,
+   "kind": "advances",
+   "title": "Rank 2 Deathwatch Tactical Marine Advances",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Combat Sense",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Per 40"
+    },
+    {
+     "Advance": "Hip Shooting",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "BS 40, Ag 40"
+    },
+    {
+     "Advance": "Mighty Shot",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "BS 40"
+    }
+   ]
+  },
+  {
+   "page": 87,
+   "kind": "advances",
+   "title": "Rank 3 Deathwatch Tactical Marine Advances",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Cleanse and Purify",
+     "Cost": "400",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Combat Formation",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "Int 40"
+    },
+    {
+     "Advance": "Iron Discipline",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "WP 30, Command"
+    },
+    {
+     "Advance": "Marksman",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "BS 35"
+    }
+   ]
+  },
+  {
+   "page": 87,
+   "kind": "advances",
+   "title": "Rank 4 Deathwatch Tactical Marine Advances",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Call to Vengeance",
+     "Cost": "1,000",
+     "Type": "Talent",
+     "Prerequisites": "Fel 40"
+    },
+    {
+     "Advance": "Deadeye Shot",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "BS 30"
+    },
+    {
+     "Advance": "Storm of Iron",
+     "Cost": "800",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Target Selection",
+     "Cost": "800",
+     "Type": "Talent",
+     "Prerequisites": "BS 50"
+    }
+   ]
+  },
+  {
+   "page": 87,
+   "kind": "advances",
+   "title": "Rank 5 Deathwatch Tactical Marine Advances",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Bolter Drill",
+     "Cost": "1,000",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "1,000",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Two-weapon Wielder (Ballistic)",
+     "Cost": "800",
+     "Type": "Talent",
+     "Prerequisites": "BS 35, Ag 35"
+    },
+    {
+     "Advance": "Unbowed and Unbroken",
+     "Cost": "800",
+     "Type": "Talent",
+     "Prerequisites": "Fel 40"
+    }
+   ]
+  },
+  {
+   "page": 87,
+   "kind": "advances",
+   "title": "Rank 6 Deathwatch Tactical Marine Advances",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Into the Jaws of Hell",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "Iron Discipline"
+    },
+    {
+     "Advance": "Master Orator",
+     "Cost": "700",
+     "Type": "Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Sharpshooter",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "BS 40, Deadeye Shot"
+    },
+    {
+     "Advance": "Swift Attack",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WS 35"
+    }
+   ]
+  },
+  {
+   "page": 87,
+   "kind": "advances",
+   "title": "Rank 7 Deathwatch Tactical Marine Advances",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Foresight",
+     "Cost": "800",
+     "Type": "Talent",
+     "Prerequisites": "Int 40"
+    },
+    {
+     "Advance": "Hard Target",
+     "Cost": "800",
+     "Type": "Talent",
+     "Prerequisites": "Ag 40"
+    },
+    {
+     "Advance": "Independent Targeting",
+     "Cost": "800",
+     "Type": "Talent",
+     "Prerequisites": "BS 40"
+    }
+   ]
+  },
+  {
+   "page": 87,
+   "kind": "advances",
+   "title": "Rank 8 Deathwatch Tactical Marine Advances",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Eye of Vengeance",
+     "Cost": "1,000",
+     "Type": "Talent",
+     "Prerequisites": "BS 50"
+    },
+    {
+     "Advance": "Gunslinger",
+     "Cost": "1,000",
+     "Type": "Talent",
+     "Prerequisites": "BS 40, Two-weapon Wielder (Ballistic)"
+    },
+    {
+     "Advance": "Stalwart Defence",
+     "Cost": "800",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 90,
+   "kind": "characteristics",
+   "title": "Deathwatch Techmarine Characteristic Advances",
+   "image": true,
+   "rows": [
+    {
+     "Characteristic": "Weapon Skill",
+     "Simple": "500",
+     "Intermediate": "1,000",
+     "Trained": "1,500",
+     "Expert": "2,000"
+    },
+    {
+     "Characteristic": "Ballistic Skill",
+     "Simple": "500",
+     "Intermediate": "1,000",
+     "Trained": "1,500",
+     "Expert": "2,000"
+    },
+    {
+     "Characteristic": "Strength",
+     "Simple": "200",
+     "Intermediate": "500",
+     "Trained": "1,000",
+     "Expert": "1,500"
+    },
+    {
+     "Characteristic": "Toughness",
+     "Simple": "200",
+     "Intermediate": "500",
+     "Trained": "1,000",
+     "Expert": "1,500"
+    },
+    {
+     "Characteristic": "Agility",
+     "Simple": "750",
+     "Intermediate": "1,500",
+     "Trained": "2,000",
+     "Expert": "5,000"
+    },
+    {
+     "Characteristic": "Intelligence",
+     "Simple": "200",
+     "Intermediate": "500",
+     "Trained": "1,000",
+     "Expert": "1,500"
+    },
+    {
+     "Characteristic": "Perception",
+     "Simple": "500",
+     "Intermediate": "1,000",
+     "Trained": "1,500",
+     "Expert": "2,000"
+    },
+    {
+     "Characteristic": "Willpower",
+     "Simple": "750",
+     "Intermediate": "1,500",
+     "Trained": "2,000",
+     "Expert": "5,000"
+    },
+    {
+     "Characteristic": "Fellowship",
+     "Simple": "750",
+     "Intermediate": "1,500",
+     "Trained": "2,000",
+     "Expert": "5,000"
+    }
+   ]
+  },
+  {
+   "page": 90,
+   "kind": "advances",
+   "title": "Rank 1 Deathwatch Techmarine Advances",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Lore: Forbidden (Adeptus Mechanicus)",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Security",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Speak Language (Techna-Lingua)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Tech-Use",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Autosanguine",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Electro-Graft Use",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Feedback Screech",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Techmarine"
+    },
+    {
+     "Advance": "Mechadendrite Use (any)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Techmarine"
+    },
+    {
+     "Advance": "Technical Knock",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Int 30"
+    },
+    {
+     "Advance": "The Flesh is Weak 1",
+     "Cost": "800",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 90,
+   "kind": "advances",
+   "title": "Rank 2 Deathwatch Techmarine Advances",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Lore: Forbidden (Adeptus Mechanicus) +10",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Lore: Forbidden (Adeptus Mechanicus)"
+    },
+    {
+     "Advance": "Lore: Forbidden (Archeotech)",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Speak Language (Techna-Lingua) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Speak Language (Techna-Lingua)"
+    },
+    {
+     "Advance": "Ferric Lure",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Techmarine"
+    },
+    {
+     "Advance": "Logis Implant",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Luminen Charge",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Techmarine"
+    },
+    {
+     "Advance": "Mimic",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Rite of Awe",
+     "Cost": "1,000",
+     "Type": "Talent",
+     "Prerequisites": "Techmarine"
+    }
+   ]
+  },
+  {
+   "page": 91,
+   "kind": "advances",
+   "title": "Rank 3 Deathwatch Techmarine Advances",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Lore: Forbidden (Adeptus Mechanicus) +20",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Lore: Forbidden (Adeptus Mechanicus) +10"
+    },
+    {
+     "Advance": "Lore: Forbidden (Archeotech) +10",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Lore: Forbidden (Archeotech)"
+    },
+    {
+     "Advance": "Security +10",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Security"
+    },
+    {
+     "Advance": "Speak Language (Techna-Lingua) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Speak Language (Techna-Lingua) +10"
+    },
+    {
+     "Advance": "Tech-Use +10",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Tech-Use"
+    },
+    {
+     "Advance": "Infused Knowledge",
+     "Cost": "1,000",
+     "Type": "Talent",
+     "Prerequisites": "Int 40"
+    },
+    {
+     "Advance": "The Flesh is Weak 2",
+     "Cost": "800",
+     "Type": "Talent",
+     "Prerequisites": "The Flesh is Weak 1"
+    },
+    {
+     "Advance": "Weapon-Tech",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "Techmarine"
+    }
+   ]
+  },
+  {
+   "page": 91,
+   "kind": "advances",
+   "title": "Rank 4 Deathwatch Techmarine Advances",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Lore: Forbidden (Archeotech) +20",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Lore: Forbidden (Archeotech) +10"
+    },
+    {
+     "Advance": "Binary Chatter",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Disturbing Voice",
+     "Cost": "400",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Luminen Shock",
+     "Cost": "800",
+     "Type": "Talent",
+     "Prerequisites": "Techmarine"
+    },
+    {
+     "Advance": "Rite of Fear",
+     "Cost": "1,000",
+     "Type": "Talent",
+     "Prerequisites": "Techmarine"
+    },
+    {
+     "Advance": "Servo-Harness Integration",
+     "Cost": "1,000",
+     "Type": "Talent",
+     "Prerequisites": "Mechadendrite Use (Servo-arm)"
+    },
+    {
+     "Advance": "Signature Wargear (Hero) (Artificer Armour)",
+     "Cost": "1200",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 91,
+   "kind": "advances",
+   "title": "Rank 5 Deathwatch Techmarine Advances",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Security +20",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Security +10"
+    },
+    {
+     "Advance": "Tech-Use +20",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Tech-Use +10"
+    },
+    {
+     "Advance": "Gun Blessing",
+     "Cost": "800",
+     "Type": "Talent",
+     "Prerequisites": "Techmarine"
+    },
+    {
+     "Advance": "Master Enginseer",
+     "Cost": "1,000",
+     "Type": "Talent",
+     "Prerequisites": "Tech-Use +10"
+    },
+    {
+     "Advance": "Prosanguine",
+     "Cost": "1,000",
+     "Type": "Talent",
+     "Prerequisites": "Autosanguine"
+    },
+    {
+     "Advance": "The Flesh is Weak 3",
+     "Cost": "1,000",
+     "Type": "Talent",
+     "Prerequisites": "The Flesh is Weak 2"
+    }
+   ]
+  },
+  {
+   "page": 91,
+   "kind": "advances",
+   "title": "Rank 6 Deathwatch Techmarine Advances",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Armour-Monger",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Techmarine"
+    },
+    {
+     "Advance": "Ferric Summons",
+     "Cost": "1200",
+     "Type": "Talent",
+     "Prerequisites": "Ferric Lure, Techmarine"
+    },
+    {
+     "Advance": "Luminen Blast",
+     "Cost": "1,000",
+     "Type": "Talent",
+     "Prerequisites": "Techmarine"
+    },
+    {
+     "Advance": "Machinator Array",
+     "Cost": "1200",
+     "Type": "Talent",
+     "Prerequisites": "Techmarine"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "1,000",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 91,
+   "kind": "advances",
+   "title": "Rank 7 Deathwatch Techmarine Advances",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Concealed Cavity",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Electrical Succour",
+     "Cost": "1,000",
+     "Type": "Talent",
+     "Prerequisites": "Techmarine"
+    },
+    {
+     "Advance": "Energy Cache",
+     "Cost": "1,500",
+     "Type": "Talent",
+     "Prerequisites": "Techmarine"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "1,000",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "The Flesh is Weak 4",
+     "Cost": "1,000",
+     "Type": "Talent",
+     "Prerequisites": "The Flesh is Weak 3"
+    }
+   ]
+  },
+  {
+   "page": 91,
+   "kind": "advances",
+   "title": "Rank 8 Deathwatch Techmarine Advances",
+   "image": true,
+   "rows": [
+    {
+     "Advance": "Enhanced Bionic Frame",
+     "Cost": "1,000",
+     "Type": "Talent",
+     "Prerequisites": "Machinator Array"
+    },
+    {
+     "Advance": "Rite of Pure Thought",
+     "Cost": "1,000",
+     "Type": "Talent",
+     "Prerequisites": "Techmarine"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "1,000",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "The Flesh is Weak 5",
+     "Cost": "1,000",
+     "Type": "Talent",
+     "Prerequisites": "The Flesh is Weak 4"
+    }
+   ]
+  }
+ ]
+}

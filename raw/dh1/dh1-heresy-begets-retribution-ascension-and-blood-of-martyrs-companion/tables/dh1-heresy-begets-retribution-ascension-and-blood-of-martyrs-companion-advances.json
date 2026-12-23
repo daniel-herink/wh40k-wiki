@@ -1,0 +1,608 @@
+{
+ "book": "dh1-heresy-begets-retribution-ascension-and-blood-of-martyrs-companion",
+ "tables": [
+  {
+   "page": 7,
+   "kind": "advances",
+   "title": "Rank 9 Palatine Advances",
+   "rows": [
+    {
+     "Advance": "Good Reputation (Ecclesiarchy)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Peer (Ecclesiarchy)"
+    },
+    {
+     "Advance": "Good Reputation (Adepta Sororitas)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Peer (Adepta Sororitas)"
+    },
+    {
+     "Advance": "Outspoken Monodominant",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Peer (Adeptus Arbites)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fellowship 30"
+    },
+    {
+     "Advance": "Peer (Inquisition)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fellowship 30"
+    },
+    {
+     "Advance": "Observation Mastery",
+     "Cost": "500",
+     "Type": "Mastered Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Basic Weapons Expertise",
+     "Cost": "500",
+     "Type": "Paragon Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Heroic Leadership",
+     "Cost": "700",
+     "Type": "Paragon Talent",
+     "Prerequisites": "Fellowship 30, Willpower 30, Command"
+    },
+    {
+     "Advance": "Melee Weapon Expertise",
+     "Cost": "500",
+     "Type": "Paragon Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Secret Tongue (Throne Agent)",
+     "Cost": "500",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Exotic Weapon Training (Choose One)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Faith Talent",
+     "Cost": "700",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Swift Attack",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Weapon Skill 35"
+    },
+    {
+     "Advance": "Wall of Steel",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Agility35"
+    }
+   ]
+  },
+  {
+   "page": 8,
+   "kind": "advances",
+   "title": "Rank 10 Palatine Advances",
+   "rows": [
+    {
+     "Advance": "Peer (Academics)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fellowship 30"
+    },
+    {
+     "Advance": "Peer (Administratum)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fellowship 30"
+    },
+    {
+     "Advance": "Peer (Middle Class)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fellowship 30"
+    },
+    {
+     "Advance": "Peer (Military)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fellowship 30"
+    },
+    {
+     "Advance": "Pious Observation",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Common Lore Mastery",
+     "Cost": "700",
+     "Type": "Mastered Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Soul of Stone",
+     "Cost": "700",
+     "Type": "Paragon Talent",
+     "Prerequisites": "Willpower 40"
+    },
+    {
+     "Advance": "Peerless Marksman",
+     "Cost": "700",
+     "Type": "Paragon Talent",
+     "Prerequisites": "Ballistic Skill 40"
+    },
+    {
+     "Advance": "Faith Talent",
+     "Cost": "700",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Infused Knoweledge",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Intelligence 40"
+    }
+   ]
+  },
+  {
+   "page": 8,
+   "kind": "advances",
+   "title": "Rank 11 Palatine Advances",
+   "rows": [
+    {
+     "Advance": "Good Reputation (Adeptus Arbites)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fellowship 50, Peer (Adeptus Arbites)"
+    },
+    {
+     "Advance": "Good Reputation (Inquisition)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fellowship 50, Peer (Inquisition)"
+    },
+    {
+     "Advance": "Peer (Imperial Guard)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fellowship 30"
+    },
+    {
+     "Advance": "Rival (Cult (Specific))",
+     "Cost": "-300",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Scholastic Lore Mastery",
+     "Cost": "700",
+     "Type": "Mastered Skille",
+     "Prerequisites": "—",
+     "check": true
+    },
+    {
+     "Advance": "Gunfighter Saint",
+     "Cost": "1000",
+     "Type": "Paragon Talent",
+     "Prerequisites": "Ballistic Skill 40, Agility 40, Pistol Training (Any)"
+    },
+    {
+     "Advance": "Heightened Reactions",
+     "Cost": "700",
+     "Type": "Paragon Talent",
+     "Prerequisites": "Agility40, Perception 40"
+    },
+    {
+     "Advance": "The Emperor Protects",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Pure Faith"
+    },
+    {
+     "Advance": "Faith Talent",
+     "Cost": "700",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Lightning Attack",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Swift Attack"
+    }
+   ]
+  },
+  {
+   "page": 8,
+   "kind": "advances",
+   "title": "Rank 12 Palatine Advances",
+   "rows": [
+    {
+     "Advance": "Good Reputation (Academics)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fellowship 50, Peer (Academics)"
+    },
+    {
+     "Advance": "Good Reputation (Administratum)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fellowship 50, Peer (Administratum)"
+    },
+    {
+     "Advance": "Good Reputation (Middle Class)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Peer (Middle Class)"
+    },
+    {
+     "Advance": "Good Reputation (Military)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fellowship 50, Peer (Military)"
+    },
+    {
+     "Advance": "Peer (Adeptus Astartes)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fellowship 30"
+    },
+    {
+     "Advance": "Peer (Imperial Navy)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fellowship 30"
+    },
+    {
+     "Advance": "Peer (Nobility)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fellowship 30"
+    },
+    {
+     "Advance": "Peer (Pilgrims)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fellowship 30"
+    },
+    {
+     "Advance": "Athletic Mastery",
+     "Cost": "700",
+     "Type": "Mastered Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Mental Aegis",
+     "Cost": "700",
+     "Type": "Paragon Talent",
+     "Prerequisites": "Willpower 50"
+    },
+    {
+     "Advance": "Combat Sense",
+     "Cost": "700",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Faith Talent",
+     "Cost": "700",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 8,
+   "kind": "advances",
+   "title": "Rank 13 Palatine Advances",
+   "rows": [
+    {
+     "Advance": "Enemy (Cult (Choose One))",
+     "Cost": "-300",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Renowned Warrior",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Good Reputation (Imperial Guard)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fellowship 50, Peer (Imperial Guard)"
+    },
+    {
+     "Advance": "Peer (Enforcers)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fellowship 30"
+    },
+    {
+     "Advance": "Peer (PDF)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fellowship 30"
+    },
+    {
+     "Advance": "Berserker",
+     "Cost": "700",
+     "Type": "Paragon Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Target Selection",
+     "Cost": "700",
+     "Type": "Talent",
+     "Prerequisites": "Ballistic Skill 50"
+    },
+    {
+     "Advance": "Faith Talent",
+     "Cost": "700",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Favoured By Fate",
+     "Cost": "700",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Sound Constitution (x2)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 9,
+   "kind": "advances",
+   "title": "Rank 14 Palatine Advances",
+   "rows": [
+    {
+     "Advance": "Conciliator",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Good Reputation (Adeptus Astartes)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fellowship 50, Peer (Adeptus Astartes)"
+    },
+    {
+     "Advance": "Good Reputation (Imperial Navy)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fellowship 50, Peer (Imperial Navy)"
+    },
+    {
+     "Advance": "Good Reputation (Nobility)",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fellowship 50, Peer (Nobility)"
+    },
+    {
+     "Advance": "Good Reputation (Pilgrims)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fellowship 50, Peer (Pilgrims)"
+    },
+    {
+     "Advance": "Peer (Government)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fellowship 30"
+    },
+    {
+     "Advance": "Voice of the Masses",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Warmonger",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Wide Correspondence",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Driving Mastery",
+     "Cost": "1000",
+     "Type": "Mastered Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Linguistic Mastery",
+     "Cost": "700",
+     "Type": "Mastered Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Faith Talent",
+     "Cost": "700",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Guardian",
+     "Cost": "700",
+     "Type": "Talent",
+     "Prerequisites": "Agility 40"
+    },
+    {
+     "Advance": "Polyglot",
+     "Cost": "700",
+     "Type": "Talent",
+     "Prerequisites": "Intelligence 40, Fellowship 30"
+    },
+    {
+     "Advance": "Power of Faith",
+     "Cost": "1000",
+     "Type": "Talent",
+     "Prerequisites": "Pure Faith"
+    }
+   ]
+  },
+  {
+   "page": 9,
+   "kind": "advances",
+   "title": "Rank 15 Palatine Advances",
+   "rows": [
+    {
+     "Advance": "Good Reputation (Enforcers)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fellowship 50, Peer (Enforcers)"
+    },
+    {
+     "Advance": "Good Reputation (PDF)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fellowship 50, Peer (PDF)"
+    },
+    {
+     "Advance": "Charismatic Mastery",
+     "Cost": "1000",
+     "Type": "Mastered Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Blade Dancer",
+     "Cost": "1000",
+     "Type": "Paragon Talent",
+     "Prerequisites": "Agility 40, Acrobatics, Willpower 40, Melee Weapon Training"
+    },
+    {
+     "Advance": "Deathblow",
+     "Cost": "1000",
+     "Type": "Paragon Talent",
+     "Prerequisites": "Weapon Skill 50, Strength 50"
+    },
+    {
+     "Advance": "Unassailable Grace",
+     "Cost": "700",
+     "Type": "Paragon Talent",
+     "Prerequisites": "Agility 50, Dodge"
+    },
+    {
+     "Advance": "Power of Faith",
+     "Cost": "1000",
+     "Type": "Talent",
+     "Prerequisites": "Pure Faith"
+    },
+    {
+     "Advance": "Faith Talent",
+     "Cost": "700",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Favoured By Fate",
+     "Cost": "700",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 9,
+   "kind": "advances",
+   "title": "Rank 16 Palatine Advances",
+   "rows": [
+    {
+     "Advance": "Member of the Tyrantine Cabal",
+     "Cost": "1000",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Oath Bonded to the Angels of Death",
+     "Cost": "1000",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "The Ear of the Lord Sector",
+     "Cost": "700",
+     "Type": "Influence Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Good Reputation (Government)",
+     "Cost": "500",
+     "Type": "Influence Talent",
+     "Prerequisites": "Fellowship 50, Peer (Government)"
+    },
+    {
+     "Advance": "Forbidden Lore Mastery",
+     "Cost": "1000",
+     "Type": "Mastered Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Indomitable Fortitude",
+     "Cost": "700",
+     "Type": "Paragon Talent",
+     "Prerequisites": "Toughness 40, Willpower 40"
+    },
+    {
+     "Advance": "Transcendent Hatred",
+     "Cost": "1000",
+     "Type": "Paragon Talent",
+     "Prerequisites": "Fellowship 30"
+    },
+    {
+     "Advance": "Power of Faith",
+     "Cost": "1000",
+     "Type": "Talent",
+     "Prerequisites": "Pure Faith"
+    },
+    {
+     "Advance": "Faith Talent",
+     "Cost": "700",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    }
+   ]
+  }
+ ]
+}

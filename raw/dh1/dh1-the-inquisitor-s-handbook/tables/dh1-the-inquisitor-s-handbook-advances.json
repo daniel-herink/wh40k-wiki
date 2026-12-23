@@ -1,0 +1,4748 @@
+{
+ "book": "dh1-the-inquisitor-s-handbook",
+ "tables": [
+  {
+   "page": 44,
+   "kind": "characteristics",
+   "title": "Table 2-2: Adepta Sororitas Characteristic Advances",
+   "rows": [
+    {
+     "Characteristic": "Weapon Skill",
+     "Simple": "250",
+     "Intermediate": "500",
+     "Trained": "750",
+     "Expert": "1,000"
+    },
+    {
+     "Characteristic": "Ballistic Skill",
+     "Simple": "100",
+     "Intermediate": "250",
+     "Trained": "500",
+     "Expert": "750"
+    },
+    {
+     "Characteristic": "Strength",
+     "Simple": "250",
+     "Intermediate": "500",
+     "Trained": "750",
+     "Expert": "1,000"
+    },
+    {
+     "Characteristic": "Toughness",
+     "Simple": "250",
+     "Intermediate": "500",
+     "Trained": "750",
+     "Expert": "1,000"
+    },
+    {
+     "Characteristic": "Agility",
+     "Simple": "250",
+     "Intermediate": "500",
+     "Trained": "750",
+     "Expert": "1,000"
+    },
+    {
+     "Characteristic": "Intelligence",
+     "Simple": "250",
+     "Intermediate": "500",
+     "Trained": "750",
+     "Expert": "1,000"
+    },
+    {
+     "Characteristic": "Perception",
+     "Simple": "100",
+     "Intermediate": "250",
+     "Trained": "500",
+     "Expert": "750"
+    },
+    {
+     "Characteristic": "Willpower",
+     "Simple": "100",
+     "Intermediate": "250",
+     "Trained": "500",
+     "Expert": "750"
+    },
+    {
+     "Characteristic": "Fellowship",
+     "Simple": "250",
+     "Intermediate": "500",
+     "Trained": "750",
+     "Expert": "1,000"
+    }
+   ]
+  },
+  {
+   "page": 44,
+   "kind": "advances",
+   "title": "Novice Advances",
+   "rows": [
+    {
+     "Advance": "Awareness",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Common Lore (Ecclesiarchy)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Dodge",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Drive (Ground Vehicle)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Forbidden Lore (Warp)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Performer (Singer) +10",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Performer (Singer)"
+    },
+    {
+     "Advance": "Swim",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Trade (Copyist) +10",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Trade (Copyist)"
+    },
+    {
+     "Advance": "Basic Weapon Training (Las)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Basic Weapon Training (SP)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Pistol Training (Primitive)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Pistol Training (SP)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 45,
+   "kind": "advances",
+   "title": "Cantus Advances",
+   "rows": [
+    {
+     "Advance": "Charm",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Climb",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Common Lore (Ecclesiarchy) +10",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Common Lore (Ecclesiarchy)"
+    },
+    {
+     "Advance": "Common Lore (Imperial Creed) +10",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Common Lore (Imperial Creed)"
+    },
+    {
+     "Advance": "Common Lore (Imperial Creed) +20",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Common Lore (Imperial Creed) +10"
+    },
+    {
+     "Advance": "Common Lore (Imperium)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Logic",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Performer (Singer) +20",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Performer (Singer) +10"
+    },
+    {
+     "Advance": "Scholastic Lore (Imperial Creed)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Scrutiny",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Speak Language (High Gothic)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Swim +10",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Swim"
+    },
+    {
+     "Advance": "Trade (Apothecary)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Trade (Copyist) +20",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Trade (Copyist) +10"
+    },
+    {
+     "Advance": "Flagellant",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Meditation",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Resistance (Fear)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Survival",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Hatred (Mutants)",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Hatred (Psykers)",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 45,
+   "kind": "advances",
+   "title": "Constantia Advances",
+   "rows": [
+    {
+     "Advance": "Awareness +10",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Awareness"
+    },
+    {
+     "Advance": "Common Lore (Administratum)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Concealment",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Deceive",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Dodge +10",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Dodge"
+    },
+    {
+     "Advance": "Literacy +10",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Literacy"
+    },
+    {
+     "Advance": "Navigation (Surface)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Scholastic Lore (Heraldry)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Scholastic Lore (Legend)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Search",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Speak Language (High Gothic) +10",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Speak Language (High Gothic)"
+    },
+    {
+     "Advance": "Swim +20",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Swim +10"
+    },
+    {
+     "Advance": "Basic Weapon Training (Bolt)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Pistol Training (Bolt)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Inquiry",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Scholastic Lore (Archaic)",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Resisitance (Psychic Powers)",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Unshakeable Faith",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Armour of Contempt",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "WP 40"
+    }
+   ]
+  },
+  {
+   "page": 46,
+   "kind": "advances",
+   "title": "Dialogous Advances",
+   "rows": [
+    {
+     "Advance": "Awareness +20",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Awareness +10"
+    },
+    {
+     "Advance": "Charm +10",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Charm"
+    },
+    {
+     "Advance": "Ciphers (Acolyte)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Ciphers (War Cant)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Common Lore (Administratum) +10",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Common Lore (Adminsitratum)"
+    },
+    {
+     "Advance": "Common Lore (Ecclesiarchy) +20",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Common Lore (Ecclesairchy) +10"
+    },
+    {
+     "Advance": "Common Lore (Imperium) +10",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Common Lore (Imperium)"
+    },
+    {
+     "Advance": "Deceive +10",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Deceive"
+    },
+    {
+     "Advance": "Evaluate",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Inquiry +10",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Inquiry"
+    },
+    {
+     "Advance": "Intimidate",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Lip Reading",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Literacy +20",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Literacy +10"
+    },
+    {
+     "Advance": "Logic +10",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Logic"
+    },
+    {
+     "Advance": "Scholastic Lore (Bureaucracy)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Scholastic Lore (Imperial Creed) +10",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Scholastic Lore (Imperial Creed)"
+    },
+    {
+     "Advance": "Scholastic Lore (Occult)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Scholastic Lore (Philosophy)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Secret Tongue (Acolyte)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Secret Tongue (Ecclesiarchy)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Speak Language (any one)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Speak Language (High Gothic) +20",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Speak Language (High Gothic) +10"
+    },
+    {
+     "Advance": "Peer (Ecclesiarchy)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Purge the Unclean (see page 51)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "Pure Faith"
+    },
+    {
+     "Advance": "Scholastic Lore (Cryptology)",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Disturbing Voice",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Mimic",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 46,
+   "kind": "advances",
+   "title": "Famula Advances",
+   "rows": [
+    {
+     "Advance": "Charm +20",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Charm +10"
+    },
+    {
+     "Advance": "Common Lore (Imperium) +20",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Common Lore (Imperium) +10"
+    },
+    {
+     "Advance": "Deceive +20",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Deceive +10"
+    },
+    {
+     "Advance": "Disguise",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Inquiry +20",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Inquiry +10"
+    },
+    {
+     "Advance": "Lip Reading +10",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Lip Reading"
+    },
+    {
+     "Advance": "Scholastic Lore (Bureaucracy) +10",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Scholastic Lore (Bureaucracy)"
+    },
+    {
+     "Advance": "Scholastic Lore (Heraldry) +10",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Scholastic Lore (Heraldry)"
+    },
+    {
+     "Advance": "Scholastic Lore (Legend) +10",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Scholastic Lore (Legend)"
+    },
+    {
+     "Advance": "Scholastic Lore (Philosophy) +10",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Scholastic Lore (Philosophy)"
+    },
+    {
+     "Advance": "Secret Tongue (Administratum)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Secret Tongue (Ecclesiarchy) +10",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Secret Tongue (Ecclesiarchy)"
+    },
+    {
+     "Advance": "Forbidden Lore (Cults)",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Forbidden Lore (Heresy)",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Scholastic Lore (Archaic) +10",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Scholastic Lore (Archaic)"
+    },
+    {
+     "Advance": "Scholastic Lore (Cryptology) +10",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "Scholastic Lore (Cryptology)"
+    },
+    {
+     "Advance": "Peer (Nobility)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Concealed Cavity",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Foresight",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "Int 30"
+    },
+    {
+     "Advance": "Peer (Administratum)",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 47,
+   "kind": "advances",
+   "title": "Nunciate Advances",
+   "rows": [
+    {
+     "Advance": "Ciphers (Acolyte) +10",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Ciphers (Acolyte)"
+    },
+    {
+     "Advance": "Ciphers (Occult)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Command",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Intimidate +10",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Intimidate"
+    },
+    {
+     "Advance": "Lip Reading +20",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Lip Reading +10"
+    },
+    {
+     "Advance": "Logic +20",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Logic +10"
+    },
+    {
+     "Advance": "Scholastic Lore (Bureaucracy) +20",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Scholastic Lore (Bureaucracy) +10"
+    },
+    {
+     "Advance": "Scholastic Lore (Imperial Creed) +20",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Scholastic Lore (Imperial Creed) +10"
+    },
+    {
+     "Advance": "Scholastic Lore (Legend) +20",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Scholastic Lore (Legend) +10"
+    },
+    {
+     "Advance": "Scholastic Lore (Occult) +10",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Scholastic Lore (Occult)"
+    },
+    {
+     "Advance": "Scholastic Lore (Philosoophy) +20",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Scholastic Lore (Philosophy) +10"
+    },
+    {
+     "Advance": "Secret Tongue (Acolyte) +10",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Secret Tongue (Acolyte)"
+    },
+    {
+     "Advance": "Secret Tongue (Administratum) +10",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Secret Tongue (Administratum)"
+    },
+    {
+     "Advance": "Secret Tongue (Ecclesiarchy) +20",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Secret Tongue (Ecclesiarchy) +10"
+    },
+    {
+     "Advance": "Forbidden Lore (Inquisition)",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Forbidden Lore (Xenos)",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Scholastic Lore (Archaic) +20",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Scholastic Lore (Archaic) +10"
+    },
+    {
+     "Advance": "Scholastic Lore (Cryptology) +20",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Scholastic Lore (Cryptology) +10"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Total Recall",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "Int 30"
+    },
+    {
+     "Advance": "Master Orator",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "Fel 30"
+    }
+   ]
+  },
+  {
+   "page": 47,
+   "kind": "advances",
+   "title": "Advances",
+   "rows": [
+    {
+     "Advance": "Awareness +20",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Awareness +10"
+    },
+    {
+     "Advance": "Charm +10",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Charm"
+    },
+    {
+     "Advance": "Chem-Use",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Common Lore (imperial Guard)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Medicae",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Trade (Apothecary) +10",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Trade (Apothecary)"
+    },
+    {
+     "Advance": "Die Hard",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "WP 40"
+    },
+    {
+     "Advance": "Divine Ministration (see page 51)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "Pure Faith"
+    },
+    {
+     "Advance": "Peer (Military)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Resistance (Cold)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Resistance (Heat)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Nerves of Steel",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 48,
+   "kind": "advances",
+   "title": "Curia Advances",
+   "rows": [
+    {
+     "Advance": "Charm +20",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Charm +10"
+    },
+    {
+     "Advance": "Chem-Use +10",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Chem-Use"
+    },
+    {
+     "Advance": "Common Lore (War)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Deceive +10",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Deceive"
+    },
+    {
+     "Advance": "Inquiry +10",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Inquiry"
+    },
+    {
+     "Advance": "Medicae +10",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Medicae"
+    },
+    {
+     "Advance": "Scholastic Lore (Chymistry)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Trade (Apothecary) +20",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Trade (Apothecary) +10"
+    },
+    {
+     "Advance": "Heightened Sense (Smell)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Heightened Sense (Touch)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Resistance (Poison)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Interrogation",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Secret Tongue (Ecclesiarchy)",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Tech Use",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Autosanguine",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Electro Graft Use",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Heightened Senses (Sight)",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Talented (Medicae)",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 48,
+   "kind": "advances",
+   "title": "Advances",
+   "rows": [
+    {
+     "Advance": "Chem-Use +20",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Chem-Use +10"
+    },
+    {
+     "Advance": "Command",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Deceive +20",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Deceive +10"
+    },
+    {
+     "Advance": "Inquiry +20",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Inquiry +10"
+    },
+    {
+     "Advance": "Medicae +20",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Medicae +10"
+    },
+    {
+     "Advance": "Scholastic Lore (Chymistry) +10",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Scholastic Lore (Chymistry)"
+    },
+    {
+     "Advance": "Jaded",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "WP 30"
+    },
+    {
+     "Advance": "Peer (Ecclesiarchy)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (the Insane)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Forbidden Lore (Inquisition)",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Interrogation +10",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Interrogation"
+    },
+    {
+     "Advance": "Tech Use +10",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Tech Use"
+    },
+    {
+     "Advance": "Good Reputation (Imperial Guard)",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "Peer (Military), Fel 30"
+    },
+    {
+     "Advance": "Good Reputation (Imperial Navy)",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "Peer (Military), Fel 30"
+    },
+    {
+     "Advance": "Hardy",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "T 40"
+    },
+    {
+     "Advance": "Master Chirugeon",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "Medicae +10"
+    },
+    {
+     "Advance": "Forbidden Lore (Cults)",
+     "Cost": "300",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Forbidden Lore (Heresy)",
+     "Cost": "300",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Forbidden Lore (Mutants)",
+     "Cost": "300",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Prosanguine",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "Autosanguine"
+    }
+   ]
+  },
+  {
+   "page": 49,
+   "kind": "advances",
+   "title": "Militant Advances",
+   "rows": [
+    {
+     "Advance": "Awareness +20",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Awareness +10"
+    },
+    {
+     "Advance": "Climb +10",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Climb"
+    },
+    {
+     "Advance": "Common Lore (War)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Intimidate",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Basic Weapon Training (Flamer)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Cleanse and Purify",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "Basic Weapons Training (Flamer)"
+    },
+    {
+     "Advance": "Double Team",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Nerves of Steel",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Quick Draw",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Rapid Reaction",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "Ag 40"
+    },
+    {
+     "Advance": "Rapid Reload",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Wrath of the Righteous (see page 51)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "Pure Faith"
+    },
+    {
+     "Advance": "Arms Master",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "BS 30, Basic Weapon Training (any two)"
+    },
+    {
+     "Advance": "Basic Weapon Training (Melta)",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Hatred (Heretics)",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Heavy Weapon Training (Bolter)",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Heavy Weapon Training (Flamer)",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Heavy Weapon Training (Melta)",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 49,
+   "kind": "advances",
+   "title": "Elohiem Advances",
+   "rows": [
+    {
+     "Advance": "Acrobatics",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Climb +20",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Climb +10"
+    },
+    {
+     "Advance": "Common Lore (War) +10",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Common Lore (War)"
+    },
+    {
+     "Advance": "Common Lore (War) +20",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Common Lore (War) +10"
+    },
+    {
+     "Advance": "Concealment +10",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Concealment"
+    },
+    {
+     "Advance": "Dodge +20",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Dodge +10"
+    },
+    {
+     "Advance": "Intimidate +10",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Intimidate"
+    },
+    {
+     "Advance": "Silent Move",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Ambidextrous",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "Per 30"
+    },
+    {
+     "Advance": "Blind Fighting",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Melee Weapon Training (Chain)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Two-Weapon Wielder (Melee)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "WS 35, Ag 35"
+    },
+    {
+     "Advance": "Two-Weapon Wielder (Ranged)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "BS 35, Ag 35"
+    },
+    {
+     "Advance": "Pilot (Jump Pack)",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Tracking",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Crushing Blow",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "S 40"
+    },
+    {
+     "Advance": "Furious Assault",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "WS 35"
+    },
+    {
+     "Advance": "Gunslinger",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "BS 40, Two-Weapon Wielder (Ranged)"
+    },
+    {
+     "Advance": "Lightning Reflexes",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "Ag 30"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Swift Attack",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "WS 35"
+    }
+   ]
+  },
+  {
+   "page": 50,
+   "kind": "advances",
+   "title": "Celestian Advances",
+   "rows": [
+    {
+     "Advance": "Acrobatics +10",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Acrobatics"
+    },
+    {
+     "Advance": "Command",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Intimidate +20",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Intimidate +10"
+    },
+    {
+     "Advance": "Secret Tongue (Military)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Hip Shooting",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "WS 40, Ag 40"
+    },
+    {
+     "Advance": "Iron Jaw",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "T 40"
+    },
+    {
+     "Advance": "Jaded",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "WP 30"
+    },
+    {
+     "Advance": "Melee Weapon Training (Power)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Mighty Shot",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "BS 40"
+    },
+    {
+     "Advance": "Peer (The Ecclesiarchy)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Pistol Training (Flamer)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Forbidden Lore (Cults)",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Forbidden Lore (Heresy)",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Forbidden Lore (Inquisition)",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Pilot (Military Craft)",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Scholastic Lore (Tactica Imperialis)",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Crack Shot",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "BS 40"
+    },
+    {
+     "Advance": "Dual Shot",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "Ag 40, Two-Weapon Wielder (Ranged)"
+    },
+    {
+     "Advance": "Dual Strike",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "Ag 40, Two-Weapon Wielder (Melee)"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Lightning Attack",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "Swift Attack"
+    },
+    {
+     "Advance": "Pistol Training (Plasma)",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 50,
+   "kind": "advances",
+   "title": "Superior Advances",
+   "rows": [
+    {
+     "Advance": "Command +10",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Command"
+    },
+    {
+     "Advance": "Interrogation",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Interrogation +10",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Interrogation"
+    },
+    {
+     "Advance": "Air of Authority",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Blessed Radiance (see page 51)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "Pure Faith plus one other Act of Faith"
+    },
+    {
+     "Advance": "Disarm",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "Ag 30"
+    },
+    {
+     "Advance": "Iron Discipline",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "WP 30, Command"
+    },
+    {
+     "Advance": "Melee Weapon Training (Shock)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Step Aside",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "Dodge, Ag 40"
+    },
+    {
+     "Advance": "Strong Minded",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "WP 40, Resistance (Psychic Powers)"
+    },
+    {
+     "Advance": "Forbidden Lore (Cults) +10",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Forbidden Lore (Cults)"
+    },
+    {
+     "Advance": "Forbidden Lore (Heresy) +10",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Forbidden Lore (Heresy)"
+    },
+    {
+     "Advance": "Forbidden Lore (Inquisition) +10",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Forbidden Lore (Inquisition)"
+    },
+    {
+     "Advance": "Forbidden Lore (Ordo Hereticus)",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Litany of Hate",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "Hatred (any)"
+    },
+    {
+     "Advance": "Peer (the Inquisition)",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Forbidden Lore (Daemonology)",
+     "Cost": "300",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Good Reputation (Ecclesiarchy)",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "Fel 50, Peer (Ecclesiarchy)"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 51,
+   "kind": "advances",
+   "title": "Legatine Advances",
+   "rows": [
+    {
+     "Advance": "Command +20",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Command +10"
+    },
+    {
+     "Advance": "Blademaster",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "WS 30, Melee Weapon Training (any)"
+    },
+    {
+     "Advance": "Combat Master",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "WS 30"
+    },
+    {
+     "Advance": "Pistol Training (Melta)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Talented (Command)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Forbidden Lore (Cults) +20",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Forbidden Lore (Cults) +10"
+    },
+    {
+     "Advance": "Forbidden Lore (Heresy) +20",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Forbidden Lore (Heresy) +10"
+    },
+    {
+     "Advance": "Forbidden Lore (Inquisition) +20",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Forbidden Lore (Inquisition) +10"
+    },
+    {
+     "Advance": "Forbidden Lore (Ordo Hereticus) +10",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Forbidden Lore (Ordo Hereticus)"
+    },
+    {
+     "Advance": "Interrogation +20",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Interrogation +10"
+    },
+    {
+     "Advance": "Crippling Strike",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "WS 50"
+    },
+    {
+     "Advance": "Hatred (Daemon)",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Into the Jaws of Hell",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "Iron Discipline"
+    },
+    {
+     "Advance": "Mental Fortress",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "WP 50, Strong Minded"
+    },
+    {
+     "Advance": "Goos Reputation (inquisition)",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "Fel 50, Peer (Inquisition)"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 56,
+   "kind": "advances",
+   "title": "Black Priest of Maccabeus",
+   "rows": [
+    {
+     "Advance": "Command",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Common Lore (Imperial Creed) +20",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Common Lore Imperial Creed) +10"
+    },
+    {
+     "Advance": "Deceive +10",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Deceive"
+    },
+    {
+     "Advance": "Forbidden Lore (Cults)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Forbidden Lore (Daemonology)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Forbidden Lore (Daemonology) +10",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Forbidden Lore (Daemonology)"
+    },
+    {
+     "Advance": "Interrogation",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Intimidation",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Pilot (Civilian Craft) +10",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Pilot (Civilian Craft)"
+    },
+    {
+     "Advance": "Scholastic Lore (Legend) +10",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Scholastic Lore (Legend)"
+    },
+    {
+     "Advance": "Scholastic Lore (Occult)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Speak Language (High Gothic)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Basic Weapon Training (Bolt)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Basic Weapon Training (Flame)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Hatred (Daemons)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Master Orator",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Melee Weapon Training (Chain)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Unshakable Faith",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Command +10",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Command"
+    },
+    {
+     "Advance": "Forbidden Lore (Cults) +10",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Forbidden Lore (Cults)"
+    },
+    {
+     "Advance": "Forbidden Lore (Warp)",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Melee Weapon Training (Power)",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Peer (Ordo Malleus)",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Pistol Training (Bolt)",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Pistol Training (Flame)",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Pure Faith (see page 50)",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Purge the Unclean (see page 51)",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "Pure Faith"
+    },
+    {
+     "Advance": "Encarta Maleficarum†",
+     "Cost": "500",
+     "Type": "Special",
+     "Prerequisites": "T 40"
+    }
+   ]
+  },
+  {
+   "page": 57,
+   "kind": "advances",
+   "title": "Bonded Emissary",
+   "rows": [
+    {
+     "Advance": "Barter",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Barter +10",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Barter"
+    },
+    {
+     "Advance": "Charm",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Charm +10",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Charm"
+    },
+    {
+     "Advance": "Common Lore (Administratum)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Deceive",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Deceive +10",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Deceive"
+    },
+    {
+     "Advance": "Disguise",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Dodge",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Evaluate",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Evaluate +10",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Evaluate"
+    },
+    {
+     "Advance": "Inquiry",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Inquiry +10",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Inquiry"
+    },
+    {
+     "Advance": "Medicae",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Scholastic Lore (Heraldry)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Scholastic Lore (Legends)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Scholastic Lore (Mercantile)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Scholastic Lore (Philosophy)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Scrutiny",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Survival",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Talented (Barter)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "Barter"
+    },
+    {
+     "Advance": "Talented (Deceive)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "Deceive"
+    },
+    {
+     "Advance": "Barter +20",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Barter +10"
+    },
+    {
+     "Advance": "Carouse",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Carouse +10",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Carouse"
+    },
+    {
+     "Advance": "Common Lore (Underworld)",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Deceive +20",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Deceive +10"
+    },
+    {
+     "Advance": "Forbidden Lore (Inquisition)",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Forbidden Lore (Mutants)",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Forbidden Lore (Xenos)",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Inquiry +20",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Inquiry +10"
+    },
+    {
+     "Advance": "Scholastic Lore (Mercantile) +10",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Scholastic Lore (Mercantile)"
+    },
+    {
+     "Advance": "Scrutiny +10",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Scrutiny"
+    },
+    {
+     "Advance": "Tech Use",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Decadence",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "T 30"
+    },
+    {
+     "Advance": "Quick Draw",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Forbidden Lore (Archeotech)",
+     "Cost": "300",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Sleight of Hand",
+     "Cost": "300",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Peer (Noble)",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Peer (Underworld)",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "Fel 30"
+    }
+   ]
+  },
+  {
+   "page": 59,
+   "kind": "advances",
+   "title": "Calixian Xeno-Arcanist",
+   "rows": [
+    {
+     "Advance": "Awareness +20",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Awareness +10"
+    },
+    {
+     "Advance": "Deceive",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Dodge",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Forbidden Lore (Mutants)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Forbidden Lore (Inquisition)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Forbidden Lore (Xenos)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Inquiry +10",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Inquiry"
+    },
+    {
+     "Advance": "Medicae",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Carouse",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Carouse +10",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Carouse"
+    },
+    {
+     "Advance": "Forbidden Lore (Xenos) +10",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Forbidden Lore (Xenos)"
+    },
+    {
+     "Advance": "Navigation (Stellar) +10",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Navigation (Stellar)"
+    },
+    {
+     "Advance": "Scholastic Lore (Cryptology)",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Tech Use",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Decadence",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "T 30"
+    },
+    {
+     "Advance": "Heightened Senses (Sight)",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Pistol Training (Needle)",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Talented (Forbidden Lore—Xenos)",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "Forbidden Lore (Xenos)"
+    },
+    {
+     "Advance": "Charm",
+     "Cost": "300",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Pilot (Space Craft)",
+     "Cost": "300",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Sleight of Hand",
+     "Cost": "300",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Peer (Ordo Xenos)",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Secret Tongue (Xenos—any one) May be taken multiple times.",
+     "Cost": "400",
+     "Type": "S",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 62,
+   "kind": "advances",
+   "title": "Chaliced Commissariat Operative",
+   "rows": [
+    {
+     "Advance": "Interrogation",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Intimidate",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Scrutiny",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Search",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Security",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Melee Weapon Training (Shock)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Street Fighting",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Common Lore (Imperium)",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Intimidate +10",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Intimidate"
+    },
+    {
+     "Advance": "Interrogation +10",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Interrogation"
+    },
+    {
+     "Advance": "Air of Authority",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Jaded",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Common Lore (Underworld)",
+     "Cost": "300",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Interrogation +20",
+     "Cost": "300",
+     "Type": "S",
+     "Prerequisites": "Interrogation +10"
+    },
+    {
+     "Advance": "Intimidate +20",
+     "Cost": "300",
+     "Type": "S",
+     "Prerequisites": "Intimidate +10"
+    },
+    {
+     "Advance": "Literacy",
+     "Cost": "300",
+     "Type": "S",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 64,
+   "kind": "advances",
+   "title": "Feral Warrior",
+   "rows": [
+    {
+     "Advance": "Awareness +10",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Awareness"
+    },
+    {
+     "Advance": "Concealment",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Dodge +10",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Dodge"
+    },
+    {
+     "Advance": "Intimidate",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Navigation (Surface)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Silent Move",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Survival +10",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Survival"
+    },
+    {
+     "Advance": "Wrangling",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Crippling Strike",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "WS 50"
+    },
+    {
+     "Advance": "Resistance (Fear)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Gamble",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Survival +20",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Survival +10"
+    },
+    {
+     "Advance": "Ambidextrous",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "Ag 30"
+    },
+    {
+     "Advance": "Die Hard",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "WP 40"
+    },
+    {
+     "Advance": "Frenzy",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Melee Weapon Training (Chain)",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Swift Attack",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "WS 35"
+    },
+    {
+     "Advance": "Beast Hunter (new Talent)",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "WS 35, BS 35"
+    }
+   ]
+  },
+  {
+   "page": 65,
+   "kind": "advances",
+   "title": "Legate Investigator",
+   "rows": [
+    {
+     "Advance": "Command",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Forbidden Lore (Cults)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Forbidden Lore (Heresy)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Forbidden Lore (Mutants)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Forbidden Lore (Psykers)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Inquiry",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Inquiry +10",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Inquiry"
+    },
+    {
+     "Advance": "Interrogate",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Interrogate +10",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Interrogate"
+    },
+    {
+     "Advance": "Scrutiny",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Scrutiny +10",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Scrutiny"
+    },
+    {
+     "Advance": "Ciphers (Inquisition)",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Forbidden Lore (Cults) +10",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Forbidden Lore (Cults)"
+    },
+    {
+     "Advance": "Forbidden Lore (Heresy) +10",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Forbidden Lore (Heresy)"
+    },
+    {
+     "Advance": "Forbidden Lore (Mutants) +10",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Forbidden Lore (Mutants)"
+    },
+    {
+     "Advance": "Forbidden Lore (Psykers) +10",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Forbidden Lore (Psykers)"
+    },
+    {
+     "Advance": "Inquiry +20",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Inquiry +10"
+    },
+    {
+     "Advance": "Interrogate +20",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Interrogate +10"
+    },
+    {
+     "Advance": "Scholastic Lore (Judgement)",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Scrutiny +20",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Scrutiny +10"
+    },
+    {
+     "Advance": "Air of Authority",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Talented (Inquiry)",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "Inquiry"
+    },
+    {
+     "Advance": "Talented (Interrogation)",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "Interrogation"
+    }
+   ]
+  },
+  {
+   "page": 68,
+   "kind": "advances",
+   "title": "Malfian Bloodsworn",
+   "rows": [
+    {
+     "Advance": "Charm",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Common Lore (Administratum)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Deceive",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Inquiry",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Inquiry +10",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Inquiry"
+    },
+    {
+     "Advance": "Inquiry +20",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Inquiry +10"
+    },
+    {
+     "Advance": "Interrogation",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Interrogation +10",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Interrogation"
+    },
+    {
+     "Advance": "Search",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Search +10",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Search"
+    },
+    {
+     "Advance": "Security",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Security +10",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Security"
+    },
+    {
+     "Advance": "Shadowing",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Shadowing +10",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Shadowing"
+    },
+    {
+     "Advance": "Survival",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Tracking",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Tracking +10",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Tracking"
+    },
+    {
+     "Advance": "Basic Weapon Training (Bolt)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Decadence",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "T 30"
+    },
+    {
+     "Advance": "Hard Target",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "Ag 40"
+    },
+    {
+     "Advance": "Heightened Senses (Hearing)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Heightened Senses (Sight)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Iron Jaw",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "T 40"
+    },
+    {
+     "Advance": "Jaded",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "WP 30"
+    },
+    {
+     "Advance": "Peer (Underworld)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Pistol Training (Bolt)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Rapid Reaction",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "Ag 40"
+    },
+    {
+     "Advance": "Street Fighter",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Barter",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Carouse",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Evaluate",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Forbidden Lore (Mutants)",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Nerves of Steel",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Paranoia",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Talented (Inquiry)",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "Inquiry"
+    },
+    {
+     "Advance": "Two-Weapon Wielder (Ballistic)",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "BS 35, Ag 35"
+    },
+    {
+     "Advance": "Two-Weapon Wielder (Melee)",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "WS 35, Ag 35"
+    }
+   ]
+  },
+  {
+   "page": 70,
+   "kind": "advances",
+   "title": "Mechanicus Secutor",
+   "rows": [
+    {
+     "Advance": "Command",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Common Lore (Machine Cult) +20",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Common Lore (Machine Cult) +10"
+    },
+    {
+     "Advance": "Common Lore (War)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Common Lore (War) +10",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Common Lore (War)"
+    },
+    {
+     "Advance": "Ciphers (Myrmidon)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Ciphers (Myrmidon) +10",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Ciphers (Myrmidon)"
+    },
+    {
+     "Advance": "Demolition +10",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Demolition"
+    },
+    {
+     "Advance": "Drive (Hover Vehicle) +10",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Drive (Hover Vehicle)"
+    },
+    {
+     "Advance": "Drive (Walker) +20",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Drive (Walker) +10"
+    },
+    {
+     "Advance": "Intimidate",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Navigation (Surface)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Pilot (Military Craft)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Ambidextrous",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "Ag 30"
+    },
+    {
+     "Advance": "Basic Weapon Training (Bolt)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Basic Weapon Training (Flame)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Basic Weapon Training (Melta)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Concealed Cavity",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Crippling Strike",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "WS 50"
+    },
+    {
+     "Advance": "Ferric Lure",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Heavy Weapons Training (SP)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Mechadendrite Use (Manipulator)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "Tech-Priest"
+    },
+    {
+     "Advance": "Mechadendrite Use (Optical)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "Tech-Priest"
+    },
+    {
+     "Advance": "Melee Weapon Training (Chain)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Pistol Training (Flame)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Pistol Training (Plasma)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Resistance (Cold)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Resistance (Heat)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Resistance (Poisons)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Total Recall",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "Int 30"
+    },
+    {
+     "Advance": "Awareness",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Ciphers (Myrmidon) +20",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Ciphers (Myrmidon) +10"
+    },
+    {
+     "Advance": "Command +10",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Command"
+    },
+    {
+     "Advance": "Common Lore (Imperial Guard)",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Secret Tongue (Acolyte) +10",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Secret Tongue (Acolyte)"
+    },
+    {
+     "Advance": "Bulging Biceps",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "S 45"
+    },
+    {
+     "Advance": "Exotic Weapon Training (Breacher)",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Exotic Weapon Training (Shock Blaster)",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Hatred (Tech Heretics)",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Hatred (Xenos–Any One)",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Heavy Weapon Training (Las)",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Heavy Weapon Training (Launcher)",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Mechadendrite Use (Gun)",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "Tech-Priest"
+    },
+    {
+     "Advance": "Melee Weapon Training (Power)",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Resistance (Fear)",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Resistance (Psychic Powers)",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Two Weapon Wielder (Ballistic)",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "BS 35, Ag 35"
+    },
+    {
+     "Advance": "Two Weapon Wielder (Melee)",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "WS 35, Ag 35"
+    },
+    {
+     "Advance": "Forbidden Lore (Archeotech)",
+     "Cost": "300",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Forbidden Lore (Xenos)",
+     "Cost": "300",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Forbidden Lore (Warp)",
+     "Cost": "300",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Die Hard",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "WP 40"
+    },
+    {
+     "Advance": "Exotic Weapon Training (Graviton Gun)",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Exotic Weapon Training (Needle Pistol)",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Exotic Weapon Training (Rad Cleanser)",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Machinator Array*",
+     "Cost": "500",
+     "Type": "T",
+     "Prerequisites": "Tech-Priest, Mechadendrite Use (Gun)"
+    }
+   ],
+   "note": "*See sidebar"
+  },
+  {
+   "page": 74,
+   "kind": "advances",
+   "title": "Metallican Gunslinger",
+   "rows": [
+    {
+     "Advance": "Dodge",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Ambidextrous",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "Ag 30"
+    },
+    {
+     "Advance": "Blind Fighting",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "Per 30"
+    },
+    {
+     "Advance": "Crack Shot",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "BS 40"
+    },
+    {
+     "Advance": "Nerves of Steel",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Rapid Reaction",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "Ag 40"
+    },
+    {
+     "Advance": "Rapid Reload",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Two-Weapon Wielder (Ballistic)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "BS 35, Ag 35"
+    },
+    {
+     "Advance": "Sleight of Hand",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Deadeye Shot",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "BS 30"
+    },
+    {
+     "Advance": "Independent Targeting",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "BS 40"
+    },
+    {
+     "Advance": "Lightning Reflexes",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Mighty Shot",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "BS 40"
+    },
+    {
+     "Advance": "Pistol Training (Bolt)",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Dual Shot",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "Ag 40, Two-Weapon Wielder (Ballistic)"
+    },
+    {
+     "Advance": "Gunslinger",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "BS 40, Two-Weapon Wielder (Ballistic)"
+    },
+    {
+     "Advance": "Hip Shooting",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "BS 40, Ag 40"
+    },
+    {
+     "Advance": "Jaded",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "WP 30"
+    }
+   ]
+  },
+  {
+   "page": 76,
+   "kind": "advances",
+   "title": "Moritat Reaper",
+   "rows": [
+    {
+     "Advance": "Climb +20",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Climb +10"
+    },
+    {
+     "Advance": "Concealment +10",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Concealment"
+    },
+    {
+     "Advance": "Contortionist +10",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Contortionist"
+    },
+    {
+     "Advance": "Deceive",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Intimidate +10",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Intimidate"
+    },
+    {
+     "Advance": "Meditation",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Secret Tongue (Moritat) +10",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Secret Tongue (Moritat)"
+    },
+    {
+     "Advance": "Silent Move +20",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Silent Move +10"
+    },
+    {
+     "Advance": "Survival +10",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Survival"
+    },
+    {
+     "Advance": "Ambidextrous",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "Ag 30"
+    },
+    {
+     "Advance": "Assassin Strike",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "Ag 40, Acrobatics"
+    },
+    {
+     "Advance": "Combat Master",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "WS 30"
+    },
+    {
+     "Advance": "Deceive +10",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Deceive"
+    },
+    {
+     "Advance": "Forbidden Lore (Cults)",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Scholastic Lore (Legend)",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Scholastic Lore (Occult)",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Secret Tongue (Moritat) +20",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Secret Tongue (Moritat) +10"
+    },
+    {
+     "Advance": "Counter Attack",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "WS 40"
+    },
+    {
+     "Advance": "Dual Strike",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "Ag 40, Two-Weapon Wielder (Melee)"
+    },
+    {
+     "Advance": "Frenzy",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Hatred (Heretics)",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Hatred (Mutants)",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Hatred (Psykers)",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Insanely Faithful",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Nerves of Steel",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Step Aside",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "Ag 40, Dodge"
+    },
+    {
+     "Advance": "Wall of Steel",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "Ag 35"
+    },
+    {
+     "Advance": "Peer (Inquisition)",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "The Reaping New Talent, see sidebar.",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "WS 40, Combat Master"
+    }
+   ]
+  },
+  {
+   "page": 78,
+   "kind": "advances",
+   "title": "Reclaimator",
+   "rows": [
+    {
+     "Advance": "Awareness +10",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Awareness"
+    },
+    {
+     "Advance": "Barter",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Charm",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Dodge",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Dodge +10",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Dodge"
+    },
+    {
+     "Advance": "Drive (Ground Vehicle)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Evaluate",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Search",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Trade (Technomat)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Trade (Technomat) +10",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Trade (Technomat)"
+    },
+    {
+     "Advance": "Pistol Training (Las)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Pistol Training (Primitive)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Unremarkable",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Barter +10",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Barter"
+    },
+    {
+     "Advance": "Chem Use",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Common Lore (Tech)",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Tech Use",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Quick Draw",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Common Lore (Machine Cult)",
+     "Cost": "300",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Scholastic Lore (Chymistry)",
+     "Cost": "300",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Tech Use +10",
+     "Cost": "300",
+     "Type": "S",
+     "Prerequisites": "Tech Use"
+    }
+   ]
+  },
+  {
+   "page": 80,
+   "kind": "advances",
+   "title": "Sister Oblatia",
+   "rows": [
+    {
+     "Advance": "Concealment",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Inquiry",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Interrogation",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Intimidate",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Silent Move",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Ambidextrous",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Blind Fighting",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "Per 30"
+    },
+    {
+     "Advance": "Melee Weapon Training (Chain)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Melee Weapon Training (Power)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Melee Weapon Training (Shock)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Two-Weapon Wielder (Melee)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "WS 35, Ag 35"
+    },
+    {
+     "Advance": "Two-Weapon Wielder (Ranged)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "BS 35, Ag 35"
+    },
+    {
+     "Advance": "Dodge +20",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Dodge +10"
+    },
+    {
+     "Advance": "Scholastic Lore (Occult)",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Tracking",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Crushing Blow",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "S 40"
+    },
+    {
+     "Advance": "Die Hard",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "WP 40"
+    },
+    {
+     "Advance": "Frenzy",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Furious Assault",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "WS 35"
+    },
+    {
+     "Advance": "Lightning Reflexes",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "Ag 30"
+    },
+    {
+     "Advance": "Rapid Reload",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Swift Attack",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "WS 35"
+    },
+    {
+     "Advance": "Forbidden Lore (Heresy)",
+     "Cost": "300",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Forbidden Lore (Cults)",
+     "Cost": "300",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Duty Unto Death (see sidebar)",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "WP 45"
+    },
+    {
+     "Advance": "Fearless",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 81,
+   "kind": "characteristics",
+   "title": "follows:",
+   "rows": [
+    {
+     "Characteristic": "Weapon Skill",
+     "Simple": "100",
+     "Intermediate": "250",
+     "Trained": "500",
+     "Expert": "750"
+    },
+    {
+     "Characteristic": "Intelligence",
+     "Simple": "500",
+     "Intermediate": "750",
+     "Trained": "1000",
+     "Expert": "2500"
+    }
+   ]
+  },
+  {
+   "page": 82,
+   "kind": "advances",
+   "title": "Templar Calix of the Scholastia Psykana",
+   "rows": [
+    {
+     "Advance": "Acrobatics",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Acrobatics +10",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Acrobatics"
+    },
+    {
+     "Advance": "Dodge +10",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Dodge"
+    },
+    {
+     "Advance": "Meditation",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Psyniscience +10",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Psyniscience"
+    },
+    {
+     "Advance": "Secret Tongue (Temple Calix)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Secret Tongue (Temple Calix) +10",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Secret Tongue (Temple Calix)"
+    },
+    {
+     "Advance": "Secret Tongue (Temple Calix) +20",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Secret Tongue (Temple Calix) +10"
+    },
+    {
+     "Advance": "Ambidextrous",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "Ag 30"
+    },
+    {
+     "Advance": "Armour of Contempt",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "WP 40"
+    },
+    {
+     "Advance": "Blademaster",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "WS 35, Melee Weapon Training (any)"
+    },
+    {
+     "Advance": "Blind Fighting",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "Per 30"
+    },
+    {
+     "Advance": "Catfall",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "Ag 30"
+    },
+    {
+     "Advance": "Corpus Conversion",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "Psy Rating 2"
+    },
+    {
+     "Advance": "Deflect Shot",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "Ag 50"
+    },
+    {
+     "Advance": "Disarm",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "Ag 30"
+    },
+    {
+     "Advance": "Crippling Strike",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "WS 50"
+    },
+    {
+     "Advance": "Crushing Blow",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "S 40"
+    },
+    {
+     "Advance": "Hard Target",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "Ag 40"
+    },
+    {
+     "Advance": "Melee Weapon Training (Chain)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Melee Weapon Training (Power)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Minor Psychic Power",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Minor Psychic Power",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Precise Blow",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "WS 30, Sure Strike"
+    },
+    {
+     "Advance": "Resistance (Fear)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Street Fighting",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Sure Strike",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "WS 30"
+    },
+    {
+     "Advance": "Two-Weapon Wielder (Melee)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "WS 35"
+    },
+    {
+     "Advance": "Acrobatics +20",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Acrobatics +10"
+    },
+    {
+     "Advance": "Dodge +20",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Dodge +10"
+    },
+    {
+     "Advance": "Combat Master",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "WS 30"
+    },
+    {
+     "Advance": "Counter Attack",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "WS 40"
+    },
+    {
+     "Advance": "Discipline Focus",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "Psy Rating 3"
+    },
+    {
+     "Advance": "Dual Strike",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "Ag 40, Two-Weapon Wielder (Melee)"
+    },
+    {
+     "Advance": "Jaded",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Lightning Reflexes",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Swift Attack",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "WS 35"
+    },
+    {
+     "Advance": "Psy Rating 3",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "Psy Rating 2"
+    },
+    {
+     "Advance": "Psychic Power",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Psychic Power",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Forbidden Lore (Psykers) +10",
+     "Cost": "300",
+     "Type": "S",
+     "Prerequisites": "Forbidden Lore (Psykers)"
+    },
+    {
+     "Advance": "Assassin Strike",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "Ag 40, Acrobatics"
+    },
+    {
+     "Advance": "Lightning Attack",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "Swift Attack"
+    },
+    {
+     "Advance": "Peer (Noble)",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Psy Rating 4",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "Psy Rating 3"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Step Aside",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "Ag 40, Dodge"
+    },
+    {
+     "Advance": "Wall of Steel",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "Ag 35"
+    }
+   ]
+  },
+  {
+   "page": 84,
+   "kind": "advances",
+   "title": "Alternate Rank: 5 or higher (3,000 xp).",
+   "rows": [
+    {
+     "Advance": "Ciphers (Tenebrae Collegium)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Ciphers (Tenebrae Collegium) +10",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Ciphers (Tenebrae Collegium)"
+    },
+    {
+     "Advance": "Ciphers (Tenebrae Collegium) +20",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Ciphers (Tenebrae Collegium) +10"
+    },
+    {
+     "Advance": "Deceive",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Deceive +10",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Deceive"
+    },
+    {
+     "Advance": "Disguise",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Disguise +10",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Disguise"
+    },
+    {
+     "Advance": "Inquiry",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Scholastic Lore (Legend)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Secret Tongue (Tenebrae Collegium)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Secret Tongue (Tenebrae Collegium) +10",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Secret Tongue (Tenebrae Collegium)"
+    },
+    {
+     "Advance": "Secret Tongue (Tenebrae Collegium) +20",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Secret Tongue (Tenebrae Collegium) +10"
+    },
+    {
+     "Advance": "Labyrinth Conditioning (see sidebar)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "Int 30"
+    },
+    {
+     "Advance": "Mimic",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Resistance (Psychic Powers)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Unremarkable",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Deceive +20",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Deceive +10"
+    },
+    {
+     "Advance": "Disguise +20",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Disguise +10"
+    },
+    {
+     "Advance": "Forbidden Lore (Cults)",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Forbidden Lore (Cults) +10",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Forbidden Lore (Cults)"
+    },
+    {
+     "Advance": "Forbidden Lore (the Inquisition)",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Forbidden Lore (the Inquisition) +10",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Forbidden Lore (the Inquisition)"
+    },
+    {
+     "Advance": "Inquiry +10",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Inquiry"
+    },
+    {
+     "Advance": "Inquiry +20",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Inquiry +10"
+    },
+    {
+     "Advance": "Scholastic Lore (Legend) +10",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Scholastic Lore (Legend)"
+    },
+    {
+     "Advance": "Strong Minded",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "WP 30, Resistance (Psychic)"
+    },
+    {
+     "Advance": "Mental Fortress",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "WP 50, Strong Minded"
+    }
+   ]
+  },
+  {
+   "page": 86,
+   "kind": "advances",
+   "title": "Warden of the Divisio Immoralis",
+   "rows": [
+    {
+     "Advance": "Awareness",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Common Lore (Adeptus Arbites) +10",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Common Lore (Adeptus Arbites)"
+    },
+    {
+     "Advance": "Drive (Ground Vehicle)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Drive (Hover Vehicle)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Forbidden Lore (Cults)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Inquiry +10",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Inquiry"
+    },
+    {
+     "Advance": "Scrutiny",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Armour of Contempt",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "WP 40"
+    },
+    {
+     "Advance": "Basic Weapon Training (SP)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Decadence",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "T 30"
+    },
+    {
+     "Advance": "Melee Weapon Training (Primitive)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Peer (The Insane)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Pistol Training (SP)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Resistance (Fear)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "-"
+    },
+    {
+     "Advance": "Forbidden Lore (Cults) +10",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "Forbidden Lore (Cults)"
+    },
+    {
+     "Advance": "Forbidden Lore (Heresy)",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Scholastic Lore (Occult)",
+     "Cost": "200",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Flagellant",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    }
+   ]
+  },
+  {
+   "page": 89,
+   "kind": "advances",
+   "title": "away in the Segmentum Solar, blown like seeds in the Imperium. If, for example, another player is a psyker or a mutant",
+   "rows": [
+    {
+     "Advance": "Secret Tongue (the Redemption)",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Secret Tongue (the Redemption) +10",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Secret Tongue (the Redemption)"
+    },
+    {
+     "Advance": "Secret Tongue (the Redemption) +20",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "Secret Tongue (the Redemption) +10"
+    },
+    {
+     "Advance": "Berserk Charge",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Chem Geld",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Hatred (Heretics)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Hatred (Mutants)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Hatred (Psykers)",
+     "Cost": "100",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Basic Weapon Training (Flame)",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Cleanse and Purify",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "Basic Weapon Training (Flame)"
+    },
+    {
+     "Advance": "Furious Assault",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "WS 35"
+    },
+    {
+     "Advance": "Insanely Faithful",
+     "Cost": "200",
+     "Type": "T",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Battle Rage",
+     "Cost": "300",
+     "Type": "T",
+     "Prerequisites": "Frenzy"
+    }
+   ]
+  },
+  {
+   "page": 91,
+   "kind": "advances",
+   "title": "",
+   "rows": [
+    {
+     "Advance": "Deceit",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Psyniscience",
+     "Cost": "100",
+     "Type": "S",
+     "Prerequisites": "—"
+    }
+   ]
+  }
+ ]
+}

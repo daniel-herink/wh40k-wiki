@@ -1,0 +1,1421 @@
+{
+ "book": "dh1-the-lathe-worlds",
+ "tables": [
+  {
+   "page": 33,
+   "kind": "advances",
+   "title": "Acuitor MechAssassin Advances",
+   "rows": [
+    {
+     "Advance": "Concealment",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Contortionist",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Deceive",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Demolition",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Security",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Silent Move",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Sleight of Hand",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Shadowing",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Tracking",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Arms Master",
+     "Cost": "100",
+     "Type": "Talent",
+     "Prerequisites": "BS 30, Basic Weapon Training (any two)"
+    },
+    {
+     "Advance": "Blind Fighting",
+     "Cost": "100",
+     "Type": "Talent",
+     "Prerequisites": "Per 30"
+    },
+    {
+     "Advance": "Deadeye Shot",
+     "Cost": "100",
+     "Type": "Talent",
+     "Prerequisites": "BS 30"
+    },
+    {
+     "Advance": "Marksman",
+     "Cost": "100",
+     "Type": "Talent",
+     "Prerequisites": "BS 35"
+    },
+    {
+     "Advance": "Mimic",
+     "Cost": "100",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Orthoproxy",
+     "Cost": "100",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Paranoia",
+     "Cost": "100",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Quick Draw",
+     "Cost": "100",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Sure Strike",
+     "Cost": "100",
+     "Type": "Talent",
+     "Prerequisites": "WS 30"
+    },
+    {
+     "Advance": "Silent Move +10",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "Silent Move"
+    },
+    {
+     "Advance": "Tech-Use +10",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "Tech-Use"
+    },
+    {
+     "Advance": "Battle Rage",
+     "Cost": "100",
+     "Type": "Talent",
+     "Prerequisites": "Frenzy"
+    },
+    {
+     "Advance": "Exotic Weapon Training (Any One)",
+     "Cost": "100",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Frenzy",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Whisper of Samadhi",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": "Int 35, Mimic, Deceive"
+    }
+   ]
+  },
+  {
+   "page": 36,
+   "kind": "advances",
+   "title": "Agent of the LordsDragon Advances",
+   "rows": [
+    {
+     "Advance": "Common Lore (Machine Cult)",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Common Lore (Machine Cult) +10",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "Common Lore (Machine Cult)"
+    },
+    {
+     "Advance": "Common Lore (Tech)",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Common Lore (Tech) +10",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "Common Lore (Tech)"
+    },
+    {
+     "Advance": "Deceive",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Inquiry",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Interrogation",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Scrutiny",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Search",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Shadowing",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Silent Move",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Tech-Use",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Hatred (Tech-Heretics)",
+     "Cost": "100",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Resistance (Fear)",
+     "Cost": "100",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Resistance (Psychic Powers)",
+     "Cost": "100",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Strong-Minded",
+     "Cost": "100",
+     "Type": "Talent",
+     "Prerequisites": "Willpower 30, Resistance (Psychic Powers)"
+    },
+    {
+     "Advance": "Deceive +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Deceive"
+    },
+    {
+     "Advance": "Forbidden Lore (Adeptus Mechanicus)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Forbidden Lore (Adeptus Mechanicus) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Forbidden Lore (Adeptus Mechanicus)"
+    },
+    {
+     "Advance": "Forbidden Lore (Heresy)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Forbidden Lore (Inquisition)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Inquiry +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Inquiry"
+    },
+    {
+     "Advance": "Interrogation +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Interrogation"
+    },
+    {
+     "Advance": "Scrutiny +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Scrutiny"
+    },
+    {
+     "Advance": "Search +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Search"
+    },
+    {
+     "Advance": "Shadowing +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Shadowing"
+    },
+    {
+     "Advance": "Silent Move +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Silent Move"
+    },
+    {
+     "Advance": "Tech-Use +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Tech-Use"
+    },
+    {
+     "Advance": "All-Seeing Eye",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "Willpower 40, Tech-Use"
+    },
+    {
+     "Advance": "Mental Fortress",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "Willpower 50, Strong-Minded"
+    },
+    {
+     "Advance": "Metal Fatigue",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "Interrogation"
+    },
+    {
+     "Advance": "Peer (Adeptus Mechanicus)",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "Fellowship 30"
+    }
+   ]
+  },
+  {
+   "page": 38,
+   "kind": "advances",
+   "title": "Calixian MalatekAdvances",
+   "rows": [
+    {
+     "Advance": "Deceive",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Forbidden Lore (Pick One) †",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Inquiry",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Scholastic Lore (Pick One) †",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Scrutiny",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Armour of Contempt",
+     "Cost": "100",
+     "Type": "Talent",
+     "Prerequisites": "Willpower 40"
+    },
+    {
+     "Advance": "Exotic Weapon Training (Pick One) †",
+     "Cost": "100",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Paranoia",
+     "Cost": "100",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Peer (Academics)",
+     "Cost": "100",
+     "Type": "Talent",
+     "Prerequisites": "Fellowship 10"
+    },
+    {
+     "Advance": "Peer (Astropaths)",
+     "Cost": "100",
+     "Type": "Talent",
+     "Prerequisites": "Fellowship 20"
+    },
+    {
+     "Advance": "Peer (Inquisition)",
+     "Cost": "100",
+     "Type": "Talent",
+     "Prerequisites": "Fellowship 20"
+    },
+    {
+     "Advance": "Peer (Underworld)",
+     "Cost": "100",
+     "Type": "Talent",
+     "Prerequisites": "Fellowship 10"
+    },
+    {
+     "Advance": "Forbidden Lore +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "The same Forbidden Lore Skill"
+    },
+    {
+     "Advance": "Forbidden Lore +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "The same Forbidden Lore +10 Skill"
+    },
+    {
+     "Advance": "Search",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "The Power Within ††",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "Armour of Contempt, Forbidden Lore (Psykers) and/or Forbidden Lore (Warp)"
+    },
+    {
+     "Advance": "The Power Without ††",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "Armour of Contempt, Forbidden Lore (Archeotech) and/or Forbidden Lore (Xenos)"
+    },
+    {
+     "Advance": "The Power Beyond ††",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "Armour of Contempt, Forbidden Lore (Daemonology) and/or Scholastic Lore (Occult)"
+    },
+    {
+     "Advance": "Scholastic Lore +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "The same Scholastic Lore Skill"
+    },
+    {
+     "Advance": "Scholastic Lore +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "The same Scholastic Lore +10 Skill"
+    }
+   ],
+   "note": "†May be taken up to 3 times at this Rank."
+  },
+  {
+   "page": 41,
+   "kind": "characteristics",
+   "title": "Table 21:CrimsonGuardCharacteristicAdvances",
+   "rows": [
+    {
+     "Characteristic": "Weapon Skill",
+     "Simple": "100",
+     "Intermediate": "250",
+     "Trained": "500",
+     "Expert": "750"
+    },
+    {
+     "Characteristic": "Ballistic Skill",
+     "Simple": "100",
+     "Intermediate": "250",
+     "Trained": "500",
+     "Expert": "750"
+    },
+    {
+     "Characteristic": "Strength",
+     "Simple": "250",
+     "Intermediate": "500",
+     "Trained": "750",
+     "Expert": "1,000"
+    },
+    {
+     "Characteristic": "Toughness",
+     "Simple": "100",
+     "Intermediate": "250",
+     "Trained": "500",
+     "Expert": "750"
+    },
+    {
+     "Characteristic": "Agility",
+     "Simple": "500",
+     "Intermediate": "750",
+     "Trained": "1,000",
+     "Expert": "2,500"
+    },
+    {
+     "Characteristic": "Intelligence",
+     "Simple": "100",
+     "Intermediate": "250",
+     "Trained": "500",
+     "Expert": "750"
+    },
+    {
+     "Characteristic": "Perception",
+     "Simple": "500",
+     "Intermediate": "750",
+     "Trained": "1,000",
+     "Expert": "2,500"
+    },
+    {
+     "Characteristic": "Willpower",
+     "Simple": "250",
+     "Intermediate": "500",
+     "Trained": "750",
+     "Expert": "1,000"
+    },
+    {
+     "Characteristic": "Fellowship",
+     "Simple": "N/A",
+     "Intermediate": "N/A",
+     "Trained": "N/A",
+     "Expert": "N/A"
+    }
+   ]
+  },
+  {
+   "page": 42,
+   "kind": "advances",
+   "title": "Crimson Guard Advances",
+   "rows": [
+    {
+     "Advance": "Awareness",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Drive (Ground Vehicle)",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Secret Tongue (Tech)",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Speak Language (High Gothic)",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Speak Language (Low Gothic)",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Basic Weapon Training (Las)",
+     "Cost": "100",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Electro-Graft Use",
+     "Cost": "100",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Exotic Weapon Training (Pick One) †",
+     "Cost": "100",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Luminen Charge",
+     "Cost": "100",
+     "Type": "Talent",
+     "Prerequisites": "Mechanicus Implants"
+    },
+    {
+     "Advance": "Melee Weapon Training (Chain)",
+     "Cost": "100",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Pistol Training (Las)",
+     "Cost": "100",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Pistol Training (Plasma)",
+     "Cost": "100",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Sound Constitution †",
+     "Cost": "100",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Technical Knock",
+     "Cost": "100",
+     "Type": "Talent",
+     "Prerequisites": "Intelligence 30"
+    },
+    {
+     "Advance": "Common Lore (Machine Cult) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Common Lore (Machine Cult)"
+    },
+    {
+     "Advance": "Common Lore (Tech) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Common Lore (Tech)"
+    },
+    {
+     "Advance": "Drive (Hover Vehicle)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Forbidden Lore (Adeptus Mechanicus)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Logic",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Pilot (Alatus Jump Pack)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Mechanicus Implants"
+    },
+    {
+     "Advance": "Security",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Binary Chatter",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Disturbing Voice",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Electrical Succour",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "Mechanicus Implants"
+    },
+    {
+     "Advance": "Ferric Lure",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "Mechanicus Implants"
+    },
+    {
+     "Advance": "Luminen Blast",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "Mechanicus Implants"
+    },
+    {
+     "Advance": "Luminen Shock",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "Mechanicus Implants"
+    },
+    {
+     "Advance": "Maglev Grace",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "Mechanicus Implants"
+    },
+    {
+     "Advance": "Mechadendrite Use (Pick One)",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "Mechanicus Implants"
+    },
+    {
+     "Advance": "Melee Weapon Training (Power)",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "The Flesh is Weak †",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "Mechanicus Implants"
+    },
+    {
+     "Advance": "Forbidden Lore (Archeotech)",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Pilot (Alatus Jump Pack) +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Pilot (Alatus-Pattern Jump Pack)"
+    },
+    {
+     "Advance": "Secret Tongue (Tech) +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Secret Tongue (Tech)"
+    },
+    {
+     "Advance": "Tech-Use +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Tech-Use"
+    },
+    {
+     "Advance": "Tech-Use +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Tech-Use +10"
+    },
+    {
+     "Advance": "Energy Cache",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": "Mechanicus Implants"
+    },
+    {
+     "Advance": "Ferric Summons",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": "Ferric Lure, Mechanicus Implants"
+    },
+    {
+     "Advance": "Luminen Shield",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": "Mechanicus Implants"
+    },
+    {
+     "Advance": "Peer (Adeptus Mechanicus)",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Luminen Barrier",
+     "Cost": "400",
+     "Type": "Talent",
+     "Prerequisites": "Luminen Shield, Mechanicus Implants"
+    },
+    {
+     "Advance": "Luminen Flare",
+     "Cost": "400",
+     "Type": "Talent",
+     "Prerequisites": "Luminen Blast, Mechanicus Implants"
+    },
+    {
+     "Advance": "Luminen Surge",
+     "Cost": "400",
+     "Type": "Talent",
+     "Prerequisites": "Luminen Shock, Mechanicus Implants"
+    },
+    {
+     "Advance": "Maglev Transcendence",
+     "Cost": "400",
+     "Type": "Talent",
+     "Prerequisites": "Maglev Grace, Mechanicus Implants"
+    }
+   ],
+   "note": "†May be taken up to 2 times at this Rank."
+  },
+  {
+   "page": 45,
+   "kind": "advances",
+   "title": "Cult of the Pure FormAdvances",
+   "rows": [
+    {
+     "Advance": "Blather",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Charm",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Ciphers (Cult of the Pure Form)",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Common Lore (Ecclesiarchy)",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Common Lore (Imperial Creed)",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Basic Weapon Training (Primitive)",
+     "Cost": "100",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Flagellant",
+     "Cost": "100",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Hatred (Adeptus Mechanicus)",
+     "Cost": "100",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Peer (Ecclesiarchy)",
+     "Cost": "100",
+     "Type": "Talent",
+     "Prerequisites": "Fellowship 30"
+    },
+    {
+     "Advance": "Pistol Training (Primitive)",
+     "Cost": "100",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Command",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Common Lore (Machine Cult)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Deceive",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Intimidate",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Basic Weapon Training (Melta)",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Air of Authority",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "Fellowship 30"
+    },
+    {
+     "Advance": "Iron Discipline",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "Willpower 30, Command"
+    },
+    {
+     "Advance": "Pistol Training (Melta)",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Medicae",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Litany of Hate",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": "Hatred"
+    },
+    {
+     "Advance": "Peer (Inquisition)",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": "Fellowship 30"
+    }
+   ]
+  },
+  {
+   "page": 47,
+   "kind": "advances",
+   "title": "Factor of the LathesAdvances",
+   "rows": [
+    {
+     "Advance": "Blather",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Blather +10",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "Blather"
+    },
+    {
+     "Advance": "Carouse",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Charm",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Deceive",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Diplomacy",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Disguise",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Inquiry",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Inquiry +10",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "Inquiry"
+    },
+    {
+     "Advance": "Logic",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Scholastic Lore (Bureaucracy)",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Scholastic Lore (Heraldry)",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Scholastic Lore (Imperial Creed)",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Mimic",
+     "Cost": "100",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Peer (Administratum)",
+     "Cost": "100",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Peer (Government)",
+     "Cost": "100",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Peer (Military)",
+     "Cost": "100",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Peer (Nobility)",
+     "Cost": "100",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Charm +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Charm"
+    },
+    {
+     "Advance": "Deceive +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Deceive"
+    },
+    {
+     "Advance": "Diplomacy +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Diplomacy"
+    },
+    {
+     "Advance": "Scrutiny",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Master Orator",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Talented (Diplomacy)",
+     "Cost": "400",
+     "Type": "Talent",
+     "Prerequisites": "Diplomacy +10"
+    }
+   ]
+  },
+  {
+   "page": 51,
+   "kind": "characteristics",
+   "title": "Table 22: Lathesmaster CharacteristicAdvances",
+   "rows": [
+    {
+     "Characteristic": "Weapon Skill",
+     "Simple": "250",
+     "Intermediate": "500",
+     "Trained": "750",
+     "Expert": "1,000"
+    },
+    {
+     "Characteristic": "Ballistic Skill",
+     "Simple": "250",
+     "Intermediate": "500",
+     "Trained": "750",
+     "Expert": "1,000"
+    },
+    {
+     "Characteristic": "Strength",
+     "Simple": "100",
+     "Intermediate": "250",
+     "Trained": "500",
+     "Expert": "750"
+    },
+    {
+     "Characteristic": "Toughness",
+     "Simple": "100",
+     "Intermediate": "250",
+     "Trained": "500",
+     "Expert": "750"
+    },
+    {
+     "Characteristic": "Agility",
+     "Simple": "500",
+     "Intermediate": "750",
+     "Trained": "1,000",
+     "Expert": "2,500"
+    },
+    {
+     "Characteristic": "Intelligence",
+     "Simple": "100",
+     "Intermediate": "250",
+     "Trained": "500",
+     "Expert": "750"
+    },
+    {
+     "Characteristic": "Perception",
+     "Simple": "250",
+     "Intermediate": "500",
+     "Trained": "750",
+     "Expert": "1,000"
+    },
+    {
+     "Characteristic": "Willpower",
+     "Simple": "250",
+     "Intermediate": "500",
+     "Trained": "750",
+     "Expert": "1,000"
+    },
+    {
+     "Characteristic": "Fellowship",
+     "Simple": "500",
+     "Intermediate": "750",
+     "Trained": "1,000",
+     "Expert": "2,500"
+    }
+   ]
+  },
+  {
+   "page": 51,
+   "kind": "advances",
+   "title": "LathesmasterAdvances",
+   "rows": [
+    {
+     "Advance": "Intimidate",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Survival +10",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "Survival"
+    },
+    {
+     "Advance": "Tech-Use +10",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "Tech-Use"
+    },
+    {
+     "Advance": "Tech-Use +20",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "Tech-Use +10"
+    },
+    {
+     "Advance": "Trade (Any One) †",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Trade (Any One) +10 †",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "The same Trade Skill"
+    },
+    {
+     "Advance": "Basic Weapon Training (Las)",
+     "Cost": "100",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Blind Fighting",
+     "Cost": "100",
+     "Type": "Talent",
+     "Prerequisites": "Perception 30"
+    },
+    {
+     "Advance": "Bulging Biceps",
+     "Cost": "100",
+     "Type": "Talent",
+     "Prerequisites": "Strength 45"
+    },
+    {
+     "Advance": "Die Hard",
+     "Cost": "100",
+     "Type": "Talent",
+     "Prerequisites": "Willpower 40"
+    },
+    {
+     "Advance": "Hardy",
+     "Cost": "100",
+     "Type": "Talent",
+     "Prerequisites": "Toughness 40"
+    },
+    {
+     "Advance": "Pistol Training (Las)",
+     "Cost": "100",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Resistance (Cold)",
+     "Cost": "100",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Resistance (Heat)",
+     "Cost": "100",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Resistance (Poison)",
+     "Cost": "100",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Rite of Ignition",
+     "Cost": "100",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Sound Constitution ††",
+     "Cost": "100",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Strength of the Lathes",
+     "Cost": "100",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Talented (Trade) (Any One) †",
+     "Cost": "100",
+     "Type": "Talent",
+     "Prerequisites": "The same Trade Skill"
+    },
+    {
+     "Advance": "True Grit",
+     "Cost": "100",
+     "Type": "Talent",
+     "Prerequisites": "Toughness 40"
+    },
+    {
+     "Advance": "Awareness",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Demolition",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Logic",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Trade (Pick One) +20 †",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "The same Trade Skill +10"
+    },
+    {
+     "Advance": "Binary Chatter",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    },
+    {
+     "Advance": "Crushing Blow",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "Strength 40"
+    },
+    {
+     "Advance": "The Flesh is Weak ††",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "—"
+    }
+   ],
+   "note": "†May be taken up to 4 times at this rank."
+  },
+  {
+   "page": 54,
+   "kind": "advances",
+   "title": "Table 2–3: Cistron Advances",
+   "rows": [
+    {
+     "Advance": "Concealment",
+     "Cost": "100",
+     "Type": "Skill"
+    },
+    {
+     "Advance": "Contortionist",
+     "Cost": "100",
+     "Type": "Skill"
+    },
+    {
+     "Advance": "Deceive",
+     "Cost": "100",
+     "Type": "Skill"
+    },
+    {
+     "Advance": "Disguise",
+     "Cost": "100",
+     "Type": "Skill"
+    },
+    {
+     "Advance": "Inquiry",
+     "Cost": "100",
+     "Type": "Skill"
+    },
+    {
+     "Advance": "Logic",
+     "Cost": "100",
+     "Type": "Skill"
+    },
+    {
+     "Advance": "Search",
+     "Cost": "100",
+     "Type": "Skill"
+    },
+    {
+     "Advance": "Shadowing",
+     "Cost": "100",
+     "Type": "Skill"
+    },
+    {
+     "Advance": "Silent Move",
+     "Cost": "100",
+     "Type": "Skill"
+    },
+    {
+     "Advance": "Tech–Use",
+     "Cost": "100",
+     "Type": "Skill"
+    },
+    {
+     "Advance": "Basic Weapon Training (choose one)",
+     "Cost": "100",
+     "Type": "Talent"
+    },
+    {
+     "Advance": "Melee Weapon Training (choose one)",
+     "Cost": "100",
+     "Type": "Talent"
+    },
+    {
+     "Advance": "Pistol Weapon Training (choose one)",
+     "Cost": "100",
+     "Type": "Talent"
+    }
+   ]
+  }
+ ]
+}

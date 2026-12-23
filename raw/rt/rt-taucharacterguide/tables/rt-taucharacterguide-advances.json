@@ -1,0 +1,1481 @@
+{
+ "book": "rt-taucharacterguide",
+ "tables": [
+  {
+   "page": 13,
+   "kind": "advances",
+   "title": "Rank 1 Fire Warrior Advances",
+   "rows": [
+    {
+     "Advance": "Awareness",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Ciphers",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Common Lore (War)",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Literacy +10",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "Literacy"
+    },
+    {
+     "Advance": "Scholastic Lore (Tau Empire)",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Speak Language (Kroot)",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Speak Language (Low Gothic)",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Charm",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Command",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Concealment",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Drive (Skimmer)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Logic +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Logic"
+    },
+    {
+     "Advance": "Medicae",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Navigate (Surface)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Silent Move",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Tech-Use +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Tech-Use"
+    },
+    {
+     "Advance": "New Allies",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Nerves of Steel",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Sprint",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Ambidextrous",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Melee Weapon Training (Primitive)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Bonding Ritual",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WP 35"
+    }
+   ]
+  },
+  {
+   "page": 14,
+   "kind": "advances",
+   "title": "Rank 2 Fire Warrior Advances",
+   "rows": [
+    {
+     "Advance": "Common Lore (Tau Empire) +10",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "Common Lore (Tau Empire)"
+    },
+    {
+     "Advance": "Literacy +20",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "Literacy +10"
+    },
+    {
+     "Advance": "Scholastic Lore (Tau Empire) +10",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "Scholastic Lore (Tau Empire)"
+    },
+    {
+     "Advance": "Scrutiny",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Swim",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Command +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Command"
+    },
+    {
+     "Advance": "Deceive",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Drive (Skimmer) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Drive (Skimmer)"
+    },
+    {
+     "Advance": "Intimidate",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Inquiry",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Logic +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Logic +10"
+    },
+    {
+     "Advance": "Navigate (Stellar)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Deadeye Shot",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "BS 30"
+    },
+    {
+     "Advance": "Hard Target",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "Ag 40"
+    },
+    {
+     "Advance": "Meditation",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Rapid Reaction",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "Ag 40"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Technological Insight",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": "Scholastic Lore (Tau Empire), Tech-Use +10"
+    },
+    {
+     "Advance": "Flame Weapon Training (Universal)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Heavy Weapon Training (Choose One)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Melee Weapon Training (Universal)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Superior Supply Chain",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    }
+   ]
+  },
+  {
+   "page": 14,
+   "kind": "advances",
+   "title": "Rank 3 Fire Warrior Advances",
+   "rows": [
+    {
+     "Advance": "Common Lore (War) +10",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "Common Lore (War)"
+    },
+    {
+     "Advance": "Common Lore (Tau Empire) +20",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "Common Lore (Tau Empire) +10"
+    },
+    {
+     "Advance": "Scholastic Lore (Tau Empire) +20",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "Scholastic Lore (Tau Empire) +10"
+    },
+    {
+     "Advance": "Awareness +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Awareness"
+    },
+    {
+     "Advance": "Drive (Skimmers) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Drive (Skimmers)"
+    },
+    {
+     "Advance": "Medicae +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Medicae"
+    },
+    {
+     "Advance": "Charm +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Charm"
+    },
+    {
+     "Advance": "Demolitions",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Pilot (Flyers)",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Survival",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Tracking",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Air of Authority",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Crack Shot",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": "BS 40"
+    },
+    {
+     "Advance": "Double Team",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Foresight",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": "Int 30"
+    },
+    {
+     "Advance": "Fire Support",
+     "Cost": "400",
+     "Type": "Talent",
+     "Prerequisites": "BS 40, Fel 35"
+    },
+    {
+     "Advance": "Heavy Weapon Training (Choose One)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Hip Shooting",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "BS 40, Ag 40"
+    },
+    {
+     "Advance": "Infused Knowledge",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Int 40"
+    },
+    {
+     "Advance": "Master of Technology",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Scholastic Lore (Tau Empire), Common Lore (War)"
+    },
+    {
+     "Advance": "Polyglot",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Int 30, Fel 30"
+    },
+    {
+     "Advance": "Two-Weapon Wielder",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WS 35 or BS 35, Ag 35"
+    }
+   ]
+  },
+  {
+   "page": 15,
+   "kind": "advances",
+   "title": "Rank 4 Fire Warrior Advances",
+   "rows": [
+    {
+     "Advance": "Literacy +20",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "Literacy +10"
+    },
+    {
+     "Advance": "Scrutiny +10",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "Scrutiny"
+    },
+    {
+     "Advance": "Peer (Kroot or other Tau Empire race)",
+     "Cost": "100",
+     "Type": "Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Command +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Command +10"
+    },
+    {
+     "Advance": "Deceive +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Deceive"
+    },
+    {
+     "Advance": "Navigate (Surface) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Navigate (Surface)"
+    },
+    {
+     "Advance": "Navigate (Stellar) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Navigate (Stellar)"
+    },
+    {
+     "Advance": "Pilot (Flyers) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Pilot (Flyers)"
+    },
+    {
+     "Advance": "Tech-Use +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Tech-Use +10"
+    },
+    {
+     "Advance": "Tracking +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Tracking"
+    },
+    {
+     "Advance": "Blind Fighting",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "Per 30"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Armour of Contempt",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": "WP 40"
+    },
+    {
+     "Advance": "Fearless",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Pilot (Personal)",
+     "Cost": "500",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Envoy of the Greater Good",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Fel 45, Charm +10"
+    },
+    {
+     "Advance": "Furious Fusillade",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "BS 40, Crack Shot"
+    },
+    {
+     "Advance": "Guardian",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Ag 40"
+    },
+    {
+     "Advance": "Mighty Shot",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "BS 40"
+    },
+    {
+     "Advance": "Tactical Flexibility",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Sprint, Scholastic Lore (Tau Empire) +10"
+    }
+   ]
+  },
+  {
+   "page": 15,
+   "kind": "advances",
+   "title": "Rank 5 Fire Warrior Advances",
+   "rows": [
+    {
+     "Advance": "Catfall",
+     "Cost": "100",
+     "Type": "Talent",
+     "Prerequisites": "Ag 30"
+    },
+    {
+     "Advance": "Leap Up",
+     "Cost": "100",
+     "Type": "Talent",
+     "Prerequisites": "Ag 30"
+    },
+    {
+     "Advance": "Charm +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Charm +10"
+    },
+    {
+     "Advance": "Concealment +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Concealment"
+    },
+    {
+     "Advance": "Silent Move +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Silent Move +10"
+    },
+    {
+     "Advance": "Survival +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Survival"
+    },
+    {
+     "Advance": "Swim +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Swim"
+    },
+    {
+     "Advance": "Demolition +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Demolition"
+    },
+    {
+     "Advance": "Dodge +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Dodge +10"
+    },
+    {
+     "Advance": "Intimidate +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Intimidate"
+    },
+    {
+     "Advance": "Medicae +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Medicae +10"
+    },
+    {
+     "Advance": "Pilot (Flyers) +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Pilot (Flyers) +10"
+    },
+    {
+     "Advance": "Shadowing",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Die Hard",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Rapid Reaction",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": "Ag 40"
+    },
+    {
+     "Advance": "Sharpshooter",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": "BS 40, Deadeye Shot"
+    },
+    {
+     "Advance": "Technical Knock",
+     "Cost": "400",
+     "Type": "Talent",
+     "Prerequisites": "Int 30"
+    },
+    {
+     "Advance": "Disciple of Kauyon",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Bonding Ritual"
+    },
+    {
+     "Advance": "Dual Shot",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Ag 40, Two-Weapon Wielder"
+    },
+    {
+     "Advance": "Exemplar of the Selfless Cause",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Bonding Ritual, Command +10"
+    },
+    {
+     "Advance": "Exotic Weapons Training (Choose One)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Talented (Drive)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Takedown",
+     "Cost": "750",
+     "Type": "Talent",
+     "Prerequisites": ""
+    }
+   ]
+  },
+  {
+   "page": 16,
+   "kind": "advances",
+   "title": "Rank 6 Fire Warrior Advances",
+   "rows": [
+    {
+     "Advance": "Climb",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Common Lore (War) +20",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "Common Lore (War) +10"
+    },
+    {
+     "Advance": "Awareness +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Awareness +10"
+    },
+    {
+     "Advance": "Interrogation",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Navigation (Surface) +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Navigation (Surface) +10"
+    },
+    {
+     "Advance": "Security",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Speak Language (High Gothic)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Hatred (Orks)",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Light Sleeper",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "Per 30"
+    },
+    {
+     "Advance": "Deceive +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Deceive +10"
+    },
+    {
+     "Advance": "Scrutiny +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Scrutiny +10"
+    },
+    {
+     "Advance": "Bulging Biceps",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": "S 45"
+    },
+    {
+     "Advance": "Cleanse and Purify",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": "Flame Weapon Training (Universal)"
+    },
+    {
+     "Advance": "Sure Strike",
+     "Cost": "400",
+     "Type": "Talent",
+     "Prerequisites": "WS 30"
+    },
+    {
+     "Advance": "Blessing of the Ethereals",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WP 40"
+    },
+    {
+     "Advance": "Exotic Weapons Training (Choose One)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Good Reputation (Kroot or other Tau Empire race)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Fel 50, Peer"
+    },
+    {
+     "Advance": "Inspire Wrath",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Jaded",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WP 30"
+    },
+    {
+     "Advance": "Strength through Unity",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "Fel 40, Bonding Ritual"
+    },
+    {
+     "Advance": "Duty Unto Death",
+     "Cost": "750",
+     "Type": "Talent",
+     "Prerequisites": "WP 45"
+    },
+    {
+     "Advance": "Unarmed Warrior",
+     "Cost": "750",
+     "Type": "Talent",
+     "Prerequisites": "WS 35, Ag 35"
+    }
+   ]
+  },
+  {
+   "page": 16,
+   "kind": "advances",
+   "title": "Rank 7 Fire Warrior Advances",
+   "rows": [
+    {
+     "Advance": "Climb +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Climb"
+    },
+    {
+     "Advance": "Survival +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Survival +10"
+    },
+    {
+     "Advance": "Swim +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Swim +10"
+    },
+    {
+     "Advance": "Tracking +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Tracking +10"
+    },
+    {
+     "Advance": "Interrogation +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Interrogation"
+    },
+    {
+     "Advance": "Intimidate +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Intimidate +10"
+    },
+    {
+     "Advance": "Security +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Security"
+    },
+    {
+     "Advance": "Shadowing +10",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Shadowing"
+    },
+    {
+     "Advance": "Gunslinger",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": "BS 40, Two-Weapon Wielder"
+    },
+    {
+     "Advance": "Iron Discipline",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": "WP 30, Command"
+    },
+    {
+     "Advance": "Total Recall",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": "Int 30"
+    },
+    {
+     "Advance": "Concealment +20",
+     "Cost": "500",
+     "Type": "Skill",
+     "Prerequisites": "Concealment +10"
+    },
+    {
+     "Advance": "Demolition +20",
+     "Cost": "500",
+     "Type": "Skill",
+     "Prerequisites": "Demolition +10"
+    },
+    {
+     "Advance": "Exotic Weapons Training (Choose One)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Hotshot Pilot",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Ag 40, Pilot (Any One)"
+    },
+    {
+     "Advance": "Independent Targeting",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "BS 40"
+    },
+    {
+     "Advance": "Master Orator",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Fel 30"
+    },
+    {
+     "Advance": "Precise Blow",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WS 40, Sure Strike"
+    },
+    {
+     "Advance": "Step Aside",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Ag 40, Dodge"
+    },
+    {
+     "Advance": "Talented (Command)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Disciple of Mont’ka",
+     "Cost": "750",
+     "Type": "Talent",
+     "Prerequisites": "Ag 40, Silent Move +10"
+    },
+    {
+     "Advance": "Technology Triumphant",
+     "Cost": "1000",
+     "Type": "Talent",
+     "Prerequisites": "Scholastic Lore (Tau Empire) +10, Tech-Use +20,"
+    }
+   ]
+  },
+  {
+   "page": 17,
+   "kind": "advances",
+   "title": "Rank 8 Fire Warrior Advances",
+   "rows": [
+    {
+     "Advance": "Climb +20",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Climb +10"
+    },
+    {
+     "Advance": "Interrogation +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Interrogation +10"
+    },
+    {
+     "Advance": "Security +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Security +10"
+    },
+    {
+     "Advance": "Shadowing +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Shadowing +10"
+    },
+    {
+     "Advance": "Swift Attack",
+     "Cost": "400",
+     "Type": "Talent",
+     "Prerequisites": "WS 35"
+    },
+    {
+     "Advance": "Exotic Weapons Training (Choose One) x2",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Into the Jaws of Hell",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Iron Discipline"
+    },
+    {
+     "Advance": "Master & Commander",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Int 35, Fel 35"
+    },
+    {
+     "Advance": "Master Chirurgeon",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Medicae +10"
+    },
+    {
+     "Advance": "Sound Constitution",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Talented (Any One)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Wall of Steel",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "WS 40, Parry"
+    },
+    {
+     "Advance": "Greater than the Sum",
+     "Cost": "750",
+     "Type": "Talent",
+     "Prerequisites": "Fel 45 , New Allies"
+    },
+    {
+     "Advance": "Last Man Standing",
+     "Cost": "750",
+     "Type": "Talent",
+     "Prerequisites": "Nerves of Steel"
+    },
+    {
+     "Advance": "Through Unity, Devastation",
+     "Cost": "1000",
+     "Type": "Talent",
+     "Prerequisites": "BS 45, Furious Fusillade, Command +20"
+    }
+   ]
+  },
+  {
+   "page": 21,
+   "kind": "advances",
+   "title": "Pathfinder Advances",
+   "rows": [
+    {
+     "Advance": "Awareness +10",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "Awareness"
+    },
+    {
+     "Advance": "Concealment",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Silent Move +10",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "Silent Move"
+    },
+    {
+     "Advance": "Sleight of Hand",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Tracking",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Concealment +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Concealment"
+    },
+    {
+     "Advance": "Dodge +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Dodge"
+    },
+    {
+     "Advance": "Navigate (Surface) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Navigate (Surface)"
+    },
+    {
+     "Advance": "Tracking +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Tracking"
+    },
+    {
+     "Advance": "Combat Sense",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "Per 40"
+    },
+    {
+     "Advance": "Paranoia",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Unremarkable",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Demolitions",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Navigate (Surface) +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Navigate (Surface) +10"
+    },
+    {
+     "Advance": "Security",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Shadowing",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Deadeye Shot",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": "BS 30"
+    },
+    {
+     "Advance": "Guided Precision",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": "BS 40, Deadeye Shot"
+    },
+    {
+     "Advance": "Hard Target",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": "Ag 40"
+    },
+    {
+     "Advance": "Demolition +10",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Demolition"
+    },
+    {
+     "Advance": "Silent Move +20",
+     "Cost": "400",
+     "Type": "Skill",
+     "Prerequisites": "Silent Move +10"
+    },
+    {
+     "Advance": "Hip Shooting",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "BS 40, Ag 40"
+    },
+    {
+     "Advance": "Last Man Standing",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Nerves of Steel"
+    },
+    {
+     "Advance": "Talented (Silent Move)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Opportunist’s Evasion",
+     "Cost": "600",
+     "Type": "Talent",
+     "Prerequisites": "Ag 45, Hard Target"
+    }
+   ]
+  },
+  {
+   "page": 23,
+   "kind": "advances",
+   "title": "Drone Handler Advances",
+   "rows": [
+    {
+     "Advance": "Awareness +10",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": "Awareness"
+    },
+    {
+     "Advance": "Blather",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Common Lore (Tech)",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Scholastic Lore (Chymistry)",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Trade (Armourer)",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Trade (Chymist)",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Trade (Technomat)",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Common Lore (Tech) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Common Lore (Tech)"
+    },
+    {
+     "Advance": "Evaluate",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Forbidden Lore (Xenos)",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Technical Knock",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "Int 30"
+    },
+    {
+     "Advance": "Common Lore (Tech) +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Common Lore (Tech) +10"
+    },
+    {
+     "Advance": "Tech-Use +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Tech-Use +10"
+    },
+    {
+     "Advance": "Master of Technology",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": "Scholastic Lore (Tau Empire), Common Lore (War)"
+    },
+    {
+     "Advance": "Priority Fire",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": "Per 35, Quick Draw"
+    },
+    {
+     "Advance": "Quick Draw",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Combat Formation",
+     "Cost": "400",
+     "Type": "Talent",
+     "Prerequisites": "Int 40"
+    },
+    {
+     "Advance": "Pistol Weapon Training (Universal)",
+     "Cost": "400",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Gun Blessing",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "†See below"
+    },
+    {
+     "Advance": "Talented (Tech-Use)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Swarm Protocols",
+     "Cost": "800",
+     "Type": "Talent",
+     "Prerequisites": "Int 45, Trade (Technomat)"
+    }
+   ],
+   "note": "†Tau Gun Drone Handlers ignore the usual Mechanicus Implants Trait Prerequisite for the Gun Blessing Talent."
+  },
+  {
+   "page": 26,
+   "kind": "advances",
+   "title": "Battlesuit Pilot Advances",
+   "rows": [
+    {
+     "Advance": "Pilot (Personal)",
+     "Cost": "100",
+     "Type": "Skill",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Pilot (Personal) +10",
+     "Cost": "200",
+     "Type": "Skill",
+     "Prerequisites": "Pilot (Personal)"
+    },
+    {
+     "Advance": "Guardian",
+     "Cost": "200",
+     "Type": "Talent",
+     "Prerequisites": "Ag 40"
+    },
+    {
+     "Advance": "Pilot (Personal) +20",
+     "Cost": "300",
+     "Type": "Skill",
+     "Prerequisites": "Pilot (Personal) +10"
+    },
+    {
+     "Advance": "Advanced Battlesuit Training",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": "Ag 40, Pilot (Personal) +10"
+    },
+    {
+     "Advance": "Cleanse and Purify",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": "Flame Weapon Training (Universal)"
+    },
+    {
+     "Advance": "Dual Shot",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": "Ag 40, Two-Weapon Wielder"
+    },
+    {
+     "Advance": "Independent Targeting",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": "BS 40"
+    },
+    {
+     "Advance": "Orthoproxy",
+     "Cost": "300",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Catfall",
+     "Cost": "400",
+     "Type": "Talent",
+     "Prerequisites": "Ag 30"
+    },
+    {
+     "Advance": "Furious Assault",
+     "Cost": "400",
+     "Type": "Talent",
+     "Prerequisites": "WS 35"
+    },
+    {
+     "Advance": "Rapid Reaction",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Ag 40"
+    },
+    {
+     "Advance": "Technical Knock",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": "Int 30"
+    },
+    {
+     "Advance": "Talented (Pilot)",
+     "Cost": "500",
+     "Type": "Talent",
+     "Prerequisites": ""
+    },
+    {
+     "Advance": "Hotshot Pilot",
+     "Cost": "750",
+     "Type": "Talent",
+     "Prerequisites": "Ag 40, Pilot (Any)"
+    },
+    {
+     "Advance": "Step Aside",
+     "Cost": "750",
+     "Type": "Talent",
+     "Prerequisites": "Ag 40, Dodge"
+    },
+    {
+     "Advance": "Exemplar of the Selfless Cause",
+     "Cost": "800",
+     "Type": "Talent",
+     "Prerequisites": "Bonding Ritual, Command +10"
+    },
+    {
+     "Advance": "Disciple of Kauyon",
+     "Cost": "800",
+     "Type": "Talent",
+     "Prerequisites": "Bonding Ritual"
+    },
+    {
+     "Advance": "Veteran’s Reflexes",
+     "Cost": "1000",
+     "Type": "Talent",
+     "Prerequisites": "Ag 45, Talented (Pilot)"
+    }
+   ]
+  }
+ ]
+}
