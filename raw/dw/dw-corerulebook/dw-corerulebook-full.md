@@ -273,6 +273,18 @@ The exploding frag grenade was powerful enough to deal one point of Critical Dam
 
 When you’re ready to start playing DEATHWATCH, you’ll need the following items: • This rulebook • Three or more people to play the game • A quiet place to play (around a table is ideal) • Three or four hours of gaming time • Some ten-sided dice (two or more per player) • Paper • Pencils and an eraser • Snacks, drinks, etc. You should be able to find ten-sided dice in the shop where you bought this book, or failing that, there are many internet stores that sell these dice in a variety of different colours and finishes. If you have access to a photocopier, you may like to copy the character sheet at the back of this book for each member of your group to use, though this isn’t essential. (You can also download free printable character sheets from our website at www.FantasyFlightGames.com.) To help visualise the action, you may wish to use suitable miniatures to represent your characters and enemies during combat. Games Workshop’s own Citadel range of Warhammer 40,000 miniatures are ideal for this task. See www.games-workshop.com for more details and nearest stockists.
 
+Table A–1: Percentage Roll Examples
+
+<!-- table: ocr (image in the PDF; see data/ocr_tables) -->
+
+| “Tens” Die | “Ones” Die | Result |
+|---|---|---|
+| 7 | 3 | 73 |
+| 3 | 7 | 37 |
+| 2 | 0 | 20 |
+| 0 | 2 | 2 |
+| 0 | 0 | 100 |
+
 <!-- page 12 -->
 
 ## The Space Marines
@@ -547,6 +559,19 @@ An alternate method for generating Characteristic scores is to give each player 
 
 Once you have chosen your Space Marine’s home Chapter, the next step is to select his Speciality. In the Deathwatch, a character’s Speciality defines his role and function within a killteam. In their home Chapters, Space Marines are able to wage war in a wide variety of roles on the battlefield. However, the elite special missions conducted by the Deathwatch require a tighter focus on a Space Marine’s natural talents. A Speciality helps guide your character’s development, determining your starting gear, Skills, Talents, and a variety of other factors, helping to build a place for yourself within your kill-team. To determine your Speciality, you make a selection from those available (note that some Chapters are restricted and may not select certain Specialities). Once you know what your character’s Speciality is, copy down all of the relevant information onto your character sheet—your starting Skills, Talents, and gear. In some cases, you will need to make a choice between one thing or another. If in doubt over what to choose, ask your GM for advice. Before play begins, you will get the chance to make further improvements to your character (for details, see Stage 4: Spend Experience Points).
 
+Table 1–1: Specialities
+
+<!-- table: ocr (image in the PDF; see data/ocr_tables) -->
+
+| Speciality | Description | Page | Restrictions |
+|---|---|---|---|
+| Deathwatch Apothecary | Medical experts and healers | 68 | Space Wolves |
+| Deathwatch Assault Marine | Fierce hand-to-hand combatants | 72 | — |
+| Deathwatch Devastator Marine | Masters of heavy weapons | 76 | Black Templars |
+| Deathwatch Librarian | Powerful battle-psykers | 80 | Black Templars |
+| Deathwatch Tactical Marine | Well-rounded leaders and warriors | 84 | — |
+| Deathwatch Techmarine | Bionically-enhanced masters of machinery | 88 | — |
+
 <!-- page 28 -->
 
 #### STAGE 4: MOVEMENT, WOUNDS, FATE,
@@ -582,6 +607,33 @@ All DEATHWATCH characters begin play with 12,000 xp. This initial amount of xp i
 #### HELLISH TASKS
 
 The initial 1,000 Experience Points represents the fact that your Space Marine has been sent to the Deathwatch as a seasoned Battle-Brother amongst his home Chapter. Surviving the difficult missions of the Deathwatch is not easy, but rising to and overcoming that challenge rewards the Space Marine with renown and glory. If your Game Master is running a campaign intended for more experienced characters, he may decide to gift your character with additional starting Experience Points and gear. If this is the case, simply spend the xp as if you had earned them through play. Chapter II: Specialities describes this process in detail.
+
+Table 1–2: Fate Points
+
+<!-- table: ocr (image in the PDF; see data/ocr_tables) -->
+
+| Dice Result | Fate Points |
+|---|---|
+| 1–7 | 3 Fate Points |
+| 8–9 | 4 Fate Points |
+| 10 | 5 Fate Points |
+
+Table 1–3: Movement in Metres per Round
+
+<!-- table: ocr (image in the PDF; see data/ocr_tables) -->
+
+| Ag Bonus | Half Move | Full Move | Charge | Run |
+|---|---|---|---|---|
+| 1 | 1 | 2 | 3 | 6 |
+| 2 | 2 | 4 | 6 | 12 |
+| 3 | 3 | 6 | 9 | 18 |
+| 4 | 4 | 8 | 12 | 24 |
+| 5 | 5 | 10 | 15 | 30 |
+| 6 | 6 | 12 | 18 | 36 |
+| 7 | 7 | 14 | 21 | 42 |
+| 8 | 8 | 16 | 24 | 48 |
+| 9 | 9 | 18 | 27 | 54 |
+| 10 | 10 | 20 | 30 | 60 |
 
 <!-- page 29 -->
 
@@ -745,6 +797,23 @@ Demeanours can be triggered by the player to gain a bonus in much the same manne
 
 When a Space Marine focuses on the core elements of his personality, calls upon the legacy of his geneseed, or honours the important beliefs and traditions of his Chapter, he becomes more than just another Battle-Brother. He has triggered his Demeanour, and thus he becomes a paragon of his own traits and those of his Chapter. In order to trigger a Demeanour, the Space Marine player need only announce that he is doing so and apply the benefits. When a Space Marine’s Demeanour is triggered, the Space Marine gains any applicable benefit he would normally get from spending a Fate Point (see page 204). Triggering a Demeanour should be done in a manner that is relevant to the Demeanour, although it is up to the player’s discretion as to how he chooses to interpret his Demeanour for the situation.
 
+Table 1–10: Example Demeanours
+
+<!-- table: ocr (image in the PDF; see data/ocr_tables) -->
+
+| D10 Roll (Optional) | Name | Description |
+|---|---|---|
+| 1 | Calculating | The Space Marine’s mind is highly analytical, constantly aware of the pros and cons of any decisions he faces. |
+| 2 | Gregarious | The Space Marine is a charismatic and talkative sort, one who puts his Battle-Brothers and even normal humans at ease. |
+| 3 | Hot-Blooded | The Space Marine is quick to temper and aggressive in all things. |
+| 4 | Studious | The Space Marine values lore and learning, preferring to think his way through a problem. |
+| 5 | Taciturn | The Space Marine is a brooding individual, little given to conversation. |
+| 6 | Pious | The Space Marine cherishes faith in his Primarch and the Emperor above all. |
+| 7 | Stoic | No test of endurance is too much for this Space Marine. |
+| 8 | Scornful | Pity has no place in this Space Marine’s heart. |
+| 9 | Ambitious | This Space Marine’s gaze is ever-lifted towards his goal. |
+| 10 | Proud | Dignity and honour are important to this Space Marine. |
+
 <!-- page 34 -->
 
 A Demeanour may be triggered a maximum of once (and only once, no matter how many demeanours he may have!) per game session. Triggering a Space Marine’s Demeanours once per game keeps those elements that make him and his Chapter special front and centre in the game experience.
@@ -782,6 +851,23 @@ Names within the 41st Millennium are as varied as the many thousands of worlds t
 The most important information for players of DARK HERESY and ROGUE TRADER is that DEATHWATCH uses the same core mechanics and takes place in the same universe. There are some theme-related differences in the rules between these games, but DARK HERESY and ROGUE TRADER players should feel right at home with the way the game itself works. It is important to note that DEATHWATCH Space Marines are quite powerful (particularly in combat!) in relation to DARK HERESY and ROGUE TRADER characters. A ROGUE TRADER character with 14,000 xp is roughly equivalent to a Rank 1 DEATHWATCH Space Marine (in that the Rogue Trader has a great deal of power tied up in his wealth and personal starship!), and a DARK HERESY character using an Ascended Career from ASCENSION with 14,000 xp is also roughly equal (having his own strengths in regards to Influence, many knowledge and investigative skills, and so forth). It is strongly recommended that the GM consider carefully before mixing Space Marines into DARK HERESY and ROGUE TRADER campaigns, because the Space Marine’s combat abilities are significantly higher than any other type of character. DARK HERESY characters using ASCENSION are particularly recommended if you wish to combine the two games. An Ordo Xenos Inquisitor and his trusted Throne Agents are quite appropriate to accompany a DEATHWATCH Space Marine (or even an entire Kill-team) on a mission, or set of missions, of particular import. REQUISITION & WARHAMMER 40,000 ROLEPLAY
 
 It is assumed that, in DEATHWATCH, characters from other Warhammer 40,000 Roleplay games have some special dispensation to accompany the Space Marines on their missions (for instance, if one of the player characters is an Inquisitor). Throne Gelt and a Rogue Trader’s Profit Factor have no meaning for the Deathwatch. Therefore, the other characters also benefit from the Requisition rules and may acquire Renown at the GM’s discretion (see pages 138–141 for more information about Requisition and Renown). If a DEATHWATCH character joins a DARK HERESY or ROGUE TRADER game, the GM is encouraged to determine a fair method of applying Requisition to the Space Marine character rather than participating in Profit Factor, Influence, or Throne Gelt (all of these terms are explained in ROGUE TRADER, ASCENSION, and DARK HERESY, respectively). Space Marines themselves generally do not use money!
+
+Table 1–11: Space Marine Names
+
+<!-- table: ocr (image in the PDF; see data/ocr_tables) -->
+
+| 1d10 Roll | Black Templar | Blood Angel | Dark Angel | Space Wolf | Storm Warden | Ultramarine |
+|---|---|---|---|---|---|---|
+| 1 | Wilhelm | Zorael | Naaman | Logan | Lorgath | Marcus |
+| 2 | Sigismund | Cloten | Zahariel | Magni | Alistayr | Claudius |
+| 3 | Alyxander | Astramael | Astelan | Ivar | Bennit | Gannys |
+| 4 | Anselm | Bellerophon | Cadmus | Skif | Camerone | Varen |
+| 5 | Navarre | Metraen | Bethor | Skold | Kestyr | Quintus |
+| 6 | Bertram | Sepheran | Magron | Yngvar | Morgan | Scipio |
+| 7 | Gervhart | Donatos | Nemiel | Balmung | Kurro | Invictus |
+| 8 | Konrad | Rafen | Elyas | Hreidar | Angus | Lucian |
+| 9 | Raimer | Arkio | Makradon | Haakon | Kenshen | Pasanius |
+| 10 | Khordel | Leonatos | Calibos | Erik | Ramsay | Uriel |
 
 <!-- page 36 -->
 
@@ -1238,6 +1324,21 @@ Buying an Advance is simple. Once you have had a good look at your Advancement S
 #### DECIDING HOW TO ADVANCE YOUR CHARACTER
 
 Figuring out which Advances you should take can be a little daunting at first. Whilst Characteristic Advances are expensive, they do have wide-ranging effects on your character’s ability. Meanwhile, Skills and Talents are relatively cheap and open a lot of new opportunities. You will need to decide if you want to focus on improving your core abilities, to concentrate on gaining Skills and Talents, or forge a compromise between the two tactics. You can expect to gain around 750 xp with each session of play, provided you are reasonably successful and roleplay well. When planning your Advances, you might find it handy to use that amount as a measure of how long it will take you to gain a certain improvement. For example, a Trained +5 Weapon Skill Advancement that costs 1,000 xp will take roughly two sessions to gain. Meanwhile, a new Talent costing 500 xp could be gained after only a single session of play. If you get stuck, or simply aren’t sure which choice would be a better Advance for your character, ask your GM to help you out.
+
+Table 2–2: Ranks
+
+<!-- table: ocr (image in the PDF; see data/ocr_tables) -->
+
+| Rank | XP Level |
+|---|---|
+| 1 | 13,000–16,999 |
+| 2 | 17,000–20,999 |
+| 3 | 21,000–24,999 |
+| 4 | 25,000–29,999 |
+| 5 | 30,000–34,999 |
+| 6 | 35,000–39,999 |
+| 7 | 40,000–44,999 |
+| 8 | 45,000–49,999 |
 
 <!-- page 60 -->
 
@@ -2802,6 +2903,17 @@ Scholastic Lore grants the character knowledge of a particularly complex or esot
 
 Scholastic Lore can overlap with Common Lore and Forbidden Lore in some areas, but it represents more indepth—and academic—information. A character with Common Lore (Imperial Creed) might know conventional information about the Cult of the Emperor and its various organisations and their practices within the Imperium, but one with Scholastic Lore (Imperial Creed) would be able to name the various cults within a subsector and their varying levels of divergence from the Ministorum. Scholastic Lore Tests require no time, as the character either knows the fact or not. Researching, however, requires an Extended Test of a duration and difficulty appropriate to the task at hand. Archaic: An understanding of the Imperium’s dark past, its proscribed eras, and how the long millennia have changed the face of mankind. Astromancy: A knowledge of stars, singularities, and the worlds around them, as well as theoretical understanding of how to use telescopes, astrolithic charts, and the like. Beasts: An understanding of the genus and families of animals and familiarity with the characteristics and appearance of many semi-sentient creatures. Bureaucracy: A familiarity with the rules and regulations involved with governments, particularly the Adeptus Administratum, and their many and varied departments, bureaus, and policies. Chymistry: A knowledge of chemicals, their alchemical applications in a number of uses, and their prevalence or scarcity throughout the Imperium. Codex Astartes: Understanding and interpreting the sacred Codex Astartes and how it relates to the organisation, deployment, and tactics of the Space Marine Chapters.
 
+Table 3–3: Scholastic Lore
+
+<!-- table: ocr (image in the PDF; see data/ocr_tables) -->
+
+| Degrees of Success | Result |
+|---|---|
+| Standard Success | Reveals basic information known to scholars on the topic. |
+| One | Reveals uncommon information, known to few dedicated academics. |
+| Two | Reveals obscure information, known to only serious scholars. |
+| Three or more | Reveals extremely obscure information, known only to true experts in the field. |
+
 <!-- page 103 -->
 
 Cryptology: An understanding of codes, ciphers, cryptographs, secret languages, and numerical keys. This may be used to either create or decipher encryptions. Heraldry: A grasp of the principles and devices of heraldry, as well as a knowledge of the most common seals and heraldic devices used by the Imperium’s most noble houses and families. Imperial Creed: An understanding of the specific rituals and practices of the Ecclesiarchy, from the traditional construction of their temples to specific points from its texts. This information may be used to conduct the rituals for others. Judgement: Knowledge of the proper punishments for the myriad of crimes and heresies punishable by Imperial law. Legend: Going beyond archaic knowledge, this encompasses the most secretive portions of Imperial history, such as the Dark Age of Technology, the Age of Strife, the Great Crusade, and the Horus Heresy. Numerology: An understanding of the mysterious link between numbers and the physical universe, from Catastrophe theory to the Sadleirian litany. Occult: An understanding of occult rituals, theories, and superstitions, as well as the better-known mystical uses of occult items. Philosophy: Knowledge concerning the theories of thought, belief, existence, and other intangibles. As it also includes logic and debate, it may be used for argument or creating philosophical works. Tactica Imperialis: The theories of the Tactica Imperialis, as well as other systems of war, troop deployment, and battle techniques used by the Imperium. Skill Use: Free Action
@@ -2863,6 +2975,17 @@ Perception Those with the Psyniscience Skill sense the currents and eddies of th
 #### SCRUTINY (BASIC)
 
 Perception The Scrutiny Skill helps assess the people or objects encountered in the game. The character uses it to determine an individual’s truthfulness, his motives, personality, and temperament. It can also be used to examine an object in detail, noticing small details and characteristics that might pass unseen in a casual inspection. Scrutiny is an Opposed Test against the target’s Deceive when trying to perceive falsehoods, or some other deceptions. However, Scrutiny does not reveal hidden secrets or a target’s carefully concealed intent, and should never replace good roleplaying in an interactive situation. This skill counters the Opposed Tests of many manipulative Interaction skills, such as Charm, Deceive, and Intimidate. Skill Use: Full Action though special uses may require more time
+
+Table 3–4: Psyniscience
+
+<!-- table: ocr (image in the PDF; see data/ocr_tables) -->
+
+| Degrees of Success | Result |
+|---|---|
+| Standard Success | Awareness of warp disruption or number of entities present |
+| One | Approximate direction of the phenomena or creatures |
+| Two | Rough location of the warp creatures or beings affecting the Immaterium. |
+| Three or more | Exact position of the creatures or psykers present |
 
 <!-- page 105 -->
 
@@ -4142,6 +4265,20 @@ The Tyranid creature floods the warp around them with the all enveloping cloud o
 
 Trait Groups: Miniscule, Puny, Weedy, Hulking, Enormous, Massive Creatures come in one of seven different size categories, as shown on the following chart. Size affects movement and how easy or hard it is to strike that creature in combat. (When calculating movement, apply the size modifier first, and then other modifiers from other traits or talents.) For the purposes of comparison, a human is an average-sized creature.
 
+Table 4–4: Size
+
+<!-- table: ocr (image in the PDF; see data/ocr_tables) -->
+
+| Size | Modifier | Concealment | Base Movement |
+|---|---|---|---|
+| Miniscule | –30 | +30 | Agility Bonus –3 |
+| Puny | –20 | +20 | Agility Bonus –2 |
+| Scrawny | –10 | +10 | Agility Bonus –1 |
+| Average | 0 | 0 | Agility Bonus |
+| Hulking | +10 | –10 | Agility Bonus +1 |
+| Enormous | +20 | –20 | Agility Bonus +2 |
+| Massive | +30 | –30 | Agility Bonus +3 |
+
 <!-- page 136 -->
 
 #### SONAR SENSE
@@ -4262,6 +4399,24 @@ The Mission’s difficulty alone does not determine what a Battle-Brother can re
 
 Humanity is in constant competition with itself for resources: from underhive denizens hunting rats through alleys to Rogue Traders squabbling with one another over trade routes and with endless bureaucracy. Space Marines fight more important battles; their Chapters provide everything they need. They have little use for the various currencies used to measure wealth across the Imperium. Money among the Emperor’s subjects is as varied as their worlds and cultures. The Calixis Sector—intimately connected with the Achilus Crusade—uses Throne Gelt as the gauge for tithes, and it has become the de facto standard for exchange in the sector. In DARK HERESY, lower ranking members of the Inquisition use Thrones for purchases, while Throne Agents rely on Influence to fund their pursuit of heretics. Explorers in ROGUE TRADER use a similar mechanic called Profit Factor to represent their fortunes and power. In both games, Availability drives the difficulty of using these resources to acquire goods or services. Should a Battle-Brother need to requisition an item from ROGUE TRADER or DARK HERESY, Table 5–1: Availability and Requisition provides guidance on how many Requisition Points it is likely to require. The GM may also choose to mandate a Renown requirement for certain items. In general, articles unique to the Adeptus Astartes are neither available to, nor easily usable by, Throne Agents and Rogue Traders.
 
+Table 5–1: Availability and Requisition
+
+<!-- table: ocr (image in the PDF; see data/ocr_tables) -->
+
+| Availability | Requisition Point Range |
+|---|---|
+| Ubiquitous | 1 |
+| Abundant | 2 |
+| Plentiful | 3 |
+| Common | 4–5 |
+| Average | 6–8 |
+| Scarce | 9–14 |
+| Rare | 15–20 |
+| Very Rare | 21–30 |
+| Extremely Rare | 31–50 |
+| Near Unique | 51–70 |
+| Unique | 71+ |
+
 <!-- page 141 -->
 
 ## Craftsmanship
@@ -4279,6 +4434,28 @@ Within the Imperium, the quality of goods and services varies widely, from handc
 –Last words of Edwin Dice, Metallican arms dealer
 
 The Deathwatch has access to a dizzying spectrum of armaments. Weapons are divided into several groups containing a plethora of ranged and melee weapons, covering everything from mundane clubs to Astartes plasma cannons. All weapons come with the appropriate holster when Requisitioned. Weapon profiles use the following statistics, providing players and GMs with all the relevant information needed to use them: Name: What the weapon is called. Class: Describes what class the weapon is: exotic, melee, thrown, pistol, basic, heavy, or mounted weapon. • Melee weapons can be used in close combat. When using a melee weapon, you add your SB to the damage you inflict. • Thrown weapons cover anything propelled by muscle power alone and include knives, axes, spears, and the like. Unless they are also classed as melee, thrown weapons cannot be used in close combat (except as improvised weapons). When using a thrown weapon you add your SB to the damage you inflict (with the exception of explosives such as grenades). • Pistol weapons are fired one-handed and can be used to make a Standard Attack while engaged in melee. When a pistol is used in this fashion, the pistol still Tests on Ballistic Skill and continues to count as a ranged weapon for all other purposes, including the application of Talents. However, the firer gains no bonuses or penalties to hit for range or targeting equipment such as Sights. Pistols with the Scatter Quality fired in melee are considered to be firing at Point-Blank range for the purpose of determining number of hits only. • Basic weapons normally require two hands, but can be used one-handed with a –20 penalty to hit. While wearing Astartes power armour this penalty is negated. • Heavy weapons always require two hands and must be braced in some way, usually either on a bipod or tripod to be fired without penalties. A windowsill, sandbag, or the firer’s shoulder (in the case of missile launchers) can also serve to brace. Firing a heavy weapon without bracing incurs a –30 penalty and prohibits semi-auto and full auto fire.
+
+Table 5–2: Renown
+
+<!-- table: ocr (image in the PDF; see data/ocr_tables) -->
+
+| Renown Rating | Renown Rank |
+|---|---|
+| 0–19 | Initiated: You have recently sworn your oaths of duty to the Deathwatch. |
+| 20–39 | Respected: You have proven your prowess repeatedly through bravery and blood. |
+| 40–59 | Distinguished: You have earned an impressive number of victories safeguarding humanity against its enemies. |
+| 60–79 | Famed: Your reputation precedes you, and your deeds are known to Battle-Brothers across the Reach. |
+| 80+ | Hero: Your name echoes to your Chapter and beyond as a paragon of strength and valour. |
+
+Table 5–3: Craftsmanship and Requisition Costs
+
+<!-- table: ocr (image in the PDF; see data/ocr_tables) -->
+
+| Craftsmanship Upgrade | Requisition Multiplier |
+|---|---|
+| Common to Exceptional | x 1.5 |
+| Exceptional to Master | x 1.5 |
+| Common to Master | x2 |
 
 <!-- page 142 -->
 
@@ -4373,6 +4550,18 @@ The shearing edge of this weapon can glide through the most advanced armour as t
 #### RECHARGE
 
 Because of the volatile nature of the weapon’s ammunition or due to the way it fires, the weapon needs time between shots to Recharge. The weapon must spend the Round after firing building up a charge and cannot be fired—in effect you can only fire the weapon every other round.
+
+Table 5–4: Haywire Field Effects
+
+<!-- table: ocr (image in the PDF; see data/ocr_tables) -->
+
+| Roll | Field Strength |
+|---|---|
+| 20 or less | Insignificant: There is no noticeable effect on nearby technology. |
+| 21–40 | Minor Disruption: All actions utilising technology, including firing Ranged weapons without the Primitive Quality, Tech-Use Tests, and any physical actions attempted while wearing power armour or employing cybernetics, suffer a –10 penalty. The Base Movement of anyone in power armour is reduced by 1. |
+| 41–60 | Major Disruption: All actions utilising technology, including firing Ranged weapons without the Primitive Quality, Tech-Use Tests, and any physical actions attempted while wearing power armour or employing cybernetics, suffer a –20 penalty. The Base Movement of anyone in power armour is reduced by 3. Melee weapons with technological components function as a Primitive weapon of the analogous type. |
+| 61–80 | Dead Zone: Technology within the affected area completely ceases to function. Power armour becomes Unpowered as per Table 5–13: Power Unit Critical Effects. Characters with cybernetic replacements to any internal organ(s) suffer one level of Fatigue each round they remain in the Dead Zone. Melee weapons with technological components function as a Primitive weapon of the analogous type. |
+| 81–100 | Prolonged Dead Zone: As Dead Zone. |
 
 <!-- page 145 -->
 
@@ -5401,6 +5590,16 @@ implant involves a single spinal or cortex connector, while advanced variants in
 
 servitor is an automaton whose controlling components are organic and mostly human in origin. Some are grown in vats, while others are formed from failed recruits or civilian criminals whose sentence is an un-life of service to the Imperium’s heroes. The process of creating a servitor purges higher brain functions and psychic patterns of the subject, rendering him a blank slate for reprogramming. Like all machines, Servitors fall into the domain of the Techmarines to oversee. The most common form of servitor are mindless labour drones, dedicated to the most menial tasks needed to maintain a Chapter’s equipment and fitted with the devices necessary to their toil. Other varieties can be found serving the Space Marines and the rest of the Imperium as pilots, heavy lifters, veritable guns on legs, and in countless other roles where little thought is required, or given. The right programming and equipment makes servitors and servoskulls effective as cyber-familiars, medical assistants, scribes, proclaimers, scroll-carriers, or virtually any other task where a light hand and simple, obedient mind is all that is required.
 
+Table 5–21: Cybernetic Replacement Craftsmanship
+
+<!-- table: ocr (image in the PDF; see data/ocr_tables) -->
+
+| Renown Rating | Craftsmanship |
+|---|---|
+| Initiate | Common: A high quality, rugged replacement that is functionally equivalent to the replaced body part. |
+| Respected, Distinguished | Exceptional: An advanced system that not only replaces the lost body part, but also possesses additional utility. |
+| Famed, Hero | Master-Crafted: The cybernetic has been crafted by master artisans. It is exceptionally functional and striking in design. |
+
 <!-- page 180 -->
 
 PSYKERS IN THE IMPERIUM • SPACE MARINE LIBRARIANS • PSYCHIC POWERS IN DEATHWATCH • PERILS OF THE WARP • CODEX PSYCHIC POWERS • CHAPTER PSYCHIC POWERS
@@ -6220,6 +6419,33 @@ Ulfric is trying to force open a bunker door while a group of terrified traitor 
 
 Not all tests are equal. Setting a melta bomb on a stationary bunker and placing the same bomb on a moving battle tank while under fire may both require Demolition Tests, but the latter is clearly harder than the former. But how much harder is one from the other? This is where test difficulty and the roll of the GM both come into play. In some cases, the difficulty of a test is pre-determined by the rules; in other cases, the GM should decide the difficulty and consult Table 7–3: Test Difficulty, below, to determine the appropriate modifier. The difficulty modifier is applied to the governing Characteristic associated with the test.
 
+Table 7–1: Skill Tests
+
+<!-- table: ocr (image in the PDF; see data/ocr_tables) -->
+
+| Type of Skill | Effect on Skill Test |
+|---|---|
+| Untrained Basic Skill | Test at half Characteristic (round down) |
+| Untrained Advanced | Cannot perform a test with this Skill |
+| Trained Basic or Advanced | Skill Test at full Characteristic |
+| Mastered Basic or Advanced | Skill Test at full Characteristic +10 or +20 |
+
+Table 7–2: Characteristics Tests
+
+<!-- table: ocr (image in the PDF; see data/ocr_tables) -->
+
+| Characteristic | Example Tests |
+|---|---|
+| Weapon Skill | Make an attack with a melee weapon. |
+| Ballistic Skill | Make an attack with a ranged weapon. |
+| Strength | Break down a door, restrain a captive, push over a grox. |
+| Toughness | Resist poison or disease, tolerate temperature extremes, stave off hunger, resist mutation. |
+| Agility | Determine Initiative, maintain balance on a narrow surface, navigate treacherous terrain. |
+| Intelligence | Recall an important detail, identify a familiar face, solve a puzzle. |
+| Perception | Notice a hidden enemy, locate a secret door, gauge another person’s attitude. |
+| Willpower | Resist a Psychic Power, torture, or Fear. |
+| Fellowship | Make a good impression or inspire confidence. |
+
 <!-- page 205 -->
 
 #### EXAMPLE
@@ -6246,6 +6472,26 @@ Space Marines are unusual people, individuals with abilities, backgrounds, and e
 
 Fate Points allow a Battle-Brother to manipulate situations by mitigating bad results or turning a mishap into fortune. Among other things, this allows players to take more risks, which makes the game faster and far more exciting. A Battle- Brother has a limited pool of Fate Points, and when a Fate Point is spent, that pool is reduced by one. Spent Fate Points are restored at the beginning of the next gaming session, or possibly under special circumstances in the middle of a game session that the GM deems appropriate. A Fate Point can be used at any time, either on the character’s own Turn or in reaction to the action of another character. Spending a Fate Point is a Free Action. Spending one Fate Point allows a Space Marine to do one of the following: • Re-roll a failed test once. The results of the re-roll are final. • Gain a +10 bonus to a test. This must be chosen before dice are rolled. • Add an extra Degree of Success to a test. This may be chosen after dice are rolled. • Count as having rolled a 10 for Initiative. • Instantly remove 1d10 Damage (this cannot affect Critical Damage). • Instantly recover from being Stunned. • Enter Squad Mode without a Cohesion Test. • Gain a +1 bonus to your Rank for the benefits of a Solo Mode ability. • Remove one level of Fatigue.
 
+Table 7–3: Test Difficulty
+
+<!-- table: ocr (image in the PDF; see data/ocr_tables) -->
+
+| Difficulty | Test Modifier |
+|---|---|
+| Trivial | +60 |
+| Elementary | +50 |
+| Simple | +40 |
+| Easy | +30 |
+| Routine | +20 |
+| Ordinary | +10 |
+| Challenging | +0 |
+| Difficult | –10 |
+| Hard | –20 |
+| Very Hard | –30 |
+| Arduous | –40 |
+| Punishing | –50 |
+| Hellish | –60 |
+
 <!-- page 206 -->
 
 #### BURNING FATE
@@ -6269,6 +6515,44 @@ Terrain conditions affect how fast a character can cover ground during Narrative
 #### HURRYING
 
 A character can pick up the pace, moving up to double his movement in Narrative Time for a number of hours equal to his Toughness Bonus. At the end of this time, he must make a Challenging (+0) Toughness Test or take 1 level of Fatigue. In addition, a hurrying character is less likely to pay attention to his surroundings and thus suffers a –10 penalty to all Perception-based Tests. A character may push on, even with these penalties, but he must continue to make progressively more difficult Toughness Tests to avoid accumulating additional levels of Fatigue. He suffers a –10 penalty to his Toughness Test after the second time period, a –20 penalty after the third period, and so forth.
+
+Table 7–4: Structured Time Movement (Metres/Round)
+
+<!-- table: ocr (image in the PDF; see data/ocr_tables) -->
+
+| AB | Half Move | Full Move | Charge | Run |
+|---|---|---|---|---|
+| 0 | 1/2 | 1 | 2 | 3 |
+| 1 | 1 | 2 | 3 | 6 |
+| 2 | 2 | 4 | 6 | 12 |
+| 3 | 3 | 6 | 9 | 18 |
+| 4 | 4 | 8 | 12 | 24 |
+| 5 | 5 | 10 | 15 | 30 |
+| 6 | 6 | 12 | 18 | 36 |
+| 7 | 7 | 14 | 21 | 42 |
+| 8 | 8 | 16 | 24 | 48 |
+| 9 | 9 | 18 | 27 | 54 |
+| 10 | 10 | 20 | 30 | 60 |
+
+Table 7–5: Narrative Time Movement
+
+<!-- table: ocr (image in the PDF; see data/ocr_tables) -->
+
+| AB | Per Minute | Per Hour | Per Day† |
+|---|---|---|---|
+| 0 | 12m | 0.75km | 7km |
+| 1 | 24m | 1.5km | 15km |
+| 2 | 48m | 3km | 30km |
+| 3 | 72m | 4km | 40km |
+| 4 | 96m | 6km | 60km |
+| 5 | 120m | 7km | 70km |
+| 6 | 144m | 9km | 90km |
+| 7 | 168m | 10km | 100km |
+| 8 | 192m | 12km | 120km |
+| 9 | 216m | 13km | 130km |
+| 10 | 240m | 14km | 140km |
+
+† Assumes 10 hours of walking.
 
 <!-- page 207 -->
 
@@ -6299,6 +6583,23 @@ Many surfaces are beyond the means of ordinary characters to climb. A sheer clif
 #### ABSEILING
 
 A character can descend a sheer surface more quickly by abseiling. This requires some kind of climbing gear, such a drop harness, or at the very least some long rope. An abseiling character makes a Challenging (+0) Agility Test. On a success, he descends at a rate of 10 metres per Round. On a failure, he descent rate is only five metres per Round. Failure by two or more degrees requires to the character to make a Challenging (+0) Strength Test or lose his grip—if he is not wearing a drop harness, he falls.
+
+Table 7–6: Treacherous Environment Agility Modifiers
+
+<!-- table: ocr (image in the PDF; see data/ocr_tables) -->
+
+| Condition | Difficulty |
+|---|---|
+| Fog or Smoke | Ordinary (+10) |
+| Mud | Challenging (+0) |
+| Shallow Water | Challenging (+0) |
+| Darkness | Difficult (–10) |
+| Snow | Difficult (–10) |
+| Underbrush | Difficult (–10) |
+| Dense Crowds | Hard (–20) |
+| Zero Gravity | Hard (–20) |
+| Rubble | Hard (–20) |
+| Tremors | Hard (–20) |
 
 <!-- page 208 -->
 
@@ -6349,6 +6650,34 @@ A character’s Lifting Weight represents the maximum amount of weight he can pi
 #### PUSHING WEIGHT
 
 A character’s Pushing Weight represents the maximum amount of weight he can shove across a smooth surface, such as a metal floor. Difficult Terrain can make pushing objects much more difficult. Pushing a heavy object is treated as a Full Round Action. A character can attempt to push more than his usual limit by making a Challenging (+0) Strength Test. Each Degree of Success adds a +1 bonus to the sum of the character’s Strength Bonus and Toughness Bonus for the purpose of determining limits. If the test is failed by two degrees or more, the character suffers one level of Fatigue.
+
+Table 7–7: Carrying, Lifting & Pushing Weights
+
+<!-- table: ocr (image in the PDF; see data/ocr_tables) -->
+
+| Sum of SB and TB | Max Carrying Weight | Max Lifting Weight | Max Pushing Weight |
+|---|---|---|---|
+| 0 | 0.9kg | 2.25kg | 4.5kg |
+| 1 | 2.25kg | 4.5kg | 9kg |
+| 2 | 4.5kg | 9kg | 18kg |
+| 3 | 9kg | 18kg | 36kg |
+| 4 | 18kg | 36kg | 72kg |
+| 5 | 27kg | 54kg | 108kg |
+| 6 | 36kg | 72kg | 144kg |
+| 7 | 45kg | 90kg | 180kg |
+| 8 | 56kg | 112kg | 224kg |
+| 9 | 67kg | 134kg | 268kg |
+| 10 | 78kg | 156kg | 312kg |
+| 11 | 90kg | 180kg | 360kg |
+| 12 | 112kg | 224kg | 448kg |
+| 13 | 225kg | 450kg | 900kg |
+| 14 | 337kg | 674kg | 1,348kg |
+| 15 | 450kg | 900kg | 1,800kg |
+| 16 | 675kg | 1,350kg | 2,700kg |
+| 17 | 900kg | 1,800kg | 3,600kg |
+| 18 | 1,350kg | 2,700kg | 5,400kg |
+| 19 | 1,800kg | 3,600kg | 7,200kg |
+| 20 | 2,250kg | 4,500kg | 9,000kg |
 
 <!-- page 210 -->
 
@@ -6462,6 +6791,20 @@ Cohesion is not just used to activate Squad Mode abilities but can also be used 
 
 A potent Psychic Power is assaulting Palarius and his brothers, filling them with doubt and distrust. The GM decides that each Battle- Brother must pass a Cohesion Challenge to maintain Squad Mode. The Kill-team’s current Cohesion is 6, so Palarius and his brothers must roll 6 or less on 1d10 to pass the Cohesion Challenge.
 
+Table 7–8: Cohesion Modifiers
+
+<!-- table: ocr (image in the PDF; see data/ocr_tables) -->
+
+| Modifier | Cohesion Bonus |
+|---|---|
+| Rank 4+ | +1† |
+| Rank 6+ | +2† |
+| Command Skill | +1‡ |
+| Command Skill +10 | +2‡ |
+| Command Skill +20 | +3‡ |
+
+† Only the highest applies. ‡ Only the highest applies.
+
 <!-- page 214 -->
 
 ## Squad Mode and Solo Mode
@@ -6487,6 +6830,16 @@ To help keep track of which mode a Battle-Brother is in, as well as which mode a
 #### SUPPORT RANGE
 
 Squad Mode abilities can only be used when the character has his fellow Battle-Brothers nearby to aid him. The distance at which a Battle-Brother can affect other members of his Killteam with a Squad Mode ability is known as Support Range and is determined by a Battle-Brother’s Rank, as detailed on Table 7–9: Support Range, and should be recorded on his Status Mode sheet. Support Range is always measured from the Battle-Brother using the Squad Mode ability. Visual distance means that the Battle-Brothers must be able to see each other in order to be in Support Range. This visual
+
+Table 7–9: Support Range
+
+<!-- table: ocr (image in the PDF; see data/ocr_tables) -->
+
+| Rank | Support Range |
+|---|---|
+| 1–3 (Close) | Visual distance, no more than 30 metres away. |
+| 4–6 (Medium) | Vocal distance, no more than 60 metres away. |
+| 7–8 (Extended) | Vocal distance, no more than 120 metres away. |
 
 <!-- page 215 -->
 
@@ -6562,6 +6915,19 @@ Required Rank: 5 Effects: The Adeptus Astartes are as strong of mind as they are
 
 Required Rank: 3 Effects: A Space Marine’s physiology and his training give him an incredible tolerance to pain, injury, and wounds. Once per game session, a Battle-Brother may call upon his Renewed Vigour. This is a Free Action that can be done at the start of any of his Turns. For a number of Rounds equal to his Rank, he can ignore the effects of a single critical hit, such as Stunning, levels of Fatigue, or unconsciousness. Note, however, this does not allow the use of limbs that have been completely blown off or critical hits that result in death. Also, any new critical hit effects suffered during the Renewed Vigour affect the Battle-Brother as normal. Improvement: At Rank 5 the Renewed Vigour also restores a number of Wounds to the Battle-Brother equal to his Rank. At Rank 7 the Battle-Brother can ignore all of the critical hit effects he is currently suffering from for the duration of the ability.
 
+Table 7–10: Codex Solo Mode Abilities
+
+<!-- table: ocr (image in the PDF; see data/ocr_tables) -->
+
+| Name | Required Rank | Effects |
+|---|---|---|
+| Burst of Speed | 1 | Increases Movement |
+| Emperor’s Grace | 7 | Roll to recover spent Fate |
+| Extreme Endurance | 5 | Re-roll Toughness Tests |
+| Feat of Strength | 1 | Increase Strength Bonus |
+| Mental Fortress | 5 | Re-roll failed Willpower Tests |
+| Renewed Vigour | 3 | Ignore Critical Hit effects and restore Wounds |
+
 <!-- page 218 -->
 
 ## CHAPTER ABILITIES
@@ -6583,6 +6949,19 @@ Required Rank: 1 Effects: Dark Angels are stubborn in attack and intractable in 
 #### WOLF SENSES (SPACE WOLVES)
 
 Required Rank: 1 Effects: As part of the genetic gifts of their Primarch Leman Russ, the Space Wolves have almost preternatural senses that exceed even those of other Space Marines. Whenever a Battle-Brother of the Space Wolves Chapter is in Solo Mode he may re-roll any failed Perception-based Tests and counts as possessing the Dark Sight Trait. However, it is important to note that none of these bonuses apply if the Space Wolf is wearing a helmet for a sealed set of armour (e.g., Power Armour, Artificer Armour, or Terminator Armour).
+
+Table 7–11: Chapter Solo Mode Abilities
+
+<!-- table: ocr (image in the PDF; see data/ocr_tables) -->
+
+| Chapter | Name | Required Rank | Effects |
+|---|---|---|---|
+| Black Templars | Righteous Zeal | 1 | Bonuses to attack Daemons |
+| Blood Angels | Blood Frenzy | 1 | Bonuses in Melee Combat |
+| Dark Angels | Stoic Defence | 1 | Bonus Wounds if you don’t move |
+| Space Wolves | Wolf Senses | 1 | Re-roll failed Perception-based Tests |
+| Storm Wardens | Thunder’s Call | 1 | One enemy gains penalties to attack others |
+| Ultramarines | Favoured Son | 1 | Bonuses to Cohesion |
 
 <!-- page 219 -->
 
@@ -6686,6 +7065,19 @@ Action: Half Action Cost: 1 Sustained: Yes Effects: Kill-teams move with a deadl
 
 Action: Free Action Cost: 1 Sustained: No Effects: As small elite infantry squads, Kill-teams are well versed in the methods of dealing with large, hardened threats like armour and bunkers. When attacking such enemies, the squad will typically use some members to draw fire while the others dispatch it with heavy weapons or demo-packs. The Battle- Brother may nominate a member of the Kill-team armed with either a heavy weapon or an explosive (this could be himself) to initiate a Tank Buster manoeuvre as part of an Attack Action against an armoured vehicle or fortification. For every member of the Kill-team in Support Range, the nominated Battle-Brother may add either +5 to his Ballistic Skill to attack or move 2 metres closer to his target (if he is trying to plant a charge or grenade). Improvement: If the Battle-Brother is Rank 4 or more, the nominated Battle-Brother may add +10 to his Ballistic Skill or move 5 metres closer to his target for every member of the Kill-team in Support Range.
 
+Table 7–12: Codex Attack Patterns
+
+<!-- table: ocr (image in the PDF; see data/ocr_tables) -->
+
+| Name | Action | Cost | Sustained |
+|---|---|---|---|
+| Bolter Assault | Free | 3 | No |
+| Fire for Effect | Half | 2 | Yes |
+| Fire Support | Half | 1 | Yes |
+| Furious Charge | Free | 3 | No |
+| Squad Advance | Half | 1 | Yes |
+| Tank Buster | Free | 1 | No |
+
 <!-- page 223 -->
 
 ## CHAPTER ATTACK PATTERNS
@@ -6716,6 +7108,19 @@ Chapter: Storm Wardens Action: Reaction Cost: 2 Sustained: No Effects: The Storm
 
 Chapter: Ultramarines Action: Free Action Cost: 2 Sustained: Yes Effects: Of all the Chapters, the Ultramarines pride themselves as among the most loyal and bravest of all the Emperor’s chosen, a fact that they like to impress upon their fellow Battle- Brothers. While this power is in effect, all Battle-Brothers
 
+Table 7–13: Chapter Attack Patterns
+
+<!-- table: ocr (image in the PDF; see data/ocr_tables) -->
+
+| Chapter | Name | Action | Cost | Sustained |
+|---|---|---|---|---|
+| Black Templars | Holy Vengeance | Half | 2 | No |
+| Blood Angels | Fury of Sanguinius | Free | 3 | No |
+| Dark Angels | Sustained Suppression | Free | 2 | Yes |
+| Space Wolves | Tooth and Nail | Free | 2 | Yes |
+| Storm Wardens | Lightning Strike | Reaction | 2 | No |
+| Ultramarines | Lead by Example | Free | 2 | Yes |
+
 <!-- page 224 -->
 
 within Support Range of the Battle-Brother (including the Battle-Brother himself ) gain a bonus on all tests equal to the Battle-Brother’s Fellowship Bonus. In addition, each Round the Battle-Brother may single out one member of his Kill-team and grant that character a re-roll on any one test (this re-roll includes the bonus provided by his Fellowship). Improvement: If the Battle-Brother is Rank 4 or more, the bonus to tests increases to twice his Fellowship Bonus.
@@ -6744,6 +7149,19 @@ Action: Full Action Cost: 2 Sustained: No Effects: A Kill-team stands united and
 
 Action: Reaction Cost: 2 Sustained: No Effects: While a good formation covers all angles of attack, it also shields the squad from directed fire. This is especially true of Space Marines, who use their bulk and armour to shrug off hails of bullets, bolts, and beams. A Battle-Brother may use the Soak Fire ability whenever another member of his squad currently within his Support Range is hit by a Semi or Full Auto fire attack and would be eligible to make a Dodge Test to avoid the attack. These hits are then divided evenly between the original target, the Battle-Brother, and those supporting him, provided they would normally be eligible targets for the attack. Regardless of the number of Battle-Brothers soaking fire, the original target always takes at least one hit. Note that Battle- Brothers soaking fire cannot Dodge attacks allocated to them. Improvement: If the Battle-Brother is Rank 4 or more, both he and those supporting him may soak single-attack ranged weapons, such as a blast from a lascannon or a sniper’s bullet, dividing the Damage evenly between those involved.
 
+Table 7–14: Codex Defensive Stances
+
+<!-- table: ocr (image in the PDF; see data/ocr_tables) -->
+
+| Name | Action | Cost | Sustained |
+|---|---|---|---|
+| Dig In | Full | 3 | Yes |
+| Go to Ground | Reaction | 1 | No |
+| Regroup | Full | 2 | No |
+| Soak Fire | Reaction | 2 | No |
+| Strongpoint | Full | 3 | Yes |
+| Tactical Spacing | Full | 1 | Yes |
+
 <!-- page 225 -->
 
 #### STRONGPOINT
@@ -6765,6 +7183,19 @@ Chapter: Black Templars Action: Free Action Cost: 2 Sustained: Yes Effects: Blac
 #### FEEL NO PAIN
 
 Chapter: Blood Angels Action: Free Action Cost: 3 Sustained: No Effects: Blood Angels often fight on regardless of the damage dealt to them. Until the start of his next Turn, the Battle- Brother and those in Support Range of him use their training and the fiery will of the Blood Angel to ignore their wounds and focus on the attack, halving all Damage (round up) after reduction for Armour Points and Toughness Bonus. While using this ability, however, such is the Battle-Brothers’ rage that they may not use their Reactions to Parry or Dodge and must use an Action with the Attack subtype (see page 236). Improvement: If the Battle-Brother is Rank 5 or more, the restrictions on using Reactions to Parry or Dodge can be ignored.
+
+Table 7–15: Chapter Defensive Stances
+
+<!-- table: ocr (image in the PDF; see data/ocr_tables) -->
+
+| Chapter | Name | Action | Cost | Sustained |
+|---|---|---|---|---|
+| Black Templars | Armour of Faith | Free | 2 | Yes |
+| Blood Angels | Feel No Pain | Free | 3 | No |
+| Dark Angels | Immovable Defence | Full | 2 | Yes |
+| Space Wolves | Pack Tactics | Free | 2 | No |
+| Storm Wardens | Shield and Sword | Free | 2 | Yes |
+| Ultramarines | Rally Cry | Free | 0 | No |
 
 <!-- page 226 -->
 
@@ -6870,6 +7301,19 @@ Knowledge is power, and on the battlefield it can mean the difference between an
 
 As important as loyalty to the Chapter is loyalty to one’s comrades. Knowing they can be relied upon in combat to watch a Battle-Brother’s back and support his attacks is key to the squad’s strength and effectiveness. An Oath of Loyalty is a way of strengthening that faith within the squad and boosting a Battle-Brother’s own connection with his Kill-team. Prerequisite: Tactical Marine or Apothecary Effect: Those who take the Oath of Loyalty spend time with their Battle-Brothers to strengthen their camaraderie. A Killteam which takes this oath gains a +1 bonus on Cohesion Challenge rolls and their leader may add +10 to all tests to resist Cohesion damage. Squad Mode Abilities: Tactical Spacing, Regroup and Soak Fire.
 
+Table 7–16: Oaths
+
+<!-- table: ocr (image in the PDF; see data/ocr_tables) -->
+
+| Oath | Prerequisite | Benefit | Squad Mode Abilities |
+|---|---|---|---|
+| Oath of the Astartes | Tactical Marine, Assault Marine, or Devastator Marine | +2 Cohesion | Tactical Advance, Bolter Assault, Tactical Spacing |
+| Oath to the Emperor | Tactical Marine, Librarian, or Apothecary | +10 to Willpower Tests | Fire for Effect, Regroup, Strongpoint |
+| Oath of Glory | Tactical Marine or Assault Marine | +1 Renown per objective | Tactical Advance, Bolter Assault, Furious Charge |
+| Oath of Knowledge | Librarian or Apothecary | +10 to WS and BS vs. a chosen enemy or re-roll Psychic Phenomena | Go to Ground, Dig In, Strongpoint |
+| Oath of Loyalty | Tactical Marine or Apothecary | +10 to all Tests to resist Cohesion Damage, +1 to Cohesion Challenges | Tactical Spacing, Regoup, Soak Fire |
+| Oath of the Weapon | Devastator Marine or Techmarine | Ignore jams, re-roll tests to confirm Righteous Fury | Fire Support, Fire for Effect, Tank Buster |
+
 <!-- page 231 -->
 
 #### OATH OF THE WEAPON
@@ -6935,6 +7379,23 @@ As can often happen in the chaos of war, a forward unit can discover its supply 
 #### FRIENDLY FIRE
 
 During the Mission, the Kill-team is either mistaken for an enemy unit or finds itself in an area coming under Imperial saturation bombing. This attack can occur at any time during the Mission, usually from an unseen Imperial artillery unit in
+
+Table 7–17: Mission Complications
+
+<!-- table: ocr (image in the PDF; see data/ocr_tables) -->
+
+| Dice Roll | Complication |
+|---|---|
+| 1 | A Bad Beginning |
+| 2 | Bad Intelligence |
+| 3 | Cut Off |
+| 4 | Friendly Fire |
+| 5 | Logistical Failure |
+| 6 | Misdrop |
+| 7 | Race Against Time |
+| 8 | Rivalry |
+| 9 | They Knew We Were Coming... |
+| 10 | Unexpected Enemies |
 
 <!-- page 233 -->
 
@@ -7138,6 +7599,44 @@ if the character performs a Reaction before making his attack. Aiming can be use
 
 Type: Full Action Subtypes: Attack, Melee The character makes a furious melee attack at the expense of personal safety. He gains a +20 bonus to his next Weapon Skill Test, but he cannot Dodge or Parry until the start of his next Turn.
 
+Table 8–1: Combat Actions
+
+<!-- table: ocr (image in the PDF; see data/ocr_tables) -->
+
+| Action | Type | Subtype(s) | Description |
+|---|---|---|---|
+| Aim | Half/Full | Concentration | +10 bonus to hit as a Half Action or +20 to hit as a Full Action on the character’s next attack, or target a specific body location. |
+| All Out Attack | Full | Attack, Melee | +20 to WS, cannot Dodge or Parry. |
+| Brace Heavy Weapon | Half | Miscellaneous | Prepare to fire a heavy weapon. |
+| Called Shot | Full | Attack, Concentration, Melee or Ranged | Attack a specific location on the target with a –20 to WS or BS. |
+| Charge | Full | Attack, Melee, Movement | Must move 4 metres, +10 to WS. |
+| Defensive Stance | Full | Concentration, Melee | Gain an additional Reaction, opponents suffer –20 to WS. |
+| Delay | Half | Miscellaneous | Before character’s next Turn, he may take any Half Action. |
+| Disengage | Full | Movement | Break off from melee and move. |
+| Dodge | Reaction | Miscellaneous | Test Dodge to negate a hit. |
+| Feint | Half | Attack, Melee | Opposed WS Test, if character wins, his next attack cannot be Dodged or Parried. |
+| Focus Power | Varies | Concentration | Use a psychic power. |
+| Full Auto Burst | Full | Attack, Ranged | +20 to BS, additional hit for every Degree of Success. |
+| Grapple | Half/Full | Attack, Melee | Affect a Grappled opponent or escape from a Grapple. |
+| Guarded Attack | Full | Attack, Concentration, Melee | –10 WS, +10 to Parry and Dodge. |
+| Jump or Leap | Full | Movement | Jump vertically or leap horizontally. |
+| Knock-Down | Half | Attack, Melee | Try to knock an opponent to the ground. |
+| Manoeuvre | Half | Attack, Melee, Movement | Opposed WS Test, if character wins, move enemy 1 meter. |
+| Move | Half/Full | Movement | Move up to movement as a Half Action or twice movement as a Full Action. |
+| Multiple Attacks | Full | Attack, Melee or Ranged | Use Swift Attack or Lightning Attack Talents to make multiple attacks. |
+| Overwatch | Full | Attack, Concentration, Ranged | Shoot targets coming into a set kill zone, –20 to BS. |
+| Parry | Reaction | Melee | Test Weapon Skill to negate a hit. |
+| Ready | Half | Miscellaneous | Ready a weapon or item. |
+| Reload | Varies | Miscellaneous | Reload a ranged weapon. |
+| Run | Full | Movement | Move triple, enemies get –20 BS and +20 WS. |
+| Semi-Auto Burst | Full | Attack, Ranged | +10 to BS, additional hit for every two Degrees of Success. |
+| Stand/Mount | Half | Movement | Stand up or mount a riding beast or vehicle. |
+| Standard Attack | Half | Attack, Melee or Ranged | Make one melee or ranged attack. |
+| Stun | Full | Attack, Melee | Try to Stun an opponent. |
+| Suppressing Fire | Full | Attack, Ranged | Force opponents to take cover, –20 to BS. |
+| Tactical Advance | Full | Concentration, Movement | Move from cover to cover. |
+| Use A Skill | Varies | Miscellaneous | Character may use a Skill. |
+
 <!-- page 239 -->
 
 #### BRACE HEAVY WEAPON
@@ -7205,6 +7704,17 @@ Type: Full Action Subtype: Attack, Ranged The character hurls a roaring burst of
 Brother Tehoc fires a Full-Auto Burst with his storm bolter at a charging Chaos Space Marine. The storm bolter has a full-auto Rate of Fire of 4, so regardless of what else happens, Tehoc expends 4 rounds of ammo. Tehoc’s Ballistic Skill is 45, +20 for firing a Full-Auto Burst, for a modified total of 65. He rolls a 32 on his Ballistic Skill Test and succeeds with three Degrees of Success (65, 55, 45, 35). Tehoc scores one hit because he succeeded and three extra hits because of his three Degrees of Success. The first hit strikes the Chaos Space Marine’s left arm, which is determined by reversing his Ballistic Skill Test roll (32 becomes 23). Table 8–2: Multiple Hits is then consulted which indicates that the second hit also strikes the Traitor Marine’s arm, the third hit strikes his body, and the fourth strikes his head. Tehoc would then make four Damage rolls, one for each hit.
 
 If the weapon has the Scatter special quality and is fired with a Full-Auto Burst at Point Blank Range, any extra hits from Scatter and Full-Auto Burst are calculated separately and both applied.
+
+Table 8–2: Multiple Hits
+
+<!-- table: ocr (image in the PDF; see data/ocr_tables) -->
+
+| First Hit | Second Hit | Third Hit | Fourth Hit |
+|---|---|---|---|
+| Head | Head | Arm | Body |
+| Arm | Arm | Body | Head |
+| Body | Body | Arm | Head |
+| Leg | Leg | Body | Arm |
 
 <!-- page 241 -->
 
@@ -7386,6 +7896,19 @@ Helgath’s Ballistic Skill Test to hit the giant squig resulted in a percentile
 
 After the hit location has been determined, the attacker determines the Damage dealt by his attack. Each weapon has a Damage listing, which is usually a die roll, plus or minus
 
+Table 8–3: Hit Locations
+
+<!-- table: ocr (image in the PDF; see data/ocr_tables) -->
+
+| Roll | Location |
+|---|---|
+| 01–10 | Head |
+| 11–20 | Right Arm |
+| 21–30 | Left Arm |
+| 31–70 | Body |
+| 71–85 | Right Leg |
+| 86–00 | Left Leg |
+
 <!-- page 246 -->
 
 a number. Roll the appropriate die and apply any indicated modifiers. Finally, if the attack involved a melee weapon, add the attacker’s Strength Bonus. The result is the Damage total. For all attack rolls, count the Degrees of Success. The number of Degrees of Success is the minimum amount of Damage that attack will inflict on a single dice. If the attack inflicts more than one dice of Damage, the player may apply the Degrees of Success from the attack roll as the minimum result to one dice of his choice. If a natural 10 is rolled on any Damage die, there is a chance of Righteous Fury.
@@ -7467,6 +7990,32 @@ Ballistic Skill Tests made to hit a target engaged in melee combat are Hard (–
 #### EXTREME RANGE
 
 Targets that are at a distance of more than three times the range of a character’s weapon are at Extreme Range. Ballistic Skill Tests made to hit targets at Extreme Range are Very Hard (–30).
+
+Table 8–4: Combat Difficulty Summary
+
+<!-- table: ocr (image in the PDF; see data/ocr_tables) -->
+
+| Difficulty | Skill Modifier | Example |
+|---|---|---|
+| Easy | +30 | Attacking a Surprised or Unaware target. Shooting a Massive target. Shooting a target at Point Blank Range. |
+| Routine | +20 | Melee attacks against a foe who is outnumbered three to one or more. Attacking a Stunned opponent. Shooting an Enormous target. |
+| Ordinary | +10 | Melee attacks against a foe who is outnumbered two to one. Attacking a Prone opponent with a melee weapon. Attacking from higher ground. Shooting a Hulking target. Shooting a target at Short Range. |
+| Challenging | +0 | A Standard Attack. |
+| Difficult | –10 | Any test whilst Fatigued. Attacking or Dodging whilst in the mud or heavy rain. Shooting a target at Long Range. Shooting a Prone target. Shooting a Scrawny target. |
+| Hard | –20 | Shooting into melee combat. Dodging whilst Prone. Making an unarmed attack against an armed opponent. Melee attacks in darkness. Shooting at a target in fog, mist or shadow. Shooting a Puny target. Using a weapon without the correct Talent. |
+| Very Hard | –30 | Attacking or Dodging in deep snow. Firing a heavy weapon that has not been Braced. Shooting a Minuscule target. Shooting a target at Extreme range. Shooting at a completely concealed target. Shooting at a target in darkness. |
+
+Table 8–5: Cover Examples
+
+<!-- table: ocr (image in the PDF; see data/ocr_tables) -->
+
+| Cover Type | Armour Points |
+|---|---|
+| Armour-glas, Generatoria Pipes, thin metal | 4 |
+| Flakboard, storage crate, sandbags, ice | 8 |
+| Cogitator Bank, Stasis Pod | 12 |
+| Rockcrete, hatchway, thick iron, stone | 16 |
+| Armaplas, bulkhead, Plasteel | 32 |
 
 <!-- page 249 -->
 
@@ -7558,6 +8107,23 @@ Such is the capricious whim of the 41st Millennium that many of the ranged weapo
 
 Weapon Skill and Ballistic Skill Tests made to attack whilst enduring harsh weather or unnatural conditions, such as heavy rain, an ash storm, or knee-deep in waves of fungus are considered Hard (–20).
 
+Table 8–6: Target Size Modifiers
+
+<!-- table: ocr (image in the PDF; see data/ocr_tables) -->
+
+| Size | Modifier |
+|---|---|
+| Minuscule (autoquill, knife) | –30 |
+| Puny (bolt pistol, servo-skull) | –20 |
+| Scrawny (Gretchin, Human child) | –10 |
+| Average (Human, Eldar) | 0 |
+| Hulking (Ork Nob, Armoured Space Marine) | +10 |
+| Enormous (Sentinel Walker, Krootox) | +20 |
+| Massive (Battle Tank, Greater Daemon) | +30 |
+| Immense (Land Raider, Great Knarloc) | +40 |
+| Monumental (Squiggoth, Baneblade) | +50 |
+| Titanic (Reaver Battle Titan, Ordinatus War Machine) | +60 |
+
 <!-- page 251 -->
 
 ## INJURY
@@ -7617,6 +8183,22 @@ Some Psychic Powers, poisons, diseases, and other hazards circumvent a character
 #### REMOVING CHARACTERISTIC DAMAGE
 
 Unless otherwise specified, Characteristic Damage is never permanent. A character automatically recovers one point of Characteristic Damage each hour, regardless of his activity level. The GM may allow certain types of medical attention to remove Characteristic Damage at a faster rate.
+
+Table 8–7: Effects of Zero Characteristic Score
+
+<!-- table: ocr (image in the PDF; see data/ocr_tables) -->
+
+| Characteristic | Effect |
+|---|---|
+| Zero Weapon Skill | The character may not make tests based on this Characteristic. |
+| Zero Ballistic Skill | The character may not make tests based on this Characteristic. |
+| Zero Strength | The character collapses into unconsciousness. |
+| Zero Toughness | The character dies. |
+| Zero Agility | The character is paralysed, helpless, and can take no Actions. |
+| Zero Intelligence | The character slips into a dreamless coma and is treated as helpless. |
+| Zero Perception | The character is bereft of his senses and suffers a –30 penalty to all Tests (except Toughness) until he recovers. |
+| Zero Willpower | The character collapses into a nightmare-filled sleep. When he awakens, he gains 1 Insanity Point. |
+| Zero Fellowship | The character withdraws into a catatonic state. He may not speak or take Tests based on this Characteristic. |
 
 <!-- page 253 -->
 
@@ -8198,6 +8780,33 @@ It is also possible that the Game Master may reward players with a permanent Fat
 
 Most rewards are awarded at the end of a game session, when the GM can tally up the PCs’ achievements for that session. If he likes, however, the GM may wish to wait until the start of the next game session to hand out rewards, using the time between games to work out what the PCs have accomplished. Some rewards might be handed out during play as they are earned, granting the players an immediate bonus.
 
+Table 9–1: Encounter Difficulty
+
+<!-- table: ocr (image in the PDF; see data/ocr_tables) -->
+
+| Difficulty | XP Award |
+|---|---|
+| Easy | 50 |
+| Routine | 70 |
+| Ordinary | 100 |
+| Average | 130 |
+| Challenging | 170 |
+| Hard | 200 |
+| Very Hard | 250 |
+
+Table 9–2: Detailed Experience for Missions
+
+<!-- table: ocr (image in the PDF; see data/ocr_tables) -->
+
+| Objective/Difficulty | XP Award |
+|---|---|
+| Each Primary Objective | 300 |
+| Each Secondary Objective | 150 |
+| Each Tertiary Objective | 50 |
+| Each Veteran Objective | 100 |
+| Each Skilled Objective | 50 |
+| Each Novice Objective | 25 |
+
 <!-- page 272 -->
 
 #### HEROIC SACRIFICE AND HARVESTING GENE-SEEDS
@@ -8249,6 +8858,29 @@ The final part of creating a mission is to set its Requisition total. This is th
 #### POOLING REQUISITION
 
 Requisition is divided among each Battle-Brother equally, but it also reflects the Kill-team’s total available resources and can be shared out among the group as they see fit. Should the players choose, they may pool their Requisition and purchase equipment collectively. This stock of gear may then be divided up using whatever method they choose.
+
+Table 9–3: Setting Kill Markers
+
+<!-- table: ocr (image in the PDF; see data/ocr_tables) -->
+
+| Objective Difficulty | Kill Markers |
+|---|---|
+| Novice | 25 |
+| Skilled | 50 |
+| Veteran | 100 |
+
+Table 9–4: Setting Requisition
+
+<!-- table: ocr (image in the PDF; see data/ocr_tables) -->
+
+| Objective/Difficulty | Requisition |
+|---|---|
+| Each Primary Objective | +20 |
+| Each Secondary Objective | +15 |
+| Each Tertiary Objective | +5 |
+| Each Veteran Objective | +10 |
+| Each Skilled Objective | +5 |
+| Each Novice Objective | +1 |
 
 <!-- page 275 -->
 
@@ -8330,6 +8962,20 @@ The 41st millennium is a dark and terrible place where mankind’s billions inha
 
 Insanity Points (IP) and Corruption Points (CP) are Characteristics that characters gain during play. Both of these scores begin at 0 when a player starts and increase over time as damage is done to a character’s state of mind (IP) and the purity of his soul (CP). The higher these scores, the more tainted, damaged and debilitated a character becomes, and should either of these scores ever reach 100, the character is either slain by his own Battle- Brothers for his own good or falls from grace and becomes an enemy of the Imperium. In either case, he can no longer serve the Deathwatch and is lost in the eyes of the Emperor and must be retired from play. For a Space Marine, this number is known as the Purity Threshold.
 
+Table 9–5: Dispositions by Skill
+
+<!-- table: ocr (image in the PDF; see data/ocr_tables) -->
+
+| Difficulty | Modifier | Charm | Command | Deceive | Intimidate |
+|---|---|---|---|---|---|
+| Easy | +30 | Infatuated | Fanatical | Gullible | Terrified |
+| Routine | +20 | Affectionate | Devoted | Trusting | Frightened |
+| Ordinary | +10 | Favourable | Loyal | Accepting | Startled |
+| Challenging | +0 | Indifferent | Indifferent | Indifferent | Indifferent |
+| Difficult | –10 | Disdainful | Resentful | Suspicious | Brave |
+| Hard | –20 | Contemptuous | Disloyal | Sceptical | Courageous |
+| Very Hard | –30 | Disgusted | Mutinous | Disbelieving | Foolhardy |
+
 <!-- page 278 -->
 
 ## FEAR
@@ -8341,6 +8987,37 @@ Fear comes into effect when a person faces unnatural horrors and mind-bending fo
 Space Marines do not deal with Fear as do other men. They are only marginally affected by fearsome foes and then only by those of truly mind-breaking terror. The Fear rules presented in this section are intended to be used either on the players’ allies (such as Imperial agents or citizens) or on their foes (it is quite possible for the Battle-Brothers to cause Fear themselves). For a Battle-Brother, Fear has the following effects, and then only when in the presence of Fear-causing foes: • When facing a Fear causing foe a Battle-Brother must fight both its physical form as well as the horrifying nature of its presence. This additional effort imposes a –10 penalty to Willpower Tests if he is in Solo Mode for each Degree of Fear the creature possesses (see below). If the Battle-Brother is in Squad Mode, the Kill-team suffers a point of Cohesion Damage for every Degree of
 
 Fear the creature possesses unless the Kill-team Leader passes a Willpower Test (with the appropriate modifiers, see below). When facing multiple Fear-causing foes, the Battle-Brother only counts the highest (or most fearsome) source each Round. Unless otherwise stated, Cohesion Damage from Fear only occurs once per encounter with the Fear-causing creature. • When facing a Horde (see page 359) of Fear-causing creatures, count their Degree of Fear as one higher than it actually is. For example, a Horde of Fear (1) Disturbing creatures counts as Fear (2) Frightening creatures. In all other respects, Fear does not apply to Battle-Brothers, and they may even find its effects hard to understand in their allies, as it is truly an alien emotion to them.
+
+Table 9–6: Fear Test Difficulties
+
+<!-- table: ocr (image in the PDF; see data/ocr_tables) -->
+
+| Degree of Fear | Test Modifier |
+|---|---|
+| Fear (1) Disturbing | 0 |
+| Fear (2) Frightening | –10 |
+| Fear (3) Horrifying | –20 |
+| Fear (4) Terrifying | –30 |
+
+Table 9–7: The Shock Table
+
+<!-- table: ocr (image in the PDF; see data/ocr_tables) -->
+
+| Roll | Result |
+|---|---|
+| 01–20 | The character is badly startled. He may only take a single Half Action during his next Turn, but afterward he may act normally. |
+| 21–40 | Fear grips the character and he begins to shake and tremble. He is at a –10 penalty on all tests for the rest of the encounter unless he can recover his wits (see Shock and Snapping Out of it, page 278). |
+| 41–60 | Reeling with shock, the character backs away from the thing that confronts him. The character cannot willingly approach the object of his Fear, but may otherwise act normally, with a –10 penalty on all tests until the end of the encounter. |
+| 61–80 | The character is frozen by terror. He may take no Actions until he snaps out of it. After snapping out of it, the character makes all tests with a –10 penalty for the rest of the encounter. |
+| 81–100 | Panic grips the character. He must flee the source of his fear, if able, as fast as he can, and if prevented from doing so may only take Half Actions and is at a –20 penalty to all tests. Once away from the danger, he must successfully Snap Out of It to regain control. |
+| 101–120 | Fainting dead away, the character keels over and remains unconscious for 1d5 Rounds. Once he regains consciousness, he is still shaken and takes all tests with a –10 penalty until the end of the encounter. |
+| 121–130 | Totally overcome, the character screams and vomits uncontrollably for 1d5 Rounds. During this time, he may do nothing and drops anything he is holding. Afterward, until the end of the encounter, the character may only take a single Half Action each Turn until he can rest. |
+| 131–140 | The character laughs hysterically and randomly attacks anything near him in a manic frenzy, firing wildly or using whatever weapon he has in hand. This effect lasts until the character Snaps Out of It, or until he is knocked unconscious. |
+| 141–160 | The creature crumples to the ground for 1d5+1 Rounds sobbing, babbling, and tearing at his own flesh, and may do nothing. Even after he returns to his senses, he is a complete mess and suffers a –20 penalty on all tests until the end of the encounter. |
+| 161–170 | The character’s mind snaps and he become catatonic for 1d5 hours and may not be roused. |
+| 171+ | The character is so over come with fear that his heart stops. He must make a Challenging (+0) Toughness or die. If successful, he falls catatonic for 1d5 hours as above. |
+
+Roll a d100 and add +10 for every Degree of Failure.
 
 <!-- page 279 -->
 
@@ -8367,6 +9044,18 @@ Even the hardened mind of a Space Marine is not immune to the worst horrors of t
 #### INSANITY POINTS
 
 While Battle-Brothers are not at risk of gaining Insanity Points as a result of failed Fear Tests, many sources of Insanity still affect them. This could include encounters with warp spawn or places where reality is tainted by the touch of the warp (both of which usually also inflict Corruption Points). It could also include acts of betrayal by fellow Battle-Brothers or trusted allies, or exposure to dangerous alien devices or schools of thought. Certain Psychic Powers or unusual attacks may also deal Insanity Points to the characters. Ultimately, however, it falls to the GM to decide when an event or encounter is worthy of inflicting Insanity Points. As a rule, only the most terrible of sights or outcomes warrant more than a few points. How many Insanity Points a character has determines when he is required to make tests to avoid or gain Battle Traumas and when he suffers from his Primarch’s Curse.
+
+Table 9–8: The Insanity Track
+
+<!-- table: ocr (image in the PDF; see data/ocr_tables) -->
+
+| Insanity Points | Trauma Modifier | Effect |
+|---|---|---|
+| 0–30 | +0 | — |
+| 31–60 | –10 | Primarch’s Curse Level 1 |
+| 61–90 | –20 | Primarch’s Curse Level 2 |
+| 91–99 | –30 | Primarch’s Curse Level 3 |
+| 100+ | — | Character removed from play |
 
 <!-- page 280 -->
 
@@ -8395,6 +9084,18 @@ While Space Marines begin their life as men, the implantation of their Chapter�
 #### ENDLESS REDEMPTION
 
 Some Battle-Brothers feel the weight of the Imperium on their shoulders and consider themselves solely responsible for the preservation and protection of the Emperor’s domain. This is where the lines of duty and fanaticism can become blurred, and the reality of battle becomes mired in the individual’s personal zeal. This is known as the endless redemption, a sin of duty carried by the Battle-Brother that can never be repaid regardless of the amount of glory or blood laid at its feet. The Battle-Brother is driven by duty and must not fail at all costs. When undertaking a Mission, he must attempt to complete (or push his Kill-team to complete) all Objectives regardless of cost and danger. In extreme circumstances the GM may allow the character a Challenging (+0) Willpower Test to resist this duty and retreat if attempting an Objective would mean almost certain death.
+
+Table 9–9: Battle Trauma
+
+<!-- table: ocr (image in the PDF; see data/ocr_tables) -->
+
+| Roll | Battle Trauma |
+|---|---|
+| 1–2 | Battle Rage |
+| 3–4 | Ear of the Emperor |
+| 5–6 | Ancestral Spirits |
+| 7–8 | Righteous Contempt |
+| 9–0 | Endless Redemption |
 
 <!-- page 281 -->
 
@@ -10135,6 +10836,17 @@ When fighting against a Horde in Melee, a Space Marine inflicts one hit for ever
 #### Blast Weapons
 
 A Blast weapon that hits a Horde hits a number of times equal to its Blast value. So a grenade with Blast (4) will automatically hit four times if successfully lobbed into the Horde.
+
+Table 13–1: Example Horde Magnitudes
+
+<!-- table: ocr (image in the PDF; see data/ocr_tables) -->
+
+| Magnitude | Descriptive Size and Equivalent | To Hit Modifier |
+|---|---|---|
+| 30 | A mob | Massive (+30) |
+| 60 | A thronged phalanx | Immense (+40) |
+| 90 | A massed assault | Monumental (+50) |
+| 120+ | A serried tide of foes | Titanic (+60) |
 
 <!-- page 361 -->
 

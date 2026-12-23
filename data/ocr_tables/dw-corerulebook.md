@@ -2,6 +2,50 @@
 
 OCR of tables drawn as images in the PDF (scripts/ocr_image_pages.py, scripts/ocr_tables.py). Generated: correct a misread in FIXES in scripts/ocr_tables.py, not here.
 
+## p11 | Table A–1: Percentage Roll Examples
+
+| “Tens” Die | “Ones” Die | Result |
+|---|---|---|
+| 7 | 3 | 73 |
+| 3 | 7 | 37 |
+| 2 | 0 | 20 |
+| 0 | 2 | 2 |
+| 0 | 0 | 100 |
+
+## p27 | Table 1–1: Specialities
+
+| Speciality | Description | Page | Restrictions |
+|---|---|---|---|
+| Deathwatch Apothecary | Medical experts and healers | 68 | Space Wolves |
+| Deathwatch Assault Marine | Fierce hand-to-hand combatants | 72 | — |
+| Deathwatch Devastator Marine | Masters of heavy weapons | 76 | Black Templars |
+| Deathwatch Librarian | Powerful battle-psykers | 80 | Black Templars |
+| Deathwatch Tactical Marine | Well-rounded leaders and warriors | 84 | — |
+| Deathwatch Techmarine | Bionically-enhanced masters of machinery | 88 | — |
+
+## p28 | Table 1–2: Fate Points
+
+| Dice Result | Fate Points |
+|---|---|
+| 1–7 | 3 Fate Points |
+| 8–9 | 4 Fate Points |
+| 10 | 5 Fate Points |
+
+## p28 | Table 1–3: Movement in Metres per Round
+
+| Ag Bonus | Half Move | Full Move | Charge | Run |
+|---|---|---|---|---|
+| 1 | 1 | 2 | 3 | 6 |
+| 2 | 2 | 4 | 6 | 12 |
+| 3 | 3 | 6 | 9 | 18 |
+| 4 | 4 | 8 | 12 | 24 |
+| 5 | 5 | 10 | 15 | 30 |
+| 6 | 6 | 12 | 18 | 36 |
+| 7 | 7 | 14 | 21 | 42 |
+| 8 | 8 | 16 | 24 | 48 |
+| 9 | 9 | 18 | 27 | 54 |
+| 10 | 10 | 20 | 30 | 60 |
+
 ## p30 | Table 1–4: Black Templars Pasts
 
 | 1d5 Result | Past Experiences |
@@ -61,6 +105,49 @@ OCR of tables drawn as images in the PDF (scripts/ocr_image_pages.py, scripts/oc
 | 3 | Endured the Waaagh!: You stood with your fellow Ultramarines against Waaagh! Gutshredda in the Forgoil system. Dozens of greenskin invaders died at your hands. |
 | 4 | Banner Bearer: You were once chosen to carry a standard, possibly a back banner for your squad or even the prestigious company banner. This selection was a great honour, and one not easily relinquished until you joined the Deathwatch. |
 | 5 | Scout Sergeant: For a time, you led a Scout squad in the Ultramarines Tenth Company. During this time, you mentored many young Scouts on their way to becoming full Battle-Brothers. |
+
+## p33 | Table 1–10: Example Demeanours
+
+| D10 Roll (Optional) | Name | Description |
+|---|---|---|
+| 1 | Calculating | The Space Marine’s mind is highly analytical, constantly aware of the pros and cons of any decisions he faces. |
+| 2 | Gregarious | The Space Marine is a charismatic and talkative sort, one who puts his Battle-Brothers and even normal humans at ease. |
+| 3 | Hot-Blooded | The Space Marine is quick to temper and aggressive in all things. |
+| 4 | Studious | The Space Marine values lore and learning, preferring to think his way through a problem. |
+| 5 | Taciturn | The Space Marine is a brooding individual, little given to conversation. |
+| 6 | Pious | The Space Marine cherishes faith in his Primarch and the Emperor above all. |
+| 7 | Stoic | No test of endurance is too much for this Space Marine. |
+| 8 | Scornful | Pity has no place in this Space Marine’s heart. |
+| 9 | Ambitious | This Space Marine’s gaze is ever-lifted towards his goal. |
+| 10 | Proud | Dignity and honour are important to this Space Marine. |
+
+## p35 | Table 1–11: Space Marine Names
+
+| 1d10 Roll | Black Templar | Blood Angel | Dark Angel | Space Wolf | Storm Warden | Ultramarine |
+|---|---|---|---|---|---|---|
+| 1 | Wilhelm | Zorael | Naaman | Logan | Lorgath | Marcus |
+| 2 | Sigismund | Cloten | Zahariel | Magni | Alistayr | Claudius |
+| 3 | Alyxander | Astramael | Astelan | Ivar | Bennit | Gannys |
+| 4 | Anselm | Bellerophon | Cadmus | Skif | Camerone | Varen |
+| 5 | Navarre | Metraen | Bethor | Skold | Kestyr | Quintus |
+| 6 | Bertram | Sepheran | Magron | Yngvar | Morgan | Scipio |
+| 7 | Gervhart | Donatos | Nemiel | Balmung | Kurro | Invictus |
+| 8 | Konrad | Rafen | Elyas | Hreidar | Angus | Lucian |
+| 9 | Raimer | Arkio | Makradon | Haakon | Kenshen | Pasanius |
+| 10 | Khordel | Leonatos | Calibos | Erik | Ramsay | Uriel |
+
+## p59 | Table 2–2: Ranks
+
+| Rank | XP Level |
+|---|---|
+| 1 | 13,000–16,999 |
+| 2 | 17,000–20,999 |
+| 3 | 21,000–24,999 |
+| 4 | 25,000–29,999 |
+| 5 | 30,000–34,999 |
+| 6 | 35,000–39,999 |
+| 7 | 40,000–44,999 |
+| 8 | 45,000–49,999 |
 
 ## p61 | Rank 1 General Space Marine Advances
 
@@ -915,6 +1002,24 @@ OCR of tables drawn as images in the PDF (scripts/ocr_image_pages.py, scripts/oc
 
 † Denotes a Skill group.
 
+## p102 | Table 3–3: Scholastic Lore
+
+| Degrees of Success | Result |
+|---|---|
+| Standard Success | Reveals basic information known to scholars on the topic. |
+| One | Reveals uncommon information, known to few dedicated academics. |
+| Two | Reveals obscure information, known to only serious scholars. |
+| Three or more | Reveals extremely obscure information, known only to true experts in the field. |
+
+## p104 | Table 3–4: Psyniscience
+
+| Degrees of Success | Result |
+|---|---|
+| Standard Success | Awareness of warp disruption or number of entities present |
+| One | Approximate direction of the phenomena or creatures |
+| Two | Rough location of the warp creatures or beings affecting the Immaterium. |
+| Three or more | Exact position of the creatures or psykers present |
+
 ## p110 | Table 4–1: Talents
 
 | Talent Name | Prerequisite | Benefit |
@@ -1167,6 +1272,62 @@ OCR of tables drawn as images in the PDF (scripts/ocr_image_pages.py, scripts/oc
 | Warp Instability | Creature must deal damage if damaged, or be cast back into the Warp. |
 | Warp Weapons | Creature’s weapons ignore Armour. |
 
+## p135 | Table 4–4: Size
+
+| Size | Modifier | Concealment | Base Movement |
+|---|---|---|---|
+| Miniscule | –30 | +30 | Agility Bonus –3 |
+| Puny | –20 | +20 | Agility Bonus –2 |
+| Scrawny | –10 | +10 | Agility Bonus –1 |
+| Average | 0 | 0 | Agility Bonus |
+| Hulking | +10 | –10 | Agility Bonus +1 |
+| Enormous | +20 | –20 | Agility Bonus +2 |
+| Massive | +30 | –30 | Agility Bonus +3 |
+
+## p140 | Table 5–1: Availability and Requisition
+
+| Availability | Requisition Point Range |
+|---|---|
+| Ubiquitous | 1 |
+| Abundant | 2 |
+| Plentiful | 3 |
+| Common | 4–5 |
+| Average | 6–8 |
+| Scarce | 9–14 |
+| Rare | 15–20 |
+| Very Rare | 21–30 |
+| Extremely Rare | 31–50 |
+| Near Unique | 51–70 |
+| Unique | 71+ |
+
+## p141 | Table 5–2: Renown
+
+| Renown Rating | Renown Rank |
+|---|---|
+| 0–19 | Initiated: You have recently sworn your oaths of duty to the Deathwatch. |
+| 20–39 | Respected: You have proven your prowess repeatedly through bravery and blood. |
+| 40–59 | Distinguished: You have earned an impressive number of victories safeguarding humanity against its enemies. |
+| 60–79 | Famed: Your reputation precedes you, and your deeds are known to Battle-Brothers across the Reach. |
+| 80+ | Hero: Your name echoes to your Chapter and beyond as a paragon of strength and valour. |
+
+## p141 | Table 5–3: Craftsmanship and Requisition Costs
+
+| Craftsmanship Upgrade | Requisition Multiplier |
+|---|---|
+| Common to Exceptional | x 1.5 |
+| Exceptional to Master | x 1.5 |
+| Common to Master | x2 |
+
+## p144 | Table 5–4: Haywire Field Effects
+
+| Roll | Field Strength |
+|---|---|
+| 20 or less | Insignificant: There is no noticeable effect on nearby technology. |
+| 21–40 | Minor Disruption: All actions utilising technology, including firing Ranged weapons without the Primitive Quality, Tech-Use Tests, and any physical actions attempted while wearing power armour or employing cybernetics, suffer a –10 penalty. The Base Movement of anyone in power armour is reduced by 1. |
+| 41–60 | Major Disruption: All actions utilising technology, including firing Ranged weapons without the Primitive Quality, Tech-Use Tests, and any physical actions attempted while wearing power armour or employing cybernetics, suffer a –20 penalty. The Base Movement of anyone in power armour is reduced by 3. Melee weapons with technological components function as a Primitive weapon of the analogous type. |
+| 61–80 | Dead Zone: Technology within the affected area completely ceases to function. Power armour becomes Unpowered as per Table 5–13: Power Unit Critical Effects. Characters with cybernetic replacements to any internal organ(s) suffer one level of Fatigue each round they remain in the Dead Zone. Melee weapons with technological components function as a Primitive weapon of the analogous type. |
+| 81–100 | Prolonged Dead Zone: As Dead Zone. |
+
 ## p163 | Table 5–12: Power Armour History
 
 | Roll | Result |
@@ -1181,6 +1342,14 @@ OCR of tables drawn as images in the PDF (scripts/ocr_image_pages.py, scripts/oc
 | 8 | Lead from the front: All men need leaders, and all leaders need to be seen and heard to be effective. It is common for the leaders of the Adeptus Astartes to lead from the front, and such warriors have had the honour of bearing this armour into battle over the centuries. Its vox amplifiers ring like booming thunder, and its brilliant heraldry seems to blaze on the battlefield. Truly a sight to behold, there have been statues erected on a hundred worlds of the brave souls who wore this relic into battle and saw the day through to victory. Add +1 Cohesion to your Squad’s total (this bonus may stack with other armour with the same history). |
 | 9 | Bring Death from Afar: Borne into service amidst great sieges, this armour has become accustomed to the arduous duty of brandishing heavy weapons. Whether it is the continuous impacts that come with keeping a heavy bolter steadily firing on target, or the raw power required to withstand the ferocious effect of firing a plasma cannon, this armour never fails under stress. While wearing this armour, the wearer never suffers any penalties for moving and firing with a pistol-or basic-class weapon on semi-or fully automatic fire (see pages 239 and 242). Additionally, the wearer may count any heavy weapon he wields as a basic weapon for the purposes of moving and firing on semi-or fully-automatic fire. |
 | 10 | To forget is to forgive. Forget nothing: Each bearer of this armour has inscribed it with an oath of vengeance against those who have offended the Emperor in some way. Some inscriptions revile a single name, while some condemn entire races of Xenos or planetary populations. Each successive bearer considers it a matter of honour to exact the Emperor’s Vengeance upon the offender and considers it his solemn duty to put right as many of the wrongs as possible. Once the offender has been punished, his name is left as an example to others. Gain the Hatred (choose one) Talent. |
+
+## p179 | Table 5–21: Cybernetic Replacement Craftsmanship
+
+| Renown Rating | Craftsmanship |
+|---|---|
+| Initiate | Common: A high quality, rugged replacement that is functionally equivalent to the replaced body part. |
+| Respected, Distinguished | Exceptional: An advanced system that not only replaces the lost body part, but also possesses additional utility. |
+| Famed, Hero | Master-Crafted: The cybernetic has been crafted by master artisans. It is exceptionally functional and striking in design. |
 
 ## p188 | Table 6–1: Psychic Phenomena
 
@@ -1392,6 +1561,341 @@ OCR of tables drawn as images in the PDF (scripts/ocr_image_pages.py, scripts/oc
 | Paragon | 500 | — |
 | War Cry | 750 | WP 40+ |
 | Word of the Emperor | 1500 | Rank 3, WP 50+ |
+
+## p204 | Table 7–1: Skill Tests
+
+| Type of Skill | Effect on Skill Test |
+|---|---|
+| Untrained Basic Skill | Test at half Characteristic (round down) |
+| Untrained Advanced | Cannot perform a test with this Skill |
+| Trained Basic or Advanced | Skill Test at full Characteristic |
+| Mastered Basic or Advanced | Skill Test at full Characteristic +10 or +20 |
+
+## p204 | Table 7–2: Characteristics Tests
+
+| Characteristic | Example Tests |
+|---|---|
+| Weapon Skill | Make an attack with a melee weapon. |
+| Ballistic Skill | Make an attack with a ranged weapon. |
+| Strength | Break down a door, restrain a captive, push over a grox. |
+| Toughness | Resist poison or disease, tolerate temperature extremes, stave off hunger, resist mutation. |
+| Agility | Determine Initiative, maintain balance on a narrow surface, navigate treacherous terrain. |
+| Intelligence | Recall an important detail, identify a familiar face, solve a puzzle. |
+| Perception | Notice a hidden enemy, locate a secret door, gauge another person’s attitude. |
+| Willpower | Resist a Psychic Power, torture, or Fear. |
+| Fellowship | Make a good impression or inspire confidence. |
+
+## p205 | Table 7–3: Test Difficulty
+
+| Difficulty | Test Modifier |
+|---|---|
+| Trivial | +60 |
+| Elementary | +50 |
+| Simple | +40 |
+| Easy | +30 |
+| Routine | +20 |
+| Ordinary | +10 |
+| Challenging | +0 |
+| Difficult | –10 |
+| Hard | –20 |
+| Very Hard | –30 |
+| Arduous | –40 |
+| Punishing | –50 |
+| Hellish | –60 |
+
+## p206 | Table 7–4: Structured Time Movement (Metres/Round)
+
+| AB | Half Move | Full Move | Charge | Run |
+|---|---|---|---|---|
+| 0 | 1/2 | 1 | 2 | 3 |
+| 1 | 1 | 2 | 3 | 6 |
+| 2 | 2 | 4 | 6 | 12 |
+| 3 | 3 | 6 | 9 | 18 |
+| 4 | 4 | 8 | 12 | 24 |
+| 5 | 5 | 10 | 15 | 30 |
+| 6 | 6 | 12 | 18 | 36 |
+| 7 | 7 | 14 | 21 | 42 |
+| 8 | 8 | 16 | 24 | 48 |
+| 9 | 9 | 18 | 27 | 54 |
+| 10 | 10 | 20 | 30 | 60 |
+
+## p206 | Table 7–5: Narrative Time Movement
+
+| AB | Per Minute | Per Hour | Per Day† |
+|---|---|---|---|
+| 0 | 12m | 0.75km | 7km |
+| 1 | 24m | 1.5km | 15km |
+| 2 | 48m | 3km | 30km |
+| 3 | 72m | 4km | 40km |
+| 4 | 96m | 6km | 60km |
+| 5 | 120m | 7km | 70km |
+| 6 | 144m | 9km | 90km |
+| 7 | 168m | 10km | 100km |
+| 8 | 192m | 12km | 120km |
+| 9 | 216m | 13km | 130km |
+| 10 | 240m | 14km | 140km |
+
+† Assumes 10 hours of walking.
+
+## p207 | Table 7–6: Treacherous Environment Agility Modifiers
+
+| Condition | Difficulty |
+|---|---|
+| Fog or Smoke | Ordinary (+10) |
+| Mud | Challenging (+0) |
+| Shallow Water | Challenging (+0) |
+| Darkness | Difficult (–10) |
+| Snow | Difficult (–10) |
+| Underbrush | Difficult (–10) |
+| Dense Crowds | Hard (–20) |
+| Zero Gravity | Hard (–20) |
+| Rubble | Hard (–20) |
+| Tremors | Hard (–20) |
+
+## p209 | Table 7–7: Carrying, Lifting & Pushing Weights
+
+| Sum of SB and TB | Max Carrying Weight | Max Lifting Weight | Max Pushing Weight |
+|---|---|---|---|
+| 0 | 0.9kg | 2.25kg | 4.5kg |
+| 1 | 2.25kg | 4.5kg | 9kg |
+| 2 | 4.5kg | 9kg | 18kg |
+| 3 | 9kg | 18kg | 36kg |
+| 4 | 18kg | 36kg | 72kg |
+| 5 | 27kg | 54kg | 108kg |
+| 6 | 36kg | 72kg | 144kg |
+| 7 | 45kg | 90kg | 180kg |
+| 8 | 56kg | 112kg | 224kg |
+| 9 | 67kg | 134kg | 268kg |
+| 10 | 78kg | 156kg | 312kg |
+| 11 | 90kg | 180kg | 360kg |
+| 12 | 112kg | 224kg | 448kg |
+| 13 | 225kg | 450kg | 900kg |
+| 14 | 337kg | 674kg | 1,348kg |
+| 15 | 450kg | 900kg | 1,800kg |
+| 16 | 675kg | 1,350kg | 2,700kg |
+| 17 | 900kg | 1,800kg | 3,600kg |
+| 18 | 1,350kg | 2,700kg | 5,400kg |
+| 19 | 1,800kg | 3,600kg | 7,200kg |
+| 20 | 2,250kg | 4,500kg | 9,000kg |
+
+## p213 | Table 7–8: Cohesion Modifiers
+
+| Modifier | Cohesion Bonus |
+|---|---|
+| Rank 4+ | +1† |
+| Rank 6+ | +2† |
+| Command Skill | +1‡ |
+| Command Skill +10 | +2‡ |
+| Command Skill +20 | +3‡ |
+
+† Only the highest applies. ‡ Only the highest applies.
+
+## p214 | Table 7–9: Support Range
+
+| Rank | Support Range |
+|---|---|
+| 1–3 (Close) | Visual distance, no more than 30 metres away. |
+| 4–6 (Medium) | Vocal distance, no more than 60 metres away. |
+| 7–8 (Extended) | Vocal distance, no more than 120 metres away. |
+
+## p217 | Table 7–10: Codex Solo Mode Abilities
+
+| Name | Required Rank | Effects |
+|---|---|---|
+| Burst of Speed | 1 | Increases Movement |
+| Emperor’s Grace | 7 | Roll to recover spent Fate |
+| Extreme Endurance | 5 | Re-roll Toughness Tests |
+| Feat of Strength | 1 | Increase Strength Bonus |
+| Mental Fortress | 5 | Re-roll failed Willpower Tests |
+| Renewed Vigour | 3 | Ignore Critical Hit effects and restore Wounds |
+
+## p218 | Table 7–11: Chapter Solo Mode Abilities
+
+| Chapter | Name | Required Rank | Effects |
+|---|---|---|---|
+| Black Templars | Righteous Zeal | 1 | Bonuses to attack Daemons |
+| Blood Angels | Blood Frenzy | 1 | Bonuses in Melee Combat |
+| Dark Angels | Stoic Defence | 1 | Bonus Wounds if you don’t move |
+| Space Wolves | Wolf Senses | 1 | Re-roll failed Perception-based Tests |
+| Storm Wardens | Thunder’s Call | 1 | One enemy gains penalties to attack others |
+| Ultramarines | Favoured Son | 1 | Bonuses to Cohesion |
+
+## p222 | Table 7–12: Codex Attack Patterns
+
+| Name | Action | Cost | Sustained |
+|---|---|---|---|
+| Bolter Assault | Free | 3 | No |
+| Fire for Effect | Half | 2 | Yes |
+| Fire Support | Half | 1 | Yes |
+| Furious Charge | Free | 3 | No |
+| Squad Advance | Half | 1 | Yes |
+| Tank Buster | Free | 1 | No |
+
+## p223 | Table 7–13: Chapter Attack Patterns
+
+| Chapter | Name | Action | Cost | Sustained |
+|---|---|---|---|---|
+| Black Templars | Holy Vengeance | Half | 2 | No |
+| Blood Angels | Fury of Sanguinius | Free | 3 | No |
+| Dark Angels | Sustained Suppression | Free | 2 | Yes |
+| Space Wolves | Tooth and Nail | Free | 2 | Yes |
+| Storm Wardens | Lightning Strike | Reaction | 2 | No |
+| Ultramarines | Lead by Example | Free | 2 | Yes |
+
+## p224 | Table 7–14: Codex Defensive Stances
+
+| Name | Action | Cost | Sustained |
+|---|---|---|---|
+| Dig In | Full | 3 | Yes |
+| Go to Ground | Reaction | 1 | No |
+| Regroup | Full | 2 | No |
+| Soak Fire | Reaction | 2 | No |
+| Strongpoint | Full | 3 | Yes |
+| Tactical Spacing | Full | 1 | Yes |
+
+## p225 | Table 7–15: Chapter Defensive Stances
+
+| Chapter | Name | Action | Cost | Sustained |
+|---|---|---|---|---|
+| Black Templars | Armour of Faith | Free | 2 | Yes |
+| Blood Angels | Feel No Pain | Free | 3 | No |
+| Dark Angels | Immovable Defence | Full | 2 | Yes |
+| Space Wolves | Pack Tactics | Free | 2 | No |
+| Storm Wardens | Shield and Sword | Free | 2 | Yes |
+| Ultramarines | Rally Cry | Free | 0 | No |
+
+## p230 | Table 7–16: Oaths
+
+| Oath | Prerequisite | Benefit | Squad Mode Abilities |
+|---|---|---|---|
+| Oath of the Astartes | Tactical Marine, Assault Marine, or Devastator Marine | +2 Cohesion | Tactical Advance, Bolter Assault, Tactical Spacing |
+| Oath to the Emperor | Tactical Marine, Librarian, or Apothecary | +10 to Willpower Tests | Fire for Effect, Regroup, Strongpoint |
+| Oath of Glory | Tactical Marine or Assault Marine | +1 Renown per objective | Tactical Advance, Bolter Assault, Furious Charge |
+| Oath of Knowledge | Librarian or Apothecary | +10 to WS and BS vs. a chosen enemy or re-roll Psychic Phenomena | Go to Ground, Dig In, Strongpoint |
+| Oath of Loyalty | Tactical Marine or Apothecary | +10 to all Tests to resist Cohesion Damage, +1 to Cohesion Challenges | Tactical Spacing, Regoup, Soak Fire |
+| Oath of the Weapon | Devastator Marine or Techmarine | Ignore jams, re-roll tests to confirm Righteous Fury | Fire Support, Fire for Effect, Tank Buster |
+
+## p232 | Table 7–17: Mission Complications
+
+| Dice Roll | Complication |
+|---|---|
+| 1 | A Bad Beginning |
+| 2 | Bad Intelligence |
+| 3 | Cut Off |
+| 4 | Friendly Fire |
+| 5 | Logistical Failure |
+| 6 | Misdrop |
+| 7 | Race Against Time |
+| 8 | Rivalry |
+| 9 | They Knew We Were Coming... |
+| 10 | Unexpected Enemies |
+
+## p238 | Table 8–1: Combat Actions
+
+| Action | Type | Subtype(s) | Description |
+|---|---|---|---|
+| Aim | Half/Full | Concentration | +10 bonus to hit as a Half Action or +20 to hit as a Full Action on the character’s next attack, or target a specific body location. |
+| All Out Attack | Full | Attack, Melee | +20 to WS, cannot Dodge or Parry. |
+| Brace Heavy Weapon | Half | Miscellaneous | Prepare to fire a heavy weapon. |
+| Called Shot | Full | Attack, Concentration, Melee or Ranged | Attack a specific location on the target with a –20 to WS or BS. |
+| Charge | Full | Attack, Melee, Movement | Must move 4 metres, +10 to WS. |
+| Defensive Stance | Full | Concentration, Melee | Gain an additional Reaction, opponents suffer –20 to WS. |
+| Delay | Half | Miscellaneous | Before character’s next Turn, he may take any Half Action. |
+| Disengage | Full | Movement | Break off from melee and move. |
+| Dodge | Reaction | Miscellaneous | Test Dodge to negate a hit. |
+| Feint | Half | Attack, Melee | Opposed WS Test, if character wins, his next attack cannot be Dodged or Parried. |
+| Focus Power | Varies | Concentration | Use a psychic power. |
+| Full Auto Burst | Full | Attack, Ranged | +20 to BS, additional hit for every Degree of Success. |
+| Grapple | Half/Full | Attack, Melee | Affect a Grappled opponent or escape from a Grapple. |
+| Guarded Attack | Full | Attack, Concentration, Melee | –10 WS, +10 to Parry and Dodge. |
+| Jump or Leap | Full | Movement | Jump vertically or leap horizontally. |
+| Knock-Down | Half | Attack, Melee | Try to knock an opponent to the ground. |
+| Manoeuvre | Half | Attack, Melee, Movement | Opposed WS Test, if character wins, move enemy 1 meter. |
+| Move | Half/Full | Movement | Move up to movement as a Half Action or twice movement as a Full Action. |
+| Multiple Attacks | Full | Attack, Melee or Ranged | Use Swift Attack or Lightning Attack Talents to make multiple attacks. |
+| Overwatch | Full | Attack, Concentration, Ranged | Shoot targets coming into a set kill zone, –20 to BS. |
+| Parry | Reaction | Melee | Test Weapon Skill to negate a hit. |
+| Ready | Half | Miscellaneous | Ready a weapon or item. |
+| Reload | Varies | Miscellaneous | Reload a ranged weapon. |
+| Run | Full | Movement | Move triple, enemies get –20 BS and +20 WS. |
+| Semi-Auto Burst | Full | Attack, Ranged | +10 to BS, additional hit for every two Degrees of Success. |
+| Stand/Mount | Half | Movement | Stand up or mount a riding beast or vehicle. |
+| Standard Attack | Half | Attack, Melee or Ranged | Make one melee or ranged attack. |
+| Stun | Full | Attack, Melee | Try to Stun an opponent. |
+| Suppressing Fire | Full | Attack, Ranged | Force opponents to take cover, –20 to BS. |
+| Tactical Advance | Full | Concentration, Movement | Move from cover to cover. |
+| Use A Skill | Varies | Miscellaneous | Character may use a Skill. |
+
+## p240 | Table 8–2: Multiple Hits
+
+| First Hit | Second Hit | Third Hit | Fourth Hit |
+|---|---|---|---|
+| Head | Head | Arm | Body |
+| Arm | Arm | Body | Head |
+| Body | Body | Arm | Head |
+| Leg | Leg | Body | Arm |
+
+## p245 | Table 8–3: Hit Locations
+
+| Roll | Location |
+|---|---|
+| 01–10 | Head |
+| 11–20 | Right Arm |
+| 21–30 | Left Arm |
+| 31–70 | Body |
+| 71–85 | Right Leg |
+| 86–00 | Left Leg |
+
+## p248 | Table 8–4: Combat Difficulty Summary
+
+| Difficulty | Skill Modifier | Example |
+|---|---|---|
+| Easy | +30 | Attacking a Surprised or Unaware target. Shooting a Massive target. Shooting a target at Point Blank Range. |
+| Routine | +20 | Melee attacks against a foe who is outnumbered three to one or more. Attacking a Stunned opponent. Shooting an Enormous target. |
+| Ordinary | +10 | Melee attacks against a foe who is outnumbered two to one. Attacking a Prone opponent with a melee weapon. Attacking from higher ground. Shooting a Hulking target. Shooting a target at Short Range. |
+| Challenging | +0 | A Standard Attack. |
+| Difficult | –10 | Any test whilst Fatigued. Attacking or Dodging whilst in the mud or heavy rain. Shooting a target at Long Range. Shooting a Prone target. Shooting a Scrawny target. |
+| Hard | –20 | Shooting into melee combat. Dodging whilst Prone. Making an unarmed attack against an armed opponent. Melee attacks in darkness. Shooting at a target in fog, mist or shadow. Shooting a Puny target. Using a weapon without the correct Talent. |
+| Very Hard | –30 | Attacking or Dodging in deep snow. Firing a heavy weapon that has not been Braced. Shooting a Minuscule target. Shooting a target at Extreme range. Shooting at a completely concealed target. Shooting at a target in darkness. |
+
+## p248 | Table 8–5: Cover Examples
+
+| Cover Type | Armour Points |
+|---|---|
+| Armour-glas, Generatoria Pipes, thin metal | 4 |
+| Flakboard, storage crate, sandbags, ice | 8 |
+| Cogitator Bank, Stasis Pod | 12 |
+| Rockcrete, hatchway, thick iron, stone | 16 |
+| Armaplas, bulkhead, Plasteel | 32 |
+
+## p250 | Table 8–6: Target Size Modifiers
+
+| Size | Modifier |
+|---|---|
+| Minuscule (autoquill, knife) | –30 |
+| Puny (bolt pistol, servo-skull) | –20 |
+| Scrawny (Gretchin, Human child) | –10 |
+| Average (Human, Eldar) | 0 |
+| Hulking (Ork Nob, Armoured Space Marine) | +10 |
+| Enormous (Sentinel Walker, Krootox) | +20 |
+| Massive (Battle Tank, Greater Daemon) | +30 |
+| Immense (Land Raider, Great Knarloc) | +40 |
+| Monumental (Squiggoth, Baneblade) | +50 |
+| Titanic (Reaver Battle Titan, Ordinatus War Machine) | +60 |
+
+## p252 | Table 8–7: Effects of Zero Characteristic Score
+
+| Characteristic | Effect |
+|---|---|
+| Zero Weapon Skill | The character may not make tests based on this Characteristic. |
+| Zero Ballistic Skill | The character may not make tests based on this Characteristic. |
+| Zero Strength | The character collapses into unconsciousness. |
+| Zero Toughness | The character dies. |
+| Zero Agility | The character is paralysed, helpless, and can take no Actions. |
+| Zero Intelligence | The character slips into a dreamless coma and is treated as helpless. |
+| Zero Perception | The character is bereft of his senses and suffers a –30 penalty to all Tests (except Toughness) until he recovers. |
+| Zero Willpower | The character collapses into a nightmare-filled sleep. When he awakens, he gains 1 Insanity Point. |
+| Zero Fellowship | The character withdraws into a catatonic state. He may not speak or take Tests based on this Characteristic. |
 
 ## p253 | Table 8–8: Energy Critical Effects – Arm
 
@@ -1632,6 +2136,116 @@ OCR of tables drawn as images in the PDF (scripts/ocr_image_pages.py, scripts/oc
 | 8 | In a single bloody hack the leg is lopped off the target, spurting its vital fluids across the ground. The target must immediately make a Toughness Test or die from shock. On a success, the target is Stunned for 1d10 Rounds, takes 1d10 Fatigue and suffers Blood Loss. He now has only one leg. |
 | 9 | With a meaty chop, the leg comes away at the hip. The target pitches to the ground howling in agony, before dying moments later. |
 | 10+ | As above, except that the tide of blood is so intense that, for the remainder of the battle, anyone making a Run or Charge Action within six metres of the target this Turn must make a Challenging (+0) Agility Test or fall over. |
+
+## p271 | Table 9–1: Encounter Difficulty
+
+| Difficulty | XP Award |
+|---|---|
+| Easy | 50 |
+| Routine | 70 |
+| Ordinary | 100 |
+| Average | 130 |
+| Challenging | 170 |
+| Hard | 200 |
+| Very Hard | 250 |
+
+## p271 | Table 9–2: Detailed Experience for Missions
+
+| Objective/Difficulty | XP Award |
+|---|---|
+| Each Primary Objective | 300 |
+| Each Secondary Objective | 150 |
+| Each Tertiary Objective | 50 |
+| Each Veteran Objective | 100 |
+| Each Skilled Objective | 50 |
+| Each Novice Objective | 25 |
+
+## p274 | Table 9–3: Setting Kill Markers
+
+| Objective Difficulty | Kill Markers |
+|---|---|
+| Novice | 25 |
+| Skilled | 50 |
+| Veteran | 100 |
+
+## p274 | Table 9–4: Setting Requisition
+
+| Objective/Difficulty | Requisition |
+|---|---|
+| Each Primary Objective | +20 |
+| Each Secondary Objective | +15 |
+| Each Tertiary Objective | +5 |
+| Each Veteran Objective | +10 |
+| Each Skilled Objective | +5 |
+| Each Novice Objective | +1 |
+
+## p277 | Table 9–5: Dispositions by Skill
+
+| Difficulty | Modifier | Charm | Command | Deceive | Intimidate |
+|---|---|---|---|---|---|
+| Easy | +30 | Infatuated | Fanatical | Gullible | Terrified |
+| Routine | +20 | Affectionate | Devoted | Trusting | Frightened |
+| Ordinary | +10 | Favourable | Loyal | Accepting | Startled |
+| Challenging | +0 | Indifferent | Indifferent | Indifferent | Indifferent |
+| Difficult | –10 | Disdainful | Resentful | Suspicious | Brave |
+| Hard | –20 | Contemptuous | Disloyal | Sceptical | Courageous |
+| Very Hard | –30 | Disgusted | Mutinous | Disbelieving | Foolhardy |
+
+## p278 | Table 9–6: Fear Test Difficulties
+
+| Degree of Fear | Test Modifier |
+|---|---|
+| Fear (1) Disturbing | 0 |
+| Fear (2) Frightening | –10 |
+| Fear (3) Horrifying | –20 |
+| Fear (4) Terrifying | –30 |
+
+## p278 | Table 9–7: The Shock Table
+
+| Roll | Result |
+|---|---|
+| 01–20 | The character is badly startled. He may only take a single Half Action during his next Turn, but afterward he may act normally. |
+| 21–40 | Fear grips the character and he begins to shake and tremble. He is at a –10 penalty on all tests for the rest of the encounter unless he can recover his wits (see Shock and Snapping Out of it, page 278). |
+| 41–60 | Reeling with shock, the character backs away from the thing that confronts him. The character cannot willingly approach the object of his Fear, but may otherwise act normally, with a –10 penalty on all tests until the end of the encounter. |
+| 61–80 | The character is frozen by terror. He may take no Actions until he snaps out of it. After snapping out of it, the character makes all tests with a –10 penalty for the rest of the encounter. |
+| 81–100 | Panic grips the character. He must flee the source of his fear, if able, as fast as he can, and if prevented from doing so may only take Half Actions and is at a –20 penalty to all tests. Once away from the danger, he must successfully Snap Out of It to regain control. |
+| 101–120 | Fainting dead away, the character keels over and remains unconscious for 1d5 Rounds. Once he regains consciousness, he is still shaken and takes all tests with a –10 penalty until the end of the encounter. |
+| 121–130 | Totally overcome, the character screams and vomits uncontrollably for 1d5 Rounds. During this time, he may do nothing and drops anything he is holding. Afterward, until the end of the encounter, the character may only take a single Half Action each Turn until he can rest. |
+| 131–140 | The character laughs hysterically and randomly attacks anything near him in a manic frenzy, firing wildly or using whatever weapon he has in hand. This effect lasts until the character Snaps Out of It, or until he is knocked unconscious. |
+| 141–160 | The creature crumples to the ground for 1d5+1 Rounds sobbing, babbling, and tearing at his own flesh, and may do nothing. Even after he returns to his senses, he is a complete mess and suffers a –20 penalty on all tests until the end of the encounter. |
+| 161–170 | The character’s mind snaps and he become catatonic for 1d5 hours and may not be roused. |
+| 171+ | The character is so over come with fear that his heart stops. He must make a Challenging (+0) Toughness or die. If successful, he falls catatonic for 1d5 hours as above. |
+
+Roll a d100 and add +10 for every Degree of Failure.
+
+## p279 | Table 9–8: The Insanity Track
+
+| Insanity Points | Trauma Modifier | Effect |
+|---|---|---|
+| 0–30 | +0 | — |
+| 31–60 | –10 | Primarch’s Curse Level 1 |
+| 61–90 | –20 | Primarch’s Curse Level 2 |
+| 91–99 | –30 | Primarch’s Curse Level 3 |
+| 100+ | — | Character removed from play |
+
+## p280 | Table 9–9: Battle Trauma
+
+| Roll | Battle Trauma |
+|---|---|
+| 1–2 | Battle Rage |
+| 3–4 | Ear of the Emperor |
+| 5–6 | Ancestral Spirits |
+| 7–8 | Righteous Contempt |
+| 9–0 | Endless Redemption |
+
+## p360 | Table 13–1: Example Horde Magnitudes
+
+| Magnitude | Descriptive Size and Equivalent | To Hit Modifier |
+|---|---|---|
+| 30 | A mob | Massive (+30) |
+| 60 | A thronged phalanx | Immense (+40) |
+| 90 | A massed assault | Monumental (+50) |
+| 120+ | A serried tide of foes | Titanic (+60) |
 
 ## p367 | Table 13–2: Tau Weapons
 

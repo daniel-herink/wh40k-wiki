@@ -17,7 +17,8 @@ from pathlib import Path
 SUBS = [(r"(?<=[a-z])- (?=[A-Z]?[a-z])", "-"), (r"\+ (\d)", r"+\1"), (r"\b(WS|BS|WP|Ag|Int|Per|Fel|T|S)(\d\d)\b", r"\1 \2"), (r"'", "’"),
         (r"(?<=\d) ?[-–] ?(?=\d)", "–"), (r"\(-(\d)", r"(–\1"), (r"(?<= )-(?=\d)", "–"), (r"(?<=\d)d (?=\d)", "d")]
 # (page, wrong, right): misreads corrected against the page image
-FIXES = [(75, "006", "900"), (67, "Talented (Drive [Ground Vehicles]", "Talented (Drive [Ground Vehicles])"),
+FIXES = [(280, "0⁻6", "9-0"), (213, "+24", "+2†"), (213, "÷", "‡"), (223, "To aand", "Tooth and"), (33, "proud", "Proud"),
+         (207, "−", "-"), (75, "006", "900"), (67, "Talented (Drive [Ground Vehicles]", "Talented (Drive [Ground Vehicles])"),
          (189, "66-16", "91-99"),
          (193, "+6", "9+"), (132, "Blod Sadd Side", "Blood Soaked Tide"), (132, "TJoxic", "Toxic"),
          (192, "relative strength'", "relative strength")]
@@ -25,7 +26,9 @@ FIXES = [(75, "006", "900"), (67, "Talented (Drive [Ground Vehicles]", "Talented
 RETYPE = [(254, "add  ", "addition to losing his hair, he is blinded for 1d10 Rounds and takes 3 levels of Fatigue."),
           (259, "10", "10+")]
 # labels the OCR missed: page, height, left edge, text
-MISSED = [(163, 477, 99, "7")]
+MISSED = [(163, 477, 99, "7"), (206, 619, 48, "1"), (218, 316, 165, "1"), (218, 450, 165, "1"), (223, 176, 487, "2")]
+# tables whose row label stands beside the first line of its group, not its middle: heights where the rows start
+BANDS = {"Table 8–4: Combat Difficulty Summary": [72, 132, 212, 328, 340, 424, 542]}
 ADVANCE_PAGES = [61, 62, 63, 64, 65, 66, 67, 68, 71, 75, 79, 83, 84, 87, 91]
 LAST_LINE = {84: 372}   # a sidebar follows the last table on this page
 ADV = ["Advance", "Cost", "Type", "Prerequisites"]
@@ -70,6 +73,108 @@ SPECS = [
     (367, "Table 13–2: Tau Weapons", ["Name", "Class", "Range", "RoF", "Dam", "Pen", "Clip", "Rld", "Special"],
      656, 740, [98, 162, 227, 266, 305, 361, 399, 430, 462], 562, 0, ""),
 ]
+# rules tables; boxes that run over a column edge are split there
+RULES = [
+    (11, "Table A–1: Percentage Roll Examples", ["“Tens” Die", "“Ones” Die", "Result"],
+     672, 735, [98, 169, 240], 330, 0, ""),
+    (27, "Table 1–1: Specialities", ["Speciality", "Description", "Page", "Restrictions"],
+     566, 740, [346, 397, 476, 504], 600, 2, ""),
+    (28, "Table 1–2: Fate Points", ["Dice Result", "Fate Points"],
+     574, 618, [46, 153], 280, 0, ""),
+    (28, "Table 1–3: Movement in Metres per Round", ["Ag Bonus", "Half Move", "Full Move", "Charge", "Run"],
+     84, 210, [294, 344, 395, 444, 483], 570, 0, ""),
+    (33, "Table 1–10: Example Demeanours", ["D10 Roll (Optional)", "Name", "Description"],
+     386, 740, [346, 395, 448], 570, 0, ""),
+    (35, "Table 1–11: Space Marine Names", ["1d10 Roll", "Black Templar", "Blood Angel", "Dark Angel", "Space Wolf", "Storm Warden", "Ultramarine"],
+     280, 405, [98, 152, 221, 287, 352, 418, 484], 560, 0, ""),
+    (59, "Table 2–2: Ranks", ["Rank", "XP Level"],
+     72, 172, [98, 204], 330, 0, ""),
+    (102, "Table 3–3: Scholastic Lore", ["Degrees of Success", "Result"],
+     231, 335, [295, 381], 560, 0, ""),
+    (104, "Table 3–4: Psyniscience", ["Degrees of Success", "Result"],
+     383, 490, [295, 381], 560, 0, ""),
+    (135, "Table 4–4: Size", ["Size", "Modifier", "Concealment", "Base Movement"],
+     598, 668, [344, 383, 427, 488], 570, 0, ""),
+    (140, "Table 5–1: Availability and Requisition", ["Availability", "Requisition Point Range"],
+     386, 525, [46, 146], 280, 0, ""),
+    (141, "Table 5–2: Renown", ["Renown Rating", "Renown Rank"],
+     72, 240, [98, 173], 330, 0, ""),
+    (141, "Table 5–3: Craftsmanship and Requisition Costs", ["Craftsmanship Upgrade", "Requisition Multiplier"],
+     700, 740, [99, 250], 330, 0, ""),
+    (144, "Table 5–4: Haywire Field Effects", ["Roll", "Field Strength"],
+     588, 740, [46, 85], 520, 0, ""),
+    (179, "Table 5–21: Cybernetic Replacement Craftsmanship", ["Renown Rating", "Craftsmanship"],
+     84, 210, [346, 421], 565, 0, ""),
+    (204, "Table 7–1: Skill Tests", ["Type of Skill", "Effect on Skill Test"],
+     72, 170, [47, 153], 280, 0, ""),
+    (204, "Table 7–2: Characteristics Tests", ["Characteristic", "Example Tests"],
+     334, 530, [46, 110], 280, 0, ""),
+    (205, "Table 7–3: Test Difficulty", ["Difficulty", "Test Modifier"],
+     72, 232, [97, 204], 330, 0, ""),
+    (206, "Table 7–4: Structured Time Movement (Metres/Round)", ["AB", "Half Move", "Full Move", "Charge", "Run"],
+     600, 735, [48, 68, 120, 169, 213], 280, 1, ""),
+    (206, "Table 7–5: Narrative Time Movement", ["AB", "Per Minute", "Per Hour", "Per Day†"],
+     155, 290, [294, 347, 400, 454], 565, 0, "† Assumes 10 hours of walking."),
+    (207, "Table 7–6: Treacherous Environment Agility Modifiers", ["Condition", "Difficulty"],
+     613, 738, [98, 204], 330, 0, ""),
+    (209, "Table 7–7: Carrying, Lifting & Pushing Weights", ["Sum of SB and TB", "Max Carrying Weight", "Max Lifting Weight", "Max Pushing Weight"],
+     108, 368, [345, 399, 452, 506], 570, 0, ""),
+    (213, "Table 7–8: Cohesion Modifiers", ["Modifier", "Cohesion Bonus"],
+     72, 134, [98, 204], 330, 0, "† Only the highest applies. ‡ Only the highest applies."),
+    (214, "Table 7–9: Support Range", ["Rank", "Support Range"],
+     667, 740, [294, 402], 560, 0, ""),
+    (217, "Table 7–10: Codex Solo Mode Abilities", ["Name", "Required Rank", "Effects"],
+     218, 336, [98, 169, 220], 330, 0, ""),
+    (218, "Table 7–11: Chapter Solo Mode Abilities", ["Chapter", "Name", "Required Rank", "Effects"],
+     225, 462, [47, 105, 164, 211], 280, 0, ""),
+    (222, "Table 7–12: Codex Attack Patterns", ["Name", "Action", "Cost", "Sustained"],
+     72, 146, [294, 350, 405, 459], 560, 0, ""),
+    (223, "Table 7–13: Chapter Attack Patterns", ["Chapter", "Name", "Action", "Cost", "Sustained"],
+     72, 212, [346, 394, 447, 486, 512], 560, 2, ""),
+    (224, "Table 7–14: Codex Defensive Stances", ["Name", "Action", "Cost", "Sustained"],
+     372, 447, [46, 107, 161, 209], 280, 0, ""),
+    (225, "Table 7–15: Chapter Defensive Stances", ["Chapter", "Name", "Action", "Cost", "Sustained"],
+     156, 282, [346, 403, 447, 482, 511], 560, 2, ""),
+    (230, "Table 7–16: Oaths", ["Oath", "Prerequisite", "Benefit", "Squad Mode Abilities"],
+     576, 736, [46, 162, 278, 392], 560, 0, ""),
+    (232, "Table 7–17: Mission Complications", ["Dice Roll", "Complication"],
+     72, 196, [294, 341], 565, 0, ""),
+    (238, "Table 8–1: Combat Actions", ["Action", "Type", "Subtype(s)", "Description"],
+     72, 541, [46, 125, 168, 263], 560, 0, ""),
+    (240, "Table 8–2: Multiple Hits", ["First Hit", "Second Hit", "Third Hit", "Fourth Hit"],
+     686, 736, [46, 123, 200, 277], 340, 0, ""),
+    (245, "Table 8–3: Hit Locations", ["Roll", "Location"],
+     662, 737, [345, 452], 560, 0, ""),
+    (248, "Table 8–4: Combat Difficulty Summary", ["Difficulty", "Skill Modifier", "Example"],
+     72, 765, [47, 105, 157], 280, 1, ""),
+    (248, "Table 8–5: Cover Examples", ["Cover Type", "Armour Points"],
+     664, 736, [294, 439], 560, 1, ""),
+    (250, "Table 8–6: Target Size Modifiers", ["Size", "Modifier"],
+     601, 736, [47, 213], 280, 1, ""),
+    (252, "Table 8–7: Effects of Zero Characteristic Score", ["Characteristic", "Effect"],
+     84, 312, [294, 367], 565, 0, ""),
+    (271, "Table 9–1: Encounter Difficulty", ["Difficulty", "XP Award"],
+     72, 159, [345, 451], 560, 0, ""),
+    (271, "Table 9–2: Detailed Experience for Missions", ["Objective/Difficulty", "XP Award"],
+     662, 737, [346, 451], 560, 0, ""),
+    (274, "Table 9–3: Setting Kill Markers", ["Objective Difficulty", "Kill Markers"],
+     72, 110, [46, 153], 280, 0, ""),
+    (274, "Table 9–4: Setting Requisition", ["Objective/Difficulty", "Requisition"],
+     662, 737, [295, 401], 560, 0, ""),
+    (277, "Table 9–5: Dispositions by Skill", ["Difficulty", "Modifier", "Charm", "Command", "Deceive", "Intimidate"],
+     650, 737, [98, 150, 190, 281, 373, 465], 560, 0, ""),
+    (278, "Table 9–6: Fear Test Difficulties", ["Degree of Fear", "Test Modifier"],
+     72, 122, [295, 401], 560, 0, ""),
+    (278, "Table 9–7: The Shock Table", ["Roll", "Result"],
+     458, 735, [46, 86], 560, 0, "Roll a d100 and add +10 for every Degree of Failure."),
+    (279, "Table 9–8: The Insanity Track", ["Insanity Points", "Trauma Modifier", "Effect"],
+     72, 188, [346, 414, 497], 565, 0, ""),
+    (280, "Table 9–9: Battle Trauma", ["Roll", "Battle Trauma"],
+     72, 134, [294, 403], 560, 0, ""),
+    (360, "Table 13–1: Example Horde Magnitudes", ["Magnitude", "Descriptive Size and Equivalent", "To Hit Modifier"],
+     687, 736, [294, 356, 433], 560, 0, ""),
+]
+SPECS += RULES
 _n = 8
 for _i, _k in enumerate(("Energy", "Explosive", "Impact", "Rending")):
     for _j, (_a, _b) in enumerate((("Arm", "Body"), ("Head", "Leg"))):
@@ -120,6 +225,33 @@ def assign(labels, lines):
     return runs[::-1]
 
 
+def split_boxes(bs, cols, modifiers):
+    """Split a box holding several cells ("Easy +30", "Black Templars Righteous Zeal 1") at the space nearest each
+    column edge it runs over. `modifiers`: the second column holds test modifiers, so "Difficult-10" is two cells."""
+    out, queue = [], [dict(x) for x in bs]
+    while queue:
+        x = queue.pop(0)
+        t = x["text"]
+        c = max((i for i, cx in enumerate(cols) if x["x0"] >= cx - 6), default=0)
+        nxt = cols[c + 1] if c + 1 < len(cols) else None
+        mod = re.fullmatch(r"(.*[A-Za-z]) ?([+–-]\d+)", t) if modifiers and c == 0 and nxt else None
+        num = len(cols) == 2 and c == 0 and re.match(r"\d+\s?[–-]\s?\d+ ", t)      # table() splits these
+        cut = None
+        if mod:
+            cut = (mod[1], mod[2])
+        elif nxt and not num and x["x1"] > nxt + 4 and " " in t:
+            w = (x["x1"] - x["x0"]) / len(t)
+            i = min((m.start() for m in re.finditer(" ", t)), key=lambda i: abs(x["x0"] + (i + 1) * w - nxt))
+            if abs(x["x0"] + (i + 1) * w - nxt) < 14:
+                cut = (t[:i], t[i + 1:])
+        if cut:
+            out.append(dict(x, text=cut[0], x1=nxt - 1))
+            queue.insert(0, dict(x, text=cut[1], x0=nxt))
+        else:
+            out.append(x)
+    return out
+
+
 def table(bs, y0, y1, cols, x1, label):
     cells = [[] for _ in cols]
 
@@ -168,7 +300,20 @@ def main() -> int:
     ocr, out = Path(sys.argv[1]).expanduser(), Path(sys.argv[2])
     found = [(p, t, ADV, rows, note) for p in ADVANCE_PAGES for t, rows, note in advance_tables(ocr, p)]
     for p, title, head, y0, y1, cols, x1, label, note in SPECS:
-        found.append((p, title, head, table(boxes(ocr, p), y0, y1, cols, x1, label), note))
+        bs = boxes(ocr, p)
+        if any(title == r[1] for r in RULES):
+            bs = split_boxes([x for x in bs if y0 < x["y"] < y1 and cols[0] - 8 <= x["x0"] < x1], cols,
+                             "Modifier" in head[1])
+        if title in BANDS:
+            rows, starts = [], BANDS[title] + [y1]
+            for a, b in zip(starts, starts[1:]):
+                rows.append([clean(" ".join(x["text"] for x in bs if a < x["y"] < b and x["x0"] >= cx - 6
+                                            and (i + 1 == len(cols) or x["x0"] < cols[i + 1] - 6))) for i, cx in enumerate(cols)])
+        else:
+            rows = table(bs, y0, y1, cols, x1, label)
+        if any(title == r[1] for r in RULES):
+            rows = [[re.sub(r"^-(?=\d+$)", "–", c) for c in r] for r in rows]
+        found.append((p, title, head, rows, note))
     found.sort(key=lambda f: f[0])
     text = ["# Image-only tables: dw-corerulebook", "",
             "OCR of tables drawn as images in the PDF (scripts/ocr_image_pages.py, scripts/ocr_tables.py). Generated: "
@@ -177,7 +322,7 @@ def main() -> int:
         # a name wrapped over two lines whose cost is centred between them comes out as two rows
         merged = []
         for r in rows:
-            if merged and re.match(r"\((Master|Hero)\)", r[0]):
+            if merged and (re.match(r"\((Master|Hero)\)", r[0]) or merged[-1][0].endswith(",")):
                 merged[-1] = [clean(f"{a} {b}") for a, b in zip(merged[-1], r)]
             else:
                 merged.append(r)
